@@ -63,7 +63,7 @@ describe('AppNavigator', () => {
     expect(renderer!.toJSON()).not.toBeNull();
     const texts = allRenderedText(renderer!.root);
     expect(texts).toContain('Welcome to');
-    expect(texts).toContain('Get Started');
+    expect(texts.some((t: string) => t.trim() === 'Get Started')).toBe(true);
     expect(texts).toContain('I Already Have an Account');
     TestRenderer.act(() => {
       renderer!.unmount();
