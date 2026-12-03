@@ -30,8 +30,9 @@ built from the 25 reference screenshots in `assets/design-reference/`.
   repetition review queue), Adaptive Quiz (missed questions first +
   lesson recommendation) and Progress agent (streaks, milestones, one
   next action on Home)
-- **Specialty tracks** — 6 tracks (ICU, Emergency, Pediatrics,
-  Obstetrics, Mental Health, Community Health), 12 lessons, 24 quiz
+- **Specialty tracks** — 10 tracks (ICU, Emergency, Pediatrics,
+  Obstetrics, Mental Health, Community Health, Surgery, Oncology,
+  Dialysis & Nephrology, Home Care), 20 lessons, 40 quiz
   questions, 36 flashcards; see ROADMAP.md for Waves 2–3
 - **Progress** — completed lessons, quiz best scores and flashcard mastery,
   persisted locally with AsyncStorage
@@ -49,8 +50,10 @@ built from the 25 reference screenshots in `assets/design-reference/`.
 
 ## Specialty tracks
 
-Wave 1 adds six specialty tracks (`src/data/specialties.ts`), each with
-2 lessons, 1 quiz set of 4 questions and 1 flashcard deck of 6 cards:
+Waves 1–2 add ten specialty tracks (`src/data/specialties.ts`,
+`src/data/specialties-wave2.ts`, `src/data/specialties-wave2b.ts`), each
+with 2 lessons, 1 quiz set of 4 questions and 1 flashcard deck of 6
+cards:
 
 - **Critical Care (ICU)** — ABCDE assessment, early warning, mechanical
   ventilation basics
@@ -60,10 +63,14 @@ Wave 1 adds six specialty tracks (`src/data/specialties.ts`), each with
 - **Mental Health** — therapeutic communication, suicide risk and safety
   planning
 - **Community Health** — immunisation and home visiting / health promotion
+- **Surgery** — pre-op preparation, post-op monitoring, wound care
+- **Oncology** — chemotherapy safety, side effects, palliative support
+- **Dialysis & Nephrology** — fluids and electrolytes, dialysis access care
+- **Home Care** — safe home visits, medicines management, family carers
 
 Browse them from the `Specialties` screen; each track's detail screen
 shows its lessons, quizzes and decks with your progress. See
-[ROADMAP.md](ROADMAP.md) for Waves 2–3 and the definition of done.
+[ROADMAP.md](ROADMAP.md) for Wave 3 and the definition of done.
 
 ### Adding a new specialty
 

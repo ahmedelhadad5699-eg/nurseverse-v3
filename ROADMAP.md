@@ -26,19 +26,25 @@ Wave 1 also shipped the plumbing that makes later waves cheap:
 lookup by id), `SpecialtiesScreen` + `SpecialtyDetailScreen`, and the
 `Specialties` / `SpecialtyDetail` routes.
 
-## Wave 2 — Planned
+## Wave 2 — Done
 
-- **Surgery** — pre-operative assessment and preparation, post-operative
-  monitoring and complications, wound care and infection prevention.
-- **Oncology** — cancer basics and staging language, chemotherapy safety
-  and side effects, palliative symptom control, supporting patients
+- **Surgery** (done) — pre-operative assessment and preparation,
+  post-operative monitoring and complications, wound care and infection
+  prevention.
+- **Oncology** (done) — cancer basics and staging language, chemotherapy
+  safety and side effects, palliative symptom control, supporting patients
   and families.
-- **Dialysis & Nephrology** — kidney function basics, haemodialysis and
-  peritoneal dialysis principles, fluid and electrolyte balance,
+- **Dialysis & Nephrology** (done) — kidney function basics, haemodialysis
+  and peritoneal dialysis principles, fluid and electrolyte balance,
   vascular access care.
-- **Home Care** — safe care in the home, medication management for
+- **Home Care** (done) — safe care in the home, medication management for
   older adults, supporting family carers, recognising deterioration
   outside hospital.
+
+Wave 2 shipped in `src/data/specialties-wave2.ts` and
+`src/data/specialties-wave2b.ts`, merged into `SPECIALTY_TRACKS` in
+`src/data/specialties.ts`. Totals are now 10 tracks, 20 specialty
+lessons, 40 specialty quiz questions and 60 specialty flashcards.
 
 ## Wave 3 — Planned
 
@@ -82,10 +88,10 @@ Per-specialty emphasis:
 | Obstetrics & Maternity | WHO maternal safety, ICN advocacy |
 | Mental Health | ICN ethics & dignity, QSEN patient-centred care |
 | Community Health | WHO public health, QSEN quality improvement |
-| Surgery (Wave 2) | QSEN safety, NCLEX perioperative care |
-| Oncology (Wave 2) | ICN ethics, QSEN evidence-based practice |
-| Dialysis & Nephrology (Wave 2) | NCLEX fluid & electrolytes, QSEN safety |
-| Home Care (Wave 2) | WHO community care, ICN advocacy |
+| Surgery | QSEN safety, NCLEX perioperative care |
+| Oncology | ICN ethics, QSEN evidence-based practice |
+| Dialysis & Nephrology | NCLEX fluid & electrolytes, QSEN safety |
+| Home Care | WHO community care, ICN advocacy |
 | Geriatrics (Wave 3) | ICN dignity, QSEN patient-centred care |
 | Palliative Care (Wave 3) | ICN ethics, WHO palliative guidance |
 | Infection Prevention (Wave 3) | WHO infection control, QSEN safety |

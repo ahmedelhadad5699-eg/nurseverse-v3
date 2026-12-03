@@ -70,12 +70,12 @@ function renderWithProviders(element: React.ReactElement) {
 }
 
 describe('New screens render', () => {
-  it('DoctorChannelsScreen: title, honest label, 12 real channels, no fake doctors', () => {
+  it('DoctorChannelsScreen: title, honest label, 16 real channels, no fake doctors', () => {
     const r = renderWithProviders(<DoctorChannelsScreen navigation={stubNav} />);
     const texts = allText(r.root);
     expect(texts).toContain('Doctor Channels');
     expect(texts).toContain('In-app educational channels');
-    expect(texts).toContain('12 channels');
+    expect(texts).toContain('16 channels');
     expect(texts).toContain('Critical Care (ICU)');
     expect(texts).toContain('Foundations');
     // No fake subscriber counts (the honest note mentions the word
@@ -84,14 +84,14 @@ describe('New screens render', () => {
     r.unmount();
   });
 
-  it('LibraryScreen: title, 275 real items, featured DKA content', () => {
+  it('LibraryScreen: title, 291 real items, featured DKA content', () => {
     const r = renderWithProviders(<LibraryScreen navigation={stubNav} />);
     const texts = allText(r.root);
     expect(texts).toContain('Library & Resources');
     // Nested <Text> splits "Knowledge Builds Better Nurses" into parts.
     expect(texts.join(' ')).toMatch(/Knowledge Builds/);
     expect(texts).toContain('DKA: Diabetic Ketoacidosis');
-    expect(texts.join(' ')).toMatch(/275\s+real resources/);
+    expect(texts.join(' ')).toMatch(/291\s+real resources/);
     r.unmount();
   });
 

@@ -2,7 +2,7 @@
  * NurseVerse V3 — unit tests for the Notification agent
  * (src/agents/notificationAgent.ts). Pure logic only: deterministic
  * dates, no React, no storage. Specialty-track expectations use the
- * real 6 tracks from src/data/specialties.ts.
+ * real 10 tracks from src/data/specialties.ts.
  */
 
 import {
@@ -131,18 +131,18 @@ describe('notificationAgent — milestones', () => {
 });
 
 describe('notificationAgent — new specialty tracks', () => {
-  it('lists the real 6 tracks as new only while never opened', () => {
-    expect(SPECIALTY_TRACKS).toHaveLength(6);
+  it('lists the real 10 tracks as new only while never opened', () => {
+    expect(SPECIALTY_TRACKS).toHaveLength(10);
     const notes = buildNotifications(baseInput({ openedSpecialtyIds: new Set() }));
     const fresh = notes.filter((n) => n.kind === 'specialty');
-    expect(fresh).toHaveLength(6);
+    expect(fresh).toHaveLength(10);
     expect(fresh[0].route).toBe('SpecialtyDetail');
     expect(fresh[0].params).toEqual({ trackId: SPECIALTY_TRACKS[0].id });
 
     const oneOpened = buildNotifications(baseInput({
       openedSpecialtyIds: new Set([SPECIALTY_TRACKS[0].id]),
     }));
-    expect(oneOpened.filter((n) => n.kind === 'specialty')).toHaveLength(5);
+    expect(oneOpened.filter((n) => n.kind === 'specialty')).toHaveLength(9);
   });
 });
 
@@ -188,7 +188,7 @@ describe('notificationAgent — read state, filters, labels', () => {
     const counts = filterCounts(notes);
     expect(counts.all).toBe(notes.length);
     expect(counts.reminders).toBe(filterNotifications(notes, 'reminders').length);
-    expect(counts.new).toBe(6);
+    expect(counts.new).toBe(10);
     expect(filterNotifications(notes, 'milestones').every((n) => n.kind === 'milestone')).toBe(true);
   });
 

@@ -3,15 +3,15 @@ import { buildDoctorChannels, filterChannels } from './doctorChannels';
 
 describe('buildLibraryIndex — real content only', () => {
   const items = buildLibraryIndex();
-  it('indexes 275 real items: 25 lessons, 222 diseases, 1 care plan, 11 decks, 10 calculators, 6 specialties', () => {
-    expect(items).toHaveLength(275);
+  it('indexes 291 real items: 33 lessons, 222 diseases, 1 care plan, 15 decks, 10 calculators, 10 specialties', () => {
+    expect(items).toHaveLength(291);
     expect(libraryCounts(items)).toEqual({
-      Lesson: 25,
+      Lesson: 33,
       Disease: 222,
       'Care plan': 1,
-      Flashcards: 11,
+      Flashcards: 15,
       Calculator: 10,
-      Specialty: 6,
+      Specialty: 10,
     });
   });
   it('has no clinical-case items (no such data exists)', () => {
@@ -36,20 +36,20 @@ describe('filterLibrary', () => {
     expect(filterLibrary(items, 'DKA', 'Disease')).toHaveLength(1); // "Diabetic Ketoacidosis" disease entry
   });
   it('empty query returns everything', () => {
-    expect(filterLibrary(items, '  ', 'All')).toHaveLength(275);
+    expect(filterLibrary(items, '  ', 'All')).toHaveLength(291);
   });
 });
 
 describe('buildDoctorChannels — in-app channels, no fake doctors', () => {
   const channels = buildDoctorChannels();
-  it('builds 12 real channels: 6 specialty tracks + 6 core level groups', () => {
-    expect(channels).toHaveLength(12);
-    expect(channels.filter((c) => c.kind === 'Specialty')).toHaveLength(6);
+  it('builds 16 real channels: 10 specialty tracks + 6 core level groups', () => {
+    expect(channels).toHaveLength(16);
+    expect(channels.filter((c) => c.kind === 'Specialty')).toHaveLength(10);
     expect(channels.filter((c) => c.kind === 'Core')).toHaveLength(6);
   });
-  it('every channel lists real lessons only, totalling 25 lessons', () => {
+  it('every channel lists real lessons only, totalling 33 lessons', () => {
     const total = channels.reduce((sum, c) => sum + c.lessons.length, 0);
-    expect(total).toBe(25);
+    expect(total).toBe(33);
   });
   it('specialty channels carry their real quiz sets and decks', () => {
     const icu = channels.find((c) => c.trackId === 'icu');
@@ -58,8 +58,8 @@ describe('buildDoctorChannels — in-app channels, no fake doctors', () => {
     expect(icu?.lessons).toHaveLength(2);
   });
   it('filters by kind and by lesson title', () => {
-    expect(filterChannels(channels, '', 'Specialty')).toHaveLength(6);
-    expect(filterChannels(channels, '', 'With Quiz')).toHaveLength(6);
+    expect(filterChannels(channels, '', 'Specialty')).toHaveLength(10);
+    expect(filterChannels(channels, '', 'With Quiz')).toHaveLength(10);
     expect(filterChannels(channels, 'DKA', 'All').length).toBeGreaterThanOrEqual(1);
   });
 });

@@ -5,6 +5,8 @@
 // General nursing education only: it does not replace physician orders,
 // facility protocols, accredited clinical training or licensure prep.
 import type { FlashcardDeck, Lesson, QuizSet } from './types';
+import { WAVE2_TRACKS_A } from './specialties-wave2';
+import { WAVE2_TRACKS_B } from './specialties-wave2b';
 
 export interface SpecialtyTrack {
   id: string;
@@ -1511,6 +1513,9 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
       },
     ],
   },
+  // Wave 2: Surgery, Oncology, Dialysis & Nephrology, Home Care.
+  ...WAVE2_TRACKS_A,
+  ...WAVE2_TRACKS_B,
 ];
 
 export function getSpecialtyTrack(id: string) {

@@ -8,12 +8,15 @@ import { LESSONS } from './lessons';
 import { QUIZ_SETS } from './quizzes';
 import { FLASHCARD_DECKS } from './flashcards';
 
-describe('SPECIALTY_TRACKS — 6 Wave-1 tracks', () => {
-  it('has at least 6 tracks with the expected ids', () => {
-    expect(SPECIALTY_TRACKS.length).toBeGreaterThanOrEqual(6);
+describe('SPECIALTY_TRACKS — Wave-1 and Wave-2 tracks', () => {
+  it('has at least 10 tracks with the expected ids', () => {
+    expect(SPECIALTY_TRACKS.length).toBeGreaterThanOrEqual(10);
     const ids = SPECIALTY_TRACKS.map((t) => t.id);
     expect(ids).toEqual(
-      expect.arrayContaining(['icu', 'emerg', 'peds', 'ob', 'mh', 'comm']),
+      expect.arrayContaining([
+        'icu', 'emerg', 'peds', 'ob', 'mh', 'comm',
+        'surg', 'onc', 'neph', 'home',
+      ]),
     );
     expect(new Set(ids).size).toBe(ids.length);
   });
@@ -46,15 +49,15 @@ describe('SPECIALTY_TRACKS — 6 Wave-1 tracks', () => {
     expect(getSpecialtyTrack('no-such-track')).toBeUndefined();
   });
 
-  it('totals: 12 lessons, 24 questions, 36 cards', () => {
+  it('totals: 20 lessons, 40 questions, 60 cards', () => {
     const lessons = SPECIALTY_TRACKS.flatMap((t) => t.lessons);
     const questions = SPECIALTY_TRACKS.flatMap((t) =>
       t.quizSets.flatMap((s) => s.questions),
     );
     const cards = SPECIALTY_TRACKS.flatMap((t) => t.decks.flatMap((d) => d.cards));
-    expect(lessons).toHaveLength(12);
-    expect(questions).toHaveLength(24);
-    expect(cards).toHaveLength(36);
+    expect(lessons).toHaveLength(20);
+    expect(questions).toHaveLength(40);
+    expect(cards).toHaveLength(60);
   });
 });
 
@@ -157,15 +160,15 @@ describe('Catalog — no id collisions with existing content', () => {
   it('all lesson/quiz/deck ids are unique across the whole catalog', () => {
     const lessonIds = ALL_LESSONS.map((l) => l.id);
     expect(new Set(lessonIds).size).toBe(lessonIds.length);
-    expect(ALL_LESSONS).toHaveLength(LESSONS.length + 12);
+    expect(ALL_LESSONS).toHaveLength(LESSONS.length + 20);
 
     const quizIds = ALL_QUIZ_SETS.map((s) => s.id);
     expect(new Set(quizIds).size).toBe(quizIds.length);
-    expect(ALL_QUIZ_SETS).toHaveLength(QUIZ_SETS.length + 6);
+    expect(ALL_QUIZ_SETS).toHaveLength(QUIZ_SETS.length + 10);
 
     const deckIds = ALL_DECKS.map((d) => d.id);
     expect(new Set(deckIds).size).toBe(deckIds.length);
-    expect(ALL_DECKS).toHaveLength(FLASHCARD_DECKS.length + 6);
+    expect(ALL_DECKS).toHaveLength(FLASHCARD_DECKS.length + 10);
 
     const questionIds = ALL_QUIZ_SETS.flatMap((s) => s.questions.map((q) => q.id));
     expect(new Set(questionIds).size).toBe(questionIds.length);

@@ -97,7 +97,9 @@ export default function QuizzesScreen({ navigation }: QuizzesScreenProps) {
             <View style={styles.bottomRow}>
               <Text style={styles.score}>
                 {quizBestScores[set.id] !== undefined
-                  ? `Best score ${quizBestScores[set.id]}%`
+                  ? quizBestScores[set.id] >= 70
+                    ? `Completed — best ${quizBestScores[set.id]}%`
+                    : `In progress — best ${quizBestScores[set.id]}%`
                   : 'Not started'}
                 {' — 70% to pass'}
               </Text>
