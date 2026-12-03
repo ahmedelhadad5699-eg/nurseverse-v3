@@ -48,6 +48,7 @@ import ProgressRing from '../components/ProgressRing';
 import ScreenShell from '../components/ScreenShell';
 import SectionHeader from '../components/SectionHeader';
 import StudyPlanSchedule from './StudyPlanSchedule';
+import StudyPlanWeek from './StudyPlanWeek';
 
 type StudyPlanNavigation = NavigationProp<
   RootStackParamList &
@@ -246,6 +247,27 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
         onWeekView={() => setMode('week')}
         dayLabel={dayLabel}
         taskActionLabel={taskActionLabel}
+        navigation={navigation as never}
+      />
+    );
+  }
+
+  if ((mode as Mode) === 'week') {
+    return (
+      <StudyPlanWeek
+        plan={plan}
+        weekOffset={weekOffset}
+        overall={overall}
+        completedCount={completedLessonIds.size}
+        remainingCount={remainingLessons.length}
+        onWeek={setWeekOffset}
+        onSchedule={() => setMode('schedule')}
+        onDay={(date) => {
+          setSelectedDate(date);
+          setMode('schedule');
+        }}
+        onBack={() => setMode('schedule')}
+        onBell={() => navigation?.navigate('Notifications')}
         navigation={navigation as never}
       />
     );
