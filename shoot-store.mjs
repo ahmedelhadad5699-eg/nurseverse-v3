@@ -1,43 +1,24 @@
 import puppeteer from 'puppeteer-core';
-const BASE = 'http://127.0.0.1:8123/nurseverse-v3/';
-const profile = { profile: { name: 'Ahmed', role: 'Nurse', academic: {}, createdAtISO: '2026-11-01T10:00:00.000Z' }, signedIn: true };
-const browser = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox','--disable-dev-shm-usage'] });
-const page = await browser.newPage();
-await page.setViewport({ width: 390, height: 844, deviceScaleFactor: 2 });
-await page.evaluateOnNewDocument((p) => { localStorage.setItem('@nurseverse/profile/v1', JSON.stringify(p)); }, profile);
-await page.goto(BASE, { waitUntil: 'networkidle0', timeout: 60000 });
-await page.waitForFunction((t) => document.body.innerText.includes(t), { timeout: 20000 }, 'NurseVerse');
-async function clickText(text) {
-  const ok = await page.evaluate((t) => {
-    const els = [...document.querySelectorAll('div,span,a')];
-    const el = els.find((e) => e.children.length === 0 && e.textContent.trim() === t) || els.find((e) => e.textContent.trim() === t && e.children.length <= 2);
-    if (!el) return false;
-    let target = el;
-    for (let n = el; n; n = n.parentElement) { const s = getComputedStyle(n); if (n.getAttribute('role') === 'button' || n.tabIndex >= 0 || s.cursor === 'pointer') { target = n; break; } }
-    target.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true }));
-    return true;
-  }, text);
-  if (!ok) throw new Error('not found: ' + text);
-}
-await clickText('Home');
-await page.waitForFunction(() => document.body.innerText.includes('Quick Actions'), { timeout: 15000 });
-await clickText('Store');
-await page.waitForFunction(() => document.body.innerText.includes('Shop by Category'), { timeout: 15000 });
-await new Promise((r) => setTimeout(r, 1500));
-async function scrollInner(px) {
-  await page.evaluate((y) => {
-    const divs = [...document.querySelectorAll('div')];
-    const sc = divs.filter((d) => d.scrollHeight > d.clientHeight + 100).sort((a,b)=>b.scrollHeight-a.scrollHeight)[0];
-    if (sc) sc.scrollTop = y;
-  }, px);
-  await new Promise((r) => setTimeout(r, 800));
-}
-await page.screenshot({ path: '/home/sandbox/shots/05-store-after.png' });
-await scrollInner(1400);
-await page.screenshot({ path: '/home/sandbox/shots/06-store-after-mid.png' });
-await scrollInner(3400);
-await page.screenshot({ path: '/home/sandbox/shots/07-store-after-products.png' });
-await scrollInner(2300);
-await page.screenshot({ path: '/home/sandbox/shots/08-store-after-tiles.png' });
-console.log('saved');
-await browser.close();
+const b = await puppeteer.launch({executablePath:'/usr/bin/google-chrome',headless:'new',args:['--no-sandbox','--disable-dev-shm-usage']});
+const p = await b.newPage();
+await p.setViewport({width:390,height:844,deviceScaleFactor:2});
+const wait=(m)=>new Promise(r=>setTimeout(r,m));
+const home=process.env.HOME;
+const shot=(n)=>p.screenshot({path:`${home}/shots/${n}.png`,fullPage:true});
+const click=async(label)=>{const ok=await p.evaluate((l)=>{const e=document.querySelector(`[aria-label="${l}"]`);if(!e)return false;e.click();return true},label);await wait(500);return ok;};
+const type=async(label,v)=>{const h=await p.$(`input[aria-label="${label}"]`);await h.click({clickCount:3});await h.type(v,{delay:3});};
+await p.goto('http://127.0.0.1:8123/nurseverse-v3/',{waitUntil:'networkidle0',timeout:60000});
+await wait(1200);
+await p.evaluate(()=>{const e=[...document.querySelectorAll('div')].find(x=>x.children.length===0&&x.textContent.trim()==='Get Started');let t=e;for(let n=e;n;n=n.parentElement){if(n.tabIndex>=0||n.getAttribute('role')==='button'){t=n;break}}t.dispatchEvent(new MouseEvent('click',{bubbles:true}))});
+await wait(1000);
+await shot('c1');
+await type('Full Name','Basma Ahmed');await type('Email Address','basma.ahmed@example.com');await type('Password','1234');await type('Confirm Password','1234');
+await click('Create Account');await click('Next');await click('Next');await click('Create Account');await wait(1500);
+const find=(t)=>p.evaluate((t)=>{for(const e of document.querySelectorAll('div,span')){if(e.children.length===0&&e.textContent.trim()===t){const b=e.getBoundingClientRect();if(b.width>0&&b.y>0&&b.y<830)return {x:b.x+b.width/2,y:b.y+b.height/2}}}return null},t);
+const txt=async(t)=>{let r=await find(t);for(let k=0;k<6&&!r;k++){await p.mouse.move(200,400);await p.mouse.wheel({deltaY:300});await wait(300);r=await find(t)}if(!r)return false;await p.mouse.click(r.x,r.y);return true};
+console.log('more',await txt('More'));await wait(800);
+await p.screenshot({path:process.env.HOME+'/shots/more.png'});
+console.log('store',await txt('Scrubs, books & supplies'));await wait(1500);
+await click('Add Premium Scrub Set to cart');await click('Add Classic Lab Coat to cart');await wait(500);
+await p.screenshot({path:process.env.HOME+'/shots/s1.png',fullPage:true});
+await b.close();

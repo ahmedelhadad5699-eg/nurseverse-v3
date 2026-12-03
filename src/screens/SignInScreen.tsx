@@ -36,7 +36,10 @@ function Inner({ navigation }: SignInScreenProps) {
   const [showForgotHelp, setShowForgotHelp] = useState(false);
 
   const handleSignIn = () => {
-    if (!profile) return;
+    if (!profile) {
+      setError('No account on this device yet. Tap Create account below.');
+      return;
+    }
     const result = signIn(identifier, pin, rememberMe);
     if (result.ok) {
       setError(null);
@@ -98,33 +101,7 @@ function Inner({ navigation }: SignInScreenProps) {
         )}
       </Box>
 
-      {!profile ? (
-        <Box x={85} y={790} w={560}>
-          <Text style={{ color: '#FFFFFF', fontSize: u(30), fontWeight: '800', textAlign: 'center' }}>
-            No local profile on this device yet
-          </Text>
-          <Text
-            style={{ color: '#B9CCE3', fontSize: u(21), lineHeight: u(28), textAlign: 'center', marginTop: u(14) }}
-          >
-            There is no profile stored on this phone. Create one. It never leaves this device.
-          </Text>
-          <TouchableOpacity
-            onPress={() => navigation?.navigate('CreateAccount')}
-            style={{
-              alignSelf: 'center',
-              marginTop: u(26),
-              borderWidth: 1,
-              borderColor: CYAN,
-              borderRadius: u(40),
-              paddingVertical: u(16),
-              paddingHorizontal: u(40),
-            }}
-          >
-            <Text style={{ color: CYAN, fontSize: u(23), fontWeight: '700' }}>Create a local profile</Text>
-          </TouchableOpacity>
-        </Box>
-      ) : (
-        <>
+      <>
           {/* Email or University ID */}
           <Box x={85} y={777} w={560} h={73}>
             <View style={fieldStyle}>
@@ -220,8 +197,7 @@ function Inner({ navigation }: SignInScreenProps) {
               <Ionicons name="arrow-forward" size={u(30)} color="#F4FEFF" />
             </TouchableOpacity>
           </Box>
-        </>
-      )}
+      </>
 
       {showForgotHelp ? (
         <Box x={85} y={1112} w={560}>

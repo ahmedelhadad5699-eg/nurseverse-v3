@@ -31,8 +31,8 @@ interface StoreScreenProps {
   navigation?: AppNavigation;
 }
 
-export default function StoreScreen({ navigation }: StoreScreenProps) {
-  const [category, setCategory] = useState('All');
+export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreenProps & { initialCategory?: string }) {
+  const [category, setCategory] = useState(initialCategory);
   const [receipt, setReceipt] = useState<Receipt | null>(null);
   const store = useStore();
   const { cart, library, cartCount, cartTotalPrice } = store;
@@ -690,3 +690,102 @@ const styles = StyleSheet.create({
     paddingVertical: SPACING.md,
   },
 });
+
+import DesignCanvas, { Box, DText, Hit } from '../components/DesignCanvas';
+import AppShell from '../components/AppShell';
+
+const CS = 1.0554;
+const CAT_BOXES: { name: string; x: number; y: number; w: number; h: number }[] = [
+  { name: 'Medical Supplies', x: 222, y: 383, w: 166, h: 120 },
+  { name: 'Scrubs', x: 401, y: 383, w: 166, h: 120 },
+  { name: 'Lab Coats', x: 580, y: 383, w: 163, h: 120 },
+  { name: 'Nursing Accessories', x: 222, y: 514, w: 166, h: 115 },
+  { name: 'Health & Wellness', x: 401, y: 514, w: 166, h: 115 },
+  { name: 'Books & Study Tools', x: 580, y: 514, w: 163, h: 115 },
+  { name: 'Personal Care', x: 222, y: 641, w: 166, h: 114 },
+  { name: 'Clinic Essentials', x: 401, y: 641, w: 166, h: 114 },
+];
+const ROW_Y = [900, 1011, 1121, 1231, 1337];
+
+/**
+ * Store, laid out 1:1 on design_01 (800 x 1600). Product photos, prices,
+ * ratings, category art and the banner are the owner's artwork and match
+ * the catalog data. Cart badge, button labels, hearts, sidebar badges and
+ * user card are live. The cart, library, offers and checkout screens
+ * (all local-only, no payments) open from the cart icon, the search icon,
+ * View All, Special Offers and each category.
+ */
+export default function StoreScreen({ navigation }: StoreScreenProps) {
+  const store = useStore();
+  const [mode, setMode] = useState<{ view: 'design' } | { view: 'manage'; category: string }>({ view: 'design' });
+  const [notice, setNotice] = useState<string | null>(null);
+  if (mode.view === 'manage') {
+    return (
+      <View style={{ flex: 1, backgroundColor: COLORS.background }}>
+        <TouchableOpacity
+          onPress={() => setMode({ view: 'design' })}
+          accessibilityLabel="Back to Store"
+          style={{ padding: SPACING.md, flexDirection: 'row', alignItems: 'center' }}
+        >
+          <Ionicons name="chevron-back" size={22} color={COLORS.cyan} />
+          <Text style={{ color: COLORS.cyan, fontSize: FONT_SIZE.md, marginLeft: 4 }}>Store</Text>
+        </TouchableOpacity>
+        <StoreManage navigation={navigation} initialCategory={mode.category} />
+      </View>
+    );
+  }
+  const manage = (category = 'All') => setMode({ view: 'manage', category });
+  const featured = STORE_PRODUCTS.slice(0, 5);
+  return (
+    <DesignCanvas bg={require('../../assets/design/bg-store.jpg')} designW={800} designH={1600} coordScale={CS}>
+      <AppShell navigation={navigation as never} current="Store" hideTabBar />
+      <Hit x={210} y={20} w={50} h={48} onPress={() => navigation?.goBack?.()} label="Back" />
+      <Hit x={630} y={20} w={50} h={48} onPress={() => manage()} label="Search products" />
+      <Hit x={680} y={20} w={60} h={48} onPress={() => manage()} label="Cart" />
+      {store.cartCount > 0 ? (
+        <Box x={711} y={25} w={20} h={20} style={{ borderRadius: 999, backgroundColor: '#E5383B', alignItems: 'center', justifyContent: 'center' }}>
+          <Text style={{ color: '#FFFFFF', fontSize: 11, fontWeight: '700' }}>{store.cartCount > 9 ? '9+' : String(store.cartCount)}</Text>
+        </Box>
+      ) : null}
+      <Hit x={236} y={206} w={125} h={38} onPress={() => manage()} label="Shop Now" />
+      <Hit x={668} y={345} w={75} h={30} onPress={() => manage()} label="View all categories" />
+      {CAT_BOXES.map((c) => (
+        <Hit key={c.name} x={c.x} y={c.y} w={c.w} h={c.h} onPress={() => manage(c.name)} label={c.name} />
+      ))}
+      <Hit
+        x={580}
+        y={641}
+        w={163}
+        h={114}
+        onPress={() => setNotice('Selling products is not available in this local-only app.')}
+        label="Add Your Product"
+      />
+      <Hit x={668} y={782} w={75} h={30} onPress={() => manage()} label="View all products" />
+      {featured.map((pr, i) => {
+        const y = ROW_Y[i];
+        const qty = store.cart[pr.id] ?? 0;
+        return (
+          <React.Fragment key={pr.id}>
+            <Hit x={222} y={y - 78} w={380} h={96} onPress={() => manage(pr.category)} label={pr.name} />
+            <Box x={602} y={y - 13} w={20} h={26} style={{ alignItems: 'center', justifyContent: 'center' }}>
+              {store.isWishlisted(pr.id) ? <Ionicons name="heart" size={20} color="#FF4D6D" /> : null}
+            </Box>
+            <Hit x={598} y={y - 18} w={28} h={36} onPress={() => store.toggleWishlist(pr.id)} label={`Wishlist ${pr.name}`} />
+            {qty > 0 ? (
+              <Box x={640} y={y - 34} w={28} h={16} style={{ borderRadius: 999, backgroundColor: '#04202A', borderWidth: 1, borderColor: '#1FE6F5', alignItems: 'center', justifyContent: 'center' }}>
+                <Text style={{ color: '#1FE6F5', fontSize: 9, fontWeight: '700' }}>{'\u00D7'}{qty}</Text>
+              </Box>
+            ) : null}
+            <Hit x={633} y={y - 18} w={97} h={36} onPress={() => store.addToCart(pr.id)} label={`Add ${pr.name} to cart`} />
+          </React.Fragment>
+        );
+      })}
+      <Hit x={221} y={1373} w={522} h={52} onPress={() => manage()} label="Special Offers" />
+      {notice ? (
+        <Box x={222} y={1330} w={520} h={40} style={{ backgroundColor: '#071B33', borderRadius: 10, borderWidth: 1, borderColor: '#FFC857', justifyContent: 'center', paddingHorizontal: 10 }}>
+          <Text onPress={() => setNotice(null)} style={{ color: '#FFC857', fontSize: 12 }}>{notice}</Text>
+        </Box>
+      ) : null}
+    </DesignCanvas>
+  );
+}

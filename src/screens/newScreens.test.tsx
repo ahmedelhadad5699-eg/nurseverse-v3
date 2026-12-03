@@ -25,7 +25,7 @@ import ForumScreen from './ForumScreen';
 import QuizzesScreen from './QuizzesScreen';
 import LessonsScreen from './LessonsScreen';
 import HomeScreen from './HomeScreen';
-import StoreScreen from './StoreScreen';
+import StoreScreen, { StoreManage } from './StoreScreen';
 import { ForumProvider } from '../state/ForumContext';
 import { ProgressProvider } from '../state/ProgressContext';
 import { StoreProvider } from '../state/StoreContext';
@@ -173,11 +173,25 @@ describe('CLOSE screens render with their fixes', () => {
   });
 
   it('StoreScreen shows wishlist hearts and Special Offers', () => {
-    const r = renderWithProviders(<StoreScreen navigation={stubNav} />);
+    const r = renderWithProviders(<StoreManage navigation={stubNav} />);
     const texts = allText(r.root);
     expect(texts).toContain('Store');
     expect(texts.join(' ')).toMatch(/Special Offers \(8\)/);
     expect(texts.join(' ')).toMatch(/Wishlist \(0\)/);
     r.unmount();
+  });
+});
+
+describe('Store design screen', () => {
+  it('renders the design store with a real cart badge hook and shell targets', () => {
+    const r = renderWithProviders(<StoreScreen navigation={stubNav} />);
+    const labels: string[] = [];
+    (r.root as unknown as { findAll: (f: (n: { props: Record<string, unknown> }) => boolean) => unknown }).findAll((n) => {
+      if (typeof n.props.accessibilityLabel === 'string') labels.push(n.props.accessibilityLabel);
+      return false;
+    });
+    expect(labels).toContain('Add Premium Scrub Set to cart');
+    expect(labels).toContain('Notifications');
+    expect(labels).toContain('Log Out');
   });
 });
