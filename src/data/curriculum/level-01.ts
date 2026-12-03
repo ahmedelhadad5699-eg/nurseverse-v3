@@ -1,6 +1,6 @@
 // NurseVerse V3 — Level 01 curriculum index (Phase A, metadata only).
 // Full lesson content arrives in Stage C. Titles and counts are verbatim
-// from Master Command §3: 28 lessons.
+// from Master Command §3: 28 lessons, plus 2 added 2026-12-03 by owner decision (30 lessons).
 import type { CurriculumLesson } from '../types';
 
 export const LEVEL_01_LESSONS: CurriculumLesson[] = [
@@ -394,6 +394,34 @@ export const LEVEL_01_LESSONS: CurriculumLesson[] = [
     difficulty: 'beginner',
     learningObjectives: ['Define negligence and malpractice in nursing', 'List the four elements of a negligence claim', 'Demonstrate the principles of accurate, timely and complete documentation'],
     competencyTags: ['patient-safety', 'documentation', 'ethics'],
+    status: 'draft',
+  },
+  {
+    id: 'NV-L01-029',
+    levelId: 'L01',
+    level: 1,
+    levelName: 'Nursing Foundations & Professional Identity',
+    domainIds: ['C35', 'C01'],
+    title: 'Clinical Integration and Case Synthesis in Nursing Foundations',
+    summary: 'This lesson brings together the foundations of nursing through unfolding patient cases that require professional identity, ethics and communication in one decision. Learners practise connecting history, roles and standards to real bedside situations and defend their reasoning.',
+    estimatedMinutes: 20,
+    difficulty: 'intermediate',
+    learningObjectives: ['Integrate professional roles, ethics and standards in a single patient case', 'Analyse how scope of practice and accountability shape a clinical decision', 'Present a reasoned nursing response to a complex foundations case'],
+    competencyTags: ['clinical-judgment', 'ethics', 'communication'],
+    status: 'draft',
+  },
+  {
+    id: 'NV-L01-030',
+    levelId: 'L01',
+    level: 1,
+    levelName: 'Nursing Foundations & Professional Identity',
+    domainIds: ['C36', 'C01'],
+    title: 'Foundations Review, Exam Preparation and Safety Synthesis',
+    summary: 'This lesson reviews the whole level through high-yield concepts, common examination traps and the safety principles that underpin every nursing action. Learners test themselves with structured recall and build a personal revision plan for the level exam.',
+    estimatedMinutes: 20,
+    difficulty: 'intermediate',
+    learningObjectives: ['Recall the high-yield concepts of nursing foundations', 'Recognise common examination traps in professional identity and ethics', 'Apply safety principles to foundations scenarios'],
+    competencyTags: ['patient-safety', 'critical-thinking', 'evidence-based-practice'],
     status: 'draft',
   },
 ];

@@ -1,5 +1,5 @@
 // NurseVerse V3 — Level 10 curriculum index (Phase A, metadata only).
-// Maternal, Newborn & Reproductive Health — 40 lessons.
+// Maternal, Newborn & Reproductive Health — 42 lessons (40 in §3 + 2 added 2026-12-03 by owner decision).
 // Full lesson content arrives with Stage C; these records stay 'draft'.
 import type { CurriculumLesson } from '../types';
 
@@ -722,6 +722,34 @@ export const LEVEL_10_LESSONS: CurriculumLesson[] = [
       'Identify risk factors for sudden infant death syndrome',
     ],
     competencyTags: ['health-promotion', 'patient-education', 'evidence-based-practice'],
+    status: 'draft',
+  },
+  {
+    id: 'NV-L10-041',
+    levelId: 'L10',
+    level: 10,
+    levelName: 'Maternal, Newborn & Reproductive Health',
+    domainIds: ['C35', 'C19'],
+    title: 'Clinical Integration and Case Synthesis in Maternal and Newborn Health',
+    summary: 'Mother and baby are two patients in one episode of care, and this lesson follows cases where the needs of both must be balanced. Learners integrate antenatal, intrapartum and postnatal knowledge into safe, family-centred decisions.',
+    estimatedMinutes: 20,
+    difficulty: 'advanced',
+    learningObjectives: ['Balance maternal and newborn needs in a single care episode', 'Integrate antenatal, labour and postnatal findings into decisions', 'Plan family-centred care for a complex maternal case'],
+    competencyTags: ['clinical-judgment', 'communication', 'patient-safety'],
+    status: 'draft',
+  },
+  {
+    id: 'NV-L10-042',
+    levelId: 'L10',
+    level: 10,
+    levelName: 'Maternal, Newborn & Reproductive Health',
+    domainIds: ['C36', 'C20'],
+    title: 'Maternal and Newborn Review, Exam Preparation and Safety Synthesis',
+    summary: 'This lesson reviews maternal and newborn health with an emphasis on the assessments that protect mother and baby and the emergencies that must be recognised fast. Learners rehearse the checks that prevent harm across pregnancy, birth and the newborn period.',
+    estimatedMinutes: 20,
+    difficulty: 'advanced',
+    learningObjectives: ['Recall the essential assessments of pregnancy, labour and the newborn', 'Recognise obstetric and neonatal emergencies early', 'Apply safety checks to maternal and newborn examination cases'],
+    competencyTags: ['patient-safety', 'assessment', 'emergency-response'],
     status: 'draft',
   },
 ];

@@ -1,5 +1,5 @@
 // NurseVerse V3 — Level 11 curriculum index (Phase A, metadata only).
-// Pediatric & Adolescent Nursing — 38 lessons.
+// Pediatric & Adolescent Nursing — 40 lessons (38 in §3 + 2 added 2026-12-03 by owner decision).
 // Full lesson content arrives with Stage C; these records stay 'draft'.
 import type { CurriculumLesson } from '../types';
 
@@ -686,6 +686,34 @@ export const LEVEL_11_LESSONS: CurriculumLesson[] = [
       'Explain the warning signs that should prompt the family to seek help',
     ],
     competencyTags: ['patient-education', 'health-promotion', 'communication'],
+    status: 'draft',
+  },
+  {
+    id: 'NV-L11-039',
+    levelId: 'L11',
+    level: 11,
+    levelName: 'Pediatric & Adolescent Nursing',
+    domainIds: ['C35', 'C21'],
+    title: 'Clinical Integration and Case Synthesis in Pediatric and Adolescent Nursing',
+    summary: 'Children are not small adults, so this lesson uses age-specific cases to connect growth, development and disease across childhood and adolescence. Learners adapt assessment, dosing and communication to the age of the child and the worries of the family.',
+    estimatedMinutes: 20,
+    difficulty: 'advanced',
+    learningObjectives: ['Adapt assessment and care to the developmental stage of the child', 'Connect growth and development to disease presentation', 'Communicate with children and families during a complex case'],
+    competencyTags: ['clinical-judgment', 'communication', 'patient-education'],
+    status: 'draft',
+  },
+  {
+    id: 'NV-L11-040',
+    levelId: 'L11',
+    level: 11,
+    levelName: 'Pediatric & Adolescent Nursing',
+    domainIds: ['C36', 'C21'],
+    title: 'Pediatric Review, Exam Preparation and Safety Synthesis',
+    summary: 'This lesson revises pediatric nursing with growth milestones, weight-based safety and the conditions that examiners repeat. Learners practise the calculations and checks that keep children safe and the communication that reassures families.',
+    estimatedMinutes: 20,
+    difficulty: 'advanced',
+    learningObjectives: ['Recall growth and developmental milestones by age', 'Apply weight-based safety checks to pediatric care', 'Recognise pediatric red flags that demand urgent action'],
+    competencyTags: ['patient-safety', 'medication-safety', 'assessment'],
     status: 'draft',
   },
 ];

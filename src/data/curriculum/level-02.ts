@@ -1,6 +1,6 @@
 // NurseVerse V3 — Level 02 curriculum index (Phase A, metadata only).
 // Full lesson content arrives in Stage C. Titles and counts are verbatim
-// from Master Command §3: 30 lessons.
+// from Master Command §3: 30 lessons, plus 2 added 2026-12-03 by owner decision (32 lessons).
 import type { CurriculumLesson } from '../types';
 
 export const LEVEL_02_LESSONS: CurriculumLesson[] = [
@@ -422,6 +422,34 @@ export const LEVEL_02_LESSONS: CurriculumLesson[] = [
     difficulty: 'beginner',
     learningObjectives: ['Explain the functions of the major electrolytes', 'Describe the buffer systems and the roles of lungs and kidneys in acid-base balance', 'Identify the causes and signs of common acid-base disorders'],
     competencyTags: ['pathophysiology', 'assessment', 'clinical-judgment'],
+    status: 'draft',
+  },
+  {
+    id: 'NV-L02-031',
+    levelId: 'L02',
+    level: 2,
+    levelName: 'Human Anatomy, Physiology & Homeostasis',
+    domainIds: ['C35', 'C04'],
+    title: 'Clinical Integration and Case Synthesis in Anatomy, Physiology and Homeostasis',
+    summary: 'Body systems fail together, not in isolation, so this lesson uses multi-system cases to link anatomy, physiology and homeostatic control. Learners trace a single disturbance across systems and predict the compensatory responses the nurse should expect.',
+    estimatedMinutes: 20,
+    difficulty: 'intermediate',
+    learningObjectives: ['Trace a homeostatic disturbance across two or more body systems', 'Predict compensatory responses to fluid, acid-base and temperature changes', 'Explain anatomical findings in terms of underlying physiology'],
+    competencyTags: ['pathophysiology', 'clinical-judgment', 'assessment'],
+    status: 'draft',
+  },
+  {
+    id: 'NV-L02-032',
+    levelId: 'L02',
+    level: 2,
+    levelName: 'Human Anatomy, Physiology & Homeostasis',
+    domainIds: ['C36', 'C05'],
+    title: 'Anatomy and Physiology Review, Exam Preparation and Safety Synthesis',
+    summary: 'This lesson consolidates anatomy and physiology with system-by-system recall, labelled-structure practice and the safety implications of anatomical variation. Learners identify their weakest systems and target them before the level exam.',
+    estimatedMinutes: 20,
+    difficulty: 'intermediate',
+    learningObjectives: ['Recall the structure and function of each major body system', 'Link anatomical variation to patient safety risks', 'Use a structured plan to revise weak systems before the exam'],
+    competencyTags: ['pathophysiology', 'patient-safety', 'critical-thinking'],
     status: 'draft',
   },
 ];

@@ -1,13 +1,11 @@
 // NurseVerse V3 — curriculum index (Master Command Stage A).
 //
 // Aggregates the 18 per-level metadata files into one index:
-// 18 levels, 36 domains, 680 lesson records (status 'draft').
-// ⚠️ The Master Command text claims 718 lessons, but its own §3 table
-// sums to 680 — see levels.ts for the verified discrepancy. The index
-// follows the per-level table exactly; the 38-lesson gap needs a product
-// decision, not a silent fix.
-// This is an INDEX, not content: full lesson content is written in
-// Stage C, in batches, against the stable NV-Lxx-yyy ids here.
+// 18 levels, 36 domains, 718 lesson records (status 'draft').
+// ✅ 718 total reached 2026-12-03 by owner decision: the §3 table summed
+// to 680, so أحمد approved +38 lessons (+2 per level, +2 extra for L14)
+// — see levels.ts. This is an INDEX, not content: full lesson content is
+// written in Stage C, in batches, against the stable NV-Lxx-yyy ids here.
 // Never renumber ids — later stages reference them.
 import type { CurriculumLesson } from '../types';
 import { CONTENT_DOMAINS } from './domains';

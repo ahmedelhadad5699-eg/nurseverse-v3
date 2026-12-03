@@ -1,5 +1,5 @@
 // NurseVerse V3 — Level 12 curriculum index (Phase A, metadata only).
-// Mental Health & Psychiatric Nursing — 38 lessons.
+// Mental Health & Psychiatric Nursing — 40 lessons (38 in §3 + 2 added 2026-12-03 by owner decision).
 // Full lesson content arrives with Stage C; these records stay 'draft'.
 import type { CurriculumLesson } from '../types';
 
@@ -686,6 +686,34 @@ export const LEVEL_12_LESSONS: CurriculumLesson[] = [
       'Describe community mental health services and their roles',
     ],
     competencyTags: ['patient-education', 'health-promotion', 'teamwork'],
+    status: 'draft',
+  },
+  {
+    id: 'NV-L12-039',
+    levelId: 'L12',
+    level: 12,
+    levelName: 'Mental Health & Psychiatric Nursing',
+    domainIds: ['C35', 'C22'],
+    title: 'Clinical Integration and Case Synthesis in Mental Health Nursing',
+    summary: 'Mental health care weaves together assessment, therapeutic communication and risk management, and this lesson follows cases where all three shift at once. Learners practise building trust, judging risk and choosing interventions that preserve dignity and safety.',
+    estimatedMinutes: 20,
+    difficulty: 'advanced',
+    learningObjectives: ['Integrate mental state assessment with risk judgement', 'Choose therapeutic communication strategies for a complex case', 'Balance dignity, autonomy and safety in mental health care'],
+    competencyTags: ['communication', 'clinical-judgment', 'ethics'],
+    status: 'draft',
+  },
+  {
+    id: 'NV-L12-040',
+    levelId: 'L12',
+    level: 12,
+    levelName: 'Mental Health & Psychiatric Nursing',
+    domainIds: ['C36', 'C22'],
+    title: 'Mental Health Review, Exam Preparation and Safety Synthesis',
+    summary: 'This lesson reviews mental health nursing with a focus on disorders, treatments, legal frameworks and the safety checks around risk. Learners rehearse recognising escalation and responding in the way that protects patients and staff.',
+    estimatedMinutes: 20,
+    difficulty: 'advanced',
+    learningObjectives: ['Recall the features and treatments of major mental health conditions', 'Apply risk assessment to mental health scenarios', 'Recognise legal and ethical duties in psychiatric care'],
+    competencyTags: ['patient-safety', 'ethics', 'clinical-judgment'],
     status: 'draft',
   },
 ];

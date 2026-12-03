@@ -1,6 +1,6 @@
 // NurseVerse V3 — Level 03 curriculum index (Phase A, metadata only).
 // Full lesson content arrives in Stage C. Titles and counts are verbatim
-// from Master Command §3: 34 lessons.
+// from Master Command §3: 34 lessons, plus 2 added 2026-12-03 by owner decision (36 lessons).
 import type { CurriculumLesson } from '../types';
 
 export const LEVEL_03_LESSONS: CurriculumLesson[] = [
@@ -478,6 +478,34 @@ export const LEVEL_03_LESSONS: CurriculumLesson[] = [
     difficulty: 'intermediate',
     learningObjectives: ['Distinguish primary from secondary immunodeficiency', 'Describe common autoimmune disorders and their mechanisms', 'Explain the nursing care of patients with immune disorders'],
     competencyTags: ['pathophysiology', 'assessment', 'patient-education'],
+    status: 'draft',
+  },
+  {
+    id: 'NV-L03-035',
+    levelId: 'L03',
+    level: 3,
+    levelName: 'Microbiology, Infection Prevention & Immunology',
+    domainIds: ['C35', 'C06'],
+    title: 'Clinical Integration and Case Synthesis in Microbiology and Infection Prevention',
+    summary: 'A single infection can involve the pathogen, the host, the environment and the chain of transmission all at once. This lesson works through outbreak-style cases that connect microbiology, immunity and infection control decisions.',
+    estimatedMinutes: 20,
+    difficulty: 'intermediate',
+    learningObjectives: ['Connect pathogen characteristics to transmission routes and control measures', 'Analyse an outbreak scenario using the chain of infection', 'Select isolation and protective measures for a presented case'],
+    competencyTags: ['infection-control', 'clinical-judgment', 'patient-safety'],
+    status: 'draft',
+  },
+  {
+    id: 'NV-L03-036',
+    levelId: 'L03',
+    level: 3,
+    levelName: 'Microbiology, Infection Prevention & Immunology',
+    domainIds: ['C36', 'C07'],
+    title: 'Microbiology and Immunology Review, Exam Preparation and Safety Synthesis',
+    summary: 'This lesson reviews microbes, immunity and infection prevention with a focus on the questions examiners repeat and the errors that cause real harm. Learners practise classifying organisms, recalling vaccine principles and choosing the right precautions.',
+    estimatedMinutes: 20,
+    difficulty: 'intermediate',
+    learningObjectives: ['Classify common pathogens and recall their key features', 'Explain innate and adaptive immunity in clinical terms', 'Choose correct infection prevention precautions for examination scenarios'],
+    competencyTags: ['infection-control', 'critical-thinking', 'evidence-based-practice'],
     status: 'draft',
   },
 ];

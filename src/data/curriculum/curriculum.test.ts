@@ -3,20 +3,17 @@
  *
  * Verifies the §3 / §4 / §21 acceptance rules for the index:
  *  - exactly 18 levels with the exact §3 titles and lesson counts
- *    (per-level table total 680 — see the discrepancy note below)
+ *    (§3 table counts + the owner-approved +38 of 2026-12-03 = 718 total)
  *  - exactly 36 domains C01–C36
- *  - exactly 680 lesson records, stable NV-Lxx-yyy ids, sequential per level
+ *  - exactly 718 lesson records, stable NV-Lxx-yyy ids, sequential per level
  *  - no duplicate ids, no orphaned domain ids, every domain has a primary lesson
  *  - every lesson: valid level, 2-sentence summary, 2–4 objectives, valid
  *    difficulty/tags, status 'draft', real (non-filler) title
  *
- * ⚠️ 718 vs 680 DISCREPANCY: the Master Command text says "718 lessons"
- * and its TOTAL row says 718, but the §3 per-level numbers sum to 680
- * (verified by parsing the table: 28+30+34+40+42+40+40+42+42+40+38+38+
- * 38+44+38+38+34+34 = 680). This suite asserts the TABLE (680) because
- * the per-level counts are the verifiable figures, and §3 forbids changing
- * the total without an explicit product decision. The 38-lesson gap is
- * flagged in docs/GAP-ANALYSIS-MASTER-COMMAND.md for أحمد to decide.
+ * ✅ 718 vs 680 RESOLVED 2026-12-03 by owner decision (أحمد): the Master
+ * Command text says "718 lessons" but the §3 per-level numbers summed to
+ * 680. أحمد decided to ADD 38 lessons: +2 per level (36) + 2 extra for
+ * L14 (48). This suite asserts the resolved counts (718 total).
  */
 import {
   CONTENT_DOMAINS,
@@ -31,24 +28,24 @@ import {
 import { DOMAIN_IDS } from './domains';
 
 const SECTION_3_TABLE: { id: string; number: number; title: string; lessonCount: number }[] = [
-  { id: 'L01', number: 1, title: 'Nursing Foundations & Professional Identity', lessonCount: 28 },
-  { id: 'L02', number: 2, title: 'Human Anatomy, Physiology & Homeostasis', lessonCount: 30 },
-  { id: 'L03', number: 3, title: 'Microbiology, Infection Prevention & Immunology', lessonCount: 34 },
-  { id: 'L04', number: 4, title: 'Health Assessment & Clinical Reasoning', lessonCount: 40 },
-  { id: 'L05', number: 5, title: 'Fundamentals of Nursing Practice', lessonCount: 42 },
-  { id: 'L06', number: 6, title: 'Pharmacology & Medication Safety', lessonCount: 40 },
-  { id: 'L07', number: 7, title: 'Nutrition, Hydration & Elimination', lessonCount: 40 },
-  { id: 'L08', number: 8, title: 'Adult Health Nursing I', lessonCount: 42 },
-  { id: 'L09', number: 9, title: 'Adult Health Nursing II', lessonCount: 42 },
-  { id: 'L10', number: 10, title: 'Maternal, Newborn & Reproductive Health', lessonCount: 40 },
-  { id: 'L11', number: 11, title: 'Pediatric & Adolescent Nursing', lessonCount: 38 },
-  { id: 'L12', number: 12, title: 'Mental Health & Psychiatric Nursing', lessonCount: 38 },
-  { id: 'L13', number: 13, title: 'Community, Public Health & Population Nursing', lessonCount: 38 },
-  { id: 'L14', number: 14, title: 'Emergency, Trauma & Critical Care', lessonCount: 44 },
-  { id: 'L15', number: 15, title: 'Perioperative, Oncology, Palliative & Rehabilitation Nursing', lessonCount: 38 },
-  { id: 'L16', number: 16, title: 'Leadership, Management, Quality & Patient Safety', lessonCount: 38 },
-  { id: 'L17', number: 17, title: 'Evidence-Based Practice, Research, Informatics & Education', lessonCount: 34 },
-  { id: 'L18', number: 18, title: 'Advanced, Global & Professional Nursing Practice', lessonCount: 34 },
+  { id: 'L01', number: 1, title: 'Nursing Foundations & Professional Identity', lessonCount: 30 },
+  { id: 'L02', number: 2, title: 'Human Anatomy, Physiology & Homeostasis', lessonCount: 32 },
+  { id: 'L03', number: 3, title: 'Microbiology, Infection Prevention & Immunology', lessonCount: 36 },
+  { id: 'L04', number: 4, title: 'Health Assessment & Clinical Reasoning', lessonCount: 42 },
+  { id: 'L05', number: 5, title: 'Fundamentals of Nursing Practice', lessonCount: 44 },
+  { id: 'L06', number: 6, title: 'Pharmacology & Medication Safety', lessonCount: 42 },
+  { id: 'L07', number: 7, title: 'Nutrition, Hydration & Elimination', lessonCount: 42 },
+  { id: 'L08', number: 8, title: 'Adult Health Nursing I', lessonCount: 44 },
+  { id: 'L09', number: 9, title: 'Adult Health Nursing II', lessonCount: 44 },
+  { id: 'L10', number: 10, title: 'Maternal, Newborn & Reproductive Health', lessonCount: 42 },
+  { id: 'L11', number: 11, title: 'Pediatric & Adolescent Nursing', lessonCount: 40 },
+  { id: 'L12', number: 12, title: 'Mental Health & Psychiatric Nursing', lessonCount: 40 },
+  { id: 'L13', number: 13, title: 'Community, Public Health & Population Nursing', lessonCount: 40 },
+  { id: 'L14', number: 14, title: 'Emergency, Trauma & Critical Care', lessonCount: 48 },
+  { id: 'L15', number: 15, title: 'Perioperative, Oncology, Palliative & Rehabilitation Nursing', lessonCount: 40 },
+  { id: 'L16', number: 16, title: 'Leadership, Management, Quality & Patient Safety', lessonCount: 40 },
+  { id: 'L17', number: 17, title: 'Evidence-Based Practice, Research, Informatics & Education', lessonCount: 36 },
+  { id: 'L18', number: 18, title: 'Advanced, Global & Professional Nursing Practice', lessonCount: 36 },
 ];
 
 const SECTION_4_NAMES: Record<string, string> = {
@@ -134,9 +131,9 @@ describe('CURRICULUM LEVELS — exactly 18, §3 titles and counts', () => {
     }
   });
 
-  it('totals exactly 680 lessons — the sum of the §3 per-level table (see 718-vs-680 note above)', () => {
-    expect(TOTAL_CURRICULUM_LESSONS).toBe(680);
-    expect(SECTION_3_TABLE.reduce((n, l) => n + l.lessonCount, 0)).toBe(680);
+  it('totals exactly 718 lessons — §3 table + owner-approved +38 (2026-12-03)', () => {
+    expect(TOTAL_CURRICULUM_LESSONS).toBe(718);
+    expect(SECTION_3_TABLE.reduce((n, l) => n + l.lessonCount, 0)).toBe(718);
   });
 });
 
@@ -158,9 +155,9 @@ describe('CONTENT DOMAINS — exactly 36, C01–C36, §4 names', () => {
   });
 });
 
-describe('CURRICULUM LESSONS — exactly 680, stable ids, per-level counts', () => {
-  it('has exactly 680 lesson records', () => {
-    expect(CURRICULUM_LESSONS).toHaveLength(680);
+describe('CURRICULUM LESSONS — exactly 718, stable ids, per-level counts', () => {
+  it('has exactly 718 lesson records', () => {
+    expect(CURRICULUM_LESSONS).toHaveLength(718);
   });
 
   it('per-level counts match the §3 table exactly', () => {
@@ -251,9 +248,10 @@ describe('CURRICULUM LESSONS — exactly 680, stable ids, per-level counts', () 
 
   it('index helpers resolve lessons by id, level and domain', () => {
     expect(getCurriculumLessonById('NV-L01-001')?.levelId).toBe('L01');
-    expect(getCurriculumLessonById('NV-L18-034')?.levelId).toBe('L18');
+    expect(getCurriculumLessonById('NV-L18-036')?.levelId).toBe('L18');
+    expect(getCurriculumLessonById('NV-L14-048')?.levelId).toBe('L14');
     expect(getCurriculumLessonById('NV-L99-999')).toBeUndefined();
-    expect(curriculumLessonsByLevel(14)).toHaveLength(44);
+    expect(curriculumLessonsByLevel(14)).toHaveLength(48);
     expect(curriculumLessonsByDomain('C24').length).toBeGreaterThan(0);
   });
 });
