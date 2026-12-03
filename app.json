@@ -8,6 +8,7 @@
     "userInterfaceStyle": "dark",
     "ios": { "supportsTablet": true, "bundleIdentifier": "com.nurseverse.v3" },
     "android": { "package": "com.nurseverse.v3", "adaptiveIcon": { "backgroundColor": "#04101F" } },
-    "web": { "bundler": "metro", "output": "single" }
+    "web": { "bundler": "metro", "output": "single" },
+    "experiments": { "baseUrl": "/nurseverse-v3" }
   }
 }
