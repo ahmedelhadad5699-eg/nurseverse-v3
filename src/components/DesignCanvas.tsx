@@ -1,5 +1,5 @@
 import React, { createContext, useContext } from 'react';
-import { Image, ImageSourcePropType, ScrollView, View, ViewStyle, useWindowDimensions } from 'react-native';
+import { Image, ImageSourcePropType, ScrollView, Text, TextInput, TouchableOpacity, View, ViewStyle, useWindowDimensions } from 'react-native';
 
 /**
  * Pixel-faithful layout helper. Screens are laid out in the coordinate
@@ -78,5 +78,104 @@ export function Box({ x, y, w, h, style, children }: BoxProps) {
     >
       {children}
     </View>
+  );
+}
+
+interface DTextProps {
+  x: number;
+  y: number;
+  w?: number;
+  size: number;
+  color?: string;
+  weight?: '400' | '500' | '600' | '700' | '800';
+  align?: 'left' | 'center' | 'right';
+  lh?: number;
+  ls?: number;
+  children: React.ReactNode;
+}
+
+/** Text placed at design coordinates; size, line height and spacing are design px. */
+export function DText({ x, y, w, size, color = '#FFFFFF', weight = '400', align = 'left', lh, ls, children }: DTextProps) {
+  const { u } = useDesign();
+  return (
+    <Box x={x} y={y} w={w}>
+      <Text
+        style={{
+          color,
+          fontSize: u(size),
+          fontWeight: weight,
+          textAlign: align,
+          lineHeight: lh ? u(lh) : undefined,
+          letterSpacing: ls ? u(ls) : undefined,
+        }}
+      >
+        {children}
+      </Text>
+    </Box>
+  );
+}
+
+interface DInputProps {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+  size: number;
+  value: string;
+  onChangeText: (v: string) => void;
+  placeholder: string;
+  secure?: boolean;
+  keyboardType?: 'default' | 'email-address' | 'numeric';
+  autoCapitalize?: 'none' | 'words' | 'sentences';
+  onSubmitEditing?: () => void;
+  placeholderColor?: string;
+}
+
+/** Transparent text field over the artwork. */
+export function DInput({ x, y, w, h, size, value, onChangeText, placeholder, secure, keyboardType, autoCapitalize = 'none', onSubmitEditing, placeholderColor = '#A9C3E0' }: DInputProps) {
+  const { u } = useDesign();
+  return (
+    <Box x={x} y={y} w={w} h={h}>
+      <TextInput
+        value={value}
+        onChangeText={onChangeText}
+        placeholder={placeholder}
+        placeholderTextColor={placeholderColor}
+        secureTextEntry={secure}
+        keyboardType={keyboardType}
+        autoCapitalize={autoCapitalize}
+        autoCorrect={false}
+        onSubmitEditing={onSubmitEditing}
+        accessibilityLabel={placeholder}
+        style={
+          {
+            flex: 1,
+            color: '#F2F8FF',
+            fontSize: u(size),
+            paddingVertical: 0,
+            paddingHorizontal: 0,
+            outlineStyle: 'none',
+          } as never
+        }
+      />
+    </Box>
+  );
+}
+
+interface HitProps {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+  onPress: () => void;
+  label: string;
+}
+
+/** Invisible touch target over artwork. */
+export function Hit({ x, y, w, h, onPress, label }: HitProps) {
+  return (
+    <Box x={x} y={y} w={w} h={h}>
+      <TouchableOpacity style={{ flex: 1 }} onPress={onPress} accessibilityRole="button" accessibilityLabel={label} />
+    </Box>
   );
 }

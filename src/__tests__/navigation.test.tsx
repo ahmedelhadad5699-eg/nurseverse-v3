@@ -62,8 +62,8 @@ describe('AppNavigator', () => {
     expect(renderer).not.toBeNull();
     expect(renderer!.toJSON()).not.toBeNull();
     const texts = allRenderedText(renderer!.root);
-    expect(texts).toContain('NurseVerse V3');
-    expect(texts).toContain('Get Started →');
+    expect(texts).toContain('Welcome to');
+    expect(texts).toContain('Get Started');
     expect(texts).toContain('I Already Have an Account');
     TestRenderer.act(() => {
       renderer!.unmount();
