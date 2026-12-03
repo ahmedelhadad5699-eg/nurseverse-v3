@@ -73,7 +73,7 @@ function formatDate(iso: string): string {
  * - Personal Information shows "Not provided" for anything you did
  *   not enter (phone, date of birth, gender, country) — never filler.
  */
-export default function ProfileScreen({ navigation }: ProfileScreenProps) {
+export function ProfileDetail({ navigation }: ProfileScreenProps) {
   const { profile, signedIn, signOut, clearProfile, updateProfile } = useProfileOptional();
   const progress = useProgressOptional();
   const {
@@ -826,3 +826,188 @@ const styles = StyleSheet.create({
     fontWeight: '700',
   },
 });
+
+// ---------------------------------------------------------------------------
+// Design view (design_18). Real data only; the old screen is ProfileDetail,
+// opened by "Edit Profile". Honest differences vs the mockup: no photo or
+// quote (initials circle), "XP" is lessons done, ratings/certificates become
+// quiz average and badges earned, skills are real study metrics, and the
+// activity list is the real local activity (or an empty-state line).
+// ---------------------------------------------------------------------------
+import DesignCanvas, { Box, DText, Hit } from '../components/DesignCanvas';
+import DesignShell from '../components/DesignShell';
+
+const K = 1.0554;
+const CYN = '#19E6F4';
+const SHELL_18 = {
+  items: [152, 190, 229, 268, 307, 347, 388, 428, 468, 509, 550, 592, 632, 682].map((y, i) => ({
+    y: Math.round(y * K),
+    ...([{ tab: 'Home' }, { tab: 'Learn' }, { stack: 'Specialties' }, { tab: 'Quizzes' }, { stack: 'ClinicalCases' },
+      { stack: 'SimulationLab' }, { stack: 'Store' }, { stack: 'Forum' }, { stack: 'DoctorChannels' }, { stack: 'Community' },
+      { stack: 'Library' }, { stack: 'Messages' }, { stack: 'Notifications' }, { stack: 'Settings' }][i] as object),
+  })),
+  tabs: [
+    { x: 237, tab: 'Home', label: 'Home' }, { x: 345, tab: 'Learn', label: 'Learn' }, { x: 444, stack: 'Store', label: 'Store' },
+    { x: 539, stack: 'Forum', label: 'Forum' }, { x: 641, stack: 'Community', label: 'Community' }, { x: 737, tab: 'More', label: 'More' },
+  ],
+  sidebarW: 177, itemH: 41, badgeX: 152, badgeYs: [Math.round(592 * K), Math.round(632 * K)], badgeR: 13,
+  user: { nameX: 70, nameY: 905, roleY: 921, avatarX: 41, avatarY: 910, w: 100, cardY: 886, cardH: 57, size: 11 },
+  logoutY: 971, tabY: 1504, tabH: 90, current: 'Settings',
+};
+const kx = (n: number) => n * K;
+
+export default function ProfileScreen({ navigation }: ProfileScreenProps) {
+  const { profile } = useProfileOptional();
+  const progress = useProgressOptional();
+  const [detail, setDetail] = useState(false);
+  const { completedLessonIds, quizBestScores, quizAttempts, flashcardMastery, activityDays, cardReviews } = progress;
+  const today = dayString(new Date());
+  const streak = computeStreak(activityDays, today);
+  const total = ALL_LESSONS.length;
+  const done = completedLessonIds.size;
+  const overall = overallProgress({
+    completedLessonIds: Array.from(completedLessonIds), totalLessons: total, quizBestScores, flashcardMastery, activityDays,
+  });
+  const next = ALL_LESSONS.find((l) => !completedLessonIds.has(l.id));
+  const level = next ? next.level : 5;
+  const levelName = next ? next.levelName : 'All levels complete';
+  const scores = Object.values(quizBestScores);
+  const avgQuiz = scores.length ? Math.round(scores.reduce((s, x) => s + x, 0) / scores.length) : 0;
+  const passed = Object.values(quizAttempts).filter((a) => a.pct >= 70).length;
+  const known = Object.values(flashcardMastery).reduce((s, m) => s + m.known, 0);
+  const cards = Object.values(flashcardMastery).reduce((s, m) => s + m.total, 0);
+  const reviewed = Object.keys(cardReviews).length;
+  const ach = computeAchievements({ completedLessonCount: done, streak, quizBestScores, knownCards: known, reviewedCards: reviewed });
+  const earned = ach.filter((a) => a.completed).length;
+  const pct = (a: number, b: number) => (b > 0 ? Math.min(100, Math.round((a / b) * 100)) : 0);
+  const acts = useMemo(() => {
+    const rows: { t: string; d: string; w: string }[] = [];
+    const at = Object.values(quizAttempts).sort((a, b) => b.dateISO.localeCompare(a.dateISO));
+    for (const a of at.slice(0, 3)) {
+      const set = ALL_QUIZ_SETS.find((s) => s.id === a.setId);
+      rows.push({ t: `Scored ${a.pct}% in Quiz: ${set ? set.title : a.setId}`, d: `${a.score}/${a.total} correct`, w: formatDate(a.dateISO) });
+    }
+    if (done > 0) rows.push({ t: `Completed ${done} lesson${done === 1 ? '' : 's'}`, d: `${done} of ${total} lessons done`, w: 'To date' });
+    if (profile) rows.push({ t: 'Profile created on this device', d: 'Local-only profile, no account, no cloud', w: formatDate(profile.createdAtISO) });
+    return rows.slice(0, 5);
+  }, [quizAttempts, done, total, profile]);
+
+  if (detail) {
+    return (
+      <View style={{ flex: 1, backgroundColor: COLORS.background }}>
+        <TouchableOpacity onPress={() => setDetail(false)} accessibilityLabel="Back to Profile" style={{ padding: SPACING.md }}>
+          <Text style={{ color: COLORS.cyan, fontSize: FONT_SIZE.md }}>‹ Profile</Text>
+        </TouchableOpacity>
+        <ProfileDetail navigation={navigation} />
+      </View>
+    );
+  }
+  const name = profile?.name ?? 'Guest';
+  const a = profile?.academic ?? {};
+  const roleLabel = ROLES.find((r) => r.id === profile?.role)?.title ?? 'Local profile';
+  const dash = (s?: string) => (s && s.trim() ? s : '—');
+  const info: [number, number, string, string][] = [
+    [237, 388, 'Full Name', name], [237, 471, 'Phone', dash(profile?.phone)],
+    [237, 430, 'Email', dash(profile?.email)], [237, 513, 'Date of Birth', dash(profile?.dateOfBirth)],
+    [522, 388, 'Gender', dash(profile?.gender)], [522, 430, 'Nationality', dash(profile?.country)],
+    [522, 471, 'Current Level', `Level ${level} - ${levelName}`],
+    [522, 513, 'Enrollment Date', profile ? formatDate(profile.createdAtISO) : '—'],
+  ];
+  const tiles: [number, number, string, string][] = [
+    [244, 274, String(done), 'Lessons Done'], [399, 274, String(earned), 'Badges Earned'],
+    [527, 274, scores.length ? `${avgQuiz}%` : '—', 'Avg Quiz Score'], [670, 274, String(streak), 'Day Streak'],
+  ];
+  const skills: [number, number, string, number, string][] = [
+    [236, 824, 'Lessons Completed', pct(done, total), `${pct(done, total)}%`],
+    [236, 870, 'Quizzes Passed', pct(passed, Math.max(1, Object.keys(quizAttempts).length)), `${passed}`],
+    [236, 917, 'Overall Progress', overall, `${overall}%`],
+    [522, 824, 'Quiz Average', avgQuiz, scores.length ? `${avgQuiz}%` : '—'],
+    [522, 870, 'Flashcards Known', pct(known, cards), `${pct(known, cards)}%`],
+    [522, 917, 'Study Streak', pct(streak, 30), `${streak}d`],
+  ];
+  const tileX = [197, 300, 412, 523, 635];
+  const act = (o: string) => navigation?.navigate(o as never);
+  return (
+    <DesignCanvas bg={require('../../assets/design/bg-profile.jpg')} designW={800} designH={1600}>
+      <DesignShell navigation={navigation as never} cfg={SHELL_18 as never} />
+      <Hit x={kx(630)} y={kx(25)} w={kx(106)} h={kx(32)} onPress={() => setDetail(true)} label="Edit Profile" />
+      <Hit x={kx(185)} y={kx(25)} w={kx(50)} h={kx(34)} onPress={() => act('Settings')} label="Menu" />
+      <Box x={kx(197)} y={kx(98)} w={kx(112)} h={kx(112)} style={{ borderRadius: 999, borderWidth: 3, borderColor: CYN, backgroundColor: '#0B3556', alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ color: '#fff', fontSize: 34, fontWeight: '700' }}>{initials(name)}</Text>
+      </Box>
+      <DText x={kx(333)} y={kx(98)} w={kx(210)} size={kx(21)} weight="700">{name}</DText>
+      <DText x={kx(333)} y={kx(125)} w={kx(210)} size={kx(13)} color="#BBD3EA">{roleLabel}</DText>
+      <DText x={kx(333)} y={kx(149)} w={kx(210)} size={kx(12)}>{dash(a.institution)}</DText>
+      <DText x={kx(333)} y={kx(175)} w={kx(210)} size={kx(12)}>{dash(profile?.country)}</DText>
+      <DText x={kx(600)} y={kx(117)} w={kx(120)} size={kx(15)} weight="600">{`Level ${level}`}</DText>
+      <DText x={kx(600)} y={kx(138)} w={kx(120)} size={kx(11)} color="#BBD3EA">{levelName.length > 22 ? `${levelName.slice(0, 21)}…` : levelName}</DText>
+      <Box x={kx(558)} y={kx(164)} w={kx(120)} h={kx(8)} style={{ borderRadius: 99, backgroundColor: 'rgba(30,110,150,0.5)', overflow: 'hidden' }}>
+        <View style={{ width: `${overall}%`, height: '100%', backgroundColor: CYN }} />
+      </Box>
+      <DText x={kx(670)} y={kx(156)} w={kx(56)} size={kx(14)} weight="600" align="right">{`${overall}%`}</DText>
+      <DText x={kx(558)} y={kx(182)} w={kx(168)} size={kx(10.5)} align="right" color="#D7E8F7">{`${done} / ${total} lessons`}</DText>
+      {tiles.map(([x, y, v, l]) => (
+        <React.Fragment key={l}>
+          <DText x={kx(x)} y={kx(y - 10)} w={kx(70)} size={kx(18)} weight="600">{v}</DText>
+          <DText x={kx(x)} y={kx(y + 14)} w={kx(80)} size={kx(10.5)} color="#D7E8F7">{l}</DText>
+        </React.Fragment>
+      ))}
+      {info.map(([x, y, l, v]) => (
+        <React.Fragment key={l}>
+          <DText x={kx(x)} y={kx(y - 11)} w={kx(210)} size={kx(10.5)} color="#9FB4CC">{l}</DText>
+          <DText x={kx(x)} y={kx(y + 6)} w={kx(210)} size={kx(11.5)}>{v.length > 30 ? `${v.slice(0, 29)}…` : v}</DText>
+        </React.Fragment>
+      ))}
+      {tileX.map((x, i) => {
+        const g = ach[i];
+        if (!g) return null;
+        return (
+          <React.Fragment key={g.id}>
+            <DText x={kx(x)} y={kx(680)} w={kx(98)} size={kx(11.5)} weight="600" align="center">{g.title.length > 16 ? `${g.title.slice(0, 15)}…` : g.title}</DText>
+            <DText x={kx(x)} y={kx(699)} w={kx(98)} size={kx(9)} color="#BBD3EA" align="center">{g.description.length > 28 ? `${g.description.slice(0, 27)}…` : g.description}</DText>
+            {g.completed ? (
+              <DText x={kx(x)} y={kx(722)} w={kx(98)} size={kx(10.5)} color="#22E6B0" align="center">✔ Completed</DText>
+            ) : (
+              <>
+                <Box x={kx(x + 8)} y={kx(731)} w={kx(60)} h={kx(5)} style={{ borderRadius: 9, backgroundColor: 'rgba(30,110,150,0.5)', overflow: 'hidden' }}>
+                  <View style={{ width: `${pct(g.progress, g.total)}%`, height: '100%', backgroundColor: CYN }} />
+                </Box>
+                <DText x={kx(x + 72)} y={kx(725)} w={kx(30)} size={kx(9)} color="#BBD3EA">{`${g.progress}/${g.total}`}</DText>
+              </>
+            )}
+          </React.Fragment>
+        );
+      })}
+      {skills.map(([x, y, l, p, t]) => (
+        <React.Fragment key={l}>
+          <DText x={kx(x + 3)} y={kx(y - 8)} w={kx(150)} size={kx(11)}>{l}</DText>
+          <DText x={kx(x + 150)} y={kx(y - 8)} w={kx(52)} size={kx(11)} align="right">{t}</DText>
+          <Box x={kx(x + 3)} y={kx(y + 10)} w={kx(199)} h={kx(6)} style={{ borderRadius: 9, backgroundColor: 'rgba(30,110,150,0.5)', overflow: 'hidden' }}>
+            <View style={{ width: `${p}%`, height: '100%', backgroundColor: CYN }} />
+          </Box>
+        </React.Fragment>
+      ))}
+      <Box x={kx(206)} y={kx(1015)} w={kx(86)} h={kx(86)} style={{ borderRadius: 999, borderWidth: 7, borderColor: 'rgba(30,110,150,0.5)', alignItems: 'center', justifyContent: 'center' }}>
+        <Box x={-7} y={-7} w={kx(86)} h={kx(86)} style={{ borderRadius: 999, borderWidth: 7, borderColor: overall > 0 ? CYN : 'transparent', borderRightColor: overall > 25 ? CYN : 'transparent', borderBottomColor: overall > 50 ? CYN : 'transparent', borderLeftColor: overall > 75 ? CYN : 'transparent', transform: [{ rotate: '-45deg' }] }} />
+        <Text style={{ color: '#fff', fontSize: 17, fontWeight: '600' }}>{`${overall}%`}</Text>
+      </Box>
+      {([
+        [1033, `${done} / ${total}`, 'Lessons Completed'], [1059, `${passed}`, 'Quizzes Passed'], [1086, `${known} / ${cards}`, 'Flashcards Known'],
+      ] as [number, string, string][]).map(([y, v, l]) => (
+        <React.Fragment key={l}>
+          <DText x={kx(348)} y={kx(y - 8)} w={kx(120)} size={kx(11)}>{l}</DText>
+          <DText x={kx(430)} y={kx(y - 8)} w={kx(92)} size={kx(11)} align="right">{v}</DText>
+        </React.Fragment>
+      ))}
+      <DText x={kx(627)} y={kx(1039)} w={kx(80)} size={kx(10.5)} color="#D7E8F7">Study Days</DText>
+      <DText x={kx(627)} y={kx(1057)} w={kx(80)} size={kx(18)} weight="600">{String(Object.keys(activityDays).length)}</DText>
+      {(acts.length ? acts : [{ t: 'No activity yet', d: 'Finish a lesson or a quiz and it shows up here', w: '' }]).map((r, i) => (
+        <React.Fragment key={`${r.t}-${i}`}>
+          <DText x={kx(252)} y={kx(1183 + i * 48.5 - 16)} w={kx(380)} size={kx(11)} weight="500">{r.t.length > 46 ? `${r.t.slice(0, 45)}…` : r.t}</DText>
+          <DText x={kx(252)} y={kx(1183 + i * 48.5 + 2)} w={kx(380)} size={kx(9.5)} color="#9FB4CC">{r.d}</DText>
+          <DText x={kx(600)} y={kx(1183 + i * 48.5 - 9)} w={kx(100)} size={kx(9.5)} align="right" color="#D7E8F7">{r.w}</DText>
+        </React.Fragment>
+      ))}
+    </DesignCanvas>
+  );
+}
