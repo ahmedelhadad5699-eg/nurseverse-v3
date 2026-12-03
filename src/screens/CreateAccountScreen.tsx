@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import {
+  Image,
   ScrollView,
   StyleSheet,
   Text,
@@ -7,6 +8,7 @@ import {
   TouchableOpacity,
   View,
 } from 'react-native';
+import { Ionicons } from '@expo/vector-icons';
 import type { AuthNavigation } from '../navigation/authRoutes';
 import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
 import AuthHeader from '../components/AuthHeader';
@@ -25,6 +27,16 @@ import {
 interface CreateAccountScreenProps {
   navigation?: AuthNavigation;
 }
+
+type IconName = React.ComponentProps<typeof Ionicons>['name'];
+
+const ROLE_ICONS: Record<string, IconName> = {
+  'Nursing Student': 'school-outline',
+  Nurse: 'medkit-outline',
+  'Teaching Assistant': 'easel-outline',
+  'College Lecturer': 'briefcase-outline',
+  Other: 'ellipse-outline',
+};
 
 const STEPS = [
   { label: 'Personal Info' },
@@ -157,14 +169,14 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
     navigation?.navigate('Main');
   };
 
-  const reviewRows: { label: string; value: string; editStep: number; icon: string }[] = [
-    { label: 'Full Name', value: orDash(name), editStep: 1, icon: '👤' },
-    { label: 'Email Address', value: orDash(email), editStep: 1, icon: '✉️' },
-    { label: 'Phone Number', value: orDash(phone), editStep: 1, icon: '📞' },
-    { label: 'Date of Birth', value: orDash(dateOfBirth), editStep: 1, icon: '📅' },
-    { label: 'Gender', value: orDash(gender), editStep: 1, icon: '⚧' },
-    { label: 'Country', value: orDash(country), editStep: 1, icon: '📍' },
-    { label: 'University / College', value: orDash(institution), editStep: 2, icon: '🏛️' },
+  const reviewRows: { label: string; value: string; editStep: number; icon: IconName }[] = [
+    { label: 'Full Name', value: orDash(name), editStep: 1, icon: 'person-outline' },
+    { label: 'Email Address', value: orDash(email), editStep: 1, icon: 'mail-outline' },
+    { label: 'Phone Number', value: orDash(phone), editStep: 1, icon: 'call-outline' },
+    { label: 'Date of Birth', value: orDash(dateOfBirth), editStep: 1, icon: 'calendar-outline' },
+    { label: 'Gender', value: orDash(gender), editStep: 1, icon: 'male-female-outline' },
+    { label: 'Country', value: orDash(country), editStep: 1, icon: 'location-outline' },
+    { label: 'University / College', value: orDash(institution), editStep: 2, icon: 'library-outline' },
   ];
 
   return (
@@ -489,17 +501,11 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
               >
                 <View style={styles.roleRow}>
                   <View style={styles.roleIcon}>
-                    <Text style={styles.roleIconText}>
-                      {option.id === 'Nursing Student'
-                        ? '✎'
-                        : option.id === 'Nurse'
-                          ? '✚'
-                          : option.id === 'Teaching Assistant'
-                            ? '▤'
-                            : option.id === 'College Lecturer'
-                              ? '◉'
-                              : '○'}
-                    </Text>
+                    <Ionicons
+                      name={ROLE_ICONS[option.id] ?? 'ellipse-outline'}
+                      size={22}
+                      color={COLORS.cyan}
+                    />
                   </View>
                   <View style={styles.roleText}>
                     <Text style={styles.roleTitle}>{option.title}</Text>
@@ -543,21 +549,29 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
 
       {step === 4 ? (
         <>
-          <Text style={styles.stepTitle}>
-            Final Review &{'\n'}
-            <Text style={styles.stepTitleCyan}>Create Account</Text>
-          </Text>
-          <Text style={styles.stepSub}>
-            Please review your information carefully. If everything is correct, click Create
-            Account to complete your registration.
-          </Text>
+          <View style={styles.reviewHero}>
+            <Image
+              source={require('../../assets/hero-account.png')}
+              style={styles.reviewHeroArt}
+              resizeMode="contain"
+              accessibilityIgnoresInvertColors
+            />
+            <Text style={styles.stepTitle}>
+              Final Review &{'\n'}
+              <Text style={styles.stepTitleCyan}>Create Account</Text>
+            </Text>
+            <Text style={styles.stepSub}>
+              Please review your information carefully. If everything is correct, click Create
+              Account to complete your registration.
+            </Text>
+          </View>
 
           <AuthStepper steps={STEPS} current={3} />
 
           <Card style={styles.reviewCard}>
             <View style={styles.reviewHeaderRow}>
               <View style={styles.reviewIconCircle}>
-                <Text style={styles.reviewIcon}>🛡️</Text>
+                <Ionicons name="shield-checkmark-outline" size={20} color={COLORS.cyan} />
               </View>
               <View style={styles.reviewLineText}>
                 <Text style={styles.reviewTitle}>Review Your Information</Text>
@@ -569,7 +583,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
             {reviewRows.map((row) => (
               <View key={row.label} style={styles.reviewLine}>
                 <View style={styles.reviewIconCircle}>
-                  <Text style={styles.reviewIcon}>{row.icon}</Text>
+                  <Ionicons name={row.icon} size={20} color={COLORS.cyan} />
                 </View>
                 <View style={styles.reviewLineText}>
                   <Text style={styles.reviewLabel}>{row.label}</Text>
@@ -579,20 +593,20 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
                   onPress={() => setStep(row.editStep)}
                   accessibilityLabel={`Edit ${row.label}`}
                 >
-                  <Text style={styles.editPencil}>✎</Text>
+                  <Ionicons name="create-outline" size={17} color={COLORS.cyan} />
                 </TouchableOpacity>
               </View>
             ))}
             <View style={styles.reviewLine}>
               <View style={styles.reviewIconCircle}>
-                <Text style={styles.reviewIcon}>🔒</Text>
+                <Ionicons name="lock-closed-outline" size={20} color={COLORS.cyan} />
               </View>
               <View style={styles.reviewLineText}>
                 <Text style={styles.reviewLabel}>Local PIN</Text>
                 <Text style={styles.reviewValue}>Set — stored only on this device</Text>
               </View>
               <TouchableOpacity onPress={() => setStep(1)} accessibilityLabel="Edit local PIN">
-                <Text style={styles.editPencil}>✎</Text>
+                <Ionicons name="create-outline" size={17} color={COLORS.cyan} />
               </TouchableOpacity>
             </View>
           </Card>
@@ -600,7 +614,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
           <Card style={styles.reviewCard}>
             <View style={styles.reviewHeaderRow}>
               <View style={styles.reviewIconCircle}>
-                <Text style={styles.reviewIcon}>🎓</Text>
+                <Ionicons name="school-outline" size={20} color={COLORS.cyan} />
               </View>
               <Text style={styles.reviewTitle}>Your Selected Role</Text>
             </View>
@@ -612,7 +626,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
                 </Text>
               </View>
               <TouchableOpacity onPress={() => setStep(3)} accessibilityLabel="Edit role">
-                <Text style={styles.editPencil}>✎</Text>
+                <Ionicons name="create-outline" size={17} color={COLORS.cyan} />
               </TouchableOpacity>
             </View>
           </Card>
@@ -620,7 +634,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
           <Card style={styles.reviewCard}>
             <View style={styles.reviewHeaderRow}>
               <View style={styles.reviewIconCircle}>
-                <Text style={styles.reviewIcon}>📋</Text>
+                <Ionicons name="clipboard-outline" size={20} color={COLORS.cyan} />
               </View>
               <Text style={styles.reviewTitle}>Academic Information</Text>
             </View>
@@ -630,8 +644,13 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
             <Text style={styles.reviewValue}>
               Student ID: {orDash(studentId)} {'  |  '} Graduation Year: {orDash(graduationYear)}
             </Text>
-            <TouchableOpacity onPress={() => setStep(2)} accessibilityLabel="Edit academic information">
-              <Text style={styles.editPencilRight}>✎ Edit</Text>
+            <TouchableOpacity
+              style={styles.editRowRight}
+              onPress={() => setStep(2)}
+              accessibilityLabel="Edit academic information"
+            >
+              <Ionicons name="create-outline" size={14} color={COLORS.cyan} />
+              <Text style={styles.editPencilRight}> Edit</Text>
             </TouchableOpacity>
           </Card>
 
@@ -701,6 +720,19 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.md,
     lineHeight: 22,
     marginTop: SPACING.xs,
+  },
+  reviewHero: {
+    minHeight: 190,
+    justifyContent: 'center',
+    marginTop: SPACING.sm,
+  },
+  reviewHeroArt: {
+    position: 'absolute',
+    right: -SPACING.lg,
+    top: -20,
+    width: 220,
+    height: 220,
+    opacity: 0.9,
   },
   stepTitle: {
     color: COLORS.text,
@@ -958,6 +990,11 @@ const styles = StyleSheet.create({
   reviewCard: {
     marginTop: SPACING.md,
     borderColor: COLORS.cyan,
+    shadowColor: COLORS.cyan,
+    shadowOffset: { width: 0, height: 0 },
+    shadowOpacity: 0.35,
+    shadowRadius: 14,
+    elevation: 4,
   },
   reviewHeaderRow: {
     flexDirection: 'row',
@@ -1016,6 +1053,12 @@ const styles = StyleSheet.create({
     color: COLORS.cyan,
     fontSize: FONT_SIZE.lg,
     fontWeight: '700',
+  },
+  editRowRight: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    alignSelf: 'flex-end',
+    marginTop: SPACING.sm,
   },
   editPencilRight: {
     color: COLORS.cyan,

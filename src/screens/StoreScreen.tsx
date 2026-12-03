@@ -1,18 +1,21 @@
 import React, { useState } from 'react';
 import { ImageBackground, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { Ionicons } from '@expo/vector-icons';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
 import { STORE_CATEGORIES, STORE_PRODUCTS } from '../data/store';
 
-const CATEGORY_ICONS: Record<string, string> = {
-  'Medical Supplies': '🩺',
-  Scrubs: '🥼',
-  'Lab Coats': '🧥',
-  'Nursing Accessories': '📋',
-  'Health & Wellness': '💊',
-  'Books & Study Tools': '📚',
-  'Personal Care': '🧴',
-  'Clinic Essentials': '🏥',
+type IconName = React.ComponentProps<typeof Ionicons>['name'];
+
+const CATEGORY_ICONS: Record<string, IconName> = {
+  'Medical Supplies': 'medkit-outline',
+  Scrubs: 'shirt-outline',
+  'Lab Coats': 'flask-outline',
+  'Nursing Accessories': 'bag-handle-outline',
+  'Health & Wellness': 'fitness-outline',
+  'Books & Study Tools': 'book-outline',
+  'Personal Care': 'sparkles-outline',
+  'Clinic Essentials': 'bandage-outline',
 };
 import type { StoreProduct } from '../data/types';
 import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
@@ -61,9 +64,13 @@ export default function StoreScreen({ navigation }: StoreScreenProps) {
             {product.descriptionAr ? (
               <Text style={styles.productSubAr}>{product.descriptionAr}</Text>
             ) : null}
-            <Text style={styles.productRating}>
-              ★ {product.rating} ({product.reviews})
-            </Text>
+            <View style={styles.ratingRow}>
+              <Ionicons name="star" size={13} color={COLORS.warning} />
+              <Text style={styles.productRating}>
+                {' '}
+                {product.rating} ({product.reviews})
+              </Text>
+            </View>
             {owned ? <Text style={styles.ownedLabel}>In your library ✓</Text> : null}
           </View>
           <View style={styles.badgeColumn}>
@@ -74,14 +81,11 @@ export default function StoreScreen({ navigation }: StoreScreenProps) {
                 store.isWishlisted(product.id) ? 'Remove from wishlist' : 'Add to wishlist'
               }
             >
-              <Text
-                style={[
-                  styles.wishlistHeart,
-                  store.isWishlisted(product.id) && styles.wishlistHeartActive,
-                ]}
-              >
-                {store.isWishlisted(product.id) ? '♥' : '♡'}
-              </Text>
+              <Ionicons
+                name={store.isWishlisted(product.id) ? 'heart' : 'heart-outline'}
+                size={20}
+                color={store.isWishlisted(product.id) ? COLORS.cyan : COLORS.muted}
+              />
             </TouchableOpacity>
           </View>
         </View>
@@ -268,9 +272,13 @@ export default function StoreScreen({ navigation }: StoreScreenProps) {
           <View style={styles.productTop}>
             <View style={styles.productText}>
               <Text style={styles.productName}>{product.name}</Text>
-              <Text style={styles.productRating}>
-                ★ {product.rating} ({product.reviews})
-              </Text>
+              <View style={styles.ratingRow}>
+                <Ionicons name="star" size={13} color={COLORS.warning} />
+                <Text style={styles.productRating}>
+                  {' '}
+                  {product.rating} ({product.reviews})
+                </Text>
+              </View>
             </View>
             <Text style={styles.discountBadge}>-{discountPct(product)}%</Text>
           </View>
@@ -316,7 +324,7 @@ export default function StoreScreen({ navigation }: StoreScreenProps) {
               accessibilityLabel={`${c} category`}
             >
               <View style={styles.categoryIconWrap}>
-                <Text style={styles.categoryIcon}>{CATEGORY_ICONS[c] ?? '🩺'}</Text>
+                <Ionicons name={CATEGORY_ICONS[c] ?? 'medkit-outline'} size={22} color={COLORS.cyan} />
               </View>
               <Text style={styles.categoryName}>{c}</Text>
               <Text style={styles.categoryArrow}>›</Text>
@@ -579,6 +587,10 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     marginTop: 2,
     textAlign: 'right',
+  },
+  ratingRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
   },
   productRating: {
     color: COLORS.warning,
