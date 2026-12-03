@@ -1,13 +1,23 @@
 import React, { useState } from 'react';
-import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { ImageBackground, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
 import { STORE_CATEGORIES, STORE_PRODUCTS } from '../data/store';
+
+const CATEGORY_ICONS: Record<string, string> = {
+  'Medical Supplies': '🩺',
+  Scrubs: '🥼',
+  'Lab Coats': '🧥',
+  'Nursing Accessories': '📋',
+  'Health & Wellness': '💊',
+  'Books & Study Tools': '📚',
+  'Personal Care': '🧴',
+  'Clinic Essentials': '🏥',
+};
 import type { StoreProduct } from '../data/types';
 import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
 import { useStore, specialOffers, discountPct, type Receipt } from '../state/StoreContext';
 import Card from '../components/Card';
-import Chip from '../components/Chip';
 import EmptyState from '../components/EmptyState';
 import ScreenShell from '../components/ScreenShell';
 import SectionHeader from '../components/SectionHeader';
@@ -117,17 +127,30 @@ export default function StoreScreen({ navigation }: StoreScreenProps) {
       showBack
       onBack={() => navigation?.goBack()}
     >
-      <Card style={styles.heroCard}>
-        <Text style={styles.heroTitle}>
-          Everything You Need for Your <Text style={styles.heroAccent}>Nursing Journey</Text>
-        </Text>
-        <Text style={styles.heroSub}>Medical supplies · Scrubs · Lab coats and more…</Text>
-        <View style={styles.heroPerks}>
-          <Text style={styles.heroPerk}>Saved on this device</Text>
-          <Text style={styles.heroPerk}>No payment</Text>
-          <Text style={styles.heroPerk}>Study reference</Text>
+      <ImageBackground
+        source={require('../../assets/hero-store.png')}
+        style={styles.heroBanner}
+        imageStyle={styles.heroBannerImage}
+      >
+        <View style={styles.heroOverlay}>
+          <Text style={styles.heroTitle}>
+            Everything You Need for Your{'\n'}<Text style={styles.heroAccent}>Nursing Journey</Text>
+          </Text>
+          <Text style={styles.heroSub}>Medical supplies · Scrubs · Lab coats{'\n'}and more…</Text>
+          <TouchableOpacity
+            style={styles.shopNowButton}
+            onPress={() => setCategory('All')}
+            accessibilityLabel="Shop now — browse all products"
+          >
+            <Text style={styles.shopNowText}>Shop Now  →</Text>
+          </TouchableOpacity>
         </View>
-      </Card>
+      </ImageBackground>
+      <View style={styles.heroPerks}>
+        <Text style={styles.heroPerk}>Saved on this device</Text>
+        <Text style={styles.heroPerk}>No payment</Text>
+        <Text style={styles.heroPerk}>Study reference</Text>
+      </View>
 
       <Card style={styles.localNote}>
         <Text style={styles.localNoteText}>
@@ -277,15 +300,36 @@ export default function StoreScreen({ navigation }: StoreScreenProps) {
         wishlistItems.map(renderProduct)
       )}
 
-      <SectionHeader title="Shop by Category" />
-      <View style={styles.chips}>
-        <Chip label="All" selected={category === 'All'} onPress={() => setCategory('All')} />
-        {STORE_CATEGORIES.map((c) => (
-          <Chip key={c} label={c} selected={category === c} onPress={() => setCategory(c)} />
-        ))}
+      <SectionHeader
+        title="Shop by Category"
+        actionLabel={category === 'All' ? undefined : 'View All'}
+        onAction={() => setCategory('All')}
+      />
+      <View style={styles.categoryGrid}>
+        {STORE_CATEGORIES.map((c) => {
+          const selected = category === c;
+          return (
+            <TouchableOpacity
+              key={c}
+              style={[styles.categoryTile, selected && styles.categoryTileSelected]}
+              onPress={() => setCategory(selected ? 'All' : c)}
+              accessibilityLabel={`${c} category`}
+            >
+              <View style={styles.categoryIconWrap}>
+                <Text style={styles.categoryIcon}>{CATEGORY_ICONS[c] ?? '🩺'}</Text>
+              </View>
+              <Text style={styles.categoryName}>{c}</Text>
+              <Text style={styles.categoryArrow}>›</Text>
+            </TouchableOpacity>
+          );
+        })}
       </View>
 
-      <SectionHeader title="Featured Products" />
+      <SectionHeader
+        title="Featured Products"
+        actionLabel={category === 'All' ? undefined : 'View All'}
+        onAction={() => setCategory('All')}
+      />
       {visible.length === 0 ? (
         <Card>
           <Text style={styles.emptyText}>No products in this category yet.</Text>
@@ -324,9 +368,74 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     textDecorationLine: 'line-through',
   },
-  heroCard: {
-    backgroundColor: COLORS.surface2,
+  heroBanner: {
+    borderRadius: 16,
+    overflow: 'hidden',
+    borderWidth: 1,
     borderColor: COLORS.cyan,
+  },
+  heroBannerImage: {
+    resizeMode: 'cover',
+  },
+  heroOverlay: {
+    padding: SPACING.lg,
+    paddingVertical: SPACING.xl,
+    backgroundColor: 'rgba(4, 16, 31, 0.35)',
+  },
+  shopNowButton: {
+    marginTop: SPACING.md,
+    alignSelf: 'flex-start',
+    backgroundColor: COLORS.cyan,
+    borderRadius: 999,
+    paddingHorizontal: SPACING.lg,
+    paddingVertical: SPACING.sm,
+  },
+  shopNowText: {
+    color: COLORS.background,
+    fontWeight: '800',
+    fontSize: FONT_SIZE.md,
+  },
+  categoryGrid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: SPACING.sm,
+  },
+  categoryTile: {
+    width: '48.5%',
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: COLORS.surface,
+    borderRadius: 14,
+    borderWidth: 1,
+    borderColor: COLORS.borderSoft,
+    padding: SPACING.md,
+    gap: SPACING.sm,
+  },
+  categoryTileSelected: {
+    borderColor: COLORS.cyan,
+    backgroundColor: COLORS.surface2,
+  },
+  categoryIconWrap: {
+    width: 40,
+    height: 40,
+    borderRadius: 20,
+    backgroundColor: COLORS.cyanDim,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  categoryIcon: {
+    fontSize: 18,
+  },
+  categoryName: {
+    flex: 1,
+    color: COLORS.text,
+    fontSize: FONT_SIZE.sm,
+    fontWeight: '700',
+  },
+  categoryArrow: {
+    color: COLORS.cyan,
+    fontSize: 18,
+    fontWeight: '700',
   },
   heroTitle: {
     color: COLORS.text,
