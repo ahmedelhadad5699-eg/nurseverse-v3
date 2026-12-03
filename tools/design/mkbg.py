@@ -1,6 +1,6 @@
 import cv2, numpy as np, glob, sys
 def build(n, rects, out, blur=14):
-    src=cv2.imread(glob.glob(f'/downloads/design_{n}-*.jpg')[0])
+    src=cv2.imread((glob.glob(f'/downloads/design_{n}-*.jpg') or glob.glob(f'tools/design/src/design_{n}-*.jpg'))[0])
     h,w=src.shape[:2]
     mask=np.zeros((h,w),np.uint8)
     for x0,y0,x1,y1 in rects: mask[y0:y1,x0:x1]=255

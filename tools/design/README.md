@@ -12,3 +12,6 @@ Technique
    `run.sh <cmd>` builds, serves, runs the command, stops the server.
 Rules: keep his content verbatim; no fake social proof (replace sample names/counts with real profile data or real counts); local-only features stay honest (Unavailable labels, no pretending); free tools only.
 Tests: `npx tsc --noEmit && npx jest` must stay green. Push after `git pull --rebase`.
+
+Source images are in `tools/design/src/design_NN-*.jpg` (copy of the owner's 25 design images; mkbg.py and compose.py fall back to this folder when /downloads has none; run them from the repo root).
+Map: 01 Store, 02 Create Account step 4 review, 03 Community, 04 Notifications, 05 Create Account step 1, 06 Exams & Quizzes, 07 Messages, 08 Clinical Cases, 09 Welcome, 10 Challenges, 11 Home, 12 Simulation Lab, 13 Levels & Courses, 14 Study Plan, 15 Academic Info, 16 Doctor Channels, 17 Study Plan week, 18 Profile, 19 Learning Path, 20 Settings, 21 Sign In, 22 Choose Role, 23 Library & Resources, 24 Forum, 25 Study Plan (phone shot, 715 wide).
