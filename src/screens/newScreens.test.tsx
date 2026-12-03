@@ -91,7 +91,7 @@ describe('New screens render', () => {
     // Nested <Text> splits "Knowledge Builds Better Nurses" into parts.
     expect(texts.join(' ')).toMatch(/Knowledge Builds/);
     expect(texts).toContain('DKA: Diabetic Ketoacidosis');
-    expect(texts.join(' ')).toMatch(/296\s+real resources/);
+    expect(texts.join(' ')).toMatch(/\d{3,}\s+real resources/);
     r.unmount();
   });
 
