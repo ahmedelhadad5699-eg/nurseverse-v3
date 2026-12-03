@@ -246,6 +246,7 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
         onWeekView={() => setMode('week')}
         dayLabel={dayLabel}
         taskActionLabel={taskActionLabel}
+        navigation={navigation as never}
       />
     );
   }

@@ -1,7 +1,9 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Image, Text, TouchableOpacity, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import DesignCanvas, { Box, DText, Hit, useDesign } from '../components/DesignCanvas';
+import { useProfileOptional, initials } from '../state/ProfileContext';
+import { useShellCounts } from '../state/useShellCounts';
 import type { PlanTask, WeekDayPlan, WeekPlan } from '../agents/planAgent';
 
 /**
@@ -16,7 +18,7 @@ import type { PlanTask, WeekDayPlan, WeekPlan } from '../agents/planAgent';
  * - "View Calendar" reads "Week view" (calendar sync is not available).
  */
 const CYAN = '#19E6F4';
-const OX = 232;
+const OX = 0; // full 900 px design: the sidebar and bottom tabs are part of the artwork
 const ox = (x: number) => x - OX;
 
 const THUMB = {
@@ -44,7 +46,11 @@ export interface StudyPlanScheduleProps {
   onWeekView: () => void;
   dayLabel: (date: string) => string;
   taskActionLabel: (t: PlanTask) => string;
-  unread?: number;
+  navigation?: {
+    navigate: (n: string, p?: object) => void;
+    setOptions?: (o: object) => void;
+    getParent?: () => { setOptions?: (o: object) => void } | undefined;
+  };
 }
 
 function Ring({ cx, cy, d, th, pct, children }: { cx: number; cy: number; d: number; th: number; pct: number; children?: React.ReactNode }) {
@@ -82,6 +88,62 @@ function Ring({ cx, cy, d, th, pct, children }: { cx: number; cy: number; d: num
   );
 }
 
+
+const SIDE: { y: number; tab?: string; stack?: string }[] = [
+  { y: 217, tab: 'Home' }, { y: 270, tab: 'Learn' }, { y: 322, stack: 'Specialties' }, { y: 375, tab: 'Quizzes' },
+  { y: 429, stack: 'ClinicalCases' }, { y: 488, stack: 'StudyPlan' }, { y: 547, stack: 'Store' }, { y: 602, stack: 'Forum' },
+  { y: 657, stack: 'DoctorChannels' }, { y: 716, stack: 'Challenges' }, { y: 775, stack: 'Community' }, { y: 832, stack: 'Library' },
+  { y: 892, stack: 'Messages' }, { y: 953, stack: 'Notifications' }, { y: 1014, stack: 'Settings' },
+];
+const TABS: { x: number; tab?: string; stack?: string; label: string }[] = [
+  { x: 308, tab: 'Home', label: 'Home' }, { x: 443, tab: 'Learn', label: 'Learn' }, { x: 571, stack: 'Store', label: 'Store' },
+  { x: 696, stack: 'Forum', label: 'Forum' }, { x: 824, tab: 'More', label: 'More' },
+];
+
+/** Sidebar + bottom bar touch targets, real badges and the real profile card (design_14 coordinates). */
+function Shell({ navigation }: { navigation?: StudyPlanScheduleProps['navigation'] }) {
+  const { u } = useDesign();
+  const { profile, signOut } = useProfileOptional();
+  const { unread } = useShellCounts();
+  const go = (t: { tab?: string; stack?: string }) => {
+    if (!navigation) return;
+    if (t.tab) navigation.navigate('Main', { screen: t.tab });
+    else if (t.stack && t.stack !== 'StudyPlan') navigation.navigate(t.stack);
+  };
+  useEffect(() => {
+    navigation?.setOptions?.({ headerShown: false });
+    const parent = navigation?.getParent?.();
+    parent?.setOptions?.({ tabBarStyle: { display: 'none' } });
+    return () => parent?.setOptions?.({ tabBarStyle: undefined });
+  }, [navigation]);
+  const name = profile?.name ?? 'Guest';
+  const badge = (y: number) =>
+    unread > 0 ? (
+      <Box x={190} y={y - 16} w={32} h={32} style={{ borderRadius: 999, backgroundColor: '#1565E8', alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ color: '#fff', fontSize: u(15), fontWeight: '700' }}>{unread > 99 ? '99+' : String(unread)}</Text>
+      </Box>
+    ) : null;
+  return (
+    <>
+      {SIDE.map((it) => (
+        <Hit key={it.y} x={0} y={it.y - 26} w={230} h={52} onPress={() => go(it)} label={it.stack ?? it.tab ?? ''} />
+      ))}
+      {badge(892)}
+      {badge(953)}
+      <Box x={36} y={1238} w={30} h={26} style={{ alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ color: '#fff', fontSize: u(15), fontWeight: '700' }}>{initials(name)}</Text>
+      </Box>
+      <DText x={90} y={1229} w={105} size={14} weight="700">{name.length > 14 ? `${name.slice(0, 13)}…` : name}</DText>
+      <DText x={90} y={1252} w={105} size={11.5} color="#9FC0E0">{profile?.role ?? 'Local profile'}</DText>
+      <Hit x={18} y={1218} w={204} h={70} onPress={() => navigation?.navigate('Profile')} label="Profile" />
+      <Hit x={18} y={1296} w={140} h={50} onPress={() => { signOut(); navigation?.navigate('SignIn'); }} label="Log Out" />
+      {TABS.map((t) => (
+        <Hit key={t.label} x={t.x - 60} y={1522} w={120} h={76} onPress={() => go(t)} label={`${t.label} tab`} />
+      ))}
+    </>
+  );
+}
+
 function Inner(p: StudyPlanScheduleProps) {
   const { u } = useDesign();
   const rowTops = [592, 660, 728, 796];
@@ -102,13 +164,14 @@ function Inner(p: StudyPlanScheduleProps) {
 
   return (
     <>
+      <Shell navigation={p.navigation} />
       {/* Header */}
       <Hit x={ox(248)} y={36} w={50} h={46} onPress={p.onBack} label="Back" />
       <DText x={ox(300)} y={44} size={25} weight="600">Study Plan</DText>
       <Hit x={ox(826)} y={34} w={50} h={46} onPress={p.onBell} label="Notifications" />
-      {p.unread ? (
+      {false ? (
         <Box x={ox(846)} y={34} w={20} h={20} style={{ backgroundColor: '#E5343F', borderRadius: u(10), alignItems: 'center', justifyContent: 'center' }}>
-          <Text style={{ color: '#fff', fontSize: u(11), fontWeight: '700' }}>{p.unread > 9 ? '9+' : p.unread}</Text>
+          <Text style={{ color: '#fff', fontSize: u(11), fontWeight: '700' }}></Text>
         </Box>
       ) : null}
 
@@ -138,6 +201,10 @@ function Inner(p: StudyPlanScheduleProps) {
         </React.Fragment>
       ))}
 
+      <DText x={ox(315)} y={460} size={19} weight="600">Weekly Study Schedule</DText>
+      <DText x={ox(315)} y={891} size={19} weight="600">Upcoming Tasks</DText>
+      <DText x={ox(312)} y={1208} size={19} weight="600">Study Goals</DText>
+      <DText x={ox(311)} y={1376} size={17} weight="600">Today&apos;s Progress</DText>
       {/* Weekly Study Schedule link */}
       <Box x={ox(740)} y={462} w={124}>
         <TouchableOpacity onPress={p.onWeekView} accessibilityLabel="Week view" style={{ flexDirection: 'row', justifyContent: 'flex-end', alignItems: 'center' }}>
@@ -325,7 +392,7 @@ function Inner(p: StudyPlanScheduleProps) {
 
 export default function StudyPlanSchedule(props: StudyPlanScheduleProps) {
   return (
-    <DesignCanvas bg={require('../../assets/design/bg-studyplan.jpg')} designW={668} designH={1520}>
+    <DesignCanvas bg={require('../../assets/design/bg-studyplan.jpg')} designW={900} designH={1600}>
       <Inner {...props} />
     </DesignCanvas>
   );

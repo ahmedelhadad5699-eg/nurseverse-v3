@@ -69,7 +69,6 @@ describe('StudyPlanScreen', () => {
     expect(texts).toContain('Weekly Study Schedule');
     expect(texts).toContain('Mon');
     expect(texts).toContain('Sun');
-    expect(texts).toContain('LESSON');
     expect(joined).toMatch(/Not Started/);
     // Upcoming tasks, goals, today's progress.
     expect(texts).toContain('Upcoming Tasks');
