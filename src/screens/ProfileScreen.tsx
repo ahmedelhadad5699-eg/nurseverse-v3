@@ -888,9 +888,11 @@ export default function ProfileScreen({ navigation }: ProfileScreenProps) {
       rows.push({ t: `Scored ${a.pct}% in Quiz: ${set ? set.title : a.setId}`, d: `${a.score}/${a.total} correct`, w: formatDate(a.dateISO) });
     }
     if (done > 0) rows.push({ t: `Completed ${done} lesson${done === 1 ? '' : 's'}`, d: `${done} of ${total} lessons done`, w: 'To date' });
+    if (streak > 0) rows.push({ t: `${streak}-day study streak`, d: 'Keep it going tomorrow', w: 'Today' });
+    if (known > 0) rows.push({ t: `Marked ${known} flashcard${known === 1 ? '' : 's'} as known`, d: `${known} of ${cards} cards`, w: 'To date' });
     if (profile) rows.push({ t: 'Profile created on this device', d: 'Local-only profile, no account, no cloud', w: formatDate(profile.createdAtISO) });
     return rows.slice(0, 5);
-  }, [quizAttempts, done, total, profile]);
+  }, [quizAttempts, done, total, profile, streak, known, cards]);
 
   if (detail) {
     return (
@@ -1001,6 +1003,9 @@ export default function ProfileScreen({ navigation }: ProfileScreenProps) {
       ))}
       <DText x={kx(627)} y={kx(1039)} w={kx(80)} size={kx(10.5)} color="#D7E8F7">Study Days</DText>
       <DText x={kx(627)} y={kx(1057)} w={kx(80)} size={kx(18)} weight="600">{String(Object.keys(activityDays).length)}</DText>
+      {[0, 1, 2, 3, 4].filter((i) => i >= Math.max(1, acts.length)).map((i) => (
+        <Box key={`hide-${i}`} x={kx(186)} y={kx(1183 + i * 48.5 - 25)} w={kx(555)} h={kx(50)} style={{ backgroundColor: i === 4 ? '#06193a' : '#031b36' }} />
+      ))}
       {(acts.length ? acts : [{ t: 'No activity yet', d: 'Finish a lesson or a quiz and it shows up here', w: '' }]).map((r, i) => (
         <React.Fragment key={`${r.t}-${i}`}>
           <DText x={kx(252)} y={kx(1183 + i * 48.5 - 16)} w={kx(380)} size={kx(11)} weight="500">{r.t.length > 46 ? `${r.t.slice(0, 45)}…` : r.t}</DText>
