@@ -5,7 +5,7 @@ import type { RootStackParamList, TabParamList } from '../navigation/types';
 import { STORE_CATEGORIES, STORE_PRODUCTS } from '../data/store';
 import type { StoreProduct } from '../data/types';
 import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
-import { useStore, type Receipt } from '../state/StoreContext';
+import { useStore, specialOffers, discountPct, type Receipt } from '../state/StoreContext';
 import Card from '../components/Card';
 import Chip from '../components/Chip';
 import EmptyState from '../components/EmptyState';
@@ -31,6 +31,8 @@ export default function StoreScreen({ navigation }: StoreScreenProps) {
 
   const cartItems = STORE_PRODUCTS.filter((p) => (cart[p.id] ?? 0) > 0);
   const libraryItems = STORE_PRODUCTS.filter((p) => library.includes(p.id));
+  const offers = specialOffers(STORE_PRODUCTS);
+  const wishlistItems = STORE_PRODUCTS.filter((p) => store.wishlist.includes(p.id));
 
   const handleCheckout = () => {
     if (cartCount === 0) return;
@@ -54,7 +56,24 @@ export default function StoreScreen({ navigation }: StoreScreenProps) {
             </Text>
             {owned ? <Text style={styles.ownedLabel}>In your library ✓</Text> : null}
           </View>
-          {product.tag ? <Text style={styles.badge}>{product.tag}</Text> : null}
+          <View style={styles.badgeColumn}>
+            {product.tag ? <Text style={styles.badge}>{product.tag}</Text> : null}
+            <TouchableOpacity
+              onPress={() => store.toggleWishlist(product.id)}
+              accessibilityLabel={
+                store.isWishlisted(product.id) ? 'Remove from wishlist' : 'Add to wishlist'
+              }
+            >
+              <Text
+                style={[
+                  styles.wishlistHeart,
+                  store.isWishlisted(product.id) && styles.wishlistHeartActive,
+                ]}
+              >
+                {store.isWishlisted(product.id) ? '♥' : '♡'}
+              </Text>
+            </TouchableOpacity>
+          </View>
         </View>
         <View style={styles.productBottom}>
           <Text style={styles.price}>
@@ -214,6 +233,50 @@ export default function StoreScreen({ navigation }: StoreScreenProps) {
         ))
       )}
 
+      <SectionHeader title={`Special Offers (${offers.length})`} />
+      <Card style={styles.localNote}>
+        <Text style={styles.localNoteText}>
+          Reference prices only — checkout saves items to your on-device library; no payment is
+          ever processed.
+        </Text>
+      </Card>
+      {offers.map((product) => (
+        <Card key={`offer-${product.id}`} style={styles.productCard}>
+          <View style={styles.productTop}>
+            <View style={styles.productText}>
+              <Text style={styles.productName}>{product.name}</Text>
+              <Text style={styles.productRating}>
+                ★ {product.rating} ({product.reviews})
+              </Text>
+            </View>
+            <Text style={styles.discountBadge}>-{discountPct(product)}%</Text>
+          </View>
+          <View style={styles.productBottom}>
+            <Text style={styles.price}>
+              $ {product.price.toFixed(2)}{' '}
+              <Text style={styles.originalPrice}>$ {product.originalPrice?.toFixed(2)}</Text>
+            </Text>
+            <TouchableOpacity
+              style={sharedStyles.primaryButton}
+              onPress={() => store.addToCart(product.id)}
+            >
+              <Text style={sharedStyles.primaryButtonText}>Add to Cart</Text>
+            </TouchableOpacity>
+          </View>
+        </Card>
+      ))}
+
+      <SectionHeader title={`Wishlist (${store.wishlist.length})`} />
+      {wishlistItems.length === 0 ? (
+        <Card>
+          <Text style={styles.emptyText}>
+            Your wishlist is empty — tap the heart on any product to save it here.
+          </Text>
+        </Card>
+      ) : (
+        wishlistItems.map(renderProduct)
+      )}
+
       <SectionHeader title="Shop by Category" />
       <View style={styles.chips}>
         <Chip label="All" selected={category === 'All'} onPress={() => setCategory('All')} />
@@ -235,6 +298,32 @@ export default function StoreScreen({ navigation }: StoreScreenProps) {
 }
 
 const styles = StyleSheet.create({
+  badgeColumn: {
+    alignItems: 'flex-end',
+    gap: SPACING.sm,
+  },
+  wishlistHeart: {
+    color: COLORS.muted,
+    fontSize: 22,
+  },
+  wishlistHeartActive: {
+    color: COLORS.cyan,
+  },
+  discountBadge: {
+    color: COLORS.background,
+    backgroundColor: COLORS.cyan,
+    fontSize: FONT_SIZE.sm,
+    fontWeight: '800',
+    paddingHorizontal: SPACING.sm,
+    paddingVertical: 2,
+    borderRadius: 8,
+    overflow: 'hidden',
+  },
+  originalPrice: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    textDecorationLine: 'line-through',
+  },
   heroCard: {
     backgroundColor: COLORS.surface2,
     borderColor: COLORS.cyan,

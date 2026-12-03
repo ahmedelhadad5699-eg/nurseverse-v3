@@ -64,10 +64,32 @@ export function mergeIntoLibrary(library: string[], ownedIds: string[]): string[
   return Array.from(next);
 }
 
+/** Pure helper: add or remove a product id from a wishlist id list. */
+export function toggleWishlistId(wishlist: string[], productId: string): string[] {
+  return wishlist.includes(productId)
+    ? wishlist.filter((id) => id !== productId)
+    : [...wishlist, productId];
+}
+
+/** Pure helper: whole-percentage discount of a product, 0 when there is none. */
+export function discountPct(product: StoreProduct): number {
+  const original = product.originalPrice;
+  if (original === undefined || original <= product.price || original <= 0) return 0;
+  return Math.round(((original - product.price) / original) * 100);
+}
+
+/** Pure helper: every product with a real discount, best discount first. */
+export function specialOffers(products: StoreProduct[]): StoreProduct[] {
+  return products
+    .filter((p) => discountPct(p) > 0)
+    .sort((a, b) => discountPct(b) - discountPct(a));
+}
+
 export interface StoreContextValue {
   loaded: boolean;
   cart: Cart;
   library: string[];
+  wishlist: string[];
   cartCount: number;
   cartTotalPrice: number;
   addToCart: (productId: string) => void;
@@ -79,6 +101,8 @@ export interface StoreContextValue {
   checkoutLocal: () => Receipt;
   isOwned: (productId: string) => boolean;
   removeFromLibrary: (productId: string) => void;
+  toggleWishlist: (productId: string) => void;
+  isWishlisted: (productId: string) => boolean;
 }
 
 const StoreContext = createContext<StoreContextValue | null>(null);
@@ -86,6 +110,7 @@ const StoreContext = createContext<StoreContextValue | null>(null);
 interface PersistedStore {
   cart: Cart;
   library: string[];
+  wishlist: string[];
 }
 
 function parsePersisted(raw: string | null): PersistedStore | null {
@@ -106,6 +131,9 @@ function parsePersisted(raw: string | null): PersistedStore | null {
       library: Array.isArray(p.library)
         ? p.library.filter((id): id is string => typeof id === 'string')
         : [],
+      wishlist: Array.isArray(p.wishlist)
+        ? p.wishlist.filter((id): id is string => typeof id === 'string')
+        : [],
     };
   } catch {
     return null;
@@ -115,6 +143,7 @@ function parsePersisted(raw: string | null): PersistedStore | null {
 export function StoreProvider({ children }: { children: React.ReactNode }) {
   const [cart, setCart] = useState<Cart>({});
   const [library, setLibrary] = useState<string[]>([]);
+  const [wishlist, setWishlist] = useState<string[]>([]);
   const [loaded, setLoaded] = useState(false);
   const hasLoadedRef = useRef(false);
 
@@ -126,6 +155,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
         if (!cancelled && persisted) {
           setCart(persisted.cart);
           setLibrary(persisted.library);
+          setWishlist(persisted.wishlist);
         }
       } catch {
         // Storage unavailable — start empty.
@@ -145,12 +175,12 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     if (!hasLoadedRef.current) return;
     (async () => {
       try {
-        await AsyncStorage.setItem(STORE_STORAGE_KEY, JSON.stringify({ cart, library }));
+        await AsyncStorage.setItem(STORE_STORAGE_KEY, JSON.stringify({ cart, library, wishlist }));
       } catch {
         // Storage unavailable — state stays in memory only.
       }
     })();
-  }, [cart, library]);
+  }, [cart, library, wishlist]);
 
   const addToCart = useCallback((productId: string) => {
     if (!productId) return;
@@ -202,6 +232,16 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     setLibrary((prev) => prev.filter((id) => id !== productId));
   }, []);
 
+  const toggleWishlist = useCallback((productId: string) => {
+    if (!productId) return;
+    setWishlist((prev) => toggleWishlistId(prev, productId));
+  }, []);
+
+  const isWishlisted = useCallback(
+    (productId: string) => wishlist.includes(productId),
+    [wishlist],
+  );
+
   const cartCount = useMemo(
     () => Object.values(cart).reduce((sum, qty) => sum + Math.max(0, Math.floor(qty)), 0),
     [cart],
@@ -213,6 +253,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       loaded,
       cart,
       library,
+      wishlist,
       cartCount,
       cartTotalPrice,
       addToCart,
@@ -222,11 +263,14 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       checkoutLocal,
       isOwned,
       removeFromLibrary,
+      toggleWishlist,
+      isWishlisted,
     }),
     [
       loaded,
       cart,
       library,
+      wishlist,
       cartCount,
       cartTotalPrice,
       addToCart,
@@ -236,6 +280,8 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       checkoutLocal,
       isOwned,
       removeFromLibrary,
+      toggleWishlist,
+      isWishlisted,
     ],
   );
 

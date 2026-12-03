@@ -62,6 +62,7 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
     { id: 'notifications', title: 'Notifications', sub: 'Replies, reminders and updates', onPress: () => navigation?.navigate('Notifications') },
     { id: 'profile', title: 'Profile', sub: 'Your account, achievements and progress', onPress: () => navigation?.navigate('Profile') },
     { id: 'settings', title: 'Settings', sub: 'Account, language and preferences', onPress: () => navigation?.navigate('Settings') },
+    { id: 'owner', title: 'Owner Console', sub: 'Private owner access — stats, users and data control', onPress: () => navigation?.navigate('Owner') },
     { id: 'about', title: 'About NurseVerse V3', sub: 'Global Nursing Education · Version 3.0', onPress: () => navigation?.navigate('Settings') },
   ];
 

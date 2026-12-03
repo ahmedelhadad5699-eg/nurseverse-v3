@@ -57,4 +57,6 @@ export type RootStackParamList = {
   Community: undefined;
   /** Searchable index of all real learning content (275 items). */
   Library: undefined;
+  /** Owner-only console: stats, users, data and security. PIN gated. */
+  Owner: undefined;
 };

@@ -5,6 +5,7 @@ import { ProgressProvider } from './src/state/ProgressContext';
 import { StoreProvider } from './src/state/StoreContext';
 import { ForumProvider } from './src/state/ForumContext';
 import { ProfileProvider, useProfile } from './src/state/ProfileContext';
+import { OwnerProvider } from './src/state/OwnerContext';
 import { COLORS } from './src/theme';
 
 /**
@@ -34,7 +35,9 @@ export default function App() {
       <StoreProvider>
         <ForumProvider>
           <ProfileProvider>
-            <GatedNavigator />
+            <OwnerProvider>
+              <GatedNavigator />
+            </OwnerProvider>
           </ProfileProvider>
         </ForumProvider>
       </StoreProvider>

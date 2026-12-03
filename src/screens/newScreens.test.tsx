@@ -29,6 +29,9 @@ import StoreScreen from './StoreScreen';
 import { ForumProvider } from '../state/ForumContext';
 import { ProgressProvider } from '../state/ProgressContext';
 import { StoreProvider } from '../state/StoreContext';
+import { ProfileProvider } from '../state/ProfileContext';
+import { OwnerProvider } from '../state/OwnerContext';
+import OwnerScreen from './OwnerScreen';
 
 const stubNav = { goBack: () => {}, navigate: () => {} } as never;
 
@@ -54,7 +57,11 @@ function renderWithProviders(element: React.ReactElement) {
     renderer = TestRenderer.create(
       <ProgressProvider>
         <ForumProvider>
-          <StoreProvider>{element}</StoreProvider>
+          <StoreProvider>
+            <ProfileProvider>
+              <OwnerProvider>{element}</OwnerProvider>
+            </ProfileProvider>
+          </StoreProvider>
         </ForumProvider>
       </ProgressProvider>,
     );
@@ -134,12 +141,12 @@ describe('CLOSE screens render with their fixes', () => {
     expect(texts).toContain('Level 1 · Nursing Foundations & Professional Identity');
     expect(texts).toContain('Level 14 · Emergency, Trauma & Critical Care');
     expect(texts).toContain('Level 18 · Advanced, Global & Professional Nursing Practice');
-    // Per-level totals come from the 680-lesson index, not the 25 full lessons.
-    expect(texts.join(' ')).toMatch(/0\/28 lessons/);
+    // Per-level totals come from the 718-lesson index, not the 25 full lessons.
+    expect(texts.join(' ')).toMatch(/0\/30 lessons/);
     expect(texts.join(' ')).toMatch(/0\/44 lessons/);
-    expect(texts.join(' ')).toMatch(/0 of 680 lessons/);
+    expect(texts.join(' ')).toMatch(/0 of 718 lessons/);
     // Each level offers its indexed lessons on demand (collapsed by default).
-    expect(texts.join(' ')).toMatch(/Show all 28 indexed lessons/);
+    expect(texts.join(' ')).toMatch(/Show all 30 indexed lessons/);
     expect(texts.join(' ')).toMatch(/Show all 44 indexed lessons/);
     r.unmount();
   });
@@ -150,6 +157,18 @@ describe('CLOSE screens render with their fixes', () => {
     expect(texts).toContain('Welcome back,');
     expect(texts).toContain('Up Next');
     expect(texts).not.toContain('Upcoming Exams');
+    r.unmount();
+  });
+
+  it('OwnerScreen starts locked with owner PIN setup, never the console', () => {
+    const r = renderWithProviders(<OwnerScreen navigation={stubNav} />);
+    const texts = allText(r.root);
+    expect(texts).toContain('Owner Console');
+    // Fresh device: no owner PIN yet, so the setup gate renders.
+    expect(texts).toContain('Create the owner PIN');
+    // Console content must NOT be visible behind the gate.
+    expect(texts).not.toContain('Platform content');
+    expect(texts).not.toContain('Data management');
     r.unmount();
   });
 

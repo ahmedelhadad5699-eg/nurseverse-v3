@@ -22,6 +22,7 @@ import {
 } from './settings';
 import { FORUM_STORAGE_KEY } from './ForumContext';
 import { STORE_STORAGE_KEY } from './StoreContext';
+import { OWNER_STORAGE_KEY } from './OwnerContext';
 
 describe('DEFAULT_SETTINGS', () => {
   it('reminders on, notifications on, 18:00', () => {
@@ -97,12 +98,13 @@ describe('storage keys', () => {
   });
 
   it('reset covers progress, profile, store, forum and settings', () => {
-    expect(RESET_STORAGE_KEYS).toHaveLength(5);
+    expect(RESET_STORAGE_KEYS).toHaveLength(6);
     expect(RESET_STORAGE_KEYS).toContain(PROGRESS_STORAGE_KEY);
     expect(RESET_STORAGE_KEYS).toContain(PROFILE_STORAGE_KEY);
     expect(RESET_STORAGE_KEYS).toContain(STORE_STORAGE_KEY);
     expect(RESET_STORAGE_KEYS).toContain(FORUM_STORAGE_KEY);
     expect(RESET_STORAGE_KEYS).toContain(SETTINGS_STORAGE_KEY);
-    expect(new Set(RESET_STORAGE_KEYS).size).toBe(5);
+    expect(RESET_STORAGE_KEYS).toContain(OWNER_STORAGE_KEY);
+    expect(new Set(RESET_STORAGE_KEYS).size).toBe(6);
   });
 });

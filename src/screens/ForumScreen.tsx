@@ -13,6 +13,8 @@ import ScreenShell from '../components/ScreenShell';
 import SearchBar from '../components/SearchBar';
 import SectionHeader from '../components/SectionHeader';
 import StatCard from '../components/StatCard';
+import TopContributors from '../components/TopContributors';
+import { computeTopContributors } from '../utils/community';
 
 type AppNavigation = NavigationProp<RootStackParamList & TabParamList>;
 
@@ -36,6 +38,12 @@ export default function ForumScreen({ navigation }: ForumScreenProps) {
   const allPosts = useMemo(
     () => [...forum.userPosts, ...FORUM_POSTS],
     [forum.userPosts],
+  );
+
+  // Real-activity leaderboard: seed (demo) authors plus the local user.
+  const contributors = useMemo(
+    () => computeTopContributors(FORUM_POSTS, forum.userPosts, forum.replies, forum.likedPostIds),
+    [forum.userPosts, forum.replies, forum.likedPostIds],
   );
 
   // Filter chips derived from the tags actually used by the posts.
@@ -202,6 +210,8 @@ export default function ForumScreen({ navigation }: ForumScreenProps) {
           not shared with anyone.
         </Text>
       </Card>
+
+      <TopContributors contributors={contributors} />
 
       <SectionHeader title="New post" />
       {composerOpen ? (

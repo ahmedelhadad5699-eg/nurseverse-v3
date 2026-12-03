@@ -12,6 +12,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { PROFILE_STORAGE_KEY } from './ProfileContext';
 import { STORE_STORAGE_KEY } from './StoreContext';
 import { FORUM_STORAGE_KEY } from './ForumContext';
+import { OWNER_STORAGE_KEY } from './OwnerContext';
 
 export { PROFILE_STORAGE_KEY };
 
@@ -28,6 +29,7 @@ export const RESET_STORAGE_KEYS: string[] = [
   STORE_STORAGE_KEY,
   FORUM_STORAGE_KEY,
   SETTINGS_STORAGE_KEY,
+  OWNER_STORAGE_KEY,
 ];
 
 export interface AppSettings {
@@ -103,7 +105,7 @@ export async function saveSettings(settings: AppSettings): Promise<void> {
 
 /**
  * Erases ALL NurseVerse local data: progress, profile, store library,
- * forum posts and the settings themselves. The caller also resets the
+ * forum posts, owner-console protection and the settings themselves. The caller also resets the
  * in-memory contexts (useProgressOptional().resetProgress() and
  * useProfileOptional().clearProfile()) so the UI updates at once.
  */

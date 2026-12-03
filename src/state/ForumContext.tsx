@@ -94,6 +94,8 @@ export interface ForumContextValue {
   /** Deletes a user-created post only; seed posts are never deleted. */
   deleteUserPost: (postId: string) => void;
   isUserPost: (postId: string) => boolean;
+  /** Owner console: wipes every local post, reply and like. Seed posts stay. */
+  clearMyActivity: () => void;
 }
 
 const ForumContext = createContext<ForumContextValue | null>(null);
@@ -256,6 +258,12 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
     [userPosts],
   );
 
+  const clearMyActivity = useCallback(() => {
+    setUserPosts([]);
+    setReplies({});
+    setLikedPostIds([]);
+  }, []);
+
   const value = useMemo<ForumContextValue>(
     () => ({
       loaded,
@@ -270,6 +278,7 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
       replyCountFor,
       deleteUserPost,
       isUserPost,
+      clearMyActivity,
     }),
     [
       loaded,
@@ -284,6 +293,7 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
       replyCountFor,
       deleteUserPost,
       isUserPost,
+      clearMyActivity,
     ],
   );
 

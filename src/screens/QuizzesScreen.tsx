@@ -10,6 +10,7 @@ import SearchBar from '../components/SearchBar';
 import StatCard from '../components/StatCard';
 import EmptyState from '../components/EmptyState';
 import { ALL_QUIZ_SETS } from '../data/catalog';
+import { useProgress } from '../state/ProgressContext';
 
 type AppNavigation = NavigationProp<RootStackParamList & TabParamList>;
 
@@ -17,22 +18,35 @@ interface QuizzesScreenProps {
   navigation?: AppNavigation;
 }
 
-const FILTERS = ['All', 'Review Quiz', 'NCLEX-style'];
+const FILTERS = ['All', 'Exams', 'Practice', 'By Level'];
+
+/** Exams = NCLEX-style exam sets; Practice = review and specialty sets. */
+function matchesTab(set: (typeof ALL_QUIZ_SETS)[number], tab: string): boolean {
+  if (tab === 'All') return true;
+  if (tab === 'Exams') return set.category === 'NCLEX-style';
+  if (tab === 'Practice') return set.category !== 'NCLEX-style';
+  if (tab === 'By Level') return set.level !== undefined;
+  return true;
+}
 
 export default function QuizzesScreen({ navigation }: QuizzesScreenProps) {
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState('All');
+  const { quizBestScores } = useProgress();
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return ALL_QUIZ_SETS.filter((set) => {
-      const matchesFilter = filter === 'All' || set.category === filter;
+    const sets = ALL_QUIZ_SETS.filter((set) => {
       const matchesQuery =
         q.length === 0 ||
         set.title.toLowerCase().includes(q) ||
         set.description.toLowerCase().includes(q);
-      return matchesFilter && matchesQuery;
+      return matchesTab(set, filter) && matchesQuery;
     });
+    if (filter === 'By Level') {
+      return [...sets].sort((a, b) => (a.level ?? 0) - (b.level ?? 0));
+    }
+    return sets;
   }, [query, filter]);
 
   const totalQuestions = ALL_QUIZ_SETS.reduce((sum, set) => sum + set.questions.length, 0);
@@ -81,7 +95,12 @@ export default function QuizzesScreen({ navigation }: QuizzesScreenProps) {
               </View>
             </View>
             <View style={styles.bottomRow}>
-              <Text style={styles.score}>Tap to start — 70% to pass</Text>
+              <Text style={styles.score}>
+                {quizBestScores[set.id] !== undefined
+                  ? `Best score ${quizBestScores[set.id]}%`
+                  : 'Not started'}
+                {' — 70% to pass'}
+              </Text>
               <Text style={styles.action}>Start ›</Text>
             </View>
           </Card>
