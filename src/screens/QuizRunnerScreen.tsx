@@ -8,7 +8,14 @@ import EmptyState from '../components/EmptyState';
 import QuizOption from '../components/QuizOption';
 import type { QuizOptionState } from '../components/QuizOption';
 import ScreenShell from '../components/ScreenShell';
-import { QUIZ_SETS } from '../data/quizzes';
+import { getDeckById, getQuizSetById } from '../data/catalog';
+import { ALL_LESSONS } from '../data/catalog';
+import { useProgress } from '../state/ProgressContext';
+import {
+  missedQuestions,
+  orderQuestions,
+  recommendLessonForSet,
+} from '../agents/adaptiveQuiz';
 
 type QuizRunnerScreenProps = {
   navigation?: NativeStackScreenProps<RootStackParamList, 'QuizRunner'>['navigation'];
@@ -20,17 +27,31 @@ const PASS_MARK = 70;
 
 export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreenProps) {
   const setId = route?.params?.setId;
-  const quiz = setId ? QUIZ_SETS.find((set) => set.id === setId) : undefined;
+  const quiz = setId ? getQuizSetById(setId) : undefined;
+  const { quizAttempts, recordQuizAttempt } = useProgress();
 
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
   const [checked, setChecked] = useState(false);
   const [score, setScore] = useState(0);
   const [finished, setFinished] = useState(false);
+  const [selectedAnswers, setSelectedAnswers] = useState<Record<string, number>>({});
 
-  const total = quiz?.questions.length ?? 0;
-  const question = quiz?.questions[index];
+  // Adaptive order (Adaptive Quiz agent): questions this learner got
+  // wrong last time come first, then the rest in original order.
+  const lastAttempt = setId ? quizAttempts[setId] : undefined;
+  const questions = useMemo(
+    () =>
+      quiz
+        ? orderQuestions(quiz.questions, lastAttempt?.wrongQuestionIds ?? [])
+        : [],
+    [quiz, lastAttempt],
+  );
+  const total = questions.length;
+  const question = questions[index];
   const isLast = index === total - 1;
+  // The lesson that teaches this set, for the post-quiz recommendation.
+  const recommendedLesson = setId ? recommendLessonForSet(setId, ALL_LESSONS) : undefined;
 
   const optionState = useMemo(
     () =>
@@ -58,8 +79,9 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
   }
 
   const handleCheck = () => {
-    if (selected === null) return;
+    if (selected === null || !question) return;
     setChecked(true);
+    setSelectedAnswers((prev) => ({ ...prev, [question.id]: selected }));
     if (selected === question.correctIndex) {
       setScore((prev) => prev + 1);
     }
@@ -67,6 +89,20 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
 
   const handleNext = () => {
     if (isLast) {
+      // Record the full attempt (Adaptive Quiz agent + Progress agent):
+      // score, percentage and the missed questions drive next run's
+      // order, the weakest-set retry and the lesson recommendation.
+      if (setId && total > 0) {
+        const missed = missedQuestions(questions, selectedAnswers);
+        recordQuizAttempt({
+          setId,
+          score,
+          total,
+          pct: Math.round((score / total) * 100),
+          dateISO: new Date().toISOString(),
+          wrongQuestionIds: missed.map((q) => q.id),
+        });
+      }
       setFinished(true);
     } else {
       setIndex((prev) => prev + 1);
@@ -80,12 +116,14 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
     setSelected(null);
     setChecked(false);
     setScore(0);
+    setSelectedAnswers({});
     setFinished(false);
   };
 
   if (finished) {
     const pct = total === 0 ? 0 : Math.round((score / total) * 100);
     const passed = pct >= PASS_MARK;
+    const missedCount = total - score;
     return (
       <ScreenShell title={quiz.title} showBack onBack={() => navigation?.goBack()}>
         <Card style={styles.resultCard}>
@@ -113,6 +151,26 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
             <Text style={sharedStyles.outlineButtonText}>Back to quizzes</Text>
           </TouchableOpacity>
         </Card>
+        {recommendedLesson && missedCount > 0 ? (
+          <Card style={styles.recommendCard}>
+            <Text style={styles.recommendTitle}>Review this lesson next</Text>
+            <Text style={styles.recommendText}>
+              {missedCount} question{missedCount === 1 ? '' : 's'} missed — this lesson
+              teaches exactly that material: {recommendedLesson.title}.
+            </Text>
+            <Text style={styles.recommendTextAr}>
+              راجع هذا الدرس — فهو يشرح نفس الموضوعات التي أخطأت فيها.
+            </Text>
+            <TouchableOpacity
+              style={[sharedStyles.primaryButton, styles.backButton]}
+              onPress={() =>
+                navigation?.navigate('LessonDetail', { lessonId: recommendedLesson.id })
+              }
+            >
+              <Text style={sharedStyles.primaryButtonText}>Open lesson</Text>
+            </TouchableOpacity>
+          </Card>
+        ) : null}
       </ScreenShell>
     );
   }
@@ -277,6 +335,28 @@ const styles = StyleSheet.create({
     marginBottom: SPACING.lg,
   },
   backButton: {
+    marginTop: SPACING.sm,
+  },
+  recommendCard: {
+    marginTop: SPACING.md,
+    borderColor: COLORS.cyan,
+  },
+  recommendTitle: {
+    color: COLORS.text,
+    fontSize: FONT_SIZE.md,
+    fontWeight: '800',
+  },
+  recommendText: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.md,
+    lineHeight: 22,
+    marginTop: SPACING.sm,
+  },
+  recommendTextAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 22,
+    textAlign: 'right',
     marginTop: SPACING.sm,
   },
 });

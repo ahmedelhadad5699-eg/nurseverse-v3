@@ -182,3 +182,25 @@ Fresh final run (real project):
 - Serve dist/ via python http.server: GET / → HTTP 200, GET bundle → HTTP 200
 - Screenshots: none — no chromium/Playwright/Puppeteer on this system
 - Secret scan: PASS, zero hits (previous run)
+
+## Update 2026-12-02 — agents, specialties, functional Store/Forum
+
+- `npx tsc --noEmit` — PASS, exit 0
+- `npx jest` — PASS: 6 suites, 150 tests, 0 failed (was 98: +21 agent
+  tests, +17 Store/Forum tests, +14 specialty tests)
+- `npx expo export --platform web` — PASS; dist served, index + bundle
+  HTTP 200
+- Agents (src/agents/): Study Coach SM-2-lite scheduling, Adaptive Quiz
+  missed-first ordering + lesson recommendation, Progress agent streaks /
+  milestones / next action — all pure functions, unit-tested.
+- Specialties Wave 1: 6 tracks, 12 lessons, 6 quiz sets / 24 questions,
+  6 decks / 36 cards; ROADMAP.md covers Waves 2–3.
+- Store/Forum: persistent cart + local library (no payment), user posts /
+  replies / likes persisted on-device (AsyncStorage).
+- Design-reference images: GitHub connector cannot transport binary
+  (create_or_update_file stores the literal string — verified with a
+  1x1 PNG round-trip test; the removal of that 96-byte test file is
+  still pending a GitHub write approval — it remains in
+  assets/design-reference/ as .upload-test-tiny.png until approved); the 26
+  images are stored as verified base64 text (*.b64) instead, with
+  scripts/decode-design-reference.sh to restore byte-identical originals.

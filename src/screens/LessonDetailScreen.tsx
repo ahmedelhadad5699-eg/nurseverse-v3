@@ -2,7 +2,7 @@ import React from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
-import { LESSONS } from '../data/lessons';
+import { getLessonById } from '../data/catalog';
 import { useProgress } from '../state/ProgressContext';
 import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
 import Card from '../components/Card';
@@ -17,7 +17,7 @@ type LessonDetailScreenProps = {
 export default function LessonDetailScreen({ navigation, route }: LessonDetailScreenProps) {
   const { isLessonComplete, markLessonComplete, markLessonIncomplete } = useProgress();
   const lessonId: string | undefined = route?.params?.lessonId;
-  const lesson = lessonId ? LESSONS.find((l) => l.id === lessonId) : undefined;
+  const lesson = lessonId ? getLessonById(lessonId) : undefined;
   const completed = lesson ? isLessonComplete(lesson.id) : false;
 
   if (!lesson) {

@@ -20,11 +20,13 @@ export type RootStackParamList = {
   Main: undefined;
   LessonDetail: { lessonId: string };
   QuizRunner: { setId: string };
-  FlashcardDeck: { deckId: string };
+  FlashcardDeck: { deckId: string; reviewOnly?: boolean };
   Calculator: { calcId: string };
   DiseaseDetail: { diseaseId: string };
   DKACarePlan: undefined;
   Diseases: undefined;
   Store: undefined;
   Forum: undefined;
+  Specialties: undefined;
+  SpecialtyDetail: { trackId: string };
 };

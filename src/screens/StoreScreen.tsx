@@ -3,9 +3,12 @@ import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
 import { STORE_CATEGORIES, STORE_PRODUCTS } from '../data/store';
+import type { StoreProduct } from '../data/types';
 import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
+import { useStore, type Receipt } from '../state/StoreContext';
 import Card from '../components/Card';
 import Chip from '../components/Chip';
+import EmptyState from '../components/EmptyState';
 import ScreenShell from '../components/ScreenShell';
 import SectionHeader from '../components/SectionHeader';
 
@@ -17,17 +20,81 @@ interface StoreScreenProps {
 
 export default function StoreScreen({ navigation }: StoreScreenProps) {
   const [category, setCategory] = useState('All');
-  const [added, setAdded] = useState<Record<string, boolean>>({});
+  const [receipt, setReceipt] = useState<Receipt | null>(null);
+  const store = useStore();
+  const { cart, library, cartCount, cartTotalPrice } = store;
 
   const visible =
     category === 'All'
       ? STORE_PRODUCTS
       : STORE_PRODUCTS.filter((p) => p.category === category);
 
+  const cartItems = STORE_PRODUCTS.filter((p) => (cart[p.id] ?? 0) > 0);
+  const libraryItems = STORE_PRODUCTS.filter((p) => library.includes(p.id));
+
+  const handleCheckout = () => {
+    if (cartCount === 0) return;
+    setReceipt(store.checkoutLocal());
+  };
+
+  const renderProduct = (product: StoreProduct) => {
+    const qty = cart[product.id] ?? 0;
+    const owned = store.isOwned(product.id);
+    return (
+      <Card key={product.id} style={styles.productCard}>
+        <View style={styles.productTop}>
+          <View style={styles.productText}>
+            <Text style={styles.productName}>{product.name}</Text>
+            <Text style={styles.productSub}>{product.description}</Text>
+            {product.descriptionAr ? (
+              <Text style={styles.productSubAr}>{product.descriptionAr}</Text>
+            ) : null}
+            <Text style={styles.productRating}>
+              ★ {product.rating} ({product.reviews})
+            </Text>
+            {owned ? <Text style={styles.ownedLabel}>In your library ✓</Text> : null}
+          </View>
+          {product.tag ? <Text style={styles.badge}>{product.tag}</Text> : null}
+        </View>
+        <View style={styles.productBottom}>
+          <Text style={styles.price}>
+            ${product.price.toFixed(2)}
+            {product.originalPrice !== undefined ? (
+              <Text style={styles.oldPrice}> ${product.originalPrice.toFixed(2)}</Text>
+            ) : null}
+          </Text>
+          {qty === 0 ? (
+            <TouchableOpacity style={styles.addButton} onPress={() => store.addToCart(product.id)}>
+              <Text style={styles.addButtonText}>Add to Cart</Text>
+            </TouchableOpacity>
+          ) : (
+            <View style={styles.stepper}>
+              <TouchableOpacity
+                style={styles.stepButton}
+                onPress={() => store.setQuantity(product.id, qty - 1)}
+                accessibilityLabel={`Decrease quantity of ${product.name}`}
+              >
+                <Text style={styles.stepButtonText}>−</Text>
+              </TouchableOpacity>
+              <Text style={styles.stepQty}>{qty}</Text>
+              <TouchableOpacity
+                style={styles.stepButton}
+                onPress={() => store.setQuantity(product.id, qty + 1)}
+                accessibilityLabel={`Increase quantity of ${product.name}`}
+              >
+                <Text style={styles.stepButtonText}>+</Text>
+              </TouchableOpacity>
+            </View>
+          )}
+        </View>
+      </Card>
+    );
+  };
+
   return (
     <ScreenShell
       title="Store"
-      subtitle="Everything you need for your nursing journey. Demo catalog — no checkout."
+      subtitle="Everything you need for your nursing journey. Local library only — no payment."
       showBack
       onBack={() => navigation?.goBack()}
     >
@@ -37,17 +104,115 @@ export default function StoreScreen({ navigation }: StoreScreenProps) {
         </Text>
         <Text style={styles.heroSub}>Medical supplies · Scrubs · Lab coats and more…</Text>
         <View style={styles.heroPerks}>
-          <Text style={styles.heroPerk}>Fast Shipping</Text>
-          <Text style={styles.heroPerk}>Secure Payment</Text>
-          <Text style={styles.heroPerk}>Support Anytime</Text>
+          <Text style={styles.heroPerk}>Saved on this device</Text>
+          <Text style={styles.heroPerk}>No payment</Text>
+          <Text style={styles.heroPerk}>Study reference</Text>
         </View>
       </Card>
 
-      <Card style={styles.demoNote}>
-        <Text style={styles.demoNoteText}>
-          Demo store — buttons are visual only. No payments and no checkout are connected.
+      <Card style={styles.localNote}>
+        <Text style={styles.localNoteText}>
+          Local library only — no payment is processed and nothing is shipped; items are saved on
+          this device for study reference.
         </Text>
       </Card>
+
+      {receipt ? (
+        <Card style={styles.receiptCard}>
+          <Text style={styles.receiptTitle}>Saved to your library ✓</Text>
+          <Text style={styles.receiptText}>
+            {receipt.items.length} item{receipt.items.length === 1 ? '' : 's'} saved · Total
+            ${receipt.total.toFixed(2)} · {new Date(receipt.dateISO).toLocaleString()}
+          </Text>
+          <Text style={styles.receiptText}>
+            No payment was processed — the items are stored on this device only.
+          </Text>
+          <TouchableOpacity style={styles.dismissButton} onPress={() => setReceipt(null)}>
+            <Text style={styles.dismissButtonText}>Dismiss</Text>
+          </TouchableOpacity>
+        </Card>
+      ) : null}
+
+      <SectionHeader title={`Cart (${cartCount})`} />
+      {cartItems.length === 0 ? (
+        <EmptyState title="Your cart is empty" message="Add items below to save them to your library." />
+      ) : (
+        <Card style={styles.cartCard}>
+          {cartItems.map((product) => {
+            const qty = cart[product.id] ?? 0;
+            return (
+              <View key={product.id} style={styles.cartLine}>
+                <View style={styles.cartLineText}>
+                  <Text style={styles.cartLineName}>{product.name}</Text>
+                  <Text style={styles.cartLinePrice}>
+                    ${product.price.toFixed(2)} × {qty} = ${(product.price * qty).toFixed(2)}
+                  </Text>
+                </View>
+                <View style={styles.stepper}>
+                  <TouchableOpacity
+                    style={styles.stepButton}
+                    onPress={() => store.setQuantity(product.id, qty - 1)}
+                    accessibilityLabel={`Decrease quantity of ${product.name}`}
+                  >
+                    <Text style={styles.stepButtonText}>−</Text>
+                  </TouchableOpacity>
+                  <Text style={styles.stepQty}>{qty}</Text>
+                  <TouchableOpacity
+                    style={styles.stepButton}
+                    onPress={() => store.setQuantity(product.id, qty + 1)}
+                    accessibilityLabel={`Increase quantity of ${product.name}`}
+                  >
+                    <Text style={styles.stepButtonText}>+</Text>
+                  </TouchableOpacity>
+                  <TouchableOpacity
+                    style={styles.removeButton}
+                    onPress={() => store.removeFromCart(product.id)}
+                  >
+                    <Text style={styles.removeButtonText}>Remove</Text>
+                  </TouchableOpacity>
+                </View>
+              </View>
+            );
+          })}
+          <View style={styles.cartTotalRow}>
+            <Text style={styles.cartTotalLabel}>Total</Text>
+            <Text style={styles.cartTotalValue}>${cartTotalPrice.toFixed(2)}</Text>
+          </View>
+          <TouchableOpacity style={sharedStyles.primaryButton} onPress={handleCheckout}>
+            <Text style={sharedStyles.primaryButtonText}>
+              Save to my library — no payment
+            </Text>
+          </TouchableOpacity>
+          <TouchableOpacity style={styles.clearButton} onPress={store.clearCart}>
+            <Text style={styles.clearButtonText}>Clear cart</Text>
+          </TouchableOpacity>
+        </Card>
+      )}
+
+      <SectionHeader title={`My Library (${library.length})`} />
+      {libraryItems.length === 0 ? (
+        <EmptyState
+          title="Your library is empty"
+          message="Save items from your cart and they will appear here for study reference."
+        />
+      ) : (
+        libraryItems.map((product) => (
+          <Card key={product.id} style={styles.productCard}>
+            <View style={styles.productTop}>
+              <View style={styles.productText}>
+                <Text style={styles.productName}>{product.name}</Text>
+                <Text style={styles.productSub}>{product.description}</Text>
+              </View>
+              <TouchableOpacity
+                style={styles.removeButton}
+                onPress={() => store.removeFromLibrary(product.id)}
+              >
+                <Text style={styles.removeButtonText}>Remove</Text>
+              </TouchableOpacity>
+            </View>
+          </Card>
+        ))
+      )}
 
       <SectionHeader title="Shop by Category" />
       <View style={styles.chips}>
@@ -63,36 +228,7 @@ export default function StoreScreen({ navigation }: StoreScreenProps) {
           <Text style={styles.emptyText}>No products in this category yet.</Text>
         </Card>
       ) : (
-        visible.map((product) => (
-          <Card key={product.id} style={styles.productCard}>
-            <View style={styles.productTop}>
-              <View style={styles.productText}>
-                <Text style={styles.productName}>{product.name}</Text>
-                <Text style={styles.productSub}>{product.description}</Text>
-                <Text style={styles.productRating}>
-                  ★ {product.rating} ({product.reviews})
-                </Text>
-              </View>
-              {product.tag ? <Text style={styles.badge}>{product.tag}</Text> : null}
-            </View>
-            <View style={styles.productBottom}>
-              <Text style={styles.price}>
-                ${product.price.toFixed(2)}
-                {product.originalPrice !== undefined ? (
-                  <Text style={styles.oldPrice}> ${product.originalPrice.toFixed(2)}</Text>
-                ) : null}
-              </Text>
-              <TouchableOpacity
-                style={[styles.addButton, added[product.id] ? styles.addedButton : null]}
-                onPress={() => setAdded((prev) => ({ ...prev, [product.id]: !prev[product.id] }))}
-              >
-                <Text style={styles.addButtonText}>
-                  {added[product.id] ? 'Added ✓' : 'Add to Cart'}
-                </Text>
-              </TouchableOpacity>
-            </View>
-          </Card>
-        ))
+        visible.map(renderProduct)
       )}
     </ScreenShell>
   );
@@ -128,15 +264,91 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     fontWeight: '700',
   },
-  demoNote: {
+  localNote: {
     marginTop: SPACING.md,
     borderColor: COLORS.warning,
     backgroundColor: COLORS.warningDim,
   },
-  demoNoteText: {
+  localNoteText: {
     color: COLORS.text,
     fontSize: FONT_SIZE.sm,
     lineHeight: 20,
+  },
+  receiptCard: {
+    marginTop: SPACING.md,
+    borderColor: COLORS.success,
+    backgroundColor: COLORS.successDim,
+  },
+  receiptTitle: {
+    color: COLORS.text,
+    fontSize: FONT_SIZE.md,
+    fontWeight: '800',
+  },
+  receiptText: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 20,
+    marginTop: 4,
+  },
+  dismissButton: {
+    marginTop: SPACING.md,
+    alignSelf: 'flex-start',
+  },
+  dismissButtonText: {
+    color: COLORS.cyan,
+    fontSize: FONT_SIZE.sm,
+    fontWeight: '700',
+  },
+  cartCard: {
+    marginBottom: SPACING.sm,
+  },
+  cartLine: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingVertical: SPACING.sm,
+    borderBottomWidth: 1,
+    borderBottomColor: COLORS.borderSoft,
+  },
+  cartLineText: {
+    flex: 1,
+    marginRight: SPACING.sm,
+  },
+  cartLineName: {
+    color: COLORS.text,
+    fontSize: FONT_SIZE.md,
+    fontWeight: '700',
+  },
+  cartLinePrice: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    marginTop: 2,
+  },
+  cartTotalRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    paddingVertical: SPACING.md,
+  },
+  cartTotalLabel: {
+    color: COLORS.text,
+    fontSize: FONT_SIZE.md,
+    fontWeight: '700',
+  },
+  cartTotalValue: {
+    color: COLORS.cyan,
+    fontSize: FONT_SIZE.lg,
+    fontWeight: '800',
+  },
+  clearButton: {
+    marginTop: SPACING.sm,
+    alignItems: 'center',
+    paddingVertical: SPACING.sm,
+  },
+  clearButtonText: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    fontWeight: '700',
   },
   chips: {
     flexDirection: 'row',
@@ -164,8 +376,20 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     marginTop: 4,
   },
+  productSubAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    marginTop: 2,
+    textAlign: 'right',
+  },
   productRating: {
     color: COLORS.warning,
+    fontSize: FONT_SIZE.sm,
+    fontWeight: '700',
+    marginTop: 4,
+  },
+  ownedLabel: {
+    color: COLORS.success,
     fontSize: FONT_SIZE.sm,
     fontWeight: '700',
     marginTop: 4,
@@ -207,13 +431,47 @@ const styles = StyleSheet.create({
     paddingHorizontal: SPACING.lg,
     paddingVertical: 10,
   },
-  addedButton: {
-    backgroundColor: COLORS.success,
-  },
   addButtonText: {
     color: COLORS.background,
     fontSize: FONT_SIZE.sm,
     fontWeight: '800',
+  },
+  stepper: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: SPACING.sm,
+  },
+  stepButton: {
+    width: 32,
+    height: 32,
+    borderRadius: 16,
+    backgroundColor: COLORS.surface3,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  stepButtonText: {
+    color: COLORS.cyan,
+    fontSize: FONT_SIZE.lg,
+    fontWeight: '800',
+    lineHeight: 20,
+  },
+  stepQty: {
+    color: COLORS.text,
+    fontSize: FONT_SIZE.md,
+    fontWeight: '800',
+    minWidth: 20,
+    textAlign: 'center',
+  },
+  removeButton: {
+    paddingHorizontal: SPACING.sm,
+    paddingVertical: 6,
+  },
+  removeButtonText: {
+    color: COLORS.danger,
+    fontSize: FONT_SIZE.sm,
+    fontWeight: '700',
   },
   emptyText: {
     color: COLORS.muted,

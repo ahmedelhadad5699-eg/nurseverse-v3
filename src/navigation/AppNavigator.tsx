@@ -33,6 +33,8 @@ import DiseaseDetailScreen from '../screens/DiseaseDetailScreen';
 import MoreScreen from '../screens/MoreScreen';
 import StoreScreen from '../screens/StoreScreen';
 import ForumScreen from '../screens/ForumScreen';
+import SpecialtiesScreen from '../screens/SpecialtiesScreen';
+import SpecialtyDetailScreen from '../screens/SpecialtyDetailScreen';
 
 // react-native-screens safe defaults (native-stack enables screens
 // itself, but calling this explicitly is harmless on all platforms).
@@ -103,6 +105,10 @@ function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): Re
       return StoreScreen;
     case 'Forum':
       return ForumScreen;
+    case 'Specialties':
+      return SpecialtiesScreen;
+    case 'SpecialtyDetail':
+      return SpecialtyDetailScreen;
     default:
       return makePlaceholder('NurseVerse');
   }
@@ -166,6 +172,16 @@ export default function AppNavigator() {
           name="Forum"
           component={resolveScreen('Forum')}
           options={{ title: 'Forum' }}
+        />
+        <Stack.Screen
+          name="Specialties"
+          component={resolveScreen('Specialties')}
+          options={{ title: 'Specialty Tracks' }}
+        />
+        <Stack.Screen
+          name="SpecialtyDetail"
+          component={resolveScreen('SpecialtyDetail')}
+          options={{ title: 'Specialty' }}
         />
       </Stack.Navigator>
     </NavigationContainer>

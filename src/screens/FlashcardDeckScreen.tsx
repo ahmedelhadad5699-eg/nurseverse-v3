@@ -1,9 +1,10 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
-import { FLASHCARD_DECKS } from '../data/flashcards';
+import { getDeckById } from '../data/catalog';
 import { useProgress } from '../state/ProgressContext';
+import { dayString, dueCards } from '../agents/studyCoach';
 import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
 import Card from '../components/Card';
 import EmptyState from '../components/EmptyState';
@@ -16,23 +17,33 @@ type FlashcardDeckScreenProps = {
 };
 
 export default function FlashcardDeckScreen({ navigation, route }: FlashcardDeckScreenProps) {
-  const { setFlashcardMastery } = useProgress();
+  const { setFlashcardMastery, cardReviews, recordCardReview } = useProgress();
   const deckId: string | undefined = route?.params?.deckId;
-  const deck = deckId ? FLASHCARD_DECKS.find((d) => d.id === deckId) : undefined;
+  const reviewOnly = route?.params?.reviewOnly === true;
+  const deck = deckId ? getDeckById(deckId) : undefined;
 
   const [index, setIndex] = useState(0);
   const [known, setKnown] = useState(0);
   const [learning, setLearning] = useState(0);
   const [done, setDone] = useState(false);
 
-  const total = deck?.cards.length ?? 0;
+  const today = dayString(new Date());
+  // Review mode studies only the cards the Study Coach says are due.
+  const cards = useMemo(() => {
+    if (!deck) return [];
+    if (!reviewOnly) return deck.cards;
+    return dueCards([deck], cardReviews, today).map((d) => d.card);
+  }, [deck, reviewOnly, cardReviews, today]);
+  const total = cards.length;
 
   // Record mastery in progress state once the deck is finished.
+  // Review mode only reschedules cards — it must not overwrite the
+  // deck's full-run mastery numbers.
   useEffect(() => {
-    if (done && deckId && total > 0) {
+    if (done && deckId && total > 0 && !reviewOnly) {
       setFlashcardMastery(deckId, { known, total });
     }
-  }, [done, deckId, known, total, setFlashcardMastery]);
+  }, [done, deckId, known, total, reviewOnly, setFlashcardMastery]);
 
   if (!deck) {
     return (
@@ -47,11 +58,27 @@ export default function FlashcardDeckScreen({ navigation, route }: FlashcardDeck
     );
   }
 
-  const card = deck.cards[index];
+  if (reviewOnly && total === 0) {
+    return (
+      <ScreenShell title={deck.title} showBack onBack={() => navigation?.goBack()}>
+        <EmptyState
+          title="All caught up"
+          message="No cards are due for review in this deck right now. Come back tomorrow — the Study Coach schedules the next review."
+          actionLabel="Back to decks"
+          onAction={() => navigation?.goBack()}
+        />
+      </ScreenShell>
+    );
+  }
+
+  const card = cards[index];
   const reviewed = known + learning;
   const progress = total === 0 ? 0 : reviewed / total;
 
   const handleMark = (knewIt: boolean) => {
+    if (!card) return;
+    // Advance this card's spaced-repetition schedule (Study Coach).
+    recordCardReview(card.id, knewIt);
     if (knewIt) setKnown((prev) => prev + 1);
     else setLearning((prev) => prev + 1);
     if (index + 1 >= total) {
@@ -72,14 +99,18 @@ export default function FlashcardDeckScreen({ navigation, route }: FlashcardDeck
     return (
       <ScreenShell title={deck.title} showBack onBack={() => navigation?.goBack?.()}>
         <Card style={styles.resultCard}>
-          <Text style={styles.resultTitle}>Deck complete!</Text>
+          <Text style={styles.resultTitle}>
+            {reviewOnly ? 'Review complete!' : 'Deck complete!'}
+          </Text>
           <Text style={styles.resultScore}>
             {known} known · {learning} still learning
           </Text>
           <Text style={styles.resultText}>
-            {total === 0
-              ? 'This deck is empty.'
-              : `You knew ${known} of ${total} cards. Review the "still learning" cards again tomorrow for the best retention.`}
+            {reviewOnly
+              ? 'Cards you missed are due again today; the ones you knew return on their scheduled day. The Study Coach keeps the schedule for you.'
+              : total === 0
+                ? 'This deck is empty.'
+                : `You knew ${known} of ${total} cards. Review the "still learning" cards again tomorrow for the best retention.`}
           </Text>
           <TouchableOpacity style={sharedStyles.primaryButton} onPress={handleRestart}>
             <Text style={sharedStyles.primaryButtonText}>Study again</Text>
@@ -98,7 +129,11 @@ export default function FlashcardDeckScreen({ navigation, route }: FlashcardDeck
   return (
     <ScreenShell
       title={deck.title}
-      subtitle={`Card ${index + 1} of ${total} · ${known} known · ${learning} still learning`}
+      subtitle={
+        reviewOnly
+          ? `Review mode · Card ${index + 1} of ${total} due · ${known} known · ${learning} still learning`
+          : `Card ${index + 1} of ${total} · ${known} known · ${learning} still learning`
+      }
       showBack
       onBack={() => navigation?.goBack()}
     >

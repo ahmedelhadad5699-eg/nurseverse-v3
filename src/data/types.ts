@@ -185,6 +185,14 @@ export interface DkaPlan {
   sourceNote: string;
 }
 
+export interface ForumReply {
+  id: string;
+  author: string;
+  body: string;
+  timeAgo: string;
+  likes: number;
+}
+
 export interface ForumPost {
   id: string;
   author: string;

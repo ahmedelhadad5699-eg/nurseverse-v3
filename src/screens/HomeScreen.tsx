@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useMemo } from 'react';
 import { ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
@@ -7,6 +7,17 @@ import Card from '../components/Card';
 import ProgressRing from '../components/ProgressRing';
 import SectionHeader from '../components/SectionHeader';
 import StatCard from '../components/StatCard';
+import { ALL_DECKS, ALL_LESSONS, ALL_QUIZ_SETS } from '../data/catalog';
+import { SPECIALTY_TRACKS } from '../data/specialties';
+import { FORUM_POSTS } from '../data/forum';
+import { useProgressOptional } from '../state/ProgressContext';
+import { dayString, dueByDeck, dueCards } from '../agents/studyCoach';
+import {
+  computeStreak,
+  nextAction,
+  nextMilestone,
+  overallProgress,
+} from '../agents/progressAgent';
 
 type AppNavigation = NavigationProp<RootStackParamList & TabParamList>;
 
@@ -14,70 +25,166 @@ interface HomeScreenProps {
   navigation?: AppNavigation;
 }
 
-// DEMO DATA — placeholder content until src/data/ is wired by the data agent.
-const QUICK_ACTIONS: { id: string; title: string; sub: string; route: 'Learn' | 'Quizzes' | 'Tools' }[] = [
-  { id: 'learn', title: 'Continue Learning', sub: 'Cardiovascular System', route: 'Learn' },
-  { id: 'quiz', title: 'Practice Quiz', sub: 'DKA review quiz ready', route: 'Quizzes' },
-  { id: 'sim', title: 'Simulation Lab', sub: 'Clinical tools & cases', route: 'Tools' },
-  { id: 'plan', title: 'Study Plan', sub: 'Week 4 of 12', route: 'Learn' },
-];
-
-const LEVELS = [
-  { id: 'L1', title: 'Level 1', sub: 'Foundations of Nursing', progress: 1 },
-  { id: 'L2', title: 'Level 2', sub: 'Anatomy & Physiology', progress: 0.92 },
-  { id: 'L3', title: 'Level 3', sub: 'Respiratory System', progress: 0.78 },
-  { id: 'L4', title: 'Level 4', sub: 'Cardiovascular System', progress: 0.65 },
-  { id: 'L5', title: 'Level 5', sub: 'Critical Care Basics', progress: 0.2 },
-];
-
-// NOTE: Store and Forum screens exist (src/screens/StoreScreen.tsx,
-// src/screens/ForumScreen.tsx) but are not registered in AppNavigator yet.
-// Until the navigation agent registers them, these tiles open the More tab.
-const TILES: { id: string; title: string; sub: string; route: 'More' | 'Quizzes' | 'Diseases' | 'Store' | 'Forum' }[] = [
-  { id: 'store', title: 'Store', sub: 'Scrubs, books & supplies', route: 'Store' },
-  { id: 'forum', title: 'Forum', sub: 'Ask & discuss with nurses', route: 'Forum' },
-  { id: 'challenges', title: 'Challenges', sub: 'Weekly quiz streak', route: 'Quizzes' },
-  { id: 'diseases', title: 'Diseases Library', sub: '222 diseases, one key sign each', route: 'Diseases' },
-];
-
-const COMMUNITY_POSTS = [
-  {
-    id: 'c1',
-    author: 'Fatma Hassan',
-    time: '2h ago',
-    text: 'Need advice: How do you handle stress during clinical rotations?',
-    likes: 248,
-    comments: 34,
-  },
-  {
-    id: 'c2',
-    author: 'Omar Ali',
-    time: '4h ago',
-    text: 'Great experience at yesterday\u2019s simulation lab! The team was amazing.',
-    likes: 156,
-    comments: 12,
-  },
-];
-
-const UPCOMING_EXAMS = [
-  { id: 'dka-distinctive-presentations', title: 'DKA & Distinctive Presentations', meta: '12 questions · Review Quiz', date: 'Oct 30' },
-  { id: 'dka-deep-dive', title: 'DKA Deep Dive', meta: '8 questions · NCLEX-style', date: 'Nov 02' },
-];
-
 export default function HomeScreen({ navigation }: HomeScreenProps) {
+  const {
+    completedLessonIds,
+    quizBestScores,
+    quizAttempts,
+    flashcardMastery,
+    activityDays,
+    cardReviews,
+  } = useProgressOptional();
+
+  const today = dayString(new Date());
+
+  // Study Coach agent: today's spaced-repetition queue.
+  const due = useMemo(
+    () => dueCards(ALL_DECKS, cardReviews, today),
+    [cardReviews, today],
+  );
+  const dueGroups = useMemo(() => dueByDeck(due), [due]);
+
+  // Progress agent: streak, overall score, milestone, one next action.
+  const streak = useMemo(() => computeStreak(activityDays, today), [activityDays, today]);
+  const totalLessons = ALL_LESSONS.length;
+  const completedCount = completedLessonIds.size;
+  const overall = useMemo(
+    () =>
+      overallProgress({
+        completedLessonIds: Array.from(completedLessonIds),
+        totalLessons,
+        quizBestScores,
+        flashcardMastery,
+        activityDays,
+      }),
+    [completedLessonIds, totalLessons, quizBestScores, flashcardMastery, activityDays],
+  );
+  const milestone = nextMilestone(completedCount, totalLessons);
+  const nextLesson = ALL_LESSONS.find((lesson) => !completedLessonIds.has(lesson.id));
+
+  const weakestQuizSet = useMemo(() => {
+    const attempts = Object.values(quizAttempts);
+    if (attempts.length === 0) return undefined;
+    const weakest = attempts.reduce((a, b) => (a.pct <= b.pct ? a : b));
+    if (weakest.pct >= 100) return undefined;
+    const set = ALL_QUIZ_SETS.find((s) => s.id === weakest.setId);
+    return set ? { id: set.id, title: set.title } : undefined;
+  }, [quizAttempts]);
+
+  const action = nextAction({
+    dueCount: due.length,
+    firstDueDeckId: dueGroups[0]?.deckId,
+    nextLesson: nextLesson ? { id: nextLesson.id, title: nextLesson.title } : undefined,
+    weakestQuizSet,
+    streak,
+  });
+
+  const passedQuizzes = Object.values(quizAttempts).filter((a) => a.pct >= 70).length;
+
+  const goToNextAction = () => {
+    if (action.kind === 'review' && action.params?.deckId) {
+      navigation?.navigate('FlashcardDeck', {
+        deckId: String(action.params.deckId),
+        reviewOnly: true,
+      });
+    } else if (action.kind === 'lesson' && action.params?.lessonId) {
+      navigation?.navigate('LessonDetail', { lessonId: String(action.params.lessonId) });
+    } else if (action.kind === 'quiz' && action.params?.setId) {
+      navigation?.navigate('QuizRunner', { setId: String(action.params.setId) });
+    } else {
+      navigation?.navigate('Learn');
+    }
+  };
+  const avgQuiz =
+    Object.values(quizBestScores).length > 0
+      ? Math.round(
+          Object.values(quizBestScores).reduce((s, v) => s + v, 0) /
+            Object.values(quizBestScores).length,
+        )
+      : null;
+
+  const currentLevel = nextLesson ? nextLesson.level : 5;
+  const levels = useMemo(() => {
+    const map = new Map<number, { level: number; levelName: string; total: number; done: number }>();
+    for (const lesson of ALL_LESSONS) {
+      const entry = map.get(lesson.level) ?? {
+        level: lesson.level,
+        levelName: lesson.levelName,
+        total: 0,
+        done: 0,
+      };
+      entry.total += 1;
+      if (completedLessonIds.has(lesson.id)) entry.done += 1;
+      map.set(lesson.level, entry);
+    }
+    return Array.from(map.values()).sort((a, b) => a.level - b.level);
+  }, [completedLessonIds]);
+
+  const quickActions: {
+    id: string;
+    title: string;
+    sub: string;
+    route: 'Learn' | 'Quizzes' | 'Flashcards' | 'Specialties';
+  }[] = [
+    {
+      id: 'learn',
+      title: 'Continue Learning',
+      sub: nextLesson ? nextLesson.title : 'All lessons complete',
+      route: 'Learn',
+    },
+    {
+      id: 'quiz',
+      title: 'Practice Quiz',
+      sub: `${ALL_QUIZ_SETS.length} quiz sets · NCLEX-style`,
+      route: 'Quizzes',
+    },
+    {
+      id: 'review',
+      title: 'Review Due Cards',
+      sub: due.length > 0 ? `${due.length} cards due today` : 'Nothing due — all caught up',
+      route: 'Flashcards',
+    },
+    {
+      id: 'specialties',
+      title: 'Specialty Tracks',
+      sub: `${SPECIALTY_TRACKS.length} specialties · ICU, ER, Peds & more`,
+      route: 'Specialties',
+    },
+  ];
+
+  const tiles: {
+    id: string;
+    title: string;
+    sub: string;
+    route: 'More' | 'Quizzes' | 'Diseases' | 'Store' | 'Forum' | 'Specialties';
+  }[] = [
+    { id: 'specialties', title: 'Specialties', sub: 'Tracks for every nursing field', route: 'Specialties' },
+    { id: 'store', title: 'Store', sub: 'Scrubs, books & supplies', route: 'Store' },
+    { id: 'forum', title: 'Forum', sub: 'Ask & discuss with nurses', route: 'Forum' },
+    { id: 'challenges', title: 'Challenges', sub: 'Weekly quiz streak', route: 'Quizzes' },
+    { id: 'diseases', title: 'Diseases Library', sub: '222 diseases, one key sign each', route: 'Diseases' },
+  ];
+
+  const communityPosts = FORUM_POSTS.slice(0, 2);
+  const upcomingExams = ALL_QUIZ_SETS.slice(0, 2);
+
   return (
     <ScrollView style={sharedStyles.screenContainer} contentContainerStyle={styles.content}>
       <Text style={styles.greeting}>Welcome back,</Text>
-      <Text style={styles.name}>Sarah Ahmed</Text>
-      <Text style={styles.levelLine}>Level 4 · 65% complete · Nursing Student</Text>
+      <Text style={styles.name}>Nurse</Text>
+      <Text style={styles.levelLine}>
+        Level {currentLevel} · {overall}% complete · Nursing Student
+      </Text>
 
       <Card style={styles.progressCard}>
         <View style={styles.progressRow}>
-          <ProgressRing progress={0.65} size={128} thickness={11} subLabel="Level 4" />
+          <ProgressRing progress={overall / 100} size={128} thickness={11} subLabel={`Level ${currentLevel}`} />
           <View style={styles.progressText}>
             <Text style={styles.progressTitle}>My Learning Progress</Text>
             <Text style={styles.progressSub}>
-              You are 65% through Level 4. Keep going — the next milestone unlocks at 75%.
+              {milestone
+                ? `You are ${overall}% through your learning. ${milestone.lessonsRemaining} more lesson${milestone.lessonsRemaining === 1 ? '' : 's'} to reach ${milestone.next}%.`
+                : 'All lessons complete — keep your streak alive with reviews and quizzes.'}
             </Text>
             <TouchableOpacity
               style={sharedStyles.primaryButton}
@@ -90,53 +197,103 @@ export default function HomeScreen({ navigation }: HomeScreenProps) {
       </Card>
 
       <View style={styles.statsRow}>
-        <StatCard label="Lessons Done" value="48" sub="of 72" />
-        <StatCard label="Quizzes Passed" value="16" sub="avg 92%" />
-        <StatCard label="Study Streak" value="12 days" sub="keep it up" />
+        <StatCard label="Lessons Done" value={String(completedCount)} sub={`of ${totalLessons}`} />
+        <StatCard
+          label="Quizzes Passed"
+          value={String(passedQuizzes)}
+          sub={avgQuiz === null ? 'no attempts yet' : `avg ${avgQuiz}%`}
+        />
+        <StatCard
+          label="Study Streak"
+          value={streak === 0 ? '0 days' : `${streak} day${streak === 1 ? '' : 's'}`}
+          sub={streak > 0 ? 'keep it up' : 'study today to start'}
+        />
       </View>
+
+      <SectionHeader title="Your next step" />
+      <Card style={styles.actionCard} onPress={goToNextAction}>
+        <Text style={styles.actionEyebrow}>
+          {action.kind === 'review'
+            ? 'STUDY COACH · REVIEW DUE'
+            : action.kind === 'lesson'
+              ? 'PROGRESS · NEXT LESSON'
+              : action.kind === 'quiz'
+                ? 'ADAPTIVE QUIZ · RETRY'
+                : 'PROGRESS · STREAK'}
+        </Text>
+        <Text style={styles.lessonTitle}>{action.title}</Text>
+        <Text style={styles.lessonSub}>{action.detail}</Text>
+        <Text style={styles.lessonSubAr}>{action.titleAr}</Text>
+      </Card>
 
       <SectionHeader title="Quick Actions" />
       <View style={styles.grid2}>
-        {QUICK_ACTIONS.map((action) => (
-          <Card key={action.id} onPress={() => navigation?.navigate(action.route)} style={styles.gridCard}>
-            <Text style={styles.gridTitle}>{action.title}</Text>
-            <Text style={styles.gridSub}>{action.sub}</Text>
+        {quickActions.map((quickAction) => (
+          <Card key={quickAction.id} onPress={() => navigation?.navigate(quickAction.route)} style={styles.gridCard}>
+            <Text style={styles.gridTitle}>{quickAction.title}</Text>
+            <Text style={styles.gridSub}>{quickAction.sub}</Text>
           </Card>
         ))}
       </View>
 
-      <SectionHeader
-        title="Current Lesson"
-        actionLabel="Open"
-        onAction={() => navigation?.navigate('LessonDetail', { lessonId: 'cardio-01' })}
-      />
-      <Card onPress={() => navigation?.navigate('LessonDetail', { lessonId: 'cardio-01' })}>
-        <Text style={styles.lessonEyebrow}>Level 4 · Cardiovascular System</Text>
-        <Text style={styles.lessonTitle}>Cardiac Assessment: Heart Sounds &amp; Pulses</Text>
-        <Text style={styles.lessonSub}>
-          Learn to assess S1 and S2, palpate peripheral pulses, and spot abnormal findings.
-        </Text>
-        <Text style={styles.lessonSubAr}>تعلّم تقييم أصوات القلب والنبض الطرفي واكتشاف العلامات غير الطبيعية.</Text>
-        <View style={styles.lessonMeta}>
-          <Text style={styles.lessonMetaText}>12 min left</Text>
-          <Text style={styles.lessonMetaText}>65% complete</Text>
-        </View>
-      </Card>
+      {nextLesson ? (
+        <>
+          <SectionHeader
+            title="Current Lesson"
+            actionLabel="Open"
+            onAction={() => navigation?.navigate('LessonDetail', { lessonId: nextLesson.id })}
+          />
+          <Card onPress={() => navigation?.navigate('LessonDetail', { lessonId: nextLesson.id })}>
+            <Text style={styles.lessonEyebrow}>
+              Level {nextLesson.level} · {nextLesson.levelName}
+            </Text>
+            <Text style={styles.lessonTitle}>{nextLesson.title}</Text>
+            <Text style={styles.lessonSub}>{nextLesson.subtitle}</Text>
+            {nextLesson.subtitleAr ? <Text style={styles.lessonSubAr}>{nextLesson.subtitleAr}</Text> : null}
+            <View style={styles.lessonMeta}>
+              <Text style={styles.lessonMetaText}>{nextLesson.durationMin} min</Text>
+              <Text style={styles.lessonMetaText}>{nextLesson.sections.length} sections</Text>
+            </View>
+          </Card>
+        </>
+      ) : null}
+
+      {dueGroups.length > 0 ? (
+        <>
+          <SectionHeader title="Due for review" actionLabel="Review" onAction={() => navigation?.navigate('Flashcards')} />
+          {dueGroups.map((group) => (
+            <Card
+              key={group.deckId}
+              style={styles.postCard}
+              onPress={() =>
+                navigation?.navigate('FlashcardDeck', { deckId: group.deckId, reviewOnly: true })
+              }
+            >
+              <Text style={styles.lessonTitle}>{group.deckTitle}</Text>
+              <Text style={styles.lessonSub}>
+                {group.count} card{group.count === 1 ? '' : 's'} due — spaced repetition picked them for today.
+              </Text>
+            </Card>
+          ))}
+        </>
+      ) : null}
 
       <SectionHeader title="Explore Learning Levels" actionLabel="View all" onAction={() => navigation?.navigate('Learn')} />
       <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.horizontal}>
-        {LEVELS.map((level) => (
-          <Card key={level.id} onPress={() => navigation?.navigate('Learn')} style={styles.levelCard}>
-            <Text style={styles.levelTitle}>{level.title}</Text>
-            <Text style={styles.levelSub}>{level.sub}</Text>
-            <Text style={styles.levelPct}>{Math.round(level.progress * 100)}% complete</Text>
+        {levels.map((level) => (
+          <Card key={level.level} onPress={() => navigation?.navigate('Learn')} style={styles.levelCard}>
+            <Text style={styles.levelTitle}>Level {level.level}</Text>
+            <Text style={styles.levelSub}>{level.levelName}</Text>
+            <Text style={styles.levelPct}>
+              {level.done}/{level.total} lessons · {level.total === 0 ? 0 : Math.round((level.done / level.total) * 100)}% complete
+            </Text>
           </Card>
         ))}
       </ScrollView>
 
       <SectionHeader title="Explore NurseVerse" />
       <View style={styles.grid2}>
-        {TILES.map((tile) => (
+        {tiles.map((tile) => (
           <Card key={tile.id} onPress={() => navigation?.navigate(tile.route)} style={styles.gridCard}>
             <Text style={styles.gridTitle}>{tile.title}</Text>
             <Text style={styles.gridSub}>{tile.sub}</Text>
@@ -145,12 +302,12 @@ export default function HomeScreen({ navigation }: HomeScreenProps) {
       </View>
 
       <SectionHeader title="Latest from Community" actionLabel="View all" onAction={() => navigation?.navigate('Forum')} />
-      {COMMUNITY_POSTS.map((post) => (
+      {communityPosts.map((post) => (
         <Card key={post.id} style={styles.postCard} onPress={() => navigation?.navigate('Forum')}>
           <Text style={styles.postAuthor}>
-            {post.author} <Text style={styles.postTime}>· {post.time}</Text>
+            {post.author} <Text style={styles.postTime}>· {post.timeAgo}</Text>
           </Text>
-          <Text style={styles.postText}>{post.text}</Text>
+          <Text style={styles.postText}>{post.title}</Text>
           <Text style={styles.postMeta}>
             {post.likes} likes · {post.comments} comments
           </Text>
@@ -158,7 +315,7 @@ export default function HomeScreen({ navigation }: HomeScreenProps) {
       ))}
 
       <SectionHeader title="Upcoming Exams" actionLabel="View all" onAction={() => navigation?.navigate('Quizzes')} />
-      {UPCOMING_EXAMS.map((exam) => (
+      {upcomingExams.map((exam) => (
         <Card
           key={exam.id}
           style={styles.postCard}
@@ -167,9 +324,9 @@ export default function HomeScreen({ navigation }: HomeScreenProps) {
           <View style={styles.examRow}>
             <View style={styles.examText}>
               <Text style={styles.lessonTitle}>{exam.title}</Text>
-              <Text style={styles.lessonSub}>{exam.meta}</Text>
+              <Text style={styles.lessonSub}>{exam.questions.length} questions · {exam.category}</Text>
             </View>
-            <Text style={styles.examDate}>{exam.date}</Text>
+            <Text style={styles.examDate}>{exam.questions.length} Qs</Text>
           </View>
         </Card>
       ))}
@@ -245,6 +402,17 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     marginTop: 4,
     lineHeight: 19,
+  },
+  actionCard: {
+    borderColor: COLORS.cyan,
+    backgroundColor: COLORS.surface2,
+  },
+  actionEyebrow: {
+    color: COLORS.cyan,
+    fontSize: FONT_SIZE.xs,
+    fontWeight: '700',
+    letterSpacing: 0.5,
+    textTransform: 'uppercase',
   },
   lessonEyebrow: {
     color: COLORS.cyan,

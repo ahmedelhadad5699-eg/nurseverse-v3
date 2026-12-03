@@ -2,7 +2,7 @@ import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
-import { FLASHCARD_DECKS } from '../data/flashcards';
+import { ALL_DECKS } from '../data/catalog';
 import { useProgress } from '../state/ProgressContext';
 import { COLORS, FONT_SIZE, SPACING } from '../theme';
 import Card from '../components/Card';
@@ -24,7 +24,7 @@ export default function FlashcardsScreen({ navigation }: FlashcardsScreenProps) 
       showBack
       onBack={() => navigation?.goBack()}
     >
-      {FLASHCARD_DECKS.map((deck) => {
+      {ALL_DECKS.map((deck) => {
         const mastery = flashcardMastery[deck.id];
         const ratio =
           mastery && mastery.total > 0 ? Math.min(1, mastery.known / mastery.total) : 0;

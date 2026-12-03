@@ -61,9 +61,10 @@ describe('AppNavigator', () => {
     expect(renderer!.toJSON()).not.toBeNull();
 
     const texts = allRenderedText(renderer!.root);
-    // HomeScreen greeting (src/screens/HomeScreen.tsx).
+    // HomeScreen greeting (src/screens/HomeScreen.tsx) — real progress
+    // data now; no hardcoded demo name.
     expect(texts).toContain('Welcome back,');
-    expect(texts).toContain('Sarah Ahmed');
+    expect(texts).toContain('Nurse');
     expect(texts).toContain('My Learning Progress');
     // Bottom-tab labels (src/navigation/AppNavigator.tsx).
     expect(texts).toContain('Home');

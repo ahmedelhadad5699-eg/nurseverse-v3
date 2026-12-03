@@ -9,7 +9,7 @@ import ScreenShell from '../components/ScreenShell';
 import SearchBar from '../components/SearchBar';
 import StatCard from '../components/StatCard';
 import EmptyState from '../components/EmptyState';
-import { QUIZ_SETS } from '../data/quizzes';
+import { ALL_QUIZ_SETS } from '../data/catalog';
 
 type AppNavigation = NavigationProp<RootStackParamList & TabParamList>;
 
@@ -25,7 +25,7 @@ export default function QuizzesScreen({ navigation }: QuizzesScreenProps) {
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return QUIZ_SETS.filter((set) => {
+    return ALL_QUIZ_SETS.filter((set) => {
       const matchesFilter = filter === 'All' || set.category === filter;
       const matchesQuery =
         q.length === 0 ||
@@ -35,7 +35,7 @@ export default function QuizzesScreen({ navigation }: QuizzesScreenProps) {
     });
   }, [query, filter]);
 
-  const totalQuestions = QUIZ_SETS.reduce((sum, set) => sum + set.questions.length, 0);
+  const totalQuestions = ALL_QUIZ_SETS.reduce((sum, set) => sum + set.questions.length, 0);
 
   return (
     <ScreenShell
@@ -45,7 +45,7 @@ export default function QuizzesScreen({ navigation }: QuizzesScreenProps) {
       onBack={() => navigation?.goBack()}
     >
       <View style={styles.statsRow}>
-        <StatCard label="Quiz Sets" value={String(QUIZ_SETS.length)} />
+        <StatCard label="Quiz Sets" value={String(ALL_QUIZ_SETS.length)} />
         <StatCard label="Questions" value={String(totalQuestions)} />
         <StatCard label="Pass Mark" value="70%" />
       </View>

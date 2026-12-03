@@ -2,7 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
-import { LESSONS } from '../data/lessons';
+import { ALL_LESSONS } from '../data/catalog';
 import type { Lesson } from '../data/types';
 import { useProgress } from '../state/ProgressContext';
 import { COLORS, SPACING } from '../theme';
@@ -28,7 +28,7 @@ export default function LessonsScreen({ navigation }: LessonsScreenProps) {
   // Numeric levels present in the real lesson data, in order.
   const levels = useMemo(() => {
     const seen = new Map<number, string>();
-    LESSONS.forEach((lesson) => {
+    ALL_LESSONS.forEach((lesson) => {
       if (!seen.has(lesson.level)) seen.set(lesson.level, lesson.levelName);
     });
     return Array.from(seen.entries())
@@ -38,7 +38,7 @@ export default function LessonsScreen({ navigation }: LessonsScreenProps) {
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return LESSONS.filter((lesson) => {
+    return ALL_LESSONS.filter((lesson) => {
       const matchesLevel = level === 'All' || lesson.level === level;
       const matchesQuery =
         q.length === 0 ||
