@@ -36,7 +36,7 @@ export default function LessonsScreen({ navigation }: LessonsScreenProps) {
   const [expandedLevels, setExpandedLevels] = useState<Set<number>>(new Set());
 
   // The 18 curriculum levels (Master Command §3) are the backbone of the
-  // Learning Path. Per-level totals come from the 680-lesson index; the
+  // Learning Path. Per-level totals come from the 718-lesson index; the
   // full-content lessons (25 today) are the ones a learner can open now.
   // Draft index lessons are never rendered all at once — each level group
   // expands on demand (max 44 rows), per the Master Command §20 rule.
@@ -57,7 +57,7 @@ export default function LessonsScreen({ navigation }: LessonsScreenProps) {
     });
   }, [completedLessonIds]);
 
-  const totalIndexed = CURRICULUM_LESSONS.length; // 680 (see the 718-vs-680 note in levels.ts)
+  const totalIndexed = CURRICULUM_LESSONS.length; // 718 (owner decision: see levels.ts header)
   const overallDone = completedLessonIds.size;
   const overallPct =
     totalIndexed === 0 ? 0 : Math.round((overallDone / totalIndexed) * 100);
@@ -135,7 +135,7 @@ export default function LessonsScreen({ navigation }: LessonsScreenProps) {
   return (
     <ScreenShell
       title="Learning Path"
-      subtitle="18 levels · 680 lessons — search or filter to find your next step."
+      subtitle={`18 levels · ${totalIndexed} lessons — search or filter to find your next step.`}
       showBack
       onBack={() => navigation?.goBack()}
     >
