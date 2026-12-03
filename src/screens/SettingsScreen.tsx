@@ -59,7 +59,7 @@ interface SettingsScreenProps {
  *   server to contact).
  * - About shows Version 3.0.0, "local-only, no account, no cloud".
  */
-export default function SettingsScreen({ navigation }: SettingsScreenProps) {
+export function SettingsDetail({ navigation }: SettingsScreenProps) {
   const { profile, signedIn, signOut, clearProfile, changePin } = useProfileOptional();
   const { resetProgress } = useProgressOptional();
 
@@ -737,3 +737,117 @@ const styles = StyleSheet.create({
     marginTop: SPACING.lg,
   },
 });
+
+// ---------------------------------------------------------------------------
+// Design view (design_20): the owner's artwork with live text on top.
+// Rows open the working detail view above (PIN change, reminder, reset, info).
+// ---------------------------------------------------------------------------
+import DesignCanvas, { Box, DText, Hit } from '../components/DesignCanvas';
+import DesignShell from '../components/DesignShell';
+
+const SHELL_20 = {
+  items: [
+    { y: 176, tab: 'Home' }, { y: 219, tab: 'Learn' }, { y: 262, stack: 'Specialties' }, { y: 306, tab: 'Quizzes' },
+    { y: 349, stack: 'ClinicalCases' }, { y: 392, stack: 'SimulationLab' }, { y: 434, stack: 'Store' }, { y: 475, stack: 'Forum' },
+    { y: 522, stack: 'DoctorChannels' }, { y: 566, stack: 'Community' }, { y: 613, stack: 'Library' },
+    { y: 659, stack: 'Messages' }, { y: 706, stack: 'Notifications' }, { y: 757, stack: 'Settings' },
+  ],
+  tabs: [
+    { x: 243, tab: 'Home', label: 'Home' }, { x: 341, tab: 'Learn', label: 'Learn' }, { x: 435, stack: 'Store', label: 'Store' },
+    { x: 525, stack: 'Forum', label: 'Forum' }, { x: 627, stack: 'Community', label: 'Community' }, { x: 731, tab: 'More', label: 'More' },
+  ],
+  sidebarW: 184, itemH: 42, badgeX: 158, badgeYs: [659, 706], badgeR: 13,
+  user: { nameX: 74, nameY: 944, roleY: 962, avatarX: 42, avatarY: 957, w: 100, cardY: 930, cardH: 56, size: 11 },
+  logoutY: 1018, tabY: 1496, tabH: 70, current: 'Settings',
+};
+
+const CS = 1.0554;
+const v = (n: number) => n; // true design px (canvas coordScale 1)
+const CY = '#19E6F4';
+
+const ROWS: { y: number; title: string; sub: string; open: string }[] = [
+  { y: 266, title: 'Personal Information', sub: 'Name, email, phone, date of birth', open: 'Profile' },
+  { y: 330, title: 'Security & Privacy', sub: 'Change your local PIN (no cloud, no 2FA)', open: 'detail' },
+  { y: 395, title: 'Local-Only Account', sub: 'No payments, no server: your data stays here', open: 'detail' },
+  { y: 512, title: 'Notifications', sub: 'Manage your notification settings', open: 'detail' },
+  { y: 577, title: 'Appearance', sub: 'Dark mode (fixed), language, theme', open: 'detail' },
+  { y: 643, title: 'Language', sub: 'English with Arabic explanations', open: 'detail' },
+  { y: 707, title: 'Data & Storage', sub: 'All content is already on this device', open: 'detail' },
+  { y: 823, title: 'Study Reminder', sub: 'Set your daily review reminder time', open: 'detail' },
+  { y: 886, title: 'Learning Reminders', sub: 'Daily study reminders and notifications', open: 'toggle' },
+  { y: 951, title: 'Offline Downloads', sub: 'Nothing to download: content is on-device', open: 'detail' },
+  { y: 1016, title: 'Reset Progress', sub: 'Reset your learning progress', open: 'detail' },
+  { y: 1132, title: 'Help Center', sub: 'Find answers to common questions', open: 'detail' },
+  { y: 1193, title: 'Contact Us', sub: 'Local-only app: no support server', open: 'detail' },
+  { y: 1256, title: 'Terms & Conditions', sub: 'Read our terms and privacy policy', open: 'detail' },
+  { y: 1318, title: 'About NurseVerse', sub: `Version ${APP_VERSION}`, open: 'detail' },
+  { y: 1397, title: 'Log Out', sub: 'Sign out from your account', open: 'logout' },
+];
+
+export default function SettingsScreen({ navigation }: SettingsScreenProps) {
+  const [detail, setDetail] = useState(false);
+  const [settings, setSettings] = useState<AppSettings>({ ...DEFAULT_SETTINGS });
+  const loaded = useRef(false);
+  const { profile, signOut } = useProfileOptional();
+  useEffect(() => {
+    let c = false;
+    (async () => {
+      const l = await loadSettings();
+      if (!c) { setSettings(l); loaded.current = true; }
+    })();
+    return () => { c = true; };
+  }, []);
+  if (detail) {
+    return (
+      <View style={{ flex: 1, backgroundColor: COLORS.background }}>
+        <TouchableOpacity
+          onPress={() => setDetail(false)}
+          accessibilityLabel="Back to Settings"
+          style={{ padding: SPACING.md, flexDirection: 'row', alignItems: 'center' }}
+        >
+          <Text style={{ color: COLORS.cyan, fontSize: FONT_SIZE.md }}>‹ Settings</Text>
+        </TouchableOpacity>
+        <SettingsDetail navigation={navigation} />
+      </View>
+    );
+  }
+  const name = profile?.name ?? 'Guest';
+  const toggle = () => {
+    const next = { ...settings, dailyReminderEnabled: !settings.dailyReminderEnabled };
+    setSettings(next);
+    if (loaded.current) void saveSettings(next);
+  };
+  const act = (o: string) => {
+    if (o === 'detail') setDetail(true);
+    else if (o === 'toggle') toggle();
+    else if (o === 'logout') { signOut(); navigation?.navigate('Welcome'); }
+    else navigation?.navigate(o as never);
+  };
+  const on = settings.dailyReminderEnabled;
+  return (
+    <DesignCanvas bg={require('../../assets/design/bg-settings.jpg')} designW={800} designH={1600}>
+      <DesignShell navigation={navigation as never} cfg={SHELL_20} />
+      <Hit x={v(215)} y={v(24)} w={v(60)} h={v(50)} onPress={() => navigation?.navigate('Profile')} label="Menu" />
+      {/* profile card */}
+      <Box x={v(214)} y={v(103)} w={v(76)} h={v(76)} style={{ borderRadius: 999, borderWidth: 2, borderColor: CY, backgroundColor: '#0B3556', alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ color: '#fff', fontSize: 20, fontWeight: '700' }}>{initials(name)}</Text>
+      </Box>
+      <DText x={v(320)} y={v(108)} w={v(300)} size={v(23)} weight="700">{name}</DText>
+      <DText x={v(320)} y={v(139)} w={v(300)} size={v(16)} color="#BBD3EA">{profile?.role ?? 'Local profile'}</DText>
+      <Hit x={v(634)} y={v(120)} w={v(132)} h={v(46)} onPress={() => navigation?.navigate('Profile')} label="Edit Profile" />
+      {ROWS.map((r) => (
+        <React.Fragment key={r.title}>
+          <DText x={v(283)} y={v(r.y - 10)} w={v(380)} size={v(15.5)} weight="600" color={r.title === 'Log Out' ? CY : '#FFFFFF'}>{r.title}</DText>
+          <DText x={v(283)} y={v(r.y + 12)} w={v(380)} size={v(13.5)} color="#B6D0EA">{r.sub}</DText>
+          <Hit x={v(214)} y={v(r.y - 30)} w={v(570)} h={v(58)} onPress={() => act(r.open)} label={r.title} />
+        </React.Fragment>
+      ))}
+      <DText x={v(630)} y={v(577)} w={v(100)} size={v(15)} color="#EAF4FF" align="right">Dark Mode</DText>
+      <DText x={v(630)} y={v(643)} w={v(92)} size={v(15)} color="#EAF4FF" align="right">English</DText>
+      <DText x={v(620)} y={v(823)} w={v(120)} size={v(15)} color="#EAF4FF" align="right">{settings.reminderTime}</DText>
+      <Box x={v(722)} y={v(884)} w={v(46)} h={v(26)} style={{ borderRadius: 999, backgroundColor: on ? '#12A8E8' : '#2B4560', justifyContent: 'center', paddingHorizontal: 2 }}>
+        <View style={{ width: 13, height: 13, borderRadius: 999, backgroundColor: '#fff', alignSelf: on ? 'flex-end' : 'flex-start' }} />
+      </Box>
+    </DesignCanvas>
+  );
+}
