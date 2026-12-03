@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import {
+  Image,
   ScrollView,
   StyleSheet,
   Text,
@@ -7,6 +8,7 @@ import {
   TouchableOpacity,
   View,
 } from 'react-native';
+import { Ionicons } from '@expo/vector-icons';
 import type { AuthNavigation } from '../navigation/authRoutes';
 import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
 import AuthHeader from '../components/AuthHeader';
@@ -70,16 +72,25 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
     >
       <AuthHeader compact />
 
-      <Text style={styles.heroTitle}>
-        Learn Today{'\n'}
-        <Text style={styles.heroTitleCyan}>Care Tomorrow</Text>
-      </Text>
-      <Text style={styles.heroSub}>
-        Your global platform for nursing education and professional growth.
-      </Text>
-      <Text style={sharedStyles.arabicText}>
-        منصتك العالمية لتعليم التمريض والتطور المهني.
-      </Text>
+      <View style={styles.hero}>
+        <Image
+          source={require('../../assets/hero-account.png')}
+          style={styles.heroArt}
+          resizeMode="contain"
+          accessibilityIgnoresInvertColors
+        />
+        <Text style={styles.heroTitle}>
+          Learn Today{'\n'}
+          <Text style={styles.heroTitleCyan}>Care Tomorrow</Text>
+        </Text>
+        <View style={styles.heroRule} />
+        <Text style={styles.heroSub}>
+          Your global platform for nursing education and professional growth.
+        </Text>
+        <Text style={sharedStyles.arabicText}>
+          منصتك العالمية لتعليم التمريض والتطور المهني.
+        </Text>
+      </View>
 
       <Card style={styles.card}>
         <Text style={styles.cardTitle}>
@@ -102,8 +113,10 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
             </Text>
 
             <Text style={styles.label}>Name, email or student ID</Text>
+            <View style={styles.fieldRow}>
+              <Ionicons name="mail-outline" size={22} color={COLORS.cyan} />
             <TextInput
-              style={sharedStyles.input}
+              style={styles.fieldInput}
               value={identifier}
               onChangeText={(value) => {
                 setIdentifier(value);
@@ -115,11 +128,13 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
               autoCorrect={false}
               returnKeyType="next"
             />
+            </View>
 
             <Text style={styles.label}>Local PIN</Text>
-            <View style={styles.pinRow}>
+            <View style={styles.fieldRow}>
+              <Ionicons name="lock-closed-outline" size={22} color={COLORS.cyan} />
               <TextInput
-                style={[sharedStyles.input, styles.pinInput]}
+                style={styles.fieldInput}
                 value={pin}
                 onChangeText={(value) => {
                   setPin(value);
@@ -138,7 +153,11 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
                 onPress={() => setShowPin((prev) => !prev)}
                 accessibilityLabel={showPin ? 'Hide PIN' : 'Show PIN'}
               >
-                <Text style={styles.eyeText}>{showPin ? 'Hide' : 'Show'}</Text>
+                <Ionicons
+                  name={showPin ? 'eye-outline' : 'eye-off-outline'}
+                  size={22}
+                  color={COLORS.muted}
+                />
               </TouchableOpacity>
             </View>
             <Text style={styles.hint}>
@@ -153,7 +172,7 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
                 accessibilityState={{ checked: rememberMe }}
               >
                 <View style={[styles.checkbox, rememberMe ? styles.checkboxOn : null]}>
-                  {rememberMe ? <Text style={styles.checkMark}>✓</Text> : null}
+                  {rememberMe ? <Ionicons name="checkmark" size={16} color={COLORS.cyan} /> : null}
                 </View>
                 <Text style={styles.rememberText}>Remember me</Text>
               </TouchableOpacity>
@@ -177,7 +196,8 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
               style={[sharedStyles.primaryButton, styles.signInButton]}
               onPress={handleSignIn}
             >
-              <Text style={sharedStyles.primaryButtonText}>Sign In →</Text>
+              <Text style={sharedStyles.primaryButtonText}>Sign In </Text>
+              <Ionicons name="arrow-forward" size={20} color={COLORS.background} />
             </TouchableOpacity>
           </>
         )}
@@ -189,10 +209,12 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
         </View>
 
         <TouchableOpacity style={[styles.socialButton, styles.socialDisabled]} disabled>
+          <Ionicons name="logo-facebook" size={26} color="#1877F2" />
           <Text style={styles.socialText}>Continue with Facebook</Text>
           <Text style={styles.unavailableBadge}>Unavailable</Text>
         </TouchableOpacity>
         <TouchableOpacity style={[styles.socialButton, styles.socialDisabled]} disabled>
+          <Ionicons name="logo-google" size={24} color="#EA4335" />
           <Text style={styles.socialText}>Continue with Google</Text>
           <Text style={styles.unavailableBadge}>Unavailable</Text>
         </TouchableOpacity>
@@ -203,12 +225,17 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
         <View style={styles.createRow}>
           <Text style={styles.createText}>New to NurseVerse?</Text>
           <TouchableOpacity onPress={() => navigation?.navigate('CreateAccount')}>
-            <Text style={styles.createLink}>Create account →</Text>
+            <Text style={styles.createLink}>
+              Create account <Ionicons name="arrow-forward" size={14} color={COLORS.cyan} />
+            </Text>
           </TouchableOpacity>
         </View>
       </Card>
 
-      <Text style={styles.footer}>Private · Local only · No cloud</Text>
+      <View style={styles.footerRow}>
+        <Ionicons name="shield-checkmark-outline" size={22} color={COLORS.cyan} />
+        <Text style={styles.footer}>Private · Local only · No cloud</Text>
+      </View>
       <Text style={styles.footerAr}>خاص · محلي فقط · بلا سحابة</Text>
     </ScrollView>
   );
@@ -218,6 +245,48 @@ const styles = StyleSheet.create({
   content: {
     paddingHorizontal: SPACING.lg,
     paddingBottom: SPACING.xxxl,
+  },
+  hero: {
+    minHeight: 250,
+    justifyContent: 'center',
+    marginTop: SPACING.sm,
+  },
+  heroArt: {
+    position: 'absolute',
+    right: -70,
+    top: -10,
+    width: 250,
+    height: 250,
+    opacity: 0.9,
+  },
+  heroRule: {
+    width: 44,
+    height: 2,
+    backgroundColor: COLORS.cyan,
+    marginTop: SPACING.sm,
+  },
+  fieldRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    borderWidth: 1,
+    borderColor: COLORS.cyan,
+    borderRadius: 18,
+    paddingHorizontal: SPACING.md,
+    backgroundColor: COLORS.surface,
+  },
+  fieldInput: {
+    flex: 1,
+    color: COLORS.text,
+    fontSize: FONT_SIZE.md,
+    paddingVertical: 14,
+    marginLeft: SPACING.md,
+  },
+  footerRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: SPACING.sm,
+    marginTop: SPACING.xl,
   },
   heroTitle: {
     color: COLORS.text,
@@ -237,6 +306,13 @@ const styles = StyleSheet.create({
   },
   card: {
     marginTop: SPACING.lg,
+    borderColor: COLORS.cyan,
+    borderRadius: 24,
+    shadowColor: COLORS.cyan,
+    shadowOffset: { width: 0, height: 0 },
+    shadowOpacity: 0.35,
+    shadowRadius: 14,
+    elevation: 4,
   },
   cardTitle: {
     color: COLORS.text,
@@ -273,11 +349,7 @@ const styles = StyleSheet.create({
   },
   eyeButton: {
     marginLeft: SPACING.sm,
-    paddingVertical: SPACING.sm,
-    paddingHorizontal: SPACING.md,
-    borderWidth: 1,
-    borderColor: COLORS.border,
-    borderRadius: 999,
+    padding: SPACING.xs,
   },
   eyeText: {
     color: COLORS.cyan,
@@ -348,6 +420,14 @@ const styles = StyleSheet.create({
   signInButton: {
     marginTop: SPACING.lg,
     paddingVertical: 16,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderRadius: 18,
+    shadowColor: COLORS.cyan,
+    shadowOffset: { width: 0, height: 0 },
+    shadowOpacity: 0.5,
+    shadowRadius: 12,
   },
   dividerRow: {
     flexDirection: 'row',
@@ -366,9 +446,10 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     borderWidth: 1,
     borderColor: COLORS.border,
-    borderRadius: RADIUS.md,
+    borderRadius: 18,
     paddingVertical: 14,
     paddingHorizontal: SPACING.lg,
+    gap: SPACING.md,
     marginTop: SPACING.sm,
     backgroundColor: COLORS.surface,
   },
@@ -376,6 +457,7 @@ const styles = StyleSheet.create({
     opacity: 0.6,
   },
   socialText: {
+    flex: 1,
     color: COLORS.text,
     fontSize: FONT_SIZE.md,
     fontWeight: '600',
@@ -418,7 +500,6 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     fontWeight: '700',
     textAlign: 'center',
-    marginTop: SPACING.xl,
   },
   footerAr: {
     color: COLORS.muted,
