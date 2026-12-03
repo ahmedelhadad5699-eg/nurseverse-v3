@@ -1,0 +1,969 @@
+[
+ {
+  "id": "NV-L11-001",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21",
+   "C20"
+  ],
+  "title": "Growth and Development: The Infant from Birth to Twelve Months",
+  "summary": "This lesson covers growth and developmental milestones in the first year of life. It explains how to monitor progress and recognise delays that need further assessment.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe normal growth and developmental milestones in infancy",
+   "Assess infant development using milestones and screening tools",
+   "Identify red flags that require referral"
+  ],
+  "competencyTags": [
+   "assessment",
+   "health-promotion",
+   "patient-education"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-002",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Growth and Development: The Toddler from One to Three Years",
+  "summary": "This lesson explores growth and development in the toddler years from one to three years of age. It covers language, motor skills, toilet training and the drive for independence.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe developmental milestones of the toddler years",
+   "Assess toddler development and behaviour",
+   "Provide guidance to parents on safety, discipline and routines"
+  ],
+  "competencyTags": [
+   "assessment",
+   "health-promotion",
+   "patient-education"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-003",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Growth and Development: The Preschool Child from Three to Five Years",
+  "summary": "This lesson covers development in the preschool years from three to five years of age. It addresses imagination, language, social play and preparation for school.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe developmental milestones of the preschool child",
+   "Assess language, motor and social development",
+   "Support parents with school readiness and common behavioural concerns"
+  ],
+  "competencyTags": [
+   "assessment",
+   "health-promotion",
+   "communication"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-004",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Growth and Development: The School-Age Child from Six to Twelve Years",
+  "summary": "This lesson examines growth and development in the school-age child from six to twelve years. It covers learning, friendships, self-esteem and the role of the nurse in school health.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe developmental milestones of the school-age child",
+   "Assess learning, social development and self-esteem",
+   "Identify common health and behavioural issues in this age group"
+  ],
+  "competencyTags": [
+   "assessment",
+   "health-promotion",
+   "communication"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-005",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Adolescent Growth and Development: Puberty and Identity",
+  "summary": "This lesson covers adolescent growth and development including puberty, identity and increasing independence. It prepares the nurse to communicate respectfully with young people about their health.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe the physical and psychosocial changes of adolescence",
+   "Communicate effectively and respectfully with adolescents",
+   "Identify health risks and protective factors in adolescence"
+  ],
+  "competencyTags": [
+   "communication",
+   "health-promotion",
+   "assessment"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-006",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Paediatric Vital Signs: Normal Ranges and Measurement",
+  "summary": "This lesson explains normal vital sign ranges in children at different ages and how to measure them accurately. Correct interpretation prevents both missed deterioration and unnecessary alarm.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "State normal ranges for heart rate, respiratory rate, blood pressure and temperature by age",
+   "Demonstrate accurate vital sign measurement in children",
+   "Interpret vital signs in the context of age and clinical condition"
+  ],
+  "competencyTags": [
+   "assessment",
+   "patient-safety",
+   "clinical-judgment"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-007",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Paediatric Health Assessment: History and Physical Examination",
+  "summary": "This lesson guides the paediatric health assessment from history taking to physical examination. It emphasises a gentle, developmentally appropriate approach that keeps the child and family at ease.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Demonstrate a developmentally appropriate paediatric history and examination",
+   "Adapt assessment techniques to the age of the child",
+   "Identify findings that require escalation or referral"
+  ],
+  "competencyTags": [
+   "assessment",
+   "communication",
+   "clinical-judgment"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-008",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Paediatric Medication Calculations and Safe Administration",
+  "summary": "This lesson teaches weight-based medication calculations for children and the checks that prevent errors. Safe paediatric dosing depends on accurate weight, careful maths and independent verification.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Perform weight-based dose calculations for children",
+   "Explain the common sources of paediatric medication error",
+   "Demonstrate the safety checks used before giving a medicine to a child"
+  ],
+  "competencyTags": [
+   "medication-safety",
+   "patient-safety",
+   "critical-thinking"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-009",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Medication Safety in Children: Weight-Based Dosing and Double Checks",
+  "summary": "This lesson covers medication safety in children including double checks, correct routes and parent education. It focuses on the systems and habits that protect children from harm.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe the principles of safe medication administration in children",
+   "Demonstrate double checking and correct documentation of paediatric medicines",
+   "Educate families about medicines at home"
+  ],
+  "competencyTags": [
+   "medication-safety",
+   "patient-safety",
+   "documentation"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-010",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "The Childhood Immunisation Schedule and Vaccine Counselling",
+  "summary": "This lesson reviews the childhood immunisation schedule and the diseases each vaccine prevents. It also covers vaccine counselling, consent and managing common concerns from parents.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe the routine childhood immunisation schedule",
+   "Explain the purpose and safety of each vaccine to parents",
+   "Address common vaccine concerns with clear evidence-based information"
+  ],
+  "competencyTags": [
+   "health-promotion",
+   "patient-education",
+   "communication",
+   "evidence-based-practice"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-011",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Common Childhood Infections: Recognition and Nursing Care",
+  "summary": "This lesson covers common childhood infections including measles, chickenpox, scarlet fever and hand foot and mouth disease. It focuses on recognition, isolation and supportive care.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe the features of common childhood infections",
+   "Assess a child with a rash or fever and identify the likely cause",
+   "Explain isolation, supportive care and when to seek urgent help"
+  ],
+  "competencyTags": [
+   "infection-control",
+   "assessment",
+   "patient-education"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-012",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Asthma in Children: Assessment and Management",
+  "summary": "This lesson explains asthma in children including triggers, assessment and long-term management. It covers inhaler technique, action plans and the response to an acute attack.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Explain the pathophysiology and triggers of childhood asthma",
+   "Assess asthma control and severity in a child",
+   "Demonstrate correct inhaler and spacer technique and action plan education"
+  ],
+  "competencyTags": [
+   "pathophysiology",
+   "assessment",
+   "patient-education"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-013",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Dehydration and Gastroenteritis in Children",
+  "summary": "This lesson covers dehydration and gastroenteritis in children including assessment of fluid loss. It explains oral rehydration, monitoring and the signs that require hospital care.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Assess the degree of dehydration in a child",
+   "Explain the principles of oral rehydration therapy",
+   "Identify signs of severe dehydration that require urgent care"
+  ],
+  "competencyTags": [
+   "assessment",
+   "clinical-judgment",
+   "patient-education"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-014",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Congenital Heart Disease in Children: An Overview",
+  "summary": "This lesson provides an overview of congenital heart disease in children and its effects on growth and activity. It covers recognition, monitoring and family support.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe common types of congenital heart disease in children",
+   "Recognise signs of cardiac compromise in a child",
+   "Explain the nursing care and family support needed"
+  ],
+  "competencyTags": [
+   "pathophysiology",
+   "assessment",
+   "patient-education"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-015",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Type 1 Diabetes in Children and Adolescents",
+  "summary": "This lesson explains type 1 diabetes in children including diagnosis, insulin therapy and blood glucose monitoring. It also covers hypoglycaemia, sick day rules and supporting the family.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Explain the pathophysiology and presentation of type 1 diabetes in children",
+   "Demonstrate blood glucose monitoring and insulin administration education",
+   "Describe the management of hypoglycaemia and sick days"
+  ],
+  "competencyTags": [
+   "pathophysiology",
+   "medication-safety",
+   "patient-education"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-016",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Febrile Seizures: Recognition and Parent Education",
+  "summary": "This lesson covers febrile seizures in young children including their causes and typical features. It focuses on first aid during a seizure and reassuring, clear parent education.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe the features and causes of febrile seizures",
+   "Demonstrate first aid for a child having a febrile seizure",
+   "Provide clear parent education on what to do if a seizure recurs"
+  ],
+  "competencyTags": [
+   "emergency-response",
+   "patient-education",
+   "assessment"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-017",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Pain Assessment in Children: FLACC and Wong-Baker Scales",
+  "summary": "This lesson teaches pain assessment in children using tools such as FLACC and the Wong-Baker faces scale. Choosing the right tool for the age of the child makes pain visible and treatable.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe pain assessment tools used in children of different ages",
+   "Demonstrate the FLACC scale and the Wong-Baker faces scale",
+   "Document pain scores and responses to treatment accurately"
+  ],
+  "competencyTags": [
+   "assessment",
+   "documentation",
+   "patient-safety"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-018",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Pain Management in Children: Pharmacological and Non-Pharmacological Approaches",
+  "summary": "This lesson covers pain management in children including medicines, comfort measures and distraction techniques. It emphasises regular assessment and involving the child and family in the plan.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe pharmacological and non-pharmacological pain management in children",
+   "Explain safe dosing and monitoring of analgesia in children",
+   "Involve the child and family in pain management decisions"
+  ],
+  "competencyTags": [
+   "medication-safety",
+   "patient-education",
+   "assessment"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-019",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Caring for the Hospitalised Child: Family-Centred Care",
+  "summary": "This lesson explores family-centred care for the hospitalised child and the impact of admission on the whole family. It shows how the nurse can reduce fear and keep the child developmentally supported.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Explain the principles of family-centred care",
+   "Describe the effects of hospitalisation on children and families",
+   "Demonstrate strategies that reduce anxiety and support development in hospital"
+  ],
+  "competencyTags": [
+   "communication",
+   "health-promotion",
+   "patient-education"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-020",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Child Safeguarding: Recognising Abuse and Neglect",
+  "summary": "This lesson teaches the nurse to recognise signs of child abuse and neglect and to act on concerns. It covers documentation, reporting pathways and the legal and ethical duty to protect the child.",
+  "estimatedMinutes": 20,
+  "difficulty": "advanced",
+  "learningObjectives": [
+   "Identify physical, emotional and behavioural indicators of abuse and neglect",
+   "Document safeguarding concerns accurately and objectively",
+   "Explain the reporting pathways and the legal duty of the nurse to safeguard children"
+  ],
+  "competencyTags": [
+   "patient-safety",
+   "ethics",
+   "documentation",
+   "communication"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-021",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Adolescent Mental Health: Anxiety, Depression and Self-Harm",
+  "summary": "This lesson covers adolescent mental health including anxiety, depression and self-harm. It focuses on sensitive assessment, listening without judgement and knowing when to involve specialist services.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe common mental health problems in adolescence",
+   "Assess mood, risk and protective factors in a young person",
+   "Demonstrate supportive communication and appropriate referral"
+  ],
+  "competencyTags": [
+   "assessment",
+   "communication",
+   "patient-safety"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-022",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Risk Behaviours in Adolescence: Substance Use and Sexual Health",
+  "summary": "This lesson addresses risk behaviours in adolescence including substance use and sexual health. It emphasises honest, non-judgemental conversation and practical harm reduction.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe common risk behaviours in adolescence and their health effects",
+   "Demonstrate non-judgemental health education with young people",
+   "Explain harm reduction and referral options"
+  ],
+  "competencyTags": [
+   "health-promotion",
+   "communication",
+   "patient-education"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-023",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Paediatric Emergencies: The Acutely Unwell Child",
+  "summary": "This lesson introduces the structured assessment of the acutely unwell child and the recognition of deterioration. It covers airway, breathing, circulation, disability and exposure in a paediatric context.",
+  "estimatedMinutes": 25,
+  "difficulty": "advanced",
+  "learningObjectives": [
+   "Perform a structured assessment of the acutely unwell child",
+   "Recognise early signs of deterioration in children",
+   "Explain the immediate actions and escalation required"
+  ],
+  "competencyTags": [
+   "emergency-response",
+   "assessment",
+   "clinical-judgment"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-024",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Respiratory Emergencies in Children: Croup and Bronchiolitis",
+  "summary": "This lesson covers respiratory emergencies in children with a focus on croup and bronchiolitis. It explains assessment, grading of severity and the nursing care that supports breathing.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe the features of croup and bronchiolitis in children",
+   "Assess respiratory distress and grade its severity",
+   "Explain the nursing management of a child with respiratory distress"
+  ],
+  "competencyTags": [
+   "assessment",
+   "clinical-judgment",
+   "emergency-response"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-025",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Paediatric Fluid and Electrolyte Balance",
+  "summary": "This lesson explains fluid and electrolyte balance in children and why children become dehydrated more easily than adults. It covers maintenance fluids, replacement and careful monitoring.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Explain fluid and electrolyte requirements in children by age and weight",
+   "Calculate maintenance fluid requirements",
+   "Monitor fluid balance and recognise electrolyte disturbance"
+  ],
+  "competencyTags": [
+   "pathophysiology",
+   "assessment",
+   "clinical-judgment"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-026",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21",
+   "C15"
+  ],
+  "title": "Nutritional Needs and Feeding Difficulties in Childhood",
+  "summary": "This lesson covers nutritional needs in childhood and common feeding difficulties. It addresses fussy eating, food refusal and the role of the nurse in supporting healthy eating habits.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe nutritional requirements at different stages of childhood",
+   "Assess feeding difficulties and their causes",
+   "Provide practical guidance to families on healthy eating"
+  ],
+  "competencyTags": [
+   "health-promotion",
+   "assessment",
+   "patient-education"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-027",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21",
+   "C15"
+  ],
+  "title": "Failure to Thrive: Assessment and Nursing Care",
+  "summary": "This lesson explains failure to thrive including its causes, assessment and nursing care. It emphasises growth monitoring, feeding support and a sensitive approach to the family.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Define failure to thrive and describe its common causes",
+   "Assess growth patterns and feeding in a child who is failing to thrive",
+   "Outline a nursing care plan with family support"
+  ],
+  "competencyTags": [
+   "assessment",
+   "clinical-judgment",
+   "communication"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-028",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Chronic Illness in Childhood: Supporting the Child and Family",
+  "summary": "This lesson explores the impact of chronic illness on the child and family and the role of the nurse in long-term support. It covers adherence, school life and the transition to adult services.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe the psychosocial impact of chronic illness on children and families",
+   "Support adherence and self-management in children with chronic illness",
+   "Explain the transition from paediatric to adult services"
+  ],
+  "competencyTags": [
+   "patient-education",
+   "communication",
+   "health-promotion"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-029",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Cystic Fibrosis in Children: Care and Airway Clearance",
+  "summary": "This lesson explains cystic fibrosis in children including its effects on lungs and digestion. It covers airway clearance, enzyme replacement and infection prevention.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Explain the pathophysiology of cystic fibrosis",
+   "Describe airway clearance techniques and enzyme replacement therapy",
+   "Outline infection prevention and family education in cystic fibrosis"
+  ],
+  "competencyTags": [
+   "pathophysiology",
+   "procedural-skill",
+   "patient-education"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-030",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Childhood Cancer: An Introduction to Nursing Care",
+  "summary": "This lesson introduces nursing care for children with cancer including common cancers and treatment. It covers symptom management, family support and the emotional weight of the diagnosis.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe common childhood cancers and their treatments",
+   "Explain the nursing care of a child receiving chemotherapy",
+   "Support the child and family emotionally through treatment"
+  ],
+  "competencyTags": [
+   "pathophysiology",
+   "communication",
+   "patient-safety"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-031",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Paediatric Surgical Care: Preoperative and Postoperative Nursing",
+  "summary": "This lesson covers preoperative and postoperative nursing care for children undergoing surgery. It includes preparation, fasting, pain control and helping the child and family cope.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe preoperative preparation for a child and family",
+   "Explain postoperative monitoring and pain management in children",
+   "Support the child and family through the surgical experience"
+  ],
+  "competencyTags": [
+   "procedural-skill",
+   "patient-safety",
+   "communication"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-032",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Communicating with Children at Different Developmental Stages",
+  "summary": "This lesson teaches communication with children at different developmental stages. It shows how language, play and honesty build trust and help children understand their care.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Adapt communication to the developmental stage of the child",
+   "Use play and simple language to explain procedures",
+   "Demonstrate honest, age-appropriate communication with children"
+  ],
+  "competencyTags": [
+   "communication",
+   "patient-education",
+   "health-promotion"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-033",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Play as Therapy: Supporting Development in Hospital",
+  "summary": "This lesson explains therapeutic play and its role in supporting development and reducing fear in hospital. It covers different types of play and how the nurse can use them in daily care.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Explain the benefits of play for the hospitalised child",
+   "Describe types of therapeutic play for different ages",
+   "Incorporate play into nursing care and preparation for procedures"
+  ],
+  "competencyTags": [
+   "health-promotion",
+   "communication",
+   "patient-education"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-034",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "The Dying Child: Palliative Care and Family Support",
+  "summary": "This lesson addresses palliative care for the dying child and support for the family. It covers symptom control, honest communication and the care of the family before and after death.",
+  "estimatedMinutes": 20,
+  "difficulty": "advanced",
+  "learningObjectives": [
+   "Describe the principles of paediatric palliative care",
+   "Explain symptom management and comfort care for the dying child",
+   "Support the family through dying, death and bereavement"
+  ],
+  "competencyTags": [
+   "communication",
+   "ethics",
+   "patient-safety"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-035",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Accidental Injury Prevention in Childhood",
+  "summary": "This lesson covers the prevention of accidental injury in childhood including falls, burns, poisoning and road traffic injuries. It gives the nurse practical safety messages for each age group.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Identify the common causes of accidental injury in childhood by age",
+   "Explain prevention strategies for home, play and travel",
+   "Provide age-appropriate safety education to families"
+  ],
+  "competencyTags": [
+   "health-promotion",
+   "patient-education",
+   "patient-safety"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-036",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Epilepsy in Children: Seizure Care and Safety",
+  "summary": "This lesson explains epilepsy in children including seizure types, treatment and safety. It covers first aid during a seizure and education for the child, family and school.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe common seizure types and their management in children",
+   "Demonstrate first aid for a child having a seizure",
+   "Educate the family and school on seizure safety and medication"
+  ],
+  "competencyTags": [
+   "assessment",
+   "patient-education",
+   "emergency-response"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-037",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Allergic Reactions and Anaphylaxis in Children",
+  "summary": "This lesson covers allergic reactions and anaphylaxis in children including recognition and emergency treatment. It emphasises adrenaline administration and allergy action plans.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Recognise the signs of anaphylaxis in a child",
+   "Describe the emergency management of anaphylaxis including adrenaline",
+   "Explain allergy action plans and family education"
+  ],
+  "competencyTags": [
+   "emergency-response",
+   "medication-safety",
+   "patient-education"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-038",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C21"
+  ],
+  "title": "Discharge Planning and Health Promotion for Children and Families",
+  "summary": "This lesson covers discharge planning and health promotion for children and their families. It brings together medication teaching, follow-up care and the safety net advice every family needs.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe the components of safe paediatric discharge planning",
+   "Provide health promotion education tailored to the age of the child",
+   "Explain the warning signs that should prompt the family to seek help"
+  ],
+  "competencyTags": [
+   "patient-education",
+   "health-promotion",
+   "communication"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-039",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C35",
+   "C21"
+  ],
+  "title": "Clinical Integration and Case Synthesis in Pediatric and Adolescent Nursing",
+  "summary": "Children are not small adults, so this lesson uses age-specific cases to connect growth, development and disease across childhood and adolescence. Learners adapt assessment, dosing and communication to the age of the child and the worries of the family.",
+  "estimatedMinutes": 20,
+  "difficulty": "advanced",
+  "learningObjectives": [
+   "Adapt assessment and care to the developmental stage of the child",
+   "Connect growth and development to disease presentation",
+   "Communicate with children and families during a complex case"
+  ],
+  "competencyTags": [
+   "clinical-judgment",
+   "communication",
+   "patient-education"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L11-040",
+  "levelId": "L11",
+  "level": 11,
+  "levelName": "Pediatric & Adolescent Nursing",
+  "domainIds": [
+   "C36",
+   "C21"
+  ],
+  "title": "Pediatric Review, Exam Preparation and Safety Synthesis",
+  "summary": "This lesson revises pediatric nursing with growth milestones, weight-based safety and the conditions that examiners repeat. Learners practise the calculations and checks that keep children safe and the communication that reassures families.",
+  "estimatedMinutes": 20,
+  "difficulty": "advanced",
+  "learningObjectives": [
+   "Recall growth and developmental milestones by age",
+   "Apply weight-based safety checks to pediatric care",
+   "Recognise pediatric red flags that demand urgent action"
+  ],
+  "competencyTags": [
+   "patient-safety",
+   "medication-safety",
+   "assessment"
+  ],
+  "status": "draft"
+ }
+]
