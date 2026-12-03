@@ -16,7 +16,7 @@ export const LEVEL_01_LESSONS: CurriculumLesson[] = [
     difficulty: 'beginner',
     learningObjectives: ['Describe the major historical eras that shaped modern nursing', 'Identify key figures who advanced nursing as a profession', 'Explain how historical developments influence current nursing practice'],
     competencyTags: ['ethics', 'communication', 'evidence-based-practice'],
-    status: 'draft',
+    status: 'published',
   },
   {
     id: 'NV-L01-002',
@@ -30,7 +30,7 @@ export const LEVEL_01_LESSONS: CurriculumLesson[] = [
     difficulty: 'beginner',
     learningObjectives: ['Describe Nightingale’s contributions during the Crimean War', 'Explain the core ideas of Nightingale’s environmental approach', 'Discuss how Nightingale’s work shaped nurse education and professional standards'],
     competencyTags: ['patient-safety', 'evidence-based-practice', 'quality-improvement'],
-    status: 'draft',
+    status: 'published',
   },
   {
     id: 'NV-L01-003',
@@ -44,7 +44,7 @@ export const LEVEL_01_LESSONS: CurriculumLesson[] = [
     difficulty: 'beginner',
     learningObjectives: ['State the International Council of Nurses definition of nursing', 'Explain the four core roles of nursing', 'Apply the definition to real examples of nursing practice'],
     competencyTags: ['communication', 'ethics', 'health-promotion'],
-    status: 'draft',
+    status: 'published',
   },
   {
     id: 'NV-L01-004',
@@ -58,7 +58,7 @@ export const LEVEL_01_LESSONS: CurriculumLesson[] = [
     difficulty: 'beginner',
     learningObjectives: ['Describe the major professional roles of the nurse', 'Give examples of each role in clinical practice', 'Explain how the roles overlap in everyday nursing work'],
     competencyTags: ['communication', 'leadership', 'patient-education'],
-    status: 'draft',
+    status: 'published',
   },
   {
     id: 'NV-L01-005',
@@ -72,7 +72,7 @@ export const LEVEL_01_LESSONS: CurriculumLesson[] = [
     difficulty: 'beginner',
     learningObjectives: ['Define scope of practice in nursing', 'Explain the factors that determine a nurse’s scope of practice', 'Recognise situations that fall outside a nurse’s scope and require referral'],
     competencyTags: ['patient-safety', 'ethics', 'clinical-judgment'],
-    status: 'draft',
+    status: 'published',
   },
   {
     id: 'NV-L01-006',

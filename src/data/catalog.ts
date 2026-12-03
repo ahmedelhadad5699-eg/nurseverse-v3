@@ -9,14 +9,18 @@ import { LESSONS } from './lessons';
 import { QUIZ_SETS } from './quizzes';
 import { FLASHCARD_DECKS } from './flashcards';
 import { SPECIALTY_TRACKS } from './specialties';
+import { LEVEL_01_CONTENT_WAVE1 } from './curriculum-content/level-01';
+import { LEVEL_01_QUIZZES_WAVE1 } from './curriculum-content/quizzes-level-01';
 
 export const ALL_LESSONS = [
   ...LESSONS,
+  ...LEVEL_01_CONTENT_WAVE1,
   ...SPECIALTY_TRACKS.flatMap((track) => track.lessons),
 ];
 
 export const ALL_QUIZ_SETS = [
   ...QUIZ_SETS,
+  ...LEVEL_01_QUIZZES_WAVE1,
   ...SPECIALTY_TRACKS.flatMap((track) => track.quizSets),
 ];
 

@@ -36,11 +36,11 @@ describe('quizTabFor — real-data Exams/Practice split', () => {
     const exams = ALL_QUIZ_SETS.filter((s) => quizTabFor(s) === 'Exams');
     const practice = ALL_QUIZ_SETS.filter((s) => quizTabFor(s) === 'Practice');
     expect(exams.length).toBe(2);
-    expect(practice.length).toBe(11);
+    expect(practice.length).toBe(16);
     expect(exams.every((s) => s.category === 'NCLEX-style')).toBe(true);
   });
-  it('covers all 13 real sets with no invented set', () => {
-    expect(ALL_QUIZ_SETS).toHaveLength(13);
+  it('covers all 18 real sets with no invented set', () => {
+    expect(ALL_QUIZ_SETS).toHaveLength(18);
   });
 });
 
@@ -73,9 +73,10 @@ describe('nextUnattemptedSet / groupQuizSetsByLevel', () => {
       nextUnattemptedSet(ALL_QUIZ_SETS, { [first.id]: attempt(first.id, 50) }),
     ).toBe(ALL_QUIZ_SETS[1]);
   });
-  it('groups the 13 real sets by their real levels (4, 5 and the Wave-2 levels 8, 11, 13, 15)', () => {
+  it('groups the 18 real sets by their real levels (1, 4, 5 and the Wave-2 levels 8, 11, 13, 15)', () => {
     const groups = groupQuizSetsByLevel(ALL_QUIZ_SETS);
-    expect(groups.map((g) => g.level)).toEqual([4, 5, 8, 11, 13, 15]);
+    expect(groups.map((g) => g.level)).toEqual([1, 4, 5, 8, 11, 13, 15]);
+    expect(groups.find((g) => g.level === 1)?.sets).toHaveLength(5);
     expect(groups.find((g) => g.level === 4)?.sets).toHaveLength(1);
     expect(groups.find((g) => g.level === 5)?.sets).toHaveLength(8);
     for (const lvl of [8, 11, 13, 15]) {

@@ -26,6 +26,7 @@ import {
   getCurriculumLessonById,
 } from './index';
 import { DOMAIN_IDS } from './domains';
+import { getLessonById, getQuizSetById } from '../catalog';
 
 const SECTION_3_TABLE: { id: string; number: number; title: string; lessonCount: number }[] = [
   { id: 'L01', number: 1, title: 'Nursing Foundations & Professional Identity', lessonCount: 30 },
@@ -240,9 +241,16 @@ describe('CURRICULUM LESSONS — exactly 718, stable ids, per-level counts', () 
     }
   });
 
-  it('every lesson is status draft (index only — full content is Stage C)', () => {
+  it('lessons are draft until Stage C publishes full content for their id', () => {
     for (const lesson of CURRICULUM_LESSONS) {
-      expect(lesson.status).toBe('draft');
+      expect(['draft', 'published']).toContain(lesson.status);
+      if (lesson.status === 'published') {
+        // Published means real Stage C content exists under the same id.
+        const full = getLessonById(lesson.id);
+        expect(full).toBeDefined();
+        expect(full!.sections.length).toBeGreaterThanOrEqual(3);
+        expect(full!.quizSetId && getQuizSetById(full!.quizSetId)).toBeDefined();
+      }
     }
   });
 

@@ -84,14 +84,14 @@ describe('New screens render', () => {
     r.unmount();
   });
 
-  it('LibraryScreen: title, 291 real items, featured DKA content', () => {
+  it('LibraryScreen: title, 296 real items, featured DKA content', () => {
     const r = renderWithProviders(<LibraryScreen navigation={stubNav} />);
     const texts = allText(r.root);
     expect(texts).toContain('Library & Resources');
     // Nested <Text> splits "Knowledge Builds Better Nurses" into parts.
     expect(texts.join(' ')).toMatch(/Knowledge Builds/);
     expect(texts).toContain('DKA: Diabetic Ketoacidosis');
-    expect(texts.join(' ')).toMatch(/291\s+real resources/);
+    expect(texts.join(' ')).toMatch(/296\s+real resources/);
     r.unmount();
   });
 
