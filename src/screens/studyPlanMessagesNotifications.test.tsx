@@ -109,7 +109,7 @@ describe('NotificationsScreen', () => {
     const r = renderWithProviders(<NotificationsScreen navigation={stubNav} />);
     const texts = allText(r.root);
     const joined = texts.join(' ');
-    expect(texts).toContain('Notifications');
+    expect(texts).toContain('Mark all read');
     // Fresh progress: never-reviewed cards are due, and the 6 real
     // specialty tracks are unopened — both produce real rows.
     expect(joined).toMatch(/Review due:/);

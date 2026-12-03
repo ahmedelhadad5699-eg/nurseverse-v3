@@ -24,7 +24,7 @@
  */
 
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { ScrollView, StyleSheet, Text, TouchableOpacity, View, useWindowDimensions } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
@@ -42,10 +42,11 @@ import {
 } from '../agents/notificationAgent';
 import type { AppNotification, NotificationFilter } from '../agents/notificationAgent';
 import { COLORS, FONT_SIZE, RADIUS, SPACING } from '../theme';
-import Card from '../components/Card';
-import Chip from '../components/Chip';
-import EmptyState from '../components/EmptyState';
-import ScreenShell from '../components/ScreenShell';
+import { Ionicons } from '@expo/vector-icons';
+import DesignCanvas, { Box, DText, Hit } from '../components/DesignCanvas';
+import AppShell, { NOTIF_LAYOUT } from '../components/AppShell';
+
+const CS = 1.0554;
 
 type NotificationsNavigation = NavigationProp<
   RootStackParamList &
@@ -60,12 +61,12 @@ interface NotificationsScreenProps {
   navigation?: NotificationsNavigation;
 }
 
-const KIND_STYLE: Record<AppNotification['kind'], { mark: string; color: string }> = {
-  review: { mark: '◐', color: COLORS.cyan },
-  streak: { mark: '◷', color: COLORS.warning },
-  milestone: { mark: '★', color: COLORS.success },
-  specialty: { mark: '✦', color: COLORS.cyan },
-  quiz: { mark: '▣', color: COLORS.cyanSoft },
+const KIND_STYLE: Record<AppNotification['kind'], { icon: React.ComponentProps<typeof Ionicons>['name']; color: string }> = {
+  review: { icon: 'book-outline', color: '#1E78D8' },
+  streak: { icon: 'flame-outline', color: '#E5334B' },
+  milestone: { icon: 'trophy-outline', color: '#D9A312' },
+  specialty: { icon: 'people-outline', color: '#6B3FD6' },
+  quiz: { icon: 'information-circle-outline', color: '#17B6D6' },
 };
 
 const FILTERS: { id: NotificationFilter; label: string }[] = [
@@ -97,6 +98,8 @@ async function saveStringSet(key: string, set: Set<string>): Promise<void> {
 }
 
 export default function NotificationsScreen({ navigation }: NotificationsScreenProps) {
+  const { width: winW } = useWindowDimensions();
+  const u = (n: number) => n * (Math.min(winW, 480) / 800) * CS;
   const {
     completedLessonIds,
     quizAttempts,
@@ -190,95 +193,85 @@ export default function NotificationsScreen({ navigation }: NotificationsScreenP
     [navigation, readIds, persistRead, openedSpecialtyIds],
   );
 
+  const rows = visible;
+  const filterX = [194, 338, 475, 612];
+  const filterW = [134, 127, 127, 128];
   return (
-    <ScreenShell
-      title="Notifications"
-      subtitle={
-        loaded
-          ? unread > 0
-            ? `${unread} unread · from your study activity on this device`
-            : 'All caught up · from your study activity on this device'
-          : 'From your study activity on this device'
-      }
-      showBack
-      onBack={() => navigation?.goBack()}
-      rightAction={
-        unread > 0 ? (
-          <TouchableOpacity style={styles.markAllButton} onPress={markAllRead}>
-            <Text style={styles.markAllText}>Mark all read</Text>
-          </TouchableOpacity>
-        ) : undefined
-      }
-    >
-      {/* Filter chips (reference: All / Messages / Community / System — here
-          the honest equivalents for what this offline app can produce). */}
-      <View style={styles.chipsRow}>
-        {FILTERS.map((f) => (
-          <Chip
-            key={f.id}
-            label={`${f.label} (${counts[f.id]})`}
-            selected={filter === f.id}
-            onPress={() => setFilter(f.id)}
-          />
-        ))}
-      </View>
-
-      {visible.length === 0 ? (
-        <EmptyState
-          title="No notifications yet"
-          message="No notifications yet — finish a lesson or review cards and reminders will appear here."
-          actionLabel="Open Study Plan"
-          onAction={() => navigation?.navigate('StudyPlan')}
-        />
-      ) : (
-        visible.map((notification) => {
-          const isRead = readIds.has(notification.id);
-          const style = KIND_STYLE[notification.kind];
-          return (
-            <Card
-              key={notification.id}
-              style={[styles.rowCard, !isRead && styles.rowCardUnread]}
-              onPress={() => openNotification(notification)}
-            >
-              <View style={styles.row}>
-                <View style={[styles.iconCircle, { borderColor: style.color }]}>
-                  <Text style={[styles.iconMark, { color: style.color }]}>{style.mark}</Text>
-                </View>
-                <View style={styles.rowText}>
-                  <View style={styles.titleRow}>
-                    <Text style={[styles.rowTitle, !isRead && styles.rowTitleUnread]}>
-                      {notification.title}
-                    </Text>
-                    {!isRead ? <View style={styles.unreadDot} /> : null}
+    <DesignCanvas bg={require('../../assets/design/bg-notifications.jpg')} designW={800} designH={1600} coordScale={CS}>
+      <AppShell navigation={navigation as never} current="Notifications" layout={NOTIF_LAYOUT} hideTabBar />
+      <Hit x={186} y={22} w={50} h={48} onPress={() => navigation?.goBack?.()} label="Back" />
+      {unread > 0 ? (
+        <>
+          <Box x={400} y={31} w={120} h={30} style={{ borderRadius: 15, borderWidth: 1, borderColor: '#19E3F5', alignItems: 'center', justifyContent: 'center' }}>
+            <Text style={{ color: '#19E3F5', fontSize: u(12), fontWeight: '700' }}>Mark all read</Text>
+          </Box>
+          <Hit x={400} y={31} w={120} h={30} onPress={markAllRead} label="Mark all read" />
+          <Box x={722} y={26} w={18} h={18} style={{ borderRadius: 9, backgroundColor: '#E5334B', alignItems: 'center', justifyContent: 'center' }}>
+            <Text style={{ color: '#FFFFFF', fontSize: u(10), fontWeight: '700' }}>{unread > 99 ? '99+' : String(unread)}</Text>
+          </Box>
+        </>
+      ) : null}
+      {FILTERS.map((f, i) => {
+        const on = filter === f.id;
+        return (
+          <React.Fragment key={f.id}>
+            <Box x={filterX[i]} y={91} w={filterW[i]} h={38} style={{ borderRadius: 19, borderWidth: on ? 0 : 1, borderColor: '#1C4F85', backgroundColor: on ? '#19E3F5' : '#06203F', alignItems: 'center', justifyContent: 'center' }}>
+              <Text style={{ color: on ? '#02223A' : '#FFFFFF', fontSize: u(14), fontWeight: on ? '700' : '500' }}>{`${f.label} (${counts[f.id]})`}</Text>
+            </Box>
+            <Hit x={filterX[i]} y={91} w={filterW[i]} h={38} onPress={() => setFilter(f.id)} label={f.label} />
+          </React.Fragment>
+        );
+      })}
+      <Box x={186} y={144} w={560} h={1248}>
+        <ScrollView showsVerticalScrollIndicator={false} nestedScrollEnabled style={{ flex: 1 }}>
+          {rows.length === 0 ? (
+            <View style={[cardStyle(false, u(1)), { height: u(150), marginTop: u(2) }]}>
+              <Text style={{ color: '#FFFFFF', fontSize: u(16), fontWeight: '700', textAlign: 'center' }}>No notifications yet</Text>
+              <Text style={{ color: '#A9C3E0', fontSize: u(13), textAlign: 'center', marginTop: u(8), paddingHorizontal: u(24) }}>
+                Finish a lesson or review cards and reminders will appear here.
+              </Text>
+            </View>
+          ) : (
+            rows.map((n) => {
+              const isRead = readIds.has(n.id);
+              const ks = KIND_STYLE[n.kind];
+              const abs = (x: number, y: number, w: number) => ({ position: 'absolute' as const, left: u(x - 186), top: u(y), width: u(w) });
+              return (
+                <TouchableOpacity key={n.id} activeOpacity={0.8} onPress={() => openNotification(n)} accessibilityRole="button" accessibilityLabel={n.title} style={[cardStyle(!isRead, u(1)), { height: u(83), marginTop: u(2), marginBottom: u(4.2) }]}>
+                  <View style={[abs(200, 14, 54), { height: u(54), borderRadius: 99, backgroundColor: ks.color, alignItems: 'center', justifyContent: 'center' }]}>
+                    <Ionicons name={ks.icon} size={u(28)} color="#FFFFFF" />
                   </View>
-                  <Text style={styles.rowBody} numberOfLines={2}>
-                    {notification.body}
-                  </Text>
-                  <Text style={styles.rowBodyAr} numberOfLines={1}>
-                    {notification.bodyAr}
-                  </Text>
-                </View>
-                <View style={styles.rowRight}>
-                  <Text style={styles.rowTime}>
-                    {notificationDayLabel(notification.date, today)}
-                  </Text>
-                  <Text style={styles.chevron}>›</Text>
-                </View>
-              </View>
-            </Card>
-          );
-        })
-      )}
-
-      <Text style={styles.footnote}>
-        Notifications are generated on this device from your own progress. Nothing here comes from
-        other people or the internet.
-      </Text>
-      <Text style={styles.footnoteAr}>
-        هذه التنبيهات مولّدة على جهازك من تقدّمك أنت. لا شيء هنا يأتي من أشخاص آخرين أو من الإنترنت.
-      </Text>
-    </ScreenShell>
+                  <View style={[abs(274, 12, 400), { flexDirection: 'row', alignItems: 'center' }]}>
+                    <Text numberOfLines={1} style={{ color: '#FFFFFF', fontSize: u(15), fontWeight: '700', flexShrink: 1 }}>{n.title}</Text>
+                    {!isRead ? <View style={{ width: u(7), height: u(7), borderRadius: 99, backgroundColor: '#19B8FF', marginLeft: u(8) }} /> : null}
+                  </View>
+                  <Text numberOfLines={1} style={[abs(274, 36, 420), { color: '#D5E6F8', fontSize: u(12.5) }]}>{n.body}</Text>
+                  <Text numberOfLines={1} style={[abs(274, 55, 420), { color: '#A9C3E0', fontSize: u(12), textAlign: 'left' }]}>{n.bodyAr}</Text>
+                  <Text style={[abs(560, 12, 150), { color: '#A9C3E0', fontSize: u(12), textAlign: 'right' }]}>{notificationDayLabel(n.date, today)}</Text>
+                  <View style={[abs(722, 28, 22), { height: u(24) }]}>
+                    <Ionicons name="chevron-forward" size={u(20)} color="#FFFFFF" />
+                  </View>
+                </TouchableOpacity>
+              );
+            })
+          )}
+          <Text style={{ color: '#7F9BBA', fontSize: u(11), textAlign: 'center', marginTop: u(8), marginBottom: u(10) }}>
+            Generated on this device from your own progress. Nothing here comes from other people or the internet.
+          </Text>
+        </ScrollView>
+      </Box>
+    </DesignCanvas>
   );
+}
+
+function cardStyle(unreadRow: boolean, k = 1) {
+  return {
+    borderRadius: 15 * k,
+    borderWidth: 1.4 * k,
+    borderColor: unreadRow ? '#256AA8' : '#1B4F86',
+    backgroundColor: unreadRow ? '#082B55' : '#071F3F',
+    justifyContent: 'center' as const,
+  };
 }
 
 const styles = StyleSheet.create({
