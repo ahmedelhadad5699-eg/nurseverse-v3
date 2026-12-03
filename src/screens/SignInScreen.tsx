@@ -73,8 +73,8 @@ function Inner({ navigation }: SignInScreenProps) {
         <Text style={{ color: '#FFFFFF', fontSize: u(35), lineHeight: u(40) }}>Learn Today</Text>
         <Text style={{ color: CYAN, fontSize: u(35), lineHeight: u(44) }}>Care Tomorrow</Text>
       </Box>
-      <Box x={55} y={392} w={215}>
-        <Text style={{ color: '#D7E6F5', fontSize: u(20), lineHeight: u(24) }}>
+      <Box x={55} y={392} w={235}>
+        <Text style={{ color: '#D7E6F5', fontSize: u(19.5), lineHeight: u(24) }}>
           Your global platform for nursing education and professional growth.
         </Text>
       </Box>
@@ -294,7 +294,7 @@ function Inner({ navigation }: SignInScreenProps) {
 
 export default function SignInScreen({ navigation }: SignInScreenProps) {
   return (
-    <DesignCanvas bg={require('../../assets/design/bg-signin.jpg')} designW={738} designH={1600}>
+    <DesignCanvas bg={require('../../assets/design/bg-signin.jpg')} designW={738} designH={1600} coordScale={1.0139}>
       <Inner navigation={navigation} />
     </DesignCanvas>
   );

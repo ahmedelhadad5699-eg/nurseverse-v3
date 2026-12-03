@@ -37,7 +37,7 @@ async function fillInputs(values) {
 
 await page.goto(BASE, { waitUntil: 'networkidle0', timeout: 60000 });
 await new Promise((r) => setTimeout(r, 1500));
-console.log('welcome:', await clickText('Get Started →'));
+console.log('welcome:', await clickText('Get Started'));
 await new Promise((r) => setTimeout(r, 1000));
 // Step 1
 await fillInputs(['Basma Ahmed', 'basma.ahmed@example.com', '+20 10 1234 5678', '12 / 05 / 2003', 'Egypt', '1234', '1234']);

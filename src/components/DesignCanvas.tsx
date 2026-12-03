@@ -21,15 +21,17 @@ interface CanvasProps {
   children: React.ReactNode;
   /** Extra background color behind the image (matches its edges). */
   backgroundColor?: string;
+  /** Multiplier for UI coordinates measured on a down-scaled view of the design. */
+  coordScale?: number;
 }
 
-export default function DesignCanvas({ bg, designW, designH, children, backgroundColor }: CanvasProps) {
+export default function DesignCanvas({ bg, designW, designH, children, backgroundColor, coordScale = 1 }: CanvasProps) {
   const { width } = useWindowDimensions();
   const W = Math.min(width, 480);
   const k = W / designW;
-  const u = (n: number) => n * k;
+  const u = (n: number) => n * k * coordScale;
   return (
-    <DesignCtx.Provider value={{ k, u }}>
+    <DesignCtx.Provider value={{ k: k * coordScale, u }}>
       <ScrollView
         style={{ flex: 1, backgroundColor: backgroundColor ?? '#03101e' }}
         contentContainerStyle={{ alignItems: 'center' }}
