@@ -18,7 +18,7 @@ import React from 'react';
 import { Text } from 'react-native';
 // @ts-ignore — react-test-renderer has no bundled/installed type declarations.
 import TestRenderer from 'react-test-renderer';
-import DoctorChannelsScreen from './DoctorChannelsScreen';
+import DoctorChannelsScreen, { DoctorChannelsDetail } from './DoctorChannelsScreen';
 import CommunityScreen from './CommunityScreen';
 import LibraryScreen from './LibraryScreen';
 import ForumScreen from './ForumScreen';
@@ -70,8 +70,17 @@ function renderWithProviders(element: React.ReactElement) {
 }
 
 describe('New screens render', () => {
-  it('DoctorChannelsScreen: title, honest label, 16 real channels, no fake doctors', () => {
+  it('DoctorChannelsScreen design view: real channels, no fake doctors', () => {
     const r = renderWithProviders(<DoctorChannelsScreen navigation={stubNav} />);
+    const texts = allText(r.root);
+    expect(texts).toContain('Critical Care (ICU)');
+    expect(texts.join(' ')).toMatch(/not live doctors/);
+    expect(texts.join(' ')).not.toMatch(/\d+(\.\d+)?[KM] subscribers/);
+    r.unmount();
+  });
+
+  it('DoctorChannelsScreen detail: title, honest label, 16 real channels, no fake doctors', () => {
+    const r = renderWithProviders(<DoctorChannelsDetail navigation={stubNav} />);
     const texts = allText(r.root);
     expect(texts).toContain('Doctor Channels');
     expect(texts).toContain('In-app educational channels');

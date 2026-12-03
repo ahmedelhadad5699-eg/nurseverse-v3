@@ -35,7 +35,7 @@ const FILTERS: { label: string; value: ChannelFilter }[] = [
   { label: 'With Quiz', value: 'With Quiz' },
 ];
 
-export default function DoctorChannelsScreen({ navigation }: DoctorChannelsScreenProps) {
+export function DoctorChannelsDetail({ navigation }: DoctorChannelsScreenProps) {
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<ChannelFilter>('All');
   const [expandedId, setExpandedId] = useState<string | null>(null);
@@ -332,3 +332,130 @@ const styles = StyleSheet.create({
     marginTop: SPACING.sm,
   },
 });
+
+// ---------------------------------------------------------------------------
+// Design view (design_16). The mockup's invented doctors, photos, subscriber
+// counts and Follow buttons are NOT shown: each row is a real in-app channel
+// (name, kind, description, real lesson / quiz / deck counts, initials avatar)
+// and "Open" opens it. Filters: All, Specialties, Core Levels, With Quiz.
+// ---------------------------------------------------------------------------
+import { TextInput } from 'react-native';
+import DesignCanvas, { Box, DText, Hit, useDesign } from '../components/DesignCanvas';
+import DesignShell from '../components/DesignShell';
+
+const K = 1.0554;
+const kx = (n: number) => n * K;
+const CYN = '#19E6F4';
+const SHELL_16 = {
+  items: [195, 244, 294, 340, 390, 438, 486, 533, 589, 641, 695, 747, 801, 854, 911].map((y, i) => ({
+    y: Math.round(y * K),
+    ...([{ tab: 'Home' }, { tab: 'Learn' }, { stack: 'Specialties' }, { tab: 'Quizzes' }, { stack: 'ClinicalCases' },
+      { stack: 'SimulationLab' }, { stack: 'Store' }, { stack: 'Forum' }, { stack: 'DoctorChannels' }, { stack: 'Challenges' },
+      { stack: 'Community' }, { stack: 'Library' }, { stack: 'Messages' }, { stack: 'Notifications' }, { stack: 'Settings' }][i] as object),
+  })),
+  tabs: [
+    { x: 262, tab: 'Home', label: 'Home' }, { x: 364, tab: 'Learn', label: 'Learn' }, { x: 473, stack: 'Store', label: 'Store' },
+    { x: 583, stack: 'Forum', label: 'Forum' }, { x: 695, tab: 'More', label: 'More' },
+  ].map((t) => ({ ...t, x: Math.round(t.x * K) })),
+  sidebarW: 215, itemH: 50, badgeX: Math.round(178 * K), badgeYs: [Math.round(801 * K), Math.round(854 * K)], badgeR: 13,
+  user: { nameX: 82, nameY: 1172, roleY: 1190, avatarX: 36, avatarY: 1174, w: 110, cardY: 1146, cardH: 56, size: 12 },
+  logoutY: 1234, tabY: 1530, tabH: 70, current: 'DoctorChannels',
+};
+const ROW_CY = [440, 552, 664, 775, 885, 985, 1090, 1195, 1297, 1397];
+const CHIPS: { x: number; w: number; f: ChannelFilter; label?: string }[] = [
+  { x: 221, w: 116, f: 'All' }, { x: 349, w: 120, f: 'Specialty' }, { x: 481, w: 124, f: 'Core', label: 'Core Levels' },
+  { x: 617, w: 125, f: 'With Quiz', label: 'With Quiz' },
+];
+
+export default function DoctorChannelsScreen({ navigation }: DoctorChannelsScreenProps) {
+  const [query, setQuery] = useState('');
+  const [filter, setFilter] = useState<ChannelFilter>('All');
+  const [detail, setDetail] = useState(false);
+  const channels = useMemo(() => buildDoctorChannels(), []);
+  const rows = useMemo(() => filterChannels(channels, query, filter).slice(0, 10), [channels, query, filter]);
+  if (detail) {
+    return (
+      <View style={{ flex: 1, backgroundColor: COLORS.background }}>
+        <TouchableOpacity onPress={() => setDetail(false)} accessibilityLabel="Back to Doctor Channels" style={{ padding: SPACING.md }}>
+          <Text style={{ color: COLORS.cyan, fontSize: FONT_SIZE.md }}>‹ Doctor Channels</Text>
+        </TouchableOpacity>
+        <DoctorChannelsDetail navigation={navigation} />
+      </View>
+    );
+  }
+  const open = (c: DoctorChannel) => {
+    if (c.trackId) navigation?.navigate('SpecialtyDetail', { trackId: c.trackId });
+    else setDetail(true);
+  };
+  return (
+    <DesignCanvas bg={require('../../assets/design/bg-doctor.jpg')} designW={800} designH={1600}>
+      <Body navigation={navigation} rows={rows} filter={filter} setFilter={setFilter} query={query} setQuery={setQuery} open={open} setDetail={setDetail} />
+    </DesignCanvas>
+  );
+}
+
+function Body({ navigation, rows, filter, setFilter, query, setQuery, open, setDetail }: {
+  navigation?: AppNavigation; rows: DoctorChannel[]; filter: ChannelFilter; setFilter: (f: ChannelFilter) => void;
+  query: string; setQuery: (q: string) => void; open: (c: DoctorChannel) => void; setDetail: (b: boolean) => void;
+}) {
+  const { u } = useDesign();
+  return (
+    <>
+      <DesignShell navigation={navigation as never} cfg={SHELL_16 as never} />
+      <Hit x={kx(212)} y={kx(22)} w={kx(40)} h={kx(40)} onPress={() => navigation?.goBack()} label="Back" />
+      <Hit x={kx(222)} y={kx(205)} w={kx(166)} h={kx(40)} onPress={() => setDetail(true)} label="Browse Channels" />
+      {CHIPS.map((c) => (
+        <React.Fragment key={c.f}>
+          {c.label ? <DText x={kx(c.x + 40)} y={kx(281)} w={kx(c.w - 44)} size={kx(12)} align="left" color="#EAF4FF">{c.label}</DText> : null}
+          {filter === c.f && c.f !== 'All' ? <Box x={kx(c.x)} y={kx(265)} w={kx(c.w)} h={kx(48)} style={{ borderRadius: u(14), borderWidth: 2, borderColor: CYN }} /> : null}
+          <Hit x={kx(c.x)} y={kx(265)} w={kx(c.w)} h={kx(48)} onPress={() => setFilter(c.f)} label={`Filter ${c.f}`} />
+        </React.Fragment>
+      ))}
+      <Box x={kx(262)} y={kx(332)} w={kx(420)} h={kx(34)}>
+        <TextInput
+          value={query}
+          onChangeText={setQuery}
+          placeholder="Search channels, specialties or topics..."
+          placeholderTextColor="#7F9BB8"
+          accessibilityLabel="Search channels"
+          style={{ flex: 1, color: '#fff', fontSize: u(kx(13)) }}
+        />
+      </Box>
+      <DText x={kx(268)} y={kx(369)} w={kx(460)} size={kx(8.5)} color="#7F9BB8">In-app lessons and specialty tracks, not live doctors.</DText>
+      {rows.length === 0 ? <DText x={kx(330)} y={kx(560)} w={kx(300)} size={kx(15)} color="#BBD3EA">No channels match your search.</DText> : null}
+      {rows.length === 0 ? null : null}
+      {ROW_CY.map((cy, i) => {
+        const c = rows[i];
+        if (!c) {
+          return <Box key={`h${i}`} x={kx(220)} y={kx(cy - 52)} w={kx(524)} h={kx(104)} style={{ backgroundColor: '#04182f' }} />;
+        }
+        const ini = c.name.split(/[\s()]+/).filter(Boolean).map((w) => w[0]).join('').slice(0, 2).toUpperCase();
+        const desc = c.description.length > 74 ? `${c.description.slice(0, 73)}…` : c.description;
+        const counts = `${c.lessons.length} lesson${c.lessons.length === 1 ? '' : 's'}${c.quizSets.length ? ` · ${c.quizSets.length} quiz${c.quizSets.length === 1 ? '' : 'zes'}` : ''}${c.deckCount ? ` · ${c.deckCount} deck${c.deckCount === 1 ? '' : 's'}` : ''}`;
+        const kind = c.kind === 'Specialty' ? 'Specialty' : 'Core Level';
+        return (
+          <React.Fragment key={c.id}>
+            <Box x={kx(233)} y={kx(cy - 33)} w={kx(66)} h={kx(66)} style={{ borderRadius: 999, borderWidth: 2, borderColor: CYN, backgroundColor: '#0B3556', alignItems: 'center', justifyContent: 'center' }}>
+              <Text style={{ color: '#fff', fontSize: u(kx(18)), fontWeight: '700' }}>{ini}</Text>
+            </Box>
+            <DText x={kx(316)} y={kx(cy - 42)} w={kx(300)} size={kx(14)} weight="700">{c.name.length > 34 ? `${c.name.slice(0, 33)}…` : c.name}</DText>
+            <Box x={kx(316)} y={kx(cy - 21)} w={kx(88)} h={kx(18)} style={{ borderRadius: 9, backgroundColor: 'rgba(30,110,200,0.45)', borderWidth: 1, borderColor: 'rgba(80,170,255,0.7)', alignItems: 'center', justifyContent: 'center' }}>
+              <Text style={{ color: '#EAF4FF', fontSize: u(kx(10)) }}>{kind}</Text>
+            </Box>
+            <DText x={kx(316)} y={kx(cy - 1)} w={kx(300)} size={kx(11)} lh={kx(14)} color="#D7E8F7">{desc}</DText>
+            <DText x={kx(316)} y={kx(cy + 29)} w={kx(300)} size={kx(10.5)} color="#9FB4CC">{counts}</DText>
+            <Box x={kx(630)} y={kx(cy - 33)} w={kx(84)} h={kx(30)}>
+              <TouchableOpacity onPress={() => open(c)} accessibilityLabel={`Open ${c.name}`} style={{ flex: 1, borderRadius: 99, borderWidth: 2, borderColor: CYN, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(25,230,244,0.12)' }}>
+                <Text style={{ color: '#fff', fontSize: u(kx(13)), fontWeight: '600' }}>Open ›</Text>
+              </TouchableOpacity>
+            </Box>
+            <Box x={kx(634)} y={kx(cy + 6)} w={kx(80)} h={kx(24)} style={{ borderRadius: 12, backgroundColor: 'rgba(30,110,200,0.3)', borderWidth: 1, borderColor: 'rgba(80,170,255,0.6)', alignItems: 'center', justifyContent: 'center' }}>
+              <Text style={{ color: '#EAF4FF', fontSize: u(kx(9.5)) }}>{c.kind === 'Specialty' ? 'Track' : 'Level'}</Text>
+            </Box>
+            <Hit x={kx(222)} y={kx(cy - 48)} w={kx(400)} h={kx(96)} onPress={() => open(c)} label={`Channel ${c.name}`} />
+          </React.Fragment>
+        );
+      })}
+    </>
+  );
+}
