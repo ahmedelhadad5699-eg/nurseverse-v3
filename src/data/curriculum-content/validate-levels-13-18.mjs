@@ -106,7 +106,7 @@ for (const level of LEVELS) {
       if (stems.has(stem)) fail(`${where}: duplicate stem "${question.question.slice(0, 60)}"`);
       stems.add(stem);
       if (question.options.length !== 4) fail(`${question.id}: ${question.options.length} options`);
-      if (question.optionsAr.length !== 4) fail(`${question.id}: ${question.optionsAr.length} AR options`);
+      if (question.optionsAr !== undefined) fail(`${question.id}: optionsAr must not be set (Level 1 parity)`);
       if (new Set(question.options.map((option) => option.trim())).size !== 4) fail(`${question.id}: duplicate options`);
       if (question.correctIndex < 0 || question.correctIndex > 3) fail(`${question.id}: correctIndex ${question.correctIndex}`);
       if (!nonEmpty(question.explanation) || question.explanation.length < 20) fail(`${question.id}: EN explanation`);

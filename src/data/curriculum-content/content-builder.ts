@@ -160,7 +160,8 @@ function buildQuizSet(authored: AuthoredLesson, index: CurriculumLesson[]): Quiz
     question: question.q,
     questionAr: question.qAr,
     options: question.o,
-    optionsAr: question.oAr,
+    // optionsAr intentionally omitted: Level 1 (the reference schema) does not
+    // carry Arabic option text, so every level matches it exactly.
     correctIndex: question.c,
     explanation: question.e,
     explanationAr: question.eAr,

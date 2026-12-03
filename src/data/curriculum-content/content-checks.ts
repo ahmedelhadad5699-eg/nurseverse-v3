@@ -89,7 +89,7 @@ export function checkLevelContent({ level, lessons, quizzes, index }: LevelCheck
         expect(quiz.questions.length).toBeGreaterThanOrEqual(12);
         for (const question of quiz.questions) {
           expect(question.options).toHaveLength(4);
-          expect(question.optionsAr ?? []).toHaveLength(4);
+          expect(question.optionsAr).toBeUndefined();
           expect(question.correctIndex).toBeGreaterThanOrEqual(0);
           expect(question.correctIndex).toBeLessThan(4);
           expect(question.question.trim().length).toBeGreaterThan(10);
@@ -97,7 +97,6 @@ export function checkLevelContent({ level, lessons, quizzes, index }: LevelCheck
           expect(question.explanation.trim().length).toBeGreaterThan(20);
           expect((question.explanationAr ?? '').trim().length).toBeGreaterThan(15);
           expect(new Set(question.options.map((option) => option.trim())).size).toBe(4);
-          expect(new Set((question.optionsAr ?? []).map((option) => option.trim())).size).toBe(4);
         }
       }
     });
