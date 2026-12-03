@@ -5,14 +5,13 @@
  * stack for detail screens. Header: #04101F background, white title,
  * #00E5FF tint.
  *
- * Screens are imported from src/screens/ where they exist. Anything not
- * yet wired falls back to the tiny inline `PlaceholderScreen` below so
- * the navigator never crashes on a missing screen. Do NOT import from
- * src/data here — screens import their own data.
+ * First launch is gated in App.tsx: no signed-in profile → the stack
+ * starts at `Welcome`; otherwise it starts at `Main` (the tabs).
+ * `initialRouteName` is a prop so tests can render the navigator
+ * standalone (default 'Main').
  */
 
 import React from 'react';
-import { StyleSheet, Text, View } from 'react-native';
 import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
@@ -35,6 +34,20 @@ import StoreScreen from '../screens/StoreScreen';
 import ForumScreen from '../screens/ForumScreen';
 import SpecialtiesScreen from '../screens/SpecialtiesScreen';
 import SpecialtyDetailScreen from '../screens/SpecialtyDetailScreen';
+import WelcomeScreen from '../screens/WelcomeScreen';
+import SignInScreen from '../screens/SignInScreen';
+import CreateAccountScreen from '../screens/CreateAccountScreen';
+import ProfileScreen from '../screens/ProfileScreen';
+import SettingsScreen from '../screens/SettingsScreen';
+import StudyPlanScreen from '../screens/StudyPlanScreen';
+import MessagesScreen from '../screens/MessagesScreen';
+import NotificationsScreen from '../screens/NotificationsScreen';
+import ClinicalCasesScreen from '../screens/ClinicalCasesScreen';
+import SimulationLabScreen from '../screens/SimulationLabScreen';
+import ChallengesScreen from '../screens/ChallengesScreen';
+import DoctorChannelsScreen from '../screens/DoctorChannelsScreen';
+import CommunityScreen from '../screens/CommunityScreen';
+import LibraryScreen from '../screens/LibraryScreen';
 
 // react-native-screens safe defaults (native-stack enables screens
 // itself, but calling this explicitly is harmless on all platforms).
@@ -52,26 +65,10 @@ const COLORS = {
 const Stack = createNativeStackNavigator<RootStackParamList>();
 const Tab = createBottomTabNavigator<TabParamList>();
 
-/* ------------------------------------------------------------------ */
-/* Placeholder — shown for routes whose real screen does not exist     */
-/* yet. Remove as screen files land.                                   */
-/* ------------------------------------------------------------------ */
-
-function makePlaceholder(title: string): React.ComponentType {
-  return function PlaceholderScreen() {
-    return (
-      <View style={styles.placeholder}>
-        <Text style={styles.placeholderTitle}>{title}</Text>
-        <Text style={styles.placeholderText}>This screen is coming soon.</Text>
-      </View>
-    );
-  };
-}
-
 /**
- * Resolve a route to its screen component. Anything not yet wired
- * falls back to the placeholder so the navigator never crashes on a
- * missing screen.
+ * Resolve a route to its screen component. Every route in
+ * RootStackParamList / TabParamList has a real screen — there is no
+ * placeholder fallback anymore.
  */
 function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): React.ComponentType {
   switch (route) {
@@ -109,8 +106,36 @@ function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): Re
       return SpecialtiesScreen;
     case 'SpecialtyDetail':
       return SpecialtyDetailScreen;
+    case 'Welcome':
+      return WelcomeScreen;
+    case 'SignIn':
+      return SignInScreen;
+    case 'CreateAccount':
+      return CreateAccountScreen;
+    case 'Profile':
+      return ProfileScreen;
+    case 'Settings':
+      return SettingsScreen;
+    case 'StudyPlan':
+      return StudyPlanScreen;
+    case 'Messages':
+      return MessagesScreen;
+    case 'Notifications':
+      return NotificationsScreen;
+    case 'ClinicalCases':
+      return ClinicalCasesScreen;
+    case 'SimulationLab':
+      return SimulationLabScreen;
+    case 'Challenges':
+      return ChallengesScreen;
+    case 'DoctorChannels':
+      return DoctorChannelsScreen;
+    case 'Community':
+      return CommunityScreen;
+    case 'Library':
+      return LibraryScreen;
     default:
-      return makePlaceholder('NurseVerse');
+      return HomeScreen;
   }
 }
 
@@ -136,10 +161,20 @@ function TabNavigator() {
   );
 }
 
-export default function AppNavigator() {
+export interface AppNavigatorProps {
+  /**
+   * First stack screen. App.tsx passes 'Welcome' when no profile is
+   * signed in and 'Main' otherwise; defaults to 'Main' (e.g. tests
+   * rendering the navigator on its own).
+   */
+  initialRouteName?: 'Main' | 'Welcome';
+}
+
+export default function AppNavigator({ initialRouteName = 'Main' }: AppNavigatorProps) {
   return (
     <NavigationContainer>
       <Stack.Navigator
+        initialRouteName={initialRouteName}
         screenOptions={{
           headerStyle: { backgroundColor: COLORS.background },
           headerTitleStyle: { color: COLORS.text },
@@ -151,6 +186,76 @@ export default function AppNavigator() {
           name="Main"
           component={TabNavigator}
           options={{ headerShown: false }}
+        />
+        <Stack.Screen
+          name="Welcome"
+          component={resolveScreen('Welcome')}
+          options={{ headerShown: false }}
+        />
+        <Stack.Screen
+          name="SignIn"
+          component={resolveScreen('SignIn')}
+          options={{ headerShown: false }}
+        />
+        <Stack.Screen
+          name="CreateAccount"
+          component={resolveScreen('CreateAccount')}
+          options={{ headerShown: false }}
+        />
+        <Stack.Screen
+          name="Profile"
+          component={resolveScreen('Profile')}
+          options={{ title: 'Profile' }}
+        />
+        <Stack.Screen
+          name="Settings"
+          component={resolveScreen('Settings')}
+          options={{ title: 'Settings' }}
+        />
+        <Stack.Screen
+          name="StudyPlan"
+          component={resolveScreen('StudyPlan')}
+          options={{ title: 'Study Plan' }}
+        />
+        <Stack.Screen
+          name="Messages"
+          component={resolveScreen('Messages')}
+          options={{ title: 'Messages' }}
+        />
+        <Stack.Screen
+          name="Notifications"
+          component={resolveScreen('Notifications')}
+          options={{ title: 'Notifications' }}
+        />
+        <Stack.Screen
+          name="ClinicalCases"
+          component={resolveScreen('ClinicalCases')}
+          options={{ title: 'Clinical Cases' }}
+        />
+        <Stack.Screen
+          name="SimulationLab"
+          component={resolveScreen('SimulationLab')}
+          options={{ title: 'Simulation Lab' }}
+        />
+        <Stack.Screen
+          name="Challenges"
+          component={resolveScreen('Challenges')}
+          options={{ title: 'Challenges' }}
+        />
+        <Stack.Screen
+          name="DoctorChannels"
+          component={resolveScreen('DoctorChannels')}
+          options={{ title: 'Doctor Channels' }}
+        />
+        <Stack.Screen
+          name="Community"
+          component={resolveScreen('Community')}
+          options={{ title: 'Community' }}
+        />
+        <Stack.Screen
+          name="Library"
+          component={resolveScreen('Library')}
+          options={{ title: 'Library' }}
         />
         <Stack.Screen name="LessonDetail" component={resolveScreen('LessonDetail')} />
         <Stack.Screen name="QuizRunner" component={resolveScreen('QuizRunner')} />
@@ -187,24 +292,3 @@ export default function AppNavigator() {
     </NavigationContainer>
   );
 }
-
-const styles = StyleSheet.create({
-  placeholder: {
-    flex: 1,
-    backgroundColor: COLORS.background,
-    alignItems: 'center',
-    justifyContent: 'center',
-    padding: 24,
-  },
-  placeholderTitle: {
-    color: COLORS.text,
-    fontSize: 22,
-    fontWeight: '700',
-    marginBottom: 8,
-  },
-  placeholderText: {
-    color: COLORS.muted,
-    fontSize: 15,
-    textAlign: 'center',
-  },
-});

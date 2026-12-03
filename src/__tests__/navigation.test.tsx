@@ -27,6 +27,8 @@ import { Text } from 'react-native';
 // it is present at runtime via jest-expo. See the header comment.
 import TestRenderer from 'react-test-renderer';
 import AppNavigator from '../navigation/AppNavigator';
+import MoreScreen from '../screens/MoreScreen';
+import { ALL_DECKS } from '../data/catalog';
 
 /** Collect every rendered string from all <Text> nodes in the tree. */
 function allRenderedText(root: { findAllByType: (t: unknown) => Array<{ props: { children?: unknown } }> }): string[] {
@@ -50,6 +52,22 @@ function allRenderedText(root: { findAllByType: (t: unknown) => Array<{ props: {
 describe('AppNavigator', () => {
   it('exports a renderable component (module graph loads: all screens resolve)', () => {
     expect(typeof AppNavigator).toBe('function');
+  });
+
+  it('renders the Welcome splash when started without a signed-in profile', () => {
+    let renderer: { root: Parameters<typeof allRenderedText>[0]; toJSON: () => unknown; unmount: () => void } | null = null;
+    TestRenderer.act(() => {
+      renderer = TestRenderer.create(<AppNavigator initialRouteName="Welcome" />);
+    });
+    expect(renderer).not.toBeNull();
+    expect(renderer!.toJSON()).not.toBeNull();
+    const texts = allRenderedText(renderer!.root);
+    expect(texts).toContain('NurseVerse V3');
+    expect(texts).toContain('Get Started →');
+    expect(texts).toContain('I Already Have an Account');
+    TestRenderer.act(() => {
+      renderer!.unmount();
+    });
   });
 
   it('renders without crashing and lands on the Home tab', () => {
@@ -77,6 +95,51 @@ describe('AppNavigator', () => {
     // Unmount before the test ends: NavigationContainer / the tab bar
     // keep Animated timing loops alive, and without this they fire into
     // the torn-down Jest environment (worker crash noise after the run).
+    TestRenderer.act(() => {
+      renderer!.unmount();
+    });
+  });
+});
+
+describe('MoreScreen — no demo persona, no invented badges, no Soon rows', () => {
+  it('shows real progress, the real deck count and links to real screens', () => {
+    let renderer: { root: Parameters<typeof allRenderedText>[0]; unmount: () => void } | null = null;
+    TestRenderer.act(() => {
+      renderer = TestRenderer.create(<MoreScreen />);
+    });
+    const texts = allRenderedText(renderer!.root);
+    const joined = texts.join(' ');
+    // No demo persona from the reference screenshots.
+    expect(joined).not.toContain('Sarah Ahmed');
+    expect(joined).not.toContain('65%');
+    expect(texts).toContain('Nurse');
+    // Fresh (empty) progress: first lesson is Level 1, 0% complete.
+    expect(joined).toContain('Level');
+    expect(joined).toContain('% complete');
+    // Real deck count from the catalog, not a stale hardcoded number.
+    expect(texts).toContain(`${ALL_DECKS.length} decks — flip, review and master`);
+    // No invented unread counts for screens that do not exist yet.
+    expect(texts).not.toContain('3 new');
+    expect(texts).not.toContain('5 new');
+    // Integration: every row now navigates to a real screen — no
+    // "Soon" badges anywhere in More.
+    expect(texts).not.toContain('Soon');
+    for (const title of [
+      'Library & Resources',
+      'Study Plan',
+      'Clinical Cases',
+      'Simulation Lab',
+      'Challenges',
+      'Doctor Channels',
+      'Community',
+      'Messages',
+      'Notifications',
+      'Profile',
+      'Settings',
+      'About NurseVerse V3',
+    ]) {
+      expect(texts).toContain(title);
+    }
     TestRenderer.act(() => {
       renderer!.unmount();
     });

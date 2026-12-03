@@ -1,8 +1,10 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import type { NavigationProp, RouteProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
 import { getSpecialtyTrack } from '../data/specialties';
+import { SPECIALTY_OPENED_KEY } from '../agents/notificationAgent';
 import { useProgress } from '../state/ProgressContext';
 import { COLORS, FONT_SIZE, SPACING } from '../theme';
 import Card from '../components/Card';
@@ -23,6 +25,29 @@ interface SpecialtyDetailScreenProps {
 export default function SpecialtyDetailScreen({ navigation, route }: SpecialtyDetailScreenProps) {
   const { isLessonComplete, quizBestScores, flashcardMastery } = useProgress();
   const track = route?.params?.trackId ? getSpecialtyTrack(route.params.trackId) : undefined;
+  const trackId = track?.id;
+
+  // Record that this track was opened, so the "new specialty track"
+  // notifications for it clear (Notifications/Messages read the same
+  // AsyncStorage key). Fire-and-forget; storage failures are ignored.
+  useEffect(() => {
+    if (!trackId) return;
+    (async () => {
+      try {
+        const raw = await AsyncStorage.getItem(SPECIALTY_OPENED_KEY);
+        const parsed: unknown = raw ? JSON.parse(raw) : [];
+        const list: string[] = Array.isArray(parsed)
+          ? parsed.filter((id): id is string => typeof id === 'string')
+          : [];
+        if (!list.includes(trackId)) {
+          list.push(trackId);
+          await AsyncStorage.setItem(SPECIALTY_OPENED_KEY, JSON.stringify(list));
+        }
+      } catch {
+        // Storage unavailable — the notification simply stays unread.
+      }
+    })();
+  }, [trackId]);
 
   if (!track) {
     return (

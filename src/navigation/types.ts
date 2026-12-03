@@ -29,4 +29,32 @@ export type RootStackParamList = {
   Forum: undefined;
   Specialties: undefined;
   SpecialtyDetail: { trackId: string };
+  /** First-launch splash. No params. */
+  Welcome: undefined;
+  /** Unlock the on-device profile. No params. */
+  SignIn: undefined;
+  /** 4-step local profile creation. No params. */
+  CreateAccount: undefined;
+  /** Real local profile + real progress. No params. */
+  Profile: undefined;
+  /** Real working settings. No params. */
+  Settings: undefined;
+  /** Weekly schedule + Level/Week view. */
+  StudyPlan: { weekOffset?: number; mode?: 'schedule' | 'week' } | undefined;
+  /** Local-only messages (Study Coach, NurseVerse, My Notes). */
+  Messages: undefined;
+  /** Notifications derived from real state. */
+  Notifications: undefined;
+  /** 6 real clinical cases. */
+  ClinicalCases: { caseId?: string } | undefined;
+  /** 3 real simulations. */
+  SimulationLab: { simId?: string } | undefined;
+  /** Daily / streak / badge challenges from real progress. */
+  Challenges: undefined;
+  /** Doctor channels built from real tracks, levels and quizzes. */
+  DoctorChannels: undefined;
+  /** Groups, events and top contributors from real forum data. */
+  Community: undefined;
+  /** Searchable index of all real learning content (275 items). */
+  Library: undefined;
 };

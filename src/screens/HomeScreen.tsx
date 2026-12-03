@@ -1,17 +1,20 @@
-import React, { useMemo } from 'react';
+import React, { useMemo, useState } from 'react';
 import { ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
 import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
 import Card from '../components/Card';
 import ProgressRing from '../components/ProgressRing';
+import SearchBar from '../components/SearchBar';
 import SectionHeader from '../components/SectionHeader';
 import StatCard from '../components/StatCard';
 import { ALL_DECKS, ALL_LESSONS, ALL_QUIZ_SETS } from '../data/catalog';
+import { DISEASES } from '../data/diseases';
 import { SPECIALTY_TRACKS } from '../data/specialties';
 import { FORUM_POSTS } from '../data/forum';
 import { useProgressOptional } from '../state/ProgressContext';
 import { dayString, dueByDeck, dueCards } from '../agents/studyCoach';
+import { nextUnattemptedSet } from '../utils/quizStates';
 import {
   computeStreak,
   nextAction,
@@ -19,7 +22,11 @@ import {
   overallProgress,
 } from '../agents/progressAgent';
 
-type AppNavigation = NavigationProp<RootStackParamList & TabParamList>;
+// All routes below are registered in src/navigation/types.ts +
+// AppNavigator.tsx.
+type AppNavigation = NavigationProp<
+  RootStackParamList & TabParamList & { DoctorChannels: undefined; Community: undefined; Library: undefined }
+>;
 
 interface HomeScreenProps {
   navigation?: AppNavigation;
@@ -34,6 +41,53 @@ export default function HomeScreen({ navigation }: HomeScreenProps) {
     activityDays,
     cardReviews,
   } = useProgressOptional();
+
+  const [searchQuery, setSearchQuery] = useState('');
+
+  // Home search: lessons + diseases + quizzes. Results navigate to
+  // the real detail screen of each item.
+  const searchResults = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
+    if (q.length === 0) return [];
+    const lessons = ALL_LESSONS.filter(
+      (l) =>
+        l.title.toLowerCase().includes(q) ||
+        l.subtitle.toLowerCase().includes(q) ||
+        l.unit.toLowerCase().includes(q),
+    ).slice(0, 4);
+    const diseases = DISEASES.filter(
+      (d) =>
+        d.name.toLowerCase().includes(q) ||
+        d.nameAr.includes(searchQuery.trim()) ||
+        d.system.toLowerCase().includes(q),
+    ).slice(0, 4);
+    const quizzes = ALL_QUIZ_SETS.filter(
+      (s) => s.title.toLowerCase().includes(q) || s.description.toLowerCase().includes(q),
+    ).slice(0, 4);
+    return [
+      ...lessons.map((l) => ({
+        key: `lesson:${l.id}`,
+        kind: 'Lesson',
+        title: l.title,
+        sub: `Level ${l.level} · ${l.levelName}`,
+        onPress: () => navigation?.navigate('LessonDetail', { lessonId: l.id }),
+      })),
+      ...diseases.map((d) => ({
+        key: `disease:${d.id}`,
+        kind: 'Disease',
+        title: d.name,
+        sub: d.system,
+        onPress: () => navigation?.navigate('DiseaseDetail', { diseaseId: d.id }),
+      })),
+      ...quizzes.map((s) => ({
+        key: `quiz:${s.id}`,
+        kind: 'Quiz',
+        title: s.title,
+        sub: `${s.questions.length} questions · ${s.category}`,
+        onPress: () => navigation?.navigate('QuizRunner', { setId: s.id }),
+      })),
+    ];
+  }, [searchQuery, navigation]);
 
   const today = dayString(new Date());
 
@@ -124,7 +178,7 @@ export default function HomeScreen({ navigation }: HomeScreenProps) {
     id: string;
     title: string;
     sub: string;
-    route: 'Learn' | 'Quizzes' | 'Flashcards' | 'Specialties';
+    route: 'Learn' | 'Quizzes' | 'Flashcards' | 'Specialties' | 'StudyPlan' | 'SimulationLab';
   }[] = [
     {
       id: 'learn',
@@ -150,23 +204,52 @@ export default function HomeScreen({ navigation }: HomeScreenProps) {
       sub: `${SPECIALTY_TRACKS.length} specialties · ICU, ER, Peds & more`,
       route: 'Specialties',
     },
+    {
+      id: 'study-plan',
+      title: 'Study Plan',
+      sub: 'This week’s tasks, goals and schedule',
+      route: 'StudyPlan',
+    },
+    {
+      id: 'simulation-lab',
+      title: 'Simulation Lab',
+      sub: 'Hands-on practice scenarios',
+      route: 'SimulationLab',
+    },
   ];
 
   const tiles: {
     id: string;
     title: string;
     sub: string;
-    route: 'More' | 'Quizzes' | 'Diseases' | 'Store' | 'Forum' | 'Specialties';
+    route: 'More' | 'Quizzes' | 'Diseases' | 'Store' | 'Forum' | 'Specialties' | 'Library' | 'DoctorChannels' | 'Community' | 'Challenges';
   }[] = [
     { id: 'specialties', title: 'Specialties', sub: 'Tracks for every nursing field', route: 'Specialties' },
     { id: 'store', title: 'Store', sub: 'Scrubs, books & supplies', route: 'Store' },
     { id: 'forum', title: 'Forum', sub: 'Ask & discuss with nurses', route: 'Forum' },
-    { id: 'challenges', title: 'Challenges', sub: 'Weekly quiz streak', route: 'Quizzes' },
-    { id: 'diseases', title: 'Diseases Library', sub: '222 diseases, one key sign each', route: 'Diseases' },
+    { id: 'challenges', title: 'Challenges', sub: 'Weekly quiz streak', route: 'Challenges' },
+    { id: 'channels', title: 'Doctor Channels', sub: 'Lessons by specialty', route: 'DoctorChannels' },
+    { id: 'community', title: 'Community', sub: 'Groups, events & top contributors', route: 'Community' },
+    { id: 'library', title: 'Library', sub: '275 lessons, diseases, decks & more', route: 'Library' },
   ];
 
   const communityPosts = FORUM_POSTS.slice(0, 2);
-  const upcomingExams = ALL_QUIZ_SETS.slice(0, 2);
+  // "Up next" — NOT "Upcoming Exams with dates": the app sets no exam
+  // dates, so none are invented. What is real: the next unattempted
+  // quiz set (or, when all are attempted, the weakest set to retry).
+  const upNextSet = useMemo(
+    () => nextUnattemptedSet(ALL_QUIZ_SETS, quizAttempts),
+    [quizAttempts],
+  );
+  const upNext = upNextSet
+    ? { id: upNextSet.id, title: upNextSet.title, sub: `Not started · ${upNextSet.questions.length} questions · ${upNextSet.category}` }
+    : weakestQuizSet
+      ? {
+          id: weakestQuizSet.id,
+          title: weakestQuizSet.title,
+          sub: `All sets attempted — retry your weakest (best ${quizBestScores[weakestQuizSet.id] ?? quizAttempts[weakestQuizSet.id]?.pct ?? 0}%)`,
+        }
+      : undefined;
 
   return (
     <ScrollView style={sharedStyles.screenContainer} contentContainerStyle={styles.content}>
@@ -175,6 +258,35 @@ export default function HomeScreen({ navigation }: HomeScreenProps) {
       <Text style={styles.levelLine}>
         Level {currentLevel} · {overall}% complete · Nursing Student
       </Text>
+
+      <View style={styles.searchWrap}>
+        <SearchBar
+          value={searchQuery}
+          onChangeText={setSearchQuery}
+          placeholder="Search lessons, diseases, quizzes..."
+        />
+      </View>
+      {searchQuery.trim().length > 0 ? (
+        <View>
+          <SectionHeader title={`Search results (${searchResults.length})`} />
+          {searchResults.length === 0 ? (
+            <Card style={styles.postCard}>
+              <Text style={styles.lessonSub}>
+                Nothing found for &quot;{searchQuery.trim()}&quot; — try a lesson, disease or
+                quiz name.
+              </Text>
+            </Card>
+          ) : (
+            searchResults.map((result) => (
+              <Card key={result.key} style={styles.postCard} onPress={result.onPress}>
+                <Text style={styles.lessonEyebrow}>{result.kind}</Text>
+                <Text style={styles.lessonTitle}>{result.title}</Text>
+                <Text style={styles.lessonSub}>{result.sub}</Text>
+              </Card>
+            ))
+          )}
+        </View>
+      ) : null}
 
       <Card style={styles.progressCard}>
         <View style={styles.progressRow}>
@@ -314,27 +426,42 @@ export default function HomeScreen({ navigation }: HomeScreenProps) {
         </Card>
       ))}
 
-      <SectionHeader title="Upcoming Exams" actionLabel="View all" onAction={() => navigation?.navigate('Quizzes')} />
-      {upcomingExams.map((exam) => (
+      <SectionHeader title="Up Next" actionLabel="View all" onAction={() => navigation?.navigate('Quizzes')} />
+      {upNext ? (
         <Card
-          key={exam.id}
           style={styles.postCard}
-          onPress={() => navigation?.navigate('QuizRunner', { setId: exam.id })}
+          onPress={() => navigation?.navigate('QuizRunner', { setId: upNext.id })}
         >
           <View style={styles.examRow}>
             <View style={styles.examText}>
-              <Text style={styles.lessonTitle}>{exam.title}</Text>
-              <Text style={styles.lessonSub}>{exam.questions.length} questions · {exam.category}</Text>
+              <Text style={styles.lessonTitle}>{upNext.title}</Text>
+              <Text style={styles.lessonSub}>{upNext.sub}</Text>
             </View>
-            <Text style={styles.examDate}>{exam.questions.length} Qs</Text>
+            <Text style={styles.examDate}>Up next</Text>
           </View>
         </Card>
-      ))}
+      ) : (
+        <Card style={styles.postCard}>
+          <Text style={styles.lessonSub}>No quiz sets available.</Text>
+        </Card>
+      )}
+      <Text style={styles.upNextNote}>
+        No exam dates are shown: the app sets no exam dates, so none are invented.
+      </Text>
     </ScrollView>
   );
 }
 
 const styles = StyleSheet.create({
+  searchWrap: {
+    marginTop: SPACING.lg,
+  },
+  upNextNote: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 20,
+    marginTop: SPACING.xs,
+  },
   content: {
     paddingHorizontal: SPACING.lg,
     paddingTop: SPACING.xl,

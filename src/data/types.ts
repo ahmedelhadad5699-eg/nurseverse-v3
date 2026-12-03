@@ -22,6 +22,90 @@ export interface Lesson {
   durationMin: number;
   sections: LessonSection[];
   quizSetId?: string;
+  // Master Command §5 schema (optional — the pre-existing full-content
+  // lessons predate it, and `sections` is the §5 `lessonSections`).
+  levelId?: string;
+  domainIds?: string[];
+  summary?: string;
+  estimatedMinutes?: number;
+  difficulty?: CurriculumDifficulty;
+  learningObjectives?: string[];
+  prerequisites?: string[];
+  keyConcepts?: string[];
+  clinicalPearls?: string[];
+  safetyAlerts?: string[];
+  commonMistakes?: string[];
+  caseConnections?: string[];
+  skillConnections?: string[];
+  quizQuestionIds?: string[];
+  examTags?: string[];
+  competencyTags?: string[];
+  references?: string[];
+  status?: CurriculumLessonStatus;
+}
+
+// ---------------------------------------------------------------------------
+// Master Command curriculum index (§3–§5) — Phase A.
+// `CurriculumLesson` is a metadata-only record (status 'draft' until Stage C
+// writes the full content). It is deliberately separate from `Lesson`, which
+// requires full `sections` content. Legacy lesson ids (found-01, icu-01, …)
+// keep working; new records use the stable NV-Lxx-yyy scheme.
+// ---------------------------------------------------------------------------
+
+export type CurriculumDifficulty = 'beginner' | 'intermediate' | 'advanced';
+
+export type CurriculumLessonStatus = 'draft' | 'review' | 'approved' | 'published';
+
+export interface CurriculumLevel {
+  /** Stable id, e.g. 'L01'. */
+  id: string;
+  number: number;
+  /** Exact title from Master Command §3 — do not reword. */
+  title: string;
+  /** Lesson count from the §3 table; the index must match it exactly. */
+  lessonCount: number;
+}
+
+export interface ContentDomain {
+  /** Stable id, e.g. 'C01'. */
+  id: string;
+  /** Exact name from Master Command §4 — do not reword. */
+  name: string;
+  description: string;
+}
+
+export interface CurriculumLesson {
+  /** Stable id, e.g. 'NV-L01-001'. Sequential within its level. */
+  id: string;
+  /** Level id, e.g. 'L01'. */
+  levelId: string;
+  level: number;
+  levelName: string;
+  /** First entry is the primary domain; the rest are secondary. */
+  domainIds: string[];
+  /** Real nursing topic for this level — no filler/generic titles. */
+  title: string;
+  /** Exactly two sentences, English. Arabic content arrives with Stage C. */
+  summary: string;
+  estimatedMinutes: number;
+  difficulty: CurriculumDifficulty;
+  /** 2–4 real, observable learning objectives. */
+  learningObjectives: string[];
+  competencyTags: string[];
+  /** Phase A index records are always 'draft'. */
+  status: CurriculumLessonStatus;
+  // §5 schema fields — populated in Stage C; empty/absent in the index.
+  prerequisites?: string[];
+  keyConcepts?: string[];
+  lessonSections?: LessonSection[];
+  clinicalPearls?: string[];
+  safetyAlerts?: string[];
+  commonMistakes?: string[];
+  caseConnections?: string[];
+  skillConnections?: string[];
+  quizQuestionIds?: string[];
+  examTags?: string[];
+  references?: string[];
 }
 
 export interface QuizQuestion {

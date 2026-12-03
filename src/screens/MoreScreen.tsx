@@ -2,6 +2,10 @@ import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
+import { ALL_DECKS, ALL_LESSONS } from '../data/catalog';
+import { useProgressOptional } from '../state/ProgressContext';
+import { initials, useProfileOptional } from '../state/ProfileContext';
+import { overallProgress } from '../agents/progressAgent';
 import { COLORS, FONT_SIZE, SPACING } from '../theme';
 import Card from '../components/Card';
 import ScreenShell from '../components/ScreenShell';
@@ -17,38 +21,61 @@ interface MoreLink {
   title: string;
   sub: string;
   onPress?: () => void;
-  badge?: string;
 }
 
 export default function MoreScreen({ navigation }: MoreScreenProps) {
-  // Links to areas owned by other screens/agents. Routes marked "soon" have no
-  // screen yet and show a badge instead of navigating.
+  // Real progress — no demo persona: the reference screenshots show a
+  // "Sarah Ahmed · Level 4 · 65%" profile card, but that is the design's
+  // placeholder person. The app shows the actual learner's progress,
+  // and the stored profile name when one exists.
+  const { completedLessonIds, quizBestScores, flashcardMastery, activityDays } =
+    useProgressOptional();
+  const { profile } = useProfileOptional();
+  const overall = overallProgress({
+    completedLessonIds: Array.from(completedLessonIds),
+    totalLessons: ALL_LESSONS.length,
+    quizBestScores,
+    flashcardMastery,
+    activityDays,
+  });
+  const nextLesson = ALL_LESSONS.find((lesson) => !completedLessonIds.has(lesson.id));
+  const currentLevel = nextLesson ? nextLesson.level : 5;
+  const displayName = profile?.name ?? 'Nurse';
+  const displayRole = profile?.role ?? 'Nursing Student';
+
+  // Every link navigates to a real screen — no "Soon" badges.
   const MORE_LINKS: MoreLink[] = [
-    { id: 'library', title: 'Library & Resources', sub: 'Books, guides and study files', onPress: () => navigation?.navigate('Diseases') },
+    { id: 'library', title: 'Library & Resources', sub: 'Books, guides and study files', onPress: () => navigation?.navigate('Library') },
+    { id: 'study-plan', title: 'Study Plan', sub: 'This week’s tasks, goals and schedule', onPress: () => navigation?.navigate('StudyPlan') },
+    { id: 'clinical-cases', title: 'Clinical Cases', sub: 'Real patients, real decisions', onPress: () => navigation?.navigate('ClinicalCases') },
+    { id: 'simulation-lab', title: 'Simulation Lab', sub: 'Hands-on practice scenarios', onPress: () => navigation?.navigate('SimulationLab') },
+    { id: 'challenges', title: 'Challenges', sub: 'Daily challenge, streaks and badges', onPress: () => navigation?.navigate('Challenges') },
     { id: 'dka', title: 'DKA Care Plan', sub: 'Full nursing care plan with hourly monitoring', onPress: () => navigation?.navigate('DKACarePlan') },
-    { id: 'flashcards', title: 'Flashcards', sub: '5 decks — flip, review and master', onPress: () => navigation?.navigate('Flashcards') },
+    { id: 'flashcards', title: 'Flashcards', sub: `${ALL_DECKS.length} decks — flip, review and master`, onPress: () => navigation?.navigate('Flashcards') },
     { id: 'tools', title: 'Clinical Tools', sub: 'Bedside calculators for daily practice', onPress: () => navigation?.navigate('Tools') },
     { id: 'store', title: 'Store', sub: 'Scrubs, books & supplies', onPress: () => navigation?.navigate('Store') },
     { id: 'forum', title: 'Forum', sub: 'Ask & discuss with nurses', onPress: () => navigation?.navigate('Forum') },
-    { id: 'doctors', title: 'Doctor Channels', sub: 'Learn from specialists', badge: 'Soon' },
-    { id: 'challenges', title: 'Challenges', sub: 'Weekly quiz streaks and badges', onPress: () => navigation?.navigate('Quizzes') },
-    { id: 'community', title: 'Community', sub: 'Groups, events and top contributors', badge: 'Soon' },
-    { id: 'messages', title: 'Messages', sub: 'Chat with mentors and study groups', badge: '3 new' },
-    { id: 'notifications', title: 'Notifications', sub: 'Replies, reminders and updates', badge: '5 new' },
-    { id: 'settings', title: 'Settings', sub: 'Account, language and preferences', badge: 'Soon' },
-    { id: 'about', title: 'About NurseVerse V3', sub: 'Global Nursing Education · Version 3.0', badge: 'Soon' },
+    { id: 'specialties', title: 'Specialty Tracks', sub: 'Tracks for every nursing field', onPress: () => navigation?.navigate('Specialties') },
+    { id: 'doctors', title: 'Doctor Channels', sub: 'Learn from specialists', onPress: () => navigation?.navigate('DoctorChannels') },
+    { id: 'community', title: 'Community', sub: 'Groups, events and top contributors', onPress: () => navigation?.navigate('Community') },
+    { id: 'messages', title: 'Messages', sub: 'Study Coach, NurseVerse and your notes', onPress: () => navigation?.navigate('Messages') },
+    { id: 'notifications', title: 'Notifications', sub: 'Replies, reminders and updates', onPress: () => navigation?.navigate('Notifications') },
+    { id: 'profile', title: 'Profile', sub: 'Your account, achievements and progress', onPress: () => navigation?.navigate('Profile') },
+    { id: 'settings', title: 'Settings', sub: 'Account, language and preferences', onPress: () => navigation?.navigate('Settings') },
+    { id: 'about', title: 'About NurseVerse V3', sub: 'Global Nursing Education · Version 3.0', onPress: () => navigation?.navigate('Settings') },
   ];
 
   return (
     <ScreenShell title="More" subtitle="Everything else in NurseVerse — library, tools, channels and settings.">
-      <Card style={styles.profileCard}>
+      <Card style={styles.profileCard} onPress={() => navigation?.navigate('Profile')}>
         <View style={styles.avatar}>
-          <Text style={styles.avatarText}>SA</Text>
+          <Text style={styles.avatarText}>{initials(displayName)}</Text>
         </View>
         <View style={styles.profileText}>
-          <Text style={styles.profileName}>Sarah Ahmed</Text>
-          <Text style={styles.profileSub}>Nursing Student · Level 4 · 65% complete</Text>
+          <Text style={styles.profileName}>{displayName}</Text>
+          <Text style={styles.profileSub}>{displayRole} · Level {currentLevel} · {overall}% complete</Text>
         </View>
+        <Text style={styles.chevron}>›</Text>
       </Card>
 
       {MORE_LINKS.map((link) => (
@@ -62,7 +89,7 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
               <Text style={styles.linkTitle}>{link.title}</Text>
               <Text style={styles.linkSub}>{link.sub}</Text>
             </View>
-            {link.badge ? <Text style={styles.badge}>{link.badge}</Text> : <Text style={styles.chevron}>›</Text>}
+            <Text style={styles.chevron}>›</Text>
           </View>
         </Card>
       ))}
@@ -129,16 +156,6 @@ const styles = StyleSheet.create({
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
     marginTop: 2,
-  },
-  badge: {
-    color: COLORS.cyan,
-    fontSize: FONT_SIZE.xs,
-    fontWeight: '700',
-    backgroundColor: COLORS.cyanDim,
-    paddingHorizontal: SPACING.sm,
-    paddingVertical: 4,
-    borderRadius: 999,
-    overflow: 'hidden',
   },
   chevron: {
     color: COLORS.cyan,

@@ -3,6 +3,8 @@ import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
 import { getLessonById } from '../data/catalog';
+import { getCurriculumLessonById } from '../data/curriculum';
+import { getDomainById } from '../data/curriculum/domains';
 import { useProgress } from '../state/ProgressContext';
 import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
 import Card from '../components/Card';
@@ -19,6 +21,54 @@ export default function LessonDetailScreen({ navigation, route }: LessonDetailSc
   const lessonId: string | undefined = route?.params?.lessonId;
   const lesson = lessonId ? getLessonById(lessonId) : undefined;
   const completed = lesson ? isLessonComplete(lesson.id) : false;
+  // Stage A curriculum index: a draft lesson has metadata but no full
+  // content yet. Show the honest index view instead of "not found".
+  const draft = !lesson && lessonId ? getCurriculumLessonById(lessonId) : undefined;
+
+  if (draft) {
+    const primaryDomain = getDomainById(draft.domainIds[0]);
+    const secondaryDomains = draft.domainIds
+      .slice(1)
+      .map((id) => getDomainById(id)?.name ?? id);
+    return (
+      <ScreenShell
+        title={draft.title}
+        subtitle={`Level ${draft.level} · ${draft.levelName} · ${draft.estimatedMinutes} min · ${draft.difficulty} · Draft`}
+        showBack
+        onBack={() => navigation?.goBack()}
+      >
+        <Card>
+          <Text style={styles.heading}>About this lesson</Text>
+          <Text style={styles.en}>{draft.summary}</Text>
+        </Card>
+        <Text style={sharedStyles.sectionTitle}>Learning Objectives</Text>
+        <Card>
+          {draft.learningObjectives.map((objective) => (
+            <Text key={objective} style={styles.keyPoint}>
+              • {objective}
+            </Text>
+          ))}
+        </Card>
+        <Text style={sharedStyles.sectionTitle}>Domains & Competencies</Text>
+        <Card>
+          <Text style={styles.en}>
+            Primary domain: {primaryDomain ? `${primaryDomain.id} — ${primaryDomain.name}` : draft.domainIds[0]}
+          </Text>
+          {secondaryDomains.length > 0 ? (
+            <Text style={styles.en}>Secondary: {secondaryDomains.join(', ')}</Text>
+          ) : null}
+          <Text style={styles.en}>Competencies: {draft.competencyTags.join(', ')}</Text>
+        </Card>
+        <Card style={styles.draftNoteCard}>
+          <Text style={styles.en}>
+            This lesson is indexed in the curriculum (Stage A, id {draft.id}). Full content —
+            sections, clinical pearls, safety alerts and practice questions — is written in
+            Stage C. Nothing here is presented as complete teaching.
+          </Text>
+        </Card>
+      </ScreenShell>
+    );
+  }
 
   if (!lesson) {
     return (
@@ -153,6 +203,9 @@ const styles = StyleSheet.create({
   },
   completedButton: {
     backgroundColor: COLORS.success,
+  },
+  draftNoteCard: {
+    borderColor: COLORS.warning,
   },
   completedNote: {
     color: COLORS.success,
