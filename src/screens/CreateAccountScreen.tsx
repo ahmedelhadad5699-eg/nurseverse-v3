@@ -157,14 +157,14 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
     navigation?.navigate('Main');
   };
 
-  const reviewRows: { label: string; value: string; editStep: number }[] = [
-    { label: 'Full Name', value: orDash(name), editStep: 1 },
-    { label: 'Email Address', value: orDash(email), editStep: 1 },
-    { label: 'Phone Number', value: orDash(phone), editStep: 1 },
-    { label: 'Date of Birth', value: orDash(dateOfBirth), editStep: 1 },
-    { label: 'Gender', value: orDash(gender), editStep: 1 },
-    { label: 'Country', value: orDash(country), editStep: 1 },
-    { label: 'University / College', value: orDash(institution), editStep: 2 },
+  const reviewRows: { label: string; value: string; editStep: number; icon: string }[] = [
+    { label: 'Full Name', value: orDash(name), editStep: 1, icon: '👤' },
+    { label: 'Email Address', value: orDash(email), editStep: 1, icon: '✉️' },
+    { label: 'Phone Number', value: orDash(phone), editStep: 1, icon: '📞' },
+    { label: 'Date of Birth', value: orDash(dateOfBirth), editStep: 1, icon: '📅' },
+    { label: 'Gender', value: orDash(gender), editStep: 1, icon: '⚧' },
+    { label: 'Country', value: orDash(country), editStep: 1, icon: '📍' },
+    { label: 'University / College', value: orDash(institution), editStep: 2, icon: '🏛️' },
   ];
 
   return (
@@ -555,12 +555,22 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
           <AuthStepper steps={STEPS} current={3} />
 
           <Card style={styles.reviewCard}>
-            <Text style={styles.reviewTitle}>Review Your Information</Text>
-            <Text style={styles.reviewSub}>
-              Please ensure all your details are correct before creating your account.
-            </Text>
+            <View style={styles.reviewHeaderRow}>
+              <View style={styles.reviewIconCircle}>
+                <Text style={styles.reviewIcon}>🛡️</Text>
+              </View>
+              <View style={styles.reviewLineText}>
+                <Text style={styles.reviewTitle}>Review Your Information</Text>
+                <Text style={styles.reviewSub}>
+                  Please ensure all your details are correct before creating your account.
+                </Text>
+              </View>
+            </View>
             {reviewRows.map((row) => (
               <View key={row.label} style={styles.reviewLine}>
+                <View style={styles.reviewIconCircle}>
+                  <Text style={styles.reviewIcon}>{row.icon}</Text>
+                </View>
                 <View style={styles.reviewLineText}>
                   <Text style={styles.reviewLabel}>{row.label}</Text>
                   <Text style={styles.reviewValue}>{row.value}</Text>
@@ -574,6 +584,9 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
               </View>
             ))}
             <View style={styles.reviewLine}>
+              <View style={styles.reviewIconCircle}>
+                <Text style={styles.reviewIcon}>🔒</Text>
+              </View>
               <View style={styles.reviewLineText}>
                 <Text style={styles.reviewLabel}>Local PIN</Text>
                 <Text style={styles.reviewValue}>Set — stored only on this device</Text>
@@ -585,7 +598,12 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
           </Card>
 
           <Card style={styles.reviewCard}>
-            <Text style={styles.reviewTitle}>Your Selected Role</Text>
+            <View style={styles.reviewHeaderRow}>
+              <View style={styles.reviewIconCircle}>
+                <Text style={styles.reviewIcon}>🎓</Text>
+              </View>
+              <Text style={styles.reviewTitle}>Your Selected Role</Text>
+            </View>
             <View style={styles.reviewLine}>
               <View style={styles.reviewLineText}>
                 <Text style={styles.reviewValue}>{role ?? 'Not selected'}</Text>
@@ -600,7 +618,12 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
           </Card>
 
           <Card style={styles.reviewCard}>
-            <Text style={styles.reviewTitle}>Academic Information</Text>
+            <View style={styles.reviewHeaderRow}>
+              <View style={styles.reviewIconCircle}>
+                <Text style={styles.reviewIcon}>📋</Text>
+              </View>
+              <Text style={styles.reviewTitle}>Academic Information</Text>
+            </View>
             <Text style={styles.reviewValue}>
               Level: {orDash(level)} {'  |  '} Department: {orDash(department)}
             </Text>
@@ -935,6 +958,24 @@ const styles = StyleSheet.create({
   reviewCard: {
     marginTop: SPACING.md,
     borderColor: COLORS.cyan,
+  },
+  reviewHeaderRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+  reviewIconCircle: {
+    width: 44,
+    height: 44,
+    borderRadius: 22,
+    borderWidth: 1,
+    borderColor: COLORS.cyan,
+    backgroundColor: COLORS.cyanDim,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginRight: SPACING.md,
+  },
+  reviewIcon: {
+    fontSize: 20,
   },
   reviewTitle: {
     color: COLORS.text,
