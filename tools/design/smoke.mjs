@@ -9,6 +9,8 @@ const BASE = 'http://127.0.0.1:8123/nurseverse-v3/';
 const only = (process.env.ONLY || '').split(',').filter(Boolean);
 const want = (n) => only.length === 0 || only.includes(n);
 const MAX_BUTTONS = Number(process.env.MAX_BUTTONS || 14);
+const WIDE = process.env.WIDE === '1';
+const SKIP = Number(process.env.SKIP || 0); // slice the button list so a long screen fits in one run
 
 const IGNORE = [
   'Screen native module has not been linked',
@@ -170,7 +172,7 @@ for (const [n, go] of Object.entries(ROUTES)) {
     console.log(n, 'CRASH ON LOAD', loaded.slice(0, 2));
     continue;
   }
-  const list = (await buttons()).slice(0, MAX_BUTTONS);
+  const list = (await buttons()).slice(SKIP, SKIP + MAX_BUTTONS);
   for (const b of list) {
     if (/^(Home tab|Learn tab|Store tab|Forum tab|More tab)$/.test(b.label)) continue;
     errors = [];
@@ -182,7 +184,7 @@ for (const [n, go] of Object.entries(ROUTES)) {
     const navigated = after !== before;
     entry.buttons.push({ label: b.label, pressed: ok, navigated, errors: errs });
     if (errs.length) console.log(n, 'BUTTON ERROR', b.label, errs[0].slice(0, 140));
-    if (navigated) {
+    if (navigated && !WIDE) {
       await page.goBack({ waitUntil: 'domcontentloaded' }).catch(() => {});
       await sleep(700);
       if ((await bodyText()) !== before) {
@@ -196,11 +198,12 @@ for (const [n, go] of Object.entries(ROUTES)) {
     }
   }
   report.push(entry);
+  fs.writeFileSync('/tmp/smoke-report-' + (only.join('-') || 'all') + (SKIP ? '-s' + SKIP : '') + '.json', JSON.stringify(report, null, 2));
   const bad = entry.buttons.filter((b) => b.errors.length).length;
   console.log(`screen ${n}: ${entry.buttons.length} buttons, ${bad} with errors, loadErrors ${loaded.length}`);
 }
 
-fs.writeFileSync('/tmp/smoke-report-' + (only.join('-') || 'all') + '.json', JSON.stringify(report, null, 2));
+fs.writeFileSync('/tmp/smoke-report-' + (only.join('-') || 'all') + (SKIP ? '-s' + SKIP : '') + '.json', JSON.stringify(report, null, 2));
 const totalButtons = report.reduce((a, r) => a + r.buttons.length, 0);
 const broken = report.flatMap((r) => r.buttons.filter((b) => b.errors.length).map((b) => `${r.screen}:${b.label}`));
 console.log('SUMMARY screens', report.length, 'buttons', totalButtons, 'with errors', broken.length);

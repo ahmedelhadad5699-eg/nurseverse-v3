@@ -136,6 +136,9 @@ export default function LessonDetailScreen({ navigation, route }: LessonDetailSc
       </Card>
 
       <TouchableOpacity
+        testID="lesson-complete-toggle"
+        accessibilityRole="button"
+        accessibilityLabel={completed ? 'Mark lesson incomplete' : 'Mark lesson complete'}
         style={[sharedStyles.primaryButton, styles.completeButton, completed ? styles.completedButton : null]}
         onPress={() =>
           completed ? markLessonIncomplete(lesson.id) : markLessonComplete(lesson.id)
