@@ -32,7 +32,7 @@ export default [
       ],
       [
         'Afterwards',
-        'بعدها',
+        'بعد الحقنة الشرجية',
         'Provide a bedpan or help to the toilet promptly, give privacy, and observe the result: the amount, consistency, colour and any blood. Clean the patient, check the skin, and record the outcome. Report severe pain, bleeding, no result with continuing distension, or a patient who becomes dizzy or sweaty, because a vagal response or a perforation is possible. Wash hands and clean equipment as contaminated, and never leave the enema equipment in the room afterwards.',
         'وفر قصرية أو ساعد على الحمام سريعاً وأعطِ خصوصية ولاحظ النتيجة: الكمية والقوام واللون وأي دم. نظف المريض وافحص الجلد وسجّل النتيجة. أبلغ عن ألم شديد أو نزف أو عدم نتيجة مع استمرار الانتفاخ أو مريض يصبح دائخاً متعرقاً لأن الاستجابة المبهمية أو الانثقاب ممكنان. اغسل يديك ونظف المعدات كملوثة ولا تترك معدات الحقنة في الغرفة بعدها.',
         ['Observe and record amount, consistency, colour and blood', 'Report severe pain, bleeding or no result with distension', 'Clean equipment as contaminated'],
