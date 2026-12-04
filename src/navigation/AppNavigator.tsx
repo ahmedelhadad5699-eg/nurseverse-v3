@@ -11,6 +11,7 @@
  * standalone (default 'Main').
  */
 
+import { Ionicons } from '@expo/vector-icons';
 import React from 'react';
 import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
@@ -146,10 +147,24 @@ function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): Re
   }
 }
 
+const TAB_ICONS: Record<string, [string, string]> = {
+  Home: ['home', 'home-outline'],
+  Learn: ['book', 'book-outline'],
+  Quizzes: ['help-circle', 'help-circle-outline'],
+  Flashcards: ['albums', 'albums-outline'],
+  Tools: ['construct', 'construct-outline'],
+  More: ['grid', 'grid-outline'],
+};
+
 function TabNavigator() {
   return (
     <Tab.Navigator
-      screenOptions={{
+      screenOptions={({ route }) => ({
+        tabBarIcon: ({ color, focused }: { color: string; focused: boolean }) => {
+          const pair = TAB_ICONS[route.name] ?? ['ellipse', 'ellipse-outline'];
+          return <Ionicons name={(focused ? pair[0] : pair[1]) as never} size={24} color={color} />;
+        },
+        tabBarLabelStyle: { fontSize: 11, fontWeight: '600' as const },
         headerShown: false,
         headerStyle: { backgroundColor: COLORS.background },
         headerTitleStyle: { color: COLORS.text },
@@ -157,7 +172,7 @@ function TabNavigator() {
         tabBarStyle: { backgroundColor: COLORS.background },
         tabBarActiveTintColor: COLORS.accent,
         tabBarInactiveTintColor: COLORS.inactive,
-      }}
+      })}
     >
       <Tab.Screen name="Home" component={resolveScreen('Home')} />
       <Tab.Screen name="Learn" component={resolveScreen('Learn')} />
