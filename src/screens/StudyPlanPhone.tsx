@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Image, Text, TouchableOpacity, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import DesignCanvas, { Box, DText, useDesign } from '../components/DesignCanvas';
@@ -57,6 +57,10 @@ function Inner(p: StudyPlanScheduleProps) {
   const counts = useShellCounts();
   const name = profile?.name ?? 'Guest';
   const role = profile?.role ?? 'Local profile';
+
+  useEffect(() => {
+    p.navigation?.setOptions?.({ headerShown: false });
+  }, [p.navigation]);
 
   const dayTasks = p.selectedDay.tasks.slice(0, 4);
   const stats = [
@@ -142,11 +146,11 @@ function Inner(p: StudyPlanScheduleProps) {
             onPress={() => p.onOpenTask(t)}
             style={{ position: 'absolute', left: u(262), top: u(y - 6), width: u(420), height: u(46) }}
           >
-            <DText x={269} y={y + 1} w={280} size={11.5} weight="700" color="#EAF4FF">{t.title}</DText>
-            <DText x={269} y={y + 19} size={9} color={MUTED}>
+            <Text numberOfLines={1} style={{ color: '#EAF4FF', fontSize: u(11.5), fontWeight: '700' }}>{t.title}</Text>
+            <Text numberOfLines={1} style={{ color: MUTED, fontSize: u(9), marginTop: u(3) }}>
               {`${t.durationMin} min • ${t.levelName ?? `Level ${t.level ?? 1}`}`}
-            </DText>
-            <Pill x={570} y={y - 3} w={96} label={pill.label} bg={pill.bg} color={pill.color} />
+            </Text>
+            <Pill x={308} y={-3} w={96} label={pill.label} bg={pill.bg} color={pill.color} />
           </TouchableOpacity>
         );
       })}
@@ -184,6 +188,13 @@ function Inner(p: StudyPlanScheduleProps) {
       {p.plan.goals.slice(0, 4).map((g, i) => {
         const cx = [263, 385, 502, 627][i];
         const pct = Math.round(g.pct);
+        const SHORT: Record<string, string> = {
+          lessons: 'Weekly Lessons',
+          reviews: 'Card Reviews',
+          quizzes: 'Practice Tests',
+          streak: 'Keep Streak',
+        };
+        const label = SHORT[g.id] ?? g.title;
         return (
           <React.Fragment key={g.id}>
             <Box
@@ -195,7 +206,7 @@ function Inner(p: StudyPlanScheduleProps) {
             >
               <Text style={{ color: '#FFFFFF', fontSize: u(11), fontWeight: '800' }}>{`${pct}%`}</Text>
             </Box>
-            <DText x={cx - 42} y={1236} w={84} size={8.5} align="center" lh={10} color="#EAF4FF">{g.title}</DText>
+            <DText x={cx - 40} y={1236} w={80} size={8.5} align="center" lh={10} color="#EAF4FF">{label}</DText>
             <DText x={cx - 42} y={1264} w={84} size={8} align="center" color={MUTED}>
               {`${g.done}/${g.target}`}
             </DText>
@@ -230,7 +241,7 @@ function Inner(p: StudyPlanScheduleProps) {
               h={12}
               style={{ borderRadius: u(6), borderWidth: u(1.2), borderColor: done ? CYAN : 'rgba(169,195,224,0.7)', backgroundColor: done ? CYAN : 'transparent' }}
             />
-            <DText x={368} y={y} w={190} size={9.5} color={done ? '#EAF4FF' : MUTED}>{t.title}</DText>
+            <DText x={368} y={y} w={176} size={9.5} color={done ? '#EAF4FF' : MUTED}>{t.title}</DText>
           </React.Fragment>
         );
       })}
