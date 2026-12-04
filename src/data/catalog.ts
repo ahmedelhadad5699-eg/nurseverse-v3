@@ -13,6 +13,14 @@ import { LEVEL_01_CONTENT_WAVE1 } from './curriculum-content/level-01';
 import { LEVEL_01_QUIZZES_WAVE1 } from './curriculum-content/quizzes-level-01';
 import { LEVEL_07_CONTENT } from './curriculum-content/level-07';
 import { LEVEL_07_QUIZZES } from './curriculum-content/quizzes-level-07';
+import { LEVEL_08_CONTENT } from './curriculum-content/level-08';
+import { LEVEL_08_QUIZZES } from './curriculum-content/quizzes-level-08';
+import { LEVEL_09_CONTENT } from './curriculum-content/level-09';
+import { LEVEL_09_QUIZZES } from './curriculum-content/quizzes-level-09';
+import { LEVEL_11_CONTENT } from './curriculum-content/level-11';
+import { LEVEL_11_QUIZZES } from './curriculum-content/quizzes-level-11';
+import { LEVEL_12_CONTENT } from './curriculum-content/level-12';
+import { LEVEL_12_QUIZZES } from './curriculum-content/quizzes-level-12';
 import { LEVEL_13_CONTENT, LEVEL_13_QUIZZES } from './curriculum-content/level-13';
 import { LEVEL_14_CONTENT, LEVEL_14_QUIZZES } from './curriculum-content/level-14';
 import { LEVEL_15_CONTENT, LEVEL_15_QUIZZES } from './curriculum-content/level-15';
@@ -24,6 +32,10 @@ export const ALL_LESSONS = [
   ...LESSONS,
   ...LEVEL_01_CONTENT_WAVE1,
   ...LEVEL_07_CONTENT,
+  ...LEVEL_08_CONTENT,
+  ...LEVEL_09_CONTENT,
+  ...LEVEL_11_CONTENT,
+  ...LEVEL_12_CONTENT,
   ...LEVEL_13_CONTENT,
   ...LEVEL_14_CONTENT,
   ...LEVEL_15_CONTENT,
@@ -37,6 +49,10 @@ export const ALL_QUIZ_SETS = [
   ...QUIZ_SETS,
   ...LEVEL_01_QUIZZES_WAVE1,
   ...LEVEL_07_QUIZZES,
+  ...LEVEL_08_QUIZZES,
+  ...LEVEL_09_QUIZZES,
+  ...LEVEL_11_QUIZZES,
+  ...LEVEL_12_QUIZZES,
   ...LEVEL_13_QUIZZES,
   ...LEVEL_14_QUIZZES,
   ...LEVEL_15_QUIZZES,
