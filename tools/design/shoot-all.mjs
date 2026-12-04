@@ -169,12 +169,17 @@ if (want('14') || want('17') || want('25')) {
     [...document.querySelectorAll('[aria-label]')].map((e) => e.getAttribute('aria-label')).filter((s) => s && s.length < 40)
   );
   console.log('studyplan labels:', JSON.stringify(labels.slice(0, 40)));
-  for (const cand of ['Week', 'This Week', 'Schedule', 'Phone', 'Week view', 'Study Schedule']) {
+  if (want('25')) {
+    // design_25 is the phone layout: click its chip and shoot it before anything else moves state
+    console.log('phone chip', await clickText('Phone'));
+    await sleep(900);
+    await shot('25');
+  }
+  for (const cand of ['Week', 'This Week', 'Schedule', 'Week view', 'Study Schedule']) {
     const ok = await clickText(cand);
     if (ok) console.log('clicked', cand);
   }
   if (want('17')) await shot('17');
-  if (want('25')) await shot('25');
 }
 
 await browser.close();

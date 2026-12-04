@@ -49,6 +49,7 @@ import ScreenShell from '../components/ScreenShell';
 import SectionHeader from '../components/SectionHeader';
 import StudyPlanSchedule from './StudyPlanSchedule';
 import StudyPlanWeek from './StudyPlanWeek';
+import StudyPlanPhone from './StudyPlanPhone';
 
 type StudyPlanNavigation = NavigationProp<
   RootStackParamList &
@@ -64,7 +65,7 @@ interface StudyPlanScreenProps {
   route?: { params?: { weekOffset?: number; mode?: Mode } };
 }
 
-type Mode = 'schedule' | 'week';
+type Mode = 'schedule' | 'week' | 'phone';
 
 const KIND_LABEL: Record<PlanTask['kind'], string> = {
   lesson: 'LESSON',
@@ -226,6 +227,32 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
     </Card>
   );
 
+  if ((mode as Mode) === 'phone') {
+    return (
+      <StudyPlanPhone
+        plan={plan}
+        selectedDay={selectedDay}
+        todayDay={todayDay}
+        upcoming={upcoming}
+        banner={banner}
+        stats={{
+          studyDays: activeDaysThisWeek,
+          lessons: remainingLessons.length,
+          tests: testsThisMonth,
+          streak,
+        }}
+        onSelectDate={setSelectedDate}
+        onOpenTask={openTask}
+        onBack={() => navigation?.goBack()}
+        onBell={() => navigation?.navigate('Notifications')}
+        onWeekView={() => setMode('week')}
+        dayLabel={dayLabel}
+        taskActionLabel={taskActionLabel}
+        navigation={navigation as never}
+      />
+    );
+  }
+
   if ((mode as Mode) === 'schedule') {
     return (
       <StudyPlanSchedule
@@ -305,6 +332,14 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
         >
           <Text style={[styles.modeChipText, mode === 'week' && styles.modeChipTextActive]}>
             Week view
+          </Text>
+        </TouchableOpacity>
+        <TouchableOpacity
+          style={[styles.modeChip, mode === 'phone' && styles.modeChipActive]}
+          onPress={() => setMode('phone')}
+        >
+          <Text style={[styles.modeChipText, mode === 'phone' && styles.modeChipTextActive]}>
+            Phone
           </Text>
         </TouchableOpacity>
       </View>
