@@ -1070,7 +1070,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['استخدامها', 'التوقف وإبلاغ الفريق قبل الاستخدام', 'إعادة وسمها بهدوء', 'إتلافها دون إبلاغ'],
         c: 1,
         e: 'A mislabelled syringe is a medication error waiting to happen.',
-        eAr: 'المحقنة الموسومة خطأ خطأ دوائي ينتظر الحدوث.',
+        eAr: 'المحقنة الموسومة خطأ خطأ دوائي ينتظر الحدوث. ولهذا يُوسم كل دواء فوراً عند تحضيره.',
       },
       {
         q: 'Which practice protects the sterile field from unscrubbed staff?',
@@ -1226,7 +1226,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['قبل بدء العملية', 'عند السرير وفوراً بمعرفات المريض', 'في نهاية الوردية', 'في المختبر'],
         c: 1,
         e: 'Immediate bedside labelling prevents specimen mix-ups.',
-        eAr: 'الوسم الفوري عند السرير يمنع اختلاط العينات.',
+        eAr: 'الوسم الفوري عند سرير المريض يمنع اختلاط العينات. والوسم المتأخر يقبل الخطأ.',
       },
       {
         q: 'Pre-labelling specimen containers is unsafe because:',
@@ -1289,7 +1289,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['لون العلامة', 'النوع ورقم التشغيلة والمسلسل لتتبعه لاحقاً', 'تفضيل الجراح فقط', 'لا شيء'],
         c: 1,
         e: 'Traceability matters for recalls and complications years later.',
-        eAr: 'التتبع مهم للاستدعاءات والمضاعفات بعد سنوات.',
+        eAr: 'التتبع مهم للاستدعاءات والمضاعفات التي تظهر بعد سنوات من الزرع. والسجل هو المصدر.',
       },
     ],
   },
@@ -1409,7 +1409,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['أنها معقمة', 'نفاذ الرطوبة عبرها فصارت ملوثة', 'أنها صغيرة', 'أنها للاستعمال مرة'],
         c: 1,
         e: 'Fluid carries bacteria through the fabric to the wound.',
-        eAr: 'السائل ينقل البكتيريا عبر القماش إلى الجرح.',
+        eAr: 'السائل ينقل البكتيريا عبر القماش المبلل إلى الجرح. فالحقل المبلل يُستبدل قبل الاستمرار.',
       },
       {
         q: 'Chlorhexidine-alcohol skin antisepsis must be allowed to:',
@@ -1427,7 +1427,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['ضغط مضبوط', 'سكري غير مضبوط', 'قلق خفيف', 'استخدام نظارة'],
         c: 1,
         e: 'Hyperglycaemia impairs neutrophil function and healing.',
-        eAr: 'فرط السكر يضعف وظيفة العدلات ويؤخر الشفاء.',
+        eAr: 'فرط السكر يضعف وظيفة العدلات ويؤخر التئام الجرح. وضبط السكر جزء من الوقاية من العدوى.',
       },
       {
         q: 'The time out pauses the team to confirm:',
@@ -1445,7 +1445,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['كل الحالات البسيطة', 'الحالات عالية الخطورة بعظم حاد أو فقد دم كبير', 'الحالات بلا أدوات', 'أبداً'],
         c: 1,
         e: 'Double-gloving reduces perforation and blood exposure risk.',
-        eAr: 'القفازان يقللان خطر الثقب والتعرض للدم.',
+        eAr: 'القفازان يقللان خطر ثقب القفاز والتعرض للدم. وتُستبدل القفازات المثقوبة فوراً.',
       },
       {
         q: 'A nurse notices the antibiotic was not given before incision. The correct action is:',
@@ -1592,7 +1592,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['المريض نائم', 'قياسات مستقرة ومجرى سالك وتأكسج كافٍ', 'طلب الأسرة', 'وجبة مكتملة'],
         c: 1,
         e: 'Discharge criteria are physiological, not time-based.',
-        eAr: 'معايير الخروج فسيولوجية لا زمنية.',
+        eAr: 'معايير الخروج فسيولوجية لا زمنية. فالمريض يخرج عندما يستوفيها لا بعد دقائق محددة.',
       },
       {
         q: 'The Aldrete score assesses:',
@@ -1610,7 +1610,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تسرعاً وتنفساً سطحياً وتأخر حركة', 'تعافياً أسرع', 'انخفاض ضغط فقط', 'لا أثر فسيولوجي'],
         c: 0,
         e: 'Pain is physiological stress, not just discomfort.',
-        eAr: 'الألم إجهاد فسيولوجي لا مجرد انزعاج نفسي.',
+        eAr: 'الألم إجهاد فسيولوجي يرفع النبض والضغط. وليس مجرد انزعاج نفسي يمكن تحمله.',
       },
       {
         q: 'Nausea should be treated early because vomiting risks:',
@@ -1739,7 +1739,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['هبوط الضغط', 'التسرع', 'تباطؤ القلب', 'انخفاض الحرارة'],
         c: 1,
         e: 'Compensatory tachycardia appears before blood pressure falls.',
-        eAr: 'تسرع القلب التعويضي يظهر قبل هبوط الضغط.',
+        eAr: 'تسرع القلب التعويضي يظهر قبل هبوط الضغط في النزف. ولهذا النبض أدق من الضغط وحده.',
       },
       {
         q: 'A rising respiratory rate after surgery may indicate:',
@@ -1766,7 +1766,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['مصلي', 'مصلي دموي', 'قيحي برائحة كريهة', 'كمية صغيرة من دم قديم'],
         c: 2,
         e: 'Purulence suggests infection and needs reporting and culture.',
-        eAr: 'القيح يوحي بالعدوى ويحتاج إبلاغاً ومزرعة.',
+        eAr: 'القيح يوحي بالعدوى ويحتاج إبلاغاً ومزرعة. ولا يُضغط الجرح أو يُغلق قبل المراجعة.',
       },
       {
         q: 'Oliguria is defined as urine output below:',
@@ -1949,7 +1949,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['يجعل المرضى نعسانين', 'المريض بالألم لا يستطيع التنفس العميق أو الكح', 'يقلل حاجة الأكسجين فقط', 'يمنع العدوى مباشرة'],
         c: 1,
         e: 'Splinting from pain is the mechanism that starts the collapse.',
-        eAr: 'تصلب المريض من الألم هو ما يبدأ الانخماص.',
+        eAr: 'تصلب المريض من الألم يقلل التهوية وهو ما يبدأ الانخماص. فالتسكين وقاية رئوية.',
       },
       {
         q: 'Which patients have the highest risk?',
@@ -1958,7 +1958,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['جراحة جلد نهارية', 'جراحة أعلى البطن أو الصدر مع تدخين', 'جراحة ساد', 'عمل أسنان بسيط'],
         c: 1,
         e: 'Incision site and lung reserve combine to raise risk.',
-        eAr: 'موقع الشق واحتياطي الرئة يجتمعان لرفع الخطر.',
+        eAr: 'موقع الشق واحتياطي الرئة يجتمعان لرفع خطر الانخماص. فجراحات البطن والعلوية أعلى خطراً.',
       },
       {
         q: 'Incentive spirometry works best when:',
@@ -2003,7 +2003,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['إغفالها', 'مساعدة الكح والنظر في الشفط والإبلاغ للمراجعة', 'إعطاء كابت سعال', 'تقييد السوائل'],
         c: 1,
         e: 'Retained secretions worsen collapse and infection.',
-        eAr: 'الإفراز المحتبس يفاقم الانخماص والعدوى معاً.',
+        eAr: 'الإفراز المحتبس يفاقم الانخماص والعدوى معاً. ولهذا تُشجع الحركة والسعال الفعال.',
       },
       {
         q: 'Which instruction should the nurse give before surgery to reduce lung complications?',
@@ -2306,7 +2306,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['في الراحة فقط', 'في الراحة وعند الحركة مع إعادة تقييم بعد العلاج', 'مرة يومياً', 'فقط إن شكا المريض'],
         c: 1,
         e: 'Movement pain is what limits breathing and walking.',
-        eAr: 'ألم الحركة هو ما يحد من التنفس والمشي معاً.',
+        eAr: 'ألم الحركة هو ما يحد من التنفس والمشي ويؤخر التعافي. فالتسكين الكافي شرط للتأهيل.',
       },
       {
         q: 'Which sign precedes opioid-induced respiratory depression?',
@@ -2324,7 +2324,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['علاج الغثيان', 'عكس آثار الأفيونات كالكبت التنفسي', 'زيادة التسكين', 'منع العدوى'],
         c: 1,
         e: 'It is a competitive antagonist; titrate to adequate breathing.',
-        eAr: 'مضاد تنافسي ويعاير لتحقيق تنفس كافٍ وآمن.',
+        eAr: 'مضاد تنافسي ويعاير لتحقيق تنفس كافٍ دون تثبيط. فالجرعة الزائدة تسبب تثبيطاً تنفسياً.',
       },
       {
         q: 'With patient-controlled analgesia, the button must be pressed by:',
@@ -2378,7 +2378,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['يتيح التنفس العميق والكح والمشي فيمنع المضاعفات', 'يسرع الخروج فقط', 'يمنع العدوى مباشرة', 'مسألة راحة فقط'],
         c: 0,
         e: 'Analgesia is a route to pulmonary and thromboembolic prevention.',
-        eAr: 'التسكين طريق للوقاية الرئوية ومن الجلطات.',
+        eAr: 'التسكين طريق للوقاية الرئوية ومن الجلطات الوريدية معاً. فالمريض المرتاح يتحرك ويتنفس.',
       },
       {
         q: 'A patient requests more opioid 5 minutes after a dose and is very drowsy. The nurse should:',
@@ -2387,7 +2387,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['إعطاء الجرعة', 'تقييم التهدئة ومعدل التنفس والتشبع قبل القرار', 'مضاعفة الجرعة التالية', 'إغفال الطلب'],
         c: 1,
         e: 'Drowsiness with a recent dose is a warning, not an invitation to repeat.',
-        eAr: 'النعاس بعد جرعة حديثة إنذار لا دعوة للتكرار.',
+        eAr: 'النعاس بعد جرعة حديثة إنذار لا دعوة لتكرار الجرعة. فيُقيّم التنفس والتشبع أولاً.',
       },
     ],
   },
@@ -2498,7 +2498,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['المكبسلة', 'الغزو والانتشار', 'النمو البطيء', 'الشبه بالنسيج الطبيعي'],
         c: 1,
         e: 'Invasion and metastasis define malignancy.',
-        eAr: 'الغزو والانتشار يعرّفان الخباثة.',
+        eAr: 'الغزو والانتشار يعرّفان الخباثة. وليس حجم الورم وحده ما يحدد الخباثة.',
       },
       {
         q: 'Tumour grade describes:',
@@ -2525,7 +2525,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['التاريخ العائلي', 'تدخين التبغ', 'العمر', 'الطفرة الجينية'],
         c: 1,
         e: 'Smoking cessation reduces risk at any age.',
-        eAr: 'إيقاف التدخين يقلل الخطر في أي عمر.',
+        eAr: 'إيقاف التدخين يقلل الخطر في أي عمر. ويُطلب قبل الجراحة بأربعة أسابيع على الأقل.',
       },
       {
         q: 'Metastasis occurs through:',
@@ -2534,7 +2534,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الأوعية اللمفية والدم والبذر المباشر', 'الغدد العرقية فقط', 'النبضات العصبية', 'الرذاذ الهوائي'],
         c: 0,
         e: 'Routes of spread determine which nodes and organs are staged.',
-        eAr: 'طرق الانتشار تحدد العقد والأعضاء التي تُصنف.',
+        eAr: 'طرق الانتشار تحدد العقد والأعضاء التي تُصنف في المرحلة. فالانتشار اللمفاوي يغير التصنيف.',
       },
       {
         q: 'How should the nurse discuss prevention with a patient who smokes?',
@@ -2543,7 +2543,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['لومه على مرضه', 'تقديم الدعم وشرح فوائد الإيقاف دون حكم', 'إغفال الموضوع', 'رفض الرعاية'],
         c: 1,
         e: 'Judgment damages trust and reduces the chance of change.',
-        eAr: 'الحكم يضر الثقة ويقلل فرصة التغيير.',
+        eAr: 'الحكم يضر الثقة ويقلل فرصة التغيير السلوكي عند المريض. فالحوار المحترم أنجع.',
       },
       {
         q: 'Which statement about benign tumours is correct?',
@@ -2561,7 +2561,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['لأن الخلايا تنقسم ببطء', 'لأن عدة طفرات يجب أن تتراكم', 'لأنه وراثي دائماً', 'لأن المناعة تحجبه دائماً'],
         c: 1,
         e: 'Multiple hits are needed before control mechanisms fail.',
-        eAr: 'تلزم ضربات متعددة قبل فشل آليات التحكم.',
+        eAr: 'تلزم ضربات متعددة قبل فشل آليات التحكم الخلوية. ولهذا تُجمع عوامل الخطر لا تُعد منفردة.',
       },
       {
         q: 'Which prevention measure has the strongest evidence for cervical cancer?',
@@ -2654,7 +2654,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['حجم الورم', 'العقد اللمفية الإقليمية', 'الانتشار البعيد', 'الدرجة'],
         c: 1,
         e: 'T is tumour, N is nodes and M is metastasis.',
-        eAr: 'T الورم وN العقد وM الانتشار.',
+        eAr: 'T الورم وN العقد وM الانتشار في تصنيف المرحلة. وكل حرف يصف امتداد المرض.',
       },
       {
         q: 'Stage IV cancer generally means:',
@@ -2672,7 +2672,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تُقرر قبل الجراحة', 'تعتمد على العينة الجراحية بما فيها العقد', 'تستخدم التصوير فقط', 'أدنى دائماً'],
         c: 1,
         e: 'Microscopy of the resected tissue gives more precise information.',
-        eAr: 'فحص النسيج المستأصل يعطي معلومات أدق.',
+        eAr: 'فحص النسيج المستأصل يعطي معلومات أدق من الخزعة الأولية. فيتغير التصنيف بعد الجراحة.',
       },
       {
         q: 'Tumour grade is a measure of:',
@@ -2699,7 +2699,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الحالة الوظيفية', 'زمرة الدم', 'الطول', 'درجة الورم'],
         c: 0,
         e: 'Functional capacity reflects physiological reserve.',
-        eAr: 'القدرة الوظيفية تعكس الاحتياطي الفسيولوجي.',
+        eAr: 'القدرة الوظيفية تعكس الاحتياطي الفسيولوجي قبل العلاج الشديد. والهشاشة تكشف الخطر الخفي.',
       },
       {
         q: 'A positive surgical margin means:',
@@ -2726,7 +2726,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['مآل أفضل', 'خطر أعلى للنكس والانتشار', 'آفة حميدة', 'لا حاجة لمتابعة'],
         c: 1,
         e: 'Tumour cells in vessels signal a route for metastasis.',
-        eAr: 'خلايا الورم في الأوعية تشير لطريق للانتشار.',
+        eAr: 'خلايا الورم في الأوعية تشير لطريق للانتشار عبر الدم. وهذا يرفع خطر النكس.',
       },
       {
         q: 'Why is tissue testing needed beyond measuring the tumour?',
@@ -2891,7 +2891,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['إعطاء باراسيتامول والانتظار', 'التعامل كطارئ: تقييم وإبلاغ فوري للمزارع والمضادات', 'نصح بالراحة في المنزل', 'تأخير الإبلاغ للصباح'],
         c: 1,
         e: 'Febrile neutropenia can progress to sepsis within hours.',
-        eAr: 'نقص العدلات الحموي قد يتطور لإنتان في ساعات.',
+        eAr: 'نقص العدلات الحموي قد يتطور لإنتان في ساعات قليلة. فالمضادات تبدأ بعد السحب فوراً.',
       },
       {
         q: 'Which instruction about hair loss is accurate?',
@@ -2909,7 +2909,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['قبل الجراحة لتصغير الورم', 'بعد الجراحة لتقليل خطر النكس', 'لضبط الأعراض فقط', 'في المرحلة الرابعة فقط'],
         c: 1,
         e: 'Neoadjuvant is before surgery; adjuvant is after.',
-        eAr: 'قبل الجراحة هو الممهّد وبعدها هو المساعد.',
+        eAr: 'قبل الجراحة هو الممهّد وبعدها هو المساعد. والغرض تصغير الورم أو إزالة الخلايا المتبقية.',
       },
       {
         q: 'Which cumulative toxicity must be tracked for doxorubicin?',
@@ -2918,7 +2918,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الفشل الكلوي', 'السمية القلبية', 'الساد', 'فقد السمع'],
         c: 1,
         e: 'A lifetime dose limit exists, and cardiac function is monitored.',
-        eAr: 'يوجد حد جرعة مدى الحياة وتُراقب وظيفة القلب.',
+        eAr: 'يوجد حد جرعة مدى الحياة وتُراقب وظيفة القلب قبل كل جرعة. فالسمية القلبية متراكمة.',
       },
       {
         q: 'Which teaching reduces infection risk during chemotherapy?',
@@ -3029,7 +3029,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تُعطى فقط بعد بدء القيء', 'تُعطى بجدول حسب خطر الدواء المقيئ', 'تُعطى أسبوعياً', 'تُعطى فموياً فقط'],
         c: 1,
         e: 'Prophylaxis beats rescue treatment.',
-        eAr: 'الوقاية أفضل من علاج الإنقاذ المكلف.',
+        eAr: 'الوقاية أفضل من علاج الإنقاذ المكلف والمحفوف بالخطر. فدعم النخاع يبدأ مبكراً.',
       },
       {
         q: 'Which blood cell line falls first after chemotherapy?',
@@ -3083,7 +3083,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['شفاء طبيعي', 'عدوى فطرية تحتاج علاجاً', 'جفافاً فقط', 'أثراً لا يحتاج إجراء'],
         c: 1,
         e: 'Immunosuppression allows candida and other organisms to overgrow.',
-        eAr: 'كبت المناعة يسمح بتكاثر المبيضات وغيرها.',
+        eAr: 'كبت المناعة يسمح بتكاثر المبيضات وغيرها من الفطريات. فتظهر القلاع والتهاب الفم.',
       },
       {
         q: 'Cancer-related fatigue is best managed with:',
@@ -3092,7 +3092,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['راحة تامة', 'علاج الأسباب المسهمة ونشاط مبرمج', 'منشطات للجميع', 'إغفاله'],
         c: 1,
         e: 'Activity reduces fatigue; immobility worsens it.',
-        eAr: 'النشاط يقلل الإجهاد وعدم الحركة يفاقمه.',
+        eAr: 'النشاط يقلل الإجهاد وعدم الحركة يفاقمه على المدى الطويل. والتعب لا يمنع الحركة الخفيفة.',
       },
       {
         q: 'Why must fertility be discussed before chemotherapy starts?',
@@ -3110,7 +3110,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['كدمات جديدة ونزف لثة', 'إجهاد خفيف', 'زيادة الشهية', 'جلد جاف'],
         c: 0,
         e: 'Bleeding signs may precede a serious haemorrhage.',
-        eAr: 'علامات النزف قد تسبق نزفاً خطيراً.',
+        eAr: 'علامات النزف قد تسبق نزفاً خطيراً في أي وقت. فيُفحص الجلد والبول والبراز يومياً.',
       },
       {
         q: 'Which non-drug measure helps chemotherapy nausea?',
@@ -3212,7 +3212,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['في الجسم كله بالتساوي', 'في المنطقة المعالجة', 'في الشعر فقط', 'في الدم فقط'],
         c: 1,
         e: 'Local treatment produces local effects.',
-        eAr: 'العلاج الموضعي ينتج آثاراً موضعية فقط.',
+        eAr: 'العلاج الموضعي ينتج آثاراً موضعية فقط لا جهازية. فآثاره تُقيم في الجلد والأغشية المعالجة.',
       },
       {
         q: 'A patient receiving external beam radiotherapy is:',
@@ -3221,7 +3221,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['مشع 24 ساعة', 'غير مشع وآمن للزوار', 'خطر على الحوامل', 'ملزم بالعزل'],
         c: 1,
         e: 'The beam is produced by the machine; no source remains in the patient.',
-        eAr: 'الشعاع ينتجه الجهاز ولا يبقى مصدر في المريض.',
+        eAr: 'الشعاع ينتجه الجهاز ولا يبقى مصدر في المريض بعد الجلسة. فالحذر من الإشعاع غير لازم له.',
       },
       {
         q: 'Skin in the radiation field should be washed:',
@@ -3257,7 +3257,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['إسهالاً والتهاب مثانة', 'فقد شعر الرأس', 'جفاف عينين', 'فقد سمع'],
         c: 0,
         e: 'Bowel and bladder are close to the target volume.',
-        eAr: 'الأمعاء والمثانة قريبتان من حجم الهدف.',
+        eAr: 'الأمعاء والمثانة قريبتان من حجم الهدف فتُحمى بحدود الجرعة. والمثانة الممتلئة تدفعها للحقل.',
       },
       {
         q: 'Which reaction must be reported promptly?',
@@ -3302,7 +3302,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['اغسلها يومياً', 'أبقِ العلامات المعتمدة ظاهرة ولا ترسم فوقها', 'استخدم أي قلم لإعادة الرسم', 'غطها بلاصق'],
         c: 1,
         e: 'Markings guide accurate daily positioning.',
-        eAr: 'العلامات توجه التموضع الدقيق اليومي.',
+        eAr: 'العلامات توجه التموضع الدقيق اليومي للجلسات المتكررة. وبدونها تخطئ الجلسة هدفها.',
       },
     ],
   },
@@ -3395,7 +3395,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['لأن الحمى مزعجة', 'لأن العدوى قد تتطور لإنتان سريعاً دون علامات كلاسيكية', 'لأنه يحتاج صورة صدر', 'لأنه يتطلب عزلاً دائماً'],
         c: 1,
         e: 'Mortality rises steeply with delayed antibiotics.',
-        eAr: 'الوفيات ترتفع بشدة مع تأخر المضادات الحيوية.',
+        eAr: 'الوفيات ترتفع بشدة مع تأخر المضادات الحيوية كل ساعة. فالتأخير ليس خياراً آمناً.',
       },
       {
         q: 'Antibiotics for febrile neutropenia should be given within:',
@@ -3440,7 +3440,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['رعاية الفم', 'التحاميل والحقن الشرجية', 'قياس الضغط', 'فحص الجلد'],
         c: 1,
         e: 'Rectal trauma can seed gut flora into the bloodstream.',
-        eAr: 'الرضح الشرجي قد يبذر نبيت الأمعاء في الدم.',
+        eAr: 'الرضح الشرجي قد يبذر نبيت الأمعاء في الدم مباشرة. فالنزف الشرجي في الصدمة يحتاج تغطية.',
       },
       {
         q: 'A neutropenic patient has a temperature of 38.4 but appears well. The nurse should:',
@@ -3458,7 +3458,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['أخذ باراسيتامول للحمى والانتظار', 'قياس الحرارة والحضور فوراً عند الحمى', 'الاتصال في ساعات العمل فقط', 'إيقاف المضادات عند التحسن'],
         c: 1,
         e: 'Early presentation is the main determinant of survival.',
-        eAr: 'الحضور المبكر هو المحدد الأساسي للبقيا.',
+        eAr: 'الحضور المبكر هو المحدد الأساسي للبقيا في الإنتان. والوقت من ظهور الأعراض هو المهم.',
       },
       {
         q: 'Which observation is most useful in detecting sepsis in neutropenia?',
@@ -3476,7 +3476,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['ضماد نظيف جاف', 'احمرار أو إيلام أو إفراز عند موقع الخروج', 'خيط ثابت', 'ضماد شفاف'],
         c: 1,
         e: 'Central line infection is a common and dangerous source.',
-        eAr: 'عدوى الخط المركزي مصدر شائع وخطير للإنتان.',
+        eAr: 'عدوى الخط المركزي مصدر شائع وخطير للإنتان في المستشفى. فيُراجع موضع الخط يومياً.',
       },
       {
         q: 'Antipyretics in neutropenic fever should be:',
@@ -3485,7 +3485,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تُعطى روتينياً لراحة المريض', 'لا تخفي الحمى دون مناقشة الفريق', 'تستبدل المضادات', 'تُعطى شرجياً فقط'],
         c: 1,
         e: 'Fever is the main warning sign; masking it delays recognition.',
-        eAr: 'الحمى الإنذار الأساسي وإخفاؤها يؤخر الكشف.',
+        eAr: 'الحمى الإنذار الأساسي وإخفاؤها يؤخر الكشف والعلاج. فلا تُخفى الحمى بخافض قبل التقييم.',
       },
     ],
   },
@@ -3587,7 +3587,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['بلورات اليورات والفوسفات تسد الأنابيب', 'عدوى بكتيرية', 'انخفاض الضغط فقط', 'صبغة ظليلة'],
         c: 0,
         e: 'Hydration and urate-lowering therapy prevent crystal deposition.',
-        eAr: 'السوائل وخافض اليورات يمنعان ترسب البلورات.',
+        eAr: 'السوائل وخافض اليورات يمنعان ترسب البلورات في الكلى. ويُتجنب التجفاف أثناء العلاج.',
       },
       {
         q: 'Which prevention measure is essential?',
@@ -3650,7 +3650,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['محلول ملحي طبيعي', 'السوائل الحاوية بوتاسيوم', 'غلوكوز مع إنسولين', 'بيكربونات إن وُصفت'],
         c: 1,
         e: 'Extra potassium worsens the most dangerous electrolyte abnormality.',
-        eAr: 'البوتاسيوم الإضافي يفاقم أخطر اضطراب شاردي.',
+        eAr: 'البوتاسيوم الإضافي يفاقم أخطر اضطراب شاردي في الانحلال. فيُقيّم البوتاسيوم قبل أي تعويض.',
       },
       {
         q: 'The earliest warning of renal compromise is:',
@@ -3770,7 +3770,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['فقد الشعر', 'التهاب قولون مناعي بإسهال', 'نقص عدلات', 'التهاب مخاطية'],
         c: 1,
         e: 'Any organ can be inflamed; colitis is one of the most serious.',
-        eAr: 'أي عضو قد يلتهب والتهاب القولون من أخطرها.',
+        eAr: 'أي عضو قد يلتهب والتهاب القولون من أخطر الصور. والإسهال الدموي بعد الحقن علامة خطر.',
       },
       {
         q: 'Immune-related events can appear:',
@@ -3779,7 +3779,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['أثناء التسريب فقط', 'بعد أسابيع أو أشهر وحتى بعد الإيقاف', 'في الساعة الأولى فقط', 'مع الأدوية الفموية فقط'],
         c: 1,
         e: 'Delayed presentation is common and easy to miss.',
-        eAr: 'الظهور المتأخر شائع ويسهل إغفاله.',
+        eAr: 'الظهور المتأخر شائع ويسهل إغفاله بعد الحقن. فقد تظهر الأعراض بعد ساعات أو أيام.',
       },
       {
         q: 'Which symptom in a patient on immunotherapy needs urgent reporting?',
@@ -3797,7 +3797,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['مضادات حيوية', 'ستيرويدات بجرعات عالية', 'مزيد من العلاج المناعي', 'إشعاع'],
         c: 1,
         e: 'Immunosuppression calms the reaction; timing matters.',
-        eAr: 'كبت المناعة يهدئ التفاعل والتوقيت مهم.',
+        eAr: 'كبت المناعة يهدئ التفاعل والتوقيت مهم للتعرف عليه. فتأخر الظهور يخدع الفريق.',
       },
       {
         q: 'An infusion reaction to a monoclonal antibody typically starts:',
@@ -3806,7 +3806,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['بعد أيام', 'أثناء التسريب الأول وغالباً خلال ساعة', 'بعد الخروج', 'مع الجرعة العاشرة فقط'],
         c: 1,
         e: 'Slow rates and premedication reduce the risk.',
-        eAr: 'المعدلات البطيئة والتمهيد يقللان الخطر.',
+        eAr: 'المعدلات البطيئة والتمهيد يقللان الخطر في كل جلسة. والإيقاف الفوري عند أول علامة واجب.',
       },
       {
         q: 'A patient develops fever, chills and back pain during an infusion. The nurse should:',
@@ -3815,7 +3815,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تسريع التسريب', 'إيقاف أو إبطاء التسريب والعلاج حسب البروتوكول', 'إغفاله', 'إعطاء الدواء التالي'],
         c: 1,
         e: 'Continuing can escalate to a severe reaction.',
-        eAr: 'الاستمرار قد يتصاعد لتفاعل شديد.',
+        eAr: 'الاستمرار قد يتصاعد لتفاعل شديد بعد جرعة أخرى. فالإيقاف الفوري أهم من إكمال الجرعة.',
       },
       {
         q: 'Which interaction matters with oral targeted therapy?',
@@ -3842,7 +3842,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['بلا آثار جانبية', 'تسبب سمية جسيمة وتحتاج مراقبة', 'تُؤخذ مع أي مكمل', 'تستبدل كل المتابعة'],
         c: 1,
         e: 'The route changes convenience, not the need for vigilance.',
-        eAr: 'الطريق يغير السهولة لا الحاجة للحذر.',
+        eAr: 'الطريق يغير السهولة لا الحاجة للحذر والمراقبة. فالتفاعل يحدث مع كل الطرق.',
       },
       {
         q: 'Which organ inflammation is a recognised immunotherapy emergency?',
@@ -3935,7 +3935,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['شفاء المرض', 'تحسين جودة الحياة بضبط الأعراض والدعم', 'تقصير الحياة', 'استبدال كل علاج'],
         c: 1,
         e: 'It addresses suffering, whatever the stage of disease.',
-        eAr: 'تعالج المعاناة أيّاً كانت مرحلة المرض.',
+        eAr: 'تعالج المعاناة أيّاً كانت مرحلة المرض. ولا ترتبط الرعاية الملطفة بنهاية قريبة.',
       },
       {
         q: 'Palliative care can begin:',
@@ -3953,7 +3953,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الأعراض الجسدية فقط', 'الاحتياجات الجسدية والنفسية والاجتماعية والروحية', 'حجم الورم فقط', 'رأي الأسرة فقط'],
         c: 1,
         e: 'Total pain includes all these dimensions.',
-        eAr: 'الألم الكلي يشمل كل هذه الأبعاد.',
+        eAr: 'الألم الكلي يشمل كل هذه الأبعاد ويحتاج كل بعد تدخلاً. فالألم الجسدي وحده لا يفسر المعاناة.',
       },
       {
         q: 'The question "what matters most to you" is useful because it:',
@@ -3971,7 +3971,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['علامة استسلام', 'تتيح وقتاً لبناء الثقة وضبط الأعراض', 'تقصر الحياة', 'يجب تجنبها'],
         c: 1,
         e: 'Late referral leaves no time for the work that matters.',
-        eAr: 'الإحالة المتأخرة لا تترك وقتاً للعمل المهم.',
+        eAr: 'الإحالة المتأخرة لا تترك وقتاً للعمل المهم مع الأسرة. فالتعريف المبكر جزء من الرعاية.',
       },
       {
         q: 'Which phrase should be avoided?',
@@ -3980,7 +3980,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['ما الأهم لك الآن؟', 'لا شيء آخر نستطيع فعله', 'سنبقيك مرتاحاً', 'هل تريد الحديث عن هذا؟'],
         c: 1,
         e: 'It suggests abandonment when care continues with a different aim.',
-        eAr: 'توحي بالتخلي بينما تستمر الرعاية بهدف مختلف.',
+        eAr: 'توحي بالتخلي بينما تستمر الرعاية بهدف مختلف. فالهدف الآن الراحة والجودة لا الشفاء.',
       },
       {
         q: 'Which professional is often the palliative care coordinator?',
@@ -3989,7 +3989,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الممرض', 'فني الأشعة', 'الناقل', 'الإداري'],
         c: 0,
         e: 'The nurse is present continuously and notices change first.',
-        eAr: 'الممرض حاضر باستمرار ويلاحظ التغير أولاً.',
+        eAr: 'الممرض حاضر باستمرار ويلاحظ التغير أولاً بين الفريق. فالمتابعة المتقاربة تكشف التدهور.',
       },
       {
         q: 'Total pain in palliative care includes:',
@@ -4034,7 +4034,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['مرة عند الدخول', 'منتظماً ومتكرراً مع تغير المرض', 'على التصوير فقط', 'متروكاً للأسرة'],
         c: 1,
         e: 'Symptoms and priorities shift, so assessment is continuous.',
-        eAr: 'الأعراض والأولويات تتغير فالتقييم مستمر.',
+        eAr: 'الأعراض والأولويات تتغير فالتقييم مستمر لا لمرة واحدة. ويعاد السؤال في كل زيارة.',
       },
     ],
   },
@@ -4118,7 +4118,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['فموياً رغماً عنه', 'تحت الجلد أو وريدياً', 'شرجياً فقط', 'لا يُعطى إطلاقاً'],
         c: 1,
         e: 'Alternative routes keep comfort possible when swallowing fails.',
-        eAr: 'الطرق البديلة تحفظ الراحة عند تعذر البلع.',
+        eAr: 'الطرق البديلة تحفظ الراحة عند تعذر البلع. فالتغذية المعوية أو الوريدية قد تلزم لاحقاً.',
       },
       {
         q: 'The principle of double effect allows:',
@@ -4127,7 +4127,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['أي جرعة أفيونية', 'جرعات الأفيونات اللازمة للراحة حتى إن قصّرت الحياة', 'القتل الرحيم', 'حجب كل تسكين'],
         c: 1,
         e: 'The intention is relief of suffering, not hastening death.',
-        eAr: 'القصد تخفيف المعاناة لا تعجيل الموت.',
+        eAr: 'القصد تخفيف المعاناة لا تعجيل الموت. وهذا ما يميزها عن القتل الرحيم.',
       },
       {
         q: 'Which measure relieves end-of-life breathlessness?',
@@ -4163,7 +4163,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['يعني اختناق المريض', 'لا يعني أن المريض يتألم أو يختنق', 'يستدعي تنبيباً فورياً', 'علامة تعافٍ'],
         c: 1,
         e: 'Explanation removes a source of severe family distress.',
-        eAr: 'الشرح يزيل مصدر ضيق شديد للأسرة.',
+        eAr: 'الشرح يزيل مصدر ضيق شديد للأسرة بعد الوفاة. فالفهم يقلل الشعور بالذنب.',
       },
       {
         q: 'A dying patient refuses food and fluids. The nurse should:',
@@ -4301,7 +4301,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تحضير ورقة الخروج', 'معرفة ما يعرفه المريض وما يريد معرفته', 'الاتصال بالأسرة', 'حجز التصوير التالي'],
         c: 1,
         e: 'Baseline understanding shapes how the news is given.',
-        eAr: 'الفهم الأساسي يحدد كيفية إبلاغ الخبر.',
+        eAr: 'الفهم الأساسي يحدد كيفية إبلاغ الخبر للمريض. فمن لا يعرف تشخيصه يحتاج تمهيداً.',
       },
       {
         q: 'Which setting is appropriate for breaking bad news?',
@@ -4319,7 +4319,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['إعطاء التشخيص كاملاً دفعة واحدة', 'الإشارة إلى أن خبراً صعباً قادم قبل قوله', 'تجنب الموضوع', 'إبلاغ الأسرة أولاً'],
         c: 1,
         e: 'It lets the patient prepare to listen.',
-        eAr: 'يتيح للمريض الاستعداد للسماع.',
+        eAr: 'يتيح للمريض الاستعداد للسماع والتفكير قبل الرد. فالصمت القصير بعد الخبر جزء من الحوار.',
       },
       {
         q: 'Which wording is best?',
@@ -4355,7 +4355,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['سؤال "هل تفهم؟"', 'طلب إعادة الكلام بكلمات المريض', 'قراءة السجلات بصوت عالٍ', 'إعطاء منشور'],
         c: 1,
         e: 'Teach-back shows whether the message was received.',
-        eAr: 'إعادة الشرح تُظهر هل وصلت الرسالة.',
+        eAr: 'إعادة الشرح تُظهر هل وصلت الرسالة فعلاً. فالفهم الخاطئ شائع بعد الأخبار الصعبة.',
       },
       {
         q: 'A family asks that the diagnosis be hidden from the patient. The nurse should first:',
@@ -4502,7 +4502,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['أنا آسف جداً', 'على الأقل لم يعد يتألم', 'حدثني عنها', 'هل تريد أن أجلس معك؟'],
         c: 1,
         e: '"At least" minimises the loss and closes the conversation.',
-        eAr: '"على الأقل" تقلل من الفقد وتغلق الحوار.',
+        eAr: 'عبارة على الأقل تقلل من الفقد وتغلق الحوار. فالتفاؤل الكاذب يمنع الأسرة من الاستعداد.',
       },
       {
         q: 'Which support is most helpful?',
@@ -4511,7 +4511,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['عروض غامضة بالمساعدة في أي وقت', 'مساعدة عملية محددة كوجبة أو توصيل', 'نصيحة بالمضي قدماً', 'الصمت والتجنب'],
         c: 1,
         e: 'Specific offers are easier to accept than open-ended ones.',
-        eAr: 'العروض المحددة أسهل قبولاً من المفتوحة.',
+        eAr: 'العروض المحددة أسهل قبولاً من المفتوحة للأسرة. فتحديد ما يمكن فعله يقلل العجز.',
       },
       {
         q: 'Complicated grief should be referred when:',
@@ -4547,7 +4547,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['القول إن الشخص ذهب للنوم', 'استخدام كلمات بسيطة صادقة وطمأنة الطفل أنه ليس السبب', 'تجنب الموضوع', 'القول إن شيئاً لم يحدث'],
         c: 1,
         e: '"Went to sleep" creates fear of sleep and misunderstanding.',
-        eAr: '"ذهب للنوم" تخلق خوفاً من النوم وسوء فهم.',
+        eAr: 'ذهب للنوم تخلق خوفاً من النوم وسوء فهم عند الأطفال. فيُستخدم الموت أو التوقف بوضوح.',
       },
       {
         q: 'Which is a normal grief response?',
@@ -4574,7 +4574,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تُغفل للكفاءة', 'تُسأل وتُيسَّر حيث آمن وممكن', 'تُوحد للجميع', 'تُترك للأسرة بلا دعم'],
         c: 1,
         e: 'Respecting ritual supports grieving and trust.',
-        eAr: 'احترام الطقوس يدعم الحزن والثقة.',
+        eAr: 'احترام الطقوس يدعم الحزن والثقة بالأسرة. فالتقاليد جزء من الرعاية لا عائق لها.',
       },
       {
         q: 'Staff debriefing after a patient death helps because:',
@@ -4667,7 +4667,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['نموذج واحد', 'حوار مستمر عن القيم والعلاجات المقبولة', 'قرار تتخذه الأسرة', 'مطلب قانوني عند الدخول'],
         c: 1,
         e: 'The document records the conversation; the conversation is the substance.',
-        eAr: 'الوثيقة تسجل الحوار والحوار هو الجوهر.',
+        eAr: 'الوثيقة تسجل الحوار والحوار هو الجوهر. فالتوقيع بلا نقاش لا يحقق رغبة حقيقية.',
       },
       {
         q: 'When should advance care planning start?',
@@ -4694,7 +4694,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تفضيلاته', 'رغبات المريض المعروفة ثم المصلحة الفضلى', 'توصية الطبيب فقط', 'الخيار الأرخص'],
         c: 1,
         e: 'Substituted judgement preserves the patient autonomy.',
-        eAr: 'الحكم بالنيابة يحفظ استقلالية المريض.',
+        eAr: 'الحكم بالنيابة يحفظ استقلالية المريض المفقودة. فيُستند إلى قيمه هو لا قيم الأسرة.',
       },
       {
         q: 'A do not attempt resuscitation decision means:',
@@ -4703,7 +4703,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['توقف كل رعاية', 'لا يُجرى الإنعاش وتستمر رعاية الراحة', 'يجب خروج المريض', 'لا يُعطى تسكين'],
         c: 1,
         e: 'It is a decision about one treatment, not about the value of care.',
-        eAr: 'قرار عن علاج واحد لا عن قيمة الرعاية.',
+        eAr: 'قرار عن علاج واحد لا عن قيمة الرعاية كاملة. فلا يعني رفض التنبيب إلغاء كل العلاج.',
       },
       {
         q: 'Which treatment is commonly addressed in advance planning?',
@@ -4721,7 +4721,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['للإحصاءات', 'لأن الطوارئ تحدث بغياب الفريق المعتاد وقد يُعطى علاج غير مرغوب', 'لتسريع الدخول', 'غير ضروري'],
         c: 1,
         e: 'Accessible documentation is what makes a plan work in practice.',
-        eAr: 'التوثيق المتاح هو ما يجعل الخطة تعمل عملياً.',
+        eAr: 'التوثيق المتاح هو ما يجعل الخطة تعمل عملياً. فخطة لا يراها فريق الطوارئ لا تنفذ.',
       },
       {
         q: 'The nurse role in advance care planning includes:',
@@ -4730,7 +4730,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['القرار عن المريض', 'إثارة الموضوع والإجابة عما يستطيع وتوثيق الخطة', 'الشهادة دون حوار', 'إقناع الأسرة'],
         c: 1,
         e: 'Nurses facilitate; the patient and the legal decision maker decide.',
-        eAr: 'الممرض يسهل والمريض والنائب القانوني يقرران.',
+        eAr: 'الممرض يسهل والمريض والنائب القانوني يقرران. ودور الممرض ليس توجيه القرار.',
       },
       {
         q: 'When should an advance care plan be reviewed?',
@@ -4748,7 +4748,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['اتباع الأسرة', 'إثارة الرغبة الموثقة مع الفريق ودعم حوار الأسرة', 'إغفال الاثنين', 'تغيير السجل'],
         c: 1,
         e: 'Advocacy means the documented wish is not silently overridden.',
-        eAr: 'الدفاع يعني ألا تُلغى الرغبة الموثقة بصمت.',
+        eAr: 'الدفاع يعني ألا تُلغى الرغبة الموثقة بصمت. فيُذكّر الفريق بها عند كل تغير.',
       },
       {
         q: 'Which action is outside the nurse role?',
@@ -4757,7 +4757,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['شرح ما يتضمنه الإنعاش', 'التوقيع على الموافقة نيابة عن المريض', 'التحقق من وجود الخطة في السجل', 'شرح استمرار رعاية الراحة'],
         c: 1,
         e: 'Signing for a patient is misrepresentation and legally void.',
-        eAr: 'التوقيع عن المريض تحريف وباطل قانوناً.',
+        eAr: 'التوقيع عن المريض تحريف وباطل قانوناً. فلا يوقع أحد عن مريض قادر أو نائب معتمد.',
       },
       {
         q: 'Which is the best opening question for an advance care planning conversation?',
@@ -4850,7 +4850,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['إبقاء المريض في السرير', 'بلوغ أفضل وظيفة ممكنة في الجسد والنشاط والمشاركة', 'استبدال العلاج الطبي', 'خروج سريع'],
         c: 1,
         e: 'Function and participation, not just impairment, are the targets.',
-        eAr: 'الوظيفة والمشاركة لا مجرد العجز هي الأهداف.',
+        eAr: 'الوظيفة والمشاركة لا مجرد العجز هي الأهداف. فالتأهيل يقاس بما يستعيده المريض.',
       },
       {
         q: 'Rehabilitation goals should be:',
@@ -4868,7 +4868,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['أخصائي التغذية', 'أخصائي النطق والبلع', 'المعالج الطبيعي', 'الصيدلي'],
         c: 1,
         e: 'Swallowing assessment prevents aspiration and guides texture modification.',
-        eAr: 'تقييم البلع يمنع الشفط ويوجه تعديل القوام.',
+        eAr: 'تقييم البلع يمنع الشفط ويوجه تعديل القوام. فالقوام المناسب يقلل الالتهاب الرئوي.',
       },
       {
         q: 'The nurse role in rehabilitation is to:',
@@ -4904,7 +4904,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['سريع ومستقر دائماً', 'بطيء غالباً مع انتكاسات طبيعية', 'يتوقف بعد أسبوع', 'يعتمد على العمر فقط'],
         c: 1,
         e: 'Expectation management prevents despair and premature discharge.',
-        eAr: 'إدارة التوقعات تمنع اليأس والخروج المبكر.',
+        eAr: 'إدارة التوقعات تمنع اليأس والخروج المبكر من التأهيل. فالتحسن يحتاج أسابيع لا أياماً.',
       },
       {
         q: 'A patient is allowed to transfer with one assistant. The nurse should:',
@@ -4922,7 +4922,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['ضعف دافعية ومشاركة', 'تحسن الشهية', 'زيادة الطاقة', 'نوم أفضل'],
         c: 0,
         e: 'Screening for mood is part of rehabilitation assessment.',
-        eAr: 'فحص المزاج جزء من تقييم التأهيل.',
+        eAr: 'فحص المزاج جزء من تقييم التأهيل الشامل. فالاكتئاب يقلل المشاركة والنتيجة الوظيفية.',
       },
       {
         q: 'Why record what the patient achieved each shift?',
@@ -4931,7 +4931,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['للفاتورة', 'ليكمل الفريق التالي من هناك بدل التكرار', 'لمقارنة المرضى', 'اختياري'],
         c: 1,
         e: 'Continuity of therapy is what produces functional gains.',
-        eAr: 'استمرارية العلاج هي ما ينتج مكاسب وظيفية.',
+        eAr: 'استمرارية العلاج هي ما ينتج مكاسب وظيفية دائمة. فانقطاع الجلسات يضيع المكتسب.',
       },
       {
         q: 'Which is a participation-level goal?',
@@ -5033,7 +5033,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['سحب الذراع لتحريك المريض', 'دعم الذراع وعدم سحبها', 'إبقاء الذراع متدلية', 'ربطها بإحكام للصدر أسابيع'],
         c: 1,
         e: 'Pulling causes subluxation and pain that limit rehabilitation.',
-        eAr: 'السحب يسبب انخلاعاً وألماً يعيقان التأهيل.',
+        eAr: 'السحب يسبب انخلاعاً وألماً يعيقان التأهيل. فيُستخدم الكم وحمل الوزن بالطرف السليم.',
       },
       {
         q: 'Learned non-use means:',
@@ -5042,7 +5042,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الطرف مشلول دائماً', 'المريض يتوقف عن استخدام طرف قابل للتحسن فيسوء التعافي', 'الطرف مؤلم', 'المريض يفضل اليد الأخرى'],
         c: 1,
         e: 'Encouraging use of the affected side prevents this pattern.',
-        eAr: 'تشجيع استخدام الجانب المصاب يمنع هذا النمط.',
+        eAr: 'تشجيع استخدام الجانب المصاب يمنع هذا النمط. وتُقيَّد اليد السليمة عند الحاجة فقط.',
       },
       {
         q: 'Before any oral intake after a stroke, the patient should be:',
@@ -5051,7 +5051,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['أُعطي ماء للاختبار', 'صائماً حتى فحص البلع', 'مُطعمًا مستلقياً', 'أُعطي سوائل غليظة فقط'],
         c: 1,
         e: 'An unscreened swallow risks aspiration pneumonia.',
-        eAr: 'بلع غير مفحوص يخاطر بالتهاب رئة بالشفط.',
+        eAr: 'بلع غير مفحوص يخاطر بالتهاب رئة بالشفط. فلا يُطعم المريض قبل نجاح فحص البلع.',
       },
       {
         q: 'Which position is safest for eating with dysphagia?',
@@ -5060,7 +5060,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الاستلقاء', 'الجلوس مستقيماً مع ضم الذقن', 'إمالة الرأس للخلف', 'الاستلقاء على الجانب المصاب'],
         c: 1,
         e: 'Upright posture and chin tuck protect the airway.',
-        eAr: 'الوضع المستقيم وضم الذقن يحميان المجرى.',
+        eAr: 'الوضع المستقيم وضم الذقن يحميان المجرى الهوائي. وهما أسهل تعديلين قبل الأكل.',
       },
       {
         q: 'Which sign after eating suggests aspiration?',
@@ -5087,7 +5087,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['بصوت عالٍ وببطء كأنه أصم', 'مباشرة بجمل قصيرة ووقت إضافي', 'عبر الأسرة فقط', 'بجمل طويلة مفصلة'],
         c: 1,
         e: 'Hearing is not the problem; language processing is.',
-        eAr: 'السمع ليس المشكلة بل معالجة اللغة.',
+        eAr: 'السمع ليس المشكلة بل معالجة اللغة. فرفع الصوت لا يفيد بل يزيد الضيق.',
       },
       {
         q: 'Which action is unhelpful with a patient with dysarthria?',
@@ -5096,7 +5096,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['إتاحة وقت للكلام', 'إكمال جملهم عنهم', 'طلب الإعادة', 'استخدام أسئلة بنعم أو لا'],
         c: 1,
         e: 'Finishing sentences removes practice and confidence.',
-        eAr: 'إكمال الجمل يزيل التدريب والثقة.',
+        eAr: 'إكمال الجمل يزيل التدريب والثقة. فيُمنح المريض وقتاً كافياً للكلام.',
       },
       {
         q: 'Which home assessment is essential before discharge after stroke?',
@@ -5216,7 +5216,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تمريناً فقط', 'تمريناً وإدارة عوامل خطر وتثقيفاً ودعماً نفسياً', 'مراجعة أدوية فقط', 'نصيحة غذائية فقط'],
         c: 1,
         e: 'The combination is what reduces mortality and readmission.',
-        eAr: 'التركيب هو ما يقلل الوفيات وإعادة الدخول.',
+        eAr: 'التركيب هو ما يقلل الوفيات وإعادة الدخول. فالأدوية وحدها لا تكفي بعد الاحتشاء.',
       },
       {
         q: 'Which patient is least likely to be referred to rehabilitation?',
@@ -5243,7 +5243,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تعرق خفيف', 'ألم صدر أو ضيق نفس شديد', 'الشعور بالدفء', 'تعب عضلي خفيف'],
         c: 1,
         e: 'These are warning signs of ischaemia or arrhythmia.',
-        eAr: 'هذه علامات إنذار لنقص إرواء أو اضطراب نظم.',
+        eAr: 'هذه علامات إنذار لنقص إرواء أو اضطراب نظم. فتُستدعى المساعدة قبل حدوث التوقف.',
       },
       {
         q: 'A patient asks why the statin continues when cholesterol is normal. The best answer is:',
@@ -5252,7 +5252,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['لأنه عادة', 'يقلل خطر حدث آخر حتى مع كوليسترول طبيعي', 'يعالج الضغط', 'يمكنك إيقافه'],
         c: 1,
         e: 'Secondary prevention is about risk, not a single number.',
-        eAr: 'الوقاية الثانوية عن الخطر لا عن رقم واحد.',
+        eAr: 'الوقاية الثانوية عن الخطر لا عن رقم واحد. فالخطر الكلي يحدد شدة العلاج.',
       },
       {
         q: 'Sexual activity is generally safe when the patient can:',
@@ -5270,7 +5270,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الأسبرين', 'السيلدينافيل لضعف الانتصاب', 'الستاتين', 'الباراسيتامول'],
         c: 1,
         e: 'The combination causes severe hypotension.',
-        eAr: 'الجمع يسبب هبوط ضغط شديداً.',
+        eAr: 'الجمع يسبب هبوط ضغط شديداً. فيُتابع الضغط بعد أول جرعة مشتركة.',
       },
       {
         q: 'Which is part of secondary prevention after myocardial infarction?',
@@ -5279,7 +5279,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['إيقاف كل دواء عند التحسن', 'مضاد صفيحات وستاتين وضبط ضغط وإيقاف تدخين', 'راحة أشهراً', 'تجنب كل تمرين'],
         c: 1,
         e: 'These measures reduce recurrence and mortality.',
-        eAr: 'هذه الإجراءات تقلل النكس والوفيات.',
+        eAr: 'هذه الإجراءات تقلل النكس والوفيات. والالتزام بها يستمر مدى الحياة.',
       },
       {
         q: 'Anxiety after a cardiac event should be:',
@@ -5399,7 +5399,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['اختبارات وظيفة الرئة فقط', 'ضيق النفس وقدرة التمرين وجودة الحياة', 'التشبع فقط', 'الوزن فقط'],
         c: 1,
         e: 'Benefits appear even when spirometry does not change.',
-        eAr: 'الفوائد تظهر حتى دون تغير في التنفس القياسي.',
+        eAr: 'الفوائد تظهر حتى دون تغير في التنفس القياسي. فالتحمل والجودة يتحسنان أولاً.',
       },
       {
         q: 'Pursed-lip breathing helps by:',
@@ -5435,7 +5435,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['يوقف كل تمرين دائماً', 'يكون متوقعاً ويُدار بمقياس بورغ وضبط التنفس', 'يُغفل تماماً', 'يُعالج بالتهدئة'],
         c: 1,
         e: 'Tolerated breathlessness is the stimulus for training benefit.',
-        eAr: 'ضيق النفس المحتمل هو محفز فائدة التدريب.',
+        eAr: 'ضيق النفس المحتمل هو محفز فائدة التدريب. فالتوقف عند أول ضيق يمنع التحسن.',
       },
       {
         q: 'Which symptom should stop exercise?',
@@ -5444,7 +5444,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تعرق خفيف', 'ألم صدر أو تشوش', 'الشعور بالدفء', 'ألم ساق خفيف'],
         c: 1,
         e: 'These suggest ischaemia or hypoxia and need assessment.',
-        eAr: 'هذه توحي بنقص إرواء أو أكسجة وتحتاج تقييماً.',
+        eAr: 'هذه توحي بنقص إرواء أو أكسجة وتحتاج تقييماً. ولا تُفسر كخوف من التمرين.',
       },
       {
         q: 'Which is a key self-management skill?',
@@ -5453,7 +5453,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تقنية البخاخ الصحيحة', 'إغفال تفاقم الأعراض', 'تجنب كل نشاط', 'إيقاف التطعيمات'],
         c: 0,
         e: 'Poor technique means the drug never reaches the lung.',
-        eAr: 'التقنية السيئة تعني أن الدواء لا يصل للرئة.',
+        eAr: 'التقنية السيئة تعني أن الدواء لا يصل للرئة. فيُفحص الاستخدام بجهاز مساعد.',
       },
       {
         q: 'A written action plan helps the patient to:',
@@ -5462,7 +5462,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تجنب كل القرارات', 'التعرف على الانتكاسة والتصرف مبكراً', 'إيقاف كل دواء', 'تخطي المتابعة'],
         c: 1,
         e: 'Early treatment of exacerbations reduces admission.',
-        eAr: 'العلاج المبكر للانتكاسات يقلل الدخول.',
+        eAr: 'العلاج المبكر للانتكاسات يقلل الدخول. وخطة العمل المكتوبة تسرع البدء.',
       },
       {
         q: 'Airway clearance techniques are used to:',
@@ -5471,7 +5471,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['زيادة حجم الرئة فقط', 'إخراج الإفراز وتقليل العدوى', 'خفض الضغط', 'تحسين النوم'],
         c: 1,
         e: 'Retained secretions cause infection and worsen obstruction.',
-        eAr: 'الإفراز المحتبس يسبب العدوى ويفاقم الانسداد.',
+        eAr: 'الإفراز المحتبس يسبب العدوى ويفاقم الانسداد. وتقنيات إزالة الإفراز جزء من الروتين.',
       },
       {
         q: 'Which factor most predicts readmission in chronic lung disease?',
@@ -5489,7 +5489,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['فعل كل شيء دفعة واحدة', 'تقسيم المهام مع راحة وضبط تنفس', 'تجنب كل المهام', 'زيادة السرعة'],
         c: 1,
         e: 'Pacing allows more activity with less breathlessness.',
-        eAr: 'تنظيم الجهد يتيح نشاطاً أكثر بضيق نفس أقل.',
+        eAr: 'تنظيم الجهد يتيح نشاطاً أكثر بضيق نفس أقل. فالتوقف للراحة قبل الإجهاد الخطر.',
       },
       {
         q: 'Which is the main barrier to pulmonary rehabilitation?',
@@ -5609,7 +5609,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['اختبار الذكاء', 'تأكيد فهم المريض بشرحه بكلماته', 'توفير الوقت', 'توثيق الحضور'],
         c: 1,
         e: 'It reveals gaps that a nod hides.',
-        eAr: 'يكشف الثغرات التي يخفيها الإيماء بالرأس.',
+        eAr: 'يكشف الثغرات التي يخفيها الإيماء بالرأس. فيُطلب من المريض إعادة الشرح بكلماته.',
       },
       {
         q: 'Which factor most often makes a care plan impossible to follow?',
@@ -5618,7 +5618,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['التكلفة والانتقال والورديات', 'خط يد المريض', 'ألوان العيادة', 'ماركة الميزان'],
         c: 0,
         e: 'Practical barriers are the commonest reason plans fail.',
-        eAr: 'العوائق العملية أكثر أسباب فشل الخطط شيوعاً.',
+        eAr: 'العوائق العملية أكثر أسباب فشل الخطط شيوعاً. فالكلفة والمواصلات تُسأل عنها صراحة.',
       },
       {
         q: 'Low health literacy may present as:',
@@ -5627,7 +5627,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['طرح أسئلة كثيرة', 'الموافقة بأدب دون فهم', 'رفض كل رعاية', 'قراءة المنشورات بعناية'],
         c: 1,
         e: 'Silent agreement is common and needs gentle checking.',
-        eAr: 'الموافقة الصامتة شائعة وتحتاج تحققاً لطيفاً.',
+        eAr: 'الموافقة الصامتة شائعة وتحتاج تحققاً لطيفاً. فالإيماء قد يعني عدم الفهم.',
       },
       {
         q: 'Which teaching method suits a patient with limited literacy?',
@@ -5645,7 +5645,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['لتصنيف المريض', 'لأن أخطاء الحساب تسبب نقص سكر أو فرط سكر خطيراً', 'لتحديد نوع الإنسولين', 'غير مطلوب'],
         c: 1,
         e: 'Dosing requires arithmetic, and errors can be fatal.',
-        eAr: 'الجرعة تحتاج حساباً والأخطاء قد تكون قاتلة.',
+        eAr: 'الجرعة تحتاج حساباً والأخطاء قد تكون قاتلة. فيُستخدم جدول أو صيدلي للتحقق.',
       },
       {
         q: 'Peer support programmes help by:',
@@ -5663,7 +5663,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['سنوياً فقط', 'مبكراً بعد أي تغيير في الخطة', 'فقط إن طلب المريض', 'بعد سنة'],
         c: 1,
         e: 'Early contact catches problems while they are small.',
-        eAr: 'التواصل المبكر يكشف المشكلات وهي صغيرة.',
+        eAr: 'التواصل المبكر يكشف المشكلات وهي صغيرة. والمكالمة المبكرة تقلل دخول الطوارئ.',
       },
       {
         q: 'A patient cannot afford a prescribed medicine. The nurse should:',
@@ -5672,7 +5672,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['إغفاله', 'مناقشة التكلفة بصراحة واستكشاف بدائل مع الواصف', 'القول بالاقتراض', 'إيقاف الدواء دون إبلاغ'],
         c: 1,
         e: 'An unaffordable drug is an untreated condition.',
-        eAr: 'الدواء غير المحتمل يعني مرضاً غير معالج.',
+        eAr: 'الدواء غير المحتمل يعني مرضاً غير معالج. فتُسأل الكلفة قبل الخروج.',
       },
       {
         q: 'Which digital support should be recommended?',
@@ -5681,7 +5681,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['أي تطبيق شائع', 'ما يوافق عليه المريض ويستطيع استخدامه', 'أغلى جهاز', 'لا شيء أبداً'],
         c: 1,
         e: 'Tools only help if they fit the person daily life.',
-        eAr: 'الأدوات تفيد فقط إن ناسبت حياة الشخص.',
+        eAr: 'الأدوات تفيد فقط إن ناسبت حياة الشخص. فالخطة المكتوبة لمن لا يقرأ لا تفيد.',
       },
     ],
   },
@@ -5765,7 +5765,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['10 مليمول/ل', '7 مليمول/ل', '4 مليمول/ل', '2 مليمول/ل'],
         c: 2,
         e: 'Below 4 mmol/L needs immediate treatment.',
-        eAr: 'تحت 4 مليمول/ل يحتاج علاجاً فورياً.',
+        eAr: 'تحت 4 مليمول/ل يحتاج علاجاً فورياً. ولا يُنتظر ظهور الأعراض قبل التصحيح.',
       },
       {
         q: 'Which is a sign of hypoglycaemia?',
@@ -5774,7 +5774,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تعرق ورجفة', 'كثرة بول', 'عطش', 'تشوش رؤية لأسابيع'],
         c: 0,
         e: 'Adrenergic symptoms appear early and are a warning.',
-        eAr: 'الأعراض الأدرينالية تظهر مبكراً وهي إنذار.',
+        eAr: 'الأعراض الأدرينالية تظهر مبكراً وهي إنذار. ومن يتناول حاصرات بيتا قد لا يشعر بها.',
       },
       {
         q: 'Initial treatment of a conscious hypoglycaemic patient is:',
@@ -5792,7 +5792,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['غلوكوز فموي', 'غلوكاغون أو غلوكوز وريدياً', 'إنسولين', 'لا شيء فموياً والانتظار'],
         c: 1,
         e: 'An unconscious patient cannot swallow safely.',
-        eAr: 'فاقد الوعي لا يستطيع البلع بأمان.',
+        eAr: 'فاقد الوعي لا يستطيع البلع بأمان. فالغلوكاجون أو الجلوكوز الوريدي هو الطريق.',
       },
       {
         q: 'During acute illness a patient on insulin should:',
@@ -5819,7 +5819,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['نصح الانتظار شهراً', 'ترتيب مراجعة عاجلة وإزالة الحمل', 'نصح المشي أكثر', 'تطبيق ضماد محكم'],
         c: 1,
         e: 'Early specialist care prevents amputation.',
-        eAr: 'الرعاية المختصة المبكرة تمنع البتر.',
+        eAr: 'الرعاية المختصة المبكرة تمنع البتر. وتقييم التروية والقدم يومياً شرط لذلك.',
       },
       {
         q: 'Why may an older frail patient have a higher glucose target?',
@@ -5846,7 +5846,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['السؤال هل يعرفون', 'مشاهدة المريض ينفذها', 'قراءة المنشور معاً', 'افتراض أنها سليمة'],
         c: 1,
         e: 'Observation reveals errors that questions miss.',
-        eAr: 'الملاحظة تكشف أخطاء تفوتها الأسئلة.',
+        eAr: 'الملاحظة تكشف أخطاء تفوتها الأسئلة. فمشاهدة الحقن تكشف خطأ التقنية.',
       },
       {
         q: 'Which factor can raise glucose during hospital admission?',
@@ -5864,7 +5864,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['يُغفل كأمر طبيعي', 'يُسأل عنه ويُعالج لأنه يقلل الرعاية الذاتية', 'يُعالج بأهداف أصرم', 'يُعد عدم التزام'],
         c: 1,
         e: 'Emotional burden is a clinical problem, not a character flaw.',
-        eAr: 'العبء العاطفي مشكلة إكلينيكية لا عيب شخصي.',
+        eAr: 'العبء العاطفي مشكلة إكلينيكية لا عيب شخصي. فيُسأل عنه ويُحال للمختص.',
       },
     ],
   },
@@ -5948,7 +5948,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الوقوف', 'ثنياً أكثر من 90 درجة وتشابك الساقين والدوران الداخلي', 'معينات المشي', 'تطبيق الثلج'],
         c: 1,
         e: 'These movements risk dislocation with a posterior approach.',
-        eAr: 'هذه الحركات تخاطر بالخلع مع الطريق الخلفي.',
+        eAr: 'هذه الحركات تخاطر بالخلع مع الطريق الخلفي. فيُمنع الثني والتدوير الداخلي.',
       },
       {
         q: 'Why is early mobilisation encouraged after joint replacement?',
@@ -5957,7 +5957,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['لخروج أسرع فقط', 'لمنع الجلطة والالتهاب الرئوي والتصلب مع استعادة الوظيفة', 'لتقليل الألم فوراً', 'لتجنب العلاج الطبيعي'],
         c: 1,
         e: 'Immobility causes complications that delay recovery.',
-        eAr: 'عدم الحركة يسبب مضاعفات تؤخر التعافي.',
+        eAr: 'عدم الحركة يسبب مضاعفات تؤخر التعافي. فالحركة المبكرة جزء من الخطة.',
       },
       {
         q: 'Which sign suggests hip dislocation?',
@@ -5966,7 +5966,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['ألم خفيف', 'ألم شديد مفاجئ مع قصر ودوران خارجي', 'جلد دافئ', 'تورم الكاحل'],
         c: 1,
         e: 'Do not attempt reduction; immobilise and call for urgent help.',
-        eAr: 'لا تحاول الرد بل ثبّت واطلب مساعدة عاجلة.',
+        eAr: 'لا تحاول الرد بل ثبّت واطلب مساعدة عاجلة. فالمحاولة قد تؤذي الأوعية والأعصاب.',
       },
       {
         q: 'Which finding after joint replacement needs urgent assessment for clot?',
@@ -5984,7 +5984,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['زيادة التورم', 'استعادة المدى والوظيفة', 'منع الجلطة فقط', 'تقليل تصريف الجرح'],
         c: 1,
         e: 'Lost range of motion is difficult to regain later.',
-        eAr: 'المدى المفقود يصعب استعادته لاحقاً.',
+        eAr: 'المدى المفقود يصعب استعادته لاحقاً. فيبدأ التمرين في الأيام الأولى.',
       },
       {
         q: 'After hip fracture surgery, delirium should prompt the nurse to look for:',
@@ -5993,7 +5993,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الخرف فوراً', 'الألم والإمساك والاحتباس والجفاف والعدوى', 'حاجة للتهدئة', 'تخطيط الخروج'],
         c: 1,
         e: 'Reversible causes are common and treatable.',
-        eAr: 'الأسباب القابلة للعكس شائعة وقابلة للعلاج.',
+        eAr: 'الأسباب القابلة للعكس شائعة وقابلة للعلاج. فالأدوية والجفاف والعدوى تُراجع أولاً.',
       },
       {
         q: 'Which measure prevents pressure injury in an immobile orthopaedic patient?',
@@ -6002,7 +6002,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['ترك المريض مستلقياً', 'إعادة الوضع المنتظمة والجلوس خارج السرير وفحص الجلد', 'تقييد السوائل', 'التهدئة'],
         c: 1,
         e: 'Pressure and shear are relieved by movement and inspection.',
-        eAr: 'الضغط والقص يُخففان بالحركة والفحص.',
+        eAr: 'الضغط والقص يُخففان بالحركة والفحص. وتغيير الوضع كل ساعتين أساس الوقاية.',
       },
       {
         q: 'Foot drop after hip surgery suggests:',
@@ -6020,7 +6020,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الألم يجب أن يوقف كل تمرين', 'التسكين الكافي يتيح التمرين الذي يمنع التصلب', 'الألم يعني فشل الجراحة', 'الثلج ضار'],
         c: 1,
         e: 'Analgesia is a tool for rehabilitation, not a reward.',
-        eAr: 'التسكين أداة للتأهيل لا مكافأة.',
+        eAr: 'التسكين أداة للتأهيل لا مكافأة. فإعطاؤه قبل الجلسة يرفع المشاركة.',
       },
       {
         q: 'Osteoporosis after a fragility fracture should be:',
@@ -6029,7 +6029,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تُغفل', 'تُقيَّم وتُعالج لمنع الكسر التالي', 'تُعالج بالراحة', 'تُترك للأسرة'],
         c: 1,
         e: 'The first fracture predicts the next; treatment reduces risk.',
-        eAr: 'الكسر الأول ينبئ بالثاني والعلاج يقلل الخطر.',
+        eAr: 'الكسر الأول ينبئ بالثاني والعلاج يقلل الخطر. فوقاية الكسر جزء من الخطة.',
       },
       {
         q: 'Which aid should the patient use after hip replacement?',
@@ -6047,7 +6047,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['قائمة تمارين فقط', 'تقييم المنزل والمعدات ومراجعة خطر السقوط وخطة متابعة', 'حذاء جديد', 'إيقاف كل تسكين'],
         c: 1,
         e: 'Discharge without adaptation leads to falls and readmission.',
-        eAr: 'الخروج دون تعديل يؤدي للسقوط وإعادة الدخول.',
+        eAr: 'الخروج دون تعديل يؤدي للسقوط وإعادة الدخول. فالبيئة تُعدل قبل الخروج.',
       },
     ],
   },
@@ -6140,7 +6140,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['مثانة أو أمعاء ممتلئة', 'طقس بارد', 'التمرين', 'ضوضاء عالية'],
         c: 0,
         e: 'Distension of a hollow organ is the classic stimulus.',
-        eAr: 'تمدد عضو أجوف هو المحفز الكلاسيكي.',
+        eAr: 'تمدد عضو أجوف هو المحفز الكلاسيكي. فامتلاء المثانة والمعدة يثير الغثيان.',
       },
       {
         q: 'First action in suspected autonomic dysreflexia is:',
@@ -6149,7 +6149,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['إضجاع المريض', 'إجلاس المريض وإرخاء الملابس', 'إعطاء مشروب ساخن', 'دلك الساقين'],
         c: 1,
         e: 'Sitting lowers blood pressure while the cause is sought.',
-        eAr: 'الجلوس يخفض الضغط بينما يُبحث عن السبب.',
+        eAr: 'الجلوس يخفض الضغط بينما يُبحث عن السبب. فالوضعية علاج فوري غير دوائي.',
       },
       {
         q: 'Which symptom is typical of autonomic dysreflexia?',
@@ -6167,7 +6167,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['أسهل للعاملين', 'تقلل العدوى وتحفظ وظيفة المثانة', 'لا تحتاج تعليماً', 'تمنع كل المضاعفات'],
         c: 1,
         e: 'An indwelling catheter carries a constant infection risk.',
-        eAr: 'القسطرة المقيمة تحمل خطر عدوى مستمراً.',
+        eAr: 'القسطرة المقيمة تحمل خطر عدوى مستمراً. فتُزال في أول فرصة ممكنة.',
       },
       {
         q: 'How often should an immobile patient with a spinal injury be repositioned?',
@@ -6176,7 +6176,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['كل 8 ساعات', 'كل ساعتين أو حسب جدول مخصص', 'مرة يومياً', 'فقط إن طلب المريض'],
         c: 1,
         e: 'Insensate skin breaks down faster than sensate skin.',
-        eAr: 'الجلد فاقد الإحساس يتقرح أسرع من الحساس.',
+        eAr: 'الجلد فاقد الإحساس يتقرح أسرع من الحساس. فيُفحص يومياً عند مرضى الأعصاب.',
       },
       {
         q: 'Which area is easy to miss during skin inspection?',
@@ -6185,7 +6185,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الساعد', 'تحت الجبائر والدعامات والعجز', 'الكتف', 'الصدر'],
         c: 1,
         e: 'Pressure from equipment is a common and preventable cause of injury.',
-        eAr: 'ضغط المعدات سبب شائع وقابل للمنع للإصابة.',
+        eAr: 'ضغط المعدات سبب شائع وقابل للمنع للإصابة. فالأنابيب والأجهزة تُراجع كل وردية.',
       },
       {
         q: 'Which topic do patients rarely raise but need discussed?',
@@ -6194,7 +6194,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['ساعات الزيارة', 'الجنس والخصوبة', 'طعام المستشفى', 'موقف السيارات'],
         c: 1,
         e: 'Misinformation is common and silence increases distress.',
-        eAr: 'المعلومات الخاطئة شائعة والصمت يزيد الضيق.',
+        eAr: 'المعلومات الخاطئة شائعة والصمت يزيد الضيق. فيُسأل عما يعرفه المريض أولاً.',
       },
       {
         q: 'Which complication most often causes readmission after spinal injury?',
@@ -6230,7 +6230,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['ملينات عشوائية', 'التوقيت والغذاء والسوائل والتحاميل', 'الصيام', 'الراحة فقط'],
         c: 1,
         e: 'Predictable routines prevent constipation and accidents.',
-        eAr: 'الروتين المتوقع يمنع الإمساك والحوادث.',
+        eAr: 'الروتين المتوقع يمنع الإمساك والحوادث. فالتوقيت الثابت للوجبات والتبول يساعد.',
       },
     ],
   },
@@ -6314,7 +6314,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['أكثر من 3 أشهر بعد الشفاء الطبيعي', 'أكثر من 24 ساعة', 'بعد الجراحة فقط', 'مع ضرر نسيجي في التصوير فقط'],
         c: 0,
         e: 'Duration and persistence beyond healing define it.',
-        eAr: 'المدة والاستمرار بعد الشفاء يعرّفانه.',
+        eAr: 'المدة والاستمرار بعد الشفاء يعرّفانه. فالألم الذي يتجاوز الشفاء المتوقع يحتاج تقييماً.',
       },
       {
         q: 'Central sensitisation means:',
@@ -6323,7 +6323,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الألم متخيل', 'الجهاز العصبي يصبح أكثر استجابة فينتشر الألم ويستمر', 'الأعصاب مقطوعة', 'الألم نفسي بحت'],
         c: 1,
         e: 'It is a physiological change in pain processing, not malingering.',
-        eAr: 'تغير فسيولوجي في معالجة الألم لا تمارض.',
+        eAr: 'تغير فسيولوجي في معالجة الألم لا تمارض. فالتفسير الخاطئ يضر بالعلاقة والعلاج.',
       },
       {
         q: 'The boom-bust cycle describes:',
@@ -6341,7 +6341,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['ألم صفر', 'تحسين الوظيفة وجودة الحياة', 'إيقاف كل نشاط', 'أفيونات طويلة المدى'],
         c: 1,
         e: 'Function is achievable even when pain persists.',
-        eAr: 'الوظيفة قابلة للتحقيق حتى مع استمرار الألم.',
+        eAr: 'الوظيفة قابلة للتحقيق حتى مع استمرار الألم. فالهدف التدرج لا الانتظار حتى الزوال.',
       },
       {
         q: 'Which drug class is used for neuropathic pain?',
@@ -6368,7 +6368,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الألم في رأسك', 'الألم حقيقي ولنبنِ وظيفتك خطوة بخطوة', 'لا شيء يمكن أن يساعدك', 'تحتاج أفيونات أكثر'],
         c: 1,
         e: 'Validation plus a functional plan builds engagement.',
-        eAr: 'الاعتراف مع خطة وظيفية يبني المشاركة.',
+        eAr: 'الاعتراف مع خطة وظيفية يبني المشاركة. فالإنكار يقطع العلاج.',
       },
       {
         q: 'Which safety measure applies when opioids are prescribed?',
@@ -6386,7 +6386,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['زيادة الأفيونات تزيد الألم', 'الأفيونات تعمل دائماً', 'الألم يختفي بجرعات أعلى', 'المريض مدمن'],
         c: 0,
         e: 'Escalating doses in this situation worsen the problem.',
-        eAr: 'زيادة الجرعة في هذه الحالة تفاقم المشكلة.',
+        eAr: 'زيادة الجرعة في هذه الحالة تفاقم المشكلة. فالتحمل والاعتماد يتطوران سريعاً.',
       },
       {
         q: 'A flare-up plan helps the patient to:',
@@ -6395,7 +6395,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['التخلي عن البرنامج', 'إدارة فترة سيئة والعودة للأساس', 'مضاعفة الدواء', 'إيقاف كل نشاط دائماً'],
         c: 1,
         e: 'A plan prevents a temporary setback becoming a permanent stop.',
-        eAr: 'الخطة تمنع تحول انتكاسة مؤقتة لتوقف دائم.',
+        eAr: 'الخطة تمنع تحول انتكاسة مؤقتة لتوقف دائم. فالاستئناف التدريجي جزء من الخطة.',
       },
       {
         q: 'Which non-drug measure is useful for chronic pain?',
@@ -6404,7 +6404,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الاسترخاء وتطبيق الحرارة أو البرودة', 'راحة تامة', 'تجنب كل حركة', 'إغفال النوم'],
         c: 0,
         e: 'These reduce muscle tension and improve coping.',
-        eAr: 'هذه تقلل توتر العضلات وتحسن التأقلم.',
+        eAr: 'هذه تقلل توتر العضلات وتحسن التأقلم. وتُمارس بانتظام لا عند الألم فقط.',
       },
       {
         q: 'Why should sleep be addressed in chronic pain?',
@@ -6413,7 +6413,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['غير مرتبط', 'سوء النوم يفاقم حساسية الألم والمزاج', 'أدوية النوم تشفي الألم', 'تقلل الحاجة للدواء فقط'],
         c: 1,
         e: 'Sleep and pain amplify each other in both directions.',
-        eAr: 'النوم والألم يضخمان بعضهما في الاتجاهين.',
+        eAr: 'النوم والألم يضخمان بعضهما في الاتجاهين. فتحسين النوم يقلل شدة الألم.',
       },
     ],
   },
@@ -6497,7 +6497,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['شيخوخة طبيعية', 'احتياطي فسيولوجي منخفض فضغط صغير يسبب تدهوراً كبيراً', 'مرض محدد', 'ضعف من الكسل'],
         c: 1,
         e: 'It is a clinical state distinct from chronological age.',
-        eAr: 'حالة إكلينيكية مختلفة عن العمر الزمني.',
+        eAr: 'حالة إكلينيكية مختلفة عن العمر الزمني. فالشيخوخة البيولوجية تختلف عن التقويمية.',
       },
       {
         q: 'Which finding suggests frailty?',
@@ -6515,7 +6515,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['العمر فوق 65', 'سقوط سابق', 'العيش وحيداً', 'ضعف البصر'],
         c: 1,
         e: 'Ask every older patient about falls in the past year.',
-        eAr: 'اسأل كل مريض مسن عن السقوط في السنة الماضية.',
+        eAr: 'اسأل كل مريض مسن عن السقوط في السنة الماضية. فالسقوط السابق أقوى منبئ.',
       },
       {
         q: 'Which medicine class increases fall risk?',
@@ -6542,7 +6542,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['مكلف', 'يزيد الإصابة والهذيان وضعف اللياقة', 'فعال دائماً', 'المرضى يحبونه'],
         c: 1,
         e: 'Restraints create new hazards rather than removing the cause.',
-        eAr: 'التقييد يخلق مخاطر جديدة بدل إزالة السبب.',
+        eAr: 'التقييد يخلق مخاطر جديدة بدل إزالة السبب. فالسبب يُعالج لا الحركة تُقيد.',
       },
       {
         q: 'After an unwitnessed fall, the nurse should first:',
@@ -6569,7 +6569,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['إبقاء السرير عالياً', 'سرير منخفض وأرض جافة وجرس في المتناول', 'إضاءة خافتة', 'إزالة معينات المشي'],
         c: 1,
         e: 'Environmental adjustments remove the commonest hazards.',
-        eAr: 'تعديلات البيئة تزيل أكثر المخاطر شيوعاً.',
+        eAr: 'تعديلات البيئة تزيل أكثر المخاطر شيوعاً. فالإضاءة والسطوح والمقابض تُراجع.',
       },
       {
         q: 'Postural hypotension should be checked in a frail patient because it:',
@@ -6578,7 +6578,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['غير ضار', 'يسبب دواراً وسقوطاً خاصة بعد الراحة أو تغيير الأدوية', 'يعني جفافاً فقط', 'يستدعي راحة في السرير'],
         c: 1,
         e: 'Measure lying and standing blood pressure when risk is present.',
-        eAr: 'قِس الضغط مستلقياً وواقفاً عند وجود الخطر.',
+        eAr: 'قِس الضغط مستلقياً وواقفاً عند وجود الخطر. فهبوط الضغط الوضعي سبب شائع.',
       },
       {
         q: 'Which factor can reverse frailty?',
@@ -6680,7 +6680,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الأجهزة الإلكترونية فقط', 'أي جهاز أو نظام يحفظ الوظيفة أو يحسنها', 'معدات المستشفى فقط', 'نوع من الجراحة'],
         c: 1,
         e: 'A walking frame and a communication board are both assistive technology.',
-        eAr: 'المشاية ولوح التواصل كلاهما تقنية مساعدة.',
+        eAr: 'المشاية ولوح التواصل كلاهما تقنية مساعدة. فالمفهوم أوسع من الأجهزة الحركية.',
       },
       {
         q: 'Before prescribing equipment, the nurse should assess:',
@@ -6716,7 +6716,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['أريكة جديدة', 'قضبان إمساك ودش بلا درج', 'تلفزيون أكبر', 'سجاد في الحمام'],
         c: 1,
         e: 'Bathroom safety prevents the most common fall injuries.',
-        eAr: 'سلامة الحمام تمنع أكثر إصابات السقوط شيوعاً.',
+        eAr: 'سلامة الحمام تمنع أكثر إصابات السقوط شيوعاً. فالقضبان والسطح غير القابل للانزلاق.',
       },
       {
         q: 'Before discharge the nurse must:',
@@ -6725,7 +6725,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تسليم الجهاز دون حوار', 'مراقبة المريض يستخدمه بشكل صحيح', 'افتراض أن الأسرة ستعلّم', 'تقديم الجهاز بعد شهر فقط'],
         c: 1,
         e: 'Demonstration and observation catch errors before an accident.',
-        eAr: 'العرض والملاحظة يكشفان الأخطاء قبل الحادث.',
+        eAr: 'العرض والملاحظة يكشفان الأخطاء قبل الحادث. فالسؤال وحده لا يكفي.',
       },
       {
         q: 'A walking frame that is too high causes:',
@@ -6734,7 +6734,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['ألم كتف وسوء قوام', 'مشياً أسرع', 'توازناً أفضل دائماً', 'لا أثر'],
         c: 0,
         e: 'Correct height places the hand grip at the wrist crease.',
-        eAr: 'الارتفاع الصحيح يضع المقبض عند ثنية الرسغ.',
+        eAr: 'الارتفاع الصحيح يضع المقبض عند ثنية الرسغ. فالارتفاع الخاطئ يسبب ألماً وتقوساً.',
       },
       {
         q: 'Which is essential documentation after providing equipment?',
@@ -6743,7 +6743,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['لا شيء', 'ما قُدم ومن دُرّب', 'شركة التوصيل فقط', 'التكلفة فقط'],
         c: 1,
         e: 'The record shows the plan and the training happened.',
-        eAr: 'السجل يُظهر الخطة وحدوث التدريب.',
+        eAr: 'السجل يُظهر الخطة وحدوث التدريب. وبلا توثيق لا يمكن إثبات التدريب.',
       },
       {
         q: 'Why plan for equipment progression?',
@@ -6872,7 +6872,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['ما طعام المريض المفضل؟', 'من يسكن معهم وهل توجد سلالم في المنزل؟', 'أي صحيفة يقرأ؟', 'ما زمرة دمه؟'],
         c: 1,
         e: 'Home layout and support determine what discharge is realistic.',
-        eAr: 'تخطيط المنزل والدعم يحددان واقعية الخروج.',
+        eAr: 'تخطيط المنزل والدعم يحددان واقعية الخروج. فبيت بلا دعم قد لا يكون آمناً.',
       },
       {
         q: 'Medicine reconciliation at discharge means:',
@@ -6899,7 +6899,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الانتقالات السيئة وفجوات التواصل', 'معلومات كثيرة', 'متابعة مبكرة', 'خطط مكتوبة'],
         c: 0,
         e: 'Handover failures at transitions are the leading cause.',
-        eAr: 'إخفاقات التسليم عند الانتقالات السبب الأول.',
+        eAr: 'إخفاقات التسليم عند الانتقالات السبب الأول. فالتسليم المنظم شرط للسلامة.',
       },
       {
         q: 'Which check ensures the patient can manage medicines at home?',
@@ -6917,7 +6917,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تستبدل زيارة العيادة', 'تكشف المشكلات مبكراً وتجيب عن الأسئلة', 'تقلل التوثيق', 'مطلوبة قانوناً'],
         c: 1,
         e: 'Early contact prevents avoidable readmission.',
-        eAr: 'التواصل المبكر يمنع إعادة دخول يمكن تجنبها.',
+        eAr: 'التواصل المبكر يمنع إعادة دخول يمكن تجنبها. فالمكالمة بعد يومين تكشف التدهور.',
       },
       {
         q: 'Which is part of community reintegration?',
@@ -6926,7 +6926,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['العودة للعمل والأدوار الاجتماعية', 'البقاء في المنزل', 'تجنب كل وسائل الانتقال', 'إيقاف الهوايات'],
         c: 0,
         e: 'Reintegration is about participation, not just survival.',
-        eAr: 'الاندماج عن المشاركة لا مجرد البقاء.',
+        eAr: 'الاندماج عن المشاركة لا مجرد البقاء. فالعودة للعمل والهوايات هدف.',
       },
       {
         q: 'Why ask about transport before discharge?',
@@ -6935,7 +6935,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['لترتيب سيارة للعاملين', 'لأن تعذر الانتقال يجعل المتابعة والتأهيل مستحيلين', 'لحساب الوقوف', 'غير مهم'],
         c: 1,
         e: 'A plan that cannot be reached is not a plan.',
-        eAr: 'الخطة التي لا يمكن الوصول إليها ليست خطة.',
+        eAr: 'الخطة التي لا يمكن الوصول إليها ليست خطة. فالكلفة والمواصلات تُحسب.',
       },
       {
         q: 'Which patient is at highest risk after discharge?',
@@ -6953,7 +6953,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['غير مرتبطة بالصحة', 'تتنبأ بإعادة الدخول وتضعف الرعاية الذاتية', 'تؤثر على المزاج فقط', 'حتمية'],
         c: 1,
         e: 'Social connection is a clinical variable.',
-        eAr: 'الارتباط الاجتماعي متغير إكلينيكي.',
+        eAr: 'الارتباط الاجتماعي متغير إكلينيكي. فالعزلة ترفع الوفيات مثل عوامل الخطر.',
       },
       {
         q: 'Which instruction about warning signs is essential at discharge?',
@@ -7073,7 +7073,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['شفاء الجرح مباشرة', 'الحركة والتنفس والخروج', 'نتائج المختبر', 'ساعات الزيارة'],
         c: 1,
         e: 'Pain prevents the activity that prevents complications.',
-        eAr: 'الألم يمنع النشاط الذي يمنع المضاعفات.',
+        eAr: 'الألم يمنع النشاط الذي يمنع المضاعفات. فالتسكين الجيد يسرع التعافي.',
       },
       {
         q: 'Untreated chemotherapy nausea can lead to:',
@@ -7091,7 +7091,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['اختيار واحدة بصمت', 'التصعيد لطبيب مسمى وضمان توثيق قرار', 'سؤال المريض للقرار', 'تأخير كل رعاية'],
         c: 1,
         e: 'The patient should not be left in the gap between teams.',
-        eAr: 'لا يجوز ترك المريض في الفراغ بين الفرق.',
+        eAr: 'لا يجوز ترك المريض في الفراغ بين الفرق. فالمسؤولية تُحدد بالاسم.',
       },
       {
         q: 'Which handover practice reduces harm across phases?',
@@ -7109,7 +7109,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['يملأ الوقت', 'يوائم الرعاية مع أولويات المريض وسط خطط معقدة', 'يتنبأ بالمضاعفات', 'يستبدل الموافقة'],
         c: 1,
         e: 'Priorities such as attending a family event can change the plan.',
-        eAr: 'أولويات كحضور مناسبة عائلية قد تغير الخطة.',
+        eAr: 'أولويات كحضور مناسبة عائلية قد تغير الخطة. فالخطة تتبع قيم المريض.',
       },
       {
         q: 'A patient scheduled for chemotherapy has poor oral intake and weight loss. The nurse should:',
@@ -7118,7 +7118,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['المضي دون تعليق', 'الإبلاغ لمعالجة التغذية قبل العلاج', 'إعطاء فيتامين بجرعة عالية', 'تأجيل كل المواعيد بلا حد'],
         c: 1,
         e: 'Malnutrition reduces tolerance and increases complications.',
-        eAr: 'سوء التغذية يقلل التحمل ويزيد المضاعفات.',
+        eAr: 'سوء التغذية يقلل التحمل ويزيد المضاعفات. فالتغذية جزء من التأهيل.',
       },
       {
         q: 'Which action is a nursing priority in a bleeding postoperative patient with low blood pressure?',
@@ -7127,7 +7127,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['إعطاء مسكن', 'تقييم الدورة والتصعيد للإنعاش', 'ترتيب الخروج', 'التوثيق فقط'],
         c: 1,
         e: 'Circulation and haemorrhage control come before comfort measures.',
-        eAr: 'الدورة والتحكم بالنزف يسبقان إجراءات الراحة.',
+        eAr: 'الدورة والتحكم بالنزف يسبقان إجراءات الراحة. فالترتيب يتبع تهديد الحياة.',
       },
       {
         q: 'Which approach keeps the patient from being lost in a complex plan?',
@@ -7136,7 +7136,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الحوار مع الأسرة فقط', 'إعطاء صيغة واحدة متسقة والتحقق من الفهم', 'إعطاء نسخة كل فريق منفصلة', 'تجنب المريض'],
         c: 1,
         e: 'Consistent messaging reduces confusion and anxiety.',
-        eAr: 'الرسائل المتسقة تقلل الالتباس والقلق.',
+        eAr: 'الرسائل المتسقة تقلل الالتباس والقلق. فيُتفق على متحدث واحد للأسرة.',
       },
       {
         q: 'Which patient need is easiest to overlook during a busy surgical list?',
@@ -7274,7 +7274,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['ساعة', '4 ساعات', '12 ساعة', '24 ساعة'],
         c: 0,
         e: 'Every hour of delay increases mortality.',
-        eAr: 'كل ساعة تأخير تزيد الوفيات.',
+        eAr: 'كل ساعة تأخير تزيد الوفيات. فالوقت من ظهور الأعراض هو ما يُقاس.',
       },
       {
         q: 'First action in autonomic dysreflexia is:',
@@ -7283,7 +7283,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['إضجاع المريض', 'إجلاس المريض وإزالة المحفز', 'إعطاء خافض ضغط أولاً', 'القسطرة دون فحص'],
         c: 1,
         e: 'Posture plus source control is immediate and often sufficient.',
-        eAr: 'الوضع مع ضبط المصدر فوري وغالباً كافٍ.',
+        eAr: 'الوضع مع ضبط المصدر فوري وغالباً كافٍ. فالتدخل الجراحي يأتي بعد الاستقرار.',
       },
       {
         q: 'Which practice prevents the most common serious medication error?',
@@ -7310,7 +7310,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['مدد أطول من المضادات', 'نظافة اليدين في اللحظات الصحيحة', 'قفازات أكثر', 'قياسات أقل'],
         c: 1,
         e: 'Hand hygiene remains the single most effective measure.',
-        eAr: 'نظافة اليدين تبقى أنجع إجراء منفرد.',
+        eAr: 'نظافة اليدين تبقى أنجع إجراء منفرد. وهي أفضل نقطة للتحسين في المستشفى.',
       },
       {
         q: 'An error occurs and no harm results. The nurse should:',

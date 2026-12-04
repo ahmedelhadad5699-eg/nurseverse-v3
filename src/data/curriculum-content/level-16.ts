@@ -365,7 +365,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['السياسات موجودة في ملف', 'العاملون يناقشون السلامة بانفتاح والتحسينات تُنفذ', 'اجتماعات شهرية', 'لا حوادث مبلغة'],
         c: 1,
         e: 'Silence about incidents usually means fear, not safety.',
-        eAr: 'الصمت عن الحوادث يعني الخوف عادة لا السلامة.',
+        eAr: 'الصمت عن الحوادث يعني الخوف عادة لا السلامة. فالإبلاغ بلا عقاب شرط التعلم.',
       },
       {
         q: 'A manager is asked to improve handover with no authority over shift times. The manager should:',
