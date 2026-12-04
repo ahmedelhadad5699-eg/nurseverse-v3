@@ -21,6 +21,7 @@
 // "Ends in N days" deadlines are shown: no deadline exists in the
 // sources. The daily challenge and streak target (7 days) come from
 // src/agents/challengeAgent.ts.
+import { DetailFrame } from '../ui/PageShell';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import DesignCanvas, { Box, DText, Hit, useDesign } from '../components/DesignCanvas';
@@ -914,7 +915,7 @@ function set_meta(category: string): string {
   return clip(category, 16);
 }
 
-export default function ChallengesScreen({ navigation }: ChallengesScreenProps) {
+function ChallengesScreenDesign({ navigation }: ChallengesScreenProps) {
   const [mode, setMode] = useState<'design' | 'manage'>('design');
   if (mode === 'manage') {
     return (
@@ -934,5 +935,14 @@ export default function ChallengesScreen({ navigation }: ChallengesScreenProps) 
     <DesignCanvas bg={require('../../assets/design/bg-challenges.jpg')} designW={800} designH={1600}>
       <ChallengesBody navigation={navigation} manage={() => setMode('manage')} />
     </DesignCanvas>
+  );
+}
+
+
+export default function ChallengesScreen({ navigation }: ChallengesScreenProps) {
+  return (
+    <DetailFrame title="Challenges" navigation={navigation} current="Challenges">
+      <ChallengesManage navigation={navigation} />
+    </DetailFrame>
   );
 }

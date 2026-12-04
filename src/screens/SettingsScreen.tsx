@@ -1,3 +1,4 @@
+import { DetailFrame } from '../ui/PageShell';
 import React, { useEffect, useRef, useState } from 'react';
 import {
   ScrollView,
@@ -784,7 +785,7 @@ const ROWS: { y: number; title: string; sub: string; open: string }[] = [
   { y: 1397, title: 'Log Out', sub: 'Sign out from your account', open: 'logout' },
 ];
 
-export default function SettingsScreen({ navigation }: SettingsScreenProps) {
+function SettingsScreenDesign({ navigation }: SettingsScreenProps) {
   const [detail, setDetail] = useState(false);
   const [settings, setSettings] = useState<AppSettings>({ ...DEFAULT_SETTINGS });
   const loaded = useRef(false);
@@ -848,5 +849,14 @@ export default function SettingsScreen({ navigation }: SettingsScreenProps) {
         <View style={{ width: 13, height: 13, borderRadius: 999, backgroundColor: '#fff', alignSelf: on ? 'flex-end' : 'flex-start' }} />
       </Box>
     </DesignCanvas>
+  );
+}
+
+
+export default function SettingsScreen({ navigation }: SettingsScreenProps) {
+  return (
+    <DetailFrame title="Settings" navigation={navigation} current="Settings">
+      <SettingsDetail navigation={navigation} />
+    </DetailFrame>
   );
 }

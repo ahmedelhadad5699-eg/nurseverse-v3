@@ -27,6 +27,7 @@
  *   Messages: undefined
  */
 
+import { DetailFrame } from '../ui/PageShell';
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import {
   Image,
@@ -779,7 +780,7 @@ interface Row {
   thread?: ThreadId;
 }
 
-export default function MessagesScreen({ navigation }: MessagesScreenProps) {
+function MessagesScreenDesign({ navigation }: MessagesScreenProps) {
   return (
     <DesignCanvas bg={require('../../assets/design/bg-messages.jpg')} designW={800} designH={1600}>
       <MessagesBody navigation={navigation} />
@@ -1011,5 +1012,14 @@ function MessagesBody({ navigation }: { navigation?: MessagesNavigation }) {
       )}
       {thread === 'notes' ? <Hit x={742} y={1362} w={40} h={40} onPress={saveNote} label="Save note" /> : null}
     </>
+  );
+}
+
+
+export default function MessagesScreen({ navigation }: MessagesScreenProps) {
+  return (
+    <DetailFrame title="Messages" navigation={navigation} current="Messages">
+      <MessagesDetail navigation={navigation} />
+    </DetailFrame>
   );
 }

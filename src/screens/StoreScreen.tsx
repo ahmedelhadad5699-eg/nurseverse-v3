@@ -1,3 +1,4 @@
+import { DetailFrame } from '../ui/PageShell';
 import React, { useState } from 'react';
 import { ImageBackground, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
@@ -715,7 +716,7 @@ const ROW_Y = [900, 1011, 1121, 1231, 1337];
  * (all local-only, no payments) open from the cart icon, the search icon,
  * View All, Special Offers and each category.
  */
-export default function StoreScreen({ navigation }: StoreScreenProps) {
+function StoreScreenDesign({ navigation }: StoreScreenProps) {
   const store = useStore();
   const [mode, setMode] = useState<{ view: 'design' } | { view: 'manage'; category: string }>({ view: 'design' });
   const [notice, setNotice] = useState<string | null>(null);
@@ -787,5 +788,14 @@ export default function StoreScreen({ navigation }: StoreScreenProps) {
         </Box>
       ) : null}
     </DesignCanvas>
+  );
+}
+
+
+export default function StoreScreen({ navigation }: StoreScreenProps) {
+  return (
+    <DetailFrame title="Store" navigation={navigation} current="Store">
+      <StoreManage navigation={navigation} initialCategory="All" />
+    </DetailFrame>
   );
 }

@@ -239,7 +239,7 @@ export default function AppNavigator({ initialRouteName = 'Main' }: AppNavigator
         <Stack.Screen
           name="Settings"
           component={resolveScreen('Settings')}
-          options={{ title: 'Settings' }}
+          options={{ headerShown: false }}
         />
         <Stack.Screen
           name="StudyPlan"
@@ -249,7 +249,7 @@ export default function AppNavigator({ initialRouteName = 'Main' }: AppNavigator
         <Stack.Screen
           name="Messages"
           component={resolveScreen('Messages')}
-          options={{ title: 'Messages' }}
+          options={{ headerShown: false }}
         />
         <Stack.Screen
           name="Notifications"
@@ -269,22 +269,22 @@ export default function AppNavigator({ initialRouteName = 'Main' }: AppNavigator
         <Stack.Screen
           name="Challenges"
           component={resolveScreen('Challenges')}
-          options={{ title: 'Challenges' }}
+          options={{ headerShown: false }}
         />
         <Stack.Screen
           name="DoctorChannels"
           component={resolveScreen('DoctorChannels')}
-          options={{ title: 'Doctor Channels' }}
+          options={{ headerShown: false }}
         />
         <Stack.Screen
           name="Community"
           component={resolveScreen('Community')}
-          options={{ title: 'Community' }}
+          options={{ headerShown: false }}
         />
         <Stack.Screen
           name="Library"
           component={resolveScreen('Library')}
-          options={{ title: 'Library' }}
+          options={{ headerShown: false }}
         />
         <Stack.Screen
           name="Owner"
@@ -310,17 +310,17 @@ export default function AppNavigator({ initialRouteName = 'Main' }: AppNavigator
         <Stack.Screen
           name="Store"
           component={resolveScreen('Store')}
-          options={{ title: 'Store' }}
+          options={{ headerShown: false }}
         />
         <Stack.Screen
           name="Forum"
           component={resolveScreen('Forum')}
-          options={{ title: 'Forum' }}
+          options={{ headerShown: false }}
         />
         <Stack.Screen
           name="Specialties"
           component={resolveScreen('Specialties')}
-          options={{ title: 'Specialty Tracks' }}
+          options={{ headerShown: false }}
         />
         <Stack.Screen
           name="SpecialtyDetail"

@@ -1,3 +1,4 @@
+import { DetailFrame } from '../ui/PageShell';
 import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
@@ -242,7 +243,7 @@ function LevelsInner({ navigation, openTracks }: { navigation?: AppNavigation; o
   );
 }
 
-export default function SpecialtiesScreen({ navigation }: SpecialtiesScreenProps) {
+function SpecialtiesScreenDesign({ navigation }: SpecialtiesScreenProps) {
   const [tracks, setTracks] = useState(false);
   if (tracks) {
     return (
@@ -258,5 +259,14 @@ export default function SpecialtiesScreen({ navigation }: SpecialtiesScreenProps
     <DesignCanvas bg={require('../../assets/design/bg-levels.jpg')} designW={800} designH={TALL_H} coordScale={CS}>
       <LevelsInner navigation={navigation} openTracks={() => setTracks(true)} />
     </DesignCanvas>
+  );
+}
+
+
+export default function SpecialtiesScreen({ navigation }: SpecialtiesScreenProps) {
+  return (
+    <DetailFrame title="Specialties" navigation={navigation} current="Specialties">
+      <SpecialtyTracksList navigation={navigation} />
+    </DetailFrame>
   );
 }

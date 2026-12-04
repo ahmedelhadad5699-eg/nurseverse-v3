@@ -82,10 +82,10 @@ export const sharedStyles = StyleSheet.create({
     paddingBottom: SPACING.xxxl,
   },
   card: {
-    backgroundColor: COLORS.surface,
+    backgroundColor: 'rgba(255,255,255,0.055)',
     borderWidth: 1,
-    borderColor: COLORS.border,
-    borderRadius: RADIUS.lg,
+    borderColor: 'rgba(160,200,235,0.16)',
+    borderRadius: 22,
     padding: SPACING.lg,
   },
   sectionTitle: {

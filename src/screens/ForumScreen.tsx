@@ -1,3 +1,4 @@
+import { DetailFrame } from '../ui/PageShell';
 import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, TextInput, TouchableOpacity, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
@@ -199,9 +200,9 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
       onBack={() => navigation?.goBack()}
     >
       <View style={styles.statsRow}>
-        <StatCard label="Members" value={String(FORUM_STATS.totalMembers)} />
-        <StatCard label="Posts" value={String(FORUM_STATS.totalPosts + forum.userPosts.length)} />
-        <StatCard label="Active Today" value={String(FORUM_STATS.todaysActivity)} />
+        <StatCard label="Posts (incl. samples)" value={String(FORUM_POSTS.length + forum.userPosts.length)} />
+        <StatCard label="Your posts" value={String(forum.userPosts.length)} />
+        <StatCard label="Authors" value={String(new Set(FORUM_POSTS.map((x) => x.author)).size)} />
       </View>
 
       <Card style={styles.localNote}>
@@ -504,7 +505,7 @@ const KINDS = [
   { x: 532, w: 94, k: 'tip' }, { x: 632, w: 110, k: 'announcement' },
 ];
 
-export default function ForumScreen({ navigation }: ForumScreenProps) {
+function ForumScreenDesign({ navigation }: ForumScreenProps) {
   const [detail, setDetail] = useState(false);
   const [query, setQuery] = useState('');
   const [kind, setKind] = useState('');
@@ -591,5 +592,14 @@ function Body({ navigation, rows, stats, kind, setKind, query, setQuery, open, i
         })}
       </DesignList>
     </>
+  );
+}
+
+
+export default function ForumScreen({ navigation }: ForumScreenProps) {
+  return (
+    <DetailFrame title="Forum" navigation={navigation} current="Forum">
+      <ForumDetail navigation={navigation} />
+    </DetailFrame>
   );
 }

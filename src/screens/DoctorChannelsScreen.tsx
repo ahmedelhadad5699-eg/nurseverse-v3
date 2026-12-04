@@ -1,3 +1,4 @@
+import { DetailFrame } from '../ui/PageShell';
 import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
@@ -368,7 +369,7 @@ const CHIPS: { x: number; w: number; f: ChannelFilter; label?: string }[] = [
   { x: 617, w: 125, f: 'With Quiz', label: 'With Quiz' },
 ];
 
-export default function DoctorChannelsScreen({ navigation }: DoctorChannelsScreenProps) {
+function DoctorChannelsScreenDesign({ navigation }: DoctorChannelsScreenProps) {
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<ChannelFilter>('All');
   const [detail, setDetail] = useState(false);
@@ -456,5 +457,14 @@ function Body({ navigation, rows, filter, setFilter, query, setQuery, open, setD
       </DesignList>
       {rows.length === 0 ? <DText x={kx(330)} y={kx(560)} w={kx(300)} size={kx(15)} color="#BBD3EA">No channels match your search.</DText> : null}
     </>
+  );
+}
+
+
+export default function DoctorChannelsScreen({ navigation }: DoctorChannelsScreenProps) {
+  return (
+    <DetailFrame title="Doctor Channels" navigation={navigation} current="DoctorChannels">
+      <DoctorChannelsDetail navigation={navigation} />
+    </DetailFrame>
   );
 }

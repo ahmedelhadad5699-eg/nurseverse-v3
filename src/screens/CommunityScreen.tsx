@@ -1,3 +1,4 @@
+import { DetailFrame } from '../ui/PageShell';
 import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
@@ -433,7 +434,7 @@ const GROUP_COLORS = ['#8B5CF6', '#EC4899', '#10B981', '#3B82F6', '#A855F7'];
 const initialsOf = (n: string) => n.split(/\s+/).map((w) => w[0]).join('').slice(0, 2).toUpperCase();
 const trunc = (s: string, n: number) => (s.length > n ? `${s.slice(0, n - 1).trimEnd()}…` : s);
 
-export default function CommunityScreen({ navigation }: CommunityScreenProps) {
+function CommunityScreenDesign({ navigation }: CommunityScreenProps) {
   return (
     <DesignCanvas bg={require('../../assets/design/bg-community.jpg')} designW={800} designH={1600}>
       <CommunityBody navigation={navigation} />
@@ -626,5 +627,14 @@ function CommunityBody({ navigation }: { navigation?: CommunityScreenProps['navi
       })}
       <Hit x={kx(570)} y={kx(1207)} w={kx(176)} h={kx(86)} onPress={openForum} label="Join the Conversation" />
     </>
+  );
+}
+
+
+export default function CommunityScreen({ navigation }: CommunityScreenProps) {
+  return (
+    <DetailFrame title="Community" navigation={navigation} current="Community">
+      <CommunityDetail navigation={navigation} />
+    </DetailFrame>
   );
 }

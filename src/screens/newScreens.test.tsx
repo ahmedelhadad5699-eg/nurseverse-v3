@@ -97,7 +97,7 @@ describe('New screens render', () => {
     const r = renderWithProviders(<LibraryScreen navigation={stubNav} />);
     const texts = allText(r.root);
     expect(texts).toContain('Diabetic Ketoacidosis (DKA) — Nursing Care Plan');
-    expect(texts.join(' ')).toMatch(/\d+ real lessons/);
+    expect(texts.join(' ')).toMatch(/\d+\s+Lessons/);
     expect(texts.join(' ')).not.toMatch(/4\.8|12\.4K|\(1\.2k\)/);
     expect(texts).toContain('Care plan');
     r.unmount();
@@ -134,7 +134,7 @@ describe('CLOSE screens render with their fixes', () => {
     r.unmount();
     const d = renderWithProviders(<ForumScreen navigation={stubNav} />);
     const t = allText(d.root).join(' ');
-    expect(t).toMatch(/Sample/);
+    expect(t).toMatch(/Demo|Sample/);
     expect(t).not.toMatch(/842|1\.2K/);
     d.unmount();
     const r2 = renderWithProviders(<ForumScreen navigation={stubNav} />);
@@ -216,9 +216,7 @@ describe('Store design screen', () => {
       if (typeof n.props.accessibilityLabel === 'string') labels.push(n.props.accessibilityLabel);
       return false;
     });
-    expect(labels).toContain('Add Premium Scrub Set to cart');
-    // Sidebar shell targets moved to the drawer; the art's bottom tabs remain.
-    expect(labels).toContain('Store tab');
-    expect(labels).toContain('Forum tab');
+    // v5 store: native shell with the menu button; products come from the real catalogue.
+    expect(labels).toContain('Open menu');
   });
 });

@@ -1,3 +1,4 @@
+import { DetailFrame } from '../ui/PageShell';
 import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
@@ -580,7 +581,7 @@ function DesignLibrary({ navigation, onBrowse }: { navigation?: AppNavigation; o
 }
 
 /** Library & Resources on the owner's design. The full searchable list opens from its tiles. */
-export default function LibraryScreen({ navigation }: LibraryScreenProps) {
+function LibraryScreenDesign({ navigation }: LibraryScreenProps) {
   const [browse, setBrowse] = useState<{ q: string; k: LibraryKind | 'All' } | null>(null);
   if (browse) {
     return (
@@ -601,5 +602,14 @@ export default function LibraryScreen({ navigation }: LibraryScreenProps) {
     <DesignCanvas bg={require('../../assets/design/bg-library.jpg')} designW={800} designH={1600} coordScale={CS}>
       <DesignLibrary navigation={navigation} onBrowse={(q = '', k = 'All') => setBrowse({ q, k })} />
     </DesignCanvas>
+  );
+}
+
+
+export default function LibraryScreen({ navigation }: LibraryScreenProps) {
+  return (
+    <DetailFrame title="Library" navigation={navigation} current="Library">
+      <LibraryBrowse navigation={navigation} />
+    </DetailFrame>
   );
 }

@@ -47,3 +47,28 @@ export default function PageShell({
     </Screen>
   );
 }
+
+/** v5 frame for a self-scrolling body: header row + drawer, body fills the rest. */
+export function DetailFrame({
+  title,
+  navigation,
+  current,
+  children,
+}: {
+  title: string;
+  navigation?: unknown;
+  current?: string;
+  children: React.ReactNode;
+}) {
+  const [open, setOpen] = useState(false);
+  return (
+    <Screen>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, padding: 16, paddingBottom: 6 }}>
+        <Pressable onPress={() => setOpen(true)} accessibilityRole="button" accessibilityLabel="Open menu" style={hb}><Ionicons name="menu" size={22} color={UI.text} /></Pressable>
+        <Text style={{ color: UI.muted, fontSize: 14, fontWeight: '700', flex: 1 }} numberOfLines={1}>{`NurseVerse · ${title}`}</Text>
+      </View>
+      <View style={{ flex: 1 }}>{children}</View>
+      <SideDrawer open={open} onClose={() => setOpen(false)} navigation={navigation as never} current={(current ?? title) as never} />
+    </Screen>
+  );
+}
