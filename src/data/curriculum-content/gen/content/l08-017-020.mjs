@@ -31,7 +31,7 @@ s: [
 ],
 q: [
 ["e","TB is mainly spread by:","ينتشر السل أساساً عن طريق:",["Airborne droplet nuclei", "Contaminated food", "Blood transfusion", "Insect bites"],0,"Aerosols from coughing remain suspended in air.","الهباءات الدقيقة من السعال تبقى معلقة في الهواء وتُنقل بالاستنشاق."],
-["e","Which room is required for suspected pulmonary TB?","أي غرفة مطلوبة لاشتباه السل الرئوي؟",["Negative-pressure single room", "Open ward", "Shared room", "Corridor bed"],0,"Negative pressure prevents airborne spread.","الضغط السلبي في غرفة منفصلة يمنع انتشار الهباءات خارج الغرفة."],
+["e","Suspected pulmonary TB requires:","السل الرئوي المشتبه يتطلب:",["Negative-pressure single room", "Open ward", "Shared room", "Corridor bed"],0,"Negative pressure prevents airborne spread.","الضغط السلبي في غرفة منفصلة يمنع انتشار الهباءات خارج الغرفة."],
 ["e","Which respirator should staff wear for TB?","أي كمامة يرتديها العاملون للسل؟",["Fitted N95 or FFP3", "Surgical mask", "Cloth mask", "No mask"],0,"Surgical masks do not filter airborne particles.","الكمامة الجراحية لا ترشح الجسيمات الهوائية الدقيقة، فيلزم N95 أو FFP3 محكمة."],
 ["e","Rifampicin may cause:","قد يسبب الريفامبيسين:",["Orange body fluids", "Blue skin", "Hair growth", "Hearing loss only"],0,"This is harmless but patients should be warned.","تلوين السوائل بالبرتقالي غير ضار لكن يجب تحذير المريض حتى لا يفزع."],
 ["m","Which symptom is typical of TB?","أي عرض نمطي للسل؟",["Night sweats and weight loss", "Rash", "Constipation", "Hearing loss"],0,"Systemic features accompany pulmonary TB.","التعرق الليلي وفقدان الوزن أعراض جهازية ترافق السل الرئوي النشط."],
@@ -75,7 +75,7 @@ s: [
 ["استرواح ونزف وعدوى ووذمة إعادة التمدد", "حذّر من ضيق النفس وألم الصدر والنزف", "عالج السبب: مدرات ومضادات وإلصاق الجنب"]]
 ],
 q: [
-["e","Which condition commonly causes a transudative effusion?","أي حالة تسبب غالباً انصباباً رشحياً؟",["Heart failure", "Pneumonia", "Lung cancer", "Tuberculosis"],0,"Raised hydrostatic pressure causes transudates.","فشل القلب يرفع الضغط الهيدروستاتي في الشعيرات فينتج رشحاً مُنقّىً."],
+["e","A transudative effusion is commonly caused by:","الرشح الجنبي المُنقّى يسببه عادة:",["Heart failure", "Pneumonia", "Lung cancer", "Tuberculosis"],0,"Raised hydrostatic pressure causes transudates.","فشل القلب يرفع الضغط الهيدروستاتي في الشعيرات فينتج رشحاً مُنقّىً."],
 ["e","On percussion a pleural effusion sounds:","القرع فوق الانصباب الجنبي يعطي صوتاً:",["Dull", "Resonant", "Hyperresonant", "Tympanic"],0,"Fluid in the pleural space dampens the percussion note.","السائل في الحيز الجنبي يخمد صوت القرع فيصبح بليداً."],
 ["e","Pus in the pleural space is called:","القيح في الحيز الجنبي يسمى:",["Empyema", "Haemothorax", "Pneumothorax", "Atelectasis"],0,"Empyema is infected pleural fluid.","الدبيلة سائل جنبي مصاب بالعدوى وتحتاج تصريفاً ومضادات."],
 ["e","Which position is used for thoracentesis?","أي وضعية تُستخدم للبزل الجنبي؟",["Sitting leaning forward", "Lying flat", "Head down", "Prone"],0,"This widens the intercostal spaces.","الجلوس مع الميل للأمام يوسع الفراغات الوربية ويسهل البزل."],
@@ -167,7 +167,7 @@ s: [
 q: [
 ["e","Type 2 respiratory failure is characterised by:","يتميز الفشل التنفسي النوع 2 بـ:",["High PaCO2", "Low PaCO2 only", "Normal gases", "High pH"],0,"Hypoventilation retains carbon dioxide.","نقص التهوية يحتبس ثاني أكسيد الكربون فيرتفع PaCO2."],
 ["e","A late sign of respiratory failure is:","علامة متأخرة للفشل التنفسي:",["Falling consciousness and bradypnoea", "Mild cough", "Normal speech", "Pink skin"],0,"They indicate exhaustion and impending arrest.","هبوط الوعي مع بطء النفس يدل على إنهاك مراكز التنفس وتوقف وشيك."],
-["e","Which test best evaluates gas exchange?","أي فحص يقيم تبادل الغازات أفضل؟",["Arterial blood gas", "Urinalysis", "ECG", "X-ray only"],0,"ABG measures PaO2, PaCO2 and pH.","غازات الدم الشرياني تقيس PaO2 وPaCO2 وpH وتحدد نوع الفشل."],
+["e","Gas exchange is best evaluated by:","تبادل الغازات يُقيَّم بأفضل شكل بـ:",["Arterial blood gas", "Urinalysis", "ECG", "X-ray only"],0,"ABG measures PaO2, PaCO2 and pH.","غازات الدم الشرياني تقيس PaO2 وPaCO2 وpH وتحدد نوع الفشل."],
 ["e","Which position helps breathing in respiratory failure?","أي وضعية تساعد التنفس في الفشل التنفسي؟",["Upright", "Flat", "Head down", "Prone only"],0,"Upright positioning improves ventilation.","الجلوس المنتصب يحسن التهوية وتحرك الحجاب الحاجز."],
 ["m","An opioid overdose with RR 6 and drowsiness causes which failure?","جرعة أفيونات زائدة مع تنفس 6 ونعاس تسبب أي فشل؟",["Type 2", "Type 1 only", "None", "Circulatory only"],0,"Respiratory depression causes hypercapnia.","تثبيط مراكز التنفس بالأفيونات يسبب فرط ثاني أكسيد الكربون أي فشل نمط 2."],
 ["m","Which blood gas indicates type 2 failure?","أي غاز دم يدل على النوع 2؟",["pH 7.28, PaCO2 9, PaO2 7", "pH 7.40, PaCO2 5, PaO2 12", "pH 7.50, PaCO2 3", "pH 7.45, PaCO2 4"],0,"Acidosis with hypercapnia and hypoxaemia fits.","حماض مع فرط CO2 ونقص أكسجة يعني فشل تنفسي نمط 2 حاداً."],
@@ -175,7 +175,7 @@ q: [
 ["m","Which device provides humidified high-flow oxygen through nasal prongs?","أي جهاز يعطي أكسجيناً عالي التدفق مرطباً عبر القنية الأنفية؟",["High-flow nasal oxygen", "Simple mask", "Venturi", "Nebuliser"],0,"It delivers warmed humidified flow with low-level PEEP.","يعطي تدفقاً دافئاً مرطباً مع ضغط نهاية زفير بسيط."],
 ["m","Which action should be taken when a patient with respiratory failure is deteriorating?","أي إجراء يُتخذ عند تدهور مريض فشل تنفسي؟",["Escalate early to the critical care team", "Wait an hour", "Increase sedation", "Discharge"],0,"Early escalation improves survival.","التصعيد المبكر لفريق العناية المركزة يحسن البقاء في الفشل التنفسي."],
 ["h","A COPD patient is drowsy on 15 L oxygen with pH 7.25 and PaCO2 10. The nurse should:","مريض انسدادي نعسان على 15 لتر أكسجين وpH 7.25 وPaCO2 10. على الممرضة:",["Reduce to controlled oxygen and escalate for NIV", "Increase oxygen", "Sedate", "Observe"],0,"Over-oxygenation worsened hypercapnia and needs support.","الأكسجين المفرط فاقم فرط CO2، فيُخفض إلى أكسجين مضبوط مع تهوية غير باضعة."],
-["h","Which indicates need for intubation?","أي موجودة تدل على الحاجة للتنبيب؟",["Exhaustion with falling consciousness and persistent acidosis", "Mild breathlessness", "Normal gases", "Cough only"],0,"Failing ventilation needs invasive support.","الإنهاك مع هبوط الوعي وحماض مستمر يعني فشل تهوية يحتاج دعماً باضعاً."],
+["h","Intubation is indicated by:","التنبيب يُستدل عليه بـ:",["Exhaustion with falling consciousness and persistent acidosis", "Mild breathlessness", "Normal gases", "Cough only"],0,"Failing ventilation needs invasive support.","الإنهاك مع هبوط الوعي وحماض مستمر يعني فشل تهوية يحتاج دعماً باضعاً."],
 ["h","The nurse receives handover on four patients. Who is seen first?","تستلم الممرضة تسليم أربعة مرضى. من يُزار أولاً؟",["RR 8, SpO2 82 per cent, drowsy", "RR 20, SpO2 96 per cent", "RR 18, anxious", "Mild cough"],0,"This pattern suggests imminent respiratory arrest.","تنفس 8 مع تشبع 82% ونعاس نمط يوحي بتوقف تنفسي وشيك."]
 ]
 }

@@ -7409,7 +7409,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['أي دواء يُعطى', 'من هم هؤلاء السكان', 'كيف تُخفض التكاليف', 'أي عيادة تُفتح'],
         c: 1,
         e: 'Assessment of the population comes first; everything else follows from it.',
-        eAr: 'تقييم السكان يأتي أولاً وكل ما سواه يتبعه.',
+        eAr: 'تقييم السكان يأتي أولاً في الكوارث، وكل ما سواه يتبعه.',
       },
       {
         q: 'A community nurse plans a programme before assessing the population. The main risk is:',

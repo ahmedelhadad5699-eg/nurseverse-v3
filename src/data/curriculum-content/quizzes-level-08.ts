@@ -30,8 +30,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-001-02",
-        question: "Which is a modifiable risk factor for CAD?",
-        questionAr: "أي مما يلي عامل خطر قابل للتعديل لمرض الشريان التاجي؟",
+        question: "A modifiable risk factor for CAD is:",
+        questionAr: "عامل خطر قابل للتعديل لأمراض الشرايين التاجية هو:",
         options: [
           "Age",
           "Family history",
@@ -58,8 +58,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-001-04",
-        question: "Which test is obtained first for new chest pain?",
-        questionAr: "أي فحص يُجرى أولاً عند ألم صدر جديد؟",
+        question: "For new chest pain, the first test obtained is:",
+        questionAr: "لمريض بألم صدر جديد، الفحص الأول المطلوب هو:",
         options: [
           "12-lead ECG",
           "Chest MRI",
@@ -100,8 +100,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-001-07",
-        question: "Which is a common side effect of glyceryl trinitrate?",
-        questionAr: "أي مما يلي أثر جانبي شائع للنيتروغليسرين؟",
+        question: "A common side effect of glyceryl trinitrate is:",
+        questionAr: "من الآثار الجانبية الشائعة للنيتروغليسرين:",
         options: [
           "Constipation",
           "Bradycardia only",
@@ -114,8 +114,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-001-08",
-        question: "Which teaching about GTN storage is correct?",
-        questionAr: "أي تثقيف عن تخزين النيتروغليسرين صحيح؟",
+        question: "The correct teaching about GTN storage is:",
+        questionAr: "التعليم الصحيح حول حفظ النيتروغليسرين هو:",
         options: [
           "Keep tablets in the original dark container",
           "Transfer to a pill box",
@@ -209,8 +209,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-002-02",
-        question: "Which medicine is given early in STEMI unless contraindicated?",
-        questionAr: "أي دواء يُعطى مبكراً في الاحتشاء ما لم يوجد مانع؟",
+        question: "The medicine given early in STEMI unless contraindicated is:",
+        questionAr: "الدواء الذي يُعطى مبكراً في STEMI ما لم يمنع مانع هو:",
         options: [
           "Paracetamol",
           "Metformin",
@@ -251,8 +251,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-002-05",
-        question: "Which patient should NOT receive fibrinolysis?",
-        questionAr: "أي مريض لا يجب أن يتلقى حل الخثرة؟",
+        question: "Fibrinolysis must not be given to the patient with:",
+        questionAr: "لا يُعطى محلل الخثرة للمريض الذي لديه:",
         options: [
           "One with chest pain",
           "One with sweating",
@@ -307,8 +307,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-002-09",
-        question: "Which rhythm is the most dangerous early complication of MI?",
-        questionAr: "أي نظم هو أخطر مضاعفات الاحتشاء المبكرة؟",
+        question: "The most dangerous early rhythm after MI is:",
+        questionAr: "أخطر اضطراب نظم مبكر بعد الاحتشاء هو:",
         options: [
           "Sinus rhythm",
           "Sinus tachycardia",
@@ -402,8 +402,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-003-03",
-        question: "Which test should be repeated in suspected ACS?",
-        questionAr: "أي فحص يُكرر عند اشتباه المتلازمة التاجية الحادة؟",
+        question: "In suspected ACS, the test repeated is:",
+        questionAr: "في المتلازمة التاجية الحادة المشتبهة يُعاد الفحص التالي:",
         options: [
           "Urinalysis",
           "Troponin and ECG",
@@ -430,8 +430,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-003-05",
-        question: "Which feature makes an NSTEMI patient high risk for urgent angiography?",
-        questionAr: "أي سمة تجعل مريض الاحتشاء عالي الخطورة لقسطرة عاجلة؟",
+        question: "An NSTEMI patient is high risk for urgent angiography when there is:",
+        questionAr: "يصبح مريض NSTEMI عالي الخطر للقسطرة العاجلة عند وجود:",
         options: [
           "Pain that resolved",
           "Normal vital signs",
@@ -444,8 +444,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-003-06",
-        question: "Which drug combination is standard early in NSTEMI?",
-        questionAr: "أي مجموعة أدوية معيارية مبكراً في الاحتشاء بلا ارتفاع ST؟",
+        question: "Standard early drug therapy in NSTEMI is:",
+        questionAr: "العلاج الدوائي القياسي المبكر في NSTEMI هو:",
         options: [
           "Aspirin, a P2Y12 inhibitor and an anticoagulant",
           "Paracetamol and ibuprofen",
@@ -472,8 +472,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-003-08",
-        question: "Which lab should be monitored with heparin?",
-        questionAr: "أي مختبر يُراقب مع الهيبارين؟",
+        question: "With heparin, the laboratory value monitored is:",
+        questionAr: "مع الهيبارين يُراقب التحليل التالي:",
         options: [
           "Calcium only",
           "Uric acid",
@@ -514,8 +514,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-003-11",
-        question: "Which discharge statement shows understanding after stent and dual antiplatelets?",
-        questionAr: "أي عبارة خروج تدل على الفهم بعد الدعامة ومضادات الصفيحات؟",
+        question: "After a stent and dual antiplatelets, understanding is shown by:",
+        questionAr: "بعد الدعامة ومضادات الصفيحات المزدوجة يُظهر المريض فهمه بـ:",
         options: [
           "I will stop them when I feel well",
           "I will not stop my antiplatelets unless my cardiologist tells me",
@@ -553,8 +553,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
     questions: [
       {
         id: "q-L08-004-01",
-        question: "Which sign is typical of left-sided heart failure?",
-        questionAr: "أي علامة نمطية لفشل القلب الأيسر؟",
+        question: "A typical sign of left-sided heart failure is:",
+        questionAr: "من علامات فشل القلب الأيسر النموذجية:",
         options: [
           "Pulmonary crackles and breathlessness",
           "Peripheral oedema only",
@@ -567,8 +567,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-004-02",
-        question: "Which sign is typical of right-sided heart failure?",
-        questionAr: "أي علامة نمطية لفشل القلب الأيمن؟",
+        question: "A typical sign of right-sided heart failure is:",
+        questionAr: "من علامات فشل القلب الأيمن النموذجية:",
         options: [
           "Pink frothy sputum",
           "Peripheral oedema and raised JVP",
@@ -595,8 +595,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-004-04",
-        question: "Which blood test supports a diagnosis of heart failure?",
-        questionAr: "أي فحص دم يدعم تشخيص فشل القلب؟",
+        question: "The blood test that supports a diagnosis of heart failure is:",
+        questionAr: "التحليل الدموي الداعم لتشخيص فشل القلب هو:",
         options: [
           "HbA1c",
           "Uric acid",
@@ -651,8 +651,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-004-08",
-        question: "Which trigger can precipitate acute decompensation?",
-        questionAr: "أي محرض قد يسبب تدهوراً حاداً؟",
+        question: "Acute decompensation in heart failure can be precipitated by:",
+        questionAr: "قد يثير التدهور الحاد في فشل القلب:",
         options: [
           "Adequate rest",
           "Low-salt diet",
@@ -665,8 +665,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-004-09",
-        question: "Which assessment best shows right-sided congestion?",
-        questionAr: "أي تقييم يظهر الاحتقان الأيمن أفضل؟",
+        question: "Right-sided congestion is best shown by:",
+        questionAr: "الاحتقان الأيمن يظهر بأفضل شكل في:",
         options: [
           "Jugular venous distension and oedema",
           "Wheezing",
@@ -693,8 +693,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-004-11",
-        question: "Which finding suggests low cardiac output in heart failure?",
-        questionAr: "أي موجودة توحي بنقص النتاج القلبي في فشل القلب؟",
+        question: "Low cardiac output in heart failure is suggested by:",
+        questionAr: "ضعف النتاج القلبي في فشل القلب يوحي به:",
         options: [
           "Warm skin",
           "High urine output",
@@ -732,8 +732,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
     questions: [
       {
         id: "q-L08-005-01",
-        question: "Which drug class relieves congestion in heart failure?",
-        questionAr: "أي صنف دوائي يخفف الاحتقان في فشل القلب؟",
+        question: "Congestion in heart failure is relieved by:",
+        questionAr: "يُخفف الاحتقان في فشل القلب بـ:",
         options: [
           "Antibiotics",
           "Loop diuretics",
@@ -788,8 +788,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-005-05",
-        question: "Which electrolyte disturbance increases digoxin toxicity risk?",
-        questionAr: "أي اضطراب شاردي يزيد خطر سمّية الديجوكسين؟",
+        question: "The electrolyte disturbance that raises digoxin toxicity risk is:",
+        questionAr: "الاضطراب الشاردي الذي يرفع خطر سمية الديجوكسين هو:",
         options: [
           "Hypernatraemia",
           "Hypokalaemia",
@@ -802,8 +802,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-005-06",
-        question: "Which symptom suggests digoxin toxicity?",
-        questionAr: "أي عرض يوحي بسمّية الديجوكسين؟",
+        question: "Digoxin toxicity is suggested by:",
+        questionAr: "سمية الديجوكسين يوحي بها:",
         options: [
           "Dry mouth",
           "Hair loss",
@@ -830,8 +830,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-005-08",
-        question: "Which statement shows understanding of heart failure self-care?",
-        questionAr: "أي عبارة تدل على فهم الرعاية الذاتية في فشل القلب؟",
+        question: "Understanding of heart failure self-care is shown by:",
+        questionAr: "فهم رعاية فشل القلب الذاتية يظهر بـ:",
         options: [
           "I will weigh myself each morning and report quick gains",
           "I will add salt for flavour",
@@ -844,8 +844,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-005-09",
-        question: "Which medicine needs potassium monitoring in heart failure?",
-        questionAr: "أي دواء يحتاج مراقبة البوتاسيوم في فشل القلب؟",
+        question: "In heart failure, the medicine needing potassium monitoring is:",
+        questionAr: "في فشل القلب، الدواء الذي يحتاج مراقبة البوتاسيوم هو:",
         options: [
           "Paracetamol",
           "Spironolactone",
@@ -872,8 +872,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-005-11",
-        question: "Which heart failure patient needs urgent review?",
-        questionAr: "أي مريض فشل قلب يحتاج مراجعة عاجلة؟",
+        question: "Urgent review is needed for the heart failure patient with:",
+        questionAr: "تحتاج مراجعة عاجلة مريضة فشل القلب التي لديها:",
         options: [
           "One with stable weight",
           "One with no symptoms",
@@ -939,8 +939,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-006-03",
-        question: "Which lifestyle change lowers blood pressure?",
-        questionAr: "أي تغيير في نمط الحياة يخفض الضغط؟",
+        question: "A lifestyle change that lowers blood pressure is:",
+        questionAr: "من التغيرات الحياتية التي تخفض ضغط الدم:",
         options: [
           "Reducing salt intake",
           "Adding salt",
@@ -953,8 +953,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-006-04",
-        question: "Which organ is damaged by uncontrolled hypertension?",
-        questionAr: "أي عضو يتضرر من الارتفاع غير المضبوط؟",
+        question: "The organ damaged by uncontrolled hypertension is:",
+        questionAr: "العضو الذي يتضرر بارتفاع الضغط غير المضبوط هو:",
         options: [
           "Hair",
           "Kidneys",
@@ -981,8 +981,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-006-06",
-        question: "Which BP technique is correct?",
-        questionAr: "أي تقنية قياس صحيحة؟",
+        question: "Correct technique for measuring blood pressure is:",
+        questionAr: "التقنية الصحيحة لقياس ضغط الدم هي:",
         options: [
           "Standing immediately",
           "Arm hanging",
@@ -995,8 +995,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-006-07",
-        question: "Which drug combination is not routinely recommended?",
-        questionAr: "أي مجموعة أدوية غير موصى بها روتينياً؟",
+        question: "Not routinely recommended is:",
+        questionAr: "غير الموصى به روتينياً هو:",
         options: [
           "ACE inhibitor with ARB",
           "ACE inhibitor with calcium blocker",
@@ -1023,8 +1023,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-006-09",
-        question: "Which is a sign of end-organ damage in hypertension?",
-        questionAr: "أي مما يلي علامة تلف عضو في الارتفاع؟",
+        question: "End-organ damage in hypertension is shown by:",
+        questionAr: "تلف الأعضاء النهائي في ارتفاع الضغط يظهر بـ:",
         options: [
           "Normal creatinine",
           "Normal urine",
@@ -1065,8 +1065,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-006-12",
-        question: "Which instruction best prevents falls after starting antihypertensives?",
-        questionAr: "أي تعليمات تمنع السقوط أفضل بعد بدء خافضات الضغط؟",
+        question: "Falls after starting antihypertensives are best prevented by:",
+        questionAr: "السقوط بعد بدء خافضات الضغط يُمنع بأفضل شكل بـ:",
         options: [
           "Rise quickly",
           "Rise slowly from lying or sitting",
@@ -1174,8 +1174,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-007-07",
-        question: "Which medicine treats symptomatic bradycardia?",
-        questionAr: "أي دواء يعالج بطء القلب العرضي؟",
+        question: "Symptomatic bradycardia is treated with:",
+        questionAr: "بطء القلب العرضي يُعالج بـ:",
         options: [
           "Adenosine",
           "Atropine",
@@ -1188,8 +1188,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-007-08",
-        question: "Which electrolyte abnormality commonly triggers arrhythmias?",
-        questionAr: "أي اضطراب شاردي يثير اضطراب النظم غالباً؟",
+        question: "The electrolyte abnormality that commonly triggers arrhythmias is:",
+        questionAr: "الاضطراب الشاردي الشائع المحرض لاضطراب النظم هو:",
         options: [
           "Low iron",
           "High vitamin D",
@@ -1202,8 +1202,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-007-09",
-        question: "Which teaching applies to a patient with a new pacemaker?",
-        questionAr: "أي تثقيف ينطبق على مريض بمنظم جديد؟",
+        question: "Teaching for a patient with a new pacemaker includes:",
+        questionAr: "يشمل تعليم مريض الناظم الجديد:",
         options: [
           "Lift the arm above the head often",
           "Have an MRI without checking",
@@ -1244,8 +1244,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-007-12",
-        question: "Which rhythm needs immediate defibrillation?",
-        questionAr: "أي نظم يحتاج صدماً فورياً؟",
+        question: "Immediate defibrillation is needed for:",
+        questionAr: "الرجفان الذي يحتاج صدمة فورية هو:",
         options: [
           "Sinus tachycardia",
           "Atrial flutter with a pulse",
@@ -1353,8 +1353,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-008-07",
-        question: "Which finding suggests atrial fibrillation?",
-        questionAr: "أي موجودة توحي بالرجفان الأذيني؟",
+        question: "Atrial fibrillation is suggested by:",
+        questionAr: "الرجفان الأذيني يوحي به:",
         options: [
           "Regular rhythm with P before each QRS",
           "Wide regular QRS at 180",
@@ -1367,8 +1367,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-008-08",
-        question: "Which is the correct position for V1?",
-        questionAr: "أي موضع صحيح للقطب V1؟",
+        question: "The correct position for V1 is:",
+        questionAr: "الوضع الصحيح لقطب V1 هو:",
         options: [
           "Fifth intercostal space, left midaxillary line",
           "Second intercostal space, left",
@@ -1409,8 +1409,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-008-11",
-        question: "Which rhythm has a wide regular complex tachycardia at 180 with hypotension and no pulse?",
-        questionAr: "أي نظم هو تسرع بمعقدات عريضة منتظمة 180 مع هبوط ضغط وبلا نبض؟",
+        question: "A wide regular complex tachycardia at 180 with hypotension and no pulse is:",
+        questionAr: "تسرع منتظم عريض المركب 180 مع هبوط ضغط وبلا نبض هو:",
         options: [
           "Sinus tachycardia",
           "Atrial fibrillation",
@@ -1462,8 +1462,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-009-02",
-        question: "Which test is the main diagnostic tool for valve disease?",
-        questionAr: "أي فحص هو الأداة التشخيصية الرئيسية لأمراض الصمامات؟",
+        question: "The main diagnostic tool for valve disease is:",
+        questionAr: "الأداة التشخيصية الأساسية لأمراض الصمامات هي:",
         options: [
           "Spirometry",
           "Urinalysis",
@@ -1490,8 +1490,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-009-04",
-        question: "Which symptom is classic for aortic stenosis?",
-        questionAr: "أي عرض كلاسيكي لتضيق الأبهر؟",
+        question: "The classic symptom of aortic stenosis is:",
+        questionAr: "العرض الكلاسيكي لتضيق الأبهر هو:",
         options: [
           "Exertional syncope",
           "Rash",
@@ -1532,8 +1532,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-009-07",
-        question: "Which complication should be monitored after valve surgery?",
-        questionAr: "أي مضاعفة تُراقب بعد جراحة الصمام؟",
+        question: "After valve surgery, the complication to monitor for is:",
+        questionAr: "بعد جراحة الصمامات يُراقب هذا المضاعف:",
         options: [
           "Cataract",
           "Eczema",
@@ -1560,8 +1560,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-009-09",
-        question: "Which statement shows understanding of tissue valves?",
-        questionAr: "أي عبارة تدل على فهم الصمامات النسيجية؟",
+        question: "Understanding of tissue valves is shown by:",
+        questionAr: "فهم الصمامات النسيجية يظهر بـ:",
         options: [
           "They last forever",
           "They may need replacement later but less anticoagulation",
@@ -1627,8 +1627,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
     questions: [
       {
         id: "q-L08-010-01",
-        question: "Which organism most commonly causes acute endocarditis?",
-        questionAr: "أي كائن يسبب التهاب الشغاف الحاد غالباً؟",
+        question: "The commonest cause of acute endocarditis is:",
+        questionAr: "أشيع مسبب لالتهاب الشغاف الحاد هو:",
         options: [
           "Candida only",
           "Clostridium",
@@ -1655,8 +1655,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-010-03",
-        question: "Which is a risk factor for endocarditis?",
-        questionAr: "أي مما يلي عامل خطر لالتهاب الشغاف؟",
+        question: "A risk factor for endocarditis is:",
+        questionAr: "من عوامل خطر التهاب الشغاف:",
         options: [
           "Prosthetic heart valve",
           "Seasonal allergy",
@@ -1683,8 +1683,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-010-05",
-        question: "Which sign is an immune phenomenon in endocarditis?",
-        questionAr: "أي علامة ظاهرة مناعية في التهاب الشغاف؟",
+        question: "The immune phenomenon seen in endocarditis is:",
+        questionAr: "الظاهرة المناعية في التهاب الشغاف هي:",
         options: [
           "Wheeze",
           "Goitre",
@@ -1711,8 +1711,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-010-07",
-        question: "Which patient should receive antibiotic prophylaxis before a dental extraction?",
-        questionAr: "أي مريض يتلقى وقاية مضادات قبل قلع سن؟",
+        question: "Antibiotic prophylaxis before dental extraction is needed for the patient with:",
+        questionAr: "الوقاية بالمضادات قبل خلع الأسنان تلزم لمريض لديه:",
         options: [
           "One with a prosthetic heart valve",
           "One with a healed ASD",
@@ -1725,8 +1725,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-010-08",
-        question: "Which monitoring is a priority for endocarditis?",
-        questionAr: "أي مراقبة أولوية في التهاب الشغاف؟",
+        question: "A monitoring priority in endocarditis is:",
+        questionAr: "أولوية المراقبة في التهاب الشغاف هي:",
         options: [
           "Hair growth",
           "Signs of heart failure",
@@ -1753,8 +1753,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-010-10",
-        question: "Which finding in endocarditis indicates the need for urgent surgery?",
-        questionAr: "أي موجودة في التهاب الشغاف تدل على الحاجة لجراحة عاجلة؟",
+        question: "Urgent surgery in endocarditis is indicated by:",
+        questionAr: "الجراحة العاجلة في التهاب الشغاف تُستدل بـ:",
         options: [
           "Mild fever",
           "Fatigue",
@@ -1820,8 +1820,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-011-02",
-        question: "Which is a typical sign of DVT?",
-        questionAr: "أي علامة نمطية للخثار الوريدي العميق؟",
+        question: "A typical sign of DVT is:",
+        questionAr: "من علامات الخثار الوريدي العميق النموذجية:",
         options: [
           "Unilateral calf swelling and tenderness",
           "Bilateral hand tremor",
@@ -1834,8 +1834,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-011-03",
-        question: "Which is a DVT prevention measure?",
-        questionAr: "أي إجراء من وسائل الوقاية من الخثار؟",
+        question: "A DVT prevention measure is:",
+        questionAr: "من إجراءات الوقاية من الخثار الوريدي العميق:",
         options: [
           "Bed rest",
           "Early mobilisation",
@@ -1848,8 +1848,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-011-04",
-        question: "Which action is contraindicated with a suspected DVT?",
-        questionAr: "أي إجراء ممنوع عند اشتباه خثار؟",
+        question: "With a suspected DVT, the contraindicated action is:",
+        questionAr: "مع اشتباه الخثار الوريدي العميق، الإجراء الممنوع هو:",
         options: [
           "Elevating the leg",
           "Calling the doctor",
@@ -1862,8 +1862,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-011-05",
-        question: "Which test confirms DVT?",
-        questionAr: "أي فحص يؤكد الخثار؟",
+        question: "DVT is confirmed by:",
+        questionAr: "يُؤكد الخثار الوريدي العميق بـ:",
         options: [
           "Chest X-ray",
           "ECG",
@@ -1904,8 +1904,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-011-08",
-        question: "Which symptom suggests pulmonary embolism in a DVT patient?",
-        questionAr: "أي عرض يوحي بالانصمام الرئوي عند مريض خثار؟",
+        question: "Pulmonary embolism in a DVT patient is suggested by:",
+        questionAr: "الانصمام الرئوي عند مريض خثار يوحي به:",
         options: [
           "Mild leg itch",
           "Constipation",
@@ -1960,8 +1960,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-011-12",
-        question: "Which patient is the highest risk for VTE?",
-        questionAr: "أي مريض الأعلى خطراً للانصمام الخثاري؟",
+        question: "The highest VTE risk is in the patient with:",
+        questionAr: "أعلى خطر للانصمام الوريدي عند مريض لديه:",
         options: [
           "Young active patient",
           "Short walk patient",
@@ -1999,8 +1999,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-012-02",
-        question: "Which symptom is typical of PE?",
-        questionAr: "أي عرض نمطي للانصمام الرئوي؟",
+        question: "The typical symptom of PE is:",
+        questionAr: "العرض النموذجي للانصمام الرئوي هو:",
         options: [
           "Gradual hearing loss",
           "Sudden breathlessness",
@@ -2013,8 +2013,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-012-03",
-        question: "Which test confirms PE in most patients?",
-        questionAr: "أي فحص يؤكد الانصمام الرئوي لدى معظم المرضى؟",
+        question: "PE is confirmed in most patients by:",
+        questionAr: "يُؤكد الانصمام الرئوي في معظم المرضى بـ:",
         options: [
           "Spirometry",
           "Skin test",
@@ -2041,8 +2041,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-012-05",
-        question: "Which sign suggests a massive PE?",
-        questionAr: "أي علامة توحي بانصمام رئوي ضخم؟",
+        question: "A massive PE is suggested by:",
+        questionAr: "الانصمام الرئوي الضخم يوحي به:",
         options: [
           "Hypotension with raised JVP",
           "Mild cough",
@@ -2069,8 +2069,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-012-07",
-        question: "Which drug treats massive PE with shock?",
-        questionAr: "أي دواء يعالج الانصمام الضخم مع الصدمة؟",
+        question: "Massive PE with shock is treated with:",
+        questionAr: "الانصمام الرئوي الضخم مع صدمة يُعالج بـ:",
         options: [
           "Paracetamol",
           "Metoprolol",
@@ -2164,8 +2164,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
     questions: [
       {
         id: "q-L08-013-01",
-        question: "Which medicine is a quick-relief inhaler for asthma?",
-        questionAr: "أي دواء بخاخ إسعافي سريع للربو؟",
+        question: "The quick-relief inhaler in asthma is:",
+        questionAr: "بخاخ الإسعاف السريع في الربو هو:",
         options: [
           "Beclometasone",
           "Salbutamol",
@@ -2178,8 +2178,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-013-02",
-        question: "Which inhaled drug controls inflammation long term?",
-        questionAr: "أي دواء استنشاقي يضبط الالتهاب على المدى الطويل؟",
+        question: "Long-term control of airway inflammation in asthma is achieved with:",
+        questionAr: "السيطرة طويلة الأمد على التهاب المجرى في الربو تتم بـ:",
         options: [
           "Salbutamol",
           "Ipratropium",
@@ -2248,8 +2248,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-013-07",
-        question: "Which finding is a life-threatening feature of acute asthma?",
-        questionAr: "أي موجودة تهدد الحياة في الربو الحاد؟",
+        question: "A life-threatening feature of acute asthma is:",
+        questionAr: "من سمات الربو الحاد المهددة للحياة:",
         options: [
           "Peak flow 80 per cent",
           "Speaking full sentences",
@@ -2357,8 +2357,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-014-02",
-        question: "Which test diagnoses COPD?",
-        questionAr: "أي فحص يشخص المرض الانسدادي المزمن؟",
+        question: "COPD is diagnosed by:",
+        questionAr: "يُشخص الانسداد الرئوي المزمن بـ:",
         options: [
           "Chest X-ray only",
           "ECG",
@@ -2483,8 +2483,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-014-11",
-        question: "Which blood gas suggests acute respiratory acidosis?",
-        questionAr: "أي غاز دم يوحي بالحماض التنفسي الحاد؟",
+        question: "Acute respiratory acidosis is shown by:",
+        questionAr: "الحماض التنفسي الحاد يظهر بـ:",
         options: [
           "pH 7.28 and PaCO2 8.5 kPa",
           "pH 7.40 and PaCO2 5 kPa",
@@ -2522,8 +2522,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
     questions: [
       {
         id: "q-L08-015-01",
-        question: "Which finding suggests a COPD exacerbation?",
-        questionAr: "أي موجودة توحي بنوبة مرض انسدادي؟",
+        question: "A COPD exacerbation is suggested by:",
+        questionAr: "النوبة الحادة في الانسداد الرئوي المزمن توحي بها:",
         options: [
           "Less cough",
           "Normal activity",
@@ -2813,8 +2813,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-016-09",
-        question: "Which sign suggests worsening pneumonia?",
-        questionAr: "أي علامة توحي بتفاقم الالتهاب الرئوي؟",
+        question: "Worsening pneumonia is suggested by:",
+        questionAr: "تدهور الالتهاب الرئوي يوحي به:",
         options: [
           "Rising respiratory rate and new confusion",
           "Improved appetite",
@@ -2894,8 +2894,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-017-02",
-        question: "Which room is required for suspected pulmonary TB?",
-        questionAr: "أي غرفة مطلوبة لاشتباه السل الرئوي؟",
+        question: "Suspected pulmonary TB requires:",
+        questionAr: "السل الرئوي المشتبه يتطلب:",
         options: [
           "Open ward",
           "Shared room",
@@ -3059,8 +3059,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
     questions: [
       {
         id: "q-L08-018-01",
-        question: "Which condition commonly causes a transudative effusion?",
-        questionAr: "أي حالة تسبب غالباً انصباباً رشحياً؟",
+        question: "A transudative effusion is commonly caused by:",
+        questionAr: "الرشح الجنبي المُنقّى يسببه عادة:",
         options: [
           "Pneumonia",
           "Lung cancer",
@@ -3445,8 +3445,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-020-03",
-        question: "Which test best evaluates gas exchange?",
-        questionAr: "أي فحص يقيم تبادل الغازات أفضل؟",
+        question: "Gas exchange is best evaluated by:",
+        questionAr: "تبادل الغازات يُقيَّم بأفضل شكل بـ:",
         options: [
           "Urinalysis",
           "ECG",
@@ -3557,8 +3557,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-020-11",
-        question: "Which indicates need for intubation?",
-        questionAr: "أي موجودة تدل على الحاجة للتنبيب؟",
+        question: "Intubation is indicated by:",
+        questionAr: "التنبيب يُستدل عليه بـ:",
         options: [
           "Mild breathlessness",
           "Normal gases",

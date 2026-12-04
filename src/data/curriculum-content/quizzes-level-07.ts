@@ -16,8 +16,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
     questions: [
       {
         id: "q-L07-001-01",
-        question: "Which macronutrient provides the most energy per gram?",
-        questionAr: "أي مغذٍّ كبير يوفر أكبر طاقة لكل غرام؟",
+        question: "The macronutrient providing the most energy per gram is:",
+        questionAr: "المغذي الكبير الذي يعطي أكبر طاقة لكل غرام هو:",
         options: [
           "Carbohydrate",
           "Fat",
@@ -30,8 +30,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-001-02",
-        question: "Which nutrient is the preferred fuel for the brain?",
-        questionAr: "ما المغذي الذي يفضله الدماغ كوقود؟",
+        question: "The preferred fuel for the brain is:",
+        questionAr: "الوقود المفضل للدماغ هو:",
         options: [
           "Saturated fat",
           "Albumin",
@@ -100,8 +100,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-001-07",
-        question: "Which meal swap best lowers a patient's saturated fat intake?",
-        questionAr: "أي استبدال وجبة يقلل الدهون المشبعة بأفضل شكل؟",
+        question: "The meal swap that best lowers saturated fat intake is:",
+        questionAr: "أفضل تبديل وجبة يخفض الدهون المشبعة هو:",
         options: [
           "Whole milk with cream",
           "Grilled fish with fried fish",
@@ -114,8 +114,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-001-08",
-        question: "Which patient most needs increased protein intake?",
-        questionAr: "أي مريض يحتاج أكثر إلى زيادة البروتين؟",
+        question: "Increased protein intake is needed most by:",
+        questionAr: "أشد من يحتاج زيادة البروتين هو:",
         options: [
           "A patient with a stage 3 pressure injury",
           "A healthy adult at rest",
@@ -195,8 +195,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
     questions: [
       {
         id: "q-L07-002-01",
-        question: "Which vitamin deficiency causes scurvy?",
-        questionAr: "نقص أي فيتامين يسبب الحفر (الإسقربوط)؟",
+        question: "Scurvy is caused by deficiency of:",
+        questionAr: "الإسقربوط يسببه نقص:",
         options: [
           "Vitamin A",
           "Vitamin K",
@@ -209,8 +209,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-002-02",
-        question: "Which mineral is essential for haemoglobin synthesis?",
-        questionAr: "أي معدن ضروري لتكوين الهيموغلوبين؟",
+        question: "The mineral essential for haemoglobin synthesis is:",
+        questionAr: "المعدن الضروري لتصنيع الهيموغلوبين هو:",
         options: [
           "Iodine",
           "Zinc",
@@ -223,8 +223,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-002-03",
-        question: "Which vitamin is needed for blood clotting?",
-        questionAr: "أي فيتامين يلزم لتخثر الدم؟",
+        question: "The vitamin needed for blood clotting is:",
+        questionAr: "الفيتامين اللازم لتخثر الدم هو:",
         options: [
           "Vitamin K",
           "Vitamin C",
@@ -307,8 +307,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-002-09",
-        question: "Which vitamin helps absorb calcium and strengthen bone?",
-        questionAr: "أي فيتامين يساعد على امتصاص الكالسيوم وتقوية العظام؟",
+        question: "The vitamin that helps absorb calcium and strengthen bone is:",
+        questionAr: "الفيتامين الذي يساعد على امتصاص الكالسيوم وتقوية العظم هو:",
         options: [
           "Vitamin K only",
           "Vitamin B6",
@@ -321,8 +321,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-002-10",
-        question: "Which patient is at greatest risk of vitamin toxicity from supplements?",
-        questionAr: "أي مريض أكثر عرضة لتسمم الفيتامينات من المكملات؟",
+        question: "Vitamin toxicity from supplements is most likely in:",
+        questionAr: "سمية الفيتامينات من المكملات أكثر احتمالاً عند:",
         options: [
           "One taking a standard vitamin C tablet",
           "One eating citrus fruit",
@@ -374,8 +374,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
     questions: [
       {
         id: "q-L07-003-01",
-        question: "Which finding is an early sign of undernutrition?",
-        questionAr: "أي نتيجة تعد علامة مبكرة لسوء التغذية؟",
+        question: "An early sign of undernutrition is:",
+        questionAr: "من العلامات المبكرة لسوء التغذية:",
         options: [
           "Increased appetite",
           "Rapid weight gain",
@@ -402,8 +402,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-003-03",
-        question: "Which tool is a validated malnutrition screening tool?",
-        questionAr: "أي أداة هي أداة موثقة لفرز سوء التغذية؟",
+        question: "A validated malnutrition screening tool is:",
+        questionAr: "أداة فرز سوء التغذية الموثقة هي:",
         options: [
           "Glasgow Coma Scale",
           "MUST",
@@ -430,8 +430,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-003-05",
-        question: "Which weight change should prompt urgent nutritional concern?",
-        questionAr: "أي تغير في الوزن يستدعي قلقاً تغذوياً عاجلاً؟",
+        question: "Urgent nutritional concern is prompted by a weight change of:",
+        questionAr: "تغير الوزن الذي يستدعي قلقاً تغذوياً عاجلاً هو:",
         options: [
           "Intentional loss of 1 kg in a month",
           "Stable weight over a year",
@@ -472,8 +472,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-003-08",
-        question: "Which physical finding most suggests poor nutrition?",
-        questionAr: "أي علامة جسدية تدل أكثر على سوء التغذية؟",
+        question: "The physical finding that most suggests poor nutrition is:",
+        questionAr: "الموجودة الجسدية الأكثر دلالة على سوء التغذية هي:",
         options: [
           "Warm moist skin",
           "Full capillary refill",
@@ -567,8 +567,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-004-02",
-        question: "Which BMI falls in the WHO normal range?",
-        questionAr: "أي مؤشر يقع في النطاق الطبيعي حسب WHO؟",
+        question: "The BMI within the WHO normal range is:",
+        questionAr: "مؤشر كتلة الجسم الواقع في مدى منظمة الصحة الطبيعي هو:",
         options: [
           "17.5",
           "22.0",
@@ -623,8 +623,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-004-06",
-        question: "Which patient is most likely to have a misleadingly high BMI?",
-        questionAr: "أي مريض مؤشر كتلته مضلل بالارتفاع على الأرجح؟",
+        question: "A misleadingly high BMI is most likely in:",
+        questionAr: "مؤشر كتلة الجسم المرتفع المضلل أكثر احتمالاً عند:",
         options: [
           "A frail older adult",
           "A muscular athlete",
@@ -651,8 +651,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-004-08",
-        question: "Which waist measurement indicates increased risk in a woman?",
-        questionAr: "أي قياس خصر يدل على زيادة الخطر عند امرأة؟",
+        question: "Increased risk in a woman is indicated by a waist of:",
+        questionAr: "زيادة الخطر عند المرأة يدل عليها محيط خصر:",
         options: [
           "Below 70 cm",
           "75 cm",
@@ -830,8 +830,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-005-08",
-        question: "Which step of MUST accounts for acute illness with no intake?",
-        questionAr: "أي خطوة في MUST تحتسب المرض الحاد مع انقطاع الغذاء؟",
+        question: "The MUST step that accounts for acute illness with no intake is:",
+        questionAr: "خطوة MUST التي تحسب المرض الحاد بلا مدخول هي:",
         options: [
           "Step 3",
           "Step 1",
@@ -925,8 +925,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-006-02",
-        question: "Which food is allowed on a clear liquid diet?",
-        questionAr: "أي طعام مسموح في الحمية السائلة الصافية؟",
+        question: "Allowed on a clear liquid diet:",
+        questionAr: "مسموح في الحمية السائلة الصافية:",
         options: [
           "Mashed potato",
           "Milkshake",
@@ -981,8 +981,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-006-06",
-        question: "Which position is best for a patient to eat safely?",
-        questionAr: "أي وضعية أفضل ليأكل المريض بأمان؟",
+        question: "The best position for a patient to eat safely is:",
+        questionAr: "أفضل وضع ليأكل المريض بأمان هو:",
         options: [
           "Flat in bed",
           "Side-lying with the head down",
@@ -995,8 +995,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-006-07",
-        question: "Which diet progression is typical after bowel surgery?",
-        questionAr: "أي تدرج غذائي نموذجي بعد جراحة الأمعاء؟",
+        question: "The typical diet progression after bowel surgery is:",
+        questionAr: "تدرج الحمية النموذجي بعد جراحة الأمعاء هو:",
         options: [
           "Clear liquids, then full liquids, then soft, then regular",
           "Regular, then clear liquids",
@@ -1023,8 +1023,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-006-09",
-        question: "Which documentation is most useful for diet monitoring?",
-        questionAr: "أي توثيق أكثر فائدة لمراقبة الحمية؟",
+        question: "The most useful documentation for diet monitoring is:",
+        questionAr: "أكثر توثيق مفيد لمراقبة الحمية هو:",
         options: [
           "Whether the tray was delivered on time",
           "The time the patient woke",
@@ -1090,8 +1090,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
     questions: [
       {
         id: "q-L07-007-01",
-        question: "Which food has the lowest effect on blood glucose?",
-        questionAr: "أي طعام له أقل تأثير على سكر الدم؟",
+        question: "The food with the lowest effect on blood glucose is:",
+        questionAr: "الطعام الأقل تأثيراً على سكر الدم هو:",
         options: [
           "White bread",
           "Fruit juice",
@@ -1202,8 +1202,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-007-09",
-        question: "Which breakfast choice is best for glucose control?",
-        questionAr: "أي فطور أفضل لضبط السكر؟",
+        question: "The best breakfast choice for glucose control is:",
+        questionAr: "أفضل اختيار فطور لضبط السكر هو:",
         options: [
           "Sweet pastry",
           "Sugary cereal",
@@ -1269,8 +1269,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
     questions: [
       {
         id: "q-L07-008-01",
-        question: "Which food is highest in sodium?",
-        questionAr: "أي طعام الأعلى في الصوديوم؟",
+        question: "The food highest in sodium is:",
+        questionAr: "الطعام الأعلى صوديوم هو:",
         options: [
           "Canned soup",
           "Fresh apple",
@@ -1339,8 +1339,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-008-06",
-        question: "Which daily weight change should a heart failure patient report?",
-        questionAr: "أي تغير في الوزن اليومي يجب أن يبلغ عنه مريض قصور القلب؟",
+        question: "The daily weight change a heart failure patient should report is:",
+        questionAr: "تغير الوزن اليومي الذي يجب أن يبلغ عنه مريض فشل القلب هو:",
         options: [
           "Loss of 100 g",
           "Gain of more than 1 kg in one day",
@@ -1353,8 +1353,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-008-07",
-        question: "Which meal is lowest in sodium?",
-        questionAr: "أي وجبة الأقل صوديوماً؟",
+        question: "The meal lowest in sodium is:",
+        questionAr: "الوجبة الأقل صوديوم هي:",
         options: [
           "Ham sandwich",
           "Instant noodles",
@@ -1381,8 +1381,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-008-09",
-        question: "Which label value indicates a high-sodium food?",
-        questionAr: "أي قيمة في البطاقة تدل على طعام عالي الصوديوم؟",
+        question: "A high-sodium food is indicated by a label value of:",
+        questionAr: "الطعام عالي الصوديوم يدل عليه ملصق بقيمة:",
         options: [
           "700 mg per 100 g",
           "50 mg per 100 g",
@@ -1448,8 +1448,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
     questions: [
       {
         id: "q-L07-009-01",
-        question: "Which food is high in potassium?",
-        questionAr: "أي طعام غني بالبوتاسيوم؟",
+        question: "A food high in potassium is:",
+        questionAr: "من الأطعمة الغنية بالبوتاسيوم:",
         options: [
           "Apple",
           "Banana",
@@ -1476,8 +1476,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-009-03",
-        question: "Which food is high in phosphate?",
-        questionAr: "أي طعام غني بالفوسفات؟",
+        question: "A food high in phosphate is:",
+        questionAr: "من الأطعمة الغنية بالفوسفات:",
         options: [
           "Apple juice",
           "Rice",
@@ -1490,8 +1490,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-009-04",
-        question: "Which sign suggests fluid overload in a renal patient?",
-        questionAr: "أي علامة توحي بالحمل السائلي عند مريض الكلى؟",
+        question: "Fluid overload in a renal patient is suggested by:",
+        questionAr: "فرط السوائل عند مريض كلوي يوحي به:",
         options: [
           "Rapid weight gain with oedema",
           "Weight loss",
@@ -1546,8 +1546,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-009-08",
-        question: "Which ECG change is associated with hyperkalaemia?",
-        questionAr: "أي تغير في تخطيط القلب يرتبط بفرط البوتاسيوم؟",
+        question: "The ECG change associated with hyperkalaemia is:",
+        questionAr: "تغير التخطيط المرتبط بفرط البوتاسيوم هو:",
         options: [
           "Tall peaked T waves",
           "U waves",
@@ -1627,8 +1627,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
     questions: [
       {
         id: "q-L07-010-01",
-        question: "Which fat type most raises LDL cholesterol?",
-        questionAr: "أي نوع دهون يرفع LDL أكثر؟",
+        question: "The fat type that most raises LDL cholesterol is:",
+        questionAr: "نوع الدهون الأكثر رفعاً لكوليسترول LDL هو:",
         options: [
           "Omega-3 from fish",
           "Olive oil",
@@ -1641,8 +1641,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-010-02",
-        question: "Which cooking method is best on a low-fat diet?",
-        questionAr: "أي طريقة طهي هي الأفضل في حمية قليلة الدهون؟",
+        question: "The best cooking method on a low-fat diet is:",
+        questionAr: "أفضل طريقة طهي في الحمية قليلة الدهون هي:",
         options: [
           "Deep frying",
           "Frying in butter",
@@ -1655,8 +1655,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-010-03",
-        question: "Which food is a good source of omega-3 fats?",
-        questionAr: "أي طعام مصدر جيد لأوميغا 3؟",
+        question: "A good source of omega-3 fats is:",
+        questionAr: "من المصادر الجيدة لأوميغا 3:",
         options: [
           "Salmon",
           "Bacon",
@@ -1711,8 +1711,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-010-07",
-        question: "Which breakfast best fits a low-saturated-fat diet?",
-        questionAr: "أي فطور يناسب حمية قليلة الدهون المشبعة؟",
+        question: "The breakfast that best fits a low-saturated-fat diet is:",
+        questionAr: "الفطور الأنسب لحمية قليلة الدهون المشبعة هو:",
         options: [
           "Oatmeal with fruit",
           "Bacon and eggs fried in butter",
@@ -1725,8 +1725,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-010-08",
-        question: "Which lab result is the target of dietary fat changes in heart disease?",
-        questionAr: "أي نتيجة مخبرية تستهدفها تعديلات الدهون في أمراض القلب؟",
+        question: "The lab result targeted by dietary fat changes in heart disease is:",
+        questionAr: "التحليل الذي تستهدفه تغييرات دهون الغذاء في أمراض القلب هو:",
         options: [
           "Serum sodium",
           "LDL cholesterol",
@@ -1806,8 +1806,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
     questions: [
       {
         id: "q-L07-011-01",
-        question: "Which nutrient is most important for collagen formation and wound healing?",
-        questionAr: "أي مغذٍّ أهم لتكوين الكولاجين والتئام الجروح؟",
+        question: "The nutrient most important for collagen formation and wound healing is:",
+        questionAr: "المغذي الأهم لتصنيع الكولاجين والتئام الجرح هو:",
         options: [
           "Vitamin K",
           "Calcium alone",
@@ -1820,8 +1820,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-011-02",
-        question: "Which food is a good protein source?",
-        questionAr: "أي طعام مصدر جيد للبروتين؟",
+        question: "A good protein source is:",
+        questionAr: "من المصادر الجيدة للبروتين:",
         options: [
           "Eggs",
           "Soda",
@@ -1848,8 +1848,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-011-04",
-        question: "Which is a food fortification method?",
-        questionAr: "أي طريقة هي إثراء للطعام؟",
+        question: "A food fortification method is:",
+        questionAr: "من طرق تدعيم الطعام:",
         options: [
           "Adding water to soup",
           "Removing butter",
@@ -1904,8 +1904,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-011-08",
-        question: "Which mineral supports wound healing and immunity?",
-        questionAr: "أي معدن يدعم التئام الجروح والمناعة؟",
+        question: "The mineral that supports wound healing and immunity is:",
+        questionAr: "المعدن الداعم للتئام الجرح والمناعة هو:",
         options: [
           "Iodine",
           "Potassium",
@@ -1985,8 +1985,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
     questions: [
       {
         id: "q-L07-012-01",
-        question: "Which vitamin helps prevent neural tube defects?",
-        questionAr: "أي فيتامين يساعد على منع عيوب الأنبوب العصبي؟",
+        question: "The vitamin that helps prevent neural tube defects is:",
+        questionAr: "الفيتامين الذي يساعد على منع عيوب الأنبوب العصبي هو:",
         options: [
           "Folic acid",
           "Vitamin C",
@@ -1999,8 +1999,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-012-02",
-        question: "Which food should a pregnant woman avoid?",
-        questionAr: "أي طعام يجب أن تتجنبه الحامل؟",
+        question: "A food a pregnant woman should avoid is:",
+        questionAr: "من الأطعمة التي يجب أن تتجنبها الحامل:",
         options: [
           "Cooked chicken",
           "Unpasteurised soft cheese",
@@ -2055,8 +2055,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L07-012-06",
-        question: "Which fish should a pregnant woman limit due to mercury?",
-        questionAr: "أي سمك يجب أن تحد منه الحامل بسبب الزئبق؟",
+        question: "The fish a pregnant woman should limit because of mercury is:",
+        questionAr: "السمك الذي يجب أن تحد الحامل من تناوله بسبب الزئبق هو:",
         options: [
           "Sardines",
           "Swordfish",

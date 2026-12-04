@@ -16,8 +16,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
     questions: [
       {
         id: "q-L09-001-01",
-        question: "Which organism is a main cause of peptic ulcer?",
-        questionAr: "أي كائن سبب رئيسي للقرحة الهضمية؟",
+        question: "A main cause of peptic ulcer is:",
+        questionAr: "من الأسباب الرئيسية لقرحة المعدة:",
         options: [
           "Escherichia coli",
           "Helicobacter pylori",
@@ -30,8 +30,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-001-02",
-        question: "Which medicine class is commonly prescribed to reduce acid?",
-        questionAr: "أي صنف دوائي يُوصف لتقليل الحمض؟",
+        question: "The medicine class commonly prescribed to reduce acid is:",
+        questionAr: "الصنف الدوائي الشائع لخفض الحمض هو:",
         options: [
           "Diuretic",
           "Beta blocker",
@@ -44,8 +44,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-001-03",
-        question: "Which stool finding suggests upper GI bleeding?",
-        questionAr: "أي موجودة براز توحي بنزف هضمي علوي؟",
+        question: "Upper GI bleeding is suggested by a stool that is:",
+        questionAr: "النزف الهضمي العلوي يوحي به براز:",
         options: [
           "Green stool",
           "Pale stool only",
@@ -58,8 +58,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-001-04",
-        question: "Which habit should the patient avoid?",
-        questionAr: "أي عادة يجب على المريض تجنبها؟",
+        question: "The habit the patient should avoid is:",
+        questionAr: "العادة التي يجب أن يتجنبها المريض هي:",
         options: [
           "Smoking and NSAIDs",
           "Regular meals",
@@ -128,8 +128,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-001-09",
-        question: "Which teaching is correct about antacids?",
-        questionAr: "أي تثقيف صحيح عن مضادات الحموضة؟",
+        question: "Correct teaching about antacids is:",
+        questionAr: "التعليم الصحيح عن مضادات الحموضة هو:",
         options: [
           "Take them with all medicines",
           "Separate them from other medicines",
@@ -223,8 +223,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-002-03",
-        question: "Which access is needed in major GI bleeding?",
-        questionAr: "أي وصول مطلوب في نزف هضمي كبير؟",
+        question: "Major GI bleeding requires:",
+        questionAr: "النزف الهضمي الكبير يتطلب:",
         options: [
           "Two large-bore IV cannulae",
           "One small cannula",
@@ -251,8 +251,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-002-05",
-        question: "Which drug is used in variceal bleeding?",
-        questionAr: "أي دواء يُستخدم في نزف الدوالي؟",
+        question: "Variceal bleeding is treated with:",
+        questionAr: "نزف الدوالي يُعالج بـ:",
         options: [
           "Furosemide",
           "Digoxin",
@@ -265,8 +265,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-002-06",
-        question: "Which vital sign trend suggests rebleeding?",
-        questionAr: "أي اتجاه علامة حيوية يوحي بإعادة النزف؟",
+        question: "Rebleeding is suggested by a trend of:",
+        questionAr: "إعادة النزف يوحي به اتجاه:",
         options: [
           "Falling pulse",
           "Rising BP",
@@ -402,8 +402,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-003-03",
-        question: "Which dietary advice helps haemorrhoids?",
-        questionAr: "أي نصيحة غذائية تساعد البواسير؟",
+        question: "Dietary advice that helps haemorrhoids is:",
+        questionAr: "النصيحة الغذائية المفيدة للبواسير هي:",
         options: [
           "Low fibre",
           "High fibre and fluids",
@@ -416,8 +416,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-003-04",
-        question: "Which first assessment is essential in significant bleeding?",
-        questionAr: "أي تقييم أول ضروري في نزف مهم؟",
+        question: "In significant bleeding, the essential first assessment is:",
+        questionAr: "في النزف الكبير، التقييم الأول الضروري هو:",
         options: [
           "Height",
           "Hair colour",
@@ -430,8 +430,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-003-05",
-        question: "Which investigation visualises the colon directly?",
-        questionAr: "أي فحص يرى القولون مباشرة؟",
+        question: "The investigation that visualises the colon directly is:",
+        questionAr: "الفحص الذي يرى القولون مباشرة هو:",
         options: [
           "Chest X-ray",
           "ECG",
@@ -458,8 +458,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-003-07",
-        question: "Which medicine should be reviewed in lower GI bleeding?",
-        questionAr: "أي دواء يُراجع في النزف السفلي؟",
+        question: "In lower GI bleeding, the medicine to review is:",
+        questionAr: "في النزف الهضمي السفلي، الدواء الذي يُراجع هو:",
         options: [
           "Vitamin",
           "Anticoagulant",
@@ -486,8 +486,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-003-09",
-        question: "Which symptom is a red flag for colorectal cancer?",
-        questionAr: "أي عرض إشارة حمراء لسرطان القولون؟",
+        question: "A red flag for colorectal cancer is:",
+        questionAr: "من علامات الإنذار لسرطان القولون والمستقيم:",
         options: [
           "Mild cough",
           "Headache",
@@ -528,8 +528,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-003-12",
-        question: "Which finding in a 70-year-old on aspirin with maroon stool is most urgent?",
-        questionAr: "أي موجودة عند مسن على أسبرين وبراز كستنائي الأكثر إلحاحاً؟",
+        question: "In a 70-year-old on aspirin with maroon stool, the most urgent finding is:",
+        questionAr: "لمريض 70 عاماً على الأسبرين ببراز عنابي، أكثر موجودة عاجلة هي:",
         options: [
           "Normal appetite",
           "Mild itch",
@@ -553,8 +553,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
     questions: [
       {
         id: "q-L09-004-01",
-        question: "Which advice helps GERD?",
-        questionAr: "أي نصيحة تساعد في الارتجاع؟",
+        question: "Advice that helps GERD is:",
+        questionAr: "النصيحة المفيدة لارتجاع المريء هي:",
         options: [
           "Raise the head of the bed",
           "Lie flat after meals",
@@ -567,8 +567,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-004-02",
-        question: "Which is a classic GERD symptom?",
-        questionAr: "أي عرض كلاسيكي للارتجاع؟",
+        question: "A classic GERD symptom is:",
+        questionAr: "العرض الكلاسيكي لارتجاع المريء هو:",
         options: [
           "Rash",
           "Heartburn",
@@ -581,8 +581,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-004-03",
-        question: "Which medicine reduces gastric acid secretion?",
-        questionAr: "أي دواء يقلل إفراز حمض المعدة؟",
+        question: "Gastric acid secretion is reduced by:",
+        questionAr: "إفراز حمض المعدة يُخفض بـ:",
         options: [
           "Furosemide",
           "Warfarin",
@@ -595,8 +595,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-004-04",
-        question: "Which drug irritates the gastric mucosa?",
-        questionAr: "أي دواء يهيج مخاطية المعدة؟",
+        question: "The drug that irritates the gastric mucosa is:",
+        questionAr: "الدواء الذي يهيج مخاطية المعدة هو:",
         options: [
           "Paracetamol",
           "Levothyroxine",
@@ -609,8 +609,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-004-05",
-        question: "Which symptom is an alarm feature requiring investigation?",
-        questionAr: "أي عرض علامة إنذار تتطلب فحصاً؟",
+        question: "An alarm feature requiring investigation is:",
+        questionAr: "من علامات الإنذار التي تستدعي استقصاءً:",
         options: [
           "Difficulty swallowing and weight loss",
           "Mild heartburn",
@@ -665,8 +665,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-004-09",
-        question: "Which medicine can worsen reflux?",
-        questionAr: "أي دواء قد يفاقم الارتجاع؟",
+        question: "Reflux can be worsened by:",
+        questionAr: "قد يتفاقم الارتجاع بـ:",
         options: [
           "Calcium channel blocker",
           "Antacid",
@@ -707,8 +707,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-004-12",
-        question: "Which patient is most at risk of gastritis?",
-        questionAr: "أي مريض أكثر عرضة لالتهاب المعدة؟",
+        question: "The patient most at risk of gastritis is:",
+        questionAr: "المريض الأكثر عرضة لالتهاب المعدة هو:",
         options: [
           "Healthy teenager",
           "Light sleeper",
@@ -746,8 +746,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-005-02",
-        question: "Which lifestyle factor worsens Crohn disease?",
-        questionAr: "أي عامل نمط حياة يفاقم كرون؟",
+        question: "The lifestyle factor that worsens Crohn disease is:",
+        questionAr: "العامل الحياتي الذي يفاقم داء كرون هو:",
         options: [
           "Walking",
           "Sleep",
@@ -774,8 +774,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-005-04",
-        question: "Which test shows intestinal inflammation in stool?",
-        questionAr: "أي فحص يظهر التهاب الأمعاء في البراز؟",
+        question: "Intestinal inflammation is shown in stool by:",
+        questionAr: "التهاب الأمعاء يظهر في البراز بـ:",
         options: [
           "Faecal calprotectin",
           "Urine dipstick",
@@ -788,8 +788,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-005-05",
-        question: "Which complication is more typical of Crohn than ulcerative colitis?",
-        questionAr: "أي مضاعفة أشيع في كرون منها في التهاب القولون التقرحي؟",
+        question: "The complication more typical of Crohn than ulcerative colitis is:",
+        questionAr: "المضاعفة الأكثر تميزاً لكرون عن التهاب القولون التقرحي هي:",
         options: [
           "Toxic megacolon only",
           "Fistulae",
@@ -802,8 +802,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-005-06",
-        question: "Which vitamin deficiency is linked to terminal ileal disease?",
-        questionAr: "أي نقص فيتامين يرتبط بمرض اللفائفي الانتهائي؟",
+        question: "Terminal ileal disease is linked to deficiency of:",
+        questionAr: "مرض اللفائفي النهائي يرتبط بنقص:",
         options: [
           "Vitamin C",
           "Vitamin K only",
@@ -816,8 +816,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-005-07",
-        question: "Which medicine is a biologic used in Crohn disease?",
-        questionAr: "أي دواء حيوي يُستخدم في كرون؟",
+        question: "A biologic used in Crohn disease is:",
+        questionAr: "من الأدوية البيولوجية المستخدمة في كرون:",
         options: [
           "Paracetamol",
           "Omeprazole",
@@ -967,8 +967,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-006-05",
-        question: "Which sign suggests toxic megacolon?",
-        questionAr: "أي علامة توحي بالتوسع السمي؟",
+        question: "Toxic megacolon is suggested by:",
+        questionAr: "التضخم القولوني السمي يوحي به:",
         options: [
           "Hunger",
           "Mild itch",
@@ -981,8 +981,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-006-06",
-        question: "Which medicines are avoided in acute severe colitis?",
-        questionAr: "أي أدوية تُتجنب في الالتهاب الحاد الشديد؟",
+        question: "Avoided in acute severe colitis:",
+        questionAr: "يُتجنب في التهاب القولون الحاد الشديد:",
         options: [
           "IV steroids",
           "Fluids",
@@ -1009,8 +1009,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-006-08",
-        question: "Which electrolyte is commonly replaced in severe diarrhoea?",
-        questionAr: "أي شاردة تُعوض غالباً في الإسهال الشديد؟",
+        question: "The electrolyte commonly replaced in severe diarrhoea is:",
+        questionAr: "الشاردة التي تُعوض عادة في الإسهال الشديد هي:",
         options: [
           "Iron",
           "Potassium",
@@ -1023,8 +1023,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-006-09",
-        question: "Which surgery may cure ulcerative colitis?",
-        questionAr: "أي جراحة قد تشفي التهاب القولون التقرحي؟",
+        question: "Surgery that may cure ulcerative colitis is:",
+        questionAr: "الجراحة التي قد تشفي التهاب القولون التقرحي هي:",
         options: [
           "Appendectomy",
           "Cholecystectomy",
@@ -1160,8 +1160,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-007-06",
-        question: "Which sign suggests strangulation?",
-        questionAr: "أي علامة توحي بالاختناق؟",
+        question: "Strangulation is suggested by:",
+        questionAr: "الاختناق يوحي به:",
         options: [
           "Constant severe pain, fever and tachycardia",
           "Mild cramps",
@@ -1202,8 +1202,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L09-007-09",
-        question: "Which imaging is first-line for suspected obstruction?",
-        questionAr: "أي تصوير هو الأول لانسداد مشتبه؟",
+        question: "First-line imaging for suspected obstruction is:",
+        questionAr: "التصوير الأول لانسداد مشتبه هو:",
         options: [
           "Chest X-ray only",
           "ECG",

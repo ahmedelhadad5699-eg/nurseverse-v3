@@ -16,8 +16,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
     questions: [
       {
         id: "q-L10-001-01",
-        question: "Which structure is the usual site of fertilisation?",
-        questionAr: "أي تركيب هو الموضع المعتاد للإلقاح؟",
+        question: "The usual site of fertilisation is:",
+        questionAr: "الموضع المعتاد للإخصاب هو:",
         options: [
           "Uterus",
           "Fallopian tube",
@@ -30,8 +30,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L10-001-02",
-        question: "Which hormone is secreted by the ovary?",
-        questionAr: "أي هرمون يفرزه المبيض؟",
+        question: "The hormone secreted by the ovary is:",
+        questionAr: "الهرمون الذي يفرزه المبيض هو:",
         options: [
           "Insulin",
           "Thyroxine",
@@ -72,8 +72,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L10-001-05",
-        question: "Which ligament supports the uterus?",
-        questionAr: "أي رباط يدعم الرحم؟",
+        question: "The ligament that supports the uterus is:",
+        questionAr: "الرباط الذي يدعم الرحم هو:",
         options: [
           "Inguinal ligament",
           "Cardinal ligament",
@@ -114,8 +114,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L10-001-08",
-        question: "Which structure lies anterior to the uterus?",
-        questionAr: "أي تركيب يقع أمام الرحم؟",
+        question: "The structure lying anterior to the uterus is:",
+        questionAr: "البنية الواقعة أمام الرحم هي:",
         options: [
           "Bladder",
           "Rectum",
@@ -195,8 +195,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
     questions: [
       {
         id: "q-L10-002-01",
-        question: "Which hormone triggers ovulation?",
-        questionAr: "أي هرمون يحرض الإباضة؟",
+        question: "Ovulation is triggered by:",
+        questionAr: "الإباضة تُحفز بـ:",
         options: [
           "FSH",
           "Progesterone",
@@ -251,8 +251,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L10-002-05",
-        question: "Which phase follows ovulation?",
-        questionAr: "أي طور يتبع الإباضة؟",
+        question: "The phase that follows ovulation is:",
+        questionAr: "الطور الذي يلي الإباضة هو:",
         options: [
           "Follicular phase",
           "Menstrual phase",
@@ -293,8 +293,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L10-002-08",
-        question: "Which hormone comes from the hypothalamus?",
-        questionAr: "أي هرمون يأتي من الوطاء؟",
+        question: "The hormone that comes from the hypothalamus is:",
+        questionAr: "الهرمون الذي يأتي من تحت المهاد هو:",
         options: [
           "FSH",
           "GnRH",
@@ -444,8 +444,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L10-003-06",
-        question: "Which cause of amenorrhoea raises prolactin?",
-        questionAr: "أي سبب لانقطاع الطمث يرفع البرولاكتين؟",
+        question: "The cause of amenorrhoea that raises prolactin is:",
+        questionAr: "سبب انقطاع الطمث الذي يرفع البرولاكتين هو:",
         options: [
           "Prolactinoma",
           "Menopause",
