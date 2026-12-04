@@ -25,3 +25,20 @@ describe('lesson order', () => {
     }
   });
 });
+
+describe('older lessons sit in their topic level', () => {
+  const lv = (id: string) => ALL_LESSONS.find((l) => l.id === id)?.level;
+  it('moved out of Level 5', () => {
+    expect(['ob-01', 'ob-02'].map(lv)).toEqual([10, 10]);
+    expect(['peds-01', 'peds-02'].map(lv)).toEqual([11, 11]);
+    expect(['mh-01', 'mh-02'].map(lv)).toEqual([12, 12]);
+    expect(['comm-01', 'comm-02'].map(lv)).toEqual([13, 13]);
+    expect(['crit-01', 'crit-02', 'crit-03', 'icu-01', 'icu-02', 'emerg-01', 'emerg-02'].map(lv)).toEqual([14, 14, 14, 14, 14, 14, 14]);
+    expect(ALL_LESSONS.filter((l) => l.level === 5).length).toBe(45);
+    expect(ALL_LESSONS.find((l) => l.id === 'pharm-01')?.levelName).toBe('Fundamentals of Nursing Practice');
+  });
+  it('keeps the two shock lessons adjacent', () => {
+    const a = ALL_LESSONS.findIndex((l) => l.id === 'crit-01');
+    expect(ALL_LESSONS[a + 1].id).toBe('emerg-02');
+  });
+});

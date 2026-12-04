@@ -1,3 +1,5 @@
+import { fixLessonLevels, fixQuizLevels } from './levelFix';
+import { CURRICULUM_LEVELS } from './curriculum/levels';
 import { orderLessons, buildLessonNumbers } from './lessonOrder';
 // NurseVerse V3 — unified content catalog.
 //
@@ -43,7 +45,7 @@ import { LEVEL_03_QUIZZES } from './curriculum-content/level-03';
 import { LEVEL_01_EXT_CONTENT } from './curriculum-content/level-01-ext';
 import { LEVEL_01_EXT_QUIZZES } from './curriculum-content/level-01-ext';
 
-export const ALL_LESSONS = orderLessons([
+export const ALL_LESSONS = orderLessons(fixLessonLevels([
   ...LESSONS,
   ...LEVEL_01_CONTENT_WAVE1,
   ...LEVEL_01_EXT_CONTENT,
@@ -65,11 +67,11 @@ export const ALL_LESSONS = orderLessons([
   ...LEVEL_06_CONTENT,
   ...LEVEL_03_CONTENT,
   ...SPECIALTY_TRACKS.flatMap((track) => track.lessons),
-]);
+], (n) => CURRICULUM_LEVELS.find((x) => x.number === n)?.title));
 
 export const LESSON_NUMBER = buildLessonNumbers(ALL_LESSONS);
 
-export const ALL_QUIZ_SETS = [
+export const ALL_QUIZ_SETS = fixQuizLevels([
   ...QUIZ_SETS,
   ...LEVEL_01_QUIZZES_WAVE1,
   ...LEVEL_07_QUIZZES,
@@ -91,7 +93,7 @@ export const ALL_QUIZ_SETS = [
   ...LEVEL_03_QUIZZES,
   ...LEVEL_01_EXT_QUIZZES,
   ...SPECIALTY_TRACKS.flatMap((track) => track.quizSets),
-];
+]);
 
 export const ALL_DECKS = [
   ...FLASHCARD_DECKS,

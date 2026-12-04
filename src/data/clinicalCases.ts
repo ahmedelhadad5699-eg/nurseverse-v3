@@ -86,7 +86,7 @@ export const CLINICAL_CASES: ClinicalCase[] = [
     id: 'dka',
     title: 'Diabetic Ketoacidosis — Moderate DKA',
     titleAr: 'الحماض الكيتوني السكري — DKA متوسط الشدة',
-    level: 5,
+    level: 14,
     specialty: 'Endocrine & Metabolic',
     specialtyAr: 'الغدد الصماء والأيض',
     summary:
@@ -497,7 +497,7 @@ export const CLINICAL_CASES: ClinicalCase[] = [
     id: 'stroke',
     title: 'Stroke Assessment — Ischemic Stroke',
     titleAr: 'تقييم السكتة — السكتة الإقفارية',
-    level: 5,
+    level: 14,
     specialty: 'Neurology',
     specialtyAr: 'الأعصاب',
     summary:
@@ -592,7 +592,7 @@ export const CLINICAL_CASES: ClinicalCase[] = [
     id: 'hypoglycemia',
     title: 'Hypoglycemia — Whipple’s Triad',
     titleAr: 'نقص سكر الدم — ثالوث ويبل',
-    level: 5,
+    level: 14,
     specialty: 'Endocrine & Metabolic',
     specialtyAr: 'الغدد الصماء والأيض',
     summary:
