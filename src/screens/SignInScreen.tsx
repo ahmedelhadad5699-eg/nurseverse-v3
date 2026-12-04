@@ -1,39 +1,32 @@
 import React, { useState } from 'react';
-import { Text, TextInput, TouchableOpacity, View } from 'react-native';
+import { Pressable, ScrollView, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import type { AuthNavigation } from '../navigation/authRoutes';
 import { COLORS } from '../theme';
-import DesignCanvas, { Box, useDesign, BrandLogo } from '../components/DesignCanvas';
 import { useProfileOptional } from '../state/ProfileContext';
 import { FACEBOOK_LIVE, isBackendConfigured, SOCIAL_PROVIDERS_LIVE } from '../backend/config';
 import { socialSignIn, PROVIDER_LABEL, type SocialProvider } from '../backend/socialAuth';
+import { CTA, Glass, Input, Logo, Screen, UI } from '../ui/kit2';
 
 interface SignInScreenProps {
   navigation?: AuthNavigation;
 }
 
 /**
- * Welcome Back / Sign In — laid out 1:1 on the owner's design_21 image
- * (738 x 1600). The background is the design artwork with the live UI
- * erased; every element below sits at its design coordinates.
+ * Welcome Back / Sign In in the v5 design language. Behavior unchanged:
  *
- * LOCAL-ONLY TRUTH (named differences vs the design):
+ * LOCAL-ONLY TRUTH (named differences vs a server-backed app):
  * - Sign-in matches the name, email or student ID and the local PIN
  *   stored on this device. Nothing is checked against a server.
  * - "Forgot password?" has no server reset; it explains local recovery.
- * - The Google and Facebook rows run a real OAuth sign-in (the provider's page
- *   opens in the phone's browser and returns through `nurseverse://oauth`).
- *   Until the app's OAuth clients exist they keep the "Unavailable" pill and
+ * - The Google and Facebook rows run a real OAuth sign-in when the
+ *   backend is configured; until then they keep the honest pill and
  *   tapping one says so plainly instead of pretending to work.
- * - A social sign-in that has no local profile yet creates one from the name
- *   and email the provider shared, with the learner role; the role can be
- *   changed in Settings.
+ * - A social sign-in that has no local profile yet creates one from the
+ *   name and email the provider shared, with the learner role.
  * - Footer reads "Private · Local only · No cloud".
  */
-const CYAN = '#18E4F4';
-
-function Inner({ navigation }: SignInScreenProps) {
-  const { u } = useDesign();
+export default function SignInScreen({ navigation }: SignInScreenProps) {
   const { profile, signIn, createProfile } = useProfileOptional();
   const [identifier, setIdentifier] = useState('');
   const [pin, setPin] = useState('');
@@ -49,9 +42,7 @@ function Inner({ navigation }: SignInScreenProps) {
 
   const handleSocial = async (provider: SocialProvider) => {
     if (!providerReady(provider)) {
-      setError(
-        `${PROVIDER_LABEL[provider]} sign-in is not live yet. Everything you learn stays on this device.`,
-      );
+      setError(`${PROVIDER_LABEL[provider]} sign-in is not live yet. Everything you learn stays on this device.`);
       return;
     }
     setBusyProvider(provider);
@@ -89,240 +80,159 @@ function Inner({ navigation }: SignInScreenProps) {
     }
   };
 
-  const fieldStyle = {
-    flexDirection: 'row' as const,
-    alignItems: 'center' as const,
-    borderWidth: Math.max(1, u(2)),
-    borderColor: 'rgba(0,200,230,0.55)',
-    borderRadius: u(26),
-    backgroundColor: 'rgba(6,24,44,0.55)',
-    paddingLeft: u(26),
-    paddingRight: u(24),
-    height: u(73),
-  };
-  const inputStyle = {
-    flex: 1,
-    color: '#E8F4FF',
-    fontSize: u(22),
-    marginLeft: u(32),
-    paddingVertical: 0,
-    outlineStyle: 'none',
-  } as never;
-
   return (
-    <>
-      <BrandLogo x={55} y={70} h={190} />
-      {/* Left hero copy */}
-      <Box x={55} y={286} w={260}>
-        <Text style={{ color: '#FFFFFF', fontSize: u(35), lineHeight: u(40) }}>Learn Today</Text>
-        <Text style={{ color: CYAN, fontSize: u(35), lineHeight: u(44) }}>Care Tomorrow</Text>
-      </Box>
-      <Box x={55} y={392} w={235}>
-        <Text style={{ color: '#D7E6F5', fontSize: u(19.5), lineHeight: u(24) }}>
-          Your global platform for nursing education and professional growth.
-        </Text>
-      </Box>
-      <Box x={55} y={483} w={66} h={3} style={{ backgroundColor: CYAN }} />
+    <Screen>
+      <ScrollView contentContainerStyle={{ flexGrow: 1, justifyContent: 'center', padding: 20, gap: 14 }} keyboardShouldPersistTaps="handled">
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+          <Logo h={54} />
+          <View style={{ flex: 1 }}>
+            <Text style={{ color: UI.text, fontSize: 18, fontWeight: '700' }}>
+              Learn Today <Text style={{ color: UI.cyan }}>Care Tomorrow</Text>
+            </Text>
+            <Text style={{ color: UI.muted, fontSize: 12.5, marginTop: 2 }}>
+              Your global platform for nursing education and professional growth.
+            </Text>
+          </View>
+        </View>
 
-      {/* Card heading */}
-      <Box x={85} y={648} w={560}>
-        <Text style={{ color: '#FFFFFF', fontSize: u(54), fontWeight: '800', lineHeight: u(62) }}>
-          Welcome <Text style={{ color: CYAN }}>Back</Text>
-        </Text>
-      </Box>
-      <Box x={85} y={715} w={560}>
-        {error ? (
-          <Text style={{ color: COLORS.danger, fontSize: u(21), fontWeight: '700', lineHeight: u(26) }}>
-            {error}
+        <Glass style={{ gap: 12 }}>
+          <Text style={{ color: UI.text, fontSize: 30, fontWeight: '800' }}>
+            Welcome <Text style={{ color: UI.cyan }}>Back</Text>
           </Text>
-        ) : (
-          <Text style={{ color: '#B9CCE3', fontSize: u(23), lineHeight: u(28) }}>
-            Sign in to continue your nursing journey.
-          </Text>
-        )}
-      </Box>
+          {error ? (
+            <Text style={{ color: COLORS.danger, fontSize: 13.5, fontWeight: '700', lineHeight: 19 }}>{error}</Text>
+          ) : (
+            <Text style={{ color: UI.muted, fontSize: 14 }}>Sign in to continue your nursing journey.</Text>
+          )}
 
-      <>
-          {/* Email or University ID */}
-          <Box x={85} y={777} w={560} h={73}>
-            <View style={fieldStyle}>
-              <Ionicons name="mail-outline" size={u(36)} color={CYAN} />
-              <TextInput
-                style={inputStyle}
-                value={identifier}
-                onChangeText={(v) => {
-                  setIdentifier(v);
-                  setError(null);
-                }}
-                placeholder="Email or University ID"
-                placeholderTextColor="#8FA9C6"
-                autoCapitalize="none"
-                autoCorrect={false}
-                returnKeyType="next"
-              />
-            </View>
-          </Box>
-          {/* Password (local PIN) */}
-          <Box x={85} y={866} w={560} h={73}>
-            <View style={fieldStyle}>
-              <Ionicons name="lock-closed-outline" size={u(36)} color={CYAN} />
-              <TextInput
-                style={inputStyle}
-                value={pin}
-                onChangeText={(v) => {
-                  setPin(v);
-                  setError(null);
-                }}
-                placeholder="Password"
-                placeholderTextColor="#8FA9C6"
-                secureTextEntry={!showPin}
-                autoCapitalize="none"
-                autoCorrect={false}
-                returnKeyType="go"
-                onSubmitEditing={handleSignIn}
-              />
-              <TouchableOpacity
-                onPress={() => setShowPin((p) => !p)}
-                accessibilityLabel={showPin ? 'Hide PIN' : 'Show PIN'}
-              >
-                <Ionicons name={showPin ? 'eye-outline' : 'eye-off-outline'} size={u(36)} color="#C7D8EA" />
-              </TouchableOpacity>
-            </View>
-          </Box>
-          {/* Remember me / Forgot */}
-          <Box x={86} y={960} w={30} h={30}>
-            <TouchableOpacity
+          <Input
+            icon="mail-outline"
+            value={identifier}
+            onChangeText={(v) => {
+              setIdentifier(v);
+              setError(null);
+            }}
+            placeholder="Email or University ID"
+          />
+          <Input
+            icon="lock-closed-outline"
+            value={pin}
+            onChangeText={(v) => {
+              setPin(v);
+              setError(null);
+            }}
+            placeholder="Password"
+            secure={!showPin}
+            onSubmitEditing={handleSignIn}
+            right={
+              <Pressable onPress={() => setShowPin((p) => !p)} accessibilityLabel={showPin ? 'Hide PIN' : 'Show PIN'}>
+                <Ionicons name={showPin ? 'eye-outline' : 'eye-off-outline'} size={20} color={UI.muted} />
+              </Pressable>
+            }
+          />
+
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+            <Pressable
               onPress={() => setRememberMe((p) => !p)}
               accessibilityRole="checkbox"
               accessibilityState={{ checked: rememberMe }}
               style={{
-                width: u(30),
-                height: u(30),
-                borderRadius: u(7),
-                borderWidth: Math.max(1, u(2.5)),
-                borderColor: CYAN,
+                width: 22,
+                height: 22,
+                borderRadius: 6,
+                borderWidth: 2,
+                borderColor: UI.cyan,
                 alignItems: 'center',
                 justifyContent: 'center',
-                backgroundColor: rememberMe ? 'rgba(24,228,244,0.12)' : 'transparent',
+                backgroundColor: rememberMe ? 'rgba(0,229,255,0.14)' : 'transparent',
               }}
             >
-              {rememberMe ? <Ionicons name="checkmark" size={u(24)} color={CYAN} /> : null}
-            </TouchableOpacity>
-          </Box>
-          <Box x={133} y={962} w={200}>
-            <Text style={{ color: '#E8F4FF', fontSize: u(21) }}>Remember me</Text>
-          </Box>
-          <Box x={460} y={962} w={188}>
-            <TouchableOpacity onPress={() => setShowForgotHelp((p) => !p)}>
-              <Text style={{ color: CYAN, fontSize: u(21), textAlign: 'right' }}>Forgot password?</Text>
-            </TouchableOpacity>
-          </Box>
-          {/* Sign In button */}
-          <Box x={85} y={1021} w={560} h={80}>
-            <TouchableOpacity
-              onPress={handleSignIn}
-              style={{
-                flex: 1,
-                borderRadius: u(26),
-                backgroundColor: '#1CDDE6',
-                alignItems: 'center',
-                justifyContent: 'center',
-                flexDirection: 'row',
-                shadowColor: CYAN,
-                shadowOffset: { width: 0, height: 0 },
-                shadowOpacity: 0.55,
-                shadowRadius: u(16),
-              }}
-            >
-              <Text style={{ color: '#F4FEFF', fontSize: u(26), fontWeight: '600' }}>Sign In </Text>
-              <Ionicons name="arrow-forward" size={u(30)} color="#F4FEFF" />
-            </TouchableOpacity>
-          </Box>
-      </>
+              {rememberMe ? <Ionicons name="checkmark" size={15} color={UI.cyan} /> : null}
+            </Pressable>
+            <Text style={{ color: UI.text, fontSize: 13.5 }}>Remember me</Text>
+            <View style={{ flex: 1 }} />
+            <Pressable onPress={() => setShowForgotHelp((p) => !p)}>
+              <Text style={{ color: UI.cyan, fontSize: 13.5 }}>Forgot password?</Text>
+            </Pressable>
+          </View>
 
-      {showForgotHelp ? (
-        <Box x={85} y={1112} w={560}>
-          <Text style={{ color: COLORS.warning, fontSize: u(17), lineHeight: u(22) }}>
-            There is no server reset. The PIN lives only on this device. Delete the local profile in
-            Settings, then create a new one.
+          <CTA label="Sign In" trailing="arrow-forward" onPress={handleSignIn} />
+        </Glass>
+
+        {showForgotHelp ? (
+          <Text style={{ color: COLORS.warning, fontSize: 12.5, lineHeight: 17 }}>
+            There is no server reset. The PIN lives only on this device. Delete the local profile in Settings, then
+            create a new one.
           </Text>
-        </Box>
-      ) : (
-        <>
-          <Box x={85} y={1139} w={236} h={2} style={{ backgroundColor: 'rgba(120,170,220,0.4)' }} />
-          <Box x={325} y={1124} w={78}>
-            <Text style={{ color: '#D7E6F5', fontSize: u(21), textAlign: 'center' }}>OR</Text>
-          </Box>
-          <Box x={405} y={1139} w={240} h={2} style={{ backgroundColor: 'rgba(120,170,220,0.4)' }} />
-        </>
-      )}
+        ) : (
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+            <View style={{ flex: 1, height: 1, backgroundColor: 'rgba(120,170,220,0.4)' }} />
+            <Text style={{ color: UI.muted, fontSize: 13 }}>OR</Text>
+            <View style={{ flex: 1, height: 1, backgroundColor: 'rgba(120,170,220,0.4)' }} />
+          </View>
+        )}
 
-      {/* Social rows: real OAuth when configured, honest "Unavailable" until then */}
-      {[
-        { y: 1177, label: 'Continue with Facebook', icon: 'logo-facebook' as const, color: '#1877F2', provider: 'facebook' as SocialProvider },
-        { y: 1261, label: 'Continue with Google', icon: 'logo-google' as const, color: '#EA4335', provider: 'google' as SocialProvider },
-      ].map((row) => (
-        <Box key={row.label} x={85} y={row.y} w={560} h={68}>
-          <TouchableOpacity
+        {/* Social rows: real OAuth when configured, honest pill until then */}
+        {(
+          [
+            { label: 'Continue with Facebook', icon: 'logo-facebook' as const, color: '#1877F2', provider: 'facebook' as SocialProvider },
+            { label: 'Continue with Google', icon: 'logo-google' as const, color: '#EA4335', provider: 'google' as SocialProvider },
+          ]
+        ).map((row) => (
+          <Pressable
+            key={row.label}
             onPress={() => handleSocial(row.provider)}
             disabled={busyProvider !== null}
             accessibilityRole="button"
             accessibilityLabel={row.label}
-            style={[fieldStyle, { height: u(68), opacity: busyProvider && busyProvider !== row.provider ? 0.5 : 0.85 }]}
+            style={{
+              flexDirection: 'row',
+              alignItems: 'center',
+              gap: 12,
+              height: 54,
+              borderRadius: 16,
+              borderWidth: 1,
+              borderColor: UI.line,
+              backgroundColor: 'rgba(255,255,255,0.05)',
+              paddingHorizontal: 14,
+              opacity: busyProvider && busyProvider !== row.provider ? 0.5 : 1,
+            }}
           >
-            <Ionicons name={row.icon} size={u(44)} color={row.color} />
-            <Text style={{ flex: 1, color: '#E8F4FF', fontSize: u(22), marginLeft: u(28) }}>
+            <Ionicons name={row.icon} size={22} color={row.color} />
+            <Text style={{ flex: 1, color: UI.text, fontSize: 14.5 }}>
               {busyProvider === row.provider ? `Opening ${PROVIDER_LABEL[row.provider]}…` : row.label}
             </Text>
             {providerReady(row.provider) ? null : (
               <Text
                 style={{
                   color: COLORS.warning,
-                  fontSize: u(15),
+                  fontSize: 11,
                   fontWeight: '700',
                   backgroundColor: COLORS.warningDim,
-                  paddingHorizontal: u(14),
-                  paddingVertical: u(6),
-                  borderRadius: u(20),
+                  paddingHorizontal: 10,
+                  paddingVertical: 4,
+                  borderRadius: 12,
                   overflow: 'hidden',
                 }}
               >
                 {row.provider === 'facebook' ? 'Coming soon' : 'Unavailable'}
               </Text>
             )}
-          </TouchableOpacity>
-        </Box>
-      ))}
+          </Pressable>
+        ))}
 
-      {/* Create account link */}
-      <Box x={85} y={1367} w={560}>
         <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center' }}>
-          <Text style={{ color: '#D7E6F5', fontSize: u(20) }}>New to NurseVerse? </Text>
-          <TouchableOpacity onPress={() => navigation?.navigate('CreateAccount')}>
-            <Text style={{ color: CYAN, fontSize: u(21), fontWeight: '600' }}>
-              {'  '}Create account <Ionicons name="arrow-forward" size={u(21)} color={CYAN} />
-            </Text>
-          </TouchableOpacity>
+          <Text style={{ color: UI.muted, fontSize: 13.5 }}>New to NurseVerse? </Text>
+          <Pressable onPress={() => navigation?.navigate('CreateAccount')}>
+            <Text style={{ color: UI.cyan, fontSize: 13.5, fontWeight: '700' }}> Create account →</Text>
+          </Pressable>
         </View>
-      </Box>
 
-      {/* Footer */}
-      <Box x={205} y={1452} w={330}>
-        <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center' }}>
-          <Ionicons name="shield-checkmark-outline" size={u(34)} color={CYAN} />
-          <Text style={{ color: '#D7E6F5', fontSize: u(18), marginLeft: u(14) }}>
-            Private · Local only · No cloud
-          </Text>
+        <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center', gap: 6 }}>
+          <Ionicons name="shield-checkmark-outline" size={16} color={UI.cyan} />
+          <Text style={{ color: UI.muted, fontSize: 12 }}>Private · Local only · No cloud</Text>
         </View>
-      </Box>
-    </>
-  );
-}
-
-export default function SignInScreen({ navigation }: SignInScreenProps) {
-  return (
-    <DesignCanvas bg={require('../../assets/design/bg-signin.jpg')} designW={738} designH={1600} coordScale={1.0139}>
-      <Inner navigation={navigation} />
-    </DesignCanvas>
+      </ScrollView>
+    </Screen>
   );
 }

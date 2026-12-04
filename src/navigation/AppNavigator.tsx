@@ -13,6 +13,7 @@
 
 import { Ionicons } from '@expo/vector-icons';
 import React from 'react';
+import { View } from 'react-native';
 import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
@@ -160,16 +161,21 @@ function TabNavigator() {
   return (
     <Tab.Navigator
       screenOptions={({ route }) => ({
+        // v5 shell: the active tab's icon sits in a cyan pill.
         tabBarIcon: ({ color, focused }: { color: string; focused: boolean }) => {
           const pair = TAB_ICONS[route.name] ?? ['ellipse', 'ellipse-outline'];
-          return <Ionicons name={(focused ? pair[0] : pair[1]) as never} size={24} color={color} />;
+          return (
+            <View style={{ width: 46, height: 30, borderRadius: 15, alignItems: 'center', justifyContent: 'center', backgroundColor: focused ? COLORS.accent : 'transparent' }}>
+              <Ionicons name={(focused ? pair[0] : pair[1]) as never} size={20} color={focused ? '#032030' : color} />
+            </View>
+          );
         },
-        tabBarLabelStyle: { fontSize: 11, fontWeight: '600' as const },
+        tabBarLabelStyle: { fontSize: 10.5, fontWeight: '700' as const },
         headerShown: false,
         headerStyle: { backgroundColor: COLORS.background },
         headerTitleStyle: { color: COLORS.text },
         headerTintColor: COLORS.accent,
-        tabBarStyle: { backgroundColor: COLORS.background },
+        tabBarStyle: { backgroundColor: '#0A1B2E', borderTopWidth: 1, borderTopColor: 'rgba(127,168,201,0.22)' },
         tabBarActiveTintColor: COLORS.accent,
         tabBarInactiveTintColor: COLORS.inactive,
       })}
