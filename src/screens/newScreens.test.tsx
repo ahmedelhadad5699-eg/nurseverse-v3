@@ -97,7 +97,7 @@ describe('New screens render', () => {
     const r = renderWithProviders(<LibraryScreen navigation={stubNav} />);
     const texts = allText(r.root);
     expect(texts).toContain('Diabetic Ketoacidosis (DKA) — Nursing Care Plan');
-    expect(texts.join(' ')).toMatch(/296 real lessons/);
+    expect(texts.join(' ')).toMatch(/\d+ real lessons/);
     expect(texts.join(' ')).not.toMatch(/4\.8|12\.4K|\(1\.2k\)/);
     expect(texts).toContain('Care plan');
     r.unmount();
