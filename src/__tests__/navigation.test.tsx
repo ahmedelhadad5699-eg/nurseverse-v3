@@ -83,7 +83,7 @@ describe('AppNavigator', () => {
     // data now; no hardcoded demo name.
     expect(texts).toContain('Welcome back,');
     expect(texts).toContain('Nurse');
-    expect(texts).toContain('My Learning Progress');
+    expect(texts).toContain('Up Next'); // "My Learning Progress" is part of the design artwork
     // Bottom-tab labels (src/navigation/AppNavigator.tsx).
     expect(texts).toContain('Home');
     expect(texts).toContain('Learn');
