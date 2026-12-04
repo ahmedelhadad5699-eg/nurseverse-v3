@@ -76,7 +76,7 @@ s: [
 ],
 q: [
 ["e","Ulcerative colitis typically begins in the:","يبدأ التهاب القولون التقرحي عادة في:",["Rectum", "Duodenum", "Stomach", "Oesophagus"],0,"Inflammation spreads continuously from the rectum.","التهاب القولون التقرحي يبدأ عادة في المستقيم وينتشر بشكل متصل."],
-["e","Typical symptom of ulcerative colitis:","عرض نمطي لالتهاب القولون التقرحي:",["Bloody diarrhoea with mucus", "Constipation only", "Vomiting only", "Jaundice only"],0,"Mucosal ulceration causes bleeding and mucus.","تقرح المخاطية يسبب إسهالاً دموياً مع مخاط."],
+["e","Typical symptom of ulcerative colitis:","عرض نمطي لالتهاب القولون التقرحي:",["Bloody diarrhoea with mucus", "Constipation only", "Vomiting only", "Jaundice only"],0,"Mucosal ulceration causes bleeding and mucus.","تقرح مخاطية القولون يسبب إسهالاً دموياً مصحوباً بالمخاط والزحير."],
 ["e","Mesalazine is a:","الميسالازين هو:",["5-aminosalicylate", "Diuretic", "Statin", "Antibiotic"],0,"It reduces mucosal inflammation in mild disease.","ميسالازين من مشتقات 5-أمينوساليسيلات ويقلل الالتهاب المخاطي في المرض الخفيف."],
 ["e","Long-standing colitis increases the risk of:","التهاب القولون الطويل يزيد خطر:",["Colorectal cancer", "Asthma", "Gout", "Pneumonia"],0,"This is why surveillance colonoscopy is needed.","التهاب القولون المزمن يزيد خطر سرطان القولون، لذا يلزم تنظير المراقبة."],
 ["m","Which sign suggests toxic megacolon?","أي علامة توحي بالتوسع السمي؟",["Distension, fever and tachycardia", "Hunger", "Mild itch", "Normal bowel"],0,"Colon dilation with systemic toxicity needs urgent action.","توسع القولون مع سمية جهازية يحتاج تدخلاً عاجلاً."],

@@ -30,9 +30,9 @@ s: [
 ["شكّل بجورب أو رباط ثمانية", "فحص يومي ومنع التقلص", "دعم نفسي ودعم أقران"]]
 ],
 q: [
-["e","A common cause of lower limb amputation is:","سبب شائع لبتر الطرف السفلي:",["Peripheral arterial disease and diabetes", "Asthma", "Gout", "Migraine"],0,"Poor perfusion and infection lead to tissue death.","ضعف التروية والعدوى يؤديان لموت النسيج."],
-["e","Phantom limb sensation is:","إحساس الطرف الشبح:",["Common and real", "Imaginary only", "Rare", "Always psychiatric"],0,"It arises from nervous system reorganisation.","ينشأ من إعادة تنظيم الجهاز العصبي."],
-["e","Stump bandaging uses:","تضميد الجذمور يستخدم:",["Figure-of-eight technique", "Tight circular bandage at the top", "No bandage", "Loose wrap"],0,"Shapes the limb for prosthesis fitting.","يشكل الطرف لتركيب الطرف الاصطناعي."],
+["e","A common cause of lower limb amputation is:","سبب شائع لبتر الطرف السفلي:",["Peripheral arterial disease and diabetes", "Asthma", "Gout", "Migraine"],0,"Poor perfusion and infection lead to tissue death.","مرض الشرايين الطرفية والسكري يضعفان التروية ويؤديان إلى عدوى وموت النسيج."],
+["e","Phantom limb sensation is:","إحساس الطرف الشبح:",["Common and real", "Imaginary only", "Rare", "Always psychiatric"],0,"It arises from nervous system reorganisation.","الإحساس بالطرف الوهمي حقيقي وشائع وينشأ من إعادة تنظيم الجهاز العصبي."],
+["e","Stump bandaging uses:","تضميد الجذمور يستخدم:",["Figure-of-eight technique", "Tight circular bandage at the top", "No bandage", "Loose wrap"],0,"Shapes the limb for prosthesis fitting.","التضميد بشكل 8 يشكل الجذع ويقلل التورم تحضيراً للطرف الاصطناعي."],
 ["e","Which amputation level usually offers better mobility?","أي مستوى بتر يعطي حركة أفضل غالباً؟",["Below knee", "Above knee", "Hip disarticulation", "Same"],0,"Preserving the knee reduces energy cost.","البتر تحت الركبة يحفظ الركبة فيقلل الجهد ويحسن المشي."],
 ["m","Which drug may treat phantom limb pain?","أي دواء قد يعالج ألم الطرف الشبح؟",["Gabapentin", "Amoxicillin", "Insulin", "Warfarin"],0,"Neuropathic pain responds to it.","الغابابنتين يعالج ألم الطرف الشبحي لأنه ألم عصبي."],
 ["m","Which therapy uses a mirror?","أي علاج يستخدم المرآة؟",["Mirror therapy", "Heat therapy", "Radiotherapy", "Music"],0,"Visual feedback reduces phantom pain.","العلاج بالمرآة يستخدم التغذية البصرية لتقليل ألم الطرف الشبحي."],
@@ -40,8 +40,8 @@ q: [
 ["m","Which emergency item should be at the bedside?","أي أداة طارئة يجب أن تكون بجانب السرير؟",["Tourniquet", "Walking frame", "Thermometer", "Dressing pack only"],0,"Stump haemorrhage can be life threatening.","نزف الجذمور قد يهدد الحياة، فيبقى ربط ضاغط بجانب السرير."],
 ["m","Stump pain at one spot with tingling suggests:","ألم جذمور في نقطة مع تنميل يوحي بـ:",["Neuroma", "Normal healing", "Gout", "Hunger"],0,"Entrapped nerve ending is tender.","ألم موضعي مع تنميل في الجذمور يوحي بورم عصبي محتبس."],
 ["h","A patient after amputation says he still feels his foot cramping and thinks he is going mad. The nurse best says:","مريض بعد البتر يشعر بتشنج قدمه ويظن أنه يجنّ. أفضل رد:",["Phantom sensations are common and treatable", "It is in your head", "Ignore", "Avoid topic"],0,"Reassurance and treatment are effective.","الطمأنة بأن إحساس الطرف الشبحي شائع وقابل للعلاج تخفف القلق وتشجع العلاج."],
-["h","A patient has dusky stump edges and increasing pain. The nurse should:","مريض لديه حواف جذمور داكنة وألم متزايد. على الممرضة:",["Report suspected ischaemia or infection", "Massage", "Apply heat", "Ignore"],0,"Needs urgent surgical review.","يحتاج مراجعة جراحية عاجلة."],
-["h","Which statement shows stump care understanding?","أي عبارة تدل على فهم العناية بالجذمور؟",["I will check my stump daily and keep my knee straight", "I will rest with a pillow under my knee", "I will skip the sock", "I will ignore redness"],0,"Prevents skin breakdown and contracture.","يمنع تلف الجلد والتقلص."]
+["h","A patient has dusky stump edges and increasing pain. The nurse should:","مريض لديه حواف جذمور داكنة وألم متزايد. على الممرضة:",["Report suspected ischaemia or infection", "Massage", "Apply heat", "Ignore"],0,"Dusky skin with rising pain means ischaemia or infection until proven otherwise.","تلون الجذع الداكن مع ألم متزايد يشير إلى نقص تروية أو عدوى تحتاج مراجعة جراحية عاجلة."],
+["h","Which statement shows stump care understanding?","أي عبارة تدل على فهم العناية بالجذمور؟",["I will check my stump daily and keep my knee straight", "I will rest with a pillow under my knee", "I will skip the sock", "I will ignore redness"],0,"Prevents skin breakdown and contracture.","فحص الجذع يومياً وإبقاء الركبة مستقيمة يمنعان تلف الجلد والتقلص."]
 ]
 },
 {
@@ -75,18 +75,18 @@ s: [
 ["مرطب بعد الاستحمام ووحدات رأس الإصبع", "استحمام فاتر وقطن وتجنب المحرضات", "تعرّف على الأكزيما المصابة والهربسية"]]
 ],
 q: [
-["e","Foundation of eczema treatment is:","أساس علاج الأكزيما:",["Emollients", "Antibiotics", "Steroid tablets", "Heat"],0,"Moisturising restores the skin barrier.","الترطيب يعيد حاجز الجلد."],
-["e","Psoriasis plaques have:","لويحات الصدفية فيها:",["Silvery scale", "Blisters", "Pus", "Hair"],0,"Rapid turnover causes scale.","التبدل السريع يسبب القشور."],
+["e","Foundation of eczema treatment is:","أساس علاج الأكزيما:",["Emollients", "Antibiotics", "Steroid tablets", "Heat"],0,"Moisturising restores the skin barrier.","المرطبات تعيد حاجز الجلد المائي وتقلل الحكة والجفاف في الإكزيما."],
+["e","Psoriasis plaques have:","لويحات الصدفية فيها:",["Silvery scale", "Blisters", "Pus", "Hair"],0,"Rapid turnover causes scale.","تبدل الخلايا السريع في الصدفية يكوّن قشوراً فضية سميكة."],
 ["e","Which trigger worsens eczema?","أي محرض يفاقم الأكزيما؟",["Harsh soaps", "Emollients", "Cotton", "Lukewarm water"],0,"Soap strips skin oils and worsens eczema, so emollient washes are used instead.","الصابون يزيل زيوت الجلد ويفاقم الإكزيما، فيُستخدم غسول مرطب بدلاً منه."],
 ["e","Bathing for eczema should be:","الاستحمام للأكزيما يجب أن يكون:",["Short and lukewarm", "Hot and long", "With strong soap", "Daily scrubbing"],0,"Short lukewarm baths with emollient protect the skin barrier.","الحمام القصير الفاتر مع المرطب يحمي حاجز الجلد."],
 ["m","Which skin sign suggests infected eczema?","أي علامة جلدية توحي بأكزيما مصابة؟",["Weeping and crusting", "Dryness", "Mild redness", "Scale"],0,"Weeping, crusting and pustules suggest infected eczema needing antibiotics.","النضح والتقشر والبثور توحي بإكزيما مصابة تحتاج مضادات."],
 ["m","Eczema herpeticum presents with:","الأكزيما الهربسية تظهر بـ:",["Painful punched-out blisters and fever", "Mild itch", "Dry skin", "Scale"],0,"Eczema herpeticum gives widespread painful vesicles and needs urgent antivirals.","الإكزيما الحلئية تسبب حويصلات مؤلمة منتشرة وتحتاج مضادات فيروس عاجلة."],
-["m","Which drug can trigger psoriasis?","أي دواء قد يثير الصدفية؟",["Lithium", "Paracetamol", "Vitamin D", "Insulin"],0,"Some drugs worsen psoriasis.","بعض الأدوية تفاقم الصدفية."],
+["m","Which drug can trigger psoriasis?","أي دواء قد يثير الصدفية؟",["Lithium", "Paracetamol", "Vitamin D", "Insulin"],0,"Some drugs worsen psoriasis.","الليثيوم وحاصرات بيتا من الأدوية التي تفاقم الصدفية."],
 ["m","Topical steroid should be used as:","الستيرويد الموضعي يُستخدم:",["Weakest effective potency for shortest time", "Strongest always", "Daily forever", "Never"],0,"Use the lowest effective potency for the shortest time to reduce skin thinning.","تُستخدم أقل فعالية مؤثرة لأقصر مدة لتقليل ترقق الجلد."],
-["m","Psoriasis is associated with:","الصدفية ترتبط بـ:",["Arthritis and depression", "Asthma", "Gout", "Anaemia"],0,"Systemic inflammation affects joints and mood.","الالتهاب الجهازي يؤثر على المفاصل والمزاج."],
+["m","Psoriasis is associated with:","الصدفية ترتبط بـ:",["Arthritis and depression", "Asthma", "Gout", "Anaemia"],0,"Systemic inflammation affects joints and mood.","الصدفية مرض التهابي جهازي يرتبط بالتهاب المفاصل والاكتئاب."],
 ["h","A child with eczema has weeping skin and fever. The nurse should:","طفل أكزيما لديه جلد ناز وحمى. على الممرضة:",["Report suspected infection", "Add more steroid", "Ignore", "Stop emollient"],0,"Weeping skin with fever suggests secondary infection needing treatment.","جلد ناضح مع حرارة يوحي بعدوى ثانوية تحتاج علاجاً."],
-["h","A patient applies steroid cream thickly daily to the face for months. The nurse should teach:","مريض يضع كريم ستيرويد بكثافة يومياً على الوجه أشهراً. تعلّم الممرضة:",["Use only as prescribed to avoid skin thinning", "Use more", "No change", "Use on eyes"],0,"Facial skin is thin and sensitive.","جلد الوجه رقيق وحساس."],
-["h","A patient with psoriasis has painful swollen finger joints. The nurse should:","مريض صدفية لديه مفاصل أصابع مؤلمة متورمة. على الممرضة:",["Refer for psoriatic arthritis assessment", "Ignore", "Add cream", "Rest only"],0,"Early treatment prevents joint damage.","العلاج المبكر يمنع تلف المفاصل."]
+["h","A patient applies steroid cream thickly daily to the face for months. The nurse should teach:","مريض يضع كريم ستيرويد بكثافة يومياً على الوجه أشهراً. تعلّم الممرضة:",["Use only as prescribed to avoid skin thinning", "Use more", "No change", "Use on eyes"],0,"Facial skin is thin and sensitive.","جلد الوجه رقيق، والاستخدام السميك الطويل للستيرويد يسبب ترققه."],
+["h","A patient with psoriasis has painful swollen finger joints. The nurse should:","مريض صدفية لديه مفاصل أصابع مؤلمة متورمة. على الممرضة:",["Refer for psoriatic arthritis assessment", "Ignore", "Add cream", "Rest only"],0,"Early treatment prevents joint damage.","ألم وتورم الأصابع في الصدفية يشير إلى التهاب مفاصل صدفي يحتاج تقييماً وعلاجاً مبكراً."]
 ]
 },
 {
@@ -120,7 +120,7 @@ s: [
 ["خفف الضغط وقيّم ووثّق الجرح", "ضمادات رطبة وتنضير ومكافحة العدوى", "أبلغ عن الاحمرار والقيح والرائحة والحمى"]]
 ],
 q: [
-["e","Pressure injuries most often occur over:","قرح الضغط تحدث غالباً فوق:",["Bony prominences", "Soft abdomen", "Scalp hair", "Eyelids"],0,"Pressure is concentrated over the sacrum, heels and trochanters.","الضغط يتركز فوق العجز والكعبين والمدورين."],
+["e","Pressure injuries most often occur over:","قرح الضغط تحدث غالباً فوق:",["Bony prominences", "Soft abdomen", "Scalp hair", "Eyelids"],0,"Pressure is concentrated over the sacrum, heels and trochanters.","الضغط يتركز فوق النتوءات العظمية كالعجز والكعبين والمدورين الكبيرين."],
 ["e","Which tool assesses pressure injury risk?","أي أداة تقيّم خطر قرح الضغط؟",["Braden scale", "Glasgow scale", "APGAR", "MUST"],0,"The Braden scale scores risk factors to guide prevention.","مقياس برايدن يقيّم عوامل الخطر ويوجه الوقاية."],
 ["e","Stage 1 pressure injury is:","قرحة الضغط المرحلة 1:",["Non-blanchable erythema with intact skin", "Open ulcer", "Exposed bone", "Black eschar"],0,"Stage 1 is the earliest visible damage: non-blanching redness of intact skin.","المرحلة الأولى أبكر أذى مرئي: احمرار لا يبيض مع سلامة الجلد."],
 ["e","Repositioning should occur at least:","تغيير الوضعية يجب على الأقل:",["Every two hours", "Daily", "Weekly", "Never"],0,"Repositioning at least every 2 hours relieves sustained pressure.","التقليب كل ساعتين على الأقل يخفف الضغط المستمر."],
@@ -165,7 +165,7 @@ s: [
 ["مسكنات أفيونية وريدية مبكرة", "صدمة وتورم الطريق الهوائي وانخفاض حرارة وحيز", "دفئ وتحقق من الكزاز وراقب البول"]]
 ],
 q: [
-["e","Cool a burn with:","يُبرد الحرق بـ:",["Cool running water for 20 minutes", "Ice", "Butter", "Toothpaste"],0,"Limits tissue damage without causing hypothermia.","يحد من أذى النسيج دون انخفاض الحرارة."],
+["e","Cool a burn with:","يُبرد الحرق بـ:",["Cool running water for 20 minutes", "Ice", "Butter", "Toothpaste"],0,"Limits tissue damage without causing hypothermia.","الماء الجاري البارد 20 دقيقة يحد من تعمق الحرق دون إحداث انخفاض حرارة."],
 ["e","Which is not recommended on a burn?","أي شيء لا يُنصح به على الحرق؟",["Ice", "Cling film", "Running water", "Clean dressing"],0,"Ice causes further tissue injury.","الثلج يسبب أذى إضافياً للنسيج المحروق ولا يُوصى به."],
 ["e","Full-thickness burn skin is:","جلد الحرق كامل السماكة:",["Leathery and painless", "Red and painful", "Blistered moist", "Pink"],0,"Nerve endings are destroyed.","الحرق كامل السماكة جلدي متين كالجلد المدبوغ وغير مؤلم لدمار النهايات العصبية."],
 ["e","Rule of nines estimates:","قاعدة التسعات تقدّر:",["Burn surface area", "Burn depth", "Pain", "Age"],0,"Guides fluid resuscitation and referral.","قاعدة التسعات تقدّر مساحة سطح الحرق وتوجه الإنعاش والإحالة."],
