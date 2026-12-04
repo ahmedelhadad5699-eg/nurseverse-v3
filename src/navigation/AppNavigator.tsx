@@ -244,7 +244,7 @@ export default function AppNavigator({ initialRouteName = 'Main' }: AppNavigator
         <Stack.Screen
           name="StudyPlan"
           component={resolveScreen('StudyPlan')}
-          options={{ title: 'Study Plan' }}
+          options={{ headerShown: false }}
         />
         <Stack.Screen
           name="Messages"
