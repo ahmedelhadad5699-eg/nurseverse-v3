@@ -86,13 +86,14 @@ export function Input({ icon, value, onChangeText, placeholder, secure, onSubmit
   );
 }
 export function Ring({ pct, size = 64, label }: { pct: number; size?: number; label?: string }) {
+  const gid = 'rg' + React.useId().replace(/[^a-zA-Z0-9]/g, '');
   const r = (size - 10) / 2; const c = 2 * Math.PI * r;
   return (
     <View style={{ width: size, height: size, alignItems: 'center', justifyContent: 'center' }}>
       <Svg width={size} height={size} style={StyleSheet.absoluteFill}>
-        <Defs><SG id="rg" x1="0" y1="0" x2="1" y2="1"><Stop offset="0" stopColor="#2CF0FF" /><Stop offset="1" stopColor="#4C7DFF" /></SG></Defs>
+        <Defs><SG id={gid} x1="0" y1="0" x2="1" y2="1"><Stop offset="0" stopColor="#2CF0FF" /><Stop offset="1" stopColor="#4C7DFF" /></SG></Defs>
         <Circle cx={size / 2} cy={size / 2} r={r} stroke="rgba(255,255,255,0.12)" strokeWidth={6} fill="none" />
-        <Circle cx={size / 2} cy={size / 2} r={r} stroke="url(#rg)" strokeWidth={6} fill="none" strokeLinecap="round" strokeDasharray={`${c * pct / 100} ${c}`} transform={`rotate(-90 ${size / 2} ${size / 2})`} />
+        <Circle cx={size / 2} cy={size / 2} r={r} stroke={`url(#${gid})`} strokeWidth={6} fill="none" strokeLinecap="round" strokeDasharray={`${c * pct / 100} ${c}`} transform={`rotate(-90 ${size / 2} ${size / 2})`} />
       </Svg>
       <Text style={{ color: UI.text, fontWeight: '800', fontSize: size / 4 }}>{label ?? `${pct}%`}</Text>
     </View>
@@ -155,11 +156,12 @@ const s = StyleSheet.create({
 
 /** Mascot "Nova": a friendly heart with a stethoscope. Vector, drawn for NurseVerse. */
 export function Mascot({ size = 96, mood = 'happy' }: { size?: number; mood?: 'happy' | 'cheer' }) {
+  const gid = 'mb' + React.useId().replace(/[^a-zA-Z0-9]/g, '');
   return (
     <Svg width={size} height={size} viewBox="0 0 100 100">
-      <Defs><SG id="mb" x1="0" y1="0" x2="1" y2="1"><Stop offset="0" stopColor="#4DF3FF" /><Stop offset="1" stopColor="#3B7BFF" /></SG></Defs>
+      <Defs><SG id={gid} x1="0" y1="0" x2="1" y2="1"><Stop offset="0" stopColor="#4DF3FF" /><Stop offset="1" stopColor="#3B7BFF" /></SG></Defs>
       <Circle cx="50" cy="92" r="26" fill="rgba(0,0,0,0.25)" scaleY={0.2} />
-      <Path d="M50 88 C10 62 8 28 30 20 C42 16 50 26 50 30 C50 26 58 16 70 20 C92 28 90 62 50 88 Z" fill="url(#mb)" />
+      <Path d="M50 88 C10 62 8 28 30 20 C42 16 50 26 50 30 C50 26 58 16 70 20 C92 28 90 62 50 88 Z" fill={`url(#${gid})`} />
       <Path d="M30 30 C34 24 40 24 42 27" stroke="rgba(255,255,255,0.55)" strokeWidth="3" strokeLinecap="round" fill="none" />
       <Circle cx="39" cy="52" r="6" fill="#fff" /><Circle cx="61" cy="52" r="6" fill="#fff" />
       <Circle cx="40" cy="53" r="3" fill="#06223A" /><Circle cx="62" cy="53" r="3" fill="#06223A" />

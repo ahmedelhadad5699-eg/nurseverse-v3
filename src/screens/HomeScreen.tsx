@@ -1,11 +1,9 @@
 import React, { useMemo, useState } from 'react';
-import { ScrollView, Text, TextInput, TouchableOpacity, View } from 'react-native';
+import { Pressable, ScrollView, Text, TextInput, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
-import DesignCanvas, { Box, DText, Hit, useDesign } from '../components/DesignCanvas';
-import AppShell, { type ShellLayout } from '../components/AppShell';
-import ProgressRing from '../components/ProgressRing';
+import SideDrawer from '../components/SideDrawer';
 import { ALL_DECKS, ALL_LESSONS, ALL_QUIZ_SETS } from '../data/catalog';
 import { DISEASES } from '../data/diseases';
 import { FORUM_POSTS } from '../data/forum';
@@ -18,8 +16,8 @@ import { computeStreak, nextAction } from '../agents/progressAgent';
 import { nextUnattemptedSet } from '../utils/quizStates';
 import { buildLevelRows, currentLevelOf } from './LearningPathScreen';
 import { quizKind } from './QuizzesScreen';
+import { Screen, Glass, Hero, CTA, Ring, Stat, Tile, Pill, Logo, Mascot, UI } from '../ui/kit2';
 
-// All routes below are registered in src/navigation/types.ts + AppNavigator.tsx.
 type AppNavigation = NavigationProp<
   RootStackParamList & TabParamList & { DoctorChannels: undefined; Community: undefined; Library: undefined }
 >;
@@ -29,57 +27,29 @@ interface HomeScreenProps {
 }
 
 /**
- * Home, laid out on the owner's design_11 (see tools/design/bgs-11.py).
- * Coordinates are in the 758 x 1516 viewer space of the design (coordScale 1.0554).
- *
- * Real data: profile name and initials, lesson progress against the 718-lesson
- * curriculum, the next lesson (Continue Learning), the next unattempted quiz
- * (Practice Quiz), quizzes attempted and average best score, the real level
- * cards (18, scroll sideways), forum posts and the next quiz sets.
- * Differences vs the design: "Upcoming Exams" is "Up Next" because the app has
- * no exam dates; the forum posts are demo content and carry a Sample pill;
- * the current-unit thumbnail is an icon tile (no per-lesson artwork).
+ * Home in the v5 native layout (built from real components, not a baked image).
+ * Same real data as before: profile name, lesson progress against the curriculum,
+ * the next lesson, next unattempted quiz, attempted quizzes and average best score,
+ * the 18 level cards, forum posts (sample), and the next quiz sets.
+ * "Up Next" stays instead of "Upcoming Exams": the app has no exam dates.
  */
-const CS = 1.0554;
-const CYAN = '#19E6F4';
-const HOME_LAYOUT: ShellLayout = {
-  items: [
-    ['Home', 227], ['Learning Path', 282], ['Levels & Courses', 337], ['Exams & Quizzes', 392],
-    ['Clinical Cases', 447], ['Simulation Lab', 502], ['Study Plan', 557], ['Store', 613],
-    ['Forum', 668], ['Doctor Channels', 722], ['Challenges', 778], ['Community', 834],
-    ['Library & Resources', 891], ['Messages', 948], ['Notifications', 1006], ['Settings', 1065],
-  ].map(([label, y]) => ({ label: label as string, y: y as number })),
-  itemW: 219,
-  badges: [{ y: 948 }, { y: 1006 }],
-  badgeX: 181,
-  badgeSize: 26,
-  badgeFont: 13,
-  initials: { x: 36, y: 1287, w: 26, h: 24, size: 14 },
-  name: { x: 87, y: 1281, w: 105, size: 12.5 },
-  role: { y: 1301, size: 10 },
-  card: { x: 17, y: 1267, w: 190, h: 64 },
-  logout: { x: 14, y: 1340, w: 120, h: 40 },
-  tabs: [['Home', 284], ['Learn', 387], ['Store', 490], ['Forum', 594], ['More', 696]].map(([label, x]) => ({ label: label as string, x: x as number })),
-  tabY: 1393,
-};
-
 const LEVEL_ICONS: (keyof typeof Ionicons.glyphMap)[] = [
   'medkit-outline', 'body-outline', 'bug-outline', 'pulse-outline', 'bandage-outline', 'medical-outline',
   'nutrition-outline', 'heart-outline', 'fitness-outline', 'woman-outline', 'happy-outline', 'bulb-outline',
   'people-outline', 'flash-outline', 'clipboard-outline', 'ribbon-outline', 'flask-outline', 'globe-outline',
 ];
 
-function Clip({ x, y, w, children, size, color, weight = '400' }: { x: number; y: number; w: number; children: string; size: number; color: string; weight?: '400' | '600' | '700' }) {
-  const { u } = useDesign();
+function SectionTitle({ children, action, onAction }: { children: string; action?: string; onAction?: () => void }) {
   return (
-    <Box x={x} y={y} w={w}>
-      <Text numberOfLines={1} style={{ color, fontSize: u(size), fontWeight: weight, lineHeight: u(size * 1.4) }}>{children}</Text>
-    </Box>
+    <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 22, marginBottom: 10 }}>
+      <Text style={{ color: UI.text, fontSize: 17, fontWeight: '800' }}>{children}</Text>
+      {action ? <Pressable onPress={onAction} accessibilityRole="button" accessibilityLabel={action}><Text style={{ color: UI.cyan, fontSize: 13, fontWeight: '700' }}>{action}</Text></Pressable> : null}
+    </View>
   );
 }
 
 function Inner({ navigation }: HomeScreenProps) {
-  const { u } = useDesign();
+  const [menuOpen, setMenuOpen] = useState(false);
   const { unread } = useShellCounts();
   const { profile } = useProfileOptional();
   const { completedLessonIds, quizBestScores, quizAttempts, activityDays, cardReviews } = useProgressOptional();
@@ -145,162 +115,174 @@ function Inner({ navigation }: HomeScreenProps) {
     ];
   }, [searchQuery, nav]);
 
+
   const posts = FORUM_POSTS.slice(0, 3);
+  const go = (n: string, p?: object) => nav?.navigate(n, p);
+  const lessonNo = (levelRow?.done ?? 0) + 1;
 
   return (
-    <>
-      <AppShell navigation={navigation as never} current="Home" layout={HOME_LAYOUT} hideTabBar />
+    <Screen>
+      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 28 }} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">
+        {/* header */}
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+          <Pressable onPress={() => setMenuOpen(true)} accessibilityRole="button" accessibilityLabel="Open menu" style={hb}><Ionicons name="menu" size={22} color={UI.text} /></Pressable>
+          <Logo h={38} />
+          <View style={{ flex: 1 }} />
+          <Pressable onPress={() => go('Profile')} accessibilityRole="button" accessibilityLabel="Profile" style={[hb, { width: 'auto' as never, paddingHorizontal: 12 }]}>
+            <Text style={{ color: UI.text, fontSize: 13, fontWeight: '800' }}>{initials(name)}</Text>
+          </Pressable>
+          <Pressable onPress={() => go('Notifications')} accessibilityRole="button" accessibilityLabel="Notifications" style={hb}>
+            <Ionicons name="notifications-outline" size={21} color={UI.text} />
+            {unread > 0 ? <View style={{ position: 'absolute', top: -4, right: -4, minWidth: 18, height: 18, borderRadius: 9, backgroundColor: '#E5343F', alignItems: 'center', justifyContent: 'center', paddingHorizontal: 4 }}><Text style={{ color: '#fff', fontSize: 10, fontWeight: '800' }}>{unread > 9 ? '9+' : String(unread)}</Text></View> : null}
+          </Pressable>
+        </View>
 
-      {/* header */}
-      <Box x={283} y={70} w={215} h={28} style={{ justifyContent: 'center' }}>
-        <TextInput value={searchQuery} onChangeText={setSearchQuery} placeholder="Search lessons, topics, or anything..." placeholderTextColor="#A9C3E0"
-          accessibilityLabel="Search lessons, topics, or anything" style={{ color: '#fff', fontSize: u(12.5), paddingVertical: 0, outlineStyle: 'none' } as never} />
-      </Box>
-      <Hit x={561} y={68} w={36} h={32} onPress={() => setSearchQuery('')} label="Clear search" />
-      <Hit x={638} y={58} w={40} h={44} onPress={() => nav?.navigate('Notifications')} label="Notifications" />
-      {unread > 0 ? (
-        <Box x={650} y={60} w={16} h={16} style={{ borderRadius: 999, backgroundColor: '#E5343F', alignItems: 'center', justifyContent: 'center' }}>
-          <Text style={{ color: '#fff', fontSize: u(9), fontWeight: '700' }}>{unread > 9 ? '9+' : String(unread)}</Text>
-        </Box>
-      ) : null}
-      <Box x={685} y={73} w={24} h={18} style={{ alignItems: 'center', justifyContent: 'center' }}>
-        <Text style={{ color: '#fff', fontSize: u(13), fontWeight: '700' }}>{initials(name)}</Text>
-      </Box>
-      <Hit x={678} y={60} w={66} h={44} onPress={() => nav?.navigate('Profile')} label="Profile" />
+        {/* search */}
+        <View style={{ marginTop: 14, height: 46, borderRadius: 16, borderWidth: 1, borderColor: 'rgba(0,200,230,0.35)', backgroundColor: 'rgba(255,255,255,0.05)', flexDirection: 'row', alignItems: 'center', paddingHorizontal: 14, gap: 10 }}>
+          <Ionicons name="search" size={18} color={UI.muted} />
+          <TextInput value={searchQuery} onChangeText={setSearchQuery} placeholder="Search lessons, topics, or anything..." placeholderTextColor={UI.muted}
+            accessibilityLabel="Search lessons, topics, or anything" style={{ flex: 1, minWidth: 0, color: UI.text, fontSize: 14, paddingVertical: 0, outlineStyle: 'none' } as never} />
+          {searchQuery ? <Pressable onPress={() => setSearchQuery('')} accessibilityLabel="Clear search"><Ionicons name="close-circle" size={18} color={UI.muted} /></Pressable> : null}
+        </View>
+        {searchQuery.trim().length > 0 ? (
+          <Glass style={{ marginTop: 8, padding: 10 }}>
+            {results.length === 0 ? (
+              <Text style={{ color: UI.muted, fontSize: 13 }}>{`Nothing found for "${searchQuery.trim()}". Try a lesson, disease or quiz name.`}</Text>
+            ) : results.map((r) => (
+              <Pressable key={r.key} onPress={r.go} accessibilityLabel={`${r.kind} ${r.title}`} style={{ paddingVertical: 7 }}>
+                <Text style={{ color: UI.cyan, fontSize: 10, fontWeight: '800' }}>{r.kind.toUpperCase()}</Text>
+                <Text numberOfLines={1} style={{ color: UI.text, fontSize: 14, fontWeight: '700' }}>{r.title}</Text>
+                <Text numberOfLines={1} style={{ color: UI.muted, fontSize: 12 }}>{r.sub}</Text>
+              </Pressable>
+            ))}
+          </Glass>
+        ) : null}
 
-      {/* hero */}
-      <DText x={246} y={141} size={16.5} lh={22} color="#E9F3FC">Welcome back,</DText>
-      <Box x={246} y={158} w={240} h={44} style={{ flexDirection: 'row', alignItems: 'center' }}>
-        <Text numberOfLines={1} style={{ color: '#fff', fontSize: u(name.length > 13 ? 22 : 29), fontWeight: '700', maxWidth: '88%' }}>{name}</Text>
-        <Text style={{ fontSize: u(24), marginLeft: u(8) }}>👋</Text>
-      </Box>
-      <Box x={246} y={244} w={150}>
-        <Text style={{ color: '#E9F3FC', fontSize: u(12.5), lineHeight: u(20) }}>
-          <Text style={{ color: '#3FE6F2', fontWeight: '700' }}>{`Level ${levelNo}`}</Text>{`   ·   ${overallPct}% complete`}
-        </Text>
-      </Box>
-      <Box x={246} y={271} w={176} h={8} style={{ borderRadius: u(4), backgroundColor: 'rgba(25,110,150,0.65)', overflow: 'hidden' }}>
-        <View style={{ width: `${overallPct}%`, height: '100%', backgroundColor: CYAN, borderRadius: u(4) }} />
-      </Box>
+        {/* hero */}
+        <Hero style={{ marginTop: 16 }}>
+          <View style={{ flexDirection: 'row', alignItems: 'flex-start' }}>
+            <View style={{ flex: 1 }}>
+              <Text style={{ color: '#E9F3FC', fontSize: 15 }}>Welcome back,</Text>
+              <Text numberOfLines={1} style={{ color: '#fff', fontSize: name.length > 13 ? 22 : 28, fontWeight: '800', marginTop: 2 }}>{name}</Text>
+              <Text style={{ color: '#E9F3FC', fontSize: 12.5, marginTop: 8 }}>
+                <Text style={{ color: '#3FE6F2', fontWeight: '800' }}>{`Level ${levelNo}`}</Text>{`   ·   ${overallPct}% complete`}
+              </Text>
+            </View>
+            <Mascot size={72} />
+          </View>
+          <View style={{ height: 8, borderRadius: 4, backgroundColor: 'rgba(255,255,255,0.18)', marginTop: 12, overflow: 'hidden' }}>
+            <View style={{ width: `${overallPct}%`, height: '100%', backgroundColor: UI.cyan, borderRadius: 4 }} />
+          </View>
+          <View style={{ marginTop: 16 }}>
+            <CTA label={nextLesson ? 'Resume lesson' : 'Browse levels'} icon="play" onPress={goNext} />
+          </View>
+        </Hero>
 
-      {/* quick actions */}
-      <Clip x={249} y={430} w={84} size={9.6} color="#4FD2EE">{nextLesson ? `Level ${nextLesson.level} - Lesson ${(levelRow?.done ?? 0) + 1}` : 'All lessons done'}</Clip>
-      <Clip x={379} y={430} w={76} size={10.5} color="#4FD2EE">{nextQuiz ? `${nextQuiz.questions.length} questions` : 'All attempted'}</Clip>
-      <Hit x={236} y={334} w={115} h={128} onPress={goNext} label="Continue Learning" />
-      <Hit x={366} y={334} w={115} h={128} onPress={() => (nextQuiz ? nav?.navigate('QuizRunner', { setId: nextQuiz.id }) : nav?.navigate('Main', { screen: 'Quizzes' }))} label="Practice Quiz" />
-      <Hit x={496} y={334} w={115} h={128} onPress={() => nav?.navigate('SimulationLab')} label="Simulation Lab" />
-      <Hit x={627} y={334} w={115} h={128} onPress={() => nav?.navigate('StudyPlan')} label="Study Plan" />
+        {/* quick actions */}
+        <View style={{ flexDirection: 'row', gap: 10, marginTop: 14 }}>
+          <Stat icon="flame" value={String(streak)} label={streak === 0 ? 'Day streak, start today' : 'Day streak'} tint="#FF7A3D" />
+          <Stat icon="school" value={`${completedCount}`} label={`of ${TOTAL_CURRICULUM_LESSONS} lessons done`} tint={UI.cyan} />
+        </View>
+        <View style={{ flexDirection: 'row', gap: 10, marginTop: 10 }}>
+          <Stat icon="document-text" value={String(attempted)} label="Quizzes attempted" tint="#8B5CF6" />
+          <Stat icon="trophy" value={avgScore === null ? '–' : `${avgScore}%`} label="Average best score" tint="#FFB020" />
+        </View>
+        <View style={{ flexDirection: 'row', gap: 8, marginTop: 14, flexWrap: 'wrap' }}>
+          <Pressable onPress={goNext} accessibilityRole="button" accessibilityLabel="Continue Learning"><Pill on icon="play" label="Continue Learning" /></Pressable>
+          <Pressable onPress={() => (nextQuiz ? go('QuizRunner', { setId: nextQuiz.id }) : go('Main', { screen: 'Quizzes' }))} accessibilityRole="button" accessibilityLabel="Practice Quiz"><Pill icon="help-circle" label="Practice Quiz" /></Pressable>
+          <Pressable onPress={() => go('SimulationLab')} accessibilityRole="button" accessibilityLabel="Simulation Lab"><Pill icon="flask" label="Simulation Lab" /></Pressable>
+          <Pressable onPress={() => go('StudyPlan')} accessibilityRole="button" accessibilityLabel="Study Plan"><Pill icon="calendar" label="Study Plan" /></Pressable>
+        </View>
 
-      {/* progress */}
-      <Box x={255} y={524} w={122} h={122} style={{ borderRadius: 999, borderWidth: u(14), borderColor: 'rgba(32,115,155,0.7)' }} />
-      <Box x={255} y={524} w={122} h={122}>
-        <ProgressRing progress={overallPct / 100} size={u(122)} thickness={u(14)} label="" />
-      </Box>
-      <DText x={255} y={568} w={122} size={25} lh={34} weight="700" align="center">{`${overallPct}%`}</DText>
-      <DText x={457} y={543} size={15} lh={21} weight="600">{`${completedCount} / ${TOTAL_CURRICULUM_LESSONS}`}</DText>
-      <DText x={457} y={591} size={15} lh={21} weight="600">{String(attempted)}</DText>
-      <DText x={457} y={641} size={15} lh={21} weight="600">{avgScore === null ? '–' : `${avgScore}%`}</DText>
-      <Hit x={648} y={494} w={84} h={24} onPress={() => nav?.navigate('StudyPlan')} label="View Details" />
-      <Hit x={610} y={618} w={113} h={39} onPress={goNext} label="Continue" />
+        {/* progress + current unit */}
+        <SectionTitle action="View Details" onAction={() => go('StudyPlan')}>My Learning Progress</SectionTitle>
+        <Glass style={{ flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+          <Ring pct={overallPct} size={84} />
+          <View style={{ flex: 1, gap: 4 }}>
+            <Text style={{ color: UI.text, fontSize: 15, fontWeight: '700' }}>{`${completedCount} / ${TOTAL_CURRICULUM_LESSONS} lessons`}</Text>
+            <Text style={{ color: UI.muted, fontSize: 12 }}>{`${attempted} quizzes attempted · avg ${avgScore === null ? '–' : `${avgScore}%`}`}</Text>
+          </View>
+        </Glass>
+        <Glass style={{ marginTop: 10 }}>
+          <Text style={{ color: UI.cyan, fontSize: 12, fontWeight: '800' }}>{nextLesson ? `Level ${nextLesson.level}  ·  ${nextLesson.unit}` : 'All levels complete'}</Text>
+          <Text style={{ color: UI.text, fontSize: 17, fontWeight: '800', marginTop: 3 }}>{nextLesson ? nextLesson.title : 'Every lesson is done'}</Text>
+          {nextLesson ? <Text style={{ color: UI.muted, fontSize: 12.5, marginTop: 3 }}>{nextLesson.subtitle}</Text> : null}
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 12 }}>
+            <View style={{ flex: 1, height: 8, borderRadius: 4, backgroundColor: 'rgba(255,255,255,0.12)', overflow: 'hidden' }}>
+              <View style={{ width: `${levelRow?.pct ?? 0}%`, height: '100%', backgroundColor: UI.cyan, borderRadius: 4 }} />
+            </View>
+            <Text style={{ color: UI.text, fontSize: 12 }}>{`${levelRow?.pct ?? 0}%`}</Text>
+          </View>
+          {nextLesson ? <Text style={{ color: UI.muted, fontSize: 11.5, marginTop: 6 }}>{`Lesson ${lessonNo} of ${levelRow?.total ?? 0} in this level`}</Text> : null}
+          <View style={{ marginTop: 12 }}><CTA label="Continue" ghost trailing="arrow-forward" onPress={openLesson} /></View>
+        </Glass>
 
-      {/* current unit */}
-      <Box x={251} y={707} w={98} h={85} style={{ borderRadius: u(10), borderWidth: Math.max(1, u(1.3)), borderColor: 'rgba(60,200,235,0.55)', backgroundColor: 'rgba(8,48,90,0.9)', alignItems: 'center', justifyContent: 'center' }}>
-        <Ionicons name="book-outline" size={u(38)} color={CYAN} />
-      </Box>
-      <Clip x={367} y={707} w={235} size={11.5} weight="600" color="#3FE6F2">{nextLesson ? `Level ${nextLesson.level}  ·  ${nextLesson.unit}` : 'All levels complete'}</Clip>
-      <Clip x={367} y={724} w={235} size={14.5} weight="700" color="#FFFFFF">{nextLesson ? nextLesson.title : 'Every lesson is done'}</Clip>
-      <Clip x={367} y={747} w={235} size={10.5} color="#B6CCE2">{nextLesson ? nextLesson.subtitle : ''}</Clip>
-      <Box x={367} y={775} w={165} h={8} style={{ borderRadius: u(4), backgroundColor: 'rgba(25,110,150,0.65)', overflow: 'hidden' }}>
-        <View style={{ width: `${levelRow?.pct ?? 0}%`, height: '100%', backgroundColor: CYAN, borderRadius: u(4) }} />
-      </Box>
-      <DText x={542} y={770} w={50} size={12} lh={18} color="#EAF4FF">{`${levelRow?.pct ?? 0}%`}</DText>
-      <Hit x={645} y={705} w={88} h={24} onPress={() => nav?.navigate('Main', { screen: 'Learn' })} label="View Details Unit" />
-      <Hit x={610} y={763} w={113} h={31} onPress={openLesson} label="Continue Unit" />
-
-      {/* explore levels */}
-      <Hit x={668} y={835} w={62} h={24} onPress={() => nav?.navigate('Specialties')} label="View All Levels" />
-      <Box x={244} y={862} w={497} h={140} style={{ overflow: 'hidden' }}>
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flex: 1 }} contentContainerStyle={{ width: u(4 + 106.3 * rows.length + 8), height: u(140) }}>
+        {/* explore levels */}
+        <SectionTitle action="View All Levels" onAction={() => go('Specialties')}>Explore Learning Levels</SectionTitle>
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 10, paddingRight: 8 }}>
           {rows.map((r, i) => {
             const isCur = current?.level === r.level;
             const complete = r.done >= r.total;
             return (
-              <TouchableOpacity key={r.level} accessibilityLabel={`Level ${r.level}`}
-                onPress={() => (r.nextLessonId ? nav?.navigate('LessonDetail', { lessonId: r.nextLessonId }) : nav?.navigate('Specialties'))}
-                style={{ position: 'absolute', left: u(4 + 106.3 * i), top: u(5), width: u(97), height: u(130), borderRadius: u(13), borderWidth: Math.max(1, u(1.4)),
-                  borderColor: isCur ? 'rgba(60,220,240,0.9)' : 'rgba(60,200,235,0.4)', backgroundColor: isCur ? 'rgba(40,160,185,0.4)' : 'rgba(10,55,95,0.55)' }}>
-                <View style={{ position: 'absolute', left: u(8), top: u(6), width: u(34), height: u(34), borderRadius: 999, backgroundColor: 'rgba(10,60,95,0.8)', alignItems: 'center', justifyContent: 'center' }}>
-                  <Ionicons name={LEVEL_ICONS[i]} size={u(18)} color="#EAFBFF" />
+              <Pressable key={r.level} accessibilityRole="button" accessibilityLabel={`Level ${r.level}`}
+                onPress={() => (r.nextLessonId ? go('LessonDetail', { lessonId: r.nextLessonId }) : go('Specialties'))}
+                style={{ width: 128, borderRadius: 18, borderWidth: 1, borderColor: isCur ? UI.cyan : 'rgba(160,200,235,0.18)', backgroundColor: isCur ? 'rgba(0,229,255,0.12)' : 'rgba(255,255,255,0.05)', padding: 12, minHeight: 138 }}>
+                <Ionicons name={LEVEL_ICONS[i]} size={22} color={isCur ? UI.cyan : UI.text} />
+                <Text style={{ color: isCur ? UI.cyan : UI.text, fontSize: 14, fontWeight: '800', marginTop: 8 }}>{`Level ${r.level}`}</Text>
+                <Text numberOfLines={3} style={{ color: UI.muted, fontSize: 11, lineHeight: 15, marginTop: 2, flex: 1 }}>{r.title}</Text>
+                <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 6 }}>
+                  <Text style={{ color: isCur ? UI.cyan : UI.text, fontSize: 12 }}>{`${r.done}/${r.total}`}</Text>
+                  <Ionicons name={complete ? 'checkmark-circle' : 'arrow-forward'} size={complete ? 18 : 14} color={UI.cyan} />
                 </View>
-                <Text style={{ position: 'absolute', left: u(9), top: u(45), color: isCur ? '#3FE6F2' : '#fff', fontSize: u(11.5), fontWeight: '700' }}>{`Level ${r.level}`}</Text>
-                <Text numberOfLines={3} style={{ position: 'absolute', left: u(9), top: u(62), width: u(80), color: '#E9F3FC', fontSize: u(8.5), lineHeight: u(11.5) }}>{r.title}</Text>
-                <Text style={{ position: 'absolute', left: u(9), bottom: u(8), color: isCur ? '#3FE6F2' : '#E9F3FC', fontSize: u(9.5) }}>{`${r.done}/${r.total}`}</Text>
-                {complete ? <View style={{ position: 'absolute', right: u(7), bottom: u(6) }}><Ionicons name="checkmark-circle" size={u(16)} color={CYAN} /></View> : <View style={{ position: 'absolute', right: u(8), bottom: u(8) }}><Ionicons name="arrow-forward" size={u(11)} color={CYAN} /></View>}
-              </TouchableOpacity>
+              </Pressable>
             );
           })}
         </ScrollView>
-      </Box>
 
-      {/* tiles */}
-      <Hit x={237} y={1028} w={245} h={78} onPress={() => nav?.navigate('Store')} label="Store" />
-      <Hit x={496} y={1028} w={246} h={78} onPress={() => nav?.navigate('Forum')} label="Forum" />
-      <Hit x={237} y={1122} w={245} h={78} onPress={() => nav?.navigate('Challenges')} label="Challenges" />
-      <Hit x={496} y={1122} w={246} h={78} onPress={() => nav?.navigate('DoctorChannels')} label="Doctor Channels" />
+        {/* more */}
+        <View style={{ gap: 10, marginTop: 20 }}>
+          <Pressable onPress={() => go('Store')} accessibilityRole="button" accessibilityLabel="Store"><Tile icon="bag" title="Store" sub="Study resources" c1="#FF8A3D" c2="#FF4D6D" /></Pressable>
+          <Pressable onPress={() => go('Forum')} accessibilityRole="button" accessibilityLabel="Forum"><Tile icon="chatbubbles" title="Forum" sub="Ask and discuss" c1="#3B7BFF" c2="#8B5CF6" /></Pressable>
+          <Pressable onPress={() => go('Challenges')} accessibilityRole="button" accessibilityLabel="Challenges"><Tile icon="trophy" title="Challenges" sub="Daily goals and badges" c1="#FFB020" c2="#FF7A3D" /></Pressable>
+          <Pressable onPress={() => go('DoctorChannels')} accessibilityRole="button" accessibilityLabel="Doctor Channels"><Tile icon="medkit" title="Doctor Channels" sub="Specialty learning tracks" c1="#00C2E6" c2="#3B7BFF" /></Pressable>
+        </View>
 
-      {/* community */}
-      <Hit x={425} y={1220} w={57} h={22} onPress={() => nav?.navigate('Forum')} label="View All Community" />
-      {posts.map((p, i) => {
-        const cy = [1258.6, 1301.5, 1345][i];
-        return (
-          <React.Fragment key={p.id}>
-            <Clip x={293} y={cy - 8} w={180} size={11.5} weight="700" color="#FFFFFF">{p.title}</Clip>
-            <DText x={293} y={cy + 8} size={9.5} lh={14} color="#AFC6DD">{`${p.timeAgo}  ·  ${p.comments} replies`}</DText>
-            <Box x={412} y={cy + 8.5} w={38} h={13} style={{ borderRadius: 7, borderWidth: 1, borderColor: 'rgba(255,200,80,0.8)', alignItems: 'center', justifyContent: 'center' }}>
-              <Text style={{ color: '#FFD27A', fontSize: u(8) }}>Sample</Text>
-            </Box>
-            <Hit x={240} y={cy - 16} w={240} h={40} onPress={() => nav?.navigate('Forum')} label={`Post ${p.title}`} />
-          </React.Fragment>
-        );
-      })}
-
-      {/* up next */}
-      <DText x={547} y={1221} w={120} size={11.5} lh={18} weight="700">Up Next</DText>
-      <Hit x={680} y={1220} w={50} h={22} onPress={() => nav?.navigate('Main', { screen: 'Quizzes' })} label="View All Quizzes" />
-      {upNext.length === 0 ? <DText x={547} y={1280} w={170} size={10.5} color="#AFC6DD">All quiz sets attempted.</DText> : null}
-      {upNext.map((s, i) => {
-        const cy = [1260.8, 1303.8, 1347.8][i];
-        const by = [1269.8, 1312.7, 1355.6][i];
-        return (
-          <React.Fragment key={s.id}>
-            <Clip x={547} y={cy - 8} w={132} size={11} weight="700" color="#FFFFFF">{s.title}</Clip>
-            <DText x={547} y={cy + 8} w={132} size={9.2} lh={14} color="#AFC6DD">{`${s.questions.length} questions · ${quizKind(s)}`}</DText>
-            <Hit x={683} y={by - 12} w={46} h={24} onPress={() => nav?.navigate('QuizRunner', { setId: s.id })} label={`Start ${s.title}`} />
-          </React.Fragment>
-        );
-      })}
-
-      {results.length > 0 || searchQuery.trim().length > 0 ? (
-        <Box x={238} y={108} w={366} style={{ backgroundColor: '#0A2036', borderRadius: u(14), borderWidth: 1, borderColor: 'rgba(60,200,235,0.5)', padding: u(8) }}>
-          {results.length === 0 ? (
-            <Text style={{ color: '#BBD3EA', fontSize: u(11) }}>{`Nothing found for "${searchQuery.trim()}". Try a lesson, disease or quiz name.`}</Text>
-          ) : results.map((r) => (
-            <TouchableOpacity key={r.key} onPress={r.go} accessibilityLabel={`${r.kind} ${r.title}`} style={{ paddingVertical: u(5) }}>
-              <Text style={{ color: CYAN, fontSize: u(8.5), fontWeight: '700' }}>{r.kind.toUpperCase()}</Text>
-              <Text numberOfLines={1} style={{ color: '#fff', fontSize: u(11.5), fontWeight: '700' }}>{r.title}</Text>
-              <Text numberOfLines={1} style={{ color: '#9FC0E0', fontSize: u(9.5) }}>{r.sub}</Text>
-            </TouchableOpacity>
+        {/* community */}
+        <SectionTitle action="View All" onAction={() => go('Forum')}>Community</SectionTitle>
+        <Glass style={{ gap: 12 }}>
+          {posts.map((p) => (
+            <Pressable key={p.id} onPress={() => go('Forum')} accessibilityLabel={`Post ${p.title}`}>
+              <Text numberOfLines={1} style={{ color: UI.text, fontSize: 14, fontWeight: '700' }}>{p.title}</Text>
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 3 }}>
+                <Text style={{ color: UI.muted, fontSize: 11.5 }}>{`${p.timeAgo}  ·  ${p.comments} replies`}</Text>
+                <Text style={{ color: '#FFD27A', fontSize: 10, borderWidth: 1, borderColor: 'rgba(255,200,80,0.8)', borderRadius: 7, paddingHorizontal: 6 }}>Sample</Text>
+              </View>
+            </Pressable>
           ))}
-        </Box>
-      ) : null}
-    </>
+        </Glass>
+
+        {/* up next */}
+        <SectionTitle action="View All Quizzes" onAction={() => go('Main', { screen: 'Quizzes' })}>Up Next</SectionTitle>
+        <Glass style={{ gap: 12 }}>
+          {upNext.length === 0 ? <Text style={{ color: UI.muted, fontSize: 13 }}>All quiz sets attempted.</Text> : null}
+          {upNext.map((q) => (
+            <View key={q.id} style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+              <View style={{ flex: 1 }}>
+                <Text numberOfLines={1} style={{ color: UI.text, fontSize: 14, fontWeight: '700' }}>{q.title}</Text>
+                <Text style={{ color: UI.muted, fontSize: 11.5 }}>{`${q.questions.length} questions · ${quizKind(q)}`}</Text>
+              </View>
+              <Pressable onPress={() => go('QuizRunner', { setId: q.id })} accessibilityRole="button" accessibilityLabel={`Start ${q.title}`}><Pill on label="Start" /></Pressable>
+            </View>
+          ))}
+        </Glass>
+      </ScrollView>
+      <SideDrawer open={menuOpen} onClose={() => setMenuOpen(false)} navigation={nav as never} current="Home" />
+    </Screen>
   );
 }
 
+const hb = { width: 42, height: 42, borderRadius: 14, backgroundColor: 'rgba(255,255,255,0.07)', borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' } as const;
+
 export default function HomeScreen({ navigation }: HomeScreenProps) {
-  return (
-    <DesignCanvas bg={require('../../assets/design/bg-home.jpg')} designW={800} designH={1600} coordScale={CS}>
-      <Inner navigation={navigation} />
-    </DesignCanvas>
-  );
+  return <Inner navigation={navigation} />;
 }

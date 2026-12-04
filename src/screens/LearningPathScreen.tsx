@@ -1,59 +1,23 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Text, TouchableOpacity, View } from 'react-native';
+import { Pressable, ScrollView, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
-import DesignCanvas, { Box, DText, Hit, useDesign } from '../components/DesignCanvas';
-import AppShell, { type ShellLayout } from '../components/AppShell';
-import ProgressRing from '../components/ProgressRing';
+import SideDrawer from '../components/SideDrawer';
+import { Screen, Glass, Pill, UI } from '../ui/kit2';
+import { Mascot } from '../ui/kit2';
 import { ALL_LESSONS, ALL_QUIZ_SETS } from '../data/catalog';
 import { CLINICAL_CASES } from '../data/clinicalCases';
 import { CURRICULUM_LEVELS, curriculumLessonsByLevel } from '../data/curriculum';
 import { useProgressOptional } from '../state/ProgressContext';
-import { useShellCounts } from '../state/useShellCounts';
 
 type AppNavigation = NavigationProp<RootStackParamList & TabParamList>;
 
 /**
- * Learning Path, laid out on the owner's design_19 (800 x 1600, stretched to
- * 18 level rows). Coordinates are in the 758 x 1516 viewer space of the
- * design (coordScale 1.0554), same as the Store screen.
- *
- * Real data: the 18 levels and their titles, lesson counts and progress, the
- * current level, quiz-set and clinical-case counts per level, unread badge
- * and the user card. Differences vs the design: no padlocks (every lesson
- * is open, so nothing is locked), level titles are the real curriculum
- * titles, Certificates and Level Rewards say honestly that they are not
- * available, the design's "65%" is the real overall completion.
+ * Learning Path in the v5 native layout: pick a level, see its lessons in teaching
+ * order (numbered), and all 18 levels with real progress, quiz-set and case counts.
+ * Every lesson is open, so nothing is locked.
  */
-const CS = 1.0554;
-const CYAN = '#19E6F4';
-const LIST_TOP = 540;
-const PITCH = 102 / CS; // one level row, viewer px (the stretched background uses 102 design px)
-const TALL_H = 2519; // background height, design px
-const SHIFT = (TALL_H - 1600) / CS; // extra viewer px the 18 rows add above the tab bar
-
-export const LEARNING_PATH_LAYOUT: ShellLayout = {
-  items: [
-    ['Home', 230], ['Learning Path', 285], ['Levels & Courses', 340], ['Exams & Quizzes', 392],
-    ['Clinical Cases', 445], ['Simulation Lab', 498], ['Study Plan', 552], ['Store', 606],
-    ['Forum', 660], ['Doctor Channels', 715], ['Challenges', 770], ['Community', 825],
-    ['Library & Resources', 880], ['Messages', 935], ['Notifications', 992], ['Settings', 1049],
-  ].map(([label, y]) => ({ label: label as string, y: y as number })),
-  itemW: 214,
-  badges: [{ y: 935 }, { y: 992 }],
-  badgeX: 180,
-  badgeSize: 26,
-  badgeFont: 13,
-  initials: { x: 32, y: 1266, w: 30, h: 24, size: 14 },
-  name: { x: 79, y: 1263, w: 100, size: 12 },
-  role: { y: 1283, size: 10 },
-  card: { x: 14, y: 1252, w: 192, h: 52 },
-  logout: { x: 14, y: 1322, w: 120, h: 40 },
-  tabs: [['Home', 273], ['Learn', 378], ['Store', 487], ['Forum', 593], ['More', 699]].map(([label, x]) => ({ label: label as string, x: x as number })),
-  tabY: 1413 + SHIFT,
-};
-
 const ICONS: (keyof typeof Ionicons.glyphMap)[] = [
   'medkit-outline', 'body-outline', 'bug-outline', 'pulse-outline', 'bandage-outline', 'medical-outline',
   'nutrition-outline', 'heart-outline', 'fitness-outline', 'woman-outline', 'happy-outline', 'bulb-outline',
@@ -97,122 +61,117 @@ export function currentLevelOf(rows: LevelRow[]): LevelRow | undefined {
   return rows.find((r) => r.done < r.total);
 }
 
+
+interface PathItem { id: string; title: string; done: boolean }
+
 function Inner({ navigation }: { navigation?: AppNavigation }) {
-  const { u } = useDesign();
-  const { unread } = useShellCounts();
   const { completedLessonIds } = useProgressOptional();
-  const [notice, setNotice] = useState<string | null>(null);
+  const [menuOpen, setMenuOpen] = useState(false);
   const rows = useMemo(() => buildLevelRows(completedLessonIds), [completedLessonIds]);
   const current = currentLevelOf(rows);
-  const totalLessons = rows.reduce((n, r) => n + r.total, 0);
-  const totalDone = rows.reduce((n, r) => n + r.done, 0);
-  const overallPct = totalLessons === 0 ? 0 : Math.round((totalDone / totalLessons) * 100);
-  const hero = current ?? rows[rows.length - 1];
+  const [picked, setPicked] = useState<number | null>(null);
   const nav = navigation as { navigate: (n: string, p?: object) => void } | undefined;
-  // Learn is a bottom-tab screen: hide the native tab bar (the design has its own).
+  // Learn is a bottom-tab screen with its own header here.
   useEffect(() => {
     const n = navigation as { setOptions?: (o: object) => void } | undefined;
-    n?.setOptions?.({ headerShown: false, tabBarStyle: { display: 'none' } });
-    return () => n?.setOptions?.({ tabBarStyle: undefined });
+    n?.setOptions?.({ headerShown: false });
   }, [navigation]);
 
-  const openLevel = (r: LevelRow) => {
-    if (r.nextLessonId) nav?.navigate('LessonDetail', { lessonId: r.nextLessonId });
-    else setNotice(`Level ${r.level} is complete. All of its lessons are done.`);
-  };
+  const shown = rows.find((r) => r.level === (picked ?? current?.level ?? rows[rows.length - 1].level)) ?? rows[0];
+  const items: PathItem[] = useMemo(() => {
+    const full = ALL_LESSONS.filter((l) => l.level === shown.level);
+    const drafts = curriculumLessonsByLevel(shown.level).filter((d) => !full.some((f) => f.id === d.id));
+    return [...full, ...drafts].map((l) => ({ id: l.id, title: l.title, done: completedLessonIds.has(l.id) }));
+  }, [shown.level, completedLessonIds]);
+  const nextIdx = items.findIndex((x) => !x.done);
+  const open = (id: string) => nav?.navigate('LessonDetail', { lessonId: id });
 
   return (
-    <>
-      <AppShell navigation={navigation as never} current="Learn" layout={LEARNING_PATH_LAYOUT} />
-      <Hit x={228} y={50} w={44} h={50} onPress={() => nav?.navigate('Main', { screen: 'Home' })} label="Back" />
-      <Hit x={612} y={50} w={44} h={50} onPress={() => nav?.navigate('Library')} label="Search" />
-      <Hit x={668} y={50} w={50} h={50} onPress={() => nav?.navigate('Notifications')} label="Notifications" />
-      {unread > 0 ? (
-        <Box x={689} y={53} w={18} h={18} style={{ borderRadius: 999, backgroundColor: '#E5343F', alignItems: 'center', justifyContent: 'center' }}>
-          <Text style={{ color: '#fff', fontSize: u(10), fontWeight: '700' }}>{unread > 9 ? '9+' : String(unread)}</Text>
-        </Box>
-      ) : null}
+    <Screen>
+      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 28 }} showsVerticalScrollIndicator={false}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+          <Pressable onPress={() => setMenuOpen(true)} accessibilityRole="button" accessibilityLabel="Open menu" style={hb}><Ionicons name="menu" size={22} color={UI.text} /></Pressable>
+          <Text style={{ color: UI.text, fontSize: 22, fontWeight: '800', flex: 1 }}>Learning Path</Text>
+          <Pressable onPress={() => nav?.navigate('Library')} accessibilityRole="button" accessibilityLabel="Search" style={hb}><Ionicons name="search" size={20} color={UI.text} /></Pressable>
+        </View>
 
-      {/* hero */}
-      <Box x={236} y={241} w={96} h={96} style={{ borderRadius: 999, borderWidth: u(10), borderColor: 'rgba(32,115,155,0.75)' }} />
-      <Box x={236} y={241} w={96} h={96}>
-        <ProgressRing progress={hero.level / 18} size={u(96)} thickness={u(12)} label="" />
-      </Box>
-      <DText x={236} y={266} w={96} size={34} weight="700" align="center">{String(hero.level)}</DText>
-      <DText x={236} y={300} w={96} size={11} color="#9FC0E0" align="center">/18</DText>
-      <DText x={347} y={252} size={11.5} weight="600" color={CYAN}>{current ? 'Current Level' : 'All levels complete'}</DText>
-      <DText x={347} y={268} size={19} weight="700">{`Level ${hero.level}`}</DText>
-      <Box x={347} y={290} w={122}>
-        <Text numberOfLines={1} style={{ color: '#E3F0FC', fontSize: u(10.5) }}>{hero.title}</Text>
-      </Box>
-      <Box x={347} y={314} w={108} h={7} style={{ borderRadius: u(4), backgroundColor: 'rgba(32,115,155,0.8)', overflow: 'hidden' }}>
-        <View style={{ width: `${hero.pct}%`, height: '100%', backgroundColor: CYAN, borderRadius: u(4) }} />
-      </Box>
-      <DText x={347} y={328} size={11} weight="600" color={CYAN}>{`${hero.done}/${hero.total} completed`}</DText>
-      <DText x={640} y={330} w={82} size={14} weight="600" align="right">{`${overallPct}%`}</DText>
-      <DText x={640} y={346} w={82} size={9} color="#9FC0E0" align="right">overall</DText>
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8, paddingVertical: 14 }}>
+          {rows.map((r) => (
+            <Pressable key={r.level} onPress={() => setPicked(r.level)} accessibilityRole="button" accessibilityLabel={`Show Level ${r.level}`}>
+              <Pill on={r.level === shown.level} label={`Level ${r.level}`} />
+            </Pressable>
+          ))}
+        </ScrollView>
 
-      {/* tab chips: Learning Path is this screen */}
-      <Hit x={400} y={380} w={116} h={76} onPress={() => nav?.navigate('StudyPlan')} label="My Progress" />
-      <Hit x={514} y={380} w={116} h={76} onPress={() => setNotice('Certificates are not available yet. The app has no certificate data.')} label="Certificates" />
-      <Hit x={628} y={380} w={116} h={76} onPress={() => setNotice('Level Rewards are not available yet. The app has no reward data.')} label="Level Rewards" />
-      <Hit x={592} y={488} w={126} h={34} onPress={() => nav?.navigate('StudyPlan')} label="View Progress" />
+        <Glass glow style={{ padding: 18 }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+            <View style={{ flex: 1 }}>
+              <Text style={{ color: UI.cyan, fontSize: 12, fontWeight: '800' }}>{`LEVEL ${shown.level} · ${shown.total} LESSONS`}</Text>
+              <Text style={{ color: UI.text, fontSize: 21, fontWeight: '800', marginTop: 4 }}>{shown.title}</Text>
+              <Text style={{ color: UI.muted, fontSize: 12.5, marginTop: 6 }}>{`${shown.done} of ${shown.total} complete · ${shown.pct}%`}</Text>
+            </View>
+            <Mascot size={64} />
+          </View>
+          <View style={{ height: 8, borderRadius: 4, backgroundColor: 'rgba(255,255,255,0.12)', marginTop: 12, overflow: 'hidden' }}>
+            <View style={{ width: `${shown.pct}%`, height: '100%', backgroundColor: UI.cyan, borderRadius: 4 }} />
+          </View>
+        </Glass>
 
-      {notice ? (
-        <Box x={236} y={457} w={506}>
-          <TouchableOpacity onPress={() => setNotice(null)} accessibilityLabel="Dismiss notice">
-            <Text style={{ color: '#E3F0FC', fontSize: u(10.5), textAlign: 'center', backgroundColor: 'rgba(8,38,68,0.92)', paddingVertical: u(4), borderRadius: u(8), overflow: 'hidden' }}>{notice}</Text>
-          </TouchableOpacity>
-        </Box>
-      ) : null}
-
-      {rows.map((r, i) => {
-        const T = LIST_TOP + i * PITCH;
-        const isCur = current?.level === r.level;
-        const label = r.done >= r.total ? 'Review' : r.done > 0 ? 'Continue' : 'Start';
-        return (
-          <React.Fragment key={r.level}>
-            {isCur ? (
-              <Box x={234} y={T - 1} w={508} h={90} style={{ borderRadius: u(14), borderWidth: Math.max(1.5, u(1.6)), borderColor: CYAN, shadowColor: CYAN, shadowOpacity: 0.7, shadowRadius: u(9), shadowOffset: { width: 0, height: 0 }, backgroundColor: 'rgba(25,230,244,0.05)' }} />
-            ) : null}
-            <Box x={246} y={T + 21} w={36} h={36} style={{ borderRadius: 999, borderWidth: Math.max(1.5, u(1.4)), borderColor: 'rgba(25,230,244,0.7)', backgroundColor: 'rgba(10,60,95,0.7)', alignItems: 'center', justifyContent: 'center' }}>
-              <Text style={{ color: '#fff', fontSize: u(r.level > 9 ? 15 : 18), fontWeight: '700' }}>{String(r.level)}</Text>
-            </Box>
-            <Box x={297} y={T + 11} w={56} h={56} style={{ borderRadius: 999, borderWidth: Math.max(1, u(1.2)), borderColor: 'rgba(60,200,235,0.55)', backgroundColor: 'rgba(8,48,82,0.8)', alignItems: 'center', justifyContent: 'center' }}>
-              <Ionicons name={ICONS[i]} size={u(28)} color={CYAN} />
-            </Box>
-            <DText x={368} y={T + 10} size={13.5} weight="600">{`Level ${r.level}`}</DText>
-            <Box x={368} y={T + 30} w={255}>
-              <Text numberOfLines={1} style={{ color: '#E3F0FC', fontSize: u(10.5) }}>{r.title}</Text>
-            </Box>
-            <DText x={368} y={T + 49} size={9} color="#5FD6F2">{`${r.done}/${r.total} lessons  ·  ${r.quizSets} quiz  ·  ${r.cases} case`}</DText>
-            <Box x={368} y={T + 69} w={182} h={7} style={{ borderRadius: u(4), backgroundColor: 'rgba(32,115,155,0.8)', overflow: 'hidden' }}>
-              <View style={{ width: `${r.pct}%`, height: '100%', backgroundColor: CYAN, borderRadius: u(4) }} />
-            </Box>
-            <DText x={548} y={T + 64} w={40} size={10} color="#E3F0FC" align="right">{`${r.pct}%`}</DText>
-            {isCur ? (
-              <Box x={665} y={T + 3} w={66} h={21} style={{ borderRadius: 999, backgroundColor: CYAN, alignItems: 'center', justifyContent: 'center' }}>
-                <Text style={{ color: '#04101F', fontSize: u(10.5), fontWeight: '700' }}>Current</Text>
-              </Box>
-            ) : null}
-            <Box x={633} y={T + 48} w={98} h={31} style={{ borderRadius: 999, backgroundColor: CYAN, alignItems: 'center', justifyContent: 'center' }}>
-              <View style={{ flexDirection: 'row', alignItems: 'center' }}>
-                <Text style={{ color: '#04101F', fontSize: u(11.5), fontWeight: '700' }}>{label}</Text>
-                <Ionicons name="arrow-forward" size={u(12)} color="#04101F" style={{ marginLeft: u(4) }} />
+        {/* lesson path: lessons in teaching order, numbered */}
+        <View style={{ marginTop: 18 }}>
+          {items.map((it, i) => {
+            const isNext = i === nextIdx;
+            const left = i % 2 === 0;
+            return (
+              <View key={it.id}>
+                <Pressable onPress={() => open(it.id)} accessibilityRole="button" accessibilityLabel={`Lesson ${i + 1} ${it.title}`}
+                  style={{ flexDirection: left ? 'row' : 'row-reverse', alignItems: 'center', gap: 12, paddingHorizontal: left ? 8 : 8 }}>
+                  <View style={{ width: isNext ? 64 : 52, height: isNext ? 64 : 52, borderRadius: 32, alignItems: 'center', justifyContent: 'center',
+                    backgroundColor: it.done ? '#1FA97A' : isNext ? UI.cyan : 'rgba(255,255,255,0.08)', borderWidth: 3, borderColor: it.done ? 'rgba(120,255,200,0.5)' : isNext ? 'rgba(255,255,255,0.6)' : 'rgba(160,200,235,0.25)' }}>
+                    {it.done ? <Ionicons name="checkmark" size={26} color="#fff" /> : isNext ? <Ionicons name="play" size={26} color="#032030" /> : <Text style={{ color: UI.text, fontSize: 15, fontWeight: '800' }}>{String(i + 1)}</Text>}
+                  </View>
+                  <View style={{ flex: 1, alignItems: left ? 'flex-start' : 'flex-end' }}>
+                    <Text style={{ color: isNext ? UI.cyan : UI.muted, fontSize: 11, fontWeight: '800' }}>{isNext ? 'UP NEXT' : `LESSON ${i + 1}`}</Text>
+                    <Text numberOfLines={2} style={{ color: UI.text, fontSize: 14, fontWeight: '700', textAlign: left ? 'left' : 'right' }}>{it.title}</Text>
+                  </View>
+                </Pressable>
+                {i < items.length - 1 ? <View style={{ height: 18, width: 2, marginLeft: left ? 33 : undefined, marginRight: left ? undefined : 33, alignSelf: left ? 'flex-start' : 'flex-end', backgroundColor: 'rgba(0,229,255,0.25)' }} /> : null}
               </View>
-            </Box>
-            <Hit x={236} y={T} w={506} h={88} onPress={() => openLevel(r)} label={`Level ${r.level} ${label}`} />
-          </React.Fragment>
-        );
-      })}
-    </>
+            );
+          })}
+        </View>
+
+        {/* all levels */}
+        <Text style={{ color: UI.text, fontSize: 17, fontWeight: '800', marginTop: 26, marginBottom: 10 }}>All 18 levels</Text>
+        <View style={{ gap: 10 }}>
+          {rows.map((r, i) => {
+            const isCur = current?.level === r.level;
+            const state = r.done >= r.total ? 'Done' : isCur ? 'Current' : r.done > 0 ? 'Continue' : 'Start';
+            return (
+              <Pressable key={r.level} onPress={() => setPicked(r.level)} accessibilityRole="button" accessibilityLabel={`Level ${r.level} ${r.title}`}>
+                <Glass glow={isCur} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, padding: 14 }}>
+                  <View style={{ width: 42, height: 42, borderRadius: 14, backgroundColor: 'rgba(0,229,255,0.12)', alignItems: 'center', justifyContent: 'center' }}>
+                    <Ionicons name={ICONS[i]} size={21} color={UI.cyan} />
+                  </View>
+                  <View style={{ flex: 1 }}>
+                    <Text style={{ color: UI.text, fontSize: 14.5, fontWeight: '800' }}>{`Level ${r.level}`}</Text>
+                    <Text numberOfLines={2} style={{ color: UI.muted, fontSize: 12 }}>{r.title}</Text>
+                    <Text style={{ color: UI.muted, fontSize: 11.5, marginTop: 2 }}>{`${r.done}/${r.total} lessons · ${r.quizSets} quiz sets · ${r.cases} cases`}</Text>
+                  </View>
+                  <Pill on={isCur} label={state} />
+                </Glass>
+              </Pressable>
+            );
+          })}
+        </View>
+      </ScrollView>
+      <SideDrawer open={menuOpen} onClose={() => setMenuOpen(false)} navigation={nav as never} current="Learn" />
+    </Screen>
   );
 }
 
+const hb = { width: 42, height: 42, borderRadius: 14, backgroundColor: 'rgba(255,255,255,0.07)', borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' } as const;
+
 export default function LearningPathScreen({ navigation }: { navigation?: AppNavigation }) {
-  return (
-    <DesignCanvas bg={require('../../assets/design/bg-learningpath.jpg')} designW={800} designH={TALL_H} coordScale={CS}>
-      <Inner navigation={navigation} />
-    </DesignCanvas>
-  );
+  return <Inner navigation={navigation} />;
 }
