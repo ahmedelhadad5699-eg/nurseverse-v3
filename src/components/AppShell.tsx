@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { Text } from 'react-native';
-import { Box, DText, Hit, useDesign } from './DesignCanvas';
+import { Box, DText, Hit, SIDEBAR_EDGE, useDesign, useRegisterShell } from './DesignCanvas';
 import { useProfileOptional, initials } from '../state/ProfileContext';
 import { useShellCounts } from '../state/useShellCounts';
 
@@ -136,6 +136,7 @@ export default function AppShell({ navigation, current, hideTabBar = false, layo
   const { u } = useDesign();
   const { profile, signOut } = useProfileOptional();
   const { unread } = useShellCounts();
+  useRegisterShell({ edge: SIDEBAR_EDGE[current ?? ''] ?? 0, navigation, current });
   useEffect(() => {
     navigation?.setOptions?.({ headerShown: false });
     if (hideTabBar) {
@@ -165,17 +166,6 @@ export default function AppShell({ navigation, current, hideTabBar = false, layo
   const role = profile?.role ?? 'Local profile';
   return (
     <>
-      {L.items.map((it) => (
-        <Hit key={it.label} x={0} y={it.y - 22} w={L.itemW} h={44} onPress={() => go(navigation, ITEM_TARGETS[it.label], current)} label={it.label} />
-      ))}
-      {badge(L.badges[L.badges.length - 1].y)}
-      <Box x={L.initials.x} y={L.initials.y} w={L.initials.w} h={L.initials.h} style={{ alignItems: 'center', justifyContent: 'center' }}>
-        <Text style={{ color: '#FFFFFF', fontSize: u(L.initials.size), fontWeight: '700' }}>{initials(name)}</Text>
-      </Box>
-      <DText x={L.name.x} y={L.name.y} w={L.name.w} size={L.name.size} weight="700">{name.length > 15 ? name.slice(0, 14) + '…' : name}</DText>
-      <DText x={L.name.x} y={L.role.y} w={L.name.w} size={L.role.size} color="#9FC0E0">{role}</DText>
-      <Hit x={L.card.x} y={L.card.y} w={L.card.w} h={L.card.h} onPress={() => navigation?.navigate('Profile')} label="Profile" />
-      <Hit x={L.logout.x} y={L.logout.y} w={L.logout.w} h={L.logout.h} onPress={() => { signOut(); navigation?.navigate('SignIn'); }} label="Log Out" />
       {L.tabs.map((t) => (
         <Hit key={t.label} x={t.x - 44} y={L.tabY} w={88} h={68} onPress={() => go(navigation, TAB_TARGETS[t.label], current)} label={`${t.label} tab`} />
       ))}

@@ -2,7 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { ScrollView, Text, TouchableOpacity, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import type { AuthNavigation } from '../navigation/authRoutes';
-import DesignCanvas, { Box, DInput, DText, Hit, useDesign } from '../components/DesignCanvas';
+import DesignCanvas, { Box, DInput, DText, Hit, useDesign, BrandLogo } from '../components/DesignCanvas';
 import {
   ROLES,
   useProfileOptional,
@@ -192,6 +192,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
   // ---------- Step 1 ----------
   const step1 = (
     <DesignCanvas bg={bgs[1]} designW={738} designH={1600} coordScale={CS}>
+      <BrandLogo x={52} y={30} h={150} />
       <DText x={58} y={198} size={34} weight="500">Join Our</DText>
       <DText x={58} y={236} size={34} weight="600" color={CYAN}>Nursing Community</DText>
       <DText x={58} y={289} size={17.5} color="#EAF4FF">Learn. Grow. Make a Difference.</DText>
@@ -239,6 +240,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
   );
   const step2 = (
     <DesignCanvas bg={bgs[2]} designW={738} designH={1600} coordScale={CS}>
+      <BrandLogo x={52} y={30} h={150} />
       <DText x={58} y={207} size={44} weight="700">Academic</DText>
       <DText x={58} y={250} size={46} weight="700" color={CYAN}>Information</DText>
       <DText x={58} y={320} w={310} size={16.3} lh={23.5} color="#EAF4FF">
@@ -281,6 +283,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
   ];
   const step3 = (
     <DesignCanvas bg={bgs[3]} designW={738} designH={1600} coordScale={CS}>
+      <BrandLogo x={52} y={30} h={150} />
       <DText x={57} y={248} size={38} weight="600">Choose Your</DText>
       <DText x={57} y={292} size={54} weight="700" color={CYAN}>Role</DText>
       <DText x={57} y={359} w={290} size={17} lh={23.5} color="#EAF4FF">
@@ -320,6 +323,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
   const roleDesc = role ? ROLES.find((r) => r.id === role)?.description ?? '' : '';
   const step4 = (
     <DesignCanvas bg={bgs[4]} designW={738} designH={1600} coordScale={CS}>
+      <BrandLogo x={52} y={30} h={150} />
       <DText x={52} y={194} size={36} weight="700">Final Review &</DText>
       <DText x={52} y={230} size={44} weight="700" color={CYAN}>Create Account</DText>
       <DText x={52} y={293} w={320} size={16} lh={22} color="#EAF4FF">

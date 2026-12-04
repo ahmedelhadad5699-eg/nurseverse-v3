@@ -2,7 +2,7 @@ import React from 'react';
 import { Text, TouchableOpacity, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import type { AuthNavigation } from '../navigation/authRoutes';
-import DesignCanvas, { Box, useDesign } from '../components/DesignCanvas';
+import DesignCanvas, { Box, useDesign, BrandLogo } from '../components/DesignCanvas';
 
 interface WelcomeScreenProps {
   navigation?: AuthNavigation;
@@ -27,6 +27,7 @@ function Inner({ navigation }: WelcomeScreenProps) {
   const { u } = useDesign();
   return (
     <>
+      <BrandLogo x={0} y={70} h={200} centerW={738} />
       <Box x={0.0} y={752.2} w={738.0}>
         <Text style={{ color: '#FFFFFF', fontSize: u(45.9), fontWeight: '700', textAlign: 'center', lineHeight: u(54.7) }}>
           Welcome to

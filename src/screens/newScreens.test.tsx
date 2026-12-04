@@ -217,7 +217,8 @@ describe('Store design screen', () => {
       return false;
     });
     expect(labels).toContain('Add Premium Scrub Set to cart');
-    expect(labels).toContain('Notifications');
-    expect(labels).toContain('Log Out');
+    // Sidebar shell targets moved to the drawer; the art's bottom tabs remain.
+    expect(labels).toContain('Store tab');
+    expect(labels).toContain('Forum tab');
   });
 });

@@ -1,4 +1,4 @@
-import React, { createContext, useContext } from 'react';
+import React, { createContext, useCallback, useContext, useLayoutEffect, useState } from 'react';
 import { Image, ImageSourcePropType, ScrollView, Text, TextInput, TouchableOpacity, View, ViewStyle, useWindowDimensions } from 'react-native';
 
 /**
@@ -7,12 +7,46 @@ import { Image, ImageSourcePropType, ScrollView, Text, TextInput, TouchableOpaci
  * phone width, so positions, sizes and spacing match the design 1:1.
  * The background is the owner's own artwork with the live UI erased.
  */
+import SideDrawer, { SHELL_LABEL } from './SideDrawer';
+
 interface Ctx {
   k: number;
   u: (n: number) => number;
 }
 const DesignCtx = createContext<Ctx>({ k: 1, u: (n) => n });
 export const useDesign = () => useContext(DesignCtx);
+
+/**
+ * The owner's designs draw a permanent sidebar into the artwork. On a phone it
+ * eats a third of the width, so the canvas crops it away (edge = its right
+ * edge in design px) and a menu button opens a real drawer instead.
+ */
+export interface ShellRegistration {
+  edge: number;
+  navigation?: { navigate: (name: string, params?: object) => void };
+  current?: string;
+}
+const ShellRegCtx = createContext<(r: ShellRegistration | null) => void>(() => undefined);
+
+/** Screens call this (via AppShell / DesignShell / their own canvas) to turn the drawer on. */
+export function useRegisterShell(reg: ShellRegistration | null) {
+  const register = useContext(ShellRegCtx);
+  const edge = reg?.edge;
+  const nav = reg?.navigation;
+  const current = reg?.current;
+  useLayoutEffect(() => {
+    register(edge ? { edge, navigation: nav, current } : null);
+    return () => register(null);
+  }, [register, edge, nav, current]);
+}
+
+/** Sidebar right edge (design px) for each screen's artwork, measured from the images. */
+export const SIDEBAR_EDGE: Record<string, number> = {
+  Home: 232, Learn: 229, Specialties: 213, Quizzes: 230, Library: 180, Store: 215,
+  Notifications: 181, Profile: 177, Settings: 183, Challenges: 212, Messages: 180,
+  DoctorChannels: 215, ClinicalCases: 230, SimulationLab: 229, Community: 181,
+  Forum: 216, StudyPlan: 233, StudyPlanPhone: 183, StudyPlanSchedule: 231,
+};
 
 interface CanvasProps {
   bg: ImageSourcePropType;
@@ -30,24 +64,69 @@ export default function DesignCanvas({ bg, designW, designH, children, backgroun
   const W = Math.min(width, 480);
   const k = W / designW;
   const u = (n: number) => n * k * coordScale;
+  const [shell, setShell] = useState<ShellRegistration | null>(null);
+  const [open, setOpen] = useState(false);
+  const register = useCallback((r: ShellRegistration | null) => setShell(r), []);
+  // Crop the sidebar and zoom the rest so it fills the phone width.
+  const crop = shell ? shell.edge * k : 0;
+  const zoom = shell ? W / (W - crop) : 1;
+  const pageH = designH * k;
   return (
-    <DesignCtx.Provider value={{ k: k * coordScale, u }}>
-      <ScrollView
-        style={{ flex: 1, backgroundColor: backgroundColor ?? '#03101e' }}
-        contentContainerStyle={{ alignItems: 'center' }}
-        showsVerticalScrollIndicator={false}
-      >
-        <View style={{ width: W, height: designH * k }}>
-          <Image
-            source={bg}
-            style={{ position: 'absolute', left: 0, top: 0, width: W, height: designH * k }}
-            resizeMode="stretch"
-            accessibilityIgnoresInvertColors
-          />
-          {children}
+    <ShellRegCtx.Provider value={register}>
+      <DesignCtx.Provider value={{ k: k * coordScale, u }}>
+        <View style={{ flex: 1, backgroundColor: backgroundColor ?? '#03101e', paddingTop: shell ? 52 : 0 }}>
+          <ScrollView
+            style={{ flex: 1 }}
+            contentContainerStyle={{ alignItems: 'center' }}
+            showsVerticalScrollIndicator={false}
+          >
+            <View style={{ width: W, height: pageH * zoom, overflow: 'hidden' }}>
+              <View
+                style={{
+                  width: W,
+                  height: pageH,
+                  transformOrigin: 'left top',
+                  transform: [{ scale: zoom }, { translateX: -crop }],
+                }}
+              >
+                <Image
+                  source={bg}
+                  style={{ position: 'absolute', left: 0, top: 0, width: W, height: pageH }}
+                  resizeMode="stretch"
+                  accessibilityIgnoresInvertColors
+                />
+                {children}
+              </View>
+            </View>
+          </ScrollView>
+          {shell ? (
+            <>
+              <View
+                style={{
+                  position: 'absolute', top: 0, left: 0, right: 0, height: 52,
+                  flexDirection: 'row', alignItems: 'center',
+                  backgroundColor: '#04101F', borderBottomWidth: 1, borderBottomColor: 'rgba(70,190,235,0.3)',
+                  paddingHorizontal: 6,
+                }}
+              >
+                <TouchableOpacity
+                  onPress={() => setOpen(true)}
+                  accessibilityRole="button"
+                  accessibilityLabel="Open menu"
+                  style={{ width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center' }}
+                >
+                  <Text style={{ color: '#EAF4FF', fontSize: 22, lineHeight: 26 }}>☰</Text>
+                </TouchableOpacity>
+                <Text style={{ color: '#EAF4FF', fontSize: 17, fontWeight: '700', marginLeft: 4 }} numberOfLines={1}>
+                  {(shell.current && SHELL_LABEL[shell.current]) || 'NurseVerse'}
+                </Text>
+              </View>
+              <SideDrawer open={open} onClose={() => setOpen(false)} navigation={shell.navigation} current={shell.current} />
+            </>
+          ) : null}
         </View>
-      </ScrollView>
-    </DesignCtx.Provider>
+      </DesignCtx.Provider>
+    </ShellRegCtx.Provider>
   );
 }
 
@@ -176,6 +255,20 @@ export function Hit({ x, y, w, h, onPress, label }: HitProps) {
   return (
     <Box x={x} y={y} w={w} h={h}>
       <TouchableOpacity style={{ flex: 1 }} onPress={onPress} accessibilityRole="button" accessibilityLabel={label} />
+    </Box>
+  );
+}
+
+const BRAND_LOGO = require('../../assets/brand/logo.png');
+const BRAND_ASPECT = 1625 / 1220;
+
+/** The owner's approved logo, untouched, placed at design coordinates (h in design px). */
+export function BrandLogo({ x, y, h, centerW }: { x: number; y: number; h: number; centerW?: number }) {
+  const w = h * BRAND_ASPECT;
+  const left = centerW ? x + (centerW - w) / 2 : x;
+  return (
+    <Box x={left} y={y} w={w} h={h}>
+      <Image source={BRAND_LOGO} style={{ width: '100%', height: '100%' }} resizeMode="contain" accessibilityLabel="NurseVerse V3" />
     </Box>
   );
 }

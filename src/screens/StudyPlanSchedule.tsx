@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { Image, Text, TouchableOpacity, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import DesignCanvas, { Box, DText, Hit, useDesign } from '../components/DesignCanvas';
+import DesignCanvas, { Box, DText, Hit, SIDEBAR_EDGE, useDesign, useRegisterShell } from '../components/DesignCanvas';
 import { useProfileOptional, initials } from '../state/ProfileContext';
 import { useShellCounts } from '../state/useShellCounts';
 import type { PlanTask, WeekDayPlan, WeekPlan } from '../agents/planAgent';
@@ -151,6 +151,7 @@ function Shell({ navigation }: { navigation?: StudyPlanScheduleProps['navigation
 
 function Inner(p: StudyPlanScheduleProps) {
   const { u } = useDesign();
+  useRegisterShell({ edge: SIDEBAR_EDGE.StudyPlanSchedule, navigation: p.navigation, current: 'StudyPlan' });
   const rowTops = [592, 660, 728, 796];
   const dayTasks = p.selectedDay.tasks.slice(0, 4);
   const chipX = [265, 369, 471, 573, 676, 778];

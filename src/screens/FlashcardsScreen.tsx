@@ -21,7 +21,6 @@ export default function FlashcardsScreen({ navigation }: FlashcardsScreenProps) 
     <ScreenShell
       title="Flashcards"
       subtitle="Tap a deck to study. Flip each card, then mark whether you knew it."
-      showBack
       onBack={() => navigation?.goBack()}
     >
       {ALL_DECKS.map((deck) => {

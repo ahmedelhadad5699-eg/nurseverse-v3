@@ -18,7 +18,6 @@ export default function ToolsScreen({ navigation }: ToolsScreenProps) {
     <ScreenShell
       title="Clinical Tools"
       subtitle="Bedside calculators for everyday nursing practice. Always double-check results before acting on them."
-      showBack
       onBack={() => navigation?.goBack()}
     >
       <View style={styles.grid}>

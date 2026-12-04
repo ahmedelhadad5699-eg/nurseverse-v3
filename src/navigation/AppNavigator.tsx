@@ -150,6 +150,7 @@ function TabNavigator() {
   return (
     <Tab.Navigator
       screenOptions={{
+        headerShown: false,
         headerStyle: { backgroundColor: COLORS.background },
         headerTitleStyle: { color: COLORS.text },
         headerTintColor: COLORS.accent,

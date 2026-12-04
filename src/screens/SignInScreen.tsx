@@ -3,7 +3,7 @@ import { Text, TextInput, TouchableOpacity, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import type { AuthNavigation } from '../navigation/authRoutes';
 import { COLORS } from '../theme';
-import DesignCanvas, { Box, useDesign } from '../components/DesignCanvas';
+import DesignCanvas, { Box, useDesign, BrandLogo } from '../components/DesignCanvas';
 import { useProfileOptional } from '../state/ProfileContext';
 import { FACEBOOK_LIVE, isBackendConfigured, SOCIAL_PROVIDERS_LIVE } from '../backend/config';
 import { socialSignIn, PROVIDER_LABEL, type SocialProvider } from '../backend/socialAuth';
@@ -111,6 +111,7 @@ function Inner({ navigation }: SignInScreenProps) {
 
   return (
     <>
+      <BrandLogo x={55} y={70} h={190} />
       {/* Left hero copy */}
       <Box x={55} y={286} w={260}>
         <Text style={{ color: '#FFFFFF', fontSize: u(35), lineHeight: u(40) }}>Learn Today</Text>

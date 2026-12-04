@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { Image, Text, TouchableOpacity, View } from 'react-native';
-import DesignCanvas, { Box, DText, useDesign } from '../components/DesignCanvas';
+import DesignCanvas, { Box, DText, useDesign , SIDEBAR_EDGE, useRegisterShell } from '../components/DesignCanvas';
 import { useProfileOptional, initials } from '../state/ProfileContext';
 import { useShellCounts } from '../state/useShellCounts';
 import type { PlanTask, WeekDayPlan } from '../agents/planAgent';
@@ -83,6 +83,7 @@ function Ring({ cx, cy, d, pct, thick, label }: { cx: number; cy: number; d: num
 
 function Inner(p: StudyPlanScheduleProps) {
   const { u } = useDesign();
+  useRegisterShell({ edge: SIDEBAR_EDGE.StudyPlanPhone, navigation: p.navigation, current: 'StudyPlan' });
   const { profile } = useProfileOptional();
   const counts = useShellCounts();
   const name = profile?.name ?? 'Guest';

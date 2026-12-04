@@ -6,9 +6,30 @@
     "orientation": "default",
     "scheme": "nurseverse",
     "userInterfaceStyle": "dark",
-    "ios": { "supportsTablet": true, "bundleIdentifier": "com.nurseverse.v3" },
-    "android": { "package": "com.nurseverse.v3", "adaptiveIcon": { "backgroundColor": "#04101F" } },
-    "web": { "bundler": "metro", "output": "single" },
-    "experiments": { "baseUrl": "/nurseverse-v3" }
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nurseverse.v3"
+    },
+    "android": {
+      "package": "com.nurseverse.v3",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/brand/icon.png",
+        "backgroundColor": "#02162F"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/brand/icon.png"
+    },
+    "experiments": {
+      "baseUrl": "/nurseverse-v3"
+    },
+    "icon": "./assets/brand/icon.png",
+    "splash": {
+      "image": "./assets/brand/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#02172F"
+    }
   }
 }
