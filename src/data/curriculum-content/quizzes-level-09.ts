@@ -4322,7 +4322,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Bones are weaker and break from minor trauma.",
-        explanationAr: "العظام أضعف وتنكسر بصدمات بسيطة."
+        explanationAr: "هشاشة العظام تجعل العظام أضعف فتنكسر بصدمات بسيطة كالسقوط من الوقوف."
       },
       {
         id: "q-L09-025-02",
@@ -4336,7 +4336,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "It measures bone mineral density.",
-        explanationAr: "يقيس كثافة المعادن العظمية."
+        explanationAr: "فحص DXA يقيس كثافة المعادن العظمية ويشخص الهشاشة."
       },
       {
         id: "q-L09-025-03",
@@ -4406,7 +4406,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Steroids reduce bone formation.",
-        explanationAr: "الستيرويدات تقلل تكوين العظم."
+        explanationAr: "الستيرويدات طويلة الأمد تقلل تكوين العظم وترفع خطر الهشاشة."
       },
       {
         id: "q-L09-025-08",
@@ -4462,7 +4462,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "A fragility fracture indicates osteoporosis.",
-        explanationAr: "الكسر الهش يدل على الهشاشة."
+        explanationAr: "الكسر الهش من ارتفاع الوقوف يدل على هشاشة ويستدعي تقييماً عاجلاً."
       },
       {
         id: "q-L09-025-12",
@@ -4476,7 +4476,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Addresses environmental and medicine causes.",
-        explanationAr: "تعالج أسباب البيئة والأدوية."
+        explanationAr: "إزالة السجاد وتحسين الإضاءة ومراجعة المهدئات تعالج أسباب السقوط البيئية والدوائية."
       }
     ]
   },
@@ -4515,7 +4515,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Inflammatory arthritis has longer stiffness.",
-        explanationAr: "الالتهابي له تيبس أطول."
+        explanationAr: "تيبس الصباح في الفصال العظمي أقل من 30 دقيقة، والتهاب المفاصل الالتهابي أطول."
       },
       {
         id: "q-L09-026-03",
@@ -4529,7 +4529,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Weight-bearing joints suffer wear.",
-        explanationAr: "المفاصل الحاملة للوزن تتآكل."
+        explanationAr: "الركبة مفصل حامل للوزن يتآكل غضروفه في الفصال العظمي."
       },
       {
         id: "q-L09-026-04",
@@ -4543,7 +4543,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Reduces load and strengthens muscles.",
-        explanationAr: "يقلل الحمل ويقوي العضلات."
+        explanationAr: "فقد الوزن والتمارين يقللان الحمل على المفصل ويقويان العضلات."
       },
       {
         id: "q-L09-026-05",
@@ -4585,7 +4585,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Reduces GI and renal risk.",
-        explanationAr: "تقلل خطر المعدة والكلى."
+        explanationAr: "مضادات الالتهاب الفموية بأقل جرعة مع حماية للمعدة تقلل خطر المعدة والكلى."
       },
       {
         id: "q-L09-026-08",
@@ -4599,7 +4599,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Needs urgent aspiration and antibiotics.",
-        explanationAr: "يحتاج بزلاً عاجلاً ومضادات."
+        explanationAr: "مفصل ساخن متورم مؤلم مع حرارة يوحي بالتهاب جرثومي ويحتاج بزلاً ومضادات عاجلة."
       },
       {
         id: "q-L09-026-09",
@@ -4613,7 +4613,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Surgery is for refractory cases.",
-        explanationAr: "الجراحة للحالات المقاومة."
+        explanationAr: "استبدال المفصل يُنظر إليه عند استمرار الألم الشديد والعجز رغم العلاج."
       },
       {
         id: "q-L09-026-10",
@@ -4627,7 +4627,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Exercise improves pain and function.",
-        explanationAr: "التمارين تحسن الألم والوظيفة."
+        explanationAr: "التمارين منخفضة الحمل مع دعم فقد الوزن تحسن الألم والوظيفة."
       },
       {
         id: "q-L09-026-11",
@@ -4655,7 +4655,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Reduces joint stress while staying active.",
-        explanationAr: "يقلل إجهاد المفصل مع بقاء النشاط."
+        explanationAr: "تنظيم النشاط واستخدام مساعد المشي يقللان إجهاد المفصل مع بقاء النشاط."
       }
     ]
   },
@@ -4680,7 +4680,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Symmetry is a hallmark of RA.",
-        explanationAr: "التناظر صفة مميزة للروماتويدي."
+        explanationAr: "التهاب المفاصل الروماتويدي يصيب المفاصل بشكل متناظر، والتناظر صفة مميزة."
       },
       {
         id: "q-L09-027-02",
@@ -4694,7 +4694,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "It indicates inflammatory arthritis.",
-        explanationAr: "يدل على التهاب مفصلي التهابي."
+        explanationAr: "تيبس الصباح في الروماتويدي يزيد عن 30 دقيقة ويدل على التهاب."
       },
       {
         id: "q-L09-027-03",
@@ -4722,7 +4722,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Daily dosing causes toxicity.",
-        explanationAr: "الجرعة اليومية تسبب سمية."
+        explanationAr: "الميثوتريكسات يُعطى أسبوعياً، والجرعة اليومية تسبب سمية خطيرة."
       },
       {
         id: "q-L09-027-05",
@@ -4792,7 +4792,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Immunosuppression increases infection risk.",
-        explanationAr: "كبت المناعة يزيد خطر العدوى."
+        explanationAr: "كبت المناعة بالبيولوجيات يمنع اللقاحات الحية ويستدعي الإبلاغ عن الحرارة."
       },
       {
         id: "q-L09-027-10",
@@ -4806,7 +4806,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "May indicate bone marrow suppression.",
-        explanationAr: "قد يدل على كبت نقي العظم."
+        explanationAr: "التهاب الحلق وتقرحات الفم على الميثوتريكسات قد يدلان على كبت نقي العظم ويجب الإبلاغ."
       },
       {
         id: "q-L09-027-11",
@@ -4820,7 +4820,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Needs urgent aspiration and antibiotics.",
-        explanationAr: "يحتاج بزلاً عاجلاً ومضادات."
+        explanationAr: "مفصل واحد ساخن متورم مع حرارة عند مريض روماتويدي يوحي بالتهاب جرثومي عاجل."
       },
       {
         id: "q-L09-027-12",
@@ -4834,7 +4834,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Adherence and activity prevent damage.",
-        explanationAr: "الالتزام والنشاط يمنعان التلف."
+        explanationAr: "تنظيم النشاط والتمارين والالتزام بالمراقبة تمنعان تلف المفاصل."
       }
     ]
   },
@@ -4859,7 +4859,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Hyperuricaemia leads to urate crystallisation.",
-        explanationAr: "فرط اليوريك يؤدي لتبلور اليورات."
+        explanationAr: "فرط حمض اليوريك يؤدي إلى تبلور يورات أحادية الصوديوم في المفصل."
       },
       {
         id: "q-L09-028-02",
@@ -4873,7 +4873,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "The big toe is the typical site.",
-        explanationAr: "الإبهام هو الموضع النمطي."
+        explanationAr: "النقرس يصيب عادة مفصل مشط السلامية الأول للإبهام."
       },
       {
         id: "q-L09-028-03",
@@ -4901,7 +4901,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "These foods raise uric acid.",
-        explanationAr: "هذه الأطعمة ترفع حمض اليوريك."
+        explanationAr: "تقليل اللحوم الحمراء والمأكولات البحرية والكحول يخفض حمض اليوريك."
       },
       {
         id: "q-L09-028-05",
@@ -4915,7 +4915,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Starting during an attack can prolong it.",
-        explanationAr: "البدء أثناء النوبة قد يطيلها."
+        explanationAr: "البدء بالألوبيورينول أثناء النوبة قد يطيلها، فيُبدأ بعد استقرارها."
       },
       {
         id: "q-L09-028-06",
@@ -4929,7 +4929,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Dose is reduced if diarrhoea occurs.",
-        explanationAr: "تُخفض الجرعة إذا حدث الإسهال."
+        explanationAr: "الإسهال أشيع تأثير للكولشيسين، وعند حدوثه تُخفض الجرعة."
       },
       {
         id: "q-L09-028-07",
@@ -4943,7 +4943,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Reduced renal urate excretion.",
-        explanationAr: "نقص الإفراز الكلوي لليورات."
+        explanationAr: "مدرات الثيازيد تقلل إفراز اليورات الكلوي فترفع حمض اليوريك."
       },
       {
         id: "q-L09-028-08",
@@ -4971,7 +4971,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "They occur in chronic gout.",
-        explanationAr: "تحدث في النقرس المزمن."
+        explanationAr: "الطوفات ترسبات يورات تحت الجلد تظهر في النقرس المزمن."
       },
       {
         id: "q-L09-028-10",
@@ -5038,7 +5038,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Serious causes are uncommon.",
-        explanationAr: "الأسباب الخطيرة غير شائعة."
+        explanationAr: "معظم آلام أسفل الظهر ميكانيكية غير نوعية، والأسباب الخطيرة غير شائعة."
       },
       {
         id: "q-L09-029-02",
@@ -5094,7 +5094,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Suggests cauda equina syndrome.",
-        explanationAr: "يوحي بمتلازمة ذنب الفرس."
+        explanationAr: "تنميل السرج واحتباس البول علامة خطر توحي بمتلازمة ذنب الفرس."
       },
       {
         id: "q-L09-029-06",
@@ -5122,7 +5122,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Poor benefit and risk of dependence.",
-        explanationAr: "فائدة ضعيفة وخطر الاعتماد."
+        explanationAr: "الأفيونات لا تُوصى لآلام الظهر المزمنة لفائدة ضعيفة وخطر اعتماد."
       },
       {
         id: "q-L09-029-08",
@@ -5150,7 +5150,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "May indicate cord or root compression.",
-        explanationAr: "قد تدل على ضغط نخاع أو جذر."
+        explanationAr: "احتباس البول أو سلس جديد قد يدل على ضغط نخاعي أو جذري ويحتاج إبلاغاً عاجلاً."
       },
       {
         id: "q-L09-029-10",
@@ -5178,7 +5178,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Emergency decompression may be needed.",
-        explanationAr: "قد يلزم تفريغ ضغط طارئ."
+        explanationAr: "ضعف الساقين الثنائي مع احتباس البول بعد استئصال القرص يوحي بذنب الفرس ويستدعي تصعيداً طارئاً."
       },
       {
         id: "q-L09-029-12",
@@ -5287,7 +5287,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Lowers blood pressure and removes cause.",
-        explanationAr: "يخفض الضغط ويزيل السبب."
+        explanationAr: "الجلوس منتصباً يخفض الضغط ثم يُبحث عن المحرض كامتلاء المثانة في خلل الانعكاس."
       },
       {
         id: "q-L09-030-07",
@@ -5301,7 +5301,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Insensate skin is vulnerable.",
-        explanationAr: "الجلد عديم الإحساس عرضة."
+        explanationAr: "الجلد عديم الإحساس عرضة للتقرح، فيُقلَّب المريض كل ساعتين."
       },
       {
         id: "q-L09-030-08",
@@ -5329,7 +5329,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Phrenic nerve origin C3 to C5.",
-        explanationAr: "منشأ العصب الحجابي C3-C5."
+        explanationAr: "إصابة الفقرة العنقية العالية تهدد التنفس لأن العصب الحجابي ينشأ من C3 إلى C5."
       },
       {
         id: "q-L09-030-10",
@@ -5371,7 +5371,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Psychological care is part of rehabilitation.",
-        explanationAr: "الرعاية النفسية جزء من التأهيل."
+        explanationAr: "الدعم الصادق وإحالة نفسية مبكرة جزء من التأهيل بعد الإصابة."
       }
     ]
   },
@@ -5396,7 +5396,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Done when conservative treatment fails.",
-        explanationAr: "يُجرى عند فشل العلاج المحافظ."
+        explanationAr: "استبدال الورك الكامل يُجرى عند فشل العلاج المحافظ مع ألم شديد وعجز."
       },
       {
         id: "q-L09-031-02",
@@ -5438,7 +5438,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Immobility raises clot risk.",
-        explanationAr: "عدم الحركة يرفع خطر التخثر."
+        explanationAr: "مضاد التخثر مع الحركة المبكرة يقيان الجلطات بعد استبدال الورك."
       },
       {
         id: "q-L09-031-05",
@@ -5508,7 +5508,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Early movement reduces complications.",
-        explanationAr: "الحركة المبكرة تقلل المضاعفات."
+        explanationAr: "الحركة تبدأ في يوم الجراحة أو اليوم التالي لتقليل المضاعفات."
       },
       {
         id: "q-L09-031-10",
@@ -5522,7 +5522,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Pulmonary embolism is life threatening.",
-        explanationAr: "الصمة الرئوية مهددة للحياة."
+        explanationAr: "ألم صدر وضيق نفس بعد الجراحة يوحي بصمة رئوية، فيُعطى أكسجين ويُصعَّد فوراً."
       },
       {
         id: "q-L09-031-11",
@@ -5575,7 +5575,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Improves recovery after surgery.",
-        explanationAr: "يحسن التعافي بعد الجراحة."
+        explanationAr: "التأهيل المسبق تمارين وتحضير قبل الجراحة يحسنان التعافي."
       },
       {
         id: "q-L09-032-02",
@@ -5589,7 +5589,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Early movement reduces complications.",
-        explanationAr: "الحركة المبكرة تقلل المضاعفات."
+        explanationAr: "المشي يبدأ يوم الجراحة أو اليوم التالي لتقليل الجلطات والتيبس."
       },
       {
         id: "q-L09-032-03",
@@ -5603,7 +5603,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Basic post-operative measures.",
-        explanationAr: "إجراءات أساسية بعد الجراحة."
+        explanationAr: "الثلج والرفع يقللان التورم والألم بعد الجراحة."
       },
       {
         id: "q-L09-032-04",
@@ -5645,7 +5645,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Thrombosis blocks venous return.",
-        explanationAr: "التخثر يعيق العودة الوريدية."
+        explanationAr: "تورم الساق يوحي بخثار وريدي عميق يعيق العودة الوريدية."
       },
       {
         id: "q-L09-032-07",
@@ -5659,7 +5659,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Pain limits participation.",
-        explanationAr: "الألم يحد من المشاركة."
+        explanationAr: "تسكين كافٍ قبل العلاج الفيزيائي يمكّن الحركة ويقلل التيبس."
       },
       {
         id: "q-L09-032-08",
@@ -5701,7 +5701,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Prosthetic infection is serious.",
-        explanationAr: "عدوى المفصل الاصطناعي خطيرة."
+        explanationAr: "حرارة مع جرح ساخن أحمر وإفراز بعد ثلاثة أيام توحي بعدوى المفصل الاصطناعي ويجب الإبلاغ."
       },
       {
         id: "q-L09-032-11",
@@ -5715,7 +5715,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Stiffness develops without movement.",
-        explanationAr: "التيبس يتطور بدون حركة."
+        explanationAr: "تحسين التسكين والتشجيع التدريجي يحافظان على الحركة لأن التيبس يتطور بدونها."
       },
       {
         id: "q-L09-032-12",
@@ -5796,7 +5796,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Preserving the knee reduces energy cost.",
-        explanationAr: "الحفاظ على الركبة يقلل الجهد."
+        explanationAr: "البتر تحت الركبة يحفظ الركبة فيقلل الجهد ويحسن المشي."
       },
       {
         id: "q-L09-033-05",
@@ -5810,7 +5810,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Neuropathic pain responds to it.",
-        explanationAr: "الألم العصبي يستجيب له."
+        explanationAr: "الغابابنتين يعالج ألم الطرف الشبحي لأنه ألم عصبي."
       },
       {
         id: "q-L09-033-06",
@@ -5824,7 +5824,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Visual feedback reduces phantom pain.",
-        explanationAr: "التغذية البصرية تقلل ألم الشبح."
+        explanationAr: "العلاج بالمرآة يستخدم التغذية البصرية لتقليل ألم الطرف الشبحي."
       },
       {
         id: "q-L09-033-07",
@@ -5838,7 +5838,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Contractures hinder prosthesis use.",
-        explanationAr: "التقلصات تعيق استخدام الطرف."
+        explanationAr: "الرفع المطول للجذمور تحت الركبة يسبب تقلص ثني الورك فيعيق استخدام الطرف."
       },
       {
         id: "q-L09-033-08",
@@ -5852,7 +5852,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Stump haemorrhage can be life threatening.",
-        explanationAr: "نزف الجذمور قد يهدد الحياة."
+        explanationAr: "نزف الجذمور قد يهدد الحياة، فيبقى ربط ضاغط بجانب السرير."
       },
       {
         id: "q-L09-033-09",
@@ -5866,7 +5866,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Entrapped nerve ending is tender.",
-        explanationAr: "نهاية العصب المحتبسة مؤلمة."
+        explanationAr: "ألم موضعي مع تنميل في الجذمور يوحي بورم عصبي محتبس."
       },
       {
         id: "q-L09-033-10",
@@ -5880,7 +5880,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Reassurance and treatment are effective.",
-        explanationAr: "الطمأنة والعلاج فعالان."
+        explanationAr: "الطمأنة بأن إحساس الطرف الشبحي شائع وقابل للعلاج تخفف القلق وتشجع العلاج."
       },
       {
         id: "q-L09-033-11",
