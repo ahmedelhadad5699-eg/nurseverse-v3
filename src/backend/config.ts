@@ -18,11 +18,13 @@ export const SUPABASE_ANON_KEY = 'sb_publishable_eV7zrNb_UedQ1r2_HzAYqg_kr93AAg9
 
 /**
  * Whether the Google and Facebook providers are switched on in the Supabase
- * project. The project exists and the database is live; the providers are
- * turned on one at a time, and the Sign In rows stay honestly "Unavailable"
- * until the matching provider actually answers.
+ * project. Google is live: the provider is enabled in the project, its OAuth
+ * client is saved, and nurseverse://oauth is an allowed redirect URL.
+ * Facebook is still in development mode, so its row stays honestly
+ * "Unavailable" until a Meta app ID exists.
  */
-export const SOCIAL_PROVIDERS_LIVE = false;
+export const SOCIAL_PROVIDERS_LIVE = true;
+export const FACEBOOK_LIVE = false;
 
 /** Where the provider sends the user back. Declared in AndroidManifest.xml. */
 export const OAUTH_REDIRECT = 'nurseverse://oauth';

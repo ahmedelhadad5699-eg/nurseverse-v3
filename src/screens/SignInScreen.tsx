@@ -5,7 +5,7 @@ import type { AuthNavigation } from '../navigation/authRoutes';
 import { COLORS } from '../theme';
 import DesignCanvas, { Box, useDesign } from '../components/DesignCanvas';
 import { useProfileOptional } from '../state/ProfileContext';
-import { isBackendConfigured, SOCIAL_PROVIDERS_LIVE } from '../backend/config';
+import { FACEBOOK_LIVE, isBackendConfigured, SOCIAL_PROVIDERS_LIVE } from '../backend/config';
 import { socialSignIn, PROVIDER_LABEL, type SocialProvider } from '../backend/socialAuth';
 
 interface SignInScreenProps {
@@ -43,9 +43,12 @@ function Inner({ navigation }: SignInScreenProps) {
   const [showForgotHelp, setShowForgotHelp] = useState(false);
   const [busyProvider, setBusyProvider] = useState<SocialProvider | null>(null);
   const socialReady = isBackendConfigured() && SOCIAL_PROVIDERS_LIVE;
+  // Google is live; Facebook waits for a Meta app, so only its row says so.
+  const providerReady = (provider: SocialProvider) =>
+    socialReady && (provider === 'google' || FACEBOOK_LIVE);
 
   const handleSocial = async (provider: SocialProvider) => {
-    if (!socialReady) {
+    if (!providerReady(provider)) {
       setError(
         `${PROVIDER_LABEL[provider]} sign-in is not live yet. Everything you learn stays on this device.`,
       );
@@ -270,7 +273,7 @@ function Inner({ navigation }: SignInScreenProps) {
             <Text style={{ flex: 1, color: '#E8F4FF', fontSize: u(22), marginLeft: u(28) }}>
               {busyProvider === row.provider ? `Opening ${PROVIDER_LABEL[row.provider]}…` : row.label}
             </Text>
-            {socialReady ? null : (
+            {providerReady(row.provider) ? null : (
               <Text
                 style={{
                   color: COLORS.warning,
