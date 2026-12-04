@@ -51,6 +51,8 @@ export type RootStackParamList = {
   SimulationLab: { simId?: string } | undefined;
   /** Daily / streak / badge challenges from real progress. */
   Challenges: undefined;
+  /** Smart Review: missed quiz questions on a spaced-repetition schedule. */
+  Review: undefined;
   /** Doctor channels built from real tracks, levels and quizzes. */
   DoctorChannels: undefined;
   /** Groups, events and top contributors from real forum data. */

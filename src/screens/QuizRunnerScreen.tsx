@@ -171,6 +171,22 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
             </TouchableOpacity>
           </Card>
         ) : null}
+        {missedCount > 0 ? (
+          <Card style={styles.recommendCard}>
+            <Text style={styles.recommendTitle}>Smart Review</Text>
+            <Text style={styles.recommendText}>
+              {`The ${missedCount} question${
+                missedCount === 1 ? '' : 's'
+              } you missed ${missedCount === 1 ? 'is' : 'are'} now in your review queue, with the explanation and a schedule that brings each one back until it sticks.`}
+            </Text>
+            <TouchableOpacity
+              style={[sharedStyles.primaryButton, styles.backButton]}
+              onPress={() => navigation?.navigate('Review')}
+            >
+              <Text style={sharedStyles.primaryButtonText}>Open Smart Review</Text>
+            </TouchableOpacity>
+          </Card>
+        ) : null}
       </ScreenShell>
     );
   }

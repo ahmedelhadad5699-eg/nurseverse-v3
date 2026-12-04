@@ -20,6 +20,9 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { mergeLessonIds, syncProgress } from '../backend/progressSync';
 import { dayString, nextReviewFor } from '../agents/studyCoach';
 import type { CardReview } from '../agents/studyCoach';
+import { applyAttemptToReviews, reviewAfterAnswer } from '../agents/reviewQueue';
+import type { ReviewItem } from '../agents/reviewQueue';
+import { getQuizSetById } from '../data/catalog';
 
 export interface FlashcardMastery {
   known: number;
@@ -46,6 +49,8 @@ export interface ProgressState {
   quizAttempts: Record<string, QuizAttempt>;
   /** Per-card spaced-repetition state (Study Coach agent). */
   cardReviews: Record<string, CardReview>;
+  /** Per-question spaced-repetition state for missed quiz questions. */
+  reviewItems: Record<string, ReviewItem>;
 }
 
 export interface ProgressContextValue extends ProgressState {
@@ -61,6 +66,8 @@ export interface ProgressContextValue extends ProgressState {
   recordQuizAttempt: (attempt: QuizAttempt) => void;
   /** Records one card answer and advances its spaced-repetition schedule. */
   recordCardReview: (cardId: string, knewIt: boolean) => void;
+  /** Records one Smart Review answer and reschedules that question. */
+  recordReviewAnswer: (questionId: string, setId: string, correct: boolean) => void;
   resetProgress: () => void;
 }
 
@@ -75,6 +82,7 @@ interface PersistedProgress {
   activityDays?: string[];
   quizAttempts?: Record<string, QuizAttempt>;
   cardReviews?: Record<string, CardReview>;
+  reviewItems?: Record<string, ReviewItem>;
 }
 
 function parsePersisted(raw: string | null): PersistedProgress | null {
@@ -98,6 +106,8 @@ function parsePersisted(raw: string | null): PersistedProgress | null {
         p.quizAttempts && typeof p.quizAttempts === 'object' ? p.quizAttempts : {},
       cardReviews:
         p.cardReviews && typeof p.cardReviews === 'object' ? p.cardReviews : {},
+      reviewItems:
+        p.reviewItems && typeof p.reviewItems === 'object' ? p.reviewItems : {},
     };
   } catch {
     return null;
@@ -113,6 +123,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
   const [activityDays, setActivityDays] = useState<string[]>([]);
   const [quizAttempts, setQuizAttempts] = useState<Record<string, QuizAttempt>>({});
   const [cardReviews, setCardReviews] = useState<Record<string, CardReview>>({});
+  const [reviewItems, setReviewItems] = useState<Record<string, ReviewItem>>({});
   const [loaded, setLoaded] = useState(false);
   // Skip the first save: it would overwrite stored progress with the
   // empty initial state before the load completes.
@@ -132,6 +143,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
           setActivityDays(persisted.activityDays ?? []);
           setQuizAttempts(persisted.quizAttempts ?? {});
           setCardReviews(persisted.cardReviews ?? {});
+          setReviewItems(persisted.reviewItems ?? {});
         }
       } catch {
         // Storage unavailable (e.g. web export) — start empty.
@@ -157,6 +169,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       activityDays,
       quizAttempts,
       cardReviews,
+      reviewItems,
     };
     (async () => {
       try {
@@ -165,7 +178,15 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
         // Storage unavailable — progress stays in memory only.
       }
     })();
-  }, [completedLessonIds, quizBestScores, flashcardMastery, activityDays, quizAttempts, cardReviews]);
+  }, [
+    completedLessonIds,
+    quizBestScores,
+    flashcardMastery,
+    activityDays,
+    quizAttempts,
+    cardReviews,
+    reviewItems,
+  ]);
 
   // Cloud sync for a signed-in user. Offline-first: the local save above always
   // happens first, and this runs quietly behind it. No session means no work.
@@ -256,6 +277,13 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     if (!attempt.setId) return;
     recordActivity();
     setQuizAttempts((prev) => ({ ...prev, [attempt.setId]: attempt }));
+    // Smart Review: every miss is queued for review, and questions already in
+    // the queue that were answered correctly move further down the ladder.
+    const questionIds = getQuizSetById(attempt.setId)?.questions.map((q) => q.id) ?? [];
+    const today = dayString(new Date());
+    setReviewItems((prev) =>
+      applyAttemptToReviews(prev, attempt.setId, questionIds, attempt.wrongQuestionIds, today),
+    );
     // Keep the best score in sync with the attempt.
     setQuizBestScores((prev) => {
       const best = prev[attempt.setId];
@@ -274,6 +302,19 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     }));
   }, [recordActivity]);
 
+  const recordReviewAnswer = useCallback((questionId: string, setId: string, correct: boolean) => {
+    if (!questionId) return;
+    recordActivity();
+    const today = dayString(new Date());
+    setReviewItems((prev) => {
+      const updated = reviewAfterAnswer(prev[questionId], questionId, setId, correct, today);
+      const next = { ...prev };
+      if (updated) next[questionId] = updated;
+      else delete next[questionId];
+      return next;
+    });
+  }, [recordActivity]);
+
   const resetProgress = useCallback(() => {
     setCompletedLessonIds(new Set());
     setQuizBestScores({});
@@ -281,6 +322,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     setActivityDays([]);
     setQuizAttempts({});
     setCardReviews({});
+    setReviewItems({});
   }, []);
 
   const value = useMemo<ProgressContextValue>(
@@ -291,6 +333,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       activityDays,
       quizAttempts,
       cardReviews,
+      reviewItems,
       loaded,
       markLessonComplete,
       markLessonIncomplete,
@@ -299,6 +342,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       setFlashcardMastery,
       recordQuizAttempt,
       recordCardReview,
+      recordReviewAnswer,
       resetProgress,
     }),
     [
@@ -308,6 +352,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       activityDays,
       quizAttempts,
       cardReviews,
+      reviewItems,
       loaded,
       markLessonComplete,
       markLessonIncomplete,
@@ -316,6 +361,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       setFlashcardMastery,
       recordQuizAttempt,
       recordCardReview,
+      recordReviewAnswer,
       resetProgress,
     ],
   );
@@ -339,6 +385,7 @@ const EMPTY_PROGRESS: ProgressContextValue = {
   activityDays: [],
   quizAttempts: {},
   cardReviews: {},
+  reviewItems: {},
   loaded: true,
   markLessonComplete: () => {},
   markLessonIncomplete: () => {},
@@ -347,6 +394,7 @@ const EMPTY_PROGRESS: ProgressContextValue = {
   setFlashcardMastery: () => {},
   recordQuizAttempt: () => {},
   recordCardReview: () => {},
+  recordReviewAnswer: () => {},
   resetProgress: () => {},
 };
 

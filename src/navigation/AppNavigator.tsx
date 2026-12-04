@@ -46,6 +46,7 @@ import NotificationsScreen from '../screens/NotificationsScreen';
 import ClinicalCasesScreen from '../screens/ClinicalCasesScreen';
 import SimulationLabScreen from '../screens/SimulationLabScreen';
 import ChallengesScreen from '../screens/ChallengesScreen';
+import ReviewScreen from '../screens/ReviewScreen';
 import DoctorChannelsScreen from '../screens/DoctorChannelsScreen';
 import CommunityScreen from '../screens/CommunityScreen';
 import LibraryScreen from '../screens/LibraryScreen';
@@ -130,6 +131,8 @@ function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): Re
       return SimulationLabScreen;
     case 'Challenges':
       return ChallengesScreen;
+    case 'Review':
+      return ReviewScreen;
     case 'DoctorChannels':
       return DoctorChannelsScreen;
     case 'Community':
@@ -265,6 +268,11 @@ export default function AppNavigator({ initialRouteName = 'Main' }: AppNavigator
           name="Owner"
           component={resolveScreen('Owner')}
           options={{ title: 'Owner Console' }}
+        />
+        <Stack.Screen
+          name="Review"
+          component={resolveScreen('Review')}
+          options={{ title: 'Smart Review' }}
         />
         <Stack.Screen name="LessonDetail" component={resolveScreen('LessonDetail')} />
         <Stack.Screen name="QuizRunner" component={resolveScreen('QuizRunner')} />
