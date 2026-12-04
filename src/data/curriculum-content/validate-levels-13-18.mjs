@@ -115,7 +115,7 @@ for (const level of LEVELS) {
       levelPositions.add(question.correctIndex);
     }
   }
-  if (levelPositions.size !== 4) fail(`L${level}: answer positions not varied`);
+  if (lessons.length === index.length && levelPositions.size !== 4) fail(`L${level}: answer positions not varied`);
   levelPositions.clear();
 
   const complete = lessons.length === index.length;

@@ -5688,7 +5688,7 @@ const AUTHORED: AuthoredLesson[] = [
   {
     id: 'NV-L14-032',
     sub: 'Time is muscle',
-    subAr: 'الوقت عضلة',
+    subAr: 'الوقت هو العضلة',
     tAr: 'المتلازمات الإكليلية الحادة في قسم الطوارئ',
     std: ['aha', 'erc', 'nclex'],
     secs: [
@@ -7518,7 +7518,7 @@ const AUTHORED: AuthoredLesson[] = [
   {
     id: 'NV-L14-042',
     sub: 'After the water',
-    subAr: 'بعد الماء',
+    subAr: 'العودة بعد الماء',
     tAr: 'الغرق وشبه الغرق: الرعاية الطارئة',
     std: ['erc', 'aha', 'nclex'],
     secs: [
@@ -7965,7 +7965,7 @@ const AUTHORED: AuthoredLesson[] = [
       },
       {
         q: 'SBAR stands for:',
-        qAr: 'SBAR تعني:',
+        qAr: 'ماذا تعني SBAR؟',
         o: ['Situation, Background, Assessment, Recommendation', 'Signs, Bloods, Allergy, Risk', 'Safety, Bed, Area, Record', 'Summary, Baseline, Action, Review'],
         oAr: ['الموقف والخلفية والتقييم والتوصية', 'العلامات والتحاليل والحساسية والخطر', 'السلامة والسرير والمنطقة والسجل', 'الملخص والأساس والإجراء والمراجعة'],
         c: 0,
