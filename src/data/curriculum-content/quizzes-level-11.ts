@@ -3034,8 +3034,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L11-017-12",
-        question: "Which practice improves pain care on a children's ward?",
-        questionAr: "أي ممارسة تحسن رعاية الألم في قسم الأطفال؟",
+        question: "Which change would most improve pain care on a children's ward?",
+        questionAr: "أي تغيير يحسن رعاية الألم في قسم الأطفال أكثر؟",
         options: [
           "Documented tool, score, intervention and reassessment for every child",
           "Assessing pain only when the child cries",
@@ -4108,8 +4108,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L11-023-12",
-        question: "Which practice improves safety during a paediatric emergency?",
-        questionAr: "أي ممارسة تحسن السلامة أثناء طارئ طفل؟",
+        question: "Which habit most reduces risk during a paediatric emergency?",
+        questionAr: "أي عادة تقلل الخطر أكثر أثناء طارئ طفل؟",
         options: [
           "Everyone acting independently",
           "Silence during resuscitation",
@@ -4170,8 +4170,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Bloody sputum"
         ],
         correctIndex: 2,
-        explanation: "Barking cough and stridor are classic.",
-        explanationAr: "الكحة النباحية والصرير نموذجيان."
+        explanation: "A barking cough with inspiratory stridor points to laryngotracheal swelling.",
+        explanationAr: "كحة نباحية مع صرير شهيقي تشير إلى تورم الحنجرة والرغامى."
       },
       {
         id: "q-L11-024-04",
@@ -4466,8 +4466,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L11-025-12",
-        question: "Which practice improves fluid safety on a paediatric ward?",
-        questionAr: "أي ممارسة تحسن سلامة السوائل في قسم الأطفال؟",
+        question: "Which habit best protects fluid balance on a paediatric ward?",
+        questionAr: "أي عادة تحمي توازن السوائل في قسم الأطفال؟",
         options: [
           "Daily weight and fluid balance chart reviewed by the team",
           "Estimating intake by eye",
@@ -4570,8 +4570,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Whole grapes"
         ],
         correctIndex: 3,
-        explanation: "Round firm foods obstruct the airway.",
-        explanationAr: "الأطعمة المستديرة الصلبة تسد المجرى."
+        explanation: "Grapes and whole nuts are round and firm, so they lodge in a toddler airway.",
+        explanationAr: "العنب والمكسرات الكاملة مستديرة وصلبة فتنحشر في مجرى طفل المشي."
       },
       {
         id: "q-L11-026-07",
@@ -6304,8 +6304,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Give oral medicine"
         ],
         correctIndex: 1,
-        explanation: "Safety and timing are the priorities.",
-        explanationAr: "السلامة والتوقيت هما الأولوية."
+        explanation: "Protect the head, do not restrain, and time the seizure from onset.",
+        explanationAr: "احمِ الرأس ولا تقيد الحركة واحسب مدة التشنج من بدايته."
       },
       {
         id: "q-L11-036-03",
@@ -6318,8 +6318,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "1 hour"
         ],
         correctIndex: 2,
-        explanation: "Five minutes is the treatment threshold.",
-        explanationAr: "خمس دقائق حد العلاج."
+        explanation: "Rescue medication is due at five minutes of continuous seizure activity.",
+        explanationAr: "دواء الإنقاذ واجب عند خمس دقائق من استمرار التشنج."
       },
       {
         id: "q-L11-036-04",
@@ -6704,8 +6704,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Discharge anyway"
         ],
         correctIndex: 2,
-        explanation: "Practical barriers need practical solutions.",
-        explanationAr: "العوائق العملية تحتاج حلولاً عملية."
+        explanation: "Ask about transport costs and refer to social work for practical help.",
+        explanationAr: "اسأل عن تكلفة المواصلات وأحل للخدمة الاجتماعية للمساعدة العملية."
       },
       {
         id: "q-L11-038-06",
