@@ -1,0 +1,1010 @@
+[
+ {
+  "id": "NV-L06-001",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C13"
+  ],
+  "title": "Introduction to Pharmacology and Drug Names",
+  "summary": "Pharmacology starts with understanding how drugs are named, classified and regulated. This lesson explains generic, brand and chemical names and how drug classifications organise prescribing.",
+  "estimatedMinutes": 15,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Distinguish generic, brand and chemical drug names",
+   "Explain how drugs are classified into groups",
+   "Identify reliable sources of drug information"
+  ],
+  "competencyTags": [
+   "pharmacology",
+   "patient-safety",
+   "evidence-based-practice"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-002",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C13"
+  ],
+  "title": "Drug Absorption and Routes into the Body",
+  "summary": "Absorption decides how much of a drug reaches the bloodstream and how fast it starts working. This lesson compares absorption across oral, intravenous, intramuscular and other routes.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Explain how drugs are absorbed from different routes",
+   "Identify factors that speed up or slow down absorption",
+   "Compare onset times across common administration routes"
+  ],
+  "competencyTags": [
+   "pharmacology",
+   "pathophysiology",
+   "clinical-judgment"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-003",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C13"
+  ],
+  "title": "Drug Distribution and Protein Binding",
+  "summary": "Once absorbed, a drug travels through the blood and binds to proteins before it can act. This lesson explains distribution, protein binding and barriers such as the blood-brain barrier.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe how drugs distribute through body tissues",
+   "Explain the effect of protein binding on drug action",
+   "Identify barriers that limit drug distribution"
+  ],
+  "competencyTags": [
+   "pharmacology",
+   "pathophysiology"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-004",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C13"
+  ],
+  "title": "Drug Metabolism in the Liver",
+  "summary": "The liver transforms most drugs into forms the body can eliminate, and this process varies between patients. This lesson covers liver metabolism, enzyme interactions and first-pass effect.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Explain how the liver metabolises drugs",
+   "Describe the first-pass effect and its clinical importance",
+   "Identify factors that alter drug metabolism"
+  ],
+  "competencyTags": [
+   "pharmacology",
+   "pathophysiology",
+   "clinical-judgment"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-005",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C13"
+  ],
+  "title": "Drug Excretion and Half-Life",
+  "summary": "Excretion clears drugs from the body, mainly through the kidneys, and half-life predicts how long the effect lasts. This lesson links kidney function to dosing decisions and drug accumulation.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Explain the main routes of drug excretion",
+   "Define half-life and predict its effect on dosing intervals",
+   "Explain why kidney impairment changes drug dosing"
+  ],
+  "competencyTags": [
+   "pharmacology",
+   "pathophysiology",
+   "clinical-judgment"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-006",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C13"
+  ],
+  "title": "Pharmacodynamics: Agonists and Antagonists",
+  "summary": "Drugs work by binding to receptors and either activating or blocking them. This lesson explains agonists, antagonists, partial agonists and how receptor binding produces a clinical effect.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Distinguish agonists, antagonists and partial agonists",
+   "Explain how receptor binding produces a drug effect",
+   "Predict the result of giving an antagonist drug"
+  ],
+  "competencyTags": [
+   "pharmacology",
+   "pathophysiology"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-007",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C13"
+  ],
+  "title": "Therapeutic Index and Drug Safety Margins",
+  "summary": "The therapeutic index measures the gap between an effective dose and a toxic dose. This lesson explains why narrow-index drugs need close monitoring and careful dose adjustment.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Define therapeutic index and therapeutic range",
+   "Identify drugs with a narrow therapeutic index",
+   "Explain the monitoring needed for narrow-index drugs"
+  ],
+  "competencyTags": [
+   "pharmacology",
+   "medication-safety",
+   "patient-safety"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-008",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C13"
+  ],
+  "title": "Drug Interactions and Polypharmacy",
+  "summary": "When patients take several drugs, the drugs can change each other effects in dangerous ways. This lesson covers drug-drug, drug-food and drug-disease interactions and polypharmacy risks.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Classify drug interactions by type and mechanism",
+   "Identify patients at high risk from polypharmacy",
+   "Describe how to check for interactions before giving a drug"
+  ],
+  "competencyTags": [
+   "pharmacology",
+   "medication-safety",
+   "clinical-judgment"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-009",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C13"
+  ],
+  "title": "Antibiotics: Classes and Mechanisms",
+  "summary": "Antibiotics kill or stop the growth of bacteria through different mechanisms, and choosing the right class matters. This lesson surveys the major antibiotic classes and their targets.",
+  "estimatedMinutes": 25,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Name the major antibiotic classes and their mechanisms",
+   "Match common antibiotic classes to their target bacteria",
+   "Explain why the correct antibiotic choice matters"
+  ],
+  "competencyTags": [
+   "pharmacology",
+   "infection-control",
+   "pathophysiology"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-010",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C13"
+  ],
+  "title": "Antibiotic Resistance and Stewardship",
+  "summary": "Antibiotic resistance grows when antibiotics are used incorrectly or unnecessarily. This lesson explains resistance mechanisms and the nurse role in antibiotic stewardship.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Explain how antibiotic resistance develops",
+   "Describe the principles of antibiotic stewardship",
+   "Teach patients to complete antibiotic courses correctly"
+  ],
+  "competencyTags": [
+   "pharmacology",
+   "infection-control",
+   "patient-education"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-011",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C13"
+  ],
+  "title": "Non-Opioid Analgesics: Paracetamol and NSAIDs",
+  "summary": "Paracetamol and nonsteroidal anti-inflammatory drugs are the first line for most mild to moderate pain. This lesson covers their mechanisms, safe doses and the risks of overuse.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Explain how paracetamol and NSAIDs relieve pain",
+   "Identify safe dose limits and overdose risks",
+   "Recognise contraindications for NSAID use"
+  ],
+  "competencyTags": [
+   "pharmacology",
+   "medication-safety",
+   "patient-safety"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-012",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C13"
+  ],
+  "title": "Opioid Analgesics and Safe Pain Management",
+  "summary": "Opioids relieve severe pain but carry risks of sedation, respiratory depression and dependence. This lesson covers opioid action, safe dosing, monitoring and naloxone rescue.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Explain how opioids relieve pain and cause side effects",
+   "Monitor a patient receiving opioids for sedation and breathing",
+   "Describe the use of naloxone for opioid overdose"
+  ],
+  "competencyTags": [
+   "pharmacology",
+   "medication-safety",
+   "patient-safety"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-013",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C13"
+  ],
+  "title": "Antihypertensive Drugs",
+  "summary": "Antihypertensive drugs lower blood pressure through different mechanisms, and each class has its own monitoring needs. This lesson surveys the main classes and their nursing implications.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Name the major antihypertensive drug classes",
+   "Explain the mechanism of each class",
+   "Identify the monitoring needed for each class"
+  ],
+  "competencyTags": [
+   "pharmacology",
+   "assessment",
+   "clinical-judgment"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-014",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C13"
+  ],
+  "title": "Diuretics and Fluid Balance",
+  "summary": "Diuretics remove excess fluid by increasing urine output, which changes electrolytes and blood pressure. This lesson covers diuretic classes, potassium effects and fluid monitoring.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Compare loop, thiazide and potassium-sparing diuretics",
+   "Explain how diuretics affect potassium and fluid balance",
+   "Monitor weight, output and electrolytes in patients on diuretics"
+  ],
+  "competencyTags": [
+   "pharmacology",
+   "assessment",
+   "pathophysiology"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-015",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C13"
+  ],
+  "title": "Anticoagulants and Antiplatelet Drugs",
+  "summary": "Anticoagulants and antiplatelet drugs prevent clots but increase bleeding risk, so monitoring is essential. This lesson covers heparin, warfarin, direct oral anticoagulants and antiplatelet agents.",
+  "estimatedMinutes": 25,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Compare heparin, warfarin and direct oral anticoagulants",
+   "Identify bleeding risks and monitoring tests for each drug",
+   "Teach patients on anticoagulants about safety precautions"
+  ],
+  "competencyTags": [
+   "pharmacology",
+   "medication-safety",
+   "patient-education"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-016",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C13"
+  ],
+  "title": "Insulin: Types, Action and Administration",
+  "summary": "Insulin replaces a hormone the body cannot make enough of, and timing is everything. This lesson covers insulin types, onset and peak times, injection technique and hypoglycaemia management.",
+  "estimatedMinutes": 25,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Compare rapid, short, intermediate and long-acting insulin",
+   "Explain onset, peak and duration for each insulin type",
+   "Demonstrate safe insulin injection technique"
+  ],
+  "competencyTags": [
+   "pharmacology",
+   "medication-safety",
+   "patient-education"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-017",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C13"
+  ],
+  "title": "Oral Hypoglycaemic Drugs",
+  "summary": "Oral hypoglycaemic drugs help the body use insulin better or release more of it. This lesson surveys the main classes, their mechanisms and the hypoglycaemia risk they carry.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Name the major oral hypoglycaemic drug classes",
+   "Explain the mechanism of each class",
+   "Identify hypoglycaemia risk factors in patients on these drugs"
+  ],
+  "competencyTags": [
+   "pharmacology",
+   "patient-safety",
+   "patient-education"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-018",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C13"
+  ],
+  "title": "Respiratory Drugs: Bronchodilators and Inhaled Steroids",
+  "summary": "Respiratory drugs open narrowed airways and reduce inflammation in the lungs. This lesson covers bronchodilators, inhaled steroids, inhaler technique and the difference between reliever and preventer drugs.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Distinguish reliever and preventer inhalers",
+   "Explain how bronchodilators and inhaled steroids work",
+   "Teach correct inhaler technique to a patient"
+  ],
+  "competencyTags": [
+   "pharmacology",
+   "patient-education",
+   "procedural-skill"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-019",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C13"
+  ],
+  "title": "Drugs Affecting the Gastrointestinal System",
+  "summary": "Gastrointestinal drugs treat acid reflux, nausea, constipation and diarrhoea through different actions. This lesson surveys antacids, proton pump inhibitors, antiemetics and laxatives.",
+  "estimatedMinutes": 15,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Name the main drug classes for gastrointestinal problems",
+   "Explain how acid-reducing drugs protect the stomach lining",
+   "Identify safe use and side effects of common laxatives"
+  ],
+  "competencyTags": [
+   "pharmacology",
+   "patient-education"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-020",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C13",
+   "C14"
+  ],
+  "title": "High-Alert Medications: Recognition and Safeguards",
+  "summary": "High-alert medications can cause serious harm from a single error, so they need extra safeguards. This lesson identifies high-alert drugs and the double-check and storage rules that protect patients.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Identify common high-alert medications",
+   "Explain the safeguards used for high-alert drugs",
+   "Apply independent double-checks before administration"
+  ],
+  "competencyTags": [
+   "medication-safety",
+   "patient-safety",
+   "pharmacology"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-021",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C14"
+  ],
+  "title": "The Rights of Medication Administration",
+  "summary": "The rights of medication administration are the final safety check before every dose. This lesson explains the traditional five rights plus the newer rights that complete the safety framework.",
+  "estimatedMinutes": 15,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "List the rights of medication administration",
+   "Apply the rights as a checklist before giving a dose",
+   "Explain how the newer rights strengthen patient safety"
+  ],
+  "competencyTags": [
+   "medication-safety",
+   "patient-safety",
+   "clinical-judgment"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-022",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C14"
+  ],
+  "title": "Reading and Interpreting Medication Orders",
+  "summary": "A medication order must be read correctly before any drug is prepared, because abbreviations and handwriting cause errors. This lesson covers order components, dangerous abbreviations and clarification rules.",
+  "estimatedMinutes": 15,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Identify the essential components of a medication order",
+   "Recognise dangerous abbreviations that must never be used",
+   "Explain when to clarify an order with the prescriber"
+  ],
+  "competencyTags": [
+   "medication-safety",
+   "documentation",
+   "communication"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-023",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C14"
+  ],
+  "title": "Medication Calculations: Dosage and Tablets",
+  "summary": "Dosage calculations turn a prescribed dose into the correct number of tablets or millilitres. This lesson practises the desired-over-have formula with unit conversions and safety checks.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Calculate tablet and liquid doses using the dosage formula",
+   "Convert between milligrams, grams and micrograms accurately",
+   "Check a calculated dose for reasonableness before giving it"
+  ],
+  "competencyTags": [
+   "medication-safety",
+   "critical-thinking",
+   "patient-safety"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-024",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C14"
+  ],
+  "title": "Medication Calculations: IV Drip Rates",
+  "summary": "Intravenous drip rates decide how fast a fluid or drug enters the bloodstream. This lesson calculates drops per minute and millilitres per hour for gravity infusions and pump settings.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Calculate IV drip rates in drops per minute",
+   "Convert a prescribed rate to millilitres per hour",
+   "Verify a pump setting against a manual calculation"
+  ],
+  "competencyTags": [
+   "medication-safety",
+   "critical-thinking",
+   "procedural-skill"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-025",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C14"
+  ],
+  "title": "Paediatric Medication Calculations",
+  "summary": "Children need doses based on weight, and small errors become large ones in small bodies. This lesson calculates weight-based paediatric doses and checks them against safe ranges.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Calculate a weight-based dose for a child",
+   "Check a paediatric dose against the safe dose range",
+   "Identify common errors in paediatric calculations"
+  ],
+  "competencyTags": [
+   "medication-safety",
+   "patient-safety",
+   "critical-thinking"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-026",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C14"
+  ],
+  "title": "Oral Medication Administration",
+  "summary": "Oral drugs are the most common route, but swallowing problems and food interactions complicate them. This lesson covers preparation, patient identification, administration and documentation.",
+  "estimatedMinutes": 15,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Prepare and administer oral medications safely",
+   "Identify the patient using two identifiers before giving a drug",
+   "Document oral medication administration accurately"
+  ],
+  "competencyTags": [
+   "medication-safety",
+   "procedural-skill",
+   "documentation"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-027",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C14"
+  ],
+  "title": "Intravenous Medication Administration",
+  "summary": "Intravenous drugs act immediately, so errors are harder to reverse than with other routes. This lesson covers IV push and infusion administration with compatibility checks and monitoring.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Prepare an IV medication using aseptic technique",
+   "Check drug compatibility before IV administration",
+   "Monitor the patient during and after IV drug delivery"
+  ],
+  "competencyTags": [
+   "medication-safety",
+   "procedural-skill",
+   "patient-safety"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-028",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C14"
+  ],
+  "title": "Intramuscular and Subcutaneous Injections",
+  "summary": "Intramuscular and subcutaneous injections deliver drugs into tissue where they absorb at different rates. This lesson covers site selection, needle choice, landmarking and safe technique.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Select the correct injection site and needle for each route",
+   "Demonstrate landmarking for intramuscular injections",
+   "Perform a subcutaneous injection with correct technique"
+  ],
+  "competencyTags": [
+   "procedural-skill",
+   "medication-safety",
+   "patient-safety"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-029",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C14"
+  ],
+  "title": "Topical, Eye, Ear and Nasal Medications",
+  "summary": "Topical and sensory-organ drugs act locally, but poor technique wastes the dose or causes harm. This lesson covers creams, eye drops, ear drops and nasal sprays with correct application steps.",
+  "estimatedMinutes": 15,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Apply topical medications with correct technique",
+   "Administer eye, ear and nasal medications safely",
+   "Teach patients to self-administer these medications"
+  ],
+  "competencyTags": [
+   "procedural-skill",
+   "medication-safety",
+   "patient-education"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-030",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C14"
+  ],
+  "title": "IV Medication Safety and Infusion Reactions",
+  "summary": "Intravenous infusions can trigger rapid reactions that demand instant recognition and action. This lesson covers infusion reaction signs, stopping the infusion and emergency response.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Identify signs of an infusion reaction early",
+   "Describe the immediate actions when a reaction occurs",
+   "Monitor a patient safely during a first infusion"
+  ],
+  "competencyTags": [
+   "medication-safety",
+   "emergency-response",
+   "patient-safety"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-031",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C14"
+  ],
+  "title": "Adverse Drug Reactions: Recognition and Response",
+  "summary": "Adverse drug reactions range from mild rashes to life-threatening organ damage. This lesson teaches recognition, severity grading, documentation and reporting of suspected reactions.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Recognise common and serious adverse drug reactions",
+   "Grade reaction severity and decide the response",
+   "Document and report a suspected adverse reaction"
+  ],
+  "competencyTags": [
+   "medication-safety",
+   "clinical-judgment",
+   "documentation"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-032",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C14"
+  ],
+  "title": "Drug Allergies: Assessment and Prevention",
+  "summary": "A missed allergy history can turn a routine dose into an emergency. This lesson covers allergy assessment, cross-reactivity, allergy banding and anaphylaxis recognition.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Take a complete drug allergy history",
+   "Distinguish a true allergy from a side effect",
+   "Identify cross-reactivity risks between drug classes"
+  ],
+  "competencyTags": [
+   "medication-safety",
+   "assessment",
+   "patient-safety"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-033",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C14"
+  ],
+  "title": "Controlled Drugs: Storage and Administration",
+  "summary": "Controlled drugs are tightly regulated because of their abuse potential and legal status. This lesson covers secure storage, double-checking, counting and legal documentation requirements.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Explain the legal requirements for controlled drug storage",
+   "Perform a controlled drug count and record it correctly",
+   "Describe the double-check process for controlled drugs"
+  ],
+  "competencyTags": [
+   "medication-safety",
+   "ethics",
+   "documentation"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-034",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C14"
+  ],
+  "title": "Medication Errors: Causes and Reporting",
+  "summary": "Medication errors happen in every health system, and learning from them prevents the next one. This lesson covers error types, root causes, incident reporting and a just culture approach.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Classify medication errors by type and stage",
+   "Explain the system factors that cause medication errors",
+   "Report a medication error through the incident system"
+  ],
+  "competencyTags": [
+   "medication-safety",
+   "quality-improvement",
+   "ethics"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-035",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C14"
+  ],
+  "title": "Patient Teaching About Medications",
+  "summary": "Patients who understand their medicines take them correctly and spot problems early. This lesson teaches clear medication education covering purpose, dose, timing, side effects and storage.",
+  "estimatedMinutes": 15,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Explain a medication purpose, dose and timing in plain language",
+   "Teach a patient to recognise and report side effects",
+   "Check patient understanding using teach-back technique"
+  ],
+  "competencyTags": [
+   "patient-education",
+   "communication",
+   "medication-safety"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-036",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C14"
+  ],
+  "title": "Safe Handling of Chemotherapy Basics",
+  "summary": "Chemotherapy drugs are hazardous to staff as well as patients, so handling rules are strict. This lesson covers protective equipment, spill management, waste disposal and extravasation response.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Explain why chemotherapy drugs are hazardous to handlers",
+   "Select protective equipment for chemotherapy handling",
+   "Describe the response to a chemotherapy spill or extravasation"
+  ],
+  "competencyTags": [
+   "medication-safety",
+   "patient-safety",
+   "infection-control"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-037",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C14"
+  ],
+  "title": "Medication Reconciliation on Admission and Discharge",
+  "summary": "Medication reconciliation compares every list a patient has so nothing is missed or duplicated. This lesson performs reconciliation at admission, transfer and discharge with discrepancy resolution.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Compile a complete medication list from multiple sources",
+   "Identify discrepancies between medication lists",
+   "Resolve discrepancies with the prescriber and document them"
+  ],
+  "competencyTags": [
+   "medication-safety",
+   "communication",
+   "documentation"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-038",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C14"
+  ],
+  "title": "Administering Medications to Older Adults",
+  "summary": "Older adults process drugs differently and often take many medicines at once. This lesson covers age-related changes, high-risk drugs in older adults and dose adjustment principles.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Explain how ageing changes drug absorption and clearance",
+   "Identify drugs that are high-risk for older adults",
+   "Describe strategies to reduce medication harm in older patients"
+  ],
+  "competencyTags": [
+   "pharmacology",
+   "medication-safety",
+   "clinical-judgment"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-039",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C14"
+  ],
+  "title": "Safe Storage and Handling of Medications",
+  "summary": "Medications lose potency or become dangerous when stored incorrectly. This lesson covers temperature, light and expiry rules, look-alike sound-alike drugs and secure ward storage.",
+  "estimatedMinutes": 15,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Explain correct storage conditions for common medications",
+   "Identify look-alike sound-alike drugs and separation strategies",
+   "Check expiry dates and quarantine expired stock"
+  ],
+  "competencyTags": [
+   "medication-safety",
+   "patient-safety",
+   "quality-improvement"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-040",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C14"
+  ],
+  "title": "Medication Administration Record and Handover",
+  "summary": "The medication administration record is the shared truth about what a patient received and what is due. This lesson covers accurate charting, omitted doses and safe medication handover.",
+  "estimatedMinutes": 15,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Chart medication administration accurately and promptly",
+   "Handle omitted and refused doses correctly",
+   "Hand over medication status safely at shift change"
+  ],
+  "competencyTags": [
+   "medication-safety",
+   "documentation",
+   "communication"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-041",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C35",
+   "C13"
+  ],
+  "title": "Clinical Integration and Case Synthesis in Pharmacology and Medication Safety",
+  "summary": "Real patients take several medicines at once, so this lesson uses polypharmacy cases to connect drug mechanisms, interactions and monitoring. Learners review a full medication list, spot the risks and plan safe administration and teaching.",
+  "estimatedMinutes": 20,
+  "difficulty": "advanced",
+  "learningObjectives": [
+   "Analyse a polypharmacy case for interactions and cumulative risks",
+   "Link drug mechanisms to expected effects and adverse reactions",
+   "Plan monitoring and patient teaching for a complex medication regimen"
+  ],
+  "competencyTags": [
+   "medication-safety",
+   "pharmacology",
+   "clinical-judgment"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L06-042",
+  "levelId": "L06",
+  "level": 6,
+  "levelName": "Pharmacology & Medication Safety",
+  "domainIds": [
+   "C36",
+   "C14"
+  ],
+  "title": "Pharmacology Review, Exam Preparation and Safety Synthesis",
+  "summary": "This lesson consolidates pharmacology with drug-class recall, calculation practice and the safety rules that prevent medication errors. Learners work through high-alert medicines and the double-checks that protect patients at every stage.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Recall major drug classes, actions and key adverse effects",
+   "Practise medication calculations with attention to units and decimals",
+   "Apply the rights of medication administration to examination scenarios"
+  ],
+  "competencyTags": [
+   "medication-safety",
+   "pharmacology",
+   "patient-safety"
+  ],
+  "status": "draft"
+ }
+]

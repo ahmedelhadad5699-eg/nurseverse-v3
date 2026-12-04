@@ -1,0 +1,1010 @@
+[
+ {
+  "id": "NV-L04-001",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C09"
+  ],
+  "title": "Conducting the Health History Interview",
+  "summary": "A structured health history interview gathers the subjective data that guides every later assessment decision. This lesson teaches open-ended questioning, active listening and organising findings into a clear history.",
+  "estimatedMinutes": 20,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Describe the components of a complete health history",
+   "Demonstrate open-ended questioning and active listening techniques",
+   "Organise interview findings into a structured history format"
+  ],
+  "competencyTags": [
+   "assessment",
+   "communication",
+   "clinical-judgment"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-002",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C09"
+  ],
+  "title": "Review of Systems Across Body Systems",
+  "summary": "A review of systems screens each body system for symptoms the patient may not have volunteered. This lesson shows how to move systematically from general symptoms to system-specific questions.",
+  "estimatedMinutes": 15,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "List the body systems covered in a complete review of systems",
+   "Formulate focused screening questions for each system",
+   "Distinguish positive findings that require further assessment"
+  ],
+  "competencyTags": [
+   "assessment",
+   "clinical-judgment"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-003",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C09"
+  ],
+  "title": "Inspection, Palpation, Percussion and Auscultation",
+  "summary": "The four core physical assessment techniques build on each other to reveal what the patient cannot report. This lesson explains when to use each technique and what normal findings look like.",
+  "estimatedMinutes": 20,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Explain the purpose of inspection, palpation, percussion and auscultation",
+   "Demonstrate the correct sequence for applying the four techniques",
+   "Identify normal versus abnormal findings for each technique"
+  ],
+  "competencyTags": [
+   "assessment",
+   "procedural-skill"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-004",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C09"
+  ],
+  "title": "Measuring and Interpreting Vital Signs",
+  "summary": "Vital signs give a fast snapshot of how stable a patient is at a single moment. This lesson covers accurate measurement of temperature, pulse, respiration, blood pressure and oxygen saturation.",
+  "estimatedMinutes": 20,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Measure temperature, pulse, respiration, blood pressure and oxygen saturation accurately",
+   "Identify the normal range for each vital sign in adults",
+   "Recognise abnormal values that require prompt action"
+  ],
+  "competencyTags": [
+   "assessment",
+   "patient-safety",
+   "procedural-skill"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-005",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C09",
+   "C10"
+  ],
+  "title": "Recognising Trends in Vital Signs",
+  "summary": "A single vital sign value matters less than the direction it is moving over time. This lesson teaches trend recognition, comparison with baseline values and timely escalation of change.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Compare serial vital sign readings with a patient baseline",
+   "Identify deteriorating trends before they become emergencies",
+   "Explain when a trend change warrants escalation"
+  ],
+  "competencyTags": [
+   "assessment",
+   "clinical-judgment",
+   "patient-safety"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-006",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C09"
+  ],
+  "title": "Pain Assessment Using PQRST",
+  "summary": "Pain is subjective, so a structured framework is needed to describe it clearly. This lesson applies the PQRST framework to provoke, quality, region, severity and timing questions.",
+  "estimatedMinutes": 15,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Apply each element of the PQRST framework to a pain assessment",
+   "Elicit a complete pain description from a patient",
+   "Document pain findings in a standardised format"
+  ],
+  "competencyTags": [
+   "assessment",
+   "communication",
+   "documentation"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-007",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C09"
+  ],
+  "title": "Selecting and Using Pain Rating Scales",
+  "summary": "Different patients need different tools to report pain, from numeric scales to faces scales and behavioural tools. This lesson matches the right scale to the patient and interprets the result.",
+  "estimatedMinutes": 15,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Compare numeric, faces and behavioural pain rating scales",
+   "Select an appropriate scale for adults, children and nonverbal patients",
+   "Interpret a pain score and plan reassessment after intervention"
+  ],
+  "competencyTags": [
+   "assessment",
+   "patient-education",
+   "clinical-judgment"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-008",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C09",
+   "C10"
+  ],
+  "title": "Performing a Head-to-Toe Assessment",
+  "summary": "A head-to-toe assessment gives a complete baseline picture of a patient in one systematic pass. This lesson follows the standard sequence and highlights the key finding to check in each region.",
+  "estimatedMinutes": 25,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Perform a head-to-toe assessment in the correct sequence",
+   "Identify the key normal finding for each body region",
+   "Record assessment findings in a clear head-to-toe format"
+  ],
+  "competencyTags": [
+   "assessment",
+   "procedural-skill",
+   "documentation"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-009",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C09"
+  ],
+  "title": "Cardiovascular Assessment",
+  "summary": "Cardiovascular assessment combines history, inspection and palpation to judge how well the heart and vessels are working. This lesson covers chest pain history, pulse character and signs of poor perfusion.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Take a focused cardiovascular history including chest pain",
+   "Assess pulse character, capillary refill and peripheral perfusion",
+   "Identify signs of heart failure and reduced cardiac output"
+  ],
+  "competencyTags": [
+   "assessment",
+   "pathophysiology",
+   "clinical-judgment"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-010",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C09"
+  ],
+  "title": "Auscultating Heart Sounds",
+  "summary": "Heart sounds reveal valve function and rhythm in ways no monitor can replace. This lesson teaches stethoscope placement at the four valve areas and recognition of normal and abnormal sounds.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Locate the four cardiac auscultation areas on the chest wall",
+   "Distinguish the first and second heart sounds",
+   "Recognise murmurs, extra sounds and irregular rhythms"
+  ],
+  "competencyTags": [
+   "assessment",
+   "procedural-skill",
+   "pathophysiology"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-011",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C09"
+  ],
+  "title": "Respiratory Assessment",
+  "summary": "Respiratory assessment detects breathing difficulty early, before oxygen levels fall. This lesson covers respiratory rate, effort, chest expansion, sputum and signs of distress.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Assess respiratory rate, rhythm, effort and chest expansion",
+   "Identify signs of respiratory distress and increased work of breathing",
+   "Describe sputum colour, amount and consistency accurately"
+  ],
+  "competencyTags": [
+   "assessment",
+   "clinical-judgment",
+   "patient-safety"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-012",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C09"
+  ],
+  "title": "Auscultating Breath Sounds",
+  "summary": "Breath sounds map airflow through the airways and reveal obstruction, fluid or collapse. This lesson teaches systematic lung auscultation and the meaning of crackles, wheezes and diminished sounds.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Perform systematic auscultation of all lung fields",
+   "Distinguish normal vesicular sounds from crackles and wheezes",
+   "Link abnormal breath sounds to likely underlying problems"
+  ],
+  "competencyTags": [
+   "assessment",
+   "procedural-skill",
+   "pathophysiology"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-013",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C09"
+  ],
+  "title": "Neurological Assessment and the Glasgow Coma Scale",
+  "summary": "Neurological assessment tracks consciousness and brain function through observable responses. This lesson explains level of consciousness, pupil checks, motor responses and Glasgow Coma Scale scoring.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Assess level of consciousness using a standardised approach",
+   "Score eye, verbal and motor responses on the Glasgow Coma Scale",
+   "Identify neurological changes that require urgent escalation"
+  ],
+  "competencyTags": [
+   "assessment",
+   "clinical-judgment",
+   "patient-safety"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-014",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C09"
+  ],
+  "title": "Assessing the Cranial Nerves",
+  "summary": "Cranial nerve testing localises neurological problems to specific nerves and brain regions. This lesson walks through a screening assessment of all twelve cranial nerves.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Name the twelve cranial nerves and their main functions",
+   "Demonstrate screening tests for the cranial nerves",
+   "Interpret abnormal cranial nerve findings"
+  ],
+  "competencyTags": [
+   "assessment",
+   "procedural-skill",
+   "pathophysiology"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-015",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C09"
+  ],
+  "title": "Abdominal Assessment",
+  "summary": "Abdominal assessment follows a different order from other systems because palpation and percussion can change bowel sounds. This lesson covers inspection, auscultation, percussion and gentle palpation of the abdomen.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Explain why abdominal assessment follows a different sequence",
+   "Auscultate bowel sounds in all four quadrants",
+   "Identify guarding, tenderness and distension on palpation"
+  ],
+  "competencyTags": [
+   "assessment",
+   "procedural-skill"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-016",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C09"
+  ],
+  "title": "Musculoskeletal Assessment",
+  "summary": "Musculoskeletal assessment checks strength, range of motion and joint stability that patients rely on for daily life. This lesson covers inspection, palpation, movement testing and gait observation.",
+  "estimatedMinutes": 15,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Assess muscle strength and joint range of motion",
+   "Identify swelling, deformity and tenderness in joints",
+   "Observe gait and posture for functional problems"
+  ],
+  "competencyTags": [
+   "assessment",
+   "procedural-skill"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-017",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C09"
+  ],
+  "title": "Skin Assessment and Lesion Description",
+  "summary": "The skin shows early signs of pressure damage, infection, allergy and poor circulation. This lesson teaches systematic skin inspection and precise description of lesions and wounds.",
+  "estimatedMinutes": 15,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Inspect the skin systematically for colour, temperature and moisture",
+   "Describe lesions using size, shape, colour and distribution",
+   "Identify early signs of pressure injury and skin breakdown"
+  ],
+  "competencyTags": [
+   "assessment",
+   "patient-safety",
+   "documentation"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-018",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C09"
+  ],
+  "title": "Assessing Peripheral Pulses and Oedema",
+  "summary": "Peripheral pulses and oedema show how well blood reaches the limbs and returns to the heart. This lesson covers pulse grading, oedema grading and comparison between limbs.",
+  "estimatedMinutes": 15,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Locate and grade peripheral pulses in the arms and legs",
+   "Grade pitting oedema and measure its extent",
+   "Compare findings between limbs to detect asymmetry"
+  ],
+  "competencyTags": [
+   "assessment",
+   "procedural-skill"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-019",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C09",
+   "C10"
+  ],
+  "title": "Focused Versus Comprehensive Assessment",
+  "summary": "Not every patient needs a full assessment, and a focused assessment saves time when the problem is already known. This lesson teaches when each type is appropriate and how to switch between them.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Distinguish focused, comprehensive and ongoing assessments",
+   "Select the appropriate assessment type for a clinical situation",
+   "Explain how a focused assessment expands when new problems appear"
+  ],
+  "competencyTags": [
+   "assessment",
+   "clinical-judgment",
+   "critical-thinking"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-020",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C09"
+  ],
+  "title": "Assessing the Older Adult",
+  "summary": "Older adults present differently, with subtler symptoms and multiple interacting conditions. This lesson adapts assessment techniques for age-related change, frailty and atypical presentations.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Adapt assessment techniques for age-related physiological change",
+   "Identify atypical presentations of illness in older adults",
+   "Assess frailty, function and fall risk in older patients"
+  ],
+  "competencyTags": [
+   "assessment",
+   "clinical-judgment",
+   "health-promotion"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-021",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C10"
+  ],
+  "title": "The Nursing Process: Assessment, Diagnosis, Planning, Implementation and Evaluation",
+  "summary": "The nursing process gives every care decision a clear five-step structure that keeps care organised and patient-centred. This lesson introduces each step and shows how they link in a continuous cycle.",
+  "estimatedMinutes": 20,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Name the five steps of the nursing process in order",
+   "Explain how each step informs the next",
+   "Apply the nursing process to a simple patient scenario"
+  ],
+  "competencyTags": [
+   "clinical-judgment",
+   "critical-thinking",
+   "documentation"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-022",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C10"
+  ],
+  "title": "Formulating NANDA Nursing Diagnoses",
+  "summary": "A nursing diagnosis names the patient problem the nurse can treat independently, using standardised language. This lesson builds three-part diagnoses from problem, cause and defining characteristics.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Distinguish a nursing diagnosis from a medical diagnosis",
+   "Write a three-part nursing diagnosis statement",
+   "Select accurate defining characteristics from assessment data"
+  ],
+  "competencyTags": [
+   "clinical-judgment",
+   "critical-thinking",
+   "documentation"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-023",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C10"
+  ],
+  "title": "Writing SMART Goals for Patient Care",
+  "summary": "Goals turn a diagnosis into a measurable target the whole team can work toward. This lesson writes goals that are specific, measurable, achievable, relevant and time-bound.",
+  "estimatedMinutes": 15,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Explain each element of a SMART goal",
+   "Write a measurable goal linked to a nursing diagnosis",
+   "Set a realistic timeframe for goal achievement"
+  ],
+  "competencyTags": [
+   "clinical-judgment",
+   "documentation",
+   "patient-education"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-024",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C10"
+  ],
+  "title": "Developing an Individualised Care Plan",
+  "summary": "A care plan turns assessment findings into a written roadmap for the whole team. This lesson builds a complete plan with diagnoses, goals, interventions and evaluation criteria.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Assemble a care plan from assessment data and diagnoses",
+   "Select evidence-based interventions for each diagnosis",
+   "Define evaluation criteria for every goal in the plan"
+  ],
+  "competencyTags": [
+   "clinical-judgment",
+   "evidence-based-practice",
+   "documentation"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-025",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C10"
+  ],
+  "title": "Prioritising Care with the ABCDE Framework",
+  "summary": "When several problems compete for attention, the ABCDE framework orders them by threat to life. This lesson applies airway, breathing, circulation, disability and exposure to real patient scenarios.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Apply the ABCDE framework to prioritise patient problems",
+   "Explain why airway always comes before other priorities",
+   "Rank interventions for a patient with multiple problems"
+  ],
+  "competencyTags": [
+   "clinical-judgment",
+   "critical-thinking",
+   "emergency-response"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-026",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C10"
+  ],
+  "title": "Applying Maslow Hierarchy to Care Priorities",
+  "summary": "Maslow hierarchy explains why basic physiological needs must be met before higher needs can be addressed. This lesson uses the hierarchy to rank nursing diagnoses and plan care in the right order.",
+  "estimatedMinutes": 15,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Describe the levels of Maslow hierarchy from basic to higher needs",
+   "Rank nursing diagnoses using the hierarchy",
+   "Explain how unmet basic needs block higher-level recovery"
+  ],
+  "competencyTags": [
+   "clinical-judgment",
+   "critical-thinking"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-027",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C10"
+  ],
+  "title": "Tanner Model of Clinical Judgment",
+  "summary": "Tanner model describes how nurses notice, interpret, respond and reflect on patient situations. This lesson walks through all four phases and shows how reflection improves the next judgment.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Describe the four phases of Tanner model",
+   "Apply noticing and interpreting to a changing patient",
+   "Use reflection to improve future clinical judgments"
+  ],
+  "competencyTags": [
+   "clinical-judgment",
+   "critical-thinking"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-028",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C10"
+  ],
+  "title": "The NCSBN Clinical Judgment Measurement Model",
+  "summary": "The NCSBN clinical judgment model breaks decision making into six measurable cognitive skills. This lesson explains each skill and shows how they connect from recognising cues to evaluating outcomes.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "List the six cognitive skills of the NCSBN model",
+   "Explain how cue recognition leads to hypothesis generation",
+   "Apply the model to analyse a clinical case step by step"
+  ],
+  "competencyTags": [
+   "clinical-judgment",
+   "critical-thinking",
+   "evidence-based-practice"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-029",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C10",
+   "C09"
+  ],
+  "title": "Recognising Clinical Deterioration",
+  "summary": "Deterioration often starts with small changes that are easy to miss on a busy ward. This lesson teaches the subtle early signs across vital signs, consciousness and behaviour.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Identify subtle early signs of clinical deterioration",
+   "Compare current findings with baseline to detect change",
+   "Act promptly when deterioration is suspected"
+  ],
+  "competencyTags": [
+   "clinical-judgment",
+   "patient-safety",
+   "emergency-response"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-030",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C10",
+   "C09"
+  ],
+  "title": "Early Warning Scores and Escalation",
+  "summary": "Early warning scores turn scattered observations into one number that triggers a clear response. This lesson covers score calculation, threshold actions and structured escalation to senior staff.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Calculate an early warning score from routine observations",
+   "Match each score band to the correct response",
+   "Escalate a deteriorating patient using a structured approach"
+  ],
+  "competencyTags": [
+   "patient-safety",
+   "clinical-judgment",
+   "communication"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-031",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C10"
+  ],
+  "title": "SBAR Handover Communication",
+  "summary": "SBAR turns a handover into four clear parts that any clinician can follow under pressure. This lesson builds concise situation, background, assessment and recommendation statements.",
+  "estimatedMinutes": 15,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Explain the four parts of SBAR communication",
+   "Construct a concise SBAR handover for a patient",
+   "Use SBAR to request help for a deteriorating patient"
+  ],
+  "competencyTags": [
+   "communication",
+   "teamwork",
+   "patient-safety"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-032",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C10"
+  ],
+  "title": "Documenting Assessment Findings Accurately",
+  "summary": "Good documentation makes assessment findings usable by the next clinician and defensible in law. This lesson covers factual, timely and objective recording without opinion or abbreviation errors.",
+  "estimatedMinutes": 15,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Record assessment findings factually and objectively",
+   "Apply legal and professional standards to documentation",
+   "Identify common documentation errors and avoid them"
+  ],
+  "competencyTags": [
+   "documentation",
+   "ethics",
+   "patient-safety"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-033",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C10"
+  ],
+  "title": "Distinguishing Objective and Subjective Data",
+  "summary": "Assessment data comes in two kinds, and confusing them weakens every decision that follows. This lesson separates what the patient reports from what the nurse measures and observes.",
+  "estimatedMinutes": 10,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Define objective and subjective data with examples",
+   "Classify assessment findings into the correct category",
+   "Explain why both data types are needed for sound judgment"
+  ],
+  "competencyTags": [
+   "assessment",
+   "critical-thinking",
+   "documentation"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-034",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C10"
+  ],
+  "title": "Clustering Data to Identify Patient Problems",
+  "summary": "Raw assessment data only becomes useful when related findings are grouped into meaningful patterns. This lesson clusters cues into problem groups and tests each cluster against possible diagnoses.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Group related assessment cues into meaningful clusters",
+   "Generate possible diagnoses from a data cluster",
+   "Validate a cluster against additional assessment findings"
+  ],
+  "competencyTags": [
+   "clinical-judgment",
+   "critical-thinking"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-035",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C10"
+  ],
+  "title": "Evaluating Outcomes and Revising the Care Plan",
+  "summary": "Evaluation closes the nursing process loop by checking whether goals were met and why. This lesson compares outcomes with goals and revises diagnoses, goals and interventions when progress stalls.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Compare patient outcomes with planned goals",
+   "Decide when a goal is met, partially met or unmet",
+   "Revise the care plan based on evaluation findings"
+  ],
+  "competencyTags": [
+   "clinical-judgment",
+   "documentation",
+   "quality-improvement"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-036",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C10"
+  ],
+  "title": "Critical Thinking in Everyday Nursing Decisions",
+  "summary": "Critical thinking is the habit of questioning assumptions and checking evidence before acting. This lesson practises questioning, inference and reflection on routine ward decisions.",
+  "estimatedMinutes": 15,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Describe the habits of mind used in critical thinking",
+   "Question assumptions in a routine clinical decision",
+   "Apply reflection to improve a past decision"
+  ],
+  "competencyTags": [
+   "critical-thinking",
+   "clinical-judgment"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-037",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C10"
+  ],
+  "title": "Delegation and Prioritisation in a Busy Shift",
+  "summary": "A busy shift forces choices about what to do first and what to delegate safely. This lesson applies prioritisation frameworks and the five rights of delegation to shift planning.",
+  "estimatedMinutes": 15,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Rank competing tasks using a prioritisation framework",
+   "Apply the five rights of delegation to a task",
+   "Identify tasks that must never be delegated"
+  ],
+  "competencyTags": [
+   "clinical-judgment",
+   "leadership",
+   "teamwork"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-038",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C10",
+   "C09"
+  ],
+  "title": "Recognising and Responding to Sepsis Warning Signs",
+  "summary": "Sepsis kills quickly when its early signs are missed, and early recognition saves lives. This lesson teaches the warning signs, screening tools and the urgent actions that follow suspicion.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Identify the early warning signs of sepsis",
+   "Apply a sepsis screening tool to a patient scenario",
+   "Describe the urgent actions required when sepsis is suspected"
+  ],
+  "competencyTags": [
+   "clinical-judgment",
+   "emergency-response",
+   "patient-safety"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-039",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C10",
+   "C09"
+  ],
+  "title": "Assessing Falls Risk and Planning Prevention",
+  "summary": "Falls are one of the most common and preventable harms in hospital care. This lesson assesses falls risk with a validated tool and builds a prevention plan matched to the risk level.",
+  "estimatedMinutes": 15,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Assess falls risk using a validated screening tool",
+   "Identify intrinsic and extrinsic falls risk factors",
+   "Plan prevention interventions matched to risk level"
+  ],
+  "competencyTags": [
+   "assessment",
+   "patient-safety",
+   "health-promotion"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-040",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C10"
+  ],
+  "title": "Handover at the Bedside: Involving the Patient",
+  "summary": "Bedside handover keeps the patient informed and lets them correct errors in real time. This lesson practises structured bedside handover that protects privacy while inviting patient input.",
+  "estimatedMinutes": 15,
+  "difficulty": "beginner",
+  "learningObjectives": [
+   "Perform a structured handover at the patient bedside",
+   "Involve the patient and family in the handover process",
+   "Protect patient privacy during bedside handover"
+  ],
+  "competencyTags": [
+   "communication",
+   "patient-education",
+   "ethics"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-041",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C35",
+   "C09"
+  ],
+  "title": "Clinical Integration and Case Synthesis in Health Assessment",
+  "summary": "Assessment findings only matter when they are clustered, interpreted and acted on, so this lesson presents complete patient assessments for synthesis. Learners move from scattered findings to a prioritised problem list and a reasoned plan.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Cluster assessment findings into meaningful patterns",
+   "Prioritise patient problems from a complete assessment",
+   "Justify nursing actions from assessment data"
+  ],
+  "competencyTags": [
+   "assessment",
+   "clinical-judgment",
+   "critical-thinking"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "NV-L04-042",
+  "levelId": "L04",
+  "level": 4,
+  "levelName": "Health Assessment & Clinical Reasoning",
+  "domainIds": [
+   "C36",
+   "C10"
+  ],
+  "title": "Health Assessment Review, Exam Preparation and Safety Synthesis",
+  "summary": "This lesson revises assessment techniques and clinical reasoning frameworks with attention to the findings that must never be missed. Learners rehearse focused assessments and the safety checks that prevent delayed recognition of deterioration.",
+  "estimatedMinutes": 20,
+  "difficulty": "intermediate",
+  "learningObjectives": [
+   "Recall the sequence and technique of a systematic assessment",
+   "Identify red-flag findings that demand immediate action",
+   "Apply a clinical reasoning framework to examination cases"
+  ],
+  "competencyTags": [
+   "assessment",
+   "patient-safety",
+   "clinical-judgment"
+  ],
+  "status": "draft"
+ }
+]
