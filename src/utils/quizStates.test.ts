@@ -73,11 +73,12 @@ describe('nextUnattemptedSet / groupQuizSetsByLevel', () => {
       nextUnattemptedSet(ALL_QUIZ_SETS, { [first.id]: attempt(first.id, 50) }),
     ).toBe(ALL_QUIZ_SETS[1]);
   });
-  it('groups the 18 real sets by their real levels (1, 4, 5 and the Wave-2 levels 8, 11, 13, 15)', () => {
+  it('groups every real set by its real level, tolerating levels that keep growing', () => {
     const groups = groupQuizSetsByLevel(ALL_QUIZ_SETS);
     expect(groups.map((g) => g.level)).toEqual(expect.arrayContaining([1, 4, 5, 8, 11, 13, 15]));
     expect(groups.find((g) => g.level === 1)?.sets.length).toBeGreaterThanOrEqual(5);
-    expect(groups.find((g) => g.level === 4)?.sets).toHaveLength(1);
+    // level 4 now carries its own written quiz block, so it is no longer the single set
+    expect(groups.find((g) => g.level === 4)?.sets.length).toBeGreaterThanOrEqual(1);
     expect(groups.find((g) => g.level === 5)?.sets.length).toBeGreaterThanOrEqual(8);
     for (const lvl of [8, 11, 13, 15]) {
       expect(groups.find((g) => g.level === lvl)?.sets.length).toBeGreaterThanOrEqual(1);
