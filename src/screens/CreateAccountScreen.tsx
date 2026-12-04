@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { ScrollView, Text, TouchableOpacity, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import type { AuthNavigation } from '../navigation/authRoutes';
@@ -187,7 +187,8 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
     setCreated(true);
     navigation?.navigate('Main');
   };
-  const unavailable = (what: string) => setNotice(`${what} needs a server and is not available in this local-only version.`);
+  const unavailable = (what: string) => setNotice(`${what} is not available yet.`);
+  useEffect(() => { setNotice(null); }, [step]);
 
   // ---------- Step 1 ----------
   const step1 = (
@@ -221,6 +222,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
       <DText x={300} y={1231} w={130} size={15} weight="500" align="center">OR</DText>
       <DText x={169} y={1286} size={18.5}>Sign up with Google</DText>
       <DText x={169} y={1356} size={18.5}>Sign up with Facebook</DText>
+      <DText x={470} y={1358} w={160} size={14} weight="700" color="#FFC857" align="right">Coming soon</DText>
       <Hit x={82} y={1270} w={567} h={56} onPress={() => unavailable('Google sign-up')} label="Sign up with Google" />
       <Hit x={82} y={1340} w={567} h={56} onPress={() => unavailable('Facebook sign-up')} label="Sign up with Facebook" />
       {notice ? <DText x={82} y={1472} w={567} size={14} weight="600" color="#FFC857" align="center" lh={18}>{notice}</DText> : null}

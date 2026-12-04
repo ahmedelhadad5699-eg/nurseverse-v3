@@ -834,7 +834,7 @@ const styles = StyleSheet.create({
 // quiz average and badges earned, skills are real study metrics, and the
 // activity list is the real local activity (or an empty-state line).
 // ---------------------------------------------------------------------------
-import DesignCanvas, { Box, DText, Hit, MenuHit } from '../components/DesignCanvas';
+import DesignCanvas, { Box, DText, Hit, InitialsText } from '../components/DesignCanvas';
 import DesignShell from '../components/DesignShell';
 
 const K = 1.0554;
@@ -933,9 +933,8 @@ export default function ProfileScreen({ navigation }: ProfileScreenProps) {
     <DesignCanvas bg={require('../../assets/design/bg-profile.jpg')} designW={800} designH={1600}>
       <DesignShell navigation={navigation as never} cfg={SHELL_18 as never} />
       <Hit x={kx(630)} y={kx(25)} w={kx(106)} h={kx(32)} onPress={() => setDetail(true)} label="Edit Profile" />
-      <MenuHit x={kx(185)} y={kx(25)} w={kx(50)} h={kx(34)} label="Menu" />
       <Box x={kx(197)} y={kx(98)} w={kx(112)} h={kx(112)} style={{ borderRadius: 999, borderWidth: 3, borderColor: CYN, backgroundColor: '#0B3556', alignItems: 'center', justifyContent: 'center' }}>
-        <Text style={{ color: '#fff', fontSize: 34, fontWeight: '700' }}>{initials(name)}</Text>
+        <InitialsText d={kx(112)}>{initials(name)}</InitialsText>
       </Box>
       <DText x={kx(333)} y={kx(98)} w={kx(210)} size={kx(21)} weight="700">{name}</DText>
       <DText x={kx(333)} y={kx(125)} w={kx(210)} size={kx(13)} color="#BBD3EA">{roleLabel}</DText>

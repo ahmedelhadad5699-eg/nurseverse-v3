@@ -136,7 +136,7 @@ export default function AppShell({ navigation, current, hideTabBar = false, layo
   const { u } = useDesign();
   const { profile, signOut } = useProfileOptional();
   const { unread } = useShellCounts();
-  useRegisterShell({ edge: SIDEBAR_EDGE[current ?? ''] ?? 0, navigation, current });
+  useRegisterShell({ edge: SIDEBAR_EDGE[current ?? ''] ?? 0, cropBottom: current === 'Home' ? 1468 : undefined, navigation, current });
   useEffect(() => {
     navigation?.setOptions?.({ headerShown: false });
     if (hideTabBar) {

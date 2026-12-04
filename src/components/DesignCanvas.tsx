@@ -24,6 +24,9 @@ export const useDesign = () => useContext(DesignCtx);
  */
 export interface ShellRegistration {
   edge: number;
+  /** Design px of dead artwork to cut from the top (e.g. a baked phone status bar). */
+  cropTop?: number;
+  cropBottom?: number;
   navigation?: { navigate: (name: string, params?: object) => void };
   current?: string;
 }
@@ -36,12 +39,14 @@ const ShellRegCtx = createContext<(r: ShellRegistration | null) => void>(() => u
 export function useRegisterShell(reg: ShellRegistration | null) {
   const register = useContext(ShellRegCtx);
   const edge = reg?.edge;
+  const cropTop = reg?.cropTop;
+  const cropBottom = reg?.cropBottom;
   const nav = reg?.navigation;
   const current = reg?.current;
   useLayoutEffect(() => {
-    register(edge ? { edge, navigation: nav, current } : null);
+    register(edge ? { edge, cropTop, cropBottom, navigation: nav, current } : null);
     return () => register(null);
-  }, [register, edge, nav, current]);
+  }, [register, edge, cropTop, cropBottom, nav, current]);
 }
 
 /** Sidebar right edge (design px) for each screen's artwork, measured from the images. */
@@ -76,6 +81,8 @@ export default function DesignCanvas({ bg, designW, designH, children, backgroun
   const crop = shell ? shell.edge * k : 0;
   const zoom = shell ? W / (W - crop) : 1;
   const pageH = designH * k;
+  const cutTop = shell?.cropTop ? shell.cropTop * k : 0;
+  const cutBottom = shell?.cropBottom ? shell.cropBottom * k : 0;
   return (
     <ShellRegCtx.Provider value={register}>
       <OpenMenuCtx.Provider value={openMenu}>
@@ -86,13 +93,13 @@ export default function DesignCanvas({ bg, designW, designH, children, backgroun
             contentContainerStyle={{ alignItems: 'center' }}
             showsVerticalScrollIndicator={false}
           >
-            <View style={{ width: W, height: pageH * zoom, overflow: 'hidden' }}>
+            <View style={{ width: W, height: (pageH - cutTop - cutBottom) * zoom, overflow: 'hidden' }}>
               <View
                 style={{
                   width: W,
                   height: pageH,
                   transformOrigin: 'left top',
-                  transform: [{ scale: zoom }, { translateX: -crop }],
+                  transform: [{ scale: zoom }, { translateX: -crop }, { translateY: -cutTop }],
                 }}
               >
                 <Image
@@ -112,7 +119,7 @@ export default function DesignCanvas({ bg, designW, designH, children, backgroun
                   position: 'absolute', top: 0, left: 0, right: 0, height: SHELL.headerHeight,
                   flexDirection: 'row', alignItems: 'center',
                   backgroundColor: SHELL.headerBg, borderBottomWidth: 1, borderBottomColor: SHELL.headerBorder,
-                  paddingHorizontal: 6,
+                  paddingLeft: 6 + Math.max(0, (width - W) / 2),
                 }}
               >
                 <TouchableOpacity
@@ -282,4 +289,14 @@ export function BrandLogo({ x, y, h, centerW }: { x: number; y: number; h: numbe
 export function MenuHit({ x, y, w, h, label }: { x: number; y: number; w: number; h: number; label: string }) {
   const open = useOpenMenu();
   return <Hit x={x} y={y} w={w} h={h} onPress={open} label={label} />;
+}
+
+/** Initials sized from their circle's diameter (design px), so they always fit inside it. */
+export function InitialsText({ d, children }: { d: number; children: React.ReactNode }) {
+  const { u } = useDesign();
+  return (
+    <Text numberOfLines={1} style={{ color: '#fff', fontSize: u(d * 0.34), fontWeight: '700' }}>
+      {children}
+    </Text>
+  );
 }

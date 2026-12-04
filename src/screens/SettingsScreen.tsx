@@ -742,7 +742,7 @@ const styles = StyleSheet.create({
 // Design view (design_20): the owner's artwork with live text on top.
 // Rows open the working detail view above (PIN change, reminder, reset, info).
 // ---------------------------------------------------------------------------
-import DesignCanvas, { Box, DText, Hit, MenuHit } from '../components/DesignCanvas';
+import DesignCanvas, { Box, DText, Hit, InitialsText } from '../components/DesignCanvas';
 import DesignShell from '../components/DesignShell';
 
 const SHELL_20 = {
@@ -827,10 +827,9 @@ export default function SettingsScreen({ navigation }: SettingsScreenProps) {
   return (
     <DesignCanvas bg={require('../../assets/design/bg-settings.jpg')} designW={800} designH={1600}>
       <DesignShell navigation={navigation as never} cfg={SHELL_20} />
-      <MenuHit x={v(215)} y={v(24)} w={v(60)} h={v(50)} label="Menu" />
       {/* profile card */}
       <Box x={v(214)} y={v(103)} w={v(76)} h={v(76)} style={{ borderRadius: 999, borderWidth: 2, borderColor: CY, backgroundColor: '#0B3556', alignItems: 'center', justifyContent: 'center' }}>
-        <Text style={{ color: '#fff', fontSize: 20, fontWeight: '700' }}>{initials(name)}</Text>
+        <InitialsText d={v(76)}>{initials(name)}</InitialsText>
       </Box>
       <DText x={v(320)} y={v(108)} w={v(300)} size={v(23)} weight="700">{name}</DText>
       <DText x={v(320)} y={v(139)} w={v(300)} size={v(16)} color="#BBD3EA">{profile?.role ?? 'Local profile'}</DText>

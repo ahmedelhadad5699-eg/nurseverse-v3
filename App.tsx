@@ -1,5 +1,5 @@
 import React from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { Image, StyleSheet, Text, TextInput, View } from 'react-native';
 import AppNavigator from './src/navigation/AppNavigator';
 import { ProgressProvider } from './src/state/ProgressContext';
 import { StoreProvider } from './src/state/StoreContext';
@@ -7,6 +7,14 @@ import { ForumProvider } from './src/state/ForumContext';
 import { ProfileProvider, useProfile } from './src/state/ProfileContext';
 import { OwnerProvider } from './src/state/OwnerContext';
 import { COLORS } from './src/theme';
+
+// The layouts are pixel-matched to the owner's artwork, so system font size
+// is honoured only up to 1.15x; beyond that the live text would spill out of
+// the art's boxes.
+const TextAny = Text as unknown as { defaultProps?: Record<string, unknown> };
+TextAny.defaultProps = { ...(TextAny.defaultProps ?? {}), maxFontSizeMultiplier: 1.15 };
+const InputAny = TextInput as unknown as { defaultProps?: Record<string, unknown> };
+InputAny.defaultProps = { ...(InputAny.defaultProps ?? {}), maxFontSizeMultiplier: 1.15 };
 
 /**
  * First-launch gating. "Signed in" only means the on-device profile
@@ -19,7 +27,12 @@ function GatedNavigator() {
   if (!loaded) {
     return (
       <View style={styles.loading}>
-        <Text style={styles.loadingTitle}>NurseVerse V3</Text>
+        <Image
+          source={require('./assets/brand/logo.png')}
+          style={{ width: 220, height: 165 }}
+          resizeMode="contain"
+          accessibilityLabel="NurseVerse V3"
+        />
         <Text style={styles.loadingSub}>Loading…</Text>
       </View>
     );

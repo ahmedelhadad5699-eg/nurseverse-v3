@@ -83,7 +83,7 @@ function Ring({ cx, cy, d, pct, thick, label }: { cx: number; cy: number; d: num
 
 function Inner(p: StudyPlanScheduleProps) {
   const { u } = useDesign();
-  useRegisterShell({ edge: SIDEBAR_EDGE.StudyPlanPhone, navigation: p.navigation, current: 'StudyPlan' });
+  useRegisterShell({ edge: SIDEBAR_EDGE.StudyPlanPhone, cropTop: 86, navigation: p.navigation, current: 'StudyPlan' });
   const { profile } = useProfileOptional();
   const counts = useShellCounts();
   const name = profile?.name ?? 'Guest';
