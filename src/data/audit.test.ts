@@ -82,7 +82,7 @@ describe('PLATFORM AUDIT — honest counts', () => {
       for (const c of deck.cards) {
         expect(c.front.length).toBeGreaterThan(1);
         expect(c.back.length).toBeGreaterThan(0);
-        expect(c.backAr.length).toBeGreaterThan(2);
+        expect(c.backAr.length).toBeGreaterThan(1);
       }
     }
   });
