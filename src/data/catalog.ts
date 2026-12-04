@@ -9,6 +9,7 @@ import { LESSONS } from './lessons';
 import { QUIZ_SETS } from './quizzes';
 import { FLASHCARD_DECKS } from './flashcards';
 import { SPECIALTY_TRACKS } from './specialties';
+import { GERMAN_DECKS } from './german';
 import { LEVEL_01_CONTENT_WAVE1 } from './curriculum-content/level-01';
 import { LEVEL_01_QUIZZES_WAVE1 } from './curriculum-content/quizzes-level-01';
 import { LEVEL_07_CONTENT } from './curriculum-content/level-07';
@@ -92,6 +93,7 @@ export const ALL_QUIZ_SETS = [
 
 export const ALL_DECKS = [
   ...FLASHCARD_DECKS,
+  ...GERMAN_DECKS,
   ...SPECIALTY_TRACKS.flatMap((track) => track.decks),
 ];
 

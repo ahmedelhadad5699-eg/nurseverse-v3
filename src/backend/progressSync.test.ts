@@ -6,6 +6,7 @@ import {
   mergeLessonIds,
   mergeQuizAttempts,
   mergeReviewItems,
+  mergeSnapshots,
   reviewRows,
 } from './progressSync';
 import type { QuizAttemptSnapshot, ReviewItemSnapshot } from './progressSync';
@@ -175,5 +176,52 @@ describe('mergeReviewItems', () => {
   it('keeps questions that exist on only one side', () => {
     const other = { ...base, questionId: 'q2' };
     expect(mergeReviewItems([base], [other])).toHaveLength(2);
+  });
+});
+
+describe('mergeSnapshots', () => {
+  it('merges every part of progress, not only lessons', () => {
+    const merged = mergeSnapshots(
+      {
+        completedLessonIds: ['L1'],
+        activityDays: ['2026-12-01'],
+        quizAttempts: [
+          { setId: 's1', score: 4, total: 10, dateISO: '2026-12-01T08:00:00.000Z', wrongQuestionIds: ['q1'] },
+        ],
+        reviewItems: [
+          { questionId: 'q1', setId: 's1', misses: 2, streak: 0, dueDay: '2026-12-01', lastSeenDay: '2026-12-01' },
+        ],
+      },
+      {
+        completedLessonIds: ['L2'],
+        activityDays: ['2026-12-02'],
+        quizAttempts: [
+          { setId: 's1', score: 9, total: 10, dateISO: '2026-12-04T08:00:00.000Z', wrongQuestionIds: [] },
+        ],
+        reviewItems: [
+          { questionId: 'q1', setId: 's1', misses: 2, streak: 1, dueDay: '2026-12-07', lastSeenDay: '2026-12-04' },
+        ],
+      },
+    );
+    expect(merged.completedLessonIds).toEqual(['L1', 'L2']);
+    expect(merged.activityDays).toEqual(['2026-12-01', '2026-12-02']);
+    expect(merged.quizAttempts?.[0].score).toBe(9);
+    expect(merged.reviewItems?.[0].dueDay).toBe('2026-12-07');
+  });
+
+  it('keeps local progress when the account has none', () => {
+    const local = {
+      completedLessonIds: ['L1'],
+      activityDays: ['2026-12-01'],
+      quizAttempts: [
+        { setId: 's1', score: 4, total: 10, dateISO: '2026-12-01T08:00:00.000Z', wrongQuestionIds: [] },
+      ],
+      reviewItems: [
+        { questionId: 'q1', setId: 's1', misses: 1, streak: 0, dueDay: '2026-12-01', lastSeenDay: '2026-12-01' },
+      ],
+    };
+    const merged = mergeSnapshots(local, { completedLessonIds: [], activityDays: [] });
+    expect(merged.quizAttempts).toHaveLength(1);
+    expect(merged.reviewItems).toHaveLength(1);
   });
 });

@@ -411,15 +411,34 @@ export async function pullProgress(): Promise<ProgressSnapshot | null> {
   }
 }
 
-/** Push, then merge anything the account already had back into the device. */
-export async function syncProgress(snapshot: ProgressSnapshot): Promise<ProgressSnapshot | null> {
-  await pushProgress(snapshot);
-  const remote = await pullProgress();
-  if (!remote) return null;
+/** The merged view of this device and the account. Pure, so it is testable. */
+export function mergeSnapshots(
+  local: ProgressSnapshot,
+  remote: ProgressSnapshot,
+): ProgressSnapshot {
   return {
-    completedLessonIds: mergeLessonIds(snapshot.completedLessonIds, remote.completedLessonIds),
-    activityDays: mergeActivityDays(snapshot.activityDays, remote.activityDays),
-    quizAttempts: mergeQuizAttempts(snapshot.quizAttempts ?? [], remote.quizAttempts ?? []),
-    reviewItems: mergeReviewItems(snapshot.reviewItems ?? [], remote.reviewItems ?? []),
+    completedLessonIds: mergeLessonIds(local.completedLessonIds, remote.completedLessonIds),
+    activityDays: mergeActivityDays(local.activityDays, remote.activityDays),
+    quizAttempts: mergeQuizAttempts(local.quizAttempts ?? [], remote.quizAttempts ?? []),
+    reviewItems: mergeReviewItems(local.reviewItems ?? [], remote.reviewItems ?? []),
   };
+}
+
+/**
+ * Merge with the account, then push the merged view.
+ *
+ * Pull first: a device that has been offline for a week holds older review
+ * schedules and quiz attempts, and pushing before reading would overwrite the
+ * newer rows the account already has. The merged view is pushed so the
+ * account also receives whatever this device learned.
+ */
+export async function syncProgress(snapshot: ProgressSnapshot): Promise<ProgressSnapshot | null> {
+  const remote = await pullProgress();
+  if (!remote) {
+    await pushProgress(snapshot);
+    return null;
+  }
+  const merged = mergeSnapshots(snapshot, remote);
+  await pushProgress(merged);
+  return merged;
 }
