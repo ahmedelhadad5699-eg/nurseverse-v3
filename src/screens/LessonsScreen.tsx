@@ -2,7 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
-import { ALL_LESSONS } from '../data/catalog';
+import { ALL_LESSONS, LESSON_NUMBER } from '../data/catalog';
 import {
   CURRICULUM_LESSONS,
   CURRICULUM_LEVELS,
@@ -266,7 +266,7 @@ export default function LessonsScreen({ navigation }: LessonsScreenProps) {
                     return (
                       <LessonRow
                         key={lesson.id}
-                        title={lesson.title}
+                        title={`${LESSON_NUMBER.get(lesson.id)}. ${lesson.title}`}
                         subtitle={lesson.subtitle}
                         progress={status === 'Completed' ? 1 : 0}
                         status={status}

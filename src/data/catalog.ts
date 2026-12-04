@@ -1,3 +1,4 @@
+import { orderLessons, buildLessonNumbers } from './lessonOrder';
 // NurseVerse V3 — unified content catalog.
 //
 // Merges the core content (lessons, quizzes, flashcards) with every
@@ -42,7 +43,7 @@ import { LEVEL_03_QUIZZES } from './curriculum-content/level-03';
 import { LEVEL_01_EXT_CONTENT } from './curriculum-content/level-01-ext';
 import { LEVEL_01_EXT_QUIZZES } from './curriculum-content/level-01-ext';
 
-export const ALL_LESSONS = [
+export const ALL_LESSONS = orderLessons([
   ...LESSONS,
   ...LEVEL_01_CONTENT_WAVE1,
   ...LEVEL_01_EXT_CONTENT,
@@ -64,7 +65,9 @@ export const ALL_LESSONS = [
   ...LEVEL_06_CONTENT,
   ...LEVEL_03_CONTENT,
   ...SPECIALTY_TRACKS.flatMap((track) => track.lessons),
-];
+]);
+
+export const LESSON_NUMBER = buildLessonNumbers(ALL_LESSONS);
 
 export const ALL_QUIZ_SETS = [
   ...QUIZ_SETS,
