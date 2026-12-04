@@ -1,10 +1,9 @@
 import React from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { Pressable, Text, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
-import { COLORS, FONT_SIZE, SPACING } from '../theme';
-import Card from '../components/Card';
-import ScreenShell from '../components/ScreenShell';
+import PageShell from '../ui/PageShell';
+import { Glass, UI } from '../ui/kit2';
 import { CALCULATORS } from '../utils/calculators';
 
 type AppNavigation = NavigationProp<RootStackParamList & TabParamList>;
@@ -15,53 +14,29 @@ interface ToolsScreenProps {
 
 export default function ToolsScreen({ navigation }: ToolsScreenProps) {
   return (
-    <ScreenShell
+    <PageShell
       title="Clinical Tools"
       subtitle="Bedside calculators for everyday nursing practice. Always double-check results before acting on them."
-      onBack={() => navigation?.goBack()}
+      navigation={navigation}
+      current="Tools"
     >
-      <View style={styles.grid}>
-        {CALCULATORS.map((tool) => (
-          <Card
-            key={tool.id}
-            style={styles.toolCard}
-            onPress={() => navigation?.navigate('Calculator', { calcId: tool.id })}
-          >
-            <Text style={styles.toolTitle}>{tool.title}</Text>
-            <Text style={styles.toolSub}>{tool.subtitle}</Text>
-            <Text style={styles.open}>Open ›</Text>
-          </Card>
-        ))}
-      </View>
-    </ScreenShell>
+      {CALCULATORS.map((tool) => (
+        <Pressable
+          key={tool.id}
+          onPress={() => navigation?.navigate('Calculator', { calcId: tool.id })}
+          accessibilityRole="button"
+          accessibilityLabel={`${tool.title} calculator`}
+          style={{ marginBottom: 10 }}
+        >
+          <Glass style={{ padding: 14, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+            <View style={{ flex: 1 }}>
+              <Text style={{ color: UI.text, fontSize: 16, fontWeight: '800' }}>{tool.title}</Text>
+              <Text style={{ color: UI.muted, fontSize: 13, lineHeight: 19, marginTop: 3 }}>{tool.subtitle}</Text>
+            </View>
+            <Text style={{ color: '#19E6F4', fontSize: 13, fontWeight: '800' }}>Open ›</Text>
+          </Glass>
+        </Pressable>
+      ))}
+    </PageShell>
   );
 }
-
-const styles = StyleSheet.create({
-  grid: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: SPACING.sm,
-  },
-  toolCard: {
-    flex: 1,
-    minWidth: '47%',
-  },
-  toolTitle: {
-    color: COLORS.text,
-    fontSize: FONT_SIZE.md,
-    fontWeight: '700',
-  },
-  toolSub: {
-    color: COLORS.muted,
-    fontSize: FONT_SIZE.sm,
-    lineHeight: 19,
-    marginTop: 4,
-  },
-  open: {
-    color: COLORS.cyan,
-    fontSize: FONT_SIZE.sm,
-    fontWeight: '700',
-    marginTop: SPACING.sm,
-  },
-});

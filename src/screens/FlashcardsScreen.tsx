@@ -1,12 +1,11 @@
 import React from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { Pressable, Text, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
 import { ALL_DECKS } from '../data/catalog';
 import { useProgress } from '../state/ProgressContext';
-import { COLORS, FONT_SIZE, SPACING } from '../theme';
-import Card from '../components/Card';
-import ScreenShell from '../components/ScreenShell';
+import PageShell from '../ui/PageShell';
+import { Glass, UI } from '../ui/kit2';
 
 type AppNavigation = NavigationProp<RootStackParamList & TabParamList>;
 
@@ -18,82 +17,39 @@ export default function FlashcardsScreen({ navigation }: FlashcardsScreenProps) 
   const { flashcardMastery } = useProgress();
 
   return (
-    <ScreenShell
+    <PageShell
       title="Flashcards"
       subtitle="Tap a deck to study. Flip each card, then mark whether you knew it."
-      onBack={() => navigation?.goBack()}
+      navigation={navigation}
+      current="Flashcards"
     >
       {ALL_DECKS.map((deck) => {
         const mastery = flashcardMastery[deck.id];
-        const ratio =
-          mastery && mastery.total > 0 ? Math.min(1, mastery.known / mastery.total) : 0;
+        const ratio = mastery && mastery.total > 0 ? Math.min(1, mastery.known / mastery.total) : 0;
         return (
-          <Card
+          <Pressable
             key={deck.id}
-            style={styles.deckCard}
             onPress={() => navigation?.navigate('FlashcardDeck', { deckId: deck.id })}
+            accessibilityRole="button"
+            accessibilityLabel={`${deck.title} deck`}
+            style={{ marginBottom: 10 }}
           >
-            <View style={styles.topRow}>
-              <View style={styles.textWrap}>
-                <Text style={styles.title}>{deck.title}</Text>
-                <Text style={styles.sub}>{deck.description}</Text>
+            <Glass style={{ padding: 14 }}>
+              <View style={{ flexDirection: 'row', justifyContent: 'space-between', gap: 10 }}>
+                <View style={{ flex: 1 }}>
+                  <Text style={{ color: UI.text, fontSize: 16, fontWeight: '800' }}>{deck.title}</Text>
+                  <Text style={{ color: UI.muted, fontSize: 13, lineHeight: 19, marginTop: 3 }}>{deck.description}</Text>
+                </View>
+                <Text style={{ color: '#19E6F4', fontSize: 13, fontWeight: '800' }}>{deck.cards.length} cards</Text>
               </View>
-              <Text style={styles.count}>{deck.cards.length} cards</Text>
-            </View>
-            <View style={styles.barTrack}>
-              <View style={[styles.barFill, { width: `${Math.round(ratio * 100)}%` }]} />
-            </View>
-            <Text style={styles.mastery}>{Math.round(ratio * 100)}% mastered</Text>
-          </Card>
+              <View style={{ height: 6, borderRadius: 3, backgroundColor: 'rgba(255,255,255,0.12)', marginTop: 12, overflow: 'hidden' }}>
+                <View style={{ width: `${Math.round(ratio * 100)}%`, height: '100%', backgroundColor: '#19E6F4' }} />
+              </View>
+              <Text style={{ color: UI.muted, fontSize: 12, marginTop: 6 }}>{Math.round(ratio * 100)}% mastered</Text>
+            </Glass>
+          </Pressable>
         );
       })}
-    </ScreenShell>
+    </PageShell>
   );
 }
-
-const styles = StyleSheet.create({
-  deckCard: {
-    marginBottom: SPACING.md,
-  },
-  topRow: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-  },
-  textWrap: {
-    flex: 1,
-    marginRight: SPACING.md,
-  },
-  title: {
-    color: COLORS.text,
-    fontSize: FONT_SIZE.md,
-    fontWeight: '700',
-  },
-  sub: {
-    color: COLORS.muted,
-    fontSize: FONT_SIZE.sm,
-    marginTop: 4,
-    lineHeight: 19,
-  },
-  count: {
-    color: COLORS.cyan,
-    fontSize: FONT_SIZE.sm,
-    fontWeight: '700',
-  },
-  barTrack: {
-    height: 6,
-    borderRadius: 3,
-    backgroundColor: COLORS.surface3,
-    marginTop: SPACING.md,
-    overflow: 'hidden',
-  },
-  barFill: {
-    height: 6,
-    borderRadius: 3,
-    backgroundColor: COLORS.cyan,
-  },
-  mastery: {
-    color: COLORS.muted,
-    fontSize: FONT_SIZE.xs,
-    marginTop: SPACING.xs,
-  },
-});

@@ -1,5 +1,8 @@
 import React from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { Ionicons } from '@expo/vector-icons';
+import PageShell from '../ui/PageShell';
+import { Glass, Hero, UI } from '../ui/kit2';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
 import { ALL_DECKS, ALL_LESSONS } from '../data/catalog';
@@ -7,8 +10,6 @@ import { useProgressOptional } from '../state/ProgressContext';
 import { initials, useProfileOptional } from '../state/ProfileContext';
 import { overallProgress } from '../agents/progressAgent';
 import { COLORS, FONT_SIZE, SPACING } from '../theme';
-import Card from '../components/Card';
-import ScreenShell from '../components/ScreenShell';
 
 type AppNavigation = NavigationProp<RootStackParamList & TabParamList>;
 
@@ -67,37 +68,44 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
     { id: 'about', title: 'About NurseVerse V3', sub: 'Global Nursing Education · Version 3.0', onPress: () => navigation?.navigate('Settings') },
   ];
 
+  const ICON: Record<string, string> = {
+    library: 'library', 'study-plan': 'calendar', 'clinical-cases': 'medkit', 'simulation-lab': 'pulse', review: 'refresh-circle',
+    challenges: 'trophy', dka: 'water', flashcards: 'albums', tools: 'calculator', store: 'bag', forum: 'chatbubbles',
+    specialties: 'git-branch', doctors: 'videocam', community: 'people', messages: 'mail', notifications: 'notifications',
+    profile: 'person', settings: 'settings', owner: 'shield-checkmark', about: 'information-circle',
+  };
   return (
-    <ScreenShell title="More" subtitle="Everything else in NurseVerse — library, tools, channels and settings.">
-      <Card style={styles.profileCard} onPress={() => navigation?.navigate('Profile')}>
-        <View style={styles.avatar}>
-          <Text style={styles.avatarText}>{initials(displayName)}</Text>
-        </View>
-        <View style={styles.profileText}>
-          <Text style={styles.profileName}>{displayName}</Text>
-          <Text style={styles.profileSub}>{displayRole} · Level {currentLevel} · {overall}% complete</Text>
-        </View>
-        <Text style={styles.chevron}>›</Text>
-      </Card>
+    <PageShell title="More" subtitle="Everything else in NurseVerse — library, tools, channels and settings." navigation={navigation} current="More">
+      <Pressable onPress={() => navigation?.navigate('Profile')} accessibilityRole="button" accessibilityLabel="Profile" style={{ marginBottom: 12 }}>
+        <Hero style={{ paddingVertical: 14, flexDirection: 'row', alignItems: 'center' }}>
+          <View style={styles.avatar}>
+            <Text style={styles.avatarText}>{initials(displayName)}</Text>
+          </View>
+          <View style={styles.profileText}>
+            <Text style={[styles.profileName, { color: '#fff' }]}>{displayName}</Text>
+            <Text style={[styles.profileSub, { color: '#CFE9FF' }]}>{displayRole} · Level {currentLevel} · {overall}% complete</Text>
+          </View>
+          <Text style={[styles.chevron, { color: '#fff' }]}>›</Text>
+        </Hero>
+      </Pressable>
 
       {MORE_LINKS.map((link) => (
-        <Card
-          key={link.id}
-          style={styles.linkCard}
-          onPress={link.onPress}
-        >
-          <View style={styles.linkRow}>
+        <Pressable key={link.id} onPress={link.onPress} accessibilityRole="button" accessibilityLabel={link.title} style={{ marginBottom: 8 }}>
+          <Glass style={{ padding: 12, flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+            <View style={{ width: 40, height: 40, borderRadius: 13, backgroundColor: 'rgba(25,230,244,0.14)', alignItems: 'center', justifyContent: 'center' }}>
+              <Ionicons name={(ICON[link.id] ?? 'ellipse') as never} size={21} color="#19E6F4" />
+            </View>
             <View style={styles.linkText}>
-              <Text style={styles.linkTitle}>{link.title}</Text>
-              <Text style={styles.linkSub}>{link.sub}</Text>
+              <Text style={{ color: UI.text, fontSize: 15, fontWeight: '800' }}>{link.title}</Text>
+              <Text style={{ color: UI.muted, fontSize: 12.5, marginTop: 1 }}>{link.sub}</Text>
             </View>
             <Text style={styles.chevron}>›</Text>
-          </View>
-        </Card>
+          </Glass>
+        </Pressable>
       ))}
 
       <Text style={styles.footer}>NurseVerse V3 — Global Nursing Education{'\n'}Learn Today · Care Tomorrow</Text>
-    </ScreenShell>
+    </PageShell>
   );
 }
 
