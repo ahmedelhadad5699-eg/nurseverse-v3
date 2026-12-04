@@ -2582,7 +2582,7 @@ const AUTHORED: AuthoredLesson[] = [
     std: ['who', 'nclex', 'icn'],
     secs: [
       {
-        t: 'TNM',
+        t: 'TNM staging explained',
         tAr: 'نظام TNM',
         en: 'TNM describes the anatomical extent of cancer: T is the primary tumour size and invasion, N is regional node involvement, M is distant metastasis. Each gets a number, and the combination gives a stage from I to IV. Stage is the strongest single predictor of survival and decides whether treatment aims at cure or control. It is a clinical stage before surgery and a pathological stage after.',
         ar: 'يصف TNM الامتداد التشريحي للسرطان: T حجم الورم الأولي وغزوه وN إصابة العقد الإقليمية وM الانتشار البعيد. ولكل رقم والتركيب يعطي مرحلة من الأولى للرابعة. والمرحلة أقوى منبئ مفرد للبقيا وتقرر هل يهدف العلاج للشفاء أم للضبط. وهي مرحلة إكلينيكية قبل الجراحة ومرضية بعدها.',
@@ -2675,7 +2675,7 @@ const AUTHORED: AuthoredLesson[] = [
         eAr: 'فحص النسيج المستأصل يعطي معلومات أدق.',
       },
       {
-        q: 'Tumour grade describes:',
+        q: 'Tumour grade is a measure of:',
         qAr: 'درجة الورم تصف:',
         o: ['Anatomical extent', 'Degree of differentiation', 'Node count', 'Metastasis'],
         oAr: ['الامتداد التشريحي', 'درجة التمايز', 'عدد العقد', 'الانتشار'],
