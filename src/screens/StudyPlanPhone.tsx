@@ -93,6 +93,8 @@ function Inner(p: StudyPlanScheduleProps) {
   }, [p.navigation]);
 
   const dayTasks = p.selectedDay.tasks.slice(0, 4);
+  // design_25 shows Mon..Fri + Sun (six chips, Saturday skipped) — follow the design's own choice
+  const chipDays = p.plan.days.length > 6 ? [...p.plan.days.slice(0, 5), p.plan.days[6]] : p.plan.days.slice(0, 6);
   const stats = [
     { x: 258, v: p.stats.studyDays, a: 'Study Days', b: 'This Week' },
     { x: 383, v: p.stats.lessons, a: 'Lessons', b: 'To Complete' },
@@ -138,7 +140,7 @@ function Inner(p: StudyPlanScheduleProps) {
         <Text style={{ color: CYAN, fontSize: u(9.5), fontWeight: '600' }}>Week view →</Text>
       </TouchableOpacity>
 
-      {p.plan.days.slice(0, 6).map((day: WeekDayPlan, i: number) => {
+      {chipDays.map((day: WeekDayPlan, i: number) => {
         const sel = day.date === p.selectedDay.date;
         return (
           <TouchableOpacity
@@ -217,19 +219,13 @@ function Inner(p: StudyPlanScheduleProps) {
       <DText x={635} y={1141} size={9.5} color={CYAN} weight="600">View All →</DText>
       {p.plan.goals.slice(0, 4).map((g, i) => {
         const cx = GOAL_CX[i];
-        const SHORT: Record<string, string> = {
-          lessons: 'Weekly Lessons',
-          reviews: 'Card Reviews',
-          quizzes: 'Practice Tests',
-          streak: 'Keep Streak',
-        };
-        const label = SHORT[g.id] ?? g.title;
+        const label = g.title;
         return (
           <React.Fragment key={g.id}>
             <Ring cx={cx} cy={1201} d={60} pct={g.pct} thick={6} label={`${Math.round(g.pct)}%`} />
-            <DText x={cx - 40} y={1236} w={80} size={8.5} align="center" lh={10} color="#EAF4FF">{label}</DText>
-            <DText x={cx - 40} y={1263} w={80} size={8} align="center" color={MUTED}>
-              {`${g.done}/${g.target}`}
+            <DText x={cx - 44} y={1235} w={88} size={8.5} align="center" lh={10} color="#EAF4FF">{label}</DText>
+            <DText x={cx - 44} y={1263} w={88} size={8} align="center" color={MUTED}>
+              {`${g.done}/${g.target}${g.id === 'streak' ? ' days' : ''}`}
             </DText>
           </React.Fragment>
         );
