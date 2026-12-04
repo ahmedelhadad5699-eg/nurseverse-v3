@@ -5,7 +5,7 @@ import type { AuthNavigation } from '../navigation/authRoutes';
 import { COLORS } from '../theme';
 import DesignCanvas, { Box, useDesign } from '../components/DesignCanvas';
 import { useProfileOptional } from '../state/ProfileContext';
-import { isBackendConfigured } from '../backend/config';
+import { isBackendConfigured, SOCIAL_PROVIDERS_LIVE } from '../backend/config';
 import { socialSignIn, PROVIDER_LABEL, type SocialProvider } from '../backend/socialAuth';
 
 interface SignInScreenProps {
@@ -42,7 +42,7 @@ function Inner({ navigation }: SignInScreenProps) {
   const [error, setError] = useState<string | null>(null);
   const [showForgotHelp, setShowForgotHelp] = useState(false);
   const [busyProvider, setBusyProvider] = useState<SocialProvider | null>(null);
-  const socialReady = isBackendConfigured();
+  const socialReady = isBackendConfigured() && SOCIAL_PROVIDERS_LIVE;
 
   const handleSocial = async (provider: SocialProvider) => {
     if (!socialReady) {
