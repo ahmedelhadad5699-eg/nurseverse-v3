@@ -10,6 +10,7 @@ import Card from '../components/Card';
 import EmptyState from '../components/EmptyState';
 import FlashcardView from '../components/FlashcardView';
 import ScreenShell from '../components/ScreenShell';
+import { hasCardAudio, playCardAudio } from '../utils/playCardAudio';
 
 type FlashcardDeckScreenProps = {
   navigation?: NativeStackScreenProps<RootStackParamList, 'FlashcardDeck'>['navigation'];
@@ -148,6 +149,18 @@ export default function FlashcardDeckScreen({ navigation, route }: FlashcardDeck
         back={card.back}
         backSub={card.backAr}
       />
+
+      {hasCardAudio(card.id) ? (
+        <TouchableOpacity
+          style={[sharedStyles.outlineButton, { marginBottom: SPACING.md }]}
+          onPress={() => {
+            void playCardAudio(card.id);
+          }}
+          accessibilityLabel="Listen to the German"
+        >
+          <Text style={sharedStyles.outlineButtonText}>🔊 Listen · استمع</Text>
+        </TouchableOpacity>
+      ) : null}
 
       <View style={styles.actions}>
         <TouchableOpacity
