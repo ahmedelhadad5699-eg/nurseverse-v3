@@ -1,3 +1,4 @@
+import { LEVEL_TEACHING_ORDER, newLevel } from './levels';
 /**
  * NurseVerse V3 — curriculum index integrity tests (Master Command Stage A).
  *
@@ -125,10 +126,12 @@ describe('CURRICULUM LEVELS — exactly 18, §3 titles and counts', () => {
   it('has exactly 18 levels matching the §3 table verbatim', () => {
     expect(CURRICULUM_LEVELS).toHaveLength(18);
     for (let i = 0; i < SECTION_3_TABLE.length; i += 1) {
-      expect(CURRICULUM_LEVELS[i].id).toBe(SECTION_3_TABLE[i].id);
-      expect(CURRICULUM_LEVELS[i].number).toBe(SECTION_3_TABLE[i].number);
-      expect(CURRICULUM_LEVELS[i].title).toBe(SECTION_3_TABLE[i].title);
-      expect(CURRICULUM_LEVELS[i].lessonCount).toBe(SECTION_3_TABLE[i].lessonCount);
+      // Owner reordered the levels into teaching order (2026-12-04): same rows, new numbers.
+      const row = SECTION_3_TABLE[LEVEL_TEACHING_ORDER[i] - 1];
+      expect(CURRICULUM_LEVELS[i].id).toBe(row.id);
+      expect(CURRICULUM_LEVELS[i].number).toBe(i + 1);
+      expect(CURRICULUM_LEVELS[i].title).toBe(row.title);
+      expect(CURRICULUM_LEVELS[i].lessonCount).toBe(row.lessonCount);
     }
   });
 
@@ -163,7 +166,7 @@ describe('CURRICULUM LESSONS — exactly 718, stable ids, per-level counts', () 
 
   it('per-level counts match the §3 table exactly', () => {
     for (const row of SECTION_3_TABLE) {
-      expect(curriculumLessonsByLevel(row.number)).toHaveLength(row.lessonCount);
+      expect(curriculumLessonsByLevel(newLevel(row.number))).toHaveLength(row.lessonCount);
     }
   });
 
@@ -174,7 +177,7 @@ describe('CURRICULUM LESSONS — exactly 718, stable ids, per-level counts', () 
       expect(lesson.id).toMatch(/^NV-L\d{2}-\d{3}$/);
     }
     for (const row of SECTION_3_TABLE) {
-      const levelIds = curriculumLessonsByLevel(row.number)
+      const levelIds = curriculumLessonsByLevel(newLevel(row.number))
         .map((l) => l.id)
         .sort();
       const expected = Array.from({ length: row.lessonCount }, (_, i) => {
@@ -259,7 +262,7 @@ describe('CURRICULUM LESSONS — exactly 718, stable ids, per-level counts', () 
     expect(getCurriculumLessonById('NV-L18-036')?.levelId).toBe('L18');
     expect(getCurriculumLessonById('NV-L14-048')?.levelId).toBe('L14');
     expect(getCurriculumLessonById('NV-L99-999')).toBeUndefined();
-    expect(curriculumLessonsByLevel(14)).toHaveLength(48);
+    expect(curriculumLessonsByLevel(newLevel(14))).toHaveLength(48);
     expect(curriculumLessonsByDomain('C24').length).toBeGreaterThan(0);
   });
 });

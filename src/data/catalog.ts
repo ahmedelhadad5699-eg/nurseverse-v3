@@ -1,5 +1,5 @@
 import { fixLessonLevels, fixQuizLevels } from './levelFix';
-import { CURRICULUM_LEVELS } from './curriculum/levels';
+import { newLevel, OLD_LEVEL_TITLE } from './curriculum/levels';
 import { orderLessons, buildLessonNumbers } from './lessonOrder';
 // NurseVerse V3 — unified content catalog.
 //
@@ -67,7 +67,7 @@ export const ALL_LESSONS = orderLessons(fixLessonLevels([
   ...LEVEL_06_CONTENT,
   ...LEVEL_03_CONTENT,
   ...SPECIALTY_TRACKS.flatMap((track) => track.lessons),
-], (n) => CURRICULUM_LEVELS.find((x) => x.number === n)?.title));
+], OLD_LEVEL_TITLE).map((l) => ({ ...l, level: newLevel(l.level) })));
 
 export const LESSON_NUMBER = buildLessonNumbers(ALL_LESSONS);
 
@@ -93,7 +93,7 @@ export const ALL_QUIZ_SETS = fixQuizLevels([
   ...LEVEL_03_QUIZZES,
   ...LEVEL_01_EXT_QUIZZES,
   ...SPECIALTY_TRACKS.flatMap((track) => track.quizSets),
-]);
+]).map((q) => (q.level ? { ...q, level: newLevel(q.level) } : q));
 
 export const ALL_DECKS = [
   ...FLASHCARD_DECKS,

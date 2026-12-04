@@ -9,7 +9,7 @@
 // Never renumber ids — later stages reference them.
 import type { CurriculumLesson } from '../types';
 import { CONTENT_DOMAINS } from './domains';
-import { CURRICULUM_LEVELS, TOTAL_CURRICULUM_LESSONS } from './levels';
+import { CURRICULUM_LEVELS, TOTAL_CURRICULUM_LESSONS, newLevel } from './levels';
 import { LEVEL_01_LESSONS } from './level-01';
 import { LEVEL_02_LESSONS } from './level-02';
 import { LEVEL_03_LESSONS } from './level-03';
@@ -50,7 +50,7 @@ export const CURRICULUM_LESSONS: CurriculumLesson[] = [
   ...LEVEL_16_LESSONS,
   ...LEVEL_17_LESSONS,
   ...LEVEL_18_LESSONS,
-];
+].map((l) => ({ ...l, level: newLevel(l.level) }));
 
 export function getCurriculumLessonById(id: string): CurriculumLesson | undefined {
   return CURRICULUM_LESSONS.find((lesson) => lesson.id === id);

@@ -1,3 +1,4 @@
+import { newLevel } from './curriculum/levels';
 // NurseVerse V3 — Clinical Cases.
 //
 // Interactive cases built ONLY from content that already exists in the
@@ -81,7 +82,7 @@ const APPENDICITIS = diseasePresentations('gi-06');
 const STROKE = diseasePresentations('neuro-01');
 const HYPOGLYCEMIA = diseasePresentations('endo-05');
 
-export const CLINICAL_CASES: ClinicalCase[] = [
+const RAW_CASES: ClinicalCase[] = [
   {
     id: 'dka',
     title: 'Diabetic Ketoacidosis — Moderate DKA',
@@ -683,6 +684,9 @@ export const CLINICAL_CASES: ClinicalCase[] = [
     sourceNote: 'Source: diseases endo-05, endo-03; DKA monitoring table (glucose every hour).',
   },
 ];
+
+/** Cases carry their original level; show them under the new teaching-order number. */
+export const CLINICAL_CASES: ClinicalCase[] = RAW_CASES.map((c) => (c.level === undefined ? c : { ...c, level: newLevel(c.level) }));
 
 export function getClinicalCaseById(id: string): ClinicalCase | undefined {
   return CLINICAL_CASES.find((c) => c.id === id);

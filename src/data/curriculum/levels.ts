@@ -11,7 +11,7 @@
 // additions. See docs/GAP-ANALYSIS-MASTER-COMMAND.md §1.1.
 import type { CurriculumLevel } from '../types';
 
-export const CURRICULUM_LEVELS: CurriculumLevel[] = [
+const RAW_LEVELS: CurriculumLevel[] = [
   { id: 'L01', number: 1, title: 'Nursing Foundations & Professional Identity', lessonCount: 30 },
   { id: 'L02', number: 2, title: 'Human Anatomy, Physiology & Homeostasis', lessonCount: 32 },
   { id: 'L03', number: 3, title: 'Microbiology, Infection Prevention & Immunology', lessonCount: 36 },
@@ -31,6 +31,26 @@ export const CURRICULUM_LEVELS: CurriculumLevel[] = [
   { id: 'L17', number: 17, title: 'Evidence-Based Practice, Research, Informatics & Education', lessonCount: 36 },
   { id: 'L18', number: 18, title: 'Advanced, Global & Professional Nursing Practice', lessonCount: 36 },
 ];
+
+/**
+ * Teaching order (owner decision, أحمد 2026-12-04). Lists the ORIGINAL level
+ * numbers in the order they are taught. Level ids (L01..L18), lesson ids, quiz
+ * links and progress do not change; only the number shown and the sort order.
+ * To change the sequence, edit this one list.
+ */
+export const LEVEL_TEACHING_ORDER = [1, 5, 2, 3, 4, 6, 7, 8, 9, 15, 10, 11, 12, 13, 14, 16, 17, 18];
+/** original level number -> new level number */
+export const NEW_LEVEL_OF: Record<number, number> = Object.fromEntries(
+  LEVEL_TEACHING_ORDER.map((old, i) => [old, i + 1]),
+);
+export const newLevel = (old: number): number => NEW_LEVEL_OF[old] ?? old;
+/** original level number -> official level title */
+export const OLD_LEVEL_TITLE = (old: number): string | undefined => RAW_LEVELS.find((l) => l.number === old)?.title;
+
+export const CURRICULUM_LEVELS: CurriculumLevel[] = LEVEL_TEACHING_ORDER.map((old, i) => ({
+  ...RAW_LEVELS[old - 1],
+  number: i + 1,
+}));
 
 export const TOTAL_CURRICULUM_LESSONS = CURRICULUM_LEVELS.reduce(
   (n, level) => n + level.lessonCount,
