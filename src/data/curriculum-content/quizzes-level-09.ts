@@ -5051,7 +5051,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Heavy lifting"
         ],
         correctIndex: 2,
-        explanation: "Activity speeds recovery, which supports safe and effective nursing care.",
+        explanation: "Activity speeds recovery. This supports safe and effective nursing care.",
         explanationAr: "النشاط يسرع التعافي وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -5065,7 +5065,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Bending knees and keeping load close"
         ],
         correctIndex: 3,
-        explanation: "Reduces spinal strain, which supports safe and effective nursing care.",
+        explanation: "Reduces spinal strain. This supports safe and effective nursing care.",
         explanationAr: "تقلل إجهاد العمود الفقري وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -5107,7 +5107,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Trauma"
         ],
         correctIndex: 2,
-        explanation: "It does not change management, which supports safe and effective nursing care.",
+        explanation: "It does not change management. This supports safe and effective nursing care.",
         explanationAr: "لا يغير التدبير وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -5135,7 +5135,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Sitting up fast"
         ],
         correctIndex: 0,
-        explanation: "Keeps the spine aligned, which supports safe and effective nursing care.",
+        explanation: "Keeps the spine aligned. This supports safe and effective nursing care.",
         explanationAr: "يحافظ على استقامة العمود وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -5216,7 +5216,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Neck rotation"
         ],
         correctIndex: 2,
-        explanation: "Avoids neck movement, which supports safe and effective nursing care.",
+        explanation: "Avoids neck movement. This supports safe and effective nursing care.",
         explanationAr: "يتجنب حركة العنق وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -5230,7 +5230,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Arms, trunk and legs"
         ],
         correctIndex: 3,
-        explanation: "Cervical level injury, which supports safe and effective nursing care.",
+        explanation: "Cervical level injury. This supports safe and effective nursing care.",
         explanationAr: "إصابة بالمستوى العنقي وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -5244,7 +5244,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Fever"
         ],
         correctIndex: 0,
-        explanation: "Loss of sympathetic tone, which supports safe and effective nursing care.",
+        explanation: "Loss of sympathetic tone. This supports safe and effective nursing care.",
         explanationAr: "فقد المقوية الودية وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -5258,7 +5258,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Sitting up"
         ],
         correctIndex: 1,
-        explanation: "Keeps the spine aligned, which supports safe and effective nursing care.",
+        explanation: "Keeps the spine aligned. This supports safe and effective nursing care.",
         explanationAr: "يحافظ على استقامة العمود وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -5314,7 +5314,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Tight clamping"
         ],
         correctIndex: 1,
-        explanation: "Reduces infection risk, which supports safe and effective nursing care.",
+        explanation: "Reduces infection risk. This supports safe and effective nursing care.",
         explanationAr: "تقلل خطر العدوى وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -5342,7 +5342,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Sit up, check catheter and bowel, and escalate"
         ],
         correctIndex: 3,
-        explanation: "Autonomic dysreflexia is an emergency, which supports safe and effective nursing care.",
+        explanation: "Autonomic dysreflexia is an emergency. This supports safe and effective nursing care.",
         explanationAr: "فرط المنعكسات طارئة وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -5409,7 +5409,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Deep breathing"
         ],
         correctIndex: 0,
-        explanation: "Prevents dislocation, which supports safe and effective nursing care.",
+        explanation: "Prevents dislocation. This supports safe and effective nursing care.",
         explanationAr: "يمنع الخلع وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -5423,7 +5423,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Floor cushion"
         ],
         correctIndex: 1,
-        explanation: "Keeps hip angle open, which supports safe and effective nursing care.",
+        explanation: "Keeps hip angle open. This supports safe and effective nursing care.",
         explanationAr: "يبقي زاوية الورك مفتوحة وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -5451,7 +5451,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Dislocation"
         ],
         correctIndex: 3,
-        explanation: "Needs urgent reduction, which supports safe and effective nursing care.",
+        explanation: "Needs urgent reduction. This supports safe and effective nursing care.",
         explanationAr: "يحتاج رداً عاجلاً وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -5465,7 +5465,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Add warmth"
         ],
         correctIndex: 0,
-        explanation: "Prevents adduction and dislocation, which supports safe and effective nursing care.",
+        explanation: "Prevents adduction and dislocation. This supports safe and effective nursing care.",
         explanationAr: "تمنع التقريب والخلع وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -5493,7 +5493,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Cold"
         ],
         correctIndex: 2,
-        explanation: "Report for urgent assessment, which supports safe and effective nursing care.",
+        explanation: "Report for urgent assessment. This supports safe and effective nursing care.",
         explanationAr: "أبلغ لتقييم عاجل وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -5535,7 +5535,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Move patient hurriedly"
         ],
         correctIndex: 1,
-        explanation: "Prevents dislocation, which supports safe and effective nursing care.",
+        explanation: "Prevents dislocation. This supports safe and effective nursing care.",
         explanationAr: "يمنع الخلع وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -5549,7 +5549,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Return to heavy lifting"
         ],
         correctIndex: 2,
-        explanation: "Supports safe recovery, which supports safe and effective nursing care.",
+        explanation: "Supports safe recovery. This supports safe and effective nursing care.",
         explanationAr: "يدعم تعافياً آمناً وهذا يدعم رعاية تمريضية آمنة وفعالة."
       }
     ]
@@ -5616,7 +5616,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "90 degrees"
         ],
         correctIndex: 3,
-        explanation: "Enables sitting and stairs, which supports safe and effective nursing care.",
+        explanation: "Enables sitting and stairs. This supports safe and effective nursing care.",
         explanationAr: "يتيح الجلوس والدرج وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -5630,7 +5630,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Infection only"
         ],
         correctIndex: 0,
-        explanation: "Needs urgent review, which supports safe and effective nursing care.",
+        explanation: "Needs urgent review. This supports safe and effective nursing care.",
         explanationAr: "يحتاج مراجعة عاجلة وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -5672,7 +5672,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "High-impact sports"
         ],
         correctIndex: 3,
-        explanation: "Reduces prosthesis wear, which supports safe and effective nursing care.",
+        explanation: "Reduces prosthesis wear. This supports safe and effective nursing care.",
         explanationAr: "يقلل تآكل المفصل الاصطناعي وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -5686,7 +5686,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "60 years"
         ],
         correctIndex: 0,
-        explanation: "Many last decades, which supports safe and effective nursing care.",
+        explanation: "Many last decades. This supports safe and effective nursing care.",
         explanationAr: "كثير منها يدوم عقوداً وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -5960,7 +5960,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Lukewarm water"
         ],
         correctIndex: 0,
-        explanation: "Soaps strip skin oils, which supports safe and effective nursing care.",
+        explanation: "Soaps strip skin oils. This supports safe and effective nursing care.",
         explanationAr: "الصابون يزيل زيوت الجلد وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -5974,7 +5974,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Daily scrubbing"
         ],
         correctIndex: 1,
-        explanation: "Protects barrier function, which supports safe and effective nursing care.",
+        explanation: "Protects barrier function. This supports safe and effective nursing care.",
         explanationAr: "يحمي وظيفة الحاجز وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -5988,7 +5988,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Scale"
         ],
         correctIndex: 2,
-        explanation: "May need antibiotics, which supports safe and effective nursing care.",
+        explanation: "May need antibiotics. This supports safe and effective nursing care.",
         explanationAr: "قد تحتاج مضادات وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -6002,7 +6002,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Painful punched-out blisters and fever"
         ],
         correctIndex: 3,
-        explanation: "Needs urgent antivirals, which supports safe and effective nursing care.",
+        explanation: "Needs urgent antivirals. This supports safe and effective nursing care.",
         explanationAr: "تحتاج مضادات فيروس عاجلة وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -6030,7 +6030,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Never"
         ],
         correctIndex: 1,
-        explanation: "Reduces skin thinning, which supports safe and effective nursing care.",
+        explanation: "Reduces skin thinning. This supports safe and effective nursing care.",
         explanationAr: "يقلل ترقق الجلد وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -6058,7 +6058,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Report suspected infection"
         ],
         correctIndex: 3,
-        explanation: "Infection needs treatment, which supports safe and effective nursing care.",
+        explanation: "Infection needs treatment. This supports safe and effective nursing care.",
         explanationAr: "العدوى تحتاج علاجاً وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -6111,7 +6111,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Bony prominences"
         ],
         correctIndex: 3,
-        explanation: "Pressure is concentrated there, which supports safe and effective nursing care.",
+        explanation: "Pressure is concentrated there. This supports safe and effective nursing care.",
         explanationAr: "الضغط يتركز هناك وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -6125,7 +6125,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "MUST"
         ],
         correctIndex: 0,
-        explanation: "Scores risk factors, which supports safe and effective nursing care.",
+        explanation: "Scores risk factors. This supports safe and effective nursing care.",
         explanationAr: "تقيّم عوامل الخطر وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -6139,7 +6139,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Black eschar"
         ],
         correctIndex: 1,
-        explanation: "Earliest visible damage, which supports safe and effective nursing care.",
+        explanation: "Earliest visible damage. This supports safe and effective nursing care.",
         explanationAr: "أبكر أذى مرئي وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -6153,7 +6153,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Never"
         ],
         correctIndex: 2,
-        explanation: "Relieves sustained pressure, which supports safe and effective nursing care.",
+        explanation: "Relieves sustained pressure. This supports safe and effective nursing care.",
         explanationAr: "يخفف الضغط المستمر وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -6223,7 +6223,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Not recommended"
         ],
         correctIndex: 3,
-        explanation: "May cause tissue damage, which supports safe and effective nursing care.",
+        explanation: "May cause tissue damage. This supports safe and effective nursing care.",
         explanationAr: "قد يسبب أذى للنسيج وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -6374,7 +6374,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Obesity"
         ],
         correctIndex: 2,
-        explanation: "May require escharotomy, which supports safe and effective nursing care.",
+        explanation: "May require escharotomy. This supports safe and effective nursing care.",
         explanationAr: "قد يحتاج بضع الجلبة وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -6402,7 +6402,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Mercury"
         ],
         correctIndex: 0,
-        explanation: "Give 100 per cent oxygen, which supports safe and effective nursing care.",
+        explanation: "Give 100 per cent oxygen. This supports safe and effective nursing care.",
         explanationAr: "أعطِ أكسجين 100 بالمئة وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -6430,7 +6430,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Apply cream"
         ],
         correctIndex: 2,
-        explanation: "Airway can close rapidly, which supports safe and effective nursing care.",
+        explanation: "Airway can close rapidly. This supports safe and effective nursing care.",
         explanationAr: "الطريق الهوائي قد ينغلق بسرعة وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -6444,7 +6444,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Burn depth can evolve over 48 hours"
         ],
         correctIndex: 3,
-        explanation: "Reassess regularly, which supports safe and effective nursing care.",
+        explanation: "Reassess regularly. This supports safe and effective nursing care.",
         explanationAr: "أعد التقييم بانتظام وهذا يدعم رعاية تمريضية آمنة وفعالة."
       }
     ]
@@ -6567,7 +6567,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Diarrhoea"
         ],
         correctIndex: 0,
-        explanation: "They flatten scar tissue, which supports safe and effective nursing care.",
+        explanation: "They flatten scar tissue. This supports safe and effective nursing care.",
         explanationAr: "تسطح النسيج الندبي وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -6581,7 +6581,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Infection"
         ],
         correctIndex: 1,
-        explanation: "Increase fluids and report, which supports safe and effective nursing care.",
+        explanation: "Increase fluids and report. This supports safe and effective nursing care.",
         explanationAr: "زد السوائل وأبلغ وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -6623,7 +6623,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Force mirror use"
         ],
         correctIndex: 0,
-        explanation: "Body image distress is common, which supports safe and effective nursing care.",
+        explanation: "Body image distress is common. This supports safe and effective nursing care.",
         explanationAr: "ضيق صورة الجسد شائع وهذا يدعم رعاية تمريضية آمنة وفعالة."
       }
     ]
@@ -6690,7 +6690,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Leukonychia"
         ],
         correctIndex: 1,
-        explanation: "Sign of chronic iron deficiency, which supports safe and effective nursing care.",
+        explanation: "Sign of chronic iron deficiency. This supports safe and effective nursing care.",
         explanationAr: "علامة نقص حديد مزمن وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -6704,7 +6704,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Thalassaemia trait"
         ],
         correctIndex: 2,
-        explanation: "DNA synthesis is impaired, which supports safe and effective nursing care.",
+        explanation: "DNA synthesis is impaired. This supports safe and effective nursing care.",
         explanationAr: "تصنيع DNA ضعيف وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -6732,7 +6732,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "It raises BP"
         ],
         correctIndex: 0,
-        explanation: "Tannins bind iron, which supports safe and effective nursing care.",
+        explanation: "Tannins bind iron. This supports safe and effective nursing care.",
         explanationAr: "العفص يرتبط بالحديد وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -6746,7 +6746,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Diet only"
         ],
         correctIndex: 1,
-        explanation: "Cancer must be excluded, which supports safe and effective nursing care.",
+        explanation: "Cancer must be excluded. This supports safe and effective nursing care.",
         explanationAr: "يجب استبعاد السرطان وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -6760,7 +6760,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Mask taste"
         ],
         correctIndex: 2,
-        explanation: "It stains teeth, which supports safe and effective nursing care.",
+        explanation: "It stains teeth. This supports safe and effective nursing care.",
         explanationAr: "يلطخ الأسنان وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -6869,7 +6869,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Myeloma"
         ],
         correctIndex: 2,
-        explanation: "BCR-ABL fusion gene, which supports safe and effective nursing care.",
+        explanation: "BCR-ABL fusion gene. This supports safe and effective nursing care.",
         explanationAr: "جين اندماج BCR-ABL وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -6967,7 +6967,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Ignore"
         ],
         correctIndex: 1,
-        explanation: "High bleeding risk below 10, which supports safe and effective nursing care.",
+        explanation: "High bleeding risk below 10. This supports safe and effective nursing care.",
         explanationAr: "خطر نزف عالٍ دون 10 وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7020,7 +7020,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Headache"
         ],
         correctIndex: 1,
-        explanation: "They signal systemic disease, which supports safe and effective nursing care.",
+        explanation: "They signal systemic disease. This supports safe and effective nursing care.",
         explanationAr: "تدل على مرض جهازي وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7034,7 +7034,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Anaemia"
         ],
         correctIndex: 2,
-        explanation: "Diagnostic cell type, which supports safe and effective nursing care.",
+        explanation: "Diagnostic cell type. This supports safe and effective nursing care.",
         explanationAr: "نوع الخلية التشخيصي وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7048,7 +7048,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Lymph node biopsy"
         ],
         correctIndex: 3,
-        explanation: "Histology is required, which supports safe and effective nursing care.",
+        explanation: "Histology is required. This supports safe and effective nursing care.",
         explanationAr: "التشريح النسيجي مطلوب وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7062,7 +7062,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Vincristine"
         ],
         correctIndex: 0,
-        explanation: "Anthracycline damage, which supports safe and effective nursing care.",
+        explanation: "Anthracycline damage. This supports safe and effective nursing care.",
         explanationAr: "أذى الأنثراسيكلين وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7076,7 +7076,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Vinblastine"
         ],
         correctIndex: 1,
-        explanation: "Report cough or dyspnoea, which supports safe and effective nursing care.",
+        explanation: "Report cough or dyspnoea. This supports safe and effective nursing care.",
         explanationAr: "أبلغ عن السعال أو ضيق النفس وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7118,7 +7118,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Brain disease"
         ],
         correctIndex: 0,
-        explanation: "Prognostic marker, which supports safe and effective nursing care.",
+        explanation: "Prognostic marker. This supports safe and effective nursing care.",
         explanationAr: "واسم تنبؤي وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7199,7 +7199,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Mother to child"
         ],
         correctIndex: 2,
-        explanation: "Casual contact is safe, which supports safe and effective nursing care.",
+        explanation: "Casual contact is safe. This supports safe and effective nursing care.",
         explanationAr: "الاتصال العارض آمن وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7269,7 +7269,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Sexual transmission risk is effectively zero"
         ],
         correctIndex: 3,
-        explanation: "Treatment as prevention, which supports safe and effective nursing care.",
+        explanation: "Treatment as prevention. This supports safe and effective nursing care.",
         explanationAr: "العلاج كوقاية وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7325,7 +7325,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Continue lifelong to prevent resistance and progression"
         ],
         correctIndex: 3,
-        explanation: "Treatment is continuous, which supports safe and effective nursing care.",
+        explanation: "Treatment is continuous. This supports safe and effective nursing care.",
         explanationAr: "العلاج مستمر وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7339,7 +7339,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Refuse care"
         ],
         correctIndex: 0,
-        explanation: "Confidentiality is a core duty, which supports safe and effective nursing care.",
+        explanation: "Confidentiality is a core duty. This supports safe and effective nursing care.",
         explanationAr: "السرية واجب أساسي وهذا يدعم رعاية تمريضية آمنة وفعالة."
       }
     ]
@@ -7378,7 +7378,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Before antibiotics"
         ],
         correctIndex: 3,
-        explanation: "Antibiotics reduce yield, which supports safe and effective nursing care.",
+        explanation: "Antibiotics reduce yield. This supports safe and effective nursing care.",
         explanationAr: "المضادات تقلل الحصيلة وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7406,7 +7406,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "No fluids"
         ],
         correctIndex: 1,
-        explanation: "Restores circulating volume, which supports safe and effective nursing care.",
+        explanation: "Restores circulating volume. This supports safe and effective nursing care.",
         explanationAr: "يعيد حجم الدوران وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7420,7 +7420,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Diuretics"
         ],
         correctIndex: 2,
-        explanation: "After adequate fluids, which supports safe and effective nursing care.",
+        explanation: "After adequate fluids. This supports safe and effective nursing care.",
         explanationAr: "بعد سوائل كافية وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7434,7 +7434,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Mottled cool skin and low urine output"
         ],
         correctIndex: 3,
-        explanation: "Microcirculation is failing, which supports safe and effective nursing care.",
+        explanation: "Microcirculation is failing. This supports safe and effective nursing care.",
         explanationAr: "الدورة الدقيقة تفشل وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7476,7 +7476,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Leaving lines open"
         ],
         correctIndex: 2,
-        explanation: "Prevents contamination, which supports safe and effective nursing care.",
+        explanation: "Prevents contamination. This supports safe and effective nursing care.",
         explanationAr: "يمنع التلوث وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7490,7 +7490,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Activate sepsis pathway and start the sepsis six"
         ],
         correctIndex: 3,
-        explanation: "Time-critical emergency, which supports safe and effective nursing care.",
+        explanation: "Time-critical emergency. This supports safe and effective nursing care.",
         explanationAr: "طارئة حرجة الوقت وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7557,7 +7557,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Calculate dose"
         ],
         correctIndex: 0,
-        explanation: "It gives a clear handover, which supports safe and effective nursing care.",
+        explanation: "It gives a clear handover. This supports safe and effective nursing care.",
         explanationAr: "يعطي تسليماً واضحاً وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7585,7 +7585,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Temperature"
         ],
         correctIndex: 2,
-        explanation: "Patient explains in own words, which supports safe and effective nursing care.",
+        explanation: "Patient explains in own words. This supports safe and effective nursing care.",
         explanationAr: "المريض يشرح بكلماته وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7599,7 +7599,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Coagulopathy and low platelets"
         ],
         correctIndex: 3,
-        explanation: "Clotting factors are reduced, which supports safe and effective nursing care.",
+        explanation: "Clotting factors are reduced. This supports safe and effective nursing care.",
         explanationAr: "عوامل التخثر منخفضة وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7613,7 +7613,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Diet"
         ],
         correctIndex: 0,
-        explanation: "Reduced lung expansion, which supports safe and effective nursing care.",
+        explanation: "Reduced lung expansion. This supports safe and effective nursing care.",
         explanationAr: "توسع الرئة المنخفض وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7627,7 +7627,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Eczema"
         ],
         correctIndex: 1,
-        explanation: "Defences are absent, which supports safe and effective nursing care.",
+        explanation: "Defences are absent. This supports safe and effective nursing care.",
         explanationAr: "الدفاعات غائبة وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7641,7 +7641,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Walking"
         ],
         correctIndex: 2,
-        explanation: "Signs of deterioration, which supports safe and effective nursing care.",
+        explanation: "Signs of deterioration. This supports safe and effective nursing care.",
         explanationAr: "علامات تدهور وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7669,7 +7669,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Discharge"
         ],
         correctIndex: 0,
-        explanation: "Two interacting emergencies, which supports safe and effective nursing care.",
+        explanation: "Two interacting emergencies. This supports safe and effective nursing care.",
         explanationAr: "طارئتان متداخلتان وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7736,7 +7736,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Never"
         ],
         correctIndex: 1,
-        explanation: "They threaten life sooner, which supports safe and effective nursing care.",
+        explanation: "They threaten life sooner. This supports safe and effective nursing care.",
         explanationAr: "تهدد الحياة أسرع وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7792,7 +7792,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Itch"
         ],
         correctIndex: 1,
-        explanation: "Bleeding plus encephalopathy, which supports safe and effective nursing care.",
+        explanation: "Bleeding plus encephalopathy. This supports safe and effective nursing care.",
         explanationAr: "نزف مع اعتلال دماغي وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7806,7 +7806,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Expected"
         ],
         correctIndex: 2,
-        explanation: "Antibiotics within an hour, which supports safe and effective nursing care.",
+        explanation: "Antibiotics within an hour. This supports safe and effective nursing care.",
         explanationAr: "مضادات خلال ساعة وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
@@ -7862,7 +7862,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Change the dose"
         ],
         correctIndex: 2,
-        explanation: "Accuracy prevents harm, which supports safe and effective nursing care.",
+        explanation: "Accuracy prevents harm. This supports safe and effective nursing care.",
         explanationAr: "الدقة تمنع الضرر وهذا يدعم رعاية تمريضية آمنة وفعالة."
       },
       {
