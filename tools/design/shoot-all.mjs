@@ -34,6 +34,21 @@ const SEED = () =>
         },
       })
     );
+
+    const days = [0, 1, 2, 3, 4].map((i) => {
+      const d = new Date();
+      d.setDate(d.getDate() - i);
+      return d.toISOString().slice(0, 10);
+    });
+    localStorage.setItem(
+      '@nurseverse/progress/v1',
+      JSON.stringify({
+        completedLessonIds: ['NV-L18-001', 'NV-L18-002', 'NV-L18-003', 'NV-L18-004', 'NV-L18-005', 'NV-L18-006'],
+        activityDays: days,
+        quizAttempts: {},
+        cardReviews: {},
+      })
+    );
   });
 
 async function clickText(t) {
@@ -170,16 +185,18 @@ if (want('14') || want('17') || want('25')) {
   );
   console.log('studyplan labels:', JSON.stringify(labels.slice(0, 40)));
   if (want('25')) {
-    // design_25 is the phone layout: click its chip and shoot it before anything else moves state
-    console.log('phone chip', await clickText('Phone'));
-    await sleep(900);
     await shot('25');
   }
-  for (const cand of ['Week', 'This Week', 'Schedule', 'Week view', 'Study Schedule']) {
-    const ok = await clickText(cand);
-    if (ok) console.log('clicked', cand);
+  if (want('17') || want('14')) {
+    console.log('week view', await clickText('Week view \u2192'));
+    await sleep(900);
+    if (want('17')) await shot('17');
+    if (want('14')) {
+      console.log('schedule', await clickText('Schedule view'));
+      await sleep(900);
+      await shot('14');
+    }
   }
-  if (want('17')) await shot('17');
 }
 
 await browser.close();

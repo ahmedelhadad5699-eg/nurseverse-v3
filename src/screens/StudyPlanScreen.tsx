@@ -124,7 +124,7 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
   } = useProgressOptional();
 
   const today = dayString(new Date());
-  const [mode, setMode] = useState<Mode>(route?.params?.mode ?? 'schedule');
+  const [mode, setMode] = useState<Mode>(route?.params?.mode ?? 'phone');
   const [weekOffset, setWeekOffset] = useState(route?.params?.weekOffset ?? 0);
   const [selectedDate, setSelectedDate] = useState(today);
 

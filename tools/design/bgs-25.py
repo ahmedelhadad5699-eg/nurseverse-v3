@@ -14,13 +14,13 @@ R=[
  (250,396,322,464),(375,396,447,464),(505,396,577,464),(637,396,707,464),
  # Weekly Study Schedule header + View Calendar
  (238,486,412,516),(596,490,702,512),
- # 6 day chips text
- (212,526,690,572),
- # 4 task rows: title/meta + status pill
- (263,608,545,652),(570,608,670,652),
- (263,662,545,702),(570,662,670,702),
- (263,716,545,752),(570,716,670,752),
- (263,770,545,808),(570,770,670,808),
+ # 6 day chips: weekday + date + dot (chip borders stay as artwork)
+ (204,526,692,578),
+ # 4 task rows: title/meta + status pill (icons stay as artwork)
+ (263,610,545,652),(566,608,674,646),
+ (263,664,545,706),(566,662,674,700),
+ (263,718,545,760),(566,716,674,754),
+ (263,771,545,813),(566,769,674,807),
  # Upcoming Tasks header + View All
  (238,840,382,872),(622,842,702,864),
  # 3 upcoming rows: title/sub/meta + action button (thumbnails stay as art)
@@ -30,13 +30,14 @@ R=[
  # Study Goals header + View All + the 4 rings block
  (238,1132,342,1162),(628,1136,702,1158),
  (218,1163,702,1278),
- # Today's Progress header, 3/5 circle, checklist, tip
+ # Today's Progress header, 3/5 circle, checklist
  (232,1288,352,1318),
  (220,1308,332,1422),
- (338,1316,562,1422),
- (563,1322,702,1402),
- # sidebar: unread badges, user card name+role
- (163,853,194,884),(163,938,194,970),(56,1148,162,1182),
+ (338,1316,556,1422),
+ # tip panel: text only (the bulb + waveform stay as artwork)
+ (606,1326,700,1400),
+ # sidebar: unread badges (Messages cy 853.5, Notifications cy 903.5), user card avatar+name+role
+ (150,840,178,868),(150,890,178,918),(16,1136,152,1188),
 ]
 bgkit.make('25',R,'assets/design/bg-studyplan-phone.jpg')
 print('wrote assets/design/bg-studyplan-phone.jpg')
