@@ -164,7 +164,7 @@ describe('CLOSE screens render with their fixes', () => {
   it('LessonsScreen lists all 18 curriculum levels with correct lesson counts', () => {
     const r = renderWithProviders(<LessonsScreen navigation={stubNav} />);
     const texts = allText(r.root);
-    expect(texts).toContain('Level 1 · Nursing Foundations & Professional Identity');
+    expect(texts).toContain('Level 1 · Fundamentals of Nursing Practice');
     expect(texts).toContain('Level 15 · Emergency, Trauma & Critical Care');
     expect(texts).toContain('Level 18 · Advanced, Global & Professional Nursing Practice');
     // Per-level totals come from the 718-lesson index, not the 25 full lessons.

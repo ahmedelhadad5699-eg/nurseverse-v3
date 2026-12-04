@@ -38,7 +38,7 @@ const RAW_LEVELS: CurriculumLevel[] = [
  * links and progress do not change; only the number shown and the sort order.
  * To change the sequence, edit this one list.
  */
-export const LEVEL_TEACHING_ORDER = [1, 5, 2, 3, 4, 6, 7, 8, 9, 15, 10, 11, 12, 13, 14, 16, 17, 18];
+export const LEVEL_TEACHING_ORDER = [5, 1, 2, 3, 4, 6, 7, 8, 9, 15, 10, 11, 12, 13, 14, 16, 17, 18];
 /** original level number -> new level number */
 export const NEW_LEVEL_OF: Record<number, number> = Object.fromEntries(
   LEVEL_TEACHING_ORDER.map((old, i) => [old, i + 1]),
