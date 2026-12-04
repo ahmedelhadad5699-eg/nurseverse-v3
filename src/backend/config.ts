@@ -21,10 +21,11 @@ export const SUPABASE_ANON_KEY = 'sb_publishable_eV7zrNb_UedQ1r2_HzAYqg_kr93AAg9
  * project. Google is live: the provider is enabled in the project, its OAuth
  * client is saved, and nurseverse://oauth is an allowed redirect URL.
  * Facebook is enabled too (Meta app 1840267560348461, secret saved in
- * Supabase). Until the Meta app is switched to Live, only its owner can sign in.
+ * Supabase) but parked: the row shows "Coming soon" until the Meta app is Live.
+ * Flip this to true then.
  */
 export const SOCIAL_PROVIDERS_LIVE = true;
-export const FACEBOOK_LIVE = true;
+export const FACEBOOK_LIVE = false;
 
 /** Where the provider sends the user back. Declared in AndroidManifest.xml. */
 export const OAUTH_REDIRECT = 'nurseverse://oauth';

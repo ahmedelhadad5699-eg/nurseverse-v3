@@ -286,7 +286,7 @@ function Inner({ navigation }: SignInScreenProps) {
                   overflow: 'hidden',
                 }}
               >
-                Unavailable
+                {row.provider === 'facebook' ? 'Coming soon' : 'Unavailable'}
               </Text>
             )}
           </TouchableOpacity>
