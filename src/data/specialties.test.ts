@@ -2,7 +2,6 @@
 // Every track, lesson, question and card in src/data/specialties.ts is
 // checked for bilingual completeness and for id collisions with the
 // existing core content (lessons, quizzes, flashcards) and the catalog.
-import { GERMAN_DECKS } from './german';
 import { SPECIALTY_TRACKS, getSpecialtyTrack } from './specialties';
 import { ALL_DECKS, ALL_LESSONS, ALL_QUIZ_SETS } from './catalog';
 import { LESSONS } from './lessons';
@@ -169,7 +168,7 @@ describe('Catalog — no id collisions with existing content', () => {
 
     const deckIds = ALL_DECKS.map((d) => d.id);
     expect(new Set(deckIds).size).toBe(deckIds.length);
-    expect(ALL_DECKS).toHaveLength(FLASHCARD_DECKS.length + GERMAN_DECKS.length + 10);
+    expect(ALL_DECKS).toHaveLength(FLASHCARD_DECKS.length + 10);
 
     const questionIds = ALL_QUIZ_SETS.flatMap((s) => s.questions.map((q) => q.id));
     expect(new Set(questionIds).size).toBe(questionIds.length);

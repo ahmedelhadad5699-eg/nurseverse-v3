@@ -3,7 +3,7 @@ import { buildDoctorChannels, filterChannels } from './doctorChannels';
 
 describe('buildLibraryIndex — real content only', () => {
   const items = buildLibraryIndex();
-  it('indexes 296 real items: 38 lessons, 222 diseases, 1 care plan, 19 decks, 10 calculators, 10 specialties', () => {
+  it('indexes 296 real items: 38 lessons, 222 diseases, 1 care plan, 15 decks, 10 calculators, 10 specialties', () => {
     expect(items.length).toBeGreaterThanOrEqual(296);
     const counts = libraryCounts(items);
     expect(counts.Lesson).toBeGreaterThanOrEqual(38);
@@ -11,7 +11,7 @@ describe('buildLibraryIndex — real content only', () => {
       Lesson: 0,
       Disease: 222,
       'Care plan': 1,
-      Flashcards: 19,
+      Flashcards: 15,
       Calculator: 10,
       Specialty: 10,
     });
