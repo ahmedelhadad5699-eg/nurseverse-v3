@@ -1,4 +1,4 @@
-name: Android APK (debug)
+name: Android APK
 on:
   workflow_dispatch:
   push:
@@ -23,21 +23,33 @@ jobs:
           yes | sudo -n $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses >/dev/null 2>&1 || true
           sudo -n $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "ndk;26.1.10909125" || $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "ndk;26.1.10909125"
       - run: npm ci
-      - name: Build debug APK
+      # Release, not debug: a debug APK carries no JS bundle and needs a Metro
+      # dev server on the device, so it cannot be installed and used standalone.
+      # The release build embeds the Hermes bundle (signed with the debug
+      # keystore configured in android/app/build.gradle, which is fine for
+      # test builds).
+      - name: Build release APK
         working-directory: android
-        run: for i in 1 2 3 4; do ./gradlew assembleDebug --no-daemon && break; echo retry $i; sleep 30; done; test -f app/build/outputs/apk/debug/app-debug.apk
+        run: for i in 1 2 3 4; do ./gradlew assembleRelease --no-daemon && break; echo retry $i; sleep 30; done; test -f app/build/outputs/apk/release/app-release.apk
         env:
           ORG_GRADLE_PROJECT_org.gradle.jvmargs: -Xmx4g
       - name: Keep universal APK
-        run: mkdir -p out && cp android/app/build/outputs/apk/debug/app-debug.apk out/app-debug.apk
-      - name: Build arm64-only debug APK (smaller)
+        run: mkdir -p out && cp android/app/build/outputs/apk/release/app-release.apk out/nurseverse-universal.apk
+      - name: Build arm64-only release APK (smaller)
         working-directory: android
-        run: for i in 1 2 3 4; do ./gradlew assembleDebug --no-daemon -PreactNativeArchitectures=arm64-v8a && break; echo retry $i; sleep 30; done; test -f app/build/outputs/apk/debug/app-debug.apk
+        run: for i in 1 2 3 4; do ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a && break; echo retry $i; sleep 30; done; test -f app/build/outputs/apk/release/app-release.apk
         env:
           ORG_GRADLE_PROJECT_org.gradle.jvmargs: -Xmx4g
       - name: Keep arm64 APK
-        run: cp android/app/build/outputs/apk/debug/app-debug.apk out/app-debug-arm64.apk
+        run: cp android/app/build/outputs/apk/release/app-release.apk out/nurseverse-arm64.apk
+      - name: Verify the JS bundle is inside the APK
+        run: |
+          set -e
+          for apk in out/nurseverse-universal.apk out/nurseverse-arm64.apk; do
+            unzip -l "$apk" | grep -q "assets/index.android.bundle" || { echo "$apk has no JS bundle"; exit 1; }
+            echo "$apk contains assets/index.android.bundle"
+          done
       - uses: actions/upload-artifact@v4
         with:
-          name: nurseverse-debug-apk
+          name: nurseverse-apk
           path: out/*.apk
