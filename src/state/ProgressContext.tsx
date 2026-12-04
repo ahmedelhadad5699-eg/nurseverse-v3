@@ -17,6 +17,7 @@ import React, {
   useState,
 } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { mergeLessonIds, syncProgress } from '../backend/progressSync';
 import { dayString, nextReviewFor } from '../agents/studyCoach';
 import type { CardReview } from '../agents/studyCoach';
 
@@ -165,6 +166,37 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       }
     })();
   }, [completedLessonIds, quizBestScores, flashcardMastery, activityDays, quizAttempts, cardReviews]);
+
+  // Cloud sync for a signed-in user. Offline-first: the local save above always
+  // happens first, and this runs quietly behind it. No session means no work.
+  const syncingRef = useRef(false);
+  useEffect(() => {
+    if (!loaded || syncingRef.current) return;
+    const timer = setTimeout(() => {
+      syncingRef.current = true;
+      (async () => {
+        try {
+          const merged = await syncProgress({
+            completedLessonIds: Array.from(completedLessonIds),
+            activityDays,
+          });
+          if (merged && merged.completedLessonIds.length) {
+            setCompletedLessonIds((prev) => {
+              const next = new Set(mergeLessonIds(Array.from(prev), merged.completedLessonIds));
+              if (next.size === prev.size) return prev;
+              return next;
+            });
+            setActivityDays((prev) => (merged.activityDays.length > prev.length ? merged.activityDays : prev));
+          }
+        } catch {
+          // Never let a sync problem touch the learner's progress.
+        } finally {
+          syncingRef.current = false;
+        }
+      })();
+    }, 2500);
+    return () => clearTimeout(timer);
+  }, [loaded, completedLessonIds, activityDays]);
 
   /** Mark today as an active learning day (deduped, newest 365 kept). */
   const recordActivity = useCallback(() => {
