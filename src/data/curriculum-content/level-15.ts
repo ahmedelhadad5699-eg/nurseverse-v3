@@ -1119,7 +1119,7 @@ const AUTHORED: AuthoredLesson[] = [
     secs: [
       {
         t: 'The role',
-        tAr: 'الدور',
+        tAr: 'دور ممرضة الدوران',
         en: 'The circulating nurse stays unsterile and manages the room. That means documentation, supplies, positioning, counts with the scrub nurse, specimen handling, communication with the ward and family, and being the patient advocate while the patient cannot speak. The circulating nurse is the only person in the room whose attention can be on the whole picture rather than the wound.',
         ar: 'تبقى ممرضة الدوران غير معقمة وتدير الغرفة. وهذا يعني التوثيق والمستلزمات ووضع المريض والعد مع ممرضة المعقم والتعامل مع العينات والتواصل مع القسم والأسرة والدفاع عن المريض بينما لا يستطيع الكلام. وهي الشخص الوحيد في الغرفة الذي يمكن أن تكون انتباهه على الصورة كلها لا على الجرح فقط.',
         kp: [
