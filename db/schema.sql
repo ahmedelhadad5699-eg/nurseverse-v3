@@ -49,6 +49,29 @@ create table if not exists public.quiz_attempts (
 create index if not exists quiz_attempts_user_idx
   on public.quiz_attempts (user_id, created_at desc);
 
+-- One row per attempt, so a device can push the same attempt again without
+-- duplicating it: the app upserts on this key.
+create unique index if not exists quiz_attempts_unique_attempt
+  on public.quiz_attempts (user_id, quiz_id, created_at);
+
+-- ------------------------------------------------------------ review queue
+-- Smart Review: one row per question the learner has missed, with its own
+-- spaced-repetition schedule (src/agents/reviewQueue.ts). Owner-only.
+create table if not exists public.review_items (
+  user_id       uuid not null references auth.users (id) on delete cascade,
+  question_id   text not null,
+  set_id        text not null,
+  misses        integer not null default 0 check (misses >= 0),
+  streak        integer not null default 0 check (streak >= 0),
+  due_day       date not null,
+  last_seen_day date not null,
+  updated_at    timestamptz not null default now(),
+  primary key (user_id, question_id)
+);
+
+create index if not exists review_items_due_idx
+  on public.review_items (user_id, due_day);
+
 -- ------------------------------------------------------------ activity days
 -- Streaks and study time, one row per user per day.
 create table if not exists public.activity_days (
@@ -91,16 +114,17 @@ alter table public.lesson_progress enable row level security;
 alter table public.quiz_attempts   enable row level security;
 alter table public.activity_days   enable row level security;
 alter table public.user_settings   enable row level security;
+alter table public.review_items    enable row level security;
 alter table public.content_versions enable row level security;
 alter table public.content_lessons  enable row level security;
 
 -- No anonymous access of any kind.
 revoke all on public.profiles, public.lesson_progress, public.quiz_attempts,
-  public.activity_days, public.user_settings, public.content_versions,
-  public.content_lessons from anon;
+  public.activity_days, public.user_settings, public.review_items,
+  public.content_versions, public.content_lessons from anon;
 
 grant select, insert, update, delete on public.profiles, public.lesson_progress,
-  public.quiz_attempts, public.activity_days, public.user_settings
+  public.quiz_attempts, public.activity_days, public.user_settings, public.review_items
   to authenticated;
 grant select on public.content_versions, public.content_lessons to authenticated;
 
@@ -118,6 +142,11 @@ create policy lesson_progress_own on public.lesson_progress
 
 drop policy if exists quiz_attempts_own on public.quiz_attempts;
 create policy quiz_attempts_own on public.quiz_attempts
+  for all to authenticated
+  using (user_id = auth.uid()) with check (user_id = auth.uid());
+
+drop policy if exists review_items_own on public.review_items;
+create policy review_items_own on public.review_items
   for all to authenticated
   using (user_id = auth.uid()) with check (user_id = auth.uid());
 

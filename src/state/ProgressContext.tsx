@@ -200,7 +200,54 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
           const merged = await syncProgress({
             completedLessonIds: Array.from(completedLessonIds),
             activityDays,
+            quizAttempts: Object.values(quizAttempts),
+            reviewItems: Object.values(reviewItems),
           });
+          // Quiz history from the account: the newer attempt per set wins.
+          if (merged?.quizAttempts?.length) {
+            setQuizAttempts((prev) => {
+              const next = { ...prev };
+              let changed = false;
+              for (const attempt of merged.quizAttempts ?? []) {
+                const current = next[attempt.setId];
+                if (!current || (attempt.dateISO ?? '') > (current.dateISO ?? '')) {
+                  next[attempt.setId] = {
+                    setId: attempt.setId,
+                    score: attempt.score,
+                    total: attempt.total,
+                    pct: attempt.total > 0 ? Math.round((attempt.score / attempt.total) * 100) : 0,
+                    dateISO: attempt.dateISO,
+                    wrongQuestionIds: attempt.wrongQuestionIds ?? [],
+                  };
+                  changed = true;
+                }
+              }
+              return changed ? next : prev;
+            });
+          }
+          // Review queue from the account: the most recent answer per question wins.
+          if (merged?.reviewItems?.length) {
+            setReviewItems((prev) => {
+              const next = { ...prev };
+              let changed = false;
+              for (const item of merged.reviewItems ?? []) {
+                const current = next[item.questionId];
+                const newer = !current || (item.lastSeenDay ?? '') > (current.lastSeenDay ?? '');
+                if (newer) {
+                  next[item.questionId] = {
+                    questionId: item.questionId,
+                    setId: item.setId,
+                    misses: item.misses,
+                    streak: item.streak,
+                    dueDay: item.dueDay,
+                    lastSeenDay: item.lastSeenDay,
+                  };
+                  changed = true;
+                }
+              }
+              return changed ? next : prev;
+            });
+          }
           if (merged && merged.completedLessonIds.length) {
             setCompletedLessonIds((prev) => {
               const next = new Set(mergeLessonIds(Array.from(prev), merged.completedLessonIds));
@@ -217,7 +264,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       })();
     }, 2500);
     return () => clearTimeout(timer);
-  }, [loaded, completedLessonIds, activityDays]);
+  }, [loaded, completedLessonIds, activityDays, quizAttempts, reviewItems]);
 
   /** Mark today as an active learning day (deduped, newest 365 kept). */
   const recordActivity = useCallback(() => {
