@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { Screen, CTA, Mascot, UI } from '../ui/kit2';
+import { Screen, CTA, Mascot, Hero, Glass, Confetti, UI } from '../ui/kit2';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
 import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
@@ -9,6 +9,7 @@ import Card from '../components/Card';
 import EmptyState from '../components/EmptyState';
 import QuizOption from '../components/QuizOption';
 import type { QuizOptionState } from '../components/QuizOption';
+import { totalXp, XP_PER_CORRECT } from '../data/xp';
 import ScreenShell from '../components/ScreenShell';
 import { getDeckById, getQuizSetById } from '../data/catalog';
 import { ALL_LESSONS } from '../data/catalog';
@@ -30,7 +31,7 @@ const PASS_MARK = 70;
 export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreenProps) {
   const setId = route?.params?.setId;
   const quiz = setId ? getQuizSetById(setId) : undefined;
-  const { quizAttempts, recordQuizAttempt } = useProgress();
+  const { quizAttempts, recordQuizAttempt, completedLessonIds } = useProgress();
 
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
@@ -123,17 +124,27 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
   };
 
   if (finished) {
+    const xpTotal = totalXp(quizAttempts, completedLessonIds.size);
     const pct = total === 0 ? 0 : Math.round((score / total) * 100);
     const passed = pct >= PASS_MARK;
     const missedCount = total - score;
     return (
-      <ScreenShell title={quiz.title} showBack onBack={() => navigation?.goBack()}>
-        <Card style={styles.resultCard}>
-          <Text style={styles.resultTitle}>{passed ? 'Well done!' : 'Keep practising!'}</Text>
-          <Text style={styles.resultScore}>
+      <Screen>
+      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 28 }} showsVerticalScrollIndicator={false}>
+        <Hero style={{ alignItems: 'center', paddingVertical: 22 }}>
+          {passed ? <Confetti /> : null}
+          <Mascot size={96} mood={passed ? 'cheer' : 'happy'} />
+          <Text style={{ color: '#fff', fontSize: 26, fontWeight: '900', marginTop: 8 }}>{passed ? 'Well done!' : 'Keep practising!'}</Text>
+          <Text style={{ color: '#fff', fontSize: 17, fontWeight: '700', marginTop: 4 }}>
             {score} / {total} correct ({pct}%)
           </Text>
-          <Text style={styles.resultText}>
+          <View style={{ flexDirection: 'row', gap: 10, marginTop: 14 }}>
+            <View style={styles.xpChip}><Text style={styles.xpChipText}>{`+${score * XP_PER_CORRECT} XP`}</Text></View>
+            <View style={styles.xpChip}><Text style={styles.xpChipText}>{`Total ${xpTotal} XP`}</Text></View>
+          </View>
+        </Hero>
+        <Glass style={{ padding: 16, marginTop: 14 }}>
+          <Text style={{ color: UI.text, fontSize: 14.5, lineHeight: 22 }}>
             {passed
               ? `You passed with ${pct}%. Review the questions you missed and keep the streak going.`
               : `You need ${PASS_MARK}% to pass. Review the explanations and try again — you will get there.`}
@@ -143,16 +154,14 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
               ? 'أحسنت! لقد اجتزت الاختبار. راجع الأسئلة التي أخطأت فيها وواصل التقدم.'
               : 'تحتاج إلى 70% للنجاح. راجع الشروحات وحاول مرة أخرى.'}
           </Text>
-          <TouchableOpacity style={sharedStyles.primaryButton} onPress={handleRetry}>
-            <Text style={sharedStyles.primaryButtonText}>Retry quiz</Text>
-          </TouchableOpacity>
-          <TouchableOpacity
-            style={[sharedStyles.outlineButton, styles.backButton]}
-            onPress={() => navigation?.goBack()}
-          >
-            <Text style={sharedStyles.outlineButtonText}>Back to quizzes</Text>
-          </TouchableOpacity>
-        </Card>
+          <Text style={{ color: UI.muted, fontSize: 12, marginTop: 8 }}>XP: 10 per correct answer in each quiz's latest attempt, plus 20 per completed lesson.</Text>
+          <View style={{ marginTop: 14 }}>
+            <CTA label="Retry quiz" onPress={handleRetry} />
+          </View>
+          <View style={{ marginTop: 10 }}>
+            <CTA ghost label="Back to quizzes" onPress={() => navigation?.goBack()} />
+          </View>
+        </Glass>
         {recommendedLesson && missedCount > 0 ? (
           <Card style={styles.recommendCard}>
             <Text style={styles.recommendTitle}>Review this lesson next</Text>
@@ -189,7 +198,8 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
             </TouchableOpacity>
           </Card>
         ) : null}
-      </ScreenShell>
+      </ScrollView>
+      </Screen>
     );
   }
 
@@ -257,6 +267,8 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
 }
 
 const styles = StyleSheet.create({
+  xpChip: { backgroundColor: 'rgba(255,255,255,0.16)', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 6 },
+  xpChipText: { color: '#fff', fontWeight: '800', fontSize: 13 },
   progressTrack: {
     height: 6,
     borderRadius: 3,
