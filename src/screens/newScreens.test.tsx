@@ -19,7 +19,7 @@ import { Text } from 'react-native';
 // @ts-ignore — react-test-renderer has no bundled/installed type declarations.
 import TestRenderer from 'react-test-renderer';
 import DoctorChannelsScreen, { DoctorChannelsDetail } from './DoctorChannelsScreen';
-import CommunityScreen from './CommunityScreen';
+import { CommunityDetail as CommunityScreen } from './CommunityScreen';
 import LibraryScreen, { LibraryBrowse } from './LibraryScreen';
 import ForumScreen, { ForumDetail } from './ForumScreen';
 import QuizzesScreen from './QuizzesScreen';
