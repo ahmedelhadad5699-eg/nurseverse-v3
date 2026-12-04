@@ -1,5 +1,7 @@
 import React, { useMemo, useState } from 'react';
-import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { Ionicons } from '@expo/vector-icons';
+import { Screen, CTA, Mascot, UI } from '../ui/kit2';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
 import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
@@ -191,61 +193,66 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
     );
   }
 
+  const ok = selected === question.correctIndex;
   return (
-    <ScreenShell
-      title={quiz.title}
-      subtitle={`Question ${index + 1} of ${total} · Score so far: ${score}`}
-      showBack
-      onBack={() => navigation?.goBack()}
-    >
-      <View style={styles.progressTrack}>
-        <View style={[styles.progressFill, { width: `${((index + (checked ? 1 : 0)) / total) * 100}%` }]} />
-      </View>
+    <Screen>
+      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 24 }} showsVerticalScrollIndicator={false}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+          <Pressable onPress={() => navigation?.goBack()} accessibilityRole="button" accessibilityLabel="Close" style={{ width: 42, height: 42, borderRadius: 14, backgroundColor: 'rgba(255,255,255,0.07)', borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' }}>
+            <Ionicons name="close" size={22} color={UI.text} />
+          </Pressable>
+          <View style={{ flex: 1, height: 12, borderRadius: 6, backgroundColor: 'rgba(255,255,255,0.12)', overflow: 'hidden' }}>
+            <View style={{ width: `${((index + (checked ? 1 : 0)) / total) * 100}%`, height: '100%', borderRadius: 6, backgroundColor: UI.cyan }} />
+          </View>
+        </View>
+        <Text style={{ color: UI.muted, fontSize: 12.5, marginTop: 10 }}>{`${quiz.title} · Question ${index + 1} of ${total} · Score so far: ${score}`}</Text>
 
-      <Card style={styles.questionCard}>
-        <Text style={styles.question}>{question.question}</Text>
-        {question.questionAr ? <Text style={styles.questionAr}>{question.questionAr}</Text> : null}
-      </Card>
+        <Text style={{ color: UI.text, fontSize: 21, fontWeight: '800', lineHeight: 29, marginTop: 14 }}>{question.question}</Text>
+        {question.questionAr ? <Text style={{ color: UI.muted, fontSize: 15, lineHeight: 24, textAlign: 'right', marginTop: 8 }}>{question.questionAr}</Text> : null}
 
-      {question.options.map((option, optionIndex) => (
-        <QuizOption
-          key={optionIndex}
-          letter={LETTERS[optionIndex] ?? String(optionIndex + 1)}
-          text={option}
-          state={optionState(optionIndex)}
-          disabled={checked}
-          onPress={() => setSelected(optionIndex)}
-        />
-      ))}
-      {question.optionsAr && !checked ? (
-        <Text style={styles.optionsArHint}>Arabic options appear after you check your answer.</Text>
-      ) : null}
+        <View style={{ marginTop: 16 }}>
+          {question.options.map((option, optionIndex) => (
+            <QuizOption
+              key={optionIndex}
+              letter={LETTERS[optionIndex] ?? String(optionIndex + 1)}
+              text={option}
+              state={optionState(optionIndex)}
+              disabled={checked}
+              onPress={() => setSelected(optionIndex)}
+            />
+          ))}
+        </View>
+        {question.optionsAr && !checked ? (
+          <Text style={styles.optionsArHint}>Arabic options appear after you check your answer.</Text>
+        ) : null}
 
-      {checked ? (
-        <Card style={styles.explanationCard}>
-          <Text style={[styles.explanationTitle, { color: selected === question.correctIndex ? COLORS.success : COLORS.danger }]}>
-            {selected === question.correctIndex ? 'Correct!' : 'Not quite — the correct answer is highlighted above.'}
-          </Text>
-          <Text style={styles.explanationText}>{question.explanation}</Text>
-          <Text style={styles.explanationAr}>{question.explanationAr}</Text>
-          {question.optionsAr ? (
-            <Text style={styles.optionsAr}>
-              {question.optionsAr.map((opt, i) => `${LETTERS[i] ?? i + 1}. ${opt}`).join('\n')}
-            </Text>
-          ) : null}
-        </Card>
-      ) : null}
+        {checked ? (
+          <View style={{ marginTop: 10, borderRadius: 20, padding: 16, borderWidth: 1, borderColor: ok ? 'rgba(34,197,94,0.6)' : 'rgba(255,77,109,0.6)', backgroundColor: ok ? 'rgba(34,197,94,0.12)' : 'rgba(255,77,109,0.12)' }}>
+            <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+              <Mascot size={44} mood={ok ? 'cheer' : 'happy'} />
+              <Text style={{ flex: 1, color: ok ? COLORS.success : COLORS.danger, fontSize: 17, fontWeight: '800' }}>
+                {ok ? 'Correct!' : 'Not quite — the correct answer is highlighted above.'}
+              </Text>
+            </View>
+            <Text style={{ color: UI.text, fontSize: 14.5, lineHeight: 22, marginTop: 8 }}>{question.explanation}</Text>
+            <Text style={styles.explanationAr}>{question.explanationAr}</Text>
+            {question.optionsAr ? (
+              <Text style={styles.optionsAr}>
+                {question.optionsAr.map((opt, i) => `${LETTERS[i] ?? i + 1}. ${opt}`).join('\n')}
+              </Text>
+            ) : null}
+          </View>
+        ) : null}
 
-      <TouchableOpacity
-        style={[sharedStyles.primaryButton, styles.actionButton, selected === null ? styles.disabledButton : null]}
-        onPress={checked ? handleNext : handleCheck}
-        disabled={selected === null}
-      >
-        <Text style={sharedStyles.primaryButtonText}>
-          {checked ? (isLast ? 'See results' : 'Next question') : 'Check answer'}
-        </Text>
-      </TouchableOpacity>
-    </ScreenShell>
+        <View style={{ marginTop: 16 }}>
+          <CTA
+            label={checked ? (isLast ? 'See results' : 'Next question') : 'Check answer'}
+            onPress={checked ? handleNext : handleCheck}
+            disabled={selected === null}
+          />
+        </View>
+      </ScrollView>
+    </Screen>
   );
 }
 

@@ -1,5 +1,7 @@
-import React from 'react';
-import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import React, { useState } from 'react';
+import { Image, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Ionicons } from '@expo/vector-icons';
+import { Screen, Glass, Hero, CTA, Pill, UI } from '../ui/kit2';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
 import { getLessonById } from '../data/catalog';
@@ -83,77 +85,97 @@ export default function LessonDetailScreen({ navigation, route }: LessonDetailSc
     );
   }
 
-  // Per-section key points, flattened for the summary card at the end.
+  return <LessonBody lesson={lesson} completed={completed} navigation={navigation} onToggle={() => (completed ? markLessonIncomplete(lesson.id) : markLessonComplete(lesson.id))} />;
+}
+
+/** Real photos, only on lessons whose topic the photo actually shows. Source: Pexels (free licence). */
+const LESSON_PHOTOS: Record<string, { src: number; credit: string }> = {
+  'NV-L04-010': { src: require('../../assets/preview-photos/p6129236.jpg'), credit: 'Photo: Pexels (free licence), a nurse listening to a patient\'s chest. Illustrative.' },
+  'NV-L04-012': { src: require('../../assets/preview-photos/p6129236.jpg'), credit: 'Photo: Pexels (free licence), a nurse listening to a patient\'s chest. Illustrative.' },
+};
+
+type FullLesson = NonNullable<ReturnType<typeof getLessonById>>;
+
+function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullLesson; completed: boolean; navigation?: LessonDetailScreenProps['navigation']; onToggle: () => void }) {
+  const [step, setStep] = useState(0);
+  const n = lesson.sections.length;
+  const last = step >= n; // final step: summary
+  const sec = lesson.sections[Math.min(step, n - 1)];
+  const photo = LESSON_PHOTOS[lesson.id];
   const allKeyPoints = lesson.sections.flatMap((section) => section.keyPoints);
-  const allKeyPointsAr = lesson.sections
-    .flatMap((section) => section.keyPointsAr ?? [])
-    .filter((point) => point.length > 0);
-
+  const allKeyPointsAr = lesson.sections.flatMap((section) => section.keyPointsAr ?? []).filter((point) => point.length > 0);
+  const nav = navigation as { navigate: (n: string, p?: object) => void; goBack: () => void } | undefined;
   return (
-    <ScreenShell
-      title={lesson.title}
-      subtitle={`Level ${lesson.level} · ${lesson.levelName} · ${lesson.durationMin} min · ${lesson.sections.length} sections`}
-      showBack
-      onBack={() => navigation?.goBack()}
-    >
-      {lesson.subtitleAr ? <Text style={styles.subtitleAr}>{lesson.subtitleAr}</Text> : null}
-
-      {lesson.sections.map((section, index) => (
-        <Card key={index} style={styles.sectionCard}>
-          <Text style={styles.heading}>{section.title}</Text>
-          {section.titleAr ? <Text style={styles.titleAr}>{section.titleAr}</Text> : null}
-          <Text style={styles.en}>{section.bodyEn}</Text>
-          <Text style={styles.ar}>{section.bodyAr}</Text>
-          {section.keyPoints.length > 0 ? (
-            <View style={styles.pointsBlock}>
-              {section.keyPoints.map((point) => (
-                <Text key={point} style={styles.keyPoint}>
-                  • {point}
-                </Text>
-              ))}
-            </View>
-          ) : null}
-        </Card>
-      ))}
-
-      <Text style={sharedStyles.sectionTitle}>Key Points</Text>
-      <Card>
-        {allKeyPoints.map((point) => (
-          <Text key={point} style={styles.keyPoint}>
-            • {point}
-          </Text>
-        ))}
-        {allKeyPointsAr.length > 0 ? (
-          <>
-            <View style={sharedStyles.divider} />
-            {allKeyPointsAr.map((point) => (
-              <Text key={point} style={styles.ar}>
-                • {point}
-              </Text>
-            ))}
-          </>
+    <Screen>
+      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 32 }} showsVerticalScrollIndicator={false}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+          <Pressable onPress={() => nav?.goBack()} accessibilityRole="button" accessibilityLabel="Back" style={hb}><Ionicons name="arrow-back" size={22} color={UI.text} /></Pressable>
+          <Text style={{ color: UI.text, fontSize: 20, fontWeight: '800', flex: 1 }}>Lesson</Text>
+        </View>
+        <Hero style={{ marginTop: 14 }}>
+          <Pill on label={`${lesson.durationMin} MIN · LEVEL ${lesson.level}`} />
+          <Text style={{ color: '#fff', fontSize: 24, fontWeight: '800', marginTop: 10 }}>{lesson.title}</Text>
+          <Text style={{ color: '#CFE6F7', fontSize: 13, marginTop: 6 }}>{lesson.unit && lesson.unit !== lesson.levelName ? `${lesson.levelName} · ${lesson.unit}` : lesson.levelName}</Text>
+          {lesson.subtitleAr ? <Text style={{ color: '#CFE6F7', fontSize: 13, marginTop: 8, textAlign: 'right' }}>{lesson.subtitleAr}</Text> : null}
+        </Hero>
+        {photo ? (
+          <View style={{ marginTop: 12 }}>
+            <Image source={photo.src} style={{ width: '100%', height: 190, borderRadius: 18 }} resizeMode="cover" accessibilityLabel="Lesson photo" />
+            <Text style={{ color: UI.muted, fontSize: 11, marginTop: 4 }}>{photo.credit}</Text>
+          </View>
         ) : null}
-      </Card>
-
-      <TouchableOpacity
-        testID="lesson-complete-toggle"
-        accessibilityRole="button"
-        accessibilityLabel={completed ? 'Mark lesson incomplete' : 'Mark lesson complete'}
-        style={[sharedStyles.primaryButton, styles.completeButton, completed ? styles.completedButton : null]}
-        onPress={() =>
-          completed ? markLessonIncomplete(lesson.id) : markLessonComplete(lesson.id)
-        }
-      >
-        <Text style={sharedStyles.primaryButtonText}>
-          {completed ? 'Completed — tap to undo' : 'Mark complete'}
-        </Text>
-      </TouchableOpacity>
-      {completed ? (
-        <Text style={styles.completedNote}>Nice work — this lesson is marked complete.</Text>
-      ) : null}
-    </ScreenShell>
+        <View style={{ flexDirection: 'row', gap: 6, marginTop: 14 }}>
+          {Array.from({ length: n + 1 }, (_, i) => (
+            <Pressable key={i} onPress={() => setStep(i)} accessibilityRole="button" accessibilityLabel={i < n ? `Section ${i + 1}` : 'Summary'} style={{ flex: 1, height: 8, borderRadius: 4, backgroundColor: i <= step ? UI.cyan : 'rgba(255,255,255,0.14)' }} />
+          ))}
+        </View>
+        {!last ? (
+          <View style={{ marginTop: 16 }}>
+            <Text style={{ color: UI.cyan, fontSize: 12, fontWeight: '800' }}>{`SECTION ${step + 1} OF ${n}`}</Text>
+            <Text style={{ color: UI.text, fontSize: 21, fontWeight: '800', marginTop: 4 }}>{sec.title}</Text>
+            {sec.titleAr ? <Text style={{ color: UI.muted, fontSize: 14, textAlign: 'right', marginTop: 2 }}>{sec.titleAr}</Text> : null}
+            <Text style={{ color: UI.text, fontSize: 16, lineHeight: 25, marginTop: 10 }}>{sec.bodyEn}</Text>
+            <Text style={{ color: UI.muted, fontSize: 14, lineHeight: 23, textAlign: 'right', marginTop: 10 }}>{sec.bodyAr}</Text>
+            {sec.keyPoints.length > 0 ? (
+              <Glass style={{ marginTop: 14, gap: 6 }}>
+                <Text style={{ color: UI.cyan, fontSize: 12, fontWeight: '800' }}>KEY POINTS</Text>
+                {sec.keyPoints.map((point) => <Text key={point} style={{ color: UI.text, fontSize: 14.5, lineHeight: 22 }}>{`• ${point}`}</Text>)}
+              </Glass>
+            ) : null}
+          </View>
+        ) : (
+          <View style={{ marginTop: 16 }}>
+            <Text style={{ color: UI.text, fontSize: 21, fontWeight: '800' }}>Key Points</Text>
+            <Glass style={{ marginTop: 10, gap: 6 }}>
+              {allKeyPoints.map((point) => <Text key={point} style={{ color: UI.text, fontSize: 14.5, lineHeight: 22 }}>{`• ${point}`}</Text>)}
+              {allKeyPointsAr.length > 0 ? <View style={{ height: 1, backgroundColor: UI.line, marginVertical: 6 }} /> : null}
+              {allKeyPointsAr.map((point) => <Text key={point} style={{ color: UI.muted, fontSize: 14, lineHeight: 22, textAlign: 'right' }}>{`• ${point}`}</Text>)}
+            </Glass>
+            {lesson.quizSetId ? (
+              <View style={{ marginTop: 14 }}><CTA label="Practice this lesson" icon="flash" onPress={() => nav?.navigate('QuizRunner', { setId: lesson.quizSetId })} /></View>
+            ) : null}
+          </View>
+        )}
+        <View style={{ flexDirection: 'row', gap: 10, marginTop: 18 }}>
+          {step > 0 ? <View style={{ flex: 1 }}><CTA label="Back" ghost icon="arrow-back" onPress={() => setStep(step - 1)} /></View> : null}
+          {!last ? <View style={{ flex: 1 }}><CTA label={step === n - 1 ? 'Summary' : 'Next'} trailing="arrow-forward" onPress={() => setStep(step + 1)} /></View> : null}
+        </View>
+        <Pressable
+          testID="lesson-complete-toggle"
+          accessibilityRole="button"
+          accessibilityLabel={completed ? 'Mark lesson incomplete' : 'Mark lesson complete'}
+          onPress={onToggle}
+          style={{ marginTop: 14, height: 52, borderRadius: 16, alignItems: 'center', justifyContent: 'center', backgroundColor: completed ? COLORS.success : 'rgba(255,255,255,0.08)', borderWidth: 1, borderColor: completed ? COLORS.success : UI.line }}
+        >
+          <Text style={{ color: UI.text, fontSize: 15, fontWeight: '800' }}>{completed ? 'Completed — tap to undo' : 'Mark complete'}</Text>
+        </Pressable>
+        {completed ? <Text style={styles.completedNote}>Nice work — this lesson is marked complete.</Text> : null}
+      </ScrollView>
+    </Screen>
   );
 }
+
+const hb = { width: 42, height: 42, borderRadius: 14, backgroundColor: 'rgba(255,255,255,0.07)', borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' } as const;
 
 const styles = StyleSheet.create({
   sectionCard: {

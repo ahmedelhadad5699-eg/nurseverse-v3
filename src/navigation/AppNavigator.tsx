@@ -296,8 +296,8 @@ export default function AppNavigator({ initialRouteName = 'Main' }: AppNavigator
           component={resolveScreen('Review')}
           options={{ title: 'Smart Review' }}
         />
-        <Stack.Screen name="LessonDetail" component={resolveScreen('LessonDetail')} />
-        <Stack.Screen name="QuizRunner" component={resolveScreen('QuizRunner')} />
+        <Stack.Screen name="LessonDetail" component={resolveScreen('LessonDetail')} options={{ headerShown: false }} />
+        <Stack.Screen name="QuizRunner" component={resolveScreen('QuizRunner')} options={{ headerShown: false }} />
         <Stack.Screen name="FlashcardDeck" component={resolveScreen('FlashcardDeck')} />
         <Stack.Screen name="Calculator" component={resolveScreen('Calculator')} />
         <Stack.Screen name="DiseaseDetail" component={resolveScreen('DiseaseDetail')} />
