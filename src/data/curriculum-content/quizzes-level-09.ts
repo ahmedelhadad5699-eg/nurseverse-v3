@@ -5051,8 +5051,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Heavy lifting"
         ],
         correctIndex: 2,
-        explanation: "Activity speeds recovery. This supports safe and effective nursing care.",
-        explanationAr: "النشاط يسرع التعافي وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Staying active speeds recovery from non-specific back pain.",
+        explanationAr: "البقاء نشطاً يسرع التعافي من آلام الظهر غير النوعية."
       },
       {
         id: "q-L09-029-03",
@@ -5065,8 +5065,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Bending knees and keeping load close"
         ],
         correctIndex: 3,
-        explanation: "Reduces spinal strain. This supports safe and effective nursing care.",
-        explanationAr: "تقلل إجهاد العمود الفقري وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Bend the knees, keep the load close and avoid twisting to reduce spinal strain.",
+        explanationAr: "ثني الركبتين وإبقاء الحمل قريباً وتجنب اللف يقللان إجهاد العمود الفقري."
       },
       {
         id: "q-L09-029-04",
@@ -5107,8 +5107,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Trauma"
         ],
         correctIndex: 2,
-        explanation: "It does not change management. This supports safe and effective nursing care.",
-        explanationAr: "لا يغير التدبير وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Imaging rarely changes management in non-specific back pain without red flags.",
+        explanationAr: "التصوير نادراً ما يغير التدبير في آلام الظهر غير النوعية دون علامات خطر."
       },
       {
         id: "q-L09-029-07",
@@ -5135,8 +5135,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Sitting up fast"
         ],
         correctIndex: 0,
-        explanation: "Keeps the spine aligned. This supports safe and effective nursing care.",
-        explanationAr: "يحافظ على استقامة العمود وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Log-roll turning keeps the spine aligned after spinal surgery.",
+        explanationAr: "التقليب كجذع واحد يحافظ على استقامة العمود بعد جراحة الظهر."
       },
       {
         id: "q-L09-029-09",
@@ -5216,8 +5216,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Neck rotation"
         ],
         correctIndex: 2,
-        explanation: "Avoids neck movement. This supports safe and effective nursing care.",
-        explanationAr: "يتجنب حركة العنق وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Jaw thrust opens the airway without moving the neck.",
+        explanationAr: "دفع الفك يفتح المجرى الهوائي دون تحريك العنق."
       },
       {
         id: "q-L09-030-02",
@@ -5230,8 +5230,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Arms, trunk and legs"
         ],
         correctIndex: 3,
-        explanation: "Cervical level injury. This supports safe and effective nursing care.",
-        explanationAr: "إصابة بالمستوى العنقي وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Tetraplegia means injury at a cervical level affecting all four limbs.",
+        explanationAr: "الشلل الرباعي إصابة بمستوى عنقي تؤثر على الأطراف الأربعة."
       },
       {
         id: "q-L09-030-03",
@@ -5244,8 +5244,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Fever"
         ],
         correctIndex: 0,
-        explanation: "Loss of sympathetic tone. This supports safe and effective nursing care.",
-        explanationAr: "فقد المقوية الودية وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Neurogenic shock follows loss of sympathetic tone, causing hypotension and bradycardia.",
+        explanationAr: "الصدمة العصبية تنتج عن فقد المقوية الودية فتسبب هبوط ضغط وبطء قلب."
       },
       {
         id: "q-L09-030-04",
@@ -5258,8 +5258,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Sitting up"
         ],
         correctIndex: 1,
-        explanation: "Keeps the spine aligned. This supports safe and effective nursing care.",
-        explanationAr: "يحافظ على استقامة العمود وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Turning needs a coordinated log roll to keep the spine aligned.",
+        explanationAr: "التقليب يحتاج لفاً متناسقاً كجذع واحد للحفاظ على استقامة العمود."
       },
       {
         id: "q-L09-030-05",
@@ -5314,8 +5314,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Tight clamping"
         ],
         correctIndex: 1,
-        explanation: "Reduces infection risk. This supports safe and effective nursing care.",
-        explanationAr: "تقلل خطر العدوى وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Intermittent catheterisation lowers infection risk compared with an indwelling catheter.",
+        explanationAr: "القسطرة المتقطعة تقلل خطر العدوى مقارنة بالقسطرة المقيمة."
       },
       {
         id: "q-L09-030-09",
@@ -5342,8 +5342,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Sit up, check catheter and bowel, and escalate"
         ],
         correctIndex: 3,
-        explanation: "Autonomic dysreflexia is an emergency. This supports safe and effective nursing care.",
-        explanationAr: "فرط المنعكسات طارئة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "BP 220/120 with headache and sweating in a T4 injury is autonomic dysreflexia, an emergency.",
+        explanationAr: "ضغط 220/120 مع صداع وتعرق في إصابة T4 خلل انعكاسي وهو طارئة."
       },
       {
         id: "q-L09-030-11",
@@ -5409,8 +5409,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Deep breathing"
         ],
         correctIndex: 0,
-        explanation: "Prevents dislocation. This supports safe and effective nursing care.",
-        explanationAr: "يمنع الخلع وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Avoid flexion beyond 90 degrees and adduction after posterior hip replacement to prevent dislocation.",
+        explanationAr: "تجنب ثني الورك فوق 90 درجة وتقريبه بعد الاستبدال الخلفي يمنع الخلع."
       },
       {
         id: "q-L09-031-03",
@@ -5423,8 +5423,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Floor cushion"
         ],
         correctIndex: 1,
-        explanation: "Keeps hip angle open. This supports safe and effective nursing care.",
-        explanationAr: "يبقي زاوية الورك مفتوحة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "A raised toilet seat and abduction pillow keep the hip angle open.",
+        explanationAr: "مقعد المرحاض المرتفع ووسادة الإبعاد يبقيان زاوية الورك مفتوحة."
       },
       {
         id: "q-L09-031-04",
@@ -5451,8 +5451,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Dislocation"
         ],
         correctIndex: 3,
-        explanation: "Needs urgent reduction. This supports safe and effective nursing care.",
-        explanationAr: "يحتاج رداً عاجلاً وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Sudden pain with a shortened, rotated leg suggests dislocation needing urgent reduction.",
+        explanationAr: "ألم مفاجئ مع ساق أقصر ومدارة يوحي بالخلع ويحتاج رداً عاجلاً."
       },
       {
         id: "q-L09-031-06",
@@ -5465,8 +5465,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Add warmth"
         ],
         correctIndex: 0,
-        explanation: "Prevents adduction and dislocation. This supports safe and effective nursing care.",
-        explanationAr: "تمنع التقريب والخلع وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "A pillow between the legs prevents adduction and dislocation.",
+        explanationAr: "الوسادة بين الساقين تمنع التقريب والخلع."
       },
       {
         id: "q-L09-031-07",
@@ -5493,8 +5493,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Cold"
         ],
         correctIndex: 2,
-        explanation: "Report for urgent assessment. This supports safe and effective nursing care.",
-        explanationAr: "أبلغ لتقييم عاجل وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Calf pain and swelling after surgery need urgent assessment for deep vein thrombosis.",
+        explanationAr: "ألم وتورم الساق بعد الجراحة يستدعيان تقييماً عاجلاً لخثار وريدي عميق."
       },
       {
         id: "q-L09-031-09",
@@ -5535,8 +5535,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Move patient hurriedly"
         ],
         correctIndex: 1,
-        explanation: "Prevents dislocation. This supports safe and effective nursing care.",
-        explanationAr: "يمنع الخلع وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Crossing the legs adducts the hip and can dislocate the prosthesis.",
+        explanationAr: "تقاطع الساقين يقرّب الورك وقد يخلع المفصل الاصطناعي."
       },
       {
         id: "q-L09-031-12",
@@ -5549,8 +5549,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Return to heavy lifting"
         ],
         correctIndex: 2,
-        explanation: "Supports safe recovery. This supports safe and effective nursing care.",
-        explanationAr: "يدعم تعافياً آمناً وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Discharge teaching should cover hip precautions, exercises and warning signs.",
+        explanationAr: "التثقيف عند الخروج يشمل احتياطات الورك والتمارين وعلامات الخطر."
       }
     ]
   },
@@ -5616,8 +5616,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "90 degrees"
         ],
         correctIndex: 3,
-        explanation: "Enables sitting and stairs. This supports safe and effective nursing care.",
-        explanationAr: "يتيح الجلوس والدرج وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "About 90 degrees of flexion enables sitting and stairs by discharge.",
+        explanationAr: "نحو 90 درجة من الثني تتيح الجلوس وصعود الدرج عند الخروج."
       },
       {
         id: "q-L09-032-05",
@@ -5630,8 +5630,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Infection only"
         ],
         correctIndex: 0,
-        explanation: "Needs urgent review. This supports safe and effective nursing care.",
-        explanationAr: "يحتاج مراجعة عاجلة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Foot drop suggests peroneal nerve injury and needs urgent review.",
+        explanationAr: "تدلي القدم يوحي بإصابة العصب الشظوي ويحتاج مراجعة عاجلة."
       },
       {
         id: "q-L09-032-06",
@@ -5672,8 +5672,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "High-impact sports"
         ],
         correctIndex: 3,
-        explanation: "Reduces prosthesis wear. This supports safe and effective nursing care.",
-        explanationAr: "يقلل تآكل المفصل الاصطناعي وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "High-impact activity such as running increases prosthesis wear.",
+        explanationAr: "النشاط عالي الحمل كالجري يزيد تآكل المفصل الاصطناعي."
       },
       {
         id: "q-L09-032-09",
@@ -5686,8 +5686,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "60 years"
         ],
         correctIndex: 0,
-        explanation: "Many last decades. This supports safe and effective nursing care.",
-        explanationAr: "كثير منها يدوم عقوداً وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Many knee prostheses last 15 to 20 years or more.",
+        explanationAr: "كثير من مفاصل الركبة الاصطناعية يدوم 15 إلى 20 سنة أو أكثر."
       },
       {
         id: "q-L09-032-10",
@@ -5960,8 +5960,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Lukewarm water"
         ],
         correctIndex: 0,
-        explanation: "Soaps strip skin oils. This supports safe and effective nursing care.",
-        explanationAr: "الصابون يزيل زيوت الجلد وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Soap strips skin oils and worsens eczema, so emollient washes are used instead.",
+        explanationAr: "الصابون يزيل زيوت الجلد ويفاقم الإكزيما، فيُستخدم غسول مرطب بدلاً منه."
       },
       {
         id: "q-L09-034-04",
@@ -5974,8 +5974,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Daily scrubbing"
         ],
         correctIndex: 1,
-        explanation: "Protects barrier function. This supports safe and effective nursing care.",
-        explanationAr: "يحمي وظيفة الحاجز وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Short lukewarm baths with emollient protect the skin barrier.",
+        explanationAr: "الحمام القصير الفاتر مع المرطب يحمي حاجز الجلد."
       },
       {
         id: "q-L09-034-05",
@@ -5988,8 +5988,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Scale"
         ],
         correctIndex: 2,
-        explanation: "May need antibiotics. This supports safe and effective nursing care.",
-        explanationAr: "قد تحتاج مضادات وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Weeping, crusting and pustules suggest infected eczema needing antibiotics.",
+        explanationAr: "النضح والتقشر والبثور توحي بإكزيما مصابة تحتاج مضادات."
       },
       {
         id: "q-L09-034-06",
@@ -6002,8 +6002,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Painful punched-out blisters and fever"
         ],
         correctIndex: 3,
-        explanation: "Needs urgent antivirals. This supports safe and effective nursing care.",
-        explanationAr: "تحتاج مضادات فيروس عاجلة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Eczema herpeticum gives widespread painful vesicles and needs urgent antivirals.",
+        explanationAr: "الإكزيما الحلئية تسبب حويصلات مؤلمة منتشرة وتحتاج مضادات فيروس عاجلة."
       },
       {
         id: "q-L09-034-07",
@@ -6030,8 +6030,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Never"
         ],
         correctIndex: 1,
-        explanation: "Reduces skin thinning. This supports safe and effective nursing care.",
-        explanationAr: "يقلل ترقق الجلد وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Use the lowest effective potency for the shortest time to reduce skin thinning.",
+        explanationAr: "تُستخدم أقل فعالية مؤثرة لأقصر مدة لتقليل ترقق الجلد."
       },
       {
         id: "q-L09-034-09",
@@ -6058,8 +6058,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Report suspected infection"
         ],
         correctIndex: 3,
-        explanation: "Infection needs treatment. This supports safe and effective nursing care.",
-        explanationAr: "العدوى تحتاج علاجاً وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Weeping skin with fever suggests secondary infection needing treatment.",
+        explanationAr: "جلد ناضح مع حرارة يوحي بعدوى ثانوية تحتاج علاجاً."
       },
       {
         id: "q-L09-034-11",
@@ -6111,8 +6111,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Bony prominences"
         ],
         correctIndex: 3,
-        explanation: "Pressure is concentrated there. This supports safe and effective nursing care.",
-        explanationAr: "الضغط يتركز هناك وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Pressure is concentrated over the sacrum, heels and trochanters.",
+        explanationAr: "الضغط يتركز فوق العجز والكعبين والمدورين."
       },
       {
         id: "q-L09-035-02",
@@ -6125,8 +6125,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "MUST"
         ],
         correctIndex: 0,
-        explanation: "Scores risk factors. This supports safe and effective nursing care.",
-        explanationAr: "تقيّم عوامل الخطر وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "The Braden scale scores risk factors to guide prevention.",
+        explanationAr: "مقياس برايدن يقيّم عوامل الخطر ويوجه الوقاية."
       },
       {
         id: "q-L09-035-03",
@@ -6139,8 +6139,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Black eschar"
         ],
         correctIndex: 1,
-        explanation: "Earliest visible damage. This supports safe and effective nursing care.",
-        explanationAr: "أبكر أذى مرئي وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Stage 1 is the earliest visible damage: non-blanching redness of intact skin.",
+        explanationAr: "المرحلة الأولى أبكر أذى مرئي: احمرار لا يبيض مع سلامة الجلد."
       },
       {
         id: "q-L09-035-04",
@@ -6153,8 +6153,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Never"
         ],
         correctIndex: 2,
-        explanation: "Relieves sustained pressure. This supports safe and effective nursing care.",
-        explanationAr: "يخفف الضغط المستمر وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Repositioning at least every 2 hours relieves sustained pressure.",
+        explanationAr: "التقليب كل ساعتين على الأقل يخفف الضغط المستمر."
       },
       {
         id: "q-L09-035-05",
@@ -6223,8 +6223,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Not recommended"
         ],
         correctIndex: 3,
-        explanation: "May cause tissue damage. This supports safe and effective nursing care.",
-        explanationAr: "قد يسبب أذى للنسيج وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Massaging reddened bony areas may cause tissue damage and is avoided.",
+        explanationAr: "تدليك المناطق العظمية المحمرة قد يسبب أذى نسيجياً ويُتجنب."
       },
       {
         id: "q-L09-035-10",
@@ -6374,8 +6374,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Obesity"
         ],
         correctIndex: 2,
-        explanation: "May require escharotomy. This supports safe and effective nursing care.",
-        explanationAr: "قد يحتاج بضع الجلبة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "A circumferential limb burn can raise tissue pressure and need escharotomy.",
+        explanationAr: "الحرق المحيط بالطرف قد يرفع ضغط النسيج ويحتاج بضع الجلبة."
       },
       {
         id: "q-L09-036-08",
@@ -6402,8 +6402,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Mercury"
         ],
         correctIndex: 0,
-        explanation: "Give 100 per cent oxygen. This supports safe and effective nursing care.",
-        explanationAr: "أعطِ أكسجين 100 بالمئة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Carbon monoxide poisoning occurs in enclosed-space fires, so give 100 per cent oxygen.",
+        explanationAr: "تسمم أول أكسيد الكربون يحدث في حرائق الأماكن المغلقة، فيُعطى أكسجين 100 بالمئة."
       },
       {
         id: "q-L09-036-10",
@@ -6430,8 +6430,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Apply cream"
         ],
         correctIndex: 2,
-        explanation: "Airway can close rapidly. This supports safe and effective nursing care.",
-        explanationAr: "الطريق الهوائي قد ينغلق بسرعة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Stridor after facial burns means the airway can close rapidly, so escalate at once.",
+        explanationAr: "الصرير بعد حروق الوجه يعني احتمال انغلاق سريع للطريق الهوائي، فيُصعَّد فوراً."
       },
       {
         id: "q-L09-036-12",
@@ -6444,8 +6444,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Burn depth can evolve over 48 hours"
         ],
         correctIndex: 3,
-        explanation: "Reassess regularly. This supports safe and effective nursing care.",
-        explanationAr: "أعد التقييم بانتظام وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Burns can deepen over the first 48 hours, so reassess regularly.",
+        explanationAr: "الحروق قد تتعمق خلال أول 48 ساعة، فتُعاد التقييم بانتظام."
       }
     ]
   },
@@ -6567,8 +6567,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Diarrhoea"
         ],
         correctIndex: 0,
-        explanation: "They flatten scar tissue. This supports safe and effective nursing care.",
-        explanationAr: "تسطح النسيج الندبي وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Pressure garments flatten and soften hypertrophic scar tissue.",
+        explanationAr: "الملابس الضاغطة تسطح النسيج الندبي التضخمي وتلينه."
       },
       {
         id: "q-L09-037-09",
@@ -6581,8 +6581,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Infection"
         ],
         correctIndex: 1,
-        explanation: "Increase fluids and report. This supports safe and effective nursing care.",
-        explanationAr: "زد السوائل وأبلغ وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Dark urine suggests haemoglobinuria or myoglobinuria, so increase fluids and report.",
+        explanationAr: "البول الداكن يوحي بوجود هيموغلوبين أو ميوجلوبين، فتُزاد السوائل ويُبلَّغ."
       },
       {
         id: "q-L09-037-10",
@@ -6623,8 +6623,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Force mirror use"
         ],
         correctIndex: 0,
-        explanation: "Body image distress is common. This supports safe and effective nursing care.",
-        explanationAr: "ضيق صورة الجسد شائع وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Withdrawal and avoiding mirrors suggest body image distress needing psychological support.",
+        explanationAr: "الانطواء وتجنب المرايا يوحيان بضيق صورة الجسد ويحتاجان دعماً نفسياً."
       }
     ]
   },
