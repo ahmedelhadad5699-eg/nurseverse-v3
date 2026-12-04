@@ -28,6 +28,8 @@ import type { FlashcardDeck } from '../data/types';
 import { dueByDeck, dueCards } from './studyCoach';
 import type { CardReview } from './studyCoach';
 import { computeStreak } from './progressAgent';
+import { buildReviewQueue, overdueDays } from './reviewQueue';
+import type { ReviewItem } from './reviewQueue';
 import type { QuizAttemptInput } from './planAgent';
 
 /** AsyncStorage key for the set of read notification ids. */
@@ -75,6 +77,8 @@ export interface NotificationInput {
   openedSpecialtyIds: ReadonlySet<string> | string[];
   /** 'YYYY-MM-DD'. */
   today: string;
+  /** Smart Review queue: questions missed in quizzes (optional). */
+  reviewItems?: Record<string, ReviewItem>;
 }
 
 export type NotificationFilter = 'all' | 'reminders' | 'milestones' | 'new';
@@ -137,6 +141,29 @@ export function buildNotifications(input: NotificationInput): AppNotification[] 
       date: dueDay,
       route: 'FlashcardDeck',
       params: { deckId: group.deckId, reviewOnly: true },
+    });
+  }
+
+  // 1b. Smart Review: questions missed in quizzes that are due now. Dated on
+  // the oldest due question's real due day, like the deck reviews above.
+  const smartDue = input.reviewItems
+    ? buildReviewQueue(input.reviewItems, input.today, 500)
+    : [];
+  if (smartDue.length) {
+    const oldest = smartDue.reduce((a, b) =>
+      overdueDays(a, input.today) >= overdueDays(b, input.today) ? a : b,
+    );
+    const count = smartDue.length;
+    out.push({
+      id: 'review:smart',
+      kind: 'review',
+      title: `Smart Review: ${count} question${count === 1 ? '' : 's'} due`,
+      titleAr: `مراجعة ذكية: ${count} سؤال مستحق`,
+      body: `${count} question${count === 1 ? '' : 's'} you missed in quizzes ${count === 1 ? 'is' : 'are'} due for review — the explanations are right there.`,
+      bodyAr: `${count} سؤال أخطأت فيه في الاختبارات مستحق للمراجعة — الشرح موجود معه.`,
+      createdAt: atMidnight(oldest.dueDay),
+      date: oldest.dueDay,
+      route: 'Review',
     });
   }
 

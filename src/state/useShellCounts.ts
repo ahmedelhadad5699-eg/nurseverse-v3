@@ -26,7 +26,8 @@ async function loadSet(key: string): Promise<Set<string>> {
  * `tick` re-reads storage, e.g. when a screen regains focus.
  */
 export function useShellCounts(tick = 0): { unread: number } {
-  const { completedLessonIds, quizAttempts, activityDays, cardReviews } = useProgressOptional();
+  const { completedLessonIds, quizAttempts, activityDays, cardReviews, reviewItems } =
+    useProgressOptional();
   const [readIds, setReadIds] = useState<Set<string>>(new Set());
   const [opened, setOpened] = useState<Set<string>>(new Set());
   useEffect(() => {
@@ -55,10 +56,11 @@ export function useShellCounts(tick = 0): { unread: number } {
           activityDays,
           openedSpecialtyIds: opened,
           today,
+          reviewItems,
         }),
         readIds,
       ),
-    [cardReviews, quizAttempts, completedLessonIds, activityDays, opened, today, readIds],
+    [cardReviews, quizAttempts, completedLessonIds, activityDays, opened, today, readIds, reviewItems],
   );
   return { unread };
 }
