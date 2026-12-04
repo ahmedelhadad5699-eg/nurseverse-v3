@@ -22,7 +22,7 @@ interface ForumScreenProps {
   navigation?: AppNavigation;
 }
 
-export default function ForumScreen({ navigation }: ForumScreenProps) {
+export function ForumDetail({ navigation }: ForumScreenProps) {
   const [query, setQuery] = useState('');
   const [tag, setTag] = useState('All');
   const [newTitle, setNewTitle] = useState('');
@@ -468,3 +468,126 @@ const styles = StyleSheet.create({
     marginTop: SPACING.sm,
   },
 });
+
+// ---------------------------------------------------------------------------
+// Design view (design_24). Real posts only: the app's demo posts carry a
+// "Sample" pill, your own posts do not. Counts are real (posts, authors,
+// replies). The mockup's invented 842 posts / 1.2K members / view counts and
+// photos are not shown. Any row, or Create Post, opens the full forum
+// (ForumDetail) where replying and posting work.
+// ---------------------------------------------------------------------------
+import DesignCanvas, { Box, DText, Hit, useDesign } from '../components/DesignCanvas';
+import DesignShell from '../components/DesignShell';
+
+const K = 1.0554;
+const kx = (n: number) => n * K;
+const CYN = '#19E6F4';
+const SHELL_24 = {
+  items: [200, 247, 294, 340, 386, 436, 487, 539, 593, 642, 691, 743, 793, 846, 903].map((y, i) => ({
+    y: Math.round(y * K),
+    ...([{ tab: 'Home' }, { tab: 'Learn' }, { stack: 'Specialties' }, { tab: 'Quizzes' }, { stack: 'ClinicalCases' },
+      { stack: 'SimulationLab' }, { stack: 'Store' }, { stack: 'Forum' }, { stack: 'DoctorChannels' }, { stack: 'Challenges' },
+      { stack: 'Community' }, { stack: 'Library' }, { stack: 'Messages' }, { stack: 'Notifications' }, { stack: 'Settings' }][i] as object),
+  })),
+  tabs: [
+    { x: 265, tab: 'Home', label: 'Home' }, { x: 369, tab: 'Learn', label: 'Learn' }, { x: 477, stack: 'Store', label: 'Store' },
+    { x: 584, stack: 'Forum', label: 'Forum' }, { x: 691, tab: 'More', label: 'More' },
+  ].map((t) => ({ ...t, x: Math.round(t.x * K) })),
+  sidebarW: 216, itemH: 50, badgeX: Math.round(179 * K), badgeYs: [Math.round(793 * K), Math.round(846 * K)], badgeR: 13,
+  user: { nameX: 84, nameY: 1160, roleY: 1178, avatarX: 36, avatarY: 1163, w: 110, cardY: 1136, cardH: 56, size: 12 },
+  logoutY: 1232, tabY: 1530, tabH: 70, current: 'Forum',
+};
+const ROW_CY = [480, 598, 704, 810, 917, 1024, 1131, 1236, 1331];
+const KINDS = [
+  { x: 222, w: 106, k: '' }, { x: 334, w: 88, k: 'question' }, { x: 428, w: 98, k: 'discussion' },
+  { x: 532, w: 94, k: 'tip' }, { x: 632, w: 110, k: 'announcement' },
+];
+
+export default function ForumScreen({ navigation }: ForumScreenProps) {
+  const [detail, setDetail] = useState(false);
+  const [query, setQuery] = useState('');
+  const [kind, setKind] = useState('');
+  const forum = useForum();
+  const all = useMemo(() => [...forum.userPosts, ...FORUM_POSTS], [forum.userPosts]);
+  const rows = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return all.filter((p) => (!kind || p.tags.some((t) => t.toLowerCase().startsWith(kind))) &&
+      (!q || p.title.toLowerCase().includes(q) || p.body.toLowerCase().includes(q) || p.author.toLowerCase().includes(q))).slice(0, 9);
+  }, [all, query, kind]);
+  if (detail) {
+    return (
+      <View style={{ flex: 1, backgroundColor: COLORS.background }}>
+        <TouchableOpacity onPress={() => setDetail(false)} accessibilityLabel="Back to Forum" style={{ padding: SPACING.md }}>
+          <Text style={{ color: COLORS.cyan, fontSize: FONT_SIZE.md }}>‹ Forum</Text>
+        </TouchableOpacity>
+        <ForumDetail navigation={navigation} />
+      </View>
+    );
+  }
+  const authors = new Set(all.map((p) => p.author)).size;
+  const replies = all.reduce((s, p) => s + forum.replyCountFor(p), 0);
+  return (
+    <DesignCanvas bg={require('../../assets/design/bg-forum.jpg')} designW={800} designH={1600}>
+      <Body navigation={navigation} rows={rows} stats={[all.length, authors, replies]} kind={kind} setKind={setKind}
+        query={query} setQuery={setQuery} open={() => setDetail(true)} isUser={forum.isUserPost} replyCountFor={forum.replyCountFor} />
+    </DesignCanvas>
+  );
+}
+
+function Body({ navigation, rows, stats, kind, setKind, query, setQuery, open, isUser, replyCountFor }: {
+  navigation?: AppNavigation; rows: ForumPost[]; stats: number[]; kind: string; setKind: (k: string) => void;
+  query: string; setQuery: (q: string) => void; open: () => void; isUser: (id: string) => boolean; replyCountFor: (p: ForumPost) => number;
+}) {
+  const { u } = useDesign();
+  return (
+    <>
+      <DesignShell navigation={navigation as never} cfg={SHELL_24 as never} />
+      <Hit x={kx(212)} y={kx(22)} w={kx(40)} h={kx(40)} onPress={() => navigation?.goBack()} label="Back" />
+      {[[283, 'Total Posts'], [416, 'Authors'], [534, 'Replies']].map(([x, l], i) => (
+        <React.Fragment key={String(l)}>
+          <DText x={kx(Number(x))} y={kx(246)} w={kx(70)} size={kx(20)} weight="600">{String(stats[i])}</DText>
+          <DText x={kx(Number(x))} y={kx(268)} w={kx(80)} size={kx(11)} color="#D7E8F7">{String(l)}</DText>
+        </React.Fragment>
+      ))}
+      {KINDS.map((c) => (
+        <React.Fragment key={c.k || 'all'}>
+          {kind === c.k && c.k ? <Box x={kx(c.x)} y={kx(312)} w={kx(c.w)} h={kx(46)} style={{ borderRadius: u(14), borderWidth: 2, borderColor: CYN }} /> : null}
+          <Hit x={kx(c.x)} y={kx(312)} w={kx(c.w)} h={kx(46)} onPress={() => setKind(c.k)} label={`Filter ${c.k || 'all'}`} />
+        </React.Fragment>
+      ))}
+      <Box x={kx(262)} y={kx(372)} w={kx(420)} h={kx(34)}>
+        <TextInput value={query} onChangeText={setQuery} placeholder="Search forum..." placeholderTextColor="#7F9BB8"
+          accessibilityLabel="Search forum" style={{ flex: 1, color: '#fff', fontSize: u(kx(13)) }} />
+      </Box>
+      <Hit x={kx(612)} y={kx(1388)} w={kx(120)} h={kx(40)} onPress={open} label="Create Post" />
+      {rows.length === 0 ? <DText x={kx(300)} y={kx(560)} w={kx(380)} size={kx(15)} color="#BBD3EA">No posts match.</DText> : null}
+      {ROW_CY.map((cy, i) => {
+        const p = rows[i];
+        if (!p) return <Box key={`h${i}`} x={kx(221)} y={kx(cy - 52)} w={kx(522)} h={kx(104)} style={{ backgroundColor: '#04182f' }} />;
+        const sample = !isUser(p.id);
+        const ini = p.author.split(/\s+/).map((w) => w[0]).join('').slice(0, 2).toUpperCase();
+        const body = p.body.length > 96 ? `${p.body.slice(0, 95)}…` : p.body;
+        return (
+          <React.Fragment key={p.id}>
+            <Box x={kx(236)} y={kx(cy - 26)} w={kx(52)} h={kx(52)} style={{ borderRadius: 999, borderWidth: 2, borderColor: CYN, backgroundColor: '#0B3556', alignItems: 'center', justifyContent: 'center' }}>
+              <Text style={{ color: '#fff', fontSize: u(kx(15)), fontWeight: '700' }}>{ini}</Text>
+            </Box>
+            <DText x={kx(305)} y={kx(cy - 38)} w={kx(320)} size={kx(13.5)} weight="700">{p.title.length > 40 ? `${p.title.slice(0, 39)}…` : p.title}</DText>
+            <DText x={kx(305)} y={kx(cy - 18)} w={kx(320)} size={kx(11)} lh={kx(14)} color="#D7E8F7">{body}</DText>
+            <DText x={kx(325)} y={kx(cy + 30)} w={kx(240)} size={kx(10.5)} color="#9FB4CC">{`${p.author} · ${p.timeAgo}`}</DText>
+            {sample ? (
+              <Box x={kx(560)} y={kx(cy + 28)} w={kx(52)} h={kx(16)} style={{ borderRadius: 8, borderWidth: 1, borderColor: 'rgba(255,200,80,0.8)', alignItems: 'center', justifyContent: 'center' }}>
+                <Text style={{ color: '#FFD27A', fontSize: u(kx(9)) }}>Sample</Text>
+              </Box>
+            ) : null}
+            <Box x={kx(650)} y={kx(cy - 48)} w={kx(80)} h={kx(22)} style={{ borderRadius: 11, borderWidth: 1, borderColor: 'rgba(80,170,255,0.7)', backgroundColor: 'rgba(30,110,200,0.35)', alignItems: 'center', justifyContent: 'center' }}>
+              <Text style={{ color: '#EAF4FF', fontSize: u(kx(10)) }}>{(p.tags[0] ?? 'General').slice(0, 14)}</Text>
+            </Box>
+            <DText x={kx(636)} y={kx(cy + 32)} w={kx(96)} size={kx(11)} align="right" color="#EAF4FF">{`💬 ${replyCountFor(p)}  ♥ ${p.likes}`}</DText>
+            <Hit x={kx(222)} y={kx(cy - 50)} w={kx(520)} h={kx(100)} onPress={open} label={`Post ${p.title}`} />
+          </React.Fragment>
+        );
+      })}
+    </>
+  );
+}

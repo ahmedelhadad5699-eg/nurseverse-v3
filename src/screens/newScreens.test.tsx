@@ -21,7 +21,7 @@ import TestRenderer from 'react-test-renderer';
 import DoctorChannelsScreen, { DoctorChannelsDetail } from './DoctorChannelsScreen';
 import CommunityScreen from './CommunityScreen';
 import LibraryScreen from './LibraryScreen';
-import ForumScreen from './ForumScreen';
+import ForumScreen, { ForumDetail } from './ForumScreen';
 import QuizzesScreen from './QuizzesScreen';
 import LessonsScreen from './LessonsScreen';
 import HomeScreen from './HomeScreen';
@@ -119,9 +119,16 @@ describe('New screens render', () => {
 
 describe('CLOSE screens render with their fixes', () => {
   it('ForumScreen shows Top Contributors from real activity', () => {
-    const r = renderWithProviders(<ForumScreen navigation={stubNav} />);
+    const r = renderWithProviders(<ForumDetail navigation={stubNav} />);
     expect(allText(r.root)).toContain('Top Contributors');
     r.unmount();
+    const d = renderWithProviders(<ForumScreen navigation={stubNav} />);
+    const t = allText(d.root).join(' ');
+    expect(t).toMatch(/Sample/);
+    expect(t).not.toMatch(/842|1\.2K/);
+    d.unmount();
+    const r2 = renderWithProviders(<ForumScreen navigation={stubNav} />);
+    r2.unmount();
   });
 
   it('QuizzesScreen shows real states and the Exams/Practice/By Level tabs', () => {
