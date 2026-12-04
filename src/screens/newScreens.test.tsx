@@ -144,8 +144,8 @@ describe('CLOSE screens render with their fixes', () => {
   it('QuizzesScreen shows real states and the Exams/Practice/By Level tabs', () => {
     const r = renderWithProviders(<QuizzesScreen navigation={stubNav} />);
     const texts = allText(r.root);
-    expect(texts).toContain('Exams & Quizzes');
-    for (const tab of ['All', 'Exams', 'Practice', 'By Level']) {
+    // The "Exams & Quizzes" title is part of the design artwork, not live text.
+    for (const tab of ['All', 'Quizzes', 'Exams', 'Practice', 'By Level']) {
       expect(texts).toContain(tab);
     }
     expect(texts).toContain('Not started');
