@@ -20,7 +20,7 @@ import { Text } from 'react-native';
 import TestRenderer from 'react-test-renderer';
 import DoctorChannelsScreen, { DoctorChannelsDetail } from './DoctorChannelsScreen';
 import CommunityScreen from './CommunityScreen';
-import LibraryScreen from './LibraryScreen';
+import LibraryScreen, { LibraryBrowse } from './LibraryScreen';
 import ForumScreen, { ForumDetail } from './ForumScreen';
 import QuizzesScreen from './QuizzesScreen';
 import LessonsScreen from './LessonsScreen';
@@ -93,8 +93,18 @@ describe('New screens render', () => {
     r.unmount();
   });
 
-  it('LibraryScreen: title, 296 real items, featured DKA content', () => {
+  it('LibraryScreen (design): real featured DKA content and no invented ratings or counts', () => {
     const r = renderWithProviders(<LibraryScreen navigation={stubNav} />);
+    const texts = allText(r.root);
+    expect(texts).toContain('Diabetic Ketoacidosis (DKA) — Nursing Care Plan');
+    expect(texts.join(' ')).toMatch(/296 real lessons/);
+    expect(texts.join(' ')).not.toMatch(/4\.8|12\.4K|\(1\.2k\)/);
+    expect(texts).toContain('Care plan');
+    r.unmount();
+  });
+
+  it('LibraryBrowse: title, 296 real items, featured DKA content', () => {
+    const r = renderWithProviders(<LibraryBrowse navigation={stubNav} />);
     const texts = allText(r.root);
     expect(texts).toContain('Library & Resources');
     // Nested <Text> splits "Knowledge Builds Better Nurses" into parts.
