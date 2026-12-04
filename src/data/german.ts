@@ -45,87 +45,87 @@ export const GERMAN_DECKS: FlashcardDeck[] = [
       },
       {
         "id": "de-hosp-05",
-        "front": "der Krankenpfleger",
-        "frontAr": "دير كرانكنبفليجر",
-        "back": "nurse (male). Plural: die Krankenpfleger",
-        "backAr": "الممرض. الجمع: die Krankenpfleger"
-      },
-      {
-        "id": "de-hosp-06",
         "front": "das Medikament",
         "frontAr": "داس ميديكامنت",
         "back": "medication. Plural: die Medikamente",
         "backAr": "الدوا. الجمع: die Medikamente"
       },
       {
-        "id": "de-hosp-07",
+        "id": "de-hosp-06",
         "front": "das Bett",
         "frontAr": "داس بيت",
         "back": "bed. Plural: die Betten",
         "backAr": "السرير. الجمع: die Betten"
       },
       {
-        "id": "de-hosp-08",
+        "id": "de-hosp-07",
         "front": "das Zimmer",
         "frontAr": "داس تسيمر",
         "back": "room. Plural: die Zimmer",
         "backAr": "الأوضة. الجمع: die Zimmer"
       },
       {
-        "id": "de-hosp-09",
+        "id": "de-hosp-08",
         "front": "die Tablette",
         "frontAr": "دي تابليته",
         "back": "tablet, pill. Plural: die Tabletten",
         "backAr": "القرص / الحبّاية. الجمع: die Tabletten"
       },
       {
-        "id": "de-hosp-10",
+        "id": "de-hosp-09",
         "front": "die Spritze",
         "frontAr": "دي شبريتسه",
         "back": "syringe, injection. Plural: die Spritzen",
         "backAr": "السرنجة / الحقنة. الجمع: die Spritzen"
       },
       {
-        "id": "de-hosp-11",
+        "id": "de-hosp-10",
         "front": "das Fieber",
         "frontAr": "داس فيبر",
         "back": "fever",
         "backAr": "السخونية / الحمّى"
       },
       {
-        "id": "de-hosp-12",
+        "id": "de-hosp-11",
         "front": "der Schmerz",
         "frontAr": "دير شميرتس",
         "back": "pain. Plural: die Schmerzen",
         "backAr": "الألم. الجمع: die Schmerzen"
       },
       {
-        "id": "de-hosp-13",
+        "id": "de-hosp-12",
         "front": "der Blutdruck",
         "frontAr": "دير بلوتدروك",
         "back": "blood pressure",
         "backAr": "ضغط الدم"
       },
       {
-        "id": "de-hosp-14",
+        "id": "de-hosp-13",
         "front": "der Termin",
         "frontAr": "دير تيرمين",
         "back": "appointment. Plural: die Termine",
         "backAr": "الميعاد. الجمع: die Termine"
       },
       {
-        "id": "de-hosp-15",
+        "id": "de-hosp-14",
         "front": "die Apotheke",
         "frontAr": "دي آبوتيكه",
         "back": "pharmacy. Plural: die Apotheken",
         "backAr": "الصيدلية. الجمع: die Apotheken"
       },
       {
-        "id": "de-hosp-16",
+        "id": "de-hosp-15",
         "front": "die Hilfe",
         "frontAr": "دي هيلفه",
         "back": "help",
         "backAr": "المساعدة"
+      },
+      {
+        "id": "de-hosp-16",
+        "front": "der Krankenpfleger",
+        "frontAr": "دير كرانكنبفليجر",
+        "back": "nurse (male). Plural: die Krankenpfleger",
+        "backAr": "الممرض. الجمع: die Krankenpfleger"
       }
     ]
   },
