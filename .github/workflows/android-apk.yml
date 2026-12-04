@@ -2,8 +2,10 @@ name: Android APK (debug)
 on:
   workflow_dispatch:
   push:
-    branches: [main]
-    paths: ['.github/workflows/android-apk.yml', 'android/**', 'src/**', 'package.json', 'app.json']
+    tags: ['apk-*']
+concurrency:
+  group: android-apk
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
