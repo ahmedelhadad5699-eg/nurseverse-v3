@@ -1,0 +1,34 @@
+import { parseOAuthReturn } from './oauthReturn';
+
+const REDIRECT = 'nurseverse://oauth';
+
+describe('parseOAuthReturn', () => {
+  it('reads the authorization code from the query string', () => {
+    expect(parseOAuthReturn(`${REDIRECT}?code=abc123`, REDIRECT)).toEqual({ kind: 'code', code: 'abc123' });
+  });
+
+  it('reads tokens from the fragment', () => {
+    expect(
+      parseOAuthReturn(`${REDIRECT}#access_token=at-1&refresh_token=rt-1&expires_in=3600`, REDIRECT),
+    ).toEqual({ kind: 'tokens', accessToken: 'at-1', refreshToken: 'rt-1' });
+  });
+
+  it('decodes percent-encoded values', () => {
+    expect(parseOAuthReturn(`${REDIRECT}?code=a%2Fb%2Bc`, REDIRECT)).toEqual({ kind: 'code', code: 'a/b+c' });
+  });
+
+  it('surfaces a provider error instead of swallowing it', () => {
+    const result = parseOAuthReturn(`${REDIRECT}?error=access_denied&error_description=User%20cancelled`, REDIRECT);
+    expect(result).toEqual({ kind: 'error', message: 'User cancelled' });
+  });
+
+  it('ignores links that are not the OAuth redirect', () => {
+    expect(parseOAuthReturn('nurseverse://other?code=abc', REDIRECT)).toEqual({ kind: 'none' });
+    expect(parseOAuthReturn('', REDIRECT)).toEqual({ kind: 'none' });
+  });
+
+  it('returns none when the redirect carries nothing usable', () => {
+    expect(parseOAuthReturn(REDIRECT, REDIRECT)).toEqual({ kind: 'none' });
+    expect(parseOAuthReturn(`${REDIRECT}#access_token=only`, REDIRECT)).toEqual({ kind: 'none' });
+  });
+});

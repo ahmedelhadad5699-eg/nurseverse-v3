@@ -5,6 +5,8 @@ import type { AuthNavigation } from '../navigation/authRoutes';
 import { COLORS } from '../theme';
 import DesignCanvas, { Box, useDesign } from '../components/DesignCanvas';
 import { useProfileOptional } from '../state/ProfileContext';
+import { isBackendConfigured } from '../backend/config';
+import { socialSignIn, PROVIDER_LABEL, type SocialProvider } from '../backend/socialAuth';
 
 interface SignInScreenProps {
   navigation?: AuthNavigation;
@@ -19,21 +21,56 @@ interface SignInScreenProps {
  * - Sign-in matches the name, email or student ID and the local PIN
  *   stored on this device. Nothing is checked against a server.
  * - "Forgot password?" has no server reset; it explains local recovery.
- * - Facebook / Google rows are disabled with an "Unavailable" pill:
- *   social sign-in needs a server and never pretends to work.
+ * - The Google and Facebook rows run a real OAuth sign-in (the provider's page
+ *   opens in the phone's browser and returns through `nurseverse://oauth`).
+ *   Until the app's OAuth clients exist they keep the "Unavailable" pill and
+ *   tapping one says so plainly instead of pretending to work.
+ * - A social sign-in that has no local profile yet creates one from the name
+ *   and email the provider shared, with the learner role; the role can be
+ *   changed in Settings.
  * - Footer reads "Private · Local only · No cloud".
  */
 const CYAN = '#18E4F4';
 
 function Inner({ navigation }: SignInScreenProps) {
   const { u } = useDesign();
-  const { profile, signIn } = useProfileOptional();
+  const { profile, signIn, createProfile } = useProfileOptional();
   const [identifier, setIdentifier] = useState('');
   const [pin, setPin] = useState('');
   const [showPin, setShowPin] = useState(false);
   const [rememberMe, setRememberMe] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [showForgotHelp, setShowForgotHelp] = useState(false);
+  const [busyProvider, setBusyProvider] = useState<SocialProvider | null>(null);
+  const socialReady = isBackendConfigured();
+
+  const handleSocial = async (provider: SocialProvider) => {
+    if (!socialReady) {
+      setError(
+        `${PROVIDER_LABEL[provider]} sign-in is not live yet. Everything you learn stays on this device.`,
+      );
+      return;
+    }
+    setBusyProvider(provider);
+    setError(null);
+    const result = await socialSignIn(provider);
+    setBusyProvider(null);
+    if (!result.ok) {
+      if (result.reason !== 'cancelled') setError(result.message);
+      return;
+    }
+    if (!profile) {
+      const generatedPin = String(Math.floor(100000 + Math.random() * 900000));
+      createProfile({
+        name: result.name || 'NurseVerse user',
+        email: result.email ?? undefined,
+        role: 'Nursing Student',
+        academic: {},
+        localPin: generatedPin,
+      });
+    }
+    navigation?.navigate('Main');
+  };
 
   const handleSignIn = () => {
     if (!profile) {
@@ -216,30 +253,40 @@ function Inner({ navigation }: SignInScreenProps) {
         </>
       )}
 
-      {/* Social rows (disabled, honest) */}
+      {/* Social rows: real OAuth when configured, honest "Unavailable" until then */}
       {[
-        { y: 1177, label: 'Continue with Facebook', icon: 'logo-facebook' as const, color: '#1877F2' },
-        { y: 1261, label: 'Continue with Google', icon: 'logo-google' as const, color: '#EA4335' },
+        { y: 1177, label: 'Continue with Facebook', icon: 'logo-facebook' as const, color: '#1877F2', provider: 'facebook' as SocialProvider },
+        { y: 1261, label: 'Continue with Google', icon: 'logo-google' as const, color: '#EA4335', provider: 'google' as SocialProvider },
       ].map((row) => (
         <Box key={row.label} x={85} y={row.y} w={560} h={68}>
-          <View style={[fieldStyle, { height: u(68), opacity: 0.85 }]}>
+          <TouchableOpacity
+            onPress={() => handleSocial(row.provider)}
+            disabled={busyProvider !== null}
+            accessibilityRole="button"
+            accessibilityLabel={row.label}
+            style={[fieldStyle, { height: u(68), opacity: busyProvider && busyProvider !== row.provider ? 0.5 : 0.85 }]}
+          >
             <Ionicons name={row.icon} size={u(44)} color={row.color} />
-            <Text style={{ flex: 1, color: '#E8F4FF', fontSize: u(22), marginLeft: u(28) }}>{row.label}</Text>
-            <Text
-              style={{
-                color: COLORS.warning,
-                fontSize: u(15),
-                fontWeight: '700',
-                backgroundColor: COLORS.warningDim,
-                paddingHorizontal: u(14),
-                paddingVertical: u(6),
-                borderRadius: u(20),
-                overflow: 'hidden',
-              }}
-            >
-              Unavailable
+            <Text style={{ flex: 1, color: '#E8F4FF', fontSize: u(22), marginLeft: u(28) }}>
+              {busyProvider === row.provider ? `Opening ${PROVIDER_LABEL[row.provider]}…` : row.label}
             </Text>
-          </View>
+            {socialReady ? null : (
+              <Text
+                style={{
+                  color: COLORS.warning,
+                  fontSize: u(15),
+                  fontWeight: '700',
+                  backgroundColor: COLORS.warningDim,
+                  paddingHorizontal: u(14),
+                  paddingVertical: u(6),
+                  borderRadius: u(20),
+                  overflow: 'hidden',
+                }}
+              >
+                Unavailable
+              </Text>
+            )}
+          </TouchableOpacity>
         </Box>
       ))}
 
