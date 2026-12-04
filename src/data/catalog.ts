@@ -39,10 +39,13 @@ import { LEVEL_06_CONTENT } from './curriculum-content/level-06';
 import { LEVEL_06_QUIZZES } from './curriculum-content/quizzes-level-06';
 import { LEVEL_03_CONTENT } from './curriculum-content/level-03';
 import { LEVEL_03_QUIZZES } from './curriculum-content/level-03';
+import { LEVEL_01_EXT_CONTENT } from './curriculum-content/level-01-ext';
+import { LEVEL_01_EXT_QUIZZES } from './curriculum-content/level-01-ext';
 
 export const ALL_LESSONS = [
   ...LESSONS,
   ...LEVEL_01_CONTENT_WAVE1,
+  ...LEVEL_01_EXT_CONTENT,
   ...LEVEL_07_CONTENT,
   ...LEVEL_08_CONTENT,
   ...LEVEL_09_CONTENT,
@@ -83,6 +86,7 @@ export const ALL_QUIZ_SETS = [
   ...LEVEL_05_QUIZZES,
   ...LEVEL_06_QUIZZES,
   ...LEVEL_03_QUIZZES,
+  ...LEVEL_01_EXT_QUIZZES,
   ...SPECIALTY_TRACKS.flatMap((track) => track.quizSets),
 ];
 
