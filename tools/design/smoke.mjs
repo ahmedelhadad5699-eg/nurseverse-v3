@@ -10,7 +10,9 @@ const only = (process.env.ONLY || '').split(',').filter(Boolean);
 const want = (n) => only.length === 0 || only.includes(n);
 const MAX_BUTTONS = Number(process.env.MAX_BUTTONS || 14);
 const WIDE = process.env.WIDE === '1';
-const SKIP = Number(process.env.SKIP || 0); // slice the button list so a long screen fits in one run
+const SKIP = Number(process.env.SKIP || 0);
+const NAV = /^(Home|Learning Path|Levels & Courses|Exams & Quizzes|Clinical Cases|Simulation Lab|Study Plan|Store|Forum|Doctor Channels|Challenges|Community|Library & Resources|Messages|Notifications|Settings|Profile|Log Out|Search|Clear search|.* tab)$/;
+const CONTENT_ONLY = process.env.CONTENT_ONLY === '1'; // slice the button list so a long screen fits in one run
 
 const IGNORE = [
   'Screen native module has not been linked',
@@ -172,7 +174,8 @@ for (const [n, go] of Object.entries(ROUTES)) {
     console.log(n, 'CRASH ON LOAD', loaded.slice(0, 2));
     continue;
   }
-  const list = (await buttons()).slice(SKIP, SKIP + MAX_BUTTONS);
+  const all = await buttons();
+  const list = (CONTENT_ONLY ? all.filter((b) => !NAV.test(b.label)) : all).slice(SKIP, SKIP + MAX_BUTTONS);
   for (const b of list) {
     if (/^(Home tab|Learn tab|Store tab|Forum tab|More tab)$/.test(b.label)) continue;
     errors = [];
