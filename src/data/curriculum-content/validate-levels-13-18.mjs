@@ -78,8 +78,11 @@ for (const level of LEVELS) {
       fail(`${where}: ${lesson.sections?.length ?? 0} sections (want 4)`);
       continue;
     }
+    if (!nonEmpty(lesson.subtitle) || lesson.subtitle.trim().length <= 10) fail(`${where}: EN subtitle too short`);
+    if (!nonEmpty(lesson.subtitleAr) || lesson.subtitleAr.trim().length <= 10) fail(`${where}: AR subtitle too short`);
     for (const [position, section] of lesson.sections.entries()) {
-      if (!nonEmpty(section.title) || !nonEmpty(section.titleAr)) fail(`${where}: section ${position + 1} title`);
+      if (!nonEmpty(section.title) || section.title.trim().length <= 5) fail(`${where}: section ${position + 1} EN title too short`);
+      if (!nonEmpty(section.titleAr) || section.titleAr.trim().length <= 5) fail(`${where}: section ${position + 1} AR title too short`);
       if (!nonEmpty(section.bodyEn) || section.bodyEn.length < 150) fail(`${where}: section ${position + 1} EN body too short`);
       if (!nonEmpty(section.bodyAr) || section.bodyAr.length < 100) fail(`${where}: section ${position + 1} AR body too short`);
       if (!Array.isArray(section.keyPoints) || section.keyPoints.length !== 3) fail(`${where}: section ${position + 1} key points`);
@@ -111,6 +114,8 @@ for (const level of LEVELS) {
       if (question.correctIndex < 0 || question.correctIndex > 3) fail(`${question.id}: correctIndex ${question.correctIndex}`);
       if (!nonEmpty(question.explanation) || question.explanation.length < 20) fail(`${question.id}: EN explanation`);
       if (!nonEmpty(question.explanationAr) || question.explanationAr.length < 15) fail(`${question.id}: AR explanation`);
+      if (!nonEmpty(question.question) || question.question.trim().length <= 10) fail(`${question.id}: EN stem too short`);
+      if (!nonEmpty(question.questionAr) || question.questionAr.trim().length <= 10) fail(`${question.id}: AR stem too short`);
       positions.add(question.correctIndex);
       levelPositions.add(question.correctIndex);
     }
