@@ -16,7 +16,9 @@ import { LEVEL_07_QUIZZES } from './curriculum-content/quizzes-level-07';
 import { LEVEL_08_CONTENT } from './curriculum-content/level-08';
 import { LEVEL_08_QUIZZES } from './curriculum-content/quizzes-level-08';
 import { LEVEL_09_CONTENT } from './curriculum-content/level-09';
+import { LEVEL_10_CONTENT } from './curriculum-content/level-10';
 import { LEVEL_09_QUIZZES } from './curriculum-content/quizzes-level-09';
+import { LEVEL_10_QUIZZES } from './curriculum-content/quizzes-level-10';
 import { LEVEL_11_CONTENT } from './curriculum-content/level-11';
 import { LEVEL_11_QUIZZES } from './curriculum-content/quizzes-level-11';
 import { LEVEL_12_CONTENT } from './curriculum-content/level-12';
@@ -34,6 +36,7 @@ export const ALL_LESSONS = [
   ...LEVEL_07_CONTENT,
   ...LEVEL_08_CONTENT,
   ...LEVEL_09_CONTENT,
+  ...LEVEL_10_CONTENT,
   ...LEVEL_11_CONTENT,
   ...LEVEL_12_CONTENT,
   ...LEVEL_13_CONTENT,
@@ -51,6 +54,7 @@ export const ALL_QUIZ_SETS = [
   ...LEVEL_07_QUIZZES,
   ...LEVEL_08_QUIZZES,
   ...LEVEL_09_QUIZZES,
+  ...LEVEL_10_QUIZZES,
   ...LEVEL_11_QUIZZES,
   ...LEVEL_12_QUIZZES,
   ...LEVEL_13_QUIZZES,
