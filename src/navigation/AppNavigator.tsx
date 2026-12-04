@@ -254,17 +254,17 @@ export default function AppNavigator({ initialRouteName = 'Main' }: AppNavigator
         <Stack.Screen
           name="Notifications"
           component={resolveScreen('Notifications')}
-          options={{ title: 'Notifications' }}
+          options={{ headerShown: false }}
         />
         <Stack.Screen
           name="ClinicalCases"
           component={resolveScreen('ClinicalCases')}
-          options={{ title: 'Clinical Cases' }}
+          options={{ headerShown: false }}
         />
         <Stack.Screen
           name="SimulationLab"
           component={resolveScreen('SimulationLab')}
-          options={{ title: 'Simulation Lab' }}
+          options={{ headerShown: false }}
         />
         <Stack.Screen
           name="Challenges"

@@ -23,8 +23,10 @@
  *   Notifications: undefined
  */
 
+import PageShell from '../ui/PageShell';
+import { Glass, Pill as PillK, UI } from '../ui/kit2';
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { ScrollView, StyleSheet, Text, TouchableOpacity, View, useWindowDimensions } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, TouchableOpacity, View, useWindowDimensions } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
@@ -194,73 +196,61 @@ export default function NotificationsScreen({ navigation }: NotificationsScreenP
   );
 
   const rows = visible;
-  const filterX = [194, 338, 475, 612];
-  const filterW = [134, 127, 127, 128];
   return (
-    <DesignCanvas bg={require('../../assets/design/bg-notifications.jpg')} designW={800} designH={1600} coordScale={CS}>
-      <AppShell navigation={navigation as never} current="Notifications" layout={NOTIF_LAYOUT} hideTabBar />
-      <Hit x={186} y={22} w={50} h={48} onPress={() => navigation?.goBack?.()} label="Back" />
+    <PageShell
+      title="Notifications"
+      navigation={navigation}
+      current="Notifications"
+    >
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8, paddingBottom: 12 }}>
+        {FILTERS.map((f) => (
+          <Pressable key={f.id} onPress={() => setFilter(f.id)} accessibilityRole="button" accessibilityLabel={f.label}>
+            <PillK on={filter === f.id} label={`${f.label} (${counts[f.id]})`} />
+          </Pressable>
+        ))}
+      </ScrollView>
       {unread > 0 ? (
-        <>
-          <Box x={400} y={31} w={120} h={30} style={{ borderRadius: 15, borderWidth: 1, borderColor: '#19E3F5', alignItems: 'center', justifyContent: 'center' }}>
-            <Text style={{ color: '#19E3F5', fontSize: u(12), fontWeight: '700' }}>Mark all read</Text>
-          </Box>
-          <Hit x={400} y={31} w={120} h={30} onPress={markAllRead} label="Mark all read" />
-          <Box x={722} y={26} w={18} h={18} style={{ borderRadius: 9, backgroundColor: '#E5334B', alignItems: 'center', justifyContent: 'center' }}>
-            <Text style={{ color: '#FFFFFF', fontSize: u(10), fontWeight: '700' }}>{unread > 99 ? '99+' : String(unread)}</Text>
-          </Box>
-        </>
+        <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: 10 }}>
+          <Text style={{ color: UI.muted, fontSize: 12.5 }}>{`${unread} unread`}</Text>
+          <Pressable onPress={markAllRead} accessibilityRole="button" accessibilityLabel="Mark all read"><Text style={{ color: '#19E3F5', fontSize: 13, fontWeight: '800' }}>Mark all read</Text></Pressable>
+        </View>
       ) : null}
-      {FILTERS.map((f, i) => {
-        const on = filter === f.id;
-        return (
-          <React.Fragment key={f.id}>
-            <Box x={filterX[i]} y={91} w={filterW[i]} h={38} style={{ borderRadius: 19, borderWidth: on ? 0 : 1, borderColor: '#1C4F85', backgroundColor: on ? '#19E3F5' : '#06203F', alignItems: 'center', justifyContent: 'center' }}>
-              <Text style={{ color: on ? '#02223A' : '#FFFFFF', fontSize: u(14), fontWeight: on ? '700' : '500' }}>{`${f.label} (${counts[f.id]})`}</Text>
-            </Box>
-            <Hit x={filterX[i]} y={91} w={filterW[i]} h={38} onPress={() => setFilter(f.id)} label={f.label} />
-          </React.Fragment>
-        );
-      })}
-      <Box x={186} y={144} w={560} h={1248}>
-        <ScrollView showsVerticalScrollIndicator={false} nestedScrollEnabled style={{ flex: 1 }}>
-          {rows.length === 0 ? (
-            <View style={[cardStyle(false, u(1)), { height: u(150), marginTop: u(2) }]}>
-              <Text style={{ color: '#FFFFFF', fontSize: u(16), fontWeight: '700', textAlign: 'center' }}>No notifications yet</Text>
-              <Text style={{ color: '#A9C3E0', fontSize: u(13), textAlign: 'center', marginTop: u(8), paddingHorizontal: u(24) }}>
-                Finish a lesson or review cards and reminders will appear here.
-              </Text>
-            </View>
-          ) : (
-            rows.map((n) => {
-              const isRead = readIds.has(n.id);
-              const ks = KIND_STYLE[n.kind];
-              const abs = (x: number, y: number, w: number) => ({ position: 'absolute' as const, left: u(x - 186), top: u(y), width: u(w) });
-              return (
-                <TouchableOpacity key={n.id} activeOpacity={0.8} onPress={() => openNotification(n)} accessibilityRole="button" accessibilityLabel={n.title} style={[cardStyle(!isRead, u(1)), { height: u(83), marginTop: u(2), marginBottom: u(4.2) }]}>
-                  <View style={[abs(200, 14, 54), { height: u(54), borderRadius: 99, backgroundColor: ks.color, alignItems: 'center', justifyContent: 'center' }]}>
-                    <Ionicons name={ks.icon} size={u(28)} color="#FFFFFF" />
-                  </View>
-                  <View style={[abs(274, 12, 400), { flexDirection: 'row', alignItems: 'center' }]}>
-                    <Text numberOfLines={1} style={{ color: '#FFFFFF', fontSize: u(15), fontWeight: '700', flexShrink: 1 }}>{n.title}</Text>
-                    {!isRead ? <View style={{ width: u(7), height: u(7), borderRadius: 99, backgroundColor: '#19B8FF', marginLeft: u(8) }} /> : null}
-                  </View>
-                  <Text numberOfLines={1} style={[abs(274, 36, 420), { color: '#D5E6F8', fontSize: u(12.5) }]}>{n.body}</Text>
-                  <Text numberOfLines={1} style={[abs(274, 55, 420), { color: '#A9C3E0', fontSize: u(12), textAlign: 'left' }]}>{n.bodyAr}</Text>
-                  <Text style={[abs(560, 12, 150), { color: '#A9C3E0', fontSize: u(12), textAlign: 'right' }]}>{notificationDayLabel(n.date, today)}</Text>
-                  <View style={[abs(722, 28, 22), { height: u(24) }]}>
-                    <Ionicons name="chevron-forward" size={u(20)} color="#FFFFFF" />
-                  </View>
-                </TouchableOpacity>
-              );
-            })
-          )}
-          <Text style={{ color: '#7F9BBA', fontSize: u(11), textAlign: 'center', marginTop: u(8), marginBottom: u(10) }}>
-            Generated on this device from your own progress. Nothing here comes from other people or the internet.
+      {rows.length === 0 ? (
+        <Glass style={{ padding: 20, alignItems: 'center' }}>
+          <Text style={{ color: UI.text, fontSize: 16, fontWeight: '800' }}>No notifications yet</Text>
+          <Text style={{ color: UI.muted, fontSize: 13, textAlign: 'center', marginTop: 6 }}>
+            Finish a lesson or review cards and reminders will appear here.
           </Text>
-        </ScrollView>
-      </Box>
-    </DesignCanvas>
+        </Glass>
+      ) : (
+        rows.map((n) => {
+          const isRead = readIds.has(n.id);
+          const ks = KIND_STYLE[n.kind];
+          return (
+            <Pressable key={n.id} onPress={() => openNotification(n)} accessibilityRole="button" accessibilityLabel={n.title} style={{ marginBottom: 10 }}>
+              <Glass style={{ padding: 12, flexDirection: 'row', alignItems: 'center', gap: 12, borderColor: isRead ? undefined : 'rgba(0,229,255,0.45)' }}>
+                <View style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: ks.color, alignItems: 'center', justifyContent: 'center' }}>
+                  <Ionicons name={ks.icon} size={22} color="#FFFFFF" />
+                </View>
+                <View style={{ flex: 1 }}>
+                  <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+                    <Text numberOfLines={1} style={{ color: UI.text, fontSize: 14.5, fontWeight: '800', flexShrink: 1 }}>{n.title}</Text>
+                    {!isRead ? <View style={{ width: 7, height: 7, borderRadius: 4, backgroundColor: '#19B8FF', marginLeft: 8 }} /> : null}
+                  </View>
+                  <Text numberOfLines={2} style={{ color: '#D5E6F8', fontSize: 12.5, marginTop: 2 }}>{n.body}</Text>
+                  <Text numberOfLines={2} style={{ color: UI.muted, fontSize: 12, marginTop: 2 }}>{n.bodyAr}</Text>
+                  <Text style={{ color: UI.muted, fontSize: 11.5, marginTop: 3 }}>{notificationDayLabel(n.date, today)}</Text>
+                </View>
+                <Ionicons name="chevron-forward" size={18} color={UI.muted} />
+              </Glass>
+            </Pressable>
+          );
+        })
+      )}
+      <Text style={{ color: '#7F9BBA', fontSize: 11, textAlign: 'center', marginTop: 8 }}>
+        Generated on this device from your own progress. Nothing here comes from other people or the internet.
+      </Text>
+    </PageShell>
   );
 }
 

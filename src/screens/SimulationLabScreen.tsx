@@ -16,6 +16,7 @@
 // because only 3 simulations exist in real content. No simulation is
 // locked and no minutes are shown, because the sources give no
 // durations; steps are the real step counts.
+import { DetailFrame } from '../ui/PageShell';
 import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import DesignCanvas, { Box, DText, Hit, useDesign } from '../components/DesignCanvas';
@@ -837,7 +838,7 @@ function SimLabDesign({
   );
 }
 
-export default function SimulationLabScreen({ navigation, route }: SimulationLabScreenProps) {
+function SimulationLabScreenDesign({ navigation, route }: SimulationLabScreenProps) {
   const [mode, setMode] = useState<{ kind: 'design' } | { kind: 'runner'; simId: string } | { kind: 'list' }>({
     kind: 'design',
   });
@@ -868,5 +869,14 @@ export default function SimulationLabScreen({ navigation, route }: SimulationLab
         openList={() => setMode({ kind: 'list' })}
       />
     </DesignCanvas>
+  );
+}
+
+
+export default function SimulationLabScreen({ navigation, route }: SimulationLabScreenProps) {
+  return (
+    <DetailFrame title="Simulation Lab" navigation={navigation} current="SimulationLab">
+      <SimulationLabManage navigation={navigation} route={route} />
+    </DetailFrame>
   );
 }

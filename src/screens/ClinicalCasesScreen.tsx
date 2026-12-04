@@ -12,6 +12,7 @@
 // learner's own recorded case attempts — the reference's 48 / 22 / 12
 // / 14 demo counts are NOT copied. No case is locked and no minutes
 // are shown, because the sources give no durations.
+import { DetailFrame } from '../ui/PageShell';
 import React, { useMemo, useState } from 'react';
 import { Image, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
@@ -806,7 +807,7 @@ const THUMB_SRC: Record<string, number> = {
 };
 const clip = (s: string, n: number) => (s.length > n ? `${s.slice(0, n - 1).replace(/[\s(—,:;-]+$/, '')}…` : s);
 
-export default function ClinicalCasesScreen({ navigation, route }: ClinicalCasesScreenProps) {
+function ClinicalCasesScreenDesign({ navigation, route }: ClinicalCasesScreenProps) {
   const [openId, setOpenId] = useState<string | undefined>(route?.params?.caseId);
   if (openId) {
     return (
@@ -930,5 +931,14 @@ function CasesBody({ navigation, open }: { navigation?: Nav; open: (id: string) 
         {shown === 0 ? `Showing 0 of ${CLINICAL_CASES.length}` : `Showing 1 - ${shown} of ${CLINICAL_CASES.length}`}
       </DText>
     </>
+  );
+}
+
+
+export default function ClinicalCasesScreen({ navigation, route }: ClinicalCasesScreenProps) {
+  return (
+    <DetailFrame title="Clinical Cases" navigation={navigation} current="ClinicalCases">
+      <ClinicalCasesFlow navigation={navigation} route={route} />
+    </DetailFrame>
   );
 }
