@@ -31,7 +31,8 @@ const browser = await puppeteer.launch({
 });
 const page = await browser.newPage();
 await page.setViewport({ width: 480, height: 1100, deviceScaleFactor: 1 });
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const SCALE = Number(process.env.SLEEP_SCALE || 1);
+const sleep = (ms) => new Promise((r) => setTimeout(r, Math.round(ms * SCALE)));
 
 let errors = [];
 page.on('pageerror', (e) => errors.push(`pageerror: ${e.message}`));
