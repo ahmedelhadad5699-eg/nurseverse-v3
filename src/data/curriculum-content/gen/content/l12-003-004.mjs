@@ -27,8 +27,8 @@ s: [
 ],
 q: [
 ["e","The mental status examination is:","فحص الحالة الذهنية هو:",["A structured observed description at this moment","A personality test","A diagnosis","A blood test"],0,"It describes current state, not diagnosis.","يصف الحالة الحالية لا التشخيص."],
-["e","Mood is:","المزاج هو:",["The patient's own report of feeling","The observed expression","A delusion","A memory test"],0,"Mood is subjective and self reported.","المزاج ذاتي ويُبلّغ عنه المريض."],
-["e","Affect is:","الوجدان هو:",["The observed emotional expression","The patient's words only","A thought disorder","Insight"],0,"Affect is what the nurse observes.","الوجدان ما تلاحظه الممرضة."],
+["e","Mood in the mental state examination refers to:","المزاج في فحص الحالة النفسية يعني:",["The patient's own report of feeling","The observed expression","A delusion","A memory test"],0,"Mood is subjective and self reported.","المزاج ذاتي ويُبلّغ عنه المريض."],
+["e","Affect in the mental state examination refers to:","الوجدان في فحص الحالة النفسية يعني:",["The observed emotional expression","The patient's words only","A thought disorder","Insight"],0,"Affect is what the nurse observes.","الوجدان ما تلاحظه الممرضة."],
 ["m","Which is a disorder of thought form?","أي مما يلي اضطراب في شكل التفكير؟",["Flight of ideas","A delusion of guilt","An obsession","A hallucination"],0,"Form concerns how thought flows.","الشكل يخص تدفق التفكير."],
 ["m","Which is a disorder of thought content?","أي مما يلي اضطراب في محتوى التفكير؟",["A delusion of persecution","Thought blocking","Loosening of associations","Pressured speech"],0,"Content concerns what is thought.","المحتوى يخص ما يُفكر فيه."],
 ["m","Insight refers to:","يشير الاستبصار إلى:",["Awareness of illness and need for treatment","Intelligence","Memory","Orientation"],0,"It predicts engagement with treatment.","يتنبأ بالمشاركة في العلاج."],

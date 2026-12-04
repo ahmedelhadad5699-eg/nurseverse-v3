@@ -388,8 +388,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L12-003-02",
-        question: "Mood is:",
-        questionAr: "المزاج هو:",
+        question: "Mood in the mental state examination refers to:",
+        questionAr: "المزاج في فحص الحالة النفسية يعني:",
         options: [
           "The patient's own report of feeling",
           "The observed expression",
@@ -402,8 +402,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L12-003-03",
-        question: "Affect is:",
-        questionAr: "الوجدان هو:",
+        question: "Affect in the mental state examination refers to:",
+        questionAr: "الوجدان في فحص الحالة النفسية يعني:",
         options: [
           "The patient's words only",
           "The observed emotional expression",
@@ -1848,8 +1848,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L12-011-04",
-        question: "A safety plan should include:",
-        questionAr: "خطة الأمان يجب أن تشمل:",
+        question: "Which element belongs in a written safety plan?",
+        questionAr: "أي عنصر ينتمي إلى خطة أمان مكتوبة؟",
         options: [
           "Only a phone number",
           "A promise never to try again",
@@ -5607,8 +5607,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L12-032-04",
-        question: "Which nursing approach is correct?",
-        questionAr: "أي أسلوب تمريضي صحيح؟",
+        question: "Which nursing response suits a person with medically unexplained symptoms?",
+        questionAr: "أي استجابة تمريضية تناسب شخصاً بأعراض غير مفسرة طبياً؟",
         options: [
           "Repeat tests for reassurance",
           "Say nothing is wrong",
@@ -5758,8 +5758,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L12-033-02",
-        question: "Capacity is:",
-        questionAr: "الأهلية:",
+        question: "Capacity in a clinical setting means:",
+        questionAr: "الأهلية في السياق الإكلينيكي تعني:",
         options: [
           "The same for every decision",
           "Removed by any diagnosis",
@@ -6077,8 +6077,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L12-034-12",
-        question: "After a restraint episode the team should:",
-        questionAr: "بعد واقعة تقييد على الفريق:",
+        question: "What should follow every episode of restrictive practice?",
+        questionAr: "ما الذي يجب أن يتبع كل واقعة ممارسة تقييدية؟",
         options: [
           "Avoid discussing it",
           "Debrief the patient and staff and review what could prevent recurrence",
@@ -6365,8 +6365,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L12-036-07",
-        question: "Antipsychotics in older people with dementia:",
-        questionAr: "مضادات الذهان في مسني الخرف:",
+        question: "Prescribing antipsychotics to an older person with dementia:",
+        questionAr: "وصف مضادات الذهان لمسن مصاب بالخرف:",
         options: [
           "Are first line long term",
           "Are risk free",
@@ -7067,8 +7067,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L12-040-06",
-        question: "Capacity is:",
-        questionAr: "الأهلية:",
+        question: "In law, a person's capacity to decide:",
+        questionAr: "في القانون، أهلية الشخص للقرار:",
         options: [
           "The same for all decisions",
           "Decision specific",

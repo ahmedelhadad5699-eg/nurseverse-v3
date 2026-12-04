@@ -27,7 +27,7 @@ s: [
 ],
 q: [
 ["e","Valid consent requires:","تتطلب الموافقة الصحيحة:",["Information, capacity and voluntariness","A signature only","Family agreement","A doctor's decision"],0,"All three elements are needed.","العناصر الثلاثة مطلوبة."],
-["e","Capacity is:","الأهلية:",["Decision specific and can fluctuate","The same for every decision","Removed by any diagnosis","Permanent"],0,"Capacity is assessed separately for each decision.","تُقيّم الأهلية بشكل منفصل لكل قرار."],
+["e","Capacity in a clinical setting means:","الأهلية في السياق الإكلينيكي تعني:",["Decision specific and can fluctuate","The same for every decision","Removed by any diagnosis","Permanent"],0,"Capacity is assessed separately for each decision.","تُقيّم الأهلية بشكل منفصل لكل قرار."],
 ["e","Confidentiality may be broken when:","يجوز كسر السرية عندما:",["There is serious risk to life or a legal duty such as child protection","A relative asks","A colleague is curious","The patient is quiet"],0,"Clear limits are defined by law and risk.","الحدود يحددها القانون والخطر."],
 ["m","A patient with schizophrenia refuses a blood test. The nurse should:","مريض فصام يرفض تحليلاً. على الممرضة:",["Assess capacity and respect a capable refusal","Take it anyway","Ask the family to force it","Threaten him"],0,"Diagnosis does not remove capacity.","التشخيص لا يلغي الأهلية."],
 ["m","Which principle supports honouring a refusal?","أي مبدأ يدعم احترام الرفض؟",["Autonomy","Beneficence","Justice","Non-maleficence"],0,"Autonomy respects the person's choice.","الاستقلالية تحترم اختيار الشخص."],
@@ -78,7 +78,7 @@ q: [
 ["m","Which reduces restrictive practice most?","أي مما يلي يقلل الممارسة التقييدية أكثر؟",["Prevention training with trigger awareness","More restraint rooms","Fewer staff","Longer detentions"],0,"Prevention training reduces incidents.","تدريب الوقاية يقلل الحوادث."],
 ["h","A detained patient asks why he cannot leave. The nurse should:","محتجز يسأل لماذا لا يستطيع المغادرة. على الممرضة:",["Explain the legal reason in plain words and give written information","Say it is hospital policy","Refuse to answer","Tell him to ask the police"],0,"Explaining the legal reason is part of the person's rights.","شرح السبب القانوني جزء من حقوق المريض."],
 ["h","A colleague suggests restraining a patient because the ward is short staffed. The nurse should:","زميل يقترح تقييد مريض لنقص الطاقم. على الممرضة:",["Refuse and escalate, because restraint is only for immediate danger","Agree to help the team","Restrain briefly","Document it as safety"],0,"Staffing is never a justification.","نقص الطاقم ليس مبرراً."],
-["h","After a restraint episode the team should:","بعد واقعة تقييد على الفريق:",["Debrief the patient and staff and review what could prevent recurrence","Avoid discussing it","Blame the patient","Delete the record"],0,"Review prevents repetition.","المراجعة تمنع التكرار."]
+["h","What should follow every episode of restrictive practice?","ما الذي يجب أن يتبع كل واقعة ممارسة تقييدية؟",["Debrief the patient and staff and review what could prevent recurrence","Avoid discussing it","Blame the patient","Delete the record"],0,"Review prevents repetition.","المراجعة تمنع التكرار."]
 ]
 }
 ];
