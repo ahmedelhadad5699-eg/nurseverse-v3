@@ -147,12 +147,20 @@ export default function AppShell({ navigation, current, hideTabBar = false, layo
   }, [navigation, hideTabBar]);
 
   const L = layout;
-  const badge = (y: number) =>
-    unread > 0 ? (
-      <Box x={L.badgeX} y={y - L.badgeSize / 2} w={L.badgeSize} h={L.badgeSize} style={{ borderRadius: 999, backgroundColor: '#1565E8', alignItems: 'center', justifyContent: 'center' }}>
-        <Text style={{ color: '#FFFFFF', fontSize: u(L.badgeFont), fontWeight: '700' }}>{unread > 99 ? '99+' : String(unread)}</Text>
+  // The app has one real unread count, so it is drawn once - on the
+  // Notifications row (the last badge position) - not on both rows. Wider
+  // counts grow into a pill centred on the design's circle.
+  const badge = (y: number) => {
+    if (unread <= 0) return null;
+    const label = unread > 99 ? '99+' : String(unread);
+    const w = Math.max(L.badgeSize, L.badgeFont * (0.9 + 0.62 * label.length) + 6);
+    const cx = L.badgeX + L.badgeSize / 2;
+    return (
+      <Box x={cx - w / 2} y={y - L.badgeSize / 2} w={w} h={L.badgeSize} style={{ borderRadius: 999, backgroundColor: '#1565E8', alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ color: '#FFFFFF', fontSize: u(L.badgeFont), fontWeight: '700' }}>{label}</Text>
       </Box>
-    ) : null;
+    );
+  };
   const name = profile?.name ?? 'Guest';
   const role = profile?.role ?? 'Local profile';
   return (
@@ -160,9 +168,7 @@ export default function AppShell({ navigation, current, hideTabBar = false, layo
       {L.items.map((it) => (
         <Hit key={it.label} x={0} y={it.y - 22} w={L.itemW} h={44} onPress={() => go(navigation, ITEM_TARGETS[it.label], current)} label={it.label} />
       ))}
-      {L.badges.map((b) => (
-        <React.Fragment key={b.y}>{badge(b.y)}</React.Fragment>
-      ))}
+      {badge(L.badges[L.badges.length - 1].y)}
       <Box x={L.initials.x} y={L.initials.y} w={L.initials.w} h={L.initials.h} style={{ alignItems: 'center', justifyContent: 'center' }}>
         <Text style={{ color: '#FFFFFF', fontSize: u(L.initials.size), fontWeight: '700' }}>{initials(name)}</Text>
       </Box>

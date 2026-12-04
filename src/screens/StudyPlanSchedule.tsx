@@ -117,18 +117,23 @@ function Shell({ navigation }: { navigation?: StudyPlanScheduleProps['navigation
     return () => parent?.setOptions?.({ tabBarStyle: undefined });
   }, [navigation]);
   const name = profile?.name ?? 'Guest';
-  const badge = (y: number) =>
-    unread > 0 ? (
-      <Box x={190} y={y - 16} w={32} h={32} style={{ borderRadius: 999, backgroundColor: '#1565E8', alignItems: 'center', justifyContent: 'center' }}>
-        <Text style={{ color: '#fff', fontSize: u(15), fontWeight: '700' }}>{unread > 99 ? '99+' : String(unread)}</Text>
+  // One real unread count: drawn once, on the Notifications row, growing into
+  // a pill for two or three digits.
+  const badge = (y: number) => {
+    if (unread <= 0) return null;
+    const label = unread > 99 ? '99+' : String(unread);
+    const w = Math.max(32, 15 * (0.9 + 0.62 * label.length) + 6);
+    return (
+      <Box x={206 - w / 2} y={y - 16} w={w} h={32} style={{ borderRadius: 999, backgroundColor: '#1565E8', alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ color: '#fff', fontSize: u(15), fontWeight: '700' }}>{label}</Text>
       </Box>
-    ) : null;
+    );
+  };
   return (
     <>
       {SIDE.map((it) => (
         <Hit key={it.y} x={0} y={it.y - 26} w={230} h={52} onPress={() => go(it)} label={it.stack ?? it.tab ?? ''} />
       ))}
-      {badge(892)}
       {badge(953)}
       <Box x={36} y={1238} w={30} h={26} style={{ alignItems: 'center', justifyContent: 'center' }}>
         <Text style={{ color: '#fff', fontSize: u(15), fontWeight: '700' }}>{initials(name)}</Text>
