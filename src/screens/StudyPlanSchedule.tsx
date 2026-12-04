@@ -213,7 +213,7 @@ function Inner(p: StudyPlanScheduleProps) {
       <DText x={ox(311)} y={1376} size={17} weight="600">Today&apos;s Progress</DText>
       {/* Weekly Study Schedule link */}
       <Box x={ox(740)} y={462} w={124}>
-        <TouchableOpacity onPress={p.onWeekView} accessibilityLabel="Week view" style={{ flexDirection: 'row', justifyContent: 'flex-end', alignItems: 'center' }}>
+        <TouchableOpacity accessibilityRole="button" onPress={p.onWeekView} accessibilityLabel="Week view" style={{ flexDirection: 'row', justifyContent: 'flex-end', alignItems: 'center' }}>
           <Text style={{ color: CYAN, fontSize: u(14), fontWeight: '500' }}>Week view </Text>
           <Ionicons name="arrow-forward" size={u(16)} color={CYAN} />
         </TouchableOpacity>
@@ -286,7 +286,7 @@ function Inner(p: StudyPlanScheduleProps) {
         return (
           <React.Fragment key={t.id}>
             <Box x={ox(265)} y={top} w={604} h={60}>
-              <TouchableOpacity style={[{ flex: 1 }, card]} onPress={() => p.onOpenTask(t)} accessibilityLabel={t.title} />
+              <TouchableOpacity accessibilityRole="button" style={[{ flex: 1 }, card]} onPress={() => p.onOpenTask(t)} accessibilityLabel={t.title} />
             </Box>
             <Box x={ox(280)} y={top + 8} w={44} h={44} style={{ borderRadius: u(22), borderWidth: Math.max(1, u(2)), borderColor: CYAN, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(8,60,90,0.6)' }}>
               <Ionicons name={KIND_ICON[t.kind]} size={u(24)} color={CYAN} />
@@ -318,7 +318,7 @@ function Inner(p: StudyPlanScheduleProps) {
         return (
           <React.Fragment key={t.id}>
             <Box x={ox(265)} y={top} w={604} h={77}>
-              <TouchableOpacity style={[{ flex: 1 }, card]} onPress={() => p.onOpenTask(t)} accessibilityLabel={t.title} />
+              <TouchableOpacity accessibilityRole="button" style={[{ flex: 1 }, card]} onPress={() => p.onOpenTask(t)} accessibilityLabel={t.title} />
             </Box>
             <Box x={ox(268)} y={top + 3} w={132} h={72} style={{ borderRadius: u(10), overflow: 'hidden' }}>
               <Image source={THUMB[t.kind]} style={{ width: u(132), height: u(72) }} resizeMode="cover" />

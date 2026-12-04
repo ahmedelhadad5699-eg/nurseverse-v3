@@ -137,7 +137,7 @@ function Inner(p: StudyPlanScheduleProps) {
 
       {/* weekly schedule */}
       <DText x={243} y={492} size={14.5} weight="700">Weekly Study Schedule</DText>
-      <TouchableOpacity onPress={p.onWeekView} hitSlop={8} style={{ position: 'absolute', left: u(596), top: u(490) }}>
+      <TouchableOpacity accessibilityRole="button" onPress={p.onWeekView} hitSlop={8} style={{ position: 'absolute', left: u(596), top: u(490) }}>
         <Text style={{ color: CYAN, fontSize: u(9.5), fontWeight: '600' }}>Week view →</Text>
       </TouchableOpacity>
 
@@ -208,7 +208,7 @@ function Inner(p: StudyPlanScheduleProps) {
             <DText x={329} y={top + 50} size={9} color={MUTED}>
               {`${t.date === p.selectedDay.date ? 'Today' : 'Scheduled'} • ${t.durationMin} min`}
             </DText>
-            <TouchableOpacity onPress={() => p.onOpenTask(t)} style={{ position: 'absolute', left: u(592), top: u(top + 19), width: u(91) }}>
+            <TouchableOpacity accessibilityRole="button" onPress={() => p.onOpenTask(t)} style={{ position: 'absolute', left: u(592), top: u(top + 19), width: u(91) }}>
               <Pill x={0} y={0} w={91} h={28} label={`▶ ${action}`} bg={t.kind === 'quiz' ? '#7B5BD6' : CYAN} color={t.kind === 'quiz' ? '#FFFFFF' : '#04222B'} />
             </TouchableOpacity>
           </React.Fragment>
@@ -296,8 +296,8 @@ function Inner(p: StudyPlanScheduleProps) {
       <DText x={68} y={1159} w={90} size={8} color={MUTED}>{role}</DText>
 
       {/* back / bell hits over the artwork icons */}
-      <TouchableOpacity onPress={p.onBack} style={{ position: 'absolute', left: u(196), top: u(126), width: u(34), height: u(34) }} />
-      <TouchableOpacity onPress={p.onBell} style={{ position: 'absolute', left: u(636), top: u(128), width: u(46), height: u(34) }} />
+      <TouchableOpacity accessibilityRole="button" onPress={p.onBack} style={{ position: 'absolute', left: u(196), top: u(126), width: u(34), height: u(34) }} />
+      <TouchableOpacity accessibilityRole="button" onPress={p.onBell} style={{ position: 'absolute', left: u(636), top: u(128), width: u(46), height: u(34) }} />
     </>
   );
 }
