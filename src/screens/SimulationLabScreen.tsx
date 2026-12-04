@@ -18,6 +18,10 @@
 // durations; steps are the real step counts.
 import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import DesignCanvas, { Box, DText, Hit, useDesign } from '../components/DesignCanvas';
+import DesignRing from '../components/DesignRing';
+import DesignShell from '../components/DesignShell';
+import { useShellCounts } from '../state/useShellCounts';
 import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
 import Card from '../components/Card';
 import EmptyState from '../components/EmptyState';
@@ -49,7 +53,7 @@ type SimulationLabScreenProps = {
 const LETTERS = ['A', 'B', 'C', 'D'];
 const PASS_MARK = 70;
 
-export default function SimulationLabScreen({ navigation, route }: SimulationLabScreenProps) {
+export function SimulationLabManage({ navigation, route, onExitSim }: SimulationLabScreenProps & { onExitSim?: () => void }) {
   const { quizAttempts, recordQuizAttempt } = useProgressOptional();
   const [activeSimId, setActiveSimId] = useState<string | undefined>(route?.params?.simId);
   const [categoryFilter, setCategoryFilter] = useState<string>('All');
@@ -99,6 +103,7 @@ export default function SimulationLabScreen({ navigation, route }: SimulationLab
   const closeSim = () => {
     setActiveSimId(undefined);
     setFinished(false);
+    onExitSim?.();
   };
 
   const optionState = (optionIndex: number): QuizOptionState => {
@@ -697,3 +702,171 @@ const styles = StyleSheet.create({
     marginTop: SPACING.md,
   },
 });
+
+// ---------------------------------------------------------------------------
+// Design view (design_12, 800 x 1600). Art, icons, thumbnails, the hero copy
+// and the skills illustration are the owner's artwork. Every value drawn over
+// it is real: the three simulations in src/data/simulations.ts, the learner's
+// own recorded runs (Completed / In Progress / per-category counts / ring),
+// and the real step counts. Nothing is locked and no duration is shown,
+// because the sources have neither. The design's two extra rows (Pediatric
+// Respiratory Failure, Stroke Assessment) have no real content, so that space
+// carries one honest note instead of invented scenarios.
+// ---------------------------------------------------------------------------
+const SHELL_12 = {
+  items: [231, 291, 350, 408, 466, 525, 596, 654, 713, 771, 830, 889, 947, 1006, 1064, 1123].map((y, i) => ({
+    y,
+    ...([{ tab: 'Home' }, { tab: 'Learn' }, { stack: 'Specialties' }, { tab: 'Quizzes' }, { stack: 'ClinicalCases' },
+      { stack: 'SimulationLab' }, { stack: 'StudyPlan' }, { stack: 'Store' }, { stack: 'Forum' }, { stack: 'DoctorChannels' },
+      { stack: 'Challenges' }, { stack: 'Community' }, { stack: 'Library' }, { stack: 'Messages' },
+      { stack: 'Notifications' }, { stack: 'Settings' }][i] as object),
+  })),
+  tabs: [
+    { x: 294, tab: 'Home', label: 'Home' }, { x: 406, tab: 'Learn', label: 'Learn' },
+    { x: 513, stack: 'Store', label: 'Store' }, { x: 621, stack: 'Forum', label: 'Forum' },
+    { x: 733, tab: 'More', label: 'More' },
+  ],
+  sidebarW: 214, itemH: 52, badgeX: 188, badgeYs: [1006, 1064], badgeR: 12,
+  user: { nameX: 88, nameY: 1312, roleY: 1331, avatarX: 49, avatarY: 1325, w: 105, cardY: 1297, cardH: 50, size: 13 },
+  logoutY: 1388, tabY: 1478, tabH: 84, current: 'SimulationLab',
+};
+const ROWS_12 = [640, 772, 904, 1036, 1168];
+const STAT_X = [304, 448, 586, 718];
+const CAT_X = [245, 371, 475, 585, 685];
+const CAT_W = [108, 92, 92, 88, 110];
+const clip12 = (t: string, n: number) => (t.length > n ? `${t.slice(0, n - 1).replace(/[\s(—,:;-]+$/, '')}…` : t);
+
+function SimLabDesign({
+  navigation,
+  openSim,
+  openList,
+}: {
+  navigation?: Nav;
+  openSim: (simId: string) => void;
+  openList: () => void;
+}) {
+  const { u } = useDesign();
+  const { unread } = useShellCounts();
+  const { quizAttempts, quizBestScores } = useProgressOptional();
+  const bestOf = (simId: string) => quizBestScores[simulationSetId(simId)] ?? 0;
+  const tried = (simId: string) => quizAttempts[simulationSetId(simId)] !== undefined;
+  const passed = (simId: string) => tried(simId) && bestOf(simId) >= PASS_MARK;
+  const total = SIMULATIONS.length;
+  const completed = SIMULATIONS.filter((s) => passed(s.id)).length;
+  const inProgress = SIMULATIONS.filter((s) => tried(s.id) && !passed(s.id)).length;
+  const pct = total === 0 ? 0 : Math.round((completed / total) * 100);
+  const cats = SIMULATION_CATEGORIES.map((c) => {
+    const inCat = SIMULATIONS.filter((s) => s.category === c.name);
+    return { name: c.name, n: inCat.length, done: inCat.filter((s) => passed(s.id)).length };
+  });
+  const stats = [total, completed, inProgress, 0];
+  return (
+    <>
+      <DesignShell navigation={navigation as never} cfg={SHELL_12 as never} />
+      <Hit x={250} y={50} w={44} h={44} onPress={() => navigation?.goBack?.()} label="Back" />
+      <Hit x={616} y={50} w={48} h={44} onPress={openList} label="Browse all simulations" />
+      <Hit x={672} y={50} w={48} h={44} onPress={() => navigation?.navigate?.('Notifications')} label="Notifications" />
+      {unread > 0 ? (
+        <Box x={706} y={54} w={22} h={22} style={{ borderRadius: 99, backgroundColor: '#E5334B', alignItems: 'center', justifyContent: 'center' }}>
+          <Text style={{ color: '#FFFFFF', fontSize: u(11), fontWeight: '700' }}>{unread > 9 ? '9+' : String(unread)}</Text>
+        </Box>
+      ) : null}
+
+      {stats.map((n, i) => (
+        <DText key={i} x={STAT_X[i]} y={304} size={30} weight="800" color="#19E3F5">{String(n)}</DText>
+      ))}
+
+      {cats.map((c, i) => (
+        <React.Fragment key={c.name}>
+          <DText x={CAT_X[i]} y={541} w={CAT_W[i]} size={11.5} color="#19E3F5">
+            {`${c.n} Simulation${c.n === 1 ? '' : 's'}  ›`}
+          </DText>
+          <Hit x={CAT_X[i] - 5} y={462} w={CAT_W[i] + 10} h={112} onPress={openList} label={`${c.name} simulations`} />
+        </React.Fragment>
+      ))}
+      <Hit x={688} y={418} w={110} h={34} onPress={openList} label="View all categories" />
+      <Hit x={688} y={596} w={110} h={34} onPress={openList} label="View all simulations" />
+
+      {SIMULATIONS.slice(0, 3).map((sim, i) => {
+        const t = ROWS_12[i];
+        const best = bestOf(sim.id);
+        const label = passed(sim.id) ? 'Review' : tried(sim.id) ? 'Continue' : 'Start';
+        return (
+          <React.Fragment key={sim.id}>
+            <DText x={330} y={t + 12} w={336} size={15} weight="700">{clip12(sim.title, 34)}</DText>
+            <Box x={330} y={t + 34} w={78} h={19} style={{ borderRadius: 99, borderWidth: 1, borderColor: '#2E78C8', backgroundColor: '#0B2C59', alignItems: 'center', justifyContent: 'center' }}>
+              <Text style={{ color: '#CFE6FF', fontSize: u(10.5) }}>{sim.category}</Text>
+            </Box>
+            <DText x={330} y={t + 58} w={340} size={12} color="#C4D9EE" lh={16}>{clip12(sim.description, 62)}</DText>
+            <DText x={330} y={t + 92} w={340} size={12} color="#9FC0E0">
+              {`${sim.steps.length} steps  ·  Pass mark ${PASS_MARK}%`}
+            </DText>
+            <Box x={688} y={t + 21} w={78} h={31} style={{ borderRadius: 16, backgroundColor: '#19E3F5', alignItems: 'center', justifyContent: 'center' }}>
+              <Text style={{ color: '#02223A', fontSize: u(12.5), fontWeight: '700' }}>{`${label} →`}</Text>
+            </Box>
+            <Box x={690} y={t + 60} w={58} h={7} style={{ borderRadius: 99, backgroundColor: '#24466F' }}>
+              <View style={{ width: `${Math.min(100, best)}%`, height: '100%', borderRadius: 99, backgroundColor: '#19E3F5' }} />
+            </Box>
+            <DText x={738} y={t + 70} w={36} size={11} color="#C4D9EE" align="right">{`${best}%`}</DText>
+            <Hit x={244} y={t + 2} w={532} h={116} onPress={() => openSim(sim.id)} label={`Open ${sim.title}`} />
+          </React.Fragment>
+        );
+      })}
+
+      <Box x={242} y={1032} w={536} h={258} style={{ borderRadius: 16, backgroundColor: '#061C38', borderWidth: 1, borderColor: '#1B4F86', paddingHorizontal: u(20), justifyContent: 'center' }}>
+        <Text style={{ color: '#FFFFFF', fontSize: u(15), fontWeight: '700' }}>{`${total} simulations are written so far`}</Text>
+        <Text style={{ color: '#A9C3E0', fontSize: u(12), lineHeight: u(17), marginTop: u(8) }}>
+          Each one is a real scenario with real steps and a pass mark of {PASS_MARK}%. The rest of this list fills in as more simulations are written.
+        </Text>
+      </Box>
+      <Hit x={242} y={1032} w={536} h={258} onPress={openList} label="Browse all simulations" />
+
+      <Box x={262} y={1325} w={96} h={96} style={{ alignItems: 'center', justifyContent: 'center' }}>
+        <DesignRing progress={pct / 100} size={u(96)} thickness={u(9)} color="#19E3F5" track="#123C5E">
+          <Text style={{ color: '#FFFFFF', fontSize: u(20), fontWeight: '800' }}>{`${pct}%`}</Text>
+        </DesignRing>
+      </Box>
+      <DText x={256} y={1436} w={108} size={13} color="#C4D9EE" align="center">{`${completed} / ${total}`}</DText>
+      <DText x={256} y={1453} w={108} size={11} color="#9FC0E0" align="center">Completed</DText>
+      {cats.map((c, i) => (
+        <DText key={c.name} x={505} y={1326 + 27 * i} w={62} size={12} color="#C4D9EE" align="right">
+          {`${c.done}/${c.n}`}
+        </DText>
+      ))}
+    </>
+  );
+}
+
+export default function SimulationLabScreen({ navigation, route }: SimulationLabScreenProps) {
+  const [mode, setMode] = useState<{ kind: 'design' } | { kind: 'runner'; simId: string } | { kind: 'list' }>({
+    kind: 'design',
+  });
+  if (mode.kind === 'runner') {
+    return (
+      <SimulationLabManage
+        navigation={navigation}
+        route={{ params: { simId: mode.simId } }}
+        onExitSim={() => setMode({ kind: 'design' })}
+      />
+    );
+  }
+  if (mode.kind === 'list') {
+    return (
+      <View style={{ flex: 1, backgroundColor: COLORS.background }}>
+        <TouchableOpacity onPress={() => setMode({ kind: 'design' })} accessibilityLabel="Back to Simulation Lab" style={{ padding: SPACING.md }}>
+          <Text style={{ color: COLORS.cyan, fontSize: FONT_SIZE.md }}>‹ Simulation Lab</Text>
+        </TouchableOpacity>
+        <SimulationLabManage navigation={navigation} route={route} />
+      </View>
+    );
+  }
+  return (
+    <DesignCanvas bg={require('../../assets/design/bg-simlab.jpg')} designW={800} designH={1600}>
+      <SimLabDesign
+        navigation={navigation}
+        openSim={(simId) => setMode({ kind: 'runner', simId })}
+        openList={() => setMode({ kind: 'list' })}
+      />
+    </DesignCanvas>
+  );
+}
