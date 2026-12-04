@@ -342,6 +342,7 @@ const styles = StyleSheet.create({
 import { TextInput } from 'react-native';
 import DesignCanvas, { Box, DText, Hit, useDesign } from '../components/DesignCanvas';
 import DesignShell from '../components/DesignShell';
+import { DesignList, DesignRow } from '../components/DesignList';
 
 const K = 1.0554;
 const kx = (n: number) => n * K;
@@ -372,7 +373,7 @@ export default function DoctorChannelsScreen({ navigation }: DoctorChannelsScree
   const [filter, setFilter] = useState<ChannelFilter>('All');
   const [detail, setDetail] = useState(false);
   const channels = useMemo(() => buildDoctorChannels(), []);
-  const rows = useMemo(() => filterChannels(channels, query, filter).slice(0, 10), [channels, query, filter]);
+  const rows = useMemo(() => filterChannels(channels, query, filter), [channels, query, filter]);
   if (detail) {
     return (
       <View style={{ flex: 1, backgroundColor: COLORS.background }}>
@@ -421,41 +422,39 @@ function Body({ navigation, rows, filter, setFilter, query, setQuery, open, setD
           style={{ flex: 1, color: '#fff', fontSize: u(kx(13)) }}
         />
       </Box>
-      <DText x={kx(268)} y={kx(369)} w={kx(460)} size={kx(8.5)} color="#7F9BB8">In-app lessons and specialty tracks, not live doctors.</DText>
+      <DesignList x={kx(220)} y={kx(386)} w={kx(524)} h={kx(1054)}>
+        {rows.map((c) => {
+          const ini = c.name.split(/[\s()]+/).filter(Boolean).map((w) => w[0]).join('').slice(0, 2).toUpperCase();
+          const desc = c.description.length > 78 ? `${c.description.slice(0, 77)}…` : c.description;
+          const counts = `${c.lessons.length} lesson${c.lessons.length === 1 ? '' : 's'}${c.quizSets.length ? ` · ${c.quizSets.length} quiz${c.quizSets.length === 1 ? '' : 'zes'}` : ''}${c.deckCount ? ` · ${c.deckCount} deck${c.deckCount === 1 ? '' : 's'}` : ''}`;
+          const kind = c.kind === 'Specialty' ? 'Specialty' : 'Core Level';
+          return (
+            <DesignRow key={c.id} w={kx(524)} h={kx(104)} gap={kx(7)}>
+              <Box x={kx(13)} y={kx(19)} w={kx(66)} h={kx(66)} style={{ borderRadius: 999, borderWidth: 2, borderColor: CYN, backgroundColor: '#0B3556', alignItems: 'center', justifyContent: 'center' }}>
+                <Text style={{ color: '#fff', fontSize: u(kx(18)), fontWeight: '700' }}>{ini}</Text>
+              </Box>
+              <DText x={kx(96)} y={kx(10)} w={kx(300)} size={kx(14)} weight="700">{c.name.length > 34 ? `${c.name.slice(0, 33)}…` : c.name}</DText>
+              <Box x={kx(96)} y={kx(31)} w={kx(88)} h={kx(18)} style={{ borderRadius: 9, backgroundColor: 'rgba(30,110,200,0.45)', borderWidth: 1, borderColor: 'rgba(80,170,255,0.7)', alignItems: 'center', justifyContent: 'center' }}>
+                <Text style={{ color: '#EAF4FF', fontSize: u(kx(10)) }}>{kind}</Text>
+              </Box>
+              <DText x={kx(96)} y={kx(53)} w={kx(300)} size={kx(11)} lh={kx(14)} color="#D7E8F7">{desc}</DText>
+              <DText x={kx(96)} y={kx(83)} w={kx(300)} size={kx(10.5)} color="#9FB4CC">{counts}</DText>
+              <Box x={kx(410)} y={kx(19)} w={kx(84)} h={kx(30)}>
+                <TouchableOpacity onPress={() => open(c)} accessibilityLabel={`Open ${c.name}`} style={{ flex: 1, borderRadius: 99, borderWidth: 2, borderColor: CYN, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(25,230,244,0.12)' }}>
+                  <Text style={{ color: '#fff', fontSize: u(kx(13)), fontWeight: '600' }}>Open ›</Text>
+                </TouchableOpacity>
+              </Box>
+              <Box x={kx(414)} y={kx(58)} w={kx(80)} h={kx(24)} style={{ borderRadius: 12, backgroundColor: 'rgba(30,110,200,0.3)', borderWidth: 1, borderColor: 'rgba(80,170,255,0.6)', alignItems: 'center', justifyContent: 'center' }}>
+                <Text style={{ color: '#EAF4FF', fontSize: u(kx(9.5)) }}>{c.kind === 'Specialty' ? 'Track' : 'Level'}</Text>
+              </Box>
+              <Box x={kx(498)} y={kx(38)} w={kx(20)} h={kx(26)}><Text style={{ color: '#EAF4FF', fontSize: u(kx(20)) }}>›</Text></Box>
+              <Hit x={0} y={0} w={kx(400)} h={kx(104)} onPress={() => open(c)} label={`Channel ${c.name}`} />
+            </DesignRow>
+          );
+        })}
+        <View style={{ height: u(kx(26)) }}><DText x={kx(10)} y={kx(4)} w={kx(500)} size={kx(10)} color="#7F9BB8">In-app lessons and specialty tracks, not live doctors.</DText></View>
+      </DesignList>
       {rows.length === 0 ? <DText x={kx(330)} y={kx(560)} w={kx(300)} size={kx(15)} color="#BBD3EA">No channels match your search.</DText> : null}
-      {rows.length === 0 ? null : null}
-      {ROW_CY.map((cy, i) => {
-        const c = rows[i];
-        if (!c) {
-          return <Box key={`h${i}`} x={kx(220)} y={kx(cy - 52)} w={kx(524)} h={kx(104)} style={{ backgroundColor: '#04182f' }} />;
-        }
-        const ini = c.name.split(/[\s()]+/).filter(Boolean).map((w) => w[0]).join('').slice(0, 2).toUpperCase();
-        const desc = c.description.length > 74 ? `${c.description.slice(0, 73)}…` : c.description;
-        const counts = `${c.lessons.length} lesson${c.lessons.length === 1 ? '' : 's'}${c.quizSets.length ? ` · ${c.quizSets.length} quiz${c.quizSets.length === 1 ? '' : 'zes'}` : ''}${c.deckCount ? ` · ${c.deckCount} deck${c.deckCount === 1 ? '' : 's'}` : ''}`;
-        const kind = c.kind === 'Specialty' ? 'Specialty' : 'Core Level';
-        return (
-          <React.Fragment key={c.id}>
-            <Box x={kx(233)} y={kx(cy - 33)} w={kx(66)} h={kx(66)} style={{ borderRadius: 999, borderWidth: 2, borderColor: CYN, backgroundColor: '#0B3556', alignItems: 'center', justifyContent: 'center' }}>
-              <Text style={{ color: '#fff', fontSize: u(kx(18)), fontWeight: '700' }}>{ini}</Text>
-            </Box>
-            <DText x={kx(316)} y={kx(cy - 42)} w={kx(300)} size={kx(14)} weight="700">{c.name.length > 34 ? `${c.name.slice(0, 33)}…` : c.name}</DText>
-            <Box x={kx(316)} y={kx(cy - 21)} w={kx(88)} h={kx(18)} style={{ borderRadius: 9, backgroundColor: 'rgba(30,110,200,0.45)', borderWidth: 1, borderColor: 'rgba(80,170,255,0.7)', alignItems: 'center', justifyContent: 'center' }}>
-              <Text style={{ color: '#EAF4FF', fontSize: u(kx(10)) }}>{kind}</Text>
-            </Box>
-            <DText x={kx(316)} y={kx(cy - 1)} w={kx(300)} size={kx(11)} lh={kx(14)} color="#D7E8F7">{desc}</DText>
-            <DText x={kx(316)} y={kx(cy + 29)} w={kx(300)} size={kx(10.5)} color="#9FB4CC">{counts}</DText>
-            <Box x={kx(630)} y={kx(cy - 33)} w={kx(84)} h={kx(30)}>
-              <TouchableOpacity onPress={() => open(c)} accessibilityLabel={`Open ${c.name}`} style={{ flex: 1, borderRadius: 99, borderWidth: 2, borderColor: CYN, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(25,230,244,0.12)' }}>
-                <Text style={{ color: '#fff', fontSize: u(kx(13)), fontWeight: '600' }}>Open ›</Text>
-              </TouchableOpacity>
-            </Box>
-            <Box x={kx(634)} y={kx(cy + 6)} w={kx(80)} h={kx(24)} style={{ borderRadius: 12, backgroundColor: 'rgba(30,110,200,0.3)', borderWidth: 1, borderColor: 'rgba(80,170,255,0.6)', alignItems: 'center', justifyContent: 'center' }}>
-              <Text style={{ color: '#EAF4FF', fontSize: u(kx(9.5)) }}>{c.kind === 'Specialty' ? 'Track' : 'Level'}</Text>
-            </Box>
-            <Hit x={kx(222)} y={kx(cy - 48)} w={kx(400)} h={kx(96)} onPress={() => open(c)} label={`Channel ${c.name}`} />
-          </React.Fragment>
-        );
-      })}
     </>
   );
 }

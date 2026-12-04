@@ -61,8 +61,12 @@ export default function DesignShell({ navigation, cfg }: { navigation?: Nav; cfg
             </Box>
           ))
         : null}
-      <Box x={U.avatarX - 16} y={U.avatarY - 12} w={32} h={24} style={{ alignItems: 'center', justifyContent: 'center' }}>
+      <Box x={12} y={U.cardY - 5} w={cfg.sidebarW - 22} h={U.cardH + 10} style={{ borderRadius: u(U.cardH * 0.28), backgroundColor: '#0A2B4C', borderWidth: Math.max(1, u(1.5)), borderColor: 'rgba(70,190,235,0.45)' }} />
+      <Box x={U.avatarX + 6 - U.cardH * 0.4} y={U.avatarY - U.cardH * 0.4} w={U.cardH * 0.8} h={U.cardH * 0.8} style={{ borderRadius: 999, borderWidth: Math.max(1, u(2)), borderColor: '#19E6F4', backgroundColor: '#0B3556', alignItems: 'center', justifyContent: 'center' }}>
         <Text style={{ color: '#fff', fontSize: u(U.size), fontWeight: '700' }}>{initials(name)}</Text>
+      </Box>
+      <Box x={cfg.sidebarW - 38} y={U.cardY + U.cardH / 2 - 12} w={16} h={24} style={{ alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ color: '#EAF4FF', fontSize: u(U.size * 1.5) }}>›</Text>
       </Box>
       <DText x={U.nameX} y={U.nameY} w={U.w} size={U.size} weight="700">{name.length > 13 ? `${name.slice(0, 12)}…` : name}</DText>
       <DText x={U.nameX} y={U.roleY} w={U.w} size={U.size - 2.5} color="#9FC0E0">{profile?.role ?? 'Local profile'}</DText>

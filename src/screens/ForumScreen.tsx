@@ -478,6 +478,7 @@ const styles = StyleSheet.create({
 // ---------------------------------------------------------------------------
 import DesignCanvas, { Box, DText, Hit, useDesign } from '../components/DesignCanvas';
 import DesignShell from '../components/DesignShell';
+import { DesignList, DesignRow } from '../components/DesignList';
 
 const K = 1.0554;
 const kx = (n: number) => n * K;
@@ -512,7 +513,7 @@ export default function ForumScreen({ navigation }: ForumScreenProps) {
   const rows = useMemo(() => {
     const q = query.trim().toLowerCase();
     return all.filter((p) => (!kind || p.tags.some((t) => t.toLowerCase().startsWith(kind))) &&
-      (!q || p.title.toLowerCase().includes(q) || p.body.toLowerCase().includes(q) || p.author.toLowerCase().includes(q))).slice(0, 9);
+      (!q || p.title.toLowerCase().includes(q) || p.body.toLowerCase().includes(q) || p.author.toLowerCase().includes(q)));
   }, [all, query, kind]);
   if (detail) {
     return (
@@ -561,33 +562,34 @@ function Body({ navigation, rows, stats, kind, setKind, query, setQuery, open, i
       </Box>
       <Hit x={kx(612)} y={kx(1388)} w={kx(120)} h={kx(40)} onPress={open} label="Create Post" />
       {rows.length === 0 ? <DText x={kx(300)} y={kx(560)} w={kx(380)} size={kx(15)} color="#BBD3EA">No posts match.</DText> : null}
-      {ROW_CY.map((cy, i) => {
-        const p = rows[i];
-        if (!p) return <Box key={`h${i}`} x={kx(221)} y={kx(cy - 52)} w={kx(522)} h={kx(104)} style={{ backgroundColor: '#04182f' }} />;
-        const sample = !isUser(p.id);
-        const ini = p.author.split(/\s+/).map((w) => w[0]).join('').slice(0, 2).toUpperCase();
-        const body = p.body.length > 96 ? `${p.body.slice(0, 95)}…` : p.body;
-        return (
-          <React.Fragment key={p.id}>
-            <Box x={kx(236)} y={kx(cy - 26)} w={kx(52)} h={kx(52)} style={{ borderRadius: 999, borderWidth: 2, borderColor: CYN, backgroundColor: '#0B3556', alignItems: 'center', justifyContent: 'center' }}>
-              <Text style={{ color: '#fff', fontSize: u(kx(15)), fontWeight: '700' }}>{ini}</Text>
-            </Box>
-            <DText x={kx(305)} y={kx(cy - 38)} w={kx(320)} size={kx(13.5)} weight="700">{p.title.length > 40 ? `${p.title.slice(0, 39)}…` : p.title}</DText>
-            <DText x={kx(305)} y={kx(cy - 18)} w={kx(320)} size={kx(11)} lh={kx(14)} color="#D7E8F7">{body}</DText>
-            <DText x={kx(325)} y={kx(cy + 30)} w={kx(240)} size={kx(10.5)} color="#9FB4CC">{`${p.author} · ${p.timeAgo}`}</DText>
-            {sample ? (
-              <Box x={kx(560)} y={kx(cy + 28)} w={kx(52)} h={kx(16)} style={{ borderRadius: 8, borderWidth: 1, borderColor: 'rgba(255,200,80,0.8)', alignItems: 'center', justifyContent: 'center' }}>
-                <Text style={{ color: '#FFD27A', fontSize: u(kx(9)) }}>Sample</Text>
+      <DesignList x={kx(221)} y={kx(417)} w={kx(522)} h={kx(960)}>
+        {rows.map((p) => {
+          const sample = !isUser(p.id);
+          const ini = p.author.split(/\s+/).map((w) => w[0]).join('').slice(0, 2).toUpperCase();
+          const body = p.body.length > 100 ? `${p.body.slice(0, 99)}…` : p.body;
+          return (
+            <DesignRow key={p.id} w={kx(522)} h={kx(104)} gap={kx(3)}>
+              <Box x={kx(14)} y={kx(26)} w={kx(52)} h={kx(52)} style={{ borderRadius: 999, borderWidth: 2, borderColor: CYN, backgroundColor: '#0B3556', alignItems: 'center', justifyContent: 'center' }}>
+                <Text style={{ color: '#fff', fontSize: u(kx(15)), fontWeight: '700' }}>{ini}</Text>
               </Box>
-            ) : null}
-            <Box x={kx(650)} y={kx(cy - 48)} w={kx(80)} h={kx(22)} style={{ borderRadius: 11, borderWidth: 1, borderColor: 'rgba(80,170,255,0.7)', backgroundColor: 'rgba(30,110,200,0.35)', alignItems: 'center', justifyContent: 'center' }}>
-              <Text style={{ color: '#EAF4FF', fontSize: u(kx(10)) }}>{(p.tags[0] ?? 'General').slice(0, 14)}</Text>
-            </Box>
-            <DText x={kx(636)} y={kx(cy + 32)} w={kx(96)} size={kx(11)} align="right" color="#EAF4FF">{`💬 ${replyCountFor(p)}  ♥ ${p.likes}`}</DText>
-            <Hit x={kx(222)} y={kx(cy - 50)} w={kx(520)} h={kx(100)} onPress={open} label={`Post ${p.title}`} />
-          </React.Fragment>
-        );
-      })}
+              <DText x={kx(82)} y={kx(11)} w={kx(300)} size={kx(13.5)} weight="700">{p.title.length > 33 ? `${p.title.slice(0, 32)}…` : p.title}</DText>
+              <DText x={kx(82)} y={kx(33)} w={kx(318)} size={kx(11)} lh={kx(14)} color="#D7E8F7">{body}</DText>
+              <DText x={kx(82)} y={kx(80)} w={kx(240)} size={kx(10.5)} color="#9FB4CC">{`${p.author} · ${p.timeAgo}`}</DText>
+              {sample ? (
+                <Box x={kx(250)} y={kx(79)} w={kx(52)} h={kx(16)} style={{ borderRadius: 8, borderWidth: 1, borderColor: 'rgba(255,200,80,0.8)', alignItems: 'center', justifyContent: 'center' }}>
+                  <Text style={{ color: '#FFD27A', fontSize: u(kx(9)) }}>Sample</Text>
+                </Box>
+              ) : null}
+              <Box x={kx(396)} y={kx(10)} w={kx(112)} h={kx(22)} style={{ borderRadius: 11, borderWidth: 1, borderColor: 'rgba(80,170,255,0.7)', backgroundColor: 'rgba(30,110,200,0.35)', alignItems: 'center', justifyContent: 'center' }}>
+                <Text style={{ color: '#EAF4FF', fontSize: u(kx(10)) }}>{(p.tags[0] ?? 'General').slice(0, 18)}</Text>
+              </Box>
+              <DText x={kx(396)} y={kx(80)} w={kx(112)} size={kx(11)} align="right" color="#EAF4FF">{`💬 ${replyCountFor(p)}  ♥ ${p.likes}`}</DText>
+              <Box x={kx(486)} y={kx(40)} w={kx(20)} h={kx(26)}><Text style={{ color: '#EAF4FF', fontSize: u(kx(20)) }}>›</Text></Box>
+              <Hit x={0} y={0} w={kx(522)} h={kx(104)} onPress={open} label={`Post ${p.title}`} />
+            </DesignRow>
+          );
+        })}
+      </DesignList>
     </>
   );
 }
