@@ -13,7 +13,7 @@
 // / 14 demo counts are NOT copied. No case is locked and no minutes
 // are shown, because the sources give no durations.
 import React, { useMemo, useState } from 'react';
-import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { Image, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
 import Card from '../components/Card';
 import Chip from '../components/Chip';
@@ -42,6 +42,8 @@ type Nav = {
 type ClinicalCasesScreenProps = {
   navigation?: Nav;
   route?: { params?: { caseId?: string } };
+  /** When set, closing a case returns to the caller (the design list) instead of the built-in list. */
+  onClose?: () => void;
 };
 
 const LETTERS = ['A', 'B', 'C', 'D'];
@@ -54,7 +56,7 @@ function statusOf(
   return { label: attempt.pct >= PASS_MARK ? 'Completed' : 'In Progress', passed: attempt.pct >= PASS_MARK };
 }
 
-export default function ClinicalCasesScreen({ navigation, route }: ClinicalCasesScreenProps) {
+export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesScreenProps) {
   const { quizAttempts, recordQuizAttempt } = useProgressOptional();
   const [activeCaseId, setActiveCaseId] = useState<string | undefined>(route?.params?.caseId);
   const [query, setQuery] = useState('');
@@ -119,6 +121,7 @@ export default function ClinicalCasesScreen({ navigation, route }: ClinicalCases
   const closeCase = () => {
     setActiveCaseId(undefined);
     setFinished(false);
+    onClose?.();
   };
 
   const optionState = (optionIndex: number): QuizOptionState => {
@@ -753,3 +756,179 @@ const styles = StyleSheet.create({
     marginTop: SPACING.md,
   },
 });
+
+// ---------------------------------------------------------------------------
+// Design 08 (Clinical Cases), laid out 1:1 on the owner's artwork. Rows are the
+// app's 6 real cases (title, summary, level, specialty, question count and
+// status all come from the case data and the learner's own attempts); the
+// mockup's 48 / 22 / 12 / 14 counts, its 20-minute durations and its locked
+// cases are not shown because the app has none of them. Thumbnails reuse the
+// owner's art for the matching body system. Tapping a row opens the real
+// case runner (ClinicalCasesFlow).
+// ---------------------------------------------------------------------------
+import { Ionicons } from '@expo/vector-icons';
+import DesignCanvas, { Box, DText, Hit, DInput, useDesign } from '../components/DesignCanvas';
+import DesignShell from '../components/DesignShell';
+import DesignRing from '../components/DesignRing';
+import { useShellCounts } from '../state/useShellCounts';
+
+const K = 1.0554;
+const kx = (n: number) => n * K;
+const TEAL = '#3CCACB';
+const SHELL_08 = {
+  items: [230, 281, 333, 385, 436, 489, 540, 591, 643, 694, 746, 799, 851, 909, 961, 1017].map((y, i) => ({
+    y: Math.round(y * K),
+    ...([{ tab: 'Home' }, { tab: 'Learn' }, { stack: 'Specialties' }, { tab: 'Quizzes' }, { stack: 'ClinicalCases' },
+      { stack: 'SimulationLab' }, { stack: 'StudyPlan' }, { stack: 'Store' }, { stack: 'Forum' }, { stack: 'DoctorChannels' },
+      { stack: 'Challenges' }, { stack: 'Community' }, { stack: 'Library' }, { stack: 'Messages' }, { stack: 'Notifications' },
+      { stack: 'Settings' }][i] as object),
+  })),
+  tabs: [
+    { x: 279, tab: 'Home', label: 'Home' }, { x: 384, tab: 'Learn', label: 'Learn' }, { x: 487, stack: 'Store', label: 'Store' },
+    { x: 587, stack: 'Forum', label: 'Forum' }, { x: 690, tab: 'More', label: 'More' },
+  ].map((t) => ({ ...t, x: Math.round(t.x * K) })),
+  sidebarW: Math.round(218 * K), itemH: 50, badgeX: Math.round(190 * K), badgeYs: [Math.round(909 * K), Math.round(961 * K)], badgeR: 14,
+  user: { nameX: 87, nameY: 1296, roleY: 1319, avatarX: 43, avatarY: 1315, w: 125, cardY: 1287, cardH: 57, size: 13 },
+  logoutY: Math.round(1310 * K), tabY: 1530, tabH: 70, current: 'ClinicalCases',
+};
+const ROW_TOP = [435, 566, 695, 823, 947, 1071];
+const ROW_H = [119, 118, 116, 116, 115, 115];
+const THUMB: Record<string, string> = {
+  dka: 'icu', stemi: 'heart', 'pulmonary-embolism': 'xray', appendicitis: 'surgery', stroke: 'brain', hypoglycemia: 'elder',
+};
+const THUMB_SRC: Record<string, number> = {
+  icu: require('../../assets/design/case-icu.jpg'),
+  heart: require('../../assets/design/case-heart.jpg'),
+  xray: require('../../assets/design/case-xray.jpg'),
+  surgery: require('../../assets/design/case-surgery.jpg'),
+  brain: require('../../assets/design/case-brain.jpg'),
+  elder: require('../../assets/design/case-elder.jpg'),
+};
+const clip = (s: string, n: number) => (s.length > n ? `${s.slice(0, n - 1).replace(/[\s(—,:;-]+$/, '')}…` : s);
+
+export default function ClinicalCasesScreen({ navigation, route }: ClinicalCasesScreenProps) {
+  const [openId, setOpenId] = useState<string | undefined>(route?.params?.caseId);
+  if (openId) {
+    return (
+      <ClinicalCasesFlow
+        navigation={navigation}
+        route={{ params: { caseId: openId } }}
+        onClose={() => setOpenId(undefined)}
+      />
+    );
+  }
+  return (
+    <DesignCanvas bg={require('../../assets/design/bg-cases.jpg')} designW={800} designH={1600}>
+      <CasesBody navigation={navigation} open={setOpenId} />
+    </DesignCanvas>
+  );
+}
+
+function CasesBody({ navigation, open }: { navigation?: Nav; open: (id: string) => void }) {
+  const { u } = useDesign();
+  const { quizAttempts } = useProgressOptional();
+  const { unread } = useShellCounts();
+  const [query, setQuery] = useState('');
+  const [level, setLevel] = useState('All');
+  const [specialty, setSpecialty] = useState('All');
+  const levels = useMemo(
+    () => ['All', ...Array.from(new Set(CLINICAL_CASES.map((c) => c.level).filter((l): l is number => l !== undefined))).sort((a, b) => a - b).map(String)],
+    [],
+  );
+  const specialties = useMemo(() => ['All', ...clinicalCaseSpecialties()], []);
+  const cycle = (list: string[], cur: string) => list[(list.indexOf(cur) + 1) % list.length];
+  const pctOf = (c: ClinicalCase) => quizAttempts[clinicalCaseSetId(c.id)]?.pct;
+  const completed = CLINICAL_CASES.filter((c) => (pctOf(c) ?? -1) >= PASS_MARK).length;
+  const inProgress = CLINICAL_CASES.filter((c) => { const p = pctOf(c); return p !== undefined && p < PASS_MARK; }).length;
+  const rows = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return CLINICAL_CASES.filter((c) =>
+      (level === 'All' || c.level === Number(level)) &&
+      (specialty === 'All' || c.specialty === specialty) &&
+      (!q || c.title.toLowerCase().includes(q) || c.summary.toLowerCase().includes(q) || c.specialty.toLowerCase().includes(q)));
+  }, [query, level, specialty]);
+  const stat = (x: number, n: number) => (
+    <DText x={kx(x)} y={kx(309)} w={kx(60)} size={kx(19)} weight="700" color="#2BE3E8">{String(n)}</DText>
+  );
+  const border = Math.max(1, u(1.4));
+  const shown = rows.length;
+  return (
+    <>
+      <DesignShell navigation={navigation as never} cfg={SHELL_08 as never} />
+      <Hit x={kx(236)} y={kx(55)} w={kx(40)} h={kx(40)} onPress={() => navigation?.goBack?.()} label="Back" />
+      <Hit x={kx(587)} y={kx(55)} w={kx(40)} h={kx(40)} onPress={() => setQuery('')} label="Clear search" />
+      <Hit x={kx(636)} y={kx(55)} w={kx(40)} h={kx(40)} onPress={() => { setLevel('All'); setSpecialty('All'); setQuery(''); }} label="Reset filters" />
+      <Hit x={kx(679)} y={kx(55)} w={kx(40)} h={kx(40)} onPress={() => navigation?.navigate?.('Notifications')} label="Notifications" />
+      {unread > 0 ? (
+        <Box x={kx(701)} y={kx(55)} w={kx(14)} h={kx(14)} style={{ borderRadius: 999, backgroundColor: '#E5383B', alignItems: 'center', justifyContent: 'center' }}>
+          <Text style={{ color: '#fff', fontSize: u(kx(8)), fontWeight: '700' }}>{unread > 9 ? '9+' : String(unread)}</Text>
+        </Box>
+      ) : null}
+      {stat(298, CLINICAL_CASES.length)}
+      {stat(428, completed)}
+      {stat(560, inProgress)}
+      {stat(686, 0)}
+      <Hit x={kx(237)} y={kx(373)} w={kx(78)} h={kx(46)} onPress={() => { setLevel('All'); setSpecialty('All'); setQuery(''); }} label="All cases" />
+      <Hit x={kx(322)} y={kx(373)} w={kx(120)} h={kx(46)} onPress={() => setLevel(cycle(levels, level))} label="By Level" />
+      <DText x={kx(367)} y={kx(388)} w={kx(70)} size={kx(10.8)} weight="500" color="#D7E8F7">{level === 'All' ? 'By Level' : `Level ${level}`}</DText>
+      <Hit x={kx(452)} y={kx(373)} w={kx(140)} h={kx(46)} onPress={() => setSpecialty(cycle(specialties, specialty))} label="By Speciality" />
+      <DText x={kx(497)} y={kx(388)} w={kx(90)} size={kx(10.8)} weight="500" color="#D7E8F7">{specialty === 'All' ? 'By Speciality' : clip(specialty, 12)}</DText>
+      <DInput x={kx(640)} y={kx(386)} w={kx(92)} h={kx(18)} size={kx(11.5)} value={query} onChangeText={setQuery} placeholder="Search cases..." placeholderColor="#2FD6DD" />
+      {shown === 0 ? <DText x={kx(260)} y={kx(560)} w={kx(460)} size={kx(14)} color="#BBD3EA" align="center">No cases match.</DText> : null}
+      {rows.map((c, i) => {
+        const T = ROW_TOP[i];
+        const H = ROW_H[i];
+        const pct = pctOf(c);
+        const done = pct !== undefined && pct >= PASS_MARK;
+        const prog = pct !== undefined && pct < PASS_MARK;
+        const nQ = c.questions.length;
+        const cy = T + H / 2;
+        return (
+          <React.Fragment key={c.id}>
+            <Box x={kx(237)} y={kx(T)} w={kx(503)} h={kx(H)} style={{ borderRadius: u(kx(15)), borderWidth: border, borderColor: 'rgba(40,160,215,0.5)', backgroundColor: 'rgba(2,34,62,0.92)' }} />
+            <Box x={kx(248)} y={kx(T + 11)} w={kx(92)} h={kx(H - 22)} style={{ borderRadius: u(kx(11)), borderWidth: Math.max(1, u(1.6)), borderColor: 'rgba(40,200,230,0.8)', overflow: 'hidden' }}>
+              <Image source={THUMB_SRC[THUMB[c.id] ?? 'icu']} style={{ width: '100%', height: '100%' }} resizeMode="cover" />
+            </Box>
+            <DText x={kx(355)} y={kx(T + 12)} w={kx(250)} size={kx(12.4)} weight="500" color={TEAL}>
+              {c.level !== undefined ? `Level ${c.level}  •  ${clip(c.specialty, 24)}` : clip(c.specialty, 30)}
+            </DText>
+            <DText x={kx(355)} y={kx(T + 32)} w={kx(268)} size={kx(15.6)} weight="700">{clip(c.title, 29)}</DText>
+            <DText x={kx(355)} y={kx(T + 55)} w={kx(268)} size={kx(11.8)} lh={kx(15.5)} color="#C9DAEA">{clip(c.summary, 92)}</DText>
+            <Ionicons name="clipboard-outline" size={u(kx(17))} color="#DDEBFA" style={{ position: 'absolute', left: u(kx(355)), top: u(kx(T + 91)) }} />
+            <DText x={kx(376)} y={kx(T + 93)} w={kx(90)} size={kx(11.8)} color="#DDEBFA">{`${nQ} questions`}</DText>
+            <Ionicons name="document-text-outline" size={u(kx(17))} color="#DDEBFA" style={{ position: 'absolute', left: u(kx(468)), top: u(kx(T + 91)) }} />
+            <DText x={kx(490)} y={kx(T + 93)} w={kx(80)} size={kx(11.8)} color="#DDEBFA">Case Study</DText>
+            {done || prog ? (
+              <>
+                <Box x={kx(630)} y={kx(T + 14)} w={kx(90)} h={kx(25)} style={{ borderRadius: 999, borderWidth: border, borderColor: done ? '#18C982' : '#33B8E8', backgroundColor: done ? 'rgba(20,150,100,0.45)' : 'rgba(10,50,90,0.4)', flexDirection: 'row', alignItems: 'center', justifyContent: 'center' }}>
+                  <Ionicons name={done ? 'checkmark-circle' : 'time-outline'} size={u(kx(15))} color={done ? '#19E6A0' : '#33B8E8'} />
+                  <Text style={{ color: done ? '#E9FFF6' : '#BFE6FF', fontSize: u(kx(11)), fontWeight: '500', marginLeft: u(kx(4)) }}>{done ? 'Completed' : 'In Progress'}</Text>
+                </Box>
+                <Box x={kx(661)} y={kx(T + 45)} w={kx(48)} h={kx(48)}>
+                  <DesignRing progress={(pct ?? 0) / 100} size={u(kx(48))} thickness={u(kx(5))} color={done ? '#19D68A' : '#19D8F2'} track="rgba(70,110,140,0.35)">
+                    <Text style={{ color: '#fff', fontSize: u(kx(13)), fontWeight: '700' }}>{`${pct}%`}</Text>
+                  </DesignRing>
+                </Box>
+                <DText x={kx(620)} y={kx(T + 95)} w={kx(130)} size={kx(10.5)} color={done ? '#19D68A' : '#6FA6C8'} align="center">{done ? 'Your Score' : 'Your Progress'}</DText>
+              </>
+            ) : (
+              <Box x={kx(640)} y={kx(cy - 14)} w={kx(74)} h={kx(28)} style={{ borderRadius: 999, backgroundColor: '#1BDDD5', alignItems: 'center', justifyContent: 'center' }}>
+                <Text style={{ color: '#03223A', fontSize: u(kx(12.5)), fontWeight: '800' }}>Start  →</Text>
+              </Box>
+            )}
+            <Box x={kx(719)} y={kx(cy - 12)} w={kx(14)} h={kx(24)} style={{ alignItems: 'center', justifyContent: 'center' }}>
+              <Text style={{ color: '#2FC4E8', fontSize: u(kx(20)) }}>›</Text>
+            </Box>
+            <Hit x={kx(237)} y={kx(T)} w={kx(503)} h={kx(H)} onPress={() => open(c.id)} label={`Case ${c.title}`} />
+          </React.Fragment>
+        );
+      })}
+      <Box x={kx(340)} y={kx(1409)} w={kx(24)} h={kx(24)} style={{ borderRadius: 999, backgroundColor: '#1BDDD5', alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ color: '#03223A', fontSize: u(kx(12)), fontWeight: '700' }}>1</Text>
+      </Box>
+      <DText x={kx(620)} y={kx(1414)} w={kx(116)} size={kx(10.5)} color="#7FB0D0" align="right">
+        {shown === 0 ? `Showing 0 of ${CLINICAL_CASES.length}` : `Showing 1 - ${shown} of ${CLINICAL_CASES.length}`}
+      </DText>
+    </>
+  );
+}
