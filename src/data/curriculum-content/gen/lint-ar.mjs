@@ -9,7 +9,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const dir = path.join(here, 'content');
 const AR = /[\u0600-\u06FF]/;
-const ALLOW = new Set(['mmhg', 'spo2', 'pqrst', 'braden', 'flacc', 'painad', 'nanda', 'sbar', 'abcd', 'news', 'mews', 'nrs', 'ecg', 'iv', 'ng', 'im']);
+const ALLOW = new Set(['mmhg', 'spo2', 'pqrst', 'braden', 'flacc', 'painad', 'nanda', 'sbar', 'abcd', 'abcde', 'news', 'mews', 'nrs', 'ecg', 'iv', 'ng', 'im', 'ncsbn', 'adpie', 'copd', 'gcs', 'dvt', 'ngt', 'mrna']);
 const prefixes = process.argv.slice(2);
 let hits = 0;
 
