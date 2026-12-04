@@ -2,7 +2,8 @@ import fs from 'fs';
 const J = (s) => JSON.stringify(s);
 const mapPath = process.argv[2];
 const map = JSON.parse(fs.readFileSync(mapPath, 'utf8'));
-const files = fs.readdirSync('content').filter(f => f.startsWith('l10-')).sort();
+const prefix = process.argv[3] || 'l10-';
+const files = fs.readdirSync('content').filter(f => f.startsWith(prefix)).sort();
 let applied = 0, filesChanged = [];
 for (const f of files) {
   const mod = await import('./content/' + f);
