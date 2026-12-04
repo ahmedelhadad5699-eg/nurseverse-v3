@@ -27,6 +27,23 @@ export const COLORS = {
   white: '#FFFFFF',
 } as const;
 
+/** Shell chrome (drawer, header bar) shared by every art screen. */
+export const SHELL = {
+  headerHeight: 52,
+  headerBg: '#04101F',
+  headerBorder: 'rgba(70,190,235,0.3)',
+  drawerBg: '#061A2F',
+  drawerBorder: 'rgba(70,190,235,0.45)',
+  drawerDivider: 'rgba(70,190,235,0.25)',
+  scrim: 'rgba(0,0,0,0.55)',
+  accent: '#19E6F4',
+  accentSoft: 'rgba(25,230,244,0.14)',
+  text: '#E8F4FF',
+  muted: '#9FC0E0',
+  badge: '#1565E8',
+  logout: '#FF8A8A',
+} as const;
+
 export const SPACING = {
   xs: 4,
   sm: 8,

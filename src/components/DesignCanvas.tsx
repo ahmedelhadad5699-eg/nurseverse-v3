@@ -7,7 +7,8 @@ import { Image, ImageSourcePropType, ScrollView, Text, TextInput, TouchableOpaci
  * phone width, so positions, sizes and spacing match the design 1:1.
  * The background is the owner's own artwork with the live UI erased.
  */
-import SideDrawer, { SHELL_LABEL } from './SideDrawer';
+import SideDrawer from './SideDrawer';
+import { SHELL } from '../theme';
 
 interface Ctx {
   k: number;
@@ -26,6 +27,9 @@ export interface ShellRegistration {
   navigation?: { navigate: (name: string, params?: object) => void };
   current?: string;
 }
+const OpenMenuCtx = createContext<() => void>(() => undefined);
+/** Opens the drawer (for the art's own menu icons). */
+export const useOpenMenu = () => useContext(OpenMenuCtx);
 const ShellRegCtx = createContext<(r: ShellRegistration | null) => void>(() => undefined);
 
 /** Screens call this (via AppShell / DesignShell / their own canvas) to turn the drawer on. */
@@ -66,6 +70,7 @@ export default function DesignCanvas({ bg, designW, designH, children, backgroun
   const u = (n: number) => n * k * coordScale;
   const [shell, setShell] = useState<ShellRegistration | null>(null);
   const [open, setOpen] = useState(false);
+  const openMenu = useCallback(() => setOpen(true), []);
   const register = useCallback((r: ShellRegistration | null) => setShell(r), []);
   // Crop the sidebar and zoom the rest so it fills the phone width.
   const crop = shell ? shell.edge * k : 0;
@@ -73,8 +78,9 @@ export default function DesignCanvas({ bg, designW, designH, children, backgroun
   const pageH = designH * k;
   return (
     <ShellRegCtx.Provider value={register}>
+      <OpenMenuCtx.Provider value={openMenu}>
       <DesignCtx.Provider value={{ k: k * coordScale, u }}>
-        <View style={{ flex: 1, backgroundColor: backgroundColor ?? '#03101e', paddingTop: shell ? 52 : 0 }}>
+        <View style={{ flex: 1, backgroundColor: backgroundColor ?? '#03101e', paddingTop: shell ? SHELL.headerHeight : 0 }}>
           <ScrollView
             style={{ flex: 1 }}
             contentContainerStyle={{ alignItems: 'center' }}
@@ -103,9 +109,9 @@ export default function DesignCanvas({ bg, designW, designH, children, backgroun
             <>
               <View
                 style={{
-                  position: 'absolute', top: 0, left: 0, right: 0, height: 52,
+                  position: 'absolute', top: 0, left: 0, right: 0, height: SHELL.headerHeight,
                   flexDirection: 'row', alignItems: 'center',
-                  backgroundColor: '#04101F', borderBottomWidth: 1, borderBottomColor: 'rgba(70,190,235,0.3)',
+                  backgroundColor: SHELL.headerBg, borderBottomWidth: 1, borderBottomColor: SHELL.headerBorder,
                   paddingHorizontal: 6,
                 }}
               >
@@ -117,15 +123,14 @@ export default function DesignCanvas({ bg, designW, designH, children, backgroun
                 >
                   <Text style={{ color: '#EAF4FF', fontSize: 22, lineHeight: 26 }}>☰</Text>
                 </TouchableOpacity>
-                <Text style={{ color: '#EAF4FF', fontSize: 17, fontWeight: '700', marginLeft: 4 }} numberOfLines={1}>
-                  {(shell.current && SHELL_LABEL[shell.current]) || 'NurseVerse'}
-                </Text>
+                <Image source={BRAND_LOGO} style={{ height: 38, width: 38 * BRAND_ASPECT, marginLeft: 4 }} resizeMode="contain" accessibilityLabel="NurseVerse V3" />
               </View>
               <SideDrawer open={open} onClose={() => setOpen(false)} navigation={shell.navigation} current={shell.current} />
             </>
           ) : null}
         </View>
       </DesignCtx.Provider>
+      </OpenMenuCtx.Provider>
     </ShellRegCtx.Provider>
   );
 }
@@ -271,4 +276,10 @@ export function BrandLogo({ x, y, h, centerW }: { x: number; y: number; h: numbe
       <Image source={BRAND_LOGO} style={{ width: '100%', height: '100%' }} resizeMode="contain" accessibilityLabel="NurseVerse V3" />
     </Box>
   );
+}
+
+/** Touch target over the artwork's own menu icon: opens the drawer. */
+export function MenuHit({ x, y, w, h, label }: { x: number; y: number; w: number; h: number; label: string }) {
+  const open = useOpenMenu();
+  return <Hit x={x} y={y} w={w} h={h} onPress={open} label={label} />;
 }

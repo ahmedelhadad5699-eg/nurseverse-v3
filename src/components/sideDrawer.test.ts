@@ -33,3 +33,13 @@ describe('brand assets', () => {
     }
   });
 });
+
+describe('shell tokens', () => {
+  it('drawer and header read their colors from the shared theme', () => {
+    const { SHELL } = require('../theme');
+    expect(SHELL.headerHeight).toBe(52);
+    const drawer = fs.readFileSync(path.join(__dirname, 'SideDrawer.tsx'), 'utf8');
+    expect(drawer).toContain('SHELL.drawerBg');
+    expect(drawer).not.toMatch(/'#061A2F'/);
+  });
+});
