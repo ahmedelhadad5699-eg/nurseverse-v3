@@ -92,7 +92,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['حمل لقب إداري', 'التأثير في الرعاية ومن يقدمها', 'إنجاز المهام في الوقت', 'اتباع السياسة بدقة'],
         c: 1,
         e: 'Leadership is behavioural and available at every level.',
-        eAr: 'القيادة سلوكية ومتاحة في كل مستوى.',
+        eAr: 'القيادة سلوكية ومتاحة في كل مستوى وظيفي لا رتبة فقط.',
       },
       {
         q: 'Which style suits a cardiac arrest?',
@@ -101,7 +101,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الديمقراطي', 'الأوتوقراطي', 'الاتكالي', 'التوافقي'],
         c: 1,
         e: 'Rapid, clear direction is needed when seconds matter.',
-        eAr: 'التوجيه السريع الواضح مطلوب حين تهم الثواني.',
+        eAr: 'التوجيه السريع الواضح مطلوب حين تهم الثواني في الطوارئ.',
       },
       {
         q: 'Democratic leadership is most useful for:',
@@ -110,7 +110,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الطوارئ', 'تحسين الجودة والتخطيط', 'قرار عاجل واحد', 'تأديب العاملين'],
         c: 1,
         e: 'Consultation builds ownership of change.',
-        eAr: 'التشاور يبني ملكية التغيير.',
+        eAr: 'التشاور مع الفريق يبني ملكية التغيير والالتزام به.',
       },
       {
         q: 'Laissez-faire leadership works best with:',
@@ -119,7 +119,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الخريجين الجدد', 'خبراء متحمسين ذوي خبرة', 'المرضى غير المستقرين', 'فريق جديد'],
         c: 1,
         e: 'It relies on internal motivation and competence.',
-        eAr: 'تعتمد على الدافعية الداخلية والكفاءة.',
+        eAr: 'تعتمد على الدافعية الداخلية والكفاءة لا على المكافأة.',
       },
       {
         q: 'Transformational leadership focuses on:',
@@ -128,7 +128,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['المكافآت على المهام', 'رؤية مشتركة وتطوير الناس', 'قواعد صارمة', 'تجنب القرارات'],
         c: 1,
         e: 'It raises motivation and capability beyond simple exchange.',
-        eAr: 'ترفع الدافعية والقدرة فوق التبادل البسيط.',
+        eAr: 'ترفع الدافعية والقدرة فوق منطق التبادل البسيط.',
       },
       {
         q: 'Situational leadership means:',
@@ -137,7 +137,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['استخدام نمط واحد دائماً', 'مواءمة التوجيه والدعم مع الشخص والموقف', 'ترك كل قرار للفريق', 'اتباع أعلى صوت'],
         c: 1,
         e: 'Flexibility is the skill; consistency of standards remains.',
-        eAr: 'المرونة هي المهارة مع ثبات المعايير.',
+        eAr: 'المرونة هي المهارة مع ثبات المعايير والسلامة.',
       },
       {
         q: 'A new graduate is competent in theory but hesitant. The best approach is:',
@@ -146,7 +146,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تركه وحده', 'توجيه واضح مع دعم وإشراف قريب', 'تعليمات مفصلة للفريق كله', 'تكليفه بأعقد المرضى'],
         c: 1,
         e: 'Direction plus support builds confidence and safety.',
-        eAr: 'التوجيه مع الدعم يبني الثقة والسلامة.',
+        eAr: 'التوجيه مع الدعم يبني الثقة والسلامة عند حديثي الخبرة.',
       },
       {
         q: 'Which behaviour builds trust fastest?',
@@ -155,7 +155,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الوعد بأكثر مما تستطيع', 'فعل ما قلت والاعتراف بالأخطاء', 'إخفاء المشكلات', 'لوم الوردية السابقة'],
         c: 1,
         e: 'Consistency and honesty are the foundation of followership.',
-        eAr: 'الاتساق والصدق أساس المتابعة.',
+        eAr: 'الاتساق والصدق أساس المتابعة والثقة في القائد.',
       },
       {
         q: 'Emotional intelligence in a leader includes:',
@@ -173,7 +173,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الصمت احتراماً', 'التحدث عبر القناة الصحيحة لحماية المرضى', 'إخبار العاملين فقط', 'انتظار شخص آخر'],
         c: 1,
         e: 'Moral courage is a leadership behaviour, not a rank.',
-        eAr: 'الشجاعة الأخلاقية سلوك قيادي لا رتبة.',
+        eAr: 'الشجاعة الأخلاقية سلوك قيادي مطلوب من كل ممرض لا رتبة إدارية.',
       },
       {
         q: 'Which is transactional leadership?',
@@ -182,7 +182,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['إلهام برؤية مشتركة', 'مكافأة الأداء وتصحيح الانحراف', 'ترك القرار للفريق', 'التشاور في كل قرار'],
         c: 1,
         e: 'It maintains standards through exchange and monitoring.',
-        eAr: 'تحفظ المعايير بالتبادل والمراقبة.',
+        eAr: 'تحفظ المعايير بالتبادل والمراقبة المنتظمة للأداء.',
       },
       {
         q: 'A charge nurse gives an expert nurse step-by-step instructions during a routine shift. The result is likely:',
@@ -191,7 +191,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['دافعية أعلى', 'إحباط وتقليل الاستقلالية', 'تعلم أسرع', 'عمل جماعي أفضل'],
         c: 1,
         e: 'Over-direction of competent staff signals distrust.',
-        eAr: 'الإفراط في التوجيه للكفء يوحي بانعدام الثقة.',
+        eAr: 'الإفراط في التوجيه للكفء يوحي بانعدام الثقة فيه.',
       },
     ],
   },
@@ -275,7 +275,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الرؤية والإلهام', 'التخطيط والتنظيم والتوظيف والرقابة', 'الكاريزما الشخصية', 'الإجراءات الإكلينيكية'],
         c: 1,
         e: 'Order, resources and control are management work.',
-        eAr: 'النظام والموارد والرقابة عمل إداري.',
+        eAr: 'النظام والموارد والرقابة عمل إداري يومي متكرر.',
       },
       {
         q: 'Leadership is primarily concerned with:',
@@ -284,7 +284,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الميزانيات', 'الاتجاه والمواءمة وتحفيز التغيير', 'إكمال الجدول', 'طلب المعدات'],
         c: 1,
         e: 'Leadership creates movement and commitment.',
-        eAr: 'القيادة تخلق الحركة والالتزام.',
+        eAr: 'القيادة تخلق الحركة والالتزام بالتغيير بين الفريق.',
       },
       {
         q: 'A unit with strong management and weak leadership tends to be:',
@@ -293,7 +293,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['فوضوي', 'منظماً لكن راكداً', 'مبتكراً', 'ناقص العاملين دائماً'],
         c: 1,
         e: 'Processes work but improvement and engagement stall.',
-        eAr: 'العمليات تعمل لكن التحسين والمشاركة يتوقفان.',
+        eAr: 'العمليات تعمل لكن التحسين والمشاركة يتوقفان عند غياب القيادة.',
       },
       {
         q: 'Responsibility should be delegated only with:',
@@ -302,7 +302,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تحذير', 'سلطة وموارد مناظرة', 'وردية أطول', 'اعتذار مكتوب'],
         c: 1,
         e: 'Accountability without authority is a setup for failure.',
-        eAr: 'المساءلة بلا سلطة تهيئة للفشل.',
+        eAr: 'المساءلة بلا سلطة تهيئة للفشل وتوقع غير عادل.',
       },
       {
         q: 'Clinical governance includes all except:',
@@ -311,7 +311,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['التدقيق وإدارة المخاطر', 'الإبلاغ عن الحوادث', 'التعليم والمعايير', 'إغفال الحوادث الوشيكة'],
         c: 3,
         e: 'Near misses are the cheapest source of learning.',
-        eAr: 'الحوادث الوشيكة أرخص مصدر للتعلم.',
+        eAr: 'الحوادث الوشيكة أرخص مصدر للتعلم والتحسين في الوحدة.',
       },
       {
         q: 'A new nurse manager spends all shift on the floor doing clinical tasks. The main risk is:',
@@ -320,7 +320,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['فقد المهارة الإكلينيكية', 'إغفال التخطيط والجودة ودعم العاملين', 'عدم المحبة', 'زيادة العاملين'],
         c: 1,
         e: 'The managerial role is not optional and fails silently.',
-        eAr: 'الدور الإداري ليس اختيارياً ويفشل بصمت.',
+        eAr: 'الدور الإداري ليس اختيارياً ويفشل بصمت عند إغفاله.',
       },
       {
         q: 'Which statement about authority is correct?',
@@ -338,7 +338,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['السياسة الصحية الوطنية', 'التوزيع ومزيج المهارات وثقافة التصعيد', 'ترخيص الأدوية', 'مناهج كليات الطب'],
         c: 1,
         e: 'The ward environment is the manager sphere of influence.',
-        eAr: 'بيئة القسم هي نطاق تأثير المدير.',
+        eAr: 'بيئة القسم هي نطاق تأثير المدير المباشر على الرعاية.',
       },
       {
         q: 'What should a new manager do first?',
@@ -347,7 +347,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تغيير كل شيء', 'فهم القسم وبناء العلاقات وطلب التغذية الراجعة', 'تقليل العاملين', 'إعادة كتابة كل السياسات'],
         c: 1,
         e: 'Change without diagnosis fails and damages trust.',
-        eAr: 'التغيير دون تشخيص يفشل ويضر الثقة.',
+        eAr: 'التغيير دون تشخيص يفشل ويضر الثقة بالفريق وبالقائد.',
       },
       {
         q: 'Which is a leadership behaviour rather than a management task?',
@@ -356,7 +356,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['إكمال الجدول', 'إلهام الفريق لتبني تحسين سلامة', 'طلب المخزون', 'تدقيق التوثيق'],
         c: 1,
         e: 'Motivating change is leadership; resource control is management.',
-        eAr: 'تحفيز التغيير قيادة والتحكم بالموارد إدارة.',
+        eAr: 'تحفيز التغيير قيادة والتحكم بالموارد إدارة، وهما مختلفان.',
       },
       {
         q: 'Which is the clearest sign that governance is working?',
@@ -374,7 +374,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['رفض المهمة', 'التفاوض على السلطة أو تصعيد العائق', 'لوم العاملين', 'إغفالها'],
         c: 1,
         e: 'Naming the constraint prevents predictable failure.',
-        eAr: 'تسمية العائق تمنع فشلاً متوقعاً.',
+        eAr: 'تسمية العائق تمنع فشلاً متوقعاً وتبني خطة بديلة.',
       },
     ],
   },
@@ -9274,7 +9274,7 @@ const AUTHORED: AuthoredLesson[] = [
         ],
         c: 1,
         e: 'Checklist completion measures what was done, so it is a process indicator.',
-        eAr: 'إكمال القائمة يقيس ما فُعل فهو مؤشر عملية.',
+        eAr: 'إكمال القائمة يقيس ما فُعل فهو مؤشر عملية لا نتيجة.',
       },
       {
         q: 'Which is an outcome measure?',

@@ -3530,7 +3530,7 @@ const AUTHORED: AuthoredLesson[] = [
         ],
         c: 3,
         e: 'These carry the highest risk of serious harm from a small dosing error.',
-        eAr: 'هذه تحمل أعلى خطر ضرر جسيم من خطأ جرعة صغير.',
+        eAr: 'هذه تحمل أعلى خطر ضرر جسيم من خطأ جرعة صغير واحد.',
       },
       {
         q: 'A patient is given the wrong dose. The first priority is to:',
@@ -5026,7 +5026,7 @@ const AUTHORED: AuthoredLesson[] = [
         ],
         c: 2,
         e: 'Doffing technique is the highest risk moment, which is why it is taught and audited.',
-        eAr: 'تقنية الخلع أخطر لحظة ولذلك تُعلَّم وتُدقق.',
+        eAr: 'تقنية الخلع أخطر لحظة ولذلك تُعلَّم وتُدقق بانتظام.',
       },
       {
         q: 'A nurse sustains a needlestick injury. The first action is to:',
@@ -5329,7 +5329,7 @@ const AUTHORED: AuthoredLesson[] = [
         ],
         c: 3,
         e: 'The weaker side is where the patient is most likely to fall, so that is where you stand.',
-        eAr: 'الجانب الأضعف هو حيث يُرجح السقوط فتقف هناك.',
+        eAr: 'الجانب الأضعف هو حيث يُرجح السقوط فتقف هناك دائماً.',
       },
       {
         q: 'Most inpatient falls occur:',
@@ -9287,7 +9287,7 @@ const AUTHORED: AuthoredLesson[] = [
         ],
         c: 1,
         e: 'The closing sequence is explicitly marked and includes documentation.',
-        eAr: 'تسلسل الختام يُصحح صراحةً ويشمل التوثيق.',
+        eAr: 'تسلسل الختام يُصحح صراحةً ويشمل التوثيق الكامل.',
       },
       {
         q: 'Why should findings be narrated during an assessment station?',
@@ -9628,7 +9628,7 @@ const AUTHORED: AuthoredLesson[] = [
         ],
         c: 1,
         e: 'Pace comparison is uninformative and feeds the sense of falling behind.',
-        eAr: 'مقارنة السرعة لا تفيد وتغذي الإحساس بالتخلف.',
+        eAr: 'مقارنة السرعة لا تفيد وتغذي الإحساس بالتخلف عن الآخرين.',
       },
       {
         q: 'Anxiety becomes a clinical problem when it:',
@@ -10764,7 +10764,7 @@ const AUTHORED: AuthoredLesson[] = [
         ],
         c: 3,
         e: 'Independent verification catches the error before it reaches the patient.',
-        eAr: 'التحقق المستقل يلتقط الخطأ قبل وصوله للمريض.',
+        eAr: 'التحقق المستقل يلتقط الخطأ قبل وصوله إلى المريض.',
       },
       {
         q: 'A near miss is best described as:',
@@ -10802,7 +10802,7 @@ const AUTHORED: AuthoredLesson[] = [
         ],
         c: 2,
         e: 'Correcting conditions prevents recurrence; blame does not.',
-        eAr: 'تصحيح الظروف يمنع التكرار واللوم لا يمنع.',
+        eAr: 'تصحيح الظروف يمنع التكرار واللوم لا يمنع شيئاً.',
       },
       {
         q: 'Which preparation method best predicts exam success?',
@@ -10840,7 +10840,7 @@ const AUTHORED: AuthoredLesson[] = [
         ],
         c: 2,
         e: 'Targeted remediation is more effective than repeating everything.',
-        eAr: 'المعالجة المستهدفة أفعل من تكرار كل شيء.',
+        eAr: 'المعالجة المستهدفة أفعل من تكرار كل شيء من البداية.',
       },
       {
         q: 'Which statement about human factors is correct?',

@@ -284,7 +284,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['يحتاج موردين', 'لديه شكوى بسيطة', 'لا يحتاج موارد', 'لا يجب أن ينتظر بسبب خطر عالٍ أو تشوش جديد أو ألم شديد'],
         c: 3,
         e: 'Level 2 is the danger category, not a resource count.',
-        eAr: 'المستوى ٢ فئة الخطر لا عدد الموارد.',
+        eAr: 'المستوى ٢ فئة الخطر لا عدد الموارد، فأي معيار خطر يرفع التصنيف فوراً.',
       },
       {
         q: 'A stable patient is expected to need an ECG and blood tests. The ESI level is:',
@@ -338,7 +338,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['٢', '٣', '٤', '١'],
         c: 2,
         e: 'One resource with no danger criteria is level 4.',
-        eAr: 'مورد واحد بلا معايير خطر يعني المستوى ٤.',
+        eAr: 'مورد واحد بلا معايير خطر يعني المستوى ٤، وبدون موارد المستوى ٥.',
       },
       {
         q: 'Which statement about resource counting is correct?',
@@ -485,7 +485,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['أخضر', 'أصفر', 'أحمر', 'أسود'],
         c: 2,
         e: 'A respiratory rate above 30 per minute is an immediate (red) criterion.',
-        eAr: 'معدل تنفس فوق ٣٠ بالدقيقة معيار فوري (أحمر).',
+        eAr: 'معدل تنفس فوق ٣٠ في الدقيقة معيار فوري أحمر يوجب تدخلاً عاجلاً.',
       },
       {
         q: 'Capillary refill of 4 seconds in a casualty who is breathing normally means:',
@@ -641,7 +641,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['المجرى والتنفس والدوران والعجز والكشف', 'التقييم والأساس والرعاية والخروج والتقييم', 'المجرى والنزف والوعي والأدوية والبيئة', 'الانتباه والدم والصدر والعجز والأطراف'],
         c: 0,
         e: 'The sequence follows the order in which life threats kill.',
-        eAr: 'التسلسل يتبع ترتيب قتل مهددات الحياة.',
+        eAr: 'التسلسل يتبع ترتيب قتل مهددات الحياة: الطريق الهوائي ثم التنفس ثم الدوران.',
       },
       {
         q: 'The correct approach when a life threat is found during the primary survey is to:',
@@ -686,7 +686,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['A', 'B', 'C', 'E'],
         c: 2,
         e: 'These are perfusion findings, assessed in circulation.',
-        eAr: 'هذه موجودات إرواء تُقيَّم في الدوران.',
+        eAr: 'هذه موجودات إرواء تُقيَّم في الدوران: النبض والجلد ومستوى الوعي.',
       },
       {
         q: 'In D, which two checks are essential?',
@@ -1748,7 +1748,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['٥٠ بالدقيقة', '٧٥ بالدقيقة', '١٠٠ بالدقيقة', '١٥٠ بالدقيقة'],
         c: 1,
         e: '300 divided by 4 equals 75 beats per minute.',
-        eAr: '٣٠٠ مقسومة على ٤ تساوي ٧٥ نبضة بالدقيقة.',
+        eAr: '٣٠٠ مقسومة على ٤ مربعات كبيرة تساوي ٧٥ نبضة في الدقيقة.',
       },
       {
         q: 'An irregularly irregular narrow-complex rhythm with no clear P waves is most likely:',
@@ -2480,7 +2480,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['جلد دافئ جاف', 'ارتفاع الضغط الوريدي الوداجي مع خراخر', 'أوردة عنق مسطحة', 'نبض قوي مع اتساع ضغط النبض'],
         c: 1,
         e: 'Backward failure raises filling pressures and floods the lungs.',
-        eAr: 'الفشل الرجعي يرفع ضغوط الملء ويغرق الرئتين.',
+        eAr: 'الفشل الرجعي يرفع ضغوط الملء فيرتشح سائل إلى الرئتين.',
       },
       {
         q: 'Which intervention is contraindicated in cardiogenic shock?',
@@ -2864,7 +2864,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الدالية', 'الفخذ الأمامي الوحشي', 'منطقة الألية', 'الربلة'],
         c: 1,
         e: 'The thigh has rapid absorption and is accessible even through clothing.',
-        eAr: 'الفخذ سريع الامتصاص ومتاح حتى عبر الملابس.',
+        eAr: 'الفخذ سريع الامتصاص ومتاح حتى عبر الملابس في حالات الطوارئ.',
       },
       {
         q: 'Which drug is an adjunct and never a substitute for adrenaline?',
@@ -3806,7 +3806,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['جلد دافئ وارتفاع ضغط', 'أصوات قلب مكتومة وهبوط ضغط وانتفاخ أوردة عنق', 'خراخر ثنائية', 'أصوات قلب عالية وبطء قلب'],
         c: 1,
         e: 'Fluid in the pericardial sac compresses the heart and prevents filling.',
-        eAr: 'السائل في التامور يضغط القلب ويمنع الملء.',
+        eAr: 'السائل في التامور يضغط القلب ويمنع امتلاءه فيحدث اندحاس قلبي.',
       },
       {
         q: 'Which position is best for a breathless patient with a chest injury?',
@@ -3815,7 +3815,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['مستلقياً على الظهر', 'جالساً للأمام عند الحاجة', 'منبطحاً', 'وضعية ترندلنبورغ'],
         c: 1,
         e: 'Upright positioning improves diaphragm movement and ventilation.',
-        eAr: 'الجلوس يحسن حركة الحجاب والتهوية.',
+        eAr: 'الجلوس يحسن حركة الحجاب والتهوية ويقلل ضيق النفس.',
       },
       {
         q: 'Which observation change is most concerning after chest trauma?',
@@ -4400,7 +4400,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['عنوان المريض', 'المادة والكمية والوقت ووزن المريض مع الأعراض الحالية', 'شركة التأمين', 'التاريخ العائلي'],
         c: 1,
         e: 'These determine the risk and the specific treatment advice.',
-        eAr: 'هذه تحدد الخطر والنصيحة العلاجية النوعية.',
+        eAr: 'هذه تحدد مستوى الخطر والنصيحة العلاجية النوعية المطلوبة.',
       },
     ],
   },
@@ -5315,7 +5315,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['جلد بارد مرقش', 'أطراف دافئة مع إدرار ٠٫٥ مل/كغ/س ولاكتات هابطة', 'لاكتات صاعدة', 'تشوش متفاقم'],
         c: 1,
         e: 'Perfusion markers matter more than the pressure number alone.',
-        eAr: 'مؤشرات الإرواء أهم من رقم الضغط وحده.',
+        eAr: 'مؤشرات الإرواء كالوعي والجلد والبول أهم من رقم الضغط وحده.',
       },
     ],
   },
@@ -5846,7 +5846,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['مكملات الفيتامينات', 'إعادة التأهيل القلبي والأدوية وعلامات الخطر', 'تجنب كل نشاط لسنة', 'إيقاف الستاتينات عند هبوط الكوليسترول'],
         c: 1,
         e: 'These reduce recurrence and mortality in the highest-risk period.',
-        eAr: 'هذه تقلل التكرار والوفيات في أعلى فترة خطر.',
+        eAr: 'هذه تقلل التكرار والوفيات في أعلى فترة خطر بعد الحدث.',
       },
       {
         q: 'Why are defibrillator pads kept on a high-risk patient?',
@@ -5984,7 +5984,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['قياس حجم الاحتشاء فقط', 'استبعاد النزف قبل إعطاء الإذابة', 'استبدال الفحص العصبي', 'تقييم القلب'],
         c: 1,
         e: 'Giving a thrombolytic to a patient with haemorrhage can be fatal.',
-        eAr: 'إعطاء مذيب للخثرة لمريض بنزف قد يكون قاتلاً.',
+        eAr: 'إعطاء مذيب للخثرة لمريض بنزف قد يكون قاتلاً، فيُستبعد أولاً.',
       },
       {
         q: 'Which blood pressure approach is correct in acute ischaemic stroke?',
@@ -6140,7 +6140,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تنفس سريع سطحي', 'تنفس عميق متنهد يعوض الحماض', 'تنفس دوري', 'تنفس بطيء غير منتظم'],
         c: 1,
         e: 'It is a respiratory compensation that blows off carbon dioxide.',
-        eAr: 'هو تعويض تنفسي يطرد ثاني أكسيد الكربون.',
+        eAr: 'هو تعويض تنفسي يطرد ثاني أكسيد الكربون في الحماض الاستقلابي.',
       },
       {
         q: 'The first treatment in DKA is:',
@@ -6221,7 +6221,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الخروج بلا مراجعة', 'استكشاف إغفال الإنسولين والتكلفة والمرض ومشكلات الجهاز مع المريض', 'زيادة جرعة الإنسولين عشوائياً', 'إيقاف كل الإنسولين'],
         c: 1,
         e: 'Preventing recurrence requires understanding why the episode happened.',
-        eAr: 'منع التكرار يتطلب فهم سبب الحدوث.',
+        eAr: 'منع التكرار يتطلب فهم سبب الحدوث ومعالجته لا تجاهله.',
       },
       {
         q: 'Which observation schedule is appropriate in acute DKA?',
@@ -6341,7 +6341,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['سكر الدم', 'صورة صدر', 'مزرعة بول', 'صورة دهون'],
         c: 0,
         e: 'Hypoglycaemia is a rapidly reversible cause and is corrected at once.',
-        eAr: 'نقص السكر سبب سريع العكس ويُصحح فوراً.',
+        eAr: 'نقص السكر سبب سريع العكس ويُصحح فوراً بالجلوكوز الوريدي.',
       },
       {
         q: 'Prolonged seizure activity causes:',
@@ -6524,7 +6524,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الإنتان', 'تضخم بروستات يعيق تدفق البول', 'صبغة التصوير', 'فشل القلب'],
         c: 1,
         e: 'Obstruction below the kidney is postrenal and is relieved by drainage.',
-        eAr: 'الانسداد تحت الكلى بعد كلوي ويُزال بالتصريف.',
+        eAr: 'الانسداد تحت الكلى بعد كلوي ويُزال بالتصريف الفوري.',
       },
       {
         q: 'Which ECG change suggests hyperkalaemia?',
@@ -6578,7 +6578,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تبقى دون تغيير', 'تُعدل حسب وظيفة الكلى', 'تُضاعف', 'تُعطى فموياً فقط'],
         c: 1,
         e: 'Reduced clearance causes accumulation and toxicity.',
-        eAr: 'انخفاض التصفية يسبب تراكماً وسمية.',
+        eAr: 'انخفاض التصفية يسبب تراكم الأدوية وسميتها في القصور الكلوي.',
       },
       {
         q: 'Which patient needs immediate escalation for possible kidney injury?',
@@ -6680,7 +6680,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تدهور إدراكي دائم', 'اضطراب حاد متقلب في الانتباه والوعي', 'مرض نفسي فقط', 'أثر جانبي للشيخوخة'],
         c: 1,
         e: 'Acute onset and fluctuation distinguish delirium from dementia.',
-        eAr: 'البدء الحاد والتقلب يميزان الهذيان عن الخرف.',
+        eAr: 'البدء الحاد والتقلب على مدار اليوم يميزان الهذيان عن الخرف.',
       },
       {
         q: 'Hypoactive delirium is dangerous because it is:',
@@ -6926,7 +6926,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تقليل التوثيق', 'تقييم الحالة العصبية والجاهزية للفطام', 'تجنب العلاج الطبيعي', 'إيقاف التسكين'],
         c: 1,
         e: 'Waking the patient shows whether the brain and lungs are recovering.',
-        eAr: 'إيقاظ المريض يُظهر تعافي الدماغ والرئتين.',
+        eAr: 'إيقاظ المريض يُظهر تعافي الدماغ والرئتين قبل محاولة الفطام.',
       },
       {
         q: 'In which patient should sedation interruption be avoided?',
@@ -7082,7 +7082,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['هبوط الضغط الوداجي', 'ارتفاع الضغط الوداجي مع خراخر وهبوط التشبع', 'تحسن الإدرار فقط', 'جلد دافئ جاف'],
         c: 1,
         e: 'These are the clinical signs of pulmonary congestion from excess volume.',
-        eAr: 'هذه علامات الاحتقان الرئوي من الحجم الزائد.',
+        eAr: 'هذه علامات الاحتقان الرئوي الناتج عن فرط حجم السوائل.',
       },
       {
         q: 'In a patient with heart failure and hypotension, fluid should be:',
@@ -7814,7 +7814,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['خروج الأسرة من الغرفة', 'إعطاء تهدئة وتسكين كافيين', 'إزالة كل المراقبة', 'المريض مستيقظ'],
         c: 1,
         e: 'Pre-emptive comfort medication prevents distress from air hunger after withdrawal.',
-        eAr: 'تسكين مسبق يمنع ضيق الجوع الهوائي بعد السحب.',
+        eAr: 'تسكين مسبق يمنع ضيق الجوع الهوائي بعد سحب الأنبوب.',
       },
       {
         q: 'Which explanation to a family is best?',
@@ -7970,7 +7970,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الموقف والخلفية والتقييم والتوصية', 'العلامات والتحاليل والحساسية والخطر', 'السلامة والسرير والمنطقة والسجل', 'الملخص والأساس والإجراء والمراجعة'],
         c: 0,
         e: 'The order moves from the immediate concern to a specific request.',
-        eAr: 'الترتيب ينتقل من القلق الفوري إلى طلب محدد.',
+        eAr: 'الترتيب ينتقل من القلق الفوري إلى طلب محدد قابل للتنفيذ.',
       },
       {
         q: 'Which environment supports a safe handover?',
@@ -7988,7 +7988,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تفضيل الطعام', 'الحساسية والمشكلات الحالية والإجراءات المعلقة', 'موقف السيارات', 'جدول العاملين'],
         c: 1,
         e: 'These are the items whose omission causes immediate harm.',
-        eAr: 'هذه العناصر التي يسبب إغفالها ضرراً فورياً.',
+        eAr: 'هذه العناصر التي يسبب إغفالها ضرراً فورياً للمريض.',
       },
       {
         q: 'The best way to escalate a deteriorating patient is:',
@@ -8006,7 +8006,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['القبول', 'التصعيد مرة أخرى أو استخدام مسار تصعيد رسمي', 'الانتظار للوردية التالية', 'تسجيله والمتابعة'],
         c: 1,
         e: 'Persistent escalation is a patient safety duty, not insubordination.',
-        eAr: 'التصعيد المستمر واجب سلامة مريض لا عصيان.',
+        eAr: 'التصعيد المستمر واجب سلامة مريض لا عصيان إداري.',
       },
       {
         q: 'Which documentation is essential after an escalation call?',
@@ -8015,7 +8015,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['فقط أن مكالمة تمت', 'الوقت ومن تحدثت معه والقلق المطروح والخطة المتفق عليها', 'مزاج الطبيب', 'رقم الهاتف فقط'],
         c: 1,
         e: 'The record shows the escalation happened and what was decided.',
-        eAr: 'يُظهر السجل أن التصعيد حدث وما تقرر.',
+        eAr: 'يُظهر السجل أن التصعيد حدث وما تقرر ولمن تم التصعيد.',
       },
       {
         q: 'Read-back of a critical value is used to:',
@@ -8216,7 +8216,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['إعطاؤها بهدوء', 'ذكر الشك بصوت مسموع والتأكد قبل الإعطاء', 'تخطي الدواء', 'مضاعفة الجرعة'],
         c: 1,
         e: 'Speaking up before administration prevents a serious medication error.',
-        eAr: 'التحدث قبل الإعطاء يمنع خطأ دوائي جسيماً.',
+        eAr: 'التحدث قبل الإعطاء يمنع خطأ دوائياً جسيماً وضرراً محتملاً.',
       },
       {
         q: 'Which sequence avoids interventions blocking each other?',
@@ -8345,7 +8345,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['التخلي عن المعايير', 'إخراج المستقرين وإلغاء العمل المخطط', 'إغلاق الطوارئ', 'إرسال العاملين للمنزل'],
         c: 1,
         e: 'Freeing existing capacity comes before lowering standards.',
-        eAr: 'تحرير القدرة القائمة يسبق خفض المعايير.',
+        eAr: 'تحرير القدرة القائمة يسبق خفض المعايير المتعارف عليها.',
       },
       {
         q: 'Mass casualty triage prioritises:',
@@ -8363,7 +8363,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['إرسالهم للمنزل', 'مواصلة رعاية الراحة والكرامة', 'تركهم وحدهم', 'إعادة الفرز مراراً حتى يُختاروا'],
         c: 1,
         e: 'Comfort and dignity are never rationed.',
-        eAr: 'الراحة والكرامة لا تُقاسان بكوتة.',
+        eAr: 'الراحة والكرامة لا تُقاسان بكوتة ولا تُؤجَّلان أبداً.',
       },
       {
         q: 'Who should make scarce-resource allocation decisions?',
@@ -8591,7 +8591,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['لا حاجة لإعداد', 'شرح غطاء التبريد والأنابيب والتورم الذي سيرونه', 'طلب الانتظار خارجاً', 'إزالة كل المراقبة'],
         c: 1,
         e: 'Anticipatory explanation reduces shock and misinterpretation.',
-        eAr: 'الشرح المسبق يقلل الصدمة وسوء التفسير.',
+        eAr: 'الشرح المسبق يقلل الصدمة وسوء التفسير لدى الأسرة.',
       },
       {
         q: 'Fever after the cooling period should be:',
@@ -8702,7 +8702,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['0.5 ملغ عضلياً مرة', '1 ملغ وريدياً كل 3-5 دقائق', '3 ملغ وريدياً مرة', '0.1 ملغ وريدياً كل دقيقة'],
         c: 1,
         e: 'The 1 mg IV dose is repeated on the 3 to 5 minute cycle.',
-        eAr: 'جرعة 1 ملغ وريدياً تكرر كل 3-5 دقائق.',
+        eAr: 'جرعة 1 ملغ وريدياً تكرر كل 3 إلى 5 دقائق حسب الاستجابة.',
       },
       {
         q: 'First-line treatment for anaphylaxis is:',
@@ -8774,7 +8774,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['القلق', 'إرواء ضعيف يستدعي تصعيداً فورياً', 'تنوع طبيعي', 'جفاف فقط'],
         c: 1,
         e: 'A weak radial pulse with a strong central pulse signals shock.',
-        eAr: 'ضعف النبض الكعبري مع قوة المركزي علامة صدمة.',
+        eAr: 'ضعف النبض الكعبري مع قوة المركزي علامة صدمة تحتاج إنعاشاً.',
       },
       {
         q: 'A rising lactate in a treated patient means:',

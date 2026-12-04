@@ -293,7 +293,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['شرح المخاطر بدل الجراح', 'التحقق من الفهم والإرادة ومطابقة النموذج للخطة', 'التوقيع كشاهد للجراح', 'إقناع مريض متردد'],
         c: 1,
         e: 'The nurse verifies and advocates; the surgeon discloses.',
-        eAr: 'الممرض يتحقق ويدافع والجراح يفصح.',
+        eAr: 'الممرض يتحقق ويدافع والجراح يفصح، والأدوار محددة بوضوح.',
       },
       {
         q: 'Which technique best confirms the patient understood the operation?',
@@ -365,7 +365,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['التوقيع فقط', 'من وافق وما نوقش واستخدام المترجم والأسئلة المحالة', 'رأي الجراح فقط', 'لا شيء إن وُقّع النموذج'],
         c: 1,
         e: 'A complete record shows the process was genuine.',
-        eAr: 'السجل الكامل يثبت أن العملية كانت حقيقية.',
+        eAr: 'السجل الكامل يثبت أن العملية كانت حقيقية وموثقة زمنياً.',
       },
       {
         q: 'A patient asks the nurse a detailed question about surgical risks. The best response is:',
@@ -467,7 +467,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['ساعتين', '4 ساعات', '6 ساعات', '8 ساعات'],
         c: 2,
         e: 'Six hours for a light meal; fatty food needs longer.',
-        eAr: 'ست ساعات لوجبة خفيفة والدهني يحتاج أطول.',
+        eAr: 'ست ساعات لوجبة خفيفة، والطعام الدهني يحتاج أطول من ذلك.',
       },
       {
         q: 'Prolonged preoperative fasting is:',
@@ -503,7 +503,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['يرطب', 'يقلل بكتيريا الجلد وعدوى الموقع', 'يخدر الجلد', 'يمنع النزف'],
         c: 1,
         e: 'Antiseptic skin preparation reduces the bacterial load at incision.',
-        eAr: 'التحضير المطهر يقلل الحمل البكتيري عند الشق.',
+        eAr: 'التحضير المطهر للجلد يقلل الحمل البكتيري عند خط الشق.',
       },
       {
         q: 'Which complication should be watched for after bowel preparation?',
@@ -521,7 +521,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الراحة في السرير', 'التنفس العميق والكح والتنفس الحثي', 'تقييد السوائل', 'تجنب الحركة'],
         c: 1,
         e: 'Lung expansion prevents atelectasis and pneumonia.',
-        eAr: 'توسيع الرئة يمنع الانخماص والالتهاب الرئوي.',
+        eAr: 'توسيع الرئة يمنع الانخماص والالتهاب الرئوي بعد الجراحة.',
       },
       {
         q: 'Which supplement increases bleeding risk?',
@@ -548,7 +548,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تهدئة للجميع', 'معلومات واضحة وتعليم عما سيحدث', 'تجنب كل حوار', 'صيام أطول'],
         c: 1,
         e: 'Predictability reduces anxiety more effectively than routine sedation.',
-        eAr: 'التوقع يقلل القلق أكثر من التهدئة الروتينية.',
+        eAr: 'التوقع يقلل القلق أكثر من التهدئة الروتينية قبل الجراحة.',
       },
       {
         q: 'The nurse must document which fasting detail?',
@@ -713,7 +713,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['إغفالها', 'إعادة وضع الذراع وتبطينها لمنع إصابة العصب والضغط', 'توثيقها لاحقاً فقط', 'طلب إيقاف الجراح'],
         c: 1,
         e: 'Positioning injury is a nursing responsibility during anaesthesia.',
-        eAr: 'إصابة الوضع مسؤولية تمريضية أثناء التخدير.',
+        eAr: 'إصابة الوضع مسؤولية تمريضية أثناء التخدير وتحتاج توثيقاً.',
       },
       {
         q: 'Handover to recovery must include:',
@@ -833,7 +833,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['عرض إصبع', 'عرض إصبعين', 'عرض ثلاثة أصابع', 'عرض خمسة أصابع'],
         c: 2,
         e: 'Three finger widths (about 4-5 cm) allows laryngoscope insertion.',
-        eAr: 'ثلاثة أصابع (نحو 4-5 سم) تتيح إدخال المنظار.',
+        eAr: 'ثلاثة أصابع عرضاً (نحو 4-5 سم) تتيح إدخال المنظار الحنجري.',
       },
       {
         q: 'The most important priority when intubation fails is:',
@@ -851,7 +851,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['محاولة أخرى بعد 10 دقائق', 'مجرى جراحياً فورياً', 'انتظار الاستشاري', 'سالبوتامول بالرذاذ'],
         c: 1,
         e: 'This is the most time-critical emergency in anaesthesia.',
-        eAr: 'هذا أخطر طارئ زمنياً في التخدير.',
+        eAr: 'هذا أخطر طارئ زمنياً في التخدير ويحتاج تدخلاً فورياً.',
       },
       {
         q: 'Preoxygenation before induction aims to:',
@@ -896,7 +896,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['عدم تسجيل الحادثة', 'توثيق الصعوبة وإبلاغ المريض', 'خروج سريع', 'عدم إعطاء تسكين'],
         c: 1,
         e: 'Documentation and patient information protect the next anaesthetic.',
-        eAr: 'التوثيق وإبلاغ المريض يحميان التخدير التالي.',
+        eAr: 'التوثيق وإبلاغ المريض يحميان التخدير التالي من التكرار.',
       },
       {
         q: 'Which patient history most increases suspicion of a difficult airway?',
@@ -905,7 +905,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تنبيب سهل سابق', 'تنبيب صعب سابق', 'استئصال زائدة', 'ربو في الطفولة'],
         c: 1,
         e: 'Previous difficulty is the strongest single predictor.',
-        eAr: 'الصعوبة السابقة أقوى منبئ مفرد.',
+        eAr: 'الصعوبة السابقة أقوى منبئ مفرد لصعوبة المجرى الهوائي.',
       },
       {
         q: 'Positioning for intubation aims for alignment of:',
@@ -1016,7 +1016,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['طقم فُتح أمامك', 'قفاز معقم لامس روبك غير المعقم', 'أداة على العربة المعقمة', 'ملاءة وُضعت للتو'],
         c: 1,
         e: 'Contact with unsterile material contaminates immediately.',
-        eAr: 'ملامسة مادة غير معقمة تلوث فوراً.',
+        eAr: 'ملامسة مادة غير معقمة تلوث الحقل المعقم فوراً.',
       },
       {
         q: 'A wet sterile drape should be:',
@@ -1025,7 +1025,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تُترك', 'تُستبدل لأن الرطوبة تنقل البكتيريا', 'تُجفف بمسحة معقمة', 'تُغطى بملاءة مبللة أخرى'],
         c: 1,
         e: 'Strike-through contamination makes the field unsafe.',
-        eAr: 'التلوث بالنفاذ يجعل الحقل غير آمن.',
+        eAr: 'التلوث بالنفاذ عبر القماش المبلل يجعل الحقل غير آمن.',
       },
       {
         q: 'Surgical counts are performed:',
@@ -1034,7 +1034,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['مرة في النهاية', 'قبل العملية وقبل إغلاق الجوف وقبل إغلاق الجلد وفي النهاية', 'فقط إن طلب الجراح', 'بعد مغادرة المريض'],
         c: 1,
         e: 'Each count point covers a stage where items could be left behind.',
-        eAr: 'كل نقطة عد تغطي مرحلة قد تُترك فيها أجسام.',
+        eAr: 'كل نقطة عد تغطي مرحلة قد تُترك فيها أجسام غريبة.',
       },
       {
         q: 'A swab count is incorrect at skin closure. The correct action is:',
@@ -1043,7 +1043,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الإغلاق والفحص لاحقاً', 'إيقاف الإغلاق وحل الاختلاف مع صورة إن لزم', 'إضافة مسحة للعد', 'سؤال المريض لاحقاً'],
         c: 1,
         e: 'Closure waits until the count is reconciled.',
-        eAr: 'الإغلاق ينتظر حتى يُطابق العد.',
+        eAr: 'الإغلاق ينتظر حتى يُطابق العد ويُحل الاختلاف.',
       },
       {
         q: 'Once gowned and gloved, the scrub nurse keeps hands:',
@@ -1052,7 +1052,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['على الجانبين', 'فوق الخصر وفي مجال الرؤية', 'في الجيوب', 'تحت العربة المعقمة'],
         c: 1,
         e: 'Below waist level is outside the sterile field.',
-        eAr: 'تحت الخصر خارج الحقل المعقم.',
+        eAr: 'ما تحت مستوى الخصر خارج الحقل المعقم ولا يُستخدم.',
       },
       {
         q: 'Anticipating the surgeon means:',
@@ -1061,7 +1061,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الانتظار للطلب كل مرة', 'معرفة الخطوات وتجهيز الأداة التالية', 'الكلام أثناء العملية', 'مغادرة الغرفة'],
         c: 1,
         e: 'Anticipation shortens operating time and reduces errors.',
-        eAr: 'التوقع يقصر زمن العملية ويقلل الأخطاء.',
+        eAr: 'التوقع يقصر زمن العملية ويقلل الأخطاء الجراحية.',
       },
       {
         q: 'The scrub nurse notices a syringe label does not match its contents. The nurse should:',
@@ -1079,7 +1079,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['السماح بالانحناء فوق الحقل', 'إبقاؤهم بعيداً وعدم المد عبر الحقل', 'مشاركة الأدوات', 'فتح الأطقم فوق الحقل'],
         c: 1,
         e: 'Movement and reaching across the field spread contamination.',
-        eAr: 'الحركة والمد عبر الحقل ينشران التلوث.',
+        eAr: 'الحركة والمد عبر الحقل ينشران التلوث الجرثومي.',
       },
       {
         q: 'Why is the count recorded with signatures?',
@@ -1097,7 +1097,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['المضي', 'التوقف وإثارتها فوراً مع الفريق', 'تغيير السوار', 'سؤال الأسرة لاحقاً'],
         c: 1,
         e: 'Identity discrepancy is a stop-the-line event.',
-        eAr: 'اختلاف الهوية حدث يوقف العمل.',
+        eAr: 'اختلاف الهوية حدث يوقف العمل حتى يُحل كاملاً.',
       },
       {
         q: 'Which instrument handling reduces injury risk?',
@@ -1199,7 +1199,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تمرير الأدوات للجراح', 'وضع المريض والعد مع ممرضة المعقم', 'إعطاء التخدير', 'إغلاق الجرح'],
         c: 1,
         e: 'Positioning, counts and documentation are circulating duties.',
-        eAr: 'الوضع والعد والتوثيق مهام الدوران.',
+        eAr: 'الوضع والعد والتوثيق مهام دور التمرير خارج الحقل.',
       },
       {
         q: 'To protect the brachial plexus, the anaesthetised patient arms should be:',
@@ -1271,7 +1271,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['إغفالها', 'طلب وضع غطاء قبل الدخول مجدداً', 'الإبلاغ بعد الحالة', 'إغلاق الباب فقط'],
         c: 1,
         e: 'Immediate, respectful correction protects the patient now.',
-        eAr: 'التصحيح الفوري المحترم يحمي المريض الآن.',
+        eAr: 'التصحيح الفوري المحترم يحمي المريض الآن ويحفظ الفريق.',
       },
       {
         q: 'The circulating nurse is the patient advocate, meaning:',
@@ -1382,7 +1382,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الليلة السابقة', 'خلال 60 دقيقة قبل الشق', 'بعد إغلاق الجلد', 'لمدة 7 أيام'],
         c: 1,
         e: 'Tissue levels must be adequate at the moment of incision.',
-        eAr: 'يجب أن تكون مستويات النسيج كافية لحظة الشق.',
+        eAr: 'يجب أن تكون مستويات النسيج كافية لحظة الشق الجراحي.',
       },
       {
         q: 'Surgical prophylaxis is usually stopped after:',
@@ -1427,7 +1427,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['ضغط مضبوط', 'سكري غير مضبوط', 'قلق خفيف', 'استخدام نظارة'],
         c: 1,
         e: 'Hyperglycaemia impairs neutrophil function and healing.',
-        eAr: 'فرط السكر يضعف وظيفة العدلات والشفاء.',
+        eAr: 'فرط السكر يضعف وظيفة العدلات ويؤخر الشفاء.',
       },
       {
         q: 'The time out pauses the team to confirm:',
@@ -1463,7 +1463,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['المد عبر الحقل', 'إبقاء الحقل جافاً واستبدال الملاءات المبللة', 'استخدام مقص غير معقم', 'الانحناء فوق العربة'],
         c: 1,
         e: 'Moisture and reach are the commonest routes of field contamination.',
-        eAr: 'الرطوبة والمد أكثر طرق تلوث الحقل شيوعاً.',
+        eAr: 'الرطوبة والمد أكثر طرق تلوث الحقل المعقم شيوعاً.',
       },
       {
         q: 'Remote infection should be treated before elective surgery because:',
@@ -1556,7 +1556,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الألم والجرح والمجرى', 'المجرى والتنفس والدورة والوعي ثم الموقع والألم', 'التوثيق أولاً', 'ضغط الدم فقط'],
         c: 1,
         e: 'The ABCDE order protects against missing a life threat.',
-        eAr: 'ترتيب ABCDE يحمي من إغفال خطر حياتي.',
+        eAr: 'ترتيب ABCDE يحمي من إغفال خطر حياتي في الإفاقة.',
       },
       {
         q: 'Stridor in recovery most likely indicates:',
@@ -1601,7 +1601,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تعقيد الجراحة', 'الحركة والتنفس والدورة والوعي والأكسجة', 'الألم فقط', 'حجم الجرح'],
         c: 1,
         e: 'It gives a numeric threshold for safe transfer.',
-        eAr: 'يعطي حداً رقمياً للنقل الآمن.',
+        eAr: 'يعطي حداً رقمياً للنقل الآمن من غرفة الإفاقة.',
       },
       {
         q: 'Unrelieved postoperative pain causes:',
@@ -1610,7 +1610,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تسرعاً وتنفساً سطحياً وتأخر حركة', 'تعافياً أسرع', 'انخفاض ضغط فقط', 'لا أثر فسيولوجي'],
         c: 0,
         e: 'Pain is physiological stress, not just discomfort.',
-        eAr: 'الألم إجهاد فسيولوجي لا مجرد انزعاج.',
+        eAr: 'الألم إجهاد فسيولوجي لا مجرد انزعاج نفسي.',
       },
       {
         q: 'Nausea should be treated early because vomiting risks:',
@@ -1739,7 +1739,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['هبوط الضغط', 'التسرع', 'تباطؤ القلب', 'انخفاض الحرارة'],
         c: 1,
         e: 'Compensatory tachycardia appears before blood pressure falls.',
-        eAr: 'التسرع التعويضي يظهر قبل هبوط الضغط.',
+        eAr: 'تسرع القلب التعويضي يظهر قبل هبوط الضغط.',
       },
       {
         q: 'A rising respiratory rate after surgery may indicate:',
@@ -1802,7 +1802,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الراحة الصارمة', 'التنفس العميق والكح والحركة المبكرة', 'تقييد السوائل', 'التهدئة'],
         c: 1,
         e: 'Lung expansion and movement clear secretions.',
-        eAr: 'توسيع الرئة والحركة يزيلان الإفرازات.',
+        eAr: 'توسيع الرئة والحركة يزيلان الإفرازات المحتبسة.',
       },
       {
         q: 'A drain stops draining suddenly after producing blood. The nurse should:',
@@ -1811,7 +1811,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['افتراض توقف النزف', 'تقييم المريض والمصرف والإبلاغ عن انسداد محتمل', 'إزالة المصرف', 'غسله'],
         c: 1,
         e: 'A blocked drain can hide haemorrhage or infection.',
-        eAr: 'المصرف المسدود قد يخفي نزفاً أو عدوى.',
+        eAr: 'المصرف المسدود قد يخفي نزفاً أو عدوى تحت الجرح.',
       },
       {
         q: 'Daily weight is more reliable than intake charts because it:',
@@ -1931,7 +1931,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['حمى خفيفة وزيادة تنفس وهبوط تشبع', 'ارتفاع ضغط فقط', 'تباطؤ قلب', 'كثرة بول'],
         c: 0,
         e: 'Collapsed lung tissue causes shunting and low-grade inflammation.',
-        eAr: 'النسيج المنخمص يسبب تحويلة والتهاباً خفيفاً.',
+        eAr: 'النسيج المنخمص يسبب تحويلة دموية والتهاباً خفيفاً.',
       },
       {
         q: 'The most effective preventive measure is:',
@@ -1940,7 +1940,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['مضادات للجميع', 'التنفس العميق والكح والتنفس الحثي والحركة المبكرة', 'راحة صارمة', 'تقييد سوائل'],
         c: 1,
         e: 'Lung expansion and movement are the core of prevention.',
-        eAr: 'توسيع الرئة والحركة جوهر الوقاية.',
+        eAr: 'توسيع الرئة والحركة جوهر الوقاية من الانخماص.',
       },
       {
         q: 'Why is good pain control part of respiratory prevention?',
@@ -1985,7 +1985,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تستبدل العلاج الطبيعي', 'تعالج العدوى ولا تعيد توسيع الرئة المنخمصة', 'غير لازمة أبداً', 'تُعطى 6 أسابيع'],
         c: 1,
         e: 'Both infection control and lung expansion are required.',
-        eAr: 'مكافحة العدوى وتوسيع الرئة كلاهما مطلوب.',
+        eAr: 'مكافحة العدوى وتوسيع الرئة كلاهما مطلوب معاً.',
       },
       {
         q: 'Aspiration risk is reduced by:',
@@ -1994,7 +1994,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['صيام مطول 24 ساعة', 'فواصل صيام صحيحة وحماية المجرى أثناء التحريض والإفاقة', 'شرب ماء في الغرفة', 'تهدئة قبل التحريض'],
         c: 1,
         e: 'Both stomach content and airway reflexes determine aspiration.',
-        eAr: 'محتوى المعدة ومنعكسات المجرى يحددان الشفط.',
+        eAr: 'محتوى المعدة ومنعكسات المجرى يحددان خطر الشفط.',
       },
       {
         q: 'A patient cannot clear secretions and has crackles and falling saturation. The nurse should:',
@@ -2003,7 +2003,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['إغفالها', 'مساعدة الكح والنظر في الشفط والإبلاغ للمراجعة', 'إعطاء كابت سعال', 'تقييد السوائل'],
         c: 1,
         e: 'Retained secretions worsen collapse and infection.',
-        eAr: 'الإفراز المحتبس يفاقم الانخماص والعدوى.',
+        eAr: 'الإفراز المحتبس يفاقم الانخماص والعدوى معاً.',
       },
       {
         q: 'Which instruction should the nurse give before surgery to reduce lung complications?',
@@ -2021,7 +2021,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تزيد خطر المضاعفات', 'تقلل خطر الالتهاب والجلطات وإصابة الضغط', 'للصغار فقط', 'تتطلب تعافياً كاملاً أولاً'],
         c: 1,
         e: 'Mobilisation is a preventive intervention with wide benefits.',
-        eAr: 'الحركة تدخل وقائي بفوائد واسعة.',
+        eAr: 'الحركة تدخل وقائي بفوائد واسعة على كل الأجهزة.',
       },
     ],
   },
@@ -2105,7 +2105,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الركود وإصابة البطانة وفرط التخثر', 'الألم والتورم والاحمرار', 'الحمى والتسرع وزيادة التنفس', 'نقص الأكسجة والحُماض وهبوط الضغط'],
         c: 0,
         e: 'These three conditions allow a clot to form.',
-        eAr: 'هذه الشروط الثلاثة تتيح تشكل الجلطة.',
+        eAr: 'هذه الشروط الثلاثة تتيح تشكل الجلطة داخل الوريد.',
       },
       {
         q: 'Which is a sign of deep vein thrombosis?',
@@ -2123,7 +2123,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['انخماص', 'انصمام رئوي', 'قلق', 'التهاب رئوي'],
         c: 1,
         e: 'This is a time-critical emergency needing immediate escalation.',
-        eAr: 'هذا طارئ حرج زمنياً يحتاج تصعيداً فورياً.',
+        eAr: 'هذا طارئ حرج زمنياً يحتاج تصعيداً فورياً للفريق.',
       },
       {
         q: 'The first action for suspected pulmonary embolism is:',
@@ -2132,7 +2132,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['دلك الأرجل', 'إجلاس المريض وإعطاء الأكسجين وطلب مساعدة عاجلة', 'تحريك المريض', 'حجب الأكسجين'],
         c: 1,
         e: 'Oxygenation and urgent escalation come before investigation.',
-        eAr: 'الأكسجة والتصعيد العاجل قبل الفحوص.',
+        eAr: 'الأكسجة والتصعيد العاجل قبل الفحوص التشخيصية.',
       },
       {
         q: 'Which measure prevents venous thromboembolism?',
@@ -2141,7 +2141,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['راحة مطولة', 'حركة مبكرة وتمارين أرجل وأجهزة ضغط', 'تقييد سوائل', 'إبقاء الأرجل متدلية'],
         c: 1,
         e: 'Prevention targets stasis and is highly effective.',
-        eAr: 'الوقاية تستهدف الركود وفعالة جداً.',
+        eAr: 'الوقاية تستهدف الركود الوريدي وهي فعالة جداً.',
       },
       {
         q: 'Wound dehiscence means:',
@@ -2150,7 +2150,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['عدوى الجرح', 'تباعد حواف الجرح', 'خروج الأمعاء عبر الجرح', 'ندبة ضخامية'],
         c: 1,
         e: 'Evisceration is the more severe stage where bowel protrudes.',
-        eAr: 'القيلة المرحلة الأشد حيث تخرج الأمعاء.',
+        eAr: 'القيلة المرحلة الأشد حيث تخرج الأمعاء خارج الجرح.',
       },
       {
         q: 'A patient reports a popping sensation and serosanguinous drainage from the abdomen. The nurse should:',
@@ -2306,7 +2306,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['في الراحة فقط', 'في الراحة وعند الحركة مع إعادة تقييم بعد العلاج', 'مرة يومياً', 'فقط إن شكا المريض'],
         c: 1,
         e: 'Movement pain is what limits breathing and walking.',
-        eAr: 'ألم الحركة هو ما يحد من التنفس والمشي.',
+        eAr: 'ألم الحركة هو ما يحد من التنفس والمشي معاً.',
       },
       {
         q: 'Which sign precedes opioid-induced respiratory depression?',
@@ -2324,7 +2324,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['علاج الغثيان', 'عكس آثار الأفيونات كالكبت التنفسي', 'زيادة التسكين', 'منع العدوى'],
         c: 1,
         e: 'It is a competitive antagonist; titrate to adequate breathing.',
-        eAr: 'مضاد تنافسي ويعاير لتنفس كافٍ.',
+        eAr: 'مضاد تنافسي ويعاير لتحقيق تنفس كافٍ وآمن.',
       },
       {
         q: 'With patient-controlled analgesia, the button must be pressed by:',
@@ -2507,7 +2507,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['مدى انتشاره', 'مقدار شبه الخلايا بالنسيج الطبيعي', 'عمر المريض', 'حجم الورم فقط'],
         c: 1,
         e: 'Grade is differentiation; stage is extent.',
-        eAr: 'الدرجة تمايز والمرحلة امتداد.',
+        eAr: 'الدرجة تمايز والمرحلة امتداد، وهما مختلفان تماماً.',
       },
       {
         q: 'Which infection is linked to cervical cancer?',
@@ -2873,7 +2873,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['وريد محيطي صغير', 'خط وريدي مركزي حيث أمكن', 'حقن عضلي', 'موقع تحت الجلد'],
         c: 1,
         e: 'Central access reduces the consequence of extravasation.',
-        eAr: 'الوصول المركزي يقلل عواقب التسرب.',
+        eAr: 'الوصول المركزي يقلل عواقب التسرب خارج الوريد.',
       },
       {
         q: 'During infusion the patient reports burning at the cannula site. The nurse should:',
@@ -3029,7 +3029,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['تُعطى فقط بعد بدء القيء', 'تُعطى بجدول حسب خطر الدواء المقيئ', 'تُعطى أسبوعياً', 'تُعطى فموياً فقط'],
         c: 1,
         e: 'Prophylaxis beats rescue treatment.',
-        eAr: 'الوقاية أفضل من علاج الإنقاذ.',
+        eAr: 'الوقاية أفضل من علاج الإنقاذ المكلف.',
       },
       {
         q: 'Which blood cell line falls first after chemotherapy?',
@@ -3038,7 +3038,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['الحمراء', 'البيضاء', 'الصفيحات', 'بروتينات البلازما'],
         c: 1,
         e: 'The neutrophil nadir is usually around day 7 to 14.',
-        eAr: 'قاع العدلات عادة نحو اليوم 7-14.',
+        eAr: 'قاع العدلات عادة نحو اليوم 7 إلى 14 من الدورة.',
       },
       {
         q: 'A neutropenic patient with a temperature of 38.2 needs:',
@@ -3212,7 +3212,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['في الجسم كله بالتساوي', 'في المنطقة المعالجة', 'في الشعر فقط', 'في الدم فقط'],
         c: 1,
         e: 'Local treatment produces local effects.',
-        eAr: 'العلاج الموضعي ينتج آثاراً موضعية.',
+        eAr: 'العلاج الموضعي ينتج آثاراً موضعية فقط.',
       },
       {
         q: 'A patient receiving external beam radiotherapy is:',
@@ -3248,7 +3248,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['التهاب مخاطية وجفاف فم', 'بيلة دموية', 'اعتلال أعصاب محيطي', 'ساد فقط'],
         c: 0,
         e: 'Salivary glands and oral mucosa lie in the field.',
-        eAr: 'الغدد اللعابية والمخاطية الفموية في الحقل.',
+        eAr: 'الغدد اللعابية والمخاطية الفموية في حقل العلاج.',
       },
       {
         q: 'Pelvic radiotherapy may cause:',
@@ -3395,7 +3395,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['لأن الحمى مزعجة', 'لأن العدوى قد تتطور لإنتان سريعاً دون علامات كلاسيكية', 'لأنه يحتاج صورة صدر', 'لأنه يتطلب عزلاً دائماً'],
         c: 1,
         e: 'Mortality rises steeply with delayed antibiotics.',
-        eAr: 'الوفيات ترتفع بشدة مع تأخر المضادات.',
+        eAr: 'الوفيات ترتفع بشدة مع تأخر المضادات الحيوية.',
       },
       {
         q: 'Antibiotics for febrile neutropenia should be given within:',
@@ -3476,7 +3476,7 @@ const AUTHORED: AuthoredLesson[] = [
         oAr: ['ضماد نظيف جاف', 'احمرار أو إيلام أو إفراز عند موقع الخروج', 'خيط ثابت', 'ضماد شفاف'],
         c: 1,
         e: 'Central line infection is a common and dangerous source.',
-        eAr: 'عدوى الخط المركزي مصدر شائع وخطير.',
+        eAr: 'عدوى الخط المركزي مصدر شائع وخطير للإنتان.',
       },
       {
         q: 'Antipyretics in neutropenic fever should be:',
