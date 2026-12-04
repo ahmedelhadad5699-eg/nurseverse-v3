@@ -19,6 +19,7 @@ import { enableScreens } from 'react-native-screens';
 import type { RootStackParamList, TabParamList } from './types';
 import HomeScreen from '../screens/HomeScreen';
 import LessonsScreen from '../screens/LessonsScreen';
+import LearningPathScreen from '../screens/LearningPathScreen';
 import QuizzesScreen from '../screens/QuizzesScreen';
 import FlashcardsScreen from '../screens/FlashcardsScreen';
 import ToolsScreen from '../screens/ToolsScreen';
@@ -76,7 +77,7 @@ function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): Re
     case 'Home':
       return HomeScreen;
     case 'Learn':
-      return LessonsScreen;
+      return LearningPathScreen;
     case 'Quizzes':
       return QuizzesScreen;
     case 'Flashcards':
