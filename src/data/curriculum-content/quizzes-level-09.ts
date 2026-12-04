@@ -6168,7 +6168,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Dragging damages skin layers.",
-        explanationAr: "السحب يتلف طبقات الجلد."
+        explanationAr: "السحب يتلف طبقات الجلد، فالرفع بدل السحب يقلل قوى القص."
       },
       {
         id: "q-L09-035-06",
@@ -6182,7 +6182,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Full thickness tissue loss.",
-        explanationAr: "فقد نسيج كامل السماكة."
+        explanationAr: "المرحلة الرابعة تعني فقد نسيج كامل السماكة مع عظم أو وتر أو عضلة مكشوفة."
       },
       {
         id: "q-L09-035-07",
@@ -6196,7 +6196,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Avoids direct trochanter pressure.",
-        explanationAr: "يتجنب ضغط المدور المباشر."
+        explanationAr: "وضعية الجانب عند 30 درجة تتجنب الضغط المباشر على المدور."
       },
       {
         id: "q-L09-035-08",
@@ -6210,7 +6210,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Tissue repair needs nutrients.",
-        explanationAr: "إصلاح النسيج يحتاج مغذيات."
+        explanationAr: "إصلاح النسيج يحتاج بروتيناً وسعرات وسوائل كافية."
       },
       {
         id: "q-L09-035-09",
@@ -6238,7 +6238,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Can evolve rapidly into a deep ulcer.",
-        explanationAr: "قد يتطور سريعاً لقرحة عميقة."
+        explanationAr: "جلد داكن أحمر بنفسجي سليم مع ألم فوق العجز يوحي بإصابة نسيج عميقة تتطور سريعاً."
       },
       {
         id: "q-L09-035-11",
@@ -6252,7 +6252,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Base depth cannot be seen.",
-        explanationAr: "لا يمكن رؤية عمق القاعدة."
+        explanationAr: "القرحة المغطاة بوسخ أسود لا يمكن تحديد عمقها، فتُصنف غير قابلة للتصنيف."
       },
       {
         id: "q-L09-035-12",
@@ -6266,7 +6266,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "May need antibiotics or debridement.",
-        explanationAr: "قد تحتاج مضادات أو تنضيراً."
+        explanationAr: "القيح والرائحة والحرارة توحي بعدوى القرحة، فيُبلَّغ ويُؤخذ مسحة حسب البروتوكول."
       }
     ]
   },
@@ -6305,7 +6305,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Ice causes further tissue injury.",
-        explanationAr: "الثلج يسبب أذى إضافياً للنسيج."
+        explanationAr: "الثلج يسبب أذى إضافياً للنسيج المحروق ولا يُوصى به."
       },
       {
         id: "q-L09-036-03",
@@ -6319,7 +6319,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Nerve endings are destroyed.",
-        explanationAr: "نهايات الأعصاب مدمرة."
+        explanationAr: "الحرق كامل السماكة جلدي متين كالجلد المدبوغ وغير مؤلم لدمار النهايات العصبية."
       },
       {
         id: "q-L09-036-04",
@@ -6333,7 +6333,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Guides fluid resuscitation and referral.",
-        explanationAr: "توجه الإنعاش بالسوائل والإحالة."
+        explanationAr: "قاعدة التسعات تقدّر مساحة سطح الحرق وتوجه الإنعاش والإحالة."
       },
       {
         id: "q-L09-036-05",
@@ -6347,7 +6347,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Airway swelling may follow.",
-        explanationAr: "قد يتبعه تورم الطريق الهوائي."
+        explanationAr: "شعر أنف محروق وبحة صوت توحي بإصابة استنشاقية قد يتبعها تورم الطريق الهوائي."
       },
       {
         id: "q-L09-036-06",
@@ -6361,7 +6361,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "High risk of functional loss.",
-        explanationAr: "خطر عالٍ لفقد الوظيفة."
+        explanationAr: "حرق الوجه أو اليدين يحتاج إحالة لوحدة الحروق لخطر فقد الوظيفة."
       },
       {
         id: "q-L09-036-07",
@@ -6389,7 +6389,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Water may activate some chemicals.",
-        explanationAr: "الماء قد ينشط بعض الكيماويات."
+        explanationAr: "المسحوق الكيميائي الجاف يُكنس قبل الغسل لأن الماء قد ينشط بعض المواد."
       },
       {
         id: "q-L09-036-09",
@@ -6417,7 +6417,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Hypothermia worsens outcome.",
-        explanationAr: "انخفاض الحرارة يسيء النتيجة."
+        explanationAr: "الرجفة والبرودة بعد التبريد المطول تستدعي التدفئة وإيقاف التبريد."
       },
       {
         id: "q-L09-036-11",
@@ -6470,7 +6470,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "It guides the first 24 hours of resuscitation.",
-        explanationAr: "توجه أول 24 ساعة من الإنعاش."
+        explanationAr: "معادلة باركلاند توجه السوائل في أول 24 ساعة من الإنعاش."
       },
       {
         id: "q-L09-037-02",
@@ -6484,7 +6484,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Shows adequate perfusion without overload.",
-        explanationAr: "يدل على تروية كافية دون فرط."
+        explanationAr: "هدف البول 0.5 إلى 1 مل لكل كغم في الساعة يدل على تروية كافية دون فرط تحميل."
       },
       {
         id: "q-L09-037-03",
@@ -6498,7 +6498,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Hypermetabolism needs early feeding.",
-        explanationAr: "فرط الاستقلاب يحتاج تغذية مبكرة."
+        explanationAr: "فرط الاستقلاب بعد الحرق يحتاج تغذية مبكرة خلال 24 ساعة."
       },
       {
         id: "q-L09-037-04",
@@ -6512,7 +6512,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "They do not heal well alone.",
-        explanationAr: "لا تلتئم جيداً وحدها."
+        explanationAr: "الحروق العميقة لا تلتئم جيداً وحدها فتحتاج استئصالاً وترقيعاً جلدياً."
       },
       {
         id: "q-L09-037-05",
@@ -6526,7 +6526,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Fluid loss is greatest early.",
-        explanationAr: "فقد السوائل أكبر مبكراً."
+        explanationAr: "نصف السوائل يُعطى في أول ثماني ساعات لأن فقد السوائل أكبر مبكراً."
       },
       {
         id: "q-L09-037-06",
@@ -6554,7 +6554,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Movement preserves joint range.",
-        explanationAr: "الحركة تحفظ مدى المفصل."
+        explanationAr: "العلاج الفيزيائي المبكر يحفظ مدى المفصل ويقلل التقلصات."
       },
       {
         id: "q-L09-037-08",
@@ -6610,7 +6610,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "May need systemic antibiotics.",
-        explanationAr: "قد يحتاج مضادات جهازية."
+        explanationAr: "احمرار منتشر ورائحة كريهة في جرح الحرق يوحي بعدوى تستدعي إبلاغاً ومسحة."
       },
       {
         id: "q-L09-037-12",
@@ -6663,7 +6663,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Expected and harmless effects.",
-        explanationAr: "آثار متوقعة وغير ضارة."
+        explanationAr: "الحديد الفموي يسبب برازاً داكناً وإمساكاً، وهي آثار متوقعة غير ضارة."
       },
       {
         id: "q-L09-038-03",
@@ -6677,7 +6677,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Vitamin C increases absorption.",
-        explanationAr: "فيتامين C يزيد الامتصاص."
+        explanationAr: "فيتامين C يزيد امتصاص الحديد، فيُؤخذ مع الحمضيات."
       },
       {
         id: "q-L09-038-04",
@@ -6719,7 +6719,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Intrinsic factor deficiency prevents absorption.",
-        explanationAr: "نقص العامل الداخلي يمنع الامتصاص."
+        explanationAr: "نقص العامل الداخلي يمنع امتصاص B12، فيُعطى عضلياً مدى الحياة."
       },
       {
         id: "q-L09-038-07",
@@ -6789,7 +6789,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "B12 is found in animal foods.",
-        explanationAr: "B12 يوجد في الأطعمة الحيوانية."
+        explanationAr: "تنميل القدمين والتهاب اللسان عند نباتي يوحي بنقص B12 الموجود في الأطعمة الحيوانية."
       },
       {
         id: "q-L09-038-12",
@@ -6803,7 +6803,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Symptoms suggest GI bleeding.",
-        explanationAr: "الأعراض توحي بنزف هضمي."
+        explanationAr: "الأعراض مع الدوخة توحي بنزف هضمي، فلا تُنسب تلقائياً لتأثير الحديد."
       }
     ]
   },
@@ -6842,7 +6842,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Platelets are needed for clotting.",
-        explanationAr: "الصفيحات لازمة للتخثر."
+        explanationAr: "نقص الصفيحات يسبب كدمات ونزفاً لأنها لازمة لتكوين الخثرة."
       },
       {
         id: "q-L09-039-03",
@@ -6856,7 +6856,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Neutrophils defend against bacteria.",
-        explanationAr: "العدلات تدافع ضد البكتيريا."
+        explanationAr: "العدلات تدافع ضد البكتيريا، فنقصها يرفع خطر العدوى."
       },
       {
         id: "q-L09-039-04",
@@ -6884,7 +6884,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It inhibits tyrosine kinase.",
-        explanationAr: "يثبط التيروزين كيناز."
+        explanationAr: "إيماتينيب يثبط تيروزين كيناز ويُستخدم في اللوكيميا النقوية المزمنة."
       },
       {
         id: "q-L09-039-06",
@@ -6898,7 +6898,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Sepsis can progress rapidly.",
-        explanationAr: "الإنتان قد يتقدم بسرعة."
+        explanationAr: "حرارة قلة العدلات تستدعي مضادات خلال ساعة لأن الإنتان يتقدم سريعاً."
       },
       {
         id: "q-L09-039-07",
@@ -6926,7 +6926,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Immunosuppression makes them unsafe.",
-        explanationAr: "كبت المناعة يجعلها غير آمنة."
+        explanationAr: "اللقاحات الحية غير آمنة مع كبت المناعة، فتُتجنب."
       },
       {
         id: "q-L09-039-09",
@@ -6940,7 +6940,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Reduces mucositis and infection.",
-        explanationAr: "تقلل التهاب المخاطية والعدوى."
+        explanationAr: "فرشاة ناعمة وغسول فموي يقللان التهاب المخاطية والعدوى."
       },
       {
         id: "q-L09-039-10",
@@ -6954,7 +6954,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Neutropenic sepsis is life threatening.",
-        explanationAr: "إنتان قلة العدلات مهدد للحياة."
+        explanationAr: "حرارة 38.5 مع عدلات 0.3 إنتان قلة عدلات مهدد للحياة، فيبدأ مسار الإنتان والمضادات فوراً."
       },
       {
         id: "q-L09-039-11",
@@ -6982,7 +6982,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Preservation options need early discussion.",
-        explanationAr: "خيارات الحفظ تحتاج نقاشاً مبكراً."
+        explanationAr: "خيارات حفظ الخصوبة تحتاج نقاشاً مبكراً قبل بدء العلاج، فتُرتَّب مشورة."
       }
     ]
   },
@@ -7091,7 +7091,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "A mediastinal mass compresses the vein.",
-        explanationAr: "كتلة المنصف تضغط الوريد."
+        explanationAr: "تورم الوجه وضيق النفس يوحي بانسداد الوريد الأجوف العلوي بضغط كتلة المنصف."
       },
       {
         id: "q-L09-040-08",
@@ -7105,7 +7105,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Needs urgent imaging and steroids.",
-        explanationAr: "يحتاج تصويراً عاجلاً وستيرويدات."
+        explanationAr: "ألم الظهر مع ضعف الساقين في اللمفوما يوحي بضغط الحبل الشوكي ويحتاج تصويراً وستيرويدات عاجلة."
       },
       {
         id: "q-L09-040-09",
@@ -7133,7 +7133,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Neutropenic sepsis is an emergency.",
-        explanationAr: "إنتان قلة العدلات طارئة."
+        explanationAr: "حرارة 38.4 مع تدهور عام على R-CHOP تُعالج كإنتان قلة عدلات وتُصعَّد فوراً."
       },
       {
         id: "q-L09-040-11",
@@ -7147,7 +7147,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Chemotherapy may cause infertility.",
-        explanationAr: "الكيميائي قد يسبب عقماً."
+        explanationAr: "العلاج الكيميائي قد يسبب عقراً، فتُناقش حماية الخصوبة قبل البدء."
       },
       {
         id: "q-L09-040-12",
@@ -7186,7 +7186,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "This destroys cell-mediated immunity.",
-        explanationAr: "هذا يدمر المناعة الخلوية."
+        explanationAr: "HIV يصيب خلايا CD4 التائية فيدمر المناعة الخلوية."
       },
       {
         id: "q-L09-041-02",
@@ -7214,7 +7214,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "CD4 guides prophylaxis and staging.",
-        explanationAr: "CD4 يوجه الوقاية والتصنيف."
+        explanationAr: "عدّ CD4 يقيس حالة المناعة ويوجه الوقاية وتصنيف المرض."
       },
       {
         id: "q-L09-041-04",
@@ -7228,7 +7228,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "It occurs with severe immunosuppression.",
-        explanationAr: "تحدث مع كبت مناعة شديد."
+        explanationAr: "التهاب رئة المتكيسة الرئوية يحدث مع كبت مناعة شديد ويُعرّف الإيدز."
       },
       {
         id: "q-L09-041-05",
@@ -7242,7 +7242,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Missed doses allow mutation.",
-        explanationAr: "الجرعات الفائتة تسمح بالطفرات."
+        explanationAr: "الالتزام بالعلاج يكبت الحمل الفيروسي ويمنع الطفرات المقاومة."
       },
       {
         id: "q-L09-041-06",
@@ -7256,7 +7256,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Prevents Pneumocystis pneumonia.",
-        explanationAr: "يمنع التهاب رئة المتكيسة."
+        explanationAr: "كوتريموكسازول يُعطى وقاية عند انخفاض CD4 لمنع التهاب رئة المتكيسة."
       },
       {
         id: "q-L09-041-07",
@@ -7284,7 +7284,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Early prophylaxis reduces risk.",
-        explanationAr: "الوقاية المبكرة تقلل الخطر."
+        explanationAr: "بعد وخز الإبرة يُغسل الموضع ويُبلَّغ ويُقيَّم للوقاية بعد التعرض مبكراً."
       },
       {
         id: "q-L09-041-09",
