@@ -26,7 +26,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "The ampulla of the tube is where sperm meets the ovum.",
-        explanationAr: "أمبولة القناة حيث يلتقي المنوي بالبويضة."
+        explanationAr: "أمبولة قناة فالوب هي المكان الذي يلتقي فيه المنوي بالبويضة عادة، ثم تتحرك البويضة الملقحة نحو الرحم."
       },
       {
         id: "q-L10-001-02",
@@ -40,7 +40,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Oestrogen and progesterone come from the ovary.",
-        explanationAr: "الإستروجين والبروجستيرون من المبيض."
+        explanationAr: "المبيض يفرز الإستروجين والبروجستيرون، وهما الهرمونان اللذان يضبطان بطانة الرحم والدورة."
       },
       {
         id: "q-L10-001-03",
@@ -54,7 +54,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It is assessed after birth for tears.",
-        explanationAr: "يُقيّم بعد الولادة للتمزقات."
+        explanationAr: "العجان هو المنطقة بين فتحة المهبل وفتحة الشرج، ويُفحص بعد الولادة بحثاً عن التمزقات."
       },
       {
         id: "q-L10-001-04",
@@ -67,8 +67,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Candida"
         ],
         correctIndex: 0,
-        explanation: "They produce lactic acid. This supports safe and effective nursing care.",
-        explanationAr: "تنتج حمض اللاكتيك وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Lactobacilli convert glycogen to lactic acid, keeping the vaginal pH low and hostile to pathogens.",
+        explanationAr: "تحول العصيات اللبنية الغليكوجين إلى حمض لاكتيك فتبقى حموضة المهبل منخفضة وتقل العدوى."
       },
       {
         id: "q-L10-001-05",
@@ -82,7 +82,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "It is a main support in the pelvis.",
-        explanationAr: "هو دعامة رئيسية في الحوض."
+        explanationAr: "الرباط القلبي يشد عنق الرحم إلى جدار الحوض، وهو دعامة رئيسية تحفظ وضع الرحم."
       },
       {
         id: "q-L10-001-06",
@@ -95,8 +95,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Hormones"
         ],
         correctIndex: 2,
-        explanation: "They lubricate the vestibule. This supports safe and effective nursing care.",
-        explanationAr: "تزلقان الدهليز وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "They secrete mucus that lubricates the vestibule during sexual arousal.",
+        explanationAr: "تفرز غدتا بارثولين مخاطاً يرطب الدهليز أثناء الإثارة الجنسية."
       },
       {
         id: "q-L10-001-07",
@@ -110,7 +110,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It anastomoses with the ovarian artery.",
-        explanationAr: "تتصل بالشريان المبيضي."
+        explanationAr: "الشريان الرحمي يتصل بالشريان المبيضي، وهذا الاتصال يفسر النزف الغزير عند إصابة أي منهما."
       },
       {
         id: "q-L10-001-08",
@@ -124,7 +124,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "A full bladder affects examination and birth.",
-        explanationAr: "المثانة الممتلئة تؤثر على الفحص والولادة."
+        explanationAr: "المثانة تقع أمام الرحم، والمثانة الممتلئة تعيق الفحص وتُعقد الولادة."
       },
       {
         id: "q-L10-001-09",
@@ -138,7 +138,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "They help prevent prolapse and incontinence.",
-        explanationAr: "تساعد في منع التدلي والسلس."
+        explanationAr: "تمارين قاع الحوض تقوي العضلات التي تدعم الأعضاء الحوضية وتقلل التدلي والسلس."
       },
       {
         id: "q-L10-001-10",
@@ -152,7 +152,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "A Bartholin cyst or abscess causes this.",
-        explanationAr: "كيس أو خراج بارثولين يسبب ذلك."
+        explanationAr: "كيس أو خراج غدة بارثولين يسبب تورماً مؤلماً في الشفرين يزداد عند الجلوس."
       },
       {
         id: "q-L10-001-11",
@@ -166,12 +166,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Dignity and consent are essential.",
-        explanationAr: "الكرامة والموافقة أساسيتان."
+        explanationAr: "شرح الإجراء وضمان الخصوصية ووجود مرافقة يحفظ الكرامة ويحصل على موافقة مستنيرة."
       },
       {
         id: "q-L10-001-12",
-        question: "Which finding after birth needs reporting?",
-        questionAr: "أي موجودة بعد الولادة تحتاج إبلاغاً؟",
+        question: "The finding after birth that needs reporting is:",
+        questionAr: "النتيجة بعد الولادة التي تحتاج إبلاغاً هي:",
         options: [
           "Extending perineal haematoma",
           "Mild afterpains",
@@ -180,7 +180,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "A haematoma can bleed significantly.",
-        explanationAr: "الورم الدموي قد ينزف بشكل كبير."
+        explanationAr: "الورم الدموي العجاني الممتد قد ينزف بكميات كبيرة ويحتاج تقييماً وربما تفريغاً عاجلاً."
       }
     ]
   },
@@ -204,8 +204,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Prolactin"
         ],
         correctIndex: 2,
-        explanation: "The LH surge ruptures the follicle. This supports safe and effective nursing care.",
-        explanationAr: "طفرة LH تمزق الجريب وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "The LH surge ruptures the mature follicle and releases the ovum at mid-cycle.",
+        explanationAr: "طفرة الهرمون اللوتيني تمزق الجريب الناضج وتحرر البويضة في منتصف الدورة."
       },
       {
         id: "q-L10-002-02",
@@ -219,7 +219,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It supports the secretory endometrium.",
-        explanationAr: "يدعم البطانة الإفرازية."
+        explanationAr: "الجسم الأصفر يفرز البروجستيرون الذي يحول البطانة إلى طور إفرازي مهيأ للانغراس."
       },
       {
         id: "q-L10-002-03",
@@ -233,7 +233,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Mid-cycle after follicular growth.",
-        explanationAr: "منتصف الدورة بعد نمو الجريب."
+        explanationAr: "الإباضة تحدث في منتصف الدورة، أي حول اليوم الرابع عشر في دورة من 28 يوماً."
       },
       {
         id: "q-L10-002-04",
@@ -247,7 +247,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "This helps sperm transport.",
-        explanationAr: "هذا يساعد انتقال المنوي."
+        explanationAr: "الإستروجين يجعل مخاط عنق الرحم رقيقاً ومطاطياً ليمر المنوي بسهولة."
       },
       {
         id: "q-L10-002-05",
@@ -261,7 +261,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "The corpus luteum forms then.",
-        explanationAr: "يتكون الجسم الأصفر حينها."
+        explanationAr: "الطور الأصفر يبدأ بعد الإباضة حين يتكون الجسم الأصفر ويفرز البروجستيرون."
       },
       {
         id: "q-L10-002-06",
@@ -274,8 +274,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Rises slightly"
         ],
         correctIndex: 3,
-        explanation: "Progesterone raises it. This supports safe and effective nursing care.",
-        explanationAr: "البروجستيرون يرفعها وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Progesterone raises basal body temperature by about 0.3 degrees after ovulation.",
+        explanationAr: "البروجستيرون يرفع حرارة الجسم القاعدية نحو ثلاث درجات عشرية بعد الإباضة."
       },
       {
         id: "q-L10-002-07",
@@ -288,8 +288,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Ovulation directly"
         ],
         correctIndex: 0,
-        explanation: "It drives follicular development. This supports safe and effective nursing care.",
-        explanationAr: "يقود تطور الجريب وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "FSH drives follicular recruitment and growth in the first half of the cycle.",
+        explanationAr: "الهرمون المنبه للجريب يحفز نمو الجريبات في النصف الأول من الدورة."
       },
       {
         id: "q-L10-002-08",
@@ -302,8 +302,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Oestrogen"
         ],
         correctIndex: 1,
-        explanation: "It controls the pituitary. This supports safe and effective nursing care.",
-        explanationAr: "يتحكم بالنخامية وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "GnRH from the hypothalamus controls the release of FSH and LH from the pituitary.",
+        explanationAr: "GnRH من تحت المهاد يتحكم بإفراز FSH وLH من الغدة النخامية."
       },
       {
         id: "q-L10-002-09",
@@ -317,7 +317,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "It rebuilds the endometrium.",
-        explanationAr: "يعيد بناء بطانة الرحم."
+        explanationAr: "الإستروجين يعيد بناء بطانة الرحم في الطور التكاثري بعد انتهاء الحيض."
       },
       {
         id: "q-L10-002-10",
@@ -331,7 +331,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Anovulation and endocrine causes should be assessed.",
-        explanationAr: "يجب تقييم انعدام الإباضة والأسباب الغدية."
+        explanationAr: "الدورات الأطول من 35 يوماً تستدعي تقييم انعدام الإباضة ووظيفة الغدة الدرقية والبرولاكتين."
       },
       {
         id: "q-L10-002-11",
@@ -345,7 +345,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "The rise follows ovulation.",
-        explanationAr: "الارتفاع يتبع الإباضة."
+        explanationAr: "ارتفاع الحرارة القاعدية بعد منتصف الدورة يدل على أن الإباضة حدثت بالفعل."
       },
       {
         id: "q-L10-002-12",
@@ -359,7 +359,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Hormonal and metabolic factors matter.",
-        explanationAr: "العوامل الهرمونية والاستقلابية مهمة."
+        explanationAr: "لون الشعر لا يؤثر على الدورة، بينما تؤثر الهرمونات والوزن والتوتر والاستقلاب."
       }
     ]
   },
@@ -383,8 +383,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Prostaglandins"
         ],
         correctIndex: 3,
-        explanation: "They increase uterine contractions. This supports safe and effective nursing care.",
-        explanationAr: "تزيد انقباضات الرحم وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Prostaglandins drive strong uterine contractions and cause the cramping of primary dysmenorrhoea.",
+        explanationAr: "البروستاغلاندينات تزيد انقباضات الرحم وتسبب المغص في عسر الطمث الأولي."
       },
       {
         id: "q-L10-003-02",
@@ -398,7 +398,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "It blocks prostaglandin production.",
-        explanationAr: "يحجب إنتاج البروستاغلاندين."
+        explanationAr: "مضادات الالتهاب اللاستيرويدية تحجب إنتاج البروستاغلاندين وهي الخط الأول للعلاج."
       },
       {
         id: "q-L10-003-03",
@@ -412,7 +412,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "In irregular cycles six months applies.",
-        explanationAr: "في الدورات غير المنتظمة ستة أشهر."
+        explanationAr: "انقطاع الطمث الثانوي يعني غياب الدورة ثلاثة أشهر في دورة منتظمة وستة أشهر في غير المنتظمة."
       },
       {
         id: "q-L10-003-04",
@@ -425,13 +425,13 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Spirometry"
         ],
         correctIndex: 2,
-        explanation: "Pregnancy is the commonest cause. This supports safe and effective nursing care.",
-        explanationAr: "الحمل أشيع سبب وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Pregnancy is the commonest cause of amenorrhoea, so a pregnancy test comes first.",
+        explanationAr: "الحمل أشيع سبب لانقطاع الطمث، لذا يبدأ التقييم باختبار الحمل."
       },
       {
         id: "q-L10-003-05",
-        question: "Which finding suggests secondary dysmenorrhoea?",
-        questionAr: "أي موجودة توحي بعسر طمث ثانوي؟",
+        question: "Pain that worsens over time with deep dyspareunia suggests:",
+        questionAr: "ألم يتزايد مع الزمن مع عسر جماع عميق يوحي بـ:",
         options: [
           "Pain only on day 1",
           "Pain since teens",
@@ -440,7 +440,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Suggests endometriosis or similar disease.",
-        explanationAr: "يوحي بالانتباذ الرحمي أو مشابه."
+        explanationAr: "الألم التقدمي مع عسر الجماع العميق يوحي بالانتباذ الرحمي أو مرض حوضيّ آخر."
       },
       {
         id: "q-L10-003-06",
@@ -454,7 +454,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Pituitary adenoma secretes prolactin.",
-        explanationAr: "ورم نخامي يفرز البرولاكتين."
+        explanationAr: "الورم النخامي المفرز للبرولاكتين يرفع مستواه ويكبت GnRH فيتوقف الحيض."
       },
       {
         id: "q-L10-003-07",
@@ -468,7 +468,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Energy deficit suppresses GnRH.",
-        explanationAr: "نقص الطاقة يكبت GnRH."
+        explanationAr: "نقص الطاقة في الرياضة المفرطة يكبت GnRH من تحت المهاد فيتوقف المحور التناسلي."
       },
       {
         id: "q-L10-003-08",
@@ -482,12 +482,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Prostaglandins affect the gut.",
-        explanationAr: "البروستاغلاندينات تؤثر على الأمعاء."
+        explanationAr: "البروستاغلاندينات تؤثر على الأمعاء فتسبب الغثيان والإسهال مع المغص."
       },
       {
         id: "q-L10-003-09",
-        question: "Which sign suggests primary amenorrhoea needing urgent review?",
-        questionAr: "أي علامة في انقطاع الطمث الأولي تحتاج مراجعة عاجلة؟",
+        question: "Primary amenorrhoea needs urgent review when the girl has:",
+        questionAr: "يحتاج انقطاع الطمث الأولي مراجعة عاجلة عندما تكون لدى الفتاة:",
         options: [
           "Periods at 12",
           "Mild cramps",
@@ -496,7 +496,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Suggests delayed puberty or anomaly.",
-        explanationAr: "يوحي بتأخر بلوغ أو شذوذ."
+        explanationAr: "غياب نمو الثدي بحلول سن 13 يوحي بتأخر البلوغ أو شذوذ في المحور أو التشريح."
       },
       {
         id: "q-L10-003-10",
@@ -510,7 +510,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Oestrogen deficiency risks osteoporosis.",
-        explanationAr: "نقص الإستروجين يخاطر بالهشاشة."
+        explanationAr: "نقص الإستروجين في انقطاع الطمث الرياضي يقلل كثافة العظام ويعرض للهشاشة مبكراً."
       },
       {
         id: "q-L10-003-11",
@@ -524,7 +524,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "May need imaging and laparoscopy.",
-        explanationAr: "قد تحتاج تصويراً وتنظيراً."
+        explanationAr: "الألم التقدمي مع النزف الغزير يستدعي تقييماً نسائياً وتصويراً وربما تنظيراً."
       },
       {
         id: "q-L10-003-12",
@@ -538,7 +538,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Early use blocks prostaglandin surge.",
-        explanationAr: "الاستخدام المبكر يحجب طوفان البروستاغلاندين."
+        explanationAr: "البدء بمضاد الالتهاب عند أول علامة نزف يحجب طوفان البروستاغلاندين مبكراً."
       }
     ]
   },
@@ -563,7 +563,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Androgens rise and ovulation is erratic.",
-        explanationAr: "الأندروجينات ترتفع والإباضة مضطربة."
+        explanationAr: "في متلازمة المبيض المتعدد الكيسات ترتفع الأندروجينات وتضطرب الإباضة فتأتي الدورات غير منتظمة."
       },
       {
         id: "q-L10-004-02",
@@ -577,7 +577,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Hyperandrogenism, ovulation dysfunction, polycystic morphology.",
-        explanationAr: "فرط أندروجين وخلل إباضة وشكل متعدد الكيسات."
+        explanationAr: "معايير روتردام تتطلب اثنين من ثلاثة: فرط الأندروجين وخلل الإباضة والشكل متعدد الكيسات في التصوير."
       },
       {
         id: "q-L10-004-03",
@@ -591,7 +591,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Insulin resistance drives hyperinsulinaemia.",
-        explanationAr: "مقاومة الإنسولين تسبب فرط إنسولين."
+        explanationAr: "مقاومة الإنسولين تؤدي إلى فرط إنسولين الدم الذي يحفز إنتاج الأندروجين في المبيض."
       },
       {
         id: "q-L10-004-04",
@@ -605,7 +605,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Even modest loss restores ovulation.",
-        explanationAr: "حتى الفقد البسيط يعيد الإباضة."
+        explanationAr: "فقد الوزن وممارسة الرياضة يعيدان الإباضة حتى مع فقد بسيط بنسبة 5 إلى 10 بالمئة."
       },
       {
         id: "q-L10-004-05",
@@ -619,7 +619,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "It lowers insulin and may restore cycles.",
-        explanationAr: "يخفض الإنسولين وقد يعيد الدورات."
+        explanationAr: "الميتفورمين يحسن حساسية الإنسولين فيخفض مستواه وقد يعيد انتظام الدورات."
       },
       {
         id: "q-L10-004-06",
@@ -633,7 +633,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "It is first-line for ovulation induction.",
-        explanationAr: "هو الأول لتحريض الإباضة."
+        explanationAr: "ليتروزول هو الخط الأول لتحريض الإباضة في متلازمة المبيض المتعدد الكيسات."
       },
       {
         id: "q-L10-004-07",
@@ -647,7 +647,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Unopposed oestrogen thickens the endometrium.",
-        explanationAr: "الإستروجين غير المعاكس يثخن البطانة."
+        explanationAr: "الإستروجين غير المعاكس بالبروجستيرون يثخن البطانة ويزيد خطر فرط التنسج."
       },
       {
         id: "q-L10-004-08",
@@ -661,7 +661,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Androgens affect hair and sebaceous glands.",
-        explanationAr: "الأندروجينات تؤثر على الشعر والغدد الدهنية."
+        explanationAr: "الأندروجينات تحفز بصيلات الشعر والغدد الدهنية فتسبب الشعرانية وحب الشباب."
       },
       {
         id: "q-L10-004-09",
@@ -675,7 +675,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Insulin resistance predisposes to type 2 diabetes.",
-        explanationAr: "مقاومة الإنسولين تهيئ لسكري النوع الثاني."
+        explanationAr: "مقاومة الإنسولين تهيئ لسكري النوع الثاني، لذا يُفحص سكر الصائم أو الهيموغلوبين السكري."
       },
       {
         id: "q-L10-004-10",
@@ -689,7 +689,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Unopposed oestrogen needs protection.",
-        explanationAr: "الإستروجين غير المعاكس يحتاج حماية."
+        explanationAr: "ستة أشهر بلا نزف مع إستروجين غير معاكس تستدعي مناقشة حماية البطانة بالبروجستيرون."
       },
       {
         id: "q-L10-004-11",
@@ -703,12 +703,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Sensitive support improves adherence.",
-        explanationAr: "الدعم الحساس يحسن الالتزام."
+        explanationAr: "الاعتراف بالضيق ومناقشة خيارات العلاج يدعمان الثقة والالتزام بالخطة."
       },
       {
         id: "q-L10-004-12",
-        question: "Which statement shows understanding of PCOS care?",
-        questionAr: "أي عبارة تدل على فهم رعاية PCOS؟",
+        question: "A patient with PCOS shows understanding of her care when she says:",
+        questionAr: "تُظهر المريضة فهمها لرعايتها عندما تقول:",
         options: [
           "I will stop medicines when periods return",
           "I will skip screening",
@@ -717,7 +717,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Long-term lifestyle and screening matter.",
-        explanationAr: "نمط الحياة والفحص طويلا الأمد مهمان."
+        explanationAr: "فقد الوزن التدريجي مع المتابعة والفحص الدوري هما جوهر رعاية متلازمة المبيض المتعدد الكيسات."
       }
     ]
   },
@@ -741,8 +741,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "IUS"
         ],
         correctIndex: 1,
-        explanation: "Only barrier methods do. This supports safe and effective nursing care.",
-        explanationAr: "الطرق الحاجزة فقط تفعل ذلك وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Only barrier methods such as the male condom also prevent sexually transmitted infections.",
+        explanationAr: "الطرق الحاجزة مثل الواقي الذكري هي الوحيدة التي تمنع العدوى المنقولة جنسياً أيضاً."
       },
       {
         id: "q-L10-005-02",
@@ -756,7 +756,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "It is long acting and reversible.",
-        explanationAr: "طويلة المفعول وقابلة للعكس."
+        explanationAr: "الغرسة تحت الجلد طويلة المفعول وقابلة للعكس وتستمر نحو ثلاث سنوات."
       },
       {
         id: "q-L10-005-03",
@@ -770,7 +770,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It delays ovulation before it happens.",
-        explanationAr: "يؤخر الإباضة قبل حدوثها."
+        explanationAr: "وسائل الطوارئ تعمل بتأخير الإباضة، وكلما بدأ الاستخدام أبكر كانت الفعالية أعلى."
       },
       {
         id: "q-L10-005-04",
@@ -784,7 +784,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "It works within five days and prevents implantation.",
-        explanationAr: "يعمل خلال خمسة أيام ويمنع الانغراس."
+        explanationAr: "اللولب النحاسي أكثر وسائل الطوارئ فعالية ويعمل خلال خمسة أيام بمنع الانغراس."
       },
       {
         id: "q-L10-005-05",
@@ -798,7 +798,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Oestrogen raises clot risk.",
-        explanationAr: "الإستروجين يرفع خطر التخثر."
+        explanationAr: "تاريخ التخثر الوريدي يمنع استخدام الحبوب المركبة لأن الإستروجين يرفع خطر الجلطات."
       },
       {
         id: "q-L10-005-06",
@@ -812,7 +812,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Follow local missed pill rules.",
-        explanationAr: "اتبع قواعد الحبة الفائتة المحلية."
+        explanationAr: "تُؤخذ الحبة الفائتة عند التذكر ويُستخدم الواقي إن تأخر الوقت حسب قواعد الحبة الفائتة."
       },
       {
         id: "q-L10-005-07",
@@ -826,7 +826,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Delayed repeat reduces effectiveness.",
-        explanationAr: "التأخير يقلل الفعالية."
+        explanationAr: "حقنة ميدروكسي بروجستيرون تُعطى كل 12 أسبوعاً، والتأخير يقلل الفعالية."
       },
       {
         id: "q-L10-005-08",
@@ -839,8 +839,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Permanent sterilisation"
         ],
         correctIndex: 0,
-        explanation: "It is not an abortifacient. This supports safe and effective nursing care.",
-        explanationAr: "ليس مجهضاً وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Emergency contraception delays or prevents ovulation; it does not end an established pregnancy.",
+        explanationAr: "وسائل الطوارئ تؤخر الإباضة أو تمنعها ولا تُنهي حملاً قائماً، فهي ليست مجهضة."
       },
       {
         id: "q-L10-005-09",
@@ -854,7 +854,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Cardiovascular risk rises.",
-        explanationAr: "الخطر القلبي الوعائي يرتفع."
+        explanationAr: "المدخنات فوق 35 سنة معرضات لخطر قلبي وعائي أعلى مع الطرق الهرمونية المركبة."
       },
       {
         id: "q-L10-005-10",
@@ -868,7 +868,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Oestrogen increases thrombosis risk.",
-        explanationAr: "الإستروجين يزيد خطر التخثر."
+        explanationAr: "ألم وتورم الساق المفاجئ مع الإستروجين يوحي بخثار وريدي عميق ويستدعي تصعيداً عاجلاً."
       },
       {
         id: "q-L10-005-11",
@@ -882,12 +882,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Confidential care supports safety.",
-        explanationAr: "الرعاية السرية تدعم السلامة."
+        explanationAr: "احترام السرية وتقديم المشورة يزيدان احتمال استخدام وسيلة آمنة ويحمي المراهقة."
       },
       {
         id: "q-L10-005-12",
-        question: "Which statement shows understanding of condom use?",
-        questionAr: "أي عبارة تدل على فهم استخدام الواقي؟",
+        question: "A client shows correct condom use when she says:",
+        questionAr: "تُظهر المستفيدة الاستخدام الصحيح للواقي عندما تقول:",
         options: [
           "I will use a new condom each time",
           "I will reuse condoms",
@@ -896,7 +896,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Correct use prevents infection and pregnancy.",
-        explanationAr: "الاستخدام الصحيح يمنع العدوى والحمل."
+        explanationAr: "استخدام واقٍ جديد في كل مرة يمنع الحمل والعدوى المنقولة جنسياً معاً."
       }
     ]
   },
@@ -921,7 +921,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Six months applies over age 35.",
-        explanationAr: "ستة أشهر تنطبق فوق 35."
+        explanationAr: "العقم يعني عدم حدوث حمل بعد 12 شهراً من جماع منتظم دون حماية، وستة أشهر فوق 35 سنة."
       },
       {
         id: "q-L10-006-02",
@@ -934,8 +934,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Mid-luteal progesterone"
         ],
         correctIndex: 3,
-        explanation: "It rises after ovulation. This supports safe and effective nursing care.",
-        explanationAr: "يرتفع بعد الإباضة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Mid-luteal progesterone confirms that ovulation occurred about a week earlier.",
+        explanationAr: "بروجستيرون منتصف الطور الأصفر يرتفع بعد الإباضة ويؤكد حدوثها."
       },
       {
         id: "q-L10-006-03",
@@ -949,7 +949,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Abstinence affects results.",
-        explanationAr: "الامتناع يؤثر على النتائج."
+        explanationAr: "الامتناع من يومين إلى خمسة أيام قبل تحليل المنوي مطلوب لنتيجة موثوقة."
       },
       {
         id: "q-L10-006-04",
@@ -963,7 +963,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "It is recommended before and in early pregnancy.",
-        explanationAr: "يُوصى به قبل وأوائل الحمل."
+        explanationAr: "حمض الفوليك قبل الحمل وفي أوله يقلل عيوب الأنبوب العصبي."
       },
       {
         id: "q-L10-006-05",
@@ -976,8 +976,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Urine culture"
         ],
         correctIndex: 2,
-        explanation: "Dye outlines the tubes. This supports safe and effective nursing care.",
-        explanationAr: "الصبغة ترسم القناتين وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Dye injected through the cervix outlines the tubes and shows whether they are open.",
+        explanationAr: "صبغة تُحقن عبر عنق الرحم ترسم القناتين وتكشف انسدادهما."
       },
       {
         id: "q-L10-006-06",
@@ -990,8 +990,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Induce ovulation"
         ],
         correctIndex: 3,
-        explanation: "It stimulates follicular development. This supports safe and effective nursing care.",
-        explanationAr: "يحفز نمو الجريب وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Letrozole stimulates follicular growth and is first-line for ovulation induction.",
+        explanationAr: "ليتروزول يحفز نمو الجريب وهو الخط الأول لتحريض الإباضة."
       },
       {
         id: "q-L10-006-07",
@@ -1005,7 +1005,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Repair may improve semen quality.",
-        explanationAr: "الإصلاح قد يحسن جودة المنوي."
+        explanationAr: "إصلاح القيلة الدوالية قد يحسن جودة المنوي عند العامل الذكري."
       },
       {
         id: "q-L10-006-08",
@@ -1018,8 +1018,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "High caffeine only"
         ],
         correctIndex: 1,
-        explanation: "Both affect fertility. This supports safe and effective nursing care.",
-        explanationAr: "كلاهما يؤثر على الخصوبة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Smoking and alcohol reduce fertility in both partners, so both should be advised.",
+        explanationAr: "التدخين والكحول يقللان الخصوبة عند الشريكين، لذا تُقدَّم النصيحة لهما معاً."
       },
       {
         id: "q-L10-006-09",
@@ -1033,7 +1033,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Used for severe male factor.",
-        explanationAr: "يُستخدم لعامل ذكري شديد."
+        explanationAr: "الحقن المجهري يُدخل منوياً واحداً في البويضة ويُستخدم للعامل الذكري الشديد."
       },
       {
         id: "q-L10-006-10",
@@ -1047,7 +1047,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Uncertainty needs sensitive support.",
-        explanationAr: "الغموض يحتاج دعماً حساساً."
+        explanationAr: "العقم غير المفسر يحتاج شرحاً صادقاً للخيارات ودعماً عاطفياً مستمراً."
       },
       {
         id: "q-L10-006-11",
@@ -1060,13 +1060,13 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Advise fasting"
         ],
         correctIndex: 0,
-        explanation: "Rare but serious complication.",
-        explanationAr: "مضاعفة نادرة لكنها خطيرة."
+        explanation: "Ovarian hyperstimulation is rare but can cause bloating, pain and fluid shifts, so it must be reported.",
+        explanationAr: "فرط تحفيز المبيض نادر لكنه يسبب انتفاخاً وألماً وتسرب سوائل، ويجب الإبلاغ عنه فوراً."
       },
       {
         id: "q-L10-006-12",
-        question: "Which statement shows supportive practice?",
-        questionAr: "أي عبارة تعكس ممارسة داعمة؟",
+        question: "Supportive practice for infertility is shown by saying:",
+        questionAr: "الممارسة الداعمة في العقم تظهر بقول:",
         options: [
           "I will talk only to the woman",
           "I will involve both partners in every discussion",
@@ -1075,7 +1075,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Infertility affects both partners.",
-        explanationAr: "العقم يؤثر على الشريكين."
+        explanationAr: "العقم يؤثر على الشريكين معاً، فإشراكهما في كل نقاش يدعم العلاقة والقرار."
       }
     ]
   },
@@ -1100,7 +1100,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It sustains progesterone production.",
-        explanationAr: "يحافظ على إنتاج البروجستيرون."
+        explanationAr: "هرمون الحمل hCG يحافظ على الجسم الأصفر فيستمر إفراز البروجستيرون حتى تتكون المشيمة."
       },
       {
         id: "q-L10-007-02",
@@ -1113,8 +1113,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "2 weeks"
         ],
         correctIndex: 0,
-        explanation: "It is first fetal movement. This supports safe and effective nursing care.",
-        explanationAr: "هي أول حركة للجنين وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Quickening is the first fetal movement, felt between 18 and 20 weeks in a first pregnancy.",
+        explanationAr: "الحركة الأولى للجنين تُحس بين الأسبوع 18 و20 في الحمل الأول."
       },
       {
         id: "q-L10-007-03",
@@ -1127,8 +1127,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "2 per cent"
         ],
         correctIndex: 1,
-        explanation: "It supports perfusion of the placenta. This supports safe and effective nursing care.",
-        explanationAr: "يدعم تروية المشيمة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Blood volume rises by 40 to 50 per cent to perfuse the placenta and meet maternal demand.",
+        explanationAr: "يزيد حجم الدم بنسبة 40 إلى 50 بالمئة لتروية المشيمة وتلبية حاجة الأم."
       },
       {
         id: "q-L10-007-04",
@@ -1142,7 +1142,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "It relieves vena cava compression.",
-        explanationAr: "يخفف ضغط الوريد الأجوف."
+        explanationAr: "الوضع الجانبي الأيسر يخفف ضغط الرحم على الوريد الأجوف فيعود ضغط الأم إلى طبيعته."
       },
       {
         id: "q-L10-007-05",
@@ -1156,7 +1156,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Plasma rises more than red cells.",
-        explanationAr: "البلازما تزيد أكثر من الكريات."
+        explanationAr: "البلازما تزيد أكثر من كريات الدم الحمراء فينخفض الهيموغلوبين، وهو فقر دم فسيولوجي."
       },
       {
         id: "q-L10-007-06",
@@ -1170,7 +1170,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "They are usually painless and irregular.",
-        explanationAr: "عادة غير مؤلمة وغير منتظمة."
+        explanationAr: "انقباضات براكستون هيكس غير منتظمة وغير مؤلمة عادة ولا تدل على بدء المخاض."
       },
       {
         id: "q-L10-007-07",
@@ -1184,7 +1184,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "The uterus presses on the bladder.",
-        explanationAr: "الرحم يضغط على المثانة."
+        explanationAr: "الرحم المتضخم يضغط على المثانة فيزيد التبول، وهو عرض طبيعي في الحمل المبكر."
       },
       {
         id: "q-L10-007-08",
@@ -1197,8 +1197,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Postpartum only"
         ],
         correctIndex: 2,
-        explanation: "It rises through pregnancy. This supports safe and effective nursing care.",
-        explanationAr: "يرتفع خلال الحمل وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Cardiac output rises through pregnancy and peaks in the third trimester, about 40 per cent above baseline.",
+        explanationAr: "نتاج القلب يرتفع خلال الحمل ويبلغ ذروته في الثلث الثالث بنحو 40 بالمئة فوق الأساس."
       },
       {
         id: "q-L10-007-09",
@@ -1211,8 +1211,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Rising clotting factors"
         ],
         correctIndex: 3,
-        explanation: "Pregnancy is prothrombotic. This supports safe and effective nursing care.",
-        explanationAr: "الحمل حالة مخثرة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Pregnancy raises clotting factors and lowers fibrinolysis, so it is a prothrombotic state.",
+        explanationAr: "الحمل يرفع عوامل التخثر ويقلل التحلل الليفي، فهو حالة مخثرة تزيد خطر الجلطات."
       },
       {
         id: "q-L10-007-10",
@@ -1226,7 +1226,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "May indicate embolism or cardiac disease.",
-        explanationAr: "قد يدل على صمة أو مرض قلبي."
+        explanationAr: "ضيق النفس عند الراحة مع ألم صدر في الحمل قد يدل على صمة رئوية أو مرض قلبي ويحتاج تصعيداً عاجلاً."
       },
       {
         id: "q-L10-007-11",
@@ -1240,7 +1240,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Reduced movements need prompt review.",
-        explanationAr: "قلة الحركة تحتاج مراجعة عاجلة."
+        explanationAr: "قلة حركة الجنين قد تسبق موت الجنين، لذا تستدعي تقييماً عاجلاً لنبض الجنين وكمية السائل."
       },
       {
         id: "q-L10-007-12",
@@ -1254,7 +1254,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Progesterone slows gut motility.",
-        explanationAr: "البروجستيرون يبطئ حركة الأمعاء."
+        explanationAr: "البروجستيرون يبطئ حركة الأمعاء، فتفيد الألياف والسوائل والنشاط اللطيف في الإمساك."
       }
     ]
   },
@@ -1278,8 +1278,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "40 days"
         ],
         correctIndex: 0,
-        explanation: "It assumes a 28-day cycle. This supports safe and effective nursing care.",
-        explanationAr: "تفترض دورة 28 يوماً وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Naegele rule adds 9 months and 7 days to the first day of the last period, assuming a 28-day cycle.",
+        explanationAr: "قاعدة نيجيل تضيف تسعة أشهر وسبعة أيام على أول يوم من آخر حيض بافتراض دورة 28 يوماً."
       },
       {
         id: "q-L10-008-02",
@@ -1292,8 +1292,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "40 weeks"
         ],
         correctIndex: 1,
-        explanation: "Neural tube closes early. This supports safe and effective nursing care.",
-        explanationAr: "الأنبوب العصبي يُغلق مبكراً وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "The neural tube closes by about 12 weeks, so folic acid matters most in early pregnancy.",
+        explanationAr: "الأنبوب العصبي يُغلق حتى الأسبوع 12، لذا فأهمية حمض الفوليك أكبر في بداية الحمل."
       },
       {
         id: "q-L10-008-03",
@@ -1306,8 +1306,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Birth"
         ],
         correctIndex: 2,
-        explanation: "Before then the uterus is pelvic. This supports safe and effective nursing care.",
-        explanationAr: "قبل ذلك الرحم حوضي وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Before 20 weeks the uterus stays in the pelvis, so fundal height is measured from 20 weeks.",
+        explanationAr: "قبل الأسبوع 20 يبقى الرحم في الحوض، لذا يُقاس ارتفاع الرحم من الأسبوع 20."
       },
       {
         id: "q-L10-008-04",
@@ -1321,7 +1321,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Full history guides risk assessment.",
-        explanationAr: "التاريخ الكامل يوجه تقييم الخطر."
+        explanationAr: "التاريخ التوليدي والطبي الكامل عند الحجز يوجه تقييم الخطر وخطة المتابعة."
       },
       {
         id: "q-L10-008-05",
@@ -1334,8 +1334,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "First pregnancy"
         ],
         correctIndex: 0,
-        explanation: "It raises recurrence risk. This supports safe and effective nursing care.",
-        explanationAr: "يرفع خطر التكرار وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "A previous preterm birth is the strongest predictor of preterm birth, so care is consultant-led.",
+        explanationAr: "الولادة المبكرة السابقة أقوى مؤشر لتكرارها، لذا تكون الرعاية بإشراف استشاري."
       },
       {
         id: "q-L10-008-06",
@@ -1349,7 +1349,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Earlier listening is unreliable.",
-        explanationAr: "السمع المبكر غير موثوق."
+        explanationAr: "سماع نبض الجنين بالدوبلر يبدأ من الأسبوع 12، والسماع المبكر غير موثوق."
       },
       {
         id: "q-L10-008-07",
@@ -1362,8 +1362,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Hearing"
         ],
         correctIndex: 2,
-        explanation: "Deficiency is common. This supports safe and effective nursing care.",
-        explanationAr: "النقص شائع وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Vitamin D supports fetal bone development and is recommended daily in pregnancy.",
+        explanationAr: "فيتامين د يدعم نمو عظام الجنين ويُوصى به يومياً في الحمل."
       },
       {
         id: "q-L10-008-08",
@@ -1377,7 +1377,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It guides postnatal vaccination.",
-        explanationAr: "يوجه التطعيم بعد الولادة."
+        explanationAr: "فحص أضداد الحصبة الألمانية يكشف المناعة ويوجه التطعيم بعد الولادة."
       },
       {
         id: "q-L10-008-09",
@@ -1391,7 +1391,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Balances monitoring with burden.",
-        explanationAr: "يوازن المتابعة والعبء."
+        explanationAr: "من 8 إلى 10 زيارات تناسب الحمل الأول وتوازن بين المراقبة والعبء على المرأة."
       },
       {
         id: "q-L10-008-10",
@@ -1405,7 +1405,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Bleeding needs prompt assessment.",
-        explanationAr: "النزف يحتاج تقييماً عاجلاً."
+        explanationAr: "النزف في الحمل المبكر يستدعي تقييماً عاجلاً لنبض الجنين وفحصاً حوضوياً."
       },
       {
         id: "q-L10-008-11",
@@ -1419,7 +1419,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Safety and confidentiality come first.",
-        explanationAr: "السلامة والسرية أولاً."
+        explanationAr: "الاستماع وضمان السلامة وتقديم دعم متخصص بسرية هي الخطوات الأولى عند كشف العنف الأسري."
       },
       {
         id: "q-L10-008-12",
@@ -1433,7 +1433,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Obesity raises pregnancy risks.",
-        explanationAr: "السمنة ترفع مخاطر الحمل."
+        explanationAr: "السمنة ترفع مخاطر سكري الحمل وما قبل التسمم والجلطات، فتحتاج إحالة لتقييم متخصص."
       }
     ]
   },
@@ -1457,8 +1457,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Birth"
         ],
         correctIndex: 1,
-        explanation: "Organs are visible then. This supports safe and effective nursing care.",
-        explanationAr: "الأعضاء تكون مرئية حينها وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Organs are well visualised between 18 and 21 weeks, which is when the anomaly scan is done.",
+        explanationAr: "تكون الأعضاء واضحة بين الأسبوع 18 و21 وهو موعد فحص التشوهات."
       },
       {
         id: "q-L10-009-02",
@@ -1471,8 +1471,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Cure disease"
         ],
         correctIndex: 2,
-        explanation: "Diagnostic tests confirm. This supports safe and effective nursing care.",
-        explanationAr: "الفحوص التشخيصية تؤكد وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Screening estimates risk; only diagnostic tests such as amniocentesis confirm a diagnosis.",
+        explanationAr: "التحري يقدّر الخطر فقط، والفحوص التشخيصية مثل بزل السلى هي التي تؤكد التشخيص."
       },
       {
         id: "q-L10-009-03",
@@ -1486,7 +1486,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Untreated infection risks preterm birth.",
-        explanationAr: "العدوى غير المعالجة تخاطر بالولادة المبكرة."
+        explanationAr: "زرع البول يكشف البيلة الجرثومية اللاعرضية، وتركها بلا علاج يزيد خطر الولادة المبكرة."
       },
       {
         id: "q-L10-009-04",
@@ -1499,8 +1499,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Hypertension"
         ],
         correctIndex: 0,
-        explanation: "It is an invasive test. This supports safe and effective nursing care.",
-        explanationAr: "هو فحص غازي وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Amniocentesis is invasive and carries a small risk of miscarriage, so consent must be informed.",
+        explanationAr: "بزل السلى فحص غازي يحمل خطراً صغيراً للإجهاض، لذا يجب أن تكون الموافقة مستنيرة."
       },
       {
         id: "q-L10-009-05",
@@ -1514,7 +1514,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Insulin resistance rises in mid-pregnancy.",
-        explanationAr: "مقاومة الإنسولين ترتفع في منتصف الحمل."
+        explanationAr: "مقاومة الإنسولين ترتفع في منتصف الحمل، لذا يُجرى فحص تحمل الغلوكوز بين 24 و28 أسبوعاً."
       },
       {
         id: "q-L10-009-06",
@@ -1528,7 +1528,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Newborn vaccination and immunoglobulin protect.",
-        explanationAr: "تطعيم المولود والغلوبولين يحميان."
+        explanationAr: "فحص التهاب الكبد B يمنع الانتقال العمودي لأن تطعيم المولود والغلوبولين المناعي يحميان."
       },
       {
         id: "q-L10-009-07",
@@ -1541,13 +1541,13 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Assess fetal growth"
         ],
         correctIndex: 3,
-        explanation: "It detects growth restriction. This supports safe and effective nursing care.",
-        explanationAr: "يكشف تقييد النمو وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Plotting symphysis-fundal height on a chart detects growth restriction and macrosomia.",
+        explanationAr: "رسم ارتفاع قاع الرحم على مخطط يكشف تقييد النمو وضخامة الجنين."
       },
       {
         id: "q-L10-009-08",
-        question: "Which is a sign of fetal compromise?",
-        questionAr: "أي علامة على تأذي الجنين؟",
+        question: "A sign of fetal compromise is:",
+        questionAr: "من علامات تأذي الجنين:",
         options: [
           "Reduced fetal movements",
           "Increased appetite",
@@ -1556,7 +1556,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Needs immediate assessment.",
-        explanationAr: "يحتاج تقييماً فورياً."
+        explanationAr: "قلة حركة الجنين علامة على تأثر الجنين وتحتاج تقييماً فورياً."
       },
       {
         id: "q-L10-009-09",
@@ -1569,8 +1569,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Kidney size"
         ],
         correctIndex: 1,
-        explanation: "It detects placental resistance. This supports safe and effective nursing care.",
-        explanationAr: "يكشف مقاومة المشيمة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Umbilical artery Doppler shows placental resistance and helps time delivery in growth restriction.",
+        explanationAr: "دوبلر الشريان السري يكشف مقاومة المشيمة ويساعد في توقيت الولادة عند تقييد النمو."
       },
       {
         id: "q-L10-009-10",
@@ -1584,7 +1584,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Counselling must avoid pressure.",
-        explanationAr: "الإرشاد يجب أن يتجنب الضغط."
+        explanationAr: "النتيجة العالية تقدير خطر لا تشخيص، والإرشاد يجب أن يشرح الخيارات دون ضغط."
       },
       {
         id: "q-L10-009-11",
@@ -1598,12 +1598,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Reduced movements can precede stillbirth.",
-        explanationAr: "قلة الحركة قد تسبق موت الجنين."
+        explanationAr: "قلة الحركة قد تسبق موت الجنين، لذا الأولوية تقييم عاجل لنبض الجنين."
       },
       {
         id: "q-L10-009-12",
-        question: "Which statement shows understanding of screening?",
-        questionAr: "أي عبارة تدل على فهم التحري؟",
+        question: "Screening is understood correctly when the client says:",
+        questionAr: "يُفهم التحري فهماً صحيحاً عندما تقول المستفيدة:",
         options: [
           "A normal screen does not guarantee a healthy baby",
           "A screen diagnoses all conditions",
@@ -1611,8 +1611,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Screening replaces ultrasound"
         ],
         correctIndex: 0,
-        explanation: "Screening has limits. This supports safe and effective nursing care.",
-        explanationAr: "للتحري حدود وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Screening has limits: a low-risk result lowers but does not remove the chance of a problem.",
+        explanationAr: "للتحري حدود، فالنتيجة منخفضة الخطر تقلل الاحتمال ولا تلغيه."
       }
     ]
   },
@@ -1636,8 +1636,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "2000 kcal"
         ],
         correctIndex: 2,
-        explanation: "Eating for two is a myth. This supports safe and effective nursing care.",
-        explanationAr: "الأكل لاثنين خرافة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "No extra energy is needed in the first trimester; the eating-for-two idea is a myth.",
+        explanationAr: "لا حاجة لطاقة إضافية في الثلث الأول، وفكرة الأكل لاثنين خرافة."
       },
       {
         id: "q-L10-010-02",
@@ -1651,7 +1651,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It is needed before conception and early.",
-        explanationAr: "يلزم قبل الحمل ومبكراً."
+        explanationAr: "حمض الفوليك يلزم قبل الحمل وفي أوله لمنع عيوب الأنبوب العصبي."
       },
       {
         id: "q-L10-010-03",
@@ -1664,8 +1664,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Pasteurised milk"
         ],
         correctIndex: 0,
-        explanation: "Listeria risk. This supports safe and effective nursing care.",
-        explanationAr: "خطر الليستيريا وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Unpasteurised cheese can carry listeria, which crosses the placenta and harms the fetus.",
+        explanationAr: "الجبن غير المبستر قد يحمل الليستيريا التي تعبر المشيمة وتؤذي الجنين."
       },
       {
         id: "q-L10-010-04",
@@ -1679,7 +1679,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "High intake is linked to low birth weight.",
-        explanationAr: "الكمية العالية ترتبط بانخفاض وزن الولادة."
+        explanationAr: "يُحدد الكافيين بنحو 200 ملغم يومياً لأن الكميات العالية ترتبط بانخفاض وزن الولادة."
       },
       {
         id: "q-L10-010-05",
@@ -1692,8 +1692,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Iron"
         ],
         correctIndex: 2,
-        explanation: "It is recommended daily. This supports safe and effective nursing care.",
-        explanationAr: "يُوصى به يومياً وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Vitamin D is recommended daily and supports calcium absorption and fetal bone growth.",
+        explanationAr: "فيتامين د يُوصى به يومياً ويدعم امتصاص الكالسيوم ونمو عظام الجنين."
       },
       {
         id: "q-L10-010-06",
@@ -1707,7 +1707,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Avoid liver and high-dose supplements.",
-        explanationAr: "تجنب الكبد والمكملات العالية."
+        explanationAr: "فيتامين أ بجرعات عالية ماسخ، لذا تُتجنب الكبد والمكملات عالية الجرعة."
       },
       {
         id: "q-L10-010-07",
@@ -1721,7 +1721,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Mercury accumulates in large fish.",
-        explanationAr: "الزئبق يتراكم في الأسماك الكبيرة."
+        explanationAr: "الزئبق يتراكم في الأسماك الكبيرة كالقرش، لذا تُتجنب في الحمل."
       },
       {
         id: "q-L10-010-08",
@@ -1734,8 +1734,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Bed rest"
         ],
         correctIndex: 1,
-        explanation: "It improves outcomes. This supports safe and effective nursing care.",
-        explanationAr: "يحسن النتائج وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "150 minutes of moderate activity weekly improves maternal fitness and pregnancy outcomes.",
+        explanationAr: "150 دقيقة أسبوعياً من النشاط المعتدل تحسن لياقة الأم ونتائج الحمل."
       },
       {
         id: "q-L10-010-09",
@@ -1749,7 +1749,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Take with citrus or juice.",
-        explanationAr: "خذه مع الحمضيات أو العصير."
+        explanationAr: "فيتامين ج يزيد امتصاص الحديد، لذا يُؤخذ الحديد مع الحمضيات أو العصير."
       },
       {
         id: "q-L10-010-10",
@@ -1763,7 +1763,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Higher dose is needed for recurrence prevention.",
-        explanationAr: "الجرعة الأعلى لازمة لمنع التكرار."
+        explanationAr: "الجرعة 5 ملغم يومياً قبل الحمل وحتى الأسبوع 12 لازمة لمنع تكرار عيوب الأنبوب العصبي."
       },
       {
         id: "q-L10-010-11",
@@ -1777,12 +1777,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Dehydration and ketosis need management.",
-        explanationAr: "الجفاف والكيتون يحتاجان تدبيراً."
+        explanationAr: "القيء المفرط قد يسبب جفافاً وكيتوناً، فيحتاج تقييماً وسوائل وريدية ومضاد قيء."
       },
       {
         id: "q-L10-010-12",
-        question: "Which statement shows safe food practice?",
-        questionAr: "أي عبارة تدل على ممارسة غذائية آمنة؟",
+        question: "Safe food practice in pregnancy is shown by saying:",
+        questionAr: "الممارسة الغذائية الآمنة في الحمل تظهر بقول:",
         options: [
           "I will eat raw eggs",
           "I will cook meat thoroughly and wash vegetables",
@@ -1791,7 +1791,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Prevents listeria and salmonella.",
-        explanationAr: "يمنع الليستيريا والسالمونيلا."
+        explanationAr: "طهي اللحم جيداً وغسل الخضار يمنعان الليستيريا والسالمونيلا."
       }
     ]
   },
@@ -1816,7 +1816,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "This threshold triggers assessment.",
-        explanationAr: "هذه العتبة تستدعي التقييم."
+        explanationAr: "يُعرّف ارتفاع الضغط في الحمل بـ140/90 أو أكثر، وهذه العتبة تستدعي التقييم."
       },
       {
         id: "q-L10-011-02",
@@ -1829,8 +1829,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "After birth"
         ],
         correctIndex: 0,
-        explanation: "It predates the pregnancy change. This supports safe and effective nursing care.",
-        explanationAr: "يسبق تغير الحمل وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Chronic hypertension is present before 20 weeks or before conception.",
+        explanationAr: "ارتفاع الضغط المزمن موجود قبل الأسبوع 20 أو قبل الحمل."
       },
       {
         id: "q-L10-011-03",
@@ -1844,7 +1844,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "ACE inhibitors and ARBs are contraindicated.",
-        explanationAr: "مثبطات الإنزيم مضادة الاستطباب."
+        explanationAr: "لابيتالول آمن في الحمل، بينما مثبطات الإنزيم المحول وحاصرات مستقبلات الأنجيوتنسين مضادة الاستطباب."
       },
       {
         id: "q-L10-011-04",
@@ -1858,7 +1858,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Early prophylaxis reduces risk.",
-        explanationAr: "الوقاية المبكرة تقلل الخطر."
+        explanationAr: "الأسبرين بجرعة منخفضة يبدأ من الأسبوع 12 للوقاية من ما قبل التسمم عند عالي الخطورة."
       },
       {
         id: "q-L10-011-05",
@@ -1871,8 +1871,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Headache with visual disturbance"
         ],
         correctIndex: 3,
-        explanation: "Needs urgent assessment. This supports safe and effective nursing care.",
-        explanationAr: "يحتاج تقييماً عاجلاً وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Headache with visual disturbance suggests severe pre-eclampsia and needs urgent assessment.",
+        explanationAr: "الصداع مع اضطراب الرؤية يوحي بما قبل تسمم حمل شديد ويحتاج تقييماً عاجلاً."
       },
       {
         id: "q-L10-011-06",
@@ -1886,7 +1886,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Perfusion depends on maternal pressure.",
-        explanationAr: "التروية تعتمد على ضغط الأم."
+        explanationAr: "خفض الضغط أكثر من اللازم يقلل تروية المشيمة، لذا يُستهدف خفض معتدل."
       },
       {
         id: "q-L10-011-07",
@@ -1900,7 +1900,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Persistence suggests chronic disease.",
-        explanationAr: "الاستمرار يوحي بمرض مزمن."
+        explanationAr: "ارتفاع الضغط الحملي يزول عادة خلال 12 أسبوعاً بعد الولادة، واستمراره يوحي بمرض مزمن."
       },
       {
         id: "q-L10-011-08",
@@ -1914,7 +1914,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "It quantifies protein loss.",
-        explanationAr: "يحدد كمية فقد البروتين."
+        explanationAr: "نسبة البروتين إلى الكرياتينين في البول تحدد كمية فقد البروتين بدقة."
       },
       {
         id: "q-L10-011-09",
@@ -1927,8 +1927,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Previous pre-eclampsia"
         ],
         correctIndex: 3,
-        explanation: "History is the strongest predictor. This supports safe and effective nursing care.",
-        explanationAr: "التاريخ أقوى مؤشر وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "A history of pre-eclampsia is the strongest single predictor of recurrence.",
+        explanationAr: "تاريخ ما قبل التسمم أقوى مؤشر منفرد على تكراره في حمل لاحق."
       },
       {
         id: "q-L10-011-10",
@@ -1941,8 +1941,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Ignore"
         ],
         correctIndex: 0,
-        explanation: "Risk of stroke and eclampsia. This supports safe and effective nursing care.",
-        explanationAr: "خطر السكتة والإرجاج وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Severe hypertension at 165/110 risks stroke and eclampsia, so it needs urgent treatment.",
+        explanationAr: "الضغط 165/110 يعرض لخطر السكتة والإرجاج ويحتاج علاجاً عاجلاً."
       },
       {
         id: "q-L10-011-11",
@@ -1956,7 +1956,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Stopping can cause rebound hypertension.",
-        explanationAr: "الإيقاف قد يسبب ارتفاعاً ارتدادياً."
+        explanationAr: "الإيقاف المفاجئ للابيتالول قد يسبب ارتفاعاً ارتدادياً في الضغط، لذا يستمر حسب الوصفة مع مراجعة الفريق."
       },
       {
         id: "q-L10-011-12",
@@ -1995,7 +1995,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "It is defined by timing and organ involvement.",
-        explanationAr: "يُعرّف بالتوقيت وإصابة الأعضاء."
+        explanationAr: "يُعرّف ما قبل التسمم بحدوثه بعد الأسبوع 20 مع بروتينية أو إصابة أعضاء."
       },
       {
         id: "q-L10-012-02",
@@ -2008,8 +2008,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "120/70"
         ],
         correctIndex: 1,
-        explanation: "This needs urgent treatment. This supports safe and effective nursing care.",
-        explanationAr: "يحتاج علاجاً عاجلاً وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Severe hypertension is 160/110 or more and needs urgent treatment to prevent stroke.",
+        explanationAr: "الضغط الشديد 160/110 أو أكثر ويحتاج علاجاً عاجلاً لمنع السكتة."
       },
       {
         id: "q-L10-012-03",
@@ -2023,7 +2023,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "It is used in severe disease.",
-        explanationAr: "يُستخدم في المرض الشديد."
+        explanationAr: "كبريتات المغنيسيوم تُعطى في المرض الشديد للوقاية من النوبات وضبطها."
       },
       {
         id: "q-L10-012-04",
@@ -2036,8 +2036,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Visual flashes"
         ],
         correctIndex: 3,
-        explanation: "Suggests cerebral involvement. This supports safe and effective nursing care.",
-        explanationAr: "يوحي بإصابة دماغية وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Visual flashes suggest cerebral involvement and mark pre-eclampsia as severe.",
+        explanationAr: "ومضات الرؤية توحي بإصابة دماغية وتجعل ما قبل التسمم شديداً."
       },
       {
         id: "q-L10-012-05",
@@ -2050,8 +2050,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Appetite"
         ],
         correctIndex: 0,
-        explanation: "Reflexes disappear early. This supports safe and effective nursing care.",
-        explanationAr: "المنعكسات تختفي مبكراً وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Respiratory rate, reflexes and urine output are checked because reflexes fade first.",
+        explanationAr: "تُراقب سرعة التنفس والمنعكسات وإدرار البول لأن المنعكسات تختفي أولاً."
       },
       {
         id: "q-L10-012-06",
@@ -2065,7 +2065,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Keep it available at the bedside.",
-        explanationAr: "أبقِه متاحاً بجانب السرير."
+        explanationAr: "غلوكونات الكالسيوم هو الترياق ويجب أن يبقى جاهزاً بجانب سرير المرأة."
       },
       {
         id: "q-L10-012-07",
@@ -2078,8 +2078,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Aspirin"
         ],
         correctIndex: 2,
-        explanation: "The placenta must be removed. This supports safe and effective nursing care.",
-        explanationAr: "يجب إزالة المشيمة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Delivery is the definitive treatment because the placenta is the source of the disease.",
+        explanationAr: "الولادة هي العلاج الحاسم لأن المشيمة مصدر المرض."
       },
       {
         id: "q-L10-012-08",
@@ -2093,7 +2093,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Endothelial leak predisposes to it.",
-        explanationAr: "التسرب الباطني يهيئ لها."
+        explanationAr: "التسرب الباطني للأوعية يهيئ لاحتباس السوائل والوذمة الرئوية، لذا تُقيد السوائل."
       },
       {
         id: "q-L10-012-09",
@@ -2107,7 +2107,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "They reduce neonatal respiratory problems.",
-        explanationAr: "تقلل مشاكل تنفس المولود."
+        explanationAr: "الكورتيكوستيرويدات بين 24 و34 أسبوعاً تسرع نضج رئة الجنين وتقلل مشاكل التنفس."
       },
       {
         id: "q-L10-012-10",
@@ -2120,8 +2120,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Observe"
         ],
         correctIndex: 1,
-        explanation: "This is magnesium toxicity. This supports safe and effective nursing care.",
-        explanationAr: "هذه سمية مغنيزيوم وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "A respiratory rate of 10 with absent reflexes is magnesium toxicity; stop the infusion and call urgently.",
+        explanationAr: "تنفس 10 مع غياب المنعكسات سمية مغنيزيوم، فأوقف التسريب واطلب المساعدة فوراً."
       },
       {
         id: "q-L10-012-11",
@@ -2135,12 +2135,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Needs urgent blood tests and escalation.",
-        explanationAr: "يحتاج تحاليل عاجلة وتصعيداً."
+        explanationAr: "ألم شرسوفي مفاجئ مع قيء يوحي بمتلازمة HELLP أو إصابة كبدية ويحتاج تحاليل عاجلة."
       },
       {
         id: "q-L10-012-12",
-        question: "Which care reduces seizure risk in severe pre-eclampsia?",
-        questionAr: "أي رعاية تقلل خطر النوبات في الشديد؟",
+        question: "Seizure risk in severe pre-eclampsia falls with:",
+        questionAr: "يقل خطر النوبات في ما قبل التسمم الشديد بـ:",
         options: [
           "Bright lights and many visitors",
           "Loud noise",
@@ -2149,7 +2149,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Stimulation can trigger seizures.",
-        explanationAr: "التنبيه قد يثير النوبات."
+        explanationAr: "البيئة الهادئة المعتمة وتقليل التنبيه يقللان خطر النوبات في ما قبل التسمم الشديد."
       }
     ]
   },
@@ -2173,8 +2173,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Oedema only"
         ],
         correctIndex: 1,
-        explanation: "Another cause must be excluded, which supports safe and effective nursing care.",
-        explanationAr: "يجب استبعاد سبب آخر وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Eclampsia is a seizure in a woman with pre-eclampsia once other causes are excluded.",
+        explanationAr: "الإرجاج نوبة تشنج عند امرأة لديها ما قبل تسمم بعد استبعاد الأسباب الأخرى."
       },
       {
         id: "q-L10-013-02",
@@ -2188,7 +2188,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "It controls and prevents seizures.",
-        explanationAr: "يضبط النوبات ويمنعها."
+        explanationAr: "كبريتات المغنيسيوم تضبط النوبة وتمنع تكرارها وهي دواء الاختيار."
       },
       {
         id: "q-L10-013-03",
@@ -2202,7 +2202,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It is a severe variant of pre-eclampsia.",
-        explanationAr: "هي شكل شديد من ما قبل الإرجاج."
+        explanationAr: "HELLP يعني انحلال الدم وارتفاع إنزيمات الكبد ونقص الصفيحات، وهو شكل شديد من ما قبل التسمم."
       },
       {
         id: "q-L10-013-04",
@@ -2216,12 +2216,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Protects the airway and reduces vena cava compression.",
-        explanationAr: "تحمي الطريق الهوائي وتقلل ضغط الوريد الأجوف."
+        explanationAr: "الوضع الجانبي الأيسر يحمي الطريق الهوائي ويقلل ضغط الرحم على الوريد الأجوف."
       },
       {
         id: "q-L10-013-05",
-        question: "Which sign suggests HELLP?",
-        questionAr: "أي علامة توحي بـ HELLP؟",
+        question: "A sign that suggests HELLP is:",
+        questionAr: "من العلامات التي توحي بمتلازمة HELLP:",
         options: [
           "Mild ankle swelling",
           "Right upper quadrant pain with low platelets",
@@ -2230,7 +2230,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Liver involvement and thrombocytopenia.",
-        explanationAr: "إصابة كبدية ونقص صفيحات."
+        explanationAr: "ألم الربع العلوي الأيمن مع نقص الصفيحات يدل على إصابة كبدية ونقص صفيحات."
       },
       {
         id: "q-L10-013-06",
@@ -2244,7 +2244,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Reflexes disappear before respiratory depression.",
-        explanationAr: "المنعكسات تختفي قبل كبت التنفس."
+        explanationAr: "غياب المنعكسات الوترية العميقة يسبق كبت التنفس في سمية المغنيسيوم."
       },
       {
         id: "q-L10-013-07",
@@ -2258,12 +2258,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Subcapsular haematoma can rupture.",
-        explanationAr: "الورم الدموي تحت المحفظة قد يتمزق."
+        explanationAr: "الورم الدموي تحت محفظة الكبد قد يتمزق ويسبب نزفاً مهدداً للحياة."
       },
       {
         id: "q-L10-013-08",
-        question: "Which care reduces seizure triggers?",
-        questionAr: "أي رعاية تقلل محرضات النوبات؟",
+        question: "Seizure triggers are reduced by:",
+        questionAr: "تُقلل محرضات النوبات بـ:",
         options: [
           "Quiet dark room and minimal stimulation",
           "Bright lights",
@@ -2272,7 +2272,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Stimulation may provoke seizures.",
-        explanationAr: "التنبيه قد يثير النوبات."
+        explanationAr: "الغرفة الهادئة المعتمة وتقليل التنبيه يقللان محفزات النوبة."
       },
       {
         id: "q-L10-013-09",
@@ -2286,7 +2286,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Oliguria raises magnesium levels.",
-        explanationAr: "قلة البول ترفع مستويات المغنيزيوم."
+        explanationAr: "قلة البول ترفع مستوى المغنيسيوم وتكشف إصابة كلوية، لذا يُراقب الإدرار بدقة."
       },
       {
         id: "q-L10-013-10",
@@ -2300,7 +2300,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Airway and safety come first.",
-        explanationAr: "الطريق الهوائي والسلامة أولاً."
+        explanationAr: "الطريق الهوائي والسلامة أولاً: اطلب المساعدة واحمِ الطريق الهوائي وأعطِ أكسجيناً."
       },
       {
         id: "q-L10-013-11",
@@ -2314,7 +2314,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "This is life-threatening toxicity.",
-        explanationAr: "هذه سمية مهددة للحياة."
+        explanationAr: "غياب المنعكسات مع تنفس 9 سمية مهددة للحياة تستدعي إيقاف المغنيسيوم وترياق الكالسيوم."
       },
       {
         id: "q-L10-013-12",
@@ -2328,7 +2328,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Postpartum surveillance matters.",
-        explanationAr: "مراقبة ما بعد الولادة مهمة."
+        explanationAr: "نعم، قد تحدث النوبات حتى نحو أربعة أسابيع بعد الولادة، لذا تستمر المراقبة."
       }
     ]
   },
@@ -2353,7 +2353,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Insulin resistance peaks then.",
-        explanationAr: "مقاومة الإنسولين تبلغ ذروتها حينها."
+        explanationAr: "يُفحص سكري الحمل بين 24 و28 أسبوعاً حين تبلغ مقاومة الإنسولين ذروتها."
       },
       {
         id: "q-L10-014-02",
@@ -2367,7 +2367,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It measures glucose response.",
-        explanationAr: "يقيس استجابة الغلوكوز."
+        explanationAr: "فحص تحمل الغلوكوز الفموي بـ75 غم يقيس استجابة الجسم للغلوكوز."
       },
       {
         id: "q-L10-014-03",
@@ -2381,7 +2381,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Maternal glucose crosses the placenta.",
-        explanationAr: "غلوكوز الأم يعبر المشيمة."
+        explanationAr: "غلوكوز الأم يعبر المشيمة فيفرز جنينها إنسوليناً أكثر وتحدث الضخامة."
       },
       {
         id: "q-L10-014-04",
@@ -2395,7 +2395,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "High fetal insulin persists after birth.",
-        explanationAr: "إنسولين الجنين المرتفع يستمر بعد الولادة."
+        explanationAr: "إنسولين الجنين المرتفع يستمر بعد الولادة فيسبب نقص السكر عند المولود."
       },
       {
         id: "q-L10-014-05",
@@ -2409,7 +2409,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Many women reach targets with lifestyle.",
-        explanationAr: "كثيرات يصلن للأهداف بنمط الحياة."
+        explanationAr: "الحمية والنشاط هما الخط الأول، وكثيرات يصلن إلى الأهداف دون دواء."
       },
       {
         id: "q-L10-014-06",
@@ -2423,7 +2423,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Tight control reduces complications.",
-        explanationAr: "الضبط الدقيق يقلل المضاعفات."
+        explanationAr: "هدف سكر الصائم أقل من 5.3 مللي مول لكل لتر، والضبط الدقيق يقلل المضاعفات."
       },
       {
         id: "q-L10-014-07",
@@ -2437,7 +2437,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "It improves insulin sensitivity.",
-        explanationAr: "يحسن حساسية الإنسولين."
+        explanationAr: "الميتفورمين قد يُستخدم إذا فشل نمط الحياة، لأنه يحسن حساسية الإنسولين."
       },
       {
         id: "q-L10-014-08",
@@ -2450,8 +2450,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Never"
         ],
         correctIndex: 1,
-        explanation: "It detects persisting diabetes, which supports safe and effective nursing care.",
-        explanationAr: "يكشف السكري المستمر وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Postnatal testing at 6 to 13 weeks detects diabetes that has persisted after birth.",
+        explanationAr: "فحص ما بعد الولادة بين 6 و13 أسبوعاً يكشف السكري المستمر بعد الحمل."
       },
       {
         id: "q-L10-014-09",
@@ -2465,7 +2465,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Previous macrosomia predicts recurrence.",
-        explanationAr: "ضخامة سابقة تنبئ بالتكرار."
+        explanationAr: "ولادة طفل ضخم سابقاً تنبئ بتكرار سكري الحمل في الحمل التالي."
       },
       {
         id: "q-L10-014-10",
@@ -2479,7 +2479,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Neonatal hypoglycaemia needs prompt treatment.",
-        explanationAr: "نقص سكر المولود يحتاج علاجاً عاجلاً."
+        explanationAr: "نقص سكر المولود يسبب الرعشة، فيُفحص السكر ويُغذّى مبكراً."
       },
       {
         id: "q-L10-014-11",
@@ -2493,7 +2493,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Maternal hypoglycaemia is dangerous.",
-        explanationAr: "نقص السكر الأمومي خطير."
+        explanationAr: "سكر 3.0 مع تعرق نقص سكر أمومي يستدعي سكراً سريعاً وإعادة الفحص."
       },
       {
         id: "q-L10-014-12",
@@ -2507,7 +2507,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Lifestyle change is effective.",
-        explanationAr: "تغيير نمط الحياة فعال."
+        explanationAr: "فقد الوزن والنشاط والفحص الدوري تقلل خطر سكري النوع الثاني بعد سكري الحمل."
       }
     ]
   },
@@ -2532,7 +2532,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "The uterus stays soft and non-tender.",
-        explanationAr: "يبقى الرحم ليناً غير مؤلم."
+        explanationAr: "النزف الأحمر الفاتح غير المؤلم مع رحم لين يوحي بالمشيمة المنزاحة."
       },
       {
         id: "q-L10-015-02",
@@ -2546,7 +2546,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Separation causes pain and tone.",
-        explanationAr: "الانفصال يسبب ألماً ومقوية."
+        explanationAr: "الانفصال المشيمي يسبب ألماً ومقوية في الرحم مع النزف."
       },
       {
         id: "q-L10-015-03",
@@ -2560,7 +2560,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "It can trigger massive bleeding.",
-        explanationAr: "قد يثير نزفاً غزيراً."
+        explanationAr: "الفحص المهبلي الرقمي ممنوع عند الاشتباه بالمشيمة المنزاحة لأنه قد يثير نزفاً غزيراً."
       },
       {
         id: "q-L10-015-04",
@@ -2573,8 +2573,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Bone scan"
         ],
         correctIndex: 2,
-        explanation: "It is safe and quick, which supports safe and effective nursing care.",
-        explanationAr: "آمن وسريع وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Ultrasound locates the placenta quickly and safely before any vaginal examination.",
+        explanationAr: "الموجات فوق الصوتية تحدد موضع المشيمة بسرعة وأمان قبل أي فحص مهبلي."
       },
       {
         id: "q-L10-015-05",
@@ -2587,8 +2587,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Falling fibrinogen and platelets"
         ],
         correctIndex: 3,
-        explanation: "Consumption causes DIC, which supports safe and effective nursing care.",
-        explanationAr: "الاستهلاك يسبب التخثر المنتشر وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Consumption coagulopathy in abruption lowers fibrinogen and platelets, so DIC must be expected.",
+        explanationAr: "استهلاك عوامل التخثر في الانفصال يخفض الفيبرينوجين والصفيحات، لذا يُتوقع التخثر المنتشر."
       },
       {
         id: "q-L10-015-06",
@@ -2602,7 +2602,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Blood infiltrates the myometrium.",
-        explanationAr: "الدم يتسلل إلى عضل الرحم."
+        explanationAr: "الدم يتسلل إلى عضل الرحم فيضعف انقباضه ويسبب نزفاً بعد الولادة."
       },
       {
         id: "q-L10-015-07",
@@ -2616,7 +2616,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "It reduces vena cava compression.",
-        explanationAr: "تقلل ضغط الوريد الأجوف."
+        explanationAr: "الوضع الجانبي الأيسر يقلل ضغط الرحم على الوريد الأجوف فيحسن التروية."
       },
       {
         id: "q-L10-015-08",
@@ -2629,8 +2629,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Group AB"
         ],
         correctIndex: 2,
-        explanation: "It prevents sensitisation, which supports safe and effective nursing care.",
-        explanationAr: "يمنع التحسس وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Anti-D prevents Rh sensitisation in Rh-negative women after bleeding or delivery.",
+        explanationAr: "الأجسام المضادة D تمنع تحسس المرأة سالبة الـRh بعد النزف أو الولادة."
       },
       {
         id: "q-L10-015-09",
@@ -2643,8 +2643,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Tachycardia, pallor and restlessness"
         ],
         correctIndex: 3,
-        explanation: "Compensation is failing, which supports safe and effective nursing care.",
-        explanationAr: "التعويض يفشل وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Tachycardia, pallor and restlessness mean compensation is failing and shock is developing.",
+        explanationAr: "تسرع النبض والشحوب والتململ تعني فشل التعويض وبدء الصدمة."
       },
       {
         id: "q-L10-015-10",
@@ -2658,7 +2658,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Praevia may bleed catastrophically.",
-        explanationAr: "المنزاحة قد تنزف كارثياً."
+        explanationAr: "المشيمة المنزاحة قد تنزف بغزارة بعد الجماع، لذا يُتجنب الفحص المهبلي ويُصعّد فوراً."
       },
       {
         id: "q-L10-015-11",
@@ -2672,12 +2672,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Mother and fetus are unstable.",
-        explanationAr: "الأم والجنين غير مستقرين."
+        explanationAr: "الأم والجنين غير مستقرين مع رحم متصلب، فيلزم إنعاش وولادة عاجلة."
       },
       {
         id: "q-L10-015-12",
-        question: "Which documentation is essential?",
-        questionAr: "أي توثيق أساسي؟",
+        question: "In antepartum haemorrhage, what must the record capture?",
+        questionAr: "في النزف قبل الولادة، ما الذي يجب أن يسجله السجل؟",
         options: [
           "Only the diagnosis",
           "Only the treatment",
@@ -2686,7 +2686,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Accurate records guide resuscitation.",
-        explanationAr: "السجلات الدقيقة توجه الإنعاش."
+        explanationAr: "تقدير كمية النزف والعلامات ومراقبة الجنين توجه الإنعاش وتحمي من المضاعفات."
       }
     ]
   },
@@ -2711,7 +2711,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Ten centimetres marks the transition.",
-        explanationAr: "عشرة سنتيمترات علامة الانتقال."
+        explanationAr: "المرحلة الأولى تنتهي بالتوسع الكامل، أي عشرة سنتيمترات."
       },
       {
         id: "q-L10-016-02",
@@ -2725,7 +2725,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Pushing and birth define it.",
-        explanationAr: "الدفع والولادة يعرّفانها."
+        explanationAr: "المرحلة الثانية تبدأ بالتوسع الكامل وتنتهي بولادة الطفل."
       },
       {
         id: "q-L10-016-03",
@@ -2738,8 +2738,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Contractions start"
         ],
         correctIndex: 2,
-        explanation: "The placenta is expelled, which supports safe and effective nursing care.",
-        explanationAr: "تُطرد المشيمة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "The third stage ends when the placenta and membranes are delivered.",
+        explanationAr: "المرحلة الثالثة تنتهي بخروج المشيمة والأغشية."
       },
       {
         id: "q-L10-016-04",
@@ -2753,7 +2753,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "The placenta shears from the wall.",
-        explanationAr: "المشيمة تنفصل عن الجدار."
+        explanationAr: "دفعة دم وطول الحبل علامتان على انفصال المشيمة عن جدار الرحم."
       },
       {
         id: "q-L10-016-05",
@@ -2767,7 +2767,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Active management reduces bleeding.",
-        explanationAr: "التدبير الفعال يقلل النزف."
+        explanationAr: "الأوكسيتوسين في المرحلة الثالثة يقلل النزف بعد الولادة بتقوية انقباض الرحم."
       },
       {
         id: "q-L10-016-06",
@@ -2781,12 +2781,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Contractions stress the fetus.",
-        explanationAr: "الانقباضات تجهد الجنين."
+        explanationAr: "نبض الجنين في المرحلة الثانية يُقيّم كل خمس دقائق أو بعد كل انقباض."
       },
       {
         id: "q-L10-016-07",
-        question: "Which finding needs reporting?",
-        questionAr: "أي موجودة تحتاج إبلاغاً؟",
+        question: "Which intrapartum finding needs reporting?",
+        questionAr: "أي نتيجة أثناء المخاض تحتاج إبلاغاً؟",
         options: [
           "Mild backache",
           "Frequent urination",
@@ -2795,7 +2795,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "May indicate fetal compromise.",
-        explanationAr: "قد يدل على تأذي الجنين."
+        explanationAr: "العقي في السائل الأمنيوسي قد يدل على تأذي الجنين ويحتاج إبلاغاً."
       },
       {
         id: "q-L10-016-08",
@@ -2808,8 +2808,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "5 cm"
         ],
         correctIndex: 3,
-        explanation: "Progress is slower there, which supports safe and effective nursing care.",
-        explanationAr: "التقدم أبطأ فيه وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "The latent phase runs to about 5 cm, where progress is normally slower.",
+        explanationAr: "المرحلة الكامنة تمتد حتى نحو 5 سم ويكون التقدم فيها أبطأ."
       },
       {
         id: "q-L10-016-09",
@@ -2822,8 +2822,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Bright lights"
         ],
         correctIndex: 0,
-        explanation: "Comfort reduces distress, which supports safe and effective nursing care.",
-        explanationAr: "الراحة تقلل الضيق وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Changing position and warm compresses ease pain and reduce distress in labour.",
+        explanationAr: "تغيير الوضعية والكمادات الدافئة تخفف الألم والضيق في المخاض."
       },
       {
         id: "q-L10-016-10",
@@ -2837,7 +2837,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Prolonged bradycardia needs immediate action.",
-        explanationAr: "بطء القلب المطول يحتاج تدخلاً فورياً."
+        explanationAr: "بطء قلب مطول إلى 90 لمدة ثلاث دقائق يستدعي تغيير الوضعية وأكسجيناً وتصعيداً عاجلاً."
       },
       {
         id: "q-L10-016-11",
@@ -2851,12 +2851,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Pushing before full dilatation can swell the cervix.",
-        explanationAr: "الدفع قبل التوسع الكامل قد ينفخ العنق."
+        explanationAr: "الدفع قبل التوسع الكامل قد ينفخ عنق الرحم، فيُشجع التنفس حتى الاكتمال."
       },
       {
         id: "q-L10-016-12",
-        question: "Which action supports dignity in labour?",
-        questionAr: "أي إجراء يدعم الكرامة في الولادة؟",
+        question: "Dignity in labour is supported by:",
+        questionAr: "تُدعم الكرامة في الولادة بـ:",
         options: [
           "Many observers",
           "Ignoring her wishes",
@@ -2865,7 +2865,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Respect improves the birth experience.",
-        explanationAr: "الاحترام يحسن تجربة الولادة."
+        explanationAr: "شرح الإجراءات وحماية الخصوصية يحفظان الكرامة ويحسنان تجربة الولادة."
       }
     ]
   },
@@ -2890,7 +2890,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Non-pharmacological methods do not affect the baby.",
-        explanationAr: "الطرق غير الدوائية لا تؤثر على المولود."
+        explanationAr: "الطرق غير الدوائية مثل التنفس وتغيير الوضعية آمنة في أي مرحلة ولا تؤثر على المولود."
       },
       {
         id: "q-L10-017-02",
@@ -2903,8 +2903,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Amnesia for days"
         ],
         correctIndex: 2,
-        explanation: "It is inhaled as needed, which supports safe and effective nursing care.",
-        explanationAr: "يُستنشق حسب الحاجة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Nitrous oxide is inhaled by the woman as needed and gives rapid, self-controlled relief.",
+        explanationAr: "أكسيد النيتروز يُستنشق حسب الحاجة ويعطي تسكيناً سريعاً تتحكم به المرأة."
       },
       {
         id: "q-L10-017-03",
@@ -2918,7 +2918,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Hypotension and high block are risks.",
-        explanationAr: "هبوط الضغط والحصار العالي مخاطر."
+        explanationAr: "الإيبيدورال يستدعي مراقبة الضغط ومستوى الحصار لأن هبوط الضغط والحصار العالي مخاطر."
       },
       {
         id: "q-L10-017-04",
@@ -2931,8 +2931,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Hiccups"
         ],
         correctIndex: 0,
-        explanation: "Timing of the dose matters, which supports safe and effective nursing care.",
-        explanationAr: "توقيت الجرعة مهم وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Opioids can depress the newborn's breathing, so the timing of the dose matters.",
+        explanationAr: "الأفيونات قد تكبت تنفس المولود، لذا يهم توقيت الجرعة."
       },
       {
         id: "q-L10-017-05",
@@ -2946,7 +2946,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Prevents hypotension and bleeding risk.",
-        explanationAr: "يمنع هبوط الضغط وخطر النزف."
+        explanationAr: "قبل الإيبيدورال تُعطى سوائل وريدية ويُفحص التخثر عند اللزوم لمنع هبوط الضغط والنزف."
       },
       {
         id: "q-L10-017-06",
@@ -2960,7 +2960,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Intercostal muscles and sympathetic tone are affected.",
-        explanationAr: "عضلات ما بين الأضلاع والمقوية الودية تتأثر."
+        explanationAr: "الحصار العالي يؤثر على عضلات ما بين الأضلاع والمقوية الودية فيسبب ضيق نفس وهبوط ضغط."
       },
       {
         id: "q-L10-017-07",
@@ -2974,7 +2974,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It results from cerebrospinal fluid leak.",
-        explanationAr: "ينتج عن تسرب السائل الدماغي الشوكي."
+        explanationAr: "صداع ما بعد ثقب الجافية شديد ويزداد عند الجلوس بسبب تسرب السائل الدماغي الشوكي."
       },
       {
         id: "q-L10-017-08",
@@ -2988,7 +2988,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Heat and pressure ease muscle tension.",
-        explanationAr: "الحرارة والضغط يخففان شد العضلات."
+        explanationAr: "الكمادات الدافئة والمساج يخففان شد العضلات وألم أسفل الظهر في المخاض."
       },
       {
         id: "q-L10-017-09",
@@ -3001,8 +3001,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Oxytocin"
         ],
         correctIndex: 1,
-        explanation: "It is an opioid antagonist, which supports safe and effective nursing care.",
-        explanationAr: "هو مضاد للأفيونات وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Naloxone is an opioid antagonist and reverses opioid effects in the mother or newborn.",
+        explanationAr: "الالوكسون مضاد للأفيونات ويعكس تأثيرها عند الأم أو المولود."
       },
       {
         id: "q-L10-017-10",
@@ -3030,12 +3030,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Choice can change during labour.",
-        explanationAr: "الخيار قد يتغير خلال الولادة."
+        explanationAr: "اختيار المرأة قد يتغير أثناء المخاض، فتُدعم وتُعدل الخطة معها."
       },
       {
         id: "q-L10-017-12",
-        question: "Which statement shows understanding of opioid timing?",
-        questionAr: "أي عبارة تدل على فهم توقيت الأفيونات؟",
+        question: "Understanding of opioid timing is shown by saying:",
+        questionAr: "يظهر فهم توقيت الأفيونات بقول:",
         options: [
           "Late doses can affect the newborn's breathing",
           "Opioids never affect the baby",
@@ -3044,7 +3044,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Neonatal depression depends on timing.",
-        explanationAr: "كبت المولود يعتمد على التوقيت."
+        explanationAr: "الجرعة المتأخرة من الأفيونات قد تكبت تنفس المولود، لذا يهم توقيت الإعطاء."
       }
     ]
   },
@@ -3069,7 +3069,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Outside this range needs review.",
-        explanationAr: "خارج هذا النطاق يحتاج مراجعة."
+        explanationAr: "المعدل الطبيعي لنبض الجنين بين 110 و160 نبضة في الدقيقة، وما خارجه يحتاج مراجعة."
       },
       {
         id: "q-L10-018-02",
@@ -3083,7 +3083,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It reflects a healthy nervous system.",
-        explanationAr: "يعكس جهازاً عصبياً سليماً."
+        explanationAr: "التغير المعتدل بين 5 و25 نبضة يعكس جهازاً عصبياً سليماً ومناسباً لعمر الحمل."
       },
       {
         id: "q-L10-018-03",
@@ -3097,7 +3097,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "They mirror contractions and are benign.",
-        explanationAr: "تحاكي الانقباضات وهي حميدة."
+        explanationAr: "التباطؤات المبكرة تنتج عن ضغط الرأس وتحاكي الانقباضات وهي حميدة."
       },
       {
         id: "q-L10-018-04",
@@ -3110,8 +3110,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Cord compression only"
         ],
         correctIndex: 1,
-        explanation: "They need urgent action, which supports safe and effective nursing care.",
-        explanationAr: "تحتاج تدخلاً عاجلاً وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Late decelerations reflect uteroplacental insufficiency and need urgent action.",
+        explanationAr: "التباطؤات المتأخرة تعكس قصور التروية المشيمية وتحتاج تدخلاً عاجلاً."
       },
       {
         id: "q-L10-018-05",
@@ -3125,7 +3125,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Reduces uterine activity and improves perfusion.",
-        explanationAr: "يقلل نشاط الرحم ويحسن التروية."
+        explanationAr: "إيقاف الأوكسيتوسين وتغيير الوضعية يقللان نشاط الرحم ويحسنان التروية."
       },
       {
         id: "q-L10-018-06",
@@ -3139,7 +3139,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Position change often helps.",
-        explanationAr: "تغيير الوضعية غالباً يفيد."
+        explanationAr: "التباطؤات المتغيرة توحي بضغط الحبل السري، وتغيير الوضعية غالباً يفيد."
       },
       {
         id: "q-L10-018-07",
@@ -3152,8 +3152,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "5 hours"
         ],
         correctIndex: 0,
-        explanation: "It is an obstetric emergency, which supports safe and effective nursing care.",
-        explanationAr: "هو طارئة توليدية وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "A deceleration lasting longer than 2 minutes is a prolonged deceleration and an emergency.",
+        explanationAr: "التباطؤ الأطول من دقيقتين تباطؤ مطول ويعد طارئة توليدية."
       },
       {
         id: "q-L10-018-08",
@@ -3166,8 +3166,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Contractions"
         ],
         correctIndex: 1,
-        explanation: "Escalate immediately, which supports safe and effective nursing care.",
-        explanationAr: "صعّد فوراً وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "A sinusoidal pattern suggests severe fetal anaemia or hypoxia and must be escalated at once.",
+        explanationAr: "النمط الجيبي يوحي بفقر دم أو نقص أكسجة شديد عند الجنين ويستدعي تصعيداً فورياً."
       },
       {
         id: "q-L10-018-09",
@@ -3180,8 +3180,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Urine test"
         ],
         correctIndex: 2,
-        explanation: "A pulsating cord may be felt, which supports safe and effective nursing care.",
-        explanationAr: "قد يُحس حبل نابض وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Vaginal examination may reveal a pulsating cord in the vagina or at the cervix.",
+        explanationAr: "الفحص المهبلي قد يكشف حبلاً نابضاً في المهبل أو عند عنق الرحم."
       },
       {
         id: "q-L10-018-10",
@@ -3194,8 +3194,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Escalate urgently and prepare for expedited birth"
         ],
         correctIndex: 3,
-        explanation: "This suggests fetal compromise, which supports safe and effective nursing care.",
-        explanationAr: "يوحي بتأذي الجنين وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Late decelerations with minimal variability for 20 minutes suggest fetal compromise; escalate urgently.",
+        explanationAr: "تباطؤات متأخرة مع تغير ضعيف لعشرين دقيقة توحي بتأذي الجنين وتستدعي تصعيداً عاجلاً."
       },
       {
         id: "q-L10-018-11",
@@ -3209,7 +3209,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Balanced information supports choice.",
-        explanationAr: "المعلومات المتوازنة تدعم الاختيار."
+        explanationAr: "المراقبة المستمرة تُظهر استجابة الجنين للمخاض لكنها ترفع نسبة العمليات القيصرية، فيُشرح الأمر بتوازن."
       },
       {
         id: "q-L10-018-12",
@@ -3223,7 +3223,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Records support continuity and safety.",
-        explanationAr: "السجلات تدعم الاستمرارية والسلامة."
+        explanationAr: "تسجيل التدخلات وأوقاتها والاستجابة يدعم استمرارية الرعاية والسلامة."
       }
     ]
   },
@@ -3248,7 +3248,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Gravity and mobility help descent.",
-        explanationAr: "الجاذبية والحركة تساعدان النزول."
+        explanationAr: "الوضع المنتصب والحركة يستفيدان من الجاذبية ويساعدان نزول الجنين."
       },
       {
         id: "q-L10-019-02",
@@ -3261,8 +3261,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Cold"
         ],
         correctIndex: 0,
-        explanation: "It improves iron stores, which supports safe and effective nursing care.",
-        explanationAr: "يحسن مخزون الحديد وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Delayed cord clamping in a well baby improves iron stores.",
+        explanationAr: "تأخير قطع الحبل عند مولود بحالة جيدة يحسن مخزون الحديد."
       },
       {
         id: "q-L10-019-03",
@@ -3275,8 +3275,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Only at birth"
         ],
         correctIndex: 1,
-        explanation: "It assesses adaptation, which supports safe and effective nursing care.",
-        explanationAr: "تقيّم التكيف وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "APGAR is scored at 1 and 5 minutes to assess adaptation to extrauterine life.",
+        explanationAr: "مقياس أبغار يُحسب في الدقيقة الأولى والخامسة لتقييم التكيف مع الحياة خارج الرحم."
       },
       {
         id: "q-L10-019-04",
@@ -3289,8 +3289,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Vitamin E"
         ],
         correctIndex: 2,
-        explanation: "It prevents haemorrhagic disease, which supports safe and effective nursing care.",
-        explanationAr: "يمنع المرض النزفي وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Vitamin K prevents haemorrhagic disease of the newborn.",
+        explanationAr: "فيتامين K يُعطى للمولود عضلياً عند الولادة لمنع المرض النزفي."
       },
       {
         id: "q-L10-019-05",
@@ -3303,8 +3303,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Warm compress and controlled birth of the head"
         ],
         correctIndex: 3,
-        explanation: "It reduces tears, which supports safe and effective nursing care.",
-        explanationAr: "تقلل التمزقات وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Warm compresses and controlled birth of the head reduce perineal tears.",
+        explanationAr: "الكمادات الدافئة والتحكم بخروج الرأس يقللان تمزقات العجان."
       },
       {
         id: "q-L10-019-06",
@@ -3317,8 +3317,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Sweating"
         ],
         correctIndex: 0,
-        explanation: "Suggests fetal compromise, which supports safe and effective nursing care.",
-        explanationAr: "يوحي بتأذي الجنين وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "An abnormal fetal heart rate in the second stage suggests compromise and needs urgent help.",
+        explanationAr: "نبض جنين غير طبيعي في المرحلة الثانية يوحي بتأذيه ويحتاج مساعدة عاجلة."
       },
       {
         id: "q-L10-019-07",
@@ -3332,7 +3332,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "It stabilises temperature and promotes feeding.",
-        explanationAr: "يثبت الحرارة ويعزز التغذية."
+        explanationAr: "التلامس الجلدي يثبت حرارة المولود ويعزز بدء التغذية والترابط."
       },
       {
         id: "q-L10-019-08",
@@ -3345,8 +3345,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Urine dipstick"
         ],
         correctIndex: 2,
-        explanation: "Tears need repair, which supports safe and effective nursing care.",
-        explanationAr: "التمزقات تحتاج إصلاحاً وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Systematic inspection after birth finds tears that need repair.",
+        explanationAr: "الفحص المنهجي بعد الولادة يكشف التمزقات التي تحتاج إصلاحاً."
       },
       {
         id: "q-L10-019-09",
@@ -3360,7 +3360,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Early detection of bleeding is vital.",
-        explanationAr: "الكشف المبكر للنزف حيوي."
+        explanationAr: "فحص الإفرازات وقوة الرحم كل 15 دقيقة في البداية يكشف النزف مبكراً."
       },
       {
         id: "q-L10-019-10",
@@ -3374,7 +3374,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Heart rate below 100 needs support.",
-        explanationAr: "النبض أقل من 100 يحتاج دعماً."
+        explanationAr: "مولود رخو بنبض 80 يحتاج خطوات إنعاش المولود وطلب المساعدة فوراً."
       },
       {
         id: "q-L10-019-11",
@@ -3388,7 +3388,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "It involves the anal sphincter.",
-        explanationAr: "يشمل العضلة العاصرة الشرجية."
+        explanationAr: "تمزق الدرجة الثالثة يشمل العضلة العاصرة الشرجية ويحتاج إصلاحاً متخصصاً ومتابعة."
       },
       {
         id: "q-L10-019-12",
@@ -3402,7 +3402,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Warmth and breathing are priorities.",
-        explanationAr: "التدفئة والتنفس أولويات."
+        explanationAr: "التجفيف والتدفئة والتلامس الجلدي تأتي أولاً لأن الدفء والتنفس أولويتان."
       }
     ]
   },
@@ -3427,7 +3427,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "The fetus cannot tolerate labour.",
-        explanationAr: "الجنين لا يتحمل الولادة."
+        explanationAr: "ضيق الجنين يعني عدم تحمله المخاض، وهو استطباب للولادة القيصرية."
       },
       {
         id: "q-L10-020-02",
@@ -3441,7 +3441,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Aspiration risk during anaesthesia.",
-        explanationAr: "خطر الاستنشاق أثناء التخدير."
+        explanationAr: "الصيام قبل التخدير يقلل خطر الاستنشاق الرئوي."
       },
       {
         id: "q-L10-020-03",
@@ -3455,7 +3455,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "It monitors output and empties the bladder.",
-        explanationAr: "تراقب الناتج وتفرغ المثانة."
+        explanationAr: "القسطرة البولية تراقب الإدرار وتفرغ المثانة قبل الجراحة وبعدها."
       },
       {
         id: "q-L10-020-04",
@@ -3468,8 +3468,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Thrombosis and ileus"
         ],
         correctIndex: 3,
-        explanation: "It prevents complications, which supports safe and effective nursing care.",
-        explanationAr: "تمنع المضاعفات وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Early mobilisation after caesarean reduces thrombosis and ileus.",
+        explanationAr: "الحركة المبكرة بعد القيصرية تقلل الجلطات وشلل الأمعاء."
       },
       {
         id: "q-L10-020-05",
@@ -3483,7 +3483,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "It avoids pressure on the incision.",
-        explanationAr: "تتجنب الضغط على الشق."
+        explanationAr: "وضعية الكرة تحت الإبط تتجنب الضغط على شق البطن."
       },
       {
         id: "q-L10-020-06",
@@ -3496,8 +3496,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Hunger"
         ],
         correctIndex: 1,
-        explanation: "Suggests infection, which supports safe and effective nursing care.",
-        explanationAr: "توحي بالعدوى وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Wound discharge with fever suggests infection and needs urgent review.",
+        explanationAr: "إفراز من الجرح مع حرارة يوحي بالعدوى ويحتاج مراجعة عاجلة."
       },
       {
         id: "q-L10-020-07",
@@ -3511,7 +3511,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Surgery and pregnancy are prothrombotic.",
-        explanationAr: "الجراحة والحمل مخثران."
+        explanationAr: "الوقاية من التخثر بعد القيصرية تمنع الجلطات الوريدية لأن الجراحة والحمل مخثران."
       },
       {
         id: "q-L10-020-08",
@@ -3525,12 +3525,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Immediate newborn care may be needed.",
-        explanationAr: "قد تلزم رعاية فورية للمولود."
+        explanationAr: "فريق المولود حاضر لأن رعاية فورية قد تلزم بعد الولادة القيصرية."
       },
       {
         id: "q-L10-020-09",
-        question: "Which sign suggests urinary retention?",
-        questionAr: "أي علامة توحي باحتباس البول؟",
+        question: "A sign that suggests urinary retention is:",
+        questionAr: "من العلامات التي توحي باحتباس البول:",
         options: [
           "Low urine output with a full bladder",
           "High output",
@@ -3539,7 +3539,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Catheter removal can cause retention.",
-        explanationAr: "إزالة القسطرة قد تسبب احتباساً."
+        explanationAr: "قلة البول مع مثانة ممتلئة تدل على احتباس بعد إزالة القسطرة."
       },
       {
         id: "q-L10-020-10",
@@ -3552,8 +3552,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Ignore"
         ],
         correctIndex: 1,
-        explanation: "Sepsis must be excluded, which supports safe and effective nursing care.",
-        explanationAr: "يجب استبعاد الإنتان وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Tachycardia, fever and abdominal pain after caesarean may be sepsis and must be escalated.",
+        explanationAr: "تسرع النبض والحرارة وألم البطن بعد القيصرية قد تكون إنتاناً ويجب تصعيدها."
       },
       {
         id: "q-L10-020-11",
@@ -3567,7 +3567,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Debriefing supports emotional recovery.",
-        explanationAr: "الاستجواب الداعم يساعد التعافي العاطفي."
+        explanationAr: "الاستماع وشرح ما حدث بلغة بسيطة يخففان الضيق ويدعمان التعافي العاطفي."
       },
       {
         id: "q-L10-020-12",
@@ -3580,8 +3580,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Options should be discussed individually with the team"
         ],
         correctIndex: 3,
-        explanation: "VBAC may be possible, which supports safe and effective nursing care.",
-        explanationAr: "الولادة المهبلية بعد القيصرية قد تكون ممكنة."
+        explanation: "A vaginal birth after caesarean may be possible, and options are discussed individually.",
+        explanationAr: "الولادة المهبلية بعد قيصرية قد تكون ممكنة، وتُناقش الخيارات فردياً مع الفريق."
       }
     ]
   },
@@ -3605,8 +3605,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "3 months"
         ],
         correctIndex: 1,
-        explanation: "It then becomes serosa, which supports safe and effective nursing care.",
-        explanationAr: "ثم يصبح مصلياً وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Lochia rubra lasts about 3 to 4 days and then becomes serosa.",
+        explanationAr: "الإفرازات الحمراء تستمر نحو ثلاثة إلى أربعة أيام ثم تصبح مصلية."
       },
       {
         id: "q-L10-021-02",
@@ -3619,13 +3619,13 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "10 cm per week"
         ],
         correctIndex: 2,
-        explanation: "This shows involution, which supports safe and effective nursing care.",
-        explanationAr: "هذا يدل على التراجع وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "The fundus descends about 1 cm per day as the uterus involutes.",
+        explanationAr: "ينزل قاع الرحم نحو سنتيمتر يومياً مع تراجع الرحم."
       },
       {
         id: "q-L10-021-03",
-        question: "Which finding needs urgent reporting?",
-        questionAr: "أي موجودة تحتاج إبلاغاً عاجلاً؟",
+        question: "The finding that needs urgent reporting is:",
+        questionAr: "النتيجة التي تحتاج إبلاغاً عاجلاً هي:",
         options: [
           "Mild afterpains",
           "Lochia",
@@ -3633,8 +3633,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Heavy bleeding with a soft fundus"
         ],
         correctIndex: 3,
-        explanation: "Suggests uterine atony, which supports safe and effective nursing care.",
-        explanationAr: "يوحي بوهن الرحم وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Heavy bleeding with a soft fundus suggests atony and needs urgent reporting.",
+        explanationAr: "النزف الغزير مع رحم رخو يوحي بوهن الرحم ويحتاج إبلاغاً عاجلاً."
       },
       {
         id: "q-L10-021-04",
@@ -3648,7 +3648,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Bladder sensation may be reduced.",
-        explanationAr: "قد ينخفض إحساس المثانة."
+        explanationAr: "الإيبيدورال والولادة بالأدوات يقللان إحساس المثانة فيشيع احتباس البول."
       },
       {
         id: "q-L10-021-05",
@@ -3662,7 +3662,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Milk production increases then.",
-        explanationAr: "إنتاج الحليب يزداد حينها."
+        explanationAr: "احتقان الثدي يبلغ ذروته في اليوم الثالث إلى الخامس مع زيادة إنتاج الحليب."
       },
       {
         id: "q-L10-021-06",
@@ -3676,7 +3676,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Movement and fibre stimulate the bowel.",
-        explanationAr: "الحركة والألياف تحفزان الأمعاء."
+        explanationAr: "السوائل والألياف والمشي المبكر تحفز الأمعاء وتخفف الإمساك."
       },
       {
         id: "q-L10-021-07",
@@ -3690,12 +3690,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Oxytocin release increases contractions.",
-        explanationAr: "إفراز الأوكسيتوسين يزيد الانقباضات."
+        explanationAr: "الرضاعة تفرز أوكسيتوسين يزيد انقباضات الرحم فتزيد آلام ما بعد الولادة."
       },
       {
         id: "q-L10-021-08",
-        question: "Which sign suggests postpartum infection?",
-        questionAr: "أي علامة توحي بعدوى ما بعد الولادة؟",
+        question: "A sign that suggests postpartum infection is:",
+        questionAr: "من العلامات التي توحي بعدوى ما بعد الولادة:",
         options: [
           "Fever with offensive lochia",
           "Mild tiredness",
@@ -3703,8 +3703,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Lochia rubra"
         ],
         correctIndex: 0,
-        explanation: "Needs urgent review, which supports safe and effective nursing care.",
-        explanationAr: "يحتاج مراجعة عاجلة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Fever with offensive lochia suggests endometritis and needs urgent review.",
+        explanationAr: "الحرارة مع إفرازات كريهة توحي بالتهاب بطانة الرحم وتحتاج مراجعة عاجلة."
       },
       {
         id: "q-L10-021-09",
@@ -3718,7 +3718,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Suggests deep vein thrombosis.",
-        explanationAr: "يوحي بخثار وريد عميق."
+        explanationAr: "ألم وتورم في ساق واحدة يوحي بخثار وريد عميق ويحتاج تقييماً عاجلاً."
       },
       {
         id: "q-L10-021-10",
@@ -3732,7 +3732,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Uterine atony causes primary haemorrhage.",
-        explanationAr: "وهن الرحم يسبب نزفاً أولياً."
+        explanationAr: "وهن الرحم يسبب النزف الأولي، فيلزم تدليك القاع ومقوٍّ للرحم وتصعيد."
       },
       {
         id: "q-L10-021-11",
@@ -3746,7 +3746,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Postnatal mental illness needs assessment.",
-        explanationAr: "مرض ما بعد الولادة يحتاج تقييماً."
+        explanationAr: "الشعور باليأس والعجز عن رعاية المولود يستدعي سؤالاً حساساً عن المزاج والسلامة وإحالة للدعم."
       },
       {
         id: "q-L10-021-12",
@@ -3760,7 +3760,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "It reduces incontinence and prolapse risk.",
-        explanationAr: "يقلل السلس وخطر التدلي."
+        explanationAr: "تمارين قاع الحوض المنتظمة تقلل السلس وتخفض خطر التدلي."
       }
     ]
   },
@@ -3784,8 +3784,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Coagulopathy"
         ],
         correctIndex: 2,
-        explanation: "Failure of the uterus to contract, which supports safe and effective nursing care.",
-        explanationAr: "فشل انقباض الرحم وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Uterine atony, failure of the uterus to contract, is the commonest cause of postpartum haemorrhage.",
+        explanationAr: "وهن الرحم أي فشل انقباضه هو أشيع سبب لنزف ما بعد الولادة."
       },
       {
         id: "q-L10-022-02",
@@ -3799,7 +3799,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Or any loss causing compromise.",
-        explanationAr: "أو أي فقد يسبب عدم ثبات."
+        explanationAr: "النزف بعد الولادة المهبلية 500 مل أو أكثر، أو أي كمية تسبب عدم استقرار."
       },
       {
         id: "q-L10-022-03",
@@ -3813,7 +3813,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Tone, trauma, tissue and thrombin.",
-        explanationAr: "المقوية والرض والنسيج والتخثر."
+        explanationAr: "الأربعة هي المقوية والرض والنسيج والتخثر، والمقوية أشيعها."
       },
       {
         id: "q-L10-022-04",
@@ -3826,8 +3826,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Weigh the baby"
         ],
         correctIndex: 1,
-        explanation: "It stimulates contraction, which supports safe and effective nursing care.",
-        explanationAr: "يحفز الانقباض وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Fundal massage stimulates contraction and is the first mechanical step in atony.",
+        explanationAr: "تدليك قاع الرحم يحفز الانقباض وهو أول إجراء ميكانيكي في وهن الرحم."
       },
       {
         id: "q-L10-022-05",
@@ -3840,8 +3840,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Insulin"
         ],
         correctIndex: 2,
-        explanation: "It contracts the uterus, which supports safe and effective nursing care.",
-        explanationAr: "يقبض الرحم وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Carboprost is a prostaglandin uterotonic that contracts the uterus.",
+        explanationAr: "الكاربوبروست بروستاغلاندين يقبض الرحم ويُستخدم عند فشل الخط الأول."
       },
       {
         id: "q-L10-022-06",
@@ -3854,8 +3854,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Reduces bleeding"
         ],
         correctIndex: 3,
-        explanation: "It inhibits fibrinolysis, which supports safe and effective nursing care.",
-        explanationAr: "يثبط تحلل الفيبرين وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Tranexamic acid inhibits fibrinolysis and reduces bleeding in haemorrhage.",
+        explanationAr: "حمض الترانيكساميك يثبط تحلل الفيبرين ويقلل النزف."
       },
       {
         id: "q-L10-022-07",
@@ -3869,12 +3869,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Blood collects and displaces the uterus.",
-        explanationAr: "الدم يتجمع ويزيح الرحم."
+        explanationAr: "ارتفاع القاع مع رحم رخو يعني تجمع دم مخفي داخل الرحم يزيحه للأعلى."
       },
       {
         id: "q-L10-022-08",
-        question: "Which sign suggests shock?",
-        questionAr: "أي علامة توحي بالصدمة؟",
+        question: "Shock is suggested by:",
+        questionAr: "توحي الصدمة بـ:",
         options: [
           "Warm dry skin",
           "Tachycardia and restlessness",
@@ -3882,8 +3882,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Hypertension"
         ],
         correctIndex: 1,
-        explanation: "Compensation is failing, which supports safe and effective nursing care.",
-        explanationAr: "التعويض يفشل وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Tachycardia with restlessness means compensation is failing and shock is developing.",
+        explanationAr: "تسرع النبض مع التململ يعني فشل التعويض وبدء الصدمة."
       },
       {
         id: "q-L10-022-09",
@@ -3897,7 +3897,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Bladder distension inhibits the uterus.",
-        explanationAr: "امتلاء المثانة يثبط الرحم."
+        explanationAr: "امتلاء المثانة يثبط انقباض الرحم، فتفريغها جزء من علاج الوهن."
       },
       {
         id: "q-L10-022-10",
@@ -3911,7 +3911,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Haemorrhagic shock needs immediate action.",
-        explanationAr: "الصدمة النزفية تحتاج تدخلاً فورياً."
+        explanationAr: "نزف غزير مع ضغط 85/50 صدمة نزفية تحتاج إنعاشاً وتدليكاً وتصعيداً فورياً."
       },
       {
         id: "q-L10-022-11",
@@ -3925,12 +3925,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Mechanical or surgical measures are needed.",
-        explanationAr: "تلزم تدابير ميكانيكية أو جراحية."
+        explanationAr: "استمرار النزف رغم مقويات الرحم يستدعي كرة ضغط داخل الرحم أو تدخلاً جراحياً."
       },
       {
         id: "q-L10-022-12",
-        question: "Which action supports psychological safety after haemorrhage?",
-        questionAr: "أي إجراء يدعم السلامة النفسية بعد النزف؟",
+        question: "Psychological safety after haemorrhage is supported by:",
+        questionAr: "تُدعم السلامة النفسية بعد النزف بـ:",
         options: [
           "Avoid discussion",
           "Explain events and offer debriefing",
@@ -3938,8 +3938,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Rush discharge"
         ],
         correctIndex: 1,
-        explanation: "Understanding reduces distress, which supports safe and effective nursing care.",
-        explanationAr: "الفهم يقلل الضيق وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Explaining events and offering a debrief helps her understand and reduces distress.",
+        explanationAr: "شرح ما حدث وعرض فرصة الحديث يقللان الضيق ويساعدانها على الفهم."
       }
     ]
   },
@@ -3963,8 +3963,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Prolactin"
         ],
         correctIndex: 3,
-        explanation: "Oxytocin ejects it, which supports safe and effective nursing care.",
-        explanationAr: "الأوكسيتوسين يخرجه وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Prolactin produces milk; oxytocin ejects it from the breast.",
+        explanationAr: "البرولاكتين ينتج الحليب والأوكسيتوسين يخرجه من الثدي."
       },
       {
         id: "q-L10-023-02",
@@ -3977,8 +3977,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Shallow fast sucking"
         ],
         correctIndex: 0,
-        explanation: "Swallowing is audible, which supports safe and effective nursing care.",
-        explanationAr: "البلع مسموع وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "A wide mouth with slow deep sucks and audible swallowing shows good attachment.",
+        explanationAr: "الفم الواسع والمص البطيء العميق والبلع المسموع تدل على إدخال صحيح."
       },
       {
         id: "q-L10-023-03",
@@ -3992,7 +3992,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Then solids are introduced.",
-        explanationAr: "ثم تُدخل الأطعمة الصلبة."
+        explanationAr: "الرضاعة الطبيعية الحصرية تُوصى نحو ستة أشهر ثم تُدخل الأطعمة الصلبة."
       },
       {
         id: "q-L10-023-04",
@@ -4006,7 +4006,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Milk must be removed regularly.",
-        explanationAr: "يجب إخراج الحليب بانتظام."
+        explanationAr: "الترضيع المتكرر والكمادات الباردة يخففان الاحتقان لأن الحليب يجب أن يُخرج بانتظام."
       },
       {
         id: "q-L10-023-05",
@@ -4019,8 +4019,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Poor attachment"
         ],
         correctIndex: 3,
-        explanation: "Correct the position first, which supports safe and effective nursing care.",
-        explanationAr: "صحح الوضعية أولاً وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Nipple pain usually means poor attachment, so correct the position first.",
+        explanationAr: "ألم الحلمة يعني عادة إدخالاً غير صحيح، فتُصحح الوضعية أولاً."
       },
       {
         id: "q-L10-023-06",
@@ -4034,7 +4034,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Emptying the breast helps resolution.",
-        explanationAr: "تفريغ الثدي يساعد الشفاء."
+        explanationAr: "تفريغ الثدي المتكرر مع مراجعة طبية يساعدان على حل التهاب الثدي."
       },
       {
         id: "q-L10-023-07",
@@ -4047,8 +4047,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Formula top-ups routinely"
         ],
         correctIndex: 1,
-        explanation: "Demand drives production, which supports safe and effective nursing care.",
-        explanationAr: "الطلب يدفع الإنتاج وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Frequent effective feeding drives supply because demand controls production.",
+        explanationAr: "الترضيع المتكرر الفعال يزيد الإنتاج لأن الطلب يتحكم بالإدرار."
       },
       {
         id: "q-L10-023-08",
@@ -4062,7 +4062,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Follow local storage guidance.",
-        explanationAr: "اتبع إرشادات التخزين المحلية."
+        explanationAr: "يُحفظ الحليب المسحوب في الثلاجة مع تاريخ ووقت وفق إرشادات التخزين المحلية."
       },
       {
         id: "q-L10-023-09",
@@ -4076,7 +4076,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Proximity increases feeding frequency.",
-        explanationAr: "القرب يزيد تكرار الرضاعة."
+        explanationAr: "الإقامة المشتركة تسهل الرضاعة عند الطلب فالقرب يزيد تكرار التغذية."
       },
       {
         id: "q-L10-023-10",
@@ -4090,7 +4090,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Mastitis needs assessment and analgesia.",
-        explanationAr: "التهاب الثدي يحتاج تقييماً ومسكناً."
+        explanationAr: "احمرار وألم الثدي مع حرارة التهاب ثدي يحتاج تقييماً ومسكناً واستمرار الترضيع."
       },
       {
         id: "q-L10-023-11",
@@ -4104,7 +4104,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Early volumes are physiologically small.",
-        explanationAr: "الكميات المبكرة صغيرة فسيولوجياً."
+        explanationAr: "اللبأ في الأيام الأولى قليل الحجم بطبيعته، فتُطمأن الأم ويُدعم الترضيع المتكرر."
       },
       {
         id: "q-L10-023-12",
@@ -4118,7 +4118,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Support without pressure is ethical care.",
-        explanationAr: "الدعم بلا ضغط رعاية أخلاقية."
+        explanationAr: "مناقشة الفوائد ودعم قرارها بلا ضغط هو جوهر الرعاية الأخلاقية."
       }
     ]
   },
@@ -4142,8 +4142,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Require antipsychotics"
         ],
         correctIndex: 0,
-        explanation: "They are transient, which supports safe and effective nursing care.",
-        explanationAr: "هي عابرة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Baby blues are transient and usually resolve within days without treatment.",
+        explanationAr: "كآبة النفاس عابرة وتزول عادة خلال أيام دون علاج."
       },
       {
         id: "q-L10-024-02",
@@ -4157,7 +4157,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Duration helps distinguish it from blues.",
-        explanationAr: "المدة تميزه عن الكآبة."
+        explanationAr: "اكتئاب ما بعد الولادة يستمر أكثر من أسبوعين، والمدة تميزه عن كآبة النفاس."
       },
       {
         id: "q-L10-024-03",
@@ -4171,7 +4171,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "It is validated in the postnatal period.",
-        explanationAr: "معتمدة في فترة ما بعد الولادة."
+        explanationAr: "مقياس إدنبرة لاكتئاب ما بعد الولادة معتمد في فترة النفاس ويكشف الحالات."
       },
       {
         id: "q-L10-024-04",
@@ -4184,8 +4184,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Sertraline"
         ],
         correctIndex: 3,
-        explanation: "It has low milk transfer, which supports safe and effective nursing care.",
-        explanationAr: "انتقاله للحليب قليل وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Sertraline has low transfer into breast milk and is compatible with breastfeeding.",
+        explanationAr: "سيرترالين ينتقل بكمية قليلة إلى الحليب ويتوافق مع الرضاعة."
       },
       {
         id: "q-L10-024-05",
@@ -4199,7 +4199,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Persistence and severity matter.",
-        explanationAr: "الاستمرار والشدة مهمان."
+        explanationAr: "استمرار الشعور بالذنب وفقدان الاهتمام لأسابيع يدل على الاكتئاب لا الكآبة العابرة."
       },
       {
         id: "q-L10-024-06",
@@ -4213,7 +4213,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Risk to mother and baby is high.",
-        explanationAr: "الخطر على الأم والمولود عالٍ."
+        explanationAr: "ذهان ما بعد الولادة خطر عالٍ على الأم والمولود ويحتاج تقييماً نفسياً عاجلاً."
       },
       {
         id: "q-L10-024-07",
@@ -4226,8 +4226,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Genetics"
         ],
         correctIndex: 2,
-        explanation: "Practical support helps, which supports safe and effective nursing care.",
-        explanationAr: "الدعم العملي يساعد وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Practical support and protecting sleep are modifiable risks that help recovery.",
+        explanationAr: "الدعم العملي وحماية النوم عاملان قابلان للتعديل ويساعدان التعافي."
       },
       {
         id: "q-L10-024-08",
@@ -4240,8 +4240,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Essential and safe"
         ],
         correctIndex: 3,
-        explanation: "It opens the way to help, which supports safe and effective nursing care.",
-        explanationAr: "يفتح طريق المساعدة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Asking about self-harm is safe and opens the way to help.",
+        explanationAr: "السؤال عن إيذاء النفس آمن ويفتح طريق المساعدة."
       },
       {
         id: "q-L10-024-09",
@@ -4255,7 +4255,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Talking therapies are first line.",
-        explanationAr: "العلاجات الكلامية خط أول."
+        explanationAr: "العلاج المعرفي السلوكي فعال، والعلاجات الكلامية خط أول."
       },
       {
         id: "q-L10-024-10",
@@ -4269,7 +4269,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Suicidal ideation needs urgent assessment.",
-        explanationAr: "التفكير الانتحاري يحتاج تقييماً عاجلاً."
+        explanationAr: "التفكير في الاختفاء أو الموت يستدعي تقييم الخطر مباشرة وتصعيداً في اليوم نفسه."
       },
       {
         id: "q-L10-024-11",
@@ -4283,12 +4283,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Shared decisions improve adherence.",
-        explanationAr: "القرارات المشتركة تحسن الالتزام."
+        explanationAr: "مناقشة المخاطر والفوائد مع المختص تدعم قراراً مشتركاً يحسن الالتزام."
       },
       {
         id: "q-L10-024-12",
-        question: "Which action supports recovery?",
-        questionAr: "أي إجراء يدعم التعافي؟",
+        question: "Recovery after postnatal depression is supported by:",
+        questionAr: "يتعزز التعافي بعد اكتئاب النفاس بـ:",
         options: [
           "Isolation",
           "Minimising symptoms",
@@ -4297,7 +4297,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Support and continuity matter.",
-        explanationAr: "الدعم والاستمرارية مهمان."
+        explanationAr: "المساعدة العملية والنوم الكافي والمتابعة المستمرة تدعم التعافي."
       }
     ]
   },
@@ -4322,7 +4322,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "The fetal lungs are fluid filled.",
-        explanationAr: "رئتا الجنين مملوءتان بالسائل."
+        explanationAr: "تبادل الغازات قبل الولادة يحدث في المشيمة، ورئتا الجنين مملوءتان بالسائل."
       },
       {
         id: "q-L10-025-02",
@@ -4336,7 +4336,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "It prevents alveolar collapse.",
-        explanationAr: "يمنع انخماص الحويصلات."
+        explanationAr: "السرفكتانت يقلل التوتر السطحي في الحويصلات ويمنع انخماصها."
       },
       {
         id: "q-L10-025-03",
@@ -4350,7 +4350,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Pressure changes reverse flow.",
-        explanationAr: "تغيرات الضغط تعكس التدفق."
+        explanationAr: "الثقبة البيضية تُغلق وظيفياً أولاً لأن تغيرات الضغط تعكس التدفق عبر الأذينين."
       },
       {
         id: "q-L10-025-04",
@@ -4364,7 +4364,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "It falls gradually after birth.",
-        explanationAr: "ينخفض تدريجياً بعد الولادة."
+        explanationAr: "معدل نبض المولود الطبيعي عند الراحة بين 120 و160 وينخفض تدريجياً."
       },
       {
         id: "q-L10-025-05",
@@ -4378,7 +4378,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Delayed passage suggests obstruction.",
-        explanationAr: "التأخر يوحي بالانسداد."
+        explanationAr: "العقي يُطرح عادة خلال 24 إلى 48 ساعة، وتأخره يوحي بانسداد."
       },
       {
         id: "q-L10-025-06",
@@ -4391,8 +4391,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Low metabolism"
         ],
         correctIndex: 2,
-        explanation: "Feeding supports glucose, which supports safe and effective nursing care.",
-        explanationAr: "التغذية تدعم الغلوكوز وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Limited glycogen stores with a high metabolic rate make the newborn prone to hypoglycaemia.",
+        explanationAr: "مخزون الغليكوجين المحدود مع استقلاب عالٍ يعرض المولود لنقص السكر."
       },
       {
         id: "q-L10-025-07",
@@ -4406,12 +4406,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Bilirubin accumulates temporarily.",
-        explanationAr: "البيليروبين يتراكم مؤقتاً."
+        explanationAr: "اليرقان الفسيولوجي ينتج عن عدم نضج اقتران البيليروبين في الكبد فيتراكم مؤقتاً."
       },
       {
         id: "q-L10-025-08",
-        question: "Which is a sign of respiratory distress?",
-        questionAr: "أي علامة على ضائقة تنفسية؟",
+        question: "A sign of respiratory distress is:",
+        questionAr: "من علامات ضيق النفس:",
         options: [
           "Grunting and chest recession",
           "Pink skin",
@@ -4419,8 +4419,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Feeding well"
         ],
         correctIndex: 0,
-        explanation: "Needs urgent assessment, which supports safe and effective nursing care.",
-        explanationAr: "يحتاج تقييماً عاجلاً وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Grunting and chest recession are signs of respiratory distress needing urgent assessment.",
+        explanationAr: "الزمجرة وسحب الصدر علامتا ضيق نفس تحتاجان تقييماً عاجلاً."
       },
       {
         id: "q-L10-025-09",
@@ -4434,7 +4434,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Functional closure occurs early.",
-        explanationAr: "الإغلاق الوظيفي يحدث مبكراً."
+        explanationAr: "إغلاق القناة الشريانية يحدث وظيفياً مبكراً مع ارتفاع الأكسجين وانخفاض البروستاغلاندينات."
       },
       {
         id: "q-L10-025-10",
@@ -4448,7 +4448,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Heart rate below 100 needs intervention.",
-        explanationAr: "النبض أقل من 100 يحتاج تدخلاً."
+        explanationAr: "زرقة مركزية مع نبض 90 تستدعي بدء دعم إنعاش المولود وطلب المساعدة."
       },
       {
         id: "q-L10-025-11",
@@ -4462,7 +4462,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Delayed passage may indicate anomaly.",
-        explanationAr: "التأخر قد يدل على شذوذ."
+        explanationAr: "عدم طرح العقي في 48 ساعة قد يدل على شذوذ ويحتاج إبلاغاً وتقييماً."
       },
       {
         id: "q-L10-025-12",
@@ -4476,7 +4476,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Evaporation and conduction are major losses.",
-        explanationAr: "التبخر والتوصيل أكبر مصادر الفقد."
+        explanationAr: "التجفيف والتلامس الجلدي مع تغطية دافئة يمنعان فقد الحرارة بالتبخر والتوصيل."
       }
     ]
   },
@@ -4491,8 +4491,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
     questions: [
       {
         id: "q-L10-026-01",
-        question: "APGAR is scored at:",
-        questionAr: "يُحسب أبغار في:",
+        question: "Which times are used for APGAR scoring?",
+        questionAr: "أي الأوقات تُستخدم لحساب أبغار؟",
         options: [
           "10 and 20 minutes",
           "Only 1 hour",
@@ -4500,8 +4500,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Only at birth"
         ],
         correctIndex: 2,
-        explanation: "Repeat if below 7, which supports safe and effective nursing care.",
-        explanationAr: "يكرر إن كان أقل من 7 وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "APGAR is scored at 1 and 5 minutes, and repeated if the score is below 7.",
+        explanationAr: "أبغار يُحسب في الدقيقة الأولى والخامسة ويكرر إن كان أقل من سبعة."
       },
       {
         id: "q-L10-026-02",
@@ -4514,8 +4514,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "10"
         ],
         correctIndex: 3,
-        explanation: "Five signs scored 0 to 2, which supports safe and effective nursing care.",
-        explanationAr: "خمس علامات من 0 إلى 2 وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Five signs each scored 0 to 2 give a maximum APGAR of 10.",
+        explanationAr: "خمس علامات من صفر إلى اثنين تعطي حداً أقصى عشرة."
       },
       {
         id: "q-L10-026-03",
@@ -4528,8 +4528,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "60"
         ],
         correctIndex: 0,
-        explanation: "Rate above 100 is normal, which supports safe and effective nursing care.",
-        explanationAr: "فوق 100 طبيعي وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "A heart rate above 100 beats per minute scores 2.",
+        explanationAr: "النبض فوق 100 في الدقيقة يأخذ درجتين في مقياس أبغار."
       },
       {
         id: "q-L10-026-04",
@@ -4543,7 +4543,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Extremities are blue but centrally pink.",
-        explanationAr: "الأطراف زرقاء والمركز وردي."
+        explanationAr: "الزرقة الطرفية مع وردية مركزية تعطي درجة واحدة في لون الجسم."
       },
       {
         id: "q-L10-026-05",
@@ -4556,8 +4556,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Excellent"
         ],
         correctIndex: 2,
-        explanation: "Immediate support is needed, which supports safe and effective nursing care.",
-        explanationAr: "يلزم دعم فوري وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "A score of 3 at one minute means severe depression and immediate resuscitation.",
+        explanationAr: "درجة 3 في الدقيقة الأولى تعني كبتاً شديداً وتستدعي إنعاشاً فورياً."
       },
       {
         id: "q-L10-026-06",
@@ -4571,7 +4571,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Glucose is assessed separately.",
-        explanationAr: "الغلوكوز يُقيّم منفصلاً."
+        explanationAr: "الغلوكوز يُقيّم منفصلاً وليس جزءاً من مقياس أبغار."
       },
       {
         id: "q-L10-026-07",
@@ -4584,8 +4584,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "3"
         ],
         correctIndex: 0,
-        explanation: "No response to stimulation, which supports safe and effective nursing care.",
-        explanationAr: "لا استجابة للتنبيه وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "No response to stimulation scores 0 for reflex irritability.",
+        explanationAr: "غياب الاستجابة للتنبيه يأخذ صفراً في الانفعال المنعكس."
       },
       {
         id: "q-L10-026-08",
@@ -4598,8 +4598,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "3"
         ],
         correctIndex: 1,
-        explanation: "Active motion scores 2, which supports safe and effective nursing care.",
-        explanationAr: "الحركة الفعالة تأخذ 2 وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Flaccid tone scores 0; active motion of the limbs scores 2.",
+        explanationAr: "التوتر الرخو يأخذ صفراً، والحركة الفعالة للأطراف تأخذ درجتين."
       },
       {
         id: "q-L10-026-09",
@@ -4613,7 +4613,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Change over time is informative.",
-        explanationAr: "التغير مع الزمن مفيد."
+        explanationAr: "تغير الدرجة مع الزمن يُظهر استجابة المولود للإنعاش، وهو أهم من رقم واحد."
       },
       {
         id: "q-L10-026-10",
@@ -4627,7 +4627,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Moderate depression needs support.",
-        explanationAr: "الاكتئاب المتوسط يحتاج دعماً."
+        explanationAr: "درجة 5 في الدقيقة الأولى كبت متوسط يستدعي تجفيفاً وتنبيهماً ودعم تنفس وإعادة تقييم."
       },
       {
         id: "q-L10-026-11",
@@ -4641,7 +4641,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Clear information reduces anxiety.",
-        explanationAr: "المعلومات الواضحة تقلل القلق."
+        explanationAr: "شرح أن 8 مطمئن وأن الزرقة الطرفية شائعة يقلل قلق الوالدين."
       },
       {
         id: "q-L10-026-12",
@@ -4655,7 +4655,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Resuscitation always comes first.",
-        explanationAr: "الإنعاش دائماً أولاً."
+        explanationAr: "أبغار لا يؤخر الإنعاش أبداً، فالإنعاش يبدأ قبل حساب الدرجة."
       }
     ]
   },
@@ -4679,8 +4679,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "2.5 to 4 kg"
         ],
         correctIndex: 3,
-        explanation: "Outside this range needs review.",
-        explanationAr: "خارج هذا النطاق يحتاج مراجعة."
+        explanation: "Birth weight between 2.5 and 4 kg is usual; a weight outside it is checked and monitored.",
+        explanationAr: "وزن الولادة بين 2.5 و4 كيلوغرام هو المعتاد، وما خارجه يُفحص ويُراقب."
       },
       {
         id: "q-L10-027-02",
@@ -4694,7 +4694,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Bulging or sunken is abnormal.",
-        explanationAr: "الانتفاخ أو الانخساف غير طبيعي."
+        explanationAr: "اليافوخ الطبيعي لين ومسطح، والانتفاخ أو الانخساف غير طبيعي."
       },
       {
         id: "q-L10-027-03",
@@ -4707,13 +4707,13 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Hips"
         ],
         correctIndex: 1,
-        explanation: "Absence needs referral, which supports safe and effective nursing care.",
-        explanationAr: "غيابه يحتاج إحالة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "The red reflex checks the eyes, and its absence needs referral.",
+        explanationAr: "الانعكاس الأحمر يفحص العينين وغيابه يحتاج إحالة."
       },
       {
         id: "q-L10-027-04",
-        question: "Which finding is abnormal in the first 24 hours?",
-        questionAr: "أي موجودة غير طبيعية في أول 24 ساعة؟",
+        question: "The finding that is abnormal in the first 24 hours is:",
+        questionAr: "النتيجة غير الطبيعية في أول 24 ساعة هي:",
         options: [
           "Milia",
           "Erythema toxicum",
@@ -4722,7 +4722,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Early jaundice suggests pathology.",
-        explanationAr: "اليرقان المبكر يوحي بمرض."
+        explanationAr: "اليرقان في أول 24 ساعة غير طبيعي ويوحي بمرض انحلالي أو عدوى."
       },
       {
         id: "q-L10-027-05",
@@ -4735,8 +4735,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Bleeding under the periosteum limited by sutures"
         ],
         correctIndex: 3,
-        explanation: "It resolves slowly, which supports safe and effective nursing care.",
-        explanationAr: "يزول ببطء وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Cephalohaematoma is subperiosteal bleeding limited by suture lines and resolves slowly.",
+        explanationAr: "الورم الدموي الرأسي نزف تحت السمحاق محدد بالدرزات ويزول ببطء."
       },
       {
         id: "q-L10-027-06",
@@ -4750,7 +4750,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Needs urgent cardiac review.",
-        explanationAr: "يحتاج مراجعة قلبية عاجلة."
+        explanationAr: "غياب النبض الفخذي يوحي بتضيق الأبهر ويحتاج مراجعة قلبية عاجلة."
       },
       {
         id: "q-L10-027-07",
@@ -4764,7 +4764,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Requires urgent surgical review.",
-        explanationAr: "يحتاج مراجعة جراحية عاجلة."
+        explanationAr: "القيء الصفراوي عند المولود يوحي بانسداد معوي ويحتاج مراجعة جراحية عاجلة."
       },
       {
         id: "q-L10-027-08",
@@ -4778,12 +4778,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Early detection prevents disability.",
-        explanationAr: "الكشف المبكر يمنع العجز."
+        explanationAr: "فحص الوركين يكشف خلل التنسج النمائي، والكشف المبكر يمنع العجز."
       },
       {
         id: "q-L10-027-09",
-        question: "Which finding needs reporting?",
-        questionAr: "أي موجودة تحتاج إبلاغاً؟",
+        question: "The finding that needs reporting is:",
+        questionAr: "النتيجة التي تحتاج إبلاغاً هي:",
         options: [
           "Milia on the nose",
           "Mild acrocyanosis",
@@ -4791,8 +4791,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Dimple with hair tuft on the spine"
         ],
         correctIndex: 3,
-        explanation: "Suggests occult spinal defect, which supports safe and effective nursing care.",
-        explanationAr: "يوحي بعيب شوكي خفي وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "A dimple with a hair tuft on the spine suggests an occult spinal defect and needs reporting.",
+        explanationAr: "النقرة مع خصلة شعر على العمود الفقري توحي بعيب شوكي خفي وتحتاج إبلاغاً."
       },
       {
         id: "q-L10-027-10",
@@ -4806,7 +4806,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Early jaundice may indicate haemolysis or infection.",
-        explanationAr: "اليرقان المبكر قد يدل على انحلال أو عدوى."
+        explanationAr: "يرقان في 12 ساعة مع ضعف تغذية قد يدل على انحلال أو إنتان ويحتاج تقييماً عاجلاً."
       },
       {
         id: "q-L10-027-11",
@@ -4820,7 +4820,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Congenital heart disease may be present.",
-        explanationAr: "قد يوجد مرض قلب خلقي."
+        explanationAr: "لغط قلبي مع تسرع تنفس يوحي بمرض قلب خلقي ويستدعي تصعيداً قلبياً."
       },
       {
         id: "q-L10-027-12",
@@ -4833,8 +4833,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Loud noise"
         ],
         correctIndex: 2,
-        explanation: "Newborns tire easily, which supports safe and effective nursing care.",
-        explanationAr: "يتعب المولودون سريعاً وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Newborns tire easily, so a warm room, gentle handling and clustered care reduce stress.",
+        explanationAr: "المولودون يتعبون سريعاً، فبيئة دافئة ومناولة لطيفة ورعاية مجمعة تقلل الإجهاد."
       }
     ]
   },
@@ -4859,7 +4859,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Wet skin loses heat to air.",
-        explanationAr: "الجلد المبلل يفقد الحرارة للهواء."
+        explanationAr: "الجلد المبلل يفقد الحرارة بالتبخر، لذا التجفيف الفوري يمنع ذلك."
       },
       {
         id: "q-L10-028-02",
@@ -4873,7 +4873,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Direct contact transfers heat.",
-        explanationAr: "التلامس المباشر ينقل الحرارة."
+        explanationAr: "التلامس المباشر مع سطح بارد ينقل الحرارة بالتوصيل."
       },
       {
         id: "q-L10-028-03",
@@ -4887,7 +4887,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Newborns cannot shiver effectively.",
-        explanationAr: "المولودون لا يرتجفون بفعالية."
+        explanationAr: "الدهن البني يولد حرارة بلا ارتجاف، والمولود لا يرتجف بفعالية."
       },
       {
         id: "q-L10-028-04",
@@ -4901,7 +4901,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Warm environment reduces loss.",
-        explanationAr: "البيئة الدافئة تقلل الفقد."
+        explanationAr: "درجة حرارة الغرفة الموصى بها عند الولادة نحو 25 إلى 28 درجة مئوية."
       },
       {
         id: "q-L10-028-05",
@@ -4915,7 +4915,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Glucose is consumed faster.",
-        explanationAr: "يُستهلك الغلوكوز أسرع."
+        explanationAr: "إجهاد البرودة يستهلك الغلوكوز أسرع فيزيد خطر نقص السكر."
       },
       {
         id: "q-L10-028-06",
@@ -4929,7 +4929,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Less fat and immature control.",
-        explanationAr: "دهن أقل وتحكم غير ناضج."
+        explanationAr: "المبتسر منخفض الوزن أكثر عرضة لأنه دهن أقل وتحكم حراري غير ناضج."
       },
       {
         id: "q-L10-028-07",
@@ -4943,7 +4943,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Air currents carry heat away.",
-        explanationAr: "تيارات الهواء تحمل الحرارة."
+        explanationAr: "تيارات الهواء تحمل الحرارة بالحمل، فتجنب التيارات يمنع الفقد."
       },
       {
         id: "q-L10-028-08",
@@ -4957,7 +4957,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Distance from cold surfaces helps.",
-        explanationAr: "البعد عن الأسطح الباردة يساعد."
+        explanationAr: "إبعاد السرير عن الجدران الباردة يقلل فقد الحرارة بالإشعاع."
       },
       {
         id: "q-L10-028-09",
@@ -4970,8 +4970,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Hypertension"
         ],
         correctIndex: 0,
-        explanation: "Metabolism slows, which supports safe and effective nursing care.",
-        explanationAr: "الاستقلاب يتباطأ وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Severe hypothermia causes lethargy and poor feeding as metabolism slows.",
+        explanationAr: "انخفاض الحرارة الشديد يسبب الخمول وضعف التغذية مع تباطؤ الاستقلاب."
       },
       {
         id: "q-L10-028-10",
@@ -4985,7 +4985,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Rapid rewarming can cause apnoea.",
-        explanationAr: "التدفئة السريعة قد تسبب انقطاع نفس."
+        explanationAr: "إعادة التدفئة التدريجية مع فحص الغلوكوز والتصعيد آمنة لأن التدفئة السريعة قد تسبب انقطاع نفس."
       },
       {
         id: "q-L10-028-11",
@@ -4999,12 +4999,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Wet skin loses heat rapidly.",
-        explanationAr: "الجلد المبلل يفقد الحرارة بسرعة."
+        explanationAr: "الجلد المبلل يفقد الحرارة بسرعة، فتأخير الحمام يقلل فقد الحرارة والإجهاد."
       },
       {
         id: "q-L10-028-12",
-        question: "Which care reduces exposure during procedures?",
-        questionAr: "أي رعاية تقلل التعرض أثناء الإجراءات؟",
+        question: "Exposure during procedures is reduced by:",
+        questionAr: "يُقلل التعرض أثناء الإجراءات بـ:",
         options: [
           "Frequent handling",
           "Open doors",
@@ -5013,7 +5013,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Less handling means less heat loss.",
-        explanationAr: "مناولة أقل تعني فقداً أقل."
+        explanationAr: "تجميع الإجراءات على سطح دافئ يقلل المناولة وبالتالي فقد الحرارة."
       }
     ]
   },
@@ -5037,8 +5037,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "After 3 weeks"
         ],
         correctIndex: 1,
-        explanation: "Earlier jaundice is pathological, which supports safe and effective nursing care.",
-        explanationAr: "اليرقان الأبكر مرضي وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Physiological jaundice appears after 24 hours; earlier jaundice is pathological.",
+        explanationAr: "اليرقان الفسيولوجي يظهر بعد 24 ساعة، والأبكر منه مرضي."
       },
       {
         id: "q-L10-029-02",
@@ -5052,7 +5052,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Light can damage the retina.",
-        explanationAr: "الضوء قد يتلف الشبكية."
+        explanationAr: "الضوء قد يتلف شبكية المولود، لذا تُحمى العينان بقناع."
       },
       {
         id: "q-L10-029-03",
@@ -5066,12 +5066,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Isomers are excreted in urine and stool.",
-        explanationAr: "الأشكال تُطرح في البول والبراز."
+        explanationAr: "العلاج الضوئي يحول البيليروبين إلى أشكال ذوابة في الماء تُطرح في البول والبراز."
       },
       {
         id: "q-L10-029-04",
-        question: "Which finding suggests biliary atresia?",
-        questionAr: "أي موجودة توحي برتق القنوات الصفراوية؟",
+        question: "A finding that suggests biliary atresia is:",
+        questionAr: "من النتائج التي توحي برتق القنوات الصفراوية:",
         options: [
           "Pale stools and dark urine",
           "Acrocyanosis",
@@ -5080,7 +5080,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Conjugated bilirubin cannot reach the gut.",
-        explanationAr: "البيليروبين المقترن لا يصل للأمعاء."
+        explanationAr: "البيليروبين المقترن لا يصل إلى الأمعاء في رتق القنوات الصفراوية، فيبهت البراز ويغمق البول."
       },
       {
         id: "q-L10-029-05",
@@ -5094,7 +5094,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Early jaundice suggests haemolysis or sepsis.",
-        explanationAr: "اليرقان المبكر يوحي بانحلال أو إنتان."
+        explanationAr: "يرقان في 10 ساعات يوحي بانحلال أو إنتان ويحتاج مراجعة عاجلة."
       },
       {
         id: "q-L10-029-06",
@@ -5108,7 +5108,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Bilirubin is deposited in the brain.",
-        explanationAr: "البيليروبين يترسب في الدماغ."
+        explanationAr: "البيليروبين يترسب في الدماغ فيسبب بكاءً حاداً وتوتراً منخفضاً."
       },
       {
         id: "q-L10-029-07",
@@ -5122,7 +5122,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Gut transit removes bilirubin.",
-        explanationAr: "حركة الأمعاء تزيل البيليروبين."
+        explanationAr: "التغذية المتكررة تزيد حركة الأمعاء فتسرع طرح البيليروبين."
       },
       {
         id: "q-L10-029-08",
@@ -5136,7 +5136,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Insensible losses increase.",
-        explanationAr: "الفقد غير المحسوس يزداد."
+        explanationAr: "الفقد غير المحسوس يزداد في العلاج الضوئي، فتُراقب الحرارة والوزن والترطيب."
       },
       {
         id: "q-L10-029-09",
@@ -5149,8 +5149,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Ultrasound of the heart"
         ],
         correctIndex: 1,
-        explanation: "It is non-invasive and quick, which supports safe and effective nursing care.",
-        explanationAr: "غير باضع وسريع وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "A transcutaneous bilirubinometer gives a quick, non-invasive estimate before blood testing.",
+        explanationAr: "مقياس البيليروبين عبر الجلد يعطي تقديراً سريعاً غير باضع قبل سحب الدم."
       },
       {
         id: "q-L10-029-10",
@@ -5164,7 +5164,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Treatment and hydration are priorities.",
-        explanationAr: "العلاج والترطيب أولويات."
+        explanationAr: "بدء العلاج الضوئي ودعم التغذية وتصعيد الحالة أولويات عند تجاوز خط العلاج مع ضعف التغذية."
       },
       {
         id: "q-L10-029-11",
@@ -5178,7 +5178,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Contact supports feeding and bonding.",
-        explanationAr: "التلامس يدعم التغذية والترابط."
+        explanationAr: "فترات قصيرة للاحتضان مسموحة مع مراقبة الحرارة والبيليروبين واستمرار العلاج."
       },
       {
         id: "q-L10-029-12",
@@ -5192,7 +5192,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Feeding and review prevent complications.",
-        explanationAr: "التغذية والمراجعة تمنعان المضاعفات."
+        explanationAr: "التغذية المتكررة والمتابعة تمنعان ارتفاع البيليروبين ومضاعفاته."
       }
     ]
   },
@@ -5217,7 +5217,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "These initial steps often start breathing.",
-        explanationAr: "هذه الخطوات غالباً تبدأ التنفس."
+        explanationAr: "التجفيف والتدفئة والتنبيه أول خطوات الإنعاش وغالباً تبدأ التنفس."
       },
       {
         id: "q-L10-030-02",
@@ -5230,8 +5230,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "100"
         ],
         correctIndex: 3,
-        explanation: "Or when apnoeic, which supports safe and effective nursing care.",
-        explanationAr: "أو عند انقطاع النفس وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Positive pressure ventilation is started when the heart rate is below 100 or the baby is apnoeic.",
+        explanationAr: "التهوية بضغط موجب تبدأ عند نبض أقل من 100 أو عند انقطاع النفس."
       },
       {
         id: "q-L10-030-03",
@@ -5244,8 +5244,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "150"
         ],
         correctIndex: 0,
-        explanation: "After effective ventilation, which supports safe and effective nursing care.",
-        explanationAr: "بعد تهوية فعالة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Compressions begin when the heart rate stays below 60 after effective ventilation.",
+        explanationAr: "الضغطات تبدأ عندما يبقى النبض أقل من 60 بعد تهوية فعالة."
       },
       {
         id: "q-L10-030-04",
@@ -5259,7 +5259,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Newborn resuscitation differs from adults.",
-        explanationAr: "إنعاش المولود يختلف عن البالغين."
+        explanationAr: "نسبة الضغط إلى التنفس 3 إلى 1 لأن إنعاش المولود يختلف عن البالغين."
       },
       {
         id: "q-L10-030-05",
@@ -5272,8 +5272,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "5 per minute"
         ],
         correctIndex: 2,
-        explanation: "Watch for chest movement, which supports safe and effective nursing care.",
-        explanationAr: "راقب حركة الصدر وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Ventilation is given about 40 to 60 times per minute with visible chest movement.",
+        explanationAr: "التهوية نحو 40 إلى 60 مرة في الدقيقة مع حركة صدر مرئية."
       },
       {
         id: "q-L10-030-06",
@@ -5286,8 +5286,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Team leader with closed-loop communication"
         ],
         correctIndex: 3,
-        explanation: "Clear roles reduce error, which supports safe and effective nursing care.",
-        explanationAr: "الأدوار الواضحة تقلل الخطأ وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "A team leader using closed-loop communication keeps roles clear and reduces error.",
+        explanationAr: "قائد فريق بتواصل مغلق يحفظ وضوح الأدوار ويقلل الخطأ."
       },
       {
         id: "q-L10-030-07",
@@ -5300,8 +5300,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Only a bottle"
         ],
         correctIndex: 0,
-        explanation: "Preparation saves time, which supports safe and effective nursing care.",
-        explanationAr: "التحضير يوفر الوقت وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "A warm resuscitaire, bag-mask and suction ready before birth save critical seconds.",
+        explanationAr: "جهوزية سطح الإنعاش الدافئ والكيس والقناع والشفط قبل الولادة توفر ثواني حاسمة."
       },
       {
         id: "q-L10-030-08",
@@ -5315,7 +5315,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Accurate timing guides decisions.",
-        explanationAr: "التوقيت الدقيق يوجه القرارات."
+        explanationAr: "بدء مؤقت عند الولادة يسجل وقت كل تدخل ويوجه القرارات بدقة."
       },
       {
         id: "q-L10-030-09",
@@ -5328,8 +5328,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Head circumference"
         ],
         correctIndex: 2,
-        explanation: "These determine the need for support, which supports safe and effective nursing care.",
-        explanationAr: "تحدد الحاجة للدعم وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Breathing, heart rate and tone are assessed at once to decide the need for support.",
+        explanationAr: "التنفس والنبض والتوتر تُقيّم فوراً لتحديد الحاجة للدعم."
       },
       {
         id: "q-L10-030-10",
@@ -5343,7 +5343,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Ventilation is the priority below 100.",
-        explanationAr: "التهوية أولوية تحت 100."
+        explanationAr: "انقطاع نفس مع نبض 70 يعني أن التهوية بضغط موجب بإحكام جيد هي الأولوية."
       },
       {
         id: "q-L10-030-11",
@@ -5357,12 +5357,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Compressions are indicated below 60.",
-        explanationAr: "الضغطات تُستطب تحت 60."
+        explanationAr: "نبض 50 بعد 30 ثانية تهوية يستدعي التأكد من فعالية التهوية وبدء الضغطات."
       },
       {
         id: "q-L10-030-12",
-        question: "Which action supports parents during resuscitation?",
-        questionAr: "أي إجراء يدعم الوالدين أثناء الإنعاش؟",
+        question: "Parents are supported during resuscitation by:",
+        questionAr: "يُدعم الوالدان أثناء الإنعاش بـ:",
         options: [
           "Ask them to leave without explanation",
           "Explain simply and update them honestly",
@@ -5371,7 +5371,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Honest communication reduces distress.",
-        explanationAr: "التواصل الصادق يقلل الضيق."
+        explanationAr: "الشرح المبسط والتحديث الصادق يقللان ضيق الوالدين أثناء الإنعاش."
       }
     ]
   },
@@ -5396,7 +5396,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Before 37 completed weeks.",
-        explanationAr: "قبل 37 أسبوعاً كاملاً."
+        explanationAr: "الولادة المبكرة تحدث قبل إتمام 37 أسبوعاً من الحمل."
       },
       {
         id: "q-L10-031-02",
@@ -5410,7 +5410,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Alveoli collapse without surfactant.",
-        explanationAr: "الحويصلات تنخفض بدون سرفكتانت."
+        explanationAr: "متلازمة ضيق النفس تنشأ من نقص السرفكتانت فتنخمص الحويصلات."
       },
       {
         id: "q-L10-031-03",
@@ -5423,13 +5423,13 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Diuretics"
         ],
         correctIndex: 1,
-        explanation: "It stimulates the respiratory centre, which supports safe and effective nursing care.",
-        explanationAr: "يحفز المركز التنفسي وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Caffeine stimulates the respiratory centre and reduces apnoea of prematurity.",
+        explanationAr: "الكافيين يحفز المركز التنفسي ويقلل انقطاع النفس عند المبتسرين."
       },
       {
         id: "q-L10-031-04",
-        question: "Kangaroo care means:",
-        questionAr: "الرعاية الكنغرية تعني:",
+        question: "Which practice uses parental skin contact to warm a preterm baby?",
+        questionAr: "أي ممارسة تستخدم تلامس الوالد الجلدي لتدفئة المبتسر؟",
         options: [
           "Incubator only",
           "Tube feeding",
@@ -5438,7 +5438,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "It supports temperature and bonding.",
-        explanationAr: "تدعم الحرارة والترابط."
+        explanationAr: "رعاية الكنغر تعني التلامس الجلدي المباشر وتدعم الحرارة والترابط."
       },
       {
         id: "q-L10-031-05",
@@ -5452,12 +5452,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Usually around 32 to 34 weeks.",
-        explanationAr: "عادة نحو 32-34 أسبوعاً."
+        explanationAr: "التغذية بالأنبوب تستمر حتى ينضج التناسق بين المص والبلع، عادة بين 32 و34 أسبوعاً."
       },
       {
         id: "q-L10-031-06",
-        question: "Which care reduces intraventricular haemorrhage risk?",
-        questionAr: "أي رعاية تقلل خطر النزف داخل البطينات؟",
+        question: "Intraventricular haemorrhage risk falls with:",
+        questionAr: "يقل خطر النزف داخل البطينات بـ:",
         options: [
           "Gentle handling and clustered care",
           "Frequent loud handling",
@@ -5466,7 +5466,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Stable cerebral blood flow matters.",
-        explanationAr: "استقرار التدفق الدماغي مهم."
+        explanationAr: "المناولة اللطيفة والرعاية المجمعة تحفظ استقرار التدفق الدماغي وتقلل النزف البطيني."
       },
       {
         id: "q-L10-031-07",
@@ -5480,7 +5480,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Thin skin loses water easily.",
-        explanationAr: "الجلد الرقيق يفقد الماء بسهولة."
+        explanationAr: "الرطوبة العالية في الحضانة تقلل فقد الماء غير المحسوس عبر الجلد الرقيق."
       },
       {
         id: "q-L10-031-08",
@@ -5493,8 +5493,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Good weight gain"
         ],
         correctIndex: 2,
-        explanation: "Care should pause, which supports safe and effective nursing care.",
-        explanationAr: "يجب إيقاف الرعاية مؤقتاً وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Desaturation and grimacing are stress signs, so care should pause and let the baby recover.",
+        explanationAr: "هبوط التشبع وتكشيرة الوجه علامتا إجهاد، فيُوقف الإجراء حتى يستعيد المولود توازنه."
       },
       {
         id: "q-L10-031-09",
@@ -5508,7 +5508,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Both hypoxia and hyperoxia are harmful.",
-        explanationAr: "نقص الأكسجة وفرطها ضاران."
+        explanationAr: "أهداف الأكسجين تُضبط لأن نقص الأكسجة وفرطها يضران بالشبكية والرئة."
       },
       {
         id: "q-L10-031-10",
@@ -5522,7 +5522,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Clustered gentle care prevents deterioration.",
-        explanationAr: "الرعاية اللطيفة المجمعة تمنع التدهور."
+        explanationAr: "التوقف والتهدئة حتى استعادة التشبع قبل المتابعة يمنع التدهور."
       },
       {
         id: "q-L10-031-11",
@@ -5536,12 +5536,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Parental involvement improves outcomes.",
-        explanationAr: "مشاركة الوالدين تحسن النتائج."
+        explanationAr: "تشجيع المشاركة التدريجية ورعاية الكنغر يبني ثقة الوالدين ويحسن النتائج."
       },
       {
         id: "q-L10-031-12",
-        question: "Which finding needs urgent report?",
-        questionAr: "أي موجودة تحتاج إبلاغاً عاجلاً؟",
+        question: "In a preterm baby, which new finding must be reported at once?",
+        questionAr: "عند مبتسر، أي نتيجة جديدة يجب إبلاغها فوراً؟",
         options: [
           "Mild weight loss",
           "Loose stool once",
@@ -5550,7 +5550,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "May indicate sepsis or other illness.",
-        explanationAr: "قد يدل على إنتان أو مرض آخر."
+        explanationAr: "انقطاع نفس جديد مع بطء قلب قد يدل على إنتان ويحتاج إبلاغاً عاجلاً."
       }
     ]
   },
@@ -5575,7 +5575,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Thresholds vary by guideline.",
-        explanationAr: "العتبات تختلف بالدليل."
+        explanationAr: "يُعرّف نقص السكر عند المولود بنحو أقل من 2.6 مللي مول لكل لتر، والعتبات تختلف بالدليل."
       },
       {
         id: "q-L10-032-02",
@@ -5589,12 +5589,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Fetal hyperinsulinaemia persists.",
-        explanationAr: "فرط إنسولين الجنين يستمر."
+        explanationAr: "مولود الأم المصابة بالسكري معرض لأن فرط إنسولينه يستمر بعد الولادة."
       },
       {
         id: "q-L10-032-03",
-        question: "Which sign suggests hypoglycaemia?",
-        questionAr: "أي علامة توحي بنقص السكر؟",
+        question: "Hypoglycaemia is suggested by:",
+        questionAr: "يوحي نقص السكر بـ:",
         options: [
           "Pink skin",
           "Good feeding",
@@ -5603,7 +5603,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Neurological signs appear early.",
-        explanationAr: "العلامات العصبية تظهر مبكراً."
+        explanationAr: "الرعشة وضعف التغذية علامات عصبية مبكرة لنقص السكر."
       },
       {
         id: "q-L10-032-04",
@@ -5617,7 +5617,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Feeding raises glucose quickly.",
-        explanationAr: "التغذية ترفع الغلوكوز سريعاً."
+        explanationAr: "التغذية ترفع الغلوكوز سريعاً، ثم يُعاد الفحص لتأكيد الارتفاع."
       },
       {
         id: "q-L10-032-05",
@@ -5631,7 +5631,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Early screening detects silent cases.",
-        explanationAr: "الفحص المبكر يكشف الحالات الصامتة."
+        explanationAr: "يُفحص المعرضون بين ساعتين وأربع بعد الولادة وقبل التغذية لكشف الحالات الصامتة."
       },
       {
         id: "q-L10-032-06",
@@ -5645,7 +5645,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "IV glucose corrects it quickly.",
-        explanationAr: "الغلوكوز الوريدي يصححه سريعاً."
+        explanationAr: "إذا بقي الغلوكوز منخفضاً يُتوقع الغلوكوز الوريدي لأنه يصحح بسرعة."
       },
       {
         id: "q-L10-032-07",
@@ -5659,7 +5659,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Feeding provides sustained glucose.",
-        explanationAr: "التغذية توفر غلوكوزاً مستمراً."
+        explanationAr: "الماء بالسكر يرفع الغلوكوز لفترة قصيرة دون تغذية مستمرة."
       },
       {
         id: "q-L10-032-08",
@@ -5673,7 +5673,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Cold stress consumes glucose.",
-        explanationAr: "الإجهاد البردي يستهلك الغلوكوز."
+        explanationAr: "التغذية المبكرة المتكررة والدفء يمنعان نقص السكر لأن إجهاد البرودة يستهلكه."
       },
       {
         id: "q-L10-032-09",
@@ -5687,7 +5687,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Persistent cases need specialist review.",
-        explanationAr: "الحالات المستمرة تحتاج مراجعة متخصصة."
+        explanationAr: "النقص المتكرر يستدعي البحث عن أسباب استقلابية أو غدية بمراجعة متخصصة."
       },
       {
         id: "q-L10-032-10",
@@ -5701,7 +5701,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Symptomatic hypoglycaemia is an emergency.",
-        explanationAr: "نقص السكر العرضي طارئة."
+        explanationAr: "نقص سكر عرضي مع تشنج طارئة تستدعي غلوكوزاً وريدياً وتصعيداً فورياً."
       },
       {
         id: "q-L10-032-11",
@@ -5715,7 +5715,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Explaining rationale supports consent.",
-        explanationAr: "شرح السبب يدعم الموافقة."
+        explanationAr: "كثير من المواليد لا تظهر عليهم أعراض، فالفحص يكشف النقص مبكراً وهذا يُشرح للوالدين."
       },
       {
         id: "q-L10-032-12",
@@ -5728,8 +5728,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Glucose value, time, feeding and symptoms"
         ],
         correctIndex: 3,
-        explanation: "Trends guide treatment, which supports safe and effective nursing care.",
-        explanationAr: "الاتجاهات توجه العلاج وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Glucose value, time, feeding and symptoms are recorded because trends guide treatment.",
+        explanationAr: "قيمة الغلوكوز والوقت والتغذية والأعراض تُسجل لأن الاتجاهات توجه العلاج."
       }
     ]
   },
@@ -5754,7 +5754,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Organisms come from the birth canal.",
-        explanationAr: "الكائنات من قناة الولادة."
+        explanationAr: "الإنتان المبكر يحدث خلال 72 ساعة لأن الكائنات تأتي من قناة الولادة."
       },
       {
         id: "q-L10-033-02",
@@ -5768,7 +5768,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "It colonises the maternal genital tract.",
-        explanationAr: "يستعمر الجهاز التناسلي الأمومي."
+        explanationAr: "المكورات العقدية من المجموعة B تستعمر الجهاز التناسلي الأمومي وهي سبب شائع."
       },
       {
         id: "q-L10-033-03",
@@ -5781,8 +5781,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Temperature instability and poor feeding"
         ],
         correctIndex: 3,
-        explanation: "Signs are non-specific, which supports safe and effective nursing care.",
-        explanationAr: "العلامات غير نوعية وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Signs are non-specific: temperature instability, poor feeding and lethargy are typical.",
+        explanationAr: "العلامات غير نوعية: عدم استقرار الحرارة وضعف التغذية والخمول هي النمط المعتاد."
       },
       {
         id: "q-L10-033-04",
@@ -5796,7 +5796,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Delay increases mortality.",
-        explanationAr: "التأخير يزيد الوفيات."
+        explanationAr: "المضادات في الإنتان المشتبه تبدأ خلال ساعة لأن التأخير يزيد الوفيات."
       },
       {
         id: "q-L10-033-05",
@@ -5809,8 +5809,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Only if febrile"
         ],
         correctIndex: 1,
-        explanation: "Antibiotics reduce yield, which supports safe and effective nursing care.",
-        explanationAr: "المضادات تقلل الحصيلة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Blood cultures are taken before antibiotics when possible, because antibiotics reduce the yield.",
+        explanationAr: "تُؤخذ زراعة الدم قبل المضادات إن أمكن لأن المضادات تقلل الحصيلة."
       },
       {
         id: "q-L10-033-06",
@@ -5824,7 +5824,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Ascending infection is more likely.",
-        explanationAr: "العدوى الصاعدة أكثر احتمالاً."
+        explanationAr: "تمزق الأغشية المطول يزيد احتمال العدوى الصاعدة إلى الرحم."
       },
       {
         id: "q-L10-033-07",
@@ -5837,8 +5837,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Central lines and skin sources"
         ],
         correctIndex: 3,
-        explanation: "Catheters are a portal, which supports safe and effective nursing care.",
-        explanationAr: "القساطر بوابة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Late-onset sepsis is often linked to central lines and skin, which are portals for infection.",
+        explanationAr: "الإنتان المتأخر يرتبط غالباً بالقساطر المركزية والجلد كبوابات للعدوى."
       },
       {
         id: "q-L10-033-08",
@@ -5851,8 +5851,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Hearing"
         ],
         correctIndex: 0,
-        explanation: "These deteriorate early, which supports safe and effective nursing care.",
-        explanationAr: "تتدهور مبكراً وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Perfusion, glucose and temperature deteriorate early in neonatal sepsis, so they are monitored.",
+        explanationAr: "التروية والغلوكوز والحرارة تتدهور مبكراً في إنتان المولود، فتُراقب."
       },
       {
         id: "q-L10-033-09",
@@ -5866,7 +5866,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Contact is the main route.",
-        explanationAr: "التلامس الطريق الرئيسي."
+        explanationAr: "نظافة اليدين أساسية لأن التلامس هو الطريق الرئيسي لانتقال العدوى."
       },
       {
         id: "q-L10-033-10",
@@ -5880,7 +5880,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Sepsis can progress quickly.",
-        explanationAr: "الإنتان قد يتقدم سريعاً."
+        explanationAr: "خمول وضعف تغذية وبرودة عند مولود عمره 5 أيام يوحي بالإنتان ويحتاج تقييماً وتصعيداً عاجلاً."
       },
       {
         id: "q-L10-033-11",
@@ -5893,13 +5893,13 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "It identifies infection in the fluid around the brain to guide treatment"
         ],
         correctIndex: 3,
-        explanation: "Explanation supports consent, which supports safe and effective nursing care.",
-        explanationAr: "الشرح يدعم الموافقة وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "The lumbar puncture identifies infection in the fluid around the brain and guides treatment.",
+        explanationAr: "بزل النخبة يكشف العدوى في السائل المحيط بالدماغ ويوجه العلاج."
       },
       {
         id: "q-L10-033-12",
-        question: "Which care reduces stress during sepsis treatment?",
-        questionAr: "أي رعاية تقلل الإجهاد أثناء علاج الإنتان؟",
+        question: "Stress during sepsis treatment is reduced by:",
+        questionAr: "يُقلل الإجهاد أثناء علاج الإنتان بـ:",
         options: [
           "Clustering procedures and minimal handling",
           "Frequent handling",
@@ -5908,7 +5908,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Sick newborns tolerate little handling.",
-        explanationAr: "المرضى يتحملون مناولة قليلة."
+        explanationAr: "تجميع الإجراءات وتقليل المناولة يقللان الإجهاد عند مولود مريض."
       }
     ]
   },
@@ -5933,7 +5933,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "It kills harmful bacteria.",
-        explanationAr: "يقتل البكتيريا الضارة."
+        explanationAr: "الماء يجب أن يكون بدرجة 70 مئوية على الأقل لقتل البكتيريا الضارة."
       },
       {
         id: "q-L10-034-02",
@@ -5946,8 +5946,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Water intoxication and hyponatraemia"
         ],
         correctIndex: 3,
-        explanation: "Sodium is diluted, which supports safe and effective nursing care.",
-        explanationAr: "الصوديوم يُخفف وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Over-diluted formula dilutes sodium and can cause water intoxication and hyponatraemia.",
+        explanationAr: "الحليب المخفف أكثر من اللازم يخفف الصوديوم وقد يسبب تسمماً مائياً ونقص صوديوم."
       },
       {
         id: "q-L10-034-03",
@@ -5960,8 +5960,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "12 hours"
         ],
         correctIndex: 0,
-        explanation: "Bacterial growth is rapid, which supports safe and effective nursing care.",
-        explanationAr: "النمو البكتيري سريع وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Prepared formula should be used within 2 hours because bacterial growth is rapid.",
+        explanationAr: "الحليب المحضر يُستخدم خلال ساعتين لأن النمو البكتيري سريع."
       },
       {
         id: "q-L10-034-04",
@@ -5975,7 +5975,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "It risks choking and ear infection.",
-        explanationAr: "يخاطر بالاختناق وعدوى الأذن."
+        explanationAr: "إسناد الرضاعة يخاطر بالاختناق وعدوى الأذن الوسطى."
       },
       {
         id: "q-L10-034-05",
@@ -5988,8 +5988,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Overhydration"
         ],
         correctIndex: 2,
-        explanation: "Solute load is high, which supports safe and effective nursing care.",
-        explanationAr: "الحمل المذابي مرتفع وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Under-diluted formula has a high solute load and causes dehydration and renal overload.",
+        explanationAr: "الحليب المركز يرفع الحمل المذابي ويسبب جفافاً وإجهاداً كلوياً."
       },
       {
         id: "q-L10-034-06",
@@ -6003,7 +6003,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It is low in iron and high in solutes.",
-        explanationAr: "قليل الحديد وعالي المذابات."
+        explanationAr: "حليب البقر قبل 12 شهراً قليل الحديد وعالي المذابات فيسبب فقر دم واختلال شوارد."
       },
       {
         id: "q-L10-034-07",
@@ -6016,8 +6016,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Cow's milk"
         ],
         correctIndex: 0,
-        explanation: "Protein is broken down, which supports safe and effective nursing care.",
-        explanationAr: "البروتين مُفكك وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Extensively hydrolysed formula breaks the protein down for babies with cow's milk allergy.",
+        explanationAr: "الحليب شديد التحلل يفكك البروتين ويناسب حساسية حليب البقر."
       },
       {
         id: "q-L10-034-08",
@@ -6031,7 +6031,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Bacteria thrive in milk residue.",
-        explanationAr: "البكتيريا تنمو في بقايا الحليب."
+        explanationAr: "التعقيم أو التنظيف الجيد يمنع نمو البكتيريا في بقايا الحليب."
       },
       {
         id: "q-L10-034-09",
@@ -6045,7 +6045,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Reusing it risks infection.",
-        explanationAr: "إعادة استخدامه تخاطر بالعدوى."
+        explanationAr: "البكتيريا تتكاثر في الحليب المتبقي، فإعادة استخدامه تخاطر بالعدوى."
       },
       {
         id: "q-L10-034-10",
@@ -6058,8 +6058,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Explain the risks of over-concentration and correct technique"
         ],
         correctIndex: 3,
-        explanation: "Over-concentration harms the kidneys, which supports safe and effective nursing care.",
-        explanationAr: "التركيز يضر الكلى وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Extra scoops over-concentrate the feed and overload the kidneys, so technique is corrected.",
+        explanationAr: "الملاعق الزائدة تركز الحليب وتجهد الكلى، فتُصحح الطريقة."
       },
       {
         id: "q-L10-034-11",
@@ -6073,7 +6073,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Contamination or wrong dilution may be the cause.",
-        explanationAr: "التلوث أو التخفيف الخاطئ قد يكون السبب."
+        explanationAr: "الإسهال والجفاف يستدعيان تقييم الترطيب ومراجعة طريقة التحضير والنظافة."
       },
       {
         id: "q-L10-034-12",
@@ -6087,7 +6087,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Informed choice is the standard.",
-        explanationAr: "الاختيار المستنير هو المعيار."
+        explanationAr: "تقديم معلومات غير متحيزة ودعم القرار هو معيار الاختيار المستنير."
       }
     ]
   },
@@ -6111,8 +6111,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "5 to 8 days"
         ],
         correctIndex: 3,
-        explanation: "After feeding is established, which supports safe and effective nursing care.",
-        explanationAr: "بعد استقرار التغذية وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Blood spot screening is done at 5 to 8 days once feeding is established.",
+        explanationAr: "فحص نقطة الدم يُجرى بين اليوم الخامس والثامن بعد استقرار التغذية."
       },
       {
         id: "q-L10-035-02",
@@ -6126,7 +6126,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "It is given intramuscularly at birth.",
-        explanationAr: "يُعطى عضلياً عند الولادة."
+        explanationAr: "فيتامين K يُعطى عضلياً عند الولادة لمنع المرض النزفي."
       },
       {
         id: "q-L10-035-03",
@@ -6140,7 +6140,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Early detection supports language.",
-        explanationAr: "الكشف المبكر يدعم اللغة."
+        explanationAr: "فحص السمع يُجرى قبل الخروج لأن الكشف المبكر يدعم تطور اللغة."
       },
       {
         id: "q-L10-035-04",
@@ -6154,7 +6154,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "It detects critical heart disease.",
-        explanationAr: "يكشف عيوب القلب الحرجة."
+        explanationAr: "قياس التأكسج بعد 24 ساعة يكشف عيوب القلب الحرجة."
       },
       {
         id: "q-L10-035-05",
@@ -6168,7 +6168,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Early thyroxine prevents brain injury.",
-        explanationAr: "الثيروكسين المبكر يمنع أذى الدماغ."
+        explanationAr: "فحص نقطة الدم يكشف قصور الدرقية الخلقي، والثيروكسين المبكر يمنع أذى الدماغ."
       },
       {
         id: "q-L10-035-06",
@@ -6181,8 +6181,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Anaemia is common"
         ],
         correctIndex: 0,
-        explanation: "It protects against severe TB, which supports safe and effective nursing care.",
-        explanationAr: "يحمي من السل الشديد وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "BCG is given where tuberculosis is common and protects against severe forms.",
+        explanationAr: "لقاح BCG يُعطى حيث يشيع السل ويحمي من أشكاله الشديدة."
       },
       {
         id: "q-L10-035-07",
@@ -6196,7 +6196,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Serious reactions are rare.",
-        explanationAr: "التفاعلات الخطيرة نادرة."
+        explanationAr: "الاحمرار وحرارة خفيفة تفاعلان متوقعان، والتفاعلات الخطيرة نادرة."
       },
       {
         id: "q-L10-035-08",
@@ -6210,12 +6210,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "It supports recall if needed.",
-        explanationAr: "يدعم الاستدعاء عند الحاجة."
+        explanationAr: "تسجيل أرقام التشغيلات يدعم التتبع والاستدعاء عند الحاجة."
       },
       {
         id: "q-L10-035-09",
-        question: "Which finding needs prompt referral?",
-        questionAr: "أي موجودة تحتاج إحالة سريعة؟",
+        question: "The finding that needs prompt referral is:",
+        questionAr: "النتيجة التي تحتاج إحالة سريعة هي:",
         options: [
           "Milia",
           "Acrocyanosis",
@@ -6224,7 +6224,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "May indicate cataract or retinoblastoma.",
-        explanationAr: "قد يدل على ساد أو ورم شبكي."
+        explanationAr: "غياب الانعكاس الأحمر قد يدل على ساد أو ورم شبكي ويحتاج إحالة عاجلة."
       },
       {
         id: "q-L10-035-10",
@@ -6238,7 +6238,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Informed refusal must be respected.",
-        explanationAr: "الرفض المستنير يجب احترامه."
+        explanationAr: "استكشاف المخاوف وتقديم المعلومات وتوثيق القرار يحترم الرفض المستنير."
       },
       {
         id: "q-L10-035-11",
@@ -6252,7 +6252,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Early treatment prevents intellectual disability.",
-        explanationAr: "العلاج المبكر يمنع الإعاقة الذهنية."
+        explanationAr: "نتيجة إيجابية لقصور الدرقية الخلقي تستدعي مراجعة متخصصة وبدء العلاج فوراً لمنع الإعاقة الذهنية."
       },
       {
         id: "q-L10-035-12",
@@ -6266,7 +6266,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Non-pharmacological comfort is effective.",
-        explanationAr: "الراحة غير الدوائية فعالة."
+        explanationAr: "التغذية أو التلامس الجلدي أثناء وخز الكعب يقللان الألم بوسائل غير دوائية."
       }
     ]
   },
@@ -6281,8 +6281,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
     questions: [
       {
         id: "q-L10-036-01",
-        question: "Which is a cyanotic heart defect?",
-        questionAr: "أي عيب قلبي زراقي؟",
+        question: "A cyanotic heart defect is:",
+        questionAr: "من عيوب القلب الزراقية:",
         options: [
           "Tetralogy of Fallot",
           "Ventricular septal defect",
@@ -6291,7 +6291,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Cyanotic lesions cause right-to-left shunting.",
-        explanationAr: "الزرقاء تسبب تحويلة يمين إلى يسار."
+        explanationAr: "رباعية فالو عيب زراقي يسبب تحويلة من اليمين إلى اليسار."
       },
       {
         id: "q-L10-036-02",
@@ -6305,7 +6305,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "It maintains pulmonary or systemic flow.",
-        explanationAr: "يحافظ على التدفق الرئوي أو الجهازي."
+        explanationAr: "البروستاغلاندين يبقي القناة الشريانية مفتوحة ويحافظ على التدفق الرئوي أو الجهازي."
       },
       {
         id: "q-L10-036-03",
@@ -6319,7 +6319,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "The oesophagus ends in a blind pouch.",
-        explanationAr: "المريء ينتهي بكيس أعمى."
+        explanationAr: "المريء ينتهي بكيس أعمى في رتق المريء، فيتراكم اللعاب وتحدث اختناقات مع التغذية."
       },
       {
         id: "q-L10-036-04",
@@ -6333,12 +6333,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Bowel must be kept moist and warm.",
-        explanationAr: "يجب إبقاء الأمعاء رطبة ودافئة."
+        explanationAr: "في انشقاق البطن تُحفظ الأمعاء رطبة ودافئة بضماد ملحي دافئ حتى الجراحة."
       },
       {
         id: "q-L10-036-05",
-        question: "Bilious vomiting in a newborn suggests:",
-        questionAr: "القيء الصفراوي عند المولود يوحي بـ:",
+        question: "A newborn vomits green fluid after feeds. This suggests:",
+        questionAr: "مولود يتقيأ سائلاً أخضر بعد التغذية. هذا يوحي بـ:",
         options: [
           "Intestinal obstruction",
           "Overfeeding",
@@ -6347,7 +6347,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "It needs urgent surgical review.",
-        explanationAr: "يحتاج مراجعة جراحية عاجلة."
+        explanationAr: "القيء الصفراوي يعني انسداداً معوياً ويحتاج مراجعة جراحية عاجلة."
       },
       {
         id: "q-L10-036-06",
@@ -6361,7 +6361,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "It is taken before and in early pregnancy.",
-        explanationAr: "يُؤخذ قبل الحمل ومبكراً."
+        explanationAr: "حمض الفوليك يُؤخذ قبل الحمل وفي أوله لمنع عيوب الأنبوب العصبي."
       },
       {
         id: "q-L10-036-07",
@@ -6374,8 +6374,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Massage"
         ],
         correctIndex: 2,
-        explanation: "Protects the neural tissue, which supports safe and effective nursing care.",
-        explanationAr: "تحمي النسيج العصبي وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "A sterile cover and prone position protect the exposed neural tissue from infection and damage.",
+        explanationAr: "الغطاء المعقم والوضع المنبطح يحميان النسيج العصبي المكشوف من العدوى والأذى."
       },
       {
         id: "q-L10-036-08",
@@ -6389,7 +6389,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Ganglion cells are absent in the bowel.",
-        explanationAr: "غياب الخلايا العقدية في الأمعاء."
+        explanationAr: "غياب الخلايا العقدية في الأمعاء في داء هيرشسبرونغ يسبب تأخر العقي والانتفاخ."
       },
       {
         id: "q-L10-036-09",
@@ -6403,7 +6403,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "It detects hip instability.",
-        explanationAr: "يكشف عدم استقرار الورك."
+        explanationAr: "مناورة أورتولاني تكشف عدم استقرار الورك في خلل التنسج النمائي."
       },
       {
         id: "q-L10-036-10",
@@ -6417,7 +6417,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Critical heart disease may be present.",
-        explanationAr: "قد يوجد عيب قلبي حرج."
+        explanationAr: "زرقة مع التغذية ولغط قلبي توحي بعيب قلبي حرج وتحتاج تصعيداً عاجلاً."
       },
       {
         id: "q-L10-036-11",
@@ -6431,7 +6431,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Rupture risks infection and neurological damage.",
-        explanationAr: "التمزق يخاطر بالعدوى والأذى العصبي."
+        explanationAr: "الكيس المفتوح على الظهر يُغطى بضماد ملحي معقم مع الوضع المنبطح لأن التمزق يخاطر بالعدوى والأذى العصبي."
       },
       {
         id: "q-L10-036-12",
@@ -6445,7 +6445,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Balanced honesty builds trust.",
-        explanationAr: "الصدق المتوازن يبني الثقة."
+        explanationAr: "الصدق المتوازن مع الدعم والأمل في العلاج يبني الثقة عند الوالدين."
       }
     ]
   },
@@ -6469,8 +6469,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Average"
         ],
         correctIndex: 1,
-        explanation: "Growth charts define it, which supports safe and effective nursing care.",
-        explanationAr: "مخططات النمو تحدد ذلك وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Small for gestational age means birth weight below the 10th centile on growth charts.",
+        explanationAr: "صغير لعمر الحمل يعني وزناً عند الولادة أقل من المئين العاشر على مخططات النمو."
       },
       {
         id: "q-L10-037-02",
@@ -6484,7 +6484,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Reduced nutrient transfer limits growth.",
-        explanationAr: "نقص نقل المغذيات يحد النمو."
+        explanationAr: "قصور المشيمة يقلل نقل المغذيات إلى الجنين فيحد من نموه."
       },
       {
         id: "q-L10-037-03",
@@ -6498,7 +6498,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Glycogen stores are small.",
-        explanationAr: "مخزون الجليكوجين صغير."
+        explanationAr: "مخزون الغليكوجين الصغير يجعل نقص السكر شائعاً بعد الولادة."
       },
       {
         id: "q-L10-037-04",
@@ -6511,8 +6511,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Wet towel"
         ],
         correctIndex: 0,
-        explanation: "Heat loss is rapid, which supports safe and effective nursing care.",
-        explanationAr: "فقد الحرارة سريع وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Skin to skin contact with a hat prevents rapid heat loss.",
+        explanationAr: "التلامس الجلدي مع قبعة يمنع فقد الحرارة السريع."
       },
       {
         id: "q-L10-037-05",
@@ -6525,8 +6525,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Diarrhoea"
         ],
         correctIndex: 1,
-        explanation: "More red cells are broken down, which supports safe and effective nursing care.",
-        explanationAr: "كريات أكثر تتكسر وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Polycythaemia means more red cells are broken down, which raises bilirubin and the risk of jaundice.",
+        explanationAr: "كثرة الحمراء تعني تكسر كريات أكثر فيرتفع البيليروبين وخطر اليرقان."
       },
       {
         id: "q-L10-037-06",
@@ -6539,13 +6539,13 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Water only"
         ],
         correctIndex: 2,
-        explanation: "Prevents hypoglycaemia, which supports safe and effective nursing care.",
-        explanationAr: "يمنع نقص السكر وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Early frequent feeding prevents hypoglycaemia in a baby with small glycogen stores.",
+        explanationAr: "التغذية المبكرة المتكررة تمنع نقص السكر عند مولود صغير المخزون."
       },
       {
         id: "q-L10-037-07",
-        question: "Which monitoring is essential?",
-        questionAr: "أي مراقبة أساسية؟",
+        question: "Which daily measurements guide care of the small baby?",
+        questionAr: "أي قياسات يومية توجه رعاية المولود الصغير؟",
         options: [
           "Hair colour",
           "Vision",
@@ -6554,7 +6554,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Growth and glucose show adequacy.",
-        explanationAr: "النمو والغلوكوز يدلان على الكفاية."
+        explanationAr: "الوزن اليومي والغلوكوز يدلان على كفاية التغذية والنمو."
       },
       {
         id: "q-L10-037-08",
@@ -6568,7 +6568,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Risks include developmental delay.",
-        explanationAr: "المخاطر تشمل تأخر التطور."
+        explanationAr: "المتابعة طويلة الأمد تركز على النمو والتطور لأن تأخر التطور من المخاطر."
       },
       {
         id: "q-L10-037-09",
@@ -6582,7 +6582,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Chronic hypoxia can cause passage in utero.",
-        explanationAr: "نقص الأكسجة المزمن قد يسبب الطرح داخل الرحم."
+        explanationAr: "نقص الأكسجة المزمن قد يسبب طرح العقي داخل الرحم فيزيد خطر الشفط."
       },
       {
         id: "q-L10-037-10",
@@ -6596,7 +6596,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Hypoglycaemia needs prompt treatment.",
-        explanationAr: "نقص السكر يحتاج علاجاً عاجلاً."
+        explanationAr: "الرعشة مع غلوكوز 2.1 تستدعي تغذية وإعادة فحص وتصعيداً إن بقي منخفضاً."
       },
       {
         id: "q-L10-037-11",
@@ -6610,12 +6610,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Support reduces anxiety and improves feeding.",
-        explanationAr: "الدعم يقلل القلق ويحسن التغذية."
+        explanationAr: "الاعتراف بالقلق وشرح المراقبة ودعم التغذية يقللان القلق ويحسنان التغذية."
       },
       {
         id: "q-L10-037-12",
-        question: "Which finding needs urgent report?",
-        questionAr: "أي موجودة تحتاج إبلاغاً عاجلاً؟",
+        question: "The finding that needs urgent report is:",
+        questionAr: "النتيجة التي تحتاج إبلاغاً عاجلاً هي:",
         options: [
           "Persistent low glucose despite feeding",
           "Mild weight loss on day 2",
@@ -6624,7 +6624,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "May need intravenous glucose.",
-        explanationAr: "قد يحتاج غلوكوزاً وريدياً."
+        explanationAr: "استمرار نقص السكر رغم التغذية يستدعي إبلاغاً عاجلاً وربما غلوكوزاً وريدياً."
       }
     ]
   },
@@ -6649,7 +6649,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Continuous contact is the core.",
-        explanationAr: "التلامس المستمر هو الأساس."
+        explanationAr: "رعاية الكنغر تعني التلامس الجلدي المستمر مع أحد الوالدين."
       },
       {
         id: "q-L10-038-02",
@@ -6662,8 +6662,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Stable preterm low birth weight infant"
         ],
         correctIndex: 3,
-        explanation: "It is recommended once stable, which supports safe and effective nursing care.",
-        explanationAr: "تُوصى بعد الاستقرار وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "It is recommended for stable preterm low birth weight infants once they are stable.",
+        explanationAr: "تُوصى للمبتسرين منخفضي الوزن بعد استقرار حالتهم."
       },
       {
         id: "q-L10-038-03",
@@ -6677,7 +6677,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Contact stabilises physiology.",
-        explanationAr: "التلامس يثبت الفسيولوجيا."
+        explanationAr: "التلامس الجلدي يثبت الحرارة والتنفس والفسيولوجيا."
       },
       {
         id: "q-L10-038-04",
@@ -6690,8 +6690,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Standing"
         ],
         correctIndex: 1,
-        explanation: "It keeps the airway open, which supports safe and effective nursing care.",
-        explanationAr: "يبقي الطريق الهوائي مفتوحاً وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "The baby lies upright between the breasts with the head turned to keep the airway open.",
+        explanationAr: "يوضع المولود منتصباً بين الثديين ورأسه ملتفت ليبقى الطريق الهوائي مفتوحاً."
       },
       {
         id: "q-L10-038-05",
@@ -6705,7 +6705,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Contact stimulates feeding.",
-        explanationAr: "التلامس يحفز التغذية."
+        explanationAr: "التلامس يحفز التغذية ويرفع معدلات الرضاعة الطبيعية."
       },
       {
         id: "q-L10-038-06",
@@ -6719,12 +6719,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Stop if the baby becomes unstable.",
-        explanationAr: "أوقف إن أصبح غير مستقر."
+        explanationAr: "تُراقب الحرارة والتنفس واللون ويُوقف الإجراء إن أصبح المولود غير مستقر."
       },
       {
         id: "q-L10-038-07",
-        question: "Which action supports the parent?",
-        questionAr: "أي إجراء يدعم الوالد؟",
+        question: "Parental comfort during kangaroo care is supported by:",
+        questionAr: "تُدعم راحة الوالد أثناء رعاية الكنغر بـ:",
         options: [
           "Comfortable chair, privacy and breaks",
           "Long unsupported sessions",
@@ -6733,12 +6733,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Parent comfort enables longer care.",
-        explanationAr: "راحة الوالد تتيح رعاية أطول."
+        explanationAr: "كرسي مريح وخصوصية وفترات راحة تتيح للوالد رعاية أطول."
       },
       {
         id: "q-L10-038-08",
-        question: "Which is a sign of parental stress?",
-        questionAr: "أي علامة على إجهاد الوالدين؟",
+        question: "A sign of parental stress is:",
+        questionAr: "من علامات إجهاد الوالدين:",
         options: [
           "Good sleep",
           "Withdrawal and tearfulness",
@@ -6746,8 +6746,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Regular visits"
         ],
         correctIndex: 1,
-        explanation: "Needs sensitive support, which supports safe and effective nursing care.",
-        explanationAr: "يحتاج دعماً حساساً وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Withdrawal and tearfulness are signs of parental stress that need sensitive support.",
+        explanationAr: "الانطواء والبكاء علامتا إجهاد عند الوالد تحتاجان دعماً حساساً."
       },
       {
         id: "q-L10-038-09",
@@ -6761,7 +6761,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Both benefit from contact.",
-        explanationAr: "كلاهما يستفيد من التلامس."
+        explanationAr: "إشراك الوالدين معاً يعزز الترابط والثقة المشتركة في الرعاية."
       },
       {
         id: "q-L10-038-10",
@@ -6775,7 +6775,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Safety first, then resume when stable.",
-        explanationAr: "السلامة أولاً ثم الاستئناف عند الاستقرار."
+        explanationAr: "إعادة الوضعية ودعم التنفس والعودة للحضانة عند اللزوم تحفظ السلامة ثم يُستأنف عند الاستقرار."
       },
       {
         id: "q-L10-038-11",
@@ -6789,7 +6789,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Accurate reassurance encourages involvement.",
-        explanationAr: "الطمأنة الدقيقة تشجع المشاركة."
+        explanationAr: "شرح أن الحمل اللطيف والتلامس الجلدي آمنان ومفيدان يطمئن الوالد ويشجعه."
       },
       {
         id: "q-L10-038-12",
@@ -6802,8 +6802,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "It replaces feeding"
         ],
         correctIndex: 1,
-        explanation: "It improves outcomes, which supports safe and effective nursing care.",
-        explanationAr: "تحسن النتائج وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Kangaroo care is part of treatment for stable preterm babies and improves outcomes.",
+        explanationAr: "رعاية الكنغر جزء من علاج المبتسرين المستقرين وتحسن النتائج."
       }
     ]
   },
@@ -6828,7 +6828,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Physiological stability is required.",
-        explanationAr: "الاستقرار الفسيولوجي مطلوب."
+        explanationAr: "الاستقرار الفسيولوجي مطلوب للخروج، ومنه حرارة مستقرة في سرير مفتوح."
       },
       {
         id: "q-L10-039-02",
@@ -6841,8 +6841,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Rushing"
         ],
         correctIndex: 0,
-        explanation: "The parent explains in their own words, which supports safe and effective nursing care.",
-        explanationAr: "الوالد يشرح بكلماته وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Teach-back confirms understanding because the parent explains it back in their own words.",
+        explanationAr: "الشرح المعاد يؤكد الفهم لأن الوالد يعيد الشرح بكلماته."
       },
       {
         id: "q-L10-039-03",
@@ -6855,8 +6855,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Mild rash"
         ],
         correctIndex: 1,
-        explanation: "It suggests obstruction, which supports safe and effective nursing care.",
-        explanationAr: "يوحي بالانسداد وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Bilious vomiting suggests obstruction and needs urgent surgical review.",
+        explanationAr: "القيء الصفراوي يوحي بالانسداد ويحتاج مراجعة جراحية عاجلة."
       },
       {
         id: "q-L10-039-04",
@@ -6869,13 +6869,13 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Bed sharing with sofa"
         ],
         correctIndex: 2,
-        explanation: "It reduces SIDS risk, which supports safe and effective nursing care.",
-        explanationAr: "يقلل خطر الموت المفاجئ وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Back sleeping in a clear cot reduces the risk of sudden infant death.",
+        explanationAr: "النوم على الظهر في سرير خالٍ يقلل خطر الموت المفاجئ للرضيع."
       },
       {
         id: "q-L10-039-05",
-        question: "Which finding suggests dehydration?",
-        questionAr: "أي موجودة توحي بالجفاف؟",
+        question: "Dehydration in a newborn is suggested by:",
+        questionAr: "يوحي الجفاف عند المولود بـ:",
         options: [
           "More wet nappies",
           "Loose stool once",
@@ -6883,8 +6883,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Fewer wet nappies"
         ],
         correctIndex: 3,
-        explanation: "Urine output falls, which supports safe and effective nursing care.",
-        explanationAr: "ناتج البول ينخفض وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Fewer wet nappies mean urine output has fallen, an early sign of dehydration.",
+        explanationAr: "قلة الحفاضات المبللة تعني انخفاض البول وهي علامة مبكرة للجفاف."
       },
       {
         id: "q-L10-039-06",
@@ -6898,12 +6898,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Misuse is common and dangerous.",
-        explanationAr: "سوء الاستخدام شائع وخطير."
+        explanationAr: "سوء استخدام مقعد السيارة شائع وخطير، والاستخدام الصحيح يمنع الإصابة."
       },
       {
         id: "q-L10-039-07",
-        question: "Which is a safeguarding concern?",
-        questionAr: "أي أمر مخاوف حماية؟",
+        question: "A safeguarding concern is:",
+        questionAr: "من مسائل الحماية:",
         options: [
           "Breastfeeding",
           "Domestic violence in the home",
@@ -6912,7 +6912,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "It affects the baby's safety.",
-        explanationAr: "يؤثر على سلامة المولود."
+        explanationAr: "العنف الأسري في المنزل يؤثر على سلامة المولود وهو مسألة حماية."
       },
       {
         id: "q-L10-039-08",
@@ -6926,7 +6926,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Prevents missed early treatment.",
-        explanationAr: "يمنع تفويت العلاج المبكر."
+        explanationAr: "تأكيد مواعيد فحص المولود والتطعيمات يمنع تفويت العلاج المبكر."
       },
       {
         id: "q-L10-039-09",
@@ -6940,7 +6940,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Explaining normality reduces anxiety.",
-        explanationAr: "شرح الطبيعي يقلل القلق."
+        explanationAr: "التغذية المتجمعة والبكاء سلوك طبيعي، وشرح ذلك يقلل قلق الوالدين."
       },
       {
         id: "q-L10-039-10",
@@ -6954,7 +6954,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Competence prevents readmission.",
-        explanationAr: "الكفاءة تمنع إعادة الدخول."
+        explanationAr: "عدم قدرة الوالد على إظهار التغذية الآمنة تستدعي مزيداً من التعليم والدعم وتأخير الخروج عند اللزوم."
       },
       {
         id: "q-L10-039-11",
@@ -6968,7 +6968,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Severe jaundice needs treatment.",
-        explanationAr: "اليرقان الشديد يحتاج علاجاً."
+        explanationAr: "يرقان يصل إلى الراحتين مع ضعف تغذية في اليوم الخامس يستدعي تقييماً عاجلاً."
       },
       {
         id: "q-L10-039-12",
@@ -6982,7 +6982,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "These measures reduce SIDS risk.",
-        explanationAr: "هذه التدابير تقلل خطر الموت المفاجئ."
+        explanationAr: "النوم على الظهر في سرير خالٍ يقلل خطر الموت المفاجئ."
       }
     ]
   },
@@ -7007,7 +7007,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Back sleeping reduces SIDS risk.",
-        explanationAr: "النوم على الظهر يقلل خطر الموت المفاجئ."
+        explanationAr: "النوم على الظهر يقلل خطر الموت المفاجئ وهو الوضع الأسلم."
       },
       {
         id: "q-L10-040-02",
@@ -7021,7 +7021,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Soft items increase suffocation risk.",
-        explanationAr: "الأشياء اللينة تزيد خطر الاختناق."
+        explanationAr: "الأشياء اللينة كالوسائد والبطانيات تزيد خطر الاختناق، فالمرتبة الصلبة والملاءة المحكمة أسلم."
       },
       {
         id: "q-L10-040-03",
@@ -7034,8 +7034,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "1 night"
         ],
         correctIndex: 2,
-        explanation: "It reduces SIDS risk, which supports safe and effective nursing care.",
-        explanationAr: "تقلل خطر الموت المفاجئ وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Room sharing for about 6 months reduces the risk of sudden infant death.",
+        explanationAr: "مشاركة الغرفة نحو ستة أشهر تقلل خطر الموت المفاجئ."
       },
       {
         id: "q-L10-040-04",
@@ -7048,8 +7048,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Smoking in the home"
         ],
         correctIndex: 3,
-        explanation: "Second-hand smoke is harmful, which supports safe and effective nursing care.",
-        explanationAr: "التدخين السلبي ضار وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Smoking in the home exposes the baby to second-hand smoke, which increases risk.",
+        explanationAr: "التدخين في المنزل يعرض المولود للتدخين السلبي فيزيد الخطر."
       },
       {
         id: "q-L10-040-05",
@@ -7062,8 +7062,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "The baby is term"
         ],
         correctIndex: 0,
-        explanation: "Arousal is reduced, which supports safe and effective nursing care.",
-        explanationAr: "الاستثارة تنخفض وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Alcohol or sedatives reduce arousal, so bed sharing becomes especially unsafe.",
+        explanationAr: "الكحول أو المهدئات تقلل الاستثارة فتصبح مشاركة السرير خطيرة جداً."
       },
       {
         id: "q-L10-040-06",
@@ -7077,7 +7077,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Overheating is a risk factor.",
-        explanationAr: "فرط التدفئة عامل خطر."
+        explanationAr: "البطانيات الخفيفة والرأس المكشوف يمنعان فرط التدفئة وهو عامل خطر."
       },
       {
         id: "q-L10-040-07",
@@ -7091,7 +7091,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Falling and suffocation risk is high.",
-        explanationAr: "خطر السقوط والاختناق عالٍ."
+        explanationAr: "الأريكة سطح غير آمن للنوم بسبب خطر السقوط والاختناق العالي."
       },
       {
         id: "q-L10-040-08",
@@ -7104,8 +7104,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Use layers and a lightweight blanket up to the shoulders"
         ],
         correctIndex: 3,
-        explanation: "Warmth without covering the head, which supports safe and effective nursing care.",
-        explanationAr: "دفء دون تغطية الرأس وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Layers and a lightweight blanket up to the shoulders keep the baby warm without covering the head.",
+        explanationAr: "الطبقات وبطانية خفيفة حتى الكتفين تدفئان المولود دون تغطية الرأس."
       },
       {
         id: "q-L10-040-09",
@@ -7118,8 +7118,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "They are too soft for the cot frame"
         ],
         correctIndex: 0,
-        explanation: "They are not recommended, which supports safe and effective nursing care.",
-        explanationAr: "غير موصى بها وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "Sleep positioners are not recommended because they increase the risk of suffocation.",
+        explanationAr: "مثبتات الوضعية غير موصى بها لأنها تزيد خطر الاختناق."
       },
       {
         id: "q-L10-040-10",
@@ -7133,7 +7133,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Respectful education changes practice.",
-        explanationAr: "التثقيف المحترم يغير الممارسة."
+        explanationAr: "التثقيف المحترم القائم على الأدلة يغير الممارسة داخل الأسرة."
       },
       {
         id: "q-L10-040-11",
@@ -7147,12 +7147,12 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Advice must fit circumstances.",
-        explanationAr: "النصيحة يجب أن تناسب الظروف."
+        explanationAr: "النصيحة يجب أن تناسب الظروف، فسرير بجانب السرير خيار عملي أسلم."
       },
       {
         id: "q-L10-040-12",
-        question: "Which statement shows safe sleep understanding?",
-        questionAr: "أي عبارة تدل على فهم النوم الآمن؟",
+        question: "Which parent statement about the cot and sleep is correct?",
+        questionAr: "أي عبارة للوالد عن السرير والنوم صحيحة؟",
         options: [
           "I will use a pillow for comfort",
           "I will let my baby sleep on the sofa",
@@ -7160,8 +7160,8 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "I will keep the cot clear and put my baby on the back"
         ],
         correctIndex: 3,
-        explanation: "These reduce risk, which supports safe and effective nursing care.",
-        explanationAr: "هذه تقلل الخطر وهذا يدعم رعاية تمريضية آمنة وفعالة."
+        explanation: "A clear cot and back sleeping reduce the risk of sudden infant death.",
+        explanationAr: "إبقاء السرير خالياً والنوم على الظهر يقللان الخطر."
       }
     ]
   },
@@ -7379,7 +7379,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Failure of the uterus to contract is the leading cause.",
-        explanationAr: "فشل انقباض الرحم هو السبب الأول."
+        explanationAr: "فشل انقباض الرحم هو السبب الأول لنزف ما بعد الولادة."
       },
       {
         id: "q-L10-042-03",
@@ -7393,7 +7393,7 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Grunting and recession indicate respiratory distress.",
-        explanationAr: "الزمجرة والسحب تدلان على ضيق نفس."
+        explanationAr: "الزمجرة مع سحب الصدر تدلان على ضيق نفس يحتاج انتباهاً فورياً."
       },
       {
         id: "q-L10-042-04",
