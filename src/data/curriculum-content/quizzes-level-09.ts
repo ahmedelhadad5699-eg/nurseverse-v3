@@ -2890,7 +2890,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Contaminated food and water spread it.",
-        explanationAr: "الطعام والماء الملوثان ينقلانه."
+        explanationAr: "فيروس A ينتقل بالطريق البرازي الفموي عبر طعام وماء ملوثين."
       },
       {
         id: "q-L09-017-02",
@@ -2904,7 +2904,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Vaccine gives long-term protection.",
-        explanationAr: "اللقاح يعطي حماية طويلة الأمد."
+        explanationAr: "لقاح التهاب الكبد B يعطي حماية طويلة الأمد ويمنع العدوى."
       },
       {
         id: "q-L09-017-03",
@@ -2960,7 +2960,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Early prophylaxis reduces transmission.",
-        explanationAr: "الوقاية المبكرة تقلل الانتقال."
+        explanationAr: "بعد وخز الإبرة يُغسل الموضع ويُبلَّغ ويُطلب مشورة الوقاية بعد التعرض مبكراً."
       },
       {
         id: "q-L09-017-07",
@@ -2988,7 +2988,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Prevents vertical transmission.",
-        explanationAr: "تمنع الانتقال العمودي."
+        explanationAr: "تطعيم مولود الأم المصابة مع الغلوبولين المناعي يمنع الانتقال العمودي."
       },
       {
         id: "q-L09-017-09",
@@ -3002,7 +3002,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Overdose causes hepatotoxicity.",
-        explanationAr: "الجرعة الزائدة تسبب سمية كبدية."
+        explanationAr: "الباراسيتامول بجرعة زائدة يسبب سمية كبدية، فتُحدد الجرعات القصوى."
       },
       {
         id: "q-L09-017-10",
@@ -3083,7 +3083,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It restores glutathione stores.",
-        explanationAr: "يعيد مخزون الجلوتاثيون."
+        explanationAr: "الأسيتيل سيستئين يعيد مخزون الجلوتاثيون ويحمي الخلايا الكبدية."
       },
       {
         id: "q-L09-018-03",
@@ -3111,7 +3111,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "This aids venous drainage.",
-        explanationAr: "هذا يساعد التصريف الوريدي."
+        explanationAr: "رفع رأس السرير 30 درجة يحسن التصريف الوريدي ويقلل الضغط داخل القحف."
       },
       {
         id: "q-L09-018-05",
@@ -3125,7 +3125,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Hypoglycaemia is common and dangerous.",
-        explanationAr: "نقص السكر شائع وخطير."
+        explanationAr: "نقص السكر شائع وخطير في الفشل الكبدي الحاد، فيُفحص كل ساعة."
       },
       {
         id: "q-L09-018-06",
@@ -3153,7 +3153,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Sedatives mask neurological decline.",
-        explanationAr: "المهدئات تخفي التدهور العصبي."
+        explanationAr: "المهدئات تخفي التدهور العصبي، لذا تُتجنب في الفشل الكبدي الحاد."
       },
       {
         id: "q-L09-018-08",
@@ -3167,7 +3167,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Hepatorenal injury is common.",
-        explanationAr: "الإصابة الكلوية الكبدية شائعة."
+        explanationAr: "الإصابة الكلوية الكبدية شائعة في الفشل الكبدي وقد تحتاج دعماً كلوياً."
       },
       {
         id: "q-L09-018-09",
@@ -3195,7 +3195,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Cerebral oedema is life threatening.",
-        explanationAr: "الوذمة الدماغية مهددة للحياة."
+        explanationAr: "الوذمة الدماغية مهددة للحياة، فتستدعي تصعيداً عاجلاً لضغط قحفي مرتفع."
       },
       {
         id: "q-L09-018-11",
@@ -3209,7 +3209,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "The liver cannot make glucose.",
-        explanationAr: "الكبد لا يستطيع إنتاج الجلوكوز."
+        explanationAr: "الكبد الفاشل لا ينتج الغلوكوز، فيُعطى غلوكوز وريدياً ويُعاد الفحص."
       },
       {
         id: "q-L09-018-12",
@@ -3276,7 +3276,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Pain on inspiration during palpation.",
-        explanationAr: "ألم عند الشهيق أثناء الجس."
+        explanationAr: "علامة مورفي إيجابية تعني ألماً عند الشهيق أثناء جس المرارة وتوحي بالتهابها."
       },
       {
         id: "q-L09-019-04",
@@ -3304,7 +3304,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It indicates ascending cholangitis.",
-        explanationAr: "يدل على التهاب القنوات الصاعد."
+        explanationAr: "ثلاثية شاركو هي ألم وحرارة ويرقان وتدل على التهاب القنوات الصاعد."
       },
       {
         id: "q-L09-019-06",
@@ -3332,7 +3332,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Bilirubin cannot enter the gut.",
-        explanationAr: "البيليروبين لا يدخل الأمعاء."
+        explanationAr: "انسداد القناة الصفراوية يمنع وصول البيليروبين للأمعاء فيبهت البراز ويغمق البول."
       },
       {
         id: "q-L09-019-08",
@@ -3360,7 +3360,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Weight control lowers risk.",
-        explanationAr: "ضبط الوزن يخفض الخطر."
+        explanationAr: "السمنة عامل خطر قابل للتعديل، فضبط الوزن يخفض خطر الحصى."
       },
       {
         id: "q-L09-019-10",
@@ -3402,7 +3402,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Rapid loss promotes stone formation.",
-        explanationAr: "الفقد السريع يحفز تكوين الحصى."
+        explanationAr: "الفقد السريع للوزن يحفز تكوين الحصى، فالفقد التدريجي أسلم."
       }
     ]
   },
@@ -3427,7 +3427,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Together they cause most cases.",
-        explanationAr: "معاً يسببان معظم الحالات."
+        explanationAr: "الحصى الصفراوية والكحول معاً يسببان معظم حالات التهاب البنكرياس الحاد."
       },
       {
         id: "q-L09-020-02",
@@ -3441,7 +3441,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Posture reduces pancreatic stretch.",
-        explanationAr: "الوضعية تقلل شد البنكرياس."
+        explanationAr: "الميل للأمام يقلل شد البنكرياس ويخفف الألم، وهو وضع نموذجي."
       },
       {
         id: "q-L09-020-03",
@@ -3455,7 +3455,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Lipase is specific for the pancreas.",
-        explanationAr: "الليباز نوعي للبنكرياس."
+        explanationAr: "الليباز إنزيم نوعي للبنكرياس ويرتفع في التهاب البنكرياس الحاد."
       },
       {
         id: "q-L09-020-04",
@@ -3469,7 +3469,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It indicates haemorrhagic pancreatitis.",
-        explanationAr: "تدل على التهاب بنكرياس نزفي."
+        explanationAr: "علامة كولين كدمات حول السرة تدل على التهاب بنكرياس نزفي شديد."
       },
       {
         id: "q-L09-020-05",
@@ -3483,7 +3483,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Third spacing causes hypovolaemia.",
-        explanationAr: "الحيز الثالث يسبب نقص الحجم."
+        explanationAr: "التسرب إلى الحيز الثالث يسبب نقص حجم، فالسوائل الوريدية والأكسجين أولوية."
       },
       {
         id: "q-L09-020-06",
@@ -3497,7 +3497,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Fat saponification binds calcium.",
-        explanationAr: "تصبن الدهون يربط الكالسيوم."
+        explanationAr: "تصبن الدهون يربط الكالسيوم فينخفض مستواه في التهاب البنكرياس."
       },
       {
         id: "q-L09-020-07",
@@ -3539,7 +3539,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Systemic inflammation injures lungs.",
-        explanationAr: "الالتهاب الجهازي يؤذي الرئتين."
+        explanationAr: "الالتهاب الجهازي يؤذي الرئتين فيسبب متلازمة ضيق نفس حادة وضيقاً في التنفس."
       },
       {
         id: "q-L09-020-10",
@@ -3567,7 +3567,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Alcohol is a major cause and risk of recurrence.",
-        explanationAr: "الكحول سبب رئيسي وخطر للنكس."
+        explanationAr: "الكحول سبب رئيسي وخطر للنكس، فلا يوجد مقدار آمن بعد التهاب البنكرياس."
       },
       {
         id: "q-L09-020-12",
@@ -3648,7 +3648,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Islet cells are destroyed.",
-        explanationAr: "الخلايا الجزيرية تتلف."
+        explanationAr: "تلف الخلايا الجزيرية في التهاب البنكرياس المزمن يسبب السكري."
       },
       {
         id: "q-L09-021-05",
@@ -3662,7 +3662,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Fat is not digested without lipase.",
-        explanationAr: "الدهون لا تُهضم بدون الليباز."
+        explanationAr: "نقص الليباز يمنع هضم الدهون فتظهر براز دهني شاحب كريه الرائحة."
       },
       {
         id: "q-L09-021-06",
@@ -3676,7 +3676,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Suggests malignant biliary obstruction.",
-        explanationAr: "توحي بانسداد صفراوي خبيث."
+        explanationAr: "علامة كورفوزييه: مرارة محسوسة غير مؤلمة مع يرقان، وتوحي بانسداد صفراوي خبيث."
       },
       {
         id: "q-L09-021-07",
@@ -3732,7 +3732,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Stopping alcohol is the most effective treatment.",
-        explanationAr: "إيقاف الكحول أنجع علاج."
+        explanationAr: "إيقاف الكحول أنجع علاج، فيُقدَّم دعم غير حَكمي وإحالة لعلاج الإدمان."
       },
       {
         id: "q-L09-021-11",
@@ -3760,7 +3760,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Effective pain control is a priority.",
-        explanationAr: "ضبط الألم الفعال أولوية."
+        explanationAr: "ضبط الألم الفعال أولوية، فتُطلب رعاية تلطيفية ومراجعة للمسكنات."
       }
     ]
   },
@@ -3785,7 +3785,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Contamination causes high infection risk.",
-        explanationAr: "التلوث يسبب خطر عدوى عالياً."
+        explanationAr: "الكسر المفتوح جرح يتصل بالكسر، وخطر العدوى فيه عالٍ."
       },
       {
         id: "q-L09-022-02",
@@ -3799,7 +3799,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "They detect nerve or circulation compromise.",
-        explanationAr: "تكشف تأذي الأعصاب أو الدوران."
+        explanationAr: "الخمسة P تقيّم الحالة العصبية الوعائية: ألم وشحوب وحركة وحس ونبض."
       },
       {
         id: "q-L09-022-03",
@@ -3827,7 +3827,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Two views avoid missed fractures.",
-        explanationAr: "مستويان يمنعان إغفال الكسور."
+        explanationAr: "صورة الكسر تُؤخذ بمستويين لأن مستوى واحداً قد يغفل كسراً."
       },
       {
         id: "q-L09-022-05",
@@ -3855,7 +3855,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Marrow fat enters circulation.",
-        explanationAr: "دهن النقي يدخل الدوران."
+        explanationAr: "دهن النقي يدخل الدوران بعد كسر العظام الطويلة كالفخذ فيسبب انصماماً دهنياً."
       },
       {
         id: "q-L09-022-07",
@@ -3897,7 +3897,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Respiratory and neurological signs follow.",
-        explanationAr: "علامات تنفسية وعصبية تتبع."
+        explanationAr: "علامات تنفسية وعصبية مع نمشات بعد كسر عظم طويل توحي بالانصمام الدهني."
       },
       {
         id: "q-L09-022-10",
@@ -3911,7 +3911,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Delay can cause permanent damage.",
-        explanationAr: "التأخير قد يسبب ضرراً دائماً."
+        explanationAr: "تأخر العلاج قد يسبب ضرراً دائماً، فيُبلَّغ فوراً عن متلازمة الحيز المحتملة."
       },
       {
         id: "q-L09-022-11",
@@ -3992,7 +3992,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Scratching damages skin and causes infection.",
-        explanationAr: "الحك يتلف الجلد ويسبب العدوى."
+        explanationAr: "الحك بأجسام حادة يتلف الجلد ويسبب عدوى تحت الجبيرة."
       },
       {
         id: "q-L09-023-04",
@@ -4006,7 +4006,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Continuous pull is needed for alignment.",
-        explanationAr: "الشد المستمر ضروري للمحاذاة."
+        explanationAr: "الأثقال في الشد يجب أن تتدلى حرة ليبقى الشد المستمر للمحاذاة."
       },
       {
         id: "q-L09-023-05",
@@ -4034,7 +4034,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Pins create a pathway to bone.",
-        explanationAr: "المسامير تخلق ممراً للعظم."
+        explanationAr: "المسامير تخلق ممراً إلى العظم، فنظافة موضع المسمار تمنع العدوى."
       },
       {
         id: "q-L09-023-07",
@@ -4048,7 +4048,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Immobility raises clotting risk.",
-        explanationAr: "عدم الحركة يرفع خطر التخثر."
+        explanationAr: "عدم الحركة يرفع خطر التخثر، فتفيد تمارين الساق والوقاية الدوائية."
       },
       {
         id: "q-L09-023-08",
@@ -4062,7 +4062,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "They provide bone matrix and mineralisation.",
-        explanationAr: "توفر مصفوفة العظم والتمعدن."
+        explanationAr: "البروتين والكالسيوم وفيتامين د توفر مصفوفة العظم والتمعدن للالتئام."
       },
       {
         id: "q-L09-023-09",
@@ -4090,7 +4090,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "May be compartment syndrome.",
-        explanationAr: "قد تكون متلازمة الحيز."
+        explanationAr: "ألم متزايد لا يستجيب للمسكن مع تنميل يوحي بمتلازمة الحيز، فيُبلَّغ فوراً."
       },
       {
         id: "q-L09-023-11",
@@ -4143,7 +4143,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Muscle pull displaces the fracture.",
-        explanationAr: "شد العضلات يزيح الكسر."
+        explanationAr: "شد العضلات يزيح الكسر فتكون الساق أقصر ومدارة للخارج."
       },
       {
         id: "q-L09-024-02",
@@ -4157,7 +4157,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Early surgery reduces complications.",
-        explanationAr: "الجراحة المبكرة تقلل المضاعفات."
+        explanationAr: "الجراحة خلال 36 ساعة تقلل المضاعفات والوفيات في كسر الورك."
       },
       {
         id: "q-L09-024-03",
@@ -4171,7 +4171,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Bone density falls after menopause.",
-        explanationAr: "كثافة العظم تنخفض بعد سن اليأس."
+        explanationAr: "كثافة العظم تنخفض بعد سن اليأس، فترتفع مخاطر الكسر عند المسنات."
       },
       {
         id: "q-L09-024-04",
@@ -4185,7 +4185,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Early movement reduces complications.",
-        explanationAr: "الحركة المبكرة تقلل المضاعفات."
+        explanationAr: "الحركة في اليوم التالي تقلل الجلطات والالتهاب الرئوي والقرحات."
       },
       {
         id: "q-L09-024-05",
@@ -4199,7 +4199,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Prevents dislocation of the prosthesis.",
-        explanationAr: "يمنع خلع المفصل الاصطناعي."
+        explanationAr: "ثني الورك أكثر من 90 درجة قد يخلع المفصل الاصطناعي، فيُتجنب."
       },
       {
         id: "q-L09-024-06",
@@ -4227,7 +4227,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Anticoagulant prophylaxis is standard.",
-        explanationAr: "الوقاية بمضادات التخثر معيارية."
+        explanationAr: "الهيبارين منخفض الوزن الجزيئي وقاية معيارية من الجلطات بعد جراحة الورك."
       },
       {
         id: "q-L09-024-08",
@@ -4255,7 +4255,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Needs urgent orthopaedic review.",
-        explanationAr: "يحتاج مراجعة عظام عاجلة."
+        explanationAr: "ألم مفاجئ مع قصر ودوران بعد تركيب الورك يوحي بالخلع ويحتاج مراجعة عاجلة."
       },
       {
         id: "q-L09-024-10",
