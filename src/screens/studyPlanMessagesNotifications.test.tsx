@@ -20,7 +20,7 @@ import { Text } from 'react-native';
 // @ts-ignore — react-test-renderer has no bundled/installed type declarations.
 import TestRenderer from 'react-test-renderer';
 import StudyPlanScreen from './StudyPlanScreen';
-import MessagesScreen from './MessagesScreen';
+import { MessagesDetail as MessagesScreen } from './MessagesScreen';
 import NotificationsScreen from './NotificationsScreen';
 import { ProgressProvider } from '../state/ProgressContext';
 
