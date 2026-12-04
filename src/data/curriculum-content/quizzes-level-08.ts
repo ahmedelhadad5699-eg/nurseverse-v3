@@ -68,7 +68,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "An ECG quickly shows ischaemia or infarction.",
-        explanationAr: "التخطيط يظهر بسرعة الإقفار أو الاحتشاء."
+        explanationAr: "التخطيط ذو 12 قطباً يُجرى خلال 10 دقائق ويظهر الإقفار أو الاحتشاء فوراً."
       },
       {
         id: "q-L08-001-05",
@@ -110,7 +110,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Vasodilation of cerebral vessels causes headache.",
-        explanationAr: "توسع أوعية الدماغ يسبب الصداع."
+        explanationAr: "النيتروغليسرين يوسع الأوعية الدماغية فيسبب صداعاً يخف غالباً مع الاستمرار."
       },
       {
         id: "q-L08-001-08",
@@ -124,7 +124,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Light, heat and moisture reduce potency.",
-        explanationAr: "الضوء والحرارة والرطوبة تقلل الفعالية."
+        explanationAr: "الضوء والحرارة والرطوبة تحلل النيتروغليسرين وتقلل فعاليته، فتبقى في عبوتها الداكنة محكمة الغلق."
       },
       {
         id: "q-L08-001-09",
@@ -180,7 +180,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Hypotension is a contraindication to nitrates.",
-        explanationAr: "هبوط الضغط مانع لاستخدام النيترات."
+        explanationAr: "النيترات تخفض الضغط، وإعطاؤها لمريض ضغطه منخفض تسبب هبوطاً خطراً، لذا يقاس الضغط أولاً."
       }
     ]
   },
@@ -219,7 +219,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Aspirin blocks platelet aggregation and limits clot growth.",
-        explanationAr: "الأسبرين يمنع تراص الصفيحات ويحد نمو الخثرة."
+        explanationAr: "الأسبرين الممضوغ يمتص بسرعة ويثبط تراص الصفيحات فيحد من نمو الخثرة."
       },
       {
         id: "q-L08-002-03",
@@ -233,7 +233,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "PCI directly opens the occluded artery.",
-        explanationAr: "التدخل التاجي يفتح الشريان المسدود مباشرة."
+        explanationAr: "التدخل التاجي الأولي يفتح الشريان المسدود بالبالون والدعامة ويحفظ عضلة القلب."
       },
       {
         id: "q-L08-002-04",
@@ -261,7 +261,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Active bleeding is an absolute contraindication.",
-        explanationAr: "النزف النشط مانع مطلق."
+        explanationAr: "النزف النشط مانع مطلق لحل الخثرة لأن الدواء سيزيد النزف ويهدد الحياة."
       },
       {
         id: "q-L08-002-06",
@@ -275,7 +275,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Shorter ischaemic time preserves more myocardium.",
-        explanationAr: "قصر زمن الإقفار يحفظ عضلة أكثر."
+        explanationAr: "زمن الباب إلى البالون 90 دقيقة لأن قصر زمن الإقفار يحفظ أكبر قدر من عضلة القلب."
       },
       {
         id: "q-L08-002-07",
@@ -384,7 +384,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Troponin rises when myocardial cells die.",
-        explanationAr: "يرتفع التروبونين عند موت خلايا عضلة القلب."
+        explanationAr: "التروبونين يتحرر من خلايا العضلة الميتة، وارتفاعه يؤكد احتشاء عضلة القلب."
       },
       {
         id: "q-L08-003-02",
@@ -398,7 +398,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Fibrinolysis has not been shown to help NSTEMI.",
-        explanationAr: "لم يثبت أن حل الخثرة يفيد هذه الحالة."
+        explanationAr: "حل الخثرة لم يثبت نفعه في NSTEMI ويزيد النزف دون فائدة، لذا لا يُستخدم."
       },
       {
         id: "q-L08-003-03",
@@ -412,7 +412,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Serial testing detects evolving injury.",
-        explanationAr: "الفحص المتسلسل يكشف الأذية المتطورة."
+        explanationAr: "التروبونين المتسلسل مع تخطيط متكرر يكشف الأذية المتطورة حتى بعد اختفاء الألم."
       },
       {
         id: "q-L08-003-04",
@@ -468,7 +468,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "It predicts mortality in ACS.",
-        explanationAr: "تتنبأ بالوفيات في المتلازمة التاجية الحادة."
+        explanationAr: "مقياس GRACE يتنبأ بالوفيات في المتلازمة التاجية الحادة ويوجه توقيت القسطرة."
       },
       {
         id: "q-L08-003-08",
@@ -482,7 +482,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Heparin can cause thrombocytopenia.",
-        explanationAr: "الهيبارين قد يسبب نقص الصفيحات."
+        explanationAr: "الهيبارين قد يسبب نقص صفيحات محرضاً بالهيبارين، فيُراقب العد كل يوم."
       },
       {
         id: "q-L08-003-09",
@@ -496,7 +496,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Antiplatelets increase the risk of gastrointestinal bleeding.",
-        explanationAr: "مضادات الصفيحات تزيد خطر نزف الجهاز الهضمي."
+        explanationAr: "مضادات الصفيحات تزيد خطر نزف الجهاز الهضمي، والبراز الأسود يستدعي إبلاغاً عاجلاً."
       },
       {
         id: "q-L08-003-10",
@@ -510,7 +510,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Refractory ischaemia is a very high-risk feature.",
-        explanationAr: "الإقفار المستعصي سمة شديدة الخطورة."
+        explanationAr: "الإقفار المستعصي على العلاج سمة عالية الخطورة تستدعي قسطرة عاجلة."
       },
       {
         id: "q-L08-003-11",
@@ -524,12 +524,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Early discontinuation risks stent thrombosis.",
-        explanationAr: "التوقف المبكر يخاطر بتخثر الدعامة."
+        explanationAr: "إيقاف مضادات الصفيحات مبكراً بعد الدعامة يخاطر بتخثرها، فلا يتوقف إلا بقرار طبي."
       },
       {
         id: "q-L08-003-12",
-        question: "Which patient is the highest priority?",
-        questionAr: "أي مريض الأعلى أولوية؟",
+        question: "Which of these patients needs attention first?",
+        questionAr: "أي من هؤلاء المرضى يحتاج التدخل أولاً؟",
         options: [
           "Stable angina after exercise",
           "Patient with indigestion",
@@ -563,7 +563,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Blood backs up into the lungs.",
-        explanationAr: "يرتد الدم إلى الرئتين."
+        explanationAr: "فشل البطين الأيسر يرفع ضغط الشعيرات فيرتشح سائل إلى الحويصلات ويسبب خراخر وضيق نفس."
       },
       {
         id: "q-L08-004-02",
@@ -577,7 +577,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Blood backs up into systemic veins.",
-        explanationAr: "يرتد الدم إلى الأوردة الجهازية."
+        explanationAr: "احتقان الأوردة الجهازية يسبب وذمة الأطراف السفلية وارتفاع ضغط الوريد الوداجي."
       },
       {
         id: "q-L08-004-03",
@@ -619,7 +619,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Early adjustment of diuretics can prevent decompensation.",
-        explanationAr: "التعديل المبكر للمدرات قد يمنع التدهور."
+        explanationAr: "تعديل مدر البول مبكراً عند زيادة الوزن قد يمنع التدهور الحاد ويُجرى في العيادة."
       },
       {
         id: "q-L08-004-06",
@@ -689,7 +689,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "This is acute pulmonary oedema, an emergency.",
-        explanationAr: "هذا وذمة رئوية حادة وهي طارئ."
+        explanationAr: "الوذمة الرئوية الحادة طارئ: أجلس المريض وأعطِ أكسجيناً واطلب المساعدة فوراً."
       },
       {
         id: "q-L08-004-11",
@@ -703,7 +703,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Poor perfusion affects brain, skin and kidneys.",
-        explanationAr: "ضعف التروية يؤثر على الدماغ والجلد والكلى."
+        explanationAr: "ضعف التروية يظهر ببرودة الجلد وتشوش وذهاب البول قبل هبوط الضغط."
       },
       {
         id: "q-L08-004-12",
@@ -756,7 +756,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Bradykinin accumulation causes the cough.",
-        explanationAr: "تراكم البراديكينين يسبب السعال."
+        explanationAr: "مثبطات ACE ترفع البراديكينين فيسبب سعالاً جافاً يزول بتغيير الدواء."
       },
       {
         id: "q-L08-005-03",
@@ -770,7 +770,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Weight rises quickly as fluid accumulates.",
-        explanationAr: "يرتفع الوزن بسرعة مع تجمع السوائل."
+        explanationAr: "احتباس السوائل يرفع الوزن كيلوغرامات في أيام، لذا الوزن اليومي أدق من فحص الوذمة."
       },
       {
         id: "q-L08-005-04",
@@ -826,7 +826,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Diuresis can lower blood volume and pressure on standing.",
-        explanationAr: "إدرار البول قد يخفض الحجم والضغط عند الوقوف."
+        explanationAr: "إدرار البول يقلل حجم الدم فيسبب هبوط ضغط وضعي ودواراً عند الوقوف."
       },
       {
         id: "q-L08-005-08",
@@ -840,7 +840,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Daily weights allow early treatment adjustment.",
-        explanationAr: "الأوزان اليومية تتيح تعديل العلاج مبكراً."
+        explanationAr: "الوزن الصباحي اليومي يكشف احتباس السوائل مبكراً فيتيح تعديل العلاج سريعاً."
       },
       {
         id: "q-L08-005-09",
@@ -868,7 +868,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Diuresis reduces pulmonary congestion.",
-        explanationAr: "إدرار البول يقلل الاحتقان الرئوي."
+        explanationAr: "إدرار البول يقلل الاحتقان الرئوي فيتحسن التنفس وينخفض الوزن."
       },
       {
         id: "q-L08-005-11",
@@ -882,7 +882,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "These signs indicate acute decompensation.",
-        explanationAr: "هذه العلامات تدل على تدهور حاد."
+        explanationAr: "ضيق نفس بالاستلقاء مع زيادة 3 كغ في يومين يعني تدهوراً حاداً يحتاج مراجعة عاجلة."
       },
       {
         id: "q-L08-005-12",
@@ -896,7 +896,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Symptomatic bradycardia is a reason to withhold and escalate.",
-        explanationAr: "بطء القلب العرضي سبب للحجب والتصعيد."
+        explanationAr: "بطء القلب العرضي مع دواء مبطئ للقلب سبب لحجبه وتصعيده للطبيب."
       }
     ]
   },
@@ -935,7 +935,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "A small cuff needs more pressure to occlude the artery.",
-        explanationAr: "الكفة الصغيرة تحتاج ضغطاً أكبر لسد الشريان."
+        explanationAr: "الكفة الصغيرة تحتاج ضغطاً أكبر لسد الشريان فتقرأ الضغط أعلى من الحقيقة."
       },
       {
         id: "q-L08-006-03",
@@ -963,7 +963,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Small renal vessels are damaged by high pressure.",
-        explanationAr: "الأوعية الكلوية الصغيرة تتضرر بالضغط العالي."
+        explanationAr: "الضغط العالي يتلف الأوعية الكلوية الصغيرة ويؤدي إلى قصور كلوي مزمن."
       },
       {
         id: "q-L08-006-05",
@@ -977,7 +977,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Cough and first-dose hypotension are common.",
-        explanationAr: "السعال وهبوط الجرعة الأولى شائعان."
+        explanationAr: "السعال الجاف وهبوط الضغط بعد الجرعة الأولى أشهر آثار مثبطات ACE."
       },
       {
         id: "q-L08-006-06",
@@ -991,7 +991,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Posture, rest and arm position all change readings.",
-        explanationAr: "الوضع والراحة ووضع الذراع تغير القراءات."
+        explanationAr: "الجلوس 5 دقائق بظهر مسند والذراع على مستوى القلب شرط لقراءة موثوقة."
       },
       {
         id: "q-L08-006-07",
@@ -1019,7 +1019,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Feeling well does not mean pressure is controlled.",
-        explanationAr: "الشعور بالعافية لا يعني أن الضغط مضبوط."
+        explanationAr: "ارتفاع الضغط صامت في معظمه والعلاج مدى الحياة، فالشعور بالعافية لا يعني الضبط."
       },
       {
         id: "q-L08-006-09",
@@ -1033,7 +1033,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "The retina shows vascular damage early.",
-        explanationAr: "الشبكية تظهر تلف الأوعية مبكراً."
+        explanationAr: "تصوير الشبكية يكشف تضييق الأوعية والنزف مبكراً قبل ظهور الأعراض."
       },
       {
         id: "q-L08-006-10",
@@ -1061,7 +1061,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Thiazides increase potassium loss.",
-        explanationAr: "الثيازيدات تزيد فقد البوتاسيوم."
+        explanationAr: "الثيازيدات تزيد إطراح البوتاسيوم، فيُراقب البوتاسيوم لأن نقصه يسبب ضعفاً واضطراب نظم."
       },
       {
         id: "q-L08-006-12",
@@ -1075,7 +1075,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Slow position change prevents postural hypotension.",
-        explanationAr: "تغيير الوضع ببطء يمنع الهبوط الوضعي."
+        explanationAr: "النهوض التدريجي من الاستلقاء يمنع هبوط الضغط الوضعي والدوار."
       }
     ]
   },
@@ -1114,7 +1114,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "The adult resting threshold is 60 beats per minute.",
-        explanationAr: "عتبة الراحة للبالغ 60 نبضة في الدقيقة."
+        explanationAr: "حد الراحة الطبيعي للبالغ 60 نبضة في الدقيقة، وما دونها بطء قلب."
       },
       {
         id: "q-L08-007-03",
@@ -1128,7 +1128,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "VF is a shockable cardiac arrest rhythm.",
-        explanationAr: "الرجفان البطيني نظم توقف قلب قابل للصدم."
+        explanationAr: "الرجفان البطيني نظم قابل للصدم، فيحتاج إنعاشاً قلبياً فورياً وصدمة كهربائية."
       },
       {
         id: "q-L08-007-04",
@@ -1142,7 +1142,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Artefact is common and the patient's condition determines action.",
-        explanationAr: "التشويش شائع وحالة المريض تحدد الإجراء."
+        explanationAr: "الخطوط المتعرجة غالباً من حركة المريض، وتقييم حالته يحدد إن كان النظم حقيقياً."
       },
       {
         id: "q-L08-007-05",
@@ -1156,7 +1156,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Its half-life is seconds, so rapid delivery is essential.",
-        explanationAr: "عمره النصفي ثوانٍ لذا يلزم الإعطاء السريع."
+        explanationAr: "عمر النصف للأدينوزين ثوانٍ، فيُعطى دفعة وريدية سريعة مع غسل فوري."
       },
       {
         id: "q-L08-007-06",
@@ -1184,7 +1184,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Atropine blocks vagal tone and raises the rate.",
-        explanationAr: "الأتروبين يحجب المبهم ويرفع المعدل."
+        explanationAr: "الأتروبين يحجب المبهم فيرفع معدل القلب في بطء القلب العرضي."
       },
       {
         id: "q-L08-007-08",
@@ -1198,7 +1198,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Potassium is vital for myocardial repolarisation.",
-        explanationAr: "البوتاسيوم أساسي لإعادة استقطاب العضلة."
+        explanationAr: "البوتاسيوم ضروري لإعادة استقطاب عضلة القلب، ونقصه يثير اضطرابات نظم خطرة."
       },
       {
         id: "q-L08-007-09",
@@ -1212,7 +1212,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Magnets and some imaging can interfere with devices.",
-        explanationAr: "المغناطيس وبعض التصوير قد يتداخل مع الأجهزة."
+        explanationAr: "المغناطيس وبعض أنواع التصوير قد تعطل الناظم، فيُتجنب ويُحمل بطاقة الجهاز."
       },
       {
         id: "q-L08-007-10",
@@ -1279,7 +1279,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "The P wave records the spread of the impulse through the atria.",
-        explanationAr: "تسجل الموجة P انتشار النبض عبر الأذينين."
+        explanationAr: "موجة P تسجل انتشار النبض عبر الأذينين أي زوال استقطابهما."
       },
       {
         id: "q-L08-008-02",
@@ -1293,7 +1293,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "It reflects the contraction impulse in the ventricles.",
-        explanationAr: "يعكس نبض الانقباض في البطينين."
+        explanationAr: "مركب QRS يعكس زوال استقطاب البطينين أي نبض الانقباض."
       },
       {
         id: "q-L08-008-03",
@@ -1307,7 +1307,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Five large squares equal one second.",
-        explanationAr: "خمسة مربعات كبيرة تساوي ثانية."
+        explanationAr: "كل خمسة مربعات كبيرة تساوي ثانية واحدة عند سرعة ورق 25 مم/ث."
       },
       {
         id: "q-L08-008-04",
@@ -1335,7 +1335,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "300 divided by 4 is 75 beats per minute.",
-        explanationAr: "300 مقسومة على 4 تساوي 75 نبضة في الدقيقة."
+        explanationAr: "عند سرعة 25 مم/ث: 300 مقسومة على 4 مربعات كبيرة تساوي 75 نبضة في الدقيقة."
       },
       {
         id: "q-L08-008-06",
@@ -1349,7 +1349,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Disconnected electrodes can mimic asystole.",
-        explanationAr: "فصل الأقطاب قد يحاكي الانقباض الصفري."
+        explanationAr: "انفصال الأقطاب ينتج خطاً مسطحاً يحاكي الانقباض الصفري، فافحص المريض أولاً."
       },
       {
         id: "q-L08-008-07",
@@ -1377,7 +1377,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Correct placement is needed for accurate interpretation.",
-        explanationAr: "الوضع الصحيح ضروري للتفسير الدقيق."
+        explanationAr: "V1 يوضع في الحيز الوربي الرابع على الحد الأيمن للقص، والوضع الخاطئ يشوه التفسير."
       },
       {
         id: "q-L08-008-09",
@@ -1458,7 +1458,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "A stenotic valve obstructs forward blood flow.",
-        explanationAr: "الصمام الضيق يعيق تدفق الدم الأمامي."
+        explanationAr: "الصمام المتضيق يعيق التدفق الأمامي فيرتفع الضغط قبله ويقل النتاج القلبي."
       },
       {
         id: "q-L08-009-02",
@@ -1472,7 +1472,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Echo shows valve structure, gradient and function.",
-        explanationAr: "الإيكو يظهر بنية الصمام والتدرج والوظيفة."
+        explanationAr: "الإيكو يظهر بنية الصمام والتدرج والقلس والوظيفة، وهو الفحص المرجعي."
       },
       {
         id: "q-L08-009-03",
@@ -1486,7 +1486,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Mechanical valves are highly thrombogenic.",
-        explanationAr: "الصمامات الميكانيكية شديدة التخثر."
+        explanationAr: "الصمامات الميكانيكية شديدة التخثر فتحتاج وارفارين مدى الحياة."
       },
       {
         id: "q-L08-009-04",
@@ -1514,7 +1514,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Sudden changes in vitamin K alter INR.",
-        explanationAr: "التغيرات المفاجئة في فيتامين K تغير INR."
+        explanationAr: "التغير المفاجئ في فيتامين K يغير INR، فيُحفظ تناوله ثابتاً أسبوعياً."
       },
       {
         id: "q-L08-009-06",
@@ -1528,7 +1528,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Oral bacteria can seed the prosthesis and cause infection.",
-        explanationAr: "بكتيريا الفم قد تستقر على الصمام وتسبب عدوى."
+        explanationAr: "بكتيريا الفم تستوطن الصمام الصناعي وتسبب التهاب شغاف، فنظافة الفم وقاية."
       },
       {
         id: "q-L08-009-07",
@@ -1542,7 +1542,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Pericardial bleeding can compress the heart.",
-        explanationAr: "نزف التامور قد يضغط على القلب."
+        explanationAr: "نزف التامور يضغط القلب فيمنع امتلاءه، وهذا الاندحاس طارئ."
       },
       {
         id: "q-L08-009-08",
@@ -1556,7 +1556,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Left atrial pressure rises and the atrium enlarges.",
-        explanationAr: "يرتفع ضغط الأذين الأيسر ويتضخم الأذين."
+        explanationAr: "تضيق الصمام التاجي يرفع ضغط الأذين الأيسر فيتوسع الأذين ويحدث رجفان واحتقان رئوي."
       },
       {
         id: "q-L08-009-09",
@@ -1570,7 +1570,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Tissue valves degrade over time but are less thrombogenic.",
-        explanationAr: "النسيجية تتدهور مع الزمن لكنها أقل تخثراً."
+        explanationAr: "الصمامات النسيجية تتدهور بعد سنوات لكنها تحتاج تخثيراً أقل من الميكانيكية."
       },
       {
         id: "q-L08-009-10",
@@ -1584,7 +1584,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "A subtherapeutic INR raises thrombosis risk.",
-        explanationAr: "INR دون العلاجي يرفع خطر التخثر."
+        explanationAr: "INR دون العلاجي يرفع خطر تجلط الصمام والسكتة، فيُبلغ عنه فوراً."
       },
       {
         id: "q-L08-009-11",
@@ -1598,7 +1598,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Syncope marks severe disease and risk of sudden death.",
-        explanationAr: "الإغماء يدل على مرض شديد وخطر موت مفاجئ."
+        explanationAr: "الإغماء في تضيق الأبهر يدل على مرض شديد وخطر موت مفاجئ ويحتاج تقييماً عاجلاً."
       },
       {
         id: "q-L08-009-12",
@@ -1651,7 +1651,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Antibiotics reduce culture yield.",
-        explanationAr: "المضادات تقلل نتيجة الزرع."
+        explanationAr: "المضادات الحيوية تقلل حصيلة مزرعة الدم، لذا تُسحب قبل أول جرعة."
       },
       {
         id: "q-L08-010-03",
@@ -1665,7 +1665,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Prosthetic material is easily colonised.",
-        explanationAr: "المواد الصناعية تُستعمر بسهولة."
+        explanationAr: "الصمام الصناعي سطح غريب يُستعمر بالبكتيريا بسهولة، وهو أعلى عوامل الخطر."
       },
       {
         id: "q-L08-010-04",
@@ -1679,7 +1679,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Vegetations are poorly penetrated by antibiotics.",
-        explanationAr: "النبتات يصعب اختراقها بالمضادات."
+        explanationAr: "النبتات يصعب اختراقها بالمضادات، فيلزم علاج وريدي 4 إلى 6 أسابيع."
       },
       {
         id: "q-L08-010-05",
@@ -1693,7 +1693,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Osler nodes are painful nodules on the fingertips.",
-        explanationAr: "عقد أوسلر عقيدات مؤلمة في أطراف الأصابع."
+        explanationAr: "عقد أوسلر عقيدات مؤلمة في أطراف الأصابع من التهاب الأوعية الصغيرة."
       },
       {
         id: "q-L08-010-06",
@@ -1707,7 +1707,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Vegetations can embolise to the brain.",
-        explanationAr: "النبتات قد تنتقل إلى الدماغ."
+        explanationAr: "النبتات قد تنفصل وتنتقل إلى الدماغ فتسبب سكتة إقفارية."
       },
       {
         id: "q-L08-010-07",
@@ -1721,7 +1721,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Prophylaxis is reserved for the highest-risk cardiac patients.",
-        explanationAr: "الوقاية محصورة بأعلى مرضى القلب خطراً."
+        explanationAr: "الوقاية بالمضادات محصورة بأعلى المرضى خطراً كحامل الصمام الصناعي."
       },
       {
         id: "q-L08-010-08",
@@ -1735,7 +1735,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Valve destruction can cause acute regurgitation and failure.",
-        explanationAr: "تدمير الصمام قد يسبب قلساً حاداً وفشلاً."
+        explanationAr: "تلف الصمام بالعدوى يسبب قلساً حاداً وفشلاً قلبياً سريعاً."
       },
       {
         id: "q-L08-010-09",
@@ -1749,7 +1749,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Addressing the cause reduces recurrence.",
-        explanationAr: "معالجة السبب تقلل النكس."
+        explanationAr: "معالجة مصدر العدوى وتأهيل المريض يقللان خطر إعادة الإصابة."
       },
       {
         id: "q-L08-010-10",
@@ -1763,7 +1763,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Haemodynamic failure from valve damage needs surgery.",
-        explanationAr: "الفشل الدوراني من تلف الصمام يحتاج جراحة."
+        explanationAr: "الفشل الدوراني من تلف الصمام لا يستجيب للأدوية ويحتاج جراحة عاجلة."
       },
       {
         id: "q-L08-010-11",
@@ -1777,7 +1777,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Abscess near the conduction system causes heart block.",
-        explanationAr: "الخراج قرب جهاز التوصيل يسبب حصاراً قلبياً."
+        explanationAr: "خراج جذر الأبهر قرب جهاز التوصيل يسبب حصاراً قلبياً."
       },
       {
         id: "q-L08-010-12",
@@ -1816,7 +1816,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "These three factors promote thrombus formation.",
-        explanationAr: "هذه العوامل الثلاثة تحفز تكوّن الخثرة."
+        explanationAr: "ثلاثية فيرشو: ركود وريدي وأذية بطانة وفرط تخثر تحفز تكوّن الخثرة."
       },
       {
         id: "q-L08-011-02",
@@ -1844,7 +1844,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Movement activates the calf muscle pump.",
-        explanationAr: "الحركة تنشط مضخة عضلة الربلة."
+        explanationAr: "الحركة المبكرة تنشط مضخة عضلة الربلة وتدفع الدم الوريدي فتمنع الركود."
       },
       {
         id: "q-L08-011-04",
@@ -1872,7 +1872,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Ultrasound visualises the non-compressible vein.",
-        explanationAr: "الموجات تُظهر الوريد غير القابل للانضغاط."
+        explanationAr: "الموجات فوق الصوتية الضاغطة تُظهر الوريد غير القابل للانضغاط، وهي الفحص المرجعي."
       },
       {
         id: "q-L08-011-06",
@@ -1886,7 +1886,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Bleeding can indicate over-anticoagulation or injury.",
-        explanationAr: "النزف قد يدل على فرط التخثير أو إصابة."
+        explanationAr: "البراز الأسود والدم في البول والكدمات غير المبررة قد تعني فرط تخثير أو نزفاً."
       },
       {
         id: "q-L08-011-07",
@@ -1900,7 +1900,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Compression may worsen limb ischaemia.",
-        explanationAr: "الضغط قد يفاقم نقص تروية الطرف."
+        explanationAr: "الضغط على الطرف يفاقم نقص التروية في مرض الشرايين الطرفية الشديد."
       },
       {
         id: "q-L08-011-08",
@@ -1914,7 +1914,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "The clot can travel to the pulmonary arteries.",
-        explanationAr: "قد تنتقل الجلطة إلى الشرايين الرئوية."
+        explanationAr: "انتقال الجلطة إلى الشرايين الرئوية يسبب ضيق نفس مفاجئاً وألماً جنبياً."
       },
       {
         id: "q-L08-011-09",
@@ -1928,7 +1928,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It has predictable absorption by subcutaneous injection.",
-        explanationAr: "امتصاصه متوقع بالحقن تحت الجلد."
+        explanationAr: "الهيبارين منخفض الوزن الجزيئي يمتص بانتظام، لذا يُحقن تحت الجلد."
       },
       {
         id: "q-L08-011-10",
@@ -1970,7 +1970,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Surgery, cancer and obesity combine multiple risks.",
-        explanationAr: "الجراحة والسرطان والسمنة تجمع عدة مخاطر."
+        explanationAr: "الجراحة والسرطان والسمنة تجمع عدة عوامل خطر، فخطر الخثار عالٍ جداً."
       }
     ]
   },
@@ -2009,7 +2009,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Obstructed pulmonary flow causes acute dyspnoea.",
-        explanationAr: "انسداد الجريان الرئوي يسبب ضيق نفس حاداً."
+        explanationAr: "انسداد الجريان الرئوي يرفع مقاومة الشريان الرئوي فيسبب ضيق نفس مفاجئاً."
       },
       {
         id: "q-L08-012-03",
@@ -2037,7 +2037,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "The obstruction reduces oxygenation.",
-        explanationAr: "الانسداد يقلل الأكسجة."
+        explanationAr: "الانسداد يقلل مساحة التبادل الغازي فتحدث نقص أكسجة، فتصحيحها بالأكسجين أولاً."
       },
       {
         id: "q-L08-012-05",
@@ -2079,7 +2079,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Thrombolysis rapidly dissolves clot and restores flow.",
-        explanationAr: "حل الخثرة يذيب الجلطة بسرعة ويعيد التدفق."
+        explanationAr: "حل الخثرة بالألتيبلاز يذيب الجلطة سريعاً ويعيد التدفق في الصدمة الرئوية."
       },
       {
         id: "q-L08-012-08",
@@ -2093,7 +2093,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It guides the choice between D-dimer and imaging.",
-        explanationAr: "توجه الاختيار بين D-dimer والتصوير."
+        explanationAr: "احتمال الخثار قبل الفحص يوجه الاختيار بين D-dimer والتصوير، فيُقيّم أولاً."
       },
       {
         id: "q-L08-012-09",
@@ -2107,7 +2107,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Upright positioning improves ventilation and comfort.",
-        explanationAr: "الوضع المعتدل يحسن التهوية والراحة."
+        explanationAr: "الجلوس المعتدل يحسن تهوية قواعد الرئتين ويريح المريض."
       },
       {
         id: "q-L08-012-10",
@@ -2121,7 +2121,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Delay in treatment increases mortality.",
-        explanationAr: "تأخير العلاج يزيد الوفيات."
+        explanationAr: "عند شك عالٍ يبدأ التخثير قبل التصوير لأن تأخير العلاج يزيد الوفيات."
       },
       {
         id: "q-L08-012-11",
@@ -2139,8 +2139,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L08-012-12",
-        question: "Which patient is the highest priority?",
-        questionAr: "أي مريض الأعلى أولوية؟",
+        question: "Who should the nurse assess first?",
+        questionAr: "من يجب أن تقيّمها الممرضة أولاً؟",
         options: [
           "Leg swelling only",
           "Calf pain for 2 days",
@@ -2202,7 +2202,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "This prevents oral thrush and hoarseness.",
-        explanationAr: "هذا يمنع القلاع الفموي وبحة الصوت."
+        explanationAr: "الغرغرة بعد الاستنشاق تقلل ترسب الستيرويد في الفم فتمنع القلاع وبحة الصوت."
       },
       {
         id: "q-L08-013-04",
@@ -2216,7 +2216,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Airflow is too low to produce wheeze.",
-        explanationAr: "الجريان منخفض جداً بحيث لا يصدر صفيراً."
+        explanationAr: "صدر ساكن بلا صفير يعني جرياناً هوائياً ضعيفاً جداً، وهو تهديد مباشر للحياة."
       },
       {
         id: "q-L08-013-05",
@@ -2244,7 +2244,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "This corrects hypoxaemia without over-oxygenation.",
-        explanationAr: "هذا يصحح نقص الأكسجة دون فرط أكسجة."
+        explanationAr: "هدف الأكسجة 94 إلى 98% يصحح نقص الأكسجة دون فرط أكسجة."
       },
       {
         id: "q-L08-013-07",
@@ -2258,7 +2258,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Very low peak flow indicates critical obstruction.",
-        explanationAr: "ذروة جريان منخفضة جداً تدل على انسداد حرج."
+        explanationAr: "ذروة جريان أقل من 33% من الأفضل تدل على انسداد حرج يحتاج تصعيداً."
       },
       {
         id: "q-L08-013-08",
@@ -2272,7 +2272,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Frequent reliever use indicates poor control.",
-        explanationAr: "كثرة الإسعاف تدل على ضعف الضبط."
+        explanationAr: "كثرة استخدام موسع الإسعاف تدل على ضعف الضبط، فتراجع خطة العلاج الوقائي."
       },
       {
         id: "q-L08-013-09",
@@ -2286,7 +2286,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "It reduces oropharyngeal deposition and coordination problems.",
-        explanationAr: "يقلل ترسب الدواء في البلعوم ومشكلات التنسيق."
+        explanationAr: "السبيسر يقلل ترسب الدواء في البلعوم ويحل مشكلة التنسيق بين الضغط والاستنشاق."
       },
       {
         id: "q-L08-013-10",
@@ -2328,7 +2328,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Beta blockade can precipitate severe bronchospasm.",
-        explanationAr: "حصر بيتا قد يسبب تشنجاً قصبياً شديداً."
+        explanationAr: "حصر بيتا غير الانتقائي يسبب تشنجاً قصيباً شديداً، فيُتجنب في الربو."
       }
     ]
   },
@@ -2353,7 +2353,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Tobacco smoke causes most COPD worldwide.",
-        explanationAr: "دخان التبغ يسبب معظم المرض عالمياً."
+        explanationAr: "دخان التبغ هو السبب الأول للانسداد الرئوي المزمن عالمياً."
       },
       {
         id: "q-L08-014-02",
@@ -2367,7 +2367,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Spirometry demonstrates persistent airflow obstruction.",
-        explanationAr: "قياس التنفس يظهر الانسداد المستمر."
+        explanationAr: "قياس التنفس بعد موسع القصبات يظهر الانسداد المستمر ويؤكد التشخيص."
       },
       {
         id: "q-L08-014-03",
@@ -2381,7 +2381,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Cessation reduces the rate of lung function decline.",
-        explanationAr: "الإقلاع يقلل معدل تدهور وظيفة الرئة."
+        explanationAr: "الإقلاع عن التدخين يبطئ تدهور وظيفة الرئة وهو التدخل الأهم."
       },
       {
         id: "q-L08-014-04",
@@ -2423,7 +2423,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "The Venturi entrains air to give a fixed FiO2.",
-        explanationAr: "فنتوري يسحب هواءً ليعطي FiO2 ثابتاً."
+        explanationAr: "قناع فنتوري يسحب هواءً خارجياً بنسبة معروفة ليعطي FiO2 ثابتاً ودقيقاً."
       },
       {
         id: "q-L08-014-07",
@@ -2437,7 +2437,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Respiratory infections trigger exacerbations.",
-        explanationAr: "العدوى التنفسية تثير النوبات."
+        explanationAr: "العدوى التنفسية أشيع محرض للنوبات الحادة في الانسداد الرئوي المزمن."
       },
       {
         id: "q-L08-014-08",
@@ -2451,7 +2451,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Increased dyspnoea and purulence signal infection.",
-        explanationAr: "زيادة ضيق النفس والقيح تدل على عدوى."
+        explanationAr: "زيادة ضيق النفس مع بلغم قيحي تدل على عدوى جرثومية تستدعي مضادات."
       },
       {
         id: "q-L08-014-09",
@@ -2465,7 +2465,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Bronchodilators reduce airflow obstruction.",
-        explanationAr: "الموسعات تقلل انسداد الجريان."
+        explanationAr: "موسع القصبات قصير المفعول يقلل انسداد الجريان بسرعة في النوبة."
       },
       {
         id: "q-L08-014-10",
@@ -2493,7 +2493,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Low pH with high CO2 is respiratory acidosis.",
-        explanationAr: "pH منخفض مع CO2 مرتفع حماض تنفسي."
+        explanationAr: "pH 7.28 مع PaCO2 8.5 kPa حماض تنفسي حاد غير معوض."
       },
       {
         id: "q-L08-014-12",
@@ -2532,7 +2532,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Worsening symptoms beyond the usual define an exacerbation.",
-        explanationAr: "تفاقم الأعراض عن المعتاد يعرّف النوبة."
+        explanationAr: "تفاقم ضيق النفس والسعال والبلغم عن المعتاد هو تعريف النوبة الحادة."
       },
       {
         id: "q-L08-015-02",
@@ -2546,7 +2546,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Oxygen supports combustion.",
-        explanationAr: "الأكسجين يدعم الاشتعال."
+        explanationAr: "الأكسجين يدعم الاشتعال، فالتدخين والشعل قرب الجهاز خطر حريق."
       },
       {
         id: "q-L08-015-03",
@@ -2560,7 +2560,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Benefit increases with 15 or more hours daily.",
-        explanationAr: "تزداد الفائدة مع 15 ساعة يومياً أو أكثر."
+        explanationAr: "الفائدة تزداد مع 15 ساعة أو أكثر يومياً في نقص الأكسجة المزمن."
       },
       {
         id: "q-L08-015-04",
@@ -2574,7 +2574,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "A short course shortens recovery without long-term harm.",
-        explanationAr: "كورس قصير يقصر التعافي دون ضرر طويل."
+        explanationAr: "بريدنيزولون 30 إلى 40 ملغ لخمسة أيام يقصر التعافي دون أضرار طويلة."
       },
       {
         id: "q-L08-015-05",
@@ -2588,7 +2588,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Oxygen-driven nebulisers can worsen hypercapnia.",
-        explanationAr: "المرذذات بالأكسجين قد تفاقم فرط CO2."
+        explanationAr: "المرذذة العاملة بالأكسجين قد تفاقم فرط ثاني أكسيد الكربون، فتُدار بالهواء المضغوط."
       },
       {
         id: "q-L08-015-06",
@@ -2602,7 +2602,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "NIV reduces intubation and mortality in respiratory acidosis.",
-        explanationAr: "التهوية غير الباضعة تقلل التنبيب والوفيات."
+        explanationAr: "التهوية غير الباضعة تقلل التنبيب والوفيات في الحماض التنفسي، وشرطها استمرار الحماض."
       },
       {
         id: "q-L08-015-07",
@@ -2630,7 +2630,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Combustible substances and flames are hazards.",
-        explanationAr: "المواد القابلة للاشتعال واللهب أخطار."
+        explanationAr: "المواد القابلة للاشتعال واللهب أخطار مباشرة مع الأكسجين عالي التدفق."
       },
       {
         id: "q-L08-015-09",
@@ -2644,7 +2644,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Purulence suggests bacterial infection.",
-        explanationAr: "التقيح يوحي بعدوى جرثومية."
+        explanationAr: "البلغم القيحي يوحي بعدوى جرثومية تستدعي مضاداً حيوياً."
       },
       {
         id: "q-L08-015-10",
@@ -2658,7 +2658,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Smoking is an absolute contraindication to LTOT.",
-        explanationAr: "التدخين مانع مطلق للعلاج طويل الأمد."
+        explanationAr: "التدخين مانع مطلق للأكسجين المنزلي طويل الأمد، فيُشرح الخطر ويُعرض دعم الإقلاع."
       },
       {
         id: "q-L08-015-11",
@@ -2672,7 +2672,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Persistent acidosis needs ventilatory support.",
-        explanationAr: "الحماض المستمر يحتاج دعماً تنفسياً."
+        explanationAr: "الحماض المستمر رغم العلاج يحتاج دعماً تنفسياً غير باضع أو تنبيباً."
       },
       {
         id: "q-L08-015-12",
@@ -2711,7 +2711,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "This bacterium is the leading cause worldwide.",
-        explanationAr: "هذه البكتيريا السبب الأول عالمياً."
+        explanationAr: "المكورات الرئوية السبب الأول للالتهاب الرئوي المكتسب من المجتمع عالمياً."
       },
       {
         id: "q-L08-016-02",
@@ -2725,7 +2725,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Infection and inflammation affect lung tissue.",
-        explanationAr: "العدوى والالتهاب يصيبان نسيج الرئة."
+        explanationAr: "العدوى والالتهاب في الحويصلات يسببان حمى وسعالاً منتجاً."
       },
       {
         id: "q-L08-016-03",
@@ -2739,7 +2739,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Upright positioning improves lung expansion.",
-        explanationAr: "الوضع المعتدل يحسن تمدد الرئة."
+        explanationAr: "الجلوس المنتصب يحسن تمدد الرئة والتهوية ويقلل ضيق النفس."
       },
       {
         id: "q-L08-016-04",
@@ -2753,7 +2753,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It protects against Streptococcus pneumoniae.",
-        explanationAr: "يحمي من المكورات الرئوية."
+        explanationAr: "لقاح المكورات الرئوية يقي من أشيع سبب للالتهاب الرئوي الجرثومي."
       },
       {
         id: "q-L08-016-05",
@@ -2767,7 +2767,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Age 65 or older increases risk of death.",
-        explanationAr: "عمر 65 أو أكثر يزيد خطر الوفاة."
+        explanationAr: "عمر 65 أو أكثر من عوامل خطر الوفاة في مقياس CURB-65."
       },
       {
         id: "q-L08-016-06",
@@ -2781,7 +2781,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Atypical presentation is common in older adults.",
-        explanationAr: "العرض غير النمطي شائع عند المسنين."
+        explanationAr: "التشوش الجديد قد يكون العرض الوحيد عند المسن، وهو عرض غير نمطي."
       },
       {
         id: "q-L08-016-07",
@@ -2795,7 +2795,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Safe swallowing and positioning reduce aspiration.",
-        explanationAr: "البلع الآمن والوضعية يقللان الاستنشاق."
+        explanationAr: "رفع الرأس وتقييم البلع يقللان خطر الشفط عند اضطراب البلع."
       },
       {
         id: "q-L08-016-08",
@@ -2809,7 +2809,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Antibiotics lower culture yield.",
-        explanationAr: "المضادات تقلل نتيجة الزرع."
+        explanationAr: "تُسحب مزرعة البلغم قبل المضادات لأنها تقلل الحصيلة."
       },
       {
         id: "q-L08-016-09",
@@ -2823,7 +2823,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "These are early signs of sepsis or respiratory failure.",
-        explanationAr: "هذه علامات مبكرة للإنتان أو الفشل التنفسي."
+        explanationAr: "تسرع النفس مع تشوش جديد من أوضح علامات الإنتان أو الفشل التنفسي المبكرة."
       },
       {
         id: "q-L08-016-10",
@@ -2837,7 +2837,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "CURB-65 is high and sepsis needs urgent treatment.",
-        explanationAr: "CURB-65 مرتفعة والإنتان يحتاج علاجاً عاجلاً."
+        explanationAr: "CURB-65 مرتفع مع علامات إنتان يعني التهاباً رئوياً شديداً يحتاج علاجاً عاجلاً."
       },
       {
         id: "q-L08-016-11",
@@ -2865,7 +2865,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Early cessation risks relapse and resistance.",
-        explanationAr: "التوقف المبكر يخاطر بالنكس والمقاومة."
+        explanationAr: "إكمال الكورس يمنع النكس وظهور مقاومة المضادات."
       }
     ]
   },
@@ -2890,7 +2890,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Aerosols from coughing remain suspended in air.",
-        explanationAr: "الهباءات من السعال تبقى معلقة في الهواء."
+        explanationAr: "الهباءات الدقيقة من السعال تبقى معلقة في الهواء وتُنقل بالاستنشاق."
       },
       {
         id: "q-L08-017-02",
@@ -2904,7 +2904,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Negative pressure prevents airborne spread.",
-        explanationAr: "الضغط السلبي يمنع الانتشار الهوائي."
+        explanationAr: "الضغط السلبي في غرفة منفصلة يمنع انتشار الهباءات خارج الغرفة."
       },
       {
         id: "q-L08-017-03",
@@ -2918,7 +2918,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Surgical masks do not filter airborne particles.",
-        explanationAr: "الكمامة الجراحية لا ترشح الجسيمات الهوائية."
+        explanationAr: "الكمامة الجراحية لا ترشح الجسيمات الهوائية الدقيقة، فيلزم N95 أو FFP3 محكمة."
       },
       {
         id: "q-L08-017-04",
@@ -2932,7 +2932,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "This is harmless but patients should be warned.",
-        explanationAr: "هذا غير ضار لكن يجب تحذير المرضى."
+        explanationAr: "تلوين السوائل بالبرتقالي غير ضار لكن يجب تحذير المريض حتى لا يفزع."
       },
       {
         id: "q-L08-017-05",
@@ -2946,7 +2946,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Systemic features accompany pulmonary TB.",
-        explanationAr: "أعراض جهازية ترافق السل الرئوي."
+        explanationAr: "التعرق الليلي وفقدان الوزن أعراض جهازية ترافق السل الرئوي النشط."
       },
       {
         id: "q-L08-017-06",
@@ -2960,7 +2960,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Isoniazid depletes vitamin B6.",
-        explanationAr: "الإيزونيازيد يستنزف فيتامين B6."
+        explanationAr: "الإيزونيازيد يستنزف فيتامين B6، فيُعطى بيريدوكسين للوقاية من الاعتلال العصبي."
       },
       {
         id: "q-L08-017-07",
@@ -2974,7 +2974,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It indicates exposure and cannot distinguish latent from active disease.",
-        explanationAr: "يدل على التعرض ولا يفرق الكامن عن النشط."
+        explanationAr: "اختبار السلين يدل على التعرض ولا يفرق المرض الكامن عن النشط."
       },
       {
         id: "q-L08-017-08",
@@ -2988,7 +2988,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Isoniazid, rifampicin and pyrazinamide are hepatotoxic.",
-        explanationAr: "هذه الأدوية سامة للكبد."
+        explanationAr: "الأدوية الثلاثة سامة للكبد، فتُراقب إنزيمات الكبد دورياً."
       },
       {
         id: "q-L08-017-09",
@@ -3002,7 +3002,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "It can cause optic neuritis.",
-        explanationAr: "قد يسبب التهاب العصب البصري."
+        explanationAr: "الإيثامبيوتول قد يسبب التهاب العصب البصري، فتُفحص حدة الإبصار والألوان."
       },
       {
         id: "q-L08-017-10",
@@ -3016,7 +3016,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Partial treatment selects resistant bacilli.",
-        explanationAr: "العلاج الجزئي ينتقي عصيات مقاومة."
+        explanationAr: "العلاج الجزئي ينتقي عصيات مقاومة ويؤدي إلى نكس وفشل علاج."
       },
       {
         id: "q-L08-017-11",
@@ -3030,7 +3030,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "A seal check confirms the respirator fits correctly each time.",
-        explanationAr: "فحص الإحكام يؤكد ملاءمة الكمامة كل مرة."
+        explanationAr: "فحص إحكام الكمامة بكل مرة يؤكد ملاءمتها للوجه ويمنع التسرب."
       },
       {
         id: "q-L08-017-12",
@@ -3044,7 +3044,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Cavitary disease with cough is highly infectious.",
-        explanationAr: "المرض التجويفي مع السعال شديد العدوى."
+        explanationAr: "سعال منتج 5 أسابيع مع تعرق ليلي وتجويف شعاعي شديد العدوى."
       }
     ]
   },
@@ -3069,7 +3069,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Raised hydrostatic pressure causes transudates.",
-        explanationAr: "ارتفاع الضغط الهيدروستاتي يسبب الرشحات."
+        explanationAr: "فشل القلب يرفع الضغط الهيدروستاتي في الشعيرات فينتج رشحاً مُنقّىً."
       },
       {
         id: "q-L08-018-02",
@@ -3083,7 +3083,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Fluid in the pleural space dampens the percussion note.",
-        explanationAr: "السائل في الحيز الجنبي يخمد صوت القرع."
+        explanationAr: "السائل في الحيز الجنبي يخمد صوت القرع فيصبح بليداً."
       },
       {
         id: "q-L08-018-03",
@@ -3097,7 +3097,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Empyema is infected pleural fluid.",
-        explanationAr: "الدبيلة سائل جنبي مصاب بالعدوى."
+        explanationAr: "الدبيلة سائل جنبي مصاب بالعدوى وتحتاج تصريفاً ومضادات."
       },
       {
         id: "q-L08-018-04",
@@ -3111,7 +3111,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "This widens the intercostal spaces.",
-        explanationAr: "هذا يوسع الفراغات الوربية."
+        explanationAr: "الجلوس مع الميل للأمام يوسع الفراغات الوربية ويسهل البزل."
       },
       {
         id: "q-L08-018-05",
@@ -3139,7 +3139,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Needle puncture can injure the lung.",
-        explanationAr: "وخز الإبرة قد يؤذي الرئة."
+        explanationAr: "وخز الإبرة قد يجرح الرئة فيحدث استرواح صدري بعد البزل الجنبي."
       },
       {
         id: "q-L08-018-07",
@@ -3153,7 +3153,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Light's criteria use protein and LDH ratios.",
-        explanationAr: "معايير لايت تستخدم نسب البروتين وLDH."
+        explanationAr: "معايير لايت تقارن بروتين وLDH السائل بالمصل لتمييز الرشح عن النضح."
       },
       {
         id: "q-L08-018-08",
@@ -3167,7 +3167,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Fluid collects in the lowest point of the pleural space.",
-        explanationAr: "السائل يتجمع في أخفض نقطة بالحيز الجنبي."
+        explanationAr: "السائل يتجمع في أخفض نقطة فيخفي الزاوية الضلعية الحجابية."
       },
       {
         id: "q-L08-018-09",
@@ -3181,7 +3181,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Bleeding disorders increase procedural risk.",
-        explanationAr: "اضطرابات التخثر تزيد خطر الإجراء."
+        explanationAr: "اضطرابات التخثر تزيد خطر النزف بعد البزل، فتُراجع قبل الإجراء."
       },
       {
         id: "q-L08-018-10",
@@ -3195,7 +3195,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Pleurodesis fuses the pleural layers.",
-        explanationAr: "إلصاق الجنب يدمج طبقتي الجنب."
+        explanationAr: "إلصاق الجنب يدمج طبقتي الجنب ويمنع تكرار تجمع السائل."
       },
       {
         id: "q-L08-018-11",
@@ -3223,7 +3223,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Infected fluid needs removal and antimicrobial therapy.",
-        explanationAr: "السائل المصاب يحتاج إزالة وعلاجاً مضاداً."
+        explanationAr: "السائل المصاب يحتاج تصريفاً كاملاً مع مضادات وريدية."
       }
     ]
   },
@@ -3248,7 +3248,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "This prevents backflow of fluid into the pleural space.",
-        explanationAr: "هذا يمنع ارتجاع السائل إلى الحيز الجنبي."
+        explanationAr: "الأنبوب تحت مستوى الصدر والوضع المنتصب يمنعان ارتجاع السائل إلى الحيز الجنبي."
       },
       {
         id: "q-L08-019-02",
@@ -3262,7 +3262,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Air is passing from the pleura or system.",
-        explanationAr: "الهواء يمر من الجنب أو النظام."
+        explanationAr: "الفقاعات المستمرة تعني تسرب هواء من الجنب أو من وصلات النظام."
       },
       {
         id: "q-L08-019-03",
@@ -3276,7 +3276,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Clamping can cause tension pneumothorax.",
-        explanationAr: "الملقط قد يسبب استرواحاً صدرياً توتراً."
+        explanationAr: "ملقط الأنبوب قد يحبس الهواء ويسبب استرواحاً توتراً، فلا يُستخدم إلا بأمر."
       },
       {
         id: "q-L08-019-04",
@@ -3290,7 +3290,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Fluid moves with pleural pressure changes.",
-        explanationAr: "السائل يتحرك مع تغيرات الضغط الجنبي."
+        explanationAr: "تحرك مستوى السائل مع التنفس يدل على أن الأنبوب سالك."
       },
       {
         id: "q-L08-019-05",
@@ -3318,7 +3318,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Restoring the seal protects the lung.",
-        explanationAr: "استعادة الختم تحمي الرئة."
+        explanationAr: "انفصال الأنبوب يفتح الحيز على الهواء، فأعد الختم بسرعة بوسيلة معقمة واطلب المساعدة."
       },
       {
         id: "q-L08-019-07",
@@ -3332,7 +3332,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "This opens the intercostal spaces.",
-        explanationAr: "هذا يفتح الفراغات الوربية."
+        explanationAr: "رفع الذراع فوق الرأس يفتح الفراغات الوربية ويسهل إدخال الأنبوب."
       },
       {
         id: "q-L08-019-08",
@@ -3346,7 +3346,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "These suggest recurrent pneumothorax.",
-        explanationAr: "هذه توحي باسترواح متكرر."
+        explanationAr: "ضيق نفس جديد مع هبوط التشبع يوحي باسترواح متكرر."
       },
       {
         id: "q-L08-019-09",
@@ -3360,7 +3360,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Minimal drainage shows resolution.",
-        explanationAr: "التصريف القليل يدل على الحل."
+        explanationAr: "تصريف أقل من 150 إلى 200 مل يومياً بلا تسرب هواء يدل على الحل."
       },
       {
         id: "q-L08-019-10",
@@ -3374,7 +3374,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "A blocked drain can cause trapped air and tension.",
-        explanationAr: "المصرف المسدود قد يحبس الهواء ويسبب توتراً."
+        explanationAr: "الأنبوب المنثني أو المسدود قد يحبس الهواء ويسبب توتراً، فيُفحص ويُصعّد عاجلاً."
       },
       {
         id: "q-L08-019-11",
@@ -3402,7 +3402,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "This maintains one-way drainage.",
-        explanationAr: "هذا يحافظ على التصريف باتجاه واحد."
+        explanationAr: "إبقاء القارورة تحت مستوى الصدر ومنتصبة يحفظ التصريف باتجاه واحد."
       }
     ]
   },
@@ -3427,7 +3427,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Hypoventilation retains carbon dioxide.",
-        explanationAr: "نقص التهوية يحتبس ثاني أكسيد الكربون."
+        explanationAr: "نقص التهوية يحتبس ثاني أكسيد الكربون فيرتفع PaCO2."
       },
       {
         id: "q-L08-020-02",
@@ -3441,7 +3441,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "They indicate exhaustion and impending arrest.",
-        explanationAr: "تدل على الإنهاك وتوقف وشيك."
+        explanationAr: "هبوط الوعي مع بطء النفس يدل على إنهاك مراكز التنفس وتوقف وشيك."
       },
       {
         id: "q-L08-020-03",
@@ -3455,7 +3455,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "ABG measures PaO2, PaCO2 and pH.",
-        explanationAr: "غازات الدم تقيس PaO2 وPaCO2 وpH."
+        explanationAr: "غازات الدم الشرياني تقيس PaO2 وPaCO2 وpH وتحدد نوع الفشل."
       },
       {
         id: "q-L08-020-04",
@@ -3469,7 +3469,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Upright positioning improves ventilation.",
-        explanationAr: "الوضع المعتدل يحسن التهوية."
+        explanationAr: "الجلوس المنتصب يحسن التهوية وتحرك الحجاب الحاجز."
       },
       {
         id: "q-L08-020-05",
@@ -3483,7 +3483,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Respiratory depression causes hypercapnia.",
-        explanationAr: "تثبيط التنفس يسبب فرط ثاني أكسيد الكربون."
+        explanationAr: "تثبيط مراكز التنفس بالأفيونات يسبب فرط ثاني أكسيد الكربون أي فشل نمط 2."
       },
       {
         id: "q-L08-020-06",
@@ -3497,7 +3497,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Acidosis with hypercapnia and hypoxaemia fits.",
-        explanationAr: "الحماض مع فرط CO2 ونقص الأكسجة يناسب."
+        explanationAr: "حماض مع فرط CO2 ونقص أكسجة يعني فشل تنفسي نمط 2 حاداً."
       },
       {
         id: "q-L08-020-07",
@@ -3511,7 +3511,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Hypoxia often causes restlessness.",
-        explanationAr: "نقص الأكسجة يسبب القلق غالباً."
+        explanationAr: "القلق والتململ قد يكونان نقص أكسجة، فيُفحص التشبع قبل التهدئة."
       },
       {
         id: "q-L08-020-08",
@@ -3539,7 +3539,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Early escalation improves survival.",
-        explanationAr: "التصعيد المبكر يحسن البقاء."
+        explanationAr: "التصعيد المبكر لفريق العناية المركزة يحسن البقاء في الفشل التنفسي."
       },
       {
         id: "q-L08-020-10",
@@ -3553,7 +3553,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Over-oxygenation worsened hypercapnia and needs support.",
-        explanationAr: "فرط الأكسجين فاقم فرط CO2 ويحتاج دعماً."
+        explanationAr: "الأكسجين المفرط فاقم فرط CO2، فيُخفض إلى أكسجين مضبوط مع تهوية غير باضعة."
       },
       {
         id: "q-L08-020-11",
@@ -3567,12 +3567,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Failing ventilation needs invasive support.",
-        explanationAr: "فشل التهوية يحتاج دعماً باضعاً."
+        explanationAr: "الإنهاك مع هبوط الوعي وحماض مستمر يعني فشل تهوية يحتاج دعماً باضعاً."
       },
       {
         id: "q-L08-020-12",
-        question: "Which patient is the highest priority?",
-        questionAr: "أي مريض الأعلى أولوية؟",
+        question: "The nurse receives handover on four patients. Who is seen first?",
+        questionAr: "تستلم الممرضة تسليم أربعة مرضى. من يُزار أولاً؟",
         options: [
           "RR 20, SpO2 96 per cent",
           "RR 18, anxious",
@@ -3581,7 +3581,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "This pattern suggests imminent respiratory arrest.",
-        explanationAr: "هذا النمط يوحي بتوقف تنفسي وشيك."
+        explanationAr: "تنفس 8 مع تشبع 82% ونعاس نمط يوحي بتوقف تنفسي وشيك."
       }
     ]
   },
@@ -3606,7 +3606,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Venturi masks entrain air to give a fixed FiO2.",
-        explanationAr: "أقنعة فنتوري تسحب هواءً لتعطي FiO2 ثابتاً."
+        explanationAr: "قناع فنتوري يسحب هواءً بنسبة معروفة ليعطي FiO2 ثابتاً."
       },
       {
         id: "q-L08-021-02",
@@ -3620,7 +3620,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "It is a drug with benefits and harms.",
-        explanationAr: "هو دواء له فوائد وأضرار."
+        explanationAr: "الأكسجين دواء له جرعة وهدف، فيُوصف بهدف تشبع محدد."
       },
       {
         id: "q-L08-021-03",
@@ -3634,7 +3634,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "The bag supplies the high concentration.",
-        explanationAr: "الكيس يوفر التركيز العالي."
+        explanationAr: "الكيس الخازن المنتفخ يوفر التركيز العالي عند الشهيق."
       },
       {
         id: "q-L08-021-04",
@@ -3647,8 +3647,8 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Light candles"
         ],
         correctIndex: 0,
-        explanation: "Oxygen supports combustion.",
-        explanationAr: "الأكسجين يدعم الاشتعال."
+        explanation: "Flames near high-flow oxygen ignite instantly.",
+        explanationAr: "الأكسجين يدعم الاشتعال، فلا تدخين أو لهب قرب الجهاز."
       },
       {
         id: "q-L08-021-05",
@@ -3662,7 +3662,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "This corrects hypoxaemia without hyperoxia.",
-        explanationAr: "هذا يصحح نقص الأكسجة دون فرط أكسجة."
+        explanationAr: "هدف 94 إلى 98% يصحح نقص الأكسجة دون فرط أكسجة."
       },
       {
         id: "q-L08-021-06",
@@ -3690,7 +3690,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Lower flow risks rebreathing carbon dioxide.",
-        explanationAr: "التدفق الأقل يخاطر بإعادة تنفس CO2."
+        explanationAr: "تدفق أقل من 5 لتر يخاطر بإعادة تنفس ثاني أكسيد الكربون في قناع الكيس."
       },
       {
         id: "q-L08-021-08",
@@ -3704,7 +3704,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Pressure from straps and tubing causes injury.",
-        explanationAr: "ضغط الأربطة والأنابيب يسبب أذية."
+        explanationAr: "الأربطة والأنابيب تضغط خلف الأذنين والوجنتين فتسبب أذية جلدية."
       },
       {
         id: "q-L08-021-09",
@@ -3718,7 +3718,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Hypercapnic drive is sensitive to oxygen.",
-        explanationAr: "دافع فرط CO2 حساس للأكسجين."
+        explanationAr: "مريض الانسداد الرئوي مع فرط CO2 سابق يعتمد على دافع نقص الأكسجة، فيُضبط الأكسجين."
       },
       {
         id: "q-L08-021-10",
@@ -3732,7 +3732,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "The bag must stay inflated to deliver high FiO2.",
-        explanationAr: "يجب أن يبقى الكيس منتفخاً لإعطاء FiO2 عالٍ."
+        explanationAr: "الكيس يجب أن يبقى منتفخاً، فإن فرغ فافحص الوصلات وزد التدفق."
       },
       {
         id: "q-L08-021-11",
@@ -3746,7 +3746,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Over-oxygenation risks worsening hypercapnia.",
-        explanationAr: "فرط الأكسجين قد يفاقم فرط CO2."
+        explanationAr: "تشبع فوق الهدف يعني فرط أكسجة قد يفاقم فرط CO2، فيُخفض FiO2 تدريجياً."
       },
       {
         id: "q-L08-021-12",
@@ -3760,7 +3760,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Poor perfusion limits signal quality.",
-        explanationAr: "ضعف التروية يحد جودة الإشارة."
+        explanationAr: "برودة الأطراف وضعف التروية يحدان من جودة إشارة مقياس التشبع."
       }
     ]
   },
@@ -3799,7 +3799,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It excludes haemorrhage quickly.",
-        explanationAr: "يستبعد النزف داخل الجمجمة بسرعة ودقة."
+        explanationAr: "التصوير المقطعي بلا صبغة يستبعد النزف داخل الجمجمة بسرعة ودقة قبل أي علاج."
       },
       {
         id: "q-L08-022-03",
@@ -3813,7 +3813,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Dysphagia risks aspiration.",
-        explanationAr: "عسر البلع يخاطر بالاستنشاق."
+        explanationAr: "الصيام حتى فحص البلع يمنع الشفط في السكتة الحادة."
       },
       {
         id: "q-L08-022-04",
@@ -3827,7 +3827,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "It determines eligibility for reperfusion.",
-        explanationAr: "يحدد أهلية إعادة التروية."
+        explanationAr: "وقت آخر مشاهدة للمريض بحال طبيعية يحدد أهلية إعادة التروية."
       },
       {
         id: "q-L08-022-05",
@@ -3841,7 +3841,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Benefit falls and risk rises with time.",
-        explanationAr: "الفائدة تنقص والخطر يزداد مع الزمن."
+        explanationAr: "نافذة 4.5 ساعة لأن الفائدة تنقص والخطر النزفي يزداد مع الزمن."
       },
       {
         id: "q-L08-022-06",
@@ -3855,7 +3855,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Thrombolysis in haemorrhage is fatal.",
-        explanationAr: "حل الخثرة في النزف مميت."
+        explanationAr: "حل الخثرة مع نزف داخل الجمجمة قد يكون مميتاً، فيُستبعد بالتصوير أولاً."
       },
       {
         id: "q-L08-022-07",
@@ -3869,7 +3869,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Atrial clots can embolise to the brain.",
-        explanationAr: "خثرات الأذين قد تنتقل إلى الدماغ."
+        explanationAr: "الرجفان الأذيني يكوّن خثرات في الأذين تنتقل إلى الدماغ وتسبب السكتة."
       },
       {
         id: "q-L08-022-08",
@@ -3883,7 +3883,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "They suggest intracranial haemorrhage.",
-        explanationAr: "توحي بنزف داخل الجمجمة."
+        explanationAr: "صداع شديد مفاجئ أو تدهور الوعي بعد حل الخثرة يوحي بنزف داخل الجمجمة."
       },
       {
         id: "q-L08-022-09",
@@ -3897,7 +3897,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Poor positioning causes shoulder injury and pressure sores.",
-        explanationAr: "الوضعية السيئة تسبب أذية الكتف وقرح الضغط."
+        explanationAr: "الوضعية الخاطئة للطرف المشلول تسبب أذية الكتف وقرح الضغط."
       },
       {
         id: "q-L08-022-10",
@@ -3925,7 +3925,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Hypoglycaemia can mimic stroke and causes harm.",
-        explanationAr: "نقص السكر قد يحاكي السكتة ويسبب ضرراً."
+        explanationAr: "نقص السكر يحاكي السكتة ويسبب أذية دماغية، فيُصحح فوراً."
       },
       {
         id: "q-L08-022-12",
@@ -3939,7 +3939,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Specialist assessment guides safe feeding.",
-        explanationAr: "التقييم المتخصص يوجه التغذية الآمنة."
+        explanationAr: "الصيام وتقييم النطق والبلع قبل التغذية يمنعان الشفط."
       }
     ]
   },
@@ -3964,7 +3964,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Rupture causes abrupt severe pain.",
-        explanationAr: "التمزق يسبب ألماً شديداً مفاجئاً."
+        explanationAr: "التمزق يسبب ألماً شديداً مفاجئاً بلغته القصوى خلال ثوانٍ."
       },
       {
         id: "q-L08-023-02",
@@ -3978,7 +3978,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "They increase bleeding inside the skull and worsen outcome.",
-        explanationAr: "هذه الأدوية تزيد النزف داخل الجمجمة."
+        explanationAr: "الأسبرين وحل الخثرة يزيدان النزف داخل الجمجمة ويسوءان النتيجة."
       },
       {
         id: "q-L08-023-03",
@@ -4006,7 +4006,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "CT detects acute blood quickly.",
-        explanationAr: "المقطعي يكشف الدم الحاد بسرعة."
+        explanationAr: "المقطعي بلا صبغة يكشف الدم الحاد في الحيز تحت العنكبوتية بسرعة."
       },
       {
         id: "q-L08-023-05",
@@ -4020,7 +4020,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It improves outcomes by limiting vasospasm effects.",
-        explanationAr: "يحسن النتائج بتقليل آثار التشنج الوعائي."
+        explanationAr: "نيموديبين يقلل التشنج الوعائي وما ينتج عنه من إقفار متأخر."
       },
       {
         id: "q-L08-023-06",
@@ -4034,7 +4034,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "It rapidly restores clotting factors.",
-        explanationAr: "يعيد عوامل التخثر بسرعة."
+        explanationAr: "مركز البروثرومبين مع فيتامين K يعيد عوامل التخثر بسرعة عند مضادات التخثر."
       },
       {
         id: "q-L08-023-07",
@@ -4048,7 +4048,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Pressure surges can precipitate rebleeding.",
-        explanationAr: "ارتفاعات الضغط قد تسبب إعادة النزف."
+        explanationAr: "الدفع وحبس النفس يرفعان الضغط داخل الجمجمة ويعيدان النزف."
       },
       {
         id: "q-L08-023-08",
@@ -4062,7 +4062,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Compression of the oculomotor nerve is an emergency.",
-        explanationAr: "ضغط العصب المحرك للعين طارئ."
+        explanationAr: "ضغط العصب المحرك للعين بحدقة متسعة يعني انفتاقاً وشيكاً وهو طارئ."
       },
       {
         id: "q-L08-023-09",
@@ -4076,7 +4076,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Cerebral salt wasting and SIADH are common.",
-        explanationAr: "فقد الملح الدماغي ومتلازمة SIADH شائعان."
+        explanationAr: "اضطرابات الصوديوم شائعة: فقد الملح الدماغي ومتلازمة SIADH."
       },
       {
         id: "q-L08-023-10",
@@ -4090,7 +4090,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Rapid decline indicates expansion or raised ICP.",
-        explanationAr: "التراجع السريع يدل على توسع أو ارتفاع ضغط."
+        explanationAr: "التراجع السريع في الوعي يوحي بتوسع النزف أو ارتفاع الضغط داخل الجمجمة."
       },
       {
         id: "q-L08-023-11",
@@ -4118,7 +4118,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Vasospasm peaks days 4 to 14 after haemorrhage.",
-        explanationAr: "التشنج الوعائي يبلغ ذروته بين اليوم 4 و14."
+        explanationAr: "التشنج الوعائي يبلغ ذروته بين اليوم 4 و14 ويسبب إقفاراً متأخراً."
       }
     ]
   },
@@ -4143,7 +4143,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Brief ischaemia resolves without tissue death.",
-        explanationAr: "إقفار قصير يزول دون موت نسيجي."
+        explanationAr: "الإقفار العابر يزول دون موت نسيجي فيظهر التصوير طبيعياً."
       },
       {
         id: "q-L08-024-02",
@@ -4157,7 +4157,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Early specialist assessment prevents stroke.",
-        explanationAr: "التقييم المتخصص المبكر يمنع السكتة."
+        explanationAr: "التقييم المتخصص في أول 48 ساعة يمنع سكتة وشيكة."
       },
       {
         id: "q-L08-024-03",
@@ -4171,7 +4171,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Antiplatelets reduce recurrent events.",
-        explanationAr: "مضادات الصفيحات تقلل الأحداث المتكررة."
+        explanationAr: "الأسبرين يقلل الأحداث الوعائية المتكررة بعد النوبة العابرة."
       },
       {
         id: "q-L08-024-04",
@@ -4185,7 +4185,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Resolution does not remove risk.",
-        explanationAr: "زوال الأعراض لا يزيل الخطر."
+        explanationAr: "زوال الأعراض لا يزيل خطر السكتة، فالتقييم العاجل واجب."
       },
       {
         id: "q-L08-024-05",
@@ -4199,7 +4199,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "AF carries high embolic risk.",
-        explanationAr: "الرجفان الأذيني يحمل خطراً صمياً عالياً."
+        explanationAr: "الرجفان الأذيني خطر صمي عالٍ يستدعي مضاد تخثر."
       },
       {
         id: "q-L08-024-06",
@@ -4213,7 +4213,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Carotid disease is a treatable cause.",
-        explanationAr: "مرض السباتي سبب قابل للعلاج."
+        explanationAr: "تصوير السباتي يكشف تضيقاً قابلاً للعلاج جراحياً."
       },
       {
         id: "q-L08-024-07",
@@ -4227,7 +4227,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "These variables predict early stroke risk.",
-        explanationAr: "هذه المتغيرات تتنبأ بخطر السكتة المبكر."
+        explanationAr: "ABCD2 يجمع العمر والضغط والأعراض والمدة والسكري للتنبؤ بالخطر."
       },
       {
         id: "q-L08-024-08",
@@ -4241,7 +4241,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "These address vascular risk factors.",
-        explanationAr: "هذه تعالج عوامل الخطر الوعائية."
+        explanationAr: "الإقلاع عن التدخين والنشاط يعالجان عوامل الخطر الوعائية."
       },
       {
         id: "q-L08-024-09",
@@ -4255,7 +4255,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Sudden recurrence could cause an accident.",
-        explanationAr: "التكرار المفاجئ قد يسبب حادثاً."
+        explanationAr: "قواعد السلامة المحلية تمنع القيادة عادة شهراً بعد النوبة."
       },
       {
         id: "q-L08-024-10",
@@ -4269,7 +4269,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Early revascularisation reduces stroke risk.",
-        explanationAr: "إعادة التوعية المبكرة تقلل خطر السكتة."
+        explanationAr: "استئصال بطانة السباتي أو الدعامة يقلل خطر السكتة عند التضيق الشديد."
       },
       {
         id: "q-L08-024-11",
@@ -4283,12 +4283,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Recurrent symptoms may mean stroke in progress.",
-        explanationAr: "الأعراض المتكررة قد تعني سكتة جارية."
+        explanationAr: "أعراض متكررة اليوم قد تعني سكتة جارية، فتعامل كسكتة حادة."
       },
       {
         id: "q-L08-024-12",
-        question: "Which patient is highest priority?",
-        questionAr: "أي مريض الأعلى أولوية؟",
+        question: "Which referral is most urgent today?",
+        questionAr: "أي إحالة هي الأكثر إلحاحاً اليوم؟",
         options: [
           "Old TIA 2 years ago",
           "Normal BP check",
@@ -4297,7 +4297,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Crescendo TIAs predict imminent stroke.",
-        explanationAr: "النوبات المتصاعدة تنبئ بسكتة وشيكة."
+        explanationAr: "نوبات متصاعدة مع ضعف ونقص كلام اليوم تنبئ بسكتة وشيكة."
       }
     ]
   },
@@ -4336,7 +4336,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "This protects the airway.",
-        explanationAr: "هذا يحمي الطريق الهوائي."
+        explanationAr: "وضع الإفاقة يحمي الطريق الهوائي ويمنع الشفط بعد النوبة."
       },
       {
         id: "q-L08-025-03",
@@ -4350,7 +4350,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Hypoglycaemia is a reversible cause.",
-        explanationAr: "نقص السكر سبب قابل للعكس."
+        explanationAr: "قياس السكر أولاً لأن نقص السكر سبب قابل للعكس بسرعة."
       },
       {
         id: "q-L08-025-04",
@@ -4364,7 +4364,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Abrupt stopping can trigger seizures.",
-        explanationAr: "التوقف المفاجئ قد يثير النوبات."
+        explanationAr: "التوقف المفاجئ عن مضادات الصرع يثير نوبات واختلاجات."
       },
       {
         id: "q-L08-025-05",
@@ -4378,7 +4378,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Gingival hyperplasia needs oral hygiene.",
-        explanationAr: "تضخم اللثة يحتاج عناية فموية."
+        explanationAr: "الفينيتوين يسبب تضخم اللثة، فتلزم عناية فموية جيدة."
       },
       {
         id: "q-L08-025-06",
@@ -4392,7 +4392,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "It can cause neural tube defects and developmental problems.",
-        explanationAr: "قد يسبب عيوب الأنبوب العصبي ومشكلات نمائية."
+        explanationAr: "حمض الفالبرويك ماسخ وقد يسبب عيوب الأنبوب العصبي."
       },
       {
         id: "q-L08-025-07",
@@ -4406,7 +4406,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Drowning risk is high in baths.",
-        explanationAr: "خطر الغرق مرتفع في الحوض."
+        explanationAr: "الاستحمام بالدش بدل الحوض يقلل خطر الغرق أثناء النوبة."
       },
       {
         id: "q-L08-025-08",
@@ -4420,7 +4420,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Typically lasts seconds, mostly in children.",
-        explanationAr: "تستمر ثواني وغالباً عند الأطفال."
+        explanationAr: "نوبة الغياب نظرة شاردة ثوانٍ مع عدم استجابة، وأكثرها عند الأطفال."
       },
       {
         id: "q-L08-025-09",
@@ -4434,7 +4434,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "They appear as the central nervous system rebounds.",
-        explanationAr: "تظهر مع ارتداد الجهاز العصبي المركزي."
+        explanationAr: "نوبات الانسحاب الكحولي تظهر بعد 6 إلى 48 ساعة من آخر شراب."
       },
       {
         id: "q-L08-025-10",
@@ -4448,7 +4448,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "This is status epilepticus until proven otherwise.",
-        explanationAr: "هذه حالة صرعية حتى يثبت العكس."
+        explanationAr: "نوبة تتجاوز 5 دقائق أو تتكرر دون إفاقة حالة صرعية تحتاج إسعافاً."
       },
       {
         id: "q-L08-025-11",
@@ -4462,7 +4462,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Repeated seizures without recovery is an emergency.",
-        explanationAr: "النوبات المتكررة دون إفاقة طارئ."
+        explanationAr: "النوبات المتكررة دون استعادة الوعي هي الحالة الصرعية."
       },
       {
         id: "q-L08-025-12",
@@ -4476,7 +4476,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Persisting deficit suggests structural injury.",
-        explanationAr: "استمرار العجز يوحي بإصابة بنيوية."
+        explanationAr: "استمرار التشوش بعد إصابة الرأس يوحي بأذية بنيوية تحتاج تصويراً."
       }
     ]
   },
@@ -4501,7 +4501,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Seizures beyond five minutes are unlikely to stop alone.",
-        explanationAr: "النوبات بعد خمس دقائق قلما تتوقف وحدها."
+        explanationAr: "بعد 5 دقائق تقل احتمالية توقف النوبة وحدها، فتبدأ المعالجة."
       },
       {
         id: "q-L08-026-02",
@@ -4529,7 +4529,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Hypoglycaemia can cause or mimic seizures.",
-        explanationAr: "نقص السكر قد يسبب النوبات أو يحاكيها."
+        explanationAr: "نقص السكر يسبب النوبات أو يحاكيها، فيُقاس فوراً."
       },
       {
         id: "q-L08-026-04",
@@ -4543,7 +4543,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Buccal absorption is rapid and effective.",
-        explanationAr: "الامتصاص الشدقي سريع وفعال."
+        explanationAr: "الميدازولام الشدقي يمتص بسرعة وفعالية عند غياب الوصول الوريدي."
       },
       {
         id: "q-L08-026-05",
@@ -4557,7 +4557,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Airway and breathing must be monitored closely.",
-        explanationAr: "يجب مراقبة الطريق الهوائي والتنفس عن كثب."
+        explanationAr: "البنزوديازيبين يسبب تثبيطاً تنفسياً، فيُراقب الطريق الهوائي والتنفس."
       },
       {
         id: "q-L08-026-06",
@@ -4571,7 +4571,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It can cause arrhythmia and hypotension.",
-        explanationAr: "قد يسبب اضطراب نظم وهبوط ضغط."
+        explanationAr: "الفينيتوين قد يسبب اضطراب نظم وهبوط ضغط، فيُعطى ببطء مع مراقبة."
       },
       {
         id: "q-L08-026-07",
@@ -4585,7 +4585,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Glucose can precipitate Wernicke encephalopathy without thiamine.",
-        explanationAr: "الجلوكوز قد يثير اعتلال فيرنيكه دون ثيامين."
+        explanationAr: "الجلوكوز دون ثيامين قد يثير اعتلال فيرنيكه عند مدمن الكحول."
       },
       {
         id: "q-L08-026-08",
@@ -4599,7 +4599,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Muscle breakdown can injure kidneys.",
-        explanationAr: "تحلل العضلات قد يؤذي الكلى."
+        explanationAr: "تحلل العضلات بعد نوبة طويلة قد يسبب فشلاً كلوياً حاداً."
       },
       {
         id: "q-L08-026-09",
@@ -4613,7 +4613,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Further doses risk respiratory depression.",
-        explanationAr: "جرعات إضافية تخاطر بتثبيط التنفس."
+        explanationAr: "تكرار البنزوديازيبين أكثر من مرة يخاطر بتثبيط التنفس."
       },
       {
         id: "q-L08-026-10",
@@ -4627,7 +4627,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Established status needs escalation.",
-        explanationAr: "الحالة المستقرة تحتاج تصعيداً."
+        explanationAr: "الحالة الصرعية المستقرة تحتاج دواءً ثانياً ومراجعة عناية مركزة."
       },
       {
         id: "q-L08-026-11",
@@ -4641,7 +4641,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Hypoxia worsens brain injury.",
-        explanationAr: "نقص الأكسجة يفاقم أذية الدماغ."
+        explanationAr: "فتح الطريق الهوائي وأكسجين عالي التدفق لأن نقص الأكسجة يفاقم أذية الدماغ."
       },
       {
         id: "q-L08-026-12",
@@ -4680,7 +4680,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "These reflect meningeal inflammation.",
-        explanationAr: "تعكس التهاب الأغشية السحائية."
+        explanationAr: "الحمى والصداع وتيبس الرقبة تعكس التهاب الأغشية السحائية."
       },
       {
         id: "q-L08-027-02",
@@ -4694,7 +4694,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "It is a medical emergency needing immediate antibiotics.",
-        explanationAr: "طارئ طبي يحتاج مضادات فورية."
+        explanationAr: "الطفح النزفي مع الحمى يوحي بتجرثم المكورات السحائية وهو طارئ."
       },
       {
         id: "q-L08-027-03",
@@ -4708,7 +4708,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "It spreads through respiratory secretions.",
-        explanationAr: "ينتشر عبر الإفرازات التنفسية."
+        explanationAr: "القطيرات التنفسية هي طريق الانتقال، فتلزم احتياطات القطيرات."
       },
       {
         id: "q-L08-027-04",
@@ -4722,7 +4722,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Kernig's sign indicates meningeal irritation.",
-        explanationAr: "علامة كيرنيغ تدل على تهيج سحائي."
+        explanationAr: "علامة كيرنيغ إحساس بالألم عند بسط الركبة من وضع الثني."
       },
       {
         id: "q-L08-027-05",
@@ -4736,7 +4736,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Delay increases mortality and disability.",
-        explanationAr: "التأخير يزيد الوفيات والعجز."
+        explanationAr: "المضادات خلال ساعة دون انتظار المقطعي أو البزل تنقذ الحياة."
       },
       {
         id: "q-L08-027-06",
@@ -4764,7 +4764,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Close contacts are at highest risk.",
-        explanationAr: "المخالطون اللصيقون الأعلى خطراً."
+        explanationAr: "المخالطون اللصيقون لحالة المكورات السحائية يحتاجون وقاية كيميائية."
       },
       {
         id: "q-L08-027-08",
@@ -4778,7 +4778,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Raised intracranial pressure causes these signs.",
-        explanationAr: "ارتفاع الضغط داخل الجمجمة يسبب هذه العلامات."
+        explanationAr: "انتفاخ اليافوخ والصراخ عالي النبرة علامات رفع الضغط داخل الجمجمة عند الرضيع."
       },
       {
         id: "q-L08-027-09",
@@ -4792,7 +4792,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Photophobia and headache worsen with stimulation.",
-        explanationAr: "رهاب الضوء والصداع يزدادان بالتحفيز."
+        explanationAr: "غرفة هادئة معتمة لأن الضوء والضجيج يفاقمان الصداع ورهاب الضوء."
       },
       {
         id: "q-L08-027-10",
@@ -4806,7 +4806,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Reduced consciousness raises risk of herniation from LP.",
-        explanationAr: "هبوط الوعي يرفع خطر الانفتاق من البزل."
+        explanationAr: "هبوط الوعي يرفع خطر الانفتاق بعد البزل، فيُبلّغ ويُنتظر المقطعي دون تأخير المضادات."
       },
       {
         id: "q-L08-027-11",
@@ -4820,7 +4820,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Septic shock needs immediate resuscitation.",
-        explanationAr: "الصدمة الإنتانية تحتاج إنعاشاً فورياً."
+        explanationAr: "الصدمة الإنتانية تحتاج إنعاشاً بالسوائل فوراً مع المضادات."
       },
       {
         id: "q-L08-027-12",
@@ -4834,7 +4834,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Vaccination significantly reduces disease.",
-        explanationAr: "التطعيم يقلل المرض كثيراً."
+        explanationAr: "الالتزام بتطعيم المكورات السحائية يقلل خطر المرض كثيراً."
       }
     ]
   },
@@ -4859,7 +4859,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "GCS scores eye, verbal and motor response.",
-        explanationAr: "غلاسكو يقيّم العين والكلام والحركة."
+        explanationAr: "غلاسكو يجمع أفضل استجابة للعين والكلام والحركة من 15."
       },
       {
         id: "q-L08-028-02",
@@ -4873,7 +4873,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Neck injury must be ruled out safely.",
-        explanationAr: "يجب استبعاد إصابة العنق بأمان."
+        explanationAr: "تثبيت العنق حتى استبعاد إصابة الفقرات بأمان قبل تحريك المريض."
       },
       {
         id: "q-L08-028-03",
@@ -4900,7 +4900,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "30 degrees"
         ],
         correctIndex: 3,
-        explanation: "It aids venous drainage and lowers ICP.",
+        explanation: "Gravity drains venous blood from the head and lowers intracranial pressure.",
         explanationAr: "يساعد التصريف الوريدي ويخفض الضغط داخل الجمجمة."
       },
       {
@@ -4929,7 +4929,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Maintaining oxygenation and perfusion protects the brain.",
-        explanationAr: "الحفاظ على الأكسجة والتروية يحمي الدماغ."
+        explanationAr: "نقص الأكسجة وهبوط الضغط يضاعفان أذية الدماغ الثانوية."
       },
       {
         id: "q-L08-028-07",
@@ -4943,7 +4943,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "These meet high-risk criteria.",
-        explanationAr: "هذه تحقق معايير الخطر العالي."
+        explanationAr: "غلاسكو 12 مع قيء متكرر يستوفي معايير الخطر العالي للتصوير."
       },
       {
         id: "q-L08-028-08",
@@ -4957,7 +4957,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Anticoagulation increases risk of delayed haemorrhage.",
-        explanationAr: "مضادات التخثر ترفع خطر النزف المتأخر."
+        explanationAr: "مضادات التخثر ترفع خطر النزف المتأخر فيلزم مقطعي عاجل."
       },
       {
         id: "q-L08-028-09",
@@ -4971,7 +4971,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Observation allows detection of delayed deterioration.",
-        explanationAr: "المراقبة تتيح كشف التدهور المتأخر."
+        explanationAr: "مراقبة شخص بالغ 24 ساعة وتجنب الكحول تكشف التدهور المتأخر."
       },
       {
         id: "q-L08-028-10",
@@ -4999,7 +4999,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Cerebral perfusion pressure depends on blood pressure.",
-        explanationAr: "ضغط التروية الدماغية يعتمد على ضغط الدم."
+        explanationAr: "ضغط التروية الدماغية يعتمد على ضغط الدم، فتجنب هبوطه."
       },
       {
         id: "q-L08-028-12",
@@ -5038,7 +5038,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Cortical function declines first as pressure rises.",
-        explanationAr: "وظيفة القشرة تتراجع أولاً مع ارتفاع الضغط."
+        explanationAr: "تراجع الوعي أول علامة لأن وظيفة القشرة تتأثر أولاً."
       },
       {
         id: "q-L08-029-02",
@@ -5052,7 +5052,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Falling MAP or rising ICP reduces perfusion.",
-        explanationAr: "هبوط MAP أو ارتفاع ICP يقلل التروية."
+        explanationAr: "ضغط التروية الدماغية يساوي الضغط الشرياني المتوسط ناقص الضغط داخل الجمجمة."
       },
       {
         id: "q-L08-029-03",
@@ -5066,7 +5066,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "It improves venous drainage from the head.",
-        explanationAr: "يحسن التصريف الوريدي من الرأس."
+        explanationAr: "رفع الرأس 30 درجة يحسن التصريف الوريدي دون خفض التروية."
       },
       {
         id: "q-L08-029-04",
@@ -5080,7 +5080,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "It draws water out of brain tissue.",
-        explanationAr: "يسحب الماء من نسيج الدماغ."
+        explanationAr: "المانيتول مدر أسموزي يسحب الماء من نسيج الدماغ."
       },
       {
         id: "q-L08-029-05",
@@ -5094,7 +5094,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "It indicates compression of the oculomotor nerve and herniation.",
-        explanationAr: "تدل على ضغط العصب المحرك للعين وانفتاق."
+        explanationAr: "حدقة متسعة ثابتة بجانب واحد تعني ضغط العصب المحرك للعين وانفتاقاً."
       },
       {
         id: "q-L08-029-06",
@@ -5108,7 +5108,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "The brainstem responds to critically raised ICP.",
-        explanationAr: "جذع الدماغ يستجيب لارتفاع حرج للضغط."
+        explanationAr: "ثلاثية كوشينغ: ارتفاع ضغط وبطء قلب وتنفس غير منتظم."
       },
       {
         id: "q-L08-029-07",
@@ -5122,7 +5122,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "They raise intrathoracic and intracranial pressure.",
-        explanationAr: "يرفعان الضغط الصدري وداخل الجمجمة."
+        explanationAr: "السعال والدفع يرفعان الضغط الصدري وداخل الجمجمة فجأة."
       },
       {
         id: "q-L08-029-08",
@@ -5136,7 +5136,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Too rapid a change causes complications.",
-        explanationAr: "التغير السريع جداً يسبب مضاعفات."
+        explanationAr: "تغير الصوديوم بسرعة كبيرة يسبب أذية دماغية، فيُراقب المصل."
       },
       {
         id: "q-L08-029-09",
@@ -5150,7 +5150,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Jugular compression raises ICP.",
-        explanationAr: "ضغط الوداجي يرفع الضغط داخل الجمجمة."
+        explanationAr: "الرقبة المحايدة والأربطة الفضفاضة تحفظ التصريف الوريدي الوداجي."
       },
       {
         id: "q-L08-029-10",
@@ -5164,7 +5164,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Rapid pupil change shows impending herniation.",
-        explanationAr: "تغير الحدقة السريع يدل على انفتاق وشيك."
+        explanationAr: "تغير الحدقة السريع يدل على انفتاق وشيك ويحتاج تدخلاً عاجلاً."
       },
       {
         id: "q-L08-029-11",
@@ -5231,7 +5231,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Reduced perfusion lowers filtration.",
-        explanationAr: "نقص التروية يقلل الترشيح."
+        explanationAr: "نقص حجم الدم يقلل تروية الكلية والترشيح الكبيبي."
       },
       {
         id: "q-L08-030-03",
@@ -5245,7 +5245,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Potassium excess alters cardiac repolarisation.",
-        explanationAr: "فرط البوتاسيوم يغير إعادة الاستقطاب القلبي."
+        explanationAr: "فرط البوتاسيوم يسبب موجة T مدببة واتساع QRS واضطراب نظم."
       },
       {
         id: "q-L08-030-04",
@@ -5259,7 +5259,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "It stabilises the myocardial membrane.",
-        explanationAr: "يثبت غشاء العضلة القلبية."
+        explanationAr: "غلوكونات الكالسيوم تثبت غشاء عضلة القلب مؤقتاً ضد فرط البوتاسيوم."
       },
       {
         id: "q-L08-030-05",
@@ -5273,7 +5273,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "NSAIDs reduce renal blood flow.",
-        explanationAr: "مضادات الالتهاب تقلل التدفق الكلوي."
+        explanationAr: "مضادات الالتهاب غير الستيرويدية تقلل تدفق الدم الكلوي."
       },
       {
         id: "q-L08-030-06",
@@ -5287,7 +5287,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Accurate measurement guides resuscitation.",
-        explanationAr: "القياس الدقيق يوجه الإنعاش."
+        explanationAr: "القسطرة البولية تتيح قياساً دقيقاً يوجه الإنعاش."
       },
       {
         id: "q-L08-030-07",
@@ -5301,7 +5301,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Outflow blockage raises pressure in the kidney.",
-        explanationAr: "انسداد المخرج يرفع الضغط في الكلية."
+        explanationAr: "انسداد المخرج يرفع الضغط داخل الكلية ويسبب قصوراً بعد كلوي."
       },
       {
         id: "q-L08-030-08",
@@ -5315,7 +5315,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Insulin can cause hypoglycaemia for hours.",
-        explanationAr: "الأنسولين قد يسبب نقص سكر لساعات."
+        explanationAr: "الأنسولين قد يسبب نقص سكر لساعات، فتُراقب السكر."
       },
       {
         id: "q-L08-030-09",
@@ -5329,7 +5329,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Daily weight changes reflect fluid shifts.",
-        explanationAr: "تغير الوزن اليومي يعكس تبدل السوائل."
+        explanationAr: "تغير الوزن اليومي يعكس تبدل السوائل أدق من حساب الإدخال والإخراج."
       },
       {
         id: "q-L08-030-10",
@@ -5343,7 +5343,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Cardiac protection takes priority over shifting potassium.",
-        explanationAr: "حماية القلب أولوية قبل نقل البوتاسيوم."
+        explanationAr: "حماية القلب بالكالسيوم أولاً ثم خفض البوتاسيوم."
       },
       {
         id: "q-L08-030-11",
@@ -5357,7 +5357,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Contrast nephropathy is reduced by avoiding other insults.",
-        explanationAr: "اعتلال الصبغة يقل بتجنب الإهانات الأخرى."
+        explanationAr: "تجنب الأدوية الكلوية السامة مع إماهة جيدة يقلل اعتلال الصبغة."
       },
       {
         id: "q-L08-030-12",
@@ -5396,7 +5396,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Chronicity distinguishes it from AKI.",
-        explanationAr: "الإزمان يميزه عن الإصابة الحادة."
+        explanationAr: "الإزمان ثلاثة أشهر أو أكثر هو ما يميز المرض المزمن عن الحاد."
       },
       {
         id: "q-L08-031-02",
@@ -5410,7 +5410,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "They damage glomerular vessels.",
-        explanationAr: "يضران بأوعية الكبيبات."
+        explanationAr: "السكري وارتفاع الضغط يتلفان الأوعية الكبيبية وهما السببان الأولان."
       },
       {
         id: "q-L08-031-03",
@@ -5424,7 +5424,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "They reduce intraglomerular pressure.",
-        explanationAr: "يقللان الضغط داخل الكبيبة."
+        explanationAr: "مثبطات ACE وARB تخفض الضغط داخل الكبيبة وتحمي الكلية."
       },
       {
         id: "q-L08-031-04",
@@ -5438,7 +5438,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Failing kidneys make less erythropoietin.",
-        explanationAr: "الكلى الفاشلة تنتج إريثروبويتين أقل."
+        explanationAr: "الكلى المتليفة تنتج إريثروبويتين أقل فيحدث فقر دم."
       },
       {
         id: "q-L08-031-05",
@@ -5480,7 +5480,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Reduced excretion raises serum potassium.",
-        explanationAr: "ضعف الإفراز يرفع البوتاسيوم."
+        explanationAr: "ضعف إطراح البوتاسيوم يسبب فرط بوتاسيوم وخطر اضطراب نظم."
       },
       {
         id: "q-L08-031-08",
@@ -5494,7 +5494,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Waste accumulation affects multiple systems.",
-        explanationAr: "تراكم الفضلات يؤثر على أجهزة عدة."
+        explanationAr: "تراكم الفضلات اليوريميائية يسبب حكة وغثياناً وتعباً."
       },
       {
         id: "q-L08-031-09",
@@ -5508,7 +5508,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "eGFR estimates filtration rate from creatinine.",
-        explanationAr: "eGFR يقدر معدل الترشيح من الكرياتينين."
+        explanationAr: "eGFR يقدر معدل الترشيح من الكرياتينين والعمر والجنس."
       },
       {
         id: "q-L08-031-10",
@@ -5536,7 +5536,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Medicines and diet contribute to hyperkalaemia.",
-        explanationAr: "الأدوية والغذاء يسهمان في فرط البوتاسيوم."
+        explanationAr: "مراجعة الأدوية والغذاء تخفض البوتاسيوم قبل الحاجة للطوارئ."
       },
       {
         id: "q-L08-031-12",
@@ -5575,7 +5575,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "It has the lowest infection and clotting risk.",
-        explanationAr: "أقل خطراً للعدوى والتخثر."
+        explanationAr: "الناسور الشرياني الوريدي أقل المضادات خطراً للعدوى والتخثر."
       },
       {
         id: "q-L08-032-02",
@@ -5589,7 +5589,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Compression may damage or thrombose the fistula.",
-        explanationAr: "الضغط قد يتلف الناسور أو يسبب تخثره."
+        explanationAr: "قياس الضغط على الذراع قد يتلف الناسور أو يخثره، فيُتجنب."
       },
       {
         id: "q-L08-032-03",
@@ -5603,7 +5603,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "They reflect arterial flow into the vein.",
-        explanationAr: "يعكسان تدفقاً شريانياً إلى الوريد."
+        explanationAr: "الرفيف المسموع والاهتزاز المحسوس يدلان على تدفق سليم."
       },
       {
         id: "q-L08-032-04",
@@ -5617,7 +5617,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Solutes cross a membrane and fluid is removed under pressure.",
-        explanationAr: "المذابات تعبر غشاءً والسوائل تُزال بالضغط."
+        explanationAr: "الانتشار يزيل المذابات والترشيح الفائق يزيل السوائل بالضغط."
       },
       {
         id: "q-L08-032-05",
@@ -5631,7 +5631,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Large ultrafiltration reduces blood volume.",
-        explanationAr: "الترشيح الفائق الكبير يقلل حجم الدم."
+        explanationAr: "الترشيح الفائق السريع يقلل حجم الدم ويسبب هبوط ضغط وتقلصات."
       },
       {
         id: "q-L08-032-06",
@@ -5645,7 +5645,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Brain swelling occurs as osmotic shifts lag behind.",
-        explanationAr: "وذمة الدماغ تحدث لتأخر التحولات الأسموزية."
+        explanationAr: "متلازمة اختلال التوازن تسبب وذمة دماغية لتأخر التحولات الأسموزية."
       },
       {
         id: "q-L08-032-07",
@@ -5659,7 +5659,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Dosing before could waste the dose.",
-        explanationAr: "الإعطاء قبله قد يهدر الجرعة."
+        explanationAr: "إعطاء الدواء قبل الجلسة قد يزيله الغسيل ويهدر الجرعة."
       },
       {
         id: "q-L08-032-08",
@@ -5673,7 +5673,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Tunnelled catheters are a bacteraemia risk.",
-        explanationAr: "القساطر النفقية خطر لتجرثم الدم."
+        explanationAr: "الحمى واحمرار مخرج القسطرة يوحي بعدوى تحتاج تقييماً عاجلاً."
       },
       {
         id: "q-L08-032-09",
@@ -5687,7 +5687,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Fluid accumulates between treatments.",
-        explanationAr: "السوائل تتراكم بين الجلسات."
+        explanationAr: "تقييد السوائل يمنع التراكم بين الجلسات ويحمي القلب."
       },
       {
         id: "q-L08-032-10",
@@ -5715,7 +5715,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Air entering the venous return is an emergency.",
-        explanationAr: "دخول الهواء إلى العود الوريدي طارئ."
+        explanationAr: "دخول الهواء إلى العود الوريدي انصمام هوائي وهو طارئ."
       },
       {
         id: "q-L08-032-12",
@@ -5729,7 +5729,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Hyperkalaemia can cause fatal arrhythmia.",
-        explanationAr: "فرط البوتاسيوم قد يسبب اضطراب نظم مميتاً."
+        explanationAr: "فرط البوتاسيوم قد يسبب اضطراب نظم مميتاً فيلزم مراقبة قلبية وعلاج عاجل."
       }
     ]
   },
@@ -5754,7 +5754,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "White cells in the effluent make it cloudy.",
-        explanationAr: "كريات الدم البيضاء في السائل تجعله عكراً."
+        explanationAr: "السائل العكر يعني خلايا بيضاء مرتفعة أي التهاب صفاق."
       },
       {
         id: "q-L08-033-02",
@@ -5768,7 +5768,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Contamination of connections causes peritonitis.",
-        explanationAr: "تلوث الوصلات يسبب التهاب الصفاق."
+        explanationAr: "التقنية المعقمة ونظافة اليدين تمنعان تلوث الوصلات والتهاب الصفاق."
       },
       {
         id: "q-L08-033-03",
@@ -5782,7 +5782,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Exchange of waste occurs during dwell.",
-        explanationAr: "تبادل الفضلات يحدث أثناء المكوث."
+        explanationAr: "مدة المكوث تحدد زمن تبادل الفضلات عبر الغشاء الصفاقي."
       },
       {
         id: "q-L08-033-04",
@@ -5796,7 +5796,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Higher glucose gives more ultrafiltration.",
-        explanationAr: "الجلوكوز الأعلى يعطي ترشيحاً فائقاً أكثر."
+        explanationAr: "الجلوكوز العالي يرفع الأسموزية فيسحب ماءً أكثر من الدم."
       },
       {
         id: "q-L08-033-05",
@@ -5810,7 +5810,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "A full bowel can block the catheter.",
-        explanationAr: "الأمعاء الممتلئة قد تسد القسطرة."
+        explanationAr: "الإمساك أو سوء وضع القسطرة يعيقان التصريف ويسببان ألماً."
       },
       {
         id: "q-L08-033-06",
@@ -5824,7 +5824,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Cold fluid causes discomfort and cramping.",
-        explanationAr: "السائل البارد يسبب انزعاجاً وتشنجاً."
+        explanationAr: "تسخين الأكياس إلى حرارة الجسم يمنع التقلص والانزعاج."
       },
       {
         id: "q-L08-033-07",
@@ -5838,7 +5838,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Cell count above 100 per microlitre with neutrophils supports diagnosis.",
-        explanationAr: "عدد خلايا فوق 100 مع عدلات يدعم التشخيص."
+        explanationAr: "إرسال السائل للعد والزرع يؤكد التهاب الصفاق ويوجه المضادات."
       },
       {
         id: "q-L08-033-08",
@@ -5852,7 +5852,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Submersion increases infection risk.",
-        explanationAr: "الغمر يزيد خطر العدوى."
+        explanationAr: "الغمر في المسابح العامة يزيد خطر دخول الجراثيم إلى النفق."
       },
       {
         id: "q-L08-033-09",
@@ -5866,7 +5866,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Raised intra-abdominal pressure can open weak areas.",
-        explanationAr: "ارتفاع ضغط البطن قد يفتح مناطق ضعيفة."
+        explanationAr: "رفع ضغط البطن يفتح مناطق ضعيفة في جدار البطن فيحدث فتق."
       },
       {
         id: "q-L08-033-10",
@@ -5894,7 +5894,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Fluid retention may cause pain, breathlessness and overload.",
-        explanationAr: "احتباس السائل قد يسبب ألماً وضيق نفس وفرطاً."
+        explanationAr: "احتباس السائل يسبب ألماً وضيق نفس وفرط حجم، فيُفحص الأنبوب."
       },
       {
         id: "q-L08-033-12",
@@ -5908,7 +5908,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Dialysate glucose is partly absorbed.",
-        explanationAr: "جزء من جلوكوز المحلول يُمتص."
+        explanationAr: "جزء من جلوكوز المحلول يُمتص ويرفع السكر، فيُحسب في النظام الغذائي."
       }
     ]
   },
@@ -5933,7 +5933,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "The pancreas stops producing insulin.",
-        explanationAr: "البنكرياس يتوقف عن إنتاج الأنسولين."
+        explanationAr: "السكري النوع 1 تدمير مناعي لخلايا بيتا فيتوقف إنتاج الأنسولين."
       },
       {
         id: "q-L08-034-02",
@@ -5947,7 +5947,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Hyperglycaemia causes osmotic diuresis and catabolism.",
-        explanationAr: "فرط السكر يسبب إدراراً أسموزياً وهدماً."
+        explanationAr: "فرط السكر يسبب إدراراً أسموزياً وهدماً للدهون والبروتين فيظهر العطش والنحول."
       },
       {
         id: "q-L08-034-03",
@@ -5961,7 +5961,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Rotation prevents lipohypertrophy and erratic absorption.",
-        explanationAr: "التبديل يمنع ضخامة الدهون وتذبذب الامتصاص."
+        explanationAr: "تدوير موضع الحقن يمنع ضخامة الدهون وتذبذب الامتصاص."
       },
       {
         id: "q-L08-034-04",
@@ -5975,7 +5975,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Heat and freezing damage insulin.",
-        explanationAr: "الحرارة والتجميد يتلفان الأنسولين."
+        explanationAr: "الحرارة والتجميد يتلفان الأنسولين، فيُحفظ في الثلاجة دون تجميد."
       },
       {
         id: "q-L08-034-05",
@@ -5989,7 +5989,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "High glucose with ketones suggests risk of DKA.",
-        explanationAr: "السكر المرتفع مع الكيتونات يوحي بخطر الحماض."
+        explanationAr: "سكر 14 أو أكثر مع كيتونات يوحي بخطر الحماض الكيتوني."
       },
       {
         id: "q-L08-034-06",
@@ -6003,7 +6003,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Insulin needs often rise during illness.",
-        explanationAr: "احتياج الأنسولين غالباً يزداد أثناء المرض."
+        explanationAr: "احتياج الأنسولين يزداد في المرض، فلا يوقف بل يُكثف القياس."
       },
       {
         id: "q-L08-034-07",
@@ -6017,7 +6017,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "It covers the glucose rise from food.",
-        explanationAr: "يغطي ارتفاع السكر من الطعام."
+        explanationAr: "الأنسولين سريع المفعول يغطي ارتفاع السكر بعد الوجبة."
       },
       {
         id: "q-L08-034-08",
@@ -6031,7 +6031,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "This reduces complications with limited hypoglycaemia risk.",
-        explanationAr: "يقلل المضاعفات مع خطر نقص سكر محدود."
+        explanationAr: "هدف 4 إلى 7 mmol/L قبل الطعام يقلل المضاعفات مع خطر نقص سكر محدود."
       },
       {
         id: "q-L08-034-09",
@@ -6045,7 +6045,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Microvascular disease is silent early.",
-        explanationAr: "المرض الوعائي الدقيق صامت مبكراً."
+        explanationAr: "الاعتلال الوعائي الدقيق صامت مبكراً ويصيب الشبكية والكلى والأعصاب."
       },
       {
         id: "q-L08-034-10",
@@ -6059,7 +6059,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "High ketones with vomiting suggest DKA.",
-        explanationAr: "كيتونات عالية مع قيء توحي بالحماض الكيتوني."
+        explanationAr: "كيتونات عالية مع قيء وجفاف توحي بالحماض الكيتوني وتحتاج تقييماً عاجلاً."
       },
       {
         id: "q-L08-034-11",
@@ -6073,7 +6073,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Basal insulin suppresses ketone production.",
-        explanationAr: "الأنسولين القاعدي يثبط إنتاج الكيتونات."
+        explanationAr: "الأنسولين القاعدي يثبط إنتاج الكيتونات حتى عند الصيام."
       },
       {
         id: "q-L08-034-12",
@@ -6087,7 +6087,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Lipohypertrophy delays and varies absorption.",
-        explanationAr: "ضخامة الدهون تؤخر الامتصاص وتجعله متقلباً."
+        explanationAr: "ضخامة الدهون تؤخر الامتصاص وتجعله متقلباً فتتغير القراءات."
       }
     ]
   },
@@ -6126,7 +6126,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Regular activity improves insulin sensitivity.",
-        explanationAr: "النشاط المنتظم يحسن حساسية الأنسولين."
+        explanationAr: "150 دقيقة نشاط متوسط أسبوعياً يحسن حساسية الأنسولين والضبط."
       },
       {
         id: "q-L08-035-03",
@@ -6140,7 +6140,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Glycated haemoglobin integrates glucose exposure.",
-        explanationAr: "الهيموغلوبين السكري يجمع التعرض للسكر."
+        explanationAr: "HbA1c يجمع تعرض الكريات للسكر خلال ثلاثة أشهر."
       },
       {
         id: "q-L08-035-04",
@@ -6154,7 +6154,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Visceral fat increases insulin resistance.",
-        explanationAr: "الدهون الحشوية تزيد مقاومة الأنسولين."
+        explanationAr: "الدهون الحشوية تزيد مقاومة الأنسولين وهي محور السكري النوع 2."
       },
       {
         id: "q-L08-035-05",
@@ -6168,7 +6168,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "They stimulate insulin secretion regardless of glucose.",
-        explanationAr: "تنبه إفراز الأنسولين بغض النظر عن السكر."
+        explanationAr: "السلفونيل يوريا تنبه إفراز الأنسولين بغض النظر عن مستوى السكر."
       },
       {
         id: "q-L08-035-06",
@@ -6182,7 +6182,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Glycosuria predisposes to infection and euglycaemic DKA.",
-        explanationAr: "بيلة سكرية تهيئ للعدوى والحماض بسكر طبيعي."
+        explanationAr: "بيلة السكرية تهيئ لعدوى تناسلية ولحماض كيتوني بسكر شبه طبيعي."
       },
       {
         id: "q-L08-035-07",
@@ -6196,7 +6196,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Reduced clearance risks lactic acidosis.",
-        explanationAr: "ضعف الإفراز يخاطر بحماض لاكتيكي."
+        explanationAr: "ضعف إفراز الميتفورمين في القصور الكلوي يخاطر بحماض لاكتيكي."
       },
       {
         id: "q-L08-035-08",
@@ -6210,7 +6210,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Small vessels of the retina are damaged.",
-        explanationAr: "الأوعية الصغيرة للشبكية تتضرر."
+        explanationAr: "اعتلال الشبكية السكري من أشيع أسباب العمى عند البالغين."
       },
       {
         id: "q-L08-035-09",
@@ -6224,7 +6224,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "This matches the lifespan of red cells.",
-        explanationAr: "يتوافق مع عمر كريات الدم الحمراء."
+        explanationAr: "الهيموغلوبين السكري يقاس كل ثلاثة أشهر لمطابقة عمر الكريات."
       },
       {
         id: "q-L08-035-10",
@@ -6252,7 +6252,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "SGLT2 inhibitors reduce heart failure admissions.",
-        explanationAr: "مثبطات SGLT2 تقلل دخول المستشفى لفشل القلب."
+        explanationAr: "مثبطات SGLT2 تقلل دخول المستشفى بسبب فشل القلب."
       },
       {
         id: "q-L08-035-12",
@@ -6291,7 +6291,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "The lungs compensate for metabolic acidosis.",
-        explanationAr: "الرئتان تعوضان الحماض الاستقلابي."
+        explanationAr: "تنفس كوسماول العميق السريع تعويض للحماض الاستقلابي."
       },
       {
         id: "q-L08-036-02",
@@ -6305,7 +6305,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Dehydration is severe and fluids come first.",
-        explanationAr: "الجفاف شديد والسوائل أولاً."
+        explanationAr: "الجفاف شديد والسوائل الوريدية أول خطوة قبل الأنسولين."
       },
       {
         id: "q-L08-036-03",
@@ -6319,7 +6319,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Ketones of 3.0 mmol/L or more support DKA.",
-        explanationAr: "كيتونات 3.0 أو أكثر تدعم الحماض."
+        explanationAr: "كيتونات الدم 3.0 أو أكثر تدعم تشخيص الحماض الكيتوني."
       },
       {
         id: "q-L08-036-04",
@@ -6333,7 +6333,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Stress increases insulin needs.",
-        explanationAr: "الإجهاد يزيد احتياج الأنسولين."
+        explanationAr: "العدوى أو تفويت الأنسولين أشيع المحرضات لأن الإجهاد يرفع الاحتياج."
       },
       {
         id: "q-L08-036-05",
@@ -6375,7 +6375,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "This prevents hypoglycaemia while ketones clear.",
-        explanationAr: "يمنع نقص السكر أثناء زوال الكيتونات."
+        explanationAr: "لا يُضاف الجلوكوز قبل أن يهبط السكر إلى 14 أو أقل مخافة نقص السكر."
       },
       {
         id: "q-L08-036-08",
@@ -6389,7 +6389,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Rapid osmotic shifts can swell the brain.",
-        explanationAr: "التحولات الأسموزية السريعة قد تورّم الدماغ."
+        explanationAr: "التحولات الأسموزية السريعة قد تسبب وذمة دماغية خاصة عند الأطفال."
       },
       {
         id: "q-L08-036-09",
@@ -6417,7 +6417,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Hypokalaemia and hypoglycaemia are major treatment risks.",
-        explanationAr: "نقص البوتاسيوم والسكر خطران رئيسيان للعلاج."
+        explanationAr: "نقص البوتاسيوم ونقص السكر خطران رئيسيان أثناء علاج الحماض."
       },
       {
         id: "q-L08-036-11",
@@ -6431,7 +6431,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Premature stopping causes relapse of ketosis.",
-        explanationAr: "الإيقاف المبكر يسبب عودة الكيتوزية."
+        explanationAr: "الاستمرار حتى زوال الكيتونات وعودة الأكل مع تداخل الأنسولين طويل المفعول."
       },
       {
         id: "q-L08-036-12",
@@ -6445,7 +6445,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Total body potassium is depleted and levels drop on treatment.",
-        explanationAr: "بوتاسيوم الجسم ناقص ويهبط مع العلاج."
+        explanationAr: "البوتاسيوم الكلي ناقص ويهبط سريعاً مع الأنسولين والسوائل."
       }
     ]
   },
@@ -6470,7 +6470,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "This threshold triggers treatment in diabetes care.",
-        explanationAr: "هذه العتبة تستدعي العلاج في رعاية السكري."
+        explanationAr: "عتبة 4 mmol/L أو أقل تستدعي العلاج في رعاية السكري."
       },
       {
         id: "q-L08-037-02",
@@ -6484,7 +6484,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "These result from sympathetic activation.",
-        explanationAr: "تنتج عن التنشيط الودي."
+        explanationAr: "التعرق والرعشة من التنشيط الودي استجابة لنقص السكر."
       },
       {
         id: "q-L08-037-03",
@@ -6498,7 +6498,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Simple sugars raise glucose quickly.",
-        explanationAr: "السكريات البسيطة ترفع السكر بسرعة."
+        explanationAr: "السكريات البسيطة ترفع السكر خلال دقائق فتُستخدم في نقص السكر الواعي."
       },
       {
         id: "q-L08-037-04",
@@ -6512,7 +6512,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "This is the time needed to see the response.",
-        explanationAr: "هذا الوقت اللازم لرؤية الاستجابة."
+        explanationAr: "إعادة القياس بعد 15 دقيقة تتحقق من نجاح العلاج."
       },
       {
         id: "q-L08-037-05",
@@ -6526,7 +6526,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Oral intake risks aspiration.",
-        explanationAr: "الفم يخاطر بالاستنشاق."
+        explanationAr: "الفم يخاطر بالاستنشاق عند مريض غير واعٍ، فيُعطى الغلوكاجون عضلياً."
       },
       {
         id: "q-L08-037-06",
@@ -6540,7 +6540,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "It blunts tremor and palpitations.",
-        explanationAr: "يخفف الرعشة والخفقان."
+        explanationAr: "حاصرات بيتا تخفي الرعشة والخفقان فتحجب أعراض التحذير."
       },
       {
         id: "q-L08-037-07",
@@ -6554,7 +6554,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Glucagon needs liver glycogen stores.",
-        explanationAr: "الجلوكاجون يحتاج مخزون جليكوجين كبدي."
+        explanationAr: "الغلوكاجون يحتاج مخزون جليكوجين كبدي وهو ناقص في إدمان الكحول."
       },
       {
         id: "q-L08-037-08",
@@ -6582,7 +6582,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Hypoglycaemia while driving is dangerous.",
-        explanationAr: "نقص السكر أثناء القيادة خطير."
+        explanationAr: "القياس قبل القيادة والعلاج تحت 5 mmol/L يمنع حادثاً."
       },
       {
         id: "q-L08-037-10",
@@ -6596,7 +6596,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Thiamine prevents Wernicke encephalopathy.",
-        explanationAr: "الثيامين يمنع اعتلال فيرنيكه."
+        explanationAr: "الثيامين مع الجلوكوز يمنع اعتلال فيرنيكه عند مدمن الكحول."
       },
       {
         id: "q-L08-037-11",
@@ -6610,7 +6610,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "The response was inadequate and needs repeated dosing.",
-        explanationAr: "الاستجابة غير كافية وتحتاج تكرار الجرعة."
+        explanationAr: "استجابة غير كافية بعد 15 دقيقة تعني تكرار العلاج وإعادة القياس."
       },
       {
         id: "q-L08-037-12",
@@ -6624,7 +6624,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Falling renal function prolongs insulin action.",
-        explanationAr: "تراجع وظيفة الكلى يطيل مفعول الأنسولين."
+        explanationAr: "تراجع وظيفة الكلى يطيل مفعول الأنسولين ويحتاج مراجعة الجرعة."
       }
     ]
   },
@@ -6649,7 +6649,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Slow metabolism causes these features.",
-        explanationAr: "الاستقلاب البطيء يسبب هذه السمات."
+        explanationAr: "الاستقلاب البطيء يسبب عدم تحمل البرد وزيادة الوزن."
       },
       {
         id: "q-L08-038-02",
@@ -6663,7 +6663,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Food and calcium reduce absorption.",
-        explanationAr: "الطعام والكالسيوم يقللان الامتصاص."
+        explanationAr: "الطعام والكالسيوم والحديد تقلل امتصاص الليفوثيروكسين، فيُؤخذ على معدة فارغة."
       },
       {
         id: "q-L08-038-03",
@@ -6677,7 +6677,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Autoantibodies affect orbital tissue.",
-        explanationAr: "الأجسام المضادة تؤثر على نسيج الحجاج."
+        explanationAr: "الأجسام المضادة تؤثر على نسيج الحجاج فيحدث جحوظ."
       },
       {
         id: "q-L08-038-04",
@@ -6691,7 +6691,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "The pituitary tries to stimulate a failing gland.",
-        explanationAr: "النخامية تحاول تحفيز غدة فاشلة."
+        explanationAr: "TSH المرتفع يعني محاولة النخامية تحفيز غدة قاصرة."
       },
       {
         id: "q-L08-038-05",
@@ -6705,7 +6705,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Patients should report sore throat and fever.",
-        explanationAr: "على المرضى الإبلاغ عن التهاب الحلق والحمى."
+        explanationAr: "الكاربيمازول قد يسبب انعدام العدلات، فيُبلغ عن التهاب الحلق والحمى."
       },
       {
         id: "q-L08-038-06",
@@ -6719,7 +6719,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Parathyroid injury lowers calcium.",
-        explanationAr: "أذية جارات الدرقية تخفض الكالسيوم."
+        explanationAr: "أذية جارات الدرقية أثناء الجراحة تخفض الكالسيوم."
       },
       {
         id: "q-L08-038-07",
@@ -6733,7 +6733,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Carpal spasm follows BP cuff inflation.",
-        explanationAr: "تشنج الرسغ يتبع نفخ كفة الضغط."
+        explanationAr: "علامة تروسو تشنج رسغي يتبع نفخ كفة الضغط لثلاث دقائق."
       },
       {
         id: "q-L08-038-08",
@@ -6747,7 +6747,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Neck swelling can obstruct the airway.",
-        explanationAr: "تورم العنق قد يسد الطريق الهوائي."
+        explanationAr: "تورم العنق قد يسد الطريق الهوائي، فتُجهز أدوات الشفط."
       },
       {
         id: "q-L08-038-09",
@@ -6761,7 +6761,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Corneal exposure risks ulcers.",
-        explanationAr: "انكشاف القرنية يخاطر بالقرحات."
+        explanationAr: "انكشاف القرنية في الجحوظ يخاطر بالقرحات، فتلزم مرطبات وحماية."
       },
       {
         id: "q-L08-038-10",
@@ -6775,7 +6775,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "This is a life-threatening hypermetabolic emergency.",
-        explanationAr: "هذه طارئة فرط استقلابية مهددة للحياة."
+        explanationAr: "العاصفة الدرقية طارئة فرط استقلابية مهددة للحياة."
       },
       {
         id: "q-L08-038-11",
@@ -6803,7 +6803,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Myxoedema coma is life threatening.",
-        explanationAr: "الغيبوبة الوذمية المخاطية مهددة للحياة."
+        explanationAr: "الغيبوبة الوذمية المخاطية مع انخفاض حرارة ونعاس مهددة للحياة."
       }
     ]
   },
@@ -6828,7 +6828,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "High ACTH stimulates melanocytes.",
-        explanationAr: "ارتفاع ACTH ينبه الخلايا الصباغية."
+        explanationAr: "ارتفاع ACTH ينبه الخلايا الصباغية فيحدث فرط تصبغ وهبوط ضغط."
       },
       {
         id: "q-L08-039-02",
@@ -6842,7 +6842,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Excess cortisol redistributes fat.",
-        explanationAr: "فرط الكورتيزول يعيد توزيع الدهون."
+        explanationAr: "فرط الكورتيزول يعيد توزيع الدهون للوجه والجذع."
       },
       {
         id: "q-L08-039-03",
@@ -6856,7 +6856,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Exogenous steroids are most frequent.",
-        explanationAr: "الستيرويدات الخارجية الأكثر شيوعاً."
+        explanationAr: "الستيرويدات الخارجية المطولة أشيع سبب لكوشينغ."
       },
       {
         id: "q-L08-039-04",
@@ -6870,7 +6870,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Cortisol replacement is life saving.",
-        explanationAr: "تعويض الكورتيزول منقذ للحياة."
+        explanationAr: "تعويض الكورتيزول وريدياً منقذ للحياة في أزمة الكظر."
       },
       {
         id: "q-L08-039-05",
@@ -6898,7 +6898,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "The suppressed adrenals cannot respond to stress.",
-        explanationAr: "الكظر المكبوتة لا تستطيع الاستجابة للإجهاد."
+        explanationAr: "الكظر المكبوتة لا تستطيع مضاعفة الكورتيزول في الإجهاد فتحدث الأزمة."
       },
       {
         id: "q-L08-039-07",
@@ -6926,7 +6926,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Failure to suppress cortisol suggests Cushing syndrome.",
-        explanationAr: "عدم كبت الكورتيزول يوحي بكوشينغ."
+        explanationAr: "عدم كبت الكورتيزول بعد الديكساميتازون يوحي بكوشينغ."
       },
       {
         id: "q-L08-039-09",
@@ -6940,7 +6940,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Stress needs extra cortisol cover.",
-        explanationAr: "الإجهاد يحتاج تغطية كورتيزول إضافية."
+        explanationAr: "الإجهاد والحمى يحتاجان مضاعفة الجرعة لتغطية الاحتياج."
       },
       {
         id: "q-L08-039-10",
@@ -6968,7 +6968,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Prolonged exposure reduces bone density.",
-        explanationAr: "التعرض المطول يقلل كثافة العظام."
+        explanationAr: "التعرض المطول للبريدنيزولون يقلل كثافة العظام ويسبب هشاشة."
       },
       {
         id: "q-L08-039-12",
@@ -6982,7 +6982,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "The adrenal glands need time to recover.",
-        explanationAr: "الغدد الكظرية تحتاج وقتاً للتعافي."
+        explanationAr: "الغدد الكظرية تحتاج وقتاً للتعافي بعد الإيقاف التدريجي."
       }
     ]
   },
@@ -7007,7 +7007,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Neuropathy hides injuries.",
-        explanationAr: "الاعتلال العصبي يخفي الإصابات."
+        explanationAr: "الاعتلال العصبي يخفي الإصابات، فالفحص اليومي ضروري."
       },
       {
         id: "q-L08-040-02",
@@ -7021,7 +7021,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Insensate feet can be burned.",
-        explanationAr: "القدم عديمة الإحساس قد تحترق."
+        explanationAr: "القدم عديمة الإحساس قد تحترق دون إدراك، فيُختبر الماء باليد أو المرفق."
       },
       {
         id: "q-L08-040-03",
@@ -7035,7 +7035,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Friction and pressure cause ulcers.",
-        explanationAr: "الاحتكاك والضغط يسببان القرحات."
+        explanationAr: "الحذاء المناسب والجوارب بلا خياطة يقللان الاحتكاك والقرحات."
       },
       {
         id: "q-L08-040-04",
@@ -7049,7 +7049,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Failure to feel it signals high risk.",
-        explanationAr: "عدم الإحساس بها يدل على خطر عالٍ."
+        explanationAr: "عدم الإحساس بالخيط 10 غرام يدل على خطر قرحات عالٍ."
       },
       {
         id: "q-L08-040-05",
@@ -7063,7 +7063,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Early recognition prevents deformity.",
-        explanationAr: "التعرف المبكر يمنع التشوه."
+        explanationAr: "التعرف المبكر على شاركوت أو العدوى يمنع التشوه والبتر."
       },
       {
         id: "q-L08-040-06",
@@ -7077,7 +7077,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "These indicate bacterial infection.",
-        explanationAr: "هذه تدل على عدوى جرثومية."
+        explanationAr: "الإفرازات القيحية والرائحة والدفء تدل على عدوى جرثومية."
       },
       {
         id: "q-L08-040-07",
@@ -7091,7 +7091,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Pressure prevents healing.",
-        explanationAr: "الضغط يمنع الالتئام."
+        explanationAr: "تفريغ الضغط بالحذاء المخصص أو الجبس شرط لالتئام القرحة."
       },
       {
         id: "q-L08-040-08",
@@ -7105,7 +7105,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Albuminuria is an early sign.",
-        explanationAr: "الألبومين البولي علامة مبكرة."
+        explanationAr: "نسبة الألبومين إلى الكرياتينين في البول علامة كلوية مبكرة."
       },
       {
         id: "q-L08-040-09",
@@ -7119,7 +7119,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "They reduce proteinuria and slow CKD.",
-        explanationAr: "يقللان البروتين البولي ويبطئان تدهور الكلى."
+        explanationAr: "مثبطات ACE وARB تقلل البروتين البولي وتبطئ تدهور الكلى."
       },
       {
         id: "q-L08-040-10",
@@ -7133,7 +7133,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Bone involvement needs imaging and prolonged therapy.",
-        explanationAr: "إصابة العظم تحتاج تصويراً وعلاجاً مطولاً."
+        explanationAr: "إصابة العظم تحتاج تصويراً وعلاجاً مطولاً وتقييماً متخصصاً."
       },
       {
         id: "q-L08-040-11",
@@ -7147,7 +7147,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Insensate feet can burn without awareness.",
-        explanationAr: "القدم عديمة الإحساس قد تُحرق دون إدراك."
+        explanationAr: "قربة الماء الساخن تحرق القدم عديمة الإحساس دون شعور."
       },
       {
         id: "q-L08-040-12",
@@ -7186,7 +7186,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "The posterior lobe stores and releases ADH and oxytocin.",
-        explanationAr: "الفص الخلفي يخزن ويفرز ADH والأوكسيتوسين."
+        explanationAr: "الفص الخلفي للنخامية يخزن ويفرز ADH والأوكسيتوسين."
       },
       {
         id: "q-L08-041-02",
@@ -7200,7 +7200,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "ADH deficiency stops water reabsorption.",
-        explanationAr: "نقص ADH يمنع إعادة امتصاص الماء."
+        explanationAr: "نقص ADH يمنع إعادة امتصاص الماء فتخرج كميات كبيرة مخففة."
       },
       {
         id: "q-L08-041-03",
@@ -7214,7 +7214,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "The chiasm lies just above the pituitary.",
-        explanationAr: "التصالب البصري فوق النخامية مباشرة."
+        explanationAr: "التصالب البصري يقع فوق النخامية مباشرة فيضغطه الورم."
       },
       {
         id: "q-L08-041-04",
@@ -7228,7 +7228,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "It replaces missing ADH action.",
-        explanationAr: "يعوض فعل ADH المفقود."
+        explanationAr: "الديسموبريسين يعوض فعل ADH المفقود في البول السكري الكاذب."
       },
       {
         id: "q-L08-041-05",
@@ -7242,7 +7242,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Water retention dilutes sodium.",
-        explanationAr: "احتباس الماء يخفف الصوديوم."
+        explanationAr: "احتباس الماء يخفف الصوديوم فيحدث نقص صوديوم وبول مركز."
       },
       {
         id: "q-L08-041-06",
@@ -7256,7 +7256,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Restricting water allows sodium to rise.",
-        explanationAr: "تقييد الماء يسمح بارتفاع الصوديوم."
+        explanationAr: "تقييد السوائل يسمح للصوديوم بالارتفاع في SIADH."
       },
       {
         id: "q-L08-041-07",
@@ -7298,7 +7298,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Pressure can disrupt the surgical repair or cause a CSF leak.",
-        explanationAr: "الضغط قد يفسد الإصلاح أو يسبب تسرباً."
+        explanationAr: "نفخ الأنف يرفع الضغط وقد يفسد الإصلاح أو يسبب تسرب سائل دماغي."
       },
       {
         id: "q-L08-041-10",
@@ -7326,7 +7326,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Transient ADH deficiency can follow surgery.",
-        explanationAr: "نقص ADH عابر قد يتبع الجراحة."
+        explanationAr: "نقص ADH عابر شائع بعد جراحة النخامية ويسبب بولاً غزيراً."
       },
       {
         id: "q-L08-041-12",
@@ -7365,7 +7365,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Extreme hypermetabolism raises temperature and heart rate.",
-        explanationAr: "فرط الاستقلاب الشديد يرفع الحرارة والنبض."
+        explanationAr: "فرط الاستقلاب الشديد يرفع الحرارة والنبض ويسبب رجفاناً."
       },
       {
         id: "q-L08-042-02",
@@ -7379,7 +7379,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Metabolism is profoundly slowed.",
-        explanationAr: "الاستقلاب مبطأ بشدة."
+        explanationAr: "الاستقلاب مبطأ بشدة في الوذمة المخاطية فتحدث هبوط حرارة وبطء قلب."
       },
       {
         id: "q-L08-042-03",
@@ -7393,7 +7393,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Aspirin raises free thyroid hormone.",
-        explanationAr: "الأسبرين يرفع الهرمون الحر."
+        explanationAr: "الأسبرين يزيح الهرمون الدرقي عن البروتين فيرفع الحر."
       },
       {
         id: "q-L08-042-04",
@@ -7407,7 +7407,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "It slows heart rate and blocks T4 conversion.",
-        explanationAr: "يبطئ القلب ويحجب تحويل T4."
+        explanationAr: "البروبرانولول يبطئ القلب ويحجب تحويل T4 إلى T3."
       },
       {
         id: "q-L08-042-05",
@@ -7435,7 +7435,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "They depress breathing in a hypoventilating patient.",
-        explanationAr: "تثبط التنفس عند مريض ناقص التهوية."
+        explanationAr: "المهدئات والأفيونات تثبط التنفس عند مريض ناقص التهوية."
       },
       {
         id: "q-L08-042-07",
@@ -7463,7 +7463,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Primary hypothyroidism is decompensated.",
-        explanationAr: "قصور درقية أولي غير معوض."
+        explanationAr: "T4 منخفض وTSH مرتفع مع نقص صوديوم قصور درقي أولي غير معوض."
       },
       {
         id: "q-L08-042-09",
@@ -7491,7 +7491,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Treat hypoglycaemia and support breathing while warming slowly.",
-        explanationAr: "عالج نقص السكر وادعم التنفس مع تدفئة بطيئة."
+        explanationAr: "دعم الطريق الهوائي والجلوكوز الوريدي مع تدفئة بطيئة."
       },
       {
         id: "q-L08-042-11",
@@ -7505,7 +7505,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Delay increases mortality.",
-        explanationAr: "التأخير يزيد الوفيات."
+        explanationAr: "التأخير في العاصفة الدرقية يزيد الوفيات فيلزم تصعيد عاجل."
       },
       {
         id: "q-L08-042-12",
@@ -7544,7 +7544,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Airway comes first in prioritisation.",
-        explanationAr: "الطريق الهوائي أولاً في تحديد الأولويات."
+        explanationAr: "الطريق الهوائي أولاً دائماً في تحديد الأولويات."
       },
       {
         id: "q-L08-043-02",
@@ -7558,7 +7558,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "It structures escalation communication.",
-        explanationAr: "ينظم تواصل التصعيد بين أعضاء الفريق."
+        explanationAr: "SBAR ينظم تواصل التصعيد: الموقف والخلفية والتقييم والتوصية."
       },
       {
         id: "q-L08-043-03",
@@ -7572,7 +7572,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "The patient explains instructions in their own words.",
-        explanationAr: "يشرح المريض التعليمات بكلماته."
+        explanationAr: "إعادة التعليم تؤكد الفهم لأن المريض يشرح بكلماته."
       },
       {
         id: "q-L08-043-04",
@@ -7586,12 +7586,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Pulmonary congestion follows fluid retention.",
-        explanationAr: "احتقان الرئة يتبع احتباس السوائل."
+        explanationAr: "احتقان الرئة يتبع احتباس السوائل ويظهر كضيق نفس وخراخر."
       },
       {
         id: "q-L08-043-05",
-        question: "Which patient is highest priority?",
-        questionAr: "أي مريض الأولوية له؟",
+        question: "Which patient must be reviewed before the others?",
+        questionAr: "أي مريض يجب مراجعته قبل الآخرين؟",
         options: [
           "Stable diabetic",
           "Post-op day 3 walking",
@@ -7600,7 +7600,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "This signals respiratory depression and failure.",
-        explanationAr: "هذا يدل على تثبيط تنفسي وفشل."
+        explanationAr: "مريض فشل القلب النعسان مع تنفس 8 في تثبيط تنفسي وفشل."
       },
       {
         id: "q-L08-043-06",
@@ -7614,7 +7614,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Potassium accumulates in renal failure.",
-        explanationAr: "البوتاسيوم يتراكم في الفشل الكلوي."
+        explanationAr: "البوتاسيوم يتراكم في الفشل الكلوي فيحدث فرط بوتاسيوم."
       },
       {
         id: "q-L08-043-07",
@@ -7628,7 +7628,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 1,
         explanation: "Hypoglycaemia is quickly reversible and dangerous.",
-        explanationAr: "نقص السكر قابل للعكس بسرعة وخطير."
+        explanationAr: "نقص السكر خطير وقابل للعكس بسرعة، فيُقاس أولاً."
       },
       {
         id: "q-L08-043-08",
@@ -7642,7 +7642,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Insulin clearance falls in kidney impairment.",
-        explanationAr: "تصفية الأنسولين تنخفض في القصور الكلوي."
+        explanationAr: "تصفية الأنسولين تنخفض في القصور الكلوي فتسبب نقص سكر."
       },
       {
         id: "q-L08-043-09",
@@ -7656,7 +7656,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "New change signals deterioration.",
-        explanationAr: "التغير الجديد يدل على التدهور."
+        explanationAr: "التغير الجديد الحاد في الحالة هو ما يدل على التدهور."
       },
       {
         id: "q-L08-043-10",
@@ -7723,7 +7723,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Rank options by urgency and safety.",
-        explanationAr: "رتب الخيارات بحسب الإلحاح والسلامة."
+        explanationAr: "رتب الخيارات بحسب الإلحاح والسلامة قبل أي اعتبار آخر."
       },
       {
         id: "q-L08-044-02",
@@ -7751,7 +7751,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "They are high-alert medicines.",
-        explanationAr: "هي أدوية عالية الخطورة."
+        explanationAr: "الإنسولين ومضادات التخثر أدوية عالية الخطورة."
       },
       {
         id: "q-L08-044-04",
@@ -7765,7 +7765,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Reporting supports learning and safety.",
-        explanationAr: "الإبلاغ يدعم التعلم والسلامة."
+        explanationAr: "الإبلاغ عن الأخطاء الوشيكة يدعم التعلم والسلامة."
       },
       {
         id: "q-L08-044-05",
@@ -7779,7 +7779,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 0,
         explanation: "Use the information given and safe practice.",
-        explanationAr: "استخدم المعلومات المعطاة والممارسة الآمنة."
+        explanationAr: "استبعد الخيارات غير الآمنة ولا تفترض معلومات غير معطاة."
       },
       {
         id: "q-L08-044-06",
@@ -7807,7 +7807,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Understanding why options are wrong builds reasoning.",
-        explanationAr: "فهم سبب خطأ الخيارات يبني الاستدلال."
+        explanationAr: "فهم سبب خطأ الخيارات يبني الاستدلال السريري في الامتحان."
       },
       {
         id: "q-L08-044-08",
@@ -7821,7 +7821,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Swallow and airway reflexes are impaired.",
-        explanationAr: "منعكسات البلع والطريق الهوائي ضعيفة."
+        explanationAr: "منعكسات البلع والطريق الهوائي ضعيفة فتزيد خطر الشفط."
       },
       {
         id: "q-L08-044-09",
@@ -7863,7 +7863,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 2,
         explanation: "Targeted review addresses the gap.",
-        explanationAr: "المراجعة الموجهة تعالج الفجوة."
+        explanationAr: "المراجعة الموجهة للدروس تعالج الفجوة المعرفية."
       },
       {
         id: "q-L08-044-12",
@@ -7877,7 +7877,7 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         ],
         correctIndex: 3,
         explanation: "Nurses work within scope and escalate appropriately.",
-        explanationAr: "يعمل الممرضون ضمن النطاق ويصعدون بشكل مناسب."
+        explanationAr: "الممرضون يعملون ضمن النطاق ويصعدون الملاحظات الخطرة."
       }
     ]
   }
