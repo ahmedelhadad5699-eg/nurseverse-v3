@@ -30,9 +30,10 @@ for x0, x1 in ((240, 357), (366, 462), (470, 565), (580, 672), (680, 798)):
     F.append((x0 + 5, 538, x1 - 8, 570))
 ROWS = [640, 772, 904, 1036, 1168]
 for t in ROWS[:3]:
-    F.append((326, t - 6, 776, t + 116))
-for t in ROWS[3:]:
-    F.append((244, t + 2, 776, t + 116))
+    F.append((326, t - 10, 778, t + 118))
+# Rows 4 and 5 have no real content: clear both cards completely, frames
+# included, so the note that replaces them sits on a flat field.
+F.append((240, ROWS[3] - 24, 784, ROWS[4] + 122))
 F.append((250, 1312, 372, 1438))
 F.append((246, 1434, 358, 1470))
 F.append((516, 1316, 574, 1464))
@@ -40,7 +41,7 @@ for r in F:
     flat(r)
 
 SHELL = [
-    (176, 994, 200, 1018), (176, 1052, 200, 1076),
+    (188, 949, 218, 979), (188, 1008, 218, 1038),
     (18, 1298, 208, 1352), (18, 1368, 176, 1406),
     (704, 50, 734, 80),
 ]

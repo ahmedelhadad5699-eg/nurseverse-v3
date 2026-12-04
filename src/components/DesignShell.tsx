@@ -55,11 +55,21 @@ export default function DesignShell({ navigation, cfg }: { navigation?: Nav; cfg
         <Hit key={it.y} x={0} y={it.y - cfg.itemH / 2} w={cfg.sidebarW} h={cfg.itemH} onPress={() => go(it)} label={it.stack ?? it.tab ?? ''} />
       ))}
       {unread > 0
-        ? cfg.badgeYs.map((y) => (
-            <Box key={y} x={cfg.badgeX - r} y={y - r} w={2 * r} h={2 * r} style={{ borderRadius: 999, backgroundColor: '#1565E8', alignItems: 'center', justifyContent: 'center' }}>
-              <Text style={{ color: '#fff', fontSize: u(r * 0.95), fontWeight: '700' }}>{unread > 99 ? '99+' : String(unread)}</Text>
-            </Box>
-          ))
+        ? (() => {
+            // The app has one real unread count (the derived notification
+            // set), so it is drawn once, on the Notifications row - the last
+            // badge position - instead of twice. One digit keeps the design's
+            // circle; more digits grow it into a pill centred on the same
+            // point so the count never clips.
+            const y = cfg.badgeYs[cfg.badgeYs.length - 1];
+            const label = unread > 99 ? '99+' : String(unread);
+            const w = Math.max(2 * r, r * (1.1 + 0.62 * label.length));
+            return (
+              <Box x={cfg.badgeX - w / 2} y={y - r} w={w} h={2 * r} style={{ borderRadius: 999, backgroundColor: '#1565E8', alignItems: 'center', justifyContent: 'center' }}>
+                <Text style={{ color: '#fff', fontSize: u(r * 0.95), fontWeight: '700' }}>{label}</Text>
+              </Box>
+            );
+          })()
         : null}
       <Box x={12} y={U.cardY - 5} w={cfg.sidebarW - 22} h={U.cardH + 10} style={{ borderRadius: u(U.cardH * 0.28), backgroundColor: '#0A2B4C', borderWidth: Math.max(1, u(1.5)), borderColor: 'rgba(70,190,235,0.45)' }} />
       <Box x={U.avatarX + 6 - U.cardH * 0.4} y={U.avatarY - U.cardH * 0.4} w={U.cardH * 0.8} h={U.cardH * 0.8} style={{ borderRadius: 999, borderWidth: Math.max(1, u(2)), borderColor: '#19E6F4', backgroundColor: '#0B3556', alignItems: 'center', justifyContent: 'center' }}>

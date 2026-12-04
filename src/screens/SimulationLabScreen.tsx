@@ -714,7 +714,7 @@ const styles = StyleSheet.create({
 // carries one honest note instead of invented scenarios.
 // ---------------------------------------------------------------------------
 const SHELL_12 = {
-  items: [231, 291, 350, 408, 466, 525, 596, 654, 713, 771, 830, 889, 947, 1006, 1064, 1123].map((y, i) => ({
+  items: [242, 296, 350, 405, 459, 514, 570, 624, 680, 736, 790, 847, 904, 964, 1025, 1084].map((y, i) => ({
     y,
     ...([{ tab: 'Home' }, { tab: 'Learn' }, { stack: 'Specialties' }, { tab: 'Quizzes' }, { stack: 'ClinicalCases' },
       { stack: 'SimulationLab' }, { stack: 'StudyPlan' }, { stack: 'Store' }, { stack: 'Forum' }, { stack: 'DoctorChannels' },
@@ -726,7 +726,7 @@ const SHELL_12 = {
     { x: 513, stack: 'Store', label: 'Store' }, { x: 621, stack: 'Forum', label: 'Forum' },
     { x: 733, tab: 'More', label: 'More' },
   ],
-  sidebarW: 214, itemH: 52, badgeX: 188, badgeYs: [1006, 1064], badgeR: 12,
+  sidebarW: 214, itemH: 52, badgeX: 202, badgeYs: [964, 1025], badgeR: 12.5,
   user: { nameX: 88, nameY: 1312, roleY: 1331, avatarX: 49, avatarY: 1325, w: 105, cardY: 1297, cardH: 50, size: 13 },
   logoutY: 1388, tabY: 1478, tabH: 84, current: 'SimulationLab',
 };
@@ -797,7 +797,7 @@ function SimLabDesign({
             <Box x={330} y={t + 34} w={78} h={19} style={{ borderRadius: 99, borderWidth: 1, borderColor: '#2E78C8', backgroundColor: '#0B2C59', alignItems: 'center', justifyContent: 'center' }}>
               <Text style={{ color: '#CFE6FF', fontSize: u(10.5) }}>{sim.category}</Text>
             </Box>
-            <DText x={330} y={t + 58} w={340} size={12} color="#C4D9EE" lh={16}>{clip12(sim.description, 62)}</DText>
+            <DText x={330} y={t + 58} w={340} size={12} color="#C4D9EE" lh={16}>{clip12(sim.description, 52)}</DText>
             <DText x={330} y={t + 92} w={340} size={12} color="#9FC0E0">
               {`${sim.steps.length} steps  ·  Pass mark ${PASS_MARK}%`}
             </DText>
@@ -813,13 +813,13 @@ function SimLabDesign({
         );
       })}
 
-      <Box x={242} y={1032} w={536} h={258} style={{ borderRadius: 16, backgroundColor: '#061C38', borderWidth: 1, borderColor: '#1B4F86', paddingHorizontal: u(20), justifyContent: 'center' }}>
-        <Text style={{ color: '#FFFFFF', fontSize: u(15), fontWeight: '700' }}>{`${total} simulations are written so far`}</Text>
-        <Text style={{ color: '#A9C3E0', fontSize: u(12), lineHeight: u(17), marginTop: u(8) }}>
-          Each one is a real scenario with real steps and a pass mark of {PASS_MARK}%. The rest of this list fills in as more simulations are written.
+      <Box x={244} y={1046} w={532} h={104} style={{ borderRadius: 16, backgroundColor: '#061C38', borderWidth: 1, borderColor: '#1B4F86', paddingHorizontal: u(18), justifyContent: 'center' }}>
+        <Text style={{ color: '#FFFFFF', fontSize: u(14), fontWeight: '700' }}>{`${total} simulations are written so far`}</Text>
+        <Text style={{ color: '#A9C3E0', fontSize: u(11.5), lineHeight: u(16), marginTop: u(6) }}>
+          {`Each is a real scenario with real steps and a pass mark of ${PASS_MARK}%. More fill in here as they are written.`}
         </Text>
       </Box>
-      <Hit x={242} y={1032} w={536} h={258} onPress={openList} label="Browse all simulations" />
+      <Hit x={244} y={1046} w={532} h={104} onPress={openList} label="Browse all simulations" />
 
       <Box x={262} y={1325} w={96} h={96} style={{ alignItems: 'center', justifyContent: 'center' }}>
         <DesignRing progress={pct / 100} size={u(96)} thickness={u(9)} color="#19E3F5" track="#123C5E">
