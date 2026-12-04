@@ -6295,7 +6295,7 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L11-036-02",
-        question: "During a seizure the nurse should:",
+        question: "During a tonic clonic seizure the nurse should:",
         questionAr: "أثناء التشنج على الممرضة:",
         options: [
           "Insert a spoon in the mouth",
@@ -6639,7 +6639,7 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
     questions: [
       {
         id: "q-L11-038-01",
-        question: "Discharge planning should begin:",
+        question: "Planning for discharge should begin:",
         questionAr: "يبدأ تخطيط الخروج:",
         options: [
           "At the last ward round",
@@ -6847,7 +6847,7 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
       {
         id: "q-L11-039-03",
         question: "SBAR stands for:",
-        questionAr: "SBAR تعني:",
+        questionAr: "ماذا تعني الأحرف SBAR في التسليم الإكلينيكي؟",
         options: [
           "Signs, bloods, allergy, review",
           "Situation, background, assessment, recommendation",
@@ -7067,7 +7067,7 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
       },
       {
         id: "q-L11-040-06",
-        question: "Clear fluids are allowed until how long before anaesthesia?",
+        question: "Before anaesthesia, clear fluids are allowed until how many hours?",
         questionAr: "تُسمح السوائل الصافية حتى متى قبل التخدير؟",
         options: [
           "6 hours",

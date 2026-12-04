@@ -68,7 +68,7 @@ s: [
 ],
 q: [
 ["e","An absence seizure is characterised by:","يتميز تشنج الغياب بـ:",["Brief staring with loss of awareness","Tonic stiffening of all limbs","Sudden collapse","Jerking of one arm"],0,"Absence seizures are brief staring spells.","تشنجات الغياب تحليق قصير."],
-["e","During a seizure the nurse should:","أثناء التشنج على الممرضة:",["Protect from injury and time the seizure","Insert a spoon in the mouth","Restrain the limbs","Give oral medicine"],0,"Safety and timing are the priorities.","السلامة والتوقيت هما الأولوية."],
+["e","During a tonic clonic seizure the nurse should:","أثناء التشنج على الممرضة:",["Protect from injury and time the seizure","Insert a spoon in the mouth","Restrain the limbs","Give oral medicine"],0,"Safety and timing are the priorities.","السلامة والتوقيت هما الأولوية."],
 ["e","Rescue medicine is indicated when a seizure lasts more than:","دواء الإنقاذ يُشار إليه عندما يستمر التشنج أكثر من:",["5 minutes","30 seconds","20 minutes","1 hour"],0,"Five minutes is the treatment threshold.","خمس دقائق حد العلاج."],
 ["m","Which is the commonest cause of breakthrough seizures?","أشيع سبب للنوبات الاختراقية هو:",["Missed doses","Weather","Diet only","Exercise"],0,"Adherence is the main modifiable factor.","الالتزام العامل القابل للتعديل الأساسي."],
 ["m","Which activity needs the most caution in epilepsy?","أي نشاط يحتاج أكبر حذر في الصرع؟",["Swimming unsupervised","Reading","Walking on flat ground","Watching television"],0,"Seizures in water can be fatal.","التشنج في الماء قد يكون قاتلاً."],

@@ -2375,8 +2375,8 @@ export const LEVEL_11_CONTENT: Lesson[] = [
         ]
       },
       {
-        title: "Croup",
-        titleAr: "الخانوق",
+        title: "Croup: assessment and care",
+        titleAr: "الخانوق: التقييم والرعاية",
         bodyEn: "Croup is viral inflammation of the larynx and trachea, usually parainfluenza, affecting children between six months and six years with a barking cough, hoarse voice and inspiratory stridor that worsens at night. A single dose of oral dexamethasone reduces severity and recurrence, and nebulised adrenaline is added for stridor at rest or severe recession with close monitoring afterwards because the effect wears off. Keep the child calm and upright on the parent's lap, avoid unnecessary examination of the throat, and give oxygen if saturation is low.",
         bodyAr: "الخانوق التهاب فيروسي للحنجرة والقصبة، غالباً نظير الإنفلونزا، يصيب الأطفال بين ستة أشهر وست سنوات بكحة نباحية وبحة صوت وصرير شهيقي يسوء ليلاً. تقلل جرعة واحدة من الديكساميثازون الفموي الشدة والتكرار، ويُضاف الأدرينالين المستنشق عند الصرير في الراحة أو السحب الشديد مع مراقبة قريبة بعده لأن تأثيره يزول. أبقِ الطفل هادئاً منتصباً في حضن والديه وتجنب فحص الحلق غير الضروري وأعطِ الأكسجين عند انخفاض التشبع.",
         keyPoints: [

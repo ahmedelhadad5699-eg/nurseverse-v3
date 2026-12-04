@@ -67,7 +67,7 @@ s: [
 ["العوامل الاجتماعية تحدد النتائج", "اسأل عن العوائق العملية", "اربط الأسر بخدمات الدعم"]]
 ],
 q: [
-["e","Discharge planning should begin:","يبدأ تخطيط الخروج:",["On admission","At the last ward round","After discharge","When the family asks"],0,"Home needs shape the whole plan.","احتياجات المنزل تحدد الخطة."],
+["e","Planning for discharge should begin:","يبدأ تخطيط الخروج:",["On admission","At the last ward round","After discharge","When the family asks"],0,"Home needs shape the whole plan.","احتياجات المنزل تحدد الخطة."],
 ["e","Which information is the highest priority at discharge?","أي معلومة أعلى أولوية عند الخروج؟",["Medicines, warning signs and who to call","Visiting hours","Hospital history","Parking rules"],0,"These prevent harm at home.","هذه تمنع الضرر في المنزل."],
 ["e","Teach-back is used to:","يُستخدم الشرح العكسي لـ:",["Confirm understanding by asking the family to explain","Test intelligence","Save time","Avoid written information"],0,"It reveals gaps before discharge.","يكشف الفجوات قبل الخروج."],
 ["m","Written information should be:","المعلومات المكتوبة يجب أن تكون:",["In plain language and the family's language","In technical English only","Verbal only","Very long and complete"],0,"Comprehension depends on language and literacy.","الفهم يعتمد على اللغة والقراءة."],
