@@ -1,4 +1,6 @@
 import React, { useMemo, useState } from 'react';
+import { Pressable } from 'react-native';
+import { Ionicons } from '@expo/vector-icons';
 import {
   ScrollView,
   StyleSheet,
@@ -7,6 +9,9 @@ import {
   TouchableOpacity,
   View,
 } from 'react-native';
+import SideDrawer from '../components/SideDrawer';
+import { Screen, Hero, Ring, Glass, Badge, Stat, CTA, UI } from '../ui/kit2';
+import { totalXp } from '../data/xp';
 import type { AuthNavigation } from '../navigation/authRoutes';
 import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
 import Card from '../components/Card';
@@ -25,6 +30,14 @@ import {
   useProfileOptional,
   type RoleId,
 } from '../state/ProfileContext';
+
+const BADGE_ICON: Record<string, any> = {
+  'first-lesson': 'footsteps',
+  'streak-7': 'flame',
+  'quiz-90': 'trophy',
+  'cards-10': 'albums',
+  'review-20': 'repeat',
+};
 
 interface ProfileScreenProps {
   navigation?: AuthNavigation;
@@ -265,30 +278,30 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
         {signedIn ? 'Signed in on this device' : 'Signed out — sign in to unlock your profile'}
       </Text>
 
-      {/* Identity card */}
-      <Card style={styles.identityCard}>
+      {/* Identity hero (v5) */}
+      <Hero style={{ paddingVertical: 18, marginBottom: 12 }}>
         <View style={styles.identityRow}>
           <View style={styles.avatar}>
             <Text style={styles.avatarText}>{initials(profile.name)}</Text>
           </View>
           <View style={styles.identityText}>
-            <Text style={styles.name}>{profile.name}</Text>
-            <Text style={styles.roleLine}>{profile.role}</Text>
-            <Text style={styles.metaLine}>{orDash(profile.academic.institution)}</Text>
-            <Text style={styles.metaLine}>{orDash(profile.country)}</Text>
-            <Text style={styles.motto}>“Better care. A healthier tomorrow.”</Text>
+            <Text style={[styles.name, { color: '#fff' }]}>{profile.name}</Text>
+            <Text style={[styles.roleLine, { color: '#CFE9FF' }]}>{profile.role}</Text>
+            <Text style={[styles.metaLine, { color: '#CFE9FF' }]}>{orDash(profile.academic.institution)} · {orDash(profile.country)}</Text>
           </View>
+          <Ring pct={overall} size={64} />
         </View>
-        <View style={styles.levelBox}>
-          <Text style={styles.levelTitle}>
-            Level {currentLevel} · {levelName}
-          </Text>
-          <View style={styles.levelBarTrack}>
-            <View style={[styles.levelBarFill, { width: `${overall}%` }]} />
-          </View>
-          <Text style={styles.levelPct}>{overall}% complete</Text>
+        <Text style={{ color: '#fff', fontWeight: '800', fontSize: 15, marginTop: 14 }}>
+          Level {currentLevel} · {levelName}
+        </Text>
+        <View style={styles.levelBarTrack}>
+          <View style={[styles.levelBarFill, { width: `${overall}%` }]} />
         </View>
-      </Card>
+        <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 6 }}>
+          <Text style={{ color: '#CFE9FF', fontSize: 12.5 }}>{overall}% complete</Text>
+          <Text style={{ color: '#fff', fontSize: 12.5, fontWeight: '800' }}>{totalXp(quizAttempts, completedCount)} XP</Text>
+        </View>
+      </Hero>
 
       {/* Stat strip */}
       <View style={styles.statsRow}>
@@ -355,33 +368,29 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
           {/* Achievements — real progress only */}
           <Text style={styles.sectionTitle}>Achievements</Text>
           <Text style={styles.sectionSub}>Earned from your real study progress — nothing is pre-filled.</Text>
-          {achievements.map((achievement) => (
-            <Card key={achievement.id} style={styles.achievementCard}>
-              <View style={styles.achievementRow}>
-                <View style={[styles.achievementBadge, achievement.completed ? styles.achievementBadgeDone : null]}>
-                  <Text style={styles.achievementBadgeText}>{achievement.completed ? '★' : '☆'}</Text>
-                </View>
-                <View style={styles.achievementText}>
-                  <Text style={styles.achievementTitle}>
-                    {achievement.title}
-                    {achievement.completed ? ' · Completed' : ''}
-                  </Text>
-                  <Text style={styles.achievementDesc}>{achievement.description}</Text>
-                  <View style={styles.miniBarTrack}>
-                    <View
-                      style={[
-                        styles.miniBarFill,
-                        { width: `${achievement.total > 0 ? Math.round((achievement.progress / achievement.total) * 100) : 0}%` },
-                      ]}
-                    />
-                  </View>
-                  <Text style={styles.achievementProgress}>
+          <Glass style={{ padding: 14 }}>
+            <View style={{ flexDirection: 'row', flexWrap: 'wrap', rowGap: 14, columnGap: 6, justifyContent: 'center' }}>
+              {achievements.map((achievement) => (
+                <View key={achievement.id} style={{ alignItems: 'center' }}>
+                  <Badge
+                    icon={BADGE_ICON[achievement.id] ?? 'star'}
+                    label={achievement.title}
+                    on={achievement.completed}
+                    c1="#FFB020"
+                    c2="#FF7A18"
+                  />
+                  <Text style={{ color: UI.muted, fontSize: 11, marginTop: 2 }}>
                     {achievement.progress}/{achievement.total}
                   </Text>
                 </View>
-              </View>
-            </Card>
-          ))}
+              ))}
+            </View>
+            {achievements.map((achievement) => (
+              <Text key={achievement.id} style={{ color: UI.muted, fontSize: 12.5, marginTop: 8 }}>
+                {achievement.title}: {achievement.description}
+              </Text>
+            ))}
+          </Glass>
 
           {/* Skills & Proficiency — real learning areas */}
           <Text style={styles.sectionTitle}>Skills &amp; Proficiency</Text>
@@ -837,6 +846,8 @@ const styles = StyleSheet.create({
 import DesignCanvas, { Box, DText, Hit, InitialsText } from '../components/DesignCanvas';
 import DesignShell from '../components/DesignShell';
 
+const PHB = { width: 42, height: 42, borderRadius: 14, backgroundColor: 'rgba(255,255,255,0.07)', borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' } as const;
+const PSEC = { color: UI.text, fontSize: 17, fontWeight: '800', marginTop: 20, marginBottom: 10 } as const;
 const K = 1.0554;
 const CYN = '#19E6F4';
 const SHELL_18 = {
@@ -860,6 +871,7 @@ export default function ProfileScreen({ navigation }: ProfileScreenProps) {
   const { profile } = useProfileOptional();
   const progress = useProgressOptional();
   const [detail, setDetail] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
   const { completedLessonIds, quizBestScores, quizAttempts, flashcardMastery, activityDays, cardReviews } = progress;
   const today = dayString(new Date());
   const streak = computeStreak(activityDays, today);
@@ -927,91 +939,96 @@ export default function ProfileScreen({ navigation }: ProfileScreenProps) {
     [522, 870, 'Flashcards Known', pct(known, cards), `${pct(known, cards)}%`],
     [522, 917, 'Study Streak', pct(streak, 30), `${streak}d`],
   ];
-  const tileX = [197, 300, 412, 523, 635];
-  const act = (o: string) => navigation?.navigate(o as never);
+  const nav = navigation as { navigate: (n: string, p?: object) => void } | undefined;
+  const xp = totalXp(quizAttempts, done);
+  const skillRows: [string, number, string][] = [
+    ['Lessons completed', pct(done, total), `${done} / ${total}`],
+    ['Quizzes passed (70%+)', pct(passed, Math.max(1, Object.keys(quizAttempts).length)), `${passed}`],
+    ['Quiz average', avgQuiz, scores.length ? `${avgQuiz}%` : '—'],
+    ['Flashcards known', pct(known, cards), `${known} / ${cards}`],
+    ['Study streak (goal 30 days)', pct(streak, 30), `${streak}d`],
+  ];
   return (
-    <DesignCanvas bg={require('../../assets/design/bg-profile.jpg')} designW={800} designH={1600}>
-      <DesignShell navigation={navigation as never} cfg={SHELL_18 as never} />
-      <Hit x={kx(630)} y={kx(25)} w={kx(106)} h={kx(32)} onPress={() => setDetail(true)} label="Edit Profile" />
-      <Box x={kx(197)} y={kx(98)} w={kx(112)} h={kx(112)} style={{ borderRadius: 999, borderWidth: 3, borderColor: CYN, backgroundColor: '#0B3556', alignItems: 'center', justifyContent: 'center' }}>
-        <InitialsText d={kx(112)}>{initials(name)}</InitialsText>
-      </Box>
-      <DText x={kx(333)} y={kx(98)} w={kx(210)} size={kx(21)} weight="700">{name}</DText>
-      <DText x={kx(333)} y={kx(125)} w={kx(210)} size={kx(13)} color="#BBD3EA">{roleLabel}</DText>
-      <DText x={kx(333)} y={kx(149)} w={kx(210)} size={kx(12)}>{dash(a.institution)}</DText>
-      <DText x={kx(333)} y={kx(175)} w={kx(210)} size={kx(12)}>{dash(profile?.country)}</DText>
-      <DText x={kx(600)} y={kx(117)} w={kx(120)} size={kx(15)} weight="600">{`Level ${level}`}</DText>
-      <DText x={kx(600)} y={kx(138)} w={kx(120)} size={kx(11)} color="#BBD3EA">{levelName.length > 22 ? `${levelName.slice(0, 21)}…` : levelName}</DText>
-      <Box x={kx(558)} y={kx(164)} w={kx(120)} h={kx(8)} style={{ borderRadius: 99, backgroundColor: 'rgba(30,110,150,0.5)', overflow: 'hidden' }}>
-        <View style={{ width: `${overall}%`, height: '100%', backgroundColor: CYN }} />
-      </Box>
-      <DText x={kx(670)} y={kx(156)} w={kx(56)} size={kx(14)} weight="600" align="right">{`${overall}%`}</DText>
-      <DText x={kx(558)} y={kx(182)} w={kx(168)} size={kx(10.5)} align="right" color="#D7E8F7">{`${done} / ${total} lessons`}</DText>
-      {tiles.map(([x, y, v, l]) => (
-        <React.Fragment key={l}>
-          <DText x={kx(x)} y={kx(y - 10)} w={kx(70)} size={kx(18)} weight="600">{v}</DText>
-          <DText x={kx(x)} y={kx(y + 14)} w={kx(80)} size={kx(10.5)} color="#D7E8F7">{l}</DText>
-        </React.Fragment>
-      ))}
-      {info.map(([x, y, l, v]) => (
-        <React.Fragment key={l}>
-          <DText x={kx(x)} y={kx(y - 11)} w={kx(210)} size={kx(10.5)} color="#9FB4CC">{l}</DText>
-          <DText x={kx(x)} y={kx(y + 6)} w={kx(210)} size={kx(11.5)}>{v.length > 30 ? `${v.slice(0, 29)}…` : v}</DText>
-        </React.Fragment>
-      ))}
-      {tileX.map((x, i) => {
-        const g = ach[i];
-        if (!g) return null;
-        return (
-          <React.Fragment key={g.id}>
-            <DText x={kx(x)} y={kx(680)} w={kx(98)} size={kx(11.5)} weight="600" align="center">{g.title.length > 16 ? `${g.title.slice(0, 15)}…` : g.title}</DText>
-            <DText x={kx(x)} y={kx(699)} w={kx(98)} size={kx(9)} color="#BBD3EA" align="center">{g.description.length > 28 ? `${g.description.slice(0, 27)}…` : g.description}</DText>
-            {g.completed ? (
-              <DText x={kx(x)} y={kx(722)} w={kx(98)} size={kx(10.5)} color="#22E6B0" align="center">✔ Completed</DText>
-            ) : (
-              <>
-                <Box x={kx(x + 8)} y={kx(731)} w={kx(60)} h={kx(5)} style={{ borderRadius: 9, backgroundColor: 'rgba(30,110,150,0.5)', overflow: 'hidden' }}>
-                  <View style={{ width: `${pct(g.progress, g.total)}%`, height: '100%', backgroundColor: CYN }} />
-                </Box>
-                <DText x={kx(x + 72)} y={kx(725)} w={kx(30)} size={kx(9)} color="#BBD3EA">{`${g.progress}/${g.total}`}</DText>
-              </>
-            )}
-          </React.Fragment>
-        );
-      })}
-      {skills.map(([x, y, l, p, t]) => (
-        <React.Fragment key={l}>
-          <DText x={kx(x + 3)} y={kx(y - 8)} w={kx(150)} size={kx(11)}>{l}</DText>
-          <DText x={kx(x + 150)} y={kx(y - 8)} w={kx(52)} size={kx(11)} align="right">{t}</DText>
-          <Box x={kx(x + 3)} y={kx(y + 10)} w={kx(199)} h={kx(6)} style={{ borderRadius: 9, backgroundColor: 'rgba(30,110,150,0.5)', overflow: 'hidden' }}>
-            <View style={{ width: `${p}%`, height: '100%', backgroundColor: CYN }} />
-          </Box>
-        </React.Fragment>
-      ))}
-      <Box x={kx(206)} y={kx(1015)} w={kx(86)} h={kx(86)} style={{ borderRadius: 999, borderWidth: 7, borderColor: 'rgba(30,110,150,0.5)', alignItems: 'center', justifyContent: 'center' }}>
-        <Box x={-7} y={-7} w={kx(86)} h={kx(86)} style={{ borderRadius: 999, borderWidth: 7, borderColor: overall > 0 ? CYN : 'transparent', borderRightColor: overall > 25 ? CYN : 'transparent', borderBottomColor: overall > 50 ? CYN : 'transparent', borderLeftColor: overall > 75 ? CYN : 'transparent', transform: [{ rotate: '-45deg' }] }} />
-        <Text style={{ color: '#fff', fontSize: 17, fontWeight: '600' }}>{`${overall}%`}</Text>
-      </Box>
-      {([
-        [1033, `${done} / ${total}`, 'Lessons Completed'], [1059, `${passed}`, 'Quizzes Passed'], [1086, `${known} / ${cards}`, 'Flashcards Known'],
-      ] as [number, string, string][]).map(([y, v, l]) => (
-        <React.Fragment key={l}>
-          <DText x={kx(348)} y={kx(y - 8)} w={kx(120)} size={kx(11)}>{l}</DText>
-          <DText x={kx(430)} y={kx(y - 8)} w={kx(92)} size={kx(11)} align="right">{v}</DText>
-        </React.Fragment>
-      ))}
-      <DText x={kx(627)} y={kx(1039)} w={kx(80)} size={kx(10.5)} color="#D7E8F7">Study Days</DText>
-      <DText x={kx(627)} y={kx(1057)} w={kx(80)} size={kx(18)} weight="600">{String(Object.keys(activityDays).length)}</DText>
-      {[0, 1, 2, 3, 4].filter((i) => i >= Math.max(1, acts.length)).map((i) => (
-        <Box key={`hide-${i}`} x={kx(186)} y={kx(1183 + i * 48.5 - 25)} w={kx(555)} h={kx(50)} style={{ backgroundColor: i === 4 ? '#06193a' : '#031b36' }} />
-      ))}
-      {(acts.length ? acts : [{ t: 'No activity yet', d: 'Finish a lesson or a quiz and it shows up here', w: '' }]).map((r, i) => (
-        <React.Fragment key={`${r.t}-${i}`}>
-          <DText x={kx(252)} y={kx(1183 + i * 48.5 - 16)} w={kx(380)} size={kx(11)} weight="500">{r.t.length > 46 ? `${r.t.slice(0, 45)}…` : r.t}</DText>
-          <DText x={kx(252)} y={kx(1183 + i * 48.5 + 2)} w={kx(380)} size={kx(9.5)} color="#9FB4CC">{r.d}</DText>
-          <DText x={kx(600)} y={kx(1183 + i * 48.5 - 9)} w={kx(100)} size={kx(9.5)} align="right" color="#D7E8F7">{r.w}</DText>
-        </React.Fragment>
-      ))}
-    </DesignCanvas>
+    <Screen>
+      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 28 }} showsVerticalScrollIndicator={false}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 14 }}>
+          <Pressable onPress={() => setMenuOpen(true)} accessibilityRole="button" accessibilityLabel="Open menu" style={PHB}><Ionicons name="menu" size={22} color={UI.text} /></Pressable>
+          <Text style={{ color: UI.text, fontSize: 22, fontWeight: '800', flex: 1 }}>Profile</Text>
+          <Pressable onPress={() => setDetail(true)} accessibilityRole="button" accessibilityLabel="Edit Profile" style={PHB}><Ionicons name="create-outline" size={20} color={UI.text} /></Pressable>
+        </View>
+        <Hero style={{ paddingVertical: 18 }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+            <View style={{ width: 64, height: 64, borderRadius: 32, borderWidth: 3, borderColor: CYN, backgroundColor: '#0B3556', alignItems: 'center', justifyContent: 'center' }}>
+              <Text style={{ color: '#fff', fontSize: 22, fontWeight: '800' }}>{initials(name)}</Text>
+            </View>
+            <View style={{ flex: 1 }}>
+              <Text style={{ color: '#fff', fontSize: 20, fontWeight: '800' }} numberOfLines={1}>{name}</Text>
+              <Text style={{ color: '#CFE9FF', fontSize: 13 }} numberOfLines={1}>{roleLabel}</Text>
+              <Text style={{ color: '#CFE9FF', fontSize: 12 }} numberOfLines={1}>{dash(a.institution)} · {dash(profile?.country)}</Text>
+            </View>
+          </View>
+          <Text style={{ color: '#fff', fontWeight: '800', fontSize: 15, marginTop: 14 }}>{`Level ${level} · ${levelName}`}</Text>
+          <View style={{ height: 8, borderRadius: 4, backgroundColor: 'rgba(255,255,255,0.18)', marginTop: 8, overflow: 'hidden' }}>
+            <View style={{ width: `${overall}%`, height: '100%', backgroundColor: CYN }} />
+          </View>
+          <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 6 }}>
+            <Text style={{ color: '#CFE9FF', fontSize: 12.5 }}>{`${overall}% complete · ${done} / ${total} lessons`}</Text>
+            <Text style={{ color: '#fff', fontSize: 13, fontWeight: '800' }}>{`${xp} XP`}</Text>
+          </View>
+        </Hero>
+        <View style={{ flexDirection: 'row', gap: 10, marginTop: 12 }}>
+          <Stat icon="book" value={String(done)} label="Lessons done" tint="#00E5FF" />
+          <Stat icon="ribbon" value={String(earned)} label="Badges earned" tint="#FFB020" />
+        </View>
+        <View style={{ flexDirection: 'row', gap: 10, marginTop: 10 }}>
+          <Stat icon="star" value={scores.length ? `${avgQuiz}%` : '—'} label="Avg quiz score" tint="#8B5CF6" />
+          <Stat icon="flame" value={String(streak)} label="Day streak" tint="#FF7A18" />
+        </View>
+
+        <Text style={PSEC}>Badges</Text>
+        <Glass style={{ padding: 14 }}>
+          <View style={{ flexDirection: 'row', flexWrap: 'wrap', rowGap: 14, columnGap: 6, justifyContent: 'center' }}>
+            {ach.map((g) => (
+              <View key={g.id} style={{ alignItems: 'center' }}>
+                <Badge icon={BADGE_ICON[g.id] ?? 'star'} label={g.title} on={g.completed} c1="#FFB020" c2="#FF7A18" />
+                <Text style={{ color: UI.muted, fontSize: 11, marginTop: 2 }}>{`${g.progress}/${g.total}`}</Text>
+              </View>
+            ))}
+          </View>
+          {ach.map((g) => (
+            <Text key={g.id} style={{ color: UI.muted, fontSize: 12.5, marginTop: 8 }}>{`${g.title}: ${g.description}`}</Text>
+          ))}
+        </Glass>
+
+        <Text style={PSEC}>Skills and proficiency</Text>
+        <Glass style={{ padding: 14, gap: 12 }}>
+          {skillRows.map(([l, pc, t]) => (
+            <View key={l}>
+              <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+                <Text style={{ color: UI.text, fontSize: 13 }}>{l}</Text>
+                <Text style={{ color: UI.muted, fontSize: 13 }}>{t}</Text>
+              </View>
+              <View style={{ height: 6, borderRadius: 3, backgroundColor: 'rgba(255,255,255,0.12)', marginTop: 6, overflow: 'hidden' }}>
+                <View style={{ width: `${pc}%`, height: '100%', backgroundColor: CYN }} />
+              </View>
+            </View>
+          ))}
+        </Glass>
+
+        <Text style={PSEC}>Recent activity</Text>
+        <Glass style={{ padding: 14, gap: 10 }}>
+          {(acts.length ? acts : [{ t: 'No activity yet', d: 'Finish a lesson or a quiz and it shows up here', w: '' }]).map((r, i) => (
+            <View key={`${r.t}-${i}`}>
+              <Text style={{ color: UI.text, fontSize: 13.5, fontWeight: '600' }}>{r.t}</Text>
+              <Text style={{ color: UI.muted, fontSize: 12 }}>{r.w ? `${r.d} · ${r.w}` : r.d}</Text>
+            </View>
+          ))}
+        </Glass>
+        <View style={{ marginTop: 16 }}>
+          <CTA label="Edit profile" icon="create-outline" onPress={() => setDetail(true)} />
+        </View>
+      </ScrollView>
+      <SideDrawer open={menuOpen} onClose={() => setMenuOpen(false)} navigation={nav as never} current="Settings" />
+    </Screen>
   );
 }
