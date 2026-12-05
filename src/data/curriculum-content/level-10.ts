@@ -9625,7 +9625,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "اشرح للأسرة ورتّب متابعة الأم والمولود"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 26-year-old woman is six hours after a caesarean section for a baby who is now in the nursery. She is pale, her pad is soaked, and her blood pressure is 92/54 with a pulse of 118. In the nursery her baby is 6 hours old, has not fed, and his glucose is 2.6. The ward is short of staff and both need attention.",
+      patientAr: "ست 26 سنة بعد ست ساعات من قيصرية والبيبي في الحضانة. شاحبة، والفوط مشبعة، وضغطها 92/54 ونبضها 118. وفي الحضانة البيبي عمره 6 ساعات، ما رضعش، وسكره 2.6. العنبر ناقص طاقم والاتنين محتاجين انتباه.",
+      vitals: [
+        {
+          label: "Mother BP",
+          labelAr: "ضغط الأم",
+          value: "92/54 mmHg"
+        },
+        {
+          label: "Mother pulse",
+          labelAr: "نبض الأم",
+          value: "118/min"
+        },
+        {
+          label: "Mother temperature",
+          labelAr: "حرارة الأم",
+          value: "37.1 C"
+        },
+        {
+          label: "Lochia",
+          labelAr: "الإفرازات",
+          value: "heavy, clots, pad soaked"
+        },
+        {
+          label: "Fundus",
+          labelAr: "الرحم",
+          value: "soft, above umbilicus"
+        },
+        {
+          label: "Baby glucose",
+          labelAr: "سكر البيبي",
+          value: "2.6 mmol/L"
+        },
+        {
+          label: "Baby temperature",
+          labelAr: "حرارة البيبي",
+          value: "36.6 C"
+        },
+        {
+          label: "Baby feeding",
+          labelAr: "رضاعة البيبي",
+          value: "not fed since birth"
+        }
+      ],
+      reasoningEn: "Two patients need attention at once and the order is decided by which one can deteriorate fastest: the mother has a soft uterus, a soaked pad, a rising pulse and a low blood pressure after surgery, which is a postpartum haemorrhage, and she is the one who can be lost in minutes. The baby is not well either, with a low glucose and no feed, but he has hours rather than minutes, so the safe plan is to call for help for the mother, start her treatment, and have someone else feed and check the baby. The integration point is that both are one family and one ward: the handover must name both, and neither is left without a plan. The skill in this case is the prioritisation and the call for help, not doing everything alone.",
+      reasoningAr: "مريضتين محتاجين انتباه في نفس الوقت والترتيب بيتقرر بمين ممكن يتدهور أسرع: الأم عندها رحم طري وفوط مشبعة ونبض طالع وضغط واطي بعد العملية، وده نزف ما بعد الولادة، وهي اللي ممكن تضيع في دقايق. البيبي كمان مش كويس، بسكر واطي ومفيش رضعة، لكن عنده ساعات مش دقايق، فالخطة الآمنة إنك تنادي مساعدة للأم، وتبدأ علاجها، وحد تاني يرضع البيبي ويفحصه. نقطة التكامل إن الاتنين أسرة واحدة وعنبر واحد: التسليم لازم يسمي الاتنين، ومفيش واحد يتساب بدون خطة. المهارة هنا في الترتيب ونداء المساعدة، مش في عمل كل حاجة لوحدك.",
+      steps: [
+        {
+          en: "Call for help first and name both patients, and record the time, because the mother's bleeding is the one that cannot wait.",
+          ar: "نادي مساعدة الأول وسمّي المريضتين، وسجّل الوقت، لأن نزيف الأم هو اللي مش بيستنى."
+        },
+        {
+          en: "Treat the mother first: massage the uterus, empty the bladder, get the access and the fluids the doctor orders, and record each with the time.",
+          ar: "عالج الأم الأول: دلّك الرحم، وفضّي المثانة، وجيب الخط والسوائل اللي الطبيب بيطلبها، وسجّل كل واحد بوقته."
+        },
+        {
+          en: "Report her observations, the bleeding and the surgery to the doctor at once, and record who was told and when.",
+          ar: "بلّغ الطبيب فورًا بعلاماتها والنزيف والعملية، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Hand the baby to a named colleague with clear instructions: feed him, recheck the glucose at the interval the protocol sets, and keep him warm, and record the name and the time.",
+          ar: "سلّم البيبي لزميل بالاسم بتعليمات واضحة: يرضعه، ويعيد السكر في الفاصل اللي البروتوكول بيحدده، ويدفيه، وسجّل الاسم والوقت."
+        },
+        {
+          en: "Check the mother's pad count, her fundus and her observations at the interval the protocol sets, and record them, because the response is what says whether the treatment is working.",
+          ar: "افحص عد الفوط والرحم والعلامات في الفاصل اللي البروتوكول بيحدده، وسجّلهم، لأن الاستجابة هي اللي بتقول هل العلاج شغال."
+        },
+        {
+          en: "Once the mother is stable, review the baby yourself: the glucose, the feeding, the temperature and the nappies, and record what you find.",
+          ar: "لما الأم تبقى مستقرة، راجع البيبي بنفسك: السكر والرضاعة والحرارة والحفاضات، وسجّل اللي بتلاقيه."
+        },
+        {
+          en: "Cover the mother's pain, her wound, her clot prevention and her first feed after the surgery as the protocol says, and record it.",
+          ar: "غطِّ تسكين الأم وجرحها ومنع الجلطات وأول رضعة بعد العملية زي ما البروتوكول بيقول، وسجّلها."
+        },
+        {
+          en: "Hand over both patients together with the times, the numbers and what is outstanding, and record what the family was told.",
+          ar: "سلّم المريضتين مع بعض بالأوقات والأرقام واللي لسه محتاج، وسجّل اللي اتقال للأهل."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Attending to the baby first because he is crying.",
+          ar: "تتعامل مع البيبي الأول لأنه بيعيط."
+        },
+        {
+          en: "Trying to do both alone without calling for help.",
+          ar: "تحاول تعمل الاتنين لوحدك بدون نداء مساعدة."
+        },
+        {
+          en: "Handing the baby over without a name or a plan.",
+          ar: "تسلّم البيبي بدون اسم ولا خطة."
+        },
+        {
+          en: "Recording the mother's bleeding without counting the pads.",
+          ar: "تسجّل نزيف الأم بدون عد الفوط."
+        },
+        {
+          en: "Leaving the baby's glucose unchecked until the next shift.",
+          ar: "تسيب سكر البيبي بدون فحص لحد الوردية الجاية."
+        }
+      ],
+      escalate: [
+        {
+          en: "A mother with heavy bleeding, a soft uterus, a rising pulse or a falling blood pressure needs immediate senior review whatever else is happening.",
+          ar: "أم بنزيف غزير ورحم طري ونبض طالع أو ضغط نازل محتاجة مراجعة senior فورية أي كان اللي بيحصل."
+        },
+        {
+          en: "A baby whose glucose stays below the range, who will not feed, or who becomes sleepy or jittery needs immediate review.",
+          ar: "بيبي سكره بيفضل تحت المدى، أو مش بيرضع، أو بقى نعسان أو بيرتعش، محتاج مراجعة فورية."
+        },
+        {
+          en: "A mother who becomes confused, breathless or stops passing urine needs urgent review.",
+          ar: "أم بقت متخبطة، أو بتنهج، أو بطّلت تتبول، محتاجة مراجعة عاجلة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Who do you see first when both need you?",
+          qAr: "مين بتشوفه الأول لما الاتنين محتاجينك؟",
+          a: "The one who can deteriorate fastest, which here is the mother with a postpartum haemorrhage. The answer is not to choose and abandon the other: help is called, the mother is treated, and the baby is handed to a named person with a plan.",
+          aAr: "اللي ممكن يتدهور أسرع، وهو هنا الأم بنزف ما بعد الولادة. الجواب مش إنك تختار وتسيب التاني: المساعدة بتتنادى، والأم بتتعالج، والبيبي بيتسلم لشخص بالاسم مع خطة."
+        },
+        {
+          q: "Why does the baby's sugar matter if he looks fine?",
+          qAr: "سكر البيبي بيفرق ليه وهو شكله كويس؟",
+          a: "Because a newborn with a low glucose can look well and then become sleepy, jittery or stop feeding, and the level is the early warning. That is why it is checked and treated even when he looks settled.",
+          aAr: "لأن المولود بسكر واطي ممكن يبان كويس وبعدها يبقى نعسان أو بيرتعش أو يبطّل يرضع، والمستوى هو التحذير البدري. عشان كده بيتفحص وبيتعالج حتى لو شكله هادي."
+        },
+        {
+          q: "What if there is no one to hand the baby to?",
+          qAr: "لو مفيش حد أسلمه البيبي؟",
+          a: "Then you call for help before you start, and you say which patient is at risk. A ward that is short of staff is exactly when the escalation is needed, and doing everything alone is how both patients get less than they need.",
+          aAr: "ساعتها بتتنادى المساعدة قبل ما تبدأ، وبتقول أي مريضة في خطر. العنبر الناقص طاقم هو بالظبط وقت التصعيد، وعمل كل حاجة لوحدك هو اللي بيخلي المريضتين ياخدوا أقل من احتياجهم."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-042",
@@ -9726,6 +9864,144 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "تأكد من معرفة الأم لعلامات الخطر ورقم التواصل"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 31-year-old woman is on a magnesium infusion for severe pre-eclampsia after delivery. The nurse notices she is drowsy, her breathing is 11 a minute, her reflexes are absent and she has passed only 20 mL of urine in three hours. The pump is running at the rate written on the chart.",
+      patientAr: "ست 31 سنة على محلول مغنيسيوم لتسمم حمل شديد بعد الولادة. الممرضة لاحظت إنها نعسانة، وتنفسها 11 في الدقيقة، ومنعكساتها غايبة، وتبولت 20 مللي بس في تلات ساعات. المضخة شغالة على المعدل المكتوب في الشارت.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "138/84 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "92/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "11/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "95% on air"
+        },
+        {
+          label: "Reflexes",
+          labelAr: "المنعكسات",
+          value: "absent"
+        },
+        {
+          label: "Urine output",
+          labelAr: "كمية البول",
+          value: "20 mL in 3 hours"
+        },
+        {
+          label: "Consciousness",
+          labelAr: "الوعي",
+          value: "drowsy"
+        },
+        {
+          label: "Infusion",
+          labelAr: "المحلول",
+          value: "running at the charted rate"
+        }
+      ],
+      reasoningEn: "Drowsiness, a breathing rate of 11, absent reflexes and a very low urine output in a woman on magnesium are the signs of too much magnesium, and the magnesium is cleared by the kidneys, which is why a falling urine output is the early warning. The response is a sequence: stop the infusion, call the doctor, support the breathing and the oxygen, check the observations closely, and give the antidote the protocol names when it is ordered, with the calcium preparation and the dose it sets. This is a safety case as much as a clinical one: the rate on the chart was followed, but the patient changed, and the monitoring that should have caught it earlier is the reflexes, the breathing and the urine output, checked at the interval the protocol sets.",
+      reasoningAr: "النعاس وتنفس 11 ومنعكسات غايبة وبول قليل جدًا في ست على مغنيسيوم هي علامات زيادة المغنيسيوم، والمغنيسيوم بيتصفى من الكلى، وعشان كده البول القليل هو التحذير البدري. الاستجابة تسلسل: وقف المحلول، ونداء الطبيب، ودعم التنفس والأكسجين، وفحص العلامات قريب، وإعطاء الترياق اللي البروتوكول بيسميه لما يتطلب، بمستحضر الكالسيوم والجرعة اللي بيحددها. دي حالة سلامة زي ما هي حالة سريرية: المعدل في الشارت اتبعت، لكن المريضة اتغيرت، والمتابعة اللي كان المفروض تمسكه أبدر هي المنعكسات والتنفس وكمية البول، بتتفحص في الفاصل اللي البروتوكول بيحدده.",
+      steps: [
+        {
+          en: "Stop the infusion at once and record the time, and stay with her, because the first action is to stop giving more of what is causing it.",
+          ar: "وقّف المحلول فورًا وسجّل الوقت، وافضل معاها، لأن أول تصرف إنك توقف إعطاء السبب."
+        },
+        {
+          en: "Call the doctor immediately and report the breathing rate, the reflexes, the urine output and the dose that was running, and record who was told and when.",
+          ar: "نادي الطبيب فورًا وبلّغ بمعدل التنفس والمنعكسات وكمية البول والجرعة اللي كانت شغالة، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Support the breathing and give the oxygen as the protocol says, and be ready to help the airway if the breathing slows further, and record it.",
+          ar: "ادعم التنفس وادي الأكسجين زي ما البروتوكول بيقول، وكون جاهز لسند المجرى الهوائي لو التنفس قل أكتر، وسجّل ده."
+        },
+        {
+          en: "Monitor and record the breathing, the reflexes, the saturation, the consciousness and the urine output at the interval the protocol sets, because these are the numbers the doctor will act on.",
+          ar: "راقب وسجّل التنفس والمنعكسات والتشبع والوعي وكمية البول في الفاصل اللي البروتوكول بيحدده، لأن دي الأرقام اللي الطبيب هيتحرك عليها."
+        },
+        {
+          en: "Give the antidote exactly as the doctor orders it, with the preparation, the dose and the route the protocol names, and record the time and the response.",
+          ar: "ادي الترياق زي ما الطبيب بيطلبه بالظبط، بالمستحضر والجرعة والطريق اللي البروتوكول بيسميهم، وسجّل الوقت والاستجابة."
+        },
+        {
+          en: "Catheterise and record the urine output hourly if the protocol calls for it, because the magnesium is cleared by the kidneys.",
+          ar: "حط قسطرة وسجّل البول كل ساعة لو البروتوكول بيطلب، لأن المغنيسيوم بيتصفى بالكلى."
+        },
+        {
+          en: "Do not restart the infusion until the doctor orders it and the reflexes and the breathing are back to the range the protocol sets, and record that.",
+          ar: "ما تشغّلش المحلول تاني لحد ما الطبيب يطلب والمنعكسات والتنفس يرجعوا للمدى اللي البروتوكول بيحدده، وسجّل ده."
+        },
+        {
+          en: "Record the whole event as a safety report as the protocol says, and explain to her and her family what happened in plain words, and record it.",
+          ar: "سجّل الحادثة كلها كتقرير سلامة زي ما البروتوكول بيقول، واشرح ليها ولأهلها اللي حصل بكلام بسيط، وسجّل ده."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Slowing the infusion instead of stopping it.",
+          ar: "تققل المحلول بدل ما توقفه."
+        },
+        {
+          en: "Giving the antidote without an order because it is an emergency.",
+          ar: "تدي الترياق بدون طلب لأنه طوارئ."
+        },
+        {
+          en: "Checking the reflexes only once a shift.",
+          ar: "تفحص المنعكسات مرة في الوردية."
+        },
+        {
+          en: "Recording the urine output without acting on it.",
+          ar: "تسجّل البول بدون تصرف عليه."
+        },
+        {
+          en: "Restarting the infusion when she wakes up a little.",
+          ar: "تشغل المحلول تاني لما تصحى شوية."
+        }
+      ],
+      escalate: [
+        {
+          en: "A breathing rate that falls further, a saturation that drops, or a loss of consciousness needs the emergency call and the resuscitation team at once.",
+          ar: "معدل تنفس بينزل أكتر، أو تشبع بينزل، أو فقدان وعي، محتاج نداء الطوارئ وفريق الإنعاش فورًا."
+        },
+        {
+          en: "A urine output below the target that does not improve needs urgent review, because the magnesium cannot be cleared.",
+          ar: "بول أقل من الهدف ومش بيتحسن محتاج مراجعة عاجلة، لأن المغنيسيوم مش بيتصفى."
+        },
+        {
+          en: "A woman who becomes confused, has a fit, or has chest pain needs immediate senior review.",
+          ar: "ست بقت متخبطة، أو جالها تشنج، أو ألم صدر، محتاجة مراجعة senior فورية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "The rate was written on the chart, so how did this happen?",
+          qAr: "المعدل مكتوب في الشارت، إزاي حصل ده؟",
+          a: "Because the dose on the chart is only safe while the kidneys are clearing it, and her urine output fell. That is why the reflexes, the breathing and the urine output are checked on a schedule: the chart does not change, the patient does.",
+          aAr: "لأن الجرعة في الشارت آمنة بس طول ما الكلى بتصفيها، وبولها قل. عشان كده المنعكسات والتنفس وكمية البول بتتفحص بجدول: الشارت مش بيتغير، المريضة بتتغير."
+        },
+        {
+          q: "Is the antidote dangerous?",
+          qAr: "الترياق خطر؟",
+          a: "It is given for exactly this situation, and it is given by the doctor's order with the preparation and the dose the protocol names, while the breathing and the heart are watched. The risk of not giving it when the magnesium is too high is greater.",
+          aAr: "بيتدي بالظبط للحالة دي، وبيتدي بطلب الطبيب بالمستحضر والجرعة اللي البروتوكول بيسميهم، والتنفس والقلب بيتراقبوا. خطر عدم إعطائه والمغنيسيوم عالي أكبر."
+        },
+        {
+          q: "Will she be told what happened?",
+          qAr: "هتتقالها اللي حصل؟",
+          a: "Yes. She and her family are told in plain words, and the event is reported as a safety report so the cause is found and fixed. Reporting is what protects the next patient, and it is not about blaming the person at the bedside.",
+          aAr: "أيوه. هي وأهلها بيتقالهم بكلام بسيط، والحادثة بتتبلغ كتقرير سلامة عشان السبب يتلاقى ويتصلح. التبليغ هو اللي بيحمي المريضة الجاية، وهو مش لوم الشخص اللي على السرير."
+        }
+      ]
+    }
   }
 ];

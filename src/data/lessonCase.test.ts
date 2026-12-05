@@ -15,7 +15,7 @@ const contentDir = join(__dirname, '..', '..', 'public', 'content');
 const LEVEL_COUNTS: Record<string, number> = {
   '05': 44, '06': 42, '07': 42, '08': 44, '09': 44, '10': 42, '11': 40, '12': 40,
 };
-const COMPLETED_LEVELS = ['05', '06', '07', '08', '09'];
+const COMPLETED_LEVELS = ['05', '06', '07', '08', '09', '10'];
 
 
 function allLessons(): Lesson[] {
