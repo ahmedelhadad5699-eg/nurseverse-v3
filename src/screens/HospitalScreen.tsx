@@ -92,7 +92,38 @@ export default function HospitalScreen({ navigation }: Props) {
           {report ? <CTA label="Run the shift again" icon="refresh" ghost onPress={start} /> : null}
         </Glass>
 
-        {run
+        {report ? (
+          <>
+            <Glass glow style={styles.card}>
+              <View style={styles.rowBetween}>
+                <Ring pct={report.overall} size={84} label="shift" />
+                <View style={{ flex: 1, marginLeft: SPACING.md }}>
+                  <Text style={styles.cardTitle}>{`Shift score ${report.overall}%`}</Text>
+                  <Text style={styles.cardSub}>{saved ? 'Recorded as competency evidence.' : 'Recording evidence…'}</Text>
+                </View>
+              </View>
+            </Glass>
+            {report.categories.map((category) => (
+              <Glass key={category.id} style={styles.card}>
+                <View style={styles.rowBetween}>
+                  <Text style={styles.cardTitle}>{category.label}</Text>
+                  <Text style={styles.pct}>{`${category.pct}%`}</Text>
+                </View>
+                <View style={styles.barTrack}>
+                  <View style={[styles.barFill, { width: `${category.pct}%` }]} />
+                </View>
+                <Text style={styles.note}>{category.note}</Text>
+              </Glass>
+            ))}
+            <Glass style={styles.card}>
+              <Text style={styles.cardTitle}>Shift debrief</Text>
+              {report.lines.map((line, index) => (
+                <Text key={index} style={styles.cardSub}>{`• ${line}`}</Text>
+              ))}
+            </Glass>
+          </>
+        ) : null}
+        {run && !report
           ? shift.patients.map((patient) => {
               const patientRun = run.runs[patient.id];
               const status = patientRun.snapshot.status;
@@ -142,37 +173,6 @@ export default function HospitalScreen({ navigation }: Props) {
           </Glass>
         ) : null}
 
-        {report ? (
-          <>
-            <Glass glow style={styles.card}>
-              <View style={styles.rowBetween}>
-                <Ring pct={report.overall} size={84} label="shift" />
-                <View style={{ flex: 1, marginLeft: SPACING.md }}>
-                  <Text style={styles.cardTitle}>{`Shift score ${report.overall}%`}</Text>
-                  <Text style={styles.cardSub}>{saved ? 'Recorded as competency evidence.' : 'Recording evidence…'}</Text>
-                </View>
-              </View>
-            </Glass>
-            {report.categories.map((category) => (
-              <Glass key={category.id} style={styles.card}>
-                <View style={styles.rowBetween}>
-                  <Text style={styles.cardTitle}>{category.label}</Text>
-                  <Text style={styles.pct}>{`${category.pct}%`}</Text>
-                </View>
-                <View style={styles.barTrack}>
-                  <View style={[styles.barFill, { width: `${category.pct}%` }]} />
-                </View>
-                <Text style={styles.note}>{category.note}</Text>
-              </Glass>
-            ))}
-            <Glass style={styles.card}>
-              <Text style={styles.cardTitle}>Shift debrief</Text>
-              {report.lines.map((line, index) => (
-                <Text key={index} style={styles.cardSub}>{`• ${line}`}</Text>
-              ))}
-            </Glass>
-          </>
-        ) : null}
       </ScrollView>
     </ScreenShell>
   );
