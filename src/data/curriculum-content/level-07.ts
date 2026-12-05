@@ -5518,7 +5518,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "علّم مرضى المنزل العقامة واستخدام المضخة وجهات الطوارئ"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 55-year-old man with a short bowel after surgery has been on intravenous nutrition through a central line for three weeks. Tonight, twenty minutes into the infusion, he has a fever of 38.6, a rigor that shakes the bed, and a pulse of 118. The dressing was last changed five days ago, the line has also been used for blood draws, and the hub was cleaned quickly before the bag was connected.",
+      patientAr: "راجل 55 سنة عنده أمعاء قصيرة بعد عملية وبياخد تغذية وريدية من خط مركزي من تلات أسابيع. الليلة، بعد عشرين دقيقة من بدء التسريب، حرارته 38.6، ورجفة بترجّ السرير، والنبض 118. الشاش اتغير من خمس أيام، والخط اتستخدم كمان لسحب دم، والوصلة اتنضفت بسرعة قبل ما الكيس يتوصل.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "38.6 C"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "96/58 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "118/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "22/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "94% on air"
+        },
+        {
+          label: "White cell count",
+          labelAr: "كريات الدم البيضاء",
+          value: "15.2 x10^9/L"
+        },
+        {
+          label: "Glucose",
+          labelAr: "السكر",
+          value: "9.8 mmol/L"
+        },
+        {
+          label: "Dressing age",
+          labelAr: "عمر الشاش",
+          value: "5 days"
+        }
+      ],
+      reasoningEn: "A central line is the most serious risk of intravenous nutrition, because it is a tube sitting in a large vein with a direct route to the bloodstream. Fever with rigors that start during the infusion is a bloodstream infection until proven otherwise, and the response is the sepsis response: stop the infusion, take cultures before antibiotics, and get the doctor now. The prevention side is what was missed here - a dressing older than the policy allows, a hub that was not scrubbed properly, and a line used for blood draws when it has a dedicated purpose.",
+      reasoningAr: "الخط المركزي هو أخطر خطر في التغذية الوريدية، لأنه أنبوب في وريد كبير وطريقه مباشر للدم. حرارة مع رجفة بتبدأ أثناء التسريب عدوى في الدم لحد ما يثبت العكس، والرد هو رد الإنتان: وقّف التسريب، وخد المزارع قبل المضاد الحيوي، وبلّغ الطبيب حالًا. جانب الوقاية هو اللي اتفوّت هنا - شاش أقدم من اللي السياسة بتسمح بيه، ووصلة ما اتنضفتش صح، وخط اتستخدم لسحب دم وله غرض مخصص.",
+      steps: [
+        {
+          en: "Stop the infusion and take a full set of observations, then escalate for suspected sepsis the way your hospital's pathway directs.",
+          ar: "وقّف التسريب وخد ملاحظات كاملة، وبعدها صعّد لاشتباه إنتان بالطريقة اللي مسار مستشفاك بيوجهها."
+        },
+        {
+          en: "Take blood cultures from the line and from a peripheral vein as ordered, before antibiotics, and record the exact time each set was taken.",
+          ar: "خد مزارع دم من الخط ومن وريد طرفي حسب الأمر، قبل المضاد الحيوي، وسجّل ساعة كل مجموعة بالظبط."
+        },
+        {
+          en: "Inspect the line site and the dressing: redness, tenderness, discharge, and how long the dressing has been in place.",
+          ar: "افحص مكان الخط والشاش: حمرة، أو ألم، أو إفرازات، وقد ايه الشاش موجود."
+        },
+        {
+          en: "Do not flush the line to 'clear it', and do not use it for anything that is not needed, because every access is another chance for contamination.",
+          ar: "ما تغسلش الخط \"تنضفه\"، وما تستخدمهوش لأي حاجة مش لازمة، لأن كل دخول فرصة تلوث تانية."
+        },
+        {
+          en: "When the line is used again, scrub the hub with the disinfectant your policy names for the full contact time - commonly about fifteen seconds - and let it dry before connecting.",
+          ar: "لما الخط يتستخدم تاني، نضّف الوصلة بالمطهر اللي سياستك بتسميه للمدة الكاملة - عادة حوالي 15 ثانية - وسيبه ينشف قبل التوصيل."
+        },
+        {
+          en: "Change the dressing on the schedule the policy sets, use an aseptic non-touch technique, and keep the line for its designated use only.",
+          ar: "غيّر الشاش في المواعيد اللي السياسة بتحددها، واستخدم تقنية معقمة بدون لمس، وخلي الخط لغرضه المخصص بس."
+        },
+        {
+          en: "Record the fever, the cultures, the escalation and the dressing history, and raise the question of whether the line is still needed at the daily review.",
+          ar: "سجّل الحرارة والمزارع والتصعيد وتاريخ الشاش، وارفع سؤال إذا كان الخط لسه محتاج في المراجعة اليومية."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Flushing the line when the fever starts, which pushes any contamination further in.",
+          ar: "تغسل الخط لما الحرارة تبدأ، فبتدفع أي تلوث لجوه أكتر."
+        },
+        {
+          en: "Taking cultures after the antibiotics have gone in, which makes them useless.",
+          ar: "تاخد المزارع بعد المضاد الحيوي، فتبقى بلا قيمة."
+        },
+        {
+          en: "Using the nutrition line for routine bloods because it is easier than a fresh needle.",
+          ar: "تستخدم خط التغذية لسحب دم روتيني لأنه أسهل من إبرة جديدة."
+        },
+        {
+          en: "Changing the dressing every day and disturbing the site instead of following the schedule.",
+          ar: "تغيّر الشاش كل يوم وتزعزع المكان بدل اتباع الجدول."
+        },
+        {
+          en: "Treating the rigor as a chill and covering him with blankets.",
+          ar: "تتعامل مع الرجفة كبرد وتغطيه ببطاطين."
+        }
+      ],
+      escalate: [
+        {
+          en: "Fever with rigors during an infusion, a systolic below 90, mottling, confusion or a rising respiratory rate is sepsis and needs the emergency response now.",
+          ar: "حرارة مع رجفة أثناء التسريب، أو انقباضي أقل من 90، أو تبقيع، أو تشوش، أو تنفس بيزيد، ده إنتان ومحتاج الرد الطارئ حالًا."
+        },
+        {
+          en: "Redness, pus or tenderness along the line track needs medical review the same shift, because a tunnel infection can seed the bloodstream.",
+          ar: "حمرة أو صديد أو ألم على مسار الخط محتاج مراجعة طبية في نفس الشيفت، لأن عدوى النفق ممكن تزرع الدم."
+        },
+        {
+          en: "Sudden breathlessness or chest pain during line handling needs emergency review for air embolism.",
+          ar: "نهجان مفاجئ أو ألم صدر أثناء التعامل مع الخط محتاج مراجعة طوارئ لانسداد هوائي."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why are the cultures taken before the antibiotics?",
+          qAr: "ليه المزارع بتتاخد قبل المضاد الحيوي؟",
+          a: "Because antibiotics reduce the bacteria in the blood and can turn a positive culture into a negative one, which leaves you treating blind. The order matters more than the minutes saved.",
+          aAr: "لأن المضاد الحيوي بيقلل البكتيريا في الدم وممكن يحوّل مزرعة موجبة لسالبة، فتفضل بتعالج في الضلمة. الترتيب أهم من الدقايق اللي تتوفر."
+        },
+        {
+          q: "Why does the hub scrub time matter when the connection looks clean?",
+          qAr: "ليه مدة تنضيف الوصلة مهمة والوصلة شكلها نضيفة؟",
+          a: "Because contamination is invisible, and the disinfectant needs its full contact time to work on the surface of the hub. A quick wipe is a gesture, not a disinfection.",
+          aAr: "لأن التلوث مش بيتشاف، والمطهر محتاج مدة تلامس كاملة يشتغل على سطح الوصلة. مسحة سريعة حركة مش تعقيم."
+        },
+        {
+          q: "What makes the line a bigger risk than a peripheral cannula?",
+          qAr: "ايه اللي بيخلي الخط أخطر من كانيولا طرفية؟",
+          a: "It sits in a large central vein for weeks, so anything that enters it reaches the circulation directly and has time to establish itself. That is why every access is treated as a procedure.",
+          aAr: "بيقع في وريد مركزي كبير لأسابيع، فأي حاجة تدخله بتوصل الدورة مباشرة وعندها وقت تثبت. عشان كده كل دخول بيتعامل كإجراء."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-025",
@@ -5618,7 +5752,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "أبلغ عن بول أقل من 0.5 مل/كغ/ساعة لمدة ساعتين"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 78-year-old woman is on day two after abdominal surgery. She weighs 60 kg. The fluid chart shows an intravenous infusion running at 83 mL an hour, but the urine output column is blank for the last eight hours, and the drain has 50 mL recorded in the same period. The nurse handing over says she is 'probably fine, she has been to the toilet'.",
+      patientAr: "سيدة 78 سنة في اليوم التاني بعد عملية بطن. وزنها 60 كيلو. كارت السوائل بيوري محلول وريدي على 83 مللي في الساعة، بس خانة البول فاضية لآخر 8 ساعات، والدرناج عليه 50 مللي في نفس الفترة. الممرضة اللي بتسلّم بتقول \"غالبًا تمام، دخلت الحمام\".",
+      vitals: [
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "60 kg"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "108/64 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "104/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.8 C"
+        },
+        {
+          label: "Urine recorded",
+          labelAr: "البول المسجل",
+          value: "none for 8 hours"
+        },
+        {
+          label: "Drain output",
+          labelAr: "تصريف الدرناج",
+          value: "50 mL in 8 hours"
+        },
+        {
+          label: "IV rate",
+          labelAr: "معدل المحلول",
+          value: "83 mL/hour"
+        },
+        {
+          label: "Minimum urine target",
+          labelAr: "أقل بول مستهدف",
+          value: "about 30 mL/hour"
+        }
+      ],
+      reasoningEn: "Fluid balance is a measurement, not a note. At 60 kg her minimum acceptable urine output is about half a millilitre per kilogram per hour, which is around 30 mL an hour, and eight hours with no recorded urine means you do not know whether she is meeting it. The chart also has to carry every route in and out - oral, intravenous, drains, nasogastric, vomit, stool - plus the insensible losses from skin and breathing, which are roughly half a millilitre per kilogram per hour in an adult. A blank column is a gap in the evidence, and the response is to measure it now, not to assume.",
+      reasoningAr: "ميزان السوائل قياس، مش ملاحظة. على 60 كيلو، أقل بول مقبول حوالي نص مللي لكل كيلو في الساعة، يعني حوالي 30 مللي في الساعة، وتمانية ساعات بدون بول مسجل معناها إنك مش عارف هي بتحقق الرقم ولا لأ. والكارت لازم يشيل كل طريق داخل وخارج - بالفم، وريدي، ودرناج، وأنبوب معدي، وترجيع، وبراز - بالإضافة للفقد غير المحسوس من الجلد والتنفس، وهو حوالي نص مللي لكل كيلو في الساعة في البالغ. خانة فاضية فراغ في الدليل، والرد إنك تقيسها دلوقتي مش تفترض.",
+      steps: [
+        {
+          en: "Go and look at the patient and the catheter or the toilet record, and get an actual volume for the last eight hours rather than accepting 'she has been to the toilet'.",
+          ar: "روح بص على المريضة والقسطرة أو سجل الحمام، وجيب حجم حقيقي لآخر 8 ساعات بدل ما تقبل \"دخلت الحمام\"."
+        },
+        {
+          en: "Measure the urine hourly, or at least every time it is passed, and write the volume with the time next to it.",
+          ar: "قيس البول كل ساعة، أو على الأقل كل مرة بيتعمل، واكتب الحجم مع الساعة جنبه."
+        },
+        {
+          en: "Complete the chart on every route: oral intake, intravenous fluids and medicines, drains, nasogastric losses, vomit and stool, and count the insensible loss in the total.",
+          ar: "كمّل الكارت على كل طريق: المدخول بالفم، والمحاليل والأدوية الوريدية، والدرناج، وفقد الأنبوب المعدي، والترجيع، والبراز، واحسب الفقد غير المحسوس في الإجمالي."
+        },
+        {
+          en: "Calculate her 24-hour balance and the cumulative balance over the admission, not just the shift, because the trend is what changes decisions.",
+          ar: "احسب ميزانها في 24 ساعة والميزان التراكمي على مدى الإقامة، مش الشيفت بس، لأن الاتجاه هو اللي بيغيّر القرارات."
+        },
+        {
+          en: "Report a urine output below half a millilitre per kilogram per hour for two hours in a row to the doctor with the numbers and the blood pressure.",
+          ar: "بلّغ الطبيب ببول أقل من نص مللي لكل كيلو في الساعة لساعتين متتاليتين بالأرقام والضغط."
+        },
+        {
+          en: "Check the drain and the wound while you are there, and note whether the abdomen is distended.",
+          ar: "اتشيك على الدرناج والجرح وانت هناك، وسجّل إذا كان البطن منتفخ."
+        },
+        {
+          en: "Hand over the numbers, not the impression, and say what is missing if the chart is still incomplete.",
+          ar: "سلّم الأرقام مش الانطباع، وقول ايه الناقص لو الكارت لسه مش كامل."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Accepting 'she has been to the toilet' as a record of urine output.",
+          ar: "تقبل \"دخلت الحمام\" كسجل لبول."
+        },
+        {
+          en: "Charting the intake only and leaving the output blank, which makes the balance meaningless.",
+          ar: "تسجل المدخول بس وتسيب المخرج فاضي، فالميزان يبقى بلا معنى."
+        },
+        {
+          en: "Writing the shift total at the end from memory.",
+          ar: "تكتب إجمالي الشيفت في الآخر من الذاكرة."
+        },
+        {
+          en: "Forgetting drains and nasogastric losses because they are small.",
+          ar: "تنسى الدرناج وفقد الأنبوب المعدي لأنهم صغيرين."
+        },
+        {
+          en: "Not acting on eight hours of missing data because the patient looks comfortable.",
+          ar: "ما تتصرفش على 8 ساعات بيانات ناقصة لأن المريضة شكلها مرتاحة."
+        }
+      ],
+      escalate: [
+        {
+          en: "Urine output below half a millilitre per kilogram per hour for two consecutive hours, or no urine at all, needs the doctor now.",
+          ar: "بول أقل من نص مللي لكل كيلو في الساعة لساعتين متتاليتين، أو مفيش بول خالص، محتاج الطبيب حالًا."
+        },
+        {
+          en: "A falling blood pressure with a rising pulse and a low urine output is the pattern of hypovolaemia or bleeding after surgery.",
+          ar: "ضغط بينزل مع نبض بيزيد وبول قليل هو نمط نقص حجم الدم أو نزيف بعد العملية."
+        },
+        {
+          en: "A weight gain of more than about a kilogram a day, or new breathlessness, means the balance is going the other way and needs review.",
+          ar: "زيادة وزن أكتر من حوالي كيلو في اليوم، أو نهجان جديد، معناه إن الميزان ماشي في الاتجاه التاني ومحتاج مراجعة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is a blank output column dangerous rather than just untidy?",
+          qAr: "ليه خانة مخرج فاضية خطر مش مجرد عدم ترتيب؟",
+          a: "Because the decision to give more fluid or less rests on it. A blank means nobody can tell whether she is making enough urine, so the next decision is made on a guess.",
+          aAr: "لأن قرار زيادة السوائل أو تقليلها بيتوقف عليها. الفاضي معناه محدش يعرف إذا كانت بتعمل بول كفاية، فالقرار الجاي بيتاخد بالتخمين."
+        },
+        {
+          q: "What is her minimum urine target and where does it come from?",
+          qAr: "أقل بول مستهدف لها ايه ومصدره ايه؟",
+          a: "About 30 mL an hour, from half a millilitre per kilogram per hour at 60 kg. It is the recognised adult threshold, and her own protocol may set it explicitly.",
+          aAr: "حوالي 30 مللي في الساعة، من نص مللي لكل كيلو في الساعة على 60 كيلو. ده الحد المعروف للبالغ، وبروتوكولها ممكن يحدده صريح."
+        },
+        {
+          q: "Why count insensible losses when nobody can measure them?",
+          qAr: "ليه نحسب الفقد غير المحسوس ومحدش يقدر يقيسه؟",
+          a: "Because they are real and roughly predictable - about half a millilitre per kilogram per hour - and leaving them out makes the balance look more positive than it is. It is an estimate that belongs in the total, labelled as one.",
+          aAr: "لأنه حقيقي وتقريبًا متوقع - حوالي نص مللي لكل كيلو في الساعة - واستبعاده بيخلي الميزان يبان موجب أكتر من الحقيقة. هو تقدير مكانه في الإجمالي، ومكتوب إنه تقدير."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-026",
@@ -5718,7 +5986,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "اطلب المساعدة عند عدم التبول 8 ساعات أو الخمول أو دم في البراز"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 70-year-old man is admitted after three days of vomiting and diarrhoea. He has not been able to keep fluids down, his mouth is dry, his urine is dark and scanty, and he is dizzy when he sits up. He takes furosemide for his blood pressure. His sodium is 152 and his urea is raised. He is drowsy but rousable.",
+      patientAr: "راجل 70 سنة اتقبل بعد تلات أيام ترجيع وإسهال. مش قادر يحتفظ بسوائل، وبقه ناشف، وبوله غامق وقليل، ودايخ لما يقعد. بياخد فوروسيميد لضغطه. الصوديوم 152 واليوريا عالية. نعسان بس بيصحى بالكلام.",
+      vitals: [
+        {
+          label: "Sodium",
+          labelAr: "الصوديوم",
+          value: "152 mmol/L"
+        },
+        {
+          label: "Urea",
+          labelAr: "اليوريا",
+          value: "raised"
+        },
+        {
+          label: "BP lying",
+          labelAr: "الضغط مستلقي",
+          value: "112/70 mmHg"
+        },
+        {
+          label: "BP sitting",
+          labelAr: "الضغط قاعد",
+          value: "94/58 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "104/min"
+        },
+        {
+          label: "Urine",
+          labelAr: "البول",
+          value: "dark and scanty"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.6 C"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "68 kg"
+        }
+      ],
+      reasoningEn: "This is dehydration with a high sodium, and the sodium tells you the water loss is greater than the salt loss - which is what vomiting and diarrhoea with poor intake do. The postural drop and the drowsiness are the signs that matter clinically, and they are more reliable than skin turgor in a 70-year-old. Replacement has to be careful: the fluid is chosen by the prescriber, the sodium is corrected slowly - a common limit is no more than about 10 mmol per litre in 24 hours - and his diuretic needs reviewing because it is still pulling fluid out while he is dry.",
+      reasoningAr: "ده جفاف مع صوديوم عالي، والصوديوم بيقولك إن فقد المية أكبر من فقد الملح - وده اللي الترجيع والإسهال مع قلة المدخول بيعملوه. نزول الضغط بالقعود والنعاس هما العلامتين المهمين سريريًا، وهما أوثق من مرونة الجلد في راجل 70 سنة. التعويض لازم يكون حذر: السائل بيختاره الطبيب، والصوديوم بيتصحح ببطء - حد شائع هو مش أكتر من حوالي 10 مللي مول في اللتر في 24 ساعة - والمدر بتاعه محتاج مراجعة لأنه لسه بيسحب سوائل وهو ناشف.",
+      steps: [
+        {
+          en: "Assess and record: postural blood pressure, pulse, mucous membranes, urine colour and volume, conscious level, and a daily weight.",
+          ar: "قيّم وسجّل: الضغط بالقعود والمستلقي، والنبض، والأغشية المخاطية، ولون البول وحجمه، ودرجة الوعي، والوزن اليومي."
+        },
+        {
+          en: "Report the sodium of 152, the postural drop and the drowsiness to the doctor, and ask for the fluid prescription and the rate of correction in writing.",
+          ar: "بلّغ الطبيب بصوديوم 152 ونزول الضغط والنعاس، واطلب وصفة السوائل وسرعة التصحيح مكتوبة."
+        },
+        {
+          en: "Ask about the furosemide specifically, because a diuretic in a dehydrated patient keeps the deficit open.",
+          ar: "اسأل عن الفوروسيميد بالتحديد، لأن مدر في مريض جففان بيسيب النقص مفتوح."
+        },
+        {
+          en: "Give the prescribed fluid at the prescribed rate, and recheck the observations and the sodium at the intervals the plan sets rather than at the end of the shift.",
+          ar: "ادي السائل المكتوب بالمعدل المكتوب، وأعد قياس الملاحظات والصوديوم في المواعيد اللي الخطة بتحددها مش آخر الشيفت."
+        },
+        {
+          en: "If he can drink, use an oral rehydration solution in small frequent sips rather than large volumes of plain water, which can worsen the sodium.",
+          ar: "لو يقدر يشرب، استخدم محلول معالجة الجفاف رشفات صغيرة متكررة بدل كميات كبيرة من مية عادية، لأنها ممكن تزوّد الصوديوم."
+        },
+        {
+          en: "Check swallowing before oral fluids, protect his mouth with mouth care, and monitor the urine output hourly.",
+          ar: "اتشيك على البلع قبل السوائل بالفم، واعتنِ بفمه، وراقب البول كل ساعة."
+        },
+        {
+          en: "Record the intake, the output and the weight, and hand over the sodium trend so the correction is not repeated too fast by the next shift.",
+          ar: "سجّل المدخول والمخرج والوزن، وسلّم اتجاه الصوديوم عشان الوردية الجاية ما تعيدش التصحيح بسرعة زيادة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving large volumes of plain water by mouth to a hypernatraemic patient.",
+          ar: "تدي كميات كبيرة مية عادية بالفم لمريض صوديومه عالي."
+        },
+        {
+          en: "Correcting the sodium quickly because the number looks alarming.",
+          ar: "تصحح الصوديوم بسرعة لأن الرقم مرعب."
+        },
+        {
+          en: "Leaving the diuretic running while he is clinically dry.",
+          ar: "تسيب المدر شغال وهو ناشف سريريًا."
+        },
+        {
+          en: "Relying on skin turgor alone in an older patient.",
+          ar: "تعتمد على مرونة الجلد لوحدها في مريض كبير."
+        },
+        {
+          en: "Not checking swallowing before encouraging oral fluids.",
+          ar: "ما تتشيكش على البلع قبل ما تشجعه يشرب بالفم."
+        }
+      ],
+      escalate: [
+        {
+          en: "A sodium above 155, a rapid change in sodium, seizures or a falling level of consciousness need urgent medical review.",
+          ar: "صوديوم فوق 155، أو تغير سريع في الصوديوم، أو تشنجات، أو نزول درجة الوعي محتاج مراجعة طبية عاجلة."
+        },
+        {
+          en: "A systolic below 90, mottled skin or a urine output that stops needs the resuscitation pathway now.",
+          ar: "انقباضي أقل من 90، أو تبقيع في الجلد، أو بول وقف محتاج مسار الإنعاش حالًا."
+        },
+        {
+          en: "Vomiting that stops him keeping anything down, or a distended abdomen, means oral replacement is not working and the plan needs the team.",
+          ar: "ترجيع بيمنعه يحتفظ بأي حاجة، أو بطن منتفخة، معناه التعويض بالفم مش شغال والخطة محتاجة الفريق."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What does the sodium of 152 tell you that the dry mouth does not?",
+          qAr: "الصوديوم 152 بيقولك ايه مش بيقوله الفم الناشف؟",
+          a: "It says the loss is water more than salt, which points to the type of fluid to replace. A dry mouth tells you he is dry; the sodium tells you what he is dry of.",
+          aAr: "بيقول إن الفقد مية أكتر من ملح، وده بيوجه نوع السائل اللي يتعوّض. الفم الناشف بيقولك إنه ناشف؛ الصوديوم بيقولك ناشف من ايه."
+        },
+        {
+          q: "Why correct the sodium slowly?",
+          qAr: "ليه نصصحح الصوديوم ببطء؟",
+          a: "Because the brain adapts to the level it has been living at, and moving it quickly can cause swelling and serious neurological injury. The correction rate is a medical decision with a written limit.",
+          aAr: "لأن المخ بيتأقلم على المستوى اللي عايش عليه، وتحريكه بسرعة ممكن يعمل ورم وإصابة عصبية خطيرة. سرعة التصحيح قرار طبي بحد مكتوب."
+        },
+        {
+          q: "Why does the diuretic matter so much here?",
+          qAr: "ليه المدر مهم للدرجة دي هنا؟",
+          a: "Because it keeps removing fluid from a patient who is already short, so the deficit will not close while it continues. Reviewing it is part of the treatment, not an optional extra.",
+          aAr: "لأنه بيفضل يشيل سوائل من مريض ناقص أصلًا، فالنقص مش هيتقفل وهو شغال. مراجعته جزء من العلاج مش زيادة اختيارية."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-027",
@@ -5818,7 +6220,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "احمِ الجلد المتورم"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 66-year-old woman with heart failure and kidney disease is admitted breathless. She has gained 4 kg in five days, has crackles to the middle of both lungs, a raised neck vein, and swollen legs. She is on a litre of intravenous fluid a day that was started on admission, plus her oral intake. Her saturation is 90% on air and her respiratory rate is 26.",
+      patientAr: "سيدة 66 سنة عندها فشل قلب ومرض كلى اتقبلت بنهجان. زادت 4 كيلو في خمس أيام، وعندها خرخرة لحد نص الرئتين، ووريد رقبة عالي، ورجلين وارمين. بتاخد لتر محلول وريدي في اليوم بدأ عند القبول، بالإضافة لمدخولها بالفم. تشبعها 90% على الهوا ومعدل تنفسها 26.",
+      vitals: [
+        {
+          label: "Weight gain",
+          labelAr: "زيادة الوزن",
+          value: "4 kg in 5 days"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "90% on air"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "26/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "148/88 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "104/min"
+        },
+        {
+          label: "Lungs",
+          labelAr: "الرئتين",
+          value: "crackles to mid-zones"
+        },
+        {
+          label: "IV fluid",
+          labelAr: "المحلول الوريدي",
+          value: "1 litre a day"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.7 C"
+        }
+      ],
+      reasoningEn: "Four kilograms in five days is not fat, it is fluid, and crackles to the mid-zones with a raised neck vein and a saturation of 90 per cent means some of it is in her lungs. The intravenous litre that was started on admission is now part of the problem, because nobody has asked whether she still needs it. Fluid overload is treated by stopping what is going in, sitting her up, giving oxygen to her target range, and diuresis as prescribed, with the electrolytes and the kidney function watched because she has kidney disease too.",
+      reasoningAr: "أربع كيلو في خمس أيام مش دهون، دي سوائل، والخرخرة لحد نص الرئتين مع وريد رقبة عالي وتشبع 90 في المية معناه إن جزء منها في رئتها. اللتر الوريدي اللي بدأ عند القبول بقى جزء من المشكلة، لأن محدش سأل إذا كانت لسه محتاجاه. فرط السوائل بيتعالج بوقف اللي داخل، ورفعها للجلوس، وأكسجين لمداها المستهدف، وإدرار بول حسب الأمر، مع مراقبة الأملاح ووظايف الكلى لأنها عندها مرض كلى كمان.",
+      steps: [
+        {
+          en: "Assess and record: saturation, respiratory rate, how many pillows she needs, crackles, neck vein, oedema, and a daily weight on the same scale.",
+          ar: "قيّم وسجّل: التشبع، ومعدل التنفس، وكام مخدة محتاجة، والخرخرة، ووريد الرقبة، والورم، والوزن اليومي على نفس الميزان."
+        },
+        {
+          en: "Sit her up, give oxygen to the target range her condition calls for, and stay with her until the saturation is in range.",
+          ar: "قعّدها، وادي أكسجين للمدى المستهدف اللي حالتها بتطلبه، واقعد معاها لحد ما التشبع يبقى في المدى."
+        },
+        {
+          en: "Report the weight gain, the crackles and the saturation to the doctor now, and ask directly whether the intravenous fluid is still needed.",
+          ar: "بلّغ الطبيب بزيادة الوزن والخرخرة والتشبع حالًا، واسأل مباشرة إذا كان المحلول الوريدي لسه محتاج."
+        },
+        {
+          en: "Follow the fluid restriction exactly as written, and if there is no written restriction, ask for one rather than inventing a number.",
+          ar: "اتبع تقييد السوائل زي ما هو مكتوب بالظبط، ولو مفيش تقييد مكتوب، اطلب واحد بدل ما تخترع رقم."
+        },
+        {
+          en: "Give the diuretic as prescribed and monitor the response: urine output hourly, weight daily, potassium, sodium and kidney function.",
+          ar: "ادي المدر حسب الأمر وراقب الاستجابة: البول كل ساعة، والوزن يوميًا، والبوتاسيوم والصوديوم ووظايف الكلى."
+        },
+        {
+          en: "Measure her intake and output strictly, including the intravenous fluid, the oral fluids, and the water she takes with medicines.",
+          ar: "قيس المدخول والمخرج بدقة، بما فيه المحلول الوريدي، والسوائل بالفم، والمية اللي بتاخدها مع الأدوية."
+        },
+        {
+          en: "Record the plan and hand over the fluid status, because the next shift is the one that will see whether the diuresis worked.",
+          ar: "سجّل الخطة وسلّم حالة السوائل، لأن الوردية الجاية هي اللي هتشوف إذا كان الإدرار اشتغل."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Continuing the intravenous fluid because it was prescribed on admission and nobody has re-reviewed it.",
+          ar: "تكمّل المحلول الوريدي لأنه اتكتب عند القبول ومحدش راجعه."
+        },
+        {
+          en: "Restricting her fluids to a number you chose yourself.",
+          ar: "تقيّد سوائلها برقم اخترته بنفسك."
+        },
+        {
+          en: "Not weighing her, so the diuresis cannot be judged.",
+          ar: "ما توزنهاش، فالإدرار ما يتقيمش."
+        },
+        {
+          en: "Giving the diuretic and ignoring the potassium and the kidney function.",
+          ar: "تدي المدر وتتجاهل البوتاسيوم ووظايف الكلى."
+        },
+        {
+          en: "Leaving her lying flat because she is tired.",
+          ar: "تسيبها مستلقية لأنها تعبانة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A falling saturation, a rising respiratory rate, pink frothy sputum or an inability to speak in full sentences means pulmonary oedema and needs the emergency team now.",
+          ar: "تشبع بينزل، أو تنفس بيزيد، أو بلغم رغوي وردي، أو مش قادرة تكمل جملة، معناه وذمة رئوية ومحتاجة فريق الطوارئ حالًا."
+        },
+        {
+          en: "A falling blood pressure or a urine output that drops with a rising potassium during diuresis needs the prescriber the same shift.",
+          ar: "ضغط بينزل أو بول بيقل مع بوتاسيوم بيزيد أثناء الإدرار محتاج الطبيب في نفس الشيفت."
+        },
+        {
+          en: "New confusion or a sodium that is falling fast during treatment needs review before the next diuretic dose.",
+          ar: "تشوش جديد أو صوديوم بينزل بسرعة أثناء العلاج محتاج مراجعة قبل جرعة المدر الجاية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "How do you know the 4 kg is fluid and not fat?",
+          qAr: "إزاي تعرف إن الـ 4 كيلو سوائل مش دهون؟",
+          a: "Because of the time scale and the signs: 4 kg in five days is far faster than fat can be gained, and the crackles, the raised neck vein and the oedema are the physical signs of fluid. The weight confirms what the examination found.",
+          aAr: "بسبب المدة والعلامات: 4 كيلو في خمس أيام أسرع بكتير من إن دهون تتكون، والخرخرة ووريد الرقبة العالي والورم علامات مادية للسوائل. الوزن بيأكد اللي الفحص لقاه."
+        },
+        {
+          q: "Why question the intravenous fluid that was started on admission?",
+          qAr: "ليه تسأل في المحلول الوريدي اللي بدأ عند القبول؟",
+          a: "Because a prescription written for the patient she was on admission may not fit the patient she is now. Fluid that was right when she was dry becomes part of the problem when she is overloaded, and it needs re-deciding rather than continuing by default.",
+          aAr: "لأن وصفة مكتوبة للمريضة اللي كانت عند القبول ممكن ما تناسبش المريضة اللي هي عليها دلوقتي. السوائل اللي كانت صح وهي ناشفة بقت جزء من المشكلة وهي محملة، ومحتاجة قرار جديد مش استمرار تلقائي."
+        },
+        {
+          q: "Why does the potassium matter more in her than in a patient with healthy kidneys?",
+          qAr: "ليه البوتاسيوم مهم فيها أكتر من مريض كلاها سليمة؟",
+          a: "Because her kidneys clear potassium less well, and a diuretic can move it in either direction. The level is checked during treatment rather than assumed to be stable.",
+          aAr: "لأن كلاها بتخلص البوتاسيوم أقل، والمدر ممكن يحركه في أي اتجاه. المستوى بيتقاس أثناء العلاج مش بيتفترض إنه ثابت."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-028",
