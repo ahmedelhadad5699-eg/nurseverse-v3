@@ -103,7 +103,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "علّم بدائل غذائية عملية تناسب ثقافة المريض"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 58-year-old man is on day two after a stroke. He cannot swallow safely, so he has a nasogastric tube and the dietitian has written a plan: 1800 kcal and 70 g of protein a day through the tube. He weighs 70 kg and is 172 cm tall. His wife asks why he cannot just have soup, and whether fat in the feed is bad for him.",
+      patientAr: "راجل 58 سنة في اليوم التاني بعد جلطة. مش قادر يبلع بأمان، فعنده أنبوب أنف معدي والأخصائي كتب خطة: 1800 كالوري و70 جرام بروتين في اليوم عن طريق الأنبوب. وزنه 70 كيلو وطوله 172. مراته بتسأل ليه ما ياخدش شوربة وخلاص، وهل الدهون في المحلول وحشة له.",
+      vitals: [
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "70 kg"
+        },
+        {
+          label: "Height",
+          labelAr: "الطول",
+          value: "172 cm"
+        },
+        {
+          label: "BMI",
+          labelAr: "مؤشر كتلة الجسم",
+          value: "23.7"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "148/82 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "82/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Feed plan",
+          labelAr: "خطة التغذية",
+          value: "1800 kcal, 70 g protein/day"
+        }
+      ],
+      reasoningEn: "Fat gives about 9 kcal per gram and carbohydrate and protein about 4, so the feed's energy comes mostly from fat and carbohydrate while the protein is there for building and repair. For a stable adult the recognised planning range is roughly 25 to 30 kcal per kilogram a day and 1.0 to 1.2 g of protein per kilogram, which for him is about 1750 to 2100 kcal and 70 to 84 g - the dietitian's plan sits inside that. His albumin of 32 is not the reason to feed him and not a measure of his nutrition: albumin falls with inflammation and illness, so it cannot tell you whether he is malnourished.",
+      reasoningAr: "الدهون بتدي حوالي 9 كالوري للجرام والكارب والبروتين حوالي 4، فطاقة المحلول أغلبها من الدهون والكارب، والبروتين موجود للبناء والإصلاح. للبالغ المستقر المدى المعروف للتخطيط حوالي 25 لـ 30 كالوري لكل كيلو في اليوم و1.0 لـ 1.2 جرام بروتين لكل كيلو، يعني له حوالي 1750 لـ 2100 كالوري و70 لـ 84 جرام - وخطة الأخصائي جوه المدى ده. ألبومينه 32 مش سبب تغذيته ومش مقياس لحالته التغذوية: الألبومين بينزل مع الالتهاب والمرض، فمش بيقدر يقول إذا كان سوء تغذية ولا لأ.",
+      steps: [
+        {
+          en: "Confirm the tube is where it should be before you use it, using the method your policy names - aspirate pH and X-ray confirmation for a newly placed tube - and mark the tube at the nostril so a shift in position is visible.",
+          ar: "اتأكد إن الأنبوب في مكانه قبل ما تستخدمه، بالطريقة اللي سياستك بتسميها - درجة حموضة الشفط وتأكيد بالأشعة للأنبوب الجديد - وعلّم الأنبوب عند المنخر عشان أي حركة تبان."
+        },
+        {
+          en: "Raise the head of the bed to 30 to 45 degrees for the feed and keep it there during it and for about half an hour after, because aspiration is the complication that matters most.",
+          ar: "ارفع راس السرير 30 لـ 45 درجة للتغذية وخليها كده أثناءها ونص ساعة بعدها، لأن الشفط هو أخطر مضاعفة."
+        },
+        {
+          en: "Check the feed itself against the plan: the right product, the rate, the volume, the expiry date and how long an opened container may hang, which is usually no more than a few hours.",
+          ar: "راجع المحلول نفسه على الخطة: المنتج الصح، والمعدل، والحجم، وتاريخ الانتهاء، وقد ايه ممكن الم container المفتوح يفضل معلق، وده عادة مش أكتر من كام ساعة."
+        },
+        {
+          en: "Build up to the target rate as the plan says rather than going straight to full volume, and check gastric residual at the interval your unit policy sets.",
+          ar: "وصّل للمعدل المستهدف زي ما الخطة بتقول بدل ما تبدأ بالحجم الكامل، واتشيك على الباقي في المعدة بالميعاد اللي سياسة القسم بتحدده."
+        },
+        {
+          en: "Monitor what the feed can disturb: capillary glucose, sodium and potassium, fluid balance, daily weight, and bowel habit, and report the numbers rather than the impression.",
+          ar: "راقب اللي المحلول ممكن يلخبطه: سكر الدم، والصوديوم والبوتاسيوم، وميزان السوائل، والوزن اليومي، وطبيعة الأمعاء، وبلّغ بالأرقام مش بالإحساس."
+        },
+        {
+          en: "Answer the family in plain words: this feed is complete nutrition for now, fat is part of it and not a mistake, and soup alone cannot give him the protein and energy his brain and muscles need to recover.",
+          ar: "جاوب الأهل بكلام بسيط: المحلول ده تغذية كاملة دلوقتي، والدهون جزء منه مش غلطة، والشوربة لوحدها مش هتديه البروتين والطاقة اللي مخه وعضلاته محتاجينهم عشان يرجع."
+        },
+        {
+          en: "Record the intake, the tolerance and the weight, and hand over the plan so the next shift feeds him the same way.",
+          ar: "سجّل المدخول والتحمل والوزن، وسلّم الخطة عشان الوردية الجاية تغذيه بنفس الطريقة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Using the albumin level as proof that he is or is not malnourished.",
+          ar: "تستخدم الألبومين كدليل إنه عنده سوء تغذية أو لأ."
+        },
+        {
+          en: "Giving soup or water through the tube instead of the prescribed feed because the family asked.",
+          ar: "تدي شوربة أو مية من الأنبوب بدل المحلول الموصوف لأن الأهل طلبوا."
+        },
+        {
+          en: "Starting at the full target rate on the first day in a patient who has eaten little.",
+          ar: "تبدأ بالمعدل الكامل من أول يوم لمريض كان بياكل قليل."
+        },
+        {
+          en: "Leaving the bed flat during the feed, or feeding and then lying him flat for a nap.",
+          ar: "تسيب السرير مسطح أثناء التغذية، أو تغذيه وبعدها تنيمه على ضهره."
+        },
+        {
+          en: "Hanging the same container for a whole shift.",
+          ar: "تعلّق نفس الـ container وردية كاملة."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any sign of aspiration - coughing during the feed, a new wheeze, a falling saturation, or a fever - needs the feed stopped and the doctor told now.",
+          ar: "أي علامة شفط - كحة أثناء التغذية، أو صفير جديد، أو تشبع بينزل، أو حرارة - محتاجة وقف المحلول وإبلاغ الطبيب حالًا."
+        },
+        {
+          en: "A patient at risk of refeeding - very low intake for more than five days, low BMI, alcohol misuse - needs phosphate, potassium and magnesium checked and replaced as ordered before the feed is built up.",
+          ar: "مريض في خطر إعادة التغذية - مدخول قليل جدًا أكتر من خمس أيام، أو BMI واطي، أو إدمان كحول - محتاج فوسفات وبوتاسيوم وماغنيسيوم يتقاسوا ويتعوّضوا حسب الأمر قبل زيادة المحلول."
+        },
+        {
+          en: "A tube that has moved, a blocked tube, or vomiting with a distended abdomen means the feed stops and the position is re-checked before anything else goes in.",
+          ar: "أنبوب اتحرك، أو اتسد، أو ترجيع مع بطن منتفخة معناه وقف التغذية وإعادة التأكد من المكان قبل أي حاجة تانية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is fat not the thing to cut from his feed?",
+          qAr: "ليه الدهون مش الحاجة اللي تتشال من محلوله؟",
+          a: "Because it is the densest energy source at about 9 kcal per gram, and he needs energy to recover. Cutting fat from a fixed volume means cutting total energy, and in a tube feed the volume is limited.",
+          aAr: "لأنها أكثف مصدر طاقة بحوالي 9 كالوري للجرام، وهو محتاج طاقة عشان يرجع. شيل الدهون من حجم ثابت معناه شيل طاقة كلية، وفي التغذية بالأنبوب الحجم محدود."
+        },
+        {
+          q: "What does the albumin tell you and what does it not?",
+          qAr: "الألبومين بيقولك ايه ومش بيقولك ايه؟",
+          a: "It reflects inflammation and illness, so a low value is common in a sick patient whatever they eat. It does not diagnose malnutrition and it does not measure whether the feed is working.",
+          aAr: "بيعكس الالتهاب والمرض، فالقيمة الواطية شائعة في المريض التعبان مهما أكل. مش بيشخص سوء التغذية ومش بيقيس إذا كان المحلول بيفيد."
+        },
+        {
+          q: "Why does the head of the bed matter so much here?",
+          qAr: "ليه راس السرير مهمة للدرجة دي هنا؟",
+          a: "Because he cannot protect his own airway after a stroke, so anything that comes back up goes into his lungs. The angle is the single cheapest thing that reduces that risk.",
+          aAr: "لأنه مش قادر يحمي مجرى هواه بعد الجلطة، فأي حاجة ترجع لفوق بتروح لرئته. الزاوية هي أرخص حاجة بتقلل الخطر ده."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-002",
@@ -203,7 +337,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "قد تتداخل المكملات مع الأدوية لذا اسأل عنها"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 45-year-old man is admitted with confusion and poor mobility. He drinks heavily and for months has eaten mostly bread. His gums bleed when he brushes his teeth, he has small red spots around the hair follicles on his legs, and bruises on his arms that he cannot explain. He has not eaten properly for a week. His weight is 62 kg and he is 180 cm tall.",
+      patientAr: "راجل 45 سنة اتقبل بتشوش وضعف في الحركة. بيشرب كحول بغزارة ومن شهور أكله أغلبها عيش. لثته بتنزف لما يغسل سنانه، وعنده نقط حمرا صغيرة حوالين بصيلات الشعر في رجليه، وكدمات في دراعاته مش عارف سببها. مش بياكل كويس من اسبوع. وزنه 62 كيلو وطوله 180.",
+      vitals: [
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "62 kg"
+        },
+        {
+          label: "Height",
+          labelAr: "الطول",
+          value: "180 cm"
+        },
+        {
+          label: "BMI",
+          labelAr: "مؤشر كتلة الجسم",
+          value: "19.1"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "132/78 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.9 C"
+        },
+        {
+          label: "INR",
+          labelAr: "تحليل السيولة",
+          value: "1.6"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "108 g/L"
+        }
+      ],
+      reasoningEn: "The signs fit together as deficiencies, not as one disease. Bleeding gums, spots around the hair follicles and easy bruising with a diet of bread and alcohol is the pattern of vitamin C deficiency, because vitamin C is needed to make collagen and collagen is what holds skin, gums and vessel walls together. Alcohol plus weeks of poor intake also puts him at risk of thiamine deficiency, and thiamine comes before any glucose, because a glucose load first can precipitate Wernicke encephalopathy. The bruising is not automatically a clotting problem, and the answer is a proper history plus prescribed replacement, not a multivitamin tablet from the trolley.",
+      reasoningAr: "العلامات بتتجمع كأعراض نقص، مش كمرض واحد. لثة بتنزف، ونقط حوالين بصيلات الشعر، وكدمات سهلة مع أكل عيش وكحول هو نمط نقص فيتامين سي، لأن فيتامين سي محتاج لتصنيع الكولاجين والكولاجين هو اللي ماسك الجلد واللثة وجدر الأوعية. الكحول مع أسابيع مدخول ضعيف بيحطه كمان في خطر نقص الثيامين، والثيامين بييجي قبل أي جلوكوز، لأن تحميل الجلوكوز الأول ممكن يفتح اعتلال دماغي فيرنيكي. الكدمات مش بالضرورة مشكلة تجلط، والإجابة تاريخ سليم وتعويض موصوف، مش قرص فيتامينات من الترولي.",
+      steps: [
+        {
+          en: "Take a real diet history: what he ate yesterday and in the last week, how much alcohol and for how long, and whether he eats any fruit or vegetables at all.",
+          ar: "خد تاريخ تغذية حقيقي: أكل ايه امبارح وفي آخر اسبوع، وقد ايه كحول ومن امتى، وهل بياكل فاكهة أو خضار أصلًا."
+        },
+        {
+          en: "Examine and record the pattern: gums, teeth, skin including the legs and the hair follicles, bruising, and any sign of poor wound healing.",
+          ar: "افحص وسجّل النمط: اللثة، والسنان، والجلد بما فيه الرجلين وبصيلات الشعر، والكدمات، وأي علامة على بطء التئام."
+        },
+        {
+          en: "Check what the bleeding could also be: full blood count, platelets, clotting and liver tests, so the deficiency is not assumed to be the whole story.",
+          ar: "اتشيك على اللي ممكن يعمل النزيف كمان: صورة دم كاملة، والصفايح، وتحاليل التجلط والكبد، عشان ما تفترضش إن النقص هو الحكاية كلها."
+        },
+        {
+          en: "Give thiamine before any glucose-containing fluid, as your policy directs, for any malnourished patient with alcohol use.",
+          ar: "ادي الثيامين قبل أي محلول فيه جلوكوز، زي ما سياستك بتوجه، لأي مريض سوء تغذية مع كحول."
+        },
+        {
+          en: "Give the replacement the prescriber orders at the therapeutic dose, and do not substitute a general multivitamin for a deficiency that needs treating.",
+          ar: "ادي التعويض اللي الطبيب كتبه بالجرعة العلاجية، وما تبدلش فيتامينات عامة بنقص محتاج علاج."
+        },
+        {
+          en: "Refer to the dietitian for a food plan built from what he can actually buy and prepare, and include the alcohol service in the plan because the diet will not hold while the drinking continues.",
+          ar: "حوّل للأخصائي لخطة أكل مبنية على اللي يقدر يشتريه ويحضره فعلًا، وضمّن خدمة الكحول في الخطة لأن الأكل مش هيثبت والشراب مستمر."
+        },
+        {
+          en: "Record the signs, the prescription, the response and the follow-up, and hand over the deficiency by name so it is not lost as 'bruising'.",
+          ar: "سجّل العلامات، والوصفة، والاستجابة، والمتابعة، وسلّم النقص باسمه عشان ما يضيعش تحت اسم \"كدمات\"."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving a glucose drink or glucose fluids before thiamine in a malnourished patient with alcohol use.",
+          ar: "تدي مشروب جلوكوز أو محاليل جلوكوز قبل الثيامين لمريض سوء تغذية مع كحول."
+        },
+        {
+          en: "Deciding the bruising is a clotting disorder and giving vitamin K without checking the clotting tests.",
+          ar: "تقرر إن الكدمات مشكلة تجلط وتدي فيتامين ك بدون مراجعة تحاليل التجلط."
+        },
+        {
+          en: "Treating a real deficiency with one ordinary multivitamin tablet a day.",
+          ar: "تعالج نقص حقيقي بقرص فيتامينات عام واحد في اليوم."
+        },
+        {
+          en: "Skipping the alcohol history because it feels intrusive.",
+          ar: "تتخطى تاريخ الكحول لأنه حاسس إنه تدخل في الخصوصية."
+        },
+        {
+          en: "Writing 'bruising, cause unknown' and moving on, so the pattern is never named.",
+          ar: "تكتب \"كدمات، السبب غير معروف\" وتكمل، فالنمط ما يتسماش أبدًا."
+        }
+      ],
+      escalate: [
+        {
+          en: "Confusion with unsteady walking or abnormal eye movements in a malnourished patient with alcohol use is suspected Wernicke encephalopathy and needs thiamine immediately, as an emergency.",
+          ar: "تشوش مع مشية متعثرة أو حركة عين غير طبيعية في مريض سوء تغذية مع كحول هو اشتباه اعتلال فيرنيكي ومحتاج ثيامين فورًا، كطارئ."
+        },
+        {
+          en: "Active bleeding - a nosebleed that will not stop, blood in the stool, or a rapidly spreading bruise - needs urgent bloods and medical review.",
+          ar: "نزيف نشط - رعاف مش بيقف، أو دم في البراز، أو كدمة بتتوسع بسرعة - محتاج تحاليل ومراجعة طبية عاجلة."
+        },
+        {
+          en: "Breathlessness or a falling haemoglobin with a fast pulse needs the doctor, because the anaemia may not be only dietary.",
+          ar: "نهجان أو هيموجلوبين بينزل مع نبض سريع محتاج الطبيب، لأن الأنيميا ممكن ما تكونش غذائية بس."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why do the gum and skin signs belong to the same deficiency?",
+          qAr: "ليه علامات اللثة والجلد بتنتمي لنفس النقص؟",
+          a: "Because vitamin C is needed for collagen, and collagen is in the gums, the skin and the walls of small vessels. When it fails you see bleeding gums, spots around the follicles and easy bruising together, not one at a time.",
+          aAr: "لأن فيتامين سي محتاج للكولاجين، والكولاجين في اللثة والجلد وجدر الأوعية الصغيرة. لما يفشل بتشوف نزيف لثة ونقط حوالين البصيلات وكدمات مع بعض، مش واحدة واحدة."
+        },
+        {
+          q: "Why does thiamine come before glucose?",
+          qAr: "ليه الثيامين قبل الجلوكوز؟",
+          a: "Because glucose use burns through the little thiamine he has left, and in a depleted patient that can trigger Wernicke encephalopathy. Thiamine first costs nothing and prevents an injury that may not be reversible.",
+          aAr: "لأن استخدام الجلوكوز بيستهلك القليل الفاضل من الثيامين، وفي مريض مستنفد ده ممكن يفتح اعتلال فيرنيكي. الثيامين الأول مش بيكلف حاجة وبيمنع إصابة ممكن ما ترجعش."
+        },
+        {
+          q: "Why is the alcohol history part of the nutrition assessment?",
+          qAr: "ليه تاريخ الكحول جزء من تقييم التغذية؟",
+          a: "Because alcohol replaces food, damages absorption and adds its own deficiencies and risks. A diet plan that ignores it is a plan that will fail in a fortnight.",
+          aAr: "لأن الكحول بياخد مكان الأكل، وبيضر الامتصاص، وبيضيف نقص ومخاطر خاصة بيه. خطة أكل بتتجاهله خطة هتفشل بعد اسبوعين."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-003",
@@ -303,7 +571,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "بلّغ النتائج عالية الخطورة للفريق بأسلوب SBAR"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 71-year-old woman is admitted with a fractured hip after a fall. She lives alone and says she has not felt like eating for a while. Her weight today is 48 kg and her height is 160 cm. She has lost about 4 kg in the last three months without trying, and she says she has eaten almost nothing for the last five days because of pain. The ward is busy and the admission paperwork is half done.",
+      patientAr: "سيدة 71 سنة اتقبلت بكسر في الحوض بعد وقعة. عايشة لوحدها وبتقول نفسها مسدودة عن الأكل من فترة. وزنها النهاردة 48 كيلو وطولها 160. نزلت حوالي 4 كيلو في آخر تلات شهور بدون ما تحاول، وبتقول مأكلتش تقريبًا حاجة في آخر خمس أيام بسبب الوجع. القسم مزنوق وورق القبول نصه مكمل.",
+      vitals: [
+        {
+          label: "Weight today",
+          labelAr: "الوزن النهاردة",
+          value: "48 kg"
+        },
+        {
+          label: "Height",
+          labelAr: "الطول",
+          value: "160 cm"
+        },
+        {
+          label: "BMI",
+          labelAr: "مؤشر كتلة الجسم",
+          value: "18.8"
+        },
+        {
+          label: "Unplanned loss",
+          labelAr: "النزول غير المقصود",
+          value: "4 kg in 3 months (about 8%)"
+        },
+        {
+          label: "Intake",
+          labelAr: "المدخول",
+          value: "almost none for 5 days"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "126/74 mmHg"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "Pain score",
+          labelAr: "درجة الألم",
+          value: "7/10"
+        }
+      ],
+      reasoningEn: "Nutrition screening is a score you can hand over, not an impression you keep. On the MUST screen she scores 2 for a BMI under 18.5, 1 for unplanned loss between 5 and 10 per cent, and 2 because she has eaten almost nothing for more than five days while acutely ill - 5 in total, which is high risk and triggers a dietitian referral, a food chart and re-screening. Undernutrition is not a cosmetic finding in a fractured hip: it slows healing, raises infection and pressure injury risk, and lengthens the stay. The busy ward is exactly the condition that makes a scored screen worth more than a note that says 'poor appetite'.",
+      reasoningAr: "مسح التغذية درجة تسلمها بإيدك، مش انطباع تحتفظ بيه. على مقياس MUST بتاخد 2 لأن BMI أقل من 18.5، و1 للنزول غير المقصود بين 5 و10 في المية، و2 لأنها مأكلتش تقريبًا حاجة أكتر من خمس أيام وهي مريضة حادة - المجموع 5، وده خطر عالي وبيستدعي تحويل للأخصائي وكارت أكل وإعادة مسح. سوء التغذية مش حاجة شكلية في كسر حوض: بيبطأ الالتئام، وبيزود خطر العدوى وقرح الفراش، وبيطوّل الإقامة. القسم المزنوق هو بالظبط الشرط اللي بيخلي المسح المحسوب أغلى من ملاحظة \"نفسها مسدودة\".",
+      steps: [
+        {
+          en: "Weigh her on the ward scale and measure her height rather than accepting a reported figure, then calculate the BMI from those two numbers.",
+          ar: "وزّنها على ميزان القسم واقيس طولها بدل ما تقبل رقم محكي، واحسب مؤشر كتلة الجسم من الرقمين."
+        },
+        {
+          en: "Ask about unplanned loss in a defined period: how much, over how many months, and whether her clothes or belt feel looser.",
+          ar: "اسألها عن النزول غير المقصود في فترة محددة: قد ايه، في كام شهر، وهل هدومها بقت واسعة."
+        },
+        {
+          en: "Ask about intake in the last week, and whether pain, swallowing, teeth, nausea or money is the reason she is not eating.",
+          ar: "اسألها عن مدخول آخر اسبوع، وهل الوجع أو البلع أو السنان أو الغثيان أو الفلوس هي سبب إنها مش بتاكل."
+        },
+        {
+          en: "Score the screen, record the number and the reason for each point, and hand it over in the shift report rather than leaving it in a form nobody reads.",
+          ar: "احسب المسح، وسجّل الرقم وسبب كل نقطة، وسلّمه في تسليم الوردية بدل ما تسيبه في ورقة محدش بيقراها."
+        },
+        {
+          en: "Refer to the dietitian the same day for a high score, and start the practical things now: a food chart, analgesia before meals, and help to sit up and reach the tray.",
+          ar: "حوّل للأخصائي نفس اليوم للدرجة العالية، وابدأ الحاجات العملية حالًا: كارت أكل، ومسكن قبل الوجبات، ومساعدة إنها تقعد وتوصل للصينية."
+        },
+        {
+          en: "Protect her mealtimes: no ward round, no cleaning and no unnecessary tests while the tray is in front of her.",
+          ar: "احمي مواعيد أكلها: مفيش جولة ولا تنظيف ولا تحاليل مش لازمة والصينية قدامها."
+        },
+        {
+          en: "Re-screen weekly and at discharge, and put the score in the discharge summary so the GP and the family know she leaves at risk.",
+          ar: "أعد المسح اسبوعيًا وعند الخروج، وحط الدرجة في ملخص الخروج عشان الطبيب والأهل يعرفوا إنها ماشية وهي في خطر."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Using a weight she reports, or a height you guess, and scoring from that.",
+          ar: "تستخدم وزن بتقوله، أو طول بتخمنه، وتحسب عليه."
+        },
+        {
+          en: "Writing 'poor appetite' with no score, so nothing measurable crosses the shift.",
+          ar: "تكتب \"نفسها مسدودة\" بدون درجة، فمافيش حاجة قابلة للقياس بتعدي بين الورديات."
+        },
+        {
+          en: "Skipping the acute disease point because she is 'in for a fracture, not nutrition'.",
+          ar: "تتخطى نقطة المرض الحاد لأنها \"داخلة بكسر مش تغذية\"."
+        },
+        {
+          en: "Screening once on admission and never again during a two-week stay.",
+          ar: "تعمل المسح مرة عند القبول وما تعملوش تاني في إقامة اسبوعين."
+        },
+        {
+          en: "Leaving her tray out of reach with the curtain drawn because the ward is busy.",
+          ar: "تسيب الصينية بعيد عن إيدها والستارة مسدودة لأن القسم مزنوق."
+        }
+      ],
+      escalate: [
+        {
+          en: "A BMI under 18.5 with rapid or continued loss, or intake of almost nothing for more than five days, is a high risk that needs the dietitian and the medical team the same day.",
+          ar: "BMI أقل من 18.5 مع نزول سريع أو مستمر، أو مدخول شبه معدوم أكتر من خمس أيام، خطر عالي محتاج الأخصائي والفريق الطبي نفس اليوم."
+        },
+        {
+          en: "Any difficulty swallowing, or coughing with food, needs a swallow assessment before the next meal, not a softer diet improvised at the bedside.",
+          ar: "أي صعوبة بلع، أو كحة مع الأكل، محتاجة تقييم بلع قبل الوجبة الجاية، مش أكل أطرى بيتظبط عند السرير."
+        },
+        {
+          en: "Very low intake for days in a thin patient is a refeeding risk, so phosphate, potassium and magnesium are checked before feeding is built up.",
+          ar: "مدخول قليل جدًا لأيام في مريضة نحيفة خطر إعادة تغذية، فالفوسفات والبوتاسيوم والماغنيسيوم يتقاسوا قبل زيادة التغذية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is a scored screen better than a note about appetite?",
+          qAr: "ليه مسح محسوب أحسن من ملاحظة عن الشهية؟",
+          a: "Because the score is comparable across shifts and staff, it decides the action, and it can be re-measured to show whether anything improved. 'Poor appetite' tells the next nurse nothing they can act on.",
+          aAr: "لأن الدرجة قابلة للمقارنة بين الورديات والأشخاص، وبتحدد التصرف، وممكن تتقاس تاني لتوري حاجة اتحسنت ولا لأ. \"نفسها مسدودة\" مش بتدي الممرضة اللي بعدك حاجة تتصرف عليها."
+        },
+        {
+          q: "What are the three parts of the score here?",
+          qAr: "ايه التلات أجزاء بتوع الدرجة هنا؟",
+          a: "The BMI under 18.5 gives 2, the loss of about 8 per cent in three months gives 1, and almost no intake for more than five days while acutely ill gives 2. Together that is 5, which is high risk.",
+          aAr: "BMI أقل من 18.5 بيدي 2، والنزول حوالي 8 في المية في تلات شهور بيدي 1، وشبه انعدام المدخول أكتر من خمس أيام مع مرض حاد بيدي 2. المجموع 5، وده خطر عالي."
+        },
+        {
+          q: "Why does undernutrition change her surgical outcome?",
+          qAr: "ليه سوء التغذية بيغيّر نتيجة عمليتها؟",
+          a: "Because healing, immune defence and muscle strength all need energy and protein. A malnourished patient heals more slowly, gets more infections and pressure injuries, and stays longer - so this is part of the treatment, not an extra.",
+          aAr: "لأن الالتئام والمناعة وقوة العضل كلهم محتاجين طاقة وبروتين. مريضة سوء تغذية بتلتئم أبطأ، وبتجيب عدوى وقرح فراش أكتر، وبتقعد أطول - فالموضوع جزء من العلاج مش زيادة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-004",
@@ -2708,45 +3110,7 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "علّم حدود السوائل والصوديوم والوزن اليومي",
           "احمِ الجلد المتورم"
         ]
-      },
-      {
-        title: 'Recognising fluid overload at the bedside',
-        titleAr: 'التعرف على فرط السوائل عند السرير',
-        draft: true,
-        bodyEn:
-          'Fluid overload announces itself gradually. Look for new oedema — press the shin or sacrum and watch for pitting — crackles at the lung bases, a rising jugular venous pressure, and rapid weight gain (a kilogram gained in a day is a litre retained, not fat). The patient may report breathlessness when lying flat or waking at night gasping. Review the intake and output chart for the last days, not just today: overload is usually a trend that nobody totalled. Compare with heart failure, kidney or liver history, and report worsening overload with oxygen needs early — pulmonary oedema can move fast.',
-        bodyAr:
-          'فرط السوائل يعلن نفسه تدريجياً. ابحث عن وذمة جديدة — اضغط على الساق أو العجز وراقب التنقر — وخراخر في قواعد الرئة وارتفاع ضغط الوريد الوداجي وزيادة وزن سريعة (كيلوغرام في يوم يعني لتراً محتبساً لا دهوناً). قد يشكو المريض من ضيق التنفس مستلقياً أو الاستيقاظ ليلاً يلهث. راجع سجل المدخول والمخرج للأيام الماضية لا اليوم فقط: فرط السوائل غالباً اتجاه لم يجمعه أحد. قارن بتاريخ قصور القلب أو الكلى أو الكبد، وأبلغ مبكراً عن تفاقم فرط السوائل مع الحاجة للأكسجين — فالوذمة الرئوية قد تتحرك بسرعة.',
-        keyPoints: [
-          'Oedema, basal crackles, raised JVP, rapid weight gain',
-          'A kilogram in a day is a litre of fluid',
-          'Overload is a trend — total the last days, not today only',
-        ],
-        keyPointsAr: [
-          'وذمة وخراخر قاعدية وارتفاع ضغط الوداجي وزيادة وزن سريعة',
-          'كيلوغرام في يوم يعني لتر سوائل',
-          'فرط السوائل اتجاه — اجمع الأيام الماضية لا اليوم فقط',
-        ],
-      },
-      {
-        title: 'Managing overload: restriction, diuretics and monitoring',
-        titleAr: 'تدبير فرط السوائل: التقييد والمدرات والمراقبة',
-        draft: true,
-        bodyEn:
-          'Treatment rests on removing fluid faster than it arrives: a prescribed fluid restriction (patients need it explained, with the allowance spread across the day), diuretics such as furosemide, and treating the cause. Nursing care is measurement and safety: daily weight at the same time on the same scale, strict intake and output, and watching the price of diuresis — potassium and sodium can fall with the water, blood pressure can drop, and kidney function can suffer. Give diuretics early in the day where possible so nights are not lost to the bathroom, protect the skin over oedematous tissue, and reassess breathing after each diuretic dose: improving oxygenation is the goal, not just a smaller number on the chart.',
-        bodyAr:
-          'العلاج يقوم على إخراج السوائل أسرع من وصولها: تقييد سوائل موصوف (يحتاج شرحاً للمريض مع توزيع الحصة على اليوم)، ومدرات كالفيوروسيميد، وعلاج السبب. رعاية التمريض قياس وسلامة: وزن يومي في الوقت نفسه على الميزان نفسه، ومدخول ومخرج صارم، ومراقبة ثمن الإدرار — فالبوتاسيوم والصوديوم قد يهبطان مع الماء والضغط قد يسقط والكلى قد تتأذى. أعطِ المدرات باكراً في النهار حيث أمكن لئلا تضيع الليالي في الحمام، واحمِ الجلد فوق النسيج المنتفخ، وأعد تقييم التنفس بعد كل جرعة: تحسن الأكسجة هو الهدف لا مجرد رقم أصغر في السجل.',
-        keyPoints: [
-          'Daily weight, same time, same scale; strict intake and output',
-          'Diuresis costs potassium, sodium and blood pressure — monitor',
-          'Goal is better breathing, not only a smaller number',
-        ],
-        keyPointsAr: [
-          'وزن يومي في الوقت والميزان نفسيهما ومدخول ومخرج صارم',
-          'الإدرار يكلف بوتاسيوم وصوديوم وضغطاً — راقب',
-          'الهدف تنفس أفضل لا رقم أصغر فقط',
-        ],
-      },
+      }
     ]
   },
   {
@@ -4151,45 +4515,7 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "أشرك أخصائيي التغذية والنطق وممرضات الفغرة",
           "احمِ الكرامة والخصوصية"
         ]
-      },
-      {
-        title: 'Putting it together at the bedside',
-        titleAr: 'جمع الصورة كاملة عند سرير المريض',
-        draft: true,
-        bodyEn:
-          'Nutrition, hydration and elimination are one system seen from three sides. Assess them together: what goes in (diet history, swallowing, nausea, IV fluids), what comes out (urine, stool, vomit, drains), and what the body shows (weight trend, skin turgor, mucous membranes, oedema, laboratory values such as sodium, potassium and albumin). A patient can look well hydrated and still be malnourished, or overloaded with fluid and depleted of potassium. Chart intake and output accurately for a full twenty-four hours before judging balance, and compare every finding with the patient\'s own baseline rather than the textbook alone.',
-        bodyAr:
-          'التغذية والسوائل والإخراج جهاز واحد يُرى من ثلاث زوايا. قيّمها معاً: ما يدخل (الأكل والبلع والغثيان والسوائل الوريدية)، وما يخرج (البول والبراز والقيء والمصارف)، وما يظهر على الجسم (اتجاه الوزن ومرونة الجلد والأغشية المخاطية والوذمة وقيم المختبر كالصوديوم والبوتاسيوم والألبومين). قد يبدو المريض جيد الترطيب وهو ناقص التغذية، أو محملاً بالسوائل ومنضوب البوتاسيوم. سجّل المدخول والمخرج بدقة لأربع وعشرين ساعة كاملة قبل الحكم على التوازن، وقارن كل نتيجة بخط أساس المريض نفسه لا بالمرجع وحده.',
-        keyPoints: [
-          'Assess intake, output and body signs as one system',
-          'Chart 24 h before judging fluid balance',
-          'Compare with the patient\'s baseline, not the textbook',
-        ],
-        keyPointsAr: [
-          'قيّم المدخول والمخرج وعلامات الجسم كنظام واحد',
-          'سجّل 24 ساعة كاملة قبل الحكم على توازن السوائل',
-          'قارن بخط أساس المريض لا بالمرجع وحده',
-        ],
-      },
-      {
-        title: 'Exam-style reasoning: prioritising findings',
-        titleAr: 'التفكير على نمط الامتحان: ترتيب الأولويات',
-        draft: true,
-        bodyEn:
-          'Integration questions test which finding matters first. Apply three filters in order. Safety: what can kill fastest — airway, breathing, circulation — outranks comfort and chronic problems. New versus expected: a new confusion or a falling urine output outranks a stable, known deficit. Action: choose the finding that changes what you do next, not the most dramatic one. When two options look right, pick the one you can act on yourself first (assess, position, stop an infusion) before the one that waits for a prescription. This ordering — safety, novelty, action — is how examiners expect a nurse to think.',
-        bodyAr:
-          'أسئلة التكامل تختبر أي نتيجة تهم أولاً. طبّق ثلاثة مرشحات بالترتيب. السلامة: ما يقتل أسرع — مجرى الهواء والتنفس والدورة — يتقدم على الراحة والمشاكل المزمنة. الجديد مقابل المتوقع: التشوش الجديد أو نقص البول المتدرج يتقدمان على عجز مستقر معروف. الفعل: اختر النتيجة التي تغيّر ما تفعله تالياً لا الأكثر إثارة. وعندما يبدو خياران صحيحين اختر ما يمكنك فعله بنفسك أولاً (قيّم، غيّر الوضعية، أوقف التسريب) قبل ما ينتظر وصفة. هذا الترتيب — السلامة ثم الجدة ثم الفعل — هو ما يتوقعه الممتحِنون من الممرض.',
-        keyPoints: [
-          'Safety first: airway, breathing, circulation outrank everything',
-          'New and changing findings outrank stable known ones',
-          'Pick the finding that changes your next action',
-        ],
-        keyPointsAr: [
-          'السلامة أولاً: مجرى الهواء والتنفس والدورة تتقدم على كل شيء',
-          'النتائج الجديدة المتغيرة تتقدم على المستقرة المعروفة',
-          'اختر النتيجة التي تغيّر فعلك التالي',
-        ],
-      },
+      }
     ]
   },
   {
