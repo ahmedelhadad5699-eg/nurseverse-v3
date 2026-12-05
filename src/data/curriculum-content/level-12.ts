@@ -5818,7 +5818,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "المشكلات الاجتماعية العملية أولاً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 38-year-old man with depression says he is worthless and that nothing he does works. He has been asked to keep a record of his activities between sessions. He says he did nothing this week and it was all a waste.",
+      patientAr: "راجل 38 سنة عنده اكتئاب بيقول إنه بلا قيمة وإن مفيش حاجة بيعملها بتنجح. اتطلب منه يسجل أنشطته بين الجلسات. بيقول ما عملش حاجة الأسبوع ده وكله كان مضيعة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.6 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "78/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "16/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "99% on air"
+        },
+        {
+          label: "Mood",
+          labelAr: "المزاج",
+          value: "low"
+        },
+        {
+          label: "Activity record",
+          labelAr: "سجل الأنشطة",
+          value: "brought back, says nothing done"
+        },
+        {
+          label: "Sleep",
+          labelAr: "النوم",
+          value: "5 hours"
+        },
+        {
+          label: "Risk",
+          labelAr: "الخطورة",
+          value: "no plan stated"
+        }
+      ],
+      reasoningEn: "The thought that nothing works is a belief rather than a fact, and the cognitive work is to look at the evidence with him rather than to argue that he is wrong. The activity record he brought back is the evidence: it usually shows more than he remembers, and going through what he actually did and how it felt is the beginning of the work. The nurse's part is not to do therapy: it is to keep the record going, to help him notice the link between what he does and how he feels, and to record what he says so the therapist has it. His risk is asked about at each contact, and the mood and the sleep are recorded, because the record is also how a deterioration is noticed.",
+      reasoningAr: "الفكرة إن مفيش حاجة بتنجح اعتقاد مش حقيقة، والشغل المعرفي هو إننا نبص على الدليل معاه مش نجادله إنه غلط. سجل الأنشطة اللي جابه هو الدليل: عادة بيوري أكتر مما هو فاكره، والمراجعة في اللي عمله فعلًا وحس بإيه هي بداية الشغل. دور الممرضة مش إنها تعمل علاج: هو إنها تخلي السجل ماشي، وتساعده يلاحظ الرابط بين اللي بيعمله وإحساسه، وتسجّل اللي بيقوله عشان المعالج يكون عنده. خطورته بتتسال في كل تواصل، والمزاج والنوم بيتسجلوا، لأن السجل هو كمان طريقة ملاحظة التدهور.",
+      steps: [
+        {
+          en: "Ask the risk question directly and record the answer at this contact.",
+          ar: "اسأل سؤال الخطورة مباشرة وسجّل الإجابة في التواصل ده."
+        },
+        {
+          en: "Go through the activity record with him and record what he actually did, with the times and the days.",
+          ar: "راجع سجل الأنشطة معاه وسجّل اللي عمله فعلًا، بالأوقات والأيام."
+        },
+        {
+          en: "Ask how each activity felt at the time, not how it feels now, and record what he says.",
+          ar: "اسأله كل نشاط كان إحساسه ايه وقتها، مش دلوقتي، وسجّل اللي بيقوله."
+        },
+        {
+          en: "Do not argue that his belief is wrong, and record what was said instead.",
+          ar: "ما تجادلوش إن اعتقاده غلط، وسجّل اللي اتقال بدله."
+        },
+        {
+          en: "Help him set one small activity for next week that he chooses, and record it in writing.",
+          ar: "ساعده يحدد نشاط صغير للأسبوع الجاي هو يختاره، وسجّله مكتوب."
+        },
+        {
+          en: "Record the mood, the sleep and the appetite, and report a deterioration to the doctor.",
+          ar: "سجّل المزاج والنوم والشهية، وبلّغ الطبيب عن أي تدهور."
+        },
+        {
+          en: "Record what he said in his words for the therapist, and record that it was passed on.",
+          ar: "سجّل اللي قاله بكلامه للمعالج، وسجّل إنه اتبلّغ."
+        },
+        {
+          en: "Record the plan and the review, and check he knows how to reach someone before the next session.",
+          ar: "سجّل الخطة والمراجعة، واتأكد إنه عارف يوصل لحد قبل الجلسة الجاية."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling him he is wrong and he does do things.",
+          ar: "تقول له إنه غلط وإنه بيعمل حاجات."
+        },
+        {
+          en: "Telling him to think positive.",
+          ar: "تقول له فكر إيجابي."
+        },
+        {
+          en: "Doing the therapy yourself in the nursing contact.",
+          ar: "تعمل العلاج بنفسك في التواصل التمريضي."
+        },
+        {
+          en: "Skipping the risk question because he is engaged.",
+          ar: "تفوّت سؤال الخطورة لأنه متجاوب."
+        },
+        {
+          en: "Not recording what he said for the therapist.",
+          ar: "ما تسجّلش اللي قاله للمعالج."
+        }
+      ],
+      escalate: [
+        {
+          en: "A risk answer showing thoughts of suicide or self-harm needs immediate senior review.",
+          ar: "إجابة خطورة بتوري أفكار انتحار أو إيذاء نفس محتاجة مراجعة senior فورية."
+        },
+        {
+          en: "Not eating, not sleeping or not leaving the house for the period the protocol sets needs the doctor the same visit.",
+          ar: "عدم الأكل، أو عدم النوم، أو عدم الخروج من البيت للفترة اللي البروتوكول بيحددها، محتاج الطبيب نفس الزيارة."
+        },
+        {
+          en: "A sudden calm after a long low mood, or giving things away, needs immediate review.",
+          ar: "هدوء مفاجئ بعد مزاج منخفض طويل، أو إهداء حاجاته، محتاج مراجعة فورية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Isn't this just thinking positive?",
+          qAr: "ده مجرد تفكير إيجابي؟",
+          a: "No. It is looking at what actually happened with you and testing the belief against it, rather than telling you to feel better. The record is the evidence and you are the one reading it.",
+          aAr: "لأ. هو إننا نبص على اللي حصل فعلًا معاك ونختبر الاعتقاد عليه، مش نقولك حس أحسن. السجل هو الدليل وإنت اللي بتقراه."
+        },
+        {
+          q: "I did nothing this week.",
+          qAr: "ما عملتش حاجة الأسبوع ده.",
+          a: "Let us look at the record together rather than decide before we look. Most people find there was more than they remember, and how it felt at the time is the part that matters.",
+          aAr: "خلينا نبص على السجل مع بعض بدل ما نقرر قبل ما نبص. معظم الناس بيلاقوا إن فيه أكتر مما فاكرين، وإحساسه وقتها هو الجزء المهم."
+        },
+        {
+          q: "Do I have to do homework?",
+          qAr: "لازم أعمل واجب؟",
+          a: "It is one small thing you choose, not homework set for you. It is what the next session is built on, and if it is too much we make it smaller.",
+          aAr: "حاجة صغيرة إنت تختارها، مش واجب بيتحدد لك. هي اللي الجلسة الجاية بتتبني عليها، ولو كتير بنخليها أصغر."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-026",
@@ -5918,7 +6056,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "الاعتراف بالضيق يحسن الحدود"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 27-year-old woman is admitted after a sexual assault three months ago. She cannot sleep, avoids the street where it happened and will not be examined by a male member of staff. She becomes tearful and leaves the room when the assault is mentioned.",
+      patientAr: "ست 27 سنة متحجزة بعد اعتداء جنسي من 3 شهور. مش بتنام، وبتتجنب الشارع اللي حصل فيه، ومش بتقبل يفحصها حد من الطاقم راجل. بتعيط وبتخرج من الأوضة لما الاعتداء يتذكر.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "98/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Sleep",
+          labelAr: "النوم",
+          value: "2-3 hours, nightmares"
+        },
+        {
+          label: "Trigger",
+          labelAr: "المحفز",
+          value: "leaves the room when it is mentioned"
+        },
+        {
+          label: "Choice",
+          labelAr: "الاختيار",
+          value: "will not see a male clinician"
+        },
+        {
+          label: "Risk",
+          labelAr: "الخطورة",
+          value: "no plan stated"
+        }
+      ],
+      reasoningEn: "Trauma-informed care starts from what happened to her rather than what is wrong with her, and the first thing it changes is control: she chooses who examines her, when the history is taken, what is discussed and when she can stop. Being asked for consent at each step, being told what will happen before it happens, and having a way to stop are the treatment here, not extras. Her avoidance and her nightmares are the injury, and they are recorded without pressing her for the details, because retelling is not required for care and can make it worse. The risk is asked about directly and the safety at home is asked about, and everything is recorded in her words, including what she refused.",
+      reasoningAr: "الرعاية الواعية للصدمة بتبدأ من اللي حصل لها مش من إيه الغلط فيها، وأول حاجة بتغيرها هي التحكم: هي تختار مين يفحصها، وامتى التاريخ يتاخد، وإيه اللي يتناقش، وامتى تقدر توقف. إننا نطلب موافقتها في كل خطوة، ونقولها هيحصل ايه قبل ما يحصل، ويكون عندها طريقة توقف، هو العلاج هنا مش زيادة. تجنبها وكوابيسها هي الإصابة، وبتتسجل بدون ضغط عليها للتفاصيل، لأن إعادة الحكي مش شرط للرعاية وممكن توحّش. الخطورة بتتسال مباشرة والأمان في البيت بيتسال، وكل حاجة بتتسجل بكلامها، بما فيه اللي رفضته.",
+      steps: [
+        {
+          en: "Introduce yourself, say what you are there for and ask permission before starting, and record what she agreed to.",
+          ar: "عرّف نفسك، وقول إنت هنا ليه، واطلب الإذن قبل ما تبدأ، وسجّل اللي وافقت عليه."
+        },
+        {
+          en: "Ask and record her preference about who examines her and who is in the room, and follow it.",
+          ar: "اسأل وسجّل تفضيلها مين يفحصها ومين في الأوضة، واتبعه."
+        },
+        {
+          en: "Tell her what will happen before each step and agree a way she can stop, and record it.",
+          ar: "قولها هيحصل ايه قبل كل خطوة واتفق على طريقة تقدر توقف بيها، وسجّله."
+        },
+        {
+          en: "Ask the risk question directly and ask about her safety at home, and record the answers.",
+          ar: "اسأل سؤال الخطورة مباشرة واسأل عن أمانها في البيت، وسجّل الإجابات."
+        },
+        {
+          en: "Do not ask for the details of the assault for the record, and record what she chose to say and what was not asked.",
+          ar: "ما تطلبش تفاصيل الاعتداء للسجل، وسجّل اللي اختارت تقوله واللي ما اتسألش."
+        },
+        {
+          en: "Record the sleep, the nightmares, the avoidance and the triggers in her words, and record what helps.",
+          ar: "سجّل النوم والكوابيس والتجنب والمحفزات بكلامها، وسجّل اللي بيساعد."
+        },
+        {
+          en: "Record the referral to the service the protocol names, with the date, and record what she was told about it.",
+          ar: "سجّل التحويل للخدمة اللي البروتوكول بيسميها، بالتاريخ، وسجّل اللي اتقالها عنها."
+        },
+        {
+          en: "Record the plan and the handover, including her preferences, so the next shift does not make her repeat it.",
+          ar: "سجّل الخطة والتسليم، بما فيه تفضيلاتها، عشان الوردية الجاية ما تخليهاش تكررها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Asking her to describe the assault in detail for the notes.",
+          ar: "تطلب منها توصف الاعتداء بالتفصيل للملاحظات."
+        },
+        {
+          en: "Bringing a male clinician because it is quicker.",
+          ar: "تجيب طبيب راجل لأنه أسرع."
+        },
+        {
+          en: "Telling her she needs to talk about it to move on.",
+          ar: "تقولها محتاجة تتكلم عنه عشان تعدي."
+        },
+        {
+          en: "Examining her without explaining first.",
+          ar: "تفحصها بدون شرح الأول."
+        },
+        {
+          en: "Telling her to try to forget it.",
+          ar: "تقولها حاولي تنسيه."
+        }
+      ],
+      escalate: [
+        {
+          en: "A risk answer showing thoughts of suicide or self-harm needs immediate senior review and she is not left alone.",
+          ar: "إجابة خطورة بتوري أفكار انتحار أو إيذاء نفس محتاجة مراجعة senior فورية وما تتسابش لوحدها."
+        },
+        {
+          en: "A disclosure of current danger at home, or of contact from the person who assaulted her, needs the safeguarding process at once.",
+          ar: "إفصاح عن خطر حالي في البيت، أو تواصل من اللي اعتدى عليها، محتاج إجراءات الحماية فورًا."
+        },
+        {
+          en: "No sleep at all, or not eating and drinking, needs the doctor the same shift.",
+          ar: "عدم نوم خالص، أو عدم أكل وشرب، محتاج الطبيب نفس الوردية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Don't you need to know what happened?",
+          qAr: "مش محتاجين تعرفوا حصل ايه؟",
+          a: "I need to know enough to care for you, and not the details. You decide what you tell me, and nothing is taken from you that you do not offer.",
+          aAr: "محتاجة أعرف اللي يكفي لرعايتك، مش التفاصيل. إنتي اللي تقرري تقولي ايه، ومفيش حاجة بتتاخد منك من غير ما تعرضيها."
+        },
+        {
+          q: "Can I have a woman doctor?",
+          qAr: "ينفع دكتورة ست؟",
+          a: "Yes, and that is arranged. You can also say who is in the room and you can stop at any point.",
+          aAr: "أيوه، وده بيترتب. وينفع تقولي مين في الأوضة، وتوقفي في أي لحظة."
+        },
+        {
+          q: "Will this feeling ever go?",
+          qAr: "الإحساس ده هيروح؟",
+          a: "The nightmares and the avoidance usually get better with the right treatment, and the referral is made. What we do here is not make you retell it, and that is on purpose.",
+          aAr: "الكوابيس والتجنب عادة بيتحسنوا بالعلاج الصح، والتحويل اتعمل. اللي بنعمله هنا إننا مش بنخليكي تعيدي الحكي، وده عن قصد."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-027",
@@ -6018,7 +6294,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "افحص افتراضاتك مقابل الأدلة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 33-year-old man with a diagnosis of schizophrenia is in supported housing and wants to apply for a job. His neighbour has told people on the street that he is dangerous. He has not worked for six years and says he is not sure he deserves the job.",
+      patientAr: "راجل 33 سنة بتشخيص فصام ساكن في سكن مدعوم وعايز يقدم على شغل. جاره قال للناس في الشارع إنه خطر. ما اشتغلش من 6 سنين وبيقول مش متأكد إنه يستاهل الشغل.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.6 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "80/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Symptoms",
+          labelAr: "الأعراض",
+          value: "stable, no voices this month"
+        },
+        {
+          label: "Function",
+          labelAr: "الوظيفة",
+          value: "not worked for 6 years"
+        },
+        {
+          label: "Support",
+          labelAr: "الدعم",
+          value: "supported housing"
+        },
+        {
+          label: "Mood",
+          labelAr: "المزاج",
+          value: "hopeful but doubtful"
+        }
+      ],
+      reasoningEn: "Recovery-oriented care starts from what he wants rather than from what the illness says he cannot do, and here the goal is the job, which is his goal and not the team's. Stigma works in two directions: the neighbour's story is one, and his own belief that he does not deserve the job is the other, and both are named and worked with rather than ignored. The nursing part is practical: the references, the gaps in the CV, the appointment, the help with the form and the plan for the first weeks, and the symptoms are monitored at the same time because a job is a stress and a relapse is a real risk. What he wants is recorded in his words, and the plan is built from it rather than from the diagnosis.",
+      reasoningAr: "الرعاية الموجهة نحو التعافي بتبدأ من اللي هو عايزه مش من اللي المرض بيقول إنه مش قادر عليه، وهنا الهدف هو الشغل، وهو هدفه هو مش هدف الفريق. الوصم بيشتغل في اتجاهين: كلام الجار واحد، واعتقاده إنه مش مستاهل الشغل هو التاني، والاتنين بيتسموا وبيشتغل عليهم مش بيتجاهلوا. الجزء التمريضي عملي: التوصيات، والفراغات في السيرة، والميعاد، والمساعدة في الاستمارة، وخطة أول أسابيع، والأعراض بتتراقب في نفس الوقت لأن الشغل ضغط وخطر الانتكاس حقيقي. اللي هو عايزه بيتسجل بكلامه، والخطة بتتبني عليه مش على التشخيص.",
+      steps: [
+        {
+          en: "Ask and record what he wants, in his words, and record the goal he chose rather than one set for him.",
+          ar: "اسأل وسجّل هو عايز ايه، بكلامه، وسجّل الهدف اللي اختاره هو مش اللي اتحدد له."
+        },
+        {
+          en: "Record the stigma he is facing and what he says about it, including his own belief that he does not deserve the job.",
+          ar: "سجّل الوصم اللي بيواجهه واللي بيقوله عنه، بما فيه اعتقاده إنه مش مستاهل الشغل."
+        },
+        {
+          en: "Record the symptoms and the side effects at the protocol's interval, because a change in stress is a relapse risk.",
+          ar: "سجّل الأعراض والآثار الجانبية في فاصل البروتوكول، لأن تغير الضغط خطر انتكاسة."
+        },
+        {
+          en: "Do the practical work with him: the references, the gap in the CV, the form and the appointment, and record what was done.",
+          ar: "اعمل الشغل العملي معاه: التوصيات، والفراغ في السيرة، والاستمارة، والميعاد، وسجّل اللي اتعمل."
+        },
+        {
+          en: "Agree and record the plan for the first weeks of work, including who he tells and what he says, and record his choice.",
+          ar: "اتفق وسجّل خطة أول أسابيع الشغل، بما فيه مين يقول له وايه يقوله، وسجّل اختياره."
+        },
+        {
+          en: "Do not speak for him or decide what he can manage, and record what he decided instead.",
+          ar: "ما تتكلمش بدله وما تقررش هو يقدر على ايه، وسجّل هو قرر ايه."
+        },
+        {
+          en: "Record the follow-up and the support after the job starts, with the date, and record what he asked for.",
+          ar: "سجّل المتابعة والدعم بعد ما الشغل يبدأ، بالتاريخ، وسجّل هو طلب ايه."
+        },
+        {
+          en: "Record the plan and the handover, including his goal, so every contact works towards the same thing.",
+          ar: "سجّل الخطة والتسليم، بما فيه هدفه، عشان كل تواصل يشتغل على نفس الحاجة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling him he is not ready for work.",
+          ar: "تقول له إنه مش جاهز للشغل."
+        },
+        {
+          en: "Deciding for him what job he can do.",
+          ar: "تقرر بدله هو يقدر يعمل أنهي شغل."
+        },
+        {
+          en: "Ignoring the neighbour's story and not naming the stigma.",
+          ar: "تتجاهل كلام الجار وما تسميش الوصم."
+        },
+        {
+          en: "Telling him not to tell anyone at work about his illness.",
+          ar: "تقول له ما يقولش لحد في الشغل عن مرضه."
+        },
+        {
+          en: "Not monitoring the symptoms because he seems well.",
+          ar: "ما تراقبش الأعراض لأنه شكله كويس."
+        }
+      ],
+      escalate: [
+        {
+          en: "A return of the voices, a change in sleep or a new belief that others are against him needs the team told the same week, because it can be a relapse.",
+          ar: "رجوع الأصوات، أو تغير في النوم، أو اعتقاد جديد إن الناس ضده، لازم الفريق يتقاله نفس الأسبوع، لأنه ممكن يكون انتكاسة."
+        },
+        {
+          en: "A risk answer showing thoughts of self-harm, or a threat from the neighbour, needs immediate review.",
+          ar: "إجابة خطورة بتوري أفكار إيذاء نفس، أو تهديد من الجار، محتاجة مراجعة فورية."
+        },
+        {
+          en: "Side effects that would stop him working, such as sedation or a tremor, need the doctor the same visit.",
+          ar: "آثار جانبية هتمنعه يشتغل، زي التهدئة أو الرجفة، محتاجة الطبيب نفس الزيارة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Do you think I can work?",
+          qAr: "إنت فاكر إني أقدر أشتغل؟",
+          a: "That is your decision, and the question is what you want and what support you need to do it. Six years out of work is a gap to explain, not a reason you cannot.",
+          aAr: "ده قرارك، والسؤال هو إنت عايز ايه وإيه الدعم اللي محتاجه تعمله. 6 سنين بعيد عن الشغل فراغ يتشرح، مش سبب إنك ما تقدرش."
+        },
+        {
+          q: "What if they find out about my illness?",
+          qAr: "لو عرفوا عن مرضي؟",
+          a: "You decide who you tell and what you say, and we can practise it before you start. What you are entitled to say is yours to choose.",
+          aAr: "إنت اللي تقرر تقول لمين وتقول ايه، ونقدر نتدرب عليه قبل ما تبدأ. اللي من حقك تقوله إنت تختاره."
+        },
+        {
+          q: "What if I get unwell again?",
+          qAr: "لو تعبت تاني؟",
+          a: "That is why the follow-up is arranged and the symptoms are being watched. If something changes, it is caught early and the plan is adjusted, rather than waiting until it is a crisis.",
+          aAr: "عشان كده المتابعة اترتبت والأعراض بتتراقب. لو حاجة اتغيرت، بتتمسك بدري والخطة بتتعدل، بدل ما نستنى لحد ما تبقى أزمة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-028",
@@ -6118,7 +6532,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "راجع الحوادث كفريق"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 22-year-old woman comes to the emergency department with a deep cut on her forearm that she made two hours ago. She is calm and says she cut because she felt empty. She has done this before and has a diagnosis of emotionally unstable personality disorder.",
+      patientAr: "ست 22 سنة جاية الطوارئ بجرح عميق في ساعدها عملته من ساعتين. هادية وبتقول إنها جرحت نفسها لأنها حسّت بفراغ. عملت كده قبل كده وعندها تشخيص اضطراب شخصية انفعالي غير مستقر.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Wound",
+          labelAr: "الجرح",
+          value: "deep, forearm, not bleeding heavily"
+        },
+        {
+          label: "Affect",
+          labelAr: "التأثير",
+          value: "calm, flat"
+        },
+        {
+          label: "Risk",
+          labelAr: "الخطورة",
+          value: "no plan for suicide stated"
+        },
+        {
+          label: "Previous",
+          labelAr: "السابق",
+          value: "previous self-harm"
+        }
+      ],
+      reasoningEn: "Self-harm is a way of managing unbearable feeling rather than attention-seeking, and the response that helps is the medical care given properly, without a lecture and without being made to wait as a punishment. The wound is assessed and treated first, the tetanus and the referral are covered as the protocol says, and the risk of suicide is asked about separately from the self-harm, because they are not the same thing. The assessment asks what the feeling was before the cut and what it did, and that is recorded in her words, because it is what the plan is built on. The aftercare is a written plan for the next time the feeling comes, with what she can do and who she can reach, and the referral for the treatment the protocol names.",
+      reasoningAr: "إيذاء الذات طريقة للتعامل مع إحساس مش محتمل مش لفت نظر، والرد اللي بيساعد هو الرعاية الطبية بتتعمل صح، بدون محاضرة وبدون ما تتساب تستنى كعقاب. الجرح بيتقيّم ويتعالج الأول، والتيتانوس والتحويل بيتغطوا زي ما البروتوكول بيقول، وخطر الانتحار بيتسال عنه منفصل عن إيذاء الذات، لأنهم مش نفس الحاجة. التقييم بيسأل الإحساس كان ايه قبل الجرح وعمل ايه، وده بيتسجل بكلامها، لأنه اللي الخطة بتتبني عليه. الرعاية بعدها خطة مكتوبة للمرة الجاية لما الإحساس ييجي، تعمل ايه وتوصل لمين، والتحويل للعلاج اللي البروتوكول بيسميه.",
+      steps: [
+        {
+          en: "Assess and record the wound and treat it as the protocol says, and record the site, the size and the dressing.",
+          ar: "قيّم وسجّل الجرح وعالجه زي ما البروتوكول بيقول، وسجّل المكان والحجم والتضميد."
+        },
+        {
+          en: "Ask about the tetanus and record the answer and what was given.",
+          ar: "اسأل عن التيتانوس وسجّل الإجابة واللي اتدى."
+        },
+        {
+          en: "Ask the suicide question separately from the self-harm and record the answer in her words.",
+          ar: "اسأل سؤال الانتحار منفصل عن إيذاء الذات وسجّل الإجابة بكلامها."
+        },
+        {
+          en: "Ask what she felt before the cut and what the cut did, without judgement, and record it in her words.",
+          ar: "اسألها حسّت بإيه قبل الجرح والجرح عمل ايه، بدون حكم، وسجّله بكلامها."
+        },
+        {
+          en: "Do not lecture, do not make her wait as a punishment and do not tell her it was for attention, and record what was done instead.",
+          ar: "ما تعظش، وما تخليهاش تستنى كعقاب، وما تقولش إنه لفت نظر، وسجّل اللي اتعمل بدله."
+        },
+        {
+          en: "Write the plan for the next time with her: the signs, what she can do instead and who she can reach, and record it.",
+          ar: "اكتب معاها خطة المرة الجاية: العلامات، وبدائل تعملها، وتوصل لمين، وسجّلها."
+        },
+        {
+          en: "Record the referral for the treatment the protocol names and the date, and record what she was told.",
+          ar: "سجّل التحويل للعلاج اللي البروتوكول بيسميه والتاريخ، وسجّل اللي اتقالها."
+        },
+        {
+          en: "Record the plan and the handover, including what she said helped before, so it is used next time.",
+          ar: "سجّل الخطة والتسليم، بما فيه اللي قالته ساعدها قبل، عشان يتستخدم المرة الجاية."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Making her wait as a punishment.",
+          ar: "تخليها تستنى كعقاب."
+        },
+        {
+          en: "Telling her it was just for attention.",
+          ar: "تقولها ده كان لفت نظر."
+        },
+        {
+          en: "Sewing the wound without asking about suicide.",
+          ar: "تخيط الجرح بدون سؤال عن الانتحار."
+        },
+        {
+          en: "Giving her a lecture about the scars.",
+          ar: "تعظها عن آثار الجروح."
+        },
+        {
+          en: "Discharging without a plan for the next time.",
+          ar: "تصرفها بدون خطة للمرة الجاية."
+        }
+      ],
+      escalate: [
+        {
+          en: "An injury that needs more than a dressing, or bleeding that does not stop, needs medical review at once.",
+          ar: "إصابة محتاجة أكتر من تضميد، أو نزيف مش بيقف، محتاجة مراجعة طبية فورًا."
+        },
+        {
+          en: "A suicide plan, or self-harm that is escalating in severity or frequency, needs immediate senior review.",
+          ar: "خطة انتحار، أو إيذاء ذات بيزيد في الشدة أو التكرار، محتاج مراجعة senior فورية."
+        },
+        {
+          en: "An overdose taken as well as the cut needs the emergency response at once, whatever she says.",
+          ar: "جرعة زيادة مع الجرح محتاجة استجابة الطوارئ فورًا، مهما قالت."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why did you treat me normally?",
+          qAr: "ليه عاملتوني عادي؟",
+          a: "Because you came for help with an injury and that is what you get, without being judged. The rest is worked out with the plan and the referral.",
+          aAr: "لأنك جيتي تاخدي مساعدة لإصابة وده اللي بتاخديه، بدون حكم. الباقي بيتظبط بالخطة والتحويل."
+        },
+        {
+          q: "Do you think I'm doing this for attention?",
+          qAr: "فاكرين إني بعمل كده لفت نظر؟",
+          a: "No. Self-harm is usually a way of coping with a feeling that is too much, and that is why I am asking what you felt before it rather than telling you why you did it.",
+          aAr: "لأ. إيذاء الذات عادة طريقة للتعامل مع إحساس أكبر من الاحتمال، وعشان كده بسألك حسّيتي بإيه قبله بدل ما أقولك عملتيه ليه."
+        },
+        {
+          q: "What do I do next time?",
+          qAr: "أعمل ايه المرة الجاية؟",
+          a: "The plan we wrote has the signs to watch for, the things that have helped before, and the numbers to call at any hour. It is for the next time, not for a crisis only.",
+          aAr: "الخطة اللي كتبناها فيها العلامات اللي تراقبيها، والحاجات اللي ساعدت قبل، والأرقام اللي تتصل بيها في أي ساعة. هي للمرة الجاية مش للأزمة بس."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-029",
