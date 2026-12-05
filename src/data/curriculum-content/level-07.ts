@@ -4578,7 +4578,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "أبلغ عن الانتفاخ والقيء وقرحة الأنف"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 68-year-old woman is on day three after a stroke and cannot swallow safely. She is alert, can follow instructions, and her nostrils are clear. The team has ordered a nasogastric tube for feeding. She is anxious and asks whether it will hurt and whether it can go into her lungs by mistake.",
+      patientAr: "سيدة 68 سنة في اليوم التالت بعد جلطة ومش قادرة تبلع بأمان. واعية، وبتفهم الكلام، ومناخيرها سليمة. الفريق طلب أنبوب أنف معدي للتغذية. هي قلقة وبتسأل لو هيعور، ولو ممكن يدخل رئتها بالغلط.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "138/78 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "70 kg"
+        },
+        {
+          label: "Conscious level",
+          labelAr: "درجة الوعي",
+          value: "GCS 14"
+        },
+        {
+          label: "Swallow",
+          labelAr: "البلع",
+          value: "unsafe, no oral intake"
+        },
+        {
+          label: "Nostrils",
+          labelAr: "المناخير",
+          value: "clear, no deformity"
+        }
+      ],
+      reasoningEn: "Her question is the right one: the dangerous complication of a nasogastric tube is placement in the airway, and it has caused deaths when a feed was started on a tube that was not in the stomach. That is why the tube is measured, inserted gently, and then confirmed by testing the aspirate's pH - a pH of 5.5 or below is consistent with gastric placement - and by X-ray when the pH cannot be obtained or is not in that range. Listening for a bubble with a syringe is not confirmation. Nothing goes down the tube until the position is confirmed by the method the policy names.",
+      reasoningAr: "سؤالها هو السؤال الصح: أخطر مضاعفة للأنبوب الأنفي المعدي إنه يتحدد في مجرى الهوا، وحصلت وفيات لما اتقدمت تغذية على أنبوب مش في المعدة. عشان كده الأنبوب بيتقاس، وبيتدخل بهدوء، وبعدها بيتأكد باختبار حموضة الشفط - حموضة 5.5 أو أقل متوافقة مع مكان في المعدة - وبالأشعة لما الشفط مبيجيش أو ميكونش في المدى ده. سماع فقاعة بالسرنجة مش تأكيد. مفيش حاجة بتنزل في الأنبوب لحد ما المكان يتأكد بالطريقة اللي السياسة بتسميها.",
+      steps: [
+        {
+          en: "Explain what you are going to do, why, and what she will feel, and get her agreement before you start.",
+          ar: "اشرح لها هتعملي ايه وليه وهتحس بإيه، وخد موافقتها قبل ما تبدأ."
+        },
+        {
+          en: "Sit her upright, check both nostrils and the septum, and measure the tube from the tip of her nose to her earlobe and then to the bottom of her breastbone, and mark that length.",
+          ar: "قعّدها منتصبة، واتشيك على المنخرين والحاجز، وقيس الأنبوب من طرف منخرها لشحمة ودنها وبعدين لآخر عظمة القص، وعلّم الطول ده."
+        },
+        {
+          en: "Lubricate the tip, insert gently along the floor of the nostril, and ask her to swallow as it passes the throat. Do not use water to help her swallow when her swallow is unsafe.",
+          ar: "زيّت الطرف، وأدخله بهدوء على أرضية المنخر، واطلب منها تبلع وهو بيعدي الزور. ما تستخدمش مية تساعدها تبلع وبلعها غير آمن."
+        },
+        {
+          en: "Stop if she coughs, chokes, changes voice or struggles for breath, and check where the tube is before going further.",
+          ar: "وقّف لو كحت، أو اختنقت، أو صوتها اتغير، أو اتعبت في التنفس، واتشيك الأنبوب فين قبل ما تكمل."
+        },
+        {
+          en: "Aspirate and test the pH with a pH strip. A pH of 5.5 or below is consistent with gastric placement; if you cannot get aspirate or the reading is outside that range, get X-ray confirmation and do not feed.",
+          ar: "اسحب واختبر الحموضة بشريط pH. حموضة 5.5 أو أقل متوافقة مع مكان في المعدة؛ لو مش قادر تسحب أو القراية بره المدى، اعمل تأكيد بالأشعة وما تغذّيش."
+        },
+        {
+          en: "Secure the tube with tape that holds without pulling the nostril, mark it at the nostril, and record the length, the pH, the confirmation method and the time.",
+          ar: "ثبّت الأنبوب بلاصق ماسك بدون ما يشد المنخر، وعلّمه عند المنخر، وسجّل الطول والحموضة وطريقة التأكيد والساعة."
+        },
+        {
+          en: "Start the feed only after confirmation, with the head of the bed up, and re-check the mark and the position before each feed and before medicines.",
+          ar: "ابدأ التغذية بعد التأكيد بس، وراس السرير مرفوع، وأعد مراجعة العلامة والمكان قبل كل تغذية وقبل الأدوية."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Confirming the position by listening for a bubble of air with a syringe.",
+          ar: "تأكد المكان بسماع فقاعة هوا بالسرنجة."
+        },
+        {
+          en: "Feeding on an aspirate pH of 6 without X-ray confirmation because the patient 'seems fine'.",
+          ar: "تغذّي على حموضة شفط 6 بدون تأكيد بالأشعة لأن المريضة \"شكلها تمام\"."
+        },
+        {
+          en: "Forcing the tube past resistance in the throat.",
+          ar: "تدفع الأنبوب بالقوة بعد مقاومة في الزور."
+        },
+        {
+          en: "Giving her water to swallow when her swallow is unsafe.",
+          ar: "تديها مية تبلع وبلعها غير آمن."
+        },
+        {
+          en: "Not marking the tube, so a shift later nobody can tell it has moved.",
+          ar: "ما تعلّمش الأنبوب، فوردية بعدها محدش يعرف إنه اتحرك."
+        }
+      ],
+      escalate: [
+        {
+          en: "Coughing, choking, a voice change or difficulty breathing during insertion means the tube may be in the airway: stop, and if it is in the airway remove it and call for help.",
+          ar: "كحة، أو اختناق، أو تغير صوت، أو صعوبة تنفس أثناء الإدخال معناه الأنبوب ممكن يكون في مجرى الهوا: وقّف، ولو في مجرى الهوا اشيله واطلب مساعدة."
+        },
+        {
+          en: "Aspirate that is bloody, or a patient who develops chest pain or breathlessness after insertion, needs medical review before anything is given.",
+          ar: "شفط فيه دم، أو مريض بيشتكي ألم صدر أو نهجان بعد الإدخال، محتاج مراجعة طبية قبل إعطاء أي حاجة."
+        },
+        {
+          en: "A tube that has moved at the mark, or a feed that causes coughing and a falling saturation, means the feed stops and the position is re-confirmed.",
+          ar: "أنبوب اتحرك عند العلامة، أو تغذية بتعمل كحة وتشبع بينزل، معناه وقف التغذية وإعادة تأكيد المكان."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is pH testing the confirmation and not the sound of air?",
+          qAr: "ليه اختبار الحموضة هو التأكيد مش صوت الهوا؟",
+          a: "Because a bubble can be heard from a tube sitting in the airway or the oesophagus just as easily as from the stomach. The aspirate's acidity is evidence about where the tip actually is, and X-ray settles it when the pH cannot.",
+          aAr: "لأن الفقاعة ممكن تتسمع من أنبوب في مجرى الهوا أو المرئ بنفس سهولة المعدة. حموضة الشفط دليل على مكان الطرف فعلًا، والأشعة بتحسم لما الحموضة متجيبش."
+        },
+        {
+          q: "Why measure from nose to earlobe to breastbone?",
+          qAr: "ليه القياس من المنخر لشحمة الودن لعظمة القص؟",
+          a: "Because it estimates the length from the nostril to the stomach for this patient, so the tip is not left short in the oesophagus or pushed too far. It is a starting mark that the pH then verifies.",
+          aAr: "لأنه بيقدر الطول من المنخر للمعدة للمريضة دي، فالطرف ما يفضلش قصير في المرئ ولا يتدفع أكتر من اللازم. هي علامة بداية والحموضة بتأكدها."
+        },
+        {
+          q: "What would you say to her about the risk she asked about?",
+          qAr: "هتقول لها ايه عن الخطر اللي سألت عنه؟",
+          a: "That it is the exact risk the checks exist for: the tube is measured, inserted gently, and its position is proven before anything is put through it. Saying that plainly is part of getting her cooperation.",
+          aAr: "إن ده بالظبط الخطر اللي الفحوصات موجودة عشانه: الأنبوب بيتقاس، وبيتدخل بهدوء، ومكانه بيتثبت قبل ما أي حاجة تعدي فيه. قول ده بوضوح جزء من كسب تعاونها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-021",
@@ -4679,7 +4813,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "علّم مقدمي الرعاية وأعطِ إرشادات مكتوبة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 62-year-old man had a feeding tube placed through his abdominal wall five days ago after a stroke left him unable to swallow. Today the skin around the tube is red and tender over about two centimetres, there is a little yellowish discharge, and his temperature is 38.1. The feed is running at the target rate and he says the site stings when the feed goes in.",
+      patientAr: "راجل 62 سنة اتعمله أنبوب تغذية من جدار البطن من خمس أيام بعد جلطة خلت البلع مش ممكن. النهاردة الجلد حوالين الأنبوب أحمر ومؤلم على حوالي 2 سنتيمتر، وفيه شوية إفرازات مصفرة، وحرارته 38.1. التغذية شغالة على المعدل المستهدف وبيقول المكان بيحرقه لما التغذية تدخل.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "38.1 C"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "126/74 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "64 kg"
+        },
+        {
+          label: "Site",
+          labelAr: "مكان الأنبوب",
+          value: "2 cm redness, tender, yellowish discharge"
+        },
+        {
+          label: "Days since placement",
+          labelAr: "أيام من التركيب",
+          value: "5"
+        },
+        {
+          label: "Feed",
+          labelAr: "التغذية",
+          value: "running at target rate"
+        }
+      ],
+      reasoningEn: "A tube site in the first week is a fresh wound, and redness with discharge and a temperature is a site infection until proven otherwise. The tract is not mature yet, so the tube must not be rotated or pulled in the first days, and the external bumper has to be snug enough to stop leakage without pressing on the skin, because pressure there causes the skin to break down. Cleaning is with saline and a gentle technique, not alcohol or hydrogen peroxide, which damage the new tissue. The feed does not need to stop for a local infection, but the team does need to see it.",
+      reasoningAr: "مكان الأنبوب في الأسبوع الأول جرح جديد، والحمرة مع الإفرازات والحرارة عدوى موضعية لحد ما يثبت العكس. الممر لسه مش ناضج، فالأنبوب ما يتلفش ولا يتشد في الأيام الأولى، والحلقة الخارجية لازم تكون محكمة تمنع التسريب بدون ما تضغط على الجلد، لأن الضغط هناك بيكسر الجلد. التنظيف بمحلول ملح وبطريقة لطيفة، مش كحول ولا أكسجين ماء، لأنهم بيضروا النسيج الجديد. التغذية مش محتاجة تقف لعدوى موضعية، بس الفريق محتاج يشوف المكان.",
+      steps: [
+        {
+          en: "Assess and describe the site properly: how far the redness spreads, whether it is warm or indurated, the amount and colour of the discharge, and whether it smells.",
+          ar: "قيّم ووصف المكان صح: الحمرة بتوصل لفين، وهل سخنة أو متصلبة، وكمية الإفرازات ولونها، وهل ليها ريحة."
+        },
+        {
+          en: "Report it to the team with the temperature and ask for a wound swab and treatment as they direct, and record the description with the time.",
+          ar: "بلّغ الفريق مع الحرارة واطلب مسحة والعلاج زي ما يوجهوا، وسجّل الوصف مع الساعة."
+        },
+        {
+          en: "Clean around the tube with saline and gauze using a gentle circular technique, dry the skin, and leave it exposed to air when the policy allows.",
+          ar: "نضّف حوالين الأنبوب بمحلول ملح وشاش بحركة دايرة لطيفة، وجفّف الجلد، وسيبه معرّض للهوا لما السياسة تسمح."
+        },
+        {
+          en: "Check the external bumper: it should sit against the skin without pressing into it and without leaving a gap that leaks. Adjust only as the policy allows.",
+          ar: "اتشيك على الحلقة الخارجية: لازم تلمس الجلد بدون ما تغطس فيه وبدون فراغ بيسرّب. عدّلها في حدود ما السياسة بتسمح."
+        },
+        {
+          en: "Do not rotate or pull the tube in the first days, because the tract between the stomach and the skin has not formed yet.",
+          ar: "ما تلفّش ولا تشدش الأنبوب في الأيام الأولى، لأن الممر بين المعدة والجلد لسه ما اتكوّنش."
+        },
+        {
+          en: "Keep flushing before and after feeds and medicines as ordered, and give medicines one at a time in suitable forms so the tube does not block.",
+          ar: "كمّل الغسل قبل وبعد التغذية والأدوية زي الأمر، وادي الأدوية واحد واحد بأشكال مناسبة عشان الأنبوب ما يسدّش."
+        },
+        {
+          en: "Protect the skin from leakage with a barrier product the policy names, and re-check the site every shift so a small problem does not become a big one.",
+          ar: "احمي الجلد من التسريب بمنتج حاجز اللي السياسة بتسميه، وأعد فحص المكان كل شيفت عشان مشكلة صغيرة ما تبقاش كبيرة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Cleaning the site with alcohol or hydrogen peroxide, which damages the healing tissue.",
+          ar: "تنضف المكان بكحول أو أكسجين ماء، وده بيضر النسيج اللي بيتلتئم."
+        },
+        {
+          en: "Rotating the tube in the first days before the tract has formed.",
+          ar: "تلفّ الأنبوب في الأيام الأولى قبل ما الممر يتكوّن."
+        },
+        {
+          en: "Tightening the bumper hard against the skin to stop the leak.",
+          ar: "تشدد الحلقة بقوة على الجلد عشان تسد التسريب."
+        },
+        {
+          en: "Stopping the feed for a local site infection without a team decision.",
+          ar: "توقف التغذية لعدوى موضعية بدون قرار الفريق."
+        },
+        {
+          en: "Ignoring the discharge and dressing it without describing it, so nobody knows it is infected.",
+          ar: "تتجاهل الإفرازات وتغطيها بدون وصف، فمحدش يعرف إن فيه عدوى."
+        }
+      ],
+      escalate: [
+        {
+          en: "Spreading redness, a fever with a rising pulse, or a patient who looks unwell needs the team urgently, because a site infection can become a serious one.",
+          ar: "حمرة بتتوسع، أو حرارة مع نبض بيزيد، أو مريض شكله تعبان محتاج الفريق بسرعة، لأن عدوى المكان ممكن تبقى خطيرة."
+        },
+        {
+          en: "Severe abdominal pain with a rigid abdomen during or after a feed needs emergency review, because feed can leak into the abdomen if the tube has moved.",
+          ar: "ألم بطن شديد مع بطن متحجرة أثناء أو بعد التغذية محتاج مراجعة طوارئ، لأن التغذية ممكن تتسرب لجوه البطن لو الأنبوب اتحرك."
+        },
+        {
+          en: "The bumper sinking into the skin, or the tube being pulled in, needs the team the same shift because it causes pressure damage and blockage.",
+          ar: "الحلقة بتغطس في الجلد، أو الأنبوب بيتشد لجوه، محتاج الفريق في نفس الشيفت لأنه بيعمل ضرر ضغط وانسداد."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why can the feed continue while the site is infected?",
+          qAr: "ليه التغذية تكمل والمكان مصاب؟",
+          a: "Because the infection is in the skin around the tube, not in the gut, and stopping feeding costs him nutrition he needs. The site is treated and watched; the feed continues unless the team decides otherwise.",
+          aAr: "لأن العدوى في الجلد حوالين الأنبوب مش في الأمعاء، ووقف التغذية بيكلفه تغذية محتاجها. المكان بيتعالج ويتتابع؛ والتغذية تكمل إلا لو الفريق قرر غير كده."
+        },
+        {
+          q: "Why does the bumper matter so much?",
+          qAr: "ليه الحلقة مهمة للدرجة دي؟",
+          a: "Because it is a balance: too tight and it presses the skin until it breaks down, too loose and feed leaks onto the skin and burns it. The right position is snug against the skin without pressure.",
+          aAr: "لأنها توازن: مشدودة أكتر من اللازم بتضغط الجلد لحد ما يتكسر، ومرتخية بتسرّب التغذية على الجلد وتحرقه. المكان الصح محكم على الجلد بدون ضغط."
+        },
+        {
+          q: "What would you check before assuming the feed caused the sting?",
+          qAr: "هتشيك على ايه قبل ما تفترض إن التغذية عملت الحرقة؟",
+          a: "Whether it stings during the feed only or all the time, the rate, the temperature of the feed, leakage at the site, and whether the tube has moved. The description of when it happens is the clue.",
+          aAr: "هل الحرقة وقت التغذية بس ولا طول الوقت، والمعدل، وحرارة التغذية، والتسريب عند المكان، وهل الأنبوب اتحرك. وصف امتى بتحصل هو الخيط."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-022",
@@ -4780,7 +5048,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "راجع الخطة دورياً مع أخصائي التغذية"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 74-year-old man is on nasogastric feeding after a stroke. Over the last day he has had five loose stools and the skin around his bottom is red and sore. He is on intravenous antibiotics for a chest infection and takes a liquid paracetamol that contains sorbitol. The nurse on the last shift stopped the feed when the diarrhoea started.",
+      patientAr: "راجل 74 سنة على تغذية بأنبوب أنفي معدي بعد جلطة. في آخر يوم عنده خمس مرات براز سايب والجلد حوالين مؤخرته أحمر ومؤلم. بياخد مضاد حيوي وريدي لعدوى صدر، وبياخد باراسيتامول سائل فيه سوربيتول. الممرضة في الوردية اللي فاتت وقفت التغذية لما الإسهال بدأ.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.4 C"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "116/70 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "95% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "66 kg"
+        },
+        {
+          label: "Stools",
+          labelAr: "البراز",
+          value: "5 loose in 24 hours"
+        },
+        {
+          label: "Skin",
+          labelAr: "الجلد",
+          value: "red and sore around the bottom"
+        }
+      ],
+      reasoningEn: "Diarrhoea on a tube feed usually has a cause, and stopping the feed is the one response that removes his nutrition without removing the cause. The common ones are the antibiotics he is already on, the sorbitol in the liquid paracetamol, the rate of the feed, how long a container has been hanging, and contamination during handling. Antibiotics also raise the question of a C. difficile infection, which is the one cause you cannot afford to miss. The plan is to look for the cause, keep feeding where it is safe, and protect his skin in the meantime.",
+      reasoningAr: "الإسهال مع التغذية بالأنبوب عادة له سبب، ووقف التغذية هو التصرف الوحيد اللي بيشيل تغذيته بدون ما يشيل السبب. الأسباب الشائعة هي المضاد الحيوي اللي هو عليه أصلًا، والسوربيتول في الباراسيتامول السائل، ومعدل التغذية، وقد ايه العلبة فضلت معلقة، والتلوث أثناء التعامل. والمضاد الحيوي كمان بيرفع سؤال عدوى كلوستريديوم ديفيسيل، وهو السبب الوحيد اللي مش مسموح يفوتك. الخطة إنك تدور على السبب، وتكمّل التغذية حيث آمن، وتحمي جلده في الوقت ده.",
+      steps: [
+        {
+          en: "Assess the diarrhoea properly: how many stools, what they look like, whether there is blood or mucus, and whether he has abdominal pain or a distended abdomen.",
+          ar: "قيّم الإسهال صح: كام مرة، وشكل البراز، وهل فيه دم أو مخاط، وهل عنده ألم بطن أو بطن منتفخة."
+        },
+        {
+          en: "Ask the team whether a stool sample is needed for C. difficile, given the antibiotics, and report the frequency rather than the word 'diarrhoea'.",
+          ar: "اسأل الفريق لو محتاجين عينة براز لعدوى كلوستريديوم ديفيسيل بسبب المضاد الحيوي، وبلّغ بالتكرار مش بكلمة \"إسهال\"."
+        },
+        {
+          en: "Review his medicines with the pharmacist for liquid excipients like sorbitol, and ask for a formulation without them if one exists.",
+          ar: "راجع أدويته مع الصيدلي على الإضافات السائلة زي السوربيتول، واطلب شكل بدونها لو موجود."
+        },
+        {
+          en: "Check the feed itself: the rate, the hang time of the container, how it is stored, and hand hygiene and clean technique when setting it up.",
+          ar: "اتشيك على التغذية نفسها: المعدل، ومدة تعليق العلبة، وتخزينها، ونظافة الإيد والتقنية النظيفة عند التجهيز."
+        },
+        {
+          en: "Discuss the feed with the dietitian: a slower rate, a different formula, or one with fibre may suit him better than stopping altogether.",
+          ar: "ناقش التغذية مع الأخصائي: معدل أبطأ، أو تركيبة مختلفة، أو واحدة فيها ألياف ممكن تناسبه أكتر من الوقف الكامل."
+        },
+        {
+          en: "Protect the skin: clean gently, dry, use a barrier cream, and check it every shift, because sore broken skin is its own problem.",
+          ar: "احمي الجلد: نضّف بلطف، وجفّف، واستخدم كريم حاجز، وافحصه كل شيفت، لأن الجلد المتقرح مشكلة لوحده."
+        },
+        {
+          en: "Monitor hydration and electrolytes with the fluid balance, and record the intake, the output and the stool chart so the next shift sees the trend.",
+          ar: "راقب الجفاف والأملاح مع ميزان السوائل، وسجّل المدخول والمخرج وكارت البراز عشان الوردية الجاية تشوف الاتجاه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Stopping the feed as the first response to diarrhoea, which loses nutrition and finds nothing.",
+          ar: "توقف التغذية كأول رد على الإسهال، فبتخسر التغذية ومبتلاقيش حاجة."
+        },
+        {
+          en: "Giving an antidiarrhoeal before excluding C. difficile.",
+          ar: "تدي مضاد إسهال قبل استبعاد كلوستريديوم ديفيسيل."
+        },
+        {
+          en: "Ignoring the sorbitol in the liquid medicine because it is 'only a syrup'.",
+          ar: "تتجاهل السوربيتول في الدواء السائل لأنه \"مجرد شراب\"."
+        },
+        {
+          en: "Leaving a container hanging for a whole shift.",
+          ar: "تسيب العلبة معلقة وردية كاملة."
+        },
+        {
+          en: "Leaving the skin sore and untreated because the diarrhoea is the main problem.",
+          ar: "تسيب الجلد متقرح بدون علاج لأن الإسهال هو المشكلة الأساسية."
+        }
+      ],
+      escalate: [
+        {
+          en: "Bloody diarrhoea, or diarrhoea with a raised temperature and a rising white count on antibiotics, needs C. difficile testing and review the same shift.",
+          ar: "إسهال فيه دم، أو إسهال مع حرارة عالية وكريات بيضاء بتزيد على مضاد حيوي، محتاج تحليل كلوستريديوم ومراجعة في نفس الشيفت."
+        },
+        {
+          en: "A distended abdomen with vomiting and absent bowel sounds means the feed must stop and the team must see him now.",
+          ar: "بطن منتفخة مع ترجيع وغياب أصوات الأمعاء معناه وقف التغذية والفريق لازم يشوفه حالًا."
+        },
+        {
+          en: "Coughing during a feed, a falling saturation or a new fever means aspiration and needs the doctor now.",
+          ar: "كحة أثناء التغذية، أو تشبع بينزل، أو حرارة جديدة معناه شفط ومحتاج الطبيب حالًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is stopping the feed the wrong first move?",
+          qAr: "ليه وقف التغذية أول تصرف غلط؟",
+          a: "Because it treats the symptom by removing his nutrition while the cause - the antibiotic, the sorbitol, the rate or the hygiene - carries on. He ends up underfed and still has diarrhoea.",
+          aAr: "لأنه بيعالج العرض بشيل تغذيته والسبب - المضاد الحيوي، أو السوربيتول، أو المعدل، أو النظافة - لسه موجود. فينتهي بنقص تغذية وإسهال زي ما هو."
+        },
+        {
+          q: "Which cause would you rule out first, and why?",
+          qAr: "أنهي سبب تستبعده الأول، وليه؟",
+          a: "C. difficile, because he is on antibiotics and it is the cause that becomes dangerous if it is missed. The others make him uncomfortable; that one makes him seriously ill.",
+          aAr: "كلوستريديوم ديفيسيل، لأنه على مضاد حيوي وهو السبب اللي بيبقى خطر لو فات. الباقي بيتعبه؛ ده بيمرّضه بشدة."
+        },
+        {
+          q: "What does the sorbitol tell you about 'just a syrup'?",
+          qAr: "السوربيتول بيقولك ايه عن \"مجرد شراب\"؟",
+          a: "That liquid medicines carry active excipients. Sorbitol is a sugar alcohol that pulls water into the bowel, and a few doses a day is enough to cause loose stools in a patient on tube feeding.",
+          aAr: "إن الأدوية السائلة شايلة إضافات فاعلة. السوربيتول كحول سكري بيسحب مية للأمعاء، وكام جرعة في اليوم كفاية تعمل براز سايب في مريض على تغذية بالأنبوب."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-023",
@@ -4881,7 +5283,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "عقامة صارمة فالخط طريق رئيسي للعدوى"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 58-year-old woman with a bowel obstruction is on nutrition given into a central line because her gut cannot be used. Her glucose is 12.8, her potassium is 3.4 and her phosphate is 0.6. She has been on it for two days. The bag has been running for 24 hours and the rate was increased an hour ago because the last bag finished late.",
+      patientAr: "سيدة 58 سنة عندها انسداد أمعاء وبتاخد تغذية في خط مركزي لأن أمعاءها مش ممكن استخدامها. سكرها 12.8، والبوتاسيوم 3.4، والفوسفات 0.6. بقالها يومين عليه. الكيس شغال من 24 ساعة، والمعدل اتزود من ساعة لأن الكيس اللي فات خلص متأخر.",
+      vitals: [
+        {
+          label: "Glucose",
+          labelAr: "السكر",
+          value: "12.8 mmol/L"
+        },
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "3.4 mmol/L"
+        },
+        {
+          label: "Phosphate",
+          labelAr: "الفوسفات",
+          value: "0.6 mmol/L"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "122/74 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "92/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.6 C"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "58 kg"
+        },
+        {
+          label: "Bag running",
+          labelAr: "مدة الكيس",
+          value: "24 hours"
+        }
+      ],
+      reasoningEn: "Nutrition into a vein bypasses the gut and the safeguards that come with it: the glucose rises fast, potassium and phosphate are driven into cells, and the line itself is a direct route into the bloodstream. Two things here are already wrong. The bag has been hanging 24 hours, when the hang time for a lipid-containing bag is much shorter and the emulsion can separate. And the rate was increased to catch up, which is the classic way to produce hyperglycaemia and refeeding problems. The rate is set by the prescription and changed only by the team, and the electrolytes are checked rather than assumed.",
+      reasoningAr: "التغذية في الوريد بتتخطى الأمعاء وضماناتها: السكر بيطلع بسرعة، والبوتاسيوم والفوسفات بيتدفعوا لجوه الخلايا، والخط نفسه طريق مباشر للدم. حاجتين هنا غلط أصلًا. الكيس معلق 24 ساعة، ومدة تعليق كيس فيه دهون أقصر بكتير والمستحلب ممكن ينفصل. والمعدل اتزود للتعويض، وده الطريقة الكلاسيكية لإنتاج سكر عالي ومشاكل إعادة تغذية. المعدل بيتحدد بالوصفة وبيتغير من الفريق بس، والأملاح بتتقاس مش بتتفترض.",
+      steps: [
+        {
+          en: "Check the bag against the prescription: contents, volume, rate, and how long it has been hanging. A lipid-containing bag has a much shorter hang time than 24 hours, and the policy figure governs.",
+          ar: "راجع الكيس على الوصفة: المحتوى، والحجم، والمعدل، وقد ايه معلق. الكيس اللي فيه دهون مدة تعليقه أقصر بكتير من 24 ساعة، ورقم السياسة بيحكم."
+        },
+        {
+          en: "Inspect the bag before and during use for separation, a creamy layer, particles or a change in colour, and do not use it if any of those are present.",
+          ar: "افحص الكيس قبل وأثناء الاستخدام على انفصال، أو طبقة كريمية، أو جزيئات، أو تغير لون، وما تستخدمهوش لو فيه أي حاجة منهم."
+        },
+        {
+          en: "Report the rate change and the glucose of 12.8 to the team, and put the rate back to the prescribed figure rather than catching up.",
+          ar: "بلّغ الفريق بتغيير المعدل والسكر 12.8، ورجّع المعدل للرقم المكتوب بدل ما تعوّض."
+        },
+        {
+          en: "Report the potassium of 3.4 and the phosphate of 0.6 with the two days of feeding, because that is the refeeding picture and it needs replacing as prescribed.",
+          ar: "بلّغ بالبوتاسيوم 3.4 والفوسفات 0.6 مع يومين تغذية، لأن دي صورة إعادة التغذية ومحتاجة تعويض حسب الأمر."
+        },
+        {
+          en: "Monitor glucose at the interval the protocol sets, with electrolytes, fluid balance, daily weight and temperature.",
+          ar: "راقب السكر بالميعاد اللي البروتوكول بيحدده، مع الأملاح، وميزان السوائل، والوزن اليومي، والحرارة."
+        },
+        {
+          en: "Use the line aseptically: hand hygiene, clean the hub, and use only the lumen designated for the nutrition, not for blood draws or other medicines.",
+          ar: "استخدم الخط بتقنية معقمة: نظافة إيد، وتنضيف الوصلة، واستخدم اللومن المخصص للتغذية بس، مش لسحب دم أو أدوية تانية."
+        },
+        {
+          en: "Never stop it abruptly without the team's plan, because an abrupt stop can drop the glucose, and record everything you changed.",
+          ar: "ما توقفهوش فجأة بدون خطة الفريق، لأن الوقف المفاجئ بينزّل السكر، وسجّل كل حاجة غيّرتها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Increasing the rate to catch up when a bag finishes late.",
+          ar: "تزوّد المعدل للتعويض لما الكيس يخلص متأخر."
+        },
+        {
+          en: "Using a bag that has been hanging for a whole day, or one that looks separated.",
+          ar: "تستخدم كيس معلق يوم كامل، أو واحد شكله منفصل."
+        },
+        {
+          en: "Drawing blood or giving other medicines through the nutrition lumen.",
+          ar: "تسحب دم أو تدي أدوية تانية من لومن التغذية."
+        },
+        {
+          en: "Watching the glucose and ignoring phosphate and potassium.",
+          ar: "تراقب السكر وتتجاهل الفوسفات والبوتاسيوم."
+        },
+        {
+          en: "Stopping the infusion abruptly when the bag runs out.",
+          ar: "توقف التسريب فجأة لما الكيس يخلص."
+        }
+      ],
+      escalate: [
+        {
+          en: "Fever with shivering during the infusion, or redness at the line site, means the line may be infected: stop the infusion, tell the doctor and get cultures as ordered.",
+          ar: "حرارة مع رجفة أثناء التسريب، أو حمرة عند مكان الخط، معناه الخط ممكن يكون مصاب: وقّف التسريب، وبلّغ الطبيب، وخد مزارع حسب الأمر."
+        },
+        {
+          en: "Sudden breathlessness or chest pain during a line procedure needs emergency review, because air can enter the circulation.",
+          ar: "نهجان مفاجئ أو ألم صدر أثناء التعامل مع الخط محتاج مراجعة طوارئ، لأن الهوا ممكن يدخل الدورة الدموية."
+        },
+        {
+          en: "A glucose that is very high with ketones, or a sudden low after stopping the infusion, needs the team immediately.",
+          ar: "سكر عالي جدًا مع كيتونات، أو هبوط مفاجئ بعد وقف التسريب، محتاج الفريق فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is 'catching up' the rate so dangerous?",
+          qAr: "ليه تعويض المعدل خطر للدرجة دي؟",
+          a: "Because the prescription is written for a steady rate over a set time, and running it faster delivers more glucose and more solute than the body is set up for. It is the quickest way to hyperglycaemia and to refeeding problems.",
+          aAr: "لأن الوصفة مكتوبة لمعدل ثابت على وقت محدد، وتشغيله أسرع بيوصل سكر وأملاح أكتر من اللي الجسم متظبط عليه. ده أسرع طريق لسكر عالي ومشاكل إعادة تغذية."
+        },
+        {
+          q: "Why does the phosphate matter more here than in oral feeding?",
+          qAr: "ليه الفوسفات أهم هنا من التغذية بالفم؟",
+          a: "Because intravenous nutrition delivers the full load straight into the blood without the gut slowing it down, so phosphate drops faster and harder. It is checked early and replaced, not waited on.",
+          aAr: "لأن التغذية الوريدية بتوصل الحمل كامل للدم مباشرة بدون الأمعاء تبطّأه، فالفوسفات بينزل أسرع وأشد. بيتقاس بدري ويتعوّض، مش بيتستنى."
+        },
+        {
+          q: "What makes this line different from any other cannula?",
+          qAr: "ايه اللي بيخلي الخط ده مختلف عن أي كانيولا تانية؟",
+          a: "It goes to a large central vein and stays for days, so any contamination has a direct route to the bloodstream. That is why the aseptic technique and the dedicated lumen are not optional extras.",
+          aAr: "بيروح وريد مركزي كبير وبيفضل أيام، فأي تلوث له طريق مباشر للدم. عشان كده التقنية المعقمة واللومن المخصص مش كماليات."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-024",
