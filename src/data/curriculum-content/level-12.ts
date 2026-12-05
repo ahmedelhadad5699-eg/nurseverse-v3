@@ -6770,7 +6770,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "التعافي ممكن فقُله"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 36-year-old man is seen after a car accident four months ago in which his brother died. He has flashbacks, nightmares, avoids driving and startles at any loud noise. He has been drinking in the evenings to sleep.",
+      patientAr: "راجل 36 سنة جاي بعد حادثة عربية من 4 شهور مات فيها أخوه. عنده استرجاعات وكوابيس، وبيتجنب السواقة، وبيتفزع من أي صوت عالي. بيشرب بالليل عشان ينام.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Sleep",
+          labelAr: "النوم",
+          value: "3-4 hours, nightmares"
+        },
+        {
+          label: "Flashbacks",
+          labelAr: "الاسترجاعات",
+          value: "several a week"
+        },
+        {
+          label: "Alcohol",
+          labelAr: "الكحول",
+          value: "most evenings to sleep"
+        },
+        {
+          label: "Avoidance",
+          labelAr: "التجنب",
+          value: "does not drive"
+        }
+      ],
+      reasoningEn: "Flashbacks, nightmares, avoidance of what reminds him, a startle response and sleep that has gone wrong four months after a traumatic death is post-traumatic stress, and it is a normal response to an abnormal event rather than a weakness. The care is not to make him tell the story: the assessment records what he can say, what he avoids and how the sleep and the alcohol are, and the alcohol is raised as a problem that will make the sleep worse rather than as a moral failing. The grounding skills and the breathing are taught and practised, and the referral is to the treatment the protocol names. The risk is asked about, because the death of a brother and the drinking together raise it, and the safety of his driving is recorded as a practical matter.",
+      reasoningAr: "استرجاعات وكوابيس وتجنب اللي بيفكّره وتفزع من الأصوات ونوم باظ بعد 4 شهور من موت في حادثة هي ضغط نفسي تالي للصدمة، وهو رد طبيعي لحدث غير طبيعي مش ضعف. الرعاية مش إننا نخليه يحكي القصة: التقييم بيسجّل اللي يقدر يقوله، واللي بيتجنبه، والنوم والكحول عاملين ايه، والكحول بيتفتح كمشكلة هتوحّش النوم مش كعيبه أخلاقي. مهارات التوجيه للواقع والتنفس بتتعلم وتتدرب، والتحويل للعلاج اللي البروتوكول بيسميه. الخطورة بتتسال، لأن موت الأخ والشرب مع بعض بيرفعوها، وسلامة سواقته بتتسجل كمسألة عملية.",
+      steps: [
+        {
+          en: "Ask and record what he can say about the event, without pressing for detail, and record what he avoids.",
+          ar: "اسأل وسجّل اللي يقدر يقوله عن الحدث، بدون ضغط للتفاصيل، وسجّل اللي بيتجنبه."
+        },
+        {
+          en: "Record the sleep, the nightmares, the flashbacks and the startle, and how often they happen.",
+          ar: "سجّل النوم والكوابيس والاسترجاعات والتفزع، وكل قد ايه بيحصلوا."
+        },
+        {
+          en: "Ask and record the alcohol: how much, how often and what it is for, and say plainly that it makes the sleep worse.",
+          ar: "اسأل وسجّل الكحول: قد ايه، وكل قد ايه، ولإيه، وقول بوضوح إنه بيوحّش النوم."
+        },
+        {
+          en: "Ask the risk question directly and record the answer, and ask about the driving.",
+          ar: "اسأل سؤال الخطورة مباشرة وسجّل الإجابة، واسأل عن السواقة."
+        },
+        {
+          en: "Teach and practise the grounding and the breathing in the room, and record what he could do.",
+          ar: "علّم واتدرب على التوجيه للواقع والتنفس في الأوضة، وسجّل اللي قدر يعمله."
+        },
+        {
+          en: "Record the referral to the treatment the protocol names and the date, and record what he was told about it.",
+          ar: "سجّل التحويل للعلاج اللي البروتوكول بيسميه والتاريخ، وسجّل اللي اتقاله عنه."
+        },
+        {
+          en: "Do not ask him to describe the accident in detail, and record what was not asked.",
+          ar: "ما تطلبش منه يوصف الحادثة بالتفصيل، وسجّل اللي ما اتسألش."
+        },
+        {
+          en: "Record the plan, the review and the safety net, and check he can repeat the grounding steps.",
+          ar: "سجّل الخطة والمراجعة وشبكة الأمان، واتأكد إنه يقدر يكرر خطوات التوجيه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Asking him to describe the accident in detail to process it.",
+          ar: "تطلب منه يوصف الحادثة بالتفصيل عشان يتعامل معاها."
+        },
+        {
+          en: "Telling him he should be over it by now.",
+          ar: "تقول له المفروض تكون عديته خلاص."
+        },
+        {
+          en: "Not asking about the alcohol.",
+          ar: "ما تسألش عن الكحول."
+        },
+        {
+          en: "Telling him to stop drinking without addressing the sleep.",
+          ar: "تقول له يبطّل شرب بدون معالجة النوم."
+        },
+        {
+          en: "Skipping the risk question.",
+          ar: "تفوّت سؤال الخطورة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A risk answer showing thoughts of suicide, or a wish to join his brother, needs immediate senior review.",
+          ar: "إجابة خطورة بتوري أفكار انتحار، أو رغبة يلحق بأخوه، محتاجة مراجعة senior فورية."
+        },
+        {
+          en: "Drinking that is increasing, or withdrawal symptoms when he stops, needs the doctor the same visit.",
+          ar: "شرب بيزيد، أو أعراض انسحاب لما يوقف، محتاج الطبيب نفس الزيارة."
+        },
+        {
+          en: "Driving while having flashbacks, or any plan to harm himself, needs the team told at once.",
+          ar: "سواقة وهو عنده استرجاعات، أو أي خطة لإيذاء نفسه، لازم الفريق يتقاله فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Do I have to talk about the accident?",
+          qAr: "لازم أتكلم عن الحادثة؟",
+          a: "No. You do not have to describe it for me to help, and the treatment does not depend on retelling it. What matters now is the sleep, the flashbacks and the drinking.",
+          aAr: "لأ. مش لازم توصفها عشان أقدر أساعد، والعلاج مش بيعتمد على إعادة الحكي. المهم دلوقتي النوم والاسترجاعات والشرب."
+        },
+        {
+          q: "Is it normal to still see it?",
+          qAr: "طبيعي إني لسه شايفها؟",
+          a: "It is a common response after something like that, and it is treatable. It is not a sign that you are weak or that you are losing your mind.",
+          aAr: "ده رد شائع بعد حاجة زي كده، وبيتعالج. مش علامة إنك ضعيف ولا إنك بتفقد عقلك."
+        },
+        {
+          q: "Does the drinking matter?",
+          qAr: "الشرب بيفرق؟",
+          a: "Yes. It puts you to sleep and then breaks the sleep later, and it stops the nightmares being worked through. It is one of the things the plan changes.",
+          aAr: "أيوه. بينيمك وبعدين بيقطع النوم، وبيمنع الكوابيس إنها تتعالج. ده واحد من الحاجات اللي الخطة بتغيرها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-030",
@@ -6870,7 +7008,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "راجع الحاجة سنوياً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 9-year-old boy is referred because he cannot sit still in class, loses his things, interrupts and has not finished a task in months. He is bright and talks well. His teacher says he is lazy and his mother is exhausted.",
+      patientAr: "ولد 9 سنين محول لأنه مش قادر يقعد في الفصل، وبيضيع حاجاته، وبيقطع الكلام، وما خلّصش مهمة من شهور. ذكي وبيتكلم كويس. مدرسته بتقول عليه كسول وأمه تعبانة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.6 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "92/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "99% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "28 kg"
+        },
+        {
+          label: "Sleep",
+          labelAr: "النوم",
+          value: "7 hours, hard to settle"
+        },
+        {
+          label: "Attention",
+          labelAr: "الانتباه",
+          value: "short, easily distracted"
+        },
+        {
+          label: "School",
+          labelAr: "المدرسة",
+          value: "behind in most subjects"
+        }
+      ],
+      reasoningEn: "Inattention, losing things, interrupting and never finishing, present in more than one place and for months, in a child who is bright and talks well, is the picture of attention deficit hyperactivity, and the assessment is about where it happens and for how long rather than about whether he is lazy. The same questions are asked of the home and the school, because it has to be present in both, and the hearing and the sleep and the vision are checked because each of them can look like this. The care is the structure, the routine, the short instructions and the praise for what he finishes, and the parents are given something practical rather than a label. Nothing is diagnosed in the clinic by the nurse, and the weight and the sleep are recorded because they matter for whatever treatment follows.",
+      reasoningAr: "قلة الانتباه وضياع الحاجات وقطع الكلام وعدم إكمال المهام، موجودة في أكتر من مكان ولمدة شهور، في طفل ذكي وبيتكلم كويس، هي صورة نقص الانتباه وفرط النشاط، والتقييم عن فين بيحصل ومن امتى مش إذا كان كسول. نفس الأسئلة بتتسال للبيت والمدرسة، لأنه لازم يكون موجود في الاتنين، والسمع والنوم والنظر بيتفحصوا لأن كل واحد فيهم ممكن يبان كده. الرعاية هي التنظيم والروتين والتعليمات القصيرة والمدح على اللي بيخلصه، والأهل بيديهم حاجة عملية مش تسمية. مفيش تشخيص بيتعمل في العيادة من الممرضة، والوزن والنوم بيتسجلوا لأنهم مهمين لأي علاج بعد كده.",
+      steps: [
+        {
+          en: "Ask and record the symptoms in detail: where they happen, since when, and what they stop him doing.",
+          ar: "اسأل وسجّل الأعراض بالتفصيل: بتحصل فين، ومن امتى، وبتمنعه يعمل ايه."
+        },
+        {
+          en: "Ask the same questions about the school and record the teacher's account as well as the mother's.",
+          ar: "اسأل نفس الأسئلة عن المدرسة وسجّل كلام المدرسة وكلام الأم."
+        },
+        {
+          en: "Record the hearing, the vision and the sleep, and report what needs checking.",
+          ar: "سجّل السمع والنظر والنوم، وبلّغ عن اللي محتاج فحص."
+        },
+        {
+          en: "Record the growth and the weight, and record the observations, because they matter for the plan.",
+          ar: "سجّل النمو والوزن، وسجّل العلامات، لأنهم مهمين للخطة."
+        },
+        {
+          en: "Give the parents practical steps: the routine, the short instructions, the one task at a time and the praise for finishing, and record what was taught.",
+          ar: "ادي الأهل خطوات عملية: الروتين، والتعليمات القصيرة، ومهمة واحدة في المرة، والمدح على الإكمال، وسجّل اللي اتعلم."
+        },
+        {
+          en: "Do not call him lazy and do not give a diagnosis, and record what was said instead.",
+          ar: "ما تقولش عليه كسول وما تديش تشخيص، وسجّل اللي اتقال بدله."
+        },
+        {
+          en: "Record the referral for the assessment the protocol names and the date, and record what the school will be asked for.",
+          ar: "سجّل التحويل للتقييم اللي البروتوكول بيسميه والتاريخ، وسجّل المدرسة هيتطلب منها ايه."
+        },
+        {
+          en: "Record the plan and the review, and check the parents can repeat the three things to start with.",
+          ar: "سجّل الخطة والمراجعة، واتأكد إن الأهل يقدروا يكرروا التلات حاجات اللي يبدأوا بيها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling the parents he is lazy or badly brought up.",
+          ar: "تقول للأهل إنه كسول أو متربي غلط."
+        },
+        {
+          en: "Diagnosing him in the clinic.",
+          ar: "تشخصه في العيادة."
+        },
+        {
+          en: "Not asking the school.",
+          ar: "ما تسألش المدرسة."
+        },
+        {
+          en: "Telling them to punish him more.",
+          ar: "تقولهم يعاقبوه أكتر."
+        },
+        {
+          en: "Not checking the hearing and the sleep.",
+          ar: "ما تفحصش السمع والنوم."
+        }
+      ],
+      escalate: [
+        {
+          en: "A sudden change in behaviour, a loss of skills or a new difficulty at school needs urgent review, because it is not the usual pattern.",
+          ar: "تغير مفاجئ في السلوك، أو فقدان مهارات، أو صعوبة جديدة في المدرسة، محتاج مراجعة عاجلة، لأنه مش النمط المعتاد."
+        },
+        {
+          en: "No sleep at all, or a weight falling, needs the doctor the same visit.",
+          ar: "عدم نوم خالص، أو وزن بينزل، محتاج الطبيب نفس الزيارة."
+        },
+        {
+          en: "Any concern about safety at home, or a parent who cannot cope, needs the team told the same day.",
+          ar: "أي قلق عن الأمان في البيت، أو أهل مش قادرين يتعاملوا، لازم الفريق يتقاله نفس اليوم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is he just lazy?",
+          qAr: "هو كسول وخلاص؟",
+          a: "No. He is bright and he talks well, and he cannot hold his attention long enough to finish, which is not the same as not wanting to. That is why the questions are about where it happens and since when.",
+          aAr: "لأ. هو ذكي وبيتكلم كويس، ومش قادر يمسك انتباهه كفاية عشان يخلص، وده مش زي إنه مش عايز. عشان كده الأسئلة عن فين بيحصل ومن امتى."
+        },
+        {
+          q: "Does he need medicine?",
+          qAr: "محتاج دوا؟",
+          a: "That is for the assessment team to decide with you, and it is not something decided today. What starts today is the routine, the short instructions and the praise, which help whatever else is decided.",
+          aAr: "ده قرار فريق التقييم معاكم، ومش حاجة بتتقرر النهاردة. اللي بيبدأ النهاردة هو الروتين والتعليمات القصيرة والمدح، ودول بيساعدوا مهما اتقرر بعد كده."
+        },
+        {
+          q: "What can the school do?",
+          qAr: "المدرسة تعمل ايه؟",
+          a: "Seat him near the teacher, give one instruction at a time, check he has written the task down, and praise what he finishes. The assessment will ask the school for their account, and that is written.",
+          aAr: "يقعدوه قريب من المدرس، ويعطوه تعليمات واحدة في المرة، ويتأكدوا إنه كتب المهمة، ويمدحوا اللي بيخلصه. التقييم هيطلب من المدرسة كلامها، وده مكتوب."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-031",
@@ -6970,7 +7246,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "احترم الاستقلال واشرح الخيارات"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 7-year-old boy with autism is admitted for a dental extraction. He does not speak, covers his ears at noise and will not let anyone near his mouth. The ward is busy and the lights are bright. His mother says he needs time to settle.",
+      patientAr: "ولد 7 سنين عنده توحد متحجز لخلع سن. ما بيتكلمش، وبيغطي ودانه من الصوت، ومش بيخلي حد يقرب من بقه. القسم مليان والنور قوي. أمه بتقول محتاج وقت يهدى.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.9 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "112/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Speech",
+          labelAr: "الكلام",
+          value: "non-verbal"
+        },
+        {
+          label: "Noise",
+          labelAr: "الصوت",
+          value: "covers ears"
+        },
+        {
+          label: "Examination",
+          labelAr: "الفحص",
+          value: "will not allow the mouth"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "22 kg"
+        }
+      ],
+      reasoningEn: "The behaviour here is communication: covering his ears says the noise is too much, and refusing to let anyone near his mouth says the examination is frightening, and the care is to change the environment and the approach rather than to insist. The mother knows what works, so she is asked first and her answer is the plan, and the changes are the quiet space, the lower light, the fewer people, the same words each time and the time to settle before anything is attempted. The examination is done in the way that works for him, with the desensitisation and the visual support the protocol names, and it is recorded what he tolerated and what he did not. Nothing is forced, and the pain and the dental problem are still treated, because doing nothing is not an option either.",
+      reasoningAr: "السلوك هنا تواصل: تغطية ودانه بتقول إن الصوت كتير، ورفض إن حد يقرب من بقه بيقول إن الفحص مخيف، والرعاية هي تغيير البيئة والطريقة مش الإصرار. الأم عارفة اللي بينفع، فبتتسأل الأول وإجابتها هي الخطة، والتغييرات هي المكان الهادي، والنور الأقل، وناس أقل، ونفس الكلام كل مرة، والوقت يهدى قبل ما نحاول أي حاجة. الفحص بيتعمل بالطريقة اللي تنفع معاه، بالتعريض التدريجي والدعم البصري اللي البروتوكول بيسميهم، وبيتسجل اللي احتمله واللي ما احتملهوش. مفيش حاجة بتتجبر، والألم ومشكلة السن لسه بيتعالجوا، لأن عدم العمل مش خيار كمان.",
+      steps: [
+        {
+          en: "Ask the mother what works for him and record her answer as the plan, in her words.",
+          ar: "اسأل الأم ايه اللي بينفع معاه وسجّل إجابتها كخطة، بكلامها."
+        },
+        {
+          en: "Record what he does and what it seems to communicate, without calling it behaviour, and record the triggers.",
+          ar: "سجّل بيعمل ايه وشكله بيقول ايه، بدون ما تسميه سلوك، وسجّل المحفزات."
+        },
+        {
+          en: "Reduce the noise, the light and the number of people, and record what was changed.",
+          ar: "قلل الصوت والنور وعدد الناس، وسجّل اللي اتغير."
+        },
+        {
+          en: "Give him time to settle before anything is attempted, and record how long it took.",
+          ar: "اديه وقت يهدى قبل ما نحاول أي حاجة، وسجّل خد وقت قد ايه."
+        },
+        {
+          en: "Use the same short words, the visual support and the gradual approach the protocol names, and record what he tolerated.",
+          ar: "استخدم نفس الكلمات القصيرة والدعم البصري والتعريض التدريجي اللي البروتوكول بيسميهم، وسجّل اللي احتمله."
+        },
+        {
+          en: "Do not force the examination and do not restrain him for it, and record what was done instead.",
+          ar: "ما تجبرش الفحص وما تكبسوش عشانه، وسجّل اللي اتعمل بدله."
+        },
+        {
+          en: "Report the pain and the dental problem to the doctor with what he tolerated, and record what was ordered.",
+          ar: "بلّغ الطبيب بالألم ومشكلة السن مع اللي احتمله، وسجّل اللي اتطلب."
+        },
+        {
+          en: "Record the plan and the handover, including what worked, so the next shift starts from there.",
+          ar: "سجّل الخطة والتسليم، بما فيه اللي نفع، عشان الوردية الجاية تبدأ منه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Holding him down for the examination.",
+          ar: "تكبسه للفحص."
+        },
+        {
+          en: "Telling him to stop covering his ears.",
+          ar: "تقول له بطّل تغطي ودانه."
+        },
+        {
+          en: "Not asking the mother what works.",
+          ar: "ما تسألش الأم ايه اللي بينفع."
+        },
+        {
+          en: "Doing everything at once to get it over with.",
+          ar: "تعمل كل حاجة مرة واحدة عشان تخلص."
+        },
+        {
+          en: "Talking about him over his head as if he is not there.",
+          ar: "تتكلم عنه فوق راسه كأنه مش موجود."
+        }
+      ],
+      escalate: [
+        {
+          en: "Pain that is not controlled, or a dental infection with swelling or a fever, needs the doctor the same day.",
+          ar: "ألم مش متحكم فيه، أو التهاب سن مع تورم أو حرارة، محتاج الطبيب نفس اليوم."
+        },
+        {
+          en: "Agitation that risks him or others, or a refusal to eat and drink, needs senior review and the least restrictive approach the protocol allows.",
+          ar: "هياج بيخاطر بيه أو بغيره، أو رفض أكل وشرب، محتاج مراجعة senior وأقل تدخل تقييد اللي البروتوكول بيسمح بيه."
+        },
+        {
+          en: "A change in his usual behaviour, or a new sign of pain he cannot describe, needs review, because pain shows differently for him.",
+          ar: "تغير في سلوكه المعتاد، أو علامة جديدة لألم مش قادر يوصفها، محتاج مراجعة، لأن الألم بيبان عنده بشكل مختلف."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why can't he just cooperate?",
+          qAr: "ليه مش بيتعاون وخلاص؟",
+          a: "Because the ward is loud and bright and his mouth is the part he protects most. The environment and the approach are what we change, not him, and his mother knows what works.",
+          aAr: "لأن القسم صوت عالي ونور قوي وبقه أكتر حاجة بيحميها. البيئة والطريقة هما اللي بنغيرهم مش هو، وأمه عارفة اللي بينفع."
+        },
+        {
+          q: "Will the tooth be treated?",
+          qAr: "السن هيتعالج؟",
+          a: "Yes. It is being treated, and the way it is done is adjusted to what he can tolerate. The pain and the infection are not left because the examination is difficult.",
+          aAr: "أيوه. بيتعالج، والطريقة بتتظبط على اللي يقدر يحتمله. الألم والالتهاب مش بيتسيبوا لأن الفحص صعب."
+        },
+        {
+          q: "What should I do when he covers his ears?",
+          qAr: "أعمل ايه لما يغطي ودانه؟",
+          a: "Treat it as information: the noise is too much. Lower it, move him, and give him time rather than telling him to stop. It is written in his plan.",
+          aAr: "اتعامل معاه كمعلومة: الصوت كتير. قلله، وانقله، واديه وقت بدل ما تقوله بطّل. ده مكتوب في خطته."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-032",
@@ -7070,7 +7484,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "خطة فريق واحدة مشتركة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 45-year-old woman has had numbness in both legs for a year that has been fully investigated and no physical cause found. She uses a wheelchair and is convinced she will never walk. Her doctor has raised a psychological cause and she is angry about it.",
+      patientAr: "ست 45 سنة عندها تنميل في الرجلين من سنة واتعملها كل الفحوصات ومفيش سبب جسدي. بتستخدم كرسي متحرك ومتأكدة إنها عمرها ما هتمشي. طبيبها قال إن فيه سبب نفسي وهي زعلانة من ده.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.6 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "84/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Sensation",
+          labelAr: "الإحساس",
+          value: "reported loss, both legs"
+        },
+        {
+          label: "Reflexes",
+          labelAr: "المنعكسات",
+          value: "normal"
+        },
+        {
+          label: "Mobility",
+          labelAr: "الحركة",
+          value: "uses a wheelchair"
+        },
+        {
+          label: "Investigations",
+          labelAr: "الفحوصات",
+          value: "complete, no physical cause"
+        }
+      ],
+      reasoningEn: "The symptom is real whatever its cause, and the anger comes from hearing that it is psychological as being told it is not real, which is why the first thing to say is that the numbness is real and that the tests do not explain it rather than that nothing is wrong. The care is to record what she can and cannot do, to keep the physical care going, to support her mobility safely whatever the cause, and to make the referral the protocol names for the treatment that works for this. The nurse does not argue about whether the legs work and does not suggest she is making it up, and the physiotherapy and the psychological treatment are both part of the plan. The anger is recorded, because it is the main thing that will stop her engaging.",
+      reasoningAr: "العرض حقيقي مهما كان سببه، والزعل جاي من إنها سمعت إن السبب نفسي على إنه معناه إنه مش حقيقي، وعشان كده أول حاجة تتقال إن التنميل حقيقي وإن الفحوصات مش بتشرحه، مش إن مفيش حاجة غلط. الرعاية هي تسجيل اللي تقدر تعمله واللي مش تقدر، والاستمرار في الرعاية الجسدية، ودعم الحركة بأمان مهما كان السبب، والتحويل اللي البروتوكول بيسميه للعلاج اللي بينفع في ده. الممرضة ما بتجادلش إذا كانت الرجلين شغالة وما بتقولش إنها بتخترع، والعلاج الطبيعي والعلاج النفسي الاتنين جزء من الخطة. الزعل بيتسجل، لأنه الحاجة الأساسية اللي هتمنعها تتعاون.",
+      steps: [
+        {
+          en: "Ask and record what she can and cannot do, and how the day is affected, in her words.",
+          ar: "اسأل وسجّل تقدر تعمل ايه ومش تقدر، ويومها متأثر ازاي، بكلامها."
+        },
+        {
+          en: "Say plainly that the symptom is real and that the tests do not explain it, and record what was said.",
+          ar: "قول بوضوح إن العرض حقيقي وإن الفحوصات مش بتشرحه، وسجّل اللي اتقال."
+        },
+        {
+          en: "Record the anger and what she says about the psychological explanation, and do not argue with it.",
+          ar: "سجّل الزعل واللي بتقوله عن التفسير النفسي، وما تجادلش فيه."
+        },
+        {
+          en: "Record the physical care and the observations at the protocol's interval, and report any change.",
+          ar: "سجّل الرعاية الجسدية والعلامات في فاصل البروتوكول، وبلّغ عن أي تغير."
+        },
+        {
+          en: "Support her mobility safely whatever the cause, and record what she can do and what equipment she uses.",
+          ar: "ادعم حركتها بأمان مهما كان السبب، وسجّل اللي تقدر تعمله والأجهزة اللي بتستخدمها."
+        },
+        {
+          en: "Record the referral to the treatment the protocol names, and record what she was told about it and what she agreed to.",
+          ar: "سجّل التحويل للعلاج اللي البروتوكول بيسميه، وسجّل اللي اتقالها عنه واللي وافقت عليه."
+        },
+        {
+          en: "Do not tell her it is all in her head and do not suggest she is making it up, and record what was said instead.",
+          ar: "ما تقولش لها كله في دماغك وما تقترحش إنها بتخترع، وسجّل اللي اتقال بدله."
+        },
+        {
+          en: "Record the plan and the review, and check she knows who to contact and when she is seen again.",
+          ar: "سجّل الخطة والمراجعة، واتأكد إنها عارفة تتصل بمين وامتى هتتشوف تاني."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her the tests are normal so nothing is wrong.",
+          ar: "تقولها الفحوصات طبيعية فمفيش حاجة غلط."
+        },
+        {
+          en: "Suggesting she is making it up.",
+          ar: "تقترح إنها بتخترع."
+        },
+        {
+          en: "Arguing about whether she can move her legs.",
+          ar: "تجادل إذا كانت تقدر تحرك رجليها."
+        },
+        {
+          en: "Stopping the physical care because there is no physical cause.",
+          ar: "توقف الرعاية الجسدية لأنه مفيش سبب جسدي."
+        },
+        {
+          en: "Not recording the anger.",
+          ar: "ما تسجّلش الزعل."
+        }
+      ],
+      escalate: [
+        {
+          en: "A new physical sign, such as a change in the reflexes or a loss of bladder control, needs medical review at once.",
+          ar: "علامة جسدية جديدة، زي تغير في المنعكسات أو فقدان تحكم في المثانة، محتاجة مراجعة طبية فورًا."
+        },
+        {
+          en: "A risk answer showing thoughts of self-harm or despair needs immediate senior review.",
+          ar: "إجابة خطورة بتوري أفكار إيذاء نفس أو يأس محتاجة مراجعة senior فورية."
+        },
+        {
+          en: "A fall or a pressure injury from the reduced mobility needs the doctor the same day.",
+          ar: "وقعة أو قرحة ضغط من قلة الحركة محتاجة الطبيب نفس اليوم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "So you think it's in my head?",
+          qAr: "يعني فاكرين إنه في دماغي؟",
+          a: "No. The numbness is real and you are not making it up. What the tests show is that there is no damage to the nerves explaining it, and that is why the treatment being suggested is different, not because the symptom is not real.",
+          aAr: "لأ. التنميل حقيقي وإنتي مش بتخترعي. اللي الفحوصات بتوريه إن مفيش تلف في الأعصاب بيشرحه، وعشان كده العلاج المقترح مختلف، مش لأن العرض مش حقيقي."
+        },
+        {
+          q: "Will I walk again?",
+          qAr: "هقدر أمشي تاني؟",
+          a: "I cannot promise that, and I am not going to. What I can say is that the treatment for this helps many people, and the physiotherapy and the psychological work start together rather than one after the other.",
+          aAr: "مش أقدر أوعد بده، ومش هوعد. اللي أقدر أقوله إن العلاج ده بيساعد ناس كتير، والعلاج الطبيعي والشغل النفسي بيبدأوا مع بعض مش واحد ورا التاني."
+        },
+        {
+          q: "Why does everyone think I'm lying?",
+          qAr: "ليه كلهم فاكرين إني بكذب؟",
+          a: "Nobody here is saying you are lying. The anger you feel is understandable, and it is written down, because it matters for how we work together.",
+          aAr: "مفيش حد هنا بيقول إنك بتكذبي. الزعل اللي حاسة بيه مفهوم، وهو مكتوب، لأنه مهم لطريقة شغلنا مع بعض."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-033",
