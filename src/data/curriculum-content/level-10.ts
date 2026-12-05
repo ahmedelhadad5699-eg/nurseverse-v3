@@ -5816,7 +5816,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "أبلغ عن النخر والانخساف والزرقة المركزية"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A baby boy has just been born at term after an uncomplicated labour. He is crying, his colour is pink and his tone is good, but his breathing is fast at 70 a minute with some drawing in under the ribs. His mother is well and the baby is on her chest.",
+      patientAr: "بيبي ولد توًا في التمام بعد ولادة بدون مشاكل. بيعيط ولونه وردي وقوته كويسة، لكن تنفسه سريع 70 في الدقيقة وفيه سحب تحت الضلوع. أمه كويسة والبيبي على صدرها.",
+      vitals: [
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "70/min"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "150/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "94% on air at 10 min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Colour",
+          labelAr: "اللون",
+          value: "pink centrally"
+        },
+        {
+          label: "Tone",
+          labelAr: "القوة",
+          value: "active"
+        },
+        {
+          label: "Blood glucose",
+          labelAr: "سكر الدم",
+          value: "3.4 mmol/L"
+        },
+        {
+          label: "Work of breathing",
+          labelAr: "مجهود التنفس",
+          value: "subcostal recession"
+        }
+      ],
+      reasoningEn: "The first breaths after birth do three things at once: they fill the lungs with air, they start the change in the circulation that sends blood to the lungs, and they clear the fluid that was in the lungs before birth. A baby who is crying with good tone and a pink colour has done most of that, so this is not a resuscitation. But a breathing rate of 70 with recession after ten minutes is faster than the range the protocol sets, and it is watched closely rather than dismissed, because a fast breathing rate in the first hours is the earliest sign of a problem the newborn cannot describe. Skin to skin and warmth are treatment as much as comfort, because a cold baby breathes faster and uses up glucose.",
+      reasoningAr: "أول نفس بعد الولادة بيعمل تلات حاجات في نفس الوقت: بيملا الرئتين هوا، وبيبدأ التغير في الدورة اللي بيبعت الدم للرئتين، وبيصرف السائل اللي كان في الرئتين قبل الولادة. بيبي بيعيط وقوته كويسة ولونه وردي عمل معظم ده، فده مش إنعاش. لكن معدل تنفس 70 مع سحب بعد عشر دقايق أسرع من المدى اللي البروتوكول بيحدده، وبيتراقب قريب مش بيتهون فيه، لأن التنفس السريع في أول ساعات أبدر علامة على مشكلة البيبي مش قادر يوصفها. التلامس الجلدي والدفا علاج زي الراحة بالظبط، لأن البيبي البارد بيتنفس أسرع وبيستهلك الجلوكوز.",
+      steps: [
+        {
+          en: "Dry the baby, keep him warm and on his mother's chest, and record the time and the temperature, because heat loss makes the breathing worse.",
+          ar: "نشّف البيبي، وخليه دافي وعلى صدر أمه، وسجّل الوقت والحرارة، لأن فقد الحرارة بيوحّش التنفس."
+        },
+        {
+          en: "Take and record the breathing rate, the heart rate, the saturation and the work of breathing at the interval the protocol sets, and report the trend.",
+          ar: "خد وسجّل معدل التنفس والنبض والتشبع ومجهود التنفس في الفاصل اللي البروتوكول بيحدده، وبلّغ بالاتجاه."
+        },
+        {
+          en: "Report the fast breathing with the recession to the doctor, and ask for the assessment the protocol names, because a rate above the range at ten minutes is not left to observation alone.",
+          ar: "بلّغ الطبيب بالتنفس السريع مع السحب، واطلب التقييم اللي البروتوكول بيسميه، لأن معدل فوق المدى في عشر دقايق مش بيتساب للمراقبة لوحدها."
+        },
+        {
+          en: "Check the glucose as the protocol says and record it, and report a value below the range it sets, because a cold or fast breathing baby uses glucose quickly.",
+          ar: "افحص السكر زي ما البروتوكول بيقول وسجّله، وبلّغ عن قيمة تحت المدى اللي بيحدده، لأن بيبي بارد أو بيتنفس بسرعة بيستهلك السكر بسرعة."
+        },
+        {
+          en: "Cover the feeding and the mother's care: the first feed, the position, and the support she needs, and record what was done.",
+          ar: "غطِّ الرضاعة والعناية بالأم: أول رضعة، والوضعية، والدعم اللي محتاجاه، وسجّل اللي اتعمل."
+        },
+        {
+          en: "Explain to the parents in plain words what is being watched and why, and record what they were told, because a parent watching a monitor needs to understand it.",
+          ar: "اشرح للأهل بكلام بسيط بيتراقب ايه وليه، وسجّل اللي اتقالهم، لأن أب وأم بيبصوا على مونيتور محتاجين يفهموه."
+        },
+        {
+          en: "Cover the cord and the skin care, the vitamin K as ordered, and the identification checks, and record each one.",
+          ar: "غطِّ العناية بالحبل والجلد، وفيتامين ك زي ما مطلوب، وفحوصات التعريف، وسجّل كل واحد."
+        },
+        {
+          en: "Record the plan, the review point and the safety net, and hand over with the times and the readings.",
+          ar: "سجّل الخطة ونقطة المراجعة وشبكة الأمان، وسلّم بالأوقات والقراءات."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Leaving the fast breathing to be checked on the next round.",
+          ar: "تسيب التنفس السريع لحد الجولة الجاية."
+        },
+        {
+          en: "Taking the baby off the mother's chest to observe him in a cot.",
+          ar: "تشيل البيبي من على صدر أمه عشان تراقبه في سرير."
+        },
+        {
+          en: "Giving oxygen without reporting the breathing rate.",
+          ar: "تدي أكسجين بدون تبليغ عن معدل التنفس."
+        },
+        {
+          en: "Not checking the glucose because he looks well.",
+          ar: "ما تفحصش السكر لأنه شكله كويس."
+        },
+        {
+          en: "Telling the parents it is nothing to worry about.",
+          ar: "تقول للأهل مفيش حاجة تقلق."
+        }
+      ],
+      escalate: [
+        {
+          en: "A breathing rate that keeps rising, grunting, flaring of the nostrils or a saturation that falls needs immediate review.",
+          ar: "معدل تنفس بيفضل يزيد، أو نخر، أو فتح منخيرين، أو تشبع بينزل، محتاج مراجعة فورية."
+        },
+        {
+          en: "A baby who becomes floppy, pale or blue, or stops responding, needs the emergency call at once.",
+          ar: "بيبي بقى رخو أو شاحب أو أزرق، أو بطّل يستجيب، محتاج نداء الطوارئ فورًا."
+        },
+        {
+          en: "A temperature below the range the protocol sets needs immediate warming and review.",
+          ar: "حرارة تحت المدى اللي البروتوكول بيحدده محتاجة تدفئة ومراجعة فورية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is his fast breathing a problem?",
+          qAr: "تنفسه السريع مشكلة؟",
+          a: "It is being watched because it is faster than the expected range after birth, and the first hours are when changes show. He is crying, pink and active, which is reassuring, but the rate and the effort are recorded and reported so nothing is missed.",
+          aAr: "بيتراقب لأنه أسرع من المدى المتوقع بعد الولادة، وأول ساعات هي وقت ظهور التغيرات. هو بيعيط ووردي ونشيط، وده مطمن، لكن المعدل والمجهود بيتسجلوا ويتبلغوا عشان مفيش حاجة تتفوت."
+        },
+        {
+          q: "Why keep him on his mother's chest?",
+          qAr: "ليه يفضل على صدر أمه؟",
+          a: "Because skin to skin keeps his temperature steady, calms his breathing and helps him start feeding. A cold baby breathes faster and uses more energy, so the warmth is part of the treatment.",
+          aAr: "لأن التلامس الجلدي بيحافظ على حرارته ويهدي تنفسه ويساعده يبدأ الرضاعة. البيبي البارد بيتنفس أسرع وبيستهلك طاقة أكتر، فالدفا جزء من العلاج."
+        },
+        {
+          q: "What should we watch at home?",
+          qAr: "نراقب ايه في البيت؟",
+          a: "The feeding, the nappies, the colour, the breathing and the temperature, and any change means the baby is seen the same day. The specific signs are written down for you, so it is not guesswork.",
+          aAr: "الرضاعة، والحفاضات، واللون، والتنفس، والحرارة، وأي تغير معناه البيبي يتشاف نفس اليوم. العلامات المحددة مكتوبة ليكم، فمش تخمين."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-026",
@@ -5916,7 +6054,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "وثّق المكونات وأبلغ الوالدين"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A baby girl has just been born at term. At one minute she has a heart rate of 120, she is crying weakly, her limbs are flexed, she grimaces when suctioned and her body is pink with blue hands and feet. The midwife asks the student to record the score and what it means.",
+      patientAr: "بيبي بنت ولدت توًا في التمام. في الدقيقة الأولى نبضها 120، وبتعيط بضعف، وأطرافها مثنية، وبتكشّر لما يتنضف، وجسمها وردي وإيديها ورجليها زرقة. القابلة بتطلب من الطالبة تسجل الدرجة ومعناها.",
+      vitals: [
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "120/min"
+        },
+        {
+          label: "Respiratory effort",
+          labelAr: "مجهود التنفس",
+          value: "weak cry"
+        },
+        {
+          label: "Muscle tone",
+          labelAr: "قوة العضل",
+          value: "some flexion"
+        },
+        {
+          label: "Reflex response",
+          labelAr: "رد الفعل",
+          value: "grimace"
+        },
+        {
+          label: "Colour",
+          labelAr: "اللون",
+          value: "body pink, extremities blue"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "95% at 2 min"
+        },
+        {
+          label: "Birth weight",
+          labelAr: "وزن الولادة",
+          value: "3.2 kg"
+        }
+      ],
+      reasoningEn: "The score at one minute is a snapshot of how the baby is adapting, not a verdict on the baby or a prediction of the future. The five signs are each scored, and the number is used to decide whether the baby needs help now: a score in the middle range means stimulation, warmth and close watching, while a low score means the resuscitation steps the protocol sets, starting with the airway and the breathing. The blue hands and feet are common in the first minutes and are scored, but they do not on their own mean the baby is short of oxygen when the body is pink and the heart rate is normal. What matters most is the trend: the score is repeated, and the change between the two tells more than either number alone.",
+      reasoningAr: "الدرجة في الدقيقة الأولى صورة لحظية لتكيّف البيبي، مش حكم عليه ولا تنبؤ بمستقبله. الخمس علامات كل واحدة بتتقيّم، والرقم بيتستخدم لتقرير هل البيبي محتاج مساعدة دلوقتي: درجة في المدى المتوسط معناها تحفيز ودفا ومراقبة قريبة، ودرجة واطية معناها خطوات الإنعاش اللي البروتوكول بيحددها، بداية من المجرى الهوائي والتنفس. زرقة الإيدين والرجلين شائعة في أول دقايق وبتتقيّم، لكن لوحدها مش معناها نقص أكسجين والجسم وردي والنبض طبيعي. الأهم هو الاتجاه: الدرجة بتتكرر، والتغير بينهم بيقول أكتر من أي رقم لوحده.",
+      steps: [
+        {
+          en: "Assess and record each of the five signs with the time it was taken, and say what you saw rather than only the total, because the total hides which sign is low.",
+          ar: "قيّم وسجّل كل علامة من الخمسة بوقت أخذها، وقول شوفت ايه مش المجموع بس، لأن المجموع بيخفي أي علامة واطية."
+        },
+        {
+          en: "Dry, warm and stimulate the baby as the protocol says, and record the response, because most babies who need a little help respond to that alone.",
+          ar: "نشّف ودفّي وحفّز البيبي زي ما البروتوكول بيقول، وسجّل الاستجابة، لأن معظم البيبي اللي محتاجين مساعدة بسيطة بيستجيبوا لكده لوحده."
+        },
+        {
+          en: "Repeat the score at the time the protocol sets and record it, and report the change between the two, because the trend is the clinical finding.",
+          ar: "أعد الدرجة في الوقت اللي البروتوكول بيحدده وسجّلها، وبلّغ بالتغير بينهم، لأن الاتجاه هو النتيجة السريرية."
+        },
+        {
+          en: "Report a score below the range the protocol sets at once, and start the resuscitation steps it names with the team, recording the times.",
+          ar: "بلّغ فورًا عن درجة تحت المدى اللي البروتوكول بيحدده، وابدأ خطوات الإنعاش اللي بيسميها مع الفريق، وسجّل الأوقات."
+        },
+        {
+          en: "Keep the baby warm throughout and record the temperature, because a cold baby scores worse on tone and breathing.",
+          ar: "خلي البيبي دافي طول الوقت وسجّل الحرارة، لأن البيبي البارد درجته أوحش في العضل والتنفس."
+        },
+        {
+          en: "Explain to the parents what the score is and what it is not, and record what they were told, because a number they do not understand frightens them.",
+          ar: "اشرح للأهل الدرجة هي ايه ومش ايه، وسجّل اللي اتقالهم، لأن رقم مش فاهمينه بيخوفهم."
+        },
+        {
+          en: "Cover the skin to skin, the first feed and the identification checks as the protocol says, and record each one.",
+          ar: "غطِّ التلامس الجلدي، وأول رضعة، وفحوصات التعريف زي ما البروتوكول بيقول، وسجّل كل واحد."
+        },
+        {
+          en: "Record the plan, the review point and the handover with the times and the scores.",
+          ar: "سجّل الخطة ونقطة المراجعة والتسليم بالأوقات والدرجات."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Recording only the total score and not which sign was low.",
+          ar: "تسجّل المجموع بس ومش أي علامة كانت واطية."
+        },
+        {
+          en: "Waiting for the five minute score before helping a baby who is not breathing.",
+          ar: "تستنى درجة الخمس دقايق قبل مساعدة بيبي مش بيتنفس."
+        },
+        {
+          en: "Assuming the blue hands and feet mean the baby is short of oxygen.",
+          ar: "تفترض إن زرقة الإيدين والرجلين معناها نقص أكسجين."
+        },
+        {
+          en: "Assessing a cold baby without warming him first.",
+          ar: "تقيّم بيبي بارد بدون تدفئته الأول."
+        },
+        {
+          en: "Telling the parents the score predicts the baby's future.",
+          ar: "تقول للأهل الدرجة بتتنبأ بمستقبل البيبي."
+        }
+      ],
+      escalate: [
+        {
+          en: "A heart rate below the range the protocol sets, no breathing, or a baby who is floppy and pale needs the resuscitation steps and the emergency call at once.",
+          ar: "نبض تحت المدى اللي البروتوكول بيحدده، أو مفيش تنفس، أو بيبي رخو وشاحب، محتاج خطوات الإنعاش ونداء الطوارئ فورًا."
+        },
+        {
+          en: "A score that falls between the two assessments needs immediate review, because the baby is deteriorating rather than adapting.",
+          ar: "درجة بتنزل بين التقييمين محتاجة مراجعة فورية، لأن البيبي بيتدهور مش بيتكيف."
+        },
+        {
+          en: "A temperature below the range the protocol sets needs warming and review at once.",
+          ar: "حرارة تحت المدى اللي البروتوكول بيحدده محتاجة تدفئة ومراجعة فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What does the score actually mean?",
+          qAr: "الدرجة معناها ايه فعلًا؟",
+          a: "It is a quick check of five signs of how the baby is adapting in the first minutes: the heart rate, the breathing, the tone, the reflex response and the colour. It guides what to do next, and it is repeated, because the change over the first minutes matters more than one number.",
+          aAr: "ده فحص سريع لخمس علامات لتكيّف البيبي في أول دقايق: النبض، والتنفس، والعضل، ورد الفعل، واللون. بيوجه اللي يتعمل بعد كده، وبيتكرر، لأن التغير في أول دقايق أهم من رقم واحد."
+        },
+        {
+          q: "Is the blue in her hands and feet dangerous?",
+          qAr: "الزرقة في إيديها ورجليها خطر؟",
+          a: "Blue hands and feet are common in the first minutes while the circulation settles, and they are one part of the score. When the body is pink and the heart rate is normal it is watched rather than treated, and it usually fades.",
+          aAr: "زرقة الإيدين والرجلين شائعة في أول دقايق لحد ما الدورة تستقر، وهي جزء من الدرجة. لما الجسم وردي والنبض طبيعي بتتراقب مش بتتعالج، وعادة بتخف."
+        },
+        {
+          q: "Will she need help breathing?",
+          qAr: "هتحتاج مساعدة في التنفس؟",
+          a: "She is breathing and crying and her heart rate is normal, so the first steps are warmth, drying and watching closely. If the next assessment shows she is not improving, the breathing support the protocol names is started straight away.",
+          aAr: "هي بتتنفس وبتعيط ونبضها طبيعي، فأول خطوات هي الدفا والتجفيف والمراقبة القريبة. لو التقييم الجاي ورّى إنها مش بتتحسن، دعم التنفس اللي البروتوكول بيسميه بيبدأ فورًا."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-027",
