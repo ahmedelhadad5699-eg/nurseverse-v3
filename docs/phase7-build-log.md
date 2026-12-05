@@ -143,7 +143,7 @@ Not yet wired: a generated case is not yet playable from the learner UI. The Vir
 still plays the hand-authored `SCENARIOS`. Wiring the generated-case player and the authoring
 preview is 7H (authoring CMS) work; until then the factory is exercised by tests only.
 
-## 7D — Virtual Hospital V2 (design note, implementation next)
+## 7D — Virtual Hospital V2 (design note — superseded by the section below)
 
 Current state: `src/engine/hospital.ts` runs four scenarios at once, one nurse, 90 simulated
 minutes. Time is shared: every action costs minutes for the patient you are with and the same
@@ -170,3 +170,37 @@ data-driven profile beside it:
   report.
 - Nothing clinical is hard-coded in the engine: events, windows, effects and consequences live in
   the ward definition and carry the same draft/review governance as the scenarios.
+
+## 7D — Virtual Hospital V2 (done)
+
+`src/engine/ward.ts`, `src/data/wardV2.ts`, `src/screens/WardV2Screen.tsx`, 12 tests in
+`src/engine/ward.test.ts`. The classic 4-bed 90-minute shift (`hospital.ts`) is untouched and still
+the default on the Virtual hospital screen; V2 sits beside it as a second profile.
+
+- The ward: five beds, 120 minutes, an 11-event queue — handover, DKA deterioration, postpartum
+  haemorrhage, admission from recovery, the 10:00 medication round, a colleague asking for help at a
+  collapse, sepsis reassessment, hypoglycaemia after the insulin round, escalation of the
+  haemorrhage, a discharge check, and an emergency bell.
+- Every event carries an urgency and a handling window. Handling it inside the window costs its
+  minutes for the whole ward; leaving it past the window turns it into **missed care** and applies
+  the unhandled consequences written in the data — the patient's own numbers move and the risk is
+  recorded against that bed. Because minutes are shared, handling one event ages every other one:
+  the test that handles the DKA deterioration shows the postpartum haemorrhage becoming missed care
+  while the learner is at Bed 1.
+- Delegation counts as communication but not as care; documentation costs two minutes and is what
+  the report checks.
+- End-of-shift report from the event log, eight categories: time, patient safety, prioritisation,
+  communication, documentation, clinical reasoning, missed care, escalation, plus a per-bed summary
+  with each bed's end state and risks, and the ward's competencies written as evidence.
+- Nothing clinical is hard-coded in the engine: events, windows, choices, effects and consequences
+  all live in `wardV2.ts`, which carries draft governance.
+
+Verified live on https://ahmedelhadad5699-eg.github.io/nurseverse-v3/ (deploy 689ba72): signed up a
+throwaway account, opened Virtual hospital → Open the V2 ward, took the handover, let 20 minutes
+pass, and saw "Missed so far: Bed 1 breathing deeper, harder to rouse · Bed 2 — the pad is soaked
+again" with both beds critical on the board; ended the shift and read Overall 33% across all eight
+categories, per-bed states with risks, and "Ward evidence written for 5 competencies at 33%".
+Screenshots: cloud-browser-20261205-101704.png (event queue with missed care), cloud-browser-20261205-101710.png (end-of-shift report). The test account was deleted and auth.users verified 0 in
+the same run.
+
+Tests: 776 passing / 78 suites. tsc clean.
