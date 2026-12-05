@@ -7,6 +7,7 @@
 // A lesson with no source reads "Source not recorded. Treat as unreviewed."
 // and every unapproved item is labelled REVIEW REQUIRED.
 import type { Lesson, QuizQuestion } from '../data/types';
+import { citation, sourceForLesson } from './sources';
 import { REVIEW_REQUIRED_LABEL, type ClinicalStage } from '../engine/clinicalReview';
 
 export type ContentKind = 'lesson' | 'question';
@@ -53,11 +54,16 @@ function labelFor(evidence: Omit<ContentEvidence, 'label'>): string {
 
 export function lessonEvidence(lesson: Lesson): ContentEvidence {
   const stage = stageFromStatus(lesson.status);
+  // Only a verified source counts. The free-text `references` the content was
+  // written with are a topic note, not a citation: they name no document, no
+  // version and no link, so a lesson that has only those still reads
+  // "source not recorded".
+  const doc = sourceForLesson(lesson);
   const draft: Omit<ContentEvidence, 'label'> = {
     id: lesson.id,
     kind: 'lesson',
-    source: (lesson.references?.[0] ?? '').trim(),
-    reference: lesson.references?.[1],
+    source: doc ? citation(doc) : '',
+    reference: doc?.url,
     version: CURRICULUM_VERSION,
     stage,
     objective: lesson.learningObjectives?.[0],
@@ -67,10 +73,11 @@ export function lessonEvidence(lesson: Lesson): ContentEvidence {
 }
 
 export function questionEvidence(question: QuizQuestion, lesson?: Lesson): ContentEvidence {
+  const doc = lesson ? sourceForLesson(lesson) : null;
   const draft: Omit<ContentEvidence, 'label'> = {
     id: question.id,
     kind: 'question',
-    source: (lesson?.references?.[0] ?? '').trim(),
+    source: doc ? citation(doc) : '',
     reference: lesson ? `lesson ${lesson.id}` : undefined,
     version: CURRICULUM_VERSION,
     stage: stageFromStatus(lesson?.status),
@@ -110,4 +117,34 @@ export function coverage(items: ContentEvidence[]): Coverage {
 /** Items that must not be presented as validated guidance. */
 export function reviewRequiredItems(items: ContentEvidence[]): ContentEvidence[] {
   return items.filter((item) => item.stage !== 'approved' && item.stage !== 'published');
+}
+
+export interface LevelCoverage {
+  level: number;
+  levelName: string;
+  lessons: number;
+  lessonsWithSource: number;
+  pct: number;
+}
+
+/** Source coverage per curriculum level, so a gap is visible where it is. */
+export function coverageByLevel(lessons: Lesson[]): LevelCoverage[] {
+  const groups = new Map<number, Lesson[]>();
+  for (const lesson of lessons) {
+    const list = groups.get(lesson.level) ?? [];
+    list.push(lesson);
+    groups.set(lesson.level, list);
+  }
+  return [...groups.entries()]
+    .sort((a, b) => a[0] - b[0])
+    .map(([level, list]) => {
+      const withSource = list.filter((lesson) => lessonEvidence(lesson).source.length > 0).length;
+      return {
+        level,
+        levelName: list[0]?.levelName ?? '',
+        lessons: list.length,
+        lessonsWithSource: withSource,
+        pct: Math.round((withSource / list.length) * 100),
+      };
+    });
 }

@@ -34,7 +34,7 @@ import type { Store } from '../state/clinicalReviews';
 import { fetchReviewRows, reviewsConfigured, signInReviewer, signOutReviewer } from '../reviews/remote';
 import type { ReviewerSession } from '../reviews/remote';
 import { coverage, lessonEvidence } from '../content/evidenceMeta';
-import { LESSONS } from '../data/lessons';
+import { ALL_LESSONS } from '../data/catalog';
 import { SCENARIOS } from '../data/scenarios';
 import { governanceBadge, pendingReview } from '../data/governance';
 
@@ -226,7 +226,7 @@ export default function AnalyticsScreen({ navigation }: Props) {
         <Glass style={styles.card}>
           <Text style={styles.cardTitle}>{'Clinical validation'}</Text>
           <Text style={styles.cardSub}>
-            {`${clinicalRecords.filter((record) => record.stage === 'draft').length} of ${registrySummary().skills + registrySummary().scenarios} skills and scenarios still need a named clinician. ${coverage(LESSONS.map(lessonEvidence)).sourcePct}% of lessons record a source.`}
+            {`${clinicalRecords.filter((record) => record.stage === 'draft').length} of ${registrySummary().skills + registrySummary().scenarios} skills and scenarios still need a named clinician. ${coverage(ALL_LESSONS.map(lessonEvidence)).sourcePct}% of the ${ALL_LESSONS.length} lessons record a verified source; the rest say so instead of citing one.`}
           </Text>
           <Text style={styles.note}>
             {`Draft ${stageCounts(clinicalRecords).draft} · clinical review ${stageCounts(clinicalRecords).clinical_review} · safety review ${stageCounts(clinicalRecords).safety_review} · approved ${stageCounts(clinicalRecords).approved} · published ${stageCounts(clinicalRecords).published} · retired ${stageCounts(clinicalRecords).retired}`}
