@@ -120,12 +120,26 @@ and service worker cleared, Sign In with the email and the new password opened
 the dashboard as that account, and `@nurseverse/student-session/v1` was stored
 (`cloud-browser-20261205-151358.png`).
 
+### Cleanup
+
+The app has no delete-account path, so the throwaway account was removed from
+the project directly (`delete from auth.users where email =
+'alaqadelrateb.eg+7k1@gmail.com'` in the SQL editor) and the same query counted
+what was left:
+
+| auth.users (that address) | certificates | reviewer_roles | clinical_reviews | student_profiles | competency_records | profiles |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+Note for the backlog: a learner cannot delete their own account in the app. The
+public data-deletion page explains the policy, but there is no in-app path, and
+GDPR-shaped expectations usually want one. Not a Gate 0 item.
+
 ### Still to prove before Gate 0 is closed
 
-- Duplicate-email signup and resend-confirmation behaviour.
-- Cleanup of the throwaway account (the delete-account path does not exist in
-  the app; the account has to be removed from the project and the six tables
-  re-checked at zero).
+- Duplicate-email signup and resend-confirmation behaviour. Both need a fresh
+  account and a mail send, and the throwaway account is now gone, so they belong
+  to the next run rather than to a second sign-up in the same hour.
 
 ### Suite
 
@@ -235,5 +249,6 @@ from `7e08107` (verified: the live `index.html` serves that hash, and the bundle
 carries the publishable key so sign-in is compiled in). The gate 0 screenshots
 above were taken on the previous bundle; the only code change since is the stage
 mapping, which moves no shipped content.
+
 
 
