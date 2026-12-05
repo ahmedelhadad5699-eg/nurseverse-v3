@@ -97,7 +97,19 @@ Build-time only, all optional; the app degrades honestly without them:
 | `EXPO_PUBLIC_OPENROUTER_API_KEY` | AI tutor provider (fallback) |
 | `EXPO_PUBLIC_GOOGLE_AI_KEY` | AI tutor provider (fallback) |
 
-Keys live in the build environment or the vault, never in the repository.
+Keys live in the build environment, a repository secret or the vault, never in the repository.
+
+**How keys reach a build.** Metro inlines a key only when the code references the literal `process.env.EXPO_PUBLIC_*` name. Reading `process.env` into a variable first leaves it undefined in the bundle; that bug was found and fixed in Phase 6 (`src/ai/config.ts`).
+
+**Where the keys are used.**
+
+- Web (public): the bundle is built with no key at all, so the published site runs the extractive fallback. A key inside a public static bundle is public, so it must not go there.
+- Android APK (private build for the owner): `EXPO_PUBLIC_GOOGLE_AI_KEY` comes from the repository secret of the same name, set through the GitHub API and encrypted with the repository public key.
+- The proper way to give the web app a live model is a server-side proxy (a Supabase Edge Function holding the key as a project secret) so the browser never sees it. Not built yet.
+
+**Google model ids expire.** `gemini-1.5-flash` and `gemini-2.0-flash` return 404 for this key; `gemini-flash-lite-latest` answered in testing. `GOOGLE_MODEL_FALLBACKS` tries the list in order and only gives up when every id fails.
+
+**Supabase, applied Dec 5 2026.** `db/schema.sql` and `db/schema-v4.sql` were run in the project's SQL editor. Verified: 15 public tables, RLS enabled on all 15, 15 policies, 8 competency seeds, 0 `anon` table grants.
 
 ## Deployment
 
