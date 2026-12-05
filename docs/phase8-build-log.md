@@ -290,8 +290,48 @@ carries the publishable key so sign-in is compiled in). The gate 0 screenshots
 above were taken on the previous bundle; the only code change since is the stage
 mapping, which moves no shipped content.
 
+---
 
+## D. Reviewer workflow - what exists, what it needs
 
+Read before building, so D extends the review server rather than growing a second
+one. What is already in place:
 
+- **Reviewer identity comes from the server.** `signInReviewer` in
+  `src/reviews/remote.ts` signs in with Supabase Auth, and the reviewer's role is
+  read from `public.reviewer_roles`, not chosen in a form.
+- **Decisions are append-only rows.** `postDecision` writes `clinical_reviews`
+  with item, kind, version, from/to stage, decision (advance / revise / reject),
+  reviewer id, reviewer name, reviewer role, credentials, source, reference,
+  notes and the decision time.
+- **The database refuses the wrong move.** The insert policy pins `reviewer_id`
+  to `auth.uid()`, requires the row's role to equal the caller's role, and only
+  allows the transitions that role may perform. There is no update or delete
+  policy, so history can only be added to.
+- **The trail is readable.** `clinical_review_current` is a `security_invoker`
+  view that gives the newest decision per item; Competency intelligence shows the
+  queue, the stage of each item and a "Record author decision" affordance.
 
+What D still has to add:
+
+1. **An electronic attestation.** There is no statement a reviewer affirmatively
+   signs, and no field to hold it. The row records who and in which role, but not
+   what they asserted. Add an explicit attestation text (versioned, so the words
+   someone signed stay the words on record) plus a column for it.
+2. **Required changes as a list, not prose.** `decision = 'revise'` carries free
+   text in `notes`. A reviewer needs to record the specific changes required, and
+   the author needs to see them as a checklist against that version.
+3. **Assignment.** Nothing assigns a reviewer to an item or records a due date,
+   so there is no answer to "who is reviewing this and by when" beyond "someone
+   with the role".
+4. **Snapshot the reviewer's organisation onto the decision.** `reviewer_roles`
+   holds credentials and organisation, and the decision copies the credentials
+   but not the organisation. If the role row is edited later, the record silently
+   changes what an approval was made under.
+5. **A reviewer's own history.** A reviewer cannot see the decisions they have
+   signed; only the per-item trail exists.
+
+The gate from section C still applies: none of this can be proved past
+REVIEW REQUIRED without a real named clinician. D can be built and tested up to
+the point where a real person signs, and no further.
 
