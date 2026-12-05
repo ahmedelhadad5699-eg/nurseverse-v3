@@ -2961,7 +2961,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "نظافة اليدين والمياه الآمنة تمنعان التكرار"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "An 18-month-old girl is brought with diarrhoea and vomiting for two days. She is sleepy, her mouth is dry, she has not passed urine since yesterday and she is drinking only a little. Her mother stopped the oral rehydration solution because it made her vomit.",
+      patientAr: "بنت 18 شهر جاية بإسهال وترجيع من يومين. نعسانة، وبقها ناشف، وما تبولتش من امبارح، وبتشرب قليل بس. أمها وقفت محلول معالجة الجفاف لأنه خلاها ترجع.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.8 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "148/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "34/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "9.6 kg, down 5%"
+        },
+        {
+          label: "Capillary refill",
+          labelAr: "امتلاء الشعيرات",
+          value: "3 seconds"
+        },
+        {
+          label: "Mucous membranes",
+          labelAr: "الأغشية المخاطية",
+          value: "dry"
+        },
+        {
+          label: "Urine output",
+          labelAr: "كمية البول",
+          value: "none since yesterday"
+        }
+      ],
+      reasoningEn: "Diarrhoea and vomiting are common and most children do well, but this child has the signs of dehydration: a dry mouth, no urine since yesterday, a capillary refill of three seconds, a raised pulse and weight loss. The treatment is the oral rehydration solution given in small frequent amounts, with a spoon or a syringe, because a large volume at once is what makes a child vomit, and that is exactly why the mother stopped it. The solution is not stopped for vomiting; it is given more slowly. The zinc and the continued feeding are part of the protocol, and the medicines that stop the diarrhoea are not used in children because they keep the infection in. The red flags are what make this an assessment rather than advice.",
+      reasoningAr: "الإسهال والترجيع شائعين ومعظم الأطفال بيتحسنوا، لكن الطفلة دي عليها علامات جفاف: بق ناشف، ومفيش بول من امبارح، وامتلاء شعيرات 3 ثواني، ونبض عالي، ونزول وزن. العلاج محلول معالجة الجفاف بكميات صغيرة متكررة، بمعلقة أو سرنجة، لأن الحجم الكبير مرة واحدة هو اللي بيخلي الطفل يرجع، وده بالظبط سبب إن الأم وقفته. المحلول مش بيتوقف للترجيع؛ بيتدي أبطأ. الزنك والاستمرار في الأكل جزء من البروتوكول، والأدوية اللي بتوقف الإسهال مش بتتستخدم في الأطفال لأنها بتحبس العدوى. علامات الخطر هي اللي بتخلي دي تقييم مش نصيحة.",
+      steps: [
+        {
+          en: "Assess and record the dehydration against the protocol's signs: the consciousness, the mouth, the eyes, the skin, the capillary refill, the pulse and the urine, and the weight.",
+          ar: "قيّم وسجّل الجفاف على علامات البروتوكول: الوعي، والبق، والعينين، والجلد، وامتلاء الشعيرات، والنبض، والبول، والوزن."
+        },
+        {
+          en: "Report the findings to the doctor and record the degree of dehydration, because it decides the route and the volume of the fluid.",
+          ar: "بلّغ الطبيب بالنتائج وسجّل درجة الجفاف، لأنها بتقرر طريق وحجم السوائل."
+        },
+        {
+          en: "Give the oral rehydration solution as the protocol says: small amounts frequently, by spoon or syringe, and record the volume and the tolerance.",
+          ar: "ادي محلول معالجة الجفاف زي ما البروتوكول بيقول: كميات صغيرة متكررة، بمعلقة أو سرنجة، وسجّل الحجم والتحمل."
+        },
+        {
+          en: "Explain to the mother that vomiting is not a reason to stop the solution but to give it more slowly, and show her how, and record it.",
+          ar: "اشرح للأم إن الترجيع مش سبب لوقف المحلول لكن لإعطائه أبطأ، وورّيها ازاي، وسجّل ده."
+        },
+        {
+          en: "Cover the zinc and the continued feeding as the protocol says, with the foods and the frequency, and record it.",
+          ar: "غطِّ الزنك والاستمرار في الأكل زي ما البروتوكول بيقول، بالأكل والتكرار، وسجّله."
+        },
+        {
+          en: "Say plainly that medicines to stop the diarrhoea are not given to children, and why, and record it.",
+          ar: "قول بوضوح إن أدوية وقف الإسهال مش بتتدي للأطفال، وليه، وسجّله."
+        },
+        {
+          en: "Cover the hygiene and the prevention: hand washing, the water and the food safety, and record what was taught.",
+          ar: "غطِّ النظافة والوقاية: غسل الإيدين، والمية، وسلامة الأكل، وسجّل اللي اتعلم."
+        },
+        {
+          en: "Set the review and the safety net: the signs that mean come back the same day, and record them.",
+          ar: "حدد المراجعة وشبكة الأمان: العلامات اللي معناها ترجع نفس اليوم، وسجّلها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Stopping the rehydration solution because she vomits.",
+          ar: "توقف المحلول لأنها بترجع."
+        },
+        {
+          en: "Giving a large volume at once to catch up quickly.",
+          ar: "تدي حجم كبير مرة واحدة عشان تلحق بسرعة."
+        },
+        {
+          en: "Giving a medicine to stop the diarrhoea.",
+          ar: "تدي دوا يوقف الإسهال."
+        },
+        {
+          en: "Stopping food and milk until the diarrhoea settles.",
+          ar: "توقف الأكل واللبن لحد ما الإسهال يهدى."
+        },
+        {
+          en: "Discharging without weighing her or recording the urine.",
+          ar: "تخرجها بدون وزن ولا تسجيل بول."
+        }
+      ],
+      escalate: [
+        {
+          en: "A child who is drowsy, cannot be woken, has cold mottled limbs, a capillary refill over the protocol's limit or no urine needs urgent review for shock and fluids into the vein.",
+          ar: "طفلة نعسانة، أو مش بتصحى، أو أطرافها باردة مبرقشة، أو امتلاء الشعيرات أطول من حد البروتوكول، أو مفيش بول، محتاجة مراجعة عاجلة للصدمة وسوائل في الوريد."
+        },
+        {
+          en: "Vomiting that is green, blood in the stool, or a distended abdomen needs urgent review.",
+          ar: "ترجيع أخضر، أو دم في البراز، أو بطن منتفخة، محتاج مراجعة عاجلة."
+        },
+        {
+          en: "A high fever with a stiff neck, a rash that does not fade, or a seizure needs the emergency call at once.",
+          ar: "حرارة عالية مع رقبة متيبسة، أو طفح مش بيختفي بالضغط، أو تشنج، محتاج نداء الطوارئ فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why give the solution if it makes her sick?",
+          qAr: "ليه ندي المحلول وهو بيخليها ترجع؟",
+          a: "Because vomiting is usually caused by giving too much at once, not by the solution itself. Given in small amounts every few minutes, most children keep it down, and it is the fluid she needs to replace what she has lost.",
+          aAr: "لأن الترجيع عادة سببه إن الحجم مرة واحدة كبير، مش المحلول نفسه. بكميات صغيرة كل كام دقيقة معظم الأطفال بيفضلوا محتفظين بيه، وهو السوائل اللي محتاجة تعوض اللي فقدته."
+        },
+        {
+          q: "Can't we just give her water?",
+          qAr: "ما نديها مية وخلاص؟",
+          a: "Water alone does not replace the salts she is losing, and too much of it can dilute them. The rehydration solution has the salts and the sugar in the right balance for that.",
+          aAr: "المية لوحدها مش بتعوض الأملاح اللي بتفقدها، وكمية كبيرة منها ممكن تخففها. محلول معالجة الجفاف فيه الأملاح والسكر بالتوازن الصح لكده."
+        },
+        {
+          q: "When should we come back?",
+          qAr: "نرجع امتى؟",
+          a: "If she stops drinking, has no urine, becomes very sleepy or hard to wake, vomits everything, or there is blood in the stool. Those are written down for you, and you bring her rather than wait.",
+          aAr: "لو بطّلت تشرب، أو مفيش بول، أو بقت نعسانة جدًا أو صعب تصحى، أو بترجع كل حاجة، أو فيه دم في البراز. دول مكتوبين ليك، وبتجيبيها مش بتستني."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-014",
@@ -3061,7 +3199,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "الوقاية لأعلى الخطورة فقط"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 3-month-old boy is brought because he feeds for a few minutes then stops, sweaty and breathless, and he is not gaining weight. He has a loud murmur heard at the left side of the chest. He was born at term and has no other problems.",
+      patientAr: "مولود 3 شهور جاي لأنه بيرضع كام دقيقة وبعدها بيقف عرقان وبيعرف، ووزنه مش بيزيد. عنده لغط عالي بيتسمع في ناحية الشمال من صدره. اتولد في التمام ومفيش مشاكل تانية.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.9 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "158/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "56/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "4.2 kg, below the birth weight curve"
+        },
+        {
+          label: "Feeding",
+          labelAr: "الرضاعة",
+          value: "stops after minutes, sweaty"
+        },
+        {
+          label: "Murmur",
+          labelAr: "اللغط",
+          value: "loud, left sternal edge"
+        },
+        {
+          label: "Liver",
+          labelAr: "الكبد",
+          value: "palpable, 2 cm below the costal margin"
+        }
+      ],
+      reasoningEn: "A baby who stops feeding after a few minutes, sweats and breathes hard, is not gaining weight and has a loud murmur has the picture of a heart defect with too much blood going to the lungs, and the feeding difficulty is the way that shows in a baby this age. The breathlessness and the sweat during feeds are not feeding problems, they are the heart working hard, and the palpable liver with a fast breathing rate is part of the same picture. The assessment is the examination and the referral the protocol names, and the feeding is supported while that happens, because a baby who cannot feed loses weight and becomes weaker. Nothing about this is watched at home, and the parents are told why.",
+      reasoningAr: "بيبي بيقف عن الرضاعة بعد كام دقيقة، وبيعرف وبيتنفس بصعوبة، ووزنه مش بيزيد، وعنده لغط عالي، عنده صورة عيب قلبي فيه دم أكتر من اللازم بيروح للرئتين، وصعوبة الرضاعة هي طريقة ظهور ده في بيبي بالسن ده. النهجان والعرق أثناء الرضعة مش مشاكل رضاعة، هم القلب بيشتغل بشدة، والكبد المحسوس مع تنفس سريع جزء من نفس الصورة. التقييم هو الفحص والتحويل اللي البروتوكول بيسميه، والرضاعة بتتدعم لحد ما ده يحصل، لأن بيبي مش قادر يرضع بينزل وزنه ويبقى أضعف. مفيش حاجة هنا بتتراقب في البيت، والأهل بيتقالهم ليه.",
+      steps: [
+        {
+          en: "Take the feeding history properly: how long he feeds, the sweat, the pauses, the volume and the weight curve, and record it.",
+          ar: "خد تاريخ الرضاعة صح: بيرضع قد ايه، والعرق، والوقفات، والكمية، ومنحنى الوزن، وسجّله."
+        },
+        {
+          en: "Examine and record the murmur, the pulses, the breathing, the liver and the weight, and report the findings to the doctor.",
+          ar: "افحص وسجّل اللغط والنبض والتنفس والكبد والوزن، وبلّغ الطبيب بالنتائج."
+        },
+        {
+          en: "Measure the saturation in the right hand and the foot as the protocol says and record it, because a difference points to the defect.",
+          ar: "قيس التشبع في الإيد اليمين والقدم زي ما البروتوكول بيقول وسجّله، لأن الفرق بيشير للعيب."
+        },
+        {
+          en: "Ask for the referral and the scan the protocol names, and record who was contacted and when.",
+          ar: "اطلب التحويل والأشعة اللي البروتوكول بيسميها، وسجّل مين اتكلم وامتى."
+        },
+        {
+          en: "Cover the feeding support: smaller volumes more often, the position, and the top-up if the doctor orders it, and record the intake.",
+          ar: "غطِّ دعم الرضاعة: كميات أصغر وأكتر، والوضعية، والدعم لو الطبيب طلبه، وسجّل المدخول."
+        },
+        {
+          en: "Monitor and record the weight, the breathing, the saturation and the sweat during feeds at the interval the protocol sets.",
+          ar: "راقب وسجّل الوزن والتنفس والتشبع والعرق أثناء الرضعة في الفاصل اللي البروتوكول بيحدده."
+        },
+        {
+          en: "Explain to the parents what has been found and what happens next, in plain words and without diagnosing for them, and record it.",
+          ar: "اشرح للأهل اللي اتلقى وبيحصل ايه بعد كده، بكلام بسيط وبدون تشخيص لهم، وسجّله."
+        },
+        {
+          en: "Record the plan, the review and the safety net, and check they can repeat the signs that mean come back.",
+          ar: "سجّل الخطة والمراجعة وشبكة الأمان، واتأكد إنهم يقدروا يكرروا العلامات اللي معناها يرجعوا."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Treating it as a feeding problem and changing the formula.",
+          ar: "تعالجها كمشكلة رضاعة وتغير اللبن."
+        },
+        {
+          en: "Saying the murmur is innocent without the examination findings.",
+          ar: "تقول اللغط حميد بدون نتائج الفحص."
+        },
+        {
+          en: "Waiting for the next clinic appointment for the referral.",
+          ar: "تستنى ميعاد العيادة الجاي للتحويل."
+        },
+        {
+          en: "Feeding him larger volumes so he gains weight.",
+          ar: "ترضعه كميات أكبر عشان يزيد وزنه."
+        },
+        {
+          en: "Not recording the weight curve.",
+          ar: "ما تسجّلش منحنى الوزن."
+        }
+      ],
+      escalate: [
+        {
+          en: "A saturation below the range the protocol sets, a difference between the hand and the foot, or a baby who stops feeding and becomes breathless needs urgent review and transfer.",
+          ar: "تشبع تحت المدى اللي البروتوكول بيحدده، أو فرق بين الإيد والقدم، أو بيبي بطّل يرضع وبقى بيتنفس بصعوبة، محتاج مراجعة عاجلة ونقل."
+        },
+        {
+          en: "A baby who becomes blue, very sleepy, or stops responding needs the emergency call at once.",
+          ar: "بيبي بقى أزرق، أو نعسان جدًا، أو بطّل يستجيب، محتاج نداء الطوارئ فورًا."
+        },
+        {
+          en: "Poor weight gain with sweating and fast breathing needs review the same day, because the heart is working too hard.",
+          ar: "نزول وزن مع عرق وتنفس سريع محتاج مراجعة نفس اليوم، لأن القلب بيشتغل فوق طاقته."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is he just a difficult feeder?",
+          qAr: "هو مجرد بيبي صعب في الرضاعة؟",
+          a: "The feeding difficulty is real, but the sweat, the breathlessness and the murmur together mean the heart is likely the reason. That is why the examination and the referral come before any change to feeding.",
+          aAr: "صعوبة الرضاعة حقيقية، لكن العرق والنهجان واللغط مع بعض معناهم إن القلب هو السبب على الأغلب. عشان كده الفحص والتحويل بييجوا قبل أي تغيير في الرضاعة."
+        },
+        {
+          q: "What does the murmur mean?",
+          qAr: "اللغط معناه ايه؟",
+          a: "A murmur is a sound of blood flow, and some are innocent. In your son it comes with poor feeding, sweating and fast breathing, so it needs to be looked at by the heart team rather than assumed to be harmless.",
+          aAr: "اللغط صوت تدفق الدم، وبعضه حميد. في ابنك هو مع رضاعة ضعيفة وعرق وتنفس سريع، فمحتاج فريق القلب يبص عليه مش نفترض إنه غير مؤذي."
+        },
+        {
+          q: "What can we do about the feeds now?",
+          qAr: "نعمل ايه في الرضعات دلوقتي؟",
+          a: "Smaller amounts more often, so he does not tire, and the doctor may order a top-up. The feeds are supported while the referral happens, and his weight is checked so the plan can change if he is not gaining.",
+          aAr: "كميات أصغر وأكتر عشان ما يتعبش، والطبيب ممكن يطلب دعم. الرضعات بتتدعم لحد ما التحويل يتم، ووزنه بيتفحص عشان الخطة تتغير لو مش بيزيد."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-015",
@@ -3161,7 +3437,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "افحص السيلياك والغدة والعين"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 10-year-old boy is brought with weight loss, drinking a lot and passing urine often for two weeks. Tonight he is sleepy and vomiting and his mother says his breath smells fruity. He is breathing deeply and his lips are dry.",
+      patientAr: "ولد 10 سنين جاي بنزول وزن وشرب كتير وتبول متكرر من أسبوعين. الليلة نعسان وبيرجع وأمه بتقول ريحة نفسه فيها حاجة فاكهية. بيتنفس بعمق وشفايفه ناشفة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.2 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "126/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "32/min, deep"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Blood glucose",
+          labelAr: "سكر الدم",
+          value: "24 mmol/L"
+        },
+        {
+          label: "Blood ketones",
+          labelAr: "الكيتونات في الدم",
+          value: "4.2 mmol/L"
+        },
+        {
+          label: "Consciousness",
+          labelAr: "الوعي",
+          value: "drowsy"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "26 kg, down 3 kg"
+        }
+      ],
+      reasoningEn: "Weight loss with drinking and passing urine is the picture of diabetes, and the deep breathing, the vomiting, the drowsiness and the fruity breath with a high glucose and high ketones is diabetic ketoacidosis, which is an emergency. The treatment is not an injection of insulin given quickly: it is the fluids and the insulin at the rate the protocol sets, with the potassium and the monitoring, because a rapid change can cause a dangerous fall in the potassium or swelling of the brain. The glucose and the ketones are checked at the intervals the protocol names, and the hourly numbers are what the plan is adjusted on. This is the case where the protocol governs every rate, and where guessing is dangerous.",
+      reasoningAr: "نزول وزن مع شرب وتبول هو صورة السكر، والتنفس العميق والترجيع والنعاس وريحة البق الفاكهية مع سكر عالي وكيتونات عالية هي حموضة كيتونية سكرية، ودي طوارئ. العلاج مش حقنة أنسولين بسرعة: هو السوائل والأنسولين بالمعدل اللي البروتوكول بيحدده، مع البوتاسيوم والمتابعة، لأن التغير السريع ممكن يعمل نزول خطير في البوتاسيوم أو تورم في المخ. السكر والكيتونات بيتفحصوا في الفواصل اللي البروتوكول بيسميها، والأرقام الساعية هي اللي الخطة بتتعدل عليها. دي الحالة اللي البروتوكول بيحكم كل معدل فيها، والتخمين فيها خطر.",
+      steps: [
+        {
+          en: "Report the picture to the doctor at once as a suspected ketoacidosis, and record the glucose, the ketones and the time.",
+          ar: "بلّغ الطبيب فورًا بالصورة كحموضة كيتونية مشتبهة، وسجّل السكر والكيتونات والوقت."
+        },
+        {
+          en: "Take and record the full observations, the weight, the consciousness and the breathing, and repeat them at the interval the protocol sets.",
+          ar: "خد وسجّل العلامات كاملة والوزن والوعي والتنفس، وأعدها في الفاصل اللي البروتوكول بيحدده."
+        },
+        {
+          en: "Get the access and the bloods the protocol orders, including the potassium and the gases, and record the times they were sent.",
+          ar: "جيب الخط والتحاليل اللي البروتوكول بيطلبها، بما فيها البوتاسيوم والغازات، وسجّل أوقات إرسالها."
+        },
+        {
+          en: "Start the fluids at the rate the protocol sets and record the volume and the time, and never give a fluid bolus unless it is ordered.",
+          ar: "ابدأ السوائل بالمعدل اللي البروتوكول بيحدده وسجّل الحجم والوقت، وممنوع دفعة سوائل إلا لو مطلوبة."
+        },
+        {
+          en: "Give the insulin as the protocol orders it, by the route and the rate it names, with the times recorded, and report a potassium below the level it sets before the insulin goes up.",
+          ar: "ادي الأنسولين زي ما البروتوكول بيطلبه، بالطريق والمعدل اللي بيسميهم، بالأوقات مسجلة، وبلّغ عن بوتاسيوم تحت المستوى اللي بيحدده قبل زيادة الأنسولين."
+        },
+        {
+          en: "Check the glucose and the ketones at the intervals the protocol names and record every reading, because the plan is adjusted on them.",
+          ar: "افحص السكر والكيتونات في الفواصل اللي البروتوكول بيسميها وسجّل كل قراية، لأن الخطة بتتعدل عليها."
+        },
+        {
+          en: "Watch for the signs the protocol lists and report them at once: a headache, a change in consciousness, a slowing pulse or vomiting that returns.",
+          ar: "راقب العلامات اللي البروتوكول بيسردها وبلّغ عنها فورًا: صداع، أو تغير في الوعي، أو نبض بيبطأ، أو ترجيع بيرجع."
+        },
+        {
+          en: "Explain to him and his parents what is happening, and start the education plan for the time after the emergency, and record what was taught.",
+          ar: "اشرح له ولأهله اللي بيحصل، وابدأ خطة التعليم للوقت اللي بعد الطوارئ، وسجّل اللي اتعلم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving a large insulin dose quickly to bring the glucose down.",
+          ar: "تدي جرعة أنسولين كبيرة بسرعة عشان السكر ينزل."
+        },
+        {
+          en: "Giving a fluid bolus without an order.",
+          ar: "تدي دفعة سوائل بدون طلب."
+        },
+        {
+          en: "Giving insulin without checking the potassium.",
+          ar: "تدي أنسولين بدون فحص البوتاسيوم."
+        },
+        {
+          en: "Checking the glucose once and adjusting on it.",
+          ar: "تفحص السكر مرة وتعدل عليها."
+        },
+        {
+          en: "Treating it as a stomach bug because he is vomiting.",
+          ar: "تعالجها كنزلة معوية لأنه بيرجع."
+        }
+      ],
+      escalate: [
+        {
+          en: "A headache, a slowing pulse, a rising blood pressure or a falling consciousness needs immediate senior review, because it can be the brain swelling.",
+          ar: "صداع، أو نبض بيبطأ، أو ضغط بيطلع، أو وعي بينزل، محتاج مراجعة senior فورية، لأنه ممكن يكون تورم المخ."
+        },
+        {
+          en: "A potassium below the level the protocol sets needs immediate review before any insulin increase.",
+          ar: "بوتاسيوم تحت المستوى اللي البروتوكول بيحدده محتاج مراجعة فورية قبل أي زيادة أنسولين."
+        },
+        {
+          en: "A child who stops responding or has a seizure needs the emergency call and resuscitation at once.",
+          ar: "طفل بطّل يستجيب أو جاله تشنج محتاج نداء الطوارئ وإنعاش فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Can't you just give insulin to bring the sugar down?",
+          qAr: "مش ينفع تدوا أنسولين عشان السكر ينزل؟",
+          a: "Insulin is given, but slowly and with fluids and potassium monitoring, because a fast drop can cause a dangerous fall in potassium and swelling of the brain. The rate is set by the protocol and adjusted on the hourly numbers.",
+          aAr: "الأنسولين بيتدي، لكن ببطء ومع سوائل ومتابعة بوتاسيوم، لأن النزول السريع ممكن يعمل نزول خطير في البوتاسيوم وتورم في المخ. المعدل بيحدده البروتوكول وبيتعدل على الأرقام الساعية."
+        },
+        {
+          q: "Is this diabetes for life?",
+          qAr: "ده سكر للأبد؟",
+          a: "It looks like type 1 diabetes, which does need insulin for life, but the emergency today is the ketoacidosis and that is what is being treated first. The team will confirm and start the education once he is stable.",
+          aAr: "بيبان سكر نوع أول، وده محتاج أنسولين مدى الحياة، لكن طوارئ النهاردة هي الحموضة الكيتونية وهي اللي بتتعالج الأول. الفريق هيأكد ويبدأ التعليم لما يستقر."
+        },
+        {
+          q: "What should we watch for at home later?",
+          qAr: "نراقب ايه في البيت بعدين؟",
+          a: "The glucose readings, the ketones when he is unwell, and the signs of a low sugar: sweating, shaking, confusion and hunger. All of it is taught with a written plan, and the plan is what you follow when you are worried.",
+          aAr: "قراءات السكر، والكيتونات لما يتعب، وعلامات نقص السكر: عرق، ورجفة، وتخبط، وجوع. كل ده بيتعلم بخطة مكتوبة، والخطة هي اللي بتتبعها لما تقلق."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-016",
@@ -3261,7 +3675,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "أعطِ خطوات إسعاف مكتوبة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 2-year-old boy is brought after a seizure that lasted about two minutes. He had a fever of 39.0 before it started. He is now awake, looking around, and back to himself. He has never had a seizure before and there is no meningitis in the family. His neck is supple.",
+      patientAr: "ولد سنتين جاي بعد تشنج استمر حوالي دقيقتين. كان عنده حرارة 39 قبل ما يبدأ. دلوقتي صاحي، بيبص حواليه، ورجع لطبيعته. عمره ما جاله تشنج قبل كده ومفيش التهاب سحايا في العيلة. رقبته لينة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.6 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "140/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "28/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Consciousness",
+          labelAr: "الوعي",
+          value: "awake, alert, recognises mother"
+        },
+        {
+          label: "Neck",
+          labelAr: "الرقبة",
+          value: "supple"
+        },
+        {
+          label: "Seizure duration",
+          labelAr: "مدة التشنج",
+          value: "about 2 minutes, generalised"
+        },
+        {
+          label: "Source",
+          labelAr: "المصدر",
+          value: "red throat, no rash"
+        }
+      ],
+      reasoningEn: "A seizure that lasts a couple of minutes, comes with a fever in a child between six months and five years, is generalised and is followed by a full recovery with a supple neck and no rash is the common febrile seizure, and it is frightening for the parents and usually harmless for the child. What matters is the assessment that excludes the dangerous causes: the consciousness after it, the neck, the rash, the breathing and the source of the fever, and the recording of exactly what happened and how long it lasted. The teaching is the treatment here: what to do during a seizure, that the child should not be held down or have anything put in the mouth, and that fever medicine does not prevent the next seizure even though it makes the child comfortable.",
+      reasoningAr: "تشنج بيستمر كام دقيقة، وبيجي مع حرارة في طفل بين ست شهور وخمس سنين، وشامل، وبيتبعه استرجاع كامل مع رقبة لينة ومفيش طفح، هو التشنج الحراري الشائع، ومخيف للأهل وعادة غير مؤذي للطفل. المهم هو التقييم اللي بيستبعد الأسباب الخطيرة: الوعي بعده، والرقبة، والطفح، والتنفس، ومصدر الحرارة، وتسجيل اللي حصل بالظبط وقد ايه استمر. التعليم هو العلاج هنا: تعمل ايه أثناء التشنج، وإن الطفل ما يتكبسش ولا يتحط في بقّه حاجة، وإن دوا الحرارة مش بيمنع التشنج الجاي حتى لو بيريح الطفل.",
+      steps: [
+        {
+          en: "Assess him now and record the consciousness, the neck, the rash, the breathing and the source of the fever, because the examination is what makes the reassurance safe.",
+          ar: "قيّمه دلوقتي وسجّل الوعي والرقبة والطفح والتنفس ومصدر الحرارة، لأن الفحص هو اللي بيخلي الطمأنة آمنة."
+        },
+        {
+          en: "Take the history of the event precisely: the duration, what he was doing, whether it was both sides, the colour, the eyes, and how long until he was himself, and record it.",
+          ar: "خد تاريخ الحدث بدقة: المدة، وكان بيعمل ايه، وهل كان في الناحيتين، واللون، والعينين، وقد ايه لحد ما رجع لنفسه، وسجّله."
+        },
+        {
+          en: "Report the event and the findings to the doctor, and record who was told and when, because the decision about tests is theirs.",
+          ar: "بلّغ الطبيب بالحدث والنتائج، وسجّل مين اتبلغ وامتى، لأن قرار التحاليل ليهم."
+        },
+        {
+          en: "Cover the fever and the comfort as the protocol says, with the medicine at the dose for his weight and the fluids, and record it.",
+          ar: "غطِّ الحرارة والراحة زي ما البروتوكول بيقول، بالدوا بجرعة وزنه والسوائل، وسجّله."
+        },
+        {
+          en: "Teach what to do during a seizure: put him on his side on a safe surface, time it, do not hold him down and put nothing in his mouth, and call for help if it lasts longer than the protocol's limit, and record it.",
+          ar: "علّم تعمل ايه أثناء التشنج: على جنبه على سطح آمن، ووقّت المدة، وما تكبسوش وما تحطش حاجة في بقّه، وتطلب مساعدة لو زاد عن حد البروتوكول، وسجّل ده."
+        },
+        {
+          en: "Say plainly that fever medicine does not prevent another seizure, and why it is still given, and record what was said.",
+          ar: "قول بوضوح إن دوا الحرارة مش بيمنع تشنج تاني، وليه لسه بيتدي، وسجّل اللي اتقال."
+        },
+        {
+          en: "Explain what to expect and when to worry: another seizure in the same illness, one lasting longer, one on one side, or a child who does not come back to himself, and record it.",
+          ar: "اشرح المتوقع وامتى يقلقوا: تشنج تاني في نفس المرض، أو واحد بيطول، أو في ناحية واحدة، أو طفل مش بيرجع لنفسه، وسجّله."
+        },
+        {
+          en: "Record the plan, the review and the written information, and check the parents can repeat the three things to do during a seizure.",
+          ar: "سجّل الخطة والمراجعة والمعلومات المكتوبة، واتأكد إن الأهل يقدروا يكرروا التلات حاجات اللي تتعمل أثناء التشنج."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Holding him down during the seizure.",
+          ar: "تكبسه أثناء التشنج."
+        },
+        {
+          en: "Putting a spoon or fingers in his mouth.",
+          ar: "تحط معلقة أو صوابع في بقه."
+        },
+        {
+          en: "Telling the parents the fever medicine will stop another seizure.",
+          ar: "تقول للأهل دوا الحرارة هيمنع تشنج تاني."
+        },
+        {
+          en: "Sending him home without examining the neck or the rash.",
+          ar: "تصرفه بدون فحص الرقبة أو الطفح."
+        },
+        {
+          en: "Telling the parents he has epilepsy.",
+          ar: "تقول للأهل عنده صرع."
+        }
+      ],
+      escalate: [
+        {
+          en: "A seizure that lasts longer than the protocol's limit, repeats in the same illness, affects one side only, or is followed by a child who does not wake properly needs urgent review.",
+          ar: "تشنج أطول من حد البروتوكول، أو بيتكرر في نفس المرض، أو في ناحية واحدة، أو بعده طفل مش بيصحى كويس، محتاج مراجعة عاجلة."
+        },
+        {
+          en: "A stiff neck, a rash that does not fade on pressure, or a baby under the protocol's age with a seizure needs the emergency call at once.",
+          ar: "رقبة متيبسة، أو طفح مش بيختفي بالضغط، أو طفل أصغر من سن البروتوكول مع تشنج، محتاج نداء الطوارئ فورًا."
+        },
+        {
+          en: "Breathing difficulty or a blue colour during the seizure needs immediate help.",
+          ar: "صعوبة تنفس أو لون أزرق أثناء التشنج محتاج مساعدة فورية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is this epilepsy?",
+          qAr: "ده صرع؟",
+          a: "No. A febrile seizure is a seizure caused by a fever in a young child and it is not epilepsy. Epilepsy is diagnosed when there are seizures without fever, and that is a different assessment.",
+          aAr: "لأ. التشنج الحراري تشنج سببه حرارة في طفل صغير ومش صرع. الصرع بيتشخص لما يكون فيه تشنجات بدون حرارة، وده تقييم مختلف."
+        },
+        {
+          q: "Will it happen again?",
+          qAr: "هيحصل تاني؟",
+          a: "It can happen again with another fever, especially in the next year, and that is why the family knows what to do. Most children who have one do not go on to have epilepsy.",
+          aAr: "ممكن يحصل تاني مع حرارة تانية، خصوصًا في السنة الجاية، وعشان كده الأسرة عارفة تعمل ايه. معظم الأطفال اللي بيجيلهم واحد مش بيبقى عندهم صرع."
+        },
+        {
+          q: "Does the fever medicine prevent it?",
+          qAr: "دوا الحرارة بيمنعه؟",
+          a: "No. Fever medicine makes him comfortable but does not prevent a febrile seizure, so it is given for comfort and not as prevention. What helps is knowing what to do when it happens and when to get help.",
+          aAr: "لأ. دوا الحرارة بيريحه لكنه مش بيمنع التشنج الحراري، فبيتدي للراحة مش كوقاية. اللي بيساعد إنك تعرف تعمل ايه لما يحصل وامتى تطلب مساعدة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-017",
