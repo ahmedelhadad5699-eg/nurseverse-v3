@@ -6,7 +6,7 @@ import { COLORS } from '../theme';
 import { useProfileOptional } from '../state/ProfileContext';
 import { FACEBOOK_LIVE, isBackendConfigured, SOCIAL_PROVIDERS_LIVE } from '../backend/config';
 import { socialSignIn, PROVIDER_LABEL, type SocialProvider } from '../backend/socialAuth';
-import { requestPasswordReset, signInStudent } from '../student/remote';
+import { fetchMyProfile, requestPasswordReset, signInStudent } from '../student/remote';
 import { saveStudentSession } from '../student/account';
 import { CTA, Glass, Input, Logo, Screen, UI } from '../ui/kit2';
 
@@ -40,6 +40,7 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
   const [resetBusy, setResetBusy] = useState(false);
   const [resetMessage, setResetMessage] = useState<string | null>(null);
   const [busyProvider, setBusyProvider] = useState<SocialProvider | null>(null);
+  const [busySignIn, setBusySignIn] = useState(false);
   const socialReady = isBackendConfigured() && SOCIAL_PROVIDERS_LIVE;
   // Google is live; Facebook waits for a Meta app, so only its row says so.
   const providerReady = (provider: SocialProvider) =>
@@ -71,9 +72,40 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
     navigation?.navigate('Main');
   };
 
-  const handleSignIn = () => {
+  const handleSignIn = async () => {
+    if (busySignIn) return;
+    setError(null);
+    // A learner who signed up on another device, or who just reset their
+    // password here, has a server account and nothing saved on this device.
+    // Their account is the truth, so sign that in and build the local profile
+    // from it rather than refusing them.
     if (!profile) {
-      setError('No account on this device yet. Tap Create account below.');
+      if (!isBackendConfigured()) {
+        setError('No account on this device yet. Tap Create account below.');
+        return;
+      }
+      if (!identifier.includes('@')) {
+        setError('Enter the email on your account, and your password.');
+        return;
+      }
+      setBusySignIn(true);
+      const server = await signInStudent(identifier.trim(), pin);
+      if (!server.ok) {
+        setBusySignIn(false);
+        setError(server.reason);
+        return;
+      }
+      await saveStudentSession(server.session);
+      const me = await fetchMyProfile(server.session);
+      setBusySignIn(false);
+      createProfile({
+        name: me?.displayName?.trim() || server.session.email,
+        email: server.session.email,
+        role: 'Nursing Student',
+        academic: {},
+        localPin: pin,
+      });
+      navigation?.navigate('Main');
       return;
     }
     const result = signIn(identifier, pin, rememberMe);
@@ -174,7 +206,12 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
             </Pressable>
           </View>
 
-          <CTA label="Sign In" trailing="arrow-forward" onPress={handleSignIn} />
+          <CTA
+            label={busySignIn ? 'Signing in...' : 'Sign In'}
+            trailing="arrow-forward"
+            onPress={handleSignIn}
+            disabled={busySignIn}
+          />
         </Glass>
 
         {showForgotHelp ? (

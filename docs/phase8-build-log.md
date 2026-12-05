@@ -84,11 +84,48 @@ through Welcome -> Get Started -> Create Account on the live site.
   link has expired or has already been used" with a "Go to sign in" button, and
   the reset form never opens (`cloud-browser-20261205-141123.png`).
 
+### Password reset, proved end to end with a real email
+
+- Forgot password -> "a reset link is on its way" on the live site
+  (`cloud-browser-20261205-150812.png`). No rate-limit refusal: the 17:00 hour
+  had a fresh budget.
+- The mail arrived at 15:08:00 UTC and its link now carries
+  `redirect_to=https://ahmedelhadad5699-eg.github.io/nurseverse-v3/`, not the
+  bare host. **That closes the redirect defect**: the client-side `redirect_to`
+  works, and it works even though the project's own Site URL setting never
+  explained the bare host.
+- The link opened the app's own "Set a new password" screen at the app address
+  (`cloud-browser-20261205-150848.png`), a new password was saved, and the
+  screen confirmed "Password changed" (`cloud-browser-20261205-150915.png`).
+
+### A fourth defect found while proving the reset
+
+Signing in with the new password on that browser did nothing: the Sign In
+screen answered "No account on this device yet. Tap Create account below." and
+stopped before it ever asked the server. `handleSignIn` refused whenever there
+was no local device profile, so a learner who reset their password on a new
+browser, or signed up on another device, could not sign in at all - and the
+reset screen's own instruction ("Sign in with the new password") was
+impossible to follow.
+
+Fixed in `src/screens/SignInScreen.tsx`: with no local profile the screen now
+signs in against the server first (`signInStudent`), saves the session, reads
+the learner's display name from `student_profiles` (`fetchMyProfile`) and builds
+the local profile from the server session before opening the app. If the server
+refuses, its reason is shown instead. The device-only path is unchanged when a
+local profile exists.
+
+Live proof on the deployed fix (`AppEntry-39e917ba`): with the browser's storage
+and service worker cleared, Sign In with the email and the new password opened
+the dashboard as that account, and `@nurseverse/student-session/v1` was stored
+(`cloud-browser-20261205-151358.png`).
+
 ### Still to prove before Gate 0 is closed
 
-- Password reset end to end with a real recovery email (blocked on the project's
-  2-emails-per-hour budget; retry after 17:00).
 - Duplicate-email signup and resend-confirmation behaviour.
+- Cleanup of the throwaway account (the delete-account path does not exist in
+  the app; the account has to be removed from the project and the six tables
+  re-checked at zero).
 
 ### Suite
 
@@ -198,4 +235,5 @@ from `7e08107` (verified: the live `index.html` serves that hash, and the bundle
 carries the publishable key so sign-in is compiled in). The gate 0 screenshots
 above were taken on the previous bundle; the only code change since is the stage
 mapping, which moves no shipped content.
+
 
