@@ -277,3 +277,51 @@ Screenshots: cloud-browser-20261205-103207.png, cloud-browser-20261205-103210.pn
 auth.users verified 0 (0 e2e rows) in the same run.
 
 Tests: 799 passing / 80 suites. tsc clean.
+
+## 7H — Content Authoring CMS (engine and screen done; server-recorded review move not yet proved live)
+
+`src/engine/authoring.ts` + 26 tests (`src/engine/authoring.test.ts`), 5 screen tests
+(`src/screens/authoringScreen.test.tsx`), `src/screens/AuthoringScreen.tsx`, reachable from
+More → Content authoring. Migration `db/schema-v5.1-authoring.sql` applied live.
+
+- **Every kind, one schema.** `AUTHORING_SCHEMA` describes what a lesson, question, skill, scenario,
+  case, exam and remediation path must carry, including the evidence metadata (source, objective,
+  competencies). The editor is generated from it, so a new field is one line and cannot drift from
+  what validation checks.
+- **Validation that blocks.** Missing fields and missing evidence metadata are separate codes; a
+  correct answer outside the option list is `impossible_scoring`; exam totals that do not match the
+  questions, and a pass mark above the paper, are caught; a critical step not in the step list, a
+  lesson pointing at a question that does not exist, and a remediation step pointing at nothing are
+  `broken_mapping`; a pass mark under half the paper and duplicate options are warnings.
+- **The gate cannot be walked around.** `publishBlocker` refuses unless the record is approved *and*
+  the approval names a reviewer with credentials *and* validation has no errors. The stage shown is
+  never local: `applyDecisions` replays the server's `clinical_reviews` rows, and every move posts
+  through `postDecision` with the role and credentials the server holds. The database's insert policy
+  refuses a move the role does not cover, so an author cannot approve their own content.
+- **Preview before publication.** `buildPreview` renders what a learner would see and carries
+  "REVIEW REQUIRED — this is a preview of unapproved content" until the content is approved.
+- **Version, then rollback.** Publishing writes an immutable version. `reviseContent` freezes the
+  current version and starts the next one in draft with the approvals cleared; `rollback` restores an
+  older payload as a new draft version and clears the approval, so the text a reviewer approved is
+  never silently the text that gets published. A rollback needs a reason.
+
+Verified live (deploy 740e781): throwaway account, More → Content authoring. The seeded question
+showed "Blocking · impossible scoring (correctIndex) — The correct option (4) is outside the 3
+options, so the question can never be answered correctly."; Publish was refused with "Cannot publish
+from Draft. Content must be approved by a named clinical reviewer first."; the history panel read
+"No decisions recorded yet. This is draft, so it carries REVIEW REQUIRED wherever it appears."
+Screenshots: cloud-browser-20261205-110429.png, cloud-browser-20261205-110436.png.
+
+Not proved live in this run: a stage move recorded against a real reviewer account. The reviewer
+sign-in path (`signInReviewer` → password grant → role read from `reviewer_roles`) refused the
+account created for this run with "Wrong email or password" on three attempts, so no decision row was
+written. The account itself existed (dashboard-created with auto-confirm), and its `reviewer_roles`
+row read back correctly as author / A. Reviewer / RN, MSc Nursing Education. The likely cause is the
+password not reaching the dashboard's form state when it was filled programmatically; the app's own
+signup path sets it through React state and is the way to create the next test account. Everything
+behind that sign-in is covered by tests, but the end-to-end move is unverified until an account can
+sign in.
+
+Account cleanup: auth.users 0, reviewer_roles 0, clinical_reviews 0 after the run.
+
+Tests: 827 passing / 82 suites. tsc clean.
