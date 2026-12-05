@@ -1039,7 +1039,141 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "متابعة خلال سبعة أيام من الخروج"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 68-year-old woman is being discharged after treatment for heart failure. On admission she weighed 84 kg and now weighs 78 kg. She lives alone and says she stopped her beta-blocker last month because it made her dizzy, and she only takes her water tablet when her ankles swell. She asks whether she still needs all these medicines now that she feels better.",
+      patientAr: "سيدة 68 سنة بتخرج بعد علاج فشل قلب. عند القبول كان وزنها 84 كيلو ودلوقتي 78. عايشة لوحدها وبتقول وقفت حبوب تنظيم النبض الشهر اللي فات لأنها كانت بتدوخها، وبتاخد قرص المية بس لما كواحلها تتورم. بتسأل لسه محتاجة كل الأدوية دي وهي حاسة إنها أحسن.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "118/70 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "72/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Weight now",
+          labelAr: "الوزن دلوقتي",
+          value: "78 kg"
+        },
+        {
+          label: "Weight on admission",
+          labelAr: "الوزن عند القبول",
+          value: "84 kg"
+        },
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "4.0 mmol/L"
+        },
+        {
+          label: "Creatinine",
+          labelAr: "الكرياتينين",
+          value: "110 umol/L"
+        },
+        {
+          label: "Ejection fraction",
+          labelAr: "كفاءة الضخ",
+          value: "32%"
+        }
+      ],
+      reasoningEn: "She feels better because the treatment worked, not because the disease has gone, and the medicines that keep her out of hospital are the ones she is least likely to keep taking when she feels well. Stopping a beta-blocker in a heart with an ejection fraction of 32 per cent is one of the ways patients come back in worse. The diuretic is not a tablet for swollen ankles - it is what keeps 6 kg of fluid from building up again, and the weight is how she will know before her ankles do. Discharge teaching that works is specific, in her words, and written down.",
+      reasoningAr: "هي حاسة أحسن لأن العلاج اشتغل، مش لأن المرض راح، والأدوية اللي بتخليها بره المستشفى هي اللي أقل حاجة هتاخدها وهي حاسة إنها كويسة. وقف حاجز بيتا في قلب كفاءة ضخه 32 في المية من طرق رجوع المرضى بحالة أسوأ. المدر مش قرص للكواكل المتورمة - هو اللي بيمنع 6 كيلو سوائل يتراكموا تاني، والوزن هو اللي هتعرف بيه قبل كواحلها. تعليم الخروج اللي بيشتغل يكون محدد، بكلامها، ومكتوب.",
+      steps: [
+        {
+          en: "Ask why she stopped the beta-blocker and what dizzy meant for her, because a side effect that is not explored is a medicine that will be dropped again.",
+          ar: "اسألها وقفت حاجز بيتا ليه وإيه معنى الدوخة عندها، لأن عرض جانبي مش متفسر = دوا هيتوقف تاني."
+        },
+        {
+          en: "Report the dizziness and the self-stopped medicine to the team, and get the plan for restarting at a dose she can tolerate rather than leaving her without it.",
+          ar: "بلّغ الفريق بالدوخة والدوا اللي وقفته بنفسها، وخد خطة إعادة البدء بجرعة تقدر تتحملها بدل ما تسيبها من غيره."
+        },
+        {
+          en: "Teach each medicine by what it does and when to take it, in plain words, and check with teach-back that she can say it back.",
+          ar: "علّمها كل دواء بيعمل ايه وامتى تاخده، بكلام بسيط، واتأكد بإعادة الشرح إنها تقدر تقوله."
+        },
+        {
+          en: "Set up the daily weight routine: same time, same scale, written down, and the change that means call - commonly about 2 kg in three days, with the figure her team sets.",
+          ar: "رتّب روتين الوزن اليومي: نفس الوقت، ونفس الميزان، ومكتوب، والتغير اللي معناه تتصل - عادة حوالي 2 كيلو في تلات أيام، بالرقم اللي فريقها بيحدده."
+        },
+        {
+          en: "Teach the symptoms that mean call rather than wait: breathlessness at rest, waking at night breathless, needing more pillows, or a rapid weight gain.",
+          ar: "علّمها الأعراض اللي معناها تتصل مش تستنى: نهجان في الراحة، أو صحوة بالليل بنهجان، أو محتاجة مخدات أكتر، أو زيادة وزن سريعة."
+        },
+        {
+          en: "Cover salt and fluid in her own food terms, and get the fluid plan written if she is on a restriction.",
+          ar: "غطِّ الملح والسوائل بأكلها هي، وخد خطة السوائل مكتوبة لو هي على تقييد."
+        },
+        {
+          en: "Give her a written plan with the medicines, the weights and the phone number, and make sure the follow-up appointment exists before she leaves.",
+          ar: "اديها خطة مكتوبة فيها الأدوية والأوزان ورقم التليفون، واتأكد إن موعد المتابعة موجود قبل ما تمشي."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her she can take the water tablet only when her ankles swell.",
+          ar: "تقولها تاخد قرص المية بس لما كواكلها تتورم."
+        },
+        {
+          en: "Agreeing that she probably does not need all the medicines now she feels better.",
+          ar: "توافق إنها غالبًا مش محتاجة كل الأدوية وهي حاسة إنها أحسن."
+        },
+        {
+          en: "Teaching all the medicines in one long speech with no teach-back.",
+          ar: "تعلّم كل الأدوية في كلام طويل واحد بدون إعادة شرح."
+        },
+        {
+          en: "Not giving the weight threshold as a number.",
+          ar: "ما تديهاش حد الوزن كرقم."
+        },
+        {
+          en: "Leaving the dizziness unexplored because the discharge is busy.",
+          ar: "تسيب الدوخة بدون تفسير لأن الخروج مزنوق."
+        }
+      ],
+      escalate: [
+        {
+          en: "Breathlessness at rest, waking at night unable to breathe, or a weight gain of about 2 kg in three days needs contact with the team the same day.",
+          ar: "نهجان في الراحة، أو صحوة بالليل مش قادرة تتنفس، أو زيادة وزن حوالي 2 كيلو في تلات أيام محتاجة تواصل مع الفريق نفس اليوم."
+        },
+        {
+          en: "Fainting, or dizziness with a systolic below 90, means the medicines or the fluid plan need review before the next dose.",
+          ar: "إغماء، أو دوخة مع انقباضي أقل من 90، معناه الأدوية أو خطة السوائل محتاجة مراجعة قبل الجرعة الجاية."
+        },
+        {
+          en: "Chest pain, or a pulse that is very fast or very slow with symptoms, needs urgent assessment.",
+          ar: "ألم صدر، أو نبض سريع جدًا أو بطيء جدًا مع أعراض، محتاج تقييم عاجل."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does she still need the medicines when she feels well?",
+          qAr: "ليه لسه محتاجة الأدوية وهي حاسة إنها كويسة؟",
+          a: "Because they are what is keeping her well. Heart failure does not go away; the treatment holds it steady, and stopping the drugs that hold it is how the next admission starts.",
+          aAr: "لأنها هي اللي مخلياها كويسة. فشل القلب مش بيروح؛ العلاج بيثبته، ووقف الأدوية اللي بتثبته هو بداية الدخول الجاي."
+        },
+        {
+          q: "Why is the weight more useful than how her ankles look?",
+          qAr: "ليه الوزن أنفع من شكل كواكلها؟",
+          a: "Because fluid builds up internally before it shows in the ankles, and the scale catches it days earlier. It is also a number she can read herself at home without judgement.",
+          aAr: "لأن السوائل بتتراكم من جوه قبل ما تبان في الكاحل، والميزان بيمسكها أيام قبل. وهو رقم تقدر تقراه بنفسها في البيت."
+        },
+        {
+          q: "What would you do differently about the dizziness?",
+          qAr: "هتعمل ايه مختلف بخصوص الدوخة؟",
+          a: "Find out when it happens, what her blood pressure is then, and whether the dose can be adjusted rather than abandoned. A side effect that is managed keeps her on a drug that protects her heart.",
+          aAr: "اعرف بتحصل امتى، وضغطها ساعتها كام، وهل الجرعة تتظبط بدل ما تتشال. عرض جانبي متدارك بيخليها على دوا بيحمي قلبها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-006",
@@ -1139,7 +1273,141 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "عالج التكلفة والآثار واستخدم التذكير"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 55-year-old man comes for a routine check. His blood pressure is 168/104 on a single reading taken as he walked in. He feels completely well, smokes, drinks most evenings, and stopped his blood pressure tablets six months ago because he felt fine and did not like taking tablets every day. His father had a stroke at 60.",
+      patientAr: "راجل 55 سنة جه لفحص روتيني. ضغطه 168/104 في قراية واحدة اتاخدت وهو لسه داخل. حاسس إنه تمام، وبيشرب سجاير، وبيشرب كحول أغلب الليالي، ووقف حبوب ضغطه من ست شهور لأنه حس إنه كويس ومش عاجبه ياخد حبوب كل يوم. أبوه كان عنده جلطة في 60.",
+      vitals: [
+        {
+          label: "BP first reading",
+          labelAr: "أول قراية ضغط",
+          value: "168/104 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "84/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "96 kg"
+        },
+        {
+          label: "BMI",
+          labelAr: "مؤشر كتلة الجسم",
+          value: "32"
+        },
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "3.9 mmol/L"
+        },
+        {
+          label: "Creatinine",
+          labelAr: "الكرياتينين",
+          value: "96 umol/L"
+        },
+        {
+          label: "Glucose",
+          labelAr: "السكر",
+          value: "6.4 mmol/L"
+        },
+        {
+          label: "Symptoms",
+          labelAr: "الأعراض",
+          value: "none"
+        }
+      ],
+      reasoningEn: "High blood pressure has no symptoms until it damages something, which is exactly why he stopped the tablets - he judged the treatment by how he felt. A single reading is not a diagnosis, so it is repeated properly: seated, rested, correct cuff size, both arms, and then confirmed on another occasion or with home readings. The threshold usually quoted is 140/90 in the clinic, with a lower target for some patients, and his own protocol sets the figure. What changes his mind is not a lecture but the link between the number and the stroke his father had.",
+      reasoningAr: "الضغط العالي ملهوش أعراض لحد ما يأذي حاجة، وده بالظبط سبب وقفه للحبوب - حكم على العلاج بإحساسه. قراية واحدة مش تشخيص، فبتتكرر صح: قاعد، ومرتاح، وبمقاس كفة صح، وعلى الإيدين، وبعدها تتأكد في مناسبة تانية أو بقراءات البيت. الحد اللي بيتقال عادة 140/90 في العيادة، وهدف أقل لناس معينة، وبروتوكوله هو اللي بيحدد الرقم. اللي بيغيّر رأيه مش محاضرة، لكن الرابط بين الرقم والجلطة اللي أبوه عملها.",
+      steps: [
+        {
+          en: "Measure it properly: seated for five minutes, back supported, arm at heart level, the right cuff size, and both arms, then repeat after a minute and record every reading.",
+          ar: "قيسه صح: قاعد خمس دقايق، وضهره مسنود، وإيده في مستوى القلب، وبمقاس كفة صح، وعلى الإيدين، وكرر بعد دقيقة وسجّل كل قراية."
+        },
+        {
+          en: "Ask about adherence and side effects by name, including the cough an ACE inhibitor causes, rather than asking whether he takes his tablets.",
+          ar: "اسأل عن الالتزام والأعراض الجانبية بالاسم، بما فيها الكحة اللي بيعملها مثبط الإنزيم، مش تسأل بياخد حبوب ولا لأ."
+        },
+        {
+          en: "Report the readings and the self-stopped treatment to the prescriber, and ask for the target and the plan in writing.",
+          ar: "بلّغ الطبيب بالقراءات والعلاج اللي وقفه بنفسه، واطلب الهدف والخطة مكتوبة."
+        },
+        {
+          en: "Explain the silent damage in plain words: the pressure damages the heart, the kidneys, the eyes and the brain vessels, and the stroke in his family is the example he already understands.",
+          ar: "اشرح الضرر الصامت بكلام بسيط: الضغط بيأذي القلب والكلى والعينين وأوعية المخ، والجلطة اللي في عيلته هي المثال اللي هو فاهمه أصلًا."
+        },
+        {
+          en: "Teach home readings with a validated upper-arm device, sitting as you showed him, twice a day for a week, written down and brought to the follow-up.",
+          ar: "علّمه قراءات البيت بجهاز ذراع معتمد، قاعد زي ما وريته، مرتين في اليوم لأسبوع، مكتوبة وتتبعت في المتابعة."
+        },
+        {
+          en: "Cover the parts he controls: smoking, alcohol, salt, weight and activity, with one change he agrees to start with rather than five he will not do.",
+          ar: "غطِّ اللي هو بيتحكم فيه: التدخين، والكحول، والملح، والوزن، والحركة، بتغيير واحد يوافق يبدأ بيه مش خمسة مش هيعملهم."
+        },
+        {
+          en: "Record the teaching, the readings and the follow-up, and hand over that he is unmedicated with a family history of stroke.",
+          ar: "سجّل التعليم والقراءات والمتابعة، وسلّم إنه بدون علاج وعنده تاريخ عائلي جلطة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Diagnosing him on one reading taken as he walked in.",
+          ar: "تشخصه من قراية واحدة اتاخدت وهو لسه داخل."
+        },
+        {
+          en: "Accepting 'I feel fine' as evidence the pressure is controlled.",
+          ar: "تقبل \"حاسس إني تمام\" كدليل إن الضغط متظبط."
+        },
+        {
+          en: "Telling him the tablets are for life without explaining what they prevent.",
+          ar: "تقوله الحبوب مدى الحياة بدون شرح بتمنع ايه."
+        },
+        {
+          en: "Using a cuff that is too small on a large arm and acting on the result.",
+          ar: "تستخدم كفة صغيرة على دراع كبير وتتصرف على النتيجة."
+        },
+        {
+          en: "Giving five lifestyle instructions at once so none of them happens.",
+          ar: "تدي خمس تعليمات نمط حياة مرة واحدة فمفيش حاجة تحصل."
+        }
+      ],
+      escalate: [
+        {
+          en: "A pressure of 180/120 or higher with chest pain, breathlessness, a severe headache, visual change or any neurological symptom is an emergency.",
+          ar: "ضغط 180/120 أو أعلى مع ألم صدر، أو نهجان، أو صداع شديد، أو تغير في الرؤية، أو أي عرض عصبي، طارئ."
+        },
+        {
+          en: "A pressure that stays very high with confusion or reduced urine output needs urgent medical review.",
+          ar: "ضغط بيفضل عالي جدًا مع تشوش أو بول قليل محتاج مراجعة طبية عاجلة."
+        },
+        {
+          en: "Chest pain, breathlessness on exertion or swelling in a patient with long-standing high pressure suggests the heart is already affected and needs assessment.",
+          ar: "ألم صدر، أو نهجان بالمجهود، أو تورم في مريض ضغطه عالي من سنين بيقول إن القلب اتأثر أصلًا ومحتاج تقييم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is one reading not a diagnosis?",
+          qAr: "ليه قراية واحدة مش تشخيص؟",
+          a: "Because pressure varies with walking in, pain, stress and the cuff, and a diagnosis changes someone's life for years. It is repeated properly and confirmed on another occasion or with home readings.",
+          aAr: "لأن الضغط بيتغير بالمشي، والوجع، والتوتر، والكفة، والتشخيص بيغيّر حياة حد لسنين. بيتكرر صح ويتأكد في مناسبة تانية أو بقراءات البيت."
+        },
+        {
+          q: "Why did he stop the tablets, and why does that matter more than the number?",
+          qAr: "ليه وقف الحبوب، وليه ده أهم من الرقم؟",
+          a: "He stopped because he judged the medicine by how he felt, and high pressure feels like nothing until it damages something. If that belief is not addressed, the next prescription will be stopped the same way.",
+          aAr: "وقف لأنه حكم على الدوا بإحساسه، والضغط العالي مش محسوس لحد ما يأذي حاجة. لو الاعتقاد ده ما اتعالجش، الوصفة الجاية هتتوقف بنفس الطريقة."
+        },
+        {
+          q: "What makes the family history useful in this conversation?",
+          qAr: "ايه اللي بيخلي التاريخ العائلي مفيد في الكلام ده؟",
+          a: "Because it is a consequence he has already seen. A stroke at 60 in his father connects a number he cannot feel to an outcome he can picture.",
+          aAr: "لأنه نتيجة شافها بعينه. جلطة في 60 عند أبوه بتربط رقم مش حاسس بيه بنتيجة يقدر يتخيلها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-007",
@@ -1239,7 +1507,141 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "تثقيف المنظم: الجرح والمغناطيس والبطاقة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 78-year-old woman with atrial fibrillation is admitted with palpitations and breathlessness. Her pulse is 140 and irregular, and she has not taken her anticoagulant for two weeks because she bruised easily and was frightened. She has had two falls in the last year and lives alone.",
+      patientAr: "سيدة 78 سنة عندها رجفان أذيني اتقبلت بخفقان ونهجان. نبضها 140 وغير منتظم، ومأخدتش مضاد التجلط من اسبوعين لأنها كدمت بسهولة وخافت. وقعت مرتين في آخر سنة وعايشة لوحدها.",
+      vitals: [
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "140/min, irregular"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "138/88 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "22/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "94% on air"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.0 C"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "60 kg"
+        },
+        {
+          label: "Falls",
+          labelAr: "الوقوع",
+          value: "2 in the last year"
+        },
+        {
+          label: "Anticoagulant",
+          labelAr: "مضاد التجلط",
+          value: "stopped 2 weeks ago"
+        }
+      ],
+      reasoningEn: "Atrial fibrillation lets blood pool in the atrium, and pooled blood clots, which is why the stroke risk is the reason the anticoagulant exists - it protects her even on the days she feels nothing. Stopping it because of bruising is the most common way patients remove their own protection, and the answer is not to accept the bruising but to review it: which anticoagulant, what dose, what her kidney function is, and whether the falls change the balance. Her fast rate is a separate problem that needs treating, and the falls need addressing too, because a fall on an anticoagulant is a head injury risk.",
+      reasoningAr: "الرجفان الأذيني بيخلي الدم يتجمع في الأذين، والدم المتجمع بيتجلط، وعشان كده خطر الجلطة هو سبب وجود مضاد التجلط - بيحميها حتى في الأيام اللي مش حاسة بحاجة. وقفه بسبب الكدمات هو أشهر طريقة المرضى بيشيلوا بيها حمايتهم، والإجابة مش قبول الكدمات لكن مراجعتها: أنهي مضاد، وأنهي جرعة، ووظايف كلاها ايه، وهل الوقعات بتغيّر الميزان. سرعتها العالية مشكلة تانية محتاجة علاج، والوقعات محتاجة حل كمان، لأن وقعة على مضاد تجلط خطر خبطة راس.",
+      steps: [
+        {
+          en: "Confirm the rhythm with a 12-lead ECG and record the rate and the blood pressure with it, then report the fast rate and the breathlessness to the doctor now.",
+          ar: "أكد النظم برسم قلب 12 خط وسجّل المعدل والضغط معاه، وبعدها بلّغ الطبيب بالسرعة والنهجان حالًا."
+        },
+        {
+          en: "Give the rate control the prescriber orders and monitor the response, the blood pressure and the symptoms with each change.",
+          ar: "ادي علاج تنظيم المعدل اللي الطبيب بيكتبه وراقب الاستجابة والضغط والأعراض مع كل تغيير."
+        },
+        {
+          en: "Ask about the bruising properly: where, how big, whether it followed a knock, and whether there is any bleeding from the gums, nose, urine or stool.",
+          ar: "اسأل عن الكدمات صح: فين، وقد ايه، وهل بعد خبطة، وهل فيه نزيف من اللثة أو الأنف أو البول أو البراز."
+        },
+        {
+          en: "Report that she stopped the anticoagulant, with the bruising history and the falls, so the team can review the drug, the dose and her kidney function rather than leaving her unprotected.",
+          ar: "بلّغ إنها وقفت مضاد التجلط، مع تاريخ الكدمات والوقعات، عشان الفريق يراجع الدوا والجرعة ووظايف الكلى بدل ما تسيبها بدون حماية."
+        },
+        {
+          en: "Assess her falls risk with the tools your unit uses, and address what can be fixed: vision, footwear, home hazards, and any medicine that makes her dizzy.",
+          ar: "قيّم خطر وقوعها بالأدوات اللي وحدتك بتستخدمها، وصلّح اللي يتصلح: النظر، والجزم، ومخاطر البيت، وأي دوا بيدوّخها."
+        },
+        {
+          en: "Teach her why the anticoagulant matters even when she feels well, which bleeding signs mean call, and that bruising is reviewed rather than a reason to stop on her own.",
+          ar: "علّمها ليه مضاد التجلط مهم وهي حاسة إنها كويسة، وأنهي علامات نزيف معناها تتصل، وإن الكدمات بتتراجع مش سبب توقف لوحدها."
+        },
+        {
+          en: "Record the teaching, the anticoagulant plan and the falls plan, and hand over both, because they pull in opposite directions and need one decision.",
+          ar: "سجّل التعليم وخطة مضاد التجلط وخطة الوقوع، وسلّم الاتنين، لأنهم بيشدوا في اتجاهين ومحتاجين قرار واحد."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Accepting that she stopped the anticoagulant because of bruising and leaving it at that.",
+          ar: "تقبل إنها وقفت مضاد التجلط بسبب الكدمات وتسيب الموضوع كده."
+        },
+        {
+          en: "Giving aspirin instead without a review, which is not equivalent protection.",
+          ar: "تدي أسبرين بدلًا منه بدون مراجعة، وده مش حماية مكافئة."
+        },
+        {
+          en: "Treating the fast rate and never asking about the missed anticoagulant.",
+          ar: "تعالج السرعة وما تسألش عن مضاد التجلط اللي فات."
+        },
+        {
+          en: "Deciding the falls mean she should not be anticoagulated, which is a team decision with a risk assessment.",
+          ar: "تقرر إن الوقعات معناها إنها ما تاخدش مضاد تجلط، وده قرار فريق بتقييم خطر."
+        },
+        {
+          en: "Not asking whether the bruising followed a knock or a fall.",
+          ar: "ما تسألش إذا كانت الكدمات بعد خبطة أو وقعة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A fast irregular pulse with chest pain, breathlessness at rest, fainting or a falling blood pressure needs urgent medical review.",
+          ar: "نبض سريع غير منتظم مع ألم صدر، أو نهجان في الراحة، أو إغماء، أو ضغط بينزل محتاج مراجعة طبية عاجلة."
+        },
+        {
+          en: "Any new weakness, facial droop or speech difficulty is a stroke until proven otherwise and needs the stroke pathway immediately.",
+          ar: "أي ضعف جديد، أو ميل في الوش، أو صعوبة كلام جلطة لحد ما يثبت العكس ومحتاج مسار الجلطة فورًا."
+        },
+        {
+          en: "A head strike in a patient on an anticoagulant needs assessment and imaging, even if she seems well.",
+          ar: "خبطة في الراس لمريضة على مضاد تجلط محتاجة تقييم وأشعة، حتى لو شكلها كويسة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does the anticoagulant matter on the days she feels nothing?",
+          qAr: "ليه مضاد التجلط مهم في الأيام اللي مش حاسة بحاجة؟",
+          a: "Because it is preventing a clot that forms silently in the atrium and travels to the brain. There is no symptom to warn her, which is exactly why the protection has to be continuous.",
+          aAr: "لأنه بيمنع جلطة بتتكون بصمت في الأذين وبتسافر للمخ. مفيش عرض ينذرها، وده بالظبط سبب إن الحماية لازم تكون مستمرة."
+        },
+        {
+          q: "Why is bruising a reason for review rather than a reason to stop?",
+          qAr: "ليه الكدمات سبب لمراجعة مش سبب للتوقف؟",
+          a: "Because bruising is common on these drugs and often harmless, while the stroke it prevents is not. A review can change the drug, the dose or the monitoring; stopping alone removes protection and keeps the risk.",
+          aAr: "لأن الكدمات شائعة على الأدوية دي وغالبًا غير مؤذية، والجلطة اللي بيمنعها مش كده. المراجعة تقدر تغيّر الدوا أو الجرعة أو المتابعة؛ الوقف لوحده بيشيل الحماية ويسيب الخطر."
+        },
+        {
+          q: "How do the falls and the anticoagulant fit together?",
+          qAr: "الوقعات ومضاد التجلط بيتجمعوا إزاي؟",
+          a: "They are two risks that have to be weighed together: falls increase bleeding risk, and atrial fibrillation increases stroke risk. The answer is to reduce the falls and keep protection, and that is a decision made with a risk assessment, not by the patient alone.",
+          aAr: "خطرين لازم يتوزنوا مع بعض: الوقعات بتزوّد خطر النزيف، والرجفان بيزوّد خطر الجلطة. الإجابة تقليل الوقعات مع الحفاظ على الحماية، والقرار ده بيتاخد بتقييم خطر مش من المريضة لوحدها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-008",
@@ -1339,7 +1741,141 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "التشويش قد يحاكي اضطراب النظم لذا افحص المريض"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 66-year-old man is admitted dizzy and weak. He takes bisoprolol and verapamil. His pulse is 42 and his blood pressure is 96/58. The monitor shows a slow regular rhythm with a P wave before every QRS, a PR interval that looks longer than usual, and a normal-looking QRS. He asks whether the machine is 'just beeping wrong'.",
+      patientAr: "راجل 66 سنة اتقبل دايخ وضعيف. بياخد بيسوبرولول وفيراباميل. نبضه 42 وضغطه 96/58. الشاشة بتوري نظم بطيء منتظم مع موجة P قبل كل QRS، وفترة PR شكلها أطول من المعتاد، وQRS شكله طبيعي. بيسأل لو الجهاز \"بيزمر غلط\".",
+      vitals: [
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "42/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "96/58 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "95% on air"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.6 C"
+        },
+        {
+          label: "PR interval",
+          labelAr: "فترة PR",
+          value: "prolonged"
+        },
+        {
+          label: "QRS complex",
+          labelAr: "شكل QRS",
+          value: "narrow, normal"
+        },
+        {
+          label: "Symptoms",
+          labelAr: "الأعراض",
+          value: "dizzy, weak"
+        }
+      ],
+      reasoningEn: "Reading a strip is a routine, not a guess: rate, rhythm, the relationship between the P waves and the QRS complexes, the intervals, and the shape of the QRS. Here the rate is 42, the rhythm is regular, every QRS has a P before it, the PR interval is prolonged and the QRS is narrow - a sinus bradycardia with first-degree block, and the two drugs he takes both slow the heart and add up. The number on the monitor is not the problem by itself; the problem is that he is symptomatic with a systolic of 96, which is what makes it a clinical event rather than a tracing to admire.",
+      reasoningAr: "قراية الشريط روتين مش تخمين: المعدل، والنظم، والعلاقة بين موجات P ومركبات QRS، والفترات، وشكل QRS. هنا المعدل 42، والنظم منتظم، وكل QRS قبله P، وفترة PR مطولة، وQRS ضيق - بطء جيبي مع حصار من الدرجة الأولى، والدواين اللي بياخدهم الاتنين بيبطّئوا القلب وبيتجمعوا. الرقم على الشاشة مش المشكلة لوحده؛ المشكلة إنه عنده أعراض وانقباضي 96، وده اللي بيخليه حدث سريري مش رسم يتفرج عليه.",
+      steps: [
+        {
+          en: "Work through the five steps in order and write them down: rate, rhythm, P to QRS relationship, intervals, and QRS shape.",
+          ar: "امشي على الخمس خطوات بالترتيب واكتبهم: المعدل، والنظم، وعلاقة P بـ QRS، والفترات، وشكل QRS."
+        },
+        {
+          en: "Confirm the rate by counting complexes over a longer strip rather than trusting the machine's number alone.",
+          ar: "أكد المعدل بعد المركبات على شريط أطول بدل ما تثق في رقم الجهاز لوحده."
+        },
+        {
+          en: "Take a full set of observations with a lying and standing blood pressure, and ask about dizziness, fainting, chest pain and confusion.",
+          ar: "خد ملاحظات كاملة بضغط مستلقي وواقف، واسأل عن دوخة أو إغماء أو ألم صدر أو تشوش."
+        },
+        {
+          en: "Report the bradycardia, the prolonged PR and the symptoms to the doctor with the drug list, and ask for the plan including whether the rate-slowing medicines should be held.",
+          ar: "بلّغ الطبيب بالبطء وطول PR والأعراض مع قايمة الأدوية، واطلب الخطة بما فيها إذا كانت أدوية تبطيء النبض تتوقف."
+        },
+        {
+          en: "Keep him on the monitor, make sure the call bell is within reach and he does not walk alone, and have the emergency equipment checked.",
+          ar: "خليه على المراقبة، واتأكد إن جرس النداء في متناوله وإنه ما يمشيش لوحده، واتأكد إن أدوات الطوارئ متشيك عليها."
+        },
+        {
+          en: "Give the treatment the protocol names for symptomatic bradycardia if it is ordered, and record the response with the times.",
+          ar: "ادي العلاج اللي البروتوكول بيسميه للبطء المصحوب بأعراض لو اتكتب، وسجّل الاستجابة بالساعات."
+        },
+        {
+          en: "Explain the strip to him in plain words, because he asked a fair question and understanding it makes him safer at home.",
+          ar: "اشرح الشريط له بكلام بسيط، لأنه سأل سؤال مشروع وفهمه بيخليه أأمن في البيت."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Trusting the monitor's rate without counting the complexes.",
+          ar: "تثق في رقم الشاشة بدون عد المركبات."
+        },
+        {
+          en: "Treating the number and not the patient, or the reverse - ignoring that he is symptomatic.",
+          ar: "تعالج الرقم مش المريض، أو العكس - تتجاهل إنه عنده أعراض."
+        },
+        {
+          en: "Giving another dose of a rate-slowing medicine because the notes say it is due.",
+          ar: "تدي جرعة تانية من دوا بيبطّأ النبض لأن الورق بيقول مستحقة."
+        },
+        {
+          en: "Calling every slow rhythm a heart block without looking at the P waves.",
+          ar: "تسمي كل نظم بطيء حصار قلب بدون النظر لموجات P."
+        },
+        {
+          en: "Leaving him to walk to the bathroom alone while dizzy with a systolic of 96.",
+          ar: "تسيبه يمشي الحمام لوحده وهو دايخ وانقباضيه 96."
+        }
+      ],
+      escalate: [
+        {
+          en: "A pulse below 40 with a falling blood pressure, chest pain, confusion or fainting needs the emergency team and the resuscitation equipment.",
+          ar: "نبض أقل من 40 مع ضغط بينزل، أو ألم صدر، أو تشوش، أو إغماء محتاج فريق الطوارئ وأدوات الإنعاش."
+        },
+        {
+          en: "A QRS that widens, or P waves that stop conducting to the QRS, needs immediate medical review.",
+          ar: "QRS بيتوسع، أو موجات P بتبطل توصيل للـ QRS، محتاج مراجعة طبية فورية."
+        },
+        {
+          en: "Any pause on the monitor longer than a couple of seconds, or a rhythm that changes suddenly, needs assessment before the next routine round.",
+          ar: "أي توقف على الشاشة أطول من ثانيتين، أو نظم بيتغير فجأة، محتاج تقييم قبل الجولة الروتينية الجاية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why count the complexes when the monitor gives a rate?",
+          qAr: "ليه تعد المركبات والشاشة بتدي معدل؟",
+          a: "Because the monitor's rate can be wrong on an irregular or noisy trace, and the number it prints is only as good as the signal it saw. Counting over a longer strip is the check.",
+          aAr: "لأن معدل الشاشة ممكن يبقى غلط على شريط غير منتظم أو مشوش، والرقم اللي بتطبعه بس بقدر جودة الإشارة اللي شافتها. العد على شريط أطول هو التحقق."
+        },
+        {
+          q: "What does a prolonged PR interval mean here?",
+          qAr: "فترة PR المطولة معناها ايه هنا؟",
+          a: "It means conduction from the atria to the ventricles is slower than normal, which fits the two rate-slowing drugs he takes. It matters because it can progress, and because it explains why the rate is low rather than a mystery.",
+          aAr: "معناها إن التوصيل من الأذين للبطين أبطأ من الطبيعي، وده يناسب الدواين اللي بياخدهم. مهمة لأنها ممكن تتقدم، ولأنها بتفسر ليه المعدل واطي بدل ما يبقى لغز."
+        },
+        {
+          q: "What makes this a clinical event rather than a tracing?",
+          qAr: "ايه اللي بيخليه حدث سريري مش رسم؟",
+          a: "He is dizzy and weak with a systolic of 96. The same strip in a patient who feels well might be watched; the same strip in a symptomatic patient needs the doctor now.",
+          aAr: "هو دايخ وضعيف وانقباضيه 96. نفس الشريط في مريض حاسس إنه كويس ممكن يتراقب؛ نفس الشريط في مريض عنده أعراض محتاج الطبيب حالًا."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-009",
