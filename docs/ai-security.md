@@ -51,6 +51,10 @@ Controls, in request order:
 | `anon` reading `public.ai_usage` | permission denied (401 at the API) |
 | CORS preflight from the site origin | 200 with the site origin echoed |
 | Browser fetch from the deployed site | 200 `{"text":"pong"}` |
+| Deployed bundle scan: Gemini key | 0 files |
+| Deployed bundle scan: `service_role` key | 0 files |
+| Deployed bundle scan: legacy anon key | 0 files |
+| Deployed bundle scan: publishable key and proxy URL | 1 file each, as intended |
 
 The `ai_usage` table has RLS enabled, no policy for client roles, and grants only
 to `service_role`, which the function uses to write.
