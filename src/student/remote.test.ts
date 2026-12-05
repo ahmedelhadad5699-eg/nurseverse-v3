@@ -1,4 +1,4 @@
-import { pushAllCompetencies, pushCompetency, rateLimitReason, requestPasswordReset, setNewPassword, signInStudent, signUpStudent, type StudentSession } from './remote';
+import { pushAllCompetencies, pushCompetency, rateLimitReason, requestPasswordReset, resendConfirmation, setNewPassword, signInStudent, signUpStudent, type StudentSession } from './remote';
 import type { ReviewApi } from '../reviews/remote';
 
 const CONFIG: ReviewApi = { url: 'https://project.test', key: 'client-key' };
@@ -121,3 +121,30 @@ test('a password reset email is also pinned to the app address', async () => {
     g.window = previous;
   }
 });
+
+test('a resent confirmation is pinned to the app address, like the first one', async () => {
+  const original = globalThis.window;
+  // @ts-expect-error test-only window
+  globalThis.window = { location: { origin: 'https://example.test', pathname: '/app/' } };
+  const fetchImpl = jest.fn(async () => reply(200, {}));
+  const result = await resendConfirmation('s@test', fetchImpl as unknown as typeof fetch, CONFIG);
+  // @ts-expect-error test-only window
+  globalThis.window = original;
+  expect(result.ok).toBe(true);
+  const [url, init] = fetchImpl.mock.calls[0] as unknown as [string, RequestInit];
+  expect(url).toContain('/auth/v1/resend');
+  const body = JSON.parse(String(init.body)) as Record<string, unknown>;
+  expect(body).toEqual({
+    type: 'signup',
+    email: 's@test',
+    options: { email_redirect_to: 'https://example.test/app/' },
+  });
+});
+
+test('a resend refused by the mail budget says when to come back, not "try later"', async () => {
+  const fetchImpl = jest.fn(async () => reply(429, { msg: 'email rate limit exceeded' }));
+  const result = await resendConfirmation('s@test', fetchImpl as unknown as typeof fetch, CONFIG);
+  expect(result.ok).toBe(false);
+  if (!result.ok) expect(result.reason).toMatch(/allows 2 emails an hour/);
+});
+

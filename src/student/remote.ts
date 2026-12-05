@@ -397,13 +397,25 @@ export async function resendConfirmation(
 ): Promise<{ ok: boolean; reason?: string }> {
   if (!config.url || !config.key) return { ok: false, reason: 'Not configured.' };
   if (!email.trim()) return { ok: false, reason: 'Enter the email you signed up with.' };
+  const redirect = appRedirectUrl();
   try {
     const res = await fetchImpl(`${config.url}/auth/v1/resend`, {
       method: 'POST',
       headers: authHeaders(config),
-      body: JSON.stringify({ type: 'signup', email: email.trim() }),
+      body: JSON.stringify({
+        type: 'signup',
+        email: email.trim(),
+        // Without this the resent link carries whatever the project's default
+        // is, which is how confirmation links came back pointing at the bare
+        // host instead of the app.
+        ...(redirect ? { options: { email_redirect_to: redirect } } : {}),
+      }),
     });
-    return res.ok ? { ok: true } : { ok: false, reason: 'The server could not send it just now.' };
+    if (res.ok) return { ok: true };
+    const body = (await res.json().catch(() => null)) as { msg?: string; message?: string } | null;
+    const message = body?.msg ?? body?.message;
+    if (isRateLimited(res.status, message)) return { ok: false, reason: rateLimitReason() };
+    return { ok: false, reason: 'The server could not send it just now.' };
   } catch {
     return { ok: false, reason: 'Could not reach the server.' };
   }

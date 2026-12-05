@@ -161,10 +161,15 @@ again, with "Try again after 19:00, in about 50 minutes". That dates the limit:
 it is a rolling two-per-hour window, not a calendar hour - the reset at 17:08
 plus the signup at 18:08 used it up until 19:00.
 
-- **Resend confirmation: there is no such control.** The "one step left" screen
-  offers only "Go to Sign In" (and the wizard's Back / Create Account). A learner
-  whose confirmation mail never arrives has no in-app way to ask for another one.
-  That is a real gap to fix, not just an untested path.
+- **Resend confirmation: there was no such control.** The "one step left" screen
+  offered only "Go to Sign In". A learner whose confirmation mail never arrived
+  had no in-app way to ask for another one. Fixed: the screen now has a
+  "Resend confirmation email" button. The existing `resendConfirmation` in
+  `src/student/remote.ts` was already there but unwired, sent no redirect, and
+  turned a rate-limit refusal into "could not send it just now"; it now pins the
+  link to the app address like sign-up and reset do, and reports the mail budget
+  with the time to come back. Two tests cover both (`remote.test.ts`). Live proof
+  of the button needs a fresh signup, so it belongs to the next window.
 - **Duplicate-email signup: still unproven.** The repeat attempt was refused by
   the mail budget before the duplicate could be judged, and GoTrue answers a
   repeat signup for an unconfirmed address by trying to send again, so the
@@ -275,7 +280,7 @@ can honestly be shown for section E (validating the 8 skills) and section H
 
 ### Suite after the C start
 
-876 tests in 88 suites, `tsc --noEmit` clean.
+878 tests in 88 suites, `tsc --noEmit` clean.
 
 ### Deployed
 
@@ -284,6 +289,7 @@ from `7e08107` (verified: the live `index.html` serves that hash, and the bundle
 carries the publishable key so sign-in is compiled in). The gate 0 screenshots
 above were taken on the previous bundle; the only code change since is the stage
 mapping, which moves no shipped content.
+
 
 
 

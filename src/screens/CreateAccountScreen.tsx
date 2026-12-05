@@ -11,7 +11,7 @@ import {
   type RoleId,
 } from '../state/ProfileContext';
 import { CTA, Glass, Input, Logo, Screen, UI } from '../ui/kit2';
-import { signUpStudent } from '../student/remote';
+import { resendConfirmation, signUpStudent } from '../student/remote';
 import { saveStudentSession } from '../student/account';
 
 interface CreateAccountScreenProps {
@@ -119,6 +119,8 @@ function SelectRow({ label, value, placeholder, open, onToggle }: { label: strin
 export default function CreateAccountScreen({ navigation }: CreateAccountScreenProps) {
   const { createProfile } = useProfileOptional();
   const [step, setStep] = useState(1);
+  const [resendBusy, setResendBusy] = useState(false);
+  const [resendNote, setResendNote] = useState<string | null>(null);
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [phone, setPhone] = useState('');
@@ -179,6 +181,18 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
     });
 
   /** The learner chooses to stay on this device after the server refused. */
+  const handleResend = async () => {
+    if (!outcome || outcome.kind !== 'check-email' || resendBusy) return;
+    setResendBusy(true);
+    const result = await resendConfirmation(outcome.email);
+    setResendBusy(false);
+    setResendNote(
+      result.ok
+        ? `Another confirmation email is on its way to ${outcome.email}. It can take a minute to arrive.`
+        : result.reason ?? 'Could not send it just now.',
+    );
+  };
+
   const continueOnDeviceOnly = () => {
     saveLocalProfile();
     setCreated(true);
@@ -453,6 +467,13 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
             {`A confirmation link is on its way to ${outcome.email}. Open it, then sign in on the Welcome Back screen. Until you do, this device keeps your progress and nothing syncs.`}
           </Text>
           <CTA label="Go to Sign In" trailing="arrow-forward" onPress={() => navigation?.navigate('SignIn')} />
+          <CTA
+            ghost
+            label={resendBusy ? 'Sending...' : 'Resend confirmation email'}
+            onPress={handleResend}
+            disabled={resendBusy}
+          />
+          {resendNote ? <Text style={{ color: UI.muted, fontSize: 11.5, lineHeight: 16 }}>{resendNote}</Text> : null}
         </Glass>
       ) : null}
       {outcome?.kind === 'error' ? (
