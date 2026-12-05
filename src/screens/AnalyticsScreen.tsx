@@ -33,7 +33,7 @@ import { recordDecision, requiredRole, storeFromRows, withDecisions } from '../s
 import type { Store } from '../state/clinicalReviews';
 import { fetchReviewRows, reviewsConfigured, signInReviewer, signOutReviewer } from '../reviews/remote';
 import type { ReviewerSession } from '../reviews/remote';
-import { fetchMyRecords, pushAllCompetencies, saveStudentProfile, signInStudent, signUpStudent } from '../student/remote';
+import { fetchMyRecords, pushAllCompetencies, resendConfirmation, saveStudentProfile, signInStudent, signUpStudent } from '../student/remote';
 import type { StudentSession } from '../student/remote';
 import type { CompetencyRecord } from '../instructor/remote';
 import { coverage, lessonEvidence } from '../content/evidenceMeta';
@@ -102,9 +102,22 @@ export default function AnalyticsScreen({ navigation }: Props) {
   const [studentMessage, setStudentMessage] = useState('');
   const [synced, setSynced] = useState<CompetencyRecord[]>([]);
   const [syncing, setSyncing] = useState(false);
+  const [pendingEmail, setPendingEmail] = useState('');
 
   const evidenceCount = useCallback(
     (competencyId: string) => records.filter((record) => record.competencyId === competencyId).length,
+    [records],
+  );
+
+  /** The newest piece of evidence behind a competency, so a score carries its provenance. */
+  const provenanceFor = useCallback(
+    (competencyId: string) => {
+      const mine = records
+        .filter((record) => record.competencyId === competencyId)
+        .sort((a, b) => (a.atISO < b.atISO ? 1 : -1));
+      const latest = mine[0];
+      return latest ? { source: latest.source, sourceId: latest.sourceId, atISO: latest.atISO } : {};
+    },
     [records],
   );
 
@@ -132,9 +145,11 @@ export default function AnalyticsScreen({ navigation }: Props) {
       return;
     }
     if (!result.session) {
-      setStudentMessage('Account created. Confirm the email, then sign in.');
+      setPendingEmail(studentEmail.trim());
+      setStudentMessage('Account created. Check your email and confirm it, then sign in here.');
       return;
     }
+    setPendingEmail('');
     setStudentPassword('');
     setStudent(result.session);
     setStudentMessage('Account created and signed in.');
@@ -146,7 +161,7 @@ export default function AnalyticsScreen({ navigation }: Props) {
     setSyncing(true);
     const summary = await pushAllCompetencies(
       student,
-      states.map((state) => ({ id: state.id, mastery: state.mastery, evidenceCount: evidenceCount(state.id) })),
+      states.map((state) => ({ id: state.id, mastery: state.mastery, evidenceCount: evidenceCount(state.id), ...provenanceFor(state.id) })),
     );
     await pullRecords(student);
     setSyncing(false);
@@ -433,6 +448,18 @@ export default function AnalyticsScreen({ navigation }: Props) {
             </View>
           )}
           {studentMessage ? <Text style={styles.note}>{studentMessage}</Text> : null}
+          {pendingEmail && !student ? (
+            <Pressable
+              onPress={() => {
+                void resendConfirmation(pendingEmail).then((result) =>
+                  setStudentMessage(result.ok ? `Confirmation sent again to ${pendingEmail}.` : result.reason ?? 'Could not send it.'),
+                );
+              }}
+              style={styles.reviewButton}
+            >
+              <Text style={styles.reviewButtonText}>{'Resend confirmation email'}</Text>
+            </Pressable>
+          ) : null}
         </Glass>
 
         <Glass style={styles.card}>

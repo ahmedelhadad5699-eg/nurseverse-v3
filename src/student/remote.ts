@@ -11,6 +11,15 @@
 import { apiConfig, type ReviewApi } from '../reviews/remote';
 import type { CompetencyRecord } from '../instructor/remote';
 
+export interface CompetencyProvenance {
+  /** What produced the evidence: quiz, skill, simulation or shift. */
+  source?: string;
+  /** The item that produced it: quiz set, skill, scenario or shift id. */
+  sourceId?: string;
+  /** When the newest evidence was recorded. */
+  atISO?: string;
+}
+
 export interface StudentSession {
   accessToken: string;
   userId: string;
@@ -145,7 +154,7 @@ export async function saveStudentProfile(
 /** Push one competency state. The row belongs to the signed-in student. */
 export async function pushCompetency(
   session: StudentSession,
-  input: { competencyId: string; score: number; evidenceCount: number },
+  input: { competencyId: string; score: number; evidenceCount: number } & CompetencyProvenance,
   fetchImpl: typeof fetch = fetch,
   config: ReviewApi = apiConfig(),
 ): Promise<{ ok: boolean; reason?: string }> {
@@ -164,6 +173,9 @@ export async function pushCompetency(
         competency_id: input.competencyId,
         score: Math.max(0, Math.min(100, Math.round(input.score))),
         evidence_count: Math.max(0, Math.round(input.evidenceCount)),
+        source: input.source ?? null,
+        source_id: input.sourceId ?? null,
+        last_evidence_at: input.atISO ?? null,
         updated_at: new Date().toISOString(),
       }),
     });
@@ -179,7 +191,7 @@ export type PushSummary = { pushed: number; failed: number; reason?: string };
 /** Push every competency state that has evidence behind it. */
 export async function pushAllCompetencies(
   session: StudentSession,
-  states: { id: string; mastery: number; evidenceCount: number }[],
+  states: ({ id: string; mastery: number; evidenceCount: number } & CompetencyProvenance)[],
   fetchImpl: typeof fetch = fetch,
   config: ReviewApi = apiConfig(),
 ): Promise<PushSummary> {
@@ -190,7 +202,14 @@ export async function pushAllCompetencies(
     if (state.evidenceCount <= 0) continue;
     const result = await pushCompetency(
       session,
-      { competencyId: state.id, score: state.mastery, evidenceCount: state.evidenceCount },
+      {
+        competencyId: state.id,
+        score: state.mastery,
+        evidenceCount: state.evidenceCount,
+        source: state.source,
+        sourceId: state.sourceId,
+        atISO: state.atISO,
+      },
       fetchImpl,
       config,
     );
@@ -201,4 +220,24 @@ export async function pushAllCompetencies(
     }
   }
   return { pushed, failed, reason };
+}
+
+/** Send the confirmation email again. The project keeps confirmation on. */
+export async function resendConfirmation(
+  email: string,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<{ ok: boolean; reason?: string }> {
+  if (!config.url || !config.key) return { ok: false, reason: 'Not configured.' };
+  if (!email.trim()) return { ok: false, reason: 'Enter the email you signed up with.' };
+  try {
+    const res = await fetchImpl(`${config.url}/auth/v1/resend`, {
+      method: 'POST',
+      headers: authHeaders(config),
+      body: JSON.stringify({ type: 'signup', email: email.trim() }),
+    });
+    return res.ok ? { ok: true } : { ok: false, reason: 'The server could not send it just now.' };
+  } catch {
+    return { ok: false, reason: 'Could not reach the server.' };
+  }
 }

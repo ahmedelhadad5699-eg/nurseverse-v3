@@ -34,6 +34,10 @@ export interface CompetencyRecord {
   score: number;
   evidence_count: number;
   updated_at: string;
+  /** What produced the evidence, so a score carries its provenance. */
+  source?: string | null;
+  source_id?: string | null;
+  last_evidence_at?: string | null;
 }
 
 export interface InstructorSession {
@@ -98,7 +102,7 @@ export async function fetchCompetencyRecords(
 ): Promise<CompetencyRecord[]> {
   return read<CompetencyRecord>(
     token,
-    'competency_records?select=student_id,competency_id,score,evidence_count,updated_at&order=updated_at.desc',
+    'competency_records?select=student_id,competency_id,score,evidence_count,updated_at,source,source_id,last_evidence_at&order=updated_at.desc',
     fetchImpl,
     config,
   );

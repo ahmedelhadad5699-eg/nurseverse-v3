@@ -16,6 +16,7 @@ import { Glass } from '../ui/kit2';
 import { COLORS, FONT_SIZE, RADIUS, SPACING } from '../theme';
 import { SCENARIOS } from '../data/scenarios';
 import { SKILLS } from '../data/skills';
+import { allStates } from '../engine/evidence';
 import {
   addMemberByEmail,
   createAssignment,
@@ -36,6 +37,17 @@ import {
 } from '../instructor/remote';
 
 type Props = { navigation?: NativeStackScreenProps<RootStackParamList, 'Instructor'>['navigation'] };
+
+const SOURCE_LABEL: Record<string, string> = {
+  quiz: 'Quiz',
+  skill: 'Skills lab',
+  simulation: 'Virtual patient',
+  shift: 'Hospital shift',
+  scenario: 'Scenario',
+};
+
+const COMPETENCY_TITLES = new Map(allStates([]).map((state) => [state.id as string, state.title]));
+const competencyTitle = (id: string) => COMPETENCY_TITLES.get(id) ?? id;
 
 export default function InstructorScreen({ navigation }: Props) {
   const [session, setSession] = useState<InstructorSession | null>(null);
@@ -287,11 +299,20 @@ export default function InstructorScreen({ navigation }: Props) {
                         {rows.length === 0 ? (
                           <Text style={styles.note}>{'No competency record synced yet.'}</Text>
                         ) : (
-                          rows.map((record) => (
-                            <Text key={`${record.student_id}-${record.competency_id}`} style={styles.note}>
-                              {`${record.competency_id}: ${Math.round(record.score)}% on ${record.evidence_count} evidence items`}
-                            </Text>
-                          ))
+                          rows.map((record) => {
+                            const assignment = assignments.find((item) => item.item_id === record.source_id);
+                            const when = (record.last_evidence_at ?? record.updated_at).slice(0, 10);
+                            const from = `${SOURCE_LABEL[record.source ?? ''] ?? record.source ?? 'evidence'} · ${record.source_id ?? '—'}`;
+                            return (
+                              <View key={`${record.student_id}-${record.competency_id}`} style={{ gap: 2 }}>
+                                <Text style={styles.rowText}>{competencyTitle(record.competency_id)}</Text>
+                                <Text style={styles.note}>
+                                  {`${Math.round(record.score)}% on ${record.evidence_count} evidence items · last ${when}`}
+                                </Text>
+                                <Text style={styles.note}>{`from ${from}${assignment ? ` · assignment${assignment.due_at ? ` due ${assignment.due_at}` : ''}` : ''}`}</Text>
+                              </View>
+                            );
+                          })
                         )}
                       </View>
                     );
