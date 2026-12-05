@@ -1,7 +1,9 @@
 /* NurseVerse V3 service worker: app shell + static asset cache.
-   Strategy: navigation = network first with cached shell fallback;
-   hashed bundle/assets = cache first (immutable filenames). */
-const CACHE = 'nurseverse-v3-v2';
+   Strategy: navigation = network first, bypassing the browser's HTTP cache, so
+   a new build reaches a phone on the next launch instead of waiting for the
+   ten-minute HTML cache to expire; cached shell only as the offline fallback.
+   Hashed bundle/assets = cache first (immutable filenames). */
+const CACHE = 'nurseverse-v3-v3';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (event) => {
@@ -24,7 +26,7 @@ self.addEventListener('fetch', (event) => {
 
   if (req.mode === 'navigate') {
     event.respondWith(
-      fetch(req)
+      fetch(req, { cache: 'no-store' })
         .then((res) => {
           const copy = res.clone();
           caches.open(CACHE).then((c) => c.put('./index.html', copy));
