@@ -5802,7 +5802,118 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "شجع التبول الطبيعي"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 78-year-old man had a hip replacement five days ago and still has a urinary catheter. This morning he is warm at 38.1 C, has a tender lower abdomen and his urine in the tubing is cloudy with sediment. The drainage bag is standing on the floor beside the bed and the tubing loops up over the bed rail.",
+      patientAr: "راجل 78 سنة عمل تغيير مفصل فخذ من خمس أيام ولسه مركّب قسطرة بول. النهاردة حرارته 38.1، وعنده وجع في أسفل البطن، والبول في الأنبوبة عكر وفيه رواسب. كيس التجميع واقف على الأرض جنب السرير والأنبوبة طالعة لفوق على حاجز السرير.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "38.1 C"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "124/70 mmHg"
+        },
+        {
+          label: "Catheter day",
+          labelAr: "يوم القسطرة",
+          value: "day 5 / اليوم الخامس"
+        },
+        {
+          label: "Urine",
+          labelAr: "البول",
+          value: "cloudy with sediment / عكر مع رواسب"
+        }
+      ],
+      reasoningEn: "A catheter is a tube straight into the bladder, so every break in the closed system and every time urine sits above the bladder instead of draining down is a chance for bacteria to climb. The fever and the cloudy urine together say this may already be a catheter-associated infection, and the bag on the floor is the part of it you can fix in the next two minutes.",
+      reasoningAr: "القسطرة أنبوبة داخلة على المثانة مباشرة، فأي فتح في النظام المغلق وأي مرة البول يقف أعلى من المثانة بدل ما ينزل هو فرصة للبكتيريا تطلع لفوق. الحرارة مع البول العكر مع بعض بيقولوا إن ده ممكن يكون التهاب مرتبط بالقسطرة، والكيس اللي على الأرض هو الجزء اللي تقدر تصلحه في دقيقتين.",
+      steps: [
+        {
+          en: "Hang the bag below the level of the bladder and off the floor, with the tubing straight and without loops that hold urine. Do this before anything else.",
+          ar: "علّق الكيس تحت مستوى المثانة وبعيد عن الأرض، والأنبوبة مفرودة بدون حلقات بيقف فيها بول. اعمل ده قبل أي حاجة."
+        },
+        {
+          en: "Check the indication in the notes and ask the team whether it is still needed today. The single best way to prevent a catheter infection is to take the catheter out.",
+          ar: "راجع سبب القسطرة في الملف واسأل الفريق اذا كانت لسه محتاجة النهاردة. أفضل طريقة تمنع التهاب القسطرة هي تشيل القسطرة."
+        },
+        {
+          en: "Wash your hands, wear gloves, and clean the meatus and the first few centimetres of the catheter with plain soap and water once a day and after each bowel movement. Antiseptic washes are not routine and irritate the skin.",
+          ar: "اغسل إيديك، إلبس جوانتي، ونضّف فتحة الإحليل وأول كام سنتي من القسطرة بماية وصابون مرة يوميًا وبعد كل تبرّز. المطهرات مش روتين وبتضايق الجلد."
+        },
+        {
+          en: "Empty the bag when it is about half to two thirds full, using a separate jug for each patient, and never let the outlet touch the floor or the measuring jug rim.",
+          ar: "فضّي الكيس لما يبقى نصه لتلتين، باستخدام كوب منفصل لكل مريض، وما تخليش الفتحة تلمس الأرض ولا حرف الكوب."
+        },
+        {
+          en: "Keep the system closed. Do not disconnect the catheter from the tubing to take a urine sample; take a fresh sample from the sampling port with a sterile syringe after cleaning it.",
+          ar: "خلّي النظام مغلق. ما تفصلش القسطرة عن الأنبوبة عشان تاخد عينة بول؛ خد عينة جديدة من منفذ العينة بسرنجة معقمة بعد تطهيره."
+        },
+        {
+          en: "Record the urine colour, the volume and the temperature, and tell the doctor about the fever, the tenderness and the sediment now rather than at the end of the round.",
+          ar: "سجّل لون البول والكمية والحرارة، وبلّغ الدكتور عن الحرارة والوجع والرواسب دلوقتي مش آخر الجولة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Taking the urine sample out of the drainage bag, which has been standing and growing bacteria for hours.",
+          ar: "تاخد عينة البول من كيس التجميع، اللي قاعد ساعات والبكتيريا بتتكاثر فيه."
+        },
+        {
+          en: "Leaving the bag on the floor or hanging it on the bed rail while the bed is raised, so urine runs back towards the bladder.",
+          ar: "تسيب الكيس على الأرض أو معلّقه على حاجز السرير والسرير مرفوع، فالبول يرجع ناحية المثانة."
+        },
+        {
+          en: "Giving a routine antiseptic meatal wash every shift, which irritates the skin and does not prevent infection.",
+          ar: "غسل فتحة الإحليل بمطهر كل شيفت كروتين، وده بيضايق الجلد ومش بيمنع الالتهاب."
+        },
+        {
+          en: "Leaving the catheter in because moving the patient is easier, without asking whether it is still needed.",
+          ar: "تسيب القسطرة لأن نقل المريض أسهل، من غير ما تسأل اذا كانت لسه محتاجة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A temperature of 38 C or more with shivering, flank pain or new confusion is a possible bloodstream infection from the urinary tract and needs the doctor now.",
+          ar: "حرارة 38 أو أكتر مع رعشة، أو وجع في الجناب، أو لخبطة جديدة، احتمال تعفن دم من المسالك ومحتاج الدكتور حالًا."
+        },
+        {
+          en: "No urine in the bag for six hours, or a distended tender bladder, means the catheter is blocked and needs review the same hour.",
+          ar: "مفيش بول في الكيس ست ساعات، أو مثانة منتفخة ومؤلمة، معناه القسطرة مسدودة ومحتاجة مراجعة في نفس الساعة."
+        },
+        {
+          en: "Frank blood in the urine, or urine leaking around the catheter with pain, points to trauma or a blocked catheter and is not something to watch until tomorrow.",
+          ar: "دم واضح في البول، أو بول بيسرّب حوالين القسطرة مع وجع، بيقول صدمة أو انسداد ومش حاجة تتراقب لبكرة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why must the bag stay below the bladder?",
+          qAr: "ليه الكيس لازم يفضل تحت المثانة؟",
+          a: "Urine draining down and away cannot climb back into the bladder. A bag above bladder level lets urine sit in the tubing and travel back, carrying bacteria with it.",
+          aAr: "البول اللي بينزل لتحت وبيتصرف مش بيرجع للمثانة. الكيس الأعلى من المثانة بيخلي البول يقف في الأنبوبة ويرجع، ومعاه البكتيريا."
+        },
+        {
+          q: "Where does a urine sample come from when a catheter is in place?",
+          qAr: "من فين بتاخد عينة البول لما تكون فيه قسطرة؟",
+          a: "From the sampling port with a sterile syringe after cleaning it, keeping the system closed. Never from the drainage bag.",
+          aAr: "من منفذ العينة بسرنجة معقمة بعد تطهيره، والنظام يفضل مغلق. مش من كيس التجميع أبدًا."
+        },
+        {
+          q: "What is the most effective way to prevent a catheter-associated infection?",
+          qAr: "ايه أنفع طريقة تمنع التهاب مرتبط بالقسطرة؟",
+          a: "Not having a catheter. Review the indication every day and remove it as soon as it is no longer needed.",
+          aAr: "إنه ما يكونش فيه قسطرة. راجع السبب كل يوم واشيلها أول ما تبقى مش محتاجة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-029",
@@ -5902,7 +6013,123 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "ارتفاع المتبقي رغم القسطرة يحتاج مراجعة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 62-year-old woman is on her second day after abdominal surgery. She has not passed urine for seven hours, has a heavy ache above the pubic bone and says her lower abdomen feels full. She is awake and talking. Blood pressure 138/82, pulse 88, temperature 37.2, pain 6 out of 10 in the lower abdomen. A bladder scan reads 620 ml.",
+      patientAr: "سيدة 62 سنة في اليوم التاني بعد عملية في البطن. ما بالتتش سبع ساعات، وعندها وجع تقيل فوق عظمة العانة وبتقول بطنها تحت مليانة. صاحية وبتتكلم. الضغط 138/82، النبض 88، الحرارة 37.2، الوجع 6 من 10 في أسفل البطن. جهاز سونار المثانة قرأ 620 مللي.",
+      vitals: [
+        {
+          label: "Hours since voiding",
+          labelAr: "ساعات من غير تبول",
+          value: "7 h"
+        },
+        {
+          label: "Bladder scan",
+          labelAr: "سونار المثانة",
+          value: "620 ml"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "138/82 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.2 C"
+        },
+        {
+          label: "Pain",
+          labelAr: "الوجع",
+          value: "6/10 suprapubic"
+        }
+      ],
+      reasoningEn: "A bladder that holds 620 ml and hurts is not going to empty by waiting. The scan tells you how much is there, the discomfort tells you it needs to come out, and an in-and-out catheter empties it without leaving a tube behind. Emptying it too fast, on the other hand, can drop the pressure and cause bleeding, which is why the volume comes out in a controlled way.",
+      reasoningAr: "مثانة شايلة 620 مللي وبتوجع مش هتفضى بالاستنظار. السونار بيقول فيه قد ايه، والوجع بيقول لازم يخرج، والقسطرة المؤقتة (دخول وخروج) بتفضيها من غير ما تسيب أنبوبة. لكن تفضيها بسرعة أوي ممكن ينزّل الضغط ويسبب نزيف، وعشان كده الكمية بتخرج بشكل متحكم فيه.",
+      steps: [
+        {
+          en: "Scan with her lying flat, after checking that the scanner is set for her sex, and read the volume on the screen rather than guessing from how she looks.",
+          ar: "اعمل السونار وهي نايمة على ضهرها، بعد ما تتأكد إن الجهاز مضبوط على نوعها، واقرأ الكمية من الشاشة مش تخمّن من شكلها."
+        },
+        {
+          en: "Tell the doctor the volume, the hours and the pain, and get the order for an in-and-out catheter rather than an indwelling one if nothing else requires a tube.",
+          ar: "بلّغ الدكتور بالكمية والساعات والوجع، وخد الأمر بقسطرة دخول وخروج مش قسطرة ثابتة لو مفيش حاجة تانية بتحتاج أنبوبة."
+        },
+        {
+          en: "Use sterile technique: clean the meatus, open a sterile catheter pack, lubricate the catheter, insert gently and stop if there is resistance rather than pushing.",
+          ar: "استخدم تقنية معقمة: نضّف فتحة الإحليل، افتح باكدج قسطرة معقم، شحّم القسطرة، دخّلها برفق ووقف لو فيه مقاومة بدل ما تدفع."
+        },
+        {
+          en: "Drain the first 500 ml into the measuring jug, clamp or pause for a short moment, then drain the rest, and note the total. Draining more than about 1000 ml at once risks a pressure drop and bleeding from the decompressed bladder.",
+          ar: "فضّي أول 500 مللي في الكوب المدرّج، اقفل أو وقّف لحظة قصيرة، وبعدين فضّي الباقي، وسجّل الإجمالي. تفاضي أكتر من حوالي 1000 مللي مرة واحدة فيه خطر هبوط الضغط ونزيف من المثانة بعد التفريغ."
+        },
+        {
+          en: "Take the catheter out straight after emptying, clean her, and record the volume, the colour and how she feels.",
+          ar: "شيل القسطرة بعد التفريغ على طول، نضّفها، وسجّل الكمية واللون وحالتها."
+        },
+        {
+          en: "Check her blood pressure and pulse after the drainage and ask her to tell you when she next passes urine, because the next question is whether she can empty on her own.",
+          ar: "قيس الضغط والنبض بعد التفريغ وقولها تقولك لما تبول تاني، لأن السؤال اللي بعده هو اذا كانت تقدر تفضي لوحدها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Putting in an indwelling catheter as the first move when an in-and-out catheter would answer the question.",
+          ar: "تركيب قسطرة ثابتة كأول خطوة والقسطرة المؤقتة كانت كفاية تجاوب على السؤال."
+        },
+        {
+          en: "Emptying 620 ml in one fast gush into the jug without watching her, which is how a pressure drop and haematuria happen.",
+          ar: "تفضي 620 مللي مرة واحدة بسرعة من غير ما تراقبها، وده اللي بيسبب هبوط الضغط ودم في البول."
+        },
+        {
+          en: "Scanning over a full drainage bag or with the scanner set for the wrong sex, then acting on a number that is wrong.",
+          ar: "تعمل السونار فوق كيس تجميع مليان أو الجهاز مضبوط على نوع غلط، وبعدين تتصرف على رقم غلط."
+        },
+        {
+          en: "Treating the scan as the whole assessment and not asking about pain, urge or the operation, which is what decides the plan.",
+          ar: "تعتبر السونار هو التقييم كله وما تسألش عن الوجع أو الإحساس بالتبول أو العملية، وده اللي بيحدد الخطة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A residual above 1000 ml, or retention that comes back after emptying, needs the doctor and probably a plan for ongoing drainage.",
+          ar: "بقايا أكتر من 1000 مللي، أو احتباس بيرجع بعد التفريغ، محتاج الدكتور وخطة لتصريف مستمر على الأغلب."
+        },
+        {
+          en: "A drop in systolic pressure, dizziness or new bleeding after drainage is a reason to stop, lie her flat and call for help.",
+          ar: "هبوط في الضغط الانقباضي، أو دوخة، أو نزيف جديد بعد التفريغ، سبب توقف وتنيمها على ضهرها وتطلب مساعدة."
+        },
+        {
+          en: "Fever, flank pain or cloudy urine with the retention means infection on top of obstruction and needs the doctor the same hour.",
+          ar: "حرارة أو وجع في الجناب أو بول عكر مع الاحتباس معناه التهاب فوق الانسداد ومحتاج الدكتور في نفس الساعة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why drain the first 500 ml and pause before the rest?",
+          qAr: "ليه نفضي أول 500 مللي ونوقف قبل الباقي؟",
+          a: "Rapid decompression of a very full bladder can drop the blood pressure and cause bleeding from the bladder wall. Emptying in stages keeps it controlled.",
+          aAr: "التفريغ السريع لمثانة مليانة أوي ممكن ينزّل الضغط ويسبب نزيف من جدار المثانة. التفريغ على مراحل بيخليه متحكم فيه."
+        },
+        {
+          q: "What does the bladder scan add that asking her does not?",
+          qAr: "السونار بيضيف ايه أكتر من إننا نسألها؟",
+          a: "It measures the volume left in the bladder, so you know whether this is retention that needs emptying or a patient who simply has not had the urge yet.",
+          aAr: "بيقس الكمية اللي في المثانة، فتعرف اذا كان ده احتباس محتاج تفريغ ولا مريضة لسه ما جالهاش الإحساس."
+        },
+        {
+          q: "Why an in-and-out catheter before an indwelling one?",
+          qAr: "ليه قسطرة دخول وخروج قبل الثابتة؟",
+          a: "It empties the bladder and answers the question without leaving a device in place, and every day a catheter stays in adds infection risk.",
+          aAr: "بتفضي المثانة وبتجاوب على السؤال من غير ما تسيب جهاز مركّب، وكل يوم القسطرة فيه بيزوّد خطر الالتهاب."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-030",
@@ -6002,7 +6229,118 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "أزل عند انتفاء الحاجة أو انقضاء المدة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 45-year-old man is on his third day of intravenous antibiotics through a cannula in his left forearm. The site is red over about two centimetres, warm, tender when he moves his arm, and slightly swollen. Temperature 37.9 C, pulse 94, blood pressure 126/78. The infusion is running more slowly than it should.",
+      patientAr: "راجل 45 سنة في اليوم التالت لمضاد حيوي وريدي من كانيولا في ساعده الشمال. مكان الإبرة أحمر على حوالي سنتين، سخن، مؤلم لما يحرك دراعه، وفيه ورم بسيط. الحرارة 37.9، النبض 94، الضغط 126/78. المحلول بينزل أبطأ من المفروض.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.9 C"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "94/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "126/78 mmHg"
+        },
+        {
+          label: "Redness",
+          labelAr: "مساحة الاحمرار",
+          value: "about 2 cm / حوالي 2 سنتي"
+        },
+        {
+          label: "Site",
+          labelAr: "مكان الإبرة",
+          value: "warm, tender, swollen / سخن ومؤلم ومنتفخ"
+        }
+      ],
+      reasoningEn: "Redness, warmth, tenderness and swelling at a cannula site are phlebitis, and a cannula that is already inflamed is a way for bacteria to get into the bloodstream. The slow infusion is the same problem seen from the other side: the vein is narrowed and irritated. The answer is not a fresh dressing over the redness; it is to stop using the vein and put a new cannula somewhere else.",
+      reasoningAr: "الاحمرار والسخونة والوجع والورم في مكان الكانيولا اسمها التهاب وريد، وكانيولا ملتهبة بتبقى طريق للبكتيريا تدخل الدم. نزول المحلول ببطء هو نفس المشكلة من الناحية التانية: الوريد ضيق ومتهيّج. الحل مش بلاستر جديد على الاحمرار؛ الحل توقف استخدام الوريد وتحط كانيولا في مكان تاني.",
+      steps: [
+        {
+          en: "Stop the infusion and look at the site with the dressing off, comparing the arm with the other side. Note how far the redness spreads and mark its edge if you need to watch it.",
+          ar: "وقّف المحلول وبص على المكان بعد شيل البلاستر، وقارن الدراع بالتاني. سجّل الاحمرار واصل لفين وعلّم على حرفه لو محتاج تراقبه."
+        },
+        {
+          en: "Score it with your unit's phlebitis scale. A score of 2 or more, or any pain with redness or swelling, means remove it and resite; where the local scale differs, the unit policy governs.",
+          ar: "قيّمه بمقياس التهاب الوريد بتاع وحدتك. درجة 2 أو أكتر، أو أي وجع مع احمرار أو ورم، معناه تشيلها وتحط في مكان تاني؛ ولو مقياس وحدتك مختلف، سياسة الوحدة هي الحاكمة."
+        },
+        {
+          en: "Remove the cannula, apply pressure with a dry swab until it stops bleeding, then cover with a simple dressing. Do not flush it to see if it still works.",
+          ar: "شيل الكانيولا، اضغط بقطنة ناشفة لحد ما النزيف يقف، وبعدين حط شاش بسيط. ما تحاولش تدفع محلول تشوف شغالة ولا لأ."
+        },
+        {
+          en: "Put the new cannula in the other arm, above the wrist and away from joints and previous sites, and restart the antibiotic there.",
+          ar: "حط الكانيولا الجديدة في الدراع التاني، فوق الرسغ وبعيد عن المفاصل وأماكن الإبر القديمة، وابدأ المضاد من هناك."
+        },
+        {
+          en: "Document the site, the score, the time of removal and where the new one went, and tell the doctor about the fever and the redness.",
+          ar: "سجّل المكان والدرجة ووقت الشيل ومكان الجديدة، وبلّغ الدكتور عن الحرارة والاحمرار."
+        },
+        {
+          en: "Check the site at every shift and with every drug given through it, and look at it whenever the rate changes without a reason.",
+          ar: "راجع المكان كل شيفت ومع كل دواء بيدخل منه، وبص عليه أي مرة السرعة تتغير من غير سبب."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Flushing the cannula to see whether it still works, which pushes irritant fluid into an inflamed vein.",
+          ar: "تدفع محلول في الكانيولا تشوف شغالة ولا لأ، وده بيدفع محلول متهيّج في وريد ملتهب."
+        },
+        {
+          en: "Leaving it in because only one more dose is due, and taking that dose through an inflamed site.",
+          ar: "تسيبها لأن فاضل جرعة واحدة، وتاخد الجرعة من مكان ملتهب."
+        },
+        {
+          en: "Covering the redness with a fresh dressing and writing nothing, so the next shift reads it as a new cannula.",
+          ar: "تغطي الاحمرار ببلاستر جديد وما تكتبش حاجة، فالشيفت اللي بعده يفتكره كانيولا جديدة."
+        },
+        {
+          en: "Taking blood from the same arm above an inflamed site, which gives results that belong to the inflammation.",
+          ar: "تسحب دم من نفس الدراع فوق مكان ملتهب، فالنتايج بتبقى نتيجة الالتهاب مش المريض."
+        }
+      ],
+      escalate: [
+        {
+          en: "Redness spreading beyond about four centimetres, a red streak up the arm, pus at the site, or a temperature of 38 C or more with shivering means cellulitis or bacteraemia and needs the doctor now.",
+          ar: "احمرار واصل أكتر من حوالي أربع سنتي، أو خط أحمر طالع في الدراع، أو صديد في المكان، أو حرارة 38 أو أكتر مع رعشة، معناه التهاب نسيج أو تعفن دم ومحتاج الدكتور حالًا."
+        },
+        {
+          en: "Pain, blanching or swelling while a drug is running may be extravasation; stop the infusion at once and follow the extravasation guidance for that drug.",
+          ar: "وجع أو blanching أو ورم والدواء بينزل ممكن يكون تسرب من الوريد؛ وقّف المحلول فورًا واتبع إرشاد التسرب الخاص بالدواء ده."
+        },
+        {
+          en: "A falling blood pressure, new confusion or a raised respiratory rate with any of the above is sepsis and overrides the routine resite.",
+          ar: "ضغط بينزل، أو لخبطة جديدة، أو تنفس سريع مع أي من اللي فوق، ده تعفن دم وده يسبق تغيير الكانيولا الروتيني."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What do redness, warmth, tenderness and swelling at a cannula site mean together?",
+          qAr: "الاحمرار والسخونة والوجع والورم في مكان الكانيولا معناهم ايه مع بعض؟",
+          a: "Phlebitis: the vein wall is inflamed. It is painful, it slows the infusion, and it is a route for infection, so the cannula comes out.",
+          aAr: "التهاب وريد: جدار الوريد ملتهب. بيوجع، وبيبطّئ المحلول، وبيبقى طريق للعدوى، فالكانيولا بتتشال."
+        },
+        {
+          q: "Why is a new cannula put in the other arm rather than above the red area?",
+          qAr: "ليه الكانيولا الجديدة في الدراع التاني مش فوق الاحمرار؟",
+          a: "The vein above the inflamed segment is the same irritated vein, and the new site needs healthy tissue away from the inflammation.",
+          aAr: "الوريد فوق الجزء الملتهب هو نفس الوريد المتهيّج، والمكان الجديد محتاج نسيج سليم بعيد عن الالتهاب."
+        },
+        {
+          q: "What does a sudden slowing of the infusion tell you to do?",
+          qAr: "بطء مفاجئ في المحلول بيقولك تعمل ايه؟",
+          a: "Go and look at the site. It can be position, a kink or clot, or phlebitis, and only looking tells you which.",
+          aAr: "روح بص على المكان. ممكن يكون وضع الدراع، أو انثناء أو تجلط، أو التهاب وريد، والبص هو اللي بيقول أنهي واحد."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-031",
