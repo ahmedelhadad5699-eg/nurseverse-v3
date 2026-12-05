@@ -103,7 +103,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "توقف ووضّح كل ما لا يتطابق"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 74-year-old woman is admitted breathless with swollen ankles. Her daughter brings a carrier bag of boxes from home. One box says Brufen, which the chart records as ibuprofen 400 mg three times a day. Another box says Losec, but the letter from her GP says Lasix 40 mg each morning. Her creatinine is 150 and her potassium is 5.2.",
+      patientAr: "سيدة 74 سنة داخلة بنهجان وورم في الكعبين. بنتها جابت شنطة فيها علب من البيت. علبة مكتوب عليها بروفين، والملف مسجّل أيبوبروفين 400 مللي تلات مرات في اليوم. وعلبة تانية مكتوب عليها لوزيك، لكن جواب الدكتور بيقول لازيكس 40 مللي كل صباح. الكرياتينين 150 والبوتاسيوم 5.2.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "158/88 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Creatinine",
+          labelAr: "الكرياتينين",
+          value: "150 umol/L"
+        },
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "5.2 mmol/L"
+        },
+        {
+          label: "Boxes brought in",
+          labelAr: "العلب اللي جابت",
+          value: "5 boxes / 5 علب"
+        }
+      ],
+      reasoningEn: "Two of the most ordinary things in medication safety are in that bag. Brufen is a brand name for ibuprofen, so the chart and the box are the same drug written two ways - which is fine only if someone recognises it. Losec and Lasix are two different drugs with near-identical names, one for the stomach and one for the kidneys, and the letter and the box disagree about which she takes. Add an anti-inflammatory to a kidney already at 150 and the picture gets worse quietly.",
+      reasoningAr: "اتنين من أشهر حاجات سلامة الأدوية في الشنطة دي. بروفين اسم تجاري للأيبوبروفين، فالملف والعلبة نفس الدواء مكتوب بطريقتين - وده مقبول بس لو حد عرف. لوزيك ولازيكس دواءين مختلفين بأسماء شبه بعض، واحد للمعدة وواحد للكلى، والجواب والعلبة مختلفين في أنهي واحد بتاخده. وزوّد مضاد التهاب على كلية كرياتينينها 150 والصورة بتسوء بهدوء.",
+      steps: [
+        {
+          en: "Take the medication history from the boxes, not from the chart, and write both names for every drug: the brand on the box and the generic the chart uses.",
+          ar: "خد تاريخ الأدوية من العلب مش من الملف، واكتب الاسمين لكل دواء: التجاري اللي على العلبة والعلمي اللي في الملف."
+        },
+        {
+          en: "Reconcile the bag against the GP letter line by line and mark every disagreement rather than resolving it yourself.",
+          ar: "طابق الشنطة على جواب الدكتور سطر بسطر وعلّم كل اختلاف بدل ما تحله بنفسك."
+        },
+        {
+          en: "Flag the Losec and Lasix question to the prescriber before the next dose is given, and ask the daughter what her mother actually takes and when.",
+          ar: "ارفع سؤال لوزيك ولازيكس للطبيب قبل الجرعة الجاية، واسأل بنتها أمها بتاخد ايه فعلاً وامتى."
+        },
+        {
+          en: "Flag the ibuprofen: with a creatinine of 150 and a potassium of 5.2 an anti-inflammatory is a risk to the kidney and can push the potassium higher. That is a conversation with the prescriber, not a nurse's substitution.",
+          ar: "ارفع الأيبوبروفين: مع كرياتينين 150 وبوتاسيوم 5.2 مضاد الالتهاب خطر على الكلى وممكن يرفع البوتاسيوم أكتر. ده كلام مع الطبيب مش استبدال من الممرضة."
+        },
+        {
+          en: "Check whether she is actually taking what is written, and how: doses missed, doubled, shared with a relative, or taken with other people's medicines.",
+          ar: "اتأكد إنها فعلاً بتاخد المكتوب، وإزاي: جرعات ناقصة، مضاعفة، مشتركة مع حد، أو من أدوية ناس تانية."
+        },
+        {
+          en: "Write the reconciled list, give her a copy, and teach her the generic name of each drug so a future box with a different brand is recognised.",
+          ar: "اكتب القائمة المطابقة، اديها نسخة، وعلّمها الاسم العلمي لكل دواء عشان تعرف العلبة اللي باسم تجاري تاني بعدين."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Copying the chart into the admission history and putting the boxes back in the bag unopened.",
+          ar: "تنقل الملف في تاريخ الدخول وترجّع العلب في الشنطة من غير ما تفتحها."
+        },
+        {
+          en: "Assuming Losec and Lasix are the same drug because the names look alike, and giving either one.",
+          ar: "تفترض إن لوزيك ولازيكس نفس الدواء لأن الأسماء شبه بعض، وتدي أي واحد فيهم."
+        },
+        {
+          en: "Leaving the ibuprofen running because it is on the chart from home, without mentioning the kidney numbers.",
+          ar: "تسيب الأيبوبروفين ماشي لأنه مكتوب من البيت، من غير ما تذكر أرقام الكلى."
+        },
+        {
+          en: "Reconciling at discharge only, when the errors started before admission.",
+          ar: "تعمل المطابقة وقت الخروج بس، والأخطاء بدأت قبل الدخول."
+        }
+      ],
+      escalate: [
+        {
+          en: "A potassium above 5.5, or a creatinine climbing further, needs the prescriber now; both the anti-inflammatory and the diuretic question belong in that call.",
+          ar: "بوتاسيوم فوق 5.5، أو كرياتينين بيزيد، محتاج الطبيب حالًا؛ سؤال مضاد الالتهاب والمدر الاتنين في نفس النداء."
+        },
+        {
+          en: "Black stools, vomiting blood or a sudden drop in blood pressure with an anti-inflammatory on board suggests gastrointestinal bleeding and is an emergency.",
+          ar: "براز أسود، أو ترجيع دم، أو هبوط مفاجئ في الضغط مع مضاد التهاب، بيقول نزيف معدي ومعوي وده طارئ."
+        },
+        {
+          en: "Swelling of the lips or tongue on an ACE inhibitor is angioedema; stop the drug and get help at once.",
+          ar: "ورم في الشفايف أو اللسان مع مثبط الإنزيم المحول للأنجيوتنسين اسمه وذمة وعائية؛ وقّف الدواء واطلب مساعدة فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why write both the brand and the generic name?",
+          qAr: "ليه نكتب الاسم التجاري والعلمي؟",
+          a: "The same drug arrives under many brand names, and a history that records only one of them either duplicates the drug or drops it. Two names make the match visible.",
+          aAr: "نفس الدواء بييجي بأسماء تجارية كتير، والتاريخ اللي بيسجّل واحد بس إما يكرر الدواء أو يسقطه. الاسمين بيخلوا المطابقة باينة."
+        },
+        {
+          q: "What is the danger in names like Losec and Lasix?",
+          qAr: "ايه الخطر في أسماء زي لوزيك ولازيكس؟",
+          a: "They are different drugs with near-identical names, and reading one as the other gives a stomach drug instead of a diuretic or the reverse. Sound-alike names are a known error trap.",
+          aAr: "دواءين مختلفين بأسماء شبه متطابقة، وقراءة واحد مكان التاني بتدي دواء معدة بدل مدر أو العكس. الأسماء المتشابهة فخ معروف للأخطاء."
+        },
+        {
+          q: "Why is an anti-inflammatory a problem at this creatinine?",
+          qAr: "ليه مضاد الالتهاب مشكلة مع الكرياتينين ده؟",
+          a: "NSAIDs reduce blood flow to the kidney and raise potassium, so in someone already at 150 with a potassium of 5.2 they can tip the kidney further and push the potassium towards a dangerous level.",
+          aAr: "مضادات الالتهاب غير الستيرويدية بتقلل تدفق الدم للكلية وبترفع البوتاسيوم، ففي مريضة كرياتينينها 150 وبوتاسيومها 5.2 ممكن تزوّد الضرر وتقرّب البوتاسيوم من مستوى خطر."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-002",
@@ -203,7 +314,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "لا تغير الطريق دون أمر"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 72-year-old woman is five days after a stroke with a mild swallowing problem. She is prescribed her usual modified-release tablets for blood pressure and a modified-release pain tablet, and the nurse on the previous shift crushed them into yoghurt because she was coughing on water. She has been more drowsy since, her blood pressure is 96/54 and her pulse is 52.",
+      patientAr: "سيدة 72 سنة بعد جلطة بخمس أيام وعندها مشكلة بلع بسيطة. مكتوب لها أقراص ممتدة المفعول للضغط وقرص وجع ممتد المفعول، والممرضة اللي قبلها دقّتهم في زبادي لأنها كانت بتكح على الماية. بقت أنعس من ساعتها، والضغط 96/54 والنبض 52.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "96/54 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "52/min"
+        },
+        {
+          label: "Conscious level",
+          labelAr: "مستوى الوعي",
+          value: "more drowsy"
+        },
+        {
+          label: "Swallow",
+          labelAr: "البلع",
+          value: "coughs on fluids"
+        },
+        {
+          label: "Days post-stroke",
+          labelAr: "أيام بعد الجلطة",
+          value: "5 days"
+        }
+      ],
+      reasoningEn: "A modified-release tablet is built to release its drug slowly over hours. Crushing it releases the whole dose at once, which is why her pressure and pulse have dropped and she is drowsy. Crushing is a decision about the formulation, not a way around a swallowing problem, and the answer is a different formulation or a different route through the prescriber and pharmacist.",
+      reasoningAr: "القرص ممتد المفعول مبني يفرّز الدواء ببطء على ساعات. دقه بيفرّز الجرعة كلها مرة واحدة، وعشان كده الضغط والنبض نزلوا وبقت نعسانة. الدق قرار عن شكل الدواء مش طريقة للتحايل على مشكلة البلع، والحل شكل تاني أو طريق تاني من الطبيب والصيدلي.",
+      steps: [
+        {
+          en: "Stop giving the crushed tablets and tell the prescriber and the pharmacist what was given and when, because the effect is now on board and cannot be taken back.",
+          ar: "وقّف الأقراص المدقوقة وبلّغ الطبيب والصيدلي اتعطى ايه وامتى، لأن التأثير بقى في الجسم ومش هينسحب."
+        },
+        {
+          en: "Assess the swallow properly rather than guessing: a formal swallow screen by the trained person, and observations of her taking sips and a spoon of soft food.",
+          ar: "قيّم البلع بشكل صحيح مش بالتخمين: فحص بلع رسمي بالشخص المدرب، ومراقبة وهي بتاخد رشفات وملعقة أكل طري."
+        },
+        {
+          en: "Look up every one of her medicines for formulation: modified-release, enteric-coated, or capsules that must not be opened. Those cannot be crushed or opened, and the list is the thing that prevents the next error.",
+          ar: "راجع كل أدويتها لشكلها: ممتد المفعول، أو مغلّف معوي، أو كبسولات ممنوع تتفتح. دي ما تدقّهاش ولا تتفتح، والقايمة هي اللي بتمنع الخطأ اللي بعده."
+        },
+        {
+          en: "Ask the prescriber for a formulation that suits her: a liquid, a dispersible tablet, or a different drug in the same class, and check with the pharmacist that the dose converts correctly.",
+          ar: "اطلب من الطبيب شكل يناسبها: شراب، أو قرص قابل للذوبان، أو دواء تاني من نفس المجموعة، وراجع مع الصيدلي إن الجرعة بتتحول صح."
+        },
+        {
+          en: "Keep her upright for at least 30 minutes after oral medicines and feeds, and give small sips with the medicine rather than a mouthful.",
+          ar: "خلّيها قاعدة 30 دقيقة على الأقل بعد الأدوية بالفم والأكل، وادي رشفات صغيرة مع الدواء مش لقمة كبيرة."
+        },
+        {
+          en: "Monitor her blood pressure, pulse and level of consciousness now that the dose has been released at once, and record what you see at what time.",
+          ar: "راقب ضغطها ونبضها ومستوى وعيها بعد ما الجرعة انطلقت مرة واحدة، وسجّل شفت ايه وامتى."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Crushing a tablet to get it down, which changes the dose she receives from a slow release into a single hit.",
+          ar: "تدق القرص عشان تنزّله، وده بيغيّر الجرعة من إفراز بطيء لضربة واحدة."
+        },
+        {
+          en: "Deciding on a route change without telling the prescriber, so the chart and what she took no longer match.",
+          ar: "تقرر تغيير الطريق من غير ما تبلغ الطبيب، فالملف واللي خدته مابقوش متطابقين."
+        },
+        {
+          en: "Testing the swallow with a mouthful of water and calling it safe, when a proper screen is what is needed after a stroke.",
+          ar: "تختبر البلع بلقمة ماية وتقول تمام، واللي مطلوب بعد الجلطة فحص بلع صحيح."
+        },
+        {
+          en: "Giving the crushed tablets again on the next round because they were 'working'.",
+          ar: "تدي الأقراص المدقوقة تاني في الجولة اللي بعدها لأنها \"كانت شغالة\"."
+        }
+      ],
+      escalate: [
+        {
+          en: "A systolic pressure below 90, a pulse under 50, or a level of consciousness that keeps dropping needs the doctor now and continuous observation.",
+          ar: "ضغط انقباضي أقل من 90، أو نبض أقل من 50، أو وعي بينزل باستمرار محتاج الطبيب حالًا ومراقبة مستمرة."
+        },
+        {
+          en: "Coughing, choking or a wet voice during or after a dose means stop, sit her up and get the swallow assessed before the next oral medicine.",
+          ar: "كحة أو شرقة أو صوت مبلول أثناء الجرعة أو بعدها معناه وقف، اقعدها، وخلّي البلع يتقيّم قبل الدواء الفموي اللي بعده."
+        },
+        {
+          en: "A temperature with new breathlessness after a choking episode suggests aspiration and needs the doctor the same hour.",
+          ar: "حرارة مع نهجان جديد بعد شرقة بتقول شفط للرئة ومحتاجة الطبيب في نفس الساعة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why can a modified-release tablet not be crushed?",
+          qAr: "ليه القرص ممتد المفعول ما يتدقّش؟",
+          a: "It is designed to release the drug slowly. Crushing releases the whole dose at once, which can cause exactly the drop in pressure and drowsiness this patient had.",
+          aAr: "مصمم يفرّز الدواء ببطء. الدق بيفرّز الجرعة كلها مرة واحدة، وده ممكن يعمل بالظبط نزول الضغط والنعاس اللي حصلوا للمريضة دي."
+        },
+        {
+          q: "What do you do instead of crushing when a patient cannot swallow?",
+          qAr: "تعمل ايه بدل الدق لما المريض مش قادر يبلع؟",
+          a: "Ask the prescriber and pharmacist for a suitable formulation or an alternative route, and confirm the dose conversion before the next dose is due.",
+          aAr: "تطلب من الطبيب والصيدلي شكل مناسب أو طريق بديل، وتتأكد من تحويل الجرعة قبل ميعاد الجرعة الجاية."
+        },
+        {
+          q: "Why does the route change the effect of the same drug?",
+          qAr: "ليه الطريق بيغيّر تأثير نفس الدواء؟",
+          a: "Absorption differs by route: a swallowed drug has to survive the stomach and pass through the liver before it reaches the blood, while an intravenous dose arrives complete. That is why the same drug and dose can behave differently.",
+          aAr: "الامتصاص بيختلف بالطريق: الدواء المبلوع لازم يعدي المعدة والكبد قبل ما يوصل الدم، والوريدي بيوصل كامل. وعشان كده نفس الدواء ونفس الجرعة ممكن يتصرفوا بشكل مختلف."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-003",
@@ -302,7 +524,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "جرعة التحميل تملأ الحجم سريعاً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "An 80-year-old man has been on phenytoin for years. He came in drowsy and unsteady, with a coarse tremor and jerky eye movements. His total phenytoin level is 12 mg/L, which the chart calls therapeutic. His albumin is 22 g/L and he has lost four kilograms in three months. He is on no new drugs.",
+      patientAr: "راجل 80 سنة بياخد فينيتوين من سنين. جه نعسان ومش متوازن، وعنده رجفة خشنة وحركة عين سريعة. مستوى الفينيتوين الكلي 12 ملليجرام/لتر، والملف بيقول إنه في المدى العلاجي. الألبومين 22 جرام/لتر، ونزل أربع كيلو في تلات شهور. مش بياخد أي دواء جديد.",
+      vitals: [
+        {
+          label: "Total phenytoin",
+          labelAr: "الفينيتوين الكلي",
+          value: "12 mg/L"
+        },
+        {
+          label: "Albumin",
+          labelAr: "الألبومين",
+          value: "22 g/L"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "-4 kg in 3 months"
+        },
+        {
+          label: "Gait",
+          labelAr: "المشي",
+          value: "unsteady"
+        },
+        {
+          label: "Eyes",
+          labelAr: "العين",
+          value: "jerky movements (nystagmus)"
+        }
+      ],
+      reasoningEn: "Phenytoin travels in the blood mostly attached to albumin, and only the unbound part acts on the brain. With an albumin of 22 there is less protein to hold it, so more of the same total amount is free and active. That is why a total level inside the usual range can sit alongside clear toxicity, and why the number has to be read with the albumin beside it.",
+      reasoningAr: "الفينيتوين بيمشي في الدم مرتبط بالألبومين في أغلبه، والجزء الحر بس هو اللي بيأثر على المخ. مع ألبومين 22 فيه بروتين أقل يمسكه، فجزء أكبر من نفس الكمية الكلية بيبقى حر وفعّال. وعشان كده مستوى كلي داخل المدى المعتاد ممكن يقعد جنب تسمم واضح، ورقم لازم يتقرأ والألبومين جنبه.",
+      steps: [
+        {
+          en: "Treat the patient, not the number: record the drowsiness, the tremor, the nystagmus and the unsteady gait, and say plainly that these are signs of phenytoin toxicity.",
+          ar: "عالج المريض مش الرقم: سجّل النعاس والرجفة وحركة العين وعدم التوازن، وقول بصراحة إن دي علامات تسمم فينيتوين."
+        },
+        {
+          en: "Put the level in context: read the albumin beside it, and ask the laboratory or pharmacist for a free phenytoin level, because that is the fraction doing the work.",
+          ar: "حط المستوى في سياقه: اقرأ الألبومين جنبه، واطلب من المعمل أو الصيدلي مستوى الفينيتوين الحر، لأنه الجزء اللي بيشتغل."
+        },
+        {
+          en: "Report the signs and the albumin to the prescriber before the next dose, and ask whether the dose should be held or reduced. Do not skip a dose on your own.",
+          ar: "بلّغ الطبيب بالعلامات والألبومين قبل الجرعة الجاية، واسأل اذا الجرعة تتوقف أو تقل. ما تسيبش جرعة من نفسك."
+        },
+        {
+          en: "Protect him from the consequence of the unsteadiness now: assisted walking, bed at the lowest height, call bell in reach, and no unaccompanied trips to the bathroom.",
+          ar: "احميه من نتيجة عدم التوازن دلوقتي: مشي بمساعدة، السرير على أقل ارتفاع، الجرس في متناوله، ومفيش مشي للحمام لوحده."
+        },
+        {
+          en: "Look for why the albumin fell: weight loss, poor intake, infection or liver disease, because that is the change that turned a stable dose into a toxic one.",
+          ar: "دوّر على سبب نزول الألبومين: نقص وزن، أكل قليل، عدوى، أو مرض كبد، لأن ده التغيير اللي حوّل جرعة مستقرة لجرعة سامة."
+        },
+        {
+          en: "Document the reasoning, not just the observation, so the next shift understands why a therapeutic level is being treated as toxicity.",
+          ar: "سجّل الاستدلال مش الملاحظة بس، عشان الشيفت اللي بعده يفهم ليه مستوى علاجي بيتعامل كتسمم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Reassuring everyone because the total level is inside the reference range, and leaving the dose running.",
+          ar: "تطمّن الكل لأن المستوى الكلي داخل المدى المرجعي، وتسيب الجرعة ماشية."
+        },
+        {
+          en: "Holding the next dose without telling the prescriber, which risks a seizure instead of toxicity.",
+          ar: "توقف الجرعة الجاية من غير ما تبلغ الطبيب، فتبدّل خطر التسمم بخطر تشنج."
+        },
+        {
+          en: "Looking at the albumin as a nutrition number only, when it is what explains the drug level.",
+          ar: "تبص على الألبومين كرقم تغذية بس، وهو اللي بيفسّر مستوى الدواء."
+        },
+        {
+          en: "Charting 'confused, ? dementia' instead of describing the tremor and the eye movements that point at the drug.",
+          ar: "تكتب \"مشوش، ممكن خرف\" بدل ما توصف الرجفة وحركة العين اللي بيشاوروا على الدواء."
+        }
+      ],
+      escalate: [
+        {
+          en: "Increasing drowsiness, difficulty staying awake, or slow breathing needs the doctor immediately; this is the step before a phenytoin-related emergency.",
+          ar: "نعاس بيزيد، أو صعوبة في إنه يفضل صاحي، أو تنفس بطيء محتاج الطبيب فورًا؛ دي الخطوة اللي قبل طارئ فينيتوين."
+        },
+        {
+          en: "A fall or a head injury while unsteady needs assessment the same hour, and the drug question goes with it.",
+          ar: "وقعة أو إصابة راس وهو مش متوازن محتاجة تقييم في نفس الساعة، وسؤال الدواء يروح معاها."
+        },
+        {
+          en: "Any seizure activity means the balance has swung the other way and needs the doctor at once.",
+          ar: "أي نشاط تشنجي معناه إن الميزان اتحوّل للناحية التانية ومحتاج الطبيب فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "How can a level inside the range still be toxic?",
+          qAr: "إزاي مستوى داخل المدى يبقى سام؟",
+          a: "Because the range refers to total drug, and most of it is normally bound to albumin. With low albumin more is free, and free drug is what acts on the brain.",
+          aAr: "لأن المدى بيتكلم عن الدواء الكلي، وأغلبعه في الطبيعي مرتبط بالألبومين. مع ألبومين قليل جزء أكبر بيبقى حر، والدواء الحر هو اللي بيأثر على المخ."
+        },
+        {
+          q: "What do you ask for when you suspect this?",
+          qAr: "بتطلب ايه لما تشك في ده؟",
+          a: "A free phenytoin level, and the prescriber's view on holding or reducing the dose, with the albumin and the clinical signs reported alongside it.",
+          aAr: "مستوى الفينيتوين الحر، ورأي الطبيب في إيقاف أو تقليل الجرعة، مع تبليغ الألبومين والعلامات الإكلينيكية جنبه."
+        },
+        {
+          q: "Why is a fall a bigger deal in this patient than in a well 80-year-old?",
+          qAr: "ليه الوقعة أخطر في المريض ده من واحد 80 سنة سليم؟",
+          a: "He is sedated and unsteady from the drug itself, so he cannot protect himself as he falls, and the cause of the fall is still active until the dose is reviewed.",
+          aAr: "هو مهدَّأ ومش متوازن بسبب الدواء نفسه، فمش قادر يحمي نفسه وهو بيقع، وسبب الوقعة لسه شغال لحد ما الجرعة تتراجع."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-004",

@@ -1,15 +1,22 @@
 // The seven-element lesson case: a patient with vitals, the reasoning, the
 // ordered actions, the mistakes, the escalation triggers and a self-check.
 //
-// A lesson only earns the case block by carrying all of it. The pilot wrote the
-// whole of L05, and the level assertion below is what stops a later batch from
-// quietly shipping a lesson without one.
+// A lesson only earns the case block by carrying all of it. COMPLETED_LEVELS is
+// the rollout's progress: a level is added only when every one of its lessons
+// carries the case, and the assertion below then keeps it that way.
 
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Lesson, LessonCase } from './types';
 
 const contentDir = join(__dirname, '..', '..', 'public', 'content');
+
+// Lesson count per level, and the levels whose whole set of cases is written.
+const LEVEL_COUNTS: Record<string, number> = {
+  '05': 44, '06': 42, '07': 42, '08': 44, '09': 44, '10': 42, '11': 40, '12': 40,
+};
+const COMPLETED_LEVELS = ['05'];
+
 
 function allLessons(): Lesson[] {
   return readdirSync(contentDir)
@@ -46,9 +53,16 @@ describe('lesson case blocks', () => {
     expect(thin).toEqual([]);
   });
 
-  it('covers the whole of the pilot level', () => {
-    const ids = withCase.map((lesson) => lesson.id);
-    expect(ids.every((id) => id.startsWith('NV-L05-'))).toBe(true);
-    expect(ids.length).toBe(44);
+  it('covers each completed level in full, and never exceeds a level count', () => {
+    const byLevel: Record<string, number> = {};
+    for (const lesson of withCase) {
+      const level = lesson.id.split('-')[1].slice(1);
+      byLevel[level] = (byLevel[level] ?? 0) + 1;
+    }
+    for (const [level, count] of Object.entries(byLevel)) {
+      expect(LEVEL_COUNTS[level]).toBeDefined();
+      expect(count).toBeLessThanOrEqual(LEVEL_COUNTS[level]);
+    }
+    for (const level of COMPLETED_LEVELS) expect(byLevel[level]).toBe(LEVEL_COUNTS[level]);
   });
 });
