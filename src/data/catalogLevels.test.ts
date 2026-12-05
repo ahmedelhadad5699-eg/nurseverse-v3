@@ -1,5 +1,7 @@
-// Every lesson row in the generated catalog must carry the level it is really
-// in, because that field is what the app uses to fetch the lesson's body.
+// Every lesson row in the generated catalog must carry the level a learner
+// sees. Lesson bodies are fetched through the LESSON_LEVEL chunk map (original
+// chunk numbers, still asserted below), so the row's level field is free to be
+// the teaching-order number the whole app displays.
 //
 // When it held the lesson's position inside its level instead, the app fetched
 // the wrong chunk, found nothing, and showed an empty "indexed in the
@@ -10,6 +12,7 @@
 
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { newLevel } from './curriculum/levels';
 
 const source = readFileSync(join(__dirname, 'catalog-index.ts'), 'utf8');
 
@@ -36,17 +39,22 @@ describe('generated catalog levels', () => {
     expect(rows.length).toBe(718);
   });
 
-  it('labels each row with the level the chunk map loads it from', () => {
+  it('labels each row with the teaching-order number of the chunk it loads from', () => {
     const wrong = rows
-      .filter((row) => chunks[row.id] !== undefined && chunks[row.id] !== row.level)
-      .map((row) => `${row.id} row says ${row.level}, chunk ${chunks[row.id]}`);
+      .filter((row) => chunks[row.id] !== undefined && newLevel(chunks[row.id]) !== row.level)
+      .map((row) => `${row.id} row says ${row.level}, chunk ${chunks[row.id]} -> ${newLevel(chunks[row.id])}`);
     expect(wrong).toEqual([]);
   });
 
-  it('labels each row with the level its own id names', () => {
+  it('labels each row with the teaching-order number its own id names', () => {
     const wrong = rows
-      .filter((row) => Number(row.id.split('-')[1].replace(/^L/, '')) !== row.level)
+      .filter((row) => newLevel(Number(row.id.split('-')[1].replace(/^L/, ''))) !== row.level)
       .map((row) => `${row.id} says ${row.level}`);
     expect(wrong).toEqual([]);
+  });
+
+  it('still records the original chunk number for every lesson', () => {
+    const missing = rows.filter((row) => chunks[row.id] === undefined).map((row) => row.id);
+    expect(missing).toEqual([]);
   });
 });

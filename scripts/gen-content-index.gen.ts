@@ -17,6 +17,7 @@ import path from 'path';
 
 import { ensureLevel, getLoadedLevel } from '../src/content/repository';
 import { ALL_DECKS, ALL_LESSONS, ALL_QUIZ_SETS, LESSON_NUMBER } from '../src/data/catalog';
+import { CURRICULUM_LEVELS, newLevel } from '../src/data/curriculum/levels';
 
 const LEVELS = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18];
 
@@ -24,6 +25,15 @@ const OUT = path.join(__dirname, '..', 'src', 'data', 'catalog-index.ts');
 
 function str(value: string | undefined | null): string {
   return JSON.stringify(value ?? '');
+}
+
+const LEVEL_TITLE = new Map(CURRICULUM_LEVELS.map((l) => [l.number, l.title] as const));
+
+let CHUNK_LEVEL: Record<string, number> = {};
+/** Display level for a lesson: teaching-order number of the chunk it lives in. */
+function chunkLevelOf(id: string, fallback: number): number {
+  const chunk = CHUNK_LEVEL[id];
+  return chunk && chunk > 0 ? newLevel(chunk) : fallback;
 }
 
 test('generate src/data/catalog-index.ts', async () => {
@@ -37,6 +47,7 @@ test('generate src/data/catalog-index.ts', async () => {
     for (const lesson of bundle.lessons) lessonLevel[lesson.id] = level;
     for (const quiz of bundle.quizzes) quizLevel[quiz.id] = level;
   }
+  CHUNK_LEVEL = lessonLevel;
 
   const orphanLessons = ALL_LESSONS.filter((l) => lessonLevel[l.id] === undefined);
   const orphanQuizzes = ALL_QUIZ_SETS.filter((q) => quizLevel[q.id] === undefined);
@@ -66,8 +77,12 @@ test('generate src/data/catalog-index.ts', async () => {
       // their position inside the level instead of the level itself.
       // Legacy lessons all live in chunk 0, but they keep their own display
       // level, so only a real chunk level (1-18) replaces the lesson's level.
-      String(lessonLevel[lesson.id] && lessonLevel[lesson.id] > 0 ? lessonLevel[lesson.id] : lesson.level),
-      str(lesson.levelName),
+      // The chunk a lesson lives in is its ORIGINAL level number; the app shows
+      // teaching-order numbers. Convert here so the index, the home level cards
+      // and the lesson lists all speak the same numbering, and the level name
+      // is the one for the number actually written.
+      String(chunkLevelOf(lesson.id, lesson.level)),
+      str(LEVEL_TITLE.get(chunkLevelOf(lesson.id, lesson.level)) ?? lesson.levelName),
       str(lesson.unit),
       str(lesson.title),
       str(lesson.subtitle),

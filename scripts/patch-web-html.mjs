@@ -2,7 +2,8 @@
 // 1. dark page background so nothing white flashes outside the React root;
 // 2. web app manifest link (installable PWA);
 // 3. service worker registration (offline app shell + static asset cache).
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, readdirSync, statSync } from 'node:fs';
+import { join as joinPath } from 'node:path';
 
 const path = 'dist/index.html';
 if (!existsSync(path)) {
@@ -17,6 +18,29 @@ const HEAD_TAGS = [
   '<link rel="manifest" href="./manifest.json" />',
   '<meta name="theme-color" content="#030B15" />',
 ];
+
+// 4. preload the icon font. Expo injects the @font-face from JS, so on a cold
+// load every Ionicons glyph paints as an empty square until the 442 KB TTF
+// arrives (~14 s on a slow first visit). Preloading the exact asset the bundle
+// will ask for puts it in flight before the first paint.
+function findFont(dir, match) {
+  for (const entry of readdirSync(dir)) {
+    const full = joinPath(dir, entry);
+    if (statSync(full).isDirectory()) {
+      const hit = findFont(full, match);
+      if (hit) return hit;
+    } else if (match.test(entry)) {
+      return full;
+    }
+  }
+  return null;
+}
+const fontFile = existsSync('dist/assets') ? findFont('dist/assets', /^Ionicons\.[0-9a-f]+\.ttf$/) : null;
+if (fontFile) {
+  const href = './' + fontFile.replace(/^dist\//, '');
+  const tag = `<link rel="preload" href="${href}" as="font" type="font/ttf" crossorigin />`;
+  if (!html.includes('as="font"')) HEAD_TAGS.push(tag);
+}
 
 for (const tag of HEAD_TAGS) {
   if (!html.includes(tag)) html = html.replace('</head>', `${tag}</head>`);

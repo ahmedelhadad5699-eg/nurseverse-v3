@@ -4,10 +4,9 @@ import { Ionicons } from '@expo/vector-icons';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
 import SideDrawer from '../components/SideDrawer';
-import { DECK_INDEX, LESSON_INDEX, QUIZ_INDEX } from '../data/catalog-index';
+import { DECK_INDEX, LESSON_INDEX, QUIZ_INDEX, TOTAL_LESSONS } from '../data/catalog-index';
 import { DISEASES } from '../data/diseases';
 import { FORUM_POSTS } from '../data/forum';
-import { TOTAL_CURRICULUM_LESSONS } from '../data/curriculum/levels';
 import { useProgressOptional } from '../state/ProgressContext';
 import { useProfileOptional, initials } from '../state/ProfileContext';
 import { useShellCounts } from '../state/useShellCounts';
@@ -60,7 +59,7 @@ function Inner({ navigation }: HomeScreenProps) {
   const current = currentLevelOf(rows);
   const nextLesson = LESSON_INDEX.find((l) => !completedLessonIds.has(l.id));
   const completedCount = completedLessonIds.size;
-  const overallPct = TOTAL_CURRICULUM_LESSONS === 0 ? 0 : Math.round((completedCount / TOTAL_CURRICULUM_LESSONS) * 100);
+  const overallPct = TOTAL_LESSONS === 0 ? 0 : Math.round((completedCount / TOTAL_LESSONS) * 100);
   const levelNo = nextLesson?.level ?? current?.level ?? 18;
   const levelRow = rows.find((r) => r.level === levelNo);
   const attempted = Object.keys(quizAttempts).length;
@@ -180,7 +179,7 @@ function Inner({ navigation }: HomeScreenProps) {
         {/* quick actions */}
         <View style={{ flexDirection: 'row', gap: 10, marginTop: 14 }}>
           <Stat icon="flame" value={String(streak)} label={streak === 0 ? 'Day streak, start today' : 'Day streak'} tint="#FF7A3D" />
-          <Stat icon="school" value={`${completedCount}`} label={`of ${TOTAL_CURRICULUM_LESSONS} lessons done`} tint={UI.cyan} />
+          <Stat icon="school" value={`${completedCount}`} label={`of ${TOTAL_LESSONS} lessons done`} tint={UI.cyan} />
         </View>
         <View style={{ flexDirection: 'row', gap: 10, marginTop: 10 }}>
           <Stat icon="document-text" value={String(attempted)} label="Quizzes attempted" tint="#8B5CF6" />
@@ -198,7 +197,7 @@ function Inner({ navigation }: HomeScreenProps) {
         <Glass style={{ flexDirection: 'row', alignItems: 'center', gap: 16 }}>
           <Ring pct={overallPct} size={84} />
           <View style={{ flex: 1, gap: 4 }}>
-            <Text style={{ color: UI.text, fontSize: 15, fontWeight: '700' }}>{`${completedCount} / ${TOTAL_CURRICULUM_LESSONS} lessons`}</Text>
+            <Text style={{ color: UI.text, fontSize: 15, fontWeight: '700' }}>{`${completedCount} / ${TOTAL_LESSONS} lessons`}</Text>
             <Text style={{ color: UI.muted, fontSize: 12 }}>{`${attempted} quizzes attempted · avg ${avgScore === null ? '–' : `${avgScore}%`}`}</Text>
           </View>
         </Glass>

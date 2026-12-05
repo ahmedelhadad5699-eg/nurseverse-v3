@@ -23,12 +23,15 @@ export function buildLevelRows(completed: ReadonlySet<string>): HomeLevelRow[] {
     const lessons = LESSON_INDEX.filter((lesson) => lesson.level === level.number);
     const done = lessons.filter((lesson) => completed.has(lesson.id)).length;
     const next = lessons.find((lesson) => !completed.has(lesson.id));
+    // Totals are the lessons that actually open in this level, not the
+    // curriculum-table target, so a learner can reach 100% of what exists.
+    const total = lessons.length;
     return {
       level: level.number,
       title: level.title,
       done,
-      total: level.lessonCount,
-      pct: level.lessonCount === 0 ? 0 : Math.round((done / level.lessonCount) * 100),
+      total,
+      pct: total === 0 ? 0 : Math.round((done / total) * 100),
       quizSets: QUIZ_INDEX.filter((set) => set.level === level.number).length,
       nextLessonId: next?.id,
     };
