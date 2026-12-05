@@ -1,5 +1,12 @@
 {
   "extends": "expo/tsconfig.base",
-  "compilerOptions": { "strict": true, "noEmit": true },
-  "include": ["App.tsx", "src/**/*"]
+  "compilerOptions": {
+    "strict": true,
+    "noEmit": true,
+    "module": "esnext"
+  },
+  "include": [
+    "App.tsx",
+    "src/**/*"
+  ]
 }
