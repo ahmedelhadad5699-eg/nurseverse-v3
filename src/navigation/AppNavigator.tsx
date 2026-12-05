@@ -68,6 +68,7 @@ import CurriculumScreen from '../screens/CurriculumScreen';
 import PassportScreen from '../screens/PassportScreen';
 import AuthoringScreen from '../screens/AuthoringScreen';
 import PublicCertificateScreen from '../screens/PublicCertificateScreen';
+import CertificateScreen from '../screens/CertificateScreen';
 import { parseVerifyHash } from '../engine/certificate';
 
 // react-native-screens safe defaults (native-stack enables screens
@@ -189,6 +190,8 @@ function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): Re
       return AuthoringScreen;
     case 'PublicCertificate':
       return PublicCertificateScreen;
+    case 'Certificates':
+      return CertificateScreen;
     default:
       return HomeScreen;
   }
@@ -352,6 +355,11 @@ export default function AppNavigator({ initialRouteName = 'Main' }: AppNavigator
         <Stack.Screen
           name="Authoring"
           component={resolveScreen('Authoring')}
+          options={{ headerShown: false }}
+        />
+        <Stack.Screen
+          name="Certificates"
+          component={resolveScreen('Certificates')}
           options={{ headerShown: false }}
         />
         <Stack.Screen

@@ -63,6 +63,8 @@ export type RootStackParamList = {
   Tutor: { agentId?: string } | undefined;
   /** Virtual patient: interactive case with a live patient state and debrief. */
   VirtualPatient: { scenarioId?: string } | undefined;
+  /** Phase 7I: the learner's certificates and the requirement they are judged against. */
+  Certificates: undefined;
   /** Phase 7I: the public, no-account certificate view. */
   PublicCertificate: { publicId?: string } | undefined;
   /** Phase 7H: content authoring — draft, review, approve, publish, version, retire. */
