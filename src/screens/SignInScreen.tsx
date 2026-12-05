@@ -6,7 +6,7 @@ import { COLORS } from '../theme';
 import { useProfileOptional } from '../state/ProfileContext';
 import { FACEBOOK_LIVE, isBackendConfigured, SOCIAL_PROVIDERS_LIVE } from '../backend/config';
 import { socialSignIn, PROVIDER_LABEL, type SocialProvider } from '../backend/socialAuth';
-import { signInStudent } from '../student/remote';
+import { requestPasswordReset, signInStudent } from '../student/remote';
 import { saveStudentSession } from '../student/account';
 import { CTA, Glass, Input, Logo, Screen, UI } from '../ui/kit2';
 
@@ -36,6 +36,9 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
   const [rememberMe, setRememberMe] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [showForgotHelp, setShowForgotHelp] = useState(false);
+  const [resetEmail, setResetEmail] = useState('');
+  const [resetBusy, setResetBusy] = useState(false);
+  const [resetMessage, setResetMessage] = useState<string | null>(null);
   const [busyProvider, setBusyProvider] = useState<SocialProvider | null>(null);
   const socialReady = isBackendConfigured() && SOCIAL_PROVIDERS_LIVE;
   // Google is live; Facebook waits for a Meta app, so only its row says so.
@@ -175,10 +178,44 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
         </Glass>
 
         {showForgotHelp ? (
-          <Text style={{ color: COLORS.warning, fontSize: 12.5, lineHeight: 17 }}>
-            There is no server reset. The PIN lives only on this device. Delete the local profile in Settings, then
-            create a new one.
-          </Text>
+          <Glass style={{ gap: 10 }}>
+            <Text style={{ color: UI.text, fontSize: 14, fontWeight: '700' }}>Reset your password</Text>
+            <Text style={{ color: UI.muted, fontSize: 12.5, lineHeight: 17 }}>
+              We email a one-time link to the address on your account. Open it and choose a new password. This project
+              sends at most 2 emails an hour, so a refusal here tells you when to try again.
+            </Text>
+            <Input
+              icon="mail-outline"
+              value={resetEmail}
+              onChangeText={(v) => {
+                setResetEmail(v);
+                setResetMessage(null);
+              }}
+              placeholder="Email address on the account"
+              keyboardType="email-address"
+            />
+            {resetMessage ? (
+              <Text style={{ color: COLORS.warning, fontSize: 12.5, lineHeight: 17 }}>{resetMessage}</Text>
+            ) : null}
+            <CTA
+              label={resetBusy ? 'Sending...' : 'Send reset link'}
+              trailing="arrow-forward"
+              onPress={() => {
+                if (resetBusy) return;
+                const email = (resetEmail || identifier).trim();
+                setResetBusy(true);
+                setResetMessage(null);
+                void requestPasswordReset(email).then((result) => {
+                  setResetBusy(false);
+                  setResetMessage(
+                    result.ok
+                      ? `If ${email} has an account, a reset link is on its way. Open it on this device and choose a new password.`
+                      : result.reason,
+                  );
+                });
+              }}
+            />
+          </Glass>
         ) : (
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
             <View style={{ flex: 1, height: 1, backgroundColor: 'rgba(120,170,220,0.4)' }} />

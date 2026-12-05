@@ -133,6 +133,64 @@ export async function signUpStudent(
   }
 }
 
+/**
+ * Send the "set a new password" email.
+ *
+ * Same rule as sign-up: the project allows two emails an hour, so a refusal is
+ * reported with a time to retry rather than retried in a loop.
+ */
+export async function requestPasswordReset(
+  email: string,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<{ ok: true } | { ok: false; reason: string }> {
+  if (!config.url || !config.key) return { ok: false, reason: 'Sign-in is not configured in this build.' };
+  if (!email.trim()) return { ok: false, reason: 'Enter your email address.' };
+  try {
+    const res = await fetchImpl(`${config.url}/auth/v1/recover`, {
+      method: 'POST',
+      headers: authHeaders(config),
+      body: JSON.stringify({ email: email.trim() }),
+    });
+    if (!res.ok) {
+      const body = (await res.json().catch(() => null)) as { msg?: string; message?: string } | null;
+      const message = body?.msg ?? body?.message;
+      if (isRateLimited(res.status, message)) return { ok: false, reason: rateLimitReason() };
+      return { ok: false, reason: 'Could not send the reset email. Try again later.' };
+    }
+    return { ok: true };
+  } catch {
+    return { ok: false, reason: 'Could not reach the server.' };
+  }
+}
+
+/** Set a new password using the token from a recovery link. */
+export async function setNewPassword(
+  accessToken: string,
+  password: string,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<{ ok: true } | { ok: false; reason: string }> {
+  if (!config.url || !config.key) return { ok: false, reason: 'Sign-in is not configured in this build.' };
+  if (!accessToken) return { ok: false, reason: 'Open the reset link from your email again.' };
+  if (password.length < 8) return { ok: false, reason: 'Use a password of at least 8 characters.' };
+  try {
+    const res = await fetchImpl(`${config.url}/auth/v1/user`, {
+      method: 'PUT',
+      headers: { ...authHeaders(config), Authorization: `Bearer ${accessToken}` },
+      body: JSON.stringify({ password }),
+    });
+    if (!res.ok) {
+      const body = (await res.json().catch(() => null)) as { msg?: string; message?: string } | null;
+      const message = body?.msg ?? body?.message;
+      return { ok: false, reason: message ?? 'Could not set the new password.' };
+    }
+    return { ok: true };
+  } catch {
+    return { ok: false, reason: 'Could not reach the server.' };
+  }
+}
+
 /** The student's own competency rows, as the server holds them. */
 export async function fetchMyRecords(
   session: StudentSession,

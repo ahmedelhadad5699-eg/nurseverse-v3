@@ -8,6 +8,7 @@ import { ProfileProvider, useProfile } from './src/state/ProfileContext';
 import { OwnerProvider } from './src/state/OwnerContext';
 import { COLORS } from './src/theme';
 import { parseVerifyHash } from './src/engine/certificate';
+import { parseAuthError, parseRecoveryLink, hashWithoutAuth } from './src/student/authLinks';
 
 /**
  * A verification link must open the certificate on a cold load, with no account
@@ -15,8 +16,12 @@ import { parseVerifyHash } from './src/engine/certificate';
  * time the profile gate has finished loading, the SPA has already been through a
  * render or two and reading it later loses the link.
  */
-const BOOT_VERIFY_ID: string | null =
-  typeof window !== 'undefined' && window.location ? parseVerifyHash(window.location.hash ?? '') : null;
+const BOOT_HASH: string = typeof window !== 'undefined' && window.location ? window.location.hash ?? '' : '';
+const BOOT_VERIFY_ID: string | null = parseVerifyHash(BOOT_HASH);
+/** A recovery link lands on the set-a-new-password screen, not on Home. */
+const BOOT_RECOVERY = parseRecoveryLink(BOOT_HASH);
+/** An expired or already-used confirmation/recovery link must say so. */
+const BOOT_AUTH_ERROR = parseAuthError(BOOT_HASH);
 
 // The layouts are pixel-matched to the owner's artwork, so system font size
 // is honoured only up to 1.15x; beyond that the live text would spill out of
@@ -37,6 +42,36 @@ function GatedNavigator() {
   // A verification link outranks the profile gate: an employer with no account
   // still has to see the record.
   if (BOOT_VERIFY_ID) return <AppNavigator verifyId={BOOT_VERIFY_ID} initialRouteName="Main" />;
+  // A failed link is shown as what it is, with a way out, instead of dropping the
+  // learner on Home as if nothing had happened.
+  if (BOOT_AUTH_ERROR) {
+    return (
+      <View style={styles.loading}>
+        <Image
+          source={require('./assets/brand/logo.png')}
+          style={{ width: 200, height: 150 }}
+          resizeMode="contain"
+          accessibilityLabel="NurseVerse V3"
+        />
+        <Text style={styles.bootTitle}>That link did not work</Text>
+        <Text style={styles.bootBody}>{BOOT_AUTH_ERROR.message}</Text>
+        <Text
+          style={styles.bootAction}
+          onPress={() => {
+            if (typeof window !== 'undefined' && window.location) {
+              window.location.hash = hashWithoutAuth(BOOT_HASH);
+              window.location.reload();
+            }
+          }}
+        >
+          Go to sign in
+        </Text>
+      </View>
+    );
+  }
+  if (BOOT_RECOVERY) {
+    return <AppNavigator recoveryToken={BOOT_RECOVERY.accessToken} initialRouteName="Main" />;
+  }
   if (!loaded) {
     return (
       <View style={styles.loading}>
@@ -87,5 +122,28 @@ const styles = StyleSheet.create({
     color: COLORS.cyan,
     fontSize: 15,
     marginTop: 8,
+  },
+  bootTitle: {
+    color: COLORS.text,
+    fontSize: 20,
+    fontWeight: '800',
+    textAlign: 'center',
+    paddingHorizontal: 24,
+    marginTop: 10,
+  },
+  bootBody: {
+    color: COLORS.muted,
+    fontSize: 14,
+    lineHeight: 21,
+    textAlign: 'center',
+    paddingHorizontal: 28,
+    marginTop: 8,
+  },
+  bootAction: {
+    color: COLORS.cyan,
+    fontSize: 15,
+    fontWeight: '800',
+    marginTop: 20,
+    textDecorationLine: 'underline',
   },
 });

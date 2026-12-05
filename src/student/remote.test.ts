@@ -1,4 +1,4 @@
-import { pushAllCompetencies, pushCompetency, rateLimitReason, signInStudent, signUpStudent, type StudentSession } from './remote';
+import { pushAllCompetencies, pushCompetency, rateLimitReason, requestPasswordReset, setNewPassword, signInStudent, signUpStudent, type StudentSession } from './remote';
 import type { ReviewApi } from '../reviews/remote';
 
 const CONFIG: ReviewApi = { url: 'https://project.test', key: 'client-key' };
@@ -75,4 +75,20 @@ test('the rate-limit sentence names the next whole hour', () => {
   const sentence = rateLimitReason(at);
   expect(sentence).toContain('16:00');
   expect(sentence).toContain('18 minutes');
+});
+
+test('a rate-limited password reset is reported with a retry time, not retried', async () => {
+  const fetchImpl = jest.fn(async () => reply(429, { msg: 'email rate limit exceeded' }));
+  const result = await requestPasswordReset('learner@example.com', fetchImpl as unknown as typeof fetch, CONFIG);
+  expect(result.ok).toBe(false);
+  if (result.ok) throw new Error('expected a refusal');
+  expect(result.reason).toMatch(/2 emails an hour/);
+  expect(fetchImpl).toHaveBeenCalledTimes(1);
+});
+
+test('a new password shorter than 8 characters never reaches the server', async () => {
+  const fetchImpl = jest.fn(async () => reply(200, {}));
+  const result = await setNewPassword('tok', 'short', fetchImpl as unknown as typeof fetch, CONFIG);
+  expect(result.ok).toBe(false);
+  expect(fetchImpl).not.toHaveBeenCalled();
 });

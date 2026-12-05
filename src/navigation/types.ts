@@ -65,6 +65,8 @@ export type RootStackParamList = {
   VirtualPatient: { scenarioId?: string } | undefined;
   /** Phase 7I: the learner's certificates and the requirement they are judged against. */
   Certificates: undefined;
+  /** Gate 0: set a new password from the recovery link (token in the URL fragment). */
+  ResetPassword: { accessToken?: string } | undefined;
   /** Phase 7I: the public, no-account certificate view. */
   PublicCertificate: { publicId?: string } | undefined;
   /** Phase 7H: content authoring — draft, review, approve, publish, version, retire. */

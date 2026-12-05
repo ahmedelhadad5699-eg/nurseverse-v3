@@ -68,6 +68,7 @@ import CurriculumScreen from '../screens/CurriculumScreen';
 import PassportScreen from '../screens/PassportScreen';
 import AuthoringScreen from '../screens/AuthoringScreen';
 import PublicCertificateScreen from '../screens/PublicCertificateScreen';
+import ResetPasswordScreen from '../screens/ResetPasswordScreen';
 import CertificateScreen from '../screens/CertificateScreen';
 import { parseVerifyHash } from '../engine/certificate';
 
@@ -190,6 +191,8 @@ function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): Re
       return AuthoringScreen;
     case 'PublicCertificate':
       return PublicCertificateScreen;
+    case 'ResetPassword':
+      return ResetPasswordScreen;
     case 'Certificates':
       return CertificateScreen;
     default:
@@ -242,6 +245,8 @@ function TabNavigator() {
 export interface AppNavigatorProps {
   /** Set from a #/verify/<id> link: render only the public certificate, whatever else is on the device. */
   verifyId?: string | null;
+  /** Set from a recovery link: start on the set-a-new-password screen with this token. */
+  recoveryToken?: string | null;
   /**
    * First stack screen. App.tsx passes 'Welcome' when no profile is
    * signed in and 'Main' otherwise; defaults to 'Main' (e.g. tests
@@ -259,7 +264,11 @@ function verifyIdFromLocation(): string | null {
   return parseVerifyHash(window.location.hash ?? '');
 }
 
-export default function AppNavigator({ initialRouteName = 'Main', verifyId: bootVerifyId = null }: AppNavigatorProps) {
+export default function AppNavigator({
+  initialRouteName = 'Main',
+  verifyId: bootVerifyId = null,
+  recoveryToken = null,
+}: AppNavigatorProps) {
   const verifyId = bootVerifyId ?? verifyIdFromLocation();
   return (
     <NavigationContainer
@@ -277,7 +286,7 @@ export default function AppNavigator({ initialRouteName = 'Main', verifyId: boot
       }}
     >
       <Stack.Navigator
-        initialRouteName={(verifyId ? 'PublicCertificate' : initialRouteName) as 'Main' | 'Welcome'}
+        initialRouteName={(verifyId ? 'PublicCertificate' : recoveryToken ? 'ResetPassword' : initialRouteName) as 'Main' | 'Welcome'}
         screenOptions={{
           headerStyle: { backgroundColor: COLORS.background },
           headerTitleStyle: { color: COLORS.text },
@@ -368,6 +377,12 @@ export default function AppNavigator({ initialRouteName = 'Main', verifyId: boot
           name="PublicCertificate"
           component={resolveScreen('PublicCertificate')}
           initialParams={verifyId ? { publicId: verifyId } : undefined}
+          options={{ headerShown: false }}
+        />
+        <Stack.Screen
+          name="ResetPassword"
+          component={resolveScreen('ResetPassword')}
+          initialParams={recoveryToken ? { accessToken: recoveryToken } : undefined}
           options={{ headerShown: false }}
         />
         <Stack.Screen
