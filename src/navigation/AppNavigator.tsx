@@ -61,6 +61,7 @@ import SkillsLabScreen from '../screens/SkillsLabScreen';
 import HospitalScreen from '../screens/HospitalScreen';
 import AnalyticsScreen from '../screens/AnalyticsScreen';
 import InstructorScreen from '../screens/InstructorScreen';
+import ClinicalCoachScreen from '../screens/ClinicalCoachScreen';
 
 // react-native-screens safe defaults (native-stack enables screens
 // itself, but calling this explicitly is harmless on all platforms).
@@ -167,6 +168,8 @@ function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): Re
       return AnalyticsScreen;
     case 'Instructor':
       return InstructorScreen;
+    case 'ClinicalCoach':
+      return ClinicalCoachScreen;
     default:
       return HomeScreen;
   }
@@ -290,6 +293,11 @@ export default function AppNavigator({ initialRouteName = 'Main' }: AppNavigator
         <Stack.Screen
           name="Instructor"
           component={resolveScreen('Instructor')}
+          options={{ headerShown: false }}
+        />
+        <Stack.Screen
+          name="ClinicalCoach"
+          component={resolveScreen('ClinicalCoach')}
           options={{ headerShown: false }}
         />
         <Stack.Screen

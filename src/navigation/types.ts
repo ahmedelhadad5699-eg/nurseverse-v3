@@ -69,6 +69,8 @@ export type RootStackParamList = {
   Hospital: undefined;
   /** Competency intelligence: mastery, why it changed, and what to do next. */
   Analytics: undefined;
+  /** Clinical coach: recurring errors, gap type, debrief and remediation plan. */
+  ClinicalCoach: undefined;
   /** Doctor channels built from real tracks, levels and quizzes. */
   DoctorChannels: undefined;
   /** Groups, events and top contributors from real forum data. */

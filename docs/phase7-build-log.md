@@ -72,3 +72,35 @@ updated at the end of every run so the next session can pick up here.
    under review.
 3. Then 7B, 7C, 7D, 7E, 7F, 7H, 7I in the brief's order. Report once per phase
    with the real pass/fail counts.
+
+## 7B — AI Clinical Coach (done)
+
+Engine `src/engine/coach.ts` (pure, no I/O) + 11 tests in `src/engine/coach.test.ts`:
+- `analyseEvidence(records, now)` reads the longitudinal evidence store (questions, skills,
+  simulations, hospital shifts, instructor records) and produces per-competency findings with a
+  **gap type**: knowledge (weak question evidence), clinical-reasoning (weak simulation/patient
+  evidence), prioritisation, safety, communication, documentation (weak shift evidence). Recency
+  weighted with the same 30-day half-life as mastery, so old strength fades instead of propping a
+  score up. `recurring` is true only when the same activity produced the weakness more than once.
+- `debriefFor(run)` answers the five required questions from the case data itself: what happened,
+  why the decision mattered, what risk it created, what to improve, what to practise next. It picks
+  the first wrong decision and uses its own `consequence`/`risk`/`rationale`; it never invents a
+  problem — a clean run returns `clean: true` and "No avoidable risk was created".
+- `coachingMode` / `coachMessage` enforce mode rules: `timed-exam` returns `allowed: false`
+  ("Coaching is off during a timed assessment") so no answer leaks mid-exam; `simulation` stays
+  silent until the debrief; `study` speaks.
+- `remediationPlan(analysis, pathFor)` builds the real loop from the competency graph:
+  lesson → question practice → skill → simulation → reassess, each step carrying the evidence
+  reason and a real content id.
+- Approved-content preference: the plan and the tutor both draw from the same content graph that
+  7A now gates on approval stage (APPROVED_BOOST 1.6 in `src/ai/retrieval.ts`).
+
+Screen `src/screens/ClinicalCoachScreen.tsx` (More → Clinical coach): reads the device evidence
+store, shows what the evidence says, the gaps with their type, the plan (each step opens the real
+lesson/quiz/skill/patient), the strengths, and the debrief contract. Empty state is honest — "not
+enough evidence" rather than invented advice. Wired in `navigation/types.ts`, `AppNavigator.tsx`,
+`MoreScreen.tsx`.
+
+Tests: 744 passing / 76 suites (was 733/75). tsc clean.
+Remaining wiring: the debrief is rendered at the end of a simulation run in 7D's shift report;
+the coach screen currently shows the contract, not a stored past debrief.
