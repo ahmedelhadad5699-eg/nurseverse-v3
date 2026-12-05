@@ -2005,7 +2005,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "لا تُحفظ المتبقية ولا تُشارك"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 70-year-old care home resident with a long-term urinary catheter has cloudy, strong-smelling urine. He has no fever, no pain in the lower abdomen or flank, and no change in how he is: temperature 36.7, pulse 76, blood pressure 132/78, and he is his usual self, chatting about the football. A locum has prescribed a seven-day course of trimethoprim.",
+      patientAr: "مقيم في دار رعاية عنده 70 سنة وقسطرة بول دايمة، والبول عكر وريحته قوية. ما عندوش حرارة ولا وجع في أسفل البطن ولا في الجناب، ومفيش تغيير في حالته: الحرارة 36.7، النبض 76، الضغط 132/78، وهو طبيعي وبيتكلم عن الكورة. دكتور تغطية كتب كورس تريميثوبريم سبعة أيام.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "76/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "132/78 mmHg"
+        },
+        {
+          label: "Urine",
+          labelAr: "البول",
+          value: "cloudy, strong smell"
+        },
+        {
+          label: "Symptoms",
+          labelAr: "الأعراض",
+          value: "none - no fever, no pain, no change"
+        }
+      ],
+      reasoningEn: "Cloudy urine in a catheter is common and on its own is not an infection. Treating it means antibiotics for a patient who is not ill, which adds resistance and side effects without benefit, and it teaches everyone that the colour of the urine is the test. The assessment is whether he has symptoms, not what the bag looks like.",
+      reasoningAr: "البول العكر مع القسطرة شائع ولوحده مش عدوى. علاجه معناه مضاد حيوي لمريض مش تعبان، وده بيضيف مقاومة وأعراض جانبية بدون فايدة، وبيعلّم الكل إن لون البول هو التحليل. التقييم هو هل عنده أعراض، مش الكيس شكله ايه.",
+      steps: [
+        {
+          en: "Assess for the symptoms that make it an infection: fever, shivering, pain in the lower abdomen or flank, new confusion, or a change from his usual self. Document each one as present or absent.",
+          ar: "قيّم الأعراض اللي بتخليه عدوى: حرارة، رعشة، وجع في أسفل البطن أو الجناب، لخبطة جديدة، أو تغيّر عن طبيعته. سجّل كل واحدة موجودة أو غايبة."
+        },
+        {
+          en: "Check the notes for the last culture and whether he has had antibiotics recently, because repeated courses are how resistant organisms are selected.",
+          ar: "راجع الملف على آخر مزرعة وهل خد مضادات حديثًا، لأن الكورسات المتكررة هي الطريقة اللي بتنقي ميكروبات مقاومة."
+        },
+        {
+          en: "Raise it with the prescriber before the first dose: no symptoms, no fever, a long-term catheter, and ask whether this is asymptomatic bacteriuria rather than infection.",
+          ar: "ارفع الموضوع للطبيب قبل أول جرعة: مفيش أعراض ولا حرارة، وقسطرة دايمة، واسأل اذا دي بكتيريا في البول بدون أعراض مش عدوى."
+        },
+        {
+          en: "Send a urine culture only if the decision is to treat or if symptoms appear, and take it from the sampling port, never from the bag.",
+          ar: "ابعت مزرعة بول بس لو القرار إنه يتعالج أو لو ظهرت أعراض، وخدها من منفذ العينة مش من الكيس."
+        },
+        {
+          en: "Keep the catheter system closed, keep the bag below bladder level, and make sure he is drinking enough - the practical measures that reduce the episodes in the first place.",
+          ar: "خلّي نظام القسطرة مغلق، والكيس تحت مستوى المثانة، واتأكد إنه بيشرب كفاية - الإجراءات العملية اللي بتقلل النوبات من الأصل."
+        },
+        {
+          en: "Record the discussion and the plan, and hand it over, so the next shift does not give the course simply because it is on the chart.",
+          ar: "سجّل النقاش والخطة، وسلّمها، عشان الشيفت اللي بعده ما يديش الكورس لمجرد إنه مكتوب."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Treating the look of the urine, which is the commonest reason a catheterised patient gets antibiotics he does not need.",
+          ar: "تعالج شكل البول، وده أشهر سبب إن مريض بقسطرة ياخد مضاد حيوي مش محتاجه."
+        },
+        {
+          en: "Sending a specimen from the drainage bag and treating whatever grows in it.",
+          ar: "تبعت عينة من كيس التجميع وتعالج اللي ينمو فيها."
+        },
+        {
+          en: "Giving the course because a doctor wrote it and it is only seven days.",
+          ar: "تدي الكورس لأن دكتور كتبه وهو سبعة أيام بس."
+        },
+        {
+          en: "Stopping the course halfway on your own once he seems well, instead of raising it properly.",
+          ar: "توقف الكورس في نصه من نفسك لما يبان كويس، بدل ما ترفعه صح."
+        }
+      ],
+      escalate: [
+        {
+          en: "A temperature of 38 C or more, shivering, flank pain, or new confusion means this is now an infection and needs the doctor and a culture the same hour.",
+          ar: "حرارة 38 أو أكتر، أو رعشة، أو وجع في الجناب، أو لخبطة جديدة معناه إن ده بقى عدوى ومحتاج الطبيب ومزرعة في نفس الساعة."
+        },
+        {
+          en: "A falling blood pressure, a rising respiratory rate or a rising pulse with any of the above is sepsis and overrides the stewardship discussion.",
+          ar: "ضغط بينزل، أو تنفس بيزيد، أو نبض بيزيد مع أي من اللي فوق ده تعفن دم وبيسبق نقاش ترشيد المضادات."
+        },
+        {
+          en: "Blood in the urine, or a blocked catheter with a distended bladder, is a separate problem that needs the doctor regardless of the antibiotic question.",
+          ar: "دم في البول، أو قسطرة مسدودة مع مثانة منتفخة مشكلة منفصلة محتاجة الطبيب بغض النظر عن سؤال المضاد."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is cloudy urine not the same as infection?",
+          qAr: "ليه البول العكر مش زي العدوى؟",
+          a: "Cloudiness comes from cells, mucus and sediment that collect in a catheter, and it happens without infection. Infection is diagnosed by symptoms plus a culture, not by appearance.",
+          aAr: "العكارة بتيجي من خلايا ومخاط ورواسب بتتجمع في القسطرة، وبتحصل بدون عدوى. العدوى بتتشخص بأعراض مع مزرعة مش بالشكل."
+        },
+        {
+          q: "What is the harm in giving a course he does not need?",
+          qAr: "ايه الضرر في كورس مش محتاجه؟",
+          a: "It exposes him to side effects, selects resistant bacteria in his own bowel and bladder, and makes the next real infection harder to treat.",
+          aAr: "بيعرضه لأعراض جانبية، وبينقي بكتيريا مقاومة في أمعائه ومثانته، وبيخلي العدوى الحقيقية اللي بعدها أصعب في العلاج."
+        },
+        {
+          q: "Why send a culture from the sampling port rather than the bag?",
+          qAr: "ليه المزرعة من منفذ العينة مش من الكيس؟",
+          a: "The bag has been standing at room temperature and grows organisms that are not what is in the bladder, so the result would mislead the treatment.",
+          aAr: "الكيس قعد في حرارة الغرفة ونمّى ميكروبات مش اللي في المثانة، فالنتيجة هتضلل العلاج."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-011",
@@ -2105,7 +2216,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "الحاجة المستمرة تعني البحث عن السبب"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 68-year-old woman with knee osteoarthritis has been taking ibuprofen 400 mg three times a day for six weeks. She is also on ramipril for blood pressure. She comes in feeling sick, with swollen ankles and passing much less urine. Creatinine 210, potassium 5.6, blood pressure 148/86. Her last creatinine three months ago was 95.",
+      patientAr: "سيدة 68 سنة عندها خشونة ركبة وبتاخد أيبوبروفين 400 مللي تلات مرات في اليوم من ست أسابيع. وبتاخد كمان راميبريل للضغط. جت حاسة بغثيان، وورم في الكعبين، وبول قليل أوي. الكرياتينين 210، البوتاسيوم 5.6، الضغط 148/86. آخر كرياتينين من تلات شهور كان 95.",
+      vitals: [
+        {
+          label: "Creatinine",
+          labelAr: "الكرياتينين",
+          value: "210 umol/L (was 95)"
+        },
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "5.6 mmol/L"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "148/86 mmHg"
+        },
+        {
+          label: "Urine output",
+          labelAr: "كمية البول",
+          value: "much reduced"
+        },
+        {
+          label: "Ankles",
+          labelAr: "الكعبين",
+          value: "swollen"
+        }
+      ],
+      reasoningEn: "An anti-inflammatory, an ACE inhibitor and a kidney that was already working with less reserve is a well-known combination that injures the kidney. Prostaglandins keep blood flowing into the kidney, the NSAID blocks them, and the ACE inhibitor lowers the pressure the kidney needs - so the creatinine doubles and the potassium climbs. The pain was real; the drug was the wrong one for this kidney.",
+      reasoningAr: "مضاد التهاب ومثبط إنزيم محول وكلية شغالة باحتياطي أقل توليفة معروفة بإنها بتأذي الكلى. البروستاجلاندين بيحافظ على تدفق الدم للكلية، ومضاد الالتهاب بيحجبه، ومثبط الإنزيم بيقلل الضغط اللي الكلية محتاجاه - فالكرياتينين بيتضاعف والبوتاسيوم بيطلع. الوجع كان حقيقي؛ الدواء كان غلط على الكلية دي.",
+      steps: [
+        {
+          en: "Stop the ibuprofen and tell the prescriber now with the creatinine, the potassium and the urine output, and say clearly that the anti-inflammatory is the likely cause.",
+          ar: "وقّف الأيبوبروفين وبلّغ الطبيب حالًا بالكرياتينين والبوتاسيوم وكمية البول، وقول بوضوح إن مضاد الالتهاب هو السبب المرجح."
+        },
+        {
+          en: "Take a full set of observations including fluid status: weight, ankle swelling, lung sounds, jugular venous pressure and a strict fluid balance chart.",
+          ar: "خد ملاحظات كاملة مع حالة السوائل: الوزن، ورم الكعبين، أصوات الرئة، ضغط الوريد الوداجي، وميزان سوائل دقيق."
+        },
+        {
+          en: "Measure the urine output hourly and record it against what she is drinking, because the trend is what shows whether the kidney is recovering.",
+          ar: "قيس البول كل ساعة وسجّله مقابل اللي بتشربه، لأن الاتجاه هو اللي بيوضح إذا الكلية بتتحسن."
+        },
+        {
+          en: "Ask the doctor about safer analgesia for her knee: paracetamol within its daily limit, non-drug measures, and topical treatment, rather than another anti-inflammatory.",
+          ar: "اسأل الطبيب عن مسكن أأمن للركبة: باراسيتامول في حدود الجرعة اليومية، وإجراءات غير دوائية، وعلاج موضعي، مش مضاد التهاب تاني."
+        },
+        {
+          en: "Flag the ramipril question to the prescriber too: with a potassium of 5.6 and a rising creatinine it may need holding, but that is their decision, not yours.",
+          ar: "ارفع سؤال الراميبريل للطبيب كمان: مع بوتاسيوم 5.6 وكرياتينين بيزيد ممكن يحتاج إيقاف مؤقت، لكن ده قراره مش قرارك."
+        },
+        {
+          en: "Before discharge, teach her why this happened and what to say next time: she has a kidney that reacts to anti-inflammatories, and every prescriber needs to know it.",
+          ar: "قبل الخروج، علّمها ليه ده حصل وتقول ايه المرة الجاية: عندها كلية بتتفاعل مع مضادات الالتهاب، وكل كاتب وصفة لازم يعرف ده."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Continuing the ibuprofen because the knee pain is real and she asked for something for it.",
+          ar: "تكمل الأيبوبروفين لأن وجع الركبة حقيقي وهي طلبت حاجة ليه."
+        },
+        {
+          en: "Giving another NSAID by a different name, or a combination product that contains one, without checking the ingredients.",
+          ar: "تدي مضاد التهاب تاني باسم مختلف، أو منتج مركب فيه واحد، من غير ما تراجع المكونات."
+        },
+        {
+          en: "Charting the creatinine without comparing it to the previous result, which is what makes the rise obvious.",
+          ar: "تسجّل الكرياتينين من غير مقارنة بالنتيجة السابقة، والمقارنة هي اللي بتوضح الطلوع."
+        },
+        {
+          en: "Giving a potassium binder or a diuretic without an order to fix the numbers quickly.",
+          ar: "تدي رابط بوتاسيوم أو مدر من غير أمر عشان تصلح الأرقام بسرعة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A potassium above 6.0, or a rising creatinine with falling urine output, needs urgent medical review the same hour.",
+          ar: "بوتاسيوم فوق 6.0، أو كرياتينين بيزيد مع بول بيقل، محتاج مراجعة طبية عاجلة في نفس الساعة."
+        },
+        {
+          en: "Breathlessness with the swollen ankles, or a saturation that drops, suggests fluid overload and needs the doctor now.",
+          ar: "نهجان مع ورم الكعبين، أو تشبع بينزل، بيقول احتباس سوائل ومحتاج الطبيب حالًا."
+        },
+        {
+          en: "Black stools, vomiting blood or severe abdominal pain with an anti-inflammatory on board means a gastrointestinal bleed.",
+          ar: "براز أسود، أو ترجيع دم، أو وجع بطن شديد مع مضاد التهاب معناه نزيف معدي معوي."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "How does this combination hurt the kidney?",
+          qAr: "إزاي التوليفة دي بتأذي الكلية؟",
+          a: "The NSAID reduces the blood flow the kidney relies on, and the ACE inhibitor lowers the pressure it needs to filter. Together they can drop filtration sharply, which shows as a rising creatinine and potassium.",
+          aAr: "مضاد الالتهاب بيقلل تدفق الدم اللي الكلية بتعتمد عليه، ومثبط الإنزيم بيقلل الضغط اللي محتاجاه للترشيح. مع بعض ممكن ينزلوا الترشيح بشدة، وده بيبان في كرياتينين وبوتاسيوم طالعين."
+        },
+        {
+          q: "Why is paracetamol the safer choice here?",
+          qAr: "ليه الباراسيتامول الاختيار الأأمن هنا؟",
+          a: "It does not act on the kidney's blood flow the way anti-inflammatories do, so within its daily limit it is safer for this kidney - which is why the choice belongs to the prescriber.",
+          aAr: "مش بيأثر على تدفق الدم للكلية زي مضادات الالتهاب، فداخل حده اليومي أأمن للكلية دي - وعشان كده الاختيار للطبيب."
+        },
+        {
+          q: "What has to be in the discharge advice?",
+          qAr: "ايه اللي لازم يكون في نصيحة الخروج؟",
+          a: "That anti-inflammatories harm her kidney, that she should say so at every prescription, and that any new medicine needs checking against her kidney function.",
+          aAr: "إن مضادات الالتهاب بتأذي كليتها، وإنها تقول ده مع كل وصفة، وإن أي دواء جديد لازم يتراجع على وظايف كليتها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-012",
@@ -2205,7 +2427,123 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "خطط بوضوح مع الفريق وراقب"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 60-year-old man is on the second day after an open abdominal operation, using a morphine patient-controlled pump. You find him difficult to wake, breathing 8 times a minute with shallow breaths, saturation 90 percent on air, pinpoint pupils. Blood pressure 112/64, pulse 66. The pump shows he pressed it eleven times in the last hour.",
+      patientAr: "راجل 60 سنة في اليوم التاني بعد عملية بطن مفتوح، وبيستخدم مضخة مورفين يضغطها بنفسه. لقيته صعب تصحيته، بيتنفس 8 مرات في الدقيقة تنفس سطحي، التشبع 90% على الهوا، وحدقة عينه صغيرة أوي. الضغط 112/64، النبض 66. المضخة بتقول ضغطها 11 مرة في الساعة اللي فاتت.",
+      vitals: [
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "8/min, shallow"
+        },
+        {
+          label: "SpO2",
+          labelAr: "التشبع",
+          value: "90% on air"
+        },
+        {
+          label: "Conscious level",
+          labelAr: "مستوى الوعي",
+          value: "difficult to wake"
+        },
+        {
+          label: "Pupils",
+          labelAr: "الحدقة",
+          value: "pinpoint"
+        },
+        {
+          label: "Pump presses",
+          labelAr: "ضغطات المضخة",
+          value: "11 in the last hour"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "66/min"
+        }
+      ],
+      reasoningEn: "This is opioid-induced respiratory depression: too much opioid on board, breathing too slowly to keep oxygen up, with the small pupils and the sedation that go with it. It is treatable and it is reversible, but only if the breathing is supported while the reversal is given, so the airway and the oxygen come before anything else on the list.",
+      reasoningAr: "ده تثبيط تنفسي من الأفيونات: كمية أفيون أكتر من اللازم، وتنفس بطيء مش كافي يحافظ على الأكسجين، مع حدقة صغيرة وتهدئة مصاحبة. الحالة قابلة للعلاج والانعكاس، لكن بس لو التنفس اتدعم وانت بتدي المضاد، فالمجرى الهوائي والأكسجين قبل أي حاجة في القايمة.",
+      steps: [
+        {
+          en: "Call for help and start supporting him: open the airway, give high-flow oxygen, and be ready to support his breathing with a bag-valve mask if the rate keeps falling.",
+          ar: "اطلب مساعدة وابدأ تدعمه: افتح المجرى الهوائي، ادي أكسجين عالي، واستعد لدعم تنفسه بماسك تنفس لو المعدل فضل ينزل."
+        },
+        {
+          en: "Stop the opioid at once: press the pump's stop or lock it out, disconnect nothing else, and keep the line for the reversal drug.",
+          ar: "وقّف الأفيون فورًا: اقفل المضخة أو اعملها قفل، وما تفصلش حاجة تانية، وسيب الخط لمضاد الانعكاس."
+        },
+        {
+          en: "Give naloxone as your protocol directs - the usual adult starting dose is 100 to 200 micrograms intravenously, repeated every couple of minutes until the breathing rate recovers - and stay with him while it works.",
+          ar: "ادي نالوكسون حسب بروتوكولك - جرعة البداية المعتادة للبالغ 100 لـ 200 ميكروجرام وريديًا، وتتكرر كل كام دقيقة لحد ما معدل التنفس يتحسن - واقعد معاه وهو بيشتغل."
+        },
+        {
+          en: "Reassess the respiratory rate, the saturation and the sedation score every few minutes and write the numbers with times, because naloxone wears off before morphine does.",
+          ar: "أعد قياس التنفس والتشبع ودرجة التهدئة كل كام دقيقة واكتب الأرقام بأوقاتها، لأن النالوكسون مفعوله بيخلص قبل المورفين."
+        },
+        {
+          en: "Look for what added to it: a background sedative, a missed dose of his regular opioid, kidney function, or someone else pressing the button for him.",
+          ar: "دوّر على اللي زوّدها: مهدئ في الخلفية، جرعة فايتة من أفيونه المعتاد، وظيفة كلى، أو حد تاني بيضغط الزر بدله."
+        },
+        {
+          en: "Document the whole event and hand it over explicitly: the pump history, what was given, the response, and that the prescription needs review before any more opioid.",
+          ar: "سجّل الحدث كله وسلّمه صريح: تاريخ المضخة، واللي اتعطى، والاستجابة، وإن الوصفة محتاجة مراجعة قبل أي أفيون تاني."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Leaving the pump running while you go for help, so more drug goes in with every press.",
+          ar: "تسيب المضخة شغالة وانت رايح تجيب مساعدة، فكل ضغطة بتدخل دواء أكتر."
+        },
+        {
+          en: "Giving naloxone and walking away, when the reversal can wear off and the breathing can drop again.",
+          ar: "تدي نالوكسون وتمشي، والانعكاس ممكن يخلص والتنفس ينزل تاني."
+        },
+        {
+          en: "Giving a large naloxone dose that reverses all the analgesia at once and leaves him in severe pain, when the aim is to restore breathing.",
+          ar: "تدي جرعة نالوكسون كبيرة تعكس كل التسكين مرة واحدة وتسيبه في وجع شديد، والهدف إرجاع التنفس."
+        },
+        {
+          en: "Recording 'sleeping, obs stable' from the last set of observations instead of measuring the rate and the saturation now.",
+          ar: "تسجّل \"نايم، الملاحظات مستقرة\" من آخر قياس بدل ما تقيس التنفس والتشبع دلوقتي."
+        }
+      ],
+      escalate: [
+        {
+          en: "A respiratory rate under 8, a saturation that will not hold on oxygen, or a patient you cannot rouse needs the emergency team now - this is the step before a respiratory arrest.",
+          ar: "معدل تنفس أقل من 8، أو تشبع مش ثابت على الأكسجين، أو مريض مش بتصحّيه، محتاج فريق الطوارئ حالًا - دي الخطوة اللي قبل توقف التنفس."
+        },
+        {
+          en: "A falling blood pressure or a slowing pulse with this picture is deterioration, not sleep, and belongs in the same emergency call.",
+          ar: "ضغط بينزل أو نبض بيبطّأ مع الصورة دي تدهور مش نوم، وداخل في نفس نداء الطوارئ."
+        },
+        {
+          en: "Recurrent sedation after naloxone means the opioid load is larger than the reversal, and needs continuous monitoring rather than another routine round.",
+          ar: "تهدئة بترجع بعد النالوكسون معناها إن حمل الأفيون أكبر من الانعكاس، ومحتاجة مراقبة مستمرة مش جولة روتينية تانية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What are the three signs that make this respiratory depression rather than sleep?",
+          qAr: "ايه التلات علامات اللي بتخليها تثبيط تنفسي مش نوم؟",
+          a: "A respiratory rate of 8, a saturation of 90, and a patient you cannot rouse - with pinpoint pupils as the fourth clue. Sleep does not do that to the breathing rate.",
+          aAr: "معدل تنفس 8، وتشبع 90، ومريض مش بتصحّيه - مع حدقة صغيرة كدليل رابع. النوم مش بيعمل كده في معدل التنفس."
+        },
+        {
+          q: "Why does naloxone need repeating and watching?",
+          qAr: "ليه النالوكسون محتاج تكرار ومراقبة؟",
+          a: "It is shorter-acting than morphine, so as it wears off the opioid effect can return. That is why the breathing is measured repeatedly after the dose.",
+          aAr: "مفعوله أقصر من المورفين، فلما يخلص تأثير الأفيون ممكن يرجع. وعشان كده التنفس بيتقاس بشكل متكرر بعد الجرعة."
+        },
+        {
+          q: "Why is the pump history part of the assessment?",
+          qAr: "ليه تاريخ المضخة جزء من التقييم؟",
+          a: "Eleven presses in an hour explains the size of the opioid load, and it also raises the question of who was pressing - which changes what you prevent next.",
+          aAr: "11 ضغطة في ساعة بتفسّر حجم حمل الأفيون، وبتفتح كمان سؤال مين كان بيضغط - وده بيغيّر اللي تمنعه بعد كده."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-013",
