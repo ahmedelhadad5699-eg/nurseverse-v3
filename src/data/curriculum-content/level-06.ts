@@ -7099,7 +7099,136 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "معاقبة الإبلاغ تخفي الأخطاء"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 74-year-old man is on the ward with pneumonia. At the 08:00 round you prepare metoprolol 25 mg for the man in bed 4, who has fast atrial fibrillation, and give it to him in bed 6 by mistake. You realise it as you walk away and look at the tablet box in your hand. His observations before the dose were BP 142/86 and pulse 88. Forty-five minutes later he is dizzy when he stands, BP 104/62, pulse 52.",
+      patientAr: "راجل 74 سنة في القسم بالالتهاب رئة. الساعة 8 الصبح حضرت ميتوبرولول 25 مللي لمريض السرير 4 اللي عنده رجفان أذيني سريع، واديتها لمريض السرير 6 بالغلط. عرفت لما مشيت وبصيت على علبة الأقراص في إيدك. ملاحظاته قبل الجرعة كانت 142/86 والنبض 88. بعد 45 دقيقة بقى دايخ لما يقف، والضغط 104/62 والنبض 52.",
+      vitals: [
+        {
+          label: "BP after dose",
+          labelAr: "الضغط بعد الجرعة",
+          value: "104/62 mmHg"
+        },
+        {
+          label: "Pulse after dose",
+          labelAr: "النبض بعد الجرعة",
+          value: "52 bpm"
+        },
+        {
+          label: "BP before dose",
+          labelAr: "الضغط قبل الجرعة",
+          value: "142/86 mmHg"
+        },
+        {
+          label: "Pulse before dose",
+          labelAr: "النبض قبل الجرعة",
+          value: "88 bpm"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Symptom",
+          labelAr: "العرض",
+          value: "dizzy on standing"
+        }
+      ],
+      reasoningEn: "A wrong-patient dose that has already gone in is a clinical event first and a paperwork event second. This man has pneumonia, is elderly, and has just received a beta blocker meant for someone else, so his pulse and blood pressure can fall further over the next hour. He is assessed, the prescriber is told, and the incident is reported in the same shift - in that order. The report is not the apology for the mistake, it is the record that makes the mistake findable and fixable.",
+      reasoningAr: "جرعة لمريض غلط واتعطت فعلًا هي حدث سريري أولًا وحدث ورقي ثانيًا. الراجل ده عنده التهاب رئة، وكبير في السن، وخد حاجز بيتا مكان حد تاني، فالنبض والضغط ممكن ينزلوا أكتر في الساعة الجاية. لازم يتقيّم، والطبيب يتبلّغ، والحادثة تتبلّغ في نفس الشيفت - بالترتيب ده. التبليغ مش اعتذار عن الغلطة، هو السجل اللي بيخلي الغلطة تتلاقى وتتصلح.",
+      steps: [
+        {
+          en: "Stay with him, sit him down and take a full set of observations now: blood pressure, pulse, respiratory rate, oxygen saturation, conscious level and blood glucose.",
+          ar: "اقعد معاه، وقعدّه، وخد ملاحظات كاملة حالًا: الضغط، والنبض، والتنفس، والتشبع، ودرجة الوعي، وسكر الدم."
+        },
+        {
+          en: "Repeat the observations every 15 minutes for the first hour, then hourly, and do not let him walk to the bathroom alone because a beta blocker plus pneumonia plus age is a fall.",
+          ar: "كرر الملاحظات كل 15 دقيقة في أول ساعة، وبعدها كل ساعة، وما تسيبوش يمشي الحمام لوحده لأن حاجز بيتا مع التهاب رئة مع السن = خطر وقوع."
+        },
+        {
+          en: "Do a 12-lead ECG and call the prescriber within minutes, saying exactly what was given, how much, by which route, at what time, and what his observations were before and after.",
+          ar: "اعمل رسم قلب 12 خط وكلّم الطبيب في دقايق، وقول بالظبط اتعطى ايه، وبكام، وبأي طريق، والساعة كام، وملاحظاته كانت ايه قبل وبعد."
+        },
+        {
+          en: "Hold his next doses of any pulse-slowing drug and mark the chart for the prescriber to review, rather than adjusting his regular medicines yourself.",
+          ar: "أوقف جرعاته الجاية من أي دواء بينزّل النبض وعلّم على الكارت للطبيب يراجع، بدل ما تعدّل أدويته المعتادة بنفسك."
+        },
+        {
+          en: "Report it through your incident system in the same shift, factually: what happened, how you noticed, what you did, and how he is. Blame is not the content of the report.",
+          ar: "بلّغ عنه في نظام الحوادث في نفس الشيفت، بالوقائع: حصل ايه، وعرفت إزاي، وعملت ايه، وحالته ايه. اللوم مش محتوى التبليغ."
+        },
+        {
+          en: "Tell him what happened in plain words, with the doctor, as part of the open disclosure your organisation supports, and document that the conversation happened.",
+          ar: "قولّه حصل ايه بكلام بسيط، مع الطبيب، كجزء من الإفصاح المفتوح اللي المؤسسة بتدعمه، وسجّل إن الكلام ده حصل."
+        },
+        {
+          en: "Look at why it was possible: two patients, similar tablets, prepared at the same time. Report that as the system problem, because that is the part that stops the next one.",
+          ar: "بص على السبب: مريضين، أقراص متشابهة، اتحضرت في نفس الوقت. بلّغ عن ده كمشكلة نظام، لأن ده الجزء اللي بيمنع اللي بعده."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Writing the dose under the correct patient's chart, or recording it as given as prescribed, to make the record tidy.",
+          ar: "تكتب الجرعة في كارت المريض الصح، أو تسجلها كأنها اتعطت حسب الوصفة، عشان السجل يبقى مرتب."
+        },
+        {
+          en: "Waiting to see whether he becomes symptomatic before telling the prescriber.",
+          ar: "تستنى تشوف هيحصله أعراض ولا لأ قبل ما تبلّغ الطبيب."
+        },
+        {
+          en: "Giving bed 4 his own dose immediately afterwards as though nothing had happened, without telling anyone.",
+          ar: "تدي لمريض السرير 4 جرعته فورًا كأن مفيش حاجة حصلت، من غير ما تقول لحد."
+        },
+        {
+          en: "Leaving him to walk to the bathroom alone because he says he feels fine.",
+          ar: "تسيبه يمشي الحمام لوحده لأنه بيقول هو كويس."
+        },
+        {
+          en: "Talking about it in the corridor instead of reporting it, which spreads the story and keeps the record empty.",
+          ar: "تتكلم فيه في الكوريدور بدل ما تبلّغ، فالكلام ينتشر والسجل يفضل فاضي."
+        }
+      ],
+      escalate: [
+        {
+          en: "A pulse below 50, a systolic pressure below 90, chest pain, fainting or new confusion needs the emergency team now.",
+          ar: "نبض أقل من 50، أو ضغط انقباضي أقل من 90، أو ألم صدر، أو إغماء، أو تشوش جديد محتاج فريق الطوارئ حالًا."
+        },
+        {
+          en: "Wheeze or difficulty breathing in anyone with asthma or COPD after a beta blocker needs immediate review, because it can trigger a severe attack.",
+          ar: "صفير أو صعوبة تنفس في أي حد عنده ربو أو انسداد رئوي مزمن بعد حاجز بيتا محتاج مراجعة فورية، لأنه ممكن يفتح نوبة شديدة."
+        },
+        {
+          en: "A slow, irregular rhythm or a falling level of consciousness on the ECG means the drug effect is escalating and he needs continuous monitoring.",
+          ar: "إيقاع بطيء غير منتظم أو نزول في درجة الوعي على الرسم معناه إن تأثير الدواء بيتزايد ومحتاج مراقبة مستمرة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why are the observations the first action and the report the second?",
+          qAr: "ليه الملاحظات أول تصرف والتبليغ تاني؟",
+          a: "Because a drug already given cannot be un-given. What you can still change is how fast you notice the harm, and that is what the observations do. The report preserves the facts while they are fresh, and it can wait the few minutes the assessment takes.",
+          aAr: "لأن الدواء اللي اتعطى مش ممكن يرجع. اللي تقدر تغيّره هو سرعة ملاحظتك للضرر، وده اللي الملاحظات بتعمله. التبليغ بيحفظ الوقائع وهي طازة، وممكن يستنى دقايق التقييم."
+        },
+        {
+          q: "What makes a wrong-patient error more than a single careless moment?",
+          qAr: "ايه اللي بيخلي خطأ المريض الغلط أكتر من لحظة إهمال؟",
+          a: "Because it needs several things to line up: two patients' medicines prepared together, no check of the name band against the chart at the bedside, and a busy round. Fixing one person's attention does not fix the conditions, and the report is what exposes the conditions.",
+          aAr: "لأنه محتاج كذا حاجة تتجمع: أدوية مريضين تتحضر مع بعض، ومفيش مطابقة بين سوار الاسم والكارت عند السرير، وجولة مزنوقة. تصليح تركيز شخص مش بيصلح الظروف، والتبليغ هو اللي بيكشف الظروف."
+        },
+        {
+          q: "Why tell him what happened instead of letting it pass quietly?",
+          qAr: "ليه تقوله حصل ايه بدل ما الموضوع يعدي بهدوء؟",
+          a: "Because he is the person the drug went into and he may feel the effects at home. He needs to know what to expect and whom to tell, and a patient who finds out later loses trust in every observation the team records afterwards.",
+          aAr: "لأنه الشخص اللي الدواء دخل جسمه وممكن يحس تأثيره في البيت. محتاج يعرف يتوقع ايه ويقول لمين، والمريض اللي يعرف بعدين بيفقد الثقة في كل ملاحظة الفريق بيسجلها بعد كده."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-035",
@@ -7199,7 +7328,136 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "وثّق ما عُلّم وما ووفق عليه"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 62-year-old woman is going home tomorrow after her first episode of atrial fibrillation. The doctor has started warfarin 5 mg daily and her INR today is 1.6. She nods at everything you say and says 'yes, yes' to each question. She reads very little, speaks Arabic at home, and her husband does the shopping and buys the painkillers for the house.",
+      patientAr: "سيدة 62 سنة راجعة بيتها بكرة بعد أول نوبة رجفان أذيني. الطبيب بدأ وارفارين 5 مللي يوميًا والـ INR النهاردة 1.6. بتوافق على كل حاجة بتقولها وبتقول \"أيوه أيوه\" على كل سؤال. بتقرأ قليل جدًا، وبتتكلم عربي في البيت، وجوزها هو اللي بيشتري ويكتب المسكنات للبيت.",
+      vitals: [
+        {
+          label: "INR today",
+          labelAr: "تحليل السيولة النهاردة",
+          value: "1.6"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "78/min, irregular"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "138/84 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "16/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "74 kg"
+        },
+        {
+          label: "Planned dose",
+          labelAr: "الجرعة المقررة",
+          value: "warfarin 5 mg daily"
+        }
+      ],
+      reasoningEn: "Nodding is not understanding. Warfarin is a drug where a misunderstanding at home causes bleeding or a stroke, and the two things people most often get wrong are what to do about painkillers and what a bruise means. Teach-back is the only way to know what she will actually do tonight: she shows you and tells you in her own words, and you correct what comes back wrong before she leaves.",
+      reasoningAr: "الموافقة مش فهم. الوارفارين دواء سوء فهمه في البيت بيسبب نزيف أو جلطة،وأكتر حاجتين الناس بتغلط فيهم هما المسكنات ومعنى الكدمة. إعادة الشرح هي الطريقة الوحيدة تعرف بيها هتعمل ايه فعلًا الليلة: توريك وتقولك بكلامها، وانت بتصلح اللي يرجع غلط قبل ما تمشي.",
+      steps: [
+        {
+          en: "Before teaching anything, ask what she already takes at home and what she has heard about the new tablet, so you teach the gap and not the leaflet.",
+          ar: "قبل أي تعليم، اسألها بتاخد ايه في البيت وسمعت ايه عن القرص الجديد، عشان تعلّم الفراغ مش النشرة."
+        },
+        {
+          en: "Teach three things in this session, not ten: the dose and the time she takes it, the bleeding signs that mean call, and the rule that she must not buy ibuprofen or aspirin-type painkillers without asking.",
+          ar: "علّم تلات حاجات في الجلسة دي، مش عشرة: الجرعة وميعادها، وعلامات النزيف اللي معناها تكلّم، والقاعدة إنها ما تشتريش أيبوبروفين أو مسكنات من نوع الأسبرين من غير ما تسأل."
+        },
+        {
+          en: "Use teach-back: ask her to show you the box and say in her own words what she will do tonight, and what she will do if her gums bleed while brushing.",
+          ar: "استخدم إعادة الشرح: اطلب منها توريك العلبة وتقول بكلامها هتعمل ايه الليلة، وهتعمل ايه لو لثتها نزفت وهي بتغسل سنانها."
+        },
+        {
+          en: "Correct only what came back wrong, then ask the same question again until she has it, and stop for today when the three points hold.",
+          ar: "صلّح اللي رجع غلط بس، وبعدها اسأل نفس السؤال تاني لحد ما تجيبه، واقف لليوم لما التلات نقط يثبتوا."
+        },
+        {
+          en: "Give her written material in Arabic at a simple reading level, with the INR appointment on it, and confirm the first check is booked in the next few days as her protocol says.",
+          ar: "اديها مادة مكتوبة بالعربي بمستوى قراءة بسيط، وعليها ميعاد تحليل السيولة، واتأكد إن أول تحليل محجوز في الأيام الجاية زي بروتوكولها."
+        },
+        {
+          en: "With her permission, take the same three points to her husband, because he buys the painkillers and his choices reach her body.",
+          ar: "بإذنها، وصّل نفس التلات نقط لجوزها، لأنه هو اللي بيشتري المسكنات واختياراته بتوصل جسمها."
+        },
+        {
+          en: "Document what you taught, what she repeated back correctly, what still needs re-teaching, and hand it to the anticoagulation service that will follow her.",
+          ar: "سجّل علّمت ايه، وايه اللي رجع صح بكلامها، وايه اللي لسه محتاج إعادة، وسلّمه لخدمة مضادات التجلط اللي هتتابعها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Asking 'do you understand?' and accepting a nod as the check.",
+          ar: "تسأل \"فاهمة؟\" وتقبل الموافقة كتحقق."
+        },
+        {
+          en: "Giving her the whole leaflet and the whole list of interactions in one session, so nothing sticks.",
+          ar: "تديها النشرة كلها وقايمة التداخلات كلها في جلسة واحدة، فما يثبتش حاجة."
+        },
+        {
+          en: "Letting her husband answer for her, which leaves you not knowing what she knows.",
+          ar: "تسيبه هو اللي يجاوب عنها، فتفضل مش عارف هي عارفة ايه."
+        },
+        {
+          en: "Saying 'blood thinner' without explaining that it does not thin the blood and does not dissolve the clot.",
+          ar: "تقول \"مسيل دم\" بدون ما توضح إنه مش بيسيل الدم ولا بيحل الجلطة."
+        },
+        {
+          en: "Documenting 'patient educated' with no teach-back result, so the next nurse starts from zero.",
+          ar: "تكتب \"المريضة اتعلّمت\" بدون نتيجة إعادة الشرح، فالممرضة اللي بعدك تبدأ من الصفر."
+        }
+      ],
+      escalate: [
+        {
+          en: "Black tarry stools, blood in the urine, vomiting blood, or bleeding that will not stop needs urgent review the same day.",
+          ar: "براز أسود زي القطران، أو دم في البول، أو ترجيع دم، أو نزيف مش بيقف محتاج مراجعة عاجلة في نفس اليوم."
+        },
+        {
+          en: "A fall with a head strike, or a sudden severe headache, needs urgent assessment and an INR, because bleeding inside the head is the emergency this drug is watched for.",
+          ar: "وقعة على الراس، أو صداع شديد مفاجئ، محتاج تقييم عاجل وتحليل سيولة، لأن النزيف جوه الراس هو الطارئ اللي الدواء ده بيتراقب له."
+        },
+        {
+          en: "Two or more missed doses, or any new medicine started by another doctor, needs the anticoagulation service told before the next dose.",
+          ar: "جرعتين أو أكتر فاتوا، أو أي دواء جديد بدأه طبيب تاني، محتاج إبلاغ خدمة مضادات التجلط قبل الجرعة الجاية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does teach-back beat asking whether she understood?",
+          qAr: "ليه إعادة الشرح أحسن من سؤالها فهمت ولا لأ؟",
+          a: "Because 'do you understand' invites a yes from anyone who wants to be polite, and politeness is not knowledge. Teach-back makes her produce the plan, so the gap shows up in front of you where you can fix it.",
+          aAr: "لأن \"فاهمة؟\" بتجيب \"أيوه\" من أي حد عايز يكون مؤدب، والأدب مش معرفة. إعادة الشرح بتخليها تنتج الخطة، فالفراغ يبان قدامك وتصلحه."
+        },
+        {
+          q: "Why are painkillers the teaching point that matters most at home?",
+          qAr: "ليه المسكنات أهم نقطة تعليمية في البيت؟",
+          a: "Because ibuprofen and aspirin-type drugs raise bleeding risk with warfarin and they are what people buy themselves for a headache or a bad knee. Paracetamol is the one to name as her default.",
+          aAr: "لأن الإيبوبروفين والأسبرين بيزودوا خطر النزيف مع الوارفارين، وهما اللي الناس بتشتريهم لنفسهم للصداع أو الركبة. الباراسيتامول هو اللي تسميه كخيارها الافتراضي."
+        },
+        {
+          q: "Why teach the husband too?",
+          qAr: "ليه تعلّم جوزها كمان؟",
+          a: "Because he controls what enters the house. A patient who understands but whose shopper does not is still exposed to the same risk.",
+          aAr: "لأنه هو اللي بيتحكم في اللي بيدخل البيت. مريضة فاهمة واللي بيشتري مش فاهم لسه معرضة لنفس الخطر."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-036",
@@ -7299,7 +7557,136 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "تعامل مع الإفرازات بالقفازات وطمئن المريض"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 34-year-old woman is having IV cyclophosphamide for breast cancer. While you connect the infusion you see fluid escaping at the hub onto the bed sheet, about 2 to 3 mL, and there is a wet patch on the thumb of your glove. You are wearing ordinary nitrile gloves, not chemotherapy-tested ones. You are 10 weeks pregnant and have not told anyone at work.",
+      patientAr: "سيدة 34 سنة بتاخد سيكلوفوسفاميد وريدي لسرطان الثدي. وانت بتوصل المحلول شوفت سائل بينزل من الوصلة على ملاءة السرير، حوالي 2 لـ 3 مللي، وفيه بقعة مبلولة على إبهام جوانتك. انت لابس جوانتي نيتريل عادي، مش جوانتي مجرب للمواد الكيميائية. وانت حامل في 10 أسابيع ومقلتش لحد في الشغل.",
+      vitals: [
+        {
+          label: "Drug",
+          labelAr: "الدواء",
+          value: "IV cyclophosphamide"
+        },
+        {
+          label: "Leak volume",
+          labelAr: "حجم التسريب",
+          value: "about 2-3 mL"
+        },
+        {
+          label: "Patient BP",
+          labelAr: "ضغط المريضة",
+          value: "118/72 mmHg"
+        },
+        {
+          label: "Patient pulse",
+          labelAr: "نبض المريضة",
+          value: "88/min"
+        },
+        {
+          label: "Patient SpO2",
+          labelAr: "تشبع المريضة",
+          value: "98% on air"
+        },
+        {
+          label: "Patient temperature",
+          labelAr: "حرارة المريضة",
+          value: "37.0 C"
+        },
+        {
+          label: "Glove type",
+          labelAr: "نوع الجوانتي",
+          value: "ordinary nitrile, not chemo-tested"
+        }
+      ],
+      reasoningEn: "This is two events at once: a hazardous drug spill and a staff exposure. Cyclophosphamide is on the hazardous drug list because exposure is linked to reproductive harm and to cancer later, and pregnancy raises the stakes rather than changing the rules. The order is fixed: stop the source, protect yourself properly, contain the spill, then report the exposure the same shift. Wiping it up quickly in what you are already wearing is the mistake that turns a small spill into an exposure.",
+      reasoningAr: "دي حادثتين في نفس الوقت: تسريب دواء خطر وتعرض للطاقم. السيكلوفوسفاميد على قايمة الأدوية الخطرة لأن التعرض مرتبط بضرر على الإنجاب وبالسرطان بعدين، والحمل بيرفع المخاطر مش بيغيّر القواعد. الترتيب ثابت: وقّف المصدر، احمي نفسك بشكل صحيح، احتوي التسريب، وبعدها بلّغ عن التعرض في نفس الشيفت. المسح السريع باللي انت لابسه هو الغلطة اللي بتحوّل تسريب صغير لتعرض.",
+      steps: [
+        {
+          en: "Stop the infusion and clamp the line below the leak. Do not pull the tubing apart with your bare hands, and keep the closed system connection intact as your policy requires.",
+          ar: "وقّف المحلول واقفل الخط تحت مكان التسريب. ما تفكّش الأنابيب بإيدك المجردة، وحافظ على نظام الإغلاق الموصّل زي ما السياسة بتطلب."
+        },
+        {
+          en: "Protect yourself before touching the spill: chemotherapy-tested gloves, double gloved, an impermeable gown, and eye and face protection. Ordinary nitrile alone is not the right barrier for a hazardous drug.",
+          ar: "احمي نفسك قبل ما تلمس التسريب: جوانتي مجرب للمواد الكيميائية، اتنين فوق بعض، وبالطو غير منفذ، وحماية للعين والوش. النيتريل العادي لوحده مش الحاجز الصح لدواء خطر."
+        },
+        {
+          en: "Contain the spill with the cytotoxic spill kit: absorbent pads from the outside in, then wash the area with the detergent in the kit, and put everything into the hazardous waste container.",
+          ar: "احتوي التسريب بعدة الانسكاب الخطر: قطع ماصة من بره لجوه، وبعدها اغسل المكان بالمنظف اللي في العدة، وحط كل حاجة في حاوية النفايات الخطرة."
+        },
+        {
+          en: "Wash the skin that was exposed with soap and water for 15 minutes and do not scrub or use alcohol. If any reached your eyes, irrigate with water or saline for at least 15 minutes and get eye review.",
+          ar: "اغسل الجلد اللي اتعرض بصابون ومية 15 دقيقة وما تفركش وما تستخدمش كحول. لو وصل حاجة لعنيك، اغسل بمية أو محلول ملح 15 دقيقة على الأقل واتعمل كشف عيون."
+        },
+        {
+          en: "Tell the nurse in charge and occupational health the same shift, including that you are pregnant. Both the exposure and the pregnancy go into the confidential occupational health record, and redeployment away from hazardous drugs is a legitimate request.",
+          ar: "بلّغ مسؤول الوردية والصحة المهنية في نفس الشيفت، وقول إنك حامل. التعرض والحمل الاتنين يتسجلوا في سجل الصحة المهنية السري، ونقلك بعيد عن الأدوية الخطرة طلب مشروع."
+        },
+        {
+          en: "Check the patient and her line: look for pain, swelling or redness at the site, tell the prescriber about the leak and any extravasation, and get a new set or line as ordered.",
+          ar: "اتأكد من المريضة وخطها: بص على ألم أو ورم أو حمرة في المكان، بلّغ الطبيب عن التسريب وأي تسرب للأنسجة، وجيب سِت أو خط جديد حسب الأمر."
+        },
+        {
+          en: "Document and report: the drug, the volume, the time, the body area, the first aid given, who was informed and how the waste was disposed of, with the drug's safety data sheet attached.",
+          ar: "سجّل وبلّغ: الدواء، والحجم، والساعة، ومكان الجسم، والإسعافات اللي اتعملت، ومين اتبلّغ، والنفايات اتخلصت منها إزاي، مع نشرة سلامة الدواء."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Wiping the spill with an alcohol wipe in the gloves you are already wearing.",
+          ar: "تمسح التسريب بمسحة كحول بالجوانتي اللي انت لابسه."
+        },
+        {
+          en: "Rinsing the spill down the sink or throwing the pads in the ordinary waste bin.",
+          ar: "تغسل التسريب في الحوض أو ترمي القطع في سلة النفايات العادية."
+        },
+        {
+          en: "Not reporting because it was only a few drops.",
+          ar: "متبلّغش لأنها كام نقطة بس."
+        },
+        {
+          en: "Carrying on handling hazardous drugs through the pregnancy without asking for a reassessment.",
+          ar: "تكمل شغل الأدوية الخطرة طول الحمل بدون ما تطلب إعادة تقييم."
+        },
+        {
+          en: "Forgetting the patient's own site while dealing with your own exposure.",
+          ar: "تنسى مكان الحقن بتاع المريضة وانت مشغول بتعرضك انت."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any skin or eye contact with a hazardous drug goes to occupational health the same shift, whatever the volume, because the exposure record is what protects you later.",
+          ar: "أي تلامس للجلد أو العين مع دواء خطر يروح للصحة المهنية في نفس الشيفت، مهما كان الحجم، لأن سجل التعرض هو اللي بيحميك بعدين."
+        },
+        {
+          en: "Pain, swelling or blistering at the infusion site needs the prescriber now, because extravasation of some of these drugs damages tissue and has its own treatment.",
+          ar: "ألم أو ورم أو فقاعات في مكان الحقن محتاج الطبيب حالًا، لأن تسرب بعض الأدوية دي بيأذي الأنسجة وله علاجه الخاص."
+        },
+        {
+          en: "A spill bigger than the kit can hold, or one in a small room without ventilation, needs the spill team and everyone out of the area, not one nurse improvising.",
+          ar: "تسريب أكبر من قدرة العدة، أو في أوضة صغيرة بدون تهوية، محتاج فريق الانسكاب وخروج كل الناس من المكان، مش ممرضة بتجتهد لوحدها."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does the order start with stopping the infusion and not with wiping?",
+          qAr: "ليه الترتيب يبدأ بوقف المحلول مش بالمسح؟",
+          a: "Because the leak keeps adding drug to the spill for as long as it runs. Stopping the source is the only step that makes the spill finite, and everything after it is smaller.",
+          aAr: "لأن التسريب بيفضل يزوّد دواء في المكان طول ما المحلول شغال. وقف المصدر هو الخطوة الوحيدة اللي بتخلي التسريب محدود، وكل اللي بعدها بيبقى أصغر."
+        },
+        {
+          q: "What difference does the chemotherapy-tested glove make?",
+          qAr: "جوانتي العلاج الكيميائي المجرب بيفرق في ايه؟",
+          a: "Standard nitrile is tested against viruses and fluids, not against these drugs, and some pass through it. Tested gloves are the barrier the guidelines name, and doubling them adds a second layer for the moment you take the outer one off.",
+          aAr: "النيتريل العادي متجرب على الفيروسات والسوائل، مش على الأدوية دي، وبعضها بينفذ منه. الجوانتي المجرب هو الحاجز اللي الإرشادات بتسميه، ولبس اتنين بيضيف طبقة تانية للحظة اللي تشيل فيها البراني."
+        },
+        {
+          q: "Why report the pregnancy to occupational health and not just to a colleague?",
+          qAr: "ليه تبلّغي عن الحمل للصحة المهنية ومش لزميلة بس؟",
+          a: "Because the reassessment and any redeployment have to be recorded and acted on by the people who own the risk assessment. A colleague's sympathy does not change what you are assigned to handle.",
+          aAr: "لأن إعادة التقييم وأي نقل لازم يتسجلوا ويتنفذوا من اللي مسؤولين عن تقييم المخاطر. تعاطف زميلة مش بيغيّر اللي بيتسندلك."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-037",
