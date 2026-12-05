@@ -21,7 +21,6 @@ import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
 import ScreenShell from '../components/ScreenShell';
 import { COLORS, FONT_SIZE, RADIUS, SPACING } from '../theme';
-import { recordModification } from '../engine/contentAudit';
 import {
   AUTHORING_SCHEMA,
   KIND_LABELS,
@@ -187,35 +186,6 @@ export default function AuthoringScreen({ navigation }: Props) {
     // Editing approved or published content cannot leave the approval standing:
     // the text a reviewer signed is not the text that would now be published. The
     // record goes back to draft and the change is written into the trail.
-    const approved = current.record.stage === 'approved' || current.record.stage === 'published';
-    if (approved && session) {
-      // Item-level fields are not part of the record's clinical fields, so the
-      // edit is carried into the record's notes: the trail then says who changed
-      // which field from what to what, and recordModification clears the approval.
-      const label = spec?.label ?? key;
-      const trail = `${current.record.notes ? `${current.record.notes} ` : ''}Edited ${label}: ${String(
-        selected.fields[key] ?? '',
-      )} -> ${String(nextValue)}`;
-      const modification = recordModification(
-        current.record,
-        { ...current.record, notes: trail },
-        {
-          actor: session.displayName,
-          at: new Date().toISOString().slice(0, 10),
-          note: `Edited ${label} on approved content`,
-        },
-      );
-      if (modification.ok) {
-        const next = items.map((item) =>
-          item.id === selected.id ? { ...item, fields, record: modification.record } : item,
-        );
-        void persist(next);
-        setMessage(
-          'This content was approved. Editing it returned it to draft: it has to be reviewed again before it can be published.',
-        );
-        return;
-      }
-    }
     const next = items.map((item) =>
       item.id === selected.id ? { ...item, fields } : item,
     );
@@ -339,6 +309,10 @@ export default function AuthoringScreen({ navigation }: Props) {
     setMessage(null);
   };
 
+  // Approved and published text is what a named reviewer signed. It is read-only
+  // here: a change goes through "Start a new version", which gives the edit its own
+  // draft, its own review and its own approval instead of rewriting signed text.
+  const locked = !!current && (current.record.stage === 'approved' || current.record.stage === 'published');
   const trail = current ? stageTrail(current) : [];
   const errors = errorCount(issues);
   const preview = current ? buildPreview(current, issues) : null;
@@ -398,7 +372,12 @@ export default function AuthoringScreen({ navigation }: Props) {
           <View style={styles.card}>
             <Text style={styles.cardTitle}>{KIND_LABELS[current.kind]}</Text>
             <Text style={styles.label}>Title</Text>
-            <TextInput style={styles.input} value={current.title} onChangeText={updateTitle} placeholder="Title" placeholderTextColor={COLORS.mutedDark} />
+            <TextInput style={styles.input} value={current.title} onChangeText={updateTitle} editable={!locked} placeholder="Title" placeholderTextColor={COLORS.mutedDark} />
+            {locked ? (
+              <Text style={styles.hint}>
+                {current.record.stage === 'published' ? 'Published' : 'Approved'} text is read-only: it is what a named reviewer signed. Start a new version to change it, so the edit gets its own review and approval.
+              </Text>
+            ) : null}
             {AUTHORING_SCHEMA[current.kind].map((spec) => (
               <View key={spec.key}>
                 <Text style={styles.label}>
@@ -408,6 +387,7 @@ export default function AuthoringScreen({ navigation }: Props) {
                 <TextInput
                   style={[styles.input, (spec.type === 'longtext' || spec.type === 'list' || spec.type === 'refs') && styles.inputTall]}
                   value={Array.isArray(current.fields[spec.key]) ? (current.fields[spec.key] as string[]).join('\n') : String(current.fields[spec.key] ?? '')}
+                  editable={!locked}
                   onChangeText={(value) => updateField(spec.key, value)}
                   placeholder={spec.help ?? spec.label}
                   placeholderTextColor={COLORS.mutedDark}
@@ -526,6 +506,7 @@ export default function AuthoringScreen({ navigation }: Props) {
 }
 
 const styles = StyleSheet.create({
+  hint: { color: COLORS.mutedDark, fontSize: 12, lineHeight: 17, marginBottom: 10 },
   card: { backgroundColor: COLORS.surface, borderRadius: RADIUS.lg, padding: SPACING.md, marginBottom: SPACING.md, borderWidth: 1, borderColor: COLORS.border },
   cardTitle: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700', marginBottom: SPACING.sm },
   label: { color: COLORS.muted, fontSize: FONT_SIZE.sm, marginTop: SPACING.sm, marginBottom: 4 },
