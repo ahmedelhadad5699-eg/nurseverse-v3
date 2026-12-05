@@ -2008,7 +2008,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "الصحة الجسدية جزء من الرعاية"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 23-year-old man is brought by his mother because he has stopped going to university, speaks to himself and says his thoughts are being broadcast. He was well until a year ago. He is not aggressive and sits quietly but watches the door.",
+      patientAr: "شاب 23 سنة جابه أمه لأنه بطّل يروح الجامعة، وبيتكلم مع نفسه، وبيقول إن أفكاره بتتبث. كان كويس لحد سنة. مش عدواني وقاعد بهدوء لكن بيراقب الباب.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Speech",
+          labelAr: "الكلام",
+          value: "sparse, stops mid-sentence"
+        },
+        {
+          label: "Perception",
+          labelAr: "الإدراك الحسي",
+          value: "hears voices commenting"
+        },
+        {
+          label: "Thought",
+          labelAr: "التفكير",
+          value: "believes thoughts are broadcast"
+        },
+        {
+          label: "Function",
+          labelAr: "الوظيفة",
+          value: "left university a year ago"
+        }
+      ],
+      reasoningEn: "A year of withdrawal from university, hearing voices that comment, a belief that his thoughts are being broadcast and watching the door is a first episode of psychosis, and the assessment is done in short, calm sentences without arguing about whether the voices are real. Psychosis is not the same as violence, and the fear of it is what makes patients dangerous to themselves and others through neglect and through acting on a delusion, not through the illness itself. The nursing care is the safety, the calm environment, the short explanations and the observation the protocol sets, and the family is asked what has changed over the year because the change is the evidence. The referral is urgent because a first episode is the one where early treatment changes the course, and the physical causes are checked before it is all put down to the mind.",
+      reasoningAr: "سنة من الانسحاب من الجامعة، وسماع أصوات بتعلّق، واعتقاد إن أفكاره بتتبث، ومراقبة الباب، هي أول نوبة ذهان، والتقييم بيتعمل بجمل قصيرة هادية بدون جدال إذا كانت الأصوات حقيقية. الذهان مش هو العنف، والخوف منه هو اللي بيخلي المرضى خطرين على نفسهم وعلى غيرهم بالإهمال وبالتصرف على ضوء الضلال، مش بالمرض نفسه. الرعاية التمريضية هي الأمان والبيئة الهادية والشرح القصير والمراقبة اللي البروتوكول بيحددها، والأسرة بتتسأل ايه اللي اتغير خلال السنة لأن التغير هو الدليل. التحويل عاجل لأن أول نوبة هي اللي العلاج المبكر بيغير مسارها، والأسباب الجسدية بتتفحص قبل ما كل حاجة تتحسب على العقل.",
+      steps: [
+        {
+          en: "Record what he does and says in the assessment, in his words, without arguing about the voices or the broadcast.",
+          ar: "سجّل بيعمل ويقول ايه في التقييم، بكلامه، بدون جدال في الأصوات أو البث."
+        },
+        {
+          en: "Record how long this has been going on and what he has stopped doing, and record what the mother says changed.",
+          ar: "سجّل ده مستمر من امتى وبطّل يعمل ايه، وسجّل أمه بتقول ايه اللي اتغير."
+        },
+        {
+          en: "Ask the risk questions directly: what the voices say, whether they tell him to do something, and thoughts of harming himself or others, and record the answers.",
+          ar: "اسأل أسئلة الخطورة مباشرة: الأصوات بتقول ايه، وهل بتقوله يعمل حاجة، وأفكار إيذاء لنفسه أو لغيره، وسجّل الإجابات."
+        },
+        {
+          en: "Check and record the physical observations and report them, because a first episode is checked for physical causes.",
+          ar: "افحص وسجّل العلامات الجسدية وبلّغ عنها، لأن أول نوبة بتتفحص لأسباب جسدية."
+        },
+        {
+          en: "Use short, calm sentences and tell him what you are going to do before you do it, and record how he responded.",
+          ar: "استخدم جمل قصيرة هادية وقول له هتعمل ايه قبل ما تعمله، وسجّل استجابته."
+        },
+        {
+          en: "Keep the environment calm and reduce the noise and the number of people around him, and record what was done.",
+          ar: "خلّي البيئة هادية وقلل الصوت وعدد الناس حواليه، وسجّل اللي اتعمل."
+        },
+        {
+          en: "Report the picture to the doctor at once for the urgent referral the protocol names, and record who was told and when.",
+          ar: "بلّغ الطبيب بالصورة فورًا للتحويل العاجل اللي البروتوكول بيسميه، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Explain to him and his mother what happens next in plain words, without a label, and record what was explained.",
+          ar: "اشرح له ولأمه هيحصل ايه بعد كده بكلام بسيط، بدون تسمية، وسجّل اللي اتشرح."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Arguing that the voices are not real.",
+          ar: "تجادله إن الأصوات مش حقيقية."
+        },
+        {
+          en: "Telling him he is dangerous.",
+          ar: "تقول له إنه خطر."
+        },
+        {
+          en: "Asking long questions about his childhood.",
+          ar: "تسأل أسئلة طويلة عن طفولته."
+        },
+        {
+          en: "Not asking what the voices tell him to do.",
+          ar: "ما تسألش الأصوات بتقوله يعمل ايه."
+        },
+        {
+          en: "Giving the diagnosis to the family in the waiting room.",
+          ar: "تدي التشخيص للأسرة في قاعة الانتظار."
+        }
+      ],
+      escalate: [
+        {
+          en: "Voices that command him to harm himself or someone else need immediate senior review and the observation level the protocol sets.",
+          ar: "أصوات بتأمره بإيذاء نفسه أو حد تاني محتاجة مراجعة senior فورية ومستوى المراقبة اللي البروتوكول بيحدده."
+        },
+        {
+          en: "Agitation, a temperature above the protocol's limit or confusion needs urgent medical review.",
+          ar: "هياج، أو حرارة فوق حد البروتوكول، أو تشوش، محتاج مراجعة طبية عاجلة."
+        },
+        {
+          en: "Refusing food and fluids, or not sleeping, needs the doctor the same day.",
+          ar: "رفض الأكل والشرب، أو عدم النوم، محتاج الطبيب نفس اليوم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is he dangerous?",
+          qAr: "هو خطر؟",
+          a: "Psychosis is not the same as violence. He is quiet and not aggressive. The risk is that he stops eating or sleeping, or acts on what the voices say, and that is what we assess and watch for.",
+          aAr: "الذهان مش هو العنف. هو هادي ومش عدواني. الخطر إنه يبطّل ياكل أو ينام، أو يتصرف على اللي الأصوات بتقوله، وده اللي بنقيّمه ونراقبه."
+        },
+        {
+          q: "Do the voices mean he is mad?",
+          qAr: "الأصوات معناها إنه مجنون؟",
+          a: "They mean he is having a first episode of psychosis, which is an illness that can be treated, and early treatment makes a real difference. It is not a description of who he is.",
+          aAr: "معناها إنه بيمر بأول نوبة ذهان، ودي مرض بيتعالج، والعلاج المبكر بيفرق فرق حقيقي. مش وصف لمين هو."
+        },
+        {
+          q: "What do I say when he talks about the broadcast?",
+          qAr: "أقول ايه لما يتكلم عن البث؟",
+          a: "You do not have to agree or argue. You can say you can see it is frightening for him, and that you are here. Arguing makes him feel alone and does not change the belief.",
+          aAr: "مش لازم توافق ولا تجادل. تقدر تقول إنك شايفة إنه مخيف له، وإنك موجودة. الجدال بيخليه يحس إنه لوحده ومش بيغير الاعتقاد."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-010",
@@ -2108,7 +2246,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "اتفق على أسلوب موحد للفريق والأسرة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 40-year-old woman on the inpatient unit is standing in the corridor saying that the staff are putting poison in her food. She is frightened and will not go into the dining room. She has eaten nothing since yesterday.",
+      patientAr: "ست 40 سنة في القسم واقفة في الطرقة وبتقول إن الطاقم بيحط سم في أكلها. خايفة ومش عايزة تدخل أوضة الأكل. ما أكلتش حاجة من امبارح.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.9 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "100/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Intake",
+          labelAr: "المدخول",
+          value: "nothing since yesterday"
+        },
+        {
+          label: "Behaviour",
+          labelAr: "السلوك",
+          value: "frightened, standing in the corridor"
+        },
+        {
+          label: "Belief",
+          labelAr: "الاعتقاد",
+          value: "food is poisoned"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "54 kg"
+        }
+      ],
+      reasoningEn: "A delusion is real to the person holding it, and arguing with it makes the nurse part of the threat, which is why the first move is to lower the fear rather than to correct the belief. The care is to acknowledge the feeling, offer a concrete alternative that does not require her to accept the belief, and get food and fluid in without a struggle: a sealed packet she opens herself, food brought by a relative, or eating in a quieter place. Her intake is recorded because not eating is the actual risk here, not the belief. The observation level and the report to the doctor are recorded, and the approach is written down so every shift does the same thing rather than each nurse trying a different argument.",
+      reasoningAr: "الضلال حقيقي بالنسبة للشخص اللي حامله، والجدال فيه بيخلي الممرضة جزء من التهديد، عشان كده أول خطوة تنزيل الخوف مش تصحيح الاعتقاد. الرعاية هي الاعتراف بالإحساس، وعرض بديل ملموس مش محتاج تقبل الاعتقاد، وإدخال أكل وشرب بدون صراع: عبوة مقفولة تفتحها بنفسها، أو أكل من قريب، أو الأكل في مكان أهدى. المدخول بيتسجل لأن عدم الأكل هو الخطر الحقيقي هنا مش الاعتقاد. مستوى المراقبة والتبليغ للطبيب بيتسجلوا، والطريقة بتتكتب عشان كل وردية تعمل نفس الحاجة بدل ما كل ممرضة تجرب جدال مختلف.",
+      steps: [
+        {
+          en: "Acknowledge the feeling in her words without confirming or arguing with the belief, and record what you said.",
+          ar: "اعترف بالإحساس بكلامها بدون تأكيد ولا جدال في الاعتقاد، وسجّل اللي قلته."
+        },
+        {
+          en: "Offer a concrete alternative that does not need her to accept the belief: a sealed packet she opens herself, or food brought by a relative, and record what was offered.",
+          ar: "اعرض بديل ملموس مش محتاج تقبل الاعتقاد: عبوة مقفولة تفتحها بنفسها، أو أكل من قريب، وسجّل اللي اتعرض."
+        },
+        {
+          en: "Move her to a quieter place to eat if the dining room is the problem, and record it.",
+          ar: "انقلها لمكان أهدى للأكل لو أوضة الأكل هي المشكلة، وسجّله."
+        },
+        {
+          en: "Record the intake and the fluids at each meal, and report no intake for the period the protocol sets.",
+          ar: "سجّل المدخول والسوائل في كل وجبة، وبلّغ عن عدم المدخول للفترة اللي البروتوكول بيحددها."
+        },
+        {
+          en: "Record the observations and the weight, and report the pulse and the weight to the doctor.",
+          ar: "سجّل العلامات والوزن، وبلّغ الطبيب بالنبض والوزن."
+        },
+        {
+          en: "Do not challenge the belief, do not agree with it, and do not discuss it with other patients, and record what was done instead.",
+          ar: "ما تتحداش الاعتقاد، وما توافقش عليه، وما تناقشهوش مع مرضى تانيين، وسجّل اللي اتعمل بدله."
+        },
+        {
+          en: "Follow the observation level the protocol sets and record every check with its time.",
+          ar: "اتبع مستوى المراقبة اللي البروتوكول بيحدده وسجّل كل فحص بوقته."
+        },
+        {
+          en: "Record the approach in the notes and hand it over, so every shift uses the same words.",
+          ar: "سجّل الطريقة في الملاحظات وسلّمها، عشان كل وردية تستخدم نفس الكلام."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her the food is not poisoned and she must eat.",
+          ar: "تقولها الأكل مش مسموّم ولازم تاكل."
+        },
+        {
+          en: "Tasting the food in front of her to prove it is safe.",
+          ar: "تدوق الأكل قدامها عشان تثبت إنه آمن."
+        },
+        {
+          en: "Leaving her without food until she accepts the meal.",
+          ar: "تسيبلها بدون أكل لحد ما تقبل الوجبة."
+        },
+        {
+          en: "Discussing her belief with the other patients.",
+          ar: "تناقش اعتقادها مع مرضى تانيين."
+        },
+        {
+          en: "Not recording the intake.",
+          ar: "ما تسجّلش المدخول."
+        }
+      ],
+      escalate: [
+        {
+          en: "No intake for the period the protocol sets, or a weight falling at the protocol's rate, needs the doctor the same shift and the dietitian.",
+          ar: "عدم مدخول للفترة اللي البروتوكول بيحددها، أو وزن بينزل بمعدل البروتوكول، محتاج الطبيب نفس الوردية وأخصائي التغذية."
+        },
+        {
+          en: "Agitation, a threat to staff or other patients, or a belief that someone is going to be harmed needs immediate senior review.",
+          ar: "هياج، أو تهديد للطاقم أو المرضى، أو اعتقاد إن حد هيتأذى، محتاج مراجعة senior فورية."
+        },
+        {
+          en: "A temperature, vomiting or a change in consciousness needs medical review before it is put down to the illness.",
+          ar: "حرارة، أو ترجيع، أو تغير في الوعي، محتاج مراجعة طبية قبل ما يتحسب على المرض."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why won't you just tell her she's wrong?",
+          qAr: "ليه مش تقولولها إنها غلط؟",
+          a: "Because arguing with a delusion makes her more certain and makes the nurse part of the threat. Acknowledging the fear and offering something she can accept gets her eating, which is what matters now.",
+          aAr: "لأن الجدال في الضلال بيخليها أوثق وبيخلي الممرضة جزء من التهديد. الاعتراف بالخوف وعرض حاجة تقدر تقبلها بيخليها تاكل، وده المهم دلوقتي."
+        },
+        {
+          q: "Is it safe for her to be with the others?",
+          qAr: "آمن إنها تكون مع الباقيين؟",
+          a: "Yes. She is frightened rather than aggressive, and she is observed at the level the team set. If that changes it is reported at once.",
+          aAr: "أيوه. هي خايفة مش عدوانية، وبتتراقب بالمستوى اللي الفريق حدده. لو ده اتغير بيتبلغ فورًا."
+        },
+        {
+          q: "Will this go away?",
+          qAr: "ده هيروح؟",
+          a: "The belief usually becomes less strong with treatment, and in the meantime the plan is about keeping her eating and safe rather than about winning the argument.",
+          aAr: "الاعتقاد عادة بيضعف بالعلاج، وفي الوقت ده الخطة عن إنها تاكل وتكون آمنة مش عن كسب الجدال."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-011",
@@ -2209,7 +2485,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "المتابعة المبكرة بعد الخروج تنقذ"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 19-year-old student is seen after his tutor sent him because of an essay about wanting to die. He says he has been thinking about it for weeks, has looked up methods and has a plan for the weekend. He lives alone and has no family nearby.",
+      patientAr: "طالب 19 سنة جاي بعد ما الدكتور بعته بسبب مقال عن رغبته في الموت. بيقول إنه بيفكر فيها من أسابيع، ودوّر على طرق، وعنده خطة للويكند. عايش لوحده ومفيش أهله قريبين.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.6 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "90/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Thoughts",
+          labelAr: "الأفكار",
+          value: "present for weeks"
+        },
+        {
+          label: "Plan",
+          labelAr: "الخطة",
+          value: "planned for the weekend"
+        },
+        {
+          label: "Means",
+          labelAr: "الوسيلة",
+          value: "researched"
+        },
+        {
+          label: "Support",
+          labelAr: "الدعم",
+          value: "lives alone, no family nearby"
+        }
+      ],
+      reasoningEn: "Thoughts, a plan, a researched method and a date are the four things that make this high risk, and the fact that he lives alone with no one nearby is the fifth. The assessment is done in a private room, directly, in plain words, and the answers are recorded in his words rather than summarised. Asking about suicide does not increase the risk; not asking is what leaves a young person alone with it. The immediate plan is the means removed, someone with him, the urgent referral the protocol names and a written safety plan with numbers he can actually reach, and the follow-up is arranged before he leaves rather than left to him. Everything is recorded with times, because the record is what shows the next person what was asked and what was said.",
+      reasoningAr: "أفكار وخطة ووسيلة مدروسة وتاريخ محدد هي الأربع حاجات اللي بتخلي الخطر عالي، وإنه عايش لوحده ومفيش حد قريب هي الخامسة. التقييم بيتعمل في أوضة خاصة، مباشرة، بكلام واضح، والإجابات بتتسجل بكلامه مش بتلخيص. السؤال عن الانتحار مش بيزود الخطر؛ عدم السؤال هو اللي بيسيب الشاب لوحده معاه. الخطة الفورية هي إبعاد الوسيلة، ووجود حد معاه، والتحويل العاجل اللي البروتوكول بيسميه، وخطة أمان مكتوبة بأرقام يقدر فعلًا يوصلها، والمتابعة بتترتب قبل ما يمشي مش بتتساب له. كل حاجة بتتسجل بالأوقات، لأن السجل هو اللي بيوري اللي بعده اتسأل ايه واتقال ايه.",
+      steps: [
+        {
+          en: "Assess and record the risk directly and privately: the thoughts, the plan, the means, the date and any previous attempt, in his words.",
+          ar: "قيّم وسجّل الخطورة مباشرة وفي خصوصية: الأفكار، والخطة، والوسيلة، والتاريخ، وأي محاولة قبل كده، بكلامه."
+        },
+        {
+          en: "Ask and record who he can be with tonight, and arrange it before he leaves rather than leaving it to him.",
+          ar: "اسأل وسجّل مين يقدر يكون معاه الليلة، ورتبها قبل ما يمشي مش تسيبها له."
+        },
+        {
+          en: "Record the means that need to be removed and who is taking them, and follow the protocol for it.",
+          ar: "سجّل الوسائل اللي لازم تتشال ومين هياخدها، واتبع البروتوكول فيها."
+        },
+        {
+          en: "Report the risk to the doctor at once for the urgent referral the protocol names, and record who was told and when.",
+          ar: "بلّغ الطبيب بالخطورة فورًا للتحويل العاجل اللي البروتوكول بيسميه، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Write the safety plan with him: the signs, the people, the numbers and the places, and record what he agreed to.",
+          ar: "اكتب خطة الأمان معاه: العلامات، والناس، والأرقام، والأماكن، وسجّل اللي وافق عليه."
+        },
+        {
+          en: "Check the numbers on the plan actually work and that he has them in his phone, and record it.",
+          ar: "اتأكد إن الأرقام في الخطة بتشتغل فعلًا وإنها على تليفونه، وسجّله."
+        },
+        {
+          en: "Record the follow-up appointment before he leaves, with the date and who he will see.",
+          ar: "سجّل ميعاد المتابعة قبل ما يمشي، بالتاريخ ومين هيشوفه."
+        },
+        {
+          en: "Record the plan and the handover, and record what he was told about confidentiality and who was contacted.",
+          ar: "سجّل الخطة والتسليم، وسجّل اللي اتقاله عن السرية ومين اتصلت بيه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Not asking about the plan because it might upset him.",
+          ar: "ما تسألش عن الخطة لأنه ممكن يتضايق."
+        },
+        {
+          en: "Telling him he has so much to live for.",
+          ar: "تقول له عندك كتير تعيش عشانه."
+        },
+        {
+          en: "Sending him home with a leaflet and no appointment.",
+          ar: "تصرفه بمنشور وبدون ميعاد."
+        },
+        {
+          en: "Promising him nothing will be shared with anyone.",
+          ar: "توعد إن مفيش حاجة هتتشارك مع حد."
+        },
+        {
+          en: "Leaving the means in his flat because he promised not to use them.",
+          ar: "تسيب الوسيلة في شقته لأنه وعد إنه مش هيستخدمها."
+        }
+      ],
+      escalate: [
+        {
+          en: "A stated plan, a date, the means available or a previous attempt needs the urgent referral and someone with him, and he is not left alone.",
+          ar: "خطة معلنة، أو تاريخ، أو وسيلة متاحة، أو محاولة قبل كده، محتاج التحويل العاجل ووجود حد معاه، وما يتسابش لوحده."
+        },
+        {
+          en: "Any change in his words or behaviour during the assessment, or a sudden calm, needs immediate senior review.",
+          ar: "أي تغير في كلامه أو سلوكه أثناء التقييم، أو هدوء مفاجئ، محتاج مراجعة senior فورية."
+        },
+        {
+          en: "An attempt or an overdose needs the emergency call at once, whatever he says about it.",
+          ar: "محاولة أو جرعة زيادة محتاجة نداء الطوارئ فورًا، مهما قال عنها."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "If I tell you the truth, will you lock me up?",
+          qAr: "لو قلتلك الحقيقة هتحبسوني؟",
+          a: "No. What happens depends on the risk, and most people are seen urgently and supported at home with a plan. The only time someone stays in hospital is when the risk is too high to be safe otherwise.",
+          aAr: "لأ. اللي بيحصل بيعتمد على الخطورة، ومعظم الناس بتتشاف عاجل وبتتدعم في البيت بخطة. الحجز بيحصل بس لما الخطر يبقى عالي أوي ما ينفعش غيره."
+        },
+        {
+          q: "Will you tell my tutor?",
+          qAr: "هتقول للدكتور بتاعي؟",
+          a: "Your care team and the people who need to know to keep you safe, and I will tell you who before I do. Your tutor is not told the details.",
+          aAr: "فريق رعايتك والناس اللي محتاجين يعرفوا عشان أمانك، وهقولك مين قبل ما أقول. الدكتور بتاعك مش هيتقاله التفاصيل."
+        },
+        {
+          q: "What do I do this weekend?",
+          qAr: "أعمل ايه الويكند؟",
+          a: "You will not be alone, the things you could use are gone, and the plan has the numbers to call at any hour. If it gets worse you call, and that is what the plan is for.",
+          aAr: "مش هتكون لوحدك، والحاجات اللي ينفع تستخدمها اتشالت، والخطة فيها أرقام تتصل بيها في أي ساعة. لو ساءت بتتصل، وده اللي الخطة عشانه."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-012",
@@ -2309,7 +2723,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "وثّق الخطر والخطة والاتصالات"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 27-year-old woman in the emergency department is crying, shaking and saying she cannot go on after her partner left her today. She has drunk half a bottle of spirits. She is not injured and has not harmed herself.",
+      patientAr: "ست 27 سنة في الطوارئ بتعيط وترتجف وبتقول مش قادرة تكمل بعد ما شريكها سابها النهاردة. شربت نص إزازة مشروبات. مفيش إصابات وما أذتش نفسها.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "110/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "22/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Blood glucose",
+          labelAr: "سكر الدم",
+          value: "5.6 mmol/L"
+        },
+        {
+          label: "Alcohol",
+          labelAr: "الكحول",
+          value: "about half a bottle"
+        },
+        {
+          label: "Agitation",
+          labelAr: "الهياج",
+          value: "crying, shaking"
+        },
+        {
+          label: "Risk",
+          labelAr: "الخطورة",
+          value: "no plan stated, says cannot go on"
+        }
+      ],
+      reasoningEn: "A crisis is a state, not a diagnosis, and the principles are the same whoever the person is: reduce the danger, reduce the stimulation, establish contact and give the person something concrete to do next. Here the alcohol, the agitation and the statement that she cannot go on are assessed together, because the alcohol lowers the restraint and raises the risk, and the risk is asked about directly while she is still intoxicated. The nurse stays, speaks slowly and in short sentences, does not argue with what the partner did and does not try to solve the crisis in one conversation. The physical checks come first because a fast pulse and agitation with alcohol can be something else, and the plan for the next few hours is written and recorded rather than left as advice.",
+      reasoningAr: "الأزمة حالة مش تشخيص، والمبادئ هي نفسها مع أي شخص: قلل الخطر، وقلل المثيرات، واعمل تواصل، وادي الشخص حاجة ملموسة يعملها بعد كده. هنا الكحول والهياج وقولها إنها مش قادرة تكمل بيتقيّموا مع بعض، لأن الكحول بيقلل التحكم وبيرفع الخطر، والخطر بيتسال عنه مباشرة وهي لسه سكرانة. الممرضة بتفضل، وبتتكلم ببطء وبجمل قصيرة، وما بتجادلش في اللي شريكها عمله وما بتحاولش تحل الأزمة في كلام واحد. الفحوصات الجسدية بتيجي الأول لأن النبض السريع والهياج مع كحول ممكن يكون حاجة تانية، وخطة الساعات الجاية بتتكتب وبتتسجل مش بتتساب كنصيحة.",
+      steps: [
+        {
+          en: "Assess and record the physical state, the observations, the glucose and the amount drunk, and report them to the doctor.",
+          ar: "قيّم وسجّل الحالة الجسدية والعلامات والسكر والكمية اللي شربتها، وبلّغهم للطبيب."
+        },
+        {
+          en: "Ask the risk questions directly while she is intoxicated, and record the answers in her words.",
+          ar: "اسأل أسئلة الخطورة مباشرة وهي سكرانة، وسجّل الإجابات بكلامها."
+        },
+        {
+          en: "Stay with her, speak slowly and in short sentences, and record what settled her.",
+          ar: "افضل معاها، واتكلم ببطء وبجمل قصيرة، وسجّل اللي هدّاها."
+        },
+        {
+          en: "Reduce the stimulation: a quieter space, fewer people, and no arguments about the partner, and record what was done.",
+          ar: "قلل المثيرات: مكان أهدى، وناس أقل، وبدون جدال في الشريك، وسجّل اللي اتعمل."
+        },
+        {
+          en: "Do not try to solve the crisis in one conversation and do not give advice about the relationship, and record what was offered instead.",
+          ar: "ما تحاولش تحل الأزمة في كلام واحد وما تديش نصايح عن العلاقة، وسجّل اللي اتعرض بدله."
+        },
+        {
+          en: "Agree and record the concrete next step for the next few hours: who she is with, where she sleeps and the number she calls.",
+          ar: "اتفق وسجّل الخطوة الملموسة للساعات الجاية: مين معاها، وهتنام فين، والرقم اللي تتصل بيه."
+        },
+        {
+          en: "Record the referral for the follow-up the protocol names and the date, and record it in writing for her.",
+          ar: "سجّل التحويل للمتابعة اللي البروتوكول بيسميها والتاريخ، وسجّله مكتوب لها."
+        },
+        {
+          en: "Record the plan and hand over what was said, what she agreed to and what she refused.",
+          ar: "سجّل الخطة وسلّم اللي اتقال، واللي وافقت عليه، واللي رفضته."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her the partner was not worth it.",
+          ar: "تقولها شريكك مش مستاهل."
+        },
+        {
+          en: "Leaving her alone to cry it out.",
+          ar: "تسيبلها لوحدها تعيط."
+        },
+        {
+          en: "Not asking about suicide because she is drunk.",
+          ar: "ما تسألش عن الانتحار لأنها سكرانة."
+        },
+        {
+          en: "Giving advice about the relationship.",
+          ar: "تدي نصايح عن العلاقة."
+        },
+        {
+          en: "Discharging her with no plan for the night.",
+          ar: "تصرفها بدون خطة لليلة."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any statement of intent, or a means she can reach, needs immediate senior review and she is not left alone.",
+          ar: "أي تصريح بنية، أو وسيلة تقدر توصلها، محتاج مراجعة senior فورية وما تتسابش لوحدها."
+        },
+        {
+          en: "A falling consciousness, vomiting or a glucose below the protocol's limit needs immediate medical review.",
+          ar: "وعي بينزل، أو ترجيع، أو سكر تحت حد البروتوكول، محتاج مراجعة طبية فورية."
+        },
+        {
+          en: "A change in behaviour after the alcohol wears off, or agitation that increases, needs the doctor at once.",
+          ar: "تغير في السلوك بعد ما الكحول يخف، أو هياج بيزيد، محتاج الطبيب فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Can you make him come back?",
+          qAr: "تقدروا ترجعوه؟",
+          a: "No, and that is not what tonight is for. Tonight is about getting you through the next few hours safely, and the rest is worked through with someone later.",
+          aAr: "لأ، وده مش اللي الليلة عشانه. الليلة عشان تعدي الساعات الجاية بأمان، والباقي بيتناقش مع حد بعدين."
+        },
+        {
+          q: "Am I overreacting?",
+          qAr: "أنا ببالغ؟",
+          a: "You are in a lot of pain and you drank to cope with it, and that is worth taking seriously. It is not overreacting and you are not wasting anyone's time.",
+          aAr: "إنتي في وجع كبير وشربتي عشان تتحمليه، وده يستاهل ياخد جدية. ده مش مبالغة وإنتي مش مضيّعة وقت حد."
+        },
+        {
+          q: "What happens when I leave?",
+          qAr: "بيحصل ايه لما أمشي؟",
+          a: "You go somewhere with someone, not alone, and you have the number to call and the appointment written down. If it gets worse before then, you come back or you call.",
+          aAr: "بتروحي مكان مع حد، مش لوحدك، وعندك الرقم اللي تتصل بيه والميعاد مكتوب. لو ساءت قبل كده، ترجعي أو تتصلي."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-013",
