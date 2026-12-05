@@ -1367,7 +1367,123 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "المستقل يعني دون رؤية إجابة الأول"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 45-year-old man on lithium for bipolar disorder has had two days of vomiting and diarrhoea and has barely eaten or drunk. He arrives with a coarse tremor in both hands, unsteady walking and slurred speech. Lithium level 1.8 mmol/L, sodium 132, creatinine 140, pulse 104, blood pressure 108/66. He took his lithium as usual through all of it.",
+      patientAr: "راجل 45 سنة بياخد ليثيوم لاضطراب وجداني ثنائي القطب، عنده يومين ترجيع وإسهال وما أكلش ولا شربش تقريبًا. جه وعنده رجفة خشنة في الإيدين، مشي غير متوازن، وكلام متلخبط. مستوى الليثيوم 1.8 مللي مول/لتر، الصوديوم 132، الكرياتينين 140، النبض 104، الضغط 108/66. خد الليثيوم عادي طول المدة.",
+      vitals: [
+        {
+          label: "Lithium level",
+          labelAr: "مستوى الليثيوم",
+          value: "1.8 mmol/L"
+        },
+        {
+          label: "Sodium",
+          labelAr: "الصوديوم",
+          value: "132 mmol/L"
+        },
+        {
+          label: "Creatinine",
+          labelAr: "الكرياتينين",
+          value: "140 umol/L"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "104/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "108/66 mmHg"
+        },
+        {
+          label: "Neurological",
+          labelAr: "الجهاز العصبي",
+          value: "coarse tremor, ataxia, slurred speech"
+        }
+      ],
+      reasoningEn: "Lithium is the textbook narrow-therapeutic-index drug: the gap between the level that treats and the level that poisons is small, and the kidney handles all of it. Vomiting and diarrhoea caused volume loss, the body held on to sodium and lithium together, and the level climbed without a single extra tablet. The tremor and the unsteady walk are the drug, not the illness.",
+      reasoningAr: "الليثيوم هو المثال الكلاسيكي للدواء ضيق المدى العلاجي: الفرق بين المستوى اللي بيعالج والمستوى اللي بيسمم صغير، والكلى هي اللي بتتعامل معاه كله. الترجيع والإسهال عملوا فقد سوائل، والجسم مسك الصوديوم والليثيوم مع بعض، والمستوى طلع من غير قرص زيادة واحد. الرجفة والمشي غير المتوازن دول الدواء مش المرض.",
+      steps: [
+        {
+          en: "Take a full set of observations, check hydration and ask about urine output, then record the tremor, the gait and the speech as findings rather than as 'confused'.",
+          ar: "خد ملاحظات كاملة، قيّم الجفاف واسأل عن البول، وسجّل الرجفة والمشي والكلام كملاحظات مش \"مشوش\"."
+        },
+        {
+          en: "Hold the next lithium dose and tell the prescriber now with the level, the sodium, the creatinine and the fluid losses, because dehydration is what turned a therapeutic dose into a toxic level.",
+          ar: "وقّف جرعة الليثيوم الجاية وبلّغ الطبيب حالًا بالمستوى والصوديوم والكرياتينين وفقد السوائل، لأن الجفاف هو اللي حوّل جرعة علاجية لمستوى سام."
+        },
+        {
+          en: "Ask what fluid plan is prescribed and follow it exactly. Rapid free water without sodium can move the lithium level unpredictably, so the doctor's plan decides, not your own.",
+          ar: "اسأل عن خطة السوائل المكتوبة واتبعها بالظبط. الماية الحرة السريعة بدون صوديوم ممكن تحرّك الليثيوم بشكل غير متوقع، فخطة الطبيب هي اللي تقرر مش خطتك."
+        },
+        {
+          en: "Watch the level of consciousness, the tremor and the gait each hour and write down what changed, because the direction of travel is what decides how urgent this is.",
+          ar: "راقب مستوى الوعي والرجفة والمشي كل ساعة واكتب اللي اتغير، لأن اتجاه التغيّر هو اللي بيحدد خطورة الموضوع."
+        },
+        {
+          en: "Look for the other drugs that raise lithium - thiazide diuretics, ACE inhibitors, NSAIDs - and list every medicine he takes for the review.",
+          ar: "دوّر على الأدوية التانية اللي بترفع الليثيوم - مدرات الثيازيد، مثبطات الإنزيم المحول، مضادات الالتهاب - واكتب كل دواء بياخده للمراجعة."
+        },
+        {
+          en: "Before discharge, teach him the rule that matters: when you cannot eat or drink, or you are vomiting, the lithium plan has to be reviewed, not simply continued.",
+          ar: "قبل الخروج، علّمه القاعدة المهمة: لما ما تقدرش تاكل أو تشرب، أو عندك ترجيع، خطة الليثيوم لازم تتراجع مش تتكمل زي ما هي."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving the next dose because his psychiatric condition is stable on it, while the level is already 1.8.",
+          ar: "تدي الجرعة الجاية لأن حالته النفسية مستقرة عليه، والمستوى بقى 1.8."
+        },
+        {
+          en: "Treating the vomiting with an antiemetic and sending him home without a lithium level.",
+          ar: "تعالج الترجيع بمضاد قيء وتمشيه من غير مستوى ليثيوم."
+        },
+        {
+          en: "Charting 'tremor, ? anxiety' and missing the ataxia and the slurred speech that make this toxicity.",
+          ar: "تكتب \"رجفة، ممكن قلق\" وتفوّت عدم التوازن والكلام المتلخبط اللي بيعملوا التسمم ده."
+        },
+        {
+          en: "Giving a large volume of plain water fast to flush it out, without a prescribed plan.",
+          ar: "تدي كمية كبيرة ماية سريعة تغسله من غير خطة مكتوبة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A level above 2.0 mmol/L, a seizure, reduced consciousness or an irregular pulse needs urgent medical review and probably hospital treatment with monitoring.",
+          ar: "مستوى فوق 2.0، أو تشنج، أو وعي أقل، أو نبض غير منتظم محتاج مراجعة طبية عاجلة وعلى الأغلب علاج في المستشفى بمراقبة."
+        },
+        {
+          en: "Worsening ataxia, vomiting he cannot keep fluids down with, or a creatinine that keeps climbing are the same message and should not wait for the next round.",
+          ar: "عدم توازن بيسوء، أو ترجيع مش قادر يحتفظ بالسوائل معاه، أو كرياتينين بيفضل يزيد، كلهم نفس الرسالة وما يستنوش الجولة الجاية."
+        },
+        {
+          en: "A temperature with the dehydration picture needs the doctor the same hour, because infection plus dehydration is how lithium toxicity becomes severe.",
+          ar: "حرارة مع صورة الجفاف محتاجة الطبيب في نفس الساعة، لأن العدوى مع الجفاف هي الطريق اللي تسمم الليثيوم بيبقى بيه شديد."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What does narrow therapeutic index mean in practice?",
+          qAr: "يعني ايه مدى علاجي ضيق في الواقع؟",
+          a: "That the useful dose and the harmful dose are close together, so small changes in the body - dehydration, a new drug, a kidney change - can move a patient from treated to toxic.",
+          aAr: "إن الجرعة المفيدة والجرعة الضارة قريبين من بعض، فتغييرات صغيرة في الجسم - جفاف، دواء جديد، تغيّر في الكلى - ممكن تنقل المريض من معالَج لسام."
+        },
+        {
+          q: "How did vomiting raise his lithium level without an extra dose?",
+          qAr: "إزاي الترجيع رفع الليثيوم من غير جرعة زيادة؟",
+          a: "Volume loss makes the kidney reabsorb sodium and lithium together to hold on to water, so the same dose concentrates in the blood.",
+          aAr: "فقد السوائل بيخلي الكلى تعيد امتصاص الصوديوم والليثيوم مع بعض عشان تحتفظ بماية، فنفس الجرعة بتتركز في الدم."
+        },
+        {
+          q: "Why does the fluid plan need to come from the doctor?",
+          qAr: "ليه خطة السوائل لازم تيجي من الطبيب؟",
+          a: "Correcting dehydration too fast or with the wrong fluid shifts lithium unpredictably and can also drop the sodium, so the rate and the fluid are a prescription, not a guess.",
+          aAr: "تصحيح الجفاف بسرعة أو بسائل غلط بيحرّك الليثيوم بشكل غير متوقع وممكن ينزّل الصوديوم كمان، فالسرعة ونوع السائل وصفة مش تخمين."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-008",
@@ -1467,7 +1583,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "أوقف إن كان غير آمن بوضوح وأبلغ ووثّق"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 78-year-old woman has been on warfarin for years with a stable INR around 2.5. Ten days ago she was started on co-trimoxazole for a urine infection. Today she has bruising on both forearms, blood in her urine and gums that bleed when she brushes her teeth. Her INR is 8.5 and her haemoglobin has dropped from 118 to 96.",
+      patientAr: "سيدة 78 سنة بتاخد وارفارين من سنين والـ INR مستقر حوالي 2.5. من عشرة أيام بدأ لها كوتريموكسازول لالتهاب بول. النهاردة عندها كدمات في الساعدين، ودم في البول، ولثة بتنزف وقت التفريش. الـ INR 8.5، والهيموجلوبين نزل من 118 لـ 96.",
+      vitals: [
+        {
+          label: "INR",
+          labelAr: "زمن البروثرومبين",
+          value: "8.5 (usual 2.5)"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "96 g/L (was 118)"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "118/70 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "92/min"
+        },
+        {
+          label: "Bleeding",
+          labelAr: "النزيف",
+          value: "bruising, haematuria, gum bleeding"
+        }
+      ],
+      reasoningEn: "Two drugs have combined badly. Co-trimoxazole slows the liver enzyme that clears warfarin and also displaces it from protein, so the same warfarin dose now produces a much stronger effect. The bleeding is not a surprise: the bruising, the blood in the urine and the falling haemoglobin say the INR of 8.5 has already produced harm, which makes this an urgent medical problem rather than a number to correct on paper.",
+      reasoningAr: "دواءين اتحادوا بشكل وحش. الكوتريموكسازول بيبطّئ إنزيم الكبد اللي بيتخلص من الوارفارين وبيزحزحه من البروتين كمان، فنفس جرعة الوارفارين بقت بتعمل تأثير أقوى بكتير. النزيف مش مفاجأة: الكدمات والدم في البول ونزول الهيموجلوبين بيقولوا إن INR 8.5 عمل ضرر بالفعل، وده بيخليها مشكلة طبية عاجلة مش رقم يتصلح على الورق.",
+      steps: [
+        {
+          en: "Assess for bleeding properly: look at the skin, the mouth, the urine, the stool and the cannula sites, ask about headache and any fall, and check the blood pressure and pulse for signs of volume loss.",
+          ar: "قيّم النزيف صح: بص على الجلد والفم والبول والبراز وأماكن الكانيولا، اسأل عن صداع وأي وقعة، وقيس الضغط والنبض لعلامات فقد السائل."
+        },
+        {
+          en: "Report to the doctor now with the INR, the haemoglobin drop and every site of bleeding, and ask for the plan on holding warfarin and on vitamin K.",
+          ar: "بلّغ الطبيب حالًا بالـ INR ونزول الهيموجلوبين وكل مكان بينزف، واسأل عن خطة إيقاف الوارفارين وفيتامين ك."
+        },
+        {
+          en: "Hold the next warfarin dose and any other anticoagulant or anti-inflammatory while you wait, and say clearly what you held and when.",
+          ar: "وقّف جرعة الوارفارين الجاية وأي مضاد تخثر أو مضاد التهاب تاني وانت مستني، وقول بوضوح وقفت ايه وامتى."
+        },
+        {
+          en: "Look at the whole list for the other contributors: a new NSAID, aspirin, an antibiotic, alcohol, or a change in how regularly she takes it.",
+          ar: "بص على القائمة كلها على المساهمين التانيين: مضاد التهاب جديد، أسبرين، مضاد حيوي، كحول، أو تغيّر في انتظام أخذها."
+        },
+        {
+          en: "Watch for bleeding you cannot see: a falling blood pressure, a rising pulse, new confusion, or abdominal pain can be a bleed into the gut or the head.",
+          ar: "راقب نزيف مش باين: ضغط بينزل، نبض بيزيد، لخبطة جديدة، أو وجع بطن ممكن يكون نزيف في الأمعاء أو الراس."
+        },
+        {
+          en: "Document the interaction by name in the notes and on the handover, and flag it for the medication review, because the next antibiotic can do the same thing.",
+          ar: "سجّل التفاعل باسمه في الملف والتسليم، وعلّمه لمراجعة الأدوية، لأن المضاد الحيوي اللي بعده ممكن يعمل نفس الحاجة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Charting the INR and waiting for the routine ward round while the urine is bloody and the haemoglobin is falling.",
+          ar: "تسجّل الـ INR وتستنى الجولة الروتينية والبول فيه دم والهيموجلوبين بينزل."
+        },
+        {
+          en: "Giving the evening warfarin because it is prescribed and the INR is always a bit up and down.",
+          ar: "تدي وارفارين بالليل لأنه مكتوب والـ INR دايمًا بيطلع وينزل شوية."
+        },
+        {
+          en: "Giving an NSAID for the bruising pain, adding a second bleeding risk to the first.",
+          ar: "تدي مضاد التهاب لوجع الكدمات، فتضيف خطر نزيف تاني للأول."
+        },
+        {
+          en: "Missing the antibiotic in the history because it was started by a different team.",
+          ar: "تفوّت المضاد الحيوي في التاريخ لأنه بدأ من فريق تاني."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any bleeding that does not stop, vomiting blood, black stools, a severe headache or a fall with head injury needs emergency assessment now.",
+          ar: "أي نزيف مش بيقف، أو ترجيع دم، أو براز أسود، أو صداع شديد، أو وقعة على الراس محتاجة تقييم طارئ حالًا."
+        },
+        {
+          en: "A systolic pressure below 100, a pulse climbing, or new confusion with this INR suggests significant bleeding and overrides the routine plan.",
+          ar: "ضغط انقباضي أقل من 100، أو نبض بيزيد، أو لخبطة جديدة مع الـ INR ده بيقول نزيف معتبر وبيسبق الخطة الروتينية."
+        },
+        {
+          en: "A haemoglobin that keeps falling on repeat testing means the bleeding is ongoing and needs the senior team the same hour.",
+          ar: "هيموجلوبين بيفضل ينزل في تحليل متكرر معناه النزيف مستمر ومحتاج الفريق الكبير في نفس الساعة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "How does an antibiotic push a stable warfarin patient into bleeding?",
+          qAr: "إزاي مضاد حيوي بيدفع مريض وارفارين مستقر للنزيف؟",
+          a: "It interferes with how warfarin is broken down and how much of it is free in the blood, so the same dose acts much more strongly. The INR rises and bleeding follows.",
+          aAr: "بيتدخل في تكسير الوارفارين وفي كمية الحر منه في الدم، فنفس الجرعة بتشتغل أقوى بكتير. الـ INR بيطلع والنزيف بيجي بعده."
+        },
+        {
+          q: "Why is the falling haemoglobin as important as the INR?",
+          qAr: "ليه نزول الهيموجلوبين مهم زي الـ INR؟",
+          a: "The INR says the blood is slow to clot; the haemoglobin says bleeding has already happened. The second is the harm, and it changes the urgency.",
+          aAr: "الـ INR بيقول الدم بيتجلط ببطء؛ والهيموجلوبين بيقول فيه نزيف حصل بالفعل. التاني هو الضرر، وهو اللي بيغيّر درجة العجلة."
+        },
+        {
+          q: "What belongs in the handover about this?",
+          qAr: "ايه اللي لازم يكون في التسليم عن الحالة دي؟",
+          a: "The drug that caused it, the INR, the bleeding sites, what was held and when, and the plan for vitamin K and repeat bloods - so the next shift does not restart the warfarin by habit.",
+          aAr: "الدواء اللي عملها، والـ INR، وأماكن النزيف، واللي اتوقف وامتى، وخطة فيتامين ك والتحاليل المتكررة - عشان الشيفت اللي بعده ما يبدأش الوارفارين بالعادة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-009",
@@ -1567,7 +1794,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "عدم التحسن في ٤٨ إلى ٧٢ ساعة يُبلَّغ"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 55-year-old woman with a chest infection has been prescribed amoxicillin. As you check her record before the first dose you see that her allergy entry says penicillin, with the note 'swollen lips and could not breathe, in 2019'. The prescription was written by the covering doctor who has just gone off shift. She is sitting up, talking, saturation 94 percent, temperature 38.4.",
+      patientAr: "سيدة 55 سنة عندها عدوى صدر ومكتوب لها أموكسيسيلين. وانت بتراجع ملفها قبل أول جرعة لقيت الحساسية مكتوبة: بنسلين، ومكتوب \"ورم في الشفايف ومش قادر تتنفس، سنة 2019\". الوصفة كاتبها دكتور التغطية اللي خلص شيفته دلوقتي. قاعدة وبتتكلم، التشبع 94%، والحرارة 38.4.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "38.4 C"
+        },
+        {
+          label: "SpO2",
+          labelAr: "التشبع",
+          value: "94%"
+        },
+        {
+          label: "Allergy record",
+          labelAr: "سجل الحساسية",
+          value: "penicillin, swollen lips and breathlessness (2019)"
+        },
+        {
+          label: "Prescriber",
+          labelAr: "الكاتب",
+          value: "covering doctor, now off shift"
+        },
+        {
+          label: "Airway",
+          labelAr: "المجرى الهوائي",
+          value: "no swelling now / مفيش ورم دلوقتي"
+        }
+      ],
+      reasoningEn: "The record is not vague: swollen lips and difficulty breathing is anaphylaxis, and that is a hard stop on penicillins, not a note to weigh up. Amoxicillin is a penicillin. The fact that the prescription exists does not make it safe, and the fact that the doctor has gone off shift does not make it your job to give it anyway.",
+      reasoningAr: "السجل مش مبهم: ورم في الشفايف وصعوبة تنفس ده تحسس تأقي، وده وقف تام على عائلة البنسلين مش ملاحظة توزن. الأموكسيسيلين بنسلين. وجود الوصفة مش بيخليها آمنة، ومشي الدكتور مش بيخلي من شغلك إنك تديها برضه.",
+      steps: [
+        {
+          en: "Withhold the dose. Do not prepare it and do not give it, whatever the prescription says.",
+          ar: "وقّف الجرعة. ما تحضّرهاش وما تدهاش، مهما كان المكتوب في الأمر."
+        },
+        {
+          en: "Report it to the prescriber on duty straight away: the documented anaphylaxis, the drug prescribed, and that the dose is being withheld.",
+          ar: "بلّغ الطبيب المناوب فورًا: التحسس التأقي المسجل، والدواء المكتوب، وإن الجرعة موقوفة."
+        },
+        {
+          en: "Ask for an alternative antibiotic that is not a penicillin, and check the choice against her other allergies and her renal function with the pharmacist.",
+          ar: "اطلب مضاد حيوي بديل مش من عائلة البنسلين، وراجع الاختيار مع الصيدلي مقابل باقي الحساسيات ووظائف الكلى."
+        },
+        {
+          en: "Make the allergy impossible to miss: the record, the drug chart, a wristband if your unit uses one, and tell her to say it at every new prescription.",
+          ar: "خلّي الحساسية مستحيل تتفوّت: الملف، وكارت الأدوية، وسوار لو وحدتك بتستخدمه، وقولها تقولها مع كل وصفة جديدة."
+        },
+        {
+          en: "Keep her under closer observation for the next hour anyway, because a reaction to a first dose is the classic timing and she is already unwell with an infection.",
+          ar: "خلّيها تحت مراقبة أقرب للساعة الجاية برضه، لأن التفاعل على أول جرعة هو التوقيت الكلاسيكي وهي أصلًا تعبانة بعدوى."
+        },
+        {
+          en: "Record the near miss: what was prescribed, who prescribed it, that you withheld it, who you told, and what was given instead.",
+          ar: "سجّل الخطأ اللي كان هيحصل: اتعمل ايه، ومين كتبه، وإنك وقفته، ومين بلّغته، واتعطى ايه بدله."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving it because the prescription was written by a doctor and questioning it feels like overstepping.",
+          ar: "تديها لأن الوصفة مكتوبة من دكتور والاعتراض عليها يبان تجاوز."
+        },
+        {
+          en: "Deciding the 2019 reaction was probably a rash without any evidence for that.",
+          ar: "تقرر إن تفاعل 2019 غالبًا كان طفح من غير أي دليل."
+        },
+        {
+          en: "Giving the first dose and watching for a reaction instead of preventing it, when the record already documents anaphylaxis.",
+          ar: "تدي أول جرعة وتراقب التفاعل بدل ما تمنعه، والسجل أصلًا موثّق فيه تحسس تأقي."
+        },
+        {
+          en: "Recording the allergy verbally to a colleague and leaving the chart unchanged.",
+          ar: "تقول الحساسية لزميل بالكلام وتسيب الكارت زي ما هو."
+        }
+      ],
+      escalate: [
+        {
+          en: "Swelling of the lips or tongue, a hoarse voice, wheeze, or difficulty breathing at any point is anaphylaxis: stop, call for help, and give intramuscular adrenaline as your protocol directs - the adult dose is 500 micrograms of 1 in 1000 into the outer thigh, repeated after 5 minutes if there is no improvement.",
+          ar: "ورم في الشفايف أو اللسان، أو صوت مبحوح، أو صفير، أو صعوبة تنفس في أي لحظة ده تحسس تأقي: وقف، اطلب مساعدة، وادي أدرينالين عضلي حسب البروتوكول - جرعة البالغ 500 ميكروجرام من 1 إلى 1000 في الفخذ الخارجي، وتتكرر بعد 5 دقايق لو مفيش تحسن."
+        },
+        {
+          en: "A fall in blood pressure, dizziness on sitting up, or a sense of impending doom with any of the above means the reaction is progressing and needs the emergency team now.",
+          ar: "ضغط بينزل، أو دوخة عند القعود، أو إحساس بقرب الهلاك مع أي من اللي فوق معناه التفاعل بيتقدم ومحتاج فريق الطوارئ حالًا."
+        },
+        {
+          en: "A delayed widespread rash with fever and blistering days after a dose is a different, serious reaction and needs the doctor, not an antihistamine.",
+          ar: "طفح منتشر متأخر مع حرارة وفقاعات بعد الجرعة بأيام ده تفاعل مختلف وخطير ومحتاج الطبيب مش مضاد هيستامين."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does a documented anaphylaxis stop this prescription?",
+          qAr: "ليه تحسس تأقي مسجل بيوقف الوصفة دي؟",
+          a: "Anaphylaxis is a life-threatening reaction, and amoxicillin is a penicillin. Re-exposure risks the same or worse, so the record overrides the prescription until it is changed.",
+          aAr: "التحسس التأقي تفاعل مهدد للحياة، والأموكسيسيلين بنسلين. التعرض التاني فيه نفس الخطر أو أكبر، فالسجل بيسبق الوصفة لحد ما تتغير."
+        },
+        {
+          q: "What makes this a near miss worth recording even though nothing happened?",
+          qAr: "ايه اللي بيخليها خطأ يستاهل التسجيل وهو مفيش حاجة حصلت؟",
+          a: "Because the prescription exists and the next nurse may not read the same line. The record is what stops the same error reaching the patient tomorrow.",
+          aAr: "لأن الوصفة موجودة والممرضة اللي بعدها ممكن ما تقراش نفس السطر. التسجيل هو اللي بيمنع نفس الخطأ يوصل للمريضة بكرة."
+        },
+        {
+          q: "Why check with the pharmacist as well as the prescriber?",
+          qAr: "ليه تراجع الصيدلي كمان مش الطبيب بس؟",
+          a: "The alternative has to suit her allergies, her kidneys and the organism being treated, and the pharmacist is the person who checks those together.",
+          aAr: "البديل لازم يناسب حساسياتها وكليتها والميكروب المستهدف، والصيدلي هو اللي بيراجعهم مع بعض."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-010",
