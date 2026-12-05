@@ -518,3 +518,54 @@ export function applyDecisions(
   }
   return record;
 }
+
+export interface ReviseInput {
+  actor: string;
+  at: string;
+  note: string;
+}
+
+/**
+ * Start a new version of published or approved content. The version that is
+ * being replaced is frozen into the history first, the record returns to draft
+ * with the approvals cleared, and the new version number is the old one plus
+ * one. Editing approved content without this is exactly what the audit trail
+ * forbids, so the screen offers no other path.
+ */
+export function reviseContent(content: AuthorableContent, input: ReviseInput): { ok: boolean; content?: AuthorableContent; error?: string } {
+  if (!input.note.trim()) return { ok: false, error: 'A new version needs a note saying what is changing.' };
+  if (!input.actor.trim()) return { ok: false, error: 'A new version needs a named author.' };
+  const nextVersion = nextVersionNumber(content.record.version);
+  const frozen: ContentVersion[] = content.versions.some((v) => v.version === content.record.version)
+    ? content.versions
+    : [
+        ...content.versions,
+        {
+          version: content.record.version,
+          at: input.at,
+          actor: input.actor,
+          stage: content.record.stage,
+          fields: { ...content.fields },
+          note: `Frozen when ${nextVersion} was started: ${input.note}`,
+        },
+      ];
+  return {
+    ok: true,
+    content: {
+      ...content,
+      record: {
+        ...content.record,
+        version: nextVersion,
+        stage: 'draft',
+        clinicalReviewer: undefined,
+        clinicalReviewDate: undefined,
+        safetyReviewer: undefined,
+        safetyReviewDate: undefined,
+        approvedBy: undefined,
+        approvedAt: undefined,
+        approvedByCredentials: undefined,
+      },
+      versions: frozen,
+    },
+  };
+}

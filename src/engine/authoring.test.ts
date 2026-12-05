@@ -5,6 +5,7 @@ import {
   errorCount,
   nextVersionNumber,
   publishBlocker,
+  reviseContent,
   rollback,
   validateContent,
   type AuthorableContent,
@@ -277,5 +278,36 @@ describe('versions and rollback', () => {
 
   it('refuses to roll back to the current version', () => {
     expect(rollback(published, { toVersion: '1.1', actor: 'Editor', at: '2026-12-05', reason: 'x' }).ok).toBe(false);
+  });
+});
+
+describe('revising published content', () => {
+  const published: AuthorableContent = question(
+    {},
+    {
+      record: record({ stage: 'published', version: '1.0', approvedBy: 'A', approvedByCredentials: 'RN', approvedAt: '2026-11-01' }),
+      versions: [],
+    },
+  );
+
+  it('freezes the published version and starts a draft one number up', () => {
+    const result = reviseContent(published, { actor: 'Author', at: '2026-12-05', note: 'Points were wrong' });
+    expect(result.ok).toBe(true);
+    expect(result.content?.record.version).toBe('1.1');
+    expect(result.content?.record.stage).toBe('draft');
+    expect(result.content?.record.approvedBy).toBeUndefined();
+    expect(result.content?.versions.map((v) => v.version)).toEqual(['1.0']);
+  });
+
+  it('refuses a revision with no note', () => {
+    expect(reviseContent(published, { actor: 'Author', at: '2026-12-05', note: '  ' }).ok).toBe(false);
+  });
+
+  it('lets a published 1.0 be rolled back after 1.1 exists', () => {
+    const revised = reviseContent(published, { actor: 'Author', at: '2026-12-05', note: 'Points were wrong' });
+    const back = rollback(revised.content!, { toVersion: '1.0', actor: 'Editor', at: '2026-12-06', reason: 'Revision was wrong' });
+    expect(back.ok).toBe(true);
+    expect(back.content?.record.version).toBe('1.2');
+    expect(back.content?.record.stage).toBe('draft');
   });
 });

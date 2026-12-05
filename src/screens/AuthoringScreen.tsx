@@ -31,6 +31,7 @@ import {
   errorCount,
   nextVersionNumber,
   publishBlocker,
+  reviseContent,
   rollback,
   stageTrail,
   validateContent,
@@ -279,6 +280,23 @@ export default function AuthoringScreen({ navigation }: Props) {
     setMessage(`Restored ${rollbackTo} as version ${restored.record.version}, back in draft. The approval is gone.`);
   };
 
+  const revise = async () => {
+    if (!current) return;
+    const result = reviseContent(current, {
+      actor: session?.displayName ?? 'Author',
+      at: new Date().toISOString().slice(0, 10),
+      note: note.trim(),
+    });
+    if (!result.ok || !result.content) {
+      setMessage(result.error ?? 'The revision was refused.');
+      return;
+    }
+    const revised = result.content;
+    await persist(items.map((item) => (item.id === revised.id ? revised : item)));
+    setNote('');
+    setMessage(`Started version ${revised.record.version} in draft. Version ${current.record.version} is frozen in the history.`);
+  };
+
   const create = (kind: AuthorableKind) => {
     const item = newItem(kind, `Untitled ${KIND_LABELS[kind].toLowerCase()}`);
     void persist([...items, item]);
@@ -423,6 +441,9 @@ export default function AuthoringScreen({ navigation }: Props) {
             )}
             <Pressable style={[styles.button, styles.buttonGhost]} onPress={() => void publish()}>
               <Text style={styles.buttonText}>Publish (checks the gate)</Text>
+            </Pressable>
+            <Pressable style={[styles.button, styles.buttonGhost]} onPress={() => void revise()}>
+              <Text style={styles.buttonText}>Start a new version (freezes this one)</Text>
             </Pressable>
             {message ? <Text style={styles.message}>{message}</Text> : null}
           </View>
