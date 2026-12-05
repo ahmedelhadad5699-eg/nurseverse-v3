@@ -22,6 +22,7 @@ import type { QuizOptionState } from '../components/QuizOption';
 import ScreenShell from '../components/ScreenShell';
 import SectionHeader from '../components/SectionHeader';
 import { ALL_QUIZ_SETS } from '../data/catalog';
+import { indexedByQuestionId } from '../engine/appIndex';
 import type { QuizQuestion } from '../data/types';
 import { dayString } from '../agents/studyCoach';
 import { buildReviewQueue, reviewStats } from '../agents/reviewQueue';
@@ -187,6 +188,19 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
             {current.question.explanationAr ? (
               <Text style={styles.explanationAr}>{current.question.explanationAr}</Text>
             ) : null}
+            {(() => {
+              const src = indexedByQuestionId(current.question.id);
+              if (!src?.sourceQuote) return null;
+              return (
+                <View style={{ marginTop: 10, borderLeftWidth: 3, borderLeftColor: COLORS.cyan, paddingLeft: 10 }}>
+                  <Text style={{ color: COLORS.cyan, fontSize: 11, fontWeight: '800' }}>
+                    {`FROM THE LESSON${src.sectionTitle ? ` — ${src.sectionTitle.toUpperCase()}` : ''}`}
+                  </Text>
+                  <Text style={{ color: COLORS.text, fontSize: 13.5, lineHeight: 20, marginTop: 4 }}>{`"${src.sourceQuote}"`}</Text>
+                  <Text style={{ color: COLORS.muted, fontSize: 11, marginTop: 4 }}>Auto-matched to the lesson text · pending clinician review</Text>
+                </View>
+              );
+            })()}
           </View>
         ) : null}
         <TouchableOpacity

@@ -19,6 +19,7 @@ import {
   orderQuestions,
   recommendLessonForSet,
 } from '../agents/adaptiveQuiz';
+import { indexedByQuestionId } from '../engine/appIndex';
 
 type QuizRunnerScreenProps = {
   navigation?: NativeStackScreenProps<RootStackParamList, 'QuizRunner'>['navigation'];
@@ -246,6 +247,19 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
             </View>
             <Text style={{ color: UI.text, fontSize: 14.5, lineHeight: 22, marginTop: 8 }}>{question.explanation}</Text>
             <Text style={styles.explanationAr}>{question.explanationAr}</Text>
+            {(() => {
+              const src = indexedByQuestionId(question.id);
+              if (!src?.sourceQuote) return null;
+              return (
+                <View style={{ marginTop: 10, borderLeftWidth: 3, borderLeftColor: UI.cyan, paddingLeft: 10 }}>
+                  <Text style={{ color: UI.cyan, fontSize: 11, fontWeight: '800' }}>
+                    {`FROM THE LESSON${src.sectionTitle ? ` — ${src.sectionTitle.toUpperCase()}` : ''}`}
+                  </Text>
+                  <Text style={{ color: UI.text, fontSize: 13.5, lineHeight: 20, marginTop: 4 }}>{`"${src.sourceQuote}"`}</Text>
+                  <Text style={{ color: UI.muted, fontSize: 11, marginTop: 4 }}>Auto-matched to the lesson text · pending clinician review</Text>
+                </View>
+              );
+            })()}
             {question.optionsAr ? (
               <Text style={styles.optionsAr}>
                 {question.optionsAr.map((opt, i) => `${LETTERS[i] ?? i + 1}. ${opt}`).join('\n')}
