@@ -11,6 +11,7 @@
 //   2. No invented clinical fact: the system prompt forbids going beyond the
 //      passages, and the extractive fallback cannot go beyond them by design.
 
+import { agentById, routeAgent } from './agents';
 import { availableProviders } from './providers';
 import { searchContent } from './retrieval';
 import type { AiAnswer, AiMessage, AiRequestOptions, ContentCitation } from './types';
@@ -52,10 +53,13 @@ export async function askTutor(
   question: string,
   opts: AiRequestOptions = {},
 ): Promise<AiAnswer> {
-  const citations = await searchContent(question, opts.topK ?? 5);
+  // One experience, many specialists: the profile changes the instructions and
+  // how much context is retrieved, never the grounding rules.
+  const agent = agentById(opts.agentId as never);
+  const citations = await searchContent(question, opts.topK ?? agent.topK);
 
   const messages: AiMessage[] = [
-    { role: 'system', content: TUTOR_SYSTEM_PROMPT },
+    { role: 'system', content: `${TUTOR_SYSTEM_PROMPT} ${agent.instructions}` },
     {
       role: 'user',
       content: `CONTEXT:\n${contextBlock(citations)}\n\nQUESTION: ${question}`,
@@ -69,6 +73,8 @@ export async function askTutor(
         text: result.text,
         provider: provider.id,
         model: result.model,
+        agentId: agent.id,
+        routed: opts.agentId === undefined,
         citations,
         fellBack: false,
       };
@@ -78,6 +84,8 @@ export async function askTutor(
   return {
     text: extractiveAnswer(question, citations),
     provider: 'none',
+    agentId: agent.id,
+    routed: opts.agentId === undefined,
     citations,
     fellBack: true,
   };

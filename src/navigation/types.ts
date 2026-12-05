@@ -57,6 +57,10 @@ export type RootStackParamList = {
   Exam: { mode?: 'learning' | 'practice' | 'timed' | 'specialty' | 'comprehensive' } | undefined;
   /** Competency profile dashboard (evidence-based progress). */
   Competency: undefined;
+  /** AI tutor: grounded answers from platform content, routed to a specialist. */
+  Tutor: { agentId?: string } | undefined;
+  /** Virtual patient: interactive case with a live patient state and debrief. */
+  VirtualPatient: { scenarioId?: string } | undefined;
   /** Doctor channels built from real tracks, levels and quizzes. */
   DoctorChannels: undefined;
   /** Groups, events and top contributors from real forum data. */

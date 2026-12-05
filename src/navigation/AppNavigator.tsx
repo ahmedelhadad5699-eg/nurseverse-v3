@@ -55,6 +55,8 @@ import LibraryScreen from '../screens/LibraryScreen';
 import OwnerScreen from '../screens/OwnerScreen';
 import ExamScreen from '../screens/ExamScreen';
 import CompetencyScreen from '../screens/CompetencyScreen';
+import TutorScreen from '../screens/TutorScreen';
+import VirtualPatientScreen from '../screens/VirtualPatientScreen';
 
 // react-native-screens safe defaults (native-stack enables screens
 // itself, but calling this explicitly is harmless on all platforms).
@@ -149,6 +151,10 @@ function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): Re
       return ExamScreen;
     case 'Competency':
       return CompetencyScreen;
+    case 'Tutor':
+      return TutorScreen;
+    case 'VirtualPatient':
+      return VirtualPatientScreen;
     default:
       return HomeScreen;
   }
@@ -243,6 +249,16 @@ export default function AppNavigator({ initialRouteName = 'Main' }: AppNavigator
         <Stack.Screen
           name="Competency"
           component={resolveScreen('Competency')}
+          options={{ headerShown: false }}
+        />
+        <Stack.Screen
+          name="Tutor"
+          component={resolveScreen('Tutor')}
+          options={{ headerShown: false }}
+        />
+        <Stack.Screen
+          name="VirtualPatient"
+          component={resolveScreen('VirtualPatient')}
           options={{ headerShown: false }}
         />
         <Stack.Screen

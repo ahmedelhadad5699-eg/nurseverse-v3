@@ -50,6 +50,8 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
     { id: 'study-plan', title: 'Study Plan', sub: 'This week’s tasks, goals and schedule', onPress: () => navigation?.navigate('StudyPlan') },
     { id: 'clinical-cases', title: 'Clinical Cases', sub: 'Real patients, real decisions', onPress: () => navigation?.navigate('ClinicalCases') },
     { id: 'simulation-lab', title: 'Simulation Lab', sub: 'Hands-on practice scenarios', onPress: () => navigation?.navigate('SimulationLab') },
+    { id: 'tutor', title: 'AI tutor', sub: 'Ask about any topic — answers come only from NurseVerse content', onPress: () => navigation?.navigate('Tutor') },
+    { id: 'virtual-patient', title: 'Virtual patient', sub: 'Work a live case: the patient changes as you act', onPress: () => navigation?.navigate('VirtualPatient') },
     { id: 'exam', title: 'Exam centre', sub: 'Learning, practice, timed, specialty and comprehensive runs', onPress: () => navigation?.navigate('Exam') },
     { id: 'competency', title: 'Competency profile', sub: 'Evidence-based mastery for the eight core competencies', onPress: () => navigation?.navigate('Competency') },
     { id: 'review', title: 'Smart Review', sub: 'Missed questions, rescheduled until they stick', onPress: () => navigation?.navigate('Review') },
@@ -75,7 +77,7 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
     challenges: 'trophy', dka: 'water', flashcards: 'albums', tools: 'calculator', store: 'bag', forum: 'chatbubbles',
     specialties: 'git-branch', doctors: 'videocam', community: 'people', messages: 'mail', notifications: 'notifications',
     profile: 'person', settings: 'settings', owner: 'shield-checkmark', about: 'information-circle',
-    exam: 'timer', competency: 'stats-chart',
+    exam: 'timer', competency: 'stats-chart', tutor: 'sparkles', 'virtual-patient': 'pulse',
   };
   return (
     <PageShell title="More" subtitle="Everything else in NurseVerse — library, tools, channels and settings." navigation={navigation} current="More">

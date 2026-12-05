@@ -1,6 +1,7 @@
 import { askTutor, extractiveAnswer, TUTOR_SYSTEM_PROMPT } from './tutor';
 import { ALL_LESSONS, ALL_QUIZ_SETS } from '../data/catalog';
 import { registerLevel, resetContentCache } from '../content/repository';
+import { AGENTS, agentById, routeAgent } from './agents';
 import { buildIndex, resetIndex, searchContent, tokenize } from './retrieval';
 import { configuredProviders, isAiConfigured } from './config';
 import { availableProviders } from './providers';
@@ -69,5 +70,45 @@ describe('AI engine — tutor', () => {
   it('keeps the grounding rules in the system prompt', () => {
     expect(TUTOR_SYSTEM_PROMPT).toMatch(/ONLY from the CONTEXT/);
     expect(TUTOR_SYSTEM_PROMPT).toMatch(/Never invent/);
+  });
+});
+
+describe('AI engine — specialist agents', () => {
+  beforeEach(() => {
+    resetIndex();
+    resetContentCache();
+    registerLevel(0, { lessons: ALL_LESSONS, quizzes: ALL_QUIZ_SETS });
+    for (let level = 1; level <= 18; level += 1) {
+      registerLevel(level, { lessons: [], quizzes: [] });
+    }
+  });
+
+  it('ships one profile per specialist role with unique ids', () => {
+    const ids = AGENTS.map((agent) => agent.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    expect(ids).toContain('pharmacology');
+    expect(ids).toContain('safety');
+  });
+
+  it('routes a question to the right specialist', () => {
+    expect(routeAgent('What dose of insulin should I give?')).toBe('pharmacology');
+    expect(routeAgent('Walk me through the catheterisation procedure')).toBe('skills');
+    expect(routeAgent('How do I answer this NCLEX question?')).toBe('exam');
+    expect(routeAgent('Explain the physiology of the nephron')).toBe('anatomy');
+    expect(routeAgent('What is a cell?')).toBe('tutor');
+  });
+
+  it('keeps the pharmacology guardrails in the system prompt', async () => {
+    const answer = await askTutor('What dose of insulin is safe?', { agentId: 'pharmacology' });
+    expect(answer.agentId).toBe('pharmacology');
+    expect(answer.routed).toBe(false);
+    expect(answer.fellBack).toBe(true);
+    expect(agentById('pharmacology').instructions).toMatch(/never calculate a dose/i);
+  });
+
+  it('marks an auto-routed answer as routed', async () => {
+    const answer = await askTutor('What is the first-line management of status epilepticus?');
+    expect(answer.routed).toBe(true);
+    expect(answer.agentId).toBeDefined();
   });
 });

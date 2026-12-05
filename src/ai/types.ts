@@ -27,14 +27,20 @@ export type AiAnswer = {
   text: string;
   provider: string;
   model?: string;
+  /** Specialist profile that shaped the answer. */
+  agentId?: string;
+  /** True when the profile was routed from the question, not chosen by the learner. */
+  routed?: boolean;
   citations: ContentCitation[];
   /** True when no model was called: quota, offline or no configuration. */
   fellBack: boolean;
 };
 
 export type AiRequestOptions = {
-  /** Maximum passages to ground the answer in. Default 5. */
+  /** Maximum passages to ground the answer in. Defaults to the agent's own. */
   topK?: number;
+  /** Specialist profile chosen by the learner; omitted means auto-route. */
+  agentId?: string;
   /** Hard cap on answer tokens, passed to providers that support it. */
   maxTokens?: number;
   temperature?: number;
