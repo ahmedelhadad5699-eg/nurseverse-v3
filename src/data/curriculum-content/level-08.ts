@@ -6779,7 +6779,150 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "تصريف السائل أو رفع القحف للمستعصي"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 38-year-old man was admitted two days ago after a road traffic collision with a head injury. Overnight his conscious level has dropped, he has vomited twice, and he complains of a headache that is worse when he lies flat. His right pupil is larger than his left and reacts slowly. His girlfriend says he was talking normally at midnight.",
+      patientAr: "راجل 38 سنة متدخل من يومين بعد حادث طريق مع إصابة راس. بالليل مستوى وعيه نزل، ورجّع مرتين، وبيشتكي من صداع بيزيد لما ينام مستوي. حدقته اليمين أكبر من الشمال وبتتفاعل ببطء. صاحبته بتقول كان بيتكلم طبيعي الساعة 12.",
+      vitals: [
+        {
+          label: "GCS",
+          labelAr: "مقياس الوعي",
+          value: "10 (E3 V3 M4)"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "168/62 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "58/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "14/min, irregular"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "95% on air"
+        },
+        {
+          label: "Right pupil",
+          labelAr: "الحدقة اليمين",
+          value: "5 mm, sluggish"
+        },
+        {
+          label: "Left pupil",
+          labelAr: "الحدقة الشمال",
+          value: "3 mm, reacting"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.8 C"
+        },
+        {
+          label: "Glucose",
+          labelAr: "السكر",
+          value: "7.4 mmol/L"
+        }
+      ],
+      reasoningEn: "A falling conscious level with vomiting, a headache that is worse lying flat, a widening pupil and a rising blood pressure with a slowing pulse is the pattern of rising pressure inside the head, and the last two numbers together are the body's attempt to keep blood flowing into a squeezed brain. This is a medical emergency that can turn in minutes, and everything the nurse does either lowers that pressure or raises it. The head is kept up and straight, because a twisted neck or a bent hip blocks the veins that drain the head. Suction and coughing raise the pressure, so they are done when they are needed and not as a routine. Her report of what he was like at midnight is the most valuable thing in the room, because the trend is the diagnosis.",
+      reasoningAr: "مستوى وعي بينزل مع ترجيع وصداع بيزيد مستوي وحدقة بتتوسع وضغط بيزيد مع نبض بيبطأ = نمط زيادة الضغط جوه الراس، والرقمين الآخرين مع بعض هما محاولة الجسم يحافظ على دم واصل لمخ مضغوط. دي طوارئ طبية ممكن تتقلب في دقايق، وكل حاجة التمريض بيعملها إما بتنزّل الضغط ده أو بترفعه. الراس بتتفضل مرفوعة ومستقيمة، لأن رقبة ملتوية أو حوض مثني بيسد الأوردة اللي بتصرف من الراس. الشفط والكحة بيرفعوا الضغط، فبيتعملوا لما يحتاجهم مش كروتين. كلام صاحبته عن حالته الساعة 12 هو أغلى حاجة في الأوضة، لأن الاتجاه هو التشخيص.",
+      steps: [
+        {
+          en: "Report the change immediately - the GCS, both pupils, the blood pressure, the pulse and the vomiting - with the times, and stay with him while someone calls.",
+          ar: "بلّغ التغير فورًا - المقياس والحدقتين والضغط والنبض والترجيع - بالمواعيد، واقعد معاه لحد ما حد يتصل."
+        },
+        {
+          en: "Keep the head up about 30 degrees as the protocol says, with the head in line and the neck straight, and avoid bending the hip or the neck when you move him.",
+          ar: "خلي الراس مرفوعة حوالي 30 درجة زي ما البروتوكول بيقول، والراس في خط واحد والرقبة مستقيمة، وابعد عن ثني الحوض أو الرقبة وقت النقل."
+        },
+        {
+          en: "Give oxygen to keep his saturation in the target range the protocol sets, and report a fall at once, because low oxygen raises the pressure further.",
+          ar: "ادي أكسجين يحافظ على تشبعه في المدى اللي البروتوكول بيحدده، وبلّغ بأي نزول فورًا، لأن نقص الأكسجين بيرفع الضغط أكتر."
+        },
+        {
+          en: "Do the neurological observations at the interval the protocol sets, with the GCS in its three parts and both pupils, and record every set with its time.",
+          ar: "اعمل الملاحظات العصبية في الفاصل اللي البروتوكول بيحدده، والمقياس بتلات أجزائه والحدقتين، وسجّل كل مجموعة بوقتها."
+        },
+        {
+          en: "Avoid what raises the pressure inside the head: no routine suction, no tight collar, treat pain and fever, avoid straining, and keep the room calm.",
+          ar: "ابعد عن اللي بيرفع الضغط جوه الراس: مفيش شفط روتيني، ومفيش ياقة ضيقة، وعالج الألم والحرارة، وابعد عن الزق، وخلي الأوضة هادية."
+        },
+        {
+          en: "Give the treatment the protocol orders for the pressure - the osmotic agent or the prescribed fluids - exactly as written and record the time, the dose and the urine output after it.",
+          ar: "ادي العلاج اللي البروتوكول بيطلبه للضغط - العامل الأسموزي أو السوائل المكتوبة - زي ما هو مكتوب بالظبط، وسجّل الوقت والجرعة والبول بعدها."
+        },
+        {
+          en: "Prepare for the scan and for the surgical review the protocol names, and make sure the transfer is done with the head up and someone watching the airway.",
+          ar: "حضّر للأشعة والمراجعة الجراحية اللي البروتوكول بيسميهم، واتأكد إن النقل بيتم والراس مرفوعة وحد شايف مجرى الهوا."
+        },
+        {
+          en: "Record what the family says about his usual state and the time he was last normal, because that history is what the team uses to judge the trend.",
+          ar: "سجّل اللي الأهل بيقولوه عن حالته المعتادة وآخر وقت كان فيه طبيعي، لأن التاريخ ده اللي الفريق بيستخدمه يحكم على الاتجاه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Lying him flat because he is drowsy and it feels safer.",
+          ar: "تنيمه مستوي لأنه نعسان وده شكله أأمن."
+        },
+        {
+          en: "Suctioning him routinely every hour because he has a head injury.",
+          ar: "تشفطه كل ساعة كروتين لأنه عنده إصابة راس."
+        },
+        {
+          en: "Reporting only the total GCS and not the pupils.",
+          ar: "تبلّغ بالمقياس الكلي بس ومش الحدقات."
+        },
+        {
+          en: "Giving a fever-reducing drug and not reporting the fever in a brain injury.",
+          ar: "تدي خافض حرارة وما تبلّغش بالحرارة في إصابة مخ."
+        },
+        {
+          en: "Turning his head to the side to make him comfortable while the collar is on.",
+          ar: "تلف راسه على جنب عشان يرتاح والطوق شغال."
+        }
+      ],
+      escalate: [
+        {
+          en: "A further drop in the GCS, a pupil that becomes fixed or widely dilated, or a new weakness on one side needs the emergency team and the surgical review immediately.",
+          ar: "نزول كمان في المقياس، أو حدقة بقت ثابتة أو متسعة بشكل واسع، أو ضعف جديد في ناحية، محتاج فريق الطوارئ والمراجعة الجراحية فورًا."
+        },
+        {
+          en: "A rising blood pressure with a slowing pulse and irregular breathing is the pattern of a brain under pressure and needs the emergency pathway now.",
+          ar: "ضغط بيزيد مع نبض بيبطأ وتنفس غير منتظم هو نمط مخ تحت ضغط ومحتاج مسار الطوارئ حالًا."
+        },
+        {
+          en: "A seizure, or vomiting that will not stop, or a saturation that will not hold, needs immediate medical review.",
+          ar: "نوبة، أو ترجيع مش بيقف، أو تشبع مش ثابت، محتاج مراجعة طبية فورية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why keep the head up and straight?",
+          qAr: "ليه الراس مرفوعة ومستقيمة؟",
+          a: "Because the blood drains from the head through veins in the neck, and a head raised about 30 degrees with the neck straight lets it drain, which lowers the pressure. A twisted neck or a bent hip in the way of those veins raises it again, which is why the position is part of the treatment.",
+          aAr: "لأن الدم بيصرف من الراس عن طريق أوردة في الرقبة، والراس المرفوعة حوالي 30 درجة والرقبة مستقيمة بتخلي الصرف يحصل، وده بينزّل الضغط. رقبة ملتوية أو حوض مثني في طريق الأوردة بيرفع الضغط تاني، وعشان كده الوضعية جزء من العلاج."
+        },
+        {
+          q: "Why is a rising blood pressure and a slow pulse a warning rather than a good sign?",
+          qAr: "ليه ضغط بيزيد ونبض بيبطأ إنذار مش علامة كويسة؟",
+          a: "Because it is the body forcing blood past the pressure in the head, and the slow pulse is the reflex that goes with it. In a head injury those two numbers moving in opposite directions is a late and serious sign, not a sign of a strong heart.",
+          aAr: "لأنه الجسم بيدفع الدم غصب عن الضغط اللي في الراس، والنبض البطيء هو المنعكس اللي بيصاحب ده. في إصابة الراس الرقمين دول بيتحركوا في اتجاهين متعاكسين وده علامة متأخرة وخطيرة، مش علامة قلب قوي."
+        },
+        {
+          q: "Why avoid routine suction?",
+          qAr: "ليه نمنع الشفط الروتيني؟",
+          a: "Because suctioning raises the pressure inside the head sharply for a short time, and in a brain that is already squeezed that is harmful. It is done when there is a reason - secretions blocking the airway or a falling saturation - and not as a scheduled task.",
+          aAr: "لأن الشفط بيرفع الضغط جوه الراس بحدة لفترة قصيرة، وفي مخ مضغوط أصلًا ده مؤذي. بيتعمل لما يكون فيه سبب - إفرازات سادة مجرى الهوا أو تشبع بينزل - مش كمهمة مجدولة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-030",
@@ -6879,7 +7022,155 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "افحص السكر بعد الأنسولين"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 72-year-old man is admitted with vomiting and diarrhoea for three days. He takes an ACE inhibitor for his blood pressure and has been taking ibuprofen for a painful knee. His urine output has been very small since yesterday and his family says he has been drowsy. He had a blood test last year and his kidney function was normal then.",
+      patientAr: "راجل 72 سنة متدخل بترجيع وإسهال من تلات أيام. بياخد مثبط إنزيم للضغط وبياخد إيبوبروفين لوجع ركبته. بوله قليل جدًا من امبارح وأهله بيقولوا نعسان. عمل تحليل دم السنة اللي فاتت وكليته كانت طبيعية ساعتها.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "96/58 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "104/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "22/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Urine output",
+          labelAr: "كمية البول",
+          value: "0.2 mL/kg/hour for 8 hours"
+        },
+        {
+          label: "Creatinine",
+          labelAr: "الكرياتينين",
+          value: "320 umol/L"
+        },
+        {
+          label: "Urea",
+          labelAr: "اليوريا",
+          value: "24 mmol/L"
+        },
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "5.8 mmol/L"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "74 kg"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.4 C"
+        }
+      ],
+      reasoningEn: "His kidneys have gone from normal to badly injured in three days, and the causes are lined up and each one is visible in the chart: he is dry from the vomiting and diarrhoea, his blood pressure is low, and he has been taking two drugs that are hard on a kidney that is short of blood. That combination - dehydration, an ACE inhibitor and an anti-inflammatory - is one of the commonest ways to cause an acute kidney injury in an older person, and it is reversible if it is caught and the insult is removed. The potassium of 5.8 is the number that can kill him today, because a high potassium stops the heart, and it is reported and treated before anything else is discussed. The urine output is the earliest sign and it is the nurse's number.",
+      reasoningAr: "كليته راحت من طبيعية لإصابة شديدة في تلات أيام، والأسباب مصطفة وكل واحد باين في الأوراق: هو ناشف من الترجيع والإسهال، وضغطه واطي، وبياخد دواين صعبين على كلية ناقصة الدم. الخليط ده - جفاف ومثبط إنزيم ومضاد التهاب - من أشهر طرق إصابة الكلية الحادة في الكبير، وهو بيرجع لو اتلقط والشيء المؤذي اتشال. البوتاسيوم 5.8 هو الرقم اللي ممكن يقتله النهارده، لأن البوتاسيوم العالي بيوقف القلب، وبيتبلّغ ويتعالج قبل أي كلام تاني. البول هو أول علامة وهو رقم التمريض.",
+      steps: [
+        {
+          en: "Report the potassium of 5.8 and the falling urine output to the doctor immediately, with the trend and the drugs he is on, because those two numbers change the plan today.",
+          ar: "بلّغ الطبيب فورًا بالبوتاسيوم 5.8 ونزول البول، مع الاتجاه والأدوية اللي بياخدها، لأن الرقمين دول بيغيروا الخطة النهارده."
+        },
+        {
+          en: "Measure and record the urine output hourly, with the intake and the daily weight, and report less than the volume the protocol sets per hour.",
+          ar: "قيس وسجّل البول كل ساعة، مع الداخل والوزن اليومي، وبلّغ لو أقل من الحجم اللي البروتوكول بيحدده في الساعة."
+        },
+        {
+          en: "Ask specifically about the ibuprofen and any other anti-inflammatory, and get them stopped by the prescriber, because they are the part of the cause the nurse can find.",
+          ar: "اسأل بالتحديد عن الإيبوبروفين وأي مضاد التهاب تاني، وخلّي الطبيب يوقفهم، لأنهم الجزء اللي التمريض يقدر يلاقيه من السبب."
+        },
+        {
+          en: "Give the fluids that are prescribed and record the response: the blood pressure, the pulse and the urine output after each volume.",
+          ar: "ادي السوائل اللي بتتكتب وسجّل الاستجابة: الضغط والنبض والبول بعد كل حجم."
+        },
+        {
+          en: "Monitor the ECG if the protocol asks for it, and report the changes that a high potassium causes, and be ready with the treatment the protocol names.",
+          ar: "راقب رسم القلب لو البروتوكول بيطلبه، وبلّغ بالتغيرات اللي بيعملها البوتاسيوم العالي، وخلّي علاج البروتوكول جاهز."
+        },
+        {
+          en: "Review every medicine chart for the drugs that need a dose change in kidney injury, and ask the pharmacist or the prescriber rather than assuming.",
+          ar: "راجع كل روشتة على الأدوية اللي محتاجة تعديل جرعة في إصابة الكلى، واسأل الصيدلي أو الطبيب بدل ما تفترض."
+        },
+        {
+          en: "Protect the kidney from the next insult: avoid contrast and new anti-inflammatories where possible, and treat any infection early.",
+          ar: "احمي الكلية من الصدمة الجاية: ابعد عن الصبغة والأدوية المضادة للالتهاب الجديدة لو ممكن، وعالج أي عدوى بدري."
+        },
+        {
+          en: "Teach him and his family what happened in plain words: which medicines to avoid, why the blood pressure matters, and why he must say he has a kidney problem before any scan with dye.",
+          ar: "علّمه وأهله اللي حصل بكلام بسيط: أنهي أدوية يتجنبها، وليه الضغط مهم، وليه لازم يقول إن عنده مشكلة كلى قبل أي أشعة بصبغة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Recording the urine output for the shift as a total and not hourly.",
+          ar: "تسجّل البول على الوردية كمجموع مش كل ساعة."
+        },
+        {
+          en: "Giving a potassium-rich fluid or a supplement without checking the level.",
+          ar: "تدي سائل غني بالبوتاسيوم أو مكمل بدون مراجعة التحليل."
+        },
+        {
+          en: "Waiting for the next blood test before reporting a potassium of 5.8.",
+          ar: "تستنى تحليل الدم الجاي عشان تبلّغ ببوتاسيوم 5.8."
+        },
+        {
+          en: "Sending him for a contrast scan without anyone mentioning his kidneys.",
+          ar: "تبعته لأشعة بصبغة ومحدش يذكر كليته."
+        },
+        {
+          en: "Assuming the creatinine will come down on its own and not checking the drugs.",
+          ar: "تفترض إن الكرياتينين هينزل لوحده وما تراجعش الأدوية."
+        }
+      ],
+      escalate: [
+        {
+          en: "A potassium above the level the protocol names, or any change in the ECG or a new irregular pulse, needs immediate medical review and the emergency treatment for high potassium.",
+          ar: "بوتاسيوم فوق الحد اللي البروتوكول بيسميه، أو أي تغير في رسم القلب أو نبض غير منتظم جديد، محتاج مراجعة طبية فورية وعلاج طوارئ البوتاسيوم العالي."
+        },
+        {
+          en: "A falling blood pressure with a rising pulse and a falling urine output means the fluids are not enough and needs urgent review.",
+          ar: "ضغط بينزل مع نبض بيزيد وبول بينزل معناه إن السوائل مش كفاية ومحتاج مراجعة عاجلة."
+        },
+        {
+          en: "Breathlessness with a rising respiratory rate, or confusion, needs urgent assessment for fluid overload or a rising urea.",
+          ar: "نهجان مع معدل تنفس بيزيد، أو تشوش، محتاج تقييم عاجل لحمل سوائل زايد أو يوريا بتزيد."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why report the potassium before the creatinine?",
+          qAr: "ليه نبلّغ بالبوتاسيوم قبل الكرياتينين؟",
+          a: "Because a high potassium can stop the heart in minutes, while a high creatinine tells you how damaged the kidney is but does not act on its own. The creatinine is the diagnosis; the potassium is the emergency.",
+          aAr: "لأن البوتاسيوم العالي ممكن يوقف القلب في دقايق، بينما الكرياتينين العالي بيقولك الكلية اتأذت قد ايه لكنه مش بيعمل حاجة لوحده. الكرياتينين هو التشخيص؛ البوتاسيوم هو الطوارئ."
+        },
+        {
+          q: "Why does the anti-inflammatory matter so much in someone who is already dry?",
+          qAr: "ليه مضاد الالتهاب مهم للدرجة دي في حد ناشف أصلًا؟",
+          a: "Because it narrows the vessels that supply the kidney at the very moment the kidney is short of blood, and the ACE inhibitor adds to the same problem. Two common medicines, each reasonable alone, become a kidney injury together in a dehydrated older person.",
+          aAr: "لأنه بيضيّق الأوعية اللي بتغذي الكلية في نفس اللحظة اللي الكلية فيها ناقصة دم، ومثبط الإنزيم بيضيف لنفس المشكلة. دواين شائعين، كل واحد معقول لوحده، بيبقوا إصابة كلى مع بعض في كبير ناشف."
+        },
+        {
+          q: "Why weigh him daily?",
+          qAr: "ليه نزنه كل يوم؟",
+          a: "Because the weight is the fluid balance made visible, and it shows overload or loss earlier than the chart totals do. It is also how the team knows whether the fluids are working or going into the wrong place.",
+          aAr: "لأن الوزن هو ميزان السوائل ظاهر، وبيوضح الحمل الزايد أو النقص قبل مجاميع الأوراق. وهو كمان اللي الفريق بيعرف بيه السوائل بتشتغل ولا بتروح مكان غلط."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-031",
@@ -6979,7 +7270,155 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "جهز لخيارات الغسيل أو الزرع أو الرعاية المحافظة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 58-year-old woman with known chronic kidney disease comes to the clinic for review. She is tired all the time, itchy, and has no appetite. She takes tablets for blood pressure and has been buying ibuprofen for her back. She asks whether she will need dialysis, and whether there is anything she can do to avoid it.",
+      patientAr: "ست 58 سنة عندها مرض كلى مزمن معروف جاية العيادة للمراجعة. تعبانة طول الوقت، وبتتهرش، ومفيش نفس للأكل. بتاخد حبوب ضغط وبتشتري إيبوبروفين لضهرها. بتسأل هتحتاج غسيل ولا لأ، وفيه حاجة تعملها عشان تتجنبه.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "156/92 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "84/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "68 kg"
+        },
+        {
+          label: "Creatinine",
+          labelAr: "الكرياتينين",
+          value: "265 umol/L"
+        },
+        {
+          label: "eGFR",
+          labelAr: "معدل الترشيح",
+          value: "22 mL/min/1.73m2"
+        },
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "5.1 mmol/L"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "9.8 g/dL"
+        },
+        {
+          label: "Urine protein",
+          labelAr: "البروتين في البول",
+          value: "raised on dipstick"
+        },
+        {
+          label: "Phosphate",
+          labelAr: "الفوسفات",
+          value: "1.6 mmol/L"
+        }
+      ],
+      reasoningEn: "Her kidney function is at the stage where the work changes from treating a number to slowing the decline and preparing for what comes next, and the two things that slow it are the blood pressure and the protein in the urine. The ibuprofen she buys for her back is the one thing in this conversation that is actively making it worse, and it is sold without a prescription, so nobody has told her. Her tiredness and itch are not just her kidneys failing - the low haemoglobin and the raised phosphate are treatable and both affect how she feels day to day. Her question about dialysis deserves a straight answer, and the honest one is that some people reach it and some do not, that the plan is to delay it, and that preparing early is safer than arriving in an emergency.",
+      reasoningAr: "كليتها وصلت للمرحلة اللي الشغل فيها بيتحول من علاج رقم لإبطاء التدهور والتحضير للي جاي، والحاجتين اللي بيبطّأوا هما الضغط والبروتين في البول. الإيبوبروفين اللي بتشتريه لضهرها هو الحاجة الوحيدة في الكلام ده اللي بتوحّش فعلًا، وهو بيتباع بدون روشتة، فمحدش قالها. تعبها والهرش مش بس الكلى بتفشل - الهيموجلوبين الواطي والفوسفات العالي قابلين للعلاج والاتنين بيأثروا على يومها. سؤالها عن الغسيل يستاهل جواب صريح، والصادق إن فيه ناس بتوصل وفيه ناس لأ، وإن الخطة تأخيره، وإن التحضير بدري أأمن من الوصول في طوارئ.",
+      steps: [
+        {
+          en: "Check and record the blood pressure, the weight, the urine protein and the bloods, and report the trend rather than a single value, because the direction is what the plan is built on.",
+          ar: "اتشيك وسجّل الضغط والوزن والبروتين في البول والتحاليل، وبلّغ بالاتجاه مش بقيمة واحدة، لأن الاتجاه هو اللي الخطة مبنية عليه."
+        },
+        {
+          en: "Ask about every medicine she buys without a prescription, especially anti-inflammatories and herbal products, and explain plainly which ones to stop and why.",
+          ar: "اسأل عن كل دوا بتشتريه بدون روشتة، خصوصًا مضادات الالتهاب والمنتجات العشبية، واشرح بصراحة أنهي يتوقف وليه."
+        },
+        {
+          en: "Review the medicine chart for the drugs that need a dose change at her kidney function, and get the review done by the prescriber or the pharmacist.",
+          ar: "راجع الروشتة على الأدوية اللي محتاجة تعديل جرعة عند كفاءة كليتها، وخلّي المراجعة تتم بواسطة الطبيب أو الصيدلي."
+        },
+        {
+          en: "Cover the food side in her own terms: salt, potassium and phosphate, with the specific foods her team has listed, and connect her to the dietitian rather than giving a list from memory.",
+          ar: "غطِّ الأكل بكلامها: الملح والبوتاسيوم والفوسفات، بالأكل المحدد اللي فريقها كاتبه، ووصّلها لأخصائي التغذية بدل ما تدي لستة من دماغك."
+        },
+        {
+          en: "Report the haemoglobin and the phosphate to the team and ask whether the anaemia and the bone and mineral part of the plan are being treated, because both explain how she feels.",
+          ar: "بلّغ الفريق بالهيموجلوبين والفوسفات واسأل هل الأنيميا وجزء العظام والمعادن في الخطة بيتعالجوا، لأن الاتنين بيفسروا إحساسها."
+        },
+        {
+          en: "Protect the arm she will need: no blood pressure cuff, no blood draws and no lines in the non-dominant arm if a fistula is being planned, and say why out loud to her and to the next nurse.",
+          ar: "احمي الإيد اللي هتحتاجها: مفيش كفة ضغط ولا سحب دم ولا خطوط في الإيد اللي مش مسيطرة لو فيه خطة ناسور، وقول السبب بصوت عالي ليها وللممرض اللي بعدك."
+        },
+        {
+          en: "Answer the dialysis question honestly and start the preparation conversation: the options, the timing, the vaccines, and the fact that planning early is safer than starting in an emergency.",
+          ar: "جاوب على سؤال الغسيل بصراحة وابدأ كلام التحضير: الخيارات، والتوقيت، والتطعيمات، وإن التخطيط بدري أأمن من البدء في طوارئ."
+        },
+        {
+          en: "Write the plan down and give her a copy, and make sure the next appointment and the dietitian and the specialist review are booked before she leaves.",
+          ar: "اكتب الخطة واديها نسخة، واتأكد إن الموعد الجاي ومراجعة أخصائي التغذية والأخصائي محجوزين قبل ما تمشي."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her the kidneys will recover if she drinks more water.",
+          ar: "تقولها الكلى هترجع لو شربت مية أكتر."
+        },
+        {
+          en: "Not asking what she buys over the counter, because only the prescription is on the chart.",
+          ar: "ما تسألش بتشتري ايه من غير روشتة، لأن اللي في الأوراق الروشتة بس."
+        },
+        {
+          en: "Taking blood from the arm that is being kept for a fistula.",
+          ar: "تسحب دم من الإيد اللي بتتحفظ لناسور."
+        },
+        {
+          en: "Giving a general kidney diet sheet that does not match her potassium and phosphate results.",
+          ar: "تدي لستة أكل كلى عامة مش مطابقة لنتايج البوتاسيوم والفوسفات."
+        },
+        {
+          en: "Promising her she will never need dialysis to make her feel better.",
+          ar: "توعدها إنها مش هتحتاج غسيل عشان تريحها."
+        }
+      ],
+      escalate: [
+        {
+          en: "A potassium above the protocol's limit, or a new irregular pulse, needs urgent review and an ECG.",
+          ar: "بوتاسيوم فوق حد البروتوكول، أو نبض غير منتظم جديد، محتاج مراجعة عاجلة ورسم قلب."
+        },
+        {
+          en: "Breathlessness, a rapid weight gain or swelling that is new suggests fluid overload and needs same-day assessment.",
+          ar: "نهجان، أو زيادة وزن سريعة، أو تورم جديد، بيوحي بحمل سوائل زايد ومحتاج تقييم نفس اليوم."
+        },
+        {
+          en: "Confusion, vomiting or a very reduced urine output with a rising creatinine needs urgent medical review for an acute decline on top of the chronic disease.",
+          ar: "تشوش، أو ترجيع، أو بول قليل جدًا مع كرياتينين بيزيد، محتاج مراجعة طبية عاجلة لتدهور حاد فوق المرض المزمن."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does the blood pressure matter so much for her kidneys?",
+          qAr: "ليه الضغط مهم للدرجة دي لكليتها؟",
+          a: "Because the pressure is what pushes blood through the small filters and what damages them when it is high, so controlling it is the single most effective way to slow the decline. The target is usually lower than for someone without kidney disease, and her team's protocol sets the number.",
+          aAr: "لأن الضغط هو اللي بيدفع الدم في الفلاتر الصغيرة وهو اللي بيأذيها لما يبقى عالي، فالتحكم فيه أنجح طريقة واحدة لإبطاء التدهور. الهدف عادة أقل من حد مش عنده مرض كلى، وبروتوكول فريقها بيحدد الرقم."
+        },
+        {
+          q: "Why can't she take the ibuprofen her back needs?",
+          qAr: "ليه ما تقدرش تاخد الإيبوبروفين اللي ضهرها محتاجه؟",
+          a: "Because anti-inflammatories reduce the blood flow to the kidney, and a kidney that is already working at a fraction of normal has no reserve to lose. There are other ways to treat the pain, and the trade is worth making.",
+          aAr: "لأن مضادات الالتهاب بتقلل الدم الواصل للكلية، والكلية اللي شغالة بجزء من الطبيعي ملهاش احتياطي تخسره. فيه طرق تانية لعلاج الألم، والمقايضة تستاهل."
+        },
+        {
+          q: "Why protect one arm now?",
+          qAr: "ليه نحمي إيد واحدة من دلوقتي؟",
+          a: "Because if she needs dialysis, the fistula is made from her own vein and that vein has to be kept healthy for years. Repeated needles, cuffs and lines damage it, and the arm is chosen long before the dialysis starts.",
+          aAr: "لأنها لو احتاجت غسيل، الناسور بيتعمل من وريدها وده الوريد لازم يفضل سليم لسنين. الإبر والكفات والخطوط المتكررة بتأذيه، والإيد بتتختار قبل الغسيل بفترة طويلة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-032",
@@ -7079,7 +7518,150 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "وقّت الجرعات بعد الجلسات وقدّم الدعم النفسي"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 61-year-old man comes for his routine haemodialysis session. He has a fistula in his left forearm. He says he has been very thirsty in the hot weather and has been drinking more than usual, and he feels a bit breathless this morning. He weighs 3.2 kg more than he did after his last session.",
+      patientAr: "راجل 61 سنة جاي لجلسة غسيل دموي روتينية. عنده ناسور في ساعده الشمال. بيقول عطشان جدًا في الحر وبيشرب أكتر من المعتاد، وحاسس بنهجان شوية الصبح. وزنه 3.2 كيلو أكتر من آخر جلسة.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "168/94 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "92/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "22/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "93% on air"
+        },
+        {
+          label: "Weight gain",
+          labelAr: "زيادة الوزن",
+          value: "3.2 kg since last session"
+        },
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "5.9 mmol/L"
+        },
+        {
+          label: "Creatinine",
+          labelAr: "الكرياتينين",
+          value: "780 umol/L"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.9 C"
+        },
+        {
+          label: "Fistula",
+          labelAr: "الناسور",
+          value: "thrill present, bruit heard"
+        }
+      ],
+      reasoningEn: "The 3.2 kilograms he has gained is water, and it is the reason he is breathless and his blood pressure is high: between sessions the kidney does not remove fluid, so the fluid restriction and the weight are the treatment. His potassium of 5.9 is the other number that matters, because the kidney cannot clear it and a high potassium stops the heart. The fistula is his lifeline and it is checked before it is used, by feeling the thrill and listening for the bruit, and it is protected from everything else - no blood pressure cuff, no blood draws, no lines in that arm. Removing his excess fluid in one session is done to a target and a rate the protocol sets, because taking it too fast drops the blood pressure and cramps the muscles.",
+      reasoningAr: "التلات كيلو و200 جرام اللي زادهم مية، وهو سبب نهجانه وضغطه العالي: بين الجلسات الكلية مش بتشيل سوائل، فتقييد السوائل والوزن هو العلاج. بوتاسيومه 5.9 هو الرقم التاني المهم، لأن الكلية مش بتقدر تصرفه والبوتاسيوم العالي بيوقف القلب. الناسور هو شريان حياته وبيتفحص قبل ما يستخدم، بحس الحركة وسماع الصوت، وبيتحمي من كل حاجة تانية - مفيش كفة ضغط ولا سحب دم ولا خطوط في الإيد دي. شيل السوائل الزايدة في جلسة واحدة بيتم لهدف ومعدل البروتوكول بيحددهم، لأن شيلها بسرعة بينزّل الضغط وبيكرب العضلات.",
+      steps: [
+        {
+          en: "Weigh him before the session and compare it with the weight after the last one, and record the difference and the target the team has set for this session.",
+          ar: "زنه قبل الجلسة وقارن بوزنه بعد آخر جلسة، وسجّل الفرق والهدف اللي الفريق حدده للجلسة دي."
+        },
+        {
+          en: "Assess the fistula before it is used: feel for the thrill, listen for the bruit, look for redness, swelling or a break in the skin, and report any change before the needles go in.",
+          ar: "قيّم الناسور قبل ما يستخدم: حس الحركة، واسمعلو الصوت، وبص على احمرار أو تورم أو جرح في الجلد، وبلّغ عن أي تغير قبل دخول الإبر."
+        },
+        {
+          en: "Protect the fistula arm: no blood pressure cuff, no blood draws and no lines in it, and say why to him and to anyone who comes near him with a needle.",
+          ar: "احمي إيد الناسور: مفيش كفة ضغط، ومفيش سحب دم، ومفيش خطوط فيها، وقول السبب له ولأي حد يقرب منه بإبرة."
+        },
+        {
+          en: "Report the potassium of 5.9 and the breathlessness to the team before the session, and follow the protocol for a high potassium, including the ECG if it asks for one.",
+          ar: "بلّغ الفريق بالبوتاسيوم 5.9 والنهجان قبل الجلسة، واتبع بروتوكول البوتاسيوم العالي، بما فيه رسم القلب لو بيطلبه."
+        },
+        {
+          en: "Monitor the blood pressure and the pulse at the interval the protocol sets during the session, and report a fall, cramping, dizziness, nausea or a headache at once.",
+          ar: "راقب الضغط والنبض في الفاصل اللي البروتوكول بيحدده أثناء الجلسة، وبلّغ فورًا عن نزول، أو كرب، أو دوخة، أو غثيان، أو صداع."
+        },
+        {
+          en: "Record the fluid removed, the machine settings the team ordered and the observations after each change, and never adjust the target yourself.",
+          ar: "سجّل السائل اللي اتشال، وإعدادات الماكينة اللي الفريق أمر بيها، والعلامات بعد كل تغيير، وما تظبطش الهدف بنفسك أبدًا."
+        },
+        {
+          en: "After the needles come out, hold the pressure the protocol says, check the site before he leaves, and teach him what to do if it bleeds at home.",
+          ar: "بعد ما الإبر تطلع، امسك الضغط اللي البروتوكول بيقوله، واتشيك على المكان قبل ما يمشي، وعلّمه يعمل ايه لو نزف في البيت."
+        },
+        {
+          en: "Teach the fluid and potassium side in his own food terms: ice, salt, salty foods, oranges and bananas, and the daily weight he should bring to every session.",
+          ar: "علّمه السوائل والبوتاسيوم بأكله هو: التلج، والملح، والأكل المالح، والبرتقان والموز، والوزن اليومي اللي يجيبه كل جلسة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Taking his blood pressure on the fistula arm because the other arm is busy.",
+          ar: "تقيس ضغطه على إيد الناسور لأن الإيد التانية مشغولة."
+        },
+        {
+          en: "Starting the session without checking the fistula.",
+          ar: "تبدأ الجلسة بدون فحص الناسور."
+        },
+        {
+          en: "Removing the full 3.2 kg as fast as the machine allows.",
+          ar: "تشيل الـ 3.2 كيلو كلهم بأسرع ما الماكينة تسمح."
+        },
+        {
+          en: "Letting him leave without checking the needle sites.",
+          ar: "تسيبه يمشي بدون فحص أماكن الإبر."
+        },
+        {
+          en: "Telling him to drink more because his potassium is high.",
+          ar: "تقول له يشرب أكتر لأن بوتاسيومه عالي."
+        }
+      ],
+      escalate: [
+        {
+          en: "A fistula with no thrill or bruit, or one that is red, painful or bleeding, needs immediate medical review before it is used.",
+          ar: "ناسور بدون حركة أو صوت، أو أحمر أو مؤلم أو بينزف، محتاج مراجعة طبية فورية قبل استخدامه."
+        },
+        {
+          en: "A falling blood pressure, severe cramping, vomiting or a headache during the session needs the protocol's action and the doctor, because fluid is being removed faster than the body tolerates.",
+          ar: "ضغط بينزل، أو كرب شديد، أو ترجيع، أو صداع أثناء الجلسة، محتاج إجراء البروتوكول والطبيب، لأن السوائل بتتشال أسرع من احتمال الجسم."
+        },
+        {
+          en: "A potassium above the protocol's limit, or an irregular pulse or breathlessness before the session, needs urgent review and the emergency treatment for high potassium.",
+          ar: "بوتاسيوم فوق حد البروتوكول، أو نبض غير منتظم أو نهجان قبل الجلسة، محتاج مراجعة عاجلة وعلاج طوارئ البوتاسيوم العالي."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is the fistula checked before every single session?",
+          qAr: "ليه الناسور بيتفحص قبل كل جلسة؟",
+          a: "Because the thrill and the bruit are how you know the vein is open, and a fistula that has clotted needs to be dealt with before it is needed, not discovered when the needles will not work. Feeling and listening takes seconds and it is the difference between a working access and an emergency line.",
+          aAr: "لأن الحركة والصوت هما اللي تعرف بيهم إن الوريد مفتوح، والناسور اللي اتجلط لازم يتعامل معاه قبل ما تحتاجه، مش يتكتشف لما الإبر متشتغلش. الحس والسمع بياخدوا ثواني وهو الفرق بين مدخل شغال وخط طوارئ."
+        },
+        {
+          q: "Why can't the blood pressure be taken on that arm?",
+          qAr: "ليه ما ينفعش الضغط يتقاس على الإيد دي؟",
+          a: "Because the cuff squeezes the vein the fistula is made from and can clot or damage it, and the fistula is his lifeline. The other arm is used every time, and that rule is told to everyone who touches him.",
+          aAr: "لأن الكفة بتضغط الوريد اللي الناسور متعمل منه وممكن تجلطه أو تأذيه، والناسور شريان حياته. الإيد التانية بتستخدم كل مرة، والقاعدة دي بتتقال لكل حد بيلمسه."
+        },
+        {
+          q: "Why does the weight gain matter more than how thirsty he feels?",
+          qAr: "ليه زيادة الوزن أهم من إحساسه بالعطش؟",
+          a: "Because the weight is the fluid he is carrying, and the breathlessness and the high blood pressure are what that fluid does. Thirst in hot weather is real and it is why the plan has to be practical - ice, small cups, counting the day's allowance - rather than just telling him to drink less.",
+          aAr: "لأن الوزن هو السوائل اللي شايلها، والنهجان والضغط العالي هما اللي السوائل دي بتعمله. العطش في الحر حقيقي وعشان كده الخطة لازم تكون عملية - تلج، وكوبايات صغيرة، وعد مسموح اليوم - مش مجرد قوله اشرب أقل."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-033",
