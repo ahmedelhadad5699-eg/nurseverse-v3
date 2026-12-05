@@ -1,4 +1,6 @@
 // AI engine — shared types.
+
+import type { ClinicalStage } from '../engine/clinicalReview';
 //
 // The platform talks to one interface. Providers are interchangeable and every
 // answer is grounded in NurseVerse's own approved content: the retriever finds
@@ -21,6 +23,10 @@ export type ContentCitation = {
   text: string;
   /** Relevance score from the retriever (higher is better). */
   score: number;
+  /** Clinical review stage of the item this passage came from. */
+  stage?: ClinicalStage;
+  /** True when the item is not approved/published, so it is not validated guidance. */
+  reviewRequired?: boolean;
 };
 
 export type AiAnswer = {
@@ -34,6 +40,13 @@ export type AiAnswer = {
   citations: ContentCitation[];
   /** True when no model was called: quota, offline or no configuration. */
   fellBack: boolean;
+  /**
+   * Set when the passages behind the answer are not clinically approved yet, so
+   * the screen can say so instead of presenting a draft as validated guidance.
+   */
+  reviewNotice?: string;
+  /** How many of the cited passages are still under review. */
+  underReview?: number;
 };
 
 export type AiRequestOptions = {

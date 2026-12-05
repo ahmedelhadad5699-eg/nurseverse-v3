@@ -31,10 +31,11 @@ describe('clinical review workflow', () => {
     expect(nextStage(record.stage)).toBe('clinical_review');
     record = advance(record, { actor: 'Dr A', role: 'author', at }).record;
     expect(record.stage).toBe('clinical_review');
-    record = advance(record, { actor: 'Dr B', role: 'clinical_reviewer', at }).record;
+    record = advance(record, { actor: 'Dr B', role: 'clinical_reviewer', at, credentials: 'RN, MSc Critical Care' }).record;
     expect(record.stage).toBe('safety_review');
-    record = advance(record, { actor: 'Dr C', role: 'safety_reviewer', at }).record;
+    record = advance(record, { actor: 'Dr C', role: 'safety_reviewer', at, credentials: 'RN, PhD Nursing' }).record;
     expect(record.stage).toBe('approved');
+    expect(record.approvedByCredentials).toBe('RN, PhD Nursing');
     record = advance(record, { actor: 'Dr A', role: 'publisher', at }).record;
     expect(record.stage).toBe('published');
   });
@@ -44,7 +45,7 @@ describe('clinical review workflow', () => {
     const wrong = advance(record, { actor: 'Dr B', role: 'author', at });
     expect(wrong.ok).toBe(false);
     expect(wrong.reason).toMatch(/clinical reviewer/);
-    const right = advance(record, { actor: 'Dr B', role: 'clinical_reviewer', at });
+    const right = advance(record, { actor: 'Dr B', role: 'clinical_reviewer', at, credentials: 'RN, MSc' });
     expect(right.ok).toBe(true);
     expect(right.record.clinicalReviewer).toBe('Dr B');
     expect(right.record.clinicalReviewDate).toBe(at);
@@ -75,6 +76,31 @@ describe('clinical review workflow', () => {
     expect(record.history).toHaveLength(0);
     expect(first.record.history).toHaveLength(1);
     expect(first.record.history[0].note).toBe('sent for review');
+  });
+
+  it('refuses to record a clinician step without credentials', () => {
+    const record: ClinicalRecord = { ...base(), stage: 'clinical_review' };
+    const noCreds = advance(record, { actor: 'Dr B', role: 'clinical_reviewer', at });
+    expect(noCreds.ok).toBe(false);
+    expect(noCreds.reason).toMatch(/credentials/i);
+    const approvedNoCreds = advance({ ...base(), stage: 'safety_review' }, { actor: 'Dr C', role: 'safety_reviewer', at });
+    expect(approvedNoCreds.ok).toBe(false);
+    expect(approvedNoCreds.record.stage).toBe('safety_review');
+  });
+
+  it('keeps the credentials with the approval entry', () => {
+    const record: ClinicalRecord = { ...base(), stage: 'safety_review' };
+    const approved = advance(record, {
+      actor: 'Dr C',
+      role: 'safety_reviewer',
+      at,
+      credentials: 'RN, MSc Critical Care',
+      organisation: 'Alexandria University Hospital',
+    });
+    expect(approved.ok).toBe(true);
+    expect(approved.record.history[0].credentials).toBe('RN, MSc Critical Care');
+    expect(approved.record.history[0].organisation).toBe('Alexandria University Hospital');
+    expect(clinicalLine(approved.record)).toContain('RN, MSc Critical Care');
   });
 
   it('marks everything before approval as review required', () => {

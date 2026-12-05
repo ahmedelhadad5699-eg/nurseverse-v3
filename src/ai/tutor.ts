@@ -23,15 +23,31 @@ export const TUTOR_SYSTEM_PROMPT = [
   'Be concise, use plain language, and keep the nursing safety framing.',
   'Never invent a drug dose, a protocol or a guideline. If a number is not in the context, do not give it.',
   'This is education, not clinical advice for a real patient.',
+  'When a CONTEXT passage is marked REVIEW REQUIRED, say that the content is still under clinical review and has not been validated by a named clinician.',
 ].join(' ');
 
 function contextBlock(citations: ContentCitation[]): string {
   return citations
     .map(
       (c, i) =>
-        `--- CONTEXT ${i + 1} (${c.kind} ${c.id}${c.section ? ` — ${c.section}` : ''}) ---\n${c.text}`,
+        `--- CONTEXT ${i + 1} (${c.kind} ${c.id}${c.section ? ` — ${c.section}` : ''})${
+          c.reviewRequired ? ' [REVIEW REQUIRED — not clinically validated]' : ''
+        } ---\n${c.text}`,
     )
     .join('\n\n');
+}
+
+/**
+ * One line the screen can show above an answer whose passages are not approved.
+ * Empty when every passage behind the answer is approved or published content.
+ */
+export function reviewNotice(citations: ContentCitation[]): string | undefined {
+  const underReview = citations.filter((citation) => citation.reviewRequired).length;
+  if (underReview === 0) return undefined;
+  const of = citations.length === 1 ? '' : ` of the ${citations.length}`;
+  return `${underReview}${of} passage${citations.length === 1 ? '' : 's'} behind this answer ${
+    underReview === 1 ? 'is' : 'are'
+  } still under clinical review (REVIEW REQUIRED). Treat it as educational draft material, not validated guidance.`;
 }
 
 /** Deterministic, model-free answer built from the retrieved passages. */
@@ -45,6 +61,8 @@ export function extractiveAnswer(question: string, citations: ContentCitation[])
     lines.push(`\n• ${c.title}${c.section ? ` — ${c.section}` : ''} [${c.id}]\n  ${body}${c.text.length > 320 ? '…' : ''}`);
   }
   lines.push('\nSources are listed below. Answers without a model are quotes from the lesson text.');
+  const notice = reviewNotice(citations);
+  if (notice) lines.unshift(`Note: ${notice}`);
   return lines.join('\n');
 }
 
@@ -57,6 +75,8 @@ export async function askTutor(
   // how much context is retrieved, never the grounding rules.
   const agent = agentById(opts.agentId as never);
   const citations = await searchContent(question, opts.topK ?? agent.topK);
+  const notice = reviewNotice(citations);
+  const underReview = citations.filter((citation) => citation.reviewRequired).length;
 
   const messages: AiMessage[] = [
     { role: 'system', content: `${TUTOR_SYSTEM_PROMPT} ${agent.instructions}` },
@@ -77,6 +97,8 @@ export async function askTutor(
         routed: opts.agentId === undefined,
         citations,
         fellBack: false,
+        reviewNotice: notice,
+        underReview,
       };
     }
   }
@@ -88,6 +110,8 @@ export async function askTutor(
     routed: opts.agentId === undefined,
     citations,
     fellBack: true,
+    reviewNotice: notice,
+    underReview,
   };
 }
 

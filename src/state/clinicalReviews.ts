@@ -19,6 +19,7 @@ import {
   type ReviewerRole,
 } from '../engine/clinicalReview';
 import { postDecision, type ReviewerSession, type ReviewRow } from '../reviews/remote';
+import { postAuditEntry } from '../reviews/audit';
 
 export interface StoredDecision {
   id: string;
@@ -30,6 +31,7 @@ export interface StoredDecision {
   safetyReviewDate?: string;
   approvedBy?: string;
   approvedAt?: string;
+  approvedByCredentials?: string;
   notes?: string;
   history: ReviewEntry[];
 }
@@ -61,7 +63,15 @@ export function storeFromRows(rows: ReviewRow[]): Store {
     entry.version = row.version;
     entry.history = [
       ...entry.history,
-      { stage: row.to_stage, at: date, actor: row.reviewer_name, role: asRole(row.reviewer_role), version: row.version, note: row.notes ?? undefined },
+      {
+        stage: row.to_stage,
+        at: date,
+        actor: row.reviewer_name,
+        role: asRole(row.reviewer_role),
+        version: row.version,
+        note: row.notes ?? undefined,
+        credentials: row.reviewer_credentials ?? undefined,
+      },
     ];
     if (row.to_stage === 'clinical_review') {
       entry.clinicalReviewer = row.reviewer_name;
@@ -74,6 +84,7 @@ export function storeFromRows(rows: ReviewRow[]): Store {
     if (row.to_stage === 'approved' || row.to_stage === 'published') {
       entry.approvedBy = row.reviewer_name;
       entry.approvedAt = date;
+      entry.approvedByCredentials = row.reviewer_credentials ?? undefined;
     }
     if (row.notes) entry.notes = row.notes;
     store[row.item_id] = entry;
@@ -114,7 +125,7 @@ export async function recordDecision(
   session: ReviewerSession | null,
   store: Store,
   id: string,
-  input: { at: string; note?: string } = { at: new Date().toISOString().slice(0, 10) },
+  input: { at: string; note?: string; credentials?: string } = { at: new Date().toISOString().slice(0, 10) },
 ): Promise<AdvanceResult> {
   const record = recordById(store, id);
   const fallback = CLINICAL_REGISTRY[0];
@@ -127,6 +138,10 @@ export async function recordDecision(
     at: input.at,
     role: session.role,
     note: input.note,
+    // The credentials come from the reviewer's own account, read back from the
+    // server at sign-in; the form cannot supply them.
+    credentials: input.credentials ?? session.credentials,
+    organisation: session.organisation,
   });
   if (!result.ok) return result;
 
@@ -142,5 +157,21 @@ export async function recordDecision(
     notes: input.note ?? null,
   });
   if (!sent.ok) return { ok: false, record, reason: sent.reason };
+
+  // The same decision goes into the append-only audit trail. A failure here does
+  // not undo the decision (the review row is the authoritative record), so the
+  // reason is reported but the caller keeps its result.
+  await postAuditEntry(
+    { accessToken: session.accessToken, userId: session.userId, displayName: session.displayName, role: session.role },
+    {
+      item_id: record.id,
+      item_kind: record.kind,
+      action: 'advance',
+      version: record.version,
+      value_from: record.stage,
+      value_to: result.record.stage,
+      note: input.note ?? null,
+    },
+  );
   return result;
 }

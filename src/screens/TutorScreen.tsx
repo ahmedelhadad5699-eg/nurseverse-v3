@@ -182,6 +182,9 @@ export default function TutorScreen({ navigation, route }: TutorScreenProps) {
             style={[styles.bubble, message.role === 'user' ? styles.bubbleUser : styles.bubbleAi]}
           >
             <Text style={message.role === 'user' ? styles.userText : styles.aiText}>{message.text}</Text>
+            {message.answer?.reviewNotice ? (
+              <Text style={styles.reviewRequired}>{`REVIEW REQUIRED · ${message.answer.reviewNotice}`}</Text>
+            ) : null}
             {message.answer ? (
               <View style={styles.meta}>
                 <Text style={styles.metaText}>
@@ -197,7 +200,7 @@ export default function TutorScreen({ navigation, route }: TutorScreenProps) {
                     style={styles.citation}
                   >
                     <Text style={styles.citationText}>
-                      {`${citation.kind === 'lesson' ? 'Lesson' : 'Question'} ${citation.id}${citation.section ? ` · ${citation.section}` : ''}`}
+                      {`${citation.kind === 'lesson' ? 'Lesson' : 'Question'} ${citation.id}${citation.section ? ` · ${citation.section}` : ''}${citation.reviewRequired ? ' · under review' : ''}`}
                     </Text>
                   </Pressable>
                 ))}
@@ -317,6 +320,7 @@ const styles = StyleSheet.create({
   aiText: { color: UI.text, fontSize: 13.5, lineHeight: 20 },
   meta: { gap: 4, borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.08)', paddingTop: 8 },
   metaText: { color: UI.muted, fontSize: 11 },
+  reviewRequired: { color: '#FFB020', fontSize: 11.5, fontWeight: '700', lineHeight: 16, marginTop: 6 },
   citation: { paddingVertical: 2 },
   citationText: { color: COLORS.cyan, fontSize: 11.5, fontWeight: '700' },
   busy: { color: COLORS.cyan, fontSize: 12.5, fontWeight: '700' },

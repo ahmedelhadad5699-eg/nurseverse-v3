@@ -28,6 +28,7 @@ export interface ReviewRow {
   decision: 'advance' | 'revise' | 'reject';
   reviewer_name: string;
   reviewer_role: string;
+  reviewer_credentials?: string | null;
   source: string | null;
   reference: string | null;
   notes: string | null;
@@ -40,6 +41,13 @@ export interface ReviewerSession {
   email: string;
   displayName: string;
   role: ReviewerRole;
+  /**
+   * The reviewer's professional credentials. Read back from the reviewer_roles
+   * row so a reviewer cannot type a qualification they do not hold; empty when
+   * the account has none recorded, and then the approval step refuses.
+   */
+  credentials?: string;
+  organisation?: string;
 }
 
 export type NewDecision = {
@@ -49,6 +57,7 @@ export type NewDecision = {
   from_stage: ClinicalStage;
   to_stage: ClinicalStage;
   decision: 'advance' | 'revise' | 'reject';
+  reviewer_credentials?: string | null;
   source?: string | null;
   reference?: string | null;
   notes?: string | null;
@@ -85,7 +94,7 @@ export function reviewsConfigured(): boolean {
 }
 
 const SELECT =
-  'id,item_id,item_kind,version,from_stage,to_stage,decision,reviewer_name,reviewer_role,source,reference,notes,decided_at';
+  'id,item_id,item_kind,version,from_stage,to_stage,decision,reviewer_name,reviewer_role,reviewer_credentials,source,reference,notes,decided_at';
 
 async function bodyOf(res: Response): Promise<unknown> {
   try {
@@ -152,11 +161,13 @@ export async function signInReviewer(
   const userId = token.user.id;
   try {
     const roleRes = await fetchImpl(
-      `${config.url}/rest/v1/reviewer_roles?select=role,display_name&user_id=eq.${userId}`,
+      `${config.url}/rest/v1/reviewer_roles?select=role,display_name,credentials,organisation&user_id=eq.${userId}`,
       { headers: { apikey: config.key, Authorization: `Bearer ${token.access_token}` } },
     );
     const roles = await bodyOf(roleRes);
-    const row = Array.isArray(roles) ? (roles[0] as { role?: string; display_name?: string } | undefined) : undefined;
+    const row = Array.isArray(roles)
+      ? (roles[0] as { role?: string; display_name?: string; credentials?: string; organisation?: string } | undefined)
+      : undefined;
     if (!row?.role) {
       await signOutReviewer(token.access_token, fetchImpl, config);
       return { ok: false, reason: 'This account holds no reviewer role.' };
@@ -169,6 +180,8 @@ export async function signInReviewer(
         email: email.trim(),
         displayName: row.display_name ?? email.trim(),
         role: row.role as ReviewerRole,
+        credentials: row.credentials ?? undefined,
+        organisation: row.organisation ?? undefined,
       },
     };
   } catch {
@@ -226,6 +239,7 @@ export async function postDecision(
         reviewer_id: session.userId,
         reviewer_name: session.displayName,
         reviewer_role: session.role,
+        reviewer_credentials: decision.reviewer_credentials ?? session.credentials ?? null,
       }),
     });
     body = await bodyOf(res);

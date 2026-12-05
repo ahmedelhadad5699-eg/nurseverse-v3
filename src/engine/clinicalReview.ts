@@ -29,6 +29,10 @@ export interface ReviewEntry {
   role: ReviewerRole;
   version: string;
   note?: string;
+  /** The reviewer's professional credentials, e.g. "RN, MSc Critical Care". */
+  credentials?: string;
+  /** Where the reviewer practises, when recorded. */
+  organisation?: string;
 }
 
 export interface ClinicalRecord {
@@ -49,6 +53,8 @@ export interface ClinicalRecord {
   safetyReviewDate?: string;
   approvedBy?: string;
   approvedAt?: string;
+  /** Credentials held by the person who approved the content. */
+  approvedByCredentials?: string;
   notes?: string;
   history: ReviewEntry[];
 }
@@ -97,7 +103,18 @@ export interface AdvanceInput {
   /** ISO date of the review or approval. */
   at: string;
   note?: string;
+  /**
+   * The reviewer's professional credentials. Required for the two steps a
+   * clinician signs (clinical review and approval): a name on its own is not a
+   * clinical review record, and content may not be presented as validated on
+   * the strength of one.
+   */
+  credentials?: string;
+  organisation?: string;
 }
+
+/** Stages whose move records a named clinician's judgement. */
+const CLINICIAN_STAGES: ClinicalStage[] = ['safety_review', 'approved'];
 
 export interface AdvanceResult {
   ok: boolean;
@@ -142,6 +159,13 @@ export function advance(record: ClinicalRecord, input: AdvanceInput): AdvanceRes
   if (required && input.role !== required) {
     return { ok: false, record, reason: `Only a ${required.replace('_', ' ')} can move this to ${target}.` };
   }
+  if (CLINICIAN_STAGES.includes(target) && !has(input.credentials)) {
+    return {
+      ok: false,
+      record,
+      reason: `Moving this to ${target} needs the reviewer's credentials (for example "RN, MSc Critical Care"). A name alone is not a clinical review record.`,
+    };
+  }
   if (target === 'retired' && !has(input.note)) {
     return { ok: false, record, reason: 'Retiring content needs a note saying why.' };
   }
@@ -155,6 +179,7 @@ export function advance(record: ClinicalRecord, input: AdvanceInput): AdvanceRes
   if (target === 'approved') {
     next.safetyReviewer = input.actor;
     next.safetyReviewDate = input.at;
+    next.approvedByCredentials = input.credentials;
   }
   if (target === 'published') {
     next.approvedBy = input.actor;
@@ -162,7 +187,16 @@ export function advance(record: ClinicalRecord, input: AdvanceInput): AdvanceRes
   }
   next.history = [
     ...record.history,
-    { stage: target, at: input.at, actor: input.actor, role: input.role, version: record.version, note: input.note },
+    {
+      stage: target,
+      at: input.at,
+      actor: input.actor,
+      role: input.role,
+      version: record.version,
+      note: input.note,
+      credentials: input.credentials,
+      organisation: input.organisation,
+    },
   ];
   return { ok: true, record: next };
 }
@@ -193,6 +227,7 @@ export function revise(record: ClinicalRecord, input: ReviseInput): AdvanceResul
     safetyReviewDate: undefined,
     approvedBy: undefined,
     approvedAt: undefined,
+    approvedByCredentials: undefined,
     notes: input.note,
     history: [
       ...record.history,
@@ -220,5 +255,6 @@ export function clinicalLine(record: ClinicalRecord): string {
   if (record.reference) parts.push(`ref: ${record.reference}`);
   if (record.clinicalReviewer) parts.push(`clinical: ${record.clinicalReviewer} ${record.clinicalReviewDate ?? ''}`.trim());
   if (record.safetyReviewer) parts.push(`safety: ${record.safetyReviewer} ${record.safetyReviewDate ?? ''}`.trim());
+  if (record.approvedByCredentials) parts.push(`credentials: ${record.approvedByCredentials}`);
   return parts.join(' · ');
 }

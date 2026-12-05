@@ -353,6 +353,11 @@ export default function AnalyticsScreen({ navigation }: Props) {
           ) : session ? (
             <View style={{ gap: 6 }}>
               <Text style={styles.note}>{`Signed in: ${session.displayName} · ${session.role.replace('_', ' ')}`}</Text>
+              <Text style={styles.note}>
+                {session.credentials
+                  ? `Credentials on file: ${session.credentials}${session.organisation ? ` · ${session.organisation}` : ''}`
+                  : 'No credentials are recorded for this reviewer account, so an approval step will be refused. A name alone is not a clinical review record.'}
+              </Text>
               <View style={styles.reviewForm}>
                 <TextInput
                   style={[styles.reviewInput, styles.reviewInputDate]}
@@ -404,6 +409,16 @@ export default function AnalyticsScreen({ navigation }: Props) {
               <View key={record.id} style={{ gap: 4 }}>
                 <Text style={styles.note}>{`• ${record.id} — ${clinicalLabel(record)}`}</Text>
                 <Text style={styles.reason}>{clinicalLine(record)}</Text>
+                {record.history.length > 0 ? (
+                  <Text style={styles.note}>
+                    {`Trail: ${record.history
+                      .map(
+                        (entry) =>
+                          `${entry.at} ${entry.actor}${entry.credentials ? ` (${entry.credentials})` : ''} → ${entry.stage}`,
+                      )
+                      .join(' · ')}`}
+                  </Text>
+                ) : null}
                 {role ? (
                   <Pressable
                     onPress={() => void signReview(record.id)}

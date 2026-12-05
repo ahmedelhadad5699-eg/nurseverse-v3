@@ -9,6 +9,8 @@
 // works offline.
 
 import { loadAllContent } from '../content/repository';
+import { stageFromStatus } from '../content/evidenceMeta';
+import { isReviewRequired, type ClinicalStage } from '../engine/clinicalReview';
 import type { ContentCitation } from './types';
 
 type Passage = {
@@ -17,6 +19,8 @@ type Passage = {
   title: string;
   section?: string;
   text: string;
+  /** Clinical review stage of the item behind this passage. */
+  stage: ClinicalStage;
   /** Term frequencies for scoring. */
   terms: Map<string, number>;
   length: number;
@@ -43,7 +47,7 @@ let avgLength = 0;
 
 function addPassage(
   out: Passage[],
-  item: { id: string; kind: 'lesson' | 'question'; title: string; section?: string; text: string },
+  item: { id: string; kind: 'lesson' | 'question'; title: string; section?: string; text: string; stage: ClinicalStage },
 ): void {
   const terms = new Map<string, number>();
   const tokens = tokenize(item.text);
@@ -68,7 +72,15 @@ async function build(): Promise<Passage[]> {
   const { lessons, quizzes } = await loadAllContent();
   const passages: Passage[] = [];
 
+  // A question inherits the review stage of the lesson that teaches it; a
+  // question explicitly marked draft is draft whatever its set says.
+  const stageBySet = new Map<string, ClinicalStage>();
   for (const lesson of lessons) {
+    if (lesson.quizSetId) stageBySet.set(lesson.quizSetId, stageFromStatus(lesson.status));
+  }
+
+  for (const lesson of lessons) {
+    const stage = stageFromStatus(lesson.status);
     for (const section of lesson.sections ?? []) {
       addPassage(passages, {
         id: lesson.id,
@@ -76,11 +88,13 @@ async function build(): Promise<Passage[]> {
         title: lesson.title,
         section: section.title,
         text: `${lesson.title}. ${section.title}. ${section.bodyEn} ${(section.keyPoints ?? []).join(' ')}`,
+        stage: section.draft ? 'draft' : stage,
       });
     }
   }
 
   for (const set of quizzes) {
+    const setStage = stageBySet.get(set.id) ?? 'draft';
     for (const question of set.questions) {
       addPassage(passages, {
         id: question.id,
@@ -88,6 +102,7 @@ async function build(): Promise<Passage[]> {
         title: set.title,
         section: question.question,
         text: `${question.question} ${question.explanation}`,
+        stage: question.draft ? 'draft' : setStage,
       });
     }
   }
@@ -121,6 +136,21 @@ function score(passage: Passage, queryTerms: string[]): number {
   return total;
 }
 
+/**
+ * Approved content ranks ahead of content that is still under review.
+ *
+ * The tutor's answers are only as trustworthy as the passages behind them, so a
+ * validated passage that is relevant beats a draft that is slightly more
+ * relevant. The draft is still retrievable (it may be the only material on the
+ * topic) and it keeps its review flag, so the answer can say plainly that it is
+ * drawn from content awaiting clinical review.
+ */
+export const APPROVED_BOOST = 1.6;
+
+function isApprovedStage(stage: ClinicalStage): boolean {
+  return stage === 'approved' || stage === 'published';
+}
+
 /** Rank passages for a query. Returns the top `k` citations. */
 export async function searchContent(query: string, k = 5): Promise<ContentCitation[]> {
   const passages = await buildIndex();
@@ -128,9 +158,13 @@ export async function searchContent(query: string, k = 5): Promise<ContentCitati
   if (queryTerms.length === 0) return [];
 
   const scored = passages
-    .map((passage) => ({ passage, s: score(passage, queryTerms) }))
+    .map((passage) => ({
+      passage,
+      s: score(passage, queryTerms) * (isApprovedStage(passage.stage) ? APPROVED_BOOST : 1),
+      approved: isApprovedStage(passage.stage),
+    }))
     .filter((row) => row.s > 0)
-    .sort((a, b) => b.s - a.s)
+    .sort((a, b) => (b.approved === a.approved ? b.s - a.s : a.approved ? -1 : 1))
     .slice(0, k);
 
   return scored.map(({ passage, s }) => ({
@@ -140,6 +174,8 @@ export async function searchContent(query: string, k = 5): Promise<ContentCitati
     section: passage.section,
     text: passage.text,
     score: Math.round(s * 100) / 100,
+    stage: passage.stage,
+    reviewRequired: isReviewRequired({ stage: passage.stage }),
   }));
 }
 
