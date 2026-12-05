@@ -1046,7 +1046,140 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "ادعم الاختيار بما يشمل الطويلة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 24-year-old woman comes for contraception. She has never used a method and wants the pill because her friend takes it. She has migraine attacks with flashing lights before the headache, about twice a month. Her blood pressure is normal, she does not smoke, and she has no other health problems.",
+      patientAr: "ست 24 سنة جاية تطلب وسيلة منع حمل. عمرها ما استخدمت وسيلة وعايزة الحبوب لأن صاحبتها بتاخدها. عندها نوبات صداع نصفي مع إضاءة بتلمع قبل الوجع، حوالي مرتين في الشهر. ضغطها طبيعي، ما بتدخنش، ومفيش مشاكل صحية تانية.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "116/72 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "76/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.6 C"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "64 kg"
+        },
+        {
+          label: "BMI",
+          labelAr: "مؤشر كتلة الجسم",
+          value: "24"
+        },
+        {
+          label: "Migraine",
+          labelAr: "الصداع النصفي",
+          value: "with aura, twice monthly"
+        },
+        {
+          label: "Smoking",
+          labelAr: "التدخين",
+          value: "none"
+        }
+      ],
+      reasoningEn: "The combined pill is not the right choice for her, and the reason is the flashing lights: a migraine with aura raises the risk of a stroke, and the oestrogen in the combined pill raises it further, which is why the guidance lists it as a reason not to use that method. This is not a small print point, it is the whole consultation. What she can use is the group of methods that do not contain oestrogen, and there are several with different advantages: the progestogen-only pill, the implant, the injection and the coil, plus the barrier methods and the emergency options. Her choice is made with her, weighing how she feels about bleeding changes, privacy, and how often she wants to think about it.",
+      reasoningAr: "الحبوب المركبة مش الاختيار الصح ليها، والسبب هو الإضاءة اللامعة: الصداع النصفي مع أورة بيرفع خطر الجلطة الدماغية، والأستروجين في الحبوب المركبة بيرفعه أكتر، وعشان كده الدليل بيسردها كسبب لعدم استخدام الوسيلة دي. دي مش نقطة صغيرة في الورق، دي الاستشارة كلها. اللي تقدر تستخدمه هو مجموعة الوسائل اللي مفيهاش أستروجين، وفيهم كذا واحد بفوايد مختلفة: حبوب البروجستين فقط، والكبسولة، والحقنة، واللولب، بالإضافة للوسائل الحاجزة وخيارات الطوارئ. اختيارها بيتعمل معاها، بوزن إحساسها تجاه تغير النزيف والخصوصية وقد ايه عايزة تفكر فيه.",
+      steps: [
+        {
+          en: "Ask about the headaches properly: whether there is an aura, what it looks like, how often, and whether it is diagnosed, and record it, because it changes the options.",
+          ar: "اسأل عن الصداع صح: فيه أورة، شكلها ايه، كام مرة، وهل متشخص، وسجّله، لأنه بيغير الخيارات."
+        },
+        {
+          en: "Take the history that decides the method: blood pressure, smoking, weight, medicines, previous clots, and family history, and record each answer.",
+          ar: "خد التاريخ اللي بيقرر الوسيلة: الضغط، والتدخين، والوزن، والأدوية، وجلطات سابقة، والتاريخ العائلي، وسجّل كل جواب."
+        },
+        {
+          en: "Report the migraine with aura and ask the doctor to confirm which methods are excluded, and record the decision and who made it.",
+          ar: "بلّغ بالصداع النصفي مع الأورة واطلب من الطبيب تأكيد الوسائل المستبعدة، وسجّل القرار ومين اتخذه."
+        },
+        {
+          en: "Present the methods she can use with their real differences: how they are used, the effect on bleeding, the privacy, the side effects and how quickly they return to normal after stopping.",
+          ar: "اعرض الوسائل اللي تقدر تستخدمها بفروقها الحقيقية: طريقة الاستخدام، وتأثيرها على النزيف، والخصوصية، والأعراض الجانبية، وسرعة الرجوع للطبيعي بعد الوقف."
+        },
+        {
+          en: "Cover how the chosen method is started and what to do if a dose is late or a pill is missed, as the protocol says for that method.",
+          ar: "غطِّ إزاي الوسيلة المختارة بتبدأ وتعمل ايه لو جرعة اتأخرت أو حبة اتفوتت، زي ما البروتوكول بيقول للوسيلة دي."
+        },
+        {
+          en: "Cover the protection from infections separately, because contraception is not protection, and say it plainly.",
+          ar: "غطِّ الحماية من العدوى بشكل منفصل، لأن منع الحمل مش حماية، وقولها بوضوح."
+        },
+        {
+          en: "Explain the emergency option and the time limit the protocol names, so she knows where to go if a method fails.",
+          ar: "اشرح خيار الطوارئ والمدة اللي البروتوكول بيسميها، عشان تعرف تروح فين لو الوسيلة فشلت."
+        },
+        {
+          en: "Record the choice, the advice given and the follow-up, and check she can repeat the two things that matter for her method.",
+          ar: "سجّل الاختيار والنصيحة والمتابعة، واتأكد إنها تقدر تكرر الحاجتين المهمين لوسيلتها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving the combined pill because her friend takes it.",
+          ar: "تدي الحبوب المركبة لأن صاحبتها بتاخدها."
+        },
+        {
+          en: "Not asking about the headaches before prescribing.",
+          ar: "ما تسألش عن الصداع قبل الوصف."
+        },
+        {
+          en: "Telling her the aura is not important because the headache is mild.",
+          ar: "تقولها الأورة مش مهمة لأن الصداع خفيف."
+        },
+        {
+          en: "Telling her contraception protects her from infections.",
+          ar: "تقولها منع الحمل بيحميها من العدوى."
+        },
+        {
+          en: "Sending her away to think about it with no method at all.",
+          ar: "تصرفها تفكر بدون أي وسيلة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A new severe headache, weakness or numbness in one side, trouble speaking or a change in vision while on hormonal treatment needs urgent review and stopping the method as the protocol says.",
+          ar: "صداع شديد جديد، أو ضعف أو تنميل في ناحية، أو صعوبة كلام، أو تغير في الرؤية أثناء علاج هرموني، محتاج مراجعة عاجلة ووقف الوسيلة زي ما البروكول بيقول."
+        },
+        {
+          en: "Chest pain, breathlessness or a swollen painful leg needs urgent assessment for a clot.",
+          ar: "ألم صدر، أو نهجان، أو رجل متورمة مؤلمة، محتاج تقييم عاجل لجلطة."
+        },
+        {
+          en: "Severe abdominal pain or a missed period with pain needs review, because pregnancy outside the uterus is a possibility.",
+          ar: "وجع شديد في البطن، أو دورة متأخرة مع وجع، محتاج مراجعة، لأن الحمل خارج الرحم احتمال."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why can't I take the pill my friend takes?",
+          qAr: "ليه ما اقدرش آخد الحبوب اللي صاحبتي بتاخدها؟",
+          a: "Because of the flashing lights before your headaches. A migraine with aura raises the risk of a stroke, and the oestrogen in the combined pill raises it further, so that method is not safe for you. There are several methods without oestrogen that suit you.",
+          aAr: "بسبب الإضاءة اللامعة قبل الصداع. الصداع النصفي مع أورة بيرفع خطر الجلطة الدماغية، والأستروجين في الحبوب المركبة بيرفعه أكتر، فالوسيلة دي مش آمنة ليك. فيه كذا وسيلة بدون أستروجين تناسبك."
+        },
+        {
+          q: "Are the other methods as good?",
+          qAr: "الوسائل التانية بنفس القوة؟",
+          a: "Some are more effective than the pill, like the implant and the coil, and the progestogen-only pill works well when it is taken on time. The right one depends on what matters to you: bleeding pattern, privacy, and how much you want to think about it day to day.",
+          aAr: "بعضها أقوى من الحبوب، زي الكبسولة واللولب، وحبوب البروجستين فقط بتشتغل كويس لما تتاخد في وقتها. المناسب بيتوقف على اللي يهمك: نمط النزيف، والخصوصية، وقد ايه عايزة تفكري فيه كل يوم."
+        },
+        {
+          q: "What if a method fails?",
+          qAr: "لو الوسيلة فشلت؟",
+          a: "There is emergency contraception, and the sooner it is used the better it works, with a time limit the clinic will tell you. If a period is late after a failure, a test is done rather than waiting.",
+          aAr: "فيه منع حمل طوارئ، وكل ما يستخدم أسرع بيشتغل أحسن، بمدة محددة العيادة هتقولها. لو الدورة اتأخرت بعد فشل، بيتعمل تحليل بدل الانتظار."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-006",
@@ -1147,7 +1280,140 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "اعرض الإرشاد واحترم قرار الإيقاف"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 33-year-old woman and her husband come to the fertility clinic. They have been trying for a year and a half. Her cycles are regular every 29 days. Her husband has not been tested. She asks whether she should have an operation to check her tubes first, because a friend had one.",
+      patientAr: "ست 33 سنة وجوزها جايين عيادة الخصوبة. بيحاولوا من سنة ونص. دورتها منتظمة كل 29 يوم. جوزها ما اتعملوش أي تحليل. بتسأل هل لازم تعمل عملية تشوف الأنابيب الأول، لأن صاحبتها عملت واحدة.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "118/76 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "74/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "68 kg"
+        },
+        {
+          label: "BMI",
+          labelAr: "مؤشر كتلة الجسم",
+          value: "25"
+        },
+        {
+          label: "Cycle length",
+          labelAr: "طول الدورة",
+          value: "29 days, regular"
+        },
+        {
+          label: "Years trying",
+          labelAr: "مدة المحاولة",
+          value: "18 months"
+        }
+      ],
+      reasoningEn: "At eighteen months of trying at her age the couple meets the point where assessment is offered, and the order of the tests is what matters: the man's semen analysis is simple, cheap and quick, and it is done first because it finds a cause in a large share of couples and because it spares her tests she may not need. Her regular cycles suggest she is ovulating, so the checks are about confirming that, looking at the tubes and the uterus, and looking at the sperm. The operation her friend had is not the first step: it is done when there is a reason for it, because it is invasive and carries risks. The plan is offered to the couple, and the husband's part is not optional.",
+      reasoningAr: "بعد 18 شهر محاولة في سنها الاتنين وصلوا لنقطة عرض التقييم، وترتيب التحاليل هو المهم: تحليل السائل المنوي للرجل بسيط ورخيص وسريع، وبيتعمل الأول لأنه بيلاقي سبب في نسبة كبيرة من الأزواج ولأنه بيوفر عليها تحاليل مش محتاجاها. دورتها المنتظمة بتقول إنها بتتبيض، فالفحوصات بتأكد ده وتبص على الأنابيب والرحم والحيوانات المنوية. العملية اللي صاحبتها عملتها مش الخطوة الأولى: بتتعمل لما فيه سبب لها، لأنها تدخلية وليها مخاطر. الخطة بتتعرض على الاتنين، ودور جوزها مش اختياري.",
+      steps: [
+        {
+          en: "Take the history from both of them: how long they have been trying, previous pregnancies, operations, infections, medicines, smoking and work exposure, and record it for each.",
+          ar: "خد التاريخ من الاتنين: مدة المحاولة، وأي حمل سابق، وعمليات، والتهابات، وأدوية، وتدخين، وتعرّض في الشغل، وسجّله لكل واحد."
+        },
+        {
+          en: "Explain that the semen analysis comes first, why it is first, and how it is arranged, and record that it was discussed with both of them.",
+          ar: "اشرح إن تحليل السائل المنوي بييجي الأول، وليه، وإزاي بيتعمل، وسجّل إنه اتناقش مع الاتنين."
+        },
+        {
+          en: "Cover the tests the guideline names for her, in the order the doctor sets, and what each one is looking for, without promising that all of them are needed.",
+          ar: "غطِّ التحاليل اللي الدليل بيسميها ليها، بالترتيب اللي الطبيب بيحدده، وكل واحد بيدور على ايه، بدون ما توعد إن كلهم مطلوبين."
+        },
+        {
+          en: "Answer the operation question honestly: it is not the first step, it is done for a reason, and it is the doctor's decision with her after the simpler tests.",
+          ar: "جاوب سؤال العملية بصدق: مش الخطوة الأولى، وبتتعمل لسبب، وقرارها للطبيب معاها بعد التحاليل الأبسط."
+        },
+        {
+          en: "Cover the things they can change now that the protocol names: smoking, alcohol, weight, folic acid, and the timing of intercourse.",
+          ar: "غطِّ الحاجات اللي يقدروا يغيروها دلوقتي واللي البروتوكول بيسميها: التدخين، والكحول، والوزن، والفوليك أسيد، وتوقيت الجماع."
+        },
+        {
+          en: "Ask how they are coping and record it, because a year and a half of trying carries a real strain and the clinic has support for it.",
+          ar: "اسأل هما عاملين ايه وسجّله، لأن سنة ونص محاولة فيها ضغط حقيقي والعيادة عندها دعم لده."
+        },
+        {
+          en: "Set the follow-up for the results and explain what happens at each stage, so they are not left waiting without a plan.",
+          ar: "حدد متابعة النتائج واشرح بيحصل ايه في كل مرحلة، عشان ما يفضلوش مستنيين بدون خطة."
+        },
+        {
+          en: "Record the plan, the tests requested and what was taught to each of them.",
+          ar: "سجّل الخطة والتحاليل المطلوبة واللي اتعلم لكل واحد منهم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Sending her for a tubal operation before the husband is tested.",
+          ar: "تبعتها لعملية على الأنابيب قبل ما جوزها يتفحص."
+        },
+        {
+          en: "Telling her the regular cycles prove everything is fine.",
+          ar: "تقولها الدورة المنتظمة بتثبت إن كل حاجة تمام."
+        },
+        {
+          en: "Blaming one partner for the delay.",
+          ar: "تلوم طرف واحد على التأخير."
+        },
+        {
+          en: "Promising a pregnancy after the tests.",
+          ar: "توعد بحمل بعد التحاليل."
+        },
+        {
+          en: "Not asking about smoking and weight because the tests are the focus.",
+          ar: "ما تسألش عن التدخين والوزن لأن التحاليل هي التركيز."
+        }
+      ],
+      escalate: [
+        {
+          en: "Severe pelvic pain, fever or a foul discharge needs same-day review, because an infection can damage the tubes.",
+          ar: "وجع شديد في الحوض، أو حرارة، أو إفرازات بريحة، محتاج مراجعة نفس اليوم، لأن العدوى ممكن تأذي الأنابيب."
+        },
+        {
+          en: "A missed period with pain or bleeding needs urgent review while they are in the fertility process.",
+          ar: "دورة متأخرة مع وجع أو نزيف محتاجة مراجعة عاجلة وهما في مسار الخصوبة."
+        },
+        {
+          en: "A very low mood, hopelessness or thoughts of self-harm need immediate support and referral, not a later appointment.",
+          ar: "مزاج منخفض جدًا، أو يأس، أو أفكار إيذاء نفس، محتاج دعم وتحويل فوري، مش ميعاد بعدين."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does my husband need testing first?",
+          qAr: "ليه جوزي يتفحص الأول؟",
+          a: "Because the semen analysis is quick, inexpensive and finds a cause in a large share of couples, and doing it first can save you tests you may not need. It is also fair: the assessment is about the couple, not about one of you.",
+          aAr: "لأن تحليل السائل المنوي سريع وغير مكلف وبيلاقي سبب في نسبة كبيرة من الأزواج، وعمله الأول بيوفر عليك تحاليل مش محتاجاها. وهو عدل كمان: التقييم عن الاتنين مش عن واحد."
+        },
+        {
+          q: "Should I have the operation to check my tubes?",
+          qAr: "أعمل العملية عشان أشوف الأنابيب؟",
+          a: "Not as a first step. The tubes are checked when there is a reason to check them, and after the simpler tests, because the operation is invasive. Your doctor will say when it is worth it and why.",
+          aAr: "مش كخطوة أولى. الأنابيب بتتفحص لما فيه سبب لفحصها، وبعد التحاليل الأبسط، لأن العملية تدخلية. طبيبك هيقول امتى تستاهل وليه."
+        },
+        {
+          q: "Does my regular cycle mean I'm ovulating?",
+          qAr: "دورتي المنتظمة معناها إني بتبيض؟",
+          a: "It is a good sign, because regular cycles usually mean ovulation is happening, but it is confirmed with the test the guideline names rather than assumed. Regular cycles do not check the tubes or the sperm.",
+          aAr: "دي علامة كويسة، لأن الدورات المنتظمة عادة معناها فيه تبويض، لكن بيتأكد بالتحليل اللي الدليل بيسميه مش بيتفترض. الدورات المنتظمة مش بتفحص الأنابيب ولا الحيوانات المنوية."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-007",
@@ -1247,7 +1513,150 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "علّم وجبات صغيرة وأليافاً وسوائل وتمارين"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 28-year-old woman is 32 weeks pregnant with her first baby. She comes to the clinic saying she is breathless climbing the stairs, she has heartburn at night, and her ankles swell by the evening. She is worried something is wrong. She has no chest pain, no cough and no bleeding.",
+      patientAr: "ست 28 سنة حامل في الأسبوع 32 بأول بيبي. جاية العيادة بتقول بتنهج على السلالم، وعندها حرقان في الليل، وكواحلها بتتورم بالليل. خايفة يكون فيه حاجة غلط. مفيش ألم صدر ولا كحة ولا نزيف.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "112/70 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "92/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "10.6 g/dL"
+        },
+        {
+          label: "Fundal height",
+          labelAr: "ارتفاع قاع الرحم",
+          value: "32 cm"
+        },
+        {
+          label: "Ankles",
+          labelAr: "الكواحل",
+          value: "mild swelling, both, better in the morning"
+        },
+        {
+          label: "Urine protein",
+          labelAr: "بروتين البول",
+          value: "negative"
+        }
+      ],
+      reasoningEn: "Most of what she describes is the expected change of late pregnancy: the blood volume rises so the haemoglobin falls a little, the growing uterus pushes on the stomach so the heartburn comes at night, the veins in the legs are under more pressure so the ankles swell by the evening, and the diaphragm is pushed up so the stairs feel harder. That is the reassuring part, and it is only safe to say it after the checks: a normal blood pressure, no protein in the urine, a normal oxygen level, an even swelling in both ankles that is better in the morning, and no cough or chest pain. What would change the answer completely is breathlessness at rest, a swelling in one leg only, a cough, chest pain, a headache with visual changes, or a blood pressure that is up.",
+      reasoningAr: "معظم اللي بتوصفه هو التغير المتوقع في آخر الحمل: حجم الدم بيزيد فالهيموجلوبين بينزل شوية، والرحم الكبير بيضغط على المعدة فالحرقان بييجي بالليل، وأوردة الرجلين تحت ضغط أكتر فالكواحل بتتورم بالليل، والحجاب الحاجز مرفوع فالسلالم بتبقى أصعب. ده الجزء المطمن، وهو آمن تقوله بعد الفحوصات: ضغط طبيعي، ومفيش بروتين في البول، وأكسجين طبيعي، وتورم متساوي في الكاحلين وأحسن الصبح، ومفيش كحة ولا ألم صدر. اللي بيغير الجواب خالص هو نهجان وهي ساكنة، أو تورم في رجل واحدة بس، أو كحة، أو ألم صدر، أو صداع مع تغير في الرؤية، أو ضغط طالع.",
+      steps: [
+        {
+          en: "Take the full set of observations and record them, including the blood pressure, the oxygen and the urine protein, because the reassurance depends on them.",
+          ar: "خد مجموعة العلامات كاملة وسجّلها، بالضغط والأكسجين وبروتين البول، لأن الطمأنة معتمدة عليهم."
+        },
+        {
+          en: "Ask the questions that separate the expected from the dangerous: breathlessness at rest, a cough, chest pain, swelling in one leg, headache, visual changes and bleeding.",
+          ar: "اسأل الأسئلة اللي بتفرق المتوقع من الخطير: نهجان وهي ساكنة، وكحة، وألم صدر، وتورم في رجل واحدة، وصداع، وتغير في الرؤية، ونزيف."
+        },
+        {
+          en: "Examine and record what the protocol names: both ankles, the chest, the fundal height and the fetal heartbeat, so the picture is complete.",
+          ar: "افحص وسجّل اللي البروتوكول بيسميه: الكاحلين، والصدر، وارتفاع قاع الرحم، ونبض الجنين، عشان الصورة تكمل."
+        },
+        {
+          en: "Report the findings and the haemoglobin to the doctor, and ask whether any test is needed, rather than deciding it is all normal yourself.",
+          ar: "بلّغ الطبيب بالنتائج والهيموجلوبين، واسأل هل فيه تحليل مطلوب، بدل ما تقرر بنفسك إنه كله طبيعي."
+        },
+        {
+          en: "Explain each symptom in plain words: why the breathlessness comes with effort, why the heartburn is worse lying down, and why the swelling is in both ankles and better in the morning.",
+          ar: "اشرح كل عرض بكلام بسيط: ليه النهجان بييجي مع المجهود، وليه الحرقان بيوحّش وهو نايمة، وليه التورم في الكاحلين وأحسن الصبح."
+        },
+        {
+          en: "Cover the measures the protocol allows: smaller meals and staying upright after eating for the heartburn, rest with the legs up, iron as ordered, and the activity she can keep doing.",
+          ar: "غطِّ التدابير اللي البروتوكول بيسمح بيها: وجبات أصغر والبعد عن الاستلقاء بعد الأكل للحرقان، وراحة مع رفع الرجلين، وحديد زي ما مطلوب، والنشاط اللي تقدر تكمل عليه."
+        },
+        {
+          en: "Teach the warning signs that mean come in the same day, in words she can repeat to her family.",
+          ar: "علّمها علامات الخطر اللي معناها تيجي نفس اليوم، بكلام تقدر تكرره لأهلها."
+        },
+        {
+          en: "Record the advice, the plan and the next appointment, and check she can repeat the warning signs.",
+          ar: "سجّل النصيحة والخطة والميعاد الجاي، واتأكد إنها تقدر تكرر علامات الخطر."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her it is all normal without checking the blood pressure and the urine.",
+          ar: "تقولها كله طبيعي بدون فحص الضغط والبول."
+        },
+        {
+          en: "Dismissing the breathlessness without asking about breathlessness at rest.",
+          ar: "تهاون في النهجان بدون سؤال عن نهجان وهي ساكنة."
+        },
+        {
+          en: "Telling her to stop all activity until the baby comes.",
+          ar: "تقولها توقف كل نشاط لحد الولادة."
+        },
+        {
+          en: "Reassuring her about one swollen leg as normal pregnancy swelling.",
+          ar: "تطمنها على تورم رجل واحدة كتورم حمل طبيعي."
+        },
+        {
+          en: "Not checking the haemoglobin because she looks well.",
+          ar: "ما تفحصش الهيموجلوبين لأنها بتبان كويسة."
+        }
+      ],
+      escalate: [
+        {
+          en: "Breathlessness at rest, chest pain, a cough or a saturation that is low needs urgent assessment, because a clot in the lung is a real risk in pregnancy.",
+          ar: "نهجان وهي ساكنة، أو ألم صدر، أو كحة، أو تشبع واطي، محتاج تقييم عاجل، لأن جلطة في الرئة خطر حقيقي في الحمل."
+        },
+        {
+          en: "Swelling in one leg only, especially with pain in the calf, needs same-day review.",
+          ar: "تورم في رجل واحدة بس، خصوصًا مع وجع في السمانة، محتاج مراجعة نفس اليوم."
+        },
+        {
+          en: "A headache with visual changes, upper abdominal pain, or a blood pressure that is up needs immediate review for pre-eclampsia.",
+          ar: "صداع مع تغير في الرؤية، أو وجع في أعلى البطن، أو ضغط طالع، محتاج مراجعة فورية لتسمم الحمل."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is something wrong with the baby?",
+          qAr: "فيه حاجة غلط في البيبي؟",
+          a: "The checks are reassuring: the blood pressure, the urine, the oxygen and the growth all look as expected, and the fetal heartbeat is recorded. The breathlessness, the heartburn and the evening swelling fit the changes of late pregnancy. If anything changes you will be seen the same day.",
+          aAr: "الفحوصات مطمنة: الضغط والبول والأكسجين والنمو كلهم زي المتوقع، ونبض الجنين مسجل. النهجان والحرقان وتورم آخر النهار بيتوافقوا مع تغيرات آخر الحمل. لو أي حاجة اتغيرت هتتشافي نفس اليوم."
+        },
+        {
+          q: "Why am I so breathless?",
+          qAr: "ليه بنهج كده؟",
+          a: "Because the growing uterus pushes the diaphragm up and the body is carrying more blood, so the same stairs take more effort. It is different from breathlessness at rest or with chest pain, which would need checking straight away.",
+          aAr: "لأن الرحم الكبير بيرفع الحجاب الحاجز والجسم شايل دم أكتر، فنفس السلالم بتاخد مجهود أكبر. ده مختلف عن نهجان وهي ساكنة أو مع ألم صدر، ودول محتاجين فحص فورًا."
+        },
+        {
+          q: "Why is the swelling in both ankles and not one?",
+          qAr: "ليه التورم في الكاحلين مش في واحدة؟",
+          a: "Because both legs are under the same pressure from the weight of the uterus on the veins, and it settles overnight when you lie down. Swelling in one leg only is a different thing and needs checking the same day.",
+          aAr: "لأن الرجلين تحت نفس الضغط من وزن الرحم على الأوردة، وبيهدى بالليل لما تنامي. التورم في رجل واحدة حاجة تانية ومحتاج فحص نفس اليوم."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-008",
@@ -1347,7 +1756,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "سجّل الخيارات المستنيرة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 26-year-old woman comes for her first antenatal visit at ten weeks. She is happy but has many questions. She is not taking folic acid, she smokes ten cigarettes a day, and she has not had a cervical screening test. She has no bleeding or pain.",
+      patientAr: "ست 26 سنة جاية أول زيارة حمل في الأسبوع 10. مبسوطة لكن عندها أسئلة كتير. مش بتاخد فوليك أسيد، وبتدخن عشر سجاير في اليوم، وعمرها ما عملت مسحة عنق الرحم. مفيش نزيف ولا وجع.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "110/68 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "78/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "58 kg"
+        },
+        {
+          label: "Height",
+          labelAr: "الطول",
+          value: "162 cm"
+        },
+        {
+          label: "Smoking",
+          labelAr: "التدخين",
+          value: "10 cigarettes a day"
+        },
+        {
+          label: "Urine protein",
+          labelAr: "بروتين البول",
+          value: "negative"
+        },
+        {
+          label: "Urine glucose",
+          labelAr: "سكر البول",
+          value: "negative"
+        }
+      ],
+      reasoningEn: "The first visit is where the whole pregnancy is set up, and the four things that change the outcome are looked at first: the folic acid, the smoking, the blood pressure with the urine, and the screening she is due. Folic acid matters most in the first weeks, when the baby's spine is forming, so it is started now and continued for the time the guideline names. The smoking is the single thing she can change that makes the biggest difference, and it is raised as help rather than as blame, because a plan she can follow works better than a warning. The booking bloods and the screening tests are explained with what each is for, and her questions are answered before she leaves, because a woman who understands the plan comes back to it.",
+      reasoningAr: "أول زيارة هي اللي بيتبني فيها الحمل كله، والأربع حاجات اللي بتغير النتيجة بتتبص الأول: الفوليك أسيد، والتدخين، والضغط مع البول، والتحري المستحق عليها. الفوليك أسيد مهم أكتر في أول أسابيع وقت عمود البيبي بيتكوّن، فبيبدأ دلوقتي ويكمل للمدة اللي الدليل بيسميها. التدخين هو الحاجة الواحدة اللي تقدر تغيرها وبتفرق أكتر حاجة، وبيتفتح كمساعدة مش كلوم، لأن خطة تقدر تمشي عليها بتشتغل أحسن من تحذير. تحاليل البداية وتحاليل التحري بتتشرح كل واحد ليه، وأسئلتها بتتجاب قبل ما تمشي، لأن الست اللي فاهمة الخطة بترجع لها.",
+      steps: [
+        {
+          en: "Take the full booking history as the protocol sets it out: the last period and the dates, previous pregnancies, medical and surgical history, medicines, allergies and family history, and record it.",
+          ar: "خد تاريخ البداية كامل زي ما البروتوكول بيرتبه: آخر دورة والتواريخ، والحمل السابق، والتاريخ المرضي والجراحي، والأدوية، والحساسية، والتاريخ العائلي، وسجّله."
+        },
+        {
+          en: "Take and record the observations, the weight and height, the urine test and the blood pressure, because they are the baseline everything is compared to.",
+          ar: "خد وسجّل العلامات والوزن والطول وتحليل البول والضغط، لأنهم خط الأساس اللي كل حاجة بتتقارن بيه."
+        },
+        {
+          en: "Start the folic acid as the guideline says and explain why the early weeks matter, and record that it was started.",
+          ar: "ابدأ الفوليك أسيد زي ما الدليل بيقول واشرح ليه الأسابيع الأولى مهمة، وسجّل إنه اتبدأ."
+        },
+        {
+          en: "Raise the smoking properly: ask how much, offer the stop-smoking support the service provides, and record the referral and her answer.",
+          ar: "افتح موضوع التدخين صح: اسأل عن الكمية، واعرض دعم الإقلاع اللي الخدمة بتقدمه، وسجّل الإحالة وجوابها."
+        },
+        {
+          en: "Explain the booking bloods and the screening tests she is offered, what each is for, and that some are a choice, and record what she agreed to.",
+          ar: "اشرح تحاليل البداية وتحاليل التحري المعروضة، وكل واحد ليه، وإن بعضها اختيار، وسجّل اللي وافقت عليه."
+        },
+        {
+          en: "Cover the diet and the safety advice the protocol names: the foods to avoid, the supplements, the medicines she should check before taking, and the alcohol.",
+          ar: "غطِّ نصيحة الأكل والسلامة اللي البروتوكول بيسميها: الأكل اللي تتجنبه، والمكملات، والأدوية اللي تتأكد قبل ما تاخدها، والكحول."
+        },
+        {
+          en: "Cover the cervical screening she is due, and say whether it is done now or at the time the protocol names, rather than skipping it.",
+          ar: "غطِّ مسحة عنق الرحم المستحقة عليها، وقول تتعمل دلوقتي ولا في الوقت اللي البروتوكول بيسميه، بدل ما تتخطى."
+        },
+        {
+          en: "Teach the warning signs that mean come in the same day, give her the written information, and record the plan, the next appointment and her questions.",
+          ar: "علّمها علامات الخطر اللي معناها تيجي نفس اليوم، واديها المعلومات المكتوبة، وسجّل الخطة والميعاد الجاي وأسئلتها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her folic acid is too late at ten weeks and not starting it.",
+          ar: "تقولها الفوليك أسيد اتأخر في الأسبوع 10 وما تبدأهوش."
+        },
+        {
+          en: "Telling her to stop smoking with no help offered.",
+          ar: "تقولها توقف التدخين بدون عرض مساعدة."
+        },
+        {
+          en: "Skipping the cervical screening question because she is pregnant.",
+          ar: "تفوّت سؤال المسحة لأنها حامل."
+        },
+        {
+          en: "Telling her she can take any medicine she used before.",
+          ar: "تقولها تاخد أي دوا استخدمته قبل كده."
+        },
+        {
+          en: "Doing the tests without explaining what each is for.",
+          ar: "تعمل التحاليل بدون شرح كل واحد ليه."
+        }
+      ],
+      escalate: [
+        {
+          en: "Bleeding, severe abdominal pain or shoulder-tip pain needs immediate review, because a pregnancy outside the uterus is possible in early pregnancy.",
+          ar: "نزيف، أو وجع شديد في البطن، أو وجع في كتفها، محتاج مراجعة فورية، لأن الحمل خارج الرحم ممكن في أول الحمل."
+        },
+        {
+          en: "Severe vomiting with inability to keep fluids down needs same-day review for dehydration.",
+          ar: "ترجيع شديد مع عدم القدرة على الاحتفاظ بالسوائل محتاج مراجعة نفس اليوم للجفاف."
+        },
+        {
+          en: "A fever, burning when passing urine, or a discharge with an odour needs review and treatment, because infection in pregnancy is treated, not waited out.",
+          ar: "حرارة، أو حرقان في البول، أو إفرازات بريحة، محتاجة مراجعة وعلاج، لأن العدوى في الحمل بتتعالج مش بتستنى."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is it too late to start folic acid?",
+          qAr: "اتأخرت على الفوليك أسيد؟",
+          a: "It is not too late to start. The early weeks matter most for the spine, which is why it is recommended before pregnancy, but starting now still gives you the benefit for the rest of the first part of the pregnancy, and it continues for the time the guideline names.",
+          aAr: "مش متأخر إنك تبدأيه. الأسابيع الأولى أهم للعمود الفقري، وعشان كده بيتنصح بيه قبل الحمل، لكن البدء دلوقتي لسه بيديك الفايدة لبقية أول الحمل، وبيكمل للمدة اللي الدليل بيسميها."
+        },
+        {
+          q: "How bad is smoking for the baby?",
+          qAr: "التدخين مضر للبيبي قد ايه؟",
+          a: "It is one of the biggest things that can be changed. It raises the risk of the baby being small and of early birth, and stopping at any point helps. There is support that works, and it is offered here, not left to willpower.",
+          aAr: "ده واحد من أكبر الحاجات اللي ينفع تتغير. بيرفع خطر إن البيبي يبقى صغير وإن الولادة تيجي بدري، والوقف في أي وقت بيساعد. فيه دعم بيشتغل، وبيتعرض هنا، مش بيتساب للإرادة لوحدها."
+        },
+        {
+          q: "Do I need the cervical screening now?",
+          qAr: "محتاجة المسحة دلوقتي؟",
+          a: "It is not usually done during pregnancy unless it is due and the team decides the timing. What matters is that it is not forgotten: it is recorded and arranged for the right time, because screening is part of your health and not only the pregnancy.",
+          aAr: "عادة مش بتتعمل في الحمل إلا لو مستحقة والفريق بيقرر التوقيت. المهم إنها ما تتنسيش: بتتسجل وتترتب في الوقت الصح، لأن التحري جزء من صحتك مش الحمل بس."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-009",
