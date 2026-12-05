@@ -13,11 +13,11 @@ describe('levelContent', () => {
   beforeEach(async () => {
     resetContentCache();
     await AsyncStorage.clear();
-    (global as unknown as { fetch: jest.Mock }).fetch = jest.fn(async () => ({
+    (global as unknown as { fetch: unknown }).fetch = jest.fn(async () => ({
       ok: true,
       status: 200,
       json: async () => level3,
-    })) as unknown as typeof fetch;
+    }));
   });
 
   it('fetches a level once and serves it from memory afterwards', async () => {
@@ -25,7 +25,7 @@ describe('levelContent', () => {
     const second = await loadLevel(3);
     expect(first.level).toBe(3);
     expect(second.lessons).toHaveLength(1);
-    expect((global.fetch as jest.Mock).mock.calls).toHaveLength(1);
+    expect((global as unknown as { fetch: jest.Mock }).fetch.mock.calls).toHaveLength(1);
   });
 
   it('writes the level to device storage so it opens offline', async () => {
@@ -38,9 +38,9 @@ describe('levelContent', () => {
   it('opens a stored level with no network at all', async () => {
     await AsyncStorage.setItem('nv.content.v1.level-03', JSON.stringify(level3));
     resetContentCache();
-    (global as unknown as { fetch: jest.Mock }).fetch = jest.fn(async () => {
+    (global as unknown as { fetch: unknown }).fetch = jest.fn(async () => {
       throw new Error('offline');
-    }) as unknown as typeof fetch;
+    });
 
     const content = await loadLevel(3);
     expect(content.quizzes[0].id).toBe('q3');
@@ -51,6 +51,6 @@ describe('levelContent', () => {
     resetContentCache();
     const content = await loadLevel(3);
     expect(content.level).toBe(3);
-    expect(global.fetch).toHaveBeenCalled();
+    expect((global as unknown as { fetch: jest.Mock }).fetch).toHaveBeenCalled();
   });
 });
