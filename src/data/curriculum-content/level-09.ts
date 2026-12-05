@@ -1065,7 +1065,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "علّم الالتزام والنوبات وعلامات الخطر"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 26-year-old man comes to the clinic with three months of cramping abdominal pain, mostly on the right side, and six loose stools a day. He has lost seven kilograms, has mouth ulcers, and a painful lump beside his back passage that leaks. He is exhausted and has stopped going out with friends.",
+      patientAr: "راجل 26 سنة جه العيادة بتلات شهور وجع بطن مغصي، أغلب الوقت في الناحية اليمين، وست مرات براز لين في اليوم. نزل سبع كيلو، وعنده قرح في بقه، وكتلة مؤلمة جنب فتحة الشرج بتنزل إفرازات. تعبان جدًا وبطّل يخرج مع صحابه.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "112/68 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.9 C"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "58 kg"
+        },
+        {
+          label: "Weight three months ago",
+          labelAr: "الوزن من تلات شهور",
+          value: "65 kg"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "10.4 g/dL"
+        },
+        {
+          label: "CRP",
+          labelAr: "بروتين سي التفاعلي",
+          value: "45 mg/L"
+        },
+        {
+          label: "Albumin",
+          labelAr: "الألبومين",
+          value: "30 g/L"
+        },
+        {
+          label: "Stools per day",
+          labelAr: "مرات البراز في اليوم",
+          value: "6"
+        }
+      ],
+      reasoningEn: "Pain on the right side, diarrhoea, weight loss, mouth ulcers and a fistula beside the back passage together point at Crohn's disease, and the fistula is the finding that makes it more than a bowel problem - it is a complication that needs its own plan. The weight loss and the low albumin are the part nursing can see and change: he is losing protein and calories through his gut and his inflammation, and nutrition is treatment here, not advice. Smoking makes Crohn's worse, which is the opposite of ulcerative colitis, and it is one of the few things he can control. Anything that needs a strong immune suppression has to be checked for hidden infection first, as the protocol says, because the treatment itself can let it out.",
+      reasoningAr: "وجع في الناحية اليمين مع إسهال ونزول وزن وقرح في البق وناسور جنب فتحة الشرج = مرض كرون، والناسور هو الملاحظة اللي بتخليه أكتر من مشكلة أمعاء - هو مضاعفة ليها خطتها. نزول الوزن والألبومين الواطي هو الجزء اللي التمريض يشوفه ويغيره: هو بيفقد بروتين وسعرات من أمعائه والتهابه، والتغذية هنا علاج مش نصيحة. التدخين بيوحّش كرون، وده عكس التهاب القولون التقرحي، وهو واحد من الحاجات القليلة اللي يتحكم فيها. أي حاجة محتاجة كبت مناعة قوي لازم تتشيك على عدوى مخفية الأول، زي ما البروتوكول بيقول، لأن العلاج نفسه ممكن يطلعها.",
+      steps: [
+        {
+          en: "Record the weight, the stool frequency and the pain, and report the weight loss, the albumin and the fistula together, because the pattern is what decides how urgent the treatment is.",
+          ar: "سجّل الوزن وعدد مرات البراز والوجع، وبلّغ بنزول الوزن والألبومين والناسور مع بعض، لأن النمط هو اللي بيقرر استعجال العلاج."
+        },
+        {
+          en: "Ask about the fistula properly: discharge, pain, bleeding, and whether stool comes through it, and keep the area clean and dry with the products the protocol names.",
+          ar: "اسأل عن الناسور صح: إفرازات، وألم، ونزيف، وهل براز بيطلع منه، وخلي المنطقة نضيفة وناشفة بالمنتجات اللي البروتوكول بيسميها."
+        },
+        {
+          en: "Report the weight loss to the dietitian and the team, and ask for the nutrition plan the protocol names, because he needs calories and protein that his gut can take.",
+          ar: "بلّغ أخصائي التغذية والفريق بنزول الوزن، واطلب خطة التغذية اللي البروتوكول بيسميها، لأنه محتاج سعرات وبروتين أمعاؤه تقدر تاخدهم."
+        },
+        {
+          en: "Check that the screening the protocol asks for before strong treatment has been done, including the tests for hidden infection, and report anything missing rather than assuming it was done.",
+          ar: "اتأكد إن الفحوصات اللي البروتوكول بيطلبها قبل العلاج القوي اتعملت، بما فيها تحاليل العدوى المخفية، وبلّغ عن أي حاجة ناقصة بدل ما تفترض إنها اتعملت."
+        },
+        {
+          en: "Cover smoking plainly and without blame: in Crohn's it makes the disease worse and the flares more frequent, and stopping is worth more than most tablets.",
+          ar: "غطِّ التدخين بصراحة وبدون لوم: في كرون بيوحّش المرض ويخلي النوبات أكتر، ووقفه بيسوى أكتر من معظم الحبوب."
+        },
+        {
+          en: "Teach him what to avoid without an order: anti-inflammatories for his joint pain, and any medicine that slows the bowel when he is flaring.",
+          ar: "علّمه يتجنب ايه بدون أمر: مضادات الالتهاب لوجع مفاصله، وأي دوا بيبطّأ الأمعاء وقت النوبة."
+        },
+        {
+          en: "Record the fatigue and ask about sleep, mood and work, because a young man with a chronic illness who has stopped going out needs the psychological part asked about, not assumed.",
+          ar: "سجّل التعب واسأل عن النوم والمزاج والشغل، لأن شاب بمرض مزمن بطّل يخرج محتاج الجزء النفسي يتسأل عنه مش يتفترض."
+        },
+        {
+          en: "Before he leaves, make sure he knows the follow-up plan, what a flare looks like for him, and who to call when the pain or the diarrhoea changes.",
+          ar: "قبل ما يمشي، اتأكد إنه عارف خطة المتابعة، وشكل النوبة عنده، ومين يتصل بيه لما الوجع أو الإسهال يتغير."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving an anti-diarrhoeal to slow the stools without a medical plan.",
+          ar: "تدي دوا بيوقف الإسهال بدون خطة طبية."
+        },
+        {
+          en: "Treating the fistula with a dressing and not reporting it.",
+          ar: "تعالج الناسور بغيار وما تبلّغش عنه."
+        },
+        {
+          en: "Telling him to eat more without a plan for what his gut can absorb.",
+          ar: "تقول له ياكل أكتر بدون خطة لللي أمعاؤه تقدر تمتصه."
+        },
+        {
+          en: "Telling him smoking is bad for everyone and moving on.",
+          ar: "تقول له التدخين وحش لكل الناس وتكمل."
+        },
+        {
+          en: "Starting strong treatment without checking that the screening tests were done.",
+          ar: "تبدأ علاج قوي بدون التأكد إن فحوصات ما قبل العلاج اتعملت."
+        }
+      ],
+      escalate: [
+        {
+          en: "Severe abdominal pain with a rigid abdomen, a fever and a rising pulse needs urgent surgical review, because a fistula or a stricture can perforate.",
+          ar: "ألم بطن شديد مع بطن متصلب وحرارة ونبض بيزيد، محتاج مراجعة جراحية عاجلة، لأن الناسور أو التضيق ممكن ينثقب."
+        },
+        {
+          en: "A fistula that becomes very painful, swells, or discharges pus needs same-day review for an abscess.",
+          ar: "ناسور بقى مؤلم جدًا أو متورم أو بينزل صديد محتاج مراجعة نفس اليوم لخراج."
+        },
+        {
+          en: "Profuse diarrhoea with dizziness, a falling urine output or a falling blood pressure means he is dehydrated and needs urgent assessment.",
+          ar: "إسهال غزير مع دوخة، أو بول بينزل، أو ضغط بينزل، معناه جفاف ومحتاج تقييم عاجل."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is nutrition treatment rather than advice here?",
+          qAr: "ليه التغذية علاج مش نصيحة هنا؟",
+          a: "Because the inflammation makes his gut lose protein and calories, and he has lost seven kilograms. Without fixing that he has no reserve to heal, to fight infection or to recover from a flare, so the plan is calories and protein in a form he can absorb.",
+          aAr: "لأن الالتهاب بيخلي أمعاءه تفقد بروتين وسعرات، وهو نزل سبع كيلو. من غير تصليح ده مفيش احتياطي يلحم بيه ولا يقاوم عدوى ولا يرجع من نوبة، فالخطة سعرات وبروتين بشكل يقدر يمتصه."
+        },
+        {
+          q: "Why does smoking matter more in Crohn's than in other diseases?",
+          qAr: "ليه التدخين مهم في كرون أكتر من أمراض تانية؟",
+          a: "Because in Crohn's smoking makes the disease more active and the flares more frequent and the surgery more likely, while in ulcerative colitis it behaves differently. It is one of the few things he controls that changes the course.",
+          aAr: "لأن في كرون التدخين بيخلي المرض أنشط والنوبات أكتر والجراحة أرجح، بينما في التهاب القولون التقرحي بيختلف. هو واحد من الحاجات القليلة اللي بيتحكم فيها وبتغير المسار."
+        },
+        {
+          q: "Why check for hidden infection before strong treatment?",
+          qAr: "ليه نفحص عن عدوى مخفية قبل العلاج القوي؟",
+          a: "Because the medicines that calm the disease also weaken the defences that were holding an old infection in check, and an infection that comes out during that treatment can be serious. The screening is what makes the treatment safe.",
+          aAr: "لأن الأدوية اللي بتهدي المرض كمان بتضعف الدفاعات اللي كانت حابسة عدوى قديمة، والعدوى اللي تطلع أثناء العلاج ده ممكن تبقى خطيرة. الفحص هو اللي بيخلي العلاج آمن."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-006",
@@ -1165,7 +1308,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "علّم الالتزام وخطة النوبات والمراقبة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 34-year-old woman is admitted with eight bloody stools a day for ten days. She has urgency and cramps, and she gets up twice a night. She feels hot and dizzy, and her pulse is fast. She has been treated for ulcerative colitis for three years and stopped her tablets a month ago.",
+      patientAr: "ست 34 سنة متدخلة بتمان مرات براز فيه دم في اليوم من عشرة أيام. عندها إلحاح ومغص، وبتقوم مرتين بالليل. حاسة بسخونية ودوخة ونبضها سريع. بتتعالج من التهاب قولون تقرحي من تلات سنين ووقفت حبوبها من شهر.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.1 C"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "112/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "104/62 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "22/min"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "8.9 g/dL"
+        },
+        {
+          label: "CRP",
+          labelAr: "بروتين سي التفاعلي",
+          value: "62 mg/L"
+        },
+        {
+          label: "Stools per day",
+          labelAr: "مرات البراز في اليوم",
+          value: "8, all bloody"
+        },
+        {
+          label: "Abdomen",
+          labelAr: "البطن",
+          value: "tender, distended"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "54 kg"
+        }
+      ],
+      reasoningEn: "Eight bloody stools a day with a fever, a fast pulse and a haemoglobin of 8.9 is acute severe colitis, and it is assessed with a stool chart and a set of blood tests rather than by how she looks. The chart is the treatment decision: how many stools, how much blood, and whether she is passing them at night are what tell the team whether the drugs are working or whether surgery is coming. She must not be given anything that slows the bowel or stops the diarrhoea, because in a colon this inflamed that is how a toxic megacolon is made. Her stopping the tablets is the cause of this admission, and the discharge plan has to answer why she stopped.",
+      reasoningAr: "تمان مرات براز فيه دم مع حرارة ونبض سريع وهيموجلوبين 8.9 = التهاب قولون حاد شديد، وبيتقيّم بجدول البراز ومجموعة تحاليل مش بشكلها. الجدول هو قرار العلاج: كام مرة، وقد ايه دم، وهل بتروح بالليل، هي اللي بتقول للفريق الأدوية بتشتغل ولا الجراحة جاية. ممنوع تدي أي حاجة بتبطّأ الأمعاء أو توقف الإسهال، لأن في قولون ملتهب بالشكل ده كده بيتعمل القولون السمي المتسع. وقفها للحبوب هو سبب الدخول ده، وخطة الخروج لازم تجاوب هي وقفت ليه.",
+      steps: [
+        {
+          en: "Start a stool chart and record every stool with the time, the amount, whether there is blood and whether it is at night, and report the total with the observations.",
+          ar: "ابدأ جدول براز وسجّل كل مرة بالوقت والكمية وهل فيه دم وهل بالليل، وبلّغ بالمجموع مع العلامات."
+        },
+        {
+          en: "Report the stool count, the temperature, the pulse, the haemoglobin and the CRP to the doctor, because the severity score the protocol uses is built from them.",
+          ar: "بلّغ الطبيب بعدد المرات والحرارة والنبض والهيموجلوبين والـ CRP، لأن درجة الشدة اللي البروتوكول بيستخدمها مبنية منهم."
+        },
+        {
+          en: "Give the fluids, the blood products and the treatment the protocol orders, and record the response after each, because she is dry and short of blood.",
+          ar: "ادي السوائل ومشتقات الدم والعلاج اللي البروتوكول بيطلبه، وسجّل الاستجابة بعد كل واحد، لأنها ناشفة وناقصة دم."
+        },
+        {
+          en: "Do not give an anti-diarrhoeal, an opioid or an anti-inflammatory painkiller, and if one is written check with the prescriber before giving it.",
+          ar: "ما تدّيش دوا بيوقف الإسهال ولا أفيون ولا مسكن مضاد للالتهاب، ولو واحد اتكتب اتأكد من الطبيب قبل ما تديه."
+        },
+        {
+          en: "Check the clot prevention the protocol orders and make sure it is given, because a flare raises the risk of a clot and this is often missed.",
+          ar: "اتشيك على منع الجلطات اللي البروتوكول بيطلبه واتأكد إنه بيتدي، لأن النوبة بترفع خطر الجلطة وده بيتفوّت كتير."
+        },
+        {
+          en: "Monitor the abdomen and report a new distension, a silent abdomen or a rising pulse, because those are the signs of a colon that is dilating.",
+          ar: "راقب البطن وبلّغ عن انتفاخ جديد، أو بطن ساكت، أو نبض بيزيد، لأن دي علامات قولون بيتوسع."
+        },
+        {
+          en: "Ask why she stopped her tablets, without blame, and record the answer, because the reason is the plan: side effects, cost, forgetting, or feeling well.",
+          ar: "اسأل وقفت حبوبها ليه، بدون لوم، وسجّل الجواب، لأن السبب هو الخطة: أعراض جانبية، أو فلوس، أو نسيان، أو حاسة إنها كويسة."
+        },
+        {
+          en: "Before she goes home, make sure she can say what a flare looks like, when to call, and that stopping the treatment is what brought her in this time.",
+          ar: "قبل ما تروح، اتأكد إنها تقدر تقول شكل النوبة، وامتى تتصل، وإن وقف العلاج هو اللي جابها المرة دي."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving loperamide to reduce the stool count so she can rest.",
+          ar: "تدي لوبيراميد يقلل عدد المرات عشان ترتاح."
+        },
+        {
+          en: "Recording \"diarrhoea\" once a shift instead of counting the stools.",
+          ar: "تسجّل \"إسهال\" مرة في الوردية بدل عد المرات."
+        },
+        {
+          en: "Assuming the fast pulse is anxiety and not reporting it with the temperature.",
+          ar: "تفترض النبض السريع قلق وما تبلّغش بيه مع الحرارة."
+        },
+        {
+          en: "Giving an anti-inflammatory painkiller for the cramps.",
+          ar: "تدي مسكن مضاد للالتهاب للمغص."
+        },
+        {
+          en: "Not asking why she stopped the tablets, so she stops them again after discharge.",
+          ar: "ما تسألش وقفت الحبوب ليه، فتوقفها تاني بعد الخروج."
+        }
+      ],
+      escalate: [
+        {
+          en: "A distended, tender abdomen with a fever, a rising pulse or a falling blood pressure suggests a dilating colon and needs the surgical team immediately.",
+          ar: "بطن منتفخ ومؤلم مع حرارة أو نبض بيزيد أو ضغط بينزل بيوحي بقولون بيتوسع ومحتاج الفريق الجراحي فورًا."
+        },
+        {
+          en: "Heavy bleeding, or a haemoglobin that keeps falling, needs urgent review and the transfusion plan.",
+          ar: "نزيف غزير، أو هيموجلوبين بيفضل ينزل، محتاج مراجعة عاجلة وخطة نقل الدم."
+        },
+        {
+          en: "Chest pain, breathlessness or a swollen painful leg in a flare needs urgent assessment, because the clot risk is raised.",
+          ar: "ألم صدر، أو نهجان، أو رجل متورمة مؤلمة في نوبة، محتاج تقييم عاجل، لأن خطر الجلطة أعلى."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does the stool chart decide the treatment?",
+          qAr: "ليه جدول البراز هو اللي بيقرر العلاج؟",
+          a: "Because the severity of colitis is measured by how many stools, how much blood, and whether she is going at night, together with the pulse, the temperature and the blood tests. The count is the evidence that the treatment is working, and it is the nurse who produces it.",
+          aAr: "لأن شدة التهاب القولون بتتقاس بعدد المرات وقد ايه دم وهل بتروح بالليل، مع النبض والحرارة والتحاليل. العدد هو الدليل إن العلاج بيشتغل، والتمريض هو اللي بيجيبه."
+        },
+        {
+          q: "Why is an anti-diarrhoeal dangerous here?",
+          qAr: "ليه الدوا اللي بيوقف الإسهال خطر هنا؟",
+          a: "Because it stops the bowel moving, and an inflamed colon that cannot empty distends and can perforate. The diarrhoea is the colon trying to empty itself, and suppressing it hides the bleeding and the severity as well.",
+          aAr: "لأنه بيوقف حركة الأمعاء، والقولون الملتهب اللي مش قادر يتفضى بيتوسع وممكن ينثقب. الإسهال هو محاولة القولون يتفضى، وكبته بيخفي النزيف والشدة كمان."
+        },
+        {
+          q: "Why does stopping her tablets matter so much?",
+          qAr: "ليه وقفها للحبوب مهم للدرجة دي؟",
+          a: "Because the treatment is what keeps the inflammation down, and stopping it is the commonest reason for a severe flare. The reason she stopped decides what the discharge plan has to fix, and asking it without blame is what gets an honest answer.",
+          aAr: "لأن العلاج هو اللي بيخلي الالتهاب تحت، ووقفه أشهر سبب لنوبة شديدة. السبب اللي وقفت بيه هو اللي بيقرر خطة الخروج تصلح ايه، وسؤاله بدون لوم هو اللي بيجيب جواب صادق."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-007",
@@ -1265,7 +1551,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "امنع العلوص بالحركة المبكرة والشوارد"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 66-year-old woman comes in with vomiting that has been green for two days, a swollen abdomen and cramping pain that comes in waves. She has not passed wind or stool since yesterday. She had an operation for a bowel cancer two years ago. She looks dry and her abdomen is tight.",
+      patientAr: "ست 66 سنة جاية بترجيع أخضر من يومين، وبطن منتفخ، ووجع مغصي بييجي في موجات. ما خرجش منها هوا ولا براز من امبارح. اتعملت لها عملية سرطان أمعاء من سنتين. شكلها ناشفة وبطنها مشدود.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "106/64 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "108/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "22/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "95% on air"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.4 C"
+        },
+        {
+          label: "Abdomen",
+          labelAr: "البطن",
+          value: "distended, tympanic, tender"
+        },
+        {
+          label: "Bowel sounds",
+          labelAr: "أصوات الأمعاء",
+          value: "high-pitched, frequent"
+        },
+        {
+          label: "Nasogastric aspirate",
+          labelAr: "شفط الأنبوبة الأنفية",
+          value: "600 mL, green"
+        },
+        {
+          label: "Urine output",
+          labelAr: "كمية البول",
+          value: "20 mL/hour"
+        }
+      ],
+      reasoningEn: "Vomiting green fluid, a distended tympanic abdomen, colicky pain and no wind or stool is a bowel obstruction, and her previous surgery makes adhesions the likely cause. The green aspirate is bile coming back up because nothing can move forward, and the volume of it is the measure of how blocked she is. The plan is a tube to decompress, nothing by mouth, and fluid by vein, with a strict record of what comes out of the tube, what comes out as urine, and what goes in, because the third space loses fluid that the chart has to show. The finding that changes everything is pain that becomes constant and severe with a fever and a tender abdomen, because that is a bowel whose blood supply is going.",
+      reasoningAr: "ترجيع سائل أخضر وبطن منتفخ طبلي ووجع مغصي ومفيش هوا ولا براز = انسداد أمعاء، وعمليتها السابقة بتخلي الالتصاقات السبب الأرجح. السائل الأخضر في الشفط عصارة صفراوية راجعة لأن مفيش حاجة بتتحرك لقدام، وكميته مقياس الانسداد. الخطة أنبوبة تفك الضغط، ومفيش حاجة بالفم، وسوائل بالوريد، مع تسجيل دقيق للي بيطلع من الأنبوبة والبول ولي اللي بيدخل، لأن الحيز التالت بيفقد سوائل لازم تبان في الأوراق. الملاحظة اللي بتغير كل حاجة هي وجع بقى ثابت وشديد مع حرارة وبطن مؤلم، لأن ده أمعاء تغذيتها بالدم بتقطع.",
+      steps: [
+        {
+          en: "Report the picture with the numbers: the green aspirate, the distension, the pulse, the urine output and the operation two years ago, and ask for the plan.",
+          ar: "بلّغ بالصورة بالأرقام: الشفط الأخضر، والانتفاخ، والنبض، والبول، والعملية من سنتين، واطلب الخطة."
+        },
+        {
+          en: "Set up the nasogastric tube as the protocol says, secure it, and record the volume, the colour and the character of the aspirate at the interval it sets.",
+          ar: "ركّب الأنبوبة الأنفية زي ما البروتوكول بيقول، وأمنها، وسجّل الكمية واللون والشكل في الفاصل اللي بيحدده."
+        },
+        {
+          en: "Keep her nil by mouth, give the fluids and the replacements the protocol orders, and record the intake against every output, including the tube.",
+          ar: "خليها صايمة بالفم، وادي السوائل والتعويضات اللي البروتوكول بيطلبها، وسجّل الداخل مقابل كل خارج، بما فيه الأنبوبة."
+        },
+        {
+          en: "Measure the urine output hourly and report less than the volume the protocol sets, because the kidney is the first organ to show she is short of fluid.",
+          ar: "قيس البول كل ساعة وبلّغ عن أقل من الحجم اللي البروتوكول بيحدده، لأن الكلية أول عضو بيبان إنها ناقصة سوائل."
+        },
+        {
+          en: "Position her comfortably, help her with mouth care and the dry mouth, and keep the vomit bowl and the suction within reach.",
+          ar: "وضّعها مرتاحة، وساعدها في العناية بالفم والجفاف، وخلي طبق الترجيع والشفط في متناولها."
+        },
+        {
+          en: "Monitor the abdomen at the interval the protocol sets and report a change from colicky to constant pain, a new fever, a rigid abdomen or a rising pulse.",
+          ar: "راقب البطن في الفاصل اللي البروتوكول بيحدده وبلّغ عن تغير الوجع من مغصي لثابت، أو حرارة جديدة، أو بطن متصلب، أو نبض بيزيد."
+        },
+        {
+          en: "Do not give a laxative, an enema or an anti-emetic that masks the vomiting without an order, because each one hides the thing being watched.",
+          ar: "ما تدّيش ملين ولا حقنة شرجية ولا مضاد ترجيع بيخفي الترجيع بدون أمر، لأن كل واحد بيخفي الحاجة اللي بتتراقب."
+        },
+        {
+          en: "Prepare her for the imaging and the surgical review the protocol names, and explain each step in short sentences because she is frightened and dry.",
+          ar: "حضّرها للأشعة والمراجعة الجراحية اللي البروتوكول بيسميهم، واشرح كل خطوة بجمل قصيرة لأنها خايفة وناشفة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving her a drink or ice chips because her mouth is dry.",
+          ar: "تديها شربة أو تلج لأن بقّها ناشف."
+        },
+        {
+          en: "Clamping the nasogastric tube because the aspirate looks unpleasant.",
+          ar: "تقفل الأنبوبة الأنفية لأن الشفط شكله وحش."
+        },
+        {
+          en: "Recording the tube output as a shift total and not the hourly volume.",
+          ar: "تسجّل شفط الأنبوبة كمجموع وردية مش كمية كل ساعة."
+        },
+        {
+          en: "Giving an enema to see if it opens.",
+          ar: "تدي حقنة شرجية عشان تشوف هتفتح ولا لأ."
+        },
+        {
+          en: "Waiting for the next round when the pain becomes constant and she has a fever.",
+          ar: "تستنى الجولة الجاية والوجع بقى ثابت وعندها حرارة."
+        }
+      ],
+      escalate: [
+        {
+          en: "Constant severe pain, a rigid or very tender abdomen, a fever, a rising pulse or a rising lactate means the bowel may have lost its blood supply and needs the surgical team immediately.",
+          ar: "وجع شديد ثابت، أو بطن متصلب أو مؤلم جدًا، أو حرارة، أو نبض بيزيد، أو لاكتات بتزيد، معناها ممكن الأمعاء فقدت تغذيتها بالدم ومحتاجة الفريق الجراحي فورًا."
+        },
+        {
+          en: "A falling blood pressure with a rising pulse and a falling urine output means she is losing fluid faster than it is replaced and needs urgent review.",
+          ar: "ضغط بينزل مع نبض بيزيد وبول بينزل معناه بتفقد سوائل أسرع من التعويض ومحتاجة مراجعة عاجلة."
+        },
+        {
+          en: "Vomiting that becomes dark or bloody, or aspirate that turns bloody, needs immediate medical review.",
+          ar: "ترجيع بقى غامق أو فيه دم، أو شفط بقى دموي، محتاج مراجعة طبية فورية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why nothing by mouth, not even water?",
+          qAr: "ليه مفيش حاجة بالفم، ولا حتى مية؟",
+          a: "Because the bowel is blocked and anything swallowed comes back up or builds up above the blockage, which makes the distension and the vomiting worse. The fluid she needs goes in by vein, where it does not have to pass the blockage.",
+          aAr: "لأن الأمعاء مسدودة وأي حاجة بتتبلع بترجع أو بتتراكم فوق السد، وده بيوحّش الانتفاخ والترجيع. السوائل اللي محتاجاها بتدخل بالوريد، حيث مش محتاجة تعدي السد."
+        },
+        {
+          q: "Why does the tube output get measured so carefully?",
+          qAr: "ليه شفط الأنبوبة بيتقاس بدقة كده؟",
+          a: "Because it is fluid leaving her body that has to be replaced, and the volume tells the team how blocked she still is. Recording it as a shift total hides the hourly rate that shows whether she is improving.",
+          aAr: "لأنه سائل خارج من جسمها لازم يتعوّض، والكمية بتقول للفريق لسه مسدودة قد ايه. تسجيله كمجموع وردية بيخفي المعدل في الساعة اللي بيوضح هل بتتحسن."
+        },
+        {
+          q: "What is the one change that makes you call the surgeon?",
+          qAr: "ايه التغير الواحد اللي بيخليك تكلم الجراح؟",
+          a: "The pain changing from waves to a constant severe pain, especially with a fever or a tender abdomen. Colic is the bowel working against a blockage; constant pain is the bowel suffering, and that is when the clock matters.",
+          aAr: "الوجع يتغير من موجات لوجع شديد ثابت، خصوصًا مع حرارة أو بطن مؤلم. المغص هو الأمعاء بتعافر السد؛ الوجع الثابت هو الأمعاء بتتعذب، وساعتها الساعة بتفرق."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-008",
@@ -1365,7 +1794,145 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "علّم العناية بالجرح وحدود النشاط"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 22-year-old man is on the first day after his appendix was removed through keyhole surgery. He had pain that started around his navel and moved to the right lower side, with vomiting and no appetite. He is now sitting up, has some shoulder-tip pain, and asks when he can eat and go back to football.",
+      patientAr: "راجل 22 سنة في أول يوم بعد استئصال الزائدة بالمنظار. الوجع بدأ حوالين سرته وانتقل للناحية اليمين تحت، مع ترجيع ومفيش نفس للأكل. دلوقتي قاعد، وعنده وجع في طرف الكتف، وبيسأل امتى ياكل ويرجع يلعب كورة.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "124/76 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "84/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.3 C"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Pain score",
+          labelAr: "درجة الألم",
+          value: "3/10, shoulder tip"
+        },
+        {
+          label: "Wound sites",
+          labelAr: "أماكن الجروح",
+          value: "dry, no redness"
+        },
+        {
+          label: "Abdomen",
+          labelAr: "البطن",
+          value: "soft, mild tenderness"
+        },
+        {
+          label: "White cell count",
+          labelAr: "كرات الدم البيضاء",
+          value: "11.2 x10^9/L"
+        }
+      ],
+      reasoningEn: "The pain that started at the navel and moved to the right lower side is the classic story of appendicitis, and it is worth knowing because the same story in a woman of childbearing age means other things have to be excluded. He is on day one after keyhole surgery, and the shoulder-tip pain is the gas they used to inflate the abdomen irritating the diaphragm, which is expected and settles. What matters now is that he moves, breathes deeply, eats when he is ready, and that the wounds and the temperature are watched, because the complications of this operation are a wound infection, an abscess and a chest infection from not breathing deeply. The one thing that is not expected is pain that gets worse instead of better.",
+      reasoningAr: "الوجع اللي بدأ عند السرة وانتقل للناحية اليمين تحت هو الحكاية الكلاسيكية للزائدة، ومهم تعرفها لأن نفس الحكاية في ست في سن الإنجاب معناها حاجات تانية لازم تتنفي. هو في أول يوم بعد المنظار، ووجع طرف الكتف هو الغاز اللي استخدموه لنفخ البطن بيهيج الحجاب الحاجز، وده متوقع وبيهدى. المهم دلوقتي إنه يتحرك ويتنفس بعمق وياكل لما يبقى جاهز، وإن الجروح والحرارة يتراقبوا، لأن مضاعفات العملية دي عدوى جرح أو خراج أو التهاب صدر من قلة التنفس العميق. الحاجة الوحيدة غير المتوقعة هي وجع بيوحّش بدل ما يخف.",
+      steps: [
+        {
+          en: "Record the observations, the pain score and the wound sites, and report a temperature above the protocol's level or a wound that becomes red, swollen or discharging.",
+          ar: "سجّل العلامات ودرجة الألم وأماكن الجروح، وبلّغ عن حرارة فوق مستوى البروتوكول أو جرح بقى أحمر أو متورم أو بينزل إفرازات."
+        },
+        {
+          en: "Explain the shoulder-tip pain in plain words and that it settles with movement and time, because an unexplained pain frightens people more than a named one.",
+          ar: "اشرح وجع الكتف بكلام بسيط وإنه بيهدى بالحركة والوقت، لأن وجع من غير تفسير بيخوّف أكتر من وجع مسمى."
+        },
+        {
+          en: "Get him moving as soon as the protocol allows, sitting out and walking with help, and teach the deep breathing and the supported cough.",
+          ar: "حرّكه أول ما البروتوكول يسمح، قاعد ويمشي بمساعدة، وعلّمه التنفس العميق والكحة المسنودة."
+        },
+        {
+          en: "Give the analgesia as prescribed and reassess the pain after it, and report pain that is getting worse rather than better.",
+          ar: "ادي المسكن زي ما هو مكتوب وأعد تقييم الألم بعده، وبلّغ عن وجع بيوحّش بدل ما يخف."
+        },
+        {
+          en: "Start fluids and food as the protocol allows, and explain that a normal diet is fine when he is hungry and passing wind.",
+          ar: "ابدأ السوائل والأكل زي ما البروتوكول بيسمح، واشرح إن الأكل العادي تمام لما يجوع ويخرج هوا."
+        },
+        {
+          en: "Check the wounds with clean hands at the interval the protocol sets, keep them dry as instructed, and teach him the signs of infection.",
+          ar: "افحص الجروح بإيد نضيفة في الفاصل اللي البروتوكول بيحدده، وخليهم ناشفين زي ما اتقال، وعلّمه علامات العدوى."
+        },
+        {
+          en: "Answer his football question properly: the return depends on the healing and the surgeon's advice, and it is usually weeks rather than days, with nothing heavy until he is cleared.",
+          ar: "جاوب على سؤال الكورة صح: الرجوع بيعتمد على الالتئام وكلام الجراح، وعادة أسابيع مش أيام، ومفيش شيل تقيل لحد ما ياخد الضوء الأخضر."
+        },
+        {
+          en: "Record what was taught, the pain plan and the follow-up, and make sure he knows who to call if the pain, the fever or the wound changes.",
+          ar: "سجّل اللي اتعلم وخطة الألم والمتابعة، واتأكد إنه عارف مين يتصل بيه لو الوجع أو الحرارة أو الجرح اتغيروا."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Keeping him in bed because he is in pain on day one.",
+          ar: "تخليه في السرير لأنه بيوجع في أول يوم."
+        },
+        {
+          en: "Dismissing the shoulder pain as a heart problem or as nothing.",
+          ar: "تطنش وجع الكتف كأنه مشكلة قلب أو مفيش حاجة."
+        },
+        {
+          en: "Not asking him to breathe deeply because he is young and healthy.",
+          ar: "ما تطلبش منه يتنفس بعمق لأنه شاب وسليم."
+        },
+        {
+          en: "Telling him he can play football next week.",
+          ar: "تقول له هيلعب كورة الأسبوع الجاي."
+        },
+        {
+          en: "Ignoring a temperature of 38 on day one as normal after surgery.",
+          ar: "تتجاهل حرارة 38 في أول يوم كأنها طبيعية بعد الجراحة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A temperature that keeps rising, a wound that becomes red, swollen or discharging, or a spreading abdominal pain needs same-day surgical review.",
+          ar: "حرارة بتفضل تزيد، أو جرح بقى أحمر أو متورم أو بينزل إفرازات، أو وجع بطن بينتشر، محتاج مراجعة جراحية نفس اليوم."
+        },
+        {
+          en: "A rigid abdomen, severe pain, vomiting that returns, or a falling blood pressure needs the surgical team immediately.",
+          ar: "بطن متصلب، أو ألم شديد، أو ترجيع بيرجع، أو ضغط بينزل، محتاج الفريق الجراحي فورًا."
+        },
+        {
+          en: "Breathlessness, chest pain or a cough with a fever after surgery needs urgent assessment for a chest infection or a clot.",
+          ar: "نهجان، أو ألم صدر، أو كحة مع حرارة بعد الجراحة، محتاج تقييم عاجل لالتهاب صدر أو جلطة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does his shoulder hurt after an operation on his appendix?",
+          qAr: "ليه كتفه بيوجع بعد عملية في الزايدة؟",
+          a: "Because the operation was done with gas put into the abdomen to make room to see, and the gas left behind irritates the diaphragm, which feels like shoulder pain. It settles as the gas is absorbed, and walking and breathing deeply help.",
+          aAr: "لأن العملية اتعملت بغاز اتحط في البطن عشان يوسع الرؤية، والغاز اللي فضل بيهيج الحجاب الحاجز، وده بيتحس كوجع كتف. بيهدى لما الغاز يتمتص، والمشي والتنفس العميق بيساعدوا."
+        },
+        {
+          q: "Why get him moving on the first day when it hurts?",
+          qAr: "ليه نحركه في أول يوم وهو بيوجع؟",
+          a: "Because moving and breathing deeply are what prevent the chest infection and the clot that this surgery makes more likely, and the pain is manageable with analgesia. Lying still protects nothing and costs him a complication.",
+          aAr: "لأن الحركة والتنفس العميق هما اللي بيمنعوا التهاب الصدر والجلطة اللي العملية دي بتزيد احتمالهم، والألم بيتدارك بالمسكن. الرقاد مش بيحمي حاجة وبيخسره مضاعفة."
+        },
+        {
+          q: "What would make you worry on day one?",
+          qAr: "ايه اللي يقلقك في أول يوم؟",
+          a: "Pain that is getting worse instead of better, a fever that keeps climbing, a wound that changes, or a rigid abdomen. Normal recovery is pain that settles; the opposite is the signal.",
+          aAr: "وجع بيوحّش بدل ما يخف، أو حرارة بتفضل تطلع، أو جرح بيتغير، أو بطن متصلب. الشفاء الطبيعي وجع بيهدى؛ العكس هو الإشارة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-009",
