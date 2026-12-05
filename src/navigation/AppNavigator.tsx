@@ -245,6 +245,8 @@ function TabNavigator() {
 export interface AppNavigatorProps {
   /** Set from a #/verify/<id> link: render only the public certificate, whatever else is on the device. */
   verifyId?: string | null;
+  /** A lesson id from a shared link (?lesson=NV-L04-001); opens that lesson once. */
+  initialLessonId?: string | null;
   /** Set from a recovery link: start on the set-a-new-password screen with this token. */
   recoveryToken?: string | null;
   /**
@@ -268,10 +270,19 @@ export default function AppNavigator({
   initialRouteName = 'Main',
   verifyId: bootVerifyId = null,
   recoveryToken = null,
+  initialLessonId = null,
 }: AppNavigatorProps) {
   const verifyId = bootVerifyId ?? verifyIdFromLocation();
+  // A shared lesson link opens the lesson on top of the tabs, so Back still works.
+  const navRef = React.useRef<{ navigate: (name: string, params?: object) => void } | null>(null);
+  React.useEffect(() => {
+    if (!initialLessonId || verifyId || recoveryToken) return;
+    const t = setTimeout(() => navRef.current?.navigate('LessonDetail', { lessonId: initialLessonId }), 0);
+    return () => clearTimeout(t);
+  }, [initialLessonId, verifyId, recoveryToken]);
   return (
     <NavigationContainer
+      ref={navRef as never}
       theme={{
         ...DarkTheme,
         colors: {

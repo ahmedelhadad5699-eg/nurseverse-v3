@@ -24,6 +24,16 @@ const BOOT_VERIFY_ID: string | null = parseVerifyHash(BOOT_HASH);
 const BOOT_RECOVERY = parseRecoveryLink(BOOT_HASH);
 /** An expired or already-used confirmation/recovery link must say so. */
 const BOOT_AUTH_ERROR = parseAuthError(BOOT_HASH);
+/**
+ * A shared lesson link looks like `?lesson=NV-L04-001`. Read it at boot, before
+ * the first render, so the lesson opens on the way in rather than after a flash
+ * of Home. A path-style link (/Main/Lesson) needs a server rewrite GitHub Pages
+ * does not do, so the query string is the link format that actually works.
+ */
+const BOOT_LESSON: string | null =
+  typeof window !== 'undefined' && window.location
+    ? new URLSearchParams(window.location.search).get('lesson')
+    : null;
 
 // The layouts are pixel-matched to the owner's artwork, so system font size
 // is honoured only up to 1.15x; beyond that the live text would spill out of
@@ -105,7 +115,7 @@ function GatedNavigator() {
     );
   }
   return (
-    <AppNavigator initialRouteName={profile && signedIn ? 'Main' : 'Welcome'} />
+    <AppNavigator initialRouteName={profile && signedIn ? 'Main' : 'Welcome'} initialLessonId={BOOT_LESSON} />
   );
 }
 
