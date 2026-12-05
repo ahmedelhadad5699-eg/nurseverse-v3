@@ -51,13 +51,17 @@ recorded" rather than inventing one, and coverage is measurable per content set.
 Skills, scenarios and simulation events already carried governance; they are now
 also mapped into the review workflow.
 
-Still open: the analytics screen now carries a Clinical validation panel (stage
-counts, the eight registry rows with their labels, and lesson source coverage).
-The string is present in the deployed bundle and the build is green, but the
-panel has not been confirmed on screen yet: the headless run cannot reliably open
-the drawer that reaches that screen, and a deploy briefly serves a GitHub 404
-while Pages rebuilds. A reviewer decision editor inside the app is also still
-open.
+Done in the app: the analytics screen carries a Clinical validation panel with
+stage counts, the eight registry rows and lesson source coverage, plus a reviewer
+form (name and date) and a "Record decision" action per row. A decision is refused
+when the workflow refuses it, and the decision is stored on the device
+(`@nurseverse/clinical-reviews/v1`), so a record that was moved to clinical review
+stays there. Verified live at 412px: entering a reviewer name and pressing the
+button moved one skill from draft to clinical review, and the counts changed from
+"Draft 8 · clinical review 0" to "Draft 7 · clinical review 1".
+
+The review queue below it still reads the static governance status rather than the
+recorded decisions; that duplication is the next thing to collapse.
 
 ## 6. Competency validation — done
 
@@ -91,6 +95,25 @@ and an event beyond the case window does not break scoring.
 - Content stays out of the bundle: lesson JSON is fetched per level.
 
 Still open: poor-network behaviour and a long-session soak are not measured yet.
+
+## Live verification (2026-12-05)
+
+| check | result |
+| --- | --- |
+| Tutor answer on the deployed site | two proxy calls, both 200, answer attributed to `proxy · gemini-flash-lite-latest`, grounded in a cited question |
+| Clinical validation panel | renders 8/8 REVIEW REQUIRED with source and reference per record |
+| Recording a reviewer decision | one skill moved draft → clinical review, counts updated, decision persisted |
+| Bundle scan | Gemini key 0 files, `service_role` 0 files, legacy anon 0 files |
+| 24 tab switches | 2909 ms total, JS heap 24 MB, no page error |
+
+Two deployment defects were found and fixed on the way:
+
+1. In-app links were root-absolute (`/Main/More`), which lands on the domain-root
+   404 when a link is opened in a new tab. `scripts/patch-web-html.mjs` now
+   prefixes them with the site base path.
+2. One deploy omitted `.nojekyll`, so Pages ran Jekyll, dropped the `_expo`
+   directory and served a blank app for about two minutes. `.nojekyll` is back in
+   the branch and every deploy must keep it.
 
 ## 9. Exit criteria
 
