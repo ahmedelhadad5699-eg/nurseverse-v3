@@ -1,0 +1,204 @@
+// Student account and competency sync.
+//
+// A competency record that lives only on the student's device is not a record:
+// it cannot be read by the instructor, it does not survive a new browser, and
+// nobody can check it. So the student signs in with their own Supabase Auth
+// account, writes their own rows through the authenticated path, and pulls them
+// back down on any device.
+//
+// The row is keyed by the student in the database, so the client cannot write a
+// record for anybody else even if it tries.
+import { apiConfig, type ReviewApi } from '../reviews/remote';
+import type { CompetencyRecord } from '../instructor/remote';
+
+export interface StudentSession {
+  accessToken: string;
+  userId: string;
+  email: string;
+}
+
+export type AuthResult = { ok: true; session: StudentSession } | { ok: false; reason: string };
+
+export type SignUpResult =
+  | { ok: true; session: StudentSession }
+  | { ok: true; session: null; needsConfirmation: true }
+  | { ok: false; reason: string };
+
+function authHeaders(config: ReviewApi): Record<string, string> {
+  return { apikey: config.key, 'Content-Type': 'application/json' };
+}
+
+async function tokenFor(
+  path: 'signup' | 'token?grant_type=password',
+  email: string,
+  password: string,
+  fetchImpl: typeof fetch,
+  config: ReviewApi,
+): Promise<{ res: Response; body: { access_token?: string; user?: { id?: string; email?: string } } | null }> {
+  const res = await fetchImpl(`${config.url}/auth/v1/${path}`, {
+    method: 'POST',
+    headers: authHeaders(config),
+    body: JSON.stringify({ email: email.trim(), password }),
+  });
+  let body: { access_token?: string; user?: { id?: string; email?: string } } | null = null;
+  try {
+    body = (await res.json()) as typeof body;
+  } catch {
+    body = null;
+  }
+  return { res, body };
+}
+
+export async function signInStudent(
+  email: string,
+  password: string,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<AuthResult> {
+  if (!config.url || !config.key) return { ok: false, reason: 'Sign-in is not configured in this build.' };
+  if (!email.trim() || !password) return { ok: false, reason: 'Enter your email and password.' };
+  try {
+    const { res, body } = await tokenFor('token?grant_type=password', email, password, fetchImpl, config);
+    if (!res.ok || !body?.access_token || !body.user?.id) return { ok: false, reason: 'Wrong email or password.' };
+    return { ok: true, session: { accessToken: body.access_token, userId: body.user.id, email: email.trim() } };
+  } catch {
+    return { ok: false, reason: 'Could not reach the server.' };
+  }
+}
+
+/**
+ * Create a student account. A project that requires email confirmation returns
+ * no session, and the student confirms before signing in; a project that does
+ * not returns one and the student is in immediately.
+ */
+export async function signUpStudent(
+  email: string,
+  password: string,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<SignUpResult> {
+  if (!config.url || !config.key) return { ok: false, reason: 'Sign-up is not configured in this build.' };
+  if (!email.trim() || password.length < 8) return { ok: false, reason: 'Use an email and a password of 8 characters or more.' };
+  try {
+    const { res, body } = await tokenFor('signup', email, password, fetchImpl, config);
+    if (!res.ok) {
+      const message = (body as unknown as { msg?: string; message?: string } | null)?.msg ?? (body as unknown as { message?: string } | null)?.message;
+      return { ok: false, reason: message ?? 'Could not create the account.' };
+    }
+    if (!body?.access_token || !body.user?.id) return { ok: true, session: null, needsConfirmation: true };
+    return { ok: true, session: { accessToken: body.access_token, userId: body.user.id, email: email.trim() } };
+  } catch {
+    return { ok: false, reason: 'Could not reach the server.' };
+  }
+}
+
+/** The student's own competency rows, as the server holds them. */
+export async function fetchMyRecords(
+  session: StudentSession,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<CompetencyRecord[]> {
+  if (!config.url || !config.key) return [];
+  try {
+    const res = await fetchImpl(
+      `${config.url}/rest/v1/competency_records?select=student_id,competency_id,score,evidence_count,updated_at&order=competency_id.asc`,
+      { headers: { apikey: config.key, Authorization: `Bearer ${session.accessToken}` } },
+    );
+    if (!res.ok) return [];
+    const body = await res.json();
+    return Array.isArray(body) ? (body as CompetencyRecord[]) : [];
+  } catch {
+    return [];
+  }
+}
+
+/** The name and email an instructor sees for this student. */
+export async function saveStudentProfile(
+  session: StudentSession,
+  displayName: string,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<{ ok: boolean; reason?: string }> {
+  if (!config.url || !config.key) return { ok: false, reason: 'Not configured.' };
+  try {
+    const res = await fetchImpl(`${config.url}/rest/v1/student_profiles?on_conflict=user_id`, {
+      method: 'POST',
+      headers: {
+        apikey: config.key,
+        Authorization: `Bearer ${session.accessToken}`,
+        'Content-Type': 'application/json',
+        Prefer: 'resolution=merge-duplicates,return=minimal',
+      },
+      body: JSON.stringify({
+        user_id: session.userId,
+        email: session.email,
+        display_name: displayName.trim() || null,
+        updated_at: new Date().toISOString(),
+      }),
+    });
+    return res.ok ? { ok: true } : { ok: false, reason: 'The server refused the profile.' };
+  } catch {
+    return { ok: false, reason: 'Could not reach the server.' };
+  }
+}
+
+/** Push one competency state. The row belongs to the signed-in student. */
+export async function pushCompetency(
+  session: StudentSession,
+  input: { competencyId: string; score: number; evidenceCount: number },
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<{ ok: boolean; reason?: string }> {
+  if (!config.url || !config.key) return { ok: false, reason: 'Not configured.' };
+  try {
+    const res = await fetchImpl(`${config.url}/rest/v1/competency_records?on_conflict=student_id,competency_id`, {
+      method: 'POST',
+      headers: {
+        apikey: config.key,
+        Authorization: `Bearer ${session.accessToken}`,
+        'Content-Type': 'application/json',
+        Prefer: 'resolution=merge-duplicates,return=minimal',
+      },
+      body: JSON.stringify({
+        student_id: session.userId,
+        competency_id: input.competencyId,
+        score: Math.max(0, Math.min(100, Math.round(input.score))),
+        evidence_count: Math.max(0, Math.round(input.evidenceCount)),
+        updated_at: new Date().toISOString(),
+      }),
+    });
+    if (res.ok) return { ok: true };
+    return { ok: false, reason: res.status === 401 ? 'Your session expired. Sign in again.' : 'The server refused this record.' };
+  } catch {
+    return { ok: false, reason: 'Could not reach the server.' };
+  }
+}
+
+export type PushSummary = { pushed: number; failed: number; reason?: string };
+
+/** Push every competency state that has evidence behind it. */
+export async function pushAllCompetencies(
+  session: StudentSession,
+  states: { id: string; mastery: number; evidenceCount: number }[],
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<PushSummary> {
+  let pushed = 0;
+  let failed = 0;
+  let reason: string | undefined;
+  for (const state of states) {
+    if (state.evidenceCount <= 0) continue;
+    const result = await pushCompetency(
+      session,
+      { competencyId: state.id, score: state.mastery, evidenceCount: state.evidenceCount },
+      fetchImpl,
+      config,
+    );
+    if (result.ok) pushed += 1;
+    else {
+      failed += 1;
+      reason = result.reason;
+    }
+  }
+  return { pushed, failed, reason };
+}

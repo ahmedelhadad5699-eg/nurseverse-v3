@@ -33,6 +33,9 @@ import { recordDecision, requiredRole, storeFromRows, withDecisions } from '../s
 import type { Store } from '../state/clinicalReviews';
 import { fetchReviewRows, reviewsConfigured, signInReviewer, signOutReviewer } from '../reviews/remote';
 import type { ReviewerSession } from '../reviews/remote';
+import { fetchMyRecords, pushAllCompetencies, saveStudentProfile, signInStudent, signUpStudent } from '../student/remote';
+import type { StudentSession } from '../student/remote';
+import type { CompetencyRecord } from '../instructor/remote';
 import { coverage, lessonEvidence } from '../content/evidenceMeta';
 import { ALL_LESSONS } from '../data/catalog';
 import { SCENARIOS } from '../data/scenarios';
@@ -91,6 +94,68 @@ export default function AnalyticsScreen({ navigation }: Props) {
   }, [refreshReviews]);
 
   const clinicalRecords = useMemo(() => withDecisions(decisions), [decisions]);
+
+  // Student account: the record follows the student, not the device.
+  const [student, setStudent] = useState<StudentSession | null>(null);
+  const [studentEmail, setStudentEmail] = useState('');
+  const [studentPassword, setStudentPassword] = useState('');
+  const [studentMessage, setStudentMessage] = useState('');
+  const [synced, setSynced] = useState<CompetencyRecord[]>([]);
+  const [syncing, setSyncing] = useState(false);
+
+  const evidenceCount = useCallback(
+    (competencyId: string) => records.filter((record) => record.competencyId === competencyId).length,
+    [records],
+  );
+
+  const pullRecords = useCallback(async (session: StudentSession) => {
+    setSynced(await fetchMyRecords(session));
+  }, []);
+
+  const studentSignIn = async () => {
+    const result = await signInStudent(studentEmail, studentPassword);
+    if (!result.ok) {
+      setStudentMessage(result.reason);
+      return;
+    }
+    setStudentPassword('');
+    setStudent(result.session);
+    setStudentMessage(`Signed in as ${result.session.email}.`);
+    await saveStudentProfile(result.session, result.session.email.split('@')[0]);
+    await pullRecords(result.session);
+  };
+
+  const studentSignUp = async () => {
+    const result = await signUpStudent(studentEmail, studentPassword);
+    if (!result.ok) {
+      setStudentMessage(result.reason);
+      return;
+    }
+    if (!result.session) {
+      setStudentMessage('Account created. Confirm the email, then sign in.');
+      return;
+    }
+    setStudentPassword('');
+    setStudent(result.session);
+    setStudentMessage('Account created and signed in.');
+    await saveStudentProfile(result.session, result.session.email.split('@')[0]);
+  };
+
+  const syncNow = async () => {
+    if (!student) return;
+    setSyncing(true);
+    const summary = await pushAllCompetencies(
+      student,
+      states.map((state) => ({ id: state.id, mastery: state.mastery, evidenceCount: evidenceCount(state.id) })),
+    );
+    await pullRecords(student);
+    setSyncing(false);
+    setStudentMessage(
+      summary.failed === 0
+        ? `Synced ${summary.pushed} competency ${summary.pushed === 1 ? 'record' : 'records'} to your account.`
+        : `Synced ${summary.pushed}, failed ${summary.failed}. ${summary.reason ?? ''}`,
+    );
+  };
 
   const signIn = async () => {
     setSigningIn(true);
@@ -301,6 +366,73 @@ export default function AnalyticsScreen({ navigation }: Props) {
               </View>
             );
           })}
+        </Glass>
+
+        <Glass style={styles.card}>
+          <Text style={styles.cardTitle}>{'Your account'}</Text>
+          <Text style={styles.cardSub}>
+            Signed in, your competency record is written to your account, so your instructor can read it and it follows
+            you to a new browser.
+          </Text>
+          {!reviewsConfigured() ? (
+            <Text style={styles.note}>{'Accounts are not configured in this build.'}</Text>
+          ) : student ? (
+            <View style={{ gap: 6 }}>
+              <Text style={styles.note}>{`Synced as ${student.email}`}</Text>
+              <Pressable onPress={() => void syncNow()} style={styles.reviewButton}>
+                <Text style={styles.reviewButtonText}>{syncing ? 'Syncing…' : 'Sync now'}</Text>
+              </Pressable>
+              {synced.length === 0 ? (
+                <Text style={styles.note}>{'No competency record on the server yet.'}</Text>
+              ) : (
+                synced.map((record) => (
+                  <Text key={record.competency_id} style={styles.note}>
+                    {`${record.competency_id}: ${Math.round(record.score)}% on ${record.evidence_count} evidence items`}
+                  </Text>
+                ))
+              )}
+              <Pressable
+                onPress={() => {
+                  setStudent(null);
+                  setSynced([]);
+                  setStudentMessage('Signed out. Progress stays on this device only.');
+                }}
+                style={styles.reviewButton}
+              >
+                <Text style={styles.reviewButtonText}>{'Sign out'}</Text>
+              </Pressable>
+            </View>
+          ) : (
+            <View style={{ gap: 6 }}>
+              <View style={styles.reviewForm}>
+                <TextInput
+                  style={styles.reviewInput}
+                  placeholder="Email"
+                  placeholderTextColor={COLORS.muted}
+                  autoCapitalize="none"
+                  value={studentEmail}
+                  onChangeText={setStudentEmail}
+                />
+              </View>
+              <View style={styles.reviewForm}>
+                <TextInput
+                  style={styles.reviewInput}
+                  placeholder="Password"
+                  placeholderTextColor={COLORS.muted}
+                  secureTextEntry
+                  value={studentPassword}
+                  onChangeText={setStudentPassword}
+                />
+                <Pressable onPress={() => void studentSignIn()} style={styles.reviewButton}>
+                  <Text style={styles.reviewButtonText}>{'Sign in'}</Text>
+                </Pressable>
+              </View>
+              <Pressable onPress={() => void studentSignUp()} style={styles.reviewButton}>
+                <Text style={styles.reviewButtonText}>{'Create an account'}</Text>
+              </Pressable>
+            </View>
+          )}
+          {studentMessage ? <Text style={styles.note}>{studentMessage}</Text> : null}
         </Glass>
 
         <Glass style={styles.card}>

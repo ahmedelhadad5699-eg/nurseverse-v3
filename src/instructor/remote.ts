@@ -193,3 +193,82 @@ export async function signInAccount(
     return { ok: false, reason: 'Could not reach the server.' };
   }
 }
+
+export interface StudentProfile {
+  user_id: string;
+  email: string;
+  display_name: string | null;
+}
+
+export async function createCohort(
+  session: InstructorSession,
+  name: string,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<WriteResult> {
+  const url = base(config);
+  if (!url) return { ok: false, reason: 'The server is not configured in this build.' };
+  if (name.trim().length < 2) return { ok: false, reason: 'Give the cohort a name.' };
+  try {
+    const res = await fetchImpl(`${url}/cohorts`, {
+      method: 'POST',
+      headers: { ...headers(config, session.accessToken), Prefer: 'return=minimal' },
+      body: JSON.stringify({ name: name.trim(), instructor_id: session.userId }),
+    });
+    return res.ok ? { ok: true } : { ok: false, reason: refusal(res.status) };
+  } catch {
+    return { ok: false, reason: 'Could not reach the server. Nothing was created.' };
+  }
+}
+
+/** Add a student by email; the database answers added / already_member / not_found. */
+export async function addMemberByEmail(
+  session: InstructorSession,
+  cohortId: string,
+  email: string,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<{ ok: boolean; status: string }> {
+  const url = base(config);
+  if (!url) return { ok: false, status: 'not_configured' };
+  try {
+    const res = await fetchImpl(`${url}/rpc/add_cohort_member_by_email`, {
+      method: 'POST',
+      headers: headers(config, session.accessToken),
+      body: JSON.stringify({ target_cohort: cohortId, student_email: email.trim() }),
+    });
+    if (!res.ok) return { ok: false, status: res.status === 403 ? 'forbidden' : 'error' };
+    const status = (await res.json()) as unknown;
+    return { ok: true, status: typeof status === 'string' ? status : 'error' };
+  } catch {
+    return { ok: false, status: 'error' };
+  }
+}
+
+export async function removeMember(
+  session: InstructorSession,
+  cohortId: string,
+  studentId: string,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<WriteResult> {
+  const url = base(config);
+  if (!url) return { ok: false, reason: 'The server is not configured in this build.' };
+  try {
+    const res = await fetchImpl(`${url}/cohort_members?cohort_id=eq.${cohortId}&student_id=eq.${studentId}`, {
+      method: 'DELETE',
+      headers: headers(config, session.accessToken),
+    });
+    return res.ok ? { ok: true } : { ok: false, reason: refusal(res.status) };
+  } catch {
+    return { ok: false, reason: 'Could not reach the server.' };
+  }
+}
+
+export async function fetchStudentProfiles(
+  token: string,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<StudentProfile[]> {
+  return read<StudentProfile>(token, 'student_profiles?select=user_id,email,display_name', fetchImpl, config);
+}

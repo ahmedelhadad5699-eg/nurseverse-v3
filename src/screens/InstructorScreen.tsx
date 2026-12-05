@@ -17,7 +17,11 @@ import { COLORS, FONT_SIZE, RADIUS, SPACING } from '../theme';
 import { SCENARIOS } from '../data/scenarios';
 import { SKILLS } from '../data/skills';
 import {
+  addMemberByEmail,
   createAssignment,
+  createCohort,
+  fetchStudentProfiles,
+  removeMember,
   fetchAssignments,
   fetchCohorts,
   fetchCompetencyRecords,
@@ -28,6 +32,7 @@ import {
   type CohortMember,
   type CompetencyRecord,
   type InstructorSession,
+  type StudentProfile,
 } from '../instructor/remote';
 
 type Props = { navigation?: NativeStackScreenProps<RootStackParamList, 'Instructor'>['navigation'] };
@@ -45,6 +50,9 @@ export default function InstructorScreen({ navigation }: Props) {
   const [kind, setKind] = useState<'scenario' | 'skill'>('scenario');
   const [itemId, setItemId] = useState(SCENARIOS[0]?.id ?? '');
   const [dueAt, setDueAt] = useState('');
+  const [newCohort, setNewCohort] = useState('');
+  const [studentEmail, setStudentEmail] = useState('');
+  const [profiles, setProfiles] = useState<StudentProfile[]>([]);
 
   const items = useMemo(
     () => (kind === 'scenario' ? SCENARIOS.map((s) => ({ id: s.id, title: s.title })) : SKILLS.map((s) => ({ id: s.id, title: s.title }))),
@@ -65,6 +73,7 @@ export default function InstructorScreen({ navigation }: Props) {
     setMembers(await fetchMembers(token, active));
     setAssignments(await fetchAssignments(token, active));
     setRecords(await fetchCompetencyRecords(token));
+    setProfiles(await fetchStudentProfiles(token));
   }, []);
 
   useEffect(() => {
@@ -99,6 +108,42 @@ export default function InstructorScreen({ navigation }: Props) {
   };
 
   const recordFor = (studentId: string) => records.filter((record) => record.student_id === studentId);
+  const emailFor = (studentId: string) => profiles.find((profile) => profile.user_id === studentId)?.email ?? studentId.slice(0, 8);
+
+  const createNewCohort = async () => {
+    if (!session) return;
+    const result = await createCohort(session, newCohort);
+    if (!result.ok) {
+      setMessage(result.reason);
+      return;
+    }
+    setNewCohort('');
+    setMessage('Cohort created.');
+    await refresh(session.accessToken, null);
+  };
+
+  const addStudent = async () => {
+    if (!session || !cohortId) return;
+    const result = await addMemberByEmail(session, cohortId, studentEmail);
+    const words: Record<string, string> = {
+      added: 'Student added to the cohort.',
+      already_member: 'That student is already in this cohort.',
+      not_found: 'No account uses that email yet.',
+      forbidden: 'That cohort is not yours.',
+      error: 'The server refused the request.',
+      not_configured: 'The server is not configured in this build.',
+    };
+    setMessage(words[result.status] ?? 'The server refused the request.');
+    if (result.status === 'added') setStudentEmail('');
+    await refresh(session.accessToken, cohortId);
+  };
+
+  const dropStudent = async (studentId: string) => {
+    if (!session || !cohortId) return;
+    const result = await removeMember(session, cohortId, studentId);
+    setMessage(result.ok ? 'Student removed from the cohort.' : result.reason);
+    await refresh(session.accessToken, cohortId);
+  };
 
   return (
     <ScreenShell title="Instructor" showBack onBack={() => navigation?.goBack()}>
@@ -146,6 +191,18 @@ export default function InstructorScreen({ navigation }: Props) {
                   <Text style={styles.note}>{`${cohort.id === cohortId ? 'selected' : 'tap to open'}`}</Text>
                 </Pressable>
               ))}
+              <View style={styles.rowTight}>
+                <TextInput
+                  style={[styles.input, { flex: 1 }]}
+                  placeholder="New cohort name"
+                  placeholderTextColor={COLORS.muted}
+                  value={newCohort}
+                  onChangeText={setNewCohort}
+                />
+                <Pressable onPress={() => void createNewCohort()} style={styles.button}>
+                  <Text style={styles.buttonText}>{'Create'}</Text>
+                </Pressable>
+              </View>
               {message ? <Text style={styles.note}>{message}</Text> : null}
             </Glass>
 
@@ -202,12 +259,31 @@ export default function InstructorScreen({ navigation }: Props) {
 
                 <Glass style={styles.card}>
                   <Text style={styles.cardTitle}>{'Students'}</Text>
+                  <View style={styles.rowTight}>
+                    <TextInput
+                      style={[styles.input, { flex: 1 }]}
+                      placeholder="Student email"
+                      placeholderTextColor={COLORS.muted}
+                      autoCapitalize="none"
+                      value={studentEmail}
+                      onChangeText={setStudentEmail}
+                    />
+                    <Pressable onPress={() => void addStudent()} style={styles.button}>
+                      <Text style={styles.buttonText}>{'Add'}</Text>
+                    </Pressable>
+                  </View>
                   {members.length === 0 ? <Text style={styles.note}>{'No students in this cohort yet.'}</Text> : null}
                   {members.map((member) => {
                     const rows = recordFor(member.student_id);
                     return (
                       <View key={member.student_id} style={{ gap: 2 }}>
-                        <Text style={styles.rowText}>{member.student_id.slice(0, 8)}</Text>
+                        <View style={styles.row}>
+                          <Text style={styles.rowText}>{emailFor(member.student_id)}</Text>
+                          <Pressable onPress={() => void dropStudent(member.student_id)}>
+                            <Text style={styles.note}>{'Remove'}</Text>
+                          </Pressable>
+                        </View>
+                        <Text style={styles.note}>{`joined ${member.joined_at.slice(0, 10)} · ${rows.length === 0 ? 'no record synced' : `${rows.length} competency rows`}`}</Text>
                         {rows.length === 0 ? (
                           <Text style={styles.note}>{'No competency record synced yet.'}</Text>
                         ) : (
