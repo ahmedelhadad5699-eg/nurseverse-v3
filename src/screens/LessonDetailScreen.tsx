@@ -1,10 +1,11 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Image, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { Screen, Glass, Hero, CTA, Pill, UI } from '../ui/kit2';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
 import { getLessonById } from '../data/catalog';
+import { ensureLevel, findLesson } from '../content/repository';
 import { getCurriculumLessonById } from '../data/curriculum';
 import { getDomainById } from '../data/curriculum/domains';
 import { useProgress } from '../state/ProgressContext';
@@ -21,11 +22,42 @@ type LessonDetailScreenProps = {
 export default function LessonDetailScreen({ navigation, route }: LessonDetailScreenProps) {
   const { isLessonComplete, markLessonComplete, markLessonIncomplete } = useProgress();
   const lessonId: string | undefined = route?.params?.lessonId;
-  const lesson = lessonId ? getLessonById(lessonId) : undefined;
+  // Content may live in a lazily loaded level chunk: start from the repository
+  // (cache first, static catalog fallback) and load the level when needed.
+  const [lesson, setLesson] = useState(() => (lessonId ? findLesson(lessonId) : undefined));
+  const [loading, setLoading] = useState(false);
   const completed = lesson ? isLessonComplete(lesson.id) : false;
   // Stage A curriculum index: a draft lesson has metadata but no full
   // content yet. Show the honest index view instead of "not found".
   const draft = !lesson && lessonId ? getCurriculumLessonById(lessonId) : undefined;
+
+  useEffect(() => {
+    if (!lessonId || lesson) return;
+    const level = getCurriculumLessonById(lessonId)?.level;
+    if (!level) return;
+    let cancelled = false;
+    setLoading(true);
+    ensureLevel(level)
+      .then(() => {
+        if (cancelled) return;
+        const found = findLesson(lessonId);
+        if (found) setLesson(found);
+      })
+      .finally(() => {
+        if (!cancelled) setLoading(false);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [lessonId, lesson]);
+
+  if (loading) {
+    return (
+      <ScreenShell title="Lesson" showBack onBack={() => navigation?.goBack()}>
+        <Text style={styles.en}>Loading lesson…</Text>
+      </ScreenShell>
+    );
+  }
 
   if (draft) {
     const primaryDomain = getDomainById(draft.domainIds[0]);
