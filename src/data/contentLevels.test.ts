@@ -44,6 +44,8 @@ describe('lesson content levels', () => {
   it('loads the lesson screen by the level the chunks use', () => {
     const screen = readFileSync(join(__dirname, '..', 'screens', 'LessonDetailScreen.tsx'), 'utf8');
     expect(screen).toContain('levelOfLesson(lessonId)');
+    // Level 0 holds the legacy lessons, so the guard must not treat it as missing.
+    expect(screen).toContain('level === undefined');
   });
 
   it('loads each lesson from the chunk that holds it', () => {

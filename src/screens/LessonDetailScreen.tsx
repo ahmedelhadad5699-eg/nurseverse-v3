@@ -39,7 +39,8 @@ export default function LessonDetailScreen({ navigation, route }: LessonDetailSc
     // is a different number, so using it here fetched the wrong chunk and the
     // lesson opened empty.
     const level = levelOfLesson(lessonId) ?? getCurriculumLessonById(lessonId)?.level;
-    if (!level) return;
+    // Level 0 is the legacy content chunk, so test for "no level", not falsiness.
+    if (level === undefined) return;
     let cancelled = false;
     setLoading(true);
     ensureLevel(level)
