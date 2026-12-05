@@ -5340,7 +5340,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "أحل لمستشار إرضاع واحترم الخيار"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 26-year-old woman is on day four after her first baby. She comes to the clinic with very painful, cracked nipples and breasts that feel hard and full. She is feeding every four hours because someone told her to space the feeds. The baby is passing urine less often than before. She is in tears and says she is thinking of stopping breastfeeding.",
+      patientAr: "ست 26 سنة في يومها الرابع بعد أول بيبي. جاية العيادة بحلمات متشققة ومؤلمة جدًا وصدورها حجر ومليانة. بترضع كل أربع ساعات لأن حد قالها تبعّد الرضعات. البيبي بيتبول أقل من الأول. بتعيط وبتقول بتفكر توقف الرضاعة.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "116/72 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "84/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.4 C"
+        },
+        {
+          label: "Breast",
+          labelAr: "الصدر",
+          value: "hard, full, both sides, no red area"
+        },
+        {
+          label: "Nipples",
+          labelAr: "الحلمات",
+          value: "cracked, tender"
+        },
+        {
+          label: "Baby weight",
+          labelAr: "وزن البيبي",
+          value: "down 8% from birth"
+        },
+        {
+          label: "Wet nappies",
+          labelAr: "الحفاضات المبلولة",
+          value: "4 in 24 hours"
+        },
+        {
+          label: "Mood",
+          labelAr: "المزاج",
+          value: "distressed, tearful"
+        }
+      ],
+      reasoningEn: "Cracked painful nipples with full hard breasts and a baby passing less urine is the pattern of a latch that is not deep enough and feeds that are spaced too far apart: the breast is not emptied, the pressure builds, and the nipple is damaged by a shallow grasp. The answer is not to stop feeding, it is to feed more often with a better latch, because emptying the breast is what relieves the fullness. Spacing the feeds on someone's advice is what caused this, and it is corrected kindly because she followed advice she was given. Her distress is part of the picture: a mother in tears over feeding needs the plan simple, one thing at a time. A red, hot, painful area with a fever would be the change that needs a doctor.",
+      reasoningAr: "حلمات متشققة ومؤلمة مع صدر حجر مليان وبيبي بيتبول أقل = نمط التقام مش عميق ورضعات متباعدة: الصدر مش بيتفضى، والضغط بيزيد، والحلمة بتتأذي من قبضة سطحية. الجواب مش وقف الرضاعة، هو رضاعة أكتر مع التقام أحسن، لأن تفضية الصدر هي اللي بترفع الامتلاء. تباعد الرضعات بنصيحة حد هو اللي عمل ده، وبيتصحح بلطف لأنها اتبعت نصيحة اتقالت لها. ضيقها جزء من الصورة: أم بتعيط من الرضاعة محتاجة خطة بسيطة وحاجة واحدة في المرة. المنطقة الحمرا السخنة المؤلمة مع حرارة هي التغير اللي محتاج طبيب.",
+      steps: [
+        {
+          en: "Watch a full feed and record what you see: how the baby takes the breast, how deep the latch is, the sucking and swallowing, and how the breast feels after.",
+          ar: "اتفرج على رضعة كاملة وسجّل اللي بتشوفه: البيبي بيمسك الصدر إزاي، وقد ايه التقامه عميق، والمص والبلع، والصدر بيبقى ازاي بعدها."
+        },
+        {
+          en: "Correct the latch as the protocol teaches: mouth wide, more of the lower breast taken, chin touching the breast and the nose clear, and the head and body in line.",
+          ar: "صحّح الالتقام زي ما البروتوكول بيعلم: بق واسع، ومسك أكتر من تحت، والدقن لامس والمنخير مفتوح، والراس والجسم في خط واحد."
+        },
+        {
+          en: "Explain kindly why spacing the feeds caused this, and move her to feeding on demand as the protocol says, day and night.",
+          ar: "اشرح بلطف ليه تباعد الرضعات عمل ده، وانقلها للرضاعة حسب الطلب زي ما البروتوكول بيقول، ليل ونهار."
+        },
+        {
+          en: "Cover the nipple care: express a little milk after the feed onto the nipple and let it dry, keep them dry, and no soap or alcohol on them.",
+          ar: "غطِّ العناية بالحلمات: اعصري شوية لبن بعد الرضعة على الحلمة وسيبيها تنشف، وخليها ناشفة، ومفيش صابون أو كحول عليها."
+        },
+        {
+          en: "Cover the relief for the fullness the protocol allows: frequent feeding, warmth before the feed and cold after, and gentle hand expression if the breast is too hard to grasp.",
+          ar: "غطِّ تخفيف الامتلاء اللي البروتوكول بيسمح بيه: رضاعة متكررة، ودفا قبل الرضعة وبرودة بعدها، وعصر يدوي بلطف لو الصدر حجر أكتر من إن البيبي يمسكه."
+        },
+        {
+          en: "Cover the pain relief the protocol allows and record it, because pain that is not treated stops her feeding.",
+          ar: "غطِّ تسكين الألم اللي البروتوكول بيسمح بيه وسجّله، لأن وجع مش متعالج بيوقفها عن الرضاعة."
+        },
+        {
+          en: "Cover how to tell the baby is getting enough: the wet nappies, the stool, the weight and the behaviour after feeds, and record the numbers so the next visit compares.",
+          ar: "غطِّ إزاي تعرف إن البيبي بياخد كفايته: الحفاضات المبلولة، والبراز، والوزن، وسلوكه بعد الرضعة، وسجّل الأرقام عشان الزيارة الجاية تقارن."
+        },
+        {
+          en: "Set the follow-up with the weight check and the feeding support, and record her goal and what she decided.",
+          ar: "حدد المتابعة بوزن البيبي ودعم الرضاعة، وسجّل هدفها واللي قررته."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her to stop breastfeeding and use formula.",
+          ar: "تقولها توقف الرضاعة وتستخدم لبن صناعي."
+        },
+        {
+          en: "Telling her to keep spacing the feeds so the nipples heal.",
+          ar: "تقولها تفضل تباعد الرضعات عشان الحلمات تشفى."
+        },
+        {
+          en: "Telling her to wash the nipples with soap and water before every feed.",
+          ar: "تقولها تغسل الحلمات بصابون ومية قبل كل رضعة."
+        },
+        {
+          en: "Pulling the baby off the breast without breaking the suction.",
+          ar: "تشيل البيبي من الصدر بدون فك الشفط."
+        },
+        {
+          en: "Saying the pain is normal and she must get used to it.",
+          ar: "تقولها الوجع طبيعي ولازم تتعود."
+        }
+      ],
+      escalate: [
+        {
+          en: "A red, hot, painful area on one breast with a fever and feeling unwell needs same-day review, because it may be an infection that needs treatment.",
+          ar: "منطقة حمرا سخنة مؤلمة في صدر واحد مع حرارة وإحساس بتعب محتاجة مراجعة نفس اليوم، لأنها ممكن تكون عدوى محتاجة علاج."
+        },
+        {
+          en: "A baby passing very little urine, hard to wake for feeds, or losing weight beyond the range the protocol sets needs same-day review.",
+          ar: "بيبي بيتبول قليل جدًا، أو صعب يصحى للرضعة، أو بينزل وزن أكتر من المدى اللي البروتوكول بيحدده، محتاج مراجعة نفس اليوم."
+        },
+        {
+          en: "Thoughts of harming herself or the baby need immediate support and referral.",
+          ar: "أفكار إيذاء نفسها أو البيبي محتاجة دعم وتحويل فوري."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Should I stop breastfeeding because of the pain?",
+          qAr: "أوقف الرضاعة بسبب الوجع؟",
+          a: "Not for this. The pain comes from a shallow latch and a breast that is not emptied, and both are fixed by feeding more often with a deeper latch, not by stopping. If it is treated and does not improve, the team looks for another cause.",
+          aAr: "مش للسبب ده. الوجع سببه التقام سطحي وصدر مش بيتفضى، والاتنين بيتصلحوا برضاعة أكتر مع التقام أعمق، مش بالوقف. لو اتعالج وما تحسنش، الفريق بيدور على سبب تاني."
+        },
+        {
+          q: "Was I wrong to space the feeds?",
+          qAr: "أنا غلطت لما بعّدت الرضعات؟",
+          a: "You followed advice you were given, and spacing the feeds is what made the breasts full and the latch shallow. Feeding on demand, day and night, is what empties the breast and settles this.",
+          aAr: "أنت اتبعت نصيحة اتقالت لك، وتباعد الرضعات هو اللي خلى الصدر مليان والالتقام سطحي. الرضاعة حسب الطلب، ليل ونهار، هي اللي بتفضي الصدر وتهدي ده."
+        },
+        {
+          q: "How do I know the baby is getting enough?",
+          qAr: "أعرف إزاي إن البيبي بياخد كفايته؟",
+          a: "By the wet nappies, the stools, the weight and how settled the baby is after feeds. The numbers are written down so the next visit can compare them, and that is more reliable than judging by how long a feed lasted.",
+          aAr: "بالحفاضات المبلولة، والبراز، والوزن، وهدوء البيبي بعد الرضعة. الأرقام بتتكتب عشان الزيارة الجاية تقارنها، وده أوثق من الحكم بمدة الرضعة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-024",
@@ -5440,7 +5578,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "اسأل عن الأذى وصعّد النية فوراً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 32-year-old woman comes to the clinic three weeks after her second baby. She cries during the visit, says she cannot sleep even when the baby sleeps, and feels she is a bad mother. She has no interest in anything and says her husband does not understand. She admits she has thought that everyone would be better off without her.",
+      patientAr: "ست 32 سنة جاية العيادة بعد تلات أسابيع من بيبيها التاني. بتعيط في الزيارة، وبتقول مش قادرة تنام حتى لما البيبي ينام، وحاسة إنها أم وحشة. مفيش حاجة بتهمها، وبتقول جوزها مش فاهمها. بتعترف إنها فكرت إن الكل هيكون أحسن من غيرها.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "118/74 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "Sleep",
+          labelAr: "النوم",
+          value: "cannot sleep even when the baby sleeps"
+        },
+        {
+          label: "Mood",
+          labelAr: "المزاج",
+          value: "low, tearful, guilt"
+        },
+        {
+          label: "Screening score",
+          labelAr: "درجة التحري",
+          value: "high, with thoughts of self-harm"
+        },
+        {
+          label: "Baby care",
+          labelAr: "رعاية البيبي",
+          value: "managing but with no pleasure"
+        },
+        {
+          label: "Support",
+          labelAr: "الدعم",
+          value: "husband at work, alone most of the day"
+        }
+      ],
+      reasoningEn: "Low mood still there at three weeks, with no sleep even when the baby sleeps, guilt, no interest and thoughts that others would be better off without her, is not the ordinary tearfulness of the first days. It is taken seriously and asked about directly, because the thoughts she disclosed are the most important thing in the room and the risk is assessed, not noted. The questions are asked plainly and without judgement, the safety of her and the baby is checked, and the referral is made the same day rather than at a later appointment. She is not told to pull herself together, and she is not left alone with it.",
+      reasoningAr: "مزاج منخفض لسه موجود في تلات أسابيع، مع نوم مش بيجي حتى لما البيبي ينام، وشعور بالذنب، ومفيش حاجة بتهمها، وأفكار إن الكل هيكون أحسن من غيرها، ده مش الدمع العادي في أول أيام. محتاج يتاخد بجدية ويتسأل عنه مباشرة، لأن الأفكار اللي قالتها هي أهم حاجة في الأوضة والخطر بيتقيّم مش بيتسجل. الأسئلة بتتسأل بوضوح وبدون حكم، وسلامتها وسلامة البيبي بتتفحص، والتحويل بيتعمل نفس اليوم مش في ميعاد بعدين. مش بيتقالها تماسكي، ومش بتتساب لوحدها معاه.",
+      steps: [
+        {
+          en: "Stay with her and ask about the thoughts directly: whether she has thought about harming herself or the baby, whether there is a plan, and whether she feels safe now, and record the answers in her own words.",
+          ar: "افضل معاها واسأل عن الأفكار مباشرة: فكرت تأذي نفسها أو البيبي، وفيه خطة، وحاسة إنها آمنة دلوقتي، وسجّل الأجوبة بكلامها."
+        },
+        {
+          en: "Report the disclosure to the doctor the same day as urgent, ask for the mental health referral the protocol names, and record who was told and when.",
+          ar: "بلّغ الطبيب بالإفصاح نفس اليوم كأمر عاجل، واطلب التحويل للصحة النفسية اللي البروتوكول بيسميه، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Do not leave her alone until the assessment is done, and involve the person she trusts, with her agreement.",
+          ar: "ما تسيبهاش لوحدها لحد ما التقييم يتم، واشرك الشخص اللي بتثق فيه، بموافقتها."
+        },
+        {
+          en: "Cover the safety of the baby plainly and without accusation: who is with her at home, who can help with feeds and nights, and what to do if she feels unable to cope.",
+          ar: "غطِّ سلامة البيبي بوضوح وبدون اتهام: مين معاها في البيت، ومين يقدر يساعد في الرضعات والليالي، وتعمل ايه لو حسّت إنها مش قادرة."
+        },
+        {
+          en: "Say clearly that this is an illness and not a failure, and that it is common and treatable, because guilt is part of it and shame stops women asking for help.",
+          ar: "قول بوضوح إن ده مرض مش فشل، وإنه شائع وقابل للعلاج، لأن الذنب جزء منه والخجل بيمنع الستات تطلب مساعدة."
+        },
+        {
+          en: "Ask about sleep and cover the practical plan the protocol names: someone taking a night feed, rest in the day and the support available, and record it.",
+          ar: "اسأل عن النوم وغطِّ الخطة العملية اللي البروتوكول بيسميها: حد ياخد رضعة ليل، وراحة في النهار، والدعم المتاح، وسجّلها."
+        },
+        {
+          en: "Cover the treatment plan the doctor orders, what it is and how long it takes to work, and that breastfeeding is discussed with the doctor rather than being a reason to refuse help.",
+          ar: "غطِّ خطة العلاج اللي الطبيب بيطلبها، هي ايه وبتاخد قد ايه، وإن الرضاعة بتتناقش مع الطبيب مش سبب لرفض المساعدة."
+        },
+        {
+          en: "Set the follow-up within the time the protocol names, give her the out of hours contact, and record what was taught and what she decided.",
+          ar: "حدد المتابعة في المدة اللي البروتوكول بيسميها، واديها رقم التواصل بره المواعيد، وسجّل اللي اتعلم واللي قررته."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her it is just the baby blues and it will pass.",
+          ar: "تقولها ده مجرد كآبة نفاس وهيروح."
+        },
+        {
+          en: "Not asking about thoughts of self-harm because she seems to be coping.",
+          ar: "ما تسألش عن أفكار إيذاء النفس لأنها بتبان متماسكة."
+        },
+        {
+          en: "Telling her to think of the baby and be strong.",
+          ar: "تقولها فكري في البيبي وكوني قوية."
+        },
+        {
+          en: "Leaving the referral for the next appointment.",
+          ar: "تسيب التحويل للميعاد الجاي."
+        },
+        {
+          en: "Telling her she cannot breastfeed if she takes treatment.",
+          ar: "تقولها مش هتقدر ترضع لو خدت علاج."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any thought of harming herself or the baby, a plan, or a feeling that she cannot keep them safe needs immediate assessment and the emergency pathway, not a later appointment.",
+          ar: "أي فكرة إيذاء لنفسها أو للبيبي، أو خطة، أو إحساس إنها مش قادرة تحميهم، محتاج تقييم فوري ومسار الطوارئ، مش ميعاد بعدين."
+        },
+        {
+          en: "Hearing or seeing things that are not there, or a belief that the baby is not hers, needs urgent review.",
+          ar: "سماع أو رؤية حاجات مش موجودة، أو إيمان إن البيبي مش بتاعها، محتاج مراجعة عاجلة."
+        },
+        {
+          en: "Not sleeping at all for days, or not eating or drinking, needs urgent review.",
+          ar: "مش نايمة خالص لأيام، أو مش بتاكل ولا بتشرب، محتاج مراجعة عاجلة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is this just the baby blues?",
+          qAr: "دي مجرد كآبة نفاس؟",
+          a: "The baby blues come in the first days and settle within about two weeks. Feelings still there at three weeks, with no sleep, guilt and no interest, are more than that, and they are treated rather than waited out.",
+          aAr: "كآبة النفاس بتيجي في أول أيام وتهدى في حوالي أسبوعين. إحساس لسه موجود في تلات أسابيع، مع نوم مش بيجي وذنب ومفيش اهتمام، أكتر من كده، وبيتعالج مش بيتستنى."
+        },
+        {
+          q: "Does this mean I'm a bad mother?",
+          qAr: "ده معناه إني أم وحشة؟",
+          a: "No. This is an illness that happens to many mothers, and it is not a measure of how much you love your baby. It is treatable, and asking for help is what a good mother does.",
+          aAr: "لأ. ده مرض بيحصل لستات كتير، ومش مقياس لحبك لبيبي. وهو قابل للعلاج، وطلب المساعدة هو اللي بتعمله الأم الكويسة."
+        },
+        {
+          q: "Can I still breastfeed if I get treatment?",
+          qAr: "أقدر أرضع لو خدت علاج؟",
+          a: "That is discussed with the doctor, because the options differ. It is not a reason to refuse help: the treatment is chosen with breastfeeding in mind, and being well is what makes feeding possible.",
+          aAr: "ده بيتناقش مع الطبيب، لأن الخيارات بتختلف. وهو مش سبب لرفض المساعدة: العلاج بيتختار ووضع الرضاعة في الحسبان، وإنك تبقى كويسة هو اللي بيخلي الرضاعة ممكنة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-025",
