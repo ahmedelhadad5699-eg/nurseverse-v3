@@ -351,75 +351,84 @@ each move unless the signed-in account holds the role - that refusal is the part
 
 Tests: 847 passing / 83 suites. tsc clean.
 
-## 7I - Certification foundation (engine, store, public verification screen done)
+## 7I - Certification foundation (proved end to end on the live site)
 
-`src/engine/certificates.ts` (engine), `src/state/certificates.ts` (store), migration
-`db/schema-v5.2-certificates.sql` (applied live: `public.certificates`, public read, self-issue only,
-no update policy, 0 rows), `src/screens/CertificatesScreen.tsx` reachable from More -> Certificates,
-and the public read-only view at `#/verify/<public_id>`.
+`src/engine/certificate.ts`, `src/data/certificateDefinitions.ts`, `src/screens/CertificateScreen.tsx`,
+`src/screens/PublicCertificateScreen.tsx`, `src/certificates/remote.ts`, migration
+`db/schema-v5.2-certificates.sql` (`public.certificates`, public read, self-issue only, no update or
+delete policy), reached from More -> Certificates, and the public read-only view at `#/verify/<id>`.
 
-- **A passport entry, not a badge.** The certificate carries the learner's own name and a stable
-  learner id, a short public id plus a public URL that resolves to a read-only view of exactly that
-  record, and an issued-at timestamp. Nothing in it can be edited afterwards: the table has no update
-  policy, so an improvement produces a new row and a new version rather than rewriting the old one.
+What the record is:
+
+- **A passport entry, not a badge.** It carries the learner's own name and a stable learner id
+  (`auth.users.id`), a short public id, a public URL that resolves to a read-only view of exactly that
+  record, and an issued-at timestamp. The table has no update policy, so nothing can rewrite what was
+  issued; an improvement writes a new row.
 - **Requirements are shown, not assumed.** The screen lists the requirement, what is met and what is
-  still missing, and refuses to issue while anything is missing, naming the missing items.
-- **Platform-issued, labelled as such.** Certificates say platform-issued. They do not claim
-  accreditation, licensure or a named external reviewer, and clinical content behind them stays
-  REVIEW REQUIRED.
-- **Anyone can check one without an account.** `#/verify/<id>` reads through the public read policy
-  and renders the record with no sign-in.
+  missing, and refuses to issue while anything is missing.
+- **Platform-issued, labelled as such.** The page says what it is not: no licence, no registration,
+  no regulatory credential, no claim of fitness to practise.
+- **Anyone can check one without an account.** `#/verify/<id>` reads through the public read policy.
 
-Verified live (deploy 4c281e2, requirement fix deployed later the same day):
+### Verified live, 2026-12-05 (bundle AppEntry-4769a3784801b8c6360cd51e8ab611e4.js)
 
-- A learner account was created through the app's own sign-up path (Welcome -> Get Started -> Personal
-  Info -> Academic Info -> Role -> Create Account). The project's signup rate limit had cleared, so no
-  dashboard shortcut was used this time.
-- More -> Certificates showed the requirement, the three requirement lines with their state, score and
-  evidence count, the refusal with what was missing, and Issue certificate disabled. Screenshot
-  cloud-browser-20261205-122618.png.
-- Evidence was earned through real activity on the live site: a 12-question quiz (12/12, source
-  question), three skills checklists at 100% (medication rights, PPE, oxygen therapy; source skill) and
-  the sepsis virtual patient at 100% with every debrief domain 1/1 (source simulation). The passport then
-  read patient assessment 3 results, patient safety 6, medication safety 3, all strong, overall 100%.
+1. A learner account was created through the app's own server sign-up (Competency intelligence ->
+   "Create an account"), confirmed by clicking the real confirmation link from the Supabase email, and
+   signed in. No dashboard-created account and no SQL confirmation.
+2. Evidence earned by real activity on the live site: a 12-question quiz, three skills checklists at
+   100% (medication rights, PPE, oxygen therapy) and the sepsis virtual patient at 100% with every
+   debrief domain 1/1. Passport: patient assessment 3 results, patient safety 6, medication safety 3,
+   clinical judgement 2, emergency response 4, infection prevention 1; overall 100%.
+3. More -> Certificates read "Every requirement is met on recorded evidence", then issued
+   **NV-CE88-X57A** for NurseVerse Foundations v1.1, issued 2026-12-05T13:07:45Z, learner id
+   70b6df7f-7d34-4ace-8202-3ed6c5233c61. Screenshot cloud-browser-20261205-130800.png.
+4. The public link `#/verify/NV-CE88-X57A` was opened in a tab with no account and rendered the whole
+   record: title, public id, issued-at, learner id, the three requirement lines with their recorded
+   state and evidence counts, "11 recorded results back this certificate", and the "what this is not"
+   paragraph. Screenshot cloud-browser-20261205-130826.png.
+5. Cleanup: the throwaway account was deleted, which cascades to its certificate; the public link then
+   read "No certificate with that id ... treat the document as unverified". Verified 0 rows in
+   auth.users, certificates, reviewer_roles, clinical_reviews, student_profiles, competency_records.
 
-Defect found by trying to earn it, fixed and deployed: the Foundations requirement named
-`patient-assessment`, which is not a CompetencyId the engine ever records (the real id is `assessment`),
-so the first requirement could never be met and the certificate could never be issued - the screen said
-"patient-assessment is not part of this passport" no matter what the learner did. The definition is now
-v1.1 with the correct id, and `src/data/certificateDefinitions.test.ts` checks every requirement against
-the engine's id list so it cannot recur.
-
-Two defects found by trying to use it, both fixed and deployed:
+### Two defects found by trying to use it, fixed and deployed
 
 - **A verification link did not open the certificate on a cold load.** `App.tsx`'s profile gate
-  rendered a loading splash and returned before `AppNavigator` was mounted, so the `#/verify/<id>`
-  hash was read only after the SPA had already been through a render, and the link landed on Home.
-  The hash is now parsed once before React mounts (`BOOT_VERIFY_ID` in `App.tsx`) and passed to
-  `AppNavigator` as `verifyId`, which outranks the profile gate. Verified live: a fresh tab with no
-  account opens `#/verify/NV-AAAA-AAAA` and reads "No certificate with that id ... treat the
-  document as unverified" (screenshot cloud-browser-20261205-124517.png). A test in
+  rendered a loading splash and returned before `AppNavigator` mounted, so `#/verify/<id>` was read too
+  late and the link landed on Home. The hash is now parsed once before React mounts (`BOOT_VERIFY_ID`)
+  and passed to `AppNavigator` as `verifyId`, which outranks the profile gate. Test:
   `src/__tests__/navigation.test.tsx` renders `<AppNavigator verifyId=...>` and asserts the public
-  record page appears instead of the tabs.
-- The requirement id defect above.
+  record page appears instead of the tabs. Live proof of the not-found state:
+  cloud-browser-20261205-124517.png.
+- **The Foundations requirement named a competency the engine never records** (`patient-assessment`
+  instead of `assessment`), so the first requirement could never be met and no certificate could ever
+  be issued. Fixed in v1.1 of the definition; `src/data/certificateDefinitions.test.ts` now checks every
+  requirement against `COMPETENCY_IDS`.
 
-Still open at the end of this run: the issue step itself. Two separate obstacles, both in the app's
-own account handling:
+### Two product defects found, not fixed (need the owner's call)
 
-- The Certificates screen's sign-in rejected the account the app had just created. The reason is that
-  the app's "Create account" screen (`CreateAccountScreen`, reached from Welcome -> Get Started) is
-  **device-local only** - it saves a profile and says "Saved on this device only. Nothing is
-  uploaded." - so that account never existed on the server. The app's real server sign-up is
-  `signUpStudent` in `src/student/remote.ts`, reached from Competency intelligence -> "Create an
-  account", and it needs a confirmation email because the project has "Confirm email" on.
-- That sign-up currently answers "email rate limit exceeded": the project's send limit is 2 emails
-  per hour (`RATE_LIMIT_EMAIL_SENT` = 2, seen in the dashboard's Auth rate-limit settings), and it
-  has been exhausted by repeated test attempts. The account has to be created through that path and
-  confirmed through its real email link - no dashboard-created account and no SQL email confirmation.
+- **The app's "Create account" screen creates nothing on the server.** Welcome -> Get Started ->
+  Create Account saves a device-local profile ("Saved on this device only. Nothing is uploaded."). A
+  learner who registers there cannot sign in on the Certificates screen, and their record never leaves
+  the device. The only server account path is the small "Create an account" control inside Competency
+  intelligence. Either the welcome flow should create the server account, or it should say plainly that
+  it is device-only and point at the real one.
+- **The confirmation email redirects to a 404.** Supabase's Site URL is `https://ahmedelhadad5699-eg.github.io/`
+  (the bare host), so after confirming, the learner lands on a GitHub Pages 404 instead of the app at
+  `/nurseverse-v3/`. Fix belongs in the project's Auth -> URL Configuration, which is a config change
+  for the owner, not a code change.
+- Also worth knowing: the project's email send limit is 2 per hour with "Confirm email" on, so a burst
+  of test sign-ups locks out real learners for the rest of the hour.
 
-So everything up to the issue is proved on the live site; no certificate row has been written and the
-public verification view has not yet shown a real issued record.
+### Performance (Chrome Performance API, this bundle)
 
-Also measured on this bundle: warm-cache FCP 460/424/548 ms (median 460, spread 124 ms), DCL median
-366 ms, all assets served from cache (transferSize 0); the cold-load figure was not captured this run.
+- Warm cache, three reloads: FCP 152 / 124 / 108 ms (median 124, spread 44), DCL 64 / 73 / 59 ms
+  (median 64), 3 resources, every one served from cache (0 bytes over the wire).
+- Cold load not captured. A freshly acquired browser still reuses the profile's HTTP cache (every
+  resource transferSize 0) and there is no cache-clearing path available in this setup, so no honest
+  cold number exists for this build. The earlier 460 ms median was a warm-cache load with a cold app
+  state, not a cold-cache load.
+
+### Suite
+
+850 tests in 84 suites, `tsc --noEmit` clean.
 
