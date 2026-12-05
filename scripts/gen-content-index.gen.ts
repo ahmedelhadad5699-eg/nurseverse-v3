@@ -64,7 +64,9 @@ test('generate src/data/catalog-index.ts', async () => {
       // index it is regenerating, so trust the loader that produced the chunk:
       // writing lesson.level back here is how 434 rows ended up labelled with
       // their position inside the level instead of the level itself.
-      String(lessonLevel[lesson.id] ?? lesson.level),
+      // Legacy lessons all live in chunk 0, but they keep their own display
+      // level, so only a real chunk level (1-18) replaces the lesson's level.
+      String(lessonLevel[lesson.id] && lessonLevel[lesson.id] > 0 ? lessonLevel[lesson.id] : lesson.level),
       str(lesson.levelName),
       str(lesson.unit),
       str(lesson.title),

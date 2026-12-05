@@ -13,6 +13,26 @@ export interface LessonSection {
   draft?: boolean;
 }
 
+/** The seven-element lesson case: a patient, the reasoning, the actions, the traps. */
+export interface LessonCase {
+  /** One line naming the patient and the situation. */
+  patient: string;
+  patientAr: string;
+  /** Observations with units, e.g. label 'Blood pressure', value '138/76 mmHg'. */
+  vitals: { label: string; labelAr: string; value: string }[];
+  /** Why this case matters and what the nurse is weighing. */
+  reasoningEn: string;
+  reasoningAr: string;
+  /** Ordered actions; the numbers live inside the text. */
+  steps: { en: string; ar: string }[];
+  /** What goes wrong in practice. */
+  mistakes: { en: string; ar: string }[];
+  /** Findings that stop the routine and need another person. */
+  escalate: { en: string; ar: string }[];
+  /** Questions a learner answers, with the answer shown after the attempt. */
+  selfCheck: { q: string; qAr: string; a: string; aAr: string }[];
+}
+
 export interface Lesson {
   id: string;
   level: number;
@@ -43,6 +63,8 @@ export interface Lesson {
   examTags?: string[];
   competencyTags?: string[];
   references?: string[];
+  /** Present on lessons written to the seven-element template. */
+  caseStudy?: LessonCase;
   status?: CurriculumLessonStatus;
 }
 

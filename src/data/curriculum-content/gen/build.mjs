@@ -9,7 +9,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const OUT = path.join(here, '..');
-export const EXPECTED = { '07': 42, '08': 44, '09': 44, '10': 42, '11': 40, '12': 40 };
+export const EXPECTED = { '05': 44, '06': 42, '07': 42, '08': 44, '09': 44, '10': 42, '11': 40, '12': 40 };
 export const MIN_QUESTIONS = 12;
 const AR = /[\u0600-\u06FF]/;
 
@@ -62,6 +62,23 @@ export function validateLesson(c, meta, errs) {
     if (kp.length < 3 || kp.length !== kpa.length) e(`section ${i} keypoints`);
     if (!kpa.every((x) => AR.test(x))) e(`section ${i} keypoints AR`);
   });
+  if (c.cs) {
+    const cs = c.cs;
+    const ar = (v) => typeof v === 'string' && AR.test(v);
+    if (!Array.isArray(cs.pat) || !cs.pat[0] || !ar(cs.pat[1])) e('case: patient EN/AR');
+    if (!Array.isArray(cs.vit) || cs.vit.length < 5) e('case: needs 5+ vitals');
+    else if (!cs.vit.every((v) => Array.isArray(v) && v.length === 3 && v[0] && ar(v[1]) && v[2])) e('case: vital rows need label, Arabic label and value');
+    if (!Array.isArray(cs.why) || !cs.why[0] || !ar(cs.why[1])) e('case: reasoning EN/AR');
+    const pairList = (list, min, name) => {
+      if (!Array.isArray(list) || list.length < min) return e(`case: needs ${min}+ ${name}`);
+      if (!list.every((row) => Array.isArray(row) && row[0] && ar(row[1]))) e(`case: ${name} EN/AR`);
+    };
+    pairList(cs.steps, 5, 'ordered steps');
+    pairList(cs.err, 3, 'mistakes');
+    pairList(cs.esc, 2, 'escalation triggers');
+    if (!Array.isArray(cs.ask) || cs.ask.length < 3) e('case: needs 3+ self-check questions');
+    else if (!cs.ask.every((a) => Array.isArray(a) && a.length === 4 && a[0] && ar(a[1]) && a[2] && ar(a[3]))) e('case: self-check needs question, Arabic question, answer, Arabic answer');
+  }
   const q = c.q || [];
   if (q.length < MIN_QUESTIONS) e(`only ${q.length} questions`);
   const stems = new Set();
@@ -142,6 +159,17 @@ export async function build(nn, { write = true } = {}) {
       summary: m.summary, learningObjectives: m.learningObjectives, competencyTags: m.competencyTags,
       status: 'published', quizSetId: `quiz-${m.id}`, references: refsFor(c.std),
       sections: c.s.map(([title, titleAr, bodyEn, bodyAr, keyPoints, keyPointsAr]) => ({ title, titleAr, bodyEn, bodyAr, keyPoints, keyPointsAr })),
+      caseStudy: c.cs
+        ? {
+            patient: c.cs.pat[0], patientAr: c.cs.pat[1],
+            vitals: c.cs.vit.map(([label, labelAr, value]) => ({ label, labelAr, value })),
+            reasoningEn: c.cs.why[0], reasoningAr: c.cs.why[1],
+            steps: c.cs.steps.map(([en, ar]) => ({ en, ar })),
+            mistakes: c.cs.err.map(([en, ar]) => ({ en, ar })),
+            escalate: c.cs.esc.map(([en, ar]) => ({ en, ar })),
+            selfCheck: c.cs.ask.map(([q, qAr, a, aAr]) => ({ q, qAr, a, aAr })),
+          }
+        : undefined,
     };
   });
   const quizzes = items.map((c) => {

@@ -134,15 +134,47 @@ const LESSON_PHOTOS: Record<string, { src: number; credit: string }> = {
 
 type FullLesson = Lesson;
 
+type Block =
+  | { kind: 'scenario' }
+  | { kind: 'actions' }
+  | { kind: 'safety' }
+  | { kind: 'check' }
+  | { kind: 'section'; index: number }
+  | { kind: 'summary' };
+
+/** The case runs first: the patient, what you do, what goes wrong, then a self-check. */
+function blocksOf(lesson: FullLesson): Block[] {
+  const blocks: Block[] = [];
+  if (lesson.caseStudy) blocks.push({ kind: 'scenario' }, { kind: 'actions' }, { kind: 'safety' }, { kind: 'check' });
+  lesson.sections.forEach((_, index) => blocks.push({ kind: 'section', index }));
+  blocks.push({ kind: 'summary' });
+  return blocks;
+}
+
+const BLOCK_LABEL: Record<Block['kind'], string> = {
+  scenario: 'THE CASE',
+  actions: 'WHAT YOU DO, IN ORDER',
+  safety: 'WHERE IT GOES WRONG',
+  check: 'CHECK YOURSELF',
+  section: 'SECTION',
+  summary: 'SUMMARY',
+};
+
 function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullLesson; completed: boolean; navigation?: LessonDetailScreenProps['navigation']; onToggle: () => void }) {
   const [step, setStep] = useState(0);
+  const [revealed, setRevealed] = useState<Record<number, boolean>>({});
+  const blocks = blocksOf(lesson);
+  const total = blocks.length;
+  const current = blocks[Math.min(step, total - 1)];
+  const last = current.kind === 'summary';
   const n = lesson.sections.length;
-  const last = step >= n; // final step: summary
-  const sec = lesson.sections[Math.min(step, n - 1)];
+  const sec = lesson.sections[current.kind === 'section' ? current.index : 0];
+  const cs = lesson.caseStudy;
   const photo = LESSON_PHOTOS[lesson.id];
   const allKeyPoints = lesson.sections.flatMap((section) => section.keyPoints);
   const allKeyPointsAr = lesson.sections.flatMap((section) => section.keyPointsAr ?? []).filter((point) => point.length > 0);
   const nav = navigation as { navigate: (n: string, p?: object) => void; goBack: () => void } | undefined;
+  const heading = current.kind === 'section' ? `SECTION ${current.index + 1} OF ${n}` : BLOCK_LABEL[current.kind];
   return (
     <Screen>
       <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 32 }} showsVerticalScrollIndicator={false} style={{ flex: 1 }}>
@@ -163,13 +195,94 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
           </View>
         ) : null}
         <View style={{ flexDirection: 'row', gap: 6, marginTop: 14 }}>
-          {Array.from({ length: n + 1 }, (_, i) => (
-            <Pressable key={i} onPress={() => setStep(i)} accessibilityRole="button" accessibilityLabel={i < n ? `Section ${i + 1}` : 'Summary'} style={{ flex: 1, height: 8, borderRadius: 4, backgroundColor: i <= step ? UI.cyan : 'rgba(255,255,255,0.14)' }} />
+          {blocks.map((block, i) => (
+            <Pressable key={i} onPress={() => setStep(i)} accessibilityRole="button" accessibilityLabel={block.kind === 'section' ? `Section ${block.index + 1}` : BLOCK_LABEL[block.kind]} style={{ flex: 1, height: 8, borderRadius: 4, backgroundColor: i <= step ? UI.cyan : 'rgba(255,255,255,0.14)' }} />
           ))}
         </View>
-        {!last ? (
-          <View style={{ marginTop: 16 }}>
-            <Text style={{ color: UI.cyan, fontSize: 12, fontWeight: '800' }}>{`SECTION ${step + 1} OF ${n}`}</Text>
+        <Text style={{ color: UI.cyan, fontSize: 12, fontWeight: '800', marginTop: 16 }}>{heading}</Text>
+
+        {current.kind === 'scenario' && cs ? (
+          <View style={{ marginTop: 6 }}>
+            <Text style={{ color: UI.text, fontSize: 19, fontWeight: '800' }}>{cs.patient}</Text>
+            <Text style={{ color: UI.muted, fontSize: 14, lineHeight: 22, textAlign: 'right', marginTop: 4 }}>{cs.patientAr}</Text>
+            <Glass style={{ marginTop: 12, gap: 6 }}>
+              <Text style={{ color: UI.cyan, fontSize: 12, fontWeight: '800' }}>OBSERVATIONS</Text>
+              {cs.vitals.map((vital) => (
+                <View key={vital.label} style={{ flexDirection: 'row', justifyContent: 'space-between', gap: 10 }}>
+                  <Text style={{ color: UI.text, fontSize: 14.5 }}>{vital.label}</Text>
+                  <Text style={{ color: UI.text, fontSize: 14.5, fontWeight: '800' }}>{vital.value}</Text>
+                </View>
+              ))}
+              {cs.vitals.map((vital) => (
+                <Text key={`ar-${vital.label}`} style={{ color: UI.muted, fontSize: 13, textAlign: 'right' }}>{`${vital.labelAr}: ${vital.value}`}</Text>
+              ))}
+            </Glass>
+            <Text style={{ color: UI.text, fontSize: 16, lineHeight: 25, marginTop: 12 }}>{cs.reasoningEn}</Text>
+            <Text style={{ color: UI.muted, fontSize: 14, lineHeight: 23, textAlign: 'right', marginTop: 8 }}>{cs.reasoningAr}</Text>
+          </View>
+        ) : null}
+
+        {current.kind === 'actions' && cs ? (
+          <View style={{ marginTop: 6 }}>
+            {cs.steps.map((item, i) => (
+              <View key={i} style={{ flexDirection: 'row', gap: 10, marginTop: 10 }}>
+                <Text style={{ color: UI.cyan, fontSize: 16, fontWeight: '800', width: 20 }}>{i + 1}</Text>
+                <View style={{ flex: 1 }}>
+                  <Text style={{ color: UI.text, fontSize: 15.5, lineHeight: 24 }}>{item.en}</Text>
+                  <Text style={{ color: UI.muted, fontSize: 14, lineHeight: 22, textAlign: 'right', marginTop: 3 }}>{item.ar}</Text>
+                </View>
+              </View>
+            ))}
+          </View>
+        ) : null}
+
+        {current.kind === 'safety' && cs ? (
+          <View style={{ marginTop: 6 }}>
+            <Glass style={{ gap: 6 }}>
+              <Text style={{ color: '#FFB020', fontSize: 12, fontWeight: '800' }}>COMMON MISTAKES</Text>
+              {cs.mistakes.map((item, i) => (
+                <View key={i} style={{ marginTop: 4 }}>
+                  <Text style={{ color: UI.text, fontSize: 15, lineHeight: 23 }}>{`• ${item.en}`}</Text>
+                  <Text style={{ color: UI.muted, fontSize: 13.5, lineHeight: 21, textAlign: 'right' }}>{item.ar}</Text>
+                </View>
+              ))}
+            </Glass>
+            <Glass style={{ marginTop: 12, gap: 6 }}>
+              <Text style={{ color: '#FF5C7A', fontSize: 12, fontWeight: '800' }}>ESCALATE WHEN</Text>
+              {cs.escalate.map((item, i) => (
+                <View key={i} style={{ marginTop: 4 }}>
+                  <Text style={{ color: UI.text, fontSize: 15, lineHeight: 23 }}>{`• ${item.en}`}</Text>
+                  <Text style={{ color: UI.muted, fontSize: 13.5, lineHeight: 21, textAlign: 'right' }}>{item.ar}</Text>
+                </View>
+              ))}
+            </Glass>
+          </View>
+        ) : null}
+
+        {current.kind === 'check' && cs ? (
+          <View style={{ marginTop: 6 }}>
+            {cs.selfCheck.map((item, i) => (
+              <Pressable key={i} onPress={() => setRevealed((prev) => ({ ...prev, [i]: !prev[i] }))} accessibilityRole="button" accessibilityLabel={`Question ${i + 1}`}>
+                <Glass style={{ marginTop: 10, gap: 4 }}>
+                  <Text style={{ color: UI.text, fontSize: 15.5, lineHeight: 23, fontWeight: '700' }}>{`${i + 1}. ${item.q}`}</Text>
+                  <Text style={{ color: UI.muted, fontSize: 14, lineHeight: 22, textAlign: 'right' }}>{item.qAr}</Text>
+                  {revealed[i] ? (
+                    <View style={{ marginTop: 8, borderTopWidth: 1, borderTopColor: UI.line, paddingTop: 8 }}>
+                      <Text style={{ color: UI.cyan, fontSize: 12, fontWeight: '800' }}>ANSWER</Text>
+                      <Text style={{ color: UI.text, fontSize: 15, lineHeight: 23, marginTop: 3 }}>{item.a}</Text>
+                      <Text style={{ color: UI.muted, fontSize: 13.5, lineHeight: 21, textAlign: 'right', marginTop: 3 }}>{item.aAr}</Text>
+                    </View>
+                  ) : (
+                    <Text style={{ color: UI.cyan, fontSize: 12.5, marginTop: 6 }}>Tap to show the answer</Text>
+                  )}
+                </Glass>
+              </Pressable>
+            ))}
+          </View>
+        ) : null}
+
+        {current.kind === 'section' && sec ? (
+          <View style={{ marginTop: 6 }}>
             {sec.draft ? (
               <View style={{ flexDirection: 'row', marginTop: 6 }}>
                 <View style={{ backgroundColor: 'rgba(255,176,32,0.14)', borderColor: 'rgba(255,176,32,0.5)', borderWidth: 1, borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 }}>
@@ -188,22 +301,31 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
               </Glass>
             ) : null}
           </View>
-        ) : (
-          <View style={{ marginTop: 16 }}>
+        ) : null}
+
+        {last ? (
+          <View style={{ marginTop: 6 }}>
             <Text style={{ color: UI.text, fontSize: 21, fontWeight: '800' }}>Key Points</Text>
             <Glass style={{ marginTop: 10, gap: 6 }}>
               {allKeyPoints.map((point) => <Text key={point} style={{ color: UI.text, fontSize: 14.5, lineHeight: 22 }}>{`• ${point}`}</Text>)}
               {allKeyPointsAr.length > 0 ? <View style={{ height: 1, backgroundColor: UI.line, marginVertical: 6 }} /> : null}
               {allKeyPointsAr.map((point) => <Text key={point} style={{ color: UI.muted, fontSize: 14, lineHeight: 22, textAlign: 'right' }}>{`• ${point}`}</Text>)}
             </Glass>
+            {lesson.references && lesson.references.length > 0 ? (
+              <Glass style={{ marginTop: 12, gap: 4 }}>
+                <Text style={{ color: UI.cyan, fontSize: 12, fontWeight: '800' }}>REFERENCES</Text>
+                {lesson.references.map((line) => <Text key={line} style={{ color: UI.muted, fontSize: 12.5, lineHeight: 19 }}>{line}</Text>)}
+              </Glass>
+            ) : null}
             {lesson.quizSetId ? (
               <View style={{ marginTop: 14 }}><CTA label="Practice this lesson" icon="flash" onPress={() => nav?.navigate('QuizRunner', { setId: lesson.quizSetId })} /></View>
             ) : null}
           </View>
-        )}
+        ) : null}
+
         <View style={{ flexDirection: 'row', gap: 10, marginTop: 18 }}>
           {step > 0 ? <View style={{ flex: 1 }}><CTA label="Back" ghost icon="arrow-back" onPress={() => setStep(step - 1)} /></View> : null}
-          {!last ? <View style={{ flex: 1 }}><CTA label={step === n - 1 ? 'Summary' : 'Next'} trailing="arrow-forward" onPress={() => setStep(step + 1)} /></View> : null}
+          {!last ? <View style={{ flex: 1 }}><CTA label={step === total - 2 ? 'Summary' : 'Next'} trailing="arrow-forward" onPress={() => setStep(step + 1)} /></View> : null}
         </View>
         <Pressable
           testID="lesson-complete-toggle"
