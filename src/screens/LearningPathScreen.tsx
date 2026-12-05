@@ -88,14 +88,14 @@ function Inner({ navigation }: { navigation?: AppNavigation }) {
 
   return (
     <Screen>
-      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 28 }} showsVerticalScrollIndicator={false}>
+      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 28 }} showsVerticalScrollIndicator={false} style={{ flex: 1 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
           <Pressable onPress={() => setMenuOpen(true)} accessibilityRole="button" accessibilityLabel="Open menu" style={hb}><Ionicons name="menu" size={22} color={UI.text} /></Pressable>
           <Text style={{ color: UI.text, fontSize: 22, fontWeight: '800', flex: 1 }}>Learning Path</Text>
           <Pressable onPress={() => nav?.navigate('Library')} accessibilityRole="button" accessibilityLabel="Search" style={hb}><Ionicons name="search" size={20} color={UI.text} /></Pressable>
         </View>
 
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8, paddingVertical: 14 }}>
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8, paddingVertical: 14 }} style={{ flex: 1 }}>
           {rows.map((r) => (
             <Pressable key={r.level} onPress={() => setPicked(r.level)} accessibilityRole="button" accessibilityLabel={`Show Level ${r.level}`}>
               <Pill on={r.level === shown.level} label={`Level ${r.level}`} />

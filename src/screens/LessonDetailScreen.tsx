@@ -107,7 +107,7 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
   const nav = navigation as { navigate: (n: string, p?: object) => void; goBack: () => void } | undefined;
   return (
     <Screen>
-      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 32 }} showsVerticalScrollIndicator={false}>
+      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 32 }} showsVerticalScrollIndicator={false} style={{ flex: 1 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
           <Pressable onPress={() => nav?.goBack()} accessibilityRole="button" accessibilityLabel="Back" style={hb}><Ionicons name="arrow-back" size={22} color={UI.text} /></Pressable>
           <Text style={{ color: UI.text, fontSize: 20, fontWeight: '800', flex: 1 }}>Lesson</Text>

@@ -415,7 +415,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
   const titles = ['Join Our Nursing Community', 'Academic Information', 'Choose Your Role', 'Final Review'];
   return (
     <Screen>
-      <ScrollView contentContainerStyle={{ padding: 20, gap: 14, paddingBottom: 32 }} keyboardShouldPersistTaps="handled">
+      <ScrollView contentContainerStyle={{ padding: 20, gap: 14, paddingBottom: 32 }} keyboardShouldPersistTaps="handled" style={{ flex: 1 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
           <Logo h={46} />
           <Text style={{ color: UI.text, fontSize: 15, fontWeight: '700', flex: 1 }} numberOfLines={2}>

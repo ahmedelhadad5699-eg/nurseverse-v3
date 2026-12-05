@@ -36,7 +36,7 @@ export default function StudyPlanPhone(p: StudyPlanScheduleProps) {
   const todayPct = p.todayDay && p.todayDay.totalCount > 0 ? Math.round((p.todayDay.doneCount / p.todayDay.totalCount) * 100) : 0;
   return (
     <Screen>
-      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 28 }} showsVerticalScrollIndicator={false}>
+      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 28 }} showsVerticalScrollIndicator={false} style={{ flex: 1 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 14 }}>
           <Pressable onPress={p.onBack} accessibilityRole="button" accessibilityLabel="Back" style={HB}><Ionicons name="chevron-back" size={22} color={UI.text} /></Pressable>
           <Text style={{ color: UI.text, fontSize: 22, fontWeight: '800', flex: 1 }}>Study Plan</Text>

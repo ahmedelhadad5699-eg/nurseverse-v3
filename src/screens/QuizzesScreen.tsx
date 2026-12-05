@@ -68,7 +68,7 @@ function Inner({ navigation }: { navigation?: AppNavigation }) {
 
   return (
     <Screen>
-      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 28 }} showsVerticalScrollIndicator={false}>
+      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 28 }} showsVerticalScrollIndicator={false} style={{ flex: 1 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
           <Pressable onPress={() => setMenuOpen(true)} accessibilityRole="button" accessibilityLabel="Open menu" style={hb}><Ionicons name="menu" size={22} color={UI.text} /></Pressable>
           <Text style={{ color: UI.text, fontSize: 20, fontWeight: '800', flex: 1 }}>Exams & Quizzes</Text>
@@ -90,7 +90,7 @@ function Inner({ navigation }: { navigation?: AppNavigation }) {
           ))}
         </View>
 
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8, paddingVertical: 14 }}>
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8, paddingVertical: 14 }} style={{ flex: 1 }}>
           {FILTERS.map((f) => (
             <Pressable key={f} onPress={() => { setFilter(f); setPage(1); }} accessibilityRole="button" accessibilityLabel={`Filter ${f}`}>
               <Pill on={filter === f} label={f} />

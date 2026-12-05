@@ -25,7 +25,7 @@ const FEATURES: { icon: IconName; lines: [string, string] }[] = [
 export default function WelcomeScreen({ navigation }: WelcomeScreenProps) {
   return (
     <Screen>
-      <ScrollView contentContainerStyle={{ flexGrow: 1, alignItems: 'center', justifyContent: 'center', padding: 24, gap: 12 }}>
+      <ScrollView contentContainerStyle={{ flexGrow: 1, alignItems: 'center', justifyContent: 'center', padding: 24, gap: 12 }} style={{ flex: 1 }}>
         <Logo h={92} />
         <Mascot size={88} mood="cheer" />
         <Text style={{ color: UI.text, fontSize: 25, fontWeight: '700' }}>Welcome to</Text>

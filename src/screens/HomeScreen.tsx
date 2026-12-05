@@ -122,7 +122,7 @@ function Inner({ navigation }: HomeScreenProps) {
 
   return (
     <Screen>
-      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 28 }} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">
+      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 28 }} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled" style={{ flex: 1 }}>
         {/* header */}
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
           <Pressable onPress={() => setMenuOpen(true)} accessibilityRole="button" accessibilityLabel="Open menu" style={hb}><Ionicons name="menu" size={22} color={UI.text} /></Pressable>
@@ -219,7 +219,7 @@ function Inner({ navigation }: HomeScreenProps) {
 
         {/* explore levels */}
         <SectionTitle action="View All Levels" onAction={() => go('Specialties')}>Explore Learning Levels</SectionTitle>
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 10, paddingRight: 8 }}>
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 10, paddingRight: 8 }} style={{ flex: 1 }}>
           {rows.map((r, i) => {
             const isCur = current?.level === r.level;
             const complete = r.done >= r.total;

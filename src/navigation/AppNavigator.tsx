@@ -14,7 +14,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import React from 'react';
 import { View } from 'react-native';
-import { NavigationContainer } from '@react-navigation/native';
+import { DarkTheme, NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { enableScreens } from 'react-native-screens';
@@ -201,7 +201,20 @@ export interface AppNavigatorProps {
 
 export default function AppNavigator({ initialRouteName = 'Main' }: AppNavigatorProps) {
   return (
-    <NavigationContainer>
+    <NavigationContainer
+      theme={{
+        ...DarkTheme,
+        colors: {
+          ...DarkTheme.colors,
+          primary: COLORS.accent,
+          background: COLORS.background,
+          card: COLORS.background,
+          text: COLORS.text,
+          border: 'rgba(127,168,201,0.22)',
+          notification: COLORS.accent,
+        },
+      }}
+    >
       <Stack.Navigator
         initialRouteName={initialRouteName}
         screenOptions={{

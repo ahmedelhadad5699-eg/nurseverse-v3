@@ -82,7 +82,7 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
 
   return (
     <Screen>
-      <ScrollView contentContainerStyle={{ flexGrow: 1, justifyContent: 'center', padding: 20, gap: 14 }} keyboardShouldPersistTaps="handled">
+      <ScrollView contentContainerStyle={{ flexGrow: 1, justifyContent: 'center', padding: 20, gap: 14 }} keyboardShouldPersistTaps="handled" style={{ flex: 1 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
           <Logo h={54} />
           <View style={{ flex: 1 }}>

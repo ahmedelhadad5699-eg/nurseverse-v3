@@ -956,7 +956,7 @@ function MessagesBody({ navigation }: { navigation?: MessagesNavigation }) {
       <DText x={591} y={124} w={175} size={12.5} color="#7FD9E8">{status}</DText>
       {/* chat pane body */}
       <Box x={505} y={160} w={282} h={1186} style={{ overflow: 'hidden' }}>
-        <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={{ padding: u(10), paddingBottom: u(20) }}>
+        <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={{ padding: u(10), paddingBottom: u(20) }} style={{ flex: 1 }}>
           {isSample ? (
             <View style={{ marginTop: u(60), alignItems: 'center', paddingHorizontal: u(16) }}>
               <Text style={{ color: '#FFD27A', fontSize: u(12), borderWidth: 1, borderColor: 'rgba(255,200,80,0.8)', borderRadius: u(8), paddingHorizontal: u(8), paddingVertical: u(2), overflow: 'hidden' }}>Sample</Text>

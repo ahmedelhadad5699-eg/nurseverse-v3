@@ -202,7 +202,7 @@ export default function NotificationsScreen({ navigation }: NotificationsScreenP
       navigation={navigation}
       current="Notifications"
     >
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8, paddingBottom: 12 }}>
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8, paddingBottom: 12 }} style={{ flex: 1 }}>
         {FILTERS.map((f) => (
           <Pressable key={f.id} onPress={() => setFilter(f.id)} accessibilityRole="button" accessibilityLabel={f.label}>
             <PillK on={filter === f.id} label={`${f.label} (${counts[f.id]})`} />

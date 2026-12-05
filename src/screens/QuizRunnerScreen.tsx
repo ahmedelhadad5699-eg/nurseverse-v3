@@ -131,7 +131,7 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
     const missedCount = total - score;
     return (
       <Screen>
-      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 28 }} showsVerticalScrollIndicator={false}>
+      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 28 }} showsVerticalScrollIndicator={false} style={{ flex: 1 }}>
         <Hero style={{ alignItems: 'center', paddingVertical: 22 }}>
           {passed ? <Confetti /> : null}
           <Mascot size={96} mood={passed ? 'cheer' : 'happy'} />
@@ -207,7 +207,7 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
   const ok = selected === question.correctIndex;
   return (
     <Screen>
-      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 24 }} showsVerticalScrollIndicator={false}>
+      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 24 }} showsVerticalScrollIndicator={false} style={{ flex: 1 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
           <Pressable onPress={() => navigation?.goBack()} accessibilityRole="button" accessibilityLabel="Close" style={{ width: 42, height: 42, borderRadius: 14, backgroundColor: 'rgba(255,255,255,0.07)', borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' }}>
             <Ionicons name="close" size={22} color={UI.text} />

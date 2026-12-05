@@ -950,7 +950,7 @@ export default function ProfileScreen({ navigation }: ProfileScreenProps) {
   ];
   return (
     <Screen>
-      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 28 }} showsVerticalScrollIndicator={false}>
+      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 28 }} showsVerticalScrollIndicator={false} style={{ flex: 1 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 14 }}>
           <Pressable onPress={() => setMenuOpen(true)} accessibilityRole="button" accessibilityLabel="Open menu" style={PHB}><Ionicons name="menu" size={22} color={UI.text} /></Pressable>
           <Text style={{ color: UI.text, fontSize: 22, fontWeight: '800', flex: 1 }}>Profile</Text>
