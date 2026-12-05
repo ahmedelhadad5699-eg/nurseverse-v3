@@ -391,9 +391,20 @@ export function rollback(content: AuthorableContent, input: RollbackInput): Roll
 
   const fields = { ...target.fields };
   const nextVersion = nextVersionNumber(content.record.version);
+  // Restoring an older payload always drops the record back to draft: the text a
+  // reviewer approved is not the text that will now be published, so the approval
+  // cannot survive the rollback.
   const after: ClinicalRecord = {
     ...content.record,
     version: nextVersion,
+    stage: 'draft',
+    clinicalReviewer: undefined,
+    clinicalReviewDate: undefined,
+    safetyReviewer: undefined,
+    safetyReviewDate: undefined,
+    approvedBy: undefined,
+    approvedAt: undefined,
+    approvedByCredentials: undefined,
     source: String(fields.source ?? content.record.source ?? ''),
     reference: fields.reference === undefined ? content.record.reference : String(fields.reference),
     objective: fields.objective === undefined ? content.record.objective : String(fields.objective),
