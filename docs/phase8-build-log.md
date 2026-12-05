@@ -1,0 +1,95 @@
+# Phase 8 build log
+
+Resume notes for the Phase 8 production gate (`GAP-ANALYSIS-MASTER-COMMAND.md`
+section 16 order: A fix registration/email -> B security + RLS -> C clinical
+evidence/governance -> D reviewer workflow -> E validate the 8 skills ->
+F institutional roles/cohorts/instructor mode -> G competency evidence V2 ->
+H credential security -> I institutional analytics/reports -> J full regression).
+
+Working rules carried in from Phase 7 and the owner: no dashboard-created
+accounts, no SQL `email_confirmed_at`, keep "Confirm email" ON, use the app's
+own sign-up path, project mailbox `alaqadelrateb.eg@gmail.com` (plus-alias) for
+test mail, never Ahmed's personal address. Nothing is marked APPROVED without a
+named human clinician; content stays REVIEW REQUIRED.
+
+---
+
+## A. Gate 0 — the three registration/email defects
+
+### The defects as found (end of Phase 7)
+
+1. **"Create account" created nothing on the server.** Welcome -> Get Started ->
+   Create Account wrote a device-local profile only ("Saved on this device only.
+   Nothing is uploaded."). That learner could not sign in anywhere else, and
+   their record never left the browser. The only real server path was the small
+   "Create an account" control inside Competency intelligence.
+2. **The confirmation email landed on a 404.** Supabase's Site URL was the bare
+   host `https://ahmedelhadad5699-eg.github.io/`, so after confirming, the
+   learner arrived at a GitHub Pages 404 instead of the app at
+   `/nurseverse-v3/`.
+3. **Password reset was a dead end**, and an expired or reused link produced a
+   blank screen rather than a plain explanation.
+
+### What changed
+
+- `89f4eb5` Create Account creates the real server account. `signUpStudent`
+  (`src/student/remote.ts`) is the path; device-only is now an explicit,
+  labelled choice rather than the default. New `src/student/account.ts` saves,
+  loads and clears `@nurseverse/student-session/v1`; AnalyticsScreen seeds from
+  it, SignInScreen signs in server-side too.
+- `b79b890` Password reset is real: `requestPasswordReset` / `setNewPassword`,
+  a `ResetPassword` route with a `recoveryToken` prop, and
+  `src/student/authLinks.ts` (`parseAuthError`, `parseRecoveryLink`,
+  `hashWithoutAuth`) so an expired or reused link says so plainly.
+- `17b22d1` `withRedirect()` / `appRedirectUrl()` pin signup and recovery emails
+  to the app's own address, and App.tsx signs the confirmed learner in from the
+  saved profile on return. The redirect problem is fixed in the client because
+  the dashboard Site URL was already correct (see below).
+
+### The redirect diagnosis (worth keeping)
+
+The dashboard **Site URL already read**
+`https://ahmedelhadad5699-eg.github.io/nurseverse-v3/`, and the redirect allow
+list held that URL plus `.../nurseverse-v3/**` and `nurseverse://oauth`. Supabase
+still emitted `redirect_to=https://ahmedelhadad5699-eg.github.io/` in the
+confirmation mail, so the learner confirmed and landed on a GitHub 404
+(`cloud-browser-20261205-140602.png`). The cause was not established from the
+dashboard. The fix that does not depend on it: pass `redirect_to` explicitly from
+the client on both signup and recovery, so the mailed link carries the app
+address no matter what the project default is.
+
+### Live proof, throwaway account deleted in the same run
+
+Account `alaqadelrateb.eg+7k1@gmail.com`, name "Test Learner SevenK", created
+through Welcome -> Get Started -> Create Account on the live site.
+
+- Create Account created the real server account and stopped at
+  "Account created - one step left" (`cloud-browser-20261205-140537.png`).
+- The confirmation mail arrived (Sat 05 Dec 2026 14:05:21 +0000); confirming it
+  took the learner to the GitHub 404 - the defect above
+  (`cloud-browser-20261205-140602.png`).
+- With the client-side `redirect_to` deployed, the app's own bootstrap signs the
+  confirmed account in on return: the dashboard greets "Welcome back, Test
+  Learner SevenK" and Competency intelligence -> Your account reads
+  **"Synced as alaqadelrateb.eg+7k1@gmail.com"**
+  (`cloud-browser-20261205-140931.png`). That block only says "Synced as" when a
+  server session exists, so this is the server account, not a device profile.
+- Email send limit: the app refuses plainly instead of retrying in a loop -
+  "this project allows 2 emails an hour and both are used. Try again after
+  17:00, in about 49 minutes." (`cloud-browser-20261205-1410xx.png` run,
+  message captured in this session).
+- Expired / reused / tampered links: both Supabase's error redirect
+  (`#error=access_denied&error_code=otp_expired...`) and a forged recovery hash
+  (`#access_token=bogus...&type=recovery`) land on "That link did not work - that
+  link has expired or has already been used" with a "Go to sign in" button, and
+  the reset form never opens (`cloud-browser-20261205-141123.png`).
+
+### Still to prove before Gate 0 is closed
+
+- Password reset end to end with a real recovery email (blocked on the project's
+  2-emails-per-hour budget; retry after 17:00).
+- Duplicate-email signup and resend-confirmation behaviour.
+
+### Suite
+
+865 tests in 86 suites, `tsc --noEmit` clean.
