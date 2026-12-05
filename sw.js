@@ -1,7 +1,7 @@
 /* NurseVerse V3 service worker: app shell + static asset cache.
    Strategy: navigation = network first with cached shell fallback;
    hashed bundle/assets = cache first (immutable filenames). */
-const CACHE = 'nurseverse-v3-v1';
+const CACHE = 'nurseverse-v3-v2';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (event) => {
