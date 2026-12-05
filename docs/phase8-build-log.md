@@ -92,4 +92,32 @@ through Welcome -> Get Started -> Create Account on the live site.
 
 ### Suite
 
-865 tests in 86 suites, `tsc --noEmit` clean.
+872 tests in 87 suites, `tsc --noEmit` clean (7 of them new, from section B).
+
+---
+
+## B. Security and RLS audit
+
+Full detail in `docs/phase8-security-audit.md`. Summary:
+
+- `src/security/rlsAudit.test.ts` (7 new tests) reads the migrations and fails if
+  any table lacks row level security, if any table lacks a policy while not on
+  the documented service-role-only list (`ai_usage`), if anon gains a privilege
+  outside `certificates` / `clinical_reviews` / `clinical_review_current`, if
+  anon gains any write privilege anywhere, or if a view is ever added without
+  `security_invoker = true`.
+- `scripts/audit-rls.mjs` prints the 26-table matrix from the migrations;
+  `scripts/audit-anon-surface.mjs` asks the live API what anon actually gets.
+  Both exit non-zero on a surprise, so either can gate a migration.
+- Live result on `tqdoaoubsiidslemwnpf`: anon reads exactly three things
+  (`certificates`, `clinical_reviews`, and the `security_invoker` view over it)
+  and is refused on the other 23. Anon insert / update / delete on `certificates`
+  all return 401 `permission denied`: the public certificate record cannot be
+  written by anyone without an account.
+- The web bundle carries the publishable key only - no service-role key, no
+  `sb_secret_` key, no literal JWT. `ai-proxy` keeps the model key and the
+  service-role key in `Deno.env` server-side.
+- One decision goes to the owner: `clinical_reviews` is publicly readable,
+  including `notes`, so a named reviewer's notes are public. Correct for a
+  checkable review trail, but whether `notes` should stay public is the owner's
+  call.
