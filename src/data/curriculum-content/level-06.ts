@@ -3281,7 +3281,123 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "القراءات المرتفعة المستمرة تُبلَّغ"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 24-year-old woman with type 1 diabetes is brought in vomiting and drowsy. She has had a chest infection for three days and stopped her insulin yesterday because she could not keep food down. Glucose 28 mmol/L, blood ketones 5.2, pH 7.12, potassium 5.1, respiratory rate 30 with deep sighing breaths, blood pressure 98/58, pulse 118. Her breath smells of acetone.",
+      patientAr: "سيدة 24 سنة عندها سكر نوع أول، جاية بترجيع ونعاس. عندها عدوى صدر من تلات أيام ووقفت الأنسولين امبارح لأنها مش قادرة تحتفظ بالأكل. السكر 28، الكيتونات في الدم 5.2، الـ pH 7.12، البوتاسيوم 5.1، التنفس 30 مع نفس عميق، الضغط 98/58، النبض 118. ريحة نفسها أسيتون.",
+      vitals: [
+        {
+          label: "Glucose",
+          labelAr: "السكر",
+          value: "28 mmol/L"
+        },
+        {
+          label: "Blood ketones",
+          labelAr: "الكيتونات",
+          value: "5.2 mmol/L"
+        },
+        {
+          label: "pH",
+          labelAr: "درجة الحموضة",
+          value: "7.12"
+        },
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "5.1 mmol/L"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "30/min, deep"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "98/58 mmHg"
+        }
+      ],
+      reasoningEn: "This is diabetic ketoacidosis, and the single most dangerous belief in it is that insulin should be stopped when a patient cannot eat. Without insulin the body burns fat, produces acid and loses fluid and potassium, which is what the deep breathing and the 28 mmol/L are showing. The treatment is fluid, insulin and potassium watched together, and the potassium is the trap: it looks high in the blood while the body's stores are already empty.",
+      reasoningAr: "ده حُماض كيتوني سكري، وأخطر اعتقاد فيه إن الأنسولين يتوقف لما المريض مش قادر ياكل. من غير أنسولين الجسم بيحرق دهون وينتج حموضة ويفقد سوائل وبوتاسيوم، وده اللي التنفس العميق والسكر 28 بيوضحوه. العلاج سوائل وأنسولين وبوتاسيوم متراقبين مع بعض، والبوتاسيوم هو الفخ: بيبان عالي في الدم ومخزون الجسم فاضي بالفعل.",
+      steps: [
+        {
+          en: "Treat it as an emergency: call for the doctor, take a full set of observations, and get two large intravenous lines and hourly monitoring in place.",
+          ar: "اتعامل معاه كطارئ: نده الطبيب، خد ملاحظات كاملة، وجهّز خطين وريديين كبيرين ومراقبة كل ساعة."
+        },
+        {
+          en: "Start the prescribed fluid and record the rate and the volume, because restoring circulation is the first thing that lowers the glucose.",
+          ar: "ابدأ السوائل المكتوبة وسجّل السرعة والكمية، لأن إرجاع الدورة هو أول حاجة بتنزّل السكر."
+        },
+        {
+          en: "Check the potassium before insulin goes up: below 3.3 mmol/L the insulin is usually held while potassium is replaced, and that decision comes from the protocol and the doctor.",
+          ar: "راجع البوتاسيوم قبل ما الأنسولين يزيد: تحت 3.3 مللي مول/لتر الأنسولين بيتوقف عادة لحد تعويض البوتاسيوم، والقرار من البروتوكول والطبيب."
+        },
+        {
+          en: "Run the insulin as a fixed-rate intravenous infusion, usually 0.1 unit per kilogram per hour as your protocol states, and never as a subcutaneous bolus for this.",
+          ar: "شغّل الأنسولين بمعدل ثابت وريدي، عادة 0.1 وحدة لكل كيلو في الساعة حسب بروتوكولك، ومش جرعة تحت الجلد في الحالة دي أبدًا."
+        },
+        {
+          en: "Measure the glucose and the ketones hourly and the potassium and the blood gas as prescribed, and write every number with its time.",
+          ar: "قيس السكر والكيتونات كل ساعة والبوتاسيوم وغازات الدم حسب الأمر، واكتب كل رقم بوقته."
+        },
+        {
+          en: "Watch for the complications that this treatment can cause: a falling level of consciousness or a headache in a young patient suggests cerebral oedema, and a potassium that drops fast needs replacing.",
+          ar: "راقب المضاعفات اللي العلاج ده ممكن يعملها: وعي بينزل أو صداع في مريضة صغيرة بيقول وذمة مخ، وبوتاسيوم بينزل بسرعة محتاج تعويض."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Leaving the insulin off because she is not eating, which is the mistake that caused this admission.",
+          ar: "تسيب الأنسولين لأنها مش بتاكل، وده الغلط اللي عمل الدخول ده."
+        },
+        {
+          en: "Giving a subcutaneous insulin bolus and expecting it to work like an infusion, when absorption is unreliable in a dehydrated patient.",
+          ar: "تدي جرعة تحت الجلد وتتوقع تشتغل زي المحلول، والامتصاص غير موثوق في مريضة جففانة."
+        },
+        {
+          en: "Ignoring the potassium because it reads 5.1, when insulin will drive it into the cells and it can fall quickly.",
+          ar: "تتجاهل البوتاسيوم لأنه 5.1، والأنسولين هيدخله الخلايا وممكن ينزل بسرعة."
+        },
+        {
+          en: "Waiting for the next routine blood gas before reporting the ketones of 5.2 and the pH of 7.12.",
+          ar: "تستنى غازات الدم الروتينية الجاية قبل ما تبلّغ عن كيتونات 5.2 و pH 7.12."
+        }
+      ],
+      escalate: [
+        {
+          en: "A falling level of consciousness, a severe headache, or slowing breathing during treatment needs the doctor immediately - cerebral oedema is the feared complication in young patients.",
+          ar: "وعي بينزل، أو صداع شديد، أو تنفس بيبطّأ أثناء العلاج محتاج الطبيب فورًا - وذمة المخ هي المضاعفة المخيفة في المرضى الصغار."
+        },
+        {
+          en: "A potassium below 3.3 or a fast fall on repeat testing needs action before the next insulin step, not after it.",
+          ar: "بوتاسيوم أقل من 3.3 أو نزول سريع في تحليل متكرر محتاج تصرف قبل خطوة الأنسولين الجاية مش بعدها."
+        },
+        {
+          en: "A systolic pressure below 90 that does not respond to the prescribed fluid means the shock is not corrected and needs senior help.",
+          ar: "ضغط انقباضي أقل من 90 مش مستجيب للسوائل المكتوبة معناه الصدمة مش بتتصلح ومحتاج مساعدة أكبر."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does insulin continue when a patient with type 1 diabetes cannot eat?",
+          qAr: "ليه الأنسولين بيكمل لما مريض سكر نوع أول مش قادر ياكل؟",
+          a: "The body always needs some insulin to stop fat being broken down into acid. Without it, not eating makes ketoacidosis worse, not better.",
+          aAr: "الجسم محتاج دايمًا شوية أنسولين يمنع تكسير الدهون لحموض. من غيره، قلة الأكل بتزوّد الحُماض الكيتوني مش بتقلله."
+        },
+        {
+          q: "Why check the potassium before increasing insulin?",
+          qAr: "ليه نراجع البوتاسيوم قبل زيادة الأنسولين؟",
+          a: "Insulin pushes potassium into cells, and in ketoacidosis the body's stores are already low even when the blood level looks normal or high. Giving insulin first can cause a dangerous drop.",
+          aAr: "الأنسولين بيدخل البوتاسيوم جوه الخلايا، وفي الحُماض الكيتوني مخزون الجسم قليل أصلًا حتى لو مستوى الدم طبيعي أو عالي. إعطاء الأنسولين الأول ممكن يعمل نزول خطير."
+        },
+        {
+          q: "Why is hourly measurement part of the treatment and not just monitoring?",
+          qAr: "ليه القياس كل ساعة جزء من العلاج مش مراقبة بس؟",
+          a: "The insulin rate, the fluid rate and the potassium replacement are all adjusted from those hourly numbers, so measuring them is what drives the treatment.",
+          aAr: "معدل الأنسولين والسوائل وتعويض البوتاسيوم كلهم بيتظبطوا من الأرقام الساعية دي، فالقياس هو اللي بيسوق العلاج."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-017",
@@ -3381,7 +3497,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "المرض والجراحة والحمل تغير الخطة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 78-year-old man with type 2 diabetes takes gliclazide twice a day. He skipped breakfast this morning because he was going to a funeral, took his tablet as usual, and two hours later became sweaty, shaky and confused. His glucose is 2.9 mmol/L. He is awake but not fully orientated, and he can swallow.",
+      patientAr: "راجل 78 سنة عنده سكر نوع تاني وبياخد جليكلازيد مرتين في اليوم. فطر النهاردة لأنه كان رايح جنازة، وخد قرصه عادي، وبعد ساعتين بقى عرقان وراجف ومشوش. السكر 2.9. صاحي بس مش واعي تمامًا، وقادر يبلع.",
+      vitals: [
+        {
+          label: "Glucose",
+          labelAr: "السكر",
+          value: "2.9 mmol/L"
+        },
+        {
+          label: "Conscious level",
+          labelAr: "مستوى الوعي",
+          value: "awake, not fully orientated"
+        },
+        {
+          label: "Swallow",
+          labelAr: "البلع",
+          value: "able to swallow"
+        },
+        {
+          label: "Drug",
+          labelAr: "الدواء",
+          value: "gliclazide twice daily"
+        },
+        {
+          label: "Last meal",
+          labelAr: "آخر أكل",
+          value: "skipped breakfast"
+        }
+      ],
+      reasoningEn: "A sulfonylurea keeps pushing insulin out of the pancreas whether or not the patient eats, so a missed meal plus the usual tablet is a predictable low. At 2.9 mmol/L with sweating, shaking and confusion this is hypoglycaemia that needs treating now, and because the drug stays in the body for hours, one treatment is often not the end of it.",
+      reasoningAr: "السلفونيل يوريا بتفضل تدفع الأنسولين من البنكرياس سواء المريض أكل أو لأ، فوجبة فايتة مع القرص المعتاد نزول متوقع. على 2.9 مع عرق ورجفة ولخبطة دي هبوط سكر محتاج علاج دلوقتي، ولأن الدواء بيفضل في الجسم ساعات، علاج واحد غالبًا مش نهاية الموضوع.",
+      steps: [
+        {
+          en: "Treat immediately: if he can swallow safely, give 15 to 20 g of fast-acting carbohydrate - glucose gel, sugary drink, or glucose tablets - and stay with him.",
+          ar: "عالج فورًا: لو قادر يبلع بأمان، ادي 15 لـ 20 جرام كربوهيدرات سريعة - جل جلوكوز، أو مشروب سكري، أو أقراص جلوكوز - واقعد معاه."
+        },
+        {
+          en: "Recheck the glucose after 10 to 15 minutes and repeat the treatment if it is still below 4 mmol/L, because one round often is not enough.",
+          ar: "أعد قياس السكر بعد 10 لـ 15 دقيقة وكرر العلاج لو لسه أقل من 4، لأن جولة واحدة غالبًا مش كفاية."
+        },
+        {
+          en: "Once the glucose is above 4, give a longer-acting carbohydrate - bread, a sandwich, or his next meal - to stop it falling again.",
+          ar: "لما السكر يبقى فوق 4، ادي كربوهيدرات أطول مفعول - عيش، أو سندوتش، أو وجبته الجاية - عشان ما ينزلش تاني."
+        },
+        {
+          en: "Tell the doctor now, and ask about holding the next gliclazide dose and about a glucose infusion, because a sulfonylurea low can come back hours later.",
+          ar: "بلّغ الطبيب حالًا، واسأل عن إيقاف جرعة الجليكلازيد الجاية وعن محلول جلوكوز، لأن هبوط السلفونيل يوريا ممكن يرجع بعد ساعات."
+        },
+        {
+          en: "Check the record for the other causes: a missed meal, a new drug, alcohol, a change in kidney function, or a dose that no longer matches his eating.",
+          ar: "راجع الملف على الأسباب التانية: وجبة فايتة، دواء جديد، كحول، تغيّر في وظيفة الكلى، أو جرعة مابقاش يناسبها الأكل."
+        },
+        {
+          en: "Document the glucose values with times, what was given, the response, and hand over that this patient needs his meal times protected.",
+          ar: "سجّل أرقام السكر بأوقاتها، واللي اتعطى، والاستجابة، وسلّم إن المريض ده محتاج مواعيد أكله تتأمن."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving a biscuit and moving on, when a glucose of 2.9 needs fast carbohydrate and a recheck.",
+          ar: "تدي بسكوتة وتكمل، والسكر 2.9 محتاج كربوهيدرات سريعة وإعادة قياس."
+        },
+        {
+          en: "Giving oral carbohydrate to a patient who cannot swallow safely, which risks aspiration.",
+          ar: "تدي كربوهيدرات بالفم لمريض مش قادر يبلع بأمان، وده بيخاطر بالشفط."
+        },
+        {
+          en: "Letting him go home after one normal reading, when the sulfonylurea effect can return.",
+          ar: "تسيبه يمشي بعد قراءة واحدة طبيعية، وتأثير السلفونيل يوريا ممكن يرجع."
+        },
+        {
+          en: "Charting the episode without the drug name, so the pattern of sulfonylurea lows is never seen.",
+          ar: "تسجّل النوبة من غير اسم الدواء، فنمط هبوط السلفونيل يوريا ما يتشافش أبدًا."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any patient who cannot swallow, is fitting, or has a falling level of consciousness needs intravenous glucose and the emergency team now, not oral treatment.",
+          ar: "أي مريض مش قادر يبلع، أو بيتشنج، أو وعيه بينزل محتاج جلوكوز وريدي وفريق الطوارئ حالًا، مش علاج بالفم."
+        },
+        {
+          en: "A glucose that stays below 4 after two treatments needs the doctor the same hour and probably a glucose infusion.",
+          ar: "سكر فاضل تحت 4 بعد علاجين محتاج الطبيب في نفس الساعة وعلى الأغلب محلول جلوكوز."
+        },
+        {
+          en: "A further low within the next day needs the whole prescription reviewed, because the dose and his eating no longer match.",
+          ar: "هبوط تاني في اليوم اللي بعده محتاج مراجعة الوصفة كلها، لأن الجرعة وأكله مابقوش متوافقين."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does a sulfonylurea cause a low when a meal is missed?",
+          qAr: "ليه السلفونيل يوريا بتعمل هبوط لما الوجبة تفوت؟",
+          a: "It stimulates insulin release regardless of the glucose level, so the insulin keeps coming while no glucose is arriving from food.",
+          aAr: "بتحرّض إفراز الأنسولين بغض النظر عن مستوى السكر، فالأنسولين بيفضل ينزل ومفيش جلوكوز جاي من الأكل."
+        },
+        {
+          q: "Why is 15 to 20 g of fast carbohydrate the first step, and then a meal?",
+          qAr: "ليه 15 لـ 20 جرام كربوهيدرات سريعة الأول وبعدها وجبة؟",
+          a: "The fast sugar corrects the low now, and the longer-acting food keeps it up while the drug effect is still present.",
+          aAr: "السكر السريع بيصلح النزول دلوقتي، والأكل الأطول مفعول بيحافظ عليه وتأثير الدواء لسه موجود."
+        },
+        {
+          q: "Why is a recheck after 10 to 15 minutes part of the treatment?",
+          qAr: "ليه إعادة القياس بعد 10 لـ 15 دقيقة جزء من العلاج؟",
+          a: "Because treating without measuring leaves you guessing whether it worked, and a second dose or intravenous glucose may be needed.",
+          aAr: "لأن العلاج بدون قياس بيسيبك تخمّن إذا نفع، وممكن تحتاج جرعة تانية أو جلوكوز وريدي."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-018",
@@ -3481,7 +3708,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "أقراص الستيرويد ليست الواقي"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 30-year-old woman with asthma has been using her blue reliever inhaler about eight times a day for two weeks. She has a brown preventer inhaler but says she stopped it because it did nothing. Her peak flow is 60 percent of her best, she wakes at night twice a week, and when you watch her use the inhaler she fires it as she starts to breathe in and does not hold her breath.",
+      patientAr: "سيدة 30 سنة عندها ربو وبتستخدم بخاخ الإنقاذ الأزرق حوالي 8 مرات في اليوم من أسبوعين. عندها بخاخ بني وقائي بس بتقول وقفته لأنه مش بيعمل حاجة. أقصى تدفق 60% من الأفضل عندها، وبتصحى بالليل مرتين في الأسبوع، ولما بتبص عليها بتستخدم البخاخ بتضغطه وهي بتبدأ تشهق وما بتحبسش نفسها.",
+      vitals: [
+        {
+          label: "Peak flow",
+          labelAr: "أقصى تدفق",
+          value: "60% of best"
+        },
+        {
+          label: "Reliever use",
+          labelAr: "استخدام بخاخ الإنقاذ",
+          value: "8 times a day"
+        },
+        {
+          label: "Night waking",
+          labelAr: "الصحوة بالليل",
+          value: "twice a week"
+        },
+        {
+          label: "Preventer",
+          labelAr: "البخاخ الوقائي",
+          value: "stopped"
+        },
+        {
+          label: "Technique",
+          labelAr: "الطريقة",
+          value: "fires as she inhales, no breath hold"
+        }
+      ],
+      reasoningEn: "Two different things are wrong here. Her asthma is not controlled: eight reliever uses a day and night waking mean the preventer is what she needs, and stopping it is why she is getting worse. And the way she uses the inhaler means much of every dose lands in her mouth rather than her lungs, so even the drug she takes is not arriving properly.",
+      reasoningAr: "فيه حاجتين مختلفين غلط هنا. الربو مش متحكم: 8 مرات بخاخ إنقاذ في اليوم وصحوة بالليل معناه إن الوقائي هو اللي محتاجاه، ووقفه هو سبب التدهور. والطريقة اللي بتستخدم بيها البخاخ معناها إن جزء كبير من كل جرعة بيقع في بقها مش في رئتها، فحتى الدواء اللي بتاخده مش بيوصل صح.",
+      steps: [
+        {
+          en: "Ask about control with numbers: reliever uses per week, night waking, activity limitation and peak flow against her best, and write them down.",
+          ar: "اسأل عن التحكم بأرقام: مرات بخاخ الإنقاذ في الأسبوع، والصحوة بالليل، وتأثر النشاط، وأقصى تدفق مقابل الأفضل، واكتبهم."
+        },
+        {
+          en: "Watch her use the inhaler and correct it in front of her: shake, breathe out gently, press as she starts a slow deep breath, then hold for up to 10 seconds. Offer a spacer, which removes most of the timing problem.",
+          ar: "بص عليها وهي بتستخدم البخاخ وصحّح قدامها: رجّه، اطلع نفس برفق، اضغط مع بداية شهيق عميق بطيء، وحبس لحد 10 ثواني. اعرض سبيسر، وده بيشيل أغلب مشكلة التوقيت."
+        },
+        {
+          en: "Explain the two jobs in plain words: the blue one opens the airway for minutes and does not treat the inflammation, the brown one treats the inflammation and only works if it is taken every day, even on good days.",
+          ar: "اشرح الوظيفتين بكلام بسيط: الأزرق بيفتح المجرى الهوائي لدقايق ومش بيعالج الالتهاب، والبني بيعالج الالتهاب ومش بيشتغل إلا لو اتاخد كل يوم، حتى في الأيام الكويسة."
+        },
+        {
+          en: "Teach mouth rinsing after the preventer, because a swallowed steroid left in the mouth causes thrush and a sore throat, which is one reason people stop it.",
+          ar: "علّمها تتمضمض بعد الوقائي، لأن الستيرويد المبلوع اللي بيفضل في الفم بيعمل فطريات والتهاب زور، وده سبب إن ناس بتوقفه."
+        },
+        {
+          en: "Report the uncontrolled pattern to the prescriber and ask for the preventer dose and the action plan to be reviewed; the numbers you collected are what the review needs.",
+          ar: "بلّغ الطبيب بنمط عدم التحكم واسأل عن مراجعة جرعة الوقائي وخطة العمل؛ الأرقام اللي جمعتها هي اللي المراجعة محتاجاها."
+        },
+        {
+          en: "Give her a written action plan with her own peak flow zones and what to do at each one, and check she can repeat it back.",
+          ar: "اديها خطة عمل مكتوبة بمناطق أقصى تدفق بتاعتها واللي تعمله في كل منطقة، واتأكد إنها تقدر تعيدها بكلامها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Teaching the technique while she is breathless and frightened in an attack, when it will not be remembered - teach it when she is well.",
+          ar: "تعلّمها الطريقة وهي منهكة وخايفة في نوبة، وده مش هيتذكر - علّمها وهي كويسة."
+        },
+        {
+          en: "Increasing the reliever and leaving the preventer stopped, which treats the symptom and lets the inflammation continue.",
+          ar: "تزوّد بخاخ الإنقاذ وتسيب الوقائي موقوف، فبتعالج العَرَض وتسيب الالتهاب مستمر."
+        },
+        {
+          en: "Telling her the preventer does nothing because she could not feel it working, without explaining that its effect is not felt in minutes.",
+          ar: "تقولها الوقائي مش بيعمل حاجة لأنها مش حاسة بيه، من غير ما تشرح إن مفعوله مش بيتحس في دقايق."
+        },
+        {
+          en: "Recording 'using inhaler, advised' with no technique check, no spacer offer and no numbers.",
+          ar: "تسجّل \"بتستخدم البخاخ، اتنصح\" من غير فحص طريقة ولا عرض سبيسر ولا أرقام."
+        }
+      ],
+      escalate: [
+        {
+          en: "Inability to complete a sentence, a respiratory rate above 25, a peak flow below 50 percent of best, or a silent chest is an acute severe attack and needs emergency treatment now.",
+          ar: "عدم القدرة على إكمال جملة، أو تنفس فوق 25، أو أقصى تدفق أقل من 50% من الأفضل، أو صدر ساكت، ده نوبة حادة شديدة ومحتاجة علاج طارئ حالًا."
+        },
+        {
+          en: "Reliever that is not lasting four hours, or that she is needing more often, is a reason to be seen the same day rather than to keep puffing.",
+          ar: "بخاخ إنقاذ مفعوله مش مكمل 4 ساعات، أو بتحتاجه أكتر، سبب إنها تتشاف في نفس اليوم مش تفضل تكرر البخاخ."
+        },
+        {
+          en: "Drowsiness or exhaustion in a breathless patient is a pre-arrest sign and overrides every teaching task.",
+          ar: "نعاس أو إنهاك في مريضة بنهجان علامة قبل التوقف القلبي وبيسبق أي مهمة تعليم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What makes this asthma uncontrolled rather than just troublesome?",
+          qAr: "ايه اللي بيخلي الربو ده غير متحكم مش مجرد مزعج؟",
+          a: "Reliever use most days, waking at night twice a week, activity limitation and a peak flow well below her best are the markers of poor control, and they change the treatment.",
+          aAr: "استخدام بخاخ الإنقاذ معظم الأيام، والصحوة بالليل مرتين في الأسبوع، وتأثر النشاط، وأقصى تدفق أقل بكتير من الأفضل، كلهم علامات تحكم ضعيف، وبيغيّروا العلاج."
+        },
+        {
+          q: "Why does the preventer 'not work' for so many patients?",
+          qAr: "ليه الوقائي \"مش بيعمل حاجة\" عند ناس كتير؟",
+          a: "Because its effect builds over days and is not felt in minutes, and because a poor technique or a missed mouth rinse makes it less effective and less comfortable.",
+          aAr: "لأن مفعوله بيتبني على أيام ومش بيتحس في دقايق، ولأن الطريقة الغلط أو نسيان المضمضة بيقللوا فعاليته وراحته."
+        },
+        {
+          q: "Why is watching her use the inhaler better than asking whether she can?",
+          qAr: "ليه تبص عليها وهي بتستخدم البخاخ أحسن من إنك تسألها تعرف ولا لأ؟",
+          a: "Almost everyone says yes, and the technique errors that matter - pressing late, not holding the breath - are only visible when you watch.",
+          aAr: "تقريبًا كل الناس بتقول آه، وأخطاء الطريقة اللي بتفرق - الضغط متأخر، وعدم حبس النفس - مش بتتشاف غير لما تبص."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-019",
