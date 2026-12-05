@@ -3913,7 +3913,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "حضّر الطفل بصدق قبل الإجراء"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 3-year-old girl is two hours after a tonsillectomy. She is crying, will not drink, and pulls away when her mother touches her. She cannot tell you how much it hurts. She has a drip running and her observations are stable.",
+      patientAr: "بنت 3 سنين بعد استئصال اللوزتين بساعتين. بتعيط، ومارضية تشرب، وبتشد إيدها لما أمها تلمسها. مش قادرة تقول الألم قد ايه. عندها محاليل وعلاماتها مستقرة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.0 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "132/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "26/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "99% on air"
+        },
+        {
+          label: "FLACC score",
+          labelAr: "مقياس FLACC",
+          value: "face 2, legs 2, activity 2, cry 2, consolability 1"
+        },
+        {
+          label: "Behaviour",
+          labelAr: "السلوك",
+          value: "crying, guarding the throat"
+        },
+        {
+          label: "Drinking",
+          labelAr: "الشرب",
+          value: "refuses"
+        },
+        {
+          label: "Last analgesia",
+          labelAr: "آخر مسكن",
+          value: "1 hour ago, per the chart"
+        }
+      ],
+      reasoningEn: "A three-year-old cannot report pain on a scale that needs numbers, so the assessment is a behavioural tool: FLACC scores the face, the legs, the activity, the cry and how consolable she is, and a total of 9 out of 10 is severe pain. The crying, the guarding and the refusal to drink fit that score, and the refusal matters after throat surgery because drinking is part of the recovery. The tool is only useful if it is scored the same way each time and recorded with the intervention and the re-score, because that is how you know whether what you gave worked. The parents are part of the assessment too: they know her normal.",
+      reasoningAr: "بنت 3 سنين مش قادرة تقول الألم على مقياس محتاج أرقام، فالتقييم أداة سلوكية: FLACC بيقيّم الوش والرجلين والنشاط والعياط وقابلية التهدئة، والمجموع 9 من 10 ألم شديد. العياط والحرص على الزور ورفض الشرب بيتوافقوا مع الدرجة، والرفض مهم بعد جراحة الزور لأن الشرب جزء من التعافي. الأداة مفيدة بس لو بتتقيّم بنفس الطريقة كل مرة وبتتسجل مع التدخل وإعادة التقييم، لأن كده بتعرف إذا كان اللي اديته اشتغل. الأهل جزء من التقييم كمان: هما عارفين طبيعتها.",
+      steps: [
+        {
+          en: "Score the pain with the tool the protocol uses for her age and record the five parts, not only the total, and record the time.",
+          ar: "قيّم الألم بالأداة اللي البروتوكول بيستخدمها لسنها وسجّل الخمس أجزاء، مش المجموع بس، وسجّل الوقت."
+        },
+        {
+          en: "Ask the mother what is different from her normal, and record what she says, because her baseline is part of the assessment.",
+          ar: "اسأل الأم ايه المختلف عن طبيعتها، وسجّل اللي بتقوله، لأن الأساس بتاعها جزء من التقييم."
+        },
+        {
+          en: "Report the score and the findings to the doctor and get the analgesia order, and record who was told and when.",
+          ar: "بلّغ الطبيب بالدرجة والنتائج وخد طلب المسكن، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Give the analgesia at the dose for her weight as ordered, by the route ordered, and record the time and the dose.",
+          ar: "ادي المسكن بجرعة وزنها زي ما اتطلب، بالطريق المطلوب، وسجّل الوقت والجرعة."
+        },
+        {
+          en: "Re-score with the same tool at the interval the protocol sets and record it, so the effect is visible.",
+          ar: "أعد التقييم بنفس الأداة في الفاصل اللي البروتوكول بيحدده وسجّله، عشان التأثير يبان."
+        },
+        {
+          en: "Use the non-drug measures alongside: the position, the quiet, the cold drink or ice as allowed, the distraction and the parent's presence, and record what helped.",
+          ar: "استخدم التدابير غير الدوائية معاها: الوضعية، والهدوء، والمشروب البارد أو التلج زي ما هو مسموح، والتشتيت، ووجود الأم، وسجّل اللي ساعد."
+        },
+        {
+          en: "Offer fluids in the way she will take them, small amounts often, and record the intake, because drinking is part of the recovery.",
+          ar: "اعرض سوائل بالطريقة اللي هتشربها، كميات صغيرة متكررة، وسجّل المدخول، لأن الشرب جزء من التعافي."
+        },
+        {
+          en: "Record the plan and hand over the score and the last dose at the changeover, so the next shift does not start from zero.",
+          ar: "سجّل الخطة وسلّم الدرجة وآخر جرعة عند التسليم، عشان الوردية الجاية ما تبدأش من الصفر."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Asking a three-year-old to rate her pain out of ten.",
+          ar: "تسأل بنت 3 سنين تقيّم ألمها من عشرة."
+        },
+        {
+          en: "Recording only the total and not the five parts.",
+          ar: "تسجّل المجموع بس مش الخمس أجزاء."
+        },
+        {
+          en: "Giving the analgesia and never re-scoring.",
+          ar: "تدي المسكن وعمرها ما تعيد التقييم."
+        },
+        {
+          en: "Waiting for the next routine round to give the analgesia.",
+          ar: "تستنى الجولة الروتينية الجاية عشان تدي المسكن."
+        },
+        {
+          en: "Not offering fluids because it hurts to swallow.",
+          ar: "ما تعرضش سوائل لأن البلع بيوجع."
+        }
+      ],
+      escalate: [
+        {
+          en: "A score at the severe end that does not come down after the ordered analgesia needs review, not another wait.",
+          ar: "درجة في الطرف الشديد مش بتنزل بعد المسكن المطلوب محتاجة مراجعة، مش استنى تاني."
+        },
+        {
+          en: "Bleeding from the throat, vomiting blood, or a child who becomes pale and tachycardic needs the emergency call at once.",
+          ar: "نزيف من الزور، أو ترجيع دم، أو طفلة بقت شاحبة ونبضها سريع، محتاجة نداء الطوارئ فورًا."
+        },
+        {
+          en: "A child who stops swallowing her own saliva, or has breathing difficulty, needs immediate review.",
+          ar: "طفلة بطّلت تبلع ريقها، أو عندها صعوبة تنفس، محتاجة مراجعة فورية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "She can't tell us the number, so how do we know it hurts?",
+          qAr: "مش قادرة تقول رقم، فبنعرف منين إنه بيوجعها؟",
+          a: "By scoring what she does: her face, her legs, how she moves, how she cries and how easily she is comforted. That is a validated way to measure pain in a child this age, and it is recorded each time so the change is visible.",
+          aAr: "بتقييم اللي بتعمله: وشها، ورجليها، وحركتها، وعياطها، وسهولة تهدئتها. دي طريقة معتمدة لقياس الألم في طفل بالسن دي، وبتتسجل كل مرة عشان التغير يبان."
+        },
+        {
+          q: "Why score the parts and not just the total?",
+          qAr: "ليه نسجل الأجزاء مش المجموع بس؟",
+          a: "Because the parts tell you what kind of pain it is and whether something else is going on. A child with a high face and cry score but relaxed legs is different from one who is rigid all over, and the plan can differ.",
+          aAr: "لأن الأجزاء بتقولك نوع الألم وهل فيه حاجة تانية. طفلة بوش وعياط عاليين ورجلين مرتخية مختلفة عن واحدة مشدودة كلها، والخطة ممكن تختلف."
+        },
+        {
+          q: "What can we do besides the medicine?",
+          qAr: "نعمل ايه غير الدوا؟",
+          a: "Positioning, a quiet room, something cold to drink if it is allowed, distraction, and you staying with her. These work alongside the medicine and often let a smaller dose be enough.",
+          aAr: "الوضعية، وأوضة هادية، ومشروب بارد لو مسموح، وتشتيت، وإنك تفضلي معاها. دول بيشتغلوا مع الدوا وغالبًا بيخلوا جرعة أقل تكفي."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-018",
@@ -4013,7 +4151,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "افطم تدريجياً بعد الاستخدام المطول"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 6-year-old boy has a fractured wrist and is waiting for it to be set. He is crying and holding the arm. He has had nothing for pain. He weighs 20 kg and has no allergies. The doctor has ordered paracetamol and ibuprofen by mouth.",
+      patientAr: "ولد 6 سنين عنده كسر في الرسغ ومستني يتظبط. بيعيط وماسك إيده. ماخدش حاجة للألم. وزنه 20 كيلو ومفيش حساسية. الطبيب طلب باراسيتامول وإيبوبروفين بالفم.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "118/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "99% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "20 kg"
+        },
+        {
+          label: "Pain score",
+          labelAr: "درجة الألم",
+          value: "8/10 with the face scale"
+        },
+        {
+          label: "Distal pulse",
+          labelAr: "النبض الطرفي",
+          value: "present, capillary refill 2 seconds"
+        },
+        {
+          label: "Allergies",
+          labelAr: "الحساسية",
+          value: "none known"
+        }
+      ],
+      reasoningEn: "Pain in a child is treated on the assessment, and a score of 8 with crying and guarding needs medicine now, not at the next round. The two medicines ordered work in different ways and can be given together within their doses, and each dose is calculated on the weight, so 20 kg is the number that matters and the chart is where the calculation is written down. The non-drug measures are given with them, and the arm is checked before and after: the pulse, the colour, the movement and the sensation, because a fracture that is swelling can press on the nerves and the vessels. The reassessment at the protocol's interval is what shows whether it worked.",
+      reasoningAr: "الألم في الطفل بيتعالج على التقييم، ودرجة 8 مع عياط وحرص محتاجة دوا دلوقتي، مش في الجولة الجاية. الدوايين المطلوبين بيشتغلوا بطرق مختلفة وينفع يتدوا مع بعض في حدود جرعاتهم، وكل جرعة بتتحسب على الوزن، فـ20 كيلو هو الرقم المهم والشارت هو اللي بيتكتب فيه الحساب. التدابير غير الدوائية بتتدي معاهم، والإيد بتتفحص قبل وبعد: النبض واللون والحركة والإحساس، لأن الكسر اللي بيتورم ممكن يضغط على الأعصاب والأوعية. إعادة التقييم في فاصل البروتوكول هي اللي بتبين إذا كان اشتغل.",
+      steps: [
+        {
+          en: "Score the pain and record the score, the site and what makes it worse, and record the time.",
+          ar: "قيّم الألم وسجّل الدرجة والمكان واللي بيزوده، وسجّل الوقت."
+        },
+        {
+          en: "Check and record the arm before the medicine: the pulse, the colour, the capillary refill, the movement and the sensation.",
+          ar: "افحص وسجّل الإيد قبل الدوا: النبض واللون وامتلاء الشعيرات والحركة والإحساس."
+        },
+        {
+          en: "Calculate both doses on his weight, check them against the chart's maximum, and record the calculation and who checked it.",
+          ar: "احسب الجرعتين على وزنه، وراجعهم على الحد الأقصى في الشارت، وسجّل الحساب ومين راجعه."
+        },
+        {
+          en: "Give both as ordered, by the route ordered, and record the time, the dose and the route.",
+          ar: "ادي الاتنين زي ما اتطلبوا، بالطريق المطلوب، وسجّل الوقت والجرعة والطريق."
+        },
+        {
+          en: "Use the non-drug measures with the medicine: support and elevation of the arm as allowed, the ice as the protocol says, distraction, and the parent's presence, and record what was used.",
+          ar: "استخدم التدابير غير الدوائية مع الدوا: دعم ورفع الإيد زي ما هو مسموح، والتلج زي ما البروتوكول بيقول، والتشتيت، ووجود الأهل، وسجّل اللي استخدم."
+        },
+        {
+          en: "Re-score at the interval the protocol sets and record it, and check the arm again after the medicine and after the swelling changes.",
+          ar: "أعد التقييم في الفاصل اللي البروتوكول بيحدده وسجّله، وافحص الإيد تاني بعد الدوا وبعد تغير الورم."
+        },
+        {
+          en: "Report a score that has not come down and ask for the next step rather than repeating a dose early.",
+          ar: "بلّغ عن درجة منزلتش واطلب الخطوة الجاية بدل ما تعيد جرعة بدري."
+        },
+        {
+          en: "Record the plan and the safety net for home, including the dose written for the parents and the signs that mean come back.",
+          ar: "سجّل الخطة وشبكة الأمان للبيت، بما فيها الجرعة المكتوبة للأهل والعلامات اللي معناها يرجعوا."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Waiting for the next scheduled round to give analgesia.",
+          ar: "تستنى الجولة الجاية عشان تدي مسكن."
+        },
+        {
+          en: "Giving an adult dose because it is the tablet you have.",
+          ar: "تدي جرعة كبار لأنها الحباية اللي موجودة."
+        },
+        {
+          en: "Giving both medicines without checking the weight and the maximum.",
+          ar: "تدي الاتنين بدون مراجعة الوزن والحد الأقصى."
+        },
+        {
+          en: "Not checking the pulse and the sensation in the hand.",
+          ar: "ما تفحصش النبض والإحساس في الإيد."
+        },
+        {
+          en: "Repeating a dose early because the score is still high.",
+          ar: "تعيد جرعة بدري لأن الدرجة لسه عالية."
+        }
+      ],
+      escalate: [
+        {
+          en: "A hand that becomes pale, cold, numb or loses its pulse needs immediate review, because the swelling is pressing on the vessels and the nerves.",
+          ar: "إيد بقت شاحبة، أو باردة، أو مخدرة، أو فقدت نبضها، محتاجة مراجعة فورية، لأن الورم بيضغط على الأوعية والأعصاب."
+        },
+        {
+          en: "A pain score that stays at the severe end after the ordered medicine needs senior review.",
+          ar: "درجة ألم فضلت في الطرف الشديد بعد الدوا المطلوب محتاجة مراجعة senior."
+        },
+        {
+          en: "Vomiting, a rash or a change in breathing after a medicine needs the emergency call, because it can be a reaction.",
+          ar: "ترجيع، أو طفح، أو تغير في التنفس بعد دوا، محتاج نداء الطوارئ، لأنه ممكن يكون تفاعل."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Isn't he too young for two pain medicines?",
+          qAr: "مش صغير أوي على مسكنين؟",
+          a: "Both are used in children at doses calculated on the weight, and they act in different ways so they can be given together within their limits. The doses here are calculated on his 20 kg and checked against the chart's maximum.",
+          aAr: "الاتنين بيتستخدموا في الأطفال بجرعات محسوبة على الوزن، وبيشتغلوا بطرق مختلفة فينفع يتدوا مع بعض في حدودهم. الجرعات هنا محسوبة على 20 كيلو ومراجعة على الحد الأقصى في الشارت."
+        },
+        {
+          q: "Can we just wait until the cast is on?",
+          qAr: "ما نستنى لحد ما الجبس يتحط؟",
+          a: "No. Pain that is not treated makes a child frightened and makes the next steps harder, and untreated pain slows recovery. It is treated on the score, and the score is checked again after the medicine.",
+          aAr: "لأ. الألم اللي مش بيتعالج بيخلي الطفل خايف وبيصعّب الخطوات الجاية، والألم غير المعالج بيبطأ التعافي. بيتعالج على الدرجة، والدرجة بتتفحص تاني بعد الدوا."
+        },
+        {
+          q: "What do we watch for at home?",
+          qAr: "نراقب ايه في البيت؟",
+          a: "The fingers: colour, warmth, movement and feeling. If they go pale, cold, numb or he cannot move them, bring him straight away. Also watch for a fever or a rash after the medicine.",
+          aAr: "الصوابع: اللون والدفء والحركة والإحساس. لو بقت شاحبة أو باردة أو مخدرة أو مش قادر يحركها، جيبه فورًا. وراقب حرارة أو طفح بعد الدوا."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-019",
@@ -4113,7 +4389,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "معلومات مكتوبة بلغة الأسرة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 4-year-old girl is admitted with pneumonia. She is on oxygen and antibiotics. Her mother stays with her and asks to be the one who holds her during the blood test. The ward round is at eight and the mother has not slept.",
+      patientAr: "بنت 4 سنين متحجزة بالتهاب رئوي. على أكسجين ومضاد حيوي. أمها قعدة معاها وبتطلب إنها هي اللي تشيلها وقت سحب الدم. الجولة الساعة 8 والأم مانامتش.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.1 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "124/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "34/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "94% on 1 L"
+        },
+        {
+          label: "Work of breathing",
+          labelAr: "مجهود التنفس",
+          value: "mild recession"
+        },
+        {
+          label: "Feeding",
+          labelAr: "الرضاعة",
+          value: "taking half of meals"
+        },
+        {
+          label: "Mother",
+          labelAr: "الأم",
+          value: "present, has not slept"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "15 kg"
+        }
+      ],
+      reasoningEn: "Family-centred care means the family is part of the team rather than visitors, and here the mother's request to hold her daughter during a blood test is not a favour, it is the plan: a child held by a parent is calmer and the test is more likely to succeed first time. The care around it is what makes that possible: the position, the preparation, the comfort, and asking the mother what she can and cannot do rather than deciding for her. The mother's own state is part of the assessment, because a parent who has not slept cannot keep helping, and the plan needs to include her rest, the information she needs and the times she can be told what is happening. Nothing about the child's care is done to the family; it is agreed with them.",
+      reasoningAr: "الرعاية المتمحورة حول الأسرة معناها إن الأسرة جزء من الفريق مش زوار، وهنا طلب الأم إنها تشيل بنتها وقت سحب الدم مش خدمة، هو الخطة: الطفل اللي بتحضنه أهله بيهدى والسحب بينجح من أول مرة أكتر. الرعاية حواليها هي اللي بتخلي ده ممكن: الوضعية، والتحضير، والراحة، وسؤال الأم هي تقدر تعمل ايه ومش تقدر تعمل ايه بدل ما تقرر لها. حالة الأم نفسها جزء من التقييم، لأن أم مانامتش مش هتقدر تفضل تساعد، والخطة محتاجة تشمل راحتها والمعلومات اللي محتاجاها والأوقات اللي ينفع تتقالها فيها اللي بيحصل. مفيش حاجة في رعاية الطفلة بتتعمل للأسرة؛ بتتفق معاهم.",
+      steps: [
+        {
+          en: "Ask the mother what she wants to do and what she feels able to do, and record her answer rather than assuming it.",
+          ar: "اسأل الأم هي عايزة تعمل ايه وحاسة إنها قادرة على ايه، وسجّل ردها بدل ما تفترض."
+        },
+        {
+          en: "Explain the test to both of them in words the child can follow, and record what was explained.",
+          ar: "اشرح التحليل للاتنين بكلام الطفلة تقدر تفهمه، وسجّل اللي اتشرح."
+        },
+        {
+          en: "Prepare the child and the mother for the hold: the position, who does what, and how long it takes, and record it.",
+          ar: "حضّر الطفلة والأم للمسكة: الوضعية، ومين بيعمل ايه، والوقت اللي بياخده، وسجّله."
+        },
+        {
+          en: "Do the test with the mother holding as agreed, and record how it went, including whether it succeeded first time.",
+          ar: "اعمل التحليل والأم شايلة زي ما اتفق، وسجّل عمل ايه، بما فيه إذا نجح من أول مرة."
+        },
+        {
+          en: "Comfort the child after it, praise the mother's help, and record what settled her.",
+          ar: "طمّن الطفلة بعدها، وامدح مساعدة الأم، وسجّل اللي هدّاها."
+        },
+        {
+          en: "Ask about the mother's own needs: sleep, food, a break, and the times she has to be away, and record what was arranged.",
+          ar: "اسأل عن احتياجات الأم نفسها: النوم، والأكل، ووقت راحة، والأوقات اللي لازم تكون بعيدة، وسجّل اللي اترتب."
+        },
+        {
+          en: "Agree the times she will be told what is happening, and write them down where she can see them, and record it.",
+          ar: "اتفق على الأوقات اللي هيتقالها فيها اللي بيحصل، واكتبها في مكان تشوفه، وسجّله."
+        },
+        {
+          en: "Hand over the family's wishes and the mother's state at the changeover, so the next shift does not start again from zero.",
+          ar: "سلّم رغبات الأسرة وحالة الأم عند التسليم، عشان الوردية الجاية ما تبدأش من الصفر."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Sending the mother out during the test because it is quicker.",
+          ar: "تطلع الأم برة وقت التحليل لأنه أسرع."
+        },
+        {
+          en: "Promising the test will not hurt.",
+          ar: "توعد إن التحليل مش هيوجع."
+        },
+        {
+          en: "Deciding for the mother what she can manage.",
+          ar: "تقرر بدل الأم هي تقدر على ايه."
+        },
+        {
+          en: "Not asking about her sleep, food or a break.",
+          ar: "ما تسألش عن نومها وأكلها وراحتها."
+        },
+        {
+          en: "Giving the information to whoever is at the bedside rather than the person who decides.",
+          ar: "تدي المعلومات لأي حد موجود بدل الشخص اللي بيقرر."
+        }
+      ],
+      escalate: [
+        {
+          en: "A child whose oxygen need rises, whose breathing work increases or whose saturation falls needs immediate review.",
+          ar: "طفلة احتياجها للأكسجين بيزيد، أو مجهود تنفسها بيزيد، أو تشبعها بينزل، محتاجة مراجعة فورية."
+        },
+        {
+          en: "A mother who cannot cope, says she cannot stay, or shows signs of distress needs the team told the same day, not left to manage alone.",
+          ar: "أم مش قادرة تتحمل، أو بتقول مش هتقدر تفضل، أو عليها علامات ضيق، لازم الفريق يتقاله نفس اليوم، مش تتساب تتصرف لوحدها."
+        },
+        {
+          en: "A fever that does not settle on the antibiotics, or a child who becomes drowsy or stops drinking, needs urgent review.",
+          ar: "حرارة مش بتستقر على المضاد الحيوي، أو طفلة بقت نعسانة أو بطّلت تشرب، محتاجة مراجعة عاجلة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is it alright for me to hold her?",
+          qAr: "ينفع أنا أشيلها؟",
+          a: "Yes, and it helps. A child held by a parent is usually calmer and the test often works first time. We agree the position and who does what before we start.",
+          aAr: "أيوه، وده بيساعد. الطفل اللي بتحضنه أهله عادة بيهدى والسحب غالبًا بينجح من أول مرة. بنتفق على الوضعية ومين بيعمل ايه قبل ما نبدأ."
+        },
+        {
+          q: "Will it hurt her?",
+          qAr: "هيوجعها؟",
+          a: "It will hurt for a moment, and we are not going to say it will not. What we can do is prepare her, do it quickly and comfort her straight after, and you being here is part of that.",
+          aAr: "هيوجعها للحظة، ومش هنقول مش هيوجع. اللي نقدر نعمله إننا نحضرها، ونعمله بسرعة، ونطمنها على طول، وإنك موجودة جزء من ده."
+        },
+        {
+          q: "I haven't slept. Can someone else stay?",
+          qAr: "أنا مانامتش. ينفع حد تاني يفضل؟",
+          a: "Yes. We can arrange for someone else to be with her while you rest, and we will tell you when the round is and what was decided. You cannot keep helping her if you are exhausted.",
+          aAr: "أيوه. نقدر نرتب حد تاني يفضل معاها وإنتي ترتاحي، وهنقولك الجولة امتى واتقرر ايه. مش هتقدري تفضلي تساعديها وإنتي مرهقة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-020",
@@ -4214,7 +4628,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "وثّق كل إجراء وقرار"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 2-year-old boy is brought with a spiral fracture of the thigh. The story is that he fell off a sofa. He has a bruise on his ear and one on his upper arm of different ages. He is quiet and does not cry when examined, and looks at his mother before he answers anything.",
+      patientAr: "ولد سنتين جاي بكسر حلزوني في عظمة الفخذ. القصة إنه وقع من الكنبة. عنده كدمة في ودنه وكدمة في ذراعه العلوي بأعمار مختلفة. ساكت ومش بيعيط وقت الفحص، وبيبص لأمه قبل ما يرد على أي حاجة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.1 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "136/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "28/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Injury",
+          labelAr: "الإصابة",
+          value: "spiral fracture, thigh"
+        },
+        {
+          label: "Bruises",
+          labelAr: "الكدمات",
+          value: "ear, upper arm, different ages"
+        },
+        {
+          label: "Behaviour",
+          labelAr: "السلوك",
+          value: "quiet, watchful, does not cry"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "11 kg"
+        }
+      ],
+      reasoningEn: "A spiral fracture of the thigh in a child who is not walking yet does not fit a fall from a sofa, and the bruises in different places and of different ages, the bruise on the ear and the watchful, quiet behaviour are the pattern that raises concern about abuse. The nurse's job is not to decide who caused it: it is to record what is seen in exact words, keep the child safe, treat the injury and follow the protocol for referral to the child protection team. Recording matters more than opinion, because a description of the bruise and what the child did is evidence and a conclusion is not. The parents are not accused, and the child is not left alone with anyone until the assessment is complete, and the protocol names who is told and in what order.",
+      reasoningAr: "الكسر الحلزوني في عظمة الفخذ في طفل لسه مش بيمشي مش بيتوافق مع وقعة من الكنبة، والكدمات في أماكن مختلفة وبأعمار مختلفة، وكدمة الودن، والسلوك الحذر الساكت، هي النمط اللي بيرفع القلق عن إساءة. شغل التمريض مش يقرر مين السبب: هو تسجيل اللي بيتشاف بكلام دقيق، والحفاظ على أمان الطفل، وعلاج الإصابة، واتباع البروتوكول للتحويل لفريق حماية الطفل. التسجيل أهم من الرأي، لأن وصف الكدمة واللي عمله الطفل دليل والاستنتاج مش دليل. الأهل مش متهمين، والطفل ما يتسابش لوحده مع أي حد لحد ما التقييم يخلص، والبروتوكول بيسمي مين يتقاله وبأي ترتيب.",
+      steps: [
+        {
+          en: "Assess and treat the injury and the pain as any other child would be treated, and record the findings and the treatment.",
+          ar: "قيّم وعالج الإصابة والألم زي أي طفل، وسجّل النتائج والعلاج."
+        },
+        {
+          en: "Record every injury in exact words: the site, the size, the colour, the shape and what it looks like, without guessing the cause, and record the time.",
+          ar: "سجّل كل إصابة بكلام دقيق: المكان، والحجم، واللون، والشكل، وشكلها ايه، بدون تخمين السبب، وسجّل الوقت."
+        },
+        {
+          en: "Record what the child and the carer said, in their own words and in quotes, and who said it, and record the time.",
+          ar: "سجّل اللي قاله الطفل واللي بيرعاه، بكلامهم وبين قوسين، ومين قاله، وسجّل الوقت."
+        },
+        {
+          en: "Report the concern to the nurse in charge and the doctor at once, following the protocol, and record who was told and when.",
+          ar: "بلّغ مسؤول التمريض والطبيب بالقلق فورًا، حسب البروتوكول، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Keep the child safe: do not leave him alone with a visitor, and record who is with him at all times.",
+          ar: "حافظ على أمان الطفل: ما تسيبهوش لوحده مع زائر، وسجّل مين معاه طول الوقت."
+        },
+        {
+          en: "Follow the protocol for the referral to the child protection team and record the time of the referral and the reference.",
+          ar: "اتبع البروتوكول للتحويل لفريق حماية الطفل وسجّل وقت التحويل والمرجع."
+        },
+        {
+          en: "Do not question the parents as an investigator, do not accuse, and do not tell them what has been reported, and record what you did say.",
+          ar: "ما تحققش مع الأهل كمحقق، وما تتهمش، وما تقولهمش اللي اتبلّغ، وسجّل اللي قلته."
+        },
+        {
+          en: "Record the plan, the review and the handover, so the next shift knows exactly what was seen and what was done.",
+          ar: "سجّل الخطة والمراجعة والتسليم، عشان الوردية الجاية تعرف بالظبط اللي اتشاف واللي اتعمل."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Deciding who caused the injury and writing it as a conclusion.",
+          ar: "تقرر مين السبب وتكتبه كاستنتاج."
+        },
+        {
+          en: "Asking the parents leading questions to get a confession.",
+          ar: "تسأل الأهل أسئلة موجهة عشان تعترف."
+        },
+        {
+          en: "Telling the parents a referral has been made.",
+          ar: "تقول للأهل إن فيه تحويل اتعمل."
+        },
+        {
+          en: "Leaving the child alone with the person who brought him.",
+          ar: "تسيب الطفل لوحده مع اللي جابه."
+        },
+        {
+          en: "Recording only that there were bruises, without the site, size and colour.",
+          ar: "تسجّل إن فيه كدمات بس، بدون المكان والحجم واللون."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any injury that does not fit the story, bruises in different ages, an injury in a child who cannot move that way, or a delay in seeking care needs the concern reported at once.",
+          ar: "أي إصابة مش متوافقة مع القصة، أو كدمات بأعمار مختلفة، أو إصابة في طفل مش قادر يتحرك كده، أو تأخير في طلب الرعاية، محتاجة إن القلق يتبلغ فورًا."
+        },
+        {
+          en: "A child who is drowsy, vomiting, has a seizure or a change in consciousness needs urgent medical review first, then the protection process.",
+          ar: "طفل نعسان، أو بيرجع، أو جاله تشنج، أو تغير في الوعي، محتاج مراجعة طبية عاجلة الأول، وبعدين إجراءات الحماية."
+        },
+        {
+          en: "A child who says he is afraid to go home, or a carer who threatens to leave with him, needs the team told at once.",
+          ar: "طفل بيقول خايف يروح البيت، أو شخص بيرعاه بيهدد إنه يمشي بيه، لازم الفريق يتقاله فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Are you saying his mother did this?",
+          qAr: "بتقول إن أمه عملت كده؟",
+          a: "No. I am not saying who did anything. I am recording what I see and what was said, and following the protocol so the right team looks at it properly. That is the same for every child with injuries like these.",
+          aAr: "لأ. أنا مش بقول مين عمل حاجة. أنا بسجّل اللي بشوفه واللي اتقال، وبتبع البروتوكول عشان الفريق الصح يبص عليه صح. وده نفس الشيء لأي طفل عنده إصابات زي دي."
+        },
+        {
+          q: "Why record everything in such detail?",
+          qAr: "ليه نسجل كل حاجة بالتفصيل ده؟",
+          a: "Because an exact description of what was seen, in words, is what lets another professional assess it. A description can be checked and a conclusion cannot.",
+          aAr: "لأن الوصف الدقيق لللي اتشاف، بالكلام، هو اللي بيخلي متخصص تاني يقيّمه. الوصف ينفع يتراجع والاستنتاج لأ."
+        },
+        {
+          q: "What happens to him now?",
+          qAr: "بيحصل له ايه دلوقتي؟",
+          a: "He is treated and kept safe, and the child protection team reviews the case following the protocol. They decide the next steps, and he is not left alone with any visitor while that happens.",
+          aAr: "بيتعالج وبيتحافظ على أمانه، وفريق حماية الطفل بيراجع الحالة حسب البروتوكول. هما بيقرروا الخطوات الجاية، وما بيتسابش لوحده مع أي زائر لحد ما ده يحصل."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-021",
