@@ -3900,7 +3900,115 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "توقف وأصعِد عند التدهور"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "Mr Adel Rizk, 58, admitted with pneumonia in the right lower lobe. He is producing a lot of sputum, is breathless at rest and is on 2 litres of oxygen.",
+      patientAr: "السيد عادل رزق، 58 سنة، أُدخل بالتهاب رئوي في الفص السفلي الأيمن. يفرز بلغماً كثيراً ويتنفس بصعوبة في الراحة وعلى 2 لتر أكسجين.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "38.6 °C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "110 /min"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "ضغط الدم",
+          value: "118/70 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "26 /min"
+        },
+        {
+          label: "Oxygen saturation",
+          labelAr: "تشبع الأكسجين",
+          value: "91% on 2 L nasal cannula"
+        },
+        {
+          label: "Pain on coughing",
+          labelAr: "الألم عند الكحة",
+          value: "3/10"
+        }
+      ],
+      reasoningEn: "Position is a treatment here, and it is the one you can apply in the next minute. Sitting him up opens the bases of the lungs and takes weight off the diaphragm, which is why his respiratory rate falls when he is upright. Lying with the affected right side up lets the better-ventilated left lung take the greater share of blood flow. What must not be done is the old head-down drainage tilt on a man who is already breathless, febrile and working hard to breathe: it worsens his breathing and risks reflux.",
+      reasoningAr: "الوضع هنا علاج، وهو ما يمكنك تطبيقه في الدقيقة القادمة. جلوسه مستقيماً يفتح قواعد الرئتين ويرفع الثقل عن الحجاب الحاجز، ولهذا يهبط معدل تنفسه حين يستقيم. والاستلقاء والجانب الأيمن المصاب أعلى يتيح للرئة اليسرى الأفضل تهوية أن تأخذ حصة أكبر من تدفق الدم. وما لا يجوز هو ميل الرأس للأسفل كما في تصريف الوضعيات القديم عند رجل يتنفس بصعوبة أصلاً ومحموم ويجهد في تنفسه: فهذا يزيد ضيق نفسه ويخاطر بارتجاع.",
+      steps: [
+        {
+          en: "Measure before you start: respiratory rate, saturation, how hard he is working, and whether he can speak a full sentence.",
+          ar: "قِس قبل البدء: معدل التنفس والتشبع ومقدار جهده وهل يستطيع قول جملة كاملة."
+        },
+        {
+          en: "Sit him up to 30-60 degrees with pillows supporting the shoulders, and put the oxygen tubing where it does not pull when he moves.",
+          ar: "أجلسه بزاوية 30-60 درجة بوسائد تسند الكتفين، وضع أنبوب الأكسجين بحيث لا يشد عند حركته."
+        },
+        {
+          en: "If a lateral position is used, lie him with the affected right side up and the good left lung down, and keep it for about 30 minutes at a time.",
+          ar: "إذا استُخدم الوضع الجانبي، أرقدّه والجانب الأيمن المصاب أعلى والرئة اليسرى السليمة للأسفل، ولمدة نحو 30 دقيقة في المرة."
+        },
+        {
+          en: "Titrate the oxygen to his target range, usually 94-98% (88-92% if he has COPD), and never leave him in a position that drops him below it.",
+          ar: "اضبط الأكسجين على نطاقه المستهدف، عادة 94-98% (و88-92% إن كان لديه انسداد رئوي مزمن)، ولا تتركه في وضع يهبط به تحت ذلك."
+        },
+        {
+          en: "Reassess respiratory rate, saturation and effort 15 minutes after any position change, and again before you leave him.",
+          ar: "أعد تقييم معدل التنفس والتشبع والجهد بعد 15 دقيقة من أي تغيير في الوضع، ومرة أخرى قبل أن تتركه."
+        },
+        {
+          en: "Encourage a supported cough or huff after positioning, with a pillow hugged against the painful side, and record what he cleared.",
+          ar: "شجعه على كحة مدعومة أو نفخة بعد تغيير الوضع، بوسادة تُعانق الجانب المؤلم، وسجّل ما أخرجه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Using a head-down drainage tilt on a breathless, febrile patient, which worsens his work of breathing and risks reflux and aspiration.",
+          ar: "استخدام ميل الرأس للأسفل عند مريض متضايق التنفس ومحموم، وهذا يزيد جهد تنفسه ويخاطر بالارتجاع والشفط."
+        },
+        {
+          en: "Leaving him flat on his back because he is tired, which closes the lung bases and lets secretions pool.",
+          ar: "تركه مستلقياً على ظهره لأنه متعب، وهذا يغلق قواعد الرئتين ويجمع الإفرازات."
+        },
+        {
+          en: "Changing his position and not measuring again, so a drop in saturation is only found at the next round.",
+          ar: "تغيير وضعه دون إعادة القياس، فيهبط التشبع ولا يُكتشف إلا في الجولة التالية."
+        }
+      ],
+      escalate: [
+        {
+          en: "Saturation below his target despite the prescribed oxygen, a respiratory rate above 30, or exhaustion and drowsiness: this needs the doctor now, not another position change.",
+          ar: "تشبع تحت هدفه رغم الأكسجين الموصوف أو معدل تنفس فوق 30 أو إنهاك ونعاس: يحتاج الطبيب الآن لا تغيير وضع آخر."
+        },
+        {
+          en: "New confusion, a silent chest, or chest pain with the breathlessness: report immediately as a possible deterioration.",
+          ar: "تخليط جديد أو صدر صامت أو ألم صدر مع ضيق النفس: أبلغ فوراً كتدهور محتمل."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does sitting a breathless patient upright help?",
+          qAr: "لماذا يساعد جلوس المريض المتضايق التنفس مستقيماً؟",
+          a: "It opens the lung bases and lifts the weight of the abdomen off the diaphragm, so breathing takes less effort.",
+          aAr: "يفتح قواعد الرئتين ويرفع ثقل البطن عن الحجاب الحاجز، فيصبح التنفس أقل جهداً."
+        },
+        {
+          q: "In right lower lobe pneumonia, which side is kept up, and why?",
+          qAr: "في التهاب الفص السفلي الأيمن، أي جانب يُرفع ولماذا؟",
+          a: "The affected right side up, so the better-ventilated left lung receives more of the blood flow.",
+          aAr: "الجانب الأيمن المصاب أعلى، لتستقبل الرئة اليسرى الأفضل تهوية حصة أكبر من تدفق الدم."
+        },
+        {
+          q: "How soon after a position change do you reassess, and what do you measure?",
+          qAr: "بعد كم من تغيير الوضع تعيد التقييم وما الذي تقيسه؟",
+          a: "Within about 15 minutes: respiratory rate, saturation and how hard he is working.",
+          aAr: "خلال نحو 15 دقيقة: معدل التنفس والتشبع ومقدار جهده."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-020",
@@ -4000,7 +4108,120 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "وثّق بصدق وأكمل تقرير حادث"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "Mrs Souad Helal, 81, has mild dementia and takes a diuretic. She fell at home last week, gets up twice a night to pass urine, and is unsteady on her feet.",
+      patientAr: "السيدة سعاد هلال، 81 سنة، لديها خرف خفيف وتتناول مدراً. سقطت في المنزل الأسبوع الماضي، وتستيقظ مرتين ليلاً للتبول، وغير ثابتة على قدميها.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.7 °C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "76 /min"
+        },
+        {
+          label: "Blood pressure lying",
+          labelAr: "ضغط الدم مستلقية",
+          value: "132/74 mmHg"
+        },
+        {
+          label: "Blood pressure standing",
+          labelAr: "ضغط الدم واقفة",
+          value: "118/70 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "16 /min"
+        },
+        {
+          label: "Oxygen saturation",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on room air"
+        },
+        {
+          label: "Falls risk",
+          labelAr: "خطر السقوط",
+          value: "high"
+        }
+      ],
+      reasoningEn: "Most falls in hospital happen during care, not in the quiet hours: getting up to the toilet, reaching for something, or standing while nobody is there. Her risk is a list you can act on: age, dementia, a diuretic that sends her at night, a systolic that drops 14 mmHg when she stands, and legs that are not steady. A bed with the rails up answers none of it and adds a new injury risk, because she will try to climb over them.",
+      reasoningAr: "معظم السقطات في المستشفى تحدث أثناء الرعاية لا في الساعات الهادئة: النهوض للحمام أو مد اليد لشيء أو الوقوف ولا أحد بجانبها. وخطرها قائمة يمكن التصرف بها: العمر والخرف ومدر يرسلها ليلاً وانقباضي يهبط 14 ملم عند وقوفها وساقان غير ثابتتين. والسرير بحواجز مرفوعة لا يحل شيئاً منها ويضيف خطر إصابة جديد، لأنها ستحاول التسلق من فوقها.",
+      steps: [
+        {
+          en: "Assess the risk on admission, after any fall and whenever her condition or medicines change, and record what you are acting on.",
+          ar: "قيّم الخطر عند الدخول وبعد أي سقوط وكلما تغيرت حالتها أو أدويتها، وسجّل ما تتصرف بناءً عليه."
+        },
+        {
+          en: "Measure blood pressure lying and after 1-3 minutes standing: a drop of 20 mmHg or more in systolic pressure, or symptoms, means she needs help to stand every time.",
+          ar: "قِس الضغط مستلقية وبعد 1-3 دقائق من الوقوف: هبوط 20 ملم أو أكثر في الانقباضي أو وجود أعراض يعني أنها تحتاج مساعدة في كل وقوف."
+        },
+        {
+          en: "Set the bed low with the brakes on, the call bell and her glasses, drink and walking aid within reach, and the night light on.",
+          ar: "أنزل السرير مع تثبيت العجلات وضع جرس النداء ونظارتها وشرابها ووسيلة مشيها في متناولها وأضئ الضوء الليلي."
+        },
+        {
+          en: "Offer a toileting round every two hours at night and before sleep, rather than waiting for her to ring, and walk her to the toilet rather than pointing at it.",
+          ar: "اعرض جولة تبول كل ساعتين ليلاً وقبل النوم بدل انتظار جرسها، وامشِ معها إلى الحمام لا أن تشير إليه."
+        },
+        {
+          en: "Check her footwear: closed, non-slip, and the right size, because a loose slipper is a fall waiting to happen.",
+          ar: "افحص حذاءها: مغلق وغير قابل للانزلاق وبالمقاس الصحيح، فالخف المنزلق سقوط مؤجل."
+        },
+        {
+          en: "Look at the medicine chart with the team for sedatives and the timing of the diuretic, and note what was changed.",
+          ar: "راجع قائمة الأدوية مع الفريق بشأن المهدئات وتوقيت المدر، وسجّل ما تغير."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Raising the bed rails as the main answer, which she will try to climb and which can trap a limb.",
+          ar: "رفع حواجز السرير كحل رئيسي، وهي ستحاول التسلق ويمكن أن تحتبس طرفاً."
+        },
+        {
+          en: "Leaving her on the commode or in the bathroom alone because she asked for privacy, when she is a high fall risk.",
+          ar: "تركها على القصرية أو في الحمام وحدها لأنها طلبت الخصوصية، وهي عالية خطر السقوط."
+        },
+        {
+          en: "Giving a sedative for the night-time getting up instead of looking at the diuretic timing and the toilet round.",
+          ar: "إعطاء مهدئ مقابل استيقاظها ليلاً بدل مراجعة توقيت المدر وجولة التبول."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any fall, especially with a head injury or on an anticoagulant: do not move her, check her observations, and get a medical review the same hour.",
+          ar: "أي سقوط، خاصة مع إصابة رأس أو على مضاد تخثر: لا تحركها وافحص قياساتها واطلب مراجعة طبية في الساعة نفسها."
+        },
+        {
+          en: "Dizziness on standing, a systolic below 100 mmHg, or new confusion after a medicine change: report it before the next attempt to walk.",
+          ar: "دوخة عند الوقوف أو انقباضي تحت 100 أو تخليط جديد بعد تغيير دواء: أبلغ قبل المحاولة التالية للمشي."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Name four things in this patient that raise her falls risk.",
+          qAr: "اذكر أربعة أشياء عند هذه المريضة ترفع خطر سقوطها.",
+          a: "Her age, her dementia, the night-time diuretic, and the drop in systolic pressure when she stands, plus unsteady legs.",
+          aAr: "عمرها وخرفها والمدر الليلي وهبوط الضغط الانقباضي عند وقوفها، إضافة إلى ساقين غير ثابتتين."
+        },
+        {
+          q: "Why is raising the bed rails not the answer?",
+          qAr: "لماذا رفع حواجز السرير ليس الحل؟",
+          a: "She will try to climb over them and can fall from a greater height or trap a limb; the risks that make her get up are what must be treated.",
+          aAr: "ستحاول التسلق من فوقها وقد تسقط من ارتفاع أكبر أو تحتبس طرفاً؛ والمطلوب معالجة الأسباب التي تجعلها تنهض."
+        },
+        {
+          q: "What do you do when she wants privacy in the bathroom but is a high fall risk?",
+          qAr: "ماذا تفعل حين تطلب الخصوصية في الحمام وهي عالية خطر السقوط؟",
+          a: "Stay within sight and reach with the door not locked, explain why, and let her keep as much privacy as safety allows.",
+          aAr: "ابقَ في مدى النظر والوصول والباب غير مغلق واشرح السبب ودعها تحتفظ بأكبر قدر من الخصوصية يسمح به الأمان."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-021",
@@ -4101,7 +4322,120 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "التكرار يعني الحاجة لمراجعة السبب"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "Mr Sherif Amin, 34, sprained his ankle six hours ago playing football. It is swollen and painful, and he asks for something to bring the swelling down.",
+      patientAr: "السيد شريف أمين، 34 سنة، التوى كاحله قبل ست ساعات في كرة القدم. متورم ومؤلم ويطلب شيئاً يقلل التورم.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.8 °C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "80 /min"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "ضغط الدم",
+          value: "124/78 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "16 /min"
+        },
+        {
+          label: "Oxygen saturation",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on room air"
+        },
+        {
+          label: "Pain at the ankle",
+          labelAr: "الألم عند الكاحل",
+          value: "6/10"
+        },
+        {
+          label: "Skin over the ankle",
+          labelAr: "الجلد فوق الكاحل",
+          value: "intact, swollen, warm, no break"
+        }
+      ],
+      reasoningEn: "Cold in the first 48 hours narrows the blood vessels, reduces swelling and dulls pain, which is why it is used now and heat is not. The risk is not the cold itself but the skin: an ice pack straight on skin, or one left on while he falls asleep, causes a cold burn that looks like a blister and takes weeks to heal. Heat is the right treatment later for muscle spasm and stiffness, not for a fresh injury.",
+      reasoningAr: "البرودة في أول 48 ساعة تضيق الأوعية وتقلل التورم وتخفف الألم، ولهذا تُستخدم الآن ولا تُستخدم الحرارة. والخطر ليس البرودة بل الجلد: كمادة ثلج مباشرة على الجلد أو تُترك وهو نائم تسبب حرقاً بارداً يظهر كنفطة ويحتاج أسابيع للشفاء. والحرارة علاج صحيح لاحقاً لتشنج العضلات والتيبس لا لإصابة حديثة.",
+      steps: [
+        {
+          en: "Check the indication and the contraindications first: sensation and circulation in the foot, skin integrity, and whether he has any condition that makes cold unsafe.",
+          ar: "تحقق من الداعي وموانع الاستخدام أولاً: الإحساس والدورة في القدم وسلامة الجلد وهل لديه حالة تجعل البرودة غير آمنة."
+        },
+        {
+          en: "Wrap the cold pack in a thin cloth so it never touches skin, and check the skin under it after the first five minutes.",
+          ar: "لف الكمادة الباردة بقماش رقيق بحيث لا تلامس الجلد أبداً، وافحص الجلد تحتها بعد أول خمس دقائق."
+        },
+        {
+          en: "Apply for 15-20 minutes at a time, then leave the skin at least 20-30 minutes to return to its normal temperature before the next application.",
+          ar: "طبّقها 15-20 دقيقة في المرة، ثم اترك الجلد 20-30 دقيقة على الأقل ليعود إلى حرارته الطبيعية قبل التطبيق التالي."
+        },
+        {
+          en: "Keep the leg elevated while the pack is on, and check the toes for colour, warmth and feeling after each application.",
+          ar: "أبقِ الساق مرفوعة والكمادة موضوعة، وافحص الأصابع من اللون والدفء والإحساس بعد كل تطبيق."
+        },
+        {
+          en: "Explain what to look for and when to stop: numbness, white or mottled skin, blistering or increasing pain.",
+          ar: "اشرح ما يجب مراقبته ومتى يتوقف: التنميل أو الجلد الأبيض أو المبرقش أو النفطات أو زيادة الألم."
+        },
+        {
+          en: "Record the site, the method, the duration, the skin condition before and after, and his pain score.",
+          ar: "سجّل الموضع والطريقة والمدة وحالة الجلد قبل وبعد ودرجة ألمه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Putting the ice pack straight on the skin, or leaving it on while he sleeps, which causes a cold burn.",
+          ar: "وضع كمادة الثلج مباشرة على الجلد أو تركها وهو نائم، وهذا يسبب حرقاً بارداً."
+        },
+        {
+          en: "Applying heat to a fresh injury in the first 48 hours, which increases swelling and bleeding into the tissue.",
+          ar: "تطبيق الحرارة على إصابة حديثة في أول 48 ساعة، وهذا يزيد التورم والنزف في النسيج."
+        },
+        {
+          en: "Using a hot water bottle without a cover, or heat on a limb with reduced sensation, which burns skin that cannot feel it.",
+          ar: "استخدام قربة ماء ساخن بلا غلاف أو حرارة على طرف نقص الإحساس، وهذا يحرق جلداً لا يشعر بها."
+        }
+      ],
+      escalate: [
+        {
+          en: "White, waxy or mottled skin, blistering, numbness or pain that gets worse during the application: stop, warm the area gently and report it.",
+          ar: "جلد أبيض شمعي أو مبرقش أو نفطات أو تنميل أو ألم يزداد أثناء التطبيق: توقف ودفئ المنطقة بلطف وأبلغ."
+        },
+        {
+          en: "Rapid swelling, severe pain, a foot that is cold and pale, or inability to bear weight: this is not a simple sprain and needs urgent assessment.",
+          ar: "تورم سريع أو ألم شديد أو قدم باردة شاحبة أو عدم القدرة على تحمل الوزن: هذه ليست التواءً بسيطاً وتحتاج تقييماً عاجلاً."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why cold now and heat later?",
+          qAr: "لماذا البرودة الآن والحرارة لاحقاً؟",
+          a: "Cold narrows vessels and reduces swelling and pain in a fresh injury; heat increases blood flow and is for spasm and stiffness later.",
+          aAr: "البرودة تضيق الأوعية وتقلل التورم والألم في الإصابة الحديثة؛ والحرارة تزيد تدفق الدم وتُستخدم للتشنج والتيبس لاحقاً."
+        },
+        {
+          q: "How long is a cold application, and what happens between applications?",
+          qAr: "كم مدة تطبيق البرودة وما يحدث بين التطبيقات؟",
+          a: "15-20 minutes, then at least 20-30 minutes for the skin to return to normal temperature.",
+          aAr: "15-20 دقيقة، ثم 20-30 دقيقة على الأقل ليعود الجلد إلى حرارته الطبيعية."
+        },
+        {
+          q: "What tells you to stop a cold application immediately?",
+          qAr: "ما الذي يجعلك توقف تطبيق البرودة فوراً؟",
+          a: "Numbness, white or mottled skin, blistering, or pain that increases rather than settles.",
+          aAr: "التنميل أو الجلد الأبيض أو المبرقش أو النفطات أو ألم يزيد بدل أن يهدأ."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-022",
