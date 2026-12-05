@@ -805,7 +805,146 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "ناقش النتائج باحترام ومع السياق"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 58-year-old woman with liver cirrhosis is admitted with a swollen abdomen. She weighs 88 kg today and says she normally weighs about 74 kg. She is 162 cm tall, her abdomen is tense with ascites, and both ankles are swollen. Her waist measures 104 cm. The junior doctor writes 'BMI 33.5, obese, start a weight-loss diet' in the notes.",
+      patientAr: "سيدة 58 سنة عندها تليف كبد اتقبلت ببطن منتفخة. وزنها النهاردة 88 كيلو وبتقول وزنها المعتاد حوالي 74. طولها 162، وبطنها مشدود من الاستسقاء، والكاحلين وارمين. محيط بطنها 104 سم. الطبيب النايب كتب في الملف \"BMI 33.5، سمنة، ابدأ حمية تخسيس\".",
+      vitals: [
+        {
+          label: "Weight today",
+          labelAr: "الوزن النهاردة",
+          value: "88 kg"
+        },
+        {
+          label: "Usual weight",
+          labelAr: "الوزن المعتاد",
+          value: "74 kg"
+        },
+        {
+          label: "Height",
+          labelAr: "الطول",
+          value: "162 cm"
+        },
+        {
+          label: "BMI today",
+          labelAr: "مؤشر كتلة الجسم النهاردة",
+          value: "33.5"
+        },
+        {
+          label: "Waist",
+          labelAr: "محيط البطن",
+          value: "104 cm"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "108/66 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "92/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "95% on air"
+        },
+        {
+          label: "Abdomen",
+          labelAr: "البطن",
+          value: "tense ascites, ankles oedematous"
+        }
+      ],
+      reasoningEn: "BMI is weight in kilograms divided by height in metres squared, and it assumes the weight is body tissue. In ascites and oedema a large part of that 88 kg is fluid: she has gained 14 kg in a few weeks, and a weight-loss diet would remove muscle and protein from a patient who is already catabolic. The measurement is not wrong, the interpretation is - the BMI has to be read with a dry weight, a fluid assessment and the clinical picture, and a waist measure taken over ascites tells you nothing about central fat. That correction belongs in the notes tonight, because a diet order written from a false number is hard to undo later.",
+      reasoningAr: "مؤشر كتلة الجسم هو الوزن بالكيلو مقسوم على مربع الطول بالمتر، وبيفترض إن الوزن كله أنسجة جسم. في الاستسقاء والورم جزء كبير من الـ 88 كيلو ده سوائل: زادت 14 كيلو في كام اسبوع، وحمية تخسيس هتشيل عضل وبروتين من مريضة أصلًا في حالة هدم. القياس مش غلط، التفسير هو الغلط - لازم المؤشر يتقرا مع وزن جاف وتقييم سوائل وصورة سريرية، ومحيط بطن متقاس على استسقاء مش بيقول حاجة عن الدهون المركزية. التصحيح ده لازم يتكتب في الملف الليلة، لأن أمر حمية مبني على رقم غلط صعب يتشال بعدين.",
+      steps: [
+        {
+          en: "Weigh her the same way every time: same scale, same time of day, and record what she is wearing, so the next weight is comparable.",
+          ar: "وزّنها بنفس الطريقة كل مرة: نفس الميزان، ونفس وقت اليوم، وسجّل لابسة ايه، عشان الوزن اللي بعده يبقى قابل للمقارنة."
+        },
+        {
+          en: "Record her usual or dry weight with the date it was last measured, and put it next to today's weight so the fluid gain is visible.",
+          ar: "سجّل وزنها المعتاد أو الجاف بتاريخ آخر قياس، وحطه جنب وزن النهاردة عشان زيادة السوائل تبان."
+        },
+        {
+          en: "Assess the fluid, not just the weight: abdominal girth at the same point, ankle oedema, daily weight, fluid balance and urine output.",
+          ar: "قيّم السوائل، مش الوزن بس: محيط البطن في نفس النقطة، وورم الكاحل، والوزن اليومي، وميزان السوائل، والبول."
+        },
+        {
+          en: "Measure height properly with a stadiometer, or use knee height or ulna length if she cannot stand, and never estimate it.",
+          ar: "اقيس الطول بمقياس الطول صح، أو استخدم طول الركبة أو عظمة الساعد لو مش قادرة تقف، وما تخمنهوش أبدًا."
+        },
+        {
+          en: "Measure the waist at the midpoint between the lowest rib and the top of the hip bone, at the end of a normal breath out, and note that it is not interpretable while she has ascites.",
+          ar: "اقيس المحيط في منتصف المسافة بين آخر ضلع وأعلى عظمة الحوض، في نهاية زفير عادي، وسجّل إنه مش قابل للتفسير وهي عندها استسقاء."
+        },
+        {
+          en: "Give the dietitian and the prescriber the whole picture with your concern in plain words: the weight is fluid, the dry weight is 74 kg, and a weight-loss diet would cost her muscle.",
+          ar: "ادي للأخصائي والطبيب الصورة كلها ومعاها قلقك بكلام واضح: الوزن سوائل، والوزن الجاف 74 كيلو، وحمية التخسيس هتكلفها عضل."
+        },
+        {
+          en: "Document which weight you used and why, so the next shift does not repeat the same calculation.",
+          ar: "سجّل استخدمت أنهي وزن وليه، عشان الوردية اللي بعدها ما تعيدش نفس الحساب."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Reading the 88 kg as body fat and accepting a weight-loss diet.",
+          ar: "تقرا الـ 88 كيلو كدهون جسم وتقبل حمية تخسيس."
+        },
+        {
+          en: "Measuring the waist at the navel, or over clothing, and comparing it to a standard cut-off.",
+          ar: "تقيس المحيط عند السرة، أو فوق الهدوم، وتقارنه بحد قياسي."
+        },
+        {
+          en: "Using a weight from a different scale at a different time of day as if it were the same measurement.",
+          ar: "تستخدم وزن من ميزان تاني في وقت تاني كأنه نفس القياس."
+        },
+        {
+          en: "Estimating the height by eye, which changes the BMI by several points.",
+          ar: "تخمن الطول بالنظر، وده بيغيّر المؤشر بكام نقطة."
+        },
+        {
+          en: "Restricting her protein 'for the liver' without a dietitian's plan.",
+          ar: "تقيد بروتينها \"للكبد\" بدون خطة أخصائي."
+        }
+      ],
+      escalate: [
+        {
+          en: "Rapid weight gain with breathlessness, a falling urine output or a rising abdominal girth needs the doctor now, because that is fluid overload or worsening ascites, not nutrition.",
+          ar: "زيادة وزن سريعة مع نهجان، أو بول بينزل، أو محيط بطن بيزيد محتاجة الطبيب حالًا، لأن ده تحميل سوائل أو استسقاء بيزيد، مش تغذية."
+        },
+        {
+          en: "Ascites with fever or abdominal pain needs urgent review for spontaneous bacterial peritonitis.",
+          ar: "استسقاء مع حرارة أو ألم بطن محتاج مراجعة عاجلة لالتهاب بريتوني تلقائي."
+        },
+        {
+          en: "A falling sodium or potassium, or confusion with a rapid change in weight, changes the fluid plan and needs the prescriber the same shift.",
+          ar: "صوديوم أو بوتاسيوم بينزل، أو تشوش مع تغير سريع في الوزن، بيغيّر خطة السوائل ومحتاج الطبيب في نفس الشيفت."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What does BMI assume that is false in this patient?",
+          qAr: "المؤشر بيفترض ايه وهو غلط في المريضة دي؟",
+          a: "It assumes the weight is tissue. Here 14 kg of it is fluid in the abdomen and the ankles, so the number describes her swelling, not her fat.",
+          aAr: "بيفترض إن الوزن أنسجة. هنا 14 كيلو منه سوائل في البطن والكاحلين، فالرقم بيوصف الورم مش الدهون."
+        },
+        {
+          q: "Why is a weight-loss diet actively harmful here?",
+          qAr: "ليه حمية التخسيس ضارة هنا فعلًا؟",
+          a: "Because it restricts energy and often protein in a patient whose liver and muscles are already being broken down by illness. The result is more muscle loss, worse healing and a higher risk of infection.",
+          aAr: "لأنها بتقلل الطاقة وغالبًا البروتين في مريضة كبدها وعضلاتها بيتكسروا أصلًا من المرض. النتيجة عضل أقل، والتئام أوسخ، وخطر عدوى أعلى."
+        },
+        {
+          q: "Which number would you use for her nutrition plan, and why?",
+          qAr: "أنهي رقم تستخدمه في خطتها التغذوية، وليه؟",
+          a: "Her dry weight of 74 kg with its date, plus what she is eating now and the trend of her fluid. That is the weight that reflects her tissue, and it is the one the dietitian can calculate from.",
+          aAr: "وزنها الجاف 74 كيلو بتاريخه، مع اللي بتاكله دلوقتي واتجاه سوائلها. ده الوزن اللي بيعكس أنسجتها، وهو اللي الأخصائي يقدر يحسب منه."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-005",
@@ -905,7 +1044,146 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "تصرف دائماً بناء على الدرجة والسمنة لا تستبعد سوء التغذية"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 52-year-old man is admitted with acute pancreatitis. He has been nil by mouth for six days and is on intravenous fluids. He looks well covered, his weight today is 84 kg and he is 178 cm tall, so his BMI is 26.5. He has lost no weight because he has been in hospital the whole time. The nurse handing over says he is 'fine nutritionally, he is not thin'.",
+      patientAr: "راجل 52 سنة اتقبل بالتهاب بنكرياس حاد. صايم بالفم من ست أيام وعلى محاليل وريدية. شكله مليان، ووزنه النهاردة 84 كيلو وطوله 178، فمؤشر كتلة الجسم 26.5. مفيش نزول في الوزن لأنه في المستشفى طول الوقت. الممرضة اللي بتسلّم بتقول \"تغذويًا تمام، مش نحيف\".",
+      vitals: [
+        {
+          label: "Weight today",
+          labelAr: "الوزن النهاردة",
+          value: "84 kg"
+        },
+        {
+          label: "Height",
+          labelAr: "الطول",
+          value: "178 cm"
+        },
+        {
+          label: "BMI",
+          labelAr: "مؤشر كتلة الجسم",
+          value: "26.5"
+        },
+        {
+          label: "Unplanned loss",
+          labelAr: "النزول غير المقصود",
+          value: "none recorded"
+        },
+        {
+          label: "Nil by mouth",
+          labelAr: "الصيام بالفم",
+          value: "6 days"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "118/72 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.8 C"
+        },
+        {
+          label: "Albumin",
+          labelAr: "الألبومين",
+          value: "29 g/L"
+        }
+      ],
+      reasoningEn: "On the MUST screen this man scores 0 for BMI, 0 for weight loss, and 2 for the acute disease step, because he has had no nutritional intake for more than five days while acutely ill - 2 in total, which is high risk. That is the point of the three steps: the patient who looks well covered is exactly the one the third step catches, and a judgement based on appearance misses him. The missing intake is a clinical problem now, not when he becomes thin, and the next step is a dietitian referral and a feeding plan from the treating team, not a note that he looks fine.",
+      reasoningAr: "على مقياس MUST الراجل ده بياخد 0 لمؤشر كتلة الجسم، و0 للنزول في الوزن، و2 لخطوة المرض الحاد، لأنه مأخدش أي مدخول تغذوي أكتر من خمس أيام وهو مريض حاد - المجموع 2، وده خطر عالي. ده بالظبط معنى التلات خطوات: المريض اللي شكله مليان هو اللي الخطوة التالتة بتمسكه، والحكم بالمظهر بيفوّته. المدخول الناقص مشكلة سريرية دلوقتي، مش لما يبقى نحيف، والخطوة الجاية تحويل لأخصائي وخطة تغذية من الفريق المعالج، مش ملاحظة إنه شكله تمام.",
+      steps: [
+        {
+          en: "Score the three steps explicitly: BMI, unplanned weight loss, and whether he has eaten nothing for more than five days while acutely ill. Write the number and what gave each point.",
+          ar: "احسب التلات خطوات بوضوح: مؤشر كتلة الجسم، والنزول غير المقصود، وهل مأكلش حاجة أكتر من خمس أيام وهو مريض حاد. اكتب الرقم وسبب كل نقطة."
+        },
+        {
+          en: "Take his intake history properly: what he was eating before admission, for how long he has been nil by mouth, and whether any oral intake has restarted.",
+          ar: "خد تاريخ مدخوله صح: كان بياكل ايه قبل القبول، وصايم من قد ايه، وهل رجع ياكل حاجة بالفم."
+        },
+        {
+          en: "Record the score in the notes and in the handover, and say the total out loud, so the next shift does not repeat the 'he looks fine' judgement.",
+          ar: "سجّل الدرجة في الملف وفي التسليم، وقول المجموع بصوت عالي، عشان الوردية الجاية ما تعيدش حكم \"شكله تمام\"."
+        },
+        {
+          en: "Refer to the dietitian the same day, and ask the treating team for a feeding plan and a review of whether enteral feeding is indicated in severe pancreatitis per their protocol.",
+          ar: "حوّل للأخصائي نفس اليوم، واطلب من الفريق المعالج خطة تغذية ومراجعة إذا كانت التغذية بالأنبوب مطلوبة في التهاب البنكرياس الشديد حسب بروتوكولهم."
+        },
+        {
+          en: "Monitor what six days without intake changes: capillary glucose, sodium and potassium, magnesium and phosphate, fluid balance, and daily weight.",
+          ar: "راقب اللي ست أيام بدون مدخول بتغيّره: سكر الدم، والصوديوم والبوتاسيوم، والماغنيسيوم والفوسفات، وميزان السوائل، والوزن اليومي."
+        },
+        {
+          en: "When feeding restarts, start small and build up as the plan says, and watch for refeeding signs in the bloods rather than waiting for symptoms.",
+          ar: "لما التغذية ترجع، ابدأ صغير وازود زي ما الخطة بتقول، وراقب علامات إعادة التغذية في التحاليل بدل ما تستنى الأعراض."
+        },
+        {
+          en: "Re-screen weekly and on any change, because a high score that is not repeated is a score nobody acted on.",
+          ar: "أعد المسح اسبوعيًا ومع أي تغير، لأن درجة عالية ما اتكررتش درجة محدش اتصرف عليها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Judging his nutrition from how he looks, so the third step of the screen is never scored.",
+          ar: "تحكم على تغذيته من شكله، فخطوة تالتة في المسح ما تتحسبش أبدًا."
+        },
+        {
+          en: "Treating the albumin of 29 as the nutrition assessment, when it reflects his acute illness.",
+          ar: "تعتبر ألبومين 29 هو تقييم التغذية، وهو بيعكس مرضه الحاد."
+        },
+        {
+          en: "Waiting for him to lose weight before referring, which in a six-day admission will not happen.",
+          ar: "تستنى ينزل وزنه قبل التحويل، وده في إقامة ست أيام مش هيحصل."
+        },
+        {
+          en: "Restarting a full diet abruptly after six days of nothing, without a plan for building up.",
+          ar: "ترجع أكل كامل فجأة بعد ست أيام صيام، بدون خطة زيادة تدريجية."
+        },
+        {
+          en: "Leaving the score out of the handover so each shift re-decides from appearance.",
+          ar: "تسيب الدرجة بره التسليم، فكل وردية تقرر من المظهر من جديد."
+        }
+      ],
+      escalate: [
+        {
+          en: "Falling phosphate, potassium or magnesium after feeding restarts, with confusion or a new arrhythmia, is refeeding syndrome and needs immediate medical review.",
+          ar: "فوسفات أو بوتاسيوم أو ماغنيسيوم بينزل بعد رجوع التغذية، مع تشوش أو عدم انتظام ضربات جديد، ده متلازمة إعادة تغذية ومحتاج مراجعة طبية فورية."
+        },
+        {
+          en: "Severe abdominal pain with vomiting, a rising pulse or a falling blood pressure in pancreatitis needs the surgical team now.",
+          ar: "ألم بطن شديد مع ترجيع، أو نبض بيزيد، أو ضغط بينزل في التهاب البنكرياس محتاج فريق الجراحة حالًا."
+        },
+        {
+          en: "A glucose that is high and labile, or a urine output that falls, means the fluids and the intake plan need review the same shift.",
+          ar: "سكر عالي ومتقلب، أو بول بينزل، معناه إن خطة السوائل والمدخول محتاجة مراجعة في نفس الشيفت."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Which step of the screen catches this patient, and why?",
+          qAr: "أنهي خطوة في المسح بتمسك المريض ده، وليه؟",
+          a: "The third one: no nutritional intake for more than five days while acutely ill scores 2 on its own, and 2 is high risk. The first two steps are there to find the thin patient; the third finds the one who is not eating now.",
+          aAr: "التالتة: مفيش مدخول تغذوي أكتر من خمس أيام مع مرض حاد بياخد 2 لوحده، و2 خطر عالي. الخطوتين الأولانيين بيدوروا على المريض النحيف؛ والتالتة بتلاقي اللي مش بياكل دلوقتي."
+        },
+        {
+          q: "Why does a normal-looking weight not reassure you here?",
+          qAr: "ليه الوزن الطبيعي شكله مش مطمن هنا؟",
+          a: "Because he has been in a hospital bed for six days, so there has been no time and no activity for the weight to fall. Weight loss lags behind intake by weeks, and the harm from no intake starts in days.",
+          aAr: "لأنه قعد في سرير مستشفى ست أيام، فمفيش وقت ولا حركة عشان الوزن ينزل. النزول بيتأخر عن المدخول بأسابيع، والضرر من انعدام المدخول بيبدأ في أيام."
+        },
+        {
+          q: "What does the total score change about what you do tonight?",
+          qAr: "المجموع بيغيّر ايه في اللي تعمله الليلة؟",
+          a: "It turns an opinion into a referral. A score of 2 means the dietitian is involved and the treating team writes a feeding plan, and it means the next shift inherits a number instead of an impression.",
+          aAr: "بيحوّل رأي لتحويل. درجة 2 معناها إن الأخصائي داخل والفريق المعالج بيكتب خطة تغذية، ومعناها إن الوردية الجاية بتستلم رقم مش انطباع."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-006",
@@ -1005,7 +1283,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "الحمية التي لا يأكلها المريض لا تفيد"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 68-year-old man with advanced kidney disease is admitted with breathlessness. His kidney function is low, with an eGFR of 22, and his potassium is 5.8. His neighbour gave him a photocopied 'kidney diet' leaflet, so he has stopped all meat and dairy and eats only rice and boiled vegetables. He has lost 3 kg in a month. When his lunch arrives it is a normal ward tray with chicken, cheese and a banana.",
+      patientAr: "راجل 68 سنة عنده مرض كلى متقدم اتقبل بنهجان. وظايف كلىه واطية، الـ eGFR 22، والبوتاسيوم 5.8. جاره ادّاه ورقة \"حمية الكلى\" مصورة، فبطل اللحمة والألبان وبقى ياكل رز وخضار مسلوق بس. نزل 3 كيلو في شهر. ولما الغدا وصل كان صينية عادية فيها فراخ وجبنة وموزة.",
+      vitals: [
+        {
+          label: "eGFR",
+          labelAr: "وظائف الكلى",
+          value: "22 mL/min/1.73m2"
+        },
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "5.8 mmol/L"
+        },
+        {
+          label: "Weight change",
+          labelAr: "تغير الوزن",
+          value: "-3 kg in 1 month"
+        },
+        {
+          label: "Albumin",
+          labelAr: "الألبومين",
+          value: "30 g/L"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "156/88 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "93% on air"
+        },
+        {
+          label: "Lunch tray",
+          labelAr: "صينية الغدا",
+          value: "normal diet: chicken, cheese, banana"
+        }
+      ],
+      reasoningEn: "A therapeutic diet is a prescription: the treating team decides it with the dietitian, it is written in the chart, and the tray has to match it. Here there is no diet order at all, so a normal tray arrives, and at the same time the patient is running his own restriction from a photocopied leaflet. Both are wrong in opposite directions. Cutting protein to nothing in advanced kidney disease costs muscle and does not fix the potassium, and a normal tray with a banana and cheese ignores a potassium of 5.8. The nurse's job is to stop the guessing in both directions: get the diet ordered, get the tray matched, and get his real intake in front of the dietitian.",
+      reasoningAr: "الحمية العلاجية وصفة: الفريق المعالج بيقررها مع الأخصائي، وبتتكتب في الملف، والصينية لازم تطابقها. هنا مفيش أمر حمية أصلًا، فبتيجي صينية عادية، وفي نفس الوقت المريض بيمشي على تقييد من ورقة مصورة. الاتنين غلط في اتجاهين متعاكسين. تقطيع البروتين لصفر في مرض كلى متقدم بيكلف عضل ومش بيصلح البوتاسيوم، والصينية العادية بالموز والجبنة بتتجاهل بوتاسيوم 5.8. شغل الممرضة يوقف التخمين في الاتجاهين: الحمية تتكتب، والصينية تتطابق، والمدخول الحقيقي يوصل للأخصائي.",
+      steps: [
+        {
+          en: "Check the diet order in the chart against what arrived on the tray before he eats, and record the mismatch rather than letting him choose around it.",
+          ar: "راجع أمر الحمية في الملف على اللي وصل في الصينية قبل ما ياكل، وسجّل عدم التطابق بدل ما تسيبه يختار ويتجنب."
+        },
+        {
+          en: "Tell the prescriber that no therapeutic diet is ordered, and ask for the diet and the fluid plan to be written, because the dietitian's advice needs an order behind it to reach the tray.",
+          ar: "بلّغ الطبيب إن مفيش حمية علاجية مكتوبة، واطلب كتابة الحمية وخطة السوائل، لأن نصيحة الأخصائي محتاجة أمر وراها عشان توصل للصينية."
+        },
+        {
+          en: "Take his real intake: what he eats in a day now, what he has stopped and why, and how long he has been on the leaflet's version.",
+          ar: "خد مدخوله الحقيقي: بياكل ايه في اليوم دلوقتي، ووقف ايه وليه، ومن قد ايه على نسخة الورقة."
+        },
+        {
+          en: "Give the dietitian the numbers with the food: potassium, phosphate, albumin, weight trend and the three-day intake, so the restriction is built on his results and not on a photocopy.",
+          ar: "ادي للأخصائي الأرقام مع الأكل: البوتاسيوم، والفوسفات، والألبومين، واتجاه الوزن، ومدخول تلات أيام، عشان التقييد يتبني على نتايجه مش على ورقة مصورة."
+        },
+        {
+          en: "Explain in plain words why stopping all protein is not the kidney diet: he needs enough protein for his muscles, and the potassium is managed by specific choices, not by eating almost nothing.",
+          ar: "اشرح بكلام بسيط ليه وقف البروتين كله مش حمية الكلى: محتاج بروتين كفاية لعضلاته، والبوتاسيوم بيتظبط باختيارات محددة مش بالأكل شبه المعدوم."
+        },
+        {
+          en: "Record the intake for three days, weigh him, and hand over the diet order and the intake so the plan survives the shift change.",
+          ar: "سجّل المدخول تلات أيام، ووزّنه، وسلّم أمر الحمية والمدخول عشان الخطة تعدي تغيير الوردية."
+        },
+        {
+          en: "Ask about supplements, salt substitutes and herbal products he has been given, because salt substitutes are usually potassium.",
+          ar: "اسأل عن المكملات وبدائل الملح والأعشاب اللي اتناولها، لأن بدائل الملح غالبًا بوتاسيوم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Deciding the diet yourself from the lab results instead of getting it ordered.",
+          ar: "تقرر الحمية بنفسك من التحاليل بدل ما تتكتب."
+        },
+        {
+          en: "Serving the normal tray because the patient 'can choose what he eats'.",
+          ar: "تقدّم الصينية العادية لأن المريض \"يختار اللي بياكله\"."
+        },
+        {
+          en: "Telling him to stop all protein to protect his kidneys.",
+          ar: "تقوله يوقف البروتين كله عشان يحمي كلاها."
+        },
+        {
+          en: "Giving diet advice that contradicts the dietitian's plan, so he gets two versions and follows neither.",
+          ar: "تدي نصيحة تغذية بتناقض خطة الأخصائي، فيبقى عنده نسختين ومش ماشي على ولا واحدة."
+        },
+        {
+          en: "Missing the salt substitute on the bedside table, which is a potassium load.",
+          ar: "تفوّت بديل الملح على الترابيزة، وهو حمل بوتاسيوم."
+        }
+      ],
+      escalate: [
+        {
+          en: "A potassium of 5.8 with ECG changes, or above 6, needs immediate medical review and treatment.",
+          ar: "بوتاسيوم 5.8 مع تغير في رسم القلب، أو فوق 6، محتاج مراجعة طبية وعلاج فوري."
+        },
+        {
+          en: "A patient who has effectively stopped eating, or is losing weight week on week, needs the dietitian and the team the same day, whatever the diet order says.",
+          ar: "مريض فعليًا وقف الأكل، أو بينزل وزنه اسبوع ورا اسبوع، محتاج الأخصائي والفريق نفس اليوم، مهما كان أمر الحمية."
+        },
+        {
+          en: "A tray that does not match an ordered diet for an allergy, coeliac disease or a fluid restriction is a safety event and goes to the nurse in charge, not just back to the kitchen.",
+          ar: "صينية مش مطابقة لأمر حمية بسبب حساسية أو مرض سيلياك أو تقييد سوائل حدث سلامة ويروح لمسؤول الوردية، مش ترجع للمطبخ وخلاص."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Who owns the therapeutic diet, and what is the nurse's part?",
+          qAr: "مين صاحب الحمية العلاجية، وايه دور الممرضة؟",
+          a: "The treating team with the dietitian decides and writes it. The nurse makes sure the tray matches, the intake is recorded, and any conflict between the order and what the patient is doing reaches the people who can change it.",
+          aAr: "الفريق المعالج مع الأخصائي بيقرر ويكتب. الممرضة تتأكد إن الصينية مطابقة، والمدخول مسجل، وأي تعارض بين الأمر واللي المريض بيعمله يوصل للناس اللي تقدر تغيّره."
+        },
+        {
+          q: "Why is 'eat less protein' the wrong instinct in kidney disease?",
+          qAr: "ليه \"قلل البروتين\" غريزة غلط في مرض الكلى؟",
+          a: "Because the body still needs protein for muscle and repair, and over-restriction causes malnutrition without controlling potassium or phosphate. The plan is enough protein of the right kind, with specific food choices for the minerals, and it is set by the dietitian.",
+          aAr: "لأن الجسم لسه محتاج بروتين للعضل والإصلاح، والتقييد الزيادة بيعمل سوء تغذية بدون ما يتحكم في البوتاسيوم أو الفوسفات. الخطة بروتين كفاية من النوع الصح، مع اختيارات أكل محددة للمعادن، وبيحددها الأخصائي."
+        },
+        {
+          q: "What does the mismatch between the tray and the chart tell you?",
+          qAr: "عدم التطابق بين الصينية والملف بيقولك ايه؟",
+          a: "That no one has written a diet, so the kitchen is sending the default and the patient is improvising. Both the order and the tray have to be fixed, and the order comes first.",
+          aAr: "إن محدش كتب حمية، فالمطبخ بيبعت الافتراضي والمريض بيجتهد لوحده. لازم الأمر والصينية يتصلحوا، والأمر الأول."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-007",
@@ -1105,7 +1517,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "أحل إلى مثقف السكري"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 62-year-old woman with type 2 diabetes is admitted with an infected foot ulcer. She takes a rapid-acting insulin with meals and a long-acting insulin at night. Her glucose has been swinging between 4.2 and 18.9 over two days. She says she has been skipping breakfast because the trolley comes late, and she has been taking her morning insulin anyway so her sugar does not go high. Her lunch tray is often cold by the time it reaches her.",
+      patientAr: "سيدة 62 سنة عندها سكر نوع تاني اتقبلت بقرحة قدم ملتهبة. بتاخد أنسولين سريع مع الوجبات وأنسولين طويل بالليل. سكرها بيتأرجح بين 4.2 و18.9 على مدى يومين. بتقول بقت تفوّت الفطار لأن العربية بتتأخر، وبتاخد أنسولين الصبح برضه عشان سكرها ما يعلاش. صينية غداها غالبًا بتوصلها باردة.",
+      vitals: [
+        {
+          label: "Glucose range",
+          labelAr: "مدى السكر",
+          value: "4.2 to 18.9 mmol/L"
+        },
+        {
+          label: "HbA1c",
+          labelAr: "الهيموجلوبين السكري",
+          value: "9.1%"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "146/86 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "92/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.9 C"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "86 kg"
+        },
+        {
+          label: "Foot wound",
+          labelAr: "قرحة القدم",
+          value: "infected, red, draining"
+        },
+        {
+          label: "Insulin",
+          labelAr: "الأنسولين",
+          value: "rapid with meals, long-acting at night"
+        }
+      ],
+      reasoningEn: "Consistent carbohydrate means a similar amount of carbohydrate at similar times, with the rapid-acting insulin matched to it, so the glucose curve is steady instead of swinging. Her problem is not the diet sheet, it is the timing: insulin given and then no meal is a hypoglycaemia waiting to happen, and a missed meal followed by a high reading is what drives the 18.9 later. The nurse controls the part that matters most here - whether the food actually arrives and is eaten before the rapid insulin goes in - and reports the pattern instead of adjusting doses.",
+      reasoningAr: "الكربوهيدرات المنتظمة معناها كمية متشابهة في أوقات متشابهة، والأنسولين السريع بيتظبط عليها، فمنحنى السكر يبقى ثابت مش متأرجح. مشكلتها مش ورقة الحمية، هي التوقيت: أنسولين بيتعطى وبعدين مفيش وجبة = هبوط مستني يحصل، ووجبة فايتة بعدها قراية عالية هي اللي بتعمل 18.9 بعدين. الممرضة بتتحكم في أهم جزء هنا - هل الأكل وصل فعلًا واتاكل قبل الأنسولين السريع - وبتسلّم النمط بدل ما تعدّل الجرعات.",
+      steps: [
+        {
+          en: "Check her glucose before each meal and at bedtime, at the times her protocol sets, and write the number with the time so the pattern is visible.",
+          ar: "قيس سكرها قبل كل وجبة وعند النوم، في المواعيد اللي بروتوكولها بيحددها، واكتب الرقم مع الوقت عشان النمط يبان."
+        },
+        {
+          en: "Confirm the tray has arrived and that she is going to eat before the rapid-acting insulin is given, as your policy directs. If she is not eating, hold the dose and call the prescriber.",
+          ar: "اتأكد إن الصينية وصلت وإنها هتاكل قبل إعطاء الأنسولين السريع، زي ما سياستك بتوجه. لو مش هتاكل، وقّف الجرعة وكلّم الطبيب."
+        },
+        {
+          en: "Fix the system problem out loud: tell the ward about the late trolley and the cold trays, because her glucose control is being set by the meal round and not by her insulin.",
+          ar: "صلّح مشكلة النظام بصوت عالي: بلّغ القسم عن تأخر العربية والصواني الباردة، لأن ضبط سكرها بيتحدد بجولة الأكل مش بالأنسولين."
+        },
+        {
+          en: "Record what she actually eats, not what was sent: how much of the carbohydrate on the tray was eaten, because that is what the insulin is matched to.",
+          ar: "سجّل هي أكلت ايه فعلًا، مش اللي اتبعت: قد ايه من الكربوهيدرات في الصينية اتاكل، لأن ده اللي الأنسولين متظبط عليه."
+        },
+        {
+          en: "Treat a low reading with the fast-acting carbohydrate your protocol names, recheck after about 15 minutes, and repeat if it is still low, then give the longer-acting carbohydrate with the next meal.",
+          ar: "عالج القراية الواطية بالكربوهيدرات السريعة اللي بروتوكولك بيسميها، وأعد القياس بعد حوالي 15 دقيقة، وكرر لو لسه واطي، وبعدها ادي كربوهيدرات أطول مفعول مع الوجبة الجاية."
+        },
+        {
+          en: "Ask the dietitian to build a consistent-carbohydrate plan around the times she actually eats, with foods she has at home, and teach it with the ward's own meal times as the example.",
+          ar: "اطلب من الأخصائي خطة كربوهيدرات منتظمة على المواعيد اللي بتاكل فيها فعلًا، بأكل موجود عندها في البيت، وعلّمها بمثال مواعيد أكل القسم نفسها."
+        },
+        {
+          en: "Hand the whole pattern over: the readings, the meal times, the missed meals and the doses given, so the diabetes team adjusts from data instead of from one high reading.",
+          ar: "سلّم النمط كله: القراءات، ومواعيد الأكل، والوجبات الفايتة، والجرعات المعطاة، عشان فريق السكر يعدّل من بيانات مش من قراية عالية واحدة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving the rapid-acting insulin when the tray has not arrived, because it is the scheduled time.",
+          ar: "تدي الأنسولين السريع والصينية ما وصلتش، لأن الوقت اتأذّن."
+        },
+        {
+          en: "Treating a low reading with chocolate or a fatty snack, which slows the glucose rise.",
+          ar: "تعالج القراية الواطية بالشوكولاتة أو سناك دهني، وده بيبطأ طلوع السكر."
+        },
+        {
+          en: "Telling her a diabetic diet means no carbohydrate at all, so she skips meals.",
+          ar: "تقولها حمية السكر معناها مفيش كربوهيدرات خالص، فتفوّت وجبات."
+        },
+        {
+          en: "Changing her insulin dose because of one high reading.",
+          ar: "تغيّر جرعة الأنسولين بسبب قراية عالية واحدة."
+        },
+        {
+          en: "Documenting the dose given but not what she ate, so nobody can see why the glucose swung.",
+          ar: "تسجل الجرعة اللي اتعطت ومش اللي أكلته، فمحدش يقدر يشوف ليه السكر اتأرجح."
+        }
+      ],
+      escalate: [
+        {
+          en: "A glucose below 4 with confusion, sweating or a seizure needs immediate treatment and the doctor, and the next insulin dose is not given until it is resolved.",
+          ar: "سكر أقل من 4 مع تشوش أو عرق أو تشنج محتاج علاج فوري والطبيب، والجرعة الجاية ما تتعطاش لحد ما يتظبط."
+        },
+        {
+          en: "A high glucose with ketones, vomiting or deep breathing needs same-day medical review, because that is the start of a metabolic emergency.",
+          ar: "سكر عالي مع كيتونات أو ترجيع أو تنفس عميق محتاج مراجعة طبية في نفس اليوم، لأن ده بداية طارئ أيضي."
+        },
+        {
+          en: "The foot wound spreading, with a rising temperature or a new smell, needs the surgical or medical team now, because the infection is what is driving the glucose.",
+          ar: "القرحة بتتوسع مع حرارة بتزيد أو ريحة جديدة محتاجة فريق الجراحة أو الباطنة حالًا، لأن العدوى هي اللي بتحرك السكر."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does the meal timing matter as much as the insulin dose?",
+          qAr: "ليه توقيت الأكل مهم قد الجرعة؟",
+          a: "Because the rapid insulin is matched to a meal that has to actually happen. Insulin without food drops the glucose now, and food without insulin leaves it high later, which is how one day produces both 4.2 and 18.9.",
+          aAr: "لأن الأنسولين السريع متظبط على وجبة لازم تحصل فعلًا. أنسولين بدون أكل بينزّل السكر حالًا، وأكل بدون أنسولين بيسيبه عالي بعدين، وده اللي بيخلي اليوم الواحد يعمل 4.2 و18.9."
+        },
+        {
+          q: "What is consistent carbohydrate, in practice on this ward?",
+          qAr: "ايه الكربوهيدرات المنتظمة عمليًا في القسم ده؟",
+          a: "A similar amount at each meal at similar times, so the insulin has a predictable target. In practice that means protecting her meal times and recording what she actually ate, not handing her a printed sheet.",
+          aAr: "كمية متشابهة في كل وجبة وفي أوقات متشابهة، عشان الأنسولين يبقى له هدف متوقع. عمليًا ده معناه حماية مواعيد أكلها وتسجيل اللي أكلته فعلًا، مش تسليمها ورقة مطبوعة."
+        },
+        {
+          q: "Why report the pattern rather than fix the dose?",
+          qAr: "ليه تسلّم النمط بدل ما تصلح الجرعة؟",
+          a: "Because dose changes are a prescribing decision that needs the whole pattern, and a nurse-led change from one reading is how the next severe low happens. The pattern is the evidence the diabetes team needs.",
+          aAr: "لأن تغيير الجرعة قرار وصف محتاج النمط كله، وتغيير من ممرضة على قراية واحدة هو اللي بيعمل الهبوط الشديد اللي بعده. النمط هو الدليل اللي فريق السكر محتاجه."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-008",
