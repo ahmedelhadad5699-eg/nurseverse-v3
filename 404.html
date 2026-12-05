@@ -41,5 +41,23 @@ if ('serviceWorker' in navigator) {
   });
 }
 </script>
+
+<script>
+(function () {
+  var base = '/nurseverse-v3';
+  function fix(a) {
+    var href = a.getAttribute('href');
+    if (!href || href.charAt(0) !== '/' || href.indexOf(base + '/') === 0) return;
+    a.setAttribute('href', base + href);
+  }
+  function scan() {
+    var links = document.querySelectorAll('a[href^="/"]');
+    for (var i = 0; i < links.length; i += 1) fix(links[i]);
+  }
+  document.addEventListener('DOMContentLoaded', scan);
+  if (document.readyState !== 'loading') scan();
+  new MutationObserver(scan).observe(document.documentElement, { childList: true, subtree: true });
+})();
+</script>
 </body>
 </html>
