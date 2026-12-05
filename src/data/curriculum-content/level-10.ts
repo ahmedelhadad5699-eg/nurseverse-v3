@@ -4858,7 +4858,150 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "علّم علامات الخطر ومنها إيذاء النفس"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 30-year-old woman is on her second day after a normal vaginal birth. She had a small tear that was stitched. She says she feels dizzy when she stands and she has not passed urine since the morning. Her uterus feels soft and high and her pad is heavy with blood.",
+      patientAr: "ست 30 سنة في يومها التاني بعد ولادة طبيعية. كان عندها قطع صغير واتخيط. بتقول بتدوخ لما تقف وما تبولتش من الصبح. رحمها طري وعالي والفوط تقيلة بالدم.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "102/62 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "106/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.2 C"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "Fundus",
+          labelAr: "الرحم",
+          value: "soft, above the umbilicus"
+        },
+        {
+          label: "Lochia",
+          labelAr: "الإفرازات",
+          value: "heavy, red, clots"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "8.9 g/dL"
+        },
+        {
+          label: "Urine",
+          labelAr: "البول",
+          value: "none since morning"
+        },
+        {
+          label: "Perineum",
+          labelAr: "العجان",
+          value: "stitches intact, mild swelling"
+        }
+      ],
+      reasoningEn: "The four things checked after a birth are the uterus, the bleeding, the bladder and the observations, and here three of them are wrong together: the uterus is soft and high, the pad is heavy, and she has not passed urine, which is often what stops a uterus from contracting. A soft uterus with heavy bleeding is the beginning of a postpartum haemorrhage, and her pulse and her falling haemoglobin say she has already lost blood. Dizziness on standing in a woman who has bled is not a small complaint. The assessment after birth is done on a schedule for exactly this reason: the changes come quietly and the numbers move before she feels them.",
+      reasoningAr: "الأربع حاجات اللي بتتفحص بعد الولادة هي الرحم والنزيف والمثانة والعلامات، وهنا تلاتة منهم غلط مع بعض: الرحم طري وعالي، والفوط تقيلة، وما تبولتش، والمثانة غالبًا هي اللي بتمنع الرحم يقبض. رحم طري مع نزيف غزير = بداية نزف ما بعد الولادة، ونبضها وهيموجلوبينها النازل بيقولوا إنها فقدت دم أصلًا. الدوخة عند الوقوف في ست نزفت مش شكوى صغيرة. تقييم ما بعد الولادة بيتعمل بجدول للسبب ده بالظبط: التغيرات بتيجي هادية والأرقام بتتحرك قبل ما تحس.",
+      steps: [
+        {
+          en: "Report the soft high uterus, the heavy bleeding and the low urine output to the doctor at once, because this is the start of a postpartum haemorrhage.",
+          ar: "بلّغ الطبيب فورًا بالرحم الطري العالي والنزيف الغزير وقلة البول، لأن ده بداية نزف ما بعد الولادة."
+        },
+        {
+          en: "Massage the uterus as the protocol teaches and record what happens to its tone, and get help if it does not firm up.",
+          ar: "دلّك الرحم زي ما البروتوكول بيعلم وسجّل بيحصل ايه في قوامه، واطلب مساعدة لو ما اتشدش."
+        },
+        {
+          en: "Empty her bladder as the protocol says and record the output, because a full bladder keeps the uterus soft.",
+          ar: "فضّي مثانتها زي ما البروتوكول بيقول وسجّل الكمية، لأن المثانة المليانة بتخلي الرحم طري."
+        },
+        {
+          en: "Weigh or count the pads and keep them, and record the amount and the clots, because the amount is judged by what is measured.",
+          ar: "زِن أو عُد الفوط وخليها، وسجّل الكمية والتجلطات، لأن الكمية بتتحكم باللي بيتقاس."
+        },
+        {
+          en: "Take and record the observations at the interval the protocol sets, and report a rising pulse or a falling blood pressure at once.",
+          ar: "خد وسجّل العلامات في الفاصل اللي البروتوكول بيحدده، وبلّغ فورًا عن نبض بيزيد أو ضغط بينزل."
+        },
+        {
+          en: "Get the access and the bloods the protocol orders and record the times, because she may need fluids and blood.",
+          ar: "جيب الخط والتحاليل اللي البروتوكول بيطلبها وسجّل الأوقات، لأنها ممكن تحتاج سوائل ودم."
+        },
+        {
+          en: "Give the medicines the doctor orders for the bleeding exactly as prescribed and record the times, and report any delay.",
+          ar: "ادي الأدوية اللي الطبيب بيطلبها للنزيف زي ما موصوف بالظبط وسجّل الأوقات، وبلّغ عن أي تأخير."
+        },
+        {
+          en: "Check the perineum and the stitches, cover the pain relief and the hygiene, and record what was found and taught.",
+          ar: "افحص العجان والخيوط، وغطِّ تسكين الألم والنظافة، وسجّل اللي اتلقى واللي اتعلم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Writing the heavy pad down as normal lochia.",
+          ar: "تكتب الفوط التقيلة كإفرازات طبيعية."
+        },
+        {
+          en: "Waiting for the next round to report the soft uterus.",
+          ar: "تستنى الجولة الجاية عشان تبلغ عن الرحم الطري."
+        },
+        {
+          en: "Giving her a bedpan and not recording the amount.",
+          ar: "تديها قصرية وما تسجلش الكمية."
+        },
+        {
+          en: "Massaging the uterus and not checking whether it firmed up.",
+          ar: "تدلك الرحم وما تفحصش إذا كان اتشد."
+        },
+        {
+          en: "Telling her the dizziness is from the anaesthetic.",
+          ar: "تقولها الدوخة من التخدير."
+        }
+      ],
+      escalate: [
+        {
+          en: "Heavy bleeding with a uterus that stays soft, a rising pulse, a falling blood pressure or feeling faint needs immediate senior and theatre review.",
+          ar: "نزيف غزير مع رحم بيفضل طري، أو نبض بيزيد، أو ضغط بينزل، أو إحساس بدوخة، محتاج مراجعة senior وغرفة عمليات فورية."
+        },
+        {
+          en: "A temperature with a tender uterus or foul lochia needs review for infection.",
+          ar: "حرارة مع رحم مؤلم أو إفرازات بريحة محتاجة مراجعة لعدوى."
+        },
+        {
+          en: "A perineal wound that opens, bleeds or becomes very painful needs same-day review.",
+          ar: "جرح العجان بيتفتح أو ينزف أو بيوجع جدًا محتاج مراجعة نفس اليوم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Isn't heavy bleeding normal after birth?",
+          qAr: "النزيف الغزير مش طبيعي بعد الولادة؟",
+          a: "Some bleeding is normal, but a heavy pad with a soft uterus and dizziness is not. The uterus should be firm and low, and when it is soft it does not close off the bleeding, which is why it is being treated now.",
+          aAr: "فيه نزيف طبيعي، لكن فوطة تقيلة مع رحم طري ودوخة مش طبيعي. الرحم المفروض يكون مشدود وواطي، ولما يكون طري مش بيقفل النزيف، وعشان كده بيتعالج دلوقتي."
+        },
+        {
+          q: "Why does my bladder matter?",
+          qAr: "مثانتي بتفرق ليه؟",
+          a: "Because a full bladder sits in front of the uterus and stops it contracting, and a uterus that cannot contract keeps bleeding. Emptying it is one of the first things done for bleeding after birth.",
+          aAr: "لأن المثانة المليانة بتقعد قدام الرحم وبتمنعه يقبض، والرحم اللي مش قادر يقبض بيفضل ينزف. تفضيتها واحدة من أول حاجات بتتعمل للنزيف بعد الولادة."
+        },
+        {
+          q: "Why are you weighing the pads?",
+          qAr: "ليه بتوزنوا الفوط؟",
+          a: "Because the amount of blood lost is measured rather than guessed, and the measurement is what tells the team whether the bleeding is settling or getting worse. It is one of the most useful numbers after a birth.",
+          aAr: "لأن كمية الدم المفقود بتتقاس مش بتتخمن، والقياس هو اللي بيقول الفريق النزيف بيهدى ولا بيوحّش. هو واحد من أنفع الأرقام بعد الولادة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-022",
@@ -4958,7 +5101,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "استفسر لاحقاً وراقب فقر الدم"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 28-year-old woman has just delivered her second baby and the placenta has come out. Ten minutes later she is bleeding heavily and the blood is running onto the bed. She says she feels wet and faint. Her uterus feels soft and large on the abdomen.",
+      patientAr: "ست 28 سنة ولدت بيبيها التاني لسه والمشيمة نزلت. بعد عشر دقايق بتنزف بغزارة والدم بيجري على السرير. بتقول حاسة إنها مبلولة وإنها هتدوخ. رحمها طري وكبير على البطن.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "88/54 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "124/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.9 C"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Fundus",
+          labelAr: "الرحم",
+          value: "soft, boggy, above umbilicus"
+        },
+        {
+          label: "Blood loss",
+          labelAr: "فقد الدم",
+          value: "estimated 900 mL and ongoing"
+        },
+        {
+          label: "Consciousness",
+          labelAr: "الوعي",
+          value: "anxious, feeling faint"
+        }
+      ],
+      reasoningEn: "This is a postpartum haemorrhage with a soft uterus, which is the commonest cause, and it is an emergency where minutes change the outcome. The actions are in a fixed order and they happen at the same time as the doctor is called: massage the uterus, empty the bladder, give the medicines that make the uterus contract, get the access and the fluids running, and monitor her. The blood loss is estimated and recorded because the estimate drives the fluids and the decision about blood. Saying she feels wet and faint with a pulse of 124 and a blood pressure of 88 is a patient telling you she is in trouble, and that is acted on, not noted.",
+      reasoningAr: "ده نزف ما بعد الولادة برحم طري، وهو أشهر سبب، وطوارئ الدقايق بتغير نتيجتها. الأفعال بترتيب ثابت وبتتعمل في نفس وقت نداء الطبيب: تدليك الرحم، وتفضية المثانة، والأدوية اللي بتخلي الرحم يقبض، والخط والسوائل شغالين، ومراقبتها. فقد الدم بيتقدر ويتسجل لأن التقدير هو اللي بيقود السوائل وقرار الدم. قولها إنها مبلولة وهتدوخ مع نبض 124 وضغط 88 هي مريضة بتقولك إنها في خطر، وده بيتصرف عليه مش بيتسجل.",
+      steps: [
+        {
+          en: "Call for help and the doctor at once, say postpartum haemorrhage, and record the time it started, because the clock matters.",
+          ar: "نادي مساعدة والطبيب فورًا، وقول نزف ما بعد الولادة، وسجّل وقت بدايته، لأن الساعة بتفرق."
+        },
+        {
+          en: "Massage the uterus as the protocol teaches until it firms up, and record the tone each time, because a firm uterus is the aim.",
+          ar: "دلّك الرحم زي ما البروتوكول بيعلم لحد ما يتشد، وسجّل قوامه كل مرة، لأن الرحم المشدود هو الهدف."
+        },
+        {
+          en: "Empty the bladder as the protocol says and record it, because a full bladder keeps the uterus from contracting.",
+          ar: "فضّي المثانة زي ما البروتوكول بيقول وسجّلها، لأن المثانة المليانة بتمنع الرحم يقبض."
+        },
+        {
+          en: "Get the large bore access and start the fluids the doctor orders, and take the bloods including the crossmatch, recording the times.",
+          ar: "جيب الخط الكبير وابدأ السوائل اللي الطبيب بيطلبها، وخد التحاليل بما فيها المطابقة، وسجّل الأوقات."
+        },
+        {
+          en: "Give the medicines that contract the uterus exactly as the doctor orders them, with the route and the time, and report any delay at once.",
+          ar: "ادي الأدوية اللي بتقبض الرحم زي ما الطبيب بيطلبها بالظبط، بالطريق والوقت، وبلّغ عن أي تأخير فورًا."
+        },
+        {
+          en: "Estimate and record the blood loss as the protocol says, with the pads and the clots, and keep them for the team to see.",
+          ar: "قدّر وسجّل فقد الدم زي ما البروتوكول بيقول، بالفوط والتجلطات، وخليهم الفريق يشوفهم."
+        },
+        {
+          en: "Monitor and record the observations, the consciousness and the urine output at the interval the protocol sets, and report a falling blood pressure at once.",
+          ar: "راقب وسجّل العلامات والوعي وكمية البول في الفاصل اللي البروتوكول بيحدده، وبلّغ فورًا عن ضغط بينزل."
+        },
+        {
+          en: "Keep her warm and calm, explain what is happening in short sentences, and record what was done and what was explained.",
+          ar: "خليها دافية وهادية، واشرح بيحصل ايه بجمل قصيرة، وسجّل اللي اتعمل واللي اتشرح."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Waiting to see whether the bleeding slows down.",
+          ar: "تستنى تشوف النزيف بيهدى ولا لأ."
+        },
+        {
+          en: "Massaging the uterus once and moving on.",
+          ar: "تدلك الرحم مرة وتكمل."
+        },
+        {
+          en: "Giving fluids through a small cannula because it is what is available.",
+          ar: "تدي سوائل من كانيولا صغيرة لأنها المتاحة."
+        },
+        {
+          en: "Estimating the blood loss from how the bed looks.",
+          ar: "تقدر فقد الدم من شكل السرير."
+        },
+        {
+          en: "Leaving her alone to fetch the doctor.",
+          ar: "تسيها لوحدها عشان تجيب الطبيب."
+        }
+      ],
+      escalate: [
+        {
+          en: "Bleeding that continues after the medicines and the massage, or a uterus that will not firm up, needs immediate senior and theatre review.",
+          ar: "نزيف بيكمل بعد الأدوية والتدليك، أو رحم مش بيتشد، محتاج مراجعة senior وغرفة عمليات فورية."
+        },
+        {
+          en: "A falling blood pressure, a rising pulse, confusion or loss of consciousness needs the emergency call at once.",
+          ar: "ضغط بينزل، أو نبض بيزيد، أو تخبط، أو فقدان وعي، محتاج نداء الطوارئ فورًا."
+        },
+        {
+          en: "Bleeding with a uterus that is firm needs review for another cause such as a tear, and it is reported the same way.",
+          ar: "نزيف مع رحم مشدود محتاج مراجعة لسبب تاني زي قطع، وبيتبلغ بنفس الطريقة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why massage the uterus?",
+          qAr: "ليه بتدلكوا الرحم؟",
+          a: "Because the uterus is a muscle, and a muscle that is contracted squeezes the bleeding vessels closed. When it goes soft the vessels stay open and the bleeding continues, so massaging it and giving the medicines that contract it is the treatment.",
+          aAr: "لأن الرحم عضلة، والعضلة اللي مقبوضة بتضغط الأوعية اللي بتنزف وتقفلها. لما يبقى طري الأوعية بتفضل مفتوحة والنزيف بيكمل، فتدليكه وإعطاء الأدوية اللي بتقبضه هو العلاج."
+        },
+        {
+          q: "Am I going to be alright?",
+          qAr: "هكون كويسة؟",
+          a: "The team is with you and the treatment has started: the uterus is being massaged, the medicines and the fluids are going in, and your blood pressure and pulse are being watched closely. Everything now is to stop the bleeding and keep you stable.",
+          aAr: "الفريق معاك والعلاج بدأ: الرحم بيتدلك، والأدوية والسوائل بتدخل، وضغطك ونبضك بيتراقبوا قريب. كل اللي بيتعمل دلوقتي عشان يوقف النزيف ويخليك مستقرة."
+        },
+        {
+          q: "Why do you need to know how much blood?",
+          qAr: "ليه محتاجين يعرفوا كمية الدم؟",
+          a: "Because the amount decides how much fluid and whether blood is needed, and it is measured so the decision is based on a number rather than an impression. The count is also how the team knows whether the bleeding is stopping.",
+          aAr: "لأن الكمية بتقرر قد ايه سوائل وهل محتاجة دم، وبتتقاس عشان القرار يبقى على رقم مش انطباع. العد كمان هو طريقة الفريق يعرف هل النزيف بيقف."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-023",
