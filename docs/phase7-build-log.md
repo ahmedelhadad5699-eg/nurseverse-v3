@@ -245,3 +245,35 @@ report's reasoning count was never inflated by it (it counts only choice entries
 pins `handled` to a single handover.
 
 Tests: 791 passing / 79 suites. tsc clean.
+
+## 7F — Competency Passport (done)
+
+`src/engine/passport.ts` + 8 tests (`src/engine/passport.test.ts`) and
+`src/screens/PassportScreen.tsx`, reachable from More → Competency passport.
+
+- **One record, built from evidence.** The passport is assembled from the same recorded evidence the
+  curriculum engine scores — nothing is entered by hand and no screen can set a state. Each
+  competency carries state, score, confidence, evidence count, trend, last activity and the evidence
+  rows behind it (date, source, source id, score, weight).
+- **Weak activities are named.** `weakActivities` groups the evidence by source and activity and
+  returns the ones dragging a competency down, so "Patient assessment is developing" is followed by
+  the actual activity that produced it.
+- **Next actions are specific.** `gapSummary` produces the reason per competency from the real gap:
+  "from 1 simulation result; 2 more recorded results; evidence from 1 more kind of activity; a score
+  of at least 70% (now 38%)". The earlier build printed "(unknown)" where the reason text was
+  missing — fixed, and a test now pins the reason string for a single-result competency.
+- **The claim is bounded.** The passport states the requirement it is judged against and carries a
+  fixed disclaimer: "Platform-issued record from NurseVerse. It is not a nursing licence and has not
+  been reviewed by an external regulator." No accreditation, licensure or registry language appears
+  anywhere on it, and the overview opens with the honest verdict ("Not clinically competent: none of
+  the 5 competencies with evidence meets the configured requirement yet") rather than a pass.
+
+Verified live (deploy b23aa44): throwaway account, one activity (a 6-minute ward shift at 38%), then
+More → Competency passport. Overview read "Not clinically competent: none of the 5 competencies with
+evidence meets the configured requirement yet. 5 still developing", listed the requirement, each
+competency's next action, and the disclaimer. Expanding Patient assessment showed the evidence trail
+"2026-12-05 · simulation · ward-v2-five-beds · 38% · weight 1.2" and "Open the adaptive plan".
+Screenshots: cloud-browser-20261205-103207.png, cloud-browser-20261205-103210.png. Account deleted,
+auth.users verified 0 (0 e2e rows) in the same run.
+
+Tests: 799 passing / 80 suites. tsc clean.
