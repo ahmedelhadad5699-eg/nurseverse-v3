@@ -2999,7 +2999,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "الأخطاء والغلوتين الخفي تسبب الانتكاس"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 30-year-old woman comes to the clinic with six months of bloating, loose pale stools and tiredness. She has lost five kilograms without trying. Her blood count shows low iron, and she has an itchy blistering rash on both elbows. She has already cut out bread and pasta herself and says she feels a bit better.",
+      patientAr: "ست 30 سنة جاية العيادة بست شهور انتفاخ وبراز لين فاتح وتعب. نزلت خمس كيلو بدون ما تحاول. تحليل دمها بيبين حديد واطي، وعندها طفح حاكك فيه فقاعات على كوعيها. هي أصلًا قطعت العيش والمكرونة بنفسها وبتقول حاسة بتحسن شوية.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "108/66 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "52 kg"
+        },
+        {
+          label: "Weight six months ago",
+          labelAr: "الوزن من ست شهور",
+          value: "57 kg"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "10.2 g/dL"
+        },
+        {
+          label: "Ferritin",
+          labelAr: "الفيريتين",
+          value: "6 ug/L"
+        },
+        {
+          label: "Folate",
+          labelAr: "الفوليك",
+          value: "low"
+        },
+        {
+          label: "Albumin",
+          labelAr: "الألبومين",
+          value: "34 g/L"
+        },
+        {
+          label: "Stools",
+          labelAr: "البراز",
+          value: "loose, pale, offensive"
+        }
+      ],
+      reasoningEn: "Loose pale stools, weight loss, low iron and a blistering itchy rash on both elbows together point at coeliac disease, and the rash is the part that makes it visible on the outside. The important thing she has already done is stop eating gluten, and that is exactly what makes the tests unreliable: the antibody and the biopsy both need her to be eating gluten, so she is told to go back on it before the tests rather than after. The treatment is a strict lifelong gluten-free diet, and it is not only about the gut - the low iron, the folate, the bones and the skin all improve when the diet is right, and the dietitian is part of the treatment rather than an optional extra.",
+      reasoningAr: "براز لين فاتح ونزول وزن وحديد واطي وطفح فقاعي حاكك على الكوعين = داء زلاقي، والطفح هو الجزء اللي بيخليه باين من بره. المهم إنها عملت حاجة بنفسها: قطعت الجلوتين، وده بالظبط اللي بيخلي التحاليل غير موثوقة: الأجسام المضادة والخزعة الاتنين محتاجين إنها تكون بتاكل جلوتين، فبتتقال ترجع الجلوتين قبل التحاليل مش بعدها. العلاج نظام خالي من الجلوتين صارم مدى الحياة، ومش عن الأمعاء بس - الحديد والفوليك والعضم والجلد كلهم بيتحسنوا لما النظام يبقى صح، وأخصائي التغذية جزء من العلاج مش كمالة.",
+      steps: [
+        {
+          en: "Report the weight loss, the low iron, the folate and the rash to the team, and ask for the tests the protocol names, including the antibody test with the total antibody level and the referral for the biopsy.",
+          ar: "بلّغ الفريق بنزول الوزن والحديد والفوليك والطفح، واطلب التحاليل اللي البروتوكول بيسميها، بما فيها الأجسام المضادة مع مستوى الأجسام الكلي والإحالة للخزعة."
+        },
+        {
+          en: "Explain clearly that she has to be eating gluten for the tests to be valid, and what that means in practice for the next weeks, because this is the step people refuse.",
+          ar: "اشرح بوضوح إنها لازم تكون بتاكل جلوتين عشان التحاليل تبقى صحيحة، وإن ده معناه ايه عمليًا في الأسابيع الجاية، لأن دي الخطوة اللي الناس بترفضها."
+        },
+        {
+          en: "Check the other deficiencies the protocol asks about, including B12, vitamin D, calcium and the bone assessment, and report them, because they are part of the disease and not separate.",
+          ar: "اتشيك على النواقص التانية اللي البروتوكول بيسأل عنها، بما فيها B12 وفيتامين د والكالسيوم وتقييم العضم، وبلّغ بيهم، لأنهم جزء من المرض مش حاجات منفصلة."
+        },
+        {
+          en: "Refer her to the dietitian and explain why: gluten hides in sauces, soups, medicines and drinks, and a list from the internet is not the same as a plan.",
+          ar: "حوّلها لأخصائي التغذية واشرح ليه: الجلوتين مستخبي في الصوصات والشوربة والأدوية والمشروبات، ولستة من الإنترنت مش زي خطة."
+        },
+        {
+          en: "Teach the practical parts: reading labels, avoiding cross-contamination in the kitchen and the toaster, and asking in restaurants, because a tiny amount keeps the gut inflamed.",
+          ar: "علّمها الجزء العملي: قراية الملصقات، وتجنب التلوث في المطبخ والمحمصة، والسؤال في المطاعم، لأن كمية صغيرة بتخلي الأمعاء ملتهبة."
+        },
+        {
+          en: "Cover the rash: it improves with the diet, the itch is treated as the protocol says, and she should not be told it is an allergy to something else.",
+          ar: "غطِّ الطفح: بيتحسن بالنظام، والحكة بتتعالج زي ما البروتوكول بيقول، وما ينفعش يتقالها إنه حساسية لحاجة تانية."
+        },
+        {
+          en: "Explain the follow-up: the repeat bloods and the review at the interval the protocol sets, and that the diet is lifelong even when she feels completely well.",
+          ar: "اشرح المتابعة: تكرار التحاليل والمراجعة في الفاصل اللي البروتوكول بيحدده، وإن النظام مدى الحياة حتى لو حسّت إنها كويسة تمامًا."
+        },
+        {
+          en: "Ask about her life around food - eating out, family meals, work - and record what she is worried about, because the diet fails on the practical parts, not on the knowledge.",
+          ar: "اسأل عن حياتها حوالين الأكل - الخروج والأكل العائلي والشغل - وسجّل هي قلقانة من ايه، لأن النظام بيفشل في الجزء العملي مش في المعرفة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her to stay off gluten so she feels better before the tests.",
+          ar: "تقولها تفضل بعيدة عن الجلوتين عشان تحس أحسن قبل التحاليل."
+        },
+        {
+          en: "Diagnosing on symptoms alone and skipping the tests.",
+          ar: "تشخص بالأعراض لوحدها وتفوّت التحاليل."
+        },
+        {
+          en: "Giving her a printed list of forbidden foods and no dietitian.",
+          ar: "تديها لستة أكل ممنوع مطبوعة وبدون أخصائي تغذية."
+        },
+        {
+          en: "Treating the rash as eczema and not linking it to the gut.",
+          ar: "تعالج الطفح كأكزيما وما تربطوش بالأمعاء."
+        },
+        {
+          en: "Telling her she can relax the diet once she feels well.",
+          ar: "تقولها تقدر تخفف النظام لما تحس إنها كويسة."
+        }
+      ],
+      escalate: [
+        {
+          en: "Severe diarrhoea with dizziness, a falling urine output or weight loss that keeps going needs urgent review for dehydration and malnutrition.",
+          ar: "إسهال شديد مع دوخة، أو بول بينزل، أو نزول وزن مستمر، محتاج مراجعة عاجلة لجفاف وسوء تغذية."
+        },
+        {
+          en: "Black stools or vomiting blood needs emergency assessment, because ulcers and bleeding can occur and are not always explained by the coeliac disease alone.",
+          ar: "براز أسود أو ترجيع دم محتاج تقييم طوارئ، لأن القرح والنزيف ممكن يحصلوا ومش دايمًا بيفسروا بالزلاقي لوحده."
+        },
+        {
+          en: "A rash that becomes widespread with blistering and severe pain needs same-day dermatology review.",
+          ar: "طفح بقى منتشر بفقاعات وألم شديد محتاج مراجعة جلدية نفس اليوم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does she have to go back on gluten for the tests?",
+          qAr: "ليه لازم ترجع الجلوتين للتحاليل؟",
+          a: "Because both the antibody and the biopsy look for the reaction to gluten, and when the gluten is removed the reaction settles and the tests come back normal. Testing her now would give false reassurance and lose the diagnosis.",
+          aAr: "لأن الأجسام المضادة والخزعة الاتنين بيدوروا على رد الفعل للجلوتين، ولما الجلوتين يتشال رد الفعل بيهدى والتحاليل تطلع طبيعية. تحليلها دلوقتي هيدي طمأنة غلط ويضيع التشخيص."
+        },
+        {
+          q: "Why is the diet lifelong when she feels well?",
+          qAr: "ليه النظام مدى الحياة وهي حاسة إنها كويسة؟",
+          a: "Because the gut heals when the gluten is out, and the healing is what she is feeling - it does not mean the disease has gone. Gluten back in brings the inflammation back, along with the anaemia, the bone loss and the risk that comes with untreated disease.",
+          aAr: "لأن الأمعاء بتلتم لما الجلوتين يخرج، والالتئام هو اللي هي حاسة بيه - مش معناه إن المرض راح. رجوع الجلوتين بيرجع الالتهاب مع الأنيميا وخسارة العضم والخطر اللي بييجي مع المرض غير المعالج."
+        },
+        {
+          q: "Why is the dietitian not optional?",
+          qAr: "ليه أخصائي التغذية مش كمالة؟",
+          a: "Because gluten is not only in bread: it is in sauces, soups, sausages, drinks and some medicines, and cross-contamination in a shared kitchen is enough to keep the gut inflamed. The plan is built around what she actually eats, and that is a conversation, not a leaflet.",
+          aAr: "لأن الجلوتين مش في العيش بس: هو في الصوصات والشوربة والسجق والمشروبات وبعض الأدوية، والتلوث في مطبخ مشترك كفاية يخلي الأمعاء ملتهبة. الخطة بتتبني على اللي هي بتاكله فعلًا، وده كلام مش ورقة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-014",
@@ -3099,7 +3242,160 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "تجنب الكحول والمهدئات وأبلغ عن النزف والتشوش"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 58-year-old man with liver cirrhosis from alcohol comes in with a swollen abdomen that has got worse over three weeks. He is breathless when he lies flat, his ankles are swollen, and he is yellow. He has stopped drinking for two months. He takes a diuretic and asks whether he should stop eating protein because a friend told him it is bad for the liver.",
+      patientAr: "راجل 58 سنة عنده تليف كبدي من الكحول جاي ببطن منتفخ وحش من تلات أسابيع. بيتنهج لما ينام مستوي، وكواحله متورمة، ومصفر. بطل يشرب من شهرين. بياخد مدر ويسأل هل يوقف البروتين لأن صاحبه قاله وحش للكبد.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "106/62 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "92% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "86 kg"
+        },
+        {
+          label: "Weight three weeks ago",
+          labelAr: "الوزن من تلات أسابيع",
+          value: "78 kg"
+        },
+        {
+          label: "Abdominal girth",
+          labelAr: "محيط البطن",
+          value: "104 cm"
+        },
+        {
+          label: "Albumin",
+          labelAr: "الألبومين",
+          value: "26 g/L"
+        },
+        {
+          label: "INR",
+          labelAr: "زمن البروثرومبين",
+          value: "1.8"
+        },
+        {
+          label: "Platelets",
+          labelAr: "الصفائح",
+          value: "78 x10^9/L"
+        },
+        {
+          label: "Sodium",
+          labelAr: "الصوديوم",
+          value: "129 mmol/L"
+        }
+      ],
+      reasoningEn: "A man with cirrhosis and a weight gain of eight kilograms in three weeks has ascites, and the breathlessness lying flat means the fluid is pushing on his diaphragm. The treatment is a measured one: a daily weight and an abdominal girth, a salt restriction, and the diuretics the team prescribes, with the kidney function and the sodium watched because the diuretics can overshoot. The low sodium and the low platelets are the signs of how advanced the liver disease is, and they change what is safe to give him - no anti-inflammatories, careful sedation, and no assumption that a normal dose is a safe dose. His protein question needs a firm answer: he must not restrict protein, because he is already losing muscle, and the harm of restriction is worse than the myth.",
+      reasoningAr: "راجل عنده تليف كبدي وزاد تمان كيلو في تلات أسابيع عنده استسقاء، والنهجان بالرقاد معناه السائل بيضغط على الحجاب الحاجز. العلاج مقاس: وزن يومي ومحيط بطن، وتقييد ملح، والمدرات اللي الفريق بيكتبها، مع مراقبة وظيفة الكلية والصوديوم لأن المدرات ممكن تزوّد. الصوديوم الواطي والصفائح الواطية علامات على تقدم المرض الكبدي، وبيغيروا اللي آمن يديه - مفيش مضادات التهاب، وحذر في المهدئات، ومفيش افتراض إن الجرعة العادية آمنة. سؤاله عن البروتين محتاج جواب حاسم: ممنوع يقيّد البروتين، لأنه أصلًا بيفقد عضل، وضرر التقييد أوحش من الخرافة.",
+      steps: [
+        {
+          en: "Record the daily weight, the abdominal girth at the same point, the urine output and the observations, and report a weight gain or a falling urine output.",
+          ar: "سجّل الوزن اليومي ومحيط البطن في نفس النقطة والبول والعلامات، وبلّغ عن زيادة وزن أو بول بينزل."
+        },
+        {
+          en: "Report the sodium, the albumin, the INR and the platelets with the observations, because they decide what can be given and how fast the fluid can be taken off.",
+          ar: "بلّغ بالصوديوم والألبومين والـ INR والصفائح مع العلامات، لأنهم بيقرروا ايه ينفع يتدي وبأي سرعة السوائل تتشال."
+        },
+        {
+          en: "Give the diuretics and the salt restriction as the protocol orders, and explain the salt part in food terms, because salt is in bread, cheese and tinned food and not only in the salt cellar.",
+          ar: "ادي المدرات وتقييد الملح زي ما البروتوكول بيطلب، واشرح جزء الملح بأكل حقيقي، لأن الملح في العيش والجبن والمعلبات مش في الملاحة بس."
+        },
+        {
+          en: "Answer the protein question clearly: he needs enough protein and calories, and restriction is not treatment, so keep the protein and get the dietitian involved.",
+          ar: "جاوب على سؤال البروتين بوضوح: محتاج بروتين وسعرات كفاية، والتقييد مش علاج، فخلي البروتين وضم أخصائي التغذية."
+        },
+        {
+          en: "Check for the signs of infection in the fluid: a fever, abdominal pain, a general worsening, or confusion, because an infection in ascites is a common and serious complication.",
+          ar: "اتشيك على علامات عدوى السائل: حرارة، أو ألم بطن، أو تدهور عام، أو تشوش، لأن العدوى في الاستسقاء مضاعفة شائعة وخطيرة."
+        },
+        {
+          en: "Monitor the conscious level and report confusion, drowsiness or a flapping tremor, because these are the signs of the brain being affected by the failing liver.",
+          ar: "راقب مستوى الوعي وبلّغ عن تشوش أو نعاس أو رجفة رفرفة، لأن دي علامات إن المخ بيتأثر بالكبد الفاشلة."
+        },
+        {
+          en: "Prepare him for the tap the protocol orders if it comes, and record the fluid taken off, the sample sent and the observations after it.",
+          ar: "حضّره للسحب اللي البروتوكول بيطلبه لو جه، وسجّل السائل اللي اتشال والعينة اللي اتبعتت والعلامات بعده."
+        },
+        {
+          en: "Ask about alcohol honestly and record what he says, and connect him to the support the service has, because stopping is the only thing that changes the course.",
+          ar: "اسأل عن الكحول بصراحة وسجّل اللي بيقوله، ووصّله للدعم اللي الخدمة بتوفره، لأن الوقف هو الحاجة الوحيدة اللي بتغير المسار."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Restricting his protein because of the myth.",
+          ar: "تقيّد بروتينه بسبب الخرافة."
+        },
+        {
+          en: "Giving an anti-inflammatory for his back or joint pain.",
+          ar: "تدي مضاد التهاب لضهره أو مفاصله."
+        },
+        {
+          en: "Recording the weight weekly and not daily.",
+          ar: "تسجّل الوزن أسبوعيًا مش يوميًا."
+        },
+        {
+          en: "Ignoring a new confusion as tiredness.",
+          ar: "تتجاهل تشوش جديد كإرهاق."
+        },
+        {
+          en: "Giving a sedative for sleep without checking the order.",
+          ar: "تدي مهدئ للنوم بدون مراجعة الأمر."
+        }
+      ],
+      escalate: [
+        {
+          en: "A fever with abdominal pain, or a general deterioration with confusion, needs urgent review for an infection in the fluid, which is treated and can be prevented at the next tap.",
+          ar: "حرارة مع ألم بطن، أو تدهور عام مع تشوش، محتاج مراجعة عاجلة لعدوى في السائل، وبتتعالج وينفع تتجنب في السحب الجاي."
+        },
+        {
+          en: "Confusion, drowsiness, a flapping tremor or a change in personality needs urgent review for the brain being affected by the liver.",
+          ar: "تشوش، أو نعاس، أو رجفة رفرفة، أو تغير في الشخصية، محتاج مراجعة عاجلة لتأثر المخ بالكبد."
+        },
+        {
+          en: "Vomiting blood or black stools needs emergency assessment, because the pressure in the liver's veins makes bleeding likely.",
+          ar: "ترجيع دم أو براز أسود محتاج تقييم طوارئ، لأن الضغط في أوردة الكبد بيخلي النزيف أرجح."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is protein not the enemy?",
+          qAr: "ليه البروتين مش العدو؟",
+          a: "Because he is already losing muscle to the disease, and muscle is what he needs to fight infection and to stay mobile. Restricting protein makes the weakness and the brain symptoms worse, and it is not what treats the liver.",
+          aAr: "لأنه أصلًا بيفقد عضل من المرض، والعضل هو اللي محتاجه يقاوم العدوى ويفضل متحرك. تقييد البروتين بيوحّش الضعف وأعراض المخ، ومش هو اللي بيعالج الكبد."
+        },
+        {
+          q: "Why weigh him daily instead of watching the swelling?",
+          qAr: "ليه نزنه كل يوم بدل ما نراقب التورم؟",
+          a: "Because the weight is the fluid made into a number, and it shows the diuretics are working or overshooting before the swelling visibly changes. The abdominal girth at the same point does the same job for the fluid inside.",
+          aAr: "لأن الوزن هو السوائل محولة لرقم، وبيوضح المدرات بتشتغل ولا زوّدت قبل ما التورم يتغير بالعين. محيط البطن في نفس النقطة بيعمل نفس الشغل للسوائل اللي جوه."
+        },
+        {
+          q: "Why does a normal dose of a normal medicine worry you here?",
+          qAr: "ليه الجرعة العادية من دوا عادي بتقلقك هنا؟",
+          a: "Because the liver is what processes most medicines and this one is failing, so a dose that is right for someone else can build up and harm him. That is why every new medicine is checked with the team rather than given by habit.",
+          aAr: "لأن الكبد هو اللي بيعالج معظم الأدوية وهو فاشل، فجرعة صح لحد تاني ممكن تتراكم وتأذيه. عشان كده كل دوا جديد بيتراجع مع الفريق مش بيتدي بالعادة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-015",
@@ -3199,7 +3495,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "علّم العلامات المبكرة والالتزام باللاكتولوز"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 62-year-old man with cirrhosis is brought in by his daughter because he has been confused since yesterday. He is sleepy, does not know the day, and his hands flap when he holds them out. He has been constipated for four days and had a chest infection last week. He is on lactulose but has been taking less of it because it gave him diarrhoea.",
+      patientAr: "راجل 62 سنة عنده تليف كبدي جابته بنته لأنه متلخبط من امبارح. نعسان، ومش عارف اليوم، وإيديه بترفرف لما يمدها. عنده إمساك من أربع أيام وكان عنده عدوى صدر الأسبوع اللي فات. هو على لاكتولوز بس بياخد أقل لأنه عمله إسهال.",
+      vitals: [
+        {
+          label: "GCS",
+          labelAr: "مقياس الوعي",
+          value: "13 (E3 V4 M6)"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "118/70 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "92/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.8 C"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "94% on air"
+        },
+        {
+          label: "Ammonia",
+          labelAr: "الأمونيا",
+          value: "raised"
+        },
+        {
+          label: "Sodium",
+          labelAr: "الصوديوم",
+          value: "131 mmol/L"
+        },
+        {
+          label: "Stools",
+          labelAr: "البراز",
+          value: "none for 4 days"
+        },
+        {
+          label: "Asterixis",
+          labelAr: "رجفة الرفرفة",
+          value: "present"
+        }
+      ],
+      reasoningEn: "Confusion, drowsiness and a flapping tremor in a man with cirrhosis is the brain being affected by the liver, and the job is to find what tipped him rather than only to treat the number. The two likely triggers are in the story: four days without a stool, which lets the waste products build up, and a chest infection last week, which does the same. The lactulose he reduced is the treatment, and it is titrated to soft stools rather than to a fixed dose, which is why the stool chart is the thing that guides it. Sedatives are the trap here: a sleeping tablet for a confused patient makes the confusion worse and hides the trend.",
+      reasoningAr: "تشوش ونعاس ورجفة رفرفة في راجل عنده تليف كبدي = المخ بيتأثر بالكبد، والشغل هو تلقى اللي قلبه مش بس تعالج الرقم. المحفزين الأرجح في الحكاية: أربع أيام بدون براز، وده بيخلي الفضلات تتراكم، وعدوى صدر الأسبوع اللي فات، وبتعمل نفس الحاجة. اللاكتولوز اللي قلله هو العلاج، وبيتظبط على براز لين مش على جرعة ثابتة، وعشان كده جدول البراز هو اللي بيوجهه. المهدئات هي الفخ هنا: قرص نوم لمريض متلخبط بيوحّش التشوش ويخفي الاتجاه.",
+      steps: [
+        {
+          en: "Report the confusion, the flapping tremor, the constipation and last week's infection to the doctor together, because the trigger is what the treatment is aimed at.",
+          ar: "بلّغ الطبيب بالتشوش والرجفة والإمساك وعدوى الأسبوع اللي فات مع بعض، لأن المحفز هو اللي العلاج بيستهدفه."
+        },
+        {
+          en: "Start a stool chart, give the lactulose as prescribed, and titrate with the team to the number of soft stools the protocol names rather than to a fixed dose.",
+          ar: "ابدأ جدول براز، وادي اللاكتولوز زي ما هو مكتوب، وظبطه مع الفريق على عدد مرات البراز اللين اللي البروتوكول بيسميها مش على جرعة ثابتة."
+        },
+        {
+          en: "Look for and report the other triggers the protocol lists: bleeding, infection, dehydration, a low potassium, a new sedative, or too much fluid taken off.",
+          ar: "دوّر على وبلّغ بالمحفزات التانية اللي البروكولول بيسردها: نزيف، أو عدوى، أو جفاف، أو بوتاسيوم واطي، أو مهدئ جديد، أو سائل اتشال أكتر من اللازم."
+        },
+        {
+          en: "Keep him safe: the bed low, the call bell within reach, help with walking, and no sedative unless it is ordered and discussed, because a fall on top of confusion is the next disaster.",
+          ar: "خليه في أمان: السرير واطي، وجرس النداء في متناوله، ومساعدة في المشي، ومفيش مهدئ إلا لو اتكتب واتناقش، لأن وقعة فوق التشوش هي الكارثة الجاية."
+        },
+        {
+          en: "Give the protein and the calories he needs rather than restricting them, and record what he eats, because a confused patient who does not eat gets worse for a second reason.",
+          ar: "ادي البروتين والسعرات اللي محتاجهم مش تقيدهم، وسجّل بياكل ايه، لأن مريض متلخبط مش بياكل بيوحّش لسبب تاني."
+        },
+        {
+          en: "Check the glucose, the sodium and the infection markers the protocol asks for, and report the results, because a low sugar and a low sodium both look like this.",
+          ar: "حلّل السكر والصوديوم وعلامات العدوى اللي البروتوكول بيطلبها، وبلّغ بالنتايج، لأن نقص السكر ونقص الصوديوم الاتنين بيشبهوا الصورة دي."
+        },
+        {
+          en: "Talk to him slowly and orient him each time, and tell the daughter what is happening, because families read confusion as permanent damage and it usually is not.",
+          ar: "اتكلم معاه بالراحة ووجّهه كل مرة، وقول لبنتها اللي بيحصل، لأن الأهل بيقروا التشوش كضرر دائم وهو عادة مش كده."
+        },
+        {
+          en: "Before discharge, make sure he and his daughter know the lactulose is titrated to stools, not stopped for diarrhoea, and that constipation and infection are what bring this back.",
+          ar: "قبل الخروج، اتأكد إنه وبنتها عارفين إن اللاكتولوز بيتظبط على البراز، ومش بيتوقف للإسهال، وإن الإمساك والعدوى هما اللي بيرجعوا الحكاية دي."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving a sedative so he sleeps and stops being confused.",
+          ar: "تدي مهدئ عشان ينام ويتشوش أقل."
+        },
+        {
+          en: "Stopping the lactulose because it caused diarrhoea.",
+          ar: "توقف اللاكتولوز لأنه عمل إسهال."
+        },
+        {
+          en: "Restricting protein to treat the confusion.",
+          ar: "تقيّد البروتين لعلاج التشوش."
+        },
+        {
+          en: "Treating the ammonia number alone without looking for the trigger.",
+          ar: "تعالج رقم الأمونيا لوحده بدون تدوير على المحفز."
+        },
+        {
+          en: "Leaving him to walk to the bathroom alone because he is mobile.",
+          ar: "تسيبه يمشي الحمام لوحده لأنه بيتحرك."
+        }
+      ],
+      escalate: [
+        {
+          en: "A falling conscious level, a new seizure, or a patient who cannot protect his airway needs the emergency team and the critical care review.",
+          ar: "مستوى وعي بينزل، أو نوبة جديدة، أو مريض مش قادر يحمي مجرى هواه، محتاج فريق الطوارئ ومراجعة رعاية حرجة."
+        },
+        {
+          en: "Vomiting blood or black stools needs emergency assessment, because a bleed is one of the commonest triggers.",
+          ar: "ترجيع دم أو براز أسود محتاج تقييم طوارئ، لأن النزيف من أشهر المحفزات."
+        },
+        {
+          en: "A fever with abdominal pain or a general deterioration needs urgent review for infection, including an infection in the ascites.",
+          ar: "حرارة مع ألم بطن أو تدهور عام محتاج مراجعة عاجلة لعدوى، بما فيها عدوى الاستسقاء."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is the stool chart the guide to the treatment?",
+          qAr: "ليه جدول البراز هو اللي بيوجه العلاج؟",
+          a: "Because the lactulose works by clearing the bowel, and the dose is adjusted until he is passing the soft stools the protocol names - too little and the waste builds up, too much and he loses fluid and potassium. The chart is how that balance is seen.",
+          aAr: "لأن اللاكتولوز بيشتغل بتفضية الأمعاء، والجرعة بتتظبط لحد ما يخرج البراز اللين اللي البروتوكول بيسميه - قليلة والفضلات بتتراكم، وكترة وهو بيفقد سوائل وبوتاسيوم. الجدول هو اللي بيبين الميزان ده."
+        },
+        {
+          q: "Why look for a trigger instead of just treating the confusion?",
+          qAr: "ليه ندور على محفز بدل ما نعالج التشوش بس؟",
+          a: "Because the brain is reacting to something, and until that something is treated the confusion comes back as soon as the treatment stops. Constipation and infection are the two commonest, and both are in his story.",
+          aAr: "لأن المخ بيتفاعل مع حاجة، ولحد ما الحاجة دي تتعالج التشوش يرجع أول ما العلاج يقف. الإمساك والعدوى أشهر اتنين، والاتنين في حكايته."
+        },
+        {
+          q: "Why is a sleeping tablet dangerous here?",
+          qAr: "ليه قرص النوم خطر هنا؟",
+          a: "Because sedatives are processed by a failing liver and they depress a brain that is already struggling, so the confusion gets worse and the trend you are watching disappears. Sleep in this state is treated by fixing the trigger, not by sedation.",
+          aAr: "لأن المهدئات بتتعالج في كبد فاشلة وبتثبط مخ بيعافر أصلًا، فالتشوش بيوحّش والاتجاه اللي بتراقبه يختفي. النوم في الحالة دي بيتعالج بتصليح المحفز مش بالتهدئة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-016",
@@ -3299,7 +3738,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "افحص بعد الربط وأعطِ لاكتولوز وادعم"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 55-year-old man with known liver cirrhosis and varices is brought in after vomiting a large amount of blood at home. He is pale, sweaty and frightened, and his abdomen is swollen. He had a banding procedure six months ago and did not come to the follow-up.",
+      patientAr: "راجل 55 سنة عنده تليف كبدي ودوالي معروفة جاي بعد ما رجّع كمية كبيرة دم في البيت. شاحب وعرقان وخايف، وبطنه منتفخة. عمل ربط دوالي من ست شهور وما جاش للمتابعة.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "88/52 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "124/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "26/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "93% on air"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "6.8 g/dL"
+        },
+        {
+          label: "INR",
+          labelAr: "زمن البروثرومبين",
+          value: "2.1"
+        },
+        {
+          label: "Platelets",
+          labelAr: "الصفائح",
+          value: "62 x10^9/L"
+        },
+        {
+          label: "Lactate",
+          labelAr: "اللاكتات",
+          value: "2.6 mmol/L"
+        },
+        {
+          label: "GCS",
+          labelAr: "مقياس الوعي",
+          value: "15, anxious"
+        }
+      ],
+      reasoningEn: "A man with cirrhosis and known varices who vomits a large amount of blood is bleeding from those varices, and the veins in his throat can bleed faster than anything else in the gut because the pressure behind them is high. The order is airway, two large cannulae, blood, the drug that lowers the pressure in those veins and the antibiotic the protocol names, and endoscopy within the time it sets. The transfusion is deliberate rather than generous: over-filling him raises the pressure that is causing the bleed, so the target is set by the protocol and not by aiming for a normal haemoglobin. He missed his follow-up, which is why the varices were not re-banded, and that is the conversation for after he is stable.",
+      reasoningAr: "راجل عنده تليف كبدي ودوالي معروفة بيرجّع كمية كبيرة دم = بينزف من الدوالي، وأوردة زوره ممكن تنزف أسرع من أي حاجة في الأمعاء لأن الضغط وراها عالي. الترتيب مجرى هوا، وكانيولتين كبار، ودم، والدوا اللي بينزّل الضغط في الأوردة دي، والمضاد الحيوي اللي البروتوكول بيسميه، ومنظار في الوقت اللي بيحدده. نقل الدم محسوب مش كريم: ملوه زيادة بيرفع الضغط اللي بيعمل النزيف، فالهدف اللي البروتوكول بيحدده مش الوصول لهيموجلوبين طبيعي. فوّت المتابعة، وعشان كده الدوالي ما اتربطتش تاني، وده كلام بعد ما يستقر.",
+      steps: [
+        {
+          en: "Protect the airway first: sit him up if he is breathing, have the suction ready, and turn him if he vomits again, because blood in the airway kills before the bleeding does.",
+          ar: "احمي مجرى الهوا الأول: قعده لو بيتنفس، وخلّي الشفط جاهز، ولفه لو رجّع تاني، لأن الدم في مجرى الهوا بيقتل قبل النزيف."
+        },
+        {
+          en: "Get two large cannulae, take the bloods and the crossmatch, and start the fluid the protocol orders while the blood is coming.",
+          ar: "حط كانيولتين كبار، وخد التحاليل ومطابقة الدم، وابدأ السائل اللي البروتوكول بيطلبه والدم في الطريق."
+        },
+        {
+          en: "Report the pulse, the pressure, the haemoglobin, the INR and the platelets at once, and say that he has known varices and missed his banding follow-up.",
+          ar: "بلّغ فورًا بالنبض والضغط والهيموجلوبين والـ INR والصفائح، وقول إن عنده دوالي معروفة وفوّت متابعة الربط."
+        },
+        {
+          en: "Make sure the drug that lowers the pressure in the varices and the antibiotic the protocol names are given, and record the times, because both change the outcome and both are easy to forget in the rush.",
+          ar: "اتأكد إن الدوا اللي بينزّل الضغط في الدوالي والمضاد الحيوي اللي البروتوكول بيسميهم اتاخدوا، وسجّل المواعيد، لأن الاتنين بيغيروا النتيجة والاتنين سهل يتنسوا في الزحمة."
+        },
+        {
+          en: "Give the blood products at the rate prescribed and report the response after each, and do not chase a normal haemoglobin, because over-filling raises the pressure that is bleeding.",
+          ar: "ادي مشتقات الدم بالمعدل المكتوب وبلّغ بالاستجابة بعد كل واحد، وما تجريش ورا هيموجلوبين طبيعي، لأن الملء الزيادة بيرفع الضغط اللي بينزف."
+        },
+        {
+          en: "Monitor the conscious level, the urine output and the observations at the interval the protocol sets, and report confusion or a falling urine output, because a bleed can also trigger the brain symptoms.",
+          ar: "راقب مستوى الوعي والبول والعلامات في الفاصل اللي البروتوكول بيحدده، وبلّغ عن تشوش أو بول بينزل، لأن النزيف ممكن كمان يشعل أعراض المخ."
+        },
+        {
+          en: "Prepare him for the endoscopy as the protocol says and record the consent, the escort and the observations before transfer.",
+          ar: "حضّره للمنظار زي ما البروتوكول بيقول وسجّل الموافقة والمرافق والعلامات قبل النقل."
+        },
+        {
+          en: "Once he is stable, make sure the follow-up for the repeat banding and the preventive drug exists before he leaves, because the next bleed is prevented there.",
+          ar: "لما يستقر، اتأكد إن متابعة الربط التاني والدوا الوقائي موجودين قبل ما يمشي، لأن النزيف الجاي بيتمنع من هناك."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Sending him for the endoscopy before the cannulae and the blood are arranged.",
+          ar: "تبعته للمنظار قبل ما الكانيولتين والدم يتظبطوا."
+        },
+        {
+          en: "Transfusing to a normal haemoglobin as fast as possible.",
+          ar: "تنقل دم لهيموجلوبين طبيعي بأسرع ما يمكن."
+        },
+        {
+          en: "Forgetting the antibiotic because the bleeding is the focus.",
+          ar: "تنسى المضاد الحيوي لأن النزيف هو التركيز."
+        },
+        {
+          en: "Leaving him flat on his back after he has vomited blood.",
+          ar: "تسيبه نايم على ضهره بعد ما رجّع دم."
+        },
+        {
+          en: "Discharging him without the banding follow-up booked again.",
+          ar: "تخرجه بدون حجز متابعة الربط تاني."
+        }
+      ],
+      escalate: [
+        {
+          en: "A falling blood pressure, a rising pulse, a falling conscious level or continued vomiting of blood means he is still bleeding and needs the emergency team and the endoscopy now.",
+          ar: "ضغط بينزل، أو نبض بيزيد، أو مستوى وعي بينزل، أو ترجيع دم مستمر، معناه لسه بينزف ومحتاج فريق الطوارئ والمنظار حالًا."
+        },
+        {
+          en: "Confusion, drowsiness or a flapping tremor after a bleed needs urgent review, because blood in the gut triggers the brain symptoms.",
+          ar: "تشوش، أو نعاس، أو رجفة رفرفة بعد نزيف، محتاج مراجعة عاجلة، لأن الدم في الأمعاء بيشعل أعراض المخ."
+        },
+        {
+          en: "A falling urine output with a rising creatinine needs urgent review, because the kidney fails quickly in a bleeding patient with liver disease.",
+          ar: "بول بينزل مع كرياتينين بيزيد محتاج مراجعة عاجلة، لأن الكلية بتفشل بسرعة في مريض بينزف وعنده مرض كبدي."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why not transfuse him up to a normal haemoglobin?",
+          qAr: "ليه ما ننقلوش دم لهيموجلوبين طبيعي؟",
+          a: "Because the bleeding is driven by high pressure in the varices, and filling him up raises that pressure and can restart the bleed. The target is set by the protocol: enough to keep him safe, not a normal number.",
+          aAr: "لأن النزيف مدفوع بضغط عالي في الدوالي، وملوه بيرفع الضغط ده وممكن يرجع النزيف. الهدف اللي البروتوكول بيحدده: كفاية يخليه آمن، مش رقم طبيعي."
+        },
+        {
+          q: "Why does the antibiotic matter in a bleed?",
+          qAr: "ليه المضاد الحيوي مهم في النزيف؟",
+          a: "Because patients with liver disease who bleed have a high risk of infection afterwards, and infection raises the chance of bleeding again and of dying. It is part of the standard treatment for this bleed, not an extra.",
+          aAr: "لأن مرضى الكبد اللي بينزفوا خطر العدوى عندهم عالي بعدها، والعدوى بترفع احتمال النزيف تاني والوفاة. هو جزء من العلاج القياسي للنزيف ده مش زيادة."
+        },
+        {
+          q: "Why does missing the follow-up matter so much?",
+          qAr: "ليه تفويت المتابعة مهم للدرجة دي؟",
+          a: "Because the varices were treated six months ago and the treatment has to be repeated to keep them closed, and the preventive drug has to be taken every day. Missing the follow-up is how a treated varix becomes a bleeding one.",
+          aAr: "لأن الدوالي اتعالجت من ست شهور والعلاج لازم يتكرر عشان تفضل مقفولة، والدوا الوقائي لازم يتاخد كل يوم. تفويت المتابعة هو اللي بيخلي الوري المربوط ينزف."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-017",
