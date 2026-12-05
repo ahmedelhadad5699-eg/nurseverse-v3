@@ -4535,7 +4535,120 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "عدم التحسن في أسبوعين إلى أربعة يعني خطة جديدة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "Mrs Nawal Sabry, 66, day 5 after an abdominal hysterectomy. The lower end of her wound is red for about 2 cm and has a little serous discharge.",
+      patientAr: "السيدة نوال صبري، 66 سنة، اليوم الخامس بعد استئصال الرحم من البطن. الطرف السفلي من جرحها محمر نحو 2 سم وله إفراز مائي قليل.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.9 °C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "92 /min"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "ضغط الدم",
+          value: "128/78 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18 /min"
+        },
+        {
+          label: "Oxygen saturation",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on room air"
+        },
+        {
+          label: "Pain at the wound",
+          labelAr: "الألم عند الجرح",
+          value: "4/10"
+        },
+        {
+          label: "Wound",
+          labelAr: "الجرح",
+          value: "12 cm, edges red 2 cm at the lower end, serous exudate, no gaping"
+        }
+      ],
+      reasoningEn: "A wound note is read by someone who was not there, so it has to let them picture the wound without seeing it. \"Looks good\" tells the next clinician nothing, while 12 cm, red for 2 cm at the lower end, serous exudate, edges together lets them decide whether it is improving tomorrow. Her temperature of 37.9 °C with new redness means she is being watched for a surgical site infection, which in a superficial incisional wound is diagnosed in the 30 days after surgery when there is purulent discharge plus pain, tenderness, swelling, redness or heat.",
+      reasoningAr: "ملاحظة الجرح يقرأها من لم يكن حاضراً، فيجب أن تتيح له تصوّر الجرح دون رؤيته. \"يبدو جيداً\" لا تقول للممرض التالي شيئاً، أما 12 سم واحمرار 2 سم في الطرف السفلي وإفراز مائي وحواف متلاصقة فتتيح له أن يحكم غداً هل يتحسن. وحرارتها 37.9 مع احمرار جديد تعني أنها تحت المراقبة لعدوى موضع جراحي، وتُشخص في الجرح السطحي خلال 30 يوماً بعد الجراحة عند وجود إفراز قيحي مع ألم أو إيلام أو تورم أو احمرار أو سخونة.",
+      steps: [
+        {
+          en: "Look at the whole wound with good light and clean gloves, and describe the site and the type of wound before anything else.",
+          ar: "انظر إلى الجرح كاملاً بضوء جيد وقفازين نظيفين، وصف الموضع ونوع الجرح قبل أي شيء آخر."
+        },
+        {
+          en: "Measure it in centimetres: length and width, and the depth only if you are trained and it is safe to probe.",
+          ar: "قِسه بالسنتيمتر: الطول والعرض، والعمق فقط إن كنت مدرباً وكان سبره آمناً."
+        },
+        {
+          en: "Describe the wound bed by what fills it, in percentages: granulation tissue, slough, or black eschar.",
+          ar: "صف قاع الجرح بما يملؤه بالنسب المئوية: نسيج حبيبي أو تقشر أو نخر أسود."
+        },
+        {
+          en: "Describe the exudate as none, low, moderate or high, and say the type and whether there is odour.",
+          ar: "صف الإفراز بأنه معدوم أو قليل أو متوسط أو غزير، واذكر نوعه وهل هناك رائحة."
+        },
+        {
+          en: "Describe the edges and the skin around the wound, and mark the edge of any redness with a pen so the next shift can see whether it has spread.",
+          ar: "صف الحواف والجلد حول الجرح، وعلّم حدود أي احمرار بقلم لترى الوردية التالية هل اتسع."
+        },
+        {
+          en: "Take a wound swab only if the wound looks infected, not as a routine, and record the pain score and what you did.",
+          ar: "خُذ مسحة من الجرح فقط إن بدا ملتهباً لا كإجراء روتيني، وسجّل درجة الألم وما فعلته."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Writing that the wound \"looks good\" or \"is clean\" with no measurement, which cannot be compared tomorrow.",
+          ar: "كتابة أن الجرح \"يبدو جيداً\" أو \"نظيف\" دون قياس، وهذا لا يمكن مقارنته غداً."
+        },
+        {
+          en: "Swabbing every wound routinely, which grows colonising organisms and leads to unnecessary antibiotics.",
+          ar: "أخذ مسحة من كل جرح روتينياً، وهذا ينمي جراثيم مستوطنة ويؤدي إلى مضادات حيوية غير لازمة."
+        },
+        {
+          en: "Ignoring pain as a wound finding, when new pain is one of the signs of a surgical site infection.",
+          ar: "إغفال الألم كملاحظة جرح، وألم جديد أحد علامات عدوى الموضع الجراحي."
+        }
+      ],
+      escalate: [
+        {
+          en: "Redness spreading more than 2 cm, purulent discharge, a temperature of 38 °C or more, or the wound opening: report it the same shift for a wound review and possible antibiotics.",
+          ar: "احمرار يتسع أكثر من 2 سم أو إفراز قيحي أو حرارة 38 درجة أو أكثر أو انفتاح الجرح: أبلغ في الوردية نفسها لمراجعة الجرح وربما مضادات حيوية."
+        },
+        {
+          en: "The wound opens with bowel or tissue visible: cover it with sterile saline-soaked gauze, keep the patient flat and nil by mouth, and call the surgical team immediately.",
+          ar: "انفتاح الجرح مع ظهور معاء أو نسيج: غطه بشاش معقم مبلل بالمحلول الملحي وأبقِ المريضة مستلقية صائمة واستدعِ الفريق الجراحي فوراً."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What must a wound description contain so another clinician can picture it?",
+          qAr: "ماذا يجب أن يتضمن وصف الجرح ليتمكن ممرض آخر من تصوره؟",
+          a: "Site, type, length and width in centimetres, the tissue filling the bed, exudate amount and type, odour, edges, surrounding skin and pain.",
+          aAr: "الموضع والنوع والطول والعرض بالسنتيمتر والنسيج المالي للقاع وكمية الإفراز ونوعه والرائحة والحواف والجلد المحيط والألم."
+        },
+        {
+          q: "Why is a routine wound swab a mistake?",
+          qAr: "لماذا أخذ مسحة روتينية من الجرح خطأ؟",
+          a: "It grows organisms that are only colonising, which leads to antibiotics the patient does not need. Swab when the wound looks infected.",
+          aAr: "ينمي جراثيم مستوطنة فقط، فيؤدي إلى مضادات لا تحتاجها المريضة. خذ المسحة حين يبدو الجرح ملتهباً."
+        },
+        {
+          q: "What do you do when the wound opens and tissue is visible?",
+          qAr: "ماذا تفعل حين ينفتح الجرح ويظهر النسيج؟",
+          a: "Cover it with sterile saline-soaked gauze, keep her flat and nil by mouth, and call the surgical team immediately.",
+          aAr: "غطه بشاش معقم مبلل بالمحلول الملحي وأبقِها مستلقية صائمة واستدعِ الفريق الجراحي فوراً."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-023",
@@ -4635,7 +4748,115 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "تشبع الضماد مبكراً نتيجة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "Mr Galal Fawzy, 45, day 3 after an appendicectomy. His sutured wound needs its dressing changed and the wound looks clean.",
+      patientAr: "السيد جلال فوزي، 45 سنة، اليوم الثالث بعد استئصال الزائدة. جرحه المخيط يحتاج تغيير ضمادة والجرح يبدو نظيفاً.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.4 °C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "84 /min"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "ضغط الدم",
+          value: "124/76 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "16 /min"
+        },
+        {
+          label: "Oxygen saturation",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on room air"
+        },
+        {
+          label: "Pain at the wound",
+          labelAr: "الألم عند الجرح",
+          value: "3/10"
+        }
+      ],
+      reasoningEn: "A sterile dressing change is decided by what touches the wound, not by how careful you feel. Anything that is not sterile and touches the wound carries skin organisms into it, and a clean surgical wound has no defence against that in the first days. The technique is a sequence: prepare everything before you start, never reach across the field, clean from the wound outwards with a fresh swab for each stroke, and keep the field dry, because a wet drape wicks organisms through it.",
+      reasoningAr: "تغيير الضمادة المعقم يحدده ما يلامس الجرح لا مقدار حرصك. وأي شيء غير معقم يلامس الجرح ينقل إليه جراثيم الجلد، والجرح الجراحي النظيف لا دفاع لديه في الأيام الأولى. والأسلوب تسلسل: جهز كل شيء قبل البدء ولا تمد يدك عبر الحقل ونظف من الجرح إلى الخارج بمسحة جديدة لكل مسحة وأبقِ الحقل جافاً، لأن الشراب المبلل ينقل الجراثيم عبره.",
+      steps: [
+        {
+          en: "Check the order for the dressing type and frequency, explain the procedure, and give analgesia about 30 minutes before if the wound is painful.",
+          ar: "تحقق من الأمر لنوع الضمادة وتكرارها واشرح الإجراء وأعطِ مسكناً قبل نحو 30 دقيقة إن كان الجرح مؤلماً."
+        },
+        {
+          en: "Clean your hands, then prepare the trolley: clean surface, waste bag, and the sterile pack opened without touching the inside.",
+          ar: "نظف يديك ثم جهز العربة: سطح نظيف وكيس نفايات والحزمة المعقمة تُفتح دون لمس الداخل."
+        },
+        {
+          en: "Add the sterile items by dropping them onto the field, never by reaching over it, and keep the field dry.",
+          ar: "أضف الأدوات المعقمة بإسقاطها على الحقل لا بمد يدك فوقه، وأبقِ الحقل جافاً."
+        },
+        {
+          en: "Remove the old dressing with clean gloves, look at the exudate on it, then clean your hands and put on sterile gloves.",
+          ar: "أزل الضمادة القديمة بقفازين نظيفين وانظر إلى الإفراز عليها ثم نظف يديك والبس قفازين معقمين."
+        },
+        {
+          en: "Clean the wound with saline, one swab per stroke, from the wound outwards and from clean to dirty, and never go back over a cleaned area.",
+          ar: "نظف الجرح بالمحلول الملحي، مسحة واحدة لكل مسحة، من الجرح إلى الخارج ومن النظيف إلى الملوث، ولا تعد على منطقة نُظفت."
+        },
+        {
+          en: "Dry the surrounding skin, apply the dressing, secure it, dispose of the waste in clinical waste, clean your hands and record the wound.",
+          ar: "جفف الجلد المحيط وضع الضمادة وثبتها وتخلص من النفايات في النفايات السريرية ونظف يديك وسجّل حالة الجرح."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Reaching over the sterile field to pick something up, which contaminates it invisibly.",
+          ar: "مد اليد فوق الحقل المعقم لأخذ شيء، وهذا يلوثه دون أن ترى."
+        },
+        {
+          en: "Using one swab for several strokes, so organisms are carried back onto the wound.",
+          ar: "استخدام مسحة واحدة لعدة مسحات، فتُنقل الجراثيم عائدة إلى الجرح."
+        },
+        {
+          en: "Talking or coughing over the open field, or letting the drape become wet, both of which put organisms into the wound.",
+          ar: "الكلام أو الكحة فوق الحقل المفتوح أو ترك الشراب يبتل، وكلاهما يدخل الجراثيم إلى الجرح."
+        }
+      ],
+      escalate: [
+        {
+          en: "New pain, spreading redness, purulent discharge or a temperature of 38 °C or more after the change: report it as a possible wound infection.",
+          ar: "ألم جديد أو احمرار منتشر أو إفراز قيحي أو حرارة 38 أو أكثر بعد التغيير: أبلغ عنه كعدوى جرح محتملة."
+        },
+        {
+          en: "Bleeding that does not stop with pressure, or the wound opening during the change: apply pressure, cover with sterile gauze and call for help.",
+          ar: "نزف لا يتوقف بالضغط أو انفتاح الجرح أثناء التغيير: اضغط وغطِّ بشاش معقم واستدعِ المساعدة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What makes a dressing change sterile rather than just clean?",
+          qAr: "ما الذي يجعل تغيير الضمادة معقماً لا نظيفاً فقط؟",
+          a: "Only sterile items touch the wound, the field stays dry, and you never reach across it.",
+          aAr: "لا يلامس الجرح إلا أدوات معقمة ويبقى الحقل جافاً ولا تمد يدك فوقه أبداً."
+        },
+        {
+          q: "In which direction is the wound cleaned, and how many strokes per swab?",
+          qAr: "في أي اتجاه يُنظف الجرح وكم مسحة لكل قطعة؟",
+          a: "From the wound outwards, clean to dirty, one stroke per swab, never going back over a cleaned area.",
+          aAr: "من الجرح إلى الخارج، من النظيف إلى الملوث، مسحة واحدة لكل قطعة، دون العودة على منطقة نُظفت."
+        },
+        {
+          q: "What do you look at on the old dressing?",
+          qAr: "ما الذي تنظر إليه في الضمادة القديمة؟",
+          a: "The amount, colour and type of exudate, any odour, and whether there is blood or purulent discharge.",
+          aAr: "كمية الإفراز ولونه ونوعه وأي رائحة وهل هناك دم أو إفراز قيحي."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-024",
@@ -4735,7 +4956,120 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "وثّق العدد والمظهر والتحمل والنصيحة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "Mr Hany Lutfi, 38, day 10 after a knee laceration was sutured. The wound is clean, the edges are together, and he asks when the sutures come out.",
+      patientAr: "السيد هاني لطفي، 38 سنة، اليوم العاشر بعد خياطة جرح قطعي في الركبة. الجرح نظيف وحوافه متلاصقة ويسأل متى تُزال الخيوط.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.9 °C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "76 /min"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "ضغط الدم",
+          value: "122/78 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "16 /min"
+        },
+        {
+          label: "Oxygen saturation",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on room air"
+        },
+        {
+          label: "Pain at the wound",
+          labelAr: "الألم عند الجرح",
+          value: "1/10"
+        },
+        {
+          label: "Wound",
+          labelAr: "الجرح",
+          value: "4 cm, edges apposed, no discharge, no redness"
+        }
+      ],
+      reasoningEn: "Sutures are removed when the wound has enough strength to hold itself, and that time depends on where the wound is: a face wound is ready in a few days, a wound over a joint takes about two weeks. Taking them out early lets the wound open, and leaving them too long leaves railway-track scars and suture tracts that can hold infection. The removal itself is aseptic, and the direction you pull matters: the suture comes out towards the healed line, not through the wound.",
+      reasoningAr: "تُزال الخيوط حين يصبح للجرح قوة كافية ليمسك نفسه، وهذا الوقت يعتمد على موضعه: جرح الوجه جاهز في أيام قليلة وجرح فوق مفصل يحتاج نحو أسبوعين. والإزالة المبكرة تترك الجرح ينفتح، وتركها طويلاً يترك ندبات مسارات وخياطة قد تحتضن العدوى. والإزالة نفسها معقمة، واتجاه السحب مهم: يخرج الخيط نحو الخط الملتئم لا عبر الجرح.",
+      steps: [
+        {
+          en: "Check the order and the date the sutures were inserted, and confirm the wound is actually ready before you plan removal.",
+          ar: "تحقق من الأمر وتاريخ الخياطة وتأكد أن الجرح جاهز فعلاً قبل التخطيط للإزالة."
+        },
+        {
+          en: "Assess the wound: edges together, no gaping, no discharge, no spreading redness, and pain that is settling.",
+          ar: "قيّم الجرح: حواف متلاصقة بلا فتح ولا إفراز ولا احمرار منتشر وألم يهدأ."
+        },
+        {
+          en: "Explain the procedure, clean your hands, and use an aseptic technique with sterile scissors and forceps.",
+          ar: "اشرح الإجراء ونظف يديك واستخدم أسلوباً معقماً بمقص ومِلقط معقمين."
+        },
+        {
+          en: "Clean the wound first, then lift the knot slightly, cut the suture close to the skin on one side, and pull it out towards the healed line.",
+          ar: "نظف الجرح أولاً ثم ارفع العقدة قليلاً واقطع الخيط قريباً من الجلد في أحد الجانبين واسحبه نحو الخط الملتئم."
+        },
+        {
+          en: "For a long wound, remove alternate sutures first and check that the edges still hold before removing the rest.",
+          ar: "في الجرح الطويل أزل الخيوط المتناوبة أولاً وتحقق أن الحواف ما زالت متماسكة قبل إزالة الباقي."
+        },
+        {
+          en: "Support the wound, apply a light dressing or steri-strips if the edges look soft, and record the removal, the wound state and the advice given.",
+          ar: "ادعم الجرح وضع ضمادة خفيفة أو شرائط لاصقة إن بدت الحواف لينة، وسجّل الإزالة وحالة الجرح والنصيحة المقدمة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Removing sutures before the ordered day because the wound looks fine, which lets it open later.",
+          ar: "إزالة الخيوط قبل اليوم الموصوف لأن الجرح يبدو جيداً، فينفتح لاحقاً."
+        },
+        {
+          en: "Pulling the suture through the wound line instead of towards the healed line, which is painful and drags skin organisms into the tract.",
+          ar: "سحب الخيط عبر خط الجرح بدل اتجاه الخط الملتئم، وهذا مؤلم ويجر جراثيم الجلد إلى المسار."
+        },
+        {
+          en: "Removing every suture at once on a long wound without checking that the edges hold.",
+          ar: "إزالة كل الخيوط دفعة واحدة في جرح طويل دون التحقق من تماسك الحواف."
+        }
+      ],
+      escalate: [
+        {
+          en: "The wound opens after removal, or the edges separate: cover it, keep the area still and ask for a wound review the same day.",
+          ar: "انفتاح الجرح بعد الإزالة أو تباعد الحواف: غطه وأبقِ المنطقة ساكنة واطلب مراجعة الجرح في اليوم نفسه."
+        },
+        {
+          en: "Discharge, spreading redness, fever, or bleeding that restarts: report it rather than dressing over it.",
+          ar: "إفراز أو احمرار منتشر أو حرارة أو عودة النزف: أبلغ عنه لا تغطه بالضمادة فقط."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does the removal day differ between a face wound and a wound over a joint?",
+          qAr: "لماذا يختلف يوم الإزالة بين جرح الوجه وجرح فوق مفصل؟",
+          a: "Because healing strength depends on the site and the pull on it: the face heals in a few days, a joint takes about two weeks.",
+          aAr: "لأن قوة الالتئام تعتمد على الموضع والشد عليه: الوجه يلتئم في أيام قليلة والمفصل يحتاج نحو أسبوعين."
+        },
+        {
+          q: "In which direction is a suture pulled out, and why?",
+          qAr: "في أي اتجاه يُسحب الخيط ولماذا؟",
+          a: "Towards the healed line, not through the wound, so the part of the suture that was outside the skin does not drag organisms into the tract.",
+          aAr: "نحو الخط الملتئم لا عبر الجرح، حتى لا يجر الجزء الذي كان خارج الجلد الجراثيم إلى المسار."
+        },
+        {
+          q: "What do you check before removing the rest of the sutures on a long wound?",
+          qAr: "ما الذي تتحقق منه قبل إزالة بقية الخيوط في جرح طويل؟",
+          a: "That the edges still hold after the alternate sutures are out.",
+          aAr: "أن الحواف ما زالت متماسكة بعد إزالة الخيوط المتناوبة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-025",
