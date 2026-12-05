@@ -25,6 +25,8 @@ export type RootStackParamList = {
   DiseaseDetail: { diseaseId: string };
   DKACarePlan: undefined;
   Diseases: undefined;
+  /** Instructor mode: own cohort, assignments, student competency records. */
+  Instructor: undefined;
   Store: undefined;
   Forum: undefined;
   Specialties: undefined;

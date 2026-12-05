@@ -1,0 +1,195 @@
+// Instructor mode — the client for cohorts, assignments and competency records.
+//
+// Everything here is a read or a write that the database decides about: the
+// policies in db/schema-v4.3-instructor.sql limit an instructor to their own
+// cohort and a student to their own record, so this module does not filter by
+// hand and does not try to enforce anything the server already enforces.
+import { apiConfig, type ReviewApi } from '../reviews/remote';
+
+export interface Cohort {
+  id: string;
+  name: string;
+  instructor_id: string;
+  created_at: string;
+}
+
+export interface CohortMember {
+  cohort_id: string;
+  student_id: string;
+  joined_at: string;
+}
+
+export interface Assignment {
+  id: string;
+  cohort_id: string;
+  item_kind: 'scenario' | 'skill';
+  item_id: string;
+  due_at: string | null;
+  created_at: string;
+}
+
+export interface CompetencyRecord {
+  student_id: string;
+  competency_id: string;
+  score: number;
+  evidence_count: number;
+  updated_at: string;
+}
+
+export interface InstructorSession {
+  accessToken: string;
+  userId: string;
+}
+
+function base(config: ReviewApi): string | null {
+  if (!config.url || !config.key) return null;
+  return `${config.url}/rest/v1`;
+}
+
+function headers(config: ReviewApi, token: string): Record<string, string> {
+  return { apikey: config.key, Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' };
+}
+
+async function read<T>(token: string, path: string, fetchImpl: typeof fetch, config: ReviewApi): Promise<T[]> {
+  const url = base(config);
+  if (!url || !token) return [];
+  try {
+    const res = await fetchImpl(`${url}/${path}`, { headers: headers(config, token) });
+    if (!res.ok) return [];
+    const body = await res.json();
+    return Array.isArray(body) ? (body as T[]) : [];
+  } catch {
+    return [];
+  }
+}
+
+export async function fetchCohorts(token: string, fetchImpl: typeof fetch = fetch, config: ReviewApi = apiConfig()): Promise<Cohort[]> {
+  return read<Cohort>(token, 'cohorts?select=id,name,instructor_id,created_at&order=created_at.asc', fetchImpl, config);
+}
+
+export async function fetchMembers(
+  token: string,
+  cohortId: string,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<CohortMember[]> {
+  return read<CohortMember>(token, `cohort_members?select=cohort_id,student_id,joined_at&cohort_id=eq.${cohortId}`, fetchImpl, config);
+}
+
+export async function fetchAssignments(
+  token: string,
+  cohortId: string,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<Assignment[]> {
+  return read<Assignment>(
+    token,
+    `assignments?select=id,cohort_id,item_kind,item_id,due_at,created_at&cohort_id=eq.${cohortId}&order=created_at.desc`,
+    fetchImpl,
+    config,
+  );
+}
+
+/** The competency records of the students the caller is allowed to read. */
+export async function fetchCompetencyRecords(
+  token: string,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<CompetencyRecord[]> {
+  return read<CompetencyRecord>(
+    token,
+    'competency_records?select=student_id,competency_id,score,evidence_count,updated_at&order=updated_at.desc',
+    fetchImpl,
+    config,
+  );
+}
+
+export type WriteResult = { ok: true } | { ok: false; reason: string };
+
+function refusal(status: number): string {
+  if (status === 401) return 'Your session has expired. Sign in again.';
+  if (status === 403) return 'The database refused this for your account.';
+  if (status === 409) return 'That record already exists.';
+  return 'The database refused this change.';
+}
+
+export async function createAssignment(
+  token: string,
+  input: { cohortId: string; kind: 'scenario' | 'skill'; itemId: string; dueAt?: string | null },
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<WriteResult> {
+  const url = base(config);
+  if (!url) return { ok: false, reason: 'The server is not configured in this build.' };
+  try {
+    const res = await fetchImpl(`${url}/assignments`, {
+      method: 'POST',
+      headers: { ...headers(config, token), Prefer: 'return=minimal' },
+      body: JSON.stringify({
+        cohort_id: input.cohortId,
+        item_kind: input.kind,
+        item_id: input.itemId,
+        due_at: input.dueAt ?? null,
+      }),
+    });
+    if (!res.ok) return { ok: false, reason: refusal(res.status) };
+    return { ok: true };
+  } catch {
+    return { ok: false, reason: 'Could not reach the server. Nothing was assigned.' };
+  }
+}
+
+/**
+ * A student writes their own competency record. The row is keyed by the student
+ * in the database, so a caller can only ever write their own.
+ */
+export async function saveCompetencyRecord(
+  token: string,
+  input: { competencyId: string; score: number; evidenceCount: number },
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<WriteResult> {
+  const url = base(config);
+  if (!url) return { ok: false, reason: 'The server is not configured in this build.' };
+  try {
+    const res = await fetchImpl(`${url}/competency_records?on_conflict=student_id,competency_id`, {
+      method: 'POST',
+      headers: { ...headers(config, token), Prefer: 'resolution=merge-duplicates,return=minimal' },
+      body: JSON.stringify({
+        competency_id: input.competencyId,
+        score: Math.max(0, Math.min(100, input.score)),
+        evidence_count: Math.max(0, Math.round(input.evidenceCount)),
+        updated_at: new Date().toISOString(),
+      }),
+    });
+    if (!res.ok) return { ok: false, reason: refusal(res.status) };
+    return { ok: true };
+  } catch {
+    return { ok: false, reason: 'Could not reach the server. Nothing was saved.' };
+  }
+}
+
+export type AccountSignIn = { ok: true; session: InstructorSession; email: string } | { ok: false; reason: string };
+
+/** Sign in as any account; the database decides what that account may see. */
+export async function signInAccount(
+  email: string,
+  password: string,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<AccountSignIn> {
+  if (!config.url || !config.key) return { ok: false, reason: 'Sign-in is not configured in this build.' };
+  if (!email.trim() || !password) return { ok: false, reason: 'Enter your email and password.' };
+  try {
+    const res = await fetchImpl(`${config.url}/auth/v1/token?grant_type=password`, {
+      method: 'POST',
+      headers: { apikey: config.key, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: email.trim(), password }),
+    });
+    const body = (await res.json()) as { access_token?: string; user?: { id?: string } };
+    if (!res.ok || !body?.access_token || !body.user?.id) return { ok: false, reason: 'Wrong email or password.' };
+    return { ok: true, session: { accessToken: body.access_token, userId: body.user.id }, email: email.trim() };
+  } catch {
+    return { ok: false, reason: 'Could not reach the server.' };
+  }
+}
