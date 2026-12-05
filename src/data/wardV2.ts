@@ -1,0 +1,232 @@
+/**
+ * Ward V2 definition — Phase 7D. Data, not logic.
+ *
+ * Five beds, one nurse, 120 simulated minutes, and an event queue that does not
+ * wait. Each event states its urgency and the window it tolerates; the engine
+ * turns an unhandled window into missed care with the consequences written here.
+ *
+ * The clinical content follows the app's own scenarios and lessons (DKA,
+ * postpartum haemorrhage, sepsis, hypoglycaemia, post-operative bleeding). It is
+ * DRAFT: no named clinician with credentials has reviewed it.
+ */
+import type { WardDefinition } from '../engine/ward';
+
+export const WARD_V2: WardDefinition = {
+  id: 'ward-v2-five-beds',
+  title: 'Ward shift V2 — five beds, one nurse, everything at once',
+  minutes: 120,
+  brief:
+    'You are the nurse for five patients on a surgical ward. The shift does not stop for you: admissions arrive, a colleague needs a hand, the phone rings, and a patient deteriorates while you are with someone else. Every event has a window. Miss it and the consequence is written on the patient, not on a score sheet.',
+  competencyIds: ['assessment', 'clinical-judgment', 'patient-safety', 'emergency-response', 'communication'],
+  governance: {
+    source: 'Composed from the app scenarios (DKA, postpartum haemorrhage, sepsis, hypoglycaemia) plus a post-operative admission',
+    reviewStatus: 'draft',
+    version: '0.1.0',
+    note: 'Event windows are a teaching device; the clinical content follows the scenario sources.',
+  },
+  beds: [
+    {
+      id: 'bed-1',
+      bed: 'Bed 1',
+      label: 'DKA, drowsy, breathing deep',
+      acuity: 1,
+      handoff: 'Type 1 diabetes, stopped insulin, vomiting for two days. Drowsy, deep breathing, ketotic breath.',
+      vitals: { hr: 118, sbp: 100, rr: 28, spo2: 96, glucose: 27 },
+    },
+    {
+      id: 'bed-2',
+      bed: 'Bed 2',
+      label: 'Postpartum, heavy bleeding',
+      acuity: 1,
+      handoff: 'Delivered 30 minutes ago, bleeding heavily, uterus boggy, pale and clammy.',
+      vitals: { hr: 124, sbp: 88, rr: 24, spo2: 97 },
+    },
+    {
+      id: 'bed-3',
+      bed: 'Bed 3',
+      label: 'Confused, fast breathing, low pressure',
+      acuity: 2,
+      handoff: 'Urinary infection, catheter ten days, confused overnight, warm and hypotensive.',
+      vitals: { hr: 110, sbp: 92, rr: 26, spo2: 94, temp: 38.6 },
+    },
+    {
+      id: 'bed-4',
+      bed: 'Bed 4',
+      label: 'Sweating and shaky after insulin',
+      acuity: 3,
+      handoff: 'Ate little at breakfast, sweaty and shaky an hour after the morning dose.',
+      vitals: { hr: 98, sbp: 124, rr: 18, spo2: 98, glucose: 3.1 },
+    },
+    {
+      id: 'bed-5',
+      bed: 'Bed 5',
+      label: 'Empty bed — admission expected',
+      acuity: 3,
+      handoff: 'Post-operative patient coming up from recovery in about twenty minutes.',
+      vitals: { hr: 84, sbp: 118, rr: 16, spo2: 98 },
+    },
+  ],
+  events: [
+    {
+      id: 'handover',
+      atMin: 0,
+      kind: 'handover',
+      title: 'Take handover for all five beds',
+      detail: 'The outgoing nurse gives you five minutes before she leaves the ward.',
+      urgency: 2,
+      windowMin: 15,
+      choices: [
+        { id: 'listen', label: 'Take the handover and check the allergy band on each bed', correct: true, minutes: 6, effects: [{ note: 'Handover taken; allergies checked.' }], note: 'Handover first: it is the only time the previous nurse is available.' },
+        { id: 'skip', label: 'Skip it and go straight to the sickest bed', minutes: 1, effects: [{ patientId: 'bed-5', risk: 'Unknown allergy before the admission arrives' }], note: 'The sickest bed first is reasonable, but nobody now knows the allergies.' },
+      ],
+      unhandled: [{ risk: 'Shift started without a handover' }],
+    },
+    {
+      id: 'dka-deterioration',
+      atMin: 12,
+      kind: 'deterioration',
+      patientId: 'bed-1',
+      title: 'Bed 1 breathing deeper, harder to rouse',
+      detail: 'The monitor shows a rising respiratory rate and the patient is less responsive than at handover.',
+      urgency: 1,
+      windowMin: 10,
+      choices: [
+        { id: 'assess-airway', label: 'Assess airway and breathing, check glucose and ketones, start fluids', correct: true, minutes: 12, effects: [{ patientId: 'bed-1', field: 'rr', delta: -4, state: 'improving' }, { patientId: 'bed-1', note: 'Airway assessed, fluids started.' }], note: 'Airway, breathing, glucose and ketones — the DKA sequence.' },
+        { id: 'recheck-later', label: 'Ask the HCA to recheck in half an hour', minutes: 3, effects: [{ patientId: 'bed-1', field: 'rr', delta: 4, state: 'deteriorating' }], note: 'A deteriorating DKA patient does not wait half an hour.' },
+      ],
+      unhandled: [{ patientId: 'bed-1', field: 'rr', delta: 6, state: 'critical', risk: 'Unassessed deterioration in DKA' }],
+    },
+    {
+      id: 'pph-bleeding',
+      atMin: 15,
+      kind: 'emergency',
+      patientId: 'bed-2',
+      title: 'Bed 2 — the pad is soaked again',
+      detail: 'Heavy bleeding continues and the blood pressure has fallen since handover.',
+      urgency: 1,
+      windowMin: 8,
+      choices: [
+        { id: 'rub-fundus', label: 'Rub up the fundus, empty the bladder, escalate and start the emergency call', correct: true, minutes: 14, effects: [{ patientId: 'bed-2', field: 'sbp', delta: 8, state: 'improving' }, { patientId: 'bed-2', note: 'Fundus rubbed, bladder emptied, obstetric emergency call made.' }], note: 'Uterine atony first, then escalate — the postpartum haemorrhage sequence.' },
+        { id: 'weigh-pads', label: 'Weigh the pads and come back after the medication round', minutes: 4, effects: [{ patientId: 'bed-2', field: 'sbp', delta: -10, state: 'deteriorating', risk: 'Ongoing haemorrhage' }], note: 'Weighing pads does not stop the bleeding.' },
+      ],
+      unhandled: [{ patientId: 'bed-2', field: 'sbp', delta: -14, state: 'critical', risk: 'Uncontrolled postpartum haemorrhage' }],
+    },
+    {
+      id: 'admission',
+      atMin: 20,
+      kind: 'admission',
+      patientId: 'bed-5',
+      title: 'Bed 5 — post-operative patient arrives from recovery',
+      detail: 'Day-case laparoscopy, drowsy, drain in situ, blood pressure 96/58 and pulse 102.',
+      urgency: 2,
+      windowMin: 20,
+      choices: [
+        { id: 'full-admission', label: 'Full admission check: airway, obs, drain, pain, allergies, documentation', correct: true, minutes: 12, effects: [{ patientId: 'bed-5', state: 'admitted', note: 'Admission completed and documented.' }], note: 'An admission check is what catches the drain and the low pressure.' },
+        { id: 'quick-look', label: 'A quick look and come back later', minutes: 2, effects: [{ patientId: 'bed-5', risk: 'Admission not checked' }], note: 'A quick look is not an admission assessment.' },
+      ],
+      unhandled: [{ patientId: 'bed-5', state: 'admitted', risk: 'Patient admitted without a nursing assessment' }],
+    },
+    {
+      id: 'medication-round',
+      atMin: 30,
+      kind: 'medication-round',
+      title: 'The 10:00 medication round is due',
+      detail: 'Eight patients on the board, two of them on insulin and one on IV antibiotics.',
+      urgency: 2,
+      windowMin: 30,
+      choices: [
+        { id: 'round-safely', label: 'Do the round with the chart, checking allergies and the insulin against the glucose', correct: true, minutes: 18, effects: [{ note: 'Medication round completed safely.' }], note: 'The round is where the insulin and glucose meet.' },
+        { id: 'round-fast', label: 'Rush the round before the next emergency', minutes: 8, effects: [{ patientId: 'bed-4', risk: 'Insulin given without checking the glucose' }], note: 'A rushed round is how insulin reaches a hypoglycaemic patient.' },
+      ],
+      unhandled: [{ risk: 'Medication round missed' }],
+    },
+    {
+      id: 'colleague-call',
+      atMin: 38,
+      kind: 'interruption',
+      title: 'A colleague asks for help with a collapsed patient in the next bay',
+      detail: 'You are the nearest nurse. It will take a few minutes you have not got.',
+      urgency: 2,
+      windowMin: 12,
+      choices: [
+        { id: 'help-and-handover', label: 'Go, after telling a colleague which of your beds is most at risk', correct: true, minutes: 8, effects: [{ note: 'Helped next door; your beds were covered.' }], note: 'You can leave if you say who is watching your patients.' },
+        { id: 'ignore', label: 'Stay with your own patients and ignore it', minutes: 1, effects: [{ risk: 'A colleague left alone at a collapse' }], note: 'Staying is defensible only if you hand over first.' },
+      ],
+      unhandled: [{ risk: 'A colleague was left without help' }],
+    },
+    {
+      id: 'sepsis-review',
+      atMin: 45,
+      kind: 'reassessment',
+      patientId: 'bed-3',
+      title: 'Bed 3 — still confused, temperature climbing',
+      detail: 'The sepsis screen was started earlier; nobody has rechecked the observations.',
+      urgency: 2,
+      windowMin: 25,
+      choices: [
+        { id: 'repeat-obs', label: 'Repeat the observations, check the lactate and escalate if not improving', correct: true, minutes: 10, effects: [{ patientId: 'bed-3', field: 'temp', delta: -0.4, state: 'improving' }, { patientId: 'bed-3', note: 'Sepsis review repeated and escalated.' }], note: 'Reassessment is the sepsis bundle.' },
+        { id: 'wait', label: 'Leave it until the end of the shift', minutes: 1, effects: [{ patientId: 'bed-3', field: 'sbp', delta: -8, state: 'deteriorating' }], note: 'Sepsis does not wait for the end of the shift.' },
+      ],
+      unhandled: [{ patientId: 'bed-3', field: 'sbp', delta: -12, state: 'critical', risk: 'Septic deterioration unreviewed' }],
+    },
+    {
+      id: 'hypo-round',
+      atMin: 55,
+      kind: 'deterioration',
+      patientId: 'bed-4',
+      title: 'Bed 4 — sweating and confused after the insulin',
+      detail: 'The patient is clammy and slow to answer. The morning insulin went in during the round.',
+      urgency: 1,
+      windowMin: 10,
+      choices: [
+        { id: 'check-treat', label: 'Check the capillary glucose and treat if below 4 mmol/L, recheck in 15 minutes', correct: true, minutes: 9, effects: [{ patientId: 'bed-4', field: 'glucose', delta: 1.8, state: 'improving' }], note: 'Treat the low glucose and recheck — the hypoglycaemia sequence.' },
+        { id: 'give-insulin', label: 'Give the next insulin dose as charted', minutes: 3, effects: [{ patientId: 'bed-4', field: 'glucose', delta: -1, state: 'critical', risk: 'Severe hypoglycaemia' }], note: 'More insulin into a hypoglycaemic patient is the dangerous choice.' },
+      ],
+      unhandled: [{ patientId: 'bed-4', field: 'glucose', delta: -1.2, state: 'critical', risk: 'Untreated hypoglycaemia' }],
+    },
+    {
+      id: 'escalate-pph',
+      atMin: 70,
+      kind: 'escalation',
+      patientId: 'bed-2',
+      title: 'Bed 2 — the bleeding has not stopped: who do you call?',
+      detail: 'The obstetric team needs to know now, not at the end of the shift.',
+      urgency: 1,
+      windowMin: 10,
+      choices: [
+        { id: 'call-team', label: 'Call the obstetric registrar and the anaesthetist, and stay with the patient', correct: true, minutes: 6, effects: [{ patientId: 'bed-2', state: 'improving', note: 'Obstetric team at the bedside.' }], note: 'Escalation is a clinical action, not paperwork.' },
+        { id: 'note-it', label: 'Write it in the notes and mention it at the ward round', minutes: 2, effects: [{ patientId: 'bed-2', risk: 'Haemorrhage escalated only on paper' }], note: 'A note is not an escalation.' },
+      ],
+      unhandled: [{ patientId: 'bed-2', field: 'sbp', delta: -10, state: 'critical', risk: 'Escalation delayed in a haemorrhaging patient' }],
+    },
+    {
+      id: 'discharge',
+      atMin: 85,
+      kind: 'discharge',
+      patientId: 'bed-5',
+      title: 'Bed 5 — fit for discharge, needs a discharge check',
+      detail: 'The patient is ready to go home. Someone has to do the discharge properly.',
+      urgency: 3,
+      windowMin: 35,
+      choices: [
+        { id: 'discharge-check', label: 'Discharge check: obs, wound, drain, analgesia, advice and documentation', correct: true, minutes: 10, effects: [{ patientId: 'bed-5', state: 'discharged', note: 'Discharged with a completed check.' }], note: 'A discharge check is the last chance to catch a problem.' },
+        { id: 'let-them-go', label: 'Let them go — the bed is needed', minutes: 2, effects: [{ patientId: 'bed-5', risk: 'Discharged without a check' }], note: 'The bed being needed is not a discharge assessment.' },
+      ],
+      unhandled: [{ patientId: 'bed-5', risk: 'Discharged without a nursing check' }],
+    },
+    {
+      id: 'ward-emergency',
+      atMin: 95,
+      kind: 'emergency',
+      title: 'Emergency bell — bay 2, patient on the floor',
+      detail: 'You do not know which patient it is yet. Someone has to go now.',
+      urgency: 1,
+      windowMin: 5,
+      choices: [
+        { id: 'go-now', label: 'Go now, taking the emergency trolley and calling for help on the way', correct: true, minutes: 10, effects: [{ note: 'Emergency attended with the trolley and help.' }], note: 'An emergency bell is the one thing that always comes first.' },
+        { id: 'finish-first', label: 'Finish the documentation you are in the middle of', minutes: 4, effects: [{ risk: 'Emergency bell answered late' }], note: 'Documentation never comes before an emergency bell.' },
+      ],
+      unhandled: [{ risk: 'Emergency bell unanswered' }],
+    },
+  ],
+};
