@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Image, StyleSheet, Text, TextInput, View } from 'react-native';
 import AppNavigator from './src/navigation/AppNavigator';
 import { ProgressProvider } from './src/state/ProgressContext';
@@ -9,6 +9,8 @@ import { OwnerProvider } from './src/state/OwnerContext';
 import { COLORS } from './src/theme';
 import { parseVerifyHash } from './src/engine/certificate';
 import { parseAuthError, parseRecoveryLink, hashWithoutAuth } from './src/student/authLinks';
+import { signInStudent } from './src/student/remote';
+import { loadStudentSession, saveStudentSession } from './src/student/account';
 
 /**
  * A verification link must open the certificate on a cold load, with no account
@@ -39,6 +41,23 @@ InputAny.defaultProps = { ...(InputAny.defaultProps ?? {}), maxFontSizeMultiplie
  */
 function GatedNavigator() {
   const { loaded, profile, signedIn } = useProfile();
+
+  // A learner who confirmed their email comes back to an app that already has
+  // their profile but no server session. Sign that account in quietly, with the
+  // password they chose at sign-up, so their record syncs without being asked
+  // for the same password twice.
+  useEffect(() => {
+    if (!loaded || !profile?.email || !profile?.localPin) return;
+    let cancelled = false;
+    void loadStudentSession().then(async (stored) => {
+      if (cancelled || stored) return;
+      const result = await signInStudent(profile.email as string, profile.localPin as string);
+      if (!cancelled && result.ok) await saveStudentSession(result.session);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [loaded, profile?.email, profile?.localPin]);
   // A verification link outranks the profile gate: an employer with no account
   // still has to see the record.
   if (BOOT_VERIFY_ID) return <AppNavigator verifyId={BOOT_VERIFY_ID} initialRouteName="Main" />;

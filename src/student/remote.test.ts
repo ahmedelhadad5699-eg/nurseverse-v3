@@ -92,3 +92,32 @@ test('a new password shorter than 8 characters never reaches the server', async 
   expect(result.ok).toBe(false);
   expect(fetchImpl).not.toHaveBeenCalled();
 });
+
+test('sign-up tells Supabase where to send the learner back to, so the link is not a 404', async () => {
+  const g = globalThis as unknown as { window?: unknown };
+  const previous = g.window;
+  g.window = { location: { origin: 'https://app.example', pathname: '/nurseverse-v3/' } };
+  try {
+    const fetchImpl = jest.fn(async () => reply(200, { access_token: 't', user: { id: 'u-1' } }));
+    await signUpStudent('new@example.com', 'password123', fetchImpl as unknown as typeof fetch, CONFIG);
+    const [url] = fetchImpl.mock.calls[0] as unknown as [string];
+    expect(url).toContain('/auth/v1/signup?redirect_to=');
+    expect(decodeURIComponent(url)).toContain('redirect_to=https://app.example/nurseverse-v3/');
+  } finally {
+    g.window = previous;
+  }
+});
+
+test('a password reset email is also pinned to the app address', async () => {
+  const g = globalThis as unknown as { window?: unknown };
+  const previous = g.window;
+  g.window = { location: { origin: 'https://app.example', pathname: '/nurseverse-v3/' } };
+  try {
+    const fetchImpl = jest.fn(async () => reply(200, {}));
+    await requestPasswordReset('learner@example.com', fetchImpl as unknown as typeof fetch, CONFIG);
+    const [url] = fetchImpl.mock.calls[0] as unknown as [string];
+    expect(decodeURIComponent(url)).toContain('/auth/v1/recover?redirect_to=https://app.example/nurseverse-v3/');
+  } finally {
+    g.window = previous;
+  }
+});

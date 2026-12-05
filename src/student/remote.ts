@@ -27,6 +27,26 @@ export interface StudentSession {
 }
 
 /**
+ * Where the emailed link should send the learner back to.
+ *
+ * Without this the project's own Site URL is not what decides: the request goes
+ * out from the browser, and the link came back pointing at the bare host
+ * (https://ahmedelhadad5699-eg.github.io/), which is a GitHub 404 - the learner
+ * confirmed their address and landed nowhere. Passing redirect_to explicitly
+ * pins it to the app's own address, which is also on the project's allow list.
+ */
+export function appRedirectUrl(): string | null {
+  if (typeof window === 'undefined' || !window.location || !window.location.origin) return null;
+  const path = (window.location.pathname || '/').replace(/index\.html$/, '');
+  return `${window.location.origin}${path.endsWith('/') ? path : `${path}/`}`;
+}
+
+function withRedirect(path: string): string {
+  const target = appRedirectUrl();
+  return target ? `${path}${path.includes('?') ? '&' : '?'}redirect_to=${encodeURIComponent(target)}` : path;
+}
+
+/**
  * Supabase answers 429 (or says "rate limit") when the project's email send
  * limit is used up. That is a wait, not a mistake the learner made, so it gets
  * its own sentence with a time in it - and nothing in the app retries on its own.
@@ -57,7 +77,7 @@ function authHeaders(config: ReviewApi): Record<string, string> {
 }
 
 async function tokenFor(
-  path: 'signup' | 'token?grant_type=password',
+  path: string,
   email: string,
   password: string,
   fetchImpl: typeof fetch,
@@ -117,7 +137,7 @@ export async function signUpStudent(
   if (!config.url || !config.key) return { ok: false, reason: 'Sign-up is not configured in this build.' };
   if (!email.trim() || password.length < 8) return { ok: false, reason: 'Use an email and a password of 8 characters or more.' };
   try {
-    const { res, body } = await tokenFor('signup', email, password, fetchImpl, config);
+    const { res, body } = await tokenFor(withRedirect('signup'), email, password, fetchImpl, config);
     if (!res.ok) {
       const message = (body as unknown as { msg?: string; message?: string } | null)?.msg ?? (body as unknown as { message?: string } | null)?.message;
       if (isRateLimited(res.status, message)) return { ok: false, reason: rateLimitReason() };
@@ -147,7 +167,7 @@ export async function requestPasswordReset(
   if (!config.url || !config.key) return { ok: false, reason: 'Sign-in is not configured in this build.' };
   if (!email.trim()) return { ok: false, reason: 'Enter your email address.' };
   try {
-    const res = await fetchImpl(`${config.url}/auth/v1/recover`, {
+    const res = await fetchImpl(`${config.url}/auth/v1/${withRedirect('recover')}`, {
       method: 'POST',
       headers: authHeaders(config),
       body: JSON.stringify({ email: email.trim() }),
