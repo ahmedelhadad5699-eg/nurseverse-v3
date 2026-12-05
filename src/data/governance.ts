@@ -6,6 +6,8 @@
 //
 // Nothing in this module decides clinical truth: it only records status.
 
+import type { ClinicalStage } from '../engine/clinicalReview';
+
 export type ReviewStatus = 'draft' | 'unreviewed' | 'in-review' | 'reviewed';
 
 export interface Governance {
@@ -20,6 +22,14 @@ export interface Governance {
   reviewer?: string;
   /** Anything the reviewer or author needs to know. */
   note?: string;
+  /**
+   * The stage in the clinical review lifecycle, when the item has one.
+   *
+   * `reviewStatus` is the older four-value vocabulary and cannot tell a safety
+   * pass from a publish. When an item records its real stage, that is what the
+   * review record uses; `reviewStatus` stays as the fallback.
+   */
+  stage?: ClinicalStage;
 }
 
 export const REVIEW_STATUS_LABELS: Record<ReviewStatus, string> = {
@@ -31,8 +41,8 @@ export const REVIEW_STATUS_LABELS: Record<ReviewStatus, string> = {
 
 /** True when the content must not be presented as validated guidance. */
 export function needsReview(governance: Governance | undefined): boolean {
-  if (!governance) return true;
-  return governance.reviewStatus !== 'reviewed';
+  const stage = stageOf(governance);
+  return stage !== 'approved' && stage !== 'published';
 }
 
 /** Short badge text for a card. */
@@ -55,4 +65,25 @@ export function governanceLine(governance: Governance | undefined): string {
   if (governance.reviewer) parts.push(`reviewer: ${governance.reviewer}`);
   if (governance.reviewDate) parts.push(`reviewed ${governance.reviewDate}`);
   return parts.join(' · ');
+}
+
+/**
+ * The clinical review stage an item is actually in.
+ *
+ * An explicit `stage` always wins. Otherwise the four-value `reviewStatus` is
+ * mapped onto the lifecycle without ever promoting anything: reviewed content
+ * counts as approved, content in review counts as clinical review, and
+ * everything else, including no governance record at all, is a draft.
+ */
+export function stageOf(governance: Governance | undefined): ClinicalStage {
+  if (!governance) return 'draft';
+  if (governance.stage) return governance.stage;
+  switch (governance.reviewStatus) {
+    case 'reviewed':
+      return 'approved';
+    case 'in-review':
+      return 'clinical_review';
+    default:
+      return 'draft';
+  }
 }

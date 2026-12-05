@@ -157,10 +157,18 @@ the repository from Phases 6, 6.5, 7A and 7H:
 
 ### What C still has to add
 
-1. Skills and scenarios have no `evidenceMeta` equivalent: their `governance`
+1. ~~Skills and scenarios have no `evidenceMeta` equivalent: their `governance`
    block uses the older four-value vocabulary (`draft`, `unreviewed`,
    `in-review`, `reviewed`), so a skill that passed the safety pass and a skill
-   that was never opened look the same on screen.
+   that was never opened look the same on screen.~~ Done: `Governance` now takes
+   an optional `stage`, and `stageOf()` in `src/data/governance.ts` is the one
+   mapping everything else uses. `reviewStatus` stays as the fallback and is
+   never promoted past approved; `in-review` now maps to `clinical_review`
+   instead of collapsing to draft, and `needsReview()` reads the same stage, so
+   an item that records `published` stops being labelled REVIEW REQUIRED.
+   `src/data/clinicalRegistry.ts` uses it for skills and scenarios.
+   `src/data/governance.test.ts` pins the mapping. No content record changes
+   stage as a result, because nothing in the shipped content is `in-review`.
 2. `content_reviews` (free-text reviewer, four statuses) and `clinical_reviews`
    (named reviewer from `reviewer_roles`) both exist. Two review tables with
    different rules is a governance hazard: one of them should be retired.
@@ -178,4 +186,14 @@ needs a real nurse or physician (or the owner's own clinical reviewer) to sign
 in and sign. Worth settling early with the owner, because it also decides what
 can honestly be shown for section E (validating the 8 skills) and section H
 (credentials that cite a review).
+
+### Suite after the C start
+
+876 tests in 88 suites, `tsc --noEmit` clean.
+
+### Not on the live site yet
+
+`7fa1a27` and the governance mapping above changed main but the gh-pages bundle
+is still the Gate 0 build. Deploy at the start of the next run, before any live
+proof, so the site and main match.
 

@@ -9,6 +9,7 @@
 // This module holds no clinical judgment. It copies the source, version,
 // objective and competency mapping the content already carries into the review
 // workflow record.
+import { stageOf } from './governance';
 import { SCENARIOS } from './scenarios';
 import { SKILLS } from './skills';
 import type { Scenario } from '../engine/simulation';
@@ -45,7 +46,7 @@ export function skillRecord(skill: Skill): ClinicalRecord {
     id: skill.id,
     kind: 'skill',
     version: skill.version,
-    stage: skill.governance.reviewStatus === 'reviewed' ? 'approved' : 'draft',
+    stage: stageOf(skill.governance),
     source: skill.governance.source,
     reference: skill.references[0],
     objective: skill.objectives[0],
@@ -64,7 +65,7 @@ export function scenarioRecord(scenario: Scenario): ClinicalRecord {
     id: scenario.id,
     kind: 'scenario',
     version: scenario.governance?.version ?? '0.1.0',
-    stage: scenario.governance?.reviewStatus === 'reviewed' ? 'approved' : 'draft',
+    stage: stageOf(scenario.governance),
     source: scenario.governance?.source ?? scenario.sourceNote,
     reference: scenario.sourceLessonIds?.[0],
     objective: scenario.objectives?.[0],
