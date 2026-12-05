@@ -7724,7 +7724,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "أعد التمثيل بعده لاستعادة الإتقان"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 5-year-old girl has been in hospital for two weeks after a road accident. She has stopped playing, will not let the play specialist near her and lies facing the wall. She has a drip and a cast on her leg.",
+      patientAr: "بنت 5 سنين في المستشفى من أسبوعين بعد حادثة طريق. بطّلت تلعب، ومش بتخلي أخصائي اللعب يقرب منها، ونايمة في وش الحيطة. عندها محاليل وجبس في رجلها.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.0 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "118/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "17 kg, down 0.5 kg"
+        },
+        {
+          label: "Play",
+          labelAr: "اللعب",
+          value: "stopped"
+        },
+        {
+          label: "Appetite",
+          labelAr: "الشهية",
+          value: "picking at food"
+        },
+        {
+          label: "Sleep",
+          labelAr: "النوم",
+          value: "wakes often"
+        }
+      ],
+      reasoningEn: "Play is how a five-year-old processes what has happened, and a child who has stopped playing and turned to the wall is telling you that she is not coping rather than that she is quiet. The play specialist is part of the team, and the way in is the play that is familiar to her rather than a conversation about the accident: the doll, the bandage, the doctor's kit, and the same story acted out until it stops being frightening. Nothing is forced, and the first goal is that she lets someone sit near her. The change in play, eating and sleep is recorded as an observation and reported, because it is a sign that needs a plan rather than waiting for her to settle.",
+      reasoningAr: "اللعب هو طريقة بنت 5 سنين تفهم اللي حصل، والطفلة اللي بطّلت تلعب ونامت في وش الحيطة بتقولك إنها مش قادرة تتعامل مش إنها هادية. أخصائي اللعب جزء من الفريق، والطريق هو اللعب المألوف لها مش كلام عن الحادثة: العروسة، والشاش، وشنطة الدكتور، ونفس الحكاية بتتعمل لحد ما تبطّل تخوّف. مفيش حاجة بتتجبر، والهدف الأول إنها تسمح لحد يقعد جنبها. التغير في اللعب والأكل والنوم بيتسجل كملاحظة وبيتبلغ، لأنه علامة محتاجة خطة مش استنى لحد ما تهدى.",
+      steps: [
+        {
+          en: "Record what she does across the day: the play, the eating, the sleep, who she lets close, and record it as a change from before.",
+          ar: "سجّل بتعمل ايه على مدار اليوم: اللعب، والأكل، والنوم، ومين بتسمح له يقرب، وسجّله كتغير عن قبل."
+        },
+        {
+          en: "Report the change to the doctor and the play specialist the same shift, and record who was told and when.",
+          ar: "بلّغ الطبيب وأخصائي اللعب بالتغير نفس الوردية، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Ask the parents what she likes to play with, what she calls her toys and what calms her, and record it.",
+          ar: "اسأل الأهل بتحب تلعب بإيه، وبتسمي لعبها ايه، وايه اللي يهديها، وسجّله."
+        },
+        {
+          en: "Start with the play she knows, at the distance she allows, and record what she accepted each time.",
+          ar: "ابدأ باللعب اللي تعرفه، على المسافة اللي بتسمح بيها، وسجّل اللي قبلته كل مرة."
+        },
+        {
+          en: "Use the play to work through the accident at her pace, following her lead, and record what she acted out and how she responded.",
+          ar: "استخدم اللعب لتفهم الحادثة بسرعتها، وهي اللي تقود، وسجّل اللي مثلته واستجابتها."
+        },
+        {
+          en: "Keep the routine the same: the same times, the same carer where possible, and her own things around her, and record it.",
+          ar: "خلّي الروتين زي ما هو: نفس الأوقات، ونفس اللي بيرعاها لو ممكن، وحاجاتها حواليها، وسجّله."
+        },
+        {
+          en: "Involve the parents in the play and in the routine as the protocol says, and record what they did.",
+          ar: "شارك الأهل في اللعب والروتين زي ما البروتوكول بيقول، وسجّل عملوا ايه."
+        },
+        {
+          en: "Record the plan and the review, and hand over what she accepted and what she refused, so the next shift does not start again.",
+          ar: "سجّل الخطة والمراجعة، وسلّم اللي قبلته واللي رفضته، عشان الوردية الجاية ما تبدأش من الأول."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Asking her to talk about the accident.",
+          ar: "تطلب منها تتكلم عن الحادثة."
+        },
+        {
+          en: "Bringing the play specialist in without asking what she likes.",
+          ar: "تجيب أخصائي اللعب بدون سؤال بتحب ايه."
+        },
+        {
+          en: "Deciding she is quiet and leaving her.",
+          ar: "تقرر إنها هادية وتسيبها."
+        },
+        {
+          en: "Forcing the play when she turns away.",
+          ar: "تجبر اللعب لما تحول وشها."
+        },
+        {
+          en: "Changing the routine every day.",
+          ar: "تغير الروتين كل يوم."
+        }
+      ],
+      escalate: [
+        {
+          en: "A child who stops eating and drinking, stops responding to her parents, or does not sleep at all needs the team and the mental health support told the same day.",
+          ar: "طفلة بطّلت الأكل والشرب، أو مش بتستجيب لأهلها، أو مش بتنام خالص، لازم الفريق ودعم الصحة النفسية يتقالهم نفس اليوم."
+        },
+        {
+          en: "A child who talks about dying, or whose play is only about dying, needs immediate senior review.",
+          ar: "طفلة بتتكلم عن الموت، أو لعبها كله عن الموت، محتاجة مراجعة senior فورية."
+        },
+        {
+          en: "A change in the observations, the wound or the cast needs medical review before it is put down to her mood.",
+          ar: "تغير في العلامات أو الجرح أو الجبس محتاج مراجعة طبية قبل ما يتحسب على مزاجها."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does play matter when she is this ill?",
+          qAr: "اللعب مهم ليه وهي تعبانة كده؟",
+          a: "Play is how a child this age understands what happened and gets some control back. A child who has stopped playing is not settling, she is stuck, and the play is the way to help her move.",
+          aAr: "اللعب هو طريقة الطفل في السن دي يفهم اللي حصل ويرجع له شوية تحكم. الطفلة اللي بطّلت تلعب مش بتستقر، هي واقفة مكانها، واللعب هو الطريق اللي نساعدها تتحرك."
+        },
+        {
+          q: "Shouldn't we ask her what happened?",
+          qAr: "مش المفروض نسألها حصل ايه؟",
+          a: "Not as a question she has to answer. She shows it in the play when she is ready, and following her lead is what makes it safe. Being asked directly before she is ready can make her shut down more.",
+          aAr: "مش كسؤال لازم تجاوب عليه. هي بتوريه في اللعب لما تكون جاهزة، واتباعها هي اللي بيخلي ده آمن. السؤال المباشر قبل ما تكون جاهزة ممكن يقفلها أكتر."
+        },
+        {
+          q: "What can we do when we visit?",
+          qAr: "نعمل ايه واحنا بنزورها؟",
+          a: "Bring her own things, keep the same times, play what she plays and let her lead. Being predictable is what makes the ward feel less frightening.",
+          aAr: "جيبوا حاجاتها، وخلّوا نفس الأوقات، والعبوا اللي هي بتلعبه وسيبوها هي تقود. الثبات هو اللي بيخلي القسم أقل خوف."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-034",
@@ -7824,7 +7962,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "اتبع الممارسات الثقافية وقدم دعم الفقد"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 7-year-old boy with a brain tumour that has come back is now sleepy most of the day, is not eating and has pain that is not controlled. The team has agreed with the family that the aim is comfort. His mother asks whether stopping the fluids means they are giving up on him.",
+      patientAr: "ولد 7 سنين عنده ورم في المخ رجع تاني، ودلوقتي نعسان معظم اليوم، ومش بياكل، وعنده ألم مش متحكم فيه. الفريق اتفق مع الأسرة إن الهدف هو الراحة. أمه بتسأل إذا كان وقف المحاليل معناه إنهم بيستسلموا له.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.4 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "132/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "28/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "93% on air"
+        },
+        {
+          label: "Consciousness",
+          labelAr: "الوعي",
+          value: "sleepy, wakes to voice"
+        },
+        {
+          label: "Pain score",
+          labelAr: "درجة الألم",
+          value: "7/10 when awake"
+        },
+        {
+          label: "Intake",
+          labelAr: "المدخول",
+          value: "sips only"
+        },
+        {
+          label: "Urine output",
+          labelAr: "كمية البول",
+          value: "small, dark"
+        }
+      ],
+      reasoningEn: "When the aim of care changes to comfort, the nursing does not stop: it changes. The pain is treated on the assessment with the medicines the plan names, given regularly rather than only when he cries, and the other symptoms, the sickness, the secretions and the breathlessness, are treated as they come. Stopping the fluids and the food is not giving up: at this stage they do not help him and can make the breathlessness and the swelling worse, and mouth care and small sips of what he wants do more. The mother's question is answered honestly and recorded, and the family is part of every decision. What is recorded is what he is comfortable with, what he is not, and what the family was told.",
+      reasoningAr: "لما هدف الرعاية يتغير للراحة، التمريض ما بيقفش: بيتغير. الألم بيتعالج على التقييم بالأدوية اللي الخطة بتسميها، بانتظام مش لما يعيّط بس، والعلامات التانية، الترجيع والإفرازات والنهجان، بتتعالج لما تيجي. وقف السوائل والأكل مش استسلام: في المرحلة دي مش بيساعدوه وممكن يوحّشوا النهجان والتورم، ورعاية الفم وشرب رشفات صغيرة من اللي هو عايزه بيعملوا أكتر. سؤال الأم بيترد عليه بصدق وبيتسجل، والأسرة جزء من كل قرار. اللي بيتسجل هو هو مرتاح بايه، ومش مرتاح بايه، واللي اتقال للأسرة.",
+      steps: [
+        {
+          en: "Assess and record the pain and the other symptoms at the interval the plan sets, and record what he is like when he is awake.",
+          ar: "قيّم وسجّل الألم والعلامات التانية في الفاصل اللي الخطة بتحدده، وسجّل هو عامل ايه لما يكون صاحي."
+        },
+        {
+          en: "Give the medicines the plan names on the regular times it sets, and record the dose, the time and the response, and do not wait for him to cry.",
+          ar: "ادي الأدوية اللي الخطة بتسميها في الأوقات المنتظمة اللي بتحددها، وسجّل الجرعة والوقت والاستجابة، وما تستناش لما يعيّط."
+        },
+        {
+          en: "Report any pain or symptom that is not controlled to the doctor the same shift, and record who was told and what changed.",
+          ar: "بلّغ الطبيب بأي ألم أو علامة مش متحكمة نفس الوردية، وسجّل مين اتبلغ واتغير ايه."
+        },
+        {
+          en: "Do the mouth care at the interval the plan sets and record it, because it is what keeps him comfortable when he is not drinking.",
+          ar: "اعمل رعاية الفم في الفاصل اللي الخطة بتحدده وسجّلها، لأنها اللي بتخليه مرتاح وهو مش بيشرب."
+        },
+        {
+          en: "Offer small sips and what he asks for, and record what he takes and what he refuses, without pushing.",
+          ar: "اعرض رشفات صغيرة واللي هو بيطلبه، وسجّل اللي بياخده واللي بيرفضه، بدون إجبار."
+        },
+        {
+          en: "Answer the mother's question honestly and record what she was told, and record who else in the family needs to hear it.",
+          ar: "رد على سؤال الأم بصدق وسجّل اللي اتقالها، وسجّل مين تاني في الأسرة محتاج يسمعه."
+        },
+        {
+          en: "Ask the family what matters to them, what he likes and what they want for him, and record it, and follow it where it is safe.",
+          ar: "اسأل الأسرة ايه المهم ليهم، وهو بيحب ايه، وعايزين له ايه، وسجّله، واتبعه حيث آمن."
+        },
+        {
+          en: "Record the plan, the review and the handover, including what was agreed with the family, so every shift gives the same care.",
+          ar: "سجّل الخطة والمراجعة والتسليم، بما فيه اللي اتفق عليه مع الأسرة، عشان كل وردية تدي نفس الرعاية."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Waiting for him to cry before giving the pain medicine.",
+          ar: "تستنى يعيّط قبل ما تدي المسكن."
+        },
+        {
+          en: "Saying 'there is nothing more we can do' to the family.",
+          ar: "تقول للأسرة 'مفيش حاجة تانية نعملها'."
+        },
+        {
+          en: "Pushing food and fluids because they are part of care.",
+          ar: "تجبر الأكل والسوائل لأنهم جزء من الرعاية."
+        },
+        {
+          en: "Not doing mouth care because he is not eating.",
+          ar: "ما تعملش رعاية الفم لأنه مش بياكل."
+        },
+        {
+          en: "Telling the family what was decided without them.",
+          ar: "تقول للأسرة اللي اتقرر بدونهم."
+        }
+      ],
+      escalate: [
+        {
+          en: "Pain, breathlessness, sickness or restlessness that is not controlled by the plan needs the doctor the same shift, because comfort is the aim and it is treatable.",
+          ar: "ألم أو نهجان أو ترجيع أو عدم راحة مش متحكم فيه بالخطة محتاج الطبيب نفس الوردية، لأن الراحة هي الهدف وهي قابلة للعلاج."
+        },
+        {
+          en: "A seizure, bleeding or a sudden change needs the plan for the emergency that was agreed with the family, followed as written.",
+          ar: "تشنج، أو نزيف، أو تغير مفاجئ، محتاج خطة الطوارئ اللي اتفق عليها مع الأسرة، تتتبع زي ما هي مكتوبة."
+        },
+        {
+          en: "A family member who cannot cope, or a conflict about the plan, needs the team told at once.",
+          ar: "فرد في الأسرة مش قادر يتعامل، أو خلاف على الخطة، لازم الفريق يتقاله فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Does stopping the fluids mean you are giving up?",
+          qAr: "وقف المحاليل معناه إنكم استسلمتوا؟",
+          a: "No. It means the aim has changed from treating the illness to keeping him comfortable, and at this stage the fluids do not help him and can make the breathing and the swelling worse. Everything that keeps him comfortable continues.",
+          aAr: "لأ. معناه إن الهدف اتغير من علاج المرض لراحته، وفي المرحلة دي السوائل مش بتساعده وممكن توحّش التنفس والتورم. كل حاجة بتخليه مرتاح مستمرة."
+        },
+        {
+          q: "Will he be in pain?",
+          qAr: "هيبقى عنده ألم؟",
+          a: "The medicine is given at regular times so the pain does not build up, not only when he shows it, and it is checked and adjusted. If he is ever uncomfortable, that is reported the same shift.",
+          aAr: "الدوا بيتدي في أوقات منتظمة عشان الألم ما يتراكمش، مش لما يوريه بس، وبيتفحص وبيتعدل. لو حس بعدم راحة، بيتبلغ نفس الوردية."
+        },
+        {
+          q: "What can we do for him?",
+          qAr: "نعمل له ايه؟",
+          a: "Be with him, talk to him, keep him warm and clean, do his mouth care, play what he likes quietly, and tell us what matters to you. Those are the things that matter now, and they are real care.",
+          aAr: "خليكوا معاه، واتكلموا معاه، ودفّوه ونضّفوه، واعملوا رعاية فمه، والعبوا اللي بيحبه بهدوء، وقولولنا ايه المهم ليكم. دي الحاجات المهمة دلوقتي، وهي رعاية حقيقية."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-035",
@@ -7924,7 +8200,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "الإصابة غير المفسرة تحتاج مراجعة حماية"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 3-year-old boy is brought after he swallowed a button battery from a toy. He is drooling and will not swallow. The battery was in the toy an hour ago. He is otherwise well and his observations are normal.",
+      patientAr: "ولد 3 سنين جاي بعد ما بلع بطارية زرار من لعبة. بيسيل ريق ومارضي يبلع. البطارية كانت في اللعبة من ساعة. غير كده كويس وعلاماته طبيعية.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.9 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "116/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Drooling",
+          labelAr: "سيلان الريق",
+          value: "present"
+        },
+        {
+          label: "Swallowing",
+          labelAr: "البلع",
+          value: "refuses"
+        },
+        {
+          label: "Time since",
+          labelAr: "الوقت من البلع",
+          value: "about 1 hour"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "14 kg"
+        }
+      ],
+      reasoningEn: "A button battery is not like another swallowed object: in the oesophagus it causes a burn within a couple of hours, and drooling and refusing to swallow suggest it is stuck there. This is an emergency that needs the object out, and the time matters, so the child is kept nil by mouth and taken for the X-ray and the removal the protocol names without delay. Nothing is done to make it pass, and nothing is given by mouth. The prevention advice is part of the care: the toys with battery compartments that a child can open, the remote controls, the watches and the spare batteries are the usual sources, and the family is told what to do with them.",
+      reasoningAr: "بطارية الزرار مش زي أي حاجة بتتبلع: في المرئ بتعمل حرق في كام ساعة، وسيلان الريق ورفض البلع بيقولوا إنها واقفة هناك. دي طوارئ محتاجة إخراج الجسم، والوقت مهم، فالطفل بيفضل صايم وبيتاخد للأشعة والإخراج اللي البروتوكول بيسميهم بدون تأخير. مفيش حاجة بتتعمل عشان تعدي، ومفيش حاجة بتتدي بالفم. نصيحة الوقاية جزء من الرعاية: اللعب اللي بيت فيها بطاريات الطفل يقدر يفتحها، والريموتات، والساعات، والبطاريات الاحتياطية هي المصادر المعتادة، والأسرة بتتقالها تعمل ايه فيها.",
+      steps: [
+        {
+          en: "Report it as an emergency at once and record the time of the swallowing and the time it was reported.",
+          ar: "بلّغ عنها كطارئ فورًا وسجّل وقت البلع ووقت التبليغ."
+        },
+        {
+          en: "Keep him nil by mouth and record it clearly on the chart and at the bedside.",
+          ar: "خلّيه صايم وسجّل ده بوضوح في الشارت وجنب السرير."
+        },
+        {
+          en: "Do not try to make him vomit, do not give food or drink and do not wait to see whether it passes, and record what was avoided.",
+          ar: "ما تحاولش ترجّعه، وما تديهوش أكل ولا شرب، وما تستناش تشوف هتعدي ولا لأ، وسجّل اللي اتعمل تجنبه."
+        },
+        {
+          en: "Take him for the X-ray the protocol names and record the time it was done and who went with him.",
+          ar: "خده للأشعة اللي البروتوكول بيسميها وسجّل وقت عملها ومين راح معاه."
+        },
+        {
+          en: "Prepare him for the removal as the protocol says and record what was explained to him and to the parents.",
+          ar: "حضّره للإخراج زي ما البروتوكول بيقول وسجّل اللي اتشرح له ولأهله."
+        },
+        {
+          en: "Record the observations, the drooling and the swallowing at the interval the protocol sets while he waits.",
+          ar: "سجّل العلامات وسيلان الريق والبلع في الفاصل اللي البروتوكول بيحدده وهو مستني."
+        },
+        {
+          en: "Give the prevention advice the protocol sets, naming the toys, the remotes and the spare batteries, and record what was taught.",
+          ar: "ادي نصيحة الوقاية اللي البروتوكول بيحددها، بتسمية اللعب والريموتات والبطاريات الاحتياطية، وسجّل اللي اتعلم."
+        },
+        {
+          en: "Record the plan, the follow-up and the safety net, and check the parents can repeat what to do if it happens again.",
+          ar: "سجّل الخطة والمتابعة وشبكة الأمان، واتأكد إن الأهل يقدروا يكرروا يعملوا ايه لو حصل تاني."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Waiting to see whether it passes.",
+          ar: "تستنى تشوف هتعدي ولا لأ."
+        },
+        {
+          en: "Giving him bread or water to push it down.",
+          ar: "تدي له عيش أو مية عشان تنزله."
+        },
+        {
+          en: "Making him vomit.",
+          ar: "تخليه يرجع."
+        },
+        {
+          en: "Treating it like any swallowed object.",
+          ar: "تتعامل معاها زي أي حاجة بتتبلع."
+        },
+        {
+          en: "Discharging him because he looks well.",
+          ar: "تصرفه لأنه شكله كويس."
+        }
+      ],
+      escalate: [
+        {
+          en: "Drooling, refusing to swallow, chest or throat pain, or difficulty breathing means it is likely stuck and needs the removal the protocol names without delay.",
+          ar: "سيلان ريق، أو رفض البلع، أو ألم في الصدر أو الزور، أو صعوبة تنفس، معناه إنها على الأغلب واقفة ومحتاجة الإخراج اللي البروتوكول بيسميه بدون تأخير."
+        },
+        {
+          en: "A battery that has been in for longer than the protocol's limit, or a child who becomes unwell, needs urgent senior review.",
+          ar: "بطارية قعدت أطول من حد البروتوكول، أو طفل تعب، محتاج مراجعة senior عاجلة."
+        },
+        {
+          en: "Vomiting blood, a black stool or severe abdominal pain needs the emergency call at once.",
+          ar: "ترجيع دم، أو براز أسود، أو ألم بطن شديد، محتاج نداء الطوارئ فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "It's only a small battery, can't we just watch him?",
+          qAr: "دي بطارية صغيرة، مش ينفع نراقبه وخلاص؟",
+          a: "No. A button battery in the food pipe causes a burn within a couple of hours, and he is drooling and not swallowing, which suggests it is there. It has to come out, and the sooner the better.",
+          aAr: "لأ. بطارية الزرار في المرئ بتعمل حرق في كام ساعة، وهو بيسيل ريقه ومش بيبلع، وده بيقول إنها هناك. لازم تخرج، وكل ما أسرع أحسن."
+        },
+        {
+          q: "Why can't he have anything to eat or drink?",
+          qAr: "ليه مينفعش ياكل ولا يشرب؟",
+          a: "Because he needs to go for the X-ray and the removal, and an empty stomach is safer for that. Food or drink can also push it or make the vomiting worse.",
+          aAr: "لأنه محتاج يروح للأشعة والإخراج، والمعدة الفاضية أأمن لكده. الأكل والشرب كمان ممكن يزقها أو يوحّش الترجيع."
+        },
+        {
+          q: "How do we stop this happening again?",
+          qAr: "نمنع ده يحصل تاني ازاي؟",
+          a: "Check every toy with a battery compartment that a child can open, keep the remotes and the watches out of reach, and store spare batteries locked away. Flat batteries are just as dangerous as new ones.",
+          aAr: "راجعوا كل لعبة فيها بيت بطارية الطفل يقدر يفتحه، وخلوا الريموتات والساعات بعيدة، وخزّنوا البطاريات الاحتياطية في مكان مقفول. البطارية الفاضية خطيرة زي الجديدة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-036",
@@ -8024,7 +8438,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "الشاب يجب أن يعرف تشخيصه"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 10-year-old boy with epilepsy is admitted after a seizure at school that lasted four minutes. He is now awake but confused and has wet himself. He takes his medicine twice a day. His mother says he has had three seizures this month.",
+      patientAr: "ولد 10 سنين عنده صرع متحجز بعد تشنج في المدرسة استمر 4 دقايق. دلوقتي صاحي لكن مشوش وبلّل نفسه. بياخد دواه مرتين يوميًا. أمه بتقول إنه جاله 3 تشنجات الشهر ده.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.1 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "104/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "22/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Consciousness",
+          labelAr: "الوعي",
+          value: "awake, confused"
+        },
+        {
+          label: "Seizure duration",
+          labelAr: "مدة التشنج",
+          value: "4 minutes"
+        },
+        {
+          label: "Seizures this month",
+          labelAr: "تشنجات الشهر",
+          value: "3"
+        },
+        {
+          label: "Medicine",
+          labelAr: "الدوا",
+          value: "twice daily, adherence unclear"
+        }
+      ],
+      reasoningEn: "A seizure that lasts four minutes is at the upper end of what is usually safe, and three in a month is a change from his usual pattern that needs to be looked at rather than accepted. The care after a seizure is the recovery position, the airway, the oxygen if needed, the observations at the protocol's intervals and the time it took him to come back to himself, and the confusion and the wetting are expected after a generalised seizure and are recorded as part of it. The medicine is asked about properly: whether he actually takes it, who gives it at school, and what happens on the days he is away, because missed doses are the commonest reason for a run of seizures. The safety advice is part of the plan: the bath, the swimming, the cycling and the climbing.",
+      reasoningAr: "التشنج اللي بيستمر 4 دقايق في الطرف الأعلى من اللي عادة آمن، وتلاتة في شهر تغير عن نمطه المعتاد ومحتاج يتبص عليه مش يتقبل. الرعاية بعد التشنج هي وضعية الاسترجاع، ومجرى الهوا، والأكسجين لو احتاج، والعلامات في فواصل البروتوكول، والوقت اللي خده لحد ما رجع لنفسه، والتشوش والتبليل متوقعين بعد تشنج شامل وبيتسجلوا كجزء منه. الدوا بيتسأل عنه صح: هل بياخده فعلًا، ومين بيديه في المدرسة، وبيحصل ايه في الأيام اللي هو بعيد، لأن الجرعات المفوّتة هي أشهر سبب لسلسلة تشنجات. نصيحة الأمان جزء من الخطة: الحمام، والعوم، والعجلة، والتسلق.",
+      steps: [
+        {
+          en: "Put him in the recovery position, check the airway and the breathing, and record the time and what you found.",
+          ar: "حطه في وضعية الاسترجاع، وافحص مجرى الهوا والتنفس، وسجّل الوقت واللي لقيته."
+        },
+        {
+          en: "Record the seizure precisely: the duration, what he did, whether it was both sides, and how long until he was himself, and record it.",
+          ar: "سجّل التشنج بدقة: المدة، وعمل ايه، وهل كان في الناحيتين، وقد ايه لحد ما رجع لنفسه، وسجّله."
+        },
+        {
+          en: "Record the observations at the protocol's interval until he is back to his baseline, and record each set with the time.",
+          ar: "سجّل العلامات في فاصل البروتوكول لحد ما يرجع لأساسه، وسجّل كل قياس بوقته."
+        },
+        {
+          en: "Report the seizure and the number this month to the doctor, and record who was told and when.",
+          ar: "بلّغ الطبيب بالتشنج وعددهم الشهر ده، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Ask about the medicine properly: who gives it, at what times, whether doses are missed at school or at weekends, and record the answers.",
+          ar: "اسأل عن الدوا صح: مين بيديه، وفي أنهي أوقات، وهل بتفوّت جرعات في المدرسة أو في الويكند، وسجّل الإجابات."
+        },
+        {
+          en: "Report any missed doses or a pattern of them to the doctor and the epilepsy team, and record it.",
+          ar: "بلّغ الطبيب وفريق الصرع بأي جرعات مفوّتة أو نمط ليها، وسجّله."
+        },
+        {
+          en: "Give the safety advice the protocol sets: the bath rather than the shower alone, the swimming with someone, the helmet on the bike, and no climbing high, and record what was taught.",
+          ar: "ادي نصيحة الأمان اللي البروتوكول بيحددها: الحمام بدل الدش لوحده، والعوم مع حد، والخوذة على العجلة، وعدم التسلق العالي، وسجّل اللي اتعلم."
+        },
+        {
+          en: "Agree the school plan with the parents and the school as the protocol says, and record what was agreed and who was contacted.",
+          ar: "اتفق على خطة المدرسة مع الأهل والمدرسة زي ما البروتوكول بيقول، وسجّل اللي اتفق عليه ومين اتصلت بيه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Holding him down during the seizure.",
+          ar: "تكبسه أثناء التشنج."
+        },
+        {
+          en: "Putting something in his mouth.",
+          ar: "تحط حاجة في بقه."
+        },
+        {
+          en: "Recording only that he had a seizure without the duration.",
+          ar: "تسجّل إنه جاله تشنج بس بدون المدة."
+        },
+        {
+          en: "Accepting 'he takes it every day' without asking who gives it and when.",
+          ar: "تقبل 'بياخده كل يوم' بدون سؤال مين بيديه وامتى."
+        },
+        {
+          en: "Not mentioning the bath and the swimming.",
+          ar: "ما تذكرش الحمام والعوم."
+        }
+      ],
+      escalate: [
+        {
+          en: "A seizure longer than the protocol's limit, one that repeats without waking in between, or breathing difficulty after it needs the emergency call at once.",
+          ar: "تشنج أطول من حد البروتوكول، أو بيتكرر بدون ما يصحى بينهم، أو صعوبة تنفس بعده، محتاج نداء الطوارئ فورًا."
+        },
+        {
+          en: "A seizure with a fever, a head injury or a new weakness on one side needs urgent review, because it is not the usual pattern.",
+          ar: "تشنج مع حرارة، أو إصابة راس، أو ضعف جديد في ناحية، محتاج مراجعة عاجلة، لأنه مش النمط المعتاد."
+        },
+        {
+          en: "A child who does not come back to himself, or who has a second seizure the same day, needs senior review.",
+          ar: "طفل مش بيرجع لنفسه، أو جاله تشنج تاني نفس اليوم، محتاج مراجعة senior."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "He takes his medicine, so why is he having more seizures?",
+          qAr: "بياخد دواه، فليه التشنجات زادت؟",
+          a: "Taking it every day is the first thing to check, and it means who gives it, at what times, and what happens at school and at weekends. If the doses are right and the seizures still increased, that is for the epilepsy team to look at.",
+          aAr: "خده كل يوم أول حاجة تتأكد، ومعناها مين بيديه، وفي أنهي أوقات، وبيحصل ايه في المدرسة والويكند. لو الجرعات مظبوطة والتشنجات لسه زادت، ده لفريق الصرع يبص عليه."
+        },
+        {
+          q: "What should the school do if it happens again?",
+          qAr: "المدرسة تعمل ايه لو حصل تاني؟",
+          a: "Time it, put him on his side, keep him safe and do not put anything in his mouth, and call for help if it goes past the time on his plan. The plan is written down and the school has it.",
+          aAr: "يوقتوا المدة، ويحطوه على جنبه، ويحافظوا على أمانه، وما يحطوش حاجة في بقه، ويطلبوا مساعدة لو زاد عن الوقت اللي في خطته. الخطة مكتوبة والمدرسة عندها."
+        },
+        {
+          q: "What about swimming and baths?",
+          qAr: "والعوم والحمام؟",
+          a: "A bath rather than a shower alone, and never unsupervised; swimming only with someone who knows he has epilepsy and is watching him. A helmet on the bike. Those are the ones that matter most at his age.",
+          aAr: "حمام مش دش لوحده، ومش لوحده أبدًا؛ والعوم بس مع حد عارف إن عنده صرع وبيراقبه. وخوذة على العجلة. دول الأهم في سنه."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-037",
