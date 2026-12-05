@@ -104,7 +104,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "راقب في كل زيارة لا مرة واحدة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 6-month-old boy is brought by his mother because he is not sitting yet and she is worried. He was born at term, feeds well and smiles at her. He holds his head steady, reaches for toys and rolls over. He has not had any immunisations since birth.",
+      patientAr: "مولود 6 شهور جاي مع أمه لأنها قلقة إنه لسه مش بيقعد. اتولد في التمام، بيرضع كويس وبيبتسم لها. بيثبت راسه، وبيوصل للألعاب، وبيتقلب. ما خدش أي تطعيمات من الولادة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "130/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "40/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "7.4 kg, on the 25th centile"
+        },
+        {
+          label: "Length",
+          labelAr: "الطول",
+          value: "66 cm, following the curve"
+        },
+        {
+          label: "Head circumference",
+          labelAr: "محيط الراس",
+          value: "43 cm"
+        },
+        {
+          label: "Development",
+          labelAr: "التطور",
+          value: "head steady, rolls, reaches, no sitting"
+        },
+        {
+          label: "Feeding",
+          labelAr: "الرضاعة",
+          value: "breastfed, no solids started"
+        }
+      ],
+      reasoningEn: "Sitting without support is usually reached between six and nine months, so at six months with a head that is steady, rolling and reaching, this is within the normal range and not a delay. What matters more is the pattern: a child who is progressing in the other milestones and following his growth curve is developing, and the visit is used to check the things that matter at this age rather than to reassure and stop. His immunisations being behind is the finding that needs action today, because the schedule is time-based and the missed doses are caught up by the protocol's rules, not restarted. The red flags for development are loss of a skill, stiffness or floppiness, not using both hands, no babbling, and no interest in faces, and none of them are here.",
+      reasoningAr: "القعود بدون سند عادة بييجي بين ست وتسع شهور، فعند ست شهور وراس ثابتة وتقلب ووصول للألعاب ده في المدى الطبيعي ومش تأخر. الأهم هو النمط: طفل بيتقدم في المهارات التانية وماشي على منحنى نموه، فبيتطور، والزيارة بتتستخدم لفحص المهم في السن ده مش للطمأنة والسلام. تطعيماته المتأخرة هي النتيجة اللي محتاجة تصرف النهاردة، لأن الجدول زمني والجرعات الفايتة بتتلحق بقواعد البروتوكول مش بتتعاد من الأول. علامات الخطر التطورية هي فقدان مهارة، أو تيبس أو رخاوة، أو عدم استخدام الإيدين الاتنين، أو مفيش مناغاة، أو مفيش اهتمام بالوجوه، ومفيش ولا واحدة منهم هنا.",
+      steps: [
+        {
+          en: "Ask and record the milestones in order: the head control, the rolling, the reaching, the babbling and the social smile, with the age each was reached.",
+          ar: "اسأل وسجّل المهارات بالترتيب: تثبيت الراس، والتقلب، والوصول، والمناغاة، والابتسامة الاجتماعية، بالعمر اللي كل واحدة اتحققت فيه."
+        },
+        {
+          en: "Measure and plot the weight, the length and the head circumference, and record the centile and the direction, because the curve says more than one point.",
+          ar: "قيس وارسم الوزن والطول ومحيط الراس، وسجّل المئين والاتجاه، لأن المنحنى بيقول أكتر من نقطة واحدة."
+        },
+        {
+          en: "Examine as the protocol says and record the tone, the hips, the eyes and the heart, because the examination is what makes the reassurance safe.",
+          ar: "افحص زي ما البروتوكول بيقول وسجّل القوة، والحوض، والعينين، والقلب، لأن الفحص هو اللي بيخلي الطمأنة آمنة."
+        },
+        {
+          en: "Explain what is expected by when, in plain words, and what would make it a concern, and record what the mother was told.",
+          ar: "اشرح المتوقع امتى بكلام بسيط، وإيه اللي يخليه مقلق، وسجّل اللي اتقال للأم."
+        },
+        {
+          en: "Cover the feeding: the start of solids at the age the protocol names, the iron-rich foods, the textures and the allergy advice, and record it.",
+          ar: "غطِّ التغذية: بداية الأكل الصلب في السن اللي البروتوكول بيسميها، والأكل الغني بالحديد، والقوام، ونصيحة الحساسية، وسجّلها."
+        },
+        {
+          en: "Deal with the immunisations: check the record, identify what is due, and give or book the catch-up exactly as the schedule says, and record it.",
+          ar: "اتعامل مع التطعيمات: راجع السجل، وحدد المستحق، وادي أو احجز اللحاق زي ما الجدول بيقول بالظبط، وسجّله."
+        },
+        {
+          en: "Cover the safety advice for this age: the car seat, the falls, the hot drinks and the small objects, and record what was taught.",
+          ar: "غطِّ نصيحة السلامة للسن ده: كرسي العربية، والوقع، والمشروبات السخنة، والأجسام الصغيرة، وسجّل اللي اتعلم."
+        },
+        {
+          en: "Set the next visit and the review, and record the plan and the mother's questions.",
+          ar: "حدد الزيارة الجاية والمراجعة، وسجّل الخطة وأسئلة الأم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her he is delayed because he is not sitting.",
+          ar: "تقولها عنده تأخر لأنه مش بيقعد."
+        },
+        {
+          en: "Reassuring her without examining him.",
+          ar: "تطمنها بدون فحصه."
+        },
+        {
+          en: "Leaving the immunisations for the next visit because he is well today.",
+          ar: "تسيب التطعيمات للزيارة الجاية لأنه كويس النهاردة."
+        },
+        {
+          en: "Starting the missed vaccines from the beginning.",
+          ar: "تبدأ التطعيمات الفايتة من الأول."
+        },
+        {
+          en: "Recording the weight without the centile or the previous point.",
+          ar: "تسجّل الوزن بدون المئين ولا النقطة السابقة."
+        }
+      ],
+      escalate: [
+        {
+          en: "Loss of a skill he had, stiffness or floppiness, or not using one hand needs developmental assessment, not reassurance.",
+          ar: "فقدان مهارة كان بيعملها، أو تيبس أو رخاوة، أو عدم استخدام إيد واحدة، محتاج تقييم تطوري مش طمأنة."
+        },
+        {
+          en: "A weight that crosses down two centile lines, or a head circumference that is not growing, needs same-day review.",
+          ar: "وزن بينزل خطين مئين، أو محيط راس مش بيكبر، محتاج مراجعة نفس اليوم."
+        },
+        {
+          en: "A baby who is not feeding, is very sleepy, or has a fever needs immediate review.",
+          ar: "بيبي مش بيرضع، أو نعسان جدًا، أو عنده حرارة، محتاج مراجعة فورية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Shouldn't he be sitting by now?",
+          qAr: "ما كانش المفروض يقعد دلوقتي؟",
+          a: "Sitting without support usually comes between six and nine months, and he is doing the things that come before it: holding his head, rolling and reaching. What matters is that he keeps gaining skills, and that is what the next visit checks.",
+          aAr: "القعود بدون سند عادة بييجي بين ست وتسع شهور، وهو بيعمل اللي بييجي قبله: تثبيت الراس والتقلب والوصول. المهم إنه يفضل يكسب مهارات، وده اللي الزيارة الجاية بتفحصه."
+        },
+        {
+          q: "When do I start giving him food?",
+          qAr: "أبدأ أديها أكل امتى؟",
+          a: "Around six months, alongside breastfeeding, starting with iron-rich soft foods and moving through the textures as he tolerates. The clinic will give you the list, and the iron matters because the milk alone does not cover it after this age.",
+          aAr: "حوالي ست شهور، مع الرضاعة، بداية بأكل طري غني بالحديد والانتقال في القوام زي ما يتحمل. العيادة هتديك القايمة، والحديد مهم لأن اللبن لوحده مش بيغطيه بعد السن ده."
+        },
+        {
+          q: "Did I harm him by delaying the vaccines?",
+          qAr: "أنا ضريته لما أخّرت التطعيمات؟",
+          a: "The doses that were missed are given now and the schedule continues from there, so nothing is lost by starting late. What matters is not delaying them further, and the record is checked so the right doses are given.",
+          aAr: "الجرعات اللي فاتت بتتدي دلوقتي والجدول بيكمل من هناك، فمفيش حاجة ضاعت بالتأخير. المهم ما تتأخرش أكتر، والسجل بيتراجع عشان الجرعات الصح تتدى."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-002",
@@ -204,7 +342,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "أطعمة الاختناق تُقطع صغيرة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "An 18-month-old girl is brought because she is not saying words yet. She points at things she wants, follows where her mother looks, and understands simple instructions. She had many ear infections in her first year. She walks well and feeds herself with her fingers.",
+      patientAr: "بنت 18 شهر جاية لأنها لسه مش بتقول كلام. بتشير على اللي عايزاه، وبتتابع فين أمها بتبص، وبتفهم أوامر بسيطة. كان عندها التهابات ودن كتير في أول سنة. بتمشي كويس وبتاكل بإيديها.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "110/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "30/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "10.2 kg, 25th centile"
+        },
+        {
+          label: "Words",
+          labelAr: "الكلام",
+          value: "no clear words, babbles"
+        },
+        {
+          label: "Understanding",
+          labelAr: "الفهم",
+          value: "follows simple instructions"
+        },
+        {
+          label: "Social",
+          labelAr: "التواصل",
+          value: "points, shares attention"
+        },
+        {
+          label: "Ears",
+          labelAr: "الودان",
+          value: "recurrent infections, no test yet"
+        }
+      ],
+      reasoningEn: "Not having words at eighteen months is the point where the assessment starts rather than where reassurance is given, because most children have a few words by then and a hearing problem is one of the commonest and most treatable reasons for a delay. Her pointing, her shared attention and her understanding are good signs, and they make a global developmental problem less likely, but they do not replace a hearing test: the repeated ear infections in the first year are exactly the history that makes hearing the first thing to check. The plan is the hearing test and the referral the protocol names, with the language stimulation the parents can start today, and a review date, rather than a wait-and-see.",
+      reasoningAr: "مفيش كلام في 18 شهر هي النقطة اللي التقييم بيبدأ منها مش الطمأنة، لأن معظم الأطفال عندهم كام كلمة ساعتها ومشكلة السمع واحدة من أشهر وأقبل أسباب التأخر للعلاج. إشارتها ومشاركتها الانتباه وفهمها علامات كويسة، وبتخلي مشكلة تطورية شاملة أقل احتمالًا، لكنها مش بديل عن فحص السمع: التهابات الودن المتكررة في أول سنة هي بالظبط التاريخ اللي بيخلي السمع أول حاجة تتفحص. الخطة فحص السمع والتحويل اللي البروتوكول بيسميه، مع تحفيز اللغة اللي الأهل يبدأوه النهاردة، وميعاد مراجعة، مش استنى ونشوف.",
+      steps: [
+        {
+          en: "Take the history in order: the babbling, the first sounds, the words, the understanding, the pointing and the play, and record the age for each.",
+          ar: "خد التاريخ بالترتيب: المناغاة، وأول الأصوات، والكلمات، والفهم، والإشارة، واللعب، وسجّل العمر لكل واحدة."
+        },
+        {
+          en: "Ask about the ears specifically: the infections, the discharge, the snoring, and whether a hearing test was ever done, and record it.",
+          ar: "اسأل عن الودان تحديدًا: الالتهابات، والإفرازات، والشخير، وهل اتعمل فحص سمع قبل كده، وسجّله."
+        },
+        {
+          en: "Report the picture to the doctor and ask for the hearing test and the referral the protocol names, and record what was requested.",
+          ar: "بلّغ الطبيب بالصورة واطلب فحص السمع والتحويل اللي البروتوكول بيسميه، وسجّل اللي اتطلب."
+        },
+        {
+          en: "Explain why the hearing comes first, in plain words, and that the test is not a punishment or a label, and record what was said.",
+          ar: "اشرح ليه السمع بييجي الأول بكلام بسيط، وإن الفحص مش عقاب ولا تصنيف، وسجّل اللي اتقال."
+        },
+        {
+          en: "Cover the language stimulation they can start today: naming, reading, singing, and responding to her attempts, and record what was taught.",
+          ar: "غطِّ تحفيز اللغة اللي يبدأوه النهاردة: التسمية، والقراءة، والغنا، والرد على محاولاتها، وسجّل اللي اتعلم."
+        },
+        {
+          en: "Cover the screen time the protocol advises against at this age, and say it plainly, because it replaces the talk she needs.",
+          ar: "غطِّ وقت الشاشات اللي البروتوكول بينصح ضده في السن ده، وقولها بوضوح، لأنه بياخد مكان الكلام اللي محتاجاه."
+        },
+        {
+          en: "Cover the ear care and the follow-up for the infections as the protocol says, and record it.",
+          ar: "غطِّ العناية بالودان والمتابعة للالتهابات زي ما البروتوكول بيقول، وسجّلها."
+        },
+        {
+          en: "Set the review date and the safety net, and record the plan and what the parents understood.",
+          ar: "حدد ميعاد المراجعة وشبكة الأمان، وسجّل الخطة واللي الأهل فهموه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling the parents she will talk when she is ready.",
+          ar: "تقول للأهل هتتكلم لما تكون جاهزة."
+        },
+        {
+          en: "Sending her for speech therapy without a hearing test.",
+          ar: "تبعتها لعلاج نطق بدون فحص سمع."
+        },
+        {
+          en: "Assuming the ear infections are unrelated to the speech.",
+          ar: "تفترض إن التهابات الودن مش متعلقة بالكلام."
+        },
+        {
+          en: "Telling the mother it is her fault for not talking to her enough.",
+          ar: "تقول للأم هي السبب إنها مش بتتكلم معاها كفاية."
+        },
+        {
+          en: "Reassuring without recording the milestones.",
+          ar: "تطمن بدون تسجيل المهارات."
+        }
+      ],
+      escalate: [
+        {
+          en: "Loss of words or skills she had, or not responding to sound at all, needs urgent assessment.",
+          ar: "فقدان كلمات أو مهارات كانت موجودة، أو عدم استجابة للصوت خالص، محتاج تقييم عاجل."
+        },
+        {
+          en: "A child who stops using gestures and eye contact, or loses social interest, needs developmental review.",
+          ar: "طفلة بطّلت تستخدم الإشارات والتواصل البصري، أو فقدت الاهتمام الاجتماعي، محتاجة مراجعة تطورية."
+        },
+        {
+          en: "Ear discharge, severe pain or a fever needs same-day review.",
+          ar: "إفرازات من الودن، أو وجع شديد، أو حرارة، محتاج مراجعة نفس اليوم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Will she talk on her own?",
+          qAr: "هتتكلم لوحدها؟",
+          a: "Many children do, but at eighteen months with no words and a history of ear infections, the right step is to check her hearing rather than wait. If the hearing is normal, the language support starts from there, and if it is not, treating it is what lets her talk.",
+          aAr: "أطفال كتير بيتكلموا، لكن في 18 شهر بدون كلام ومع تاريخ التهابات ودن، الخطوة الصح فحص سمعها مش الاستنى. لو السمع طبيعي دعم اللغة بيبدأ من هناك، ولو مش طبيعي علاجه هو اللي هيخليها تتكلم."
+        },
+        {
+          q: "Is it because we speak two languages at home?",
+          qAr: "السبب إننا بنتكلم لغتين في البيت؟",
+          a: "Two languages do not cause a language delay; a child learning two languages may have fewer words in each at first but the total is not lower. It is worth mentioning to the team, but it does not explain having no words at this age.",
+          aAr: "لغتين مش بيسببوا تأخر لغة؛ الطفل اللي بيتعلم لغتين ممكن يكون عنده كلمات أقل في كل واحدة في الأول لكن المجموع مش أقل. يستاهل تذكره للفريق، لكنه مش بيفسر إن مفيش كلام خالص في السن ده."
+        },
+        {
+          q: "What can we do at home now?",
+          qAr: "نعمل ايه في البيت دلوقتي؟",
+          a: "Talk to her about what you are doing, name things, read and sing, and respond to every sound she makes as if it were a word. Cut the screens, because they take the place of that talking. It is simple, it is free, and it works alongside the assessment.",
+          aAr: "اتكلموا معاها عن اللي بتعملوه، وسمّوا الحاجات، واقروا وغنّوا، وردوا على كل صوت بتعمله كأنه كلمة. قللوا الشاشات، لأنها بتاخد مكان الكلام ده. ده بسيط ومجاني وبيشتغل مع التقييم."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-003",
@@ -304,7 +580,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "اطرح مخاوف التطور مبكراً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 4-year-old boy is brought before starting school because his mother says he cannot hold a pencil properly, he cannot copy a circle, and he falls more than other children. He runs and climbs well, talks in sentences, and knows his colours. He was born at 34 weeks.",
+      patientAr: "ولد 4 سنين جاي قبل المدرسة لأن أمه بتقول مش بيمسك القلم صح، ومش قادر ينسخ دايرة، وبيقع أكتر من الأطفال التانيين. بيجري ويتسلق كويس، وبيتكلم بجمل، وبيعرف الألوان. اتولد في الأسبوع 34.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "100/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "15 kg, 25th centile"
+        },
+        {
+          label: "Height",
+          labelAr: "الطول",
+          value: "99 cm"
+        },
+        {
+          label: "Fine motor",
+          labelAr: "المهارات الدقيقة",
+          value: "holds pencil in fist, cannot copy circle"
+        },
+        {
+          label: "Gross motor",
+          labelAr: "المهارات الكبيرة",
+          value: "runs, climbs, frequent falls"
+        },
+        {
+          label: "Speech",
+          labelAr: "الكلام",
+          value: "sentences, understood by others"
+        }
+      ],
+      reasoningEn: "At four, a child is expected to copy a circle, hold a pencil with the fingers rather than the fist, and manage stairs and running without falling often, so the pattern here is a delay in the fine motor skills with some clumsiness rather than a global delay, because his speech and his understanding are appropriate. Being born at 34 weeks is relevant history, because preterm children are more likely to have coordination difficulties, and it is recorded rather than used as an excuse. The assessment is the examination and the referral the protocol names, with the activities the parents can do at home, and the plan for school written down so the teacher knows what to expect. The red flags are a loss of skills, weakness on one side, or a regression, and none of those are present.",
+      reasoningAr: "في أربع سنين متوقع من الطفل ينسخ دايرة، ويمسك القلم بالصوابع مش بالقبضة، ويتعامل مع السلالم والجري بدون وقوع كتير، فالنمط هنا تأخر في المهارات الدقيقة مع شوية تلبك مش تأخر شامل، لأن كلامه وفهمه مناسبين. الولادة في الأسبوع 34 تاريخ مهم، لأن الأطفال المبكرين أكتر عرضة لصعوبات التناسق، وبيتسجل مش بيتستخدم كعذر. التقييم هو الفحص والتحويل اللي البروتوكول بيسميه، مع أنشطة الأهل في البيت، وخطة للمدرسة مكتوبة عشان المدرسة تعرف تتوقع ايه. علامات الخطر هي فقدان مهارات، أو ضعف في ناحية، أو تراجع، ومفيش ولا واحدة منهم.",
+      steps: [
+        {
+          en: "Ask and record the milestones for this age: the drawing, the pencil grip, the stairs, the running, the dressing and the speech, with what he can and cannot do.",
+          ar: "اسأل وسجّل المهارات للسن ده: الرسم، ومسك القلم، والسلالم، والجري، واللبس، والكلام، باللي يقدر عليه واللي مش قادر."
+        },
+        {
+          en: "Examine as the protocol says and record the tone, the power, the coordination and the gait, and look for asymmetry, because one-sided findings change the plan.",
+          ar: "افحص زي ما البروتوكول بيقول وسجّل القوة والتناسق والمشي، ودوّر على عدم التماثل، لأن النتائج في ناحية بتغير الخطة."
+        },
+        {
+          en: "Report the findings and ask for the referral the protocol names, and record what was requested and why.",
+          ar: "بلّغ بالنتائج واطلب التحويل اللي البروتوكول بيسميه، وسجّل اللي اتطلب وليه."
+        },
+        {
+          en: "Explain what is expected at four and what is not, in plain words, and that this is a skills delay and not a measure of his intelligence, and record it.",
+          ar: "اشرح المتوقع في أربع سنين واللي مش متوقع، بكلام بسيط، وإن ده تأخر مهارات مش مقياس لذكائه، وسجّله."
+        },
+        {
+          en: "Cover the activities they can do at home: play dough, threading, scribbling, cutting with safety scissors and climbing, and record what was taught.",
+          ar: "غطِّ الأنشطة اللي يعملوها في البيت: الصلصال، والتوتير، والشخبطة، والقص بمقص آمن، والتسلق، وسجّل اللي اتعلم."
+        },
+        {
+          en: "Write the plan for school: what he can do, what he needs help with, and the seating and the support the protocol names, and give it to the parents.",
+          ar: "اكتب خطة للمدرسة: بيعمل ايه، ومحتاج مساعدة في ايه، والجلوس والدعم اللي البروتوكول بيسميهم، واديها للأهل."
+        },
+        {
+          en: "Cover the hearing and vision checks as the protocol says, because both affect school performance, and record them.",
+          ar: "غطِّ فحص السمع والنظر زي ما البروتوكول بيقول، لأن الاتنين بيأثروا على الأداء المدرسي، وسجّلهم."
+        },
+        {
+          en: "Set the review and the safety net, and record the plan and the parents' questions.",
+          ar: "حدد المراجعة وشبكة الأمان، وسجّل الخطة وأسئلة الأهل."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling the parents he will catch up when he starts school.",
+          ar: "تقول للأهل هيلحق نفسه لما يبدأ المدرسة."
+        },
+        {
+          en: "Saying the preterm birth explains everything so nothing is needed.",
+          ar: "تقول الولادة المبكرة بتفسر كل حاجة فمفيش حاجة مطلوبة."
+        },
+        {
+          en: "Not examining for asymmetry or weakness.",
+          ar: "ما تفحصش عدم التماثل أو الضعف."
+        },
+        {
+          en: "Telling the mother to practise writing for an hour a day.",
+          ar: "تقول للأم يتمرن على الكتابة ساعة في اليوم."
+        },
+        {
+          en: "Not writing anything for the school.",
+          ar: "ما تكتبش أي حاجة للمدرسة."
+        }
+      ],
+      escalate: [
+        {
+          en: "Weakness on one side, a change in walking, or a loss of skills needs urgent assessment.",
+          ar: "ضعف في ناحية، أو تغير في المشي، أو فقدان مهارات، محتاج تقييم عاجل."
+        },
+        {
+          en: "Frequent falls with a headache, vomiting or a change in behaviour needs same-day review.",
+          ar: "وقوع متكرر مع صداع أو ترجيع أو تغير في السلوك محتاج مراجعة نفس اليوم."
+        },
+        {
+          en: "A child who cannot be understood by strangers, or who stops talking, needs speech assessment.",
+          ar: "طفل الغرباء مش بيفهموه، أو بطّل يتكلم، محتاج تقييم نطق."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Will he catch up on his own?",
+          qAr: "هيلحق نفسه لوحده؟",
+          a: "Some children do improve, but at four with a fist grip and no circle, the skills are practised rather than waited for. The activities at home and the referral give him the best chance before school starts.",
+          aAr: "بعض الأطفال بيتحسنوا، لكن في أربع سنين بقبضة وبدون دايرة، المهارات بتتمرن مش بتتستنى. الأنشطة في البيت والتحويل بيديه أفضل فرصة قبل المدرسة."
+        },
+        {
+          q: "Does being born early explain this?",
+          qAr: "الولادة المبكرة بتفسر ده؟",
+          a: "It makes coordination difficulties more likely, so it is part of the picture, but it does not mean nothing can be done. The assessment looks at what he needs and the plan is built on that, not on the history alone.",
+          aAr: "بتخلي صعوبات التناسق أكتر احتمالًا، فهي جزء من الصورة، لكن مش معناها مفيش حاجة تتعمل. التقييم بيبص على محتاج ايه والخطة بتتبني على ده مش على التاريخ لوحده."
+        },
+        {
+          q: "Is he behind in everything?",
+          qAr: "متأخر في كل حاجة؟",
+          a: "No. His speech, his understanding and his colours are appropriate for four, which is why this looks like a skills delay in the fine motor area rather than a general one. That is also why the plan is specific.",
+          aAr: "لأ. كلامه وفهمه والألوان مناسبين لأربع سنين، وعشان كده ده بيبان تأخر مهارات في الجزء الدقيق مش شامل. وعشان كده الخطة محددة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-004",
@@ -404,7 +818,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "اتفق على وقت الشاشات مسبقاً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 9-year-old girl is brought because her teacher says she is not working to her ability and she has started saying she cannot see the board. She is quiet in class, sits at the back, and her mother says she reads slowly and rubs her eyes. She has no headaches and no fevers.",
+      patientAr: "بنت 9 سنين جاية لأن مدرستها بتقول مش بتشتغل بقدراتها وبدأت تقول مش شايفة السبورة. هادية في الفصل، وقاعدة في الآخر، وأمها بتقول بتقرا ببطء وبتدعك عينيها. مفيش صداع ولا حرارة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.6 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "28 kg, 50th centile"
+        },
+        {
+          label: "Height",
+          labelAr: "الطول",
+          value: "133 cm"
+        },
+        {
+          label: "Vision",
+          labelAr: "النظر",
+          value: "reads at 6/12 on the chart, squints"
+        },
+        {
+          label: "Hearing",
+          labelAr: "السمع",
+          value: "not tested recently"
+        },
+        {
+          label: "Reading",
+          labelAr: "القراءة",
+          value: "slow, avoids reading aloud"
+        }
+      ],
+      reasoningEn: "A child whose school work falls short of what she can do, who says she cannot see the board and who squints and rubs her eyes, is telling you the reason, and the first thing to check is her vision, not her effort. Vision problems and hearing problems are the commonest and most easily fixed causes of a child being labelled as not trying, and both are checked before anything else is concluded. Reading slowly with eye rubbing fits the picture, and it does not mean she is lazy or that she has a learning difficulty. The examination and the referral are recorded, and the school is told what to do in the meantime, because a child who cannot see the board stops trying and starts believing she is not clever.",
+      reasoningAr: "طفلة شغلها المدرسي أقل من قدراتها، وبتقول مش شايفة السبورة، وبتضيق عينيها وبتدعكهم، هي بتقولك السبب، وأول حاجة تتفحص نظرها مش مجهودها. مشاكل النظر والسمع أشهر وأسهل أسباب قابلة للإصلاح لطفل يتوصف إنه مش بيحاول، والاتنين بيتفحصوا قبل أي استنتاج. القراءة البطيئة مع دعك العين بيتوافقوا مع الصورة، ومش معناها إنها كسولة ولا عندها صعوبة تعلم. الفحص والتحويل بيتسجلوا، والمدرسة بتتقال تعمل ايه في الوقت ده، لأن طفلة مش شايفة السبورة بتبطل تحاول وتبدأ تصدق إنها مش شاطرة.",
+      steps: [
+        {
+          en: "Ask what she says about the board, the reading and the headaches, and record it in her words, because the child's own report is the finding.",
+          ar: "اسأل هي بتقول ايه عن السبورة والقراءة والصداع، وسجّله بكلامها، لأن كلام الطفل نفسه هو النتيجة."
+        },
+        {
+          en: "Check the vision and the hearing as the protocol says and record the results, and report anything outside the range at once.",
+          ar: "افحص النظر والسمع زي ما البروتوكول بيقول وسجّل النتائج، وبلّغ فورًا عن أي حاجة بره المدى."
+        },
+        {
+          en: "Report the picture to the doctor and ask for the referral the protocol names, and record what was requested.",
+          ar: "بلّغ الطبيب بالصورة واطلب التحويل اللي البروتوكول بيسميه، وسجّل اللي اتطلب."
+        },
+        {
+          en: "Explain to her and her mother that this is a check of her eyes and ears and not a judgement of her work, and record what was said.",
+          ar: "اشرح ليها ولأمها إن ده فحص لعينيها وودانها مش حكم على شغلها، وسجّل اللي اتقال."
+        },
+        {
+          en: "Cover what helps now: the front seat, the larger print, and the lighting the protocol names, and record it.",
+          ar: "غطِّ اللي بيساعد دلوقتي: القعدة قدام، والخط الأكبر، والإضاءة اللي البروتوكول بيسميها، وسجّله."
+        },
+        {
+          en: "Cover the reading support at home: short sessions, no pressure, and reading aloud to her, and record what was taught.",
+          ar: "غطِّ دعم القراءة في البيت: جلسات قصيرة، بدون ضغط، والقراءة بصوت عالي ليها، وسجّل اللي اتعلم."
+        },
+        {
+          en: "Cover the sleep, the food and the screen time as the protocol says, because they affect school performance too, and record it.",
+          ar: "غطِّ النوم والأكل ووقت الشاشات زي ما البروتوكول بيقول، لأنهم بيأثروا على الأداء المدرسي كمان، وسجّله."
+        },
+        {
+          en: "Set the review after the referral and record the plan and what the school will be told.",
+          ar: "حدد المراجعة بعد التحويل وسجّل الخطة واللي هيتقال للمدرسة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling the mother she is not trying hard enough.",
+          ar: "تقول للأم إنها مش بتحاول كفاية."
+        },
+        {
+          en: "Concluding she has a learning difficulty before the vision and hearing are checked.",
+          ar: "تستنتج إن عندها صعوبة تعلم قبل فحص النظر والسمع."
+        },
+        {
+          en: "Telling her to sit at the back because she is quiet.",
+          ar: "تقولها تقعد في الآخر لأنها هادية."
+        },
+        {
+          en: "Not recording what the child herself said.",
+          ar: "ما تسجّلش اللي الطفلة نفسها قالته."
+        },
+        {
+          en: "Telling the school nothing and leaving her without support.",
+          ar: "ما تقولش للمدرسة حاجة وتسيبها بدون دعم."
+        }
+      ],
+      escalate: [
+        {
+          en: "Sudden loss of vision, double vision, or a severe headache with vomiting needs urgent review.",
+          ar: "فقدان نظر مفاجئ، أو رؤية مزدوجة، أو صداع شديد مع ترجيع، محتاج مراجعة عاجلة."
+        },
+        {
+          en: "An eye that becomes red and painful, or a discharge, needs same-day review.",
+          ar: "عين بقت حمرا ومؤلمة، أو فيها إفرازات، محتاجة مراجعة نفس اليوم."
+        },
+        {
+          en: "A child who stops eating, withdraws, or talks about not wanting to be here needs prompt mental health review.",
+          ar: "طفلة بطّلت تاكل، أو انسحبت، أو بتتكلم عن إنها مش عايزة تبقى موجودة، محتاجة مراجعة نفسية سريعة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is she just not trying?",
+          qAr: "هي مش بتحاول وخلاص؟",
+          a: "She is telling you she cannot see the board and she rubs her eyes, which points to her vision rather than her effort. Children who cannot see stop trying, so the eyes are checked before anything is concluded about her work.",
+          aAr: "هي بتقولك مش شايفة السبورة وبتدعك عينيها، وده بيشير لنظرها مش لمجهودها. الأطفال اللي مش شايفين بيبطّلوا يحاولوا، فالعينين بيتفحصوا قبل أي استنتاج عن شغلها."
+        },
+        {
+          q: "Could it be a learning difficulty?",
+          qAr: "ممكن تكون صعوبة تعلم؟",
+          a: "It could be, but it cannot be judged before the vision and hearing are checked, because both can look exactly like this and both are fixable. The assessment comes after those results, not before.",
+          aAr: "ممكن، لكن مش ينفع نحكم قبل فحص النظر والسمع، لأن الاتنين ممكن يبانوا بالظبط كده والاتنين قابلين للإصلاح. التقييم بييجي بعد النتائج دي مش قبلها."
+        },
+        {
+          q: "What can the school do now?",
+          qAr: "المدرسة تعمل ايه دلوقتي؟",
+          a: "Sit her near the front, give her larger print and good light, and check that she can see the board before assuming she has not done the work. Small changes like these make a real difference while the referral is arranged.",
+          aAr: "تقعدها قدام، وتديها خط أكبر وإضاءة كويسة، وتتأكد إنها شايفة السبورة قبل ما تفترض إنها ما عملتش الواجب. تغييرات صغيرة زي دي بتفرق فعلًا لحد ما التحويل يتم."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-005",
