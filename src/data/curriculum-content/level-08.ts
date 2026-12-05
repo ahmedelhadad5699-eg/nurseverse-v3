@@ -5812,7 +5812,150 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "ادعم الصحة النفسية"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 28-year-old man is brought to the emergency department after his flatmate found him on the floor shaking. The shaking stopped before the ambulance arrived. He is now drowsy and confused, does not know where he is, and has bitten his tongue. This is the first time it has happened. He had been out late the night before and had not slept much.",
+      patientAr: "راجل 28 سنة جاي الطوارئ بعد ما صاحبه في الشقة لقاه على الأرض بيرتجف. الرجفة وقفت قبل ما الإسعاف يوصل. دلوقتي نعسان ومتلخبط ومش عارف هو فين، ولسانه متعضّض. دي أول مرة تحصل. كان سهران بره لآخر الليل وما نامش كتير.",
+      vitals: [
+        {
+          label: "GCS",
+          labelAr: "مقياس الوعي",
+          value: "14 (E4 V4 M6)"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "138/84 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "102/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "95% on air"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.0 C"
+        },
+        {
+          label: "Glucose",
+          labelAr: "السكر",
+          value: "5.6 mmol/L"
+        },
+        {
+          label: "Tongue",
+          labelAr: "اللسان",
+          value: "lateral bite wound"
+        },
+        {
+          label: "Neck",
+          labelAr: "الرقبة",
+          value: "supple"
+        }
+      ],
+      reasoningEn: "The shaking has stopped, so the emergency now is the airway and the recovery, not the seizure itself: he is drowsy and confused after the event, which is expected, and he needs to be on his side with his mouth clear rather than on his back. What the team needs from the witness is the detail nobody can reconstruct later - how long it lasted, whether he went stiff first, whether he was incontinent, how long before he came round - and that history is what separates a generalised seizure from something else. His glucose is normal, which rules out the one cause that is corrected in a minute. A first seizure is investigated, and the advice about driving and about safety at home is part of the treatment, not an afterthought.",
+      reasoningAr: "الرجفة وقفت، فالطوارئ دلوقتي في مجرى الهوا والاستعادة مش في النوبة نفسها: هو نعسان ومتلخبط بعدها، وده متوقع، ومحتاج على جنبه وبقّه فاضي مش على ضهره. اللي الفريق محتاجه من الشاهد هو التفصيل اللي مستحيل يتعرف بعدين - طالت قد ايه، وهل تصلّب الأول، وهل عمل على نفسه، وقد ايه لحد ما فوق - والتاريخ ده هو اللي بيفرق بين نوبة عامة وحاجة تانية. سكره طبيعي، وده بينفي السبب الوحيد اللي بيتصلح في دقيقة. أول نوبة بتتفحص، والنصيحة عن السواقة والأمان في البيت جزء من العلاج مش كلام زيادة.",
+      steps: [
+        {
+          en: "Put him in the recovery position, clear his mouth of anything loose, and stay with him until he is fully awake, checking his breathing and his saturation.",
+          ar: "حطه في وضع الاستعادة، وفضّي بقّه من أي حاجة سايبة، واقعد معاه لحد ما يصحى بالكامل، واتشيك على تنفسه وتشبعه."
+        },
+        {
+          en: "Do not put anything in his mouth and do not restrain him if it starts again; protect his head from the floor and time it.",
+          ar: "ما تحطش أي حاجة في بقّه وما تمسكش فيه لو بدأت تاني؛ احمي راسه من الأرض ووقّت."
+        },
+        {
+          en: "Take the witness history properly: how long, what he looked like at the start, whether he was incontinent, whether he was confused afterwards, and whether there is any history of head injury, drugs or alcohol.",
+          ar: "خد تاريخ الشاهد صح: طالت قد ايه، وشكله كان ايه في الأول، وهل عمل على نفسه، وهل كان متلخبط بعدها، وهل فيه تاريخ إصابة راس أو مخدرات أو كحول."
+        },
+        {
+          en: "Check and record the glucose, the temperature, the observations and a full neurological examination, including the neck, the pupils and any focal weakness.",
+          ar: "حلّل وسجّل السكر والحرارة والعلامات وفحص عصبي كامل، بما فيه الرقبة والحدقات وأي ضعف بؤري."
+        },
+        {
+          en: "Report the episode as a first seizure with the witness history and the numbers, and ask for the investigations the protocol names, including the brain scan and the ECG.",
+          ar: "بلّغ عن الحالة كأول نوبة مع تاريخ الشاهد والأرقام، واطلب التحاليل اللي البروتوكول بيسميها، بما فيها أشعة المخ ورسم القلب."
+        },
+        {
+          en: "Ask about the things that matter for the next one: sleep, alcohol, recreational drugs, missed medicine, and whether he has ever had a blackout or a funny turn before.",
+          ar: "اسأل عن الحاجات المهمة للنوبة الجاية: النوم، والكحول، والمخدرات، ودوا فايت، وهل حصل له غياب أو لخبطة قبل كده."
+        },
+        {
+          en: "Give the safety advice before he leaves: no driving until the team says, no swimming or bathing alone, no working at heights or on ladders, and someone at home who knows what to do.",
+          ar: "ادي نصيحة الأمان قبل ما يمشي: مفيش سواقة لحد ما الفريق يقول، ومفيش عوم أو استحمام لوحده، ومفيش شغل على ارتفاع أو سلالم، وحد في البيت عارف يعمل ايه."
+        },
+        {
+          en: "Teach him and his flatmate what to do if it happens again: time it, protect the head, nothing in the mouth, on the side afterwards, and call an ambulance if it lasts more than five minutes or repeats without recovery.",
+          ar: "علّمه وصاحبه يعملوا ايه لو حصلت تاني: وقّتها، واحمي الراس، ومفيش حاجة في البق، وعلى الجنب بعدها، واتصل إسعاف لو زادت عن خمس دقايق أو تكررت بدون استعادة وعي."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Putting a spoon or a finger in his mouth to stop him biting his tongue.",
+          ar: "تحط معلقة أو صباع في بقّه عشان يمنع عض لسانه."
+        },
+        {
+          en: "Holding him down during the shaking.",
+          ar: "تمسكه وتكبّته أثناء الرجفة."
+        },
+        {
+          en: "Lying him on his back because he looks more comfortable.",
+          ar: "تنيمه على ضهره لأنه شكله أريح."
+        },
+        {
+          en: "Skipping the glucose because the story is obviously a seizure.",
+          ar: "تفوّت السكر لأن الحكاية واضحة إنها نوبة."
+        },
+        {
+          en: "Sending him home with no driving advice and no safety plan.",
+          ar: "تبعته البيت بدون نصيحة سواقة ولا خطة أمان."
+        }
+      ],
+      escalate: [
+        {
+          en: "A seizure that lasts more than five minutes, or a second seizure without recovering in between, is status epilepticus and needs the emergency pathway immediately.",
+          ar: "نوبة بتزيد عن خمس دقايق، أو نوبة تانية بدون استعادة وعي بينهم، دي حالة صرعية ومحتاجة مسار الطوارئ فورًا."
+        },
+        {
+          en: "A saturation that stays low, noisy breathing, or vomiting while drowsy means the airway is at risk and needs immediate assessment.",
+          ar: "تشبع بيفضل واطي، أو تنفس بصوت، أو ترجيع وهو نعسان، معناها مجرى الهوا في خطر ومحتاج تقييم فوري."
+        },
+        {
+          en: "A focal weakness that does not recover, a fever with a stiff neck, or a head injury with a dropping conscious level needs urgent medical review.",
+          ar: "ضعف بؤري مش بيرجع، أو حرارة مع رقبة متيبسة، أو إصابة راس مع مستوى وعي بينزل، محتاج مراجعة طبية عاجلة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why nothing in his mouth?",
+          qAr: "ليه مفيش حاجة في بقّه؟",
+          a: "Because the tongue cannot be swallowed and a spoon or a finger breaks teeth and blocks the airway. The bite has already happened at the start of the seizure and nothing done afterwards prevents it. Protecting the head and clearing the mouth afterwards is what helps.",
+          aAr: "لأن اللسان مش بيتوه وبالمعلقة أو الصباع بيكسروا سنان ويسدوا مجرى الهوا. العض بيحصل في أول النوبة ومفيش حاجة بعده بتمنعه. حماية الراس وتفضية البق بعدها هي اللي بتساعد."
+        },
+        {
+          q: "Why is the witness history worth so much?",
+          qAr: "ليه تاريخ الشاهد بيسوى كده؟",
+          a: "Because the examination after the event is often normal, and the diagnosis is made from what was seen: the duration, the stiffness at the start, the incontinence and the confusion afterwards. Nobody can recover that later, so the questions are asked now.",
+          aAr: "لأن الفحص بعد الحادثة غالبًا طبيعي، والتشخيص بيتعمل من اللي اتشاف: المدة، والتصلب في الأول، والعمل على النفس، والتشوش بعدها. محدش يقدر يرجع ده بعدين، فالأسئلة بتتسأل دلوقتي."
+        },
+        {
+          q: "Why the driving advice on a first seizure?",
+          qAr: "ليه نصيحة السواقة في أول نوبة؟",
+          a: "Because the risk of another one is highest in the next weeks, and driving is where a seizure endangers other people. The rules and the length of the restriction are set by the local licensing authority, and the team states them, but the nurse makes sure he hears them today.",
+          aAr: "لأن خطر نوبة تانية أعلى في الأسابيع الجاية، والسواقة هي اللي فيها النوبة بتعرض ناس تانية للخطر. القواعد ومدة المنع بيحددها جهاز الترخيص المحلي، والفريق بيقولها، لكن التمريض بيتأكد إنه سمعها النهارده."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-026",
@@ -5912,7 +6055,145 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "راجع الأدوية والخطط قبل الخروج"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 45-year-old woman with known epilepsy is brought in by ambulance. She has been fitting continuously since her husband called six minutes ago and has not woken up between the movements. He says she ran out of her tablets four days ago. She is blue around the lips and there is saliva on her face.",
+      patientAr: "ست 45 سنة عندها صرع معروف جاية بالإسعاف. بتتشنج باستمرار من ست دقايق لما جوزها اتصل، وما صحيتش بين الحركات. بيقول حبوبها خلصت من أربع أيام. زرقة حوالين شفايفها وريل على وشها.",
+      vitals: [
+        {
+          label: "Time fitting",
+          labelAr: "مدة التشنج",
+          value: "6 minutes and continuing"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "86% on air"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "132/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "156/92 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "irregular, 26"
+        },
+        {
+          label: "GCS",
+          labelAr: "مقياس الوعي",
+          value: "6, not responding"
+        },
+        {
+          label: "Glucose",
+          labelAr: "السكر",
+          value: "6.8 mmol/L"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.6 C"
+        }
+      ],
+      reasoningEn: "A seizure still running at five minutes is status epilepticus, and the longer it runs the harder it is to stop and the more damage it does, so the time is the treatment. She is not breathing properly, her saturation is 86 per cent and she is blue, so the airway and oxygen come before everything else. The drug that stops it is given at the dose and by the route the protocol names, and the nurse's job is to give it as soon as it is prescribed and to watch her breathing afterwards, because the same drug that stops the seizure can stop the breathing. Her running out of tablets is the cause and the lesson, and it is also why the discharge plan is part of the treatment.",
+      reasoningAr: "نوبة لسه شغالة عند خمس دقايق دي حالة صرعية، وكل ما تطول يصعب وقفها ويكتر ضررها، فالوقت هو العلاج. هي مش بتتنفس كويس، وتشبعها 86 في المية وعليها زرقة، فمجرى الهوا والأكسجين قبل أي حاجة. الدوا اللي بيوقفها بيتدي بالجرعة والطريق اللي البروتوكول بيسميهم، وشغل التمريض إنه يتدي أول ما يتكتب ويتشيك على تنفسها بعدها، لأن نفس الدوا اللي بيوقف النوبة ممكن يوقف التنفس. خلوص حبوبها هو السبب والدرس، وهو كمان سبب إن خطة الخروج جزء من العلاج.",
+      steps: [
+        {
+          en: "Note and record the time the seizure started and keep a clock in view, because the duration decides each next step.",
+          ar: "سجّل وقت بداية النوبة وخلي ساعة قدامك، لأن المدة هي اللي بتقرر كل خطوة بعدها."
+        },
+        {
+          en: "Call for help immediately, put out the airway equipment and the suction, and give oxygen as the protocol says while protecting her head from the floor.",
+          ar: "اطلب مساعدة فورًا، وطلع أدوات مجرى الهوا والشفط، وادي أكسجين زي ما البروتوكول بيقول مع حماية راسها من الأرض."
+        },
+        {
+          en: "Do not restrain her and do not put anything in her mouth, and turn her to the side as soon as the movements allow it so the saliva can drain.",
+          ar: "ما تمسكهاش وما تحطش حاجة في بقّها، ولفّها على جنب أول ما الحركات تسمح عشان الريل ينزل."
+        },
+        {
+          en: "Give the first-line drug the protocol names at the dose and route it names as soon as it is prescribed, and record the time and the response.",
+          ar: "ادي دوا الخط الأول اللي البروتوكول بيسميه بالجرعة والطريق اللي بيسميهم أول ما يتكتب، وسجّل الوقت والاستجابة."
+        },
+        {
+          en: "Watch her breathing and her saturation continuously after the drug, and be ready with the airway equipment, because respiratory depression is the expected side effect.",
+          ar: "راقب تنفسها وتشبعها باستمرار بعد الدوا، وخلي أدوات مجرى الهوا جاهزة، لأن تثبيط التنفس هو العرض الجانبي المتوقع."
+        },
+        {
+          en: "Report the glucose, the temperature and the history of the missed tablets, because low sugar and infection both cause and worsen seizures.",
+          ar: "بلّغ بالسكر والحرارة وتاريخ الحبوب الفايتة، لأن نقص السكر والعدوى بيسببوا النوبات وبيوحشوها."
+        },
+        {
+          en: "Report to the team if the seizure continues after the first drug, because the next step is a second-line treatment given in a monitored setting.",
+          ar: "بلّغ الفريق لو النوبة كملت بعد الدوا الأول، لأن الخطوة الجاية علاج خط تاني بيتدي في مكان مراقب."
+        },
+        {
+          en: "When she is stable, talk to the husband about the missed tablets without blame, and set up the repeat prescription and the follow-up before she leaves.",
+          ar: "لما تستقر، اتكلم مع جوزها عن الحبوب الفايتة بدون لوم، ورتّب إعادة الروشتة والمتابعة قبل ما تمشي."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Waiting to see whether it stops on its own because the ambulance is already there.",
+          ar: "تستنى تشوف هتقف لوحدها لأن الإسعاف موجود أصلًا."
+        },
+        {
+          en: "Trying to give oral medicine or water during the seizure.",
+          ar: "تحاول تدي دوا بالفم أو مية أثناء النوبة."
+        },
+        {
+          en: "Restraining her limbs to stop the movements.",
+          ar: "تمسك أطرافها عشان توقف الحركة."
+        },
+        {
+          en: "Giving the drug and then leaving to fetch the notes without watching her breathing.",
+          ar: "تدي الدوا وبعدها تمشي تجيب الأوراق بدون مراقبة تنفسها."
+        },
+        {
+          en: "Not asking why the tablets stopped, so the same thing happens again next month.",
+          ar: "ما تسألش ليه الحبوب وقفت، فالحكاية تتكرر الشهر الجاي."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any seizure still running at five minutes, or repeating without recovery, is status epilepticus and needs the protocol's emergency drugs and the critical care team.",
+          ar: "أي نوبة لسه شغالة عند خمس دقايق، أو بتتكرر بدون استعادة وعي، دي حالة صرعية ومحتاجة أدوية الطوارئ بتاعة البروتوكول وفريق الرعاية الحرجة."
+        },
+        {
+          en: "A falling saturation, slowing breathing or a dropping conscious level after the drug needs immediate airway support and medical review.",
+          ar: "تشبع بينزل، أو تنفس بيبطأ، أو مستوى وعي بينزل بعد الدوا، محتاج دعم مجرى هوا فوري ومراجعة طبية."
+        },
+        {
+          en: "A temperature that keeps rising, or a new focal weakness after the seizure stops, needs urgent medical assessment.",
+          ar: "حرارة بتفضل تزيد، أو ضعف بؤري جديد بعد ما النوبة تقف، محتاج تقييم طبي عاجل."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does the clock decide everything?",
+          qAr: "ليه الساعة بتقرر كل حاجة؟",
+          a: "Because a seizure that has run five minutes is treated as status epilepticus, and each further minute makes it harder to stop and more damaging to the brain. Every drug and every escalation in the protocol is timed from the start of the seizure, not from when someone noticed.",
+          aAr: "لأن النوبة اللي عدت خمس دقايق بتتعالج كحالة صرعية، وكل دقيقة بعدها بتصعّب الوقف وتأذي المخ أكتر. كل دوا وكل تصعيد في البروتوكول بيتوقّت من بداية النوبة مش من وقت ما حد لاحظ."
+        },
+        {
+          q: "Why watch her breathing so closely after the drug?",
+          qAr: "ليه نراقب تنفسها كده بعد الدوا؟",
+          a: "Because the drugs that stop a seizure also suppress breathing, and she is already at 86 per cent with a blue tinge. The treatment that saves her brain can take her breathing, so the airway equipment is out and the saturation is watched continuously, not at the next round.",
+          aAr: "لأن الأدوية اللي بتوقف النوبة كمان بتثبط التنفس، وهي أصلًا على 86 في المية وعليها زرقة. العلاج اللي بينقذ مخها ممكن ياخد تنفسها، فأدوات مجرى الهوا مطلعة والتشبع بيتراقب باستمرار مش في الجولة الجاية."
+        },
+        {
+          q: "What would you say to the husband about the missed tablets?",
+          qAr: "هتقول ايه لجوزها عن الحبوب الفايتة؟",
+          a: "That stopping them is what brought her here, and that the plan only works if the supply never runs out, so the repeat prescription and the reminder system are part of the treatment. Blame closes the conversation; a practical plan keeps her out of the next admission.",
+          aAr: "إن وقفها هو اللي جابها هنا، وإن الخطة مش بتشتغل إلا لو الدوا ما خلصش أبدًا، فإعادة الروشتة ونظام التذكير جزء من العلاج. اللوم بيقفل الكلام؛ الخطة العملية بتخليها بره الدخول الجاي."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-027",
@@ -6012,7 +6293,150 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "وقاية المخالطين والتطعيم"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 21-year-old student is brought in by his friends with a fever, a severe headache and a stiff neck that started this morning. He is sensitive to the light and has vomited twice. He has a rash on his legs that does not fade when pressed. He is drowsy and his friends say he has been confused since the afternoon.",
+      patientAr: "طالب 21 سنة جابوه صحابه بحرارة وصداع شديد ورقبة متيبسة بدأت الصبح. بيتضايق من النور ورجّع مرتين. عنده طفح في رجليه مش بيروح بالضغط. نعسان وصحابه بيقولوا متلخبط من بعد الضهر.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "39.4 C"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "124/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "96/62 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "95% on air"
+        },
+        {
+          label: "GCS",
+          labelAr: "مقياس الوعي",
+          value: "14 (E4 V4 M6)"
+        },
+        {
+          label: "Neck",
+          labelAr: "الرقبة",
+          value: "stiff, positive Kernig"
+        },
+        {
+          label: "Rash",
+          labelAr: "الطفح",
+          value: "non-blanching on both legs"
+        },
+        {
+          label: "Lactate",
+          labelAr: "اللاكتات",
+          value: "2.8 mmol/L"
+        }
+      ],
+      reasoningEn: "Fever, headache, a stiff neck and a rash that does not fade under pressure is meningococcal disease until proven otherwise, and the rash means it has reached the blood, which makes it a race against the hour. Antibiotics are given within the hour the protocol names, and a blood culture is taken on the way without delaying them, because the treatment cannot wait for the lab. Droplet precautions start before the diagnosis is confirmed, because the people who were closest to him need prophylaxis and the staff need protection. The lumbar puncture is diagnostic, but it is done when it is safe to do so and never in front of the antibiotics.",
+      reasoningAr: "حرارة وصداع ورقبة متيبسة وطفح مش بيروح بالضغط = مرض المكورات السحائية لحد ما يثبت العكس، والطفح معناه إنه وصل للدم، وده بيخليها سباق مع الساعة. المضاد الحيوي بيتدي في الساعة اللي البروتوكول بيسميها، ومزرعة الدم بتتاخد في الطريق من غير ما تأخرها، لأن العلاج مش ممكن يستنى المعمل. احتياطات الرشاش تبدأ قبل تأكيد التشخيص، لأن أقرب الناس له محتاجين وقاية والستاف محتاج حماية. البزل القطني تشخيصي، لكن بيتعمل لما يبقى آمن ويتعمل مش قبل المضاد الحيوي أبدًا.",
+      steps: [
+        {
+          en: "Put a surgical mask on him and start droplet precautions, and record who has been in close contact, because prophylaxis is decided from that list.",
+          ar: "حط كمامة جراحية عليه وابدأ احتياطات الرشاش، وسجّل مين كان قريب منه، لأن الوقاية بتتقرر من اللستة دي."
+        },
+        {
+          en: "Report the picture to the doctor immediately as a suspected meningococcal infection, and say the numbers and the rash out loud rather than writing them first.",
+          ar: "بلّغ الطبيب فورًا بالصورة كشك في عدوى مكورات سحائية، وقول الأرقام والطفح بصوت عالي بدل ما تكتبهم الأول."
+        },
+        {
+          en: "Make sure the antibiotics are given within the hour the protocol names, and take the blood cultures on the way without delaying a single dose.",
+          ar: "اتأكد إن المضاد الحيوي اتدي في الساعة اللي البروتوكول بيسميها، وخد مزارع الدم في الطريق بدون تأخير جرعة واحدة."
+        },
+        {
+          en: "Give the fluids and the oxygen that are prescribed, and record the intake and output, because a falling blood pressure with a rising lactate is the pattern that kills.",
+          ar: "ادي السوائل والأكسجين اللي بيتكتبوا، وسجّل الداخل والخارج، لأن ضغط بينزل مع لاكتات بتزيد هو النمط اللي بيقتل."
+        },
+        {
+          en: "Do the neurological observations at the interval the protocol sets, including the conscious level, the pupils and any new weakness, and report a change at once.",
+          ar: "اعمل الملاحظات العصبية في الفاصل اللي البروتوكول بيحدده، بما فيه مستوى الوعي والحدقات وأي ضعف جديد، وبلّغ بأي تغير فورًا."
+        },
+        {
+          en: "Prepare for the lumbar puncture as the protocol says: consent explained, the position described, and the samples and the bottles ready, and never delay the antibiotics for it.",
+          ar: "حضّر للبزل القطني زي ما البروتوكول بيقول: موافقة مشروحة، والوضعية موضحة، والعينات والزجاجات جاهزة، وما تأخرش المضاد الحيوي عشانه أبدًا."
+        },
+        {
+          en: "Nurse him in a quiet, darkened space, keep him nil by mouth until the swallow is assessed, and protect the airway if he vomits.",
+          ar: "اعتني بيه في مكان هادي ونور واطي، وخليه صايم بالفم لحد ما البلع يتقيّم، واحمي مجرى الهوا لو رجّع."
+        },
+        {
+          en: "Give the close contacts the information and the referral for prophylaxis the protocol names, and record what was said and to whom.",
+          ar: "ادي المخالطين القريبين المعلومات والإحالة للوقاية اللي البروتوكول بيسميها، وسجّل اللي اتقال ولمين."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Waiting for the lumbar puncture before starting antibiotics.",
+          ar: "تستنى البزل القطني قبل ما تبدأ المضاد الحيوي."
+        },
+        {
+          en: "Assuming the rash is a viral rash because he is young and otherwise well.",
+          ar: "تفترض إن الطفح فيروسي لأنه شاب وسليم غير كده."
+        },
+        {
+          en: "Taking the blood cultures after the first dose because the line is already in.",
+          ar: "تاخد مزارع الدم بعد أول جرعة لأن الخط موجود أصلًا."
+        },
+        {
+          en: "Sending his flatmates home with no advice about prophylaxis.",
+          ar: "تبعث صحابه البيت بدون نصيحة عن الوقاية."
+        },
+        {
+          en: "Leaving him in a bright, noisy bay because the side room is full.",
+          ar: "تسيبه في غرفة منورة وصاخبة لأن الأوضة الفردية مليانة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A falling blood pressure, a rising lactate, mottled skin or a spreading rash means septic shock and needs the emergency team and the sepsis pathway now.",
+          ar: "ضغط بينزل، أو لاكتات بتزيد، أو جلد مبقّع، أو طفح بينتشر، معناها صدمة إنتانية ومحتاجة فريق الطوارئ ومسار الإنتان حالًا."
+        },
+        {
+          en: "A dropping conscious level, a new seizure, a fixed pupil or a new weakness needs immediate medical review for raised pressure or a complication.",
+          ar: "مستوى وعي بينزل، أو نوبة جديدة، أو حدقة ثابتة، أو ضعف جديد، محتاج مراجعة طبية فورية لضغط مرتفع أو مضاعفة."
+        },
+        {
+          en: "A respiratory rate that rises with a falling saturation, or vomiting with a poor gag, means the airway is at risk and needs immediate assessment.",
+          ar: "معدل تنفس بيزيد مع تشبع بينزل، أو ترجيع مع منعكس بلع ضعيف، معناها مجرى الهوا في خطر ومحتاج تقييم فوري."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why do the antibiotics come before the lumbar puncture?",
+          qAr: "ليه المضاد الحيوي قبل البزل القطني؟",
+          a: "Because the test can wait a short while and the infection cannot, and the outcome is decided by how fast the antibiotic is in. The cultures taken on the way still usually identify the organism, so nothing important is lost by treating first.",
+          aAr: "لأن التحليل ممكن يستنى شوية والعدوى لأ، والنتيجة بتتقرر بسرعة دخول المضاد الحيوي. المزارع اللي بتتاخد في الطريق عادة بتبان الميكروب، فمفيش حاجة مهمة بتضيع بالعلاج الأول."
+        },
+        {
+          q: "What does the rash that does not fade mean?",
+          qAr: "الطفح اللي مش بيروح معناه ايه؟",
+          a: "That the infection has reached the bloodstream and is damaging small vessels, which is the dangerous stage of meningococcal disease. It is the reason this is treated as an emergency and the reason the contacts are traced.",
+          aAr: "إن العدوى وصلت للدم وبتأذي الأوعية الصغيرة، ودي المرحلة الخطرة من مرض المكورات السحائية. وهي سبب إن ده بيتعالج كطوارئ وسبب تتبع المخالطين."
+        },
+        {
+          q: "Why do his friends need anything?",
+          qAr: "ليه صحابه محتاجين حاجة؟",
+          a: "Because the bacteria spread by close contact and droplets, and prophylaxis for the people who live or share close space with him lowers the chance of the next case. The public health team decides who qualifies, and the nurse supplies the list from the history.",
+          aAr: "لأن البكتيريا بتنتشر بالمخالطة القريبة والرشاش، والوقاية للناس اللي عايشين أو بيشاركوا مكان قريب معاه بتقلل احتمال الحالة الجاية. فريق الصحة العامة بيقرر مين يستحق، والتمريض بيوفر اللستة من التاريخ."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-028",
@@ -6112,7 +6536,150 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "عد عند تفاقم الصداع أو القيء أو النعاس أو النوبات"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 34-year-old man is brought in after falling from a ladder at work. He did not lose consciousness at the scene but has vomited twice in the ambulance and does not remember the fall. He has a cut on the back of his head. He is drowsy but answers questions slowly, and he is confused about the day.",
+      patientAr: "راجل 34 سنة جاي بعد وقعة من سلم في الشغل. ما فقدش الوعي في المكان لكن رجّع مرتين في الإسعاف ومش فاكر الوقعة. عنده جرح في ورا راسه. نعسان لكن بيرد على الأسئلة ببطء ومتلخبط في اليوم.",
+      vitals: [
+        {
+          label: "GCS",
+          labelAr: "مقياس الوعي",
+          value: "13 (E3 V4 M6)"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "142/86 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "72/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "Pupils",
+          labelAr: "الحدقات",
+          value: "equal, 3 mm, reacting"
+        },
+        {
+          label: "Glucose",
+          labelAr: "السكر",
+          value: "7.2 mmol/L"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.9 C"
+        },
+        {
+          label: "Neck",
+          labelAr: "الرقبة",
+          value: "tenderness, in a collar"
+        }
+      ],
+      reasoningEn: "His conscious level is 13 and he has vomited twice after a head injury, which is the combination that gets a scan and close observation rather than a cup of tea and a discharge. Two things make a head injury worse than it needs to be, and both are nursing work: low oxygen and low blood pressure, because the injured brain cannot tolerate either. The neck is kept still until it is cleared, because a fall from a height can break it as well as the head. The observations are done at the interval the protocol sets and the trend matters more than any single number: a drop of two points on the scale, a new weakness, a pupil that changes, or vomiting that will not stop are the signs that the pressure inside the head is rising.",
+      reasoningAr: "مستوى وعيه 13 ورجّع مرتين بعد إصابة راس، وده الخليط اللي بياخد أشعة ومراقبة قريبة مش كوباية شاي وخروج. حاجتين بيوحّشوا إصابة الراس أكتر من اللازم، والاتنين شغل تمريض: نقص الأكسجين ونقص الضغط، لأن المخ المصاب مش بيتحمل ولا واحد فيهم. الرقبة بتتفضل ثابتة لحد ما تتفك، لأن وقعة من ارتفاع ممكن تكسرها زي الراس. العلامات بتتعمل في الفاصل اللي البروتوكول بيحدده والاتجاه أهم من أي رقم لوحده: نزول نقطتين في المقياس، أو ضعف جديد، أو حدقة بتتغير، أو ترجيع مش بيقف، دي علامات إن الضغط جوه الراس بيزيد.",
+      steps: [
+        {
+          en: "Keep the collar on and the head in line until the neck is cleared, and log-roll him for any movement rather than letting him turn himself.",
+          ar: "سيب الطوق شغال والراس في خط واحد لحد ما الرقبة تتفك، ولفّه بالطريقة المتدحرجة في أي حركة بدل ما يسيبوه يتقلب لوحده."
+        },
+        {
+          en: "Do the full set of observations the protocol sets, with the GCS broken down into its three parts, the pupils and both sides of the body, and write the time next to each one.",
+          ar: "اعمل كل العلامات اللي البروتوكول بيحددها، والمقياس مفكوك لتلات أجزاء، والحدقات والناحيتين، واكتب الوقت جنب كل واحدة."
+        },
+        {
+          en: "Keep his oxygen and his blood pressure in the ranges the protocol names, and report a saturation below the target or a systolic below the threshold at once, because those two numbers decide his brain's outcome.",
+          ar: "خلي أكسجينه وضغطه في المدى اللي البروتوكول بيسميه، وبلّغ فورًا عن تشبع تحت الهدف أو انقباضي تحت الحد، لأن الرقمين دول بيقرروا مصير مخه."
+        },
+        {
+          en: "Nurse him with the head up as the protocol says, keep the neck straight, and avoid anything that raises the pressure inside the head: straining, coughing, bending, or a tight collar.",
+          ar: "اعتني بيه وراسه مرفوع زي ما البروتوكول بيقول، وخلي الرقبة مستقيمة، وابعد عن أي حاجة بترفع الضغط جوه الراس: الزق، والكحة، والانحناء، والياقة الضيقة."
+        },
+        {
+          en: "Report the vomiting and the drop in conscious level to the doctor with the times, and ask for the scan the protocol requires, because the two together are the indication.",
+          ar: "بلّغ الطبيب بالترجيع ونزول الوعي مع المواعيد، واطلب الأشعة اللي البروتوكول بيطلبها، لأن الاتنين مع بعض هم الدليل."
+        },
+        {
+          en: "Check the wound and the rest of him for other injuries, including the abdomen, the pelvis and the long bones, because a fall from a height does not injure only the head.",
+          ar: "افحص الجرح وباقي جسمه لإصابات تانية، بما فيه البطن والحوض والعظام الطويلة، لأن وقعة من ارتفاع مش بتأذي الراس بس."
+        },
+        {
+          en: "Give nothing by mouth until the swallow is assessed and the scan is done, and protect the airway if he vomits.",
+          ar: "ما تدّيش حاجة بالفم لحد ما البلع يتقيّم والأشعة تتعمل، واحمي مجرى الهوا لو رجّع."
+        },
+        {
+          en: "Record the mechanism, the amnesia, the vomiting and the observations, and tell the family what to watch for and who to call, because the first 24 hours are the ones that matter.",
+          ar: "سجّل طريقة الإصابة وفقدان الذاكرة والترجيع والعلامات، وقول للأهل يراقبوا ايه ويتصلوا بمين، لأن أول 24 ساعة هي اللي بتفرق."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Letting him sit up and turn his own head because he is awake and talking.",
+          ar: "تسيبه يقعد ويقلب راسه لأنه صاحي وبيتكلم."
+        },
+        {
+          en: "Charting the GCS as 13 without the three parts, so a change cannot be seen.",
+          ar: "تسجّل المقياس 13 بدون التلات أجزاء، فيصعب تشوف أي تغير."
+        },
+        {
+          en: "Leaving a saturation of 92 per cent because the brain injury is the main problem.",
+          ar: "تسيب تشبع 92 في المية لأن إصابة المخ هي المشكلة الأساسية."
+        },
+        {
+          en: "Giving him water for a headache before the scan.",
+          ar: "تدي مية للصداع قبل الأشعة."
+        },
+        {
+          en: "Discharging him after a normal scan while he is still vomiting and drowsy.",
+          ar: "تخرجه بعد أشعة طبيعية وهو لسه بيرجّع ونعسان."
+        }
+      ],
+      escalate: [
+        {
+          en: "A GCS that falls by two points or more, a new weakness on one side, a pupil that becomes fixed or unequal, or a seizure needs immediate medical review and the emergency pathway.",
+          ar: "مقياس وعي بينزل نقطتين أو أكتر، أو ضعف جديد في ناحية، أو حدقة بقت ثابتة أو غير متساوية، أو نوبة، محتاج مراجعة طبية فورية ومسار الطوارئ."
+        },
+        {
+          en: "Persistent vomiting, a severe headache that is getting worse, or clear fluid from the nose or the ear suggests a fracture at the base of the skull and needs urgent review.",
+          ar: "ترجيع مستمر، أو صداع شديد بيزيد، أو سائل صافي من الأنف أو الودن، بيوحي بكسر في قاعدة الجمجمة ومحتاج مراجعة عاجلة."
+        },
+        {
+          en: "A systolic below the protocol's threshold or a saturation that will not hold needs immediate correction and medical review, because both worsen the brain injury.",
+          ar: "انقباضي تحت حد البروتوكول أو تشبع مش ثابت محتاج تصحيح فوري ومراجعة طبية، لأن الاتنين بيوحّشوا إصابة المخ."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why do oxygen and blood pressure matter so much in a head injury?",
+          qAr: "ليه الأكسجين والضغط مهمين للدرجة دي في إصابة الراس؟",
+          a: "Because the injured brain has lost some of its ability to regulate its own blood supply, so it depends on what the body delivers. Low oxygen or low blood pressure turns an area that is bruised into an area that is dead, and both are things the nurse can see and report first.",
+          aAr: "لأن المخ المصاب فقد جزء من قدرته ينظم تدفق دمه، فبقى معتمد على اللي الجسم بيوصله. نقص الأكسجين أو نقص الضغط بيحول منطقة مضروبة لمنطقة ميتة، والاتنين حاجات التمريض بيشوفها ويبلّغها الأول."
+        },
+        {
+          q: "Why keep the collar on when he is awake?",
+          qAr: "ليه نسيب الطوق وهو صاحي؟",
+          a: "Because a fall from a height can injure the neck without an obvious sign, and moving a broken neck can damage the spinal cord permanently. The collar comes off when the team clears the neck, not when the patient feels better.",
+          aAr: "لأن الوقعة من ارتفاع ممكن تأذي الرقبة بدون علامة واضحة، وتحريك رقبة مكسورة ممكن يأذي النخاع الشوكي بشكل دائم. الطوق بيتشال لما الفريق يفك الرقبة، مش لما المريض يحس أحسن."
+        },
+        {
+          q: "Why is vomiting such an important sign here?",
+          qAr: "ليه الترجيع علامة مهمة للدرجة دي هنا؟",
+          a: "Because vomiting after a head injury, especially repeated vomiting with a falling conscious level, is one of the signs of rising pressure inside the head. It is also why he is watched rather than sent home, and why nothing goes by mouth until the picture is clearer.",
+          aAr: "لأن الترجيع بعد إصابة الراس، خصوصًا المتكرر مع مستوى وعي بينزل، واحد من علامات زيادة الضغط جوه الراس. وعشان كده بيتراقب مش بيتبعت البيت، وعشان كده مفيش حاجة بالفم لحد ما الصورة توضح."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-029",
