@@ -1056,7 +1056,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "التجنب راحة قصيرة وخوف طويل"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 31-year-old man is brought to the emergency department for the third time in two months with chest pain, a racing heart and a fear that he is dying. Every test has been normal. He has stopped driving and will not go to the supermarket.",
+      patientAr: "راجل 31 سنة جاي الطوارئ للمرة التالتة في شهرين بألم صدر وقلب بيدق بسرعة وخوف إنه بيموت. كل التحاليل طبيعية. بطّل يسوق ومش بيروح السوبر ماركت.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "112/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "99% on air"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "ضغط الدم",
+          value: "142/88 mmHg"
+        },
+        {
+          label: "ECG",
+          labelAr: "رسم القلب",
+          value: "normal, no acute changes"
+        },
+        {
+          label: "Troponin",
+          labelAr: "التروبونين",
+          value: "normal"
+        },
+        {
+          label: "Avoidance",
+          labelAr: "التجنب",
+          value: "stopped driving and shopping"
+        }
+      ],
+      reasoningEn: "Repeated attacks of intense fear with a racing heart, breathlessness and a certainty of dying, with normal tests and a life that is shrinking through avoidance, is the picture of panic disorder with agoraphobia. The physical causes are still checked every time he presents, because the first presentation of a heart problem looks like this, but once they are excluded the treatment is not another set of tests: it is the explanation, the breathing, and the gradual return to the places he has stopped going. Reassurance alone keeps the cycle going, because it teaches him that the only way to survive the attack is to be in a hospital. The referral for the talking treatment the protocol names is made at this visit, and the safety net is written down.",
+      reasoningAr: "نوبات متكررة من خوف شديد مع قلب بيدق بسرعة ونهجان ويقين إنه بيموت، مع تحاليل طبيعية وحياة بتضيق بالتجنب، هي صورة اضطراب الهلع مع الرهاب. الأسباب الجسدية لسه بتتفحص كل مرة بيجي، لأن أول ظهور لمشكلة قلب شكله كده، لكن بعد ما تتستبعد العلاج مش تحاليل تانية: هو الشرح، والتنفس، والرجوع التدريجي للأماكن اللي بطّل يروحها. التطمين لوحده بيخلي الدايرة مستمرة، لأنه بيعلمه إن الطريقة الوحيدة إنه يعدي النوبة هي إنه يكون في مستشفى. التحويل للعلاج بالكلام اللي البروتوكول بيسميه بيتعمل في الزيارة دي، وشبكة الأمان بتتكتب.",
+      steps: [
+        {
+          en: "Assess and record the observations, the ECG and the tests as the protocol orders, and record that they were done.",
+          ar: "قيّم وسجّل العلامات والرسم والتحاليل زي ما البروتوكول بيطلب، وسجّل إنها اتعملت."
+        },
+        {
+          en: "Ask and record what the attack is like: how long it lasts, what he thinks is happening and what he does during it.",
+          ar: "اسأل وسجّل النوبة شكلها ايه: بتستمر قد ايه، وبيعمل ايه وقتها، وفاكر بيحصل ايه."
+        },
+        {
+          en: "Ask and record what he has stopped doing, and how far from home he can go alone.",
+          ar: "اسأل وسجّل بطّل يعمل ايه، وبعيد عن البيت قد ايه يقدر يروح لوحده."
+        },
+        {
+          en: "Explain what a panic attack is, in plain words, once the physical causes are excluded, and record what was explained.",
+          ar: "اشرح نوبة الهلع شكلها ايه، بكلام بسيط، بعد استبعاد الأسباب الجسدية، وسجّل اللي اتشرح."
+        },
+        {
+          en: "Teach and practise the breathing with him in the room, and record what he could do.",
+          ar: "علّم التنفس واتدرب معاه في الأوضة، وسجّل اللي قدر يعمله."
+        },
+        {
+          en: "Agree one small step back towards a place he avoids, with the date, and record it in writing.",
+          ar: "اتفق على خطوة صغيرة للرجوع لمكان بيتجنبه، بالتاريخ، وسجّلها مكتوبة."
+        },
+        {
+          en: "Record the referral to the talking treatment the protocol names, and the date and how he gets it.",
+          ar: "سجّل التحويل للعلاج بالكلام اللي البروتوكول بيسميه، والتاريخ وطريقة الوصول."
+        },
+        {
+          en: "Give and record the written safety net: what to do during an attack, and when to come back for the physical symptoms.",
+          ar: "ادي وسجّل شبكة الأمان المكتوبة: يعمل ايه أثناء النوبة، وامتى يرجع للأعراض الجسدية."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Ordering another full set of tests to reassure him.",
+          ar: "تطلب تحاليل كاملة تانية عشان تطمنه."
+        },
+        {
+          en: "Telling him it is all in his head.",
+          ar: "تقول له كله في دماغك."
+        },
+        {
+          en: "Telling him to avoid the places that trigger it.",
+          ar: "تقول له يتجنب الأماكن اللي بتجيبها."
+        },
+        {
+          en: "Telling him to just calm down during an attack.",
+          ar: "تقول له اهدى وخلاص أثناء النوبة."
+        },
+        {
+          en: "Not asking what he has stopped doing.",
+          ar: "ما تسألش عن اللي بطّل يعمله."
+        }
+      ],
+      escalate: [
+        {
+          en: "Chest pain that is different from his usual attack, with sweating, vomiting or pain spreading to the arm, needs the emergency pathway at once.",
+          ar: "ألم صدر مختلف عن نوبته المعتادة، مع عرق أو ترجيع أو ألم بيمتد للذراع، محتاج مسار الطوارئ فورًا."
+        },
+        {
+          en: "A risk answer showing thoughts of self-harm, or drinking to cope, needs the team told the same visit.",
+          ar: "إجابة خطورة بتوري أفكار إيذاء نفس، أو شرب عشان يتحمل، لازم الفريق يتقاله نفس الزيارة."
+        },
+        {
+          en: "A heart rate or blood pressure outside the protocol's range after the attack has settled needs medical review.",
+          ar: "نبض أو ضغط برة مدى البروتوكول بعد ما النوبة تهدى محتاج مراجعة طبية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "So there's nothing wrong with my heart?",
+          qAr: "يعني مفيش حاجة في قلبي؟",
+          a: "The tests today do not show a heart problem, and that is why the picture fits a panic attack. If the pain ever changes or comes with sweating and vomiting, come straight back, because that is different.",
+          aAr: "تحاليل النهاردة مش بتوري مشكلة في القلب، وعشان كده الصورة بتتوافق مع نوبة هلع. لو الألم اتغير أو جه مع عرق وترجيع، ارجع فورًا، لأن ده مختلف."
+        },
+        {
+          q: "Should I avoid the supermarket?",
+          qAr: "أتجنب السوبر ماركت؟",
+          a: "No. Avoiding it makes the fear grow and the world smaller. We start with one small step back, with a date, and build from there.",
+          aAr: "لأ. التجنب بيخلي الخوف يكبر والعالم يضيق. بنبدأ بخطوة صغيرة للرجوع، بتاريخ، ونبني عليها."
+        },
+        {
+          q: "What do I do during an attack?",
+          qAr: "أعمل ايه أثناء النوبة؟",
+          a: "The breathing we practised, remind yourself what it is, and stay where you are if it is safe rather than running to a hospital. It peaks and passes, and that is written on your sheet.",
+          aAr: "التنفس اللي اتدربنا عليه، وفكّر نفسك إنها ايه، واقعد مكانك لو آمن بدل ما تجري لمستشفى. بتبلغ ذروتها وتعدي، وده مكتوب في ورقتك."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-006",
@@ -1156,7 +1294,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "احمِ الجلد وراقب المزاج"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 26-year-old woman is referred because she washes her hands up to sixty times a day until they bleed, and checks the door lock for an hour before she can leave. She knows the checking is excessive and is ashamed of it. She is late for work most days.",
+      patientAr: "ست 26 سنة محولة لأنها بتغسل إيديها لحد 60 مرة في اليوم لحد ما تنزف، وبتفحص قفل الباب لمدة ساعة قبل ما تخرج. عارفة إن الفحص مبالغ فيه ومكسوفة منه. بتتأخر على الشغل معظم الأيام.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.6 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "84/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "99% on air"
+        },
+        {
+          label: "Hands",
+          labelAr: "الإيدين",
+          value: "cracked, bleeding"
+        },
+        {
+          label: "Hand washing",
+          labelAr: "غسل الإيدين",
+          value: "about 60 times a day"
+        },
+        {
+          label: "Checking",
+          labelAr: "الفحص",
+          value: "up to 1 hour before leaving"
+        },
+        {
+          label: "Sleep",
+          labelAr: "النوم",
+          value: "5 hours, broken"
+        }
+      ],
+      reasoningEn: "Obsessions are the thoughts that come unwanted, and compulsions are what she does to bring the fear down, and the two keep each other going: the washing reduces the fear for a short time and teaches her that the fear was real. The nursing care is not to stop her washing by force, which would make the fear worse, but to follow the plan the team sets with her, step by step, and to treat the skin that is already broken. Her insight is good and her shame is real, so the assessment is done privately and without comment, and what she can and cannot do is recorded rather than judged. The referral is for the treatment the protocol names, and the skin is checked and treated as a separate problem that needs the doctor.",
+      reasoningAr: "الوسواس هو الأفكار اللي بتيجي غصب عنها، والقهري هو اللي بتعمله عشان تنزل الخوف، والاتنين بيخلوا بعض مستمرين: الغسل بينزل الخوف لوقت قصير وبيعلمها إن الخوف كان حقيقي. الرعاية التمريضية مش إننا نوقفها بالقوة، لأن ده هيوحّش الخوف، لكن نتبع الخطة اللي الفريق بيحددها معاها، خطوة خطوة، ونعالج الجلد اللي اتشقق خلاص. بصيرتها كويسة وخجلها حقيقي، فالتقييم بيتعمل في خصوصية وبدون تعليق، واللي تقدر تعمله واللي مش تقدر بيتسجل مش بيتحكم عليه. التحويل للعلاج اللي البروتوكول بيسميه، والجلد بيتفحص ويتعالج كمشكلة تانية محتاجة الطبيب.",
+      steps: [
+        {
+          en: "Ask and record the obsessions and the compulsions separately: what the thought is and what she does after it.",
+          ar: "اسأل وسجّل الوسواس والقهري منفصلين: الفكرة ايه واللي بتعمله بعدها."
+        },
+        {
+          en: "Ask and record how much time they take each day, and what they stop her doing, including work and sleep.",
+          ar: "اسأل وسجّل بياخدوا وقت قد ايه كل يوم، وبيمنعوها تعمل ايه، بما فيه الشغل والنوم."
+        },
+        {
+          en: "Examine and record the hands, and report the broken skin to the doctor for treatment.",
+          ar: "افحص وسجّل الإيدين، وبلّغ الطبيب بالجلد المتشقق للعلاج."
+        },
+        {
+          en: "Ask the risk question and record the answer, because the shame can carry thoughts of self-harm.",
+          ar: "اسأل سؤال الخطورة وسجّل الإجابة، لأن الخجل ممكن يكون معاه أفكار إيذاء نفس."
+        },
+        {
+          en: "Follow the plan the team agrees with her step by step, and record what she managed and what she could not, without comment.",
+          ar: "اتبع الخطة اللي الفريق بيتفق عليها معاها خطوة خطوة، وسجّل اللي قدرت تعمله واللي ما قدرتش، بدون تعليق."
+        },
+        {
+          en: "Do not stop the ritual by force and do not join in with it, and record what was done instead.",
+          ar: "ما توقفش الطقس بالقوة وما تشاركش فيه، وسجّل اللي اتعمل بدله."
+        },
+        {
+          en: "Record the referral to the treatment the protocol names and the date, and record it in writing for her.",
+          ar: "سجّل التحويل للعلاج اللي البروتوكول بيسميه والتاريخ، وسجّله مكتوب لها."
+        },
+        {
+          en: "Give and record the review date and the safety net, and check she can repeat what to do when the urge comes.",
+          ar: "ادي وسجّل ميعاد المراجعة وشبكة الأمان، واتأكد إنها تقدر تكرر تعمل ايه لما الإلحاح ييجي."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Stopping her washing by taking the soap away.",
+          ar: "توقف غسلها بأخذ الصابونة."
+        },
+        {
+          en: "Telling her to just stop doing it.",
+          ar: "تقولها بطّلي تعملي كده وخلاص."
+        },
+        {
+          en: "Joining in with the checking to reassure her.",
+          ar: "تشارك في الفحص عشان تطمنها."
+        },
+        {
+          en: "Discussing it in front of her family without agreeing it with her.",
+          ar: "تناقشه قدام أهلها بدون اتفاق معاها."
+        },
+        {
+          en: "Not examining the hands.",
+          ar: "ما تفحصش الإيدين."
+        }
+      ],
+      escalate: [
+        {
+          en: "Skin that is broken and looks infected, or washing that has caused bleeding, needs the doctor the same day.",
+          ar: "جلد متشقق وشكله ملتهب، أو غسل عمل نزيف، محتاج الطبيب نفس اليوم."
+        },
+        {
+          en: "A risk answer showing thoughts of self-harm or a wish to die needs immediate senior review.",
+          ar: "إجابة خطورة بتوري أفكار إيذاء نفس أو رغبة في الموت محتاجة مراجعة senior فورية."
+        },
+        {
+          en: "Not eating, not sleeping or not leaving the house at all needs the team told the same visit.",
+          ar: "عدم الأكل، أو عدم النوم، أو عدم الخروج من البيت خالص، لازم الفريق يتقاله نفس الزيارة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Can't you just tell me to stop?",
+          qAr: "مش تقوليلي بطّلي وخلاص؟",
+          a: "Telling you to stop does not work and it would make the fear worse. What works is a plan we agree, where the washing comes down step by step, and you are supported through each step.",
+          aAr: "إني أقولك بطّلي مش بينفع وهيوحّش الخوف. اللي بينفع خطة نتفق عليها، والغسل ينزل خطوة خطوة، وإنتي متدعومة في كل خطوة."
+        },
+        {
+          q: "Do you think I'm dirty?",
+          qAr: "إنتي فاكرة إني وسخة؟",
+          a: "No. I think you have an illness that makes you feel that way, and the washing is what the illness makes you do. Your hands are damaged and that needs treating too.",
+          aAr: "لأ. أنا فاكرة إن عندك مرض بيخليكي تحسي كده، والغسل هو اللي المرض بيخليكي تعمليه. وإيديكي متأذية ودي محتاجة علاج كمان."
+        },
+        {
+          q: "Will I always be like this?",
+          qAr: "هفضل كده على طول؟",
+          a: "The treatment for this works for most people, and it takes time. The plan is written down, the referral is made, and we measure the change by the time it takes from your day rather than by a perfect day.",
+          aAr: "العلاج ده بينفع مع معظم الناس، وبياخد وقت. الخطة مكتوبة، والتحويل اتعمل، وبنقيس التغير بالوقت اللي بياخده من يومك مش بيوم كامل."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-007",
@@ -1256,7 +1532,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "مراقبة قريبة في بداية مضاد الاكتئاب"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 52-year-old man is admitted after his wife found him with a bottle of tablets and a note. He has been off work for three months, sleeps badly, has lost weight and says he cannot see the point. He has stopped answering his phone.",
+      patientAr: "راجل 52 سنة متحجز بعد ما مراته لقيته مع برطمان حبوب وورقة. بطّل الشغل من 3 شهور، بينام وحش، نزل وزنه، وبيقول مفيش فايدة. بطّل يرد على التليفون.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "92/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "72 kg, down 9 kg in 3 months"
+        },
+        {
+          label: "Mood",
+          labelAr: "المزاج",
+          value: "low, hopeless"
+        },
+        {
+          label: "Sleep",
+          labelAr: "النوم",
+          value: "3 hours, early waking"
+        },
+        {
+          label: "Risk",
+          labelAr: "الخطورة",
+          value: "attempt with tablets, note written"
+        }
+      ],
+      reasoningEn: "A suicide attempt with a note, a three-month depression with weight loss and early waking, and a man who has withdrawn from everyone is the highest-risk picture in this level, and the observation level, the environment and the direct questions are the treatment before any talking therapy. The risk is assessed and recorded in his words, the means are removed from the environment, and he is not left alone at the level the protocol sets. The weight loss and the early waking are recorded as findings because they are part of the illness and because they can be something physical. Everything is recorded with times, because the observation chart is the evidence that the level was kept, and the family is given the information they need without being made responsible for the observation.",
+      reasoningAr: "محاولة انتحار مع ورقة، واكتئاب 3 شهور بنزول وزن وصحيان بدري، وراجل انسحب من كل الناس، هي أعلى صورة خطورة في المستوى ده، ومستوى المراقبة والبيئة والأسئلة المباشرة هي العلاج قبل أي كلام علاجي. الخطورة بتتقيّم وبتتسجل بكلامه، والوسائل بتتشال من البيئة، وما بيتسابش لوحده بالمستوى اللي البروتوكول بيحدده. نزول الوزن والصحيان البدري بيتسجلوا كملاحظات لأنهم جزء من المرض ولأنهم ممكن يكونوا حاجة جسدية. كل حاجة بتتسجل بالأوقات، لأن شارت المراقبة هو الدليل إن المستوى اتحفظ، والأسرة بتتادي المعلومات اللي محتاجاها بدون ما تتحمل مسؤولية المراقبة.",
+      steps: [
+        {
+          en: "Assess and record the risk directly: the intent, the plan, the means, the note and any previous attempt, in his words.",
+          ar: "قيّم وسجّل الخطورة مباشرة: النية، والخطة، والوسيلة، والورقة، وأي محاولة قبل كده، بكلامه."
+        },
+        {
+          en: "Remove and record the means from his belongings and the room as the protocol says, and record what was removed and who has it.",
+          ar: "شيل وسجّل الوسائل من حاجاته والأوضة زي ما البروتوكول بيقول، وسجّل اللي اتشال ومين معاه."
+        },
+        {
+          en: "Start the observation at the level the protocol sets and record every check with its time.",
+          ar: "ابدأ المراقبة بالمستوى اللي البروتوكول بيحدده وسجّل كل فحص بوقته."
+        },
+        {
+          en: "Record the physical findings: the weight, the sleep, the appetite and the hydration, and report them to the doctor.",
+          ar: "سجّل النتايج الجسدية: الوزن، والنوم، والشهية، والترطيب، وبلّغهم للطبيب."
+        },
+        {
+          en: "Report the attempt and the risk to the nurse in charge and the doctor at once, and record who was told and when.",
+          ar: "بلّغ مسؤول الوردية والطبيب بالمحاولة والخطورة فورًا، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Tell the family what they need to know and what they are not responsible for, and record what they were told.",
+          ar: "قول للأسرة اللي محتاجين يعرفوه وإنهم مش مسؤولين عن المراقبة، وسجّل اللي اتقالهم."
+        },
+        {
+          en: "Record the plan, the review and the handover, including the observation level and the times, so the level is never dropped by accident.",
+          ar: "سجّل الخطة والمراجعة والتسليم، بما فيه مستوى المراقبة والأوقات، عشان المستوى ما ينزلش بالغلط."
+        },
+        {
+          en: "Record the referral for the treatment after the crisis and the follow-up date, and record what was agreed.",
+          ar: "سجّل التحويل للعلاج بعد الأزمة وميعاد المتابعة، وسجّل اللي اتفق عليه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Leaving him alone because he says he feels better.",
+          ar: "تسيبه لوحده لأنه بيقول بقى أحسن."
+        },
+        {
+          en: "Promising the family nothing will happen.",
+          ar: "توعد الأسرة إن مفيش حاجة هتحصل."
+        },
+        {
+          en: "Asking about suicide in front of the whole family.",
+          ar: "تسأل عن الانتحار قدام الأسرة كلها."
+        },
+        {
+          en: "Recording the observation level once and not each check.",
+          ar: "تسجّل مستوى المراقبة مرة ومش كل فحص."
+        },
+        {
+          en: "Putting the note back in his file where he can read it.",
+          ar: "ترجع الورقة في ملفه حيث يقدر يقراها."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any change in his words or behaviour, a gift of possessions, or a sudden calm after a low mood needs immediate senior review.",
+          ar: "أي تغير في كلامه أو سلوكه، أو إهداء حاجاته، أو هدوء مفاجئ بعد مزاج منخفض، محتاج مراجعة senior فورية."
+        },
+        {
+          en: "Refusing food and fluids, or a weight loss above the protocol's limit, needs the doctor the same shift.",
+          ar: "رفض الأكل والشرب، أو نزول وزن فوق حد البروتوكول، محتاج الطبيب نفس الوردية."
+        },
+        {
+          en: "Any attempt or a discovered means on the ward needs the emergency response and the incident report at once.",
+          ar: "أي محاولة أو وسيلة تتلقي في القسم محتاجة استجابة الطوارئ وتقرير الواقعة فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why can't I just go home?",
+          qAr: "ليه مش ينفع أروح البيت؟",
+          a: "Because you tried to end your life today and wrote a note, and until that risk is lower you need to be somewhere we can keep you safe. That is not a punishment and it is not permanent.",
+          aAr: "لأنك حاولت تنهي حياتك النهاردة وكتبت ورقة، ولحد ما الخطر ده يقل محتاج تكون في مكان نقدر نحافظ عليك فيه. ده مش عقاب ومش للأبد."
+        },
+        {
+          q: "Will you tell my wife everything?",
+          qAr: "هتقول لمراتي كل حاجة؟",
+          a: "She is told what she needs to keep you safe and what she is not responsible for. What you tell me in detail stays with the team unless there is a risk to your safety.",
+          aAr: "بتتقالها اللي محتاجاها عشان تحافظ عليك واللي هي مش مسؤولة عنه. اللي بتقوله بالتفصيل بيفضل مع الفريق إلا لو فيه خطر على أمانك."
+        },
+        {
+          q: "What happens after this?",
+          qAr: "بيحصل ايه بعد كده؟",
+          a: "The observation continues at the level the team sets, the treatment for the depression starts, and before you leave there is a plan with the follow-up appointment and who you call if it gets worse.",
+          aAr: "المراقبة مستمرة بالمستوى اللي الفريق بيحدده، وعلاج الاكتئاب بيبدأ، وقبل ما تخرج فيه خطة بميعاد المتابعة ومين تتصل بيه لو الوضع ساء."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-008",
@@ -1356,7 +1770,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "الالتزام يفشل عند التحسن"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 29-year-old woman is brought by her partner because she has not slept for five nights, has spent her savings on things she does not need and says she has a special mission. She was treated for depression six months ago and stopped her medication when she felt well.",
+      patientAr: "ست 29 سنة جابها شريكها لأنها مانامتش 5 ليالي، وصرفت مدخراتها على حاجات مش محتاجاها، وبتقول عندها مهمة خاصة. اتعالجت من اكتئاب من 6 شهور ووقفت دواها لما حسّت إنها كويسة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.0 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "108/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Sleep",
+          labelAr: "النوم",
+          value: "none for 5 nights"
+        },
+        {
+          label: "Speech",
+          labelAr: "الكلام",
+          value: "fast, pressured"
+        },
+        {
+          label: "Spending",
+          labelAr: "الصرف",
+          value: "spent savings"
+        },
+        {
+          label: "Insight",
+          labelAr: "البصيرة",
+          value: "believes she has a mission"
+        }
+      ],
+      reasoningEn: "Five nights without sleep, fast pressured speech, spending that has emptied her savings and a belief that she has a special mission, after an episode of depression treated six months ago, is a manic episode, and the risk here is the judgement rather than the mood: the money, the driving, the sexual behaviour and the mission. The care is the environment, the sleep, the observation at the protocol's level and the medication the doctor orders, and the questions are short and calm because she cannot follow a long one. Her own account of the mission is recorded without arguing, and the partner is asked what has changed, because the change is the finding. Nothing is agreed with her about money or discharge while she is this unwell, and everything is recorded with times.",
+      reasoningAr: "خمس ليالي بدون نوم، وكلام سريع مضغوط، وصرف فضّى مدخراتها، واعتقاد إن عندها مهمة خاصة، بعد نوبة اكتئاب اتعالجت من 6 شهور، هي نوبة هوس، والخطر هنا في الحكم مش في المزاج: الفلوس، والسواقة، والسلوك الجنسي، والمهمة. الرعاية هي البيئة والنوم والمراقبة بمستوى البروتوكول والدوا اللي الطبيب بيطلبه، والأسئلة قصيرة وهادية لأنها مش قادرة تتابع سؤال طويل. كلامها عن المهمة بيتسجل بدون جدال، والشريك بيتسأل ايه اللي اتغير، لأن التغير هو الملاحظة. مفيش اتفاق معاها في فلوس أو خروج وهي كده، وكل حاجة بتتسجل بالأوقات.",
+      steps: [
+        {
+          en: "Record the sleep, the speech, the activity, the spending and the beliefs, with the times, and record what the partner says has changed.",
+          ar: "سجّل النوم والكلام والنشاط والصرف والاعتقادات، بالأوقات، وسجّل الشريك بيقول ايه اللي اتغير."
+        },
+        {
+          en: "Report the picture to the doctor at once as a suspected manic episode, and record who was told and when.",
+          ar: "بلّغ الطبيب بالصورة فورًا كنوبة هوس مشتبهة، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Ask the risk questions directly: the driving, the money, the sexual behaviour and any thoughts of harming herself, and record the answers.",
+          ar: "اسأل أسئلة الخطورة مباشرة: السواقة، والفلوس، والسلوك الجنسي، وأي أفكار إيذاء لنفسها، وسجّل الإجابات."
+        },
+        {
+          en: "Give the medication the doctor orders and record the dose, the time and the response, and record any refusal.",
+          ar: "ادي الدوا اللي الطبيب بيطلبه وسجّل الجرعة والوقت والاستجابة، وسجّل أي رفض."
+        },
+        {
+          en: "Keep the environment calm and low in stimulation, and record what was done and how she responded.",
+          ar: "خلّي البيئة هادية ومفيش مثيرات، وسجّل اللي اتعمل واستجابتها."
+        },
+        {
+          en: "Follow the observation level the protocol sets and record every check with its time.",
+          ar: "اتبع مستوى المراقبة اللي البروتوكول بيحدده وسجّل كل فحص بوقته."
+        },
+        {
+          en: "Record the stopped medication and the previous episode in the history, and report them, because they change the plan.",
+          ar: "سجّل وقف الدوا والنوبة السابقة في التاريخ، وبلّغ عنهم، لأنهم بيغيروا الخطة."
+        },
+        {
+          en: "Record the plan and hand over the sleep, the spending and the beliefs, so the next shift can compare.",
+          ar: "سجّل الخطة وسلّم النوم والصرف والاعتقادات، عشان الوردية الجاية تقارن."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Arguing with her about the mission.",
+          ar: "تجادلها في المهمة."
+        },
+        {
+          en: "Letting her keep her cards and phone because she is an adult.",
+          ar: "تسيبلها كروتها وتليفونها لأنها بالغة."
+        },
+        {
+          en: "Recording the mood but not the spending and the sleep.",
+          ar: "تسجّل المزاج ومش الصرف والنوم."
+        },
+        {
+          en: "Agreeing a discharge plan while she is this unwell.",
+          ar: "تتفق خطة خروج وهي كده."
+        },
+        {
+          en: "Asking long questions and expecting a full history.",
+          ar: "تسأل أسئلة طويلة وتستنى تاريخ كامل."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any aggression, a stated plan to harm someone, or driving while this unwell needs immediate senior review and the security measures the protocol names.",
+          ar: "أي عدوانية، أو خطة معلنة لإيذاء حد، أو سواقة وهي كده، محتاجة مراجعة senior فورية وإجراءات الأمان اللي البروتوكول بيسميها."
+        },
+        {
+          en: "A temperature above the protocol's limit, severe agitation or confusion needs urgent medical review.",
+          ar: "حرارة فوق حد البروتوكول، أو هياج شديد، أو تشوش، محتاج مراجعة طبية عاجلة."
+        },
+        {
+          en: "Refusing fluids, or no sleep for longer than the protocol allows, needs the doctor the same shift.",
+          ar: "رفض السوائل، أو عدم نوم أطول من اللي البروتوكول بيسمح، محتاج الطبيب نفس الوردية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why are you taking my things?",
+          qAr: "بتاخدوا حاجاتي ليه؟",
+          a: "Because while you are this unwell your judgement about money and safety is affected, and we are keeping you and your family safe. They are kept safely and given back when the team agrees.",
+          aAr: "لأن وإنتي كده حكمك في الفلوس والأمان متأثر، وإحنا بنحافظ عليكي وعلى أهلك. حاجاتك محفوظة بأمان وترجع لما الفريق يوافق."
+        },
+        {
+          q: "I don't need the medicine, I feel amazing.",
+          qAr: "مش محتاجة الدوا، حاسة إني رائعة.",
+          a: "Feeling amazing with no sleep for five nights is part of the illness, not proof that you are well. The medicine is what helps you sleep, and the team is watching how you respond.",
+          aAr: "الإحساس إنك رائعة مع 5 ليالي بدون نوم جزء من المرض، مش دليل إنك كويسة. الدوا هو اللي بيساعدك تنامي، والفريق بيراقب استجابتك."
+        },
+        {
+          q: "When can I go home?",
+          qAr: "أخرج امتى؟",
+          a: "When you have slept, the team sees you are thinking clearly, and a plan is agreed with you and your family. Not before that, and it is written down.",
+          aAr: "لما تنامي، والفريق يشوف إنك بتفكري بوضوح، وخطة تتفق معاكي ومع أهلك. مش قبل كده، وده مكتوب."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-009",
