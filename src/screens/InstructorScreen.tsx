@@ -152,7 +152,7 @@ export default function InstructorScreen({ navigation }: Props) {
             {cohortId ? (
               <>
                 <Glass style={styles.card}>
-                  <Text style={styles.cardTitle}>{`Assign — ${members.length} students`}</Text>
+                  <Text style={styles.cardTitle}>{`Assign — ${members.length} ${members.length === 1 ? 'student' : 'students'}`}</Text>
                   <View style={styles.rowTight}>
                     {(['scenario', 'skill'] as const).map((option) => (
                       <Pressable
