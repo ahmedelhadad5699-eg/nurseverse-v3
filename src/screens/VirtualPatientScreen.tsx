@@ -30,6 +30,7 @@ import type { SimResult, SimRun, Scenario } from '../engine/simulation';
 import { getScenario as scenarioById, SCENARIOS as VIRTUAL_SCENARIOS, scenarioCompetencies } from '../data/scenarios';
 import { useProgressOptional } from '../state/ProgressContext';
 import { recordEvidence } from '../state/evidence';
+import { governanceBadge } from '../data/governance';
 
 type VirtualPatientScreenProps = {
   navigation?: NativeStackScreenProps<RootStackParamList, 'VirtualPatient'>['navigation'];
@@ -307,6 +308,7 @@ export default function VirtualPatientScreen({ navigation, route }: VirtualPatie
           <Text style={styles.cardSub}>{scenario.summary}</Text>
           <Text style={styles.cardSubAr}>{scenario.summaryAr}</Text>
           <Text style={styles.cardNote}>{`Source: ${scenario.sourceNote}`}</Text>
+          <Text style={styles.cardNote}>{governanceBadge(scenario.governance)}</Text>
         </Glass>
 
         <Pressable

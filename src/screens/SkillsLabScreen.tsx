@@ -23,6 +23,7 @@ import { SKILLS, skillById } from '../data/skills';
 import type { Skill } from '../data/skills';
 import { createSkillRun, evaluateSkill, skillEvidence, toggleStep } from '../engine/skills';
 import { recordEvidence } from '../state/evidence';
+import { governanceBadge } from '../data/governance';
 import type { SkillMode, SkillResult, SkillRun } from '../engine/skills';
 import { competencyTitle } from '../engine/competency';
 import type { CompetencyId } from '../engine/competency';
@@ -121,6 +122,7 @@ export default function SkillsLabScreen({ navigation, route }: SkillsLabScreenPr
               <Text key={line} style={styles.cardSub}>{`• ${line}`}</Text>
             ))}
             <Text style={styles.cardNote}>{`Source: ${skill.sourceNote}`}</Text>
+            <Text style={styles.cardNote}>{governanceBadge(skill.governance)}</Text>
           </Glass>
 
           <View style={styles.actions}>
@@ -178,6 +180,16 @@ export default function SkillsLabScreen({ navigation, route }: SkillsLabScreenPr
             <View style={[styles.barFill, { width: `${progress}%` }]} />
           </View>
           <Text style={styles.cardSub}>{`${run.checked.length} of ${skill.steps.length} steps checked`}</Text>
+          <View style={styles.schemaBlock}>
+            <Text style={styles.schemaTitle}>Objectives</Text>
+            {skill.objectives.map((item) => (
+              <Text key={item} style={styles.cardNote}>{`• ${item}`}</Text>
+            ))}
+            <Text style={styles.schemaTitle}>Safety checks</Text>
+            {skill.safetyChecks.map((item) => (
+              <Text key={item} style={styles.cardNote}>{`• ${item}`}</Text>
+            ))}
+          </View>
 
           <Glass style={styles.card}>
             {skill.steps.map((step, index) => {
@@ -251,6 +263,7 @@ export default function SkillsLabScreen({ navigation, route }: SkillsLabScreenPr
                   .map((id) => competencyTitle(id as CompetencyId))
                   .join(' · ')}
               </Text>
+              <Text style={styles.cardNote}>{governanceBadge(item.governance)}</Text>
             </View>
             <Ionicons name="chevron-forward" size={18} color={UI.muted} />
           </Pressable>
@@ -271,6 +284,8 @@ const styles = StyleSheet.create({
   cardTitle: { color: UI.text, fontSize: FONT_SIZE.md, fontWeight: '800' },
   cardSub: { color: UI.muted, fontSize: 12.5, lineHeight: 18 },
   cardNote: { color: UI.muted, fontSize: 11, lineHeight: 16 },
+  schemaBlock: { gap: 3, paddingTop: 6 },
+  schemaTitle: { color: COLORS.cyan, fontSize: 11, fontWeight: '700', marginTop: 4 },
   score: { color: COLORS.cyan, fontSize: 42, fontWeight: '900' },
   verdict: { fontSize: 14, fontWeight: '800' },
   critical: { color: COLORS.danger, fontSize: 12.5, lineHeight: 18 },
