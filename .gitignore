@@ -3,3 +3,6 @@ dist/
 .expo/
 *.log
 __pycache__/
+
+# generated curriculum JSON for the web build (scripts/gen-content-json.gen.ts)
+public/content/
