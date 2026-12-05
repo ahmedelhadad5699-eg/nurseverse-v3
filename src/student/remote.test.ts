@@ -128,7 +128,6 @@ test('a resent confirmation is pinned to the app address, like the first one', a
   globalThis.window = { location: { origin: 'https://example.test', pathname: '/app/' } };
   const fetchImpl = jest.fn(async () => reply(200, {}));
   const result = await resendConfirmation('s@test', fetchImpl as unknown as typeof fetch, CONFIG);
-  // @ts-expect-error test-only window
   globalThis.window = original;
   expect(result.ok).toBe(true);
   const [url, init] = fetchImpl.mock.calls[0] as unknown as [string, RequestInit];

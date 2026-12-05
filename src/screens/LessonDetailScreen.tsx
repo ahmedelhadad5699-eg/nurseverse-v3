@@ -7,6 +7,7 @@ import type { RootStackParamList } from '../navigation/types';
 import { ensureLevel, findLesson } from '../content/repository';
 import type { Lesson } from '../data/types';
 import { getCurriculumLessonById } from '../data/curriculum';
+import { levelOfLesson } from '../data/catalog-index';
 import { getDomainById } from '../data/curriculum/domains';
 import { useProgress } from '../state/ProgressContext';
 import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
@@ -33,7 +34,11 @@ export default function LessonDetailScreen({ navigation, route }: LessonDetailSc
 
   useEffect(() => {
     if (!lessonId || lesson) return;
-    const level = getCurriculumLessonById(lessonId)?.level;
+    // The chunk a lesson is stored in is keyed by the level in its id, which
+    // catalog-index records. The curriculum index reports teaching order, which
+    // is a different number, so using it here fetched the wrong chunk and the
+    // lesson opened empty.
+    const level = levelOfLesson(lessonId) ?? getCurriculumLessonById(lessonId)?.level;
     if (!level) return;
     let cancelled = false;
     setLoading(true);
@@ -67,7 +72,7 @@ export default function LessonDetailScreen({ navigation, route }: LessonDetailSc
     return (
       <ScreenShell
         title={draft.title}
-        subtitle={`Level ${draft.level} · ${draft.levelName} · ${draft.estimatedMinutes} min · ${draft.difficulty} · Draft`}
+        subtitle={`Level ${levelOfLesson(draft.id) ?? draft.level} · ${draft.levelName} · ${draft.estimatedMinutes} min · ${draft.difficulty} · Draft`}
         showBack
         onBack={() => navigation?.goBack()}
       >
