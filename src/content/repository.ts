@@ -9,11 +9,19 @@
 //   findQuizSet('quiz-NV-L08-026')  // read from the cache (or the catalog)
 
 import type { Lesson, QuizSet } from '../data/types';
+import { LESSON_INDEX, QUIZ_INDEX, levelOfLesson, levelOfQuiz } from '../data/catalog-index';
 
 type LevelBundle = { lessons: Lesson[]; quizzes: QuizSet[] };
 
-/** One loader per level. Each returns that level's lessons and quiz sets. */
+/**
+ * One loader per chunk. 0 is the legacy hand-written content, 1..18 are the
+ * curriculum levels. Each returns that chunk's lessons and quiz sets.
+ */
 const LOADERS: Record<number, () => Promise<LevelBundle>> = {
+  0: async () => {
+    const mod = await import('../data/legacy-bundle');
+    return mod.legacyBundle();
+  },
   1: async () => {
     const [content, quizzes, ext] = await Promise.all([
       import('../data/curriculum-content/level-01'),
@@ -148,7 +156,7 @@ export async function ensureLevel(level: number): Promise<void> {
   if (!loader) return;
   const job = loader()
     .then((bundle) => {
-      cache.set(level, bundle);
+      cache.set(level, normalize(level, bundle));
     })
     .finally(() => {
       pending.delete(level);
@@ -173,26 +181,72 @@ function fromCache<T>(
   return undefined;
 }
 
-/** Look up a lesson from the loaded levels first, then from the static catalog. */
+/**
+ * Loaded bundles carry the level numbers the generated index records, so a
+ * lazily loaded lesson matches the same level its list entry showed.
+ */
+function normalize(level: number, bundle: LevelBundle): LevelBundle {
+  const lessonMeta = new Map(LESSON_INDEX.map((meta) => [meta.id, meta]));
+  const quizMeta = new Map(QUIZ_INDEX.map((meta) => [meta.id, meta]));
+  return {
+    lessons: bundle.lessons.map((lesson) => {
+      const meta = lessonMeta.get(lesson.id);
+      if (!meta) return lesson;
+      return { ...lesson, level: meta.level, levelName: meta.levelName };
+    }),
+    quizzes: bundle.quizzes.map((quiz) => {
+      const meta = quizMeta.get(quiz.id);
+      if (!meta || typeof meta.level !== 'number') return quiz;
+      return { ...quiz, level: meta.level };
+    }),
+  };
+}
+
+/** Look up a lesson that has already been loaded (no network, no chunk fetch). */
 export function findLesson(id: string): Lesson | undefined {
-  const cached = fromCache<Lesson>((b) => b.lessons, (l) => l.id === id);
-  if (cached) return cached;
-  // Lazy require keeps the catalog out of this module's eager graph.
-  const catalog = require('../data/catalog') as typeof import('../data/catalog');
-  return catalog.getLessonById(id);
+  return fromCache<Lesson>((b) => b.lessons, (l) => l.id === id);
 }
 
-/** Look up a quiz set from the loaded levels first, then from the static catalog. */
+/** Look up a quiz set that has already been loaded. */
 export function findQuizSet(id: string): QuizSet | undefined {
-  const cached = fromCache<QuizSet>((b) => b.quizzes, (q) => q.id === id);
-  if (cached) return cached;
-  const catalog = require('../data/catalog') as typeof import('../data/catalog');
-  return catalog.getQuizSetById(id);
+  return fromCache<QuizSet>((b) => b.quizzes, (q) => q.id === id);
 }
 
-/** Every level number that has a loader. */
+/** Load the chunk that holds this lesson, then return the full lesson. */
+export async function loadLesson(id: string): Promise<Lesson | undefined> {
+  const level = levelOfLesson(id);
+  if (level !== undefined) await ensureLevel(level);
+  return findLesson(id);
+}
+
+/** Load the chunk that holds this quiz set, then return it with its questions. */
+export async function loadQuizSet(id: string): Promise<QuizSet | undefined> {
+  const level = levelOfQuiz(id);
+  if (level !== undefined) await ensureLevel(level);
+  return findQuizSet(id);
+}
+
+/** Chunk 0 holds the legacy hand-written content, outside the 18 levels. */
+export const LEGACY_CHUNK = 0;
+
+/** Load every chunk (search, tutor retrieval, owner stats). */
+export async function loadAllContent(): Promise<LevelBundle> {
+  await ensureLevels([LEGACY_CHUNK, ...LEVEL_NUMBERS]);
+  const lessons: Lesson[] = [];
+  const quizzes: QuizSet[] = [];
+  for (const level of [LEGACY_CHUNK, ...LEVEL_NUMBERS]) {
+    const bundle = cache.get(level);
+    if (!bundle) continue;
+    lessons.push(...bundle.lessons);
+    quizzes.push(...bundle.quizzes);
+  }
+  return { lessons, quizzes };
+}
+
+/** Every curriculum level that has a loader (1..18). */
 export const LEVEL_NUMBERS = Object.keys(LOADERS)
   .map(Number)
+  .filter((level) => level > 0)
   .sort((a, b) => a - b);
 
 /** Test hook: drop everything from the cache. */

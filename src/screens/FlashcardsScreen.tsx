@@ -2,7 +2,7 @@ import React from 'react';
 import { Pressable, Text, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
-import { ALL_DECKS } from '../data/catalog';
+import { DECK_INDEX } from '../data/catalog-index';
 import { useProgress } from '../state/ProgressContext';
 import PageShell from '../ui/PageShell';
 import { Glass, UI } from '../ui/kit2';
@@ -23,7 +23,7 @@ export default function FlashcardsScreen({ navigation }: FlashcardsScreenProps) 
       navigation={navigation}
       current="Flashcards"
     >
-      {ALL_DECKS.map((deck) => {
+      {DECK_INDEX.map((deck) => {
         const mastery = flashcardMastery[deck.id];
         const ratio = mastery && mastery.total > 0 ? Math.min(1, mastery.known / mastery.total) : 0;
         return (

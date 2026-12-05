@@ -34,7 +34,7 @@ import EmptyState from '../components/EmptyState';
 import ProgressRing from '../components/ProgressRing';
 import ScreenShell from '../components/ScreenShell';
 import SectionHeader from '../components/SectionHeader';
-import { ALL_DECKS, ALL_QUIZ_SETS, getDeckById, getQuizSetById } from '../data/catalog';
+import { DECK_INDEX, QUIZ_INDEX } from '../data/catalog-index';
 import {
   CHALLENGES_STORAGE_KEY,
   challengeStateFor,
@@ -71,7 +71,7 @@ interface FeaturedChallenge {
 
 function buildFeatured(): FeaturedChallenge[] {
   const out: FeaturedChallenge[] = [];
-  const pharm = getDeckById('deck-pharm');
+  const pharm = DECK_INDEX.find((deck) => deck.id === 'deck-pharm');
   if (pharm) {
     out.push({
       id: 'featured-pharm',
@@ -83,19 +83,19 @@ function buildFeatured(): FeaturedChallenge[] {
       params: { deckId: pharm.id },
     });
   }
-  const emerg = getQuizSetById('emerg-quiz-01');
+  const emerg = QUIZ_INDEX.find((set) => set.id === 'emerg-quiz-01');
   if (emerg) {
     out.push({
       id: 'featured-emerg',
       kind: 'Clinical',
       title: 'Emergency Care Challenge',
       description: emerg.description,
-      meta: `${emerg.questions.length} questions · ${emerg.title}`,
+      meta: `${emerg?.questionCount ?? 0} questions · ${emerg?.title ?? ''}`,
       route: 'QuizRunner',
       params: { setId: emerg.id },
     });
   }
-  const vitals = getDeckById('deck-vitals');
+  const vitals = DECK_INDEX.find((deck) => deck.id === 'deck-vitals');
   if (vitals) {
     out.push({
       id: 'featured-vitals',
@@ -307,7 +307,7 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
       )}
 
       <SectionHeader title="Ongoing Student Challenges" actionLabel="View All" onAction={() => setFilter('All')} />
-      {ALL_QUIZ_SETS.map((set) => {
+      {QUIZ_INDEX.map((set) => {
         const best = quizBestScores[set.id] ?? 0;
         const attempted = quizAttempts[set.id] !== undefined;
         return (
@@ -316,7 +316,7 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
               <View style={styles.ongoingMain}>
                 <Text style={styles.ongoingTitle}>{set.title}</Text>
                 <Text style={styles.ongoingMeta}>
-                  {set.category} · {set.questions.length} questions
+                  {set.category} · {set.questionCount} questions
                 </Text>
                 <View style={styles.ongoingBarTrack}>
                   <View style={[styles.ongoingBarFill, { width: `${best}%` }]} />
@@ -336,7 +336,7 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
         );
       })}
       <Text style={styles.sectionNote}>
-        {ALL_QUIZ_SETS.length} quiz challenges · {ALL_DECKS.length} flashcard decks. Progress bars
+        {QUIZ_INDEX.length} quiz challenges · {DECK_INDEX.length} flashcard decks. Progress bars
         show your own best score — there are no other-student counts on this device.
       </Text>
 
@@ -803,7 +803,7 @@ function ChallengesBody({ navigation, manage }: { navigation?: Nav; manage: () =
   const peer = filter === 'Team' || filter === 'Student vs Student';
   const shownFeatured = (peer ? [] : filter === 'All' ? featured : featured.filter((f) => f.kind === filter)).slice(0, 3);
   const sets = useMemo(
-    () => ALL_QUIZ_SETS.filter((st) => filter === 'All' || kindOfSet(st.category) === filter).slice(0, 5),
+    () => QUIZ_INDEX.filter((st) => filter === 'All' || kindOfSet(st.category) === filter).slice(0, 5),
     [filter],
   );
   const pill = (x: number, y: number, label: string, w = 66) => (
@@ -878,7 +878,7 @@ function ChallengesBody({ navigation, manage }: { navigation?: Nav; manage: () =
           <React.Fragment key={st.id}>
             <DText x={kx(303)} y={kx(y + 6)} w={kx(300)} size={kx(12)} weight="700">{clip(st.title, 40)}</DText>
             {pill(303, y + 25, kindOfSet(st.category), 56)}
-            <DText x={kx(303)} y={kx(y + 48)} w={kx(120)} size={kx(10)} color="#9FC0E0">{`${st.questions.length} questions`}</DText>
+            <DText x={kx(303)} y={kx(y + 48)} w={kx(120)} size={kx(10)} color="#9FC0E0">{`${st.questionCount} questions`}</DText>
             <Box x={kx(420)} y={kx(y + 51)} w={kx(110)} h={kx(6)} style={{ borderRadius: 99, backgroundColor: '#24466F' }}>
               <View style={{ width: `${Math.min(100, best)}%`, height: '100%', borderRadius: 99, backgroundColor: '#19E3F5' }} />
             </Box>

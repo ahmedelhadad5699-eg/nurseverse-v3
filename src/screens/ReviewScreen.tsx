@@ -10,7 +10,7 @@
  * empty queue says so instead of showing a fake streak of reviews.
  */
 
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
@@ -21,9 +21,10 @@ import QuizOption from '../components/QuizOption';
 import type { QuizOptionState } from '../components/QuizOption';
 import ScreenShell from '../components/ScreenShell';
 import SectionHeader from '../components/SectionHeader';
-import { ALL_QUIZ_SETS } from '../data/catalog';
-import { indexedByQuestionId } from '../engine/appIndex';
-import type { QuizQuestion } from '../data/types';
+import { QUIZ_INDEX } from '../data/catalog-index';
+import { loadQuizSet } from '../content/repository';
+import { questionIndexFrom } from '../engine/appIndex';
+import type { QuizQuestion, QuizSet } from '../data/types';
 import { dayString } from '../agents/studyCoach';
 import { buildReviewQueue, reviewStats } from '../agents/reviewQueue';
 import { streakChallengeFor } from '../agents/challengeAgent';
@@ -47,16 +48,40 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
     useProgressOptional();
   const today = dayString(new Date());
 
-  // One flat index of every question in the catalog, by id.
+  // Question index over the sets this learner has actually attempted: a review
+  // session never pulls the whole 18 MB library into memory.
+  const attemptedSetIds = useMemo(() => {
+    const ids = new Set(Object.keys(quizAttempts));
+    for (const item of Object.values(reviewItems)) {
+      if (item.setId) ids.add(item.setId);
+    }
+    return Array.from(ids);
+  }, [quizAttempts, reviewItems]);
+  const [sets, setSets] = useState<QuizSet[]>([]);
+  useEffect(() => {
+    let alive = true;
+    Promise.all(attemptedSetIds.map((id) => loadQuizSet(id)))
+      .then((loaded) => {
+        if (alive) setSets(loaded.filter((set): set is QuizSet => Boolean(set)));
+      })
+      .catch(() => {
+        if (alive) setSets([]);
+      });
+    return () => {
+      alive = false;
+    };
+  }, [attemptedSetIds]);
+
   const index = useMemo(() => {
     const map = new Map<string, IndexedQuestion>();
-    for (const set of ALL_QUIZ_SETS) {
+    for (const set of sets) {
       for (const question of set.questions) {
         map.set(question.id, { question, setId: set.id, setTitle: set.title });
       }
     }
     return map;
-  }, []);
+  }, [sets]);
+  const questionIndex = useMemo(() => questionIndexFrom(sets), [sets]);
 
   const stats = useMemo(() => reviewStats(reviewItems, today), [reviewItems, today]);
   const dueQueue = useMemo(
@@ -70,7 +95,7 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
     const attempts = Object.values(quizAttempts).sort((a, b) =>
       a.dateISO < b.dateISO ? 1 : -1,
     );
-    return attempts[0]?.setId ?? ALL_QUIZ_SETS[0]?.id ?? '';
+    return attempts[0]?.setId ?? QUIZ_INDEX[0]?.id ?? '';
   }, [quizAttempts]);
 
   // Session state.
@@ -196,7 +221,7 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
               <Text style={styles.explanationAr}>{current.question.explanationAr}</Text>
             ) : null}
             {(() => {
-              const src = indexedByQuestionId(current.question.id);
+              const src = questionIndex.get(current.question.id);
               if (!src?.sourceQuote) return null;
               return (
                 <View style={{ marginTop: 10, borderLeftWidth: 3, borderLeftColor: COLORS.cyan, paddingLeft: 10 }}>

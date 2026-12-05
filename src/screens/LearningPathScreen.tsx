@@ -6,7 +6,7 @@ import type { RootStackParamList, TabParamList } from '../navigation/types';
 import SideDrawer from '../components/SideDrawer';
 import { Screen, Glass, Pill, UI } from '../ui/kit2';
 import { Mascot } from '../ui/kit2';
-import { ALL_LESSONS, ALL_QUIZ_SETS } from '../data/catalog';
+import { LESSON_INDEX, QUIZ_INDEX } from '../data/catalog-index';
 import { CLINICAL_CASES } from '../data/clinicalCases';
 import { CURRICULUM_LEVELS, curriculumLessonsByLevel } from '../data/curriculum';
 import { useProgressOptional } from '../state/ProgressContext';
@@ -39,7 +39,7 @@ export interface LevelRow {
 /** Per-level numbers for the 18 rows, all from the real curriculum and progress. */
 export function buildLevelRows(completed: ReadonlySet<string>): LevelRow[] {
   return CURRICULUM_LEVELS.map((lv) => {
-    const full = ALL_LESSONS.filter((l) => l.level === lv.number);
+    const full = LESSON_INDEX.filter((l) => l.level === lv.number);
     const drafts = curriculumLessonsByLevel(lv.number).filter((d) => !full.some((f) => f.id === d.id));
     const done = full.filter((l) => completed.has(l.id)).length;
     const next = [...full, ...drafts].find((l) => !completed.has(l.id));
@@ -49,7 +49,7 @@ export function buildLevelRows(completed: ReadonlySet<string>): LevelRow[] {
       done,
       total: lv.lessonCount,
       pct: lv.lessonCount === 0 ? 0 : Math.round((done / lv.lessonCount) * 100),
-      quizSets: ALL_QUIZ_SETS.filter((q) => q.level === lv.number).length,
+      quizSets: QUIZ_INDEX.filter((q) => q.level === lv.number).length,
       cases: CLINICAL_CASES.filter((c) => c.level === lv.number).length,
       nextLessonId: next?.id,
     };
@@ -79,7 +79,7 @@ function Inner({ navigation }: { navigation?: AppNavigation }) {
 
   const shown = rows.find((r) => r.level === (picked ?? current?.level ?? rows[rows.length - 1].level)) ?? rows[0];
   const items: PathItem[] = useMemo(() => {
-    const full = ALL_LESSONS.filter((l) => l.level === shown.level);
+    const full = LESSON_INDEX.filter((l) => l.level === shown.level);
     const drafts = curriculumLessonsByLevel(shown.level).filter((d) => !full.some((f) => f.id === d.id));
     return [...full, ...drafts].map((l) => ({ id: l.id, title: l.title, done: completedLessonIds.has(l.id) }));
   }, [shown.level, completedLessonIds]);

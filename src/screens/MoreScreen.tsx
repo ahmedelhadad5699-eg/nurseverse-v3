@@ -5,7 +5,7 @@ import PageShell from '../ui/PageShell';
 import { Glass, Hero, UI } from '../ui/kit2';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
-import { ALL_DECKS, ALL_LESSONS } from '../data/catalog';
+import { DECK_INDEX, LESSON_INDEX, TOTAL_LESSONS } from '../data/catalog-index';
 import { useProgressOptional } from '../state/ProgressContext';
 import { initials, useProfileOptional } from '../state/ProfileContext';
 import { overallProgress } from '../agents/progressAgent';
@@ -34,12 +34,12 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
   const { profile } = useProfileOptional();
   const overall = overallProgress({
     completedLessonIds: Array.from(completedLessonIds),
-    totalLessons: ALL_LESSONS.length,
+    totalLessons: TOTAL_LESSONS,
     quizBestScores,
     flashcardMastery,
     activityDays,
   });
-  const nextLesson = ALL_LESSONS.find((lesson) => !completedLessonIds.has(lesson.id));
+  const nextLesson = LESSON_INDEX.find((lesson) => !completedLessonIds.has(lesson.id));
   const currentLevel = nextLesson ? nextLesson.level : 5;
   const displayName = profile?.name ?? 'Nurse';
   const displayRole = profile?.role ?? 'Nursing Student';
@@ -53,7 +53,7 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
     { id: 'review', title: 'Smart Review', sub: 'Missed questions, rescheduled until they stick', onPress: () => navigation?.navigate('Review') },
     { id: 'challenges', title: 'Challenges', sub: 'Daily challenge, streaks and badges', onPress: () => navigation?.navigate('Challenges') },
     { id: 'dka', title: 'DKA Care Plan', sub: 'Full nursing care plan with hourly monitoring', onPress: () => navigation?.navigate('DKACarePlan') },
-    { id: 'flashcards', title: 'Flashcards', sub: `${ALL_DECKS.length} decks — flip, review and master`, onPress: () => navigation?.navigate('Flashcards') },
+    { id: 'flashcards', title: 'Flashcards', sub: `${DECK_INDEX.length} decks — flip, review and master`, onPress: () => navigation?.navigate('Flashcards') },
     { id: 'tools', title: 'Clinical Tools', sub: 'Bedside calculators for daily practice', onPress: () => navigation?.navigate('Tools') },
     { id: 'store', title: 'Store', sub: 'Scrubs, books & supplies', onPress: () => navigation?.navigate('Store') },
     { id: 'forum', title: 'Forum', sub: 'Ask & discuss with nurses', onPress: () => navigation?.navigate('Forum') },

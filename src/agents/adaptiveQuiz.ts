@@ -27,8 +27,14 @@ export function orderQuestions(
   return [...missed, ...rest];
 }
 
+/** The minimum a lesson needs to be recommended: id, title and its quiz link. */
+export type LessonRef = { id: string; title: string; quizSetId?: string };
+
 /** The lesson whose quizSetId matches this set, if one exists. */
-export function recommendLessonForSet(setId: string, lessons: Lesson[]): Lesson | undefined {
+export function recommendLessonForSet(
+  setId: string,
+  lessons: LessonRef[],
+): LessonRef | undefined {
   return lessons.find((lesson) => lesson.quizSetId === setId);
 }
 

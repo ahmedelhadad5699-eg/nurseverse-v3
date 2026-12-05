@@ -5,7 +5,7 @@ import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
 import SideDrawer from '../components/SideDrawer';
 import { Screen, Glass, Pill, UI } from '../ui/kit2';
-import { ALL_QUIZ_SETS } from '../data/catalog';
+import { QUIZ_INDEX } from '../data/catalog-index';
 import type { QuizSet } from '../data/types';
 import { useProgress } from '../state/ProgressContext';
 import { QUIZ_PASS_PCT, deriveQuizState, quizStats } from '../utils/quizStates';
@@ -29,11 +29,11 @@ type Filter = (typeof FILTERS)[number];
 const hb = { width: 42, height: 42, borderRadius: 14, backgroundColor: 'rgba(255,255,255,0.07)', borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' } as const;
 
 type Kind = 'Quiz' | 'Exam' | 'Practice';
-export function quizKind(set: QuizSet): Kind {
+export function quizKind(set: { category: string }): Kind {
   if (set.category === 'NCLEX-style') return 'Exam';
   return /quiz/i.test(set.category) ? 'Quiz' : 'Practice';
 }
-function matchesFilter(set: QuizSet, f: Filter): boolean {
+function matchesFilter(set: { category: string }, f: Filter): boolean {
   if (f === 'All' || f === 'By Level') return true;
   const k = quizKind(set);
   return (f === 'Quizzes' && k === 'Quiz') || (f === 'Exams' && k === 'Exam') || (f === 'Practice' && k === 'Practice');
@@ -48,10 +48,10 @@ function Inner({ navigation }: { navigation?: AppNavigation }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const nav = navigation as { navigate: (n: string, p?: object) => void; goBack: () => void } | undefined;
 
-  const stats = useMemo(() => quizStats(ALL_QUIZ_SETS, quizBestScores, quizAttempts), [quizBestScores, quizAttempts]);
+  const stats = useMemo(() => quizStats(QUIZ_INDEX, quizBestScores, quizAttempts), [quizBestScores, quizAttempts]);
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    const sets = ALL_QUIZ_SETS.filter((s) => matchesFilter(s, filter) && (q === '' || s.title.toLowerCase().includes(q) || s.description.toLowerCase().includes(q)));
+    const sets = QUIZ_INDEX.filter((s) => matchesFilter(s, filter) && (q === '' || s.title.toLowerCase().includes(q) || s.description.toLowerCase().includes(q)));
     return filter === 'By Level' ? [...sets].sort((a, b) => (a.level ?? 0) - (b.level ?? 0)) : sets;
   }, [filter, query]);
   const pages = Math.max(1, Math.ceil(filtered.length / PER_PAGE));
@@ -118,7 +118,7 @@ function Inner({ navigation }: { navigation?: AppNavigation }) {
                   <View style={{ flex: 1 }}>
                     <Text numberOfLines={2} style={{ color: UI.text, fontSize: 14.5, fontWeight: '800' }}>{set.title}</Text>
                     <Text numberOfLines={2} style={{ color: UI.muted, fontSize: 12, marginTop: 2 }}>
-                      {`${kind}${set.level ? ` · Level ${set.level}` : ''} · ${set.questions.length} Questions · Pass ${QUIZ_PASS_PCT}%`}
+                      {`${kind}${set.level ? ` · Level ${set.level}` : ''} · ${set.questionCount} Questions · Pass ${QUIZ_PASS_PCT}%`}
                     </Text>
                   </View>
                 </View>

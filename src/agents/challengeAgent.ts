@@ -21,7 +21,7 @@ function getStorage(): AsyncStorageLike {
   const mod = require('@react-native-async-storage/async-storage');
   return (mod.default ?? mod) as AsyncStorageLike;
 }
-import { ALL_DECKS, ALL_QUIZ_SETS } from '../data/catalog';
+import { DECK_INDEX, QUIZ_INDEX } from '../data/catalog-index';
 import { dayString } from './studyCoach';
 import { computeStreak } from './progressAgent';
 
@@ -75,8 +75,8 @@ export function hashDay(day: string): number {
 export function dailyChallengeFor(date: Date): DailyChallenge {
   const day = dayString(date);
   const hash = hashDay(day);
-  const quizSet = ALL_QUIZ_SETS[hash % ALL_QUIZ_SETS.length];
-  const deck = ALL_DECKS[(hash >> 4) % ALL_DECKS.length];
+  const quizSet = QUIZ_INDEX[hash % QUIZ_INDEX.length];
+  const deck = DECK_INDEX[(hash >> 4) % DECK_INDEX.length];
   return {
     day,
     quizSetId: quizSet?.id ?? '',

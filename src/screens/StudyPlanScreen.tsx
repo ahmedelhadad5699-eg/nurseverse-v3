@@ -30,7 +30,7 @@ import React, { useMemo, useState } from 'react';
 import { ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
-import { ALL_DECKS, ALL_LESSONS, ALL_QUIZ_SETS } from '../data/catalog';
+import { DECK_INDEX, LESSON_INDEX, QUIZ_INDEX, TOTAL_LESSONS } from '../data/catalog-index';
 import { useProgressOptional } from '../state/ProgressContext';
 import { dayString } from '../agents/studyCoach';
 import { computeStreak, overallProgress } from '../agents/progressAgent';
@@ -131,9 +131,9 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
   const plan: WeekPlan = useMemo(
     () =>
       buildWeekPlan({
-        lessons: ALL_LESSONS,
-        decks: ALL_DECKS,
-        quizSets: ALL_QUIZ_SETS,
+        lessons: LESSON_INDEX,
+        decks: DECK_INDEX,
+        quizSets: QUIZ_INDEX,
         completedLessonIds,
         cardReviews,
         quizAttempts,
@@ -146,14 +146,14 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
 
   const streak = useMemo(() => computeStreak(activityDays, today), [activityDays, today]);
   const remainingLessons = useMemo(
-    () => nextUncompletedLessons(ALL_LESSONS, completedLessonIds),
+    () => nextUncompletedLessons(LESSON_INDEX, completedLessonIds),
     [completedLessonIds],
   );
   const overall = useMemo(
     () =>
       overallProgress({
         completedLessonIds: Array.from(completedLessonIds),
-        totalLessons: ALL_LESSONS.length,
+        totalLessons: TOTAL_LESSONS,
         quizBestScores,
         flashcardMastery,
         activityDays,
@@ -517,7 +517,7 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
               <Text style={styles.overallPct}>{overall}%</Text>
             </View>
             <Text style={styles.overallSub}>
-              {completedLessonIds.size} of {ALL_LESSONS.length} lessons complete · this week{' '}
+              {completedLessonIds.size} of {LESSON_INDEX.length} lessons complete · this week{' '}
               {plan.overallPct}% done ({plan.doneTasks}/{plan.totalTasks} tasks)
             </Text>
           </Card>

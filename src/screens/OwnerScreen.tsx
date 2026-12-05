@@ -34,7 +34,13 @@ import { useStore } from '../state/StoreContext';
 import { isValidOwnerPin } from '../utils/pinHash';
 import { resetAllLocalData } from '../state/settings';
 import { CURRICULUM_LEVELS, TOTAL_CURRICULUM_LESSONS } from '../data/curriculum/levels';
-import { ALL_DECKS, ALL_LESSONS, ALL_QUIZ_SETS } from '../data/catalog';
+import {
+  DECK_INDEX,
+  QUIZ_INDEX,
+  TOTAL_LESSONS,
+  TOTAL_QUESTIONS,
+  TOTAL_QUIZ_SETS,
+} from '../data/catalog-index';
 import { DISEASES } from '../data/diseases';
 import { SIMULATIONS } from '../data/simulations';
 import { CLINICAL_CASES } from '../data/clinicalCases';
@@ -92,8 +98,8 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
   const [message, setMessage] = useState('');
 
   const stats = useMemo(() => {
-    const totalQuestions = ALL_QUIZ_SETS.reduce((sum, set) => sum + set.questions.length, 0);
-    const totalCards = ALL_DECKS.reduce((sum, deck) => sum + deck.cards.length, 0);
+    const totalQuestions = TOTAL_QUESTIONS;
+    const totalCards = DECK_INDEX.reduce((sum, deck) => sum + deck.cards.length, 0);
     const bestScores = Object.values(progress.quizBestScores);
     const avgBest =
       bestScores.length > 0
@@ -232,12 +238,12 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
       <View style={styles.statsRow}>
         <StatCard label="Levels" value={String(CURRICULUM_LEVELS.length)} />
         <StatCard label="Lessons" value={String(TOTAL_CURRICULUM_LESSONS)} />
-        <StatCard label="Full lessons" value={String(ALL_LESSONS.length)} />
+        <StatCard label="Full lessons" value={String(TOTAL_LESSONS)} />
       </View>
       <View style={styles.statsRow}>
-        <StatCard label="Quiz sets" value={String(ALL_QUIZ_SETS.length)} />
+        <StatCard label="Quiz sets" value={String(TOTAL_QUIZ_SETS)} />
         <StatCard label="Questions" value={String(stats.totalQuestions)} />
-        <StatCard label="Card decks" value={String(ALL_DECKS.length)} />
+        <StatCard label="Card decks" value={String(DECK_INDEX.length)} />
       </View>
       <View style={styles.statsRow}>
         <StatCard label="Flashcards" value={String(stats.totalCards)} />

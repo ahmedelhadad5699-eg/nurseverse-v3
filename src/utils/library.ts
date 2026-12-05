@@ -11,7 +11,7 @@
  * clinical cases as a separate area).
  */
 
-import { ALL_DECKS, ALL_LESSONS } from '../data/catalog';
+import { DECK_INDEX, LESSON_INDEX } from '../data/catalog-index';
 import { DISEASES } from '../data/diseases';
 import { DKA_PLAN } from '../data/dka';
 import { SPECIALTY_TRACKS } from '../data/specialties';
@@ -53,7 +53,7 @@ export interface LibraryItem {
 
 export function buildLibraryIndex(): LibraryItem[] {
   const items: LibraryItem[] = [
-    ...ALL_LESSONS.map((lesson): LibraryItem => ({
+    ...LESSON_INDEX.map((lesson): LibraryItem => ({
       id: `lesson:${lesson.id}`,
       kind: 'Lesson',
       title: lesson.title,
@@ -78,7 +78,7 @@ export function buildLibraryIndex(): LibraryItem[] {
       subtitle: `${DKA_PLAN.diagnoses.length} NANDA diagnoses · hourly monitoring · glucose ${DKA_PLAN.case.glucoseMgDl} mg/dL, pH ${DKA_PLAN.case.ph}`,
       target: { route: 'DKACarePlan' },
     },
-    ...ALL_DECKS.map((deck): LibraryItem => ({
+    ...DECK_INDEX.map((deck): LibraryItem => ({
       id: `deck:${deck.id}`,
       kind: 'Flashcards',
       title: deck.title,

@@ -1,10 +1,21 @@
 import { askTutor, extractiveAnswer, TUTOR_SYSTEM_PROMPT } from './tutor';
+import { ALL_LESSONS, ALL_QUIZ_SETS } from '../data/catalog';
+import { registerLevel, resetContentCache } from '../content/repository';
 import { buildIndex, resetIndex, searchContent, tokenize } from './retrieval';
 import { configuredProviders, isAiConfigured } from './config';
 import { availableProviders } from './providers';
 
 describe('AI engine — retrieval', () => {
-  beforeEach(() => resetIndex());
+  beforeEach(() => {
+    resetIndex();
+    resetContentCache();
+    // Real content, served from the legacy chunk so the test never loads a
+    // dynamic chunk; every curriculum level is registered empty.
+    registerLevel(0, { lessons: ALL_LESSONS, quizzes: ALL_QUIZ_SETS });
+    for (let level = 1; level <= 18; level += 1) {
+      registerLevel(level, { lessons: [], quizzes: [] });
+    }
+  });
 
   it('tokenizes and drops stop words', () => {
     expect(tokenize('What is the management of status epilepticus?')).toEqual([
@@ -14,21 +25,21 @@ describe('AI engine — retrieval', () => {
     ]);
   });
 
-  it('indexes lessons and questions', () => {
-    const passages = buildIndex();
+  it('indexes lessons and questions', async () => {
+    const passages = await buildIndex();
     expect(passages.length).toBeGreaterThan(500);
     expect(passages.some((p) => p.kind === 'lesson')).toBe(true);
     expect(passages.some((p) => p.kind === 'question')).toBe(true);
   });
 
-  it('finds status epilepticus content for a matching question', () => {
-    const hits = searchContent('status epilepticus first line benzodiazepine', 5);
+  it('finds status epilepticus content for a matching question', async () => {
+    const hits = await searchContent('status epilepticus first line benzodiazepine', 5);
     expect(hits.length).toBeGreaterThan(0);
     expect(hits.some((h) => /NV-L08-026|epilep/i.test(`${h.id} ${h.title}`))).toBe(true);
   });
 
-  it('returns nothing for an empty query', () => {
-    expect(searchContent('   ', 5)).toEqual([]);
+  it('returns nothing for an empty query', async () => {
+    expect(await searchContent('   ', 5)).toEqual([]);
   });
 });
 

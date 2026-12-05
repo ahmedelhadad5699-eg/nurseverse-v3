@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { ALL_DECKS, ALL_LESSONS } from '../data/catalog';
+import { DECK_INDEX, TOTAL_LESSONS } from '../data/catalog-index';
 import { useProgressOptional } from './ProgressContext';
 import { dayString } from '../agents/studyCoach';
 import {
@@ -48,11 +48,11 @@ export function useShellCounts(tick = 0): { unread: number } {
     () =>
       unreadCount(
         buildNotifications({
-          decks: ALL_DECKS,
+          decks: DECK_INDEX,
           cardReviews,
           quizAttempts,
           completedLessonIds,
-          totalLessons: ALL_LESSONS.length,
+          totalLessons: TOTAL_LESSONS,
           activityDays,
           openedSpecialtyIds: opened,
           today,

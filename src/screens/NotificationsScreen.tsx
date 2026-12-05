@@ -30,7 +30,7 @@ import { Pressable, ScrollView, StyleSheet, Text, TouchableOpacity, View, useWin
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
-import { ALL_DECKS, ALL_LESSONS } from '../data/catalog';
+import { DECK_INDEX, TOTAL_LESSONS } from '../data/catalog-index';
 import { useProgressOptional } from '../state/ProgressContext';
 import { dayString } from '../agents/studyCoach';
 import {
@@ -135,11 +135,11 @@ export default function NotificationsScreen({ navigation }: NotificationsScreenP
   const notifications = useMemo(
     () =>
       buildNotifications({
-        decks: ALL_DECKS,
+        decks: DECK_INDEX,
         cardReviews,
         quizAttempts,
         completedLessonIds,
-        totalLessons: ALL_LESSONS.length,
+        totalLessons: TOTAL_LESSONS,
         activityDays,
         openedSpecialtyIds,
         today,

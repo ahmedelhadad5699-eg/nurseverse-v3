@@ -19,7 +19,7 @@ import Chip from '../components/Chip';
 import EmptyState from '../components/EmptyState';
 import ProgressRing from '../components/ProgressRing';
 import StatCard from '../components/StatCard';
-import { ALL_LESSONS, ALL_QUIZ_SETS } from '../data/catalog';
+import { LESSON_INDEX, QUIZ_INDEX, TOTAL_LESSONS } from '../data/catalog-index';
 import { computeStreak, overallProgress } from '../agents/progressAgent';
 import { dayString } from '../agents/studyCoach';
 import { useProgressOptional } from '../state/ProgressContext';
@@ -115,7 +115,7 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
 
   const today = dayString(new Date());
   const streak = useMemo(() => computeStreak(activityDays, today), [activityDays, today]);
-  const totalLessons = ALL_LESSONS.length;
+  const totalLessons = TOTAL_LESSONS;
   const completedCount = completedLessonIds.size;
   const overall = useMemo(
     () =>
@@ -128,7 +128,7 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
       }),
     [completedLessonIds, totalLessons, quizBestScores, flashcardMastery, activityDays],
   );
-  const nextLesson = ALL_LESSONS.find((lesson) => !completedLessonIds.has(lesson.id));
+  const nextLesson = LESSON_INDEX.find((lesson) => !completedLessonIds.has(lesson.id));
   const currentLevel = nextLesson ? nextLesson.level : 5;
   const levelName = nextLesson ? nextLesson.levelName : 'All levels complete';
 
@@ -164,7 +164,7 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
       b.dateISO.localeCompare(a.dateISO),
     );
     for (const attempt of attempts.slice(0, 3)) {
-      const set = ALL_QUIZ_SETS.find((s) => s.id === attempt.setId);
+      const set = QUIZ_INDEX.find((s) => s.id === attempt.setId);
       rows.push({
         id: `quiz-${attempt.setId}-${attempt.dateISO}`,
         title: `Scored ${attempt.pct}% in Quiz: ${set ? set.title : attempt.setId}`,
@@ -875,12 +875,12 @@ export default function ProfileScreen({ navigation }: ProfileScreenProps) {
   const { completedLessonIds, quizBestScores, quizAttempts, flashcardMastery, activityDays, cardReviews } = progress;
   const today = dayString(new Date());
   const streak = computeStreak(activityDays, today);
-  const total = ALL_LESSONS.length;
+  const total = TOTAL_LESSONS;
   const done = completedLessonIds.size;
   const overall = overallProgress({
     completedLessonIds: Array.from(completedLessonIds), totalLessons: total, quizBestScores, flashcardMastery, activityDays,
   });
-  const next = ALL_LESSONS.find((l) => !completedLessonIds.has(l.id));
+  const next = LESSON_INDEX.find((l) => !completedLessonIds.has(l.id));
   const level = next ? next.level : 5;
   const levelName = next ? next.levelName : 'All levels complete';
   const scores = Object.values(quizBestScores);
@@ -896,7 +896,7 @@ export default function ProfileScreen({ navigation }: ProfileScreenProps) {
     const rows: { t: string; d: string; w: string }[] = [];
     const at = Object.values(quizAttempts).sort((a, b) => b.dateISO.localeCompare(a.dateISO));
     for (const a of at.slice(0, 3)) {
-      const set = ALL_QUIZ_SETS.find((s) => s.id === a.setId);
+      const set = QUIZ_INDEX.find((s) => s.id === a.setId);
       rows.push({ t: `Scored ${a.pct}% in Quiz: ${set ? set.title : a.setId}`, d: `${a.score}/${a.total} correct`, w: formatDate(a.dateISO) });
     }
     if (done > 0) rows.push({ t: `Completed ${done} lesson${done === 1 ? '' : 's'}`, d: `${done} of ${total} lessons done`, w: 'To date' });

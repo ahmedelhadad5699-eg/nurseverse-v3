@@ -4,8 +4,8 @@ import { Ionicons } from '@expo/vector-icons';
 import { Screen, Glass, Hero, CTA, Pill, UI } from '../ui/kit2';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
-import { getLessonById } from '../data/catalog';
 import { ensureLevel, findLesson } from '../content/repository';
+import type { Lesson } from '../data/types';
 import { getCurriculumLessonById } from '../data/curriculum';
 import { getDomainById } from '../data/curriculum/domains';
 import { useProgress } from '../state/ProgressContext';
@@ -126,7 +126,7 @@ const LESSON_PHOTOS: Record<string, { src: number; credit: string }> = {
   'NV-L04-012': { src: require('../../assets/preview-photos/p6129236.jpg'), credit: 'Photo: Pexels (free licence), a nurse listening to a patient\'s chest. Illustrative.' },
 };
 
-type FullLesson = NonNullable<ReturnType<typeof getLessonById>>;
+type FullLesson = Lesson;
 
 function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullLesson; completed: boolean; navigation?: LessonDetailScreenProps['navigation']; onToggle: () => void }) {
   const [step, setStep] = useState(0);

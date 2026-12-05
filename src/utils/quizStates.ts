@@ -18,6 +18,19 @@
  */
 
 import type { QuizSet } from '../data/types';
+
+/**
+ * Structural view of a quiz set: state math needs the identity and the
+ * category, never the questions themselves (the index ships without them).
+ */
+export type QuizSetLike = {
+  id: string;
+  title: string;
+  category: string;
+  level?: number;
+  /** Question count from the generated index; full sets carry `questions`. */
+  questionCount?: number;
+};
 import type { QuizAttempt } from '../state/ProgressContext';
 
 /** Best percentage that counts as mastering (completing) a quiz set. */
@@ -43,7 +56,7 @@ export function deriveQuizState(
 export type QuizTab = 'Exams' | 'Practice';
 
 /** Exams = NCLEX-style sets (exam simulations); Practice = the rest. */
-export function quizTabFor(set: QuizSet): QuizTab {
+export function quizTabFor(set: QuizSetLike): QuizTab {
   return set.category === 'NCLEX-style' ? 'Exams' : 'Practice';
 }
 
@@ -57,7 +70,7 @@ export interface QuizStats {
 }
 
 export function quizStats(
-  sets: QuizSet[],
+  sets: QuizSetLike[],
   bestScores: Record<string, number>,
   attempts: Record<string, QuizAttempt>,
 ): QuizStats {
@@ -88,17 +101,17 @@ export function quizStats(
 
 /** First set with no attempt (in catalog order), or undefined when all attempted. */
 export function nextUnattemptedSet(
-  sets: QuizSet[],
+  sets: QuizSetLike[],
   attempts: Record<string, QuizAttempt>,
-): QuizSet | undefined {
+): QuizSetLike | undefined {
   return sets.find((set) => attempts[set.id] === undefined);
 }
 
 /** Group sets by their real level, lowest level first. */
-export function groupQuizSetsByLevel(
-  sets: QuizSet[],
-): { level: number; sets: QuizSet[] }[] {
-  const map = new Map<number, QuizSet[]>();
+export function groupQuizSetsByLevel<T extends QuizSetLike>(
+  sets: T[],
+): { level: number; sets: T[] }[] {
+  const map = new Map<number, T[]>();
   for (const set of sets) {
     const level = set.level ?? 0;
     const list = map.get(level) ?? [];

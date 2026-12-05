@@ -52,7 +52,7 @@ export async function askTutor(
   question: string,
   opts: AiRequestOptions = {},
 ): Promise<AiAnswer> {
-  const citations = searchContent(question, opts.topK ?? 5);
+  const citations = await searchContent(question, opts.topK ?? 5);
 
   const messages: AiMessage[] = [
     { role: 'system', content: TUTOR_SYSTEM_PROMPT },
@@ -84,6 +84,6 @@ export async function askTutor(
 }
 
 /** Suggestions for what to study next, from the same retrieval index. */
-export function suggestNextSteps(question: string, k = 3): ContentCitation[] {
+export async function suggestNextSteps(question: string, k = 3): Promise<ContentCitation[]> {
   return searchContent(question, k);
 }

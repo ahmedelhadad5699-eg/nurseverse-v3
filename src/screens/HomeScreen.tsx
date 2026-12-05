@@ -4,7 +4,7 @@ import { Ionicons } from '@expo/vector-icons';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
 import SideDrawer from '../components/SideDrawer';
-import { ALL_DECKS, ALL_LESSONS, ALL_QUIZ_SETS } from '../data/catalog';
+import { DECK_INDEX, LESSON_INDEX, QUIZ_INDEX } from '../data/catalog-index';
 import { DISEASES } from '../data/diseases';
 import { FORUM_POSTS } from '../data/forum';
 import { TOTAL_CURRICULUM_LESSONS } from '../data/curriculum';
@@ -59,7 +59,7 @@ function Inner({ navigation }: HomeScreenProps) {
 
   const rows = useMemo(() => buildLevelRows(completedLessonIds), [completedLessonIds]);
   const current = currentLevelOf(rows);
-  const nextLesson = ALL_LESSONS.find((l) => !completedLessonIds.has(l.id));
+  const nextLesson = LESSON_INDEX.find((l) => !completedLessonIds.has(l.id));
   const completedCount = completedLessonIds.size;
   const overallPct = TOTAL_CURRICULUM_LESSONS === 0 ? 0 : Math.round((completedCount / TOTAL_CURRICULUM_LESSONS) * 100);
   const levelNo = nextLesson?.level ?? current?.level ?? 18;
@@ -69,7 +69,7 @@ function Inner({ navigation }: HomeScreenProps) {
   const avgScore = bests.length > 0 ? Math.round(bests.reduce((s, v) => s + v, 0) / bests.length) : null;
 
   const today = dayString(new Date());
-  const due = useMemo(() => dueCards(ALL_DECKS, cardReviews, today), [cardReviews, today]);
+  const due = useMemo(() => dueCards(DECK_INDEX, cardReviews, today), [cardReviews, today]);
   const dueGroups = useMemo(() => dueByDeck(due), [due]);
   const streak = useMemo(() => computeStreak(activityDays, today), [activityDays, today]);
   const weakest = useMemo(() => {
@@ -77,7 +77,7 @@ function Inner({ navigation }: HomeScreenProps) {
     if (a.length === 0) return undefined;
     const w = a.reduce((x, y) => (x.pct <= y.pct ? x : y));
     if (w.pct >= 100) return undefined;
-    const set = ALL_QUIZ_SETS.find((s) => s.id === w.setId);
+    const set = QUIZ_INDEX.find((s) => s.id === w.setId);
     return set ? { id: set.id, title: set.title } : undefined;
   }, [quizAttempts]);
   const action = nextAction({
@@ -94,9 +94,9 @@ function Inner({ navigation }: HomeScreenProps) {
     else nav?.navigate('Main', { screen: 'Learn' });
   };
   const openLesson = () => (nextLesson ? nav?.navigate('LessonDetail', { lessonId: nextLesson.id }) : nav?.navigate('Main', { screen: 'Learn' }));
-  const nextQuiz = useMemo(() => nextUnattemptedSet(ALL_QUIZ_SETS, quizAttempts), [quizAttempts]);
+  const nextQuiz = useMemo(() => nextUnattemptedSet(QUIZ_INDEX, quizAttempts), [quizAttempts]);
   const upNext = useMemo(() => {
-    const open = ALL_QUIZ_SETS.filter((s) => quizAttempts[s.id] === undefined);
+    const open = QUIZ_INDEX.filter((s) => quizAttempts[s.id] === undefined);
     const exams = open.filter((s) => quizKind(s) === 'Exam');
     const rest = open.filter((s) => quizKind(s) !== 'Exam');
     return [...exams, ...rest].slice(0, 3);
@@ -105,13 +105,13 @@ function Inner({ navigation }: HomeScreenProps) {
   const results = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     if (q.length === 0) return [];
-    const lessons = ALL_LESSONS.filter((l) => l.title.toLowerCase().includes(q) || l.subtitle.toLowerCase().includes(q) || l.unit.toLowerCase().includes(q)).slice(0, 3);
+    const lessons = LESSON_INDEX.filter((l) => l.title.toLowerCase().includes(q) || l.subtitle.toLowerCase().includes(q) || l.unit.toLowerCase().includes(q)).slice(0, 3);
     const diseases = DISEASES.filter((d) => d.name.toLowerCase().includes(q) || d.nameAr.includes(searchQuery.trim()) || d.system.toLowerCase().includes(q)).slice(0, 3);
-    const quizzes = ALL_QUIZ_SETS.filter((s) => s.title.toLowerCase().includes(q) || s.description.toLowerCase().includes(q)).slice(0, 3);
+    const quizzes = QUIZ_INDEX.filter((s) => s.title.toLowerCase().includes(q) || s.description.toLowerCase().includes(q)).slice(0, 3);
     return [
       ...lessons.map((l) => ({ key: `l:${l.id}`, kind: 'Lesson', title: l.title, sub: `Level ${l.level} · ${l.levelName}`, go: () => nav?.navigate('LessonDetail', { lessonId: l.id }) })),
       ...diseases.map((d) => ({ key: `d:${d.id}`, kind: 'Disease', title: d.name, sub: d.system, go: () => nav?.navigate('DiseaseDetail', { diseaseId: d.id }) })),
-      ...quizzes.map((s) => ({ key: `q:${s.id}`, kind: 'Quiz', title: s.title, sub: `${s.questions.length} questions · ${s.category}`, go: () => nav?.navigate('QuizRunner', { setId: s.id }) })),
+      ...quizzes.map((s) => ({ key: `q:${s.id}`, kind: 'Quiz', title: s.title, sub: `${s.questionCount} questions · ${s.category}`, go: () => nav?.navigate('QuizRunner', { setId: s.id }) })),
     ];
   }, [searchQuery, nav]);
 
@@ -269,7 +269,7 @@ function Inner({ navigation }: HomeScreenProps) {
             <View key={q.id} style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
               <View style={{ flex: 1 }}>
                 <Text numberOfLines={1} style={{ color: UI.text, fontSize: 14, fontWeight: '700' }}>{q.title}</Text>
-                <Text style={{ color: UI.muted, fontSize: 11.5 }}>{`${q.questions.length} questions · ${quizKind(q)}`}</Text>
+                <Text style={{ color: UI.muted, fontSize: 11.5 }}>{`${q.questionCount ?? 0} questions · ${quizKind(q)}`}</Text>
               </View>
               <Pressable onPress={() => go('QuizRunner', { setId: q.id })} accessibilityRole="button" accessibilityLabel={`Start ${q.title}`}><Pill on label="Start" /></Pressable>
             </View>

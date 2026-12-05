@@ -20,6 +20,8 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import ReviewScreen from './ReviewScreen';
 import { ProgressProvider } from '../state/ProgressContext';
 import { ALL_QUIZ_SETS } from '../data/catalog';
+import { QUIZ_LEVEL } from '../data/catalog-index';
+import { registerLevel } from '../content/repository';
 import { dayString } from '../agents/studyCoach';
 
 const stubNav = { goBack: () => {}, navigate: () => {} } as never;
@@ -73,6 +75,7 @@ describe('ReviewScreen', () => {
   it('lists due questions from stored review items and offers a session', async () => {
     const today = dayString(new Date());
     const setId = ALL_QUIZ_SETS[0].id;
+    registerLevel(QUIZ_LEVEL[setId] ?? 1, { lessons: [], quizzes: [ALL_QUIZ_SETS[0]] });
     const question = ALL_QUIZ_SETS[0].questions[0];
     await AsyncStorage.setItem(
       '@nurseverse/progress/v1',

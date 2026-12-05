@@ -104,10 +104,25 @@ export interface QuizAttemptInput {
   dateISO: string;
 }
 
+/** The metadata a plan needs from a lesson (no section bodies). */
+export type PlanLesson = Pick<
+  Lesson,
+  'id' | 'title' | 'subtitle' | 'durationMin' | 'level' | 'levelName'
+> & { subtitleAr?: string };
+
+/** The metadata a plan needs from a quiz set (no questions). */
+export type PlanQuizSet = {
+  id: string;
+  title: string;
+  category: string;
+  level?: number;
+  questionCount?: number;
+};
+
 export interface PlanInput {
-  lessons: Lesson[];
+  lessons: PlanLesson[];
   decks: FlashcardDeck[];
-  quizSets: QuizSet[];
+  quizSets: PlanQuizSet[];
   completedLessonIds: ReadonlySet<string> | string[];
   cardReviews: Record<string, CardReview>;
   quizAttempts: Record<string, QuizAttemptInput>;
@@ -166,10 +181,10 @@ function shortDate(day: string): string {
 }
 
 /** Lessons not yet completed, in catalog order. */
-export function nextUncompletedLessons(
-  lessons: Lesson[],
+export function nextUncompletedLessons<T extends { id: string }>(
+  lessons: T[],
   completedLessonIds: ReadonlySet<string> | string[],
-): Lesson[] {
+): T[] {
   const done = completedLessonIds instanceof Set
     ? completedLessonIds
     : new Set(completedLessonIds);
@@ -184,10 +199,10 @@ export function nextUncompletedLessons(
  * quiz — it is a real set, not invented content.
  */
 export function weakestQuizSets(
-  quizSets: QuizSet[],
+  quizSets: PlanQuizSet[],
   quizAttempts: Record<string, QuizAttemptInput>,
   limit = 2,
-): { set: QuizSet; pct: number | null }[] {
+): { set: PlanQuizSet; pct: number | null }[] {
   const attempted = Object.values(quizAttempts);
   if (attempted.length === 0) {
     return quizSets.slice(0, limit).map((set) => ({ set, pct: null }));
@@ -209,7 +224,7 @@ export function maxWeeksFor(remainingLessons: number): number {
   return Math.max(3, Math.ceil(remainingLessons / 7));
 }
 
-function lessonTask(lesson: Lesson, date: string, isCurrent: boolean): PlanTask {
+function lessonTask(lesson: PlanLesson, date: string, isCurrent: boolean): PlanTask {
   return {
     id: `lesson:${lesson.id}:${date}`,
     kind: 'lesson',
@@ -348,7 +363,7 @@ export function buildWeekPlan(input: PlanInput): WeekPlan {
   // Quiz tasks: weakest set on Wednesday, second-weakest (or the same
   // rotation) on Sunday as the weekly review quiz.
   const weakest = weakestQuizSets(input.quizSets, input.quizAttempts, 2);
-  const quizPlan: { set: QuizSet; pct: number | null; date: string; title: string; titleAr: string }[] = [];
+  const quizPlan: { set: PlanQuizSet; pct: number | null; date: string; title: string; titleAr: string }[] = [];
   if (weakest[0]) {
     quizPlan.push({
       ...weakest[0],
@@ -385,15 +400,15 @@ export function buildWeekPlan(input: PlanInput): WeekPlan {
       titleAr: item.titleAr,
       subtitle:
         item.pct === null
-          ? `${item.set.questions.length} questions · your first try`
-          : `${item.set.questions.length} questions · last score ${item.pct}%`,
+          ? `${item.set.questionCount ?? 0} questions · your first try`
+          : `${item.set.questionCount ?? 0} questions · last score ${item.pct}%`,
       subtitleAr:
         item.pct === null
           ? 'أول محاولة لك في هذا الاختبار'
           : `آخر نتيجة ${item.pct}%`,
-      durationMin: Math.max(5, item.set.questions.length * 2),
+      durationMin: Math.max(5, (item.set.questionCount ?? 0) * 2),
       setId: item.set.id,
-      itemCount: item.set.questions.length,
+      itemCount: item.set.questionCount ?? 0,
       done,
       status: 'not-started',
     });

@@ -349,7 +349,7 @@ const styles = StyleSheet.create({
 import { Ionicons } from '@expo/vector-icons';
 import DesignCanvas, { Box, DInput, DText, Hit, useDesign } from '../components/DesignCanvas';
 import AppShell, { type ShellLayout } from '../components/AppShell';
-import { ALL_LESSONS } from '../data/catalog';
+import { lessonMeta } from '../data/catalog-index';
 import { initials, useProfileOptional } from '../state/ProfileContext';
 import { useShellCounts } from '../state/useShellCounts';
 
@@ -385,11 +385,11 @@ interface Described {
 export function describeItem(item: LibraryItem): Described {
   if (item.target.route === 'LessonDetail') {
     const lessonId = item.target.lessonId;
-    const lesson = ALL_LESSONS.find((l) => l.id === lessonId);
+    const lesson = lessonMeta(lessonId);
     if (lesson) {
       return {
         desc: lesson.subtitle,
-        meta: [`${lesson.durationMin} min`, `${lesson.sections.length} sections`, `Level ${lesson.level}`],
+        meta: [`${lesson.durationMin} min`, `${lesson.sectionCount} sections`, `Level ${lesson.level}`],
       };
     }
   }

@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { Screen, CTA, Mascot, Hero, Glass, Confetti, UI } from '../ui/kit2';
@@ -11,15 +11,16 @@ import QuizOption from '../components/QuizOption';
 import type { QuizOptionState } from '../components/QuizOption';
 import { totalXp, XP_PER_CORRECT } from '../data/xp';
 import ScreenShell from '../components/ScreenShell';
-import { getDeckById, getQuizSetById } from '../data/catalog';
-import { ALL_LESSONS } from '../data/catalog';
+import { LESSON_INDEX } from '../data/catalog-index';
+import { loadQuizSet } from '../content/repository';
+import type { QuizSet } from '../data/types';
 import { useProgress } from '../state/ProgressContext';
 import {
   missedQuestions,
   orderQuestions,
   recommendLessonForSet,
 } from '../agents/adaptiveQuiz';
-import { indexedByQuestionId } from '../engine/appIndex';
+import { questionIndexFrom } from '../engine/appIndex';
 
 type QuizRunnerScreenProps = {
   navigation?: NativeStackScreenProps<RootStackParamList, 'QuizRunner'>['navigation'];
@@ -31,7 +32,31 @@ const PASS_MARK = 70;
 
 export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreenProps) {
   const setId = route?.params?.setId;
-  const quiz = setId ? getQuizSetById(setId) : undefined;
+  // The questions for this set live in a lazily loaded content chunk.
+  const [quiz, setQuiz] = useState<QuizSet | undefined>(undefined);
+  const [quizLoading, setQuizLoading] = useState(Boolean(setId));
+  useEffect(() => {
+    let alive = true;
+    if (!setId) {
+      setQuizLoading(false);
+      return () => {
+        alive = false;
+      };
+    }
+    setQuizLoading(true);
+    loadQuizSet(setId)
+      .then((loaded) => {
+        if (!alive) return;
+        setQuiz(loaded);
+        setQuizLoading(false);
+      })
+      .catch(() => {
+        if (alive) setQuizLoading(false);
+      });
+    return () => {
+      alive = false;
+    };
+  }, [setId]);
   const { quizAttempts, recordQuizAttempt, completedLessonIds } = useProgress();
 
   const [index, setIndex] = useState(0);
@@ -55,7 +80,8 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
   const question = questions[index];
   const isLast = index === total - 1;
   // The lesson that teaches this set, for the post-quiz recommendation.
-  const recommendedLesson = setId ? recommendLessonForSet(setId, ALL_LESSONS) : undefined;
+  const recommendedLesson = setId ? recommendLessonForSet(setId, LESSON_INDEX) : undefined;
+  const questionIndex = useMemo(() => questionIndexFrom(quiz ? [quiz] : []), [quiz]);
 
   const optionState = useMemo(
     () =>
@@ -68,6 +94,14 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
       },
     [checked, selected, question],
   );
+
+  if (quizLoading) {
+    return (
+      <ScreenShell title="Quiz" showBack onBack={() => navigation?.goBack()}>
+        <Text style={{ color: COLORS.muted, padding: 20 }}>Loading quiz…</Text>
+      </ScreenShell>
+    );
+  }
 
   if (!quiz || !question) {
     return (
@@ -99,6 +133,7 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
       if (setId && total > 0) {
         const missed = missedQuestions(questions, selectedAnswers);
         recordQuizAttempt({
+        questionIds: questions.map((q) => q.id),
           setId,
           score,
           total,
@@ -255,7 +290,7 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
             <Text style={{ color: UI.text, fontSize: 14.5, lineHeight: 22, marginTop: 8 }}>{question.explanation}</Text>
             <Text style={styles.explanationAr}>{question.explanationAr}</Text>
             {(() => {
-              const src = indexedByQuestionId(question.id);
+              const src = questionIndex.get(question.id);
               if (!src?.sourceQuote) return null;
               return (
                 <View style={{ marginTop: 10, borderLeftWidth: 3, borderLeftColor: UI.cyan, paddingLeft: 10 }}>

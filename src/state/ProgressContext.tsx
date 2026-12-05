@@ -22,7 +22,6 @@ import { dayString, nextReviewFor } from '../agents/studyCoach';
 import type { CardReview } from '../agents/studyCoach';
 import { applyAttemptToReviews, reviewAfterAnswer } from '../agents/reviewQueue';
 import type { ReviewItem } from '../agents/reviewQueue';
-import { getQuizSetById } from '../data/catalog';
 
 export interface FlashcardMastery {
   known: number;
@@ -37,6 +36,8 @@ export interface QuizAttempt {
   /** ISO timestamp of the attempt. */
   dateISO: string;
   wrongQuestionIds: string[];
+  /** Every question the run showed, so review scheduling needs no library load. */
+  questionIds?: string[];
 }
 
 export interface ProgressState {
@@ -326,7 +327,9 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     setQuizAttempts((prev) => ({ ...prev, [attempt.setId]: attempt }));
     // Smart Review: every miss is queued for review, and questions already in
     // the queue that were answered correctly move further down the ladder.
-    const questionIds = getQuizSetById(attempt.setId)?.questions.map((q) => q.id) ?? [];
+    // The runner hands over the question ids it actually showed, so recording an
+    // attempt never has to pull the question bank into the app shell.
+    const questionIds = attempt.questionIds ?? [];
     const today = dayString(new Date());
     setReviewItems((prev) =>
       applyAttemptToReviews(prev, attempt.setId, questionIds, attempt.wrongQuestionIds, today),

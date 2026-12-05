@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
-import { getDeckById } from '../data/catalog';
+import { DECK_INDEX } from '../data/catalog-index';
 import { useProgress } from '../state/ProgressContext';
 import { dayString, dueCards } from '../agents/studyCoach';
 import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
@@ -20,7 +20,7 @@ export default function FlashcardDeckScreen({ navigation, route }: FlashcardDeck
   const { setFlashcardMastery, cardReviews, recordCardReview } = useProgress();
   const deckId: string | undefined = route?.params?.deckId;
   const reviewOnly = route?.params?.reviewOnly === true;
-  const deck = deckId ? getDeckById(deckId) : undefined;
+  const deck = deckId ? DECK_INDEX.find((item) => item.id === deckId) : undefined;
 
   const [index, setIndex] = useState(0);
   const [known, setKnown] = useState(0);

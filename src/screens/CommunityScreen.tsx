@@ -4,7 +4,7 @@ import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
 import { FORUM_POSTS } from '../data/forum';
-import { ALL_QUIZ_SETS } from '../data/catalog';
+import { QUIZ_INDEX } from '../data/catalog-index';
 import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
 import { useForum } from '../state/ForumContext';
 import { useProgressOptional } from '../state/ProgressContext';
@@ -72,7 +72,7 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
     [allPosts],
   );
   const dailyChallenge = useMemo(
-    () => nextUnattemptedSet(ALL_QUIZ_SETS, quizAttempts),
+    () => nextUnattemptedSet(QUIZ_INDEX, quizAttempts),
     [quizAttempts],
   );
 
@@ -218,7 +218,7 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
         >
           <Text style={styles.eventTitle}>Daily Challenge — {dailyChallenge.title}</Text>
           <Text style={styles.eventSub}>
-            {dailyChallenge.questions.length} questions · {dailyChallenge.category} · your next
+            {dailyChallenge.questionCount ?? 0} questions · {dailyChallenge.category} · your next
             unattempted quiz set. No date is shown because the app sets no exam dates.
           </Text>
           <Text style={styles.eventAction}>Take the challenge ›</Text>
@@ -463,7 +463,7 @@ function CommunityBody({ navigation }: { navigation?: CommunityScreenProps['navi
     return t;
   }, [forum.userPosts, forum.replies, forum.likedPostIds, allPosts]);
   const eventPosts = useMemo(() => allPosts.filter((p) => p.tags.includes('Events')), [allPosts]);
-  const daily = useMemo(() => nextUnattemptedSet(ALL_QUIZ_SETS, quizAttempts), [quizAttempts]);
+  const daily = useMemo(() => nextUnattemptedSet(QUIZ_INDEX, quizAttempts), [quizAttempts]);
   const feed = useMemo(() => {
     let list = [...allPosts];
     if (tab === 'Trending') list.sort((a, b) => forum.effectiveLikesFor(b) - forum.effectiveLikesFor(a));
@@ -475,7 +475,7 @@ function CommunityBody({ navigation }: { navigation?: CommunityScreenProps['navi
   const mine = forum.userPosts.length;
   const myReplies = Object.values(forum.replies).reduce((s, r) => s + r.length, 0);
   const events: { top: string; title: string; sub: string }[] = [];
-  if (daily) events.push({ top: 'TODAY', title: trunc(`Daily challenge: ${daily.title}`, 40), sub: `${daily.questions.length} questions` });
+  if (daily) events.push({ top: 'TODAY', title: trunc(`Daily challenge: ${daily.title}`, 40), sub: `${daily.questionCount ?? 0} questions` });
   eventPosts.slice(0, 3 - events.length).forEach((p) => events.push({ top: 'EVENT', title: trunc(p.title, 40), sub: p.author }));
   const tag = (label: string, x: number, y: number) => (
     <Box key={label + x} x={x} y={y} w={Math.min(110, 18 + label.length * 5.6)} h={18} style={{ borderRadius: 9, borderWidth: 1, borderColor: 'rgba(60,150,220,0.7)', backgroundColor: 'rgba(20,80,150,0.35)', alignItems: 'center', justifyContent: 'center' }}>

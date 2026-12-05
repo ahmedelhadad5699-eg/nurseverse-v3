@@ -8,7 +8,7 @@
 // The index is built lazily on first use and cached; it is pure JavaScript and
 // works offline.
 
-import { ALL_LESSONS, ALL_QUIZ_SETS } from '../data/catalog';
+import { loadAllContent } from '../content/repository';
 import type { ContentCitation } from './types';
 
 type Passage = {
@@ -53,11 +53,22 @@ function addPassage(
 }
 
 /** Build (once) the passage index over lessons and questions. */
-export function buildIndex(): Passage[] {
+export async function buildIndex(): Promise<Passage[]> {
   if (index) return index;
+  if (building) return building;
+  building = build();
+  return building;
+}
+
+let building: Promise<Passage[]> | null = null;
+
+async function build(): Promise<Passage[]> {
+  // The library is 18 MB of curriculum: it is fetched here, once, on the first
+  // tutor question, never at app start.
+  const { lessons, quizzes } = await loadAllContent();
   const passages: Passage[] = [];
 
-  for (const lesson of ALL_LESSONS) {
+  for (const lesson of lessons) {
     for (const section of lesson.sections ?? []) {
       addPassage(passages, {
         id: lesson.id,
@@ -69,7 +80,7 @@ export function buildIndex(): Passage[] {
     }
   }
 
-  for (const set of ALL_QUIZ_SETS) {
+  for (const set of quizzes) {
     for (const question of set.questions) {
       addPassage(passages, {
         id: question.id,
@@ -111,8 +122,8 @@ function score(passage: Passage, queryTerms: string[]): number {
 }
 
 /** Rank passages for a query. Returns the top `k` citations. */
-export function searchContent(query: string, k = 5): ContentCitation[] {
-  const passages = buildIndex();
+export async function searchContent(query: string, k = 5): Promise<ContentCitation[]> {
+  const passages = await buildIndex();
   const queryTerms = tokenize(query);
   if (queryTerms.length === 0) return [];
 
@@ -135,6 +146,7 @@ export function searchContent(query: string, k = 5): ContentCitation[] {
 /** Test hook: drop the cached index. */
 export function resetIndex(): void {
   index = null;
+  building = null;
   docFreq = null;
   avgLength = 0;
 }

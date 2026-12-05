@@ -2,13 +2,14 @@ import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
-import { ALL_LESSONS, LESSON_NUMBER } from '../data/catalog';
+import { LESSON_INDEX, lessonMeta } from '../data/catalog-index';
 import {
   CURRICULUM_LESSONS,
   CURRICULUM_LEVELS,
   curriculumLessonsByLevel,
 } from '../data/curriculum';
-import type { CurriculumLesson, Lesson } from '../data/types';
+import type { CurriculumLesson } from '../data/types';
+import type { LessonMeta } from '../data/catalog-index';
 import { useProgress } from '../state/ProgressContext';
 import { COLORS, FONT_SIZE, SPACING } from '../theme';
 import Card from '../components/Card';
@@ -42,7 +43,7 @@ export default function LessonsScreen({ navigation }: LessonsScreenProps) {
   // expands on demand (max 44 rows), per the Master Command §20 rule.
   const levelStats = useMemo(() => {
     return CURRICULUM_LEVELS.map((curriculumLevel) => {
-      const full = ALL_LESSONS.filter((l) => l.level === curriculumLevel.number);
+      const full = LESSON_INDEX.filter((l) => l.level === curriculumLevel.number);
       const done = full.filter((l) => completedLessonIds.has(l.id)).length;
       const total = curriculumLevel.lessonCount;
       return {
@@ -79,11 +80,11 @@ export default function LessonsScreen({ navigation }: LessonsScreenProps) {
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    const fullByLevel = new Map<number, Lesson[]>();
+    const fullByLevel = new Map<number, LessonMeta[]>();
     const draftByLevel = new Map<number, CurriculumLesson[]>();
     for (const stat of levelStats) {
       if (level !== 'All' && stat.level !== level) continue;
-      const full = ALL_LESSONS.filter(
+      const full = LESSON_INDEX.filter(
         (lesson) =>
           lesson.level === stat.level &&
           (q.length === 0 ||
@@ -95,7 +96,7 @@ export default function LessonsScreen({ navigation }: LessonsScreenProps) {
         (lesson) =>
           q.length === 0 ||
           lesson.title.toLowerCase().includes(q) ||
-          lesson.summary.toLowerCase().includes(q),
+          (lesson.summary ?? '').toLowerCase().includes(q),
       );
       // Hide groups with nothing to show for this filter/query.
       if (full.length > 0 || (q.length > 0 && drafts.length > 0)) {
@@ -118,7 +119,7 @@ export default function LessonsScreen({ navigation }: LessonsScreenProps) {
     );
   });
 
-  const statusFor = (lesson: Lesson): LessonStatus =>
+  const statusFor = (lesson: LessonMeta): LessonStatus =>
     isLessonComplete(lesson.id) ? 'Completed' : 'Not Started';
 
   const progressForLevel = (levelNum: number) =>
@@ -266,7 +267,7 @@ export default function LessonsScreen({ navigation }: LessonsScreenProps) {
                     return (
                       <LessonRow
                         key={lesson.id}
-                        title={`${LESSON_NUMBER.get(lesson.id)}. ${lesson.title}`}
+                        title={`${lessonMeta(lesson.id)?.number ?? 0}. ${lesson.title}`}
                         subtitle={lesson.subtitle}
                         progress={status === 'Completed' ? 1 : 0}
                         status={status}

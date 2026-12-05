@@ -1,4 +1,13 @@
-import { findLesson, findQuizSet, getLoadedLevel, isLevelLoaded, LEVEL_NUMBERS, registerLevel, resetContentCache } from './repository';
+import {
+  findLesson,
+  findQuizSet,
+  getLoadedLevel,
+  isLevelLoaded,
+  LEVEL_NUMBERS,
+  loadLesson,
+  registerLevel,
+  resetContentCache,
+} from './repository';
 
 const fakeLesson = { id: 'NV-L08-001', title: 'Fake lesson' } as never;
 const fakeQuiz = { id: 'quiz-NV-L08-001', questions: [] } as never;
@@ -21,8 +30,11 @@ describe('content repository', () => {
     expect(findQuizSet('quiz-NV-L08-001')).toBe(fakeQuiz);
   });
 
-  it('falls back to the static catalog for content outside loaded levels', () => {
-    expect(findLesson('crit-01')?.id).toBe('crit-01');
-    expect(findQuizSet('dka-distinctive-presentations')?.id).toBe('dka-distinctive-presentations');
+  it('loads legacy content from its own chunk on demand', async () => {
+    registerLevel(0, {
+      lessons: [{ id: 'crit-01' } as never],
+      quizzes: [{ id: 'dka-distinctive-presentations' } as never],
+    });
+    expect((await loadLesson('crit-01'))?.id).toBe('crit-01');
   });
 });
