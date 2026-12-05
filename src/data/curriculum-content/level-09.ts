@@ -9780,7 +9780,145 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "الحمل غير المكشوف يمنع الانتقال الجنسي"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 27-year-old man has just been told his HIV test is positive. He is shocked and asks who will be told, whether he must tell his fiancée, and whether he can still have children. He has had a fever and a sore throat for two weeks and a rash on his chest. He has not told anyone he came for the test.",
+      patientAr: "شاب 27 سنة اتقاله دلوقتي إن تحليل HIV إيجابي. مصدوم وبيسأل مين هيعرف، وهل لازم يقول لخطيبته، وهل يقدر يخلف. عنده حرارة والتهاب في زوره من أسبوعين وطفح على صدره. مقالش لحد إنه جاي يعمل التحليل.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "118/74 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "86/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.1 C"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "68 kg"
+        },
+        {
+          label: "Rash",
+          labelAr: "الطفح",
+          value: "faint macules on the chest"
+        },
+        {
+          label: "Lymph nodes",
+          labelAr: "الغدد",
+          value: "small, mobile, neck"
+        },
+        {
+          label: "CD4 count",
+          labelAr: "عدد CD4",
+          value: "410 cells/mm3"
+        }
+      ],
+      reasoningEn: "This is a new diagnosis in the early stage, and the first clinical job is not the medicine but the room: what he says stays with the team, and he decides who else hears it, except where the law in his country names a duty to warn a partner who is at risk, which the doctor explains to him rather than the nurse deciding. His fever, sore throat and rash fit the early illness that comes with a new infection, and it settles on its own while the treatment is planned. The treatment is now started for everyone whatever the CD4 count, because a suppressed virus protects his own health and stops the spread, and it only works at the adherence he can actually keep. His question about children has a good answer: with the virus suppressed the risk of passing it to a partner is effectively zero, and treatment in pregnancy protects the baby.",
+      reasoningAr: "ده تشخيص جديد في المرحلة المبكرة، وأول شغل سريري مش الدوا لكن الأوضة: اللي يقوله بيفضل مع الفريق، وهو اللي بيقرر مين يسمع تاني، إلا لو القانون في بلده بيسمي واجب تحذير شريك في خطر، والطبيب هو اللي بيشرحله ده مش التمريض اللي بيقرر. حرارته والتهاب زوره والطفح بيتوافقوا مع المرض المبكر اللي بييجي مع عدوى جديدة، وبيهدى لوحده لحد ما العلاج يتخطط. العلاج دلوقتي بيبدأ للكل مهما كان عدد CD4، لأن الفيروس المكبوت بيحمي صحته وبيوقف الانتشار، ومش بيشتغل إلا بالالتزام اللي يقدر عليه فعلًا. سؤاله عن الأطفال له جواب كويس: مع كبت الفيروس خطر نقله للشريك بيبقى صفر تقريبًا، والعلاج في الحمل بيحمي البيبي.",
+      steps: [
+        {
+          en: "Make the confidentiality clear before anything else, in plain words, and record that it was explained, because his fear of being known is the reason he may not come back.",
+          ar: "وضّح السرية قبل أي حاجة بكلام بسيط، وسجّل إنها اتشرحت، لأن خوفه من إنه يتعرف هو سبب إنه ممكن ما يرجعش."
+        },
+        {
+          en: "Report the new diagnosis and the fever, the rash and the counts to the doctor, and follow the protocol for the tests it names before starting treatment.",
+          ar: "بلّغ الطبيب بالتشخيص الجديد والحرارة والطفح والأرقام، واتبع البروتوكول في التحاليل اللي بيسميها قبل بدء العلاج."
+        },
+        {
+          en: "Explain the treatment plainly: it is every day for life, it controls the virus, and missing doses is what lets it come back and resist the medicines.",
+          ar: "اشرح العلاج ببساطة: كل يوم مدى الحياة، بيكبت الفيروس، وتفويت الجرعات هو اللي بيرجعه ويخليه يقاوم الأدوية."
+        },
+        {
+          en: "Deal with adherence as a practical problem, not a moral one: what time he takes it, what he will do when he travels or sleeps out, and who he can tell so someone reminds him.",
+          ar: "اتعامل مع الالتزام كمشكلة عملية مش أخلاقية: بياخده امتى، هيعمل ايه لما يسافر أو ينام بره، ومين يقدر يقول له عشان حد يفكره."
+        },
+        {
+          en: "Cover the partner question honestly and within the rules where he lives, and offer the counselling the protocol names for telling a partner, without deciding it for him.",
+          ar: "غطِّ سؤال الشريك بصدق وفي حدود القواعد في مكانه، واعرض الاستشارة اللي البروتوكول بيسميها لقول الشريك، بدون ما تقرر مكانه."
+        },
+        {
+          en: "Cover the protection the protocol names: condoms, and the fact that a suppressed virus protects the partner, with the follow-up that shows the suppression.",
+          ar: "غطِّ الحماية اللي البروتوكول بيسميها: الواقي، وإن الفيروس المكبوت بيحمي الشريك، مع المتابعة اللي بتوري الكبت."
+        },
+        {
+          en: "Answer the children question properly: treatment in pregnancy protects the baby, and with the virus suppressed the risk to a partner is effectively zero.",
+          ar: "جاوب سؤال الأطفال صح: العلاج في الحمل بيحمي البيبي، ومع كبت الفيروس الخطر على الشريك بيبقى صفر تقريبًا."
+        },
+        {
+          en: "Record the plan, the follow-up dates and the contact for the clinic, and check he knows what to do if he misses doses or becomes unwell.",
+          ar: "سجّل الخطة ومواعيد المتابعة ورقم العيادة، واتأكد إنه عارف يعمل ايه لو فوّت جرعات أو تعب."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling him he must tell his fiancée today.",
+          ar: "تقول له لازم يقول لخطيبته النهاردة."
+        },
+        {
+          en: "Discussing his result where others can hear.",
+          ar: "تتكلم في نتيجته في مكان حد يسمع."
+        },
+        {
+          en: "Telling him he cannot have children.",
+          ar: "تقول له مش هيقدر يخلف."
+        },
+        {
+          en: "Saying the treatment can be stopped when he feels well.",
+          ar: "تقول له يقدر يوقف العلاج لما يحس إنه كويس."
+        },
+        {
+          en: "Giving the adherence talk as a warning instead of a plan.",
+          ar: "تدي كلام الالتزام كتحذير بدل خطة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A fever with breathlessness, a persistent cough, weight loss or new confusion needs urgent review for an opportunistic infection.",
+          ar: "حرارة مع نهجان، أو كحة مستمرة، أو نزول وزن، أو تخبط جديد، محتاج مراجعة عاجلة لعدوى انتهازية."
+        },
+        {
+          en: "A rash that spreads with a fever and feeling very unwell needs same-day review, because some medicines cause serious reactions.",
+          ar: "طفح بينتشر مع حرارة وإحساس بتعب شديد محتاج مراجعة نفس اليوم، لأن بعض الأدوية بتعمل تفاعلات خطيرة."
+        },
+        {
+          en: "Thoughts of harming himself need immediate assessment and the mental health support the protocol names, not a later appointment.",
+          ar: "أفكار إيذاء نفسه محتاجة تقييم فوري ودعم نفسي زي ما البروتوكول بيسمي، مش ميعاد بعدين."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Who will find out about this?",
+          qAr: "مين هيعرف بالموضوع ده؟",
+          a: "Your result is between you and the clinical team. Nobody else is told without your agreement, except where the law here requires a partner at risk to be warned, and the doctor explains exactly what that means in your case before anything happens.",
+          aAr: "نتيجتك بينك وبين الفريق الطبي. مفيش حد تاني بيتقاله بدون موافقتك، إلا لو القانون هنا بيفرض تحذير شريك في خطر، والطبيب بيشرح بالظبط ده معناه ايه في حالتك قبل أي حاجة تحصل."
+        },
+        {
+          q: "Can I still have children?",
+          qAr: "أقدر أخلف؟",
+          a: "Yes. Treatment keeps you healthy and, when the virus is suppressed, the risk of passing it to a partner is effectively zero. If your partner becomes pregnant, treatment during pregnancy protects the baby.",
+          aAr: "أيوه. العلاج بيخليك سليم، ولما الفيروس يتكبت الخطر إنه ينتقل للشريك بيبقى صفر تقريبًا. لو شريكتك حملت، العلاج أثناء الحمل بيحمي البيبي."
+        },
+        {
+          q: "Do I have to take it forever?",
+          qAr: "لازم آخده للأبد؟",
+          a: "Yes, every day for life. The medicine keeps the virus suppressed but does not remove it, and stopping lets it come back and become resistant. That is why the plan is built around your real day, not an ideal one.",
+          aAr: "أيوه، كل يوم مدى الحياة. الدوا بيكبت الفيروس لكن مش بيشيله، ووقفه بيرجعه ويخليه مقاوم. عشان كده الخطة بتتبني على يومك الحقيقي مش المثالي."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-042",
@@ -9880,7 +10018,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "تغذية وعناية بالضغط وشرح للأسرة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 62-year-old woman with diabetes is brought in confused and very unwell. Her family say she has had burning when passing urine for three days and today she became drowsy and could not be woken properly. She is hot, her hands are cold and mottled and her breathing is fast.",
+      patientAr: "ست 62 سنة عندها سكر جاية مش واعية وتعبانة جدًا. أهلها بيقولوا عندها حرقان في البول من تلات أيام والنهاردة بقت نعسانة ومش بتصحى كويس. سخنة، وإيديها باردة ومبرقشة وتنفسها سريع.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "86/52 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "124/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "39.1 C"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "28/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "92% on air"
+        },
+        {
+          label: "Consciousness",
+          labelAr: "الوعي",
+          value: "responds to pain only"
+        },
+        {
+          label: "Blood glucose",
+          labelAr: "سكر الدم",
+          value: "19.8 mmol/L"
+        },
+        {
+          label: "Capillary refill",
+          labelAr: "امتلاء الشعيرات",
+          value: "4 seconds"
+        },
+        {
+          label: "Urine output",
+          labelAr: "كمية البول",
+          value: "10 mL in 2 hours"
+        }
+      ],
+      reasoningEn: "This is sepsis with low blood pressure, fast breathing, mottled cold hands and a reduced level of consciousness, and the urinary symptoms give the likely source. The clock starts now: the cultures, the antibiotics, the fluids, the oxygen and the lactate are all done within the first hour because every hour of delay raises the chance of dying. The cold mottled hands with a normal-ish temperature are a warning, not a comfort, because in an older patient the body may not mount the fever or the warm flushed skin that people look for. Her diabetes makes the infection harder to control and the glucose needs its own plan, and her reduced consciousness means the airway and the swallowing are watched while the fluids run.",
+      reasoningAr: "ده تعفن دموي بضغط واطي وتنفس سريع وإيدين باردة مبرقشة ومستوى وعي أقل، وأعراض البول بتدي المصدر المحتمل. الساعة بتبدأ دلوقتي: المزارع والمضاد الحيوي والسوائل والأكسجين واللاكتات كلهم في أول ساعة، لأن كل ساعة تأخير بترفع احتمال الوفاة. الإيدين الباردة المبرقشة مع حرارة شبه عادية تحذير مش راحة، لأن في كبير السن الجسم ممكن ما يعملش الحرارة ولا الجلد السخن المحمر اللي الناس بتدور عليه. السكر بيخلي العدوى أصعب في التحكم والسكر محتاج خطة لوحده، والوعي القليل معناه إن المجرى الهوائي والبلع بيتراقبوا والسوائل بتجري.",
+      steps: [
+        {
+          en: "Call for the doctor and the team immediately and say the word sepsis, because this is the emergency the protocol names and the hour starts now.",
+          ar: "نادي الطبيب والفريق فورًا وقول كلمة تعفن دموي، لأن دي الطوارئ اللي البروتوكول بيسميها والساعة بتبدأ دلوقتي."
+        },
+        {
+          en: "Take the observations fully, including the temperature, the breathing, the blood pressure, the consciousness and the urine output, and record the time each was taken.",
+          ar: "خد العلامات كاملة، بالحرارة والتنفس والضغط والوعي وكمية البول، وسجّل وقت كل واحد."
+        },
+        {
+          en: "Take the cultures the protocol orders and the lactate before the antibiotics, without delaying the antibiotics for them.",
+          ar: "خد المزارع اللي البروتوكول بيطلبها واللاكتات قبل المضاد الحيوي، بدون تأخير المضاد عشانهم."
+        },
+        {
+          en: "Give the antibiotics within the hour and the fluids the protocol orders, and record the exact times, because those two times are what the review looks at.",
+          ar: "ادي المضاد الحيوي في خلال ساعة والسوائل اللي البروتوكول بيطلبها، وسجّل الأوقات بالظبط، لأن الوقتين دول اللي المراجعة بتبص عليهم."
+        },
+        {
+          en: "Give the oxygen to the target the protocol names and monitor the breathing, and be ready to support the airway if her consciousness drops further.",
+          ar: "ادي الأكسجين للهدف اللي البروتوكول بيسميه وراقب التنفس، وكون جاهز لسند المجرى الهوائي لو وعيها نزل أكتر."
+        },
+        {
+          en: "Monitor the urine output hourly with a catheter if the protocol calls for it, and report an output below the target, because the fluids are judged by it.",
+          ar: "راقب البول كل ساعة بلاستيك لو البروتوكول بيطلب، وبلّغ عن بول أقل من الهدف، لأن السوائل بتتحكم بيه."
+        },
+        {
+          en: "Cover the glucose plan the team orders and check the ketones if the protocol says so, because a high glucose with an infection needs its own treatment.",
+          ar: "غطِّ خطة السكر اللي الفريق بيطلبها وافحص الكيتونات لو البروتوكول بيقول، لأن سكر عالي مع عدوى محتاج علاجه."
+        },
+        {
+          en: "Record everything and hand over with the times, the source and what has been given, and tell the family what is happening in plain words.",
+          ar: "سجّل كل حاجة وسلّم بالأوقات والمصدر واللي اتدى، وقول للأهل اللي بيحصل بكلام بسيط."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Waiting for the morning team because she is stable-ish.",
+          ar: "تستنى فريق الصبح لأنها شبه مستقرة."
+        },
+        {
+          en: "Giving the antibiotics after the cultures come back.",
+          ar: "تدي المضاد الحيوي بعد ما نتيجة المزارع تيجي."
+        },
+        {
+          en: "Assuming there is no infection because the hands are cold.",
+          ar: "تفترض مفيش عدوى لأن الإيدين باردة."
+        },
+        {
+          en: "Recording the fluids without the urine output.",
+          ar: "تسجّل السوائل بدون كمية البول."
+        },
+        {
+          en: "Treating the high sugar and leaving the sepsis for later.",
+          ar: "تعالج السكر العالي وتسيب التعفن لبعدين."
+        }
+      ],
+      escalate: [
+        {
+          en: "A blood pressure that stays low after the first fluids, or a rising lactate, needs immediate senior review and probably the high dependency unit.",
+          ar: "ضغط بيفضل واطي بعد أول سوائل، أو لاكتات بتزيد، محتاج مراجعة senior فورية وعلى الأغلب وحدة رعاية."
+        },
+        {
+          en: "A falling level of consciousness, or breathing that becomes slow or noisy, needs immediate airway assessment.",
+          ar: "مستوى وعي بينزل، أو تنفس بقى بطيء أو له صوت، محتاج تقييم مجرى هوائي فوري."
+        },
+        {
+          en: "A urine output below the target for two hours, or mottling that spreads, means the circulation is not responding and needs urgent review.",
+          ar: "بول أقل من الهدف لمدة ساعتين، أو تبرقش بينتشر، معناها الدورة مش بتستجيب ومحتاجة مراجعة عاجلة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is everyone in such a hurry?",
+          qAr: "ليه كل الناس مستعجلة كده؟",
+          a: "Because in sepsis the treatment works best in the first hour. The antibiotics, the fluids, the cultures and the oxygen are all done inside that hour, and each hour of delay makes the outcome worse. The hurry is the treatment.",
+          aAr: "لأن في التعفن الدموي العلاج بيشتغل أحسن في أول ساعة. المضاد الحيوي والسوائل والمزارع والأكسجين كلهم في الساعة دي، وكل ساعة تأخير بتوحّش النتيجة. العجلة هي العلاج."
+        },
+        {
+          q: "Her hands are cold, so how is it an infection?",
+          qAr: "إيديها باردة، إزاي ده عدوى؟",
+          a: "In sepsis the blood is sent to the vital organs and away from the skin, so the hands and feet go cold and mottled even when the body is fighting an infection. In an older patient that can happen with a temperature that does not look dramatic.",
+          aAr: "في التعفن الدم بيتوجه للأعضاء المهمة وبعيد عن الجلد، فالإيدين والرجلين بيبرقشوا ويبردوا حتى والجسم بيحارب عدوى. وفي كبير السن ده ممكن يحصل بحرارة مش مبالغ فيها."
+        },
+        {
+          q: "Why does the urine output matter so much?",
+          qAr: "ليه كمية البول مهمة للدرجة دي؟",
+          a: "Because it shows whether the fluids are reaching the kidneys and the circulation, and it is measured every hour so the plan can be changed before the organs suffer. It is the simplest sign that the treatment is working.",
+          aAr: "لأنها بتوري هل السوائل بتوصل للكلى والدورة، وبتتقاس كل ساعة عشان الخطة تتغير قبل ما الأعضاء تتأذي. هي أبسط علامة إن العلاج شغال."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-043",
@@ -9981,7 +10262,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "شرح معاد وإشراك الأسرة وتخطيط خروج"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 74-year-old man is on his third day in hospital with pneumonia. He has diabetes and was living alone before admission. Today he is more confused than yesterday, has not eaten, and his daughter says he has been incontinent twice. He is on antibiotics and oxygen. The nurse is also asked to prepare him for a scan in twenty minutes.",
+      patientAr: "راجل 74 سنة في اليوم التالت في المستشفى بالتهاب رئوي. عنده سكر وكان عايش لوحده قبل الدخول. النهاردة تخبطه أكتر من امبارح، ما اكلش، وبنتّه بتقول عملها بول على نفسه مرتين. بياخد مضاد حيوي وأكسجين. التمريض مطلوب كمان يجهزه لأشعة بعد عشرين دقيقة.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "108/66 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "104/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.3 C"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "26/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "91% on 2 L"
+        },
+        {
+          label: "Blood glucose",
+          labelAr: "سكر الدم",
+          value: "16.2 mmol/L"
+        },
+        {
+          label: "Consciousness",
+          labelAr: "الوعي",
+          value: "confused, new today"
+        },
+        {
+          label: "Urine",
+          labelAr: "البول",
+          value: "incontinent, dark"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "62 kg, down 3 kg"
+        }
+      ],
+      reasoningEn: "Three things have changed together in a patient who was stable yesterday: his breathing is worse, his sugar is up, and his head is new-confused, and new confusion in an older patient is a sign of a physical problem rather than a behaviour. The first question is why: a chest infection that is not improving, a low oxygen, a high sugar, a urine infection, constipation, pain, a medicine or dehydration can each do this, and the ones that kill quickly are looked at first. His oxygen at 91% on two litres, his breathing at 26 and his pulse at 104 say the pneumonia may be getting worse rather than better, and that comes before the scan appointment. The continence and the weight loss with not eating point to dehydration and poor intake, which make confusion worse and slow healing, so the food and the fluid are treatment and not comfort.",
+      reasoningAr: "تلات حاجات اتغيرت مع بعض في مريض كان مستقر امبارح: تنفسه وحش، وسكره عالي، ودماغه متخبطة جديد، والتخبط الجديد في كبير السن علامة على مشكلة جسدية مش سلوك. أول سؤال هو ليه: التهاب صدر مش بيتحسن، أو أكسجين واطي، أو سكر عالي، أو عدوى بول، أو إمساك، أو ألم، أو دوا، أو جفاف، كلهم بيعملوا كده، واللي بيقتل بسرعة بيتشاف الأول. أكسجينه 91% على اتنين لتر، وتنفسه 26، ونبضه 104 بيقولوا الالتهاب ممكن بيوحّش مش بيتحسن، وده قبل ميعاد الأشعة. السلس ونزول الوزن مع قلة الأكل بيشيروا لجفاف ومدخول ضعيف، وبيوحّشوا التخبط وبيبطّوا الالتئام، فالأكل والسوائل علاج مش رفاهية.",
+      steps: [
+        {
+          en: "Do a full set of observations and a structured assessment before anything else, and record the changes against yesterday, because the change is the finding.",
+          ar: "اعمل مجموعة علامات كاملة وتقييم منظم قبل أي حاجة، وسجّل التغيرات مقارنة بامبارح، لأن التغير هو النتيجة."
+        },
+        {
+          en: "Report the falling oxygen, the rising breathing, the rising pulse and the new confusion to the doctor now, before the scan, and ask whether the scan is still the priority.",
+          ar: "بلّغ الطبيب دلوقتي بانخفاض الأكسجين وزيادة التنفس والنبض والتخبط الجديد، قبل الأشعة، واسأل هل الأشعة لسه الأولوية."
+        },
+        {
+          en: "Work through the causes of the confusion the protocol lists and check the ones you can: the oxygen, the glucose, the temperature, the urine, the bowels, the pain, the medicines and the fluid intake, and record each.",
+          ar: "اتنقل على أسباب التخبط اللي البروتوكول بيسردها وافحص اللي تقدر عليه: الأكسجين، والسكر، والحرارة، والبول، والبطن، والألم، والأدوية، والسوائل، وسجّل كل واحد."
+        },
+        {
+          en: "Give the oxygen to the target the protocol names and reassess the breathing after it, and report if the saturation does not come up.",
+          ar: "ادي الأكسجين للهدف اللي البروتوكول بيسميه وأعد تقييم التنفس بعده، وبلّغ لو التشبع ما طلعش."
+        },
+        {
+          en: "Cover the glucose plan the team orders and record the readings with the times, because a high sugar in an infection keeps the confusion and the infection going.",
+          ar: "غطِّ خطة السكر اللي الفريق بيطلبها وسجّل القراءات بأوقاتها، لأن سكر عالي مع عدوى بيخلي التخبط والعدوى مستمرين."
+        },
+        {
+          en: "Deal with the continence with dignity: clean, dry, check the skin, get the urine tested as the protocol says, and record it, because a urine infection is one of the causes on the list.",
+          ar: "اتعامل مع السلس بكرامة: نضافه وجفاف وفحص الجلد وتحليل بول زي ما البروتوكول بيقول وسجّله، لأن عدوى البول واحدة من الأسباب في القائمة."
+        },
+        {
+          en: "Get the food and fluid plan going with the dietitian and record the intake, and cover the mouth care and the mobilisation the physiotherapist sets.",
+          ar: "حرّك خطة الأكل والسوائل مع أخصائي التغذية وسجّل المدخول، وغطِّ العناية بالفم والحركة اللي أخصائي العلاج الطبيعي بيحددها."
+        },
+        {
+          en: "Hand over with a structured summary: what he was, what changed, what you found, what you did and what you need, and record what the family was told.",
+          ar: "سلّم بملخص منظم: كان ايه، واتغير ايه، ولقيت ايه، وعملت ايه، ومحتاج ايه، وسجّل اللي اتقال للأهل."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Taking him to the scan without reporting the oxygen and the confusion.",
+          ar: "توديه الأشعة بدون تبليغ عن الأكسجين والتخبط."
+        },
+        {
+          en: "Saying the confusion is just his age.",
+          ar: "تقول التخبط من السن وخلاص."
+        },
+        {
+          en: "Leaving him wet because the scan is in twenty minutes.",
+          ar: "تسيبه مبلول لأن الأشعة بعد عشرين دقيقة."
+        },
+        {
+          en: "Giving the oxygen and not reassessing the saturation.",
+          ar: "تدي الأكسجين وما تعيدش تقييم التشبع."
+        },
+        {
+          en: "Recording the confusion without recording the glucose and the urine.",
+          ar: "تسجّل التخبط بدون تسجيل السكر والبول."
+        }
+      ],
+      escalate: [
+        {
+          en: "A saturation that stays below the target on oxygen, or breathing that becomes laboured, needs immediate review, because the pneumonia may be worsening.",
+          ar: "تشبع بيفضل تحت الهدف على الأكسجين، أو تنفس بقى مجهد، محتاج مراجعة فورية، لأن الالتهاب ممكن بيوحّش."
+        },
+        {
+          en: "A falling blood pressure, a rising pulse or a reduced level of consciousness needs urgent review for sepsis.",
+          ar: "ضغط بينزل، أو نبض بيزيد، أو مستوى وعي بيقل، محتاج مراجعة عاجلة لتعفن دموي."
+        },
+        {
+          en: "A glucose that stays high or a patient who stops drinking needs same-day review, because dehydration and high sugar worsen the confusion.",
+          ar: "سكر بيفضل عالي أو مريض بطل يشرب محتاج مراجعة نفس اليوم، لأن الجفاف والسكر العالي بيوحّشوا التخبط."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is the confusion part of getting old?",
+          qAr: "التخبط جزء من الكبر؟",
+          a: "No. A change in someone's thinking that comes on over a day or two is a sign of a physical problem, and in his case the oxygen, the sugar, the infection or dehydration could each explain it. Finding the cause is the treatment.",
+          aAr: "لأ. تغير في تفكير حد بييجي في يوم أو اتنين علامة على مشكلة جسدية، وفي حالته الأكسجين أو السكر أو العدوى أو الجفاف كلهم ممكن يفسروه. لقيا السبب هي العلاج."
+        },
+        {
+          q: "Can the scan wait?",
+          qAr: "الأشعة تنفع تستنى؟",
+          a: "That is the doctor's decision, but the observations are reported first because a falling oxygen changes what is urgent. If he is not stable the scan is either done with support or delayed, and that call is made with the numbers in hand.",
+          aAr: "ده قرار الطبيب، لكن العلامات بتتبلغ الأول لأن أكسجين بينزل بيغير اللي عاجل. لو مش مستقر الأشعة بتتعمل بدعم أو بتتأجل، والقرار بيتاخد والأرقام في الإيد."
+        },
+        {
+          q: "Why does eating matter so much now?",
+          qAr: "ليه الأكل مهم للدرجة دي دلوقتي؟",
+          a: "Because he has lost weight and is not eating, and without protein and fluid the infection is harder to fight and the confusion gets worse. Food and fluid here are part of the treatment, and the intake is recorded so the plan can be changed.",
+          aAr: "لأنه نزل وزن ومش بياكل، وبدون بروتين وسوائل العدوى أصعب في المحاربة والتخبط بيوحّش. الأكل والسوائل هنا جزء من العلاج، والمدخول بيتسجل عشان الخطة تتغير."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-044",
@@ -10082,6 +10506,144 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "قوِّ الصيدلة والاستدلال السريري"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 58-year-old man with diabetes is on insulin in hospital. At the drug round the nurse notices that the insulin pen on his table is not his: it belongs to the patient in the next bed. He has already had his dose from that pen an hour ago and his glucose is now 3.1 mmol/L. He is sweaty and shaky but awake.",
+      patientAr: "راجل 58 سنة عنده سكر وبياخد أنسولين في المستشفى. في جولة الأدوية الممرضة لاحظت إن قلم الأنسولين على ترابيزته مش بتاعه: بتاع المريض اللي في السرير اللي جنبه. هو خد جرعته من القلم ده من ساعة وسكره دلوقتي 3.1. عرقان وبيرتعش لكن صاحي.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "142/86 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "102/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.9 C"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Blood glucose",
+          labelAr: "سكر الدم",
+          value: "3.1 mmol/L"
+        },
+        {
+          label: "Consciousness",
+          labelAr: "الوعي",
+          value: "awake, sweaty, shaky"
+        },
+        {
+          label: "Skin",
+          labelAr: "الجلد",
+          value: "clammy"
+        },
+        {
+          label: "Last insulin",
+          labelAr: "آخر أنسولين",
+          value: "1 hour ago, wrong pen"
+        }
+      ],
+      reasoningEn: "A glucose of 3.1 with sweating and shaking is a hypoglycaemia that needs treating now, and the treatment comes before the paperwork: the conscious patient is given fast sugar by mouth as the protocol says and the glucose is rechecked at the interval it sets. The wrong pen is a medicine error that has already happened, and it is reported honestly and at once, because the next patient and the next shift depend on it and because the report is what changes the system rather than blaming one person. The pen is removed from his table and the right one is checked and labelled, and the checks that should have caught it are named, because the same error will happen again if the cause is not fixed.",
+      reasoningAr: "سكر 3.1 مع عرق ورجفة = نقص سكر محتاج علاج دلوقتي، والعلاج قبل الورق: المريض الواعي بياخد سكر سريع بالفم زي ما البروتوكول بيقول والسكر بيتعاد قياسه في الفاصل اللي بيحدده. القلم الغلط خطأ دوائي حصل فعلًا، وبيتبلغ عنه بصدق وفورًا، لأن المريض الجاي والوردية الجاية معتمدين عليه، ولأن التبليغ هو اللي بيغير النظام مش لوم شخص. القلم بيتشال من ترابيزته والصح بيتفحص ويتعلم، والفحوصات اللي كان المفروض تمسكه بتتسمى، لأن نفس الغلط هيتكرر لو السبب ما اتصلحش.",
+      steps: [
+        {
+          en: "Treat the low glucose first as the protocol says: fast sugar by mouth for a conscious patient, and recheck the glucose at the interval it sets.",
+          ar: "عالج السكر الواطي الأول زي ما البروتوكول بيقول: سكر سريع بالفم لمريض واعي، وأعد قياس السكر في الفاصل اللي بيحدده."
+        },
+        {
+          en: "Stay with him and monitor the consciousness and the glucose until it is back in the target range, and record every reading with its time.",
+          ar: "افضل معاه وراقب الوعي والسكر لحد ما يرجع للمدى المستهدف، وسجّل كل قراءة بوقتها."
+        },
+        {
+          en: "Remove the wrong pen from his table at once, check and label the right one, and record what was given from which pen and at what time.",
+          ar: "شيل القلم الغلط من ترابيزته فورًا، وافحص وعلم الصح، وسجّل اللي اتدى من أي قلم وفي أي وقت."
+        },
+        {
+          en: "Tell the doctor and the nurse in charge immediately, and report it as a medicine error through the system the protocol names, without hiding it.",
+          ar: "قول للطبيب والمسؤول في الوردية فورًا، وبلّغ عنه كخطأ دوائي من خلال النظام اللي البروتوكول بيسميه، بدون ما تخبيه."
+        },
+        {
+          en: "Check the other patient too, because his pen was used on someone else and he may have missed or had a wrong dose.",
+          ar: "افحص المريض التاني كمان، لأن قلمه استخدم على حد تاني وممكن يكون فوّت جرعة أو خد جرعة غلط."
+        },
+        {
+          en: "Name the checks that should have caught it and use them from now on: the identity check against the wristband, the medicine chart and the label, and the double check the protocol requires for insulin.",
+          ar: "سمّي الفحوصات اللي كان المفروض تمسكه واستخدمها من دلوقتي: التحقق من الهوية بالأسورة، وشارت الدوا واللصقة، والمراجعة المزدوجة اللي البروتوكول بيطلبها للأنسولين."
+        },
+        {
+          en: "Explain to the patient and his family what happened, in plain words and without blaming anyone, and record that it was explained.",
+          ar: "اشرح للمريض وأهله اللي حصل بكلام بسيط وبدون لوم حد، وسجّل إنه اتشرح."
+        },
+        {
+          en: "Record the whole event with the times, the treatment given, the response and the report number, and hand it over at the change of shift.",
+          ar: "سجّل الحادثة كلها بالأوقات والعلاج اللي اتدى والاستجابة ورقم التبليغ، وسلّمها في تغيير الوردية."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Doing the paperwork first and treating the low sugar after.",
+          ar: "تعمل الورق الأول وتعاج السكر الواطي بعدين."
+        },
+        {
+          en: "Saying nothing because the patient recovered.",
+          ar: "ما تقولش حاجة لأن المريض بقى كويس."
+        },
+        {
+          en: "Giving more insulin to correct a later high reading without checking why.",
+          ar: "تدي أنسولين أكتر لقراءة عالية بعدين بدون فحص السبب."
+        },
+        {
+          en: "Blaming the nurse who drew up the dose and stopping there.",
+          ar: "تلوم الممرضة اللي سحبت الجرعة وتقف عند كده."
+        },
+        {
+          en: "Leaving the wrong pen on the table because it is not his to move.",
+          ar: "تسيب القلم الغلط على الترابيزة لأنه مش بتاعه يتحرك."
+        }
+      ],
+      escalate: [
+        {
+          en: "A glucose that does not come up after the fast sugar, or a patient who becomes drowsy or cannot swallow, needs immediate medical help and glucose into the vein.",
+          ar: "سكر مش بيطلع بعد السكر السريع، أو مريض بقى نعسان أو مش قادر يبلع، محتاج مساعدة طبية فورية وجلوكوز في الوريد."
+        },
+        {
+          en: "A seizure or a loss of consciousness needs the emergency call and the protocol for severe hypoglycaemia at once.",
+          ar: "تشنج أو فقدان وعي محتاج نداء الطوارئ وبروتوكول نقص السكر الشديد فورًا."
+        },
+        {
+          en: "A glucose that swings very high after the correction needs review, because the dose and the cause are wrong.",
+          ar: "سكر بيطلع عالي جدًا بعد التصحيح محتاج مراجعة، لأن الجرعة والسبب غلط."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why treat first and write later?",
+          qAr: "ليه نعالج الأول ونكتب بعدين؟",
+          a: "Because a low glucose can damage the brain within minutes, so the sugar goes in first and the record is written as soon as he is safe. The record matters, but it never comes before the patient.",
+          aAr: "لأن السكر الواطي ممكن يأذي المخ في دقايق، فالسكر بيتدي الأول والتسجيل بيتكتب أول ما يبقى آمن. التسجيل مهم، لكنه مش بييجي قبل المريض أبدًا."
+        },
+        {
+          q: "Why report it if nobody was harmed?",
+          qAr: "ليه نبلغ وهو محدش اتأذى؟",
+          a: "Because the report is what finds the cause, and the cause is what stops it happening to the next patient. A near miss reported today is an error prevented tomorrow, and hiding it protects nobody.",
+          aAr: "لأن التبليغ هو اللي بيلاقي السبب، والسبب هو اللي بيمنع تكراره على المريض الجاي. حادثة قريبة اتبلغت النهاردة خطأ اتمنع بكرة، وإخفاؤها مش بيحمي حد."
+        },
+        {
+          q: "What should have caught it?",
+          qAr: "ايه كان المفروض يمسكه؟",
+          a: "Checking his identity against the wristband, matching the pen to the name on the chart and the label, and the second check the protocol requires for insulin. Each of those is a step where the error stops, and using them is what makes the next round safe.",
+          aAr: "التحقق من هويته بالأسورة، ومطابقة القلم للاسم في الشارت واللصقة، والمراجعة التانية اللي البروكول بيطلبها للأنسولين. كل واحدة خطوة الخطأ بيتوقف عندها، واستخدامهم هو اللي بيخلي الجولة الجاية آمنة."
+        }
+      ]
+    }
   }
 ];
