@@ -8738,7 +8738,150 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "حاصرات بيتا قد تخفي الأعراض التحذيرية"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 66-year-old man with type 2 diabetes is found by his wife on the sofa, sweaty and confused, saying things that do not make sense. He takes insulin and a tablet for his diabetes. He ate very little today because he was not hungry, and he walked further than usual this morning. He is drowsy but can swallow.",
+      patientAr: "راجل 66 سنة عنده سكري نوع تاني لقيته مراته على الكنبة، عرقان ومتلخبط وبيقول كلام مش مفهوم. بياخد أنسولين وقرص للسكري. أكل قليل جدًا النهارده لأنه ما كانش له نفس، ومشى أكتر من المعتاد الصبح. نعسان لكن يقدر يبلع.",
+      vitals: [
+        {
+          label: "Capillary glucose",
+          labelAr: "سكر الشعيرة",
+          value: "2.4 mmol/L"
+        },
+        {
+          label: "GCS",
+          labelAr: "مقياس الوعي",
+          value: "14 (E4 V4 M6)"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "148/84 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "16/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.6 C"
+        },
+        {
+          label: "Skin",
+          labelAr: "الجلد",
+          value: "sweaty, pale"
+        },
+        {
+          label: "Swallow",
+          labelAr: "البلع",
+          value: "intact"
+        }
+      ],
+      reasoningEn: "A glucose of 2.4 with sweating and confusion is a hypoglycaemic emergency, and the confusion is the brain running out of its only fuel, not a behaviour problem. He can swallow, so the treatment is fast sugar by mouth and a recheck in the time the protocol sets, usually fifteen minutes, because the first dose often is not enough and the number has to be proved to have come up. Once the sugar is up he needs a longer-acting carbohydrate, because the insulin and the tablet are still in his body and will pull it down again. The cause is in the story: he ate little and walked more, which is the commonest combination, and the teaching that prevents the next one is about matching food, activity and dose, and about carrying sugar.",
+      reasoningAr: "سكر 2.4 مع عرق وتشوش = طوارئ نقص سكر، والتشوش هو المخ بيخلص وقوده الوحيد مش مشكلة سلوك. هو يقدر يبلع، فالعلاج سكر سريع بالفم وإعادة تحليل في الوقت اللي البروتوكول بيحدده، عادة ربع ساعة، لأن أول جرعة غالبًا مش كفاية والرقم لازم يثبت إنه طلع. لما السكر يطلع محتاج كربوهيدرات أطول مفعول، لأن الأنسولين والقرص لسه في جسمه وهينزلوه تاني. السبب في الحكاية: أكل قليل ومشى أكتر، وده أشهر خليط، والتعليم اللي بيمنع اللي جاية عن مطابقة الأكل والمجهود والجرعة، وعن شيل سكر معاه.",
+      steps: [
+        {
+          en: "Check the glucose, and if he can swallow, give the fast sugar the protocol names at the amount it names, and stay with him while he takes it.",
+          ar: "حلّل السكر، ولو يقدر يبلع ادي السكر السريع اللي البروتوكول بيسميه بالكمية اللي بيسميها، واقعد معاه وهو بياخده."
+        },
+        {
+          en: "Do not give anything by mouth if he cannot swallow or is unconscious, and use the treatment the protocol names for that case instead.",
+          ar: "ما تدّيش حاجة بالفم لو مش قادر يبلع أو فاقد الوعي، واستخدم علاج البروتوكول اللي بيسميه للحالة دي بدل كده."
+        },
+        {
+          en: "Recheck the glucose after the interval the protocol sets, and repeat the treatment if it is still below the level it names, rather than assuming the first dose worked.",
+          ar: "أعد تحليل السكر بعد الفاصل اللي البروتوكول بيحدده، وكرر العلاج لو لسه تحت المستوى اللي بيسميه، بدل ما تفترض إن أول جرعة اشتغلت."
+        },
+        {
+          en: "Once the glucose is back in the target range, give the longer-acting carbohydrate the protocol asks for, because the insulin and the tablet are still acting.",
+          ar: "لما السكر يرجع للمدى المستهدف، ادي الكربوهيدرات الأطول مفعول اللي البروتوكول بيطلبها، لأن الأنسولين والقرص لسه شغالين."
+        },
+        {
+          en: "Report the episode to the doctor with the glucose, the time, what he was given and the response, and ask whether the regimen needs reviewing.",
+          ar: "بلّغ الطبيب بالحالة بالسكر والوقت واللي اتدي والاستجابة، واسأل هل النظام محتاج مراجعة."
+        },
+        {
+          en: "Find the cause with him: what he ate, what he did, whether a dose was taken twice, whether he drank alcohol, and whether the tablet is a sulfonylurea, which can cause lows on its own.",
+          ar: "دوّر على السبب معاه: أكل ايه، وعمل ايه، وهل جرعة اتاخدت مرتين، وهل شرب كحول، وهل القرص من عيلة السلفونيل يوريا اللي بتعمل نقص لوحدها."
+        },
+        {
+          en: "Teach the plan in plain words: carry fast sugar, treat at the first symptoms and recheck, always eat after, and tell the family what to do if he becomes confused or cannot swallow.",
+          ar: "علّمه الخطة بكلام بسيط: يشيل سكر سريع، ويعالج عند أول الأعراض ويعيد التحليل، وياكل بعدها دايمًا، ويقول لأهله يعملوا ايه لو اتلخبط أو ما قدرش يبلع."
+        },
+        {
+          en: "Cover the driving rule where he lives, and the fact that a low before driving is treated before he turns the key, because that is where a low endangers other people.",
+          ar: "غطِّ قاعدة السواقة في مكانه، وإن النقص قبل السواقة بيتعالج قبل ما يدور المفتاح، لأن ده المكان اللي النقص فيه بيعرض ناس تانية للخطر."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving him a diet drink or a sweetener because he is diabetic.",
+          ar: "تدي مشروب دايت أو محلي لأنه سكري."
+        },
+        {
+          en: "Giving chocolate or a full meal as the first treatment and waiting.",
+          ar: "تدي شوكولاتة أو وجبة كاملة كأول علاج وتستنى."
+        },
+        {
+          en: "Pouring sugar into the mouth of an unconscious patient.",
+          ar: "تحط سكر في بقّ مريض فاقد الوعي."
+        },
+        {
+          en: "Treating once and not rechecking the glucose.",
+          ar: "تعالج مرة وما تعيدش تحليل السكر."
+        },
+        {
+          en: "Sending him home without asking what he did differently today.",
+          ar: "تبعته البيت بدون ما تسأل عمل ايه مختلف النهارده."
+        }
+      ],
+      escalate: [
+        {
+          en: "A glucose that stays low after two treatments, or a patient who cannot swallow or is unconscious, needs the emergency treatment the protocol names and an ambulance.",
+          ar: "سكر بيفضل واطي بعد علاجين، أو مريض مش قادر يبلع أو فاقد الوعي، محتاج علاج الطوارئ اللي البروتوكول بيسميه وإسعاف."
+        },
+        {
+          en: "A seizure, a fall with a head injury, or a persistent change in conscious level after the sugar is corrected needs urgent medical review.",
+          ar: "نوبة، أو وقعة مع إصابة راس، أو تغير مستمر في مستوى الوعي بعد تصحيح السكر، محتاج مراجعة طبية عاجلة."
+        },
+        {
+          en: "A sulfonylurea overdose, or a low that comes back after eating, needs admission and review, because those lows last longer than the sugar you gave.",
+          ar: "جرعة زيادة من سلفونيل يوريا، أو نقص بيرجع بعد الأكل، محتاج دخول ومراجعة، لأن النقص ده بيطول أكتر من السكر اللي دّيته."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why not give chocolate or a sandwich first?",
+          qAr: "ليه ما نديش شوكولاتة أو ساندوتش الأول؟",
+          a: "Because fat slows the sugar down and he needs glucose in the blood now, not in twenty minutes. Fast sugar first, then the longer-acting carbohydrate once the number is up - the order is the treatment.",
+          aAr: "لأن الدهون بتبطّأ السكر وهو محتاج جلوكوز في الدم دلوقتي مش بعد عشرين دقيقة. سكر سريع الأول، وبعدين الكربوهيدرات الأطول مفعول لما الرقم يطلع - الترتيب هو العلاج."
+        },
+        {
+          q: "Why recheck after fifteen minutes instead of trusting that he feels better?",
+          qAr: "ليه نعيد التحليل بعد ربع ساعة بدل ما نثق إنه حس أحسن؟",
+          a: "Because feeling better can come before the number is safe, and the next drop is what causes the fall or the seizure. The recheck is the proof, and it also tells you whether the first dose was enough.",
+          aAr: "لأن الإحساس بالتحسن ممكن يجي قبل ما الرقم يبقى آمن، والنزول اللي بعده هو اللي بيعمل الوقعة أو النوبة. إعادة التحليل هي الإثبات، وهي كمان بتقولك أول جرعة كانت كفاية ولا لأ."
+        },
+        {
+          q: "Why does he need to eat afterwards?",
+          qAr: "ليه لازم ياكل بعدها؟",
+          a: "Because the insulin and the tablet are still in his body and still lowering the sugar, so the sugar you gave will be used up and the low will come back. The longer-acting carbohydrate covers that gap while the medicine wears off.",
+          aAr: "لأن الأنسولين والقرص لسه في جسمه ولسه بينزلوا السكر، فالسكر اللي دّيته هيتستهلك والنقص هيرجع. الكربوهيدرات الأطول مفعول بتغطي الفراغ ده لحد ما الدوا يخلص مفعوله."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-038",
@@ -8838,7 +8981,150 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "ليفوثيروكسين مدى الحياة بعد الإزالة الكاملة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 45-year-old woman comes to the clinic saying she is exhausted, has gained six kilograms in a year without eating more, feels cold when others do not, and her bowels have slowed down. Her voice sounds hoarse and her hair is thinning. She asks whether it is her age.",
+      patientAr: "ست 45 سنة جاية العيادة بتقول تعبانة، وزادت ست كيلو في سنة بدون ما تاكل أكتر، وحاسة بالبرد والناس مش حاسة، وبطنها بقت بطيئة. صوتها فيه بحة وشعرها بيخف. بتسأل هو ده من السن؟",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "124/78 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "54/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.1 C"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "78 kg"
+        },
+        {
+          label: "Weight a year ago",
+          labelAr: "الوزن من سنة",
+          value: "72 kg"
+        },
+        {
+          label: "TSH",
+          labelAr: "هرمون الغدة المنبه",
+          value: "9.8 mIU/L"
+        },
+        {
+          label: "Free T4",
+          labelAr: "الهرمون الحر",
+          value: "8.2 pmol/L"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "11.4 g/dL"
+        },
+        {
+          label: "Cholesterol",
+          labelAr: "الكوليسترول",
+          value: "6.8 mmol/L"
+        }
+      ],
+      reasoningEn: "Her symptoms are the slow version of too little thyroid hormone: everything in the body runs slower, which is why she is tired, cold, constipated, hoarse and gaining weight without eating more, and the slow pulse is the sign you can feel in ten seconds. The blood test confirms it, with a high thyroid-stimulating hormone and a low free hormone, and the treatment is a tablet of replacement hormone taken once a day. The tablet is fussy: it is taken on an empty stomach, at the same time, and separated from iron, calcium and the antacids that stop it being absorbed. The dose is adjusted on blood tests after the interval the protocol sets, not on how she feels after a week, and the high cholesterol and low haemoglobin usually improve with the treatment itself.",
+      reasoningAr: "أعراضها هي النسخة البطيئة من قلة هرمون الغدة: كل حاجة في الجسم بتمشي أبطأ، وعشان كده تعبانة وبردانة وممسكة وصوتها فيه بحة ووزنها بيزيد بدون أكل أكتر، والنبض البطيء هو العلامة اللي تحسها في عشر ثواني. التحليل بيأكد، بهرمون منبه عالي وهرمون حر واطي، والعلاج قرص هرمون بديل بيتاخد مرة في اليوم. القرص صعب الإرضاء: بيتاخد على معدة فاضية، في نفس الوقت، وبعيد عن الحديد والكالسيوم ومضادات الحموضة اللي بتمنع امتصاصه. الجرعة بتتظبط على تحاليل بعد الفاصل اللي البروتوكول بيحدده، مش على إحساسها بعد أسبوع، والكوليسترول العالي والهيموجلوبين الواطي عادة بيتحسنوا بالعلاج نفسه.",
+      steps: [
+        {
+          en: "Record the pulse, the weight and the temperature, and report the slow pulse with the symptoms, because it is the finding that makes the picture add up.",
+          ar: "سجّل النبض والوزن والحرارة، وبلّغ بالنبض البطيء مع الأعراض، لأنه الملاحظة اللي بتجمع الصورة."
+        },
+        {
+          en: "Report the thyroid results to the team and ask for the plan, the starting dose and the review interval, and write down what is decided.",
+          ar: "بلّغ الفريق بنتايج الغدة واطلب الخطة وجرعة البداية وفاصل المراجعة، واكتب اللي اتقرر."
+        },
+        {
+          en: "Teach the tablet properly: on an empty stomach, the same time each day, with water, and at least the gap the protocol names from iron, calcium, antacids and any supplement.",
+          ar: "علّمها القرص صح: على معدة فاضية، ونفس الوقت كل يوم، بمية، وبفاصل على الأقل زي اللي البروتوكول بيسميه عن الحديد والكالسيوم ومضادات الحموضة وأي مكمل."
+        },
+        {
+          en: "Explain that the effect takes weeks and the dose is adjusted on blood tests, so she does not stop it because she does not feel different after a fortnight.",
+          ar: "اشرح إن المفعول بياخد أسابيع والجرعة بتتظبط على تحاليل، فما توقفوش لأنها مش حاسة بفرق بعد أسبوعين."
+        },
+        {
+          en: "Ask about the other medicines and supplements she takes, including anything for her stomach or her bones, and report what could interfere.",
+          ar: "اسأل عن الأدوية والمكملات التانية اللي بتاخدها، بما فيها أي حاجة لمعدتها أو عضمها، وبلّغ باللي ممكن يتعارض."
+        },
+        {
+          en: "Cover the things that improve on their own with treatment and the things that need separate attention: the cholesterol, the haemoglobin, and the constipation with fluid and fibre.",
+          ar: "غطِّ الحاجات اللي بتتحسن لوحدها بالعلاج والحاجات اللي محتاجة انتباه منفصل: الكوليسترول، والهيموجلوبين، والإمساك بالسوائل والألياف."
+        },
+        {
+          en: "Ask about pregnancy plans, because the dose needs to be higher and watched closely in pregnancy and that conversation belongs in this visit.",
+          ar: "اسأل عن خطط الحمل، لأن الجرعة لازم تكون أعلى وتتراقب عن قرب في الحمل والكلام ده مكانه الزيارة دي."
+        },
+        {
+          en: "Book the blood test and the review at the interval the protocol sets, and make sure she knows the symptoms that mean come back sooner.",
+          ar: "احجز التحليل والمراجعة في الفاصل اللي البروتوكول بيحدده، واتأكد إنها عارفة الأعراض اللي معناها ترجع بدري."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her it is her age and to lose weight.",
+          ar: "تقولها ده من السن وتنزل وزنها."
+        },
+        {
+          en: "Telling her to take the tablet with her calcium supplement at breakfast.",
+          ar: "تقولها تاخد القرص مع الكالسيوم على الفطار."
+        },
+        {
+          en: "Stopping or changing the dose because she does not feel better in a week.",
+          ar: "توقف أو تغير الجرعة لأنها مش حاسة بتحسن في أسبوع."
+        },
+        {
+          en: "Ignoring the slow pulse because the blood test is the answer.",
+          ar: "تتجاهل النبض البطيء لأن التحليل هو الجواب."
+        },
+        {
+          en: "Not asking about pregnancy plans because she is 45.",
+          ar: "ما تسألش عن خطط الحمل لأنها 45 سنة."
+        }
+      ],
+      escalate: [
+        {
+          en: "Drowsiness, confusion, a very slow pulse, a low temperature or a falling conscious level suggests severe hypothyroidism and needs emergency assessment.",
+          ar: "نعاس، أو تشوش، أو نبض بطيء جدًا، أو حرارة واطية، أو مستوى وعي بينزل، بيوحي بقصور غدة شديد ومحتاج تقييم طوارئ."
+        },
+        {
+          en: "Chest pain or breathlessness on starting treatment needs urgent review, because the heart has been running slowly and the change has to be watched.",
+          ar: "ألم صدر أو نهجان عند بداية العلاج محتاج مراجعة عاجلة، لأن القلب كان ماشي ببطء والتغير لازم يتراقب."
+        },
+        {
+          en: "A new swelling, a hoarse voice that worsens, or a neck lump needs medical review, because the neck has to be examined and not only the blood.",
+          ar: "تورم جديد، أو بحة بتوحّش، أو كتلة في الرقبة محتاجة مراجعة طبية، لأن الرقبة لازم تتفحص مش الدم بس."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does she gain weight without eating more?",
+          qAr: "ليه وزنها بيزيد بدون ما تاكل أكتر؟",
+          a: "Because thyroid hormone sets how fast the body uses energy, and with too little of it the body stores what it takes in and burns less at rest. It is not a lack of willpower, and it usually starts to reverse when the dose is right.",
+          aAr: "لأن هرمون الغدة بيحدد سرعة استخدام الجسم للطاقة، ولما يبقى قليل الجسم بيخزن اللي بيدخله وبيحرق أقل في الراحة. ده مش ضعف إرادة، وعادة بيبدأ يرجع لما الجرعة تبقى صح."
+        },
+        {
+          q: "Why is the tablet so particular about timing?",
+          qAr: "ليه القرص دقيق كده في التوقيت؟",
+          a: "Because food, iron, calcium and antacids bind it in the gut and stop it being absorbed, so the same dose can work or not depending on what it was taken with. An empty stomach, the same time, and a gap from those products is what makes the dose predictable.",
+          aAr: "لأن الأكل والحديد والكالسيوم ومضادات الحموضة بيربطوه في الأمعاء وبيمنعوا امتصاصه، فنفس الجرعة ممكن تشتغل أو لأ حسب اللي اتاخد معاه. معدة فاضية ونفس الوقت وفاصل عن المنتجات دي هو اللي بيخلي الجرعة متوقعة."
+        },
+        {
+          q: "Why not just increase the dose until she feels better?",
+          qAr: "ليه ما نزوّدش الجرعة لحد ما تحس بتحسن؟",
+          a: "Because too much replacement hormone causes palpitations, anxiety, weight loss and bone loss, and the difference between the right dose and too much is only visible in the blood test. The dose is adjusted on the test at the interval the protocol sets.",
+          aAr: "لأن الهرمون البديل الزيادة بيعمل خفقان وقلق ونزول وزن وخسارة عضم، والفرق بين الجرعة الصح والزيادة بيبان في التحليل بس. الجرعة بتتظبط على التحليل في الفاصل اللي البروتوكول بيحدده."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-039",
@@ -8938,7 +9224,150 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "لا توقف الستيرويد طويل الأمد فجأة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 38-year-old woman is brought in with a week of vomiting, abdominal pain and dizziness when she stands. She has lost weight and looks very tired. Her lips and the creases of her hands look darker than her skin, and she has been told before that her blood pressure is low. She has been on a steroid tablet for a skin condition and stopped it three weeks ago.",
+      patientAr: "ست 38 سنة جاية بترجيع أسبوع وألم بطن ودوخة لما تقف. وزنت أقل وشكلها تعبانة جدًا. شفايفها وخطوط إيديها أغمق من جلدها، واتقالها قبل كده إن ضغطها واطي. كانت على قرص كورتيزون لحالة جلدية ووقفناه من تلات أسابيع.",
+      vitals: [
+        {
+          label: "BP lying",
+          labelAr: "الضغط نايم",
+          value: "92/56 mmHg"
+        },
+        {
+          label: "BP standing",
+          labelAr: "الضغط واقف",
+          value: "78/48 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "108/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.1 C"
+        },
+        {
+          label: "Sodium",
+          labelAr: "الصوديوم",
+          value: "126 mmol/L"
+        },
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "5.6 mmol/L"
+        },
+        {
+          label: "Glucose",
+          labelAr: "السكر",
+          value: "3.6 mmol/L"
+        },
+        {
+          label: "Urea",
+          labelAr: "اليوريا",
+          value: "11 mmol/L"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "48 kg"
+        }
+      ],
+      reasoningEn: "A falling blood pressure on standing, a low sodium, a high potassium and a low sugar together point at the adrenal glands not making enough cortisol, and the darkening of her lips and hand creases is the sign that makes the diagnosis visible on the outside. The steroid she stopped three weeks ago suppressed her own adrenal output, and stopping it suddenly is the classic cause of an adrenal crisis. This is treated with fluid and steroid replacement without waiting for the confirmatory tests, because the crisis kills before the results come back. She must never stop a steroid suddenly again, and she needs a card or a note saying she is steroid-dependent so that any team that finds her unwell knows to give it.",
+      reasoningAr: "ضغط بينزل عند الوقوف، وصوديوم واطي، وبوتاسيوم عالي، وسكر واطي، مجتمعين بيشاوروا على غدة كظرية مش بتعمل كورتيزول كفاية، واغمقاق شفايفها وخطوط إيديها هو العلامة اللي بتخلي التشخيص باين من بره. الكورتيزون اللي وقفته من تلات أسابيع كبّت إنتاج غدتها، ووقفه فجأة هو السبب الكلاسيكي لأزمة كظرية. العلاج سوائل وبديل كورتيزون بدون استناه تحاليل التأكيد، لأن الأزمة بتقتل قبل ما النتايج تيجي. ممنوع توقف كورتيزون فجأة تاني، ومحتاجة كارت أو ورقة بتقول إنها معتمدة على الستيرويد عشان أي فريق يلاقيها تعبانة يعرف يديه.",
+      steps: [
+        {
+          en: "Report the standing and lying blood pressures, the sodium, the potassium and the glucose to the doctor immediately as a suspected adrenal crisis.",
+          ar: "بلّغ الطبيب فورًا بالضغط واقف ونايم والصوديوم والبوتاسيوم والسكر كأزمة كظرية مشتبهة."
+        },
+        {
+          en: "Start the fluid the protocol orders and record the blood pressure and the pulse after each volume, because the low blood pressure is what kills first.",
+          ar: "ابدأ السائل اللي البروتوكول بيطلبه وسجّل الضغط والنبض بعد كل حجم، لأن الضغط الواطي هو اللي بيقتل الأول."
+        },
+        {
+          en: "Make sure the steroid treatment the protocol names is given without waiting for the confirmatory tests, and record the time and the dose.",
+          ar: "اتأكد إن علاج الستيرويد اللي البروتوكول بيسميه اتدي بدون استناه تحاليل التأكيد، وسجّل الوقت والجرعة."
+        },
+        {
+          en: "Treat the low sugar with the fast sugar the protocol names and recheck it, because cortisol is one of the hormones that keeps glucose up.",
+          ar: "عالج نقص السكر بالسكر السريع اللي البروتوكول بيسميه وأعد تحليله، لأن الكورتيزول واحد من الهرمونات اللي بتحافظ على السكر."
+        },
+        {
+          en: "Check the potassium and report a high value with any ECG change, because the same hormone problem keeps potassium in the blood.",
+          ar: "حلّل البوتاسيوم وبلّغ بالقيمة العالية مع أي تغير في رسم القلب، لأن نفس مشكلة الهرمون بتحبس البوتاسيوم في الدم."
+        },
+        {
+          en: "Ask about every steroid course she has taken, by mouth, by injection, on the skin or inhaled, and how it was stopped, because the history is the diagnosis here.",
+          ar: "اسأل عن كل كورسات الستيرويد اللي خدتها، بالفم أو بالحقن أو على الجلد أو بالاستنشاق، وإزاي اتوقفت، لأن التاريخ هو التشخيص هنا."
+        },
+        {
+          en: "Nurse her carefully with the head down if she is dizzy, avoid standing her up quickly, and record the blood pressure lying and standing each time.",
+          ar: "اعتني بيها وراسها واطي لو دايخة، وابعد عن وقوفها بسرعة، وسجّل الضغط نايم وواقف كل مرة."
+        },
+        {
+          en: "Before she leaves, make sure she has the steroid card, a written sick-day plan, and teaching that she must never stop the steroid suddenly and must increase the dose when she is unwell as the protocol says.",
+          ar: "قبل ما تمشي، اتأكد إن معاها كارت الستيرويد وخطة يوم مرض مكتوبة وتعليم إنها ما توقفش الستيرويد فجأة أبدًا وإنها بتزوّد الجرعة لما تتعب زي ما البروتوكول بيقول."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Waiting for the cortisol result before giving the steroid.",
+          ar: "تستنى نتيجة الكورتيزول قبل ما تدي الستيرويد."
+        },
+        {
+          en: "Treating the low sodium with a lot of free water or ignoring it.",
+          ar: "تعالج الصوديوم الواطي بمية كتير أو تتجاهله."
+        },
+        {
+          en: "Recording one blood pressure lying down and not standing.",
+          ar: "تسجّل ضغط واحد نايم ومش واقف."
+        },
+        {
+          en: "Assuming the skin steroid could not have suppressed her own adrenal glands.",
+          ar: "تفترض إن كورتيزون الجلد مش ممكن يكبت غدتها."
+        },
+        {
+          en: "Letting her go home without a steroid card or a sick-day plan.",
+          ar: "تسيبتها تروح بدون كارت ستيرويد ولا خطة يوم مرض."
+        }
+      ],
+      escalate: [
+        {
+          en: "A systolic below the protocol's threshold, a falling conscious level, or no response to fluid needs the emergency team and the critical care review immediately.",
+          ar: "انقباضي تحت حد البروتوكول، أو مستوى وعي بينزل، أو مفيش استجابة للسوائل، محتاج فريق الطوارئ ومراجعة رعاية حرجة فورًا."
+        },
+        {
+          en: "A potassium above the protocol's level, or an irregular pulse, needs immediate review and an ECG.",
+          ar: "بوتاسيوم فوق مستوى البروتوكول، أو نبض غير منتظم، محتاج مراجعة فورية ورسم قلب."
+        },
+        {
+          en: "Vomiting that stops her taking the steroid by mouth means the treatment has to be given another way, and that needs medical review the same hour.",
+          ar: "ترجيع بيمنعها تاخد الستيرويد بالفم معناه إن العلاج لازم يتدي بطريقة تانية، وده محتاج مراجعة طبية نفس الساعة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is the skin steroid relevant to a collapse?",
+          qAr: "ليه كورتيزون الجلد ليه علاقة بالانهيار؟",
+          a: "Because steroid taken on the skin, inhaled or injected is absorbed into the body, and a long course suppresses the adrenal glands' own production. Stopping it suddenly leaves the body with no cortisol at all, and that is what an adrenal crisis is.",
+          aAr: "لأن الستيرويد على الجلد أو بالاستنشاق أو بالحقن بيتامتص في الجسم، والكورس الطويل بيكبت إنتاج الغدة الكظرية نفسه. وقفه فجأة بيسيب الجسم من غير كورتيزول خالص، وده معنى الأزمة الكظرية."
+        },
+        {
+          q: "Why treat before the test result?",
+          qAr: "ليه نعالج قبل النتيجة؟",
+          a: "Because an adrenal crisis can kill within hours and the confirmatory tests take days, and the treatment itself does not harm the test if the samples are taken first. The clinical picture of low pressure, low sodium, high potassium and low sugar is enough to act on.",
+          aAr: "لأن الأزمة الكظرية ممكن تقتل في ساعات وتحاليل التأكيد بتاخد أيام، والعلاج نفسه مش بيأذي التحليل لو العينات اتاخدت الأول. صورة ضغط واطي وصوديوم واطي وبوتاسيوم عالي وسكر واطي كفاية للتحرك."
+        },
+        {
+          q: "Why does she need a card?",
+          qAr: "ليه محتاجة كارت؟",
+          a: "Because if she is brought in unconscious somewhere else, the team needs to know within minutes that she needs steroid, and she may not be able to say it. The card, or a note in her records, is what speaks for her.",
+          aAr: "لأنها لو جت فاقدة الوعي في مكان تاني، الفريق محتاج يعرف في دقايق إنها محتاجة ستيرويد، وهي ممكن ما تقدرش تقولها. الكارت أو ملاحظة في ملفها هي اللي بتتكلم عنها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-040",
@@ -9038,7 +9467,150 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "عالج الاعتلال العصبي المؤلم حسب الوصفة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 62-year-old man with type 2 diabetes comes to the clinic with a wound on the bottom of his right foot that he noticed two weeks ago. It does not hurt. He has had diabetes for fifteen years and his readings are often high. He walks to the shop every day in sandals and sometimes barefoot at home.",
+      patientAr: "راجل 62 سنة عنده سكري نوع تاني جاي العيادة بجرح في بطن رجله اليمين لاحظه من أسبوعين. مش بيوجعه. عنده سكري من خمسة عشر سنة وقراءاته غالبًا عالية. بيمشي للدكان كل يوم بشبشب وساعات حافي في البيت.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "152/88 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "86/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.0 C"
+        },
+        {
+          label: "HbA1c",
+          labelAr: "الهيموجلوبين السكري",
+          value: "9.6%"
+        },
+        {
+          label: "Wound",
+          labelAr: "الجرح",
+          value: "2 cm, base visible, no pus"
+        },
+        {
+          label: "Foot pulses",
+          labelAr: "نبض القدم",
+          value: "weak, both feet"
+        },
+        {
+          label: "Sensation",
+          labelAr: "الإحساس",
+          value: "absent, both feet"
+        },
+        {
+          label: "Skin",
+          labelAr: "الجلد",
+          value: "dry, callus at the edges"
+        },
+        {
+          label: "WBC",
+          labelAr: "كرات الدم البيضاء",
+          value: "8.2 x10^9/L"
+        }
+      ],
+      reasoningEn: "The wound does not hurt because the nerves that would carry the pain have already gone, which is why he walked on it for two weeks and why the same damage will happen again unless the cause is removed. Two things keep a foot ulcer from healing: pressure on it and poor blood supply, and both have to be assessed before any dressing is chosen. His pulses are weak and the sensation is absent, so this is not a simple wound - it needs the diabetic foot pathway, offloading, and the vascular assessment the protocol names. The skin around it is dry with callus, and the callus is what concentrates the pressure that made the hole in the first place.",
+      reasoningAr: "الجرح مش بيوجع لأن الأعصاب اللي كانت هتوصل الألم راحت خلاص، وعشان كده مشي عليه أسبوعين وعشان كده نفس الضرر هيتكرر لو السبب اتشال. حاجتين بيمنعوا قرحة القدم من الالتئام: الضغط عليها وقلة الدم الواصل، والاتنين لازم يتقيّموا قبل اختيار أي غيار. نبضه ضعيف والإحساس غايب، فالجرح ده مش جرح بسيط - محتاج مسار القدم السكري وتخفيف الحمل وتقييم الأوعية اللي البروتوكول بيسميه. الجلد حواليها ناشف وفيه جلد متقرن، والجلد المتقرن هو اللي بيركز الضغط اللي عمل الخرم أصلًا.",
+      steps: [
+        {
+          en: "Examine both feet fully and record the wound properly: the size, the depth, the base, the edges, the callus, the pulses, the sensation and the skin, on each foot separately.",
+          ar: "افحص الرجلين كاملين وسجّل الجرح صح: الحجم والعمق والقاعدة والحواف والجلد المتقرن والنبض والإحساس والجلد، في كل رجل لوحدها."
+        },
+        {
+          en: "Report the wound and the absent sensation to the doctor the same day and ask for the diabetic foot pathway and the vascular assessment the protocol names.",
+          ar: "بلّغ الطبيب بالجرح وغياب الإحساس نفس اليوم واطلب مسار القدم السكري وتقييم الأوعية اللي البروتوكول بيسميه."
+        },
+        {
+          en: "Offload the foot as the protocol says - the device or the footwear it names - and explain why he must not walk on it, because pressure is what keeps the hole open.",
+          ar: "خفف الحمل عن القدم زي ما البروتوكول بيقول - الجهاز أو الحذية اللي بيسميها - واشرح ليه ما يمشيش عليها، لأن الضغط هو اللي بيخلي الخرم مفتوح."
+        },
+        {
+          en: "Do not soak the foot, do not use a harsh antiseptic or a tight bandage, and dress it with what the protocol names, because soaking softens the skin and adds infection.",
+          ar: "ما تنقعش الرجل، وما تستخدمش مطهر قوي ولا رباط ضاغط، واعمل الغيار باللي البروتوكول بيسميه، لأن النقع بيرخي الجلد وبيضيف عدوى."
+        },
+        {
+          en: "Check for infection with the signs that work in a foot that cannot feel pain: redness spreading, warmth, swelling, pus, a bad smell, or a wound that suddenly gets bigger.",
+          ar: "اتشيك على العدوى بالعلامات اللي بتشتغل في قدم مش حاسة بالألم: احمرار بينتشر، أو سخونية، أو تورم، أو صديد، أو ريحة وحشة، أو جرح بيكبر فجأة."
+        },
+        {
+          en: "Report the HbA1c and the readings and ask for the diabetes plan to be reviewed, because a wound does not heal in a body running at 9.6 per cent.",
+          ar: "بلّغ بالهيموجلوبين السكري والقراءات واطلب مراجعة خطة السكري، لأن الجرح مش بيلتئم في جسم شغال على 9.6 في المية."
+        },
+        {
+          en: "Teach him the daily routine: look at both feet every day, including the bottom with a mirror or help, check inside the shoes before putting them on, never walk barefoot, and test the bath water with the hand.",
+          ar: "علّمه الروتين اليومي: يبص على رجليه كل يوم، بما فيهم البطن بالمراية أو بمساعدة، ويشيك جوه الجزمة قبل ما يلبسها، وما يمشيش حافي أبدًا، ويجرب مية الحمام بإيده."
+        },
+        {
+          en: "Book the follow-up and the foot clinic, and write down the warning signs that mean come back before the appointment.",
+          ar: "احجز المتابعة وعيادة القدم، واكتب علامات الخطر اللي معناها يرجع قبل الموعد."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Soaking the foot in hot water with salt to clean it.",
+          ar: "تنقع الرجل في مية سخنة وملح عشان تتنضف."
+        },
+        {
+          en: "Telling him it does not hurt so it cannot be serious.",
+          ar: "تقول له مش بيوجع يعني مش خطير."
+        },
+        {
+          en: "Letting him walk out in the same sandals with the wound uncovered.",
+          ar: "تسيبه يمشي بنفس الشبشب والجرح مكشوف."
+        },
+        {
+          en: "Covering the wound with a tight bandage so it stays clean.",
+          ar: "تغطي الجرح برباط ضاغط عشان يفضل نضيف."
+        },
+        {
+          en: "Not checking the pulses and the sensation because the wound is small.",
+          ar: "ما تفحصش النبض والإحساس لأن الجرح صغير."
+        }
+      ],
+      escalate: [
+        {
+          en: "Spreading redness, warmth, swelling, pus, a bad smell, or a wound that gets bigger or deeper needs same-day review for infection, not a new dressing.",
+          ar: "احمرار بينتشر، أو سخونية، أو تورم، أو صديد، أو ريحة وحشة، أو جرح بيكبر أو بيعمق، محتاج مراجعة نفس اليوم للعدوى مش غيار جديد."
+        },
+        {
+          en: "Black or dead tissue, a cold pale foot, or sudden severe pain in a foot with weak pulses needs urgent vascular review.",
+          ar: "أنسجة سودة أو ميتة، أو قدم باردة شاحبة، أو ألم شديد مفاجئ في قدم بنبض ضعيف، محتاج مراجعة أوعية عاجلة."
+        },
+        {
+          en: "A fever with a red streak up the leg, or confusion, means the infection has spread and needs the emergency team.",
+          ar: "حرارة مع خط أحمر طالع في الرجل، أو تشوش، معناها العدوى انتشرت ومحتاجة فريق الطوارئ."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does the wound not hurt?",
+          qAr: "ليه الجرح مش بيوجع؟",
+          a: "Because the nerves in his feet have been damaged by years of high sugar, so the pain signal never reaches the brain. The absence of pain is not good news here - it is why the wound got this big before anyone noticed, and why he needs to look at his feet instead of waiting to feel them.",
+          aAr: "لأن الأعصاب في رجليه اتأذت من سنين سكر عالي، فإشارة الألم مش بتوصل للمخ. غياب الألم مش خبر حلو هنا - هو سبب إن الجرح كبر كده قبل ما حد يلاحظ، وهو سبب إنه يبص على رجليه بدل ما يستنى يحس بيهم."
+        },
+        {
+          q: "Why does the pressure matter more than the dressing?",
+          qAr: "ليه الضغط أهم من الغيار؟",
+          a: "Because a wound under pressure does not heal, whatever is put on it: every step he takes re-opens what the dressing is trying to close. Offloading is the treatment, and the dressing only keeps it clean.",
+          aAr: "لأن جرح تحت ضغط مش بيلتئم، أيًا كان اللي بيتحط عليه: كل خطوة بيعيد فتح اللي الغيار بيحاول يقفله. تخفيف الحمل هو العلاج، والغيار بينضفه بس."
+        },
+        {
+          q: "Why not soak it or use a strong antiseptic?",
+          qAr: "ليه ما ننقعوش ولا نستخدم مطهر قوي؟",
+          a: "Because soaking makes the skin soft and easier to break, and a strong antiseptic can damage the new tissue that is trying to grow. Cleaning and dressing per the protocol is enough, and the skin around it is protected with the product the protocol names.",
+          aAr: "لأن النقع بيرخي الجلد ويسهل تمزيقه، والمطهر القوي ممكن يأذي النسيج الجديد اللي بيحاول ينمو. التنضيف والغيار حسب البروتوكول كفاية، والجلد حوالي الجرح بيتحمى بالمنتج اللي البروتوكول بيسميه."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-041",
