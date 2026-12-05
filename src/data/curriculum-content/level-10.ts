@@ -103,7 +103,140 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "أبلغ عن النزف والإفراز والألم غير الطبيعي"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 28-year-old woman comes to the clinic with a painful swelling on one side of her vulva for four days. It hurts to sit and to walk, and it has been getting bigger. She is embarrassed and has not looked at it. She has no fever and no discharge.",
+      patientAr: "ست 28 سنة جاية العيادة بتورم مؤلم على جنب واحد من فرجها من أربع أيام. بيوجعها لما تقعد ولما تمشي، وبيكبر. محرجة ومبصتش عليه. مفيش حرارة ولا إفرازات.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "118/74 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "82/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.0 C"
+        },
+        {
+          label: "Pain score",
+          labelAr: "درجة الألم",
+          value: "6/10 on sitting"
+        },
+        {
+          label: "Swelling",
+          labelAr: "التورم",
+          value: "3 cm, one side, tender, warm"
+        },
+        {
+          label: "Discharge",
+          labelAr: "الإفرازات",
+          value: "none"
+        },
+        {
+          label: "Walking",
+          labelAr: "المشي",
+          value: "antalgic, avoids sitting"
+        }
+      ],
+      reasoningEn: "The swelling is in the position of a gland at the opening of the vagina whose duct can block and then fill and infect, and the examination is what separates that from the other causes of a vulvar lump, which is why she is examined with a chaperone and her consent rather than sent home with a cream. Warm sits baths and pain relief are the first measures the protocol names, and the decision about opening and draining it belongs to the doctor, not to squeezing it at home. The anatomy matters here for a practical reason: the area is sensitive, close to the urethra and the anus, and the skin is thin, so a wrong home treatment turns a blocked gland into a spreading infection.",
+      reasoningAr: "التورم في مكان غدة عند فتحة المهبل وقناتها ممكن تتسد وتمتلي وتلتهب، والفحص هو اللي بيفرقه عن باقي أسباب كتلة الفرج، وعشان كده بتتفحص بحضور شخص معاها وبموافقتها مش بترجع بكريم. حمامات المقعدة الدافية والتسكين أول تدابير البروتوكول بيسميها، وقرار فتحها وتصريفها للطبيب مش للعصر في البيت. التشريح مهم هنا لسبب عملي: المنطقة حساسة وقريبة من الإحليل والشرج والجلد رقيق، فعلاج بيت غلط بيحول غدة مسدودة لعدوى منتشرة.",
+      steps: [
+        {
+          en: "Ask about the onset, the growth, the pain, any discharge, fever, and whether she has had this before, and record the answers.",
+          ar: "اسأل عن البداية والنمو والألم وأي إفرازات أو حرارة وهل حصل قبل كده، وسجّل الأجوبة."
+        },
+        {
+          en: "Prepare for the examination properly: privacy, consent, a chaperone, and explain what will be looked at and why.",
+          ar: "جهّز الفحص صح: خصوصية وموافقة وشخص حاضر، واشرح هيتبص على ايه وليه."
+        },
+        {
+          en: "Report the size, the side, the warmth and the tenderness to the doctor, and record it, because the plan depends on whether it is a blocked gland or an abscess.",
+          ar: "بلّغ الطبيب بالحجم والجهة والسخونة والألم عند اللمس، وسجّله، لأن الخطة بتعتمد على إنها غدة مسدودة ولا خراج."
+        },
+        {
+          en: "Cover the warm sits baths as the protocol orders, with the temperature and the duration it sets, and the analgesia, and explain that squeezing it at home is what spreads it.",
+          ar: "غطِّ حمامات المقعدة الدافية زي ما البروتوكول بيطلب، بالحرارة والمدة اللي بيحددها، والتسكين، واشرح إن العصر في البيت هو اللي بينشرها."
+        },
+        {
+          en: "Teach the hygiene that matters: front to back, clean cotton underwear, no perfumed products on the area, and keeping it dry.",
+          ar: "علّمها النظافة اللي بتفرق: من قدام لورا، وملابس داخلية قطنية نضيفة، ومفيش منتجات معطرة على المنطقة، وخليها ناشفة."
+        },
+        {
+          en: "Explain what the doctor will do if it needs opening, and that she comes back if it grows, if the pain increases or if she develops a fever.",
+          ar: "اشرح هيعمل الطبيب ايه لو محتاجة فتح، وإنها ترجع لو كبر أو الوجع زاد أو جاتها حرارة."
+        },
+        {
+          en: "Ask about her last smear and her screening history and record it, because the visit is a chance to check what she is due for.",
+          ar: "اسأل عن آخر مسحة وتاريخ التحري وسجّله، لأن الزيارة فرصة تتأكد من اللي مستحق عليها."
+        },
+        {
+          en: "Record the plan, the follow-up and what she was taught, in words she can repeat.",
+          ar: "سجّل الخطة والمتابعة واللي اتعلمته، بكلام تقدر تكرره."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her to squeeze it at home to drain it.",
+          ar: "تقولها تعصره في البيت عشان ينزل."
+        },
+        {
+          en: "Examining her without a chaperone or an explanation.",
+          ar: "تفحصها بدون شخص حاضر أو شرح."
+        },
+        {
+          en: "Applying a strong antiseptic or a steroid cream to the area.",
+          ar: "تحط مطهر قوي أو كريم كورتيزون على المنطقة."
+        },
+        {
+          en: "Assuming it is a sexually transmitted infection and saying so.",
+          ar: "تفترض إنه عدوى جنسية وتقول كده."
+        },
+        {
+          en: "Sending her away without asking about screening.",
+          ar: "تصرفها بدون سؤال عن التحري."
+        }
+      ],
+      escalate: [
+        {
+          en: "A fever, spreading redness, a bad smell or feeling unwell needs same-day review, because the infection is spreading beyond the gland.",
+          ar: "حرارة، أو حمرا بتنتشر، أو ريحة وحشة، أو إحساس بتعب، محتاج مراجعة نفس اليوم، لأن العدوى بتنتشر خارج الغدة."
+        },
+        {
+          en: "Difficulty passing urine or severe pain that stops her sitting or walking needs urgent review.",
+          ar: "صعوبة في التبول أو وجع شديد يمنعها تقعد أو تمشي محتاج مراجعة عاجلة."
+        },
+        {
+          en: "A lump that stays hard, painless and does not change over weeks needs review, because not every vulvar lump is a blocked gland.",
+          ar: "كتلة بتفضل صلبة وغير مؤلمة ومش بتتغير على أسابيع محتاجة مراجعة، لأن مش كل كتلة في الفرج غدة مسدودة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is this a sexually transmitted infection?",
+          qAr: "ده عدوى جنسية؟",
+          a: "Usually not. A blocked gland at the opening of the vagina is caused by the duct blocking, not by an infection caught from a partner. The examination and, if needed, a test will say for sure, and nothing is assumed.",
+          aAr: "عادة لأ. الغدة المسدودة عند فتحة المهبل سببها انسداد القناة، مش عدوى جاية من شريك. الفحص، ولو محتاج تحليل، هيقول بالظبط، ومفيش حاجة بتفترض."
+        },
+        {
+          q: "Can I just leave it?",
+          qAr: "أقدر أسيبها؟",
+          a: "A small blocked gland can settle with the warm baths and pain relief, but one that is growing, hot and very painful needs to be looked at, because an abscess that is left can spread. That is why there is a review point.",
+          aAr: "غدة صغيرة مسدودة ممكن تهدى بحمامات المقعدة والتسكين، لكن اللي بتكبر وسخنة ومؤلمة جدًا محتاجة تتشاف، لأن الخراج اللي بيتساب ممكن ينتشر. عشان كده فيه نقطة مراجعة."
+        },
+        {
+          q: "Why does sitting hurt so much?",
+          qAr: "ليه القعدة بتوجع للدرجة دي؟",
+          a: "Because the gland sits where the body weight presses when you sit, and the skin there is thin and full of nerve endings. That is also why the area is treated gently and why squeezing it is so damaging.",
+          aAr: "لأن الغدة في مكان بيتضغط بوزن الجسم لما تقعد، والجلد هناك رقيق ومليان نهايات عصبية. وعشان كده المنطقة بتتعامل بلطف وعشان كده عصرها مؤذي جدًا."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-002",
@@ -203,7 +336,140 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "استخدم معرفة الدورة للخصوبة والمنع"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 26-year-old woman comes for advice because she and her husband have been trying for a baby for five months. Her cycles come every 32 days and last five days. She wants to know when she ovulates and whether her cycle is normal. She is healthy and takes folic acid.",
+      patientAr: "ست 26 سنة جاية تستشير لأنها وجوزها بيحاولوا يخلفوا من خمس شهور. دورتها كل 32 يوم وبتفضل خمس أيام. عايزة تعرف بتتبيض امتى وهل دورتها طبيعية. صحتها كويسة وبتاخد فوليك أسيد.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "112/70 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "74/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.6 C"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "62 kg"
+        },
+        {
+          label: "BMI",
+          labelAr: "مؤشر كتلة الجسم",
+          value: "23"
+        },
+        {
+          label: "Cycle length",
+          labelAr: "طول الدورة",
+          value: "32 days, regular"
+        },
+        {
+          label: "Bleeding",
+          labelAr: "النزيف",
+          value: "5 days, moderate"
+        }
+      ],
+      reasoningEn: "Her cycles are regular and within the range that counts as normal, and the practical answer to her question comes from the second half of the cycle being the fixed part: ovulation happens about fourteen days before the next period, so with a thirty-two day cycle it falls around day eighteen. That means the fertile days are the few days before it, not the middle of the cycle counted from day one, which is the mistake most people make. Five months of trying is within the normal range and does not need investigation yet at her age, but the advice about timing, frequency, folic acid, alcohol and smoking is what makes the next months count. If her cycles became irregular, very painful or she had bleeding between periods, the assessment would change.",
+      reasoningAr: "دورتها منتظمة وفي المدى الطبيعي، والجواب العملي لسؤالها بييجي من إن النص التاني من الدورة هو الجزء الثابت: التبويض بيحصل حوالي أربعتاشر يوم قبل الدورة الجاية، فبدورة 32 يوم بيقع حوالي اليوم 18. يعني الأيام الخصبة هي الكام يوم اللي قبله، مش نص الدورة محسوب من اليوم الأول، وده الغلط اللي معظم الناس بتعمله. خمس شهور محاولة في المدى الطبيعي ومش محتاجة فحوصات لسه في سنها، لكن النصيحة عن التوقيت والتكرار والفوليك أسيد والكحول والتدخين هي اللي بتخلي الشهور الجاية تفرق. لو دورتها بقت غير منتظمة أو مؤلمة جدًا أو حصل نزيف بين الدورات، التقييم هيتغير.",
+      steps: [
+        {
+          en: "Take the cycle history properly: the length of each of the last cycles, the duration and heaviness of the bleeding, and any pain or bleeding between periods, and record it.",
+          ar: "خد تاريخ الدورة صح: طول كل دورة من الأخيرة، ومدة النزيف وكميته، وأي وجع أو نزيف بين الدورات، وسجّله."
+        },
+        {
+          en: "Explain the timing in plain words: ovulation is about fourteen days before the next period, so with her cycles it is around day eighteen, and the fertile days are the few before it.",
+          ar: "اشرح التوقيت بكلام بسيط: التبويض حوالي 14 يوم قبل الدورة الجاية، فبدورتها بيقع حوالي اليوم 18، والأيام الخصبة هي الكام يوم اللي قبله."
+        },
+        {
+          en: "Advise on frequency rather than precision: intercourse every two to three days across the fertile days covers the window without turning it into a task.",
+          ar: "انصح بالتكرار مش بالدقة: جماع كل يومين لتلاتة خلال الأيام الخصبة بيغطي النافذة بدون ما يحولها لمهمة."
+        },
+        {
+          en: "Cover the lifestyle advice the protocol names: folic acid before conception, stopping smoking and alcohol, a healthy weight and the vaccines she is due.",
+          ar: "غطِّ نصيحة نمط الحياة اللي البروتوكول بيسميها: فوليك أسيد قبل الحمل، ووقف التدخين والكحول، ووزن صحي، والتطعيمات المستحقة عليها."
+        },
+        {
+          en: "Check what she knows about her own fertile signs, and offer the methods the protocol allows for tracking, without promising that any of them is exact.",
+          ar: "اتأكد من اللي تعرفه عن علامات الخصوبة عندها، واعرض الطرق اللي البروتوكول بيسمح بيها للمتابعة، بدون ما توعد إن أي واحدة منها مضبوطة."
+        },
+        {
+          en: "Explain when trying becomes a reason for assessment: the time the guideline names for her age, and the earlier review if her cycles change, if the pain becomes severe or if there is bleeding between periods.",
+          ar: "اشرح امتى المحاولة تبقى سبب للتقييم: المدة اللي الدليل بيسميها لسنها، والمراجعة الأبدر لو دورتها اتغيرت أو الوجع بقى شديد أو فيه نزيف بين الدورات."
+        },
+        {
+          en: "Record the advice given, the plan and the follow-up point, and give her the written information the clinic uses.",
+          ar: "سجّل النصيحة اللي اتدت والخطة ونقطة المتابعة، واديها المعلومات المكتوبة اللي العيادة بتستخدمها."
+        },
+        {
+          en: "Ask about her partner's health and smoking as part of the picture, and record it, because half of the answer is not hers alone.",
+          ar: "اسأل عن صحة شريكها وتدخينه كجزء من الصورة، وسجّله، لأن نص الجواب مش ليها لوحدها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her she ovulates on day fourteen whatever her cycle length.",
+          ar: "تقولها بتتبيض في اليوم 14 مهما كان طول دورتها."
+        },
+        {
+          en: "Sending her for a full fertility workup at five months at her age.",
+          ar: "تبعتها لفحوصات خصوبة كاملة بعد خمس شهور في سنها."
+        },
+        {
+          en: "Telling her to have intercourse only on the predicted ovulation day.",
+          ar: "تقولها تجامع بس في يوم التبويض المتوقع."
+        },
+        {
+          en: "Saying her 32-day cycle is abnormal.",
+          ar: "تقولها دورتها 32 يوم غير طبيعية."
+        },
+        {
+          en: "Not mentioning folic acid because she is already taking it.",
+          ar: "ما تذكرش الفوليك أسيد لأنها بتاخده أصلًا."
+        }
+      ],
+      escalate: [
+        {
+          en: "Bleeding between periods, bleeding after intercourse or very heavy periods need assessment, because they change the picture.",
+          ar: "نزيف بين الدورات، أو نزيف بعد الجماع، أو دورات غزيرة جدًا محتاجة تقييم، لأنها بتغير الصورة."
+        },
+        {
+          en: "Severe pelvic pain, fever or a foul discharge needs same-day review.",
+          ar: "وجع شديد في الحوض، أو حرارة، أو إفرازات بريحة، محتاج مراجعة نفس اليوم."
+        },
+        {
+          en: "A positive pregnancy test with pain or bleeding needs urgent review, because it may not be a normal pregnancy.",
+          ar: "تحليل حمل إيجابي مع وجع أو نزيف محتاج مراجعة عاجلة، لأن الحمل ممكن ما يكونش طبيعي."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "When exactly do I ovulate?",
+          qAr: "بتبيض امتى بالظبط؟",
+          a: "Ovulation is about fourteen days before the next period, not fourteen days after the last one. With your thirty-two day cycles that is around day eighteen, and the fertile days are the two to three days before it and the day itself.",
+          aAr: "التبويض حوالي 14 يوم قبل الدورة الجاية، مش 14 يوم بعد اللي فاتت. بدورتك 32 يوم ده حوالي اليوم 18، والأيام الخصبة هي اليومين تلاتة اللي قبله واليوم نفسه."
+        },
+        {
+          q: "Is my cycle normal?",
+          qAr: "دورتي طبيعية؟",
+          a: "Yes. A regular cycle between about twenty-one and thirty-five days with a few days of bleeding is normal, and yours fits. What matters more is whether it stays regular.",
+          aAr: "أيوه. الدورة المنتظمة بين حوالي 21 و35 يوم بنزيف كام يوم طبيعية، ودورتك في المدى ده. الأهم هل هتفضل منتظمة."
+        },
+        {
+          q: "Should we be worried after five months?",
+          qAr: "نقلق بعد خمس شهور؟",
+          a: "Not at this stage. Most couples conceive within the first year, and the assessment is offered after the time the guideline sets for your age, or earlier if something changes like irregular cycles or pain. The advice now is about timing and health, not tests.",
+          aAr: "مش في المرحلة دي. معظم الأزواج بيحملوا في أول سنة، والتقييم بيتعرض بعد المدة اللي الدليل بيحددها لسنك، أو أبدر لو حاجة اتغيرت زي عدم انتظام الدورة أو الوجع. النصيحة دلوقتي عن التوقيت والصحة مش تحاليل."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-003",
@@ -303,7 +569,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "أحل لمراجعة غدية أو نسائية"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 19-year-old student comes to the clinic with period pain that makes her miss lectures every month. The pain starts on the first day, lasts two days, and spreads to her lower back and thighs. She has tried paracetamol from the pharmacy. Her periods are regular and she has no pain at other times.",
+      patientAr: "طالبة 19 سنة جاية العيادة بوجع دورة بيخليها تغيب عن المحاضرات كل شهر. الوجع بيبدأ أول يوم ويفضل يومين وبينتشر لضهرها ورجليها. جربت باراسيتامول من الصيدلية. دورتها منتظمة ومفيش وجع في أوقات تانية.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "108/68 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "78/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "Pain score",
+          labelAr: "درجة الألم",
+          value: "8/10 on day one"
+        },
+        {
+          label: "Cycle length",
+          labelAr: "طول الدورة",
+          value: "28 days, regular"
+        },
+        {
+          label: "Bleeding",
+          labelAr: "النزيف",
+          value: "5 days"
+        },
+        {
+          label: "Abdomen",
+          labelAr: "البطن",
+          value: "soft, not tender"
+        },
+        {
+          label: "Days missed",
+          labelAr: "أيام الغياب",
+          value: "2 university days each month"
+        }
+      ],
+      reasoningEn: "Pain that comes with the period, starts on the first day, settles within two days and does not happen at other times, in a young woman with regular cycles and a soft abdomen, is the common pattern that comes from the contractions of the uterus rather than from a disease. The treatment that works is not paracetamol alone: the anti-inflammatory medicines the protocol names work better for this pain and they work best when they are started at the first sign of bleeding or a day before, not after the pain has built. Heat, exercise and the option of hormonal treatment are part of the plan. What makes it worth examining and asking is the other pattern: pain that is getting worse year on year, pain during intercourse, pain outside the period, or bleeding that has changed, which needs a different assessment.",
+      reasoningAr: "وجع بييجي مع الدورة، يبدأ أول يوم، يهدى في يومين، ومش بيحصل في أوقات تانية، في بنت صغيرة بدورة منتظمة وبطن طرية = النمط الشائع اللي سببه انقباضات الرحم مش مرض. العلاج اللي بيشتغل مش باراسيتامول لوحده: مضادات الالتهاب اللي البروتوكول بيسميها أحسن لهذا الوجع وبتشتغل أحسن لما تبدأ مع أول علامة نزيف أو قبله بيوم، مش بعد ما الوجع يتكوّن. الحرارة والحركة وخيار العلاج الهرموني جزء من الخطة. اللي بيخلي الفحص والسؤال مهمين هو النمط التاني: وجع بيوحّش سنة ورا سنة، أو وجع أثناء الجماع، أو وجع بره الدورة، أو نزيف اتغير، وده محتاج تقييم مختلف.",
+      steps: [
+        {
+          en: "Take the pain history properly: when it starts, how long it lasts, where it spreads, what makes it better, and how much it costs her in days and study, and record it.",
+          ar: "خد تاريخ الوجع صح: بيبدأ امتى، بيفضل قد ايه، بينتشر فين، إيه اللي بيحسنه، وبيكلفها قد ايه بالأيام والدراسة، وسجّله."
+        },
+        {
+          en: "Ask the questions that point to another cause, as the protocol lists them: pain outside the period, pain during intercourse, worsening year on year, and a change in bleeding.",
+          ar: "اسأل الأسئلة اللي بتشير لسبب تاني زي ما البروتوكول بيسردها: وجع بره الدورة، ووجع أثناء الجماع، وزيادة سنة ورا سنة، وتغير في النزيف."
+        },
+        {
+          en: "Report the findings and ask for the treatment plan the protocol names, including the anti-inflammatory medicine and the starting time.",
+          ar: "بلّغ بالنتائج واطلب خطة العلاج اللي البروتوكول بيسميها، بما فيها مضاد الالتهاب ووقت البدء."
+        },
+        {
+          en: "Explain the timing clearly: starting the medicine at the first sign of bleeding or a day before works far better than waiting for the pain, and it is taken for the first days as ordered.",
+          ar: "اشرح التوقيت بوضوح: بدء الدوا مع أول علامة نزيف أو قبله بيوم بيشتغل أحسن بكتير من الاستنى للوجع، وبيتاخد أول الأيام زي ما مطلوب."
+        },
+        {
+          en: "Cover the non-drug measures the protocol allows: heat on the lower abdomen, gentle exercise, and sleep, and record that they were taught.",
+          ar: "غطِّ التدابير غير الدوائية اللي البروتوكول بيسمح بيها: حرارة على أسفل البطن، وحركة خفيفة، ونوم، وسجّل إنها اتعلمت."
+        },
+        {
+          en: "Mention the hormonal option the doctor may offer, what it does to the bleeding and the pain, and that the choice is hers.",
+          ar: "اذكر الخيار الهرموني اللي ممكن الطبيب يعرضه، بيعمل ايه في النزيف والوجع، وإن الاختيار ليها."
+        },
+        {
+          en: "Give the safety net and the review point: come back if it does not improve in the time the protocol sets, if the pain changes pattern, or if the bleeding changes.",
+          ar: "ادي شبكة الأمان ونقطة المراجعة: ترجع لو ما تحسنش في المدة اللي البروتوكول بيحددها، أو الوجع غير نمطه، أو النزيف اتغير."
+        },
+        {
+          en: "Record what she was taught and how much time she is missing, because the impact is part of the assessment and the follow-up.",
+          ar: "سجّل اللي اتعلمته وقد ايه وقت بتغيبه، لأن التأثير جزء من التقييم والمتابعة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her period pain is normal and she must live with it.",
+          ar: "تقولها وجع الدورة طبيعي ولازم تتعايش معاه."
+        },
+        {
+          en: "Giving paracetamol alone and no anti-inflammatory.",
+          ar: "تدي باراسيتامول لوحده بدون مضاد التهاب."
+        },
+        {
+          en: "Telling her to start the medicine only when the pain is severe.",
+          ar: "تقولها تبدأ الدوا لما الوجع يبقى شديد بس."
+        },
+        {
+          en: "Prescribing a strong opioid for monthly period pain.",
+          ar: "توصف أفيون قوي لوجع دورة شهري."
+        },
+        {
+          en: "Not asking about pain during intercourse because she is young.",
+          ar: "ما تسألش عن وجع أثناء الجماع لأنها صغيرة."
+        }
+      ],
+      escalate: [
+        {
+          en: "Pain that gets worse every month, pain during intercourse or pain outside the period needs assessment, because it points to another cause.",
+          ar: "وجع بيوحّش كل شهر، أو وجع أثناء الجماع، أو وجع بره الدورة، محتاج تقييم، لأنه بيشير لسبب تاني."
+        },
+        {
+          en: "Sudden severe one-sided pelvic pain with fainting or vomiting needs emergency review.",
+          ar: "وجع مفاجئ شديد في جنب الحوض مع إغماء أو ترجيع محتاج مراجعة طوارئ."
+        },
+        {
+          en: "Very heavy bleeding that soaks protection in an hour, or bleeding between periods, needs same-day review.",
+          ar: "نزيف غزير جدًا بيشبع الفوطة في ساعة، أو نزيف بين الدورات، محتاج مراجعة نفس اليوم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is this pain normal?",
+          qAr: "الوجع ده طبيعي؟",
+          a: "It is common, but it is not something you have to accept. Period pain that comes from the uterus contracting can be treated well, and missing two days of university every month is a reason to treat it properly rather than to put up with it.",
+          aAr: "شائع، لكنه مش حاجة لازم تقبليها. وجع الدورة اللي سببه انقباض الرحم بيتعالج كويس، وتغييب يومين جامعة كل شهر سبب إنه يتعالج صح مش إنك تتحملي."
+        },
+        {
+          q: "Why does the anti-inflammatory work better than paracetamol?",
+          qAr: "ليه مضاد الالتهاب بيشتغل أحسن من الباراسيتامول؟",
+          a: "Because the pain comes from substances the body releases in the uterus when it contracts, and the anti-inflammatory medicines block those substances while paracetamol does not. Starting it early, before the pain builds, is what makes the difference.",
+          aAr: "لأن الوجع سببه مواد بيطلقها الجسم في الرحم وقت الانقباض، ومضادات الالتهاب بتمنع المواد دي والباراسيتامول لأ. بدؤه بدري قبل ما الوجع يتكوّن هو اللي بيفرق."
+        },
+        {
+          q: "Will the pill help?",
+          qAr: "الحبوب هتساعد؟",
+          a: "It can. Hormonal treatment reduces the bleeding and the contractions, and it is one of the options the doctor can offer. It is your choice, and it is worth discussing the benefits and the side effects before starting.",
+          aAr: "ممكن. العلاج الهرموني بيقلل النزيف والانقباضات، وهو واحد من الخيارات اللي الطبيب يعرضها. الاختيار ليك، ويستاهل تناقشي الفوايد والأعراض الجانبية قبل البدء."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-004",
@@ -403,7 +807,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "فحص طويل الأمد ودعم نفسي"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 27-year-old woman comes to the clinic because her periods come every two or three months and she has gained weight. She has hair on her chin and upper lip that she plucks, and her skin is oily with spots. She has been trying to conceive for a year. Her mother has diabetes.",
+      patientAr: "ست 27 سنة جاية العيادة لأن دورتها بتيجي كل شهرين أو تلاتة وزاد وزنها. عندها شعر في دقنها وفوق شفايفها بتشيله بالنتف، وجلدها دهني فيه حبوب. بتحاول تحمل من سنة. أمها عندها سكر.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "124/78 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "80/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "84 kg"
+        },
+        {
+          label: "BMI",
+          labelAr: "مؤشر كتلة الجسم",
+          value: "31"
+        },
+        {
+          label: "Waist",
+          labelAr: "محيط الوسط",
+          value: "94 cm"
+        },
+        {
+          label: "Cycles in last year",
+          labelAr: "الدورات في آخر سنة",
+          value: "5"
+        },
+        {
+          label: "Acne and hair",
+          labelAr: "الحبوب والشعر",
+          value: "oily skin, facial hair"
+        }
+      ],
+      reasoningEn: "Few periods a year, signs of too much male-type hormone in the skin and hair, and weight gain around the waist together point to the common hormone condition the guideline diagnoses on two of three findings, with the other causes excluded by the tests. The reason it is taken seriously is not the appearance: cycles this infrequent mean she is not releasing an egg regularly, which explains the year of trying, and the lining of the uterus is left unshed for months, which is a risk in itself. Her mother's diabetes matters because the same condition brings a real risk of diabetes, and the glucose test is part of the assessment rather than an extra. Weight is discussed as a treatment and not a judgement, because losing a modest amount often brings the cycles back.",
+      reasoningAr: "قلة الدورات في السنة، وعلامات زيادة الهرمون الذكري في الجلد والشعر، وزيادة الوزن حوالين الوسط مع بعض بيشيروا للحالة الهرمونية الشائعة اللي الدليل بيشخصها باتنين من تلاتة، مع استبعاد الأسباب التانية بالتحاليل. السبب إنها بتتعامل بجدية مش الشكل: دورات بالندرة دي معناها إنها مش بتخرج بويضة بانتظام، وده بيفسر سنة المحاولة، وبطانة الرحم بتفضل بدون نزول لشهور، وده خطر لوحده. سكر أمها مهم لأن نفس الحالة بتيجي مع خطر سكر حقيقي، وتحليل السكر جزء من التقييم مش زيادة. الوزن بيتناقش كعلاج مش كحكم، لأن نزول كمية معقولة بيرجع الدورات كتير.",
+      steps: [
+        {
+          en: "Take the history properly: the cycle lengths over the last year, the hair and the acne and when they started, the weight change, and the year of trying, and record it.",
+          ar: "خد التاريخ صح: أطوال الدورات في آخر سنة، والشعر والحبوب وبدأوا امتى، وتغير الوزن، وسنة المحاولة، وسجّله."
+        },
+        {
+          en: "Measure and record the weight, the height, the BMI and the waist, and the blood pressure, because the measurements drive the plan.",
+          ar: "قيس وسجّل الوزن والطول ومؤشر كتلة الجسم والوسط، والضغط، لأن القياسات هي اللي بتقود الخطة."
+        },
+        {
+          en: "Report the picture to the doctor and ask for the tests the guideline names, including the hormone tests and the glucose test, and record what was requested.",
+          ar: "بلّغ الطبيب بالصورة واطلب التحاليل اللي الدليل بيسميها، بما فيها تحاليل الهرمونات وتحليل السكر، وسجّل اللي اتطلب."
+        },
+        {
+          en: "Cover the glucose test properly: what it involves, when it is done and why it matters at her weight and with her family history.",
+          ar: "غطِّ تحليل السكر صح: بيتضمن ايه، وبيتعمل امتى، وليه مهم بوزنها وتاريخ أهلها."
+        },
+        {
+          en: "Discuss weight as a treatment aim in plain words, with the amount that usually helps and the realistic way to get there, and record what was agreed.",
+          ar: "ناقش الوزن كهدف علاجي بكلام بسيط، بالكمية اللي عادة بتساعد والطريقة الواقعية للوصول، وسجّل اللي اتفق عليه."
+        },
+        {
+          en: "Cover the medicines the doctor orders, what each is for and its side effects, including the one that brings the cycles back and the one that helps ovulation if it is prescribed.",
+          ar: "غطِّ الأدوية اللي الطبيب بيطلبها، كل واحد ليه وأعراضه الجانبية، بما فيه اللي بيرجع الدورات واللي بيساعد التبويض لو اتوصف."
+        },
+        {
+          en: "Explain the need to shed the lining: why months without a period is not safe and what the protocol names for it, so she does not treat the missing period as a convenience.",
+          ar: "اشرح لزوم نزول البطانة: ليه شهور بدون دورة مش آمنة واللي البروتوكول بيسميه ليها، عشان ما تتعاملش مع غياب الدورة كراحة."
+        },
+        {
+          en: "Ask about her mood and her body image and record it, and set the follow-up with the weight, the cycles and the repeat tests the protocol names.",
+          ar: "اسأل عن مزاجها ونظرتها لجسمها وسجّل، وحدد المتابعة بالوزن والدورات والتحاليل المتكررة اللي البروتوكول بيسميها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her to lose weight and sending her away.",
+          ar: "تقولها تخس وزن وتصرفها."
+        },
+        {
+          en: "Treating the acne and the hair and not asking about the cycles.",
+          ar: "تعالج الحبوب والشعر وما تسألش عن الدورات."
+        },
+        {
+          en: "Skipping the glucose test because she is young.",
+          ar: "تفوّت تحليل السكر لأنها صغيرة."
+        },
+        {
+          en: "Telling her the missing periods are harmless.",
+          ar: "تقولها غياب الدورات مش مؤذي."
+        },
+        {
+          en: "Promising she will conceive once she loses weight.",
+          ar: "توعدها إنها هتحمل بمجرد ما تخس."
+        }
+      ],
+      escalate: [
+        {
+          en: "A positive pregnancy test needs review of every medicine she is on, because some of them cannot continue in pregnancy.",
+          ar: "تحليل حمل إيجابي محتاج مراجعة كل دوا بتاخده، لأن بعضها ما ينفعش يكمل في الحمل."
+        },
+        {
+          en: "Very heavy or prolonged bleeding after months without a period needs same-day review.",
+          ar: "نزيف غزير جدًا أو طويل بعد شهور بدون دورة محتاج مراجعة نفس اليوم."
+        },
+        {
+          en: "Rapid weight gain, a new snoring problem with daytime sleepiness, or very high blood pressure needs review, because they change the plan.",
+          ar: "زيادة وزن سريعة، أو شخير جديد مع نعاس في النهار، أو ضغط عالي جدًا، محتاج مراجعة، لأنهم بيغيروا الخطة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is this why I am not getting pregnant?",
+          qAr: "ده سبب إني مش بحمل؟",
+          a: "It is very likely part of it. When the cycles are this far apart the egg is not released regularly, so the chances each month are low. The good news is that this is one of the treatable causes, and the plan starts with the tests and the weight.",
+          aAr: "على الأغلب جزء منه. لما الدورات بتبعد بالشكل ده البويضة مش بتخرج بانتظام، فالفرص كل شهر قليلة. الخبر الكويس إن ده واحد من الأسباب القابلة للعلاج، والخطة بتبدأ بالتحاليل والوزن."
+        },
+        {
+          q: "Do I have to lose weight?",
+          qAr: "لازم أخس؟",
+          a: "Losing a modest amount, even a few kilos, often brings the cycles back and improves the response to treatment, which is why it is offered as treatment and not as a comment on how you look. It is your decision how to get there, and the plan can include help with it.",
+          aAr: "نزول كمية معقولة، حتى كام كيلو، بيرجع الدورات كتير وبيحسن الاستجابة للعلاج، وعشان كده بيتعرض كعلاج مش كتعليق على شكلك. القرار ليك في طريقة الوصول، والخطة ممكن تشمل مساعدة في ده."
+        },
+        {
+          q: "Why does the missing period matter if I don't want a baby right now?",
+          qAr: "ليه غياب الدورة مهم وأنا مش عايزة حمل دلوقتي؟",
+          a: "Because the lining of the uterus builds up and is not shed for months, and over time that raises the risk of abnormal changes in the lining. That is why the plan includes something to shed it, whether or not you are trying for a baby.",
+          aAr: "لأن بطانة الرحم بتتراكم ومش بتنزل لشهور، ومع الوقت ده بيرفع خطر تغيرات غير طبيعية في البطانة. عشان كده الخطة بتشمل حاجة تنزلها، سواء بتحاولي تحملي أو لأ."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-005",
