@@ -21,6 +21,8 @@ import {
   recommendLessonForSet,
 } from '../agents/adaptiveQuiz';
 import { questionIndexFrom } from '../engine/appIndex';
+import { competenciesForSet } from '../engine/competency';
+import { recordEvidence } from '../state/evidence';
 
 type QuizRunnerScreenProps = {
   navigation?: NativeStackScreenProps<RootStackParamList, 'QuizRunner'>['navigation'];
@@ -141,6 +143,20 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
           dateISO: new Date().toISOString(),
           wrongQuestionIds: missed.map((q) => q.id),
         });
+        // A finished quiz is demonstrated performance, so it is evidence: the
+        // competency engine and the instructor sync both read from that store.
+        // Only a completed attempt counts, and the score is the real percentage
+        // of this run, not a mark for opening the set.
+        const pct = Math.round((score / total) * 100);
+        void recordEvidence(
+          competenciesForSet(setId).map((competencyId) => ({
+            competencyId,
+            source: 'question' as const,
+            sourceId: setId,
+            score: pct,
+            note: `quiz set, ${score}/${total} correct`,
+          })),
+        );
       }
       setFinished(true);
     } else {
