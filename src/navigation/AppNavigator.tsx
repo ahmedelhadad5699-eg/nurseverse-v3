@@ -67,6 +67,8 @@ import WardV2Screen from '../screens/WardV2Screen';
 import CurriculumScreen from '../screens/CurriculumScreen';
 import PassportScreen from '../screens/PassportScreen';
 import AuthoringScreen from '../screens/AuthoringScreen';
+import PublicCertificateScreen from '../screens/PublicCertificateScreen';
+import { parseVerifyHash } from '../engine/certificate';
 
 // react-native-screens safe defaults (native-stack enables screens
 // itself, but calling this explicitly is harmless on all platforms).
@@ -185,6 +187,8 @@ function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): Re
       return PassportScreen;
     case 'Authoring':
       return AuthoringScreen;
+    case 'PublicCertificate':
+      return PublicCertificateScreen;
     default:
       return HomeScreen;
   }
@@ -241,7 +245,17 @@ export interface AppNavigatorProps {
   initialRouteName?: 'Main' | 'Welcome';
 }
 
+/**
+ * A verification link (`#/verify/NV-XXXX-XXXX`) has to open the certificate
+ * without an account, so the hash decides the first screen when it is present.
+ */
+function verifyIdFromLocation(): string | null {
+  if (typeof window === 'undefined' || !window.location) return null;
+  return parseVerifyHash(window.location.hash ?? '');
+}
+
 export default function AppNavigator({ initialRouteName = 'Main' }: AppNavigatorProps) {
+  const verifyId = verifyIdFromLocation();
   return (
     <NavigationContainer
       theme={{
@@ -258,7 +272,7 @@ export default function AppNavigator({ initialRouteName = 'Main' }: AppNavigator
       }}
     >
       <Stack.Navigator
-        initialRouteName={initialRouteName}
+        initialRouteName={(verifyId ? 'PublicCertificate' : initialRouteName) as 'Main' | 'Welcome'}
         screenOptions={{
           headerStyle: { backgroundColor: COLORS.background },
           headerTitleStyle: { color: COLORS.text },
@@ -338,6 +352,12 @@ export default function AppNavigator({ initialRouteName = 'Main' }: AppNavigator
         <Stack.Screen
           name="Authoring"
           component={resolveScreen('Authoring')}
+          options={{ headerShown: false }}
+        />
+        <Stack.Screen
+          name="PublicCertificate"
+          component={resolveScreen('PublicCertificate')}
+          initialParams={verifyId ? { publicId: verifyId } : undefined}
           options={{ headerShown: false }}
         />
         <Stack.Screen
