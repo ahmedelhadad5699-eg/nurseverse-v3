@@ -179,8 +179,9 @@ function applyEffects(run: WardRun, effects: WardEffect[]): WardRun {
       }
       if (effect.risk) bed.risks.push(effect.risk);
       if (effect.state) bed.state = effect.state;
-      if (effect.note) log.push({ atMin: run.clockMin, kind: 'care', patientId: id, text: effect.note });
     }
+    // A note describes one thing that happened, not one thing per bed: log it once.
+    if (effect.note) log.push({ atMin: run.clockMin, kind: 'care', patientId: effect.patientId, text: effect.note });
   }
   return { ...run, beds, log };
 }

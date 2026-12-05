@@ -54,6 +54,7 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
     { id: 'virtual-patient', title: 'Virtual patient', sub: 'Work a live case: the patient changes as you act', onPress: () => navigation?.navigate('VirtualPatient') },
     { id: 'hospital', title: 'Virtual hospital', sub: 'Four beds, one shift, competing priorities', onPress: () => navigation?.navigate('Hospital') },
     { id: 'analytics', title: 'Competency intelligence', sub: 'Mastery, why it changed, and what to do next', onPress: () => navigation?.navigate('Analytics') },
+    { id: 'curriculum', title: 'Adaptive curriculum', sub: 'What you are competent in, why, and the next step that moves it', onPress: () => navigation?.navigate('Curriculum') },
     { id: 'authoring', title: 'Case authoring', sub: 'Generate a case from a template, step through it, and see what validation catches', onPress: () => navigation?.navigate('GeneratedCase', { preview: true }) },
     { id: 'coach', title: 'Clinical coach', sub: 'Recurring errors, why they happen, and the plan that fixes them', onPress: () => navigation?.navigate('ClinicalCoach') },
     { id: 'instructor', title: 'Instructor', sub: 'Your cohort, assignments, and each student\'s record', onPress: () => navigation?.navigate('Instructor') },

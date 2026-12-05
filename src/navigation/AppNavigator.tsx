@@ -64,6 +64,7 @@ import InstructorScreen from '../screens/InstructorScreen';
 import ClinicalCoachScreen from '../screens/ClinicalCoachScreen';
 import GeneratedCaseScreen from '../screens/GeneratedCaseScreen';
 import WardV2Screen from '../screens/WardV2Screen';
+import CurriculumScreen from '../screens/CurriculumScreen';
 
 // react-native-screens safe defaults (native-stack enables screens
 // itself, but calling this explicitly is harmless on all platforms).
@@ -176,6 +177,8 @@ function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): Re
       return GeneratedCaseScreen;
     case 'WardV2':
       return WardV2Screen;
+    case 'Curriculum':
+      return CurriculumScreen;
     default:
       return HomeScreen;
   }
@@ -314,6 +317,11 @@ export default function AppNavigator({ initialRouteName = 'Main' }: AppNavigator
         <Stack.Screen
           name="WardV2"
           component={resolveScreen('WardV2')}
+          options={{ headerShown: false }}
+        />
+        <Stack.Screen
+          name="Curriculum"
+          component={resolveScreen('Curriculum')}
           options={{ headerShown: false }}
         />
         <Stack.Screen

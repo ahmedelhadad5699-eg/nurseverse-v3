@@ -63,6 +63,8 @@ export type RootStackParamList = {
   Tutor: { agentId?: string } | undefined;
   /** Virtual patient: interactive case with a live patient state and debrief. */
   VirtualPatient: { scenarioId?: string } | undefined;
+  /** Phase 7E: adaptive curriculum — mastery, why, and what to do next. */
+  Curriculum: undefined;
   /** Phase 7D: the dynamic five-bed ward. */
   WardV2: undefined;
   /** Phase 7C: a generated case, played or previewed for authoring. */

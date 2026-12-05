@@ -59,6 +59,13 @@ describe('ward v2 — the clock and the queue', () => {
     expect(run.log.some((item) => item.kind === 'delegation')).toBe(true);
   });
 
+  it('logs a ward-wide note once, not once per bed', () => {
+    const run = handle(startWard(WARD_V2), WARD_V2, 'handover', 'listen');
+    const notes = run.log.filter((entry) => entry.text === 'Handover taken; allergies checked.');
+    expect(notes).toHaveLength(1);
+    expect(run.handled).toEqual(['handover']);
+  });
+
   it('marks a bed documented and charges two minutes', () => {
     const run = documentBed(tick(startWard(WARD_V2), WARD_V2, 5), WARD_V2, 'bed-3');
     expect(run.beds['bed-3'].documented).toBe(true);
