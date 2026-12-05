@@ -1,0 +1,207 @@
+/**
+ * Competency intelligence (Phase 6, H).
+ *
+ * Activity tracking is not analytics. This screen answers three questions with
+ * evidence only: what can I do, why is each score what it is, and what do I do
+ * next. Every recommendation comes from the knowledge graph, so each step opens
+ * real content.
+ */
+
+import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import type { NativeStackScreenProps } from '@react-navigation/native-stack';
+import { Ionicons } from '@expo/vector-icons';
+import type { RootStackParamList } from '../navigation/types';
+import ScreenShell from '../components/ScreenShell';
+import { CTA, Glass, Ring } from '../ui/kit2';
+import { COLORS, FONT_SIZE, RADIUS, SPACING } from '../theme';
+import {
+  allStates,
+  overallMastery,
+  recentEvidence,
+  unprovenCompetencies,
+  weakCompetencies,
+  SOURCE_LABELS,
+} from '../engine/evidence';
+import type { EvidenceRecord } from '../engine/evidence';
+import { loadEvidence } from '../state/evidence';
+import { recommendFor } from '../data/graph';
+import { SKILLS } from '../data/skills';
+import { SCENARIOS } from '../data/scenarios';
+import { governanceBadge, pendingReview } from '../data/governance';
+
+type Props = { navigation?: NativeStackScreenProps<RootStackParamList, 'Analytics'>['navigation'] };
+
+const TREND_ICON: Record<string, string> = { up: 'trending-up', down: 'trending-down', flat: 'remove', new: 'sparkles' };
+const CONFIDENCE_LABEL: Record<string, string> = {
+  none: 'no evidence',
+  low: 'low confidence',
+  medium: 'medium confidence',
+  high: 'high confidence',
+};
+
+export default function AnalyticsScreen({ navigation }: Props) {
+  const [records, setRecords] = useState<EvidenceRecord[]>([]);
+  const [loading, setLoading] = useState(true);
+
+  const refresh = useCallback(async () => {
+    setLoading(true);
+    setRecords(await loadEvidence());
+    setLoading(false);
+  }, []);
+
+  useEffect(() => {
+    void refresh();
+  }, [refresh]);
+
+  const states = useMemo(() => allStates(records), [records]);
+  const overall = overallMastery(states);
+  const weak = useMemo(() => weakCompetencies(states), [states]);
+  const unproven = useMemo(() => unprovenCompetencies(states), [states]);
+  const recommendations = useMemo(
+    () => recommendFor(weak.map((state) => ({ id: state.id, mastery: state.mastery, title: state.title, reasons: state.reasons }))),
+    [weak],
+  );
+  const recent = useMemo(() => recentEvidence(records, 8), [records]);
+  const queue = useMemo(() => pendingReview([...SKILLS, ...SCENARIOS]), []);
+
+  const openStep = (step: { kind: string; id?: string }) => {
+    if (!step.id) return;
+    if (step.kind === 'lesson') navigation?.navigate('LessonDetail', { lessonId: step.id });
+    else if (step.kind === 'practice' || step.kind === 'reassess') navigation?.navigate('QuizRunner', { setId: step.id });
+    else if (step.kind === 'skill') navigation?.navigate('SkillsLab', { skillId: step.id });
+    else if (step.kind === 'simulation') navigation?.navigate('VirtualPatient', { scenarioId: step.id });
+  };
+
+  return (
+    <ScreenShell title="Competency intelligence" showBack onBack={() => navigation?.goBack()}>
+      <ScrollView contentContainerStyle={styles.scroll} showsVerticalScrollIndicator={false}>
+        <Glass glow style={styles.card}>
+          <View style={styles.rowBetween}>
+            <Ring pct={overall} size={92} label="mastery" />
+            <View style={{ flex: 1, marginLeft: SPACING.md, gap: 4 }}>
+              <Text style={styles.cardTitle}>
+                {loading ? 'Loading evidence…' : records.length === 0 ? 'No evidence recorded yet' : `${overall}% overall mastery`}
+              </Text>
+              <Text style={styles.cardSub}>
+                {`${records.filter((record) => record.weight > 0).length} scored results · ${weak.length} weak · ${unproven.length} unproven`}
+              </Text>
+            </View>
+          </View>
+          <Text style={styles.note}>
+            Mastery is a weighted average of demonstrated results, faded with a 30-day half-life. Reading a lesson is
+            exposure and never raises a score.
+          </Text>
+          <CTA label="Refresh" icon="refresh" ghost onPress={() => void refresh()} />
+        </Glass>
+
+        {states.map((state) => (
+          <Glass key={state.id} style={styles.card}>
+            <View style={styles.rowBetween}>
+              <Text style={styles.cardTitle}>{state.title}</Text>
+              <View style={styles.rowTight}>
+                <Ionicons name={TREND_ICON[state.trend] as never} size={14} color={COLORS.muted} />
+                <Text style={styles.pct}>{`${state.mastery}%`}</Text>
+              </View>
+            </View>
+            <View style={styles.barTrack}>
+              <View style={[styles.barFill, { width: `${state.mastery}%` }]} />
+            </View>
+            <Text style={styles.note}>{`${CONFIDENCE_LABEL[state.confidence]} · ${state.scoredCount} scored · ${state.evidenceCount} total`}</Text>
+            {state.reasons.slice(0, 2).map((reason, index) => (
+              <Text key={index} style={styles.reason}>{`• ${reason}`}</Text>
+            ))}
+          </Glass>
+        ))}
+
+        {recommendations.length > 0 ? (
+          <Glass style={styles.card}>
+            <Text style={styles.cardTitle}>What to do next</Text>
+            {recommendations.map((recommendation) => (
+              <View key={recommendation.competencyId} style={styles.recBlock}>
+                <Text style={styles.recTitle}>{`${recommendation.title} — ${recommendation.mastery}%`}</Text>
+                <Text style={styles.note}>{recommendation.why}</Text>
+                {recommendation.steps.map((step, index) => (
+                  <Pressable
+                    key={`${recommendation.competencyId}-${step.kind}-${index}`}
+                    onPress={() => openStep(step)}
+                    accessibilityRole="button"
+                    accessibilityLabel={`${step.action}: ${step.label}`}
+                    style={styles.step}
+                  >
+                    <Text style={styles.stepIndex}>{index + 1}</Text>
+                    <View style={{ flex: 1 }}>
+                      <Text style={styles.stepAction}>{step.action}</Text>
+                      <Text style={styles.stepLabel}>{step.label}</Text>
+                    </View>
+                    <Ionicons name="chevron-forward" size={16} color={COLORS.muted} />
+                  </Pressable>
+                ))}
+              </View>
+            ))}
+          </Glass>
+        ) : null}
+
+        <Glass style={styles.card}>
+          <Text style={styles.cardTitle}>Recent evidence</Text>
+          {recent.length === 0 ? (
+            <Text style={styles.cardSub}>
+              Nothing scored yet. A practice set, a skill run, a virtual patient or a hospital shift starts the record.
+            </Text>
+          ) : (
+            recent.map((record) => (
+              <View key={record.id} style={styles.evidenceRow}>
+                <Text style={styles.evidenceScore}>{`${Math.round(record.score * 100)}%`}</Text>
+                <View style={{ flex: 1 }}>
+                  <Text style={styles.stepAction}>{SOURCE_LABELS[record.source]}</Text>
+                  <Text style={styles.stepLabel}>{record.note || record.sourceId}</Text>
+                </View>
+                <Text style={styles.note}>{record.atISO.slice(0, 10)}</Text>
+              </View>
+            ))
+          )}
+        </Glass>
+
+        <Glass style={styles.card}>
+          <Text style={styles.cardTitle}>{`Review queue — ${queue.length} items`}</Text>
+          <Text style={styles.cardSub}>
+            Clinical content that still needs a named clinician before it can be presented as validated.
+          </Text>
+          {queue.slice(0, 6).map((item) => (
+            <Text key={item.id} style={styles.note}>{`• ${item.title} — ${governanceBadge(item.governance)}`}</Text>
+          ))}
+        </Glass>
+      </ScrollView>
+    </ScreenShell>
+  );
+}
+
+const styles = StyleSheet.create({
+  scroll: { padding: SPACING.lg, paddingBottom: SPACING.xxxl, gap: SPACING.md },
+  card: { padding: SPACING.lg, gap: 6 },
+  cardTitle: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700' },
+  cardSub: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 19 },
+  note: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, lineHeight: 16 },
+  reason: { color: COLORS.muted, fontSize: FONT_SIZE.xs, lineHeight: 16 },
+  rowBetween: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: SPACING.sm },
+  rowTight: { flexDirection: 'row', alignItems: 'center', gap: 6 },
+  pct: { color: COLORS.cyan, fontSize: FONT_SIZE.md, fontWeight: '800' },
+  barTrack: { height: 6, borderRadius: 3, backgroundColor: 'rgba(255,255,255,0.08)', overflow: 'hidden' },
+  barFill: { height: 6, borderRadius: 3, backgroundColor: COLORS.cyan },
+  recBlock: { gap: 6, paddingTop: SPACING.sm, borderTopWidth: 1, borderTopColor: 'rgba(160,200,235,0.12)' },
+  recTitle: { color: COLORS.text, fontSize: FONT_SIZE.sm, fontWeight: '700' },
+  step: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: SPACING.sm,
+    paddingVertical: 8,
+    paddingHorizontal: SPACING.sm,
+    borderRadius: RADIUS.md,
+    backgroundColor: 'rgba(255,255,255,0.04)',
+  },
+  stepIndex: { color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '800', width: 14 },
+  stepAction: { color: COLORS.text, fontSize: FONT_SIZE.sm },
+  stepLabel: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs },
+  evidenceRow: { flexDirection: 'row', alignItems: 'center', gap: SPACING.sm, paddingVertical: 6 },
+  evidenceScore: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, fontWeight: '800', width: 42 },
+});

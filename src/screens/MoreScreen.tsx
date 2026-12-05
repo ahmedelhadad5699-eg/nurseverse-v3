@@ -52,6 +52,8 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
     { id: 'simulation-lab', title: 'Simulation Lab', sub: 'Hands-on practice scenarios', onPress: () => navigation?.navigate('SimulationLab') },
     { id: 'tutor', title: 'AI tutor', sub: 'Ask about any topic — answers come only from NurseVerse content', onPress: () => navigation?.navigate('Tutor') },
     { id: 'virtual-patient', title: 'Virtual patient', sub: 'Work a live case: the patient changes as you act', onPress: () => navigation?.navigate('VirtualPatient') },
+    { id: 'hospital', title: 'Virtual hospital', sub: 'Four beds, one shift, competing priorities', onPress: () => navigation?.navigate('Hospital') },
+    { id: 'analytics', title: 'Competency intelligence', sub: 'Mastery, why it changed, and what to do next', onPress: () => navigation?.navigate('Analytics') },
     { id: 'skills-lab', title: 'Skills lab', sub: 'Procedure checklists — practice and exam mode', onPress: () => navigation?.navigate('SkillsLab') },
     { id: 'exam', title: 'Exam centre', sub: 'Learning, practice, timed, specialty and comprehensive runs', onPress: () => navigation?.navigate('Exam') },
     { id: 'competency', title: 'Competency profile', sub: 'Evidence-based mastery for the eight core competencies', onPress: () => navigation?.navigate('Competency') },
@@ -78,7 +80,7 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
     challenges: 'trophy', dka: 'water', flashcards: 'albums', tools: 'calculator', store: 'bag', forum: 'chatbubbles',
     specialties: 'git-branch', doctors: 'videocam', community: 'people', messages: 'mail', notifications: 'notifications',
     profile: 'person', settings: 'settings', owner: 'shield-checkmark', about: 'information-circle',
-    exam: 'timer', competency: 'stats-chart', tutor: 'sparkles', 'virtual-patient': 'pulse', 'skills-lab': 'checkmark-done',
+    exam: 'timer', competency: 'stats-chart', tutor: 'sparkles', 'virtual-patient': 'pulse', 'skills-lab': 'checkmark-done', hospital: 'bed-outline', analytics: 'analytics-outline',
   };
   return (
     <PageShell title="More" subtitle="Everything else in NurseVerse — library, tools, channels and settings." navigation={navigation} current="More">

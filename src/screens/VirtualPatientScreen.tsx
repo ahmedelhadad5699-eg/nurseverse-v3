@@ -27,8 +27,9 @@ import {
   finishRun,
 } from '../engine/simulation';
 import type { SimResult, SimRun, Scenario } from '../engine/simulation';
-import { scenarioById, VIRTUAL_SCENARIOS } from '../data/virtualPatients';
+import { getScenario as scenarioById, SCENARIOS as VIRTUAL_SCENARIOS, scenarioCompetencies } from '../data/scenarios';
 import { useProgressOptional } from '../state/ProgressContext';
+import { recordEvidence } from '../state/evidence';
 
 type VirtualPatientScreenProps = {
   navigation?: NativeStackScreenProps<RootStackParamList, 'VirtualPatient'>['navigation'];
@@ -62,7 +63,7 @@ const CATEGORY_ORDER = [
 
 export default function VirtualPatientScreen({ navigation, route }: VirtualPatientScreenProps) {
   const { recordQuizAttempt } = useProgressOptional();
-  const [scenario, setScenario] = useState<Scenario>(() => scenarioById(route?.params?.scenarioId));
+  const [scenario, setScenario] = useState<Scenario>(() => scenarioById(route?.params?.scenarioId ?? '') ?? VIRTUAL_SCENARIOS[0]);
   const [run, setRun] = useState<SimRun | null>(null);
   const [result, setResult] = useState<SimResult | null>(null);
 
@@ -92,6 +93,15 @@ export default function VirtualPatientScreen({ navigation, route }: VirtualPatie
       dateISO: new Date().toISOString(),
       wrongQuestionIds: [],
     });
+    void recordEvidence(
+      scenarioCompetencies(scenario).map((competencyId) => ({
+        competencyId,
+        source: 'simulation' as const,
+        sourceId: scenario.id,
+        score: scored.score,
+        note: `virtual patient ${scenario.id}`,
+      })),
+    );
   };
 
   // --------------------------------------------------------------- debrief

@@ -86,6 +86,17 @@ export interface SimRule {
   safety?: boolean;
 }
 
+/** A scheduled change in the patient state, so a scenario can deteriorate on its own. */
+export interface TimedEvent {
+  /** Simulated minute this fires at. */
+  atMin: number;
+  /** One line added to the run log when it fires. */
+  event: string;
+  findingsAdd?: string[];
+  numbers?: Record<string, number | null>;
+  status?: PatientStatus;
+}
+
 export interface Scenario {
   id: string;
   title: string;
@@ -105,6 +116,26 @@ export interface Scenario {
   rules: SimRule[];
   /** Simulated minutes after which the case must be closed out. */
   timeLimitMin: number;
+  /** Deterioration the case states happens on its own, applied by advance(). */
+  timedEvents?: TimedEvent[];
+  /** Stated background, symptoms, labs and medicines, for the patient card. */
+  history?: string[];
+  symptoms?: string[];
+  labs?: { label: string; value: string }[];
+  medications?: { name: string; note: string }[];
+  /** Learning objectives this scenario trains. */
+  objectives?: string[];
+  /** Competencies this scenario produces evidence for. */
+  competencyIds?: string[];
+  /** Source and review status. */
+  governance?: {
+    source: string;
+    reviewStatus: 'draft' | 'unreviewed' | 'in-review' | 'reviewed';
+    version: string;
+    reviewDate?: string;
+    reviewer?: string;
+    note?: string;
+  };
 }
 
 export interface TraceStep {
@@ -152,6 +183,35 @@ export function applyAction(run: SimRun, scenario: Scenario, actionId: string): 
     ...run,
     snapshot,
     trace: [...run.trace, { actionId, atMin, event: effect?.event ?? action.note }],
+  };
+}
+
+/**
+ * Move the clock forward and fire any timed events in the window. Used by the
+ * hospital shift, where time passes for patients the learner is not with.
+ */
+export function advance(run: SimRun, scenario: Scenario, minutes: number): SimRun {
+  if (run.finished || minutes <= 0) return run;
+  const from = run.snapshot.timeMin;
+  const to = from + minutes;
+  const due = (scenario.timedEvents ?? []).filter((item) => item.atMin > from && item.atMin <= to);
+  if (due.length === 0) {
+    return { ...run, snapshot: { ...run.snapshot, timeMin: to } };
+  }
+  const findings = new Set(run.snapshot.findings);
+  const numbers = { ...run.snapshot.numbers };
+  let status = run.snapshot.status;
+  const trace = [...run.trace];
+  for (const item of due) {
+    for (const finding of item.findingsAdd ?? []) findings.add(finding);
+    Object.assign(numbers, item.numbers ?? {});
+    if (item.status) status = item.status;
+    trace.push({ actionId: `timed:${item.atMin}`, atMin: item.atMin, event: item.event });
+  }
+  return {
+    ...run,
+    snapshot: { timeMin: to, numbers, findings: Array.from(findings), status },
+    trace,
   };
 }
 

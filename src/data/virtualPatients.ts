@@ -32,6 +32,19 @@ export const DKA_VIRTUAL_PATIENT: Scenario = {
     'DKA nursing care plan and training case already in the app (glucose 486 mg/dL, pH 7.18, bicarbonate 10 mEq/L, potassium 5.1 mEq/L, GCS 13).',
   sourceLessonIds: ['dka-deep-dive'],
   draft: true,
+  governance: {
+    source: 'DKA nursing care plan and training case already in the app (glucose 486 mg/dL, pH 7.18, bicarbonate 10 mEq/L, potassium 5.1 mEq/L, GCS 13).',
+    reviewStatus: 'draft',
+    version: '0.1.0',
+    note: 'Numbers come from the existing case; unstated vitals stay "not given".',
+  },
+  objectives: [
+    'Assess ABCDE before treating',
+    'Know the potassium before starting insulin',
+    'Start fluids first and monitor glucose hourly',
+    'Escalate a falling level of consciousness',
+  ],
+  competencyIds: ['assessment', 'clinical-judgment', 'emergency-response', 'patient-safety', 'communication'],
   timeLimitMin: 60,
   initial: {
     timeMin: 0,

@@ -21,7 +21,8 @@ import { Glass, Pill, UI } from '../ui/kit2';
 import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
 import { SKILLS, skillById } from '../data/skills';
 import type { Skill } from '../data/skills';
-import { createSkillRun, evaluateSkill, toggleStep } from '../engine/skills';
+import { createSkillRun, evaluateSkill, skillEvidence, toggleStep } from '../engine/skills';
+import { recordEvidence } from '../state/evidence';
 import type { SkillMode, SkillResult, SkillRun } from '../engine/skills';
 import { competencyTitle } from '../engine/competency';
 import type { CompetencyId } from '../engine/competency';
@@ -56,6 +57,18 @@ export default function SkillsLabScreen({ navigation, route }: SkillsLabScreenPr
       dateISO: new Date().toISOString(),
       wrongQuestionIds: [],
     });
+    // A checklist run is competency evidence, not just a local score: a failed
+    // run is capped so a missed critical step can never look like mastery.
+    const evidence = skillEvidence(skill, scored);
+    void recordEvidence(
+      evidence.competencyIds.map((competencyId) => ({
+        competencyId,
+        source: 'skill' as const,
+        sourceId: skill.id,
+        score: evidence.score,
+        note: evidence.note,
+      })),
+    );
   };
 
   // ---------------------------------------------------------------- result

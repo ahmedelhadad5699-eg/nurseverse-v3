@@ -1,3 +1,4 @@
+import type { Governance } from './governance';
 // Skills lab — procedure checklists (V4 Phase 5).
 //
 // Each skill is a checklist a learner can walk in practice mode (with the reason
@@ -33,6 +34,21 @@ export interface Skill {
   warnings: string[];
   sourceNote: string;
   draft: boolean;
+  /** What the learner should be able to do after the run. */
+  objectives: string[];
+  /** What has to be ready before touching the patient. */
+  preparation: string[];
+  /** How the patient is identified before the procedure starts. */
+  identification: string[];
+  /** Safety checks that apply to the whole procedure. */
+  safetyChecks: string[];
+  /** What to do when the run fails, in the order to do it. */
+  remediation: string[];
+  /** Where the checklist came from, for the governance record. */
+  references: string[];
+  /** Content version, bumped when the steps change. */
+  version: string;
+  governance: Governance;
   /** Competency ids this skill produces evidence for (see engine/competency.ts). */
   competencyIds: string[];
 }
@@ -56,6 +72,19 @@ export const SKILLS: Skill[] = [
       { id: 'hh-7', label: 'Perform at the right moment for the task', labelAr: 'نفّذها في اللحظة الصحيحة للمهمة', critical: true, note: 'The five moments decide when, not only how.' },
       { id: 'hh-8', label: 'Use lotion to protect skin at the end of the shift', labelAr: 'استخدم مرطبًا لحماية الجلد', note: 'Broken skin is a colonisation risk for the nurse too.' },
     ],
+    version: '0.1.0',
+    objectives: ['Perform hand hygiene at the right moment, with the right technique', 'Explain why each step matters to a patient or a colleague'],
+    preparation: ['Nails short, no polish, no wrist or hand jewellery', 'Alcohol-based rub or soap and water within reach'],
+    identification: ['No patient identification is needed for the act itself; say who you are and why you are cleaning your hands'],
+    safetyChecks: ['Alcohol rub is not enough when hands are visibly soiled or after spore-forming organisms', 'Skin breaks need cover before patient contact'],
+    remediation: ['Re-read the five moments and repeat the run in practice mode', 'Repeat in exam mode with no hints, all critical steps in order'],
+    references: ['WHO hand hygiene technique and the five moments for hand hygiene'],
+    governance: {
+      source: 'WHO hand hygiene technique and the five moments for hand hygiene',
+      reviewStatus: 'draft',
+      version: '0.1.0',
+      note: 'Checklist written for V4; needs a clinician to confirm step order and critical flags.',
+    },
     documentation: 'Hand hygiene is audited by observation and compliance records, not by a note per episode.',
     commonMistakes: [
       'Rubbing only the palms',
@@ -88,6 +117,19 @@ export const SKILLS: Skill[] = [
       { id: 'med-9', label: 'Document immediately after giving', labelAr: 'وثّق فور الإعطاء', critical: true, note: 'A medicine given but not recorded is treated as not given.' },
       { id: 'med-10', label: 'Monitor for the expected effect and adverse reactions', labelAr: 'راقب التأثير المتوقع والأعراض الجانبية' },
     ],
+    version: '0.1.0',
+    objectives: ['Check every right before a medicine reaches the patient', 'Know which checks are critical and cannot be skipped under pressure'],
+    preparation: ['Prescription, chart and medicine chart available', 'Calculations done and double-checked for high-risk medicines'],
+    identification: ['Two identifiers before giving anything', 'Allergies confirmed and recorded'],
+    safetyChecks: ['High-risk medicines need an independent second check', 'Look-alike sound-alike names are read back, not assumed'],
+    remediation: ['Repeat the rights in practice mode with the reasons visible', 'Ask for a supervised check on the next real administration'],
+    references: ['NurseVerse medication safety lessons and the local medicines policy'],
+    governance: {
+      source: 'NurseVerse medication safety lessons and the local medicines policy',
+      reviewStatus: 'draft',
+      version: '0.1.0',
+      note: 'Checklist written for V4; needs a clinician to confirm step order and critical flags.',
+    },
     documentation: 'Record the time, dose, route and any omission with the reason, then report a suspected error.',
     commonMistakes: [
       'Using the bed number as the patient identifier',
@@ -123,6 +165,19 @@ export const SKILLS: Skill[] = [
       { id: 'ppe-9', label: 'Perform hand hygiene after doffing', labelAr: 'نظافة اليدين بعد الخلع', critical: true },
       { id: 'ppe-10', label: 'Dispose of PPE in the correct waste stream', labelAr: 'تخلّص من المعدات في المسار الصحيح' },
     ],
+    version: '0.1.0',
+    objectives: ['Don and doff PPE in the order that keeps contamination off you', 'Explain the contamination points of each item'],
+    preparation: ['PPE size checked and stock at the door', 'Plan the doffing space before entering'],
+    identification: ['Patient and isolation status confirmed before choosing PPE'],
+    safetyChecks: ['Doffing order matters more than donning order', 'Hand hygiene before and after the whole sequence'],
+    remediation: ['Repeat the doffing sequence in practice mode', 'Repeat in exam mode and name the contaminated surface at each step'],
+    references: ['WHO PPE donning and doffing sequence'],
+    governance: {
+      source: 'WHO PPE donning and doffing sequence',
+      reviewStatus: 'draft',
+      version: '0.1.0',
+      note: 'Checklist written for V4; needs a clinician to confirm step order and critical flags.',
+    },
     documentation: 'PPE use is recorded where the isolation precaution requires it; a breach is reported.',
     commonMistakes: [
       'Doffing gloves last',
@@ -154,6 +209,19 @@ export const SKILLS: Skill[] = [
       { id: 'ox-8', label: 'Document the device, flow, target range and response', labelAr: 'وثّق الجهاز والتدفق والنطاق المستهدف والاستجابة', critical: true },
       { id: 'ox-9', label: 'Check skin under the device and tubing patency each round', labelAr: 'افحص الجلد تحت الجهاز وسلامة الأنبوبة كل جولة' },
     ],
+    version: '0.1.0',
+    objectives: ['Set up oxygen safely and confirm the delivery device suits the target range', 'Recognise the safety risks of oxygen in use'],
+    preparation: ['Prescription and target saturation range confirmed', 'Equipment checked: flowmeter, tubing, humidifier if needed, mask or cannula'],
+    identification: ['Patient identity and prescription matched before starting'],
+    safetyChecks: ['No smoking or naked flame near oxygen', 'Tubing and mask fit checked, skin under the mask inspected'],
+    remediation: ['Repeat the set-up in practice mode', 'Repeat in exam mode and explain the target range back'],
+    references: ['NurseVerse oxygen therapy lessons and local oxygen policy'],
+    governance: {
+      source: 'NurseVerse oxygen therapy lessons and local oxygen policy',
+      reviewStatus: 'draft',
+      version: '0.1.0',
+      note: 'Checklist written for V4; needs a clinician to confirm step order and critical flags.',
+    },
     documentation: 'Record device, flow, target range, saturation before and after, and any change in the patient’s breathing.',
     commonMistakes: [
       'Leaving the flow above or below the prescribed target range',

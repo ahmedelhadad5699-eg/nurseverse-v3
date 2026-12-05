@@ -32,6 +32,7 @@ import {
 } from '../engine/examEngine';
 import type { Answer, ExamConfig, ExamMode, ExamQuestion, ExamResult } from '../engine/examEngine';
 import { useProgressOptional } from '../state/ProgressContext';
+import { recordEvidence } from '../state/evidence';
 import { dayString } from '../agents/studyCoach';
 
 type ExamScreenProps = {
@@ -119,6 +120,15 @@ export default function ExamScreen({ navigation, route }: ExamScreenProps) {
           questionIds: inSet.map((question) => question.id),
         });
       }
+      void recordEvidence(
+        scored.perCompetency.map((entry) => ({
+          competencyId: entry.id,
+          source: 'exam' as const,
+          sourceId: scored.setIds.join(',').slice(0, 80),
+          score: entry.pct,
+          note: `exam run, ${entry.correct}/${entry.total} correct`,
+        })),
+      );
     },
     [recordQuizAttempt],
   );

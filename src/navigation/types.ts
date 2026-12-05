@@ -63,6 +63,10 @@ export type RootStackParamList = {
   VirtualPatient: { scenarioId?: string } | undefined;
   /** Skills lab: procedure checklists in practice and exam mode. */
   SkillsLab: { skillId?: string } | undefined;
+  /** Virtual hospital: a multi-patient shift over several scenarios. */
+  Hospital: undefined;
+  /** Competency intelligence: mastery, why it changed, and what to do next. */
+  Analytics: undefined;
   /** Doctor channels built from real tracks, levels and quizzes. */
   DoctorChannels: undefined;
   /** Groups, events and top contributors from real forum data. */

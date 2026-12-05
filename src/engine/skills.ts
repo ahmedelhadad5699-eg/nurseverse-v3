@@ -10,6 +10,7 @@
 // no checklist at all.
 
 import type { Skill } from '../data/skills';
+import { COMPETENCY_IDS, type CompetencyId } from './competency';
 
 export type SkillMode = 'practice' | 'exam';
 
@@ -92,4 +93,23 @@ export function evaluateSkill(skill: Skill, run: SkillRun): SkillResult {
     outOfOrder,
     orderPct,
   };
+}
+
+export interface SkillEvidence {
+  competencyIds: CompetencyId[];
+  /** 0-100. A failed run is capped: a missed critical step is unsafe, not 90%. */
+  score: number;
+  note: string;
+}
+
+/** Turn a skill result into competency evidence. Failed runs can never look strong. */
+export function skillEvidence(skill: Skill, result: SkillResult): SkillEvidence {
+  const competencyIds = skill.competencyIds.filter((id): id is CompetencyId =>
+    (COMPETENCY_IDS as string[]).includes(id),
+  );
+  const score = result.passed ? result.pct : Math.min(result.pct, 40);
+  const note = result.passed
+    ? `skill ${skill.id}: ${result.pct}%`
+    : `skill ${skill.id}: failed — ${result.criticalMissed.length} critical step(s) missed`;
+  return { competencyIds, score, note };
 }
