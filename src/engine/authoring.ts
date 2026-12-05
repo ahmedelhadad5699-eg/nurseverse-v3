@@ -482,13 +482,17 @@ export function applyDecisions(
   base: ClinicalRecord,
   rows: { item_id: string; to_stage: ClinicalStage; version: string; reviewer_name: string; reviewer_role: string; decided_at: string; notes?: string | null; reviewer_credentials?: string | null }[],
 ): ClinicalRecord {
+  // Only decisions recorded against the version in hand move that version. A new
+  // draft (say 1.1) of content approved at 1.0 is a draft: the 1.0 approval signed
+  // 1.0's text and cannot carry over to text nobody reviewed.
+  const version = base.version;
+  const mine = rows.filter((row) => row.version === version);
   let record: ClinicalRecord = { ...base, history: [...base.history] };
-  for (const row of rows) {
+  for (const row of mine) {
     const at = (row.decided_at ?? '').slice(0, 10);
     record = {
       ...record,
       stage: row.to_stage,
-      version: row.version,
       history: [
         ...record.history,
         {

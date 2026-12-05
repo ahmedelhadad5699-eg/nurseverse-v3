@@ -8,6 +8,7 @@ import {
   reviseContent,
   rollback,
   validateContent,
+  applyDecisions,
   type AuthorableContent,
 } from './authoring';
 import type { AuditedRecord } from './contentAudit';
@@ -309,5 +310,41 @@ describe('revising published content', () => {
     expect(back.ok).toBe(true);
     expect(back.content?.record.version).toBe('1.2');
     expect(back.content?.record.stage).toBe('draft');
+  });
+});
+
+describe('server decisions and versions', () => {
+  const published: AuthorableContent = question(
+    {},
+    {
+      record: record({ stage: 'published', version: '1.0', approvedBy: 'A', approvedByCredentials: 'RN', approvedAt: '2026-11-01' }),
+      versions: [],
+    },
+  );
+
+  const row = (version: string, to_stage: 'approved', name = 'A. Reviewer') => ({
+    item_id: 'q-demo-shock',
+    to_stage,
+    version,
+    reviewer_name: name,
+    reviewer_role: 'safety_reviewer',
+    decided_at: '2026-12-05',
+    reviewer_credentials: 'RN, MSc Nursing Education',
+  });
+
+  it('applies a decision recorded against the version in hand', () => {
+    const base = { ...published.record, version: '1.0', stage: 'draft' as const };
+    const record = applyDecisions(base, [row('1.0', 'approved')]);
+    expect(record.stage).toBe('approved');
+    expect(record.approvedBy).toBe('A. Reviewer');
+  });
+
+  it('does not carry an approval from 1.0 onto a 1.1 draft', () => {
+    const revised = reviseContent(published, { actor: 'Author', at: '2026-12-05', note: 'Correct option index was wrong' });
+    const record = applyDecisions(revised.content!.record, [row('1.0', 'approved')]);
+    expect(record.stage).toBe('draft');
+    expect(record.version).toBe('1.1');
+    expect(record.approvedBy).toBeUndefined();
+    expect(record.history.some((entry) => entry.version === '1.1')).toBe(false);
   });
 });
