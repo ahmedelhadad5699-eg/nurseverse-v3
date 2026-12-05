@@ -8676,7 +8676,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "أعد تقييم التشخيص دورياً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 6-year-old boy ate a biscuit at a party and within minutes developed a swollen face, a widespread rash and noisy breathing. He has a known peanut allergy and his adrenaline pen is in his mother's bag. He is frightened and his voice is hoarse.",
+      patientAr: "ولد 6 سنين أكل بسكوتة في حفلة وفي دقايق عمله وشه تورم، وطفح منتشر، وتنفس بصوت. عنده حساسية معروفة للفول السوداني وقلم الأدرينالين في شنطة أمه. خايف وصوته مبحوح.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "146/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "34/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "89% on air"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "ضغط الدم",
+          value: "88/52 mmHg"
+        },
+        {
+          label: "Skin",
+          labelAr: "الجلد",
+          value: "widespread urticaria, facial swelling"
+        },
+        {
+          label: "Airway",
+          labelAr: "مجرى الهوا",
+          value: "hoarse voice, stridor"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "21 kg"
+        }
+      ],
+      reasoningEn: "Swelling of the face, a widespread rash, noisy breathing, a hoarse voice and a low blood pressure within minutes of eating is anaphylaxis, and the treatment is adrenaline into the muscle at the dose for his weight, given now, before anything else. Antihistamines and steroids do not treat the airway or the blood pressure and are never given instead of the adrenaline. The dose is the one the protocol sets for his weight, into the outer thigh, and it is repeated after the interval the protocol sets if there is no improvement. He is laid flat with the legs up unless the breathing makes that impossible, the oxygen goes on, and help is called. The observation after the adrenaline is what shows whether it worked, and the admission for observation is part of the plan because a reaction can come back.",
+      reasoningAr: "تورم الوش وطفح منتشر وتنفس بصوت وصوت مبحوح وضغط منخفض في دقايق بعد الأكل هي تأق، والعلاج أدرينالين في العضل بجرعة وزنه، بيتدي دلوقتي، قبل أي حاجة. مضادات الهيستامين والكورتيزون مش بتعالج مجرى الهوا ولا الضغط وعمرها ما بتتدي بدل الأدرينالين. الجرعة هي اللي البروتوكول بيحددها لوزنه، في الفخذ الخارجي، وبتتكرر بعد الفاصل اللي البروتوكول بيحدده لو مفيش تحسن. بيتنيم على ضهره والرجلين مرفوعة إلا لو التنفس مش سامح، والأكسجين بيتشغل، والمساعدة بتتطلب. الملاحظة بعد الأدرينالين هي اللي بتوري إذا كان اشتغل، والحجز للمراقبة جزء من الخطة لأن التفاعل ممكن يرجع.",
+      steps: [
+        {
+          en: "Call for help and give the adrenaline into the outer thigh at the dose the protocol sets for his weight, and record the dose, the site and the time.",
+          ar: "اطلب مساعدة وادي الأدرينالين في الفخذ الخارجي بالجرعة اللي البروتوكول بيحددها لوزنه، وسجّل الجرعة والمكان والوقت."
+        },
+        {
+          en: "Lay him flat with the legs raised unless the breathing makes it worse, and record the position.",
+          ar: "نيمه على ضهره ورجليه مرفوعة إلا لو التنفس بقى أسوأ، وسجّل الوضعية."
+        },
+        {
+          en: "Give the oxygen and record the saturation and the response, and support the breathing as ordered.",
+          ar: "ادي الأكسجين وسجّل التشبع والاستجابة، وادعم التنفس زي ما اتطلب."
+        },
+        {
+          en: "Record the observations at the interval the protocol sets after the adrenaline, and record each set with the time.",
+          ar: "سجّل العلامات في الفاصل اللي البروتوكول بيحدده بعد الأدرينالين، وسجّل كل قياس بوقته."
+        },
+        {
+          en: "Repeat the adrenaline after the interval the protocol sets if there is no improvement, and record it and report at once.",
+          ar: "أعد الأدرينالين بعد الفاصل اللي البروتوكول بيحدده لو مفيش تحسن، وسجّله وبلّغ فورًا."
+        },
+        {
+          en: "Report to the doctor at once and record who was told and when, and record what else was ordered.",
+          ar: "بلّغ الطبيب فورًا وسجّل مين اتبلغ وامتى، وسجّل اللي اتطلب تاني."
+        },
+        {
+          en: "Do not give the antihistamine or the steroid instead of the adrenaline, and record what was given and why.",
+          ar: "ما تديش مضاد الهيستامين ولا الكورتيزون بدل الأدرينالين، وسجّل اللي اتعمل وليه."
+        },
+        {
+          en: "Record the admission for observation, the referral to the allergy team, the written plan and the two pens, and record what was taught.",
+          ar: "سجّل الحجز للمراقبة، والتحويل لفريق الحساسية، والخطة المكتوبة، والقلمين، وسجّل اللي اتعلم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving an antihistamine first and watching him.",
+          ar: "تدي مضاد هيستامين الأول وتراقبه."
+        },
+        {
+          en: "Sitting him up because he is breathless.",
+          ar: "تقعدّه لأنه بيتنفس بصعوبة."
+        },
+        {
+          en: "Waiting for the doctor before giving the adrenaline.",
+          ar: "تستنى الطبيب قبل الأدرينالين."
+        },
+        {
+          en: "Giving the adrenaline into the arm or under the skin.",
+          ar: "تدي الأدرينالين في الذراع أو تحت الجلد."
+        },
+        {
+          en: "Discharging him after the reaction settles.",
+          ar: "تصرفه بعد ما التفاعل يهدى."
+        }
+      ],
+      escalate: [
+        {
+          en: "No improvement after the adrenaline, or a worsening airway, needs the repeat dose and the emergency call at once.",
+          ar: "مفيش تحسن بعد الأدرينالين، أو مجرى هوا بيوحّش، محتاج الجرعة المتكررة ونداء الطوارئ فورًا."
+        },
+        {
+          en: "A falling saturation, a hoarse voice that becomes silence, or a child who becomes drowsy needs immediate senior and anaesthetic help.",
+          ar: "تشبع بينزل، أو صوت مبحوح بيبقى سكوت، أو طفل بقى نعسان، محتاج مساعدة senior وتخدير فورية."
+        },
+        {
+          en: "A reaction that comes back after it settled needs immediate review, because it can be the second phase.",
+          ar: "تفاعل رجع بعد ما هدى محتاج مراجعة فورية، لأنه ممكن يكون الطور التاني."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why not just give an antihistamine?",
+          qAr: "ليه مش ندي مضاد هيستامين وخلاص؟",
+          a: "An antihistamine helps the rash and the itching, but it does nothing for the airway or the blood pressure, which is what is dangerous here. Adrenaline is the medicine that reverses both, and it is given first.",
+          aAr: "مضاد الهيستامين بيساعد الطفح والحكة، لكنه مش بيعمل حاجة لمجرى الهوا ولا الضغط، وهما الخطيرين هنا. الأدرينالين هو الدوا اللي بيعكس الاتنين، وبيتدي الأول."
+        },
+        {
+          q: "Why does he have to lie down?",
+          qAr: "ليه لازم يتنيم؟",
+          a: "Standing or sitting up lets the blood pool in the legs and drops the blood pressure further in a reaction. Lying flat with the legs up keeps the blood going to the heart and the brain.",
+          aAr: "الوقوف أو القعاد بيخلي الدم يتجمع في الرجلين وينزل الضغط أكتر في التفاعل. النوم على الضهر والرجلين مرفوعة بيخلي الدم يوصل للقلب والمخ."
+        },
+        {
+          q: "He's better now, can he go home?",
+          qAr: "بقى أحسن دلوقتي، ينفع يروح؟",
+          a: "No. A reaction can come back hours later, so he stays for observation for the time the protocol sets, and he goes home with two pens, a written plan and the referral to the allergy team.",
+          aAr: "لأ. التفاعل ممكن يرجع بعد ساعات، فبيفضل للمراقبة الوقت اللي البروتوكول بيحدده، وبيخرج بقلمين وخطة مكتوبة وتحويل لفريق الحساسية."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-038",
@@ -8776,7 +8914,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "اربط الأسر بخدمات الدعم"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 4-year-old girl with asthma is going home tomorrow after three days in hospital. She has an inhaler and a spacer, and her mother is not sure when to use the reliever and when the preventer. She was admitted twice this year.",
+      patientAr: "بنت 4 سنين عندها ربو وبتخرج بكرة بعد 3 أيام في المستشفى. عندها بخاخة وسبيسر، وأمها مش متأكدة تستخدم البخاخة السريعة امتى والوقائية امتى. اتججزت مرتين السنة دي.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.9 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "108/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "16 kg"
+        },
+        {
+          label: "Inhaler technique",
+          labelAr: "طريقة البخاخة",
+          value: "not checked"
+        },
+        {
+          label: "Admissions this year",
+          labelAr: "مرات الحجز السنة دي",
+          value: "2"
+        },
+        {
+          label: "Smoking at home",
+          labelAr: "التدخين في البيت",
+          value: "mother smokes"
+        }
+      ],
+      reasoningEn: "Two admissions in a year and a mother who does not know which inhaler does what is the pattern that brings a child back, and the discharge planning is what changes it. The teaching is checked rather than told: the mother shows the technique back with the spacer, and what she cannot do is corrected on the spot and recorded. The preventer and the reliever are explained by what they do rather than by their names, and the written plan says what to do when she is well, when she is wheezy and when to get help. The smoking at home is part of the plan and is raised without blame, and the follow-up appointment is made before she leaves rather than left to the family.",
+      reasoningAr: "مرتين حجز في سنة وأم مش عارفة أنهي بخاخة بتعمل ايه هو النمط اللي بيرجّع الطفل، وتخطيط الخروج هو اللي بيغيره. التعليم بيتأكد مش بيتقال: الأم بتوري الطريقة بنفسها بالسبيسر، واللي مش قادرة تعمله بيتصحح في الحال وبيتسجل. الوقائية والسريعة بيتشرحوا باللي بيعملوه مش بأسمائهم، والخطة المكتوبة بتقول تعمل ايه وهي كويسة، وامتى بتصفّر، وامتى تطلب مساعدة. التدخين في البيت جزء من الخطة وبيتفتح بدون لوم، وميعاد المتابعة بيتحدد قبل ما تمشي مش بيتساب للأسرة.",
+      steps: [
+        {
+          en: "Check and record what she has been prescribed, the doses and the times, before teaching anything.",
+          ar: "راجع وسجّل اللي اتوصف لها، والجرعات والأوقات، قبل ما تعلّم أي حاجة."
+        },
+        {
+          en: "Ask the mother to show the technique with the spacer, and record exactly what she did and what was corrected.",
+          ar: "اطلب من الأم توري الطريقة بالسبيسر، وسجّل بالظبط عملت ايه واتصحح ايه."
+        },
+        {
+          en: "Explain the two inhalers by what they do: the one that opens the airway when she is wheezy, and the one that is used every day to keep it from narrowing, and record what was explained.",
+          ar: "اشرح البخاختين باللي بيعملوه: اللي بتفتح المجرى لما تصفّر، واللي بتتستخدم كل يوم عشان تمنع الضيق، وسجّل اللي اتشرح."
+        },
+        {
+          en: "Give and record the written action plan with what to do when she is well, when she is wheezy and when to get help.",
+          ar: "ادي وسجّل خطة العمل المكتوبة باللي يتعمل وهي كويسة، وامتى بتصفّر، وامتى تطلب مساعدة."
+        },
+        {
+          en: "Raise the smoking at home as part of the plan, without blame, and record what was discussed and what was offered.",
+          ar: "افتح موضوع التدخين في البيت كجزء من الخطة، بدون لوم، وسجّل اللي اتناقش واللي اتعرض."
+        },
+        {
+          en: "Check and record that the spacer, the inhalers and the plan are in her hand before she leaves, and the quantities.",
+          ar: "اتأكد وسجّل إن السبيسر والبخاخات والخطة في إيدها قبل ما تمشي، والكميات."
+        },
+        {
+          en: "Make and record the follow-up appointment before discharge, with the date and who she will see.",
+          ar: "حدد وسجّل ميعاد المتابعة قبل الخروج، بالتاريخ ومين هتشوفه."
+        },
+        {
+          en: "Record the safety net: the signs that mean come back, and check the mother can repeat them.",
+          ar: "سجّل شبكة الأمان: العلامات اللي معناها ترجع، واتأكد إن الأم تقدر تكررها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her the plan without checking she can use the inhaler.",
+          ar: "تقولها الخطة بدون التأكد إنها تعرف تستخدم البخاخة."
+        },
+        {
+          en: "Using the inhaler names without explaining what each does.",
+          ar: "تستخدم أسماء البخاخات بدون شرح كل واحدة بتعمل ايه."
+        },
+        {
+          en: "Leaving the follow-up to the family to book.",
+          ar: "تسيب المتابعة للأسرة تحجز."
+        },
+        {
+          en: "Telling her to stop smoking in a way that makes her defensive.",
+          ar: "تقولها تبطّل تدخين بطريقة تخليها تدافع عن نفسها."
+        },
+        {
+          en: "Discharging without the spacer.",
+          ar: "تصرفها بدون السبيسر."
+        }
+      ],
+      escalate: [
+        {
+          en: "A child who is still needing the reliever more often than the plan allows, or whose saturation is below the protocol's range, is not ready for discharge.",
+          ar: "طفلة لسه محتاجة السريعة أكتر من اللي الخطة بتسمح بيه، أو تشبعها تحت مدى البروتوكول، مش جاهزة للخروج."
+        },
+        {
+          en: "Any breathing difficulty at rest, a blue colour or a child who cannot speak in sentences needs the emergency call at once.",
+          ar: "أي صعوبة تنفس وقت الراحة، أو لون أزرق، أو طفلة مش قادرة تتكلم بجمل، محتاجة نداء الطوارئ فورًا."
+        },
+        {
+          en: "A family who cannot manage the plan at home, or has no way to get help, needs the team told before discharge.",
+          ar: "أسرة مش قادرة تتعامل مع الخطة في البيت، أو مفيش طريقة توصل لمساعدة، لازم الفريق يتقاله قبل الخروج."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What's the difference between the two inhalers?",
+          qAr: "الفرق بين البخاختين ايه؟",
+          a: "One opens the airway and is used when she is wheezy or before exercise, and the other is used every day to keep the airway from narrowing. Using only the first one means the second problem is never treated.",
+          aAr: "واحدة بتفتح المجرى وبتتستخدم لما تصفّر أو قبل المجهود، والتانية بتتستخدم كل يوم عشان تمنع ضيق المجرى. استخدام الأولى بس معناه إن المشكلة التانية مش بتتعالج."
+        },
+        {
+          q: "Is the spacer really needed?",
+          qAr: "السبيسر مهم فعلًا؟",
+          a: "Yes. At her age the spacer is what gets the medicine into the lungs instead of the mouth and throat, and the technique with it is checked before you go home.",
+          aAr: "أيوه. في سنها السبيسر هو اللي بيوصل الدوا للرئة بدل البق والزور، والطريقة بيه بتتراجع قبل ما تخرجوا."
+        },
+        {
+          q: "Can we stop the daily one when she's well?",
+          qAr: "ينفع نوقف اليومية لما تكون كويسة؟",
+          a: "No. The daily one is what keeps her well, and stopping it when she feels fine is one of the reasons children come back in. Any change is made with the team, not at home.",
+          aAr: "لأ. اليومية هي اللي بتخليها كويسة، ووقفها لما تحس إنها كويسة من أسباب رجوع الأطفال. أي تغيير بيتعمل مع الفريق، مش في البيت."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-039",
@@ -8877,7 +9153,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "صعّد بطلب واضح وأغلق الحلقة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 3-year-old boy is brought at night with vomiting for two days and a fever. He is drowsy, his breathing is deep, his lips are dry and his mother says he has been drinking a lot and passing urine for weeks. His glucose is 28 mmol/L and his ketones are high.",
+      patientAr: "ولد 3 سنين جاي بالليل بترجيع من يومين وحرارة. نعسان، وتنفسه عميق، وشفايفه ناشفة، وأمه بتقول إنه بيشرب كتير وبيتبول من أسابيع. سكره 28 والكيتونات عالية.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.4 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "158/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "40/min, deep"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Blood glucose",
+          labelAr: "سكر الدم",
+          value: "28 mmol/L"
+        },
+        {
+          label: "Blood ketones",
+          labelAr: "الكيتونات",
+          value: "5.1 mmol/L"
+        },
+        {
+          label: "Consciousness",
+          labelAr: "الوعي",
+          value: "drowsy"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "13 kg"
+        }
+      ],
+      reasoningEn: "This is the case that puts the whole level together: a young child with vomiting who is drowsy and breathing deeply, a high glucose and high ketones, and a history of drinking and passing urine that was there before the vomiting started. The priorities are the protocol's and in its order: the airway and the breathing, the access and the bloods including the potassium, the fluids at the rate the protocol sets, the insulin as the protocol orders it, and the glucose and the ketones at the intervals it names. The fever is treated as the infection that likely started it, and the antibiotics go in after the cultures where the protocol says. What makes this safe is not knowing everything: it is doing the ordered things in the ordered way and reporting the numbers that are outside the protocol.",
+      reasoningAr: "دي الحالة اللي بتحط المستوى كله مع بعض: طفل صغير بيرجع ونعسان وبيتنفس بعمق، وسكر عالي وكيتونات عالية، وتاريخ شرب وتبول كان موجود قبل الترجيع. الأولويات هي أولويات البروتوكول وبترتيبه: مجرى الهوا والتنفس، والخط والتحاليل بما فيها البوتاسيوم، والسوائل بالمعدل اللي البروتوكول بيحدده، والأنسولين زي ما البروتوكول بيطلبه، والسكر والكيتونات في الفواصل اللي بيسميها. الحرارة بتتعالج كالعدوى اللي غالبًا بدأتها، والمضاد الحيوي بيدخل بعد المزارع حيث البروتوكول بيقول. اللي بيخلي ده آمن مش إنك تعرف كل حاجة: هو إنك تعمل الحاجات المطلوبة بالطريقة المطلوبة وتبلّغ بالأرقام اللي برة البروتوكول.",
+      steps: [
+        {
+          en: "Call for help, start the airway and the breathing assessment and give the oxygen as ordered, and record the time and the saturation.",
+          ar: "اطلب مساعدة، وابدأ تقييم مجرى الهوا والتنفس، وادي الأكسجين زي ما اتطلب، وسجّل الوقت والتشبع."
+        },
+        {
+          en: "Report the glucose, the ketones and the consciousness to the doctor at once, and record who was told and when.",
+          ar: "بلّغ الطبيب بالسكر والكيتونات والوعي فورًا، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Get the access and the bloods the protocol orders, including the potassium and the gases, and record the times.",
+          ar: "جيب الخط والتحاليل اللي البروتوكول بيطلبها، بما فيها البوتاسيوم والغازات، وسجّل الأوقات."
+        },
+        {
+          en: "Start the fluids at the rate the protocol sets and record the volume and the time, and do not give a bolus without an order.",
+          ar: "ابدأ السوائل بالمعدل اللي البروتوكول بيحدده وسجّل الحجم والوقت، وما تديش دفعة بدون طلب."
+        },
+        {
+          en: "Give the insulin as the protocol orders, after the potassium is back or as the protocol allows, and record the rate and the times.",
+          ar: "ادي الأنسولين زي ما البروتوكول بيطلبه، بعد رجوع البوتاسيوم أو زي ما البروتوكول بيسمح، وسجّل المعدل والأوقات."
+        },
+        {
+          en: "Take the cultures and give the antibiotics within the time the protocol sets, and record both times.",
+          ar: "خد المزارع وادي المضاد الحيوي في الوقت اللي البروتوكول بيحدده، وسجّل الاتنين أوقاتهم."
+        },
+        {
+          en: "Check and record the glucose, the ketones, the observations and the consciousness at the intervals the protocol names, and report anything outside them at once.",
+          ar: "افحص وسجّل السكر والكيتونات والعلامات والوعي في الفواصل اللي البروتوكول بيسميها، وبلّغ فورًا عن أي حاجة برة."
+        },
+        {
+          en: "Explain to the mother what is happening and record what she was told, and record the plan for the admission and the education after the emergency.",
+          ar: "اشرح للأم اللي بيحصل وسجّل اللي اتقالها، وسجّل خطة الحجز والتعليم بعد الطوارئ."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving a fluid bolus to bring the glucose down.",
+          ar: "تدي دفعة سوائل عشان السكر ينزل."
+        },
+        {
+          en: "Giving the insulin before the potassium is known.",
+          ar: "تدي الأنسولين قبل ما البوتاسيوم يبان."
+        },
+        {
+          en: "Treating it as gastroenteritis because of the vomiting.",
+          ar: "تعالجها كنزلة معوية بسبب الترجيع."
+        },
+        {
+          en: "Delaying the antibiotics for the cultures beyond the protocol.",
+          ar: "تأخر المضاد الحيوي للمزارع أكتر من البروتوكول."
+        },
+        {
+          en: "Checking the glucose once and adjusting on it.",
+          ar: "تفحص السكر مرة وتعدل عليها."
+        }
+      ],
+      escalate: [
+        {
+          en: "A headache, a slowing pulse, a rising blood pressure or a falling consciousness needs immediate senior review, because it can be the brain swelling.",
+          ar: "صداع، أو نبض بيبطأ، أو ضغط بيطلع، أو وعي بينزل، محتاج مراجعة senior فورية، لأنه ممكن يكون تورم المخ."
+        },
+        {
+          en: "A potassium below the protocol's level, or an irregular pulse, needs immediate review before the insulin goes up.",
+          ar: "بوتاسيوم تحت مستوى البروتوكول، أو نبض غير منتظم، محتاج مراجعة فورية قبل زيادة الأنسولين."
+        },
+        {
+          en: "A child who stops responding or has a seizure needs the emergency call and resuscitation at once.",
+          ar: "طفل بطّل يستجيب أو جاله تشنج محتاج نداء الطوارئ وإنعاش فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is it just a stomach bug?",
+          qAr: "دي نزلة معوية وخلاص؟",
+          a: "The vomiting is real, but the deep breathing, the drowsiness and the high glucose with high ketones are not a stomach bug. They are the reason he is being treated as an emergency tonight.",
+          aAr: "الترجيع حقيقي، لكن التنفس العميق والنعاس والسكر العالي مع الكيتونات العالية مش نزلة معوية. دول السبب إنه بيتعالج كطارئ الليلة."
+        },
+        {
+          q: "Why so many checks?",
+          qAr: "ليه كل الفحوصات دي؟",
+          a: "Because the fluids and the insulin are adjusted on the numbers, and the numbers that matter can change quickly in a child this young. Each check is recorded with its time so the team sees the trend.",
+          aAr: "لأن السوائل والأنسولين بيتعدلوا على الأرقام، والأرقام المهمة ممكن تتغير بسرعة في طفل بالسن دي. كل فحص بيتسجل بوقته عشان الفريق يشوف الاتجاه."
+        },
+        {
+          q: "What happens after this?",
+          qAr: "بيحصل ايه بعد كده؟",
+          a: "He stays in for the ketoacidosis to be treated, and then the team starts teaching you and him about the insulin, the food and the sick-day plan before you go home.",
+          aAr: "بيفضل في المستشفى لحد ما الحموضة الكيتونية تتعالج، وبعدها الفريق يبدأ يعلمك إنت وهو عن الأنسولين والأكل وخطة يوم المرض قبل ما تخرجوا."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-040",
@@ -8978,6 +9392,144 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "المجرى قبل التنفس قبل الدوران"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 5-year-old girl is in a four-bed bay. She is due for paracetamol and her name band says another child's name. The drug chart is for a 30 kg child and she weighs 18 kg. The mother is at the bedside and asks whether the medicine is right.",
+      patientAr: "بنت 5 سنين في غرفة 4 أسرّة. مستنية باراسيتامول والسوار اللي في إيدها مكتوب عليه اسم طفل تاني. الشارت مكتوب لطفل 30 كيلو وهي 18 كيلو. أمها جنبها وبتسأل إذا كان الدوا صح.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.4 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "124/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "18 kg"
+        },
+        {
+          label: "Chart weight",
+          labelAr: "الوزن في الشارت",
+          value: "30 kg"
+        },
+        {
+          label: "Name band",
+          labelAr: "السوار",
+          value: "another child's name"
+        },
+        {
+          label: "Parent concern",
+          labelAr: "قلق الأهل",
+          value: "asks if it is right"
+        }
+      ],
+      reasoningEn: "This is the case where stopping is the right action: the name band is wrong, the chart's weight does not match the child, and the mother has asked. The medicine is not given, the checks are repeated from the start, and the discrepancy is reported as an incident the same shift, because a wrong weight is how a child gets the wrong dose. The mother's question is treated as a valuable check rather than an interference, and she is told what is happening. The five rights are not a formality: the right child, the right drug, the right dose, the right route and the right time, and the weight is the number the dose is calculated on. The incident is reported so the chart and the band are corrected for the next child too.",
+      reasoningAr: "دي الحالة اللي الوقوف فيها هو التصرف الصح: السوار غلط، والوزن في الشارت مش زي وزن الطفلة، والأم سألت. الدوا مش بيتدي، والفحوصات بتتعاد من الأول، والاختلاف بيتبلغ كواقعة نفس الوردية، لأن الوزن الغلط هو الطريق اللي الطفل بياخد بيه جرعة غلط. سؤال الأم بيتعامل معاه كفحص قيّم مش تدخل، وبيتقالها بيحصل ايه. الحقوق الخمسة مش شكلية: الطفل الصح، والدوا الصح، والجرعة الصح، والطريق الصح، والوقت الصح، والوزن هو الرقم اللي الجرعة بتتحسب عليه. الواقعة بتتبلغ عشان الشارت والسوار يتصلحوا للطفل اللي بعده كمان.",
+      steps: [
+        {
+          en: "Stop and do not give the medicine, and record that it was held and why.",
+          ar: "قف وما تديش الدوا، وسجّل إنه اتوقف وليه."
+        },
+        {
+          en: "Recheck the identity from the band, the chart and the mother, and record what each one says.",
+          ar: "أعد فحص الهوية من السوار والشارت والأم، وسجّل كل واحد بيقول ايه."
+        },
+        {
+          en: "Weigh her and record the weight, and compare it with the chart, and record the difference.",
+          ar: "زّنها وسجّل الوزن، وقارنه بالشارت، وسجّل الفرق."
+        },
+        {
+          en: "Recalculate the dose on the correct weight, check it against the chart's maximum, and record the calculation and who checked it.",
+          ar: "أعد حساب الجرعة على الوزن الصح، وراجعها على الحد الأقصى في الشارت، وسجّل الحساب ومين راجعه."
+        },
+        {
+          en: "Report the wrong band and the wrong weight to the nurse in charge and the doctor at once, and record who was told and when.",
+          ar: "بلّغ مسؤول التمريض والطبيب بالسوار الغلط والوزن الغلط فورًا، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Record it as an incident as the protocol requires, and record the reference, because the same error can reach the next child.",
+          ar: "سجّلها كواقعة زي ما البروتوكول بيطلب، وسجّل المرجع، لأن نفس الغلطة ممكن توصل للطفل اللي بعده."
+        },
+        {
+          en: "Thank the mother and tell her what happened and what will be done, and record what she was told.",
+          ar: "اشكر الأم وقولها حصل ايه وهيحصل ايه، وسجّل اللي اتقالها."
+        },
+        {
+          en: "Give the medicine only after the identity, the weight and the dose are all confirmed, and record the dose, the time and the response.",
+          ar: "ادي الدوا بس بعد ما الهوية والوزن والجرعة يتأكدوا كلهم، وسجّل الجرعة والوقت والاستجابة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving it because the chart says so.",
+          ar: "تديه لأن الشارت بيقول كده."
+        },
+        {
+          en: "Telling the mother it is nothing to worry about.",
+          ar: "تقول للأم مفيش حاجة تقلق."
+        },
+        {
+          en: "Correcting the band quietly without reporting it.",
+          ar: "تصلح السوار بهدوء بدون تبليغ."
+        },
+        {
+          en: "Giving the 30 kg dose and watching for a reaction.",
+          ar: "تدي جرعة 30 كيلو وتراقب رد الفعل."
+        },
+        {
+          en: "Blaming the mother for asking.",
+          ar: "تلوم الأم لأنها سألت."
+        }
+      ],
+      escalate: [
+        {
+          en: "A dose that has already been given on a wrong weight needs the doctor at once, and the child is monitored for the effects.",
+          ar: "جرعة اتادت على وزن غلط محتاجة الطبيب فورًا، والطفلة بتتراقب للتأثيرات."
+        },
+        {
+          en: "Any medicine given to the wrong child needs the incident reported and the child reviewed at once.",
+          ar: "أي دوا اتدي لطفل غلط محتاج الواقعة تتبلغ والطفل يتراجع فورًا."
+        },
+        {
+          en: "A child who becomes drowsy, vomits repeatedly or has a change in breathing after a medicine needs the emergency call.",
+          ar: "طفلة بقت نعسانة، أو بترجع متكرر، أو تغير في التنفس بعد دوا، محتاجة نداء الطوارئ."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is the medicine right?",
+          qAr: "الدوا صح؟",
+          a: "Thank you for asking. It is not right yet: the band does not match her and the chart has the wrong weight, so I have stopped it and I am checking it again from the beginning.",
+          aAr: "شكرًا إنك سألتي. مش صح لسه: السوار مش بتاعها والشارت فيه وزن غلط، فوقفت الدوا وبعيد الفحص من الأول."
+        },
+        {
+          q: "Could she have been given the wrong dose?",
+          qAr: "كان ممكن تاخد جرعة غلط؟",
+          a: "Not today, because it was stopped before it was given. The weight on the chart is nearly double hers, so the dose on it would have been too much, and that is why the chart is being corrected and the incident reported.",
+          aAr: "النهاردة لأ، لأن الدوا اتوقف قبل ما يتدي. الوزن في الشارت تقريبًا ضعف وزنها، فالجرعة اللي فيه كانت هتبقى زيادة، وعشان كده الشارت بيتصلح والواقعة بتتبلغ."
+        },
+        {
+          q: "Does this happen often?",
+          qAr: "ده بيحصل كتير؟",
+          a: "Errors like this are reported so they can be fixed, and asking about the medicine is one of the checks that catches them. Please keep asking.",
+          aAr: "الأخطاء زي دي بتتبلغ عشان تتصلح، والسؤال عن الدوا واحد من الفحوصات اللي بتمسكها. سألي دايمًا."
+        }
+      ]
+    }
   }
 ];
