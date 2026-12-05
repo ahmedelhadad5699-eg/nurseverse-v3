@@ -8,19 +8,17 @@
 
 export type AiProviderId = 'groq' | 'openrouter' | 'google' | 'none';
 
-type Env = Record<string, string | undefined>;
-
-function readEnv(): Env {
-  // `process.env` is inlined by Metro for EXPO_PUBLIC_* names at build time.
-  return typeof process !== 'undefined' && process.env ? (process.env as Env) : {};
+// Metro only inlines a literal `process.env.EXPO_PUBLIC_*` reference, so each key
+// is read through its own literal. Reading process.env into a variable first
+// leaves the value undefined in the built bundle (found and fixed in Phase 6).
+function readKey(value: string | undefined): string {
+  return (value ?? '').trim();
 }
 
-const env = readEnv();
-
 export const AI_KEYS = {
-  groq: (env.EXPO_PUBLIC_GROQ_API_KEY ?? '').trim(),
-  openrouter: (env.EXPO_PUBLIC_OPENROUTER_API_KEY ?? '').trim(),
-  google: (env.EXPO_PUBLIC_GOOGLE_AI_KEY ?? '').trim(),
+  groq: readKey(process.env.EXPO_PUBLIC_GROQ_API_KEY),
+  openrouter: readKey(process.env.EXPO_PUBLIC_OPENROUTER_API_KEY),
+  google: readKey(process.env.EXPO_PUBLIC_GOOGLE_AI_KEY),
 };
 
 /** Order in which providers are tried when more than one is configured. */
@@ -28,10 +26,19 @@ export const PROVIDER_ORDER: Exclude<AiProviderId, 'none'>[] = ['groq', 'openrou
 
 /** Models used per provider (free tiers). Override with EXPO_PUBLIC_AI_MODEL. */
 export const AI_MODELS = {
-  groq: env.EXPO_PUBLIC_AI_MODEL ?? 'llama-3.1-8b-instant',
-  openrouter: env.EXPO_PUBLIC_AI_MODEL ?? 'meta-llama/llama-3.1-8b-instruct:free',
-  google: env.EXPO_PUBLIC_AI_MODEL ?? 'gemini-1.5-flash',
+  groq: process.env.EXPO_PUBLIC_AI_MODEL ?? 'llama-3.1-8b-instant',
+  openrouter: process.env.EXPO_PUBLIC_AI_MODEL ?? 'meta-llama/llama-3.1-8b-instruct:free',
+  google: process.env.EXPO_PUBLIC_AI_MODEL ?? 'gemini-flash-lite-latest',
 };
+
+/**
+ * Google retires model ids without notice (gemini-1.5-flash and gemini-2.0-flash
+ * now return 404), so the provider tries these in order until one answers.
+ */
+export const GOOGLE_MODEL_FALLBACKS = [
+  process.env.EXPO_PUBLIC_AI_MODEL ?? 'gemini-flash-lite-latest',
+  'gemini-flash-latest',
+];
 
 export const AI_ENDPOINTS = {
   groq: 'https://api.groq.com/openai/v1/chat/completions',

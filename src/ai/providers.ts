@@ -8,7 +8,7 @@
 // A provider never throws on quota or network failure: it returns null so the
 // engine can move to the next provider, and finally to the extractive fallback.
 
-import { AI_ENDPOINTS, AI_KEYS, AI_MODELS, PROVIDER_ORDER } from './config';
+import { AI_ENDPOINTS, AI_KEYS, AI_MODELS, GOOGLE_MODEL_FALLBACKS, PROVIDER_ORDER } from './config';
 import type { AiMessage, AiProvider, AiRequestOptions } from './types';
 
 type ChatResponse = {
@@ -60,35 +60,38 @@ const googleProvider: AiProvider = {
   id: 'google',
   isConfigured: () => AI_KEYS.google.length > 0,
   complete: async (messages, opts) => {
-    try {
-      const model = AI_MODELS.google;
-      const url = `${AI_ENDPOINTS.google}/${model}:generateContent?key=${AI_KEYS.google}`;
-      const system = messages.filter((m) => m.role === 'system').map((m) => m.content).join('\n');
-      const contents = messages
-        .filter((m) => m.role !== 'system')
-        .map((m) => ({ role: m.role === 'assistant' ? 'model' : 'user', parts: [{ text: m.content }] }));
-      const res = await fetch(url, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          systemInstruction: system ? { parts: [{ text: system }] } : undefined,
-          contents,
-          generationConfig: {
-            temperature: opts?.temperature ?? 0.2,
-            maxOutputTokens: opts?.maxTokens ?? 600,
-          },
-        }),
-      });
-      if (!res.ok) return null;
-      const data = (await res.json()) as {
-        candidates?: { content?: { parts?: { text?: string }[] } }[];
-      };
-      const text = data.candidates?.[0]?.content?.parts?.map((p) => p.text ?? '').join('').trim();
-      if (!text) return null;
-      return { text, model };
-    } catch {
-      return null;
+    const system = messages.filter((m) => m.role === 'system').map((m) => m.content).join('\n');
+    const contents = messages
+      .filter((m) => m.role !== 'system')
+      .map((m) => ({ role: m.role === 'assistant' ? 'model' : 'user', parts: [{ text: m.content }] }));
+    // Model ids get retired and rate-limited: try the list in order, and only
+    // give up when every model has answered badly.
+    for (const model of GOOGLE_MODEL_FALLBACKS) {
+      try {
+        const url = `${AI_ENDPOINTS.google}/${model}:generateContent?key=${AI_KEYS.google}`;
+        const res = await fetch(url, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            systemInstruction: system ? { parts: [{ text: system }] } : undefined,
+            contents,
+            generationConfig: {
+              temperature: opts?.temperature ?? 0.2,
+              maxOutputTokens: opts?.maxTokens ?? 600,
+            },
+          }),
+        });
+        if (!res.ok) continue;
+        const data = (await res.json()) as {
+          candidates?: { content?: { parts?: { text?: string }[] } }[];
+        };
+        const text = data.candidates?.[0]?.content?.parts?.map((p) => p.text ?? '').join('').trim();
+        if (text) return { text, model };
+      } catch {
+        // try the next model id
+      }
     }
+    return null;
   },
 };
 
