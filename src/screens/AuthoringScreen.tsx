@@ -21,6 +21,7 @@ import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
 import ScreenShell from '../components/ScreenShell';
 import { COLORS, FONT_SIZE, RADIUS, SPACING } from '../theme';
+import { recordModification } from '../engine/contentAudit';
 import {
   AUTHORING_SCHEMA,
   KIND_LABELS,
@@ -178,12 +179,45 @@ export default function AuthoringScreen({ navigation }: Props) {
   );
 
   const updateField = (key: string, value: string) => {
-    if (!selected) return;
+    if (!selected || !current) return;
     const spec = AUTHORING_SCHEMA[selected.kind].find((f) => f.key === key);
     const nextValue =
       spec && (spec.type === 'number' ? (value.trim() === '' ? '' : Number(value)) : value);
+    const fields = { ...selected.fields, [key]: nextValue };
+    // Editing approved or published content cannot leave the approval standing:
+    // the text a reviewer signed is not the text that would now be published. The
+    // record goes back to draft and the change is written into the trail.
+    const approved = current.record.stage === 'approved' || current.record.stage === 'published';
+    if (approved && session) {
+      // Item-level fields are not part of the record's clinical fields, so the
+      // edit is carried into the record's notes: the trail then says who changed
+      // which field from what to what, and recordModification clears the approval.
+      const label = spec?.label ?? key;
+      const trail = `${current.record.notes ? `${current.record.notes} ` : ''}Edited ${label}: ${String(
+        selected.fields[key] ?? '',
+      )} -> ${String(nextValue)}`;
+      const modification = recordModification(
+        current.record,
+        { ...current.record, notes: trail },
+        {
+          actor: session.displayName,
+          at: new Date().toISOString().slice(0, 10),
+          note: `Edited ${label} on approved content`,
+        },
+      );
+      if (modification.ok) {
+        const next = items.map((item) =>
+          item.id === selected.id ? { ...item, fields, record: modification.record } : item,
+        );
+        void persist(next);
+        setMessage(
+          'This content was approved. Editing it returned it to draft: it has to be reviewed again before it can be published.',
+        );
+        return;
+      }
+    }
     const next = items.map((item) =>
-      item.id === selected.id ? { ...item, fields: { ...item.fields, [key]: nextValue } } : item,
+      item.id === selected.id ? { ...item, fields } : item,
     );
     void persist(next);
     setMessage(null);
