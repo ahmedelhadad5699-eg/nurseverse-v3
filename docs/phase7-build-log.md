@@ -204,3 +204,44 @@ Screenshots: cloud-browser-20261205-101704.png (event queue with missed care), c
 the same run.
 
 Tests: 776 passing / 78 suites. tsc clean.
+
+## 7E — Adaptive Curriculum Engine (done)
+
+`src/engine/curriculum.ts` + 14 tests (`src/engine/curriculum.test.ts`) and
+`src/screens/CurriculumScreen.tsx`, reachable from More → Adaptive curriculum.
+
+- **Evidence, not completion.** Nothing in this engine reads lesson completion. A competency is
+  scored from recorded evidence only, recency-weighted on a 30-day half-life, and a lesson read
+  produces no evidence at all (its source weight is 0 in `evidence.ts`).
+- **Mastery has a requirement.** `DEFAULT_REQUIREMENT` = 3 separate results, from 2 different kinds
+  of activity, weighted score ≥ 70%, all within 45 days. `competent` needs all of it; `strong` needs
+  ≥ 85% and confidence ≥ 60. One easy quiz stays `developing` and the view states exactly what is
+  missing ("2 more recorded results; evidence from 1 more kind of activity; a score of at least 70%
+  (now 38%)"). That is the guard against false mastery, tested.
+- **Every number is explainable.** `explainCompetency` returns the concrete evidence rows behind a
+  competency — score, source, source id, age in days, weight and each row's share of the score — so
+  a competency change can always be traced to a specific activity.
+- **The loop.** `recommendNext` orders the weakest competencies first and returns, for each, the
+  evidence ids that justify it plus the real path from the content graph: lesson → question set →
+  skill → simulation → reassess.
+- **Reassessment.** `compareReassessment` compares before/after with a verdict; the screen shows
+  "since your last practice" (evidence older than 7 days versus everything) and reports the delta.
+- The screen shows: where you are (counts by state), what to do next (top three with reasons and
+  tappable real content), since your last practice, and every competency with state, score,
+  confidence, evidence count, trend, what is missing, and a tap-to-expand evidence trail.
+
+Verified live (deploy bb3d5b3): throwaway account, one activity (a 6-minute ward shift at 38%),
+then More → Adaptive curriculum. It read "0 strong · 0 competent · 5 developing · 0 with no
+evidence. 5 recorded results in total", recommended Patient assessment first with "38% from 1 result
+(unknown); 2 more recorded results; evidence from 1 more kind of activity; a score of at least 70%
+(now 38%)" and real steps (Pressure Injury Prevention lesson and question set, Oxygen therapy skill,
+DKA simulation, reassess), and the expanded competency showed the evidence row
+"38% · simulation · ward-v2-five-beds · 0 days old · weight 1.2". Screenshot:
+cloud-browser-20261205-102544.png. Account deleted, auth.users verified 0 in the same run.
+
+Also fixed in this phase: the ward V2 log repeated a ward-wide note once per bed ("Handover taken;
+allergies checked." three times). Ward-wide notes are now logged once; a test asserts it. The
+report's reasoning count was never inflated by it (it counts only choice entries), and a test now
+pins `handled` to a single handover.
+
+Tests: 791 passing / 79 suites. tsc clean.
