@@ -7390,7 +7390,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "الترطيب والحركة في الفرط"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 45-year-old woman is on the evening of her first day after a total thyroidectomy. She says her lips and fingertips are tingling and her hands feel stiff. When you tap her cheek in front of her ear, the corner of her mouth twitches. Her calcium is 1.85 and her neck dressing is dry.",
+      patientAr: "سيدة 45 سنة في مساء أول يوم بعد استئصال الغدة الدرقية بالكامل. بتقول شفايفها وأطراف صوابعها بتتنمل وإيديها بقت متيبسة. لما بتخبط على خدها قدام ودنها، طرف بقها بيتشنج. الكالسيوم 1.85 والشاش على رقبتها ناشف.",
+      vitals: [
+        {
+          label: "Calcium",
+          labelAr: "الكالسيوم",
+          value: "1.85 mmol/L"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "128/76 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Neck",
+          labelAr: "الرقبة",
+          value: "dressing dry, no swelling"
+        },
+        {
+          label: "Signs",
+          labelAr: "العلامات",
+          value: "perioral tingling, positive Chvostek"
+        }
+      ],
+      reasoningEn: "Tingling around the mouth and in the fingers with a positive Chvostek sign after thyroid surgery is hypocalcaemia from the parathyroid glands being disturbed, and the calcium of 1.85 confirms it. This is the complication that follows a neck operation, and it can progress from tingling to carpopedal spasm, seizures and a lengthened QT interval on the heart. The neck is checked at the same time for the other emergency after thyroid surgery, which is bleeding into the neck that can obstruct the airway.",
+      reasoningAr: "التنمل حوالين البق وفي الصوابع مع علامة تشفوستيك الموجبة بعد جراحة الغدة الدرقية هو نقص كالسيوم بسبب تأثر الغدد الجار درقية، والكالسيوم 1.85 بيأكده. دي المضاعفة اللي بتتبع عمليات الرقبة، وممكن تتطور من تنمل لتشنج اليدين والقدمين، وتشنجات، وطول فترة QT في القلب. والرقبة بتتفحص في نفس الوقت للطارئ التاني بعد جراحة الغدة، وهو النزيف في الرقبة اللي ممكن يسد مجرى الهوا.",
+      steps: [
+        {
+          en: "Look at the neck and the dressing first, listen for noisy breathing, and ask about difficulty swallowing, because an expanding haematoma is the airway emergency.",
+          ar: "بص على الرقبة والشاش الأول، واتسمع على تنفس بصوت، واسأل عن صعوبة البلع، لأن الورم الدموي المتزايد هو طارئ مجرى الهوا."
+        },
+        {
+          en: "Take a full set of observations and report the tingling, the positive sign and the calcium to the doctor now.",
+          ar: "خد ملاحظات كاملة وبلّغ الطبيب بالتنمل والعلامة الموجبة والكالسيوم حالًا."
+        },
+        {
+          en: "Get a cardiac monitor or a 12-lead ECG as ordered, and record the QT interval, because low calcium lengthens it.",
+          ar: "حط مراقبة قلبية أو رسم 12 خط زي الأمر، وسجّل فترة QT، لأن الكالسيوم الواطي بيطوّلها."
+        },
+        {
+          en: "Give the calcium exactly as prescribed: oral calcium with vitamin D for mild symptoms, or intravenous calcium slowly through a patent line with cardiac monitoring for severe symptoms, as the order says.",
+          ar: "ادي الكالسيوم زي ما اتكتب بالظبط: كالسيوم بالفم مع فيتامين د للأعراض البسيطة، أو كالسيوم وريدي ببطء من خط سليم مع مراقبة قلبية للأعراض الشديدة، زي الأمر."
+        },
+        {
+          en: "Keep her safe during the tingling and stiffness: call for help before she tries to walk, and keep the bed low with the call bell in reach.",
+          ar: "حافظ على سلامتها أثناء التنميل والتيبس: اطلب مساعدة قبل ما تحاول تمشي، وخلي السرير واطي وجرس النداء في متناول إيدها."
+        },
+        {
+          en: "Teach her what to report after discharge: tingling around the mouth, stiff hands, muscle cramps, or a twitching face, and when to come back.",
+          ar: "علّمها تبلّغ عن ايه بعد الخروج: تنمل حوالين البق، أو تيبس الإيدين، أو تشنجات عضلية، أو تشنج في الوش، وامتى ترجع."
+        },
+        {
+          en: "Record the calcium with its time, the symptoms, the treatment given and the response, and hand over that she is on calcium replacement.",
+          ar: "سجّل الكالسيوم بساعته، والأعراض، والعلاج اللي اتعطى، والاستجابة، وسلّم إنها على تعويض كالسيوم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Dismissing the tingling as anxiety after surgery.",
+          ar: "تعتبر التنمل قلق بعد العملية."
+        },
+        {
+          en: "Giving intravenous calcium as a fast push.",
+          ar: "تدي كالسيوم وريدي دفعة سريعة."
+        },
+        {
+          en: "Checking the calcium and not looking at the neck or the airway.",
+          ar: "تتأكد من الكالسيوم وما تبصش على الرقبة ولا مجرى الهوا."
+        },
+        {
+          en: "Not recording the QT interval when the calcium is low.",
+          ar: "ما تسجلش فترة QT والكالسيوم واطي."
+        },
+        {
+          en: "Letting her walk to the bathroom alone while her hands are stiffening.",
+          ar: "تسيها تمشي الحمام لوحدها وإيديها بتتيبس."
+        }
+      ],
+      escalate: [
+        {
+          en: "Neck swelling, noisy breathing, a hoarse voice or difficulty swallowing after thyroid surgery is an airway emergency and needs the team immediately.",
+          ar: "تورم في الرقبة، أو تنفس بصوت، أو صوت مبحوح، أو صعوبة بلع بعد جراحة الغدة طارئ مجرى هوا ومحتاج الفريق فورًا."
+        },
+        {
+          en: "Carpopedal spasm, a seizure, or a lengthening QT interval means the hypocalcaemia is severe and needs urgent treatment.",
+          ar: "تشنج اليدين والقدمين، أو تشنجات، أو طول فترة QT معناه إن نقص الكالسيوم شديد ومحتاج علاج عاجل."
+        },
+        {
+          en: "A calcium that keeps falling despite replacement needs the team the same shift, because the parathyroids may not be recovering.",
+          ar: "كالسيوم بيفضل ينزل رغم التعويض محتاج الفريق في نفس الشيفت، لأن الغدد الجار درقية ممكن ما تكونش بتستعيد شغلها."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does this happen after thyroid surgery?",
+          qAr: "ليه ده بيحصل بعد جراحة الغدة الدرقية؟",
+          a: "Because the parathyroid glands sit behind the thyroid and control calcium, and they can be bruised, devascularised or removed during the operation. That is why calcium is watched in the first days after this surgery.",
+          aAr: "لأن الغدد الجار درقية ورا الغدة الدرقية وبتتحكم في الكالسيوم، وممكن تتكدم أو تفقد ترويتها أو تتشال أثناء العملية. عشان كده الكالسيوم بيتراقب في أول أيام العملية دي."
+        },
+        {
+          q: "Why check the neck when the problem is calcium?",
+          qAr: "ليه تفحص الرقبة والمشكلة كالسيوم؟",
+          a: "Because two emergencies follow this operation and the other one - bleeding into the neck - kills faster by closing the airway. You check both at the same time; the tingling does not exclude a haematoma.",
+          aAr: "لأن طارئين بيتبعوا العملية دي، والتاني - النزيف في الرقبة - بيقتل أسرع بسد مجرى الهوا. بتفحص الاتنين مع بعض؛ التنمل مش بينفي الورم الدموي."
+        },
+        {
+          q: "What does the QT interval add?",
+          qAr: "فترة QT بتضيف ايه؟",
+          a: "It shows the calcium level is affecting the heart's electrical recovery, which is the step before a dangerous rhythm. It is the same principle as the ECG in a potassium problem.",
+          aAr: "بتوري إن مستوى الكالسيوم بيأثر على استعادة القلب الكهربية، وهي الخطوة اللي قبل نظم خطر. نفس المبدأ بتاع الرسم في مشكلة البوتاسيوم."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-033",
@@ -7490,7 +7624,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "علّم مصادر الغذاء والرابطات مع الطعام"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 58-year-old woman with severe pre-eclampsia is on a magnesium sulphate infusion. You are called because she is drowsy and her breathing has slowed. Her respiratory rate is 10, her oxygen saturation is 92%, her deep tendon reflexes cannot be elicited, and she has passed only 20 mL of urine in the last hour. The infusion is still running at the prescribed rate.",
+      patientAr: "سيدة 58 سنة عندها ما قبل تسمم حمل شديد وبتاخد تسريب كبريتات الماغنيسيوم. اتناديت لأنها نعسانة وتنفسها بقى بطيء. معدل تنفسها 10، وتشبع الأكسجين 92%، والمنعكسات الوترية مش موجودة، وعملت 20 مللي بول بس في آخر ساعة. التسريب لسه شغال على المعدل المكتوب.",
+      vitals: [
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "10/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "92% on air"
+        },
+        {
+          label: "Deep tendon reflexes",
+          labelAr: "المنعكسات الوترية",
+          value: "absent"
+        },
+        {
+          label: "Urine output",
+          labelAr: "البول",
+          value: "20 mL in the last hour"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "148/92 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Conscious level",
+          labelAr: "درجة الوعي",
+          value: "drowsy"
+        },
+        {
+          label: "Infusion",
+          labelAr: "التسريب",
+          value: "still running at prescribed rate"
+        }
+      ],
+      reasoningEn: "Drowsiness, a respiratory rate of 10, absent deep tendon reflexes and a falling urine output on a magnesium infusion is magnesium toxicity, and the reflexes are the earliest sign that the level is climbing. The urine output matters because magnesium is cleared by the kidneys, so a patient making little urine accumulates it. The first actions are to stop the infusion and get help, then give oxygen and the antidote the protocol names, which is calcium gluconate. The blood pressure being acceptable does not make this safe - the magnesium is protecting against seizures, and it is now poisoning her.",
+      reasoningAr: "النعاس، ومعدل تنفس 10، وغياب المنعكسات الوترية، وبول بينزل على تسريب ماغنيسيوم = تسمم ماغنيسيوم، والمنعكسات أول علامة إن المستوى بيطلع. البول مهم لأن الماغنيسيوم بيتخلص عن طريق الكلى، فمريضة بتعمل بول قليل بيتراكم عندها. أول تصرفين وقف التسريب وطلب مساعدة، وبعدها أكسجين والترياق اللي البروتوكول بيسميه، وهو جلوكونات الكالسيوم. الضغط المقبول مش بيخلي ده آمن - الماغنيسيوم بيحميها من التشنجات، وهو دلوقتي بيسممها.",
+      steps: [
+        {
+          en: "Stop the infusion immediately and call for help, and tell them the magnesium rate and when the last check of reflexes and respiration was done.",
+          ar: "وقّف التسريب فورًا واطلب مساعدة، وقول لهم معدل الماغنيسيوم وآخر مرة اتفحصت فيها المنعكسات والتنفس."
+        },
+        {
+          en: "Give oxygen to the target range and support her breathing while help comes, and stay with her.",
+          ar: "ادي أكسجين للمدى المستهدف وادعم تنفسها لحد ما المساعدة توصل، واقعد معاها."
+        },
+        {
+          en: "Give the antidote the protocol names - calcium gluconate - as prescribed, and record the time and the response.",
+          ar: "ادي الترياق اللي البروتوكول بيسميه - جلوكونات الكالسيوم - زي الأمر، وسجّل الساعة والاستجابة."
+        },
+        {
+          en: "Check and record the things magnesium affects: respiratory rate, oxygen saturation, deep tendon reflexes, conscious level and urine output, at the interval the protocol sets.",
+          ar: "افحص وسجّل الحاجات اللي الماغنيسيوم بيأثر عليها: معدل التنفس، والتشبع، والمنعكسات الوترية، ودرجة الوعي، والبول، في الميعاد اللي البروتوكول بيحدده."
+        },
+        {
+          en: "Report the low urine output with the toxicity, because it explains the accumulation and it may change the plan.",
+          ar: "بلّغ بالبول القليل مع التسمم، لأنه بيفسر التراكم وممكن يغيّر الخطة."
+        },
+        {
+          en: "Do not restart the infusion until the doctor reviews and writes a new rate, and record who decided and when.",
+          ar: "ما تشغّلش التسريب تاني لحد ما الطبيب يراجع ويكتب معدل جديد، وسجّل مين قرر وامتى."
+        },
+        {
+          en: "Hand over the toxicity, the antidote and the monitoring plan explicitly, because the next shift is the one that will recheck the level.",
+          ar: "سلّم التسمم والترياق وخطة المراقبة بوضوح، لأن الوردية الجاية هي اللي هتعيد قياس المستوى."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Continuing the infusion because the blood pressure is still in a range the protocol accepts.",
+          ar: "تكمّل التسريب لأن الضغط لسه في مدى البروتوكول بيقبله."
+        },
+        {
+          en: "Not checking the reflexes at the scheduled intervals, so the earliest sign is missed.",
+          ar: "ما تفحصش المنعكسات في المواعيد، فأول علامة تفوت."
+        },
+        {
+          en: "Ignoring the falling urine output, which is the reason the level climbed.",
+          ar: "تتجاهل البول اللي بينزل، وهو سبب طلوع المستوى."
+        },
+        {
+          en: "Giving more magnesium because the blood pressure is still high.",
+          ar: "تدي ماغنيسيوم أكتر لأن الضغط لسه عالي."
+        },
+        {
+          en: "Waiting for the doctor before stopping the infusion.",
+          ar: "تستنى الطبيب قبل ما توقف التسريب."
+        }
+      ],
+      escalate: [
+        {
+          en: "A respiratory rate below 12, absent reflexes, or a falling level of consciousness is severe toxicity and needs the emergency response and the antidote now.",
+          ar: "معدل تنفس أقل من 12، أو غياب المنعكسات، أو نزول درجة الوعي تسمم شديد ومحتاج الرد الطارئ والترياق حالًا."
+        },
+        {
+          en: "A urine output below about 30 mL an hour needs the team told, because magnesium is cleared by the kidney and will accumulate.",
+          ar: "بول أقل من حوالي 30 مللي في الساعة محتاج إبلاغ الفريق، لأن الماغنيسيوم بيتخلص عن طريق الكلى وهي تتراكم."
+        },
+        {
+          en: "A seizure, or a blood pressure that rises with headache and visual change, needs urgent obstetric review for the pre-eclampsia itself.",
+          ar: "تشنج، أو ضغط بيزيد مع صداع وتغير في الرؤية، محتاج مراجعة توليد عاجلة لما قبل التسمم نفسه."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why are the reflexes checked so often on this infusion?",
+          qAr: "ليه المنعكسات بتتفحص كتير على التسريب ده؟",
+          a: "Because they disappear before breathing is affected, so they are the early warning. By the time the respiratory rate is 10, the level has already been too high for a while.",
+          aAr: "لأنها بتختفي قبل ما التنفس يتأثر، فهي الإنذار المبكر. لما معدل التنفس يبقى 10، المستوى كان عالي بقاله فترة."
+        },
+        {
+          q: "Why does the urine output matter in magnesium toxicity?",
+          qAr: "ليه البول مهم في تسمم الماغنيسيوم؟",
+          a: "Because the kidneys remove magnesium, so a patient making little urine keeps every milligram she is given. Low output plus a standard infusion rate is how toxicity develops.",
+          aAr: "لأن الكلى هي اللي بتشيل الماغنيسيوم، فمريضة بتعمل بول قليل بتحتفظ بكل مليجرام بيتعطى. بول قليل مع معدل تسريب عادي هو الطريقة اللي التسمم بيتكوّن بيها."
+        },
+        {
+          q: "Why is the antidote not a substitute for stopping the infusion?",
+          qAr: "ليه الترياق مش بديل لوقف التسريب؟",
+          a: "Because the antidote counteracts the effect on the heart and muscles for a while, while the magnesium is still going in and accumulating. Stopping the source is the first step; the antidote buys time.",
+          aAr: "لأن الترياق بيعاكس التأثير على القلب والعضلات لفترة، والماغنيسيوم لسه داخل بيتراكم. وقف المصدر أول خطوة؛ والترياق بيشتري وقت."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-034",
@@ -7590,7 +7858,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "اجمع عينات منتصف التدفق بشكل صحيح"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 70-year-old woman is on day one after hip surgery with a urinary catheter in place. The chart shows 20 mL an hour for the last four hours, and the urine is dark with visible sediment. The catheter tubing disappears under her leg and the drainage bag is hanging on the bed rail at the level of the mattress. Her temperature is 37.9.",
+      patientAr: "سيدة 70 سنة في أول يوم بعد جراحة حوض وعندها قسطرة بولية. الكارت بيوري 20 مللي في الساعة لآخر أربع ساعات، والبول غامق وفيه رواسب باينة. أنبوب القسطرة داخل تحت رجلها، وكيس التصريف معلق على حاجز السرير في مستوى المرتبة. حرارتها 37.9.",
+      vitals: [
+        {
+          label: "Urine output",
+          labelAr: "البول",
+          value: "20 mL/hour for 4 hours"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.9 C"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "116/70 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "64 kg"
+        },
+        {
+          label: "Urine appearance",
+          labelAr: "شكل البول",
+          value: "dark with sediment"
+        },
+        {
+          label: "Bag position",
+          labelAr: "مكان الكيس",
+          value: "at mattress level"
+        },
+        {
+          label: "Tubing",
+          labelAr: "الأنبوب",
+          value: "passing under the leg"
+        }
+      ],
+      reasoningEn: "Twenty millilitres an hour for four hours is below the recognised adult minimum of about half a millilitre per kilogram per hour, which for her is around 32 mL an hour, so this is oliguria that needs explaining. Before assuming she is dry, check the plumbing: tubing kinked under the leg and a bag at mattress height both stop drainage, and the dark sediment suggests she may also have an infection. Normal adult urine output is about 1000 to 2000 mL in 24 hours, and what you record has to be the volume, not the fact that she passed urine.",
+      reasoningAr: "عشرين مللي في الساعة لأربع ساعات أقل من الحد الأدنى المعروف للبالغ وهو حوالي نص مللي لكل كيلو في الساعة، واللي يعني لها حوالي 32 مللي في الساعة، فده قلة بول محتاجة تفسير. قبل ما تفترض إنها ناشفة، اتشيك على التوصيلات: أنبوب متكسر تحت الرجل وكيس في مستوى المرتبة الاتنين بيوقفوا التصريف، والرواسب الغامقة بتقول إنه ممكن يكون فيه عدوى كمان. إخراج البول الطبيعي للبالغ حوالي 1000 لـ 2000 مللي في 24 ساعة، واللي بتسجله لازم يكون الحجم مش إنها عملت بول.",
+      steps: [
+        {
+          en: "Look at the whole system before the patient's fluid status: the catheter for kinks, the tubing route, and the bag below the level of the bladder.",
+          ar: "بص على النظام كله قبل حالة سوائل المريضة: القسطرة على أي كسر، ومسار الأنبوب، والكيس تحت مستوى المثانة."
+        },
+        {
+          en: "Reposition the tubing and the bag, then see whether urine flows, and record the volume that comes.",
+          ar: "عدّل الأنبوب والكيس، وبعدها شوف لو البول نزل، وسجّل الحجم اللي نزل."
+        },
+        {
+          en: "Palpate the lower abdomen and, if available, scan the bladder, to see whether it is distended or empty.",
+          ar: "اتحسس أسفل البطن، ولو متاح سونار للمثانة، تشوف إذا كانت منتفخة ولا فاضية."
+        },
+        {
+          en: "Measure the urine hourly and record the volume, the colour, the clarity and any sediment or smell, not just that she passed urine.",
+          ar: "قيس البول كل ساعة وسجّل الحجم واللون والصفاء وأي رواسب أو ريحة، مش إنها عملت بول بس."
+        },
+        {
+          en: "Report the four hours of low output with the temperature to the doctor, and ask whether a urine sample should be sent.",
+          ar: "بلّغ الطبيب بأربع ساعات بول قليل مع الحرارة، واسأل لو لازم تتبعت عينة بول."
+        },
+        {
+          en: "Encourage oral fluids if she is allowed them, and record the intake so the output can be compared with it.",
+          ar: "شجعها على السوائل بالفم لو مسموح، وسجّل المدخول عشان المخرج يتقارن بيه."
+        },
+        {
+          en: "Do not irrigate the catheter unless it is ordered, and record what you did and what changed.",
+          ar: "ما تغسلش القسطرة إلا لو اتكتب، وسجّل عملت ايه واتغير ايه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving intravenous fluid for low output before checking whether the catheter is draining.",
+          ar: "تدي محلول وريدي لبول قليل قبل ما تتأكد إن القسطرة بتصرّف."
+        },
+        {
+          en: "Hanging the drainage bag at mattress height or letting it touch the floor.",
+          ar: "تعلّق كيس التصريف في مستوى المرتبة أو تخليه يلمس الأرض."
+        },
+        {
+          en: "Recording 'urine passed' with no volume.",
+          ar: "تسجل \"عملت بول\" بدون حجم."
+        },
+        {
+          en: "Irrigating the catheter without an order.",
+          ar: "تغسل القسطرة بدون أمر."
+        },
+        {
+          en: "Ignoring the sediment and the temperature because the output improved after repositioning.",
+          ar: "تتجاهل الرواسب والحرارة لأن المخرج اتحسن بعد التعديل."
+        }
+      ],
+      escalate: [
+        {
+          en: "No urine at all, or a painful distended bladder, needs the doctor now, because the catheter may be blocked or misplaced.",
+          ar: "مفيش بول خالص، أو مثانة منتفخة ومؤلمة، محتاج الطبيب حالًا، لأن القسطرة ممكن تكون مسدودة أو في مكان غلط."
+        },
+        {
+          en: "A temperature with cloudy offensive urine and flank pain needs review for infection the same shift.",
+          ar: "حرارة مع بول عكر له ريحة وألم في الجناب محتاج مراجعة للعدوى في نفس الشيفت."
+        },
+        {
+          en: "Visible blood in the urine after surgery, or a falling blood pressure, needs the surgical team now.",
+          ar: "دم باين في البول بعد العملية، أو ضغط بينزل، محتاج فريق الجراحة حالًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What is checked first when the urine output falls - the patient or the catheter?",
+          qAr: "ايه اللي يتشيك الأول لما البول يقل - المريضة ولا القسطرة؟",
+          a: "The catheter and its plumbing, because a kinked tube or a bag at the wrong height produces the same number as a dehydrated patient and is fixed in seconds. Then you assess the patient.",
+          aAr: "القسطرة وتوصيلاتها، لأن أنبوب متكسر أو كيس في ارتفاع غلط بيدي نفس الرقم بتاع مريضة ناشفة وبيتصلح في ثواني. وبعدها تقيّم المريضة."
+        },
+        {
+          q: "Why does the bag have to stay below the bladder?",
+          qAr: "ليه الكيس لازم يفضل تحت المثانة؟",
+          a: "Because urine has to drain downhill by gravity, and a bag at mattress level lets urine sit in the tubing, which stunts drainage and encourages infection. It also must not touch the floor.",
+          aAr: "لأن البول لازم ينزل بانحدار بالجاذبية، وكيس في مستوى المرتبة بيخلي البول يقف في الأنبوب، فبيعوق التصريف ويشجع العدوى. وكمان ما يلمسش الأرض."
+        },
+        {
+          q: "Why is the volume more useful than the fact that she passed urine?",
+          qAr: "ليه الحجم أنفع من إنها عملت بول؟",
+          a: "Because 'passed urine' can mean 20 mL or 300 mL, and the clinical decision is completely different. Only a volume can be compared with the target and with the intake.",
+          aAr: "لأن \"عملت بول\" ممكن تعني 20 مللي أو 300 مللي، والقرار السريري مختلف تمامًا. الحجم بس هو اللي يتقارن بالهدف وبالمدخول."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-035",
@@ -7691,7 +8093,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "علّم القسطرة الذاتية المتقطعة عند الملاءمة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 76-year-old man with an enlarged prostate is brought in unable to pass urine for ten hours. He has severe lower abdominal pain, a tense swelling above his pubic bone, and he is restless. A bladder scan shows 900 mL. He takes an antihistamine for allergies and a cold remedy he bought himself.",
+      patientAr: "راجل 76 سنة عنده تضخم بروستاتا اتحضر مش قادر يعمل بول من عشر ساعات. عنده ألم شديد أسفل البطن، وانتفاخ مشدود فوق عظمة العانة، ومتوتر. السونار بيوري 900 مللي. بياخد مضاد هيستامين للحساسية ودواء برد اشتراه بنفسه.",
+      vitals: [
+        {
+          label: "Bladder scan",
+          labelAr: "سونار المثانة",
+          value: "900 mL"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "158/92 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "98/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.1 C"
+        },
+        {
+          label: "Pain",
+          labelAr: "الألم",
+          value: "severe suprapubic"
+        },
+        {
+          label: "Hours without urine",
+          labelAr: "ساعات بدون بول",
+          value: "10"
+        },
+        {
+          label: "Creatinine",
+          labelAr: "الكرياتينين",
+          value: "slightly raised"
+        },
+        {
+          label: "Abdomen",
+          labelAr: "البطن",
+          value: "tense suprapubic swelling"
+        }
+      ],
+      reasoningEn: "Painful inability to void with a tense swelling above the pubic bone and 900 mL on the scan is acute urinary retention, and it is relieved by catheterisation, which is a medical order rather than a nursing decision. His antihistamine and the cold remedy are both likely contributors, because anticholinergic medicines relax the bladder muscle. After drainage the thing to watch is post-obstructive diuresis: a kidney that has been blocked can pour out large volumes, and that is where the blood pressure and the electrolytes go wrong. Current guidance does not require clamping the catheter to drain slowly; the monitoring afterwards is what matters.",
+      reasoningAr: "عدم القدرة المؤلمة على التبول مع انتفاخ مشدود فوق عظمة العانة و900 مللي على السونار = احتباس بول حاد، وبيتفك بالقسطرة، وهي أمر طبي مش قرار تمريضي. مضاد الهيستامين ودواء البرد الاتنين مساهمين محتملين، لأن الأدوية المضادة للكولين بترخي عضلة المثانة. بعد التصريف اللي بيتابع هو إدرار البول بعد الانسداد: كلية كانت مسدودة ممكن تصب كميات كبيرة، وهناك الضغط والأملاح بيلخبطوا. الإرشادات الحالية مش بتطلب قفل القسطرة للتصريف البطيء؛ المتابعة بعدها هي المهمة.",
+      steps: [
+        {
+          en: "Assess and report: the pain, the bladder scan volume, the time since he last passed urine, and his observations, to the doctor now.",
+          ar: "قيّم وبلّغ: الألم، وحجم السونار، وآخر مرة عمل بول من امتى، وملاحظاته، للطبيب حالًا."
+        },
+        {
+          en: "Catheterise as ordered, using an aseptic technique and the catheter size the order names, and record the volume drained.",
+          ar: "اعمل قسطرة زي الأمر، بتقنية معقمة والمقاس اللي الأمر بيسميه، وسجّل الحجم اللي اتصرف."
+        },
+        {
+          en: "Measure the urine output hourly after drainage, and report a diuresis above the level your protocol names - commonly around 200 mL an hour for two hours or more.",
+          ar: "قيس البول كل ساعة بعد التصريف، وبلّغ عن إدرار فوق المستوى اللي بروتوكولك بيسميه - عادة حوالي 200 مللي في الساعة لساعتين أو أكتر."
+        },
+        {
+          en: "Check the blood pressure, pulse and conscious level during the diuresis, and watch for dizziness, because the circulation can drop.",
+          ar: "قيس الضغط والنبض ودرجة الوعي أثناء الإدرار، وراقب الدوخة، لأن الدورة ممكن تنزل."
+        },
+        {
+          en: "Ask for the electrolytes and kidney function to be checked, and report the results with the volume drained.",
+          ar: "اطلب قياس الأملاح ووظايف الكلى، وبلّغ بالنتايج مع الحجم اللي اتصرف."
+        },
+        {
+          en: "Review his medicines with the team, including the antihistamine and the cold remedy he bought, because anticholinergic drugs worsen retention.",
+          ar: "راجع أدويته مع الفريق، بما فيها مضاد الهيستامين ودواء البرد اللي اشتراه، لأن الأدوية المضادة للكولين بتزوّد الاحتباس."
+        },
+        {
+          en: "Teach him what to report after discharge: unable to pass urine, a growing lower abdominal pain, or a fever, and record the teaching.",
+          ar: "علّمه يبلّغ عن ايه بعد الخروج: مش قادر يعمل بول، أو ألم أسفل البطن بيكبر، أو حرارة، وسجّل التعليم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Clamping the catheter routinely to 'drain slowly', which current guidance does not require and which leaves him in retention longer.",
+          ar: "تقفل القسطرة روتيني \"لتصريف بطيء\"، والإرشادات الحالية مش بتطلبه وبتسيبه محتبس أطول."
+        },
+        {
+          en: "Not measuring the output after drainage, so post-obstructive diuresis is missed.",
+          ar: "ما تقيسش المخرج بعد التصريف، فإدرار ما بعد الانسداد يفوت."
+        },
+        {
+          en: "Leaving the antihistamine and the cold remedy in place.",
+          ar: "تسيب مضاد الهيستامين ودواء البرد مكانهم."
+        },
+        {
+          en: "Catheterising without an order because the patient is in pain.",
+          ar: "تعمل قسطرة بدون أمر لأن المريض بيوجع."
+        },
+        {
+          en: "Ignoring a fever or rigors after catheterisation, which can be urosepsis.",
+          ar: "تتجاهل حرارة أو رجفة بعد القسطرة، وده ممكن يكون إنتان بولي."
+        }
+      ],
+      escalate: [
+        {
+          en: "A diuresis with a falling blood pressure, dizziness or a rising creatinine needs the doctor the same shift.",
+          ar: "إدرار مع ضغط بينزل، أو دوخة، أو كرياتينين بيزيد، محتاج الطبيب في نفس الشيفت."
+        },
+        {
+          en: "Fever with rigors after catheterisation needs urgent review and cultures, because obstructed infected urine can become urosepsis quickly.",
+          ar: "حرارة مع رجفة بعد القسطرة محتاجة مراجعة عاجلة ومزارع، لأن بول مسدود ومصاب ممكن يبقى إنتان بولي بسرعة."
+        },
+        {
+          en: "Gross blood in the urine, or inability to pass the catheter, needs urology the same day.",
+          ar: "دم كثير في البول، أو عدم القدرة على تمرير القسطرة، محتاج مسالك بولية نفس اليوم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is retention a medical order rather than a nursing decision?",
+          qAr: "ليه الاحتباس أمر طبي مش قرار تمريضي؟",
+          a: "Because relieving it means inserting a catheter, choosing a size, and planning what happens to the urine and the electrolytes afterwards. The nurse's role is to recognise it, report it with the scan volume, and carry out the order safely.",
+          aAr: "لأن تفريغه معناه تركيب قسطرة، واختيار مقاس، وتخطيط للي هيحصل للبول والأملاح بعدها. دور الممرضة إنها تعرفه، وتبلّغ عنه بحجم السونار، وتنفذ الأمر بأمان."
+        },
+        {
+          q: "What is post-obstructive diuresis and why watch for it?",
+          qAr: "ايه إدرار ما بعد الانسداد وليه نراقبه؟",
+          a: "It is the large urine output that follows relief of a blockage, as the kidney dumps the fluid and solutes it retained. It can drop the blood pressure and the electrolytes, so the output, the pressure and the bloods are monitored together.",
+          aAr: "هو البول الكثير اللي بييجي بعد تفريغ الانسداد، لما الكلية ترمي السوائل والأملاح اللي حتفظت بيها. ممكن ينزّل الضغط والأملاح، فالمخرج والضغط والتحاليل بيتراقبوا مع بعض."
+        },
+        {
+          q: "Why do his own bought medicines matter here?",
+          qAr: "ليه أدويته اللي اشتراها بنفسه مهمة هنا؟",
+          a: "Because antihistamines and many cold remedies are anticholinergic, and anticholinergic drugs relax the bladder muscle and worsen retention in a man with an enlarged prostate. Removing them is part of preventing the next episode.",
+          aAr: "لأن مضادات الهيستامين وأدوية برد كتير مضادة للكولين، والمضادة للكولين بترخي عضلة المثانة وتزوّد الاحتباس في راجل عنده تضخم بروستاتا. شيلها جزء من منع النوبة الجاية."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-036",
