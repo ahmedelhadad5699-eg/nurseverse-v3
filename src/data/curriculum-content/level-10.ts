@@ -1994,7 +1994,140 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "وثّق الموافقة وأحل"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 35-year-old woman is 12 weeks pregnant and has been offered screening tests for her baby. She is anxious and says she wants the test that tells her for certain whether the baby is normal. She asks whether a good scan means the baby is fine.",
+      patientAr: "ست 35 سنة حامل في الأسبوع 12 واتعرضت عليها تحاليل تحري للبيبي. قلقانة وبتقول عايزة التحليل اللي يقولها بالتأكيد هل البيبي سليم. بتسأل هل الأشعة الكويسة معناها إن البيبي تمام.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "114/70 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "80/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "66 kg"
+        },
+        {
+          label: "Gestation",
+          labelAr: "عمر الحمل",
+          value: "12 weeks by dates"
+        },
+        {
+          label: "Urine protein",
+          labelAr: "بروتين البول",
+          value: "negative"
+        },
+        {
+          label: "Fetal heartbeat",
+          labelAr: "نبض الجنين",
+          value: "heard, regular"
+        }
+      ],
+      reasoningEn: "Screening and diagnosis are two different things, and the whole conversation depends on her understanding that: a screening test gives a chance, not an answer, and only a diagnostic test can say for certain. Her age is one of the reasons screening is offered, and the options have different detection rates, different timing and different risks, which is why the choice is hers after the explanation rather than a test booked by default. A normal scan is reassuring about what a scan can see, and it cannot see everything, so saying that plainly now prevents a promise she will hold us to later. The counselling is the intervention here, and it is recorded, along with her decision, whichever way it goes.",
+      reasoningAr: "التحري والتشخيص حاجتين مختلفتين، والمحادثة كلها بتعتمد على إنها تفهم ده: تحليل التحري بيدي احتمال مش جواب، والتحليل التشخيصي بس هو اللي يقول بالتأكيد. سنها واحد من أسباب عرض التحري، والخيارات ليها نسب كشف وتوقيت ومخاطر مختلفة، وعشان كده الاختيار ليها بعد الشرح مش تحليل بيتحجز تلقائي. الأشعة الطبيعية مطمنة في اللي الأشعة تقدر تشوفه، ومش بتشوف كل حاجة، وقول ده بصراحة دلوقتي بيمنع وعد هتتطالب بيه بعدين. الاستشارة هي التدخل هنا، وبتتسجل مع قرارها، أي كان الاتجاه.",
+      steps: [
+        {
+          en: "Ask what she already understands and what she is worried about, and record it, because the explanation starts from there.",
+          ar: "اسأل هي فاهمة ايه أصلًا وخايفة من ايه، وسجّله، لأن الشرح بيبدأ من هناك."
+        },
+        {
+          en: "Explain the difference between screening and diagnosis in plain words, with an example she can follow, and check she can repeat it back.",
+          ar: "اشرح الفرق بين التحري والتشخيص بكلام بسيط، بمثال تقدر تتابعه، واتأكد إنها تقدر تكرره."
+        },
+        {
+          en: "Lay out the options the guideline names with what each involves: what it measures, when it is done, what it detects and what it does not, and whether it carries a risk.",
+          ar: "اعرض الخيارات اللي الدليل بيسميها بكل واحد فيها: بيقيس ايه، وبيتعمل امتى، وبيكشف ايه ومش ايه، وهل فيه خطر."
+        },
+        {
+          en: "Say clearly that the choice is hers and that she can decline any of it, and record her decision without pressure.",
+          ar: "قول بوضوح إن الاختيار ليها وإنها تقدر ترفض أي حاجة، وسجّل قرارها بدون ضغط."
+        },
+        {
+          en: "Explain what a normal anomaly scan can and cannot see, so the reassurance is accurate and not a promise.",
+          ar: "اشرح الأشعة التشريحية الطبيعية بتشوف ايه ومش بتشوف ايه، عشان الطمأنة تبقى دقيقة مش وعد."
+        },
+        {
+          en: "Cover the monitoring in later pregnancy that the protocol names, and what it is for, so the plan is not a mystery.",
+          ar: "غطِّ المتابعة في آخر الحمل اللي البروتوكول بيسميها، وبتعمل ايه، عشان الخطة ما تبقاش غامضة."
+        },
+        {
+          en: "Report her decision and the counselling to the doctor, and record the referral and the timing so nothing is missed.",
+          ar: "بلّغ الطبيب بقرارها والاستشارة، وسجّل الإحالة والتوقيت عشان مفيش حاجة تتفوت."
+        },
+        {
+          en: "Give her the written information and a contact for questions, and set the follow-up.",
+          ar: "اديها المعلومات المكتوبة وجهة تواصل للأسئلة، وحدد المتابعة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her a screening test will tell her for certain.",
+          ar: "تقولها تحليل التحري هيقولها بالتأكيد."
+        },
+        {
+          en: "Telling her a normal scan means the baby is perfect.",
+          ar: "تقولها الأشعة الطبيعية معناها البيبي مثالي."
+        },
+        {
+          en: "Booking the test without asking whether she wants it.",
+          ar: "تحجز التحليل بدون سؤالها إذا كانت عايزة."
+        },
+        {
+          en: "Pushing her towards the test because of her age.",
+          ar: "تدفعها ناحية التحليل بسبب سنها."
+        },
+        {
+          en: "Giving the options as a list of names with no explanation.",
+          ar: "تعرض الخيارات كأسماء بدون شرح."
+        }
+      ],
+      escalate: [
+        {
+          en: "Bleeding, severe abdominal pain or a gush of fluid needs same-day review at any stage.",
+          ar: "نزيف، أو وجع شديد في البطن، أو نزول مية، محتاج مراجعة نفس اليوم في أي مرحلة."
+        },
+        {
+          en: "A baby that stops moving as usual after the stage the protocol names needs review the same day, not the next appointment.",
+          ar: "جنين بطّل يتحرك زي المعتاد بعد المرحلة اللي البروتوكول بيسميها محتاج مراجعة نفس اليوم، مش الميعاد الجاي."
+        },
+        {
+          en: "A severe headache, visual changes or swelling of the face and hands needs urgent review for pre-eclampsia.",
+          ar: "صداع شديد، أو تغير في الرؤية، أو تورم في الوش والإيدين، محتاج مراجعة عاجلة لتسمم الحمل."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Which test tells me for certain?",
+          qAr: "أنهي تحليل يقولي بالتأكيد؟",
+          a: "Only a diagnostic test can say for certain, and the options differ in what they detect and whether they carry a small risk. The screening tests give a chance, and a low chance is not a guarantee. Your doctor will explain which diagnostic test applies to your situation.",
+          aAr: "التحليل التشخيصي بس هو اللي يقول بالتأكيد، والخيارات بتختلف في اللي بتكشفه وفي وجود خطر صغير. تحاليل التحري بتدي احتمال، والاحتمال القليل مش ضمان. طبيبك هيشرح أي تحليل تشخيصي ينطبق على حالتك."
+        },
+        {
+          q: "So a good scan doesn't mean everything is fine?",
+          qAr: "يعني الأشعة الكويسة مش معناها كل حاجة تمام؟",
+          a: "It means the structures the scan can see look as expected at that stage. It cannot see everything, and some conditions only appear later or cannot be seen on a scan at all. That is why it is reassurance, not a guarantee.",
+          aAr: "معناها إن التراكيب اللي الأشعة تقدر تشوفها بتبان زي المتوقع في المرحلة دي. مش بتشوف كل حاجة، وبعض الحالات بتظهر بعدين أو مش بتتشاف في الأشعة أصلًا. عشان كده هي طمأنة مش ضمان."
+        },
+        {
+          q: "Can I say no to the tests?",
+          qAr: "أقدر أرفض التحاليل؟",
+          a: "Yes. All of it is a choice, and saying no is respected and recorded without pressure. What matters is that you understand what the test offers and what it does not, so the decision is yours.",
+          aAr: "أيوه. كلها اختيار، والرفض بيتحترم وبيتسجل بدون ضغط. المهم إنك تفهمي التحليل بيدي ايه ومش بيدي ايه، عشان القرار يبقى ليك."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-010",
@@ -2094,7 +2227,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "زيادة وزن مناسبة وإحالة لأخصائي عند الحاجة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 24-year-old woman is 18 weeks pregnant and has been eating very little because of nausea that has not settled. She does not eat meat, drinks tea with every meal, and has stopped her supplements because they made her sick. She is tired and her haemoglobin is low.",
+      patientAr: "ست 24 سنة حامل في الأسبوع 18 وبتاكل قليل جدًا بسبب غثيان مش بيهدى. مش بتاكل لحمة، وبتشرب شاي مع كل وجبة، ووقفت المكملات لأنها بتلوعها. تعبانة وهيموجلوبينها واطي.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "108/66 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "94/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.6 C"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "56 kg, down 1 kg"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "9.6 g/dL"
+        },
+        {
+          label: "MCV",
+          labelAr: "حجم الكرية",
+          value: "74 fL"
+        },
+        {
+          label: "Urine ketones",
+          labelAr: "الكيتونات في البول",
+          value: "trace"
+        },
+        {
+          label: "Diet",
+          labelAr: "الأكل",
+          value: "no meat, tea with meals"
+        }
+      ],
+      reasoningEn: "Her low haemoglobin with small cells is iron deficiency, and the reasons are in her history: little food because of the nausea, no meat, tea with every meal which blocks the iron from being absorbed, and supplements she stopped because they made her sick. Fixing the supplement is not a matter of telling her to take it: the form and the timing can be changed, and taken with food or at a different time it is often tolerated, which is the practical answer. The nausea itself needs treating rather than waiting, because a woman who cannot eat loses weight and her iron and her energy with it. The food advice has to fit her diet: plant sources of iron with a source of vitamin C, and tea and coffee away from meals.",
+      reasoningAr: "هيموجلوبينها الواطي مع كريات صغيرة = نقص حديد، والأسباب في تاريخها: أكل قليل بسبب الغثيان، ومفيش لحمة، وشاي مع كل وجبة بيمنع امتصاص الحديد، ومكملات وقفتها لأنها بتلوّعها. تصليح المكمل مش إنك تقولها خديه: الشكل والتوقيت يتغيروا، وبيتاخد مع أكل أو في وقت تاني وبيتحمل غالبًا، وده الجواب العملي. الغثيان نفسه محتاج علاج مش استنى، لأن ست مش قادرة تاكل بتنزل وزنها وحديدها وطاقتها معاه. نصيحة الأكل لازم تناسب نظامها: مصادر حديد نباتي مع مصدر فيتامين سي، والشاي والقهوة بعيد عن الوجبات.",
+      steps: [
+        {
+          en: "Report the haemoglobin, the MCV and the weight change to the doctor, and record the dietary history and the supplements she stopped.",
+          ar: "بلّغ الطبيب بالهيموجلوبين وحجم الكرية وتغير الوزن، وسجّل تاريخ الأكل والمكملات اللي وقفتها."
+        },
+        {
+          en: "Ask about the nausea properly: when it is worst, what she can keep down, and whether she is vomiting, and record it, because it is being treated, not tolerated.",
+          ar: "اسأل عن الغثيان صح: بيوحّش امتى، وبتقدر تحتفظ بإيه، وهل بترجع، وسجّله، لأنه بيتعالج مش بيتحمل."
+        },
+        {
+          en: "Cover the treatment the doctor orders for the nausea, with the timing and the form that suits her, and reassess the effect rather than assuming it worked.",
+          ar: "غطِّ العلاج اللي الطبيب بيطلبه للغثيان، بالتوقيت والشكل اللي يناسبها، وأعد تقييم التأثير بدل ما تفترض إنه اشتغل."
+        },
+        {
+          en: "Fix the iron practically: the form and the timing the protocol allows, taken with food or at a time she tolerates, and explain that the stool turns dark.",
+          ar: "صلّح الحديد عمليًا: الشكل والتوقيت اللي البروتوكول بيسمح بيهم، بيتاخد مع أكل أو في وقت تتحمله، واشرح إن البراز بيغمق."
+        },
+        {
+          en: "Teach the food that fits her diet: plant sources of iron with a source of vitamin C in the same meal, and tea and coffee at least an hour away from the iron-rich meal.",
+          ar: "علّمها الأكل اللي يناسب نظامها: مصادر حديد نباتي مع مصدر فيتامين سي في نفس الوجبة، والشاي والقهوة بعيد ساعة على الأقل عن وجبة الحديد."
+        },
+        {
+          en: "Cover the supplements she needs in pregnancy as the guideline says, and separate them from the ones that made her sick, because they are not all the same.",
+          ar: "غطِّ المكملات اللي محتاجاها في الحمل زي ما الدليل بيقول، وفرّق بينها وبين اللي لوّعتها، لأنهم مش كلهم زي بعض."
+        },
+        {
+          en: "Cover the food safety advice the protocol names, and the weight gain that is expected for her, so she has a target that is not a diet.",
+          ar: "غطِّ نصيحة سلامة الأكل اللي البروتوكول بيسميها، والزيادة المتوقعة لوزنها، عشان يبقى عندها هدف مش رجيم."
+        },
+        {
+          en: "Record the plan, the repeat blood test and the follow-up, and check she can repeat the two changes that matter most.",
+          ar: "سجّل الخطة وتحليل الدم المتكرر والمتابعة، واتأكد إنها تقدر تكرر أهم تغييرين."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her to just eat more without dealing with the nausea.",
+          ar: "تقولها تاكل أكتر وخلاص بدون علاج الغثيان."
+        },
+        {
+          en: "Telling her to take the iron and stopping there.",
+          ar: "تقولها تاخد الحديد وتقف عند كده."
+        },
+        {
+          en: "Telling her to drink less tea with no explanation of why.",
+          ar: "تقولها تقلل الشاي بدون شرح السبب."
+        },
+        {
+          en: "Advising a weight loss diet in pregnancy.",
+          ar: "تنصح برجيم تخسيس في الحمل."
+        },
+        {
+          en: "Assuming the supplement that made her sick is the only option.",
+          ar: "تفترض إن المكمل اللي لوّعها هو الخيار الوحيد."
+        }
+      ],
+      escalate: [
+        {
+          en: "Vomiting that stops her keeping any fluid down, weight loss, or a trace of ketones with a dry mouth needs same-day review for dehydration.",
+          ar: "ترجيع بيمنعها تحتفظ بأي سوائل، أو نزول وزن، أو كيتونات مع جفاف بق، محتاج مراجعة نفس اليوم للجفاف."
+        },
+        {
+          en: "A haemoglobin that keeps falling, breathlessness at rest or a racing heart needs urgent review.",
+          ar: "هيموجلوبين بيفضل ينزل، أو نهجان وهي ساكنة، أو نبض سريع جدًا، محتاج مراجعة عاجلة."
+        },
+        {
+          en: "Severe abdominal pain, bleeding or a fever needs same-day review.",
+          ar: "وجع شديد في البطن، أو نزيف، أو حرارة، محتاج مراجعة نفس اليوم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Do I have to eat meat?",
+          qAr: "لازم آكل لحمة؟",
+          a: "No. Iron is in plant foods too, like lentils, beans and dark green vegetables, and the key is eating them with something rich in vitamin C, like lemon or orange, in the same meal, because that helps the body absorb the iron. Tea and coffee in the same meal work against it.",
+          aAr: "لأ. الحديد موجود في أكل نباتي كمان، زي العدس والفاصوليا والخضرة الغامقة، والمفتاح إنك تاكليهم مع حاجة فيها فيتامين سي زي الليمون أو البرتقان في نفس الوجبة، لأن ده بيساعد الجسم يمتص الحديد. الشاي والقهوة في نفس الوجبة بيشتغلوا ضده."
+        },
+        {
+          q: "The supplements make me sick, what can I do?",
+          qAr: "المكملات بتلوّعني، أعمل ايه؟",
+          a: "Tell the team rather than stopping them, because the form and the timing can be changed and taken with food or at another time of day it is often tolerated. The nausea itself is treated as well, and once it is better the supplements are easier.",
+          aAr: "قولي للفريق بدل ما توقفيها، لأن الشكل والتوقيت بيتغيروا وبيتاخدوا مع أكل أو في وقت تاني من اليوم وبيتحملوا غالبًا. الغثيان نفسه بيتعالج كمان، ولما يبقى أحسن المكملات بتبقى أسهل."
+        },
+        {
+          q: "Why does tea matter?",
+          qAr: "الشاي بيفرق ليه؟",
+          a: "Because the substances in tea bind the iron in the food and stop it being absorbed, so the same meal gives less iron. Moving the tea an hour away from the iron-rich meal is a simple change that makes the food count.",
+          aAr: "لأن المواد اللي في الشاي بتربط الحديد اللي في الأكل وبتمنع امتصاصه، فنفس الوجبة بتدي حديد أقل. تحريك الشاي ساعة بعيد عن وجبة الحديد تغيير بسيط بيخلي الأكل يفرق."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-011",
@@ -2194,7 +2465,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "متابعة لارتفاع خطر القلب لاحقاً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 32-year-old woman is 30 weeks pregnant. She has had high blood pressure since before the pregnancy and takes a medicine for it. Today her reading is 148/96 and she has a mild headache. She has no visual changes, no abdominal pain and no swelling of the face. She asks whether she will have to stop her medicine because of the pregnancy.",
+      patientAr: "ست 32 سنة حامل في الأسبوع 30. عندها ضغط عالي من قبل الحمل وبتاخد دوا له. النهاردة قرايتها 148/96 وعندها صداع خفيف. مفيش تغير في الرؤية ولا وجع بطن ولا تورم في الوش. بتسأل هل لازم توقف دوا الضغط بسبب الحمل.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "148/96 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Urine protein",
+          labelAr: "بروتين البول",
+          value: "negative"
+        },
+        {
+          label: "Platelets",
+          labelAr: "الصفائح",
+          value: "240 x 10^9/L"
+        },
+        {
+          label: "Reflexes",
+          labelAr: "المنعكسات",
+          value: "normal"
+        },
+        {
+          label: "Fetal heartbeat",
+          labelAr: "نبض الجنين",
+          value: "regular, 140/min"
+        }
+      ],
+      reasoningEn: "High blood pressure in pregnancy is not stopped, it is controlled: the medicines used in pregnancy are chosen because they are safe for the baby, and stopping them risks the complications of high blood pressure for her and for the placenta. What is not safe are some of the medicines used outside pregnancy, which is why the list is reviewed by the doctor and never changed by the patient. Her reading of 148/96 with a mild headache is above the target and needs reporting and review the same day, with the urine, the bloods and the fetal monitoring the protocol names, because the question that matters is whether this is her long-standing blood pressure or whether pre-eclampsia is developing on top of it. The headache alone does not decide it, and neither does the reading alone.",
+      reasoningAr: "الضغط العالي في الحمل مش بيتوقف، بيتحكم فيه: الأدوية المستخدمة في الحمل بتختار لأنها آمنة على البيبي، ووقفها بيخاطر بمضاعفات الضغط عليها وعلى المشيمة. اللي مش آمن بعض الأدوية المستخدمة بره الحمل، وعشان كده القائمة بتراجعها الطبيبة وما تتغيرش بقرار المريضة. قرايتها 148/96 مع صداع خفيف فوق الهدف ومحتاجة تبليغ ومراجعة نفس اليوم، مع البول والتحاليل ومتابعة الجنين اللي البروتوكول بيسميها، لأن السؤال المهم هل ده ضغطها القديم ولا تسمم حمل بيتكوّن فوقه. الصداع لوحده مش بيقرر، ولا القراية لوحدها.",
+      steps: [
+        {
+          en: "Repeat the blood pressure properly after rest with the right cuff, and record both readings and the time, because the technique changes the number.",
+          ar: "أعد قياس الضغط صح بعد راحة بالكفة الصح، وسجّل القراءتين والوقت، لأن الطريقة بتغير الرقم."
+        },
+        {
+          en: "Report the reading and the headache to the doctor the same day, and ask for the review the protocol names, because this is not a wait-and-see reading.",
+          ar: "بلّغ الطبيب بالقراية والصداع نفس اليوم، واطلب المراجعة اللي البروتوكول بيسميها، لأن دي قراية مش بتستنى."
+        },
+        {
+          en: "Ask and record the symptoms that change the picture: visual changes, upper abdominal pain, sudden swelling of the face and hands, and reduced fetal movements.",
+          ar: "اسأل وسجّل الأعراض اللي بتغير الصورة: تغير في الرؤية، ووجع في أعلى البطن، وتورم مفاجئ في الوش والإيدين، وقلة حركة الجنين."
+        },
+        {
+          en: "Do the urine test and the bloods the protocol orders, and record the results and when they were sent, because the answer is in the trend not one value.",
+          ar: "اعمل تحليل البول والتحاليل اللي البروتوكول بيطلبها، وسجّل النتائج ووقت إرسالها، لأن الجواب في الاتجاه مش في رقم واحد."
+        },
+        {
+          en: "Monitor the baby as the protocol says and record the findings, and report a change immediately.",
+          ar: "راقب الجنين زي ما البروتوكول بيقول وسجّل النتائج، وبلّغ عن أي تغير فورًا."
+        },
+        {
+          en: "Answer her medicine question honestly: the medicine is not stopped in pregnancy, it is reviewed by the doctor and changed only if the protocol says it must be, and she should never stop it herself.",
+          ar: "جاوب سؤال الدوا بصدق: الدوا مش بيتوقف في الحمل، بيتراجع من الطبيب وبيتغير بس لو البروتوكول بيقول لازم، وممنوع توقفه بنفسها."
+        },
+        {
+          en: "Teach the warning signs that mean come in immediately, in words she can repeat to her family.",
+          ar: "علّمها علامات الخطر اللي معناها تيجي فورًا، بكلام تقدر تكرره لأهلها."
+        },
+        {
+          en: "Record the plan, the follow-up interval and the advice given, and make sure she knows where to go out of hours.",
+          ar: "سجّل الخطة وفاصل المتابعة والنصيحة، واتأكد إنها عارفة تروح فين بره المواعيد."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her to stop her blood pressure medicine because she is pregnant.",
+          ar: "تقولها توقف دوا الضغط لأنها حامل."
+        },
+        {
+          en: "Recording one reading and moving on.",
+          ar: "تسجّل قراية واحدة وتكمل."
+        },
+        {
+          en: "Reassuring her because the urine has no protein yet.",
+          ar: "تطمنها لأن البول لسه مفيش فيه بروتين."
+        },
+        {
+          en: "Treating the headache with a painkiller and not reporting the blood pressure.",
+          ar: "تعالج الصداع بمسكن وما تبلغش بالضغط."
+        },
+        {
+          en: "Telling her the blood pressure will settle after the birth so nothing is needed now.",
+          ar: "تقولها الضغط هيهدى بعد الولادة فمفيش حاجة مطلوبة دلوقتي."
+        }
+      ],
+      escalate: [
+        {
+          en: "A blood pressure of 160/110 or above, a severe headache, visual changes, upper abdominal pain or breathlessness needs immediate review and the emergency treatment the protocol names.",
+          ar: "ضغط 160/110 أو أكتر، أو صداع شديد، أو تغير في الرؤية، أو وجع في أعلى البطن، أو نهجان، محتاج مراجعة فورية والعلاج الطارئ اللي البروتوكول بيسميه."
+        },
+        {
+          en: "Reduced or absent fetal movements needs review the same day, whatever the blood pressure is.",
+          ar: "قلة أو غياب حركة الجنين محتاج مراجعة نفس اليوم، أي كان الضغط."
+        },
+        {
+          en: "Bleeding, a gush of fluid or regular contractions before term need immediate review.",
+          ar: "نزيف، أو نزول مية، أو انقباضات منتظمة قبل الميعاد، محتاج مراجعة فورية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Do I have to stop my medicine?",
+          qAr: "لازم أوقف الدوا؟",
+          a: "No. The medicine is what keeps your blood pressure in the range that is safer for you and for the placenta, and the ones used in pregnancy are chosen because they are safe for the baby. The doctor reviews it and changes it only if it must change. Stopping it yourself is the risk.",
+          aAr: "لأ. الدوا هو اللي بيخلي ضغطك في المدى الأأمن ليك وللمشيمة، واللي بيتستخدم في الحمل بيتختار لأنه آمن على البيبي. الطبيب بيراجعه وبيغيره بس لو لازم يتغير. وقفه بنفسك هو الخطر."
+        },
+        {
+          q: "Does a headache mean pre-eclampsia?",
+          qAr: "الصداع معناه تسمم حمل؟",
+          a: "Not on its own. A headache is common in pregnancy, but with a raised blood pressure it is one of the symptoms that means the picture has to be checked the same day, with the urine and the bloods. The answer comes from the whole picture, not one symptom.",
+          aAr: "مش لوحده. الصداع شائع في الحمل، لكن مع ضغط عالي هو واحد من الأعراض اللي معناها الصورة لازم تتفحص نفس اليوم، بالبول والتحاليل. الجواب بييجي من الصورة كلها مش عرض واحد."
+        },
+        {
+          q: "Will it go away after the birth?",
+          qAr: "هيروح بعد الولادة؟",
+          a: "Blood pressure that was high before pregnancy usually stays and needs follow-up after the birth, and one that came with the pregnancy usually settles over the weeks after delivery. Either way it is checked after the birth rather than assumed.",
+          aAr: "الضغط اللي كان عالي قبل الحمل عادة بيفضل ومحتاج متابعة بعد الولادة، واللي جه مع الحمل عادة بيهدى في الأسابيع اللي بعد الولادة. في الحالتين بيتفحص بعد الولادة مش بيتفترض."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-012",
@@ -2295,7 +2704,150 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "أبلغ عن قلة البول وضيق النفس والتشوش وارتفاع الضغط"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 29-year-old woman is 34 weeks pregnant with her first baby. She comes in with a severe headache that will not go, flashing lights in front of her eyes, and pain under her ribs on the right. Her face and hands are swollen. Her blood pressure is 164/108 and there is protein in her urine.",
+      patientAr: "ست 29 سنة حامل في الأسبوع 34 بأول بيبي. جاية بصداع شديد مش بيروح، وإضاءة بتلمع قدام عينيها، ووجع تحت ضلوعها على اليمين. وشها وإيديها متورمين. ضغطها 164/108 وفيه بروتين في البول.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "164/108 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Urine protein",
+          labelAr: "بروتين البول",
+          value: "2+ on dipstick"
+        },
+        {
+          label: "Reflexes",
+          labelAr: "المنعكسات",
+          value: "brisk"
+        },
+        {
+          label: "Platelets",
+          labelAr: "الصفائح",
+          value: "98 x 10^9/L"
+        },
+        {
+          label: "Fetal heartbeat",
+          labelAr: "نبض الجنين",
+          value: "150/min, no accelerations"
+        }
+      ],
+      reasoningEn: "This is severe pre-eclampsia: a high blood pressure with protein in the urine, a headache that will not go, visual disturbance, pain under the ribs, swelling of the face and hands, brisk reflexes and a falling platelet count. It is an emergency for two patients at once, because the same process that damages her can reduce the blood flow to the placenta, which is why the fetal heart is not showing the accelerations it should. The treatment is the medicines that lower the blood pressure and prevent fits, close monitoring, and the decision about delivery, which is made by the senior team and is often the only real cure. Nothing here is watched at home and nothing waits for the next clinic visit.",
+      reasoningAr: "ده تسمم حمل شديد: ضغط عالي مع بروتين في البول، وصداع مش بيروح، واضطراب في الرؤية، ووجع تحت الضلوع، وتورم في الوش والإيدين، ومنعكسات نشطة، وصفائح بتنزل. طوارئ لمريضتين في نفس الوقت، لأن نفس العملية اللي بتأذيها ممكن تقلل الدم للمشيمة، وعشان كده نبض الجنين مش بيوري التسارعات المفروضة. العلاج هو الأدوية اللي بتنزل الضغط وتمنع التشنجات، ومتابعة قريبة، وقرار الولادة اللي بيتاخد من الفريق الكبير وغالبًا هو العلاج الحقيقي الوحيد. مفيش حاجة هنا بتتراقب في البيت ومفيش حاجة بتستنى زيارة العيادة الجاية.",
+      steps: [
+        {
+          en: "Call the doctor and the senior team immediately and say severe pre-eclampsia, and stay with her, because this is the emergency the protocol names.",
+          ar: "نادي الطبيب والفريق الكبير فورًا وقول تسمم حمل شديد، وافضل معاها، لأن دي الطوارئ اللي البروتوكول بيسميها."
+        },
+        {
+          en: "Take and record the full observations, the urine protein and the reflexes, and repeat the blood pressure at the interval the protocol sets.",
+          ar: "خد وسجّل العلامات كاملة، وبروتين البول والمنعكسات، وأعد الضغط في الفاصل اللي البروتوكول بيحدده."
+        },
+        {
+          en: "Give the medicines the protocol orders for the blood pressure and for preventing fits exactly as prescribed, with the times recorded, and report any delay.",
+          ar: "ادي الأدوية اللي البروتوكول بيطلبها للضغط ولمنع التشنجات زي ما موصوف بالظبط، بالأوقات مسجلة، وبلّغ عن أي تأخير."
+        },
+        {
+          en: "Set up the close monitoring the protocol requires: the blood pressure, the urine output, the bloods, the breathing and the reflexes, and record each reading with its time.",
+          ar: "جهّز المتابعة القريبة اللي البروتوكول بيطلبها: الضغط، وكمية البول، والتحاليل، والتنفس، والمنعكسات، وسجّل كل قراية بوقتها."
+        },
+        {
+          en: "Monitor the baby as the protocol says and report a tracing that is not reassuring at once, because the placenta is at risk too.",
+          ar: "راقب الجنين زي ما البروتوكول بيقول وبلّغ فورًا عن رسم مش مطمن، لأن المشيمة في خطر كمان."
+        },
+        {
+          en: "Prepare for the possibility of delivery as the team decides, and cover what that means for her and the baby at this stage, with the neonatal team involved as the protocol says.",
+          ar: "استعد لاحتمال الولادة زي ما الفريق بيقرر، وغطِّ معناها ليها وللبيبي في المرحلة دي، مع إشراك فريق حديثي الولادة زي ما البروتوكول بيقول."
+        },
+        {
+          en: "Keep her calm and informed in short sentences, keep the room quiet and dim, and record what was explained to her and her family.",
+          ar: "خليها هادية ومطمنة بجمل قصيرة، وخلي الأوضة هادية وإضاءتها خفيفة، وسجّل اللي اتشرح ليها ولأهلها."
+        },
+        {
+          en: "Record everything, hand over with the times, the readings and the medicines given, and stay until the senior team takes over.",
+          ar: "سجّل كل حاجة، وسلّم بالأوقات والقراءات والأدوية اللي اتدت، وافضل لحد ما الفريق الكبير يستلم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving a painkiller for the headache and waiting to see.",
+          ar: "تدي مسكن للصداع وتستنى تشوف."
+        },
+        {
+          en: "Sending her home to rest because she is not in labour.",
+          ar: "تبعتها البيت ترتاح لأنها مش في ولادة."
+        },
+        {
+          en: "Giving the blood pressure medicine late because the chart was busy.",
+          ar: "تدي دوا الضغط متأخر لأن الشارت كان مشغول."
+        },
+        {
+          en: "Monitoring the mother and not the baby.",
+          ar: "تراقب الأم ومتراقبش الجنين."
+        },
+        {
+          en: "Leaving her alone because she is stable for the moment.",
+          ar: "تسيبها لوحدها لأنها مستقرة في اللحظة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A fit, a blood pressure that stays at 160/110 or above, breathlessness, or a falling urine output needs immediate senior review.",
+          ar: "تشنج، أو ضغط بيفضل 160/110 أو أكتر، أو نهجان، أو بول بيقل، محتاج مراجعة senior فورية."
+        },
+        {
+          en: "A fetal tracing that is not reassuring, or reduced movements, needs the delivery decision reviewed immediately.",
+          ar: "رسم جنين مش مطمن، أو قلة حركة، محتاج مراجعة قرار الولادة فورًا."
+        },
+        {
+          en: "Sudden severe upper abdominal pain, or bleeding, needs immediate review, because the liver and the placenta are both at risk.",
+          ar: "وجع شديد مفاجئ في أعلى البطن، أو نزيف، محتاج مراجعة فورية، لأن الكبد والمشيمة في خطر."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why can't I just go home and rest?",
+          qAr: "ليه ما اقدرش أروح أرتاح في البيت؟",
+          a: "Because this is severe pre-eclampsia, and it can progress to a fit or to damage of the liver, the kidneys and the placenta within hours. It needs medicines, close monitoring and a decision about delivery, and none of that can be done at home.",
+          aAr: "لأن ده تسمم حمل شديد، وممكن يتطور لتشنج أو أذى في الكبد والكلى والمشيمة في ساعات. محتاج أدوية ومتابعة قريبة وقرار عن الولادة، ومفيش حاجة من دول تتعمل في البيت."
+        },
+        {
+          q: "Is the baby in danger?",
+          qAr: "البيبي في خطر؟",
+          a: "The same condition that is affecting you can reduce the blood flow to the placenta, which is why the baby is monitored closely and why delivery is sometimes the safest thing for both of you. The team watching both of you decides the timing.",
+          aAr: "نفس الحالة اللي بتأذيك ممكن تقلل الدم للمشيمة، وعشان كده الجنين بيتراقب قريب، والولادة أحيانًا بتكون الأأمن ليكم الاتنين. الفريق اللي بيراقبكم هو اللي بيقرر التوقيت."
+        },
+        {
+          q: "Why is the room dark and quiet?",
+          qAr: "ليه الأوضة مضلمة وهادية؟",
+          a: "Because with brisk reflexes and a severe headache the risk of a fit is real, and a calm, dim, quiet room lowers the stimulation that can trigger one. It is part of the treatment, not just comfort.",
+          aAr: "لأن مع المنعكسات النشطة والصداع الشديد خطر التشنج حقيقي، والأوضة الهادية المضلمة بتقلل التحفيز اللي ممكن يثيره. ده جزء من العلاج مش رفاهية."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-013",
