@@ -13,7 +13,7 @@ const FEATURES: { icon: IconName; lines: [string, string] }[] = [
   { icon: 'school-outline', lines: ['Interactive', 'Lessons'] },
   { icon: 'clipboard-outline', lines: ['Practice', '& Assessments'] },
   { icon: 'trophy-outline', lines: ['Points, Badges', '& Progress'] },
-  { icon: 'globe-outline', lines: ['Global', 'Certifications'] },
+  { icon: 'ribbon-outline', lines: ['Completion', 'certificates'] },
 ];
 
 /**
