@@ -1975,7 +1975,141 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "أبلغ عن الحمى وضيق النفس والتورم"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 72-year-old man is on his first day after an aortic valve replacement with a mechanical valve. He came in with exertional syncope and severe aortic stenosis. He is on a heparin infusion while warfarin is started, and his INR today is 1.4. He asks when he can stop the blood thinner, because his neighbour stopped his after three months.",
+      patientAr: "راجل 72 سنة في أول يوم بعد تركيب صمام أبهر ميكانيكي. جه بإغماء مع المجهود وتضيق شديد في الصمام الأبهر. هو على تسريب هيبارين والورفارين بدأ، والـ INR النهارده 1.4. بيسأل امتى يقدر يوقف مسيل الدم، لأن جاره وقفه بعد تلات شهور.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "112/64 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "92/min, irregular"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on 2 L/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.4 C"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "9.8 g/dL"
+        },
+        {
+          label: "INR",
+          labelAr: "زمن البروثرومبين",
+          value: "1.4"
+        },
+        {
+          label: "Chest drain",
+          labelAr: "مصرف الصدر",
+          value: "120 mL in 8 hours"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "78 kg"
+        }
+      ],
+      reasoningEn: "A mechanical valve is a foreign surface in the blood, and clot forms on it within hours, so the anticoagulant is not a course he finishes - it is what keeps the valve from throwing a clot to his brain. The usual target for an aortic mechanical valve is an INR of about 2.0 to 3.0, higher for a mitral valve, and his own team's protocol sets the figure. Warfarin takes several days to work because the clotting factors it lowers have different half-lives, which is why the heparin runs alongside it until the INR is in range. His neighbour's three months almost certainly refers to a tissue valve or a different situation, and dismissing the story loses him; explaining the difference keeps him.",
+      reasoningAr: "الصمام الميكانيكي سطح غريب في الدم، والجلطة بتتكون عليه في ساعات، فمسيل الدم مش كورس بيخلص - هو اللي بيمنع الصمام من إنه يرمي جلطة على مخه. الهدف المعتاد لصمام أبهر ميكانيكي INR حوالي 2.0 لـ 3.0، وأعلى لصمام التاجي، وبروتوكول فريقه هو اللي بيحدد الرقم. الورفارين بياخد كام يوم لحد ما يشتغل لأن عوامل التجلط اللي بيقللها ليها أنصاف أعمار مختلفة، وعشان كده الهيبارين ماشي معاه لحد ما الـ INR يبقى في المدى. اللي جاره عمله في تلات شهور غالبًا صمام نسيجي أو حالة مختلفة، ورفض الحكاية بيخسّره؛ توضيح الفرق هو اللي بيكسبه.",
+      steps: [
+        {
+          en: "Check and record the observations, the drain volume and the wound, and report the INR of 1.4 with the heparin rate so the bridge is continued deliberately rather than assumed.",
+          ar: "اتشيك وسجّل العلامات وكمية المصرف والجرح، وبلّغ بالـ INR 1.4 مع معدل الهيبارين عشان الجسر يكمل بوعي مش بافتراض."
+        },
+        {
+          en: "Explain why the anticoagulant is lifelong with a mechanical valve, and that a tissue valve is the one that sometimes avoids it, so his neighbour's story is answered rather than brushed off.",
+          ar: "اشرح ليه مسيل الدم مدى الحياة مع الصمام الميكانيكي، وإن الصمام النسيجي هو اللي أحيانًا بيستغنى عنه، فحكاية جاره تتجاوب مش تتكنس."
+        },
+        {
+          en: "Teach the bleeding signs that mean call: black or bloody stools, blood in the urine, bruising without a knock, a nosebleed that will not stop, and any bang on the head.",
+          ar: "علّمه علامات النزيف اللي معناها يتصل: براز أسود أو فيه دم، دم في البول، كدمات بدون خبطة، رعاف مش بيقف، وأي خبطة على الراس."
+        },
+        {
+          en: "Teach what moves the INR: a new antibiotic, painkillers like ibuprofen, big changes in leafy greens or alcohol, and any new medicine including herbal ones, all of which need telling to the team first.",
+          ar: "علّمه اللي بيحرك الـ INR: مضاد حيوي جديد، مسكنات زي الإيبوبروفين، تغيير كبير في الخضار الورقي أو الكحول، وأي دوا جديد بما فيه الأعشاب، وكلها لازم تتبلغ للفريق الأول."
+        },
+        {
+          en: "Give him the monitoring plan and the target in writing, with the number his team sets, and say plainly that the figure is set by protocol and not by how he feels.",
+          ar: "اديه خطة المتابعة والهدف مكتوبين، بالرقم اللي فريقه بيحدده، وقول بوضوح إن الرقم بيحدده البروتوكول مش إحساسه."
+        },
+        {
+          en: "Set the sternal precautions for day one: no pulling himself up on his arms, no lifting more than the team allows, splint the chest with a pillow for coughing and moving, and walk with help.",
+          ar: "حدد احتياطات القص في اليوم الأول: ما يشدش نفسه بإيديه، وما يشيلش أكتر من اللي الفريق بيسمح بيه، ويسند صدره بمخدة وقت الكحة والحركة، ويمشي بمساعدة."
+        },
+        {
+          en: "Cover valve protection: tell every dentist and doctor about the valve before any procedure, keep teeth and skin clean, and confirm the follow-up and the INR check are booked before he leaves.",
+          ar: "غطِّ حماية الصمام: يبلّغ كل دكتور سنان وكل طبيب عن الصمام قبل أي إجراء، ويحافظ على سنانه وجلده نضاف، ويتأكد إن المتابعة وتحليل الـ INR محجوزين قبل ما يمشي."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling him he can stop the anticoagulant once he feels well and the wound has healed.",
+          ar: "تقول له يقدر يوقف مسيل الدم لما يحس إنه كويس والجرح يطيب."
+        },
+        {
+          en: "Accepting the neighbour's three months as if it applied to a mechanical valve.",
+          ar: "تقبل تلات شهور بتاعة جاره كأنها بتنطبق على صمام ميكانيكي."
+        },
+        {
+          en: "Not reporting an INR below target on day one of a heparin bridge.",
+          ar: "ما تبلّغش عن INR أقل من الهدف في أول يوم من جسر الهيبارين."
+        },
+        {
+          en: "Teaching the bleeding signs but not the drug and food interactions that change the INR.",
+          ar: "تعلّم علامات النزيف وتسيب تفاعلات الأدوية والأكل اللي بتغير الـ INR."
+        },
+        {
+          en: "Letting him push himself up on his arms to get out of bed on the first day.",
+          ar: "تسيبه يشد نفسه بإيديه عشان يقعد في أول يوم."
+        }
+      ],
+      escalate: [
+        {
+          en: "A drain that suddenly stops with a rising pulse and falling blood pressure, or bleeding faster than the team's limit, needs urgent review for tamponade or bleeding.",
+          ar: "مصرف بيقف فجأة مع نبض بيزيد وضغط بينزل، أو نزيف أسرع من حد الفريق، محتاج مراجعة عاجلة لاستسقاء قلبي أو نزيف."
+        },
+        {
+          en: "Any new confusion, one-sided weakness, a drooping face or slurred speech needs urgent assessment for a clot or a bleed in the brain.",
+          ar: "أي تشوش جديد، أو ضعف في ناحية، أو ميل في الوش، أو كلام متلخبط محتاج تقييم عاجل لجلطة أو نزيف في المخ."
+        },
+        {
+          en: "Black stools, vomited blood, a fall or a bang on the head, or bleeding that will not stop means the anticoagulation needs urgent review.",
+          ar: "براز أسود، أو ترجيع دم، أو وقعة أو خبطة على الراس، أو نزيف مش بيقف معناها إن مضاد التجلط محتاج مراجعة عاجلة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is it for life with this valve?",
+          qAr: "ليه مدى الحياة مع الصمام ده؟",
+          a: "Because the valve is an artificial surface that blood clots on continuously. Stop the anticoagulant and the risk of a stroke or a blocked valve returns within days. A tissue valve is the one that may avoid long-term anticoagulation, at the cost of wearing out.",
+          aAr: "لأن الصمام سطح صناعي الدم بيتجلط عليه باستمرار. لو وقف مسيل الدم يرجع خطر الجلطة أو انسداد الصمام في أيام. الصمام النسيجي هو اللي ممكن يستغنى عن مضاد التجلط طويل المدى، بس بيستهلك."
+        },
+        {
+          q: "Why is he on heparin as well as warfarin?",
+          qAr: "ليه هو على هيبارين وكمان وارفارين؟",
+          a: "Warfarin takes several days to reach a full effect, and in the first days it can even push clotting the other way. The heparin covers that gap and is stopped once the INR has been in range, usually on two consecutive readings, as the protocol says.",
+          aAr: "الورفارين بياخد كام يوم لحد ما يشتغل كامل، وفي أول أيام ممكن يميل بالتجلط للناحية التانية. الهيبارين بيغطي الفراغ ده وبيتوقف لما الـ INR يبقى في المدى، عادة في قراءتين ورا بعض، زي ما البروتوكول بيقول."
+        },
+        {
+          q: "What would you check before his next heparin dose?",
+          qAr: "هتشيك على ايه قبل جرعة الهيبارين الجاية؟",
+          a: "The INR result, the current rate and the last rate change, any bleeding or new bruising, the platelet count because heparin can drop it, and whether the plan has changed on the round.",
+          aAr: "نتيجة الـ INR، والمعدل الحالي وآخر تغيير فيه، وأي نزيف أو كدمات جديدة، وعدد الصفائح لأن الهيبارين ممكن يقللها، وهل الخطة اتغيرت في الجولة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-010",
@@ -2075,7 +2209,146 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "الوقاية محصورة بالأعلى خطراً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 34-year-old man comes in with two weeks of fever, night sweats and weight loss. He injects drugs and has been reusing needles. He has a new murmur that was not in his old notes, and he looks unwell. The team suspects infective endocarditis and wants blood cultures and antibiotics.",
+      patientAr: "راجل 34 سنة جاي بحرارة أسبوعين وتعرق ليلي ونزول وزن. بياخد مخدرات بالحقن وبيعيد استخدام السرنجات. عنده نفخة جديدة مش موجودة في أوراقه القديمة، وشكله تعبان. الفريق شاكك في التهاب شغاف إنتاني وعايز يحلل دم ومضاد حيوي.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "39.2 C"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "112/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "104/62 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "22/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "95% on air"
+        },
+        {
+          label: "White cell count",
+          labelAr: "كرات الدم البيضاء",
+          value: "15.2 x10^9/L"
+        },
+        {
+          label: "CRP",
+          labelAr: "بروتين سي التفاعلي",
+          value: "180 mg/L"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "9.4 g/dL"
+        },
+        {
+          label: "Creatinine",
+          labelAr: "الكرياتينين",
+          value: "130 umol/L"
+        }
+      ],
+      reasoningEn: "The bug has to be caught before it is treated, because once antibiotics are in the blood the cultures go negative and the whole six weeks of treatment is being chosen blind. That is why three sets from three separate venepunctures, taken before the first dose, are worth the twenty minutes they cost when he is stable. A new murmur means the infection has already eaten into a valve, and that is the finding that turns a fever into an emergency: the valve can fail, and the vegetations can break off and travel to the brain, the spleen, the kidneys or the spine. His injecting is the cause and also the thing that has to be spoken about without judgement, because the next admission is prevented there and nowhere else.",
+      reasoningAr: "الميكروب لازم يتصاد قبل ما يتعالج، لأن المضاد الحيوي في الدم بيخلي المزارع سلبية والست أسابيع كلها بتتختار في الضلمة. عشان كده تلات مجموعات من تلات سحبات وريد منفصلة، قبل أول جرعة، بتستاهل العشرين دقيقة اللي بتاخدها وهو مستقر. النفخة الجديدة معناها إن العدوى أكلت في صمام فعلًا، وده اللي بيحول الحرارة لطوارئ: الصمام ممكن يفشل، والنباتات ممكن تتكسر وتسافر للمخ أو الطحال أو الكلى أو العمود الفقري. حقنه بالمخدرات هو السبب وكمان الحاجة اللي لازم تتكلم فيها بدون إدانة، لأن الدخول الجاي بيتمنع من هناك ومش من أي حتة تانية.",
+      steps: [
+        {
+          en: "Take the three sets of blood cultures from three separate venepunctures before the first antibiotic dose, and record the exact time of each set and of the first dose.",
+          ar: "خد التلات مجموعات من تلات سحبات وريد منفصلة قبل أول جرعة مضاد حيوي، وسجّل وقت كل مجموعة ووقت أول جرعة بالظبط."
+        },
+        {
+          en: "Report the new murmur, the temperature and the fact that cultures are pending, so the prescriber knows the picture before choosing the antibiotic.",
+          ar: "بلّغ بالنفخة الجديدة والحرارة وإن المزارع معلقة، عشان الطبيب يبقى عارف الصورة قبل ما يختار المضاد الحيوي."
+        },
+        {
+          en: "Examine and record for emboli at every round: new weakness or speech change, abdominal or flank pain, blood in the urine, back pain, and any new rash or painful finger pads.",
+          ar: "افحص وسجّل علامات الانصمام في كل جولة: ضعف جديد أو تغير في الكلام، ألم بطن أو خاصرة، دم في البول، ألم ضهر، وأي طفح جديد أو باطن صوابع مؤلم."
+        },
+        {
+          en: "Watch for valve failure: rising breathlessness, a new or louder murmur, a falling blood pressure or a drop in saturation is a medical emergency, not a round note.",
+          ar: "راقب فشل الصمام: نهجان بيزيد، نفخة جديدة أو أعلى، ضغط بينزل أو تشبع بينزل دي طوارئ طبية مش ملاحظة في الجولة."
+        },
+        {
+          en: "Care for the IV line and the skin with full aseptic technique each time, and inspect every puncture and injection site for redness, swelling or pus.",
+          ar: "اعتني بخط الوريد والجلد بتقنية معقمة كاملة كل مرة، وافحص كل مكان حقن أو سحب للاحمرار أو التورم أو الصديد."
+        },
+        {
+          en: "Talk about the injecting plainly and without a lecture: ask what he uses, offer the harm-reduction and referral route his service has, and connect him to the drug and alcohol team if he agrees.",
+          ar: "اتكلم عن الحقن بوضوح وبدون محاضرة: اسأله بيستخدم ايه، واعرض طريق تقليل الضرر والإحالة اللي خدمته بتوفرها، ووصّله لفريق المخدرات لو وافق."
+        },
+        {
+          en: "Teach mouth and skin care and the valve-protection rule: he must tell every dentist and doctor about this infection before any procedure, and the discharge plan needs the full antibiotic course and the follow-up echo written down.",
+          ar: "علّمه العناية بالفم والجلد وقاعدة حماية الصمام: لازم يبلّغ كل دكتور سنان وكل طبيب عن العدوى دي قبل أي إجراء، وخطة الخروج لازم يكون فيها كورس المضاد الحيوي كامل والإيكو والمتابعة مكتوبين."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving the first antibiotic dose before the cultures because the patient has a fever.",
+          ar: "تدي أول جرعة مضاد حيوي قبل المزارع لأن المريض سخن."
+        },
+        {
+          en: "Taking all three culture sets from the same venepuncture or from the existing line.",
+          ar: "تاخد التلات مجموعات من نفس السحب أو من الخط الموجود."
+        },
+        {
+          en: "Writing the new murmur in the notes without reporting it.",
+          ar: "تكتب النفخة الجديدة في الأوراق وما تبلّغش عنها."
+        },
+        {
+          en: "Treating the fever with paracetamol and moving on without cultures or a medical review.",
+          ar: "تعالج الحرارة بالباراسيتامول وتكمل بدون مزارع أو مراجعة طبية."
+        },
+        {
+          en: "Moralising about the injecting so he shuts down and the real history is lost.",
+          ar: "تتعامل بتعالي عن الحقن فيقفل وضيع التاريخ الحقيقي."
+        }
+      ],
+      escalate: [
+        {
+          en: "New one-sided weakness, a drooping face, slurred speech or sudden confusion needs an immediate stroke pathway, because a vegetation has probably embolised.",
+          ar: "ضعف جديد في ناحية، أو ميل في الوش، أو كلام متلخبط، أو تشوش مفاجئ محتاج مسار جلطة فوري، لأن نباته غالبًا انصمت."
+        },
+        {
+          en: "Sudden breathlessness with a new loud murmur, a falling blood pressure or pulmonary oedema means acute valve failure and needs the emergency team now.",
+          ar: "نهجان مفاجئ مع نفخة جديدة عالية، أو ضغط بينزل، أو وذمة رئوية معناها فشل صمام حاد ومحتاج فريق الطوارئ حالًا."
+        },
+        {
+          en: "A temperature that stays high on treatment, a rising lactate, new back pain or a new focal sign means the infection is not controlled and needs urgent medical review.",
+          ar: "حرارة بتفضل عالية على العلاج، أو لاكتات بتزيد، أو ألم ضهر جديد، أو علامة بؤرية جديدة معناها إن العدوى مش متحكم فيها ومحتاجة مراجعة طبية عاجلة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why not just start the antibiotic now?",
+          qAr: "ليه ما نبدأش المضاد الحيوي حالًا؟",
+          a: "Because the cultures are how the six weeks get aimed at the right organism and the right sensitivity. In a stable patient the few hours spent taking three sets first change the whole course. If he becomes unstable, treatment comes first and the cultures are taken as they can be.",
+          aAr: "لأن المزارع هي اللي بتوجه الست أسابيع للميكروب الصح والحساسية الصح. في مريض مستقر الكام ساعة اللي بتاخدها التلات مجموعات بتغير الكورس كله. لو حالته اتدهورت، العلاج يجي الأول والمزارع تتاخد زي ما يقدر."
+        },
+        {
+          q: "What does the new murmur actually mean?",
+          qAr: "النفخة الجديدة معناها ايه بالظبط؟",
+          a: "That the infection has damaged a valve enough to change the flow through it. It moves him from a treated infection to a watched valve, and it is the reason the observations, the neurology checks and the breathing are checked so often.",
+          aAr: "إن العدوى أذت صمام بشكل غير التدفق من خلاله. ده بينقله من عدوى بتتعالج لصمام بيتراقب، وهو سبب إن العلامات والفحص العصبي والتنفس بيتشيكوا كل شوية."
+        },
+        {
+          q: "How long is the treatment and why?",
+          qAr: "العلاج هيطول قد ايه وليه؟",
+          a: "Native valve endocarditis is commonly treated with four to six weeks of IV antibiotics, and the exact length is set by the organism, the valve and the team's protocol. That is why the line has to be looked after properly and the course finished, even when he feels well after a week.",
+          aAr: "التهاب الشغاف على صمام طبيعي بيتعالج عادة بأربع لست أسابيع مضاد حيوي وريد، والطول بالظبط بيحدده الميكروب والصمام وبروتوكول الفريق. عشان كده الخط لازم يتصان صح والكورس يكمل، حتى لو حس إنه كويس بعد أسبوع."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-011",
@@ -2175,7 +2448,151 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "علّم الالتزام واحتياطات النزف"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 62-year-old woman is on day three after a total knee replacement. She has been on a preventive dose of a blood thinner. This morning the physiotherapist notices her right calf is swollen, warm and tender, and stops the session. She says it started overnight and it hurts to put her foot down.",
+      patientAr: "ست 62 سنة في اليوم التالت بعد تغيير مفصل ركبة كامل. كانت على جرعة وقائية من مسيل الدم. الصبح أخصائي العلاج الطبيعي لاحظ إن سمانة رجلها اليمين متورمة وسخنة ومؤلمة، ووقف الجلسة. بتقول بدأ منام وإنها بتوجعها لما تحط رجلها.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "132/80 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "92/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.3 C"
+        },
+        {
+          label: "Right calf",
+          labelAr: "سمانة الرجل اليمين",
+          value: "42 cm"
+        },
+        {
+          label: "Left calf",
+          labelAr: "سمانة الرجل الشمال",
+          value: "39 cm"
+        },
+        {
+          label: "Platelets",
+          labelAr: "الصفائح",
+          value: "210 x10^9/L"
+        },
+        {
+          label: "Creatinine",
+          labelAr: "الكرياتينين",
+          value: "88 umol/L"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "88 kg"
+        }
+      ],
+      reasoningEn: "Swelling, warmth and tenderness in one calf after joint replacement is a deep vein thrombosis until proven otherwise, and the danger is not the leg - it is the clot breaking off and travelling to the lungs. That is why the leg is measured, marked and left alone: rubbing or stretching it can dislodge the clot, and it does nothing to treat it. The diagnosis is made by ultrasound of the leg veins, with a D-dimer useful mainly when the probability is low, because a high D-dimer after surgery is expected and proves little. Her preventive dose is not treatment for a clot, and the dose for treatment is set by the team and by her weight and kidney function.",
+      reasoningAr: "تورم وسخونية وألم في سمانة واحدة بعد تغيير مفصل = خثار وريدي عميق لحد ما يثبت العكس، والخطر مش في الرجل - الخطر إن الجلطة تتكسر وتسافر للرئة. عشان كده الرجل بتتقاس وتتعلّم وتتسيب: الدلك أو الشد ممكن يزحزح الجلطة، ومش بيعالجها. التشخيص بيتعمل بالموجات فوق الصوتية على أوردة الرجل، والـ D-dimer أنفع أساسًا لما الاحتمال واطي، لأن ارتفاعه بعد الجراحة متوقع ومش بيثبت حاجة. الجرعة الوقائية مش علاج للجلطة، وجرعة العلاج بيحددها الفريق ووزنها وكفاءة كليتها.",
+      steps: [
+        {
+          en: "Stop the physiotherapy session and keep her from walking or doing leg exercises until the leg has been assessed, without alarming her.",
+          ar: "وقّف جلسة العلاج الطبيعي وامنعها تمشي أو تعمل تمارين رجل لحد ما الرجل تتفحص، من غير ما تفزعها."
+        },
+        {
+          en: "Measure both calves at a fixed marked point and record the difference, and note the warmth, the colour, the tenderness and whether the swelling reaches the thigh.",
+          ar: "قيس السمانتين في نقطة محددة متعلّمة وسجّل الفرق، وسجّل السخونية واللون والألم وهل التورم بيوصل للفخذ."
+        },
+        {
+          en: "Report it to the doctor the same hour, with the measurement, the timing and her operation, and ask for the imaging request.",
+          ar: "بلّغ الطبيب نفس الساعة، بالقياس والتوقيت وعمليتها، واطلب طلب الأشعة."
+        },
+        {
+          en: "Check the anticoagulant record: the dose, the time of the last one and any missed doses, and report it with the measurement.",
+          ar: "راجع سجل مضاد التجلط: الجرعة ووقت آخر جرعة وأي جرعات فايتة، وبلّغ بيه مع القياس."
+        },
+        {
+          en: "Assess for a clot that has already travelled: breathlessness, pleuritic chest pain, a racing pulse, a drop in saturation or a fainting episode, and report any of them at once.",
+          ar: "قيّم هل الجلطة سافرت خلاص: نهجان، ألم صدر مع النفس، نبض سريع، تشبع بينزل، أو إغماء، وبلّغ عن أي منهم فورًا."
+        },
+        {
+          en: "Give the treatment that is prescribed when it comes, keep the leg elevated as comfort allows, apply compression only if it is ordered, and check the injection site and the platelet count as the protocol says.",
+          ar: "ادي العلاج اللي بيتكتب لما يجي، وارفع الرجل بقدر ما يريحها، واعمل الضغط بس لو اتكتب، واتشيك مكان الحقن وعدد الصفائح زي ما البروتوكول بيقول."
+        },
+        {
+          en: "Teach her what to do at home: no rubbing or massaging the leg, keep moving as allowed, take the anticoagulant at the same time daily, and know the signs that mean call an ambulance.",
+          ar: "علّمها تعمل ايه في البيت: ما تدلكش الرجل ولا تعمل مساج، وتتحرك زي المسموح، وتاخد مضاد التجلط نفس الوقت كل يوم، وتعرف العلامات اللي معناها تتصل بإسعاف."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Massaging or rubbing the calf to ease the pain.",
+          ar: "تدلك السمانة أو تعمل مساج عشان تخفف الألم."
+        },
+        {
+          en: "Using a positive Homans sign as the diagnosis, or its absence as reassurance.",
+          ar: "تستخدم علامة هومان الموجبة كتشخيص، أو غيابها كطمأنة."
+        },
+        {
+          en: "Dismissing it as normal swelling after knee surgery and waiting for the next round.",
+          ar: "تطنش وتقول تورم طبيعي بعد الركبة وتستنى الجولة الجاية."
+        },
+        {
+          en: "Holding the anticoagulant without an order because she might bleed.",
+          ar: "توقف مضاد التجلط بدون أمر لأنها ممكن تنزف."
+        },
+        {
+          en: "Sending her for a walk or a long trip to radiology without checking for breathlessness first.",
+          ar: "تبعتها تمشي أو رحلة طويلة للأشعة بدون ما تتشيك على النهجان الأول."
+        }
+      ],
+      escalate: [
+        {
+          en: "Sudden breathlessness, pleuritic chest pain, a racing pulse, a saturation drop or fainting means a pulmonary embolism until proven otherwise, and needs the emergency team.",
+          ar: "نهجان مفاجئ، أو ألم صدر مع النفس، أو نبض سريع، أو تشبع بينزل، أو إغماء معناها انصمام رئوي لحد ما يثبت العكس، ومحتاجة فريق الطوارئ."
+        },
+        {
+          en: "A calf that becomes tense, pale, cold or pulseless, or pain that is out of proportion, needs urgent surgical review for the blood supply of the leg.",
+          ar: "سمانة بتبقى مشدودة وشاحبة وباردة أو من غير نبض، أو ألم أكبر من المتوقع، محتاجة مراجعة جراحية عاجلة لتغذية الرجل بالدم."
+        },
+        {
+          en: "Heavy bleeding, a fall or a bang on the head while on anticoagulation needs urgent assessment and an INR or the drug level as the protocol says.",
+          ar: "نزيف غزير، أو وقعة، أو خبطة على الراس وهي على مضاد تجلط محتاجة تقييم عاجل وتحليل INR أو مستوى الدوا زي ما البروتوكول بيقول."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why can't we massage the leg to relieve it?",
+          qAr: "ليه ما نعملش مساج للرجل عشان ترتاح؟",
+          a: "Because the clot is sitting in the vein and pressure or stretching can break a piece off and send it to the lung. The pain is treated with analgesia and support, and the clot with anticoagulation, not with rubbing.",
+          aAr: "لأن الجلطة قاعدة في الوريد والضغط أو الشد ممكن يكسر جزء منها ويبعته للرئة. الألم بيتعالج بمسكن ودعم، والجلطة بمضاد تجلط، مش بالدلك."
+        },
+        {
+          q: "Why measure the calf instead of just looking at it?",
+          qAr: "ليه نقيس السمانة بدل ما نبصلها؟",
+          a: "Because a number you can compare later is evidence, and it makes the difference between legs objective for the next person. Looking tells you it is swollen; measuring tells the team how much and whether it is getting worse.",
+          aAr: "لأن رقم تقدر تقارنه بعدين بيبقى دليل، وبيخلي الفرق بين الرجلين حاجة موضوعية للشخص الجاي. البصة بتقولك متورمة؛ القياس بيقول للفريق قد ايه وهل بتزيد."
+        },
+        {
+          q: "Is a D-dimer enough to diagnose this?",
+          qAr: "الـ D-dimer كفاية للتشخيص؟",
+          a: "No. After surgery it is expected to be high, so a positive result proves little and cannot rule the clot in or out on its own. The scan of the leg veins is what diagnoses it, and the D-dimer helps mostly when the clinical probability is low.",
+          aAr: "لأ. بعد الجراحة متوقع إنه عالي، فالنتيجة الموجبة مش بتثبت كتير ومش بتأكد أو تنفي لوحدها. تصوير أوردة الرجل هو اللي بيشخص، والـ D-dimer بيساعد أكتر لما الاحتمال السريري واطي."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-012",
@@ -2275,7 +2692,145 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "علّم الوقاية في السفر والجراحة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 45-year-old woman is on day five after a caesarean section. Walking to the bathroom she suddenly becomes breathless and clutches her chest, saying it hurts to breathe. She is frightened and breathing fast, and her lips look pale.",
+      patientAr: "ست 45 سنة في اليوم الخامس بعد ولادة قيصرية. وهي ماشية للحمام فجأة جالها نهجان شديد وحطت إيدها على صدرها وقالت بيوجعها لما تتنفس. خايفة وبتتنفس بسرعة وشفتها شاحبة.",
+      vitals: [
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "32/min"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "126/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "96/60 mmHg"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "88% on air"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.1 C"
+        },
+        {
+          label: "Consciousness",
+          labelAr: "الوعي",
+          value: "anxious, alert"
+        },
+        {
+          label: "Lactate",
+          labelAr: "اللاكتات",
+          value: "2.4 mmol/L"
+        },
+        {
+          label: "Chest sounds",
+          labelAr: "أصوات الصدر",
+          value: "clear, no crackles"
+        }
+      ],
+      reasoningEn: "Sudden breathlessness with pleuritic pain, a racing pulse and a saturation of 88 per cent on day five after a caesarean is a pulmonary embolism until proven otherwise, and pregnancy and the weeks after birth are one of the highest-risk periods there is. The clot usually comes from the leg veins of the same admission, which is why the leg is examined too. She needs oxygen and a doctor now, not a walk to the X-ray department: any movement, straining or effort raises the pressure in the right side of the heart while it is straining against a blocked artery. The scan confirms it, but in an unstable patient treatment is started on the clinical picture and not delayed for the scan.",
+      reasoningAr: "نهجان مفاجئ مع ألم مع النفس ونبض سريع وتشبع 88 في المية في اليوم الخامس بعد قيصرية = انصمام رئوي لحد ما يثبت العكس، والحمل والشهور اللي بعد الولادة من أعلى فترات الخطر. الجلطة عادة جاية من أوردة الرجل في نفس الدخول، وعشان كده الرجل بتتفحص كمان. محتاجة أكسجين وطبيب حالًا، مش مشوار للأشعة: أي حركة أو مجهود بيرفع الضغط في الناحية اليمين من القلب وهي بتحاول تعافر ضد شريان مسدود. التصوير بيأكد، لكن في مريضة غير مستقرة العلاج بيبدأ على الصورة السريرية ومش بيتأخر للتصوير.",
+      steps: [
+        {
+          en: "Sit her up, stay with her, and start oxygen to keep her saturation in the target range the protocol sets, usually about 94 to 98 per cent, and record the reading after each change.",
+          ar: "قعّدها، واقعد معاها، وابدأ أكسجين يخلي تشبعها في المدى اللي البروتوكول بيحدده، عادة حوالي 94 لـ 98 في المية، وسجّل القراية بعد كل تغيير."
+        },
+        {
+          en: "Call for urgent medical review immediately, giving the numbers: respiratory rate 32, pulse 126, blood pressure 96/60, saturation 88 per cent, and the sudden onset with pleuritic pain.",
+          ar: "اطلب مراجعة طبية عاجلة فورًا، وادي الأرقام: تنفس 32، ونبض 126، وضغط 96/60، وتشبع 88 في المية، والبداية المفاجئة مع ألم مع النفس."
+        },
+        {
+          en: "Put her on continuous monitoring and get IV access, and take the bloods the protocol names, including the clotting screen and the D-dimer, without holding up the treatment.",
+          ar: "حطها على مراقبة مستمرة واعمل خط وريد، وخد التحاليل اللي البروكولول بيسميها، بما فيها سيولة الدم والـ D-dimer، من غير ما تعطل العلاج."
+        },
+        {
+          en: "Do not let her walk or be moved for a scan on her own: arrange a trolley, a porter and a nurse, and keep her sitting up with the oxygen on for the journey.",
+          ar: "ما تسيبهاش تمشي أو تتنقل لوحدها للأشعة: رتّب ترولي وعامل وتمريض، وخليها قاعدة والأكسجين شغال في الطريق."
+        },
+        {
+          en: "Examine both legs for swelling and tenderness and report what you find, because the source is usually there.",
+          ar: "افحص الرجلين للتورم والألم وبلّغ باللي لقيته، لأن المصدر عادة هناك."
+        },
+        {
+          en: "Give the anticoagulant the prescriber orders as soon as it is prescribed, and record the time, the dose and the site; in this period the drug is usually a low molecular weight heparin, and the team decides.",
+          ar: "ادي مضاد التجلط اللي الطبيب بيكتبه أول ما يتكتب، وسجّل الوقت والجرعة والمكان؛ في الفترة دي الدوا عادة هيبارين منخفض الوزن الجزيئي، والفريق هو اللي بيقرر."
+        },
+        {
+          en: "Stay with her and explain what is happening in short sentences, because fear makes her breathe faster and faster breathing makes everything worse.",
+          ar: "اقعد معاها واشرح اللي بيحصل بجمل قصيرة، لأن الخوف بيخليها تتنفس أسرع والتنفس السريع بيوحّش كل حاجة."
+        },
+        {
+          en: "Hand over the whole picture at the change of shift: onset time, the numbers, the oxygen, the drugs given with times, and that she is five days post caesarean.",
+          ar: "سلّم الصورة كاملة في تغيير الوردية: وقت البداية، والأرقام، والأكسجين، والأدوية اللي اتاخدت بمواعيدها، وإنها بعد قيصرية بخمسة أيام."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Calling it anxiety or a panic attack because she is a young woman who is frightened.",
+          ar: "تسميها قلق أو نوبة هلع لأنها ست شابة وخايفة."
+        },
+        {
+          en: "Giving oxygen and waiting to see whether the saturation improves before calling the doctor.",
+          ar: "تدي أكسجين وتستنى تشوف التشبع بيتحسن ولا لأ قبل ما تبلغ الطبيب."
+        },
+        {
+          en: "Walking her to radiology or sending her alone on a trolley with no oxygen.",
+          ar: "تمشيها للأشعة أو تبعتها لوحدها على ترولي بدون أكسجين."
+        },
+        {
+          en: "Assuming breathlessness after a caesarean is normal and writing it up as such.",
+          ar: "تفترض إن النهجان بعد القيصرية طبيعي وتكتبه كده."
+        },
+        {
+          en: "Missing that the blood pressure has dropped, because the pulse was the only number written down.",
+          ar: "تفوّت إن الضغط نزل، لأن النبض كان الرقم الوحيد المكتوب."
+        }
+      ],
+      escalate: [
+        {
+          en: "A falling blood pressure, a rising pulse, distended neck veins, a falling level of consciousness or a cardiac arrest means a large clot and needs the resuscitation team and the protocol's emergency treatment immediately.",
+          ar: "ضغط بينزل، ونبض بيزيد، وأوردة الرقبة منتفخة، ومستوى الوعي بينزل، أو توقف قلب معناها جلطة كبيرة ومحتاجة فريق إنعاش وعلاج الطوارئ بتاع البروتوكول فورًا."
+        },
+        {
+          en: "A saturation that keeps falling on oxygen, or exhaustion with a slowing respiratory rate, means she is tiring and needs the critical care team now.",
+          ar: "تشبع بيفضل ينزل على الأكسجين، أو إجهاد مع تنفس بيبطأ، معناها إنها بتتعب ومحتاجة فريق الرعاية الحرجة حالًا."
+        },
+        {
+          en: "New chest pain that is tearing or radiating to the back, or a pulse that becomes irregular, needs immediate medical assessment.",
+          ar: "ألم صدر جديد ممزق أو بينتشر للضهر، أو نبض بقى غير منتظم، محتاج تقييم طبي فوري."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is she at higher risk now than at any other time?",
+          qAr: "ليه خطرها أعلى دلوقتي من أي وقت تاني؟",
+          a: "Pregnancy and the first weeks after birth raise the clotting factors, slow the blood flow in the leg veins and make the clot more likely, and a caesarean adds surgery and immobility on top. That is why preventive doses are given and why breathlessness in this period is taken seriously.",
+          aAr: "الحمل وأول أسابيع بعد الولادة بيرفعوا عوامل التجلط، وبيبطّأوا الدم في أوردة الرجل، وبيخلوا الجلطة أرجح، والقيصرية بتضيف جراحة وقلة حركة فوق كده. عشان كده بتتعطى جرعات وقائية وعشان كده النهجان في الفترة دي بياخد جدية."
+        },
+        {
+          q: "Why not wait for the scan before starting treatment?",
+          qAr: "ليه ما نستناش التصوير قبل ما نبدأ العلاج؟",
+          a: "In a patient who is unstable, the scan can take an hour she may not have, and the treatment for a clot is also the treatment for the thing most likely to kill her. The team starts on the clinical picture and confirms with imaging when she is safe enough.",
+          aAr: "في مريضة غير مستقرة التصوير ممكن ياخد ساعة هي مش ضامنة تكون موجودة، وعلاج الجلطة هو نفس علاج الحاجة اللي أرجح تقتلها. الفريق بيبدأ على الصورة السريرية وبيأكد بالتصوير لما تبقى أأمن."
+        },
+        {
+          q: "Why a heparin injection rather than a tablet?",
+          qAr: "ليه حقنة هيبارين مش قرص؟",
+          a: "In pregnancy and early after birth the tablet anticoagulants are avoided because they cross to the baby and are less predictable, so a low molecular weight heparin is used, and the dose and duration are set by the team.",
+          aAr: "في الحمل وأول الولادة أقراص مضاد التجلط بتتجنب لأنها بتعدي للطفل وأقل ثباتًا، فبيستخدم هيبارين منخفض الوزن الجزيئي، والجرعة والمدة بيحددهم الفريق."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-013",
