@@ -6772,7 +6772,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "انتقال لرعاية البالغين في المراهقة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 9-year-old boy with cystic fibrosis is admitted with a chest infection. He has a wet cough, is breathless on walking and his sputum is thicker and darker than usual. He has physiotherapy twice a day and enzymes with meals.",
+      patientAr: "ولد 9 سنين عنده تليف كيسي متحجز بالتهاب صدر. عنده كحة ببلغم، وبيعرف لما يمشي، وبلغمه أتخن وأغمق من العادي. بيعمل علاج طبيعي مرتين يوميًا وإنزيمات مع الأكل.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.0 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "118/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "32/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "91% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "24 kg, down 0.8 kg"
+        },
+        {
+          label: "Sputum",
+          labelAr: "البلغم",
+          value: "thick, darker, more than usual"
+        },
+        {
+          label: "Cough",
+          labelAr: "الكحة",
+          value: "wet, productive"
+        },
+        {
+          label: "Appetite",
+          labelAr: "الشهية",
+          value: "poor, eating half"
+        }
+      ],
+      reasoningEn: "In cystic fibrosis the airway clearance is treatment, not comfort, and an infection makes the secretions thicker and harder to clear, which is why the physiotherapy, the nebulised treatment and the antibiotics all matter in this admission. The clearance is done at the times the plan sets and around the nebulisers, not when there is time, and the sputum is collected for culture as the protocol says because the choice of antibiotic depends on it. The enzymes are given with every meal and snack, and the weight is recorded because the nutrition is part of the treatment in this condition. The boy is old enough to be part of the plan: he is taught the huffing and the positions, and asked what helps him clear.",
+      reasoningAr: "في التليف الكيسي تنظيف المجرى الهوائي علاج مش رفاهية، والعدوى بتخلي الإفرازات أتخن وأصعب في التنظيف، وعشان كده العلاج الطبيعي والعلاج بالبخار والمضاد الحيوي كلهم مهمين في الحجز ده. التنظيف بيتعمل في الأوقات اللي الخطة بتحددها وحوالين البخار، مش لما يبقى فيه وقت، والبلغم بيتجمع للمزرعة زي ما البروتوكول بيقول لأن اختيار المضاد الحيوي بيعتمد عليه. الإنزيمات بتتدي مع كل وجبة وسناك، والوزن بيتسجل لأن التغذية جزء من العلاج في المرض ده. الولد كبير كفاية يبقى جزء من الخطة: بيتعلم الكحة والوضعيات، وبيتسأل ايه اللي بيساعده ينظف.",
+      steps: [
+        {
+          en: "Record the observations, the sputum and the weight, and report the saturation and the breathlessness to the doctor at once.",
+          ar: "سجّل العلامات والبلغم والوزن، وبلّغ الطبيب بالتشبع والنهجان فورًا."
+        },
+        {
+          en: "Collect the sputum for culture as the protocol says and record the time it was sent.",
+          ar: "اجمع البلغم للمزرعة زي ما البروتوكول بيقول وسجّل وقت الإرسال."
+        },
+        {
+          en: "Give the nebulised treatment and the physiotherapy at the times the plan sets, in the order the plan gives, and record what was done and the response.",
+          ar: "ادي العلاج بالبخار والعلاج الطبيعي في الأوقات اللي الخطة بتحددها، بالترتيب اللي الخطة بتديه، وسجّل اللي اتعمل والاستجابة."
+        },
+        {
+          en: "Teach and check his technique: the huffing, the positions and the breathing, and record what he can do himself.",
+          ar: "علّم وراجع تقنيته: الكحة والوضعيات والتنفس، وسجّل اللي يقدر يعمله لوحده."
+        },
+        {
+          en: "Give the enzymes with every meal and snack at the dose ordered, and record the dose and the meal.",
+          ar: "ادي الإنزيمات مع كل وجبة وسناك بالجرعة المطلوبة، وسجّل الجرعة والوجبة."
+        },
+        {
+          en: "Give the antibiotics at the times the protocol sets and record the times, and report a missed or delayed dose.",
+          ar: "ادي المضاد الحيوي في الأوقات اللي البروتوكول بيحددها وسجّل الأوقات، وبلّغ عن جرعة فوّتت أو اتأخرت."
+        },
+        {
+          en: "Record the intake and the weight, and involve the dietitian as the protocol says, because the nutrition is part of the treatment.",
+          ar: "سجّل المدخول والوزن، وشارك أخصائي التغذية زي ما البروتوكول بيقول، لأن التغذية جزء من العلاج."
+        },
+        {
+          en: "Cover the cross-infection measures the protocol names, and record what was done, because this is part of the care for every child with this condition.",
+          ar: "غطِّ إجراءات منع انتقال العدوى اللي البروتوكول بيسميها، وسجّل اللي اتعمل، لأن ده جزء من الرعاية لكل طفل بالمرض ده."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Skipping the physiotherapy because he is tired.",
+          ar: "تفوّت العلاج الطبيعي لأنه تعبان."
+        },
+        {
+          en: "Giving the enzymes after the meal or not at all.",
+          ar: "تدي الإنزيمات بعد الأكل أو ما تديهاش."
+        },
+        {
+          en: "Sending the sputum after the antibiotics have started without recording why.",
+          ar: "تبعت البلغم بعد ما المضاد الحيوي بدأ بدون تسجيل السبب."
+        },
+        {
+          en: "Doing the clearance for him and not teaching him.",
+          ar: "تعمل التنظيف عنه وما تعلمهوش."
+        },
+        {
+          en: "Not recording the weight in a child with this condition.",
+          ar: "ما تسجّلش الوزن في طفل بالمرض ده."
+        }
+      ],
+      escalate: [
+        {
+          en: "A saturation that keeps falling, a rising breathing rate or exhaustion needs immediate senior review and oxygen as ordered.",
+          ar: "تشبع بيفضل ينزل، أو معدل تنفس بيطلع، أو إجهاد، محتاج مراجعة senior فورية وأكسجين زي ما اتطلب."
+        },
+        {
+          en: "Coughing blood, chest pain with breathlessness, or a sudden severe worsening needs the emergency call at once.",
+          ar: "كحة دم، أو ألم صدر مع نهجان، أو تدهور شديد مفاجئ، محتاج نداء الطوارئ فورًا."
+        },
+        {
+          en: "Vomiting, a swollen abdomen or severe abdominal pain can be a bowel blockage in this condition and needs urgent review.",
+          ar: "ترجيع، أو بطن منتفخة، أو ألم بطن شديد ممكن يكون انسداد أمعاء في المرض ده ومحتاج مراجعة عاجلة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Does the physiotherapy really matter that much?",
+          qAr: "العلاج الطبيعي مهم للدرجة دي؟",
+          a: "Yes. In this condition the secretions are thick and the infection makes them thicker, and clearing them is what keeps the lungs working. It is done at set times and around the nebulisers, not when there is a gap.",
+          aAr: "أيوه. في المرض ده الإفرازات تخينة والعدوى بتخنها أكتر، وتنظيفها هو اللي بيخلي الرئة شغالة. بيتعمل في أوقات محددة وحوالين البخار، مش لما يبقى فيه فاضي."
+        },
+        {
+          q: "Why do the enzymes go with food?",
+          qAr: "ليه الإنزيمات مع الأكل؟",
+          a: "They replace the enzymes the pancreas is not making, and they have to be there while the food is being digested. Given later or not at all, the food is not absorbed and the weight falls.",
+          aAr: "هي بتعوض الإنزيمات اللي البنكرياس مش بيعملها، ولازم تكون موجودة وقت هضم الأكل. لو اتأدت بعد كده أو ما اتأدتش، الأكل مش بيتشاف والوزن بينزل."
+        },
+        {
+          q: "Can he do any of it himself?",
+          qAr: "يقدر يعمل حاجة منها لوحده؟",
+          a: "Yes, and he should. At his age he can learn the huffing and some of the positions, and doing it himself is what keeps it going after he leaves. We check his technique and record what he can do.",
+          aAr: "أيوه، ولازم. في سنه يقدر يتعلم الكحة وبعض الوضعيات، وعمله بنفسه هو اللي بيخليها مستمرة بعد ما يخرج. بنراجع تقنيته ونسجل اللي يقدر يعمله."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-030",
@@ -6872,7 +7010,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "التلطيفية قد تبدأ من التشخيص"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 6-year-old boy is on chemotherapy for leukaemia. He is admitted with a fever of 38.6 and a sore mouth. His white cell count is very low. He is quiet, will not eat and has a small ulcer on his lip.",
+      patientAr: "ولد 6 سنين على كيماوي للوكيميا. متحجز بحرارة 38.6 وقرح في بقه. كراته البيضا منخفضة جدًا. ساكت، مارضي ياكل، وعنده قرحة صغيرة على شفايفه.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.6 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "132/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "26/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "White cell count",
+          labelAr: "كرات الدم البيضا",
+          value: "0.4 x10^9/L"
+        },
+        {
+          label: "Mouth",
+          labelAr: "الفم",
+          value: "ulcer on lip, sore mucosa"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "19 kg, down 1 kg"
+        },
+        {
+          label: "Line",
+          labelAr: "الخط",
+          value: "central line, site clean"
+        }
+      ],
+      reasoningEn: "A child on chemotherapy with a fever and a very low white cell count has a neutropenic fever, and that is an emergency: the infection can move fast and the child may not show the usual signs because he cannot mount a response. The antibiotics are given within the time the protocol sets, after the cultures where the protocol allows, and the time is recorded because the delay is the risk. The mouth care is treatment here, not comfort, because a sore mouth stops him eating and becomes a way in for infection. The central line is checked and handled as the protocol says, and the observations are repeated at the interval it sets. The family is kept informed, and the child is told what is happening in words he can follow.",
+      reasoningAr: "طفل على كيماوي مع حرارة وكرات بيضا منخفضة جدًا عنده حرارة مع نقص المناعة، ودي طوارئ: العدوى بتتحرك بسرعة والطفل ممكن ما يوريش العلامات المعتادة لأنه مش قادر يعمل استجابة. المضاد الحيوي بيتدي في الوقت اللي البروتوكول بيحدده، بعد المزارع حيث البروتوكول بيسمح، والوقت بيتسجل لأن التأخير هو الخطر. رعاية الفم علاج هنا مش رفاهية، لأن بق موجع بيوقف الأكل ويبقى باب للعدوى. الخط المركزي بيتفحص ويتعامل زي ما البروتوكول بيقول، والعلامات بتتكرر في الفاصل اللي بيحدده. الأسرة بتفضل على علم، والطفل بيتقاله اللي بيحصل بكلام يقدر يتابعه.",
+      steps: [
+        {
+          en: "Report the fever and the low white count to the doctor at once, and record the time and who was told.",
+          ar: "بلّغ الطبيب بالحرارة وانخفاض الكرات فورًا، وسجّل الوقت ومين اتبلغ."
+        },
+        {
+          en: "Take the cultures the protocol orders and record the times they were sent, and do not delay the antibiotics for them beyond the protocol.",
+          ar: "خد المزارع اللي البروتوكول بيطلبها وسجّل أوقات إرسالها، وما تأخرش المضاد الحيوي عشانها أكتر من البروتوكول."
+        },
+        {
+          en: "Give the antibiotics within the time the protocol sets and record the time given.",
+          ar: "ادي المضاد الحيوي في الوقت اللي البروتوكول بيحدده وسجّل وقت الإعطاء."
+        },
+        {
+          en: "Check and record the central line site and handle it as the protocol says, and record the dressing and the flushing.",
+          ar: "افحص وسجّل مكان الخط المركزي وتعامل معاه زي ما البروتوكول بيقول، وسجّل التغيير والغسيل."
+        },
+        {
+          en: "Do the mouth care at the interval the protocol sets with what it names, and record what was done and how the mouth looks.",
+          ar: "اعمل رعاية الفم في الفاصل اللي البروتوكول بيحدده باللي بيسميه، وسجّل اللي اتعمل وشكل البق."
+        },
+        {
+          en: "Repeat and record the observations at the interval the protocol sets, and report any deterioration at once.",
+          ar: "أعد وسجّل العلامات في الفاصل اللي البروتوكول بيحدده، وبلّغ عن أي تدهور فورًا."
+        },
+        {
+          en: "Cover the food and the fluids he will take, small and soft and often, and record the intake and the weight.",
+          ar: "غطِّ الأكل والسوائل اللي هياخدها، صغيرة وطرية ومتكررة، وسجّل المدخول والوزن."
+        },
+        {
+          en: "Explain to him and his parents what is happening and what the plan is, and record what was explained.",
+          ar: "اشرح له ولأهله اللي بيحصل والخطة ايه، وسجّل اللي اتشرح."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Waiting for the morning round because the fever is not high.",
+          ar: "تستنى جولة الصبح لأن الحرارة مش عالية."
+        },
+        {
+          en: "Giving paracetamol and watching the temperature instead of treating the fever as an emergency.",
+          ar: "تدي باراسيتامول وتراقب الحرارة بدل ما تعالج الحرارة كطوارئ."
+        },
+        {
+          en: "Delaying the antibiotics to get the cultures.",
+          ar: "تأخر المضاد الحيوي عشان تجيب المزارع."
+        },
+        {
+          en: "Skipping the mouth care because his mouth hurts.",
+          ar: "تفوّت رعاية الفم لأن بقه بيوجعه."
+        },
+        {
+          en: "Taking the temperature by mouth across the ulcer.",
+          ar: "تقيس الحرارة من البق على القرحة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A fever in a child with a low white count is an emergency and needs the antibiotics within the protocol's time; any delay is reported.",
+          ar: "حرارة في طفل كراته البيضا منخفضة طوارئ ومحتاجة المضاد الحيوي في وقت البروتوكول؛ أي تأخير بيتبلغ."
+        },
+        {
+          en: "A low blood pressure, a fast pulse that keeps rising, cold limbs or a change in consciousness needs immediate senior review for sepsis.",
+          ar: "ضغط منخفض، أو نبض سريع بيفضل يطلع، أو أطراف باردة، أو تغير في الوعي، محتاج مراجعة senior فورية للتسمم الدموي."
+        },
+        {
+          en: "Redness, pain or discharge at the line site, or a child who cannot be woken, needs immediate review.",
+          ar: "احمرار أو ألم أو إفراز في مكان الخط، أو طفل مش بيصحى، محتاج مراجعة فورية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "His temperature is only 38.6, why all this?",
+          qAr: "حرارته 38.6 بس، كل ده ليه؟",
+          a: "In a child whose white cells are very low, a fever of that level can be the start of a serious infection, and he may not show the usual signs because his body cannot fight it the normal way. That is why it is treated straight away.",
+          aAr: "في طفل كراته البيضا منخفضة جدًا، حرارة بالمستوى ده ممكن تكون بداية عدوى خطيرة، وممكن ما يوريش العلامات المعتادة لأن جسمه مش قادر يحارب بالطريقة العادية. عشان كده بتتعالج على طول."
+        },
+        {
+          q: "Why does his mouth matter so much?",
+          qAr: "ليه بقه مهم للدرجة دي؟",
+          a: "A sore mouth stops him eating and drinking, and the sores are a place where infection gets in when his defences are low. Cleaning it at set times is part of the treatment.",
+          aAr: "بق موجع بيوقفه عن الأكل والشرب، والقرح مكان بتدخل منه العدوى لما مناعته ضعيفة. تنظيفه في أوقات محددة جزء من العلاج."
+        },
+        {
+          q: "What do we tell him?",
+          qAr: "نقول له ايه؟",
+          a: "The truth in words he can follow: that he has a fever, that the medicine is to fight it, and what will happen next. He is old enough to know what is being done to him, and knowing it makes it less frightening.",
+          aAr: "الحقيقة بكلام يقدر يتابعه: إن عنده حرارة، وإن الدوا بيحاربها، واللي هيحصل بعد كده. هو كبير كفاية يعرف اللي بيتعمل له، ومعرفته بتخلي الموضوع أقل خوف."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-031",
@@ -6972,7 +7248,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "الطفل يأكل ويشرب ويتبول"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 7-year-old girl is booked for a hernia repair tomorrow morning. She is due for surgery at eight. She has a cold with a runny nose, she last ate at eight tonight, and her mother asks whether she can have water in the morning. She is frightened of the needle.",
+      patientAr: "بنت 7 سنين عندها عملية فتق بكرة الصبح. العملية الساعة 8. عندها رشح، وآخر أكل الساعة 8 بالليل، وأمها بتسأل ينفع تشرب مية الصبح. خايفة من الإبرة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.2 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "99% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "22 kg"
+        },
+        {
+          label: "Last oral intake",
+          labelAr: "آخر مدخول فموي",
+          value: "20:00, a meal"
+        },
+        {
+          label: "Nose",
+          labelAr: "الأنف",
+          value: "runny, clear"
+        },
+        {
+          label: "Anxiety",
+          labelAr: "القلق",
+          value: "frightened of needles"
+        }
+      ],
+      reasoningEn: "The preparation for surgery in a child is the fasting, the infection check, the consent and the preparation of the child herself, and each one has a reason the parents should hear. The fasting times are the protocol's, not a guess, and clear fluids and food have different times; the runny nose is reported because the anaesthetist decides whether the cold changes the plan, not the nurse. The fear of the needle is part of the preparation: a child who is prepared and told what will happen needs less holding down, and the numbing cream or the distraction the protocol allows is used. Everything is checked and recorded before she goes, because the checks are what make the operation safe.",
+      reasoningAr: "التحضير للعملية في الطفل هو الصيام، وفحص العدوى، والموافقة، وتحضير الطفل نفسها، وكل واحد له سبب لازم الأهل يسمعوه. أوقات الصيام هي أوقات البروتوكول مش تخمين، والسوائل الصافية والأكل لهم أوقات مختلفة؛ والرشح بيتبلغ لأن طبيب التخدير هو اللي بيقرر إذا كان الزكام بيغير الخطة، مش التمريض. الخوف من الإبرة جزء من التحضير: الطفل اللي بيتحضر ويتقاله هيحصل ايه محتاج كبس أقل، وكريم التخدير أو التشتيت اللي البروتوكول بيسمح بيه بيتستخدم. كل حاجة بتتفحص وبتتسجل قبل ما تروح، لأن الفحوصات هي اللي بتخلي العملية آمنة.",
+      steps: [
+        {
+          en: "Confirm and record the fasting times against the protocol for food and for clear fluids, and record what she last ate and when.",
+          ar: "أكد وسجّل أوقات الصيام على البروتوكول للأكل والسوائل الصافية، وسجّل آخر أكل وامتى."
+        },
+        {
+          en: "Answer the mother's question about water with the protocol's rule for clear fluids and the time, and record what she was told.",
+          ar: "رد على سؤال الأم عن المية بقاعدة البروتوكول للسوائل الصافية والوقت، وسجّل اللي اتقالها."
+        },
+        {
+          en: "Report the runny nose and the temperature to the doctor and the anaesthetist as the protocol says, and record who was told and what was decided.",
+          ar: "بلّغ الطبيب وطبيب التخدير بالرشح والحرارة زي ما البروتوكول بيقول، وسجّل مين اتبلغ واتقرر ايه."
+        },
+        {
+          en: "Check and record the consent, the identity, the allergies, the weight and the site marking as the protocol sets.",
+          ar: "راجع وسجّل الموافقة، والهوية، والحساسية، والوزن، وعلامة المكان زي ما البروتوكول بيحدد."
+        },
+        {
+          en: "Prepare her for the needle with what the protocol allows: the numbing cream at the time it needs, the explanation and the distraction, and record what was used.",
+          ar: "حضّرها للإبرة باللي البروتوكول بيسمح بيه: كريم التخدير في وقته، والشرح، والتشتيت، وسجّل اللي استخدم."
+        },
+        {
+          en: "Explain to her what will happen in the order it will happen, in words she can follow, and record what was explained.",
+          ar: "اشرح لها اللي هيحصل بالترتيب اللي هيحصل بيه، بكلام تقدر تتابعه، وسجّل اللي اتشرح."
+        },
+        {
+          en: "Check and record the observations, the urine and the hydration before the transfer to theatre.",
+          ar: "افحص وسجّل العلامات والبول والترطيب قبل النقل لغرفة العمليات."
+        },
+        {
+          en: "Hand over with the checklist the protocol uses, and record who received her and the time.",
+          ar: "سلّم بقائمة الفحص اللي البروتوكول بيستخدمها، وسجّل مين استلمها والوقت."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Letting her have water in the morning because it is only water.",
+          ar: "تسيبلها مية الصبح لأنه مية بس."
+        },
+        {
+          en: "Deciding yourself that the cold is nothing.",
+          ar: "تقرر لوحدك إن الزكام حاجة بسيطة."
+        },
+        {
+          en: "Saying the needle will not hurt.",
+          ar: "تقول الإبرة مش هتوجع."
+        },
+        {
+          en: "Doing the preparation without the mother present.",
+          ar: "تعمل التحضير والأم مش موجودة."
+        },
+        {
+          en: "Not recording the last oral intake time.",
+          ar: "ما تسجّلش وقت آخر مدخول فموي."
+        }
+      ],
+      escalate: [
+        {
+          en: "A fever above the protocol's limit, a productive cough or a child who is wheezing needs the anaesthetist told before theatre.",
+          ar: "حرارة فوق حد البروتوكول، أو كحة ببلغم، أو طفلة بتصفّر، لازم طبيب التخدير يتقاله قبل العمليات."
+        },
+        {
+          en: "Any food or drink taken inside the fasting window needs the operation discussed with the anaesthetist, and it is reported at once.",
+          ar: "أي أكل أو شرب داخل فترة الصيام لازم العملية تتناقش مع طبيب التخدير، وبيتبلغ فورًا."
+        },
+        {
+          en: "A child who becomes unwell, drowsy or breathless on the ward needs immediate review.",
+          ar: "طفلة تعبت أو بقت نعسانة أو بتتنفس بصعوبة في القسم محتاجة مراجعة فورية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Can she have water in the morning?",
+          qAr: "ينفع تشرب مية الصبح؟",
+          a: "Clear fluids are allowed up to the time the protocol sets, and water counts as a clear fluid. Food stops earlier. I will write the exact times for you so there is no confusion in the morning.",
+          aAr: "السوائل الصافية مسموحة لحد الوقت اللي البروتوكول بيحدده، والمية سوائل صافية. الأكل بيقف قبلها. هكتبلك الأوقات بالظبط عشان ما يحصلش لبس الصبح."
+        },
+        {
+          q: "She has a cold, will the operation be cancelled?",
+          qAr: "عندها رشح، العملية هتتلغي؟",
+          a: "That is the anaesthetist's decision, and they will look at how she is and what the operation is. A clear runny nose with no fever is often not a reason to cancel, but it is reported so they decide.",
+          aAr: "ده قرار طبيب التخدير، وهما هيبصوا على حالتها ونوع العملية. رشح صافي بدون حرارة غالبًا مش سبب للإلغاء، لكن بيتبلغ عشان هما يقرروا."
+        },
+        {
+          q: "She is terrified of needles. What can we do?",
+          qAr: "خايفة من الإبرة جدًا. نعمل ايه؟",
+          a: "We put the numbing cream on at the right time so the skin is numb before the needle, we tell her exactly what will happen, and we use distraction. Being prepared makes it easier than being held down.",
+          aAr: "بنحط كريم التخدير في الوقت الصح عشان الجلد يخدر قبل الإبرة، ونقولها بالظبط هيحصل ايه، ونستخدم التشتيت. التحضير أسهل من الكبس."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-032",
@@ -7072,7 +7486,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "تحقق من الفهم بالشرح العكسي"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 4-year-old boy needs a blood test and he is screaming and kicking. His mother says he does not understand why he is here. A 13-year-old girl on the same ward asks the nurse whether she is going to die. Both are on the same shift.",
+      patientAr: "ولد 4 سنين محتاج تحليل دم وهو بيصرخ ويرفس. أمه بتقول إنه مش فاهم هو هنا ليه. وبنت 13 سنة في نفس القسم بتسأل الممرضة إذا كانت هتموت. الاتنين في نفس الوردية.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.9 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "120/min, crying"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "26/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "99% on air"
+        },
+        {
+          label: "Age 1",
+          labelAr: "السن الأول",
+          value: "4 years"
+        },
+        {
+          label: "Age 2",
+          labelAr: "السن الثاني",
+          value: "13 years"
+        },
+        {
+          label: "Distress",
+          labelAr: "الانزعاج",
+          value: "screaming, kicking"
+        },
+        {
+          label: "Question",
+          labelAr: "السؤال",
+          value: "asks if she will die"
+        }
+      ],
+      reasoningEn: "Communication with a child is not the same conversation at four and at thirteen. The four-year-old thinks in the concrete and the immediate: he needs to be told what will happen to him now, in a few short words, with the choice of something small, and the play and the parent's presence do more than an explanation of the reason. The thirteen-year-old thinks in the abstract and knows what is happening, so an honest answer that does not promise what no one knows is what she needs, and the question is passed to the team and recorded rather than answered with a reassurance that may not be true. Both conversations are recorded, and neither child is lied to, because being lied to is what takes away trust.",
+      reasoningAr: "الكلام مع الطفل مش نفس الكلام في 4 سنين و13 سنة. طفل 4 سنين بيفكر في المحسوس والفوري: محتاج يتقاله هيحصل له ايه دلوقتي، بكلام قصير، ومع اختيار حاجة صغيرة، واللعب ووجود الأم بيعملوا أكتر من شرح السبب. بنت 13 سنة بتفكر في المجرد وعارفة اللي بيحصل، فإجابة صادقة مش بتوعد بحاجة محدش يعرفها هي اللي محتاجاها، والسؤال بيتبلغ للفريق وبيتسجل بدل ما يترد عليه بتطمين ممكن ما يكونش صح. الاتنين بيتسجلوا، ومفيش طفل بيتكذب عليه، لأن الكذب هو اللي بياخد الثقة.",
+      steps: [
+        {
+          en: "For the four-year-old, get to his eye level, use his name and say what will happen in two or three short sentences, and record what was said.",
+          ar: "مع طفل 4 سنين، انزل لمستوى عينه، واستخدم اسمه، وقول هيحصل ايه في جملتين تلاتة قصيرة، وسجّل اللي اتقال."
+        },
+        {
+          en: "Offer him a small real choice he can make, such as which arm or which plaster, and record it.",
+          ar: "ادي له اختيار صغير حقيقي يقدر يعمله، زي أنهي إيد أو أنهي لزقة، وسجّله."
+        },
+        {
+          en: "Use the play, the distraction and the parent's presence as the protocol says, and record what helped.",
+          ar: "استخدم اللعب والتشتيت ووجود الأم زي ما البروتوكول بيقول، وسجّل اللي ساعد."
+        },
+        {
+          en: "Do the test with the preparation and the comfort, and record how it went and what settled him.",
+          ar: "اعمل التحليل بالتحضير والراحة، وسجّل عمل ايه واللي هدّاه."
+        },
+        {
+          en: "For the thirteen-year-old, sit down, listen to the question fully and ask what she already knows and what she is worried about, and record it.",
+          ar: "مع بنت 13 سنة، اقعد، واسمع السؤال للآخر، واسألها هي عارفة ايه وخايفة من ايه، وسجّله."
+        },
+        {
+          en: "Answer honestly within what the team has said she can be told, and say plainly when you do not know, and record what was said.",
+          ar: "رد بصدق في حدود اللي الفريق قال إنه ينفع يتقالها، وقول بوضوح لما ما تعرفش، وسجّل اللي اتقال."
+        },
+        {
+          en: "Pass her question to the doctor and the team the same shift, and record who was told and when.",
+          ar: "بلّغ سؤالها للطبيب والفريق نفس الوردية، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Record both conversations and the plan, and hand them over, so the next shift knows what each child was told.",
+          ar: "سجّل الكلامين والخطة، وسلّمهم، عشان الوردية الجاية تعرف كل طفل اتقاله ايه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling the four-year-old it will not hurt.",
+          ar: "تقول لطفل 4 سنين إنه مش هيوجع."
+        },
+        {
+          en: "Explaining the diagnosis to the four-year-old in adult words.",
+          ar: "تشرح التشخيص لطفل 4 سنين بكلام كبار."
+        },
+        {
+          en: "Telling the thirteen-year-old she will be fine to end the conversation.",
+          ar: "تقول لبنت 13 سنة إنها هتبقى كويسة عشان تخلص الكلام."
+        },
+        {
+          en: "Telling the thirteen-year-old she is too young to ask.",
+          ar: "تقولها إنها صغيرة على السؤال."
+        },
+        {
+          en: "Holding the four-year-old down without preparing him.",
+          ar: "تكبس طفل 4 سنين بدون تحضير."
+        }
+      ],
+      escalate: [
+        {
+          en: "A child who becomes inconsolable, stops responding or is in pain that is not controlled needs the team told the same shift.",
+          ar: "طفل بقى مش بيتطمن، أو بطّل يستجيب، أو عنده ألم مش متحكم فيه، لازم الفريق يتقاله نفس الوردية."
+        },
+        {
+          en: "A question about dying that comes with a change in mood, withdrawal or refusing care needs the doctor and the family told at once.",
+          ar: "سؤال عن الموت مع تغير في المزاج، أو انسحاب، أو رفض الرعاية، لازم الطبيب والأسرة يتقالهم فورًا."
+        },
+        {
+          en: "A parent who asks that the child not be told something needs the team told before any conversation happens.",
+          ar: "أهل بيطلبوا إن حاجة ما تتقالش للطفل، لازم الفريق يتقاله قبل أي كلام يحصل."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "He's only four, does he understand anything?",
+          qAr: "عنده 4 سنين بس، بيفهم حاجة؟",
+          a: "He understands what is happening to him right now, and he does not understand why. So we tell him what we are going to do in short words and give him a small choice, and that is what reduces the fear.",
+          aAr: "هو فاهم اللي بيحصل له دلوقتي، ومش فاهم ليه. فبنقوله هنعمل ايه بكلام قصير وبنيديه اختيار صغير، وده اللي بيقلل الخوف."
+        },
+        {
+          q: "Should I tell her she will be fine?",
+          qAr: "أقولها إنها هتبقى كويسة؟",
+          a: "Only if that is true and the team has said so. A promise that turns out wrong takes away her trust in everything else you say. What helps is being honest, listening, and telling her who will answer the questions you cannot.",
+          aAr: "بس لو ده صح والفريق قاله. وعد بيطلع غلط بياخد ثقتها في أي حاجة تانية تقولها. اللي بيساعد إنك تكون صادق، وتسمع، وتقولها مين هيرد على الأسئلة اللي مش تقدر ترد عليها."
+        },
+        {
+          q: "What do I say when I don't know the answer?",
+          qAr: "أقول ايه لما ما أعرفش الإجابة؟",
+          a: "Say that you do not know, and that you will find out who can answer it. That is an honest answer a child can hold on to, and it is better than a guess.",
+          aAr: "قول إنك ما تعرفش، وإنك هتعرف مين يقدر يرد. دي إجابة صادقة الطفل يقدر يتمسك بيها، وأحسن من تخمين."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-033",
