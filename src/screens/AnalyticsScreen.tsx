@@ -33,7 +33,7 @@ import { recordDecision, requiredRole, storeFromRows, withDecisions } from '../s
 import type { Store } from '../state/clinicalReviews';
 import { fetchReviewRows, reviewsConfigured, signInReviewer, signOutReviewer } from '../reviews/remote';
 import type { ReviewerSession } from '../reviews/remote';
-import { fetchMyRecords, pushAllCompetencies, resendConfirmation, saveStudentProfile, signInStudent, signUpStudent } from '../student/remote';
+import { changeMyPassword, fetchMyProfile, fetchMyRecords, pushAllCompetencies, resendConfirmation, saveStudentProfile, signInStudent, signUpStudent } from '../student/remote';
 import type { StudentSession } from '../student/remote';
 import type { CompetencyRecord } from '../instructor/remote';
 import { coverage, lessonEvidence } from '../content/evidenceMeta';
@@ -104,6 +104,8 @@ export default function AnalyticsScreen({ navigation }: Props) {
   const [synced, setSynced] = useState<CompetencyRecord[]>([]);
   const [syncing, setSyncing] = useState(false);
   const [pendingEmail, setPendingEmail] = useState('');
+  const [needsNewPassword, setNeedsNewPassword] = useState(false);
+  const [newPasswordValue, setNewPasswordValue] = useState('');
   const [allLessons, setAllLessons] = useState<Lesson[]>([]);
 
   // The curriculum is no longer compiled into the bundle: this screen asks for
@@ -152,6 +154,21 @@ export default function AnalyticsScreen({ navigation }: Props) {
     setStudentMessage(`Signed in as ${result.session.email}.`);
     await saveStudentProfile(result.session, result.session.email.split('@')[0]);
     await pullRecords(result.session);
+    const profile = await fetchMyProfile(result.session);
+    setNeedsNewPassword(Boolean(profile?.mustChangePassword));
+  };
+
+  /** An invited student signs in with a one-time password and must replace it. */
+  const saveNewPassword = async () => {
+    if (!student) return;
+    const result = await changeMyPassword(student, newPasswordValue);
+    if (!result.ok) {
+      setStudentMessage(result.reason ?? 'Could not change the password.');
+      return;
+    }
+    setNewPasswordValue('');
+    setNeedsNewPassword(false);
+    setStudentMessage('Password changed. This account is yours now.');
   };
 
   const studentSignUp = async () => {
@@ -466,6 +483,26 @@ export default function AnalyticsScreen({ navigation }: Props) {
             </View>
           )}
           {studentMessage ? <Text style={styles.note}>{studentMessage}</Text> : null}
+          {student && needsNewPassword ? (
+            <View style={{ gap: 6 }}>
+              <Text style={styles.note}>
+                {'Your instructor gave you a temporary password. Set your own before you continue.'}
+              </Text>
+              <View style={styles.rowTight}>
+                <TextInput
+                  style={[styles.reviewInput, { flex: 1 }]}
+                  placeholder="New password (8+ characters)"
+                  placeholderTextColor={COLORS.muted}
+                  secureTextEntry
+                  value={newPasswordValue}
+                  onChangeText={setNewPasswordValue}
+                />
+                <Pressable onPress={() => void saveNewPassword()} style={styles.reviewButton}>
+                  <Text style={styles.reviewButtonText}>{'Set password'}</Text>
+                </Pressable>
+              </View>
+            </View>
+          ) : null}
           {pendingEmail && !student ? (
             <Pressable
               onPress={() => {

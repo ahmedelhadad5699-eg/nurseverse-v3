@@ -186,6 +186,63 @@ export async function pushCompetency(
   }
 }
 
+/** The student's own profile row: name, email, and whether the password must change. */
+export async function fetchMyProfile(
+  session: StudentSession,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<{ mustChangePassword: boolean; displayName: string | null } | null> {
+  if (!config.url || !config.key) return null;
+  try {
+    const res = await fetchImpl(`${config.url}/rest/v1/student_profiles?select=display_name,must_change_password&user_id=eq.${session.userId}`, {
+      headers: { apikey: config.key, Authorization: `Bearer ${session.accessToken}` },
+    });
+    if (!res.ok) return null;
+    const rows = (await res.json()) as Array<{ display_name: string | null; must_change_password: boolean }>;
+    const row = rows[0];
+    return row ? { mustChangePassword: Boolean(row.must_change_password), displayName: row.display_name } : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Set a new password for the signed-in student (first sign-in after an invite). */
+export async function changeMyPassword(
+  session: StudentSession,
+  newPassword: string,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<{ ok: boolean; reason?: string }> {
+  if (!config.url || !config.key) return { ok: false, reason: 'Not configured.' };
+  if (newPassword.length < 8) return { ok: false, reason: 'Use a password of 8 characters or more.' };
+  try {
+    const res = await fetchImpl(`${config.url}/auth/v1/user`, {
+      method: 'PUT',
+      headers: authHeaders(config) as Record<string, string>,
+      body: JSON.stringify({ password: newPassword }),
+    });
+    // The auth endpoint wants the bearer token, not just the anon key.
+    if (res.status === 401) {
+      const retry = await fetchImpl(`${config.url}/auth/v1/user`, {
+        method: 'PUT',
+        headers: { apikey: config.key, Authorization: `Bearer ${session.accessToken}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ password: newPassword }),
+      });
+      if (!retry.ok) return { ok: false, reason: 'The server refused the new password.' };
+    } else if (!res.ok) {
+      return { ok: false, reason: 'The server refused the new password.' };
+    }
+    await fetchImpl(`${config.url}/rest/v1/student_profiles?user_id=eq.${session.userId}`, {
+      method: 'PATCH',
+      headers: { apikey: config.key, Authorization: `Bearer ${session.accessToken}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ must_change_password: false, updated_at: new Date().toISOString() }),
+    }).catch(() => undefined);
+    return { ok: true };
+  } catch {
+    return { ok: false, reason: 'Could not reach the server.' };
+  }
+}
+
 export type PushSummary = { pushed: number; failed: number; reason?: string };
 
 /** Push every competency state that has evidence behind it. */

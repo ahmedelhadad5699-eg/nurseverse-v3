@@ -20,6 +20,7 @@ import { loadAllContent } from '../content/repository';
 import { allStates } from '../engine/evidence';
 import {
   addMemberByEmail,
+  inviteStudent,
   createAssignment,
   createCohort,
   fetchStudentProfiles,
@@ -66,6 +67,9 @@ export default function InstructorScreen({ navigation }: Props) {
   const [dueAt, setDueAt] = useState('');
   const [newCohort, setNewCohort] = useState('');
   const [studentEmail, setStudentEmail] = useState('');
+  const [inviteEmail, setInviteEmail] = useState('');
+  const [inviteName, setInviteName] = useState('');
+  const [invitePassword, setInvitePassword] = useState('');
   const [profiles, setProfiles] = useState<StudentProfile[]>([]);
   const [quizSets, setQuizSets] = useState<{ id: string; title: string }[]>([]);
   const quizTitles = useMemo(() => new Map(quizSets.map((set) => [set.id, set.title])), [quizSets]);
@@ -124,6 +128,22 @@ export default function InstructorScreen({ navigation }: Props) {
     setPassword('');
     setSession(result.session);
     setMessage(`Signed in as ${result.email}.`);
+  };
+
+  const invite = async () => {
+    if (!session || !cohortId) return;
+    const result = await inviteStudent(session, { cohortId, email: inviteEmail, name: inviteName });
+    if (!result.ok) {
+      setInvitePassword('');
+      setMessage(result.reason);
+      return;
+    }
+    setInvitePassword(result.tempPassword);
+    setInviteEmail('');
+    setInviteName('');
+    setMessage('Student account created — hand over the temporary password below.');
+    setMembers(await fetchMembers(session.accessToken, cohortId));
+    setProfiles(await fetchStudentProfiles(session.accessToken));
   };
 
   const assign = async () => {
@@ -322,6 +342,36 @@ export default function InstructorScreen({ navigation }: Props) {
                       <Text style={styles.buttonText}>{'Add'}</Text>
                     </Pressable>
                   </View>
+                  <View style={styles.rowTight}>
+                    <TextInput
+                      style={[styles.input, { flex: 1 }]}
+                      placeholder="New student name"
+                      placeholderTextColor={COLORS.muted}
+                      value={inviteName}
+                      onChangeText={setInviteName}
+                    />
+                  </View>
+                  <View style={styles.rowTight}>
+                    <TextInput
+                      style={[styles.input, { flex: 1 }]}
+                      placeholder="New student email"
+                      placeholderTextColor={COLORS.muted}
+                      autoCapitalize="none"
+                      value={inviteEmail}
+                      onChangeText={setInviteEmail}
+                    />
+                    <Pressable onPress={() => void invite()} style={styles.button}>
+                      <Text style={styles.buttonText}>{'Invite'}</Text>
+                    </Pressable>
+                  </View>
+                  {invitePassword ? (
+                    <View style={{ gap: 4 }}>
+                      <Text style={styles.rowText}>{`Temporary password: ${invitePassword}`}</Text>
+                      <Text style={styles.note}>
+                        {'Shown once. Hand it to the student now — they must change it the first time they sign in.'}
+                      </Text>
+                    </View>
+                  ) : null}
                   {members.length === 0 ? <Text style={styles.note}>{'No students in this cohort yet.'}</Text> : null}
                   {members.map((member) => {
                     const rows = recordFor(member.student_id);

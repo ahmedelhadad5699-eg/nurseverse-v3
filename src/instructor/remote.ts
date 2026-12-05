@@ -108,6 +108,54 @@ export async function fetchCompetencyRecords(
   );
 }
 
+export type InviteResult =
+  | { ok: true; studentId: string; tempPassword: string }
+  | { ok: false; reason: string };
+
+/**
+ * Create the student account from the instructor side.
+ *
+ * The school cannot rely on a confirmation email (the built-in sender is rate
+ * limited), so the account is created already confirmed with a one-time
+ * password. The password comes back once, here, and is never stored: the
+ * instructor hands it to the student, who must change it at first sign-in.
+ */
+export async function inviteStudent(
+  session: InstructorSession,
+  input: { cohortId: string; email: string; name?: string },
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<InviteResult> {
+  const url = base(config);
+  if (!url) return { ok: false, reason: 'The server is not configured in this build.' };
+  if (!input.email.trim()) return { ok: false, reason: 'Enter the student email.' };
+  try {
+    const res = await fetchImpl(`${url}/rpc/invite_student_to_cohort`, {
+      method: 'POST',
+      headers: headers(config, session.accessToken),
+      body: JSON.stringify({
+        target_cohort: input.cohortId,
+        student_email: input.email.trim(),
+        student_name: input.name?.trim() ? input.name.trim() : null,
+      }),
+    });
+    if (!res.ok) {
+      const body = (await res.json().catch(() => null)) as { message?: string } | null;
+      const message = body?.message ?? '';
+      if (message.includes('already_registered')) return { ok: false, reason: 'That email already has an account. Ask the student to sign in instead.' };
+      if (message.includes('forbidden')) return { ok: false, reason: 'You do not own this cohort.' };
+      if (message.includes('invalid email')) return { ok: false, reason: 'That email does not look right.' };
+      return { ok: false, reason: refusal(res.status) };
+    }
+    const rows = (await res.json()) as Array<{ student_id: string; temp_password: string }>;
+    const row = rows[0];
+    if (!row) return { ok: false, reason: 'The server created nothing.' };
+    return { ok: true, studentId: row.student_id, tempPassword: row.temp_password };
+  } catch {
+    return { ok: false, reason: 'Could not reach the server. Nothing was created.' };
+  }
+}
+
 export type WriteResult = { ok: true } | { ok: false; reason: string };
 
 function refusal(status: number): string {
