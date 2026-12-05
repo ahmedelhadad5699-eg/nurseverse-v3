@@ -4953,7 +4953,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "ضبط الألم وتغذية ودعم عاطفي"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 48-year-old man comes to the clinic with upper abdominal pain that goes through to his back and has been there most days for two years. He has lost nine kilograms, his stools float and are hard to flush, and he has been told his sugar is high. He drinks heavily and smokes, and he asks for stronger painkillers because the ones he has do not work.",
+      patientAr: "راجل 48 سنة جه العيادة بوجع في أعلى بطنه بيوصل لضهره وموجود معظم الأيام من سنتين. نزل تسع كيلو، وبرازه بيعوم وصعب يتسحب، واتقاله سكره عالي. بيشرب كتير وبيدخن، وبيطلب مسكنات أقوى لأن اللي عنده مش شغالة.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "118/74 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "62 kg"
+        },
+        {
+          label: "Weight two years ago",
+          labelAr: "الوزن من سنتين",
+          value: "71 kg"
+        },
+        {
+          label: "Glucose",
+          labelAr: "السكر",
+          value: "11.8 mmol/L"
+        },
+        {
+          label: "HbA1c",
+          labelAr: "الهيموجلوبين السكري",
+          value: "8.4%"
+        },
+        {
+          label: "Stools",
+          labelAr: "البراز",
+          value: "bulky, floating, offensive"
+        },
+        {
+          label: "Fat-soluble vitamins",
+          labelAr: "الفيتامينات الذائبة في الدهن",
+          value: "low vitamin D"
+        },
+        {
+          label: "Pain score",
+          labelAr: "درجة الألم",
+          value: "7/10 daily"
+        }
+      ],
+      reasoningEn: "Daily upper abdominal pain going through to the back, weight loss, floating offensive stools and new high sugar in a man who drinks heavily is chronic pancreatitis with two consequences that have to be managed together: the pancreas no longer makes enough enzymes to digest fat, and it no longer makes enough insulin. The enzymes are taken with food, not before or after, because they have to be in the gut at the same time as the meal. The pain is real and undertreated pain is why people end up in emergency departments, so a plan is built rather than a stronger tablet handed over. Smoking and alcohol are the two things that make it progress, and the weight loss with new jaundice or a new mass would be the reason to look for a cancer.",
+      reasoningAr: "وجع يومي في أعلى البطن بيوصل للضهر ونزول وزن وبراز بيعوم وله ريحة وسكر عالي جديد في راجل بيشرب كتير = التهاب بنكرياس مزمن بنتيجتين لازم يتداركوا مع بعض: البنكرياس مش بيعمل إنزيمات كفاية لهضم الدهون، ومش بيعمل أنسولين كفاية. الإنزيمات بتتاخد مع الأكل، مش قبله ولا بعده، لأنها لازم تكون في الأمعاء في نفس وقت الوجبة. الوجع حقيقي والألم غير المعالج هو اللي بيوصل الناس للطوارئ، فبتتبني خطة مش بيتسلم قرص أقوى. التدخين والكحول هما اللي بيوحّشوا المرض، ونزول الوزن مع اصفرار جديد أو كتلة جديدة هو سبب البحث عن سرطان.",
+      steps: [
+        {
+          en: "Record the weight, the pain score, the stool pattern and the glucose, and report the weight loss and the new diabetes together, because they describe how much of the pancreas has stopped working.",
+          ar: "سجّل الوزن ودرجة الألم وشكل البراز والسكر، وبلّغ بنزول الوزن والسكري الجديد مع بعض، لأنهم بيوصفوا قد ايه من البنكرياس بطل يشتغل."
+        },
+        {
+          en: "Report the pain and ask for a proper plan rather than a stronger tablet, and record what has been tried and what it did.",
+          ar: "بلّغ بالوجع واطلب خطة صح بدل قرص أقوى، وسجّل اللي اتجرب وعمل ايه."
+        },
+        {
+          en: "Teach the enzyme capsules properly: taken with the meal and during it, not before and not after, and not crushed, because they have to meet the food in the gut.",
+          ar: "علّمه كبسولات الإنزيم صح: بتتاخد مع الوجبة وأثناءها، مش قبلها ولا بعدها، ومش تتكسر، لأنها لازم تقابل الأكل في الأمعاء."
+        },
+        {
+          en: "Refer him to the dietitian and cover the fat-soluble vitamins and the bone check the protocol names, because he is not absorbing what he eats.",
+          ar: "حوّله لأخصائي التغذية وغطِّ الفيتامينات الذائبة في الدهن وفحص العضم اللي البروتوكول بيسميهم، لأنه مش بيمتص اللي بياكله."
+        },
+        {
+          en: "Cover the diabetes part: the sugar needs checking and treating, and the lows can be unpredictable in this disease, so he needs a plan and not only a number.",
+          ar: "غطِّ جزء السكري: السكر محتاج متابعة وعلاج، والنقص ممكن يبقى غير متوقع في المرض ده، فمحتاج خطة مش رقم بس."
+        },
+        {
+          en: "Raise alcohol and smoking plainly and record what he says, and offer the services the protocol names, because both speed up the damage and the pain.",
+          ar: "افتح موضوع الكحول والتدخين بصراحة وسجّل اللي بيقوله، واعرض الخدمات اللي البروتوكول بيسميها، لأن الاتنين بيسرّعوا الضرر والوجع."
+        },
+        {
+          en: "Explain the red flags that mean it is not just pancreatitis: yellow eyes, a new loss of weight, a new mass, or a pain that changes character.",
+          ar: "اشرح علامات الخطر اللي معناها مش التهاب بنكرياس بس: اصفرار العين، أو نزول وزن جديد، أو كتلة جديدة، أو وجع بيتغير شكله."
+        },
+        {
+          en: "Record what was taught, the plan and the follow-up, and make sure he knows who to call when the pain or the sugar goes out of control.",
+          ar: "سجّل اللي اتعلم والخطة والمتابعة، واتأكد إنه عارف مين يتصل بيه لما الوجع أو السكر يخرجوا عن السيطرة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling him to take the enzymes after the meal so they do not upset his stomach.",
+          ar: "تقول له ياخد الإنزيمات بعد الأكل عشان ما تعملش وجع معدة."
+        },
+        {
+          en: "Handing over a stronger painkiller without a plan and without asking what he has tried.",
+          ar: "تسلم مسكن أقوى بدون خطة وبدون سؤاله جرب ايه."
+        },
+        {
+          en: "Telling him to eat less fat and leaving it there.",
+          ar: "تقول له ياكل دهون أقل وتسيبها كده."
+        },
+        {
+          en: "Ignoring the new high sugar because the pancreas is the main problem.",
+          ar: "تتجاهل السكر العالي الجديد لأن البنكرياس هو المشكلة الأساسية."
+        },
+        {
+          en: "Not asking about alcohol because he has already been told.",
+          ar: "ما تسألش عن الكحول لأنه اتقاله قبل كده."
+        }
+      ],
+      escalate: [
+        {
+          en: "Yellow eyes, pale stools and dark urine need urgent review, because a blocked duct on top of chronic pancreatitis can be a cancer.",
+          ar: "اصفرار العين مع براز فاتح وبول غامق محتاج مراجعة عاجلة، لأن قناة مسدودة فوق التهاب بنكرياس مزمن ممكن تكون سرطان."
+        },
+        {
+          en: "Severe pain with vomiting that will not stop, or a fever, needs same-day assessment for an acute attack.",
+          ar: "وجع شديد مع ترجيع مش بيقف، أو حرارة، محتاج تقييم نفس اليوم لنوبة حادة."
+        },
+        {
+          en: "A low sugar with confusion or sweating needs immediate treatment and review, because the diabetes in this disease swings.",
+          ar: "سكر واطي مع تشوش أو عرق محتاج علاج فوري ومراجعة، لأن السكري في المرض ده بيتأرجح."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does the timing of the enzyme capsules matter?",
+          qAr: "ليه توقيت كبسولات الإنزيم مهم؟",
+          a: "Because they work only if they are in the gut at the same time as the food, so they are taken with the meal and during it. Taken after the food has left, they do nothing for that meal and the fat still passes through.",
+          aAr: "لأنها بتشتغل بس لو كانت في الأمعاء في نفس وقت الأكل، فبتتاخد مع الوجبة وأثناءها. لو اتاخدت بعد ما الأكل مشي، مش بتعمل حاجة للوجبة دي والدهون بتعدي."
+        },
+        {
+          q: "Why not just give a stronger painkiller?",
+          qAr: "ليه ما نديش مسكن أقوى وخلاص؟",
+          a: "Because the pain of chronic pancreatitis is long-term and needs a plan that includes the enzymes, the alcohol, the smoking, the mood and sometimes specialist input, and a stronger tablet alone leads to escalating doses and dependence without control.",
+          aAr: "لأن وجع التهاب البنكرياس المزمن طويل المدى ومحتاج خطة فيها الإنزيمات والكحول والتدخين والمزاج وأحيانًا رأي متخصص، والقرص الأقوى لوحده بيوصل لجرعات بتزيد واعتماد بدون تحكم."
+        },
+        {
+          q: "Why check vitamins and bones in a stomach problem?",
+          qAr: "ليه نفحص الفيتامينات والعضم في مشكلة معدة؟",
+          a: "Because fat-soluble vitamins are absorbed with fat, and when the fat is not digested they are lost with it, so vitamin D and calcium fall and the bones weaken. It is the same disease showing in another place.",
+          aAr: "لأن الفيتامينات الذائبة في الدهون بتتمتص مع الدهون، ولما الدهون ما تتهضمش بتضيع معاها، ففيتامين د والكالسيوم بينزلوا والعضم بيضعف. ده نفس المرض بيبان في مكان تاني."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-022",
@@ -5053,7 +5196,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "متأخرة: عدم التئام والتئام معيب ونخر وخثار"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 25-year-old man is brought in after a tackle in a football match. His lower leg is bent and swollen, he cannot put weight on it, and the skin is tight and shiny. He is in a lot of pain and asks for something strong. The ambulance crew have splinted it.",
+      patientAr: "راجل 25 سنة جاي بعد تدخل في ماتش كورة. ساقه التحتانية ملتوية ومتورمة، ومش قادر يحط وزن عليها، والجلد مشدود ولامع. بيوجعه جدًا وبيطلب حاجة قوية. طاقم الإسعاف عمل جبيرة.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "132/78 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "104/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Pain score",
+          labelAr: "درجة الألم",
+          value: "9/10"
+        },
+        {
+          label: "Pulses below the injury",
+          labelAr: "النبض تحت الإصابة",
+          value: "weak but present"
+        },
+        {
+          label: "Capillary refill",
+          labelAr: "إعادة الامتلاء الشعري",
+          value: "3 seconds"
+        },
+        {
+          label: "Sensation",
+          labelAr: "الإحساس",
+          value: "numb over the toes"
+        },
+        {
+          label: "Swelling",
+          labelAr: "التورم",
+          value: "marked, tense"
+        }
+      ],
+      reasoningEn: "A deformed swollen leg that cannot take weight is a fracture, and the parts that matter in the first hour are not the bone on the X-ray but the blood supply, the nerve supply and the skin. The numbness over the toes with a tight swollen leg is the finding that needs reporting at once, because a swollen leg in a cast or a splint can be a compartment syndrome, and that damages the muscle and the nerve permanently if it is not released. Analgesia is given properly and reassessed, the limb is immobilised and elevated, and the pulses, the colour, the sensation and the movement are checked and recorded at the interval the protocol sets so a change is caught early.",
+      reasoningAr: "ساق ملتوية ومتورمة ومش قادرة تشيل وزن = كسر، والحاجات المهمة في أول ساعة مش العضم في الأشعة لكن الدم والأعصاب والجلد. التنميل على الصوابع مع ساق متورمة مشدودة هي الملاحظة اللي لازم تتبلّغ فورًا، لأن ساق متورمة في جبيرة أو مسند ممكن تكون متلازمة حيز، ودي بتأذي العضل والعصب بشكل دائم لو ما اتفكّتش. المسكن بيتدي صح ويتقيّم، والطرف بيتثبت ويترفع، والنبض واللون والإحساس والحركة بتتفحص وتتسجل في الفاصل اللي البروتوكول بيحدده عشان التغير يتلقط بدري.",
+      steps: [
+        {
+          en: "Assess and record the neurovascular status of the limb below the injury: the pulses, the colour, the temperature, the capillary refill, the sensation and the movement, and repeat it after every intervention.",
+          ar: "قيّم وسجّل حالة الأعصاب والدورة تحت الإصابة: النبض، واللون، والحرارة، وإعادة الامتلاء، والإحساس، والحركة، وكررها بعد كل تدخل."
+        },
+        {
+          en: "Report the tight swelling and the numb toes to the doctor immediately, because that combination is how a compartment syndrome starts.",
+          ar: "بلّغ الطبيب فورًا بالتورم المشدود وتنميل الصوابع، لأن الخليط ده هو بداية متلازمة الحيز."
+        },
+        {
+          en: "Give the analgesia prescribed and reassess the pain, and report pain that is out of proportion to the injury or that gets worse after analgesia.",
+          ar: "ادي المسكن المكتوب وأعد تقييم الألم، وبلّغ عن ألم أكبر من الإصابة أو بيوحّش بعد المسكن."
+        },
+        {
+          en: "Keep the limb immobilised as the protocol says, elevate it as instructed, and apply the cold pack the protocol allows with a barrier and for the time it sets.",
+          ar: "خلي الطرف مثبت زي ما البروتوكول بيقول، وارفعيه زي ما اتقال، وحط الكمادات الباردة اللي البروتوكول بيسمح بيها بحاجز وللوقت اللي بيحدده."
+        },
+        {
+          en: "Cover any wound with a sterile dressing and report an open fracture, because an open fracture needs the antibiotics the protocol names within the time it sets.",
+          ar: "غطي أي جرح بغيار معقم وبلّغ عن كسر مفتوح، لأن الكسر المفتوح محتاج المضاد الحيوي اللي البروتوكول بيسميه في الوقت اللي بيحدده."
+        },
+        {
+          en: "Do not let him eat or drink in case he needs an operation, and record the last intake.",
+          ar: "ما تسيبوش ياكل أو يشرب لو احتاج عملية، وسجّل آخر مرة أكل."
+        },
+        {
+          en: "Prepare him for the X-ray and the reduction as the protocol says, and record the observations and the neurovascular status before and after.",
+          ar: "حضّره للأشعة والتجبير زي ما البروتوكول بيقول، وسجّل العلامات وحالة الأعصاب والدورة قبل وبعد."
+        },
+        {
+          en: "Teach him the warning signs to report while he is in the cast or the splint, because the ward round is not the only time they happen.",
+          ar: "علّمه علامات الخطر اللي يقولها وهو في الجبيرة أو المسند، لأن الجولة مش الوقت الوحيد اللي بتحصل فيه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Splinting the leg and not checking the pulses and the sensation.",
+          ar: "تجبّر الساق وما تفحصش النبض والإحساس."
+        },
+        {
+          en: "Reassuring him that numbness after a fracture is normal.",
+          ar: "تطمنه إن التنميل بعد الكسر طبيعي."
+        },
+        {
+          en: "Giving analgesia once and not reassessing the pain.",
+          ar: "تدي مسكن مرة وما تعيدش تقييم الألم."
+        },
+        {
+          en: "Letting him drink while waiting for the X-ray.",
+          ar: "تسيبه يشرب وهو مستني الأشعة."
+        },
+        {
+          en: "Straightening the leg yourself to make it look better.",
+          ar: "تعدّل الساق بنفسك عشان شكلها يبقى أحسن."
+        }
+      ],
+      escalate: [
+        {
+          en: "Increasing pain out of proportion to the injury, numbness, a pale or cold foot, or a weak or absent pulse needs urgent surgical review for compartment syndrome or a damaged artery.",
+          ar: "ألم بيزيد أكبر من الإصابة، أو تنميل، أو قدم شاحبة أو باردة، أو نبض ضعيف أو غايب، محتاج مراجعة جراحية عاجلة لمتلازمة حيز أو شريان متأذي."
+        },
+        {
+          en: "An open wound over the fracture, or bone visible, needs the antibiotics and the surgical review immediately.",
+          ar: "جرح مفتوح فوق الكسر، أو عضم باين، محتاج المضاد الحيوي والمراجعة الجراحية فورًا."
+        },
+        {
+          en: "A falling blood pressure with a rising pulse in a swollen limb needs urgent assessment for bleeding into the thigh or the calf.",
+          ar: "ضغط بينزل مع نبض بيزيد في طرف متورم محتاج تقييم عاجل لنزيف في الفخذ أو السمانة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why check the pulses and the sensation before anything else?",
+          qAr: "ليه نفحص النبض والإحساس قبل أي حاجة؟",
+          a: "Because the bone will be fixed later, but the blood supply and the nerve can be lost in hours, and the examination is the only way to know they are still working. Recording it before and after each step is what proves a change happened when it did.",
+          aAr: "لأن العضم هيتصلح بعدين، لكن الدم والعصب ممكن يتفقدوا في ساعات، والفحص هو الطريقة الوحيدة تعرف إنهم لسه شغالين. تسجيله قبل وبعد كل خطوة هو اللي بيثبت التغير حصل امتى."
+        },
+        {
+          q: "What makes numbness a red flag rather than a symptom?",
+          qAr: "ايه اللي بيخلي التنميل علامة خطر مش عرض؟",
+          a: "Because it means the nerve is being squeezed or starved, and in a swollen limb that is the first sign of a compartment syndrome. Waiting for the pulse to disappear means waiting too long, because the pulse can still be there while the muscle is dying.",
+          aAr: "لأنه معناه العصب مضغوط أو ناقص دم، وفي طرف متورم دي أول علامة لمتلازمة الحيز. استناه النبض يختفي معناه استنى كتير، لأن النبض ممكن يفضل موجود والعضل بيموت."
+        },
+        {
+          q: "Why nothing by mouth before the X-ray?",
+          qAr: "ليه مفيش حاجة بالفم قبل الأشعة؟",
+          a: "Because a fracture like this often needs an operation under anaesthetic, and a full stomach turns an urgent operation into a dangerous one. It is easier to keep him empty for a few hours than to delay a limb that needs fixing.",
+          aAr: "لأن كسر زي ده غالبًا محتاج عملية بتخدير، والمعدة المليانة بتحول عملية عاجلة لعملية خطرة. الأسهل تخليه فاضي كام ساعة من إنك تأجل طرف محتاج إصلاح."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-023",
@@ -5153,7 +5439,145 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "ضبط الألم ووقاية خثار وتغذية للعظم"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 35-year-old woman is on day three after an open fracture of her shin was fixed with an external frame. She has metal pins going into the bone above and below the break. She is asking whether she can shower, and the skin around two of the pins looks red. She is on crutches and puts no weight on the leg.",
+      patientAr: "ست 35 سنة في اليوم التالت بعد كسر مفتوح في قصبة رجلها اتثبت بجهاز خارجي. عندها دبابيس معدن داخلة العضم فوق وتحت الكسر. بتسأل تقدر تستحم، والجلد حوالين دبوسين شكله أحمر. ماشية بعكازين ومش حاطة وزن على الرجل.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "124/76 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.9 C"
+        },
+        {
+          label: "Pain score",
+          labelAr: "درجة الألم",
+          value: "4/10"
+        },
+        {
+          label: "Pin sites",
+          labelAr: "أماكن الدبابيس",
+          value: "two red, slight discharge"
+        },
+        {
+          label: "Distal pulses",
+          labelAr: "النبض البعيد",
+          value: "present"
+        },
+        {
+          label: "Sensation",
+          labelAr: "الإحساس",
+          value: "intact"
+        },
+        {
+          label: "Swelling",
+          labelAr: "التورم",
+          value: "moderate, reduced from day one"
+        }
+      ],
+      reasoningEn: "An external frame holds the bone through pins that pass through the skin, and the skin around each pin is the place where infection gets in - which is why two red pins with discharge are reported and not just cleaned. The frame is not a cast: the pins are fixed into bone, so the daily job is pin site care with the solution and the technique the protocol names, keeping the skin dry, and watching the limb beyond it for circulation and nerve function. Her shower question has a real answer: she can wash, with the frame covered as the protocol says and the pin sites kept dry, because soaking the pins is how they get infected. The weight-bearing restriction is not a suggestion, because the frame holds the bone in line and loading it early can move it.",
+      reasoningAr: "الجهاز الخارجي بيمسك العضم بدبابيس بتعدي من الجلد، والجلد حوالين كل دبوس هو المكان اللي العدوى بتدخل منه - وعشان كده دبوسين حمراوين بإفرازات بيتبلّغوا مش بيتنضفوا وخلاص. الجهاز مش جبيرة: الدبابيس مثبتة في العضم، فالشغل اليومي عناية بأماكن الدبابيس بالمحلول والتقنية اللي البروتوكول بيسميهم، وإبقاء الجلد ناشف، ومراقبة الطرف اللي بعدها للدورة والعصب. سؤال الاستحمام له جواب حقيقي: تقدر تغسل، والجهاز مغطى زي ما البروتوكول بيقول وأماكن الدبابيس ناشفة، لأن نقع الدبابيس هو اللي بيعمل عدوى. منع الوزن مش اقتراح، لأن الجهاز ماسك العضم في خطه والتحميل بدري ممكن يزقّه.",
+      steps: [
+        {
+          en: "Inspect and record every pin site at the interval the protocol sets: redness, discharge, pain, and whether the skin is tight around the pin, and report any change.",
+          ar: "افحص وسجّل كل مكان دبوس في الفاصل اللي البروتوكول بيحدده: الاحمرار، والإفرازات، والألم، وهل الجلد مشدود حوالين الدبوس، وبلّغ عن أي تغير."
+        },
+        {
+          en: "Report the two red pins with discharge and the temperature, and ask for the swab and the treatment the protocol names rather than cleaning harder.",
+          ar: "بلّغ بالدبوسين الحمراوين بالإفرازات والحرارة، واطلب المسحة والعلاج اللي البروتوكول بيسميهم بدل ما تنضف بعنف أكتر."
+        },
+        {
+          en: "Do the pin site care with the solution and the technique the protocol says, one pin at a time with clean gloves, and record what was done.",
+          ar: "اعمل عناية أماكن الدبابيس بالمحلول والتقنية اللي البروتوكول بيقولها، دبوس واحد في المرة بقفازات نضيفة، وسجّل اللي اتعمل."
+        },
+        {
+          en: "Check the limb beyond the frame at the interval the protocol sets: the pulses, the colour, the sensation, the movement and the swelling, and report a change.",
+          ar: "افحص الطرف اللي بعد الجهاز في الفاصل اللي البروتوكول بيحدده: النبض، واللون، والإحساس، والحركة، والتورم، وبلّغ عن أي تغير."
+        },
+        {
+          en: "Answer the washing question properly: wash with the frame covered as the protocol says, keep the pin sites dry, and do not soak or swim until the team says.",
+          ar: "جاوب على سؤال الغسل صح: تغسل والجهاز مغطى زي ما البروتوكول بيقول، وأماكن الدبابيس ناشفة، ومفيش نقع ولا عوم لحد ما الفريق يقول."
+        },
+        {
+          en: "Reinforce the weight-bearing rule the surgeon set, and check that she is using the crutches properly and has had the physiotherapy teaching.",
+          ar: "أكد قاعدة الوزن اللي الجراح حددها، واتأكد إنها بتستخدم العكازين صح وخدت تعليم العلاج الطبيعي."
+        },
+        {
+          en: "Cover the practicalities: loose clothing over the frame, checking the skin under the straps, and how to sleep and sit without catching the pins.",
+          ar: "غطِّ العملي: هدوم واسعة فوق الجهاز، وفحص الجلد تحت الأحزمة، وإزاي تنام وتقعد بدون ما تشد الدبابيس."
+        },
+        {
+          en: "Teach the warning signs: increasing pain, a pin that moves, a bad smell, spreading redness, a fever, or a cold pale foot means come back at once.",
+          ar: "علّمها علامات الخطر: ألم بيزيد، أو دبوس بيتحرك، أو ريحة وحشة، أو احمرار بينتشر، أو حرارة، أو قدم باردة شاحبة، معناها ترجع فورًا."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Cleaning the red pin sites harder with a strong antiseptic.",
+          ar: "تنضف أماكن الدبابيس الحمرا بعنف بمطهر قوي."
+        },
+        {
+          en: "Telling her she can soak the leg in the bath once the wounds look closed.",
+          ar: "تقولها تنقع رجلها في البانيو لما الجروح تبان مقفولة."
+        },
+        {
+          en: "Recording the pin sites as \"look fine\" with no description.",
+          ar: "تسجّل أماكن الدبابيس \"شكلها تمام\" بدون وصف."
+        },
+        {
+          en: "Letting her take a step on the leg to see how it feels.",
+          ar: "تسي بها تاخد خطوة على الرجل عشان تشوف إحساسها."
+        },
+        {
+          en: "Not checking the pulses and the sensation because the frame is on.",
+          ar: "ما تفحصش النبض والإحساس لأن الجهاز مركب."
+        }
+      ],
+      escalate: [
+        {
+          en: "Spreading redness, a bad smell, a fever, or a pin that becomes loose or painful needs same-day review for a pin site infection or a bone infection.",
+          ar: "احمرار بينتشر، أو ريحة وحشة، أو حرارة، أو دبوس بقى مرتخي أو مؤلم، محتاج مراجعة نفس اليوم لعدوى مكان دبوس أو عدوى عضم."
+        },
+        {
+          en: "Increasing pain, numbness, a pale cold foot or a weak pulse needs urgent review for circulation or nerve problems.",
+          ar: "ألم بيزيد، أو تنميل، أو قدم شاحبة باردة، أو نبض ضعيف، محتاج مراجعة عاجلة لمشاكل دورة أو عصب."
+        },
+        {
+          en: "Chest pain or breathlessness after a fracture needs emergency assessment, because a clot is more likely after injury and immobility.",
+          ar: "ألم صدر أو نهجان بعد كسر محتاج تقييم طوارئ، لأن الجلطة أرجح بعد الإصابة وقلة الحركة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why are the pins the place to watch?",
+          qAr: "ليه الدبابيس هي المكان اللي يتراقب؟",
+          a: "Because each pin is a hole through the skin into the bone, so it is the route bacteria use. A pin site infection can spread to the bone, which is far harder to treat than the fracture itself.",
+          aAr: "لأن كل دبوس خرم في الجلد للعضم، فهو الطريق اللي البكتيريا بتستخدمه. عدوى مكان الدبوس ممكن تنتشر للعضم، وعلاجها أصعب بكتير من الكسر نفسه."
+        },
+        {
+          q: "Why can't she soak it when it looks healed?",
+          qAr: "ليه ما تنقعوش وهو شكله التئم؟",
+          a: "Because the pin sites are not sealed like a normal wound, and soaking pushes water and bacteria along the pin into the tissue. Washing with the frame covered and the sites kept dry is the safe version.",
+          aAr: "لأن أماكن الدبابيس مش مقفولة زي جرح عادي، والنقع بيزق مية وبكتيريا جنب الدبوس للنسيج. الغسل والجهاز مغطى والأماكن ناشفة هو النسخة الآمنة."
+        },
+        {
+          q: "Why can't she test the leg with one step?",
+          qAr: "ليه ما تجربش الرجل بخطوة؟",
+          a: "Because the frame holds the bone in a set position, and loading it before the bone has healed can shift the fracture and undo the fixation. The weight-bearing plan is the surgeon's, and it changes at set points.",
+          aAr: "لأن الجهاز ماسك العضم في وضع محدد، والتحميل قبل ما العضم يلتم ممكن يزحزح الكسر ويلغي التثبيت. خطة الوزن للجراح، وبتتغير في نقاط محددة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-024",
@@ -5253,7 +5677,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "تثقيف الوقاية من السقوط والمتابعة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "An 82-year-old woman is on the first day after an operation to replace the top of her thigh bone following a fall at home. She lives alone and usually walks with a stick. She is confused this morning, has not passed urine since the operation, and has not opened her bowels for four days. She is asking to go home.",
+      patientAr: "ست 82 سنة في أول يوم بعد عملية تغيير رأس عظمة الفخذ بعد وقعة في البيت. عايشة لوحدها وعادة بتمشي بعصاية. متلخبطة الصبح، وما عملتش بول من العملية، وما فتحتش بطنها من أربع أيام. بتطلب تروح البيت.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "142/78 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.6 C"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "94% on air"
+        },
+        {
+          label: "Urine output",
+          labelAr: "كمية البول",
+          value: "none since surgery, 10 hours"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "9.6 g/dL"
+        },
+        {
+          label: "Pain score",
+          labelAr: "درجة الألم",
+          value: "5/10 at the hip"
+        },
+        {
+          label: "Confusion screen",
+          labelAr: "فحص التشوش",
+          value: "new, fluctuating"
+        },
+        {
+          label: "Pressure areas",
+          labelAr: "مناطق الضغط",
+          value: "sacrum red, not broken"
+        }
+      ],
+      reasoningEn: "This is the operation that gets people home or does not, and the first day decides a lot of it: confusion, no urine, no bowel movement, a low haemoglobin and a red sacrum are five separate problems that all come from the same few causes. The confusion is new and fluctuating, which is delirium, and it is caused by pain, the anaesthetic, the blood loss, the constipation, the urine retention and the unfamiliar ward - not by dementia. Every one of those is treatable, and each one is a nursing observation before it is a diagnosis. She wants to go home, and the honest answer is that going home is the goal and the way there is to walk today, pass urine, eat, and have the pain controlled.",
+      reasoningAr: "دي العملية اللي بترجع الناس البيت أو لأ، وأول يوم بيقرر جزء كبير منها: تشوش، ومفيش بول، ومفيش براز، وهيموجلوبين واطي، وعجز متحمر في العجز = خمس مشاكل منفصلة كلها جاية من نفس الأسباب القليلة. التشوش جديد ومتقلب، يعني هذيان، وسببه الألم والتخدير وفقد الدم والإمساك واحتباس البول والقسم الغريب - مش خرف. كل واحد فيهم قابل للعلاج، وكل واحد ملاحظة تمريض قبل ما يبقى تشخيص. هي عايزة تروح، والجواب الصادق إن البيت هو الهدف والطريق ليه إنها تمشي النهارده، وتعمل بول، وتاكل، ويتحكم في وجعها.",
+      steps: [
+        {
+          en: "Report the new confusion with the time it started, the pain score and the last bowel action, because delirium in this patient is a set of causes and not a label.",
+          ar: "بلّغ بالتشوش الجديد مع وقت بدايته ودرجة الألم وآخر مرة فتحت بطنها، لأن الهذيان في المريضة دي مجموعة أسباب مش اسم."
+        },
+        {
+          en: "Report no urine for ten hours, check for a full bladder and ask for the assessment and the catheter the protocol names, because retention is common and it makes the confusion worse.",
+          ar: "بلّغ عن مفيش بول من عشر ساعات، واتشيك على مثانة مليانة واطلب التقييم والقسطرة اللي البروتوكول بيسميهم، لأن الاحتباس شائع وبيوحّش التشوش."
+        },
+        {
+          en: "Get her moving as the protocol allows: sit out, stand and walk with the frame or the aid the team orders, with the physiotherapist, and record what she managed.",
+          ar: "حرّكها زي ما البروتوكول بيسمح: تقعد بره، وتقف وتمشي بالمسند أو الأداة اللي الفريق بيطلبها، مع أخصائي العلاج الطبيعي، وسجّل عملت ايه."
+        },
+        {
+          en: "Give the analgesia as prescribed and reassess it before the physiotherapy, because pain is what stops her moving and moving is the treatment.",
+          ar: "ادي المسكن زي ما هو مكتوب وأعد تقييمه قبل العلاج الطبيعي، لأن الألم هو اللي بيمنعها تتحرك والحركة هي العلاج."
+        },
+        {
+          en: "Cover the pressure areas: the red sacrum is reported, the turning schedule and the mattress the protocol names are used, and the skin is checked at every turn.",
+          ar: "غطِّ مناطق الضغط: العجز المتحمر بيتبلّغ، وجدول التقليب والمرتبة اللي البروتوكول بيسميهم بيتستخدموا، والجلد بيتفحص عند كل تقليب."
+        },
+        {
+          en: "Deal with the constipation: fluids, the laxatives the protocol orders, and recording the bowel action, because four days of stool is part of the delirium.",
+          ar: "اتعامل مع الإمساك: سوائل، والملينات اللي البروكولول بيطلبها، وتسجيل حركة البطن، لأن أربع أيام براز جزء من الهذيان."
+        },
+        {
+          en: "Check the haemoglobin and the fluid balance and report a falling count or a low urine output, because the operation and the fall both lose blood.",
+          ar: "راجع الهيموجلوبين وميزان السوائل وبلّغ عن عدد بينزل أو بول قليل، لأن العملية والوقعة الاتنين بيفقدوا دم."
+        },
+        {
+          en: "Answer her question about home honestly and start the plan now: what she needs to do before discharge, the fall prevention at home, and the follow-up, and record the conversation with her family.",
+          ar: "جاوب سؤالها عن البيت بصدق وابدأ الخطة دلوقتي: اللي محتاجة تعمله قبل الخروج، ومنع الوقوع في البيت، والمتابعة، وسجّل الكلام مع أهلها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Recording the confusion as her baseline dementia without asking the family.",
+          ar: "تسجّل التشوش كخرف معتاد بدون سؤال الأهل."
+        },
+        {
+          en: "Waiting for the morning for the urine output because she is not complaining.",
+          ar: "تستنى الصبح للبول لأنها مش بتشتكي."
+        },
+        {
+          en: "Keeping her in bed on day one because she is 82 and confused.",
+          ar: "تخليها في السرير في أول يوم لأنها 82 ومتلخبطة."
+        },
+        {
+          en: "Giving a sedative to settle the confusion.",
+          ar: "تدي مهدئ عشان التشوش يهدى."
+        },
+        {
+          en: "Telling her she can go home as soon as she feels ready.",
+          ar: "تقولها تقدر تروح أول ما تحس إنها جاهزة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A falling haemoglobin, a falling blood pressure or a rising pulse needs urgent review for bleeding after the operation.",
+          ar: "هيموجلوبين بينزل، أو ضغط بينزل، أو نبض بيزيد، محتاج مراجعة عاجلة لنزيف بعد العملية."
+        },
+        {
+          en: "A wound that becomes red, swollen or discharging, or a fever, needs same-day review for infection.",
+          ar: "جرح بقى أحمر أو متورم أو بينزل إفرازات، أو حرارة، محتاج مراجعة نفس اليوم لعدوى."
+        },
+        {
+          en: "Chest pain, breathlessness or a swollen painful calf needs urgent assessment, because a hip fracture and immobility make clots likely.",
+          ar: "ألم صدر، أو نهجان، أو سمانة متورمة مؤلمة، محتاج تقييم عاجل، لأن كسر الفخذ وقلة الحركة بيخلوا الجلطات أرجح."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is the confusion not just her age?",
+          qAr: "ليه التشوش مش من السن وخلاص؟",
+          a: "Because it is new and it fluctuates, which is delirium and not dementia, and delirium in this situation has causes that can be fixed: pain, the anaesthetic, blood loss, constipation, urine retention and an unfamiliar place. Finding them is what gets her back to herself.",
+          aAr: "لأنه جديد ومتقلب، وده هذيان مش خرف، والهذيان في الحالة دي له أسباب ينفع تتصلح: ألم، وتخدير، وفقد دم، وإمساك، واحتباس بول، ومكان غريب. لقيهم هو اللي بيرجعها لطبعها."
+        },
+        {
+          q: "Why is walking on the first day so important?",
+          qAr: "ليه المشي في أول يوم مهم للدرجة دي؟",
+          a: "Because early walking is what prevents the chest infection, the clot, the pressure sore and the loss of independence, and it is the single thing most likely to get her home. The pain is treated so that she can do it.",
+          aAr: "لأن المشي المبكر هو اللي بيمنع التهاب الصدر والجلطة وقرحة الضغط وفقد الاستقلال، وهو الحاجة الواحدة الأرجح ترجعها البيت. الألم بيتعالج عشان تقدر تعمله."
+        },
+        {
+          q: "Why does the urine retention matter for her confusion?",
+          qAr: "ليه احتباس البول مهم لتشوشها؟",
+          a: "Because a full bladder is uncomfortable, can cause infection and is one of the classic causes of delirium in an older person after surgery. It is also one of the easiest to fix, which is why it is checked before anything else is blamed.",
+          aAr: "لأن المثانة المليانة بتوجع وممكن تعمل عدوى وهي من أشهر أسباب الهذيان في الكبير بعد الجراحة. وهي كمان من أسهل الحاجات اللي تتصلح، وعشان كده بتتفحص قبل ما يتلوم أي حاجة تانية."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-025",
