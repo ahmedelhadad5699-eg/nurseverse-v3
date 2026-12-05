@@ -33,6 +33,9 @@ jobs:
         run: for i in 1 2 3 4; do ./gradlew assembleRelease --no-daemon && break; echo retry $i; sleep 30; done; test -f app/build/outputs/apk/release/app-release.apk
         env:
           ORG_GRADLE_PROJECT_org.gradle.jvmargs: -Xmx4g
+          # Injected from the repository secret: the web bundle stays key-free,
+          # the APK is a private build for the owner and can carry the free key.
+          EXPO_PUBLIC_GOOGLE_AI_KEY: ${{ secrets.EXPO_PUBLIC_GOOGLE_AI_KEY }}
       - name: Keep universal APK
         run: mkdir -p out && cp android/app/build/outputs/apk/release/app-release.apk out/nurseverse-universal.apk
       - name: Build arm64-only release APK (smaller)
@@ -40,6 +43,9 @@ jobs:
         run: for i in 1 2 3 4; do ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a && break; echo retry $i; sleep 30; done; test -f app/build/outputs/apk/release/app-release.apk
         env:
           ORG_GRADLE_PROJECT_org.gradle.jvmargs: -Xmx4g
+          # Injected from the repository secret: the web bundle stays key-free,
+          # the APK is a private build for the owner and can carry the free key.
+          EXPO_PUBLIC_GOOGLE_AI_KEY: ${{ secrets.EXPO_PUBLIC_GOOGLE_AI_KEY }}
       - name: Keep arm64 APK
         run: cp android/app/build/outputs/apk/release/app-release.apk out/nurseverse-arm64.apk
       - name: Verify the JS bundle is inside the APK
