@@ -7722,7 +7722,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "المناصرة والإبلاغ واجبان مهنيان"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 30-year-old man on the ward refuses his depot injection and says he will not take any medicine. He is not aggressive and he understands what is being said. He asks what will happen if he refuses and who decides.",
+      patientAr: "راجل 30 سنة في القسم بيرفض حقنة الديبو وبيقول مش هياخد أي دوا. مش عدواني وفاهم اللي بيتقال. بيسأل هيحصل ايه لو رفض ومين اللي بيقرر.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "82/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Capacity",
+          labelAr: "الأهلية",
+          value: "understands and retains the information"
+        },
+        {
+          label: "Refusal",
+          labelAr: "الرفض",
+          value: "declines all medicine"
+        },
+        {
+          label: "Risk",
+          labelAr: "الخطورة",
+          value: "no plan stated"
+        },
+        {
+          label: "Behaviour",
+          labelAr: "السلوك",
+          value: "calm, not aggressive"
+        }
+      ],
+      reasoningEn: "A man who understands the information, can retain it and can weigh it has the capacity to refuse, and the nursing duty is to make sure the refusal is informed rather than to talk him into it or to let it pass silently. He is told what the medicine is for, what happens without it, what the alternatives are and what the law allows, and he is told who decides and how, and his questions are answered and recorded. The refusal, the information given and the discussion with the doctor are all recorded, because a refusal is a decision that has to be documented as carefully as a consent. Nothing is given covertly and nothing is given by force without the legal process the protocol names, and the doctor is told the same shift.",
+      reasoningAr: "راجل فاهم المعلومة وقادر يحتفظ بيها ويوازنها عنده أهلية يرفض، وواجب التمريض إنه يتأكد إن الرفض عن علم مش إنه يقنعه ولا يسيب الموضوع يعدي في صمت. بيتقاله الدوا لإيه، وبيحصل ايه من غيره، والبدائل ايه، والقانون بيسمح بإيه، وبيتقاله مين بيقرر وازاي، وأسئلته بتترد وبتتسجل. الرفض والمعلومات اللي اتقالت والمناقشة مع الطبيب كلهم بيتسجلوا، لأن الرفض قرار لازم يتوثق بعناية زي الموافقة. مفيش حاجة بتتدي بالخبث ومفيش حاجة بتتدي بالقوة بدون الإجراء القانوني اللي البروتوكول بيسميه، والطبيب بيتقاله نفس الوردية.",
+      steps: [
+        {
+          en: "Assess and record his capacity: whether he understands, retains, and can weigh the information and say his choice.",
+          ar: "قيّم وسجّل أهليته: هل بيفهم، وبيحتفظ، ويقدر يوازن المعلومة ويقول اختياره."
+        },
+        {
+          en: "Explain what the medicine is for, what happens without it and what the alternatives are, in plain words, and record what was explained.",
+          ar: "اشرح الدوا لإيه، وبيحصل ايه من غيره، والبدائل ايه، بكلام بسيط، وسجّل اللي اتشرح."
+        },
+        {
+          en: "Tell him who decides and how, and what the law allows, and record his questions and the answers.",
+          ar: "قول له مين بيقرر وازاي، والقانون بيسمح بإيه، وسجّل أسئلته والإجابات."
+        },
+        {
+          en: "Record the refusal in his words, and record that he was informed and had the capacity, at the time.",
+          ar: "سجّل الرفض بكلامه، وسجّل إنه اتبلغ وعنده أهلية، في نفس الوقت."
+        },
+        {
+          en: "Report the refusal to the doctor the same shift and record who was told and when.",
+          ar: "بلّغ الطبيب بالرفض نفس الوردية وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Do not give the medicine covertly, in food or drink, and do not threaten him, and record what was avoided.",
+          ar: "ما تديش الدوا بالخبث، في أكل أو شرب، وما تهددوش، وسجّل اللي اتعمل تجنبه."
+        },
+        {
+          en: "Continue the observation and the engagement at the level the protocol sets, and record what was offered.",
+          ar: "استمر في المراقبة والتواصل بالمستوى اللي البروتوكول بيحدده، وسجّل اللي اتعرض."
+        },
+        {
+          en: "Record the plan and the handover, including the legal position as it stands, so the next shift does not act on an assumption.",
+          ar: "سجّل الخطة والتسليم، بما فيه الموقف القانوني زي ما هو، عشان الوردية الجاية ما تتصرفش على افتراض."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling him he has no choice.",
+          ar: "تقول له مفيش اختيار."
+        },
+        {
+          en: "Putting the medicine in his tea.",
+          ar: "تحط الدوا في الشاي."
+        },
+        {
+          en: "Recording only that he refused, without the information given.",
+          ar: "تسجّل إنه رفض بس، بدون المعلومات اللي اتقالت."
+        },
+        {
+          en: "Telling him he will never leave if he refuses.",
+          ar: "تقول له عمره ما هيخرج لو رفض."
+        },
+        {
+          en: "Asking a colleague to talk him round.",
+          ar: "تطلب من زميل يقنعه."
+        }
+      ],
+      escalate: [
+        {
+          en: "A change in his mental state that removes his capacity needs the doctor and the legal process the protocol names at once.",
+          ar: "تغير في حالته الذهنية بيشيل أهليته محتاج الطبيب والإجراء القانوني اللي البروتوكول بيسميه فورًا."
+        },
+        {
+          en: "A risk answer showing a plan to harm himself or others needs immediate senior review.",
+          ar: "إجابة خطورة بتوري خطة إيذاء لنفسه أو لغيره محتاجة مراجعة senior فورية."
+        },
+        {
+          en: "A deterioration that makes treatment urgent needs the protocol followed for the legal route, not a decision taken on the ward.",
+          ar: "تدهور بيخلي العلاج عاجل محتاج اتباع البروتوكول للطريق القانوني، مش قرار بيتاخد في القسم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What happens if I refuse?",
+          qAr: "هيحصل ايه لو رفضت؟",
+          a: "You can refuse, and the team will explain what that means and what the law allows. The decision is recorded, and if your capacity changes the position is reviewed. Nobody will put it in your food.",
+          aAr: "ينفع ترفض، والفريق هيشرح ده معناه ايه والقانون بيسمح بإيه. القرار بيتسجل، ولو أهليتك اتغيرت الموقف بيتراجع. محدش هيحطه في أكلك."
+        },
+        {
+          q: "Who decides?",
+          qAr: "مين بيقرر؟",
+          a: "You decide about your own treatment while you have capacity. If a doctor believes you do not, that is a formal decision with a legal process, and you can challenge it.",
+          aAr: "إنت بتقرر في علاجك وإنت عندك أهلية. لو الطبيب شايف إنك مش عندك، ده قرار رسمي بإجراء قانوني، وينفع تعترض عليه."
+        },
+        {
+          q: "Will you punish me for refusing?",
+          qAr: "هتعاقبوني على الرفض؟",
+          a: "No. Refusing is not a punishable act, and the care continues. What is written is what you were told and what you decided.",
+          aAr: "لأ. الرفض مش تصرف بيتعاقب عليه، والرعاية مستمرة. اللي بيتكتب هو اللي اتقالك واللي قررته."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-034",
@@ -7822,7 +7960,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "راجع الحوادث لتغيير الممارسة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 26-year-old man was brought to the unit by the police last night under an involuntary admission. He is angry, says he was kidnapped and is refusing to stay in his room. He has not been violent. The legal paperwork is being completed.",
+      patientAr: "راجل 26 سنة جابه البوليس القسم امبارح بالليل بإدخال غير طوعي. زعلان، وبيقول إنه اتخطف، ومارضي يقعد في أوضته. ما عملش عنف. الأوراق القانونية بتتكمل.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.0 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "102/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "22/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Behaviour",
+          labelAr: "السلوك",
+          value: "angry, pacing at the door"
+        },
+        {
+          label: "Violence",
+          labelAr: "العنف",
+          value: "none"
+        },
+        {
+          label: "Legal status",
+          labelAr: "الموقف القانوني",
+          value: "involuntary, paperwork in progress"
+        },
+        {
+          label: "Risk",
+          labelAr: "الخطورة",
+          value: "no plan stated"
+        }
+      ],
+      reasoningEn: "An involuntary admission is a legal process with rights attached, and the nursing duty is to make sure he knows what the legal position is, what he can do about it and how, rather than to defend the decision or to argue that he needs to be there. He is angry and says he was kidnapped, and being told plainly who made the decision, on what basis, for how long and how he can appeal is what reduces the fear, not reassurance that it is for his own good. The least restrictive option is used at every step, restraint is not used because he is angry, and any restriction is recorded with the reason, the time and who authorised it. The paperwork is followed up and recorded, because an admission without the legal basis in place is not lawful.",
+      reasoningAr: "الإدخال غير الطوعي إجراء قانوني ليه حقوق، وواجب التمريض إنه يتأكد إنه عارف موقفه القانوني وإيه اللي يقدر يعمله وازاي، مش إنه يدافع عن القرار ولا يجادل إنه محتاج يبقى موجود. هو زعلان وبيقول اتخطف، وقوله بوضوح مين قرر، وعلى أي أساس، ولمدة قد ايه، وازاي يعترض، هو اللي بيقلل الخوف، مش تطمينه إنه لمصلحته. أقل خيار تقييد بيتستخدم في كل خطوة، والتقييد مش بيتستخدم لأنه زعلان، وأي تقييد بيتسجل بسببه ووقته ومين اعتمده. الأوراق بتتابع وبتتسجل، لأن إدخال بدون الأساس القانوني مش قانوني.",
+      steps: [
+        {
+          en: "Tell him plainly what his legal position is, who made the decision and on what basis, and record what he was told.",
+          ar: "قول له بوضوح موقفه القانوني، ومين قرر، وعلى أي أساس، وسجّل اللي اتقاله."
+        },
+        {
+          en: "Tell him how long it lasts and how he can appeal or ask for a review, and record it.",
+          ar: "قول له بيستمر قد ايه وازاي يعترض أو يطلب مراجعة، وسجّله."
+        },
+        {
+          en: "Record his account in his words, including that he says he was kidnapped, without arguing.",
+          ar: "سجّل كلامه بكلامه، بما فيه إنه بيقول اتخطف، بدون جدال."
+        },
+        {
+          en: "Follow up the legal paperwork and record its status, and report it if it is not complete within the time the protocol sets.",
+          ar: "تابع الأوراق القانونية وسجّل حالتها، وبلّغ لو مش مكتملة في الوقت اللي البروتوكول بيحدده."
+        },
+        {
+          en: "Use the least restrictive option at every step and record the reasoning.",
+          ar: "استخدم أقل خيار تقييد في كل خطوة وسجّل السبب."
+        },
+        {
+          en: "Do not restrain or sedate him because he is angry, and record what was done instead.",
+          ar: "ما تقيدوش ولا تهدّيه لأنه زعلان، وسجّل اللي اتعمل بدله."
+        },
+        {
+          en: "Record the risk assessment, the observation level and what settled him.",
+          ar: "سجّل تقييم الخطورة ومستوى المراقبة واللي هدّاه."
+        },
+        {
+          en: "Record the plan and the handover, including the legal status and his appeal, so nobody acts on an assumption.",
+          ar: "سجّل الخطة والتسليم، بما فيه الموقف القانوني واعتراضه، عشان محدش يتصرف على افتراض."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling him it is for his own good and not answering his questions.",
+          ar: "تقول له ده لمصلحتك وما تجاوبش على أسئلته."
+        },
+        {
+          en: "Restraining him because he is angry at the door.",
+          ar: "تقيده لأنه زعلان عند الباب."
+        },
+        {
+          en: "Recording the admission without the legal basis.",
+          ar: "تسجّل الإدخال بدون الأساس القانوني."
+        },
+        {
+          en: "Promising he can leave tomorrow without checking.",
+          ar: "توعد إنه يقدر يمشي بكرة بدون مراجعة."
+        },
+        {
+          en: "Telling him the police will come back if he complains.",
+          ar: "تقول له البوليس هيرجع لو اشتكى."
+        }
+      ],
+      escalate: [
+        {
+          en: "Violence, a threat to a named person, or a weapon needs the emergency response at once.",
+          ar: "عنف، أو تهديد لشخص معين، أو سلاح، محتاج استجابة الطوارئ فورًا."
+        },
+        {
+          en: "A legal basis that is not completed within the protocol's time needs the nurse in charge and the doctor told at once.",
+          ar: "أساس قانوني مش مكتمل في وقت البروتوكول لازم مسؤول التمريض والطبيب يتقالهم فورًا."
+        },
+        {
+          en: "A risk answer showing a plan to harm himself needs immediate senior review and the observation level the protocol sets.",
+          ar: "إجابة خطورة بتوري خطة إيذاء لنفسه محتاجة مراجعة senior فورية ومستوى المراقبة اللي البروتوكول بيحدده."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why am I locked up?",
+          qAr: "أنا محبوس ليه؟",
+          a: "You are here under an involuntary admission, which means a doctor made a legal decision that you need to stay for assessment. You can appeal it, and I will tell you how and who to ask.",
+          aAr: "إنت هنا بإدخال غير طوعي، ومعناه إن طبيب اتخذ قرار قانوني إنك محتاج تفضل للتقييم. ينفع تعترض، وهقولك ازاي وتسأل مين."
+        },
+        {
+          q: "Can I just leave?",
+          qAr: "ينفع أمشي؟",
+          a: "Not while the legal order is in place. If you want to challenge it, that is your right and it is recorded, and the review is arranged.",
+          aAr: "مش وهي الأوراق القانونية سارية. لو عايز تعترض، ده حقك وبيتسجل، والمراجعة بتترتب."
+        },
+        {
+          q: "Why are you being nice to me if I'm locked up?",
+          qAr: "بتعاملوني كويس ليه وأنا محبوس؟",
+          a: "Because the admission is about assessment and safety, not about punishment, and you still get the care and the information everyone else gets.",
+          aAr: "لأن الإدخال عن التقييم والأمان مش عن العقاب، وإنت لسه بتاخد الرعاية والمعلومات زي أي حد."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-035",
@@ -7922,7 +8198,140 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "الثبات بين الطاقم أهم"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 20-bed mental health ward has had three incidents in a month: a ligature point found in a bathroom, a patient absconding through a fire door and a medicine trolley left unattended. A new nurse is asked to do the environmental check at the start of the shift.",
+      patientAr: "قسم صحة نفسية 20 سرير حصل فيه 3 وقائع في شهر: نقطة شنق في حمام، ومريض هرب من باب حريق، وعربة دوا اتسابت من غير مراقبة. ممرضة جديدة اتطلب منها تعمل فحص البيئة أول الوردية.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "n/a ward environment"
+        },
+        {
+          label: "Beds",
+          labelAr: "الأسرّة",
+          value: "20"
+        },
+        {
+          label: "Incidents this month",
+          labelAr: "وقائع الشهر",
+          value: "3"
+        },
+        {
+          label: "Ligature point",
+          labelAr: "نقطة شنق",
+          value: "found in a bathroom"
+        },
+        {
+          label: "Fire door",
+          labelAr: "باب الحريق",
+          value: "used to abscond"
+        },
+        {
+          label: "Medicine trolley",
+          labelAr: "عربة الدوا",
+          value: "left unattended"
+        },
+        {
+          label: "Check time",
+          labelAr: "وقت الفحص",
+          value: "start of shift"
+        }
+      ],
+      reasoningEn: "The therapeutic environment is not the decor: it is the ligature points, the sight lines, the doors, the medicines and the observation, and the three incidents in a month are what the environmental check exists to catch before they happen again. The check is done at the start of the shift and recorded item by item, because a check that is signed without being done is worse than no check at all. What is found is reported and fixed the same shift or escalated, and the record shows what was found, what was done and who was told. The patients' privacy and dignity are part of the same environment, so the checks are done in the way the protocol says rather than as a search, and the same standard is applied to every shift.",
+      reasoningAr: "البيئة العلاجية مش الديكور: هي نقاط الشنق، وخطوط النظر، والأبواب، والأدوية، والمراقبة، والوقائع التلاتة في شهر هي اللي فحص البيئة موجود عشان يمسكها قبل ما تتكرر. الفحص بيتعمل أول الوردية وبيتسجل بند بند، لأن فحص متوقع بدون ما يتعمل أسوأ من مفيش فحص. اللي بيتلقى بيتبلغ ويتصلح نفس الوردية أو بيتصعّد، والسجل بيوري اللي اتلقى واللي اتعمل ومين اتبلغ. خصوصية المرضى وكرامتهم جزء من نفس البيئة، فالفحص بيتعمل بالطريقة اللي البروتوكول بيقولها مش كتفتيش، ونفس المعيار بيتطبق على كل وردية.",
+      steps: [
+        {
+          en: "Do the environmental check at the start of the shift in the order the protocol sets, and record each item as it is checked.",
+          ar: "اعمل فحص البيئة أول الوردية بالترتيب اللي البروتوكول بيحدده، وسجّل كل بند وقت فحصه."
+        },
+        {
+          en: "Check and record the ligature points in the bathrooms, the bedrooms and the communal areas, and record what was found.",
+          ar: "افحص وسجّل نقاط الشنق في الحمامات والأوض والأماكن المشتركة، وسجّل اللي اتلقى."
+        },
+        {
+          en: "Check and record the doors, the fire doors, the windows and the alarms, and report anything that is not working.",
+          ar: "افحص وسجّل الأبواب وأبواب الحريق والشبابيك والإنذارات، وبلّغ عن أي حاجة مش شغالة."
+        },
+        {
+          en: "Check and record the medicines storage, the trolley and the keys, and record who holds them.",
+          ar: "افحص وسجّل تخزين الأدوية والعربة والمفاتيح، وسجّل مين ماسكها."
+        },
+        {
+          en: "Report what is found to the nurse in charge the same shift and record who was told and when.",
+          ar: "بلّغ مسؤول الوردية باللي اتلقى نفس الوردية وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Record what was fixed and what was escalated, with the time, and record the incident if one is needed.",
+          ar: "سجّل اللي اتصلح واللي اتصعّد، بالوقت، وسجّل الواقعة لو لازم."
+        },
+        {
+          en: "Do the checks in the way the protocol says, respecting privacy and dignity, and record how it was done.",
+          ar: "اعمل الفحص بالطريقة اللي البروتوكول بيقولها، مع احترام الخصوصية والكرامة، وسجّل عملته ازاي."
+        },
+        {
+          en: "Record the handover of the environment and the keys, so the next shift starts from a known state.",
+          ar: "سجّل تسليم البيئة والمفاتيح، عشان الوردية الجاية تبدأ من حالة معروفة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Signing the checklist without doing the check.",
+          ar: "توقع على القائمة بدون ما تعمل الفحص."
+        },
+        {
+          en: "Doing the check as a search of patients' belongings.",
+          ar: "تعمل الفحص كتفتيش لحاجات المرضى."
+        },
+        {
+          en: "Leaving a ligature point until the maintenance day.",
+          ar: "تسيب نقطة شنق ليوم الصيانة."
+        },
+        {
+          en: "Leaving the medicine trolley while answering a call.",
+          ar: "تسيب عربة الدوا وترد على نداء."
+        },
+        {
+          en: "Reporting it verbally and not recording it.",
+          ar: "تبلّغ شفهي وما تسجّلش."
+        }
+      ],
+      escalate: [
+        {
+          en: "A ligature point that cannot be removed the same shift needs the area taken out of use and the nurse in charge told at once.",
+          ar: "نقطة شنق مش ممكن تتشال نفس الوردية محتاجة المكان يتقفل ومسؤول الوردية يتقاله فورًا."
+        },
+        {
+          en: "A fire door that does not close, or an alarm that does not work, needs the estates team and the nurse in charge told at once.",
+          ar: "باب حريق مش بيقفل، أو إنذار مش شغال، محتاج فريق الصيانة ومسؤول الوردية يتقالهم فورًا."
+        },
+        {
+          en: "A patient who absconds, or a missing medicine, needs the protocol followed at once and the incident reported.",
+          ar: "مريض هرب، أو دوا ناقص، محتاج اتباع البروتوكول فورًا وتبليغ الواقعة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why check the same things every shift?",
+          qAr: "ليه تفحصوا نفس الحاجات كل وردية؟",
+          a: "Because the environment changes: a door is propped, something is brought in, a fitting comes loose. The check is what catches it before an incident, and it is recorded so it can be shown to have been done.",
+          aAr: "لأن البيئة بتتغير: باب بيتسند، وحاجة بتتدخل، ومسمار بيفك. الفحص هو اللي بيمسكها قبل الواقعة، وبيتسجل عشان يبان إنه اتعمل."
+        },
+        {
+          q: "Isn't checking the bathrooms intrusive?",
+          qAr: "فحص الحمامات مش تدخل في الخصوصية؟",
+          a: "It is done the way the protocol sets, with the patient told and their dignity kept, and it is about the fittings rather than the person. The alternative is finding a ligature point after something has happened.",
+          aAr: "بيتعمل بالطريقة اللي البروتوكول بيحددها، والمريض بيتقاله وكرامته بتتحفظ، وهو عن التجهيزات مش عن الشخص. البديل إننا نلاقي نقطة شنق بعد ما حاجة تحصل."
+        },
+        {
+          q: "What do I do if I find something?",
+          qAr: "أعمل ايه لو لقيت حاجة؟",
+          a: "Report it to the nurse in charge the same shift, record it with the time, and record what was done about it. If it cannot be fixed, the area comes out of use.",
+          aAr: "بلّغ مسؤول الوردية نفس الوردية، وسجّلها بالوقت، وسجّل اللي اتعمل بشأنها. لو مش ممكن تتصلح، المكان بيتقفل."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-036",
@@ -8022,7 +8431,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "خطط للخروج واسأل عن الرغبات مبكراً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 79-year-old woman with long-standing schizophrenia and mild memory problems is admitted with a chest infection. She is on several medicines, has had two falls at home and her son says she has been more confused for a week. She lives alone.",
+      patientAr: "ست 79 سنة عندها فصام من زمان ومشاكل ذاكرة خفيفة متحجزة بالتهاب صدر. على كذا دوا، ووقعت مرتين في البيت، وابنها بيقول مشوشة أكتر من أسبوع. عايشة لوحدها.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.2 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "93% on air"
+        },
+        {
+          label: "Confusion",
+          labelAr: "التشوش",
+          value: "worse for a week"
+        },
+        {
+          label: "Falls",
+          labelAr: "الوقوع",
+          value: "2 at home"
+        },
+        {
+          label: "Medicines",
+          labelAr: "الأدوية",
+          value: "several, list brought"
+        },
+        {
+          label: "Living",
+          labelAr: "المعيشة",
+          value: "lives alone"
+        }
+      ],
+      reasoningEn: "An older woman with a long mental illness, mild memory problems, several medicines and a week of worsening confusion who now has a chest infection has at least three things going on at once, and each one makes the others worse. The confusion is treated as delirium on top of her baseline until proven otherwise, the infection is treated, and every medicine is reviewed because the combination is what causes falls and confusion in this age group. The discharge plan starts on the day of admission, because she lives alone and going home to the same medicines and the same stairs is what brings her back. Her own wishes are asked for and recorded, because she can still make them, and the son is involved with her agreement.",
+      reasoningAr: "ست كبيرة بمرض نفسي طويل ومشاكل ذاكرة خفيفة وكذا دوا وأسبوع تشوش بيزيد، وعندها دلوقتي التهاب صدر، عندها على الأقل 3 حاجات في نفس الوقت، وكل واحدة بتوحّش التانية. التشوش بيتعامل كهذيان فوق أساسها لحد ما يثبت العكس، والالتهاب بيتعالج، وكل دوا بيتراجع لأن الخلطة هي اللي بتعمل وقوع وتشوش في السن دي. خطة الخروج بتبدأ يوم الدخول، لأنها عايشة لوحدها والرجوع لنفس الأدوية ونفس السلالم هو اللي بيرجّعها. رغبتها هي بتتسال وبتتسجل، لأنها لسه قادرة تقرر، والابن بيتشارك بموافقتها.",
+      steps: [
+        {
+          en: "Record her baseline and the change from it, and record what the son says has changed over the week.",
+          ar: "سجّل أساسها والتغير عنه، وسجّل ابنها بيقول ايه اللي اتغير خلال الأسبوع."
+        },
+        {
+          en: "Assess and record the delirium and report it to the doctor at once, and record who was told and when.",
+          ar: "قيّم وسجّل الهذيان وبلّغ الطبيب فورًا، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Record every medicine she takes, with the doses, including what she buys herself, and report the list for review.",
+          ar: "سجّل كل دوا بتاخده، بالجرعات، بما فيه اللي بتشتريه بنفسها، وبلّغ القائمة للمراجعة."
+        },
+        {
+          en: "Assess and record the falls risk and the home she is going back to, and record what needs changing.",
+          ar: "قيّم وسجّل خطر الوقوع والبيت اللي هترجع له، وسجّل اللي محتاج يتغير."
+        },
+        {
+          en: "Give the oxygen, the antibiotics and the fluids as ordered and record the dose, the time and the response.",
+          ar: "ادي الأكسجين والمضاد الحيوي والسوائل زي ما اتطلبوا وسجّل الجرعة والوقت والاستجابة."
+        },
+        {
+          en: "Ask her what she wants and record it in her words, and involve the son with her agreement.",
+          ar: "اسألها هي عايزة ايه وسجّله بكلامها، وشارك ابنها بموافقتها."
+        },
+        {
+          en: "Record the discharge plan from the first day: the medicines, the follow-up, the falls measures and who helps at home.",
+          ar: "سجّل خطة الخروج من أول يوم: الأدوية، والمتابعة، وإجراءات الوقوع، ومين بيساعد في البيت."
+        },
+        {
+          en: "Record the plan and the handover, including what she agreed to and what she refused.",
+          ar: "سجّل الخطة والتسليم، بما فيه اللي وافقت عليه واللي رفضته."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Treating the confusion as her usual mental illness.",
+          ar: "تعالج التشوش كمرضها النفسي المعتاد."
+        },
+        {
+          en: "Not reviewing the medicine list.",
+          ar: "ما تراجعش قائمة الأدوية."
+        },
+        {
+          en: "Planning the discharge on the last day.",
+          ar: "تخطط الخروج في آخر يوم."
+        },
+        {
+          en: "Deciding for her what she needs at home.",
+          ar: "تقرر بدلها هي محتاجة ايه في البيت."
+        },
+        {
+          en: "Talking to the son without her agreement.",
+          ar: "تتكلم مع ابنها بدون موافقتها."
+        }
+      ],
+      escalate: [
+        {
+          en: "A saturation below the protocol's range on oxygen, or a rising breathing rate, needs urgent review.",
+          ar: "تشبع تحت مدى البروتوكول على الأكسجين، أو معدل تنفس بيطلع، محتاج مراجعة عاجلة."
+        },
+        {
+          en: "A fall on the ward, or a new weakness or a change in consciousness, needs immediate medical review.",
+          ar: "وقعة في القسم، أو ضعف جديد، أو تغير في الوعي، محتاج مراجعة طبية فورية."
+        },
+        {
+          en: "A home that cannot be made safe, or no one to help her, needs the team and the social work referral told before discharge.",
+          ar: "بيت مش ممكن يتأمن، أو مفيش حد يساعدها، لازم الفريق وإحالة الخدمة الاجتماعية يتقالهم قبل الخروج."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is this just her illness getting worse?",
+          qAr: "ده مرضها بيوحّش وخلاص؟",
+          a: "It may be, but a week of worse confusion with a chest infection and a fever is usually delirium on top of her illness, and that is treatable. That is what is being looked at first.",
+          aAr: "ممكن، لكن أسبوع تشوش بيزيد مع التهاب صدر وحرارة عادة هذيان فوق مرضها، وده بيتعالج. ده اللي بيتفحص الأول."
+        },
+        {
+          q: "Can she go home?",
+          qAr: "ينفع تروح البيت؟",
+          a: "That depends on how she is, whether the medicines are changed, and whether the home can be made safe with help. The plan is being written from today so it is not a decision made at the last minute.",
+          aAr: "ده بيعتمد على حالتها، وهل الأدوية هتتغير، وهل البيت ينفع يتأمن بمساعدة. الخطة بتتكتب من النهاردة عشان ما تبقاش قرار في آخر لحظة."
+        },
+        {
+          q: "Who decides about her care?",
+          qAr: "مين بيقرر في رعايتها؟",
+          a: "She does while she can, and she is asked and it is written down. You are involved with her agreement, and if her capacity changes that is assessed formally.",
+          aAr: "هي، طول ما هي قادرة، وبتتسال وبيتكتب. إنت بتتشارك بموافقتها، ولو أهليتها اتغيرت ده بيتقيّم رسمي."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-037",
