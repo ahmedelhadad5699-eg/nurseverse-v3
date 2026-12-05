@@ -7786,7 +7786,141 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "أرسل القائمة للصيدلية وطبيب الأسرة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "An 81-year-old man is brought in at 23:40 after a fall at home. He is a bit confused after hitting his head and cannot remember his medicines. His wife brings a carrier bag of boxes. His daughter says he also buys diclofenac from the pharmacy for his knee. In the bag there are two boxes with different brand names, and both are furosemide 40 mg. His record says he takes warfarin, and his INR on arrival is 4.6.",
+      patientAr: "راجل 81 سنة وصل 11:40 بالليل بعد وقعة في البيت. عنده شوية تشوش بعد ما خبط راسه ومش فاكر أدويته. مراته جابت شنطة فيها علب. بنته بتقول إنه بيشتري ديكلوفيناك من الصيدلية لركبته. في الشنطة علبتين بأسماء تجارية مختلفة، والاتنين فوروسيميد 40 مللي. ملفه بيقول بياخد وارفارين، وتحليل السيولة عند وصوله 4.6.",
+      vitals: [
+        {
+          label: "INR",
+          labelAr: "تحليل السيولة",
+          value: "4.6"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "138/76 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min, irregular"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "95% on air"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.4 C"
+        },
+        {
+          label: "Conscious level",
+          labelAr: "درجة الوعي",
+          value: "GCS 14, mildly confused"
+        },
+        {
+          label: "Creatinine",
+          labelAr: "الكرياتينين",
+          value: "132 umol/L"
+        }
+      ],
+      reasoningEn: "This is the exact pattern medication reconciliation exists to catch: a duplicated diuretic under two brand names, and a painkiller he buys himself on top of warfarin, with an INR already at 4.6 and a head injury. He cannot give the history tonight, so the boxes and the people who watch him take them are the history. The duplicate and the interaction go to the prescriber now, not on the morning round, because tonight is when the bleeding risk is live.",
+      reasoningAr: "ده بالظبط النمط اللي المطابقة الدوائية موجودة عشان تمسكه: مدر بول مكرر تحت اسمين تجاريين، ومسكن بيشتريه بنفسه فوق الوارفارين، وتحليل سيولة 4.6 وخبطة في الراس. هو مش قادر يدّي التاريخ الليلة، فالعلب والناس اللي بيشوفوه بياخدهم هما التاريخ. التكرار والتداخل يروحوا للطبيب حالًا، مش في جولة الصبح، لأن خطر النزيف حي الليلة.",
+      steps: [
+        {
+          en: "Get the boxes out and read every label: drug name, strength, how many times a day, who prescribed it, and the date dispensed. Do not accept a list written from memory at midnight with a head injury.",
+          ar: "طلّع العلب واقرا كل ليبل: اسم الدواء، والتركيز، وكام مرة في اليوم، ومين كتبه، وتاريخ الصرف. ما تقبلش قايمة مكتوبة من الذاكرة في نص الليل مع خبطة راس."
+        },
+        {
+          en: "Build the list from three sources: the boxes themselves, the dispensing record or repeat prescription list, and one family member who actually watches him take them.",
+          ar: "ابني القايمة من تلات مصادر: العلب نفسها، وسجل الصرف أو قايمة الروشتة المتكررة، وفرد من الأهل بيشوفه بياخدهم فعلًا."
+        },
+        {
+          en: "Flag to the prescriber now: the two brands that are the same diuretic, and the diclofenac he buys himself against warfarin with an INR of 4.6.",
+          ar: "بلّغ الطبيب حالًا: العلبتين اللي هما نفس المدر، والديكلوفيناك اللي بيشتريه بنفسه مع الوارفارين وتحت تحليل 4.6."
+        },
+        {
+          en: "Ask specifically what he takes that no one prescribed: painkillers, antacids, herbal remedies, eye drops, inhalers, creams, and anything a neighbour or a relative gave him.",
+          ar: "اسأل بالتحديد بياخد ايه من غير وصفة: مسكنات، ومضادات حموضة، وأعشاب، وقطرة عين، وبخاخات، وكريمات، وأي حاجة جاره أو قريبه ادّاها له."
+        },
+        {
+          en: "Compare what is prescribed with what he actually takes: doses he has stopped because they made him dizzy, and doses he has doubled when he forgot.",
+          ar: "قارن اللي مكتوب باللي بياخده فعلًا: جرعات وقفها لأنه بقى دايخ، وجرعات ضاعفها لما نسي."
+        },
+        {
+          en: "Write the reconciled list with the source marked next to each drug, get the prescriber to sign it, and make it the inpatient chart so the ward works from one list.",
+          ar: "اكتب القايمة المطابقة والمصدر مكتوب جنب كل دواء، وخلي الطبيب يوقّعها، وخليها هي كارت المريض عشان القسم يشتغل من قايمة واحدة."
+        },
+        {
+          en: "Do it again at every transfer and at discharge, and give him a large-print list that says what changed, what stopped and why.",
+          ar: "اعملها تاني مع كل انتقال وعند الخروج، وادي له قايمة بخط كبير بتقول ايه اتغير، وايه اتوقف وليه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Copying the last discharge summary as the medication history, which carries every old error forward.",
+          ar: "تنقل ملخص الخروج القديم كتاريخ دوائي، فتنقل كل غلطة قديمة معاه."
+        },
+        {
+          en: "Writing 'see patient's bag' or 'as directed' on the chart instead of actual doses.",
+          ar: "تكتب \"راجع شنطة المريض\" أو \"حسب التوجيه\" في الكارت بدل الجرعات الفعلية."
+        },
+        {
+          en: "Leaving the duplicate diuretic for the morning round because the patient is stable.",
+          ar: "تسيب المدر المكرر لجولة الصبح لأن المريض مستقر."
+        },
+        {
+          en: "Never asking about over-the-counter medicines, which is where the dangerous one usually is.",
+          ar: "ما تسألش عن أدوية من غير وصفة، وهي غالبًا مكان الدواء الخطير."
+        },
+        {
+          en: "Telling him what to stop without telling the prescriber or writing it down.",
+          ar: "تقول له يوقف حاجة من غير ما تبلّغ الطبيب أو تكتبها."
+        }
+      ],
+      escalate: [
+        {
+          en: "An INR above 4 with a head strike needs urgent medical review and imaging, because anticoagulated head injury is the emergency behind the fall.",
+          ar: "تحليل سيولة فوق 4 مع خبطة راس محتاج مراجعة طبية عاجلة وأشعة، لأن خبطة الراس على مضاد تجلط هي الطارئ ورا الوقعة."
+        },
+        {
+          en: "Any missed dose of a critical medicine - anticoagulant, antiepileptic, insulin, steroid - for more than one dose needs the prescriber told, not just noted.",
+          ar: "أي جرعة فايتة من دواء حرج - مضاد تجلط، أو مضاد صرع، أو أنسولين، أو كورتيزون - أكتر من جرعة واحدة محتاجة إبلاغ الطبيب، مش مجرد ملاحظة."
+        },
+        {
+          en: "New confusion in an older person can be the first sign of a drug effect, low glucose, infection or bleeding, so it needs observations and bloods, not a sedative.",
+          ar: "التشوش الجديد في كبير السن ممكن يكون أول علامة تأثير دواء أو نقص سكر أو عدوى أو نزيف، فمحتاج ملاحظات وتحاليل، مش مهدئ."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why are the boxes the best history tonight?",
+          qAr: "ليه العلب هي أفضل تاريخ الليلة؟",
+          a: "Because he cannot give a reliable history with a head injury and it is midnight. The box carries the drug, the strength and the date it was dispensed, which is what the prescriber needs to act on.",
+          aAr: "لأنه مش قادر يدّي تاريخ موثوق مع خبطة راس والساعة نص الليل. العلبة شايلة الدواء والتركيز وتاريخ الصرف، وده اللي الطبيب محتاجه عشان يتصرف."
+        },
+        {
+          q: "Why does the duplicate matter even though both boxes are the same drug?",
+          qAr: "ليه التكرار مهم وهو نفس الدواء في العلبتين؟",
+          a: "Because he may be taking both, which doubles the dose and the fluid loss, and it means no single list was ever checking his medicines. It is a sign the whole list needs rebuilding, not just that one box removed.",
+          aAr: "لأنه ممكن ياخد الاتنين، فالجرعة وفقد السوائل بيتضاعفوا، ومعناها إن مفيش قايمة واحدة كانت بتراجع أدويته. ده دليل إن القايمة كلها محتاجة تتبني من جديد، مش بس العلبة دي تتشال."
+        },
+        {
+          q: "What is the difference between reconciliation and just writing a list?",
+          qAr: "ايه الفرق بين المطابقة وإنك تكتب قايمة وخلاص؟",
+          a: "Reconciliation compares every source, resolves the differences with the prescriber, and produces one list that everyone works from. A list copied from one source is just the same errors in new handwriting.",
+          aAr: "المطابقة بتقارن كل المصادر، وتحل الاختلافات مع الطبيب، وتطلع قايمة واحدة الكل بيشتغل منها. قايمة منقولة من مصدر واحد هي نفس الغلطات بخط جديد."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-038",
@@ -7886,7 +8020,145 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "أعد التقييم بعد كل خروج"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "An 84-year-old woman who lives alone is brought in after falling in her flat. Her daughter says she has been more confused over the last two weeks. She takes oxybutynin for her bladder, amitriptyline for nerve pain, furosemide and ramipril, and she buys chlorphenamine herself for her allergies. She has a dry mouth, has not opened her bowels in four days, and her bladder scan shows 480 mL left after she passes urine. Her kidney function is down, with an eGFR of 32.",
+      patientAr: "سيدة 84 سنة عايشة لوحدها وصلت بعد وقعة في شقتها. بنتها بتقول إنها بتتشوش أكتر من اسبوعين. بتاخد أوكسيبيوتينين للمثانة، وأميتريبتيلين لألم الأعصاب، وفوروسيميد وراميبريل، وبتشتري كلورفينيرامين بنفسها للحساسية. عندها نشفان في بقها، ومفتحتش بطنها من أربع أيام، والسونار بيقول 480 مللي باقية بعد ما تبول. وظايف كليتها نازلة، الـ eGFR 32.",
+      vitals: [
+        {
+          label: "eGFR",
+          labelAr: "وظائف الكلى",
+          value: "32 mL/min/1.73m2"
+        },
+        {
+          label: "BP lying",
+          labelAr: "الضغط مستلقية",
+          value: "148/78 mmHg"
+        },
+        {
+          label: "BP standing",
+          labelAr: "الضغط واقفة",
+          value: "112/64 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "84/min"
+        },
+        {
+          label: "Post-void residual",
+          labelAr: "البول الباقي",
+          value: "480 mL"
+        },
+        {
+          label: "Bowel",
+          labelAr: "الأمعاء",
+          value: "no motion for 4 days"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.5 C"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        }
+      ],
+      reasoningEn: "Nothing here points at a new brain problem first. Four drugs with anticholinergic or sedative effect - the bladder tablet, the tricyclic, the antihistamine she buys herself, and the sleeping tablet pattern many older people share - add up, and reduced kidney clearance lets them accumulate. Confusion, a dry mouth, constipation, urinary retention and a postural drop are the signature of that load, and the fall is the consequence. The plan is a deprescribing review with the prescriber, not a sedative for the confusion.",
+      reasoningAr: "مفيش حاجة هنا بتشاور على مشكلة مخ جديدة في المقام الأول. أربع أدوية بفعل مضاد للكولين أو مهدئ - قرص المثانة، والتريكيكليك، ومضاد الهيستامين اللي بتشتريه بنفسها، ونمط قرص النوم اللي ناس كتير من الكبار بياخدوه - بيتجمعوا، ووظايف الكلى الأقل بتخليهم يتراكموا. التشوش، ونشفان البق، والإمساك، واحتباس البول، ونزول الضغط بالوقوف هي بصمة الحمل ده، والوقعة نتيجته. الخطة مراجعة تقليل أدوية مع الطبيب، مش مهدئ للتشوش.",
+      steps: [
+        {
+          en: "Do a full medication review from her boxes and her dispensing record, and name the anticholinergic and sedative load drug by drug, including the one she buys herself.",
+          ar: "اعمل مراجعة أدوية كاملة من علبها وسجل الصرف، وسمّي الحمل المضاد للكولين والمهدئ دواء بدواء، بما فيه اللي بتشتريه بنفسها."
+        },
+        {
+          en: "Measure her blood pressure lying and then standing at one and three minutes, and record all three readings, because the postural drop is what explains the fall.",
+          ar: "اقيس ضغطها مستلقية وبعدها واقفة عند دقيقة وتلات دقايق، وسجّل التلات قراءات، لأن نزول الضغط بالوقوف هو اللي بيفسر الوقعة."
+        },
+        {
+          en: "Check the treatable causes before calling it ageing: glucose, sodium and potassium, kidney function, urine dipstick for infection, and whether she has been drinking enough.",
+          ar: "اتشيك على الأسباب اللي بتتعالج قبل ما تسميه سن: السكر، والصوديوم والبوتاسيوم، ووظايف الكلى، وتحليل بول للعدوى، وهل بتشرب كفايتها."
+        },
+        {
+          en: "Take the whole picture to the prescriber and ask for a deprescribing review in priority order: least benefit and most burden first. Do not stop or halve anything yourself.",
+          ar: "خد الصورة كلها للطبيب واطلب مراجعة تقليل أدوية بترتيب أولويات: الأقل فايدة والأكبر عبء الأول. ما توقفش ولا تنصّف حاجة بنفسك."
+        },
+        {
+          en: "Assess the fall properly: where and how she fell, how long she lay there, her vision, her footwear, and the hazards in her flat, because the next fall is what you are trying to prevent.",
+          ar: "قيّم الوقعة صح: وقعت فين وإزاي، وقعدت على الأرض قد ايه، ونظرها، وجزمتها، ومخاطر شقتها، لأن الوقعة الجاية هي اللي بتحاول تمنعها."
+        },
+        {
+          en: "Do not add a sedative for the confusion. Keep her orientated, keep her hydrated, help her to the toilet rather than leaving her with a full bladder, and treat the cause you have found.",
+          ar: "ما تضيفش مهدئ للتشوش. خلّيها عارفة مكانها، واشربها، وساعدها على الحمام بدل ما تسيبها بمثانة مليانة، وعالج السبب اللي لقيته."
+        },
+        {
+          en: "Explain to her and her daughter what is being reduced and why, what to expect in the first week, and make sure the medicines she goes home with are the medicines on the list.",
+          ar: "اشرح لها ولبنتها ايه اللي بيتقلل وليه، وتتوقع ايه في أول اسبوع، واتأكد إن الأدوية اللي راجعة بيها هي نفسها اللي في القايمة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Deciding it is dementia and moving on without reviewing the drugs.",
+          ar: "تقرر إنه خرف وتكمل من غير مراجعة الأدوية."
+        },
+        {
+          en: "Giving a sedative or an antipsychotic for the confusion, which adds to the load that caused it.",
+          ar: "تدي مهدئ أو مضاد ذهان للتشوش، فبيزيد الحمل اللي عمله."
+        },
+        {
+          en: "Stopping her diuretic yourself because she is dizzy, which changes her heart failure or blood pressure management without a plan.",
+          ar: "توقف المدر بنفسك لأنها دايخة، فبتغيّر علاج قلبها أو ضغطها بدون خطة."
+        },
+        {
+          en: "Ignoring the antihistamine she buys herself because it is not on the prescription list.",
+          ar: "تتجاهل مضاد الهيستامين اللي بتشتريه لأنه مش على الروشتة."
+        },
+        {
+          en: "Treating the constipation with a stimulant and leaving the anticholinergic drug that is causing it in place.",
+          ar: "تعالج الإمساك بمنشط وتسيب الدواء المضاد للكولين اللي بيعمله زي ما هو."
+        }
+      ],
+      escalate: [
+        {
+          en: "New confusion with a fall in anyone on an anticoagulant needs urgent review and imaging, whatever the medication review later finds.",
+          ar: "تشوش جديد مع وقعة في أي حد على مضاد تجلط محتاج مراجعة عاجلة وأشعة، مهما كانت مراجعة الأدوية هتلاقي بعدين."
+        },
+        {
+          en: "A postural drop with fainting, chest pain, or a systolic below 90 needs the prescriber now, not at the next round.",
+          ar: "نزول ضغط بالوقوف مع إغماء، أو ألم صدر، أو انقباضي أقل من 90 محتاج الطبيب حالًا، مش في الجولة الجاية."
+        },
+        {
+          en: "Urine output below half a millilitre per kilo per hour, a rising creatinine or a sodium below 130 means the kidneys and the electrolytes are in trouble.",
+          ar: "بول أقل من نص مللي لكل كيلو في الساعة، أو كرياتينين بيزيد، أو صوديوم أقل من 130 معناه الكلى والأملاح في مشكلة."
+        },
+        {
+          en: "Agitation that puts her or the staff at risk needs senior review and a search for the cause, not a larger dose of a sedative.",
+          ar: "الهياج اللي بيعرضها أو بيعرض الطاقم للخطر محتاج مراجعة عليا ودور على السبب، مش جرعة أكبر من مهدئ."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is the drug load more likely than a new brain disease here?",
+          qAr: "ليه حمل الأدوية أقرب من مرض مخ جديد هنا؟",
+          a: "Because the timeline fits: two weeks of increasing confusion starting while these drugs are in place, with the classic signs alongside it - dry mouth, constipation, retention and a postural drop. A new brain disease does not usually arrive with that set of signs.",
+          aAr: "لأن التوقيت مناسب: اسبوعين تشوش بيزيد والأدوية دي موجودة، ومعاها العلامات الكلاسيكية - نشفان بق، وإمساك، واحتباس بول، ونزول ضغط بالوقوف. مرض مخ جديد مش بييجي عادة بالطقم ده."
+        },
+        {
+          q: "Why can a nurse not simply stop the bladder tablet?",
+          qAr: "ليه الممرضة ما تقدرش توقف قرص المثانة وخلاص؟",
+          a: "Because stopping a drug changes the problem it was treating and needs a decision with a plan behind it. Your job is to build the evidence and ask the question; the prescriber owns the change.",
+          aAr: "لأن وقف دواء بيغيّر المشكلة اللي كان بيعالجها ومحتاج قرار وراه خطة. شغلك تجهز الدليل وترفع السؤال؛ والطبيب صاحب التغيير."
+        },
+        {
+          q: "Why does kidney function change the answer in an older adult?",
+          qAr: "ليه وظايف الكلى بتغيّر الإجابة في كبير السن؟",
+          a: "Because many drugs are cleared by the kidney, so the same dose produces a higher level for longer. That is why the review starts with what her kidneys can clear now, not with what she was started on years ago.",
+          aAr: "لأن أدوية كتير بتتخلص عن طريق الكلى، فنفس الجرعة بتعمل مستوى أعلى لمدة أطول. عشان كده المراجعة بتبدأ من اللي كلاها تقدر تخلصه دلوقتي، مش من اللي اتبدأ بيه من سنين."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-039",
@@ -7986,7 +8258,141 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "الأنسولين لا يتجمد ولا يسخن"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 68-year-old man with type 2 diabetes comes to the clinic with his insulin pen. He has been keeping it in the car because he works away from home, and it has been there for three days in summer heat. The cartridge looks cloudy with small clumps in it. He says it still works because he can see the dial moving, and his home readings have been running high for a week. His glucose today is 15.8 mmol/L and he has no ketones on testing.",
+      patientAr: "راجل 68 سنة عنده سكر نوع تاني جه للعيادة بقلم الأنسولين. كان بيحفظه في العربية لأنه بيشتغل بعيد عن البيت، وقعد فيها تلات أيام في حر الصيف. الخرطوشة شكلها عكر وفيه كتل صغيرة. بيقول لسه شغال لأن المؤشر بيتحرك، وقراءاته في البيت عالية من اسبوع. السكر النهاردة 15.8 ومفيش كيتونات في التحليل.",
+      vitals: [
+        {
+          label: "Capillary glucose",
+          labelAr: "سكر الدم",
+          value: "15.8 mmol/L"
+        },
+        {
+          label: "Ketones",
+          labelAr: "الكيتونات",
+          value: "negative"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "142/84 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Pen appearance",
+          labelAr: "شكل القلم",
+          value: "cloudy with clumps"
+        },
+        {
+          label: "Storage",
+          labelAr: "التخزين",
+          value: "3 days in a hot car"
+        }
+      ],
+      reasoningEn: "Insulin is a protein, and heat and freezing both damage it in a way the pen cannot show you. A cloudy cartridge with clumps after three days in a hot car is a product that has lost potency, and a dial that still moves only proves the mechanism works. The rising readings for a week with no change in his routine are the clinical evidence of the same thing. The answer is a correctly stored pen and a storage plan he can actually follow, not a bigger dose to push a dead product harder.",
+      reasoningAr: "الأنسولين بروتين، والحرارة والتجميد الاتنين بيبوظوه بطريقة القلم مش بيوريهالك. خرطوشة عكرة فيها كتل بعد تلات أيام في عربية سخنة منتج فقد قوته، والمؤشر اللي بيتحرك بيثبت إن الميكانيزم شغال بس. القراءات العالية لمدة اسبوع بدون تغيير في روتينه هي الدليل السريري على نفس الحاجة. الحل قلم متخزن صح وخطة تخزين يقدر يمشي عليها فعلًا، مش جرعة أكبر تدفع منتج ميت أكتر.",
+      steps: [
+        {
+          en: "Look at the pen and the cartridge with him: cloudiness, clumps, colour change. Read the batch number and the expiry date on both the pen and the box. Do not use it.",
+          ar: "بص على القلم والخرطوشة معاه: عكارة، وكتل، وتغير لون. اقرا رقم التشغيلة وتاريخ الانتهاء على القلم والعلبة. ما تستخدمهوش."
+        },
+        {
+          en: "Ask exactly where it has been: the car, a window sill, the fridge door, the freezer, a bag in the sun. How long, and how hot it may have got.",
+          ar: "اسأله بالظبط كان فين: العربية، أو حرف الشباك، أو باب التلاجة، أو الفريزر، أو شنطة في الشمس. قد ايه، وممكن تكون سخنت قد ايه."
+        },
+        {
+          en: "Look at the readings before deciding what is a product problem and what is a dose problem: the last week of home readings, his injection sites and technique, and today's glucose. Give the picture to the prescriber.",
+          ar: "بص على القراءات قبل ما تقرر ايه مشكلة منتج وايه مشكلة جرعة: قراءات البيت آخر اسبوع، وأماكن الحقن وأسلوبه، وسكر النهاردة. ودّي الصورة للطبيب."
+        },
+        {
+          en: "Replace the pen from stock that has been stored correctly, and record the batch that failed. If a fridge or a delivery has had a temperature excursion, report it through the procedure, because the whole batch may be affected.",
+          ar: "بدّل القلم من مخزون متخزن صح، وسجّل التشغيلة اللي باظت. لو تلاجة أو شحنة حصلها تغير حرارة، بلّغ بالإجراء، لأن التشغيلة كلها ممكن تكون متأثرة."
+        },
+        {
+          en: "Teach the storage rules that matter to him: unopened pens in the fridge at 2 to 8 C, never in the freezer or against the freezer wall, the in-use pen at room temperature for the number of days its own leaflet states, away from light and heat, never in a car or a bathroom.",
+          ar: "علّمه قواعد التخزين اللي تفرق معاه: الأقلام المقفولة في التلاجة على 2 لـ 8 مئوية، مش في الفريزر ولا ملزوقة في حيطة الفريزر، والقلم المستعمل في حرارة الغرفة للمدة اللي نشرة المنتج بتقولها، بعيد عن الضوء والحرارة، مش في عربية ولا حمام."
+        },
+        {
+          en: "Teach the signs of a spoiled product and what to do about them: high readings for no reason, cloudy or clumped insulin, a change in colour, or a pen that has been frozen.",
+          ar: "علّمه علامات المنتج الباظ: قراءات عالية من غير سبب، أو أنسولين عكر أو فيه كتل، أو تغير لون، أو قلم اتجمد."
+        },
+        {
+          en: "Cover home safety in the same conversation: out of children's reach, kept in its box with the label, expired medicines returned to the pharmacy, and old antibiotics not hoarded for next time.",
+          ar: "غطِّ أمان البيت في نفس الكلام: بعيد عن متناول الأطفال، ومحفوظ في علبته بالليبل، والأدوية المنتهية ترجع للصيدلية، والمضادات القديمة ما تتخزنش للمرة الجاية."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling him to put the pen in the freezer to cool it down, which destroys it.",
+          ar: "تقوله يحط القلم في الفريزر عشان يبرد، وده بيبوظه."
+        },
+        {
+          en: "Using the pen because the dial still moves and it looks like it works.",
+          ar: "تستخدم القلم لأن المؤشر بيتحرك وشكله شغال."
+        },
+        {
+          en: "Raising his insulin dose to compensate for a product that has lost potency.",
+          ar: "تزوّد جرعة الأنسولين تعويضًا عن منتج فقد قوته."
+        },
+        {
+          en: "Storing pens in the fridge door, where the temperature swings every time it opens.",
+          ar: "تخزن الأقلام في باب التلاجة، حيث الحرارة بتتغير كل مرة تتفتح."
+        },
+        {
+          en: "Throwing out the failed pen without recording the batch, so a bad batch stays in use for everyone else.",
+          ar: "ترمي القلم الباظ بدون تسجيل التشغيلة، فتشغيلة باظت تفضل مستخدمة مع كل الناس."
+        }
+      ],
+      escalate: [
+        {
+          en: "Glucose above the level his protocol names together with ketones, vomiting or deep breathing needs same-day medical review, because that is the start of ketoacidosis.",
+          ar: "سكر فوق الرقم اللي بروتوكوله بيسميه مع كيتونات أو ترجيع أو تنفس عميق محتاج مراجعة طبية في نفس اليوم، لأن ده بداية حُماض كيتوني."
+        },
+        {
+          en: "Any suspicion that a pharmacy fridge or a delivery has failed its cold chain goes to the pharmacist in charge immediately, because every patient who received from that stock is affected.",
+          ar: "أي شك إن تلاجة صيدلية أو شحنة خرجت عن سلسلة التبريد يروح لمسؤول الصيدلية فورًا، لأن كل مريض خد من المخزون ده متأثر."
+        },
+        {
+          en: "A product that has been frozen, or a child who may have handled or taken medicines, needs advice the same day rather than a note for next visit.",
+          ar: "منتج اتجمد، أو طفل ممكن يكون لمس أو خد أدوية، محتاج نصيحة في نفس اليوم مش ملاحظة للزيارة الجاية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is a cloudy cartridge with clumps a stop sign?",
+          qAr: "ليه الخرطوشة العكرة اللي فيها كتل علامة توقف؟",
+          a: "Because insulin should be clear, or uniformly cloudy for the types that are suspensions, and clumps mean it has been damaged or frozen. A damaged protein does not reliably lower glucose, and you cannot predict by how much it fails.",
+          aAr: "لأن الأنسولين المفروض يكون صافي، أو عكر بشكل منتظم في الأنواع اللي معلق، والكتل معناها إنه اتأذى أو اتجمد. البروتين الباظ مش بينزّل السكر بشكل موثوق، ومش ممكن تتوقع بيفشل بقد ايه."
+        },
+        {
+          q: "Why not just increase the dose?",
+          qAr: "ليه ما نزوّدش الجرعة وخلاص؟",
+          a: "Because the dose is only one of the variables and the product is the one that changed. Increasing a dose to overcome a spoiled pen hides the real problem and can cause a severe low later, when a correctly stored pen is used at the higher dose.",
+          aAr: "لأن الجرعة متغير واحد والمنتج هو اللي اتغير. زيادة الجرعة عشان تغلب قلم باظ بتخفي المشكلة الحقيقية وممكن تعمل هبوط شديد بعدين لما يتستخدم قلم سليم بالجرعة الأعلى."
+        },
+        {
+          q: "Why is the storage plan the part that decides whether this repeats?",
+          qAr: "ليه خطة التخزين هي اللي بتقرر إذا كان ده يتكرر؟",
+          a: "Because he works away from home and the car is where his pen ends up. A rule he cannot follow on a shift is not a plan; he needs a cool bag or a second pen kept somewhere he actually is.",
+          aAr: "لأنه بيشتغل بعيد عن البيت والعربية هي اللي بينتهي فيها قلمه. القاعدة اللي مش يقدر يمشي عليها في شيفت مش خطة؛ محتاج شنطة تبرد أو قلم تاني محفوظ في مكان هو فيه فعلًا."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-040",
