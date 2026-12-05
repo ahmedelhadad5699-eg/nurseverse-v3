@@ -103,7 +103,145 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "أبلغ عن البراز الأسود وقيء الدم والألم الشديد"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 45-year-old man comes to the clinic with a burning pain in the upper abdomen for six weeks. It wakes him at night and eases for a while after food, then comes back. He has been taking ibuprofen for a knee injury for two months. He smokes and drinks coffee all day.",
+      patientAr: "راجل 45 سنة جه العيادة بوجع حارق في أعلى بطنه من ست أسابيع. بيصحيه بالليل وبيهدى شوية بعد الأكل وبعدها يرجع. بياخد إيبوبروفين لإصابة ركبته من شهرين. بيدخن وبيشرب قهوة طول اليوم.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "126/78 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "80/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "13.4 g/dL"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "84 kg"
+        },
+        {
+          label: "Pain score",
+          labelAr: "درجة الألم",
+          value: "6/10 at night"
+        },
+        {
+          label: "Abdomen",
+          labelAr: "البطن",
+          value: "mild epigastric tenderness"
+        },
+        {
+          label: "Stools",
+          labelAr: "البراز",
+          value: "dark on one occasion, no melaena"
+        }
+      ],
+      reasoningEn: "The pattern of pain that wakes him at night and eases with food points at an ulcer, and the two things that made it are in his history: an anti-inflammatory he has taken for two months and a stomach germ that has never been tested for. The treatment is not only a tablet that reduces acid - it is stopping the drug that caused it and testing for and treating the infection, because without that the ulcer comes back. The single dark stool is the finding that changes the visit: it needs asking about, checking and reporting, because an ulcer that has bled once can bleed again. He needs to know the signs of a bleed and of a perforation in plain words before he leaves.",
+      reasoningAr: "نمط الوجع اللي بيصحيه بالليل وبيهدى بالأكل بيشاور على قرحة، والحاجتين اللي عملوها في تاريخه: مضاد التهاب خده شهرين، وميكروب معدة عمره ما اتحلل. العلاج مش قرص بيقلل الحمض بس - هو وقف الدوا اللي عملها وتحليل العدوى وعلاجها، لأن من غير كده القرحة ترجع. البراز الغامق مرة واحدة هو الملاحظة اللي بتغير الزيارة: لازم يتسأل عنه ويتشيك ويتبلّغ، لأن قرحة نزفت مرة ممكن تنزف تاني. ومحتاج يعرف علامات النزيف والانثقاب بكلام بسيط قبل ما يمشي.",
+      steps: [
+        {
+          en: "Ask about the warning signs directly: black tarry stools, vomiting blood or coffee-ground material, difficulty swallowing, weight loss, and a pain that suddenly becomes severe and constant.",
+          ar: "اسأل عن علامات الخطر مباشرة: براز أسود لزج، أو ترجيع دم أو حبيبات بني غامق، أو صعوبة بلع، أو نزول وزن، أو وجع بقى فجأة شديد وثابت."
+        },
+        {
+          en: "Report the single dark stool and the anti-inflammatory use to the doctor, and ask for the blood count and the test for the stomach germ the protocol names.",
+          ar: "بلّغ الطبيب بالبراز الغامق مرة واحدة واستخدام مضاد الالتهاب، واطلب صورة الدم وتحليل ميكروب المعدة اللي البروتوكول بيسميه."
+        },
+        {
+          en: "Explain why the ibuprofen has to stop and ask what else he can take for the knee, so he is not left choosing between his knee and his stomach.",
+          ar: "اشرح ليه الإيبوبروفين لازم يتوقف واسأل ياخد ايه تاني لركبته، عشان ما يتحطش بين ركبته ومعدته."
+        },
+        {
+          en: "Teach how and when to take the acid-suppressing tablet as the protocol prescribes, and that it is taken before food and not only when it hurts.",
+          ar: "علّمه إزاي وامتى ياخد قرص تقليل الحمض زي ما البروتوكول بيكتبه، وإنه بيتاخد قبل الأكل مش بس لما يوجع."
+        },
+        {
+          en: "Cover the parts he controls: smoking, coffee, late meals, and alcohol, with the two changes he is willing to make rather than a list he will ignore.",
+          ar: "غطِّ اللي هو بيتحكم فيه: التدخين، والقهوة، والأكل المتأخر، والكحول، بتغييرين هو مستعد يعملهم مش لستة هيتجاهلها."
+        },
+        {
+          en: "Give him the bleeding and perforation signs in his own words: black stools, vomiting blood, feeling faint, or a sudden severe pain with a board-like abdomen means emergency, not a clinic visit.",
+          ar: "اديه علامات النزيف والانثقاب بكلامه: براز أسود، أو ترجيع دم، أو إحساس بالإغماء، أو وجع شديد مفاجئ مع بطن متصلب معناهم طوارئ مش عيادة."
+        },
+        {
+          en: "Record what was found, what was stopped and what was taught, and book the follow-up that reviews the test result and the symptoms.",
+          ar: "سجّل اللي اتلاقى واللي اتوقف واللي اتعلم، واحجز المتابعة اللي بتراجع نتيجة التحليل والأعراض."
+        },
+        {
+          en: "Ask about the painkillers he buys without a prescription, because the ones that cause ulcers are sold over the counter and nobody has warned him.",
+          ar: "اسأل عن المسكنات اللي بيشتريها بدون روشتة، لأن اللي بتعمل قرح بتتباع بدون روشتة ومحدش حذره."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Treating the pain with a tablet and not asking about the ibuprofen.",
+          ar: "تعالج الوجع بقرص وما تسألش عن الإيبوبروفين."
+        },
+        {
+          en: "Dismissing one dark stool as nothing because the haemoglobin is normal.",
+          ar: "تطنش براز غامق مرة واحدة لأن الهيموجلوبين طبيعي."
+        },
+        {
+          en: "Telling him to stop the anti-inflammatory without offering an alternative for the knee.",
+          ar: "تقول له يوقف مضاد الالتهاب بدون ما تعرض بديل لركبته."
+        },
+        {
+          en: "Teaching the acid tablet as something to take only when the pain comes.",
+          ar: "تعلّمه القرص كحاجة يتاخد بس لما الوجع يجي."
+        },
+        {
+          en: "Not asking about difficulty swallowing and weight loss because he looks well.",
+          ar: "ما تسألش عن صعوبة البلع ونزول الوزن لأنه شكله كويس."
+        }
+      ],
+      escalate: [
+        {
+          en: "Vomiting blood or coffee-ground material, black tarry stools, or feeling faint needs emergency assessment the same hour.",
+          ar: "ترجيع دم أو حبيبات بني غامق، أو براز أسود لزج، أو إحساس بالإغماء، محتاج تقييم طوارئ نفس الساعة."
+        },
+        {
+          en: "A sudden severe abdominal pain with a rigid abdomen, or pain that spreads to the shoulder, suggests a perforation and needs the surgical team immediately.",
+          ar: "وجع بطن شديد مفاجئ مع بطن متصلب، أو وجع بينتشر للكتف، بيوحي بانثقاب ومحتاج الفريق الجراحي فورًا."
+        },
+        {
+          en: "Difficulty swallowing, vomiting that keeps coming back, or weight loss needs urgent investigation, because those are not ulcer symptoms alone.",
+          ar: "صعوبة بلع، أو ترجيع متكرر، أو نزول وزن، محتاج فحص عاجل، لأن دي مش أعراض قرحة لوحدها."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why stop the ibuprofen if it helps his knee?",
+          qAr: "ليه نوقف الإيبوبروفين وهو بينفع ركبته؟",
+          a: "Because it is the drug that damaged the stomach lining and it will keep the ulcer open as long as he takes it. There are other ways to treat the knee pain, and the swap is what makes the ulcer heal rather than just feel better.",
+          aAr: "لأنه الدوا اللي أذي بطانة المعدة وهيفضل مخلي القرحة مفتوحة طول ما بياخده. فيه طرق تانية لعلاج وجع الركبة، والمقايضة دي هي اللي بتخلي القرحة تلتم مش بس تحس أحسن."
+        },
+        {
+          q: "Why test for the germ instead of just treating the acid?",
+          qAr: "ليه نحلل الميكروب بدل ما نعالج الحمض بس؟",
+          a: "Because if the infection is there, curing it is what stops the ulcer coming back and stops it bleeding again. Acid suppression heals the crater; treating the cause keeps it from reopening.",
+          aAr: "لأن العدوى لو موجودة، علاجها هو اللي بيمنع القرحة ترجع وتمنع النزيف تاني. تقليل الحمض بيلحم الجرح؛ وعلاج السبب بيمنع فتحه تاني."
+        },
+        {
+          q: "Why does one dark stool matter when he feels fine?",
+          qAr: "ليه براز غامق مرة واحدة مهم وهو حاسس إنه كويس؟",
+          a: "Because black tarry stool is digested blood, and it means the ulcer has already bled. The haemoglobin can be normal right after a bleed, so the history is what tells you to watch and investigate rather than the number.",
+          aAr: "لأن البراز الأسود اللزج دم مهضوم، ومعناه إن القرحة نزفت خلاص. الهيموجلوبين ممكن يبقى طبيعي بعد النزيف على طول، فالتاريخ هو اللي بيقولك تراقب وتفحص مش الرقم."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-002",
@@ -203,7 +341,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "تثقيف الخروج عن الأدوية والكحول وعلامات الخطر"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 62-year-old woman is brought in by her son after vomiting a cup of blood at home. She has had black stools for two days and feels dizzy when she stands. She takes aspirin and a blood thinner for her heart, and ibuprofen for her back. She looks pale and her hands are cold.",
+      patientAr: "ست 62 سنة جابها ابنها بعد ما رجّعت كوباية دم في البيت. عندها براز أسود من يومين وحاسة بدوخة لما تقف. بتاخد أسبرين ومسيل دم لقلبها، وإيبوبروفين لضهرها. شكلها شاحب وإيديها باردة.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "92/58 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "118/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "7.2 g/dL"
+        },
+        {
+          label: "INR",
+          labelAr: "زمن البروثرومبين",
+          value: "2.9"
+        },
+        {
+          label: "GCS",
+          labelAr: "مقياس الوعي",
+          value: "15, anxious"
+        },
+        {
+          label: "Abdomen",
+          labelAr: "البطن",
+          value: "soft, epigastric tenderness"
+        },
+        {
+          label: "Capillary refill",
+          labelAr: "إعادة الامتلاء الشعري",
+          value: "4 seconds"
+        }
+      ],
+      reasoningEn: "Vomiting blood with black stools, a pulse of 118 and a systolic of 92 is an upper gastrointestinal bleed with signs the body is losing more than it can compensate for, and she is on three drugs that all make bleeding worse. The first minutes are about the airway and two large cannulae, not about the blood result, because the haemoglobin falls late and a normal number early proves nothing. Her blood thinner means the bleeding will not stop on its own, so the reversal plan and the endoscopy timing belong in the first conversation with the team. She must stay nil by mouth and be watched for the moment she bleeds again, because a second bleed is often larger than the first.",
+      reasoningAr: "ترجيع دم مع براز أسود ونبض 118 وانقباضي 92 = نزيف هضمي علوي مع علامات إن الجسم بيفقد أكتر مما يعوّض، وهي على تلات أدوية كلها بتوحّش النزيف. أول دقايق عن مجرى الهوا وكانيولتين كبار، مش عن نتيجة الدم، لأن الهيموجلوبين بينزل متأخر ورقم طبيعي في الأول مش بيثبت حاجة. مسيل الدم بتاعها معناه إن النزيف مش هيقف لوحده، فخطة العكس وتوقيت المنظار جزء من أول كلام مع الفريق. لازم تفضل صايمة بالفم وتتراقب للحظة اللي تنزف فيها تاني، لأن النزيف التاني غالبًا أكبر من الأول.",
+      steps: [
+        {
+          en: "Assess the airway first, sit her up if she is breathing, and be ready to turn her if she vomits again, because the immediate danger is aspirating blood.",
+          ar: "قيّم مجرى الهوا الأول، وقعدها لو بتتنفس، وخلّي نفسك جاهزة تلفها لو رجّعت تاني، لأن الخطر الفوري شفط الدم."
+        },
+        {
+          en: "Get two large cannulae in, take the bloods the protocol names including the crossmatch, and start the fluid the protocol orders at the rate it sets.",
+          ar: "حط كانيولتين كبار، وخد التحاليل اللي البروتوكول بيسميها بما فيها مطابقة الدم، وابدأ السائل اللي البروتوكول بيطلبه بالمعدل اللي بيحدده."
+        },
+        {
+          en: "Report the pulse, the blood pressure, the haemoglobin, the INR and all three of her bleeding drugs to the doctor at once, because the reversal plan depends on them.",
+          ar: "بلّغ الطبيب فورًا بالنبض والضغط والهيموجلوبين والـ INR وتلات أدوية النزيف، لأن خطة العكس بتعتمد عليهم."
+        },
+        {
+          en: "Keep her nil by mouth, record every vomit and every stool with the amount, the colour and the time, and save what is needed for the team to see.",
+          ar: "خليها صايمة بالفم، وسجّل كل ترجيع وكل براز بالكمية واللون والوقت، واحتفظ باللي الفريق محتاج يشوفه."
+        },
+        {
+          en: "Monitor the pulse, the blood pressure and the conscious level at the interval the protocol sets, and report a rising pulse or a falling pressure as a new bleed rather than a number to watch.",
+          ar: "راقب النبض والضغط ومستوى الوعي في الفاصل اللي البروتوكول بيحدده، وبلّغ عن نبض بيزيد أو ضغط بينزل كنزيف جديد مش رقم يتراقب."
+        },
+        {
+          en: "Give the acid-suppressing treatment the protocol orders and the blood products when they come, and record the times and the response after each.",
+          ar: "ادي علاج تقليل الحمض اللي البروتوكول بيطلبه ومشتقات الدم لما تيجي، وسجّل المواعيد والاستجابة بعد كل واحد."
+        },
+        {
+          en: "Prepare her for the endoscopy as the protocol says, and make sure the consent, the escort and the observations before it are all done.",
+          ar: "حضّرها للمنظار زي ما البروتوكول بيقول، واتأكد إن الموافقة والمرافق والعلامات قبل الإجراء كلهم تمّوا."
+        },
+        {
+          en: "Talk to her son about what has happened and what the next hours look like, and record the family contact and what was said.",
+          ar: "اتكلم مع ابنها عن اللي حصل وشكل الساعات الجاية، وسجّل رقم الأهل واللي اتقال."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Sending her for the endoscopy before the cannulae and the fluid are in.",
+          ar: "تبعتها للمنظار قبل ما الكانيولتين والسائل يدخلوا."
+        },
+        {
+          en: "Reassuring yourself with a haemoglobin of 7.2 that it is not that low.",
+          ar: "تطمن نفسك بهيموجلوبين 7.2 إنه مش واطي أوي."
+        },
+        {
+          en: "Giving her a sip of water for her dry mouth while she is bleeding.",
+          ar: "تديها شربة مية لأن بقّها ناشف وهي بتنزف."
+        },
+        {
+          en: "Recording the vomit as \"some blood\" without an amount, a colour or a time.",
+          ar: "تسجّل الترجيع \"شوية دم\" بدون كمية أو لون أو وقت."
+        },
+        {
+          en: "Leaving the aspirin and the blood thinner off the handover because they are her usual medicines.",
+          ar: "تسيب الأسبرين ومسيل الدم بره التسليم لأنهم أدويتها المعتادة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A falling blood pressure, a rising pulse, a falling conscious level or cold clammy skin means she is still bleeding and needs the emergency team now.",
+          ar: "ضغط بينزل، أو نبض بيزيد، أو مستوى وعي بينزل، أو جلد بارد رطب، معناها لسه بتنزف ومحتاجة فريق الطوارئ حالًا."
+        },
+        {
+          en: "Vomiting large amounts of fresh blood, or a new large black stool, needs immediate medical review and the endoscopy brought forward.",
+          ar: "ترجيع كميات كبيرة دم أحمر، أو براز أسود كبير جديد، محتاج مراجعة طبية فورية وتقديم المنظار."
+        },
+        {
+          en: "Chest pain, breathlessness or a new irregular pulse in a patient with a heart condition and a low haemoglobin needs urgent assessment.",
+          ar: "ألم صدر، أو نهجان، أو نبض غير منتظم جديد في مريضة عندها مشكلة قلب وهيموجلوبين واطي، محتاج تقييم عاجل."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why not wait for the blood result before starting fluid?",
+          qAr: "ليه ما نستناش نتيجة الدم قبل ما نبدأ السائل؟",
+          a: "Because the haemoglobin falls late as the body shifts fluid into the circulation, so the first result can look better than the patient. The pulse, the pressure and how she looks are the numbers that tell you she is losing blood now.",
+          aAr: "لأن الهيموجلوبين بينزل متأخر والجسم بيزق سوائل للدورة، فالنتيجة الأولى ممكن تبان أحسن من المريضة. النبض والضغط وشكلها هي الأرقام اللي بتقولك بتنزف دلوقتي."
+        },
+        {
+          q: "Why is her blood thinner so important in this bleed?",
+          qAr: "ليه مسيل الدم بتاعها مهم للدرجة دي في النزيف؟",
+          a: "Because it keeps the clot from forming, so the bleeding will not stop the way it would in someone else, and the team has to consider reversing it. That decision is theirs, but it cannot be made unless the drug and the last dose and the INR are reported.",
+          aAr: "لأنه بيمنع تكوين الجلطة، فالنزيف مش هيقف زي حد تاني، والفريق لازم يفكر في عكسه. القرار قرارهم، لكنه مش هيتاخد إلا لو الدوا وآخر جرعة والـ INR اتبلّغوا."
+        },
+        {
+          q: "Why record the amount and the colour of what she vomits?",
+          qAr: "ليه نسجّل كمية ولون اللي بترجّعه؟",
+          a: "Because fresh red blood means active bleeding and coffee-ground material means blood that has been sitting in the stomach, and the amount tells the team whether she is still losing. It is evidence, and nobody can reconstruct it later.",
+          aAr: "لأن الدم الأحمر الفاتح معناه نزيف نشط والحبيبات البني معناها دم قعد في المعدة، والكمية بتقول للفريق هل لسه بتنزف. ده دليل، ومحدش يقدر يرجعه بعدين."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-003",
@@ -303,7 +584,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "أبلغ عن عدم الثبات والألم والحمى وفقد الوزن"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 70-year-old man comes in with fresh red blood on the toilet paper and in the bowl for two days. He has had a change in his bowel habit for a month and feels he has not emptied properly. He takes a blood thinner for an irregular heartbeat. He says he has had piles before and assumes it is the same.",
+      patientAr: "راجل 70 سنة جاي بدم أحمر فاتح على ورق التواليت وفي التواليت من يومين. عنده تغير في عادة بطنه من شهر وحاسس إنه مش بيفضى. بياخد مسيل دم لنبض غير منتظم. بيقول كان عنده بواسير قبل كده ويفترض إنها نفس الحكاية.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "138/80 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.9 C"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "10.1 g/dL"
+        },
+        {
+          label: "INR",
+          labelAr: "زمن البروثرومبين",
+          value: "2.4"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "76 kg"
+        },
+        {
+          label: "Weight six months ago",
+          labelAr: "الوزن من ست شهور",
+          value: "80 kg"
+        },
+        {
+          label: "Abdomen",
+          labelAr: "البطن",
+          value: "soft, no mass felt"
+        },
+        {
+          label: "Rectal exam",
+          labelAr: "فحص الشرج",
+          value: "blood on the glove"
+        }
+      ],
+      reasoningEn: "Fresh blood can be piles, and it can be a cancer, and the two facts that make this not a piles story are his age and the month of changed bowel habit with a feeling of not emptying. That combination needs the bowel looked at, not a cream and a follow-up. His blood thinner means any bleeding is heavier than it would be, but it does not explain the change in his habit, and treating the thinner as the cause would miss the thing that matters. The weight loss and the falling haemoglobin together are the reason this is investigated in the next days rather than the next year.",
+      reasoningAr: "الدم الأحمر الفاتح ممكن يكون بواسير وممكن يكون سرطان، والحقيقتين اللي بيخلوا الحكاية مش بواسير هما سنة والتغير في عادة بطنه شهر مع إحساس إنه مش بيفضى. الخليط ده محتاج النظر للأمعاء، مش كريم ومتابعة. مسيل دمه معناه إن أي نزيف أغزر من المعتاد، لكنه مش بيفسر تغير عادته، واعتبار المسيل هو السبب هيفوّت الحاجة المهمة. نزول الوزن والهيموجلوبين النازل مع بعض هما سبب إن ده يتفحص في الأيام الجاية مش السنة الجاية.",
+      steps: [
+        {
+          en: "Ask the questions that separate the two: the colour and the amount of the blood, whether it is mixed with the stool or on the surface, the change in habit, the weight loss, and any family history of bowel disease.",
+          ar: "اسأل الأسئلة اللي بتفرق بين الاتنين: لون الدم وكميته، وهل مخلوط بالبراز ولا على السطح، والتغير في العادة، ونزول الوزن، وأي تاريخ عائلي لأمراض الأمعاء."
+        },
+        {
+          en: "Report the bleeding, the change in habit and the weight loss to the doctor as a picture that needs investigating, and ask for the referral the protocol names.",
+          ar: "بلّغ الطبيب بالنزيف وتغير العادة ونزول الوزن كصورة محتاجة فحص، واطلب الإحالة اللي البروتوكول بيسميها."
+        },
+        {
+          en: "Record the blood count and the INR, and report a falling haemoglobin with the blood thinner dose and the last one taken.",
+          ar: "سجّل صورة الدم والـ INR، وبلّغ عن هيموجلوبين نازل مع جرعة مسيل الدم وآخر مرة اتاخدت."
+        },
+        {
+          en: "Check his observations and ask about dizziness on standing, because a slow bleed over weeks can leave him short of blood without a dramatic moment.",
+          ar: "افحص علاماته واسأل عن الدوخة عند الوقوف، لأن نزيف بطيء على أسابيع ممكن يسيبه ناقص دم بدون لحظة درامية."
+        },
+        {
+          en: "Do not assume piles because he has had them, and do not examine him roughly: the examination is done by the team with the plan in mind.",
+          ar: "ما تفترضش بواسير لأنه كان عنده، وما تفحصهوش بعنف: الفحص بيتعمل بواسطة الفريق والخطة في الدماغ."
+        },
+        {
+          en: "Prepare him for the investigations the protocol names, with the bowel preparation explained properly if it is needed, because a badly prepared bowel means it has to be repeated.",
+          ar: "حضّره للفحوصات اللي البروتوكول بيسميها، بشرح تحضير الأمعاء صح لو محتاج، لأن أمعاء محضرة غلط معناها إعادة الفحص."
+        },
+        {
+          en: "Teach him what to watch for while he waits: heavy bleeding, clots, fainting, or black stools mean emergency, not the appointment.",
+          ar: "علّمه يراقب ايه وهو مستني: نزيف غزير، أو جلطات، أو إغماء، أو براز أسود معناها طوارئ مش موعد."
+        },
+        {
+          en: "Record what was discussed and what he was told about the plan, because the waiting period is when patients talk themselves out of coming back.",
+          ar: "سجّل اللي اتكلم واللي اتقاله عن الخطة، لأن فترة الانتظار هي اللي المرضى بيقنعوا نفسهم فيها إنهم ما يرجعوش."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling him it is his piles and giving him a cream.",
+          ar: "تقول له بواسيرك وتديه كريم."
+        },
+        {
+          en: "Blaming the blood thinner for the bleeding and stopping it without an order.",
+          ar: "تلوم مسيل الدم على النزيف وتوقفه بدون أمر."
+        },
+        {
+          en: "Not asking about the change in bowel habit because the bleeding is the loud symptom.",
+          ar: "ما تسألش عن تغير عادة البطن لأن النزيف هو العرض العالي."
+        },
+        {
+          en: "Reassuring him because the haemoglobin is only mildly low.",
+          ar: "تطمنه لأن الهيموجلوبين واطي شوية بس."
+        },
+        {
+          en: "Sending him away without a written plan for what to do if it gets worse.",
+          ar: "تبعته بدون خطة مكتوبة يعمل ايه لو وحّش."
+        }
+      ],
+      escalate: [
+        {
+          en: "Heavy fresh bleeding, large clots, fainting or a falling blood pressure needs the emergency team and the resuscitation equipment.",
+          ar: "نزيف أحمر غزير، أو جلطات كبيرة، أو إغماء، أو ضغط بينزل، محتاج فريق الطوارئ وأدوات الإنعاش."
+        },
+        {
+          en: "Black tarry stools on top of fresh bleeding suggests a bleed higher up and needs urgent medical review.",
+          ar: "براز أسود لزج فوق الدم الأحمر بيوحي بنزيف أعلى ومحتاج مراجعة طبية عاجلة."
+        },
+        {
+          en: "Severe abdominal pain, a rigid abdomen or a fever with the bleeding needs urgent surgical review.",
+          ar: "ألم بطن شديد، أو بطن متصلب، أو حرارة مع النزيف، محتاج مراجعة جراحية عاجلة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is age and a change in bowel habit more important than the blood?",
+          qAr: "ليه السن وتغير عادة البطن أهم من الدم؟",
+          a: "Because blood can come from piles, but a change in habit that lasts a month with a feeling of not emptying and weight loss is the pattern that needs the bowel examined for cancer. The blood is the symptom that brought him; the history is what decides the urgency.",
+          aAr: "لأن الدم ممكن يجي من بواسير، لكن تغير في العادة بقاله شهر مع إحساس إنه مش بيفضى ونزول وزن هو النمط اللي محتاج فحص الأمعاء للسرطان. الدم هو العرض اللي جابه؛ التاريخ هو اللي بيقرر الاستعجال."
+        },
+        {
+          q: "Why not just stop the blood thinner?",
+          qAr: "ليه ما نوقفش مسيل الدم وخلاص؟",
+          a: "Because it protects him from a stroke and stopping it is a decision with its own risk, made by the team after weighing the bleeding against the clotting. It also would not explain his bowel habit, so stopping it would treat the wrong thing.",
+          aAr: "لأنه بيحميه من جلطة وإيقافه قرار له خطره، بيتخذه الفريق بعد موازنة النزيف والتجلط. وكمان مش هيفسر عادة بطنه، فإيقافه يعالج الحاجة الغلط."
+        },
+        {
+          q: "Why does the preparation for the test matter so much?",
+          qAr: "ليه تحضير الفحص مهم للدرجة دي؟",
+          a: "Because a bowel that is not clean hides the thing being looked for, and the test has to be repeated - which means another day of preparation, another appointment and another wait for him. Teaching it properly is part of getting the answer.",
+          aAr: "لأن الأمعاء اللي مش نضيفة بتخبي الحاجة اللي بتتدور، والفحص يتكرر - يعني يوم تحضير تاني وموعد تاني وانتظار تاني له. تعليمه صح جزء من الوصول للجواب."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-004",
@@ -403,7 +827,145 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "راجع مضادات الالتهاب والأدوية المرخية"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 38-year-old woman comes to the clinic with heartburn three or four times a week for six months. It is worse at night, wakes her up, and she has started sleeping on two pillows. She takes antacids several times a day. She drinks coffee on an empty stomach, eats late, and has gained weight. She has no difficulty swallowing and no weight loss.",
+      patientAr: "ست 38 سنة جاية العيادة بحرقة في المعدة تلات أو أربع مرات في الأسبوع من ست شهور. بتوحّش بالليل وتصحّيها، وبدأت تنام على مخدتين. بتاخد مضادات حموضة كذا مرة في اليوم. بتشرب قهوة على معدة فاضية، وبتاكل متأخر، ووزنها زاد. مفيش صعوبة بلع ولا نزول وزن.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "118/72 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "76/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "82 kg"
+        },
+        {
+          label: "BMI",
+          labelAr: "مؤشر كتلة الجسم",
+          value: "29"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "12.8 g/dL"
+        },
+        {
+          label: "Symptoms per week",
+          labelAr: "الأعراض في الأسبوع",
+          value: "3-4 nights"
+        },
+        {
+          label: "Dysphagia",
+          labelAr: "صعوبة البلع",
+          value: "none"
+        },
+        {
+          label: "Abdomen",
+          labelAr: "البطن",
+          value: "soft, non-tender"
+        }
+      ],
+      reasoningEn: "Typical heartburn that is worse lying down and relieved by antacids, without difficulty swallowing, weight loss or bleeding, is reflux and it is treated first and investigated if it does not settle or if an alarm feature appears. The antacids she takes several times a day neutralise acid for an hour or two; the treatment that changes the picture is a tablet that reduces acid production, taken before the first meal of the day, and it needs to be taken for the full course the protocol sets rather than as needed. The things she does at night are what make it worse: late meals, coffee on an empty stomach, and lying flat with a full stomach. Losing some weight and raising the head of the bed are worth more than another antacid.",
+      reasoningAr: "حرقة نموذجية بتوحّش بالرقاد وبتخف بمضادات الحموضة، بدون صعوبة بلع ولا نزول وزن ولا نزيف، دي ارتجاع بيتعالج الأول ويتفحص لو ما استقرش أو ظهرت علامة خطر. مضادات الحموضة اللي بتاخدها كذا مرة في اليوم بتعادل الحمض ساعة أو اتنين؛ العلاج اللي بيغير الصورة هو قرص بيقلل إنتاج الحمض، بيتاخد قبل أول وجبة في اليوم، ولازم يتاخد الكورس الكامل اللي البروتوكول بيحدده مش عند اللزوم. الحاجات اللي بتعملها بالليل هي اللي بتوحّش: أكل متأخر، وقهوة على معدة فاضية، ونوم مستوي على معدة مليانة. نزول شوية وزن ورفع راس السرير بيسووا أكتر من مضاد حموضة تاني.",
+      steps: [
+        {
+          en: "Ask the alarm questions first: difficulty swallowing, pain on swallowing, vomiting, black stools, weight loss, anaemia, and a family history of stomach or oesophageal cancer.",
+          ar: "اسأل أسئلة الخطر الأول: صعوبة بلع، أو وجع عند البلع، أو ترجيع، أو براز أسود، أو نزول وزن، أو أنيميا، أو تاريخ عائلي لسرطان المعدة أو المرئ."
+        },
+        {
+          en: "Report the symptom pattern and the absence of alarm features to the team, and ask for the treatment plan the protocol names, including how long it should be taken.",
+          ar: "بلّغ الفريق بنمط الأعراض وغياب علامات الخطر، واطلب خطة العلاج اللي البروكولول بيسميها، بما فيها مدة الاستخدام."
+        },
+        {
+          en: "Teach the tablet timing: taken before the first meal of the day, at the same time, for the full course, and not only on the days it burns.",
+          ar: "علّمها توقيت القرص: قبل أول وجبة في اليوم، في نفس الوقت، للكورس الكامل، ومش بس في الأيام اللي فيها حرقة."
+        },
+        {
+          en: "Explain what the antacids are for and their limit: they relieve for an hour or two and do not heal, so they are for breakthrough symptoms and not instead of the treatment.",
+          ar: "اشرح مضادات الحموضة بتعمل ايه وحدها فين: بترتاح ساعة أو اتنين ومش بتلحم، فهي للأعراض اللي بتخترق مش بديل عن العلاج."
+        },
+        {
+          en: "Cover the practical changes: the last meal three hours before lying down, less coffee on an empty stomach, raising the head of the bed, and losing some weight if she can.",
+          ar: "غطِّ التغييرات العملية: آخر وجبة قبل الرقاد بتلات ساعات، وقهوة أقل على معدة فاضية، ورفع راس السرير، ونزول شوية وزن لو تقدر."
+        },
+        {
+          en: "Record the smoking and alcohol if any, and explain their effect without a lecture, because both relax the valve that keeps acid down.",
+          ar: "سجّل التدخين والكحول لو موجودين، واشرح تأثيرهم بدون محاضرة، لأن الاتنين بيرخوا الصمام اللي بيحجز الحمض تحت."
+        },
+        {
+          en: "Set the review point: if the symptoms are not controlled after the course the protocol sets, or if an alarm feature appears, she comes back for investigation rather than another repeat prescription.",
+          ar: "حدد نقطة المراجعة: لو الأعراض مش متحكمة بعد الكورس اللي البروتوكول بيحدده، أو ظهرت علامة خطر، ترجع للفحص مش لروشتة تانية."
+        },
+        {
+          en: "Record what was taught and what she agreed to change, and give her the plan in writing.",
+          ar: "سجّل اللي اتعلم واللي وافقت تغيره، واديهالها الخطة مكتوبة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Repeating the antacid prescription without asking about alarm features.",
+          ar: "تكرر روشتة مضاد الحموضة بدون سؤال عن علامات الخطر."
+        },
+        {
+          en: "Telling her the tablet is for when she has symptoms.",
+          ar: "تقولها القرص لما يكون عندها أعراض."
+        },
+        {
+          en: "Not asking about difficulty swallowing because she is young.",
+          ar: "ما تسألش عن صعوبة البلع لأنها صغيرة."
+        },
+        {
+          en: "Giving a long list of foods to avoid that she will not follow.",
+          ar: "تدي لستة طويلة أكل ممنوع مش هتمشي عليها."
+        },
+        {
+          en: "Ignoring the night symptoms and the two pillows, which describe how much reflux she has.",
+          ar: "تتجاهل أعراض الليل والمخدتين اللي بيوصفوا قد ايه الارتجاع."
+        }
+      ],
+      escalate: [
+        {
+          en: "Difficulty swallowing, pain on swallowing, vomiting, black stools, weight loss or anaemia needs urgent investigation, not another course of acid suppression.",
+          ar: "صعوبة بلع، أو وجع عند البلع، أو ترجيع، أو براز أسود، أو نزول وزن، أو أنيميا، محتاج فحص عاجل مش كورس تاني لتقليل الحمض."
+        },
+        {
+          en: "Chest pain that feels like pressure, spreads to the arm or jaw, or comes with breathlessness needs emergency assessment, because reflux is not the only cause of chest burning.",
+          ar: "ألم صدر حاسس بضغط، أو بينتشر للإيد أو الفك، أو مع نهجان، محتاج تقييم طوارئ، لأن الارتجاع مش السبب الوحيد لحرقة الصدر."
+        },
+        {
+          en: "Vomiting that will not stop, or pain that becomes severe and constant, needs same-day review.",
+          ar: "ترجيع مش بيقف، أو وجع بقى شديد وثابت، محتاج مراجعة نفس اليوم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is the tablet taken before breakfast and not when it burns?",
+          qAr: "ليه القرص بيتاخد قبل الفطار مش لما تحرق؟",
+          a: "Because it works by switching off the pumps that make acid, and those pumps are busiest when a meal arrives, so taking it before the first meal of the day is when it does the most. Taken on the days it burns only, it never gets ahead of the acid.",
+          aAr: "لأنه بيشتغل بإطفاء مضخات الحمض، والمضخات دي في أنشط حالاتها لما الوجبة تيجي، فاخده قبل أول وجبة في اليوم هو أكتر وقت بيفيد فيه. لو اتاخد في أيام الحرقة بس، عمره ما هيسابق الحمض."
+        },
+        {
+          q: "Why do the antacids not solve it?",
+          qAr: "ليه مضادات الحموضة مش بتحل الحكاية؟",
+          a: "Because they neutralise the acid that is already there for an hour or two and then it comes back, while the damage to the lining keeps happening. They are useful for a breakthrough symptom, not as the treatment.",
+          aAr: "لأنها بتعادل الحمض الموجود خلاص ساعة أو اتنين وبعدها يرجع، والضرر في البطانة بيفضل يحصل. مفيدة لعرض بيخترق، مش كعلاج."
+        },
+        {
+          q: "Why change what she does at night?",
+          qAr: "ليه نغير اللي بتعمله بالليل؟",
+          a: "Because lying flat with a full stomach lets acid run back up, and that is why she is waking and needs two pillows. The meal timing and raising the head of the bed change the mechanics, which the tablet cannot do alone.",
+          aAr: "لأن النوم مستوي على معدة مليانة بيخلي الحمض يرجع لفوق، وعشان كده بتصحى ومحتاجة مخدتين. توقيت الأكل ورفع راس السرير بيغيروا الميكانيكا، والقرص مش قادر يعملها لوحده."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-005",
@@ -1602,45 +2164,7 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "صيام وحماية الطريق الهوائي",
           "افحص بعد الربط وأعطِ لاكتولوز وادعم"
         ]
-      },
-      {
-        title: 'Why portal hypertension is dangerous',
-        titleAr: 'لماذا ارتفاع ضغط الوريد البابي خطير',
-        draft: true,
-        bodyEn:
-          'When cirrhosis scars the liver, blood cannot pass through it, and pressure backs up in the portal vein. The body detours that blood through collateral vessels, and those detours create the four problems nurses watch for. Varices: thin-walled veins in the oesophagus and stomach that can burst into massive bleeding. Ascites: fluid pooling in the abdomen. Splenomegaly: a congested spleen that traps platelets, worsening bleeding risk. Hepatic encephalopathy: toxins the liver no longer clears reach the brain, causing confusion, a flapping tremor and eventually coma. The patient with known cirrhosis who vomits blood or becomes newly confused is an emergency, not a routine call.',
-        bodyAr:
-          'عندما يُندِّب التليف الكبد لا يستطيع الدم المرور خلاله فيرتفع الضغط في الوريد البابي. يحوّل الجسم الدم عبر أوعية جانبية وتخلق هذه التحويلات المشاكل الأربع التي يراقبها الممرض. الدوالي: أوردة رقيقة الجدار في المريء والمعدة قد تنفجر في نزيف هائل. الاستسقاء: تجمع السوائل في البطن. تضخم الطحال: طحال محتقن يحبس الصفائح فيزيد خطر النزيف. الاعتلال الدماغي الكبدي: سموم لم يعد الكبد ينقيها تصل للدماغ فتسبب تشوشاً ورعشة رفرفة ثم غيبوبة. مريض التليف المعروف الذي يتقيأ دماً أو يصبح مشوشاً حديثاً هو طارئة لا استدعاء روتيني.',
-        keyPoints: [
-          'Four consequences: varices, ascites, splenomegaly, encephalopathy',
-          'Varices are thin-walled and can bleed massively',
-          'Blood vomiting or new confusion in cirrhosis is an emergency',
-        ],
-        keyPointsAr: [
-          'أربع نتائج: دوالي واستسقاء وتضخم طحال واعتلال دماغي',
-          'الدوالي رقيقة الجدار وقد تنزف بغزارة',
-          'تقيؤ الدم أو التشوش الجديد في التليف طارئة',
-        ],
-      },
-      {
-        title: 'Bleeding varices: emergency nursing care',
-        titleAr: 'نزيف الدوالي: الرعاية التمريضية الطارئة',
-        draft: true,
-        bodyEn:
-          'A variceal bleed can empty the circulation in minutes. Call for help and treat it as major haemorrhage: protect the airway (blood in the stomach is vomited, and drowsy patients aspirate), lie the patient flat or on the side, and give oxygen. Gain two large-bore IV lines for fluids, blood products and the prescribed medicines — a vasoconstrictor such as terlipressin, antibiotics, and correction of clotting. Monitor pulse, blood pressure, urine output and consciousness continuously, and keep the patient nil by mouth in case endoscopy for banding is needed. After banding, watch for rebleeding and for swallowing pain or fever that suggests perforation. Document times and amounts — in a fast bleed, the chart is the team\'s memory.',
-        bodyAr:
-          'نزيف الدوالي قد يفرغ الدورة الدموية في دقائق. نادِ المساعدة وعامله كنزيف كبير: احمِ مجرى الهواء (دم المعدة يُتقيأ والمرضى النعسون يستنشقون)، وأضجع المريض مستوياً أو على جانبه وأعطِ الأكسجين. افتح خطين وريديين واسعين للسوائل ومنتجات الدم والأدوية الموصوفة — مقبض أوعية كالتيرليبريسين ومضادات حيوية وتصحيح التجلط. راقب النبض والضغط والبول والوعي باستمرار، وأبقِ المريض صائماً تحسباً للتنظير والتربيط. بعد التربيط راقب إعادة النزيف وألم البلع أو الحمى الموحية بالثقب. وثّق الأوقات والكميات — في النزيف السريع يكون السجل ذاكرة الفريق.',
-        keyPoints: [
-          'Treat as major haemorrhage: airway first, two large-bore IV lines',
-          'Expect terlipressin, antibiotics and blood products per orders',
-          'Nil by mouth until endoscopy; watch for rebleeding after banding',
-        ],
-        keyPointsAr: [
-          'عامله كنزيف كبير: مجرى الهواء أولاً وخطان وريديان واسعان',
-          'توقع تيرليبريسين ومضادات حيوية ومنتجات دم حسب الأوامر',
-          'صيام حتى التنظير ومراقبة إعادة النزيف بعد التربيط',
-        ],
-      },
+      }
     ]
   },
   {
