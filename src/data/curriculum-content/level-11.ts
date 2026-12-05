@@ -2008,7 +2008,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "لا أدوية كحة وبرد للصغار"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "On a children's ward two boys have similar surnames and are in beds 3 and 8. The nurse is about to give an antibiotic and notices the name band says one boy while the chart and the bottle carry the other name. The child in bed 3 is asleep and the mother is not at the bedside.",
+      patientAr: "في عنبر أطفال فيه ولدين أسماء عيلتهم متشابهة في سرير 3 وسرير 8. الممرضة على وشك تدي مضاد حيوي ولاحظت إن أسورة الاسم بتقول ولد والشارت والزجاجة عليهم اسم التاني. الطفل في سرير 3 نايم وأمه مش جنبه.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.4 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "112/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Weight bed 3",
+          labelAr: "وزن سرير 3",
+          value: "18 kg"
+        },
+        {
+          label: "Weight bed 8",
+          labelAr: "وزن سرير 8",
+          value: "24 kg"
+        },
+        {
+          label: "Allergies",
+          labelAr: "الحساسية",
+          value: "none recorded for either"
+        },
+        {
+          label: "Prescription",
+          labelAr: "الوصفة",
+          value: "antibiotic for bed 8"
+        }
+      ],
+      reasoningEn: "The name band is the last check that stands between the child and the wrong medicine, and when it disagrees with the chart and the bottle the answer is to stop, not to decide which is more likely. The two boys have similar surnames and different weights, so the wrong medicine is also the wrong dose, which is how a near miss in paediatrics becomes harm. The steps are the ones the protocol sets: stop, check the identity against the band and with the parent, recheck the prescription and the calculation against the right child, and report the near miss, because a near miss reported is an error prevented for the next child. Nothing is given until the identity is confirmed, and the fact that the child is asleep is the reason to wait rather than to guess.",
+      reasoningAr: "أسورة الاسم هي آخر فحص بيقف بين الطفل والدوا الغلط، ولما تختلف مع الشارت والزجاجة الجواب إنك تقف مش تقرر أيهما أرجح. الولدين أسماء عيلتهم متشابهة وأوزانهم مختلفة، فالدوا الغلط جرعة غلط كمان، وده اللي بيحول حادثة قريبة في الأطفال لضرر. الخطوات هي اللي البروتوكول بيحددها: وقف، وتحقق من الهوية بالأسورة ومع الأهل، وراجع الوصفة والحساب على الطفل الصح، وبلّغ عن الحادثة القريبة، لأن حادثة قريبة اتبلغت خطأ اتمنع للطفل الجاي. مفيش حاجة بتتدي لحد ما الهوية تتأكد، وكون الطفل نايم هو سبب الانتظار مش التخمين.",
+      steps: [
+        {
+          en: "Stop and do not give the medicine, and record the time and what you found, because stopping is the first action.",
+          ar: "قف وما تديش الدوا، وسجّل الوقت واللي لقيته، لأن الوقوف هو أول تصرف."
+        },
+        {
+          en: "Check the identity properly: the band, the bed, the parent and the child's own name if he can say it, and record which checks were done.",
+          ar: "اتأكد من الهوية صح: الأسورة، والسرير، والأهل، واسم الطفل نفسه لو يقدر يقوله، وسجّل أنهي فحوصات اتعملت."
+        },
+        {
+          en: "Recheck the prescription, the weight and the calculation against the right child, and record them, because the dose belongs to the child not the bed.",
+          ar: "راجع الوصفة والوزن والحساب على الطفل الصح، وسجّلهم، لأن الجرعة للطفل مش للسرير."
+        },
+        {
+          en: "Report it to the nurse in charge and the doctor as a near miss, through the system the protocol names, and record who was told.",
+          ar: "بلّغ المسؤول والطبيب كحادثة قريبة، من خلال النظام اللي البروتوكول بيسميه، وسجّل مين اتبلغ."
+        },
+        {
+          en: "Tell the mother what happened and that nothing was given, in plain words, and record it, because she will see the chart and worry.",
+          ar: "قول للأم اللي حصل وإن مفيش حاجة اتدت، بكلام بسيط، وسجّله، لأنها هتشوف الشارت وتقلق."
+        },
+        {
+          en: "Name the system fix the protocol implies: separate the two beds, flag the similar names, and check the bands at every round, and record what was agreed.",
+          ar: "سمّي إصلاح النظام اللي البروتوكول بيقصده: فصل السريرين، وتعليم الأسماء المتشابهة، وفحص الأساور في كل جولة، وسجّل اللي اتفق عليه."
+        },
+        {
+          en: "Record the event fully with the times and the checks, and hand it over at the change of shift.",
+          ar: "سجّل الحادثة كاملة بالأوقات والفحوصات، وسلّمها في تغيير الوردية."
+        },
+        {
+          en: "Use the double check the protocol requires for every medicine in children from now on, and record who checked.",
+          ar: "استخدم التحقق المزدوج اللي البروتوكول بيطلبه لكل دوا في الأطفال من دلوقتي، وسجّل مين راجع."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving it because the chart and the bottle agree with each other.",
+          ar: "تدي لأن الشارت والزجاجة متطابقين مع بعض."
+        },
+        {
+          en: "Waking the child to ask his name and accepting any answer.",
+          ar: "تصحي الطفل تسأله اسمه وتقبل أي جواب."
+        },
+        {
+          en: "Deciding it is probably fine and saying nothing.",
+          ar: "تقرر إنه غالبًا تمام وما تقولش حاجة."
+        },
+        {
+          en: "Blaming the person who drew up the medicine.",
+          ar: "تلوم اللي سحب الدوا."
+        },
+        {
+          en: "Asking the mother to confirm and accepting a nod without the band.",
+          ar: "تسأل الأم وتقبل إيماءة بدون الأسورة."
+        }
+      ],
+      escalate: [
+        {
+          en: "If a wrong medicine has already been given, the child needs immediate review, the poisons advice the protocol names, and the parents told, with the amount and the time recorded.",
+          ar: "لو دوا غلط اتدى فعلًا، الطفل محتاج مراجعة فورية، ونصيحة السموم اللي البروتوكول بيسميها، والأهل يتقالهم، بالكمية والوقت مسجلين."
+        },
+        {
+          en: "A child who becomes drowsy, has a rash, vomits or has difficulty breathing after a medicine needs the emergency call at once.",
+          ar: "طفل بقى نعسان، أو ظهر عليه طفح، أو بيرجع، أو بيتنفس بصعوبة بعد دوا، محتاج نداء الطوارئ فورًا."
+        },
+        {
+          en: "A repeated mix-up between two children needs the ward lead and a change of the system, not only a reminder.",
+          ar: "تكرار الخلط بين طفلين محتاج مسؤول العنبر وتغيير النظام، مش تذكير بس."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why stop if the chart and bottle match?",
+          qAr: "ليه نقف والشارت والزجاجة متطابقين؟",
+          a: "Because the band is what ties the medicine to the child, and the chart and the bottle can both be right for the other boy. The check is against the child in the bed, not against the paperwork.",
+          aAr: "لأن الأسورة هي اللي بتربط الدوا بالطفل، والشارت والزجاجة ممكن يكونوا صح للولد التاني. الفحص على الطفل اللي في السرير مش على الورق."
+        },
+        {
+          q: "Do I have to report it if nothing was given?",
+          qAr: "لازم أبلغ لو مفيش حاجة اتدت؟",
+          a: "Yes. A near miss is exactly what the reporting system is for, because it shows where the system allowed the mistake and that is what gets fixed. Nothing was given this time; reporting is what keeps the next child safe.",
+          aAr: "أيوه. الحادثة القريبة هي بالظبط اللي نظام التبليغ موجود لها، لأنها بتوري فين النظام سمح بالغلط وده اللي بيتصلح. مفيش حاجة اتدت المرة دي؛ التبليغ هو اللي بيحمي الطفل الجاي."
+        },
+        {
+          q: "What should we change on the ward?",
+          qAr: "نغير ايه في العنبر؟",
+          a: "The two beds are separated, the similar names are flagged at the desk and on the charts, and the band is checked at every round with a second person. These are small changes that stop the same thing happening again.",
+          aAr: "السريرين بيتفصلوا، والأسماء المتشابهة بتتعلم على المكتب وعلى الشارتات، والأسورة بتتفحص في كل جولة مع شخص تاني. دي تغييرات صغيرة بتمنع تكرار نفس الحاجة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-010",
@@ -2109,7 +2247,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "وثق الرفض وأبلغ عن الأحداث الضارة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 2-month-old girl comes for her first set of immunisations. Her mother is worried because her nephew had a high fever after his injections, and she asks whether the vaccines can cause autism, whether she can delay them, and whether a slight cold means she cannot have them today.",
+      patientAr: "بنت شهرين جاية لأول مجموعة تطعيمات. أمها قلقة لأن ابن أختها جاتله حرارة عالية بعد الحقن، وبتسأل هل التطعيمات بتسبب التوحد، وهل تقدر تأجلها، وهل الزكام الخفيف معناه مش تاخدها النهاردة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "140/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "42/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "5.1 kg"
+        },
+        {
+          label: "Feeding",
+          labelAr: "الرضاعة",
+          value: "feeding well"
+        },
+        {
+          label: "Nose",
+          labelAr: "الأنف",
+          value: "clear, no fever"
+        },
+        {
+          label: "Skin",
+          labelAr: "الجلد",
+          value: "normal, no rash"
+        },
+        {
+          label: "Record",
+          labelAr: "سجل التطعيمات",
+          value: "birth doses done"
+        }
+      ],
+      reasoningEn: "The questions here are the ones that decide whether a child is protected, and each has an honest answer: a mild cold without fever is not a reason to delay, a fever after a vaccine is a common and manageable reaction rather than a reason to avoid the next dose, and the vaccine does not cause autism, which is a claim that has been studied and refuted. Delaying on a schedule that is not needed leaves her unprotected at the age when the infections are most dangerous, which is why the schedule is time-based. What is recorded is the consent, the batch, the site, the route and the advice for the next 24 hours, because the record is what makes the next dose and the catch-up correct.",
+      reasoningAr: "الأسئلة هنا هي اللي بتقرر هل الطفل هيبقى محمي، وكل واحد له جواب صادق: الزكام الخفيف بدون حرارة مش سبب للتأخير، والحرارة بعد التطعيم تفاعل شائع وبيتعامل معاه مش سبب لتجنب الجرعة الجاية، والتطعيم مش بيسبب التوحد، وده ادعاء اتراجع واتدرس. التأخير على جدول مش محتاج بيسيبها بدون حماية في السن اللي العدوى فيه أخطر، وعشان كده الجدول زمني. اللي بيتسجل الموافقة والتشغيلة والمكان والطريق ونصيحة الـ24 ساعة، لأن السجل هو اللي بيخلي الجرعة الجاية واللحاق صح.",
+      steps: [
+        {
+          en: "Check the record and the age, and confirm what is due today, and record it, because the schedule decides the doses.",
+          ar: "راجع السجل والسن، واتأكد من المستحق النهاردة، وسجّله، لأن الجدول بيقرر الجرعات."
+        },
+        {
+          en: "Ask about the contraindications the protocol lists, and record the answers, because a real contraindication changes the plan.",
+          ar: "اسأل عن الممنوعات اللي البروتوكول بيسردها، وسجّل الأجوبة، لأن الممنوع الحقيقي بيغير الخطة."
+        },
+        {
+          en: "Answer the fever question honestly: it is common, it settles, and it is managed with the medicine and the fluids the protocol names, and record what was said.",
+          ar: "جاوب سؤال الحرارة بصدق: شائعة، وتهدى، وبتتعامل بالدوا والسوائل اللي البروتوكول بيسميها، وسجّل اللي اتقال."
+        },
+        {
+          en: "Answer the autism question plainly with what the evidence says, without arguing, and record that it was discussed.",
+          ar: "جاوب سؤال التوحد بوضوح باللي الدليل بيقوله، بدون جدال، وسجّل إنه اتناقش."
+        },
+        {
+          en: "Explain why the mild cold is not a reason to delay, and what would be, and record it.",
+          ar: "اشرح ليه الزكام الخفيف مش سبب للتأخير، وإيه اللي يبقى سبب، وسجّله."
+        },
+        {
+          en: "Give the vaccines as the schedule says, with the site, the route and the batch recorded, and the correct dose for her age.",
+          ar: "ادي التطعيمات زي ما الجدول بيقول، بالمكان والطريق والتشغيلة مسجلين، والجرعة الصح لسنها."
+        },
+        {
+          en: "Cover the aftercare the protocol names: the fever medicine dose by weight, the fluids, the site care and the signs that mean come back.",
+          ar: "غطِّ العناية بعد التطعيم اللي البروتوكول بيسميها: جرعة دوا الحرارة بالوزن، والسوائل، والعناية بمكان الحقنة، والعلامات اللي معناها ترجع."
+        },
+        {
+          en: "Book the next appointment and write it down, and record what was taught and her decision.",
+          ar: "احجز الميعاد الجاي واكتبه، وسجّل اللي اتعلم وقرارها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her to come back when the cold is over.",
+          ar: "تقولها ترجع لما الزكام يخلص."
+        },
+        {
+          en: "Saying the fever after a vaccine means the next dose is dangerous.",
+          ar: "تقول الحرارة بعد التطعيم معناها الجرعة الجاية خطر."
+        },
+        {
+          en: "Arguing with her about the autism claim instead of answering it.",
+          ar: "تجادلها في موضوع التوحد بدل ما تجاوب."
+        },
+        {
+          en: "Giving the vaccine without recording the batch.",
+          ar: "تدي التطعيم بدون تسجيل التشغيلة."
+        },
+        {
+          en: "Telling her not to give any fever medicine after the vaccine.",
+          ar: "تقولها ما تدّيش أي دوا حرارة بعد التطعيم."
+        }
+      ],
+      escalate: [
+        {
+          en: "A fever that does not settle with the medicine, a seizure, or a baby who becomes floppy or hard to wake after a vaccine needs immediate review.",
+          ar: "حرارة ما هديتش بالدوا، أو تشنج، أو بيبي بقى رخو أو صعب يصحى بعد التطعيم، محتاج مراجعة فورية."
+        },
+        {
+          en: "A large swelling at the injection site, or a spreading rash with breathing difficulty, needs urgent review.",
+          ar: "تورم كبير في مكان الحقنة، أو طفح بينتشر مع صعوبة تنفس، محتاج مراجعة عاجلة."
+        },
+        {
+          en: "A baby with a high fever or who is unwell today needs the vaccines postponed and the illness assessed.",
+          ar: "بيبي بحرارة عالية أو تعبان النهاردة محتاج التطعيم يتأجل والحالة تتقيّم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Can the vaccines cause autism?",
+          qAr: "التطعيمات ممكن تسبب توحد؟",
+          a: "No. This has been studied in very large numbers of children and the vaccine does not cause autism. The claim started from a paper that was withdrawn, and it is safe to say that plainly.",
+          aAr: "لأ. ده اتدريس على أعداد كبيرة جدًا من الأطفال والتطعيم مش بيسبب التوحد. الادعاء بدأ من ورقة اتراجعت، وقول ده بوضوح آمن."
+        },
+        {
+          q: "Can I delay them a little?",
+          qAr: "أقدر أأجلها شوية؟",
+          a: "Delaying leaves her unprotected in the months when these infections are most dangerous, and there is no benefit in it. If she is unwell with a fever today, the doses are given when she is better, which is different from delaying by choice.",
+          aAr: "التأخير بيسيبها بدون حماية في الشهور اللي العدوى دي فيها أخطر، ومفيش فايدة منه. لو هي تعبانة بحرارة النهاردة، الجرعات بتتدي لما تبقى أحسن، وده مختلف عن التأخير بالاختيار."
+        },
+        {
+          q: "Will she get a fever?",
+          qAr: "هتجيبها حرارة؟",
+          a: "She may, and it is common and usually settles in a day or two. The dose of fever medicine for her weight and the fluids are written down for you, and you know which signs mean bring her back.",
+          aAr: "ممكن، وده شائع وعادة بيهدى في يوم أو اتنين. جرعة دوا الحرارة لوزنها والسوائل مكتوبين ليك، وعارفة أنهي علامات معناها رجّعيها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-011",
@@ -2209,7 +2485,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "طفح لا يبيض مع حرارة طارئ"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 5-year-old boy is brought with a rash that started on his chest and face and has spread, and his mother says he had a fever yesterday. He is drinking but eating little and scratching a lot. There are small blisters on his scalp and one on his lip. His sister is 2 weeks old.",
+      patientAr: "ولد 5 سنين جاي بطفح بدأ على صدره ووشه وانتشر، وأمه بتقول كان عنده حرارة امبارح. بيشرب بس بياكل قليل وبيهرش كتير. فيه فقاعات صغيرة على فروة راسه وواحدة على شفته. أخته عمرها أسبوعين.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.0 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "110/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Rash",
+          labelAr: "الطفح",
+          value: "vesicles in crops, chest, face, scalp"
+        },
+        {
+          label: "Mouth",
+          labelAr: "البق",
+          value: "one lesion on the lip"
+        },
+        {
+          label: "Hydration",
+          labelAr: "الترطيب",
+          value: "drinking, moist membranes"
+        },
+        {
+          label: "Contact",
+          labelAr: "المخالطة",
+          value: "newborn sister at home"
+        }
+      ],
+      reasoningEn: "The rash that comes in crops of small blisters at different stages, with a fever before it and lesions on the scalp and the mouth, is the pattern of chickenpox, and the diagnosis is made from the pattern rather than from a test. Most children recover with care at home, but the reason this case is urgent is the newborn sister: chickenpox in a newborn can be severe, and the household contact is the finding that changes the plan. The care is about the itch, the fever, the hydration and preventing the skin from becoming infected by scratching, and about keeping him away from the people at risk: newborns, pregnant women and anyone whose immunity is low. School exclusion follows the protocol's rule about when he stops being infectious.",
+      reasoningAr: "الطفح اللي بييجي دفعات من فقاعات صغيرة في مراحل مختلفة، مع حرارة قبله وإصابات على الفروة والبق، هو نمط الجديري، والتشخيص بيتاخد من النمط مش من تحليل. معظم الأطفال بيتحسنوا برعاية في البيت، لكن سبب إن الحالة عاجلة هو أخته المولودة: الجديري في المولود ممكن يكون شديد، والمخالطة في البيت هي النتيجة اللي بتغير الخطة. الرعاية عن الحكة والحرارة والترطيب ومنع الجلد من العدوى بالهرش، وعن بعده عن الناس في الخطر: المواليد والحوامل وأي حد مناعته ضعيفة. منع المدرسة بيتبع قاعدة البروتوكول عن امتى بيبطّل يكون معدي.",
+      steps: [
+        {
+          en: "Take the history and examine the rash and record the pattern, the stages, the sites and the fever, because the diagnosis is clinical.",
+          ar: "خد التاريخ وافحص الطفح وسجّل النمط والمراحل والأماكن والحرارة، لأن التشخيص سريري."
+        },
+        {
+          en: "Report the newborn sister at home to the doctor at once and record it, because a newborn contact changes the plan.",
+          ar: "بلّغ الطبيب فورًا بأخته المولودة في البيت وسجّل ده، لأن مخالطة مولود بتغير الخطة."
+        },
+        {
+          en: "Cover the itch as the protocol says: the antihistamine or the preparation it names, cool baths, and keeping the nails short, and record it.",
+          ar: "غطِّ الحكة زي ما البروتوكول بيقول: مضاد الهيستامين أو المستحضر اللي بيسميه، وحمام فاتر، وتقصير الأظافر، وسجّله."
+        },
+        {
+          en: "Cover the fever and the fluids: the medicine at the dose for his weight, small frequent drinks, and no aspirin, and record it.",
+          ar: "غطِّ الحرارة والسوائل: الدوا بجرعة وزنه، وشرب قليل متكرر، ومفيش أسبرين، وسجّله."
+        },
+        {
+          en: "Cover the skin care and the signs of infection: keeping it clean, not bursting the blisters, and the redness, heat or pus that mean review, and record it.",
+          ar: "غطِّ العناية بالجلد وعلامات العدوى: نظافة، وعدم فقع الفقاعات، والحمرا أو السخونة أو الصديد اللي معناها مراجعة، وسجّله."
+        },
+        {
+          en: "Explain the infectious period and the school exclusion as the protocol says, and record it, and say when he can go back.",
+          ar: "اشرح فترة العدوى ومنع المدرسة زي ما البروتوكول بيقول، وسجّله، وقول يرجع امتى."
+        },
+        {
+          en: "Explain the people he must stay away from and why, and what the family should do about the newborn, and record it.",
+          ar: "اشرح الناس اللي لازم يبعد عنهم وليه، والأسرة تعمل ايه بخصوص المولودة، وسجّله."
+        },
+        {
+          en: "Set the review and the safety net, and record the plan and what the mother understood.",
+          ar: "حدد المراجعة وشبكة الأمان، وسجّل الخطة واللي الأم فهمته."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling the mother it is nothing and not asking about the newborn.",
+          ar: "تقول للأم مفيش حاجة وما تسألش عن المولودة."
+        },
+        {
+          en: "Giving aspirin for the fever.",
+          ar: "تدي أسبرين للحرارة."
+        },
+        {
+          en: "Telling her to burst the blisters and clean them with alcohol.",
+          ar: "تقولها تفقع الفقاعات وتنضفها بالكحول."
+        },
+        {
+          en: "Sending him to school while the rash is still coming out.",
+          ar: "تبعته المدرسة والطفح لسه بيطلع."
+        },
+        {
+          en: "Telling the family the newborn is not at risk.",
+          ar: "تقول للأسرة المولودة مش في خطر."
+        }
+      ],
+      escalate: [
+        {
+          en: "A newborn, a pregnant woman or anyone with low immunity who has been in contact needs urgent advice the same day.",
+          ar: "مولود، أو حامل، أو أي حد مناعته ضعيفة وكان في مخالطة، محتاج نصيحة عاجلة نفس اليوم."
+        },
+        {
+          en: "A rash that becomes red, hot, swollen or drains pus, or a fever that returns, needs same-day review for skin infection.",
+          ar: "طفح بقى أحمر وسخن ومتورم أو بينزل صديد، أو حرارة رجعت، محتاج مراجعة نفس اليوم لعدوى جلد."
+        },
+        {
+          en: "Breathing difficulty, drowsiness, severe headache or repeated vomiting needs the emergency call at once.",
+          ar: "صعوبة تنفس، أو نعاس، أو صداع شديد، أو ترجيع متكرر، محتاج نداء الطوارئ فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is it chickenpox?",
+          qAr: "ده جديري؟",
+          a: "The pattern fits it: a fever first, then blisters in crops at different stages, including the scalp and the mouth. The diagnosis is made from how it looks, and the plan is care at home plus keeping him away from people at risk.",
+          aAr: "النمط بيوافقه: حرارة الأول، وبعدها فقاعات دفعات في مراحل مختلفة، بما فيها الفروة والبق. التشخيص بيتاخد من شكله، والخطة رعاية في البيت مع بعده عن الناس في الخطر."
+        },
+        {
+          q: "Can he go to school?",
+          qAr: "يقدر يروح المدرسة؟",
+          a: "Not while he is still infectious. The rule is in the written information you will get: he can go back when the blisters have crusted over, and the clinic will tell you the day.",
+          aAr: "مش وهو لسه معدي. القاعدة في المعلومات المكتوبة اللي هتاخدها: يقدر يرجع لما الفقاعات تنشف وتقشر، والعيادة هتقولك اليوم."
+        },
+        {
+          q: "What about the new baby?",
+          qAr: "والبيبي الجديد؟",
+          a: "That is the important part. Chickenpox can be severe in a newborn, so the family needs advice the same day about keeping them apart and what to watch for. It is not a reason to panic, it is a reason to ask today rather than next week.",
+          aAr: "ده الجزء المهم. الجديري ممكن يكون شديد في المولود، فالأسرة محتاجة نصيحة نفس اليوم عن فصلهم واللي يتراقب. مش سبب للهلع، لكنه سبب تسأل النهاردة مش الأسبوع الجاي."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-012",
@@ -2309,7 +2723,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "راجع التحكم بالأعراض الليلية واستخدام الموسع"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 7-year-old boy with asthma is brought with a cough and wheeze that started yesterday and is worse tonight. He is using his reliever inhaler every two hours and it is helping less each time. He can speak in short sentences only and his mother says he has never been admitted.",
+      patientAr: "ولد 7 سنين عنده ربو جاي بكحة وصفير بدأوا امبارح ووحشوا بالليل. بيستخدم بخاخ الإنقاذ كل ساعتين وبيحسن أقل كل مرة. بيتكلم بجمل قصيرة بس وأمه بتقول عمره ما اتحجز.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.1 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "132/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "36/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "91% on air"
+        },
+        {
+          label: "Peak flow",
+          labelAr: "قمة التدفق",
+          value: "55% of predicted"
+        },
+        {
+          label: "Speech",
+          labelAr: "الكلام",
+          value: "short sentences"
+        },
+        {
+          label: "Work of breathing",
+          labelAr: "مجهود التنفس",
+          value: "intercostal recession, wheeze both sides"
+        },
+        {
+          label: "Reliever use",
+          labelAr: "استخدام البخاخ",
+          value: "every 2 hours, less effective"
+        }
+      ],
+      reasoningEn: "A child who can only speak in short sentences, is working to breathe, has a saturation of 91% and a peak flow well below his best, and is getting less relief from a reliever he is using every two hours, has an acute asthma attack of the severity that needs treatment now and not another inhaler at home. The treatment follows the protocol's order: oxygen to the target, the reliever given with a spacer or nebulised as it names, the steroid, and the reassessment at the intervals it sets. The features that make it severe rather than moderate are the speech, the work of breathing and the saturation, and those are what is reported. A child who has never been admitted is not a reason to be less worried; it is a reason to ask what his baseline control has been.",
+      reasoningAr: "طفل بيتكلم بجمل قصيرة، وبيجتهد عشان يتنفس، وتشبعه 91% وقمة تدفقه أقل بكتير من أفضل ما عنده، وبيحس بتحسن أقل من بخاخ بيستخدمه كل ساعتين، عنده نوبة ربو حادة بالشدة اللي محتاجة علاج دلوقتي مش بخاخ تاني في البيت. العلاج بيمشي بترتيب البروتوكول: أكسجين للهدف، والبخاخ بسبيسر أو بالنيبولايزر زي ما بيسمي، والكورتيزون، وإعادة التقييم في الفواصل اللي بيحددها. الملامح اللي بتخليها شديدة مش متوسطة هي الكلام ومجهود التنفس والتشبع، ودول اللي بيتبلغوا. إنه عمره ما اتحجز مش سبب نقلق أقل؛ هو سبب نسأل كان تحكمه الأساسي ازاي.",
+      steps: [
+        {
+          en: "Report the picture to the doctor at once with the numbers, and say severe attack, and record the time, because the severity is what decides the speed.",
+          ar: "بلّغ الطبيب فورًا بالصورة بالأرقام، وقول نوبة شديدة، وسجّل الوقت، لأن الشدة هي اللي بتقرر السرعة."
+        },
+        {
+          en: "Give the oxygen to the target the protocol names and record the saturation, and keep him sitting up.",
+          ar: "ادي الأكسجين للهدف اللي البروتوكول بيسميه وسجّل التشبع، وخليه قاعد."
+        },
+        {
+          en: "Give the reliever as the protocol orders, with the spacer or the nebuliser it names, at the dose and the interval it sets, and record each dose and the response.",
+          ar: "ادي بخاخ الإنقاذ زي ما البروتوكول بيطلب، بالسبيسر أو النيبولايزر اللي بيسميه، بالجرعة والفاصل اللي بيحددهم، وسجّل كل جرعة والاستجابة."
+        },
+        {
+          en: "Give the steroid as ordered with the dose and the time recorded, and explain to the mother why it is given early.",
+          ar: "ادي الكورتيزون زي ما مطلوب بالجرعة والوقت مسجلين، واشرح للأم ليه بيتدي بدري."
+        },
+        {
+          en: "Reassess at the interval the protocol sets and record the speech, the work of breathing, the saturation and the peak flow, because the trend decides the next step.",
+          ar: "أعد التقييم في الفاصل اللي البروتوكول بيحدده وسجّل الكلام ومجهود التنفس والتشبع وقمة التدفق، لأن الاتجاه بيقرر الخطوة الجاية."
+        },
+        {
+          en: "Report at once if he is not improving, and ask for the escalation the protocol names, and record who was told.",
+          ar: "بلّغ فورًا لو مش بيتحسن، واطلب التصعيد اللي البروتوكول بيسميه، وسجّل مين اتبلغ."
+        },
+        {
+          en: "Cover the trigger history and the inhaler technique and the written action plan before he goes home, and record what was taught, because the next attack is prevented at home.",
+          ar: "غطِّ تاريخ المحفزات وطريقة البخاخ وخطة العمل المكتوبة قبل ما يمشي، وسجّل اللي اتعلم، لأن النوبة الجاية بتتمنع في البيت."
+        },
+        {
+          en: "Record the plan, the review and the referral to the asthma service the protocol names, and hand over with the times and the numbers.",
+          ar: "سجّل الخطة والمراجعة والتحويل لخدمة الربو اللي البروتوكول بيسميها، وسلّم بالأوقات والأرقام."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Sending him home with a stronger reliever prescription.",
+          ar: "تصرفه بوصفة بخاخ أقوى."
+        },
+        {
+          en: "Giving the reliever and not reassessing.",
+          ar: "تدي البخاخ وما تعيدش التقييم."
+        },
+        {
+          en: "Waiting to give the steroid until the reliever has been tried for hours.",
+          ar: "تستنى الكورتيزون لحد ما البخاخ يتجرب ساعات."
+        },
+        {
+          en: "Assuming it is not severe because he has never been admitted.",
+          ar: "تفترض إنها مش شديدة لأنه عمره ما اتحجز."
+        },
+        {
+          en: "Not checking the inhaler technique before discharge.",
+          ar: "ما تفحصش طريقة البخاخ قبل الخروج."
+        }
+      ],
+      escalate: [
+        {
+          en: "A saturation that falls, exhaustion, a silent chest or a child who becomes drowsy needs the emergency call and the escalation the protocol names at once.",
+          ar: "تشبع بينزل، أو إجهاد، أو صدر ساكت، أو طفل بقى نعسان، محتاج نداء الطوارئ والتصعيد اللي البروتوكول بيسميه فورًا."
+        },
+        {
+          en: "No improvement after the first treatments needs urgent senior review and probably admission.",
+          ar: "مفيش تحسن بعد أول العلاجات محتاج مراجعة senior عاجلة وعلى الأغلب حجز."
+        },
+        {
+          en: "A child who cannot speak, is blue, or stops responding needs resuscitation at once.",
+          ar: "طفل مش قادر يتكلم، أو أزرق، أو بطّل يستجيب، محتاج إنعاش فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is this just a bad chest infection?",
+          qAr: "ده مجرد التهاب صدر شديد؟",
+          a: "It may be triggered by an infection, but what is happening now is an asthma attack: the airway is narrowed and he is working hard to breathe. That is why the treatment is the asthma treatment, given now.",
+          aAr: "ممكن يكون محفز بعدوى، لكن اللي بيحصل دلوقتي نوبة ربو: المجرى ضيق وهو بيجتهد عشان يتنفس. عشان كده العلاج علاج الربو، وبيتدي دلوقتي."
+        },
+        {
+          q: "Why give a steroid so early?",
+          qAr: "ليه الكورتيزون بدري كده؟",
+          a: "Because it reduces the swelling in the airway over hours, so it works best when it is started early in the attack. It is not a rescue medicine; it is what stops the attack from getting worse.",
+          aAr: "لأنه بيقلل التورم في المجرى على مدى ساعات، فبيشتغل أحسن لما يبدأ بدري في النوبة. هو مش دوا إنقاذ؛ هو اللي بيمنع النوبة توحّش."
+        },
+        {
+          q: "What stops this happening again?",
+          qAr: "إيه اللي يمنع تكرار ده؟",
+          a: "The preventer inhaler taken every day even when he is well, the technique checked, the triggers known and the written plan for what to do when symptoms start. The attack is treated today; the control is what is fixed at home.",
+          aAr: "بخاخ الوقاية اللي بيتاخد كل يوم حتى وهو كويس، وطريقة الاستخدام تتفحص، والمحفزات معروفة، وخطة مكتوبة لما الأعراض تبدأ. النوبة بتتعالج النهاردة؛ والتحكم هو اللي بيتصلح في البيت."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-013",
