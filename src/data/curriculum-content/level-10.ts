@@ -7720,7 +7720,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "علّم الوالدين علامات الخطر وادعم التغذية"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 7-day-old boy is brought because he has stopped feeding and is breathing fast. He was well yesterday. Today he is sleepy, his temperature is 38.2 and he grunts with each breath. His mother says he has not had a wet nappy since the morning.",
+      patientAr: "مولود 7 أيام جاي لأنه بطّل يرضع وبيتنفس بسرعة. كان كويس امبارح. النهاردة نعسان، وحرارته 38.2، وبيعمل نخر مع كل نفس. أمه بتقول مفيش حفاضة مبلولة من الصبح.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.2 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "178/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "72/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "93% on air"
+        },
+        {
+          label: "Blood glucose",
+          labelAr: "سكر الدم",
+          value: "2.6 mmol/L"
+        },
+        {
+          label: "Feeding",
+          labelAr: "الرضاعة",
+          value: "stopped"
+        },
+        {
+          label: "Nappies",
+          labelAr: "الحفاضات",
+          value: "none since morning"
+        },
+        {
+          label: "Skin",
+          labelAr: "الجلد",
+          value: "mottled, poor perfusion"
+        }
+      ],
+      reasoningEn: "A newborn with a temperature, fast breathing, grunting, poor feeding and no wet nappies is a baby with a serious infection until it is proven otherwise, and newborns do not show infection the way older children do: they stop feeding, they become sleepy or irritable, their temperature goes up or down, and their breathing changes. The treatment is the full screen and the antibiotics the protocol names within the hour it sets, plus the glucose and the fluids, because a newborn can deteriorate quickly. Nothing is waited for: the cultures are taken and the antibiotics are started, because waiting for the result in a baby this age is how a treatable infection becomes a fatal one.",
+      reasoningAr: "مولود بحرارة وتنفس سريع ونخر ورضاعة واقفة ومفيش حفاضات مبلولة = بيبي بعدوى خطيرة لحد ما يثبت العكس، والمواليد مش بيوروا العدوى زي الكبار: بيبطّلوا الرضاعة، وبيبقوا نعسانين أو متهيجين، وحرارتهم بتطلع أو تنزل، وتنفسهم بيتغير. العلاج الفحص الكامل والمضاد الحيوي اللي البروتوكول بيسميه في الساعة اللي بيحددها، مع السكر والسوائل، لأن المولود ممكن يتدهور بسرعة. مفيش حاجة بتستنى: المزارع بتتاخد والمضاد بيبدأ، لأن الاستنى للنتيجة في بيبي بالسن ده هو اللي بيحول عدوى قابلة للعلاج لقاتلة.",
+      steps: [
+        {
+          en: "Report the picture to the doctor at once as a suspected serious infection, and record the time and the findings.",
+          ar: "بلّغ الطبيب فورًا بالصورة كعدوى خطيرة مشتبهة، وسجّل الوقت والنتائج."
+        },
+        {
+          en: "Take the observations, the temperature, the breathing, the saturation and the glucose, and record them with the times.",
+          ar: "خد العلامات والحرارة والتنفس والتشبع والسكر، وسجّلهم بالأوقات."
+        },
+        {
+          en: "Take the cultures and the tests the protocol orders before the antibiotics, without delaying the antibiotics for them, and record the times.",
+          ar: "خد المزارع والتحاليل اللي البروتوكول بيطلبها قبل المضاد، بدون تأخير المضاد عشانها، وسجّل الأوقات."
+        },
+        {
+          en: "Give the antibiotics exactly as the protocol orders within the hour, with the dose and the time recorded, and report any delay at once.",
+          ar: "ادي المضاد الحيوي زي ما البروتوكول بيطلب بالظبط في خلال ساعة، بالجرعة والوقت مسجلين، وبلّغ عن أي تأخير فورًا."
+        },
+        {
+          en: "Cover the glucose and the fluids the doctor orders and record them, because a septic newborn uses glucose fast and dehydrates quickly.",
+          ar: "غطِّ السكر والسوائل اللي الطبيب بيطلبها وسجّلهم، لأن المولود المصاب بيستهلك السكر بسرعة وبيجف بسرعة."
+        },
+        {
+          en: "Cover the oxygen and the breathing support as the protocol says, and record the response, and report a saturation that does not come up.",
+          ar: "غطِّ الأكسجين ودعم التنفس زي ما البروتوكول بيقول، وسجّل الاستجابة، وبلّغ عن تشبع مش بيطلع."
+        },
+        {
+          en: "Keep him warm and handle him gently with clustered care, and record the temperature at the interval the protocol sets.",
+          ar: "خليه دافي وتعامل معاه بلطف برعاية مجمعة، وسجّل الحرارة في الفاصل اللي البروتوكول بيحدده."
+        },
+        {
+          en: "Explain to the parents what is happening and why he is being treated before the results, and record what they were told.",
+          ar: "اشرح للأهل بيحصل ايه وليه بيتعالج قبل النتائج، وسجّل اللي اتقالهم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Waiting for the culture result before starting the antibiotics.",
+          ar: "تستنى نتيجة المزرعة قبل بدء المضاد."
+        },
+        {
+          en: "Giving paracetamol for the temperature and reassessing later.",
+          ar: "تدي باراسيتامول للحرارة وتعيد التقييم بعدين."
+        },
+        {
+          en: "Assuming a newborn with a temperature has a cold.",
+          ar: "تفترض إن المولود بحرارة عنده برد."
+        },
+        {
+          en: "Not checking the glucose because the infection is the focus.",
+          ar: "ما تفحصش السكر لأن العدوى هي التركيز."
+        },
+        {
+          en: "Handling him repeatedly for checks without clustering the care.",
+          ar: "تتعامل معاه مرات كتير للفحوصات بدون تجميع الرعاية."
+        }
+      ],
+      escalate: [
+        {
+          en: "A newborn with a temperature, poor feeding, grunting or a change in the level of activity needs urgent review and antibiotics within the hour the protocol sets.",
+          ar: "مولود بحرارة أو رضاعة ضعيفة أو نخر أو تغير في مستوى النشاط محتاج مراجعة عاجلة ومضاد حيوي في الساعة اللي البروتوكول بيحددها."
+        },
+        {
+          en: "A saturation that falls, pauses in breathing, or a baby who becomes floppy needs immediate review and breathing support.",
+          ar: "تشبع بينزل، أو وقفات تنفس، أو بيبي بقى رخو، محتاج مراجعة فورية ودعم تنفس."
+        },
+        {
+          en: "A glucose below the range the protocol sets needs treatment at once.",
+          ar: "سكر تحت المدى اللي البروتوكول بيحدده محتاج علاج فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why start antibiotics before the results?",
+          qAr: "ليه نبدأ مضاد قبل النتائج؟",
+          a: "Because in a baby this age a serious infection can get much worse in hours, and the results take days. The cultures are taken first and the antibiotics start immediately, and they are adjusted when the results come.",
+          aAr: "لأن في بيبي بالسن ده العدوى الخطيرة ممكن توحّش في ساعات، والنتائج بتاخد أيام. المزارع بتتاخد الأول والمضاد بيبدأ فورًا، وبيتعدل لما النتائج تيجي."
+        },
+        {
+          q: "Could it just be a cold?",
+          qAr: "ممكن يكون برد؟",
+          a: "A newborn with a temperature, fast breathing and no feeding is treated as a serious infection until proven otherwise, because newborns do not show the usual signs of a simple cold. That is why the tests and the treatment start together.",
+          aAr: "مولود بحرارة وتنفس سريع ومش بيرضع بيتعامل كعدوى خطيرة لحد ما يثبت العكس، لأن المواليد مش بيوروا علامات البرد العادية. عشان كده التحاليل والعلاج بيبدأوا مع بعض."
+        },
+        {
+          q: "How long will he stay in hospital?",
+          qAr: "هيفضل في المستشفى قد ايه؟",
+          a: "That depends on the results and how quickly he responds, and it is decided by the team. What you can count on is that he is watched closely and fed and kept warm while the treatment works.",
+          aAr: "ده بيتوقف على النتائج وسرعة استجابته، والفريق بيقرره. اللي تقدر تعتمد عليه إنه بيتراقب قريب وبيتغذى ويدفى لحد ما العلاج يشتغل."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-034",
@@ -7820,7 +7958,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "علّم التنظيف والتخزين والكميات"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 3-week-old girl is brought because she is constipated and has been vomiting. Her mother has been making the formula with two scoops where the tin says one, because she thought it would make her stronger. She also keeps the made-up bottles at room temperature for the night feeds.",
+      patientAr: "بنت 3 أسابيع جاية لأنها ممسكة وبترجع. أمها كانت بتعمل اللبن بكوبين بدل كوب اللي مكتوب على العلبة، لأنها فكرت إنه هيبقى أقوى. وكمان بتسيب الببرونات الجاهزة في حرارة الأوضة لرضعات الليل.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.6 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "160/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "50/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "3.4 kg, slow gain"
+        },
+        {
+          label: "Urine output",
+          labelAr: "كمية البول",
+          value: "reduced, strong smell"
+        },
+        {
+          label: "Stools",
+          labelAr: "البراز",
+          value: "hard, infrequent"
+        },
+        {
+          label: "Feeding",
+          labelAr: "الرضاعة",
+          value: "taking feeds but vomiting after"
+        },
+        {
+          label: "Mouth",
+          labelAr: "البق",
+          value: "dry mucous membranes"
+        }
+      ],
+      reasoningEn: "Formula that is mixed stronger than the tin says gives a baby too much salt and protein and not enough water, which shows as constipation, a strong-smelling reduced urine, vomiting and slow weight gain, and in the worst case it dehydrates the baby. The tin's scoop and the tin's water are the recipe and it is not adjusted to make the baby stronger. Bottles left at room temperature grow bacteria, and a newborn's gut and immune system cannot cope with that. Both problems are fixed by teaching, not by medicine, and the teaching is checked by having her make a bottle in front of you.",
+      reasoningAr: "اللبن اللي بيتعمل أقوى من اللي مكتوب على العلبة بيدي البيبي ملح وبروتين أكتر ومية أقل، وده بيبان في إمساك وبول قليل ريحته قوية وترجيع وزيادة وزن بطيئة، وفي أسوأ حالة بيجفف البيبي. الكوب والمية المكتوبين على العلبة هم الوصفة، ومش بيتعدلوا عشان البيبي يبقى أقوى. الببرونات اللي بتتساب في حرارة الأوضة البكتيريا بتتكاثر فيها، وأمعاء المولود ومناعته مش قادرين على ده. المشكلتين بيتحلوا بالتعليم مش بالدوا، والتعليم بيتأكد بأنها تعمل ببرونة قدامك.",
+      steps: [
+        {
+          en: "Report the feeding history, the weight and the urine output to the doctor, and record exactly how the formula is being made.",
+          ar: "بلّغ الطبيب بتاريخ التغذية والوزن وكمية البول، وسجّل بالظبط اللبن بيتعمل ازاي."
+        },
+        {
+          en: "Explain the correct recipe plainly: the scoop that comes with the tin, level and not heaped, and the water in the volume the tin says, in that order, and that it is not made stronger.",
+          ar: "اشرح الوصفة الصح ببساطة: الكوب اللي جاي مع العلبة، مسطح مش مكبوب، والمية بالحجم اللي العلبة بتقوله، بالترتيب ده، وإنه مش بيتعمل أقوى."
+        },
+        {
+          en: "Have her make a bottle in front of you and correct it there, and record what she did, because teaching that is watched works better than teaching that is heard.",
+          ar: "خليها تعمل ببرونة قدامك وصححها في مكانها، وسجّل عملت ايه، لأن التعليم اللي بيتشاف بيشتغل أحسن من اللي بيتسمع."
+        },
+        {
+          en: "Cover the water and the sterilising as the protocol says: the water boiled and cooled to the temperature it names, the bottles and teats sterilised, and the hands washed.",
+          ar: "غطِّ المية والتعقيم زي ما البروتوكول بيقول: مية مغلية ومبردة للحرارة اللي بيسميها، والببرونات والحلمات معقمة، والإيدين مغسولة."
+        },
+        {
+          en: "Cover the storage rules the protocol names: made-up bottles used within the time it sets, kept in the fridge if made ahead, and any leftover thrown away, and never kept warm for night feeds.",
+          ar: "غطِّ قواعد التخزين اللي البروتوكول بيسميها: الببرونة المستخدمة في المدة اللي بيحددها، وبتتحفظ في التلاجة لو معمولة قبلها، وأي باقي بيتشال، وممنوعة تتحفظ دافية لرضعات الليل."
+        },
+        {
+          en: "Cover the safe ways to warm a feed and say plainly that a microwave is not used, because it heats unevenly and can burn the mouth.",
+          ar: "غطِّ الطرق الآمنة لتدفية الرضعة وقول بوضوح إن الميكروويف مش بيتستخدم، لأنه بيسخن بشكل غير متساوي وممكن يحرق البق."
+        },
+        {
+          en: "Cover the signs of dehydration and over-concentration, and the vomiting and constipation, and record what was taught.",
+          ar: "غطِّ علامات الجفاف وزيادة التركيز، والترجيع والإمساك، وسجّل اللي اتعلم."
+        },
+        {
+          en: "Set the follow-up with the weight check and the feeding review, and record the plan and her questions.",
+          ar: "حدد المتابعة بوزن البيبي ومراجعة التغذية، وسجّل الخطة وأسئلتها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her to add extra scoops for a hungry baby.",
+          ar: "تقولها تزود كوب زيادة للبيبي الجعان."
+        },
+        {
+          en: "Explaining the recipe without watching her make one.",
+          ar: "تشرح الوصفة بدون ما تتفرج عليها تعمل واحدة."
+        },
+        {
+          en: "Telling her to keep the night bottles warm by the bed.",
+          ar: "تقولها تحفظ ببرونات الليل دافية جنب السرير."
+        },
+        {
+          en: "Warming the bottle in the microwave.",
+          ar: "تدفي الببرونة في الميكروويف."
+        },
+        {
+          en: "Treating the constipation with medicine and not the formula.",
+          ar: "تعالج الإمساك بدوا ومش اللبن."
+        }
+      ],
+      escalate: [
+        {
+          en: "A baby who stops passing urine, has a sunken soft spot, a dry mouth or is very sleepy needs immediate review for dehydration.",
+          ar: "بيبي بطّل يتبول، أو اليافوخ غاطس، أو بق ناشف، أو نعسان جدًا، محتاج مراجعة فورية للجفاف."
+        },
+        {
+          en: "Vomiting that is green, or forceful vomiting after every feed, needs same-day review.",
+          ar: "ترجيع لونه أخضر، أو ترجيع بقوة بعد كل رضعة، محتاج مراجعة نفس اليوم."
+        },
+        {
+          en: "A fever, blood in the stool, or a baby who is not gaining weight needs same-day review.",
+          ar: "حرارة، أو دم في البراز، أو بيبي مش بيزيد وزنه، محتاج مراجعة نفس اليوم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Isn't stronger formula better for her?",
+          qAr: "اللبن الأقوى مش أحسن ليها؟",
+          a: "No. Stronger formula means more salt and protein and less water, and a newborn's kidneys cannot handle that. It causes constipation, a strong-smelling reduced urine and vomiting, and in the worst case dehydration. The tin's recipe is what her body is built for.",
+          aAr: "لأ. اللبن الأقوى معناه ملح وبروتين أكتر ومية أقل، وكلى المولود مش قادرة على ده. بيسبب إمساك وبول قليل ريحته قوية وترجيع، وفي أسوأ حالة جفاف. وصفة العلبة هي اللي جسمها مبني عليها."
+        },
+        {
+          q: "Why can't I keep the night bottles ready?",
+          qAr: "ليه ما جهزش ببرونات الليل؟",
+          a: "Because a made-up bottle at room temperature is a place where bacteria multiply, and a newborn cannot fight them. Bottles made ahead are kept in the fridge and used within the time the clinic gives you, and leftovers are thrown away.",
+          aAr: "لأن الببرونة الجاهزة في حرارة الأوضة مكان بتتكاثر فيه البكتيريا، والمولود مش قادر يحاربها. الببرونات المعمولة قبلها بتتحفظ في التلاجة وبتستخدم في المدة اللي العيادة بتديها، والباقي بيتشال."
+        },
+        {
+          q: "How do I know she is getting enough?",
+          qAr: "أعرف إزاي إنها بتاخد كفايتها؟",
+          a: "By the wet nappies, the stools, the weight and how settled she is after feeds. The numbers are written down at each visit so the change is visible, and that is better than judging by how much she cries.",
+          aAr: "بالحفاضات المبلولة، والبراز، والوزن، وهدوءها بعد الرضعات. الأرقام بتتكتب كل زيارة عشان التغير يبان، وده أحسن من الحكم على بكائها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-035",
@@ -7920,7 +8196,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "تابع الفائت وأبلغ عن الإيجابي بسرعة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 2-day-old girl is due for her newborn screening test and the birth vaccines before discharge. Her mother is very anxious and asks whether the heel prick will hurt her, whether the tests are compulsory, and whether the vitamin K injection is necessary.",
+      patientAr: "بنت يومين ميعادها لتحليل فحص المولود وتطعيمات الولادة قبل الخروج. أمها قلقانة جدًا وبتسأل هل وخز الكعب هيوجعها، وهل التحاليل إجبارية، وهل حقنة فيتامين ك ضرورية.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.9 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "144/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "46/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "3.0 kg"
+        },
+        {
+          label: "Feeding",
+          labelAr: "الرضاعة",
+          value: "feeding well, 6 wet nappies"
+        },
+        {
+          label: "Age in hours",
+          labelAr: "العمر بالساعات",
+          value: "52 hours"
+        },
+        {
+          label: "Heel",
+          labelAr: "الكعب",
+          value: "warm, well perfused"
+        },
+        {
+          label: "Jaundice",
+          labelAr: "الصفرا",
+          value: "mild, face only"
+        }
+      ],
+      reasoningEn: "The newborn screening test is done at the time the protocol sets, usually between 48 and 72 hours, because some of the conditions it looks for are not visible before feeds are established, and a sample taken too early can miss them. The heel prick is a real pain and it is managed: a warm heel, a comfort measure and a quick technique reduce it, and saying that it hurts a little is more honest than saying it does not. The vitamin K injection is offered because newborns are born with very little vitamin K and are at risk of a serious bleed, and it is explained rather than assumed. Consent, the parents' questions and the documentation are part of the procedure, and the results need a route back to the family, not just a form in a file.",
+      reasoningAr: "فحص المولود بيتعمل في الوقت اللي البروتوكول بيحدده، عادة بين 48 و72 ساعة، لأن بعض الحالات اللي بيدور عليها مش بتبان قبل ما الرضاعة تستقر، وعينة بدري أوي ممكن تفوتها. وخز الكعب وجع حقيقي وبيتعامل: كعب دافي، ووسيلة راحة، وطريقة سريعة بتقلله، وقول إنه بيوجع شوية أصدق من قول إنه مش بيوجع. حقنة فيتامين ك بتتعرض لأن المواليد بيتولدوا بفيتامين ك قليل جدًا وفيهم خطر نزيف خطير، وبتتشرح مش بتفترض. الموافقة وأسئلة الأهل والتسجيل جزء من الإجراء، والنتائج محتاجة طريق ترجع بيه للأسرة مش مجرد ورقة في ملف.",
+      steps: [
+        {
+          en: "Check the identity and the timing before anything, and record the age in hours and that the baby has fed, because the test has a window.",
+          ar: "اتأكد من الهوية والتوقيت قبل أي حاجة، وسجّل العمر بالساعات وإن البيبي رضع، لأن التحليل له نافذة."
+        },
+        {
+          en: "Explain the test, what it looks for and what a result means, and answer her questions, and record that consent was discussed.",
+          ar: "اشرح التحليل بيدور على ايه ومعنى النتيجة، وجاوب أسئلتها، وسجّل إن الموافقة اتناقشت."
+        },
+        {
+          en: "Warm the heel as the protocol says, use the comfort measures it names, and take the sample with the technique it sets, and record the time.",
+          ar: "دفّي الكعب زي ما البروتوكول بيقول، استخدم وسايل الراحة اللي بيسميها، وخد العينة بالطريقة اللي بيحددها، وسجّل الوقت."
+        },
+        {
+          en: "Cover the aftercare of the heel: pressure, the plaster, checking for bleeding, and recording it, and show the mother how to check it.",
+          ar: "غطِّ العناية بالكعب بعدها: ضغط، ولزقة، وفحص النزيف، وتسجيله، وورّي الأم تفحصه ازاي."
+        },
+        {
+          en: "Give the vitamin K exactly as the protocol orders, with the site, the dose and the time recorded, and explain why it is offered.",
+          ar: "ادي فيتامين ك زي ما البروتوكول بيطلب بالظبط، بالمكان والجرعة والوقت مسجلين، واشرح ليه بيتعرض."
+        },
+        {
+          en: "Cover the other birth vaccines the local schedule names, with the consent, the site and the record, and say which are given now and which later.",
+          ar: "غطِّ تطعيمات الولادة التانية اللي الجدول المحلي بيسميها، بالموافقة والمكان والتسجيل، وقول أنهي بيتدي دلوقتي وأنهي بعدين."
+        },
+        {
+          en: "Record everything in the baby's record and the parent-held record, and tell them where the screening result goes and how they will hear it.",
+          ar: "سجّل كل حاجة في ملف البيبي والملف اللي مع الأهل، وقولهم نتيجة الفحص بتروح فين وهيعرفوها ازاي."
+        },
+        {
+          en: "Answer her worry about pain honestly and record what she was told, because a parent who understands the reason copes better.",
+          ar: "جاوب قلقها عن الوجع بصدق وسجّل اللي اتقالها، لأن الأم اللي فاهمة السبب بتتحمل أحسن."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Taking the sample before 48 hours because the family is going home.",
+          ar: "تاخد العينة قبل 48 ساعة لأن الأسرة مسافرة."
+        },
+        {
+          en: "Saying the heel prick does not hurt at all.",
+          ar: "تقول وخز الكعب مش بيوجع خالص."
+        },
+        {
+          en: "Giving vitamin K without explaining what it is for.",
+          ar: "تدي فيتامين ك بدون شرح هو ليه."
+        },
+        {
+          en: "Taking the sample from a cold heel after a long fight.",
+          ar: "تاخد العينة من كعب بارد بعد محاولة طويلة."
+        },
+        {
+          en: "Recording the vaccine and not telling the family where the results go.",
+          ar: "تسجّل التطعيم وما تقولش للأسرة النتائج بتروح فين."
+        }
+      ],
+      escalate: [
+        {
+          en: "A heel that keeps bleeding after the sample needs review, because it can be the first sign of a bleeding problem.",
+          ar: "كعب بيفضل ينزف بعد العينة محتاج مراجعة، لأنه ممكن يكون أول علامة على مشكلة نزيف."
+        },
+        {
+          en: "A baby who becomes jaundiced, very sleepy or feeds poorly while waiting for results needs review the same day.",
+          ar: "بيبي بقى أصفر أو نعسان جدًا أو رضاعته ضعيفة وهو مستني النتائج محتاج مراجعة نفس اليوم."
+        },
+        {
+          en: "A result that is positive or unclear needs the referral the protocol names within the time it sets, and the family told.",
+          ar: "نتيجة إيجابية أو غير واضحة محتاجة التحويل اللي البروتوكول بيسميه في المدة اللي بيحددها، والأسرة تتقال."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Will the heel prick hurt her?",
+          qAr: "وخز الكعب هيوجعها؟",
+          a: "It hurts for a moment, and that is why the heel is warmed, she is comforted and it is done quickly. Saying it is painless would not be true, and the small pain is worth what the test finds early.",
+          aAr: "بيوجع للحظة، وعشان كده الكعب بيتدفى وبتتراح وبيتعمل بسرعة. قول إنه مش بيوجع مش صحيح، والوجع الصغير يستاهل اللي التحليل بيكتشفه بدري."
+        },
+        {
+          q: "Are the tests compulsory?",
+          qAr: "التحاليل إجبارية؟",
+          a: "They are offered and recommended, and you are told what each one is for so you can decide. Some are part of the routine care and some are a choice, and either way it is recorded and respected.",
+          aAr: "بتتعرض وبتتنصح، وبيتقالك كل واحد ليه عشان تقرري. بعضها جزء من الرعاية الروتينية وبعضها اختيار، وفي الحالتين بيتسجل وبيتحترم."
+        },
+        {
+          q: "Is the vitamin K injection necessary?",
+          qAr: "حقنة فيتامين ك ضرورية؟",
+          a: "Newborns are born with very little vitamin K, and without it a small number have a serious bleed that can affect the brain. The injection is offered for that reason, and the alternative and its limits are explained so the decision is informed.",
+          aAr: "المواليد بيتولدوا بفيتامين ك قليل جدًا، وبدونه عدد قليل بيعمل نزيف خطير ممكن يأذي المخ. الحقنة بتتعرض للسبب ده، والبديل وحدوده بيتشرحوا عشان القرار يبقى مبني على معرفة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-036",
@@ -8020,7 +8434,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "اشرح بحساسية وأشرك الفرق المتخصصة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 2-day-old boy is noted to have a loud murmur and he is feeding poorly and sweating during feeds. His femoral pulses feel weak compared with his arm pulses, and his breathing is fast. He was discharged well yesterday and came back today.",
+      patientAr: "مولود يومين اتلاحظ إن عنده لغط عالي ورضاعته ضعيفة وبيعرف أثناء الرضعات. نبضه في الفخذ ضعيف مقارنة بنبض دراعه، وتنفسه سريع. خرج كويس امبارح ورجع النهاردة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "176/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "74/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "92% pre-ductal, 88% foot"
+        },
+        {
+          label: "Femoral pulses",
+          labelAr: "نبض الفخذ",
+          value: "weak, compared with brachial"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "الضغط",
+          value: "86/50 arm, lower in the leg"
+        },
+        {
+          label: "Feeding",
+          labelAr: "الرضاعة",
+          value: "poor, sweating at feeds"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "3.1 kg, down 8%"
+        }
+      ],
+      reasoningEn: "A loud murmur with poor feeding, sweating at feeds, fast breathing and weak femoral pulses compared with the arms is the pattern of a heart defect that narrows the flow to the body, and the difference between the oxygen in the right hand and the foot is part of the same picture. This is not a murmur to write down and review next month: the baby is showing the signs of a heart that is working too hard, and the referral the protocol names is urgent. The pre-ductal and post-ductal saturations are measured in every newborn with these signs because the difference is what points to the defect. Feeding and warmth and the glucose are supported while the referral happens, because a baby who cannot feed gets worse quickly.",
+      reasoningAr: "لغط عالي مع رضاعة ضعيفة وعرق أثناء الرضعة وتنفس سريع ونبض فخذ ضعيف مقارنة بالدراع = نمط عيب قلبي بيضيق الدم للجسم، والفرق بين الأكسجين في الإيد اليمين والقدم جزء من نفس الصورة. ده مش لغط يتكتب ويتشاف الشهر الجاي: البيبي بيوري علامات قلب شغال فوق طاقته، والتحويل اللي البروتوكول بيسميه عاجل. تشبع ما قبل القناة وما بعدها بيتقاس في كل مولود بالعلامات دي لأن الفرق هو اللي بيشير للعيب. الرضاعة والدفا والسكر بيتدعموا أثناء التحويل، لأن بيبي مش قادر يرضع بيتوحّش بسرعة.",
+      steps: [
+        {
+          en: "Report the murmur, the feeding, the pulses and the saturations to the doctor at once, and record the numbers and the times.",
+          ar: "بلّغ الطبيب فورًا باللغط والرضاعة والنبض والتشبع، وسجّل الأرقام والأوقات."
+        },
+        {
+          en: "Measure and record the saturation in the right hand and in the foot, and the blood pressure in an arm and a leg, because the difference is the finding.",
+          ar: "قيس وسجّل التشبع في الإيد اليمين والقدم، والضغط في دراع ورجل، لأن الفرق هو النتيجة."
+        },
+        {
+          en: "Cover the feeding and the glucose as the protocol says, with smaller and more frequent feeds if ordered, and record the intake and the glucose.",
+          ar: "غطِّ الرضاعة والسكر زي ما البروتوكول بيقول، برضعات أصغر وأكتر لو مطلوب، وسجّل المدخول والسكر."
+        },
+        {
+          en: "Keep him warm and calm and handle him gently, and record the temperature at the interval the protocol sets, because a cold baby with a heart defect gets worse.",
+          ar: "خليه دافي وهادي وتعامل معه بلطف، وسجّل الحرارة في الفاصل اللي البروتوكول بيحدده، لأن بيبي بارد مع عيب قلبي بيوحّش."
+        },
+        {
+          en: "Monitor the breathing, the heart rate and the saturation at the interval the protocol sets, and report a falling saturation or a rising breathing rate at once.",
+          ar: "راقب التنفس والنبض والتشبع في الفاصل اللي البروتوكول بيحدده، وبلّغ فورًا عن تشبع بينزل أو تنفس بيزيد."
+        },
+        {
+          en: "Ask for the urgent referral the protocol names, and record who was contacted and when, and what the receiving team said.",
+          ar: "اطلب التحويل العاجل اللي البروتوكول بيسميه، وسجّل مين اتكلم وامتى واللي الفريق المستقبل قاله."
+        },
+        {
+          en: "Explain to the parents in plain words what has been found and what happens next, without diagnosing for them, and record what they were told.",
+          ar: "اشرح للأهل بكلام بسيط اللي اتلقى وبيحصل ايه بعد كده، بدون ما تشخص لهم، وسجّل اللي اتقالهم."
+        },
+        {
+          en: "Record the plan, the transfer details and the handover with the numbers and the times.",
+          ar: "سجّل الخطة وتفاصيل النقل والتسليم بالأرقام والأوقات."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Writing the murmur down and booking a clinic review.",
+          ar: "تكتب اللغط وتحجز مراجعة عيادة."
+        },
+        {
+          en: "Not comparing the pulses in the arms and the legs.",
+          ar: "ما تقارنش النبض في الدراعات والرجلين."
+        },
+        {
+          en: "Measuring the saturation in one place only.",
+          ar: "تقيس التشبع في مكان واحد بس."
+        },
+        {
+          en: "Feeding him larger volumes to help him gain.",
+          ar: "ترضعه كميات أكبر عشان يزيد وزنه."
+        },
+        {
+          en: "Telling the parents it is probably nothing.",
+          ar: "تقول للأهل على الأغلب مفيش حاجة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A saturation below the range the protocol sets, a difference between the hand and the foot, or a baby who stops feeding and sweats needs urgent review and transfer.",
+          ar: "تشبع تحت المدى اللي البروتوكول بيحدده، أو فرق بين الإيد والقدم، أو بيبي بطّل يرضع وبيعرف، محتاج مراجعة عاجلة ونقل."
+        },
+        {
+          en: "A baby who becomes blue, very sleepy or stops breathing needs the emergency call at once.",
+          ar: "بيبي بقى أزرق، أو نعسان جدًا، أو بطّل يتنفس، محتاج نداء الطوارئ فورًا."
+        },
+        {
+          en: "Weak or absent femoral pulses with a falling blood pressure in the legs needs immediate senior review.",
+          ar: "نبض فخذ ضعيف أو غايب مع ضغط بينزل في الرجلين محتاج مراجعة senior فورية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is a murmur serious?",
+          qAr: "اللغط خطير؟",
+          a: "Many murmurs are innocent, but this one comes with poor feeding, sweating, fast breathing and weak pulses in the legs, and those together mean it needs urgent assessment rather than a routine review.",
+          aAr: "كتير من اللغط حميد، لكن ده مع رضاعة ضعيفة وعرق وتنفس سريع ونبض ضعيف في الرجلين، ودول مع بعض معناهم إنه محتاج تقييم عاجل مش مراجعة روتينية."
+        },
+        {
+          q: "Why check the oxygen in the hand and the foot?",
+          qAr: "ليه نقيس الأكسجين في الإيد والقدم؟",
+          a: "Because in some heart defects the oxygen is different above and below the level of a vessel that closes after birth, and that difference is a clue the examination alone can miss. It is quick and it changes the decision.",
+          aAr: "لأن في بعض عيوب القلب الأكسجين بيختلف فوق وتحت مستوى وعاء بيقفل بعد الولادة، والفرق ده دليل ممكن الفحص لوحده يفوته. وهو سريع وبيغير القرار."
+        },
+        {
+          q: "Will he need an operation?",
+          qAr: "هيحتاج عملية؟",
+          a: "That is decided by the heart team after the assessment and the scan, and it is not something to answer before they see him. What is certain now is that he needs to be seen urgently and kept fed, warm and monitored until then.",
+          aAr: "ده بيتقرر من فريق القلب بعد التقييم والأشعة، ومش حاجة تتجاوب قبل ما يشوفوه. المؤكد دلوقتي إنه محتاج يتشاف عاجل ويفضل مرضع ودافي ومراقب لحد ساعتها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-037",
