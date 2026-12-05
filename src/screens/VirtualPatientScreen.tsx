@@ -285,6 +285,22 @@ export default function VirtualPatientScreen({ navigation, route }: VirtualPatie
           </Text>
         </Glass>
 
+        <Pressable
+          onPress={() => navigation?.navigate('GeneratedCase')}
+          accessibilityRole="button"
+          accessibilityLabel="Generated cases"
+          style={styles.modeRow}
+        >
+          <Ionicons name="git-branch" size={22} color={COLORS.cyan} />
+          <View style={{ flex: 1 }}>
+            <Text style={styles.modeTitle}>{'Generated cases'}</Text>
+            <Text style={styles.modeSub}>
+              {'Cases built from templates: pick a difficulty and a patient, then play the consequences'}
+            </Text>
+          </View>
+          <Ionicons name="chevron-forward" size={20} color={UI.muted} />
+        </Pressable>
+
         {VIRTUAL_SCENARIOS.map((item) => (
           <Pressable
             key={item.id}

@@ -1,5 +1,6 @@
 import {
   advance,
+  caseOutcome,
   approvalStatus,
   caseDebrief,
   generateCase,
@@ -164,5 +165,25 @@ describe('case factory — debrief', () => {
     const debrief = caseDebrief(instance, result.state);
     expect(debrief.riskCreated).toBe('No avoidable risk was created.');
     expect(debrief.improve).toContain('right ones');
+  });
+});
+
+describe('case factory — outcome scoring', () => {
+  it('scores the safe path out of the safe decisions the case contains', () => {
+    const instance = generateCase(DKA_ADULT, { seed: 4 });
+    const result = resolveDecision(instance, initialState(instance), 'fluids-first')!;
+    const outcome = caseOutcome(instance, result.state);
+    expect(outcome.score).toBe(100);
+    expect(outcome.correct).toBe(1);
+    expect(outcome.unsafe).toBe(0);
+  });
+
+  it('never lets an unsafe action lift the score', () => {
+    const instance = generateCase(DKA_ADULT, { seed: 4 });
+    const start = initialState(instance);
+    const bolus = resolveDecision(instance, start, 'insulin-bolus-20')!;
+    const outcome = caseOutcome(instance, bolus.state);
+    expect(outcome.unsafe).toBe(1);
+    expect(outcome.score).toBe(0);
   });
 });

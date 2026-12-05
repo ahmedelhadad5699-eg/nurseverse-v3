@@ -398,3 +398,27 @@ export function caseDebrief(instance: CaseInstance, state: CaseState) {
     practiseNext: instance.debrief.whatToPractiseNext,
   };
 }
+
+/**
+ * Score a played case. The denominator is the number of safe correct decisions
+ * the case contains, and every unsafe decision taken subtracts: an unsafe action
+ * can never lift the score, only lower it.
+ */
+export function caseOutcome(instance: CaseInstance, state: CaseState) {
+  const taken = state.taken
+    .map((id) => instance.decisions.find((decision) => decision.id === id))
+    .filter((decision): decision is DecisionOption => !!decision);
+  const safeCorrect = instance.decisions.filter((decision) => decision.correct && !decision.unsafe).length;
+  const correct = taken.filter((decision) => decision.correct && !decision.unsafe).length;
+  const unsafe = taken.filter((decision) => decision.unsafe).length;
+  const raw = safeCorrect ? (correct / safeCorrect) * 100 - unsafe * 25 : 0;
+  return {
+    score: Math.max(0, Math.min(100, Math.round(raw))),
+    correct,
+    unsafe,
+    total: safeCorrect,
+    endState: state.state,
+    minutes: state.atMin,
+    competencyIds: instance.competencyIds,
+  };
+}
