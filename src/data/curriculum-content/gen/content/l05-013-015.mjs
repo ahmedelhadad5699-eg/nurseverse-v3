@@ -5,6 +5,127 @@ export default [
     tAr: 'رعاية الإخراج: القصرية والوعاء ورعاية الأمعاء',
     sub: ['Dignity, skin and the bowels', 'الكرامة والجلد والأمعاء'],
     std: ['NCLEX-RN', 'ICN', 'NICE'],
+    cs: {
+      "pat": [
+        "Mrs Amina Sobhy, 79, admitted with a fractured hip and waiting for surgery. She is on bed rest, has not opened her bowels for four days, and needs a bedpan.",
+        "السيدة أمينة صبحي، 79 سنة، أُدخلت بكسر في الورك وتنتظر الجراحة. في راحة بالسرير، ولم تتبرز منذ أربعة أيام، وتحتاج قصرية."
+      ],
+      "vit": [
+        [
+          "Temperature",
+          "الحرارة",
+          "36.8 °C"
+        ],
+        [
+          "Heart rate",
+          "النبض",
+          "92 /min"
+        ],
+        [
+          "Blood pressure",
+          "ضغط الدم",
+          "146/84 mmHg"
+        ],
+        [
+          "Respiratory rate",
+          "معدل التنفس",
+          "18 /min"
+        ],
+        [
+          "Oxygen saturation",
+          "تشبع الأكسجين",
+          "95% on room air"
+        ],
+        [
+          "Pain at the hip",
+          "الألم عند الورك",
+          "4/10"
+        ],
+        [
+          "Last bowel movement",
+          "آخر تبرز",
+          "4 days ago"
+        ]
+      ],
+      "why": [
+        "Four days without a bowel movement in an immobile patient on opioid analgesia is expected, and it will not resolve on its own. Two things matter at the bedpan: dignity, because a patient who is rushed or left exposed will hold on and make the constipation worse, and the strain itself, because pushing hard raises blood pressure and heart rate in an older patient with a hip fracture. The care is to make it private and unhurried, then to look at what comes and record it.",
+        "أربعة أيام دون تبرز عند مريضة غير متحركة على مسكنات أفيونية أمر متوقع ولن يُحل وحده. وأمران يهمان عند القصرية: الكرامة، لأن المريضة المستعجلة أو المكشوفة ستكبت وتزيد الإمساك، والجهد نفسه، لأن الدفع القوي يرفع الضغط والنبض عند مسنة بكسر ورك. والعناية أن تجعل الأمر خاصاً وغير متعجل ثم تنظر إلى ما يخرج وتسجله."
+      ],
+      "steps": [
+        [
+          "Check the bowel record and the prescribed bowel plan first, and ask when she last passed stool and whether it was hard or painful.",
+          "تحقق من سجل التبرز وخطة الأمعاء الموصوفة أولاً، واسألها متى تبرزت آخر مرة وهل كان صلباً أو مؤلماً."
+        ],
+        [
+          "Explain what you are doing, close the curtain and the door, and give her the bedpan warm rather than cold.",
+          "اشرح ما تفعله وأغلق الستارة والباب وأعطها القصرية دافئة لا باردة."
+        ],
+        [
+          "Position her on her back or her side as she prefers, raise the head of the bed to about 30-45 degrees, and support the fractured leg so she can bear down without hip pain.",
+          "ضعيها على ظهرها أو جانبها كما تفضل، وارفع رأس السرير نحو 30-45 درجة، واسند الساق المكسورة لتستطيع الدفع دون ألم في الورك."
+        ],
+        [
+          "Leave her alone with the call bell in reach, and stay close enough to answer within a minute.",
+          "اتركها وحدها وجرس النداء في متناولها وابقَ قريباً بما يكفي للاستجابة في دقيقة."
+        ],
+        [
+          "Clean front to back with a fresh wipe for each stroke, dry the skin, and check the skin around the anus for redness or breaks.",
+          "نظف من الأمام إلى الخلف بمسحة جديدة لكل مسحة وجفف الجلد وافحص الجلد حول الشرج من الاحمرار أو التمزق."
+        ],
+        [
+          "Look at the stool before you dispose of it: colour, consistency and any blood or black tarry appearance. Record it, the amount and the time.",
+          "انظر إلى البراز قبل التخلص منه: اللون والقوام وأي دم أو مظهر أسود قطراني. سجّله والكمية والوقت."
+        ],
+        [
+          "Offer hand washing, fluids and the next step in the bowel plan, and tell her when the next review is.",
+          "اعرض غسل اليدين والسوائل والخطوة التالية في خطة الأمعاء وأخبرها بموعد المراجعة التالية."
+        ]
+      ],
+      "err": [
+        [
+          "Leaving her on the bedpan for a long time because she has not finished, which damages the skin over the sacrum and heels.",
+          "تركها على القصرية وقتاً طويلاً لأنها لم تنته، وهذا يؤذي الجلد فوق العجز والكعبين."
+        ],
+        [
+          "Standing over her or hurrying her, so she holds back and the constipation worsens.",
+          "الوقوف فوقها أو استعجالها، فتكبت ويزداد الإمساك."
+        ],
+        [
+          "Cleaning from back to front, which carries bowel organisms to the urethra and causes urinary infection.",
+          "التنظيف من الخلف إلى الأمام، وهذا ينقل جراثيم الأمعاء إلى الإحليل ويسبب عدوى بولية."
+        ]
+      ],
+      "esc": [
+        [
+          "No bowel movement after the prescribed plan, or abdominal pain, distension or vomiting: possible impaction or obstruction, and the doctor needs to know today.",
+          "لا تبرز بعد الخطة الموصوفة أو ألم بطني أو انتفاخ أو قيء: انحشار أو انسداد محتمل ويحتاج الطبيب أن يعرف اليوم."
+        ],
+        [
+          "Blood in the stool, black tarry stool, or a fever with abdominal pain: report it immediately rather than recording it for later.",
+          "دم في البراز أو براز أسود قطراني أو حرارة مع ألم بطني: أبلغ فوراً لا تسجله لوقت لاحق."
+        ]
+      ],
+      "ask": [
+        [
+          "Why does dignity change the clinical outcome here, not just the patient's comfort?",
+          "لماذا تؤثر الكرامة على النتيجة السريرية هنا لا على الراحة فقط؟",
+          "A patient who is rushed or exposed holds back, and holding back worsens the constipation you are trying to treat.",
+          "المريضة المستعجلة أو المكشوفة تكبت، والكبت يزيد الإمساك الذي تحاول علاجه."
+        ],
+        [
+          "Which direction do you clean, and why?",
+          "في أي اتجاه تنظف ولماذا؟",
+          "Front to back, so bowel organisms are not carried to the urethra and cause a urinary infection.",
+          "من الأمام إلى الخلف، حتى لا تُنقل جراثيم الأمعاء إلى الإحليل وتسبب عدوى بولية."
+        ],
+        [
+          "What do you look at in the stool before you dispose of it?",
+          "ما الذي تنظر إليه في البراز قبل التخلص منه؟",
+          "Colour, consistency, and any blood or black tarry appearance, then record amount and time.",
+          "اللون والقوام وأي دم أو مظهر أسود قطراني، ثم تسجل الكمية والوقت."
+        ]
+      ]
+    },
     s: [
       [
         'Helping with a bedpan or urinal',
@@ -59,6 +180,118 @@ export default [
     tAr: 'العقامة الطبية في الرعاية اليومية',
     sub: ['The everyday habits that stop infections spreading', 'العادات اليومية التي تمنع انتشار العدوى'],
     std: ['NCLEX-RN', 'WHO', 'CDC'],
+    cs: {
+      "pat": [
+        "Mr Tarek Shawky, 52, has an infected surgical wound and a peripheral cannula. You are about to change his wound dressing and then flush his cannula.",
+        "السيد طارق شوقي، 52 سنة، لديه جرح جراحي ملتهب وكانيولا طرفية. أنت على وشك تغيير ضمادة الجرح ثم غسل الكانيولا."
+      ],
+      "vit": [
+        [
+          "Temperature",
+          "الحرارة",
+          "38.1 °C"
+        ],
+        [
+          "Heart rate",
+          "النبض",
+          "100 /min"
+        ],
+        [
+          "Blood pressure",
+          "ضغط الدم",
+          "128/76 mmHg"
+        ],
+        [
+          "Respiratory rate",
+          "معدل التنفس",
+          "20 /min"
+        ],
+        [
+          "Oxygen saturation",
+          "تشبع الأكسجين",
+          "95% on room air"
+        ],
+        [
+          "Wound",
+          "الجرح",
+          "red, warm, with purulent discharge"
+        ]
+      ],
+      "why": [
+        "Everything you are about to do passes through your hands. His wound is discharging, so the organisms are on the dressing, on the bedding and on your gloves, and the cannula is a direct line into his bloodstream. Doing the clean procedure before the dirty one, and cleaning your hands between them, is what stops this wound from becoming a line infection. His temperature of 38.1 °C says the infection is already systemic, so the dressing is not a tidy-up task: what you see and record today decides his antibiotics.",
+        "كل ما ستفعله يمر عبر يديك. جرحه يُفرز، فالجراثيم على الضمادة وعلى الملاءات وعلى قفازيك، والكانيولا خط مباشر إلى دمه. وتنفيذ الإجراء النظيف قبل الملوث وتنظيف يديك بينهما هو ما يمنع تحول هذا الجرح إلى عدوى خط. وحرارته 38.1 تقول إن العدوى جهازية أصلاً، فالضمادة ليست مهمة ترتيب: ما تراه وتسجله اليوم يحدد مضاداته الحيوية."
+      ],
+      "steps": [
+        [
+          "Clean your hands with alcohol rub for 20-30 seconds before you touch the patient or his equipment, and again before each aseptic task.",
+          "نظف يديك بالفرك الكحولي 20-30 ثانية قبل لمس المريض أو عداده، ومرة أخرى قبل كل إجراء معقم."
+        ],
+        [
+          "Plan the order: the cannula and any clean procedure first, the discharging wound last, so you never carry wound organisms to a sterile site.",
+          "خطط للترتيب: الكانيولا وأي إجراء نظيف أولاً والجرح المفرز آخراً، حتى لا تنقل جراثيم الجرح إلى موضع معقم."
+        ],
+        [
+          "Gather only what you need for each procedure, keep the clean field away from the soiled dressing, and never put items on the bed.",
+          "اجمع ما تحتاجه لكل إجراء فقط، وأبقِ الحقل النظيف بعيداً عن الضمادة الملوثة، ولا تضع الأدوات على السرير أبداً."
+        ],
+        [
+          "Wear gloves for the wound, remove them inside out into clinical waste immediately after, then clean your hands again before touching anything else.",
+          "ارتدِ قفازين للجرح، واخلعهما مقلوبين إلى نفايات سريرية فوراً بعد الانتهاء، ثم نظف يديك مرة أخرى قبل لمس أي شيء آخر."
+        ],
+        [
+          "Clean your hands after any contact with body fluid, after touching the bed rails or the chart, and when you leave the bed space.",
+          "نظف يديك بعد أي تلامس مع سوائل الجسم وبعد لمس حواجز السرير أو الملف وعند مغادرة مكان السرير."
+        ],
+        [
+          "Record the wound properly: size, edges, colour, discharge amount and type, odour, and whether it is more painful than yesterday.",
+          "سجّل الجرح بدقة: الحجم والحواف واللون وكمية الإفرازات ونوعها والرائحة وهل هو أكثر إيلاماً من الأمس."
+        ]
+      ],
+      "err": [
+        [
+          "Wearing gloves instead of cleaning your hands, then wearing the same gloves for the next patient or for the cannula.",
+          "ارتداء القفازات بدل تنظيف اليدين، ثم استخدام القفاز نفسه للمريض التالي أو للكانيولا."
+        ],
+        [
+          "Touching your face, your phone or the door handle with gloved hands mid-procedure.",
+          "لمس الوجه أو الهاتف أو مقبض الباب بقفازين أثناء الإجراء."
+        ],
+        [
+          "Doing the wound first and then the cannula, carrying the wound organisms straight into a device in his vein.",
+          "إجراء الجرح أولاً ثم الكانيولا، فتنقل جراثيم الجرح مباشرة إلى جهاز داخل وريده."
+        ]
+      ],
+      "esc": [
+        [
+          "The wound spreading, tracking redness up the limb, black tissue, or a new fever spike: report it now and ask for a wound and antibiotic review.",
+          "اتساع الجرح أو احمرار يصعد في الطرف أو نسيج أسود أو ارتفاع جديد في الحرارة: أبلغ الآن واطلب مراجعة الجرح والمضادات."
+        ],
+        [
+          "A sharps injury or a splash to the eyes or mouth: wash it immediately, report it the same shift and follow the exposure procedure.",
+          "إصابة بإبرة أو رشاش إلى العينين أو الفم: اغسل فوراً وأبلغ في الوردية نفسها واتبع إجراء التعرض."
+        ]
+      ],
+      "ask": [
+        [
+          "Why is the clean procedure done before the discharging wound?",
+          "لماذا يُجرى الإجراء النظيف قبل الجرح المفرز؟",
+          "So wound organisms are never carried into a sterile site such as a cannula or a catheter.",
+          "حتى لا تُنقل جراثيم الجرح إلى موضع معقم مثل كانيولا أو قسطرة."
+        ],
+        [
+          "What is wrong with wearing gloves instead of cleaning your hands?",
+          "ما الخطأ في ارتداء القفازات بدل تنظيف اليدين؟",
+          "Gloves are not clean hands: they carry organisms between patients and give a false sense of protection.",
+          "القفازات ليست يدين نظيفتين: تنقل الجراثيم بين المرضى وتعطي إحساساً زائفاً بالحماية."
+        ],
+        [
+          "What must the wound record include?",
+          "ماذا يجب أن يتضمن تسجيل الجرح؟",
+          "Size, edges, colour, amount and type of discharge, odour, and whether the pain has changed.",
+          "الحجم والحواف واللون وكمية الإفرازات ونوعها والرائحة وهل تغير الألم."
+        ]
+      ]
+    },
     s: [
       [
         'Hand hygiene, done where it matters',
@@ -113,6 +346,118 @@ export default [
     tAr: 'معدات الحماية الشخصية في الممارسة',
     sub: ['Wearing it correctly, and taking it off without contaminating yourself', 'لبسها صحيحاً وخلعها دون تلويث نفسك'],
     std: ['NCLEX-RN', 'CDC', 'WHO'],
+    cs: {
+      "pat": [
+        "Mrs Sanaa Helmy, 60, has diarrhoea with a confirmed Clostridioides difficile infection and a chest infection. Her bed space carries a contact and droplet precautions sign.",
+        "السيدة سناء حلمي، 60 سنة، لديها إسهال بعدوى مؤكدة بالمطثية العسيرة وعدوى صدرية. مكان سريرها يحمل لافتة احتياطات تلامس ورذاذ."
+      ],
+      "vit": [
+        [
+          "Temperature",
+          "الحرارة",
+          "38.3 °C"
+        ],
+        [
+          "Heart rate",
+          "النبض",
+          "98 /min"
+        ],
+        [
+          "Blood pressure",
+          "ضغط الدم",
+          "118/70 mmHg"
+        ],
+        [
+          "Respiratory rate",
+          "معدل التنفس",
+          "22 /min"
+        ],
+        [
+          "Oxygen saturation",
+          "تشبع الأكسجين",
+          "94% on room air"
+        ],
+        [
+          "Stools",
+          "عدد التبرز",
+          "6 loose stools in 24 hours"
+        ]
+      ],
+      "why": [
+        "Her diarrhoea is the part that decides how you dress and undress. Clostridioides difficile spores survive alcohol hand rub, so alcohol gel does not replace soap and water here, and the spores are on her skin, her bedding and the bed rails. The PPE protects you and the next patient only if it comes off in the right order, because the outside of the gown and the front of the mask are contaminated and your bare hands are what remove them.",
+        "إسهالها هو ما يحدد كيف تلبس وكيف تخلع. أبواغ المطثية العسيرة تنجو من الفرك الكحولي، فالجِل الكحولي لا يغني عن الماء والصابون هنا، والأبواغ على جلدها وملاءاتها وحواجز السرير. والوقاية تحميك والمريض التالي فقط إن خُلعت بالترتيب الصحيح، لأن خارج الثوب ووجه الكمامة ملوثان ويداك العاريتان هما ما يخلعهما."
+      ],
+      "steps": [
+        [
+          "Read the precautions sign before you enter and check which precautions are required, then clean your hands.",
+          "اقرأ لافتة الاحتياطات قبل الدخول وتحقق أي احتياطات مطلوبة ثم نظف يديك."
+        ],
+        [
+          "Put the gown on first, then the mask, then eye protection, and the gloves last, so the gloves cover the gown cuffs.",
+          "ألبس الثوب أولاً ثم الكمامة ثم واقي العينين والقفازين آخراً، ليغطي القفاز أكمام الثوب."
+        ],
+        [
+          "Do the care you came to do, and change gloves if they tear or become heavily soiled rather than carrying on.",
+          "أدِّ الرعاية التي جئت من أجلها، وغيّر القفازين إن تمزقا أو تلوثا بشدة بدل الاستمرار."
+        ],
+        [
+          "Take the gloves off first, inside out, then clean your hands, then remove the eye protection, then the gown, cleaning your hands between each step.",
+          "اخلع القفازين أولاً مقلوبين ثم نظف يديك ثم اخلع واقي العينين ثم الثوب، ونظف يديك بين كل خطوة."
+        ],
+        [
+          "Remove the mask last, by the straps from behind, without touching the front, and step out of the room before you take it off.",
+          "اخلع الكمامة آخراً من الأشرطة من الخلف دون لمس الوجه الأمامي، واخرج من الغرفة قبل خلعها."
+        ],
+        [
+          "Clean your hands with soap and water for at least 20 seconds after leaving, because alcohol does not kill Clostridioides difficile spores, and put the PPE in clinical waste.",
+          "نظف يديك بالماء والصابون 20 ثانية على الأقل بعد الخروج، لأن الكحول لا يقتل أبواغ المطثية العسيرة، وضع الوقاية في النفايات السريرية."
+        ]
+      ],
+      "err": [
+        [
+          "Wearing the gloves under the gown cuffs, so the wrist is exposed when you reach for the patient.",
+          "ارتداء القفازين تحت أكمام الثوب، فينكشف الرسغ عند مد يدك إلى المريضة."
+        ],
+        [
+          "Taking the mask off before the gown, so your hands pass a contaminated mask in front of your face.",
+          "خلع الكمامة قبل الثوب، فتمر يداك بكمامة ملوثة أمام وجهك."
+        ],
+        [
+          "Using alcohol gel instead of soap and water after caring for a patient with Clostridioides difficile, which leaves the spores on your hands.",
+          "استخدام الجِل الكحولي بدل الماء والصابون بعد رعاية مريضة بالمطثية العسيرة، وهذا يترك الأبواغ على يديك."
+        ]
+      ],
+      "esc": [
+        [
+          "A breach of PPE, a splash to the eyes or mouth, or a sharps injury: wash the area immediately, report it the same shift and follow the exposure procedure.",
+          "خرق في الوقاية أو رشاش إلى العينين أو الفم أو إصابة بإبرة: اغسل الموضع فوراً وأبلغ في الوردية نفسها واتبع إجراء التعرض."
+        ],
+        [
+          "New diarrhoea or a new positive culture in another patient in the bay: tell infection control, because it may be transmission between patients.",
+          "إسهال جديد أو مزرعة موجبة جديدة عند مريض آخر في نفس الغرفة: أبلغ مكافحة العدوى، فقد يكون انتقالاً بين المرضى."
+        ]
+      ],
+      "ask": [
+        [
+          "Why is soap and water required here instead of alcohol hand rub?",
+          "لماذا يلزم الماء والصابون هنا بدل الفرك الكحولي؟",
+          "Alcohol does not kill Clostridioides difficile spores; soap and water physically removes them.",
+          "الكحول لا يقتل أبواغ المطثية العسيرة؛ والماء والصابون يزيلها ميكانيكياً."
+        ],
+        [
+          "In what order is PPE removed, and why that order?",
+          "بأي ترتيب تُخلع الوقاية ولماذا بهذا الترتيب؟",
+          "Gloves, then eye protection, then gown, then mask last, cleaning hands between steps, because the most contaminated items come off first and the mask comes off after you leave.",
+          "القفازان ثم واقي العينين ثم الثوب ثم الكمامة آخراً، مع تنظيف اليدين بين الخطوات، لأن الأكثر تلوثاً يُخلع أولاً والكمامة تُخلع بعد الخروج."
+        ],
+        [
+          "Where do the gloves go in relation to the gown cuffs?",
+          "أين يكون القفاز بالنسبة لأكمام الثوب؟",
+          "Over the cuffs, so no wrist skin is exposed when you reach for the patient.",
+          "فوق الأكمام، حتى لا ينكشف جلد الرسغ عند مد يدك إلى المريضة."
+        ]
+      ]
+    },
     s: [
       [
         'Choosing the right protection',
