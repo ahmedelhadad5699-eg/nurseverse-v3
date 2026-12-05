@@ -16,7 +16,15 @@
 
 export type ClinicalStage = 'draft' | 'clinical_review' | 'safety_review' | 'approved' | 'published' | 'retired';
 
-export type ClinicalKind = 'skill' | 'scenario' | 'lesson' | 'question' | 'simulation_event';
+export type ClinicalKind =
+  | 'skill'
+  | 'scenario'
+  | 'lesson'
+  | 'question'
+  | 'simulation_event'
+  | 'case'
+  | 'exam'
+  | 'remediation_path';
 
 export type ReviewerRole = 'author' | 'clinical_reviewer' | 'safety_reviewer' | 'publisher';
 
