@@ -7761,7 +7761,150 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "اتصل عند سائل عكر أو حمى أو ألم أو احمرار"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 54-year-old woman who does peritoneal dialysis at home comes to the unit because her drainage bag has been cloudy since yesterday. She has abdominal pain and feels shivery. She says she has been tired and did one exchange that looked cloudy and did not tell anyone until this morning.",
+      patientAr: "ست 54 سنة بتعمل غسيل بريتواني في البيت جت للوحدة لأن كيس التصريف بقى عكر من امبارح. عندها ألم بطن وحاسة بقشعريرة. بتقول كانت تعبانة وعملت تبديل وطلع عكر وما قالتش لحد الصبح.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.2 C"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "104/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "132/78 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "66 kg"
+        },
+        {
+          label: "Effluent",
+          labelAr: "التصريف",
+          value: "cloudy, white cell count raised"
+        },
+        {
+          label: "Abdomen",
+          labelAr: "البطن",
+          value: "tender, guarding"
+        },
+        {
+          label: "Exit site",
+          labelAr: "مكان الخروج",
+          value: "clean, no redness"
+        }
+      ],
+      reasoningEn: "Cloudy fluid in a patient on peritoneal dialysis is peritonitis until proven otherwise, and it is the complication that ends the treatment if it is left: the peritoneum scars and loses the surface that does the dialysis. The fluid is the specimen, so the first bag that looks cloudy is kept and sent, not poured away, because the cell count and the culture are what name the organism and decide the antibiotics. The exchange is done with the technique she uses at home, and every break in that technique is an opening for the bacteria that live on her skin. Her pain, her temperature and her age make this a same-day treatment, not a wait for the clinic on Monday.",
+      reasoningAr: "سائل عكر في مريضة على غسيل بريتواني = التهاب بريتون لحد ما يثبت العكس، وهو المضاعفة اللي بتنهي العلاج لو اتسابت: البريتون بيتليف ويفقد السطح اللي بيعمل الغسيل. السائل هو العينة، فأول كيس بيطلع عكر بيتحفظ ويتبعت مش يترمي، لأن عد الخلايا والمزرعة هما اللي بيسمّوا الميكروب ويقرروا المضاد الحيوي. التبديل بيتعمل بالتقنية اللي بتستخدمها في البيت، وكل كسر في التقنية دي باب للبكتيريا اللي عايشة على جلدها. ألمها وحرارتها وسنها بيخلوا ده علاج نفس اليوم مش استنى العيادة يوم الاتنين.",
+      steps: [
+        {
+          en: "Keep the cloudy bag, label it with her name, the date and the time, and send it for the cell count and the culture as the protocol says, and never discard it.",
+          ar: "حافظ على الكيس العكر، وعلّمه باسمها والتاريخ والوقت، وابعته لعد الخلايا والمزرعة زي ما البروتوكول بيقول، وما ترميهوش أبدًا."
+        },
+        {
+          en: "Report the cloudy fluid, the pain, the temperature and the numbers to the doctor the same hour, because treatment starts from the clinical picture and the fluid result.",
+          ar: "بلّغ الطبيب بالسائل العكر والألم والحرارة والأرقام نفس الساعة، لأن العلاج بيبدأ من الصورة السريرية ونتيجة السائل."
+        },
+        {
+          en: "Record the full set of observations, the weight and the fluid balance, and report a falling blood pressure or a rising pulse.",
+          ar: "سجّل كل العلامات والوزن وميزان السوائل، وبلّغ عن ضغط بينزل أو نبض بيزيد."
+        },
+        {
+          en: "Do the exchanges with full aseptic technique and the mask, and watch her own technique when she does one, because the fault is usually in the routine at home rather than in the unit.",
+          ar: "اعمل التبديلات بتقنية معقمة كاملة وكمامة، وراقب تقنيتها هي لما تعمل تبديل، لأن الغلط غالبًا في الروتين في البيت مش في الوحدة."
+        },
+        {
+          en: "Check the exit site and the tunnel for redness, discharge or crusting, and record what you see, because an exit site infection is a separate problem with its own treatment.",
+          ar: "افحص مكان الخروج والنفق للاحمرار أو الإفرازات أو القشور، وسجّل اللي شفته، لأن عدوى مكان الخروج مشكلة منفصلة ولها علاجها."
+        },
+        {
+          en: "Ask about constipation and about any recent dental or gynae procedure, because both are recognised ways bacteria reach the peritoneum in these patients.",
+          ar: "اسأل عن الإمساك وعن أي إجراء سنان أو نساء حديث، لأن الاتنين طرق معروفة توصل البكتيريا للبريتون في المرضى دول."
+        },
+        {
+          en: "Give the antibiotics by the route and at the times the protocol says, and record each exchange and each dose, because the dwell time is part of the treatment.",
+          ar: "ادي المضاد الحيوي بالطريق والمواعيد اللي البروتوكول بيقولها، وسجّل كل تبديل وكل جرعة، لأن وقت بقاء السائل جزء من العلاج."
+        },
+        {
+          en: "Teach her the rule for next time: any cloudy bag is a phone call the same day, and keep the bag until someone tells her what to do with it.",
+          ar: "علّمها القاعدة للمرة الجاية: أي كيس عكر = تليفون نفس اليوم، وتحتفظ بالكيس لحد ما حد يقولها تعمل بيه ايه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Pouring the cloudy fluid away because the bag was finished.",
+          ar: "ترمي السائل العكر لأن الكيس خلص."
+        },
+        {
+          en: "Telling her it is probably nothing and to come back next week.",
+          ar: "تقولها غالبًا مفيش حاجة وترجع الأسبوع الجاي."
+        },
+        {
+          en: "Sending her home before the fluid has been sent for culture.",
+          ar: "تبعتها البيت قبل ما السائل يتبعت للمزرعة."
+        },
+        {
+          en: "Ignoring her own technique at home and only checking the unit's.",
+          ar: "تتجاهل تقنيتها في البيت وتشيك على تقنية الوحدة بس."
+        },
+        {
+          en: "Recording the temperature but not the weight and the fluid balance.",
+          ar: "تسجّل الحرارة وتسيب الوزن وميزان السوائل."
+        }
+      ],
+      escalate: [
+        {
+          en: "A falling blood pressure, a rising pulse, mottled skin or confusion means the peritonitis has become sepsis and needs the sepsis pathway immediately.",
+          ar: "ضغط بينزل، أو نبض بيزيد، أو جلد مبقّع، أو تشوش، معناها إن التهاب البريتون بقى إنتان ومحتاج مسار الإنتان فورًا."
+        },
+        {
+          en: "Severe abdominal pain with a rigid abdomen, or a drainage that becomes bloody or faecal, needs urgent surgical review.",
+          ar: "ألم بطن شديد مع بطن متصلب، أو تصريف بقى دموي أو فيه براز، محتاج مراجعة جراحية عاجلة."
+        },
+        {
+          en: "A fever that continues after the antibiotics start, or a fluid that stays cloudy, needs the culture result chased and the treatment reviewed.",
+          ar: "حرارة مستمرة بعد بداية المضاد الحيوي، أو سائل بيفضل عكر، محتاج متابعة نتيجة المزرعة ومراجعة العلاج."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why keep the bag instead of throwing it away?",
+          qAr: "ليه نحتفظ بالكيس بدل ما نرميه؟",
+          a: "Because that fluid is the only sample that shows what is growing in her peritoneum, and the cell count and the culture are what decide the antibiotic. Once it is poured down the sink the treatment is a guess.",
+          aAr: "لأن السائل ده هو العينة الوحيدة اللي بتوضح بينمو ايه في بريتونها، وعد الخلايا والمزرعة هما اللي بيقرروا المضاد الحيوي. لما يترمي في الحوض العلاج يبقى تخمين."
+        },
+        {
+          q: "Why does the technique at home matter more than the technique here?",
+          qAr: "ليه التقنية في البيت أهم من التقنية هنا؟",
+          a: "Because she does several exchanges a day at home and only comes here when something is wrong, so the routine at home is where the bacteria get in. Watching her do one exchange teaches more than any leaflet, and the fix is usually small: the mask, the hand wash, the clamp, the connection.",
+          aAr: "لأنها بتعمل كذا تبديل في اليوم في البيت وبتيجي هنا بس لما فيه مشكلة، فالروتين في البيت هو اللي البكتيريا بتدخل منه. مراقبتها وهي بتعمل تبديل بتعلّم أكتر من أي كتيب، والإصلاح عادة صغير: الكمامة، وغسل الإيد، والمشبك، والوصلة."
+        },
+        {
+          q: "Why ask about constipation?",
+          qAr: "ليه نسأل عن الإمساك؟",
+          a: "Because a loaded bowel can push bacteria across the peritoneal membrane, and it is a common and easily missed trigger in these patients. It is also something she can fix at home, which makes it worth asking every time.",
+          aAr: "لأن الأمعاء الممتلئة ممكن تدفع بكتيريا عبر الغشاء البريتوني، وده محفّز شائع وسهل يفوّت في المرضى دول. وهو كمان حاجة تقدر تصلحها في البيت، وده بيخليه يستاهل السؤال كل مرة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-034",
@@ -7861,7 +8004,150 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "تثقيف منظم ودعم نفسي"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 19-year-old student with type 1 diabetes comes to the clinic for review. He was diagnosed a year ago and has been giving his own injections. His readings are high most mornings and he has lost weight. On examination there are small lumps under the skin on both sides of his abdomen where he injects. He says he uses the same spot because it hurts less.",
+      patientAr: "طالب 19 سنة عنده سكري نوع أول جاي العيادة للمراجعة. اتشخص من سنة وبياخد حقنه بنفسه. قراءاته عالية أغلب الصبح ونزل وزن. في الفحص فيه كتل صغيرة تحت الجلد على جنبي بطنه حيث بيحقن. بيقول بيستخدم نفس المكان لأنه بيوجع أقل.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "118/72 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "62 kg"
+        },
+        {
+          label: "Weight three months ago",
+          labelAr: "الوزن من تلات شهور",
+          value: "67 kg"
+        },
+        {
+          label: "Fasting glucose",
+          labelAr: "سكر صايم",
+          value: "14.2 mmol/L"
+        },
+        {
+          label: "HbA1c",
+          labelAr: "الهيموجلوبين السكري",
+          value: "10.4%"
+        },
+        {
+          label: "Ketones",
+          labelAr: "الكيتونات",
+          value: "0.4 mmol/L"
+        },
+        {
+          label: "Injection sites",
+          labelAr: "أماكن الحقن",
+          value: "lipohypertrophy both sides"
+        },
+        {
+          label: "BP lying and standing",
+          labelAr: "الضغط نايم وواقف",
+          value: "no drop"
+        }
+      ],
+      reasoningEn: "The lumps under his skin are the reason his readings are high: insulin injected into fatty lumps is absorbed unpredictably, so the same dose can work one day and do nothing the next, and the answer is not more insulin but a different site. He is 19 and has lost five kilograms, which in type 1 diabetes with readings of 14 is the pattern that ends in diabetic ketoacidosis if it is left. He must never stop his long-acting insulin, even on a sick day when he cannot eat, because it is the insulin that keeps his body from making ketones. Teaching him to rotate sites, to test ketones when he is unwell, and to know what to do when he cannot keep food down is the work of this visit.",
+      reasoningAr: "الكتل تحت جلده هي سبب قراءاته العالية: الأنسولين المحقون في كتل دهنية بيتمتص بشكل غير متوقع، فنفس الجرعة تشتغل يوم ومتعملش حاجة يوم، والحل مش أنسولين أكتر لكن مكان مختلف. هو 19 سنة وخسر خمس كيلو، وده في سكري نوع أول مع قراءات 14 هو النمط اللي بينتهي بحماض كيتوني لو اتساب. ممنوع يوقف أنسولينه طويل المفعول أبدًا، حتى في يوم مرض مش قادر ياكل فيه، لأن الأنسولين هو اللي بيمنع جسمه من تكوين الكيتونات. تعليمه يغير مكان الحقن، ويحلل كيتونات لما يتعب، ويعرف يعمل ايه لما مش قادر ياكل هو شغل الزيارة دي.",
+      steps: [
+        {
+          en: "Examine both sides of the abdomen and the thighs and record the lipohypertrophy in the notes with a description and where it is, because that finding is the explanation for the numbers.",
+          ar: "افحص جنبي بطنه وفخاده وسجّل الكتل الدهنية في الأوراق بوصف ومكان، لأن الملاحظة دي هي تفسير الأرقام."
+        },
+        {
+          en: "Report the HbA1c, the weight loss and the ketones to the team, because a year in with a rising HbA1c and weight loss needs the regimen reviewed, not just encouragement.",
+          ar: "بلّغ الفريق بالهيموجلوبين السكري ونزول الوزن والكيتونات، لأن سنة مع هيموجلوبين بيزيد ونزول وزن محتاجة مراجعة النظام مش تشجيع بس."
+        },
+        {
+          en: "Teach site rotation with a plan he can follow: a different spot each injection, an area he can mark or a chart on his phone, and no injection into a lump until it has settled.",
+          ar: "علّمه تغيير المكان بخطة يقدر يمشي عليها: مكان مختلف كل حقنة، ومنطقة يعلمها أو جدول على تليفونه، ومفيش حقن في كتلة لحد ما ترجع طبيعية."
+        },
+        {
+          en: "Watch him give an injection and correct the technique: the pinch, the angle the pen needs, the full count before he pulls out, and the needle changed every time.",
+          ar: "اتفرج عليه وهو بيحقن وصحح التقنية: الشد، والزاوية اللي القلم محتاجها، والعد الكامل قبل ما يشيل، والإبرة تتغير كل مرة."
+        },
+        {
+          en: "Cover the sick-day rules in detail: never stop the long-acting insulin, test glucose more often, test ketones, drink fluids, and know the numbers that mean hospital.",
+          ar: "غطِّ قواعد يوم المرض بالتفصيل: ممنوع يوقف الأنسولين طويل المفعول، ويحلل السكر أكتر، ويحلل الكيتونات، ويشرب سوائل، ويعرف الأرقام اللي معناها مستشفى."
+        },
+        {
+          en: "Check his hypoglycaemia plan: does he carry fast sugar, does he know the 15 minute rule and the recheck, and does he know that a severe low needs someone else to help.",
+          ar: "راجع خطة نقص السكر: شايل سكر سريع؟ عارف قاعدة الـ 15 دقيقة وإعادة التحليل؟ وعارف إن النقص الشديد محتاج حد تاني يساعده؟"
+        },
+        {
+          en: "Cover the practical parts of his life: driving rules where he lives, alcohol and its effect on glucose, exercise and the snack or dose change, and exams and sleep.",
+          ar: "غطِّ الجزء العملي من حياته: قواعد السواقة في مكانه، والكحول وتأثيره على السكر، والرياضة والوجبة أو تعديل الجرعة، والامتحانات والنوم."
+        },
+        {
+          en: "Book the follow-up with the diabetes team and the dietitian, and give him the written plan with the numbers to call.",
+          ar: "احجز المتابعة مع فريق السكري وأخصائي التغذية، واديه الخطة مكتوبة بالأرقام اللي يتصل بيها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Increasing his insulin because the readings are high, without looking at the injection sites.",
+          ar: "تزوّد أنسولينه لأن القراءات عالية بدون النظر لأماكن الحقن."
+        },
+        {
+          en: "Telling him to stop the long-acting insulin when he cannot eat.",
+          ar: "تقول له يوقف الأنسولين طويل المفعول لما مش قادر ياكل."
+        },
+        {
+          en: "Telling him to rotate sites without showing him how to do it.",
+          ar: "تقول له غير المكان بدون ما توريه يعملها ازاي."
+        },
+        {
+          en: "Not asking about ketones because he looks well in the clinic.",
+          ar: "ما تسألش عن الكيتونات لأنه شكله كويس في العيادة."
+        },
+        {
+          en: "Treating the weight loss as good news because he was worried about his weight.",
+          ar: "تعتبر نزول الوزن خبر حلو لأنه كان قلقان من وزنه."
+        }
+      ],
+      escalate: [
+        {
+          en: "Ketones above the level the protocol names, with vomiting or abdominal pain, needs same-day assessment for ketoacidosis and not a clinic appointment.",
+          ar: "كيتونات فوق الحد اللي البروتوكول بيسميه، مع ترجيع أو ألم بطن، محتاجة تقييم نفس اليوم لحماض كيتوني مش موعد عيادة."
+        },
+        {
+          en: "A severe low with confusion, a seizure or unconsciousness needs glucagon or the emergency treatment the protocol names and an ambulance, and must never be given anything by mouth while unconscious.",
+          ar: "نقص شديد مع تشوش أو نوبة أو فقدان وعي محتاج جلوكاجون أو علاج الطوارئ اللي البروكولول بيسميه وإسعاف، وممنوع أي حاجة بالفم وهو فاقد الوعي."
+        },
+        {
+          en: "Rapid breathing, a fruity smell on the breath or drowsiness with high readings needs immediate assessment.",
+          ar: "تنفس سريع، أو ريحة فاكهية في النفس، أو نعاس مع قراءات عالية، محتاج تقييم فوري."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why do the lumps matter so much?",
+          qAr: "ليه الكتل مهمة للدرجة دي؟",
+          a: "Because insulin absorbed from a lumpy area is unpredictable: it can be too slow, too fast or not at all, so the same dose gives different results on different days. That is why the numbers swing and why changing the site can improve control more than changing the dose.",
+          aAr: "لأن الأنسولين الممتص من منطقة فيها كتل غير متوقع: ممكن يبقى بطيء جدًا أو سريع جدًا أو مش بيمتص أصلًا، فنفس الجرعة بتدي نتايج مختلفة في أيام مختلفة. عشان كده الأرقام بتتأرجح وعشان كده تغيير المكان ممكن يحسن التحكم أكتر من تغيير الجرعة."
+        },
+        {
+          q: "Why never stop the long-acting insulin when he is ill?",
+          qAr: "ليه ما يوقفش الأنسولين طويل المفعول أبدًا وهو تعبان؟",
+          a: "Because the body still needs background insulin even when he is not eating, and without it the body breaks down fat and makes ketones, which is how ketoacidosis starts. Illness also raises the sugar, so the dose often needs more, not less, and the team decides that.",
+          aAr: "لأن الجسم لسه محتاج أنسولين أساسي حتى وهو مش بياكل، وبدونه الجسم بيكسر الدهون ويعمل كيتونات، وده بداية الحماض الكيتوني. المرض كمان بيرفع السكر، فالجرعة غالبًا محتاجة أكتر مش أقل، والفريق هو اللي بيقرر ده."
+        },
+        {
+          q: "Why test ketones and not only glucose?",
+          qAr: "ليه نحلل كيتونات مش سكر بس؟",
+          a: "Because glucose tells you the level and ketones tell you how close he is to ketoacidosis, and the two can disagree - a person can have a normal glucose and still be making ketones. It is the ketone result that decides whether he is safe at home.",
+          aAr: "لأن السكر بيقولك المستوى والكيتونات بتقولك هو قريب قد ايه من الحماض الكيتوني، والاتنين ممكن يختلفوا - ممكن حد سكره طبيعي ولسه بيعمل كيتونات. نتيجة الكيتونات هي اللي بتقرر هو آمن في البيت ولا لأ."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-035",
@@ -7961,7 +8247,150 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "ستاتينات وضبط الضغط"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 58-year-old man comes for his annual diabetes review. He was diagnosed with type 2 diabetes four years ago and takes metformin. He has gained weight, his HbA1c is 8.9 per cent, and he says he stopped checking his sugar because it was always high. His feet have not been examined for two years and he has not had an eye check.",
+      patientAr: "راجل 58 سنة جاي لمراجعة السكري السنوية. اتشخص بنوع تاني من أربع سنين وبياخد ميتفورمين. وزنه زاد، والهيموجلوبين السكري 8.9 في المية، وبيقول بطل يحلل سكره لأن كان دايمًا عالي. رجليه ما اتفحصوش من سنتين وما عملش فحص نظر.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "148/88 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "82/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "94 kg"
+        },
+        {
+          label: "BMI",
+          labelAr: "مؤشر كتلة الجسم",
+          value: "33"
+        },
+        {
+          label: "HbA1c",
+          labelAr: "الهيموجلوبين السكري",
+          value: "8.9%"
+        },
+        {
+          label: "Fasting glucose",
+          labelAr: "سكر صايم",
+          value: "9.6 mmol/L"
+        },
+        {
+          label: "eGFR",
+          labelAr: "معدل الترشيح",
+          value: "68 mL/min/1.73m2"
+        },
+        {
+          label: "Urine albumin",
+          labelAr: "ألبومين البول",
+          value: "raised on two samples"
+        },
+        {
+          label: "Foot exam",
+          labelAr: "فحص القدم",
+          value: "reduced sensation both feet"
+        }
+      ],
+      reasoningEn: "Type 2 diabetes is not only about the sugar number: his blood pressure, his weight, his kidney albumin and the sensation he has lost in both feet are the things that decide whether he keeps his sight, his kidneys and his feet. The annual review exists to find those before they cause damage, and he has missed two years of it. Metformin is a reasonable first drug and it does not usually cause low sugar on its own, but it needs the kidney function checked and it is taken with or after food because of the stomach upset. Telling him to try harder is not a plan; a specific target, a foot check today, an eye referral and one change he agrees to is.",
+      reasoningAr: "سكري نوع تاني مش بس رقم السكر: ضغطه ووزنه وألبومين بوله والإحساس اللي فقده في رجليه هم اللي بيقرروا يحافظ على نظره وكليته ورجليه ولا لأ. المراجعة السنوية موجودة عشان تلاقي دول قبل ما يعملوا ضرر، وهو فوّت سنتين منها. الميتفورمين دوا أول معقول وعادة مش بيعمل نقص سكر لوحده، لكنه محتاج مراجعة وظيفة الكلية وبيتاخد مع الأكل أو بعده بسبب وجع المعدة. \"حاول أكتر\" مش خطة؛ خطة هي هدف محدد وفحص قدم النهارده وإحالة نظر وتغيير واحد يوافق عليه.",
+      steps: [
+        {
+          en: "Record the blood pressure, the weight and the waist, and report the readings against the targets the protocol sets for someone with diabetes.",
+          ar: "سجّل الضغط والوزن ومحيط الوسط، وبلّغ بالقراءات مقارنة بالأهداف اللي البروتوكول بيحددها لمريض سكري."
+        },
+        {
+          en: "Examine both feet properly: the skin, the nails, the pulses, the sensation with the tool the protocol names, and any callus, crack or ulcer, and record what you found on each foot separately.",
+          ar: "افحص الرجلين صح: الجلد، والأظافر، والنبض، والإحساس بالأداة اللي البروتوكول بيسميها، وأي جلد متقرن أو شق أو قرحة، وسجّل اللي لقيته في كل رجل لوحدها."
+        },
+        {
+          en: "Ask about the eye check and the kidney tests and make the referrals today if they have not been done, because those are the checks that prevent blindness and dialysis.",
+          ar: "اسأل عن فحص النظر وتحاليل الكلى واعمل الإحالات النهارده لو ما اتعملوش، لأن دي الفحوصات اللي بتمنع العمى والغسيل."
+        },
+        {
+          en: "Review his medicines with the prescriber: whether the metformin is being taken with food, whether the kidney function allows it, and whether the plan needs a second drug or a dose change.",
+          ar: "راجع أدويته مع الطبيب: الميتفورمين بيتاخد مع الأكل؟ ووظيفة الكلية بتسمح بيه؟ والخطة محتاجة دوا تاني أو تعديل جرعة؟"
+        },
+        {
+          en: "Ask about low sugar episodes directly, because some of the drugs used for type 2 diabetes do cause them and he may not recognise the symptoms.",
+          ar: "اسأل عن نوبات نقص السكر مباشرة، لأن بعض أدوية النوع التاني بتعملها وهو ممكن ما يعرفش الأعراض."
+        },
+        {
+          en: "Cover the parts he controls with one or two changes he agrees to: the sweet drinks, the portion of rice and bread, walking after meals, and smoking if he smokes.",
+          ar: "غطِّ اللي هو بيتحكم فيه بتغيير أو اتنين يوافق عليهم: المشروبات السكرية، وحجم الرز والعيش، والمشي بعد الأكل، والتدخين لو بيدخن."
+        },
+        {
+          en: "Explain the targets in plain numbers and write them down: the sugar range, the HbA1c target his team sets, the blood pressure target and the weight goal, so he knows what he is aiming at.",
+          ar: "اشرح الأهداف بأرقام بسيطة واكتبها: مدى السكر، وهدف الهيموجلوبين اللي فريقه بيحدده، وهدف الضغط، وهدف الوزن، عشان يعرف بيصوب على ايه."
+        },
+        {
+          en: "Book the follow-up and the education session, and record what was taught and what he agreed to do.",
+          ar: "احجز المتابعة وجلسة التثقيف، وسجّل اللي اتعلم واللي وافق يعمله."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Only discussing the HbA1c and not examining his feet.",
+          ar: "تتكلم في الهيموجلوبين بس وما تفحصش رجليه."
+        },
+        {
+          en: "Telling him to lose weight without a specific plan or a referral.",
+          ar: "تقول له ينزل وزنه بدون خطة محددة أو إحالة."
+        },
+        {
+          en: "Assuming metformin never causes low sugar, so never asking about it.",
+          ar: "تفترض إن الميتفورمين عمره ما بيعمل نقص سكر، فما تسألش عنه."
+        },
+        {
+          en: "Recording the foot exam as normal when the sensation is reduced.",
+          ar: "تسجّل فحص القدم طبيعي والإحساس ناقص."
+        },
+        {
+          en: "Skipping the eye and kidney referrals because the appointment is already long.",
+          ar: "تفوّت إحالات النظر والكلى لأن الموعد طويل أصلًا."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any break in the skin, a blister, a red swollen foot or a new ulcer needs same-day foot assessment and the diabetic foot pathway, not a dressing and a follow-up.",
+          ar: "أي جرح في الجلد، أو فقاعة، أو قدم حمراء متورمة، أو قرحة جديدة، محتاج تقييم قدم نفس اليوم ومسار القدم السكري، مش غيار ومتابعة."
+        },
+        {
+          en: "A sudden change in vision, or a black area in the vision, needs same-day eye assessment.",
+          ar: "تغير مفاجئ في النظر، أو مساحة سودة في النظر، محتاج تقييم عيون نفس اليوم."
+        },
+        {
+          en: "Chest pain, breathlessness or a new weakness in someone with diabetes needs urgent assessment, because the symptoms of a heart attack can be milder and atypical.",
+          ar: "ألم صدر، أو نهجان، أو ضعف جديد في مريض سكري محتاج تقييم عاجل، لأن أعراض الأزمة ممكن تكون أخف وغير نمطية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why examine the feet when he came about his sugar?",
+          qAr: "ليه نفحص الرجليه وهو جه عشان السكر؟",
+          a: "Because the nerve damage from diabetes takes the feeling away before the patient notices, and a foot that cannot feel does not warn him about a stone, a hot water bottle or a tight shoe. Finding the loss of sensation today is how the ulcer that costs him a foot is prevented.",
+          aAr: "لأن تلف الأعصاب من السكري بيشيل الإحساس قبل ما المريض يلاحظ، والقدم اللي مش حاسة مش بتحذره من حجر ولا قربة مية سخنة ولا جزمة ضيقة. لقيان نقص الإحساس النهارده هو اللي بيمنع القرحة اللي تخسره قدمه."
+        },
+        {
+          q: "Why does the blood pressure and the urine albumin matter as much as the sugar?",
+          qAr: "ليه الضغط وألبومين البول مهمين زي السكر؟",
+          a: "Because the kidney damage of diabetes shows first as protein in the urine and is driven by the blood pressure, so treating the pressure protects the kidney even before the sugar is perfect. The two together are what decide whether he ends up on dialysis.",
+          aAr: "لأن تأذي الكلى من السكري بيظهر أول حاجة كبروتين في البول وبيحركه الضغط، فعلاج الضغط بيحمي الكلية حتى قبل ما السكر يبقى مثالي. الاتنين مع بعض هما اللي بيقرروا ينتهي على غسيل ولا لأ."
+        },
+        {
+          q: "Why does it matter how he takes the metformin?",
+          qAr: "ليه يهم إزاي بياخد الميتفورمين؟",
+          a: "Because taken on an empty stomach it causes the nausea and diarrhoea that make people stop it, and stopped is the same as not prescribed. Taken with or after food, most people tolerate it, and the kidney function needs checking so the dose stays safe.",
+          aAr: "لأنه على معدة فاضية بيعمل غثيان وإسهال بيخلوا الناس توقفه، ووقفه زي إنه ما اتكتبش. مع الأكل أو بعده معظم الناس بتحمله، ووظيفة الكلية محتاجة مراجعة عشان الجرعة تفضل آمنة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-036",
@@ -8061,7 +8490,155 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "راجع قواعد المرض وقدّم دعماً نفسياً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 22-year-old woman with type 1 diabetes is brought in by her mother. She has been vomiting since last night, has abdominal pain, and is breathing deeply and fast. She has had a flu-like illness for three days and has not been able to eat, so she stopped her insulin. Her breath smells of fruit.",
+      patientAr: "ست 22 سنة عندها سكري نوع أول جابتها أمها. بترجّع من امبارح، وعندها ألم بطن، وبتتنفس بعمق وسرعة. عندها دور برد من تلات أيام وما قدرتش تاكل، فوقفت أنسولينها. ريحة نفسها فاكهية.",
+      vitals: [
+        {
+          label: "Glucose",
+          labelAr: "السكر",
+          value: "28.4 mmol/L"
+        },
+        {
+          label: "Blood ketones",
+          labelAr: "الكيتونات في الدم",
+          value: "5.2 mmol/L"
+        },
+        {
+          label: "Arterial pH",
+          labelAr: "حموضة الدم",
+          value: "7.12"
+        },
+        {
+          label: "Bicarbonate",
+          labelAr: "البيكربونات",
+          value: "9 mmol/L"
+        },
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "5.4 mmol/L"
+        },
+        {
+          label: "Sodium",
+          labelAr: "الصوديوم",
+          value: "132 mmol/L"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "118/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "98/60 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "30/min, deep"
+        },
+        {
+          label: "GCS",
+          labelAr: "مقياس الوعي",
+          value: "15"
+        }
+      ],
+      reasoningEn: "This is diabetic ketoacidosis: high glucose, high ketones and an acid blood, and the deep fast breathing is her body trying to blow off the acid. The treatment order is the whole lesson - fluid first, because she is dry and her blood pressure is low, then insulin by infusion, then potassium as it falls, because the insulin drives potassium into the cells and the level that is high now will drop once treatment starts. She stopped her insulin because she could not eat, which is the most common and most preventable cause, and it is the thing to teach before she goes home. Her conscious level is watched closely because the treatment itself can cause swelling of the brain, especially in a young person, and a headache or a drop in consciousness during treatment is an emergency, not a side note.",
+      reasoningAr: "ده حماض كيتوني سكري: سكر عالي وكيتونات عالية ودم حمضي، والتنفس العميق السريع هو محاولة جسمها تطرد الحمض. ترتيب العلاج هو الدرس كله - سوائل الأول، لأنها ناشفة وضغطها واطي، وبعدها أنسولين بالتسريب، وبعدها بوتاسيوم لما ينزل، لأن الأنسولين بيدخل البوتاسيوم للخلايا والمستوى العالي دلوقتي هينزل أول ما العلاج يبدأ. هي وقفت أنسولينها لأنها مش قادرة تاكل، وده أشهر سبب وأكتره قابل للمنع، وهو الحاجة اللي تتعلّم قبل ما تروح. مستوى وعيها بيتراقب عن قرب لأن العلاج نفسه ممكن يعمل تورم في المخ، خصوصًا في شابة، وصداع أو نزول في الوعي أثناء العلاج طوارئ مش ملاحظة جانبية.",
+      steps: [
+        {
+          en: "Report the glucose, the ketones, the pH and the potassium to the doctor immediately with the numbers, and start the fluid the protocol orders.",
+          ar: "بلّغ الطبيب بالسكر والكيتونات والحموضة والبوتاسيوم فورًا بالأرقام، وابدأ السائل اللي البروتوكول بيطلبه."
+        },
+        {
+          en: "Give the fluids at the rate the protocol sets and record the blood pressure, the pulse and the urine output after each volume, because the first litre is what brings her pressure up.",
+          ar: "ادي السوائل بالمعدل اللي البروتوكول بيحدده وسجّل الضغط والنبض والبول بعد كل حجم، لأن أول لتر هو اللي بيرفع ضغطها."
+        },
+        {
+          en: "Start the insulin infusion as prescribed and never give a bolus under the skin instead of the infusion, because the protocol is written for the infusion and the response is measured hourly.",
+          ar: "ابدأ تسريب الأنسولين زي ما هو مكتوب وما تدّيش حقنة تحت الجلد بدل التسريب أبدًا، لأن البروتوكول مكتوب للتسريب والاستجابة بتتقاس كل ساعة."
+        },
+        {
+          en: "Check the glucose and the ketones hourly, and report them together, because the ketones are what decide when the insulin can stop and the glucose alone will fall before the acid clears.",
+          ar: "حلّل السكر والكيتونات كل ساعة، وبلّغ بيهم مع بعض، لأن الكيتونات هي اللي بتقرر امتى الأنسولين يقف والسكر لوحده هينزل قبل ما الحمض يروح."
+        },
+        {
+          en: "Check the potassium at the interval the protocol sets and report it with the last value, because insulin moves it into the cells and replacement is started when it falls to the level the protocol names.",
+          ar: "حلّل البوتاسيوم في الفاصل اللي البروتوكول بيحدده وبلّغ بيه مع آخر قيمة، لأن الأنسولين بيدخله للخلايا والبديل بيبدأ لما ينزل للمستوى اللي البروتوكول بيسميه."
+        },
+        {
+          en: "Monitor the conscious level, the pupils and the headache at the interval the protocol sets, and report any headache, drowsiness or slowing of the breathing at once.",
+          ar: "راقب مستوى الوعي والحدقات والصداع في الفاصل اللي البروتوكول بيحدده، وبلّغ فورًا عن أي صداع أو نعاس أو تباطؤ في التنفس."
+        },
+        {
+          en: "Find the trigger: ask about infection, missed insulin, a new medicine, alcohol, and pregnancy, and report what you find because the ketoacidosis comes back if the cause is still there.",
+          ar: "دوّر على السبب: اسأل عن عدوى، أو أنسولين فايت، أو دوا جديد، أو كحول، أو حمل، وبلّغ باللي لقيته لأن الحماض يرجع لو السبب لسه موجود."
+        },
+        {
+          en: "Before she leaves, teach the sick-day rules with a written plan: never stop the insulin, test ketones, drink fluids, and the numbers that mean come back.",
+          ar: "قبل ما تمشي، علّمها قواعد يوم المرض بخطة مكتوبة: ممنوع توقف الأنسولين، وتحلل كيتونات، وتشرب سوائل، والأرقام اللي معناها ترجع."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving a large under-the-skin insulin dose and leaving her for the next round.",
+          ar: "تدي جرعة أنسولين كبيرة تحت الجلد وتسيبها للجولة الجاية."
+        },
+        {
+          en: "Stopping the insulin infusion as soon as the glucose reaches the target while the ketones are still high.",
+          ar: "توقف تسريب الأنسولين أول ما السكر يوصل للهدف والكيتونات لسه عالية."
+        },
+        {
+          en: "Ignoring the potassium because it is high at the start.",
+          ar: "تتجاهل البوتاسيوم لأنه عالي في الأول."
+        },
+        {
+          en: "Giving bicarbonate because the pH is 7.12.",
+          ar: "تدي بيكربونات لأن الحموضة 7.12."
+        },
+        {
+          en: "Accepting her explanation that she stopped insulin because she could not eat and not correcting it.",
+          ar: "تقبل تفسيرها إنها وقفت الأنسولين لأنها مش قادرة تاكل وما تصححهوش."
+        }
+      ],
+      escalate: [
+        {
+          en: "A headache, drowsiness, a falling conscious level, or a slowing respiratory rate during treatment needs immediate medical review for cerebral oedema.",
+          ar: "صداع، أو نعاس، أو مستوى وعي بينزل، أو معدل تنفس بيبطأ أثناء العلاج، محتاج مراجعة طبية فورية لوذمة المخ."
+        },
+        {
+          en: "A potassium below the protocol's level, or an irregular pulse, needs immediate review and treatment.",
+          ar: "بوتاسيوم تحت مستوى البروتوكول، أو نبض غير منتظم، محتاج مراجعة وعلاج فورًا."
+        },
+        {
+          en: "A falling blood pressure with a rising pulse and a falling urine output means the fluids are not keeping up and needs urgent review.",
+          ar: "ضغط بينزل مع نبض بيزيد وبول بينزل معناه إن السوائل مش مكفية ومحتاج مراجعة عاجلة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why do the fluids come before the insulin?",
+          qAr: "ليه السوائل قبل الأنسولين؟",
+          a: "Because she is dry and her blood pressure is low, and insulin given into a circulation that is not circulating does not reach the tissues and can drop the pressure further. The fluid restores the circulation, and then the insulin can do its work.",
+          aAr: "لأنها ناشفة وضغطها واطي، والأنسولين في دورة دموية مش شغالة مش بيوصل للأنسجة وممكن ينزّل الضغط أكتر. السائل بيرجع الدورة، وبعدها الأنسولين يقدر يشتغل."
+        },
+        {
+          q: "Why watch the potassium when it is high now?",
+          qAr: "ليه نراقب البوتاسيوم وهو عالي دلوقتي؟",
+          a: "Because the total body potassium is low even when the blood level is high, and insulin moves it into the cells, so the blood level falls quickly once treatment starts. That fall is what causes the dangerous heart rhythms, which is why it is checked and replaced on a schedule.",
+          aAr: "لأن بوتاسيوم الجسم كله واطي حتى لو المستوى في الدم عالي، والأنسولين بيدخله للخلايا، فالمستوى في الدم بينزل بسرعة أول ما العلاج يبدأ. النزول ده هو اللي بيعمل اضطرابات القلب الخطيرة، وعشان كده بيتحلل ويتعوّض بجدول."
+        },
+        {
+          q: "Why does the insulin continue when the glucose is normal?",
+          qAr: "ليه الأنسولين بيكمل والسكر بقى طبيعي؟",
+          a: "Because the glucose falls before the ketones and the acid clear, and stopping the insulin at that point lets the ketoacidosis come back. The infusion continues with glucose added to the fluid, and it stops when the ketones and the acid are clear, as the protocol says.",
+          aAr: "لأن السكر بينزل قبل ما الكيتونات والحمض يروحوا، ووقف الأنسولين ساعتها بيخلي الحماض يرجع. التسريب بيكمل وجلوكوز مضاف للسائل، وبيقف لما الكيتونات والحمض يروحوا، زي ما البروتوكول بيقول."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-037",
