@@ -2962,7 +2962,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "راجع الحوادث وادعم الطاقم"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 35-year-old man on the inpatient unit is shouting in the corridor, has pushed a chair over and is saying nobody is going to tell him what to do. Two other patients are nearby. He has not been violent yet.",
+      patientAr: "راجل 35 سنة في القسم بيصرخ في الطرقة، وكبّ كرسي، وبيقول محدش هيقوله يعمل ايه. مريضين تانيين قريبين. لسه ما عملش عنف.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.0 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "116/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Behaviour",
+          labelAr: "السلوك",
+          value: "shouting, pacing, chair pushed over"
+        },
+        {
+          label: "Speech",
+          labelAr: "الكلام",
+          value: "loud, fast"
+        },
+        {
+          label: "Space",
+          labelAr: "المسافة",
+          value: "needs distance"
+        },
+        {
+          label: "Violence",
+          labelAr: "العنف",
+          value: "none yet"
+        }
+      ],
+      reasoningEn: "De-escalation works by lowering the arousal before it becomes violence, and the first things that do that are space, a calm voice, one person speaking and a way out for him that does not look like a defeat. Shouting back, crowding him, or standing between him and the door raises the arousal and makes violence more likely. The nurse keeps a distance the protocol names, keeps hands visible, speaks slowly and offers a real choice, and the other patients are moved away. The physical causes are considered because agitation can be pain, a full bladder, a fever or a drug effect. If de-escalation does not work the escalation pathway is followed as written, and everything is recorded with times, because the record is what shows what was tried before anything more restrictive was used.",
+      reasoningAr: "التهدئة بتشتغل بتنزيل الاستثارة قبل ما تبقى عنف، وأول حاجة بتعمل كده هي المسافة، والصوت الهادي، وشخص واحد بيتكلم، ومخرج له مش شكله هزيمة. الصراخ عليه، أو التحويط عليه، أو الوقوف بينه وبين الباب بيرفع الاستثارة وبيخلي العنف أقرب. الممرضة بتحافظ على مسافة البروتوكول، وبتخلي إيديها في النظر، وبتتكلم ببطء، وبتعرض اختيار حقيقي، والمرضى التانيين بيتنقلوا بعيد. الأسباب الجسدية بتتحسب لأن الهياج ممكن يكون ألم، أو مثانة مليانة، أو حرارة، أو تأثير دوا. لو التهدئة ما نفعتش مسار التصعيد بيتتبع زي ما هو مكتوب، وكل حاجة بتتسجل بالأوقات، لأن السجل هو اللي بيوري اللي اتجرب قبل أي حاجة أكتر تقييدًا.",
+      steps: [
+        {
+          en: "Call for the help the protocol names and record the time, without shouting and without crowding him.",
+          ar: "اطلب المساعدة اللي البروتوكول بيسميها وسجّل الوقت، بدون صراخ وبدون تحويط عليه."
+        },
+        {
+          en: "Keep the distance the protocol sets, keep your hands visible and stay near the exit, and record it.",
+          ar: "حافظ على المسافة اللي البروتوكول بيحددها، وخلّي إيديك في النظر، واقف قريب من المخرج، وسجّل ده."
+        },
+        {
+          en: "Move the other patients away and reduce the audience, and record what was done.",
+          ar: "انقل المرضى التانيين بعيد وقلل الجمهور، وسجّل اللي اتعمل."
+        },
+        {
+          en: "Speak one at a time, slowly and in short sentences, using his name, and record what you said.",
+          ar: "اتكلم واحد في المرة، ببطء وبجمل قصيرة، واستخدم اسمه، وسجّل اللي قلته."
+        },
+        {
+          en: "Offer a real choice that gives him a way out, such as a quieter room or a drink, and record what he accepted.",
+          ar: "اعرض اختيار حقيقي يديه مخرج، زي أوضة أهدى أو مشروب، وسجّل اللي قبله."
+        },
+        {
+          en: "Look for and record the physical causes: pain, a full bladder, a fever or a missed dose.",
+          ar: "دوّر وسجّل الأسباب الجسدية: ألم، أو مثانة مليانة، أو حرارة، أو جرعة مفوّتة."
+        },
+        {
+          en: "Follow the escalation pathway as written if de-escalation does not work, and record each step with its time and who was present.",
+          ar: "اتبع مسار التصعيد زي ما هو مكتوب لو التهدئة ما نفعتش، وسجّل كل خطوة بوقتها ومين كان موجود."
+        },
+        {
+          en: "Record the incident, the debrief and the plan afterwards, and record what he said about it when he was calm.",
+          ar: "سجّل الواقعة والمراجعة والخطة بعدها، وسجّل قال ايه عنها لما هدي."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Shouting back to show who is in charge.",
+          ar: "تصرخ عليه عشان توري مين المسؤول."
+        },
+        {
+          en: "Standing between him and the door.",
+          ar: "تقف بينه وبين الباب."
+        },
+        {
+          en: "Bringing several staff close around him at once.",
+          ar: "تجيب كذا واحد قريب منه مرة واحدة."
+        },
+        {
+          en: "Making a threat you cannot carry out.",
+          ar: "تهدد بتهديد مش قادر تنفذه."
+        },
+        {
+          en: "Not looking for pain or a full bladder.",
+          ar: "ما تدورش على ألم أو مثانة مليانة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A weapon, a raised fist, or a threat to a named person needs the emergency response the protocol names at once, and the other patients are moved.",
+          ar: "سلاح، أو إيد مرفوعة، أو تهديد لشخص معين، محتاج استجابة الطوارئ اللي البروتوكول بيسميها فورًا، والمرضى التانيين بيتنقلوا."
+        },
+        {
+          en: "A temperature above the protocol's limit, a head injury or a change in consciousness needs medical review before it is treated as behaviour.",
+          ar: "حرارة فوق حد البروتوكول، أو إصابة راس، أو تغير في الوعي، محتاج مراجعة طبية قبل ما يتعامل كسلوك."
+        },
+        {
+          en: "Agitation that continues after the physical causes are treated needs the doctor the same shift.",
+          ar: "هياج مستمر بعد علاج الأسباب الجسدية محتاج الطبيب نفس الوردية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why don't you just restrain him?",
+          qAr: "ليه مش بتكبسوه وخلاص؟",
+          a: "Because restraint is the last step, not the first, and it carries its own risks. Space, a calm voice and a real choice work more often, and everything tried before it is recorded.",
+          aAr: "لأن الكبس آخر خطوة مش الأولى، وليه مخاطره. المسافة والصوت الهادي والاختيار الحقيقي بينفعوا أكتر، وكل اللي بيتجرب قبله بيتسجل."
+        },
+        {
+          q: "Aren't you scared?",
+          qAr: "إنتوا مش خايفين؟",
+          a: "We are careful rather than scared. The distance, the exit and the second person are what keep everyone safe, him included.",
+          aAr: "إحنا حريصين مش خايفين. المسافة والمخرج والشخص التاني هما اللي بيخلوا الكل آمن، وهو كمان."
+        },
+        {
+          q: "What set him off?",
+          qAr: "ايه اللي هيّجه؟",
+          a: "That is being looked at now: something he was told, something that happened with another patient, or something physical like pain. It is recorded and it changes the plan.",
+          aAr: "ده بيتفحص دلوقتي: حاجة اتقالت له، أو حصلت مع مريض تاني، أو حاجة جسدية زي الألم. بيتسجل وبيغير الخطة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-014",
@@ -3062,7 +3200,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "الانتكاس بعد الامتناع يحمل خطر جرعة زائدة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 24-year-old man is admitted after three days of heavy opioid use. He is sweating, has a runny nose, goosebumps and stomach cramps, and says his skin feels like it is crawling. He wants to leave.",
+      patientAr: "شاب 24 سنة متحجز بعد 3 أيام استخدام أفيونات كثيف. عرقان، وعنده رشح، وقشعريرة، ومغص، وبيقول جلده كأنه بيمشي. عايز يمشي.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.4 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "98/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Pupils",
+          labelAr: "حدقة العين",
+          value: "dilated"
+        },
+        {
+          label: "Sweating",
+          labelAr: "العرق",
+          value: "profuse"
+        },
+        {
+          label: "Cramps",
+          labelAr: "المغص",
+          value: "present"
+        },
+        {
+          label: "Time since last use",
+          labelAr: "آخر استخدام",
+          value: "about 12 hours"
+        }
+      ],
+      reasoningEn: "Sweating, a runny nose, goosebumps, cramps and dilated pupils about twelve hours after the last dose is the withdrawal picture, and opioid withdrawal is very unpleasant but rarely dangerous, which is what he needs to hear because the fear of it is what makes him want to leave. The care is the assessment of how severe it is on the scale the protocol uses, the symptomatic medicines the doctor orders, the fluids and the observation, and the recording of every score so the change is visible. His wish to leave is a risk in itself, because leaving means going back to using, so it is recorded and reported rather than argued. The referral for the treatment after withdrawal is made during this admission, because the days after the withdrawal are when the risk of going back is highest.",
+      reasoningAr: "العرق والرشح والقشعريرة والمغص وحدقة العين الموسعة بعد حوالي 12 ساعة من آخر جرعة هي صورة الانسحاب، وانسحاب الأفيونات مزعج جدًا لكنه نادرًا خطير، وده اللي محتاج يسمعه لأن الخوف منه هو اللي بيخليه عايز يمشي. الرعاية هي تقييم شدته على المقياس اللي البروتوكول بيستخدمه، والأدوية للأعراض اللي الطبيب بيطلبها، والسوائل والمراقبة، وتسجيل كل درجة عشان التغير يبان. رغبته في الخروج خطر في حد ذاتها، لأن الخروج معناه رجوع للاستخدام، فبتتسجل وبتتبلغ مش بتتناقش. التحويل للعلاج بعد الانسحاب بيتعمل في الحجز ده، لأن الأيام اللي بعد الانسحاب هي أعلى وقت لخطر الرجوع.",
+      steps: [
+        {
+          en: "Assess and record the withdrawal on the scale the protocol uses, and record the score and the time.",
+          ar: "قيّم وسجّل الانسحاب على المقياس اللي البروتوكول بيستخدمه، وسجّل الدرجة والوقت."
+        },
+        {
+          en: "Record the observations, the pupils and the hydration, and report them to the doctor.",
+          ar: "سجّل العلامات والحدقة والترطيب، وبلّغهم للطبيب."
+        },
+        {
+          en: "Give the medicines the doctor orders for the symptoms and record the dose, the time and the response.",
+          ar: "ادي الأدوية اللي الطبيب بيطلبها للأعراض وسجّل الجرعة والوقت والاستجابة."
+        },
+        {
+          en: "Cover the fluids and the food he will take, and record the intake and the output.",
+          ar: "غطِّ السوائل والأكل اللي هياخده، وسجّل المدخل والمخرج."
+        },
+        {
+          en: "Record what he says about wanting to leave, in his words, and report it the same shift rather than arguing with him.",
+          ar: "سجّل اللي بيقوله عن رغبته في الخروج، بكلامه، وبلّغه نفس الوردية بدل ما تجادله."
+        },
+        {
+          en: "Do not moralise and do not discuss his use in front of other patients, and record what was done instead.",
+          ar: "ما تعظوش وما تناقشش استخدامه قدام مرضى تانيين، وسجّل اللي اتعمل بدله."
+        },
+        {
+          en: "Record the referral for the treatment after withdrawal, with the date and how he gets it.",
+          ar: "سجّل التحويل للعلاج بعد الانسحاب، بالتاريخ وطريقة الوصول."
+        },
+        {
+          en: "Repeat and record the score at the interval the protocol sets, and record the trend.",
+          ar: "أعد وسجّل الدرجة في الفاصل اللي البروتوكول بيحدده، وسجّل الاتجاه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling him withdrawal can kill him when it is opioid withdrawal.",
+          ar: "تقول له الانسحاب ممكن يقتله وهو انسحاب أفيونات."
+        },
+        {
+          en: "Telling him he brought it on himself.",
+          ar: "تقول له هو اللي جابه لنفسه."
+        },
+        {
+          en: "Letting him leave without the referral being recorded.",
+          ar: "تسيبه يمشي بدون تسجيل التحويل."
+        },
+        {
+          en: "Giving medicines without scoring the withdrawal.",
+          ar: "تدي أدوية بدون تقييم الانسحاب."
+        },
+        {
+          en: "Not recording the fluid intake.",
+          ar: "ما تسجّلش السوائل."
+        }
+      ],
+      escalate: [
+        {
+          en: "A temperature above the protocol's limit, a falling consciousness or severe dehydration needs urgent medical review.",
+          ar: "حرارة فوق حد البروتوكول، أو وعي بينزل، أو جفاف شديد، محتاج مراجعة طبية عاجلة."
+        },
+        {
+          en: "Any statement of intent to harm himself, or a plan to leave and use, needs immediate senior review.",
+          ar: "أي تصريح بنية إيذاء نفسه، أو خطة يمشي ويستخدم، محتاج مراجعة senior فورية."
+        },
+        {
+          en: "A slow breathing rate or small pupils, which is the opposite picture, needs the emergency response at once.",
+          ar: "معدل تنفس بطيء أو حدقة صغيرة، وهي الصورة المعاكسة، محتاج استجابة الطوارئ فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Can this kill me?",
+          qAr: "ده ممكن يقتلني؟",
+          a: "Opioid withdrawal is very uncomfortable but it is not usually dangerous, and that is why the treatment is about the symptoms. The dangerous part is going back to using the same amount afterwards, because the tolerance is lower.",
+          aAr: "انسحاب الأفيونات مزعج جدًا لكنه عادة مش خطير، وعشان كده العلاج للأعراض. الجزء الخطير هو الرجوع لنفس الكمية بعد كده، لأن التحمل بقى أقل."
+        },
+        {
+          q: "Why can't I just leave?",
+          qAr: "ليه مش ينفع أمشي؟",
+          a: "You can be discharged, but leaving now means going back to using with a lower tolerance, which is how people die. The referral is being arranged while you are here, and that is the part that changes what happens next.",
+          aAr: "ينفع تخرج، لكن الخروج دلوقتي معناه رجوع للاستخدام بتحمل أقل، وده اللي بيموت الناس. التحويل بيترتب وإنت هنا، وده الجزء اللي بيغير اللي بيحصل بعد كده."
+        },
+        {
+          q: "Will you tell my family?",
+          qAr: "هتقول لأهلي؟",
+          a: "Only what you agree to, unless there is a risk to your safety. What is in your notes is between you and the team.",
+          aAr: "بس اللي توافق عليه، إلا لو فيه خطر على أمانك. اللي في ملاحظاتك بينك وبين الفريق."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-015",
@@ -3162,7 +3438,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "أكد المتابعة قبل الخروج"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 48-year-old man who drinks daily is admitted for a chest infection. He had his last drink about eighteen hours ago. He is now sweating, shaking, has a pulse of 118 and says he can see insects on the wall.",
+      patientAr: "راجل 48 سنة بيشرب يوميًا متحجز بالتهاب صدر. آخر مرة شرب كانت من حوالي 18 ساعة. دلوقتي عرقان وبيرتجف ونبضه 118 وبيقول شايف حشرات على الحيطة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.8 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "118/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "22/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "ضغط الدم",
+          value: "148/92 mmHg"
+        },
+        {
+          label: "Tremor",
+          labelAr: "الرجفة",
+          value: "both hands, coarse"
+        },
+        {
+          label: "Perception",
+          labelAr: "الإدراك الحسي",
+          value: "sees insects"
+        },
+        {
+          label: "Time since last drink",
+          labelAr: "آخر شرب",
+          value: "about 18 hours"
+        }
+      ],
+      reasoningEn: "Sweating, a coarse tremor, a fast pulse and seeing things that are not there about eighteen hours after the last drink is alcohol withdrawal moving towards delirium tremens, and this is the withdrawal that can kill. It is treated as a medical emergency with the observation at the protocol's interval, the medicines the protocol names at the doses it sets, the fluids, the thiamine and the quiet, and the score is recorded each time because the trend is what decides the next dose. He is not left alone, the room is kept quiet and lit, and he is reoriented each time he is checked. The infection is treated at the same time, because a fever and an infection make the withdrawal worse, and everything is timed and recorded.",
+      reasoningAr: "العرق والرجفة الخشنة والنبض السريع ورؤية حاجات مش موجودة بعد حوالي 18 ساعة من آخر شرب هو انسحاب كحول بيتجه لهذيان ارتجاجي، وده الانسحاب اللي ممكن يقتل. بيتعالج كطارئ طبي بالمراقبة في فاصل البروتوكول، والأدوية اللي البروتوكول بيسميها بالجرعات اللي بيحددها، والسوائل، والثيامين، والهدوء، والدرجة بتتسجل كل مرة لأن الاتجاه هو اللي بيقرر الجرعة الجاية. ما بيتسابش لوحده، والأوضة هادية ومنورة، وبيتوجّه لكل حاجة حواليه كل مرة يتفحص. العدوى بتتعالج في نفس الوقت، لأن الحرارة والعدوى بيوحّشوا الانسحاب، وكل حاجة بتتوقّت وبتتسجل.",
+      steps: [
+        {
+          en: "Report the picture to the doctor at once as withdrawal with confusion, and record who was told and when.",
+          ar: "بلّغ الطبيب بالصورة فورًا كانسحاب مع تشوش، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Score and record the withdrawal on the scale the protocol uses, and repeat it at the interval it sets.",
+          ar: "قيّم وسجّل الانسحاب على المقياس اللي البروتوكول بيستخدمه، وأعده في الفاصل اللي بيحدده."
+        },
+        {
+          en: "Record the observations, the temperature and the glucose, and report anything outside the protocol's range at once.",
+          ar: "سجّل العلامات والحرارة والسكر، وبلّغ فورًا عن أي حاجة برة مدى البروتوكول."
+        },
+        {
+          en: "Give the medicines the protocol names at the doses it sets and record the dose, the time and the response.",
+          ar: "ادي الأدوية اللي البروتوكول بيسميها بالجرعات اللي بيحددها وسجّل الجرعة والوقت والاستجابة."
+        },
+        {
+          en: "Cover the fluids, the thiamine and the food as the protocol says, and record the intake.",
+          ar: "غطِّ السوائل والثيامين والأكل زي ما البروتوكول بيقول، وسجّل المدخول."
+        },
+        {
+          en: "Keep the room quiet and lit, reorient him each check and record what was done.",
+          ar: "خلّي الأوضة هادية ومنورة، ووجّهه كل فحص وسجّل اللي اتعمل."
+        },
+        {
+          en: "Do not leave him alone and do not argue with what he sees, and record it.",
+          ar: "ما تسيبهوش لوحده وما تجادلوش في اللي بيشوفه، وسجّله."
+        },
+        {
+          en: "Record the plan, the handover and the referral for the alcohol treatment, and record what he agreed to.",
+          ar: "سجّل الخطة والتسليم والتحويل لعلاج الكحول، وسجّل اللي وافق عليه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Assuming the confusion is the infection only.",
+          ar: "تفترض إن التشوش هو العدوى بس."
+        },
+        {
+          en: "Giving the medicines only when he is agitated.",
+          ar: "تدي الأدوية بس لما يهيّج."
+        },
+        {
+          en: "Leaving him in a dark room to sleep it off.",
+          ar: "تسيبه في أوضة ضلمة ينام ويعدي."
+        },
+        {
+          en: "Not giving the thiamine.",
+          ar: "ما تديش الثيامين."
+        },
+        {
+          en: "Arguing with him about the insects.",
+          ar: "تجادله في الحشرات."
+        }
+      ],
+      escalate: [
+        {
+          en: "A seizure, a falling consciousness or a temperature above the protocol's limit needs the emergency response at once.",
+          ar: "تشنج، أو وعي بينزل، أو حرارة فوق حد البروتوكول، محتاج استجابة الطوارئ فورًا."
+        },
+        {
+          en: "A pulse or blood pressure outside the protocol's range, or a score that keeps rising, needs immediate senior review.",
+          ar: "نبض أو ضغط برة مدى البروتوكول، أو درجة بتفضل تطلع، محتاج مراجعة senior فورية."
+        },
+        {
+          en: "Refusing fluids, or vomiting that stops him taking the medicines, needs the doctor the same shift.",
+          ar: "رفض السوائل، أو ترجيع بيمنعه ياخد الأدوية، محتاج الطبيب نفس الوردية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is this dangerous?",
+          qAr: "ده خطر؟",
+          a: "Yes. This kind of withdrawal can cause seizures and confusion, which is why it is treated in hospital with regular checks and medicine on a schedule rather than only when you feel bad.",
+          aAr: "أيوه. الانسحاب بالشكل ده ممكن يعمل تشنجات وتشوش، وعشان كده بيتعالج في المستشفى بفحص منتظم ودوا بمواعيد مش لما تحس وحش بس."
+        },
+        {
+          q: "Can I have a drink to stop it?",
+          qAr: "ينفع أشرب حاجة توقفه؟",
+          a: "No. The medicine replaces what the alcohol was doing in a controlled way, without the alcohol. That is what makes it safe.",
+          aAr: "لأ. الدوا بيعوض اللي الكحول كان بيعمله بطريقة متحكم فيها، بدون كحول. ده اللي بيخليه آمن."
+        },
+        {
+          q: "Why are the lights on?",
+          qAr: "الأنوار منورة ليه؟",
+          a: "A quiet, lit room makes it easier to know where you are, and being reoriented each time helps the confusion settle. It is part of the treatment.",
+          aAr: "أوضة هادية ومنورة بتخلي معرفتك إنت فين أسهل، والتوجيه كل مرة بيساعد التشوش يهدى. ده جزء من العلاج."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-016",
@@ -3262,7 +3676,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "العلاج الأسري للمراهقين"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 16-year-old girl is admitted from the clinic with a body mass index well below the healthy range, a heart rate of 48 and feeling cold all the time. She says she is not hungry and eats only at night. She has been losing weight for eight months and her periods have stopped.",
+      patientAr: "بنت 16 سنة متحجزة من العيادة بمؤشر كتلة جسم أقل بكتير من المدى الصحي، ونبض 48، وبتقول إنها دايمًا بردانة. بتقول مش جعانة وبتاكل بالليل بس. وزنها بينزل من 8 شهور ودورتها وقفت.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "35.8 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "48/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "16/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "ضغط الدم",
+          value: "88/56 mmHg"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "38 kg, BMI well below the healthy range"
+        },
+        {
+          label: "Menstruation",
+          labelAr: "الدورة",
+          value: "stopped"
+        },
+        {
+          label: "Eating",
+          labelAr: "الأكل",
+          value: "only at night, says not hungry"
+        }
+      ],
+      reasoningEn: "A very low body mass index with a slow pulse, a low temperature and a low blood pressure is a medical emergency before it is a psychological one, because the heart is what stops. The care is the observation at the protocol's level, the lying and standing blood pressure and pulse the protocol orders, the warmth, the fluids and the refeeding plan the team sets, and the recording of everything she eats and drinks without a comment. The weighing is done the way the protocol says, without her seeing the number where the protocol says so, because the number can drive the illness. The conversations are about how she feels rather than about the food, and the referral is to the team the protocol names, because this is not treated by persuasion.",
+      reasoningAr: "مؤشر كتلة جسم منخفض جدًا مع نبض بطيء وحرارة منخفضة وضغط منخفض هو طارئ طبي قبل ما يكون نفسي، لأن القلب هو اللي بيقف. الرعاية هي المراقبة بمستوى البروتوكول، وضغط ونبض راقد وواقف زي ما البروتوكول بيطلب، والدفء، والسوائل، وخطة إعادة التغذية اللي الفريق بيحددها، وتسجيل كل اللي بتاكله وتشربه بدون تعليق. الوزن بيتقاس بالطريقة اللي البروتوكول بيقولها، وبدون ما تشوف الرقم حيث البروتوكول بيقول كده، لأن الرقم ممكن يحرّض المرض. الكلام عن إحساسها مش عن الأكل، والتحويل للفريق اللي البروتوكول بيسميه، لأن ده مش بيتعالج بالإقناع.",
+      steps: [
+        {
+          en: "Report the pulse, the temperature and the blood pressure to the doctor at once, and record who was told and when.",
+          ar: "بلّغ الطبيب بالنبض والحرارة والضغط فورًا، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Record the observations and the lying and standing pulse and blood pressure at the interval the protocol sets.",
+          ar: "سجّل العلامات والنبض والضغط راقد وواقف في الفاصل اللي البروتوكول بيحدده."
+        },
+        {
+          en: "Weigh her the way the protocol says and record the weight, and record whether she was shown the number.",
+          ar: "زّنها بالطريقة اللي البروتوكول بيقولها وسجّل الوزن، وسجّل إذا كان الرقم اتورّى لها."
+        },
+        {
+          en: "Record what she eats and drinks, and the time, without comment or persuasion.",
+          ar: "سجّل اللي بتاكله وتشربه، والوقت، بدون تعليق ولا إقناع."
+        },
+        {
+          en: "Follow the refeeding plan the team sets exactly, and report any change in her condition during it at once.",
+          ar: "اتبع خطة إعادة التغذية اللي الفريق بيحددها بالظبط، وبلّغ فورًا عن أي تغير في حالتها أثناءها."
+        },
+        {
+          en: "Keep her warm and record the measures taken for the low temperature.",
+          ar: "دفّيها وسجّل الإجراءات اللي اتعملت للحرارة المنخفضة."
+        },
+        {
+          en: "Talk about how she feels and what her day is like rather than about the food, and record what she says.",
+          ar: "اتكلم عن إحساسها ويومها مش عن الأكل، وسجّل اللي بتقوله."
+        },
+        {
+          en: "Record the referral to the team the protocol names and the plan, and record what was explained to her and her family.",
+          ar: "سجّل التحويل للفريق اللي البروتوكول بيسميه والخطة، وسجّل اللي اتشرح لها ولأهلها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her she must eat because she is starving herself.",
+          ar: "تقولها لازم تاكل لأنها بتموّت نفسها."
+        },
+        {
+          en: "Weighing her in front of the other patients.",
+          ar: "توزنها قدام المرضى."
+        },
+        {
+          en: "Letting her see the number if the protocol says not to.",
+          ar: "تخليها تشوف الرقم لو البروتوكول بيقول لأ."
+        },
+        {
+          en: "Giving a large meal to catch up on the weight.",
+          ar: "تدي وجبة كبيرة عشان تلحق الوزن."
+        },
+        {
+          en: "Discussing the food at every contact.",
+          ar: "تناقش الأكل في كل تواصل."
+        }
+      ],
+      escalate: [
+        {
+          en: "A pulse below the protocol's limit, a falling blood pressure or a temperature below the protocol's range needs immediate senior medical review.",
+          ar: "نبض تحت حد البروتوكول، أو ضغط بينزل، أو حرارة تحت مدى البروتوكول، محتاج مراجعة طبية senior فورية."
+        },
+        {
+          en: "Fainting, chest pain, a seizure or a very slow pulse needs the emergency response at once.",
+          ar: "إغماء، أو ألم صدر، أو تشنج، أو نبض بطيء جدًا، محتاج استجابة الطوارئ فورًا."
+        },
+        {
+          en: "Vomiting after meals, or finding that she is purging or using laxatives, needs the team told the same shift.",
+          ar: "ترجيع بعد الأكل، أو اكتشاف إنها بتستفرغ أو بتستخدم ملينات، لازم الفريق يتقاله نفس الوردية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why won't you just tell her to eat?",
+          qAr: "ليه مش تقولولها تاكل وخلاص؟",
+          a: "Because this illness is not fixed by being told to eat, and the body is already at the point where the heart is affected. The plan is medical and psychological together, and it starts with keeping her safe.",
+          aAr: "لأن المرض ده مش بيتصلح بأمر إنها تاكل، والجسم خلاص وصل لنقطة القلب اتأثر فيها. الخطة طبية ونفسية مع بعض، وبتدأ بالحفاظ على أمانها."
+        },
+        {
+          q: "Why is she always cold?",
+          qAr: "ليه دايمًا بردانة؟",
+          a: "A very low weight and a slow pulse mean the body is slowing everything down to save energy, and that is why she feels cold. Warmth is part of the care, and the cause is what is being treated.",
+          aAr: "الوزن المنخفض جدًا والنبض البطيء معناهم إن الجسم بيبطّأ كل حاجة عشان يوفر طاقة، وعشان كده بتحس بالبرد. الدفء جزء من الرعاية، والسبب هو اللي بيتعالج."
+        },
+        {
+          q: "Will she hate me for this?",
+          qAr: "هتكرهني على ده؟",
+          a: "She may be angry now, and that is expected. What she needs is someone who stays steady about the plan rather than someone who gives in to keep the peace. The team will work with you both.",
+          aAr: "ممكن تكون زعلانة دلوقتي، وده متوقع. اللي محتاجاه حد ثابت على الخطة مش حد بيستسلم عشان الهدوء. الفريق هيتعامل معاكوا الاتنين."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-017",
