@@ -5,6 +5,123 @@ export default [
     tAr: 'ترتيب سرير مشغول',
     sub: ['Changing linen under a patient without harm', 'تغيير الملاءات تحت المريض دون ضرر'],
     std: ['NCLEX-RN', 'ICN', 'WHO'],
+    cs: {
+      "pat": [
+        "Mr Hassan Kamel, 84, bedbound after a stroke and incontinent of urine. His sheet is damp under him and the bed needs changing while he stays in it.",
+        "السيد حسن كامل، 84 سنة، ملازم للسرير بعد جلطة دماغية ويعاني سلس البول. ملاءته مبللة تحته ويجب تغيير السرير وهو فيه."
+      ],
+      "vit": [
+        [
+          "Temperature",
+          "الحرارة",
+          "37.6 °C"
+        ],
+        [
+          "Heart rate",
+          "النبض",
+          "90 /min"
+        ],
+        [
+          "Blood pressure",
+          "ضغط الدم",
+          "124/70 mmHg"
+        ],
+        [
+          "Respiratory rate",
+          "معدل التنفس",
+          "20 /min"
+        ],
+        [
+          "Oxygen saturation",
+          "تشبع الأكسجين",
+          "95% on room air"
+        ],
+        [
+          "Weight",
+          "الوزن",
+          "58 kg"
+        ],
+        [
+          "Pain on movement",
+          "الألم عند الحركة",
+          "2/10"
+        ]
+      ],
+      "why": [
+        "Damp linen is not a comfort problem. Wet skin softens, breaks down and grows organisms, and this man cannot move off the wet area himself, so every hour he lies in it raises his risk of both pressure damage and infection. An occupied bed change is also the moment a dependent patient can be left unsupported or slid across the bed, so it is done as a planned two-person job with everything gathered first, not as a quick tidy-up.",
+        "الملاءات المبللة ليست مشكلة راحة. الجلد المبلل يلين ويتسلخ وتنمو عليه الجراثيم، وهذا الرجل لا يستطيع الابتعاد عن المنطقة المبللة بنفسه، فكل ساعة يضطجع فيها ترفع خطر ضرر الضغط والعدوى معاً. وتغيير السرير المشغول هو أيضاً اللحظة التي قد يُترك فيها مريض معتمد بلا سند أو يُسحب على السرير، فيُنفذ كعمل مخطط بشخصين وبكل شيء مجموع مسبقاً لا كترتيب سريع."
+      ],
+      "steps": [
+        [
+          "Gather everything before you start, in the order you will use it: clean linen, a laundry bag, gloves, and a wash if the skin needs cleaning. Two carers for a dependent patient.",
+          "اجمع كل شيء قبل البدء بترتيب استخدامه: ملاءات نظيفة وكيس غسيل وقفازات وماء إن احتاج الجلد تنظيفاً. وشخصان لمريض معتمد."
+        ],
+        [
+          "Explain what you are doing, close the curtain, raise the bed to hip height and lock the wheels, keeping the side rail up on the side away from you.",
+          "اشرح ما تفعله وأغلق الستارة وارفع السرير إلى ارتفاع الورك وثبّت العجلات، مع إبقاء الحاجز مرفوعاً في الجهة البعيدة عنك."
+        ],
+        [
+          "Roll him towards the far side as one movement with your colleague, keeping him covered, and check the skin under him while he is on his side.",
+          "قلّبه مع زميلك بحركة واحدة نحو الجانب البعيد وهو مغطى، وافحص جلده تحته وهو على جانبه."
+        ],
+        [
+          "Loosen the dirty linen and tuck it under him against his back, then clean and dry the near side of the mattress and apply the clean bottom sheet, pulling it snug.",
+          "افكك الملاءة الوسخة وأدخلها تحته عند ظهره، ثم نظف وجفف الجانب القريب من المرتبة وضع الملاءة السفلية النظيفة واشدّها."
+        ],
+        [
+          "Roll him back over onto the clean sheet, then go to the other side, fold the dirty linen away from him into the bag without shaking it, and finish the clean side.",
+          "أعده على الملاءة النظيفة، ثم انتقل إلى الجانب الآخر واطوِ الملاءة الوسخة بعيداً عنه إلى الكيس دون نفضها وأكمل الجانب النظيف."
+        ],
+        [
+          "Replace the pillow, settle him comfortably, put the call bell in reach, take the bag straight to the dirty utility room and record the change and the skin findings.",
+          "أعد الوسادة ورتبه مرتاحاً وضع جرس النداء في متناوله وخُذ الكيس مباشرة إلى غرفة الأدوات الوسخة وسجّل التغيير ونتائج الجلد."
+        ]
+      ],
+      "err": [
+        [
+          "Shaking the dirty linen, which throws organisms into the air onto the patient and the next bed.",
+          "نفض الملاءة الوسخة، وهذا يرفع الجراثيم في الهواء إلى المريض والسرير المجاور."
+        ],
+        [
+          "Putting dirty linen on the floor or on a chair, and then reusing anything that touched them.",
+          "وضع الملاءات الوسخة على الأرض أو على كرسي، ثم إعادة استخدام أي شيء لمسها."
+        ],
+        [
+          "Rolling a dependent patient and letting go to reach for linen, so he ends up unsupported on the edge of the bed.",
+          "تقليب مريض معتمد وتركه للوصول إلى الملاءات، فينتهي بلا سند على حافة السرير."
+        ]
+      ],
+      "esc": [
+        [
+          "Redness that does not blanch, a break in the skin or a new rash found while you change the bed: report it and start the skin plan the same shift.",
+          "احمرار لا يزول بالضغط أو تمزق في الجلد أو طفح جديد أثناء تغيير السرير: أبلغ وابدأ خطة الجلد في الوردية نفسها."
+        ],
+        [
+          "New fever, cloudy or offensive urine, or a change in bowel pattern: possible infection, and it needs the doctor.",
+          "حرارة جديدة أو بول عكر أو كريه الرائحة أو تغير في نمط التبرز: عدوى محتملة وتحتاج الطبيب."
+        ]
+      ],
+      "ask": [
+        [
+          "Why is damp linen a clinical problem rather than a comfort issue?",
+          "لماذا الملاءات المبللة مشكلة سريرية لا مسألة راحة؟",
+          "Wet skin softens and breaks down and supports organisms, and a dependent patient cannot move off it, so pressure damage and infection risk both rise.",
+          "الجلد المبلل يلين ويتسلخ ويحتضن الجراثيم، والمريض المعتمد لا يستطيع الابتعاد عنه، فيرتفع خطر ضرر الضغط والعدوى معاً."
+        ],
+        [
+          "What must be ready before you start changing an occupied bed?",
+          "ما الذي يجب أن يكون جاهزاً قبل بدء تغيير سرير مشغول؟",
+          "Clean linen, a laundry bag, gloves and a wash, gathered in order of use, and a second carer if the patient cannot help.",
+          "ملاءات نظيفة وكيس غسيل وقفازات وماء، مجموعة بترتيب الاستخدام، وشخص ثانٍ إن كان المريض لا يساعد."
+        ],
+        [
+          "Where does the dirty linen go, and what do you never do with it?",
+          "إلى أين تذهب الملاءات الوسخة وما الذي لا تفعله بها أبداً؟",
+          "Straight into the bag and then to the dirty utility room. You never shake it and never put it on the floor.",
+          "مباشرة إلى الكيس ثم إلى غرفة الأدوات الوسخة. ولا تنفضها أبداً ولا تضعها على الأرض."
+        ]
+      ]
+    },
     s: [
       [
         'When an occupied bed must be changed',
@@ -59,6 +176,123 @@ export default [
     tAr: 'العناية بالشعر والأظافر والقدمين',
     sub: ['Small care that reveals large problems', 'عناية صغيرة تكشف مشكلات كبيرة'],
     std: ['NCLEX-RN', 'ICN', 'WHO'],
+    cs: {
+      "pat": [
+        "Mrs Zeinab Fahmy, 70, admitted twelve days ago with a chest infection. She has type 2 diabetes with reduced feeling in her feet, and her toenails have not been cut for months.",
+        "السيدة زينب فهمي، 70 سنة، أُدخلت قبل اثني عشر يوماً بعدوى صدرية. لديها سكري من النوع الثاني مع نقص الإحساس في قدميها، ولم تُقص أظافر قدميها منذ شهور."
+      ],
+      "vit": [
+        [
+          "Temperature",
+          "الحرارة",
+          "36.9 °C"
+        ],
+        [
+          "Heart rate",
+          "النبض",
+          "84 /min"
+        ],
+        [
+          "Blood pressure",
+          "ضغط الدم",
+          "136/78 mmHg"
+        ],
+        [
+          "Respiratory rate",
+          "معدل التنفس",
+          "18 /min"
+        ],
+        [
+          "Oxygen saturation",
+          "تشبع الأكسجين",
+          "97% on room air"
+        ],
+        [
+          "Blood glucose",
+          "سكر الدم",
+          "11.2 mmol/L"
+        ],
+        [
+          "Pain",
+          "الألم",
+          "0/10"
+        ]
+      ],
+      "why": [
+        "Diabetes with reduced sensation is the combination that turns a small foot injury into an ulcer and then an amputation. She cannot feel a tight shoe, a hot water bottle or a nick from clippers, and her glucose at 11.2 mmol/L slows healing. So the care here is inspection and protection, not cosmetic tidying: look at both feet every day, keep the skin intact, and hand nail cutting to someone trained and permitted to do it for a foot with neuropathy.",
+        "السكري مع نقص الإحساس هو المزيج الذي يحول إصابة صغيرة في القدم إلى قرحة ثم بتر. لا تشعر بحذاء ضيق ولا بزجاجة ماء ساخن ولا بجرح من المقص، وسكرها 11.2 يبطئ الشفاء. فالعناية هنا فحص وحماية لا ترتيب شكلي: انظر إلى القدمين كل يوم وأبقِ الجلد سليماً وسلّم قص الأظافر لمن هو مدرب ومسموح له بقص قدم فيها اعتلال عصبي."
+      ],
+      "steps": [
+        [
+          "Inspect both feet every day: skin between the toes, heels, soles, colour, temperature, swelling, and any break, corn or blister. Compare the two feet.",
+          "افحص القدمين يومياً: الجلد بين الأصابع والكعبين والأخمص واللون والحرارة والتورم وأي تمزق أو مسمار أو نفطة. وقارن القدمين."
+        ],
+        [
+          "Wash with lukewarm water, dry thoroughly especially between the toes, and moisturise dry skin but never between the toes, where trapped cream breeds infection.",
+          "اغسل بماء فاتر وجفف جيداً خاصة بين الأصابع ورطّب الجلد الجاف لكن ليس بين الأصابع أبداً، حيث يحتجز الكريم الرطوبة وينشئ العدوى."
+        ],
+        [
+          "Do not cut or pick at the nails of a foot with neuropathy or poor circulation. Ask for a podiatry referral, and until then file rough edges only.",
+          "لا تقص أو تنكش أظافر قدم فيها اعتلال عصبي أو دورة دموية ضعيفة. اطلب إحالة لعلاج القدم، وحتى ذلك الحين ابرد الحواف الخشنة فقط."
+        ],
+        [
+          "Check footwear before it goes on: nothing inside it, no tight seams, and a closed shoe with room at the toe rather than a loose slipper.",
+          "افحص الحذاء قبل لبسه: لا شيء داخله ولا حواف ضاغطة، وحذاء مغلق فيه متسع للأصابع لا خف منزلق."
+        ],
+        [
+          "For hair: brush or comb daily, wash as the patient prefers, and check the scalp for sores, dryness or infestation each time you do it.",
+          "للشعر: مشّطه يومياً واغسله كما تفضل المريضة وافحص فروة الرأس من التقرحات والجفاف والطفيليات في كل مرة."
+        ],
+        [
+          "Record what you found and what you did, including any new skin break and who you referred her to.",
+          "سجّل ما وجدته وما فعلته، بما في ذلك أي تمزق جلدي جديد ومن أحلت إليه."
+        ]
+      ],
+      "err": [
+        [
+          "Cutting down the corners of the nails, which invites an ingrown nail in a foot that cannot feel it.",
+          "قص زوايا الأظافر للأسفل، وهذا يدعو إلى ظفر ناشب في قدم لا تشعر به."
+        ],
+        [
+          "Soaking a diabetic foot for a long time or using corn plasters and chemical removers, which damage skin that is already at risk.",
+          "نقع قدم سكرية مدة طويلة أو استخدام لصقات مسمار ومزيلات كيميائية، وهذا يؤذي جلداً معرضاً للخطر أصلاً."
+        ],
+        [
+          "Sharing nail clippers between patients, which spreads organisms and is never acceptable.",
+          "تشارك مقص الأظافر بين المرضى، وهذا ينقل الجراثيم وغير مقبول إطلاقاً."
+        ]
+      ],
+      "esc": [
+        [
+          "Any break in the skin, ulcer, black or purple area, new redness, warmth or swelling of a foot: treat it as a diabetic foot at risk and get it reviewed urgently the same day.",
+          "أي تمزق جلدي أو قرحة أو منطقة سوداء أو بنفسجية أو احمرار أو سخونة أو تورم جديد في القدم: اعتبرها قدماً سكرية معرضة للخطر واطلب مراجعة عاجلة في اليوم نفسه."
+        ],
+        [
+          "Sudden loss of feeling, spreading redness tracking up the leg, fever or offensive discharge: possible spreading infection, call the doctor now.",
+          "فقدان إحساس مفاجئ أو احمرار منتشر يصعد في الساق أو حرارة أو إفرازات كريهة: عدوى منتشرة محتملة، استدعِ الطبيب الآن."
+        ]
+      ],
+      "ask": [
+        [
+          "Why should a nurse not cut the nails of a diabetic foot with neuropathy?",
+          "لماذا لا يقص الممرض أظافر قدم سكرية فيها اعتلال عصبي؟",
+          "Because the patient cannot feel a nick or an ingrown edge, and a small injury becomes an ulcer. A trained podiatrist cuts them.",
+          "لأن المريضة لا تشعر بجرح أو حافة ناشبة، فتصبح الإصابة الصغيرة قرحة. ومن يقصها مختص قدم مدرب."
+        ],
+        [
+          "Where must moisturiser not go, and why?",
+          "أين يجب ألا يصل المرطب ولماذا؟",
+          "Between the toes: trapped cream keeps the skin wet and breeds fungal infection.",
+          "بين الأصابع: الكريم المحتجز يبقي الجلد رطباً وينشئ عدوى فطرية."
+        ],
+        [
+          "What do you check in the shoe before the patient wears it?",
+          "ما الذي تفحصه في الحذاء قبل أن تلبسه المريضة؟",
+          "That nothing is inside it, that seams do not press, and that there is room at the toe.",
+          "أن لا شيء داخله، وأن الحواف لا تضغط، وأن هناك متسعاً عند الأصابع."
+        ]
+      ]
+    },
     s: [
       [
         'Hair care and the scalp',
@@ -113,6 +347,123 @@ export default [
     tAr: 'المساعدة على الأكل والبلع',
     sub: ['Feeding a patient safely, not just fully', 'إطعام المريض بأمان لا بشبع فقط'],
     std: ['NCLEX-RN', 'ICN', 'BAPEN'],
+    cs: {
+      "pat": [
+        "Mr Fathy Ragab, 77, three weeks after a stroke, with a mild swallowing problem. He is on soft food and thickened fluids and needs help to eat.",
+        "السيد فتحي رجب، 77 سنة، بعد ثلاثة أسابيع من جلطة دماغية، مع مشكلة بلع خفيفة. على طعام لين وسوائل مثخنة ويحتاج مساعدة في الأكل."
+      ],
+      "vit": [
+        [
+          "Temperature",
+          "الحرارة",
+          "37.1 °C"
+        ],
+        [
+          "Heart rate",
+          "النبض",
+          "88 /min"
+        ],
+        [
+          "Blood pressure",
+          "ضغط الدم",
+          "140/82 mmHg"
+        ],
+        [
+          "Respiratory rate",
+          "معدل التنفس",
+          "18 /min"
+        ],
+        [
+          "Oxygen saturation",
+          "تشبع الأكسجين",
+          "96% on room air"
+        ],
+        [
+          "Weight",
+          "الوزن",
+          "61 kg, down 3 kg in a month"
+        ],
+        [
+          "Malnutrition score (MUST)",
+          "درجة سوء التغذية",
+          "2 — medium risk"
+        ]
+      ],
+      "why": [
+        "The danger in this meal is not the food, it is the airway. A stroke can leave swallowing slow and uncoordinated, so thin fluids and large mouthfuls reach the airway before the swallow reflex protects it, and that is how aspiration pneumonia starts. He has also lost 3 kg in a month, so the meal has to succeed: the plan is the texture he was assessed for, eaten upright and awake, in small amounts, with someone watching for the signs that the swallow has failed.",
+        "الخطر في هذه الوجبة ليس الطعام بل مجرى الهواء. الجلطة قد تترك البلع بطيئاً وغير متناسق، فالسوائل الرقيقة واللقم الكبيرة تصل إلى مجرى الهواء قبل أن يحميه منعكس البلع، وهكذا يبدأ الالتهاب الرئوي بالشفط. وقد فقد 3 كغ في شهر، فالوجبة يجب أن تنجح: الخطة هي القوام الذي قُيّم عليه، وهو صاحٍ وجالس مستقيم، بكميات صغيرة، وأمام من يراقب علامات فشل البلع."
+      ],
+      "steps": [
+        [
+          "Check the swallowing plan before the tray arrives: which food texture and which fluid thickness he was assessed for, and whether he needs supervision only or help.",
+          "تحقق من خطة البلع قبل وصول الصينية: أي قوام طعام وأي كثافة سوائل قُيّم عليها، وهل يحتاج إشرافاً فقط أم مساعدة."
+        ],
+        [
+          "Make sure he is awake and alert, sit him upright at about 90 degrees, and do mouth care first so the mouth is clean and moist.",
+          "تأكد أنه صاحٍ ومنتبه وأجلسه مستقيماً نحو 90 درجة ونظف فمه أولاً ليكون نظيفاً ورطباً."
+        ],
+        [
+          "Feed from a teaspoon, one small mouthful at a time, and wait until the mouth is empty before the next spoon goes in.",
+          "أطعمه بملعقة شاي، لقمة صغيرة واحدة في المرة، وانتظر حتى يفرغ فمه قبل الملعقة التالية."
+        ],
+        [
+          "Keep his chin slightly tucked, do not let him talk while chewing, and do not rush him: a meal should take about 30 minutes, and longer than that exhausts him.",
+          "أبقِ ذقنه منخفضاً قليلاً ولا تدعه يتكلم أثناء المضغ ولا تستعجله: الوجبة نحو 30 دقيقة، وما يطول عن ذلك ينهكه."
+        ],
+        [
+          "Watch for the signs the swallow has failed: coughing, a wet or gurgly voice, food staying in the cheek, or a drop in saturation. Stop at the first sign and let him rest.",
+          "راقب علامات فشل البلع: الكحة أو صوت مبلل أو قرقرة أو بقاء الطعام في الخد أو هبوط التشبع. توقف عند أول علامة ودعه يستريح."
+        ],
+        [
+          "Keep him upright for about 30 minutes after the meal, record how much he ate and drank, and rescreen his nutrition risk weekly.",
+          "أبقِه جالساً مستقيماً نحو 30 دقيقة بعد الوجبة وسجّل ما أكله وشربه وأعد تقييم خطر التغذية أسبوعياً."
+        ]
+      ],
+      "err": [
+        [
+          "Feeding him thin fluids because they are easier to give, when thickened fluids were prescribed for him.",
+          "إعطاؤه سوائل رقيقة لأنها أسهل، وقد وُصفت له سوائل مثخنة."
+        ],
+        [
+          "Feeding a drowsy patient, or one lying back in bed, because he is willing to eat.",
+          "إطعام مريض ناعس أو مستلقٍ في السرير لأنه راغب في الأكل."
+        ],
+        [
+          "Filling the spoon and hurrying between mouthfuls, so the second mouthful arrives before the first is swallowed.",
+          "ملء الملعقة والاستعجال بين اللقم، فتصل اللقمة الثانية قبل بلع الأولى."
+        ]
+      ],
+      "esc": [
+        [
+          "Coughing or choking during a meal, a wet voice afterwards, or saturation falling: stop feeding, sit him upright, check his observations and report it for a swallowing review.",
+          "كحة أو شرق أثناء الوجبة أو صوت مبلل بعدها أو هبوط التشبع: أوقف الإطعام وأجلسه مستقيماً وافحص قياساته وأبلغ لمراجعة البلع."
+        ],
+        [
+          "Temperature 38 °C or above, new breathlessness, or continuing weight loss with intake below half of meals: possible aspiration or malnutrition, and it needs the doctor, speech therapy and dietitian.",
+          "حرارة 38 درجة أو أكثر أو ضيق نفس جديد أو استمرار فقدان الوزن مع تناول أقل من نصف الوجبات: شفط أو سوء تغذية محتمل، ويحتاج الطبيب وعلاج النطق والبلع وأخصائي التغذية."
+        ]
+      ],
+      "ask": [
+        [
+          "What makes a meal dangerous for a patient after a stroke?",
+          "ما الذي يجعل الوجبة خطرة على مريض بعد جلطة؟",
+          "A slow, uncoordinated swallow: thin fluids and large mouthfuls can reach the airway before the swallow protects it.",
+          "البلع البطيء غير المتناسق: السوائل الرقيقة واللقم الكبيرة قد تصل إلى مجرى الهواء قبل أن يحميه البلع."
+        ],
+        [
+          "Name three signs that his swallow has failed during a meal.",
+          "اذكر ثلاث علامات على فشل البلع أثناء الوجبة.",
+          "Coughing or choking, a wet or gurgly voice, food left in the cheek, or a drop in saturation.",
+          "الكحة أو الشرق أو صوت مبلل أو قرقرة أو بقاء الطعام في الخد أو هبوط التشبع."
+        ],
+        [
+          "How long after the meal does he stay upright, and why?",
+          "كم يبقى جالساً مستقيماً بعد الوجبة ولماذا؟",
+          "About 30 minutes, so anything left in the throat is swallowed rather than refluxed and aspirated.",
+          "نحو 30 دقيقة، حتى يُبلع ما تبقى في الحلق بدل ارتداده وشفطه."
+        ]
+      ]
+    },
     s: [
       [
         'Assess before the tray arrives',
