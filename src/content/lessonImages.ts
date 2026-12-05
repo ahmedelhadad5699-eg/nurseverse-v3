@@ -233,6 +233,166 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
     alt: "Illustration for the lesson \"Fundamentals Review, Exam Preparation and Safety Synthesis\".",
     credit: AI_CREDIT,
   },
+  'found-01': {
+    src: require('../../assets/lesson-illustrations/found-01.jpg'),
+    alt: "A senior nurse in teal scrubs hands a stethoscope to a newly graduated nurse in the hospital entrance at shift change.",
+    credit: AI_CREDIT,
+  },
+  'found-02': {
+    src: require('../../assets/lesson-illustrations/found-02.jpg'),
+    alt: "A nurse wraps a blood pressure cuff around an older patient's arm in a clinic room, with a thermometer and pulse oximeter on the tray.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-001': {
+    src: require('../../assets/lesson-illustrations/NV-L01-001.jpg'),
+    alt: "An ancient Egyptian caregiver supports a frail older person on a woven mat, while a modern nurse watches from the foreground.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-002': {
+    src: require('../../assets/lesson-illustrations/NV-L01-002.jpg'),
+    alt: "A nurse in nineteenth-century dress carries a lamp between rows of hospital beds at night.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-003': {
+    src: require('../../assets/lesson-illustrations/NV-L01-003.jpg'),
+    alt: "A nurse stands at the centre of a ward surrounded by soft echoes of herself as clinician, educator, advocate and leader.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-004': {
+    src: require('../../assets/lesson-illustrations/NV-L01-004.jpg'),
+    alt: "Four nurses in one ward: checking a pulse, explaining care to a patient, supporting a patient beside a doctor, and leading a huddle.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-005': {
+    src: require('../../assets/lesson-illustrations/NV-L01-005.jpg'),
+    alt: "Two nurses talk in a corridor doorway about what a nurse may and may not do, with a patient walking past.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-006': {
+    src: require('../../assets/lesson-illustrations/NV-L01-006.jpg'),
+    alt: "A nurse in formal uniform receives a folder from an official across a desk in a bright office.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-007': {
+    src: require('../../assets/lesson-illustrations/NV-L01-007.jpg'),
+    alt: "A nurse reviews a patient chart alone at a desk at night, thinking.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-008': {
+    src: require('../../assets/lesson-illustrations/NV-L01-008.jpg'),
+    alt: "A nurse stands at a patient's bedside speaking up to a doctor who listens, with the patient looking relieved.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-009': {
+    src: require('../../assets/lesson-illustrations/NV-L01-009.jpg'),
+    alt: "A nursing student in new scrubs adjusts a stethoscope in front of a locker-room mirror.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-010': {
+    src: require('../../assets/lesson-illustrations/NV-L01-010.jpg'),
+    alt: "A nurse stands at a corridor junction where doorways lead to critical care, a delivery room, a children's ward and an operating theatre.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-011': {
+    src: require('../../assets/lesson-illustrations/NV-L01-011.jpg'),
+    alt: "A nurse sits in a study nook sketching connected circles in a notebook.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-012': {
+    src: require('../../assets/lesson-illustrations/NV-L01-012.jpg'),
+    alt: "A nurse opens the curtains and window of a patient's room, letting in fresh air and morning light.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-013': {
+    src: require('../../assets/lesson-illustrations/NV-L01-013.jpg'),
+    alt: "A nurse crouches beside a patient's chair, supporting the patient's own hands as they lift a cup.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-014': {
+    src: require('../../assets/lesson-illustrations/NV-L01-014.jpg'),
+    alt: "A patient walks down a bright corridor with a walking frame while a nurse steadies them.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-015': {
+    src: require('../../assets/lesson-illustrations/NV-L01-015.jpg'),
+    alt: "A nurse sits close to an older patient and holds both of the patient's hands, eye to eye, in late-afternoon light.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-016': {
+    src: require('../../assets/lesson-illustrations/NV-L01-016.jpg'),
+    alt: "Five nurses at different stages of confidence climb a wide sunlit staircase in a hospital atrium.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-017': {
+    src: require('../../assets/lesson-illustrations/NV-L01-017.jpg'),
+    alt: "A nurse pauses at a patient's bedside, holding the patient's wrist and watching the patient's face closely.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-018': {
+    src: require('../../assets/lesson-illustrations/NV-L01-018.jpg'),
+    alt: "A nursing student sits an exam at a desk in a bright hall, chin on hand, a laptop with a blank screen in front of her.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-019': {
+    src: require('../../assets/lesson-illustrations/NV-L01-019.jpg'),
+    alt: "A nurse at a bedside makes a decision, one hand on an infusion line, eyes on a monitor, the patient watching her.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-020': {
+    src: require('../../assets/lesson-illustrations/NV-L01-020.jpg'),
+    alt: "A large Egyptian hospital at dusk: lit windows, an ambulance bay, people walking in, a small pharmacy beside the entrance.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-021': {
+    src: require('../../assets/lesson-illustrations/NV-L01-021.jpg'),
+    alt: "A community nurse with a shoulder bag knocks on an apartment door, a clinic and hospital visible down the street.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-022': {
+    src: require('../../assets/lesson-illustrations/NV-L01-022.jpg'),
+    alt: "A patient's own hand rests on a blank consent form with a pen while a nurse leans in and listens.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-023': {
+    src: require('../../assets/lesson-illustrations/NV-L01-023.jpg'),
+    alt: "A calm clinic waiting area with patients of different ages and backgrounds; a nurse at the doorway calls the next person forward.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-024': {
+    src: require('../../assets/lesson-illustrations/NV-L01-024.jpg'),
+    alt: "Four clinicians sit around a table in discussion, blank papers and a blank board behind them.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-025': {
+    src: require('../../assets/lesson-illustrations/NV-L01-025.jpg'),
+    alt: "A nurse knocks gently on a patient's door before entering; the patient sits up with a cup of tea.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-026': {
+    src: require('../../assets/lesson-illustrations/NV-L01-026.jpg'),
+    alt: "A patient holds a pen over a blank form while a nurse explains beside the bed and a doctor stands at the foot of it.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-027': {
+    src: require('../../assets/lesson-illustrations/NV-L01-027.jpg'),
+    alt: "A nurse draws a privacy curtain around a patient's bed while a colleague politely turns away.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-028': {
+    src: require('../../assets/lesson-illustrations/NV-L01-028.jpg'),
+    alt: "A nurse writes carefully in a patient's chart at the nurses' station, a colleague waiting quietly beside her.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-029': {
+    src: require('../../assets/lesson-illustrations/NV-L01-029.jpg'),
+    alt: "A nurse presents a patient case to a small team beside a blank board, the team leaning in.",
+    credit: AI_CREDIT,
+  },
+  'NV-L01-030': {
+    src: require('../../assets/lesson-illustrations/NV-L01-030.jpg'),
+    alt: "Three nursing students study together at a library table in the evening, books open and a pot of tea between them.",
+    credit: AI_CREDIT,
+  },
   'NV-L04-010': {
     src: require('../../assets/preview-photos/p6129236.jpg'),
     alt: 'A nurse listening to a patient\'s chest with a stethoscope.',
