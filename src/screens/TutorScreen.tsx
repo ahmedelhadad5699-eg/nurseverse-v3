@@ -11,7 +11,7 @@
  * can approve content: clinical text stays marked until a clinician reviews it.
  */
 
-import React, { useMemo, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { Ionicons } from '@expo/vector-icons';
@@ -22,6 +22,11 @@ import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
 import { AGENTS, agentById } from '../ai/agents';
 import type { AgentId } from '../ai/agents';
 import { askTutor } from '../ai/tutor';
+import { planFor } from '../ai/orchestrator';
+import type { OrchestratorPlan, OrchestratorStep } from '../ai/orchestrator';
+import { allStates } from '../engine/evidence';
+import type { CompetencyEvidenceState } from '../engine/evidence';
+import { loadEvidence } from '../state/evidence';
 import type { AiAnswer } from '../ai/types';
 import { isAiConfigured } from '../ai/config';
 import { LESSON_INDEX } from '../data/catalog-index';
@@ -38,6 +43,7 @@ type Message = {
   role: 'user' | 'assistant';
   text: string;
   answer?: AiAnswer;
+  plan?: OrchestratorPlan;
 };
 
 const SUGGESTIONS = [
@@ -52,6 +58,7 @@ export default function TutorScreen({ navigation, route }: TutorScreenProps) {
   const [messages, setMessages] = useState<Message[]>([]);
   const [draft, setDraft] = useState('');
   const [busy, setBusy] = useState(false);
+  const [states, setStates] = useState<CompetencyEvidenceState[]>([]);
   const scroll = useRef<ScrollView | null>(null);
   const agent = agentById(agentId);
   const configured = isAiConfigured();
@@ -61,18 +68,31 @@ export default function TutorScreen({ navigation, route }: TutorScreenProps) {
     return weakestCompetency(profile);
   }, [completedLessonIds, quizAttempts]);
 
+  useEffect(() => {
+    void loadEvidence().then((records) => setStates(allStates(records)));
+  }, []);
+
+  const openStep = (step: OrchestratorStep) => {
+    if (!step.id) return;
+    if (step.kind === 'lesson') navigation?.navigate('LessonDetail', { lessonId: step.id });
+    else if (step.kind === 'practice' || step.kind === 'reassess') navigation?.navigate('QuizRunner', { setId: step.id });
+    else if (step.kind === 'skill') navigation?.navigate('SkillsLab', { skillId: step.id });
+    else if (step.kind === 'simulation') navigation?.navigate('VirtualPatient', { scenarioId: step.id });
+  };
+
   const send = async (text: string) => {
     const question = text.trim();
     if (question.length === 0 || busy) return;
     setBusy(true);
     setDraft('');
+    const plan = planFor(question, { states });
     const userMessage: Message = { id: `u-${Date.now()}`, role: 'user', text: question };
     setMessages((prev) => [...prev, userMessage]);
     try {
       const answer = await askTutor(question, { agentId });
       setMessages((prev) => [
         ...prev,
-        { id: `a-${Date.now()}`, role: 'assistant', text: answer.text, answer },
+        { id: `a-${Date.now()}`, role: 'assistant', text: answer.text, answer, plan },
       ]);
     } catch {
       setMessages((prev) => [
@@ -188,6 +208,30 @@ export default function TutorScreen({ navigation, route }: TutorScreenProps) {
                 ) : null}
               </View>
             ) : null}
+            {message.plan ? (
+              <View style={styles.planCard}>
+                <Text style={styles.planTitle}>
+                  {`Plan · ${agentById(message.plan.primaryAgent).title}${
+                    message.plan.supportingAgents.length
+                      ? ` + ${message.plan.supportingAgents.map((id) => agentById(id).title).join(' + ')}`
+                      : ''
+                  }`}
+                </Text>
+                <Text style={styles.planReason}>{message.plan.reason}</Text>
+                {message.plan.steps.map((step, index) => (
+                  <Pressable
+                    key={`${message.id}-step-${index}`}
+                    onPress={() => openStep(step)}
+                    accessibilityRole="button"
+                    accessibilityLabel={`${step.kind}: ${step.label}`}
+                    style={styles.planStep}
+                  >
+                    <Text style={styles.planStepIndex}>{index + 1}</Text>
+                    <Text style={styles.planStepText}>{step.label}</Text>
+                  </Pressable>
+                ))}
+              </View>
+            ) : null}
           </View>
         ))}
 
@@ -225,6 +269,18 @@ export default function TutorScreen({ navigation, route }: TutorScreenProps) {
 }
 
 const styles = StyleSheet.create({
+  planCard: {
+    marginTop: SPACING.sm,
+    paddingTop: SPACING.sm,
+    borderTopWidth: 1,
+    borderTopColor: 'rgba(0,229,255,0.18)',
+    gap: 4,
+  },
+  planTitle: { color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '800', letterSpacing: 0.3 },
+  planReason: { color: COLORS.muted, fontSize: FONT_SIZE.xs, lineHeight: 16 },
+  planStep: { flexDirection: 'row', alignItems: 'center', gap: 8, paddingVertical: 4 },
+  planStepIndex: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, width: 12 },
+  planStepText: { color: COLORS.text, fontSize: FONT_SIZE.xs, flex: 1 },
   scroll: { padding: SPACING.md, paddingBottom: 140, gap: 10 },
   chips: { gap: 8, paddingVertical: 4 },
   chip: {
