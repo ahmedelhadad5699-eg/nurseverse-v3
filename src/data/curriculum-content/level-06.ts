@@ -5828,7 +5828,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "أبلغ عن التفاعلات الموضعية لا تسجلها فقط"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 68-year-old man with type 2 diabetes has been injecting insulin four times a day for years. His glucose readings swing between 3.1 and 19 mmol/L on the same doses. When you look at his abdomen there is a raised, rubbery pad about 4 cm across on the left side, and he says that is where he always injects because it does not hurt. His current glucose is 3.4 mmol/L and he looks sweaty.",
+      patientAr: "راجل 68 سنة عنده سكر نوع تاني وبيحقن أنسولين أربع مرات في اليوم من سنين. قراءات السكر بتتنطط بين 3.1 و19 على نفس الجرعات. لما بصيت على بطنه لقيت انتفاخة مطاطية حوالي 4 سنتي على الشمال، وبيقول إنه بيحقن فيها دايمًا لأنها مش بتوجع. السكر الحالي 3.4 وهو عرقان.",
+      vitals: [
+        {
+          label: "Glucose now",
+          labelAr: "السكر الآن",
+          value: "3.4 mmol/L"
+        },
+        {
+          label: "Glucose range",
+          labelAr: "مدى القراءات",
+          value: "3.1 - 19 mmol/L"
+        },
+        {
+          label: "Injection site",
+          labelAr: "مكان الحقن",
+          value: "raised rubbery pad, 4 cm"
+        },
+        {
+          label: "Injections per day",
+          labelAr: "عدد الحقن يوميًا",
+          value: "4"
+        },
+        {
+          label: "Symptoms",
+          labelAr: "الأعراض",
+          value: "sweating"
+        }
+      ],
+      reasoningEn: "Injecting into the same lumpy patch is why the same dose gives different results: absorption from lipohypertrophy is unpredictable, so one dose under-works and the next one, given into a better area, over-works. It also explains the low in front of you. The teaching is not 'rotate your sites' as a phrase, it is showing him the pad, explaining what it does to absorption, and planning a rotation he can keep.",
+      reasoningAr: "الحقن في نفس المنطقة المنتفخة هو سبب إن نفس الجرعة بتدي نتايج مختلفة: الامتصاص من تضخم الدهون غير متوقع، فجرعة بتقل مفعولها والتانية في مكان أحسن بتزيد. وده بيفسّر النزول اللي قدامك. التعليم مش \"غيّر الأماكن\" كجملة، لكن إنك توريه الانتفاخة وتشرح بتعمل ايه في الامتصاص وتخطط تبديل يقدر يلتزم بيه.",
+      steps: [
+        {
+          en: "Treat the low first: 15 to 20 g of fast carbohydrate, recheck in 10 to 15 minutes, then a longer-acting carbohydrate, and stay with him.",
+          ar: "عالج النزول الأول: 15 لـ 20 جرام كربوهيدرات سريعة، أعد القياس بعد 10 لـ 15 دقيقة، وبعدها كربوهيدرات أطول مفعول، واقعد معاه."
+        },
+        {
+          en: "Examine every injection site - abdomen, thighs, upper arms, buttocks - and feel for lumps, pits and firm areas rather than just looking.",
+          ar: "افحص كل أماكن الحقن - البطن والفخذين وأعلى الدراعين والأرداف - وحس بالانتفاخات والحفر والمناطق الصلبة مش بص بس."
+        },
+        {
+          en: "Explain what the pad does: insulin absorbed from it is unpredictable, which is why his readings swing, and the area needs to rest until it softens.",
+          ar: "اشرح الانتفاخة بتعمل ايه: الأنسولين الممتص منها غير متوقع، وعشان كده قراءاته بتتنطط، والمنطقة محتاجة ترتاح لحد ما تلين."
+        },
+        {
+          en: "Plan the rotation with him on a diagram: sites at least a centimetre apart within an area, and a different area each day, so it fits his routine rather than a rule he will abandon.",
+          ar: "خطط التبديل معاه على رسم: أماكن بفاصل سنتي على الأقل داخل نفس المنطقة، ومنطقة مختلفة كل يوم، عشان تناسب روتينه مش قاعدة هيسيبها."
+        },
+        {
+          en: "Check his technique while you are there: a 4 mm needle at 90 degrees into a pinched fold, no need to aspirate, and the needle out and disposed of safely.",
+          ar: "راجع طريقته وانت هناك: إبرة 4 مللي بزاوية 90 في ثنية مرفوعة، مش محتاج تسحب مكبس، والإبرة تخرج وتترمي بأمان."
+        },
+        {
+          en: "Record the sites, the pad, the teaching and the glucose values, and arrange a follow-up so the new rotation and his readings are reviewed rather than assumed to have worked.",
+          ar: "سجّل الأماكن والانتفاخة والتعليم وأرقام السكر، ورتّب متابعة عشان التبديل الجديد وقراءاته تتراجع مش تُفترض إنها نفعت."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Saying 'rotate your sites' without examining the sites or showing him the pad.",
+          ar: "تقول \"غيّر الأماكن\" من غير ما تفحص الأماكن أو توريه الانتفاخة."
+        },
+        {
+          en: "Changing his insulin dose on the strength of readings taken from a lumpy site, which are not a fair test of the dose.",
+          ar: "تغيّر جرعة الأنسولين على قراءات من مكان متضخم، وهي مش اختبار عادل للجرعة."
+        },
+        {
+          en: "Massaging the site or reusing a needle to save money, both of which make the tissue worse.",
+          ar: "تدلّك المكان أو تعيد استخدام الإبرة توفيرًا، والاتنين بيوحّشوا النسيج."
+        },
+        {
+          en: "Recording the low without linking it to the injection site.",
+          ar: "تسجّل النزول من غير ما تربطه بمكان الحقن."
+        }
+      ],
+      escalate: [
+        {
+          en: "A glucose below 3.0 mmol/L, a seizure or a patient who cannot swallow needs intravenous glucose and the emergency team, not oral treatment.",
+          ar: "سكر أقل من 3.0، أو تشنج، أو مريض مش قادر يبلع محتاج جلوكوز وريدي وفريق الطوارئ مش علاج بالفم."
+        },
+        {
+          en: "Redness, warmth, swelling or pus at an injection site needs the doctor the same day, because an injection-site infection in a diabetic patient can spread.",
+          ar: "احمرار أو سخونة أو ورم أو صديد في مكان الحقن محتاج الطبيب في نفس اليوم، لأن عدوى مكان الحقن في مريض سكر ممكن تنتشر."
+        },
+        {
+          en: "Repeated unexplained highs and lows on stable doses need the whole regimen and technique reviewed, not another dose change.",
+          ar: "نزول وطلوع متكرر غير مفسّر على جرعات ثابتة محتاج مراجعة النظام كله والطريقة، مش تغيير جرعة تاني."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "How does lipohypertrophy change what a dose does?",
+          qAr: "تضخم الدهون بيغيّر مفعول الجرعة إزاي؟",
+          a: "Absorption from the lumpy tissue is slower and unpredictable, so the same dose can under-work in the lump and over-work in normal tissue. That is how a stable regimen produces swinging readings.",
+          aAr: "الامتصاص من النسيج المتضخم أبطأ وغير متوقع، فنفس الجرعة بتقل في الانتفاخ وتزيد في النسيج الطبيعي. وعشان كده نظام ثابت بيطلع قراءات متنططة."
+        },
+        {
+          q: "Why is 4 mm at 90 degrees the usual needle for an adult?",
+          qAr: "ليه إبرة 4 مللي بزاوية 90 هي المعتادة للبالغ؟",
+          a: "It is short enough to reach the fat layer without hitting muscle, and 90 degrees is the reliable angle for that length in an adult.",
+          aAr: "قصيرة كفاية توصل لطبقة الدهن بدون ما تدخل العضلة، و90 درجة هي الزاوية الموثوقة للطول ده في البالغ."
+        },
+        {
+          q: "Why does the site need to rest rather than just be used less?",
+          qAr: "ليه المكان محتاج يرتاح مش يتستخدم أقل؟",
+          a: "The tissue needs time to soften and recover; continuing to inject into it, even less often, keeps the absorption unpredictable.",
+          aAr: "النسيج محتاج وقت يلين ويتعافى؛ الاستمرار في الحقن فيه، ولو أقل، بيخلي الامتصاص غير متوقع."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-029",
@@ -5928,7 +6039,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "المسارات الموضعية تحتاج كل الحقوق"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 75-year-old man with glaucoma has two eye drops prescribed for the same eye, one for pressure and one for inflammation. He tells you the last clinic nurse put them in one after the other because he was in a hurry. He also rubs his eye afterwards and says the bottle tip sometimes touches his lashes. His eye pressure today is higher than last visit and he has a red, irritated eye.",
+      patientAr: "راجل 75 سنة عنده مياه زرقاء وعنده قطرتين للعين نفسها، واحدة للضغط وواحدة للالتهاب. بيقولك الممرضة في العيادة حطتهم ورا بعض لأنه كان مستعجل. وبيحك عينه بعدها، وبيقول إن راس الزجاجة أحيانًا بتلمس رموشه. ضغط عينه النهاردة أعلى من آخر زيارة، وعينه حمراء ومتهيجة.",
+      vitals: [
+        {
+          label: "Intraocular pressure",
+          labelAr: "ضغط العين",
+          value: "higher than last visit"
+        },
+        {
+          label: "Eye",
+          labelAr: "العين",
+          value: "red, irritated"
+        },
+        {
+          label: "Drops prescribed",
+          labelAr: "القطرات",
+          value: "two, same eye"
+        },
+        {
+          label: "Interval used",
+          labelAr: "الفاصل المستخدم",
+          value: "none - given one after the other"
+        },
+        {
+          label: "Technique",
+          labelAr: "الطريقة",
+          value: "tip touches lashes, rubs eye after"
+        }
+      ],
+      reasoningEn: "Two drops given back to back is one drop: the second washes the first out of the tear film before it is absorbed. Rubbing the eye afterwards pushes the drug out through the tear duct, and a bottle tip touching the lashes contaminates the bottle for every use after. All three are why his pressure is up while he is using his drops properly in his own mind.",
+      reasoningAr: "قطرتين ورا بعض يعني قطرة واحدة: التانية بتغسل الأولى من الغشاء الدمعي قبل ما تتمتص. حك العين بعدها بيطرد الدواء من القناة الدمعية، وراس الزجاجة اللي بتلمس الرموش بتلوّث الزجاجة في كل استخدام بعد كده. التلاتة سبب إن ضغطه عالي وهو فاكر إنه بيستخدم قطره صح.",
+      steps: [
+        {
+          en: "Wash your hands, ask him to sit or lie with his head back, and pull the lower lid down to make a small pocket.",
+          ar: "اغسل إيديك، خليه يقعد أو ينام وراسه لورا، وشد الجفن السفلي لعمل جيب صغير."
+        },
+        {
+          en: "Put in one drop without letting the tip touch the eye, the lashes or the skin, then ask him to close the eye gently and press the inner corner for one to two minutes.",
+          ar: "حط قطرة واحدة بدون ما راس الزجاجة تلمس العين أو الرموش أو الجلد، وبعدها خليه يقفل عينه برفق ويضغط على الركن الداخلي دقيقة لـ دقيقتين."
+        },
+        {
+          en: "Wait at least five minutes before the second drop, so the first is absorbed rather than washed away.",
+          ar: "استنى 5 دقايق على الأقل قبل القطرة التانية، عشان الأولى تتمتص بدل ما تتغسل."
+        },
+        {
+          en: "Use separate bottles for each drug, keep the caps off the surface, and write the opening date on each bottle - most eye drops are discarded 28 days after opening.",
+          ar: "استخدم زجاجة منفصلة لكل دواء، وما تحطش الغطا على السطح، واكتب تاريخ الفتح على كل زجاجة - أغلب قطرات العين تترمي بعد 28 يوم من الفتح."
+        },
+        {
+          en: "Teach him the same routine in his own hands, with the interval timed on his phone, and check that he can do it before he leaves.",
+          ar: "علّمه نفس الروتين بإيده، والفاصل متوقّت على تليفونه، واتأكد إنه يقدر يعمله قبل ما يمشي."
+        },
+        {
+          en: "Report the raised pressure and the red eye to the doctor, and record the drops, the interval and the technique you taught.",
+          ar: "بلّغ الطبيب بالضغط العالي والعين الحمراء، وسجّل القطرات والفاصل والطريقة اللي علّمتها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving the second drop straight after the first, which is the same as giving one drop.",
+          ar: "تدي القطرة التانية فورًا بعد الأولى، وده زي ما تدّي قطرة واحدة."
+        },
+        {
+          en: "Letting the tip touch the lashes or the eye, which contaminates the bottle.",
+          ar: "تسيب الراس تلمس الرموش أو العين، وده بيلوّث الزجاجة."
+        },
+        {
+          en: "Skipping the pressure on the inner corner, so the drop drains down the throat and is tasted rather than absorbed.",
+          ar: "تفوّت الضغط على الركن الداخلي، فالقطرة تنزل الزور وتتحس طعمها بدل ما تتمتص."
+        },
+        {
+          en: "Keeping a bottle in use for months because it still looks full.",
+          ar: "تسيب زجاجة مستخدمة شهور لأنها لسه مليانة."
+        }
+      ],
+      escalate: [
+        {
+          en: "Sudden eye pain, a red eye with reduced vision, or seeing halos needs urgent ophthalmology review the same day - this can be acute angle closure.",
+          ar: "وجع عين مفاجئ، أو عين حمراء مع نقص رؤية، أو رؤية هالات محتاجة مراجعة عيون عاجلة في نفس اليوم - ممكن تكون زرقاء حادة مغلقة الزاوية."
+        },
+        {
+          en: "A red, painful eye with a discharge and a history of drops needs the doctor the same day, because a contaminated bottle can cause infection.",
+          ar: "عين حمراء مؤلمة بإفرازات ومع تاريخ قطرات محتاجة الطبيب في نفس اليوم، لأن زجاجة ملوثة ممكن تعمل عدوى."
+        },
+        {
+          en: "Falling vision or a pressure that keeps rising on treatment needs the prescriber the same day, not the next routine visit.",
+          ar: "نقص رؤية أو ضغط بيفضل يزيد على العلاج محتاج الطبيب في نفس اليوم مش الزيارة الروتينية الجاية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why do two drops need at least five minutes between them?",
+          qAr: "ليه القطرتين محتاجين 5 دقايق على الأقل بينهم؟",
+          a: "The eye holds only a small volume of fluid, so a second drop immediately washes the first out. Five minutes lets the first be absorbed.",
+          aAr: "العين بتشيل حجم صغير من السائل، فالقطرة التانية فورًا بتغسل الأولى. 5 دقايق بتخلي الأولى تتمتص."
+        },
+        {
+          q: "Why press on the inner corner after the drop?",
+          qAr: "ليه نضغط على الركن الداخلي بعد القطرة؟",
+          a: "It closes the tear duct, so the drug stays on the eye instead of draining into the nose and throat, which also reduces the systemic taste and side effects.",
+          aAr: "بيغلق القناة الدمعية، فالدواء يفضل على العين بدل ما ينزل الأنف والزور، وده بيقلل الطعم والتأثيرات الجهازية كمان."
+        },
+        {
+          q: "Why does the tip touching the lashes matter if it looks clean?",
+          qAr: "ليه لمس الراس للرموش مهم وهي باينة نضيفة؟",
+          a: "The lashes carry skin bacteria, and the bottle tip becomes a reservoir that puts them into the eye at every use, and into the other eye if the bottle is shared.",
+          aAr: "الرموش شايلة بكتيريا جلد، وراس الزجاجة بتبقى مخزن بيدخلها العين كل استخدام، وللعينة التانية لو الزجاجة اتشاركت."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-030",
@@ -6028,7 +6250,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "خطة موثقة قبل التعرض الجديد"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 55-year-old woman is receiving intravenous potassium chloride in 500 ml of saline through a cannula in the back of her hand. Twenty minutes in she says the site is burning. The skin around the cannula is pale, cool and swollen over about 3 cm, and the infusion has slowed. She is otherwise well: pulse 84, blood pressure 126/78, saturation 97 percent.",
+      patientAr: "سيدة 55 سنة بتاخد كلوريد بوتاسيوم وريدي في 500 مللي محلول ملح من كانيولا في ضهر إيدها. بعد عشرين دقيقة قالت إن المكان بيحرق. الجلد حوالين الكانيولا شاحب وبارد ومتورم حوالي 3 سنتي، والمحلول بقى أبطأ. باقي حالتها كويسة: النبض 84، الضغط 126/78، التشبع 97%.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "126/78 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "84/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "التشبع",
+          value: "97%"
+        },
+        {
+          label: "Site",
+          labelAr: "مكان الإبرة",
+          value: "pale, cool, swollen 3 cm"
+        },
+        {
+          label: "Symptom",
+          labelAr: "العَرَض",
+          value: "burning at the site"
+        }
+      ],
+      reasoningEn: "Burning at the site with pale, cool, swollen skin means the drug is going into the tissue instead of the vein - extravasation - and potassium is one of the drugs that damages tissue when that happens. The infusion slowing is the other clue, because the fluid is finding resistance outside the vein. Stopping it immediately is the treatment that limits the damage, and every minute of continuing makes the injury bigger.",
+      reasoningAr: "حرقان في المكان مع جلد شاحب وبارد ومتورم معناه إن الدواء بيدخل النسيج بدل الوريد - تسرب - والبوتاسيوم من الأدوية اللي بتأذي النسيج لما يحصل ده. بطء المحلول دليل تاني، لأن السائل بيلاقي مقاومة برة الوريد. إيقافه فورًا هو العلاج اللي بيحد الضرر، وكل دقيقة استمرار بتكبّر الإصابة.",
+      steps: [
+        {
+          en: "Stop the infusion immediately and do not flush the cannula.",
+          ar: "وقّف المحلول فورًا وما تدفعش في الكانيولا."
+        },
+        {
+          en: "Leave the cannula in place for now, and tell the doctor and the nurse in charge what drug was running, the concentration, and how much had gone in.",
+          ar: "سيب الكانيولا مكانها دلوقتي، وبلّغ الطبيب ومسؤول الوردية بالدواء اللي كان بينزل وتركيزه والكمية اللي دخلت."
+        },
+        {
+          en: "Aspirate back gently through the cannula as your extravasation policy directs, to remove what drug is still in the tissue, then stop using that limb for anything else.",
+          ar: "اسحب برفق من الكانيولا حسب سياسة التسرب عندك، عشان تشيل الدواء اللي لسه في النسيج، وبعدها ما تستخدمش الطرف ده لأي حاجة تانية."
+        },
+        {
+          en: "Apply the compress the policy names for this drug, elevate the limb, and mark the edge of the swelling with a pen and the time so change is measurable.",
+          ar: "حط الكمادة اللي السياسة بتحددها للدواء ده، ارفع الطرف، وعلّم حدود الورم بقلم مع الوقت عشان التغيّر يبقى قابل للقياس."
+        },
+        {
+          en: "Ask about the pain score and check circulation, sensation and movement beyond the site, and record them now as a baseline.",
+          ar: "اسأل عن درجة الوجع وافحص الدورة والإحساس والحركة بعد المكان، وسجّلهم دلوقتي كخط أساس."
+        },
+        {
+          en: "Report the concentration that was running: peripheral potassium above about 40 mmol/L is irritant and needs a central line or a slower rate, and the local policy governs.",
+          ar: "بلّغ بالتركيز اللي كان بينزل: بوتاسيوم فوق حوالي 40 مللي مول/لتر في الطرف بيتعب الوريد ومحتاج خط مركزي أو سرعة أبطأ، وسياسة المكان هي الحاكمة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Flushing the cannula to see if it still works, which pushes more irritant drug into the tissue.",
+          ar: "تدفع في الكانيولا تشوف شغالة ولا لأ، فبتزق دواء متهيّج أكتر في النسيج."
+        },
+        {
+          en: "Taking the cannula out immediately without aspirating, leaving the drug in the tissue and losing the route for treatment.",
+          ar: "تشيل الكانيولا فورًا بدون سحب، فتسيب الدواء في النسيج وتفقد الطريق للعلاج."
+        },
+        {
+          en: "Applying a warm compress to every extravasation, when the right compress depends on the drug.",
+          ar: "تحط كمادة دافية لكل تسرب، والكمادة الصح بتعتمد على الدواء."
+        },
+        {
+          en: "Restarting the infusion in the same limb because the other arm is difficult to cannulate.",
+          ar: "تبدأ المحلول تاني في نفس الطرف لأن الطرف التاني صعب تحط فيه كانيولا."
+        }
+      ],
+      escalate: [
+        {
+          en: "Pain that keeps increasing, blistering, or skin that turns dark or breaks down needs urgent review by the team and possibly a surgeon, because extravasation injury can progress over days.",
+          ar: "وجع بيفضل يزيد، أو فقاعات، أو جلد بيغمق أو بيتفتح محتاج مراجعة عاجلة من الفريق وربما جراح، لأن إصابة التسرب ممكن تتقدم على أيام."
+        },
+        {
+          en: "Numbness, weakness or a change in colour in the fingers or hand needs the doctor now, because nerves and circulation are involved.",
+          ar: "تنميل أو ضعف أو تغيّر لون في الصوابع أو الإيد محتاج الطبيب حالًا، لأن الأعصاب والدورة اتأثروا."
+        },
+        {
+          en: "A rising potassium on blood testing with this infusion needs immediate review, because the drug effect and the local injury are two separate problems.",
+          ar: "بوتاسيوم بيزيد في تحليل الدم مع المحلول ده محتاج مراجعة فورية، لأن تأثير الدواء والإصابة الموضعية مشكلتين منفصلتين."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What tells you this is extravasation rather than a sore site?",
+          qAr: "ايه اللي بيقولك ده تسرب مش مكان موجوع؟",
+          a: "Burning with pale, cool, swollen skin and a slowing infusion means fluid is going into tissue instead of the vein. A sore site alone does not change the skin or the rate.",
+          aAr: "حرقان مع جلد شاحب بارد متورم ومحلول بيبطّأ معناه السائل بيدخل النسيج بدل الوريد. المكان الموجوع لوحده مش بيغيّر الجلد ولا السرعة."
+        },
+        {
+          q: "Why leave the cannula in and aspirate before removing it?",
+          qAr: "ليه تسيب الكانيولا وتسحب قبل ما تشيلها؟",
+          a: "Aspiration removes some of the drug that is still in the tissue through the same track, which limits the injury, and the policy then decides when it comes out.",
+          aAr: "السحب بيشيل جزء من الدواء اللي لسه في النسيج من نفس المسار، وده بيحد الإصابة، وبعدها السياسة بتحدد امتى تخرج."
+        },
+        {
+          q: "Why does the concentration of potassium matter here?",
+          qAr: "ليه تركيز البوتاسيوم مهم هنا؟",
+          a: "Concentrated potassium irritates and damages veins and tissue, which is why high concentrations need a central line or a much slower rate, and why this infusion should never run fast in a peripheral cannula.",
+          aAr: "البوتاسيوم المركّز بيهيّج ويأذي الأوردة والنسيج، وعشان كده التركيزات العالية محتاجة خط مركزي أو سرعة أبطأ بكتير، وعشان كده المحلول ده ما يتنقطش سريع في كانيولا طرفية."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-031",
