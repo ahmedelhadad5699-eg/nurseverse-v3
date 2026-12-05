@@ -1751,7 +1751,150 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "أشرك من يطبخ في الأسرة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 74-year-old man with heart failure is admitted breathless. He has gained 3 kg in a week and his ankles are swollen to mid-calf. He salts his food before tasting it and lives on canned soup, pickles and processed cheese. He is on furosemide and his potassium is 4.2. His wife has bought a 'salt substitute' to help him.",
+      patientAr: "راجل 74 سنة عنده فشل قلب اتقبل بنهجان. زاد 3 كيلو في اسبوع وكاحليه وارمين لحد نص السمانة. بيحط ملح على الأكل قبل ما يدوقه وبيعيش على الشوربة المعلبة والمخلل والجبنة المصنعة. بياخد فوروسيميد وبوتاسيومه 4.2. مراته اشترت له \"بديل ملح\" يساعده.",
+      vitals: [
+        {
+          label: "Weight today",
+          labelAr: "الوزن النهاردة",
+          value: "82 kg"
+        },
+        {
+          label: "Usual weight",
+          labelAr: "الوزن المعتاد",
+          value: "79 kg"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "148/88 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "91% on air"
+        },
+        {
+          label: "Sodium",
+          labelAr: "الصوديوم",
+          value: "136 mmol/L"
+        },
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "4.2 mmol/L"
+        },
+        {
+          label: "Oedema",
+          labelAr: "الورم",
+          value: "both ankles to mid-calf"
+        }
+      ],
+      reasoningEn: "Sodium holds water, and in heart failure the kidneys keep sodium that should have been excreted, so the 3 kg he gained in a week is fluid he is carrying in his legs and his lungs. The salt he adds is only part of the load: canned soup, pickles and processed cheese carry far more sodium than the shaker does. The target is set by the treating team with the dietitian, commonly around 2 g of sodium - about 5 g of salt - a day, and their protocol governs the exact figure. The salt substitute his wife bought is usually potassium chloride, which is a real risk in a patient on heart failure medicines, so it has to go.",
+      reasoningAr: "الصوديوم بيمسك المية، وفي فشل القلب الكلى بتحتفظ بصوديوم كان المفروض يتطلع، فالـ 3 كيلو اللي زادهم في اسبوع سوائل شايلها في رجليه ورئته. الملح اللي بيحطه جزء بس من الحمل: الشوربة المعلبة والمخلل والجبنة المصنعة فيها صوديوم أكتر بكتير من المملحة. الهدف بيحدده الفريق المعالج مع الأخصائي، وغالبًا حوالي 2 جرام صوديوم - يعني حوالي 5 جرام ملح - في اليوم، وبروتوكولهم بيحكم الرقم بالظبط. بديل الملح اللي مراته اشترته غالبًا كلوريد بوتاسيوم، وده خطر حقيقي في مريض على أدوية فشل قلب، فلازم يتشال.",
+      steps: [
+        {
+          en: "Weigh him at the same time each morning on the same scale and record it with the fluid balance and urine output, because weight is the fastest way to see fluid.",
+          ar: "وزّنه كل صباح في نفس الوقت على نفس الميزان وسجّله مع ميزان السوائل والبول، لأن الوزن أسرع طريقة تشوف بيها السوائل."
+        },
+        {
+          en: "Assess the fluid properly each shift: ankles, sacrum, JVP, breathlessness, saturation, and whether he can lie flat.",
+          ar: "قيّم السوائل كل شيفت صح: الكاحلين، والعجز، ووريد الرقبة، والنهجان، والتشبع، وهل يقدر ينام مستوي."
+        },
+        {
+          en: "Get the sodium target written by the team with the dietitian, and ask what the fluid plan is, because not every heart failure patient is fluid restricted.",
+          ar: "خد هدف الصوديوم مكتوب من الفريق مع الأخصائي، واسأل عن خطة السوائل، لأن مش كل مريض فشل قلب بيتقيد بالسوائل."
+        },
+        {
+          en: "Teach with his own foods: the soup, the pickles and the cheese are the big sources, and cooking from fresh with herbs, lemon and spices replaces the salt he misses.",
+          ar: "علّمه على أكله هو: الشوربة والمخلل والجبنة هي المصادر الكبيرة، والطبخ من طازج بالأعشاب والليمون والتوابل بيعوّض الملح اللي وحشه."
+        },
+        {
+          en: "Teach him to read the sodium on a label and to compare two products on the shelf, which is a skill he keeps after discharge.",
+          ar: "علّمه يقرا الصوديوم على الليبل ويقارن منتجين على الرف، وده مهارة هتفضل معاه بعد الخروج."
+        },
+        {
+          en: "Take the salt substitute away and explain why in plain words: it is potassium, and with his heart medicines his potassium can go too high.",
+          ar: "شيل بديل الملح واشرح ليه بكلام بسيط: ده بوتاسيوم، ومع أدوية قلبه البوتاسيوم ممكن يطلع عالي."
+        },
+        {
+          en: "Check the medicines for hidden sodium, such as effervescent tablets and some antacids, and ask the pharmacist to review them.",
+          ar: "اتشيك على الأدوية اللي فيها صوديوم مستخبي، زي الأقراص الفوارة وبعض مضادات الحموضة، واطلب من الصيدلي يراجعها."
+        },
+        {
+          en: "Teach the home plan: weigh daily, and know the weight change that means call - commonly about 2 kg in three days - with the exact figure from his team.",
+          ar: "علّمه خطة البيت: يوزن كل يوم، ويعرف تغير الوزن اللي معناه يتصل - غالبًا حوالي 2 كيلو في تلات أيام - بالرقم اللي فريقه بيحدده."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Removing the salt shaker and calling the sodium problem solved, while the canned soup stays.",
+          ar: "تشيل المملحة وتقول مشكلة الصوديوم اتحلت، والشوربة المعلبة زي ما هي."
+        },
+        {
+          en: "Letting him use the potassium-based salt substitute.",
+          ar: "تسيبه يستخدم بديل الملح اللي أساسه بوتاسيوم."
+        },
+        {
+          en: "Restricting fluids for every heart failure patient whether or not it is ordered.",
+          ar: "تقيّد السوائل لكل مريض فشل قلب سواء مكتوب ولا لأ."
+        },
+        {
+          en: "Telling him 'no salt' with no replacement, so he stops eating instead.",
+          ar: "تقوله \"مفيش ملح\" بدون بديل، فيبطل ياكل."
+        },
+        {
+          en: "Not weighing him, so the fluid gain is discovered by his breathlessness instead of by the scale.",
+          ar: "ما توزنوش، فزيادة السوائل تتكشف بنهجانه مش بالميزان."
+        }
+      ],
+      escalate: [
+        {
+          en: "A weight gain of about 2 kg in three days, breathlessness at rest, or a falling saturation means fluid is building up and the doctor needs to know now.",
+          ar: "زيادة وزن حوالي 2 كيلو في تلات أيام، أو نهجان في الراحة، أو تشبع بينزل معناه سوائل بتتجمع والطبيب لازم يعرف حالًا."
+        },
+        {
+          en: "A urine output that falls sharply, or a rising creatinine, means the diuretic dose and the fluid plan need review the same shift.",
+          ar: "بول بينزل بحدة، أو كرياتينين بيزيد، معناه جرعة المدر وخطة السوائل محتاجين مراجعة في نفس الشيفت."
+        },
+        {
+          en: "A sodium below 130, or new confusion, changes the fluid plan and needs the prescriber, not more restriction decided at the bedside.",
+          ar: "صوديوم أقل من 130، أو تشوش جديد، بيغيّر خطة السوائل ومحتاج الطبيب، مش تقييد أكتر يتقرر عند السرير."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Where does most of his sodium come from?",
+          qAr: "أغلب الصوديوم بتاعه بييجي منين؟",
+          a: "From processed food - the canned soup, the pickles and the cheese - not mainly from the salt he adds. That is why teaching labels matters more than hiding the salt shaker.",
+          aAr: "من الأكل المصنع - الشوربة المعلبة والمخلل والجبنة - مش أساسًا من الملح اللي بيحطه. عشان كده تعليم الليبل أهم من إخفاء المملحة."
+        },
+        {
+          q: "Why is the salt substitute dangerous for him specifically?",
+          qAr: "ليه بديل الملح خطر عليه هو بالتحديد؟",
+          a: "Because it is potassium chloride and he is on heart failure treatment that already raises potassium. The thing sold to help his heart can push his potassium into a dangerous range.",
+          aAr: "لأنه كلوريد بوتاسيوم وهو على علاج فشل قلب بيرفع البوتاسيوم أصلًا. الحاجة اللي اتباعت تساعد قلبه ممكن تدفع بوتاسيومه لمدى خطر."
+        },
+        {
+          q: "What makes the weight more useful than how he looks?",
+          qAr: "ايه اللي بيخلي الوزن أنفع من شكله؟",
+          a: "Because 3 kg of fluid can hide in the legs and the abdomen without changing how a person looks, while the scale shows it every morning. It is also the number he can use at home.",
+          aAr: "لأن 3 كيلو سوائل ممكن تختفي في الرجلين والبطن بدون ما تغيّر شكل الشخص، والميزان بيوريها كل صباح. وهو كمان الرقم اللي يقدر يستخدمه في البيت."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-009",
@@ -1851,7 +1994,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "الحميات المقيدة تخاطر بسوء التغذية فأشرك أخصائي التغذية الكلوي"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 71-year-old woman with advanced kidney disease is admitted for review. Her kidney function is very low, with an eGFR of 18, her potassium is 6.1 and her phosphate is high. She eats a banana and an orange every day, potatoes with most meals, and drinks cola. She has been using a salt substitute because of her blood pressure. She feels tired but has no chest pain.",
+      patientAr: "سيدة 71 سنة عندها مرض كلى متقدم اتقبلت للمراجعة. وظايف كلىها واطية جدًا، الـ eGFR 18، والبوتاسيوم 6.1 والفوسفات عالي. بتاكل موزة وبرتقالة كل يوم، وبطاطس مع أغلب الوجبات، وبتشرب كولا. بتستخدم بديل ملح بسبب ضغطها. حاسة بتعب بس مفيش ألم صدر.",
+      vitals: [
+        {
+          label: "eGFR",
+          labelAr: "وظائف الكلى",
+          value: "18 mL/min/1.73m2"
+        },
+        {
+          label: "Creatinine",
+          labelAr: "الكرياتينين",
+          value: "320 umol/L"
+        },
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "6.1 mmol/L"
+        },
+        {
+          label: "Phosphate",
+          labelAr: "الفوسفات",
+          value: "2.1 mmol/L"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "158/84 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "78/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "64 kg"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        }
+      ],
+      reasoningEn: "A failing kidney cannot get rid of potassium or phosphate, so both climb from food that would be ordinary for anyone else. Her tiredness is not a reliable warning: high potassium is usually silent until it disturbs the heart rhythm, which is why the number and the ECG matter more than how she feels. The plan is specific swaps chosen with the dietitian - not eating less of everything - and the salt substitute has to stop, because it is potassium in a jar. Protein is not cut to nothing: she still needs enough, and the dietitian sets the amount.",
+      reasoningAr: "الكلى اللي بتفشل مش قادرة تطلع البوتاسيوم ولا الفوسفات، فالاتنين بيطلعوا من أكل عادي لأي حد تاني. تعبها مش إنذار موثوق: البوتاسيوم العالي غالبًا صامت لحد ما يلخبط إيقاع القلب، عشان كده الرقم والرسم أهم من إحساسها. الخطة بدائل محددة مع الأخصائي - مش أكل أقل من كل حاجة - وبديل الملح لازم يقف، لأنه بوتاسيوم في برطمان. والبروتين ما يتقطعش لصفر: لسه محتاجة كفايته، والأخصائي بيحدد الكمية.",
+      steps: [
+        {
+          en: "Report the potassium of 6.1 to the doctor now and get a 12-lead ECG, because the first sign of danger may be on the tracing and not in how she looks.",
+          ar: "بلّغ الطبيب ببوتاسيوم 6.1 حالًا واعمل رسم قلب 12 خط، لأن أول علامة خطر ممكن تكون في الرسم مش في شكلها."
+        },
+        {
+          en: "Give the potassium binder and any other treatment exactly as prescribed, and do not decide on your own to hold or repeat it.",
+          ar: "ادي رابط البوتاسيوم وأي علاج تاني زي ما اتكتب بالظبط، وما تقررش لوحدك توقفه أو تكرره."
+        },
+        {
+          en: "Refer to the renal dietitian for a plan built on her own meals, and give the dietitian the potassium, phosphate, weight and a three-day intake.",
+          ar: "حوّل لأخصائي تغذية الكلى لخطة مبنية على وجباتها، وادي الأخصائي البوتاسيوم والفوسفات والوزن ومدخول تلات أيام."
+        },
+        {
+          en: "Teach the specific swaps, not a general rule: fewer bananas, oranges and potatoes, potatoes leached by soaking and double boiling if she keeps them, no cola because of its phosphate, and no salt substitute.",
+          ar: "علّمها البدائل المحددة، مش قاعدة عامة: موز وبرتقال وبطاطس أقل، والبطاطس تتنقع وتتسلق مرتين لو هتفضل تاكلها، ومفيش كولا بسبب الفوسفات، ومفيش بديل ملح."
+        },
+        {
+          en: "Cover the phosphate sources she does not think of as food risks: cola, processed cheese, and additives in processed meats.",
+          ar: "غطِّ مصادر الفوسفات اللي مش حاسة إنها خطر: الكولا، والجبنة المصنعة، والإضافات في اللحوم المصنعة."
+        },
+        {
+          en: "Review everything she takes without a prescription, including herbal products and any 'kidney tonic', and bring it to the pharmacist.",
+          ar: "راجع كل اللي بتاخده بدون وصفة، بما فيه الأعشاب وأي \"مقوي للكلى\"، ووديه للصيدلي."
+        },
+        {
+          en: "Record the teaching, the swaps she agreed to, and the follow-up bloods, and hand over the potassium plan so it is not lost at the shift change.",
+          ar: "سجّل التعليم، والبدائل اللي وافقت عليها، والتحاليل الجاية، وسلّم خطة البوتاسيوم عشان ما تضيعش في تغيير الوردية."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her to stop all fruit and vegetables, which removes fibre and vitamins she still needs.",
+          ar: "تقولها توقف كل الفاكهة والخضار، فبتشيل ألياف وفيتامينات لسه محتاجاها."
+        },
+        {
+          en: "Leaving the salt substitute in use because it says 'salt' on the jar.",
+          ar: "تسيب بديل الملح مستخدم لأن مكتوب عليه \"ملح\"."
+        },
+        {
+          en: "Waiting for symptoms before acting on a potassium of 6.1, when high potassium is usually silent.",
+          ar: "تستنى أعراض قبل ما تتصرف على بوتاسيوم 6.1، والبوتاسيوم العالي عادة صامت."
+        },
+        {
+          en: "Cutting her protein to almost nothing 'to protect the kidneys'.",
+          ar: "تقطع بروتينها لشبه صفر \"عشان تحمي الكلى\"."
+        },
+        {
+          en: "Forgetting the phosphate in cola and processed cheese while focusing only on potassium.",
+          ar: "تنسى الفوسفات في الكولا والجبنة المصنعة وهي مركزة على البوتاسيوم بس."
+        }
+      ],
+      escalate: [
+        {
+          en: "A potassium above 6, or any ECG change such as peaked T waves or a widening QRS, is a medical emergency and needs immediate treatment.",
+          ar: "بوتاسيوم فوق 6، أو أي تغير في رسم القلب زي موجة T مدببة أو اتساع QRS، طارئ طبي ومحتاج علاج فوري."
+        },
+        {
+          en: "A falling urine output, a rapid weight gain, or breathlessness in advanced kidney disease needs the renal team the same day.",
+          ar: "بول بينزل، أو وزن بيزيد بسرعة، أو نهجان في مرض كلى متقدم محتاج فريق الكلى نفس اليوم."
+        },
+        {
+          en: "Severe itching, bone pain or skin ulcers with a very high phosphate need review, because that is the long-term damage the diet is trying to prevent.",
+          ar: "حكة شديدة، أو ألم عضم، أو قرح جلد مع فوسفات عالي جدًا محتاجة مراجعة، لأن ده الضرر طويل المدى اللي الحمية بتحاول تمنعه."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is her tiredness not enough of a warning?",
+          qAr: "ليه تعبها مش إنذار كافي؟",
+          a: "Because high potassium usually causes no symptoms until it changes the heart rhythm, and then it can be sudden. The blood result and the ECG are the warning system, not how she feels.",
+          aAr: "لأن البوتاسيوم العالي عادة مبيعملش أعراض لحد ما يغيّر إيقاع القلب، وبعدها ممكن يكون مفاجئ. نتيجة التحليل ورسم القلب هما نظام الإنذار، مش إحساسها."
+        },
+        {
+          q: "Why is 'eat less of everything' the wrong instruction?",
+          qAr: "ليه \"كل أقل من كل حاجة\" تعليم غلط؟",
+          a: "Because she still needs energy and protein, and a general restriction leaves her malnourished while the specific high-potassium foods are still on the plate. The plan is swaps, chosen with the dietitian, that keep her eating.",
+          aAr: "لأنها لسه محتاجة طاقة وبروتين، والتقييد العام بيسيبها سوء تغذية والأكلات العالية البوتاسيوم لسه في الطبق. الخطة بدائل، مع الأخصائي، بتخليها تاكل."
+        },
+        {
+          q: "What does the salt substitute tell you about her understanding?",
+          qAr: "بديل الملح بيقولك ايه عن فهمها؟",
+          a: "That she is trying to follow advice and has been caught by a product that sounds healthy. It is a teaching moment, not a reason to scold her.",
+          aAr: "إنها بتحاول تمشي على النصيحة ووقعت في منتج شكله صحي. دي فرصة تعليم، مش سبب تلومها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-010",
@@ -1951,7 +2228,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "وجبات صغيرة متكررة قليلة الدهون لأمراض المرارة والبنكرياس"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 58-year-old man is reviewed two weeks after a heart attack. His LDL cholesterol is 4.9 and his triglycerides are 2.8. He cooks with ghee, eats fried food most days, and has pastries with his tea. He also gets a sharp pain under his right ribs after heavy fatty meals, and an ultrasound has shown gallstones. He asks whether he should cut out all fat.",
+      patientAr: "راجل 58 سنة بيتابع بعد اسبوعين من جلطة قلب. الـ LDL بتاعه 4.9 والدهون الثلاثية 2.8. بيطبخ بالسمن، وبياكل مقلي أغلب الأيام، ومع الشاي حلويات. وكمان بيحس بألم حاد تحت ضلوعه اليمين بعد الوجبات الدسمة، والسونار ورّى حصوات مرارة. بيسأل لو لازم يشيل الدهون كلها.",
+      vitals: [
+        {
+          label: "LDL cholesterol",
+          labelAr: "كوليسترول LDL",
+          value: "4.9 mmol/L"
+        },
+        {
+          label: "Triglycerides",
+          labelAr: "الدهون الثلاثية",
+          value: "2.8 mmol/L"
+        },
+        {
+          label: "HDL",
+          labelAr: "الكوليسترول الحميد",
+          value: "0.9 mmol/L"
+        },
+        {
+          label: "BMI",
+          labelAr: "مؤشر كتلة الجسم",
+          value: "31"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "96 kg"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "138/84 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "76/min"
+        },
+        {
+          label: "Gallstones",
+          labelAr: "حصوات المرارة",
+          value: "seen on ultrasound"
+        }
+      ],
+      reasoningEn: "Not all fat is the same problem. Saturated fat - ghee, butter, fatty meat, pastries - and trans fat raise LDL the most, while olive oil, nuts and oily fish are unsaturated and belong in a heart-healthy diet. So the instruction is swap, not remove: cutting every fat out would take out the oils that help him and leave the pastries in place. His gallbladder adds a second reason to change the pattern rather than the total: large fatty meals are what trigger biliary pain, so regular smaller meals with less saturated fat help both problems at once.",
+      reasoningAr: "مش كل الدهون نفس المشكلة. الدهون المشبعة - السمنة والزبدة واللحوم الدسمة والحلويات - والدهون المتحولة بترفع LDL أكتر حاجة، بينما زيت الزيتون والمكسرات والسمك الدهني غير مشبعة وليها مكان في أكل صحي للقلب. فالتعليم تبديل مش شيل: شيل كل الدهون هيشيل الزيوت المفيدة ويسيب الحلويات مكانها. ومرارته بتضيف سبب تاني لتغيير النمط مش الكمية: الوجبات الدسمة الكبيرة هي اللي بتفتح ألم المرارة، فوجبات أصغر منتظمة بدهون مشبعة أقل بتساعد المشكلتين مع بعض.",
+      steps: [
+        {
+          en: "Take a real diet history: what he cooks with, how often he fries, what he eats between meals, and how much alcohol, because alcohol raises triglycerides.",
+          ar: "خد تاريخ أكل حقيقي: بيطبخ بإيه، وبيسوي إيه مقلي وكام مرة، وبياكل ايه بين الوجبات، وقد ايه كحول، لأن الكحول بيرفع الدهون الثلاثية."
+        },
+        {
+          en: "Explain the fat types with his own foods on the table: ghee, butter and pastries are the saturated and trans sources to cut down; olive oil, nuts and oily fish are the replacements.",
+          ar: "اشرح أنواع الدهون على أكله هو: السمنة والزبدة والحلويات مصادر مشبعة ومتحولة تتقلل؛ وزيت الزيتون والمكسرات والسمك الدهني هي البدائل."
+        },
+        {
+          en: "Make it swaps he can cook: grill or oven instead of frying, olive oil instead of ghee, fruit or nuts instead of pastries, and a smaller plate at the fatty meal that triggers his gallbladder pain.",
+          ar: "خليها بدائل يقدر يطبخها: شوي أو فرن بدل القلي، وزيت زيتون بدل السمنة، وفاكهة أو مكسرات بدل الحلويات، وطبق أصغر في الوجبة الدسمة اللي بتفتح ألم مرارته."
+        },
+        {
+          en: "Teach label reading for the words that matter: 'partially hydrogenated' for trans fat, and the saturated fat figure per 100 g.",
+          ar: "علّمه يقرا الليبل على الكلمات المهمة: \"مهدرج جزئيًا\" للدهون المتحولة، ورقم الدهون المشبعة لكل 100 جرام."
+        },
+        {
+          en: "Refer to the dietitian for a plan that fits his cooking and his culture, and give the lipid results and the gallstone history with the referral.",
+          ar: "حوّل للأخصائي لخطة تناسب طبخه وأكله، وابعت نتايج الدهون وتاريخ المرارة مع التحويل."
+        },
+        {
+          en: "Record what he actually agreed to change, and set the review of his lipids and weight with the team rather than leaving it open.",
+          ar: "سجّل هو وافق يغيّر ايه فعلًا، وحدد مراجعة الدهون والوزن مع الفريق بدل ما تسيبها مفتوحة."
+        },
+        {
+          en: "Answer his question directly: no, he should not cut out all fat, and explain what to cut and what to keep.",
+          ar: "جاوب سؤاله مباشرة: لأ، ما يشيلش الدهون كلها، واشرح ايه يتشال وايه يفضل."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling him to remove all fat, including olive oil and fish, which loses the protective fats.",
+          ar: "تقوله يشيل الدهون كلها، بما فيها زيت الزيتون والسمك، فبتخسر الدهون المفيدة."
+        },
+        {
+          en: "Assuming 'light' or 'low fat' products are automatically fine, when many are high in sugar and starch.",
+          ar: "تفترض إن منتجات \"لايت\" أو \"قليل الدسم\" تمام لوحدها، وكثير منها عالي سكر ونشويات."
+        },
+        {
+          en: "Ignoring the pastries because he does not think of them as fat.",
+          ar: "تتجاهل الحلويات لأنه مش حاسبها دهون."
+        },
+        {
+          en: "Missing the alcohol when the triglycerides are high.",
+          ar: "تفوّت الكحول والدهون الثلاثية عالية."
+        },
+        {
+          en: "Telling him to eat one large low-fat meal a day, which still triggers his gallbladder.",
+          ar: "تقوله ياكل وجبة كبيرة واحدة قليلة الدسم في اليوم، وده لسه بيفتح مرارته."
+        }
+      ],
+      escalate: [
+        {
+          en: "Chest pain, breathlessness or a cold sweat after a recent heart attack is an emergency and needs the emergency team immediately.",
+          ar: "ألم صدر، أو نهجان، أو عرق بارد بعد جلطة قلب حديثة طارئ ومحتاج فريق الطوارئ فورًا."
+        },
+        {
+          en: "Right upper abdominal pain with fever or yellowing of the eyes needs urgent review, because that can be an infected bile duct.",
+          ar: "ألم أعلى يمين البطن مع حرارة أو اصفرار العينين محتاج مراجعة عاجلة، لأن ده ممكن يكون التهاب قناة مرارية."
+        },
+        {
+          en: "Very high triglycerides - above about 10 mmol/L - carry a risk of pancreatitis and need medical review, not diet advice alone.",
+          ar: "دهون ثلاثية عالية جدًا - فوق حوالي 10 - بتحمل خطر التهاب بنكرياس ومحتاجة مراجعة طبية، مش نصيحة أكل بس."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is 'cut out all fat' the wrong answer?",
+          qAr: "ليه \"شيل الدهون كلها\" إجابة غلط؟",
+          a: "Because the fats that raise LDL most are saturated and trans fats, while unsaturated oils and fish fats are part of a heart-healthy diet. Removing everything removes the help and keeps the habit that caused the problem.",
+          aAr: "لأن الدهون اللي بترفع LDL أكتر هي المشبعة والمتحولة، بينما الزيوت غير المشبعة ودهون السمك جزء من أكل صحي للقلب. شيل كل حاجة بيشيل المساعدة ويسيب العادة اللي عملت المشكلة."
+        },
+        {
+          q: "How do his gallstones change the advice?",
+          qAr: "حصوات مرارته بتغيّر النصيحة إزاي؟",
+          a: "They add the pattern of eating to the type of fat. Large fatty meals are what set off biliary pain, so smaller regular meals with less saturated fat help the gallbladder and the cholesterol at the same time.",
+          aAr: "بتضيف نمط الأكل لنوع الدهون. الوجبات الدسمة الكبيرة هي اللي بتفتح ألم المرارة، فوجبات أصغر منتظمة بدهون مشبعة أقل بتساعد المرارة والكوليسترول في نفس الوقت."
+        },
+        {
+          q: "What would you check before blaming the diet for his triglycerides?",
+          qAr: "هتشيك على ايه قبل ما تلوم الأكل على الدهون الثلاثية؟",
+          a: "Alcohol intake, his glucose and HbA1c, his weight trend, and any medicines that raise triglycerides. High triglycerides usually have more than one driver.",
+          aAr: "شرب الكحول، والسكر والهيموجلوبين السكري، واتجاه وزنه، وأي أدوية بترفع الدهون الثلاثية. الدهون الثلاثية العالية عادة ليها أكتر من سبب."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-011",
@@ -2051,7 +2462,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "اجمع التغذية مع تخفيف الضغط ومكافحة العدوى"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 68-year-old woman is on day five after abdominal surgery. The middle of her wound has opened by about two centimetres, with slough in the gap. She has been eating very little since the operation, and she takes prednisolone for a chronic condition. Her albumin is 27, her haemoglobin is 102 and her glucose is 8.9. She weighs 58 kg and is 160 cm tall.",
+      patientAr: "سيدة 68 سنة في اليوم الخامس بعد عملية بطن. وسط جرحها اتفتح حوالي 2 سنتيمتر، وفيه إفرازات في الفتحة. بتاكل قليل جدًا من العملية، وبتاخد بريدنيزولون لحالة مزمنة. ألبومينها 27، والهيموجلوبين 102، والسكر 8.9. وزنها 58 كيلو وطولها 160.",
+      vitals: [
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "58 kg"
+        },
+        {
+          label: "Height",
+          labelAr: "الطول",
+          value: "160 cm"
+        },
+        {
+          label: "BMI",
+          labelAr: "مؤشر كتلة الجسم",
+          value: "22.7"
+        },
+        {
+          label: "Albumin",
+          labelAr: "الألبومين",
+          value: "27 g/L"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "102 g/L"
+        },
+        {
+          label: "Glucose",
+          labelAr: "السكر",
+          value: "8.9 mmol/L"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "38.2 C"
+        },
+        {
+          label: "Wound",
+          labelAr: "الجرح",
+          value: "2 cm dehiscence with slough"
+        }
+      ],
+      reasoningEn: "Repair needs raw material: protein for collagen and new tissue, vitamin C for the collagen itself, and zinc as a cofactor - but only a deficiency is worth treating, and large zinc doses for weeks cause their own harm. Her wound is opening while she eats little, takes a steroid that slows healing, and runs a glucose of 8.9 that gives bacteria an advantage. So the answer is not a better dressing: it is feeding her to a protein target the dietitian sets - recognised planning ranges for a stressed patient are higher than for a well one, and the local protocol governs - controlling her glucose, and getting the surgical team to look at the wound.",
+      reasoningAr: "الإصلاح محتاج مواد خام: بروتين للكولاجين والنسيج الجديد، وفيتامين سي للكولاجين نفسه، والزنك عامل مساعد - بس النقص هو اللي يستحق العلاج، وجرعات الزنك الكبيرة لأسابيع بتعمل ضررها. جرحها بيتفتح وهي بتاكل قليل، وبتاخد كورتيزون بيبطأ الالتئام، وسكرها 8.9 بيدي البكتيريا ميزة. فالإجابة مش ضمادة أحسن: هي تغذيتها لهدف بروتين يحدده الأخصائي - المدى المعروف للتخطيط في المريض المجهد أعلى من المريض المستقر، والبروتوكول المحلي بيحكم - والتحكم في سكرها، ومراجعة الجرح من فريق الجراحة.",
+      steps: [
+        {
+          en: "Assess and report the wound: measure the gap, describe the slough, look for infection, and tell the surgical team the same day rather than just redressing it.",
+          ar: "قيّم وبلّغ عن الجرح: قيس الفتحة، ووصف الإفرازات، وابحث عن عدوى، وبلّغ فريق الجراحة نفس اليوم بدل ما تغيّر الضمادة وخلاص."
+        },
+        {
+          en: "Nutrition-screen her and refer to the dietitian, with the intake, the weight trend and the albumin in the referral.",
+          ar: "اعمل مسح تغذية وحوّل للأخصائي، ومع التحويل المدخول واتجاه الوزن والألبومين."
+        },
+        {
+          en: "Ask for the protein and energy target in writing, and offer it in the way she can actually take it: small portions, nourishing drinks between meals, and a supplement if the dietitian orders one.",
+          ar: "اطلب هدف البروتين والطاقة مكتوب، وقدمه بالطريقة اللي تقدر تاخده بيها: حصص صغيرة، ومشروبات مغذية بين الوجبات، ومكمل لو الأخصائي كتبه."
+        },
+        {
+          en: "Record everything she eats and drinks, because a food chart is the only way to know whether the plan is reaching her.",
+          ar: "سجّل كل اللي بتاكله وتشربه، لأن كارت الأكل هو الطريقة الوحيدة تعرف بيها إذا كانت الخطة واصلاها."
+        },
+        {
+          en: "Give vitamin C and zinc only as prescribed, and question any long-term high-dose zinc, which is not a wound-healing shortcut.",
+          ar: "ادي فيتامين سي والزنك زي ما اتكتبوا بس، واسأل عن أي زنك بجرعة عالية طويل المدى، لأنه مش اختصار لالتئام الجرح."
+        },
+        {
+          en: "Work on the glucose with the team, since high glucose impairs healing and raises infection risk, and document the readings.",
+          ar: "اشتغل على السكر مع الفريق، لأن السكر العالي بيضر الالتئام وبيرفع خطر العدوى، وسجّل القراءات."
+        },
+        {
+          en: "Keep her wound care, pressure relief and mobility in the plan, and hand over the nutrition target with the wound description.",
+          ar: "حافظ على العناية بالجرح وتخفيف الضغط والحركة في الخطة، وسلّم هدف التغذية مع وصف الجرح."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Changing the dressing every day and never asking why the wound opened.",
+          ar: "تغيّر الضمادة كل يوم وما تسألش ليه الجرح اتفتح."
+        },
+        {
+          en: "Giving high-dose zinc for weeks as a wound-healing shortcut without a deficiency.",
+          ar: "تدي زنك بجرعة عالية لأسابيع كاختصار للالتئام بدون نقص."
+        },
+        {
+          en: "Ignoring the steroid and the glucose as reasons the wound is not healing.",
+          ar: "تتجاهل الكورتيزون والسكر كأسباب لعدم الالتئام."
+        },
+        {
+          en: "Writing 'poor intake' with no food chart and no target.",
+          ar: "تكتب \"مدخول ضعيف\" بدون كارت أكل ولا هدف."
+        },
+        {
+          en: "Leaving the dehiscence for the routine dressing round instead of telling the surgical team.",
+          ar: "تسيب فتح الجرح لجولة الضمادات الروتينية بدل إبلاغ فريق الجراحة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A wound that opens further, or bowel or tissue appearing in the gap, is an emergency and needs the surgical team immediately.",
+          ar: "جرح بيتفتح أكتر، أو ظهور معاء أو نسيج في الفتحة، طارئ ومحتاج فريق الجراحة فورًا."
+        },
+        {
+          en: "Fever, spreading redness, a new smell or pus needs the surgical team the same hour, because a wound infection after abdominal surgery can go deep.",
+          ar: "حرارة، أو حمرة بتتوسع، أو ريحة جديدة، أو صديد محتاج فريق الجراحة في نفس الساعة، لأن عدوى الجرح بعد عملية بطن ممكن توصل لجوه."
+        },
+        {
+          en: "A glucose that stays high, or a falling haemoglobin with breathlessness, needs the team the same shift.",
+          ar: "سكر بيفضل عالي، أو هيموجلوبين بينزل مع نهجان، محتاج الفريق في نفس الشيفت."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is the dressing not the answer here?",
+          qAr: "ليه الضمادة مش الإجابة هنا؟",
+          a: "Because the tissue is failing to build, not failing to be covered. A clean dressing cannot make collagen; protein, vitamin C, glucose control and a working blood supply do, and she has deficits in several of them.",
+          aAr: "لأن النسيج بيفشل في البناء مش في التغطية. الضمادة النضيفة مش بتعمل كولاجين؛ البروتين وفيتامين سي وضبط السكر وإمداد دم شغال هما اللي بيعملوه، وهي عندها نقص في كذا واحد منهم."
+        },
+        {
+          q: "Why does the steroid matter for her nutrition plan?",
+          qAr: "ليه الكورتيزون مهم لخطة تغذيتها؟",
+          a: "Because steroids slow wound healing and raise glucose, so the same intake produces a worse result. It is a reason to aim higher on protein and to watch the glucose closely, not a reason to give up.",
+          aAr: "لأن الكورتيزون بيبطأ التئام الجرح وبيرفع السكر، فنفس المدخول بيدي نتيجة أوحش. ده سبب إنك تستهدف بروتين أعلى وتراقب السكر بتركيز، مش سبب تستسلم."
+        },
+        {
+          q: "Why not just give a high zinc supplement to be safe?",
+          qAr: "ليه ما نديش مكمل زنك بجرعة عالية للاحتياط؟",
+          a: "Because zinc helps only when there is a deficiency, and large doses for weeks interfere with copper and cause harm. Supplements follow a deficiency or an order, not a hope.",
+          aAr: "لأن الزنك بيساعد بس لما يكون فيه نقص، والجرعات الكبيرة لأسابيع بتعارض النحاس وبتضر. المكملات بتمشي على نقص أو أمر، مش على أمل."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-012",
