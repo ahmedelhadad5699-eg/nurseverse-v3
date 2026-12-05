@@ -1,4 +1,5 @@
-import { CLINICAL_REGISTRY, registrySummary, reviewRequired, scenarioRecord, skillRecord } from './clinicalRegistry';
+import { sourceById } from '../content/sources';
+import { CLINICAL_REGISTRY, REVIEW_ITEM_SOURCE, registrySummary, reviewRequired, scenarioRecord, skillRecord } from './clinicalRegistry';
 import { SKILLS } from './skills';
 import { SCENARIOS } from './scenarios';
 import { isReviewRequired } from '../engine/clinicalReview';
@@ -27,19 +28,33 @@ describe('clinical registry', () => {
     }
   });
 
-  it('carries the source lesson as the reference for a scenario', () => {
-    const dka = SCENARIOS.find((s) => s.id === 'vp-dka') ?? SCENARIOS[0];
-    expect(scenarioRecord(dka).reference).toBe(dka.sourceLessonIds[0]);
+  it('cites the verified document for a scenario', () => {
+    const dka = SCENARIOS.find((s) => s.id.startsWith('vp-dka')) ?? SCENARIOS[0];
+    const record = scenarioRecord(dka);
+    expect(record.reference).toMatch(/^https:\/\//);
+    expect(record.source).toContain(record.reference ?? '');
+    expect(dka.sourceLessonIds?.[0]).toBeTruthy();
   });
 
-  it('carries the first reference of a skill and its competency ids', () => {
+  it('cites the verified document for a skill and keeps its competency ids', () => {
     const skill = SKILLS[0];
     const record = skillRecord(skill);
-    expect(record.reference).toBe(skill.references[0]);
+    expect(record.reference).toMatch(/^https:\/\//);
+    expect(record.source).toContain('WHO');
     expect(record.competencyIds).toEqual(skill.competencyIds);
   });
 
   it('keeps reviewRequired equal to the registry minus approved content', () => {
     expect(reviewRequired()).toHaveLength(CLINICAL_REGISTRY.length);
   });
+});
+
+test('every review item cites a verified source with a link', () => {
+  for (const record of CLINICAL_REGISTRY) {
+    const doc = sourceById(REVIEW_ITEM_SOURCE[record.id] ?? '');
+    expect(doc).toBeDefined();
+    expect(record.source).toContain(doc!.url);
+    expect(record.reference).toBe(doc!.url);
+    expect(doc!.verifiedOn).toBe('2026-12-05');
+  }
 });
