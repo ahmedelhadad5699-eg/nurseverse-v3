@@ -6,7 +6,7 @@
 // engine runs in extractive fallback mode, which is a fully working product:
 // answers still come from NurseVerse content, just without a language model.
 
-export type AiProviderId = 'groq' | 'openrouter' | 'google' | 'none';
+export type AiProviderId = 'groq' | 'openrouter' | 'google' | 'proxy' | 'none';
 
 // Metro only inlines a literal `process.env.EXPO_PUBLIC_*` reference, so each key
 // is read through its own literal. Reading process.env into a variable first
@@ -21,8 +21,26 @@ export const AI_KEYS = {
   google: readKey(process.env.EXPO_PUBLIC_GOOGLE_AI_KEY),
 };
 
+/**
+ * The proxy: the web build carries no provider key, so it asks the Supabase Edge
+ * Function instead and the key stays on the server. The app key below is the
+ * project's publishable key, which is public by design; it identifies the client
+ * to the function, it does not grant access to any data.
+ */
+export const AI_PROXY = {
+  url: readKey(process.env.EXPO_PUBLIC_AI_PROXY_URL),
+  appKey: readKey(process.env.EXPO_PUBLIC_SUPABASE_APP_KEY),
+};
+
+/** One id per app session, so the proxy can rate-limit a single learner. */
+export const AI_SESSION_ID = `s-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+
+export function hasProxy(): boolean {
+  return AI_PROXY.url.length > 0 && AI_PROXY.appKey.length > 0;
+}
+
 /** Order in which providers are tried when more than one is configured. */
-export const PROVIDER_ORDER: Exclude<AiProviderId, 'none'>[] = ['groq', 'openrouter', 'google'];
+export const PROVIDER_ORDER: Exclude<AiProviderId, 'none'>[] = ['groq', 'openrouter', 'google', 'proxy'];
 
 /** Models used per provider (free tiers). Override with EXPO_PUBLIC_AI_MODEL. */
 export const AI_MODELS = {
@@ -48,7 +66,7 @@ export const AI_ENDPOINTS = {
 
 /** Which providers have a key right now. */
 export function configuredProviders(): Exclude<AiProviderId, 'none'>[] {
-  return PROVIDER_ORDER.filter((id) => AI_KEYS[id].length > 0);
+  return PROVIDER_ORDER.filter((id) => (id === 'proxy' ? hasProxy() : AI_KEYS[id].length > 0));
 }
 
 /** The first provider that can be called, or 'none' when the engine must fall back. */

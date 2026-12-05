@@ -8,7 +8,7 @@
 // A provider never throws on quota or network failure: it returns null so the
 // engine can move to the next provider, and finally to the extractive fallback.
 
-import { AI_ENDPOINTS, AI_KEYS, AI_MODELS, GOOGLE_MODEL_FALLBACKS, PROVIDER_ORDER } from './config';
+import { AI_ENDPOINTS, AI_KEYS, AI_MODELS, AI_PROXY, AI_SESSION_ID, GOOGLE_MODEL_FALLBACKS, PROVIDER_ORDER, hasProxy } from './config';
 import type { AiMessage, AiProvider, AiRequestOptions } from './types';
 
 type ChatResponse = {
@@ -95,10 +95,54 @@ const googleProvider: AiProvider = {
   },
 };
 
+/**
+ * The proxy provider. It speaks to the NurseVerse Edge Function, which holds the
+ * provider key on the server, applies the safety policy, rate-limits the caller
+ * and records usage. The browser never sees a model key.
+ */
+export function makeProxyProvider(config: { url: string; appKey: string; sessionId: string }): AiProvider {
+  return {
+  id: 'proxy',
+  isConfigured: () => config.url.length > 0 && config.appKey.length > 0,
+  complete: async (messages, opts) => {
+    try {
+      const res = await fetch(config.url, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${config.appKey}`,
+          'x-nv-app': config.appKey,
+          'x-nv-session': config.sessionId,
+        },
+        body: JSON.stringify({
+          messages,
+          temperature: opts?.temperature ?? 0.2,
+          maxTokens: opts?.maxTokens ?? 600,
+        }),
+      });
+      if (!res.ok) return null;
+      const data = (await res.json()) as { text?: string; model?: string };
+      const text = data.text?.trim();
+      if (!text) return null;
+      return { text, model: data.model ?? 'proxy' };
+    } catch {
+      return null;
+    }
+  },
+  };
+}
+
+const proxyProvider: AiProvider = makeProxyProvider({
+  url: AI_PROXY.url,
+  appKey: AI_PROXY.appKey,
+  sessionId: AI_SESSION_ID,
+});
+
 export const PROVIDERS: Record<string, AiProvider> = {
   groq: openAiCompatibleProvider('groq'),
   openrouter: openAiCompatibleProvider('openrouter'),
   google: googleProvider,
+  proxy: proxyProvider,
 };
 
 /** Providers that have a key, in the order they will be tried. */

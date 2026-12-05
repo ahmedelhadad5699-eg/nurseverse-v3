@@ -154,13 +154,16 @@ Deno.serve(async (req: Request) => {
 
   const started = Date.now();
   const key = Deno.env.get('GOOGLE_AI_KEY') ?? '';
-  const anonKey = Deno.env.get('SUPABASE_ANON_KEY') ?? '';
+  // The platform exposes the project's client key under either name depending
+  // on how the project was created: the legacy anon key or the publishable key.
+  const appKeys = [Deno.env.get('SUPABASE_ANON_KEY'), Deno.env.get('SUPABASE_PUBLISHABLE_KEY')]
+    .filter((value): value is string => Boolean(value && value.length > 0));
   const serviceKey = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY') ?? '';
   const url = Deno.env.get('SUPABASE_URL') ?? '';
   if (!key || !url || !serviceKey) return json({ error: 'proxy_not_configured' }, 503, origin);
 
   // 2. project gate
-  if (!anonKey || req.headers.get('x-nv-app') !== anonKey) {
+  if (!appKeys.length || !appKeys.includes(req.headers.get('x-nv-app') ?? '')) {
     return json({ error: 'unauthorized' }, 401, origin);
   }
   const session = cleanText(req.headers.get('x-nv-session'), 64) || 'anon';
@@ -175,10 +178,18 @@ Deno.serve(async (req: Request) => {
   } catch {
     return json({ error: 'invalid_json' }, 400, origin);
   }
+  // Size is checked on what the caller sent, before any trimming, so a huge
+  // body is rejected instead of silently truncated.
+  const rawChars = Array.isArray(payload.messages)
+    ? (payload.messages as { content?: unknown }[]).reduce(
+        (n, m) => n + (typeof m?.content === 'string' ? m.content.length : 0),
+        0,
+      )
+    : 0;
+  if (rawChars > MAX_CHARS) return json({ error: 'too_long' }, 413, origin);
   const messages = validMessages(payload.messages);
   if (!messages.length) return json({ error: 'no_messages' }, 400, origin);
   const promptChars = messages.reduce((n, m) => n + m.content.length, 0);
-  if (promptChars > MAX_CHARS) return json({ error: 'too_long' }, 413, origin);
   const temperature = Math.min(Math.max(Number(payload.temperature ?? 0.2) || 0.2, 0), 0.8);
   const maxTokens = Math.min(Math.max(Number(payload.maxTokens ?? 600) || 600, 64), MAX_TOKENS_CAP);
 
