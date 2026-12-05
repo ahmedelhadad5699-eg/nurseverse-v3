@@ -5536,7 +5536,7 @@ export const LEVEL_09_CONTENT: Lesson[] = [
         },
         {
           en: "Letting her take a step on the leg to see how it feels.",
-          ar: "تسي بها تاخد خطوة على الرجل عشان تشوف إحساسها."
+          ar: "تسيبتها تاخد خطوة على الرجل عشان تشوف إحساسها."
         },
         {
           en: "Not checking the pulses and the sensation because the frame is on.",
@@ -6887,7 +6887,145 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "أبلغ عن ضعف وخدر وتغير المثانة أو الأمعاء"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 40-year-old man comes to the clinic with lower back pain for three weeks after lifting a heavy box. The pain is in the lower back and spreads to his buttock, it is worse when he bends and better when he walks. He has no numbness, no weakness, and no problems with his waterworks or bowels. He asks for a scan and for two weeks off work.",
+      patientAr: "راجل 40 سنة جاي العيادة بوجع في أسفل ضهره من تلات أسابيع بعد ما شال كرتونة تقيلة. الوجع في أسفل الضهر وبينتشر لطيزه، بيوحّش لما ينحني وأحسن لما يمشي. مفيش تنميل ولا ضعف ولا مشاكل في البول أو البراز. بيطلب أشعة وأسبوعين أجازة.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "128/80 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "76/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Pain score",
+          labelAr: "درجة الألم",
+          value: "5/10 on bending"
+        },
+        {
+          label: "Straight leg raise",
+          labelAr: "رفع الرجل المستقيمة",
+          value: "negative both sides"
+        },
+        {
+          label: "Power",
+          labelAr: "القوة",
+          value: "5/5 both legs"
+        },
+        {
+          label: "Sensation",
+          labelAr: "الإحساس",
+          value: "intact"
+        },
+        {
+          label: "Reflexes",
+          labelAr: "المنعكسات",
+          value: "normal"
+        }
+      ],
+      reasoningEn: "Mechanical low back pain after lifting, worse on bending and better on walking, with a normal neurological examination and no bladder or bowel symptoms, is the commonest back pain there is and it does not need a scan. The scan is not withheld to save money: in a patient without red flags it finds changes that are common in people with no pain at all, and it leads to worry and treatments he does not need. What works is staying active, avoiding bed rest, and a graded return rather than two weeks lying down, because bed rest makes backs stiffer and slower to recover. The red flags are the reason to examine and ask: numbness in the saddle area, trouble passing urine, weakness in both legs, a fever, unexplained weight loss, a history of cancer, or a fall - and those change everything.",
+      reasoningAr: "وجع ميكانيكي في أسفل الضهر بعد شيل، بيوحّش بالانحناء وأحسن بالمشي، مع فحص عصبي طبيعي ومفيش أعراض بول أو براز = أشهر وجع ضهر موجود ومش محتاج أشعة. الأشعة مش بتتمنع توفيرًا: في مريض بدون علامات خطر بتلاقي تغيرات شائعة في ناس سليمة تمامًا، وبتوصل لقلق وعلاجات مش محتاجها. اللي بيشتغل إنه يفضل متحرك، ويبعد عن الرقاد، ويرجع بالتدريج مش أسبوعين نايم، لأن الرقاد بيخلي الضهر أتقل وأبطأ في التحسن. علامات الخطر هي سبب الفحص والسؤال: تنميل في منطقة السرج، أو صعوبة في البول، أو ضعف في الرجلين، أو حرارة، أو نزول وزن غير مفسر، أو تاريخ سرطان، أو وقعة - ودول بيغيروا كل حاجة.",
+      steps: [
+        {
+          en: "Ask the red flag questions directly and record the answers: saddle numbness, bladder or bowel change, weakness in both legs, a fever, weight loss, a history of cancer, a fall, and night pain that wakes him.",
+          ar: "اسأل أسئلة الخطر مباشرة وسجّل الأجوبة: تنميل في منطقة السرج، أو تغير في البول أو البراز، أو ضعف في الرجلين، أو حرارة، أو نزول وزن، أو تاريخ سرطان، أو وقعة، أو وجع ليلي بيصحيه."
+        },
+        {
+          en: "Do and record the neurological examination of the legs, including the power, the sensation, the reflexes and the straight leg raise, because the examination is what makes the history safe.",
+          ar: "اعمل وسجّل الفحص العصبي للرجلين، بما فيه القوة والإحساس والمنعكسات ورفع الرجل، لأن الفحص هو اللي بيخلي التاريخ آمن."
+        },
+        {
+          en: "Report the picture and the absence of red flags to the doctor, and ask for the plan the protocol names, including the physiotherapy referral.",
+          ar: "بلّغ الطبيب بالصورة وغياب علامات الخطر، واطلب الخطة اللي البروتوكول بيسميها، بما فيها الإحالة للعلاج الطبيعي."
+        },
+        {
+          en: "Explain why the scan is not needed now, in plain words, and what would make it necessary, because a patient who does not understand this will go and pay for one.",
+          ar: "اشرح ليه الأشعة مش محتاجة دلوقتي بكلام بسيط، وإيه اللي يخليها ضرورية، لأن مريض مش فاهم ده هيروح يدفع فيها."
+        },
+        {
+          en: "Answer the work question properly: staying at work or returning with modified duties beats two weeks in bed, and bed rest is not a treatment.",
+          ar: "جاوب سؤال الشغل صح: إنه يفضل في شغله أو يرجع بواجبات معدلة أحسن من أسبوعين في السرير، والرقاد مش علاج."
+        },
+        {
+          en: "Cover the pain relief the protocol allows, the heat and the activity he can do, and that the aim is to keep moving within what the pain allows.",
+          ar: "غطِّ تسكين الألم اللي البروتوكول بيسمح بيه، والحرارة والنشاط اللي يقدر يعمله، وإن الهدف إنه يفضل متحرك في حدود الوجع."
+        },
+        {
+          en: "Teach the lifting he will do at work: close to the body, knees bent, no twisting, and asking for help with the heavy loads.",
+          ar: "علّمه طريقة الشيل اللي هيعملها في شغله: قريب من جسمه، والركب مثنية، ومفيش لف، ويطلب مساعدة في الأحمال التقيلة."
+        },
+        {
+          en: "Record what was taught, the plan and the review point, and make sure he knows the red flags that mean come back the same day.",
+          ar: "سجّل اللي اتعلم والخطة ونقطة المراجعة، واتأكد إنه عارف علامات الخطر اللي معناها يرجع نفس اليوم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Ordering a scan because he asked for one.",
+          ar: "تطلب أشعة لأنه طلبها."
+        },
+        {
+          en: "Telling him to rest in bed for two weeks.",
+          ar: "تقول له يرتاح في السرير أسبوعين."
+        },
+        {
+          en: "Not asking about bladder and bowel function.",
+          ar: "ما تسألش عن البول والبراز."
+        },
+        {
+          en: "Giving a strong opioid as the first treatment for mechanical back pain.",
+          ar: "تدي أفيون قوي كأول علاج لوجع ضهر ميكانيكي."
+        },
+        {
+          en: "Not examining the legs because the pain is in the back.",
+          ar: "ما تفحصش الرجلين لأن الوجع في الضهر."
+        }
+      ],
+      escalate: [
+        {
+          en: "Numbness in the saddle area, trouble passing urine or stool incontinence, or weakness in both legs is a surgical emergency and needs assessment the same hour.",
+          ar: "تنميل في منطقة السرج، أو صعوبة في البول، أو سلس براز، أو ضعف في الرجلين، طوارئ جراحية ومحتاجة تقييم نفس الساعة."
+        },
+        {
+          en: "A fever with back pain, or a history of cancer with new back pain, needs urgent review for infection or spread.",
+          ar: "حرارة مع وجع ضهر، أو تاريخ سرطان مع وجع ضهر جديد، محتاج مراجعة عاجلة لعدوى أو انتشار."
+        },
+        {
+          en: "Severe pain after a fall, or pain with a loss of height in an older person, needs assessment for a fracture.",
+          ar: "وجع شديد بعد وقعة، أو وجع مع نقص طول في كبير، محتاج تقييم لكسر."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why no scan when the pain is this bad?",
+          qAr: "ليه مفيش أشعة والوجع بالشكل ده؟",
+          a: "Because in a patient with no red flags the scan usually shows the wear that most adults have without any pain, and that finding leads to worry, more tests and treatments that do not help. The examination is what decides whether there is something to look for.",
+          aAr: "لأن في مريض بدون علامات خطر الأشعة عادة بتوضح تأكل عند معظم الكبار بدون أي وجع، والنتيجة دي بتوصل لقلق وتحاليل أكتر وعلاجات مش بتساعد. الفحص هو اللي بيقرر هل فيه حاجة تتدور عليها."
+        },
+        {
+          q: "Why is bed rest wrong?",
+          qAr: "ليه الرقاد غلط؟",
+          a: "Because a back that stays still gets stiffer and the muscles weaken, and the evidence is that staying active recovers faster and returns people to work sooner. Rest beyond a day or two is the thing that turns a short episode into a long one.",
+          aAr: "لأن الضهر اللي بيفضل ساكن بيتيبس والعضل بيضعف، والدليل إن الحركة بترجع أسرع وبترجع الناس لشغلهم أسرع. الراحة أكتر من يوم أو اتنين هي اللي بتحول نوبة قصيرة لواحدة طويلة."
+        },
+        {
+          q: "What would make you stop and call for help?",
+          qAr: "ايه اللي يخليك تقف وتطلب مساعدة؟",
+          a: "Saddle numbness, trouble passing urine, weakness in both legs, or a fever with the back pain. Those are the signs that this is not a mechanical back pain, and they need assessment within hours, not weeks.",
+          aAr: "تنميل في منطقة السرج، أو صعوبة في البول، أو ضعف في الرجلين، أو حرارة مع وجع الضهر. دي علامات إن ده مش وجع ميكانيكي، ومحتاجة تقييم في ساعات مش أسابيع."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-030",
@@ -6987,7 +7125,145 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "تأهيل مبكر ودعم نفسي"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 28-year-old man is brought in after a fall from a height at a building site. He has a spinal injury at the level of the chest and cannot move or feel his legs. He is on a board with his neck held still. He is awake and asking whether he will walk again. He has a headache and his face is flushed and sweaty.",
+      patientAr: "راجل 28 سنة جاي بعد وقعة من ارتفاع في موقع بناء. عنده إصابة في العمود الفقري عند مستوى الصدر ومش قادر يحرك أو يحس رجليه. على لوح ورقبته متمسكة. صاحي وبيسأل هيقدر يمشي تاني. عنده صداع ووشه محمر وعرقان.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "168/96 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "54/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "22/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "94% on air"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.1 C"
+        },
+        {
+          label: "Neurological level",
+          labelAr: "المستوى العصبي",
+          value: "T6, no leg movement"
+        },
+        {
+          label: "Bladder",
+          labelAr: "المثانة",
+          value: "distended, catheter not in"
+        },
+        {
+          label: "Skin",
+          labelAr: "الجلد",
+          value: "sacrum pink, no break"
+        }
+      ],
+      reasoningEn: "A spinal injury is managed from the first minute as if the spine is still unstable, because movement at the injured level can turn a partial injury into a complete one. The headache, the flushed sweaty face, the very high blood pressure and the slow pulse together are the pattern of a reflex the body cannot control below the injury, and with a full bladder it is the commonest trigger - so the catheter is not a comfort measure, it is the treatment. Everything below the level of the injury has lost its sensation, so his skin, his bladder, his bowels and his temperature need to be managed by someone else, and pressure areas form in hours. His question about walking deserves honesty and timing: the answer belongs to the team after the imaging, and what the nurse can say is what is being done now.",
+      reasoningAr: "إصابة العمود الفقري بتتعامل من أول دقيقة كأن العمود لسه غير ثابت، لأن الحركة عند المستوى المصاب ممكن تحول إصابة جزئية لكاملة. الصداع والوش المحمر العرقان والضغط العالي جدًا والنبض البطيء مع بعض هي نمط منعكس الجسم مش قادر يتحكم فيه تحت مستوى الإصابة، ومع مثانة مليانة ده أشهر محفز - فالقسطرة مش رفاهية، هي العلاج. كل حاجة تحت مستوى الإصابة فقدت إحساسها، فجلده ومثانته وبطنه وحرارته محتاجين حد يديرهم، وقرح الضغط بتتكون في ساعات. سؤاله عن المشي يستاهل صدق وتوقيت: الجواب للفريق بعد الأشعة، واللي التمريض يقوله هو اللي بيتعمل دلوقتي.",
+      steps: [
+        {
+          en: "Report the injury and keep the spine immobilised for every movement, log-rolling with enough people as the protocol says, and never let him turn himself.",
+          ar: "بلّغ بالإصابة وخلي العمود مثبت في كل حركة، ولفه بالطريقة المتدحرجة بعدد كافٍ زي ما البروتوكول بيقول، وما تسيبوش يتقلب لوحده."
+        },
+        {
+          en: "Report the high blood pressure with the slow pulse and the headache immediately, and check for the triggers the protocol lists, starting with a full bladder, then constipation and skin problems.",
+          ar: "بلّغ فورًا بالضغط العالي مع النبض البطيء والصداع، واتشيك على المحفزات اللي البروتوكول بيسردها، بداية من المثانة المليانة، وبعدها الإمساك ومشاكل الجلد."
+        },
+        {
+          en: "Make sure the bladder is emptied as the protocol says, and record the output and the catheter care, because a full bladder is the commonest trigger of the blood pressure surge.",
+          ar: "اتأكد إن المثانة بتتفضى زي ما البروتوكول بيقول، وسجّل البول والعناية بالقسطرة، لأن المثانة المليانة أشهر محفز لطلوع الضغط."
+        },
+        {
+          en: "Check the skin at the interval the protocol sets, with the turning schedule and the mattress it names, and record every area, because the skin below the injury cannot feel pressure.",
+          ar: "افحص الجلد في الفاصل اللي البروتوكول بيحدده، بجدول التقليب والمرتبة اللي بيسميها، وسجّل كل منطقة، لأن الجلد تحت الإصابة مش حاسس بالضغط."
+        },
+        {
+          en: "Monitor the breathing and the oxygen at the interval the protocol sets and report a falling saturation or a weak cough, because the muscles of breathing may be affected.",
+          ar: "راقب التنفس والأكسجين في الفاصل اللي البروكولول بيحدده وبلّغ عن تشبع بينزل أو كحة ضعيفة، لأن عضلات التنفس ممكن تكون متأثرة."
+        },
+        {
+          en: "Cover the bowel plan the protocol names, the clot prevention, and the temperature control, because he cannot shiver or sweat normally below the injury.",
+          ar: "غطِّ خطة البطن اللي البروتوكول بيسميها، ومنع الجلطات، والتحكم في الحرارة، لأنه مش قادر يرتجف أو يعرق طبيعي تحت الإصابة."
+        },
+        {
+          en: "Answer his question honestly and without a promise: the imaging and the specialist will say what the injury is, and what is being done now is to protect the spine and the skin while that happens.",
+          ar: "جاوب سؤاله بصدق وبدون وعود: الأشعة والمتخصص هيقولوا الإصابة ايه، واللي بيتعمل دلوقتي هو حماية العمود والجلد لحد ما ده يحصل."
+        },
+        {
+          en: "Record what was said to him and to his family, and ask the team for the specialist referral the protocol names, because early rehabilitation planning starts now.",
+          ar: "سجّل اللي اتقال له ولأهله، واطلب من الفريق الإحالة المتخصصة اللي البروكولول بيسميها، لأن تخطيط التأهيل بدري يبدأ من دلوقتي."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Letting him turn himself to be more comfortable.",
+          ar: "تسيبه يتقلب لوحده عشان يبقى مرتاح أكتر."
+        },
+        {
+          en: "Giving a painkiller for the headache and not reporting the blood pressure and the pulse.",
+          ar: "تدي مسكن للصداع وما تبلّغش بالضغط والنبض."
+        },
+        {
+          en: "Waiting for the doctor before emptying the bladder.",
+          ar: "تستنى الطبيب قبل ما تفضي المثانة."
+        },
+        {
+          en: "Checking the skin once a shift because he cannot feel it.",
+          ar: "تفحص الجلد مرة في الوردية لأنه مش حاسس بيه."
+        },
+        {
+          en: "Promising him he will walk again to keep his spirits up.",
+          ar: "توعدله إنه هيمشي تاني عشان معنوياته."
+        }
+      ],
+      escalate: [
+        {
+          en: "A severe headache with a very high blood pressure and a slow pulse is a medical emergency in a spinal injury and needs the doctor immediately, with the trigger found and removed.",
+          ar: "صداع شديد مع ضغط عالي جدًا ونبض بطيء طوارئ طبية في إصابة العمود الفقري ومحتاجة الطبيب فورًا، مع لقيا المحفز وشيله."
+        },
+        {
+          en: "A falling saturation, a weak cough or a rising respiratory rate means the breathing muscles are affected and needs urgent review.",
+          ar: "تشبع بينزل، أو كحة ضعيفة، أو معدل تنفس بيزيد، معناها عضلات التنفس اتأثرت ومحتاجة مراجعة عاجلة."
+        },
+        {
+          en: "A red or broken area of skin needs same-day review and a change of the pressure plan, because a pressure sore here is a long battle.",
+          ar: "منطقة جلد حمرا أو متقرحة محتاجة مراجعة نفس اليوم وتغيير خطة الضغط، لأن قرحة الضغط هنا معركة طويلة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does a full bladder raise his blood pressure?",
+          qAr: "ليه المثانة المليانة بترفع ضغطه؟",
+          a: "Because below the injury the body cannot regulate its own blood vessels, so a full bladder sends a signal that produces a surge in blood pressure with a slow pulse and a pounding headache. Emptying the bladder is the treatment, and it works within minutes.",
+          aAr: "لأن تحت الإصابة الجسم مش قادر ينظم أوعيته، فالمثانة المليانة بتبعت إشارة بتعمل طلوع في الضغط مع نبض بطيء وصداع ضاغط. تفضية المثانة هي العلاج، وبتشتغل في دقايق."
+        },
+        {
+          q: "Why is turning him such a big deal?",
+          qAr: "ليه تقليبه حكاية كبيرة كده؟",
+          a: "Because the spine is not stable yet and a twist or a bend at the injured level can damage the cord further, turning a partial injury into a complete one. That is why it takes several people and a set technique, every time, even when he is uncomfortable.",
+          aAr: "لأن العمود لسه مش ثابت ولفة أو ثنية عند المستوى المصاب ممكن تأذي النخاع أكتر وتحول إصابة جزئية لكاملة. عشان كده بياخد كذا شخص وطريقة محددة، كل مرة، حتى لو هو مش مرتاح."
+        },
+        {
+          q: "Why check skin he cannot feel?",
+          qAr: "ليه نفحص جلد مش حاسس؟",
+          a: "Because he will not feel the pressure that damages it and he cannot shift himself, so the sore develops silently in hours. The check is the only warning, and a pressure sore here can take months and surgery.",
+          aAr: "لأنه مش هيحس بالضغط اللي بيأذيه ومش قادر يزحزح نفسه، فالقرحة بتتكون في صمت في ساعات. الفحص هو التحذير الوحيد، وقرحة الضغط هنا ممكن تاخد شهور وعمليات."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-031",
@@ -7087,7 +7363,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "علّم التمارين والمعينات والمتابعة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 70-year-old woman is on the second day after a hip replacement through a cut on the side of her thigh. She is comfortable at rest but frightened of moving. She has not opened her bowels since before the operation and her ankle is swollen. She asks whether she can sit in a low armchair in the day room.",
+      patientAr: "ست 70 سنة في اليوم التاني بعد تغيير مفصل فخذها من جرح على جنب فخذها. مرتاحة وهي ساكنة لكن خايفة تتحرك. ما فتحتش بطنها من قبل العملية وكاحلها متورم. بتسأل تقدر تقعد في كرسي بذراعين واطي في غرفة الجلوس.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "132/78 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.3 C"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "9.8 g/dL"
+        },
+        {
+          label: "Pain score",
+          labelAr: "درجة الألم",
+          value: "3/10 at rest"
+        },
+        {
+          label: "Wound",
+          labelAr: "الجرح",
+          value: "dry, intact dressing"
+        },
+        {
+          label: "Ankle",
+          labelAr: "الكاحل",
+          value: "mild swelling, calf soft"
+        },
+        {
+          label: "Urine output",
+          labelAr: "كمية البول",
+          value: "adequate"
+        }
+      ],
+      reasoningEn: "The hip replacement works if the new joint stays in its socket and the patient moves, and the two things that keep it in are the movement precautions and the muscle strength she builds in the first days. The precautions are not fussiness: bending the hip past a right angle, crossing the legs or turning the knee inward are the movements that dislocate a new hip, and a low armchair is exactly the position that does it. Her fear of moving is the real problem on day two, because a patient who will not move gets the chest infection, the clot and the pressure sore, so the pain is controlled before the physiotherapy rather than after. The swollen ankle is expected and is examined, but the calf is checked too, because a clot is the thing that hides in a swollen leg.",
+      reasoningAr: "تغيير مفصل الفخذ بينجح لو المفصل الجديد فضل في مكانه والمريضة اتحركت، والحاجتين اللي بيحافظوا عليه هما احتياطات الحركة وقوة العضل اللي بتبنيها في أول أيام. الاحتياطات مش تنطيط: ثني الفخذ أكتر من الزاوية القائمة أو تعدية الرجلين أو لف الركبة للداخل هي الحركات اللي بتخلع الفخذ الجديد، والكرسي الواطي بذراعين هو بالظبط الوضع اللي بيعملها. خوفها من الحركة هو المشكلة الحقيقية في اليوم التاني، لأن مريضة مش هتتحرك بتاخد التهاب الصدر والجلطة وقرحة الضغط، فالألم بيتحكم فيه قبل العلاج الطبيعي مش بعده. الكاحل المتورم متوقع وبيتفحص، لكن السمانة بتتفحص كمان، لأن الجلطة هي اللي بتستخبى في رجل متورمة.",
+      steps: [
+        {
+          en: "Report the observations, the haemoglobin and the wound, and check the calf and the ankle, because a swollen leg after this operation is looked at and not assumed.",
+          ar: "بلّغ بالعلامات والهيموجلوبين والجرح، وافحص السمانة والكاحل، لأن الرجل المتورمة بعد العملية بتتفحص مش بتفترض."
+        },
+        {
+          en: "Teach the hip precautions the protocol names, and apply them in every transfer: no bending past a right angle, no crossing the legs, no turning the knee inward, and the pillow between the knees in bed.",
+          ar: "علّمها احتياطات الفخذ اللي البروتوكول بيسميها، وطبقها في كل نقل: مفيش ثني أكتر من الزاوية القائمة، ومفيش تعدية رجلين، ومفيش لف الركبة للداخل، ومخدة بين الركب في السرير."
+        },
+        {
+          en: "Answer the armchair question with a no and an explanation, and ask the team for the chair height and the raised seat the protocol names, because the position is the risk.",
+          ar: "جاوب سؤال الكرسي بلا وبتفسير، واطلب من الفريق ارتفاع الكرسي والمقعد المرفوع اللي البروتوكول بيسميهم، لأن الوضعية هي الخطر."
+        },
+        {
+          en: "Give the analgesia before the physiotherapy and reassess it, and get her standing and walking with the aid the team orders, recording what she managed.",
+          ar: "ادي المسكن قبل العلاج الطبيعي وأعد تقييمه، وقومها وامشيها بالأداة اللي الفريق بيطلبها، وسجّل عملت ايه."
+        },
+        {
+          en: "Cover the clot prevention: the medicine, the stockings or the devices the protocol names, the ankle exercises and the hydration, and record that each was done.",
+          ar: "غطِّ منع الجلطات: الدوا، والجوارب أو الأجهزة اللي البروتوكول بيسميها، وتمارين الكاحل، والسوائل، وسجّل إن كل واحد اتعمل."
+        },
+        {
+          en: "Deal with the constipation: fluids, fibre, the laxatives the protocol orders and the record of the bowel action, because straining is uncomfortable and adds to the pressure on the hip.",
+          ar: "اتعامل مع الإمساك: سوائل، وألياف، والملينات اللي البروتوكول بيطلبها، وتسجيل حركة البطن، لأن الزق مش مريح وبيضيف ضغط على الفخذ."
+        },
+        {
+          en: "Teach the signs that the hip has come out, and what to do: sudden severe pain, a leg that looks shorter or turned out, and an inability to move it - lie still and call for help, do not try to push it back.",
+          ar: "علّمها علامات خروج المفصل وتعمل ايه: ألم شديد مفاجئ، ورجل شكلها أقصر أو ملفوفة لبره، وعدم قدرة على تحريكها - تستنى وتطلب مساعدة، وما تحاولش تردها."
+        },
+        {
+          en: "Record what was taught and what she achieved, and plan the discharge around the aids, the home layout and who is with her, because going home alone on day three is a fall waiting.",
+          ar: "سجّل اللي اتعلم واللي قدرتعمله، وخطّط الخروج حوالين الأدوات وشكل البيت ومين معاها، لأن الرجوع لوحدها في اليوم التالت وقعة مستنية."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Letting her sit in the low armchair because it is more comfortable.",
+          ar: "تسيبتها تقعد في الكرسي الواطي لأنه أريح."
+        },
+        {
+          en: "Letting her cross her legs to get comfortable in bed.",
+          ar: "تسيبتها تعدي رجليها عشان ترتاح في السرير."
+        },
+        {
+          en: "Skipping the physiotherapy because she is in pain and frightened.",
+          ar: "تفوّت العلاج الطبيعي لأنها بتوجعها وخايفة."
+        },
+        {
+          en: "Assuming the swollen ankle is normal without checking the calf.",
+          ar: "تفترض الكاحل المتورم طبيعي بدون فحص السمانة."
+        },
+        {
+          en: "Telling her she can go home alone on day three because she is doing well.",
+          ar: "تقولها تروح لوحدها في اليوم التالت لأنها كويسة."
+        }
+      ],
+      escalate: [
+        {
+          en: "Sudden severe hip pain with a leg that looks shorter or turned outward, or an inability to move it, means the hip has dislocated and needs urgent review and immobilisation.",
+          ar: "ألم شديد مفاجئ في الفخذ مع رجل أقصر أو ملفوفة لبره، أو عدم قدرة على تحريكها، معناها المفصل خرج ومحتاج مراجعة عاجلة وتثبيت."
+        },
+        {
+          en: "A calf that becomes hot, swollen and painful, or chest pain or breathlessness, needs urgent assessment for a clot.",
+          ar: "سمانة بقت سخنة ومتورمة ومؤلمة، أو ألم صدر أو نهجان، محتاج تقييم عاجل لجلطة."
+        },
+        {
+          en: "A wound that becomes red, discharging or opens, or a fever, needs same-day review.",
+          ar: "جرح بقى أحمر أو بينزل إفرازات أو اتفتح، أو حرارة، محتاج مراجعة نفس اليوم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is a low chair dangerous?",
+          qAr: "ليه الكرسي الواطي خطر؟",
+          a: "Because sitting down into it and getting up out of it both bend the hip past a right angle, and that is one of the movements that can dislocate a new hip. The seat height and the raised seat are part of the treatment, not comfort.",
+          aAr: "لأن القعود فيه والقيام منه الاتنين بيثنوا الفخذ أكتر من الزاوية القائمة، ودي واحدة من الحركات اللي بتخلع الفخذ الجديد. ارتفاع المقعد والمقعد المرفوع جزء من العلاج مش رفاهية."
+        },
+        {
+          q: "Why move her when she is frightened and it hurts?",
+          qAr: "ليه نحركها وهي خايفة وبيوجعها؟",
+          a: "Because not moving causes the chest infection, the clot and the pressure sore, and it weakens the muscle that holds the new hip in place. The pain is treated first so that the movement can happen, which is why the analgesia comes before the physiotherapy.",
+          aAr: "لأن عدم الحركة بيعمل التهاب الصدر والجلطة وقرحة الضغط، وبيضعف العضل اللي ماسك الفخذ الجديد. الألم بيتعالج الأول عشان الحركة تحصل، وعشان كده المسكن بييجي قبل العلاج الطبيعي."
+        },
+        {
+          q: "What does she do if it dislocates?",
+          qAr: "تعمل ايه لو المفصل خرج؟",
+          a: "She stays still, keeps the leg supported and calls for help. Pushing it back or trying to walk on it can damage the joint and the nerve, and the reduction is done by the team with sedation or anaesthesia.",
+          aAr: "تستنى مكانها، وتسند رجلها، وتطلب مساعدة. زقها لورا أو محاولة المشي عليها ممكن تأذي المفصل والعصب، والرد بيتعمل بواسطة الفريق بتخدير أو تنويم."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-032",
@@ -7187,7 +7606,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "أبلغ عن علامات الخطر والمفصل يدوم 15-20 سنة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 68-year-old man is on the first day after a knee replacement. His knee is swollen, the dressing has a little blood on it, and he cannot bend it much. The physiotherapist wants him up but he says the pain is too much. He lives with his wife and wants to know when he can drive.",
+      patientAr: "راجل 68 سنة في أول يوم بعد تغيير مفصل ركبته. ركبته متورمة، والغيار عليه شوية دم، ومش قادر يثنيها كتير. أخصائي العلاج الطبيعي عايز يقومه وهو بيقول الوجع كبير. عايش مع مراته وعايز يعرف امتى يسوق.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "142/82 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "92/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.4 C"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "10.2 g/dL"
+        },
+        {
+          label: "Pain score",
+          labelAr: "درجة الألم",
+          value: "7/10 on movement"
+        },
+        {
+          label: "Knee range",
+          labelAr: "مدى حركة الركبة",
+          value: "10-50 degrees"
+        },
+        {
+          label: "Wound",
+          labelAr: "الجرح",
+          value: "small blood stain, edges intact"
+        },
+        {
+          label: "Calf",
+          labelAr: "السمانة",
+          value: "soft, non-tender"
+        }
+      ],
+      reasoningEn: "The first day after a knee replacement is about getting the knee straight, getting it bending, and getting the swelling down, and the thing that stops all three is pain that is not controlled before the physiotherapy. The knee will not bend well if it is swollen and stiff with pain, so the analgesia is timed to the exercise rather than given when he asks. The small blood stain on the dressing is checked and marked, not changed, because the team needs to see whether it is growing. His driving question has a real answer: it depends on being able to control the car and to brake in an emergency, which is a decision made with the team and the rules where he lives, and it is weeks rather than days.",
+      reasoningAr: "أول يوم بعد تغيير الركبة عن فرد الركبة وثنيها وتنزيل التورم، والحاجة اللي بتمنع التلاتة هي ألم مش متحكم فيه قبل العلاج الطبيعي. الركبة مش هتثني كويس وهي متورمة ومتيبسة بالوجع، فالمسكن بيتوقّت على التمرين مش بيتدي لما يطلب. بقعة الدم الصغيرة على الغيار بتتفحص وتتعلم مش بتتغير، لأن الفريق محتاج يشوف بتزيد ولا لأ. سؤال السواقة له جواب حقيقي: بيتوقف على قدرته يتحكم في العربية ويفرمل في طوارئ، وده قرار بيتاخد مع الفريق وقواعد مكانه، وهو أسابيع مش أيام.",
+      steps: [
+        {
+          en: "Record the observations, the haemoglobin, the knee range and the pain score, and report a falling haemoglobin or a knee that swells rapidly.",
+          ar: "سجّل العلامات والهيموجلوبين ومدى حركة الركبة ودرجة الألم، وبلّغ عن هيموجلوبين بينزل أو ركبة بتتورم بسرعة."
+        },
+        {
+          en: "Check and mark the dressing rather than changing it, and report a stain that is growing or a wound that opens, as the protocol says.",
+          ar: "افحص وعلّم على الغيار بدل ما تغيره، وبلّغ عن بقعة بتكبر أو جرح بيتفتح، زي ما البروتوكول بيقول."
+        },
+        {
+          en: "Time the analgesia before the physiotherapy and reassess it after, because the exercise is the treatment and pain is what blocks it.",
+          ar: "وقّت المسكن قبل العلاج الطبيعي وأعد تقييمه بعده، لأن التمرين هو العلاج والألم هو اللي بيمنعه."
+        },
+        {
+          en: "Apply the cold and the elevation the protocol allows, with the barrier and the time it sets, and record the effect on the swelling and the pain.",
+          ar: "حط الكمادات الباردة والرفع اللي البروتوكول بيسمح بيهم، بالحاجز والوقت اللي بيحدده، وسجّل تأثيرهم على التورم والألم."
+        },
+        {
+          en: "Work with the physiotherapy plan: straightening, bending, the quadriceps exercises and the walking aid, and record what he achieves each time so the progress is visible to him too.",
+          ar: "اشتغل مع خطة العلاج الطبيعي: الفرد والثني وتمارين العضلة الأمامية وأداة المشي، وسجّل اللي بيحققه كل مرة عشان التقدم يبان له هو كمان."
+        },
+        {
+          en: "Cover the clot prevention the protocol names and check the calf and the breathing, because a knee replacement carries a real clot risk.",
+          ar: "غطِّ منع الجلطات اللي البروتوكول بيسميه وافحص السمانة والتنفس، لأن تغيير الركبة فيه خطر جلطة حقيقي."
+        },
+        {
+          en: "Answer the driving question honestly: it depends on the control and the braking, the rules where he lives, and the team's advice, and it is weeks not days.",
+          ar: "جاوب سؤال السواقة بصدق: بيتوقف على التحكم والفرملة وقواعد مكانه ونصيحة الفريق، وهو أسابيع مش أيام."
+        },
+        {
+          en: "Plan the discharge around the exercises, the swelling, the stairs and who is at home, and record the plan and the follow-up.",
+          ar: "خطّط الخروج حوالين التمارين والتورم والسلالم ومين في البيت، وسجّل الخطة والمتابعة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Changing the dressing on day one to see the wound.",
+          ar: "تغير الغيار في أول يوم عشان تشوف الجرح."
+        },
+        {
+          en: "Giving the analgesia after the physiotherapy because that is when he asks.",
+          ar: "تدي المسكن بعد العلاج الطبيعي لأنه بيطلب ساعتها."
+        },
+        {
+          en: "Telling him the swelling will go by itself and not elevating it.",
+          ar: "تقول له التورم هيروح لوحده وما ترفعش الرجل."
+        },
+        {
+          en: "Telling him he can drive in a week.",
+          ar: "تقول له يقدر يسوق بعد أسبوع."
+        },
+        {
+          en: "Skipping the calf check because the knee is the focus.",
+          ar: "تفوّت فحص السمانة لأن الركبة هي التركيز."
+        }
+      ],
+      escalate: [
+        {
+          en: "A knee that swells rapidly with a falling haemoglobin or a dressing that keeps bleeding needs urgent review for bleeding.",
+          ar: "ركبة بتتورم بسرعة مع هيموجلوبين بينزل أو غيار بيفضل ينزف محتاجة مراجعة عاجلة لنزيف."
+        },
+        {
+          en: "A calf that becomes hot, swollen and painful, or chest pain or breathlessness, needs urgent assessment for a clot.",
+          ar: "سمانة بقت سخنة ومتورمة ومؤلمة، أو ألم صدر أو نهجان، محتاج تقييم عاجل لجلطة."
+        },
+        {
+          en: "A wound that opens, discharges pus, or a fever with a hot knee needs same-day review for infection.",
+          ar: "جرح بيتفتح أو بينزل صديد، أو حرارة مع ركبة سخنة، محتاج مراجعة نفس يوم لعدوى."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does the painkiller timing decide the operation's success?",
+          qAr: "ليه توقيت المسكن بيقرر نجاح العملية؟",
+          a: "Because the knee has to be straightened and bent early, and a knee that is too painful to move stiffens and stays stiff. Giving the analgesia so that it is working during the physiotherapy is what makes the exercise possible, and the exercise is what gives him a working knee.",
+          aAr: "لأن الركبة لازم تتفرش وتتثني بدري، والركبة اللي بتوجع أكتر من اللازم للحركة بتتيبس وبتفضل متيبسة. إعطاء المسكن بحيث يكون شغال وقت العلاج الطبيعي هو اللي بيخلي التمرين ممكن، والتمرين هو اللي بيديه ركبة شغالة."
+        },
+        {
+          q: "Why not change the dressing to look at it?",
+          qAr: "ليه ما نغيرش الغيار عشان نشوف؟",
+          a: "Because the dressing is sterile and the wound is closed, and changing it on day one opens it to infection for no benefit. The stain is marked and watched, and the wound is checked properly when the team changes it.",
+          aAr: "لأن الغيار معقم والجرح مقفول، وتغييره في أول يوم بيفتحه للعدوى بدون فايدة. البقعة بتتعلم وتتراقب، والجرح بيتفحص صح لما الفريق يغيره."
+        },
+        {
+          q: "What does driving actually depend on?",
+          qAr: "السواقة بتعتمد على ايه فعلًا؟",
+          a: "On being able to control the car, brake hard in an emergency and sit for the journey without the knee giving way, plus the rules where he lives and the team's advice. That is why it is measured in weeks and checked before he starts.",
+          aAr: "على قدرته يتحكم في العربية ويفرمل بقوة في طوارئ ويقعد طول الطريق من غير ما الركبة تخون، بالإضافة لقواعد مكانه ونصيحة الفريق. عشان كده بيتقاس بالأسابيع وبيتأكد قبل ما يبدأ."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-033",
