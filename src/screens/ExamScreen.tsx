@@ -134,7 +134,19 @@ export default function ExamScreen({ navigation, route }: ExamScreenProps) {
     setLoading(true);
     setError(null);
     try {
-      const loaded = bank ?? (await loadExamBank({ level, competencyIds }));
+      // A short run needs one level's chunk, not the whole 18 MB library.
+      const shortRun = mode === 'learning' || mode === 'practice';
+      const focusLevel =
+        level ??
+        LESSON_INDEX.find((lesson) => !completedLessonIds.has(lesson.id))?.level ??
+        1;
+      const loaded =
+        bank ??
+        (await loadExamBank({
+          level: mode === 'specialty' ? level : undefined,
+          levels: shortRun ? [focusLevel] : undefined,
+          competencyIds,
+        }));
       setBank(loaded);
       const nextConfig = defaultConfig(mode, {
         level: mode === 'specialty' ? level : undefined,
@@ -154,8 +166,9 @@ export default function ExamScreen({ navigation, route }: ExamScreenProps) {
       setResult(null);
       setStartedAt(Date.now());
       setNow(Date.now());
-    } catch {
-      setError('Could not load the question bank. Check your connection and try again.');
+    } catch (cause) {
+      const detail = cause instanceof Error ? cause.message : String(cause);
+      setError(`Could not load the question bank (${detail}). Check your connection and try again.`);
     }
     setLoading(false);
   };

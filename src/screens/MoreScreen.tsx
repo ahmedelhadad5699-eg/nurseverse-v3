@@ -75,6 +75,7 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
     challenges: 'trophy', dka: 'water', flashcards: 'albums', tools: 'calculator', store: 'bag', forum: 'chatbubbles',
     specialties: 'git-branch', doctors: 'videocam', community: 'people', messages: 'mail', notifications: 'notifications',
     profile: 'person', settings: 'settings', owner: 'shield-checkmark', about: 'information-circle',
+    exam: 'timer', competency: 'stats-chart',
   };
   return (
     <PageShell title="More" subtitle="Everything else in NurseVerse — library, tools, channels and settings." navigation={navigation} current="More">

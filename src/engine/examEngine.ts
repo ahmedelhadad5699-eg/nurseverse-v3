@@ -87,6 +87,8 @@ export function examBankFromSets(sets: QuizSet[]): ExamQuestion[] {
 export interface BankOptions {
   /** Only questions from this level. */
   level?: number;
+  /** Only questions from these levels (a short run needs one chunk, not the library). */
+  levels?: number[];
   /** Only questions whose competency is in this list. */
   competencyIds?: CompetencyId[];
 }
@@ -99,6 +101,9 @@ export interface BankOptions {
 export async function loadExamBank(options: BankOptions = {}): Promise<ExamQuestion[]> {
   const matching = QUIZ_INDEX.filter((quiz) => {
     if (typeof options.level === 'number' && quiz.level !== options.level) return false;
+    if (options.levels && options.levels.length > 0 && !options.levels.includes(quiz.level ?? -1)) {
+      return false;
+    }
     if (options.competencyIds && options.competencyIds.length > 0) {
       const ids = competenciesForSet(quiz.id);
       if (!ids.some((id) => options.competencyIds!.includes(id))) return false;
