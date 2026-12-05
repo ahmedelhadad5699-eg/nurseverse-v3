@@ -1056,7 +1056,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "أشرك المراهق في القرار"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 13-year-old boy is brought by his father because he is shorter than his classmates and has no signs of puberty. He is well, plays football and eats normally. His father reached puberty late. He is quiet and says the other boys tease him in the changing room.",
+      patientAr: "ولد 13 سنة جاي مع أبوه لأنه أقصر من زمايله ومفيش عليه علامات بلوغ. صحته كويسة، بيلعب كورة وياكل طبيعي. أبوه بلغ متأخر. هادي وبيقول الولاد بيضايقوه في غرفة تغيير الهدوم.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.6 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "76/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "Height",
+          labelAr: "الطول",
+          value: "143 cm, 3rd centile"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "38 kg, 25th centile"
+        },
+        {
+          label: "Tanner stage",
+          labelAr: "مرحلة التانر",
+          value: "stage 1, no pubertal signs"
+        },
+        {
+          label: "Mid-parental height",
+          labelAr: "الطول المتوقع من الأهل",
+          value: "172 cm"
+        },
+        {
+          label: "Growth curve",
+          labelAr: "منحنى النمو",
+          value: "following the curve, no drop-off"
+        }
+      ],
+      reasoningEn: "A boy of thirteen with no pubertal signs and a height on the third centile is at the point where the assessment is made, and the two things that matter most are whether he is growing along his curve and whether there are any signs of a cause. Growing steadily along a curve with a family history of late puberty and no other symptoms is the pattern that usually needs watching rather than treating, but the assessment includes the examination and the tests the protocol names, because a cause must be excluded before it is called constitutional delay. His height compared with what his parents' heights predict is part of that judgement. The teasing is not a side issue: it is the reason he is quiet, and it is recorded and addressed, because a boy who is being teased in the changing room stops taking part in sport.",
+      reasoningAr: "ولد في 13 سنة بدون علامات بلوغ وطوله على المئين التالت وصل لنقطة التقييم، وأهم حاجتين هل بينمو على منحناه وهل فيه علامات سبب. النمو الثابت على المنحنى مع تاريخ عائلي لبلوغ متأخر وبدون أعراض تانية هو النمط اللي عادة بيتابعه مش بيتعالج، لكن التقييم بيشمل الفحص والتحاليل اللي البروتوكول بيسميها، لأن السبب لازم يتستبعد قبل ما نسميه تأخر دستوري. طوله مقارنة بالمتوقع من طول أبويه جزء من الحكم. التنمر مش موضوع جانبي: هو سبب هدوئه، وبيتسجل وبيتعامل معاه، لأن ولد بيتضايق في غرفة تغيير الهدوم بيبطّل يشارك في الرياضة.",
+      steps: [
+        {
+          en: "Take the history properly: the growth over years, the illnesses, the medicines, the food, the sport and the family pattern of puberty, and record it.",
+          ar: "خد التاريخ صح: النمو على سنين، والأمراض، والأدوية، والأكل، والرياضة، ونمط البلوغ في العيلة، وسجّله."
+        },
+        {
+          en: "Measure and plot the height, the weight and the growth velocity, and record the mid-parental height, because the curve and the velocity are the findings.",
+          ar: "قيس وارسم الطول والوزن وسرعة النمو، وسجّل الطول المتوقع من الأهل، لأن المنحنى والسرعة هم النتائج."
+        },
+        {
+          en: "Examine as the protocol says and record the pubertal staging, the testes, the signs of any syndrome and the blood pressure.",
+          ar: "افحص زي ما البروتوكول بيقول وسجّل مرحلة البلوغ، والخصية، وعلامات أي متلازمة، والضغط."
+        },
+        {
+          en: "Report the picture and ask for the tests the protocol names, and record what was requested, because a cause is excluded before it is called a delay.",
+          ar: "بلّغ بالصورة واطلب التحاليل اللي البروتوكول بيسميها، وسجّل اللي اتطلب، لأن السبب بيتستبعد قبل ما يتسمى تأخر."
+        },
+        {
+          en: "Explain what is expected and what will be watched, in plain words, and that late puberty runs in families, and record what was said to him and his father.",
+          ar: "اشرح المتوقع واللي هيتراقب بكلام بسيط، وإن البلوغ المتأخر بيمشي في العيل، وسجّل اللي اتقال له ولأبوه."
+        },
+        {
+          en: "Address the teasing directly: what he can say, what the school can do, and the changing-room arrangements, and record it.",
+          ar: "اتعامل مع التنمر مباشرة: يقول ايه، والمدرسة تعمل ايه، وترتيبات غرفة تغيير الهدوم، وسجّله."
+        },
+        {
+          en: "Cover the sleep, the food, the exercise and the screen time as the protocol says, because they affect growth and mood, and record it.",
+          ar: "غطِّ النوم والأكل والحركة ووقت الشاشات زي ما البروتوكول بيقول، لأنهم بيأثروا على النمو والمزاج، وسجّله."
+        },
+        {
+          en: "Set the growth review at the interval the protocol sets and record the plan and the safety net.",
+          ar: "حدد مراجعة النمو في الفاصل اللي البروتوكول بيحدده وسجّل الخطة وشبكة الأمان."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling him he will grow when he is ready and ending the visit.",
+          ar: "تقول له هتكبر لما تكون جاهز وتخلص الزيارة."
+        },
+        {
+          en: "Recording one height without the curve or the velocity.",
+          ar: "تسجّل طول واحد بدون منحنى ولا سرعة."
+        },
+        {
+          en: "Promising growth hormone before any test.",
+          ar: "توعد بهرمون نمو قبل أي تحليل."
+        },
+        {
+          en: "Ignoring the teasing because it is not medical.",
+          ar: "تتجاهل التنمر لأنه مش طبي."
+        },
+        {
+          en: "Telling him to stop playing football until he grows.",
+          ar: "تقول له يبطّل كورة لحد ما يكبر."
+        }
+      ],
+      escalate: [
+        {
+          en: "A height that drops across centile lines, or a growth velocity that has slowed, needs assessment rather than watching.",
+          ar: "طول بينزل عبر خطوط المئين، أو سرعة نمو بقت أبطأ، محتاج تقييم مش متابعة."
+        },
+        {
+          en: "A headache, visual change, or signs of another illness with the short stature needs same-day review.",
+          ar: "صداع، أو تغير في الرؤية، أو علامات مرض تاني مع قصر القامة، محتاج مراجعة نفس اليوم."
+        },
+        {
+          en: "Low mood, withdrawal or talk of self-harm needs prompt mental health review.",
+          ar: "مزاج منخفض، أو انسحاب، أو كلام عن إيذاء النفس، محتاج مراجعة نفسية سريعة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is he abnormal for his age?",
+          qAr: "هو غير طبيعي لسنه؟",
+          a: "He is short and has not started puberty, which is a reason to assess, not a label. He is growing along his curve and there is late puberty in the family, which is common and usually settles, but the tests come first so nothing is missed.",
+          aAr: "هو قصير ولسه ما بلغش، وده سبب للتقييم مش تصنيف. بينمو على منحناه وفيه بلوغ متأخر في العيلة، وده شائع وعادة بيهدى، لكن التحاليل بتيجي الأول عشان مفيش حاجة تتفوت."
+        },
+        {
+          q: "Will he need hormone treatment?",
+          qAr: "هيحتاج علاج هرمونات؟",
+          a: "That depends on the tests and on how he grows over the next months. Many boys with this pattern need no treatment, and if treatment is ever considered it is decided with the specialist on the results, not before them.",
+          aAr: "ده بيتوقف على التحاليل ونموه في الشهور الجاية. ولاد كتير بالنمط ده مش محتاجين علاج، ولو العلاج اتعرض في يوم بيتقرر مع المتخصص على النتائج مش قبلها."
+        },
+        {
+          q: "What do we say to the boys at school?",
+          qAr: "نقول ايه للولاد في المدرسة؟",
+          a: "He does not owe them an explanation. What helps is a short answer he is comfortable with, the school knowing what is happening, and a plan for the changing room. Being teased is a real problem and it is worth raising with the school.",
+          aAr: "مش لازم يشرح لهم حاجة. اللي بيساعد جواب قصير مرتاح بيه، والمدرسة تعرف اللي بيحصل، وخطة لغرفة تغيير الهدوم. التنمر مشكلة حقيقية ويستاهل يتفتح مع المدرسة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-006",
@@ -1156,7 +1294,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "صعّد مبكراً بـ SBAR"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 2-year-old girl is brought with a fever and fast breathing. She is irritable and her mother says she has been pulling at her ear. The nurse records the observations and asks the student whether the numbers are normal for her age.",
+      patientAr: "بنت سنتين جاية بحرارة وتنفس سريع. متهيجة وأمها بتقول بتشد في ودنها. الممرضة سجلت العلامات وبتسأل الطالبة هل الأرقام طبيعية لسنها.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "39.2 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "158/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "46/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "الضغط",
+          value: "92/58 mmHg"
+        },
+        {
+          label: "Capillary refill",
+          labelAr: "امتلاء الشعيرات",
+          value: "2 seconds"
+        },
+        {
+          label: "Consciousness",
+          labelAr: "الوعي",
+          value: "irritable, consolable"
+        },
+        {
+          label: "Urine output",
+          labelAr: "كمية البول",
+          value: "passed once today"
+        }
+      ],
+      reasoningEn: "Children's observations are read against the range for their age, and the ranges are different from an adult's: a two-year-old normally breathes faster and has a faster heart rate than an older child or an adult, so the numbers here have to be judged against her age and against how she looks. A fever of 39.2 with a heart rate of 158 and a breathing rate of 46 is at the upper end, and the things that decide how serious this is are not the numbers alone but the work of breathing, the colour, the consciousness and the hydration. Her capillary refill is normal and she is consolable, which is reassuring, but the ear and the fever need examining and the hydration needs checking. The observations are repeated, because the trend is what shows whether she is improving.",
+      reasoningAr: "علامات الأطفال بتتقرأ على المدى لسنهم، والمدايات مختلفة عن الكبير: طفلة سنتين طبيعي تتنفس أسرع ونبضها أسرع من طفل أكبر أو كبير، فالأرقام هنا لازم تتحكم على سنها وعلى شكلها. حرارة 39.2 مع نبض 158 وتنفس 46 في آخر المدى، واللي بيقرر خطورة الحالة مش الأرقام لوحدها لكن مجهود التنفس واللون والوعي والترطيب. امتلاء الشعيرات طبيعي وبتتهدى، وده مطمن، لكن الودن والحرارة محتاجين فحص والترطيب محتاج فحص. العلامات بتتعاد، لأن الاتجاه هو اللي بيوري هل بتتحسن.",
+      steps: [
+        {
+          en: "Record the observations with the age beside them and compare them to the range for her age, and report anything outside it, because the age is part of the reading.",
+          ar: "سجّل العلامات والسن جنبها وقارنها بالمدى لسنها، وبلّغ عن أي حاجة بره، لأن السن جزء من القراية."
+        },
+        {
+          en: "Assess the work of breathing and the colour, and record the recession, the grunting and the saturation, because these say more than the rate alone.",
+          ar: "قيّم مجهود التنفس واللون، وسجّل السحب والنخر والتشبع، لأن دول بيقولوا أكتر من المعدل لوحده."
+        },
+        {
+          en: "Check the hydration and the perfusion: the mucous membranes, the capillary refill, the skin and the urine output, and record them.",
+          ar: "افحص الترطيب والدورة: الأغشية المخاطية، وامتلاء الشعيرات، والجلد، وكمية البول، وسجّلهم."
+        },
+        {
+          en: "Examine the ear, the throat, the chest and the abdomen as the protocol says and record the findings, because the source decides the treatment.",
+          ar: "افحص الودن والزور والصدر والبطن زي ما البروتوكول بيقول وسجّل النتائج، لأن المصدر بيقرر العلاج."
+        },
+        {
+          en: "Report the picture to the doctor with the numbers and the age, and record who was told and when.",
+          ar: "بلّغ الطبيب بالصورة بالأرقام والسن، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Give the treatment the doctor orders, including the fever medicine at the dose for her weight and the fluids, and record the dose and the time.",
+          ar: "ادي العلاج اللي الطبيب بيطلبه، بما فيه دوا الحرارة بجرعة وزنها والسوائل، وسجّل الجرعة والوقت."
+        },
+        {
+          en: "Repeat the observations at the interval the protocol sets and record them, and report a rising breathing rate, a falling saturation or a change in consciousness at once.",
+          ar: "أعد العلامات في الفاصل اللي البروتوكول بيحدده وسجّلها، وبلّغ فورًا عن تنفس بيزيد أو تشبع بينزل أو تغير في الوعي."
+        },
+        {
+          en: "Explain to the mother what is being watched and what to bring her back for, and record what was taught.",
+          ar: "اشرح للأم بيتراقب ايه وترجع تاني امتى، وسجّل اللي اتعلم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Judging her observations against an adult range.",
+          ar: "تحكم على علاماتها بمدى الكبار."
+        },
+        {
+          en: "Recording the numbers without the work of breathing or the colour.",
+          ar: "تسجّل الأرقام بدون مجهود التنفس أو اللون."
+        },
+        {
+          en: "Giving a fever medicine at an adult dose.",
+          ar: "تدي دوا حرارة بجرعة كبار."
+        },
+        {
+          en: "Waiting for the next round to report a breathing rate of 46.",
+          ar: "تستنى الجولة الجاية عشان تبلغ عن تنفس 46."
+        },
+        {
+          en: "Not checking the urine output or the mucous membranes.",
+          ar: "ما تفحصش كمية البول ولا الأغشية المخاطية."
+        }
+      ],
+      escalate: [
+        {
+          en: "A rising breathing rate with recession, grunting, a falling saturation or a child who becomes drowsy needs immediate review.",
+          ar: "تنفس بيزيد مع سحب أو نخر، أو تشبع بينزل، أو طفلة بقت نعسانة، محتاج مراجعة فورية."
+        },
+        {
+          en: "A capillary refill over the time the protocol sets, cold limbs or no urine needs urgent review for shock.",
+          ar: "امتلاء شعيرات أطول من الوقت اللي البروتوكول بيحدده، أو أطراف باردة، أو مفيش بول، محتاج مراجعة عاجلة للصدمة."
+        },
+        {
+          en: "A fever with a stiff neck, a rash that does not fade, or a seizure needs the emergency call at once.",
+          ar: "حرارة مع رقبة متيبسة، أو طفح مش بيختفي بالضغط، أو تشنج، محتاج نداء الطوارئ فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Are these numbers normal for her?",
+          qAr: "الأرقام دي طبيعية ليها؟",
+          a: "For a two-year-old the heart and breathing rates are naturally faster than an adult's, so they are read against her age and against how she looks. Her numbers are at the upper end with a fever, which is why she is examined and watched rather than sent home.",
+          aAr: "لطفلة سنتين النبض والتنفس طبيعي أسرع من الكبير، فبيتقرأوا على سنها وعلى شكلها. أرقامها في آخر المدى مع حرارة، وعشان كده بتتفحص وتتراقب مش بتتصرف."
+        },
+        {
+          q: "Why check her urine and her mouth?",
+          qAr: "ليه تفحصوا بولها وبقها؟",
+          a: "Because a child with a fever loses fluid and can become dry quickly, and the mouth, the capillary refill and the urine are how that is caught early, before it becomes a problem.",
+          aAr: "لأن الطفل بحرارة بيفقد سوائل وممكن يجف بسرعة، والفم وامتلاء الشعيرات والبول هي طريقة اكتشاف ده بدري قبل ما يبقى مشكلة."
+        },
+        {
+          q: "When should we come back?",
+          qAr: "نرجع امتى؟",
+          a: "If her breathing gets faster or harder, she becomes sleepy or hard to wake, she stops drinking or passing urine, or the fever does not settle with the medicine. Those are written for you, and you bring her rather than wait.",
+          aAr: "لو تنفسها زاد أو بقى أصعب، أو بقت نعسانة أو صعب تصحى، أو بطّلت تشرب أو تتبول، أو الحرارة ما هديتش بالدوا. دول مكتوبين ليك، وبتجيبيها مش بتستني."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-007",
@@ -1256,7 +1532,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "إصابة لا تطابق الرواية علامة حمراء"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 3-year-old boy is brought with abdominal pain since last night. He is crying and will not let anyone touch his tummy. He vomited once and has not eaten. His mother says he was well yesterday and has no diarrhoea.",
+      patientAr: "ولد 3 سنين جاي بوجع في بطنه من امبارح بالليل. بيعيط ومش سايب حد يلمس بطنه. رجّع مرة وما اكلش. أمه بتقول كان كويس امبارح ومفيش إسهال.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.1 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "140/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "32/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Abdomen",
+          labelAr: "البطن",
+          value: "guarded, tender right lower"
+        },
+        {
+          label: "Pain",
+          labelAr: "الألم",
+          value: "constant, worse on movement"
+        },
+        {
+          label: "Walking",
+          labelAr: "المشي",
+          value: "refuses, lies still"
+        },
+        {
+          label: "Urine",
+          labelAr: "البول",
+          value: "passed, no dysuria"
+        }
+      ],
+      reasoningEn: "A child with pain that started in the night, is constant, is worse on movement, comes with vomiting and a low fever, and who lies still and will not let the abdomen be touched, has the pattern that needs surgical assessment rather than a wait for the morning. The examination in a child is different: the history comes from the parent and the child is approached with distraction and with the abdomen examined last, because a child who is crying is not examinable and a child who is calm can be. Lying still is a warning sign, because the pain of peritonitis is worse on movement, while the pain of colic makes a child writhe. The findings and the time are recorded and reported, and nothing is given by mouth.",
+      reasoningAr: "طفل وجعه بدأ بالليل، وثابت، وبيوحّش بالحركة، ومعاه ترجيع وحرارة خفيفة، ونايم ساكن ومش سايب حد يلمس بطنه، عنده النمط اللي محتاج تقييم جراحي مش استنى للصبح. الفحص في الطفل مختلف: التاريخ من الأب أو الأم والطفل بيتقرب منه بالتشويش والبطن بيتفحص آخر حاجة، لأن طفل بيعيط مش قابل للفحص وطفل هادي قابل. النوم الساكن علامة تحذير، لأن وجع التهاب البريتون بيوحّش بالحركة، بينما وجع المغص بيخلي الطفل يتلوى. النتائج والوقت بيتسجلوا ويتبلغوا، ومفيش حاجة بتتدي بالفم.",
+      steps: [
+        {
+          en: "Take the history from the mother in order: the onset, the site, the character, the vomiting, the stool, the urine, the food and the previous episodes, and record it.",
+          ar: "خد التاريخ من الأم بالترتيب: البداية، والمكان، والطبيعة، والترجيع، والبراز، والبول، والأكل، والنوبات السابقة، وسجّله."
+        },
+        {
+          en: "Observe him first without touching: how he lies, how he moves, his colour and his breathing, and record it, because the observation is part of the examination.",
+          ar: "اتفرج عليه الأول بدون لمس: بينام ازاي، وبيتحرك ازاي، ولونه وتنفسه، وسجّل ده، لأن الملاحظة جزء من الفحص."
+        },
+        {
+          en: "Examine as the protocol teaches: the chest and the ears first, the abdomen last, with distraction and warm hands, and record the findings and the site of tenderness.",
+          ar: "افحص زي ما البروتوكول بيعلم: الصدر والودان الأول، والبطن آخر، بالتشويش وإيدين دافية، وسجّل النتائج ومكان الألم."
+        },
+        {
+          en: "Keep him nil by mouth and record it, because he may need an anaesthetic.",
+          ar: "خليه صايم وسجّل ده، لأنه ممكن يحتاج تخدير."
+        },
+        {
+          en: "Report the findings to the doctor at once with the times, and ask for the surgical review the protocol names, and record who was told.",
+          ar: "بلّغ الطبيب فورًا بالنتائج بالأوقات، واطلب المراجعة الجراحية اللي البروتوكول بيسميها، وسجّل مين اتبلغ."
+        },
+        {
+          en: "Monitor and record the observations, the pain and the urine at the interval the protocol sets, and report a rising pulse or worsening pain at once.",
+          ar: "راقب وسجّل العلامات والألم والبول في الفاصل اللي البروتوكول بيحدده، وبلّغ فورًا عن نبض بيزيد أو وجع بيوحّش."
+        },
+        {
+          en: "Give the analgesia the doctor orders and record the dose and time, and do not give anything by mouth unless it is ordered.",
+          ar: "ادي التسكين اللي الطبيب بيطلبه وسجّل الجرعة والوقت، وما تديش أي حاجة بالفم إلا لو مطلوبة."
+        },
+        {
+          en: "Keep the mother informed and explain what is being watched, and record what she was told and what was taught.",
+          ar: "خلي الأم عارفة واشرح بيتراقب ايه، وسجّل اللي اتقالها واللي اتعلم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Palpating the abdomen first while he is crying.",
+          ar: "تلمس البطن الأول وهو بيعيط."
+        },
+        {
+          en: "Giving him food or drink while waiting.",
+          ar: "تديها أكل أو شرب وهو مستني."
+        },
+        {
+          en: "Assuming it is colic because he is three.",
+          ar: "تفترض إنه مغص لأنه عنده تلات سنين."
+        },
+        {
+          en: "Waiting for the morning round to report.",
+          ar: "تستنى جولة الصبح عشان تبلغ."
+        },
+        {
+          en: "Giving an enema or a laxative for the pain.",
+          ar: "تدي حقنة شرجية أو ملين للوجع."
+        }
+      ],
+      escalate: [
+        {
+          en: "Pain that is constant and worse on movement, a rigid abdomen, or a rising pulse needs immediate surgical review.",
+          ar: "وجع ثابت بيوحّش بالحركة، أو بطن متصلبة، أو نبض بيزيد، محتاج مراجعة جراحية فورية."
+        },
+        {
+          en: "Green vomiting, a distended abdomen or no stool or gas needs urgent review for obstruction.",
+          ar: "ترجيع أخضر، أو بطن منتفخة، أو مفيش براز ولا ريح، محتاج مراجعة عاجلة لانسداد."
+        },
+        {
+          en: "A child who becomes drowsy, pale or stops responding needs the emergency call at once.",
+          ar: "طفل بقى نعسان أو شاحب أو بطّل يستجيب، محتاج نداء الطوارئ فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why won't you examine his tummy first?",
+          qAr: "ليه مش بتفحصوا بطنه الأول؟",
+          a: "Because a child who is crying cannot be examined properly and the findings are not reliable. We look at how he lies and moves, then examine the rest and leave the abdomen for when he is calmer, which gives a truer picture.",
+          aAr: "لأن الطفل اللي بيعيط مش بيتفحص صح والنتائج مش موثوقة. بنبص بينام وبيتحرك ازاي، وبعدين بنفحص الباقي ونسيب البطن لما يهدى، وده بيدي صورة أصدق."
+        },
+        {
+          q: "Is it appendicitis?",
+          qAr: "ده التهاب زايدة؟",
+          a: "It is one of the possibilities and that is why the surgical review is requested now. The pattern of constant pain, vomiting and tenderness on one side is what makes it urgent, and the surgeon decides after examining him.",
+          aAr: "ده واحد من الاحتمالات وعشان كده المراجعة الجراحية مطلوبة دلوقتي. نمط الوجع الثابت والترجيع والألم في ناحية هو اللي بيخليه عاجل، والجراح بيقرر بعد فحصه."
+        },
+        {
+          q: "Why can't he eat or drink?",
+          qAr: "ليه ممنوع ياكل أو يشرب؟",
+          a: "Because if he needs an operation or sedation, an empty stomach is safer. It is not to make him uncomfortable, it is because the plan can change quickly.",
+          aAr: "لأنه لو احتاج عملية أو تخدير، المعدة الفاضية أأمن. مش عشان يتعب، لكن لأن الخطة ممكن تتغير بسرعة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-008",
@@ -1356,7 +1770,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "أبلغ عن الأخطاء لحماية المريض التالي"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 4-year-old boy weighing 16 kg is prescribed an antibiotic and paracetamol. The chart is written as a total dose, and the nurse is asked to prepare it. The mother says that at home she gives him half an adult tablet when he has a fever.",
+      patientAr: "ولد 4 سنين وزنه 16 كيلو مكتوب له مضاد حيوي وباراسيتامول. الشارت مكتوب بالجرعة الكلية، والممرضة مطلوب منها تجهزها. الأم بتقول في البيت بتديه نص قرص كبار لما يجيله حرارة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.6 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "120/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "26/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "16 kg"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Prescription",
+          labelAr: "الوصفة",
+          value: "antibiotic and paracetamol by weight"
+        },
+        {
+          label: "Home practice",
+          labelAr: "الاستخدام في البيت",
+          value: "half an adult tablet"
+        },
+        {
+          label: "Allergies",
+          labelAr: "الحساسية",
+          value: "none known"
+        }
+      ],
+      reasoningEn: "Children's doses are worked out from the weight, and the calculation is checked before anything is given: the prescribed dose is compared with the range per kilogram, the maximum for the age is checked, and the volume of the liquid is worked out from the strength on the bottle, not guessed. Half an adult tablet is a real danger, because a child's dose is not a fraction of an adult's and the tablet cannot be split accurately. The double check is done by a second person as the protocol says, and it is recorded with the calculation, because a decimal point in the wrong place is the classic paediatric error. The mother's home practice is corrected kindly and written down, because she was doing what seemed sensible and she will do it again at home.",
+      reasoningAr: "جرعات الأطفال بتتحسب من الوزن، والحساب بيتفحص قبل أي إعطاء: الجرعة المكتوبة بتتقارن بالمدى لكل كيلو، والحد الأقصى للسن بيتفحص، وحجم السائل بيتحسب من التركيز على الزجاجة مش بيتخمن. نص قرص كبار خطر حقيقي، لأن جرعة الطفل مش جزء من جرعة الكبير والقرص مش بيتقسم بدقة. التحقق المزدوج بيتعمل بشخص تاني زي ما البروتوكول بيقول، وبيتسجل بالحساب، لأن الفاصلة العشرية في المكان الغلط هي أشهر خطأ في الأطفال. طريقة البيت بتتصحح بلطف وبتتكتب، لأنها كانت بتعمل اللي شايفاه معقول وهتعمله تاني في البيت.",
+      steps: [
+        {
+          en: "Weigh him and record the weight, and use that weight for the calculation, because every dose in a child depends on it.",
+          ar: "زنه وسجّل الوزن، واستخدم الوزن ده في الحساب، لأن كل جرعة في الطفل بتعتمد عليه."
+        },
+        {
+          en: "Do the calculation and write it out: the dose per kilogram, the total, the volume from the strength on the bottle, and the maximum for his age, and record all of it.",
+          ar: "اعمل الحساب واكتبه: الجرعة لكل كيلو، والمجموع، والحجم من التركيز على الزجاجة، والحد الأقصى لسنه، وسجّل كل ده."
+        },
+        {
+          en: "Check the prescription against the calculation and report any dose outside the range the protocol sets before giving anything.",
+          ar: "راجع الوصفة على الحساب وبلّغ عن أي جرعة بره المدى اللي البروتوكول بيحدده قبل أي إعطاء."
+        },
+        {
+          en: "Get the second check the protocol requires from a second person, and record who checked and when, because the double check is what catches the error.",
+          ar: "خد التحقق التاني اللي البروتوكول بيطلبه من شخص تاني، وسجّل مين راجع وامتى، لأن المراجعة المزدوجة هي اللي بتمسك الخطأ."
+        },
+        {
+          en: "Give the medicine with the measuring device the protocol names, never a kitchen spoon, and record the dose, the route and the time.",
+          ar: "ادي الدوا بأداة القياس اللي البروتوكول بيسميها، مش معلقة مطبخ، وسجّل الجرعة والطريق والوقت."
+        },
+        {
+          en: "Explain to the mother why the adult tablet is not used and what to use at home, with the weight-based dose and the device, and record what was taught.",
+          ar: "اشرح للأم ليه قرص الكبار مش بيتستخدم وإيه اللي يتستخدم في البيت، بالجرعة حسب الوزن والأداة، وسجّل اللي اتعلم."
+        },
+        {
+          en: "Cover the maximum doses and the interval in a day, and write them down for her, so she does not give more because the fever came back.",
+          ar: "غطِّ الجرعات القصوى والفاصل في اليوم، واكتبهم لها، عشان ما تدّيش أكتر لأن الحرارة رجعت."
+        },
+        {
+          en: "Record everything given, the response and the teaching, and hand over the calculation so the next shift does not repeat it differently.",
+          ar: "سجّل كل اللي اتدى والاستجابة والتعليم، وسلّم الحساب عشان الوردية الجاية ما تكررهوش بشكل مختلف."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Splitting an adult tablet because it is easier than measuring a liquid.",
+          ar: "تقسم قرص كبار لأنه أسهل من قياس السائل."
+        },
+        {
+          en: "Guessing the volume from the bottle size.",
+          ar: "تخمن الحجم من حجم الزجاجة."
+        },
+        {
+          en: "Giving the dose without a second check because the chart is clear.",
+          ar: "تدي الجرعة بدون مراجعة تانية لأن الشارت واضح."
+        },
+        {
+          en: "Using a kitchen spoon for the liquid.",
+          ar: "تستخدم معلقة مطبخ للسائل."
+        },
+        {
+          en: "Correcting the mother by telling her she was careless.",
+          ar: "تصحح الأم بأنها كانت مهملة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A dose outside the range, a calculation that does not match the prescription, or a prescription without a weight needs the prescriber contacted before anything is given.",
+          ar: "جرعة بره المدى، أو حساب مش مطابق للوصفة، أو وصفة بدون وزن، محتاجة التواصل مع الواصف قبل أي إعطاء."
+        },
+        {
+          en: "A child who becomes drowsy, vomits repeatedly, or has a rash after a medicine needs immediate review.",
+          ar: "طفل بقى نعسان، أو بيرجع متكرر، أو ظهر عليه طفح بعد دوا، محتاج مراجعة فورية."
+        },
+        {
+          en: "A suspected overdose needs the poisons service and the emergency pathway at once, with the amount and the time recorded.",
+          ar: "جرعة زائدة مشتبهة محتاجة خدمة السموم ومسار الطوارئ فورًا، بالكمية والوقت مسجلين."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why not just half an adult tablet?",
+          qAr: "ليه مش نص قرص كبار؟",
+          a: "Because a child's dose is worked out from his weight and is not a fraction of an adult's, and a tablet cannot be split accurately, so he can get too little or too much. The liquid measured with the right device gives the exact dose.",
+          aAr: "لأن جرعة الطفل بتتحسب من وزنه ومش جزء من جرعة الكبير، والقرص مش بيتقسم بدقة، فممكن ياخد أقل أو أكتر. السائل المقاس بالأداة الصح بيدي الجرعة بالظبط."
+        },
+        {
+          q: "Why does someone else have to check?",
+          qAr: "ليه حد تاني لازم يراجع؟",
+          a: "Because the commonest paediatric error is a calculation mistake, and a second pair of eyes catches it before the child gets it. It is a routine step, not a comment on the first person.",
+          aAr: "لأن أشهر خطأ في الأطفال هو خطأ الحساب، وعين تانية بتمسكه قبل ما الطفل ياخده. ده خطوة روتينية مش تعليق على الشخص الأول."
+        },
+        {
+          q: "What if I give the fever medicine too often?",
+          qAr: "لو أديت دوا الحرارة كتير؟",
+          a: "There is a maximum dose in a day and a minimum interval, and both are written down for you. Giving more because the fever returns can harm the liver, and the safe way is to follow the interval and the dose on the paper.",
+          aAr: "فيه جرعة قصوى في اليوم وأقل فاصل، والاتنين مكتوبين ليك. الزيادة لأن الحرارة رجعت ممكن تأذي الكبد، والطريق الآمن إنك تلتزم بالفاصل والجرعة اللي في الورقة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-009",
