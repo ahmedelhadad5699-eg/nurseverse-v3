@@ -16,6 +16,7 @@ import { Glass } from '../ui/kit2';
 import { COLORS, FONT_SIZE, RADIUS, SPACING } from '../theme';
 import { SCENARIOS } from '../data/scenarios';
 import { SKILLS } from '../data/skills';
+import { ALL_QUIZ_SETS } from '../data/catalog';
 import { allStates } from '../engine/evidence';
 import {
   addMemberByEmail,
@@ -47,6 +48,7 @@ const SOURCE_LABEL: Record<string, string> = {
 };
 
 const COMPETENCY_TITLES = new Map(allStates([]).map((state) => [state.id as string, state.title]));
+const QUIZ_TITLES = new Map(ALL_QUIZ_SETS.map((set) => [set.id, set.title]));
 const competencyTitle = (id: string) => COMPETENCY_TITLES.get(id) ?? id;
 
 export default function InstructorScreen({ navigation }: Props) {
@@ -59,17 +61,22 @@ export default function InstructorScreen({ navigation }: Props) {
   const [members, setMembers] = useState<CohortMember[]>([]);
   const [assignments, setAssignments] = useState<Assignment[]>([]);
   const [records, setRecords] = useState<CompetencyRecord[]>([]);
-  const [kind, setKind] = useState<'scenario' | 'skill'>('scenario');
+  const [kind, setKind] = useState<'scenario' | 'skill' | 'quiz'>('scenario');
   const [itemId, setItemId] = useState(SCENARIOS[0]?.id ?? '');
+  const [quizQuery, setQuizQuery] = useState('');
   const [dueAt, setDueAt] = useState('');
   const [newCohort, setNewCohort] = useState('');
   const [studentEmail, setStudentEmail] = useState('');
   const [profiles, setProfiles] = useState<StudentProfile[]>([]);
 
-  const items = useMemo(
-    () => (kind === 'scenario' ? SCENARIOS.map((s) => ({ id: s.id, title: s.title })) : SKILLS.map((s) => ({ id: s.id, title: s.title }))),
-    [kind],
-  );
+  const items = useMemo(() => {
+    if (kind === 'scenario') return SCENARIOS.map((s) => ({ id: s.id, title: s.title }));
+    if (kind === 'skill') return SKILLS.map((s) => ({ id: s.id, title: s.title }));
+    const query = quizQuery.trim().toLowerCase();
+    const pool = ALL_QUIZ_SETS.map((s) => ({ id: s.id, title: s.title }));
+    const matched = query ? pool.filter((s) => s.title.toLowerCase().includes(query) || s.id.toLowerCase().includes(query)) : pool;
+    return matched.slice(0, 8);
+  }, [kind, quizQuery]);
 
   const refresh = useCallback(async (token: string, id: string | null) => {
     const list = await fetchCohorts(token);
@@ -223,12 +230,18 @@ export default function InstructorScreen({ navigation }: Props) {
                 <Glass style={styles.card}>
                   <Text style={styles.cardTitle}>{`Assign — ${members.length} ${members.length === 1 ? 'student' : 'students'}`}</Text>
                   <View style={styles.rowTight}>
-                    {(['scenario', 'skill'] as const).map((option) => (
+                    {(['scenario', 'skill', 'quiz'] as const).map((option) => (
                       <Pressable
                         key={option}
                         onPress={() => {
                           setKind(option);
-                          setItemId(option === 'scenario' ? SCENARIOS[0]?.id ?? '' : SKILLS[0]?.id ?? '');
+                          setItemId(
+                            option === 'scenario'
+                              ? SCENARIOS[0]?.id ?? ''
+                              : option === 'skill'
+                                ? SKILLS[0]?.id ?? ''
+                                : ALL_QUIZ_SETS[0]?.id ?? '',
+                          );
                         }}
                         style={[styles.chip, kind === option && styles.chipActive]}
                       >
@@ -236,6 +249,15 @@ export default function InstructorScreen({ navigation }: Props) {
                       </Pressable>
                     ))}
                   </View>
+                  {kind === 'quiz' ? (
+                    <TextInput
+                      style={styles.input}
+                      placeholder="Search quiz sets by title or id"
+                      placeholderTextColor={COLORS.muted}
+                      value={quizQuery}
+                      onChangeText={setQuizQuery}
+                    />
+                  ) : null}
                   <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 6 }}>
                     {items.map((item) => (
                       <Pressable
@@ -264,7 +286,7 @@ export default function InstructorScreen({ navigation }: Props) {
                   {assignments.length === 0 ? <Text style={styles.note}>{'Nothing assigned to this cohort yet.'}</Text> : null}
                   {assignments.map((assignment) => (
                     <Text key={assignment.id} style={styles.note}>
-                      {`• ${assignment.item_kind}: ${assignment.item_id}${assignment.due_at ? ` — due ${assignment.due_at}` : ''}`}
+                      {`• ${assignment.item_kind}: ${assignment.item_kind === 'quiz' ? QUIZ_TITLES.get(assignment.item_id) ?? assignment.item_id : assignment.item_id}${assignment.due_at ? ` — due ${assignment.due_at}` : ''}`}
                     </Text>
                   ))}
                 </Glass>
@@ -300,7 +322,10 @@ export default function InstructorScreen({ navigation }: Props) {
                           <Text style={styles.note}>{'No competency record synced yet.'}</Text>
                         ) : (
                           rows.map((record) => {
-                            const assignment = assignments.find((item) => item.item_id === record.source_id);
+                            const sources = (record.source_id ?? '').split(',');
+                            const assignment = assignments.find((item) =>
+                              item.item_kind === 'quiz' ? sources.includes(item.item_id) : item.item_id === record.source_id,
+                            );
                             const when = (record.last_evidence_at ?? record.updated_at).slice(0, 10);
                             const from = `${SOURCE_LABEL[record.source ?? ''] ?? record.source ?? 'evidence'} · ${record.source_id ?? '—'}`;
                             return (

@@ -22,7 +22,7 @@ export interface CohortMember {
 export interface Assignment {
   id: string;
   cohort_id: string;
-  item_kind: 'scenario' | 'skill';
+  item_kind: 'scenario' | 'skill' | 'quiz';
   item_id: string;
   due_at: string | null;
   created_at: string;
@@ -119,7 +119,7 @@ function refusal(status: number): string {
 
 export async function createAssignment(
   token: string,
-  input: { cohortId: string; kind: 'scenario' | 'skill'; itemId: string; dueAt?: string | null },
+  input: { cohortId: string; kind: 'scenario' | 'skill' | 'quiz'; itemId: string; dueAt?: string | null },
   fetchImpl: typeof fetch = fetch,
   config: ReviewApi = apiConfig(),
 ): Promise<WriteResult> {
