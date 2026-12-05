@@ -14,6 +14,7 @@ import { dayString, dueByDeck, dueCards } from '../agents/studyCoach';
 import { computeStreak, nextAction } from '../agents/progressAgent';
 import { nextUnattemptedSet } from '../utils/quizStates';
 import { buildLevelRows, currentLevelOf, quizKind } from '../utils/pathRows';
+import { resumeRoute } from '../utils/resume';
 import { Screen, Glass, Hero, CTA, Ring, Stat, Tile, Pill, Logo, Mascot, UI } from '../ui/kit2';
 
 type AppNavigation = NavigationProp<
@@ -91,7 +92,12 @@ function Inner({ navigation }: HomeScreenProps) {
     else if (action.kind === 'quiz' && action.params?.setId) nav?.navigate('QuizRunner', { setId: String(action.params.setId) });
     else nav?.navigate('Main', { screen: 'Learn' });
   };
-  const openLesson = () => (nextLesson ? nav?.navigate('LessonDetail', { lessonId: nextLesson.id }) : nav?.navigate('Main', { screen: 'Learn' }));
+  // Resume lesson is a lesson: the next one unfinished, or the level list.
+  const openLesson = () => {
+    const route = resumeRoute(nextLesson?.id);
+    if (route.kind === 'lesson') nav?.navigate('LessonDetail', { lessonId: route.lessonId });
+    else nav?.navigate('Main', { screen: 'Learn' });
+  };
   const nextQuiz = useMemo(() => nextUnattemptedSet(QUIZ_INDEX, quizAttempts), [quizAttempts]);
   const upNext = useMemo(() => {
     const open = QUIZ_INDEX.filter((s) => quizAttempts[s.id] === undefined);
@@ -172,7 +178,7 @@ function Inner({ navigation }: HomeScreenProps) {
             <View style={{ width: `${overallPct}%`, height: '100%', backgroundColor: UI.cyan, borderRadius: 4 }} />
           </View>
           <View style={{ marginTop: 16 }}>
-            <CTA label={nextLesson ? 'Resume lesson' : 'Browse levels'} icon="play" onPress={goNext} />
+            <CTA label={nextLesson ? 'Resume lesson' : 'Browse levels'} icon="play" onPress={openLesson} />
           </View>
         </Hero>
 
