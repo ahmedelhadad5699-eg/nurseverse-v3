@@ -47,16 +47,69 @@ Expo SDK 52 / React Native 0.76 app that ships three targets from one codebase:
 5. **No analytics** — no learner or instructor dashboards, no events beyond local counters.
 6. **Backend unconfigured** — Supabase code exists but no project; sign-in is local-only.
 
-## Planned Phase 1 work (lazy content + repository)
+## Content delivery (Phase 1, delivered)
 
-1. `src/content/index.ts` — builds a lightweight lesson index from `src/data/curriculum/level-XX.ts` (metadata only).
-2. `src/content/repository.ts` — `ensureLevel(level): Promise<void>`, in-memory cache, optional IndexedDB/AsyncStorage persistence; after a level is loaded the existing synchronous `getLessonById`/`getQuizSetById` keep working from the cache, so screens change minimally.
-3. `src/content/chunks/level-XX.ts` — thin modules that `await import()` the heavy `curriculum-content/level-XX` file and register it.
-4. Screens that open a lesson or quiz: await `ensureLevel(lesson.level)` behind a loading state; list screens read the light index only.
-5. Tests keep importing the heavy modules directly (Node), so content coverage tests are unaffected.
+1. `src/data/catalog-index.ts` — generated metadata index (751 lessons, 731 quiz sets, 15 decks) with positional rows; built by `scripts/gen-content-index.gen.ts` from the heavy curriculum files.
+2. `src/content/repository.ts` — the only seam screens use: `loadLesson`, `loadQuizSet`, `loadDeck`, `loadAllContent`. Chunks are registered through `require` so Metro's static web export can resolve them (an `await import()` chunk map broke the web export; see commit 5e1b751).
+3. `src/data/legacy-bundle.ts` — chunk 0 (shared arrays such as `LEVELS`, `CLINICAL_CASES`).
+4. Screens read the light index (`LESSON_INDEX`, `QUIZ_INDEX`, `DECK_INDEX`) and load bodies on demand.
+
+**Outstanding:** the web bundle is still ~24.3 MB initial JS because the chunk fallback must be synchronous. The fix is to ship the per-level content as JSON fetched at runtime instead of JS modules. Not done.
+
+## Exam engine (Phase 2)
+
+`src/engine/examEngine.ts` — five modes (practice, timed, adaptive, weak-areas, mock NCLEX), adaptive weighted selection, a grader for mcq / multi / truefalse / ordering / matching / calc, `loadExamBank`, `scoreExam`, and a clock. `src/screens/ExamScreen.tsx` is the runner.
+
+## Competency engine (Phase 2)
+
+`src/engine/competency.ts` — eight competencies that mirror the `competency_definitions` seed in `db/schema-v4.sql`. Tag aliases plus a keyword heuristic map questions and lessons to competencies; mastery is 40% coverage + 60% accuracy, with a confidence value and an `unproven` flag. `src/screens/CompetencyScreen.tsx` renders it.
+
+## AI orchestration (Phase 3)
+
+- `src/ai/types.ts`, `src/ai/config.ts` — provider config read from `EXPO_PUBLIC_*` env at build time.
+- `src/ai/retrieval.ts` — BM25 over the content index; answers cite lesson ids and the UI links to them.
+- `src/ai/providers.ts` — Groq, OpenRouter and Google AI adapters; when no key is present the tutor runs an extractive fallback over retrieved passages and says so on screen. No key is ever committed.
+- `src/ai/agents.ts` — nine specialist agent profiles with keyword routing (`routeAgent`). Question generator and validator are deliberately not implemented: generated questions must not reach learners unreviewed.
+- `src/ai/tutor.ts` — `askTutor` (retrieval, routing, provider call, citation assembly).
+- `src/screens/TutorScreen.tsx` — chat with agent chips and lesson citations.
+
+## Simulation (Phase 4)
+
+`src/engine/simulation.ts` — patient snapshot, action effects and rules, `finishRun` with eight score categories, `debriefLines`, `happenedBefore`. `src/data/virtualPatients.ts` holds the DKA case built from the existing `dka.ts` numbers; vitals the case never states render as "not given". `src/screens/VirtualPatientScreen.tsx` is the runner.
+
+## Skills lab (Phase 5)
+
+`src/data/skills.ts` — four procedures (hand hygiene, medication rights, PPE donning/doffing, oxygen therapy) as ordered checklists with critical flags, Arabic step labels, reasons, equipment, documentation, common mistakes and a source note. `src/engine/skills.ts` — `createSkillRun`, `toggleStep`, `stepsOutOfOrder`, `evaluateSkill`: a missed critical step fails the run, otherwise pass needs 80% or more. `src/screens/SkillsLabScreen.tsx` runs practice mode (with reasons) and exam mode (no hints).
+
+## Data layer
+
+`db/schema.sql` (V3 base) and `db/schema-v4.sql` (V4 additive): competency definitions and user competencies, questions, attempts, simulation runs, content reviews, AI interactions, with RLS policies and grants. Free Supabase project `tqdoaoubsiidslemwnpf`. **Both files still have to be applied in the Supabase dashboard before sync can be verified.**
+
+## Environment variables
+
+Build-time only, all optional; the app degrades honestly without them:
+
+| Variable | Purpose |
+| --- | --- |
+| `EXPO_PUBLIC_SUPABASE_URL` | Supabase project URL |
+| `EXPO_PUBLIC_SUPABASE_ANON_KEY` | Supabase anon key (public by design; RLS enforces access) |
+| `EXPO_PUBLIC_GROQ_API_KEY` | AI tutor provider |
+| `EXPO_PUBLIC_OPENROUTER_API_KEY` | AI tutor provider (fallback) |
+| `EXPO_PUBLIC_GOOGLE_AI_KEY` | AI tutor provider (fallback) |
+
+Keys live in the build environment or the vault, never in the repository.
+
+## Deployment
+
+- Web: `npx expo export -p web`, then `node scripts/patch-web-html.mjs`, then push `dist` to the `gh-pages` branch (preserve `privacy`, `terms`, `data-deletion`, add `.nojekyll`, copy `index.html` to `404.html`). Live at https://ahmedelhadad5699-eg.github.io/nurseverse-v3/
+- Android: dispatch the `android-apk.yml` workflow; the APK is uploaded as a workflow artifact.
+
+## Testing
+
+`npx tsc --noEmit` and `npx jest` before every push (594 tests across 55 suites at the end of Phase 5). Screens are also driven in a real browser at 412 px through puppeteer against a local export; helper scripts stay out of the repository.
 
 ## Conventions
 
-- TypeScript strict, `npx tsc --noEmit` clean, `npx jest` (541 tests) green before any push.
+- TypeScript strict, `npx tsc --noEmit` clean, `npx jest` green before any push.
 - Every push keeps the app deployable: web export + gh-pages deploy, APK on request.
 - Clinical content is additive and sourced; new text carries the DRAFT flag until a clinician reviews it.

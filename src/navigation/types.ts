@@ -61,6 +61,8 @@ export type RootStackParamList = {
   Tutor: { agentId?: string } | undefined;
   /** Virtual patient: interactive case with a live patient state and debrief. */
   VirtualPatient: { scenarioId?: string } | undefined;
+  /** Skills lab: procedure checklists in practice and exam mode. */
+  SkillsLab: { skillId?: string } | undefined;
   /** Doctor channels built from real tracks, levels and quizzes. */
   DoctorChannels: undefined;
   /** Groups, events and top contributors from real forum data. */
