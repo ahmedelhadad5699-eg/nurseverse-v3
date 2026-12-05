@@ -37,6 +37,7 @@ import {
   type InstructorSession,
   type StudentProfile,
 } from '../instructor/remote';
+import { changeMyPassword, fetchMyProfile, type StudentSession } from '../student/remote';
 
 type Props = { navigation?: NativeStackScreenProps<RootStackParamList, 'Instructor'>['navigation'] };
 
@@ -72,6 +73,10 @@ export default function InstructorScreen({ navigation }: Props) {
   const [invitePassword, setInvitePassword] = useState('');
   const [profiles, setProfiles] = useState<StudentProfile[]>([]);
   const [quizSets, setQuizSets] = useState<{ id: string; title: string }[]>([]);
+  const [mustChange, setMustChange] = useState(false);
+  const [authSession, setAuthSession] = useState<StudentSession | null>(null);
+  const [newPassword, setNewPassword] = useState('');
+  const [confirmPassword, setConfirmPassword] = useState('');
   const quizTitles = useMemo(() => new Map(quizSets.map((set) => [set.id, set.title])), [quizSets]);
 
   // Quiz titles come from the level content, fetched on demand: the whole
@@ -127,7 +132,30 @@ export default function InstructorScreen({ navigation }: Props) {
     }
     setPassword('');
     setSession(result.session);
+    setAuthSession({ accessToken: result.session.accessToken, userId: result.session.userId, email: result.email });
     setMessage(`Signed in as ${result.email}.`);
+    // An account created by an instructor arrives with a temporary password.
+    // It must not be usable beyond the first sign-in, so the screen stops here
+    // until the holder sets their own.
+    const profile = await fetchMyProfile({ accessToken: result.session.accessToken, userId: result.session.userId, email: result.email });
+    setMustChange(Boolean(profile?.mustChangePassword));
+  };
+
+  const changePassword = async () => {
+    if (!authSession) return;
+    if (newPassword !== confirmPassword) {
+      setMessage('The two passwords do not match.');
+      return;
+    }
+    const result = await changeMyPassword(authSession, newPassword);
+    if (!result.ok) {
+      setMessage(result.reason ?? 'The server refused the new password.');
+      return;
+    }
+    setNewPassword('');
+    setConfirmPassword('');
+    setMustChange(false);
+    setMessage('Password changed. The temporary password no longer works.');
   };
 
   const invite = async () => {
@@ -193,6 +221,14 @@ export default function InstructorScreen({ navigation }: Props) {
     await refresh(session.accessToken, cohortId);
   };
 
+  // A cohort this account does not own means it is a student inside someone
+  // else's cohort: the instructor controls are hidden from the screen, not only
+  // refused by the database. An account that owns no cohort at all is treated as
+  // an instructor, so a brand-new instructor can still create the first one.
+  const isInstructor = Boolean(session) && !cohorts.some((cohort) => cohort.instructor_id !== session?.userId);
+  const myId = session?.userId ?? '';
+  const visibleMembers = isInstructor ? members : members.filter((member) => member.student_id === myId);
+
   const dropStudent = async (studentId: string) => {
     if (!session || !cohortId) return;
     const result = await removeMember(session, cohortId, studentId);
@@ -231,6 +267,33 @@ export default function InstructorScreen({ navigation }: Props) {
             </Pressable>
             {message ? <Text style={styles.note}>{message}</Text> : null}
           </Glass>
+        ) : mustChange ? (
+          <Glass style={styles.card}>
+            <Text style={styles.cardTitle}>{'Set your own password'}</Text>
+            <Text style={styles.note}>
+              {'This account was created for you with a temporary password. Choose a new password now; the temporary one stops working.'}
+            </Text>
+            <TextInput
+              style={styles.input}
+              placeholder="New password (8+ characters)"
+              placeholderTextColor={COLORS.muted}
+              secureTextEntry
+              value={newPassword}
+              onChangeText={setNewPassword}
+            />
+            <TextInput
+              style={styles.input}
+              placeholder="Repeat new password"
+              placeholderTextColor={COLORS.muted}
+              secureTextEntry
+              value={confirmPassword}
+              onChangeText={setConfirmPassword}
+            />
+            <Pressable onPress={() => void changePassword()} style={styles.button}>
+              <Text style={styles.buttonText}>{'Change password'}</Text>
+            </Pressable>
+            {message ? <Text style={styles.note}>{message}</Text> : null}
+          </Glass>
         ) : (
           <>
             <Glass style={styles.card}>
@@ -246,23 +309,26 @@ export default function InstructorScreen({ navigation }: Props) {
                   <Text style={styles.note}>{`${cohort.id === cohortId ? 'selected' : 'tap to open'}`}</Text>
                 </Pressable>
               ))}
-              <View style={styles.rowTight}>
-                <TextInput
-                  style={[styles.input, { flex: 1 }]}
-                  placeholder="New cohort name"
-                  placeholderTextColor={COLORS.muted}
-                  value={newCohort}
-                  onChangeText={setNewCohort}
-                />
-                <Pressable onPress={() => void createNewCohort()} style={styles.button}>
-                  <Text style={styles.buttonText}>{'Create'}</Text>
-                </Pressable>
-              </View>
+              {isInstructor ? (
+                <View style={styles.rowTight}>
+                  <TextInput
+                    style={[styles.input, { flex: 1 }]}
+                    placeholder="New cohort name"
+                    placeholderTextColor={COLORS.muted}
+                    value={newCohort}
+                    onChangeText={setNewCohort}
+                  />
+                  <Pressable onPress={() => void createNewCohort()} style={styles.button}>
+                    <Text style={styles.buttonText}>{'Create'}</Text>
+                  </Pressable>
+                </View>
+              ) : null}
               {message ? <Text style={styles.note}>{message}</Text> : null}
             </Glass>
 
             {cohortId ? (
               <>
+                {isInstructor ? (
                 <Glass style={styles.card}>
                   <Text style={styles.cardTitle}>{`Assign — ${members.length} ${members.length === 1 ? 'student' : 'students'}`}</Text>
                   <View style={styles.rowTight}>
@@ -316,6 +382,7 @@ export default function InstructorScreen({ navigation }: Props) {
                     <Text style={styles.buttonText}>{`Assign ${itemId}`}</Text>
                   </Pressable>
                 </Glass>
+                ) : null}
 
                 <Glass style={styles.card}>
                   <Text style={styles.cardTitle}>{`Assigned — ${assignments.length}`}</Text>
@@ -328,42 +395,46 @@ export default function InstructorScreen({ navigation }: Props) {
                 </Glass>
 
                 <Glass style={styles.card}>
-                  <Text style={styles.cardTitle}>{'Students'}</Text>
-                  <View style={styles.rowTight}>
-                    <TextInput
-                      style={[styles.input, { flex: 1 }]}
-                      placeholder="Student email"
-                      placeholderTextColor={COLORS.muted}
-                      autoCapitalize="none"
-                      value={studentEmail}
-                      onChangeText={setStudentEmail}
-                    />
-                    <Pressable onPress={() => void addStudent()} style={styles.button}>
-                      <Text style={styles.buttonText}>{'Add'}</Text>
-                    </Pressable>
-                  </View>
-                  <View style={styles.rowTight}>
-                    <TextInput
-                      style={[styles.input, { flex: 1 }]}
-                      placeholder="New student name"
-                      placeholderTextColor={COLORS.muted}
-                      value={inviteName}
-                      onChangeText={setInviteName}
-                    />
-                  </View>
-                  <View style={styles.rowTight}>
-                    <TextInput
-                      style={[styles.input, { flex: 1 }]}
-                      placeholder="New student email"
-                      placeholderTextColor={COLORS.muted}
-                      autoCapitalize="none"
-                      value={inviteEmail}
-                      onChangeText={setInviteEmail}
-                    />
-                    <Pressable onPress={() => void invite()} style={styles.button}>
-                      <Text style={styles.buttonText}>{'Invite'}</Text>
-                    </Pressable>
-                  </View>
+                  <Text style={styles.cardTitle}>{isInstructor ? 'Students' : 'Your record'}</Text>
+                  {isInstructor ? (
+                    <>
+                      <View style={styles.rowTight}>
+                        <TextInput
+                          style={[styles.input, { flex: 1 }]}
+                          placeholder="Student email"
+                          placeholderTextColor={COLORS.muted}
+                          autoCapitalize="none"
+                          value={studentEmail}
+                          onChangeText={setStudentEmail}
+                        />
+                        <Pressable onPress={() => void addStudent()} style={styles.button}>
+                          <Text style={styles.buttonText}>{'Add'}</Text>
+                        </Pressable>
+                      </View>
+                      <View style={styles.rowTight}>
+                        <TextInput
+                          style={[styles.input, { flex: 1 }]}
+                          placeholder="New student name"
+                          placeholderTextColor={COLORS.muted}
+                          value={inviteName}
+                          onChangeText={setInviteName}
+                        />
+                      </View>
+                      <View style={styles.rowTight}>
+                        <TextInput
+                          style={[styles.input, { flex: 1 }]}
+                          placeholder="New student email"
+                          placeholderTextColor={COLORS.muted}
+                          autoCapitalize="none"
+                          value={inviteEmail}
+                          onChangeText={setInviteEmail}
+                        />
+                        <Pressable onPress={() => void invite()} style={styles.button}>
+                          <Text style={styles.buttonText}>{'Invite'}</Text>
+                        </Pressable>
+                      </View>
+                    </>
+                  ) : null}
                   {invitePassword ? (
                     <View style={{ gap: 4 }}>
                       <Text style={styles.rowText}>{`Temporary password: ${invitePassword}`}</Text>
@@ -372,16 +443,20 @@ export default function InstructorScreen({ navigation }: Props) {
                       </Text>
                     </View>
                   ) : null}
-                  {members.length === 0 ? <Text style={styles.note}>{'No students in this cohort yet.'}</Text> : null}
-                  {members.map((member) => {
+                  {visibleMembers.length === 0 ? (
+                    <Text style={styles.note}>{isInstructor ? 'No students in this cohort yet.' : 'You are not in this cohort.'}</Text>
+                  ) : null}
+                  {visibleMembers.map((member) => {
                     const rows = recordFor(member.student_id);
                     return (
                       <View key={member.student_id} style={{ gap: 2 }}>
                         <View style={styles.row}>
                           <Text style={styles.rowText}>{emailFor(member.student_id)}</Text>
-                          <Pressable onPress={() => void dropStudent(member.student_id)}>
-                            <Text style={styles.note}>{'Remove'}</Text>
-                          </Pressable>
+                          {isInstructor ? (
+                            <Pressable onPress={() => void dropStudent(member.student_id)}>
+                              <Text style={styles.note}>{'Remove'}</Text>
+                            </Pressable>
+                          ) : null}
                         </View>
                         <Text style={styles.note}>{`joined ${member.joined_at.slice(0, 10)} · ${rows.length === 0 ? 'no record synced' : `${rows.length} competency rows`}`}</Text>
                         {rows.length === 0 ? (
