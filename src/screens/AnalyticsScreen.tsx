@@ -27,6 +27,10 @@ import type { EvidenceRecord } from '../engine/evidence';
 import { loadEvidence } from '../state/evidence';
 import { recommendFor } from '../data/graph';
 import { SKILLS } from '../data/skills';
+import { CLINICAL_REGISTRY, registrySummary } from '../data/clinicalRegistry';
+import { clinicalLabel, clinicalLine, stageCounts } from '../engine/clinicalReview';
+import { coverage, lessonEvidence } from '../content/evidenceMeta';
+import { LESSONS } from '../data/lessons';
 import { SCENARIOS } from '../data/scenarios';
 import { governanceBadge, pendingReview } from '../data/governance';
 
@@ -160,6 +164,22 @@ export default function AnalyticsScreen({ navigation }: Props) {
               </View>
             ))
           )}
+        </Glass>
+
+        <Glass style={styles.card}>
+          <Text style={styles.cardTitle}>{'Clinical validation'}</Text>
+          <Text style={styles.cardSub}>
+            {`${registrySummary().awaitingReview} of ${registrySummary().skills + registrySummary().scenarios} skills and scenarios still need a named clinician. ${coverage(LESSONS.map(lessonEvidence)).sourcePct}% of lessons record a source.`}
+          </Text>
+          <Text style={styles.note}>
+            {`Draft ${stageCounts(CLINICAL_REGISTRY).draft} · clinical review ${stageCounts(CLINICAL_REGISTRY).clinical_review} · safety review ${stageCounts(CLINICAL_REGISTRY).safety_review} · approved ${stageCounts(CLINICAL_REGISTRY).approved} · published ${stageCounts(CLINICAL_REGISTRY).published} · retired ${stageCounts(CLINICAL_REGISTRY).retired}`}
+          </Text>
+          {CLINICAL_REGISTRY.slice(0, 6).map((record) => (
+            <View key={record.id}>
+              <Text style={styles.note}>{`• ${record.id} — ${clinicalLabel(record)}`}</Text>
+              <Text style={styles.reason}>{clinicalLine(record)}</Text>
+            </View>
+          ))}
         </Glass>
 
         <Glass style={styles.card}>
