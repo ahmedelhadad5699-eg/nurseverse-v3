@@ -7724,7 +7724,123 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "نظف المعدات كملوثة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 68-year-old man in a care home has not opened his bowels for five days. His abdomen is distended and tight, he has a hard stool felt in the rectum, and he is passing wind. The doctor has prescribed a phosphate enema. He is alert, blood pressure 142/84, pulse 84, temperature 36.9, and he says the pressure in his lower abdomen is uncomfortable.",
+      patientAr: "راجل 68 سنة في دار رعاية ما تبرّزش من خمس أيام. بطنه منتفخ ومشدود، وفيه براز صلب بيتحس في المستقيم، وبيطلع غازات. الدكتور كتب حقنة شرجية فوسفات. صاحي، الضغط 142/84، النبض 84، الحرارة 36.9، وبيقول الضغط في أسفل بطنه مزعج.",
+      vitals: [
+        {
+          label: "Days without stool",
+          labelAr: "أيام بدون تبرّز",
+          value: "5 days"
+        },
+        {
+          label: "Abdomen",
+          labelAr: "البطن",
+          value: "distended, tight"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "142/84 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "84/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.9 C"
+        },
+        {
+          label: "Flatus",
+          labelAr: "الغازات",
+          value: "passing / بيطلع"
+        }
+      ],
+      reasoningEn: "Passing wind with a rectum full of hard stool says the bowel is working and the problem is at the far end, which is what an enema can fix. The check that matters before you start is the opposite picture: no wind, vomiting and severe pain would mean an obstruction, and an enema into an obstructed bowel can perforate it.",
+      reasoningAr: "طلوع غازات مع مستقيم مليان براز صلب بيقول الأمعاء شغالة والمشكلة في آخر الطريق، وده اللي الحقنة الشرجية تقدر تحله. الفحص المهم قبل ما تبدأ هو الصورة العكسية: مفيش غازات، وترجيع، ووجع شديد معناها انسداد، والحقنة في أمعاء مسدودة ممكن تعمل ثقب.",
+      steps: [
+        {
+          en: "Confirm the prescription and ask about the last stool, the wind, any recent bowel surgery and whether he has inflammatory bowel disease, then check the abdomen for distension, tenderness and bowel sounds.",
+          ar: "اتأكد من الأمر واسأل عن آخر تبرّز، والغازات، وأي عملية أمعاء قريبة، واذا عنده التهاب أمعاء مزمن، وبعدين افحص البطن للانتفاخ والوجع وأصوات الأمعاء."
+        },
+        {
+          en: "Explain what will happen, give him privacy, and help him onto his left side with the knees drawn up. Warm the enema to room temperature and check the expiry date.",
+          ar: "اشرحله اللي هيحصل، اعمله خصوصية، وساعده ينام على جنبه الشمال وركبته مضمومة. دفّي الحقنة لحرارة الغرفة وراجع تاريخ الانتهاء."
+        },
+        {
+          en: "Lubricate the tip, let a little fluid run to clear air from the tube, and insert gently about 7.5 cm into the rectum, angling towards the umbilicus. Stop if there is resistance and do not force.",
+          ar: "شحّم الطرف، سييب شوية محلول يخرج لطرد الهوا من الأنبوبة، ودخّلها برفق حوالي 7.5 سنتي في المستقيم باتجاه السرة. وقف لو فيه مقاومة وما تدفعش بالقوة."
+        },
+        {
+          en: "Instil the fluid slowly over one to two minutes, then remove the tip and ask him to hold it for the time the product advises, usually five to ten minutes.",
+          ar: "ادخل المحلول ببطء على دقيقة لـ دقيقتين، وبعدين شيل الطرف وقوله يمسكه المدة اللي المنتج بيقولها، عادة خمس لـ عشر دقايق."
+        },
+        {
+          en: "Put the commode within reach, stay nearby, and give him a bell. Do not leave him alone to walk to the toilet.",
+          ar: "حط الكرسي المتحرك (القصرية) في متناوله، ابقى قريب، واديه جرس. ما تسيبهوش يمشي للحمام لوحده."
+        },
+        {
+          en: "Record the result: the amount, the colour and consistency, and whether he had pain. Then write what he needs next, because a single enema does not treat five days of constipation.",
+          ar: "سجّل النتيجة: الكمية واللون والقوام، وهل حس بوجع. وبعدها اكتب اللي محتاجه بعد كده، لأن حقنة واحدة مش علاج خمس أيام إمساك."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving the enema when there is no wind, vomiting and severe pain, which is the picture of obstruction rather than constipation.",
+          ar: "تدي الحقنة ومفيش غازات وفيه ترجيع ووجع شديد، ودي صورة انسداد مش إمساك."
+        },
+        {
+          en: "Forcing the tip past resistance, or pushing the fluid in fast, which causes pain and risks injury to the rectum.",
+          ar: "تدفع الطرف بالقوة مع المقاومة، أو تدخل المحلول بسرعة، وده بيوجع وبيعرّض المستقيم للإصابة."
+        },
+        {
+          en: "Leaving him alone on the commode or letting him walk to the toilet, when an older patient can faint from the vagal response.",
+          ar: "تسيبه لوحده على القصرية أو تمشي للحمام، ومريض كبير ممكن يغيب عن الوعي من رد الفعل المبهمي."
+        },
+        {
+          en: "Charting 'enema given' with no result recorded, so nobody knows whether it worked.",
+          ar: "تكتب \"الحقنة اتعملت\" من غير نتيجة، فمحدش يعرف نفعت ولا لأ."
+        }
+      ],
+      escalate: [
+        {
+          en: "Severe abdominal pain, a rigid abdomen, vomiting or no result with worsening distension means stop and call the doctor; this may be obstruction or perforation.",
+          ar: "وجع شديد في البطن، أو بطن متصلب، أو ترجيع، أو مفيش نتيجة مع انتفاخ بيزيد، معناه وقف ونده الدكتور؛ ده ممكن يكون انسداد أو ثقب."
+        },
+        {
+          en: "Bleeding from the rectum, or a fainting episode with a slow pulse, needs help now rather than a second enema.",
+          ar: "نزيف من المستقيم، أو غياب عن الوعي مع نبض بطيء، محتاج مساعدة دلوقتي مش حقنة تانية."
+        },
+        {
+          en: "A temperature of 38 C or more with abdominal tenderness after the enema is a reason to escalate as possible perforation or infection.",
+          ar: "حرارة 38 أو أكتر مع وجع في البطن بعد الحقنة سبب للتصعيد كاحتمال ثقب أو عدوى."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What finding before an enema would stop you?",
+          qAr: "أي حاجة قبل الحقنة توقفك؟",
+          a: "No passing of wind, vomiting, severe pain or a rigid abdomen, which suggest obstruction. An enema into an obstructed bowel can perforate it.",
+          aAr: "مفيش غازات، ترجيع، وجع شديد، أو بطن متصلب، ودي بتقول انسداد. الحقنة في أمعاء مسدودة ممكن تعمل ثقب."
+        },
+        {
+          q: "Why is the left side with the knees up the position used?",
+          qAr: "ليه الوضع على الجنب الشمال والركبة مضمومة؟",
+          a: "It follows the line of the descending colon and rectum, so the fluid runs in the direction the bowel goes and is easier to retain.",
+          aAr: "بيتبع خط القولون النازل والمستقيم، فالمحلول بيمشي في اتجاه الأمعاء ويسهل الاحتفاظ بيه."
+        },
+        {
+          q: "Why is one enema not a treatment plan?",
+          qAr: "ليه حقنة واحدة مش خطة علاج؟",
+          a: "It clears what is there but does not fix why it built up. Fluid, fibre, movement and a bowel routine are what stop it coming back.",
+          aAr: "بتفضي اللي موجود بس مش بتحل سبب التراكم. السوائل والألياف والحركة وروتين الأمعاء هي اللي بتمنع رجوعه."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-038",
@@ -7824,7 +7940,118 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "تأكد من إدارة المريض للكيس قبل الخروج"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 58-year-old woman had an ileostomy formed four days ago. The bag is leaking at the edge and the skin around the stoma is red, broken and sore. The stoma itself is pink and moist but swollen. Her output today is 1200 ml of liquid, she says she feels thirsty and light-headed on standing, and her pulse is 104 with a blood pressure of 108/66.",
+      patientAr: "سيدة 58 سنة عملت فتحة لفائفي من أربع أيام. الكيس بيسرّب من الحرف، والجلد حوالين الفتحة أحمر ومتقشر ومؤلم. الفتحة نفسها وردية ورطبة لكن منتفخة. ناتجها النهاردة 1200 مللي سائل، وبتقول عطشانة وبيغمى عليها لما تقف، والنبض 104 والضغط 108/66.",
+      vitals: [
+        {
+          label: "Stoma output today",
+          labelAr: "ناتج الفتحة النهاردة",
+          value: "1200 ml liquid"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "104/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "108/66 mmHg"
+        },
+        {
+          label: "Skin around stoma",
+          labelAr: "الجلد حوالين الفتحة",
+          value: "red, broken, sore"
+        },
+        {
+          label: "Stoma",
+          labelAr: "الفتحة",
+          value: "pink, moist, swollen"
+        }
+      ],
+      reasoningEn: "Two problems are running together. The leaking bag is why the skin is broken: output sitting on skin digests it, and a bag that does not fit will keep leaking. And 1200 ml of liquid out of an ileostomy with thirst, dizziness on standing and a pulse of 104 is the beginning of dehydration, because the colon that would normally absorb that water is no longer in the circuit.",
+      reasoningAr: "فيه مشكلتين ماشيين مع بعض. الكيس اللي بيسرّب هو سبب تقشر الجلد: الناتج على الجلد بيهضمه، والكيس اللي مش مظبوط هيفضل يسرّب. و1200 مللي سائل من الفتحة اللفائفية مع عطش ودوخة عند الوقوف ونبض 104 هي بداية جفاف، لأن القولون اللي كان بيمتص الماية دي مش موجود في الدورة.",
+      steps: [
+        {
+          en: "Measure the stoma with the measuring guide rather than guessing, then cut the wafer two to three millimetres larger than the stoma. A wafer cut too big leaves skin exposed to output; too small cuts into the stoma.",
+          ar: "قيس الفتحة بالمسطرة المخصصة مش بالتخمين، وبعدين قص اللاصق أكبر من الفتحة بـ 2 لـ 3 مللي. اللاصق الأوسع بيسيب جلد مكشوف للناتج؛ والأصغر بيجرح الفتحة."
+        },
+        {
+          en: "Clean the skin with warm water only and pat it dry. Soap, alcohol and adhesive removers all stop the new appliance sticking and irritate broken skin.",
+          ar: "نضّف الجلد بماية دافية بس وجففه بالطبطبة. الصابون والكحول ومزيلات اللاصق كلها بتمنع الجهاز الجديد يلزق وبتضايق الجلد المتقشر."
+        },
+        {
+          en: "Dry the skin completely, dust a thin barrier film or powder only on the broken area as your stoma nurse advises, and apply the new appliance, pressing the flange down for 30 seconds to warm and seal it.",
+          ar: "جفّف الجلد خالص، وحط طبقة حماية رقيقة أو بودرة على المنطقة المتقشرة بس حسب نصيحة ممرضة الفتحة، وحط الجهاز الجديد، واضغط الحرف 30 ثانية ليتدفأ ويلزق."
+        },
+        {
+          en: "Empty the bag when it is about a third full, because a heavy bag pulls on the seal and leaks.",
+          ar: "فضّي الكيس لما يبقى حوالي التلت، لأن الكيس التقيل بيشد على اللزق ويسرّب."
+        },
+        {
+          en: "Count the output for 24 hours and write it down. A high-output ileostomy loses water and salts, so she needs to drink and to replace electrolytes, and your unit will have a plan for that.",
+          ar: "احسب الناتج في 24 ساعة واكتبه. الفتحة اللفائفية عالية الناتج بتخسر ماية وأملاح، فمحتاجة تشرب وتعوّض الأملاح، ووحدتك عندها خطة لكده."
+        },
+        {
+          en: "Check for dehydration each shift: thirst, dizziness on standing, a pulse that rises on standing, a falling urine output and dry mouth. Then teach her to do the same at home.",
+          ar: "اتأكد من الجفاف كل شيفت: عطش، دوخة عند الوقوف، نبض بيزيد مع الوقوف، بول بيقل، وفم ناشف. وبعدها علّمها تعمل نفس الحاجة في البيت."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Cutting the wafer to a standard size or a rough guess, which leaves a ring of skin for output to sit on.",
+          ar: "تقص اللاصق على مقاس ثابت أو تخمين، فبيسيب حلقة جلد الناتج يقعد عليها."
+        },
+        {
+          en: "Using soap or an alcohol wipe on broken skin around the stoma, which stings and stops the appliance sticking.",
+          ar: "تستخدم صابون أو منديل كحول على الجلد المتقشر حوالين الفتحة، وده بيحرق وبيمنع اللزق."
+        },
+        {
+          en: "Changing the bag repeatedly to keep it clean, which takes the adhesive off the skin again and again and makes the damage worse.",
+          ar: "تغيّر الكيس كل شوية عشان يبقى نضيف، وده بيشيل اللاصق عن الجلد مرة ورا مرة وبيزيد الضرر."
+        },
+        {
+          en: "Recording the output as 'normal' without a number, when the number is the whole warning in an ileostomy.",
+          ar: "تسجّل الناتج \"طبيعي\" من غير رقم، والرقم هو كل الإنذار في الفتحة اللفائفية."
+        }
+      ],
+      escalate: [
+        {
+          en: "Output above about 1500 ml a day, or thirst with dizziness and a pulse over 100, is dehydration and electrolyte loss that needs the doctor and a fluid plan.",
+          ar: "ناتج أكتر من حوالي 1500 مللي في اليوم، أو عطش مع دوخة ونبض فوق 100، ده جفاف وفقد أملاح محتاج الدكتور وخطة سوائل."
+        },
+        {
+          en: "A stoma that turns dark, purple or black is ischaemia and needs surgical review urgently, not a new bag.",
+          ar: "فتحة بتبقى غامقة أو بنفسجي أو أسود دي نقص تروية ومحتاجة مراجعة جراحية عاجلة، مش كيس جديد."
+        },
+        {
+          en: "No output with cramping and vomiting, or a stoma that prolapses or retracts, needs the stoma team or the surgeon the same day.",
+          ar: "مفيش ناتج مع مغص وترجيع، أو فتحة بتطلع لبرة أو بتغور، محتاجة فريق الفتحة أو الجراح في نفس اليوم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does the wafer have to be cut to this stoma and not a standard size?",
+          qAr: "ليه اللاصق لازم يتقص على الفتحة دي مش على مقاس ثابت؟",
+          a: "Output that touches skin digests it. The wafer has to sit on intact skin with only two or three millimetres of clearance around the stoma.",
+          aAr: "الناتج اللي بيلمس الجلد بيهضمه. اللاصق لازم يقعد على جلد سليم ويسيب 2 لـ 3 مللي بس حوالين الفتحة."
+        },
+        {
+          q: "Why is an ileostomy more likely to dehydrate a patient than a colostomy?",
+          qAr: "ليه الفتحة اللفائفية بتجفف المريض أكتر من القولونية؟",
+          a: "The colon absorbs water, and in an ileostomy the output leaves before it reaches the colon, so more water and salt are lost in liquid stool.",
+          aAr: "القولون بيمتص الماية، وفي الفتحة اللفائفية الناتج بيخرج قبل ما يوصل القولون، فبينزل ماية وأملاح أكتر في براز سائل."
+        },
+        {
+          q: "What does a pulse that rises when she stands add to the output figure?",
+          qAr: "النبض اللي بيزيد لما تقف بيضيف ايه لرقم الناتج؟",
+          a: "It shows the loss is already affecting her circulation, which turns a number into a clinical sign that needs acting on.",
+          aAr: "بيوضح إن الفقد بدأ يأثر على الدورة، وده بيحوّل الرقم لعلامة إكلينيكية محتاجة تصرف."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-039",
@@ -7924,7 +8151,123 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "تدهور اليوم الثالث قد يكون انصماماً رئوياً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 45-year-old man is on his first day after a laparoscopic cholecystectomy. He is lying flat, has not been out of bed, and is breathing shallowly because of pain scored 7 out of 10 at the upper abdomen and shoulder tip. Respiratory rate 22, saturation 95 percent on air, pulse 100, temperature 37.8, blood pressure 132/80. His wound is dry, he has passed 250 ml of urine since the operation and he feels sick.",
+      patientAr: "راجل 45 سنة في اليوم الأول بعد استئصال مرارة بالمنظار. نايم على ضهره، ما نزلش من السرير، وبيتنفس بسرعة وسطحة بسبب وجع 7 من 10 في أعلى البطن وكتفه. التنفس 22، التشبع 95% على الهوا، النبض 100، الحرارة 37.8، الضغط 132/80. الجرح ناشف، بالت 250 مللي من العملية، وحاسس بغثيان.",
+      vitals: [
+        {
+          label: "Pain",
+          labelAr: "الوجع",
+          value: "7/10 upper abdomen and shoulder tip"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "22/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "التشبع",
+          value: "95% on air"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "100/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.8 C"
+        },
+        {
+          label: "Urine since theatre",
+          labelAr: "البول من العملية",
+          value: "250 ml"
+        }
+      ],
+      reasoningEn: "He is not unwell yet, but he is on the path to the three things that go wrong on day one: shallow breathing because of pain, which leads to a chest infection, a wound he has not looked at, and a bladder that has not been measured against what went in. The pain is the lever: treat it properly and he can breathe deeply, cough and walk, and the rest follows.",
+      reasoningAr: "لسه مش تعبان، لكنه على طريق التلات حاجات اللي بتغلط في اليوم الأول: تنفس سطحي بسبب الوجع بيوصل لالتهاب صدر، وجرح ما اتراجعش، ومثانة ما اتقارنتش بالداخل. الوجع هو الذراع: عالجه صح فيقدر يتنفس بعمق ويكح ويمشي، والباقي يمشي وراه.",
+      steps: [
+        {
+          en: "Sit him up, take a full set of observations, and score the pain with him at rest and on movement, because the movement score is what decides whether he can breathe and walk.",
+          ar: "قعّده، خد ملاحظات كاملة، وقيّم الوجع وهو مرتاح ووهو بيتحرك، لأن درجة الحركة هي اللي بتحدد يقدر يتنفس ويمشي ولا لأ."
+        },
+        {
+          en: "Give the prescribed analgesia and reassess the pain score after 30 to 60 minutes rather than assuming it worked.",
+          ar: "ادي المسكن المكتوب وأعد تقييم درجة الوجع بعد 30 لـ 60 دقيقة بدل ما تفترض إنه نفع."
+        },
+        {
+          en: "Treat the nausea with the prescribed antiemetic before it makes him vomit, because vomiting strains the wound and adds to the pain.",
+          ar: "عالج الغثيان بالمضاد المكتوب قبل ما يخليه يرجّع، لأن الترجيع بيشد الجرح وبيزيد الوجع."
+        },
+        {
+          en: "Teach and do deep breathing and supported coughing, ten breaths an hour while he is awake, with a pillow held over the wound.",
+          ar: "علّمه واعمل معاه تنفس عميق وكحة مسنودة، عشر أنفاس كل ساعة وهو صاحي، ومخدة على الجرح."
+        },
+        {
+          en: "Get him sitting out and walking on day one, with help the first time, because early movement prevents clots and chest problems.",
+          ar: "خليه يقعد وينزل ويمشي في اليوم الأول، بمساعدة أول مرة، لأن الحركة المبكرة بتمنع الجلطات ومشاكل الصدر."
+        },
+        {
+          en: "Check the wound, the urine output and the fluid balance, and give the prescribed thromboprophylaxis; then record all of it, including the pain scores before and after.",
+          ar: "راجع الجرح والبول وميزان السوائل، وادي مضاد الجلطات المكتوب؛ وبعدين سجّل كل ده، مع درجات الوجع قبل وبعد."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Leaving him flat and still because he is in pain, which is how a day-one patient develops a chest infection and a clot.",
+          ar: "تسيبه نايم وما يتحركش لأن عنده وجع، وده اللي بيخلي مريض اليوم الأول يجيله التهاب صدر وجلطة."
+        },
+        {
+          en: "Giving analgesia without reassessing the score, so nobody knows whether he can now take a deep breath.",
+          ar: "تدي مسكن من غير إعادة تقييم الدرجة، فمحدش يعرف يقدر يتنفس بعمق دلوقتي ولا لأ."
+        },
+        {
+          en: "Recording the wound as fine without looking at it, or charting urine without comparing it with the fluids given.",
+          ar: "تكتب الجرح تمام من غير ما تبص عليه، أو تسجّل البول من غير مقارنة بالسوائل الداخلة."
+        },
+        {
+          en: "Waiting until the next day to mobilise because he had an anaesthetic, when day-one movement is the standard.",
+          ar: "تستنى لبكرة عشان خد تخدير، والحركة في اليوم الأول هي المعيار."
+        }
+      ],
+      escalate: [
+        {
+          en: "A saturation below 92 percent, a respiratory rate above 24, or a temperature of 38 C or more with a cough needs the doctor now, because chest infection and atelectasis are the day-one risks.",
+          ar: "تشبع أقل من 92%، أو تنفس فوق 24، أو حرارة 38 أو أكتر مع كحة، محتاج الدكتور حالًا، لأن التهاب الصدر وانخماص الرئة هما خطر اليوم الأول."
+        },
+        {
+          en: "No urine for six hours, a distended bladder or a rising pulse with falling blood pressure points to retention or bleeding and needs the same call.",
+          ar: "مفيش بول ست ساعات، أو مثانة منتفخة، أو نبض بيزيد مع ضغط بينزل، بيقول احتباس أو نزيف ومحتاج نفس النداء."
+        },
+        {
+          en: "Wound discharge, spreading redness, or the wound opening needs the surgeon today; calf pain and swelling need review for a clot.",
+          ar: "إفرازات من الجرح، أو احمرار منتشر، أو الجرح فتح، محتاج الجراح النهاردة؛ ووجع وتورم في السمانة محتاج مراجعة لجلطة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is the pain score the first thing to fix on day one?",
+          qAr: "ليه درجة الوجع أول حاجة تتصلح في اليوم الأول؟",
+          a: "Untreated pain keeps him breathing shallowly and lying still, which is what leads to atelectasis, chest infection and clots. Pain control is what makes breathing and walking possible.",
+          aAr: "الوجع من غير علاج بيخليه يتنفس سطحي ويفضل نايم، وده اللي بيوصل لانخماص الرئة والتهاب الصدر والجلطات. السيطرة على الوجع هي اللي بتخلي التنفس والمشي ممكن."
+        },
+        {
+          q: "Why reassess the pain after analgesia instead of charting that it was given?",
+          qAr: "ليه نعيد تقييم الوجع بعد المسكن بدل ما نسجّل إنه اتعطى؟",
+          a: "The score after the dose tells you whether he can now cough and move. The dose given tells you nothing about the effect.",
+          aAr: "الدرجة بعد الجرعة بتقولك يقدر يكح ويتحرك دلوقتي ولا لأ. الجرعة المعطاة مش بتقولك حاجة عن التأثير."
+        },
+        {
+          q: "What does urine output tell you after surgery that a blood pressure alone does not?",
+          qAr: "البول بعد العملية بيقولك ايه والضغط لوحده مش بيقوله؟",
+          a: "Urine output shows whether the kidneys are being perfused, so it picks up dehydration and bleeding earlier than a blood pressure that is still compensating.",
+          aAr: "البول بيوضح اذا كانت الكلى بتتروى، فبيلقط الجفاف والنزيف قبل ضغط لسه بيتعوّض."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-040",
