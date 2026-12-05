@@ -9262,7 +9262,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "أبلغ عن الناتج العالي والانسداد ومشكلات الجلد"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 58-year-old man had a colostomy formed three days ago. Today the stoma looks dark purple to black and dry, it has produced nothing for 24 hours, his abdomen is distended and tender, and his temperature is 38.0. The pouch was changed two hours ago and the skin around the stoma is red and excoriated.",
+      patientAr: "راجل 58 سنة اتعمله فغرة قولونية من تلات أيام. النهاردة الفغرة شكلها بنفسجي غامق لأسود وناشفة، ومطلعتش حاجة من 24 ساعة، وبطنه منتفخة ومؤلمة، وحرارته 38.0. الكيس اتغير من ساعتين والجلد حوالين الفغرة أحمر ومتسلخ.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "38.0 C"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "118/72 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "100/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Stoma colour",
+          labelAr: "لون الفغرة",
+          value: "dark purple to black"
+        },
+        {
+          label: "Stoma output",
+          labelAr: "إفراز الفغرة",
+          value: "none for 24 hours"
+        },
+        {
+          label: "Abdomen",
+          labelAr: "البطن",
+          value: "distended and tender"
+        },
+        {
+          label: "Peristomal skin",
+          labelAr: "جلد حوالين الفغرة",
+          value: "red and excoriated"
+        }
+      ],
+      reasoningEn: "A healthy stoma is pink to red and moist, and a stoma that turns dark purple or black and dry is losing its blood supply. That is a surgical emergency, not something to watch until the morning round, and it comes with the second warning here: no output for 24 hours with a distended tender abdomen. The red, excoriated skin around it has its own cause, usually an aperture cut too large so that output sits on the skin, or a pouch changed too often. Both problems are reported today, and the appliance teaching happens once the stoma is safe.",
+      reasoningAr: "الفغرة السليمة وردية لحمرا ورطبة، والفغرة اللي بتبقى بنفسجي غامق أو أسود وناشفة بتفقد ترويتها. ده طارئ جراحي، مش حاجة تتراقب لجولة الصبح، وبيجي معاه التحذير التاني هنا: مفيش إفراز 24 ساعة مع بطن منتفخة ومؤلمة. الجلد الأحمر المتسلخ حوالينها له سببه، وعادة فتحة الكيس مقطوعة أكبر من اللازم فالإفراز بيقعد على الجلد، أو الكيس بيتغير كتير. المشكلتين بيتبلغوا النهاردة، وتعليم الجهاز بيحصل لما الفغرة تبقى آمنة.",
+      steps: [
+        {
+          en: "Look at the stoma properly and describe it: colour, whether it is moist or dry, size, and whether it is retracted or prolapsed, then report it to the surgical team immediately.",
+          ar: "بص على الفغرة صح ووصفها: اللون، وهل رطبة ولا ناشفة، والحجم، وهل مسحوبة لجوه ولا بارزة، وبلّغ فريق الجراحة فورًا."
+        },
+        {
+          en: "Report the absent output and the distended tender abdomen in the same message, with the temperature.",
+          ar: "بلّغ في نفس الرسالة عن غياب الإفراز والبطن المنتفخة المؤلمة، مع الحرارة."
+        },
+        {
+          en: "Check the pouch and the aperture: it should be cut to about one to two millimetres larger than the stoma, and no more, so no skin is exposed to output.",
+          ar: "اتشيك على الكيس والفتحة: لازم تتقطع حوالي 1 لـ 2 مللي أكبر من الفغرة، مش أكتر، عشان مفيش جلد يتعرض للإفراز."
+        },
+        {
+          en: "Clean the peristomal skin with water and dry it gently, then use the barrier product your policy names, and avoid alcohol-based products.",
+          ar: "نضّف الجلد حوالين الفغرة بمية وجففه بلطف، واستخدم المنتج الحاجز اللي سياستك بتسميه، وابعد عن المنتجات اللي أساسها كحول."
+        },
+        {
+          en: "Empty the pouch when it is about a third full, and change the appliance on the schedule rather than daily, because frequent changes strip the skin.",
+          ar: "فضّي الكيس لما يبقى حوالي التلت، وغيّر الجهاز على الجدول مش كل يوم، لأن التغيير المتكرر بيشيل طبقة الجلد."
+        },
+        {
+          en: "Once the stoma is assessed and safe, teach him to look at it, empty it and change it himself, with the diet advice his type of stoma needs.",
+          ar: "لما الفغرة تتقيّم وتبقى آمنة، علّمه يبص عليها ويفضّيها ويغيرها بنفسه، مع نصايح الأكل اللي نوع فغرته محتاجها."
+        },
+        {
+          en: "Record the stoma description, the output, the appliance and the skin, with times, and hand over the surgical concern explicitly.",
+          ar: "سجّل وصف الفغرة، والإفراز، والجهاز، والجلد، بالساعات، وسلّم القلق الجراحي بوضوح."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Watching the colour to see whether it improves before reporting.",
+          ar: "تراقب اللون تشوف بيتحسن ولا لأ قبل ما تبلّغ."
+        },
+        {
+          en: "Cutting the aperture much larger than the stoma so it is easier to fit.",
+          ar: "تقطع الفتحة أكبر بكتير من الفغرة عشان تتركب أسهل."
+        },
+        {
+          en: "Changing the appliance every day to keep it clean.",
+          ar: "تغيّر الجهاز كل يوم عشان يبقى نضيف."
+        },
+        {
+          en: "Cleaning the skin with alcohol or a harsh antiseptic.",
+          ar: "تنضف الجلد بكحول أو مطهر قوي."
+        },
+        {
+          en: "Treating the absent output as constipation and giving a laxative.",
+          ar: "تتعامل مع غياب الإفراز كإمساك وتدي مليّن."
+        }
+      ],
+      escalate: [
+        {
+          en: "A stoma that is black, purple or dry is ischaemia and needs the surgical team immediately.",
+          ar: "فغرة سودا أو بنفسجي أو ناشفة نقص تروية ومحتاجة فريق الجراحة فورًا."
+        },
+        {
+          en: "No output with a distended tender abdomen, vomiting or a rising temperature needs urgent review for obstruction.",
+          ar: "مفيش إفراز مع بطن منتفخة مؤلمة، أو ترجيع، أو حرارة بتزيد محتاج مراجعة عاجلة لانسداد."
+        },
+        {
+          en: "Very high output with dizziness and a falling urine output in a new stoma means dehydration and needs the team the same shift.",
+          ar: "إفراز عالي جدًا مع دوخة وبول بينزل في فغرة جديدة معناه جفاف ومحتاج الفريق في نفس الشيفت."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is the colour the first thing you look at?",
+          qAr: "ليه اللون أول حاجة تبص عليها؟",
+          a: "Because colour is the blood supply. Pink to red and moist means it is perfused; dark purple or black and dry means it is not, and that is a surgical problem measured in hours.",
+          aAr: "لأن اللون هو التروية. وردي لأحمر ورطب معناه بيتروى؛ بنفسجي غامق أو أسود وناشف معناه لا، وده مشكلة جراحية بتتحسب بالساعات."
+        },
+        {
+          q: "Why does the aperture size matter so much?",
+          qAr: "ليه مقاس الفتحة مهم للدرجة دي؟",
+          a: "Because stoma output contains enzymes that digest skin. An aperture cut too large leaves a ring of skin exposed to that output, which is exactly what produced the excoriation.",
+          aAr: "لأن إفراز الفغرة فيه إنزيمات بتهضم الجلد. فتحة أكبر من اللازم بتسيب حلقة جلد معرضة للإفراز، وده بالظبط اللي عمل السلخ."
+        },
+        {
+          q: "Why not change the pouch every day?",
+          qAr: "ليه ما نغيّرش الكيس كل يوم؟",
+          a: "Because the adhesive removes a layer of skin cells each time, and daily changes break the barrier down. The schedule exists to protect the skin that has to hold the appliance for months.",
+          aAr: "لأن اللاصق بيشيل طبقة من خلايا الجلد كل مرة، والتغيير اليومي بيكسر الحاجز. الجدول موجود عشان يحمي الجلد اللي هيشيل الجهاز لشهور."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-041",
@@ -9363,7 +9497,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "احمِ الكرامة والخصوصية"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 74-year-old woman is on day four after a bowel operation. Looking at her charts together: she has taken about 500 mL by mouth in 24 hours, her urine output is 400 mL in 24 hours and dark, she has not opened her bowels for five days and has not passed wind for two, her mouth is dry, and her sodium is 148. Each chart on its own looks mildly abnormal.",
+      patientAr: "سيدة 74 سنة في اليوم الرابع بعد عملية أمعاء. بالنظر لكروتھا مع بعض: خدت حوالي 500 مللي بالفم في 24 ساعة، وبولها 400 مللي في 24 ساعة وغامق، ومفتحتش بطنها من خمس أيام ومطلعش غازات من يومين، وبقها ناشف، وصوديومها 148. كل كارت لوحده شكله غير طبيعي بشكل بسيط.",
+      vitals: [
+        {
+          label: "Oral intake",
+          labelAr: "المدخول بالفم",
+          value: "about 500 mL in 24 hours"
+        },
+        {
+          label: "Urine output",
+          labelAr: "البول",
+          value: "400 mL in 24 hours, dark"
+        },
+        {
+          label: "Sodium",
+          labelAr: "الصوديوم",
+          value: "148 mmol/L"
+        },
+        {
+          label: "Days without stool",
+          labelAr: "أيام بدون براز",
+          value: "5"
+        },
+        {
+          label: "Flatus",
+          labelAr: "الغازات",
+          value: "none for 2 days"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "108/66 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "100/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "64 kg"
+        }
+      ],
+      reasoningEn: "None of these numbers is dramatic on its own, and together they describe one patient who is not drinking, not making enough urine, not opening her bowels, and running a sodium that is climbing because of it. Nutrition, fluids and elimination are three windows on the same body, and the skill at this level is reading them as one picture instead of three charts. The low intake explains the low urine output, the low urine output and the dry mouth explain the sodium, and the absent stool with no wind is the part that could be a surgical problem rather than a diet problem.",
+      reasoningAr: "مفيش رقم منهم دراماتيكي لوحده، ومجتمعين بيوصفوا مريضة واحدة مش بتشرب، ومش بتعمل بول كفاية، ومش بتفتح بطنها، وصوديومها بيطلع بسبب ده. التغذية والسوائل والإخراج تلات شبابيك على جسم واحد، والمهارة في المستوى ده إنك تقراهم كصورة واحدة مش تلات كروت. المدخول القليل بيفسر البول القليل، والبول القليل والفم الناشف بيفسروا الصوديوم، وغياب البراز مع مفيش غازات هو الجزء اللي ممكن يكون مشكلة جراحية مش مشكلة أكل.",
+      steps: [
+        {
+          en: "Read the three charts together before you go to the bedside, and write one sentence that connects them.",
+          ar: "اقرا التلات كروت مع بعض قبل ما تروح للسرير، واكتب جملة واحدة بتربطهم."
+        },
+        {
+          en: "Assess her properly: hydration signs, postural blood pressure, abdomen for distension and bowel sounds, mouth, and a nutrition screen score.",
+          ar: "قيّمها صح: علامات الجفاف، والضغط بالقعود والمستلقي، والبطن للانتفاخ وأصوات الأمعاء، والفم، ودرجة مسح تغذية."
+        },
+        {
+          en: "Ask why she is not drinking: pain, nausea, a full tray out of reach, fear of the toilet, or a swallow problem.",
+          ar: "اسأل ليه مش بتشرب: وجع، أو غثيان، أو صينية بعيدة، أو خوف من الحمام، أو مشكلة بلع."
+        },
+        {
+          en: "Report the picture to the doctor in one message: intake, output, sodium, the absent stool and wind, and the distension, and ask for the fluid and bowel plan.",
+          ar: "بلّغ الطبيب بالصورة في رسالة واحدة: المدخول، والمخرج، والصوديوم، وغياب البراز والغازات، والانتفاخ، واطلب خطة السوائل والأمعاء."
+        },
+        {
+          en: "Carry out the plan and measure it: hourly urine, strict intake and output, daily weight, and a stool and flatus record.",
+          ar: "نفّذ الخطة وقيسها: بول كل ساعة، ومدخول ومخرج دقيق، ووزن يومي، وسجل براز وغازات."
+        },
+        {
+          en: "Fix the practical causes you can fix: analgesia before meals, the tray within reach, help to the toilet, and mouth care.",
+          ar: "صلّح الأسباب العملية اللي تقدر تصلحها: مسكن قبل الوجبات، والصينية في متناول إيدها، ومساعدة على الحمام، وعناية بالفم."
+        },
+        {
+          en: "Hand over the connected picture and the plan, not four separate numbers, so the next shift continues the same reasoning.",
+          ar: "سلّم الصورة المترابطة والخطة، مش أربع أرقام منفصلة، عشان الوردية الجاية تكمّل نفس التفكير."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Treating each abnormal chart separately and missing that they describe one problem.",
+          ar: "تتعامل مع كل كارت غير طبيعي لوحده وتفوّت إنهم بيوصفوا مشكلة واحدة."
+        },
+        {
+          en: "Giving intravenous fluid without asking why she is not drinking.",
+          ar: "تدي محلول وريدي بدون سؤال ليه مش بتشرب."
+        },
+        {
+          en: "Giving a laxative for the absent stool without checking for flatus and distension.",
+          ar: "تدي مليّن لغياب البراز بدون فحص الغازات والانتفاخ."
+        },
+        {
+          en: "Charting the intake without the output, so the balance cannot be read.",
+          ar: "تسجل المدخول بدون المخرج، فالميزان ما يتقراش."
+        },
+        {
+          en: "Assuming an older patient's poor intake is normal for her age.",
+          ar: "تفترض إن قلة مدخول كبيرة في السن طبيعية لسنها."
+        }
+      ],
+      escalate: [
+        {
+          en: "A distended abdomen with no flatus and vomiting needs the surgical team now.",
+          ar: "بطن منتفخة ومفيش غازات مع ترجيع محتاج فريق الجراحة حالًا."
+        },
+        {
+          en: "A sodium that keeps rising, or a urine output that keeps falling, needs the doctor the same shift with the numbers.",
+          ar: "صوديوم بيفضل يزيد، أو بول بيفضل ينزل، محتاج الطبيب في نفس الشيفت بالأرقام."
+        },
+        {
+          en: "A postural drop with dizziness, or a systolic below 90, means the fluid deficit is affecting her circulation.",
+          ar: "نزول ضغط بالوقوف مع دوخة، أو انقباضي أقل من 90، معناه نقص السوائل بيأثر على دورتها."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What connects the four numbers?",
+          qAr: "ايه اللي بيربط الأربع أرقام؟",
+          a: "Low intake leads to low urine output and a dry mouth, the water loss without replacement raises the sodium, and the same poor intake with reduced mobility and surgery slows the bowel. One patient, one story.",
+          aAr: "المدخول القليل بيوصل لبول قليل وفم ناشف، وفقد المية بدون تعويض بيرفع الصوديوم، ونفس المدخول القليل مع قلة الحركة والجراحة بيبطّأ الأمعاء. مريضة واحدة، حكاية واحدة."
+        },
+        {
+          q: "Why is 'mildly abnormal on each chart' more worrying than one very abnormal number?",
+          qAr: "ليه \"غير طبيعي بشكل بسيط في كل كارت\" أقلق من رقم واحد شديد الشذوذ؟",
+          a: "Because the four mild abnormalities are the same process seen from four angles, and each one makes the others worse. A single bad number is usually one problem; four linked mild ones are a deteriorating patient.",
+          aAr: "لأن الأربع شذوذات البسيطة هي نفس العملية من أربع زوايا، وكل واحدة بتسوّء التانية. الرقم الوحيد السيء عادة مشكلة واحدة؛ أربع أرقام مترابطة بسيطة = مريضة بتتدهور."
+        },
+        {
+          q: "What would you fix at the bedside before any new order?",
+          qAr: "هتصلح ايه عند السرير قبل أي أمر جديد؟",
+          a: "Pain before meals, the tray within reach, help to the toilet, mouth care and encouragement to drink - because those are the reasons she stopped, and no prescription fixes a tray she cannot reach.",
+          aAr: "الوجع قبل الأكل، والصينية في متناول إيدها، والمساعدة على الحمام، والعناية بالفم، والتشجيع على الشرب - لأن دي أسباب إنها بطلت، ومفيش وصفة بتصلح صينية مش قادرة توصلها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-042",
@@ -9464,6 +9732,140 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "استخدم التكرار المتباعد للعلامات الخطرة والملينات"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "An 82-year-old man is admitted with pneumonia. He is on twelve regular medicines, has had a urinary catheter for six days, has not opened his bowels for four days, and is eating about a quarter of each tray. His MUST score is 3, his potassium is 3.2 after furosemide, his glucose is 12.4, his sodium is 133, and his temperature is 38.6. He is drowsy between meals.",
+      patientAr: "راجل 82 سنة اتقبل بالتهاب رئة. على 12 دواء مستمر، وعنده قسطرة بولية من ست أيام، ومفتحش بطنه من أربع أيام، وبیاكل حوالي ربع كل صينية. درجة MUST بتاعته 3، والبوتاسيوم 3.2 بعد الفوروسيميد، والسكر 12.4، والصوديوم 133، والحرارة 38.6. نعسان بین الوجبات.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "38.6 C"
+        },
+        {
+          label: "MUST score",
+          labelAr: "درجة MUST",
+          value: "3 (high risk)"
+        },
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "3.2 mmol/L"
+        },
+        {
+          label: "Sodium",
+          labelAr: "الصوديوم",
+          value: "133 mmol/L"
+        },
+        {
+          label: "Glucose",
+          labelAr: "السكر",
+          value: "12.4 mmol/L"
+        },
+        {
+          label: "Catheter days",
+          labelAr: "أيام القسطرة",
+          value: "6"
+        },
+        {
+          label: "Days without stool",
+          labelAr: "أيام بدون براز",
+          value: "4"
+        },
+        {
+          label: "Intake",
+          labelAr: "المدخول",
+          value: "about a quarter of each tray"
+        }
+      ],
+      reasoningEn: "This is the level in one patient: an untreated infection driving the glucose and the drowsiness, a high nutrition risk score, a low potassium from his diuretic, a sodium that is low, a catheter that has outlived its reason, and a bowel that has stopped. Nothing here can be fixed by one order, and the order of work is set by what can hurt him first: the infection and the drowsiness now, the potassium and the sodium today, the nutrition and the catheter and the bowel with a plan. The skill is to sort the list rather than to work through it in the order it appears on the chart.",
+      reasoningAr: "ده المستوى في مريض واحد: عدوى مش متعالجة بتحرك السكر والنعاس، ودرجة خطر تغذية عالية، وبوتاسيوم واطي من المدر، وصوديوم واطي، وقسطرة عاشت أكتر من سببها، وأمعاء وقفت. مفيش حاجة هنا تتصلح بأمر واحد، وترتيب الشغل بيحدده اللي ممكن يأذيه الأول: العدوى والنعاس دلوقتي، والبوتاسيوم والصوديوم النهاردة، والتغذية والقسطرة والأمعاء بخطة. المهارة إنك ترتب القايمة مش تمشي عليها بترتيب ما هي مكتوبة في الكارت.",
+      steps: [
+        {
+          en: "Start with the patient: full observations, conscious level, oxygen to his target range, and report the temperature and drowsiness for sepsis assessment now.",
+          ar: "ابدأ بالمريض: ملاحظات كاملة، ودرجة الوعي، وأكسجين لمداه المستهدف، وبلّغ بالحرارة والنعاس لتقييم الإنتان حالًا."
+        },
+        {
+          en: "Report the potassium of 3.2 and the sodium of 133 with the diuretic and the pneumonia, and ask for the replacement and the fluid plan in writing.",
+          ar: "بلّغ بالبوتاسيوم 3.2 والصوديوم 133 مع المدر والالتهاب الرئوي، واطلب خطة التعويض والسوائل مكتوبة."
+        },
+        {
+          en: "Ask whether the catheter is still needed today, and if not, get it removed and monitor his voiding.",
+          ar: "اسأل إذا كانت القسطرة لسه محتاجة النهاردة، ولو لأ، اتعمل شيلها وراقب تبوله."
+        },
+        {
+          en: "Report the MUST score of 3 with the intake and ask for the dietitian and a feeding plan, and record what he actually eats at each meal.",
+          ar: "بلّغ بدرجة MUST 3 مع المدخول واطلب الأخصائي وخطة تغذية، وسجّل بياكل ايه فعلًا في كل وجبة."
+        },
+        {
+          en: "Report the four days without a bowel movement with an abdominal check for distension and flatus, and get a bowel plan rather than a one-off laxative.",
+          ar: "بلّغ بأربع أيام بدون براز مع فحص البطن للانتفاخ والغازات، وجيب خطة أمعاء مش مليّن مرة واحدة."
+        },
+        {
+          en: "Review the twelve medicines with the pharmacist for what is now unnecessary, what is causing the low potassium and the low sodium, and what can be stopped.",
+          ar: "راجع الـ 12 دواء مع الصيدلي على اللي بقى مش لازم، واللي بيعمل البوتاسيوم والصوديوم الواطيين، واللي ممكن يتوقف."
+        },
+        {
+          en: "Write one prioritised handover: what is urgent tonight, what is due today, and what is planned for the next review, with the numbers for each.",
+          ar: "اكتب تسليم واحد مرتب: ايه العاجل الليلة، وايه المستحق النهاردة، وايه المخطط في المراجعة الجاية، بالأرقام لكل حاجة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Working through the charts in the order they appear instead of by risk.",
+          ar: "تمشي على الكروت بترتيب ظهورها مش بترتيب الخطر."
+        },
+        {
+          en: "Treating the glucose of 12.4 as a diabetes problem before asking what the temperature is doing.",
+          ar: "تعالج السكر 12.4 كمشكلة سكر قبل ما تسأل الحرارة بتعمل ايه."
+        },
+        {
+          en: "Leaving the catheter because it makes the fluid balance easier to measure.",
+          ar: "تسيب القسطرة لأنها بتسهّل قياس ميزان السوائل."
+        },
+        {
+          en: "Giving a single laxative for four days without a plan and without checking for distension.",
+          ar: "تدي مليّن واحد لأربع أيام بدون خطة وبدون فحص الانتفاخ."
+        },
+        {
+          en: "Writing five separate notes for five separate problems so nobody sees the patient.",
+          ar: "تكتب خمس ملاحظات لخمس مشاكل فمحدش يشوف المريض."
+        }
+      ],
+      escalate: [
+        {
+          en: "A temperature with drowsiness, a rising respiratory rate or a falling blood pressure needs the sepsis pathway now, whatever else is on the list.",
+          ar: "حرارة مع نعاس، أو تنفس بيزيد، أو ضغط بينزل محتاج مسار الإنتان حالًا، مهما كان في القايمة."
+        },
+        {
+          en: "A potassium that keeps falling, or a sodium that keeps dropping, needs the team the same shift with the numbers.",
+          ar: "بوتاسيوم بيفضل ينزل، أو صوديوم بيفضل يقل، محتاج الفريق في نفس الشيفت بالأرقام."
+        },
+        {
+          en: "A distended abdomen with no flatus and vomiting, or no urine with a blocked catheter, needs review before the routine round.",
+          ar: "بطن منتفخة ومفيش غازات مع ترجيع، أو مفيش بول مع قسطرة مسدودة، محتاج مراجعة قبل الجولة الروتينية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "How do you decide the order of work when six things are wrong?",
+          qAr: "إزاي تحدد ترتيب الشغل وست حاجات غلط؟",
+          a: "By what can hurt him soonest. The infection with drowsiness can kill in hours, the potassium and sodium can cause a rhythm problem in a day, and the nutrition, the catheter and the bowel are important but planned. Order by time to harm, not by which chart you picked up first.",
+          aAr: "باللي ممكن يأذيه أسرع. العدوى مع النعاس ممكن تقتل في ساعات، والبوتاسيوم والصوديوم ممكن يعملوا مشكلة نظم في يوم، والتغذية والقسطرة والأمعاء مهمين بس بيتخططلهم. رتّب بوقت الضرر، مش بالكارت اللي شلته الأول."
+        },
+        {
+          q: "Why is the glucose of 12.4 not the first problem?",
+          qAr: "ليه السكر 12.4 مش المشكلة الأولى؟",
+          a: "Because in an infected, drowsy patient the glucose is usually following the infection, and treating the number while leaving the temperature alone misses what is driving it. Infection first, then the glucose with the team.",
+          aAr: "لأن في مريض مصاب ونعسان السكر عادة بيتبع العدوى، وعلاج الرقم وسيب الحرارة بيفوّت اللي بيحركه. العدوى الأول، وبعدها السكر مع الفريق."
+        },
+        {
+          q: "What does the MUST score add to your assessment here?",
+          qAr: "درجة MUST بتضيف ايه لتقييمك هنا؟",
+          a: "It turns 'he is not eating much' into a score of 3 with an action attached - dietitian, food chart, re-screening - and it is the number that survives the shift change.",
+          aAr: "بتحوّل \"مش بياكل كتير\" لدرجة 3 وراها تصرف - أخصائي، وكارت أكل، وإعادة مسح - وهي الرقم اللي بيفضل بعد تغيير الوردية."
+        }
+      ]
+    }
   }
 ];
