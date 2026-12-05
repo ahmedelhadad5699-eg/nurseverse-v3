@@ -390,12 +390,35 @@ so the first requirement could never be met and the certificate could never be i
 v1.1 with the correct id, and `src/data/certificateDefinitions.test.ts` checks every requirement against
 the engine's id list so it cannot recur.
 
-Still open at the end of this run: the issue step itself. The Certificates screen asks for a sign-in
-before it will issue, and it rejected the account the app had just created ("Wrong email or password"),
-so no certificate row was written and the public verification view has still not been exercised with a
-real issued record. Two things to settle next: whether that screen's sign-in shares the app's auth
-session (the app showed the learner signed in and with progress while this screen asked to sign in), and
-whether the account's password was set correctly at sign-up. Everything up to the issue is proved.
+Two defects found by trying to use it, both fixed and deployed:
+
+- **A verification link did not open the certificate on a cold load.** `App.tsx`'s profile gate
+  rendered a loading splash and returned before `AppNavigator` was mounted, so the `#/verify/<id>`
+  hash was read only after the SPA had already been through a render, and the link landed on Home.
+  The hash is now parsed once before React mounts (`BOOT_VERIFY_ID` in `App.tsx`) and passed to
+  `AppNavigator` as `verifyId`, which outranks the profile gate. Verified live: a fresh tab with no
+  account opens `#/verify/NV-AAAA-AAAA` and reads "No certificate with that id ... treat the
+  document as unverified" (screenshot cloud-browser-20261205-124517.png). A test in
+  `src/__tests__/navigation.test.tsx` renders `<AppNavigator verifyId=...>` and asserts the public
+  record page appears instead of the tabs.
+- The requirement id defect above.
+
+Still open at the end of this run: the issue step itself. Two separate obstacles, both in the app's
+own account handling:
+
+- The Certificates screen's sign-in rejected the account the app had just created. The reason is that
+  the app's "Create account" screen (`CreateAccountScreen`, reached from Welcome -> Get Started) is
+  **device-local only** - it saves a profile and says "Saved on this device only. Nothing is
+  uploaded." - so that account never existed on the server. The app's real server sign-up is
+  `signUpStudent` in `src/student/remote.ts`, reached from Competency intelligence -> "Create an
+  account", and it needs a confirmation email because the project has "Confirm email" on.
+- That sign-up currently answers "email rate limit exceeded": the project's send limit is 2 emails
+  per hour (`RATE_LIMIT_EMAIL_SENT` = 2, seen in the dashboard's Auth rate-limit settings), and it
+  has been exhausted by repeated test attempts. The account has to be created through that path and
+  confirmed through its real email link - no dashboard-created account and no SQL email confirmation.
+
+So everything up to the issue is proved on the live site; no certificate row has been written and the
+public verification view has not yet shown a real issued record.
 
 Also measured on this bundle: warm-cache FCP 460/424/548 ms (median 460, spread 124 ms), DCL median
 366 ms, all assets served from cache (transferSize 0); the cold-load figure was not captured this run.
