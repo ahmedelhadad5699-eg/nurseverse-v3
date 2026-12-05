@@ -3914,7 +3914,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "عالج المشكلة الجسدية أيضاً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 24-year-old woman with a diagnosis of emotionally unstable personality disorder has been on the unit for a week. She has asked three nurses for extra medication today, told one of them she is the only one who cares and told another she is useless. She has also asked to be discharged against advice.",
+      patientAr: "ست 24 سنة بتشخيص اضطراب شخصية انفعالي غير مستقر في القسم من أسبوع. طلبت دوا زيادة من 3 ممرضات النهاردة، وقالت لواحدة إنها الوحيدة اللي بتهمها، وقالت للتانية إنها فاشلة. وطلبت كمان خروج ضد النصيحة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.6 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "92/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "99% on air"
+        },
+        {
+          label: "Requests today",
+          labelAr: "الطلبات النهاردة",
+          value: "3 for extra medication"
+        },
+        {
+          label: "Self-harm",
+          labelAr: "إيذاء الذات",
+          value: "old scars, no fresh injury"
+        },
+        {
+          label: "Risk",
+          labelAr: "الخطورة",
+          value: "no plan stated"
+        },
+        {
+          label: "Presentation",
+          labelAr: "العرض",
+          value: "tearful, then angry"
+        }
+      ],
+      reasoningEn: "The pattern of asking several staff for the same thing, idealising one and devaluing another, and asking to leave when a limit is set is what the team needs to respond to consistently rather than individually, and consistency is the treatment here. The boundaries are not a punishment: the same answer from every nurse, the same rule about extra medication, and the same response to a request to leave, given kindly and without argument. The request for extra medication is checked against what is prescribed and reported, not granted to keep the peace, and the self-harm and the risk are assessed at each contact because the distress is real even when the behaviour is difficult. What is recorded is what she asked, what she was told and who was told, so the next nurse gives the same answer.",
+      reasoningAr: "نمط الطلب من كذا ممرضة على نفس الحاجة، وتفضيل واحدة وانتقاص تانية، وطلب الخروج لما حد يتحدد، هو اللي الفريق لازم يرد عليه بثبات مش كل واحد لوحده، والثبات هو العلاج هنا. الحدود مش عقاب: نفس الإجابة من كل ممرضة، ونفس القاعدة في الدوا الزيادة، ونفس الرد على طلب الخروج، بتتقال بلطف وبدون جدال. طلب الدوا الزيادة بيتراجع على اللي مكتوب وبيتبلغ، مش بيتنفذ عشان الهدوء، وإيذاء الذات والخطورة بيتقيّموا في كل تواصل لأن الضيق حقيقي حتى لو السلوك صعب. اللي بيتسجل هو طلبت ايه، واتقالها ايه، ومين اتبلغ، عشان الممرضة الجاية تدي نفس الإجابة.",
+      steps: [
+        {
+          en: "Assess and record the distress and the risk at this contact, including the self-harm and any thoughts of suicide, in her words.",
+          ar: "قيّم وسجّل الضيق والخطورة في التواصل ده، بما فيه إيذاء الذات وأي أفكار انتحار، بكلامها."
+        },
+        {
+          en: "Check the request for extra medication against what is prescribed and report it to the doctor rather than granting it, and record what was requested and what was said.",
+          ar: "راجع طلب الدوا الزيادة على اللي مكتوب وبلّغه للطبيب بدل ما تنفذه، وسجّل اللي اتطلب واللي اتقال."
+        },
+        {
+          en: "Give the same answer the team has agreed, in the same words, kindly and without argument, and record it.",
+          ar: "ادي نفس الإجابة اللي الفريق اتفق عليها، بنفس الكلام، بلطف وبدون جدال، وسجّلها."
+        },
+        {
+          en: "Acknowledge the feeling without accepting the idealisation or the devaluation, and record what you said.",
+          ar: "اعترف بالإحساس بدون ما تقبل التفضيل ولا الانتقاص، وسجّل اللي قلته."
+        },
+        {
+          en: "Record the request to leave and follow the protocol for it, and report it the same shift rather than arguing about it.",
+          ar: "سجّل طلب الخروج واتبع البروتوكول فيه، وبلّغه نفس الوردية بدل ما تجادل فيه."
+        },
+        {
+          en: "Discuss the pattern at the handover and record what the team agreed, so every nurse answers the same way.",
+          ar: "ناقش النمط في التسليم وسجّل اللي الفريق اتفق عليه، عشان كل ممرضة ترد بنفس الطريقة."
+        },
+        {
+          en: "Do not make special arrangements that other patients do not get, and record what was declined and why.",
+          ar: "ما تعملش ترتيبات خاصة مش للمرضى التانيين، وسجّل اللي اترفض وليه."
+        },
+        {
+          en: "Record the plan for the distress: what she can do, who she can ask for and when, and record what she agreed to.",
+          ar: "سجّل خطة الضيق: تعمل ايه، وتطلب مين، وامتى، وسجّل اللي وافقت عليه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving the extra medication to keep the peace.",
+          ar: "تدي الدوا الزيادة عشان الهدوء."
+        },
+        {
+          en: "Telling her she is manipulating everyone.",
+          ar: "تقولها إنها بتلاعب الكل."
+        },
+        {
+          en: "Letting each nurse answer differently.",
+          ar: "تخلي كل ممرضة ترد بشكل مختلف."
+        },
+        {
+          en: "Agreeing she is the only one who cares.",
+          ar: "توافق إنها الوحيدة اللي بتهمها."
+        },
+        {
+          en: "Not recording the request to leave.",
+          ar: "ما تسجّلش طلب الخروج."
+        }
+      ],
+      escalate: [
+        {
+          en: "Fresh self-harm, or a statement of intent, needs immediate review and the observation level the protocol sets.",
+          ar: "إيذاء ذات جديد، أو تصريح بنية، محتاج مراجعة فورية ومستوى المراقبة اللي البروتوكول بيحدده."
+        },
+        {
+          en: "Aggression towards staff or patients, or a threat, needs the emergency response at once.",
+          ar: "عدوانية تجاه الطاقم أو المرضى، أو تهديد، محتاج استجابة الطوارئ فورًا."
+        },
+        {
+          en: "A request to leave against advice that she then acts on needs the protocol followed at once and the doctor told.",
+          ar: "طلب خروج ضد النصيحة لو نفذته محتاج اتباع البروتوكول فورًا والطبيب يتقاله."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does everyone give me the same answer?",
+          qAr: "ليه كلهم بيدوني نفس الإجابة؟",
+          a: "Because the answer is the team's, not one nurse's, and giving a different one each time would make your care unpredictable. The same answer is what makes the unit safe for you.",
+          aAr: "لأن الإجابة إجابة الفريق مش ممرضة واحدة، ولو كل واحد رد بشكل مختلف رعايتك تبقى غير متوقعة. نفس الإجابة هي اللي بتخلي القسم آمن ليكي."
+        },
+        {
+          q: "You're just like the rest, you don't care.",
+          qAr: "إنتي زي الباقيين، مش مهتمة.",
+          a: "I am not going to argue with that. I am here, I have assessed how you are, and the plan is the same for everyone. If you want to talk about how you feel, I have time now.",
+          aAr: "مش هجادل في ده. أنا موجودة، وقيّمت حالتك، والخطة نفسها لكل حد. لو عايزة تتكلمي عن إحساسك، عندي وقت دلوقتي."
+        },
+        {
+          q: "Why can't I have something for the anxiety?",
+          qAr: "ليه مش ينفع آخد حاجة للقلق؟",
+          a: "Because what is prescribed is what the doctor has decided is safe for you, and extra doses are not given on request. If the anxiety is worse, that is reported and reviewed, which is different from getting it now.",
+          aAr: "لأن اللي مكتوب هو اللي الطبيب قرر إنه آمن ليكي، والجرعات الزيادة مش بتتدي بالطلب. لو القلق زاد، ده بيتبلغ ويتراجع، وده مختلف عن إنك تاخديه دلوقتي."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-018",
@@ -4014,7 +4152,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "ادعم مقدم الرعاية وراقب إنهاكه"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "An 82-year-old man with dementia is admitted after a fall. He is now trying to get out of bed at night, does not recognise the ward and is calling for his wife, who died two years ago. He is not in pain and has no injury on the scan.",
+      patientAr: "راجل 82 سنة عنده خرف متحجز بعد وقعة. دلوقتي بيحاول ينزل من السرير بالليل، ومش عارف القسم، وبينادي مراته اللي اتوفت من سنتين. مفيش ألم ومفيش إصابة في الأشعة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "84/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Orientation",
+          labelAr: "التوجه",
+          value: "does not know where he is"
+        },
+        {
+          label: "Mobility",
+          labelAr: "الحركة",
+          value: "trying to get out of bed"
+        },
+        {
+          label: "Pain",
+          labelAr: "الألم",
+          value: "none reported"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "64 kg"
+        }
+      ],
+      reasoningEn: "A man with dementia who does not recognise the ward, is up at night and is calling for his wife is disoriented rather than deliberately difficult, and the care is to make the place and the moment easier to understand rather than to correct him. Telling him his wife died is true and cruel: redirecting him to something he can hold on to, and answering the feeling rather than the fact, settles him more. The falls risk is the immediate danger, so the bed is at the lowest height, the call bell is in reach, the lighting is left on and he is checked at the protocol's interval. Pain and infection are looked for first, because a change in behaviour in dementia is often physical, and everything is recorded so the pattern is visible.",
+      reasoningAr: "راجل عنده خرف مش عارف القسم، وصاحي بالليل، وبينادي مراته، هو مشوش مش متعمد، والرعاية هي إننا نخلي المكان والوقت أسهل في الفهم مش نصحح له. إننا نقوله إن مراته اتوفت صح وقاسي: تحويله لحاجة يقدر يتمسك بيها، والرد على الإحساس مش على الحقيقة، بيهديه أكتر. خطر الوقوع هو الخطر الفوري، فالسرير على أقل ارتفاع، والجرس في متناوله، والنور مسيب، وبيتفحص في فاصل البروتوكول. الألم والعدوى بيتفحصوا الأول، لأن تغير السلوك في الخرف غالبًا جسدي، وكل حاجة بتتسجل عشان النمط يبان.",
+      steps: [
+        {
+          en: "Check and record the pain, the temperature, the urine and the bowels first, because a change in behaviour is often physical.",
+          ar: "افحص وسجّل الألم والحرارة والبول والإخراج الأول، لأن تغير السلوك غالبًا جسدي."
+        },
+        {
+          en: "Report any physical finding to the doctor at once, and record who was told and when.",
+          ar: "بلّغ الطبيب بأي نتيجة جسدية فورًا، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Lower the bed, keep the call bell in reach and leave a light on, and record what was done for the falls risk.",
+          ar: "نزّل السرير، وخلّي الجرس في متناوله، وسيب نور، وسجّل اللي اتعمل لخطر الوقوع."
+        },
+        {
+          en: "Check him at the interval the protocol sets and record each check with its time.",
+          ar: "افحصه في الفاصل اللي البروتوكول بيحدده وسجّل كل فحص بوقته."
+        },
+        {
+          en: "Redirect rather than correct: answer the feeling, offer something he can hold on to, and record what settled him.",
+          ar: "حوّل بدل ما تصحح: رد على الإحساس، واعرض حاجة يقدر يتمسك بيها، وسجّل اللي هدّاه."
+        },
+        {
+          en: "Do not argue with him about where he is or about his wife, and record what was done instead.",
+          ar: "ما تجادلوش في هو فين ولا في مراته، وسجّل اللي اتعمل بدله."
+        },
+        {
+          en: "Keep the routine and the same carers where possible, and record it, because sameness is what reduces the disorientation.",
+          ar: "خلّي الروتين ونفس اللي بيرعاه لو ممكن، وسجّله، لأن الثبات هو اللي بيقلل التشوش."
+        },
+        {
+          en: "Record the plan and hand over what settled him, so the night staff use the same approach.",
+          ar: "سجّل الخطة وسلّم اللي هدّاه، عشان طاقم الليل يستخدم نفس الطريقة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling him his wife died to orient him to reality.",
+          ar: "تقول له مراته اتوفت عشان توجهه للواقع."
+        },
+        {
+          en: "Using a bed rail without checking the protocol and the risk.",
+          ar: "تستخدم حاجز سرير بدون مراجعة البروتوكول والخطر."
+        },
+        {
+          en: "Putting him in a dark side room to settle.",
+          ar: "تحطه في أوضة ضلمة عشان يهدى."
+        },
+        {
+          en: "Not checking for pain or urine infection.",
+          ar: "ما تفحصش ألم أو التهاب بول."
+        },
+        {
+          en: "Recording that he was confused without what settled him.",
+          ar: "تسجّل إنه كان مشوش بدون اللي هدّاه."
+        }
+      ],
+      escalate: [
+        {
+          en: "A new fall, a head injury or a change in consciousness needs immediate medical review.",
+          ar: "وقعة جديدة، أو إصابة راس، أو تغير في الوعي، محتاج مراجعة طبية فورية."
+        },
+        {
+          en: "A temperature, a new pain or urine that smells and is dark needs the doctor the same shift.",
+          ar: "حرارة، أو ألم جديد، أو بول ريحته وحشة وغامق، محتاج الطبيب نفس الوردية."
+        },
+        {
+          en: "Agitation that puts him or others at risk needs senior review, and the least restrictive measure the protocol allows.",
+          ar: "هياج بيحطّه أو بيحط غيره في خطر محتاج مراجعة senior، وأقل إجراء تقييد اللي البروتوكول بيسمح بيه."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why don't you just tell him the truth about his wife?",
+          qAr: "ليه مش بتقولوله الحقيقة عن مراته؟",
+          a: "Because he cannot hold on to it, and hearing it again is like losing her again each time. Answering the feeling and redirecting him keeps him calm and does not cause that pain.",
+          aAr: "لأنه مش قادر يتمسك بيها، وسماعها تاني زي ما يفقدها تاني كل مرة. الرد على الإحساس وتحويله بيخليه هادي ومش بيسبب الوجع ده."
+        },
+        {
+          q: "Isn't he just being difficult at night?",
+          qAr: "مش هو بس صعب بالليل؟",
+          a: "No. Not recognising where he is and being awake at night is part of the dementia, and it gets worse in an unfamiliar place. The plan is about making the place easier, not about him behaving.",
+          aAr: "لأ. مش عارف هو فين وصاحي بالليل جزء من الخرف، وبيوحّش في مكان غريب. الخطة عن تخفيف المكان مش عن سلوكه."
+        },
+        {
+          q: "What if he falls?",
+          qAr: "لو وقع؟",
+          a: "That is the main risk and it is being managed: the bed is low, the light is on, the bell is in reach and he is checked regularly. If he falls it is reported and reviewed straight away.",
+          aAr: "ده الخطر الأساسي وبيتعامل معاه: السرير واطي، والنور منور، والجرس في متناوله، وبيتفحص بانتظام. لو وقع بيتبلغ ويتراجع على طول."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-019",
@@ -4114,7 +4390,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "مضادات الذهان بأقل جرعة وأقصر مدة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 76-year-old woman is admitted with a hip fracture. On the second night she becomes confused, sees people at the end of the bed and is pulling at her drip. She was fully oriented on admission and has no history of dementia.",
+      patientAr: "ست 76 سنة متحجزة بكسر في الحوض. تاني ليلة بقت مشوشة، وبتشوف ناس في آخر السرير، وبتشد المحاليل. كانت واعية تمامًا عند الدخول ومفيش تاريخ خرف.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.1 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "104/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "93% on air"
+        },
+        {
+          label: "Consciousness",
+          labelAr: "الوعي",
+          value: "fluctuating, worse at night"
+        },
+        {
+          label: "Attention",
+          labelAr: "الانتباه",
+          value: "cannot follow a question"
+        },
+        {
+          label: "Urine",
+          labelAr: "البول",
+          value: "dark, strong smell"
+        },
+        {
+          label: "Baseline",
+          labelAr: "الأساس",
+          value: "oriented on admission"
+        }
+      ],
+      reasoningEn: "A sudden confusion that fluctuates, worse at night, with poor attention, in someone who was oriented two days ago, is delirium and not dementia, and the difference matters because delirium has a cause that is treatable. The cause is looked for in the order the protocol uses: the infection, the pain, the constipation, the urine, the medicines, the oxygen and the hydration, and here there is a fever, a fast pulse, a low saturation and dark smelly urine. The care is to treat the cause, keep him safe, keep the lighting and the routine steady and involve the family, and to avoid sedation except where the protocol allows it, because sedation hides the cause and increases the falls risk. Everything is recorded with times, because the fluctuation itself is part of the diagnosis.",
+      reasoningAr: "تشوش مفاجئ متقلب، أسوأ بالليل، مع ضعف انتباه، في حد كان واعي من يومين، هو هذيان مش خرف، والفرق مهم لأن الهذيان له سبب قابل للعلاج. السبب بيتدور عليه بالترتيب اللي البروتوكول بيستخدمه: العدوى، والألم، والإمساك، والبول، والأدوية، والأكسجين، والترطيب، وهنا فيه حرارة ونبض سريع وتشبع منخفض وبول غامق ريحته وحشة. الرعاية هي علاج السبب، والحفاظ على أمانه، وثبات النور والروتين، ومشاركة الأسرة، وتجنب المهدئات إلا حيث البروتوكول بيسمح، لأن التهدئة بتخفي السبب وبتزود خطر الوقوع. كل حاجة بتتسجل بالأوقات، لأن التقلب نفسه جزء من التشخيص.",
+      steps: [
+        {
+          en: "Recognise and record the delirium: the onset, the fluctuation, the attention and the change from his baseline, with the times.",
+          ar: "اعرف وسجّل الهذيان: البداية، والتقلب، والانتباه، والتغير عن أساسه، بالأوقات."
+        },
+        {
+          en: "Report it to the doctor at once and record who was told and when.",
+          ar: "بلّغ الطبيب فورًا وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Look for and record the causes in the protocol's order: the temperature, the urine, the pain, the bowels, the medicines, the oxygen and the hydration.",
+          ar: "دوّر وسجّل الأسباب بترتيب البروتوكول: الحرارة، والبول، والألم، والإخراج، والأدوية، والأكسجين، والترطيب."
+        },
+        {
+          en: "Send the urine and the bloods the protocol orders and record the times they were sent.",
+          ar: "ابعت البول والتحاليل اللي البروتوكول بيطلبها وسجّل أوقات إرسالها."
+        },
+        {
+          en: "Give the oxygen, the fluids and the analgesia as ordered and record the dose, the time and the response.",
+          ar: "ادي الأكسجين والسوائل والمسكن زي ما اتطلبوا وسجّل الجرعة والوقت والاستجابة."
+        },
+        {
+          en: "Keep the lighting and the routine steady, involve the family and reorient him each check, and record what was done.",
+          ar: "خلّي النور والروتين ثابتين، وشارك الأسرة، ووجّهه كل فحص، وسجّل اللي اتعمل."
+        },
+        {
+          en: "Avoid sedation except as the protocol allows it, and record what was given and why.",
+          ar: "ابعد عن التهدئة إلا زي ما البروتوكول بيسمح، وسجّل اللي اتدى وليه."
+        },
+        {
+          en: "Record the plan, the review and the handover, and record the trend of the confusion rather than a single entry.",
+          ar: "سجّل الخطة والمراجعة والتسليم، وسجّل اتجاه التشوش مش بند واحد."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Recording it as dementia.",
+          ar: "تسجّله كخرف."
+        },
+        {
+          en: "Giving a sedative to settle her.",
+          ar: "تدي مهدئ عشان تهدى."
+        },
+        {
+          en: "Not checking the urine and the temperature.",
+          ar: "ما تفحصش البول والحرارة."
+        },
+        {
+          en: "Keeping her in a dark room at night.",
+          ar: "تسيبلها في أوضة ضلمة بالليل."
+        },
+        {
+          en: "Recording the confusion once and not the fluctuation.",
+          ar: "تسجّل التشوش مرة ومش التقلب."
+        }
+      ],
+      escalate: [
+        {
+          en: "A falling consciousness, a seizure or a new weakness needs immediate medical review.",
+          ar: "وعي بينزل، أو تشنج، أو ضعف جديد، محتاج مراجعة طبية فورية."
+        },
+        {
+          en: "A saturation that stays below the protocol's range on oxygen, or a rising breathing rate, needs urgent review.",
+          ar: "تشبع فضل تحت مدى البروتوكول على الأكسجين، أو معدل تنفس بيطلع، محتاج مراجعة عاجلة."
+        },
+        {
+          en: "Agitation that risks the drip or the fracture, or a fall, needs senior review and the least restrictive measure the protocol allows.",
+          ar: "هياج بيخاطر بالمحاليل أو الكسر، أو وقوع، محتاج مراجعة senior وأقل إجراء تقييد اللي البروتوكول بيسمح بيه."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Has she got dementia now?",
+          qAr: "بقى عندها خرف دلوقتي؟",
+          a: "No. This came on over two nights in someone who was oriented when she came in, and that is delirium, which has a cause. The cause is being looked for and treated, and the confusion usually settles when it is.",
+          aAr: "لأ. ده بدأ في ليلتين في حد كان واعي لما جت، وده هذيان، وله سبب. السبب بيتدور عليه وبيتعالج، والتشوش عادة بيهدى لما يتعالج."
+        },
+        {
+          q: "Why not just sedate her so she rests?",
+          qAr: "ليه مش نهديها وخلاص عشان ترتاح؟",
+          a: "Sedation hides the cause and increases the risk of falling, and she has a hip fracture. It is used only where the protocol allows it, and the treatment is for the cause.",
+          aAr: "التهدئة بتخفي السبب وبتزود خطر الوقوع، وعندها كسر في الحوض. بتتستخدم بس حيث البروتوكول بيسمح، والعلاج للسبب."
+        },
+        {
+          q: "What can we do when we visit?",
+          qAr: "نعمل ايه واحنا بنزورها؟",
+          a: "Keep the lights normal, talk to her calmly, remind her where she is and who you are, bring her glasses and hearing aid, and tell the staff if she is more confused than before. Sameness is what helps.",
+          aAr: "خلّوا النور طبيعي، واتكلموا معاها بهدوء، وفكّروها هي فين وإنتوا مين، وهاتوا نظارتها وسماعتها، وقولوا للطاقم لو التشوش زاد عن قبل. الثبات هو اللي بيساعد."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-020",
@@ -4214,7 +4628,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "اسأل عن الأفكار الانتحارية مبكراً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 34-year-old man started an antidepressant ten days ago. He is now agitated, sweating, has a tremor and muscle twitching, and his temperature is 38.9. He has also taken a herbal remedy for low mood that a friend gave him.",
+      patientAr: "راجل 34 سنة بدأ مضاد اكتئاب من 10 أيام. دلوقتي هائج، وعرقان، وعنده رجفة وارتجاف في العضلات، وحرارته 38.9. وخد كمان عشبة للاكتئاب صاحبه جابها له.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.9 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "124/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "ضغط الدم",
+          value: "156/94 mmHg"
+        },
+        {
+          label: "Tremor",
+          labelAr: "الرجفة",
+          value: "present, with twitching"
+        },
+        {
+          label: "Reflexes",
+          labelAr: "المنعكسات",
+          value: "increased"
+        },
+        {
+          label: "Agitation",
+          labelAr: "الهياج",
+          value: "marked"
+        }
+      ],
+      reasoningEn: "Agitation, sweating, a tremor with muscle twitching, increased reflexes, a high temperature and a fast pulse in someone who started an antidepressant ten days ago and has also taken a herbal remedy is a serotonin toxicity picture, and it is a medical emergency that is treated by stopping the medicines and getting medical help, not by giving another medicine to settle him. The herbal remedy matters because several of them act on the same system as the antidepressant, and the combination is what causes it. The care is the observations at the protocol's interval, the cooling, the fluids and the monitoring the protocol names, and reporting every medicine he has taken, including the ones he does not think of as medicines. What he took and when is recorded exactly, because the treatment depends on it.",
+      reasoningAr: "هياج وعرق ورجفة مع ارتجاف في العضلات ومنعكسات زايدة وحرارة عالية ونبض سريع في حد بدأ مضاد اكتئاب من 10 أيام وخد كمان عشبة، هي صورة سمية سيروتونين، وهي طارئ طبي بيتعالج بوقف الأدوية وطلب المساعدة الطبية، مش بإداء دوا تاني يهديه. العشبة مهمة لأن كذا واحدة منها بتأثر على نفس النظام اللي المضاد بيأثر عليه، والخلطة هي اللي بتعمل كده. الرعاية هي المراقبة في فاصل البروتوكول، والتبريد، والسوائل، والمتابعة اللي البروتوكول بيسميها، والتبليغ عن كل دوا خده، بما فيه اللي هو مش بيحسبه دوا. اللي خده وامتى بيتسجل بالظبط، لأن العلاج بيعتمد عليه.",
+      steps: [
+        {
+          en: "Report the picture to the doctor at once as a suspected serotonin toxicity, and record who was told and when.",
+          ar: "بلّغ الطبيب بالصورة فورًا كسمية سيروتونين مشتبهة، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Record every medicine, herbal remedy and supplement he has taken, with the dose and the time, and record who gave it.",
+          ar: "سجّل كل دوا وعشبة ومكمل خده، بالجرعة والوقت، وسجّل مين اداه."
+        },
+        {
+          en: "Record the observations, the temperature, the reflexes and the agitation at the interval the protocol sets.",
+          ar: "سجّل العلامات والحرارة والمنعكسات والهياج في الفاصل اللي البروتوكول بيحدده."
+        },
+        {
+          en: "Follow the orders to stop the medicines and record the time each was stopped.",
+          ar: "اتبع الأوامر بوقف الأدوية وسجّل وقت وقف كل واحد."
+        },
+        {
+          en: "Cool him and give the fluids as ordered, and record what was done and the response.",
+          ar: "برّده وادي السوائل زي ما اتطلب، وسجّل اللي اتعمل والاستجابة."
+        },
+        {
+          en: "Do not give another sedative or another serotonergic medicine, and record what was avoided and why.",
+          ar: "ما تديش مهدئ تاني ولا دوا بيأثر على السيروتونين، وسجّل اللي اتعمل تجنبه وليه."
+        },
+        {
+          en: "Record the risk and the mental state at each check, because the agitation can become worse quickly.",
+          ar: "سجّل الخطورة والحالة الذهنية في كل فحص، لأن الهياج ممكن يوحّش بسرعة."
+        },
+        {
+          en: "Record what was explained to him and his family, and record the plan and the handover.",
+          ar: "سجّل اللي اتشرح له ولأهله، وسجّل الخطة والتسليم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving a sedative to settle the agitation.",
+          ar: "تدي مهدئ عشان تهدي الهياج."
+        },
+        {
+          en: "Not asking about herbal remedies and supplements.",
+          ar: "ما تسألش عن الأعشاب والمكملات."
+        },
+        {
+          en: "Recording only the antidepressant and not the herb.",
+          ar: "تسجّل المضاد بس ومش العشبة."
+        },
+        {
+          en: "Treating it as worsening anxiety.",
+          ar: "تعالجها كقلق بيزيد."
+        },
+        {
+          en: "Not recording the times the medicines were stopped.",
+          ar: "ما تسجّلش أوقات وقف الأدوية."
+        }
+      ],
+      escalate: [
+        {
+          en: "A temperature above the protocol's limit, a falling consciousness, rigidity or a seizure needs the emergency response at once.",
+          ar: "حرارة فوق حد البروتوكول، أو وعي بينزل، أو تصلب، أو تشنج، محتاج استجابة الطوارئ فورًا."
+        },
+        {
+          en: "A pulse or blood pressure outside the protocol's range, or a rising temperature despite cooling, needs immediate senior review.",
+          ar: "نبض أو ضغط برة مدى البروتوكول، أو حرارة بتطلع رغم التبريد، محتاج مراجعة senior فورية."
+        },
+        {
+          en: "Any statement of intent to harm himself during the episode needs immediate review, and he is not left alone.",
+          ar: "أي تصريح بنية إيذاء نفسه أثناء النوبة محتاج مراجعة فورية، وما يتسابش لوحده."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Could the herb have done this?",
+          qAr: "العشبة ممكن تكون عملت كده؟",
+          a: "It is possible, because several herbal remedies act on the same system as the antidepressant and the combination is what causes this. That is why everything he took is being recorded and reported.",
+          aAr: "ممكن، لأن كذا عشبة بتأثر على نفس النظام اللي المضاد بيأثر عليه والخلطة هي اللي بتعمل كده. عشان كده كل اللي خده بيتسجل ويتبلغ."
+        },
+        {
+          q: "Should he stop the antidepressant for good?",
+          qAr: "يوقف المضاد خالص؟",
+          a: "That is the doctor's decision once he is stable, and it is not a decision for today. Today the medicines are stopped because of the reaction, and the plan is reviewed after.",
+          aAr: "ده قرار الطبيب لما يستقر، ومش قرار النهاردة. النهاردة الأدوية اتوقفت بسبب التفاعل، والخطة بتتراجع بعدين."
+        },
+        {
+          q: "Why so many checks?",
+          qAr: "ليه كل الفحوصات دي؟",
+          a: "Because this can get worse quickly, and the temperature, the pulse and the reflexes are what show it early. Each check is recorded with its time so the change is visible.",
+          aAr: "لأن ده ممكن يوحّش بسرعة، والحرارة والنبض والمنعكسات هي اللي بتوريه بدري. كل فحص بيتسجل بوقته عشان التغير يبان."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-021",
