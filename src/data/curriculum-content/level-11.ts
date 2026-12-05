@@ -5818,7 +5818,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "أبلغ عن قلة البول أو زيادة الوزن أو التشنج"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 5-year-old boy has been vomiting for three days and is now drowsy. He has a drip running at the rate set on the chart. His mother says he has been passing a lot of urine and drinking a lot for weeks. His blood results show a low potassium and a high sodium.",
+      patientAr: "ولد 5 سنين بيرجع من 3 أيام ودلوقتي نعسان. عنده محاليل بمعدل مكتوب في الشارت. أمه بتقول إنه بيتبول كتير وبيشرب كتير من أسابيع. تحاليله بتقول بوتاسيوم منخفض وصوديوم عالي.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.0 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "128/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "26/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "18 kg, down 1 kg"
+        },
+        {
+          label: "Sodium",
+          labelAr: "الصوديوم",
+          value: "152 mmol/L"
+        },
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "3.0 mmol/L"
+        },
+        {
+          label: "Urine output",
+          labelAr: "كمية البول",
+          value: "large volumes, dilute"
+        }
+      ],
+      reasoningEn: "This child has two problems at once: the fluid lost through vomiting and the fluid lost through the large volumes of urine, and the sodium and the potassium results show which way the balance has gone. The drip rate is not a number to leave as it was set: it is checked against the weight, the results and the protocol, and the potassium is not added except as the protocol says and with the monitoring it requires, because too fast or too concentrated can be dangerous. The output is recorded with the input, because the balance is the comparison and not either number alone. The large urine volumes with the high sodium are also a sign that something more than vomiting is going on, and that is reported rather than worked around.",
+      reasoningAr: "الطفل عنده مشكلتين في نفس الوقت: سوائل فقدها بالترجيع وسوائل فقدها بالبول الكتير، ونتايج الصوديوم والبوتاسيوم بتقول السوائل راحت في أنهي اتجاه. معدل المحاليل مش رقم يتساب زي ما اتكتب: بيتظبط على الوزن والنتايج والبروتوكول، والبوتاسيوم ما يتضافش إلا زي ما البروتوكول بيقول ومع المتابعة اللي بيطلبها، لأن السرعة أو التركيز الزيادة خطر. المخرج بيتسجل مع المدخل، لأن التوازن هو المقارنة مش أي رقم لوحده. البول الكتير مع الصوديوم العالي كمان علامة إن فيه حاجة أكتر من الترجيع، وده بيتبلغ مش بيتلف عليه.",
+      steps: [
+        {
+          en: "Record the intake and the output, including the vomit and the urine, over the protocol's period, and record the total, not only each entry.",
+          ar: "سجّل المدخل والمخرج، بما فيهم الترجيع والبول، على مدى الفترة اللي البروتوكول بيحددها، وسجّل الإجمالي مش كل بند لوحده."
+        },
+        {
+          en: "Weigh him and record the weight against the previous one, because the change is part of the balance.",
+          ar: "زنه وسجّل الوزن مقابل اللي قبله، لأن التغير جزء من التوازن."
+        },
+        {
+          en: "Check the drip rate against the chart, the weight and the protocol, and record who checked it and when.",
+          ar: "راجع معدل المحاليل على الشارت والوزن والبروتوكول، وسجّل مين راجعه وامتى."
+        },
+        {
+          en: "Report the sodium and the potassium results to the doctor at once, and record who was told and when.",
+          ar: "بلّغ الطبيب بنتايج الصوديوم والبوتاسيوم فورًا، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Give the potassium only as the protocol orders it and with the monitoring it requires, and record the rate, the time and the site.",
+          ar: "ادي البوتاسيوم بس زي ما البروتوكول بيطلبه ومع المتابعة اللي بيطلبها، وسجّل المعدل والوقت والمكان."
+        },
+        {
+          en: "Monitor and record the observations, the urine and the neurological signs at the interval the protocol sets, because a sodium that changes fast affects the brain.",
+          ar: "راقب وسجّل العلامات والبول والعلامات العصبية في الفاصل اللي البروتوكول بيحدده، لأن الصوديوم اللي بيتغير بسرعة بيأثر على المخ."
+        },
+        {
+          en: "Report the large dilute urine volumes as a finding, with the times and the volumes, and record what the doctor said.",
+          ar: "بلّغ عن البول الكتير المخفف كملاحظة، بالأوقات والأحجام، وسجّل الطبيب قال ايه."
+        },
+        {
+          en: "Explain to the mother what is being measured and why, and record what was taught, including the signs of dehydration to watch for.",
+          ar: "اشرح للأم اللي بيتقاس وليه، وسجّل اللي اتعلم، بما فيه علامات الجفاف اللي تراقبها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Leaving the drip at the rate set three days ago.",
+          ar: "تسيب المحاليل بالمعدل اللي اتكتب من 3 أيام."
+        },
+        {
+          en: "Adding potassium without an order or a recorded check.",
+          ar: "تضيف بوتاسيوم بدون طلب أو مراجعة مسجلة."
+        },
+        {
+          en: "Recording the input but not the output.",
+          ar: "تسجّل المدخل ومش المخرج."
+        },
+        {
+          en: "Correcting the sodium quickly to make the number normal.",
+          ar: "تصحح الصوديوم بسرعة عشان الرقم يبقى طبيعي."
+        },
+        {
+          en: "Weighing him only on admission.",
+          ar: "تزنه مرة واحدة عند الدخول."
+        }
+      ],
+      escalate: [
+        {
+          en: "A sodium that changes faster than the protocol's limit, a seizure, or a change in consciousness needs immediate senior review, because it can be the brain.",
+          ar: "صوديوم بيتغير أسرع من حد البروتوكول، أو تشنج، أو تغير في الوعي، محتاج مراجعة senior فورية، لأنه ممكن يكون المخ."
+        },
+        {
+          en: "A potassium below the protocol's limit, or an irregular pulse, needs immediate review and monitoring.",
+          ar: "بوتاسيوم تحت حد البروتوكول، أو نبض غير منتظم، محتاج مراجعة ومتابعة فورية."
+        },
+        {
+          en: "No urine for the period the protocol sets, or a weight that keeps falling, needs urgent review.",
+          ar: "مفيش بول للفترة اللي البروتوكول بيحددها، أو وزن بيفضل ينزل، محتاج مراجعة عاجلة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does the drip rate keep changing?",
+          qAr: "ليه معدل المحاليل بيتغير؟",
+          a: "Because the rate is calculated on his weight and his results, and both change. A rate that was right on the first day is not right when the sodium and the potassium have moved, so it is checked and changed with an order.",
+          aAr: "لأن المعدل بيتحسب على وزنه ونتايجه، والاتنين بيتغيروا. المعدل اللي كان صح أول يوم مش صح لما الصوديوم والبوتاسيوم يتغيروا، فبيتراجع ويتغير بأمر."
+        },
+        {
+          q: "Why does he pass so much urine?",
+          qAr: "ليه بيتبول كتير كده؟",
+          a: "That is one of the things being looked at. Vomiting alone does not usually make a child pass large dilute volumes, so it has been reported and the team is checking the cause while the fluids are corrected.",
+          aAr: "ده من الحاجات اللي بتتفحص. الترجيع لوحده عادة مش بيخلي الطفل يتبول كميات كبيرة مخففة، فاتبلّغ عنه والفريق بيتحقق من السبب مع تصحيح السوائل."
+        },
+        {
+          q: "What are you watching for?",
+          qAr: "بتراقبوا ايه؟",
+          a: "The weight, the urine, the amount he drinks, the drip rate and his alertness. A child whose sodium changes quickly can become drowsy or have a seizure, so those signs are checked regularly.",
+          aAr: "الوزن، والبول، والكمية اللي بيشربها، ومعدل المحاليل، وانتباهه. الطفل اللي صوديومه بيتغير بسرعة ممكن يبقى نعسان أو يجيله تشنج، فالعلامات دي بتتفحص بانتظام."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-026",
@@ -5919,7 +6057,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "تنظيف مرتين يومياً بمعجون فلورايد"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 9-month-old girl was born early and is now refusing solids. She takes only small amounts of milk and is losing weight. Her mother says feeding takes an hour and ends with crying. She gags on lumps and turns her head away.",
+      patientAr: "بنت 9 شهور اتولدت بدري ودلوقتي بترفض الأكل الصلب. بتاخد كميات صغيرة من اللبن بس ووزنها بينزل. أمها بتقول الرضعة بتاخد ساعة وبتنتهي بعياط. بتكحّ من الكتل وبتحول وشها بعيد.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "132/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "30/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "7.0 kg, on the 2nd centile and falling"
+        },
+        {
+          label: "Length",
+          labelAr: "الطول",
+          value: "66 cm"
+        },
+        {
+          label: "Feeding time",
+          labelAr: "وقت الرضعة",
+          value: "about 60 minutes"
+        },
+        {
+          label: "Mealtimes",
+          labelAr: "عدد الرضعات",
+          value: "6 small milk feeds, no solids taken"
+        }
+      ],
+      reasoningEn: "Feeding is not only the volume: it is the skills, the position, the texture and the mealtime, and a baby who gags on lumps and turns away is showing a texture and a skill problem rather than a refusal to eat. The weight on the second centile and falling is the finding that makes this more than fussy eating, and it is recorded on the chart so the trend is visible rather than a single number. The plan is built with the mother around what the baby can manage now: the textures at the stage she is at, the position, the calm mealtime and the number of tries, and it is advanced step by step. The referral is made as the protocol says, and the mother is not blamed for the mealtimes that end in crying.",
+      reasoningAr: "التغذية مش الحجم بس: هي المهارات والوضعية والقوام ووقت الأكل، والطفلة اللي بتكحّ من الكتل وتحول وشها بتوري مشكلة قوام ومهارة مش رفض أكل. الوزن على المئين الثاني وbetweenزل هو اللي بيخلي ده أكتر من دلع أكل، وبيتسجل على المنحنى عشان الاتجاه يبان مش رقم واحد. الخطة بتتبني مع الأم على اللي الطفلة تقدر عليه دلوقتي: الأقوام في مرحلتها، والوضعية، والهدوء وقت الأكل، وعدد المحاولات، وبتتقدم خطوة خطوة. التحويل بيتعمل زي ما البروتوكول بيقول، والأم مش متلامة على رضعات بتنتهي بعياط.",
+      steps: [
+        {
+          en: "Plot and record the weight and the length on the chart, and record the trend, not only today's number.",
+          ar: "سجّل الوزن والطول على المنحنى، وسجّل الاتجاه، مش رقم النهاردة بس."
+        },
+        {
+          en: "Take and record the feeding history: the textures, the times, the position, who feeds her, the gagging, the coughing and the length of each feed.",
+          ar: "خد وسجّل تاريخ التغذية: الأقوام، والأوقات، والوضعية، ومين بيرضعها، والكحة، والسعال، وطول كل رضعة."
+        },
+        {
+          en: "Observe a feed and record what happens: the position, the tongue, the swallow, the gag and the signs of tiredness.",
+          ar: "راقب رضعة وسجّل بيحصل ايه: الوضعية، واللسان، والبلع، والكحة، وعلامات التعب."
+        },
+        {
+          en: "Report the weight trend and the feeding findings to the doctor and record who was told and when.",
+          ar: "بلّغ الطبيب باتجاه الوزن ونتايج التغذية وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Agree the texture stage and the number of tries with the mother, starting from what the baby manages, and record the plan in writing.",
+          ar: "اتفق مع الأم على مرحلة القوام وعدد المحاولات، بداية من اللي الطفلة تقدر عليه، وسجّل الخطة مكتوبة."
+        },
+        {
+          en: "Show the position and the pace: upright, the spoon in front, waiting for the swallow, and stopping before she is tired, and record what was shown.",
+          ar: "ورّي الوضعية والإيقاع: قعدة مستقيمة، والمعلقة قدام، واستنى البلع، ووقف قبل ما تتعب، وسجّل اللي اتورّى."
+        },
+        {
+          en: "Cover the mealtime environment: no screens, a calm adult, the same chair, and no forcing, and record what was agreed.",
+          ar: "غطِّ جو الأكل: بدون شاشات، وشخص هادي، ونفس الكرسي، وبدون إجبار، وسجّل اللي اتفق عليه."
+        },
+        {
+          en: "Record the review date, the weight check and the referral, and check the mother can repeat the plan.",
+          ar: "سجّل ميعاد المراجعة وفحص الوزن والتحويل، واتأكد إن الأم تقدر تكرر الخطة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Pushing the next texture because of the age on the chart.",
+          ar: "تدفع القوام الجاي بسبب السن في الشارت."
+        },
+        {
+          en: "Feeding for an hour to get the volume in.",
+          ar: "ترضعها ساعة عشان الحجم يدخل."
+        },
+        {
+          en: "Telling the mother she is not trying hard enough.",
+          ar: "تقول للأم إنها مش بتحاول كفاية."
+        },
+        {
+          en: "Recording the weight without plotting it on the chart.",
+          ar: "تسجّل الوزن بدون ما تحطه على المنحنى."
+        },
+        {
+          en: "Starting supplements without the assessment and the plan.",
+          ar: "تبدأ مكملات بدون التقييم والخطة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A weight that keeps falling, or a weight below the chart's line, needs review with the feeding team rather than another try at home.",
+          ar: "وزن بيفضل ينزل، أو وزن تحت خط الشارت، محتاج مراجعة مع فريق التغذية مش محاولة تانية في البيت."
+        },
+        {
+          en: "Coughing or choking with every feed, a wet voice or repeated chest infections need urgent review, because it can be going into the airway.",
+          ar: "كحة أو شرقة مع كل رضعة، أو صوت مبلول، أو التهابات صدر متكررة، محتاجة مراجعة عاجلة، لأن ممكن يكون بينزل للمجرى."
+        },
+        {
+          en: "A baby who stops passing urine, becomes very sleepy or has a sunken fontanelle needs urgent review for dehydration.",
+          ar: "طفلة بطّلت تبول، أو بقت نعسانة جدًا، أو اليافوخ غاطس، محتاجة مراجعة عاجلة للجفاف."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "She's nine months, shouldn't she be on lumps by now?",
+          qAr: "عندها 9 شهور، مش المفروض تاكل كتل دلوقتي؟",
+          a: "The age gives the stage we aim for, but she starts from what she can do now and moves up step by step. Pushing a texture she gags on makes feeding worse for both of you.",
+          aAr: "السن بيدي المرحلة اللي بنستهدفها، لكنها بتبدأ من اللي تقدر عليه دلوقتي وتطلع خطوة خطوة. دفع قوام بتكحّ منه بيوحّش الأكل عليكم الاتنين."
+        },
+        {
+          q: "Is it my fault?",
+          qAr: "ده غلطي؟",
+          a: "No. A baby born early often needs longer to build the feeding skills, and a mealtime that ends in crying is a sign the plan needs changing, not that you did something wrong. That is what we are changing today.",
+          aAr: "لأ. البيبي اللي اتولد بدري غالبًا محتاج وقت أطول يبني مهارات الأكل، ورضعة بتنتهي بعياط علامة إن الخطة محتاجة تتغير، مش إنك عملتي حاجة غلط. ده اللي بنغيره النهاردة."
+        },
+        {
+          q: "How long until her weight is better?",
+          qAr: "هياخد قد ايه لحد ما وزنها يتحسن؟",
+          a: "It is checked at the review we set, and the plan changes on the trend rather than on one weigh-in. If she is still falling then, the feeding team sees her.",
+          aAr: "بيتفحص في المراجعة اللي حددناها، والخطة بتتغير على الاتجاه مش على وزن واحد. لو لسه بينزل وقتها، فريق التغذية هيشوفها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-027",
@@ -6020,7 +6296,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "سجل وقائعياً وأحل"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 2-year-old boy is brought because he is not saying words and does not point at things. He does not turn when his name is called, and he does not play with other children. He walked at 18 months. His parents say he is happy playing alone.",
+      patientAr: "ولد سنتين جاي لأنه مش بيقول كلام ومش بيشاور على الحاجات. مش بيلف لما اسمه يتنادى، ومش بيلعب مع أطفال تانيين. مشي في 18 شهر. أهله بيقولوا إنه مبسوط بيلعب لوحده.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.9 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "108/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "22/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "12 kg"
+        },
+        {
+          label: "Words",
+          labelAr: "الكلام",
+          value: "no single words"
+        },
+        {
+          label: "Name response",
+          labelAr: "الاستجابة للاسم",
+          value: "does not turn"
+        },
+        {
+          label: "Hearing test",
+          labelAr: "فحص السمع",
+          value: "not done"
+        }
+      ],
+      reasoningEn: "A two-year-old with no single words, who does not point and does not turn to his name, has a developmental concern in more than one area, and the assessment is not a single test but the milestones in each area, the hearing, and what the parents see day to day. The hearing comes first because a child who cannot hear does not learn to speak, and it is checked rather than assumed. The recording matters: the exact milestones with the dates, the words he uses, the gestures, and what he does when called, because the referral is made on that description. The parents are listened to, because they know what he does at home, and the plan is the referral and the early support, not waiting to see.",
+      reasoningAr: "طفل سنتين مفيش ولا كلمة، ومش بيشاور، ومش بيلف لاسمه، عنده قلق في النمو في أكتر من مجال، والتقييم مش فحص واحد لكن المهارات في كل مجال، والسمع، واللي الأهل بيشوفوه يوم بيوم. السمع بييجي الأول لأن الطفل اللي مش بيسمع مش بيتعلم يتكلم، وبيتفحص مش بيتفترض. التسجيل مهم: المهارات بالتواريخ بالظبط، والكلمات اللي بيستخدمها، والإشارات، واللي بيعمله لما يتنادى، لأن التحويل بيتم على الوصف ده. الأهل بيتسمعلهم، لأنهم عارفين بيعمل ايه في البيت، والخطة هي التحويل والدعم المبكر، مش الانتظار والشوف.",
+      steps: [
+        {
+          en: "Ask the parents what he does and does not do in each area, and record their words, because their account is the main evidence.",
+          ar: "اسأل الأهل بيعمل ايه ومش بيعمل ايه في كل مجال، وسجّل كلامهم، لأن كلامهم هو الدليل الأساسي."
+        },
+        {
+          en: "Record the milestones with the ages: the motor, the speech, the social and the self-care, and record what is not there yet.",
+          ar: "سجّل المهارات بالسنين: الحركية، والكلام، والاجتماعية، والعناية بالنفس، وسجّل اللي لسه مش موجود."
+        },
+        {
+          en: "Ask specifically about the hearing and record the answer, including any newborn screening and any ear infections.",
+          ar: "اسأل تحديدًا عن السمع وسجّل الإجابة، بما فيها فحص حديثي الولادة وأي التهابات ودنية."
+        },
+        {
+          en: "Report the findings to the doctor and ask for the hearing test and the developmental referral the protocol names, and record the requests and the dates.",
+          ar: "بلّغ الطبيب بالنتائج واطلب فحص السمع وتحويل النمو اللي البروتوكول بيسميهم، وسجّل الطلبات والتواريخ."
+        },
+        {
+          en: "Check and record the vision, the growth and the general examination as the protocol sets.",
+          ar: "افحص وسجّل النظر والنمو والفحص العام زي ما البروتوكول بيحدد."
+        },
+        {
+          en: "Explain to the parents what has been found and what the referral means, in plain words and without a label, and record what was explained.",
+          ar: "اشرح للأهل اللي اتلقى والتحويل معناه ايه، بكلام بسيط وبدون تسمية، وسجّل اللي اتشرح."
+        },
+        {
+          en: "Give the parents what they can do now: the play, the naming, the reading and the responding to his sounds, and record what was taught.",
+          ar: "ادي الأهل اللي يقدروا يعملوه دلوقتي: اللعب، والتسمية، والقراية، والرد على أصواته، وسجّل اللي اتعلم."
+        },
+        {
+          en: "Record the review date and the safety net, and check they know who to call if the referral is delayed.",
+          ar: "سجّل ميعاد المراجعة وشبكة الأمان، واتأكد إنهم عارفين يتصلوا بمين لو التحويل اتأخر."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Saying he will talk when he is ready and to wait.",
+          ar: "تقول هيتكلم لما يبقى جاهز ونستنى."
+        },
+        {
+          en: "Not checking the hearing.",
+          ar: "ما تفحصش السمع."
+        },
+        {
+          en: "Giving the parents a diagnosis in the clinic.",
+          ar: "تدي الأهل تشخيص في العيادة."
+        },
+        {
+          en: "Recording only that he does not speak, without the other areas.",
+          ar: "تسجّل إنه مش بيتكلم بس، بدون المجالات التانية."
+        },
+        {
+          en: "Telling the parents it is because they speak two languages at home.",
+          ar: "تقول للأهل السبب إنهم بيتكلموا لغتين في البيت."
+        }
+      ],
+      escalate: [
+        {
+          en: "A loss of skills he already had, a seizure, or a regression in walking or talking needs urgent review, not a routine referral.",
+          ar: "فقدان مهارات كان عنده، أو تشنج، أو تراجع في المشي أو الكلام، محتاج مراجعة عاجلة، مش تحويل روتيني."
+        },
+        {
+          en: "A child who stops responding to sound altogether, or has a discharge from the ear with a fever, needs same-day review.",
+          ar: "طفل بطّل يستجيب للصوت خالص، أو عنده إفراز من الودن مع حرارة، محتاج مراجعة نفس اليوم."
+        },
+        {
+          en: "A parent who describes being unable to cope, or any concern about safety at home, needs the team told the same day.",
+          ar: "أهل بيقولوا إنهم مش قادرين يتعاملوا، أو أي قلق عن الأمان في البيت، لازم الفريق يتقاله نفس اليوم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Isn't he too young to be assessed?",
+          qAr: "مش صغير أوي على التقييم؟",
+          a: "No. The milestones are what is assessed at this age, and the earlier the hearing and the development are checked, the earlier support starts. Waiting is the thing that costs time.",
+          aAr: "لأ. المهارات هي اللي بتتقيّم في السن ده، وكل ما السمع والنمو يتفحصوا بدري، الدعم يبدأ بدري. الانتظار هو اللي بيضيع وقت."
+        },
+        {
+          q: "Are you saying he has autism?",
+          qAr: "بتقول عنده توحد؟",
+          a: "I am not giving him a diagnosis. What I am doing is recording what he does and does not do, checking his hearing, and referring him so the right team assesses him properly.",
+          aAr: "أنا مش بديله تشخيص. اللي بعمله إني بسجّل بيعمل ايه ومش بيعمل ايه، وبفحص سمعه، وبحوله عشان الفريق الصح يقيّمه صح."
+        },
+        {
+          q: "What can we do while we wait?",
+          qAr: "نعمل ايه واحنا مستنيين؟",
+          a: "Get face to face, name what he looks at, respond to the sounds he makes, read the same books and play the turn-taking games. Those build the skills he needs and they are written down for you.",
+          aAr: "اقعدوا قصاد وشه، وسمّوا اللي بيبصله، وردوا على الأصوات اللي بيعملها، واقروا نفس الكتب والعبوا ألعاب الأدوار. دول بيبنوا المهارات اللي محتاجها ومكتوبين ليكم."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-028",
@@ -6120,7 +6534,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "التلطيفية تسير مع الشافي"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 12-year-old girl with type 1 diabetes is admitted with a chest infection. She has missed her insulin because she did not want her friends to see her inject at school. Her mother works and cannot stay. She is quiet and says she is fine.",
+      patientAr: "بنت 12 سنة عندها سكر نوع أول ومتحجزة بالتهاب صدر. فوّتت الأنسولين لأنها مش عايزة صحابها يشوفوها بتحقن في المدرسة. أمها بتشتغل ومش قادرة تفضل. ساكتة وبتقول إنها كويسة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.2 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "112/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Blood glucose",
+          labelAr: "سكر الدم",
+          value: "17 mmol/L"
+        },
+        {
+          label: "Blood ketones",
+          labelAr: "الكيتونات في الدم",
+          value: "0.8 mmol/L"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "40 kg"
+        },
+        {
+          label: "Mood",
+          labelAr: "المزاج",
+          value: "quiet, says fine"
+        }
+      ],
+      reasoningEn: "A child with a long-term condition who is admitted for something else is often dealing with the condition itself as the bigger problem, and the missed insulin here is the reason for the high glucose and the ketones. The care is the infection and the glucose together, and the plan is built with her rather than for her, because a twelve-year-old who hides her insulin at school needs the plan to fit her school day. The infection raises the glucose and the insulin needs, so the readings are checked at the protocol's intervals and the doses are adjusted on them. The quiet 'I'm fine' with the mother away is worth noticing and recording, and the support is arranged around the school, the friends and her own worries, not only the numbers.",
+      reasoningAr: "طفلة عندها مرض مزمن ومتحجزة لحاجة تانية غالبًا بتتعامل مع المرض نفسه كمشكلة أكبر، والأنسولين اللي فوّتته هنا هو سبب السكر العالي والكيتونات. الرعاية هي العدوى والسكر مع بعض، والخطة بتتبني معاها مش لها، لأن بنت 12 سنة بتخبي أنسولينها في المدرسة محتاجة خطة تمشي مع يومها الدراسي. العدوى بترفع السكر والاحتياج للأنسولين، فالقراءات بتتفحص في فواصل البروتوكول والجرعات بتتعدل عليها. السكوت و'أنا كويسة' والأم مش موجودة يستحقوا الملاحظة والتسجيل، والدعم بيترتب حوالين المدرسة والصحاب وقلقها هي، مش الأرقام بس.",
+      steps: [
+        {
+          en: "Assess and record the infection and the glucose picture together, with the ketones and the observations at the interval the protocol sets.",
+          ar: "قيّم وسجّل العدوى وصورة السكر مع بعض، بالكيتونات والعلامات في الفاصل اللي البروتوكول بيحدده."
+        },
+        {
+          en: "Report the missed insulin and the high glucose to the doctor and record who was told and when.",
+          ar: "بلّغ الطبيب بالأنسولين المفوّت والسكر العالي وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Give the insulin as ordered and record the dose, the time, the site and the reading before it.",
+          ar: "ادي الأنسولين زي ما اتطلب وسجّل الجرعة والوقت والمكان والقراية قبله."
+        },
+        {
+          en: "Ask her, alone, what makes the injections hard at school, and record what she says in her words.",
+          ar: "اسألها لوحدها ايه اللي بيصعّب الحقن في المدرسة، وسجّل اللي بتقوله بكلامها."
+        },
+        {
+          en: "Agree the school plan with her: where she injects, who knows, what she tells her friends and what the teacher does, and record it.",
+          ar: "اتفق معاها على خطة المدرسة: بتحقن فين، ومين عارف، وبتقول لصحابها ايه، والمدرس بيعمل ايه، وسجّلها."
+        },
+        {
+          en: "Teach the sick-day plan in the way the protocol sets, with the glucose and the ketone checks and when to call, and record what was taught.",
+          ar: "علّم خطة يوم المرض بالطريقة اللي البروتوكول بيحددها، بفحص السكر والكيتونات وامتى تتصل، وسجّل اللي اتعلم."
+        },
+        {
+          en: "Ask about the mood, the school, the friends and the sleep, and record what she says, because a quiet child is not the same as a coping child.",
+          ar: "اسأل عن المزاج والمدرسة والصحاب والنوم، وسجّل اللي بتقوله، لأن الطفل الساكت مش زي الطفل اللي متعامل."
+        },
+        {
+          en: "Record the plan with the mother by phone as the protocol allows, and record who was contacted and what was agreed.",
+          ar: "سجّل الخطة مع الأم بالتليفون زي ما البروتوكول بيسمح، وسجّل مين اتصلت بيه واللي اتفق عليه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her off for missing her insulin.",
+          ar: "توبّخها لأنها فوّتت الأنسولين."
+        },
+        {
+          en: "Adjusting the insulin without recording the reading before it.",
+          ar: "تعدل الأنسولين بدون تسجيل القراية قبله."
+        },
+        {
+          en: "Making the school plan without her.",
+          ar: "تعمل خطة المدرسة بدونها."
+        },
+        {
+          en: "Accepting 'I'm fine' and moving on.",
+          ar: "تقبل 'أنا كويسة' وتكمل."
+        },
+        {
+          en: "Treating the infection and leaving the glucose to the next day.",
+          ar: "تعالج العدوى وتسيب السكر لليوم التاني."
+        }
+      ],
+      escalate: [
+        {
+          en: "Ketones above the level the protocol sets, vomiting or deep breathing need urgent review, because it is moving towards ketoacidosis.",
+          ar: "كيتونات فوق المستوى اللي البروتوكول بيحدده، أو ترجيع، أو تنفس عميق، محتاجة مراجعة عاجلة، لأنها بتتجه للحموضة الكيتونية."
+        },
+        {
+          en: "A low glucose reading, or a child who becomes sweaty, shaky or confused, needs immediate treatment and review.",
+          ar: "قراية سكر منخفضة، أو طفلة بقت عرقانة أو بترتجف أو مشوشة، محتاجة علاج ومراجعة فورية."
+        },
+        {
+          en: "Any talk of hopelessness, or a refusal to take the insulin altogether, needs the team told the same day.",
+          ar: "أي كلام عن فقدان الأمل، أو رفض خد الأنسولين خالص، لازم الفريق يتقاله نفس اليوم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does the infection make her sugar high?",
+          qAr: "ليه العدوى بترفع سكرها؟",
+          a: "Illness makes the body release more sugar and resist insulin, so the readings rise even when she eats less. That is why the readings are checked more often and the doses are adjusted while she is unwell.",
+          aAr: "المرض بيخلي الجسم يفرز سكر أكتر ويقاوم الأنسولين، فالقراءات بتطلع حتى لو بتاكل أقل. عشان كده القراءات بتتفحص أكتر والجرعات بتتعدل وهي تعبانة."
+        },
+        {
+          q: "Does she have to inject at school?",
+          qAr: "لازم تحقن في المدرسة؟",
+          a: "She needs her insulin at the times her plan sets, and where that happens is something we can arrange with her: a private place, one teacher who knows, and a way to do it without an audience. The plan is written with her.",
+          aAr: "محتاجة أنسولينها في أوقات خطتها، ومكان ده حاجة نقدر نرتبها معاها: مكان خاص، ومدرس واحد عارف، وطريقة تعملها بدون جمهور. الخطة بتتكتب معاها."
+        },
+        {
+          q: "What do we do on a sick day?",
+          qAr: "نعمل ايه في يوم المرض؟",
+          a: "Check the glucose and the ketones more often, never stop the insulin without being told to, keep fluids going, and call when the ketones reach the level on the plan or she starts vomiting. It is all written down.",
+          aAr: "افحصوا السكر والكيتونات أكتر، وما توقفوش الأنسولين بدون ما حد يقول، وخلوا السوائل ماشية، واتصلوا لما الكيتونات توصل للمستوى اللي في الخطة أو تبدأ ترجع. كله مكتوب."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-029",
