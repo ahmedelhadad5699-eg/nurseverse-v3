@@ -753,15 +753,85 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
     alt: "Four nursing students revise around a table of books and tea, one holding up a petri dish, all laughing.",
     credit: AI_CREDIT,
   },
+  'NV-L04-001': {
+    src: require('../../assets/lesson-illustrations/NV-L04-001.jpg'),
+    alt: "A nurse sits at a small table with a seated patient, leaning forward and listening, a blank notepad in her hand.",
+    credit: AI_CREDIT,
+  },
+  'NV-L04-002': {
+    src: require('../../assets/lesson-illustrations/NV-L04-002.jpg'),
+    alt: "A nurse with a clipboard asks a patient in bed about symptoms while the patient gestures toward their chest.",
+    credit: AI_CREDIT,
+  },
+  'NV-L04-003': {
+    src: require('../../assets/lesson-illustrations/NV-L04-003.jpg'),
+    alt: "A nurse begins a physical assessment with her hands gently on a seated patient's shoulders, a stethoscope around her neck.",
+    credit: AI_CREDIT,
+  },
+  'NV-L04-004': {
+    src: require('../../assets/lesson-illustrations/NV-L04-004.jpg'),
+    alt: "A nurse takes a patient's blood pressure while a second nurse records on a blank chart, a thermometer and pulse oximeter on the tray.",
+    credit: AI_CREDIT,
+  },
+  'NV-L04-005': {
+    src: require('../../assets/lesson-illustrations/NV-L04-005.jpg'),
+    alt: "A nurse charts beside a monitor showing abstract glowing trend lines rising, her brow drawn, the patient resting behind her at night.",
+    credit: AI_CREDIT,
+  },
+  'NV-L04-006': {
+    src: require('../../assets/lesson-illustrations/NV-L04-006.jpg'),
+    alt: "A nurse sits beside a patient who gestures toward their lower back while describing pain, the nurse listening with a pen over a blank page.",
+    credit: AI_CREDIT,
+  },
+  'NV-L04-007': {
+    src: require('../../assets/lesson-illustrations/NV-L04-007.jpg'),
+    alt: "A nurse shows a patient a set of blank pain scale cards and the patient points at one.",
+    credit: AI_CREDIT,
+  },
+  'NV-L04-008': {
+    src: require('../../assets/lesson-illustrations/NV-L04-008.jpg'),
+    alt: "A nurse performs a head-to-toe assessment on a patient standing beside a bed, hands gently at the patient's neck.",
+    credit: AI_CREDIT,
+  },
+  'NV-L04-009': {
+    src: require('../../assets/lesson-illustrations/NV-L04-009.jpg'),
+    alt: "A nurse listens with a stethoscope to a patient's chest while her other hand rests on the patient's wrist counting a pulse.",
+    credit: AI_CREDIT,
+  },
   'NV-L04-010': {
-    src: require('../../assets/preview-photos/p6129236.jpg'),
-    alt: 'A nurse listening to a patient\'s chest with a stethoscope.',
-    credit: 'Photo: Pexels (free licence), a nurse listening to a patient\'s chest. Illustrative.',
+    src: require('../../assets/lesson-illustrations/NV-L04-010.jpg'),
+    alt: "A nurse listens to a patient's heart with a stethoscope, eyes closed in concentration, the patient lying still.",
+    credit: AI_CREDIT,
+  },
+  'cardio-01': {
+    src: require('../../assets/lesson-illustrations/cardio-01.jpg'),
+    alt: "A nurse feels a patient's radial pulse while looking at a monitor with abstract glowing waves, the patient sitting up and smiling.",
+    credit: AI_CREDIT,
+  },
+  'cardio-02': {
+    src: require('../../assets/lesson-illustrations/cardio-02.jpg'),
+    alt: "A nurse studies an ECG trace on a monitor while a doctor leans in beside her, urgent focus, dim ward at night.",
+    credit: AI_CREDIT,
+  },
+  'NV-L04-011': {
+    src: require('../../assets/lesson-illustrations/NV-L04-011.jpg'),
+    alt: "A nurse watches a patient's breathing, one hand on the patient's shoulder, the patient sitting upright and working to breathe.",
+    credit: AI_CREDIT,
   },
   'NV-L04-012': {
-    src: require('../../assets/preview-photos/p6129236.jpg'),
-    alt: 'A nurse listening to a patient\'s chest with a stethoscope.',
-    credit: 'Photo: Pexels (free licence), a nurse listening to a patient\'s chest. Illustrative.',
+    src: require('../../assets/lesson-illustrations/NV-L04-012.jpg'),
+    alt: "A nurse listens to a patient's back with a stethoscope while the patient breathes deeply.",
+    credit: AI_CREDIT,
+  },
+  'NV-L04-013': {
+    src: require('../../assets/lesson-illustrations/NV-L04-013.jpg'),
+    alt: "A nurse holds a patient's hand and speaks to them to check responsiveness as the patient's eyes open, a penlight on the blanket.",
+    credit: AI_CREDIT,
+  },
+  'NV-L04-014': {
+    src: require('../../assets/lesson-illustrations/NV-L04-014.jpg'),
+    alt: "A nurse asks a patient to follow her finger with their eyes, a small penlight in her hand.",
+    credit: AI_CREDIT,
   },
 };
 
