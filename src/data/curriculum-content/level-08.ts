@@ -103,7 +103,141 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "ادعم تغيير نمط الحياة والتأهيل القلبي"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 62-year-old man comes to the clinic with chest tightness that comes on when he walks uphill and goes away after two or three minutes of rest. It has been happening for six weeks. He smokes twenty cigarettes a day, has type 2 diabetes and takes no medicines for his blood pressure. Today he is pain free and his ECG is normal.",
+      patientAr: "راجل 62 سنة جه العيادة بضيق في صدره بييجي لما يطلع طلعة ويروح بعد دقيقتين تلاتة راحة. بيحصل من ست أسابيع. بيشرب عشرين سيجارة في اليوم، وعنده سكر نوع تاني، ومش بياخد أي دوا لضغطه. النهاردة مفيش وجع والرسم طبيعي.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "148/88 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "92 kg"
+        },
+        {
+          label: "BMI",
+          labelAr: "مؤشر كتلة الجسم",
+          value: "31"
+        },
+        {
+          label: "LDL",
+          labelAr: "كوليسترول LDL",
+          value: "4.2 mmol/L"
+        },
+        {
+          label: "Troponin",
+          labelAr: "التروبونين",
+          value: "negative"
+        }
+      ],
+      reasoningEn: "His pain is predictable: it arrives with a fixed amount of effort and leaves with rest, which is the pattern of a supply and demand problem - a narrowed artery can deliver enough blood at rest and not enough when the heart works harder. That is stable angina, and it is a warning rather than a diagnosis to leave alone, because the same plaque can rupture and become an emergency. The teaching that matters most is the difference between what he has now and what should make him call an ambulance: pain at rest, pain that lasts more than about fifteen minutes, or pain that no longer goes with the usual rest.",
+      reasoningAr: "وجعه متوقع: بييجي بمجهود محدد ويروح بالراحة، وده نمط مشكلة إمداد وطلب - شريان متضيق بيقدر يوصل دم كفاية في الراحة ومش كفاية لما القلب يشتغل أكتر. ده ذبحة مستقرة، وهي إنذار مش تشخيص يتساب، لأن نفس اللويحة ممكن تتشقق وتبقى طارئ. أهم تعليم هو الفرق بين اللي عنده دلوقتي واللي لازم يخليه يتصل بإسعاف: وجع في الراحة، أو وجع بيكمل أكتر من حوالي ربع ساعة، أو وجع مش بيروح بالراحة المعتادة.",
+      steps: [
+        {
+          en: "Take the pain history properly: where it is, what brings it on, how long it lasts, what relieves it, and whether the pattern has changed in the last few weeks.",
+          ar: "خد تاريخ الوجع صح: مكانه، وبييجي بإيه، وبيكمل قد ايه، وبيروح بإيه، وهل النمط اتغير في آخر كام اسبوع."
+        },
+        {
+          en: "Record a 12-lead ECG and compare it with any previous one, and take a full set of observations with both arms' blood pressure.",
+          ar: "سجّل رسم قلب 12 خط وقارنه بأي رسم قديم، وخد ملاحظات كاملة بضغط الإيدين."
+        },
+        {
+          en: "Ask about the medicines that make nitrates dangerous, such as sildenafil or tadalafil, before any nitrate is given.",
+          ar: "اسأل عن الأدوية اللي بتخلي النترات خطرة، زي السيلدينافيل أو التادالافيل، قبل إعطاء أي نترات."
+        },
+        {
+          en: "Give the aspirin and the nitrate the prescriber orders, checking the blood pressure before and after, and record the response to the nitrate with the time.",
+          ar: "ادي الأسبرين والنترات اللي الطبيب بيكتبهم، واتشيك على الضغط قبل وبعد، وسجّل الاستجابة للنترات مع الساعة."
+        },
+        {
+          en: "Report the risk factors with the numbers: the smoking, the diabetes, the blood pressure and the LDL, and make sure they are addressed in the plan.",
+          ar: "بلّغ بعوامل الخطر بالأرقام: التدخين، والسكر، والضغط، والـ LDL، واتأكد إنهم داخلين في الخطة."
+        },
+        {
+          en: "Teach him the difference between stable and unstable: pain at rest, pain lasting more than about fifteen minutes, pain that wakes him, or pain that no longer goes with rest means call the emergency services, not wait.",
+          ar: "علّمه الفرق بين المستقر وغير المستقر: وجع في الراحة، أو وجع بيكمل أكتر من حوالي ربع ساعة، أو وجع بيصحيه من النوم، أو وجع مش بيروح بالراحة = يتصل بالإسعاف مش يستنى."
+        },
+        {
+          en: "Record the teaching and the plan, and hand over that he is being investigated for stable angina with risk factors untreated so far.",
+          ar: "سجّل التعليم والخطة، وسلّم إنه تحت الفحص لذبحة مستقرة وعوامل خطر مش متعالجة لحد دلوقتي."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving a nitrate without checking the blood pressure or asking about erectile dysfunction medicines.",
+          ar: "تدي نترات بدون فحص الضغط ولا سؤال عن أدوية ضعف الانتصاب."
+        },
+        {
+          en: "Treating a normal ECG today as proof that nothing is wrong.",
+          ar: "تعتبر الرسم الطبيعي النهاردة دليل إن مفيش حاجة."
+        },
+        {
+          en: "Not asking whether the pattern of his pain has changed, which is the difference between stable and unstable.",
+          ar: "ما تسألش إذا كان نمط الوجع اتغير، وهو الفرق بين المستقر وغير المستقر."
+        },
+        {
+          en: "Letting him walk to the toilet while he has pain.",
+          ar: "تسيبه يمشي الحمام وهو عنده وجع."
+        },
+        {
+          en: "Giving advice about smoking without linking it to his actual numbers.",
+          ar: "تدي نصيحة عن التدخين بدون ربطها بأرقامه."
+        }
+      ],
+      escalate: [
+        {
+          en: "Chest pain at rest, lasting more than about fifteen minutes, or not relieved by rest or the prescribed nitrate needs the emergency services now.",
+          ar: "ألم صدر في الراحة، أو بيكمل أكتر من حوالي ربع ساعة، أو مش بيروح بالراحة أو النترات المكتوبة، محتاج الإسعاف حالًا."
+        },
+        {
+          en: "Pain with sweating, nausea, breathlessness or fainting is not stable angina and needs urgent assessment.",
+          ar: "وجع مع عرق أو غثيان أو نهجان أو إغماء مش ذبحة مستقرة ومحتاج تقييم عاجل."
+        },
+        {
+          en: "A systolic below 90 after a nitrate, with dizziness or a falling pulse, needs the doctor and the patient lying down with legs raised.",
+          ar: "انقباضي أقل من 90 بعد نترات، مع دوخة أو نبض بينزل، محتاج الطبيب والمريض مستلقي ورجليه مرفوعة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What does 'supply and demand' mean for his pain?",
+          qAr: "\"الإمداد والطلب\" معناه ايه لوجعه؟",
+          a: "His narrowed artery supplies enough blood when he is resting and not enough when he walks uphill, so the pain marks the moment demand passes supply. That is why the same effort brings it on and rest takes it away.",
+          aAr: "شريانه المتضيق بيوصل دم كفاية وهو مرتاح ومش كفاية وهو طالع طلعة، فالوجع بيعلّم اللحظة اللي الطلب فيها بيعدي الإمداد. عشان كده نفس المجهود بيجيبه والراحة بتشيله."
+        },
+        {
+          q: "Why ask about erectile dysfunction medicines before a nitrate?",
+          qAr: "ليه تسأل عن أدوية ضعف الانتصاب قبل النترات؟",
+          a: "Because both dilate blood vessels, and together they can drop the blood pressure dangerously. It is a question that has to be asked directly, not hinted at.",
+          aAr: "لأن الاتنين بيوسعوا الأوعية، ومع بعض ممكن ينزلوا الضغط بشكل خطر. سؤال لازم يتسأل مباشرة مش بالتلميح."
+        },
+        {
+          q: "Which change in his pain would change his diagnosis?",
+          qAr: "أنهي تغير في وجعه بيغيّر تشخيصه؟",
+          a: "Pain that comes at rest, lasts longer, wakes him at night, or stops responding to rest and his nitrate. That is unstable angina until proven otherwise, and it is an emergency rather than a clinic appointment.",
+          aAr: "وجع بييجي في الراحة، أو بيكمل أطول، أو بيصحيه بالليل، أو بطل يستجيب للراحة والنترات. ده ذبحة غير مستقرة لحد ما يثبت العكس، وطارئ مش موعد عيادة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-002",
@@ -203,7 +337,141 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "وقاية ثانوية وتأهيل قلبي"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 58-year-old woman arrives by ambulance with chest pain that started forty minutes ago while she was cooking. She is sweaty, nauseated and grey. Her ECG shows ST elevation in leads II, III and aVF. Her blood pressure is 100/64, her pulse is 52, and her saturation is 94% on air.",
+      patientAr: "سيدة 58 سنة وصلت بالإسعاف بألم صدر بدأ من أربعين دقيقة وهي بتطبخ. بتعرق، وبتغثي، ولونها رمادي. رسم القلب بيوري ارتفاع ST في II وIII وaVF. الضغط 100/64، والنبض 52، والتشبع 94% على الهوا.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "100/64 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "52/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "22/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "94% on air"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.5 C"
+        },
+        {
+          label: "Pain score",
+          labelAr: "درجة الألم",
+          value: "8/10"
+        },
+        {
+          label: "ECG",
+          labelAr: "رسم القلب",
+          value: "ST elevation II, III, aVF"
+        },
+        {
+          label: "Time since onset",
+          labelAr: "من بداية الألم",
+          value: "40 minutes"
+        }
+      ],
+      reasoningEn: "ST elevation with pain like this is an artery that is closed, and the muscle downstream is dying while you work - which is why the ECG is recorded within ten minutes of arrival and the catheter laboratory is activated on the tracing, not on the troponin result. Her pattern matters: ST elevation in the inferior leads with a pulse of 52 and a systolic of 100 suggests the right ventricle may be involved, so nitrates can drop her pressure badly. Oxygen is for hypoxia, not for everyone - the target is a saturation in the normal range, and routine high-flow oxygen in a patient who is not hypoxic does not help.",
+      reasoningAr: "ارتفاع ST مع وجع زي ده معناه شريان مقفول، والعضلة اللي بعده بتموت وانت شغال - عشان كده الرسم بيتسجل في أول عشر دقايق من الوصول ومعمل القسطرة بيتفعّل على الرسم مش على نتيجة التروبونين. نمطها مهم: ارتفاع ST في الأطراف السفلية مع نبض 52 وانقباضي 100 بيرفع احتمال مشاركة البطين الأيمن، فالنترات ممكن تنزّل ضغطها بشدة. الأكسجين للعي في الأكسجين مش للكل - الهدف تشبع في المدى الطبيعي، والأكسجين العالي الروتيني لمريضة مش ناقصة أكسجين مش بيساعد.",
+      steps: [
+        {
+          en: "Record and show the 12-lead ECG within ten minutes of her arrival, and get a second set if the first is non-diagnostic while pain continues.",
+          ar: "سجّل ووري رسم القلب 12 خط في أول عشر دقايق من وصولها، واعمل مجموعة تانية لو الأولى مش تشخيصية والوجع مستمر."
+        },
+        {
+          en: "Attach continuous cardiac monitoring and put defibrillator pads on, because the first hours of an infarct are when a dangerous rhythm appears.",
+          ar: "وصّل مراقبة قلبية مستمرة وحط أقطاب الصدمة، لأن أول ساعات الاحتشاء هي وقت ظهور النظم الخطر."
+        },
+        {
+          en: "Give oxygen only if her saturation is below the target range your protocol sets, and record the saturation before and after.",
+          ar: "ادي أكسجين بس لو تشبعها أقل من المدى المستهدف اللي بروتوكولك بيحدده، وسجّل التشبع قبل وبعد."
+        },
+        {
+          en: "Get two intravenous lines, take bloods including troponin, and give the aspirin and any other antiplatelet the protocol orders.",
+          ar: "اعمل خطين وريد، وخد تحاليل منها التروبونين، وادي الأسبرين وأي مضاد صفائح تاني البروتوكول بيطلبه."
+        },
+        {
+          en: "Activate the catheter laboratory as the protocol directs, and record the times: arrival, ECG, activation, and the planned procedure.",
+          ar: "فعّل معمل القسطرة زي البروتوكول، وسجّل الأوقات: الوصول، والرسم، والتفعيل، والإجراء المخطط."
+        },
+        {
+          en: "Give pain relief as ordered, and watch the blood pressure and pulse closely if a nitrate is prescribed, because of the inferior pattern.",
+          ar: "ادي مسكن الألم زي الأمر، وراقب الضغط والنبض بتركيز لو اتكتب نترات، بسبب النمط السفلي."
+        },
+        {
+          en: "Prepare her for transfer: nothing by mouth as directed, consent explained, family informed, and everything documented as it happens.",
+          ar: "جهّزها للنقل: صايمة بالفم زي الأمر، والموافقة مشروحة، والأهل متبلغين، وكل حاجة متسجلة وهي بتحصل."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Waiting for the troponin result before activating the catheter laboratory.",
+          ar: "تستنى نتيجة التروبونين قبل تفعيل معمل القسطرة."
+        },
+        {
+          en: "Giving a nitrate to an inferior infarct with a systolic of 100 without checking the response closely.",
+          ar: "تدي نترات لاحتشاء سفلي وانقباضي 100 بدون متابعة الاستجابة بتركيز."
+        },
+        {
+          en: "Giving high-flow oxygen to every chest pain patient regardless of saturation.",
+          ar: "تدي أكسجين عالي لكل مريض ألم صدر مهما كان تشبعه."
+        },
+        {
+          en: "Leaving her without continuous monitoring while she is transferred between departments.",
+          ar: "تسيبها بدون مراقبة مستمرة وهي بتتنقل بين الأقسام."
+        },
+        {
+          en: "Letting her sign long consent forms alone while in pain and frightened.",
+          ar: "تسيبها توقع موافقات طويلة لوحدها وهي بتوجع وخايفة."
+        }
+      ],
+      escalate: [
+        {
+          en: "Ventricular fibrillation or a pulseless rhythm on the monitor needs immediate defibrillation and the arrest team.",
+          ar: "رجفان بطيني أو نظم بدون نبض على الشاشة محتاج صدمة فورية وفريق الإنعاش."
+        },
+        {
+          en: "A falling blood pressure with a slowing pulse in an inferior infarct needs the doctor now, because the right ventricle may be failing.",
+          ar: "ضغط بينزل مع نبض بيبطأ في احتشاء سفلي محتاج الطبيب حالًا، لأن البطين الأيمن ممكن يكون بيفشل."
+        },
+        {
+          en: "Ongoing pain, a rising respiratory rate or a falling saturation means the situation is worsening and needs escalation.",
+          ar: "وجع مستمر، أو تنفس بيزيد، أو تشبع بينزل معناه الحالة بتسوء ومحتاجة تصعيد."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is the ECG within ten minutes so important?",
+          qAr: "ليه الرسم في أول عشر دقايق مهم للدرجة دي؟",
+          a: "Because the treatment decision - opening the artery in the catheter laboratory - is made on the tracing, and every minute of delay is muscle lost. Waiting for blood results in a patient with ST elevation wastes the only thing that can be saved.",
+          aAr: "لأن قرار العلاج - فتح الشريان في معمل القسطرة - بيتاخد على الرسم، وكل دقيقة تأخير عضلة بتضيع. الاستنى لنتايج الدم في مريضة عندها ارتفاع ST بيضيع الحاجة الوحيدة اللي ممكن تتنجز."
+        },
+        {
+          q: "Why be careful with nitrates in this specific patient?",
+          qAr: "ليه الحذر مع النترات في المريضة دي بالتحديد؟",
+          a: "Because inferior infarcts often involve the right ventricle, which depends on preload to keep the pressure up, and nitrates reduce preload. Her systolic is already 100, so a nitrate can tip her into hypotension.",
+          aAr: "لأن الاحتشاءات السفلية غالبًا بتشمل البطين الأيمن، واللي بيعتمد على الحجم القادم ليبقي الضغط، والنترات بتقلل الحجم القادم. انقباضيها أصلًا 100، فالنترات ممكن تنزّلها لهبوط."
+        },
+        {
+          q: "Why not give oxygen to everyone?",
+          qAr: "ليه ما نديش أكسجين للكل؟",
+          a: "Because oxygen helps when the blood is not carrying enough, and in a patient with a normal saturation it does not improve outcomes and can raise the resistance in the coronary arteries. The target range is the rule.",
+          aAr: "لأن الأكسجين بيساعد لما الدم مش شايل كفاية، وفي مريضة تشبعها طبيعي مش بيحسّن النتيجة وممكن يزوّد مقاومة شرايين القلب. المدى المستهدف هو القاعدة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-003",
@@ -303,7 +571,141 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "تثقيف الخروج: مضادات الصفيحات والأعراض والتأهيل"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 70-year-old woman comes in with chest tightness that lasted twenty minutes at home and has now gone. Her ECG shows ST depression in the lateral leads but no elevation. Her first troponin is raised at 250 ng/L. She feels better now and asks whether she can go home.",
+      patientAr: "سيدة 70 سنة جت بضيق في صدرها استمر عشرين دقيقة في البيت وروح دلوقتي. رسم القلب بيوري هبوط ST في الأطراف الجانبية بدون ارتفاع. أول تروبونين عالي 250. حاسة أحسن دلوقتي وبتسأل تقدر ترجع البيت.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "138/82 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "92/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "95% on air"
+        },
+        {
+          label: "Troponin",
+          labelAr: "التروبونين",
+          value: "250 ng/L, raised"
+        },
+        {
+          label: "Glucose",
+          labelAr: "السكر",
+          value: "8.0 mmol/L"
+        },
+        {
+          label: "ECG",
+          labelAr: "رسم القلب",
+          value: "ST depression, no elevation"
+        },
+        {
+          label: "Pain",
+          labelAr: "الألم",
+          value: "resolved"
+        }
+      ],
+      reasoningEn: "Pain that has gone does not mean the event is over. A raised troponin with ST depression and no elevation is a myocardial infarction without ST elevation, and the difference from unstable angina is exactly the troponin - both can look identical on the tracing and only the blood tells you whether muscle has been damaged. She stays in for monitoring, serial troponins and a risk assessment, because the next event in the first days can be worse than the one that brought her in. Sending her home because she feels better would be sending home a patient with damaged heart muscle.",
+      reasoningAr: "الوجع اللي راح مش معناه إن الحدث خلص. تروبونين عالي مع هبوط ST وبدون ارتفاع = احتشاء عضلة قلبية بدون ارتفاع ST، والفرق بينه وبين الذبحة غير المستقرة هو التروبونين بالظبط - الاتنين ممكن يبقوا متطابقين على الرسم والدم بس هو اللي بيقول إذا كان فيه عضلة اتأذت. هي بتفضل للمراقبة والتروبونين المتسلسل وتقييم الخطر، لأن الحدث اللي بعده في الأيام الأولى ممكن يكون أسوأ من اللي جابها. ترجيعها البيت لأنها حاسة أحسن معناه ترجيع مريضة بعضلة قلب متأذية.",
+      steps: [
+        {
+          en: "Keep her on continuous cardiac monitoring and repeat the ECG with any new pain, and at the intervals the protocol sets.",
+          ar: "خليها على مراقبة قلبية مستمرة وكرر الرسم مع أي وجع جديد، وفي المواعيد اللي البروتوكول بيحددها."
+        },
+        {
+          en: "Take the serial troponin at the times the protocol sets, and record each result with its time.",
+          ar: "خد التروبونين المتسلسل في المواعيد اللي البروتوكول بيحددها، وسجّل كل نتيجة بساعتها."
+        },
+        {
+          en: "Give the aspirin and the anticoagulant the prescriber orders, and check for bleeding risk before and after.",
+          ar: "ادي الأسبرين ومضاد التجلط اللي الطبيب بيكتبهم، واتشيك على خطر النزيف قبل وبعد."
+        },
+        {
+          en: "Assess and record her risk picture: age, diabetes, kidney function, the ECG changes and the troponin trend, because that decides how urgently she needs angiography.",
+          ar: "قيّم وسجّل صورة خطرها: السن، والسكر، ووظايف الكلى، وتغيرات الرسم، واتجاه التروبونين، لأن ده بيحدد إلحاح القسطرة."
+        },
+        {
+          en: "Report any return of pain, a new ECG change, breathlessness or a rhythm change immediately.",
+          ar: "بلّغ فورًا عن أي رجوع للوجع، أو تغير جديد في الرسم، أو نهجان، أو تغير في النظم."
+        },
+        {
+          en: "Answer her question honestly: she feels better because the pain has settled, not because the heart is undamaged, and the monitoring is what makes going home safe later.",
+          ar: "جاوب سؤالها بصدق: حاسة أحسن لأن الوجع هدي، مش لأن القلب سليم، والمراقبة هي اللي هتخلي الرجوع للبيت آمن بعدين."
+        },
+        {
+          en: "Record the teaching and the plan, and hand over the troponin trend and the monitoring requirement.",
+          ar: "سجّل التعليم والخطة، وسلّم اتجاه التروبونين ومطلوب المراقبة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Letting her go home because the pain has resolved and she looks well.",
+          ar: "تسيبها ترجع البيت لأن الوجع هدي وشكلها كويسة."
+        },
+        {
+          en: "Taking one troponin and treating a normal or borderline first result as the answer.",
+          ar: "تاخد تروبونين واحد وتعتبر نتيجة أولى طبيعية أو حدّية هي الإجابة."
+        },
+        {
+          en: "Giving an anti-inflammatory painkiller for chest discomfort.",
+          ar: "تدي مسكن مضاد للالتهاب لانزعاج في الصدر."
+        },
+        {
+          en: "Not repeating the ECG when the pain returns.",
+          ar: "ما تكررش الرسم لما الوجع يرجع."
+        },
+        {
+          en: "Documenting 'chest pain, resolved' with no troponin values and no times.",
+          ar: "تكتب \"ألم صدر، اتوقف\" بدون قيم تروبونين ولا ساعات."
+        }
+      ],
+      escalate: [
+        {
+          en: "Recurrent chest pain, a new ST change, or a rising troponin needs the doctor and probably the cardiology team the same hour.",
+          ar: "وجع صدر راجع، أو تغير جديد في ST، أو تروبونين بيزيد، محتاج الطبيب وعلى الأغلب فريق القلب في نفس الساعة."
+        },
+        {
+          en: "Breathlessness with crackles, or a falling blood pressure, suggests the heart is failing and needs urgent review.",
+          ar: "نهجان مع خرخرة، أو ضغط بينزل، بيقول إن القلب بيفشل ومحتاج مراجعة عاجلة."
+        },
+        {
+          en: "A rhythm change on the monitor needs assessment before the next routine observation round.",
+          ar: "تغير في النظم على الشاشة محتاج تقييم قبل جولة الملاحظات الروتينية الجاية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What separates this from unstable angina?",
+          qAr: "ايه اللي بيفصل ده عن الذبحة غير المستقرة؟",
+          a: "The troponin. Both can present with pain at rest and ST depression, and a raised troponin is what shows that heart muscle has been damaged. That is why the blood test changes the diagnosis and the plan.",
+          aAr: "التروبونين. الاتنين ممكن يجوا بوجع في الراحة وهبوط ST، والتروبونين العالي هو اللي بيوري إن عضلة القلب اتأذت. عشان كده تحليل الدم بيغيّر التشخيص والخطة."
+        },
+        {
+          q: "Why does she need monitoring if she feels fine?",
+          qAr: "ليه محتاجة مراقبة وهي حاسة إنها كويسة؟",
+          a: "Because the risk in the first days is a rhythm problem or a further event, and both can happen without warning. Feeling well describes how she feels, not what the damaged muscle is doing.",
+          aAr: "لأن الخطر في الأيام الأولى مشكلة نظم أو حدث تاني، والاتنين ممكن يحصلوا بدون إنذار. إحساسها إنها كويسة بيوصف إحساسها، مش اللي العضلة المتأذية بتعمله."
+        },
+        {
+          q: "Why is one troponin not enough?",
+          qAr: "ليه تروبونين واحد مش كفاية؟",
+          a: "Because the level changes over hours, and the pattern of rise and fall is what confirms an acute event. A single value cannot show a trend, and the trend is the evidence.",
+          aAr: "لأن المستوى بيتغير على مدى ساعات، ونمط الطلوع والنزول هو اللي بيأكد الحدث الحاد. قيمة واحدة مش بتوري اتجاه، والاتجاه هو الدليل."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-004",
@@ -403,7 +805,141 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "الإبلاغ المبكر يمنع الدخول"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 76-year-old man with known heart failure is admitted breathless. He has been sleeping on three pillows for a week and woke last night unable to breathe. Today he has crackles to the middle of both lungs, a raised neck vein, and swollen ankles. He weighs 86 kg and his usual weight is 80 kg. His saturation is 88% on air and his respiratory rate is 28.",
+      patientAr: "راجل 76 سنة عنده فشل قلب معروف اتقبل بنهجان. بينام على تلات مخدات من اسبوع وصحي الليلة مش قادر يتنفس. النهاردة عنده خرخرة لحد نص الرئتين، ووريد رقبة عالي، وكاحلين وارمين. وزنه 86 كيلو ووزنه المعتاد 80. تشبعه 88% على الهوا ومعدل تنفسه 28.",
+      vitals: [
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "88% on air"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "28/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "152/92 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "104/min"
+        },
+        {
+          label: "Weight today",
+          labelAr: "الوزن النهاردة",
+          value: "86 kg"
+        },
+        {
+          label: "Usual weight",
+          labelAr: "الوزن المعتاد",
+          value: "80 kg"
+        },
+        {
+          label: "Lungs",
+          labelAr: "الرئتين",
+          value: "crackles to mid-zones"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.8 C"
+        }
+      ],
+      reasoningEn: "Breathlessness that gets worse lying flat, waking at night unable to breathe, crackles to the mid-zones, a raised neck vein and 6 kg of weight gain is left-sided heart failure with fluid in the lungs. The failing left ventricle cannot move blood forward, so it backs up into the lungs, and that is what the crackles and the saturation of 88 per cent are. The response is mechanical and immediate - sit him up, give oxygen to his target range, and escalate - then pharmacological, with the diuretic the prescriber orders and strict measurement of what goes in and out.",
+      reasoningAr: "نهجان بيسوء بالاستلقاء، وصحوة بالليل مش قادر يتنفس، وخرخرة لحد نص الرئتين، ووريد رقبة عالي، و6 كيلو زيادة وزن = فشل قلب أيسر بسوائل في الرئتين. البطين الأيسر الفاشل مش قادر يدفع الدم لقدام، فبيرجع للرئتين، وده اللي الخرخرة والتشبع 88% بيقولوه. الرد ميكانيكي وفوري - قعّده، وادي أكسجين لمداه المستهدف، وصعّد - وبعدها دوائي، بالمدر اللي الطبيب بيكتبه وقياس دقيق للداخل والخارج.",
+      steps: [
+        {
+          en: "Sit him upright, give oxygen to the target range his condition calls for, and stay with him until the saturation is in range.",
+          ar: "قعّده، وادي أكسجين للمدى المستهدف اللي حالته بتطلبه، واقعد معاه لحد ما التشبع يبقى في المدى."
+        },
+        {
+          en: "Take a full set of observations and report the saturation, the respiratory rate, the weight gain and the crackles to the doctor now.",
+          ar: "خد ملاحظات كاملة وبلّغ الطبيب بالتشبع ومعدل التنفس وزيادة الوزن والخرخرة حالًا."
+        },
+        {
+          en: "Get intravenous access and give the diuretic and any other treatment exactly as prescribed, recording the time.",
+          ar: "اعمل خط وريدي وادي المدر وأي علاج تاني زي ما اتكتب بالظبط، وسجّل الساعة."
+        },
+        {
+          en: "Measure the intake and output strictly, weigh him daily on the same scale, and record the urine response to the diuretic.",
+          ar: "قيس المدخول والمخرج بدقة، ووزّنه يوميًا على نفس الميزان، وسجّل استجابة البول للمدر."
+        },
+        {
+          en: "Monitor the potassium, sodium and kidney function, because a diuresis changes all three.",
+          ar: "راقب البوتاسيوم والصوديوم ووظايف الكلى، لأن الإدرار بيغيّر التلاتة."
+        },
+        {
+          en: "Ask about his usual medicines and whether he has been taking them, and look for the trigger - infection, a missed dose, salt, or a new drug.",
+          ar: "اسأل عن أدويته المعتادة وهل كان بياخدها، ودوّر على المحفز - عدوى، أو جرعة فايتة، أو ملح، أو دواء جديد."
+        },
+        {
+          en: "Teach him the home plan before discharge: daily weight, the change that means call, and why the pillows are a sign.",
+          ar: "علّمه خطة البيت قبل الخروج: الوزن اليومي، والتغير اللي معناه يتصل، وليه المخدات علامة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Leaving him lying flat because he is exhausted.",
+          ar: "تسيبه مستلقي لأنه مجهد."
+        },
+        {
+          en: "Giving intravenous fluid because his blood pressure is high and he looks dry.",
+          ar: "تدي محلول وريدي لأن ضغطه عالي وشكله ناشف."
+        },
+        {
+          en: "Giving the diuretic and not measuring the urine or the weight.",
+          ar: "تدي المدر وما تقيسش البول ولا الوزن."
+        },
+        {
+          en: "Ignoring the potassium after a large diuresis.",
+          ar: "تتجاهل البوتاسيوم بعد إدرار كبير."
+        },
+        {
+          en: "Missing that he may have stopped his own medicines.",
+          ar: "تفوّت إنه ممكن يكون وقف أدويته بنفسه."
+        }
+      ],
+      escalate: [
+        {
+          en: "A saturation that keeps falling despite oxygen, pink frothy sputum, or inability to speak in full sentences means pulmonary oedema and needs the emergency team now.",
+          ar: "تشبع بيفضل ينزل رغم الأكسجين، أو بلغم رغوي وردي، أو مش قادر يكمل جملة، معناه وذمة رئوية ومحتاج فريق الطوارئ حالًا."
+        },
+        {
+          en: "A falling blood pressure with a rising pulse during diuresis needs the doctor the same hour.",
+          ar: "ضغط بينزل مع نبض بيزيد أثناء الإدرار محتاج الطبيب في نفس الساعة."
+        },
+        {
+          en: "A urine output that drops with a rising creatinine or a falling potassium needs the plan reviewed before the next dose.",
+          ar: "بول بيقل مع كرياتينين بيزيد أو بوتاسيوم بينزل محتاج مراجعة الخطة قبل الجرعة الجاية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does left-sided failure put fluid in the lungs?",
+          qAr: "ليه الفشل الأيسر بيحط سوائل في الرئتين؟",
+          a: "Because the left ventricle is the pump that sends blood around the body, and when it fails the blood backs up behind it into the lungs. The right side keeps sending blood in, so the pressure in the lung vessels rises and fluid leaks out.",
+          aAr: "لأن البطين الأيسر هو المضخة اللي بتبعت الدم للجسم، ولما يفشل الدم بيرجع وراه للرئتين. والجانب الأيمن بيفضل يبعت دم، فضغط أوعية الرئة بيطلع والسوائل بتتسرب."
+        },
+        {
+          q: "Why is the weight the best measure of what is happening?",
+          qAr: "ليه الوزن أفضل قياس للي بيحصل؟",
+          a: "Because 6 kg of fluid can hide in the legs and the lungs without changing how he looks, and the scale shows it every morning. It is also the number he can use at home to know when to call.",
+          aAr: "لأن 6 كيلو سوائل ممكن تختفي في الرجلين والرئتين بدون ما تغيّر شكله، والميزان بيوريها كل صباح. وهو كمان الرقم اللي يقدر يستخدمه في البيت ليعرف امتى يتصل."
+        },
+        {
+          q: "Why check the potassium when the problem is fluid?",
+          qAr: "ليه نقيس البوتاسيوم والمشكلة سوائل؟",
+          a: "Because the diuretic that removes the fluid also removes potassium, and a low potassium is a rhythm risk in a patient whose heart is already under strain. Treating one and ignoring the other is how the treatment causes the next problem.",
+          aAr: "لأن المدر اللي بيشيل السوائل بيشيل بوتاسيوم كمان، والبوتاسيوم الواطي خطر نظم في مريض قلبه متحمل أصلًا. علاج واحد وتجاهل التاني هو اللي بيخلي العلاج يعمل المشكلة الجاية."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-005",
@@ -2602,45 +3138,7 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "سجل الأوقات والجرعات وحدد السبب",
           "راجع الأدوية والخطط قبل الخروج"
         ]
-      },
-      {
-        title: 'During the seizure: what nurses do',
-        titleAr: 'أثناء النوبة: ماذا يفعل الممرض',
-        draft: true,
-        bodyEn:
-          'Stay with the patient and note the time — five minutes is the treatment threshold, so the clock is a clinical tool. Protect from injury: lower to the floor or pad the bed rails, move furniture, and place something soft under the head. Turn onto the side when possible so secretions drain and the airway stays clear. Never force anything between the teeth and never restrain the limbs; both cause injury. Have suction and oxygen ready, loosen tight clothing around the neck, and prepare the prescribed emergency medication — a benzodiazepine such as lorazepam or midazolam is the usual first line. Call for help early; status epilepticus is a team event.',
-        bodyAr:
-          'ابقَ مع المريض وسجّل الوقت — خمس دقائق هي عتبة العلاج فالساعة أداة كلينيكية. احمِ من الإصابة: أنزل المريض للأرض أو بطّن جوانب السرير وأبعد الأثاث وضع شيئاً طرياً تحت الرأس. أدره على جانبه عند الإمكان لتصريف الإفرازات وإبقاء مجرى الهواء مفتوحاً. لا تُدخل شيئاً بين الأسنان أبداً ولا تقيّد الأطراف؛ كلاهما يسبب إصابة. جهّز الشفط والأكسجين، وأرخِ الملابس الضيقة حول الرقبة، وحضّر الدواء الطارئ الموصوف — البنزوديازيبين كاللورازيبام أو الميدازولام هو الخط الأول المعتاد. نادِ المساعدة مبكراً؛ فالحالة الصرعية عمل فريق.',
-        keyPoints: [
-          'Time the seizure — five minutes is the treatment threshold',
-          'Side-lying, protect the head, nothing in the mouth, no restraint',
-          'Prepare the prescribed benzodiazepine; call for help early',
-        ],
-        keyPointsAr: [
-          'سجّل مدة النوبة — خمس دقائق عتبة العلاج',
-          'على الجانب وحماية الرأس ولا شيء في الفم ولا تقييد',
-          'حضّر البنزوديازيبين الموصوف ونادِ المساعدة مبكراً',
-        ],
-      },
-      {
-        title: 'After the seizure: postictal care and monitoring',
-        titleAr: 'بعد النوبة: الرعاية والمراقبة اللاحقة',
-        draft: true,
-        bodyEn:
-          'After the convulsion stops the work is not done. Expect a postictal phase of deep sleepiness or confusion lasting minutes to hours; keep the patient on the side, keep the airway clear and keep observing until fully alert. Check oxygen saturation, breathing and blood glucose, and look for injuries sustained during the seizure, including the tongue, shoulders and head. Document the time it started and stopped, what the movements looked like, any incontinence or tongue bite, the medicines given and the response. Report promptly if consciousness does not recover, seizures recur, or breathing remains laboured — these suggest ongoing status or another cause that needs urgent review.',
-        bodyAr:
-          'بعد توقف التشنج لا ينتهي العمل. توقع طوراً لاحقاً للنوبة من نعاس عميق أو تشوش يدوم دقائق إلى ساعات؛ أبقِ المريض على جانبه ومجرى الهواء مفتوحاً وواصل المراقبة حتى اليقظة الكاملة. افحص تشبع الأكسجين والتنفس وسكر الدم، وابحث عن إصابات أثناء النوبة في اللسان والكتفين والرأس. وثّق وقت البدء والتوقف وشكل الحركات وأي سلس أو عض لسان والأدوية المعطاة واستجابتها. أبلغ فوراً إن لم يستعد المريض وعيه أو تكررت النوبات أو بقي التنفس متعباً — فهذا يوحي باستمرار الحالة أو سبب آخر يحتاج مراجعة عاجلة.',
-        keyPoints: [
-          'Postictal sleepiness is expected; observe until fully alert',
-          'Check saturation, breathing, glucose and for injuries',
-          'Document times, movements, medicines and response',
-        ],
-        keyPointsAr: [
-          'النعاس اللاحق للنوبة متوقع؛ راقب حتى اليقظة الكاملة',
-          'افحص التشبع والتنفس والسكر والإصابات',
-          'وثّق الأوقات والحركات والأدوية والاستجابة',
-        ],
-      },
+      }
     ]
   },
   {
