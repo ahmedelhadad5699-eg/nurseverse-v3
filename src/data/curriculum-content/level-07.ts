@@ -3640,7 +3640,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "سلّم خطة التغذية بوضوح"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 46-year-old man is on day three in intensive care after a major road crash. He is ventilated, on a low dose of noradrenaline, and has an nasogastric tube in place. His bowel sounds are present and he has passed stool. He was well nourished and eating normally before the crash. The team asks you to start feeding him.",
+      patientAr: "راجل 46 سنة في اليوم التالت في العناية المركزة بعد حادث طريق كبير. على جهاز التنفس، وعلى جرعة قليلة من النورأدرينالين، وعنده أنبوب أنف معدي. أصوات أمعائه موجودة وعمل براز. كان تغذيته كويسة وبياكل عادي قبل الحادث. الفريق بيطلب منك تبدأ تغذيته.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "108/62 mmHg on noradrenaline 0.05 mcg/kg/min"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "108/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "38.2 C"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on FiO2 0.4"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "80 kg"
+        },
+        {
+          label: "Bowel sounds",
+          labelAr: "أصوات الأمعاء",
+          value: "present, passed stool"
+        },
+        {
+          label: "Day in ICU",
+          labelAr: "يوم العناية",
+          value: "3"
+        },
+        {
+          label: "Pre-admission intake",
+          labelAr: "مدخول قبل الحادث",
+          value: "normal"
+        }
+      ],
+      reasoningEn: "When the gut works, feed the gut: enteral nutrition keeps the intestinal barrier, costs less and carries fewer infections than parenteral nutrition, and a patient with bowel sounds and stool after trauma has a working gut. Feeding starts at a low rate and builds up as tolerance allows, with the head of the bed up and the electrolytes watched, phosphate included, because a patient who has had little intake for days can drop his phosphate when feeding starts. Parenteral nutrition is for the gut that cannot be used - obstruction, ischaemia, a high-output fistula - not for convenience.",
+      reasoningAr: "لما الأمعاء شغالة، غذّي الأمعاء: التغذية المعوية بتحافظ على حاجز الأمعاء، وتكلف أقل، وبتشيل عدوى أقل من التغذية الوريدية، ومريض عنده أصوات أمعاء وبراز بعد حادث أمعاؤه شغالة. التغذية بتبدأ بمعدل قليل وتزيد حسب التحمل، وراس السرير مرفوع والأملاح متراقبة، والفوسفات معاهم، لأن مريض مدخوله قليل لأيام ممكن فوسفاته ينزل لما التغذية تبدأ. التغذية الوريدية للأمعاء اللي مش ممكن استخدامها - انسداد، أو نقص تروية، أو ناسور عالي التصريف - مش للراحة.",
+      steps: [
+        {
+          en: "Confirm the tube position by the method your policy names before the first feed, and mark it so any movement is visible.",
+          ar: "اتأكد من مكان الأنبوب بالطريقة اللي سياستك بتسميها قبل أول تغذية، وعلّمه عشان أي حركة تبان."
+        },
+        {
+          en: "Raise the head of the bed to 30 to 45 degrees for the feed and keep it up afterwards, because aspiration is the risk that matters in a ventilated patient.",
+          ar: "ارفع راس السرير 30 لـ 45 درجة للتغذية وخليها مرفوعة بعدها، لأن الشفط هو الخطر المهم في مريض على جهاز تنفس."
+        },
+        {
+          en: "Start at the low rate the protocol sets and build towards the target over the hours it allows, rather than starting at full volume.",
+          ar: "ابدأ بالمعدل القليل اللي البروتوكول بيحدده وزود ناحية الهدف في الساعات اللي بيسمح بيها، بدل ما تبدأ بالحجم الكامل."
+        },
+        {
+          en: "Monitor tolerance by looking at the patient, not just the aspirate: abdominal distension, vomiting, diarrhoea, stool, and whether the abdomen is soft.",
+          ar: "راقب التحمل بالنظر للمريض مش للشفط بس: انتفاخ البطن، والترجيع، والإسهال، والبراز، وهل البطن طرية."
+        },
+        {
+          en: "Check the bloods that feeding changes: phosphate, potassium, magnesium, sodium, glucose, and the fluid balance, and report a falling phosphate early rather than late.",
+          ar: "اتشيك على التحاليل اللي التغذية بتغيّرها: الفوسفات، والبوتاسيوم، والماغنيسيوم، والصوديوم، والسكر، وميزان السوائل، وبلّغ عن فوسفات بينزل بدري مش متأخر."
+        },
+        {
+          en: "Review his medicines for the tube: use liquid or dispersible forms where they exist, and never crush modified-release tablets or capsules without pharmacy advice.",
+          ar: "راجع أدويته للأنبوب: استخدم أشكال سائلة أو قابلة للذوبان لو موجودة، وما تسحقش أقراص أو كبسولات ممتدة المفعول بدون رأي الصيدلي."
+        },
+        {
+          en: "Record the rate, the volume, the tolerance and the bloods, and hand over the plan so the next shift advances it the same way.",
+          ar: "سجّل المعدل والحجم والتحمل والتحاليل، وسلّم الخطة عشان الوردية الجاية تزوّد بنفس الطريقة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Stopping the feed every few hours because of a routine gastric residual check, when the patient is tolerating it clinically.",
+          ar: "توقف التغذية كل كام ساعة بسبب شفط روتيني من المعدة، والمريض متحمل سريريًا."
+        },
+        {
+          en: "Crushing a modified-release tablet and putting it down the tube.",
+          ar: "تسحق قرص ممتد المفعول وتحطه في الأنبوب."
+        },
+        {
+          en: "Feeding with the bed flat because he is sedated.",
+          ar: "تغذيه والسرير مسطح لأنه مخدر."
+        },
+        {
+          en: "Waiting for the noradrenaline to stop before starting any feed, when the gut is working and the dose is low.",
+          ar: "تستنى النورأدرينالين يقف قبل ما تبدأ أي تغذية، والأمعاء شغالة والجرعة قليلة."
+        },
+        {
+          en: "Watching the glucose and forgetting phosphate.",
+          ar: "تراقب السكر وتنسى الفوسفات."
+        }
+      ],
+      escalate: [
+        {
+          en: "A distended, tense abdomen with vomiting and absent bowel sounds means ileus or obstruction and needs the feed stopped and the team told now.",
+          ar: "بطن منتفخة ومشدودة مع ترجيع وغياب أصوات الأمعاء معناه شلل أمعاء أو انسداد ومحتاج وقف التغذية وإبلاغ الفريق حالًا."
+        },
+        {
+          en: "A falling blood pressure or worsening acidosis during feeding can mean the gut is not being perfused, and needs immediate review.",
+          ar: "ضغط بينزل أو حُموضة بتسوء أثناء التغذية ممكن تعني إن الأمعاء مش بتتروى، ومحتاجة مراجعة فورية."
+        },
+        {
+          en: "A falling phosphate with confusion or a new arrhythmia after feeding starts is refeeding syndrome and needs immediate treatment.",
+          ar: "فوسفات بينزل مع تشوش أو عدم انتظام ضربات جديد بعد بدء التغذية هو متلازمة إعادة تغذية ومحتاج علاج فوري."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why enteral rather than parenteral when the gut works?",
+          qAr: "ليه معوي مش وريدي والأمعاء شغالة؟",
+          a: "Because using the gut keeps its barrier and its blood flow, and it is associated with fewer infections and lower cost than parenteral nutrition. The gut that is not used gets worse at being a gut.",
+          aAr: "لأن استخدام الأمعاء بيحافظ على حاجزها وترويتها، ومرتبط بعدوى أقل وتكلفة أقل من التغذية الوريدية. الأمعاء اللي مش بتتستخدم بتسوء في شغلها."
+        },
+        {
+          q: "Why does phosphate matter in the first days of feeding?",
+          qAr: "ليه الفوسفات مهم في أول أيام التغذية؟",
+          a: "Because a patient who has taken little for days has little phosphate reserve, and starting feeding drives phosphate into the cells. The level can fall fast and affect the heart and the brain, so it is checked rather than assumed.",
+          aAr: "لأن مريض مدخوله قليل لأيام مخزون فوسفاته قليل، وبدء التغذية بيدفع الفوسفات لجوه الخلايا. المستوى ممكن ينزل بسرعة ويأثر على القلب والمخ، فبيتقاس مش بيتفترض."
+        },
+        {
+          q: "What does tolerance actually look like at the bedside?",
+          qAr: "التحمل شكله ايه فعلًا عند السرير؟",
+          a: "A soft abdomen, no vomiting, stool or flatus, and stable observations. That assessment is more informative than a number from a syringe, which is why routine residual checks are not the decision-maker.",
+          aAr: "بطن طرية، ومفيش ترجيع، وبراز أو غازات، وملاحظات مستقرة. التقييم ده بيدي معلومات أكتر من رقم من سرنجة، وعشان كده الشفط الروتيني مش صاحب القرار."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-017",
@@ -3740,7 +3874,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "سجل التفضيلات في خطة الرعاية"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 34-year-old Muslim woman is two days after a caesarean section. She is breastfeeding and has barely eaten since admission. She quietly asks whether the meat in the tray is halal and says she has been leaving most of her food. The tray contains a pork-based dish. Her haemoglobin is 98 and she feels dizzy when she stands.",
+      patientAr: "سيدة 34 سنة مسلمة في اليوم التاني بعد عملية قيصرية. بترضع طبيعي وبالكاد أكلت من وقت القبول. بتسأل بهدوء لو اللحمة في الصينية حلال وبتقول إنها بتسيب أغلب الأكل. الصينية فيها طبق فيه لحم خنزير. الهيموجلوبين 98 وبتحس بدوخة لما تقف.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "118/72 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.2 C"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "98 g/L"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "78 kg"
+        },
+        {
+          label: "Intake",
+          labelAr: "المدخول",
+          value: "most of every tray left"
+        },
+        {
+          label: "Breastfeeding",
+          labelAr: "الرضاعة",
+          value: "yes"
+        },
+        {
+          label: "Post-caesarean day",
+          labelAr: "يوم بعد العملية",
+          value: "2"
+        }
+      ],
+      reasoningEn: "Food rules that come from faith are not preferences to be talked around; they are requirements, and a patient who cannot eat what arrives will simply not eat. The right move is to ask directly, record the answer where the kitchen will see it, and get her a tray she can eat - halal, or a vegetarian option while halal is arranged. Her low intake after surgery and while breastfeeding is a real problem: she needs protein and iron for healing, and dizziness with a haemoglobin of 98 says she is already short. It is also worth checking her medicines with the pharmacist, because some syrups contain alcohol and some capsules contain gelatin.",
+      reasoningAr: "قواعد الأكل اللي جاية من الدين مش تفضيلات تتكلم عليها لحد ما تسكت؛ هي متطلبات، والمريضة اللي مش قادرة تاكل اللي وصلها ببساطة مش هتاكل. الصح إنك تسأل مباشرة، وتسجّل الإجابة في مكان المطبخ يشوفه، وتجيب لها صينية تقدر تاكلها - حلال، أو بديل نباتي لحد ما الحلال يتدبر. مدخولها القليل بعد العملية وهي بترضع مشكلة حقيقية: محتاجة بروتين وحديد للالتئام، والدوخة مع هيموجلوبين 98 بتقول إنها ناقصة أصلًا. ويستحق كمان تراجعي أدويتها مع الصيدلي، لأن بعض الشراب فيه كحول وبعض الكبسولات فيها جيلاتين.",
+      steps: [
+        {
+          en: "Ask her directly and privately what food rules she follows, and whether she has been eating at all, rather than waiting for her to raise it again.",
+          ar: "اسألها مباشرة وبخصوصية عن قواعد الأكل اللي بتمشي عليها، وهل بتاكل أصلًا، بدل ما تستنى تفتح الموضوع تاني."
+        },
+        {
+          en: "Write it where it acts: the diet order, the allergy and preference field, and the handover, so every tray matches without her having to ask each time.",
+          ar: "اكتبها في المكان اللي بتأثر: أمر الحمية، وخانة التفضيلات والحساسية، والتسليم، عشان كل صينية تطابق بدون ما تسأل كل مرة."
+        },
+        {
+          en: "Get her an acceptable tray now - halal from catering, or a vegetarian option as an interim - and check that she is actually eating it.",
+          ar: "جيب لها صينية مقبولة حالًا - حلال من المطبخ، أو بديل نباتي مؤقت - واتأكد إنها بتاكلها فعلًا."
+        },
+        {
+          en: "Check her medicines and any supplements with the pharmacist for alcohol, gelatin and animal-derived ingredients, and ask for alternatives where they matter.",
+          ar: "راجع أدويتها وأي مكملات مع الصيدلي على الكحول والجيلاتين والمكونات الحيوانية، واطلب بدائل حيث تفرق."
+        },
+        {
+          en: "Give the dietitian the picture: post-operative healing, breastfeeding, low intake and a haemoglobin of 98, so the plan includes iron-rich foods she will actually eat.",
+          ar: "ادي للأخصائي الصورة: التئام بعد عملية، ورضاعة، ومدخول قليل، وهيموجلوبين 98، عشان الخطة تشمل أكلات غنية بالحديد وهي هتاكلها فعلًا."
+        },
+        {
+          en: "Record the intake, and involve the team in the dizziness and the haemoglobin rather than treating it as a food preference issue.",
+          ar: "سجّل المدخول، وضمّ الفريق في موضوع الدوخة والهيموجلوبين بدل ما تتعامل معاه كمسألة تفضيل أكل."
+        },
+        {
+          en: "Hand over the requirement clearly, so a colleague on the next shift does not serve the same tray and undo it.",
+          ar: "سلّم المتطلب بوضوح، عشان زميلة في الوردية الجاية ما تقدّمش نفس الصينية وتلغي اللي اتعمل."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Assuming her diet from her name or her appearance instead of asking her.",
+          ar: "تفترض أكلها من اسمها أو شكلها بدل ما تسألها."
+        },
+        {
+          en: "Telling her the meat is fine when you have not checked.",
+          ar: "تقولها اللحمة تمام وانت ما اتأكدتش."
+        },
+        {
+          en: "Leaving her not eating for another day because the kitchen needs notice.",
+          ar: "تسيبها مش بتاكل يوم تاني لأن المطبخ محتاج إشعار."
+        },
+        {
+          en: "Forgetting that medicines can carry alcohol or gelatin.",
+          ar: "تنسى إن الأدوية ممكن تشيل كحول أو جيلاتين."
+        },
+        {
+          en: "Not documenting the requirement, so every shift starts the conversation again.",
+          ar: "ما تسجّلش المتطلب، فكل وردية تبدأ الكلام من الأول."
+        }
+      ],
+      escalate: [
+        {
+          en: "Dizziness on standing with a haemoglobin of 98 needs the team told, because she may need iron and she is at risk of falling.",
+          ar: "دوخة بالوقوف مع هيموجلوبين 98 محتاجة إبلاغ الفريق، لأنها ممكن تحتاج حديد وعندها خطر وقوع."
+        },
+        {
+          en: "Signs of wound infection, a rising temperature, or a pulse that keeps climbing after a caesarean need review the same shift.",
+          ar: "علامات عدوى الجرح، أو حرارة بتزيد، أو نبض بيفضل يزيد بعد القيصرية محتاجة مراجعة في نفس الشيفت."
+        },
+        {
+          en: "A breastfeeding mother who is not eating or drinking enough needs the team and the dietitian the same day, not at discharge.",
+          ar: "أم بترضع ومش بتاكل ولا بتشرب كفايتها محتاجة الفريق والأخصائي نفس اليوم، مش عند الخروج."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is this a safety issue and not a preference?",
+          qAr: "ليه دي مسألة سلامة مش تفضيل؟",
+          a: "Because food that breaks a religious rule will not be eaten, and the result is a post-operative, breastfeeding patient who is not eating at all. The harm comes from the gap, not from the request.",
+          aAr: "لأن الأكل اللي بيخالف قاعدة دينية مش هيتاكل، والنتيجة مريضة بعد عملية وبترضع ومش بتاكل خالص. الضرر جاي من الفراغ مش من الطلب."
+        },
+        {
+          q: "Where should the requirement be written?",
+          qAr: "المتطلب يتكتب فين؟",
+          a: "In the diet order and the preference field that the kitchen works from, plus the handover. A note only in the nursing notes changes nothing about what arrives on the tray.",
+          aAr: "في أمر الحمية وخانة التفضيلات اللي المطبخ بيشتغل منها، وكمان التسليم. ملاحظة في ملف التمريض بس مش بتغيّر اللي بيوصل في الصينية."
+        },
+        {
+          q: "Why ask the pharmacist about her medicines?",
+          qAr: "ليه تسأل الصيدلي عن أدويتها؟",
+          a: "Because the rule covers what she swallows, not only what is on the plate. Alcohol in a syrup or gelatin in a capsule breaks the same rule, and alternatives usually exist.",
+          aAr: "لأن القاعدة بتشمل اللي بتبلعه، مش اللي في الطبق بس. الكحول في الشراب أو الجيلاتين في الكبسولة بيخالف نفس القاعدة، والبدائل عادة موجودة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-018",
@@ -3840,7 +4108,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "وثق مستوى الحمية والإشراف"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 78-year-old man is on day two after a stroke. He is on a normal diet and has been coughing at meals. His voice sounds wet after he swallows, and his wife says he takes a long time to finish and sometimes food stays in his cheek. His temperature is 37.9 and his saturation is 94% on air. He has had no swallow assessment yet.",
+      patientAr: "راجل 78 سنة في اليوم التاني بعد جلطة. على أكل عادي وبيتكح وقت الوجبات. صوته بيبقى مبلول بعد ما يبلع، ومراته بتقول بياخد وقت طويل يخلص وأحيانًا الأكل بيفضل في خده. حرارته 37.9 وتشبعه 94% على الهوا. مفيش تقييم بلع اتعمل له لسه.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.9 C"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "94% on air"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "22/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "142/80 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "90/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "62 kg"
+        },
+        {
+          label: "Mealtime signs",
+          labelAr: "علامات الأكل",
+          value: "coughing, wet voice, cheek pocketing"
+        },
+        {
+          label: "Swallow assessment",
+          labelAr: "تقييم البلع",
+          value: "not done"
+        }
+      ],
+      reasoningEn: "Coughing at meals, a wet voice and food left in the cheek after a stroke are the bedside signs of dysphagia, and the reason they matter is aspiration pneumonia - his temperature and saturation are already pointing that way. He should not be taking anything by mouth until a swallow screen is done and a texture level is prescribed, and that includes water and tablets. The safest position is upright, close to 90 degrees, and he stays upright for about half an hour afterwards. The diet he is given has to match the level written for him; nobody upgrades it because he looks better at one meal.",
+      reasoningAr: "الكحة وقت الأكل، وصوت مبلول، وأكل بيفضل في الخد بعد الجلطة هي العلامات السريرية لعسر البلع، والسبب في أهميتها هو التهاب رئوي بالشفط - حرارته وتشبعه بيشاوروا على كده أصلًا. ما ياخدش أي حاجة بالفم لحد ما يتعمل تقييم بلع ويتكتب مستوى قوام، وده يشمل المية والأقراص. أأمن وضعية إنه يقعد upright قريب من 90 درجة، ويفضل قاعد حوالي نص ساعة بعدها. والأكل اللي بيتعطى لازم يطابق المستوى المكتوب له؛ محدش يرفعه لأنه شكله بقى أحسن في وجبة واحدة.",
+      steps: [
+        {
+          en: "Stop all oral intake, including water and tablets, and tell the nurse in charge and the team that he is nil by mouth pending a swallow screen.",
+          ar: "وقّف كل مدخول بالفم، بما فيه المية والأقراص، وبلّغ مسؤول الوردية والفريق إنه صايم بالفم لحد تقييم البلع."
+        },
+        {
+          en: "Get the swallow screen done by whoever your policy names, and escalate to speech and language therapy if it is failed or inconclusive.",
+          ar: "خلّي تقييم البلع يتعمل من الشخص اللي سياستك بتسميه، وصعّد لعلاج النطق والبلع لو فشل أو كانت النتيجة غير حاسمة."
+        },
+        {
+          en: "Sit him upright, close to 90 degrees, for every meal and drink, and keep him upright for about thirty minutes afterwards.",
+          ar: "قعّده منتصب قريب من 90 درجة في كل وجبة وشرب، وخليه قاعد حوالي تلاتين دقيقة بعدها."
+        },
+        {
+          en: "Feed at the texture level prescribed - pureed, minced and moist, or soft and bite-sized as the level says - and thicken fluids if that is what is ordered.",
+          ar: "قدّم الأكل بالمستوى المكتوب - مهروس، أو مفروم وطري، أو طري ومقطع - وثخّن السوائل لو ده المكتوب."
+        },
+        {
+          en: "Use a small spoon, one mouthful at a time, check the affected cheek for pocketing, and make sure his mouth is empty before the next spoon.",
+          ar: "استخدم معلقة صغيرة، لقمة واحدة في المرة، واتشيك على الخد المتأثر من تجميع الأكل، واتأكد إن بقّه فاضي قبل المعلقة الجاية."
+        },
+        {
+          en: "Give mouth care after meals, because a clean mouth reduces the bacteria that aspiration carries into the lungs.",
+          ar: "ادي عناية بالفم بعد الوجبات، لأن فم نضيف بيقلل البكتيريا اللي الشفط بياخدها للرئة."
+        },
+        {
+          en: "Monitor for silent aspiration: temperature, saturation, respiratory rate and how his voice sounds, and record it with the meal times.",
+          ar: "راقب الشفط الصامت: الحرارة، والتشبع، ومعدل التنفس، وصوت صوته، وسجّلها مع مواعيد الوجبات."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving him water or a tablet with his normal diet because he is thirsty and it is only a small amount.",
+          ar: "تدي له مية أو قرص مع الأكل العادي لأنه عطشان والكمية صغيرة."
+        },
+        {
+          en: "Upgrading his diet to normal because he ate one meal without coughing.",
+          ar: "ترفع أكله لعادي لأنه أكل وجبة بدون كحة."
+        },
+        {
+          en: "Feeding him lying back in bed or slumped in a chair.",
+          ar: "تغذيه وهو مستلقي أو مدلدل في كرسي."
+        },
+        {
+          en: "Leaving him to eat alone and quickly so the round is not delayed.",
+          ar: "تسيبه ياكل لوحده وبسرعة عشان الجولة ما تتأخرش."
+        },
+        {
+          en: "Waiting for a cough before suspecting aspiration, when silent aspiration shows up as fever and falling saturation.",
+          ar: "تستنى كحة قبل ما تشك في الشفط، والشفط الصامت بيبان في حرارة وتشبع بينزل."
+        }
+      ],
+      escalate: [
+        {
+          en: "Coughing or choking during a meal, a falling saturation, or a new fever after eating means aspiration until proven otherwise and needs the doctor now.",
+          ar: "كحة أو اختناق أثناء الأكل، أو تشبع بينزل، أو حرارة جديدة بعد الأكل معناه شفط لحد ما يثبت العكس ومحتاج الطبيب حالًا."
+        },
+        {
+          en: "Drooling, a wet gurgling voice, or being unable to manage his own saliva means he cannot protect his airway and needs urgent review.",
+          ar: "سيلان لعاب، أو صوت مبلول بغرغرة، أو إنه مش قادر يتعامل مع لعابه معناه مش قادر يحمي مجرى هواه ومحتاج مراجعة عاجلة."
+        },
+        {
+          en: "A rising respiratory rate or a new oxygen requirement after a stroke needs the team the same shift, because aspiration pneumonia develops fast.",
+          ar: "معدل تنفس بيزيد أو احتياج أكسجين جديد بعد الجلطة محتاج الفريق في نفس الشيفت، لأن التهاب الرئة بالشفط بيتطور بسرعة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Which signs at the bedside made you stop the diet?",
+          qAr: "أنهي علامات عند السرير خلتك توقف الأكل؟",
+          a: "Coughing with meals, a wet voice after swallowing, food left in the cheek, and a long mealtime after a stroke. Together they are dysphagia until a screen says otherwise.",
+          aAr: "كحة مع الأكل، وصوت مبلول بعد البلع، وأكل بيفضل في الخد، ووقت أكل طويل بعد الجلطة. مجتمعة هي عسر بلع لحد ما تقييم يقول غير كده."
+        },
+        {
+          q: "Why does the position matter even with the right texture?",
+          qAr: "ليه الوضعية مهمة حتى مع القوام الصح؟",
+          a: "Because gravity is doing part of the work. Upright, the food goes down the way it should; lying back, it sits where it can spill into the airway, and the texture cannot fix that.",
+          aAr: "لأن الجاذبية بتعمل جزء من الشغل. قاعد، الأكل بينزل في طريقه؛ مستلقي، بيقعد في مكان ممكن ينسكب منه لمجرى الهوا، والقوام مش بيصلح ده."
+        },
+        {
+          q: "Why is mouth care part of aspiration prevention?",
+          qAr: "ليه العناية بالفم جزء من منع الشفط؟",
+          a: "Because what is aspirated carries the mouth's bacteria into the lungs. Fewer bacteria in the mouth means a smaller inoculum if a small amount does go down.",
+          aAr: "لأن اللي بيتشفط بياخد بكتيريا الفم للرئة. بكتيريا أقل في الفم معناها جرعة عدوى أصغر لو كمية صغيرة نزلت."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-019",
@@ -3941,7 +4343,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "أبلغ إذا لم تتحقق أهداف الطاقة والبروتين"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 62-year-old man is six weeks after a stroke with a swallow that has not recovered. He has had a nasogastric tube for feeding, and it has been pulled out twice in the last week. His weight is 58 kg and he is 172 cm tall. He is alert and his gut works normally. The team is discussing a feeding tube placed through the abdominal wall.",
+      patientAr: "راجل 62 سنة بعد ست أسابيع من جلطة وبلعه ما رجعش. عنده أنبوب أنف معدي للتغذية، واتشال مرتين في آخر اسبوع. وزنه 58 كيلو وطوله 172. واعي وأمعاؤه شغالة طبيعي. الفريق بيتناقش أنبوب تغذية بيتحط من جدار البطن.",
+      vitals: [
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "58 kg"
+        },
+        {
+          label: "Height",
+          labelAr: "الطول",
+          value: "172 cm"
+        },
+        {
+          label: "BMI",
+          labelAr: "مؤشر كتلة الجسم",
+          value: "19.6"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "128/76 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "84/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "NG tube",
+          labelAr: "الأنبوب الأنفي",
+          value: "pulled out twice in one week"
+        }
+      ],
+      reasoningEn: "The route follows the duration: a nasogastric tube suits weeks, while a tube placed through the abdominal wall is for feeding expected to continue beyond about four to six weeks, and this man's swallow has not recovered at six weeks. The repeated pulling out is the other reason to change the plan - a tube that keeps coming out is a tube that keeps not feeding him, and the cause of the pulling needs looking at too. Whichever tube he has, the rules are the same: position confirmed by the method the policy names before every use, the tube flushed, the feed and formula chosen by the dietitian, and medicines given in forms that will not block it.",
+      reasoningAr: "الطريق بيتبع المدة: الأنبوب الأنفي بيصلح لأسابيع، والأنبوب اللي بيتحط من جدار البطن للتغذية المتوقعة أكتر من حوالي أربع لست أسابيع، وبلع الراجل ده ما رجعش في ست أسابيع. الشد المتكرر سبب تاني لتغيير الخطة - أنبوب بيتشال كل شوية هو أنبوب مش بيغذيه كل شوية، وسبب الشد محتاج بحث كمان. وأنهي أنبوب يكون، القواعد واحدة: التأكد من المكان بالطريقة اللي السياسة بتسميها قبل كل استخدام، وغسل الأنبوب، والتغذية والتركيبة يختارهم الأخصائي، والأدوية بأشكال مش هتسدّه.",
+      steps: [
+        {
+          en: "Confirm the indication and the expected duration with the team in plain words, and make sure the patient and his family understand why the route is changing.",
+          ar: "اتأكد من الاستطباب والمدة المتوقعة مع الفريق بكلام واضح، واتأكد إن المريض وأهله فاهمين ليه الطريق بيتغير."
+        },
+        {
+          en: "Look for the reason the tube keeps coming out: confusion, discomfort, a loose fixation, reflux, or a patient trying to speak and eat. Fix what can be fixed before blaming him.",
+          ar: "دوّر على سبب إن الأنبوب بيتشال: تشوش، أو عدم راحة، أو تثبيت مرتخي، أو ارتجاع، أو مريض بيحاول يتكلم ياكل. صلّح اللي يتصلح قبل ما تلومه."
+        },
+        {
+          en: "Before every feed and every medicine, confirm the tube position the way your policy requires, and check the mark at the nostril or the stoma.",
+          ar: "قبل كل تغذية وكل دواء، اتأكد من مكان الأنبوب بالطريقة اللي سياستك بتطلبها، واتشيك على العلامة عند المنخر أو الفتحة."
+        },
+        {
+          en: "Flush with water before and after feeds and medicines, and keep the head of the bed up during the feed and afterwards.",
+          ar: "اغسل بمية قبل وبعد التغذية والأدوية، وخلي راس السرير مرفوع أثناء التغذية وبعدها."
+        },
+        {
+          en: "Use liquid or dispersible forms of his medicines where they exist, and ask the pharmacist about anything that must not be crushed or put down a tube.",
+          ar: "استخدم أشكال سائلة أو قابلة للذوبان من أدويته لو موجودة، واسأل الصيدلي عن أي حاجة ما تتسحقش ولا تتحط في أنبوب."
+        },
+        {
+          en: "Follow the dietitian's formula and rate, and monitor weight, electrolytes, glucose, fluid balance and bowel habit rather than judging by how much is left in the container.",
+          ar: "اتبع تركيبة الأخصائي ومعدلها، وراقب الوزن، والأملاح، والسكر، وميزان السوائل، وطبيعة الأمعاء بدل ما تحكم باللي فاضل في العلبة."
+        },
+        {
+          en: "Teach him and his family the tube care they will do at home, and record it, because this tube is going home with him.",
+          ar: "علّمه وأهله العناية بالأنبوب اللي هيعملوها في البيت، وسجّلها، لأن الأنبوب ده خارج معاه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Using a tube without confirming its position because it was checked on the last shift.",
+          ar: "تستخدم أنبوب بدون تأكيد مكانه لأنه اتشيك في الوردية اللي فاتت."
+        },
+        {
+          en: "Crushing his tablets and putting them all down the tube together.",
+          ar: "تسحق أقراصه وتحطها كلها في الأنبوب مع بعض."
+        },
+        {
+          en: "Assuming the abdominal tube is automatically better, without discussing the duration, the procedure and the aftercare with him.",
+          ar: "تفترض إن أنبوب البطن أحسن تلقائيًا، بدون مناقشة المدة والإجراء والعناية معاه."
+        },
+        {
+          en: "Blaming him for pulling the tube without looking for the cause.",
+          ar: "تلومه على شد الأنبوب بدون بحث عن السبب."
+        },
+        {
+          en: "Not flushing, so the tube blocks and the feed stops for a day.",
+          ar: "ما تغسلش، فالأنبوب يسد والتغذية تقف يوم."
+        }
+      ],
+      escalate: [
+        {
+          en: "A tube that has moved, or any respiratory distress during a feed, needs the feed stopped and the position re-confirmed immediately.",
+          ar: "أنبوب اتحرك، أو أي ضيق تنفس أثناء التغذية، محتاج وقف التغذية وإعادة تأكيد المكان فورًا."
+        },
+        {
+          en: "Redness, pain, leakage or pus around an abdominal tube site needs the team the same shift, because a stoma infection can track deep.",
+          ar: "حمرة أو ألم أو تسريب أو صديد حوالين فتحة أنبوب البطن محتاج الفريق في نفس الشيفت، لأن عدوى الفتحة ممكن تمشي لجوه."
+        },
+        {
+          en: "Vomiting with a distended abdomen, or a falling urine output with rising electrolytes, means the feeding plan needs urgent review.",
+          ar: "ترجيع مع بطن منتفخة، أو بول بينزل مع أملاح بتزيد، معناه خطة التغذية محتاجة مراجعة عاجلة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What decides the route - the tube or the time?",
+          qAr: "اللي بيحدد الطريق ايه - الأنبوب ولا الوقت؟",
+          a: "The expected duration. Weeks of feeding suits a nasal tube; feeding expected beyond about four to six weeks suits a tube through the abdominal wall. His swallow at six weeks is what moves the decision.",
+          aAr: "المدة المتوقعة. أسابيع تغذية تناسب الأنبوب الأنفي؛ التغذية المتوقعة أكتر من حوالي أربع لست أسابيع تناسب أنبوب من جدار البطن. بلعه في ست أسابيع هو اللي بيحرك القرار."
+        },
+        {
+          q: "Why investigate why the tube comes out instead of just replacing it?",
+          qAr: "ليه تبحث ليه الأنبوب بيتشال بدل ما تبدله وخلاص؟",
+          a: "Because every day it is out is a day he is not fed, and the cause is usually fixable - a loose fixation, discomfort, or a patient who is confused or trying to eat. Replacing without looking guarantees the next one comes out too.",
+          aAr: "لأن كل يوم يكون فيه مشال يوم مش بيتغذى، والسبب عادة يتصلح - تثبيت مرتخي، أو عدم راحة، أو مريض متشوش أو بيحاول ياكل. التبديل بدون بحث بيضمن إن اللي بعده يتشال كمان."
+        },
+        {
+          q: "Why does flushing matter so much?",
+          qAr: "ليه الغسل مهم للدرجة دي؟",
+          a: "Because a blocked tube stops the feed and often means a replacement procedure. Flushing before and after feeds and medicines, and giving medicines one at a time in suitable forms, is what keeps it working.",
+          aAr: "لأن أنبوب مسدود بيوقف التغذية وغالبًا معناه إجراء تبديل. الغسل قبل وبعد التغذية والأدوية، وإعطاء الأدوية واحد واحد بأشكال مناسبة، هو اللي بيخليه شغال."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-020",
