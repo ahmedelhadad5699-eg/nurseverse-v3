@@ -53,6 +53,10 @@ export type RootStackParamList = {
   Challenges: undefined;
   /** Smart Review: missed quiz questions on a spaced-repetition schedule. */
   Review: undefined;
+  /** Exam centre: learning, practice, timed, specialty and comprehensive runs. */
+  Exam: { mode?: 'learning' | 'practice' | 'timed' | 'specialty' | 'comprehensive' } | undefined;
+  /** Competency profile dashboard (evidence-based progress). */
+  Competency: undefined;
   /** Doctor channels built from real tracks, levels and quizzes. */
   DoctorChannels: undefined;
   /** Groups, events and top contributors from real forum data. */

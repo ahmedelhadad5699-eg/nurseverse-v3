@@ -1,0 +1,558 @@
+/**
+ * NurseVerse V4 — Exam centre.
+ *
+ * One screen for every exam mode the engine supports: learning (instant
+ * feedback), practice, timed assessment, a specialty exam for one level and a
+ * comprehensive exam across the library. Questions are chosen adaptively from
+ * the learner's own competency profile, and every result records a real quiz
+ * attempt so progress and review stay in one place.
+ *
+ * Questions come from the platform's own bank. Nothing is generated here, and a
+ * question flagged as awaiting clinician review keeps its DRAFT chip.
+ */
+
+import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import type { NativeStackScreenProps } from '@react-navigation/native-stack';
+import { Ionicons } from '@expo/vector-icons';
+import type { RootStackParamList } from '../navigation/types';
+import ScreenShell from '../components/ScreenShell';
+import { Glass, Pill, UI } from '../ui/kit2';
+import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
+import { LESSON_INDEX } from '../data/catalog-index';
+import { competencyProfile } from '../engine/competency';
+import type { CompetencyId } from '../engine/competency';
+import {
+  buildExam,
+  defaultConfig,
+  formatClock,
+  loadExamBank,
+  scoreExam,
+  secondsLeft,
+} from '../engine/examEngine';
+import type { Answer, ExamConfig, ExamMode, ExamQuestion, ExamResult } from '../engine/examEngine';
+import { useProgressOptional } from '../state/ProgressContext';
+import { dayString } from '../agents/studyCoach';
+
+type ExamScreenProps = {
+  navigation?: NativeStackScreenProps<RootStackParamList, 'Exam'>['navigation'];
+  route?: NativeStackScreenProps<RootStackParamList, 'Exam'>['route'];
+};
+
+const MODES: { id: ExamMode; title: string; sub: string; icon: keyof typeof Ionicons.glyphMap }[] = [
+  { id: 'learning', title: 'Learning', sub: '10 questions, instant feedback', icon: 'bulb-outline' },
+  { id: 'practice', title: 'Practice', sub: '15 questions, no clock', icon: 'repeat-outline' },
+  { id: 'timed', title: 'Timed assessment', sub: '25 questions in 25 minutes', icon: 'timer-outline' },
+  { id: 'specialty', title: 'Specialty exam', sub: '20 questions from one level', icon: 'medkit-outline' },
+  { id: 'comprehensive', title: 'Comprehensive', sub: '40 questions across the library', icon: 'trophy-outline' },
+];
+
+const MODE_TITLES: Record<ExamMode, string> = {
+  learning: 'Learning set',
+  practice: 'Practice set',
+  timed: 'Timed assessment',
+  specialty: 'Specialty exam',
+  comprehensive: 'Comprehensive exam',
+};
+
+export default function ExamScreen({ navigation, route }: ExamScreenProps) {
+  const { completedLessonIds, quizAttempts, recordQuizAttempt } = useProgressOptional();
+
+  const [mode, setMode] = useState<ExamMode>(route?.params?.mode ?? 'learning');
+  const [level, setLevel] = useState<number | undefined>(undefined);
+  const [competencyIds, setCompetencyIds] = useState<CompetencyId[]>([]);
+  const [bank, setBank] = useState<ExamQuestion[] | null>(null);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
+  const [config, setConfig] = useState<ExamConfig | null>(null);
+  const [questions, setQuestions] = useState<ExamQuestion[]>([]);
+  const [answers, setAnswers] = useState<Record<string, Answer>>({});
+  const [position, setPosition] = useState(0);
+  const [revealed, setRevealed] = useState(false);
+  const [result, setResult] = useState<ExamResult | null>(null);
+  const [startedAt, setStartedAt] = useState<number | null>(null);
+  const [now, setNow] = useState(Date.now());
+
+  const profile = useMemo(
+    () =>
+      competencyProfile({
+        completedLessonIds,
+        quizAttempts,
+      }),
+    [completedLessonIds, quizAttempts],
+  );
+
+  const mastery = useMemo(() => {
+    const map: Partial<Record<CompetencyId, number>> = {};
+    for (const entry of profile) map[entry.id] = entry.mastery;
+    return map;
+  }, [profile]);
+
+  // Clock for timed runs.
+  useEffect(() => {
+    if (!config?.timeLimitSec || result || startedAt === null) return;
+    const timer = setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(timer);
+  }, [config?.timeLimitSec, result, startedAt]);
+
+  const finish = useCallback(
+    (list: ExamQuestion[], given: Record<string, Answer>) => {
+      const scored = scoreExam(list, given);
+      setResult(scored);
+      for (const setId of scored.setIds) {
+        const inSet = list.filter((question) => question.setId === setId);
+        const correct = inSet.filter((question) => {
+          const answer = given[question.id] ?? null;
+          return answer !== null && scored.missedQuestionIds.indexOf(question.id) === -1;
+        }).length;
+        const total = inSet.length;
+        recordQuizAttempt({
+          setId,
+          score: correct,
+          total,
+          pct: total === 0 ? 0 : Math.round((correct / total) * 100),
+          dateISO: new Date().toISOString(),
+          wrongQuestionIds: inSet
+            .filter((question) => scored.missedQuestionIds.indexOf(question.id) !== -1)
+            .map((question) => question.id),
+          questionIds: inSet.map((question) => question.id),
+        });
+      }
+    },
+    [recordQuizAttempt],
+  );
+
+  const timeLeft = config?.timeLimitSec ? secondsLeft(config.timeLimitSec, startedAt ?? now, now) : null;
+  useEffect(() => {
+    if (timeLeft === 0 && !result && questions.length > 0) {
+      finish(questions, answers);
+    }
+  }, [timeLeft, result, questions, answers, finish]);
+
+  const start = async () => {
+    setLoading(true);
+    setError(null);
+    try {
+      const loaded = bank ?? (await loadExamBank({ level, competencyIds }));
+      setBank(loaded);
+      const nextConfig = defaultConfig(mode, {
+        level: mode === 'specialty' ? level : undefined,
+        competencyIds: competencyIds.length > 0 ? competencyIds : undefined,
+      });
+      const picked = buildExam(loaded, nextConfig, { mastery });
+      if (picked.length === 0) {
+        setError('No questions match this selection yet.');
+        setLoading(false);
+        return;
+      }
+      setConfig(nextConfig);
+      setQuestions(picked);
+      setAnswers({});
+      setPosition(0);
+      setRevealed(false);
+      setResult(null);
+      setStartedAt(Date.now());
+      setNow(Date.now());
+    } catch {
+      setError('Could not load the question bank. Check your connection and try again.');
+    }
+    setLoading(false);
+  };
+
+  const reset = () => {
+    setConfig(null);
+    setQuestions([]);
+    setAnswers({});
+    setResult(null);
+    setPosition(0);
+    setRevealed(false);
+    setStartedAt(null);
+  };
+
+  const question = questions[position];
+  const currentAnswer = question ? answers[question.id] ?? null : null;
+  const correctIndexes = question?.correctIndexes ?? [];
+
+  const choose = (optionIndex: number) => {
+    if (!question || result) return;
+    if (question.type === 'multi') {
+      const existing = Array.isArray(answers[question.id]) ? (answers[question.id] as number[]) : [];
+      const next = existing.includes(optionIndex)
+        ? existing.filter((value) => value !== optionIndex)
+        : [...existing, optionIndex];
+      setAnswers((prev) => ({ ...prev, [question.id]: next }));
+      return;
+    }
+    setAnswers((prev) => ({ ...prev, [question.id]: optionIndex }));
+    if (mode === 'learning') setRevealed(true);
+  };
+
+  const next = () => {
+    if (position + 1 >= questions.length) {
+      finish(questions, answers);
+      return;
+    }
+    setPosition(position + 1);
+    setRevealed(false);
+  };
+
+  // ---------------------------------------------------------------- results
+  if (result) {
+    const missed = questions.filter((item) => result.missedQuestionIds.indexOf(item.id) !== -1);
+    return (
+      <ScreenShell title={MODE_TITLES[mode]} showBack onBack={() => navigation?.goBack()}>
+        <ScrollView contentContainerStyle={styles.scroll} showsVerticalScrollIndicator={false}>
+          <Glass glow style={styles.card}>
+            <Text style={styles.cardTitle}>{result.passed ? 'Passed' : 'Not passed yet'}</Text>
+            <Text style={styles.score}>{result.pct}%</Text>
+            <Text style={styles.cardSub}>
+              {`${result.correct} of ${result.total} correct · pass mark 70% · ${result.answered} answered`}
+            </Text>
+          </Glass>
+
+          {result.perCompetency.length > 0 ? (
+            <Glass style={styles.card}>
+              <Text style={styles.cardTitle}>By competency</Text>
+              {result.perCompetency.map((row) => {
+                const entry = profile.find((item) => item.id === row.id);
+                return (
+                  <View key={row.id} style={styles.row}>
+                    <Text style={styles.rowLabel}>{entry?.title ?? row.id}</Text>
+                    <Text style={styles.rowValue}>{`${row.correct}/${row.total} · ${row.pct}%`}</Text>
+                  </View>
+                );
+              })}
+            </Glass>
+          ) : null}
+
+          {missed.length > 0 ? (
+            <Glass style={styles.card}>
+              <Text style={styles.cardTitle}>What to review</Text>
+              {missed.slice(0, 8).map((item) => {
+                const lesson = LESSON_INDEX.find((entry) => entry.quizSetId === item.setId);
+                return (
+                  <View key={item.id} style={styles.missed}>
+                    <Text style={styles.missedPrompt}>{item.prompt}</Text>
+                    <Text style={styles.missedAnswer}>
+                      {`Correct answer: ${item.options[item.correctIndex ?? 0]}`}
+                    </Text>
+                    <Text style={styles.missedBody}>{item.explanation}</Text>
+                    {item.explanationAr ? (
+                      <Text style={styles.missedBodyAr}>{item.explanationAr}</Text>
+                    ) : null}
+                    {lesson ? (
+                      <Pressable
+                        onPress={() =>
+                          navigation?.navigate('LessonDetail', { lessonId: lesson.id })
+                        }
+                        accessibilityRole="button"
+                      >
+                        <Text style={styles.link}>{`Open the lesson: ${lesson.title}`}</Text>
+                      </Pressable>
+                    ) : null}
+                  </View>
+                );
+              })}
+            </Glass>
+          ) : null}
+
+          <View style={styles.actions}>
+            <Pressable style={sharedStyles.primaryButton} onPress={start} accessibilityRole="button">
+              <Text style={sharedStyles.primaryButtonText}>Retake</Text>
+            </Pressable>
+            <Pressable style={styles.ghost} onPress={reset} accessibilityRole="button">
+              <Text style={styles.ghostText}>Change mode</Text>
+            </Pressable>
+          </View>
+        </ScrollView>
+      </ScreenShell>
+    );
+  }
+
+  // ----------------------------------------------------------------- runner
+  if (config && question) {
+    return (
+      <ScreenShell title={MODE_TITLES[mode]} showBack onBack={() => navigation?.goBack()}>
+        <ScrollView contentContainerStyle={styles.scroll} showsVerticalScrollIndicator={false}>
+          <View style={styles.progressRow}>
+            <Text style={styles.progressText}>{`Question ${position + 1} of ${questions.length}`}</Text>
+            {timeLeft !== null ? (
+              <Text style={styles.clock}>{formatClock(timeLeft)}</Text>
+            ) : null}
+          </View>
+          <View style={styles.barTrack}>
+            <View style={[styles.barFill, { width: `${((position + 1) / questions.length) * 100}%` }]} />
+          </View>
+
+          <Glass style={styles.card}>
+            {question.draft ? <Pill label="DRAFT — needs clinician review" on /> : null}
+            <Text style={styles.prompt}>{question.prompt}</Text>
+            {question.promptAr ? <Text style={styles.promptAr}>{question.promptAr}</Text> : null}
+            <Text style={styles.setLabel}>{question.setTitle}</Text>
+
+            {question.type === 'ordering' || question.type === 'matching' ? (
+              <Text style={styles.cardSub}>
+                This question type is not supported by this runner yet.
+              </Text>
+            ) : (
+              question.options.map((option, optionIndex) => {
+                const picked =
+                  question.type === 'multi'
+                    ? Array.isArray(currentAnswer) && (currentAnswer as number[]).includes(optionIndex)
+                    : currentAnswer === optionIndex;
+                const isCorrect = revealed
+                  ? question.type === 'multi'
+                    ? correctIndexes.includes(optionIndex)
+                    : question.correctIndex === optionIndex
+                  : false;
+                const isWrongPick = revealed && picked && !isCorrect;
+                return (
+                  <Pressable
+                    key={`${question.id}-${optionIndex}`}
+                    onPress={() => choose(optionIndex)}
+                    accessibilityRole="button"
+                    style={[
+                      styles.option,
+                      picked && styles.optionPicked,
+                      isCorrect && styles.optionCorrect,
+                      isWrongPick && styles.optionWrong,
+                    ]}
+                  >
+                    <Text style={styles.optionLetter}>
+                      {String.fromCharCode(65 + optionIndex)}
+                    </Text>
+                    <Text style={styles.optionText}>{option}</Text>
+                  </Pressable>
+                );
+              })
+            )}
+
+            {revealed ? (
+              <View style={styles.explainBox}>
+                <Text style={styles.explainTitle}>
+                  {question.type === 'multi'
+                    ? 'Check the correct answers'
+                    : question.correctIndex === currentAnswer
+                      ? 'Correct'
+                      : 'Not quite'}
+                </Text>
+                <Text style={styles.explainBody}>{question.explanation}</Text>
+                {question.explanationAr ? (
+                  <Text style={styles.explainBodyAr}>{question.explanationAr}</Text>
+                ) : null}
+              </View>
+            ) : null}
+          </Glass>
+
+          <View style={styles.actions}>
+            {mode === 'learning' && !revealed ? (
+              <Pressable
+                style={[sharedStyles.primaryButton, currentAnswer === null && styles.disabled]}
+                onPress={() => setRevealed(true)}
+                accessibilityRole="button"
+              >
+                <Text style={sharedStyles.primaryButtonText}>Check answer</Text>
+              </Pressable>
+            ) : (
+              <Pressable style={sharedStyles.primaryButton} onPress={next} accessibilityRole="button">
+                <Text style={sharedStyles.primaryButtonText}>
+                  {position + 1 >= questions.length ? 'Finish exam' : 'Next question'}
+                </Text>
+              </Pressable>
+            )}
+            <Pressable
+              style={styles.ghost}
+              onPress={() => finish(questions, answers)}
+              accessibilityRole="button"
+            >
+              <Text style={styles.ghostText}>Finish now</Text>
+            </Pressable>
+          </View>
+        </ScrollView>
+      </ScreenShell>
+    );
+  }
+
+  // ---------------------------------------------------------------- picker
+  return (
+    <ScreenShell title="Exam centre" showBack onBack={() => navigation?.goBack()}>
+      <ScrollView contentContainerStyle={styles.scroll} showsVerticalScrollIndicator={false}>
+        <Glass glow style={styles.card}>
+          <Text style={styles.cardTitle}>Choose a mode</Text>
+          <Text style={styles.cardSub}>
+            Questions are chosen from your weakest competencies first. Every run is recorded as a
+            real attempt and feeds your competency profile.
+          </Text>
+        </Glass>
+
+        {MODES.map((item) => (
+          <Pressable
+            key={item.id}
+            onPress={() => {
+              setMode(item.id);
+              setBank(null);
+            }}
+            accessibilityRole="button"
+            style={[styles.modeRow, mode === item.id && styles.modeRowOn]}
+          >
+            <Ionicons name={item.icon} size={22} color={mode === item.id ? COLORS.cyan : UI.muted} />
+            <View style={{ flex: 1 }}>
+              <Text style={styles.modeTitle}>{item.title}</Text>
+              <Text style={styles.modeSub}>{item.sub}</Text>
+            </View>
+            {mode === item.id ? <Ionicons name="checkmark-circle" size={20} color={COLORS.cyan} /> : null}
+          </Pressable>
+        ))}
+
+        {mode === 'specialty' ? (
+          <Glass style={styles.card}>
+            <Text style={styles.cardTitle}>Level</Text>
+            <View style={styles.chips}>
+              {Array.from({ length: 18 }, (_, i) => i + 1).map((value) => (
+                <Pressable
+                  key={value}
+                  onPress={() => {
+                    setLevel(value);
+                    setBank(null);
+                  }}
+                  accessibilityRole="button"
+                  style={[styles.chip, level === value && styles.chipOn]}
+                >
+                  <Text style={[styles.chipText, level === value && styles.chipTextOn]}>
+                    {`L${value}`}
+                  </Text>
+                </Pressable>
+              ))}
+            </View>
+          </Glass>
+        ) : null}
+
+        <Glass style={styles.card}>
+          <Text style={styles.cardTitle}>Competency filter</Text>
+          <Text style={styles.cardSub}>Optional: limit the run to the competencies you choose.</Text>
+          <View style={styles.chips}>
+            {profile.map((entry) => {
+              const on = competencyIds.includes(entry.id);
+              return (
+                <Pressable
+                  key={entry.id}
+                  onPress={() => {
+                    setBank(null);
+                    setCompetencyIds((prev) =>
+                      prev.includes(entry.id)
+                        ? prev.filter((id) => id !== entry.id)
+                        : [...prev, entry.id],
+                    );
+                  }}
+                  accessibilityRole="button"
+                  style={[styles.chip, on && styles.chipOn]}
+                >
+                  <Text style={[styles.chipText, on && styles.chipTextOn]}>
+                    {`${entry.title} · ${entry.mastery}%`}
+                  </Text>
+                </Pressable>
+              );
+            })}
+          </View>
+        </Glass>
+
+        {error ? <Text style={styles.error}>{error}</Text> : null}
+
+        <Pressable
+          style={[sharedStyles.primaryButton, loading && styles.disabled]}
+          onPress={start}
+          disabled={loading}
+          accessibilityRole="button"
+        >
+          <Text style={sharedStyles.primaryButtonText}>
+            {loading ? 'Loading questions…' : `Start ${MODE_TITLES[mode].toLowerCase()}`}
+          </Text>
+        </Pressable>
+        <Text style={styles.footnote}>
+          {`Today is ${dayString(new Date())}. Pass mark 70%. DRAFT questions stay marked until a clinician reviews them.`}
+        </Text>
+      </ScrollView>
+    </ScreenShell>
+  );
+}
+
+const styles = StyleSheet.create({
+  scroll: { padding: SPACING.md, paddingBottom: 120, gap: 12 },
+  card: { padding: 14, gap: 8 },
+  cardTitle: { color: UI.text, fontSize: FONT_SIZE.md, fontWeight: '800' },
+  cardSub: { color: UI.muted, fontSize: 12.5, lineHeight: 18 },
+  score: { color: COLORS.cyan, fontSize: 44, fontWeight: '900' },
+  row: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 10 },
+  rowLabel: { color: UI.text, fontSize: 13.5, flex: 1 },
+  rowValue: { color: UI.muted, fontSize: 12.5 },
+  missed: { gap: 4, paddingVertical: 8, borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.06)' },
+  missedPrompt: { color: UI.text, fontSize: 13.5, fontWeight: '700' },
+  missedAnswer: { color: COLORS.cyan, fontSize: 12.5 },
+  missedBody: { color: UI.muted, fontSize: 12.5, lineHeight: 18 },
+  missedBodyAr: { color: UI.muted, fontSize: 12.5, lineHeight: 20, textAlign: 'right' },
+  link: { color: COLORS.cyan, fontSize: 12.5, marginTop: 4 },
+  actions: { gap: 10 },
+  ghost: {
+    paddingVertical: 12,
+    borderRadius: RADIUS.md,
+    borderWidth: 1,
+    borderColor: 'rgba(255,255,255,0.14)',
+    alignItems: 'center',
+  },
+  ghostText: { color: UI.muted, fontSize: 13.5, fontWeight: '700' },
+  disabled: { opacity: 0.45 },
+  progressRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  progressText: { color: UI.muted, fontSize: 12.5, fontWeight: '700' },
+  clock: { color: COLORS.cyan, fontSize: 13.5, fontWeight: '800' },
+  barTrack: { height: 6, borderRadius: 99, backgroundColor: 'rgba(255,255,255,0.10)' },
+  barFill: { height: '100%', borderRadius: 99, backgroundColor: COLORS.cyan },
+  prompt: { color: UI.text, fontSize: 15.5, fontWeight: '800', lineHeight: 22 },
+  promptAr: { color: UI.muted, fontSize: 13.5, lineHeight: 22, textAlign: 'right' },
+  setLabel: { color: UI.muted, fontSize: 11.5 },
+  option: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    padding: 12,
+    borderRadius: RADIUS.md,
+    borderWidth: 1,
+    borderColor: 'rgba(255,255,255,0.10)',
+    backgroundColor: 'rgba(255,255,255,0.03)',
+  },
+  optionPicked: { borderColor: COLORS.cyan, backgroundColor: 'rgba(25,227,245,0.10)' },
+  optionCorrect: { borderColor: '#3BE08F', backgroundColor: 'rgba(59,224,143,0.12)' },
+  optionWrong: { borderColor: '#FF6B6B', backgroundColor: 'rgba(255,107,107,0.12)' },
+  optionLetter: { color: COLORS.cyan, fontSize: 13, fontWeight: '900', width: 18 },
+  optionText: { color: UI.text, fontSize: 13.5, flex: 1, lineHeight: 19 },
+  explainBox: { gap: 6, paddingTop: 8, borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.08)' },
+  explainTitle: { color: COLORS.cyan, fontSize: 12.5, fontWeight: '800' },
+  explainBody: { color: UI.text, fontSize: 13, lineHeight: 19 },
+  explainBodyAr: { color: UI.muted, fontSize: 12.5, lineHeight: 20, textAlign: 'right' },
+  modeRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+    padding: 14,
+    borderRadius: RADIUS.md,
+    borderWidth: 1,
+    borderColor: 'rgba(255,255,255,0.08)',
+    backgroundColor: 'rgba(255,255,255,0.03)',
+  },
+  modeRowOn: { borderColor: COLORS.cyan, backgroundColor: 'rgba(25,227,245,0.08)' },
+  modeTitle: { color: UI.text, fontSize: 14, fontWeight: '800' },
+  modeSub: { color: UI.muted, fontSize: 12 },
+  chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 6 },
+  chip: {
+    paddingHorizontal: 10,
+    paddingVertical: 6,
+    borderRadius: 99,
+    borderWidth: 1,
+    borderColor: 'rgba(255,255,255,0.12)',
+  },
+  chipOn: { borderColor: COLORS.cyan, backgroundColor: 'rgba(25,227,245,0.12)' },
+  chipText: { color: UI.muted, fontSize: 11.5, fontWeight: '700' },
+  chipTextOn: { color: COLORS.cyan },
+  error: { color: '#FF8A8A', fontSize: 12.5 },
+  footnote: { color: UI.muted, fontSize: 11.5, lineHeight: 16, textAlign: 'center' },
+});

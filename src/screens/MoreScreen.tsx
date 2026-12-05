@@ -50,6 +50,8 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
     { id: 'study-plan', title: 'Study Plan', sub: 'This week’s tasks, goals and schedule', onPress: () => navigation?.navigate('StudyPlan') },
     { id: 'clinical-cases', title: 'Clinical Cases', sub: 'Real patients, real decisions', onPress: () => navigation?.navigate('ClinicalCases') },
     { id: 'simulation-lab', title: 'Simulation Lab', sub: 'Hands-on practice scenarios', onPress: () => navigation?.navigate('SimulationLab') },
+    { id: 'exam', title: 'Exam centre', sub: 'Learning, practice, timed, specialty and comprehensive runs', onPress: () => navigation?.navigate('Exam') },
+    { id: 'competency', title: 'Competency profile', sub: 'Evidence-based mastery for the eight core competencies', onPress: () => navigation?.navigate('Competency') },
     { id: 'review', title: 'Smart Review', sub: 'Missed questions, rescheduled until they stick', onPress: () => navigation?.navigate('Review') },
     { id: 'challenges', title: 'Challenges', sub: 'Daily challenge, streaks and badges', onPress: () => navigation?.navigate('Challenges') },
     { id: 'dka', title: 'DKA Care Plan', sub: 'Full nursing care plan with hourly monitoring', onPress: () => navigation?.navigate('DKACarePlan') },
