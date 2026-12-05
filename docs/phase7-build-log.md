@@ -200,7 +200,7 @@ throwaway account, opened Virtual hospital → Open the V2 ward, took the handov
 pass, and saw "Missed so far: Bed 1 breathing deeper, harder to rouse · Bed 2 — the pad is soaked
 again" with both beds critical on the board; ended the shift and read Overall 33% across all eight
 categories, per-bed states with risks, and "Ward evidence written for 5 competencies at 33%".
-Screenshots: cloud-browser-20261205-101704.png (event queue with missed care), cloud-browser-20261205-101710.png (end-of-shift report). The test account was deleted and auth.users verified 0 in
+Screenshots: cloud-browser-20261205-101704.png (event queue with missed care), cloud-browser-20261205-101713.png (end-of-shift report). The test account was deleted and auth.users verified 0 in
 the same run.
 
 Tests: 776 passing / 78 suites. tsc clean.
