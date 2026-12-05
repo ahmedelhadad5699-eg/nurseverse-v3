@@ -4849,7 +4849,141 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "افطم تدريجياً ووثق التغييرات"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 58-year-old man was admitted three days ago with a chest infection. He is now eating, walking to the bathroom and feels back to normal. He is still on oxygen at 4 litres by nasal cannula, which was started in the emergency department, and his saturation reads 99 per cent. He asks the nurse whether he still needs it, because it dries his nose.",
+      patientAr: "راجل 58 سنة متدخل من تلات أيام بعدوى صدر. دلوقتي بياكل وبيمشي للحمام وحاسس إنه رجع طبيعي. لسه على أكسجين 4 لتر بقنية أنف، اللي اتبدأ في الطوارئ، وتشبعه بيقرا 99 في المية. بيسأل الممرضة لسه محتاجه ولا لأ، لأنه بينشّف مناخيره.",
+      vitals: [
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "84/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "99% on 4 L/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "128/78 mmHg"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.0 C"
+        },
+        {
+          label: "PaO2",
+          labelAr: "أكسجين الدم الشرياني",
+          value: "14 kPa"
+        },
+        {
+          label: "PaCO2",
+          labelAr: "ثاني أكسيد الأكسجين",
+          value: "5.0 kPa"
+        },
+        {
+          label: "Arterial pH",
+          labelAr: "حموضة الدم",
+          value: "7.40"
+        }
+      ],
+      reasoningEn: "Oxygen is a drug with a dose, a target and a side effect, and this man is above his target on a flow that was set in an emergency and never reviewed. A saturation of 99 per cent on 4 litres in a patient who is eating and walking means the oxygen is no longer doing anything except drying his nose, and it also keeps him tied to a wall point he does not need. The device matters as much as the flow: a nasal cannula delivers a rough and variable percentage that depends on how he breathes, and above about 6 litres it adds little oxygen while adding a lot of drying. Weaning is done in steps with a target in mind, not by pulling it off and hoping, and the prescription is what says what the target is.",
+      reasoningAr: "الأكسجين دوا له جرعة وهدف وعرض جانبي، والراجل ده فوق هدفه على معدل اتحدد في الطوارئ وعمره مااتراجع. تشبع 99 في المية على 4 لتر في مريض بياكل ويمشي معناه إن الأكسجين مش بيعمل حاجة غير إنه بينشّف مناخيره، وكمان مخليه مربوط بنقطة حيطة مش محتاجها. الجهاز مهم قد المعدل: القنية الأنفية بتدي نسبة تقريبية ومتغيرة حسب تنفسه، وفوق حوالي 6 لتر مش بتضيف أكسجين كتير لكن بتضيف تنشيف كتير. الفطام بيتعمل بخطوات وهدف في الدماغ، مش بشيله وندعي، والروشتة هي اللي بتقول الهدف ايه.",
+      steps: [
+        {
+          en: "Check the oxygen prescription and the target range recorded for him, and compare the saturation with that target rather than with 100 per cent.",
+          ar: "راجع روشتة الأكسجين والمدى المستهدف المسجل له، وقارن التشبع بالهدف ده مش بـ 100 في المية."
+        },
+        {
+          en: "Record the observations, the flow, the device and the saturation, then reduce the flow in the steps the protocol sets and reassess after each step at the interval it names.",
+          ar: "سجّل العلامات والمعدل والجهاز والتشبع، وبعدها قلل المعدل بالخطوات اللي البروتوكول بيحددها وأعد التقييم بعد كل خطوة في الفاصل اللي بيسميه."
+        },
+        {
+          en: "Report the reading and the weaning plan to the doctor and ask for the prescription to be updated, because the flow on the chart is what the next shift will follow.",
+          ar: "بلّغ الطبيب بالقراية وخطة الفطام واطلب تحديث الروشتة، لأن المعدل اللي في الأوراق هو اللي الوردية الجاية هتمشي عليه."
+        },
+        {
+          en: "If he needs oxygen to keep his target, use the device that fits the flow the protocol names, and add humidification where the protocol asks for it on a high flow.",
+          ar: "لو محتاج أكسجين يحافظ على هدفه، استخدم الجهاز اللي يناسب المعدل اللي البروتوكول بيسميه، وضيف ترطيب حيث البروتوكول بيطلبه على معدل عالي."
+        },
+        {
+          en: "Teach him and the family the fire rules: no smoking, no flame or cooker nearby, and the cylinder or the concentrator kept away from heat.",
+          ar: "علّمه وأهله قواعد الحريق: ممنوع التدخين، وممنوع لهب أو بوتاجاز قريب، والأسطوانة أو الجهاز بعيد عن الحرارة."
+        },
+        {
+          en: "Check his nose and the skin behind the ears, and give the nasal care the protocol names, because dryness and soreness are the reasons people take the cannula off themselves.",
+          ar: "افحص مناخيره والجلد ورا ودانه، وادي العناية بالأنف اللي البروكولول بيسميها، لأن التنشيف والقرح هي أسباب إن الناس تشيل القنية بنفسها."
+        },
+        {
+          en: "Write the device, the flow, the target and the review time in the notes, so the next person knows what was prescribed and what was weaned.",
+          ar: "اكتب الجهاز والمعدل والهدف ووقت المراجعة في الأوراق، عشان اللي بعدك يعرف المكتوب ايه واللي اتفطم ايه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Leaving 4 litres running because it was started in the emergency department.",
+          ar: "تسيب 4 لتر شغالين لأنهم اتبدأوا في الطوارئ."
+        },
+        {
+          en: "Taking the cannula off completely and not reassessing the saturation afterwards.",
+          ar: "تشيل القنية خالص وما تعيدش تقييم التشبع بعدها."
+        },
+        {
+          en: "Chasing a saturation of 100 per cent as if it were the goal.",
+          ar: "تجري ورا تشبع 100 في المية كأنه الهدف."
+        },
+        {
+          en: "Turning a nasal cannula up to 10 litres to chase a number.",
+          ar: "تزوّد القنية الأنفية لـ 10 لتر عشان تجري ورا رقم."
+        },
+        {
+          en: "Not checking the prescription, so nobody knows what the target ever was.",
+          ar: "ما تراجعش الروشتة، فمحدش يعرف الهدف كان ايه أصلًا."
+        }
+      ],
+      escalate: [
+        {
+          en: "A saturation below the prescribed target on the prescribed oxygen, or a rising respiratory rate, needs medical review the same hour.",
+          ar: "تشبع أقل من الهدف المكتوب على الأكسجين المكتوب، أو معدل تنفس بيزيد، محتاج مراجعة طبية نفس الساعة."
+        },
+        {
+          en: "Drowsiness or confusion in a patient on oxygen, especially one with known lung disease, suggests carbon dioxide retention and needs a blood gas urgently.",
+          ar: "نعاس أو تشوش في مريض على أكسجين، خصوصًا لو عنده مرض رئوي معروف، بيوحي باحتباس ثاني أكسيد الكربون ومحتاج غازات دم عاجلة."
+        },
+        {
+          en: "Anyone smoking near the oxygen, or a smell of burning, is an immediate fire risk: stop it and report it.",
+          ar: "أي حد بيدخن جنب الأكسجين، أو ريحة شياط، خطر حريق فوري: وقفه وبلّغ."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is 99 per cent not better than 94 per cent?",
+          qAr: "ليه 99 في المية مش أحسن من 94؟",
+          a: "Because above the target the extra oxygen adds nothing to the tissues and does add harm over time, and it keeps him attached to equipment he does not need. The target range exists because more is not better.",
+          aAr: "لأن فوق الهدف الأكسجين الزيادة مش بيضيف حاجة للأنسجة وبيضيف ضرر مع الوقت، وبيخليه مربوط بأجهزة مش محتاجها. المدى المستهدف موجود لأن الأكتر مش أحسن."
+        },
+        {
+          q: "Why does the device matter if the flow is the same?",
+          qAr: "ليه الجهاز مهم لو المعدل نفسه؟",
+          a: "Because the same flow gives a different percentage in a nasal cannula, a simple mask and a fixed-performance mask, and how he breathes changes it further. Choosing the device is choosing the dose, so it belongs in the prescription with the flow.",
+          aAr: "لأن نفس المعدل بيدي نسبة مختلفة في القنية الأنفية والماسك البسيط والماسك ثابت الأداء، وطريقة تنفسه بتغيرها كمان. اختيار الجهاز هو اختيار الجرعة، فعشان كده بيتكتب في الروشتة مع المعدل."
+        },
+        {
+          q: "What does weaning actually involve?",
+          qAr: "الفطام معناه ايه عمليًا؟",
+          a: "Reducing the flow in set steps and reassessing after each one, with the target in front of you, so the lowest flow that holds the target is the one he leaves with. Pulling it off and hoping is not weaning, because nobody knows what happened next.",
+          aAr: "تقليل المعدل بخطوات محددة وإعادة تقييم بعد كل خطوة، والهدف قدامك، فأقل معدل بيحافظ على الهدف هو اللي هيمشي بيه. شيله ودعاء مش فطام، لأن محدش عارف حصل ايه بعدها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-022",
@@ -4949,7 +5083,150 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "تأهيل مبكر ووقاية ثانوية"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 68-year-old man is brought in by his wife. Forty-five minutes ago at breakfast his right hand stopped working and he could not get his words out. He is awake, his right arm is floppy and his speech is slurred. He takes tablets for blood pressure and has an irregular pulse. The stroke team has been called and he is going for a scan.",
+      patientAr: "راجل 68 سنة جابته مراته. من خمسة وأربعين دقيقة على الفطار إيده اليمين بطلت تشتغل ومش قادر يطلع كلامه. صاحي، وإيده اليمين مرتخية وكلامه متلخبط. بياخد حبوب ضغط ونبضه غير منتظم. فريق الجلطة اتكلم وهو رايح للأشعة.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "176/94 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min, irregular"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "Glucose",
+          labelAr: "السكر",
+          value: "7.8 mmol/L"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Right arm power",
+          labelAr: "قوة الإيد اليمين",
+          value: "1/5"
+        },
+        {
+          label: "Speech",
+          labelAr: "الكلام",
+          value: "slurred, word-finding difficulty"
+        },
+        {
+          label: "Onset",
+          labelAr: "وقت البداية",
+          value: "45 minutes ago, witnessed"
+        }
+      ],
+      reasoningEn: "This is a stroke until the scan says otherwise, and the single most important fact in the whole assessment is the time he was last known to be well, because that clock decides whether he can be given a clot-busting drug. His blood pressure is high, and that is expected in a stroke: it is usually left alone unless it is above the threshold the protocol sets or he is being treated with a clot-buster, because dropping it fast can take perfusion away from the brain that is already starved. His glucose is checked because low sugar can imitate a stroke and is treatable in a minute. Nothing goes in his mouth until his swallow is screened, and no aspirin goes in until the scan has excluded bleeding.",
+      reasoningAr: "ده جلطة لحد ما الأشعة تقول غير كده، وأهم معلومة واحدة في التقييم كله هي آخر وقت معروف إنه كان كويس، لأن الساعة دي هي اللي بتقرر لو ياخد دوا مذيب للجلطة. ضغطه عالي، وده متوقع في الجلطة: عادة بيتساب إلا لو فوق الحد اللي البروتوكول بيحدده أو هو بياخد مذيب الجلطة، لأن تنزيله بسرعة ممكن يشيل التروية عن مخ متعطش أصلًا. سكره بيتحلل لأن نقص السكر بيقلد الجلطة وبيتعالج في دقيقة. مفيش حاجة تدخل بقّه لحد ما بلعه يتفحص، ومفيش أسبرين يدخل لحد ما الأشعة تنفي النزيف.",
+      steps: [
+        {
+          en: "Establish and record the exact time he was last seen well, from the wife, and write it in the notes as a time and not as \"about an hour ago\".",
+          ar: "حدد وسجّل الوقت بالظبط اللي اتشاف فيه كويس آخر مرة، من مراته، واكتبه في الأوراق كوقت مش \"حوالي ساعة\"."
+        },
+        {
+          en: "Do the stroke screen and the observations, check the glucose, and report every number to the stroke team with the onset time.",
+          ar: "اعمل فحص الجلطة والعلامات، وحلّل السكر، وبلّغ فريق الجلطة بكل رقم مع وقت البداية."
+        },
+        {
+          en: "Keep him nil by mouth until the swallow screen is done, because a stroke can take the swallow with it and the first thing he eats may go into his lung.",
+          ar: "خليه صايم بالفم لحد ما فحص البلع يتعمل، لأن الجلطة ممكن تاخد البلع معاها وأول حاجة ياكلها ممكن تنزل رئته."
+        },
+        {
+          en: "Position him safely, sitting up or lying with the head up as the protocol says, protect the weak side, and keep the oxygen only if his saturation is below the target.",
+          ar: "وضعه بأمان، قاعد أو نايم وراسه مرفوع زي ما البروتوكول بيقول، واحمي الناحية الضعيفة، وخلي الأكسجين بس لو تشبعه تحت الهدف."
+        },
+        {
+          en: "Do not give aspirin, heparin or anything else until the scan has excluded a bleed, and do not lower the blood pressure without a medical instruction.",
+          ar: "ما تدّيش أسبرين ولا هيبارين ولا أي حاجة لحد ما الأشعة تنفي نزيف، وما تنزّلش الضغط بدون أمر طبي."
+        },
+        {
+          en: "Prepare him for the scan and for the treatment decision: the cannula, the weight, the allergy history, and the questions the team will ask.",
+          ar: "حضّره للأشعة وقرار العلاج: الكانيولا، والوزن، وتاريخ الحساسية، والأسئلة اللي الفريق هيسألها."
+        },
+        {
+          en: "Report any change as it happens: a dropping level of consciousness, a new weakness on the other side, a worsening headache or vomiting, because those change the plan immediately.",
+          ar: "بلّغ عن أي تغير أول ما يحصل: مستوى وعي بينزل، أو ضعف جديد في الناحية التانية، أو صداع بيزيد، أو ترجيع، لأن دول بيغيروا الخطة فورًا."
+        },
+        {
+          en: "Start the conversation with the wife about what has happened and what the next hours look like, and record who is with him and how to reach them.",
+          ar: "ابدأ الكلام مع مراته عن اللي حصل وشكل الساعات الجاية، وسجّل مين معاه وإزاي يتوصل له."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Writing the onset as unknown because nobody asked the wife.",
+          ar: "تكتب وقت البداية مجهول لأن محدش سأل مراته."
+        },
+        {
+          en: "Giving aspirin on the way to the scan in case it is a clot.",
+          ar: "تدي أسبرين في الطريق للأشعة على احتمالية إنها جلطة."
+        },
+        {
+          en: "Giving him a sip of water because his mouth is dry.",
+          ar: "تدي شربة مية لأن بقّه ناشف."
+        },
+        {
+          en: "Lowering a blood pressure of 176/94 quickly because the number looks high.",
+          ar: "تنزّل ضغط 176/94 بسرعة لأن الرقم شكله عالي."
+        },
+        {
+          en: "Skipping the glucose check because the picture is obviously a stroke.",
+          ar: "تفوّت تحليل السكر لأن الصورة واضحة إنها جلطة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A falling level of consciousness, a new weakness, a fixed dilated pupil, vomiting or a worsening headache needs immediate medical review for bleeding or swelling.",
+          ar: "مستوى وعي بينزل، أو ضعف جديد، أو حدقة ثابتة متسعة، أو ترجيع، أو صداع بيزيد، محتاج مراجعة طبية فورية لنزيف أو تورم."
+        },
+        {
+          en: "A saturation below the target, or a rising respiratory rate with a poor swallow, needs assessment before anything is given by mouth.",
+          ar: "تشبع تحت الهدف، أو معدل تنفس بيزيد مع بلع ضعيف، محتاج تقييم قبل أي حاجة بالفم."
+        },
+        {
+          en: "Any new chest pain or breathlessness in a patient with an irregular pulse needs urgent assessment for a clot in the lung or the heart.",
+          ar: "أي ألم صدر أو نهجان جديد في مريض بنبض غير منتظم محتاج تقييم عاجل لجلطة في الرئة أو القلب."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is the onset time so important?",
+          qAr: "ليه وقت البداية مهم للدرجة دي؟",
+          a: "Because the clot-busting treatment is only offered within a set window from the time he was last known to be well, and the clock does not stop for the scan, the trolley or the handover. A time that is guessed wrong can either deny him treatment or give it dangerously late.",
+          aAr: "لأن علاج إذابة الجلطة بيتعرض بس في نافذة محددة من آخر وقت معروف إنه كان كويس، والساعة مش بتقف للأشعة ولا للترولي ولا للتسليم. وقت متخمن غلط ممكن يمنعه من العلاج أو يديه متأخر بشكل خطر."
+        },
+        {
+          q: "Why not bring his blood pressure down now?",
+          qAr: "ليه ما ننزّلش ضغطه دلوقتي؟",
+          a: "Because the brain around the blocked vessel is living on the pressure that is still getting through, and dropping it fast can turn a starving area into a dead one. The team lowers it only above the threshold the protocol sets, or when a clot-buster is being given.",
+          aAr: "لأن المخ حوالين الوعاء المسدود عايش على الضغط اللي لسه بيوصل، وتنزيله بسرعة ممكن يحول منطقة جعانة لمنطقة ميتة. الفريق بينزّله بس فوق الحد اللي البروتوكول بيحدده، أو لما يكون بياخد مذيب جلطة."
+        },
+        {
+          q: "Why nothing by mouth?",
+          qAr: "ليه مفيش حاجة بالفم؟",
+          a: "Because the swallow can be affected without him noticing, and food or fluid going the wrong way causes aspiration pneumonia on top of the stroke. The swallow screen is quick and it is done before the first sip, not after.",
+          aAr: "لأن البلع ممكن يتأثر من غير ما يلاحظ، والأكل أو السائل الغلط بيعمل التهاب رئوي بالشفط فوق الجلطة. فحص البلع سريع وبيتعمل قبل أول شربة مش بعدها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-023",
@@ -5049,7 +5326,150 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "امنع النوبات والتشنج والاستنشاق والخثار"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 55-year-old woman is brought in with the worst headache of her life, which started suddenly an hour ago while she was cooking. She has vomited twice and is drowsy. She takes warfarin for an irregular heartbeat. Her daughter says she has been more confused in the last half hour.",
+      patientAr: "ست 55 سنة جابوها بأشد صداع في حياتها، بدأ فجأة من ساعة وهي بتطبخ. رجّعت مرتين ونعسانة. بتاخد وارفارين لخبط في ضربات القلب. بنتها بتقول اتلخبطت أكتر في النص ساعة اللي فاتت.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "210/110 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "76/min, irregular"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "95% on air"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "GCS",
+          labelAr: "مقياس الوعي",
+          value: "13 (E3 V4 M6)"
+        },
+        {
+          label: "INR",
+          labelAr: "زمن البروثرومبين",
+          value: "3.8"
+        },
+        {
+          label: "Glucose",
+          labelAr: "السكر",
+          value: "8.2 mmol/L"
+        },
+        {
+          label: "Pupils",
+          labelAr: "الحدقات",
+          value: "equal, reacting"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.9 C"
+        }
+      ],
+      reasoningEn: "A sudden worst-ever headache with vomiting and a dropping level of consciousness is a bleed until the scan says otherwise, and her warfarin with an INR of 3.8 is the reason it happened and the reason it will keep growing. Reversing the anticoagulant is as urgent as the scan, and the reversal agents and the targets are set by the protocol and by the team, not chosen by the nurse. Her blood pressure is very high and it is treated in a bleed, but carefully and to a target the protocol names, because a fast drop can take perfusion from a brain that is already under pressure. Aspirin, heparin and anything that thins the blood are now wrong, and the observations that matter are the conscious level, the pupils and the breathing.",
+      reasoningAr: "صداع مفاجئ أشد ما في الحياة مع ترجيع ومستوى وعي بينزل = نزيف لحد ما الأشعة تقول غير كده، والوارفارين بـ INR 3.8 هو سبب اللي حصل وسبب إنه هيكبر. عكس مضاد التجلط مستعجل زي الأشعة، والأدوية العكسية والأهداف بيحددها البروتوكول والفريق، مش الممرضة. ضغطها عالي جدًا وبيتعالج في النزيف، لكن بحرص ولهدف البروتوكول بيسميه، لأن النزول السريع ممكن يشيل التروية عن مخ تحت ضغط أصلًا. الأسبرين والهيبارين وأي حاجة بتميّع الدم بقت غلط، والعلامات اللي تهم هي مستوى الوعي والحدقات والتنفس.",
+      steps: [
+        {
+          en: "Call for urgent medical review and the stroke or neurosurgical team the protocol names, and give the numbers with the time of onset.",
+          ar: "اطلب مراجعة طبية عاجلة وفريق الجلطة أو الجراحة العصبية اللي البروتوكول بيسميهم، وادي الأرقام مع وقت البداية."
+        },
+        {
+          en: "Do the full set of observations every time the protocol sets, with the conscious level and the pupils, and write each one with its time so the trend is visible.",
+          ar: "اعمل كل العلامات في كل وقت البروتوكول بيحدده، مع مستوى الوعي والحدقات، واكتب كل واحدة بوقتها عشان الاتجاه يبان."
+        },
+        {
+          en: "Report the INR and the warfarin immediately, and have the reversal treatment ready as the protocol instructs, because the reversal is what stops the bleeding getting bigger.",
+          ar: "بلّغ بالـ INR والوارفارين فورًا، وخلّي علاج العكس جاهز زي ما البروتوكول بيأمر، لأن العكس هو اللي بيوقف كبر النزيف."
+        },
+        {
+          en: "Give the blood pressure treatment only as prescribed, with the target written, and record the reading before and after each dose.",
+          ar: "ادي علاج الضغط بس زي ما هو مكتوب، والهدف مكتوب، وسجّل القراية قبل وبعد كل جرعة."
+        },
+        {
+          en: "Nurse her with the head up as the protocol says, keep the room calm and the lighting low, and avoid anything that raises the pressure inside the head: straining, coughing, bending, or a tight collar.",
+          ar: "اعتني بيها وراسها مرفوع زي ما البروتوكول بيقول، وخلي الأوضة هادية والنور واطي، وابعد عن أي حاجة بترفع الضغط جوه الراس: الزق، والكحة، والانحناء، والياقة الضيقة."
+        },
+        {
+          en: "Keep her nil by mouth until the swallow is screened, and protect the airway if she vomits by turning her to the side.",
+          ar: "خليها صايمة بالفم لحد ما البلع يتفحص، واحمي مجرى الهوا لو رجّعت بلفّها على جنبها."
+        },
+        {
+          en: "Do not give aspirin, heparin, or any injection into the muscle, and check every chart for the drugs that are now wrong.",
+          ar: "ما تدّيش أسبرين ولا هيبارين ولا أي حقن في العضل، وراجع كل الأوراق على الأدوية اللي بقت غلط."
+        },
+        {
+          en: "Talk to the daughter about what is happening and what the next hours involve, and record the family contact and the discussion.",
+          ar: "اتكلم مع بنتها عن اللي بيحصل وإيه اللي هيحصل في الساعات الجاية، وسجّل رقم الأهل والكلام اللي اتقال."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving aspirin because the family said she had a stroke before.",
+          ar: "تدي أسبرين لأن الأهل قالوا إن عندها جلطة قبل كده."
+        },
+        {
+          en: "Waiting for the next round to report a GCS that has dropped from 15 to 13.",
+          ar: "تستنى الجولة الجاية عشان تبلّغ إن الوعي نزل من 15 لـ 13."
+        },
+        {
+          en: "Dropping the blood pressure to normal in one dose.",
+          ar: "تنزّل الضغط لطبيعي في جرعة واحدة."
+        },
+        {
+          en: "Giving an intramuscular injection for vomiting or agitation.",
+          ar: "تدي حقنة عضل للترجيع أو الهياج."
+        },
+        {
+          en: "Not reporting the INR because the warfarin is \"her usual medicine\".",
+          ar: "ما تبلّغش بالـ INR لأن الوارفارين \"دواها المعتاد\"."
+        }
+      ],
+      escalate: [
+        {
+          en: "A falling conscious level, a newly unequal or fixed pupil, a new weakness, or a slowing pulse with a rising blood pressure means rising pressure inside the head and needs the emergency team immediately.",
+          ar: "مستوى وعي بينزل، أو حدقة بقت غير متساوية أو ثابتة، أو ضعف جديد، أو نبض بيبطأ مع ضغط بيزيد، معناها ضغط جوه الراس بيزيد ومحتاجة فريق الطوارئ فورًا."
+        },
+        {
+          en: "A respiratory rate that falls with drowsiness, or vomiting with a poor gag, means the airway is at risk and needs immediate assessment.",
+          ar: "معدل تنفس بينزل مع نعاس، أو ترجيع مع منعكس بلع ضعيف، معناها مجرى الهوا في خطر ومحتاج تقييم فوري."
+        },
+        {
+          en: "Any further bleeding - from the nose, the gums, in the urine or from a line site - on top of an INR of 3.8 needs urgent review and the reversal plan chased.",
+          ar: "أي نزيف تاني - من الأنف أو اللثة أو في البول أو من مكان خط - فوق INR 3.8 محتاج مراجعة عاجلة ومتابعة خطة العكس."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does her warfarin change everything?",
+          qAr: "ليه الوارفارين بيغير كل حاجة؟",
+          a: "Because it is the reason the bleed started and the reason it will keep expanding, so the treatment that matters most in the first hour is reversing it. That is a prescribed treatment with a protocol behind it, and the INR is the number that decides how much is needed.",
+          aAr: "لأنه سبب بداية النزيف وسبب إنه هيفضل يكبر، فالعلاج الأهم في أول ساعة هو عكسه. ده علاج مكتوب وراه بروتوكول، والـ INR هو الرقم اللي بيقرر محتاج قد ايه."
+        },
+        {
+          q: "Why treat the blood pressure here when we left it alone in an ischaemic stroke?",
+          qAr: "ليه نعالج الضغط هنا وسيبناه في الجلطة الإقفارية؟",
+          a: "Because a bleed gets worse as the pressure pushes more blood out, so a very high pressure is treated to a target the protocol sets. In an ischaemic stroke the same pressure is keeping starved brain alive, so it is left higher unless there is a reason. Same number, opposite decision.",
+          aAr: "لأن النزيف بيوحّش كل ما الضغط يدفع دم أكتر، فالضغط العالي جدًا بيتعالج لهدف البروتوكول بيحدده. في الجلطة الإقفارية نفس الضغط بيخلي مخ جعان عايش، فبيتساب أعلى إلا لو فيه سبب. نفس الرقم، قرار معاكس."
+        },
+        {
+          q: "Why no intramuscular injections?",
+          qAr: "ليه مفيش حقن عضل؟",
+          a: "Because she is anticoagulated and bleeding, and a muscle injection can bleed into the muscle and leave a haematoma that hides a dropping haemoglobin. Anything that can be given another way is given another way.",
+          aAr: "لأنها على مضاد تجلط وبتنزف، والحقنة العضل ممكن تنزف في العضلة وتسيب ورم دموي يخفي نزول الهيموجلوبين. أي حاجة ينفع تتدي بطريقة تانية تتدي بطريقة تانية."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-024",
@@ -5149,7 +5569,150 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "انصح بقيود القيادة وادعم نفسياً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 62-year-old man comes to the clinic because this morning his right hand went weak and his speech came out wrong for about twenty minutes, then went completely back to normal. He nearly did not come, because he feels fine now. He smokes, his blood pressure has never been checked, and his father had a stroke.",
+      patientAr: "راجل 62 سنة جه العيادة لأن الصبح إيده اليمين بقت ضعيفة وكلامه طلع غلط حوالي عشرين دقيقة وبعدها رجع طبيعي خالص. كاد ما يجيش، لأنه حاسس إنه كويس دلوقتي. بيدخن، وضغطه عمره ما اتقاس، وأبوه كان عنده جلطة.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "158/92 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "82/min, irregular"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "16/min"
+        },
+        {
+          label: "Glucose",
+          labelAr: "السكر",
+          value: "6.1 mmol/L"
+        },
+        {
+          label: "Total cholesterol",
+          labelAr: "الكوليسترول الكلي",
+          value: "6.4 mmol/L"
+        },
+        {
+          label: "Right arm power",
+          labelAr: "قوة الإيد اليمين",
+          value: "5/5 now"
+        },
+        {
+          label: "Speech",
+          labelAr: "الكلام",
+          value: "normal now"
+        },
+        {
+          label: "Duration of symptoms",
+          labelAr: "مدة الأعراض",
+          value: "about 20 minutes"
+        }
+      ],
+      reasoningEn: "Symptoms that resolve completely in twenty minutes still count as a warning, not as a scare that passed: a transient ischaemic attack carries its highest risk of a full stroke in the first days, which is why he is assessed today and not next month. The absence of symptoms now means nothing to find on examination, so the work is all in the history: what exactly happened, which side, how long, and whether it has happened before. The pulse being irregular is a clue worth chasing, because an irregular heartbeat is a common source of these clots, and finding it changes treatment. He came close to not coming at all, which is the most useful thing he has told you.",
+      reasoningAr: "أعراض رجعت طبيعي خالص في عشرين دقيقة لسه بتتحسب إنذار، مش خضة عدت: النوبة الإقفارية العابرة أعلى خطرها لجلطة كاملة في الأيام الأولى، وعشان كده بيتقيّم النهارده مش الشهر الجاي. غياب الأعراض دلوقتي معناه مفيش حاجة تتلاقى في الفحص، فالشغل كله في التاريخ: حصل ايه بالظبط، وأنهي ناحية، وقد ايه، وهل حصل قبل كده. النبض غير المنتظم خيط يستاهل المتابعة، لأن ضربات القلب غير المنتظمة مصدر شائع للجلطات دي، ولقيانها بيغير العلاج. كان قريب إنه ما يجيش خالص، وده أنفع حاجة قالها.",
+      steps: [
+        {
+          en: "Take the history properly: exactly what happened, which side, how long it lasted, whether it has happened before, and whether he has any deficit now, and record it in his words.",
+          ar: "خد التاريخ صح: حصل ايه بالظبط، وأنهي ناحية، وطول قد ايه، وهل حصل قبل كده، وهل عنده أي نقص دلوقتي، وسجّله بكلامه."
+        },
+        {
+          en: "Check the pulse, do an ECG, and report an irregular rhythm, because finding atrial fibrillation is what changes the treatment from a tablet to an anticoagulant decision.",
+          ar: "افحص النبض، واعمل رسم قلب، وبلّغ عن أي نظم غير منتظم، لأن لقيان الرجفان الأذيني هو اللي بيغير العلاج من قرص لقرار مضاد تجلط."
+        },
+        {
+          en: "Report the episode as a suspected TIA the same day and ask for the urgent assessment the protocol names, including the carotid imaging and the brain scan, rather than a routine appointment.",
+          ar: "بلّغ عن الحالة كشك في نوبة إقفارية عابرة نفس اليوم واطلب التقييم العاجل اللي البروتوكول بيسميه، بما فيه تصوير الشريان السباتي وأشعة المخ، مش موعد روتيني."
+        },
+        {
+          en: "Do not start aspirin or any antiplatelet on your own: the plan and the timing are the team's, because a bleed has to be excluded first.",
+          ar: "ما تبدأش أسبرين ولا أي مضاد صفائح بنفسك: الخطة والتوقيت للفريق، لأن النزيف لازم يتنفي الأول."
+        },
+        {
+          en: "Record the blood pressure, the glucose and the cholesterol, and give the numbers to the team with the history, because the risk factors are the treatment plan.",
+          ar: "سجّل الضغط والسكر والكوليسترول، وادي الأرقام للفريق مع التاريخ، لأن عوامل الخطر هي خطة العلاج."
+        },
+        {
+          en: "Raise smoking plainly, record how much he smokes and what he has tried, and offer the stop-smoking service and the medicines the protocol names.",
+          ar: "افتح موضوع التدخين بصراحة، وسجّل بيشرب قد ايه وجرب ايه، واعرض خدمة وقف التدخين والأدوية اللي البروتوكول بيسميها."
+        },
+        {
+          en: "Cover the driving and work advice the protocol sets, and tell him plainly that a further episode, or a symptom that does not go away, means an ambulance and not a wait.",
+          ar: "غطِّ نصيحة السواقة والشغل اللي البروتوكول بيحددها، وقول له بصراحة إن أي نوبة تانية، أو عرض مش بيروح، معناه إسعاف مش استنى."
+        },
+        {
+          en: "Book the follow-up and give him the written plan, because the risk in the next days is real and he needs to know who to call.",
+          ar: "احجز المتابعة واديه الخطة مكتوبة، لأن الخطر في الأيام الجاية حقيقي ومحتاج يعرف يتصل بمين."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Reassuring him that it has passed and booking a routine appointment in a month.",
+          ar: "تطمنه إنها عدت وتحجز موعد روتيني بعد شهر."
+        },
+        {
+          en: "Not doing an ECG because he feels well and the examination is normal.",
+          ar: "ما تعملش رسم قلب لأنه حاسس إنه كويس والفحص طبيعي."
+        },
+        {
+          en: "Starting aspirin at the clinic to \"cover\" him until the review.",
+          ar: "تبدأ أسبرين في العيادة \"يغطيه\" لحد المراجعة."
+        },
+        {
+          en: "Recording the episode as dizziness or a funny turn.",
+          ar: "تسجّل الحالة كدوخة أو لخبطة غريبة."
+        },
+        {
+          en: "Not asking whether it has happened before, which is the question that changes the urgency.",
+          ar: "ما تسألش هل حصل قبل كده، وهو السؤال اللي بيغير درجة الاستعجال."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any symptom that does not resolve, or resolves and comes back, means an ambulance and the stroke pathway now, not a clinic appointment.",
+          ar: "أي عرض مش بيروح، أو راح ورجع، معناه إسعاف ومسار الجلطة حالًا، مش موعد عيادة."
+        },
+        {
+          en: "Sudden breathlessness, chest pain or fainting in a man with an irregular pulse needs urgent assessment for a clot in the lung or the heart.",
+          ar: "نهجان مفاجئ، أو ألم صدر، أو إغماء في راجل بنبض غير منتظم محتاج تقييم عاجل لجلطة في الرئة أو القلب."
+        },
+        {
+          en: "A blood pressure that keeps rising with a severe headache or visual change needs same-day medical review.",
+          ar: "ضغط بيفضل يزيد مع صداع شديد أو تغير في النظر محتاج مراجعة طبية نفس اليوم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is a TIA an emergency when it is over?",
+          qAr: "ليه النوبة العابرة طوارئ وهي خلصت؟",
+          a: "Because it is the warning the body gives before a stroke, and the risk is highest in the first days after it. The assessment and the treatment started now are what stop the next episode from leaving him with a deficit that does not go away.",
+          aAr: "لأنها الإنذار اللي الجسم بيديه قبل الجلطة، والخطر أعلى في الأيام الأولى بعدها. التقييم والعلاج اللي يبدأوا دلوقتي هما اللي بيمنعوا النوبة الجاية إنها تسيبه بنقص مش بيروح."
+        },
+        {
+          q: "Why check the pulse in someone whose problem was in the brain?",
+          qAr: "ليه نفحص النبض في حد مشكلته في المخ؟",
+          a: "Because an irregular heartbeat can throw a clot that travels to the brain, so the heart is often where the stroke came from. Finding it means the prevention changes, from a tablet that stops platelets sticking to a medicine that stops the clot forming at all.",
+          aAr: "لأن ضربات القلب غير المنتظمة ممكن ترمي جلطة تسافر للمخ، فالقلب غالبًا هو مصدر الجلطة. لقيانه معناه إن الوقاية تتغير، من قرص بيمنع التصاق الصفائح لدوا بيمنع تكوين الجلطة أصلًا."
+        },
+        {
+          q: "Why not just give him aspirin today?",
+          qAr: "ليه ما نديش أسبرين النهارده وخلاص؟",
+          a: "Because the plan and the timing belong to the team after the scan has excluded a bleed and the cause is known, and starting the wrong drug first can complicate the right one. The nurse's job here is the history, the pulse, the numbers and the same-day referral.",
+          aAr: "لأن الخطة والتوقيت للفريق بعد ما الأشعة تنفي نزيف والسبب يبقى معروف، وبداية الدوا الغلط الأول ممكن تعقد الدوا الصح. شغل التمريض هنا التاريخ والنبض والأرقام والإحالة نفس اليوم."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-025",
