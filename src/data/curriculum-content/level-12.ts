@@ -8669,7 +8669,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "نسّق الخدمات لئلا يُمرر الشخص"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 32-year-old man with bipolar disorder drinks heavily and uses cannabis most days. He has been admitted twice this year and says the cannabis helps him sleep. He stopped his mood stabiliser because he felt well.",
+      patientAr: "راجل 32 سنة عنده اضطراب ثنائي القطب بيشرب كتير وبيستخدم حشيش معظم الأيام. اتججز مرتين السنة دي وبيقول إن الحشيش بيساعده ينام. وقف مثبت المزاج لأنه حسّ إنه كويس.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "98/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Sleep",
+          labelAr: "النوم",
+          value: "5 hours, broken"
+        },
+        {
+          label: "Alcohol",
+          labelAr: "الكحول",
+          value: "most days"
+        },
+        {
+          label: "Cannabis",
+          labelAr: "الحشيش",
+          value: "most days"
+        },
+        {
+          label: "Medicine",
+          labelAr: "الدوا",
+          value: "mood stabiliser stopped"
+        }
+      ],
+      reasoningEn: "Two conditions that make each other worse are treated together and not one after the other, and here the alcohol and the cannabis are part of the same picture as the mood: they break the sleep, they interact with the medicine and they are the commonest reason for the admissions. Telling him to stop is not a plan, and treating only the mood leaves the reason he relapses in place. The care is to ask about both without judgement, to record what he uses and how much, to explain what the combination does to the sleep and the mood, and to refer to the service that treats both together as the protocol names. His belief that the cannabis helps him sleep is answered with what it does to the sleep later rather than with an argument, and the mood and the risk are monitored at the same time.",
+      reasoningAr: "حالتين بيوحّشوا بعض بيتعالجوا مع بعض مش واحدة ورا التانية، وهنا الكحول والحشيش جزء من نفس صورة المزاج: بيقطعوا النوم، وبيتفاعلوا مع الدوا، وهما أشهر سبب للحجز. إننا نقوله يبطّل مش خطة، وعلاج المزاج لوحده بيسيب سبب الانتكاس مكانه. الرعاية هي السؤال عن الاتنين بدون حكم، وتسجيل بيستخدم ايه وقد ايه، وشرح الخلطة بتعمل ايه في النوم والمزاج، والتحويل للخدمة اللي بتعالج الاتنين مع بعض زي ما البروتوكول بيسميها. اعتقاده إن الحشيش بيساعده ينام بيترد عليه باللي بيعمله في النوم بعدين مش بجدال، والمزاج والخطورة بيتراقبوا في نفس الوقت.",
+      steps: [
+        {
+          en: "Ask and record the alcohol and the drugs: what, how much, how often and what he thinks they do for him.",
+          ar: "اسأل وسجّل الكحول والمخدرات: ايه، وقد ايه، وكل قد ايه، وفاكر إنها بتعمل له ايه."
+        },
+        {
+          en: "Record the mood, the sleep and the medicine he has stopped, with the date he stopped it.",
+          ar: "سجّل المزاج والنوم والدوا اللي وقفه، بتاريخ وقفه."
+        },
+        {
+          en: "Explain what the combination does to the sleep and the mood, in plain words, and record what was explained.",
+          ar: "اشرح الخلطة بتعمل ايه في النوم والمزاج، بكلام بسيط، وسجّل اللي اتشرح."
+        },
+        {
+          en: "Ask the risk question directly and record the answer.",
+          ar: "اسأل سؤال الخطورة مباشرة وسجّل الإجابة."
+        },
+        {
+          en: "Record the referral to the service that treats both together as the protocol names, with the date.",
+          ar: "سجّل التحويل للخدمة اللي بتعالج الاتنين مع بعض زي ما البروتوكول بيسمي، بالتاريخ."
+        },
+        {
+          en: "Do not moralise and do not make the treatment conditional on stopping first, and record what was said instead.",
+          ar: "ما تعظوش وما تخليش العلاج مشروط بالتوقف الأول، وسجّل اللي اتقال بدله."
+        },
+        {
+          en: "Record the physical checks and the observations as the protocol sets, and report anything outside the range.",
+          ar: "سجّل الفحوصات الجسدية والعلامات زي ما البروتوكول بيحدد، وبلّغ عن أي حاجة برة المدى."
+        },
+        {
+          en: "Record the plan, the review and the handover, including what he agreed to and what he refused.",
+          ar: "سجّل الخطة والمراجعة والتسليم، بما فيه اللي وافق عليه واللي رفضه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Saying he must stop the cannabis before anything else can be done.",
+          ar: "تقول لازم يوقف الحشيش قبل أي حاجة تانية."
+        },
+        {
+          en: "Treating the mood and not asking about the substances.",
+          ar: "تعالج المزاج وما تسألش عن المواد."
+        },
+        {
+          en: "Telling him the cannabis is not a real medicine for sleep.",
+          ar: "تقول له الحشيش مش دوا حقيقي للنوم."
+        },
+        {
+          en: "Not asking about the stopped mood stabiliser.",
+          ar: "ما تسألش عن مثبت المزاج اللي وقفه."
+        },
+        {
+          en: "Moralising about the drinking.",
+          ar: "تعظه في الشرب."
+        }
+      ],
+      escalate: [
+        {
+          en: "A risk answer showing thoughts of suicide, or drinking to the point of a fall or a blackout, needs immediate senior review.",
+          ar: "إجابة خطورة بتوري أفكار انتحار، أو شرب لدرجة وقوع أو فقدان وعي، محتاجة مراجعة senior فورية."
+        },
+        {
+          en: "Withdrawal symptoms when he stops, or a seizure, need medical review at once.",
+          ar: "أعراض انسحاب لما يوقف، أو تشنج، محتاج مراجعة طبية فورًا."
+        },
+        {
+          en: "A return of manic symptoms, such as no sleep and fast speech, needs the team told the same day.",
+          ar: "رجوع أعراض الهوس، زي عدم النوم والكلام السريع، لازم الفريق يتقاله نفس اليوم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Isn't it better to treat one thing at a time?",
+          qAr: "مش الأحسن نعالج حاجة واحدة في المرة؟",
+          a: "Not with these two. The drinking and the cannabis are part of why the mood relapses, so they are treated together, and that is what the referral is for.",
+          aAr: "مش مع الاتنين دول. الشرب والحشيش جزء من سبب انتكاس المزاج، فبيتعالجوا مع بعض، وده اللي التحويل عشانه."
+        },
+        {
+          q: "The cannabis helps me sleep.",
+          qAr: "الحشيش بيساعدني أنام.",
+          a: "It may help you get to sleep, and then it breaks the sleep later and flattens the mood the next day. That is why the sleep is being worked on separately.",
+          aAr: "ممكن يساعدك تنام، وبعدين بيقطع النوم ويخلي المزاج واقع تاني يوم. عشان كده النوم بيتعالج لوحده."
+        },
+        {
+          q: "Do I have to stop drinking completely?",
+          qAr: "لازم أوقف الشرب خالص؟",
+          a: "That is worked out with the service that treats both, and it starts with an honest record of how much you drink. What matters today is that it is on the table and not hidden.",
+          aAr: "ده بيتحدد مع الخدمة اللي بتعالج الاتنين، وبيبدأ بسجل صادق لقد ايه بتشرب. المهم النهاردة إنه على الطاولة مش مخفي."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-038",
@@ -8769,7 +8907,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "راجع الخطة بعد كل أزمة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 44-year-old woman with recurrent depression is being discharged after four weeks. She is well, has a follow-up in six weeks and lives alone. She says she is fine now and does not need the day programme. Her last two relapses started when she stopped her medicine after feeling well.",
+      patientAr: "ست 44 سنة عندها اكتئاب متكرر وبتخرج بعد 4 أسابيع. هي كويسة، وعندها متابعة بعد 6 أسابيع، وعايشة لوحدها. بتقول إنها كويسة دلوقتي ومش محتاجة البرنامج النهاري. آخر انتكاستين بدأوا لما وقفت دواها بعد ما حسّت إنها كويسة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "76/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "16/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "99% on air"
+        },
+        {
+          label: "Mood",
+          labelAr: "المزاج",
+          value: "improved"
+        },
+        {
+          label: "Sleep",
+          labelAr: "النوم",
+          value: "6-7 hours"
+        },
+        {
+          label: "Follow-up",
+          labelAr: "المتابعة",
+          value: "6 weeks"
+        },
+        {
+          label: "Previous relapses",
+          labelAr: "انتكاسات سابقة",
+          value: "2, both after stopping medicine"
+        }
+      ],
+      reasoningEn: "Relapse prevention is built on the pattern, and her pattern is clear: two relapses that both started when she stopped her medicine because she felt well. The discharge plan names that pattern, the early signs she recognises herself, who she calls, and what she does about the medicine before deciding to stop it. The six-week follow-up is too long for someone with that history and it is raised rather than accepted, and the day programme is offered with what it is for rather than as a punishment. She is well now and she is the one who decides, so the plan is written with her and recorded, and it includes what to do at the first sign rather than at the crisis. The community team is told about the discharge as the protocol says, so the plan is not starting from zero.",
+      reasoningAr: "منع الانتكاس بيتبني على النمط، ونمطها واضح: انتكاستين الاتنين بدأوا لما وقفت دواها لأنها حسّت إنها كويسة. خطة الخروج بتسمي النمط ده، والعلامات المبكرة اللي هي بتعرفها، ومين تتصل بيه، وبتعمل ايه في الدوا قبل ما تقرر توقفه. المتابعة بعد 6 أسابيع طويلة للي عندها التاريخ ده وبتتفتح مش بتتقبل، والبرنامج النهاري بيتعرض بإنه لإيه مش كعقاب. هي كويسة دلوقتي وهي اللي بتقرر، فالخطة بتتكتب معاها وبتتسجل، وفيها تعمل ايه أول علامة مش عند الأزمة. الفريق المجتمعي بيتقاله بالخروج زي ما البروتوكول بيقول، عشان الخطة ما تبدأش من الصفر.",
+      steps: [
+        {
+          en: "Record her pattern: what the relapses had in common, what the first sign was and how long before the crisis it appeared.",
+          ar: "سجّل نمطها: الانتكاسات كان فيها ايه مشترك، وأول علامة كانت ايه، وقبل الأزمة بكام.الوقت."
+        },
+        {
+          en: "Write the early warning signs in her words and record them, and record who else knows them.",
+          ar: "اكتب العلامات المبكرة بكلامها وسجّلها، وسجّل مين تاني عارفها."
+        },
+        {
+          en: "Record the plan for the medicine: what she does before deciding to stop it and who she asks, and record what she agreed to.",
+          ar: "سجّل خطة الدوا: تعمل ايه قبل ما تقرر توقفه وتسأل مين، وسجّل اللي وافقت عليه."
+        },
+        {
+          en: "Record the follow-up and raise the six-week gap with the doctor, and record who was told and what was decided.",
+          ar: "سجّل المتابعة وافتح موضوع الـ6 أسابيع مع الطبيب، وسجّل مين اتبلغ واتقرر ايه."
+        },
+        {
+          en: "Offer the day programme with what it is for, and record what she chose.",
+          ar: "اعرض البرنامج النهاري بإنه لإيه، وسجّل هي اختارت ايه."
+        },
+        {
+          en: "Record the numbers she will call and check they work and are in her phone, and record it.",
+          ar: "سجّل الأرقام اللي هتتصل بيها واتأكد إنها بتشتغل وإنها على تليفونها، وسجّله."
+        },
+        {
+          en: "Record the handover to the community team as the protocol says, and record who was contacted and when.",
+          ar: "سجّل التسليم للفريق المجتمعي زي ما البروتوكول بيقول، وسجّل مين اتصلت بيه وامتى."
+        },
+        {
+          en: "Give and record the written plan and the crisis line, and check she can repeat the first three steps.",
+          ar: "ادي وسجّل الخطة المكتوبة وخط الأزمة، واتأكد إنها تقدر تكرر أول 3 خطوات."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Accepting the six-week follow-up without raising it.",
+          ar: "تقبل المتابعة بعد 6 أسابيع بدون ما تفتحها."
+        },
+        {
+          en: "Telling her she will relapse if she stops the medicine.",
+          ar: "تقولها هتنتكس لو وقفت الدوا."
+        },
+        {
+          en: "Discharging without a written plan.",
+          ar: "تصرفها بدون خطة مكتوبة."
+        },
+        {
+          en: "Deciding for her that she needs the day programme.",
+          ar: "تقرر بدلها إنها محتاجة البرنامج النهاري."
+        },
+        {
+          en: "Not telling the community team about the discharge.",
+          ar: "ما تقولش للفريق المجتمعي بالخروج."
+        }
+      ],
+      escalate: [
+        {
+          en: "A risk answer showing thoughts of suicide, or a plan, needs immediate senior review before discharge.",
+          ar: "إجابة خطورة بتوري أفكار انتحار، أو خطة، محتاجة مراجعة senior فورية قبل الخروج."
+        },
+        {
+          en: "No home to go to, or no one to call, needs the social work and the community team told before she leaves.",
+          ar: "مفيش بيت تروحه، أو مفيش حد تتصل بيه، لازم الخدمة الاجتماعية والفريق المجتمعي يتقالهم قبل ما تمشي."
+        },
+        {
+          en: "A change in mood or sleep in the last days before discharge needs the plan reviewed rather than the discharge kept to.",
+          ar: "تغير في المزاج أو النوم في الأيام الأخيرة قبل الخروج محتاج الخطة تتراجع مش الخروج يتمسك بيه."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why do I need a plan if I'm well?",
+          qAr: "محتاجة خطة ليه وأنا كويسة؟",
+          a: "Because both your relapses started when you were well and stopped the medicine, and a plan made now is what you use at the first sign rather than at the crisis.",
+          aAr: "لأن انتكاستيك الاتنين بدأوا وإنتي كويسة ووقفتي الدوا، والخطة اللي بتتعمل وإنتي كويسة هي اللي تستخدميها أول علامة مش عند الأزمة."
+        },
+        {
+          q: "Six weeks is a long time, isn't it?",
+          qAr: "6 أسابيع مدة طويلة، مش كده؟",
+          a: "It is, and it has been raised with the doctor for that reason. The community team is told about your discharge, so there is someone before then.",
+          aAr: "أيوه، واتفتح مع الطبيب عشان كده. الفريق المجتمعي هيتقاله بالخروج، فيبقى فيه حد قبل كده."
+        },
+        {
+          q: "What if I stop the medicine again?",
+          qAr: "لو وقفت الدوا تاني؟",
+          a: "Then the plan says who to call and what to watch for, and it is not a failure. What matters is that it is caught early, which is why the signs are written down in your words.",
+          aAr: "الخطة بتقول تتصل بمين وتراقب ايه، وده مش فشل. المهم إنه يتمسك بدري، وعشان كده العلامات مكتوبة بكلامك."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-039",
@@ -8870,7 +9146,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "تأمل لبناء الحكم"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 25-year-old man is brought to the emergency department at night by his brother. He has not slept for four days, is talking about a mission, has stopped his antipsychotic for three weeks and has drunk heavily tonight. He is agitated and says the television is talking to him.",
+      patientAr: "شاب 25 سنة جابه أخوه الطوارئ بالليل. مانامش 4 أيام، وبيتكلم عن مهمة، ووقف مضاد الذهان من 3 أسابيع، وشرب كتير الليلة. هائج وبيقول إن التلفزيون بيتكلم معاه.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.4 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "122/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "22/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Blood glucose",
+          labelAr: "سكر الدم",
+          value: "5.8 mmol/L"
+        },
+        {
+          label: "Sleep",
+          labelAr: "النوم",
+          value: "none for 4 days"
+        },
+        {
+          label: "Speech",
+          labelAr: "الكلام",
+          value: "pressured"
+        },
+        {
+          label: "Perception",
+          labelAr: "الإدراك الحسي",
+          value: "believes the television speaks to him"
+        }
+      ],
+      reasoningEn: "This case puts the level together: no sleep, a mission, a stopped antipsychotic and heavy drinking, with agitation and a belief that the television is speaking to him. The priorities are the physical first, because the alcohol, the agitation and the fast pulse can be something physical, and the glucose and the observations are checked before it is all called psychiatric. Then the risk is assessed, the environment is calmed, and the medication is given only as the doctor orders it, with the alcohol and the stopped antipsychotic reported because they change the plan. Nothing is argued about the television, and the brother is asked what has changed, because the change over three weeks is the evidence. Everything is recorded with times and handed over.",
+      reasoningAr: "الحالة دي بتحط المستوى كله مع بعض: عدم نوم، ومهمة، ومضاد ذهان متوقف، وشرب كتير، مع هياج واعتقاد إن التلفزيون بيتكلم معاه. الأولويات الجسدية الأول، لأن الكحول والهياج والنبض السريع ممكن يكونوا حاجة جسدية، والسكر والعلامات بيتفحصوا قبل ما كل حاجة تتسمى نفسية. بعدها الخطورة بتتقيّم، والبيئة بتهدى، والدوا بيتدي بس زي ما الطبيب بيطلب، والكحول ومضاد الذهان الموقوف بيتبلغوا لأنهم بيغيروا الخطة. مفيش جدال في التلفزيون، والأخ بيتسأل ايه اللي اتغير، لأن التغير خلال 3 أسابيع هو الدليل. كل حاجة بتتسجل بالأوقات وبتتسلّم.",
+      steps: [
+        {
+          en: "Assess and record the airway, the breathing, the circulation and the glucose first, and record the findings and the time.",
+          ar: "قيّم وسجّل مجرى الهوا والتنفس والدورة الدموية والسكر الأول، وسجّل النتائج والوقت."
+        },
+        {
+          en: "Report the picture to the doctor at once, including the alcohol and the stopped antipsychotic, and record who was told and when.",
+          ar: "بلّغ الطبيب بالصورة فورًا، بما فيها الكحول ومضاد الذهان الموقوف، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Ask the risk questions directly: what the television says, whether it tells him to do something, and thoughts of harming himself or others, and record the answers.",
+          ar: "اسأل أسئلة الخطورة مباشرة: التلفزيون بيقول ايه، وهل بيقوله يعمل حاجة، وأفكار إيذاء لنفسه أو لغيره، وسجّل الإجابات."
+        },
+        {
+          en: "Record what the brother says has changed over the three weeks, and record the date the medicine was stopped.",
+          ar: "سجّل الأخ بيقول ايه اللي اتغير خلال 3 أسابيع، وسجّل تاريخ وقف الدوا."
+        },
+        {
+          en: "Reduce the stimulation and keep the environment calm, and record what was done and how he responded.",
+          ar: "قلل المثيرات وخلّي البيئة هادية، وسجّل اللي اتعمل واستجابته."
+        },
+        {
+          en: "Give the medicines only as the doctor orders them and record the dose, the time and the response, and record any refusal.",
+          ar: "ادي الأدوية بس زي ما الطبيب بيطلبها وسجّل الجرعة والوقت والاستجابة، وسجّل أي رفض."
+        },
+        {
+          en: "Do not argue with the television and do not challenge the mission, and record what was said instead.",
+          ar: "ما تجادلش في التلفزيون وما تتحداش المهمة، وسجّل اللي اتقال بدله."
+        },
+        {
+          en: "Record the observation level, the plan and the handover, including the physical findings and the risk.",
+          ar: "سجّل مستوى المراقبة والخطة والتسليم، بما فيه النتائج الجسدية والخطورة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Calling it all psychiatric and skipping the glucose and the observations.",
+          ar: "تسميها كلها نفسية وتفوّت السكر والعلامات."
+        },
+        {
+          en: "Arguing with him about the television.",
+          ar: "تجادله في التلفزيون."
+        },
+        {
+          en: "Giving a sedative without an order.",
+          ar: "تدي مهدئ بدون طلب."
+        },
+        {
+          en: "Not asking what the television tells him to do.",
+          ar: "ما تسألش التلفزيون بيقوله يعمل ايه."
+        },
+        {
+          en: "Not reporting the stopped antipsychotic.",
+          ar: "ما تبلّغش بمضاد الذهان الموقوف."
+        }
+      ],
+      escalate: [
+        {
+          en: "A command to harm himself or someone else, or a threat, needs immediate senior review and the observation level the protocol sets.",
+          ar: "أمر بإيذاء نفسه أو حد تاني، أو تهديد، محتاج مراجعة senior فورية ومستوى المراقبة اللي البروتوكول بيحدده."
+        },
+        {
+          en: "A temperature above the protocol's limit, a falling consciousness or a glucose outside the range needs urgent medical review.",
+          ar: "حرارة فوق حد البروتوكول، أو وعي بينزل، أو سكر برة المدى، محتاج مراجعة طبية عاجلة."
+        },
+        {
+          en: "A pulse or blood pressure outside the protocol's range, or agitation that keeps rising, needs immediate review.",
+          ar: "نبض أو ضغط برة مدى البروتوكول، أو هياج بيفضل يزيد، محتاج مراجعة فورية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is he psychotic or just drunk?",
+          qAr: "هو مريض ذهان ولا سكران وخلاص؟",
+          a: "Both are on the table and both are being assessed. The physical checks come first because the alcohol and the agitation can be physical, and the four days without sleep and the stopped medicine are part of the picture too.",
+          aAr: "الاتنين مطروحين والاتنين بيتقيّموا. الفحوصات الجسدية بتيجي الأول لأن الكحول والهياج ممكن يكونوا جسديين، والأربع أيام بدون نوم والدوا الموقوف جزء من الصورة كمان."
+        },
+        {
+          q: "Why won't anyone answer him about the television?",
+          qAr: "ليه محدش بيرد عليه في التلفزيون؟",
+          a: "Because arguing about it makes the fear worse and does not change the belief. We answer how he feels about it and we treat what is causing it.",
+          aAr: "لأن الجدال فيه بيوحّش الخوف ومش بيغير الاعتقاد. بنرد على إحساسه بيه وبنعالج اللي بيعمله."
+        },
+        {
+          q: "What happens tonight?",
+          qAr: "بيحصل ايه الليلة؟",
+          a: "He stays under observation at the level the team sets, the physical causes are treated, and the medication is given as ordered. The plan for the next days is written and you will be told what it is.",
+          aAr: "بيفضل تحت المراقبة بالمستوى اللي الفريق بيحدده، والأسباب الجسدية بتتعالج، والدوا بيتدي زي ما اتطلب. خطة الأيام الجاية بتتكتب وهتتقالك."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-040",
@@ -8971,6 +9385,144 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "ناقش الورديات واستخدم الإشراف"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 38-year-old man is in a general hospital bed after an overdose. He is medically stable, says he took the tablets after losing his job, and asks to go home. The ward is a medical ward with no mental health staff on site overnight.",
+      patientAr: "راجل 38 سنة في سرير في مستشفى عام بعد جرعة زيادة. حالته الطبية مستقرة، وبيقول إنه خد الحبوب بعد ما فقد شغله، وبيطلب يمشي. القسم قسم باطنة ومفيش طاقم صحة نفسية موجود بالليل.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.9 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Consciousness",
+          labelAr: "الوعي",
+          value: "alert, oriented"
+        },
+        {
+          label: "Risk",
+          labelAr: "الخطورة",
+          value: "says he wants to go home"
+        },
+        {
+          label: "Support",
+          labelAr: "الدعم",
+          value: "lost his job recently"
+        },
+        {
+          label: "Setting",
+          labelAr: "المكان",
+          value: "medical ward, no mental health staff at night"
+        }
+      ],
+      reasoningEn: "The safety question here is not only his mental state: it is that he is on a medical ward with no mental health staff overnight, and the plan has to work in that setting rather than assume a team that is not there. The risk is assessed directly and recorded in his words, the means are removed, and the observation level is set at what the ward can actually deliver and recorded, with the doctor told if that level cannot be met. He asks to go home and that is recorded rather than argued, and the mental health team is contacted as the protocol says, with the time. Everything is written down and handed over, because on a ward without mental health staff the notes and the observation chart are the whole safety net.",
+      reasoningAr: "سؤال الأمان هنا مش حالته النفسية بس: هو إنه في قسم باطنة ومفيش طاقم صحة نفسية بالليل، والخطة لازم تشتغل في المكان ده مش تفترض فريق مش موجود. الخطورة بتتقيّم مباشرة وبتتسجل بكلامه، والوسائل بتتشال، ومستوى المراقبة بيتحدد على اللي القسم يقدر يعمله فعلًا وبيتسجل، والطبيب بيتقاله لو المستوى مش ممكن يتحقق. هو بيطلب يمشي وده بيتسجل مش بيتجادل، وفريق الصحة النفسية بيتصل بيه زي ما البروتوكول بيقول، بالوقت. كل حاجة بتتكتب وبتتسلّم، لأن في قسم بدون طاقم صحة نفسية الملاحظات وشارت المراقبة هم شبكة الأمان كلها.",
+      steps: [
+        {
+          en: "Assess and record the risk directly, in his words, including the intent, the plan, the means and any previous attempt.",
+          ar: "قيّم وسجّل الخطورة مباشرة، بكلامه، بما فيها النية والخطة والوسيلة وأي محاولة قبل كده."
+        },
+        {
+          en: "Remove and record the means as the protocol says, and record what was removed and who holds it.",
+          ar: "شيل وسجّل الوسائل زي ما البروتوكول بيقول، وسجّل اللي اتشال ومين ماسكه."
+        },
+        {
+          en: "Set the observation level at what the ward can actually deliver, record it, and report it to the doctor if it cannot be met.",
+          ar: "حدد مستوى المراقبة على اللي القسم يقدر يعمله فعلًا، وسجّله، وبلّغ الطبيب لو مش ممكن يتحقق."
+        },
+        {
+          en: "Contact the mental health team as the protocol says and record the time, who was spoken to and what was agreed.",
+          ar: "اتصل بفريق الصحة النفسية زي ما البروتوكول بيقول وسجّل الوقت ومين اتكلمت معاه واللي اتفق عليه."
+        },
+        {
+          en: "Record his request to go home and the answer, and record that he was told the position rather than argued with.",
+          ar: "سجّل طلبه يمشي والرد، وسجّل إنه اتقاله الموقف بدل ما يتجادل معاه."
+        },
+        {
+          en: "Record the observation checks with their times, and record who is with him when the level requires it.",
+          ar: "سجّل فحوصات المراقبة بأوقاتها، وسجّل مين معاه لما المستوى بيطلب كده."
+        },
+        {
+          en: "Record the safety plan and the follow-up appointment before he leaves, and record who he can call tonight.",
+          ar: "سجّل خطة الأمان وميعاد المتابعة قبل ما يمشي، وسجّل مين يقدر يتصل بيه الليلة."
+        },
+        {
+          en: "Record the handover to the next shift and to the mental health team, including the risk and the observation level.",
+          ar: "سجّل التسليم للوردية الجاية ولفريق الصحة النفسية، بما فيه الخطورة ومستوى المراقبة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Discharging him because he is medically stable.",
+          ar: "تصرفه لأنه مستقر طبيًا."
+        },
+        {
+          en: "Recording the observation level the protocol asks for when the ward cannot deliver it.",
+          ar: "تسجّل مستوى المراقبة اللي البروتوكول بيطلبه والقسم مش قادر عليه."
+        },
+        {
+          en: "Leaving him in a side room away from the desk.",
+          ar: "تسيبه في أوضة بعيدة عن المكتب."
+        },
+        {
+          en: "Telling him he cannot leave without explaining the legal position.",
+          ar: "تقول له مش هتقدر تمشي بدون شرح الموقف القانوني."
+        },
+        {
+          en: "Not contacting the mental health team because it is night.",
+          ar: "ما تتصلش بفريق الصحة النفسية لأنه بالليل."
+        }
+      ],
+      escalate: [
+        {
+          en: "A stated plan or a means he can still reach needs the observation level raised and the doctor and the mental health team told at once.",
+          ar: "خطة معلنة، أو وسيلة لسه يقدر يوصلها، محتاجة رفع مستوى المراقبة والطبيب وفريق الصحة النفسية يتقالهم فورًا."
+        },
+        {
+          en: "A change in his words or behaviour, or a sudden calm, needs immediate review.",
+          ar: "تغير في كلامه أو سلوكه، أو هدوء مفاجئ، محتاج مراجعة فورية."
+        },
+        {
+          en: "Any physical deterioration after the overdose needs medical review at once, whatever the mental state.",
+          ar: "أي تدهور جسدي بعد الجرعة محتاج مراجعة طبية فورًا، مهما كانت الحالة النفسية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "I'm medically fine, why can't I go?",
+          qAr: "أنا كويس طبيًا، ليه مش ينفع أمشي؟",
+          a: "Because you took an overdose today and said you wanted to die, and being medically stable is not the same as being safe. The mental health team is being contacted tonight and the plan is written before you leave.",
+          aAr: "لأنك خدت جرعة زيادة النهاردة وقلت إنك عايز تموت، وكونك مستقر طبيًا مش زي كونك آمن. فريق الصحة النفسية بيتصل بيه الليلة والخطة بتتكتب قبل ما تمشي."
+        },
+        {
+          q: "Who is watching me tonight?",
+          qAr: "مين بيراقبني الليلة؟",
+          a: "The nursing staff here, at the level the team set, and it is written on your chart with the times. If that level cannot be kept, the doctor is told and it is escalated.",
+          aAr: "طاقم التمريض هنا، بالمستوى اللي الفريق حدده، وهو مكتوب في الشارت بالأوقات. لو المستوى ده مش ممكن يتحقق، الطبيب بيتقاله وبيتصعّد."
+        },
+        {
+          q: "What happens when I go home?",
+          qAr: "بيحصل ايه لما أروح البيت؟",
+          a: "You leave with a written plan, a follow-up appointment and a number to call tonight. You do not leave with nothing.",
+          aAr: "بتخرج بخطة مكتوبة وميعاد متابعة ورقم تتصل بيه الليلة. مش بتخرج بإيد فاضية."
+        }
+      ]
+    }
   }
 ];
