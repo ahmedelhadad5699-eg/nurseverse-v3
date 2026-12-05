@@ -85,32 +85,32 @@ describe('parseProfile', () => {
 describe('validateStep1', () => {
   it('accepts a complete valid step 1', () => {
     expect(
-      validateStep1({ name: 'Basma Ahmed', email: 'b@example.com', localPin: '1234', confirmPin: '1234' }),
+      validateStep1({ name: 'Basma Ahmed', email: 'b@example.com', localPin: '12345678', confirmPin: '12345678' }),
     ).toEqual([]);
   });
 
   it('accepts an empty optional email', () => {
     expect(
-      validateStep1({ name: 'Basma Ahmed', email: '', localPin: '1234', confirmPin: '1234' }),
+      validateStep1({ name: 'Basma Ahmed', email: '', localPin: '12345678', confirmPin: '12345678' }),
     ).toEqual([]);
   });
 
   it('rejects a missing or too-short name', () => {
-    const base = { email: '', localPin: '1234', confirmPin: '1234' };
+    const base = { email: '', localPin: '12345678', confirmPin: '12345678' };
     expect(validateStep1({ ...base, name: '' })).toHaveLength(1);
     expect(validateStep1({ ...base, name: 'A' })).toHaveLength(1);
     expect(validateStep1({ ...base, name: '  ' })).toHaveLength(1);
   });
 
-  it('rejects an invalid email and a short or mismatched PIN', () => {
+  it('rejects an invalid email and a short or mismatched password', () => {
     expect(
-      validateStep1({ name: 'Basma', email: 'not-an-email', localPin: '1234', confirmPin: '1234' }),
+      validateStep1({ name: 'Basma', email: 'not-an-email', localPin: '12345678', confirmPin: '12345678' }),
     ).toHaveLength(1);
     expect(
-      validateStep1({ name: 'Basma', email: '', localPin: '123', confirmPin: '123' }),
+      validateStep1({ name: 'Basma', email: '', localPin: '1234567', confirmPin: '1234567' }),
     ).toHaveLength(1);
     expect(
-      validateStep1({ name: 'Basma', email: '', localPin: '1234', confirmPin: '4321' }),
+      validateStep1({ name: 'Basma', email: '', localPin: '12345678', confirmPin: '87654321' }),
     ).toHaveLength(1);
   });
 });

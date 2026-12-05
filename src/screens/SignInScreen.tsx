@@ -6,6 +6,8 @@ import { COLORS } from '../theme';
 import { useProfileOptional } from '../state/ProfileContext';
 import { FACEBOOK_LIVE, isBackendConfigured, SOCIAL_PROVIDERS_LIVE } from '../backend/config';
 import { socialSignIn, PROVIDER_LABEL, type SocialProvider } from '../backend/socialAuth';
+import { signInStudent } from '../student/remote';
+import { saveStudentSession } from '../student/account';
 import { CTA, Glass, Input, Logo, Screen, UI } from '../ui/kit2';
 
 interface SignInScreenProps {
@@ -72,12 +74,25 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
       return;
     }
     const result = signIn(identifier, pin, rememberMe);
-    if (result.ok) {
-      setError(null);
-      navigation?.navigate('Main');
-    } else {
+    if (!result.ok) {
       setError(result.error);
+      return;
     }
+    setError(null);
+    navigation?.navigate('Main');
+    // The device is unlocked. If this learner has a server account, sign that in
+    // too so their record syncs; a refusal here never blocks using the app.
+    const email = (profile.email ?? '').trim();
+    if (!email || !isBackendConfigured()) return;
+    void signInStudent(email, pin).then(async (server) => {
+      if (server.ok) {
+        await saveStudentSession(server.session);
+        return;
+      }
+      if (/has not confirmed its email/.test(server.reason)) {
+        setError('Signed in on this device. Your account is not confirmed yet - open the link in your email to sync your record.');
+      }
+    });
   };
 
   return (

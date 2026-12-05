@@ -176,6 +176,15 @@ export function isValidPin(pin: string): boolean {
   return typeof pin === 'string' && pin.length >= 4;
 }
 
+/**
+ * The password on the Create Account screen is the account's server password,
+ * not just a device PIN: the server refuses anything shorter than 8, so the form
+ * says so before the learner reaches the last step and gets refused there.
+ */
+export function isValidAccountPassword(password: string): boolean {
+  return typeof password === 'string' && password.length >= 8;
+}
+
 export function isValidEmailOptional(email: string): boolean {
   const trimmed = email.trim();
   if (trimmed.length === 0) return true;
@@ -198,10 +207,10 @@ export function validateStep1(input: Step1Input): string[] {
   if (!isValidEmailOptional(input.email ?? '')) {
     errors.push('Email address does not look valid.');
   }
-  if (!isValidPin(input.localPin)) {
-    errors.push('Local PIN must be at least 4 characters.');
+  if (!isValidAccountPassword(input.localPin)) {
+    errors.push('Use a password of at least 8 characters.');
   } else if (input.localPin !== input.confirmPin) {
-    errors.push('PIN and Confirm PIN do not match.');
+    errors.push('Password and Confirm Password do not match.');
   }
   return errors;
 }

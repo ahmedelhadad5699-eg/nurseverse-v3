@@ -34,6 +34,7 @@ import type { Store } from '../state/clinicalReviews';
 import { fetchReviewRows, reviewsConfigured, signInReviewer, signOutReviewer } from '../reviews/remote';
 import type { ReviewerSession } from '../reviews/remote';
 import { changeMyPassword, fetchMyProfile, fetchMyRecords, pushAllCompetencies, resendConfirmation, saveStudentProfile, signInStudent, signUpStudent } from '../student/remote';
+import { loadStudentSession, saveStudentSession } from '../student/account';
 import type { StudentSession } from '../student/remote';
 import type { CompetencyRecord } from '../instructor/remote';
 import { coverage, lessonEvidence } from '../content/evidenceMeta';
@@ -101,6 +102,18 @@ export default function AnalyticsScreen({ navigation }: Props) {
   const [studentEmail, setStudentEmail] = useState('');
   const [studentPassword, setStudentPassword] = useState('');
   const [studentMessage, setStudentMessage] = useState('');
+
+  // A learner who created an account in the Welcome flow is already signed in;
+  // the screen picks that up instead of asking for the same password again.
+  useEffect(() => {
+    let cancelled = false;
+    void loadStudentSession().then((saved) => {
+      if (!cancelled && saved) setStudent((current) => current ?? saved);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
   const [synced, setSynced] = useState<CompetencyRecord[]>([]);
   const [syncing, setSyncing] = useState(false);
   const [pendingEmail, setPendingEmail] = useState('');
@@ -151,6 +164,7 @@ export default function AnalyticsScreen({ navigation }: Props) {
     }
     setStudentPassword('');
     setStudent(result.session);
+    await saveStudentSession(result.session);
     setStudentMessage(`Signed in as ${result.session.email}.`);
     await saveStudentProfile(result.session, result.session.email.split('@')[0]);
     await pullRecords(result.session);
@@ -185,6 +199,7 @@ export default function AnalyticsScreen({ navigation }: Props) {
     setPendingEmail('');
     setStudentPassword('');
     setStudent(result.session);
+    await saveStudentSession(result.session);
     setStudentMessage('Account created and signed in.');
     await saveStudentProfile(result.session, result.session.email.split('@')[0]);
   };
@@ -460,6 +475,7 @@ export default function AnalyticsScreen({ navigation }: Props) {
                 onPress={() => {
                   setStudent(null);
                   setSynced([]);
+                  void saveStudentSession(null);
                   setStudentMessage('Signed out. Progress stays on this device only.');
                 }}
                 style={styles.reviewButton}

@@ -26,6 +26,25 @@ export interface StudentSession {
   email: string;
 }
 
+/**
+ * Supabase answers 429 (or says "rate limit") when the project's email send
+ * limit is used up. That is a wait, not a mistake the learner made, so it gets
+ * its own sentence with a time in it - and nothing in the app retries on its own.
+ */
+export function isRateLimited(status: number, message: string | undefined): boolean {
+  return status === 429 || /rate limit/i.test(message ?? '');
+}
+
+/** "Try again after 16:00, in about 25 minutes" - computed from the device clock. */
+export function rateLimitReason(now: Date = new Date()): string {
+  const next = new Date(now.getTime());
+  next.setMinutes(0, 0, 0);
+  next.setHours(next.getHours() + 1);
+  const minutes = Math.max(1, Math.round((next.getTime() - now.getTime()) / 60000));
+  const hhmm = `${String(next.getHours()).padStart(2, '0')}:00`;
+  return `The confirmation email could not be sent: this project allows 2 emails an hour and both are used. Try again after ${hhmm}, in about ${minutes} minutes.`;
+}
+
 export type AuthResult = { ok: true; session: StudentSession } | { ok: false; reason: string };
 
 export type SignUpResult =
@@ -68,7 +87,16 @@ export async function signInStudent(
   if (!email.trim() || !password) return { ok: false, reason: 'Enter your email and password.' };
   try {
     const { res, body } = await tokenFor('token?grant_type=password', email, password, fetchImpl, config);
-    if (!res.ok || !body?.access_token || !body.user?.id) return { ok: false, reason: 'Wrong email or password.' };
+    if (!res.ok || !body?.access_token || !body.user?.id) {
+      const message =
+        (body as unknown as { error_description?: string; msg?: string; message?: string } | null)?.error_description ??
+        (body as unknown as { msg?: string } | null)?.msg ??
+        (body as unknown as { message?: string } | null)?.message;
+      if (/not confirmed/i.test(message ?? '')) {
+        return { ok: false, reason: 'This account has not confirmed its email yet. Open the confirmation link, then sign in.' };
+      }
+      return { ok: false, reason: 'Wrong email or password.' };
+    }
     return { ok: true, session: { accessToken: body.access_token, userId: body.user.id, email: email.trim() } };
   } catch {
     return { ok: false, reason: 'Could not reach the server.' };
@@ -92,6 +120,10 @@ export async function signUpStudent(
     const { res, body } = await tokenFor('signup', email, password, fetchImpl, config);
     if (!res.ok) {
       const message = (body as unknown as { msg?: string; message?: string } | null)?.msg ?? (body as unknown as { message?: string } | null)?.message;
+      if (isRateLimited(res.status, message)) return { ok: false, reason: rateLimitReason() };
+      if (/already registered|already exists/i.test(message ?? '')) {
+        return { ok: false, reason: 'That email already has an account. Sign in instead.' };
+      }
       return { ok: false, reason: message ?? 'Could not create the account.' };
     }
     if (!body?.access_token || !body.user?.id) return { ok: true, session: null, needsConfirmation: true };

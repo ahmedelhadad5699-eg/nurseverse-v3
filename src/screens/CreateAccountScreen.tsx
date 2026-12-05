@@ -11,22 +11,30 @@ import {
   type RoleId,
 } from '../state/ProfileContext';
 import { CTA, Glass, Input, Logo, Screen, UI } from '../ui/kit2';
+import { signUpStudent } from '../student/remote';
+import { saveStudentSession } from '../student/account';
 
 interface CreateAccountScreenProps {
   navigation?: AuthNavigation;
 }
 
 /**
- * Create Account, 4 steps, in the v5 design language. Behavior unchanged:
+ * Create Account, 4 steps, in the v5 design language.
  *
- * LOCAL-ONLY TRUTH (named differences vs a server-backed app):
- * - "Password" is a local PIN (4+ characters), stored only on this device.
- * - Google / Facebook sign-up rows say they are not available yet.
- * - "Upload Academic Document" says it is unavailable offline when tapped.
- * - Phone / Date of Birth / Gender / Country are optional and edited from
- *   the pencil on the final review rows.
- * - Step 1's button moves to step 2. The profile is created on the final
- *   review step, and it replaces any profile already on this device.
+ * REAL ACCOUNT: the last step creates the learner's server account through the
+ * app's own sign-up path (`signUpStudent`), so the record this app builds can be
+ * read by an instructor and checked by anyone. Three outcomes, each said plainly:
+ * - a session comes back: the account exists, the learner is signed in, and the
+ *   session is kept on the device so the rest of the app knows who they are;
+ * - the project requires confirmation: the account exists but is not usable
+ *   until the emailed link is opened; the screen says so and points at Sign In;
+ * - the server refuses (including its 2-emails-an-hour limit): no account was
+ *   created, the reason is shown with a time to retry, and the learner may
+ *   explicitly choose to continue on this device only - never silently.
+ *
+ * Also: "Upload Academic Document" says it is unavailable when tapped; phone,
+ * date of birth, gender and country are optional and edited from the pencil on
+ * the review rows; step 1's button moves to step 2.
  */
 const LEVELS = ['1st Year', '2nd Year', '3rd Year', '4th Year', 'Internship Year', 'Graduate'];
 const DEPARTMENTS = [
@@ -128,6 +136,10 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
   const [role, setRole] = useState<RoleId | null>('Nursing Student');
   const [errors, setErrors] = useState<string[]>([]);
   const [created, setCreated] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [outcome, setOutcome] = useState<
+    { kind: 'check-email'; email: string } | { kind: 'error'; message: string } | null
+  >(null);
   const [notice, setNotice] = useState<string | null>(null);
   const [open, setOpen] = useState<null | 'level' | 'department' | 'year'>(null);
   const [editing, setEditing] = useState<string | null>(null);
@@ -153,7 +165,28 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
     setErrors(found);
     if (found.length === 0) setStep(4);
   };
-  const handleCreate = () => {
+  const saveLocalProfile = () =>
+    createProfile({
+      name,
+      email: email || undefined,
+      phone: phone || undefined,
+      dateOfBirth: dateOfBirth || undefined,
+      gender: gender || undefined,
+      country: country || undefined,
+      role: role ?? 'Other',
+      academic,
+      localPin: pin,
+    });
+
+  /** The learner chooses to stay on this device after the server refused. */
+  const continueOnDeviceOnly = () => {
+    saveLocalProfile();
+    setCreated(true);
+    navigation?.navigate('Main');
+  };
+
+  const handleCreate = async () => {
+    if (busy) return;
     if (!role) {
       setErrors(validateStep3(role));
       setStep(3);
@@ -165,19 +198,27 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
       setStep(1);
       return;
     }
-    createProfile({
-      name,
-      email: email || undefined,
-      phone: phone || undefined,
-      dateOfBirth: dateOfBirth || undefined,
-      gender: gender || undefined,
-      country: country || undefined,
-      role,
-      academic,
-      localPin: pin,
-    });
-    setCreated(true);
-    navigation?.navigate('Main');
+    if (!email.trim()) {
+      setErrors(['An email address is needed for the account.']);
+      setStep(1);
+      return;
+    }
+    setBusy(true);
+    setOutcome(null);
+    const result = await signUpStudent(email, pin);
+    setBusy(false);
+    if (!result.ok) {
+      setOutcome({ kind: 'error', message: result.reason });
+      return;
+    }
+    saveLocalProfile();
+    if (result.session) {
+      await saveStudentSession(result.session);
+      setCreated(true);
+      navigation?.navigate('Main');
+      return;
+    }
+    setOutcome({ kind: 'check-email', email: email.trim() });
   };
   const unavailable = (what: string) => setNotice(`${what} is not available yet.`);
   useEffect(() => {
@@ -223,7 +264,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
       <Input icon="mail-outline" value={email} onChangeText={(v) => { setEmail(v); setErrors([]); }} placeholder="Email Address" keyboardType="email-address" />
       <Input icon="school-outline" value={institution} onChangeText={setInstitution} placeholder="University / Institution" autoCapitalize="words" />
       <Input icon="card-outline" value={studentId} onChangeText={setStudentId} placeholder="Student / Staff ID" />
-      <Input icon="lock-closed-outline" value={pin} onChangeText={(v) => { setPin(v); setErrors([]); }} placeholder="Password" secure={!showPin} right={eye} />
+      <Input icon="lock-closed-outline" value={pin} onChangeText={(v) => { setPin(v); setErrors([]); }} placeholder="Password (8+ characters)" secure={!showPin} right={eye} />
       <Input icon="lock-closed-outline" value={confirmPin} onChangeText={(v) => { setConfirmPin(v); setErrors([]); }} placeholder="Confirm Password" secure={!showPin} right={eye} onSubmitEditing={goNextFromStep1} />
       <CTA label="Create Account" trailing="arrow-forward" onPress={goNextFromStep1} />
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
@@ -405,9 +446,29 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
         </Text>
       </Glass>
       {errors.length > 0 ? <Text style={{ color: '#FF8A8A', fontSize: 13, fontWeight: '700', textAlign: 'center' }}>{errors[0]}</Text> : null}
-      {navRow(() => setStep(3), handleCreate, created ? 'Created ✓' : 'Create Account')}
+      {outcome?.kind === 'check-email' ? (
+        <Glass style={{ padding: 14, gap: 8 }}>
+          <Text style={{ color: UI.cyan, fontSize: 13, fontWeight: '800' }}>Account created - one step left</Text>
+          <Text style={{ color: UI.text, fontSize: 12.5, lineHeight: 18 }}>
+            {`A confirmation link is on its way to ${outcome.email}. Open it, then sign in on the Welcome Back screen. Until you do, this device keeps your progress and nothing syncs.`}
+          </Text>
+          <CTA label="Go to Sign In" trailing="arrow-forward" onPress={() => navigation?.navigate('SignIn')} />
+        </Glass>
+      ) : null}
+      {outcome?.kind === 'error' ? (
+        <Glass style={{ padding: 14, gap: 8 }}>
+          <Text style={{ color: '#FF8A8A', fontSize: 13, fontWeight: '800' }}>No account was created</Text>
+          <Text style={{ color: UI.text, fontSize: 12.5, lineHeight: 18 }}>{outcome.message}</Text>
+          <CTA ghost label="Continue on this device only" onPress={continueOnDeviceOnly} />
+          <Text style={{ color: UI.muted, fontSize: 11, lineHeight: 16 }}>
+            On this device only: your progress stays here, no instructor can read it, and it does not follow you to
+            another browser.
+          </Text>
+        </Glass>
+      ) : null}
+      {navRow(() => setStep(3), () => void handleCreate(), busy ? 'Creating...' : created ? 'Created ✓' : 'Create Account')}
       <Text style={{ color: UI.muted, fontSize: 11, textAlign: 'center' }}>
-        Saved on this device only. Nothing is uploaded. It replaces any profile already here.
+        Creates your NurseVerse account. Your password is 8+ characters and also unlocks this device.
       </Text>
     </>
   );
