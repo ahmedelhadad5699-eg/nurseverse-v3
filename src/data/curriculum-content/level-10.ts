@@ -6292,7 +6292,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "القيء الصفراوي وغياب النبض الفخذي يحتاجان مراجعة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 2-day-old girl is being examined before discharge. She is feeding and passing urine. On examination her head has a soft swelling over the right side of the scalp that does not cross the middle line, there is a small white spot on her gum, and her hips open widely with a soft clunk on the left. Her mother asks if any of it is serious.",
+      patientAr: "بنت يومين بتتفحص قبل الخروج. بترضع وبتتبول. في الفحص راسها فيها تورم طري على ناحية اليمين من الفروة مش بيعدي خط النص، وفيه نقطة بيضا صغيرة على لثتها، ومفصل حوضها بيتفتح واسع مع طقة طرية على الشمال. أمها بتسأل هل فيه حاجة خطيرة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.9 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "140/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "48/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "2.9 kg, down 6%"
+        },
+        {
+          label: "Scalp swelling",
+          labelAr: "تورم الفروة",
+          value: "right side, not crossing midline"
+        },
+        {
+          label: "Hips",
+          labelAr: "مفصل الحوض",
+          value: "wide abduction, soft clunk left"
+        },
+        {
+          label: "Mouth",
+          labelAr: "البق",
+          value: "small white spots on the gum"
+        },
+        {
+          label: "Feeding",
+          labelAr: "الرضاعة",
+          value: "feeding well, 6 wet nappies"
+        }
+      ],
+      reasoningEn: "The newborn examination is done in a fixed order from head to foot so that nothing is skipped, and most of what it finds is normal and needs explaining rather than treating. A soft swelling over one side of the scalp that does not cross the middle line is blood under the scalp from the birth, and it settles over weeks; a swelling that crosses the middle line is a different thing and is watched more closely. The small white spots on the gum are common and harmless and are not rubbed or cut. The hip finding is the one that needs action: a clunk or a wide abduction on one side is the sign the protocol says to refer for, because a hip that is not in its socket is treatable now and much harder later. Saying which finding matters and which does not is the whole point of the examination.",
+      reasoningAr: "فحص المولود بيتعمل بترتيب ثابت من الراس للقدم عشان مفيش حاجة تتفوت، ومعظم اللي بيلاقيه طبيعي ومحتاج شرح مش علاج. تورم طري على ناحية من الفروة مش بيعدي خط النص = دم تحت الفروة من الولادة، وبيتحل في أسابيع؛ والتورم اللي بيعدي خط النص حاجة تانية وبيتراقب أقرب. النقط البيضا الصغيرة على اللثة شائعة وغير مؤذية ومش بتتدعك ولا بتتقطع. نتيجة الحوض هي اللي محتاجة تصرف: طقة أو فتح واسع في ناحية واحدة هي العلامة اللي البروتوكول بيقول تتحول، لأن الحوض اللي مش في مكانه بيتعالج دلوقتي وأصعب بكتير بعدين. قول أي نتيجة مهمة وأي واحدة لأ هو الهدف كله من الفحص.",
+      steps: [
+        {
+          en: "Examine in the order the protocol sets, head to foot, and record each finding with what you saw, because a skipped step is a missed finding.",
+          ar: "افحص بالترتيب اللي البروتوكول بيحدده، من الراس للقدم، وسجّل كل نتيجة باللي شوفته، لأن خطوة متفوتة نتيجة متفوتة."
+        },
+        {
+          en: "Report the hip finding to the doctor and ask for the referral the protocol names, and record that it was reported and to whom.",
+          ar: "بلّغ الطبيب بنتيجة الحوض واطلب التحويل اللي البروتوكول بيسميه، وسجّل إنه اتبلغ ولمين."
+        },
+        {
+          en: "Explain the scalp swelling plainly: what it is, that it settles, and the signs that mean it must be seen, without squeezing or needling it.",
+          ar: "اشرح تورم الفروة ببساطة: هو ايه، وإنه بيتحل، والعلامات اللي معناها لازم يتشاف، بدون عصر أو وخز."
+        },
+        {
+          en: "Explain the spots on the gum as common and harmless, and say clearly they are not to be rubbed or cut.",
+          ar: "اشرح النقط على اللثة كحاجة شائعة وغير مؤذية، وقول بوضوح إنها مش تتدعك ولا تتقطع."
+        },
+        {
+          en: "Cover the feeding, the nappies and the weight, and record the numbers, because they are the best evidence that the baby is well.",
+          ar: "غطِّ الرضاعة والحفاضات والوزن، وسجّل الأرقام، لأنها أفضل دليل إن البيبي كويس."
+        },
+        {
+          en: "Cover the cord, the skin and the hygiene as the protocol says, and record what was taught.",
+          ar: "غطِّ الحبل والجلد والنظافة زي ما البروتوكول بيقول، وسجّل اللي اتعلم."
+        },
+        {
+          en: "Cover the screening tests and the follow-up the protocol names, and record what was done and what is booked.",
+          ar: "غطِّ تحاليل التحري والمتابعة اللي البروتوكول بيسميها، وسجّل اللي اتعمل واللي محجوز."
+        },
+        {
+          en: "Give the parents the safety net: the signs that mean bring the baby the same day, and record that they can repeat them.",
+          ar: "ادي الأهل شبكة الأمان: العلامات اللي معناها هاتوا البيبي نفس اليوم، وسجّل إنهم يقدروا يكرروها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Needling or squeezing the scalp swelling.",
+          ar: "توخز أو تعصر تورم الفروة."
+        },
+        {
+          en: "Rubbing or cutting the spots on the gum.",
+          ar: "تدعك أو تقطع النقط على اللثة."
+        },
+        {
+          en: "Recording the hip finding and not referring it.",
+          ar: "تسجّل نتيجة الحوض وما تحولهاش."
+        },
+        {
+          en: "Telling the mother everything is normal without examining the hips.",
+          ar: "تقول للأم كله طبيعي بدون فحص الحوض."
+        },
+        {
+          en: "Discharging without recording the weight and the feeding.",
+          ar: "تخرج البيبي بدون تسجيل الوزن والرضاعة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A hip that clunks or cannot be abducted fully needs referral in the time the protocol sets, because early treatment works best.",
+          ar: "حوض بيعمل طقة أو مش بيتفتح كامل محتاج تحويل في المدة اللي البروتوكول بيحددها، لأن العلاج البدري بيشتغل أحسن."
+        },
+        {
+          en: "A scalp swelling that crosses the middle line, grows, or comes with pallor or poor feeding needs same-day review.",
+          ar: "تورم فروة بيعدي خط النص، أو بيكبر، أو معه شحوب أو رضاعة ضعيفة، محتاج مراجعة نفس اليوم."
+        },
+        {
+          en: "A temperature outside the range the protocol sets, poor feeding or fewer wet nappies needs same-day review.",
+          ar: "حرارة بره المدى اللي البروتوكول بيحدده، أو رضاعة ضعيفة، أو حفاضات أقل، محتاج مراجعة نفس اليوم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is the swelling on her head serious?",
+          qAr: "التورم اللي في راسها خطير؟",
+          a: "It is blood under the scalp from the birth, and it usually settles over a few weeks without treatment. It is not squeezed or drained. If it grows, or if she becomes pale or feeds poorly, she is seen the same day.",
+          aAr: "ده دم تحت الفروة من الولادة، وعادة بيتحل في كام أسبوع بدون علاج. مش بيتعصر ولا بيتصرف. لو كبر، أو بقت شاحبة أو رضاعتها ضعيفة، بتتشاف نفس اليوم."
+        },
+        {
+          q: "What are the white spots in her mouth?",
+          qAr: "النقط البيضا في بقها ايه؟",
+          a: "They are small collections that are common in newborns and harmless. They are not rubbed or cut, and they go on their own.",
+          aAr: "دي تجمعات صغيرة شائعة في المواليد وغير مؤذية. مش بتتدعك ولا بتتقطع، وبروحوا لوحدهم."
+        },
+        {
+          q: "What about the hip?",
+          qAr: "والحوض؟",
+          a: "That is the finding that needs checking further. A clunk or a hip that does not open fully on one side can mean the hip is not sitting properly in its socket, and it is referred because treatment started early works much better than treatment later.",
+          aAr: "دي النتيجة اللي محتاجة فحص أكتر. الطقة أو حوض مش بيتفتح كامل في ناحية ممكن تعني إن الحوض مش قاعد صح في مكانه، وبيتحول لأن العلاج اللي يبدأ بدري بيشتغل أحسن بكتير من المتأخر."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-028",
@@ -6392,7 +6530,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "أخر الحمام وراقب الحرارة بدقة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A newborn boy is brought to the clinic at 5 days because his mother says he feels cold and is feeding less. He was born at 36 weeks. He is in one vest and a thin blanket, the room is cool, and his hands and feet are cold to touch. He is quiet and not crying.",
+      patientAr: "مولود جاي العيادة في 5 أيام لأن أمه بتقول حاسساه بارد وبيرضع أقل. اتولد في الأسبوع 36. لابس فانلة واحدة وبطانية رقيقة، والأوضة ساقعة، وإيديه ورجليه باردة باللمس. هادي ومش بيعيط.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "35.8 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "168/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "62/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "95% on air"
+        },
+        {
+          label: "Blood glucose",
+          labelAr: "سكر الدم",
+          value: "2.4 mmol/L"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "2.4 kg, down 9%"
+        },
+        {
+          label: "Feeding",
+          labelAr: "الرضاعة",
+          value: "taking less, sleepy"
+        },
+        {
+          label: "Skin",
+          labelAr: "الجلد",
+          value: "cool, mottled, acrocyanosis"
+        }
+      ],
+      reasoningEn: "A newborn loses heat faster than an adult because his head is large compared with his body, he has little fat under the skin and he cannot shiver. A temperature of 35.8 with cold mottled skin, fast breathing and a low glucose is the picture of a baby who is too cold, and cold babies stop feeding, use up their glucose and breathe faster, which is exactly what is happening here. The treatment is warming in the way the protocol sets, with the skin to skin, the hat, the covering and a warm room, plus the glucose and the feeding, and the temperature is rechecked rather than assumed to have corrected. A preterm baby has even less reserve, which is why the temperature is checked on a schedule and not when someone notices.",
+      reasoningAr: "المولود بيفقد الحرارة أسرع من الكبير لأن راسه كبيرة بالنسبة لجسمه، والدهن تحت جلده قليل، ومش قادر يرتجف. حرارة 35.8 مع جلد بارد مبرقش وتنفس سريع وسكر واطي هي صورة بيبي بارد أكتر من اللازم، والبيبي البارد بيبطّل الرضاعة وبيستهلك سكره وبيتنفس أسرع، وده بالظبط اللي بيحصل هنا. العلاج تدفئة بالطريقة اللي البروتوكول بيحددها، بالتلامس الجلدي والطاقية والغطا والأوضة الدافية، مع السكر والرضاعة، والحرارة بتتعاد مش بتفترض إنها اتصلحت. البيبي المبكر عنده احتياطي أقل، وعشان كده الحرارة بتتفحص بجدول مش لما حد يلاحظ.",
+      steps: [
+        {
+          en: "Take and record the temperature by the route the protocol names, and report the low reading at once, because a cold newborn is a baby at risk.",
+          ar: "خد وسجّل الحرارة بالطريق اللي البروتوكول بيسميه، وبلّغ عن القراية الواطية فورًا، لأن المولود البارد بيبي في خطر."
+        },
+        {
+          en: "Warm him the way the protocol sets: skin to skin with his mother, a hat, dry covering and a warm room, and record the method and the time.",
+          ar: "دفّيه بالطريقة اللي البروتوكول بيحددها: تلامس جلدي مع أمه، وطاقية، وغطا ناشف، وأوضة دافية، وسجّل الطريقة والوقت."
+        },
+        {
+          en: "Recheck the temperature at the interval the protocol sets and record it, and report a temperature that does not come up.",
+          ar: "أعد قياس الحرارة في الفاصل اللي البروتوكول بيحدده وسجّلها، وبلّغ عن حرارة مش بتطلع."
+        },
+        {
+          en: "Check the glucose as the protocol says and report a value below the range it sets, and cover the feeding and the glucose plan the doctor orders.",
+          ar: "افحص السكر زي ما البروتوكول بيقول وبلّغ عن قيمة تحت المدى اللي بيحدده، وغطِّ الرضاعة وخطة السكر اللي الطبيب بيطلبها."
+        },
+        {
+          en: "Monitor the breathing, the heart rate and the saturation at the interval the protocol sets and record them, because a cold baby breathes fast and can tire.",
+          ar: "راقب التنفس والنبض والتشبع في الفاصل اللي البروتوكول بيحدده وسجّلهم، لأن البيبي البارد بيتنفس سريع وممكن يتعب."
+        },
+        {
+          en: "Cover the feeding support: waking him for feeds, the position, the attachment and the frequency, and record the intake and the nappies.",
+          ar: "غطِّ دعم الرضاعة: يصحى للرضعات، والوضعية، والالتقام، والتكرار، وسجّل المدخول والحفاضات."
+        },
+        {
+          en: "Teach the parents the warming they can do at home, the room temperature the protocol names, the clothing and the checking, in words they can repeat.",
+          ar: "علّم الأهل التدفئة اللي يعملوها في البيت، وحرارة الأوضة اللي البروتوكول بيسميها، واللبس والفحص، بكلام يقدروا يكرروه."
+        },
+        {
+          en: "Record the plan, the review point and the safety net, and check they can repeat the signs that mean bring him back.",
+          ar: "سجّل الخطة ونقطة المراجعة وشبكة الأمان، واتأكد إنهم يقدروا يكرروا العلامات اللي معناها رجّعوه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Wrapping him in several blankets and not checking his temperature again.",
+          ar: "تلفه في كذا بطانية وما تفحصش حرارته تاني."
+        },
+        {
+          en: "Giving a hot bath to warm him quickly.",
+          ar: "تعمله حمام سخن عشان يدفى بسرعة."
+        },
+        {
+          en: "Feeding him without checking the glucose and the temperature.",
+          ar: "ترضعه بدون فحص السكر والحرارة."
+        },
+        {
+          en: "Assuming he is cold because the room is cold and not measuring.",
+          ar: "تفترض إنه بارد لأن الأوضة ساقعة وما تقيسش."
+        },
+        {
+          en: "Telling the mother to put him in a warmer room and come back if worried.",
+          ar: "تقول لأمه تحطه في أوضة أدفى وترجع لو قلقت."
+        }
+      ],
+      escalate: [
+        {
+          en: "A temperature that does not come up after warming, or a temperature below the range the protocol sets, needs same-day review.",
+          ar: "حرارة مش بتطلع بعد التدفئة، أو حرارة تحت المدى اللي البروتوكول بيحدده، محتاجة مراجعة نفس اليوم."
+        },
+        {
+          en: "A low glucose that does not correct with feeding, or a baby who becomes floppy or stops responding, needs immediate review.",
+          ar: "سكر واطي مش بيتصلح بالرضاعة، أو بيبي بقى رخو أو بطّل يستجيب، محتاج مراجعة فورية."
+        },
+        {
+          en: "Fast breathing with recession, or a saturation that falls, needs immediate review.",
+          ar: "تنفس سريع مع سحب، أو تشبع بينزل، محتاج مراجعة فورية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does being cold matter so much for a baby?",
+          qAr: "البرودة بتفرق كده ليه عند البيبي؟",
+          a: "Because a newborn loses heat quickly and has little reserve. When he is cold he uses energy to keep warm, his glucose falls, he stops feeding and his breathing gets faster, so being cold makes everything else worse.",
+          aAr: "لأن المولود بيفقد الحرارة بسرعة وعنده احتياطي قليل. لما يبرد بيصرف طاقة عشان يدفى، وسكره بينزل، وبيبطّل الرضاعة، وتنفسه بيبقى أسرع، فالبرودة بتوحّش كل حاجة تانية."
+        },
+        {
+          q: "Can I just use more blankets?",
+          qAr: "أقدر أحط بطاطين أكتر وخلاص؟",
+          a: "Blankets help, but the most effective warming for a newborn is skin to skin with his mother plus a hat and a warm room, and the temperature is measured again afterwards. Too many covers without checking can hide a temperature that is still low.",
+          aAr: "البطاطين بتساعد، لكن أنفع تدفئة للمولود هي التلامس الجلدي مع أمه مع طاقية وأوضة دافية، والحرارة بتتقاس تاني بعدها. غطا كتير بدون قياس ممكن يخفي حرارة لسه واطية."
+        },
+        {
+          q: "How warm should the room be?",
+          qAr: "الأوضة تكون دافية قد ايه؟",
+          a: "The clinic will give you the range it uses for a baby this age, and the rule is to check by touch and with a thermometer rather than guess. The baby is dressed for the room he is in, with a hat for the first days.",
+          aAr: "العيادة هتديك المدى اللي بتستخدمه لبيبي في السن ده، والقاعدة إنك تتأكد باللمس وبالترمومتر مش بالتخمين. البيبي بيتلبس حسب الأوضة اللي هو فيها، مع طاقية في أول أيام."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-029",
