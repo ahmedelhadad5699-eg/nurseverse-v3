@@ -8492,7 +8492,136 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "راجع السجل عند التسليم والجولات"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "It is 16:10 on the first day after a woman's abdominal surgery. The chart shows her 14:00 IV antibiotic with no signature and no time. She tells you the other nurse gave her a bag 'about two o'clock'. There is an empty bag in the bin with today's date on the label, and the nurse who was on at 14:00 has gone home. Her temperature is 38.1 and she has a drain in place.",
+      patientAr: "الساعة 4:10 بعد الضهر في أول يوم بعد عملية بطن لسيدة. الكارت بيوري المضاد الحيوي الوريدي بتاع الساعة 2 بدون توقيع وبدون وقت. بتقولك الممرضة التانية ادتها كيس \"حوالي الساعة 2\". في سلة المهملات كيس فاضي عليه تاريخ النهاردة، والممرضة اللي كانت في الوردية الساعة 2 مشيت. حرارتها 38.1 وعندها درناج.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "38.1 C"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "118/74 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Pain score",
+          labelAr: "درجة الألم",
+          value: "4/10"
+        },
+        {
+          label: "Chart at 14:00",
+          labelAr: "كارت الساعة 2",
+          value: "no signature, no time"
+        }
+      ],
+      reasoningEn: "The record is the only thing that crosses a shift. An unsigned dose looks, to the next nurse, exactly like a dose that was never given, and giving it again on that basis is a double dose caused by a missing signature. When you find a gap you do not fill it in and you do not give the dose: you establish what happened from the patient, the packaging and the person who was there, then you tell the prescriber and record the gap honestly as a late entry with the time you wrote it.",
+      reasoningAr: "السجل هو الحاجة الوحيدة اللي بتعدي بين الورديات. الجرعة غير الموقعة بتبان للممرضة اللي بعدك بالظبط زي جرعة ما اتعطتش، وإعطاؤها تاني على الأساس ده جرعة مضاعفة سببها توقيع ناقص. لما تلاقي فراغ، ما تملاهوش وما تدّيش الجرعة: تتأكد حصل ايه من المريضة، ومن التغليف، ومن اللي كان موجود، وبعدها تبلّغ الطبيب وتسجل الفراغ بأمانة كتسجيل متأخر بالساعة اللي كتبته فيها.",
+      steps: [
+        {
+          en: "Do not give the 14:00 dose. Ask her in plain words what she has had, when, and whether she remembers a bag or a flush, because she is the one person who was there.",
+          ar: "ما تدّيش جرعة الساعة 2. اسألها بكلام بسيط خدت ايه، وامتى، وهل فاكرة كيس أو غسيل، لأنها الشخص الوحيد اللي كان موجود."
+        },
+        {
+          en: "Look for physical evidence: the empty bag or vial with the label and date, the trolley record, the pharmacy dispensing log, and any pump history.",
+          ar: "دوّر على دليل مادي: الكيس أو الأمبولة الفاضية بالليبل والتاريخ، وسجل الترولي، وسجل الصرف من الصيدلية، وسجل أي مضخة."
+        },
+        {
+          en: "Contact the nurse who was on at 14:00 and ask for a factual account of what she gave and when. Do not accept 'I think I gave it' as a record.",
+          ar: "كلّم الممرضة اللي كانت في وردية الساعة 2 واسألها عن حساب وقائعي اتعطى ايه وامتى. ما تقبلش \"أعتقد إني اديتها\" كسجل."
+        },
+        {
+          en: "Tell the nurse in charge and the prescriber before any further dose, and ask two questions: what to do about the next scheduled dose, and what to watch for if it did go in twice.",
+          ar: "بلّغ مسؤول الوردية والطبيب قبل أي جرعة تانية، واسأل سؤالين: نعمل ايه في الجرعة الجاية، ونراقب ايه لو اتعطت مرتين فعلًا."
+        },
+        {
+          en: "Record what you found and what you did as a late entry with the time you are writing it, signed by you. Never backdate an entry to look as though it was written at 14:00.",
+          ar: "سجّل اللي لقيته واللي عملته كتسجيل متأخر بالساعة اللي بتكتب فيها، وموقّع منك. ما تأرّخش التسجيل عشان يبان مكتوب الساعة 2."
+        },
+        {
+          en: "Report it through the incident system: an unrecorded administration is a documentation event with a patient risk attached, and the report is what shows the pattern if it happens again.",
+          ar: "بلّغ عنه في نظام الحوادث: إعطاء غير مسجل حدث توثيقي وراه خطر على المريض، والتبليغ هو اللي بيوري النمط لو اتكرر."
+        },
+        {
+          en: "From now on record at the bedside the moment the dose is given, with the time, dose, route, site and your signature, and the second checker where the policy requires one.",
+          ar: "من دلوقتي سجّل عند السرير في لحظة إعطاء الجرعة، بالوقت والجرعة والطريق والمكان وتوقيعك، والمُراجع التاني لو السياسة بتطلبه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving the dose 'just in case' because it is due and the chart is blank.",
+          ar: "تدي الجرعة \"احتياطي\" لأنها مستحقة والكارت فاضي."
+        },
+        {
+          en: "Writing the 14:00 entry yourself, or signing for a colleague who is not there.",
+          ar: "تكتب تسجيل الساعة 2 بنفسك، أو توقّع عن زميلة مش موجودة."
+        },
+        {
+          en: "Backdating the entry so the chart looks tidy for the audit.",
+          ar: "تأرّخ التسجيل بتاريخ قديم عشان الكارت يبان مرتب للمراجعة."
+        },
+        {
+          en: "Treating the patient's memory as proof and skipping the packaging and the nurse.",
+          ar: "تعتبر كلام المريضة دليل وتتخطى التغليف والممرضة."
+        },
+        {
+          en: "Leaving a sticky note on the chart instead of documenting and reporting.",
+          ar: "تسيب ورقة لاصقة على الكارت بدل التوثيق والتبليغ."
+        }
+      ],
+      escalate: [
+        {
+          en: "A temperature of 38.1 with a rising pulse, falling blood pressure or a falling urine output after abdominal surgery needs the doctor now, because infection is the thing to exclude first.",
+          ar: "حرارة 38.1 مع نبض بيزيد، أو ضغط بينزل، أو بول بيقل بعد عملية بطن محتاج الطبيب حالًا، لأن العدوى أول حاجة تتشال."
+        },
+        {
+          en: "A possible double dose of a drug with a narrow margin needs the prescriber in the same hour, with the drug, the dose and the times you established.",
+          ar: "جرعة مضاعفة محتملة لدواء هامشه ضيق محتاجة الطبيب في نفس الساعة، بالدواء والجرعة والأوقات اللي أثبتتها."
+        },
+        {
+          en: "A pattern of unsigned or unrecorded doses on the same ward is a system problem and goes to the nurse in charge, not to one person's memory.",
+          ar: "نمط من الجرعات غير الموقعة أو غير المسجلة في نفس القسم مشكلة نظام ويروح لمسؤول الوردية، مش لذاكرة شخص واحد."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is an unsigned dose treated as a dose that may not have been given?",
+          qAr: "ليه الجرعة غير الموقعة بتتعامل كأنها ممكن ما اتعطتش؟",
+          a: "Because that is exactly what the next nurse can see, and repeating a dose is more dangerous than waiting a short time to confirm one. The record is the shared truth, and when it fails you rebuild the truth from evidence.",
+          aAr: "لأن ده بالظبط اللي الممرضة اللي بعدك شايفاه، وتكرار الجرعة أخطر من الاستنى شوية للتأكد. السجل هو الحقيقة المشتركة، ولما يفشل تبني الحقيقة من الدليل."
+        },
+        {
+          q: "Why not just fill in the missing entry afterwards?",
+          qAr: "ليه ما تملاش التسجيل الناقص بعدين؟",
+          a: "Because a record written later as if it was written at the time is a false record, and it hides the very problem that caused the risk. A late entry with its real time and your signature keeps the chart honest and still tells the story.",
+          aAr: "لأن سجل مكتوب بعدين كأنه مكتوب في وقته سجل كاذب، وبيخفي المشكلة نفسها اللي عملت الخطر. التسجيل المتأخر بوقته الحقيقي وتوقيعك بيحفظ أمانة الكارت وبيحكي الحكاية برضه."
+        },
+        {
+          q: "What does the empty bag change about your next step?",
+          qAr: "الكيس الفاضي بيغيّر ايه في خطوتك الجاية؟",
+          a: "It moves the question from 'did anyone give it' to 'it was probably given, so do not repeat it'. Then the prescriber decides about the next dose and what to monitor, and you document the evidence you used.",
+          aAr: "بينقل السؤال من \"هل حد ادّاها\" لـ \"غالبًا اتعطت، فما تتكررش\". وبعدها الطبيب بيقرر في الجرعة الجاية والمراقبة، وانت بتسجل الدليل اللي استخدمته."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-041",
@@ -8593,7 +8722,141 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "المراقبة تحول الإعطاء إلى علاج"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 76-year-old man is on the ward with pneumonia. He is on twelve regular medicines, including metformin, ramipril, spironolactone and a course of IV gentamicin. His creatinine was 96 last month and is 210 today. His potassium is 5.9. He has passed only 20 mL of urine in the last hour, his temperature is 38.6 and his saturation is 91% on air.",
+      patientAr: "راجل 76 سنة في القسم بالالتهاب رئة. بياخد 12 دواء مستمر، منهم ميتفورمين، وراميبريل، وسبيرونولاكتون، وكورس جنتاميسين وريدي. الكرياتينين كان 96 الشهر اللي فات والنهاردة 210. البوتاسيوم 5.9. عمل 20 مللي بول بس في آخر ساعة، وحرارته 38.6 وتشبعه 91% على الهوا.",
+      vitals: [
+        {
+          label: "Creatinine today",
+          labelAr: "الكرياتينين النهاردة",
+          value: "210 umol/L"
+        },
+        {
+          label: "Creatinine last month",
+          labelAr: "الكرياتينين الشهر الماضي",
+          value: "96 umol/L"
+        },
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "5.9 mmol/L"
+        },
+        {
+          label: "Urine output",
+          labelAr: "البول",
+          value: "20 mL in the last hour"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "38.6 C"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "91% on air"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "104/66 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "104/min"
+        }
+      ],
+      reasoningEn: "A creatinine that has more than doubled in a month changes the dose, and sometimes the choice, of almost every drug on his list. Several of these are now working against him: metformin in acute kidney injury, gentamicin adding to the injury it is meant to treat, and an ACE inhibitor with a potassium-sparing diuretic on a potassium of 5.9. This is one patient with one list, so the review happens as a whole with the prescriber - not twelve separate decisions made by whoever notices one of them.",
+      reasoningAr: "كرياتينين اتضاعف أكتر من مرة في شهر بيغيّر جرعة، وأحيانًا اختيار، كل دواء تقريبًا في قايمته. كذا واحد منهم بقى بيشتغل ضده: الميتفورمين في إصابة كلية حادة، والجنتاميسين بيزوّد الإصابة اللي المفروض يعالجها، ومثبط الإنزيم مع مدر حافظ للبوتاسيوم وبوتاسيوم 5.9. ده مريض واحد بقايمة واحدة، فالمراجعة بتحصل ككل مع الطبيب - مش 12 قرار منفصل من اللي يلاحظ واحد منهم.",
+      steps: [
+        {
+          en: "Put the whole list on one page with the dose, route, frequency and the reason each drug is being given. Anything with no clear reason gets flagged.",
+          ar: "حط القايمة كلها في صفحة واحدة بالجرعة والطريق والتكرار وسبب كل دواء. أي حاجة ملهاش سبب واضح تتعلم عليها."
+        },
+        {
+          en: "Put today's creatinine and the estimated kidney function next to his baseline from last month, with the date the change happened, and mark which drugs are cleared by the kidney.",
+          ar: "حط كرياتينين النهاردة ووظيفة الكلى التقديرية جنب خط الأساس بتاع الشهر اللي فات، مع تاريخ التغيير، وعلّم الأدوية اللي بتتخلص عن طريق الكلى."
+        },
+        {
+          en: "Flag the immediate ones to the prescriber now: metformin in acute kidney injury, gentamicin with a rising creatinine, and ramipril with spironolactone on a potassium of 5.9.",
+          ar: "بلّغ الطبيب حالًا بالحاجات الفورية: ميتفورمين في إصابة كلية حادة، وجنتاميسين مع كرياتينين بيزيد، وراميبريل مع سبيرونولاكتون وبوتاسيوم 5.9."
+        },
+        {
+          en: "Measure the urine output hourly and the fluid balance with it, because that is the kidney reporting on itself, and weigh him daily.",
+          ar: "قيس البول كل ساعة وميزان السوائل معاه، لأن ده تقرير الكلى عن نفسها، ووزنه يوميًا."
+        },
+        {
+          en: "Check the rest of the load that is not on the prescription: painkillers he buys, herbal products, and any sedative that would make him more confused with a failing kidney.",
+          ar: "اتشيك على باقي الحمل اللي مش على الروشتة: مسكنات بيشتريها، وأعشاب، وأي مهدئ هيزوّد تشوشه مع كلية بتفشل."
+        },
+        {
+          en: "Ask for the plan in writing: which drugs to hold, which to dose-adjust, which need blood levels, and when the next set of bloods is due.",
+          ar: "اطلب الخطة مكتوبة: أنهي أدوية تتوقف، وأنهي تتعاير جرعتها، وأنهي محتاجة مستويات في الدم، والتحاليل الجاية امتى."
+        },
+        {
+          en: "Tell him and his family which medicines changed and why, and make sure the discharge list matches the boxes he leaves with.",
+          ar: "قوله هو وأهله أنهي أدوية اتغيرت وليه، واتأكد إن قايمة الخروج مطابقة للعلب اللي هيمشي بيها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Adjusting a dose yourself because the kidney function is low.",
+          ar: "تعدّل جرعة بنفسك لأن وظايف الكلى واطية."
+        },
+        {
+          en: "Assuming the pharmacy will catch it, so the list never gets reviewed as a whole.",
+          ar: "تفترض إن الصيدلية هتمسكها، فالقايمة ما تتراجعش ككل."
+        },
+        {
+          en: "Holding the antibiotic because the kidneys are bad, which under-treats the pneumonia that is making him worse.",
+          ar: "توقف المضاد الحيوي لأن الكلى وحشة، فبتعالج الالتهاب الرئوي اللي بيعكّسه ناقص."
+        },
+        {
+          en: "Missing the potassium because you were focused on the creatinine.",
+          ar: "تفوّت البوتاسيوم لأنك مركز على الكرياتينين."
+        },
+        {
+          en: "Restarting metformin at discharge without checking the kidney function again.",
+          ar: "ترجّع الميتفورمين عند الخروج بدون مراجعة وظايف الكلى تاني."
+        }
+      ],
+      escalate: [
+        {
+          en: "A potassium above 6, or any ECG change such as tall peaked T waves or a widening QRS, needs immediate medical review.",
+          ar: "بوتاسيوم فوق 6، أو أي تغير في رسم القلب زي موجة T عالية مدببة أو اتساع QRS، محتاج مراجعة طبية فورية."
+        },
+        {
+          en: "Urine output below half a millilitre per kilo per hour for two hours, or a creatinine rising by more than about 26 micromol per litre in 48 hours, meets the recognised acute kidney injury definition and needs the prescriber now.",
+          ar: "بول أقل من نص مللي لكل كيلو في الساعة لمدة ساعتين، أو كرياتينين بيزيد أكتر من حوالي 26 ميكرومول في اللتر في 48 ساعة، بيحقق تعريف إصابة الكلى الحادة المعروف ومحتاج الطبيب حالًا."
+        },
+        {
+          en: "A falling saturation, a rising oxygen requirement, or a blood pressure that is dropping means the pneumonia is winning and this is an emergency, not a drug review.",
+          ar: "تشبع بينزل، أو احتياج أكسجين بيزيد، أو ضغط بينزل معناه إن الالتهاب الرئوي بيكسب وده طارئ، مش مراجعة أدوية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is the whole list reviewed at once instead of drug by drug?",
+          qAr: "ليه القايمة كلها تتراجع مرة واحدة مش دواء دواء؟",
+          a: "Because the kidney change alters several drugs at the same time, and fixing one while leaving the others creates a new combination nobody assessed. One list, one plan, one prescriber decision.",
+          aAr: "لأن تغير الكلى بيغيّر كذا دواء في نفس الوقت، وتصليح واحد وسيب الباقي بيعمل تركيبة جديدة محدش قيّمها. قايمة واحدة، وخطة واحدة، وقرار طبيب واحد."
+        },
+        {
+          q: "Why does the nurse not just hold the metformin?",
+          qAr: "ليه الممرضة ما توقفش الميتفورمين وخلاص؟",
+          a: "Because holding a drug is a prescribing decision with its own plan for restarting, and it has to be recorded and handed over. What the nurse owns is noticing it, flagging it clearly with the numbers, and making sure the decision is made tonight.",
+          aAr: "لأن وقف دواء قرار وصف له خطة رجوع، ولازم يتسجل ويتسلّم. اللي تملكه الممرضة إنها تلاحظه، وترفعه بوضوح بالأرقام، وتتأكد إن القرار اتاخد الليلة."
+        },
+        {
+          q: "Why is the urine output more useful than the creatinine today?",
+          qAr: "ليه البول أنفع من الكرياتينين النهاردة؟",
+          a: "Because creatinine lags behind the injury by hours to days, while the hourly urine output shows you what the kidney is doing now. That is why both are recorded together.",
+          aAr: "لأن الكرياتينين بيتأخر عن الإصابة بساعات لأيام، بينما البول بالساعة بيوريك الكلى بتعمل ايه دلوقتي. عشان كده الاتنين بيتسجلوا مع بعض."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-042",
@@ -8694,6 +8957,140 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "اختر الجواب الآمن وامضِ"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "It is 03:10 on an orthopaedic ward with one nurse for twenty patients. A 79-year-old woman admitted with a fractured hip is due her IV antibiotic. Her chart shows a 22:00 dose with no signature. Her penicillin label says 'rash' with no detail. She takes warfarin and her INR tonight is 5.2. Her temperature is 38.9, pulse 112, blood pressure 96/58, respiratory rate 24, saturation 93% on air, and she has passed 15 mL of urine in the last hour. Her kidney function is low, with an eGFR of 24.",
+      patientAr: "الساعة 3:10 في قسم عظام بممرضة واحدة لعشرين مريض. سيدة 79 سنة اتقبلت بكسر في الحوض وجرعة المضاد الحيوي الوريدي مستحقة. كارت الجرعة بتاع 10 بالليل بدون توقيع. وسم البنسلين مكتوب \"طفح\" بدون تفاصيل. بتاخد وارفارين وتحليل السيولة الليلة 5.2. حرارتها 38.9، والنبض 112، والضغط 96/58، والتنفس 24، والتشبع 93% على الهوا، وعملت 15 مللي بول في آخر ساعة. وظايف كلىها واطية، الـ eGFR 24.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "38.9 C"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "112/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "96/58 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "93% on air"
+        },
+        {
+          label: "Urine output",
+          labelAr: "البول",
+          value: "15 mL in the last hour"
+        },
+        {
+          label: "INR",
+          labelAr: "تحليل السيولة",
+          value: "5.2"
+        },
+        {
+          label: "eGFR",
+          labelAr: "وظائف الكلى",
+          value: "24 mL/min/1.73m2"
+        }
+      ],
+      reasoningEn: "This is the level in one night: the numbers say the patient is deteriorating, the record is unclear, and you are the only nurse there. One principle decides the order - assess and escalate what can kill her tonight before you touch the paperwork. A temperature of 38.9 with a pulse of 112, a systolic of 96, a respiratory rate of 24 and a falling urine output is a deteriorating patient, and that comes before the unsigned 22:00 dose, the allergy label and the drug list.",
+      reasoningAr: "ده المستوى في ليلة واحدة: الأرقام بتقول المريضة بتتدهور، والسجل مش واضح، وانت الممرضة الوحيدة. مبدأ واحد بيحدد الترتيب - قيّم وصعّد اللي ممكن يقتلها الليلة قبل ما تلمس الورق. حرارة 38.9 مع نبض 112، وانقباضي 96، وتنفس 24، وبول بينزل = مريضة بتتدهور، وده قبل الجرعة غير الموقعة بتاعة 10، وقبل وسم الحساسية، وقبل قايمة الأدوية.",
+      steps: [
+        {
+          en: "Go to her first and assess: airway, breathing, circulation, conscious level, and a full set of observations, with oxygen to the target range her condition calls for and continuous monitoring.",
+          ar: "روح لها الأول وقيّم: مجرى الهوا، والتنفس، والدورة، ودرجة الوعي، وملاحظات كاملة، وأكسجين للمدى المستهدف اللي حالتها بتطلبه، ومراقبة مستمرة."
+        },
+        {
+          en: "Recognise this as a deteriorating patient and escalate now, not at the 06:00 round: give the doctor on call the numbers and start the sepsis pathway your hospital uses.",
+          ar: "اعترف إنها مريضة بتتدهور وصعّد حالًا، مش في جولة 6 الصبح: ودّي للطبيب النايب الأرقام وابدأ مسار الإنتان اللي مستشفاك بتستخدمه."
+        },
+        {
+          en: "Do not give the 03:10 dose until the 22:00 record is resolved. Check the empty packaging, the trolley record and the nurse who gave it, exactly as you would at midday.",
+          ar: "ما تدّيش جرعة 3:10 لحد ما تسجيل 10 يتوضح. اتشيك على التغليف الفاضي، وسجل الترولي، والممرضة اللي ادتها، بالظبط زي ما كنت هتعمل نص النهار."
+        },
+        {
+          en: "Tell the doctor about the INR of 5.2 tonight, hold the anticoagulant pending that decision, and do not give reversal treatment yourself.",
+          ar: "بلّغ الطبيب بتحليل السيولة 5.2 الليلة، ووقف مضاد التجلط لحد القرار، وما تدّيش علاج عكسي بنفسك."
+        },
+        {
+          en: "Clarify the penicillin label before anything is given: what happened, how soon after the dose, and whether she has had a penicillin since. The prescriber decides whether to give it, and the spreading wound is part of that decision.",
+          ar: "وضّح وسم البنسلين قبل أي إعطاء: حصل ايه، وبعد الجرعة بكام، وهل خدت بنسلين بعدها. الطبيب هو اللي يقرر الإعطاء، والجرح المنتشر جزء من القرار."
+        },
+        {
+          en: "Check every drug on her chart against an eGFR of 24, starting with the antibiotic and the analgesia, and ask for doses that match her kidneys tonight rather than tomorrow.",
+          ar: "راجع كل دواء في كارتا مقابل eGFR 24، وابدأ بالمضاد الحيوي والمسكنات، واطلب جرعات تناسب كلاها الليلة مش بكرة."
+        },
+        {
+          en: "Document as you go, at the time, and hand over in writing: the observations and the escalation, the unresolved 22:00 record, the INR, the allergy question and the renal dosing. Nothing in this night goes home in your head.",
+          ar: "سجّل وانت ماشي، في الوقت، وسلّم كتابةً: الملاحظات والتصعيد، وتسجيل 10 اللي لسه مش متوضح، وتحليل السيولة، وسؤال الحساسية، وجرعات الكلى. مفيش حاجة من الليلة دي تمشي في دماغك."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving the antibiotic because it is due and the chart is probably signed, when the patient is deteriorating and the record is not clear.",
+          ar: "تدي المضاد الحيوي لأنها مستحقة والكارت غالبًا متوقّع، والمريضة بتتدهور والسجل مش واضح."
+        },
+        {
+          en: "Starting the paperwork and the phone calls before seeing the patient.",
+          ar: "تبدأ الورق والتليفونات قبل ما تشوف المريضة."
+        },
+        {
+          en: "Deciding the allergy label is false and giving the drug, or deciding it is true and withholding treatment for a spreading infection without telling the doctor.",
+          ar: "تقرر إن وسم الحساسية غلط وتدي الدواء، أو تقرر إنه صح وتحرمها من علاج عدوى منتشرة بدون ما تبلّغ الطبيب."
+        },
+        {
+          en: "Giving a standard dose to a patient with an eGFR of 24 because that is what the chart says.",
+          ar: "تدي جرعة عادية لمريضة الـ eGFR بتاعها 24 لأن ده اللي مكتوب في الكارت."
+        },
+        {
+          en: "Leaving the whole night's problems for the morning round because she is 'stable for now'.",
+          ar: "تسيب مشاكل الليلة كلها لجولة الصبح لأنها \"مستقرة دلوقتي\"."
+        }
+      ],
+      escalate: [
+        {
+          en: "A systolic below 90 with a pulse above 100 and a temperature above 38 needs the deteriorating patient pathway now, with the doctor at the bedside.",
+          ar: "انقباضي أقل من 90 مع نبض فوق 100 وحرارة فوق 38 محتاج مسار المريض المتدهور حالًا، والطبيب عند السرير."
+        },
+        {
+          en: "An INR above 5 with any bleeding, or a fall with a head strike, needs urgent medical review, and a hip fracture patient cannot be assumed not to have bled.",
+          ar: "تحليل سيولة فوق 5 مع أي نزيف، أو وقعة على الراس، محتاج مراجعة طبية عاجلة، ومريضة كسر حوض مش ممكن نفترض إنها ما نزفتش."
+        },
+        {
+          en: "Urine output below half a millilitre per kilo per hour, or a rising oxygen requirement, means the deterioration is progressing and the senior clinician needs to know before the shift ends.",
+          ar: "بول أقل من نص مللي لكل كيلو في الساعة، أو احتياج أكسجين بيزيد، معناه إن التدهور بيتقدم والطبيب الأكبر لازم يعرف قبل نهاية الوردية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What single principle decides the order of everything tonight?",
+          qAr: "أنهي مبدأ واحد بيحدد ترتيب كل حاجة الليلة؟",
+          a: "Assess and escalate what can kill her in the next hour first; the record, the label and the list can wait the few minutes it takes to see her and call. Correctness of the paperwork never outranks the patient in front of you.",
+          aAr: "قيّم وصعّد اللي ممكن يقتلها في الساعة الجاية الأول؛ السجل، والوسم، والقايمة يستنوا الدقايق اللي هتشوفها فيها وتتصل. صحة الورق ما بتسبقش المريضة اللي قدامك أبدًا."
+        },
+        {
+          q: "Why does an unclear record mean no dose, even at 03:10?",
+          qAr: "ليه السجل غير الواضح معناه مفيش جرعة، حتى الساعة 3:10؟",
+          a: "Because the risk of a double dose does not change with the clock. What changes is how long you have to confirm it, and tonight you confirm it while the doctor is being called for the deterioration anyway.",
+          aAr: "لأن خطر الجرعة المضاعفة مش بيتغير بالساعة. اللي بيتغير هو قد ايه عندك وقت تتأكد، والليلة هتتأكد وانت بتكلّم الطبيب للتدهور أصلًا."
+        },
+        {
+          q: "Why is the renal function part of tonight and not a note for the team?",
+          qAr: "ليه وظايف الكلى جزء من الليلة مش ملاحظة للفريق؟",
+          a: "Because the doses you are about to give are the ones affected. An eGFR of 24 with a standard dose can turn a treatable infection into a toxic level, and the decision has to be made before the drug goes in.",
+          aAr: "لأن الجرعات اللي هتتعطى هي المتأثرة. eGFR 24 مع جرعة عادية ممكن يحوّل عدوى قابلة للعلاج لمستوى سام، والقرار لازم يتاخد قبل ما الدواء يدخل."
+        }
+      ]
+    }
   }
 ];
