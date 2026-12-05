@@ -208,7 +208,10 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
         </Hero>
         {photo ? (
           <View style={{ marginTop: 12 }}>
-            <Image source={photo.src} style={{ width: '100%', height: 190, borderRadius: 18 }} resizeMode="cover" accessibilityLabel="Lesson photo" />
+            {/* Full 16:9 frame, capped on wide screens so the whole scene stays visible. */}
+            <View style={{ width: '100%', maxWidth: 900, alignSelf: 'center' }}>
+              <Image source={photo.src} style={{ width: '100%', aspectRatio: 16 / 9, borderRadius: 18 }} resizeMode="cover" accessibilityLabel="Lesson photo" />
+            </View>
             <Text style={{ color: UI.muted, fontSize: 11, marginTop: 4 }}>{photo.credit}</Text>
           </View>
         ) : null}

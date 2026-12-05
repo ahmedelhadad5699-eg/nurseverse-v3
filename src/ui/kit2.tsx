@@ -37,12 +37,18 @@ export function Glass({ children, style, glow }: { children: React.ReactNode; st
 export function Hero({ children, colors = ['#0B6E99', '#0A3E73', '#0B2150'] as string[], style }: { children: React.ReactNode; colors?: string[]; style?: ViewStyle }) {
   return (
     <LinearGradient colors={colors as [string, string, ...string[]]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={[s.hero, style]}>
+      {/* Soft circles fill the card; the ECG line is pinned to a short band at the
+          bottom edge so it never stretches across the text of a tall card. */}
       <Svg width="100%" height="100%" style={StyleSheet.absoluteFill} viewBox="0 0 340 200" preserveAspectRatio="xMaxYMax slice">
         <Circle cx="300" cy="30" r="90" fill="rgba(255,255,255,0.06)" />
         <Circle cx="330" cy="170" r="60" fill="rgba(0,229,255,0.12)" />
-        <Path d="M0 188 L150 188 L168 172 L186 198 L204 160 L222 188 L340 188" stroke="rgba(0,229,255,0.35)" strokeWidth="2" fill="none" strokeLinejoin="round" />
       </Svg>
-      {children}
+      <View pointerEvents="none" style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 44 }}>
+        <Svg width="100%" height="44" viewBox="0 0 340 44" preserveAspectRatio="none">
+          <Path d="M0 36 L120 36 L138 22 L156 42 L174 10 L192 36 L340 36" stroke="rgba(0,229,255,0.28)" strokeWidth="2" fill="none" strokeLinejoin="round" />
+        </Svg>
+      </View>
+      <View style={{ paddingBottom: 26 }}>{children}</View>
     </LinearGradient>
   );
 }
