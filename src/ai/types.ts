@@ -1,0 +1,49 @@
+// AI engine — shared types.
+//
+// The platform talks to one interface. Providers are interchangeable and every
+// answer is grounded in NurseVerse's own approved content: the retriever finds
+// the passages first, and a provider may only use those passages. When no
+// provider is configured (or the free quota is exhausted) the engine falls back
+// to an extractive answer built from the same passages, with citations.
+
+export type AiRole = 'system' | 'user' | 'assistant';
+
+export type AiMessage = { role: AiRole; content: string };
+
+/** One passage of platform content a answer can be grounded in. */
+export type ContentCitation = {
+  /** Lesson id, question id or flashcard deck id. */
+  id: string;
+  kind: 'lesson' | 'question' | 'deck';
+  title: string;
+  /** Section or question stem label inside the item. */
+  section?: string;
+  text: string;
+  /** Relevance score from the retriever (higher is better). */
+  score: number;
+};
+
+export type AiAnswer = {
+  text: string;
+  provider: string;
+  model?: string;
+  citations: ContentCitation[];
+  /** True when no model was called: quota, offline or no configuration. */
+  fellBack: boolean;
+};
+
+export type AiRequestOptions = {
+  /** Maximum passages to ground the answer in. Default 5. */
+  topK?: number;
+  /** Hard cap on answer tokens, passed to providers that support it. */
+  maxTokens?: number;
+  temperature?: number;
+};
+
+export interface AiProvider {
+  id: string;
+  /** True when the provider has a key and can be called. */
+  isConfigured(): boolean;
+  /** Returns the answer text, or null when the call failed (quota, network). */
+  complete(messages: AiMessage[], opts?: AiRequestOptions): Promise<{ text: string; model: string } | null>;
+}
