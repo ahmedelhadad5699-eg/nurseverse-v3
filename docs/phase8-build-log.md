@@ -121,3 +121,61 @@ Full detail in `docs/phase8-security-audit.md`. Summary:
   including `notes`, so a named reviewer's notes are public. Correct for a
   checkable review trail, but whether `notes` should stay public is the owner's
   call.
+
+---
+
+## C. Clinical evidence and governance - what already exists
+
+Read before building anything in C, so the layer is extended rather than
+rebuilt. Almost all of the structure Phase 8 section C asks for is already in
+the repository from Phases 6, 6.5, 7A and 7H:
+
+- **The lifecycle.** `src/engine/clinicalReview.ts` holds the six stages
+  (draft -> clinical_review -> safety_review -> approved -> published ->
+  retired), `ROLE_FOR_STAGE` (author submits, clinical reviewer signs the
+  clinical pass, safety reviewer signs the safety pass, publisher publishes and
+  retires), and the rule that a clinician stage cannot be entered without
+  credentials.
+- **The records.** `public.clinical_reviews` is append-only (no update or delete
+  grant) and carries item, kind, version, from/to stage, decision, reviewer id,
+  reviewer name, reviewer role, credentials, source, reference, notes and the
+  decision time. `public.reviewer_roles` holds display name, role, credentials
+  and organisation. `public.content_audit` holds the change history (create,
+  modify, advance, revise, retire, restore, reject, with from/to values).
+- **The database refuses the move.** The insert policy pins `reviewer_id` to
+  `auth.uid()`, requires the row's role to match the caller's role, and only
+  allows the stage transitions that role may perform. A stage cannot be set by
+  editing a row: there is no update policy at all.
+- **Per-item evidence.** `src/content/evidenceMeta.ts` gives every lesson and
+  question source, reference, version, stage, reviewer, review date, objective
+  and competency ids, and labels anything unapproved REVIEW REQUIRED. Skills and
+  scenarios map their `governance` block onto the same stage vocabulary in
+  `src/data/clinicalRegistry.ts`.
+- **AI retrieval.** `src/ai/retrievalPriority.ts` ranks approved content above
+  marginally more relevant drafts, and a draft still travels with its review
+  flag so an answer can say what it is.
+
+### What C still has to add
+
+1. Skills and scenarios have no `evidenceMeta` equivalent: their `governance`
+   block uses the older four-value vocabulary (`draft`, `unreviewed`,
+   `in-review`, `reviewed`), so a skill that passed the safety pass and a skill
+   that was never opened look the same on screen.
+2. `content_reviews` (free-text reviewer, four statuses) and `clinical_reviews`
+   (named reviewer from `reviewer_roles`) both exist. Two review tables with
+   different rules is a governance hazard: one of them should be retired.
+3. Retirement and supersession history is recorded in `content_audit` but not
+   surfaced anywhere a reviewer or an employer can read it.
+
+### The gate that cannot be passed by me
+
+Sections C, D, E and H all end at the same wall: nothing may reach APPROVED or
+PUBLISHED without a real named clinician holding the role in `reviewer_roles`,
+and the database will refuse the stage move otherwise. That is the correct
+behaviour and I will not fake a reviewer. It means Phase 8 can be built and
+proved up to REVIEW REQUIRED plus a reviewer-ready workflow, and the last step
+needs a real nurse or physician (or the owner's own clinical reviewer) to sign
+in and sign. Worth settling early with the owner, because it also decides what
+can honestly be shown for section E (validating the 8 skills) and section H
+(credentials that cite a review).
+
