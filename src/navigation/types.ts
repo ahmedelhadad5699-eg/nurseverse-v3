@@ -63,6 +63,8 @@ export type RootStackParamList = {
   Tutor: { agentId?: string } | undefined;
   /** Virtual patient: interactive case with a live patient state and debrief. */
   VirtualPatient: { scenarioId?: string } | undefined;
+  /** Phase 7H: content authoring — draft, review, approve, publish, version, retire. */
+  Authoring: undefined;
   /** Phase 7F: the longitudinal competency passport. */
   Passport: undefined;
   /** Phase 7E: adaptive curriculum — mastery, why, and what to do next. */

@@ -472,3 +472,49 @@ export function authoringAdvance(
     content: { ...content, record: { ...record, changeHistory: content.record.changeHistory }, versions },
   };
 }
+
+/**
+ * Apply the server's review rows to a record. The stage is never set by the
+ * authoring screen: it is the state the server's decision trail produces, so a
+ * client that lies about a stage still reads as draft here.
+ */
+export function applyDecisions(
+  base: ClinicalRecord,
+  rows: { item_id: string; to_stage: ClinicalStage; version: string; reviewer_name: string; reviewer_role: string; decided_at: string; notes?: string | null; reviewer_credentials?: string | null }[],
+): ClinicalRecord {
+  let record: ClinicalRecord = { ...base, history: [...base.history] };
+  for (const row of rows) {
+    const at = (row.decided_at ?? '').slice(0, 10);
+    record = {
+      ...record,
+      stage: row.to_stage,
+      version: row.version,
+      history: [
+        ...record.history,
+        {
+          stage: row.to_stage,
+          at,
+          actor: row.reviewer_name,
+          role: row.reviewer_role as ReviewerRole,
+          version: row.version,
+          note: row.notes ?? undefined,
+          credentials: row.reviewer_credentials ?? undefined,
+        },
+      ],
+    };
+    if (row.to_stage === 'clinical_review') {
+      record.clinicalReviewer = row.reviewer_name;
+      record.clinicalReviewDate = at;
+    }
+    if (row.to_stage === 'safety_review') {
+      record.safetyReviewer = row.reviewer_name;
+      record.safetyReviewDate = at;
+    }
+    if (row.to_stage === 'approved' || row.to_stage === 'published') {
+      record.approvedBy = row.reviewer_name;
+      record.approvedAt = at;
+      record.approvedByCredentials = row.reviewer_credentials ?? undefined;
+    }
+  }
+  return record;
+}

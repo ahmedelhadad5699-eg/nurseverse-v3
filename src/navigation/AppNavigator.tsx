@@ -66,6 +66,7 @@ import GeneratedCaseScreen from '../screens/GeneratedCaseScreen';
 import WardV2Screen from '../screens/WardV2Screen';
 import CurriculumScreen from '../screens/CurriculumScreen';
 import PassportScreen from '../screens/PassportScreen';
+import AuthoringScreen from '../screens/AuthoringScreen';
 
 // react-native-screens safe defaults (native-stack enables screens
 // itself, but calling this explicitly is harmless on all platforms).
@@ -182,6 +183,8 @@ function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): Re
       return CurriculumScreen;
     case 'Passport':
       return PassportScreen;
+    case 'Authoring':
+      return AuthoringScreen;
     default:
       return HomeScreen;
   }
@@ -330,6 +333,11 @@ export default function AppNavigator({ initialRouteName = 'Main' }: AppNavigator
         <Stack.Screen
           name="Passport"
           component={resolveScreen('Passport')}
+          options={{ headerShown: false }}
+        />
+        <Stack.Screen
+          name="Authoring"
+          component={resolveScreen('Authoring')}
           options={{ headerShown: false }}
         />
         <Stack.Screen

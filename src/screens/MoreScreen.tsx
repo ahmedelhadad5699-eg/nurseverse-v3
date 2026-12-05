@@ -57,6 +57,7 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
     { id: 'passport', title: 'Competency passport', sub: 'Your longitudinal record: what you are competent in, the evidence behind it, and what is not yet met', onPress: () => navigation?.navigate('Passport') },
     { id: 'curriculum', title: 'Adaptive curriculum', sub: 'What you are competent in, why, and the next step that moves it', onPress: () => navigation?.navigate('Curriculum') },
     { id: 'authoring', title: 'Case authoring', sub: 'Generate a case from a template, step through it, and see what validation catches', onPress: () => navigation?.navigate('GeneratedCase', { preview: true }) },
+    { id: 'cms', title: 'Content authoring', sub: 'Write lessons, questions, skills, cases, exams and remediation paths — draft, review, approve, publish, version, retire', onPress: () => navigation?.navigate('Authoring') },
     { id: 'coach', title: 'Clinical coach', sub: 'Recurring errors, why they happen, and the plan that fixes them', onPress: () => navigation?.navigate('ClinicalCoach') },
     { id: 'instructor', title: 'Instructor', sub: 'Your cohort, assignments, and each student\'s record', onPress: () => navigation?.navigate('Instructor') },
     { id: 'skills-lab', title: 'Skills lab', sub: 'Procedure checklists — practice and exam mode', onPress: () => navigation?.navigate('SkillsLab') },
