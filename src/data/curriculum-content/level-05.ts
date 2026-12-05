@@ -7083,7 +7083,122 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "البطن الصامت المنتفخ قد يعني علوصاً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 72-year-old man had a stroke nine days ago and has a nasogastric tube for feeding. The notes from insertion say the tube was secured with the 58 cm mark at the nostril. This morning the mark sits at 55 cm. He coughs twice while you are checking the tube, and his saturation dips to 93 percent for a moment. The feed is due now and the previous nurse recorded a gastric residual of 250 ml before the last feed.",
+      patientAr: "راجل 72 سنة عمل جلطة من تسع أيام وعنده أنبوبة معدة من الأنف للتغذية. الملف وقت التركيب بيقول العلامة 58 سنتي عند المنخر. النهاردة العلامة عند 55 سنتي. كح مرتين وانت بتفحص الأنبوبة، والتشبع نزل 93% للحظة. التغذية ميعادها دلوقتي، والممرضة اللي قبلك سجّلت بقايا معدة 250 مللي قبل التغذية اللي فاتت.",
+      vitals: [
+        {
+          label: "Mark at nostril",
+          labelAr: "العلامة عند المنخر",
+          value: "55 cm (was 58) / 55 سنتي (كانت 58)"
+        },
+        {
+          label: "SpO2",
+          labelAr: "التشبع",
+          value: "93% briefly"
+        },
+        {
+          label: "Cough on checking",
+          labelAr: "كحة أثناء الفحص",
+          value: "yes, twice"
+        },
+        {
+          label: "Gastric residual",
+          labelAr: "بقايا المعدة",
+          value: "250 ml before last feed"
+        },
+        {
+          label: "Days with tube",
+          labelAr: "أيام بالأنبوبة",
+          value: "day 9"
+        }
+      ],
+      reasoningEn: "A tube that has moved three centimetres is no longer where it was checked, and a tube in the lung instead of the stomach puts feed straight into the airway. The cough and the dip in saturation are the warning; the feed can wait. Position is confirmed by the aspirate's pH and by the documented mark, not by listening for a whoosh of air, which is unreliable.",
+      reasoningAr: "أنبوبة اتحركت تلات سنتي مش في نفس المكان اللي اتأكد منه، وأنبوبة في الرئة بدل المعدة بتحط التغذية في المجرى الهوائي مباشرة. الكحة ونزول التشبع هما الإنذار؛ والتغذية تقدر تستنى. المكان بيتأكد بدرجة حموضة الشفط والعلامة المكتوبة، مش بالسمع لصوت هوا، وده مش موثوق.",
+      steps: [
+        {
+          en: "Stop and do not start the feed. Check the mark at the nostril against the documented insertion length first; it has moved.",
+          ar: "وقّف وما تبدأش التغذية. راجع العلامة عند المنخر مقابل الطول المكتوب وقت التركيب الأول؛ هي اتحركت."
+        },
+        {
+          en: "Aspirate gently with a syringe and test the pH of what comes back. A pH of 5.5 or less is consistent with gastric placement; anything above that, or no aspirate at all, means you cannot confirm position.",
+          ar: "اسحب برفق بسرنجة وقيس حموضة اللي رجع. حموضة 5.5 أو أقل متوافقة مع وجود الأنبوبة في المعدة؛ أي رقم أعلى، أو مفيش شفط خالص، معناه مش قادر تأكد المكان."
+        },
+        {
+          en: "Do not feed, do not flush and do not use the tube at all until position is confirmed. Ask the doctor for a chest X-ray if the aspirate cannot confirm placement, and say why.",
+          ar: "ما تطعمش، وما تدفعش مية، وما تستخدمش الأنبوبة خالص لحد ما المكان يتأكد. اطلب من الدكتور أشعة صدر لو الشفط مش بيثبت المكان، وقول السبب."
+        },
+        {
+          en: "If the tube is confirmed in place, feed with the head of the bed raised to 30 to 45 degrees, and keep him upright during the feed and for 30 minutes after it.",
+          ar: "لو الأنبوبة اتأكد مكانها، اطعم وراس السرير مرفوع 30 لـ 45 درجة، وخلّيه قاعد أثناء التغذية ونص ساعة بعدها."
+        },
+        {
+          en: "Flush with about 30 ml of water before and after the feed and after every medicine, using a syringe of 30 ml or more, because small syringes generate pressure that can split the tube.",
+          ar: "ادفع حوالي 30 مللي ماية قبل وبعد التغذية وبعد كل دواء، بسرنجة 30 مللي أو أكتر، لأن السرنجات الصغيرة بتولّد ضغط ممكن يشرّخ الأنبوبة."
+        },
+        {
+          en: "Check the residual only as your unit's policy directs, and if it is above about 250 ml, hold the feed and tell the doctor rather than pushing it through.",
+          ar: "اقيس البقايا بس حسب سياسة وحدتك، ولو أكتر من حوالي 250 مللي، وقّف التغذية وبلّغ الدكتور بدل ما تدفعها."
+        },
+        {
+          en: "Give mouth care and clean the nostril and the tape every shift, and re-document the mark so the next shift has a number to compare against.",
+          ar: "اعمل عناية بالفم ونضّف المنخر واللاصق كل شيفت، وأعد تسجيل العلامة عشان الشيفت اللي بعده يبقى عنده رقم يقارن بيه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Starting the feed because it is due and the tube looks fine, which is how feed reaches the lungs.",
+          ar: "تبدأ التغذية لأن ميعادها جه والأنبوبة باينة تمام، وده اللي بيخلي التغذية توصل للرئة."
+        },
+        {
+          en: "Confirming position by pushing air in and listening with a stethoscope for a whoosh, which cannot tell stomach from lung.",
+          ar: "تأكد المكان بدفع هوا والسمع بالسماعة على صوت، وده مش بيفرّق بين المعدة والرئة."
+        },
+        {
+          en: "Flushing the tube to 'check it is working' when position is unconfirmed.",
+          ar: "تدفع ماية في الأنبوبة \"تتأكد إنها شغالة\" والمكان مش متأكد."
+        },
+        {
+          en: "Leaving him flat in bed during the feed, or lying him down straight after it.",
+          ar: "تسيبه نايم على ضهره أثناء التغذية، أو تنيّمه على طول بعدها."
+        }
+      ],
+      escalate: [
+        {
+          en: "Coughing, choking, a falling saturation or breathlessness during a flush or feed means stop at once, sit him up, and call for help; think aspiration.",
+          ar: "كحة أو شرقة أو تشبع بينزل أو نهجان أثناء الدفع أو التغذية معناه وقف فورًا، اقعدّه، واطلب مساعدة؛ فكر في شفط محتوى المعدة للرئة."
+        },
+        {
+          en: "A tube that has moved, cannot be confirmed, or has come out is not something to re-insert blindly at the bedside; the doctor decides the next step.",
+          ar: "أنبوبة اتحركت، أو مش قادر تأكد مكانها، أو خرجت، مش حاجة تدخلها تاني بعشوائية جنب السرير؛ الدكتور يقرر الخطوة اللي بعدها."
+        },
+        {
+          en: "Vomiting, a distended abdomen or a residual well above 250 ml with discomfort needs the doctor before the next feed, not after it.",
+          ar: "ترجيع، أو بطن منتفخ، أو بقايا أعلى بكتير من 250 مللي مع وجع، محتاجة الدكتور قبل التغذية الجاية مش بعدها."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What confirms that a nasogastric tube is in the stomach?",
+          qAr: "ايه اللي بيأكد إن أنبوبة المعدة في المعدة؟",
+          a: "The documented mark at the nostril matching the insertion record, plus an aspirate with a pH of 5.5 or less. If neither is clear, imaging is needed before the tube is used.",
+          aAr: "العلامة المكتوبة عند المنخر مطابقة لسجل التركيب، مع شفط حموضته 5.5 أو أقل. لو مفيش واحد واضح، محتاج أشعة قبل استخدام الأنبوبة."
+        },
+        {
+          q: "Why is listening for a whoosh not good enough?",
+          qAr: "ليه السمع لصوت الهوا مش كفاية؟",
+          a: "Air pushed into the tube can be heard through the chest whether the tip is in the stomach, the oesophagus or the lung, so the sound does not tell you where it is.",
+          aAr: "الهوا المدفوع في الأنبوبة بيتسمع في الصدر سواء الطرف في المعدة أو المرئ أو الرئة، فالصوت مش بيقول مكانها."
+        },
+        {
+          q: "Why does the head of the bed matter during a feed?",
+          qAr: "ليه رفع راس السرير مهم أثناء التغذية؟",
+          a: "Gravity keeps the feed in the stomach. Lying flat lets it reflux up the oesophagus, where it can be inhaled.",
+          aAr: "الجاذبية بتخلي التغذية تفضل في المعدة. النوم على الضهر بيخليها ترجع في المرئ، ومن هناك ممكن تتشفط في الرئة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-035",
@@ -7183,7 +7298,122 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "ضيق النفس المفاجئ أو التصريف الغزير يُصعّد"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 60-year-old woman has a chest drain in the fifth space after a lobectomy yesterday. Overnight the water seal chamber has been bubbling continuously, the fluid in the tubing no longer swings with her breathing, and there is 400 ml of blood-stained fluid in the bottle. She is breathless at rest with a saturation of 94 percent, and her right chest feels crackly to touch up to the neck.",
+      patientAr: "سيدة 60 سنة عندها درن صدر في المسافة الخامسة بعد استئصال فص من الرئة امبارح. طول الليل غرفة سد الماية بتنقّط باستمرار، والسائل في الأنبوبة مابقاش يتأرجح مع تنفسها، وفيه 400 مللي سائل مدمم في الأزازة. بتنهج وهي مرتاحة والتشبع 94%، وصدرها اليمين بيبقى طقطقة تحت الإيد لحد الرقبة.",
+      vitals: [
+        {
+          label: "SpO2",
+          labelAr: "التشبع",
+          value: "94% at rest"
+        },
+        {
+          label: "Water seal",
+          labelAr: "غرفة سد الماية",
+          value: "continuous bubbling"
+        },
+        {
+          label: "Tubing swing",
+          labelAr: "تأرجح الأنبوبة",
+          value: "absent"
+        },
+        {
+          label: "Drainage 24 h",
+          labelAr: "التصريف في 24 ساعة",
+          value: "400 ml blood-stained"
+        },
+        {
+          label: "Subcutaneous emphysema",
+          labelAr: "هوا تحت الجلد",
+          value: "to the neck / لحد الرقبة"
+        }
+      ],
+      reasoningEn: "Three things are wrong at once. Continuous bubbling in the water seal means air is still leaking into the pleural space. No swinging means either the lung has re-expanded, or the tube is blocked or kinked. And crackling under the skin up to the neck means air is tracking outside the lung, which is getting worse, not better. Each has its own action, and together they need the doctor now.",
+      reasoningAr: "تلات حاجات غلط في نفس الوقت. التنقيط المستمر في غرفة سد الماية معناه فيه هوا لسه بيسرّب في التجويف البلوري. مفيش تأرجح معناه إما الرئة اتمددت، أو الأنبوبة مسدودة أو متنية. والطقطقة تحت الجلد لحد الرقبة معناها هوا بيمشي برة الرئة، وده بيزيد مش بيتحسن. كل واحدة ليها تصرف، ومع بعض محتاجين الدكتور حالًا.",
+      steps: [
+        {
+          en: "Check the drain system first: the bottle is upright, below the level of the chest, the tubing is straight with no loops or kinks, and every connection is secure.",
+          ar: "راجع نظام الدرن الأول: الأزازة واقفة، تحت مستوى الصدر، الأنبوبة مفرودة بدون حلقات أو ثنيات، وكل الوصلات محكمة."
+        },
+        {
+          en: "Look at the water seal: bubbling only when he coughs is normal; bubbling all the time means an air leak. Then look at the tubing: swinging with breathing means it is patent.",
+          ar: "بص على غرفة سد الماية: التنقيط وقت الكحة بس طبيعي؛ التنقيط المستمر معناه تسريب هوا. وبعدها بص على الأنبوبة: التأرجح مع التنفس معناه مفتوحة."
+        },
+        {
+          en: "Do not clamp the drain to stop the bubbling. Clamping a bubbling drain can trap air and cause a tension pneumothorax.",
+          ar: "ما تقفلش الدرن عشان توقف التنقيط. قفل درن بينقّط ممكن يحبس هوا ويعمل استرواح صدري ضاغط."
+        },
+        {
+          en: "Note the drainage volume, colour and how fast it is coming. Report 400 ml in 24 hours, and call at once if it is fresh blood running faster than about 100 ml an hour or if it suddenly increases.",
+          ar: "سجّل كمية التصريف ولونه وسرعته. بلّغ عن 400 مللي في 24 ساعة، واتصل فورًا لو دم جديد بينزل أسرع من حوالي 100 مللي في الساعة أو زاد فجأة."
+        },
+        {
+          en: "Feel the chest wall for the crackling and mark how far it reaches, so the next check has a comparison rather than an impression.",
+          ar: "حس على جدار الصدر للطقطقة وحدد واصل لفين، عشان الفحص اللي بعده يبقى عنده مقارنة مش انطباع."
+        },
+        {
+          en: "Sit her up, give oxygen as prescribed to her target range, and get the doctor to review the drain: the air leak, the absent swing and the surgical emphysema together.",
+          ar: "قعّدها، ادي أكسجين حسب الأمر لمستواها المستهدف، وخلّي الدكتور يراجع الدرن: التسريب وغياب التأرجح والهوا تحت الجلد مع بعض."
+        },
+        {
+          en: "Document the swing, the bubbling, the volume, the dressing and her observations each shift, and keep the drain below chest level when she is moved or walked.",
+          ar: "سجّل التأرجح والتنقيط والكمية والبلاستر وملاحظاتها كل شيفت، وخلّي الدرن تحت مستوى الصدر وقت نقلها أو مشيها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Clamping the tube to stop the bubbling, which can turn an air leak into a tension pneumothorax.",
+          ar: "تقفل الأنبوبة عشان توقف التنقيط، وده ممكن يحوّل تسريب هوا لاسترواح ضاغط."
+        },
+        {
+          en: "Lifting the bottle above the chest while moving her, which lets fluid siphon back into the pleural space.",
+          ar: "ترفع الأزازة فوق الصدر وانت بتنقلها، فالسائل يرجع بالشفط في التجويف البلوري."
+        },
+        {
+          en: "Assuming no swing means the lung is up, without checking for kinks, clots and the dressing.",
+          ar: "تفترض إن مفيش تأرجح معناه الرئة اتمددت، من غير ما تشوف الثنيات والتجلط والبلاستر."
+        },
+        {
+          en: "Recording only the volume and not the colour, the rate or the air leak.",
+          ar: "تسجّل الكمية بس ومش اللون ولا السرعة ولا تسريب الهوا."
+        }
+      ],
+      escalate: [
+        {
+          en: "Sudden breathlessness, a dropping saturation, a falling blood pressure or a tracheal shift means tension pneumothorax and needs immediate senior help.",
+          ar: "نهجان مفاجئ، أو تشبع بينزل، أو ضغط بينزل، أو انحراف القصبة الهوائية، معناه استرواح ضاغط ومحتاج مساعدة عليا فورًا."
+        },
+        {
+          en: "Fresh blood draining faster than about 100 ml an hour, or a sudden gush, is bleeding and needs the doctor immediately, not at the end of the round.",
+          ar: "دم جديد بينزل أسرع من حوالي 100 مللي في الساعة، أو دفعة مفاجئة، ده نزيف ومحتاج الدكتور فورًا مش آخر الجولة."
+        },
+        {
+          en: "If the drain comes out, cover the site with an occlusive dressing and call for help at once; do not push anything back in.",
+          ar: "لو الدرن خرج، غطّي المكان ببلاستر محكم واطلب مساعدة فورًا؛ وما تحاولش تدخل أي حاجة تاني."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What does continuous bubbling in the water seal mean?",
+          qAr: "التنقيط المستمر في غرفة سد الماية معناه ايه؟",
+          a: "Air is leaking into the pleural space. Bubbling only on coughing is expected; bubbling all the time is an air leak that needs review.",
+          aAr: "هوا بيسرّب في التجويف البلوري. التنقيط وقت الكحة متوقع؛ التنقيط طول الوقت تسريب هوا محتاج مراجعة."
+        },
+        {
+          q: "Why must the drain never be clamped to stop bubbling?",
+          qAr: "ليه ممنوع نقفل الدرن عشان نوقف التنقيط؟",
+          a: "Clamping traps air that is still leaking in, and the pressure builds until it collapses the lung and pushes on the heart.",
+          aAr: "القفل بيحبس هوا لسه بيسرّب، والضغط يزيد لحد ما الرئة تنضغط والقلب يتأثر."
+        },
+        {
+          q: "What does it mean when the tubing stops swinging?",
+          qAr: "يعني ايه لما الأنبوبة تبطّل تتأرجح؟",
+          a: "Either the lung has re-expanded, or the tube is blocked, kinked or clamped. You have to look before you decide which.",
+          aAr: "إما الرئة اتمددت، أو الأنبوبة مسدودة أو متنية أو مقفولة. لازم تبص قبل ما تقرر أنهي واحدة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-036",
@@ -7283,7 +7513,118 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "لا تناول فموياً قبل تقييم البلع"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 40-year-old woman had a tracheostomy formed five days ago after a neck injury. The stoma site is red and moist with thick secretions, the tapes are soiled and lifting, and the inner cannula has dried secretions inside it. She is saturating 95 percent on humidified oxygen, breathing 22 a minute. The cuff pressure has not been recorded since yesterday.",
+      patientAr: "سيدة 40 سنة عملت فتحة رقبة من خمس أيام بعد إصابة في الرقبة. مكان الفتحة أحمر ورطب وإفرازاتها تخينة، واللواصق موسخة وبتبطل تلزق، والأنبوبة الداخلية فيها إفرازات ناشفة من جوه. التشبع 95% على أكسجين مرطّب، التنفس 22. ضغط البالون مش مسجل من امبارح.",
+      vitals: [
+        {
+          label: "SpO2",
+          labelAr: "التشبع",
+          value: "95% on humidified O2"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "22/min"
+        },
+        {
+          label: "Stoma",
+          labelAr: "مكان الفتحة",
+          value: "red, moist, thick secretions"
+        },
+        {
+          label: "Cuff pressure",
+          labelAr: "ضغط البالون",
+          value: "not recorded since yesterday"
+        },
+        {
+          label: "Days since formation",
+          labelAr: "أيام من العملية",
+          value: "day 5"
+        }
+      ],
+      reasoningEn: "A new tracheostomy is only a few days old, so the tract is not yet formed and the tube is the airway. Two things need doing today: the cuff pressure has to be measured, because too much pressure damages the wall of the windpipe and too little lets secretions leak down, and the stoma and tapes need cleaning before the tube moves. The inner cannula being blocked with dried secretions narrows the tube she breathes through.",
+      reasoningAr: "التراكيوستومي جديد من كام يوم، فالمسار لسه ما اتكوّنش والأنبوبة هي المجرى الهوائي. فيه حاجتين لازم يتعملوا النهاردة: ضغط البالون لازم يتقاس، لأن الضغط العالي بيأذي جدار القصبة والمنخفض بيخلي الإفرازات تنزل، ومكان الفتحة واللواصق محتاجين تنظيف قبل ما الأنبوبة تتحرك. والأنبوبة الداخلية المسدودة بإفرازات ناشفة بتضيّق المجرى اللي بتتنفس منه.",
+      steps: [
+        {
+          en: "Check that the emergency equipment is at the bedside before you touch anything: suction, a bag-valve mask, and a spare tracheostomy tube of the same size and one size smaller, with its obturator.",
+          ar: "اتأكد إن أدوات الطوارئ جنب السرير قبل ما تلمس أي حاجة: شفط، وماسك تنفس، وأنبوبة تراكيو احتياطية بنفس المقاس ومقاس أصغر، مع العتلة بتاعتها."
+        },
+        {
+          en: "Measure the cuff pressure with a cuff pressure gauge and keep it between 20 and 30 centimetres of water, then record the number and the time.",
+          ar: "قيس ضغط البالون بجهاز قياس وخليه بين 20 و 30 سنتي ماية، وسجّل الرقم والوقت."
+        },
+        {
+          en: "Remove the inner cannula, clean it with the unit's cleaning method or replace it with a sterile one, and check that it clicks back securely.",
+          ar: "شيل الأنبوبة الداخلية، نضّفها بطريقة الوحدة أو استبدلها بواحدة معقمة، واتأكد إنها رجعت مكانها وثبتت."
+        },
+        {
+          en: "Clean the stoma with sterile saline and dry it gently, then change the tapes with a second person holding the tube so it cannot move while the old tapes are off.",
+          ar: "نضّف الفتحة بمحلول ملح معقم وجفّفها برفق، وبعدين غيّر اللواصق وشخص تاني ماسك الأنبوبة عشان ما تتحركش واللواصق القديمة مشيلة."
+        },
+        {
+          en: "Suction only if she needs it, and use humidification continuously, because thick secretions in a tracheostomy dry out quickly without it.",
+          ar: "اشفط بس لو محتاجة، واستخدم الترطيب باستمرار، لأن الإفرازات التخينة في التراكيو بتنشف بسرعة من غيره."
+        },
+        {
+          en: "Record the secretion amount, colour and consistency, the state of the stoma skin and the cuff pressure each shift, so a change shows up as a number rather than a memory.",
+          ar: "سجّل كمية الإفرازات ولونها وقوامها وحالة جلد الفتحة وضغط البالون كل شيفت، عشان أي تغيير يبان كرقم مش كذكرى."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Changing the tapes alone, so that a cough or a turn of the head can pull the tube out of a five-day-old stoma.",
+          ar: "تغيّر اللواصق لوحدك، فأي كحة أو لفة راس تسحب الأنبوبة من فتحة عمرها خمس أيام."
+        },
+        {
+          en: "Leaving the inner cannula uncleaned until it is almost blocked, which narrows the airway she is breathing through.",
+          ar: "تسيب الأنبوبة الداخلية من غير تنظيف لحد ما تقرب تتسد، فبتضيّق المجرى اللي بتتنفس منه."
+        },
+        {
+          en: "Inflating the cuff hard to stop every trace of leak, which presses on the windpipe wall and damages it.",
+          ar: "تنفخ البالون بقوة عشان توقف أي تسريب، وده بيضغط على جدار القصبة ويأذيه."
+        },
+        {
+          en: "Working without checking that the spare tube and suction are at the bedside.",
+          ar: "تشتغل من غير ما تتأكد إن الأنبوبة الاحتياطية والشفط جنب السرير."
+        }
+      ],
+      escalate: [
+        {
+          en: "If the tube comes out of a stoma this new, do not try to force it back in: call for help immediately, keep the stoma open, and ventilate as you have been trained while the airway team comes.",
+          ar: "لو الأنبوبة خرجت من فتحة بالعمر ده، ما تحاولش تدخلها بالقوة: اطلب مساعدة فورًا، خلّي الفتحة مفتوحة، وادّي تنفس بالطريقة اللي اتدربت عليها لحد ما فريق المجرى الهوائي يوصل."
+        },
+        {
+          en: "A saturation below 92 percent, increasing effort to breathe, or a tube that will not pass secretions means the airway is compromised and needs help now.",
+          ar: "تشبع أقل من 92%، أو مجهود تنفس بيزيد، أو أنبوبة مش بتعدي إفرازات، معناه المجرى الهوائي متأثر ومحتاج مساعدة حالًا."
+        },
+        {
+          en: "Bleeding from the stoma, or crackling under the skin around it, is a reason to stop and call the doctor rather than to clean harder.",
+          ar: "نزيف من الفتحة، أو طقطقة تحت الجلد حواليها، سبب توقف وتنده الدكتور مش إنك تنظف بقوة أكتر."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What is the safe cuff pressure range and why does it matter?",
+          qAr: "كام المدى الآمن لضغط البالون وليه مهم؟",
+          a: "Between 20 and 30 centimetres of water. Above that the pressure damages the tracheal wall; below it secretions leak past the cuff into the lungs.",
+          aAr: "بين 20 و 30 سنتي ماية. أعلى من كده الضغط بيأذي جدار القصبة؛ وأقل منه الإفرازات بتعدي من جنب البالون للرئة."
+        },
+        {
+          q: "Why does changing the tapes need two people?",
+          qAr: "ليه تغيير اللواصق محتاج شخصين؟",
+          a: "With the old tapes off, nothing holds the tube, and a cough or head movement can displace it. One person holds the tube while the other secures the new tapes.",
+          aAr: "واللواصق القديمة مشيلة مفيش حاجة ماسكة الأنبوبة، وأي كحة أو حركة راس ممكن تزحزحها. واحد يمسك الأنبوبة والتاني يثبّت اللواصق الجديدة."
+        },
+        {
+          q: "Why must the spare tube at the bedside be one size smaller as well as the same size?",
+          qAr: "ليه الأنبوبة الاحتياطية لازم تكون نفس المقاس وأصغر مقاس كمان؟",
+          a: "If the stoma narrows or swells, the same size may not pass, and a smaller tube can keep the airway open until expert help arrives.",
+          aAr: "لو الفتحة ضاقت أو ورمت، نفس المقاس ممكن ما يعديش، والأنبوبة الأصغر تقدر تحافظ على المجرى لحد ما المساعدة المتخصصة توصل."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-037",
