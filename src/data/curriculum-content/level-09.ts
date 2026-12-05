@@ -8647,7 +8647,7 @@ export const LEVEL_09_CONTENT: Lesson[] = [
         },
         {
           en: "Cover the tetanus status, the follow-up and the signs that mean come back, and record what was taught to him and his wife.",
-          ar: "غطِّ حالة التيتانوس والمتابعة والعلامات اللي معناها يرجع، وسجّل اللي اتعلم له ولأخته."
+          ar: "غطِّ حالة التيتانوس والمتابعة والعلامات اللي معناها يرجع، وسجّل اللي اتعلم له ولمراته."
         }
       ],
       mistakes: [
@@ -8806,7 +8806,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "دعم نفسي ومتابعة طويلة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 34-year-old woman is on the second day in the burns unit with burns to both legs and her back from a house fire. She is having fluids through a line in her arm. She is drowsy, her urine bag has very little in it, and she says she is thirsty. Her legs are wrapped and the toes on the right foot look pale.",
+      patientAr: "ست 34 سنة في اليوم التاني في وحدة الحروق بحروق في الرجلين وضهرها من حريق بيت. بتاخد سوائل من خط في دراعها. نعسانة، كيس البول فيه قليل جدًا، وبتقول عطشانة. رجليها ملفوفة وصوابع رجلها اليمين بتبان شاحبة.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "96/58 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "118/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.2 C"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "95% on air"
+        },
+        {
+          label: "Urine output",
+          labelAr: "كمية البول",
+          value: "15 mL in the last hour"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "60 kg"
+        },
+        {
+          label: "Burn area",
+          labelAr: "مساحة الحرق",
+          value: "about 30%"
+        },
+        {
+          label: "Right toes",
+          labelAr: "صوابع الرجل اليمين",
+          value: "pale, cool, cap refill 4 s"
+        }
+      ],
+      reasoningEn: "In a burn this size the fluid plan is the treatment, and the urine output is how it is judged: for an adult the target the protocol names is around half a millilitre per kilogram per hour, which for her is about 30 mL an hour, and 15 mL with a pulse of 118 and a low blood pressure says the fluids are behind. The thirst and the drowsiness are the same message and they are not a reason to give her a glass of water, because she may be heading for a general anaesthetic and because it is the circulation that needs the volume. The pale cool toes under a wrapped leg are a separate emergency: a burn that circles a limb tightens as it swells, and a dressing or an eschar that is too tight cuts the blood supply, so the limb is checked at the interval the protocol sets and the finding is reported at once.",
+      reasoningAr: "في حرق بالحجم ده خطة السوائل هي العلاج، وكمية البول هي مقياسها: للكبار الهدف اللي البروتوكول بيسميه حوالي نص مليلتر لكل كيلو في الساعة، يعني ليها حوالي 30 مللي في الساعة، و15 مللي مع نبض 118 وضغط واطي معناها السوائل متأخرة. العطش والنعاس نفس الرسالة ومش سبب تديها كباية مية، لأنها ممكن تكون رايحة لتخدير عام ولأن الدورة هي اللي محتاجة الحجم. الصوابع الشاحبة الباردة تحت رجل ملفوفة طوارئ لوحدها: الحرق اللي بيلف طرف بيشد وهو بيتورم، والغيار أو الجلدة اللي ضاغطة بتقطع الدم، فالطرف بيتفحص في الفاصل اللي البروتوكول بيحدده والنتيجة بتتبلغ فورًا.",
+      steps: [
+        {
+          en: "Report the low urine output, the rising pulse, the falling blood pressure and the drowsiness to the doctor at once, because this is the picture of not enough fluid.",
+          ar: "بلّغ الطبيب فورًا بكمية البول القليلة والنبض الزايد والضغط النازل والنعاس، لأن دي صورة سوائل مش كفاية."
+        },
+        {
+          en: "Record the hourly urine output with the time and the fluid given, and keep the hourly chart the protocol requires, because the plan is adjusted on it.",
+          ar: "سجّل البول كل ساعة بالوقت والسوائل المعطاة، وحافظ على الجدول الساعي اللي البروتوكول بيطلبه، لأن الخطة بتتعدل عليه."
+        },
+        {
+          en: "Give the fluids at the rate ordered and check the line and the pump, and report a rate that has fallen behind or a line that has tissued.",
+          ar: "ادي السوائل بالمعدل المطلوب واتأكد من الخط والمضخة، وبلّغ عن معدل اتأخر أو خط خرج من الوريد."
+        },
+        {
+          en: "Explain why she cannot drink freely, and cover her mouth with water or the moist care the protocol allows, because thirst is real even when drinking is not safe.",
+          ar: "اشرح ليه مش تقدر تشرب بحرية، وغطِّ بقها بالميّة أو العناية المرطبة اللي البروتوكول بيسمح بيها، لأن العطش حقيقي حتى لو الشرب مش آمن."
+        },
+        {
+          en: "Check both legs and the toes: colour, warmth, movement, sensation and the capillary refill, at the interval the protocol sets, and report the pale cool foot immediately.",
+          ar: "افحص الرجلين والصوابع: اللون والدفا والحركة والإحساس وامتلاء الشعيرات، في الفاصل اللي البروتوكول بيحدده، وبلّغ فورًا عن القدم الشاحبة الباردة."
+        },
+        {
+          en: "Report the temperature and check for the signs of infection the protocol lists, and cover the wound care, the dressing change and the cleanliness exactly as ordered.",
+          ar: "بلّغ بالحرارة وافحص علامات العدوى اللي البروتوكول بيسردها، وغطِّ العناية بالجرح وتغيير الغيار والنظافة زي ما مطلوب بالظبط."
+        },
+        {
+          en: "Cover the pain relief, the warmth of the room and the food and protein the dietitian orders, because a burn this size loses heat and needs building material.",
+          ar: "غطِّ تسكين الألم ودفا الأوضة والأكل والبروتين اللي أخصائي التغذية بيطلبه، لأن حرق بالحجم ده بيفقد حرارة ومحتاج مواد بناء."
+        },
+        {
+          en: "Record what was reported and when, and the teaching given to her family about the fluids, the wound and the signs that need calling.",
+          ar: "سجّل اللي اتبلغ وامتى، والتعليم اللي اتدي لأهلها عن السوائل والجرح والعلامات اللي محتاجة نداء."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving her a large glass of water because she is thirsty.",
+          ar: "تديها كباية مية كبيرة لأنها عطشانة."
+        },
+        {
+          en: "Waiting for the next hourly round to report the urine output.",
+          ar: "تستنى الجولة الساعية الجاية عشان تبلغ عن البول."
+        },
+        {
+          en: "Loosening the leg dressing yourself because the toes look pale.",
+          ar: "ترخي غيار الرجل بنفسك لأن الصوابع شاحبة."
+        },
+        {
+          en: "Recording the urine without the fluid intake beside it.",
+          ar: "تسجّل البول بدون السوائل جنبه."
+        },
+        {
+          en: "Assuming the drowsiness is from the painkillers.",
+          ar: "تفترض إن النعاس من المسكنات."
+        }
+      ],
+      escalate: [
+        {
+          en: "A urine output below the target for two hours, a rising pulse or a falling blood pressure needs immediate review, because the fluid plan is failing.",
+          ar: "بول أقل من الهدف لمدة ساعتين، أو نبض بيزيد، أو ضغط بينزل، محتاج مراجعة فورية، لأن خطة السوائل فاشلة."
+        },
+        {
+          en: "A pale, cold or pulseless limb, or toes that cannot be moved, needs the doctor immediately for a tight dressing or a tight burn.",
+          ar: "طرف شاحب أو بارد أو مفيش نبض، أو صوابع مش بتتحرك، محتاج الطبيب فورًا لغيار ضاغط أو حرق ضاغط."
+        },
+        {
+          en: "A fever, a wound that smells or drains pus, or confusion needs urgent review for infection.",
+          ar: "حرارة، أو جرح بريحة أو بينزل صديد، أو تخبط، محتاج مراجعة عاجلة لعدوى."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is the urine the thing you watch?",
+          qAr: "ليه البول هو اللي بتراقبه؟",
+          a: "Because it is the clearest sign of whether the circulation is getting enough fluid. In a burn the fluid leaks into the tissues and the blood volume falls, and the kidneys show it first. The target for an adult is about half a millilitre per kilogram per hour.",
+          aAr: "لأنه أوضح علامة هل الدورة بتاخد سوائل كفاية. في الحرق السوائل بتتسرب للأنسجة وحجم الدم بيقل، والكلى بتوري ده الأول. الهدف للكبار حوالي نص مليلتر لكل كيلو في الساعة."
+        },
+        {
+          q: "Why can't she drink when she is thirsty?",
+          qAr: "ليه ما تشربش وهي عطشانة؟",
+          a: "Because drinking does not replace the volume she has lost into the tissues, it can cause vomiting and it is unsafe if she may need an anaesthetic. The thirst is treated with the fluids into the vein and with mouth care, and it settles as the circulation improves.",
+          aAr: "لأن الشرب مش بيعوض الحجم اللي اتحول للأنسجة، وممكن يعمل ترجيع، ومش آمن لو محتاجة تخدير. العطش بيتعالج بالسوائل في الوريد والعناية بالفم، وبيهدى لما الدورة تتحسن."
+        },
+        {
+          q: "Why do the toes matter so much?",
+          qAr: "ليه الصوابع مهمة للدرجة دي؟",
+          a: "Because a burn that goes round a limb swells and tightens like a band, and a tight dressing or that tight burn can stop the blood reaching the foot. Colour, warmth and capillary refill are how that is caught before the tissue dies.",
+          aAr: "لأن الحرق اللي بيلف طرف بيتورم ويشد زي الحزام، والغيار الضاغط أو الحرق الضاغط ممكن يمنع الدم يوصل للقدم. اللون والدفا وامتلاء الشعيرات هي طريقة اكتشاف ده قبل ما النسيج يموت."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-038",
@@ -8906,7 +9049,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "افحص النزف الهضمي والطمث الغزير"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 32-year-old woman comes to the clinic tired and breathless on the stairs for two months. She is pale, her hair is thin and she craves ice. She has heavy periods and takes no iron. She asks for a tonic to give her energy and wants to know if she needs a blood transfusion.",
+      patientAr: "ست 32 سنة جاية العيادة تعبانة وبتنهج على السلالم من شهرين. شاحبة، وشعرها خفيف، وبتشتهي تلج. الدورة عندها غزيرة ومش بتاخد حديد. بتطلب مقوي عشان طاقتها وعايزة تعرف محتاجة نقل دم ولا لأ.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "110/68 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "98/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.6 C"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "8.4 g/dL"
+        },
+        {
+          label: "MCV",
+          labelAr: "حجم الكرية",
+          value: "72 fL"
+        },
+        {
+          label: "Ferritin",
+          labelAr: "الفيريتين",
+          value: "4 ng/mL"
+        },
+        {
+          label: "Heart rate on stairs",
+          labelAr: "النبض على السلالم",
+          value: "118/min"
+        }
+      ],
+      reasoningEn: "A low haemoglobin with small pale cells and a ferritin that is almost unmeasurable is iron deficiency anaemia, and the cause is what matters as much as the number. In a woman of this age heavy periods are the usual cause, but the gut is looked at when the history or the rules call for it, because a slow bleed from the bowel can be the first sign of something serious and iron alone would hide it. Her craving for ice is a recognised sign of iron deficiency and it usually goes when the iron is replaced. The tonic she asks for is not the treatment: the dose of elemental iron the protocol names is what raises the haemoglobin, and a transfusion is for a patient who is unstable or symptomatic at a much lower level, not for a number on its own.",
+      reasoningAr: "هيموجلوبين واطي مع كريات صغيرة شاحبة وفيريتين مش مقاس تقريبًا = أنيميا نقص حديد، والسبب مهم زي الرقم. في ست بالسن ده الدورة الغزيرة هي السبب المعتاد، لكن البطن بيتفحص لما التاريخ أو القواعد تطلب، لأن نزيف بطيء من البطن ممكن يكون أول علامة على حاجة خطيرة والحديد لوحده هيخفيها. اشتهاء التلج علامة معروفة لنقص الحديد وبتختفي عادة لما الحديد يتعوض. المقوي اللي بتطلبه مش العلاج: جرعة الحديد الفعلي اللي البروتوكول بيسميها هي اللي بترفع الهيموجلوبين، ونقل الدم لمريضة غير مستقرة أو عندها أعراض بمستوى أقل بكتير، مش لرقم لوحده.",
+      steps: [
+        {
+          en: "Report the haemoglobin, the MCV and the ferritin to the doctor, and record the symptoms and how far they limit her, because the symptoms and the trend decide the plan.",
+          ar: "بلّغ الطبيب بالهيموجلوبين وحجم الكرية والفيريتين، وسجّل الأعراض وقد ايه بتحدها، لأن الأعراض والاتجاه هما اللي بيقرروا الخطة."
+        },
+        {
+          en: "Ask about the bleeding properly: the number of pads and clots, the duration, and any bleeding between periods, and record it, because that is the source.",
+          ar: "اسأل عن النزيف صح: عدد الفوط والتجلطات، والمدة، وأي نزيف بين الدورات، وسجّله، لأن ده المصدر."
+        },
+        {
+          en: "Ask the questions that point to a gut cause as the protocol lists them, and report a positive answer rather than treating the anaemia alone.",
+          ar: "اسأل الأسئلة اللي بتشير لسبب في البطن زي ما البروتوكول بيسردها، وبلّغ عن أي جواب إيجابي بدل ما تعالج الأنيميا لوحدها."
+        },
+        {
+          en: "Give the iron exactly as ordered, with the dose and the timing, and explain that it works best away from tea, coffee and calcium, and that the stool turns dark.",
+          ar: "ادي الحديد زي ما مطلوب بالظبط، بالجرعة والتوقيت، واشرح إنه بيشتغل أحسن بعيد عن الشاي والقهوة والكالسيوم، وإن البراز بيغمق."
+        },
+        {
+          en: "Cover the side effects honestly: the nausea, the constipation and the stomach pain, and the plan the protocol names for them, because most people who stop iron stop because of this.",
+          ar: "غطِّ الأعراض الجانبية بصدق: الغثيان والإمساك ووجع المعدة، والخطة اللي البروتوكول بيسميها ليهم، لأن معظم اللي بيوقفوا الحديد بيوقفوه بسبب ده."
+        },
+        {
+          en: "Explain the timeline: the tiredness improves in a few weeks but the haemoglobin and the iron stores take months, and the treatment continues after the haemoglobin is normal.",
+          ar: "اشرح الجدول الزمني: التعب بيتحسن في كام أسبوع لكن الهيموجلوبين ومخزون الحديد بياخدوا شهور، والعلاج بيكمل بعد ما الهيموجلوبين يرجع طبيعي."
+        },
+        {
+          en: "Answer the transfusion question honestly and give the safety net: which symptoms mean come back or go to hospital, and that the bleeding itself needs treating.",
+          ar: "جاوب سؤال نقل الدم بصدق وادي شبكة الأمان: أي أعراض معناها ترجع أو تروح المستشفى، وإن النزيف نفسه محتاج علاج."
+        },
+        {
+          en: "Set the follow-up with the repeat blood test the protocol names, and record the plan and what she was taught.",
+          ar: "حدد المتابعة بتحليل الدم المتكرر اللي البروتوكول بيسميه، وسجّل الخطة واللي اتعلمته."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving a vitamin tonic and no iron.",
+          ar: "تدي مقوي فيتامينات بدون حديد."
+        },
+        {
+          en: "Treating the haemoglobin and not asking about the bleeding.",
+          ar: "تعالج الهيموجلوبين وما تسألش عن النزيف."
+        },
+        {
+          en: "Telling her to take the iron with tea because it is easier.",
+          ar: "تقولها تاخد الحديد مع الشاي لأنه أسهل."
+        },
+        {
+          en: "Telling her to stop the iron as soon as she feels better.",
+          ar: "تقولها توقف الحديد أول ما تحس بتحسن."
+        },
+        {
+          en: "Promising a transfusion for a haemoglobin of 8.4 with no symptoms at rest.",
+          ar: "توعدها بنقل دم لهيموجلوبين 8.4 بدون أعراض وهي ساكنة."
+        }
+      ],
+      escalate: [
+        {
+          en: "Chest pain, breathlessness at rest, fainting or a racing heart needs urgent assessment, because a low haemoglobin with those symptoms is not a clinic problem.",
+          ar: "ألم صدر، أو نهجان وهي ساكنة، أو إغماء، أو نبض سريع جدًا، محتاج تقييم عاجل، لأن هيموجلوبين واطي مع الأعراض دي مش مشكلة عيادة."
+        },
+        {
+          en: "Black stools, blood in the stool or vomiting blood needs urgent review, because it means active bleeding in the gut.",
+          ar: "براز أسود، أو دم في البراز، أو ترجيع دم، محتاج مراجعة عاجلة، لأنه معناه نزيف نشط في البطن."
+        },
+        {
+          en: "A period so heavy that she soaks through protection in an hour needs same-day review.",
+          ar: "دورة غزيرة لدرجة إنها بتشبع الفوطة في ساعة محتاجة مراجعة نفس اليوم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why not just a tonic?",
+          qAr: "ليه مش مقوي وخلاص؟",
+          a: "Because a tonic does not contain enough iron to rebuild the haemoglobin or the stores. The treatment is a measured dose of iron taken for months, and it only works if the cause of the loss is dealt with at the same time.",
+          aAr: "لأن المقوي مش فيه حديد كفاية لبناء الهيموجلوبين ولا المخزون. العلاج جرعة محسوبة من الحديد بتتاخد شهور، ومش بتشتغل إلا لو سبب الفقد اتعالج في نفس الوقت."
+        },
+        {
+          q: "Do I need a blood transfusion?",
+          qAr: "محتاجة نقل دم؟",
+          a: "A transfusion is decided on how she is, not only on the number. With a haemoglobin of 8.4 and no chest pain or breathlessness at rest, iron and treating the cause come first. If she became unstable or very symptomatic the answer would change.",
+          aAr: "نقل الدم بيتقرر على حالتها مش على الرقم بس. بهيموجلوبين 8.4 وبدون ألم صدر أو نهجان وهي ساكنة، الحديد وعلاج السبب بيجوا الأول. لو بقت غير مستقرة أو أعراضها شديدة الجواب هيتغير."
+        },
+        {
+          q: "Why does the stool go black?",
+          qAr: "ليه البراز بيبقى أسود؟",
+          a: "Because the iron that is not absorbed passes through the gut and colours it. It is expected and harmless, but it is worth knowing so she does not mistake it for bleeding from the gut.",
+          aAr: "لأن الحديد اللي مش بيتمتص بيعدي في البطن وبيصبغه. ده متوقع وغير ضار، لكن مهم تعرفه عشان ما تخلطوش بنزيف من البطن."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-039",
@@ -9007,7 +9293,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "أبلغ عن حمى فوق 38 ونزف وكدمات وضيق نفس"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 19-year-old man has just been told he has acute leukaemia and has started treatment. On the fourth day he has a temperature of 38.6 C, a sore mouth and a bruise on his arm that he does not remember getting. He is frightened and asks whether a temperature means he should wait until the morning.",
+      patientAr: "شاب 19 سنة اتقاله دلوقتي إن عنده لوكيميا حادة وبدأ العلاج. في اليوم الرابع عنده حرارة 38.6، بق مزعوج، وكدمة في دراعه مش فاكر جابها منين. خايف ويسأل هل الحرارة معناها يستنى للصبح.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "104/62 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "112/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.6 C"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "22/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Neutrophils",
+          labelAr: "العدلات",
+          value: "0.3 x 10^9/L"
+        },
+        {
+          label: "Platelets",
+          labelAr: "الصفائح",
+          value: "28 x 10^9/L"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "8.9 g/dL"
+        },
+        {
+          label: "Mouth",
+          labelAr: "البق",
+          value: "ulcers, white patches"
+        }
+      ],
+      reasoningEn: "A temperature in a patient whose neutrophils are almost gone is a neutropenic sepsis until proven otherwise, and it is an emergency at any hour: the antibiotics the protocol names are due within the hour it sets, because an infection that would be minor in anyone else can be fatal in him within a day. He has no immune response to make the usual signs, so the temperature may be the only warning and there may be no pus, no redness and no cough. The low platelets with a bruise and mouth ulcers say the same thing from the other side: he bleeds and he cannot fight, so no rectal temperature, no suppositories and no injections into the muscle unless the team orders them. His question is the one to answer first, because a patient who waits until morning may not be there in the morning.",
+      reasoningAr: "حرارة في مريض عدلاته مش موجودة تقريبًا = تعفن دموي مصحوب بنقص العدلات لحد ما يثبت العكس، وطوارئ في أي ساعة: المضاد الحيوي اللي البروتوكول بيسميه مستحق في الساعة اللي بيحددها، لأن عدوى بسيطة لأي حد تاني ممكن تكون قاتلة فيه في يوم. مفيش مناعة عنده تعمل العلامات المعتادة، فالحرارة ممكن تكون التحذير الوحيد وممكن مفيش صديد ولا حمرا ولا كحة. الصفائح الواطية مع الكدمة وقروح البق بيقولوا نفس الحاجة من الناحية التانية: بينزف ومش قادر يحارب، فمفيش حرارة من الشرج ولا لبوس ولا حقن في العضل إلا لو الفريق طلبها. سؤاله هو أول حاجة تترد عليها، لأن مريض يستنى للصبح ممكن مايكونش موجود الصبح.",
+      steps: [
+        {
+          en: "Report the temperature with the neutrophil count immediately and do not wait for the morning round, because this is the emergency the protocol names.",
+          ar: "بلّغ بالحرارة مع عدد العدلات فورًا وما تستناش جولة الصبح، لأن دي الطوارئ اللي البروتوكول بيسميها."
+        },
+        {
+          en: "Take the observations and the cultures the protocol orders before the antibiotics, and record the time of the temperature and the time the antibiotics are given.",
+          ar: "خد العلامات والمزارع اللي البروتوكول بيطلبها قبل المضاد الحيوي، وسجّل وقت الحرارة ووقت إعطاء المضاد."
+        },
+        {
+          en: "Give the antibiotics as ordered within the hour, and report a delay at once, because the delay is what costs lives here.",
+          ar: "ادي المضاد الحيوي زي ما مطلوب في خلال ساعة، وبلّغ عن أي تأخير فورًا، لأن التأخير هو اللي بيكلف أرواح هنا."
+        },
+        {
+          en: "Do not take a rectal temperature and do not give suppositories or intramuscular injections, and explain why to him and to anyone helping.",
+          ar: "ما تخدش حرارة من الشرج وما تديش لبوس ولا حقن عضل، واشرح ليه له ولأي حد بيساعد."
+        },
+        {
+          en: "Check for the source as the protocol lists it: the mouth, the line site, the skin folds, the back passage area, the breathing and the urine, and record what was found.",
+          ar: "دوّر على المصدر زي ما البروتوكول بيسرد: البق، ومكان الخط، والثنيات، ومنطقة الشرج، والتنفس، والبول، وسجّل اللي لقيته."
+        },
+        {
+          en: "Cover the mouth care at the interval the protocol sets with the soft brush and the rinse it names, because ulcers are the way in for infection and they stop him eating.",
+          ar: "غطِّ العناية بالبق في الفاصل اللي البروتوكول بيحدده بالفرشة الناعمة والغسول اللي بيسميه، لأن القروح باب للعدوى وبتوقف أكله."
+        },
+        {
+          en: "Watch for bleeding and report it: the gums, the nose, the urine, the stool, new bruises, and any headache or change in vision, because the platelets are low.",
+          ar: "راقب النزيف وبلّغ بيه: اللثة والمناخير والبول والبراز والكدمات الجديدة، وأي صداع أو تغير في الرؤية، لأن الصفائح واطية."
+        },
+        {
+          en: "Answer him plainly and stay with him: a temperature is not something to watch at home, it is a reason to be seen the same hour, and record what he was told.",
+          ar: "جاوبه بوضوح وافضل معاه: الحرارة مش حاجة تتراقب في البيت، هي سبب إنه يتشاف نفس الساعة، وسجّل اللي اتقاله."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving paracetamol for the temperature and reassessing in the morning.",
+          ar: "تدي باراسيتامول للحرارة وتعيد التقييم الصبح."
+        },
+        {
+          en: "Waiting for the doctor to come on the round before starting the antibiotics.",
+          ar: "تستنى الطبيب في الجولة قبل ما تبدأ المضاد الحيوي."
+        },
+        {
+          en: "Taking a rectal temperature.",
+          ar: "تاخد الحرارة من الشرج."
+        },
+        {
+          en: "Giving an intramuscular injection for sickness.",
+          ar: "تدي حقنة عضل للترجيع."
+        },
+        {
+          en: "Assuming there is no infection because there is no pus or redness.",
+          ar: "تفترض مفيش عدوى لأن مفيش صديد ولا حمرا."
+        }
+      ],
+      escalate: [
+        {
+          en: "A temperature of 38 C or more, or a drop in the blood pressure, a rising pulse or confusion, is neutropenic sepsis and needs the doctor and the antibiotics within the hour.",
+          ar: "حرارة 38 أو أكتر، أو ضغط بينزل، أو نبض بيزيد، أو تخبط، ده تعفن دموي بنقص العدلات ومحتاج الطبيب والمضاد الحيوي في خلال ساعة."
+        },
+        {
+          en: "Any bleeding that does not stop, blood in the urine or stool, or a sudden severe headache, needs immediate review.",
+          ar: "أي نزيف مش بيقف، أو دم في البول أو البراز، أو صداع شديد مفاجئ، محتاج مراجعة فورية."
+        },
+        {
+          en: "Chest pain, breathlessness or a fast irregular heartbeat needs urgent assessment.",
+          ar: "ألم صدر، أو نهجان، أو ضربات سريعة غير منتظمة، محتاج تقييم عاجل."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is a temperature really that serious?",
+          qAr: "الحرارة خطيرة للدرجة دي؟",
+          a: "Yes. With neutrophils this low his body cannot fight bacteria, and an infection can go from a temperature to a life-threatening state in hours. That is why a temperature of 38 or more is treated as an emergency at any hour, not watched until morning.",
+          aAr: "أيوه. بعدلات بالانخفاض ده جسمه مش قادر يحارب البكتيريا، والعدوى ممكن تروح من حرارة لحالة مهددة للحياة في ساعات. عشان كده حرارة 38 أو أكتر بتتعامل كطوارئ في أي ساعة، مش تتراقب للصبح."
+        },
+        {
+          q: "Why no thermometer in the back passage?",
+          qAr: "ليه مفيش ترمومتر في الشرج؟",
+          a: "Because the lining there is fragile with platelets this low, and the thermometer can cause bleeding that is hard to stop. The temperature is taken in the mouth or the ear instead.",
+          aAr: "لأن البطانة هناك ضعيفة بالصفائح الواطية دي، والترمومتر ممكن يعمل نزيف صعب وقفه. الحرارة بتتاخد من البق أو الودن بدل كده."
+        },
+        {
+          q: "Why does my mouth matter so much?",
+          qAr: "ليه بقي مهم للدرجة دي؟",
+          a: "Because the ulcers in the mouth are an open door for the bacteria in it, and the mouth care is what keeps them from getting worse. It also keeps him able to eat and drink, which he needs for the treatment.",
+          aAr: "لأن قروح البق باب مفتوح للبكتيريا اللي فيه، والعناية بالبق هي اللي بتمنعها تتوحش. وكمان بتخليه قادر ياكل ويشرب، وهو محتاج ده للعلاج."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-040",
@@ -9108,7 +9537,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "علّم الإبلاغ عن الحمى والنزف والأعراض العصبية"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 45-year-old woman has been diagnosed with lymphoma and is starting chemotherapy. She has had night sweats and weight loss for three months. She asks whether she can still look after her grandchildren, whether she can have her flu vaccine, and whether the treatment will affect her fertility.",
+      patientAr: "ست 45 سنة اتشخصت بليمفوما وبدأت كيماوي. عندها عرق ليلي ونزول وزن من تلات شهور. بتسأل هل تقدر تفضل تراعي أحفادها، وهل تقدر تاخد تطعيم الإنفلونزا، وهل العلاج هيأثر على الخصوبة.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "124/76 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.0 C"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "58 kg, down 6 kg"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "10.4 g/dL"
+        },
+        {
+          label: "Neutrophils",
+          labelAr: "العدلات",
+          value: "2.1 x 10^9/L"
+        },
+        {
+          label: "Lymph nodes",
+          labelAr: "الغدد الليمفاوية",
+          value: "firm nodes in the neck"
+        },
+        {
+          label: "Platelets",
+          labelAr: "الصفائح",
+          value: "210 x 10^9/L"
+        }
+      ],
+      reasoningEn: "Her night sweats and weight loss are the symptoms that belong to the disease and not to the treatment, and they are recorded because they are part of how the response is judged. Before the first cycle the work is to prepare her: the vaccines that are safe are given before the treatment lowers her immunity, and the ones that are live are not given at all during treatment, so the flu vaccine is a conversation with the team rather than a yes or no from the nurse. Her grandchildren are the question that matters most to her, and the honest answer is not to avoid them but to know what to avoid: a child with a fresh live vaccine, a child with chickenpox or a heavy cold, and her own hands and food. Fertility is a real question at 45 and it is answered by the team before the treatment starts, not after, and it is recorded that she was offered the conversation.",
+      reasoningAr: "العرق الليلي ونزول الوزن أعراض بتاعة المرض مش العلاج، وبتتسجل لأنها جزء من تقييم الاستجابة. قبل أول كورس الشغل هو تجهيزها: التطعيمات الآمنة بتتدي قبل ما العلاج ينزل مناعتها، والتطعيمات الحية مش بتتدي خالص أثناء العلاج، فتطعيم الإنفلونزا محادثة مع الفريق مش أيوه أو لأ من التمريض. أحفادها أهم سؤال ليها، والجواب الصادق مش إنها تبعد عنهم لكن تعرف تتجنب ايه: طفل لسه خد تطعيم حي، أو طفل عنده جديري أو برد شديد، وإيديها وأكلها. الخصوبة سؤال حقيقي في سن 45 والفريق بيجاوبه قبل بدء العلاج مش بعده، وبيتسجل إنها اتعرضت عليها المحادثة.",
+      steps: [
+        {
+          en: "Report the observations, the blood counts and the weight, and record the night sweats and the weight loss with dates, because they are part of the assessment.",
+          ar: "بلّغ بالعلامات وصورة الدم والوزن، وسجّل العرق الليلي ونزول الوزن بالتواريخ، لأنهم جزء من التقييم."
+        },
+        {
+          en: "Ask the team about the vaccines before the treatment starts, and record which are given and which are not, because a live vaccine during treatment is dangerous.",
+          ar: "اسأل الفريق عن التطعيمات قبل بدء العلاج، وسجّل اللي اتعمل واللي ما اتعملش، لأن التطعيم الحي أثناء العلاج خطر."
+        },
+        {
+          en: "Cover the food and hand hygiene the protocol names, and the things to avoid while her immunity is low, in words she can use with her family.",
+          ar: "غطِّ نظافة الأكل والإيدين اللي البروتوكول بيسميهم، والحاجات اللي تتجنبها ومناعتها واطية، بكلام تقدر تستخدمه مع أهلها."
+        },
+        {
+          en: "Answer the grandchildren question with what to avoid rather than a blanket no: a child with chickenpox, measles or a fresh live vaccine, and her own hand washing before she holds them.",
+          ar: "جاوب سؤال الأحفاد باللي تتجنبه مش لا شاملة: طفل عنده جديري أو حصبة أو لسه خد تطعيم حي، وغسل إيديها قبل ما تشيلهم."
+        },
+        {
+          en: "Ask the team for the fertility conversation before the first cycle and record that she was offered it, because at her age it is a real decision and it cannot be had afterwards.",
+          ar: "اطلب من الفريق محادثة الخصوبة قبل أول كورس وسجّل إنها اتعرضت عليها، لأن في سنها ده قرار حقيقي ومش هينفع بعدين."
+        },
+        {
+          en: "Cover the side effects she will meet and what to do: the sickness, the mouth ulcers, the hair loss, the tiredness and the constipation, with the treatments the protocol orders.",
+          ar: "غطِّ الأعراض الجانبية اللي هتقابلها وتعمل ايه: الترجيع، وقروح البق، ونزول الشعر، والتعب، والإمساك، بالعلاجات اللي البروتوكول بيطلبها."
+        },
+        {
+          en: "Teach the one thing that cannot wait: a temperature of 38 C or more, or feeling suddenly very unwell, means call the unit the same hour and do not wait for the next appointment.",
+          ar: "علّمها الحاجة الوحيدة اللي مش بتستنى: حرارة 38 أو أكتر، أو إحساس مفاجئ إنها تعبانة جدًا، معناها تكلم الوحدة نفس الساعة وما تستناش الميعاد الجاي."
+        },
+        {
+          en: "Record the plan, the contact numbers and what was taught to her and her family, and check she can repeat the fever rule back.",
+          ar: "سجّل الخطة وأرقام التواصل واللي اتعلم لها ولأهلها، واتأكد إنها تقدر تكرر قاعدة الحرارة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her to keep away from her grandchildren completely.",
+          ar: "تقولها تبعد عن أحفادها خالص."
+        },
+        {
+          en: "Giving a live vaccine during the treatment to protect her.",
+          ar: "تدي تطعيم حي أثناء العلاج لحمايتها."
+        },
+        {
+          en: "Telling her the flu vaccine is not allowed at all.",
+          ar: "تقولها تطعيم الإنفلونزا ممنوع خالص."
+        },
+        {
+          en: "Leaving the fertility question to after the treatment.",
+          ar: "تسيب سؤال الخصوبة لبعد العلاج."
+        },
+        {
+          en: "Telling her a temperature can wait for the next appointment.",
+          ar: "تقولها الحرارة تستنى الميعاد الجاي."
+        }
+      ],
+      escalate: [
+        {
+          en: "A temperature of 38 C or more, shivering or feeling suddenly very unwell needs the unit called the same hour, because an infection during treatment is an emergency.",
+          ar: "حرارة 38 أو أكتر، أو رجفة، أو إحساس مفاجئ إنها تعبانة جدًا، محتاجة كلام مع الوحدة نفس الساعة، لأن عدوى أثناء العلاج طوارئ."
+        },
+        {
+          en: "Bleeding that does not stop, a rash of tiny red spots, or breathlessness needs urgent review.",
+          ar: "نزيف مش بيقف، أو طفح نقط حمرا صغيرة، أو نهجان، محتاج مراجعة عاجلة."
+        },
+        {
+          en: "A swollen painful leg, chest pain or a new severe headache needs urgent assessment.",
+          ar: "رجل متورمة مؤلمة، أو ألم صدر، أو صداع شديد جديد، محتاج تقييم عاجل."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Can I still look after my grandchildren?",
+          qAr: "أقدر أفضل أراعي أحفادي؟",
+          a: "Yes, with care. The things to avoid are a child who is unwell with chickenpox or measles, a child who has just had a live vaccine, and anyone with a heavy infection. Hand washing before she holds them and not sharing food or drinks covers most of the rest.",
+          aAr: "أيوه، بحرص. الحاجات اللي تتجنبها: طفل تعبان بجديري أو حصبة، أو طفل لسه خد تطعيم حي، وأي حد عنده عدوى شديدة. غسل الإيدين قبل ما تشيلهم وعدم مشاركة الأكل والشرب بيغطي معظم الباقي."
+        },
+        {
+          q: "Can I have the flu vaccine?",
+          qAr: "أقدر آخد تطعيم الإنفلونزا؟",
+          a: "Usually the flu vaccine is not a live vaccine and it is safe, and it is often given before the treatment starts or at the time the team sets. The decision and the timing are the team's, which is why it is asked before the first cycle rather than assumed.",
+          aAr: "عادة تطعيم الإنفلونزا مش حي وهو آمن، وبيتدي غالبًا قبل بدء العلاج أو في الوقت اللي الفريق بيحدده. القرار والتوقيت للفريق، وعشان كده بيتسأل قبل أول كورس مش بيتفترض."
+        },
+        {
+          q: "Will this affect my fertility?",
+          qAr: "ده هيأثر على الخصوبة؟",
+          a: "Some treatments do, and how much depends on the drugs and her age. That is why the conversation belongs before the first cycle, so she can decide with the team and be referred if she wants to discuss preserving fertility.",
+          aAr: "بعض العلاجات بتأثر، وقد ايه بيتوقف على الأدوية وسنها. عشان كده المحادثة لازم تكون قبل أول كورس، عشان تقرر مع الفريق وتتحول لو عايزة تناقش الحفاظ على الخصوبة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-041",
