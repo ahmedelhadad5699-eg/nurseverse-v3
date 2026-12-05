@@ -2032,7 +2032,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "أبلغ عن فغرة داكنة وألم وقيء وناتج غزير"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 58-year-old man is on the second day after surgery for a cancer in his rectum. He has a temporary ileostomy on his right side. He is passing wind from the stoma but no stool yet, his abdomen is distended, and he is refusing to look at the stoma. His wife does everything for him and he says he will never manage at home.",
+      patientAr: "راجل 58 سنة في اليوم التاني بعد جراحة سرطان في مستقيمه. عنده فتحة لفايفية مؤقتة على ناحية يمينه. بيخرج هوا من الفتحة بس مفيش براز لسه، وبطنه منتفخ، وبيترفض يبصلها. مراته بتعمل كل حاجة عنه وبيقول عمره ما هيعرف يتصرف في البيت.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "132/78 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.6 C"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Stoma output",
+          labelAr: "إفرازات الفتحة",
+          value: "180 mL in 12 hours"
+        },
+        {
+          label: "Stoma colour",
+          labelAr: "لون الفتحة",
+          value: "pink, moist"
+        },
+        {
+          label: "Abdomen",
+          labelAr: "البطن",
+          value: "distended, tympanic"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "10.8 g/dL"
+        },
+        {
+          label: "Pain score",
+          labelAr: "درجة الألم",
+          value: "4/10"
+        }
+      ],
+      reasoningEn: "A stoma that is working with gas but not stool, a distended abdomen and a recent bowel operation is a bowel that is still waking up, and the nursing job is to record the output, the distension and the vomiting and not to force it with food or laxatives. The colour of the stoma is the circulation check: pink and moist is alive, and a dark, dusky or black stoma is an emergency. He is refusing to look at it, which is normal on day two and is the thing that decides whether he copes at home, so the teaching is gradual, done by the same person, and starts with him watching rather than doing. The wife doing everything feels kind and leaves him helpless, so she is taught alongside him rather than instead of him.",
+      reasoningAr: "فتحة بتخرج هوا بس مفيش براز، وبطن منتفخ، وعملية أمعاء حديثة = أمعاء لسه بتصحى، وشغل التمريض يسجّل الإفرازات والانتفاخ والترجيع ومش يجبرها بأكل أو ملينات. لون الفتحة هو فحص الدورة الدموية: وردية ورطبة يعني حية، وفتحة غامقة أو مزرقة أو سودة طوارئ. هو بيرفض يبصلها، وده طبيعي في اليوم التاني وهو الحاجة اللي بتقرر هيتصرف في البيت ولا لأ، فالتعليم تدريجي، بيعمله نفس الشخص، ويبدأ إنه يتفرج مش يعمل. مراته اللي بتعمل كل حاجة بتبان رحمة وبتسيبه عاجز، فبتتعلم معاه مش بداله.",
+      steps: [
+        {
+          en: "Assess the stoma properly at the interval the protocol sets: colour, moisture, size, the skin around it, and whether it is working, and record each finding.",
+          ar: "قيّم الفتحة صح في الفاصل اللي البروتوكول بيحدده: اللون، والرطوبة، والحجم، والجلد حواليها، وهل شغالة، وسجّل كل ملاحظة."
+        },
+        {
+          en: "Report a dusky, dark or black stoma, a stoma that swells suddenly, or one with no output and a distended abdomen and vomiting as an emergency.",
+          ar: "بلّغ عن فتحة غامقة أو مزرقة أو سودة، أو فتحة بتتورم فجأة، أو فتحة مفيش منها إفرازات مع بطن منتفخ وترجيع كطوارئ."
+        },
+        {
+          en: "Record the stoma output, the vomit and the abdominal distension, and report an output above or below the volume the protocol sets, because both mean something different.",
+          ar: "سجّل إفرازات الفتحة والترجيع وانتفاخ البطن، وبلّغ عن إفراز فوق أو تحت الحجم اللي البروتوكول بيحدده، لأن كل واحد معناه مختلف."
+        },
+        {
+          en: "Follow the plan for the bowel waking up: nil by mouth or fluids as ordered, no laxatives, and the chewing gum or early mobilisation the protocol allows.",
+          ar: "اتبع خطة صحوة الأمعاء: مفيش حاجة بالفم أو سوائل زي ما هو مكتوب، ومفيش ملينات، واللبان أو الحركة المبكرة اللي البروتوكول بيسمح بيها."
+        },
+        {
+          en: "Start the stoma teaching where he is: first he watches you empty and change it, then he touches the pouch, then he does it with you there, and record each step.",
+          ar: "ابدأ تعليم الفتحة من مكانه: الأول يتفرج عليك وأنت بتفضيها وبتغيرها، وبعدها يلمس الكيس، وبعدها يعملها وأنت موجود، وسجّل كل خطوة."
+        },
+        {
+          en: "Teach the skin protection and the pouch change the protocol names, including how to measure the size and when to cut the hole, because a leak on the skin is what makes people give up.",
+          ar: "علّمه حماية الجلد وتغيير الكيس اللي البروتوكول بيسميهم، بما فيه قياس المقاس وامتى يقص الخرم، لأن التسريب على الجلد هو اللي بيخلي الناس تستسلم."
+        },
+        {
+          en: "Include his wife as a second pair of hands and not as the person who does it, and say out loud that he is the one who will manage it at home.",
+          ar: "ضم مراته كإيد تانية مش كالشخص اللي بيعمل، وقول بصوت عالي إنه هو اللي هيتصرف في البيت."
+        },
+        {
+          en: "Give him the practical facts he will need: what the output should look like, the foods that thicken it, the fluids he needs, and the number to call for the stoma team.",
+          ar: "اديه الحقايق العملية اللي هيحتاجها: شكل الإفراز المفروض، والأكل اللي بيخنها، والسوائل اللي محتاجها، ورقم فريق الفتحة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving a laxative because there is no stool from the stoma on day two.",
+          ar: "تدي ملين لأنه مفيش براز من الفتحة في اليوم التاني."
+        },
+        {
+          en: "Asking the wife to change the pouch because he refuses.",
+          ar: "تطلب من مراته تغير الكيس لأنه رافض."
+        },
+        {
+          en: "Recording the stoma output once a shift instead of the volume and the time.",
+          ar: "تسجّل إفراز الفتحة مرة في الوردية بدل الكمية والوقت."
+        },
+        {
+          en: "Reassuring him that the dark colour is normal bruising.",
+          ar: "تطمنه إن اللون الغامق كدمة عادية."
+        },
+        {
+          en: "Teaching him everything in one session before discharge.",
+          ar: "تعلّمه كل حاجة في جلسة واحدة قبل الخروج."
+        }
+      ],
+      escalate: [
+        {
+          en: "A stoma that is dark, dusky, black or dry means the blood supply is failing and needs the surgical team immediately.",
+          ar: "فتحة غامقة أو مزرقة أو سودة أو ناشفة معناها التغذية بالدم بتفشل ومحتاجة الفريق الجراحي فورًا."
+        },
+        {
+          en: "No stoma output with vomiting, a distended abdomen and a rising pulse needs urgent review for a blockage or an ileus.",
+          ar: "مفيش إفراز مع ترجيع وبطن منتفخ ونبض بيزيد، محتاج مراجعة عاجلة لانسداد أو شلل أمعاء."
+        },
+        {
+          en: "Very high output with dizziness and a falling urine output means he is losing fluid and needs urgent review and replacement.",
+          ar: "إفراز عالي جدًا مع دوخة وبول بينزل معناه بيفقد سوائل ومحتاج مراجعة عاجلة وتعويض."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why no laxative when nothing is coming out?",
+          qAr: "ليه مفيش ملين ومفيش حاجة بتخرج؟",
+          a: "Because after bowel surgery the bowel is asleep rather than blocked, and a laxative given to a bowel that has not woken does nothing useful and can cause pain and distension. It wakes on its own, and the output and the distension are what tell you how it is going.",
+          aAr: "لأن بعد جراحة الأمعاء الأمعاء نايمة مش مسدودة، والملين لأمعاء ما صحيتش مش بيعمل حاجة مفيدة وممكن يعمل وجع وانتفاخ. بتصحى لوحدها، والإفراز والانتفاخ هما اللي بيقولوا ماشية ازاي."
+        },
+        {
+          q: "Why is the colour of the stoma the thing you check first?",
+          qAr: "ليه لون الفتحة أول حاجة تتشيك؟",
+          a: "Because the colour is the circulation: pink and moist means blood is reaching it, and dark or black means it is not. That is the finding that turns a routine pouch change into a call to the surgeon.",
+          aAr: "لأن اللون هو الدورة الدموية: وردي ورطب معناه الدم واصل، وغامق أو أسود معناه مش واصل. دي الملاحظة اللي بتحول تغيير كيس روتيني لمكالمة للجراح."
+        },
+        {
+          q: "Why teach him slowly instead of all at once before discharge?",
+          qAr: "ليه نعلمه بالراحة بدل مرة واحدة قبل الخروج؟",
+          a: "Because on day two he is in pain, frightened and refusing to look at it, and a person in that state does not learn. Watching first, then touching, then doing it with support, is how the skill actually lands, and it is recorded so the next nurse continues instead of starting again.",
+          aAr: "لأنه في اليوم التاني بيوجعه وخايف وبيترفض يبصلها، والشخص في الحالة دي مش بيتعلم. يتفرج الأول، وبعدها يلمس، وبعدها يعملها بدعم، كده المهارة بتثبت فعلًا، وبتتسجل عشان الممرض اللي بعده يكمل مش يبدأ من الأول."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-010",
@@ -2132,7 +2275,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "عد عاجلاً للحمى والألم والقيء والنزف"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 68-year-old woman comes in with pain in the left lower abdomen for two days, a fever and a change in her bowels. She has had constipation for years and takes a fibre supplement. She has no vomiting and no blood in her stool, and she is passing wind.",
+      patientAr: "ست 68 سنة جاية بوجع في يسار أسفل البطن من يومين وحرارة وتغير في بطنها. عندها إمساك من سنين وبتاخد مكمل ألياف. مفيش ترجيع ولا دم في البراز، وبتخرج هوا.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.0 C"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "98/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "136/80 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "White cell count",
+          labelAr: "كرات الدم البيضاء",
+          value: "13.8 x10^9/L"
+        },
+        {
+          label: "CRP",
+          labelAr: "بروتين سي التفاعلي",
+          value: "58 mg/L"
+        },
+        {
+          label: "Abdomen",
+          labelAr: "البطن",
+          value: "tender left lower quadrant, no guarding"
+        },
+        {
+          label: "Stools",
+          labelAr: "البراز",
+          value: "constipated, no blood"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "70 kg"
+        }
+      ],
+      reasoningEn: "Pain in the left lower abdomen with a fever and a raised white count in a woman with years of constipation is diverticulitis, and the examination finding that matters is whether there is guarding or a mass, because that is what separates a simple inflammation from an abscess or a perforation. The plan is fluids, analgesia, and the antibiotics and the observation the protocol sets, with a soft or liquid diet as tolerated rather than a strict fast for everyone. A colonoscopy is not done during the acute attack, because the inflamed segment can be injured; it is arranged after recovery, and that follow-up is part of the treatment. The advice about seeds and nuts she has heard is not what prevents the next attack; fibre and avoiding constipation are.",
+      reasoningAr: "وجع في يسار أسفل البطن مع حرارة وكرات دم بيضاء عالية في ست عندها إمساك من سنين = التهاب رتوج، وملاحظة الفحص المهمة هي هل فيه دفاع عضلي أو كتلة، لأن ده اللي بيفرق بين التهاب بسيط وخراج أو انثقاب. الخطة سوائل ومسكن، والمضاد الحيوي والمراقبة اللي البروتوكول بيحددهم، وأكل لين أو سائل بقدر التحمل مش صيام صارم للكل. المنظار مش بيتعمل في النوبة الحادة، لأن الجزء الملتهب ممكن يتأذي؛ بيتحدد بعد التحسن، والمتابعة دي جزء من العلاج. الكلام اللي سمعته عن البزر والنقل مش هو اللي بيمنع النوبة الجاية؛ الألياف وتجنب الإمساك هما.",
+      steps: [
+        {
+          en: "Record the observations, the pain and the abdominal examination properly, including whether there is guarding, rebound or a mass, and report any of those at once.",
+          ar: "سجّل العلامات والوجع وفحص البطن صح، بما فيه هل فيه دفاع عضلي أو ارتداد أو كتلة، وبلّغ عن أي منهم فورًا."
+        },
+        {
+          en: "Report the fever, the white count and the CRP with the examination findings, because the decision about antibiotics and imaging is made on all of them together.",
+          ar: "بلّغ بالحرارة وكرات الدم والـ CRP مع ملاحظات الفحص، لأن قرار المضاد الحيوي والتصوير بيتاخد عليهم كلهم مع بعض."
+        },
+        {
+          en: "Give the fluids and the analgesia as prescribed, and record the response, because pain relief lets her move and breathe and makes the examination more reliable.",
+          ar: "ادي السوائل والمسكن زي ما هو مكتوب، وسجّل الاستجابة، لأن تسكين الألم بيخليها تتحرك وتتنفس وبيخلي الفحص أدق."
+        },
+        {
+          en: "Follow the diet the protocol orders, starting with fluids and moving to soft food as she tolerates it, and record what she takes and what she passes.",
+          ar: "اتبع الأكل اللي البروتوكول بيطلبه، من السوائل للأكل اللين بقدر تحملها، وسجّل اللي بتاخده واللي بيخرج."
+        },
+        {
+          en: "Monitor for the signs that mean it is complicated: a rigid abdomen, pain that becomes severe and constant, vomiting, a rising pulse or a falling blood pressure.",
+          ar: "راقب العلامات اللي معناها إنها مضاعفة: بطن متصلب، أو وجع بقى شديد وثابت، أو ترجيع، أو نبض بيزيد، أو ضغط بينزل."
+        },
+        {
+          en: "Do not give an enema, a laxative or a colonoscopy preparation during the acute attack, and check with the team before anything is put in the bowel.",
+          ar: "ما تدّيش حقنة شرجية ولا ملين ولا تحضير منظار في النوبة الحادة، واتأكد من الفريق قبل أي حاجة تدخل الأمعاء."
+        },
+        {
+          en: "Teach her what to do after recovery: fibre, fluids, regular meals, avoiding constipation, and the follow-up test the team arranges.",
+          ar: "علّمها تعمل ايه بعد التحسن: ألياف، وسوائل، ووجبات منتظمة، وتجنب الإمساك، والفحص اللي الفريق بيرتبه."
+        },
+        {
+          en: "Correct the seed and nut belief gently and give her the advice that actually helps, because a wrong belief followed faithfully gives false protection.",
+          ar: "صحح فكرة البزر والنقل بهدوء واديها النصيحة اللي بتساعد فعلًا، لأن اعتقاد غلط بيتنمشي عليه بعناية بيدي حماية وهمية."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving an enema or a laxative to relieve the constipation during the attack.",
+          ar: "تدي حقنة شرجية أو ملين لعلاج الإمساك أثناء النوبة."
+        },
+        {
+          en: "Not examining for guarding because she is talking and looks comfortable.",
+          ar: "ما تفحصش الدفاع العضلي لأنها بتتكلم وشكلها مرتاحة."
+        },
+        {
+          en: "Preparing her for a colonoscopy in the acute phase.",
+          ar: "تحضرها لمنظار في المرحلة الحادة."
+        },
+        {
+          en: "Fasting her strictly for days without the team's order.",
+          ar: "تصوّمها صيام صارم لأيام بدون أمر الفريق."
+        },
+        {
+          en: "Telling her seeds and nuts caused it.",
+          ar: "تقولها البزر والنقل هم اللي عملوها."
+        }
+      ],
+      escalate: [
+        {
+          en: "A rigid abdomen, severe constant pain, vomiting or a rising pulse with a falling blood pressure means a perforation or an abscess and needs the surgical team immediately.",
+          ar: "بطن متصلب، أو ألم شديد ثابت، أو ترجيع، أو نبض بيزيد مع ضغط بينزل، معناها انثقاب أو خراج ومحتاجة الفريق الجراحي فورًا."
+        },
+        {
+          en: "Heavy rectal bleeding, or a large amount of fresh blood, needs urgent assessment and the resuscitation plan.",
+          ar: "نزيف شرجي غزير، أو كمية كبيرة دم أحمر، محتاج تقييم عاجل وخطة الإنعاش."
+        },
+        {
+          en: "A fever that keeps rising on treatment, or no improvement after the time the protocol sets, needs the imaging and the review brought forward.",
+          ar: "حرارة بتفضل تزيد على العلاج، أو مفيش تحسن بعد الوقت اللي البروتوكول بيحدده، محتاج تقديم التصوير والمراجعة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why no colonoscopy during the attack?",
+          qAr: "ليه مفيش منظار أثناء النوبة؟",
+          a: "Because the bowel wall is inflamed and thin, and the air and the instrument can injure it or perforate it. The test is done after recovery, when the tissue has settled and the result is reliable.",
+          aAr: "لأن جدار الأمعاء ملتهب ورقيق، والهوا والأداة ممكن يأذوه أو يثقبوه. الفحص بيتعمل بعد التحسن، لما النسيج يهدى والنتيجة تبقى موثوقة."
+        },
+        {
+          q: "Why does the examination matter more than the scan?",
+          qAr: "ليه الفحص أهم من الأشعة؟",
+          a: "Because guarding, rebound and a mass are what tell you the inflammation has moved beyond the bowel wall, and they are found with hands before any scan is done. The scan confirms the extent, but the decision to call the surgeon starts at the bedside.",
+          aAr: "لأن الدفاع العضلي والارتداد والكتلة هما اللي بيقولوا الالتهاب عدى جدار الأمعاء، وبيتلاقوا بالإيد قبل أي أشعة. الأشعة بتأكد المدى، لكن قرار كلام الجراح بيبدأ جنب السرير."
+        },
+        {
+          q: "What actually prevents the next attack?",
+          qAr: "ايه اللي بيمنع النوبة الجاية فعلًا؟",
+          a: "Fibre, fluids and avoiding constipation, with regular meals and movement, because the pressure inside the bowel is what pushes out the pouches and inflames them. Seeds and nuts have not been shown to cause it, and following that advice gives a false sense of protection.",
+          aAr: "الألياف والسوائل وتجنب الإمساك، مع وجبات منتظمة وحركة، لأن الضغط داخل الأمعاء هو اللي بيزق الجيوب ويلهبها. البزر والنقل مش مثبت إنهم بيسببوها، واللي يمشي على النصيحة دي بياخد إحساس حماية غلط."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-011",
@@ -2232,7 +2518,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "بعد الجراحة أدر المصارف وامنع المضاعفات"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 45-year-old man is brought in with sudden severe abdominal pain that started two hours ago and has not stopped. His abdomen is rigid and he does not want anyone to touch it. He is sweating and his hands are cold. He had ulcer-type pain for months and takes anti-inflammatories for his back.",
+      patientAr: "راجل 45 سنة جاي بوجع بطن شديد مفاجئ بدأ من ساعتين وما وقفش. بطنه متصلب ومش عايز حد يلمسه. عرقان وإيديه باردة. كان عنده وجع زي القرحة من شهور وبياخد مضادات التهاب لضهره.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "92/54 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "126/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "26/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "95% on air"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.2 C"
+        },
+        {
+          label: "Abdomen",
+          labelAr: "البطن",
+          value: "rigid, board-like, silent"
+        },
+        {
+          label: "Lactate",
+          labelAr: "اللاكتات",
+          value: "3.4 mmol/L"
+        },
+        {
+          label: "White cell count",
+          labelAr: "كرات الدم البيضاء",
+          value: "18.6 x10^9/L"
+        },
+        {
+          label: "Urine output",
+          labelAr: "كمية البول",
+          value: "10 mL/hour"
+        }
+      ],
+      reasoningEn: "A sudden severe pain with a board-like abdomen that he will not let anyone touch is peritonitis, and with his history of ulcer pain and anti-inflammatory use the likely cause is a perforated ulcer. The rigid abdomen is the muscle guarding a hole, and the falling blood pressure, the rising pulse and the lactate say the infection has reached the whole body. The order of work is airway, two large cannulae, fluid, antibiotics within the hour the protocol names, a tube to decompress, and theatre - and nothing by mouth. Analgesia is not withheld: pain relief does not hide the diagnosis in a patient like this, and it lets him breathe and be examined.",
+      reasoningAr: "وجع شديد مفاجئ مع بطن متصلب مش سايب حد يلمسه = التهاب صفاق، ومع تاريخ وجع قرحة ومضادات التهاب السبب الأرجح قرحة منثقبة. البطن المتصلب هو عضلة بتحمي خرم، والضغط النازل والنبض الطالع واللاكتات بيقولوا العدوى وصلت الجسم كله. ترتيب الشغل مجرى هوا، وكانيولتين كبار، وسائل، ومضاد حيوي في الساعة اللي البروتوكول بيسميها، وأنبوبة تفك الضغط، وغرفة عمليات - ومفيش حاجة بالفم. المسكن مش بيتأجل: تسكين الألم مش بيخفي التشخيص في مريض زي ده، وبيخليه يتنفس ويتفحص.",
+      steps: [
+        {
+          en: "Assess the airway and breathing, get two large cannulae, and start the fluid the protocol orders while someone calls the surgical team.",
+          ar: "قيّم مجرى الهوا والتنفس، وحط كانيولتين كبار، وابدأ السائل اللي البروتوكول بيطلبه وحد بيكلم الفريق الجراحي."
+        },
+        {
+          en: "Report the rigid abdomen, the falling blood pressure, the lactate and the white count to the doctor as a surgical emergency, with the time the pain started.",
+          ar: "بلّغ الطبيب بالبطن المتصلب والضغط النازل واللاكتات وكرات الدم كطوارئ جراحية، مع وقت بداية الوجع."
+        },
+        {
+          en: "Make sure the antibiotics are given within the hour the protocol names, and record the time, because in peritonitis the delay is the harm.",
+          ar: "اتأكد إن المضاد الحيوي اتدي في الساعة اللي البروتوكول بيسميها، وسجّل الوقت، لأن في التهاب الصفاق التأخير هو الضرر."
+        },
+        {
+          en: "Give the analgesia that is prescribed and reassess the pain, because a patient in this much pain cannot breathe deeply or be examined properly.",
+          ar: "ادي المسكن اللي بيتكتب وأعد تقييم الألم، لأن مريض بوجع بالشكل ده مش قادر يتنفس بعمق ولا يتفحص صح."
+        },
+        {
+          en: "Keep him nil by mouth, set up the nasogastric tube the protocol asks for, and record the aspirate.",
+          ar: "خليه صايم بالفم، وركّب الأنبوبة الأنفية اللي البروتوكول بيطلبها، وسجّل الشفط."
+        },
+        {
+          en: "Monitor the pulse, the pressure, the urine output and the conscious level at the interval the protocol sets, and report any deterioration at once.",
+          ar: "راقب النبض والضغط والبول ومستوى الوعي في الفاصل اللي البروتوكول بيحدده، وبلّغ عن أي تدهور فورًا."
+        },
+        {
+          en: "Prepare him for theatre as the protocol says: consent, the site marked, the observations before transfer, and the family told where he is going.",
+          ar: "حضّره للعمليات زي ما البروتوكول بيقول: موافقة، والمكان متعلّم، والعلامات قبل النقل، والأهل عارفين رايح فين."
+        },
+        {
+          en: "Record everything with times, and hand over the whole picture at the transfer, including the antibiotics given and the fluid in.",
+          ar: "سجّل كل حاجة بمواعيدها، وسلّم الصورة كاملة عند النقل، بما فيه المضاد الحيوي اللي اتدي والسائل اللي دخل."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Withholding analgesia in case it hides the diagnosis.",
+          ar: "تأجل المسكن عشان ما يخفish التشخيص."
+        },
+        {
+          en: "Waiting for the surgical review before starting the fluid and the antibiotics.",
+          ar: "تستنى المراجعة الجراحية قبل ما تبدأ السائل والمضاد الحيوي."
+        },
+        {
+          en: "Giving him a sip of water because he is thirsty.",
+          ar: "تدي شربة مية لأنه عطشان."
+        },
+        {
+          en: "Recording the abdomen as \"tender\" when it is rigid and silent.",
+          ar: "تسجّل البطن \"مؤلم\" وهو متصلب وساكت."
+        },
+        {
+          en: "Not reporting the urine output of 10 mL an hour.",
+          ar: "ما تبلّغش ببول 10 مل في الساعة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A falling blood pressure, a rising lactate, mottled skin or confusion means septic shock and needs the emergency team and the sepsis pathway now.",
+          ar: "ضغط بينزل، أو لاكتات بتزيد، أو جلد مبقّع، أو تشوش، معناها صدمة إنتانية ومحتاجة فريق الطوارئ ومسار الإنتان حالًا."
+        },
+        {
+          en: "A rigid silent abdomen with free air on imaging needs theatre without delay, and any further deterioration in the meantime needs the surgical team called again.",
+          ar: "بطن متصلب ساكت مع هوا حر في الأشعة محتاج غرفة عمليات بدون تأخير، وأي تدهور في الوقت ده محتاج كلام الفريق الجراحي تاني."
+        },
+        {
+          en: "Vomiting with a falling conscious level means the airway is at risk and needs immediate assessment and suction ready.",
+          ar: "ترجيع مع مستوى وعي بينزل معناه مجرى الهوا في خطر ومحتاج تقييم فوري وشفط جاهز."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why not wait for the scan before treating?",
+          qAr: "ليه ما نستناش الأشعة قبل العلاج؟",
+          a: "Because the diagnosis is made at the bedside with a rigid abdomen and a falling blood pressure, and the treatment for peritonitis is fluid, antibiotics and theatre. The scan may confirm where the hole is, but it cannot come before the resuscitation.",
+          aAr: "لأن التشخيص بيتعمل جنب السرير ببطن متصلب وضغط بينزل، وعلاج التهاب الصفاق سوائل ومضاد حيوي وغرفة عمليات. الأشعة ممكن تأكد الخرم فين، لكن مش ممكن تيجي قبل الإنعاش."
+        },
+        {
+          q: "Why give pain relief when you are assessing abdominal pain?",
+          qAr: "ليه ندي مسكن وأنت بتقيّم وجع البطن؟",
+          a: "Because a patient rigid with pain cannot breathe deeply, cannot be examined properly and is exhausting himself, and the diagnosis here rests on the rigidity and the numbers rather than on how much it hurts. Untreated pain is not more diagnostic.",
+          aAr: "لأن مريض متصلب من الوجع مش قادر يتنفس بعمق ولا يتفحص صح وبيستنزف نفسه، والتشخيص هنا قايم على التصلب والأرقام مش على قد ايه بيوجع. الألم غير المعالج مش أدق تشخيصيًا."
+        },
+        {
+          q: "Why does the antibiotic hour matter so much?",
+          qAr: "ليه ساعة المضاد الحيوي مهمة للدرجة دي؟",
+          a: "Because in peritonitis the infection is spreading across the whole abdominal cavity and into the blood, and every hour without the antibiotic raises the risk of dying. That is why the time is recorded and chased.",
+          aAr: "لأن في التهاب الصفاق العدوى بتنتشر في التجويف كله وللدم، وكل ساعة بدون المضاد الحيوي بترفع خطر الوفاة. عشان كده الوقت بيتسجل ويتتابع."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-012",
@@ -2332,7 +2761,145 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "أبلغ عن الحمى والإفراز والألم واحتباس البول"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 55-year-old man is on the first day after an operation to repair a hernia in his groin. He lifts boxes at work and wants to know when he can go back. He has some swelling in his scrotum and has not passed urine since the operation. His wound is dry and covered.",
+      patientAr: "راجل 55 سنة في أول يوم بعد عملية إصلاح فتق في منطقة الفخذ. بيشيل كراتين في شغله وعايز يعرف امتى يرجع. عنده تورم في كيس الصفن وما عملش بول من العملية. جرحه ناشف ومغطى.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "138/82 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.2 C"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Urine output",
+          labelAr: "كمية البول",
+          value: "none since surgery, 8 hours"
+        },
+        {
+          label: "Scrotum",
+          labelAr: "كيس الصفن",
+          value: "swollen, mildly tender"
+        },
+        {
+          label: "Wound",
+          labelAr: "الجرح",
+          value: "dry, intact dressing"
+        },
+        {
+          label: "Pain score",
+          labelAr: "درجة الألم",
+          value: "4/10"
+        }
+      ],
+      reasoningEn: "Two things on this first day need attention before the discharge conversation: he has not passed urine for eight hours, and his scrotum is swollen. Urinary retention after a groin hernia repair is common, and a bladder that stays full is uncomfortable and can cause its own problems, so it is reported and assessed rather than waited out. The scrotal swelling is usually bruising and fluid that settles, but it is examined and recorded each time because a swelling that grows fast and becomes very painful is a bleed. His work question deserves a real answer: the repair is held by tissue that has to heal, and lifting heavy boxes too early is how a hernia comes back, so the timeline is the surgeon's, usually weeks, with nothing heavy until he is cleared.",
+      reasoningAr: "حاجتين في اليوم الأول محتاجين انتباه قبل كلام الخروج: ما عملش بول من تمان ساعات، وكيس صفنه متورم. احتباس البول بعد إصلاح فتق في الفخذ شائع، والمثانة اللي بتفضل مليانة بتوجع وممكن تعمل مشاكلها، فبيتبلّغ ويتقيّم مش بيستنى. تورم كيس الصفن عادة كدمة وسائل بيهدى، لكنه بيتفحص ويتسجل كل مرة، لأن تورم بيكبر بسرعة وبيبقى مؤلم جدًا ده نزيف. سؤال شغله يستاهل جواب حقيقي: الإصلاح متمسك بنسيج لازم يلتم، وشيل الكراتين التقيلة بدري هو اللي بيرجع الفتق، فالجدول جدول الجراح، عادة أسابيع، ومفيش شيل تقيل لحد ما ياخد الضوء الأخضر.",
+      steps: [
+        {
+          en: "Record the urine output and report no urine for the interval the protocol sets, and check for a full bladder and for discomfort, because retention is common after this operation.",
+          ar: "سجّل البول وبلّغ عن مفيش بول في الفاصل اللي البروتوكول بيحدده، واتشيك على مثانة مليانة وعلى عدم الراحة، لأن الاحتباس شائع بعد العملية دي."
+        },
+        {
+          en: "Examine and record the scrotal swelling and the wound at the interval the protocol sets, and report a swelling that grows quickly or becomes very painful.",
+          ar: "افحص وسجّل تورم كيس الصفن والجرح في الفاصل اللي البروتوكول بيحدده، وبلّغ عن تورم بيكبر بسرعة أو بيبقى مؤلم جدًا."
+        },
+        {
+          en: "Give the analgesia as prescribed, encourage him to walk with help, and record the pain score before and after, because moving is what prevents the chest and clot complications.",
+          ar: "ادي المسكن زي ما هو مكتوب، وشجعه يمشي بمساعدة، وسجّل درجة الألم قبل وبعد، لأن الحركة هي اللي بتمنع مضاعفات الصدر والجلطات."
+        },
+        {
+          en: "Teach the wound care the protocol names and the signs of infection: spreading redness, warmth, discharge, a fever, or pain that gets worse after the third day.",
+          ar: "علّمه العناية بالجرح اللي البروتوكول بيسميها وعلامات العدوى: احمرار بينتشر، أو سخونية، أو إفرازات، أو حرارة، أو وجع بيوحّش بعد اليوم التالت."
+        },
+        {
+          en: "Answer the work question with the real timeline: no heavy lifting, and the return date set by the surgeon, because the tissue has to heal before it takes the load.",
+          ar: "جاوب على سؤال الشغل بالجدول الحقيقي: مفيش شيل تقيل، وتاريخ الرجوع بيحدده الجراح، لأن النسيج لازم يلتم قبل ما يشيل الحمل."
+        },
+        {
+          en: "Teach him to avoid straining: fluids, fibre and not holding his breath to lift, and explain that a cough or constipation pushes on the repair.",
+          ar: "علّمه يتجنب الزق: سوائل وألياف وما يحبسش نفسه وقت الشيل، واشرح إن الكحة أو الإمساك بيضغطوا على الإصلاح."
+        },
+        {
+          en: "Teach him the emergency signs of a hernia that has come back and trapped: a lump that is painful, hard, cannot be pushed back, with vomiting or no wind.",
+          ar: "علّمه علامات الطوارئ لفتق رجع وانحشر: كتلة مؤلمة صلبة مش بترجع بالزق، مع ترجيع أو مفيش هوا."
+        },
+        {
+          en: "Record what was taught and the follow-up, and make sure he knows who to call if the swelling, the wound or the urine changes.",
+          ar: "سجّل اللي اتعلم والمتابعة، واتأكد إنه عارف مين يتصل بيه لو التورم أو الجرح أو البول اتغيروا."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Waiting until the morning for the urine output because he is not complaining.",
+          ar: "تستنى الصبح للبول لأنه مش بيشتكي."
+        },
+        {
+          en: "Reassuring him that the scrotal swelling is normal without examining it.",
+          ar: "تطمنه إن التورم طبيعي بدون ما تفحصه."
+        },
+        {
+          en: "Telling him he can go back to lifting boxes in a week.",
+          ar: "تقول له يرجع يشيل كراتين بعد أسبوع."
+        },
+        {
+          en: "Keeping him in bed because the groin hurts.",
+          ar: "تخليه في السرير لأن فخذه بيوجع."
+        },
+        {
+          en: "Not teaching the signs of a trapped hernia because it is \"fixed\".",
+          ar: "ما تعلّمهوش علامات الفتق المحبوس لأنه \"اتصلح\"."
+        }
+      ],
+      escalate: [
+        {
+          en: "A scrotal swelling that grows quickly and becomes very painful, with bruising, needs urgent surgical review for bleeding.",
+          ar: "تورم في كيس الصفن بيكبر بسرعة وبيبقى مؤلم جدًا مع كدمات محتاج مراجعة جراحية عاجلة لنزيف."
+        },
+        {
+          en: "No urine with a painful lower abdomen and a palpable bladder needs urgent assessment and the catheter the protocol names.",
+          ar: "مفيش بول مع وجع أسفل البطن ومثانة محسوسة، محتاج تقييم عاجل والقسطرة اللي البروكولول بيسميها."
+        },
+        {
+          en: "A painful hard lump at the repair with vomiting or no wind means a trapped hernia and needs the surgical team immediately.",
+          ar: "كتلة صلبة مؤلمة عند الإصلاح مع ترجيع أو مفيش هوا، معناها فتق محبوس ومحتاجة الفريق الجراحي فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does not passing urine matter on day one?",
+          qAr: "ليه عدم البول مهم في أول يوم؟",
+          a: "Because retention after a groin hernia repair is common, and a full bladder causes pain, can lead to infection and, if it goes on, to kidney problems. It is found by asking and recording, not by waiting for the patient to complain.",
+          aAr: "لأن الاحتباس بعد إصلاح فتق الفخذ شائع، والمثانة المليانة بتوجع وممكن تعمل عدوى، ولو استمرت مشاكل كلى. بيتلقط بالسؤال والتسجيل مش باستناه المريض يشتكي."
+        },
+        {
+          q: "Why can't he lift boxes when he feels fine?",
+          qAr: "ليه ما يقدرش يشيل كراتين وهو حاسس إنه كويس؟",
+          a: "Because the repair holds on tissue that takes weeks to become strong, and heavy lifting early pulls on it while it is still weak. Feeling fine is not the same as healed, and a recurrence means another operation.",
+          aAr: "لأن الإصلاح متمسك بنسيج بياخد أسابيع لحد ما يقوى، والشيل التقيل بدري بيشد فيه وهو لسه ضعيف. الإحساس إنه كويس مش زي إنه التئم، والرجوع معناه عملية تانية."
+        },
+        {
+          q: "Why examine the swelling each time if it is expected?",
+          qAr: "ليه نفحص التورم كل مرة وهو متوقع؟",
+          a: "Because expected swelling and a bleed can look similar at the start, and the difference is the rate of growth and the pain. Recording it each time is what shows the difference before he is in trouble.",
+          aAr: "لأن التورم المتوقع والنزيف ممكن يشتبهوا في الأول، والفرق هو سرعة الكبر والألم. تسجيله كل مرة هو اللي بيوضح الفرق قبل ما يتورط."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-013",
