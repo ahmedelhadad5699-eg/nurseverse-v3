@@ -6454,7 +6454,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "علّم حدود السوائل ومتى يبلغ"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 72-year-old man is brought in after a fall at home. He is confused and nauseated and has been unsteady for two days. He takes a thiazide diuretic for his blood pressure and an antidepressant. His sodium is 122. He has been drinking a lot of water because he felt thirsty, and his ankles are not swollen.",
+      patientAr: "راجل 72 سنة اتحضر بعد وقعة في البيت. عنده تشوش وغثيان ومش متوازن من يومين. بياخد مدر ثيازيد لضغطه ومضاد اكتئاب. الصوديوم 122. كان بيشرب مية كتير لأنه عطشان، وكاحليه مش وارمين.",
+      vitals: [
+        {
+          label: "Sodium",
+          labelAr: "الصوديوم",
+          value: "122 mmol/L"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "132/78 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.6 C"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "76 kg"
+        },
+        {
+          label: "Oedema",
+          labelAr: "الورم",
+          value: "none"
+        },
+        {
+          label: "Conscious level",
+          labelAr: "درجة الوعي",
+          value: "confused, easily roused"
+        },
+        {
+          label: "Urine",
+          labelAr: "البول",
+          value: "passing normally"
+        }
+      ],
+      reasoningEn: "A sodium of 122 with confusion and nausea is hyponatraemia that is already affecting the brain, because sodium is what holds water outside the cells and a low level lets water move into brain cells. The two medicines he takes are both recognised causes, and drinking a lot of water because he is thirsty makes it worse. The correction is the delicate part: the sodium is raised slowly, with a common limit of no more than about 8 to 10 mmol per litre in 24 hours, because correcting too fast causes its own serious brain injury. That rate is a medical decision and the numbers are checked at the interval the plan sets.",
+      reasoningAr: "صوديوم 122 مع تشوش وغثيان هو نقص صوديوم بيأثر على المخ فعلًا، لأن الصوديوم هو اللي بيمسك المية بره الخلايا والمستوى الواطي بيخلي المية تدخل خلايا المخ. الدوائين اللي بياخدهم الاتنين أسباب معروفة، وشربه مية كتير لأنه عطشان بيزوّدها. التصحيح هو الجزء الحساس: الصوديوم بيترفع ببطء، بحد شائع مش أكتر من حوالي 8 لـ 10 مللي مول في اللتر في 24 ساعة، لأن التصحيح السريع بيعمل إصابة مخية خطيرة لوحده. السرعة دي قرار طبي والأرقام بتتقاس في المواعيد اللي الخطة بتحددها.",
+      steps: [
+        {
+          en: "Take a full set of observations including conscious level and a neurological check, and report the sodium with the confusion to the doctor now.",
+          ar: "خد ملاحظات كاملة بما فيها درجة الوعي وفحص عصبي، وبلّغ الطبيب بالصوديوم والتشوش حالًا."
+        },
+        {
+          en: "Ask for the correction plan in writing: which fluid, at what rate, the target rise, and when the next sodium is due.",
+          ar: "اطلب خطة التصحيح مكتوبة: أنهي سائل، وبأي معدل، والارتفاع المستهدف، وتحليل الصوديوم الجاي امتى."
+        },
+        {
+          en: "Check the sodium at the interval the plan sets - commonly every few hours at first - and report the trend, not just the number.",
+          ar: "قيس الصوديوم في الميعاد اللي الخطة بتحدده - عادة كل كام ساعة في الأول - وبلّغ بالاتجاه مش بالرقم بس."
+        },
+        {
+          en: "Bring the medicines to the team's attention: the thiazide and the antidepressant are both possible causes, and the diuretic may need to stop.",
+          ar: "ارفع الأدوية لانتباه الفريق: الثيازيد ومضاد الاكتئاب الاتنين أسباب محتملة، والمدر ممكن يحتاج وقف."
+        },
+        {
+          en: "Watch for the signs that the brain is swelling: worsening confusion, headache, vomiting, drowsiness, seizures or a change in breathing.",
+          ar: "راقب علامات تورم المخ: تشوش بيسوء، أو صداع، أو ترجيع، أو نعاس، أو تشنجات، أو تغير في التنفس."
+        },
+        {
+          en: "Restrict or allow fluids exactly as written, and do not encourage large drinks because he is thirsty.",
+          ar: "قيّد السوائل أو اسمح بها زي ما هو مكتوب بالظبط، وما تشجعهوش يشرب كتير لأنه عطشان."
+        },
+        {
+          en: "Record the intake, the output, the weight and every sodium with its time, and hand over the correction so far and the ceiling it must not pass.",
+          ar: "سجّل المدخول والمخرج والوزن وكل صوديوم بساعته، وسلّم التصحيح اللي اتعمل لحد دلوقتي والسقف اللي ما يتعداش."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Correcting the sodium quickly because the number looks dangerous, which risks serious brain injury.",
+          ar: "تصحح الصوديوم بسرعة لأن الرقم شكله خطر، وده بيحط خطر إصابة مخية خطيرة."
+        },
+        {
+          en: "Encouraging him to drink more water for his thirst.",
+          ar: "تشجعه يشرب مية أكتر لعطشه."
+        },
+        {
+          en: "Leaving the thiazide running because it was prescribed for his blood pressure.",
+          ar: "تسيب الثيازيد شغال لأنه مكتوب لضغطه."
+        },
+        {
+          en: "Charting the sodium without its time, so the rate of change cannot be calculated.",
+          ar: "تسجل الصوديوم بدون ساعته، فسرعة التغير ما تتحسبش."
+        },
+        {
+          en: "Treating the confusion as dementia before the sodium is corrected.",
+          ar: "تعالج التشوش كخرف قبل تصحيح الصوديوم."
+        }
+      ],
+      escalate: [
+        {
+          en: "A seizure, a falling level of consciousness, or worsening confusion during correction needs the doctor immediately, because it can be the brain swelling or a correction that is too fast.",
+          ar: "تشنج، أو نزول درجة الوعي، أو تشوش بيسوء أثناء التصحيح محتاج الطبيب فورًا، لأنه ممكن يكون تورم مخ أو تصحيح سريع زيادة."
+        },
+        {
+          en: "A sodium that rises faster than the plan allows needs the team told before the next bag is hung.",
+          ar: "صوديوم بيرتفع أسرع من اللي الخطة بتسمح بيه محتاج إبلاغ الفريق قبل تعليق الكيس الجاي."
+        },
+        {
+          en: "Vomiting that stops him taking anything, or a sodium that keeps falling, needs review the same shift.",
+          ar: "ترجيع بيمنعه ياخد أي حاجة، أو صوديوم بيفضل ينزل، محتاج مراجعة في نفس الشيفت."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does a low sodium affect the brain first?",
+          qAr: "ليه الصوديوم الواطي بيأثر على المخ الأول؟",
+          a: "Because sodium holds water in the space outside the cells. When it falls, water moves into the cells, and the brain is inside a closed skull, so it has nowhere to swell into. That is why confusion and nausea come before anything else.",
+          aAr: "لأن الصوديوم بيمسك المية في المسافة بره الخلايا. لما ينزل، المية بتتحرك لجوه الخلايا، والمخ جوه جمجمة مقفولة، فمفيش مكان يتورم فيه. عشان كده التشوش والغثيان بييجوا قبل أي حاجة."
+        },
+        {
+          q: "Why is fast correction dangerous when the number is so low?",
+          qAr: "ليه التصحيح السريع خطر والرقم واطي للدرجة دي؟",
+          a: "Because the brain adapts to the low level over days, and raising it quickly shrinks the cells it had adapted around, which causes a serious neurological injury. The slow rate is protecting the brain, not being cautious for its own sake.",
+          aAr: "لأن المخ بيتأقلم على المستوى الواطي على مدى أيام، ورفعه بسرعة بيقلل حجم الخلايا اللي اتأقلم عليها، وده بيعمل إصابة عصبية خطيرة. السرعة البطيئة بتحمي المخ، مش حذر لمجرد الحذر."
+        },
+        {
+          q: "Which of his medicines would you put in front of the team, and why?",
+          qAr: "أنهي أدوية هتحطها قدام الفريق، وليه؟",
+          a: "The thiazide and the antidepressant, because both can lower sodium and both are common causes. A review of the medicines is part of treating the sodium, not a separate task.",
+          aAr: "الثيازيد ومضاد الاكتئاب، لأن الاتنين ممكن ينزلوا الصوديوم والاتنين أسباب شائعة. مراجعة الأدوية جزء من علاج الصوديوم مش مهمة منفصلة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-029",
@@ -6554,7 +6688,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "علّم الشرب بجدول وزيادة السوائل في الحر"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "An 82-year-old woman with dementia is brought from a care home after being found drowsy. She has not been drinking: the water jug was out of her reach and nobody had offered her a drink since the morning. Her mouth is dry, her skin feels doughy, and her sodium is 158. She is drowsy but responds to her name.",
+      patientAr: "سيدة 82 سنة عندها خرف اتحضرت من دار رعاية بعد ما اتلقت نعسانة. مش بتشرب: كوباية المية كانت بعيد عن إيدها ومحدش عرض عليها تشرب من الصبح. بقها ناشف، وجلدها شكله مرتخي، وصوديومها 158. نعسانة بس بتستجيب لاسمها.",
+      vitals: [
+        {
+          label: "Sodium",
+          labelAr: "الصوديوم",
+          value: "158 mmol/L"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "118/70 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.4 C"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "52 kg"
+        },
+        {
+          label: "Urine",
+          labelAr: "البول",
+          value: "small volume, concentrated"
+        },
+        {
+          label: "Conscious level",
+          labelAr: "درجة الوعي",
+          value: "drowsy, responds to name"
+        },
+        {
+          label: "Fluid access",
+          labelAr: "الوصول للسوائل",
+          value: "jug out of reach since morning"
+        }
+      ],
+      reasoningEn: "This hypernatraemia was made by the care, not by a disease: a woman with dementia who cannot reach her own water and is not offered a drink will become water-depleted, and her sodium rises. The sodium is corrected slowly, with a common limit of no more than about 10 mmol per litre in 24 hours, because a fast drop causes brain swelling. The other half of the treatment is the one that stops it happening again: drinks within reach, offered on a schedule, with the amount recorded, and the care home told what happened.",
+      reasoningAr: "فرط الصوديوم ده اتعمل بالرعاية مش بمرض: سيدة عندها خرف مش قادرة توصل لميتها ومحدش عرض عليها تشرب، فهتقل ميتها وصوديومها يطلع. الصوديوم بيتصحح ببطء، بحد شائع مش أكتر من حوالي 10 مللي مول في اللتر في 24 ساعة، لأن النزول السريع بيعمل تورم مخ. والنص التاني من العلاج هو اللي يمنع تكرارها: سوائل في متناول إيدها، بتتعرض بجدول، والكمية تتسجل، والدار يتقالها حصل ايه.",
+      steps: [
+        {
+          en: "Report the sodium of 158 with the history of no fluid access to the doctor, and ask for the correction plan and the fluid prescription in writing.",
+          ar: "بلّغ الطبيب بصوديوم 158 مع تاريخ عدم الوصول للسوائل، واطلب خطة التصحيح ووصفة السوائل مكتوبة."
+        },
+        {
+          en: "Start the prescribed fluid at the prescribed rate, and recheck the sodium at the intervals the plan sets rather than once a shift.",
+          ar: "ابدأ السائل المكتوب بالمعدل المكتوب، وأعد قياس الصوديوم في المواعيد اللي الخطة بتحددها مش مرة في الشيفت."
+        },
+        {
+          en: "Assess hydration properly: postural blood pressure, mucous membranes, urine volume and colour, and daily weight.",
+          ar: "قيّم الجفاف صح: الضغط بالقعود والمستلقي، والأغشية المخاطية، وحجم البول ولونه، والوزن اليومي."
+        },
+        {
+          en: "Check her swallowing before oral fluids, then offer small amounts often, in a cup she can hold, within reach, and record what she takes.",
+          ar: "اتشيك على بلعها قبل السوائل بالفم، وبعدها اعرض كميات صغيرة متكررة، في كوباية تقدر تشيلها، في متناول إيدها، وسجّل بتاخد ايه."
+        },
+        {
+          en: "Look for the cause of the poor intake as well: mouth pain, dentures, depression, a medicine that dries the mouth, or a swallow problem.",
+          ar: "دوّر على سبب قلة المدخول كمان: ألم في الفم، أو طقم سنان، أو اكتئاب، أو دواء بينشّف الفم، أو مشكلة بلع."
+        },
+        {
+          en: "Write the plan for the home: a drink within reach at all times, drinks offered at set times, and the intake recorded on the care chart.",
+          ar: "اكتب خطة البيت: كوباية في متناول إيدها طول الوقت، ومشروبات بتتعرض في أوقات محددة، والمدخول مسجل في كارت الرعاية."
+        },
+        {
+          en: "Hand over the sodium trend and the target ceiling so the next shift does not correct faster because the number still looks high.",
+          ar: "سلّم اتجاه الصوديوم والسقف المستهدف عشان الوردية الجاية ما تصححش أسرع لأن الرقم لسه شكله عالي."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Lowering the sodium fast because 158 looks alarming.",
+          ar: "تنزّل الصوديوم بسرعة لأن 158 شكله مرعب."
+        },
+        {
+          en: "Leaving the water jug out of reach and relying on her to ask.",
+          ar: "تسيب كوباية المية بعيد وتعتمد إنها تطلب."
+        },
+        {
+          en: "Giving large volumes of water by mouth quickly to a drowsy patient.",
+          ar: "تدي كميات كبيرة مية بالفم بسرعة لمريضة نعسانة."
+        },
+        {
+          en: "Recording 'drank well' with no volume.",
+          ar: "تكتب \"شربت كويس\" بدون حجم."
+        },
+        {
+          en: "Treating the drowsiness as her dementia and not checking the sodium again.",
+          ar: "تعتبر النعاس خرفها وما تعيدش قياس الصوديوم."
+        }
+      ],
+      escalate: [
+        {
+          en: "A sodium above 160, a seizure, or a falling level of consciousness needs urgent medical review.",
+          ar: "صوديوم فوق 160، أو تشنج، أو نزول درجة الوعي محتاج مراجعة طبية عاجلة."
+        },
+        {
+          en: "A sodium that falls faster than the plan allows needs the team told before more fluid is given.",
+          ar: "صوديوم بينزل أسرع من اللي الخطة بتسمح بيه محتاج إبلاغ الفريق قبل إعطاء سوائل أكتر."
+        },
+        {
+          en: "A urine output that stops, or a systolic below 90, means the circulation needs review now.",
+          ar: "بول وقف، أو انقباضي أقل من 90، معناه الدورة محتاجة مراجعة حالًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "How could this have been prevented?",
+          qAr: "إزاي كان ممكن نمنع ده؟",
+          a: "By putting the drink within her reach, offering it at set times, and recording what she took. She cannot manage her own thirst with dementia, so the care has to do the offering.",
+          aAr: "بحط الكوباية في متناول إيدها، وعرضها في أوقات محددة، وتسجيل اللي بتاخده. مش قادرة تدير عطشها مع الخرف، فالرعاية هي اللي تعرض."
+        },
+        {
+          q: "Why is the correction slow when she is clearly dehydrated?",
+          qAr: "ليه التصحيح بطيء وهي واضح إنها جففانة؟",
+          a: "Because the brain has adapted to the high sodium, and dropping it quickly pulls water into brain cells and causes swelling. The dehydration is real, and the speed of the fix is still a medical decision with a limit.",
+          aAr: "لأن المخ اتأقلم على الصوديوم العالي، ونزوله بسرعة بيسحب مية لجوه خلايا المخ ويعمل تورم. الجفاف حقيقي، وسرعة التصحيح لسه قرار طبي بحد."
+        },
+        {
+          q: "What would you put in writing for the care home?",
+          qAr: "هتكتب ايه لدار الرعاية؟",
+          a: "A drink within reach at all times, offered at set times with the amount recorded, mouth care, and a clear instruction about who checks the jug. It is a care plan, not a reminder.",
+          aAr: "كوباية في متناول إيدها طول الوقت، بتتعرض في أوقات محددة والكمية تتسجل، وعناية بالفم، وتعليم واضح مين يراجع الكوباية. دي خطة رعاية مش تنبيه."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-030",
@@ -6654,7 +6922,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "الأقراص مع الطعام وكوب ماء كامل"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 68-year-old woman is admitted with three days of vomiting. She takes furosemide for heart failure and takes insulin for diabetes. She is weak, her legs feel heavy, and she says her heart is fluttering. Her potassium is 2.8 and her ECG shows flattened T waves with small extra waves after them.",
+      patientAr: "سيدة 68 سنة اتقبلت بعد تلات أيام ترجيع. بتاخد فوروسيميد لفشل القلب وبتاخد أنسولين للسكر. حاسة بضعف، ورجليها تقيلة، وبتقول قلبها بيرفرف. البوتاسيوم 2.8، ورسم القلب بيوري موجة T مسطحة مع موجات صغيرة بعدها.",
+      vitals: [
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "2.8 mmol/L"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "112/66 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "102/min, irregular"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "Magnesium",
+          labelAr: "الماغنيسيوم",
+          value: "0.6 mmol/L"
+        },
+        {
+          label: "Glucose",
+          labelAr: "السكر",
+          value: "11.4 mmol/L"
+        },
+        {
+          label: "ECG",
+          labelAr: "رسم القلب",
+          value: "flattened T waves, U waves"
+        },
+        {
+          label: "Vomiting",
+          labelAr: "الترجيع",
+          value: "3 days"
+        }
+      ],
+      reasoningEn: "A potassium of 2.8 with muscle weakness and palpitations is hypokalaemia that has reached the heart, and the ECG changes are the evidence. She has three reasons for it at once: vomiting loses potassium, furosemide loses it in the urine, and insulin moves it into the cells. Replacement has to be given the way the prescription says, because potassium is irritant to veins and dangerous if given too fast, and her magnesium needs correcting too - a low magnesium makes potassium replacement fail. The rhythm is what you are protecting, so she needs monitoring while it is corrected.",
+      reasoningAr: "بوتاسيوم 2.8 مع ضعف عضلي وخفقان هو نقص بوتاسيوم وصل للقلب، وتغيرات الرسم هي الدليل. عندها تلات أسباب في نفس الوقت: الترجيع بيفقد بوتاسيوم، والفوروسيميد بيفقده في البول، والأنسولين بيدفعه لجوه الخلايا. التعويض لازم يتعطى زي ما الوصفة بتقول، لأن البوتاسيوم مخرش للأوردة وخطر لو اتعطى بسرعة، والماغنيسيوم محتاج تعويض كمان - ماغنيسيوم واطي بيخلي تعويض البوتاسيوم يفشل. اللي بتحميه هو النظم، فمحتاجة مراقبة وهي بتتعوض.",
+      steps: [
+        {
+          en: "Report the potassium of 2.8, the magnesium and the ECG changes to the doctor now, and ask for the replacement plan and the monitoring order.",
+          ar: "بلّغ الطبيب بالبوتاسيوم 2.8 والماغنيسيوم وتغيرات الرسم حالًا، واطلب خطة التعويض وأمر المراقبة."
+        },
+        {
+          en: "Put her on cardiac monitoring as ordered, and record the rhythm and any palpitations with the time.",
+          ar: "حطها على مراقبة قلبية زي الأمر، وسجّل النظم وأي خفقان مع الساعة."
+        },
+        {
+          en: "Give oral replacement if she can keep it down, and give intravenous potassium only at the rate and dilution the prescription and policy set, through the route they name.",
+          ar: "ادي التعويض بالفم لو تقدر تحتفظ بيه، وادي البوتاسيوم الوريدي بس بالمعدل والتخفيف اللي الوصفة والسياسة بتحددهم، من الطريق اللي بيسميوه."
+        },
+        {
+          en: "Ask for the magnesium to be corrected with the potassium, because potassium will not stay up while magnesium is low.",
+          ar: "اطلب تعويض الماغنيسيوم مع البوتاسيوم، لأن البوتاسيوم مش هيفضل عالي والماغنيسيوم واطي."
+        },
+        {
+          en: "Treat the vomiting and look for its cause, and review the furosemide dose with the team.",
+          ar: "عالج الترجيع ودوّر على سببه، وراجع جرعة الفوروسيميد مع الفريق."
+        },
+        {
+          en: "Recheck the potassium and the magnesium at the interval the plan sets, and record the trend with the ECG findings.",
+          ar: "أعد قياس البوتاسيوم والماغنيسيوم في الميعاد اللي الخطة بتحدده، وسجّل الاتجاه مع نتايج الرسم."
+        },
+        {
+          en: "Watch the glucose while she is vomiting and not eating normally, and hand over the replacement given so far and what is still due.",
+          ar: "راقب السكر وهي بترجع ومش بتاكل عادي، وسلّم التعويض اللي اتعطى لحد دلوقتي واللي لسه مستحق."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving intravenous potassium as a fast bolus or undiluted.",
+          ar: "تدي بوتاسيوم وريدي دفعة سريعة أو بدون تخفيف."
+        },
+        {
+          en: "Replacing potassium and ignoring the low magnesium, so the level does not hold.",
+          ar: "تعوّض البوتاسيوم وتتجاهل الماغنيسيوم الواطي، فالمستوى ما يثبتش."
+        },
+        {
+          en: "Leaving the furosemide running unchanged while she is losing potassium.",
+          ar: "تسيب الفوروسيميد شغال زي ما هو وهي بتفقد بوتاسيوم."
+        },
+        {
+          en: "Giving insulin and glucose without checking the potassium when it is this low.",
+          ar: "تدي أنسولين وجلوكوز بدون قياس البوتاسيوم وهو واطي للدرجة دي."
+        },
+        {
+          en: "Charting the potassium without the ECG, so the effect on the heart is invisible.",
+          ar: "تسجل البوتاسيوم بدون الرسم، فتأثيره على القلب يبقى مش باين."
+        }
+      ],
+      escalate: [
+        {
+          en: "Palpitations with a changing rhythm, a falling blood pressure, or a ventricular rhythm on the monitor needs the emergency team now.",
+          ar: "خفقان مع نظم بيتغير، أو ضغط بينزل، أو نظم بطيني على الشاشة محتاج فريق الطوارئ حالًا."
+        },
+        {
+          en: "Weakness that affects breathing, or a potassium that keeps falling despite replacement, needs urgent review.",
+          ar: "ضعف بيأثر على التنفس، أو بوتاسيوم بيفضل ينزل رغم التعويض، محتاج مراجعة عاجلة."
+        },
+        {
+          en: "A potassium above the safe range after over-replacement, or pain and redness at an intravenous site, means the infusion stops and the team is told.",
+          ar: "بوتاسيوم فوق المدى الآمن بعد تعويض زيادة، أو ألم وحمرة في مكان الوريد، معناه وقف التسريب وإبلاغ الفريق."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why do the ECG changes change the urgency?",
+          qAr: "ليه تغيرات الرسم بتغيّر درجة العجلة؟",
+          a: "Because they show the potassium is low enough to affect the heart's electrical activity, which is what can become a dangerous rhythm. A number alone is information; a number with ECG changes is a clinical event.",
+          aAr: "لأنها بتوري إن البوتاسيوم واطي لدرجة بتأثر على النشاط الكهربي للقلب، وهو اللي ممكن يبقى نظم خطر. الرقم لوحده معلومة؛ الرقم مع تغيرات رسم حدث سريري."
+        },
+        {
+          q: "Why does magnesium matter for potassium replacement?",
+          qAr: "ليه الماغنيسيوم مهم لتعويض البوتاسيوم؟",
+          a: "Because low magnesium makes the kidney waste potassium, so the level will not hold until the magnesium is corrected. Replacing one and ignoring the other is why some patients never come up.",
+          aAr: "لأن الماغنيسيوم الواطي بيخلي الكلى تهدر البوتاسيوم، فالمستوى مش هيثبت لحد ما الماغنيسيوم يتصلح. تعويض واحد وتجاهل التاني هو سبب إن ناس مبتطلعش أبدًا."
+        },
+        {
+          q: "Why is intravenous potassium given slowly and diluted?",
+          qAr: "ليه البوتاسيوم الوريدي بيتعطى ببطء ومخفف؟",
+          a: "Because concentrated potassium irritates and damages veins, and a fast rise in blood potassium can stop the heart. The rate and dilution are safety limits, not suggestions.",
+          aAr: "لأن البوتاسيوم المركز بيخرش الأوردة ويضرها، والطلوع السريع في بوتاسيوم الدم ممكن يوقف القلب. المعدل والتخفيف حدود سلامة مش اقتراحات."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-031",
@@ -6754,7 +7156,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "علّم مرضى الكلى الأغذية الغنية بالبوتاسيوم والفحوص"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 74-year-old man with advanced kidney disease has missed two dialysis sessions. He is admitted drowsy and weak. He takes ramipril and spironolactone. His potassium is 6.8 and his ECG shows tall peaked T waves with a widening QRS. His pulse is 48 and his blood pressure is 102/58.",
+      patientAr: "راجل 74 سنة عنده مرض كلى متقدم فاته جلستين غسيل. اتقبل نعسان وضعيف. بياخد راميبريل وسبيرونولاكتون. البوتاسيوم 6.8، ورسم القلب بيوري موجة T عالية مدببة مع اتساع QRS. النبض 48 والضغط 102/58.",
+      vitals: [
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "6.8 mmol/L"
+        },
+        {
+          label: "ECG",
+          labelAr: "رسم القلب",
+          value: "tall peaked T waves, widening QRS"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "48/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "102/58 mmHg"
+        },
+        {
+          label: "Creatinine",
+          labelAr: "الكرياتينين",
+          value: "raised"
+        },
+        {
+          label: "Conscious level",
+          labelAr: "درجة الوعي",
+          value: "drowsy"
+        },
+        {
+          label: "Dialysis",
+          labelAr: "الغسيل",
+          value: "2 sessions missed"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.5 C"
+        }
+      ],
+      reasoningEn: "A potassium of 6.8 with peaked T waves and a widening QRS is a cardiac emergency, not a number to report at the next round: the widening QRS is the step before a dangerous rhythm. Two of his medicines hold potassium in the body and he has missed the treatment that removes it. The first drug given protects the heart muscle without lowering the potassium at all, and it buys the time for the treatments that actually remove potassium to work. Everything here happens in the order the emergency protocol sets, with the patient on continuous monitoring.",
+      reasoningAr: "بوتاسيوم 6.8 مع موجة T مدببة واتساع QRS طارئ قلبي، مش رقم يتبلّغ في الجولة الجاية: اتساع QRS هو الخطوة اللي قبل نظم خطر. دواين من أدويته بيمسكوا البوتاسيوم في الجسم وفاته العلاج اللي بيشيله. أول دواء بيتعطى بيحمي عضلة القلب بدون ما ينزّل البوتاسيوم خالص، وبيشتري الوقت للعلاجات اللي بتشيله فعلًا تشتغل. كل حاجة هنا بتحصل بالترتيب اللي بروتوكول الطوارئ بيحدده، والمريض على مراقبة مستمرة.",
+      steps: [
+        {
+          en: "Call the doctor immediately and put him on continuous cardiac monitoring, with the ECG changes and the potassium in the message.",
+          ar: "كلّم الطبيب فورًا وحطه على مراقبة قلبية مستمرة، ومعاك تغيرات الرسم والبوتاسيوم في الرسالة."
+        },
+        {
+          en: "Stop the medicines that raise potassium - the ramipril and the spironolactone - as the team directs, and do not give any potassium-containing fluid.",
+          ar: "وقّف الأدوية اللي بترفع البوتاسيوم - الراميبريل والسبيرونولاكتون - زي ما الفريق يوجه، وما تديش أي محلول فيه بوتاسيوم."
+        },
+        {
+          en: "Give the cardiac protection the doctor orders first, before the treatments that shift or remove potassium, and record the time.",
+          ar: "ادي حماية القلب اللي الطبيب بيطلبها الأول، قبل العلاجات اللي بتنقل البوتاسيوم أو تشيله، وسجّل الساعة."
+        },
+        {
+          en: "Give the potassium-lowering treatments exactly as prescribed - the insulin with glucose, the nebulised medicine, and the binder - and watch the glucose after the insulin.",
+          ar: "ادي علاجات تنزيل البوتاسيوم زي ما اتكتبت بالظبط - الأنسولين مع الجلوكوز، والبخاخ، والرابط - وراقب السكر بعد الأنسولين."
+        },
+        {
+          en: "Escalate for urgent dialysis, because in advanced kidney disease that is the treatment that removes the potassium, and the others only buy time.",
+          ar: "صعّد لغسيل عاجل، لأن في مرض الكلى المتقدم ده العلاج اللي بيشيل البوتاسيوم، والباقي بيشتري وقت بس."
+        },
+        {
+          en: "Recheck the potassium and the ECG at the interval the protocol sets, and record every change in rhythm.",
+          ar: "أعد قياس البوتاسيوم والرسم في الميعاد اللي البروتوكول بيحدده، وسجّل كل تغير في النظم."
+        },
+        {
+          en: "Document the times of every drug, the monitoring, and the dialysis request, and hand over the potassium and the ECG findings together.",
+          ar: "سجّل ساعات كل دواء، والمراقبة، وطلب الغسيل، وسلّم البوتاسيوم ونتايج الرسم مع بعض."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Waiting for the routine round because the patient is still talking.",
+          ar: "تستنى الجولة الروتينية لأن المريض لسه بيتكلم."
+        },
+        {
+          en: "Giving a potassium-lowering treatment and skipping the cardiac protection the protocol puts first.",
+          ar: "تدي علاج بينزّل البوتاسيوم وتتخطى حماية القلب اللي البروتوكول بيحطها الأول."
+        },
+        {
+          en: "Continuing the ramipril and spironolactone because they were prescribed.",
+          ar: "تكمّل الراميبريل والسبيرونولاكتون لأنهم مكتوبين."
+        },
+        {
+          en: "Giving insulin without checking the glucose afterwards.",
+          ar: "تدي أنسولين بدون قياس السكر بعده."
+        },
+        {
+          en: "Treating the bradycardia as a separate problem without linking it to the potassium.",
+          ar: "تعالج بطء النبض كمشكلة منفصلة بدون ربطها بالبوتاسيوم."
+        }
+      ],
+      escalate: [
+        {
+          en: "A widening QRS, a sine wave pattern, a bradycardia that is slowing, or a cardiac arrest is happening now and needs the arrest team.",
+          ar: "اتساع QRS، أو نمط الموجة الجيبية، أو بطء نبض بيتزايد، أو توقف قلب، بيحصل دلوقتي ومحتاج فريق الإنعاش."
+        },
+        {
+          en: "A glucose below 4 after the insulin treatment needs immediate treatment and the doctor told, because the hypoglycaemia is caused by the treatment.",
+          ar: "سكر أقل من 4 بعد علاج الأنسولين محتاج علاج فوري وإبلاغ الطبيب، لأن الهبوط سببه العلاج."
+        },
+        {
+          en: "A potassium that is still above 6 after treatment needs the dialysis team told again the same shift.",
+          ar: "بوتاسيوم لسه فوق 6 بعد العلاج محتاج إبلاغ فريق الغسيل تاني في نفس الشيفت."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does the first drug not lower the potassium?",
+          qAr: "ليه أول دواء مش بينزّل البوتاسيوم؟",
+          a: "Because its job is to stabilise the heart muscle membrane so the rhythm does not deteriorate, while the treatments that move or remove potassium take effect. It protects the heart, it does not clean the blood.",
+          aAr: "لأن شغله يثبّت غشاء عضلة القلب عشان النظم ما يتدهورش، في الوقت اللي العلاجات اللي بتنقل أو تشيل البوتاسيوم بتشتغل. بيحمي القلب، مش بينضف الدم."
+        },
+        {
+          q: "Why is dialysis the definitive treatment for him?",
+          qAr: "ليه الغسيل هو العلاج الحاسم له؟",
+          a: "Because his kidneys cannot remove potassium and he has missed two sessions, so the potassium will keep accumulating. The drugs shift it into cells or bind it in the gut for a few hours; dialysis removes it from the body.",
+          aAr: "لأن كلاها مش قادرة تشيل البوتاسيوم وفاته جلستين، فالبوتاسيوم هيفضل يتراكم. الأدوية بتنقله للخلايا أو تربطه في الأمعاء لساعات؛ والغسيل بيشيله من الجسم."
+        },
+        {
+          q: "What does the widening QRS tell you that the potassium number does not?",
+          qAr: "اتساع QRS بيقولك ايه مش بيقوله رقم البوتاسيوم؟",
+          a: "It tells you the heart is already being affected and is closer to a dangerous rhythm. Two patients with the same potassium can be at different risk, and the tracing is what shows which one is deteriorating.",
+          aAr: "بيقولك إن القلب بيتأثر فعلًا وقرب من نظم خطر. مريضين بنفس البوتاسيوم ممكن يكونوا بخطر مختلف، والرسم هو اللي بيوري مين بيتدهور."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-032",
