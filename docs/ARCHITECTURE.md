@@ -108,6 +108,20 @@ Keys live in the build environment or the vault, never in the repository.
 
 `npx tsc --noEmit` and `npx jest` before every push (594 tests across 55 suites at the end of Phase 5). Screens are also driven in a real browser at 412 px through puppeteer against a local export; helper scripts stay out of the repository.
 
+## Phase 6 modules (Nursing Training Operating System)
+
+| Module | File | What it does |
+| --- | --- | --- |
+| Scenario engine | `src/data/scenarios.ts`, `src/engine/simulation.ts` | Four data-driven scenarios (DKA, hypoglycaemia, sepsis, postpartum haemorrhage); actions, effects, scoring rules, timed deterioration, objectives, competency ids, governance. Adding a scenario is an entry in `SCENARIOS`. |
+| Hospital shift | `src/engine/hospital.ts`, `src/data/shifts.ts`, `src/screens/HospitalScreen.tsx` | Four beds on one shared clock; time passes for beds you are not at; deterioration alerts; report on safety, prioritisation, time, communication, documentation and clinical decisions. |
+| Evidence model | `src/engine/evidence.ts`, `src/state/evidence.ts` | One record per demonstrated performance from exams, question practice, skills, simulations and shifts. Mastery is weighted by source and faded on a 30-day half-life; lessons carry weight 0 so reading never raises a score; every score has reasons. |
+| Knowledge graph | `src/data/graph.ts` | Lesson, question set, skill, scenario and competency nodes keyed by stable ids, with remediation paths (lesson → practice → skill → simulation → reassess). |
+| AI orchestrator | `src/ai/orchestrator.ts` | Chooses the primary agent, adds supporting agents, and builds a plan from the learner's own evidence; the tutor screen renders the plan as steps that open real content. |
+| Governance | `src/data/governance.ts`, `docs/governance.md` | Source, review status, version, reviewer and date on every clinical asset, plus a review queue. |
+| Competency intelligence | `src/screens/AnalyticsScreen.tsx` | Mastery, confidence, trend, reasons, recommendations, recent evidence and the review queue. |
+
+Content governance rules the code enforces: drafts are labelled, simulation content says it is training not a protocol, and a failed skill run is capped in the evidence so an unsafe run cannot look like mastery.
+
 ## Conventions
 
 - TypeScript strict, `npx tsc --noEmit` clean, `npx jest` green before any push.
