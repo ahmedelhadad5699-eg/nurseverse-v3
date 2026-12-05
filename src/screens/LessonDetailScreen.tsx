@@ -8,6 +8,7 @@ import { ensureLevel, findLesson } from '../content/repository';
 import type { Lesson } from '../data/types';
 import { getCurriculumLessonById } from '../data/curriculum';
 import { levelOfLesson } from '../data/catalog-index';
+import { CASE_BRIDGE, lessonObjectives } from '../content/lessonFlow';
 import { getDomainById } from '../data/curriculum/domains';
 import { useProgress } from '../state/ProgressContext';
 import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
@@ -135,6 +136,7 @@ const LESSON_PHOTOS: Record<string, { src: number; credit: string }> = {
 type FullLesson = Lesson;
 
 type Block =
+  | { kind: 'bridge' }
   | { kind: 'scenario' }
   | { kind: 'actions' }
   | { kind: 'safety' }
@@ -142,16 +144,22 @@ type Block =
   | { kind: 'section'; index: number }
   | { kind: 'summary' };
 
-/** The case runs first: the patient, what you do, what goes wrong, then a self-check. */
+/**
+ * Teaching first, then the case as application. A learner who meets a patient
+ * before the topic has nothing to apply, so every section is read before the
+ * case opens, and a bridge sentence hands over from one to the other. The
+ * self-check stays last, where it tests what was just taught and applied.
+ */
 function blocksOf(lesson: FullLesson): Block[] {
   const blocks: Block[] = [];
-  if (lesson.caseStudy) blocks.push({ kind: 'scenario' }, { kind: 'actions' }, { kind: 'safety' }, { kind: 'check' });
   lesson.sections.forEach((_, index) => blocks.push({ kind: 'section', index }));
+  if (lesson.caseStudy) blocks.push({ kind: 'bridge' }, { kind: 'scenario' }, { kind: 'actions' }, { kind: 'safety' }, { kind: 'check' });
   blocks.push({ kind: 'summary' });
   return blocks;
 }
 
 const BLOCK_LABEL: Record<Block['kind'], string> = {
+  bridge: 'NOW APPLY IT',
   scenario: 'THE CASE',
   actions: 'WHAT YOU DO, IN ORDER',
   safety: 'WHERE IT GOES WRONG',
@@ -170,6 +178,7 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
   const n = lesson.sections.length;
   const sec = lesson.sections[current.kind === 'section' ? current.index : 0];
   const cs = lesson.caseStudy;
+  const objectives = lessonObjectives(lesson);
   const photo = LESSON_PHOTOS[lesson.id];
   const allKeyPoints = lesson.sections.flatMap((section) => section.keyPoints);
   const allKeyPointsAr = lesson.sections.flatMap((section) => section.keyPointsAr ?? []).filter((point) => point.length > 0);
@@ -187,6 +196,20 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
           <Text style={{ color: '#fff', fontSize: 24, fontWeight: '800', marginTop: 10 }}>{lesson.title}</Text>
           <Text style={{ color: '#CFE6F7', fontSize: 13, marginTop: 6 }}>{lesson.unit && lesson.unit !== lesson.levelName ? `${lesson.levelName} · ${lesson.unit}` : lesson.levelName}</Text>
           {lesson.subtitleAr ? <Text style={{ color: '#CFE6F7', fontSize: 13, marginTop: 8, textAlign: 'right' }}>{lesson.subtitleAr}</Text> : null}
+          {objectives.length > 0 ? (
+            <View style={{ marginTop: 14, borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.18)', paddingTop: 10 }}>
+              <Text style={{ color: UI.cyan, fontSize: 11, fontWeight: '800', letterSpacing: 0.4 }}>WHAT YOU WILL LEARN</Text>
+              {objectives.map((objective, i) => (
+                <View key={i} style={{ flexDirection: 'row', gap: 8, marginTop: 6 }}>
+                  <Text style={{ color: '#3FE6F2', fontSize: 13, lineHeight: 20 }}>{'•'}</Text>
+                  <View style={{ flex: 1 }}>
+                    <Text style={{ color: '#fff', fontSize: 13.5, lineHeight: 20 }}>{objective.en}</Text>
+                    {objective.ar ? <Text style={{ color: '#CFE6F7', fontSize: 12.5, lineHeight: 19, textAlign: 'right' }}>{objective.ar}</Text> : null}
+                  </View>
+                </View>
+              ))}
+            </View>
+          ) : null}
         </Hero>
         {photo ? (
           <View style={{ marginTop: 12 }}>
@@ -200,6 +223,13 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
           ))}
         </View>
         <Text style={{ color: UI.cyan, fontSize: 12, fontWeight: '800', marginTop: 16 }}>{heading}</Text>
+
+        {current.kind === 'bridge' ? (
+          <Glass style={{ marginTop: 8, gap: 6 }}>
+            <Text style={{ color: UI.text, fontSize: 15.5, lineHeight: 24 }}>{CASE_BRIDGE.en}</Text>
+            <Text style={{ color: UI.muted, fontSize: 14, lineHeight: 22, textAlign: 'right' }}>{CASE_BRIDGE.ar}</Text>
+          </Glass>
+        ) : null}
 
         {current.kind === 'scenario' && cs ? (
           <View style={{ marginTop: 6 }}>
