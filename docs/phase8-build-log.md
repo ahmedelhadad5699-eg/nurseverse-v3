@@ -135,11 +135,29 @@ Note for the backlog: a learner cannot delete their own account in the app. The
 public data-deletion page explains the policy, but there is no in-app path, and
 GDPR-shaped expectations usually want one. Not a Gate 0 item.
 
-### Still to prove before Gate 0 is closed
+### The sign-up path under the email limit
 
-- Duplicate-email signup and resend-confirmation behaviour. Both need a fresh
-  account and a mail send, and the throwaway account is now gone, so they belong
-  to the next run rather than to a second sign-up in the same hour.
+Walked the whole Create Account wizard again (personal info -> academic info ->
+role -> final review) with a second throwaway address. At the final step the app
+answered plainly and created nothing:
+
+> No account was created. The confirmation email could not be sent: this project
+> allows 2 emails an hour and both are used. Try again after 18:00, in about 41
+> minutes.
+
+and offered the labelled "Continue on this device only" option, which says what
+it costs ("no instructor can read it, and it does not follow you to another
+browser"). No retry loop, no silent failure, and the limit message names the
+time to come back. Screenshot: `cloud-browser-20261205-151908.png`.
+
+Two things this run could not do, both because of that same limit:
+
+- **Duplicate-email signup**: the second sign-up was refused for mail budget
+  before the duplicate could be judged.
+- **Resend confirmation**: there is no resend control on the refusal state, so
+  whether a learner can ask for another confirmation mail is still unproven.
+
+Both need the next hour's budget; they are the last two Gate 0 items.
 
 ### Suite
 
@@ -249,6 +267,7 @@ from `7e08107` (verified: the live `index.html` serves that hash, and the bundle
 carries the publishable key so sign-in is compiled in). The gate 0 screenshots
 above were taken on the previous bundle; the only code change since is the stage
 mapping, which moves no shipped content.
+
 
 
 
