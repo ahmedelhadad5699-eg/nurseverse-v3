@@ -3918,7 +3918,123 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "الأفيونيات سبب شائع للإمساك"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 26-year-old woman comes to the emergency department with vomiting and is given metoclopramide 20 mg three times a day. On the second day her neck pulls to one side, her jaw is tight, her eyes roll upwards and she cannot control it. She is frightened, her airway is clear, temperature 37.1, pulse 104, blood pressure 128/76. She takes no other medicines and has no history of movement disorder.",
+      patientAr: "سيدة 26 سنة جت الطوارئ بترجيع واتعطى لها ميتوكلوبراميد 20 مللي تلات مرات في اليوم. في اليوم التاني رقبتها بتتشنج لناحية، وفكها مشدود، وعينيها بتطلع لفوق ومش قادرة تتحكم فيهم. خايفة، مجراها الهوائي سليم، الحرارة 37.1، النبض 104، الضغط 128/76. مش بتاخد أدوية تانية ومفيش تاريخ اضطراب حركي.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.1 C"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "104/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "128/76 mmHg"
+        },
+        {
+          label: "Neck",
+          labelAr: "الرقبة",
+          value: "torticollis, pulled to one side"
+        },
+        {
+          label: "Eyes",
+          labelAr: "العين",
+          value: "upward rolling (oculogyric crisis)"
+        },
+        {
+          label: "Jaw",
+          labelAr: "الفك",
+          value: "tight, trismus"
+        }
+      ],
+      reasoningEn: "This is an acute dystonic reaction to metoclopramide, not a seizure and not a psychiatric event. It looks alarming and it is treatable, and the treatment starts with stopping the drug. The dose matters too: 20 mg three times a day is above the usual adult limit, and the medicine is meant for short courses, which is exactly the kind of thing a nurse can catch.",
+      reasoningAr: "ده تفاعل عُسر التوتر الحاد من الميتوكلوبراميد، مش تشنج ولا حالة نفسية. منظره مخيف وقابل للعلاج، والعلاج يبدأ بإيقاف الدواء. الجرعة مهمة كمان: 20 مللي تلات مرات في اليوم أعلى من الحد المعتاد للبالغ، والدواء مخصص لكورسات قصيرة، وده بالظبط نوع الحاجات اللي الممرضة تقدر تلقطها.",
+      steps: [
+        {
+          en: "Stop the metoclopramide and call the doctor: describe what you see - the neck, the jaw, the eyes - and say when the drug was started and at what dose.",
+          ar: "وقّف الميتوكلوبراميد ونده الطبيب: اوصف اللي شايفه - الرقبة والفك والعين - وقول الدواء بدأ امتى وبأي جرعة."
+        },
+        {
+          en: "Stay with her and keep her safe: she cannot control the movements, so protect her from injury and keep the airway clear rather than restraining her.",
+          ar: "اقعد معاها وحافظ على سلامتها: مش قادرة تتحكم في الحركات، فاحميها من الإصابة وخلّي المجرى الهوائي مفتوح بدل ما تثبتها."
+        },
+        {
+          en: "Give the treatment the doctor prescribes for the reaction - an anticholinergic such as procyclidine, or an antihistamine such as promethazine - and record the time and the response.",
+          ar: "ادي العلاج اللي الطبيب هيأمر بيه للتفاعل - مضاد كوليني زي بروسيكليدين، أو مضاد هيستامين زي بروميثازين - وسجّل الوقت والاستجابة."
+        },
+        {
+          en: "Report the dose against the licensed limits: the usual adult maximum is 30 mg a day and treatment is meant to be short, so 60 mg a day for vomiting needs review.",
+          ar: "بلّغ الجرعة مقابل الحدود المرخصة: الحد الأقصى المعتاد للبالغ 30 مللي في اليوم والعلاج المفروض قصير، فـ60 مللي في اليوم للترجيع محتاجة مراجعة."
+        },
+        {
+          en: "Write it in the record as an adverse drug reaction, and make sure it goes on her allergy and alert record so nobody gives it again.",
+          ar: "اكتبها في الملف كتفاعل دوائي ضار، واتأكد إنها تتسجل في سجل الحساسية والتنبيه عشان محدش يديها تاني."
+        },
+        {
+          en: "Explain to her afterwards what happened and that it was the medicine, because the memory of it is frightening and the explanation is part of the care.",
+          ar: "اشرح لها بعدين اللي حصل وإنه كان من الدواء، لأن ذكرى النوبة مخيفة والشرح جزء من الرعاية."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Holding her down or treating it as a fit, which increases her distress and does not stop a dystonia.",
+          ar: "تثبتها أو تعالجها كتشنج، وده بيزوّد ضيقها ومش بيوقف العُسر."
+        },
+        {
+          en: "Giving the next dose because the vomiting is still there, which repeats the cause.",
+          ar: "تدي الجرعة الجاية لأن الترجيع لسه موجود، فبتكرر السبب."
+        },
+        {
+          en: "Charting it as anxiety or a panic attack because she is young and frightened.",
+          ar: "تكتبها قلق أو نوبة هلع لأنها صغيرة وخايفة."
+        },
+        {
+          en: "Leaving the reaction in the narrative notes only, so the alert record stays empty and the drug is given again on the next admission.",
+          ar: "تسيب التفاعل في الملاحظات بس، فسجل التنبيه يفضل فاضي والدواء يتعطى تاني في الدخول اللي بعده."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any difficulty breathing, noisy breathing or a swollen tongue during a dystonic reaction is an airway emergency and needs help immediately.",
+          ar: "أي صعوبة تنفس، أو تنفس بصوت، أو لسان متورم أثناء تفاعل عُسر التوتر طارئ مجرى هوائي ومحتاج مساعدة فورًا."
+        },
+        {
+          en: "A raised temperature with rigidity and altered consciousness after a dopamine-blocking drug suggests a much rarer severe reaction and needs urgent medical review.",
+          ar: "حرارة مرتفعة مع تصلب وتغيّر وعي بعد دواء يحجب الدوبامين بتقول تفاعل نادر وشديد ومحتاج مراجعة طبية عاجلة."
+        },
+        {
+          en: "A reaction that does not settle after the prescribed treatment needs the doctor again rather than a second dose given quietly.",
+          ar: "تفاعل مش بيهدى بعد العلاج المكتوب محتاج الطبيب تاني مش جرعة تانية تتدي بهدوء."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What is this reaction and what causes it?",
+          qAr: "ايه التفاعل ده وسببه ايه؟",
+          a: "An acute dystonic reaction: the drug blocks dopamine in the brain, and the muscle control that depends on it goes into spasm. Stopping the drug is the first treatment.",
+          aAr: "تفاعل عُسر توتر حاد: الدواء بيحجب الدوبامين في المخ، والتحكم العضلي اللي بيعتمد عليه بيتشنج. إيقاف الدواء أول علاج."
+        },
+        {
+          q: "Why does the dose in the prescription matter here?",
+          qAr: "ليه الجرعة في الوصفة مهمة هنا؟",
+          a: "Because the risk rises with the dose, and 20 mg three times a day is above the usual adult maximum of 30 mg a day for a medicine meant to be used briefly.",
+          aAr: "لأن الخطر بيزيد مع الجرعة، و20 مللي تلات مرات في اليوم أعلى من الحد المعتاد للبالغ 30 مللي في اليوم لدواء المفروض استخدامه قصير."
+        },
+        {
+          q: "Why is recording it as an adverse reaction different from writing it in the notes?",
+          qAr: "ليه تسجيله كتفاعل ضار مختلف عن كتابته في الملاحظات؟",
+          a: "The notes tell this admission's story; the alert record is what the next prescriber sees before writing the same drug again.",
+          aAr: "الملاحظات بتحكي قصة الدخول ده؛ سجل التنبيه هو اللي الطبيب اللي بعده بيشوفه قبل ما يكتب نفس الدواء تاني."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-020",
@@ -4019,7 +4135,123 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "الإبلاغ يصلح النظام لا يوزع اللوم"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 70-year-old man with a pulmonary embolism is on an unfractionated heparin infusion at 18 units per kilogram per hour. After the bag was changed overnight the infusion is running at twice the prescribed rate. This morning his APTT ratio is 4.5, his gums bleed when he cleans his teeth, and he has a new bruise over his hip. Blood pressure 118/70, pulse 88, platelet count 95.",
+      patientAr: "راجل 70 سنة عنده جلطة رئوية وبياخد هيبارين غير مجزأ بمعدل 18 وحدة لكل كيلو في الساعة. بعد تغيير الكيس بالليل المحلول بينزل بضعف المعدل المكتوب. الصبح نسبة الـ APTT 4.5، ولثته بتنزف لما ينضف سنانه، وعنده كدمة جديدة على وركه. الضغط 118/70، النبض 88، الصفايح 95.",
+      vitals: [
+        {
+          label: "APTT ratio",
+          labelAr: "نسبة الـ APTT",
+          value: "4.5 (target usually 1.5-2.5)"
+        },
+        {
+          label: "Platelets",
+          labelAr: "الصفايح",
+          value: "95 x10^9/L"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "118/70 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Bleeding",
+          labelAr: "النزيف",
+          value: "gums, new hip bruise"
+        },
+        {
+          label: "Infusion rate",
+          labelAr: "سرعة المحلول",
+          value: "twice the prescribed rate"
+        }
+      ],
+      reasoningEn: "Heparin is a high-alert drug: a small error in the rate produces a large change in clotting, and this is exactly what has happened. Two separate things need saying to the doctor - the doubled rate with an APTT of 4.5, which is a bleeding risk now, and the platelet count that has fallen to 95, which raises the question of heparin-induced thrombocytopenia. Neither is something to correct quietly.",
+      reasoningAr: "الهيبارين دواء عالي الخطورة: خطأ صغير في السرعة بيعمل تغيير كبير في التجلط، وده بالظبط اللي حصل. فيه حاجتين لازم يتقالوا للطبيب - السرعة المضاعفة مع APTT 4.5، وده خطر نزيف دلوقتي، والصفايح اللي نزلت لـ 95، وده بيفتح سؤال نقص الصفايح المناعي من الهيبارين. ولا واحد فيهم يتصلح بهدوء.",
+      steps: [
+        {
+          en: "Stop the infusion and tell the doctor now: the rate that was running, for how long, the APTT, the platelet count and every site of bleeding.",
+          ar: "وقّف المحلول وبلّغ الطبيب حالًا: السرعة اللي كانت شغالة، ومدة كام، والـ APTT، والصفايح، وكل مكان بينزف."
+        },
+        {
+          en: "Assess for bleeding you cannot see: blood pressure and pulse for volume loss, urine and stool colour, a headache, and any pain in the hip or abdomen.",
+          ar: "قيّم نزيف مش باين: الضغط والنبض لفقد السائل، ولون البول والبراز، وصداع، وأي وجع في الورك أو البطن."
+        },
+        {
+          en: "Report the platelet count as its own finding, with the previous count, because a fall of that size on heparin is a specific warning and not just a number.",
+          ar: "بلّغ الصفايح كملاحظة لوحدها، مع العدد السابق، لأن نزول بالحجم ده على هيبارين تحذير محدد مش رقم وبس."
+        },
+        {
+          en: "Ask for the plan: whether to hold, what reversal is prescribed, how often to repeat the APTT and the platelets, and whether the heparin should be stopped altogether.",
+          ar: "اسأل عن الخطة: هل يتوقف، وإيه مضاد الانعكاس المكتوب، وكل قد ايه يتكرر الـ APTT والصفايح، وهل الهيبارين يتوقف خالص."
+        },
+        {
+          en: "Look at how the error happened: who changed the bag, how the rate was set, and whether a second person checked it, because the fix is in the process.",
+          ar: "بص على إزاي الخطأ حصل: مين غيّر الكيس، وإزاي السرعة اتظبطت، وهل شخص تاني راجعها، لأن الإصلاح في العملية نفسها."
+        },
+        {
+          en: "Document the event as a medication error with the pump history, and hand it over explicitly so the next shift does not restart the infusion at the old setting.",
+          ar: "سجّل الحدث كخطأ دوائي مع تاريخ المضخة، وسلّمه صريح عشان الشيفت اللي بعده ما يبدأش المحلول على الإعداد القديم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Restarting the infusion at the correct rate without reporting the hours at double rate and the APTT of 4.5.",
+          ar: "تعيد تشغيل المحلول على السرعة الصح من غير ما تبلّغ عن ساعات الضعف والـ APTT 4.5."
+        },
+        {
+          en: "Treating the gum bleeding as a dental problem and the hip bruise as a fall, without linking both to the heparin.",
+          ar: "تعالج نزيف اللثة كمشكلة أسنان وكدمة الورك كوقعة، من غير ما تربط الاتنين بالهيبارين."
+        },
+        {
+          en: "Ignoring the platelet count because the APTT is the number everyone watches.",
+          ar: "تتجاهل الصفايح لأن الـ APTT هو الرقم اللي الكل بيراقبه."
+        },
+        {
+          en: "Hanging a new bag without a second check on the rate, which is how the error repeats.",
+          ar: "تعلّق كيس جديد من غير مراجعة تانية للسرعة، وده اللي بيكرر الخطأ."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any bleeding that does not stop, a falling blood pressure, a severe headache or new abdominal or hip pain needs the doctor immediately and a repeat blood count.",
+          ar: "أي نزيف مش بيقف، أو ضغط بينزل، أو صداع شديد، أو وجع بطن أو ورك جديد محتاج الطبيب فورًا وتحليل دم متكرر."
+        },
+        {
+          en: "A platelet count falling further on repeat testing, or a new clot while on heparin, is a reason for urgent senior review rather than a routine repeat.",
+          ar: "صفايح بتنزل أكتر في تحليل متكرر، أو جلطة جديدة على الهيبارين، سبب لمراجعة عليا عاجلة مش تحليل روتيني."
+        },
+        {
+          en: "A systolic pressure below 90 or a pulse that climbs with this drug history suggests hidden bleeding and overrides everything else.",
+          ar: "ضغط انقباضي أقل من 90 أو نبض بيزيد مع تاريخ الدواء ده بيقول نزيف مستخبي وبيسبق أي حاجة تانية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is heparin called a high-alert medication?",
+          qAr: "ليه الهيبارين بيتسمى دواء عالي الخطورة؟",
+          a: "Because small errors in dose or rate cause large changes in clotting, and the harm - bleeding or a new clot - is serious and fast. That is why it gets independent double checks.",
+          aAr: "لأن أخطاء صغيرة في الجرعة أو السرعة بتعمل تغييرات كبيرة في التجلط، والضرر - نزيف أو جلطة جديدة - خطير وسريع. وعشان كده بيتطلب مراجعة مستقلة مزدوجة."
+        },
+        {
+          q: "Why report the platelets separately from the APTT?",
+          qAr: "ليه نبلّغ الصفايح منفصلة عن الـ APTT؟",
+          a: "The APTT shows the effect on clotting now; a falling platelet count on heparin suggests an immune reaction that can cause clots as well as bleeding, and it changes the plan.",
+          aAr: "الـ APTT بيوضح التأثير على التجلط دلوقتي؛ ونزول الصفايح على الهيبارين بيقول تفاعل مناعي ممكن يعمل جلطات زي النزيف، وبيغيّر الخطة."
+        },
+        {
+          q: "Why is the pump history part of the report?",
+          qAr: "ليه تاريخ المضخة جزء من التبليغ؟",
+          a: "It shows how long the patient was over-infused, which is what the doctor needs to judge the risk, and it is the evidence the process fix depends on.",
+          aAr: "بيوضح المريض أخد جرعة زيادة قد ايه، وده اللي الطبيب محتاجه ليقدّر الخطر، وهو الدليل اللي إصلاح العملية بيعتمد عليه."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-021",
@@ -4119,7 +4351,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "الأوامر الغامضة أو غير الآمنة تُستوضح وتُصعّد"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "It is the morning drug round. A 84-year-old man with moderate dementia is asleep in bed and his identity band is missing - it was cut off during a wash. The drug chart is for a patient with his surname, and the bed number matches the chart. His neighbour in the next bed has the same surname and was admitted the same week. He wakes briefly and says 'I take a white tablet for my water'. Eight medicines are due.",
+      patientAr: "دور أدوية الصبح. راجل 84 سنة عنده خرف متوسط نايم في السرير وسوار التعريف مش موجود - اتقطع وقت الغسيل. كارت الأدوية باسم عيلة زي اسمه، ورقم السرير مطابق للكارت. المريض اللي جنبه نفس اسم العيلة واتنوم نفس الأسبوع. صحى لحظة وقال \"باخد قرص أبيض للمية\". فيه تمان أدوية ميعادها جه.",
+      vitals: [
+        {
+          label: "Identity band",
+          labelAr: "سوار التعريف",
+          value: "missing"
+        },
+        {
+          label: "Mental state",
+          labelAr: "الحالة الذهنية",
+          value: "dementia, drowsy"
+        },
+        {
+          label: "Surname match",
+          labelAr: "تطابق الاسم",
+          value: "next bed, same surname"
+        },
+        {
+          label: "Medicines due",
+          labelAr: "أدوية مستحقة",
+          value: "8"
+        },
+        {
+          label: "Patient statement",
+          labelAr: "كلام المريض",
+          value: "a white tablet for my water"
+        }
+      ],
+      reasoningEn: "Nothing here is safe to give. The bed number is not an identifier, the surname is shared with the next bed, the band is gone, and the patient cannot tell you his date of birth. The five rights are not paperwork: right patient comes first, and every other right is worthless if it is applied to the wrong person. Eight doses can wait ten minutes for an identity.",
+      reasoningAr: "مفيش حاجة هنا آمنة تتدي. رقم السرير مش تعريف، واسم العيلة مشترك مع السرير اللي جنبه، والسوار راح، والمريض مش قادر يقول تاريخ ميلاده. الحقوق الخمسة مش ورق: المريض الصح بيجي الأول، وأي حق تاني مالوش قيمة لو اتطبق على الشخص الغلط. تمان جرعات تقدر تستنى عشر دقايق عشان تعريف.",
+      steps: [
+        {
+          en: "Stop the round for this patient and do not give anything until he is identified. Say plainly why: no band, shared surname, and he cannot confirm his own details.",
+          ar: "وقّف الجولة للمريض ده وما تديش أي حاجة لحد ما يتعرّف. قول السبب بصراحة: مفيش سوار، واسم العيلة مشترك، وهو مش قادر يأكد بياناته."
+        },
+        {
+          en: "Get the identity confirmed from a source that can carry it: the notes, the admission record and a colleague who knows him, and have a new band applied and checked against those.",
+          ar: "اتأكد من التعريف من مصدر يقدر يحمله: الملف، وسجل الدخول، وزميل يعرفه، وخلّي سوار جديد يتركب ويتطابق معاهم."
+        },
+        {
+          en: "Once the band is on, identify him with two identifiers - full name and date of birth from the band and, where possible, from him or a family member.",
+          ar: "لما السوار يتركب، عرّفه بتعريفين - الاسم الكامل وتاريخ الميلاد من السوار، ولو ممكن منه أو من حد من أهله."
+        },
+        {
+          en: "Check the chart against the notes for allergies and for the medicines that belong to him, because a chart in the wrong file is how the next error starts.",
+          ar: "راجع الكارت على الملف للحساسية والأدوية اللي بتاعته، لأن كارت في ملف غلط هو بداية الخطأ اللي بعده."
+        },
+        {
+          en: "Treat 'a white tablet for my water' as information, not identification: it suggests a diuretic, and it is worth checking, but it cannot confirm who he is or what dose to give.",
+          ar: "اتعامل مع \"قرص أبيض للمية\" كمعلومة مش تعريف: بيقول مدر، ويستاهل مراجعة، لكنه مش بيثبت مين هو ولا الجرعة قد ايه."
+        },
+        {
+          en: "Record what happened - the missing band, the delay, who confirmed the identity - and report the band problem, because the next patient will have the same bath and the same risk.",
+          ar: "سجّل اللي حصل - السوار الناقص، والتأخير، ومين أكد التعريف - وبلّغ عن مشكلة السوار، لأن المريض اللي بعده هيتغسل بنفس الطريقة وبنفس الخطر."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving the medicines because the bed number and the chart match, which identifies a bed rather than a person.",
+          ar: "تدي الأدوية لأن رقم السرير والكارت متطابقين، وده بيعرّف سرير مش شخص."
+        },
+        {
+          en: "Asking the patient his name and accepting a mumbled answer as identification in moderate dementia.",
+          ar: "تسأله اسمه وتقبل إجابة متمتمة كتعريف في خرف متوسط."
+        },
+        {
+          en: "Giving the doses to the neighbouring patient by mistake while sorting the two charts, because both surnames look the same at a glance.",
+          ar: "تدي الجرعات للمريض اللي جنبه بالغلط وانت بترتب الكارتين، لأن اسم العيلة شبه بعض بنظرة."
+        },
+        {
+          en: "Writing 'patient asleep, medicines withheld' with no mention of the missing band, so the real problem is never fixed.",
+          ar: "تكتب \"المريض نايم، الأدوية اتأجلت\" من غير ذكر السوار الناقص، فالمشكلة الحقيقية ما تتصلحش أبدًا."
+        }
+      ],
+      escalate: [
+        {
+          en: "If a dose has already been given to the wrong patient, tell the doctor and the nurse in charge immediately, monitor the patient, and record it - delay is what turns an error into harm.",
+          ar: "لو جرعة اتعطت لمريض غلط، بلّغ الطبيب ومسؤول الوردية فورًا، راقب المريض، وسجّل - التأخير هو اللي بيحوّل الخطأ لضرر."
+        },
+        {
+          en: "A patient who becomes more drowsy, hypotensive or unwell after a round needs the doctor now, because the possibility of a wrong drug has to be on the list.",
+          ar: "مريض بقى أنعس أو ضغطه نزل أو تعبان بعد جولة محتاج الطبيب حالًا، لأن احتمال دواء غلط لازم يكون في القايمة."
+        },
+        {
+          en: "A missing identity band on a confused patient is itself something to escalate the same shift, not to note and leave.",
+          ar: "سوار تعريف ناقص لمريض مشوش حاجة تتصعد في نفس الشيفت، مش تتسجل وتتساب."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What are the two identifiers, and why is the bed number not one of them?",
+          qAr: "ايه هما التعريفين، وليه رقم السرير مش واحد منهم؟",
+          a: "Full name and date of birth, checked against the band. A bed number changes when a patient moves and can be read from the wrong chart, so it identifies a place, not a person.",
+          aAr: "الاسم الكامل وتاريخ الميلاد، مقارنين بالسوار. رقم السرير بيتغير لما المريض ينتقل وممكن يتقرأ من كارت غلط، فهو بيعرّف مكان مش شخص."
+        },
+        {
+          q: "Why does a shared surname make this round dangerous?",
+          qAr: "ليه اسم عيلة مشترك بيخلي الجولة دي خطرة؟",
+          a: "Because at a glance two charts with the same surname look interchangeable, and the second identifier is the only thing that separates them.",
+          aAr: "لأن بنظرة سريعة كارتين بنفس اسم العيلة بيبانوا متبادلين، والتعريف التاني هو الحاجة الوحيدة اللي بتفرقهم."
+        },
+        {
+          q: "Why does the missing band have to be reported rather than just replaced quietly?",
+          qAr: "ليه السوار الناقص لازم يتبلّغ عنه مش يتغير بهدوء؟",
+          a: "Because it will happen to the next patient after the next bath. Reporting it is what changes how bands are protected during washing.",
+          aAr: "لأنه هيحصل للمريض اللي بعده بعد الغسيل اللي بعده. التبليغ هو اللي بيغيّر طريقة الحفاظ على السوار وقت الغسيل."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-022",
