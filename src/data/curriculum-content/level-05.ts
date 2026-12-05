@@ -5169,7 +5169,118 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "فقد تبول واحد يفسد الناتج"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 34-year-old woman comes to the clinic on day three of burning when she passes urine, going every hour and a heavy ache above the pubic bone. Temperature 37.6 C, pulse 92, blood pressure 118/74. No flank pain, no vomiting. The doctor wants a urine sample before deciding on antibiotics.",
+      patientAr: "سيدة 34 سنة جت العيادة في اليوم الثالث من حرقان في البول، بتدخل الحمام كل ساعة، ووجع تقيل فوق عظمة العانة. الحرارة 37.6، النبض 92، الضغط 118/74. مفيش وجع في الجناب ولا ترجيع. الدكتور طالب تحليل بول قبل ما يقرر مضاد حيوي.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.6 C"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "92/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "118/74 mmHg"
+        },
+        {
+          label: "Urinary frequency",
+          labelAr: "عدد مرات التبول",
+          value: "every hour / كل ساعة"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "16/min"
+        }
+      ],
+      reasoningEn: "A urine sample taken carelessly grows skin and vaginal bacteria and the report comes back with a mixed growth that tells nobody anything. The sample has to represent what is inside the bladder, and it has to reach the laboratory before the bacteria in it overgrow and change the count.",
+      reasoningAr: "عينة بول متجمعة بأهمال بتنمّي بكتيريا الجلد والمهبل، والتقرير يرجع بنمو مختلط مش بيقول حاجة. العينة لازم تمثّل اللي جوه المثانة، ولازم توصل المعمل قبل ما البكتيريا اللي فيها تتكاثر وتغيّر العدّ.",
+      steps: [
+        {
+          en: "Ask her when she last passed urine. A sample held in the bladder for two to three hours is concentrated enough to culture; if she passed urine recently, ask her to drink and wait.",
+          ar: "اسألها آخر مرة بالت امتى. العينة اللي قاعدة في المثانة ساعتين تلاتة بتكون مركّزة كفاية للمزرعة؛ لو بالت قريب، خليها تشرب مية وتستنى."
+        },
+        {
+          en: "Give her the instructions in her own words: wash hands, separate the labia, wash front to back with plain water, then start passing urine and catch the middle of the stream, not the first part.",
+          ar: "اشرحلها بكلامها: تغسل إيديها، تفرّق الشفرين، تغسل من قدام لورا بماية سادة، تبدأ تبول وتسيب أول البول وتاخد وسط التيار مش أوله."
+        },
+        {
+          en: "Collect 10 to 20 ml into a sterile container, close it immediately and do not touch the inside of the lid or the rim.",
+          ar: "اجمع 10 لـ 20 مللي في علبة معقمة، اقفلها فورًا وما تلمسش جوه الغطا ولا الحرف."
+        },
+        {
+          en: "Label the container at the bedside with her name, the date and the exact time of collection, not the time the request was written.",
+          ar: "اكتب على العلبة جنب السرير: الاسم والتاريخ ووقت التجميع بالظبط، مش وقت كتابة الطلب."
+        },
+        {
+          en: "Send it to the laboratory within two hours. If that is not possible, refrigerate at 2 to 8 C, never leave it on the ward bench and never freeze it.",
+          ar: "ابعتلهم المعمل خلال ساعتين. لو مش ممكن، حطها في التلاجة على 2 لـ 8 مئوية، وما تسيبهاش على ترابيزة القسم وما تجمّدهاش."
+        },
+        {
+          en: "Write on the request whether she has started an antibiotic, because a sample taken on treatment can grow nothing and look falsely reassuring.",
+          ar: "اكتب في الطلب اذا كانت بدأت مضاد حيوي ولا لأ، لأن عينة على العلاج ممكن ما تنمّيش حاجة وتطمّن غلط."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Collecting from a urine bag or a catheter night bag, which has sat at room temperature and is full of bacteria that grew after the urine left the body.",
+          ar: "تجميع من كيس البول أو كيس الليل، اللي قعد في حرارة الغرفة ومليان بكتيريا نمت بعد ما البول خرج من الجسم."
+        },
+        {
+          en: "Sending the first part of the stream, which washes out skin and urethral flora rather than bladder urine.",
+          ar: "تبعت أول البول، اللي بيغسل فلورا الجلد والإحليل مش بول المثانة."
+        },
+        {
+          en: "Leaving the sample on the trolley through the round and sending it at the end of the shift.",
+          ar: "تسيب العينة على الترولي طول الجولة وتبعتها آخر الشيفت."
+        },
+        {
+          en: "Labelling the container away from the patient, which is how one patient gets another patient result.",
+          ar: "تكتب على العلبة بعيد عن المريضة، وده اللي بيخلي نتيجة مريضة تتحسب على مريضة تانية."
+        }
+      ],
+      escalate: [
+        {
+          en: "Fever of 38.5 C or more with shivering, or pain in the flank or back, suggests the infection has climbed to the kidney and needs a doctor now.",
+          ar: "حرارة 38.5 أو أكتر مع رعشة، أو وجع في الجناب أو الضهر، معناه إن الالتهاب طلع للكلية ومحتاج دكتور حالًا."
+        },
+        {
+          en: "Vomiting so that she cannot keep oral antibiotics down, or a systolic pressure below 90, is a reason to escalate the same hour.",
+          ar: "ترجيع يمنعها تاخد المضاد بالفم، أو ضغط انقباضي أقل من 90، سبب للتصعيد في نفس الساعة."
+        },
+        {
+          en: "New confusion, a respiratory rate of 22 or more, or a temperature below 36 C in an older patient points to sepsis and overrides the specimen routine.",
+          ar: "لخبطة جديدة، أو معدل تنفس 22 أو أكتر، أو حرارة أقل من 36 في مريض كبير، بيقول تعفن دم وده يوقف روتين العينة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is the first part of the stream discarded?",
+          qAr: "ليه بنرمي أول البول؟",
+          a: "It carries skin and urethral bacteria that would contaminate the culture. The middle of the stream is the bladder urine we want.",
+          aAr: "بيشيل بكتيريا الجلد والإحليل اللي بتلوّث المزرعة. وسط التيار هو بول المثانة اللي عايزينه."
+        },
+        {
+          q: "Why does the sample have to reach the laboratory within two hours?",
+          qAr: "ليه العينة لازم توصل المعمل خلال ساعتين؟",
+          a: "Bacteria multiply in the container at room temperature and change the colony count, so a delayed sample can look like a heavier infection than it is.",
+          aAr: "البكتيريا بتتكاثر في العلبة في حرارة الغرفة وبتغيّر عدد المستعمرات، فالعينة المتأخرة ممكن تبان التهاب أشد من الحقيقة."
+        },
+        {
+          q: "What do you write on the request form that changes how the result is read?",
+          qAr: "تكتب ايه في الطلب اللي بيغيّر قراءة النتيجة؟",
+          a: "Whether she has already started an antibiotic, because treatment can suppress growth and give a falsely negative culture.",
+          aAr: "اذا كانت بدأت مضاد حيوي ولا لأ، لأن العلاج ممكن يخفي النمو ويطلع مزرعة سلبية غلط."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-026",
@@ -5269,7 +5380,118 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "لا ترسل عينة غير كافية بصمت"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 68-year-old man has been on two antibiotics for ten days for a chest infection. He has had six watery stools today, a sore cramping abdomen and a temperature of 37.9 C. White cells 14.2, creatinine up from 90 to 130. The team suspects Clostridioides difficile and asks for a stool sample.",
+      patientAr: "راجل 68 سنة خد مضادين حيويين عشرة أيام لالتهاب صدر. عنده ست مرات إسهال مايع النهاردة، ومغص في البطن، وحرارة 37.9. كرات الدم البيضا 14.2، والكرياتينين طلع من 90 لـ 130. الفريق شاكك في كلوستريديوم ديفيسيل وطالب عينة براز.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.9 C"
+        },
+        {
+          label: "Stools today",
+          labelAr: "عدد مرات الإسهال النهاردة",
+          value: "6 watery / 6 مايع"
+        },
+        {
+          label: "WBC",
+          labelAr: "كرات الدم البيضا",
+          value: "14.2"
+        },
+        {
+          label: "Creatinine",
+          labelAr: "الكرياتينين",
+          value: "130 umol/L (was 90)"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "112/68 mmHg"
+        }
+      ],
+      reasoningEn: "The test only means something on an unformed stool from a patient with the right story. A formed sample sent to the laboratory is rejected or, worse, reported in a way that closes the question. And every loose stool in this patient is infectious, so the collection is also the moment the precautions start.",
+      reasoningAr: "التحليل مالوش معنى إلا على براز غير متماسك من مريض قصته مناسبة. عينة متماسكة بتروح المعمل تترفض، أو أسوأ، ترجع بشكل يقفل السؤال. وكل مرة إسهال في المريض ده معدية، فالتجميع نفسه هو لحظة بدء الاحتياطات.",
+      steps: [
+        {
+          en: "Put on gloves and an apron, and move him to a single room with contact precautions before you collect anything. Hand hygiene with soap and water, not alcohol gel, because alcohol does not kill spores.",
+          ar: "إلبس جوانتي ومرولة، وانقله أوضة لوحده باحتياطات تلامس قبل ما تجمع أي حاجة. غسل الإيدين بماية وصابون مش جل كحول، لأن الكحول مش بيقتل الجراثيم."
+        },
+        {
+          en: "Collect the stool itself, not a rectal swab and not a bedpan that has been standing. Take a sample the size of a walnut from fresh stool into a sterile container.",
+          ar: "اجمع البراز نفسه، مش مسحة شرجية ومش قصرية قاعدة. خد قد عين الجمل من براز طازج في علبة معقمة."
+        },
+        {
+          en: "Send it within two hours, or refrigerate at 2 to 8 C if the laboratory is far. Do not freeze it.",
+          ar: "ابعتها خلال ساعتين، أو حطها في التلاجة على 2 لـ 8 لو المعمل بعيد. ما تجمّدهاش."
+        },
+        {
+          en: "Write on the request that he has had ten days of antibiotics and six watery stools, because that is what makes the laboratory run the C. difficile test rather than a routine culture.",
+          ar: "اكتب في الطلب إنه خد مضاد حيوي عشرة أيام وعنده ست مرات إسهال، لأن ده اللي بيخلي المعمل يعمل تحليل ديفيسيل مش مزرعة عادية."
+        },
+        {
+          en: "Clean the shared toilet and the bedpan area with a chlorine-based product, and keep him on the same precautions until he has had no loose stool for 48 hours.",
+          ar: "نضّف الحمام المشترك ومنطقة القصرية بمادة كلور، وخلّيه على نفس الاحتياطات لحد ما يبقى له 48 ساعة بدون إسهال."
+        },
+        {
+          en: "For the sputum part of this lesson, the same principle applies: three early morning samples on three separate days, each 5 to 10 ml of material brought up from a deep cough, each in its own container, because the yield of acid-fast bacilli rises with each sample.",
+          ar: "لجزء البلغم في الدرس ده نفس المبدأ: تلات عينات صباحًا على تلات أيام مختلفة، كل واحدة 5 لـ 10 مللي كحة من جوه، كل واحدة في علبة لوحدها، لأن نسبة اكتشاف العصيات المقاومة للحامض بتزيد مع كل عينة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Sending a formed stool for C. difficile testing, which the laboratory cannot use.",
+          ar: "تبعت براز متماسك لتحليل ديفيسيل، والمعمل مش هيقدر يستخدمه."
+        },
+        {
+          en: "Cleaning your hands with alcohol gel after contact with this patient and then touching the next patient.",
+          ar: "تنضف إيديك بجل كحول بعد التعامل مع المريض ده وبعدين تلمس المريض اللي بعده."
+        },
+        {
+          en: "Collecting from a bedpan that has been at the bedside for an hour, or sending a swab instead of stool.",
+          ar: "تجميع من قصرية قاعدة جنب السرير ساعة، أو تبعت مسحة بدل البراز."
+        },
+        {
+          en: "Waiting for a second sample before telling anyone, when the first one is enough to start the isolation.",
+          ar: "تستنى عينة تانية قبل ما تقول لحد، وأول عينة كفاية لبدء العزل."
+        }
+      ],
+      escalate: [
+        {
+          en: "A rigid, distended abdomen with absent bowel sounds, or a rising white cell count above 20, points to ileus or toxic megacolon and needs the surgical team now.",
+          ar: "بطن متصلب ومنتفخ مع غياب أصوات الأمعاء، أو كرات بيضا طالعة فوق 20، بيقول شلل أمعاء أو قولون سام ومحتاج فريق الجراحة حالًا."
+        },
+        {
+          en: "A systolic pressure below 90, a lactate of 2 or more, or new confusion means this is not just diarrhoea any more; escalate as sepsis.",
+          ar: "ضغط انقباضي أقل من 90، أو لاكتات 2 أو أكتر، أو لخبطة جديدة، معناه إن ده مش إسهال وبس؛ صعّد كتعفن دم."
+        },
+        {
+          en: "No urine for six hours with that creatinine rise is a reason to call the doctor the same hour.",
+          ar: "مفيش بول ست ساعات مع طلوع الكرياتينين ده سبب لنداء الدكتور في نفس الساعة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is alcohol gel not enough with this patient?",
+          qAr: "ليه جل الكحول مش كفاية مع المريض ده؟",
+          a: "Alcohol does not kill C. difficile spores. Soap and water washes them off physically, which is why handwashing is the rule here.",
+          aAr: "الكحول مش بيقتل جراثيم ديفيسيل. الماية والصابون بيشيلوها بالغسل، وعشان كده غسل الإيدين هو القاعدة هنا."
+        },
+        {
+          q: "Why does the request form need the antibiotic history?",
+          qAr: "ليه الطلب محتاج تاريخ المضاد الحيوي؟",
+          a: "It is the clue that makes the laboratory run the C. difficile test instead of a routine culture, and the infection is almost always antibiotic-associated.",
+          aAr: "ده الدليل اللي بيخلي المعمل يعمل تحليل ديفيسيل بدل مزرعة عادية، والالتهاب غالبًا مرتبط بالمضاد الحيوي."
+        },
+        {
+          q: "Why three sputum samples and not one?",
+          qAr: "ليه تلات عينات بلغم مش واحدة؟",
+          a: "Each sample adds to the chance of finding acid-fast bacilli, so the yield rises across consecutive early morning samples.",
+          aAr: "كل عينة بتزوّد فرصة اكتشاف العصيات المقاومة للحامض، فالمحصول بيزيد مع العينات الصباحية المتتالية."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-027",
@@ -5369,7 +5591,118 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "لا تعد تغطية الإبرة وأبلغ عن الوخز فوراً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 72-year-old woman arrives from a care home with a temperature of 38.9 C and rigors that started two hours ago. Blood pressure 102/60, pulse 108, respiratory rate 22, she is confused compared with her usual self. The doctor writes for blood cultures and a full blood count and says antibiotics are coming. You are the one taking the blood.",
+      patientAr: "سيدة 72 سنة جاية من دار رعاية بحرارة 38.9 ورعشة بدأت من ساعتين. الضغط 102/60، النبض 108، التنفس 22، وعندها لخبطة عن طبيعتها. الدكتور كتب مزارع دم وتحليل دم كامل وقال المضاد الحيوي جاي. انت اللي هتسحب الدم.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "38.9 C"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "102/60 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "108/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "22/min"
+        },
+        {
+          label: "Mental state",
+          labelAr: "الحالة الذهنية",
+          value: "new confusion / لخبطة جديدة"
+        }
+      ],
+      reasoningEn: "Two sets of cultures taken from two different sites before the first antibiotic dose are the difference between a bacterium with a name and a week of guessing. The timing matters more than the technique: yield falls sharply once antibiotics are in, and a sample taken after them can grow nothing.",
+      reasoningAr: "مجموعتين مزارع من مكانين مختلفين قبل أول جرعة مضاد هي الفرق بين بكتيريا ليها اسم وأسبوع تخمين. التوقيت أهم من المهارة: المحصول بيقل بشدة بعد ما المضاد يدخل، والعينة بعده ممكن ما تنمّيش حاجة.",
+      steps: [
+        {
+          en: "Check the prescription and take the cultures before the antibiotic is given. If the antibiotic is already running, say so on the request; do not delay a septic patient dose to take a sample.",
+          ar: "راجع الطلب وخد المزارع قبل ما المضاد يتعطى. لو المضاد بدأ بالفعل، اكتب ده في الطلب؛ وما تأخرش جرعة مريض تعفن عشان تسحب عينة."
+        },
+        {
+          en: "Apply the tourniquet and release it within one minute. Longer than that concentrates potassium and lactate in the sample and gives results that belong to the tourniquet.",
+          ar: "اربط الرباط وفكّه خلال دقيقة. أكتر من كده بيركّز البوتاسيوم واللاكتات في العينة والنتيجة تبقى نتيجة الرباط مش المريضة."
+        },
+        {
+          en: "Clean the skin with 2 percent chlorhexidine in alcohol and let it dry completely, about 30 seconds. Do not fan it and do not wipe it off.",
+          ar: "طهّر الجلد بكلورهيكسيدين 2% في كحول وسيبه ينشف خالص، حوالي 30 ثانية. ما تروّحش عليه وما تمسحهوش."
+        },
+        {
+          en: "Take the culture set first, then the full blood count into its own tube. Two sets means two separate venepunctures at two sites, each set into its own bottles, not one puncture split in two.",
+          ar: "خد مجموعة المزرعة الأول، وبعدها تحليل الدم الكامل في أنبوبة لوحده. مجموعتين يعني سحبتين في مكانين، كل مجموعة في أزازها، مش سحبة واحدة متقسمة."
+        },
+        {
+          en: "Invert each bottle gently eight to ten times. Never shake it; shaking breaks red cells and the laboratory cannot read a haemolysed sample.",
+          ar: "اقلب كل أزازة برفق 8 لـ 10 مرات. ما ترجّهاش؛ الرج بيكسر كرات الدم الحمرا والمعمل مش هيقدر يقرأ عينة متحللة."
+        },
+        {
+          en: "Label every bottle and tube at the bedside with her name, the time and the site, then send them within two hours at room temperature. Blood culture bottles are never refrigerated.",
+          ar: "اكتب على كل أزازة وأنبوبة جنب السرير: الاسم والوقت ومكان السحب، وابعتها خلال ساعتين في حرارة الغرفة. أزاز المزارع ما تتحطش في التلاجة أبدًا."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Taking the cultures after the antibiotic because the trolley was not ready, and then reporting a negative culture as good news.",
+          ar: "سحب المزارع بعد المضاد لأن الترولي مش جاهز، وبعدين تبلّغ مزرعة سلبية كخبر حلو."
+        },
+        {
+          en: "One set instead of two, which cannot tell a true bloodstream infection from a contaminated sample.",
+          ar: "مجموعة واحدة بدل اتنين، ودي مش بتفرّق بين تعفن دم حقيقي وعينة ملوثة."
+        },
+        {
+          en: "Shaking the bottles to mix them, or filling them past the mark on the bottle.",
+          ar: "ترج الأزاز عشان تخلط، أو تحط دم أكتر من العلامة اللي على الأزازة."
+        },
+        {
+          en: "Labelling at the nurses station from memory, or leaving the tourniquet on while you hunt for a vein.",
+          ar: "تكتب على الأزازة في غرفة التمريض من الذاكرة، أو تسيب الرباط مربوط وانت بتدوّر على وريد."
+        }
+      ],
+      escalate: [
+        {
+          en: "A systolic pressure below 90, a lactate of 2 or more, or a fall in urine output is sepsis; the antibiotic and the doctor come before the second set.",
+          ar: "ضغط انقباضي أقل من 90، أو لاكتات 2 أو أكتر، أو قلة بول، ده تعفن دم؛ المضاد والدكتور قبل المجموعة التانية."
+        },
+        {
+          en: "New confusion, a respiratory rate of 22 or more, or mottled skin in this age group are the same signal and belong to the doctor in minutes, not at the end of the round.",
+          ar: "لخبطة جديدة، أو تنفس 22 أو أكتر، أو جلد مرقّط في السن ده نفس الإشارة ولازم تروح للدكتور في دقايق مش آخر الجولة."
+        },
+        {
+          en: "A temperature below 36 C with a rising pulse in an older patient can be the same infection presenting quietly.",
+          ar: "حرارة أقل من 36 مع نبض بيزيد في مريض كبير ممكن تكون نفس الالتهاب بيظهر بهدوء."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why before the antibiotic?",
+          qAr: "ليه قبل المضاد الحيوي؟",
+          a: "Antibiotics reduce the number of bacteria in the blood within hours, so a sample taken after them often grows nothing and the organism is never named.",
+          aAr: "المضاد بيقلل البكتيريا في الدم في خلال ساعات، فالعينة بعده غالبًا ما بتنمّيش حاجة والميكروب ما بيتسمىش."
+        },
+        {
+          q: "Why two sets from two sites?",
+          qAr: "ليه مجموعتين من مكانين؟",
+          a: "Two sets help separate a real bloodstream infection from skin contamination, and they increase the chance of growing the organism.",
+          aAr: "المجموعتين بيساعدوا يفرّقوا بين تعفن دم حقيقي وتلوث من الجلد، وبيزوّدوا فرصة نمو الميكروب."
+        },
+        {
+          q: "Why does the tourniquet come off within a minute?",
+          qAr: "ليه الرباط بيتفك خلال دقيقة؟",
+          a: "Stasis concentrates potassium, lactate and other analytes in the sample, so the result describes the tourniquet rather than the patient.",
+          aAr: "الركود بيركّز البوتاسيوم واللاكتات وغيرهم في العينة، فالنتيجة بتبقى عن الرباط مش عن المريضة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-028",
