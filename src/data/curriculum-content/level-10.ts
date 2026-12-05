@@ -8672,7 +8672,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "وثّق المئينات وخطة التغذية"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A baby girl is born at 38 weeks and weighs 2.3 kg, below the tenth centile for her dates. She is alert but thin, with loose skin on her thighs. Her mother had high blood pressure in the pregnancy. She is feeding but falls asleep at the breast after a few minutes.",
+      patientAr: "بيبي بنت اتولدت في الأسبوع 38 ووزنها 2.3 كيلو، تحت المئين العاشر لعمرها. صاحية لكن نحيفة، وجلدها مرتخي على فخادها. أمها كان عندها ضغط عالي في الحمل. بترضع لكن بتنام على الصدر بعد كام دقيقة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.5 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "150/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "54/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "2.3 kg, below 10th centile"
+        },
+        {
+          label: "Blood glucose",
+          labelAr: "سكر الدم",
+          value: "2.8 mmol/L"
+        },
+        {
+          label: "Feeding",
+          labelAr: "الرضاعة",
+          value: "short feeds, falls asleep"
+        },
+        {
+          label: "Length and head",
+          labelAr: "الطول ومحيط الراس",
+          value: "45 cm, 32 cm, proportional"
+        },
+        {
+          label: "Urine output",
+          labelAr: "كمية البول",
+          value: "2 wet nappies in 24 hours"
+        }
+      ],
+      reasoningEn: "A baby who is small for her dates has less fat and less glycogen to draw on, so she is at risk of a low glucose in the first hours, of losing heat quickly, and of feeding poorly because she tires easily. She is not just small: she is a baby who needs the glucose checked, the temperature kept, and feeds that are frequent and effective rather than long and sleepy. Her mother's high blood pressure in pregnancy is one of the reasons babies grow small, because the placenta does not deliver as much, and it is recorded because it explains the picture. The proportional length and head with the low weight suggest she was small throughout rather than starved at the end, which is a different story, and that judgement belongs to the doctor.",
+      reasoningAr: "بيبي صغيرة بالنسبة لعمرها عندها دهن أقل وجليكوجين أقل، ففي خطر سكر واطي في أول ساعات، وفقد حرارة سريع، ورضاعة ضعيفة لأنها بتتعب بسرعة. هي مش صغيرة وخلاص: هي بيبي محتاجة فحص السكر، وحفظ الحرارة، ورضعات متكررة وفعالة مش طويلة ونعسانة. ضغط أمها العالي في الحمل واحد من أسباب صغر نمو البيبي، لأن المشيمة مش بتوصل كفاية، وبيتسجل لأنه بيفسر الصورة. تناسب الطول ومحيط الراس مع الوزن القليل بيقول إنها كانت صغيرة طول الحمل مش جوعت في الآخر، وده كلام مختلف، والحكم فيه للطبيب.",
+      steps: [
+        {
+          en: "Report the weight, the centile and the glucose to the doctor, and record them with the times.",
+          ar: "بلّغ الطبيب بالوزن والمئين والسكر، وسجّلهم بالأوقات."
+        },
+        {
+          en: "Check the glucose at the interval the protocol sets and record every reading, and report a level below the range it sets.",
+          ar: "افحص السكر في الفاصل اللي البروتوكول بيحدده وسجّل كل قراية، وبلّغ عن مستوى تحت المدى اللي بيحدده."
+        },
+        {
+          en: "Keep her warm as the protocol says, with skin to skin, a hat and covering, and record the temperature at the interval it sets.",
+          ar: "خليها دافية زي ما البروتوكول بيقول، بتلامس جلدي وطاقية وغطا، وسجّل الحرارة في الفاصل اللي بيحدده."
+        },
+        {
+          en: "Cover the feeding properly: wake her for feeds, support the attachment, use the position and the compression the protocol teaches, and record the intake and the nappies.",
+          ar: "غطِّ الرضاعة صح: صحّيها للرضعات، وادعم الالتقام، استخدم الوضعية والضغط اللي البروتوكول بيعلمهم، وسجّل المدخول والحفاضات."
+        },
+        {
+          en: "Cover the expressing and the supplement plan if the doctor orders one, with the amount and the route, and record it.",
+          ar: "غطِّ العصر وخطة الدعم لو الطبيب طلبها، بالكمية والطريق، وسجّلها."
+        },
+        {
+          en: "Watch for the signs the protocol lists and report them: jitteriness, sweating, poor feeding, a temperature that falls, or fewer wet nappies.",
+          ar: "راقب العلامات اللي البروتوكول بيسردها وبلّغ عنها: رجفة، أو عرق، أو رضاعة ضعيفة، أو حرارة بتنزل، أو حفاضات أقل."
+        },
+        {
+          en: "Explain to the mother why she is being checked so often and what she can do, in words she can repeat, and record what was taught.",
+          ar: "اشرح للأم ليه بتتفحص كتير وتقدر تعمل ايه، بكلام تقدر تكرره، وسجّل اللي اتعلم."
+        },
+        {
+          en: "Set the weight check and the follow-up, and record the plan and the review point.",
+          ar: "حدد وزن المتابعة والميعاد، وسجّل الخطة ونقطة المراجعة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling the mother she is just a small baby and nothing needs checking.",
+          ar: "تقول للأم دي مجرد بيبي صغيرة ومفيش حاجة تتفحص."
+        },
+        {
+          en: "Letting her sleep through feeds because she needs rest.",
+          ar: "تسيها تنام عن الرضعات لأنها محتاجة راحة."
+        },
+        {
+          en: "Checking the glucose once and stopping when it is normal.",
+          ar: "تفحص السكر مرة وتوقف لما يبقى طبيعي."
+        },
+        {
+          en: "Leaving her in a cot away from her mother to keep her quiet.",
+          ar: "تسيها في سرير بعيد عن أمها عشان تهدى."
+        },
+        {
+          en: "Telling the mother to top up with formula without an order.",
+          ar: "تقول للأم تزود لبن صناعي بدون طلب."
+        }
+      ],
+      escalate: [
+        {
+          en: "A glucose below the range the protocol sets, jitteriness that continues, or a baby who will not feed needs immediate review.",
+          ar: "سكر تحت المدى اللي البروتوكول بيحدده، أو رجفة مستمرة، أو بيبي مش بيرضع، محتاج مراجعة فورية."
+        },
+        {
+          en: "A temperature below the range the protocol sets needs warming and review at once.",
+          ar: "حرارة تحت المدى اللي البروتوكول بيحدده محتاجة تدفئة ومراجعة فورًا."
+        },
+        {
+          en: "Fewer wet nappies, a dry mouth or a baby who is very sleepy needs same-day review for dehydration and poor intake.",
+          ar: "حفاضات أقل، أو بق ناشف، أو بيبي نعسان جدًا، محتاج مراجعة نفس اليوم للجفاف وقلة المدخول."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is she just small, or is something wrong?",
+          qAr: "هي صغيرة وخلاص ولا فيه حاجة؟",
+          a: "Being small for her dates is a finding that needs checking, not a label. It means she has less reserve, so the glucose, the temperature and the feeding are watched closely in the first days, and the reason she grew small is looked at. Most of these babies do well once feeding is established.",
+          aAr: "كونها صغيرة لعمرها نتيجة محتاجة فحص مش تصنيف. معناها إن احتياطيها أقل، فالسكر والحرارة والرضاعة بيتابعتوا قريب في أول أيام، وسبب صغر نموها بيتشاف. معظم البيبي دول بيكملوا كويس لما الرضاعة تستقر."
+        },
+        {
+          q: "Why wake her for feeds if she is sleepy?",
+          qAr: "ليه نصحيها للرضعات وهي نعسانة؟",
+          a: "Because a small baby who sleeps through feeds gets less milk, loses weight and her glucose falls, and sleepiness can be the first sign of that. Frequent effective feeds are what she needs to grow, and they are woken for on purpose.",
+          aAr: "لأن البيبي الصغيرة اللي بتنام عن الرضعات بتاخد لبن أقل، وبتنزل وزنها، وسكرها بينزل، والنعاس ممكن يكون أول علامة على ده. الرضعات المتكررة الفعالة هي اللي محتاجاها عشان تنمو، وبتتصحى عن قصد."
+        },
+        {
+          q: "Why does my blood pressure matter for her weight?",
+          qAr: "ضغطي بيفرق في وزنها ليه؟",
+          a: "High blood pressure in pregnancy can reduce the blood flow through the placenta, and a baby who gets less through the placenta grows more slowly. It is one of the commonest reasons for a baby to be small for dates, and it is why the growth is checked.",
+          aAr: "الضغط العالي في الحمل ممكن يقلل الدم اللي بيعدي في المشيمة، والبيبي اللي بتاخد أقل من المشيمة بتنمو أبطأ. ده واحد من أشهر أسباب صغر البيبي لعمرها، وعشان كده النمو بيتفحص."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-038",
@@ -8772,7 +8910,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "أشرك الوالدين وتعرّف على الإجهاد"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A baby boy born at 30 weeks is now 10 days old and stable on low flow oxygen. His mother has been expressing milk but has not held him since birth. She says she is frightened she will hurt him and asks whether she can put him on her chest.",
+      patientAr: "مولود ولد في الأسبوع 30 وعمره دلوقتي 10 أيام ومستقر على أكسجين قليل. أمه بتعصر لبن بس ما شالتهوش من الولادة. بتقول خايفة تأذيه وبتسأل تقدر تحطه على صدرها.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.7 C in incubator"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "152/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "52/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "93% on low flow oxygen"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "1.4 kg, gaining slowly"
+        },
+        {
+          label: "Feeding",
+          labelAr: "الرضاعة",
+          value: "tube feeds of expressed milk"
+        },
+        {
+          label: "Stability",
+          labelAr: "الاستقرار",
+          value: "no apnoeas in 24 hours"
+        },
+        {
+          label: "Mother",
+          labelAr: "الأم",
+          value: "expressing, frightened to hold"
+        }
+      ],
+      reasoningEn: "Kangaroo care, which is skin to skin on the mother's or father's chest, is treatment and not a treat: it keeps the baby's temperature steady, steadies the breathing and the heart rate, reduces the pauses, improves weight gain and helps the mother's milk supply and her confidence. It is safe when it is done with the safety points the protocol sets: a stable baby, the position with the head turned and the airway clear, the nappy only, a cover over the back, and continuous observation with the monitor. Her fear is the thing to answer, because a mother who does not touch her baby expresses less milk and the baby loses the benefit. The first session is short and watched, and it grows from there.",
+      reasoningAr: "الرعاية الكنغرية، وهي التلامس الجلدي على صدر الأم أو الأب، علاج مش رفاهية: بتحافظ على حرارة البيبي، وبتثبت التنفس والنبض، وبتقلل الوقفات، وبتحسن زيادة الوزن، وبتساعد لبن الأم وثقتها. وهي آمنة لما تتعمل بنقاط السلامة اللي البروتوكول بيحددها: بيبي مستقر، ووضعية براس متلفتة ومجرى هوائي مفتوح، وحفاضة بس، وغطا على الضهر، ومراقبة مستمرة بالمونيتور. خوفها هو اللي محتاج جواب، لأن أم مش بتلمس بيبيها بتعصر لبن أقل والبيبي بيخسر الفايدة. أول جلسة قصيرة ومراقبة، وبتكبر من هناك.",
+      steps: [
+        {
+          en: "Check with the team that he meets the stability the protocol names, and record the decision and who made it.",
+          ar: "اتأكد مع الفريق إنه مستوفي الاستقرار اللي البروتوكول بيسميه، وسجّل القرار ومين اتخذه."
+        },
+        {
+          en: "Prepare the space: privacy, a warm room, a comfortable chair and a screen, and record it, because the environment decides whether it works.",
+          ar: "جهّز المكان: خصوصية، وأوضة دافية، وكرسي مريح، وحاجز، وسجّله، لأن البيئة بتقرر نجاحها."
+        },
+        {
+          en: "Prepare the mother: the position, the clothing that opens at the front, the support under her arms, and the toilet and a drink before she starts, and record it.",
+          ar: "جهّز الأم: الوضعية، واللبس اللي بيفتح من قدام، والسند تحت دراعاتها، والحمام وكوباية قبل ما تبدأ، وسجّله."
+        },
+        {
+          en: "Place the baby as the protocol says: nappy only, upright between the breasts, the head turned to one side with the neck slightly extended, and the cover over his back, and record the position.",
+          ar: "حط البيبي زي ما البروتوكول بيقول: حفاضة بس، عمودي بين الصدرين، والراس متلفتة على جنب والرقبة ممدودة شوية، والغطا على ضهره، وسجّل الوضعية."
+        },
+        {
+          en: "Watch the baby continuously during the session: the colour, the breathing, the temperature and the saturation, and record them at the interval the protocol sets.",
+          ar: "راقب البيبي باستمرار أثناء الجلسة: اللون والتنفس والحرارة والتشبع، وسجّلهم في الفاصل اللي البروتوكول بيحدده."
+        },
+        {
+          en: "Keep the session as short as the protocol says for the first time and lengthen it as he tolerates, and record the duration and how he did.",
+          ar: "خلي الجلسة قصيرة زي ما البروتوكول بيقول أول مرة وطولها زي ما يتحمل، وسجّل المدة وعمل ايه."
+        },
+        {
+          en: "Cover the expressing and the feeding support around the session, and record the volumes and the plan, because the milk supply is part of the treatment.",
+          ar: "غطِّ العصر ودعم الرضاعة حوالين الجلسة، وسجّل الكميات والخطة، لأن إنتاج اللبن جزء من العلاج."
+        },
+        {
+          en: "Teach her the safety points and the signs that mean stop and call, and involve the father in the same way, and record what was taught.",
+          ar: "علّمها نقاط السلامة والعلامات اللي معناها توقف وتنادي، واشرك الأب بنفس الطريقة، وسجّل اللي اتعلم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her she can hold him later when he is bigger.",
+          ar: "تقولها تقدر تشيله بعدين لما يكبر."
+        },
+        {
+          en: "Leaving the baby in only a nappy without a cover over his back.",
+          ar: "تسيب البيبي بحفاضة بس بدون غطا على ضهره."
+        },
+        {
+          en: "Letting the session run long because they are both settled.",
+          ar: "تسيب الجلسة تطول لأن الاتنين مرتاحين."
+        },
+        {
+          en: "Placing him lying flat on her chest with his head straight.",
+          ar: "تحطه نايم على صدرها وراسه مستقيمة."
+        },
+        {
+          en: "Not watching the saturation during the session.",
+          ar: "ما تراقبش التشبع أثناء الجلسة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A fall in saturation, a pause in breathing, a temperature that drops or a baby who becomes pale or floppy means stop the session and call for help.",
+          ar: "تشبع بينزل، أو وقفة تنفس، أو حرارة بتنزل، أو بيبي بقى شاحب أو رخو، معناها وقف الجلسة ونادي مساعدة."
+        },
+        {
+          en: "A mother who feels unwell, faint or cannot sit safely needs the session stopped and help for her too.",
+          ar: "أم حسّت بتعب أو دوخة أو مش قادرة تقعد بأمان، محتاجة الجلسة تتوقف ومساعدة ليها هي كمان."
+        },
+        {
+          en: "A baby who does not tolerate the position, or whose breathing changes when placed, needs reassessment before another session.",
+          ar: "بيبي مش متحمل الوضعية، أو تنفسه بيتغير لما بيتحط، محتاج إعادة تقييم قبل جلسة تانية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Am I allowed to hold him?",
+          qAr: "مسموح أشيله؟",
+          a: "Yes, and it is good for him when he is stable, which he is now. It is done with the safety points: upright on your chest, his head turned, a cover on his back, and the monitor watched. The first time is short and someone stays with you.",
+          aAr: "أيوه، وهو كويس ليه لما يبقى مستقر، وهو دلوقتي كده. بتتعمل بنقاط السلامة: عمودي على صدرك، وراسه متلفتة، وغطا على ضهره، والمونيتور بيتابعه. أول مرة قصيرة وحد بيفضل معاك."
+        },
+        {
+          q: "Won't I hurt him?",
+          qAr: "مش هأذيه؟",
+          a: "He is fragile but he is not that fragile, and the position and the watching are what protect him. Holding him skin to skin steadies his breathing and his temperature and helps him gain weight, and it helps your milk too.",
+          aAr: "هو حساس لكن مش بالدرجة دي، والوضعية والمراقبة هما اللي بيحموه. شيله بالتلامس الجلدي بيثبت تنفسه وحرارته وبيساعده يزيد وزنه، وبيساعد لبناك كمان."
+        },
+        {
+          q: "Why does my milk matter so much?",
+          qAr: "لبني بيفرق كده ليه؟",
+          a: "Because your milk is what protects him from infection and what he tolerates best, and the supply depends on expressing regularly and on being close to him. That is why the expressing schedule and the skin to skin are planned together.",
+          aAr: "لأن لبنك هو اللي بيحميه من العدوى وهو اللي بيتحمله أحسن، والإنتاج بيعتمد على العصر بانتظام وعلى قربك منه. عشان كده جدول العصر والتلامس الجلدي بيتخططوا مع بعض."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-039",
