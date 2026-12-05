@@ -4866,7 +4866,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "لا تُبقِ الأفكار الانتحارية سراً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 15-year-old girl is brought to the clinic because she has stopped going to school, sleeps badly and has lost interest in everything for two months. She has cuts on her left forearm that she says she did herself. She is quiet and answers in one word. She says she has thought about dying.",
+      patientAr: "بنت 15 سنة جاية العيادة لأنها بطّلت تروح المدرسة، وبتنام وحش، وفقدت الاهتمام بكل حاجة من شهرين. عندها جروح في ساعدها الشمال بتقول إنها عملتها بنفسها. ساكتة وبترد بكلمة واحدة. بتقول إنها فكرت في الموت.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "92/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "99% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "48 kg, down 4 kg in 2 months"
+        },
+        {
+          label: "Mood",
+          labelAr: "المزاج",
+          value: "low, flat affect"
+        },
+        {
+          label: "Self-harm",
+          labelAr: "إيذاء الذات",
+          value: "cuts on forearm, no current bleeding"
+        },
+        {
+          label: "Suicidal thoughts",
+          labelAr: "أفكار انتحارية",
+          value: "present, no plan stated"
+        }
+      ],
+      reasoningEn: "Two months of low mood, lost interest, poor sleep, weight loss and school withdrawal is a picture of depression in an adolescent, and the self-harm and the thoughts of dying make the risk assessment the first task, not a later one. Asking directly about suicide does not put the idea in her head; it is what makes an honest answer possible, and the answer decides whether she can go home. The cuts are treated without judgement and without a lecture, and the conversation is kept private in the way the protocol allows, with her told who will be told and why. This is a case where the risk is the emergency and everything else comes after it.",
+      reasoningAr: "شهرين مزاج منخفض وفقدان اهتمام ونوم وحش ونزول وزن وانسحاب من المدرسة هي صورة اكتئاب في مراهقة، وإيذاء الذات وأفكار الموت بيخلوا تقييم الخطورة أول مهمة، مش حاجة بعدين. السؤال المباشر عن الانتحار مش بيحط الفكرة في دماغها؛ هو اللي بيخلي الإجابة الصادقة ممكنة، والإجابة هي اللي بتقرر إذا كانت تنفع تروح البيت. الجروح بتتعالج بدون حكم وبدون محاضرة، والكلام بيفضل خاص بالطريقة اللي البروتوكول بيسمح بيها، وهي بتتقالها مين هيتقاله وليه. دي حالة الخطر فيها هو الطوارئ وكل حاجة تانية بعدها.",
+      steps: [
+        {
+          en: "Ask directly about thoughts of suicide, a plan, the means and any previous attempt, in plain words, and record the answers.",
+          ar: "اسأل مباشرة عن أفكار الانتحار، والخطة، والوسيلة، وأي محاولة قبل كده، بكلام واضح، وسجّل الإجابات."
+        },
+        {
+          en: "Ask about the self-harm: when it started, how often, what she uses, and whether the cuts are infected, and record it.",
+          ar: "اسأل عن إيذاء الذات: بدأ امتى، وكل قد ايه، وبتستخدم ايه، وهل الجروح فيها التهاب، وسجّله."
+        },
+        {
+          en: "Assess and dress the wounds as the protocol says, and record the site, the size and the dressing used.",
+          ar: "قيّم وضمّد الجروح زي ما البروتوكول بيقول، وسجّل المكان والحجم والتضميد."
+        },
+        {
+          en: "Report the risk to the doctor at once and record who was told and when, because the decision about safety is theirs with her.",
+          ar: "بلّغ الطبيب بالخطورة فورًا وسجّل مين اتبلغ وامتى، لأن قرار الأمان ليهم معاها."
+        },
+        {
+          en: "Tell her what will be shared and with whom, and why, before it is shared, and record what she was told.",
+          ar: "قولها اللي هيتشارك ومع مين، وليه، قبل ما يتشارك، وسجّل اللي اتقالها."
+        },
+        {
+          en: "Do not leave her alone if the risk is high, and record who is with her and the plan for the next hour.",
+          ar: "ما تسيبهاش لوحدها لو الخطورة عالية، وسجّل مين معاها وخطة الساعة الجاية."
+        },
+        {
+          en: "Ask about the sleep, the appetite, the school, the bullying and the home, in the way the protocol sets, and record what she says.",
+          ar: "اسأل عن النوم، والشهية، والمدرسة، والتنمر، والبيت، بالطريقة اللي البروتوكول بيحددها، وسجّل اللي بتقوله."
+        },
+        {
+          en: "Record the referral to the mental health team and the safety plan with the family, and give her the way to reach help, and record it.",
+          ar: "سجّل التحويل لفريق الصحة النفسية وخطة الأمان مع الأسرة، واديها طريقة توصل للمساعدة، وسجّله."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Not asking about suicide because it might put the idea in her head.",
+          ar: "ما تسألش عن الانتحار لأنه ممكن يحط الفكرة في دماغها."
+        },
+        {
+          en: "Promising her that nothing will be told to anyone.",
+          ar: "توعدها إن مفيش حاجة هتتقال لأي حد."
+        },
+        {
+          en: "Telling her the cuts were just for attention.",
+          ar: "تقولها الجروح كانت لفت نظر بس."
+        },
+        {
+          en: "Sending her home without a risk assessment and a safety plan.",
+          ar: "تصرفها بدون تقييم خطورة وخطة أمان."
+        },
+        {
+          en: "Asking about the self-harm in front of the whole family without agreeing it with her first.",
+          ar: "تسأل عن إيذاء الذات قدام الأسرة كلها بدون اتفاق معاها الأول."
+        }
+      ],
+      escalate: [
+        {
+          en: "A stated plan, the means at home, a previous attempt, or a wish to die needs immediate senior mental health review and she is not left alone.",
+          ar: "خطة معلنة، أو وسيلة في البيت، أو محاولة قبل كده، أو رغبة في الموت، محتاجة مراجعة صحة نفسية senior فورية وما تتسابش لوحدها."
+        },
+        {
+          en: "A wound that needs more than a dressing, or bleeding that does not stop, needs medical review at once.",
+          ar: "جرح محتاج أكتر من تضميد، أو نزيف مش بيقف، محتاج مراجعة طبية فورًا."
+        },
+        {
+          en: "A young person who has taken an overdose or swallowed something needs the emergency call at once, whatever she says about it.",
+          ar: "مراهقة خدت جرعة زيادة أو بلعت حاجة محتاجة نداء الطوارئ فورًا، مهما قالت عنه."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "If I ask about suicide, won't that put the idea in her head?",
+          qAr: "لو سألت عن الانتحار مش ده هيحط الفكرة في دماغها؟",
+          a: "No. Asking directly does not create the idea, and it is what lets her tell you the truth. Not asking is what leaves a young person alone with it.",
+          aAr: "لأ. السؤال المباشر مش بيخلق الفكرة، وهو اللي بيخليها تقولك الحقيقة. عدم السؤال هو اللي بيسيب المراهق لوحده معاها."
+        },
+        {
+          q: "She asked me not to tell her parents. What do I do?",
+          qAr: "طلبت مني ما أقولش لأهلها. أعمل ايه؟",
+          a: "You tell her honestly what you can keep private and what you cannot, and who you will tell and why, before you tell them. Safety limits confidentiality, and she should hear that from you rather than find out.",
+          aAr: "تقولها بصراحة ايه اللي ينفع يفضل خاص وايه اللي مش ينفع، ومين هتقول وليه، قبل ما تقولهم. الأمان بيحدد السرية، ولازم تسمع ده منك مش تكتشفه."
+        },
+        {
+          q: "What is the safety plan?",
+          qAr: "خطة الأمان ايه؟",
+          a: "The signs that things are getting worse, who she calls, the phone numbers, the places she can go, and what happens to the things at home that could be used to harm herself. It is written with her and the family, not for them.",
+          aAr: "العلامات اللي بتقول إن الوضع بيسوء، ومين تتصل بيه، والأرقام، والأماكن اللي تنفع تروحها، وبيحصل ايه للحاجات في البيت اللي ينفع تتستخدم لإيذاء نفسها. بتتكتب معاها ومع الأسرة، مش لهم."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-022",
@@ -4966,7 +5104,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "الحكم ينهي الحوار"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 16-year-old boy is brought to the emergency department after he was found confused at a party. His friends say he took a tablet and drank alcohol. He is drowsy, his pupils are small and his breathing is slow. His parents do not know he was there.",
+      patientAr: "ولد 16 سنة جاي الطوارئ بعد ما اتلقى مشوش في حفلة. أصحابه بيقولوا إنه خد حباية وشرب كحول. نعسان، وحدقة عينه صغيرة، وتنفسه بطيء. أهله مش عارفين إنه كان هناك.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.4 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "58/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "9/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "91% on air"
+        },
+        {
+          label: "Consciousness",
+          labelAr: "الوعي",
+          value: "drowsy, responds to voice"
+        },
+        {
+          label: "Pupils",
+          labelAr: "حدقة العين",
+          value: "small, both sides"
+        },
+        {
+          label: "Blood glucose",
+          labelAr: "سكر الدم",
+          value: "5.4 mmol/L"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "62 kg"
+        }
+      ],
+      reasoningEn: "A drowsy young person with small pupils and a slow breathing rate after a tablet and alcohol is the picture of an opioid effect, and the breathing is the emergency, not the behaviour. The immediate priorities are the airway, the breathing and the circulation, with oxygen and the support the protocol names, and the specific treatment the protocol sets for a suspected opioid, given at the dose it sets. The history is taken without judgement and without a lecture, because the information about what was taken and when changes the treatment, and a young person who expects to be told off stops telling the truth. The parents are contacted as the protocol says, and the safeguarding and the referral for substance use are part of the plan, not an afterthought.",
+      reasoningAr: "مراهق نعسان وحدقة عينه صغيرة وتنفسه بطيء بعد حباية وكحول هو صورة تأثير أفيوني، والتنفس هو الطوارئ مش السلوك. الأولويات الفورية هي مجرى الهوا والتنفس والدورة الدموية، بالأكسجين والدعم اللي البروتوكول بيسميه، والعلاج النوعي اللي البروتوكول بيحدده للأفيون المشتبه، بالجرعة اللي بيحددها. التاريخ بياخد بدون حكم وبدون محاضرة، لأن المعلومة عن اللي اتاخد وامتى بتغير العلاج، والمراهق اللي متوقع إنه هيتوبّخ بيبطّل يقول الحقيقة. الأهل بيتبلغوا زي ما البروتوكول بيقول، والحماية والتحويل لعلاج التعاطي جزء من الخطة، مش حاجة بعدية.",
+      steps: [
+        {
+          en: "Call for help and start the airway, the breathing and the circulation assessment at once, and record the time and the findings.",
+          ar: "اطلب مساعدة وابدأ تقييم مجرى الهوا والتنفس والدورة الدموية فورًا، وسجّل الوقت والنتائج."
+        },
+        {
+          en: "Give oxygen and support the breathing as the protocol says, and record the saturation and the response.",
+          ar: "ادي أكسجين وادعم التنفس زي ما البروتوكول بيقول، وسجّل التشبع والاستجابة."
+        },
+        {
+          en: "Check and record the glucose, the pupils, the temperature and the consciousness at the interval the protocol sets.",
+          ar: "افحص وسجّل السكر والحدقة والحرارة والوعي في الفاصل اللي البروتوكول بيحدده."
+        },
+        {
+          en: "Give the specific treatment the protocol names for a suspected opioid at the dose it sets, and record the dose, the time and the response.",
+          ar: "ادي العلاج النوعي اللي البروتوكول بيسميه للأفيون المشتبه بالجرعة اللي بيحددها، وسجّل الجرعة والوقت والاستجابة."
+        },
+        {
+          en: "Ask him and his friends what was taken, how much and when, without judgement, and record exactly what they said.",
+          ar: "اسأله هو وأصحابه خد ايه، وقد ايه، وامتى، بدون حكم، وسجّل بالظبط اللي قالوه."
+        },
+        {
+          en: "Report to the doctor at once and record who was told and when, and get the bloods and the tests the protocol orders.",
+          ar: "بلّغ الطبيب فورًا وسجّل مين اتبلغ وامتى، واطلب التحاليل والفحوص اللي البروتوكول بيطلبها."
+        },
+        {
+          en: "Contact the parents as the protocol says and record who was contacted and when, and what they were told.",
+          ar: "اتصل بالأهل زي ما البروتوكول بيقول وسجّل مين اتصلت بيه وامتى واللي اتقاله."
+        },
+        {
+          en: "Record the safeguarding referral and the substance use referral as the protocol sets, and the follow-up plan.",
+          ar: "سجّل إحالة الحماية وإحالة علاج التعاطي زي ما البروتوكول بيحدد، وخطة المتابعة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Lecturing him about his choices before he is stable.",
+          ar: "تعظه عن اختياراته قبل ما يستقر."
+        },
+        {
+          en: "Waiting for the parents before starting the oxygen.",
+          ar: "تستنى الأهل قبل ما تبدأ الأكسجين."
+        },
+        {
+          en: "Assuming the alcohol explains everything and not treating the opioid picture.",
+          ar: "تفترض إن الكحول بيشرح كل حاجة وما تعالجش صورة الأفيون."
+        },
+        {
+          en: "Promising him you will not tell his parents.",
+          ar: "توعد إنك مش هتقول لأهله."
+        },
+        {
+          en: "Not checking the glucose.",
+          ar: "ما تفحصش السكر."
+        }
+      ],
+      escalate: [
+        {
+          en: "A breathing rate below the protocol's limit, a saturation that keeps falling, or a young person who cannot be woken needs immediate senior and anaesthetic help.",
+          ar: "معدل تنفس تحت حد البروتوكول، أو تشبع بيفضل ينزل، أو مراهق مش بيصحى، محتاج مساعدة senior وتخدير فورية."
+        },
+        {
+          en: "A temperature that rises, a rigid body or a fast pulse after a stimulant needs urgent review, because it can be a serious reaction.",
+          ar: "حرارة بتطلع، أو جسم متصلب، أو نبض سريع بعد منبه، محتاج مراجعة عاجلة، لأنه ممكن يكون تفاعل خطير."
+        },
+        {
+          en: "Any suggestion of a sexual assault, or a young person who is much younger than the others, needs the safeguarding process at once.",
+          ar: "أي إشارة لاعتداء جنسي، أو مراهق أصغر بكتير من الباقيين، محتاجة إجراءات الحماية فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Are you going to tell my parents?",
+          qAr: "هتقول لأهلي؟",
+          a: "Yes, and I will tell you what I am telling them. What you took changes how we treat you, and you are a young person in an emergency, so they are contacted. That is the same for everyone.",
+          aAr: "أيوه، وهقولك أنا بقولهم ايه. اللي خدته بيغير علاجنا ليك، وإنت مراهق في طوارئ، فبيتبلغوا. ده نفس الشيء لأي حد."
+        },
+        {
+          q: "Am I in trouble?",
+          qAr: "أنا في مشكلة؟",
+          a: "You are being treated, not charged. What happens about the drinking and the tablet is a separate conversation with the team that helps young people with this, and it is not my job to punish you.",
+          aAr: "إنت بتتعالج مش بتتحاسب. اللي بيحصل بخصوص الشرب والحباية كلام تاني مع الفريق اللي بيساعد الشباب في ده، ومش شغلي أعاقبك."
+        },
+        {
+          q: "What if I don't want to talk about it?",
+          qAr: "لو مش عايز أتكلم؟",
+          a: "You do not have to tell me everything. What matters most now is what you took and when, because it changes the treatment. Anything else can wait until you are ready.",
+          aAr: "مش لازم تقولي كل حاجة. الأهم دلوقتي هو خدت ايه وامتى، لأنه بيغير العلاج. أي حاجة تانية تنفع تستنى لما تكون جاهز."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-023",
@@ -5066,7 +5342,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "تسليم منظم ومراجعة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "An 8-month-old girl is brought because she has been sleepy and feeding badly since this morning. She is now floppy, her hands and feet are cold and mottled, and she does not wake when her mother picks her up. Her temperature is 39.4 and she has not passed urine all day.",
+      patientAr: "بنت 8 شهور جاية لأنها نعسانة وبتاكل وحش من الصبح. دلوقتي مرتخية، وإيديها ورجليها باردة ومبرقشة، ومش بتصحى لما أمها تشيلها. حرارتها 39.4 وما تبولتش طول اليوم.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "39.4 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "196/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "62/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "90% on air"
+        },
+        {
+          label: "Consciousness",
+          labelAr: "الوعي",
+          value: "floppy, does not wake to voice"
+        },
+        {
+          label: "Capillary refill",
+          labelAr: "امتلاء الشعيرات",
+          value: "4 seconds, mottled"
+        },
+        {
+          label: "Blood glucose",
+          labelAr: "سكر الدم",
+          value: "3.1 mmol/L"
+        },
+        {
+          label: "Urine output",
+          labelAr: "كمية البول",
+          value: "none today"
+        }
+      ],
+      reasoningEn: "A baby who is floppy, does not wake, has cold mottled limbs, a capillary refill of four seconds, a very fast pulse and a low sugar is a critically ill child with poor perfusion, and this is a paediatric emergency where the assessment and the treatment happen at the same time. The order is the protocol's: the airway, the breathing and the circulation, the oxygen, the access, the glucose, the fluids at the volume the protocol sets, and the antibiotics after the cultures where the protocol says so, and the child is not left alone. The glucose is corrected because a low sugar makes a sick child worse and can cause a seizure. Everything is timed and recorded, because in this child the times are the treatment.",
+      reasoningAr: "بيبي مرتخية، ومش بتصحى، وأطرافها باردة مبرقشة، وامتلاء شعيرات 4 ثواني، ونبض سريع جدًا، وسكر منخفض، هي طفلة مريضة بشدة مع سوء تروية، ودي طوارئ أطفال التقييم فيها والعلاج بيحصلوا في نفس الوقت. الترتيب هو ترتيب البروتوكول: مجرى الهوا والتنفس والدورة الدموية، والأكسجين، والخط، والسكر، والسوائل بالحجم اللي البروتوكول بيحدده، والمضاد الحيوي بعد المزارع زي ما البروتوكول بيقول، والطفلة ما تتسابش لوحدها. السكر بيتصحح لأن نقصه بيوحّش الطفل المريض وممكن يعمل تشنج. كل حاجة بتتوقّت وبتتسجل، لأن في الطفلة دي الأوقات هي العلاج.",
+      steps: [
+        {
+          en: "Call for help and start the airway, the breathing and the circulation assessment at once, and record the time and the findings.",
+          ar: "اطلب مساعدة وابدأ تقييم مجرى الهوا والتنفس والدورة الدموية فورًا، وسجّل الوقت والنتائج."
+        },
+        {
+          en: "Give the oxygen as the protocol says and record the saturation and the response, and support the breathing as ordered.",
+          ar: "ادي الأكسجين زي ما البروتوكول بيقول وسجّل التشبع والاستجابة، وادعم التنفس زي ما اتطلب."
+        },
+        {
+          en: "Get the access and take the bloods and the cultures the protocol orders before the antibiotics, and record the times.",
+          ar: "جيب الخط وخد التحاليل والمزارع اللي البروتوكول بيطلبها قبل المضاد الحيوي، وسجّل الأوقات."
+        },
+        {
+          en: "Check the glucose and correct the low sugar as the protocol sets, and record the dose, the time and the repeat reading.",
+          ar: "افحص السكر وصحح النقص زي ما البروتوكول بيحدد، وسجّل الجرعة والوقت والقراية المتكررة."
+        },
+        {
+          en: "Give the fluids at the volume the protocol sets, and record the volume, the time and the response of the pulse, the refill and the consciousness.",
+          ar: "ادي السوائل بالحجم اللي البروتوكول بيحدده، وسجّل الحجم والوقت واستجابة النبض والامتلاء والوعي."
+        },
+        {
+          en: "Give the antibiotics within the time the protocol sets and record the time given, because the delay is the harm.",
+          ar: "ادي المضاد الحيوي في الوقت اللي البروتوكول بيحدده وسجّل وقت الإعطاء، لأن التأخير هو الضرر."
+        },
+        {
+          en: "Repeat and record the observations at the interval the protocol sets, and report any deterioration at once.",
+          ar: "أعد وسجّل العلامات في الفاصل اللي البروتوكول بيحدده، وبلّغ عن أي تدهور فورًا."
+        },
+        {
+          en: "Keep the parents informed and record what they were told, and record the plan for the transfer or the admission.",
+          ar: "خلّي الأهل على علم وسجّل اللي اتقالهم، وسجّل خطة النقل أو الحجز."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Waiting for the blood results before starting the oxygen and the fluids.",
+          ar: "تستنى نتايج الدم قبل ما تبدأ الأكسجين والسوائل."
+        },
+        {
+          en: "Giving the antibiotics before the cultures without a reason recorded.",
+          ar: "تدي المضاد الحيوي قبل المزارع بدون سبب مسجل."
+        },
+        {
+          en: "Not checking the glucose in a floppy child.",
+          ar: "ما تفحصش السكر في طفلة مرتخية."
+        },
+        {
+          en: "Leaving her alone to get the notes.",
+          ar: "تسيبيها لوحدها عشان تجيبي الملف."
+        },
+        {
+          en: "Recording the observations once and not repeating them.",
+          ar: "تسجّل العلامات مرة وما تعيدهاش."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any deterioration in the consciousness, the breathing or the perfusion after the fluids needs immediate senior review, and the child is not left.",
+          ar: "أي تدهور في الوعي أو التنفس أو التروية بعد السوائل محتاج مراجعة senior فورية، والطفلة ما تتسابش."
+        },
+        {
+          en: "A saturation that stays below the protocol's range on oxygen, or a breathing rate that keeps rising, needs the anaesthetic team.",
+          ar: "تشبع فضل تحت مدى البروتوكول على الأكسجين، أو معدل تنفس بيفضل يطلع، محتاج فريق التخدير."
+        },
+        {
+          en: "A seizure, or a glucose that stays low after the correction, needs immediate review.",
+          ar: "تشنج، أو سكر فضل منخفض بعد التصحيح، محتاج مراجعة فورية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why are you doing everything at once?",
+          qAr: "بتعملوا كل حاجة في نفس الوقت ليه؟",
+          a: "Because in a child this sick the assessment and the treatment cannot wait for each other. The oxygen, the access, the sugar and the fluids all buy time, and each one is recorded with its time so the team can see what changed.",
+          aAr: "لأن في طفلة مريضة كده التقييم والعلاج مش ينفع يستنوا بعض. الأكسجين والخط والسكر والسوائل كلهم بيكسبوا وقت، وكل واحد بيتسجل بوقته عشان الفريق يشوف ايه اللي اتغير."
+        },
+        {
+          q: "Is it the fever that made her like this?",
+          qAr: "الحرارة هي اللي عملت فيها كده؟",
+          a: "The fever is a sign, not the cause of the whole picture. A baby this floppy with cold mottled limbs and a low sugar is seriously unwell, and the treatment is for the infection and the circulation, not only the temperature.",
+          aAr: "الحرارة علامة، مش سبب الصورة كلها. بيبي مرتخية كده بأطراف باردة مبرقشة وسكر منخفض مريضة بشدة، والعلاج للعدوى والدورة الدموية، مش للحرارة بس."
+        },
+        {
+          q: "What happens next?",
+          qAr: "بيحصل ايه بعد كده؟",
+          a: "She is monitored closely, the fluids and the antibiotics continue, and the team decides about the transfer to a children's unit. We tell you before anything changes and you can stay with her.",
+          aAr: "بتتراقب عن قرب، والسوائل والمضاد الحيوي مستمرين، والفريق بيقرر النقل لوحدة أطفال. بنقولك قبل أي تغيير وينفع تفضلي معاها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-024",
@@ -5166,7 +5580,145 @@ export const LEVEL_11_CONTENT: Lesson[] = [
           "الصدر الصامت طارئ"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 14-month-old boy has had a barking cough and a hoarse voice for two nights, worse at night. Tonight he is breathing noisily on the way in and his ribcage is pulling. He has a runny nose and a low fever. He is drinking small amounts.",
+      patientAr: "ولد 14 شهر عنده كحة نباحية وصوت مبحوح من ليلتين، أسوأ بالليل. الليلة بيتنفس بصوت وهو جاي وضلوعه بتشد. عنده رشح وحرارة خفيفة. بيشرب كميات صغيرة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.9 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "148/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "44/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "94% on air"
+        },
+        {
+          label: "Stridor",
+          labelAr: "الصفير الشهيقي",
+          value: "present at rest"
+        },
+        {
+          label: "Recession",
+          labelAr: "السحب",
+          value: "subcostal and intercostal"
+        },
+        {
+          label: "Voice",
+          labelAr: "الصوت",
+          value: "hoarse, barking cough"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "10 kg"
+        }
+      ],
+      reasoningEn: "A barking cough, a hoarse voice and noisy breathing that is worse at night in a toddler is croup, and the stridor at rest with recession is what makes it moderate rather than mild. The treatment that works is the steroid the protocol names, given early and at the dose it sets, and the child is kept calm because crying makes the narrowing worse. The nebulised treatment is used only where the protocol says so, and the assessment is repeated after the treatment because the response decides the next step. The child is not examined with a tongue depressor or upset more than necessary, and the signs that mean a different diagnosis, the drooling, the inability to swallow and the high fever with a toxic look, are checked for and recorded.",
+      reasoningAr: "كحة نباحية وصوت مبحوح وتنفس بصوت أسوأ بالليل في طفل صغير هي الخانوق، والصفير الشهيقي وقت الراحة مع السحب هو اللي بيخليها متوسطة مش خفيفة. العلاج اللي بيشتغل هو الكورتيزون اللي البروتوكول بيسميه، بيتدي بدري وبالجرعة اللي بيحددها، والطفل بيتحافظ على هدوئه لأن العياط بيوحّش الضيق. العلاج بالبخار بيتستخدم بس حيث البروتوكول بيقول، والتقييم بيتعاد بعد العلاج لأن الاستجابة بتقرر الخطوة الجاية. الطفل ما يتفحصش بمسطرة لسان ولا يتضايق أكتر من اللازم، والعلامات اللي معناها تشخيص تاني، سيلان الريق وعدم القدرة على البلع والحرارة العالية مع منظر سمّي، بتتفحص وبتتسجل.",
+      steps: [
+        {
+          en: "Assess and record the stridor at rest, the recession, the saturation and the work of breathing, and record whether the stridor is at rest or only on crying.",
+          ar: "قيّم وسجّل الصفير وقت الراحة والسحب والتشبع ومجهود التنفس، وسجّل إذا كان الصفير وقت الراحة أو بالعياط بس."
+        },
+        {
+          en: "Keep him calm, on his mother's lap, and avoid anything that makes him cry, and record what was done.",
+          ar: "خلّيه هادي، في حضن أمه، وابعد عن أي حاجة تعيّطه، وسجّل اللي اتعمل."
+        },
+        {
+          en: "Give the steroid the protocol names at the dose it sets and record the dose, the route and the time.",
+          ar: "ادي الكورتيزون اللي البروتوكول بيسميه بالجرعة اللي بيحددها وسجّل الجرعة والطريق والوقت."
+        },
+        {
+          en: "Give the nebulised treatment only where the protocol says so, and record the dose, the time and the response.",
+          ar: "ادي العلاج بالبخار بس حيث البروتوكول بيقول، وسجّل الجرعة والوقت والاستجابة."
+        },
+        {
+          en: "Reassess at the interval the protocol sets and record the stridor, the recession and the saturation again, because the response decides the next step.",
+          ar: "أعد التقييم في الفاصل اللي البروتوكول بيحدده وسجّل الصفير والسحب والتشبع تاني، لأن الاستجابة بتقرر الخطوة الجاية."
+        },
+        {
+          en: "Check for and record the signs of the other diagnosis: drooling, inability to swallow, a high fever with a toxic look, and a sudden severe onset.",
+          ar: "افحص وسجّل علامات التشخيص التاني: سيلان الريق، وعدم القدرة على البلع، وحرارة عالية مع منظر سمّي، وبداية شديدة مفاجئة."
+        },
+        {
+          en: "Encourage fluids in small amounts and record the intake, and record the urine.",
+          ar: "شجّع السوائل بكميات صغيرة وسجّل المدخول، وسجّل البول."
+        },
+        {
+          en: "Teach the parents the signs to bring him back for and the position for sleep, and record what was taught.",
+          ar: "علّم الأهل العلامات اللي يرجعوا بيها ووضعية النوم، وسجّل اللي اتعلم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Examining the throat with a tongue depressor and making him cry.",
+          ar: "تفحص الزور بمسطرة لسان وتعيّطه."
+        },
+        {
+          en: "Waiting to see whether the stridor settles before giving the steroid.",
+          ar: "تستنى الصفير يستقر قبل الكورتيزون."
+        },
+        {
+          en: "Giving a nebulised treatment where the protocol does not call for it.",
+          ar: "تدي علاج بالبخار حيث البروتوكول مش بيطلبه."
+        },
+        {
+          en: "Discharging with stridor at rest.",
+          ar: "تصرفه وعنده صفير وقت الراحة."
+        },
+        {
+          en: "Not recording whether the stridor was at rest or only on crying.",
+          ar: "ما تسجّلش إذا كان الصفير وقت الراحة أو بالعياط بس."
+        }
+      ],
+      escalate: [
+        {
+          en: "Stridor that gets worse despite the treatment, a falling saturation, or exhaustion with a slowing breathing rate needs immediate senior and anaesthetic help.",
+          ar: "صفير بيوحّش رغم العلاج، أو تشبع بينزل، أو إجهاد مع معدل تنفس بيبطأ، محتاج مساعدة senior وتخدير فورية."
+        },
+        {
+          en: "Drooling, inability to swallow, a muffled voice or a high fever with a toxic look needs urgent review for the other diagnosis, and the throat is not examined.",
+          ar: "سيلان ريق، أو عدم قدرة على البلع، أو صوت مكتوم، أو حرارة عالية مع منظر سمّي، محتاج مراجعة عاجلة لتشخيص تاني، والزور ما يتفحصش."
+        },
+        {
+          en: "A child who becomes blue, stops responding or has a pause in breathing needs the emergency call at once.",
+          ar: "طفل بقى أزرق، أو بطّل يستجيب، أو عنده وقفة تنفس، محتاج نداء الطوارئ فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is it just a cold?",
+          qAr: "ده رشح عادي؟",
+          a: "A cold does not make the breathing noisy at rest or pull the ribcage in. This is croup, which is caused by a virus but affects the airway above the voice box, and it is treated with a steroid.",
+          aAr: "الرشح مش بيعمل تنفس بصوت وقت الراحة ولا بيشد الضلوع. ده الخانوق، سببه فيروس لكن بيأثر على مجرى الهوا فوق الحبال الصوتية، وبيتعالج بالكورتيزون."
+        },
+        {
+          q: "Why not look in his throat?",
+          qAr: "ليه مش بتبصوا في زوره؟",
+          a: "Because making him cry and holding him down can make the narrowing worse, and the look does not change the treatment. If there were signs of the other problem, drooling or trouble swallowing, it would be handled differently.",
+          aAr: "لأن تعييطه وكبسه ممكن يوحّش الضيق، والبصة مش بتغير العلاج. لو كان فيه علامات المشكلة التانية، سيلان ريق أو صعوبة بلع، كان اتعامل معاه بشكل تاني."
+        },
+        {
+          q: "What do we watch for at home?",
+          qAr: "نراقب ايه في البيت؟",
+          a: "Noisy breathing at rest, the ribcage pulling in, difficulty drinking, a change in colour, or him becoming very tired. Those mean bring him back, and at night keep him calm and propped as we showed you.",
+          aAr: "تنفس بصوت وقت الراحة، أو الضلوع بتشد، أو صعوبة في الشرب، أو تغير في اللون، أو إنه بقى متعب جدًا. دول معناهم رجّعوه، وبالليل خلّوه هادي ومرفوع زي ما ورّيناكم."
+        }
+      ]
+    }
   },
   {
     id: "NV-L11-025",
