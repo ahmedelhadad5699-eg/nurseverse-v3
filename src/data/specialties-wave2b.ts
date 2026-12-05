@@ -157,8 +157,8 @@ export const WAVE2_TRACKS_B: SpecialtyTrack[] = [
         id: 'neph-quiz-01',
         title: 'Dialysis & Nephrology Quiz',
         titleAr: 'اختبار غسيل الكلى وأمراض الكلى',
-        description: '4 questions on kidney function, potassium, dialysis and access care.',
-        descriptionAr: '4 أسئلة عن وظيفة الكلى والبوتاسيوم والغسيل والعناية بالوصلة.',
+        description: '10 questions on kidney function, potassium, dialysis and access care.',
+        descriptionAr: '10 أسئلة عن وظيفة الكلى والبوتاسيوم والغسيل والعناية بالوصلة.',
         category: 'Specialty Quiz',
         level: 11,
         questions: [
@@ -249,6 +249,144 @@ export const WAVE2_TRACKS_B: SpecialtyTrack[] = [
               'Cloudy effluent with abdominal pain is peritonitis until proven otherwise — the major complication of peritoneal dialysis. The patient should contact the dialysis unit urgently; fluid is sent for culture and intraperitoneal antibiotics are usually given.',
             explanationAr:
               'السائل العكر مع ألم البطن هو التهاب بريتون حتى يثبت العكس — وهو المضاعفة الكبرى للغسيل البريتوني. يجب على المريض الاتصال بوحدة الغسيل عاجلاً؛ ويُرسل السائل للمزرعة ويُعطى عادة مضادات حيوية داخل البريتون.',
+          },
+          {
+            id: 'neph-q05',
+            draft: true,
+            question: 'The usual reference range for serum potassium is what?',
+            questionAr: 'النطاق المرجعي المعتاد لبوتاسيوم المصل هو ماذا؟',
+            options: [
+              '1.0-2.0 mmol/L',
+              '3.5-5.0 mmol/L',
+              '6.5-8.0 mmol/L',
+              '135-145 mmol/L',
+            ],
+            optionsAr: [
+              '1.0-2.0 مليمول/لتر',
+              '3.5-5.0 مليمول/لتر',
+              '6.5-8.0 مليمول/لتر',
+              '135-145 مليمول/لتر',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Potassium 3.5-5.0 mmol/L is the usual reference range. Sodium is 135-145. Potassium matters most to the heart: both high and low values can trigger dangerous arrhythmias.',
+            explanationAr:
+              'البوتاسيوم 3.5-5.0 مليمول/لتر هو النطاق المعتاد. الصوديوم 135-145. البوتاسيوم الأهم للقلب: ارتفاعه وانخفاضه كلاهما قد يسبب نظماً خطيرة.',
+          },
+          {
+            id: 'neph-q06',
+            draft: true,
+            question: 'A patient’s potassium is 6.8 mmol/L. Which ECG change fits, and what does the nurse do?',
+            questionAr: 'بوتاسيوم مريض 6.8 مليمول/لتر. أي تغير في رسم القلب يناسب، وماذا يفعل الممرض؟',
+            options: [
+              'Peaked T waves — treat as urgent and escalate at once',
+              'A flat trace — document and continue',
+              'A slow pulse — no action needed',
+              'Widened P waves — recheck tomorrow',
+            ],
+            optionsAr: [
+              'موجات T مدببة — عامله كحالة عاجلة وصعّد فوراً',
+              'تخطيط مسطح — وثّق واستمر',
+              'نبض بطيء — لا إجراء',
+              'موجات P عريضة — أعد الفحص غداً',
+            ],
+            correctIndex: 0,
+            explanation:
+              'High potassium can cause peaked T waves, widened QRS and fatal arrhythmia. A value of 6.8 with ECG change is an emergency: cardiac monitoring, urgent medical review and the prescribed treatment.',
+            explanationAr:
+              'البوتاسيوم المرتفع قد يسبب موجات T مدببة وQRS عريضاً ونظماً قاتلة. قيمة 6.8 مع تغير في رسم القلب طارئة: مراقبة قلبية ومراجعة طبية عاجلة والعلاج الموصوف.',
+          },
+          {
+            id: 'neph-q07',
+            draft: true,
+            question: 'Urine output below which threshold defines oliguria in an adult and should trigger escalation?',
+            questionAr: 'كمية بول أقل من أي حد تُعرّف قلة البول عند البالغ وتستوجب التصعيد؟',
+            options: [
+              '2 litres per hour',
+              '0.5 mL per kilogram per hour',
+              '50 mL per minute',
+              'Any output at all',
+            ],
+            optionsAr: [
+              'لتران في الساعة',
+              '0.5 مل/كغ/ساعة',
+              '50 مل في الدقيقة',
+              'أي كمية إطلاقاً',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Oliguria is urine output under 0.5 mL/kg/hour and is an early sign of poor perfusion or acute kidney injury. It is escalated, not just observed: the kidney reports trouble before most organs do.',
+            explanationAr:
+              'قلة البول هي كمية أقل من 0.5 مل/كغ/ساعة وهي علامة مبكرة على ضعف التروية أو إصابة كلوية حادة. تُصعَّد ولا تُراقب فقط: الكلى تعلن الخطر قبل معظم الأعضاء.',
+          },
+          {
+            id: 'neph-q08',
+            draft: true,
+            question: 'On the daily weight chart, a gain of one kilogram in a day means roughly what?',
+            questionAr: 'في سجل الوزن اليومي، زيادة كيلوغرام واحد في يوم تعني تقريباً ماذا؟',
+            options: [
+              'One litre of fluid retained',
+              'One kilogram of fat gained',
+              'A broken scale',
+              'Normal variation',
+            ],
+            optionsAr: [
+              'لتراً واحداً من السوائل المحتبسة',
+              'كيلوغراماً من الدهون',
+              'ميزاناً معطلاً',
+              'تغيراً طبيعياً',
+            ],
+            correctIndex: 0,
+            explanation:
+              'A kilogram of body weight is about a litre of water. Rapid day-to-day gains are fluid, not fat, which is why daily weights on the same scale at the same time track fluid balance better than intake charts alone.',
+            explanationAr:
+              'كيلوغرام من وزن الجسم يساوي نحو لتر من الماء. الزيادات السريعة يوماً ليوم سوائل لا دهون، ولهذا الأوزان اليومية على الميزان نفسه في الوقت نفسه تتتبع توازن السوائل أفضل من سجلات المدخول وحدها.',
+          },
+          {
+            id: 'neph-q09',
+            draft: true,
+            question: 'A patient has an arteriovenous fistula for dialysis. Which is correct nursing care?',
+            questionAr: 'لمريض لديه ناسور شرياني وريدي للغسيل. أي رعاية تمريضية صحيحة؟',
+            options: [
+              'Take blood pressure on the fistula arm',
+              'Check the thrill and bruit, and keep that arm free of cuffs, needles and tight clothing',
+              'Keep the fistula covered at all times',
+              'Use the fistula for IV fluids between sessions',
+            ],
+            optionsAr: [
+              'قس الضغط على ذراع الناسور',
+              'افحص الارتعاش والحفيف، وأبقِ تلك الذراع بلا أربطة ضغط ولا إبر ولا ملابس ضيقة',
+              'أبقِ الناسور مغطى دائماً',
+              'استخدم الناسور للسوائل الوريدية بين الجلسات',
+            ],
+            correctIndex: 1,
+            explanation:
+              'The fistula is the patient’s lifeline: feel the thrill and listen for the bruit to confirm it works, and protect the arm — no blood pressure cuffs, blood draws, IV lines or tight sleeves, which can clot or damage it.',
+            explanationAr:
+              'الناسور شريان حياة المريض: اجس الارتعاش واسمع الحفيف لتأكيد عمله، واحمِ الذراع — لا أربطة ضغط ولا سحب دم ولا خطوط وريدية ولا أكمام ضيقة، فقد تخثّره أو تتلفه.',
+          },
+          {
+            id: 'neph-q10',
+            draft: true,
+            question: 'Which group of common drugs is known to be nephrotoxic?',
+            questionAr: 'أي مجموعة أدوية شائعة معروفة بأنها سامة للكلى؟',
+            options: [
+              'NSAIDs, aminoglycosides and contrast dye',
+              'Paracetamol and antacids',
+              'Vitamins C and D',
+              'Antihistamines and eye drops',
+            ],
+            optionsAr: [
+              'مضادات الالتهاب غير الستيرويدية والأمينوجليكوزيدات وصبغة التباين',
+              'الباراسيتامول ومضادات الحموضة',
+              'فيتامين C وD',
+              'مضادات الهيستامين وقطرات العين',
+            ],
+            correctIndex: 0,
+            explanation:
+              'NSAIDs, aminoglycoside antibiotics and iodinated contrast dye can all injure the kidney, especially in dehydration or existing renal disease. Nurses flag them, check kidney function and ensure hydration as prescribed.',
+            explanationAr:
+              'مضادات الالتهاب غير الستيرويدية ومضادات الأمينوجليكوزيد وصبغة التباين اليودية كلها قد تؤذي الكلى، خاصة مع الجفاف أو مرض كلوي قائم. الممرضون يُعلّمون عليها ويفحصون وظيفة الكلى ويضمنون الترطيب حسب الوصفة.',
           },
         ],
       },
@@ -423,8 +561,8 @@ export const WAVE2_TRACKS_B: SpecialtyTrack[] = [
         id: 'home-quiz-01',
         title: 'Home Care Nursing Quiz',
         titleAr: 'اختبار تمريض الرعاية المنزلية',
-        description: '4 questions on home safety, medicines, carers and deterioration.',
-        descriptionAr: '4 أسئلة عن أمان المنزل والأدوية ومقدمي الرعاية والتدهور.',
+        description: '10 questions on home safety, medicines, carers and deterioration.',
+        descriptionAr: '10 أسئلة عن أمان المنزل والأدوية ومقدمي الرعاية والتدهور.',
         category: 'Specialty Quiz',
         level: 13,
         questions: [
@@ -515,6 +653,144 @@ export const WAVE2_TRACKS_B: SpecialtyTrack[] = [
               'New confusion is delirium until proven otherwise, not dementia. The classic causes at home are urinary and chest infections, hypoxia, hypoglycaemia, dehydration and medicines. Assess and escalate — delirium is a medical urgency.',
             explanationAr:
               'التشوش الجديد هو هذيان حتى يثبت العكس، وليس خرفاً. الأسباب التقليدية في المنزل هي العدوى البولية والصدرية ونقص الأكسجين وهبوط السكر والجفاف والأدوية. قيّم وصعّد — فالهذيان حالة طبية عاجلة.',
+          },
+          {
+            id: 'home-q05',
+            draft: true,
+            question: 'Which practice keeps a lone community nurse safe on home visits?',
+            questionAr: 'أي ممارسة تحافظ على سلامة ممرضة المجتمع العاملة منفردة في الزيارات المنزلية؟',
+            options: [
+              'Keeping the visit schedule private',
+              'Sharing the itinerary with the base and checking in at agreed times',
+              'Visiting unannounced at random hours',
+              'Wearing a uniform that looks official',
+            ],
+            optionsAr: [
+              'إبقاء جدول الزيارات سرياً',
+              'مشاركة المسار مع القاعدة والتواصل في أوقات متفق عليها',
+              'الزيارة دون إعلام في أوقات عشوائية',
+              'ارتداء زي يبدو رسمياً',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Lone-working safety means a shared itinerary, agreed check-in times, a charged phone and permission to leave any situation that feels unsafe and report it. No visit outranks the nurse’s safety.',
+            explanationAr:
+              'سلامة العمل الفردي تعني مساراً مشاركاً وأوقات تواصل متفقاً عليها وهاتفاً مشحوناً وإذناً بمغادرة أي موقف غير آمن والإبلاغ عنه. لا زيارة تتقدم على سلامة الممرضة.',
+          },
+          {
+            id: 'home-q06',
+            draft: true,
+            question: 'During a visit, a patient’s wife, who is his main carer, looks exhausted and says she has not slept properly in weeks. What does the nurse do?',
+            questionAr: 'خلال زيارة، تبدو زوجة مريض وهي مقدمة رعايته الرئيسية منهكة وتقول إنها لم تنم جيداً منذ أسابيع. ماذا تفعل الممرضة؟',
+            options: [
+              'Nothing — she is not the patient',
+              'Assess carer strain and offer support: respite options, services and a review',
+              'Tell her to drink more coffee',
+              'Ask her to keep a diary for six months',
+            ],
+            optionsAr: [
+              'لا شيء — ليست المريضة',
+              'قيّم إجهاد مقدم الرعاية واعرض الدعم: خيارات الرعاية المؤقتة والخدمات ومراجعة',
+              'قل لها أن تشرب مزيداً من القهوة',
+              'اطلب منها تسجيل يوميات لستة أشهر',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Carers are part of the care system: carer exhaustion predicts breakdown of care and harm to both people. Assessing strain and arranging respite and support services protects the patient as well as the carer.',
+            explanationAr:
+              'مقدمو الرعاية جزء من نظام الرعاية: إنهاكهم ينبئ بانهيار الرعاية وضرر للطرفين. تقييم الإجهاد وترتيب الرعاية المؤقتة وخدمات الدعم يحمي المريض ومقدم الرعاية معاً.',
+          },
+          {
+            id: 'home-q07',
+            draft: true,
+            question: 'Which change in an older person living at home should trigger escalation rather than a routine note?',
+            questionAr: 'أي تغير في مسن يعيش في منزله يجب أن يستدعي تصعيداً لا مجرد ملاحظة روتينية؟',
+            options: [
+              'A new hobby',
+              'New confusion, repeated falls or clearly reduced intake',
+              'A new television',
+              'A preference for earlier meals',
+            ],
+            optionsAr: [
+              'هواية جديدة',
+              'تشوش جديد أو سقوط متكرر أو نقص واضح في المدخول',
+              'تلفاز جديد',
+              'تفضيل وجبات أبكر',
+            ],
+            correctIndex: 1,
+            explanation:
+              'New confusion, repeated falls and reduced eating or drinking are deterioration signals — infection, medication problems, dehydration or stroke sit behind them. They are escalated for review, not filed.',
+            explanationAr:
+              'التشوش الجديد والسقوط المتكرر ونقص الأكل أو الشرب إشارات تدهور — عدوى أو مشاكل أدوية أو جفاف أو سكتة تكمن خلفها. تُصعَّد للمراجعة ولا تُؤرشف.',
+          },
+          {
+            id: 'home-q08',
+            draft: true,
+            question: 'When reviewing medicines in a patient’s home, the nurse checks what?',
+            questionAr: 'عند مراجعة الأدوية في منزل مريض، ماذا تفحص الممرضة؟',
+            options: [
+              'Only the number of tablets left',
+              'Storage, expiry dates, understanding of each medicine and how doses are actually taken',
+              'The brand of pill box',
+              'Whether the chemist is nearby',
+            ],
+            optionsAr: [
+              'عدد الأقراص المتبقية فقط',
+              'التخزين وتواريخ الانتهاء وفهم كل دواء وكيف تُؤخذ الجرعات فعلاً',
+              'ماركة علبة الحبوب',
+              'قرب الصيدلية',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Home medicines management checks the reality: correct storage (insulin in the fridge, sprays away from heat), expiry dates, whether the patient understands each medicine, and how doses are really taken versus prescribed.',
+            explanationAr:
+              'إدارة الأدوية المنزلية تفحص الواقع: التخزين الصحيح (الإنسولين في الثلاجة والبخاخات بعيداً عن الحرارة) وتواريخ الانتهاء وفهم المريض لكل دواء وكيف تُؤخذ الجرعات فعلاً مقارنة بالموصوف.',
+          },
+          {
+            id: 'home-q09',
+            draft: true,
+            question: 'Which simple home changes most reduce an older person’s risk of falls?',
+            questionAr: 'أي تغييرات منزلية بسيطة تخفض أكثر خطر سقوط المسن؟',
+            options: [
+              'Loose rugs, dim halls and no handrails left as they are',
+              'Securing rugs, good lighting, clear walkways and handrails on stairs',
+              'Locking the bathroom door from inside',
+              'Raising the bed as high as possible',
+            ],
+            optionsAr: [
+              'إبقاء السجاد المنزلق والممرات الخافتة بلا درابزين كما هي',
+              'تثبيت السجاد وإضاءة جيدة وممرات خالية ودرابزين على السلالم',
+              'قفل باب الحمام من الداخل',
+              'رفع السرير لأعلى مستوى ممكن',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Most home falls are environmental: loose rugs, poor lighting, clutter and stairs without rails. Securing rugs, lighting halls and stairs, clearing walkways and fitting handrails are cheap fixes that prevent fractures.',
+            explanationAr:
+              'معظم السقطات المنزلية بيئية: سجاد منزلق وإضاءة ضعيفة وفوضى وسلالم بلا درابزين. تثبيت السجاد وإنارة الممرات والسلالم وإخلاء الممرات وتركيب درابزين إصلاحات رخيصة تمنع الكسور.',
+          },
+          {
+            id: 'home-q10',
+            draft: true,
+            question: 'If a nurse arrives at a home and finds a situation that feels unsafe — aggression, weapons or intoxication — the correct action is what?',
+            questionAr: 'إذا وصلت الممرضة لمنزل ووجدت موقفاً يبدو غير آمن — عدوانية أو أسلحة أو سكر — فما التصرف الصحيح؟',
+            options: [
+              'Complete the visit quickly',
+              'Leave and report it through the lone-working policy',
+              'Call the patient’s family to calm things down',
+              'Wait in the car until it settles',
+            ],
+            optionsAr: [
+              'أكمل الزيارة بسرعة',
+              'غادِر وأبلغ وفق سياسة العمل الفردي',
+              'اتصل بأسرة المريض لتهدئة الأمور',
+              'انتظر في السيارة حتى يهدأ',
+            ],
+            correctIndex: 1,
+            explanation:
+              'The lone-working policy is explicit: if a situation feels unsafe, leave and report. The visit can be re-planned with support or a different approach; no clinical task justifies staying in danger.',
+            explanationAr:
+              'سياسة العمل الفردي صريحة: إن بدا الموقف غير آمن فغادر وأبلغ. يمكن إعادة تخطيط الزيارة بدعم أو نهج مختلف؛ ولا مهمة كلينيكية تبرر البقاء في خطر.',
           },
         ],
       },

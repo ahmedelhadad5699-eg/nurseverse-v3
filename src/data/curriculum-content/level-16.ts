@@ -6812,6 +6812,40 @@ const AUTHORED: AuthoredLesson[] = [
           'لوم الأخير في السلسلة يخفي الأسباب الأولية',
         ],
       },
+      {
+        t: 'Barriers and defences that catch errors',
+        tAr: 'الحواجز والدفاعات التي تصيد الأخطاء',
+        draft: true,
+        en: 'No single barrier catches every error, so hospitals stack them. Barcode medication administration matches the patient\'s wristband to the drug and the order before a dose is given. Smart infusion pumps carry drug libraries with soft and hard dose limits. Tall-man lettering (such as predniSONE versus prednisoLONE) and separate storage pull look-alike medicines apart. Independent double checks place two clinicians on high-alert doses. Each barrier has holes — barcode workarounds, alarm fatigue — which is why the last barrier is always the clinician at the bedside: if anything about a dose surprises you, stop and resolve the surprise before giving it.',
+        ar: 'لا يصيد حاجز واحد كل خطأ لذا تكدّس المستشفيات الحواجز. إعطاء الدواء بالباركود يطابق سوار المريض مع الدواء والأمر قبل إعطاء الجرعة. المضخات الذكية تحمل مكتبات أدوية بحدود جرعات مرنة وصارمة. كتابة الأحرف البارزة والتخزين المنفصل يفرقان الأدوية المتشابهة. والفحص المزدوج المستقل يضع ممارسَين على الجرعات عالية الخطورة. لكل حاجز ثغرات — التفافات الباركود وإجهاد الإنذارات — ولهذا الحاجز الأخير دائماً هو الممارس عند السرير: إن فاجأك شيء في جرعة فتوقف وحلّ المفاجأة قبل الإعطاء.',
+        kp: [
+          'Stacked defences: barcodes, smart pumps, tall-man lettering, double checks',
+          'Every barrier has holes — workarounds and alarm fatigue',
+          'The last barrier is the clinician: stop when surprised',
+        ],
+        kpAr: [
+          'دفاعات مكدسة: الباركود والمضخات الذكية والأحرف البارزة والفحص المزدوج',
+          'لكل حاجز ثغرات — الالتفافات وإجهاد الإنذارات',
+          'الحاجز الأخير هو الممارس: توقف عند أي مفاجأة',
+        ],
+      },
+      {
+        t: 'Reporting, near misses and just culture',
+        tAr: 'الإبلاغ والأخطاء الوشيكة وثقافة العدل',
+        draft: true,
+        en: 'An error that is hidden repeats; an error that is reported teaches. Report every error and every near miss — the dose caught at the bedside is as valuable as the one that reached the patient, because both reveal the same weak barrier. A just culture separates human error (console, support, redesign the system) from reckless behaviour (accountability), so staff keep reporting instead of hiding. Reports feed root cause analysis: not who failed, but which step in the process allowed the failure. Nurses file most medication reports not because they err most but because they are the final checkpoint — the last chance to catch everyone else\'s error too.',
+        ar: 'الخطأ المخفي يتكرر والمبلَّغ عنه يعلّم. أبلغ عن كل خطأ وكل خطأ وشيك — الجرعة التي أُمسكت عند السرير بقيمة التي وصلت للمريض لأن كليهما يكشف الحاجز الضعيف نفسه. ثقافة العدل تفصل الخطأ البشري (مواساة ودعم وإعادة تصميم النظام) عن السلوك المتهور (مساءلة) ليستمر الموظفون في الإبلاغ بدل الإخفاء. تغذي البلاغات تحليل الجذور: ليس من أخطأ بل أي خطوة في العملية سمحت بالخطأ. يقدّم الممرضون معظم بلاغات الأدوية لا لأنهم الأكثر خطأً بل لأنهم نقطة التفتيش الأخيرة — الفرصة الأخيرة لصيد أخطاء الجميع أيضاً.',
+        kp: [
+          'Report near misses as well as errors — same weak barrier',
+          'Just culture: system redesign for error, accountability for recklessness',
+          'Nurses are the final checkpoint, not the main source of error',
+        ],
+        kpAr: [
+          'أبلغ عن الأخطاء الوشيكة كما الأخطاء — نفس الحاجز الضعيف',
+          'ثقافة العدل: إعادة تصميم للخطأ ومساءلة للتهور',
+          'الممرضون نقطة التفتيش الأخيرة لا المصدر الرئيسي للخطأ',
+        ],
+      },
     ],
     qs: [
       {

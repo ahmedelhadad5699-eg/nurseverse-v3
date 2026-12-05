@@ -303,6 +303,44 @@ export const LESSONS: Lesson[] = [
           'Kussmaul breathing compensates for metabolic acidosis',
         ],
       },
+      {
+        title: 'Oxygen delivery devices',
+        titleAr: 'أجهزة إيصال الأكسجين',
+        draft: true,
+        bodyEn:
+          'Match the device to the need. Nasal cannula gives low-flow oxygen (about 24-40% at 1-6 litres per minute) and lets the patient talk and eat. A simple face mask gives moderate flow (about 40-60% at 5-10 litres per minute); never run it below 5 litres, or exhaled carbon dioxide is rebreathed. A non-rebreather mask with a reservoir bag delivers high concentrations (60% or more at 10-15 litres per minute) for the seriously hypoxic patient. Whatever the device, titrate to the prescribed saturation target, keep the tubing unkinked, and watch the patient, not the number: rising work of breathing means escalate even when the saturation still reads acceptable.',
+        bodyAr:
+          'طابق الجهاز مع الحاجة. القنية الأنفية تعطي تدفقاً منخفضاً (نحو 24-40% عند 1-6 لتر/دقيقة) وتسمح للمريض بالكلام والأكل. القناع البسيط يعطي تدفقاً متوسطاً (نحو 40-60% عند 5-10 لتر/دقيقة) ولا تشغّله أبداً تحت 5 لترات حتى لا يُعاد استنشاق ثاني أكسيد الكربون. قناع عدم إعادة الاستنشاق بكيس خزان يعطي تركيزات عالية (60% أو أكثر عند 10-15 لتر/دقيقة) للمريض شديد نقص الأكسجة. مع أي جهاز: عايِر للهدف الموصوف، وأبقِ الأنبوب غير معقود، وراقب المريض لا الرقم: ازدياد جهد التنفس يعني التصعيد حتى لو كان التشبع مقبولاً.',
+        keyPoints: [
+          'Cannula 24-40%, simple mask 40-60%, non-rebreather 60%+',
+          'Never run a simple mask below 5 L/min',
+          'Watch the work of breathing, not only the number',
+        ],
+        keyPointsAr: [
+          'القنية 24-40% والقناع البسيط 40-60% وقناع عدم إعادة الاستنشاق 60% فأكثر',
+          'لا تشغّل القناع البسيط تحت 5 لتر/دقيقة أبداً',
+          'راقب جهد التنفس لا الرقم وحده',
+        ],
+      },
+      {
+        title: 'Reading an ABG step by step',
+        titleAr: 'قراءة غازات الدم الشرياني خطوة بخطوة',
+        draft: true,
+        bodyEn:
+          'Read an arterial blood gas in a fixed order. First pH (7.35-7.45): below is acidaemia, above is alkalaemia. Second, carbon dioxide (35-45 mmHg), the respiratory lever: high CO2 with low pH is respiratory acidosis, as in hypoventilation. Third, bicarbonate (22-26 mEq/L), the metabolic lever: low bicarbonate with low pH is metabolic acidosis, as in DKA. Finally oxygen: PaO2 tells you about oxygenation, not about the acid-base problem. When the two levers point in opposite directions, the body is compensating. Always interpret the numbers beside the patient — a mild-looking gas in a tiring patient can precede collapse.',
+        bodyAr:
+          'اقرأ غازات الدم الشرياني بترتيب ثابت. أولاً pH (7.35-7.45): الأقل حماض دموي والأعلى قلاء. ثانياً ثاني أكسيد الكربون (35-45 ملم زئبق) وهو ذراع التنفس: ارتفاعه مع انخفاض pH حماض تنفسي كما في نقص التهوية. ثالثاً البيكربونات (22-26 ملي مكافئ/لتر) وهي الذراع الاستقلابية: انخفاضها مع انخفاض pH حماض استقلابي كما في الحماض الكيتوني. أخيراً الأكسجين: PaO2 يخبرك عن الأكسجة لا عن مشكلة الحموضة. عندما يشير الذراعان لاتجاهين متعاكسين فالجسم يعوّض. فسّر الأرقام دائماً بجانب المريض — فغازات تبدو خفيفة في مريض منهك قد تسبق الانهيار.',
+        keyPoints: [
+          'Order: pH, then CO2 (respiratory), then bicarbonate (metabolic), then oxygen',
+          'High CO2 + low pH = respiratory acidosis; low bicarbonate + low pH = metabolic',
+          'Interpret numbers beside the patient, not alone',
+        ],
+        keyPointsAr: [
+          'الترتيب: pH ثم ثاني أكسيد الكربون ثم البيكربونات ثم الأكسجين',
+          'CO2 مرتفع مع pH منخفض = حماض تنفسي؛ بيكربونات منخفضة مع pH منخفض = استقلابي',
+          'فسّر الأرقام بجانب المريض لا وحدها',
+        ],
+      },
     ],
   },
   {
@@ -634,6 +672,44 @@ export const LESSONS: Lesson[] = [
           'High potassium: peaked T waves, wide QRS',
           'Low potassium: flattened T waves, U wave, arrhythmia',
           'In DKA, link every T-wave change to the potassium result',
+        ],
+      },
+      {
+        title: 'A systematic strip read in six steps',
+        titleAr: 'قراءة الشريط بانتظام في ست خطوات',
+        draft: true,
+        bodyEn:
+          'Read every strip in the same order so nothing is skipped. Rate: count the large boxes between R waves (300 divided by the number of boxes) or count complexes in six seconds and multiply by ten. Rhythm: are the R-R intervals regular? P waves: is there one before every QRS, and does it look the same each time? PR interval: normal is 0.12 to 0.20 seconds (three to five small boxes). QRS: narrow is under 0.12 seconds; wide means ventricular origin or a block. QT: prolongation raises the risk of dangerous rhythms, and many drugs lengthen it. Write the six findings down; a pattern you cannot name still has measurements you can report.',
+        bodyAr:
+          'اقرأ كل شريط بالترتيب نفسه حتى لا يُفوتك شيء. المعدل: عدّ المربعات الكبيرة بين موجات R (300 مقسومة على عددها) أو عدّ الموجات في ست ثوانٍ واضرب في عشرة. النظم: هل الفواصل بين R منتظمة؟ موجات P: هل توجد واحدة قبل كل QRS وبنفس الشكل؟ فترة PR: الطبيعي 0.12 إلى 0.20 ثانية. QRS: الضيق أقل من 0.12 ثانية والواسع يعني منشأ بطينياً أو حصاراً. QT: إطالته ترفع خطر النظم الخطيرة وكثير من الأدوية تطيله. سجّل النتائج الست؛ فحتى نمط لا تستطيع تسميته له قياسات يمكنك الإبلاغ عنها.',
+        keyPoints: [
+          'Six steps: rate, rhythm, P waves, PR, QRS, QT',
+          'Rate shortcut: 300 divided by large boxes between R waves',
+          'Report measurements even when you cannot name the rhythm',
+        ],
+        keyPointsAr: [
+          'ست خطوات: المعدل والنظم وموجات P وPR وQRS وQT',
+          'اختصار المعدل: 300 على عدد المربعات الكبيرة',
+          'أبلغ بالقياسات حتى لو لم تعرف اسم النظم',
+        ],
+      },
+      {
+        title: 'ST changes and when to escalate',
+        titleAr: 'تغيرات مقطع ST ومتى تصعّد',
+        draft: true,
+        bodyEn:
+          'The ST segment should sit flat on the baseline. Elevation in two neighbouring leads suggests acute injury — treat it as a heart attack until proven otherwise: call the medical team or activate the chest pain pathway, get a 12-lead ECG, give oxygen only if saturation is low, and prepare for reperfusion decisions. Depression or new T-wave inversion suggests ischaemia and still needs urgent review. Do not wait for the full picture in a patient with chest pain: time is myocardium, and the nurse who recognises and escalates a changing ST segment saves the heart.',
+        bodyAr:
+          'يجب أن يستقر مقطع ST على خط الأساس. ارتفاعه في إطلالتين متجاورتين يوحي بإصابة حادة — عامله كاحتشاء قلب حتى يثبت العكس: نادِ الفريق الطبي أو فعّل مسار ألم الصدر، واطلب رسم قلب باثني عشر اتجاهاً، وأعطِ الأكسجين فقط إن كان التشبع منخفضاً، وجهّز لقرارات إعادة التروية. انخفاض ST أو انقلاب موجة T الجديد يوحي بالإقفار ويحتاج مراجعة عاجلة. لا تنتظر اكتمال الصورة مع مريض ألم صدر: الوقت عضلة قلب، والممرض الذي يتعرف على تغير ST ويصعّده ينقذ القلب.',
+        keyPoints: [
+          'ST elevation in two neighbouring leads: treat as a heart attack',
+          'Activate the chest pain pathway; 12-lead ECG now',
+          'Time is myocardium — escalate, do not wait',
+        ],
+        keyPointsAr: [
+          'ارتفاع ST في إطلالتين متجاورتين: عامله كاحتشاء',
+          'فعّل مسار ألم الصدر واطلب رسم قلب بـ12 اتجاهاً فوراً',
+          'الوقت عضلة قلب — صعّد ولا تنتظر',
         ],
       },
     ],

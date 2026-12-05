@@ -34,11 +34,11 @@ describe('SPECIALTY_TRACKS — Wave-1 and Wave-2 tracks', () => {
     }
   });
 
-  it('every track has exactly 2 lessons, 1 quiz set of 4 and 1 deck of 6', () => {
+  it('every track has exactly 2 lessons, at least one quiz set of 4+ and 1 deck of 6', () => {
     for (const track of SPECIALTY_TRACKS) {
       expect(track.lessons).toHaveLength(2);
       expect(track.quizSets).toHaveLength(1);
-      expect(track.quizSets[0].questions).toHaveLength(4);
+      expect(track.quizSets[0].questions.length).toBeGreaterThanOrEqual(4);
       expect(track.decks).toHaveLength(1);
       expect(track.decks[0].cards).toHaveLength(6);
     }
@@ -56,7 +56,7 @@ describe('SPECIALTY_TRACKS — Wave-1 and Wave-2 tracks', () => {
     );
     const cards = SPECIALTY_TRACKS.flatMap((t) => t.decks.flatMap((d) => d.cards));
     expect(lessons).toHaveLength(20);
-    expect(questions).toHaveLength(40);
+    expect(questions).toHaveLength(100);
     expect(cards).toHaveLength(60);
   });
 });

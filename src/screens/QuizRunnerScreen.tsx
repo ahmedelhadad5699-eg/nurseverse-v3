@@ -217,6 +217,13 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
           </View>
         </View>
         <Text style={{ color: UI.muted, fontSize: 12.5, marginTop: 10 }}>{`${quiz.title} · Question ${index + 1} of ${total} · Score so far: ${score}`}</Text>
+        {question.draft ? (
+          <View style={{ flexDirection: 'row', marginTop: 6 }}>
+            <View style={{ backgroundColor: 'rgba(255,176,32,0.14)', borderColor: 'rgba(255,176,32,0.5)', borderWidth: 1, borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 }}>
+              <Text style={{ color: '#FFB020', fontSize: 11, fontWeight: '800' }}>DRAFT — needs clinician review</Text>
+            </View>
+          </View>
+        ) : null}
 
         <Text style={{ color: UI.text, fontSize: 21, fontWeight: '800', lineHeight: 29, marginTop: 14 }}>{question.question}</Text>
         {question.questionAr ? <Text style={{ color: UI.muted, fontSize: 15, lineHeight: 24, textAlign: 'right', marginTop: 8 }}>{question.questionAr}</Text> : null}

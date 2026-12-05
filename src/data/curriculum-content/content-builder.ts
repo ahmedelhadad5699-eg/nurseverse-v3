@@ -37,6 +37,8 @@ export interface AuthoredSection {
   kp: string[];
   /** Key points, Arabic (3). */
   kpAr: string[];
+  /** New clinical text awaiting clinician review: rendered with a DRAFT badge. */
+  draft?: boolean;
 }
 
 /** One authored question. */
@@ -123,6 +125,7 @@ function buildLesson(authored: AuthoredLesson, index: CurriculumLesson[]): Lesso
     bodyAr: section.ar,
     keyPoints: section.kp,
     keyPointsAr: section.kpAr,
+    draft: section.draft,
   }));
   return {
     id: meta.id,

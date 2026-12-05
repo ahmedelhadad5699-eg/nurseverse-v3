@@ -57,9 +57,9 @@ export function checkLevelContent({ level, lessons, quizzes, index }: LevelCheck
       }
     });
 
-    it('gives every lesson four bilingual sections with key points', () => {
+    it('gives every lesson at least four bilingual sections with key points', () => {
       for (const lesson of lessons) {
-        expect(lesson.sections).toHaveLength(4);
+        expect(lesson.sections.length).toBeGreaterThanOrEqual(4);
         expect(lesson.subtitle.trim().length).toBeGreaterThan(10);
         expect((lesson.subtitleAr ?? '').trim().length).toBeGreaterThan(10);
         for (const section of lesson.sections) {

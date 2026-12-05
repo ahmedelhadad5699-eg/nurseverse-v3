@@ -112,6 +112,8 @@ export interface CurriculumLesson {
 
 export interface QuizQuestion {
   id: string;
+  /** New question awaiting clinician review: rendered with a DRAFT badge. */
+  draft?: boolean;
   question: string;
   questionAr?: string;
   options: string[];

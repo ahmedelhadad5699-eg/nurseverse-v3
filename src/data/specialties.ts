@@ -82,6 +82,44 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
               'صعّد بـ SBAR ووثّق من اتصلت به والوقت',
             ],
           },
+          {
+            title: 'Airway and breathing in depth',
+            titleAr: 'مجرى الهواء والتنفس بعمق',
+            draft: true,
+            bodyEn:
+              'At the airway step, look, listen and feel: partial obstruction gurgles or snores, complete obstruction is silent, and a talking patient has a patent airway for now. Simple manoeuvres — head tilt-chin lift or jaw thrust when spinal injury is possible — open most obstructed airways, and suction clears secretions you can see. At breathing, count the rate for a full minute, watch the work of breathing, and measure saturation; give oxygen to reach the prescribed target, commonly 94-98%, and 88-92% for patients at risk of carbon dioxide retention such as severe COPD. Escalate early: a rising respiratory rate is the single most sensitive warning sign of deterioration.',
+            bodyAr:
+              'في خطوة مجرى الهواء انظر واسمع واجس: الانسداد الجزئي يُسمع غرغرة أو شخيراً، والكامل صامت، والمريض المتكلم مجرى هوائه سالك حالياً. المناورات البسيطة — إمالة الرأس مع رفع الذقن أو دفع الفك عند احتمال إصابة العمود الفقري — تفتح معظم المجاري المسدودة، والشفط يزيل الإفرازات المرئية. في التنفس عدّ المعدل لدقيقة كاملة وراقب جهد التنفس وقس التشبع؛ أعطِ الأكسجين للهدف الموصوف، غالباً 94-98%، و88-92% لمرضى خطر احتباس ثاني أكسيد الكربون كالانسداد الرئوي المزمن الشديد. صعّد مبكراً: ارتفاع معدل التنفس أوضح علامة إنذار للتدهور.',
+            keyPoints: [
+              'Silent chest or gurgling means airway trouble',
+              'Oxygen targets: usually 94-98%, 88-92% if CO2 retention risk',
+              'Rising respiratory rate is the most sensitive deterioration sign',
+            ],
+            keyPointsAr: [
+              'الصدر الصامت أو الغرغرة يعنيان مشكلة في مجرى الهواء',
+              'أهداف الأكسجين: عادة 94-98% و88-92% عند خطر احتباس ثاني أكسيد الكربون',
+              'ارتفاع معدل التنفس أوضح علامة إنذار مبكر',
+            ],
+          },
+          {
+            title: 'Circulation, disability and exposure in depth',
+            titleAr: 'الدورة والإعاقة والكشف بعمق',
+            draft: true,
+            bodyEn:
+              'Circulation: feel the pulse rate and character, measure blood pressure, check capillary refill (over two seconds is abnormal) and look for bleeding or cool, mottled skin; gain IV access and send bloods as ordered. Disability: assess consciousness with AVPU or GCS, check pupils for size and reaction, and always check blood glucose in any confused or unconscious patient — hypoglycaemia imitates stroke and kills quietly. Exposure: examine head to toe, including the back, then cover the patient, because a warm patient keeps blood clotting and a hidden wound keeps bleeding. Chart every number with its time; trends save lives more than single readings.',
+            bodyAr:
+              'الدورة: اجس معدل النبض وصفته وقس الضغط وافحص إعادة الامتلاء الشعري (أكثر من ثانيتين غير طبيعي) وابحث عن نزيف أو جلد بارد مبقع، وافتح وريداً وأرسل التحاليل المطلوبة. الإعاقة: قيّم الوعي بـAVPU أو GCS وافحص الحدقتين، وقس سكر الدم دائماً في أي مريض مشوش أو فاقد للوعي — فهبوط السكر يقلد السكتة ويقتل بصمت. الكشف: افحص من الرأس إلى القدم بما فيها الظهر ثم غطِّ المريض، فالدفء يحفظ التجلط والجرح المخفي يستمر بالنزيف. سجّل كل رقم مع وقته؛ فالاتجاهات تنقذ الأرواح أكثر من القراءات المفردة.',
+            keyPoints: [
+              'Capillary refill over 2 seconds is abnormal',
+              'Always check glucose in altered consciousness',
+              'Record every value with its time — trends matter most',
+            ],
+            keyPointsAr: [
+              'إعادة الامتلاء الشعري فوق ثانيتين غير طبيعية',
+              'افحص سكر الدم دائماً عند تغير الوعي',
+              'سجّل كل قيمة مع وقتها — الاتجاهات أهم',
+            ],
+          },
         ],
       },
       {
@@ -139,8 +177,8 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
         id: 'icu-quiz-01',
         title: 'Critical Care Quiz',
         titleAr: 'اختبار العناية المركزة',
-        description: '4 questions on ABCDE assessment, early warning and ventilation basics.',
-        descriptionAr: '4 أسئلة عن تقييم ABCDE والإنذار المبكر وأساسيات التنفس الصناعي.',
+        description: '10 questions on ABCDE assessment, early warning and ventilation basics.',
+        descriptionAr: '10 أسئلة عن تقييم ABCDE والإنذار المبكر وأساسيات التنفس الصناعي.',
         category: 'Specialty Quiz',
         level: 5,
         questions: [
@@ -221,6 +259,144 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
               'A score never replaces clinical judgement. A change from baseline or a worried family is a reason to escalate with SBAR immediately.',
             explanationAr:
               'الدرجة لا تحل محل الحكم السريري أبداً. التغير عن الأساس أو قلق الأسرة سبب للتصعيد بـ SBAR فوراً.',
+          },
+          {
+            id: 'icu-q05',
+            draft: true,
+            question: 'In the ABCDE approach, what does the nurse assess and fix first?',
+            questionAr: 'في منهج ABCDE، ماذا يقيّم الممرض ويعالج أولاً؟',
+            options: [
+              'Breathing and oxygen saturation',
+              'Airway',
+              'Circulation and blood pressure',
+              'Disability and glucose',
+            ],
+            optionsAr: [
+              'التنفس وتشبع الأكسجين',
+              'مجرى الهواء',
+              'الدورة الدموية وضغط الدم',
+              'الإعاقة وسكر الدم',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Problems are corrected in the order that kills fastest, and that order is Airway, Breathing, Circulation, Disability, Exposure. A blocked airway ends everything downstream, so it is always assessed and fixed first.',
+            explanationAr:
+              'تُصحح المشاكل بالترتيب الأسرع قتلاً: مجرى الهواء ثم التنفس ثم الدورة ثم الإعاقة ثم الكشف. مجرى الهواء المسدود ينهي كل ما بعده، لذا يُقيّم ويُعالج أولاً دائماً.',
+          },
+          {
+            id: 'icu-q06',
+            draft: true,
+            question: 'What is the usual prescribed oxygen saturation target for a patient with severe COPD at risk of carbon dioxide retention?',
+            questionAr: 'ما الهدف الموصوف المعتاد لتشبع الأكسجين لمريض انسداد رئوي مزمن شديد معرض لاحتباس ثاني أكسيد الكربون؟',
+            options: [
+              '100% at all times',
+              '94-98%',
+              '88-92%',
+              'As high as the mask can deliver',
+            ],
+            optionsAr: [
+              '100% دائماً',
+              '94-98%',
+              '88-92%',
+              'أعلى ما يستطيع القناع إيصاله',
+            ],
+            correctIndex: 2,
+            explanation:
+              'Patients at risk of carbon dioxide retention are commonly prescribed 88-92%, because uncontrolled high-flow oxygen can worsen retention. Most other patients target 94-98%.',
+            explanationAr:
+              'المرضى المعرضون لاحتباس ثاني أكسيد الكربون يُوصف لهم غالباً 88-92% لأن الأكسجين العالي غير المضبوط قد يزيد الاحتباس. معظم المرضى الآخرين هدفهم 94-98%.',
+          },
+          {
+            id: 'icu-q07',
+            draft: true,
+            question: 'During the circulation step, a capillary refill time of four seconds means what?',
+            questionAr: 'أثناء خطوة الدورة الدموية، ماذا تعني إعادة امتلاء شعري لأربع ثوانٍ؟',
+            options: [
+              'Normal perfusion',
+              'Abnormal — suggests poor perfusion or shock',
+              'A nail-bed problem only',
+              'A reason to recheck in an hour',
+            ],
+            optionsAr: [
+              'تروية طبيعية',
+              'غير طبيعي — يوحي بضعف التروية أو الصدمة',
+              'مشكلة في فراش الظفر فقط',
+              'سبب لإعادة الفحص بعد ساعة',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Capillary refill over two seconds is abnormal and suggests poor peripheral perfusion, as in shock or hypovolaemia. It is reported and trended with pulse, blood pressure and urine output.',
+            explanationAr:
+              'إعادة الامتلاء الشعري فوق ثانيتين غير طبيعية وتوحي بضعف التروية الطرفية كما في الصدمة أو نقص الحجم. تُبلَّغ وتُتابع مع النبض والضغط وكمية البول.',
+          },
+          {
+            id: 'icu-q08',
+            draft: true,
+            question: 'A confused patient is brought in. Alongside airway, breathing and circulation, which bedside test is always part of the disability step?',
+            questionAr: 'أُحضر مريض مشوش. بجانب مجرى الهواء والتنفس والدورة، أي فحص سريري يكون دائماً جزءاً من خطوة الإعاقة؟',
+            options: [
+              'Blood glucose',
+              'Chest X-ray',
+              'Full blood count',
+              'Urinalysis',
+            ],
+            optionsAr: [
+              'سكر الدم',
+              'أشعة صدر',
+              'صورة دم كاملة',
+              'تحليل بول',
+            ],
+            correctIndex: 0,
+            explanation:
+              'Hypoglycaemia imitates stroke and other brain emergencies and kills quietly, so blood glucose is checked in every confused or unconscious patient during the disability step.',
+            explanationAr:
+              'هبوط السكر يقلد السكتة وطوارئ الدماغ الأخرى ويقتل بصمت، لذا يُقاس سكر الدم في كل مريض مشوش أو فاقد للوعي خلال خطوة الإعاقة.',
+          },
+          {
+            id: 'icu-q09',
+            draft: true,
+            question: 'Which single observation is usually the earliest and most sensitive sign that a ward patient is deteriorating?',
+            questionAr: 'أي ملاحظة مفردة تكون غالباً أوضح وأدق علامة مبكرة على تدهور مريض في الجناح؟',
+            options: [
+              'Falling blood pressure',
+              'Rising respiratory rate',
+              'Low-grade fever',
+              'Reduced appetite',
+            ],
+            optionsAr: [
+              'هبوط ضغط الدم',
+              'ارتفاع معدل التنفس',
+              'حمى خفيفة',
+              'ضعف الشهية',
+            ],
+            correctIndex: 1,
+            explanation:
+              'The respiratory rate rises hours before blood pressure falls in most deterioration. It is the observation most often missed and the one early-warning scores weight most heavily.',
+            explanationAr:
+              'معدل التنفس يرتفع قبل هبوط الضغط بساعات في معظم حالات التدهور. وهو الملاحظة الأكثر إغفالاً والأثقل وزناً في درجات الإنذار المبكر.',
+          },
+          {
+            id: 'icu-q10',
+            draft: true,
+            question: 'A ventilated patient suddenly shows high airway pressures. What does the nurse do first?',
+            questionAr: 'مريض على التنفس الصناعي تظهر لديه فجأة ضغوط مجرى هوائي مرتفعة. ما أول ما يفعله الممرض؟',
+            options: [
+              'Silence the alarm and watch for a minute',
+              'Increase the pressure limit on the ventilator',
+              'Assess the patient and check the tubing for kinks or secretions',
+              'Reduce the oxygen concentration',
+            ],
+            optionsAr: [
+              'اكتم الإنذار وراقب دقيقة',
+              'ارفع حد الضغط على الجهاز',
+              'قيّم المريض وافحص الأنابيب عن التواءات أو إفرازات',
+              'خفّض تركيز الأكسجين',
+            ],
+            correctIndex: 2,
+            explanation:
+              'Treat the patient, not the alarm: high pressures usually mean kinked tubing, secretions, biting or a patient problem such as bronchospasm or pneumothorax. Look at the patient first, clear the tube, and escalate if it does not settle.',
+            explanationAr:
+              'عالج المريض لا الإنذار: الضغوط المرتفعة تعني غالباً انعقال الأنبوب أو إفرازات أو عضّاً أو مشكلة في المريض كالتشنج القصبي أو الاسترواح. انظر للمريض أولاً وصفِّ الأنبوب وصعّد إن لم يهدأ.',
           },
         ],
       },
@@ -427,8 +603,8 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
         id: 'emerg-quiz-01',
         title: 'Emergency Quiz',
         titleAr: 'اختبار الطوارئ',
-        description: '4 questions on triage levels, red flags and shock recognition.',
-        descriptionAr: '4 أسئلة عن مستويات الفرز وعلامات الخطر والتعرف على الصدمة.',
+        description: '10 questions on triage levels, red flags and shock recognition.',
+        descriptionAr: '10 أسئلة عن مستويات الفرز وعلامات الخطر والتعرف على الصدمة.',
         category: 'Specialty Quiz',
         level: 5,
         questions: [
@@ -499,6 +675,144 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
               'In early shock the body compensates with tachycardia and vasoconstriction, so blood pressure can stay normal. Hypotension is a late sign.',
             explanationAr:
               'في الصدمة المبكرة يعوّض الجسم بتسارع النبض وتضيّق الأوعية فيبقى الضغط طبيعياً. هبوط الضغط علامة متأخرة.',
+          },
+          {
+            id: 'emerg-q05',
+            draft: true,
+            question: 'In a five-level triage system, a patient in cardiac arrest belongs to which level?',
+            questionAr: 'في نظام فرز من خمسة مستويات، إلى أي مستوى ينتمي مريض توقف قلبه؟',
+            options: [
+              'Level 1 — resuscitation, immediate',
+              'Level 2 — emergent, minutes',
+              'Level 3 — urgent, hours',
+              'Level 5 — non-urgent',
+            ],
+            optionsAr: [
+              'المستوى 1 — إنعاش، فوري',
+              'المستوى 2 — طارئ، دقائق',
+              'المستوى 3 — عاجل، ساعات',
+              'المستوى 5 — غير عاجل',
+            ],
+            correctIndex: 0,
+            explanation:
+              'Level 1 is resuscitation: conditions that threaten life and need immediate care, such as cardiac arrest, blocked airway or uncontrolled bleeding.',
+            explanationAr:
+              'المستوى 1 هو الإنعاش: حالات تهدد الحياة وتحتاج رعاية فورية كتوقف القلب وانسداد مجرى الهواء والنزيف غير المسيطر.',
+          },
+          {
+            id: 'emerg-q06',
+            draft: true,
+            question: 'Triage sorts patients by what?',
+            questionAr: 'الفرز يرتب المرضى حسب ماذا؟',
+            options: [
+              'Order of arrival',
+              'Urgency of need',
+              'Age, oldest first',
+              'Ability to pay',
+            ],
+            optionsAr: [
+              'ترتيب الوصول',
+              'إلحاح الحاجة',
+              'العمر، الأكبر أولاً',
+              'القدرة على الدفع',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Triage sorts by how urgently patients need care, not by arrival order. In a crowded department the sickest patient may have arrived last, and triage exists to find them first.',
+            explanationAr:
+              'الفرز يرتب حسب إلحاح الحاجة للرعاية لا ترتيب الوصول. في القسم المزدحم قد يكون أخطر مريض آخر الواصلين، والفرز موجود ليجده أولاً.',
+          },
+          {
+            id: 'emerg-q07',
+            draft: true,
+            question: 'Which waiting-room change is a red flag that demands immediate re-triage?',
+            questionAr: 'أي تغير في غرفة الانتظار يُعد علامة حمراء تستوجب إعادة الفرز فوراً؟',
+            options: [
+              'The patient asks for water',
+              'New confusion in a waiting patient',
+              'A patient falls asleep in the chair',
+              'A relative asks how long the wait is',
+            ],
+            optionsAr: [
+              'المريض يطلب ماء',
+              'تشوش جديد في مريض منتظر',
+              'مريض ينام على الكرسي',
+              'قريب يسأل عن مدة الانتظار',
+            ],
+            correctIndex: 1,
+            explanation:
+              'New confusion, breathing difficulty, chest pain, stroke signs and uncontrolled bleeding are red flags that jump the queue. Waiting patients are reassessed on schedule and immediately when anyone voices concern.',
+            explanationAr:
+              'التشوش الجديد وصعوبة التنفس وألم الصدر وعلامات السكتة والنزيف غير المسيطر علامات حمراء تتجاوز الطابور. المنتظرون يُعاد تقييمهم في مواعيدهم وفوراً عند أي قلق.',
+          },
+          {
+            id: 'emerg-q08',
+            draft: true,
+            question: 'A triaged patient waiting with chest pain becomes pale, sweaty and drowsy. What happens next?',
+            questionAr: 'مريض فُرز وهو ينتظر بألم صدر أصبح شاحباً متعرقاً نعساً. ماذا يحدث تالياً؟',
+            options: [
+              'He keeps his original triage category',
+              'He is re-triaged and moved up immediately',
+              'He is given a chair further from the door',
+              'His details are updated at reception',
+            ],
+            optionsAr: [
+              'يحتفظ بفئة فرزه الأصلية',
+              'يُعاد فرزه ويُرفع فوراً',
+              'يُنقل لكرسي أبعد عن الباب',
+              'تُحدَّث بياناته عند الاستقبال',
+            ],
+            correctIndex: 2,
+            explanation:
+              'Triage is a snapshot and patients change. Deterioration in the waiting room — pallor, sweating, drowsiness with chest pain — means immediate re-triage and escalation, since chest pain can become arrest.',
+            explanationAr:
+              'الفرز لقطة لحظية والمرضى يتغيرون. التدهور في الانتظار — شحوب وتعرق ونعاس مع ألم صدر — يعني إعادة فرز وتصعيداً فورياً لأن ألم الصدر قد يصبح توقف قلب.',
+          },
+          {
+            id: 'emerg-q09',
+            draft: true,
+            question: 'In first response to suspected shock, after calling for help, the nurse prioritises what?',
+            questionAr: 'في الاستجابة الأولى لشك الصدمة، بعد طلب المساعدة، ما أولوية الممرض؟',
+            options: [
+              'A full head-to-toe examination',
+              'Airway, breathing and circulation, with the patient laid flat',
+              'A detailed medical history',
+              'Food and fluids to keep strength up',
+            ],
+            optionsAr: [
+              'فحص كامل من الرأس للقدم',
+              'مجرى الهواء والتنفس والدورة مع إضجاع المريض مستوياً',
+              'تاريخ طبي مفصل',
+              'طعام وشراب للحفاظ على القوة',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Shock care is ABCDE first: an open airway, supported breathing, circulation with IV access, control of any bleeding, and the patient kept flat and warm. Detailed history and examination follow stabilisation.',
+            explanationAr:
+              'رعاية الصدمة تبدأ بـABCDE: مجرى هواء مفتوح وتنفس مدعوم ودورة بفتح وريد والسيطرة على أي نزيف وإضجاع المريض مستوياً ودافئاً. التاريخ والفحص المفصلان يأتيان بعد التثبيت.',
+          },
+          {
+            id: 'emerg-q10',
+            draft: true,
+            question: 'A mother insists her quiet, listless child is "not himself", though his vital signs are borderline normal. What should the triage nurse do?',
+            questionAr: 'أم تصر أن طفلها الهادئ الخامل "ليس على طبيعته" رغم أن علاماته الحيوية على حدود الطبيعي. ماذا تفعل ممرضة الفرز؟',
+            options: [
+              'Reassure her the numbers are fine',
+              'Treat the parental concern as a red flag and look again carefully',
+              'Ask them to wait their turn',
+              'Book a clinic appointment for next week',
+            ],
+            optionsAr: [
+              'طمئنها أن الأرقام سليمة',
+              'عامل قلق الأهل كعلامة حمراء وأعد الفحص بعناية',
+              'اطلب منهم انتظار دورهم',
+              'احجز موعد عيادة للأسبوع القادم',
+            ],
+            correctIndex: 1,
+            explanation:
+              'A worried parent of a quiet child is a recognised red flag: carers know the baseline better than any chart. Concern from anyone — including non-clinical staff — is a reason to reassess immediately.',
+            explanationAr:
+              'قلق والد لطفل هادئ علامة حمراء معروفة: مقدمو الرعاية يعرفون خط الأساس أفضل من أي سجل. قلق أي شخص — حتى غير الكلينيكيين — سبب لإعادة التقييم فوراً.',
           },
         ],
       },
@@ -667,8 +981,8 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
         id: 'peds-quiz-01',
         title: 'Pediatrics Quiz',
         titleAr: 'اختبار طب الأطفال',
-        description: '4 questions on paediatric assessment, fever and dehydration.',
-        descriptionAr: '4 أسئلة عن تقييم الأطفال والحمى والجفاف.',
+        description: '10 questions on paediatric assessment, fever and dehydration.',
+        descriptionAr: '10 أسئلة عن تقييم الأطفال والحمى والجفاف.',
         category: 'Specialty Quiz',
         level: 5,
         questions: [
@@ -759,6 +1073,144 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
               'ORS replaces water and salts in the right balance. Sugary drinks and plain water alone do not, and can make diarrhoea worse.',
             explanationAr:
               'محلول ORS يعوّض الماء والأملاح بالتوازن الصحيح. أما المشروبات السكرية والماء وحده فلا، وقد تزيد الإسهال سوءاً.',
+          },
+          {
+            id: 'peds-q05',
+            draft: true,
+            question: 'Before giving any medicine to a child, the nurse must first confirm what?',
+            questionAr: 'قبل إعطاء أي دواء لطفل، ما الذي يجب أن يؤكده الممرض أولاً؟',
+            options: [
+              'The child’s favourite flavour',
+              'The child’s current weight in kilograms',
+              'The parents’ insurance status',
+              'The child’s school year',
+            ],
+            optionsAr: [
+              'النكهة المفضلة للطفل',
+              'وزن الطفل الحالي بالكيلوغرام',
+              'حالة تأمين الوالدين',
+              'الصف الدراسي للطفل',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Paediatric doses are calculated per kilogram, so an up-to-date measured weight is essential before dosing. Estimating weight from age alone is a recognised source of dangerous dosing errors.',
+            explanationAr:
+              'جرعات الأطفال تُحسب بالكيلوغرام، لذا الوزن المقاس الحديث ضروري قبل الجرعة. تقدير الوزن من العمر وحده مصدر معروف لأخطاء جرعات خطيرة.',
+          },
+          {
+            id: 'peds-q06',
+            draft: true,
+            question: 'Which set of findings suggests dehydration in a young child?',
+            questionAr: 'أي مجموعة نتائج توحي بالجفاف عند طفل صغير؟',
+            options: [
+              'Sunken eyes, dry mouth, few wet nappies, lethargy',
+              'High energy, moist mouth, frequent urination',
+              'Weight gain, oedema, bounding pulses',
+              'Rash, sneezing and itchy eyes',
+            ],
+            optionsAr: [
+              'عينان غائرتان وفم جاف وحفاضات مبللة قليلة وخمول',
+              'نشاط عالٍ وفم رطب وتبول متكرر',
+              'زيادة وزن ووذمة ونبضات واثبة',
+              'طفح وعطاس وحكة في العينين',
+            ],
+            correctIndex: 0,
+            explanation:
+              'Dehydration in children shows as sunken eyes and fontanelle, dry mucous membranes, reduced urine output (few wet nappies), lethargy and poor feeding. Urine output is one of the most reliable markers.',
+            explanationAr:
+              'يظهر الجفاف عند الأطفال بغور العينين واليافوخ وجفاف الأغشية المخاطية وقلة البول (حفاضات مبللة قليلة) والخمول وضعف الرضاعة. كمية البول من أصدق المؤشرات.',
+          },
+          {
+            id: 'peds-q07',
+            draft: true,
+            question: 'A two-month-old baby has a measured temperature of 38.2 °C. Why does this matter?',
+            questionAr: 'رضيع عمره شهران حرارته المقاسة 38.2 درجة. لماذا يهم هذا؟',
+            options: [
+              'It is normal for this age',
+              'Any fever in an infant under three months needs urgent medical review',
+              'It only matters above 40 °C',
+              'Fever this young is always teething',
+            ],
+            optionsAr: [
+              'هذا طبيعي في هذا العمر',
+              'أي حمى في رضيع دون ثلاثة أشهر تحتاج مراجعة طبية عاجلة',
+              'يهم فقط فوق 40 درجة',
+              'الحمى في هذا العمر دائماً بسبب التسنين',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Infants under three months have immature immunity and can hide serious bacterial infection behind non-specific signs. A fever of 38 °C or more in this age group is always escalated for urgent review.',
+            explanationAr:
+              'الرضع دون ثلاثة أشهر مناعتهم غير مكتملة وقد يخفون عدوى بكتيرية خطيرة خلف علامات غير نوعية. حمى 38 درجة أو أكثر في هذا العمر تُصعَّد دائماً لمراجعة عاجلة.',
+          },
+          {
+            id: 'peds-q08',
+            draft: true,
+            question: 'Compared with an adult, a normal resting heart rate for a toddler is what?',
+            questionAr: 'مقارنة بالبالغ، معدل نبض الراحة الطبيعي لطفل صغير يكون ماذا؟',
+            options: [
+              'Lower',
+              'About the same',
+              'Higher',
+              'Unmeasurable',
+            ],
+            optionsAr: [
+              'أقل',
+              'نحو نفس المعدل',
+              'أعلى',
+              'لا يمكن قياسه',
+            ],
+            correctIndex: 2,
+            explanation:
+              'Children run faster hearts and faster breathing than adults, and the normal range narrows as they grow. A toddler rate that would signal shock in an adult can be entirely normal — paediatric ranges must be used.',
+            explanationAr:
+              'قلوب الأطفال وتنفسهم أسرع من البالغين، والنطاق الطبيعي يضيق مع النمو. معدل يوحي بالصدمة عند بالغ قد يكون طبيعياً تماماً لطفل صغير — يجب استخدام نطاقات الأطفال.',
+          },
+          {
+            id: 'peds-q09',
+            draft: true,
+            question: 'When assessing circulation in a sick child, a capillary refill time over how many seconds is abnormal?',
+            questionAr: 'عند تقييم الدورة الدموية في طفل مريض، إعادة امتلاء شعري تتجاوز كم ثانية تُعد غير طبيعية؟',
+            options: [
+              'One second',
+              'Two seconds',
+              'Five seconds',
+              'Ten seconds',
+            ],
+            optionsAr: [
+              'ثانية واحدة',
+              'ثانيتان',
+              'خمس ثوانٍ',
+              'عشر ثوانٍ',
+            ],
+            correctIndex: 1,
+            explanation:
+              'As in adults, capillary refill over two seconds is abnormal in children and suggests poor perfusion, dehydration or shock. It is assessed with pulse, blood pressure, urine output and level of activity.',
+            explanationAr:
+              'كما في البالغين، إعادة الامتلاء الشعري فوق ثانيتين غير طبيعية عند الأطفال وتوحي بضعف التروية أو الجفاف أو الصدمة. تُقاس مع النبض والضغط والبول ومستوى النشاط.',
+          },
+          {
+            id: 'peds-q10',
+            draft: true,
+            question: 'Which single measure best tracks whether a dehydrated child is improving with treatment?',
+            questionAr: 'أي قياس مفرد يتتبع أفضل ما إذا كان الطفل المصاب بالجفاف يتحسن مع العلاج؟',
+            options: [
+              'Temperature',
+              'Urine output and weight',
+              'Appetite for sweets',
+              'Screen time',
+            ],
+            optionsAr: [
+              'الحرارة',
+              'كمية البول والوزن',
+              'الشهية للحلوى',
+              'وقت الشاشات',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Urine output and weight are the objective markers of hydration: rising wet nappies and weight moving back toward baseline show rehydration is working. Behaviour improves too, but it is subjective.',
+            explanationAr:
+              'كمية البول والوزن هما المؤشران الموضوعيان للترطيب: زيادة الحفاضات المبللة وعودة الوزن نحو الأساس تظهر نجاح المعالجة. السلوك يتحسن أيضاً لكنه ذاتي.',
           },
         ],
       },
@@ -927,8 +1379,8 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
         id: 'ob-quiz-01',
         title: 'Obstetrics & Maternity Quiz',
         titleAr: 'اختبار التوليد والأمومة',
-        description: '4 questions on the stages of labour and postpartum haemorrhage.',
-        descriptionAr: '4 أسئلة عن مراحل المخاض ونزيف ما بعد الولادة.',
+        description: '10 questions on the stages of labour and postpartum haemorrhage.',
+        descriptionAr: '10 أسئلة عن مراحل المخاض ونزيف ما بعد الولادة.',
         category: 'Specialty Quiz',
         level: 5,
         questions: [
@@ -999,6 +1451,144 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
               'A soft boggy uterus with tachycardia and bleeding is PPH from atony. Call for help and massage the uterus at once — blood pressure falls late.',
             explanationAr:
               'رحم رخو طري مع تسارع نبض ونزيف هو نزيف ما بعد الولادة بسبب الوهن. اطلب المساعدة ودلّك الرحم فوراً — فالضغط يهبط متأخراً.',
+          },
+          {
+            id: 'ob-q05',
+            draft: true,
+            question: 'Postpartum haemorrhage after a vaginal birth is defined as blood loss of at least how much?',
+            questionAr: 'نزيف ما بعد الولادة بعد ولادة مهبلية يُعرَّف بفقدان دم لا يقل عن كم؟',
+            options: [
+              '100 mL',
+              '250 mL',
+              '500 mL',
+              '2000 mL',
+            ],
+            optionsAr: [
+              '100 مل',
+              '250 مل',
+              '500 مل',
+              '2000 مل',
+            ],
+            correctIndex: 2,
+            explanation:
+              'Postpartum haemorrhage is blood loss of 500 mL or more within 24 hours of birth (1000 mL after caesarean). Visual estimates undercount real loss, so bleeding that looks heavy is treated, not debated.',
+            explanationAr:
+              'نزيف ما بعد الولادة هو فقدان 500 مل أو أكثر خلال 24 ساعة من الولادة (1000 مل بعد القيصرية). التقدير البصري يقلل الكمية الحقيقية، فالنزيف الذي يبدو غزيراً يُعالج ولا يُناقش.',
+          },
+          {
+            id: 'ob-q06',
+            draft: true,
+            question: 'A newly delivered woman begins to bleed heavily and her uterus feels soft and boggy. After calling for help, what does the nurse do first?',
+            questionAr: 'امرأة بعد الولادة مباشرة تبدأ نزيفاً غزيراً ورحمها يبدو طرياً مرتخياً. بعد طلب المساعدة، ما أول ما تفعله الممرضة؟',
+            options: [
+              'Massage the uterus until it firms, and gain IV access',
+              'Give oral fluids and reassure',
+              'Place her in a sitting position',
+              'Wait for the doctor to arrive before touching her',
+            ],
+            optionsAr: [
+              'دلّك الرحم حتى يتماسك، وافتح وريداً',
+              'أعطِ سوائل فموية وطمئن',
+              'أجلسها في وضع الجلوس',
+              'انتظر وصول الطبيب قبل لمسها',
+            ],
+            correctIndex: 0,
+            explanation:
+              'A boggy uterus is atony, the commonest cause of postpartum haemorrhage. Fundal massage until the uterus contracts, IV access, and the prescribed uterotonic (oxytocin is the usual first line) are the immediate steps.',
+            explanationAr:
+              'الرحم المرتخي هو انبساط الرحم، أشيع أسباب نزيف ما بعد الولادة. تدليك القاع حتى ينقبض الرحم وفتح وريد وإعطاء مقبض الرحم الموصوف (الأوكسيتوسين الخط الأول المعتاد) هي الخطوات الفورية.',
+          },
+          {
+            id: 'ob-q07',
+            draft: true,
+            question: 'Which medication is the usual first-line uterotonic for an atonic postpartum haemorrhage?',
+            questionAr: 'أي دواء هو مقبض الرحم المعتاد في الخط الأول لنزيف ما بعد الولادة الانبساطي؟',
+            options: [
+              'Oxytocin',
+              'Amoxicillin',
+              'Insulin',
+              'Salbutamol',
+            ],
+            optionsAr: [
+              'الأوكسيتوسين',
+              'الأموكسيسيلين',
+              'الإنسولين',
+              'السالبوتامول',
+            ],
+            correctIndex: 0,
+            explanation:
+              'Oxytocin is the standard first-line uterotonic: it contracts the uterine muscle, compressing the bleeding vessels. It is given per protocol while other causes — trauma, retained tissue, clotting problems — are excluded.',
+            explanationAr:
+              'الأوكسيتوسين هو مقبض الرحم القياسي في الخط الأول: يقبض عضلة الرحم فيضغط الأوعية النازفة. يُعطى حسب البروتوكول مع استبعاد الأسباب الأخرى — الرضوض والأنسجة المحتبسة ومشاكل التجلط.',
+          },
+          {
+            id: 'ob-q08',
+            draft: true,
+            question: 'The first stage of labour describes which process?',
+            questionAr: 'الطور الأول من الولادة يصف أي عملية؟',
+            options: [
+              'Delivery of the baby',
+              'Cervical effacement and dilation',
+              'Delivery of the placenta',
+              'The first hour after birth',
+            ],
+            optionsAr: [
+              'خروج الجنين',
+              'تمحي عنق الرحم وتوسعه',
+              'خروج المشيمة',
+              'الساعة الأولى بعد الولادة',
+            ],
+            correctIndex: 1,
+            explanation:
+              'The first stage runs from the start of regular contractions to full cervical dilation. The second stage is the birth of the baby, and the third is delivery of the placenta.',
+            explanationAr:
+              'الطور الأول يمتد من بدء الانقباضات المنتظمة حتى اكتمال توسع عنق الرحم. الطور الثاني ولادة الجنين، والثالث خروج المشيمة.',
+          },
+          {
+            id: 'ob-q09',
+            draft: true,
+            question: 'During the third stage, which sign warns that the placenta may be retained?',
+            questionAr: 'خلال الطور الثالث، أي علامة تحذر من احتمال احتباس المشيمة؟',
+            options: [
+              'A firmly contracted, round uterus',
+              'Continued bleeding with the placenta undelivered after the expected time',
+              'A drop in the baby’s temperature',
+              'Mild cramping as the uterus shrinks',
+            ],
+            optionsAr: [
+              'رحم منقبض بتماسك ومدور',
+              'استمرار النزيف مع عدم خروج المشيمة بعد الوقت المتوقع',
+              'انخفاض حرارة الجنين',
+              'تقلصات خفيفة مع انكماش الرحم',
+            ],
+            correctIndex: 1,
+            explanation:
+              'A placenta that has not delivered within the expected window (about 30 minutes with active management) with ongoing bleeding is retained — a cause of haemorrhage that needs urgent review and usually manual or surgical removal.',
+            explanationAr:
+              'المشيمة التي لم تخرج خلال النافذة المتوقعة (نحو 30 دقيقة مع التدبير الفعال) مع استمرار النزيف تُعد محتبسة — سبب للنزيف يحتاج مراجعة عاجلة وعادة إزالة يدوية أو جراحية.',
+          },
+          {
+            id: 'ob-q10',
+            draft: true,
+            question: 'After delivery, routine postpartum monitoring of the mother focuses on what?',
+            questionAr: 'بعد الولادة، تركز المراقبة الروتينية للأم على ماذا؟',
+            options: [
+              'Fundal tone, lochia, vital signs and urine output',
+              'Only the baby’s feeding',
+              'Her blood type',
+              'Her birth plan preferences',
+            ],
+            optionsAr: [
+              'تماسك القاع والسلى والعلامات الحيوية وكمية البول',
+              'رضاعة الطفل فقط',
+              'فصيلة دمها',
+              'تفضيلات خطة الولادة',
+            ],
+            correctIndex: 0,
+            explanation:
+              'Postpartum checks track the uterus (firm, midline, descending fundus), lochia (amount and character), vital signs for early haemorrhage or infection, and urine output — a full bladder can stop the uterus contracting and trigger bleeding.',
+            explanationAr:
+              'فحوص ما بعد الولادة تتابع الرحم (قاع متماسك منتصف الهابط)، والسلى (كمية وصفة)، والعلامات الحيوية للنزيف أو العدوى المبكرين، وكمية البول — فالمثانة الممتلئة تمنع انقباض الرحم وتثير النزيف.',
           },
         ],
       },
@@ -1167,8 +1757,8 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
         id: 'mh-quiz-01',
         title: 'Mental Health Quiz',
         titleAr: 'اختبار الصحة النفسية',
-        description: '4 questions on therapeutic communication, de-escalation and suicide risk.',
-        descriptionAr: '4 أسئلة عن التواصل العلاجي وتهدئة الأزمة وخطر الانتحار.',
+        description: '10 questions on therapeutic communication, de-escalation and suicide risk.',
+        descriptionAr: '10 أسئلة عن التواصل العلاجي وتهدئة الأزمة وخطر الانتحار.',
         category: 'Specialty Quiz',
         level: 5,
         questions: [
@@ -1259,6 +1849,144 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
               'A specific plan with access to means plus a previous attempt is the highest risk combination — never leave the person alone and involve the team at once.',
             explanationAr:
               'خطة محددة مع وسيلة متاحة ومحاولة سابقة هي أعلى تركيبة خطر — لا تترك الشخص وحده أبداً وأشرك الفريق فوراً.',
+          },
+          {
+            id: 'mh-q05',
+            draft: true,
+            question: 'When suicide risk is suspected, what does asking the patient directly about suicidal thoughts do?',
+            questionAr: 'عند الاشتباه بخطر الانتحار، ماذا يفعل سؤال المريض مباشرة عن الأفكار الانتحارية؟',
+            options: [
+              'It plants the idea and must be avoided',
+              'It does not plant the idea — it opens the door to honest assessment',
+              'It is only allowed by psychiatrists',
+              'It is documented instead of asked',
+            ],
+            optionsAr: [
+              'يزرع الفكرة ويجب تجنبه',
+              'لا يزرع الفكرة — بل يفتح باب التقييم الصادق',
+              'مسموح للأطباء النفسيين فقط',
+              'يُوثَّق بدل أن يُسأل',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Evidence shows asking directly about suicide does not increase risk. A calm, direct question — "Are you thinking of killing yourself?" — is the only way to assess risk and plan safety.',
+            explanationAr:
+              'تظهر الأدلة أن السؤال المباشر عن الانتحار لا يزيد الخطر. سؤال هادئ ومباشر — "هل تفكر في قتل نفسك؟" — هو الطريق الوحيد لتقييم الخطر وتخطيط السلامة.',
+          },
+          {
+            id: 'mh-q06',
+            draft: true,
+            question: 'A patient voices active suicidal intent with a plan. What is the nursing priority?',
+            questionAr: 'مريض يعبّر عن نية انتحارية فعلية مع خطة. ما أولوية التمريض؟',
+            options: [
+              'Immediate safety: do not leave the patient alone and escalate to the mental health team',
+              'Schedule an outpatient review for next month',
+              'Ask the family to watch him at home',
+              'Offer a distraction activity and recheck tomorrow',
+            ],
+            optionsAr: [
+              'السلامة الفورية: لا تترك المريض وحده وصعّد للفريق النفسي',
+              'جدولة مراجعة خارجية للشهر القادم',
+              'اطلب من الأهل مراقبته في البيت',
+              'اعرض نشاط تشتيت وأعد الفحص غداً',
+            ],
+            correctIndex: 0,
+            explanation:
+              'Active intent with a plan is high risk: continuous observation, removal of means of harm, and urgent mental health review come before anything else. Safety outranks every other task.',
+            explanationAr:
+              'النية الفعلية مع خطة خطر عالٍ: مراقبة مستمرة وإزالة وسائل الأذى ومراجعة نفسية عاجلة قبل أي شيء آخر. السلامة تتقدم على كل مهمة أخرى.',
+          },
+          {
+            id: 'mh-q07',
+            draft: true,
+            question: 'Which element belongs in a suicide safety plan?',
+            questionAr: 'أي عنصر ينتمي إلى خطة سلامة من الانتحار؟',
+            options: [
+              'A promise never to feel sad again',
+              'Warning signs, coping steps, people and places for distraction, crisis contacts and means restriction',
+              'A list of everyone who upset the patient',
+              'A signed contract to be cheerful',
+            ],
+            optionsAr: [
+              'وعد بألا يحزن أبداً ثانية',
+              'علامات الإنذار وخطوات التكيف وأشخاص وأماكن للتشتيت وجهات اتصال الأزمات وتقييد الوسائل',
+              'قائمة بكل من أزعج المريض',
+              'عقد موقع بأن يكون مرحاً',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Safety plans are practical: recognising personal warning signs, internal coping steps, people and places that distract, people to ask for help, crisis numbers, and making the environment safer by restricting access to means.',
+            explanationAr:
+              'خطط السلامة عملية: التعرف على علامات الإنذار الشخصية وخطوات التكيف الداخلية والأشخاص والأماكن المشتتة ومن يُطلب منه المساعدة وأرقام الأزمات وجعل البيئة أكثر أماناً بتقييد الوصول للوسائل.',
+          },
+          {
+            id: 'mh-q08',
+            draft: true,
+            question: 'During de-escalation of an agitated patient, the nurse should do what?',
+            questionAr: 'أثناء تهدئة مريض متهيج، ماذا يجب أن يفعل الممرض؟',
+            options: [
+              'Speak calmly, keep a safe distance and listen',
+              'Argue the patient out of their belief',
+              'Stand over the patient to show authority',
+              'Turn away and ignore the behaviour',
+            ],
+            optionsAr: [
+              'تكلم بهدوء وحافظ على مسافة آمنة واستمع',
+              'جادل المريض ليخرجه من اعتقاده',
+              'قف فوق المريض لإظهار السلطة',
+              'أدر ظهرك وتجاهل السلوك',
+            ],
+            correctIndex: 0,
+            explanation:
+              'De-escalation is calm voice, low stimulation, respecting personal space, listening to the concern behind the behaviour and offering choices. Arguing, crowding or ignoring raises arousal and risk.',
+            explanationAr:
+              'التهدئة صوت هادئ ومثيرات منخفضة واحترام المساحة الشخصية وإنصات للهم خلف السلوك وعرض الخيارات. الجدال أو التكدس أو التجاهل يرفع الاستثارة والخطر.',
+          },
+          {
+            id: 'mh-q09',
+            draft: true,
+            question: 'Which change in a patient with depression can paradoxically signal rising suicide risk?',
+            questionAr: 'أي تغير في مريض اكتئاب قد يشير — بشكل متناقض — إلى ارتفاع خطر الانتحار؟',
+            options: [
+              'Gradual return of appetite',
+              'Sudden calm or lift in mood after deep despair',
+              'Sleeping longer than before',
+              'Asking more questions about medication',
+            ],
+            optionsAr: [
+              'عودة تدريجية للشهية',
+              'هدوء مفاجئ أو ارتفاع مزاج بعد يأس عميق',
+              'نوم أطول من قبل',
+              'أسئلة أكثر عن الدواء',
+            ],
+            correctIndex: 1,
+            explanation:
+              'A sudden calm after deep despair can mean the patient has decided on suicide and feels relief at having a plan. Combined with giving away possessions or saying goodbye, it must trigger direct risk assessment.',
+            explanationAr:
+              'الهدوء المفاجئ بعد يأس عميق قد يعني أن المريض قرر الانتحار ويشعر بارتياح لوجود خطة. مع توزيع المقتنيات أو الوداع، يجب أن يستدعي تقييماً مباشراً للخطر.',
+          },
+          {
+            id: 'mh-q10',
+            draft: true,
+            question: 'A patient asks the nurse to keep their suicidal thoughts "just between us". What is the correct response?',
+            questionAr: 'مريض يطلب من الممرض إبقاء أفكاره الانتحارية "بيننا فقط". ما الرد الصحيح؟',
+            options: [
+              'Promise secrecy to keep trust',
+              'Explain honestly that safety information must be shared with the care team',
+              'Change the subject',
+              'Ask them to write it down instead',
+            ],
+            optionsAr: [
+              'عِد بالسرية للحفاظ على الثقة',
+              'اشرح بصدق أن معلومات السلامة يجب مشاركتها مع فريق الرعاية',
+              'غيّر الموضوع',
+              'اطلب منه كتابتها بدلاً من ذلك',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Confidentiality has limits where safety is concerned. The nurse is honest: anything affecting the patient’s safety must reach the team, and sharing it is care, not betrayal.',
+            explanationAr:
+              'للسرية حدود عندما يتعلق الأمر بالسلامة. الممرض صادق: أي شيء يمس سلامة المريض يجب أن يصل الفريق، ومشاركته رعاية لا خيانة.',
           },
         ],
       },
@@ -1427,8 +2155,8 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
         id: 'comm-quiz-01',
         title: 'Community Health Quiz',
         titleAr: 'اختبار صحة المجتمع',
-        description: '4 questions on immunisation, the cold chain and home visiting.',
-        descriptionAr: '4 أسئلة عن التطعيم وسلسلة التبريد والزيارات المنزلية.',
+        description: '10 questions on immunisation, the cold chain and home visiting.',
+        descriptionAr: '10 أسئلة عن التطعيم وسلسلة التبريد والزيارات المنزلية.',
         category: 'Specialty Quiz',
         level: 5,
         questions: [
@@ -1499,6 +2227,144 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
               'Teach-back — asking the person to explain it back — shows real understanding. "Do you understand?" and a nod do not.',
             explanationAr:
               'التعليم الراجع — طلب أن يشرح الشخص بنفسه — يُظهر فهماً حقيقياً. أما سؤال «هل فهمت؟» والإيماء فلا.',
+          },
+          {
+            id: 'comm-q05',
+            draft: true,
+            question: 'Most routine vaccines must be stored within which temperature range?',
+            questionAr: 'معظم اللقاحات الروتينية يجب تخزينها ضمن أي مدى حراري؟',
+            options: [
+              '-20 to -15 °C',
+              '2 to 8 °C',
+              '15 to 25 °C',
+              'Any room temperature',
+            ],
+            optionsAr: [
+              'من -20 إلى -15 درجة',
+              'من 2 إلى 8 درجات',
+              'من 15 إلى 25 درجة',
+              'أي حرارة غرفة',
+            ],
+            correctIndex: 1,
+            explanation:
+              'The cold chain for most vaccines is 2-8 °C from manufacturer to patient. Freezing destroys many vaccines and warmth inactivates them, so fridge temperatures are logged twice daily.',
+            explanationAr:
+              'سلسلة التبريد لمعظم اللقاحات 2-8 درجات من المصنع حتى المريض. التجميد يتلف كثيراً من اللقاحات والحرارة تعطلها، لذا تُسجل حرارة الثلاجة مرتين يومياً.',
+          },
+          {
+            id: 'comm-q06',
+            draft: true,
+            question: 'A vaccine fridge is found at 14 °C with an unknown duration of failure. What happens to the vaccines?',
+            questionAr: 'وُجدت ثلاجة لقاحات عند 14 درجة مع مدة عطل مجهولة. ماذا يحدث للقاحات؟',
+            options: [
+              'Use them quickly before they warm further',
+              'Quarantine them, label "do not use" and report to the vaccine coordinator',
+              'Refreeze them at -20 °C',
+              'Give them to adults only',
+            ],
+            optionsAr: [
+              'استخدمها بسرعة قبل مزيد من الدفء',
+              'اعزلها ووسمها "لا تُستخدم" وأبلغ منسق اللقاحات',
+              'أعد تجميدها عند -20',
+              'أعطها للبالغين فقط',
+            ],
+            correctIndex: 1,
+            explanation:
+              'After a cold-chain breach, affected vaccines are quarantined and labelled until the coordinator or manufacturer advises on viability. They are never used or discarded on a nurse’s guess.',
+            explanationAr:
+              'بعد كسر سلسلة التبريد، تُعزل اللقاحات المتأثرة وتُوسم حتى يفتي المنسق أو المصنع بصلاحيتها. لا تُستخدم ولا تُتلف بناءً على تخمين ممرض.',
+          },
+          {
+            id: 'comm-q07',
+            draft: true,
+            question: 'Before a home visit, which is a standard lone-working safety step?',
+            questionAr: 'قبل زيارة منزلية، ما خطوة السلامة القياسية للعمل الفردي؟',
+            options: [
+              'Share your itinerary and check in with the base at agreed times',
+              'Switch your phone off to avoid distraction',
+              'Park far away so the car is not seen',
+              'Visit after dark when the family is home',
+            ],
+            optionsAr: [
+              'شارك مسارك وتواصل مع القاعدة في أوقات متفق عليها',
+              'أطفئ هاتفك لتجنب التشتت',
+              'أوقف السيارة بعيداً حتى لا تُرى',
+              'زر بعد الغروب عندما تكون الأسرة في البيت',
+            ],
+            correctIndex: 0,
+            explanation:
+              'Lone workers share their schedule and location, check in at agreed points, carry a charged phone and trust their instincts — leaving and reporting any situation that feels unsafe.',
+            explanationAr:
+              'العاملون الفرديون يشاركون جدولهم وموقعهم ويتواصلون في نقاط متفق عليها ويحملون هاتفاً مشحوناً ويثقون بحدسهم — يغادرون ويبلغون عن أي موقف غير آمن.',
+          },
+          {
+            id: 'comm-q08',
+            draft: true,
+            question: 'The first step of any community health promotion programme is what?',
+            questionAr: 'الخطوة الأولى لأي برنامج تعزيز صحة مجتمعية هي ماذا؟',
+            options: [
+              'Print leaflets',
+              'Assess the community’s own priorities and needs',
+              'Book a hall',
+              'Apply for funding',
+            ],
+            optionsAr: [
+              'طباعة منشورات',
+              'تقييم أولويات المجتمع واحتياجاته',
+              'حجز قاعة',
+              'التقدم للتمويل',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Programmes built on the community’s assessed needs and priorities engage people; programmes built on assumptions do not. Assessment comes before planning, intervention and evaluation.',
+            explanationAr:
+              'البرامج المبنية على احتياجات المجتمع وأولوياته المقيَّمة تشرك الناس؛ والمبنية على الافتراضات لا. التقييم يسبق التخطيط والتدخل والتقويم.',
+          },
+          {
+            id: 'comm-q09',
+            draft: true,
+            question: 'Immunisation is an example of which level of prevention?',
+            questionAr: 'التطعيم مثال على أي مستوى من الوقاية؟',
+            options: [
+              'Primary prevention',
+              'Secondary prevention',
+              'Tertiary prevention',
+              'No prevention',
+            ],
+            optionsAr: [
+              'الوقاية الأولية',
+              'الوقاية الثانوية',
+              'الوقاية الثالثية',
+              'لا وقاية',
+            ],
+            correctIndex: 0,
+            explanation:
+              'Primary prevention stops disease before it starts — immunisation, hand hygiene, health education. Secondary is early detection such as screening; tertiary limits damage from established disease.',
+            explanationAr:
+              'الوقاية الأولية توقف المرض قبل بدئه — التطعيم ونظافة اليدين والتثقيف الصحي. الثانوية الكشف المبكر كالفحص الدوري؛ والثالثية تحد أضرار المرض القائم.',
+          },
+          {
+            id: 'comm-q10',
+            draft: true,
+            question: 'During a home visit, the nurse’s assessment includes the home environment because of what?',
+            questionAr: 'خلال الزيارة المنزلية، يشمل تقييم الممرض بيئة المنزل بسبب ماذا؟',
+            options: [
+              'Curtains affect recovery',
+              'Hazards such as loose rugs, poor lighting and stairs drive falls and injury risk',
+              'A tidy home proves compliance',
+              'It determines the visiting fee',
+            ],
+            optionsAr: [
+              'الستائر تؤثر في التعافي',
+              'مخاطر كالسجاد المنزلق والإضاءة الضعيفة والسلالم ترفع خطر السقوط والإصابة',
+              'المنزل المرتب يثبت الالتزام',
+              'تحدد رسوم الزيارة',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Home hazards are modifiable risks: loose rugs, poor lighting, clutter and unsafe stairs cause falls, especially in older adults. Part of the community nurse’s role is spotting them and advising simple fixes.',
+            explanationAr:
+              'مخاطر المنزل عوامل خطر قابلة للتعديل: السجاد المنزلق والإضاءة الضعيفة والفوضى والسلالم غير الآمنة تسبب السقوط خاصة لكبار السن. من دور ممرض المجتمع رصدها ونصح إصلاحات بسيطة.',
           },
         ],
       },

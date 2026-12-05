@@ -152,6 +152,44 @@ export const WAVE2_TRACKS_A: SpecialtyTrack[] = [
               'تقنية معقمة ونظافة يدين مع كل تغيير ضماد',
             ],
           },
+          {
+            title: 'The post-operative observation schedule',
+            titleAr: 'جدول الملاحظات بعد الجراحة',
+            draft: true,
+            bodyEn:
+              'Vital signs after surgery follow a rhythm: very frequent on arrival from theatre, then spaced out as the patient stabilises — always following the surgeon\'s and hospital\'s protocol. What matters most is the trend. A pulse that climbs while blood pressure drifts down is bleeding until proven otherwise; report it before the blood pressure falls, because young patients compensate until they crash. Add temperature (fever patterns point to different complications by post-operative day), pain scores, urine output, and the wound and drain checks to every set. Compare each set with the last, and escalate a trend, not a single number.',
+            bodyAr:
+              'العلامات الحيوية بعد الجراحة لها إيقاع: متكررة جداً عند القدوم من العمليات ثم تتباعد مع استقرار المريض — وفق بروتوكول الجرّاح والمستشفى دائماً. والأهم هو الاتجاه. نبض يتصاعد مع ضغط ينحدر يعني نزيفاً حتى يثبت العكس؛ أبلغ قبل هبوط الضغط لأن الشباب يعوّضون حتى الانهيار. أضف الحرارة (أنماط الحمى تشير لمضاعفات مختلفة حسب اليوم بعد الجراحة) ودرجات الألم وكمية البول وفحص الجرح والمصارف لكل جولة. قارن كل جولة بسابقتها وصعّد الاتجاه لا الرقم المفرد.',
+            keyPoints: [
+              'Watch the trend: rising pulse with falling pressure means bleeding',
+              'Report before the blood pressure falls',
+              'Escalate a trend, not a single reading',
+            ],
+            keyPointsAr: [
+              'راقب الاتجاه: نبض متصاعد مع ضغط منحدر يعني نزيفاً',
+              'أبلغ قبل هبوط الضغط',
+              'صعّد الاتجاه لا القراءة المفردة',
+            ],
+          },
+          {
+            title: 'Drains, catheters and getting moving',
+            titleAr: 'المصارف والقساطر والتحرك المبكر',
+            draft: true,
+            bodyEn:
+              'Post-operative devices need the same daily question as every device: is it still needed, and is it behaving? Drains: note the volume and character every shift — a sudden gush of blood or a drain that stops swinging may mean bleeding or blockage. Urinary catheters: keep the bag below the bladder, the tubing unkinked, and remove as early as the protocol allows to prevent infection. Early mobilisation prevents pneumonia, clots and ileus: sitting out of bed and short walks start as soon as the team allows, with pain controlled enough to make deep breathing and coughing possible. Support the wound with a pillow when coughing.',
+            bodyAr:
+              'الأجهزة بعد الجراحة تحتاج السؤال اليومي نفسه: هل ما زالت لازمة وهل تعمل كما ينبغي؟ المصارف: سجّل الكمية والصفة كل وردية — اندفاع دم مفاجئ أو مصرف توقف عن التأرجح قد يعني نزيفاً أو انسداداً. قسطرة البول: أبقِ الكيس تحت مستوى المثانة والأنبوب غير معقود وأزلها مبكراً حسب البروتوكول للوقاية من العدوى. التحرك المبكر يقي من الالتهاب الرئوي والجلطات وانسداد الأمعاء: الجلوس خارج السرير ومشيات قصيرة تبدأ فور سماح الفريق مع ضبط الألم بما يكفي للتنفس العميق والسعال. اسند الجرح بوسادة عند السعال.',
+            keyPoints: [
+              'Chart drain volume and character every shift',
+              'Remove catheters as early as the protocol allows',
+              'Early mobilisation prevents pneumonia, clots and ileus',
+            ],
+            keyPointsAr: [
+              'سجّل كمية المصارف وصفتها كل وردية',
+              'أزل القساطر مبكراً حسب البروتوكول',
+              'التحرك المبكر يقي من الالتهاب الرئوي والجلطات',
+            ],
+          },
         ],
       },
     ],
@@ -160,8 +198,8 @@ export const WAVE2_TRACKS_A: SpecialtyTrack[] = [
         id: 'surg-quiz-01',
         title: 'Perioperative Nursing Quiz',
         titleAr: 'اختبار تمريض ما حول العمليات',
-        description: '4 questions on pre-op preparation, recovery monitoring and wound care.',
-        descriptionAr: '4 أسئلة عن التحضير قبل العملية ومتابعة الإفاقة والعناية بالجروح.',
+        description: '10 questions on pre-op preparation, recovery monitoring and wound care.',
+        descriptionAr: '10 أسئلة عن التحضير قبل العملية ومتابعة الإفاقة والعناية بالجروح.',
         category: 'Specialty Quiz',
         level: 8,
         questions: [
@@ -252,6 +290,144 @@ export const WAVE2_TRACKS_A: SpecialtyTrack[] = [
               'Slight edge redness and minimal ooze are expected. Spreading redness, warmth, increasing pain, pus, odour or dehiscence are warning signs of surgical site infection and must be reported.',
             explanationAr:
               'الاحمرار البسيط عند الحواف والإفراز القليل متوقعان. الاحمرار المنتشر والسخونة والألم المتزايد والصديد والرائحة وانفصال الجرح علامات تحذير لعدوى موقع الجراحة ويجب الإبلاغ عنها.',
+          },
+          {
+            id: 'surg-q05',
+            draft: true,
+            question: 'Common adult fasting guidance before anaesthesia is what?',
+            questionAr: 'الإرشاد الشائع لصيام البالغين قبل التخدير هو ماذا؟',
+            options: [
+              'No solid food for 6-8 hours and no clear fluids for 2 hours',
+              'No food or drink at all for 24 hours',
+              'Only water allowed for 12 hours',
+              'Fasting is not needed for morning surgery',
+            ],
+            optionsAr: [
+              'لا طعام صلب 6-8 ساعات ولا سوائل صافية لساعتين',
+              'لا طعام ولا شراب إطلاقاً لـ24 ساعة',
+              'ماء فقط مسموح لـ12 ساعة',
+              'لا صيام لجراحات الصباح',
+            ],
+            correctIndex: 0,
+            explanation:
+              'Standard guidance is 6-8 hours for solids and 2 hours for clear fluids, protecting against aspiration while avoiding unnecessary dehydration. The anaesthesia team’s own orders for the patient always take priority.',
+            explanationAr:
+              'الإرشاد القياسي 6-8 ساعات للطعام الصلب وساعتان للسوائل الصافية، حماية من الاستنشاق مع تجنب الجفاف غير اللازم. أوامر فريق التخدير الخاصة بالمريض تتقدم دائماً.',
+          },
+          {
+            id: 'surg-q06',
+            draft: true,
+            question: 'Two hours after surgery, a patient’s pulse has climbed from 88 to 118 while blood pressure drifts downward. What does this pattern suggest?',
+            questionAr: 'بعد الجراحة بساعتين، صعد نبض مريض من 88 إلى 118 بينما ينحدر ضغطه. ماذا يوحي هذا النمط؟',
+            options: [
+              'Normal recovery',
+              'Bleeding until proven otherwise — escalate now',
+              'Too much pain relief',
+              'Anxiety about discharge',
+            ],
+            optionsAr: [
+              'إفاقة طبيعية',
+              'نزيف حتى يثبت العكس — صعّد الآن',
+              'إفراط في المسكنات',
+              'قلق من الخروج',
+            ],
+            correctIndex: 1,
+            explanation:
+              'A rising pulse with drifting blood pressure is the classic early pattern of post-operative bleeding. Report the trend before the pressure falls: young patients compensate until they crash.',
+            explanationAr:
+              'نبض متصاعد مع ضغط منحدر هو النمط المبكر الكلاسيكي للنزيف بعد الجراحة. أبلغ عن الاتجاه قبل هبوط الضغط: المرضى الشباب يعوّضون حتى الانهيار.',
+          },
+          {
+            id: 'surg-q07',
+            draft: true,
+            question: 'Which set of findings suggests a surgical wound infection?',
+            questionAr: 'أي مجموعة نتائج توحي بعدوى جرح جراحي؟',
+            options: [
+              'A dry, sealed, pale wound edge',
+              'Redness, warmth, swelling, pus or fever',
+              'A flat scar with mild itching',
+              'Bruising around the dressing',
+            ],
+            optionsAr: [
+              'حافة جرح جافة منغلقة شاحبة',
+              'احمرار وسخونة وتورم وصديد أو حمى',
+              'ندبة مستوية مع حكة خفيفة',
+              'كدمات حول الضماد',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Wound infection shows as spreading redness, warmth, swelling, pain, purulent discharge or fever. Wounds are inspected at every dressing change and any of these signs is reported and documented.',
+            explanationAr:
+              'عدوى الجرح تظهر باحمرار منتشر وسخونة وتورم وألم وإفراز صديدي أو حمى. تُفحص الجروح مع كل تغيير ضماد وأي من هذه العلامات يُبلَّغ ويُوثَّق.',
+          },
+          {
+            id: 'surg-q08',
+            draft: true,
+            question: 'Early mobilisation after surgery mainly prevents which trio of complications?',
+            questionAr: 'التحرك المبكر بعد الجراحة يقي أساساً من أي ثلاثية مضاعفات؟',
+            options: [
+              'Infection, bleeding and pain',
+              'Pneumonia, venous thromboembolism and ileus',
+              'Scars, adhesions and hernias',
+              'Fever, rash and itching',
+            ],
+            optionsAr: [
+              'العدوى والنزيف والألم',
+              'الالتهاب الرئوي والخثار الوريدي وانسداد الأمعاء',
+              'الندبات والالتصاقات والفتق',
+              'الحمى والطفح والحكة',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Immobility after surgery drives chest infection, deep vein thrombosis and gut stasis. Sitting out of bed and short walks as soon as the team allows, with pain controlled enough to breathe deeply and cough, prevent all three.',
+            explanationAr:
+              'قلة الحركة بعد الجراحة تدفع لعدوى الصدر والخثار الوريدي العميق وركود الأمعاء. الجلوس خارج السرير ومشيات قصيرة فور سماح الفريق مع ضبط الألم بما يكفي للتنفس العميق والسعال يقي من الثلاثة.',
+          },
+          {
+            id: 'surg-q09',
+            draft: true,
+            question: 'On the morning of surgery a patient says they no longer consent. The signed form is on the chart. What applies?',
+            questionAr: 'صباح الجراحة يقول المريض إنه لم يعد موافقاً. النموذج الموقع في الملف. ما الذي يسري؟',
+            options: [
+              'The signed form overrules the spoken word',
+              'The patient may withdraw consent at any time — the team must be told before anything proceeds',
+              'Surgery proceeds if the family agrees',
+              'Consent is only verbal, so the form is void',
+            ],
+            optionsAr: [
+              'النموذج الموقع يعلو على الكلمة',
+              'يحق للمريض سحب الموافقة في أي وقت — ويجب إبلاغ الفريق قبل أي إجراء',
+              'تُجرى الجراحة إذا وافق الأهل',
+              'الموافقة شفهية فقط فالنموذج باطل',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Consent is a continuing process, not a signature. Withdrawal at any point — even in the anaesthetic room — stops the procedure, and the surgical and anaesthesia teams are informed immediately.',
+            explanationAr:
+              'الموافقة عملية مستمرة لا توقيع. سحبها في أي لحظة — حتى في غرفة التخدير — يوقف الإجراء، ويُبلَّغ فريقا الجراحة والتخدير فوراً.',
+          },
+          {
+            id: 'surg-q10',
+            draft: true,
+            question: 'Which is part of the nurse’s day-of-surgery final check?',
+            questionAr: 'أي مما يلي جزء من فحص الممرض النهائي يوم الجراحة؟',
+            options: [
+              'Identity, allergy band, fasting status, consent, site marking and baseline vitals',
+              'Choosing the suture material',
+              'Confirming the surgeon’s parking',
+              'Writing the discharge summary',
+            ],
+            optionsAr: [
+              'الهوية وسوار الحساسية وحالة الصيام والموافقة وتحديد الموقع والعلامات الحيوية الأساسية',
+              'اختيار مادة الخياطة',
+              'تأكيد موقف سيارة الجراح',
+              'كتابة ملخص الخروج',
+            ],
+            correctIndex: 0,
+            explanation:
+              'The final pre-theatre check confirms identity, allergy band, fasting, consent, site marking and baseline vitals, with dentures, jewellery and nail polish removed. A clear handover to the theatre team completes it.',
+            explanationAr:
+              'الفحص النهائي قبل العمليات يؤكد الهوية وسوار الحساسية والصيام والموافقة وتحديد الموقع والعلامات الحيوية، مع إزالة أطقم الأسنان والمجوهرات وطلاء الأظافر. ويكتمل بتسليم واضح لفريق العمليات.',
           },
         ],
       },
@@ -456,6 +632,44 @@ export const WAVE2_TRACKS_A: SpecialtyTrack[] = [
               'رغبات المريض تُوثَّق وتُحترَم',
             ],
           },
+          {
+            title: 'Pain management principles in palliative care',
+            titleAr: 'مبادئ ضبط الألم في الرعاية التلطيفية',
+            draft: true,
+            bodyEn:
+              'Palliative pain control follows the WHO analgesic ladder: start with non-opioids, add weak then strong opioids as pain demands, and use adjuvants — drugs like gabapentin for nerve pain — at every step. Give analgesia by the clock, not only on request; scheduled dosing keeps pain down, with extra breakthrough doses for the pain that escapes between them. Opioid fears are common and mostly misplaced at end of life: addiction is not the concern here, respiratory depression is rare with careful titration, and untreated pain harms more than the medicine. Assess pain with a scale the patient can use, and believe the patient\'s number — pain is what the patient says it is.',
+            bodyAr:
+              'ضبط الألم التلطيفي يتبع سُلّم منظمة الصحة العالمية: ابدأ بغير الأفيونات، ثم أضف الأفيونات الضعيفة فالقوية حسب الحاجة، واستخدم الأدوية المساعدة — كالجابابنتين لألم الأعصاب — في كل درجة. أعطِ المسكنات بجدول ثابت لا عند الطلب فقط؛ فالجرعات المجدولة تُبقي الألم منخفضاً مع جرعات إضافية للألم المتسلل بينها. مخاوف الأفيونات شائعة وغالباً مبالغ فيها في نهاية العمر: الإدمان ليس الشاغل هنا، وتثبيط التنفس نادر مع المعايرة الحذرة، والألم غير المعالج يضر أكثر من الدواء. قيّم الألم بمقياس يستطيع المريض استخدامه وصدّق رقمه — الألم ما يقوله المريض.',
+            keyPoints: [
+              'WHO ladder: non-opioid, weak opioid, strong opioid, plus adjuvants',
+              'By the clock, with breakthrough doses for escaping pain',
+              'Believe the patient\'s number — pain is what they say it is',
+            ],
+            keyPointsAr: [
+              'سلّم الصحة العالمية: غير أفيوني ثم ضعيف ثم قوي مع مساعدات',
+              'بجدول ثابت مع جرعات للألم المتسلل',
+              'صدّق رقم المريض — الألم ما يقوله المريض',
+            ],
+          },
+          {
+            title: 'Honest conversations and advance care planning',
+            titleAr: 'المحادثات الصادقة والتخطيط المسبق للرعاية',
+            draft: true,
+            bodyEn:
+              'Families remember how news was given long after they forget the words. Good communication is structured: find out what the patient already understands, ask how much they want to know, then give information in small pieces with plain words, silence allowed, and check understanding before moving on. Advance care planning records what matters to the patient while they can still say it — preferred place of care, ceilings of treatment, resuscitation decisions — and it changes: revisit it as the illness moves. Hope is not the enemy of honesty; you can be truthful about the disease and still protect what the patient is hoping for, which is often time, comfort or one more family event.',
+            bodyAr:
+              'تتذكر العائلات كيف أُعطيت الأخبار بعد نسيان الكلمات بزمن طويل. التواصل الجيد منظم: اعرف ما يفهمه المريض أصلاً، واسأل كم يريد أن يعرف، ثم أعطِ المعلومات قطعاً صغيرة بكلمات بسيطة وسماحاً بالصمت، وتحقق من الفهم قبل المتابعة. التخطيط المسبق للرعاية يسجل ما يهم المريض وهو قادر على قوله — مكان الرعاية المفضل وحدود العلاج وقرارات الإنعاش — وهو يتغير: أعد النظر فيه مع تقدم المرض. الأمل ليس عدو الصدق؛ يمكنك أن تصدق عن المرض وتحمي ما يأمله المريض، وهو غالباً الوقت أو الراحة أو مناسبة عائلية أخرى.',
+            keyPoints: [
+              'Ask what they know and how much they want to know first',
+              'Advance care plans are revisited as illness changes',
+              'Honesty and hope can coexist',
+            ],
+            keyPointsAr: [
+              'اسأل أولاً ما يعرفه وكم يريد أن يعرف',
+              'خطط الرعاية المسبقة تُراجع مع تغير المرض',
+              'الصدق والأمل يمكن أن يجتمعا',
+            ],
+          },
         ],
       },
     ],
@@ -464,8 +678,8 @@ export const WAVE2_TRACKS_A: SpecialtyTrack[] = [
         id: 'onc-quiz-01',
         title: 'Oncology Nursing Quiz',
         titleAr: 'اختبار تمريض الأورام',
-        description: '4 questions on chemotherapy safety, emergencies and palliative care.',
-        descriptionAr: '4 أسئلة عن سلامة العلاج الكيميائي والطوارئ والرعاية التلطيفية.',
+        description: '10 questions on chemotherapy safety, emergencies and palliative care.',
+        descriptionAr: '10 أسئلة عن سلامة العلاج الكيميائي والطوارئ والرعاية التلطيفية.',
         category: 'Specialty Quiz',
         level: 15,
         questions: [
@@ -556,6 +770,144 @@ export const WAVE2_TRACKS_A: SpecialtyTrack[] = [
               'SPIKES order: Setting (private, seated), Perception (what does the patient understand?), Invitation (how much do they want to know?), Knowledge (small chunks), Emotion (respond with empathy), Strategy and summary.',
             explanationAr:
               'ترتيب SPIKES: المكان (خاص وجالس)، والإدراك (ماذا يفهم المريض؟)، والإذن (كم يريد أن يعرف؟)، والمعرفة (دفعات صغيرة)، والمشاعر (الاستجابة بتعاطف)، والاستراتيجية والملخص.',
+          },
+          {
+            id: 'onc-q05',
+            draft: true,
+            question: 'A patient on chemotherapy develops a single temperature of 38.3 °C ten days after treatment. Why does the nurse escalate immediately?',
+            questionAr: 'مريض على علاج كيميائي تظهر لديه حرارة 38.3 درجة بعد عشرة أيام من العلاج. لماذا تصعّد الممرضة فوراً؟',
+            options: [
+              'Fever is normal at this stage',
+              'In neutropenia one fever can be the only sign of sepsis',
+              'The thermometer is unreliable',
+              'It means the cancer is spreading',
+            ],
+            optionsAr: [
+              'الحمى طبيعية في هذه المرحلة',
+              'في قلة العدلات قد تكون حمى واحدة العلامة الوحيدة للإنتان',
+              'مقياس الحرارة غير موثوق',
+              'تعني انتشار السرطان',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Around 7-14 days after chemotherapy the white count is lowest. With few neutrophils the usual signs of infection are absent, so a single fever can be the only warning of neutropenic sepsis — a medical emergency.',
+            explanationAr:
+              'حوالي 7-14 يوماً بعد العلاج الكيميائي يكون عدد الكريات البيض في أدناه. مع قلة العدلات تغيب علامات العدوى المعتادة، فقد تكون حمى واحدة الإنذار الوحيد لإنتان قلة العدلات — وهو طارئة طبية.',
+          },
+          {
+            id: 'onc-q06',
+            draft: true,
+            question: 'When giving chemotherapy or handling the patient’s vomit or urine for about 48 hours after a dose, the nurse wears what?',
+            questionAr: 'عند إعطاء العلاج الكيميائي أو التعامل مع قيء المريض أو بوله لنحو 48 ساعة بعد الجرعة، ماذا تلبس الممرضة؟',
+            options: [
+              'No protection — it is only a drug',
+              'Chemotherapy-tested gloves and a gown',
+              'A sterile theatre gown and full face shield',
+              'Double surgical masks only',
+            ],
+            optionsAr: [
+              'لا حماية — هو مجرد دواء',
+              'قفازات مخصصة للكيماوي ورداء',
+              'رداء عمليات معقم وواقي وجه كامل',
+              'كمامتان جراحيتان فقط',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Chemotherapy drugs are hazardous, and body fluids can contain active drug for roughly 48 hours. Chemotherapy-tested gloves and a gown protect the nurse during administration and body-fluid handling; spills need a spill kit.',
+            explanationAr:
+              'أدوية العلاج الكيميائي خطرة، وسوائل الجسم قد تحوي الدواء الفعال نحو 48 ساعة. القفازات المخصصة والرداء يحميان الممرضة أثناء الإعطاء والتعامل مع السوائل؛ والانسكابات تحتاج حقيبة مخصصة.',
+          },
+          {
+            id: 'onc-q07',
+            draft: true,
+            question: 'During a chemotherapy infusion the patient reports burning pain at the cannula site and the area looks swollen. What is the immediate action?',
+            questionAr: 'أثناء تسريب علاج كيميائي يشكو المريض ألماً حارقاً عند القنية وتبدو المنطقة متورمة. ما الإجراء الفوري؟',
+            options: [
+              'Slow the infusion and continue watching',
+              'Stop the infusion immediately — possible extravasation',
+              'Flush the line with extra saline',
+              'Apply pressure to stop the swelling',
+            ],
+            optionsAr: [
+              'بطّئ التسريب وواصل المراقبة',
+              'أوقف التسريب فوراً — احتمال تسرّب خارج الوريد',
+              'اغسل الخط بمحلول إضافي',
+              'اضغط على المنطقة لوقف التورم',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Pain, burning, swelling or a lost blood return during a vesicant infusion suggests extravasation — drug leaking into tissue, which can destroy it. The infusion stops immediately and the extravasation protocol begins.',
+            explanationAr:
+              'الألم أو الحرقان أو التورم أو فقدان رجعان الدم أثناء تسريب دواء حارق يوحي بالتسرب خارج الوريد — تسرّب الدواء للنسيج وقد يدمره. يتوقف التسريب فوراً ويبدأ بروتوكول التسرب.',
+          },
+          {
+            id: 'onc-q08',
+            draft: true,
+            question: 'The best time to give a scheduled antiemetic to a chemotherapy patient is when?',
+            questionAr: 'أفضل وقت لإعطاء مضاد القيء المجدول لمريض علاج كيميائي هو متى؟',
+            options: [
+              'After the third vomit',
+              'Before nausea starts',
+              'Only at night',
+              'After every meal',
+            ],
+            optionsAr: [
+              'بعد القيء الثالث',
+              'قبل بدء الغثيان',
+              'في الليل فقط',
+              'بعد كل وجبة',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Antiemetics work best preventively: scheduled doses before nausea starts control it far better than chasing established vomiting. Breakthrough doses still cover the nausea that escapes.',
+            explanationAr:
+              'مضادات القيء تعمل أفضل وقائياً: الجرعات المجدولة قبل بدء الغثيان تضبطه أفضل بكثير من ملاحقة قيء قائم. الجرعات الإضافية تغطي الغثيان المتسلل.',
+          },
+          {
+            id: 'onc-q09',
+            draft: true,
+            question: 'A patient with painful mouth ulcers on chemotherapy needs which mouth care approach?',
+            questionAr: 'مريض بقرحات فموية مؤلمة على العلاج الكيميائي يحتاج أي نهج عناية فموية؟',
+            options: [
+              'No mouth care until they heal',
+              'Gentle, regular mouth care with a soft brush and soft food',
+              'Strong alcohol mouthwash four times daily',
+              'Toothbrushing is stopped completely',
+            ],
+            optionsAr: [
+              'لا عناية فموية حتى تشفى',
+              'عناية فموية لطيفة منتظمة بفرشاة ناعمة وطعام لين',
+              'غسول فم كحولي قوي أربع مرات يومياً',
+              'يُوقف تنظيف الأسنان تماماً',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Mucositis care is gentle and regular: soft brush or sponges, bland rinses as prescribed, soft non-irritating food, and analgesia before meals. Alcohol-based washes and rough brushing worsen the pain and damage.',
+            explanationAr:
+              'عناية التهاب الغشاء المخاطي لطيفة ومنتظمة: فرشاة ناعمة أو إسفنج وغرغرات لطيفة حسب الوصفة وطعام لين غير مهيج ومسكنات قبل الوجبات. الغسول الكحولي والتنظيف الخشن يزيدان الألم والضرر.',
+          },
+          {
+            id: 'onc-q10',
+            draft: true,
+            question: 'In palliative care, regular opioid analgesia is given how?',
+            questionAr: 'في الرعاية التلطيفية، كيف يُعطى المسكن الأفيوني المنتظم؟',
+            options: [
+              'Only when the patient asks twice',
+              'By the clock, with breakthrough doses for escaping pain',
+              'Only at night so the patient sleeps',
+              'Once a week to avoid dependence',
+            ],
+            optionsAr: [
+              'فقط عندما يطلب المريض مرتين',
+              'بجدول ثابت مع جرعات إضافية للألم المتسلل',
+              'في الليل فقط لينام المريض',
+              'مرة أسبوعياً لتجنب الاعتماد',
+            ],
+            correctIndex: 1,
+            explanation:
+              'Scheduled by-the-clock dosing keeps pain down; waiting for requests lets pain break through and then needs larger doses to control. Breakthrough doses cover escapes, and the regular dose is reviewed from how many are used.',
+            explanationAr:
+              'الجرعات المجدولة الثابتة تُبقي الألم منخفضاً؛ انتظار الطلبات يسمح بتسلل الألم ثم يحتاج جرعات أكبر للضبط. الجرعات الإضافية تغطي التسلل، وتُراجع الجرعة المنتظمة من عدد ما استُخدم منها.',
           },
         ],
       },

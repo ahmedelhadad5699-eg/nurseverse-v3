@@ -2602,7 +2602,45 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "سجل الأوقات والجرعات وحدد السبب",
           "راجع الأدوية والخطط قبل الخروج"
         ]
-      }
+      },
+      {
+        title: 'During the seizure: what nurses do',
+        titleAr: 'أثناء النوبة: ماذا يفعل الممرض',
+        draft: true,
+        bodyEn:
+          'Stay with the patient and note the time — five minutes is the treatment threshold, so the clock is a clinical tool. Protect from injury: lower to the floor or pad the bed rails, move furniture, and place something soft under the head. Turn onto the side when possible so secretions drain and the airway stays clear. Never force anything between the teeth and never restrain the limbs; both cause injury. Have suction and oxygen ready, loosen tight clothing around the neck, and prepare the prescribed emergency medication — a benzodiazepine such as lorazepam or midazolam is the usual first line. Call for help early; status epilepticus is a team event.',
+        bodyAr:
+          'ابقَ مع المريض وسجّل الوقت — خمس دقائق هي عتبة العلاج فالساعة أداة كلينيكية. احمِ من الإصابة: أنزل المريض للأرض أو بطّن جوانب السرير وأبعد الأثاث وضع شيئاً طرياً تحت الرأس. أدره على جانبه عند الإمكان لتصريف الإفرازات وإبقاء مجرى الهواء مفتوحاً. لا تُدخل شيئاً بين الأسنان أبداً ولا تقيّد الأطراف؛ كلاهما يسبب إصابة. جهّز الشفط والأكسجين، وأرخِ الملابس الضيقة حول الرقبة، وحضّر الدواء الطارئ الموصوف — البنزوديازيبين كاللورازيبام أو الميدازولام هو الخط الأول المعتاد. نادِ المساعدة مبكراً؛ فالحالة الصرعية عمل فريق.',
+        keyPoints: [
+          'Time the seizure — five minutes is the treatment threshold',
+          'Side-lying, protect the head, nothing in the mouth, no restraint',
+          'Prepare the prescribed benzodiazepine; call for help early',
+        ],
+        keyPointsAr: [
+          'سجّل مدة النوبة — خمس دقائق عتبة العلاج',
+          'على الجانب وحماية الرأس ولا شيء في الفم ولا تقييد',
+          'حضّر البنزوديازيبين الموصوف ونادِ المساعدة مبكراً',
+        ],
+      },
+      {
+        title: 'After the seizure: postictal care and monitoring',
+        titleAr: 'بعد النوبة: الرعاية والمراقبة اللاحقة',
+        draft: true,
+        bodyEn:
+          'After the convulsion stops the work is not done. Expect a postictal phase of deep sleepiness or confusion lasting minutes to hours; keep the patient on the side, keep the airway clear and keep observing until fully alert. Check oxygen saturation, breathing and blood glucose, and look for injuries sustained during the seizure, including the tongue, shoulders and head. Document the time it started and stopped, what the movements looked like, any incontinence or tongue bite, the medicines given and the response. Report promptly if consciousness does not recover, seizures recur, or breathing remains laboured — these suggest ongoing status or another cause that needs urgent review.',
+        bodyAr:
+          'بعد توقف التشنج لا ينتهي العمل. توقع طوراً لاحقاً للنوبة من نعاس عميق أو تشوش يدوم دقائق إلى ساعات؛ أبقِ المريض على جانبه ومجرى الهواء مفتوحاً وواصل المراقبة حتى اليقظة الكاملة. افحص تشبع الأكسجين والتنفس وسكر الدم، وابحث عن إصابات أثناء النوبة في اللسان والكتفين والرأس. وثّق وقت البدء والتوقف وشكل الحركات وأي سلس أو عض لسان والأدوية المعطاة واستجابتها. أبلغ فوراً إن لم يستعد المريض وعيه أو تكررت النوبات أو بقي التنفس متعباً — فهذا يوحي باستمرار الحالة أو سبب آخر يحتاج مراجعة عاجلة.',
+        keyPoints: [
+          'Postictal sleepiness is expected; observe until fully alert',
+          'Check saturation, breathing, glucose and for injuries',
+          'Document times, movements, medicines and response',
+        ],
+        keyPointsAr: [
+          'النعاس اللاحق للنوبة متوقع؛ راقب حتى اليقظة الكاملة',
+          'افحص التشبع والتنفس والسكر والإصابات',
+          'وثّق الأوقات والحركات والأدوية والاستجابة',
+        ],
+      },
     ]
   },
   {

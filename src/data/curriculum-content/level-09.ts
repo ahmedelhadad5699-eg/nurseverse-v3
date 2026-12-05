@@ -1602,7 +1602,45 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "صيام وحماية الطريق الهوائي",
           "افحص بعد الربط وأعطِ لاكتولوز وادعم"
         ]
-      }
+      },
+      {
+        title: 'Why portal hypertension is dangerous',
+        titleAr: 'لماذا ارتفاع ضغط الوريد البابي خطير',
+        draft: true,
+        bodyEn:
+          'When cirrhosis scars the liver, blood cannot pass through it, and pressure backs up in the portal vein. The body detours that blood through collateral vessels, and those detours create the four problems nurses watch for. Varices: thin-walled veins in the oesophagus and stomach that can burst into massive bleeding. Ascites: fluid pooling in the abdomen. Splenomegaly: a congested spleen that traps platelets, worsening bleeding risk. Hepatic encephalopathy: toxins the liver no longer clears reach the brain, causing confusion, a flapping tremor and eventually coma. The patient with known cirrhosis who vomits blood or becomes newly confused is an emergency, not a routine call.',
+        bodyAr:
+          'عندما يُندِّب التليف الكبد لا يستطيع الدم المرور خلاله فيرتفع الضغط في الوريد البابي. يحوّل الجسم الدم عبر أوعية جانبية وتخلق هذه التحويلات المشاكل الأربع التي يراقبها الممرض. الدوالي: أوردة رقيقة الجدار في المريء والمعدة قد تنفجر في نزيف هائل. الاستسقاء: تجمع السوائل في البطن. تضخم الطحال: طحال محتقن يحبس الصفائح فيزيد خطر النزيف. الاعتلال الدماغي الكبدي: سموم لم يعد الكبد ينقيها تصل للدماغ فتسبب تشوشاً ورعشة رفرفة ثم غيبوبة. مريض التليف المعروف الذي يتقيأ دماً أو يصبح مشوشاً حديثاً هو طارئة لا استدعاء روتيني.',
+        keyPoints: [
+          'Four consequences: varices, ascites, splenomegaly, encephalopathy',
+          'Varices are thin-walled and can bleed massively',
+          'Blood vomiting or new confusion in cirrhosis is an emergency',
+        ],
+        keyPointsAr: [
+          'أربع نتائج: دوالي واستسقاء وتضخم طحال واعتلال دماغي',
+          'الدوالي رقيقة الجدار وقد تنزف بغزارة',
+          'تقيؤ الدم أو التشوش الجديد في التليف طارئة',
+        ],
+      },
+      {
+        title: 'Bleeding varices: emergency nursing care',
+        titleAr: 'نزيف الدوالي: الرعاية التمريضية الطارئة',
+        draft: true,
+        bodyEn:
+          'A variceal bleed can empty the circulation in minutes. Call for help and treat it as major haemorrhage: protect the airway (blood in the stomach is vomited, and drowsy patients aspirate), lie the patient flat or on the side, and give oxygen. Gain two large-bore IV lines for fluids, blood products and the prescribed medicines — a vasoconstrictor such as terlipressin, antibiotics, and correction of clotting. Monitor pulse, blood pressure, urine output and consciousness continuously, and keep the patient nil by mouth in case endoscopy for banding is needed. After banding, watch for rebleeding and for swallowing pain or fever that suggests perforation. Document times and amounts — in a fast bleed, the chart is the team\'s memory.',
+        bodyAr:
+          'نزيف الدوالي قد يفرغ الدورة الدموية في دقائق. نادِ المساعدة وعامله كنزيف كبير: احمِ مجرى الهواء (دم المعدة يُتقيأ والمرضى النعسون يستنشقون)، وأضجع المريض مستوياً أو على جانبه وأعطِ الأكسجين. افتح خطين وريديين واسعين للسوائل ومنتجات الدم والأدوية الموصوفة — مقبض أوعية كالتيرليبريسين ومضادات حيوية وتصحيح التجلط. راقب النبض والضغط والبول والوعي باستمرار، وأبقِ المريض صائماً تحسباً للتنظير والتربيط. بعد التربيط راقب إعادة النزيف وألم البلع أو الحمى الموحية بالثقب. وثّق الأوقات والكميات — في النزيف السريع يكون السجل ذاكرة الفريق.',
+        keyPoints: [
+          'Treat as major haemorrhage: airway first, two large-bore IV lines',
+          'Expect terlipressin, antibiotics and blood products per orders',
+          'Nil by mouth until endoscopy; watch for rebleeding after banding',
+        ],
+        keyPointsAr: [
+          'عامله كنزيف كبير: مجرى الهواء أولاً وخطان وريديان واسعان',
+          'توقع تيرليبريسين ومضادات حيوية ومنتجات دم حسب الأوامر',
+          'صيام حتى التنظير ومراقبة إعادة النزيف بعد التربيط',
+        ],
+      },
     ]
   },
   {

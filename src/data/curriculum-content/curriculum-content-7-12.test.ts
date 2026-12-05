@@ -33,9 +33,9 @@ describe.each(Object.keys(EXPECTED))('Level %s generated content', (n) => {
     });
   });
 
-  run('every lesson has 4 sections and cites standards as aligned to, not certified by', () => {
+  run('every lesson has at least 4 sections and cites standards as aligned to, not certified by', () => {
     for (const l of data!.lessons) {
-      expect(l.sections).toHaveLength(4);
+      expect(l.sections.length).toBeGreaterThanOrEqual(4);
       expect(l.references.some((r: string) => /NCLEX-RN|ICN/.test(r))).toBe(true);
       expect(l.references.every((r: string) => /aligned to, not certified by/i.test(r))).toBe(true);
     }

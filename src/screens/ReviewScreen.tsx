@@ -163,6 +163,13 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
           </Text>
           <Text style={styles.sessionSet}>{current.setTitle}</Text>
         </View>
+        {current.question.draft ? (
+          <View style={{ flexDirection: 'row', marginTop: 6 }}>
+            <View style={{ backgroundColor: 'rgba(255,176,32,0.14)', borderColor: 'rgba(255,176,32,0.5)', borderWidth: 1, borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 }}>
+              <Text style={{ color: '#FFB020', fontSize: 11, fontWeight: '800' }}>DRAFT — needs clinician review</Text>
+            </View>
+          </View>
+        ) : null}
         <Text style={styles.question}>{current.question.question}</Text>
         {current.question.questionAr ? (
           <Text style={styles.questionAr}>{current.question.questionAr}</Text>

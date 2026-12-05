@@ -2708,7 +2708,45 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "علّم حدود السوائل والصوديوم والوزن اليومي",
           "احمِ الجلد المتورم"
         ]
-      }
+      },
+      {
+        title: 'Recognising fluid overload at the bedside',
+        titleAr: 'التعرف على فرط السوائل عند السرير',
+        draft: true,
+        bodyEn:
+          'Fluid overload announces itself gradually. Look for new oedema — press the shin or sacrum and watch for pitting — crackles at the lung bases, a rising jugular venous pressure, and rapid weight gain (a kilogram gained in a day is a litre retained, not fat). The patient may report breathlessness when lying flat or waking at night gasping. Review the intake and output chart for the last days, not just today: overload is usually a trend that nobody totalled. Compare with heart failure, kidney or liver history, and report worsening overload with oxygen needs early — pulmonary oedema can move fast.',
+        bodyAr:
+          'فرط السوائل يعلن نفسه تدريجياً. ابحث عن وذمة جديدة — اضغط على الساق أو العجز وراقب التنقر — وخراخر في قواعد الرئة وارتفاع ضغط الوريد الوداجي وزيادة وزن سريعة (كيلوغرام في يوم يعني لتراً محتبساً لا دهوناً). قد يشكو المريض من ضيق التنفس مستلقياً أو الاستيقاظ ليلاً يلهث. راجع سجل المدخول والمخرج للأيام الماضية لا اليوم فقط: فرط السوائل غالباً اتجاه لم يجمعه أحد. قارن بتاريخ قصور القلب أو الكلى أو الكبد، وأبلغ مبكراً عن تفاقم فرط السوائل مع الحاجة للأكسجين — فالوذمة الرئوية قد تتحرك بسرعة.',
+        keyPoints: [
+          'Oedema, basal crackles, raised JVP, rapid weight gain',
+          'A kilogram in a day is a litre of fluid',
+          'Overload is a trend — total the last days, not today only',
+        ],
+        keyPointsAr: [
+          'وذمة وخراخر قاعدية وارتفاع ضغط الوداجي وزيادة وزن سريعة',
+          'كيلوغرام في يوم يعني لتر سوائل',
+          'فرط السوائل اتجاه — اجمع الأيام الماضية لا اليوم فقط',
+        ],
+      },
+      {
+        title: 'Managing overload: restriction, diuretics and monitoring',
+        titleAr: 'تدبير فرط السوائل: التقييد والمدرات والمراقبة',
+        draft: true,
+        bodyEn:
+          'Treatment rests on removing fluid faster than it arrives: a prescribed fluid restriction (patients need it explained, with the allowance spread across the day), diuretics such as furosemide, and treating the cause. Nursing care is measurement and safety: daily weight at the same time on the same scale, strict intake and output, and watching the price of diuresis — potassium and sodium can fall with the water, blood pressure can drop, and kidney function can suffer. Give diuretics early in the day where possible so nights are not lost to the bathroom, protect the skin over oedematous tissue, and reassess breathing after each diuretic dose: improving oxygenation is the goal, not just a smaller number on the chart.',
+        bodyAr:
+          'العلاج يقوم على إخراج السوائل أسرع من وصولها: تقييد سوائل موصوف (يحتاج شرحاً للمريض مع توزيع الحصة على اليوم)، ومدرات كالفيوروسيميد، وعلاج السبب. رعاية التمريض قياس وسلامة: وزن يومي في الوقت نفسه على الميزان نفسه، ومدخول ومخرج صارم، ومراقبة ثمن الإدرار — فالبوتاسيوم والصوديوم قد يهبطان مع الماء والضغط قد يسقط والكلى قد تتأذى. أعطِ المدرات باكراً في النهار حيث أمكن لئلا تضيع الليالي في الحمام، واحمِ الجلد فوق النسيج المنتفخ، وأعد تقييم التنفس بعد كل جرعة: تحسن الأكسجة هو الهدف لا مجرد رقم أصغر في السجل.',
+        keyPoints: [
+          'Daily weight, same time, same scale; strict intake and output',
+          'Diuresis costs potassium, sodium and blood pressure — monitor',
+          'Goal is better breathing, not only a smaller number',
+        ],
+        keyPointsAr: [
+          'وزن يومي في الوقت والميزان نفسيهما ومدخول ومخرج صارم',
+          'الإدرار يكلف بوتاسيوم وصوديوم وضغطاً — راقب',
+          'الهدف تنفس أفضل لا رقم أصغر فقط',
+        ],
+      },
     ]
   },
   {
@@ -4113,7 +4151,45 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "أشرك أخصائيي التغذية والنطق وممرضات الفغرة",
           "احمِ الكرامة والخصوصية"
         ]
-      }
+      },
+      {
+        title: 'Putting it together at the bedside',
+        titleAr: 'جمع الصورة كاملة عند سرير المريض',
+        draft: true,
+        bodyEn:
+          'Nutrition, hydration and elimination are one system seen from three sides. Assess them together: what goes in (diet history, swallowing, nausea, IV fluids), what comes out (urine, stool, vomit, drains), and what the body shows (weight trend, skin turgor, mucous membranes, oedema, laboratory values such as sodium, potassium and albumin). A patient can look well hydrated and still be malnourished, or overloaded with fluid and depleted of potassium. Chart intake and output accurately for a full twenty-four hours before judging balance, and compare every finding with the patient\'s own baseline rather than the textbook alone.',
+        bodyAr:
+          'التغذية والسوائل والإخراج جهاز واحد يُرى من ثلاث زوايا. قيّمها معاً: ما يدخل (الأكل والبلع والغثيان والسوائل الوريدية)، وما يخرج (البول والبراز والقيء والمصارف)، وما يظهر على الجسم (اتجاه الوزن ومرونة الجلد والأغشية المخاطية والوذمة وقيم المختبر كالصوديوم والبوتاسيوم والألبومين). قد يبدو المريض جيد الترطيب وهو ناقص التغذية، أو محملاً بالسوائل ومنضوب البوتاسيوم. سجّل المدخول والمخرج بدقة لأربع وعشرين ساعة كاملة قبل الحكم على التوازن، وقارن كل نتيجة بخط أساس المريض نفسه لا بالمرجع وحده.',
+        keyPoints: [
+          'Assess intake, output and body signs as one system',
+          'Chart 24 h before judging fluid balance',
+          'Compare with the patient\'s baseline, not the textbook',
+        ],
+        keyPointsAr: [
+          'قيّم المدخول والمخرج وعلامات الجسم كنظام واحد',
+          'سجّل 24 ساعة كاملة قبل الحكم على توازن السوائل',
+          'قارن بخط أساس المريض لا بالمرجع وحده',
+        ],
+      },
+      {
+        title: 'Exam-style reasoning: prioritising findings',
+        titleAr: 'التفكير على نمط الامتحان: ترتيب الأولويات',
+        draft: true,
+        bodyEn:
+          'Integration questions test which finding matters first. Apply three filters in order. Safety: what can kill fastest — airway, breathing, circulation — outranks comfort and chronic problems. New versus expected: a new confusion or a falling urine output outranks a stable, known deficit. Action: choose the finding that changes what you do next, not the most dramatic one. When two options look right, pick the one you can act on yourself first (assess, position, stop an infusion) before the one that waits for a prescription. This ordering — safety, novelty, action — is how examiners expect a nurse to think.',
+        bodyAr:
+          'أسئلة التكامل تختبر أي نتيجة تهم أولاً. طبّق ثلاثة مرشحات بالترتيب. السلامة: ما يقتل أسرع — مجرى الهواء والتنفس والدورة — يتقدم على الراحة والمشاكل المزمنة. الجديد مقابل المتوقع: التشوش الجديد أو نقص البول المتدرج يتقدمان على عجز مستقر معروف. الفعل: اختر النتيجة التي تغيّر ما تفعله تالياً لا الأكثر إثارة. وعندما يبدو خياران صحيحين اختر ما يمكنك فعله بنفسك أولاً (قيّم، غيّر الوضعية، أوقف التسريب) قبل ما ينتظر وصفة. هذا الترتيب — السلامة ثم الجدة ثم الفعل — هو ما يتوقعه الممتحِنون من الممرض.',
+        keyPoints: [
+          'Safety first: airway, breathing, circulation outrank everything',
+          'New and changing findings outrank stable known ones',
+          'Pick the finding that changes your next action',
+        ],
+        keyPointsAr: [
+          'السلامة أولاً: مجرى الهواء والتنفس والدورة تتقدم على كل شيء',
+          'النتائج الجديدة المتغيرة تتقدم على المستقرة المعروفة',
+          'اختر النتيجة التي تغيّر فعلك التالي',
+        ],
+      },
     ]
   },
   {
