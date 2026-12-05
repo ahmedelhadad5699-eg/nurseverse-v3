@@ -153,6 +153,86 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
     alt: "Illustration for the lesson \"Urinary Catheterisation Care\".",
     credit: AI_CREDIT,
   },
+  'NV-L05-029': {
+    src: require('../../assets/lesson-illustrations/NV-L05-029.jpg'),
+    alt: "Illustration for the lesson \"Bladder Scanning and Intermittent Catheterisation\".",
+    credit: AI_CREDIT,
+  },
+  'NV-L05-030': {
+    src: require('../../assets/lesson-illustrations/NV-L05-030.jpg'),
+    alt: "Illustration for the lesson \"IV Cannula Care and Site Assessment\".",
+    credit: AI_CREDIT,
+  },
+  'NV-L05-031': {
+    src: require('../../assets/lesson-illustrations/NV-L05-031.jpg'),
+    alt: "Illustration for the lesson \"IV Fluids Basics and Infusion Monitoring\".",
+    credit: AI_CREDIT,
+  },
+  'NV-L05-032': {
+    src: require('../../assets/lesson-illustrations/NV-L05-032.jpg'),
+    alt: "Illustration for the lesson \"Oxygen Therapy Basics\".",
+    credit: AI_CREDIT,
+  },
+  'NV-L05-033': {
+    src: require('../../assets/lesson-illustrations/NV-L05-033.jpg'),
+    alt: "Illustration for the lesson \"Suctioning the Airway\".",
+    credit: AI_CREDIT,
+  },
+  'NV-L05-034': {
+    src: require('../../assets/lesson-illustrations/NV-L05-034.jpg'),
+    alt: "Illustration for the lesson \"Nasogastric Tube Care and Feeding\".",
+    credit: AI_CREDIT,
+  },
+  'NV-L05-035': {
+    src: require('../../assets/lesson-illustrations/NV-L05-035.jpg'),
+    alt: "Illustration for the lesson \"Chest Drain Care Basics\".",
+    credit: AI_CREDIT,
+  },
+  'NV-L05-036': {
+    src: require('../../assets/lesson-illustrations/NV-L05-036.jpg'),
+    alt: "Illustration for the lesson \"Tracheostomy Care Basics\".",
+    credit: AI_CREDIT,
+  },
+  'NV-L05-037': {
+    src: require('../../assets/lesson-illustrations/NV-L05-037.jpg'),
+    alt: "Illustration for the lesson \"Administering Enemas and Bowel Care\".",
+    credit: AI_CREDIT,
+  },
+  'NV-L05-038': {
+    src: require('../../assets/lesson-illustrations/NV-L05-038.jpg'),
+    alt: "Illustration for the lesson \"Stoma Care Basics\".",
+    credit: AI_CREDIT,
+  },
+  'NV-L05-039': {
+    src: require('../../assets/lesson-illustrations/NV-L05-039.jpg'),
+    alt: "Illustration for the lesson \"Pre-Operative and Post-Operative Basic Care\".",
+    credit: AI_CREDIT,
+  },
+  'NV-L05-040': {
+    src: require('../../assets/lesson-illustrations/NV-L05-040.jpg'),
+    alt: "Illustration for the lesson \"Care of the Dying Patient\".",
+    credit: AI_CREDIT,
+  },
+  'NV-L05-041': {
+    src: require('../../assets/lesson-illustrations/NV-L05-041.jpg'),
+    alt: "Illustration for the lesson \"Infection Control During Invasive Procedures\".",
+    credit: AI_CREDIT,
+  },
+  'NV-L05-042': {
+    src: require('../../assets/lesson-illustrations/NV-L05-042.jpg'),
+    alt: "Illustration for the lesson \"Documentation of Nursing Procedures\".",
+    credit: AI_CREDIT,
+  },
+  'NV-L05-043': {
+    src: require('../../assets/lesson-illustrations/NV-L05-043.jpg'),
+    alt: "Illustration for the lesson \"Clinical Integration and Case Synthesis in Fundamental Nursing Practice\".",
+    credit: AI_CREDIT,
+  },
+  'NV-L05-044': {
+    src: require('../../assets/lesson-illustrations/NV-L05-044.jpg'),
+    alt: "Illustration for the lesson \"Fundamentals Review, Exam Preparation and Safety Synthesis\".",
+    credit: AI_CREDIT,
+  },
   'NV-L04-010': {
     src: require('../../assets/preview-photos/p6129236.jpg'),
     alt: 'A nurse listening to a patient\'s chest with a stethoscope.',
