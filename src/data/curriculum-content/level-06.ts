@@ -4562,7 +4562,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "الأوامر المنقولة تحتاج تحققاً مستقلاً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 70-year-old man with poorly controlled diabetes is started on a variable-rate insulin infusion. The handwritten order reads 'Actrapid 10U subcut then hourly BG, adjust per scale'. The nurse preparing the dose reads the '10U' and draws up 100 units into the syringe before a second nurse asks to see the order.",
+      patientAr: "راجل 70 سنة عنده سكر غير متحكم بدأ له محلول أنسولين متغير المعدل. الأمر المكتوب بخط اليد: \"Actrapid 10U subcut ثم سكر كل ساعة، التعديل حسب الجدول\". الممرضة اللي بتحضّر الجرعة قرأت \"10U\" وسحبت 100 وحدة في السرنجة قبل ما ممرضة تانية تطلب تشوف الأمر.",
+      vitals: [
+        {
+          label: "Order as written",
+          labelAr: "الأمر كما هو مكتوب",
+          value: "Actrapid 10U subcut"
+        },
+        {
+          label: "Drug",
+          labelAr: "الدواء",
+          value: "insulin (high alert)"
+        },
+        {
+          label: "Intended dose",
+          labelAr: "الجرعة المقصودة",
+          value: "10 units"
+        },
+        {
+          label: "Drawn up",
+          labelAr: "المسحوب",
+          value: "100 units"
+        },
+        {
+          label: "Second check",
+          labelAr: "مراجعة الزميل",
+          value: "asked to see the order"
+        }
+      ],
+      reasoningEn: "A trailing 'U' for units is a recognised trap: it is easily read as a zero, and 10 units becoming 100 units of insulin can kill. The order itself is also incomplete for a variable-rate infusion - it names no scale, no monitoring interval beyond 'hourly', and no route for adjustment. Both the abbreviation and the missing detail have to go back to the prescriber before anything is drawn up.",
+      reasoningAr: "حرف الـ U في آخر الرقم اختصار معروف بالفخ: بيتقري بسهولة صفر، و10 وحدات تبقى 100 وحدة أنسولين ممكن تقتل. والأمر نفسه ناقص لمحلول متغير المعدل - مفيش جدول، ولا فاصل مراقبة غير \"كل ساعة\"، ولا طريق للتعديل. الاختصار والتفاصيل الناقصة الاتنين لازم يرجعوا للطبيب قبل ما أي حاجة تتسحب.",
+      steps: [
+        {
+          en: "Stop the preparation and do not give anything. Nothing is drawn up until the order is clear.",
+          ar: "وقّف التحضير وما تديش أي حاجة. مفيش حاجة تتسحب لحد ما الأمر يبقى واضح."
+        },
+        {
+          en: "Take the order to the prescriber and ask for it in full words: insulin name, dose in units written out, route, frequency, the adjustment scale, and who reviews it.",
+          ar: "خد الأمر للطبيب واطلب كتابته بكلمات كاملة: اسم الأنسولين، والجرعة بالوحدات مكتوبة، والطريق، والتكرار، وجدول التعديل، ومين يراجعه."
+        },
+        {
+          en: "Read every order against the safe-writing rules: no 'U' or 'IU', no trailing zero after a decimal point, a leading zero before it, and units, micrograms and milligrams written in full.",
+          ar: "راجع كل أمر على قواعد الكتابة الآمنة: مفيش \"U\" ولا \"IU\"، ومفيش صفر زايد بعد العلامة العشرية، وصفر قبله، والوحدات والميكروجرام والملليجرام تتكتب كاملة."
+        },
+        {
+          en: "For any high-alert drug, get an independent second check of the order, the calculation and the syringe before it is given.",
+          ar: "لأي دواء عالي الخطورة، خد مراجعة تانية مستقلة للأمر والحساب والسرنجة قبل الإعطاء."
+        },
+        {
+          en: "Record the clarification in the notes: what was unclear, who clarified it, the time, and the dose that was finally given.",
+          ar: "سجّل التوضيح في الملف: ايه اللي كان مش واضح، ومين وضّحه، والوقت، والجرعة اللي اتعطت في الآخر."
+        },
+        {
+          en: "Hand over the clarified order explicitly, so the next shift does not go back to reading the old line.",
+          ar: "سلّم الأمر الموضّح صريح، عشان الشيفت اللي بعده ما يرجعش يقرأ السطر القديم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Reading 10U as 100 and giving it because the syringe looked right.",
+          ar: "تقرأ 10U كـ100 وتديها لأن السرنجة شكلها صح."
+        },
+        {
+          en: "Accepting a verbal dose without writing it down and reading it back.",
+          ar: "تقبل جرعة بالكلام من غير ما تكتبها وتقراها تاني."
+        },
+        {
+          en: "Filling in the missing parts of an order yourself - the scale, the frequency - because it seems obvious.",
+          ar: "تكمّل الأجزاء الناقصة في الأمر بنفسك - الجدول والتكرار - لأنه باين."
+        },
+        {
+          en: "Checking the order after the drug is drawn up, when the error is already in the syringe.",
+          ar: "تراجع الأمر بعد ما الدواء اتسحب، والخطأ بقى في السرنجة."
+        }
+      ],
+      escalate: [
+        {
+          en: "If a dose has already been given, tell the doctor at once and monitor the glucose closely; insulin errors are treated by watching and by glucose, not by waiting.",
+          ar: "لو جرعة اتعطت بالفعل، بلّغ الطبيب فورًا وراقب السكر عن قرب؛ أخطاء الأنسولين بتتعالج بالمراقبة والجلوكوز مش بالاستنظار."
+        },
+        {
+          en: "A glucose below 4 mmol/L after any insulin dose needs treating immediately as hypoglycaemia.",
+          ar: "سكر أقل من 4 بعد أي جرعة أنسولين محتاج علاج فوري كهبوط سكر."
+        },
+        {
+          en: "Any order you cannot read in full is an escalation the same shift, not a reason to guess.",
+          ar: "أي أمر مش قادر تقرأه كامل تصعيد في نفس الشيفت، مش سبب تخمّن."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is 'U' for units dangerous?",
+          qAr: "ليه حرف U للوحدات خطر؟",
+          a: "It is easily read as a zero or mistaken for another unit, which changes the dose tenfold. Units must be written in full.",
+          aAr: "بيتقرأ بسهولة صفر أو يتفهم كوحدة تانية، وده بيغيّر الجرعة عشر أضعاف. الوحدات تتكتب كاملة."
+        },
+        {
+          q: "What is missing from this order beyond the abbreviation?",
+          qAr: "ايه الناقص في الأمر ده غير الاختصار؟",
+          a: "The adjustment scale, the monitoring interval and who reviews it - a variable-rate insulin order has to say how the rate changes and on what numbers.",
+          aAr: "جدول التعديل، وفاصل المراقبة، ومين يراجعه - أمر الأنسولين متغير المعدل لازم يقول المعدل بيتغير إزاي وعلى أنهي أرقام."
+        },
+        {
+          q: "Why is the second check done before drawing up rather than after?",
+          qAr: "ليه المراجعة التانية قبل السحب مش بعده؟",
+          a: "Because after drawing up the error is already in the syringe and looks normal. Checking the order first catches it while it is still a number on paper.",
+          aAr: "لأن بعد السحب الخطأ بقى في السرنجة وشكله طبيعي. مراجعة الأمر الأول بتلقطه وهو لسه رقم على ورق."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-023",
@@ -4662,7 +4773,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "استخدم أداة قياس لا ملعقة منزلية"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 45-year-old man is prescribed bisoprolol 1.25 mg once daily. The ward stocks 2.5 mg tablets, which are scored. Later the same shift a 6-year-old child on the paediatric ward is prescribed 300 mg of paracetamol elixir, and the stock bottle is 500 mg in 5 ml. Both doses have to be prepared by the same nurse within the hour.",
+      patientAr: "راجل 45 سنة مكتوب له بيسوبرولول 1.25 مللي مرة يوميًا. القسم فيه أقراص 2.5 مللي، وعليها خط قسمة. وفي نفس الشيفت طفل 6 سنين في قسم الأطفال مكتوب له 300 مللي باراسيتامول شراب، والزجاجة 500 مللي في 5 مللي. الجرعتين لازم تتحضروا من نفس الممرضة خلال ساعة.",
+      vitals: [
+        {
+          label: "Adult order",
+          labelAr: "أمر البالغ",
+          value: "bisoprolol 1.25 mg daily"
+        },
+        {
+          label: "Adult stock",
+          labelAr: "المخزون",
+          value: "2.5 mg scored tablets"
+        },
+        {
+          label: "Child order",
+          labelAr: "أمر الطفل",
+          value: "paracetamol 300 mg"
+        },
+        {
+          label: "Child stock",
+          labelAr: "المخزون",
+          value: "500 mg in 5 ml"
+        },
+        {
+          label: "Child weight",
+          labelAr: "وزن الطفل",
+          value: "20 kg"
+        }
+      ],
+      reasoningEn: "Two calculations, two different kinds of care. The adult dose is half a scored tablet, which is acceptable because the tablet is designed to be split. The child's dose is a volume, not a fraction of a tablet, and getting it wrong means millilitres of concentrated syrup - which is why paediatric doses are calculated by weight and measured in an oral syringe, never in a spoon.",
+      reasoningAr: "حسابين، ونوعين مختلفين من العناية. جرعة البالغ نص قرص عليه خط قسمة، وده مقبول لأن القرص مصمم يتقسم. جرعة الطفل حجم مش جزء من قرص، والغلط فيها معناه مللي من شراب مركّز - وعشان كده جرعات الأطفال بتتحسب بالوزن وتتقاس بسرنجة فم مش بملعقة.",
+      steps: [
+        {
+          en: "Write the calculation down before you touch the stock: what is prescribed, what you have, and the arithmetic, so it can be checked by a second person.",
+          ar: "اكتب الحساب قبل ما تلمس المخزون: المكتوب، والموجود، والعمليات، عشان حد تاني يراجعه."
+        },
+        {
+          en: "Adult: 1.25 mg from 2.5 mg tablets is half a tablet. Split it along the score line with a tablet cutter, give one half, and discard the other half unless your policy allows it to be kept labelled.",
+          ar: "البالغ: 1.25 من أقراص 2.5 يعني نص قرص. اقسمه على خط القسمة بقطاعة أقراص، ادي نص، وارمي النص التاني إلا لو سياستك بتسمح بحفظه معلّم."
+        },
+        {
+          en: "Child: use the weight-based dose on the prescription, then calculate the volume: 300 mg needed, 500 mg in 5 ml, so 300 divided by 500 times 5 equals 3 ml.",
+          ar: "الطفل: استخدم الجرعة حسب الوزن في الوصفة، وبعدين احسب الحجم: مطلوب 300 مللي، والزجاجة 500 مللي في 5 مللي، فـ300 على 500 في 5 يساوي 3 مللي."
+        },
+        {
+          en: "Measure the child's dose in an oral syringe, not a spoon, and check the strength on the bottle label twice because children's paracetamol comes in more than one concentration.",
+          ar: "قيس جرعة الطفل بسرنجة فم مش بملعقة، وراجع تركيز الزجاجة مرتين لأن باراسيتامول الأطفال بييجي بأكتر من تركيز."
+        },
+        {
+          en: "Have a second person check both calculations and both preparations, and record the dose, the volume or fraction, and the time.",
+          ar: "خلّي شخص تاني يراجع الحسابين والتحضيرين، وسجّل الجرعة والحجم أو الجزء والوقت."
+        },
+        {
+          en: "Check the dose against the maximum for the child's weight and age before giving, because a correct calculation of a wrong prescription is still wrong.",
+          ar: "راجع الجرعة على الحد الأقصى لوزن الطفل وسنه قبل الإعطاء، لأن حساب صح لوصفة غلط يفضل غلط."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Splitting a tablet that is not scored, or cutting a modified-release tablet to make a fraction.",
+          ar: "تقسم قرص مش عليه خط قسمة، أو تقطع قرص ممتد المفعول عشان تعمل جزء."
+        },
+        {
+          en: "Measuring a child's syrup in a kitchen spoon or a teaspoon, which varies and is not a dose.",
+          ar: "تقيس شراب الطفل بملعقة مطبخ أو ملعقة شاي، وده بيتفاوت ومش جرعة."
+        },
+        {
+          en: "Using the adult concentration for a child because it is what is on the shelf.",
+          ar: "تستخدم تركيز البالغ للطفل لأنه اللي على الرف."
+        },
+        {
+          en: "Doing the arithmetic in your head at the bedside and not writing it down, so nobody can check it.",
+          ar: "تعمل الحساب في دماغك جنب السرير وما تكتبهوش، فمحدش يقدر يراجعه."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any dose that comes out as an unusual volume or fraction - more than a whole tablet, or millilitres that do not match the weight - is a reason to stop and recheck with the prescriber or pharmacist.",
+          ar: "أي جرعة تطلع حجم أو جزء غير معتاد - أكتر من قرص كامل، أو مللي مش متناسبة مع الوزن - سبب توقف وإعادة مراجعة مع الطبيب أو الصيدلي."
+        },
+        {
+          en: "A child given the wrong volume needs the doctor and the poison information service the same hour, not observation alone.",
+          ar: "طفل خد حجم غلط محتاج الطبيب وخدمة معلومات السموم في نفس الساعة، مش مراقبة بس."
+        },
+        {
+          en: "A heart-rate drop or dizziness after a beta-blocker dose needs review before the next one.",
+          ar: "نزول النبض أو دوخة بعد جرعة حاجب بيتا محتاجة مراجعة قبل الجرعة الجاية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is half a scored tablet acceptable but half an unscored one is not?",
+          qAr: "ليه نص قرص عليه خط قسمة مقبول ونص قرص من غيره لأ؟",
+          a: "A scored tablet is manufactured to be split into equal halves of the same dose. An unscored one is not, so the halves can differ and the dose becomes unknown.",
+          aAr: "القرص اللي عليه خط قسمة مصنوع يتقسم لنصين متساويين بنفس الجرعة. اللي من غيره مش كده، فالنصين ممكن يختلفوا والجرعة تبقى مجهولة."
+        },
+        {
+          q: "How do you calculate a liquid volume from a dose?",
+          qAr: "إزاي تحسب حجم سائل من جرعة؟",
+          a: "Dose needed divided by the amount in the bottle, times the volume it is in: 300 divided by 500 times 5 gives 3 ml.",
+          aAr: "الجرعة المطلوبة على الكمية في الزجاجة، في الحجم اللي هي فيه: 300 على 500 في 5 يساوي 3 مللي."
+        },
+        {
+          q: "Why check the child's dose against a maximum as well as calculating it?",
+          qAr: "ليه تراجع جرعة الطفل على حد أقصى بالإضافة للحساب؟",
+          a: "Because the calculation only tells you what the prescription asks for. If the prescription itself is wrong, a perfect calculation gives a dangerous volume.",
+          aAr: "لأن الحساب بيقولك الوصفة طالبة ايه بس. لو الوصفة نفسها غلط، حساب مظبوط بيدي حجم خطر."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-024",
@@ -4762,7 +4984,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "لا تلحق تسريباً متأخراً إلا بأمر"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 60-year-old man with gastroenteritis is prescribed one litre of sodium chloride 0.9 percent over eight hours through a gravity giving set that delivers 20 drops per millilitre. The set was last used for a bag running at 250 ml an hour, and the roller clamp has not been changed. Two hours later he is breathless with crackles at both bases, a respiratory rate of 24 and saturation of 92 percent.",
+      patientAr: "راجل 60 سنة عنده نزلة معوية ومكتوب له لتر محلول ملح 0.9% على 8 ساعات بمجموعة تنقيط جاذبية بتدي 20 نقطة في المللي. المجموعة كانت مستخدمة لكيس بينزل 250 مللي في الساعة، والمشبك مش اتغير. بعد ساعتين بقى بينهج وفيه خراخر في القاعدتين، التنفس 24، والتشبع 92%.",
+      vitals: [
+        {
+          label: "Prescription",
+          labelAr: "الأمر",
+          value: "1000 ml over 8 h"
+        },
+        {
+          label: "Set",
+          labelAr: "المجموعة",
+          value: "20 drops/ml"
+        },
+        {
+          label: "Rate running",
+          labelAr: "السرعة الفعلية",
+          value: "250 ml/h"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "التشبع",
+          value: "92%"
+        }
+      ],
+      reasoningEn: "The prescribed rate is 1000 ml in 8 hours, which is 125 ml an hour. The set was left at the rate for the previous bag, 250 ml an hour, so he has had about a litre in four hours instead of eight - and for a 60-year-old with gastroenteritis that is enough to overload him. The number on the bag is not the dose; the rate is.",
+      reasoningAr: "السرعة المكتوبة 1000 مللي في 8 ساعات، يعني 125 مللي في الساعة. المجموعة سابت على سرعة الكيس اللي قبلها، 250 مللي في الساعة، فأخد حوالي لتر في أربع ساعات بدل تمانية - ولواحد 60 سنة عنده نزلة معوية ده كافي يحتبس. الرقم على الكيس مش الجرعة؛ السرعة هي الجرعة.",
+      steps: [
+        {
+          en: "Work out the rate before you touch the clamp: 1000 ml divided by 8 hours is 125 ml an hour.",
+          ar: "احسب السرعة قبل ما تلمس المشبك: 1000 مللي على 8 ساعات تساوي 125 مللي في الساعة."
+        },
+        {
+          en: "For a gravity set of 20 drops per millilitre, drops per minute is 125 times 20 divided by 60, which is about 42 drops a minute.",
+          ar: "لمجموعة 20 نقطة في المللي، النقط في الدقيقة = 125 × 20 ÷ 60، يعني حوالي 42 نقطة في الدقيقة."
+        },
+        {
+          en: "Set the rate from the prescription every time you hang a bag, and say the number out loud as you count the drops or set the pump.",
+          ar: "اظبط السرعة من الأمر كل مرة تعلّق كيس، وقول الرقم بصوت عالي وانت بتعد النقط أو بتظبط الجهاز."
+        },
+        {
+          en: "Treat the overload you have found: slow or stop the infusion, sit him up, take observations, and tell the doctor now with the volume he has actually received.",
+          ar: "اتعامل مع الاحتباس اللي لقيته: بطّئ أو وقّف المحلول، اقعدّه، خد ملاحظات، وبلّغ الطبيب حالًا بالكمية اللي أخدها فعلاً."
+        },
+        {
+          en: "Chart the hourly volume infused against the prescription, so a rate that is wrong shows up in the first hour rather than the fourth.",
+          ar: "سجّل الكمية كل ساعة مقابل الأمر، عشان السرعة الغلط تبان في الساعة الأولى مش الرابعة."
+        },
+        {
+          en: "Look at what let it happen: the clamp was not reset, no pump, and nobody checked the rate at the handover.",
+          ar: "بص على اللي خلّى ده يحصل: المشبك ما اتظبطش، مفيش جهاز، ومحدش راجع السرعة في التسليم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Carrying the previous rate over to a new bag because the clamp was already set.",
+          ar: "تنقل السرعة القديمة على كيس جديد لأن المشبك كان مظبوط أصلًا."
+        },
+        {
+          en: "Counting drops once at the start and never checking again, when the rate drifts as the bag empties.",
+          ar: "تعد النقط مرة في الأول وما تراجعش تاني، والسرعة بتتغير مع نزول الكيس."
+        },
+        {
+          en: "Treating the breathlessness as his infection worsening before considering the fluid he has received.",
+          ar: "تعالج النهجان كتدهور العدوى قبل ما تفكر في السوائل اللي أخدها."
+        },
+        {
+          en: "Charting '1 litre in progress' instead of the hourly volume, so the error is invisible.",
+          ar: "تكتب \"لتر شغال\" بدل الكمية كل ساعة، فالخطأ يبقى مش باين."
+        }
+      ],
+      escalate: [
+        {
+          en: "A saturation below 92 percent, a respiratory rate above 24, or pink frothy sputum needs the doctor immediately as fluid overload.",
+          ar: "تشبع أقل من 92%، أو تنفس فوق 24، أو بلغم رغوي وردي محتاج الطبيب فورًا كاحتباس سوائل."
+        },
+        {
+          en: "A falling blood pressure with a rising pulse during infusion may be sepsis rather than overload and changes the plan completely.",
+          ar: "ضغط بينزل مع نبض بيزيد أثناء المحلول ممكن يكون تعفن دم مش احتباس وبيغيّر الخطة تمامًا."
+        },
+        {
+          en: "No urine for six hours with a rising creatinine means the fluid is not going where it should, and needs review the same hour.",
+          ar: "مفيش بول ست ساعات مع كرياتينين بيزيد معناه السوائل مش بتروح مكانها الصح، ومحتاجة مراجعة في نفس الساعة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "How do you get from a prescription to drops per minute?",
+          qAr: "إزاي توصل من الأمر للنقط في الدقيقة؟",
+          a: "Divide the volume by the hours to get millilitres per hour, then multiply by the drop factor and divide by 60. Here 1000 over 8 is 125 ml/h, and 125 times 20 divided by 60 is about 42 drops a minute.",
+          aAr: "اقسم الكمية على الساعات تجيب المللي في الساعة، واضرب في معامل التنقيط واقسم على 60. هنا 1000 على 8 = 125 مللي/ساعة، و125 × 20 ÷ 60 حوالي 42 نقطة في الدقيقة."
+        },
+        {
+          q: "Why is the rate part of the prescription rather than a nursing choice?",
+          qAr: "ليه السرعة جزء من الأمر مش اختيار تمريضي؟",
+          a: "Because how fast fluid enters is what decides whether it fills the circulation or floods the lungs. The prescriber sets it and the nurse delivers that rate exactly.",
+          aAr: "لأن سرعة دخول السائل هي اللي بتحدد إذا كان بيملأ الدورة ولا بيغرق الرئة. الطبيب بيحددها والممرضة بتنفذها بالظبط."
+        },
+        {
+          q: "What would have caught this in the first hour?",
+          qAr: "ايه اللي كان هيلقط ده في الساعة الأولى؟",
+          a: "An hourly volume recorded against the prescription. A rate of 250 instead of 125 shows up immediately as double the expected volume.",
+          aAr: "كمية مسجلة كل ساعة مقابل الأمر. سرعة 250 بدل 125 بتبان فورًا كضعف الكمية المتوقعة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-025",
