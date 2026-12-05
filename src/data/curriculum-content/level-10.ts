@@ -2947,7 +2947,150 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "غرفة هادئة معتمة وشرح واضح للأسرة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 31-year-old woman is 33 weeks pregnant and comes in with pain in the upper right of her abdomen, nausea and a headache for two days. She looks unwell and her face is puffy. She says the pain is under her ribs and it is worse when she breathes in. Her blood pressure is 158/102 and there is blood and protein in her urine sample.",
+      patientAr: "ست 31 سنة حامل في الأسبوع 33 وجاية بوجع في أعلى يمين بطنها وغثيان وصداع من يومين. شكلها تعبان ووشها متورم. بتقول الوجع تحت ضلوعها وبيوحّش لما تشهق. ضغطها 158/102 وفيه دم وبروتين في عينة البول.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "158/102 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "104/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.9 C"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "22/min"
+        },
+        {
+          label: "Platelets",
+          labelAr: "الصفائح",
+          value: "78 x 10^9/L"
+        },
+        {
+          label: "Liver enzymes",
+          labelAr: "إنزيمات الكبد",
+          value: "raised, AST 140 U/L"
+        },
+        {
+          label: "Urine",
+          labelAr: "البول",
+          value: "protein 3+, blood present"
+        },
+        {
+          label: "Reflexes",
+          labelAr: "المنعكسات",
+          value: "brisk"
+        },
+        {
+          label: "Fetal heartbeat",
+          labelAr: "نبض الجنين",
+          value: "146/min, reduced variability"
+        }
+      ],
+      reasoningEn: "The pain under the right ribs with nausea, a raised blood pressure, protein and blood in the urine, a low platelet count and raised liver enzymes is the pattern of a severe complication of pre-eclampsia in which the blood and the liver are affected. It is an emergency that can go from this to a fit, a liver injury or a bleeding problem within hours, and the delivery decision usually follows quickly because it is the only cure. Her platelet count and her liver are the numbers the team will watch, and the baby's tracing matters because the placenta is affected by the same process. Nothing here is treated with a painkiller and a review tomorrow, and nothing is given by mouth in case she needs an anaesthetic.",
+      reasoningAr: "الوجع تحت الضلوع اليمين مع غثيان، وضغط عالي، ودم وبروتين في البول، وصفائح واطية وإنزيمات كبد عالية هو نمط مضاعفة شديدة لتسمم الحمل فيها الدم والكبد متأثرين. طوارئ ممكن تروح من كده لتشنج أو أذى كبد أو مشكلة نزيف في ساعات، وقرار الولادة عادة بييجي بسرعة لأنه العلاج الوحيد. صفائحها وكبدها هم الأرقام اللي الفريق هيراقبها، ورسم الجنين مهم لأن المشيمة متأثرة بنفس العملية. مفيش حاجة هنا بتتعالج بمسكن ومراجعة بكرة، ومفيش حاجة بتتدي بالفم تحسبًا لأنها ممكن تحتاج تخدير.",
+      steps: [
+        {
+          en: "Call the doctor and the senior team immediately and report the pain, the blood pressure, the platelets and the liver enzymes as a suspected severe complication, because this is an emergency.",
+          ar: "نادي الطبيب والفريق الكبير فورًا وبلّغ بالوجع والضغط والصفائح وإنزيمات الكبد كمضاعفة شديدة مشتبهة، لأن دي طوارئ."
+        },
+        {
+          en: "Keep her nil by mouth as the protocol says and record it, because she may need an anaesthetic at any point.",
+          ar: "خليها صايمة زي ما البروتوكول بيقول وسجّل ده، لأنها ممكن تحتاج تخدير في أي لحظة."
+        },
+        {
+          en: "Take and record the full observations, the reflexes and the urine output, and repeat the blood pressure at the interval the protocol sets.",
+          ar: "خد وسجّل العلامات كاملة والمنعكسات وكمية البول، وأعد الضغط في الفاصل اللي البروتوكول بيحدده."
+        },
+        {
+          en: "Give the medicines the protocol orders for the blood pressure and for preventing fits exactly as prescribed, and record the times, and report any delay.",
+          ar: "ادي الأدوية اللي البروتوكول بيطلبها للضغط ولمنع التشنجات زي ما موصوف بالظبط، وسجّل الأوقات، وبلّغ عن أي تأخير."
+        },
+        {
+          en: "Prepare for the bloods and the products the team will order, and make sure the samples go with the times recorded, because the trend is the answer.",
+          ar: "استعد للتحاليل والمنتجات اللي الفريق هيطلبها، واتأكد إن العينات رايحة بالأوقات مسجلة، لأن الاتجاه هو الجواب."
+        },
+        {
+          en: "Monitor the baby as the protocol says and report a tracing that is not reassuring immediately.",
+          ar: "راقب الجنين زي ما البروتوكول بيقول وبلّغ فورًا عن رسم مش مطمن."
+        },
+        {
+          en: "Watch for bleeding from the gums, the drip site or the vagina and report it at once, because the platelets are low.",
+          ar: "راقب نزيف من اللثة أو مكان الكانيولا أو المهبل وبلّغ فورًا، لأن الصفائح واطية."
+        },
+        {
+          en: "Keep her informed in short sentences, record what was explained to her and her family, and stay with her until the senior team takes over.",
+          ar: "خليها عارفة اللي بيحصل بجمل قصيرة، وسجّل اللي اتشرح ليها ولأهلها، وافضل معاها لحد ما الفريق الكبير يستلم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving her food and drink because she is nauseated and hungry.",
+          ar: "تديها أكل وشرب لأنها غثيانة وجعانة."
+        },
+        {
+          en: "Treating the rib pain as indigestion.",
+          ar: "تعالج وجع الضلوع كحرقان معدة."
+        },
+        {
+          en: "Waiting for the morning bloods before reporting.",
+          ar: "تستنى تحاليل الصبح قبل التبليغ."
+        },
+        {
+          en: "Reassuring the family that the platelets will come up on their own.",
+          ar: "تطمن الأهل إن الصفائح هتطلع لوحدها."
+        },
+        {
+          en: "Leaving the drip site unwatched because it looks fine.",
+          ar: "تسيب مكان الكانيولا بدون مراقبة لأنه شكله كويس."
+        }
+      ],
+      escalate: [
+        {
+          en: "A fit, a severe headache, visual loss, breathlessness or a blood pressure that stays at 160/110 or above needs immediate senior review.",
+          ar: "تشنج، أو صداع شديد، أو فقدان رؤية، أو نهجان، أو ضغط بيفضل 160/110 أو أكتر، محتاج مراجعة senior فورية."
+        },
+        {
+          en: "Any bleeding that does not stop, or a falling urine output, needs immediate review, because the platelets and the kidneys are both at risk.",
+          ar: "أي نزيف مش بيقف، أو بول بيقل، محتاج مراجعة فورية، لأن الصفائح والكلى في خطر."
+        },
+        {
+          en: "A fetal tracing that is not reassuring needs the delivery decision reviewed at once.",
+          ar: "رسم جنين مش مطمن محتاج مراجعة قرار الولادة فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is this just bad indigestion?",
+          qAr: "ده مجرد حرقان معدة؟",
+          a: "No. Pain under the right ribs with nausea, a high blood pressure, protein and blood in the urine and a low platelet count is a serious complication of pre-eclampsia that affects the blood and the liver. That is why it is being treated as an emergency.",
+          aAr: "لأ. وجع تحت الضلوع اليمين مع غثيان وضغط عالي وبروتين ودم في البول وصفائح واطية مضاعفة خطيرة لتسمم الحمل بتأثر على الدم والكبد. عشان كده بيتعامل كطارئ."
+        },
+        {
+          q: "Why can't I eat?",
+          qAr: "ليه ممنوع آكل؟",
+          a: "Because you may need an anaesthetic for the delivery, and an empty stomach is safer then. It is not to make you uncomfortable; it is because the plan can change quickly.",
+          aAr: "لأنك ممكن تحتاجي تخدير للولادة، والمعدة الفاضية أأمن ساعتها. مش عشان تتعبك، لكن لأن الخطة ممكن تتغير بسرعة."
+        },
+        {
+          q: "Will the baby be alright?",
+          qAr: "البيبي هيكون كويس؟",
+          a: "The baby is monitored closely because the placenta is affected by the same condition, and the team weighs the timing of delivery for both of you. The monitoring is how changes are caught early, which is the best protection available.",
+          aAr: "البيبي بيتراقب قريب لأن المشيمة متأثرة بنفس الحالة، والفريق بيوازن توقيت الولادة ليكم الاتنين. المتابعة هي طريقة اكتشاف التغيرات بدري، وهي أفضل حماية متاحة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-014",
@@ -3047,7 +3190,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "فحص بعد الولادة في 6-13 أسبوعاً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 28-year-old woman is 26 weeks pregnant and her glucose screening test is positive. She has a family history of diabetes and her baby is measuring large. She is upset and asks whether she caused this by eating sweets, and whether she will need insulin for the rest of her life.",
+      patientAr: "ست 28 سنة حامل في الأسبوع 26 وتحليل تحري السكر طلع إيجابي. عندها تاريخ عائلي سكر والبيبي مقاسه كبير. زعلانة وبتسأل هل هي السبب في ده بأكل الحلويات، وهل هتحتاج أنسولين لبقية عمرها.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "118/74 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "82/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "82 kg"
+        },
+        {
+          label: "BMI",
+          labelAr: "مؤشر كتلة الجسم",
+          value: "29"
+        },
+        {
+          label: "Fasting glucose",
+          labelAr: "سكر صايم",
+          value: "5.6 mmol/L"
+        },
+        {
+          label: "Fundal height",
+          labelAr: "ارتفاع قاع الرحم",
+          value: "29 cm at 26 weeks"
+        },
+        {
+          label: "Urine ketones",
+          labelAr: "الكيتونات",
+          value: "negative"
+        }
+      ],
+      reasoningEn: "Diabetes that appears in pregnancy is a condition of the pregnancy itself, driven by the hormones of the placenta, and it is not caused by eating sweets, which is the first thing she needs to hear because blame does not lower a glucose. It matters because a high glucose on both sides of the placenta makes the baby grow large, which affects the birth, and it raises the risks for her too. The first treatment is the food plan and the activity, with the glucose monitoring the protocol sets, and the medicine is added only if the targets are not met, which is a decision made on the readings rather than on one test. Most women with this condition return to normal after the birth, but the test after delivery is not optional, because it is the chance to catch diabetes early in the years that follow.",
+      reasoningAr: "السكر اللي بيظهر في الحمل حالة بتاعة الحمل نفسه، مدفوعة بهرمونات المشيمة، ومش سببه أكل الحلويات، وده أول حاجة لازم تسمعه لأن اللوم مش بينزل سكر. مهم لأنه سكر عالي على ناحيتين المشيمة بيخلي البيبي يكبر، وده بيأثر على الولادة، وبيرفع المخاطر عليها هي كمان. أول علاج هو خطة الأكل والنشاط، مع متابعة السكر اللي البروتوكول بيحددها، والدوا بيتضاف بس لو الأهداف ما اتحققتش، والقرار بيتاخد على القراءات مش على تحليل واحد. معظم الستات بيرجعوا طبيعي بعد الولادة، لكن التحليل بعد الولادة مش اختياري، لأنه الفرصة لاكتشاف السكر بدري في السنين اللي بعدها.",
+      steps: [
+        {
+          en: "Report the positive screening test and the fetal size to the doctor, and record the values and the dates, because the plan depends on the numbers.",
+          ar: "بلّغ الطبيب بتحليل التحري الإيجابي وحجم الجنين، وسجّل الأرقام والتواريخ، لأن الخطة بتعتمد على الأرقام."
+        },
+        {
+          en: "Say plainly that she did not cause this by eating sweets, and explain where it comes from, because she is carrying blame that changes nothing.",
+          ar: "قول بوضوح إنها مش السبب بأكل الحلويات، واشرح مصدره منين، لأنها شايلة لوم مش بيغير حاجة."
+        },
+        {
+          en: "Cover the glucose monitoring the protocol sets: when to test, what the targets are, and how to record the readings, and check she can do it.",
+          ar: "غطِّ متابعة السكر اللي البروتوكول بيحددها: تقيس امتى، والأهداف ايه، وإزاي تسجّل القراءات، واتأكد إنها تقدر تعملها."
+        },
+        {
+          en: "Get the food plan from the dietitian and record the referral, and explain that it is a plan for the pregnancy, not a starvation diet.",
+          ar: "جيب خطة الأكل من أخصائي التغذية وسجّل الإحالة، واشرح إنها خطة للحمل مش رجيم تجويع."
+        },
+        {
+          en: "Cover the activity the protocol allows and record what she agrees to do, because movement helps the glucose without harm.",
+          ar: "غطِّ النشاط اللي البروتوكول بيسمح بيه وسجّل اللي توافقت عليه، لأن الحركة بتساعد السكر بدون ضرر."
+        },
+        {
+          en: "Explain when the medicine is added: not because she failed, but because the readings are above target for the time the protocol names, and it is reviewed with the readings.",
+          ar: "اشرح امتى الدوا بيتضاف: مش لأنها فشلت، لكن لأن القراءات فوق الهدف للمدة اللي البروتوكول بيسميها، وبيتراجع بالقراءات."
+        },
+        {
+          en: "Cover the monitoring of the baby and the birth plan the protocol names, and why the size of the baby changes the plan.",
+          ar: "غطِّ متابعة الجنين وخطة الولادة اللي البروتوكول بيسميها، وليه حجم البيبي بيغير الخطة."
+        },
+        {
+          en: "Set the test after the birth and the follow-up, and record that she was told why it matters, so it is not lost in the first weeks with a newborn.",
+          ar: "حدد التحليل بعد الولادة والمتابعة، وسجّل إنها اتعرفت ليه مهم، عشان ما يتوهش في أول أسابيع مع مولود."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her she caused it with her diet.",
+          ar: "تقولها هي السبب في أكلها."
+        },
+        {
+          en: "Putting her straight on insulin without trying the food plan and monitoring.",
+          ar: "تحطها على أنسولين على طول بدون تجربة خطة الأكل والمتابعة."
+        },
+        {
+          en: "Telling her to eat as little as possible to keep the glucose down.",
+          ar: "تقولها تاكل أقل ما يمكن عشان السكر ينزل."
+        },
+        {
+          en: "Saying it will disappear after birth so no test is needed.",
+          ar: "تقولها هيروح بعد الولادة فمفيش تحليل مطلوب."
+        },
+        {
+          en: "Giving her a target without showing her how to measure.",
+          ar: "تديها هدف بدون ما تعلمها تقيس إزاي."
+        }
+      ],
+      escalate: [
+        {
+          en: "A glucose reading far above target that does not come down, with thirst, passing a lot of urine or vomiting, needs same-day review.",
+          ar: "قراية سكر عالية جدًا مش بتنزل، مع عطش وتبول كتير أو ترجيع، محتاجة مراجعة نفس اليوم."
+        },
+        {
+          en: "Reduced fetal movements need review the same day.",
+          ar: "قلة حركة الجنين محتاجة مراجعة نفس اليوم."
+        },
+        {
+          en: "A headache, visual changes or a raised blood pressure needs urgent review, because the conditions can come together.",
+          ar: "صداع، أو تغير في الرؤية، أو ضغط عالي، محتاج مراجعة عاجلة، لأن الحالات ممكن تيجي مع بعض."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Did I cause this with sweets?",
+          qAr: "أنا السبب بالحلويات؟",
+          a: "No. This kind of diabetes comes from the hormones of the placenta changing how your body uses sugar, and it can happen to anyone. What you eat matters for control from now on, but it did not cause the condition.",
+          aAr: "لأ. النوع ده من السكر سببه هرمونات المشيمة بتغير طريقة استخدام الجسم للسكر، وممكن يحصل لأي حد. اللي بتاكليه بيفرق في التحكم من دلوقتي، لكنه مش سبب الحالة."
+        },
+        {
+          q: "Will I need insulin forever?",
+          qAr: "هحتاج أنسولين للأبد؟",
+          a: "Most women do not need insulin at all, and most return to normal after the birth. If it is needed it is for the pregnancy, and the need is judged from the readings. The test after delivery is what tells you where you stand afterwards.",
+          aAr: "معظم الستات مش محتاجين أنسولين خالص، ومعظمهم بيرجعوا طبيعي بعد الولادة. لو احتاجه فده للحمل، والحاجة بتتقرر من القراءات. التحليل بعد الولادة هو اللي بيقول وضعك بعدين."
+        },
+        {
+          q: "Why does the size of the baby matter?",
+          qAr: "حجم البيبي بيفرق ليه؟",
+          a: "Because a high glucose makes the baby grow large, and a large baby changes the birth plan and raises the chance of complications for both of you. That is why the glucose is controlled and the growth is watched.",
+          aAr: "لأن السكر العالي بيخلي البيبي يكبر، والبيبي الكبير بيغير خطة الولادة وبيرفع فرصة المضاعفات ليكم الاتنين. عشان كده السكر بيتحكم فيه والنمو بيتراقب."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-015",
@@ -3147,7 +3428,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "راقب الصدمة ووثّق الفقد"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 33-year-old woman is 32 weeks pregnant and comes in because she found bright red blood on her underwear, with no pain. She had a caesarean section with her last baby. She is pale and frightened. Her blood pressure is 106/64 and her pulse is 108.",
+      patientAr: "ست 33 سنة حامل في الأسبوع 32 وجاية لأنها لقت دم أحمر فاتح على لبسها الداخلي، بدون وجع. عملت قيصرية في البيبي اللي فات. شاحبة وخايفة. ضغطها 106/64 ونبضها 108.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "106/64 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "108/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Bleeding",
+          labelAr: "النزيف",
+          value: "bright red, on underwear, no pain"
+        },
+        {
+          label: "Abdomen",
+          labelAr: "البطن",
+          value: "soft, not tender"
+        },
+        {
+          label: "Fetal heartbeat",
+          labelAr: "نبض الجنين",
+          value: "140/min, regular"
+        }
+      ],
+      reasoningEn: "Painless bright red bleeding in the second half of pregnancy, in a woman who has had a caesarean, is the pattern of a placenta lying low in the uterus or over the cervix, and the one thing that must not be done is a vaginal examination, because it can start a torrential bleed. The examination is done by the team in a place where blood and an operating theatre are ready, not on the ward. Her pulse is up and her blood pressure is on the low side, which says she may already be losing more blood than is visible, so the observations, the access and the bloods are the priority. A painful, tense abdomen with bleeding would point the other way, to a placenta separating, and the plan is different.",
+      reasoningAr: "نزيف أحمر فاتح بدون وجع في نص الحمل التاني، في ست عملت قيصرية قبل كده، هو نمط مشيمة واطية أو على فتحة الرحم، والحاجة الوحيدة اللي ممنوعة هي الفحص المهبلي، لأنه ممكن يبدأ نزيف غزير. الفحص بيتعمل من الفريق في مكان فيه دم وغرفة عمليات جاهزة، مش في العنبر. نبضها عالي وضغطها على الواطي، وده بيقول إنها ممكن بتفقد دم أكتر من اللي باين، فالعلامات والخط والتحاليل هي الأولوية. بطن مؤلمة ومشدودة مع نزيف بيشير للناحية التانية، لمشيمة بتنفصل، والخطة مختلفة.",
+      steps: [
+        {
+          en: "Report the bleeding at once and say that no vaginal examination is to be done until the team decides, and record that this was stated.",
+          ar: "بلّغ بالنزيف فورًا وقول مفيش فحص مهبلي لحد ما الفريق يقرر، وسجّل إن ده اتقال."
+        },
+        {
+          en: "Take and record the full observations and repeat the pulse and the blood pressure at the interval the protocol sets, because a rising pulse is the early sign of blood loss.",
+          ar: "خد وسجّل العلامات كاملة وأعد النبض والضغط في الفاصل اللي البروتوكول بيحدده، لأن النبض الزايد أول علامة على فقد دم."
+        },
+        {
+          en: "Get the large bore access the protocol names and take the bloods it orders, including the crossmatch, and record the times.",
+          ar: "جيب الخط الكبير اللي البروتوكول بيسميه وخد التحاليل اللي بيطلبها، بما فيها المطابقة، وسجّل الأوقات."
+        },
+        {
+          en: "Ask about the pain and the character of the bleeding: painless or painful, the amount, the clots, and whether there has been bleeding before, and record it.",
+          ar: "اسأل عن الوجع وطبيعة النزيف: بدون وجع ولا مؤلم، والكمية، والتجلطات، وهل كان فيه نزيف قبل كده، وسجّله."
+        },
+        {
+          en: "Count and record the pads used and keep them for the team to see, because the amount is judged by what is counted, not by what is described.",
+          ar: "عُدّ وسجّل الفوط المستخدمة وخليها الفريق يشوفها، لأن الكمية بتتحكم باللي بيتعد مش باللي بيتوصف."
+        },
+        {
+          en: "Monitor the baby as the protocol says and record it, and report a change at once.",
+          ar: "راقب الجنين زي ما البروتوكول بيقول وسجّله، وبلّغ عن أي تغير فورًا."
+        },
+        {
+          en: "Keep her lying as the protocol says, keep her warm and calm, and do not leave her alone, because a bleed can become heavy quickly.",
+          ar: "خليها نايمة زي ما البروتوكول بيقول، وخليها دافية وهادية، وما تسيبهاش لوحدها، لأن النزيف ممكن يبقى غزير بسرعة."
+        },
+        {
+          en: "Record the plan, the theatre preparation and what was explained to her and her family, and hand over with the times and the amounts.",
+          ar: "سجّل الخطة وتجهيز العمليات واللي اتشرح ليها ولأهلها، وسلّم بالأوقات والكميات."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Doing a vaginal examination to see where the bleeding is coming from.",
+          ar: "تعمل فحص مهبلي عشان تشوف النزيف منين."
+        },
+        {
+          en: "Leaving her to change her own pads and not counting them.",
+          ar: "تسيبها تغير الفوط بنفسها وما تعدهمش."
+        },
+        {
+          en: "Reassuring everyone because the bleeding looks light.",
+          ar: "تطمن الكل لأن النزيف شكله خفيف."
+        },
+        {
+          en: "Waiting for the next observation round to report the pulse.",
+          ar: "تستنى جولة العلامات الجاية عشان تبلغ عن النبض."
+        },
+        {
+          en: "Sending her to the toilet alone to see how much she is bleeding.",
+          ar: "تبعتها الحمام لوحدها عشان تشوف بتنزف قد ايه."
+        }
+      ],
+      escalate: [
+        {
+          en: "Heavy bleeding, a rising pulse, a falling blood pressure or feeling faint needs immediate senior and theatre review.",
+          ar: "نزيف غزير، أو نبض بيزيد، أو ضغط بينزل، أو إحساس بدوخة، محتاج مراجعة senior وغرفة عمليات فورية."
+        },
+        {
+          en: "A tense painful abdomen with bleeding or a fetal tracing that is not reassuring needs immediate review.",
+          ar: "بطن مشدودة مؤلمة مع نزيف، أو رسم جنين مش مطمن، محتاج مراجعة فورية."
+        },
+        {
+          en: "Contractions before term with bleeding need immediate review.",
+          ar: "انقباضات قبل الميعاد مع نزيف محتاجة مراجعة فورية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why won't anyone examine me?",
+          qAr: "ليه محدش بيفحصني؟",
+          a: "Because if the placenta is lying over the cervix, a vaginal examination can trigger a very heavy bleed that is hard to stop. The examination is done by the team in a place where blood and an operating theatre are ready, so it is safe.",
+          aAr: "لأنه لو المشيمة على فتحة الرحم، الفحص المهبلي ممكن يبدأ نزيف غزير صعب وقفه. الفحص بيتعمل من الفريق في مكان فيه دم وغرفة عمليات جاهزة، عشان يبقى آمن."
+        },
+        {
+          q: "Is the baby alright?",
+          qAr: "البيبي كويس؟",
+          a: "The heartbeat is being monitored and it is regular at the moment, and it is watched closely because the bleeding can affect the baby's supply. Any change is reported immediately.",
+          aAr: "نبض الجنين بيتراقب وهو منتظم دلوقتي، وبيتراقب قريب لأن النزيف ممكن يأثر على وصول الدم للبيبي. أي تغير بيتبلغ فورًا."
+        },
+        {
+          q: "Why do you keep counting the pads?",
+          qAr: "ليه بتعدوا الفوط؟",
+          a: "Because the amount of blood lost is judged by what is counted, not by how it looks, and the count is what tells the team whether this is stable or getting worse. It is one of the most useful numbers in a bleed.",
+          aAr: "لأن كمية الدم المفقود بتتحكم باللي بيتعد مش بالشكل، والعد هو اللي بيقول الفريق هل الوضع مستقر ولا بيوحّش. هو واحد من أنفع الأرقام في النزيف."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-016",
@@ -3247,7 +3666,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "أبلغ عن بطء التقدم أو قلب غير طبيعي أو نزف"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 27-year-old woman in her first pregnancy is in the labour ward. Her contractions are coming every four minutes and lasting forty-five seconds. She is 4 cm dilated. She is coping but says she is frightened and does not know what is happening to her body. Her membranes are intact.",
+      patientAr: "ست 27 سنة في أول حمل ليها في غرفة الولادة. الانقباضات كل أربع دقايق وبتفضل 45 ثانية. اتساع 4 سم. بتتحمل لكن بتقول إنها خايفة ومش عارفة بيحصل ايه في جسمها. الكيس سليم.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "118/76 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "92/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Dilation",
+          labelAr: "الاتساع",
+          value: "4 cm"
+        },
+        {
+          label: "Contractions",
+          labelAr: "الانقباضات",
+          value: "every 4 min, 45 s"
+        },
+        {
+          label: "Fetal heartbeat",
+          labelAr: "نبض الجنين",
+          value: "140/min, accelerations present"
+        }
+      ],
+      reasoningEn: "She is in the first stage of labour, and the first stage is about progress and support in equal parts: the observations, the contractions, the dilation and the fetal heart are what say whether labour is moving, and the explanation, the position, the fluids and the reassurance are what make it tolerable. A frightened woman who does not understand what her body is doing tenses against the contractions, and that makes the pain worse and the labour slower, which is why the teaching is a clinical intervention and not a courtesy. Her fetal heart with accelerations is reassuring. The things that would change the plan are a labour that stops progressing, a heart tracing that is not reassuring, a temperature, or the waters breaking with a colour that is not clear.",
+      reasoningAr: "هي في المرحلة الأولى من الولادة، والمرحلة الأولى عن التقدم والدعم بنفس القدر: العلامات والانقباضات والاتساع ونبض الجنين هي اللي بتقول الولادة ماشية، والشرح والوضعية والسوائل والطمأنة هي اللي بتخليها محتملة. ست خايفة ومش فاهمة جسمها بيعمل ايه بتشد ضد الانقباضات، وده بيوحّش الوجع ويبطّأ الولادة، وعشان كده التعليم تدخل سريري مش مجاملة. نبض جنينها مع تسارعات مطمن. اللي بيغير الخطة هو ولادة بتتوقف عن التقدم، أو رسم مش مطمن، أو حرارة، أو نزول مية لونها مش صافي.",
+      steps: [
+        {
+          en: "Take and record the full observations, the contractions with their length and frequency, and the fetal heart at the interval the protocol sets.",
+          ar: "خد وسجّل العلامات كاملة، والانقباضات بطولها وتكرارها، ونبض الجنين في الفاصل اللي البروتوكول بيحدده."
+        },
+        {
+          en: "Explain what is happening in her body in plain words: what a contraction is doing, what the dilation means, and what the next stage will feel like, and check she understood.",
+          ar: "اشرح بيحصل ايه في جسمها بكلام بسيط: الانقباضة بتعمل ايه، والاتساع معناه ايه، والمرحلة الجاية هتبقى ازاي، واتأكد إنها فهمت."
+        },
+        {
+          en: "Cover the position and the movement the protocol allows, and help her change position, because upright positions and movement help labour progress and reduce pain.",
+          ar: "غطِّ الوضعية والحركة اللي البروتوكول بيسمح بيهم، وساعدها تغير وضعها، لأن الأوضاع القائمة والحركة بتساعد تقدم الولادة وبتقلل الوجع."
+        },
+        {
+          en: "Cover the breathing and the relaxation she can use between contractions, and practise it with her rather than describing it.",
+          ar: "غطِّ التنفس والاسترخاء اللي تستخدمهم بين الانقباضات، واتمرن معاها مش توصفها بس."
+        },
+        {
+          en: "Cover the fluids and the light food the protocol allows, and record the intake, because labour is work and dehydration slows it.",
+          ar: "غطِّ السوائل والأكل الخفيف اللي البروتوكول بيسمح بيهم، وسجّل المدخول، لأن الولادة شغل والجفاف بيبطّأها."
+        },
+        {
+          en: "Cover the bladder: encourage her to pass urine at the interval the protocol sets, because a full bladder slows labour.",
+          ar: "غطِّ المثانة: شجعها تتبول في الفاصل اللي البروتوكول بيحدده، لأن المثانة المليانة بتبطّأ الولادة."
+        },
+        {
+          en: "Monitor the progress as the protocol says and report a labour that is not progressing, a change in the fetal heart, a temperature, or waters that are not clear, at once.",
+          ar: "راقب التقدم زي ما البروتوكول بيقول وبلّغ فورًا عن ولادة مش بتتقدم، أو تغير في نبض الجنين، أو حرارة، أو مية لونها مش صافي."
+        },
+        {
+          en: "Record what was taught, what she achieved and her wishes for the birth, and hand over with the times and the findings.",
+          ar: "سجّل اللي اتعلم واللي حققته ورغباتها في الولادة، وسلّم بالأوقات والنتائج."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Leaving her alone because she is coping.",
+          ar: "تسيها لوحدها لأنها بتتحمل."
+        },
+        {
+          en: "Telling her to lie still on her back for the whole labour.",
+          ar: "تقولها تنام على ضهرها طول الولادة."
+        },
+        {
+          en: "Keeping her nil by mouth for the whole labour with no fluids.",
+          ar: "تخليها صايمة طول الولادة بدون سوائل."
+        },
+        {
+          en: "Not checking the fetal heart because the labour is early.",
+          ar: "ما تفحصش نبض الجنين لأن الولادة في أولها."
+        },
+        {
+          en: "Telling her the pain will get worse without explaining what is happening.",
+          ar: "تقولها الوجع هيوحّش بدون شرح بيحصل ايه."
+        }
+      ],
+      escalate: [
+        {
+          en: "A fetal heart tracing that is not reassuring, or a heart rate outside the range the protocol sets, needs immediate review.",
+          ar: "رسم جنين مش مطمن، أو نبض بره المدى اللي البروتوكول بيحدده، محتاج مراجعة فورية."
+        },
+        {
+          en: "Waters that are green, brown or heavily blood-stained need immediate review.",
+          ar: "مية لونها أخضر أو بني أو فيها دم كتير محتاجة مراجعة فورية."
+        },
+        {
+          en: "A temperature, a rising pulse with a tender uterus, or a labour that stops progressing needs urgent review.",
+          ar: "حرارة، أو نبض بيزيد مع رحم مؤلم، أو ولادة بتتوقف عن التقدم، محتاج مراجعة عاجلة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What is actually happening to my body?",
+          qAr: "بيحصل ايه في جسمي بالظبط؟",
+          a: "The muscle of the uterus is contracting to open the cervix, which is why the contractions come and go, and the opening is measured in centimetres. At four centimetres you are in the first stage, and it usually gets stronger and closer together before the pushing stage.",
+          aAr: "عضلة الرحم بتقبض عشان تفتح عنق الرحم، وعشان كده الانقباضات بتيجي وتروح، والفتح بيتقاس بالسنتيمتر. عند أربعة سنتيمترات أنت في المرحلة الأولى، وعادة بيبقى أقوى وأقرب قبل مرحلة الدفع."
+        },
+        {
+          q: "Why does moving help?",
+          qAr: "الحركة بتساعد ليه؟",
+          a: "Because gravity and an upright position help the baby press on the cervix, which helps it open, and moving gives the muscles something to do with the pain. Lying still on your back works against both.",
+          aAr: "لأن الجاذبية والوضع القائم بيساعدوا البيبي يضغط على عنق الرحم، وده بيساعد على الفتح، والحركة بتدي العضلات حاجة تعملها مع الوجع. النوم على الضهر بيشتغل ضد الاتنين."
+        },
+        {
+          q: "How will I know when it changes?",
+          qAr: "هعرف إزاي إنه اتغير؟",
+          a: "The contractions become stronger, longer and closer, and there is often an urge to push at the end of the first stage. You will be examined and monitored as it changes, and you tell us what you feel, because your sense of the pressure is part of the assessment.",
+          aAr: "الانقباضات بتبقى أقوى وأطول وأقرب، وغالبًا بيجي إحساس بالدفع في آخر المرحلة الأولى. هتتفحصي وتتراقبي مع التغير، وقوليلنا بتحسي بإيه، لأن إحساسك بالضغط جزء من التقييم."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-017",
