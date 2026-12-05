@@ -8,7 +8,7 @@
  */
 
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { Ionicons } from '@expo/vector-icons';
 import type { RootStackParamList } from '../navigation/types';
@@ -29,6 +29,8 @@ import { recommendFor } from '../data/graph';
 import { SKILLS } from '../data/skills';
 import { CLINICAL_REGISTRY, registrySummary } from '../data/clinicalRegistry';
 import { clinicalLabel, clinicalLine, stageCounts } from '../engine/clinicalReview';
+import { loadDecisions, recordDecision, requiredRole, withDecisions } from '../state/clinicalReviews';
+import type { StoredDecision } from '../state/clinicalReviews';
 import { coverage, lessonEvidence } from '../content/evidenceMeta';
 import { LESSONS } from '../data/lessons';
 import { SCENARIOS } from '../data/scenarios';
@@ -68,6 +70,36 @@ export default function AnalyticsScreen({ navigation }: Props) {
   );
   const recent = useMemo(() => recentEvidence(records, 8), [records]);
   const queue = useMemo(() => pendingReview([...SKILLS, ...SCENARIOS]), []);
+  const [decisions, setDecisions] = useState<Record<string, StoredDecision>>({});
+  const [reviewer, setReviewer] = useState('');
+  const [reviewDate, setReviewDate] = useState(new Date().toISOString().slice(0, 10));
+  const [reviewMessage, setReviewMessage] = useState('');
+
+  useEffect(() => {
+    let live = true;
+    loadDecisions().then((store) => {
+      if (live) setDecisions(store);
+    });
+    return () => {
+      live = false;
+    };
+  }, []);
+
+  const clinicalRecords = useMemo(() => withDecisions(decisions), [decisions]);
+
+  const signReview = async (id: string) => {
+    if (!reviewer.trim()) {
+      setReviewMessage('Enter the reviewer name first — a review needs a named person.');
+      return;
+    }
+    const result = await recordDecision(id, { actor: reviewer.trim(), at: reviewDate });
+    if (!result.ok) {
+      setReviewMessage(result.reason ?? 'The workflow refused this step.');
+      return;
+    }
+    setDecisions(await loadDecisions());
+    setReviewMessage(`${id} moved to ${result.record.stage}.`);
+  };
 
   const openStep = (step: { kind: string; id?: string }) => {
     if (!step.id) return;
@@ -169,17 +201,42 @@ export default function AnalyticsScreen({ navigation }: Props) {
         <Glass style={styles.card}>
           <Text style={styles.cardTitle}>{'Clinical validation'}</Text>
           <Text style={styles.cardSub}>
-            {`${registrySummary().awaitingReview} of ${registrySummary().skills + registrySummary().scenarios} skills and scenarios still need a named clinician. ${coverage(LESSONS.map(lessonEvidence)).sourcePct}% of lessons record a source.`}
+            {`${clinicalRecords.filter((record) => record.stage === 'draft').length} of ${registrySummary().skills + registrySummary().scenarios} skills and scenarios still need a named clinician. ${coverage(LESSONS.map(lessonEvidence)).sourcePct}% of lessons record a source.`}
           </Text>
           <Text style={styles.note}>
-            {`Draft ${stageCounts(CLINICAL_REGISTRY).draft} · clinical review ${stageCounts(CLINICAL_REGISTRY).clinical_review} · safety review ${stageCounts(CLINICAL_REGISTRY).safety_review} · approved ${stageCounts(CLINICAL_REGISTRY).approved} · published ${stageCounts(CLINICAL_REGISTRY).published} · retired ${stageCounts(CLINICAL_REGISTRY).retired}`}
+            {`Draft ${stageCounts(clinicalRecords).draft} · clinical review ${stageCounts(clinicalRecords).clinical_review} · safety review ${stageCounts(clinicalRecords).safety_review} · approved ${stageCounts(clinicalRecords).approved} · published ${stageCounts(clinicalRecords).published} · retired ${stageCounts(clinicalRecords).retired}`}
           </Text>
-          {CLINICAL_REGISTRY.slice(0, 6).map((record) => (
-            <View key={record.id}>
-              <Text style={styles.note}>{`• ${record.id} — ${clinicalLabel(record)}`}</Text>
-              <Text style={styles.reason}>{clinicalLine(record)}</Text>
-            </View>
-          ))}
+          <View style={styles.reviewForm}>
+            <TextInput
+              style={styles.reviewInput}
+              placeholder="Reviewer name"
+              placeholderTextColor={COLORS.muted}
+              value={reviewer}
+              onChangeText={setReviewer}
+            />
+            <TextInput
+              style={[styles.reviewInput, styles.reviewInputDate]}
+              placeholder="YYYY-MM-DD"
+              placeholderTextColor={COLORS.muted}
+              value={reviewDate}
+              onChangeText={setReviewDate}
+            />
+          </View>
+          {reviewMessage ? <Text style={styles.note}>{reviewMessage}</Text> : null}
+          {clinicalRecords.map((record) => {
+            const role = requiredRole(record);
+            return (
+              <View key={record.id} style={{ gap: 4 }}>
+                <Text style={styles.note}>{`• ${record.id} — ${clinicalLabel(record)}`}</Text>
+                <Text style={styles.reason}>{clinicalLine(record)}</Text>
+                {role ? (
+                  <Pressable onPress={() => signReview(record.id)} style={styles.reviewButton}>
+                    <Text style={styles.reviewButtonText}>{`Record ${role.replace('_', ' ')} decision`}</Text>
+                  </Pressable>
+                ) : null}
+              </View>
+            );
+          })}
         </Glass>
 
         <Glass style={styles.card}>
@@ -197,6 +254,27 @@ export default function AnalyticsScreen({ navigation }: Props) {
 }
 
 const styles = StyleSheet.create({
+  reviewForm: { flexDirection: 'row', gap: SPACING.sm, marginTop: SPACING.sm },
+  reviewInput: {
+    flex: 1,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    borderRadius: RADIUS.sm,
+    paddingHorizontal: SPACING.sm,
+    paddingVertical: 8,
+    color: COLORS.text,
+    fontSize: FONT_SIZE.sm,
+  },
+  reviewInputDate: { flex: 0, width: 116 },
+  reviewButton: {
+    alignSelf: 'flex-start',
+    borderWidth: 1,
+    borderColor: COLORS.cyan,
+    borderRadius: RADIUS.sm,
+    paddingHorizontal: SPACING.sm,
+    paddingVertical: 6,
+  },
+  reviewButtonText: { color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '600' },
   scroll: { padding: SPACING.lg, paddingBottom: SPACING.xxxl, gap: SPACING.md },
   card: { padding: SPACING.lg, gap: 6 },
   cardTitle: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700' },
