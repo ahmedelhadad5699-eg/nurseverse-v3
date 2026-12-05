@@ -5,6 +5,118 @@ export default [
     tAr: 'تغيير وضعية المرضى وتقليبهم بأمان',
     sub: ['Protecting the patient\u2019s skin and your own back', 'حماية جلد المريض وظهرك'],
     std: ['NCLEX-RN', 'NICE', 'ICN'],
+    cs: {
+      "pat": [
+        "Mr Youssef Amin, 74, admitted with pneumonia. He is weak from three days in bed, cannot turn himself, and is on a two-hourly repositioning plan.",
+        "السيد يوسف أمين، 74 سنة، أُدخل بالتهاب رئوي. ضعيف بعد ثلاثة أيام في السرير، ولا يستطيع تقليب نفسه، وعلى خطة إعادة توزيع كل ساعتين."
+      ],
+      "vit": [
+        [
+          "Temperature",
+          "الحرارة",
+          "38.4 °C"
+        ],
+        [
+          "Heart rate",
+          "النبض",
+          "104 /min"
+        ],
+        [
+          "Blood pressure",
+          "ضغط الدم",
+          "108/66 mmHg"
+        ],
+        [
+          "Respiratory rate",
+          "معدل التنفس",
+          "24 /min"
+        ],
+        [
+          "Oxygen saturation",
+          "تشبع الأكسجين",
+          "91% on 2 L nasal cannula"
+        ],
+        [
+          "Weight",
+          "الوزن",
+          "62 kg"
+        ]
+      ],
+      "why": [
+        "Two problems are being solved at once. Pressure: he cannot move himself, so every hour in one position loads the same skin over the sacrum and heels. Breathing: with pneumonia, lying still lets secretions pool and small airways close, and turning him changes which part of the lung is best ventilated. His saturation is 91% on oxygen and his temperature is 38.4 °C, so he is not stable enough for a rough or hurried turn, and the oxygen tubing and cannula must not be pulled off in the middle of it.",
+        "مشكلتان تُحلان في الوقت نفسه. الضغط: لا يحرك نفسه، فكل ساعة في وضع واحد تحمّل الجلد نفسه فوق العجز والكعبين. التنفس: مع الالتهاب الرئوي، السكون يسمح بتجمع الإفرازات وانغلاق المسالك الصغيرة، وتقليبه يغير الجزء الأفضل تهوية من الرئة. تشبعه 91% على الأكسجين وحرارته 38.4، فهو غير مستقر بما يكفي لقلبة عنيفة أو متعجلة، ويجب ألا يُنزع أنبوب الأكسجين والكانيولا في منتصفها."
+      ],
+      "steps": [
+        [
+          "Assess before you move him: pain score, breathlessness, saturation, whether he can help at all, and what is attached to him (oxygen, cannula, IV line, catheter, drains).",
+          "قيّم قبل تحريكه: درجة الألم وضيق النفس والتشبع وهل يستطيع المساعدة أصلاً وما هو موصول به (أكسجين وكانيولا وخط وريدي وقسطرة وأنابيب تصريف)."
+        ],
+        [
+          "Explain the turn and what you need him to do, then raise the bed to your hip height, lock the wheels and lower the side rail on the side you are turning towards.",
+          "اشرح التقليبة وما تحتاجه منه، ثم ارفع السرير إلى ارتفاع وركك وثبّت العجلات وأنزل الحاجز الجانبي في الجهة التي ستقلبه نحوها."
+        ],
+        [
+          "Give analgesia first if he is in pain and wait for it to work, because a patient guarding against pain cannot be turned smoothly.",
+          "أعطِ المسكن أولاً إن كان يتألم وانتظر مفعوله، لأن المريض الذي يتحامى من الألم لا يُقلب بسلاسة."
+        ],
+        [
+          "Use two carers and a slide sheet for a dependent patient, turning him as one movement towards the far side of the bed, not lifting him by the arms or shoulders.",
+          "استخدم شخصين وملاءة انزلاق لمريض معتمد على غيره، وقلبه بحركة واحدة نحو الجانب البعيد من السرير، لا رفعه من الذراعين أو الكتفين."
+        ],
+        [
+          "Settle him in a 30-degree tilted side-lying position with a pillow between the knees and one behind the back, and keep the head of the bed at or below 30 degrees unless his breathing needs more.",
+          "ثبّته في وضع جانبي بميل 30 درجة مع وسادة بين الركبتين وأخرى خلف الظهر، وأبقِ رأس السرير عند 30 درجة أو أقل إلا إذا احتاج تنفسه أكثر."
+        ],
+        [
+          "Check every line, tube and the catheter tubing for tension or kinks after the turn, look at the sacrum, heels and hips, and write the time, the position and the skin findings.",
+          "تحقق من كل خط وأنبوب وأنبوب القسطرة من الشد أو الانثناء بعد التقليبة، وانظر إلى العجز والكعبين والوركين، واكتب الوقت والوضع ونتائج الجلد."
+        ]
+      ],
+      "err": [
+        [
+          "Pulling the patient by the arms or shoulders to turn him, which injures a shoulder and does not move the pelvis at all.",
+          "سحب المريض من ذراعيه أو كتفيه لقلبه، وهذا يؤذي الكتف ولا يحرك الحوض إطلاقاً."
+        ],
+        [
+          "Turning him without checking the oxygen tubing, so the cannula comes off and the saturation drops during the turn.",
+          "تقليبه دون فحص أنبوب الأكسجين، فتخرج الكانيولا ويهبط التشبع أثناء التقليبة."
+        ],
+        [
+          "Leaving him flat on his back for a whole shift because he is breathless, which is exactly when the lungs need position changes most.",
+          "تركه مستلقياً على ظهره وردية كاملة لأنه يتنفس بصعوبة، وهذا بالضبط حين تحتاج الرئتان تغيير الوضع أكثر ما تحتاج."
+        ]
+      ],
+      "esc": [
+        [
+          "Saturation falling below his target, new breathlessness, or a respiratory rate climbing further after the turn: stop, sit him up as far as he tolerates, give oxygen as prescribed and call for review.",
+          "هبوط التشبع تحت هدفه أو ضيق نفس جديد أو ارتفاع معدل التنفس أكثر بعد التقليبة: توقف وأجلسه بقدر ما يتحمل وأعطِ الأكسجين حسب الأمر واستدعِ المراجعة."
+        ],
+        [
+          "New pain, a crack or a change in shape at a limb during the move, or a fall: stop, make him safe, and report it the same shift.",
+          "ألم جديد أو طقطقة أو تغير في شكل طرف أثناء التحريك أو سقوط: توقف وأمّنه وأبلغ في الوردية نفسها."
+        ]
+      ],
+      "ask": [
+        [
+          "Why does turning help a patient with pneumonia, not just his skin?",
+          "لماذا يساعد التقليب مريض الالتهاب الرئوي ولا جلده فقط؟",
+          "Changing position changes which parts of the lung are best ventilated and helps secretions move, so it reduces collapse and stasis.",
+          "تغيير الوضع يغير أجزاء الرئة الأفضل تهوية ويساعد حركة الإفرازات، فيقلل الانطمار والركود."
+        ],
+        [
+          "What do you check on the patient before and after every turn?",
+          "ما الذي تفحصه عند المريض قبل كل تقليبة وبعدها؟",
+          "Before: pain, breathing, saturation, ability to help and what is attached. After: line and tube tension, skin over pressure points, and his comfort.",
+          "قبل: الألم والتنفس والتشبع والقدرة على المساعدة وما هو موصول. بعد: شد الخطوط والأنابيب وجلد نقاط الضغط وراحته."
+        ],
+        [
+          "The patient cannot help at all. How is the turn done?",
+          "المريض لا يستطيع المساعدة إطلاقاً. كيف تُنفذ التقليبة؟",
+          "With two carers and a slide sheet, as one coordinated movement towards the far side of the bed, never by lifting him by the arms.",
+          "بشخصين وملاءة انزلاق، بحركة واحدة منسقة نحو الجانب البعيد من السرير، ولا برفعه من الذراعين أبداً."
+        ]
+      ]
+    },
     s: [
       [
         'Deciding when and how to turn',
@@ -59,6 +171,123 @@ export default [
     tAr: 'التعامل الآمن مع المرضى والحركة',
     sub: ['Moving people without injuring them or yourself', 'تحريك الناس دون إيذائهم أو إيذاء نفسك'],
     std: ['NCLEX-RN', 'NICE', 'ICN'],
+    cs: {
+      "pat": [
+        "Mrs Nadia Halim, 58, day 1 after an open abdominal operation. She needs to move up the bed and sit out, and she weighs 95 kg.",
+        "السيدة نادية حليم، 58 سنة، اليوم الأول بعد عملية بطن مفتوح. تحتاج أن تتحرك أعلى السرير وتجلس خارجاً، ووزنها 95 كغ."
+      ],
+      "vit": [
+        [
+          "Temperature",
+          "الحرارة",
+          "37.1 °C"
+        ],
+        [
+          "Heart rate",
+          "النبض",
+          "92 /min"
+        ],
+        [
+          "Blood pressure",
+          "ضغط الدم",
+          "142/88 mmHg"
+        ],
+        [
+          "Respiratory rate",
+          "معدل التنفس",
+          "18 /min"
+        ],
+        [
+          "Oxygen saturation",
+          "تشبع الأكسجين",
+          "97% on room air"
+        ],
+        [
+          "Pain on movement",
+          "الألم عند الحركة",
+          "5/10"
+        ],
+        [
+          "Weight",
+          "الوزن",
+          "95 kg"
+        ]
+      ],
+      "why": [
+        "Moving her is a decision about who moves what. Her weight and her fresh abdominal wound mean a manual lift is unsafe for her and for your back, so the equipment decides the technique, not habit. Pain at 5/10 on movement means she will guard and resist, which makes a rushed move more likely to hurt her wound. Analgesia given before the move, a slide sheet or hoist chosen for her weight, and a second carer are what make this safe; strength is not.",
+        "تحريكها قرار عن من يحرك ماذا. وزنها وجرح بطنها الحديث يعنيان أن الرفع اليدوي غير آمن لها ولظهرك، فالعتاد يحدد الأسلوب لا العادة. ألم 5/10 عند الحركة يعني أنها ستتحامى وتقاوم، فيزيد احتمال إيذاء الجرح في حركة متعجلة. المسكن قبل الحركة وملاءة انزلاق أو رافعة تُختار بحسب وزنها وشخص ثانٍ هي ما يجعل هذا آمناً؛ لا القوة."
+      ],
+      "steps": [
+        [
+          "Check the plan and the wound first: what movement is allowed today, whether the dressing is intact, and whether the surgeon has set any restriction.",
+          "تحقق من الخطة والجرح أولاً: أي حركة مسموحة اليوم وهل الضمادة سليمة وهل وضع الجراح أي قيد."
+        ],
+        [
+          "Give the prescribed analgesia and wait about 20-30 minutes for it to work before you move her.",
+          "أعطِ المسكن الموصوف وانتظر نحو 20-30 دقيقة ليبدأ مفعوله قبل تحريكها."
+        ],
+        [
+          "Choose the equipment by her weight and her ability: a slide sheet for moving up the bed, a hoist with the correct sling for a dependent transfer. If a hoist is needed, two staff and a sling check are mandatory.",
+          "اختر العتاد بحسب وزنها وقدرتها: ملاءة انزلاق للتحرك أعلى السرير، ورافعة بحمّالة صحيحة للنقل الاعتمادي. وإن لزمت الرافعة، فشخصان وفحص الحمّالة إلزاميان."
+        ],
+        [
+          "Prepare the space: lock the bed, set it to hip height, clear the floor, and place the chair on her stronger side.",
+          "جهز المكان: ثبّت السرير واضبطه على ارتفاع الورك وأخلِ الأرض وضع الكرسي في جانبها الأقوى."
+        ],
+        [
+          "Move with your feet apart and your back straight, load close to your body, and turn with your feet rather than twisting your spine. Say the count out loud so both carers move together.",
+          "تحرك وقدماك متباعدتان وظهرك مستقيم والحمل قريب من جسمك، واستدر بقدميك لا بلَفّ عمودك الفقري. قل العد بصوت مسموع لتتحركا معاً."
+        ],
+        [
+          "After the move, check her pain, the wound and dressing, her blood pressure if she sat up, and record what she managed and what she needed help with.",
+          "بعد الحركة، افحص ألمها والجرح والضمادة وضغطها إن جلست، وسجّل ما استطاعت فعله وما احتاجت مساعدة فيه."
+        ]
+      ],
+      "err": [
+        [
+          "Lifting her by the arms with a carer on each side, which loads her shoulders and your back and does not control her wound.",
+          "رفعها من الذراعين بشخص على كل جانب، وهذا يحمّل كتفيها وظهرك ولا يتحكم في جرحها."
+        ],
+        [
+          "Moving her before the analgesia has worked, so she guards, the move is rushed and the wound is strained.",
+          "تحريكها قبل أن يعمل المسكن، فتحتامي وتتعجل الحركة ويُجهد الجرح."
+        ],
+        [
+          "Twisting your spine while holding her weight, which is the commonest way a nurse injures their own back.",
+          "لَفّ عمودك الفقري وأنت تحمل وزنها، وهي أكثر طريقة يؤذي بها الممرض ظهره."
+        ]
+      ],
+      "esc": [
+        [
+          "New or sharply worse abdominal pain, a dressing that becomes soaked, or the wound opening: stop, cover it, and call the surgical team.",
+          "ألم بطني جديد أو أسوأ بحدة أو ضمادة تتشبع أو انفتاح الجرح: توقف وغطِّه واستدعِ الفريق الجراحي."
+        ],
+        [
+          "Dizziness or a blood pressure drop on sitting up, or saturation below 90%: sit or lie her down, check the observations again and call for review before any further move.",
+          "دوخة أو هبوط ضغط عند الجلوس أو تشبع تحت 90%: أجلسها أو أرقدها وأعد القياسات واستدعِ المراجعة قبل أي حركة أخرى."
+        ]
+      ],
+      "ask": [
+        [
+          "What decides whether a hoist is used, rather than a slide sheet?",
+          "ما الذي يحدد استخدام الرافعة بدل ملاءة الانزلاق؟",
+          "Her ability to take weight and cooperate, and her weight. A patient who cannot stand or take weight needs a hoist with the correct sling.",
+          "قدرتها على تحمل الوزن والتعاون ووزنها. المريضة التي لا تستطيع الوقوف أو تحمل وزنها تحتاج رافعة بحمّالة صحيحة."
+        ],
+        [
+          "Why is analgesia given before the move?",
+          "لماذا يُعطى المسكن قبل الحركة؟",
+          "So she does not guard against pain; a relaxed patient moves as one movement, which protects the wound.",
+          "حتى لا تتحامى من الألم؛ فالمريضة المرتاحة تتحرك بحركة واحدة وهذا يحمي الجرح."
+        ],
+        [
+          "Name three things you check after moving her.",
+          "اذكر ثلاثة أشياء تفحصها بعد تحريكها.",
+          "Her pain, the wound and dressing, and her blood pressure or dizziness if she sat up, plus what she could do unaided.",
+          "ألمها والجرح والضمادة وضغطها أو الدوخة إن جلست، إضافة إلى ما استطاعت فعله بنفسها."
+        ]
+      ]
+    },
     s: [
       [
         'The size of the problem',
@@ -113,6 +342,118 @@ export default [
     tAr: 'المساعدة على المشي',
     sub: ['Getting a patient walking again without a fall', 'إعادة المريض إلى المشي دون سقوط'],
     std: ['NCLEX-RN', 'NICE', 'ICN'],
+    cs: {
+      "pat": [
+        "Mr Karim Nabil, 66, day 2 after a laparoscopic cholecystectomy. This is his first walk since surgery and he feels light-headed when he sits up.",
+        "السيد كريم نبيل، 66 سنة، اليوم الثاني بعد استئصال المرارة بالمنظار. هذه أول مشية له بعد الجراحة ويشعر بدوخة حين يجلس."
+      ],
+      "vit": [
+        [
+          "Temperature",
+          "الحرارة",
+          "37.0 °C"
+        ],
+        [
+          "Heart rate",
+          "النبض",
+          "88 /min lying, 104 /min standing"
+        ],
+        [
+          "Blood pressure",
+          "ضغط الدم",
+          "126/74 mmHg lying, 104/62 mmHg standing"
+        ],
+        [
+          "Respiratory rate",
+          "معدل التنفس",
+          "16 /min"
+        ],
+        [
+          "Oxygen saturation",
+          "تشبع الأكسجين",
+          "97% on room air"
+        ],
+        [
+          "Pain",
+          "الألم",
+          "2/10 at rest"
+        ]
+      ],
+      "why": [
+        "Walking on day 2 prevents the complications of staying still: clots, chest infection, and the slow loss of strength that keeps people in bed longer. But his numbers already show the risk in this walk. His systolic pressure falls 22 mmHg and his heart rate rises 16 beats when he stands, which is orthostatic hypotension, and it is why he feels light-headed. That does not cancel the walk; it changes how it is done, how far, and who is beside him.",
+        "المشي في اليوم الثاني يمنع مضاعفات السكون: الجلطات وعدوى الصدر وفقدان القوة التدريجي الذي يطيل بقاء الناس في السرير. لكن قياساته تُظهر خطر هذه المشية أصلاً. ضغطه الانقباضي يهبط 22 ملم زئبق ونبضه يرتفع 16 نبضة عند الوقوف، وهذا هبوط ضغط انتصابي، وهو سبب دوخته. هذا لا يلغي المشية بل يغير كيف تُنفذ وكم تبعد ومن يكون بجانبه."
+      ],
+      "steps": [
+        [
+          "Check the plan and today's mobility goal before you start, and check his footwear: non-slip soles, no loose slippers.",
+          "تحقق من الخطة وهدف الحركة اليوم قبل البدء، وافحص حذاءه: نعل غير قابل للانزلاق ولا خف منزلق."
+        ],
+        [
+          "Measure blood pressure and heart rate lying, then again after 1-3 minutes of standing. A fall of 20 mmHg or more in systolic pressure, or symptoms of dizziness, means he needs a supervised, short walk only.",
+          "قِس الضغط والنبض مستلقياً ثم بعد 1-3 دقائق من الوقوف. هبوط 20 ملم زئبق أو أكثر في الانقباضي أو وجود دوخة يعني أن مشيته يجب أن تكون قصيرة وبإشراف فقط."
+        ],
+        [
+          "Sit him on the edge of the bed for 1-2 minutes before standing, and stand with a gait belt around his waist, holding the belt and not his arm.",
+          "أجلسه على حافة السرير 1-2 دقيقة قبل الوقوف، وليقف بحزام مشي حول خصره، وامسك الحزام لا ذراعه."
+        ],
+        [
+          "Walk a short, planned distance, for example to the door and back, with a wheeled walker if he is unsteady and a chair placed halfway.",
+          "امشِ مسافة قصيرة مخططة، مثل باب الغرفة والعودة، بعّادة ذات عجلات إن كان غير ثابت وعلى مسافة نصف الطريق كرسي."
+        ],
+        [
+          "Watch him while he walks: colour, breathing, swaying, and how he holds the frame. Stop at the first sign of dizziness rather than at the end of the planned distance.",
+          "راقبه أثناء المشي: اللون والتنفس والترنح وكيف يمسك الإطار. توقف عند أول علامة دوخة لا عند نهاية المسافة المخططة."
+        ],
+        [
+          "Sit him down to rest, recheck pulse and saturation, and record the distance, the assistance used and how he tolerated it.",
+          "أجلسه ليستريح وأعد فحص النبض والتشبع، وسجّل المسافة والمساعدة المستخدمة وكيف تحملها."
+        ]
+      ],
+      "err": [
+        [
+          "Walking him without checking lying and standing blood pressure when he already reports dizziness.",
+          "تمشيته دون قياس الضغط مستلقياً وواقفاً وهو يشتكي الدوخة أصلاً."
+        ],
+        [
+          "Holding his arm or his gown instead of a gait belt, which gives you no real control if he starts to fall.",
+          "الإمساك بذراعه أو ثوبه بدل حزام المشي، فلا تحكم حقيقياً إن بدأ بالسقوط."
+        ],
+        [
+          "Pushing to the planned distance when he is pale and swaying, because the goal was written down.",
+          "الإصرار على المسافة المخططة وهو شاحب ومترنح لأن الهدف مكتوب."
+        ]
+      ],
+      "esc": [
+        [
+          "Systolic pressure below 90 mmHg, a drop of 20 mmHg or more with symptoms, chest pain, or saturation below 90%: sit or lie him down, call for help and do not attempt the walk.",
+          "ضغط انقباضي تحت 90 ملم زئبق أو هبوط 20 ملم أو أكثر مع أعراض أو ألم صدر أو تشبع تحت 90%: أجلسه أو أرقدّه واستدعِ المساعدة ولا تحاول المشية."
+        ],
+        [
+          "A near-fall, a fall, or new severe abdominal pain: make him safe, take observations, and report it the same shift with what happened.",
+          "شبه سقوط أو سقوط أو ألم بطني شديد جديد: أمّنه وخذ القياسات وأبلغ في الوردية نفسها بما حدث."
+        ]
+      ],
+      "ask": [
+        [
+          "What is orthostatic hypotension, and why does it matter before a first walk?",
+          "ما هو هبوط الضغط الانتصابي ولماذا يهم قبل أول مشية؟",
+          "A fall in systolic pressure of 20 mmHg or more (or to below 90 mmHg) within a few minutes of standing, often with dizziness. It predicts fainting during the walk.",
+          "هبوط الضغط الانقباضي 20 ملم زئبق أو أكثر (أو إلى أقل من 90) خلال دقائق من الوقوف، وغالباً مع دوخة. وينبئ بالإغماء أثناء المشية."
+        ],
+        [
+          "Why a gait belt rather than holding the patient's arm?",
+          "لماذا حزام المشي بدل الإمساك بذراع المريض؟",
+          "The belt lets you control his centre of gravity and lower him safely if he weakens; an arm gives you no control.",
+          "الحزام يتيح لك التحكم في مركز ثقله وإنزاله بأمان إن ضعف؛ أما الذراع فلا تعطيك تحكماً."
+        ],
+        [
+          "What do you record after the walk?",
+          "ماذا تسجل بعد المشية؟",
+          "The distance walked, the aid used, how much help he needed, his pulse and saturation, and how he tolerated it.",
+          "المسافة المقطوعة والأداة المستخدمة ومقدار المساعدة التي احتاجها ونبضه وتشبعه وكيف تحمل المشية."
+        ]
+      ]
+    },
     s: [
       [
         'Assess before the first step',

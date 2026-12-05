@@ -5,6 +5,123 @@ export default [
     tAr: 'النقل من السرير إلى الكرسي',
     sub: ['A short move with a long list of ways to go wrong', 'نقل قصير له قائمة طويلة من الأخطاء الممكنة'],
     std: ['NCLEX-RN', 'NICE', 'ICN'],
+    cs: {
+      "pat": [
+        "Mrs Fatma Saeed, 80, day 4 after a stroke with left-sided weakness. She can take some weight with help, and the plan is to move her from the bed to the chair for meals.",
+        "السيدة فاطمة سعيد، 80 سنة، اليوم الرابع بعد جلطة دماغية مع ضعف في الجانب الأيسر. تستطيع تحمل بعض الوزن بمساعدة، والخطة نقلها من السرير إلى الكرسي للطعام."
+      ],
+      "vit": [
+        [
+          "Temperature",
+          "الحرارة",
+          "36.8 °C"
+        ],
+        [
+          "Heart rate",
+          "النبض",
+          "84 /min"
+        ],
+        [
+          "Blood pressure",
+          "ضغط الدم",
+          "138/80 mmHg sitting"
+        ],
+        [
+          "Respiratory rate",
+          "معدل التنفس",
+          "18 /min"
+        ],
+        [
+          "Oxygen saturation",
+          "تشبع الأكسجين",
+          "96% on room air"
+        ],
+        [
+          "Weight",
+          "الوزن",
+          "70 kg"
+        ],
+        [
+          "Pain",
+          "الألم",
+          "1/10"
+        ]
+      ],
+      "why": [
+        "A transfer is the moment a stroke patient falls or a shoulder is damaged, and both are decided before the move starts. Her left side is weak, so the chair goes on her strong side and she turns towards it; pulling her up by the weak arm is how a hemiplegic shoulder is subluxed and becomes painful for months. Her blood pressure is stable sitting, so she can try, but the first question is what the physiotherapy plan allows her to do with that left leg.",
+        "النقل هو لحظة سقوط مريض الجلطة أو إصابة الكتف، وكلاهما يُحسم قبل بدء الحركة. جانبها الأيسر ضعيف، فالكرسي يوضع في جانبها القوي وتستدير نحوه؛ وسحبها من الذراع الضعيفة هو ما يخلع كتف الشلل النصفي ويجعله مؤلماً شهوراً. ضغطها مستقر جالساً، فيمكنها المحاولة، لكن السؤال الأول ما تسمح به خطة العلاج الطبيعي لساقها اليسرى."
+      ],
+      "steps": [
+        [
+          "Check the weight-bearing order for that left leg first, and never assume it from how she looks.",
+          "تحقق أولاً من أمر تحميل الوزن على الساق اليسرى، ولا تفترضه من مظهرها."
+        ],
+        [
+          "Explain the move in short steps, put non-slip footwear on, and lock the bed and the chair wheels before anything else.",
+          "اشرح الحركة بخطوات قصيرة، وألبسها حذاء غير قابل للانزلاق، وثبّت عجلات السرير والكرسي قبل أي شيء."
+        ],
+        [
+          "Place the chair at about 45 degrees on her strong side, close enough that she does not have to reach, and lower the bed so her feet are flat on the floor.",
+          "ضع الكرسي بزاوية نحو 45 درجة في جانبها القوي، قريباً بما يكفي لئلا تحتاج مدّ يدها، وأنزل السرير بحيث تستقر قدماها على الأرض."
+        ],
+        [
+          "Sit her on the edge of the bed, feet flat, the strong foot slightly behind the weak one, and put a gait belt around her waist.",
+          "أجلسها على حافة السرير وقدماها مستويتان والقدم القوية خلف الضعيفة قليلاً، وضع حزام مشي حول خصرها."
+        ],
+        [
+          "Ask her to lean forward with her nose over her toes, push up through her strong arm on the bed, and stand as you support the belt, not the weak arm.",
+          "اطلب منها الميل للأمام وأنفها فوق أصابع قدميها، والدفع بذراعها القوية على السرير، والوقوف وأنت تسند الحزام لا الذراع الضعيفة."
+        ],
+        [
+          "Pivot her on the strong leg with one or two small steps, lower her slowly into the chair, and check her sitting balance, her skin and her blood pressure once she is settled.",
+          "أدرها على الساق القوية بخطوة أو خطوتين صغيرتين، وأنزلها ببطء إلى الكرسي، وافحص توازنها جالسة وجلدها وضغطها بعد استقرارها."
+        ]
+      ],
+      "err": [
+        [
+          "Pulling her up by the weak arm, which subluxes the hemiplegic shoulder and can leave her with long-term pain.",
+          "سحبها من الذراع الضعيفة، وهذا يخلع كتف الشلل النصفي وقد يتركها بألم طويل الأمد."
+        ],
+        [
+          "Putting the chair on her weak side, so she has to pivot over a leg that cannot take the weight.",
+          "وضع الكرسي في جانبها الضعيف، فتضطر للاستدارة فوق ساق لا تتحمل الوزن."
+        ],
+        [
+          "Leaving the chair or bed wheels unlocked, so the chair slides away as she stands.",
+          "ترك عجلات الكرسي أو السرير غير مثبتة، فينزلق الكرسي عند وقوفها."
+        ]
+      ],
+      "esc": [
+        [
+          "New weakness, a drooping face, or new trouble speaking during or after the move: treat it as a possible new stroke and call for emergency review immediately.",
+          "ضعف جديد أو تدلي الوجه أو صعوبة جديدة في الكلام أثناء الحركة أو بعدها: اعتبرها جلطة جديدة محتملة واستدعِ المراجعة الطارئة فوراً."
+        ],
+        [
+          "Shoulder pain with a step or a clunk at the joint, a near-fall, or dizziness on standing: stop, sit her down, and report it the same shift.",
+          "ألم كتف مع إحساس بدرجة أو طقطقة في المفصل أو شبه سقوط أو دوخة عند الوقوف: توقف وأجلسها وأبلغ في الوردية نفسها."
+        ]
+      ],
+      "ask": [
+        [
+          "Which side is the chair placed on for a patient with left hemiparesis, and why?",
+          "في أي جانب يوضع الكرسي لمريضة بشلل نصفي أيسر ولماذا؟",
+          "On her strong (right) side, so she pivots towards a leg and arm that can take weight and control the movement.",
+          "في جانبها القوي (الأيمن)، لتستدير نحو ساق وذراع تتحملان الوزن وتضبطان الحركة."
+        ],
+        [
+          "Why must you never pull a hemiplegic patient up by the weak arm?",
+          "لماذا لا يجوز سحب مريض الشلل النصفي من الذراع الضعيفة؟",
+          "The muscles that hold the shoulder joint are weak, so the pull subluxes the joint and causes lasting pain.",
+          "عضلات تثبيت مفصل الكتف ضعيفة، فالسحب يخلع المفصل جزئياً ويسبب ألماً دائماً."
+        ],
+        [
+          "What is the first thing you check before any transfer?",
+          "ما أول شيء تتحقق منه قبل أي نقل؟",
+          "The weight-bearing order for the affected leg, then the equipment, the footwear and the brakes.",
+          "أمر تحميل الوزن على الساق المصابة، ثم العتاد والحذاء والمكابح."
+        ]
+      ]
+    },
     s: [
       [
         'Choosing the method',
@@ -59,6 +176,118 @@ export default [
     tAr: 'تمارين مدى الحركة',
     sub: ['Keeping joints mobile when the patient cannot move them', 'الحفاظ على حركة المفاصل حين لا يستطيع المريض تحريكها'],
     std: ['NCLEX-RN', 'NICE', 'ICN'],
+    cs: {
+      "pat": [
+        "Mr Samir Adel, 71, ten days after a stroke. His right arm is flaccid and he cannot move it himself; his shoulder is already aching at rest.",
+        "السيد سمير عادل، 71 سنة، بعد عشرة أيام من جلطة دماغية. ذراعه اليمنى مرتخية ولا يستطيع تحريكها بنفسه، وكتفه يؤلمه حتى في الراحة."
+      ],
+      "vit": [
+        [
+          "Temperature",
+          "الحرارة",
+          "36.9 °C"
+        ],
+        [
+          "Heart rate",
+          "النبض",
+          "78 /min"
+        ],
+        [
+          "Blood pressure",
+          "ضغط الدم",
+          "132/78 mmHg"
+        ],
+        [
+          "Respiratory rate",
+          "معدل التنفس",
+          "16 /min"
+        ],
+        [
+          "Oxygen saturation",
+          "تشبع الأكسجين",
+          "97% on room air"
+        ],
+        [
+          "Pain in the right shoulder",
+          "ألم الكتف الأيمن",
+          "2/10 at rest, 5/10 on movement"
+        ]
+      ],
+      "why": [
+        "A paralysed limb that is never moved stiffens into a contracture, and the shoulder on a hemiplegic side is the joint most easily damaged. His shoulder already aches at rest and hurts more on movement, so the exercises are done to keep the range he has, not to gain range by force. The rule that makes this safe is simple: support the limb, move slowly, and stop at the first resistance or pain, because forcing a shoulder in a patient with weak muscles tears and subluxes rather than stretches.",
+        "الطرف المشلول الذي لا يحرك يتيبس إلى تقفع، وكتف جانب الشلل هو المفصل الأسهل إيذاءً. كتفه يؤلمه في الراحة وأكثر عند الحركة، فالتمارين تُؤدى للحفاظ على المدى الموجود لا لكسب مدى بالقوة. والقاعدة التي تجعل هذا آمناً بسيطة: اسند الطرف وتحرك ببطء وتوقف عند أول مقاومة أو ألم، لأن إجبار كتف مريض بعضلات ضعيفة يمزق ويخلع لا يمدد."
+      ],
+      "steps": [
+        [
+          "Explain what you are doing and why, and give prescribed analgesia about 30 minutes before if movement is painful.",
+          "اشرح ما تفعله ولماذا، وأعطِ المسكن الموصوف قبل نحو 30 دقيقة إن كانت الحركة مؤلمة."
+        ],
+        [
+          "Position him supine and support the arm with both hands: one above the joint and one below it, so the weight of the limb is never carried by the joint alone.",
+          "ضعّه مستلقياً واسند الذراع بيديك: واحدة فوق المفصل وأخرى تحته، حتى لا يحمل المفصل وحده وزن الطرف."
+        ],
+        [
+          "Move each joint through the range it already has, slowly and smoothly, 5 to 10 repetitions, and do the whole set twice a day as the plan sets.",
+          "حرّك كل مفصل في المدى الموجود لديه، ببطء وسلاسة، 5 إلى 10 مرات، وأدِّ المجموعة كاملة مرتين يومياً حسب الخطة."
+        ],
+        [
+          "Start with the shoulder, then elbow, wrist and fingers, and finish with the hand raised and the fingers supported to limit swelling.",
+          "ابدأ بالكتف ثم المرفق والرسغ والأصابع، وأنهِ بيد مرفوعة وأصابع مسنودة للحد من التورم."
+        ],
+        [
+          "Stop at the first resistance, at the point of pain, or if he tells you it hurts; do not push past it to gain a few degrees.",
+          "توقف عند أول مقاومة أو عند نقطة الألم أو إن قال إنها تؤلمه؛ لا تدفع بعدها لكسب درجات قليلة."
+        ],
+        [
+          "Record the range you reached in each joint, the pain score before and after, and any change from the previous session.",
+          "سجّل المدى الذي وصلت إليه في كل مفصل ودرجة الألم قبل وبعد وأي تغير عن الجلسة السابقة."
+        ]
+      ],
+      "err": [
+        [
+          "Lifting the arm by the wrist without supporting the shoulder, which pulls on a joint whose muscles cannot hold it.",
+          "رفع الذراع من الرسغ دون سند الكتف، وهذا يشد مفصلاً لا تستطيع عضلاته تثبيته."
+        ],
+        [
+          "Forcing through resistance to gain range, which tears tissue and increases pain instead of preventing contracture.",
+          "الإجبار عبر المقاومة لكسب مدى، وهذا يمزق النسيج ويزيد الألم بدل منع التقفع."
+        ],
+        [
+          "Jerking the joint quickly or bouncing at the end of the range, which triggers spasm and guarding.",
+          "تحريك المفصل بسرعة أو نطّ عند نهاية المدى، وهذا يثير التشنج والتحامي."
+        ]
+      ],
+      "esc": [
+        [
+          "New shoulder pain, swelling, redness, a visible step at the joint, or a sudden loss of movement: stop the exercises and ask for a physiotherapy and medical review.",
+          "ألم كتف جديد أو تورم أو احمرار أو درجة ظاهرة في المفصل أو فقدان حركة مفاجئ: أوقف التمارين واطلب مراجعة علاج طبيعي وطبية."
+        ],
+        [
+          "Sudden severe pain with a crack during the movement, or new chest pain or breathlessness: stop, make him comfortable and call for urgent review.",
+          "ألم شديد مفاجئ مع طقطقة أثناء الحركة أو ألم صدر جديد أو ضيق نفس: توقف وأرِحه واستدعِ المراجعة العاجلة."
+        ]
+      ],
+      "ask": [
+        [
+          "Why is the shoulder supported above and below the joint during passive movement?",
+          "لماذا يُسند الكتف فوق المفصل وتحته أثناء الحركة السلبية؟",
+          "So the weight of the limb is carried by your hands rather than by a joint whose muscles are too weak to stabilise it.",
+          "ليحمله يداك بدل مفصل عضلاته أضعف من تثبيته."
+        ],
+        [
+          "What do you do when you meet resistance at the end of the range?",
+          "ماذا تفعل حين تصادف مقاومة في نهاية المدى؟",
+          "Stop there. Forcing past it tears tissue; the aim is to keep the range he has, not to gain range by force.",
+          "تتوقف هناك. الإجبار بعده يمزق النسيج؛ والهدف الحفاظ على المدى الموجود لا كسبه بالقوة."
+        ],
+        [
+          "What must you record after a session of range-of-motion exercises?",
+          "ماذا يجب أن تسجل بعد جلسة تمارين المدى الحركي؟",
+          "The range reached in each joint, the pain score before and after, and any change from the last session.",
+          "المدى الذي بلغته في كل مفصل ودرجة الألم قبل وبعد وأي تغير عن الجلسة السابقة."
+        ]
+      ]
+    },
     s: [
       [
         'What range of motion protects',
@@ -113,6 +342,123 @@ export default [
     tAr: 'تدابير الراحة وتعزيز النوم',
     sub: ['Sleep is treatment, not a luxury', 'النوم علاج لا رفاهية'],
     std: ['NCLEX-RN', 'ICN', 'NICE'],
+    cs: {
+      "pat": [
+        "Mrs Layla Mansour, 45, day 2 after abdominal surgery. She has slept about two hours a night for two nights, is in pain, and the bay next to her is noisy.",
+        "السيدة ليلى منصور، 45 سنة، اليوم الثاني بعد جراحة بطنية. نامت نحو ساعتين في الليلة لليلتين، وتتألم، والسرير المجاور لها مزعج."
+      ],
+      "vit": [
+        [
+          "Temperature",
+          "الحرارة",
+          "37.2 °C"
+        ],
+        [
+          "Heart rate",
+          "النبض",
+          "96 /min"
+        ],
+        [
+          "Blood pressure",
+          "ضغط الدم",
+          "128/78 mmHg"
+        ],
+        [
+          "Respiratory rate",
+          "معدل التنفس",
+          "20 /min"
+        ],
+        [
+          "Oxygen saturation",
+          "تشبع الأكسجين",
+          "97% on room air"
+        ],
+        [
+          "Pain",
+          "الألم",
+          "6/10, worse on movement"
+        ],
+        [
+          "Sleep",
+          "النوم",
+          "about 2 hours per night for 2 nights"
+        ]
+      ],
+      "why": [
+        "Pain and noise break sleep into fragments, and broken sleep slows healing, worsens pain tolerance and lowers mood. Her pain is 6/10 and her heart rate is 96, which says the pain is not controlled, and uncontrolled pain is the commonest reason a post-operative patient does not sleep. The work here is to treat the pain and protect a block of sleep, not to reach for a sedative that leaves her still in pain and still waking.",
+        "الألم والضوضاء يقطّعان النوم، والنوم المتقطع يبطئ الشفاء ويسوء تحمل الألم ويهبط المزاج. ألمها 6/10 ونبضها 96، وهذا يقول إن الألم غير مضبوط، والألم غير المضبوط هو أشهر سبب لعدم نوم مريض ما بعد الجراحة. العمل هنا معالجة الألم وحماية فترة نوم متصلة، لا اللجوء إلى مهدئ يتركها متألمة ومستيقظة."
+      ],
+      "steps": [
+        [
+          "Assess the pain properly: score, where it is, what makes it worse, and when the last dose was given.",
+          "قيّم الألم جيداً: الدرجة وموضعه وما يزيده ومتى أُعطيت الجرعة الأخيرة."
+        ],
+        [
+          "Give the prescribed analgesia about 30 minutes before she settles, and plan the timing so the next dose is not due in the middle of the night.",
+          "أعطِ المسكن الموصوف قبل نحو 30 دقيقة من استقرارها للنوم، ورتّب التوقيت بحيث لا يحين الموعد التالي في منتصف الليل."
+        ],
+        [
+          "Settle her position with pillows supporting the wound side, raise the head of the bed as she prefers, and make sure the call bell is in reach.",
+          "ثبّت وضعها بوسائد تسند جانب الجرح، وارفع رأس السرير كما تفضل، وتأكد أن جرس النداء في متناولها."
+        ],
+        [
+          "Reduce what wakes her: dim or turn off the overhead light, lower the monitor volume where it is safe, close the curtain, and offer earplugs or an eye mask if she wants them.",
+          "قلل ما يوقظها: خفّف الضوء العلوي أو أطفئه، واخفض صوت المنبه حيث يكون آمناً، وأغلق الستارة، واعرض سدادات أذن أو قناع عين إن أرادت."
+        ],
+        [
+          "Cluster the observations and care so she is disturbed once rather than several times, and postpone anything that can safely wait until she is awake.",
+          "اجمع القياسات والرعاية لتُزعج مرة واحدة لا مرات، وأخّر ما يمكن تأجيله بأمان إلى أن تستيقظ."
+        ],
+        [
+          "Check on her once in the night without waking her if she is sleeping, and ask in the morning how many hours she slept and whether the pain woke her.",
+          "تفقدها مرة في الليل دون إيقاظها إن كانت نائمة، واسألها صباحاً كم ساعة نامت وهل أيقظها الألم."
+        ]
+      ],
+      "err": [
+        [
+          "Waiting for her to ask for analgesia, so she lies awake in pain until she is exhausted.",
+          "انتظارها لتطلب المسكن، فتبقى مستيقظة متألمة حتى تُنهك."
+        ],
+        [
+          "Giving a sedative instead of treating the pain, so she sleeps lightly, still hurts, and is drowsy the next day.",
+          "إعطاء مهدئ بدل معالجة الألم، فتنام نوماً سطحياً وتظل متألمة وتكون ناعسة في الغد."
+        ],
+        [
+          "Doing routine observations and paperwork at fixed times through the night when nothing needs changing.",
+          "إجراء القياسات والأوراق في أوقات ثابتة طوال الليل حين لا شيء يحتاج تغييراً."
+        ]
+      ],
+      "esc": [
+        [
+          "Pain that is not controlled by the prescribed analgesia, or new pain with a tense abdomen, fever or a wound that looks different: report it to the doctor rather than increasing the dose yourself.",
+          "ألم لا يضبطه المسكن الموصوف أو ألم جديد مع بطن متيبس أو حرارة أو جرح مختلف المظهر: أبلغ الطبيب ولا تزد الجرعة بنفسك."
+        ],
+        [
+          "New confusion, breathlessness or chest pain at night, or saturation below her baseline: these are not sleep problems and need immediate review.",
+          "تخليط جديد أو ضيق نفس أو ألم صدر ليلاً أو تشبع تحت خطها الأساسي: هذه ليست مشكلات نوم وتحتاج مراجعة فورية."
+        ]
+      ],
+      "ask": [
+        [
+          "Why is pain the first thing to treat in a patient who cannot sleep?",
+          "لماذا الألم أول ما يُعالج عند مريضة لا تنام؟",
+          "Uncontrolled pain keeps the brain alert and fragments sleep; until it is controlled, no sleep measure will work.",
+          "الألم غير المضبوط يبقي الدماغ متنبهاً ويقطّع النوم؛ وحتى يُضبط لا ينجح أي إجراء للنوم."
+        ],
+        [
+          "Name three things you can change at the bedside to protect her sleep.",
+          "اذكر ثلاثة أشياء يمكنك تغييرها بجانب السرير لحماية نومها.",
+          "Dim the light, reduce noise and cluster care so she is disturbed once; earplugs or an eye mask if she wants them.",
+          "تخفيف الضوء وتقليل الضوضاء وجمع الرعاية لتُزعج مرة واحدة؛ وسدادات أذن أو قناع عين إن أرادت."
+        ],
+        [
+          "When should analgesia be given so it works through the night?",
+          "متى يُعطى المسكن ليعمل خلال الليل؟",
+          "About 30 minutes before she settles, timed so the next dose is not due in the middle of the night.",
+          "قبل نحو 30 دقيقة من استقرارها للنوم، بتوقيت لا يحين فيه الموعد التالي في منتصف الليل."
+        ]
+      ]
+    },
     s: [
       [
         'Why sleep matters clinically',

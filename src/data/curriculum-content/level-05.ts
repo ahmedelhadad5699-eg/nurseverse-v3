@@ -732,7 +732,115 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "توقف إن انخفض التشبع أو تدهور المريض"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "Mr Youssef Amin, 74, admitted with pneumonia. He is weak from three days in bed, cannot turn himself, and is on a two-hourly repositioning plan.",
+      patientAr: "السيد يوسف أمين، 74 سنة، أُدخل بالتهاب رئوي. ضعيف بعد ثلاثة أيام في السرير، ولا يستطيع تقليب نفسه، وعلى خطة إعادة توزيع كل ساعتين.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "38.4 °C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "104 /min"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "ضغط الدم",
+          value: "108/66 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24 /min"
+        },
+        {
+          label: "Oxygen saturation",
+          labelAr: "تشبع الأكسجين",
+          value: "91% on 2 L nasal cannula"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "62 kg"
+        }
+      ],
+      reasoningEn: "Two problems are being solved at once. Pressure: he cannot move himself, so every hour in one position loads the same skin over the sacrum and heels. Breathing: with pneumonia, lying still lets secretions pool and small airways close, and turning him changes which part of the lung is best ventilated. His saturation is 91% on oxygen and his temperature is 38.4 °C, so he is not stable enough for a rough or hurried turn, and the oxygen tubing and cannula must not be pulled off in the middle of it.",
+      reasoningAr: "مشكلتان تُحلان في الوقت نفسه. الضغط: لا يحرك نفسه، فكل ساعة في وضع واحد تحمّل الجلد نفسه فوق العجز والكعبين. التنفس: مع الالتهاب الرئوي، السكون يسمح بتجمع الإفرازات وانغلاق المسالك الصغيرة، وتقليبه يغير الجزء الأفضل تهوية من الرئة. تشبعه 91% على الأكسجين وحرارته 38.4، فهو غير مستقر بما يكفي لقلبة عنيفة أو متعجلة، ويجب ألا يُنزع أنبوب الأكسجين والكانيولا في منتصفها.",
+      steps: [
+        {
+          en: "Assess before you move him: pain score, breathlessness, saturation, whether he can help at all, and what is attached to him (oxygen, cannula, IV line, catheter, drains).",
+          ar: "قيّم قبل تحريكه: درجة الألم وضيق النفس والتشبع وهل يستطيع المساعدة أصلاً وما هو موصول به (أكسجين وكانيولا وخط وريدي وقسطرة وأنابيب تصريف)."
+        },
+        {
+          en: "Explain the turn and what you need him to do, then raise the bed to your hip height, lock the wheels and lower the side rail on the side you are turning towards.",
+          ar: "اشرح التقليبة وما تحتاجه منه، ثم ارفع السرير إلى ارتفاع وركك وثبّت العجلات وأنزل الحاجز الجانبي في الجهة التي ستقلبه نحوها."
+        },
+        {
+          en: "Give analgesia first if he is in pain and wait for it to work, because a patient guarding against pain cannot be turned smoothly.",
+          ar: "أعطِ المسكن أولاً إن كان يتألم وانتظر مفعوله، لأن المريض الذي يتحامى من الألم لا يُقلب بسلاسة."
+        },
+        {
+          en: "Use two carers and a slide sheet for a dependent patient, turning him as one movement towards the far side of the bed, not lifting him by the arms or shoulders.",
+          ar: "استخدم شخصين وملاءة انزلاق لمريض معتمد على غيره، وقلبه بحركة واحدة نحو الجانب البعيد من السرير، لا رفعه من الذراعين أو الكتفين."
+        },
+        {
+          en: "Settle him in a 30-degree tilted side-lying position with a pillow between the knees and one behind the back, and keep the head of the bed at or below 30 degrees unless his breathing needs more.",
+          ar: "ثبّته في وضع جانبي بميل 30 درجة مع وسادة بين الركبتين وأخرى خلف الظهر، وأبقِ رأس السرير عند 30 درجة أو أقل إلا إذا احتاج تنفسه أكثر."
+        },
+        {
+          en: "Check every line, tube and the catheter tubing for tension or kinks after the turn, look at the sacrum, heels and hips, and write the time, the position and the skin findings.",
+          ar: "تحقق من كل خط وأنبوب وأنبوب القسطرة من الشد أو الانثناء بعد التقليبة، وانظر إلى العجز والكعبين والوركين، واكتب الوقت والوضع ونتائج الجلد."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Pulling the patient by the arms or shoulders to turn him, which injures a shoulder and does not move the pelvis at all.",
+          ar: "سحب المريض من ذراعيه أو كتفيه لقلبه، وهذا يؤذي الكتف ولا يحرك الحوض إطلاقاً."
+        },
+        {
+          en: "Turning him without checking the oxygen tubing, so the cannula comes off and the saturation drops during the turn.",
+          ar: "تقليبه دون فحص أنبوب الأكسجين، فتخرج الكانيولا ويهبط التشبع أثناء التقليبة."
+        },
+        {
+          en: "Leaving him flat on his back for a whole shift because he is breathless, which is exactly when the lungs need position changes most.",
+          ar: "تركه مستلقياً على ظهره وردية كاملة لأنه يتنفس بصعوبة، وهذا بالضبط حين تحتاج الرئتان تغيير الوضع أكثر ما تحتاج."
+        }
+      ],
+      escalate: [
+        {
+          en: "Saturation falling below his target, new breathlessness, or a respiratory rate climbing further after the turn: stop, sit him up as far as he tolerates, give oxygen as prescribed and call for review.",
+          ar: "هبوط التشبع تحت هدفه أو ضيق نفس جديد أو ارتفاع معدل التنفس أكثر بعد التقليبة: توقف وأجلسه بقدر ما يتحمل وأعطِ الأكسجين حسب الأمر واستدعِ المراجعة."
+        },
+        {
+          en: "New pain, a crack or a change in shape at a limb during the move, or a fall: stop, make him safe, and report it the same shift.",
+          ar: "ألم جديد أو طقطقة أو تغير في شكل طرف أثناء التحريك أو سقوط: توقف وأمّنه وأبلغ في الوردية نفسها."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does turning help a patient with pneumonia, not just his skin?",
+          qAr: "لماذا يساعد التقليب مريض الالتهاب الرئوي ولا جلده فقط؟",
+          a: "Changing position changes which parts of the lung are best ventilated and helps secretions move, so it reduces collapse and stasis.",
+          aAr: "تغيير الوضع يغير أجزاء الرئة الأفضل تهوية ويساعد حركة الإفرازات، فيقلل الانطمار والركود."
+        },
+        {
+          q: "What do you check on the patient before and after every turn?",
+          qAr: "ما الذي تفحصه عند المريض قبل كل تقليبة وبعدها؟",
+          a: "Before: pain, breathing, saturation, ability to help and what is attached. After: line and tube tension, skin over pressure points, and his comfort.",
+          aAr: "قبل: الألم والتنفس والتشبع والقدرة على المساعدة وما هو موصول. بعد: شد الخطوط والأنابيب وجلد نقاط الضغط وراحته."
+        },
+        {
+          q: "The patient cannot help at all. How is the turn done?",
+          qAr: "المريض لا يستطيع المساعدة إطلاقاً. كيف تُنفذ التقليبة؟",
+          a: "With two carers and a slide sheet, as one coordinated movement towards the far side of the bed, never by lifting him by the arms.",
+          aAr: "بشخصين وملاءة انزلاق، بحركة واحدة منسقة نحو الجانب البعيد من السرير، ولا برفعه من الذراعين أبداً."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-005",
@@ -832,7 +940,120 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "أبلغ عن الحوادث الكادّة لإصلاح الأدوات والتدريب"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "Mrs Nadia Halim, 58, day 1 after an open abdominal operation. She needs to move up the bed and sit out, and she weighs 95 kg.",
+      patientAr: "السيدة نادية حليم، 58 سنة، اليوم الأول بعد عملية بطن مفتوح. تحتاج أن تتحرك أعلى السرير وتجلس خارجاً، ووزنها 95 كغ.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.1 °C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "92 /min"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "ضغط الدم",
+          value: "142/88 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18 /min"
+        },
+        {
+          label: "Oxygen saturation",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on room air"
+        },
+        {
+          label: "Pain on movement",
+          labelAr: "الألم عند الحركة",
+          value: "5/10"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "95 kg"
+        }
+      ],
+      reasoningEn: "Moving her is a decision about who moves what. Her weight and her fresh abdominal wound mean a manual lift is unsafe for her and for your back, so the equipment decides the technique, not habit. Pain at 5/10 on movement means she will guard and resist, which makes a rushed move more likely to hurt her wound. Analgesia given before the move, a slide sheet or hoist chosen for her weight, and a second carer are what make this safe; strength is not.",
+      reasoningAr: "تحريكها قرار عن من يحرك ماذا. وزنها وجرح بطنها الحديث يعنيان أن الرفع اليدوي غير آمن لها ولظهرك، فالعتاد يحدد الأسلوب لا العادة. ألم 5/10 عند الحركة يعني أنها ستتحامى وتقاوم، فيزيد احتمال إيذاء الجرح في حركة متعجلة. المسكن قبل الحركة وملاءة انزلاق أو رافعة تُختار بحسب وزنها وشخص ثانٍ هي ما يجعل هذا آمناً؛ لا القوة.",
+      steps: [
+        {
+          en: "Check the plan and the wound first: what movement is allowed today, whether the dressing is intact, and whether the surgeon has set any restriction.",
+          ar: "تحقق من الخطة والجرح أولاً: أي حركة مسموحة اليوم وهل الضمادة سليمة وهل وضع الجراح أي قيد."
+        },
+        {
+          en: "Give the prescribed analgesia and wait about 20-30 minutes for it to work before you move her.",
+          ar: "أعطِ المسكن الموصوف وانتظر نحو 20-30 دقيقة ليبدأ مفعوله قبل تحريكها."
+        },
+        {
+          en: "Choose the equipment by her weight and her ability: a slide sheet for moving up the bed, a hoist with the correct sling for a dependent transfer. If a hoist is needed, two staff and a sling check are mandatory.",
+          ar: "اختر العتاد بحسب وزنها وقدرتها: ملاءة انزلاق للتحرك أعلى السرير، ورافعة بحمّالة صحيحة للنقل الاعتمادي. وإن لزمت الرافعة، فشخصان وفحص الحمّالة إلزاميان."
+        },
+        {
+          en: "Prepare the space: lock the bed, set it to hip height, clear the floor, and place the chair on her stronger side.",
+          ar: "جهز المكان: ثبّت السرير واضبطه على ارتفاع الورك وأخلِ الأرض وضع الكرسي في جانبها الأقوى."
+        },
+        {
+          en: "Move with your feet apart and your back straight, load close to your body, and turn with your feet rather than twisting your spine. Say the count out loud so both carers move together.",
+          ar: "تحرك وقدماك متباعدتان وظهرك مستقيم والحمل قريب من جسمك، واستدر بقدميك لا بلَفّ عمودك الفقري. قل العد بصوت مسموع لتتحركا معاً."
+        },
+        {
+          en: "After the move, check her pain, the wound and dressing, her blood pressure if she sat up, and record what she managed and what she needed help with.",
+          ar: "بعد الحركة، افحص ألمها والجرح والضمادة وضغطها إن جلست، وسجّل ما استطاعت فعله وما احتاجت مساعدة فيه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Lifting her by the arms with a carer on each side, which loads her shoulders and your back and does not control her wound.",
+          ar: "رفعها من الذراعين بشخص على كل جانب، وهذا يحمّل كتفيها وظهرك ولا يتحكم في جرحها."
+        },
+        {
+          en: "Moving her before the analgesia has worked, so she guards, the move is rushed and the wound is strained.",
+          ar: "تحريكها قبل أن يعمل المسكن، فتحتامي وتتعجل الحركة ويُجهد الجرح."
+        },
+        {
+          en: "Twisting your spine while holding her weight, which is the commonest way a nurse injures their own back.",
+          ar: "لَفّ عمودك الفقري وأنت تحمل وزنها، وهي أكثر طريقة يؤذي بها الممرض ظهره."
+        }
+      ],
+      escalate: [
+        {
+          en: "New or sharply worse abdominal pain, a dressing that becomes soaked, or the wound opening: stop, cover it, and call the surgical team.",
+          ar: "ألم بطني جديد أو أسوأ بحدة أو ضمادة تتشبع أو انفتاح الجرح: توقف وغطِّه واستدعِ الفريق الجراحي."
+        },
+        {
+          en: "Dizziness or a blood pressure drop on sitting up, or saturation below 90%: sit or lie her down, check the observations again and call for review before any further move.",
+          ar: "دوخة أو هبوط ضغط عند الجلوس أو تشبع تحت 90%: أجلسها أو أرقدها وأعد القياسات واستدعِ المراجعة قبل أي حركة أخرى."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What decides whether a hoist is used, rather than a slide sheet?",
+          qAr: "ما الذي يحدد استخدام الرافعة بدل ملاءة الانزلاق؟",
+          a: "Her ability to take weight and cooperate, and her weight. A patient who cannot stand or take weight needs a hoist with the correct sling.",
+          aAr: "قدرتها على تحمل الوزن والتعاون ووزنها. المريضة التي لا تستطيع الوقوف أو تحمل وزنها تحتاج رافعة بحمّالة صحيحة."
+        },
+        {
+          q: "Why is analgesia given before the move?",
+          qAr: "لماذا يُعطى المسكن قبل الحركة؟",
+          a: "So she does not guard against pain; a relaxed patient moves as one movement, which protects the wound.",
+          aAr: "حتى لا تتحامى من الألم؛ فالمريضة المرتاحة تتحرك بحركة واحدة وهذا يحمي الجرح."
+        },
+        {
+          q: "Name three things you check after moving her.",
+          qAr: "اذكر ثلاثة أشياء تفحصها بعد تحريكها.",
+          a: "Her pain, the wound and dressing, and her blood pressure or dizziness if she sat up, plus what she could do unaided.",
+          aAr: "ألمها والجرح والضمادة وضغطها أو الدوخة إن جلست، إضافة إلى ما استطاعت فعله بنفسها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-006",
@@ -932,7 +1153,115 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "عدم القدرة الجديد على المشي نتيجة سريرية تُبلَّغ"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "Mr Karim Nabil, 66, day 2 after a laparoscopic cholecystectomy. This is his first walk since surgery and he feels light-headed when he sits up.",
+      patientAr: "السيد كريم نبيل، 66 سنة، اليوم الثاني بعد استئصال المرارة بالمنظار. هذه أول مشية له بعد الجراحة ويشعر بدوخة حين يجلس.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.0 °C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "88 /min lying, 104 /min standing"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "ضغط الدم",
+          value: "126/74 mmHg lying, 104/62 mmHg standing"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "16 /min"
+        },
+        {
+          label: "Oxygen saturation",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on room air"
+        },
+        {
+          label: "Pain",
+          labelAr: "الألم",
+          value: "2/10 at rest"
+        }
+      ],
+      reasoningEn: "Walking on day 2 prevents the complications of staying still: clots, chest infection, and the slow loss of strength that keeps people in bed longer. But his numbers already show the risk in this walk. His systolic pressure falls 22 mmHg and his heart rate rises 16 beats when he stands, which is orthostatic hypotension, and it is why he feels light-headed. That does not cancel the walk; it changes how it is done, how far, and who is beside him.",
+      reasoningAr: "المشي في اليوم الثاني يمنع مضاعفات السكون: الجلطات وعدوى الصدر وفقدان القوة التدريجي الذي يطيل بقاء الناس في السرير. لكن قياساته تُظهر خطر هذه المشية أصلاً. ضغطه الانقباضي يهبط 22 ملم زئبق ونبضه يرتفع 16 نبضة عند الوقوف، وهذا هبوط ضغط انتصابي، وهو سبب دوخته. هذا لا يلغي المشية بل يغير كيف تُنفذ وكم تبعد ومن يكون بجانبه.",
+      steps: [
+        {
+          en: "Check the plan and today's mobility goal before you start, and check his footwear: non-slip soles, no loose slippers.",
+          ar: "تحقق من الخطة وهدف الحركة اليوم قبل البدء، وافحص حذاءه: نعل غير قابل للانزلاق ولا خف منزلق."
+        },
+        {
+          en: "Measure blood pressure and heart rate lying, then again after 1-3 minutes of standing. A fall of 20 mmHg or more in systolic pressure, or symptoms of dizziness, means he needs a supervised, short walk only.",
+          ar: "قِس الضغط والنبض مستلقياً ثم بعد 1-3 دقائق من الوقوف. هبوط 20 ملم زئبق أو أكثر في الانقباضي أو وجود دوخة يعني أن مشيته يجب أن تكون قصيرة وبإشراف فقط."
+        },
+        {
+          en: "Sit him on the edge of the bed for 1-2 minutes before standing, and stand with a gait belt around his waist, holding the belt and not his arm.",
+          ar: "أجلسه على حافة السرير 1-2 دقيقة قبل الوقوف، وليقف بحزام مشي حول خصره، وامسك الحزام لا ذراعه."
+        },
+        {
+          en: "Walk a short, planned distance, for example to the door and back, with a wheeled walker if he is unsteady and a chair placed halfway.",
+          ar: "امشِ مسافة قصيرة مخططة، مثل باب الغرفة والعودة، بعّادة ذات عجلات إن كان غير ثابت وعلى مسافة نصف الطريق كرسي."
+        },
+        {
+          en: "Watch him while he walks: colour, breathing, swaying, and how he holds the frame. Stop at the first sign of dizziness rather than at the end of the planned distance.",
+          ar: "راقبه أثناء المشي: اللون والتنفس والترنح وكيف يمسك الإطار. توقف عند أول علامة دوخة لا عند نهاية المسافة المخططة."
+        },
+        {
+          en: "Sit him down to rest, recheck pulse and saturation, and record the distance, the assistance used and how he tolerated it.",
+          ar: "أجلسه ليستريح وأعد فحص النبض والتشبع، وسجّل المسافة والمساعدة المستخدمة وكيف تحملها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Walking him without checking lying and standing blood pressure when he already reports dizziness.",
+          ar: "تمشيته دون قياس الضغط مستلقياً وواقفاً وهو يشتكي الدوخة أصلاً."
+        },
+        {
+          en: "Holding his arm or his gown instead of a gait belt, which gives you no real control if he starts to fall.",
+          ar: "الإمساك بذراعه أو ثوبه بدل حزام المشي، فلا تحكم حقيقياً إن بدأ بالسقوط."
+        },
+        {
+          en: "Pushing to the planned distance when he is pale and swaying, because the goal was written down.",
+          ar: "الإصرار على المسافة المخططة وهو شاحب ومترنح لأن الهدف مكتوب."
+        }
+      ],
+      escalate: [
+        {
+          en: "Systolic pressure below 90 mmHg, a drop of 20 mmHg or more with symptoms, chest pain, or saturation below 90%: sit or lie him down, call for help and do not attempt the walk.",
+          ar: "ضغط انقباضي تحت 90 ملم زئبق أو هبوط 20 ملم أو أكثر مع أعراض أو ألم صدر أو تشبع تحت 90%: أجلسه أو أرقدّه واستدعِ المساعدة ولا تحاول المشية."
+        },
+        {
+          en: "A near-fall, a fall, or new severe abdominal pain: make him safe, take observations, and report it the same shift with what happened.",
+          ar: "شبه سقوط أو سقوط أو ألم بطني شديد جديد: أمّنه وخذ القياسات وأبلغ في الوردية نفسها بما حدث."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What is orthostatic hypotension, and why does it matter before a first walk?",
+          qAr: "ما هو هبوط الضغط الانتصابي ولماذا يهم قبل أول مشية؟",
+          a: "A fall in systolic pressure of 20 mmHg or more (or to below 90 mmHg) within a few minutes of standing, often with dizziness. It predicts fainting during the walk.",
+          aAr: "هبوط الضغط الانقباضي 20 ملم زئبق أو أكثر (أو إلى أقل من 90) خلال دقائق من الوقوف، وغالباً مع دوخة. وينبئ بالإغماء أثناء المشية."
+        },
+        {
+          q: "Why a gait belt rather than holding the patient's arm?",
+          qAr: "لماذا حزام المشي بدل الإمساك بذراع المريض؟",
+          a: "The belt lets you control his centre of gravity and lower him safely if he weakens; an arm gives you no control.",
+          aAr: "الحزام يتيح لك التحكم في مركز ثقله وإنزاله بأمان إن ضعف؛ أما الذراع فلا تعطيك تحكماً."
+        },
+        {
+          q: "What do you record after the walk?",
+          qAr: "ماذا تسجل بعد المشية؟",
+          a: "The distance walked, the aid used, how much help he needed, his pulse and saturation, and how he tolerated it.",
+          aAr: "المسافة المقطوعة والأداة المستخدمة ومقدار المساعدة التي احتاجها ونبضه وتشبعه وكيف تحمل المشية."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-007",
@@ -1032,7 +1361,120 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "سجّل الطريقة والمساعدة والتحمل"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "Mrs Fatma Saeed, 80, day 4 after a stroke with left-sided weakness. She can take some weight with help, and the plan is to move her from the bed to the chair for meals.",
+      patientAr: "السيدة فاطمة سعيد، 80 سنة، اليوم الرابع بعد جلطة دماغية مع ضعف في الجانب الأيسر. تستطيع تحمل بعض الوزن بمساعدة، والخطة نقلها من السرير إلى الكرسي للطعام.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.8 °C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "84 /min"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "ضغط الدم",
+          value: "138/80 mmHg sitting"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18 /min"
+        },
+        {
+          label: "Oxygen saturation",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on room air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "70 kg"
+        },
+        {
+          label: "Pain",
+          labelAr: "الألم",
+          value: "1/10"
+        }
+      ],
+      reasoningEn: "A transfer is the moment a stroke patient falls or a shoulder is damaged, and both are decided before the move starts. Her left side is weak, so the chair goes on her strong side and she turns towards it; pulling her up by the weak arm is how a hemiplegic shoulder is subluxed and becomes painful for months. Her blood pressure is stable sitting, so she can try, but the first question is what the physiotherapy plan allows her to do with that left leg.",
+      reasoningAr: "النقل هو لحظة سقوط مريض الجلطة أو إصابة الكتف، وكلاهما يُحسم قبل بدء الحركة. جانبها الأيسر ضعيف، فالكرسي يوضع في جانبها القوي وتستدير نحوه؛ وسحبها من الذراع الضعيفة هو ما يخلع كتف الشلل النصفي ويجعله مؤلماً شهوراً. ضغطها مستقر جالساً، فيمكنها المحاولة، لكن السؤال الأول ما تسمح به خطة العلاج الطبيعي لساقها اليسرى.",
+      steps: [
+        {
+          en: "Check the weight-bearing order for that left leg first, and never assume it from how she looks.",
+          ar: "تحقق أولاً من أمر تحميل الوزن على الساق اليسرى، ولا تفترضه من مظهرها."
+        },
+        {
+          en: "Explain the move in short steps, put non-slip footwear on, and lock the bed and the chair wheels before anything else.",
+          ar: "اشرح الحركة بخطوات قصيرة، وألبسها حذاء غير قابل للانزلاق، وثبّت عجلات السرير والكرسي قبل أي شيء."
+        },
+        {
+          en: "Place the chair at about 45 degrees on her strong side, close enough that she does not have to reach, and lower the bed so her feet are flat on the floor.",
+          ar: "ضع الكرسي بزاوية نحو 45 درجة في جانبها القوي، قريباً بما يكفي لئلا تحتاج مدّ يدها، وأنزل السرير بحيث تستقر قدماها على الأرض."
+        },
+        {
+          en: "Sit her on the edge of the bed, feet flat, the strong foot slightly behind the weak one, and put a gait belt around her waist.",
+          ar: "أجلسها على حافة السرير وقدماها مستويتان والقدم القوية خلف الضعيفة قليلاً، وضع حزام مشي حول خصرها."
+        },
+        {
+          en: "Ask her to lean forward with her nose over her toes, push up through her strong arm on the bed, and stand as you support the belt, not the weak arm.",
+          ar: "اطلب منها الميل للأمام وأنفها فوق أصابع قدميها، والدفع بذراعها القوية على السرير، والوقوف وأنت تسند الحزام لا الذراع الضعيفة."
+        },
+        {
+          en: "Pivot her on the strong leg with one or two small steps, lower her slowly into the chair, and check her sitting balance, her skin and her blood pressure once she is settled.",
+          ar: "أدرها على الساق القوية بخطوة أو خطوتين صغيرتين، وأنزلها ببطء إلى الكرسي، وافحص توازنها جالسة وجلدها وضغطها بعد استقرارها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Pulling her up by the weak arm, which subluxes the hemiplegic shoulder and can leave her with long-term pain.",
+          ar: "سحبها من الذراع الضعيفة، وهذا يخلع كتف الشلل النصفي وقد يتركها بألم طويل الأمد."
+        },
+        {
+          en: "Putting the chair on her weak side, so she has to pivot over a leg that cannot take the weight.",
+          ar: "وضع الكرسي في جانبها الضعيف، فتضطر للاستدارة فوق ساق لا تتحمل الوزن."
+        },
+        {
+          en: "Leaving the chair or bed wheels unlocked, so the chair slides away as she stands.",
+          ar: "ترك عجلات الكرسي أو السرير غير مثبتة، فينزلق الكرسي عند وقوفها."
+        }
+      ],
+      escalate: [
+        {
+          en: "New weakness, a drooping face, or new trouble speaking during or after the move: treat it as a possible new stroke and call for emergency review immediately.",
+          ar: "ضعف جديد أو تدلي الوجه أو صعوبة جديدة في الكلام أثناء الحركة أو بعدها: اعتبرها جلطة جديدة محتملة واستدعِ المراجعة الطارئة فوراً."
+        },
+        {
+          en: "Shoulder pain with a step or a clunk at the joint, a near-fall, or dizziness on standing: stop, sit her down, and report it the same shift.",
+          ar: "ألم كتف مع إحساس بدرجة أو طقطقة في المفصل أو شبه سقوط أو دوخة عند الوقوف: توقف وأجلسها وأبلغ في الوردية نفسها."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Which side is the chair placed on for a patient with left hemiparesis, and why?",
+          qAr: "في أي جانب يوضع الكرسي لمريضة بشلل نصفي أيسر ولماذا؟",
+          a: "On her strong (right) side, so she pivots towards a leg and arm that can take weight and control the movement.",
+          aAr: "في جانبها القوي (الأيمن)، لتستدير نحو ساق وذراع تتحملان الوزن وتضبطان الحركة."
+        },
+        {
+          q: "Why must you never pull a hemiplegic patient up by the weak arm?",
+          qAr: "لماذا لا يجوز سحب مريض الشلل النصفي من الذراع الضعيفة؟",
+          a: "The muscles that hold the shoulder joint are weak, so the pull subluxes the joint and causes lasting pain.",
+          aAr: "عضلات تثبيت مفصل الكتف ضعيفة، فالسحب يخلع المفصل جزئياً ويسبب ألماً دائماً."
+        },
+        {
+          q: "What is the first thing you check before any transfer?",
+          qAr: "ما أول شيء تتحقق منه قبل أي نقل؟",
+          a: "The weight-bearing order for the affected leg, then the equipment, the footwear and the brakes.",
+          aAr: "أمر تحميل الوزن على الساق المصابة، ثم العتاد والحذاء والمكابح."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-008",
@@ -1132,7 +1574,115 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "الألم الجديد عند الحركة نتيجة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "Mr Samir Adel, 71, ten days after a stroke. His right arm is flaccid and he cannot move it himself; his shoulder is already aching at rest.",
+      patientAr: "السيد سمير عادل، 71 سنة، بعد عشرة أيام من جلطة دماغية. ذراعه اليمنى مرتخية ولا يستطيع تحريكها بنفسه، وكتفه يؤلمه حتى في الراحة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.9 °C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "78 /min"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "ضغط الدم",
+          value: "132/78 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "16 /min"
+        },
+        {
+          label: "Oxygen saturation",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on room air"
+        },
+        {
+          label: "Pain in the right shoulder",
+          labelAr: "ألم الكتف الأيمن",
+          value: "2/10 at rest, 5/10 on movement"
+        }
+      ],
+      reasoningEn: "A paralysed limb that is never moved stiffens into a contracture, and the shoulder on a hemiplegic side is the joint most easily damaged. His shoulder already aches at rest and hurts more on movement, so the exercises are done to keep the range he has, not to gain range by force. The rule that makes this safe is simple: support the limb, move slowly, and stop at the first resistance or pain, because forcing a shoulder in a patient with weak muscles tears and subluxes rather than stretches.",
+      reasoningAr: "الطرف المشلول الذي لا يحرك يتيبس إلى تقفع، وكتف جانب الشلل هو المفصل الأسهل إيذاءً. كتفه يؤلمه في الراحة وأكثر عند الحركة، فالتمارين تُؤدى للحفاظ على المدى الموجود لا لكسب مدى بالقوة. والقاعدة التي تجعل هذا آمناً بسيطة: اسند الطرف وتحرك ببطء وتوقف عند أول مقاومة أو ألم، لأن إجبار كتف مريض بعضلات ضعيفة يمزق ويخلع لا يمدد.",
+      steps: [
+        {
+          en: "Explain what you are doing and why, and give prescribed analgesia about 30 minutes before if movement is painful.",
+          ar: "اشرح ما تفعله ولماذا، وأعطِ المسكن الموصوف قبل نحو 30 دقيقة إن كانت الحركة مؤلمة."
+        },
+        {
+          en: "Position him supine and support the arm with both hands: one above the joint and one below it, so the weight of the limb is never carried by the joint alone.",
+          ar: "ضعّه مستلقياً واسند الذراع بيديك: واحدة فوق المفصل وأخرى تحته، حتى لا يحمل المفصل وحده وزن الطرف."
+        },
+        {
+          en: "Move each joint through the range it already has, slowly and smoothly, 5 to 10 repetitions, and do the whole set twice a day as the plan sets.",
+          ar: "حرّك كل مفصل في المدى الموجود لديه، ببطء وسلاسة، 5 إلى 10 مرات، وأدِّ المجموعة كاملة مرتين يومياً حسب الخطة."
+        },
+        {
+          en: "Start with the shoulder, then elbow, wrist and fingers, and finish with the hand raised and the fingers supported to limit swelling.",
+          ar: "ابدأ بالكتف ثم المرفق والرسغ والأصابع، وأنهِ بيد مرفوعة وأصابع مسنودة للحد من التورم."
+        },
+        {
+          en: "Stop at the first resistance, at the point of pain, or if he tells you it hurts; do not push past it to gain a few degrees.",
+          ar: "توقف عند أول مقاومة أو عند نقطة الألم أو إن قال إنها تؤلمه؛ لا تدفع بعدها لكسب درجات قليلة."
+        },
+        {
+          en: "Record the range you reached in each joint, the pain score before and after, and any change from the previous session.",
+          ar: "سجّل المدى الذي وصلت إليه في كل مفصل ودرجة الألم قبل وبعد وأي تغير عن الجلسة السابقة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Lifting the arm by the wrist without supporting the shoulder, which pulls on a joint whose muscles cannot hold it.",
+          ar: "رفع الذراع من الرسغ دون سند الكتف، وهذا يشد مفصلاً لا تستطيع عضلاته تثبيته."
+        },
+        {
+          en: "Forcing through resistance to gain range, which tears tissue and increases pain instead of preventing contracture.",
+          ar: "الإجبار عبر المقاومة لكسب مدى، وهذا يمزق النسيج ويزيد الألم بدل منع التقفع."
+        },
+        {
+          en: "Jerking the joint quickly or bouncing at the end of the range, which triggers spasm and guarding.",
+          ar: "تحريك المفصل بسرعة أو نطّ عند نهاية المدى، وهذا يثير التشنج والتحامي."
+        }
+      ],
+      escalate: [
+        {
+          en: "New shoulder pain, swelling, redness, a visible step at the joint, or a sudden loss of movement: stop the exercises and ask for a physiotherapy and medical review.",
+          ar: "ألم كتف جديد أو تورم أو احمرار أو درجة ظاهرة في المفصل أو فقدان حركة مفاجئ: أوقف التمارين واطلب مراجعة علاج طبيعي وطبية."
+        },
+        {
+          en: "Sudden severe pain with a crack during the movement, or new chest pain or breathlessness: stop, make him comfortable and call for urgent review.",
+          ar: "ألم شديد مفاجئ مع طقطقة أثناء الحركة أو ألم صدر جديد أو ضيق نفس: توقف وأرِحه واستدعِ المراجعة العاجلة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is the shoulder supported above and below the joint during passive movement?",
+          qAr: "لماذا يُسند الكتف فوق المفصل وتحته أثناء الحركة السلبية؟",
+          a: "So the weight of the limb is carried by your hands rather than by a joint whose muscles are too weak to stabilise it.",
+          aAr: "ليحمله يداك بدل مفصل عضلاته أضعف من تثبيته."
+        },
+        {
+          q: "What do you do when you meet resistance at the end of the range?",
+          qAr: "ماذا تفعل حين تصادف مقاومة في نهاية المدى؟",
+          a: "Stop there. Forcing past it tears tissue; the aim is to keep the range he has, not to gain range by force.",
+          aAr: "تتوقف هناك. الإجبار بعده يمزق النسيج؛ والهدف الحفاظ على المدى الموجود لا كسبه بالقوة."
+        },
+        {
+          q: "What must you record after a session of range-of-motion exercises?",
+          qAr: "ماذا يجب أن تسجل بعد جلسة تمارين المدى الحركي؟",
+          a: "The range reached in each joint, the pain score before and after, and any change from the last session.",
+          aAr: "المدى الذي بلغته في كل مفصل ودرجة الألم قبل وبعد وأي تغير عن الجلسة السابقة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-009",
@@ -1232,7 +1782,120 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "أبلغ عن نمط عدة ليالٍ لا ليلة واحدة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "Mrs Layla Mansour, 45, day 2 after abdominal surgery. She has slept about two hours a night for two nights, is in pain, and the bay next to her is noisy.",
+      patientAr: "السيدة ليلى منصور، 45 سنة، اليوم الثاني بعد جراحة بطنية. نامت نحو ساعتين في الليلة لليلتين، وتتألم، والسرير المجاور لها مزعج.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.2 °C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "96 /min"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "ضغط الدم",
+          value: "128/78 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20 /min"
+        },
+        {
+          label: "Oxygen saturation",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on room air"
+        },
+        {
+          label: "Pain",
+          labelAr: "الألم",
+          value: "6/10, worse on movement"
+        },
+        {
+          label: "Sleep",
+          labelAr: "النوم",
+          value: "about 2 hours per night for 2 nights"
+        }
+      ],
+      reasoningEn: "Pain and noise break sleep into fragments, and broken sleep slows healing, worsens pain tolerance and lowers mood. Her pain is 6/10 and her heart rate is 96, which says the pain is not controlled, and uncontrolled pain is the commonest reason a post-operative patient does not sleep. The work here is to treat the pain and protect a block of sleep, not to reach for a sedative that leaves her still in pain and still waking.",
+      reasoningAr: "الألم والضوضاء يقطّعان النوم، والنوم المتقطع يبطئ الشفاء ويسوء تحمل الألم ويهبط المزاج. ألمها 6/10 ونبضها 96، وهذا يقول إن الألم غير مضبوط، والألم غير المضبوط هو أشهر سبب لعدم نوم مريض ما بعد الجراحة. العمل هنا معالجة الألم وحماية فترة نوم متصلة، لا اللجوء إلى مهدئ يتركها متألمة ومستيقظة.",
+      steps: [
+        {
+          en: "Assess the pain properly: score, where it is, what makes it worse, and when the last dose was given.",
+          ar: "قيّم الألم جيداً: الدرجة وموضعه وما يزيده ومتى أُعطيت الجرعة الأخيرة."
+        },
+        {
+          en: "Give the prescribed analgesia about 30 minutes before she settles, and plan the timing so the next dose is not due in the middle of the night.",
+          ar: "أعطِ المسكن الموصوف قبل نحو 30 دقيقة من استقرارها للنوم، ورتّب التوقيت بحيث لا يحين الموعد التالي في منتصف الليل."
+        },
+        {
+          en: "Settle her position with pillows supporting the wound side, raise the head of the bed as she prefers, and make sure the call bell is in reach.",
+          ar: "ثبّت وضعها بوسائد تسند جانب الجرح، وارفع رأس السرير كما تفضل، وتأكد أن جرس النداء في متناولها."
+        },
+        {
+          en: "Reduce what wakes her: dim or turn off the overhead light, lower the monitor volume where it is safe, close the curtain, and offer earplugs or an eye mask if she wants them.",
+          ar: "قلل ما يوقظها: خفّف الضوء العلوي أو أطفئه، واخفض صوت المنبه حيث يكون آمناً، وأغلق الستارة، واعرض سدادات أذن أو قناع عين إن أرادت."
+        },
+        {
+          en: "Cluster the observations and care so she is disturbed once rather than several times, and postpone anything that can safely wait until she is awake.",
+          ar: "اجمع القياسات والرعاية لتُزعج مرة واحدة لا مرات، وأخّر ما يمكن تأجيله بأمان إلى أن تستيقظ."
+        },
+        {
+          en: "Check on her once in the night without waking her if she is sleeping, and ask in the morning how many hours she slept and whether the pain woke her.",
+          ar: "تفقدها مرة في الليل دون إيقاظها إن كانت نائمة، واسألها صباحاً كم ساعة نامت وهل أيقظها الألم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Waiting for her to ask for analgesia, so she lies awake in pain until she is exhausted.",
+          ar: "انتظارها لتطلب المسكن، فتبقى مستيقظة متألمة حتى تُنهك."
+        },
+        {
+          en: "Giving a sedative instead of treating the pain, so she sleeps lightly, still hurts, and is drowsy the next day.",
+          ar: "إعطاء مهدئ بدل معالجة الألم، فتنام نوماً سطحياً وتظل متألمة وتكون ناعسة في الغد."
+        },
+        {
+          en: "Doing routine observations and paperwork at fixed times through the night when nothing needs changing.",
+          ar: "إجراء القياسات والأوراق في أوقات ثابتة طوال الليل حين لا شيء يحتاج تغييراً."
+        }
+      ],
+      escalate: [
+        {
+          en: "Pain that is not controlled by the prescribed analgesia, or new pain with a tense abdomen, fever or a wound that looks different: report it to the doctor rather than increasing the dose yourself.",
+          ar: "ألم لا يضبطه المسكن الموصوف أو ألم جديد مع بطن متيبس أو حرارة أو جرح مختلف المظهر: أبلغ الطبيب ولا تزد الجرعة بنفسك."
+        },
+        {
+          en: "New confusion, breathlessness or chest pain at night, or saturation below her baseline: these are not sleep problems and need immediate review.",
+          ar: "تخليط جديد أو ضيق نفس أو ألم صدر ليلاً أو تشبع تحت خطها الأساسي: هذه ليست مشكلات نوم وتحتاج مراجعة فورية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is pain the first thing to treat in a patient who cannot sleep?",
+          qAr: "لماذا الألم أول ما يُعالج عند مريضة لا تنام؟",
+          a: "Uncontrolled pain keeps the brain alert and fragments sleep; until it is controlled, no sleep measure will work.",
+          aAr: "الألم غير المضبوط يبقي الدماغ متنبهاً ويقطّع النوم؛ وحتى يُضبط لا ينجح أي إجراء للنوم."
+        },
+        {
+          q: "Name three things you can change at the bedside to protect her sleep.",
+          qAr: "اذكر ثلاثة أشياء يمكنك تغييرها بجانب السرير لحماية نومها.",
+          a: "Dim the light, reduce noise and cluster care so she is disturbed once; earplugs or an eye mask if she wants them.",
+          aAr: "تخفيف الضوء وتقليل الضوضاء وجمع الرعاية لتُزعج مرة واحدة؛ وسدادات أذن أو قناع عين إن أرادت."
+        },
+        {
+          q: "When should analgesia be given so it works through the night?",
+          qAr: "متى يُعطى المسكن ليعمل خلال الليل؟",
+          a: "About 30 minutes before she settles, timed so the next dose is not due in the middle of the night.",
+          aAr: "قبل نحو 30 دقيقة من استقرارها للنوم، بتوقيت لا يحين فيه الموعد التالي في منتصف الليل."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-010",
