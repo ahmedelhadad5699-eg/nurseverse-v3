@@ -147,6 +147,9 @@ describe('adaptive curriculum — recommendations and reassessment', () => {
     expect(first.evidenceIds).toHaveLength(2);
     expect(first.steps[0].id).toBe('medication-safety-lesson');
     expect(first.reason).toContain('%');
+    expect(first.reason).toContain('question set');
+    expect(first.reason).not.toContain('unknown');
+    expect(first.reason).toContain('Medication safety');
   });
 
   it('does not recommend a competency that is already strong', () => {

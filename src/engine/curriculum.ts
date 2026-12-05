@@ -201,6 +201,46 @@ export function explainCompetency(
   return { view, rows, summary };
 }
 
+
+const SOURCE_WORD: Record<string, string> = {
+  exam: 'exam',
+  question: 'question set',
+  skill: 'skills lab',
+  simulation: 'simulation',
+  hospital: 'hospital shift',
+  lesson: 'lesson',
+};
+
+/**
+ * The shortfall for one competency, in its own terms: what was actually done, what
+ * kind of activity it is missing, and how far the score has to travel.
+ */
+export function gapSummary(records: EvidenceRecord[], view: CompetencyView): string {
+  const mine = records.filter((record) => record.competencyId === view.competencyId);
+  const done = view.sources.map((source) => SOURCE_WORD[source] ?? source);
+  const did = done.length === 0 ? 'no evidence yet' : `${view.evidenceCount} ${done.join(' + ')} result${view.evidenceCount === 1 ? '' : 's'}`;
+  const neededKinds = ['question', 'skill', 'simulation', 'hospital', 'exam']
+    .filter((source) => !view.sources.includes(source as never))
+    .slice(0, 2)
+    .map((source) => SOURCE_WORD[source]);
+  const parts: string[] = [`${view.title}: ${view.score}% from ${did}`];
+  if (view.missing.length === 0) {
+    parts.push(view.trend === 'unknown' ? 'requirement met' : `requirement met, trend ${view.trend}`);
+  } else {
+    const more = Math.max(0, view.requirement.minEvidence - view.evidenceCount);
+    if (more > 0) parts.push(`${more} more result${more === 1 ? '' : 's'}`);
+    if (view.evidenceCount > 0 && view.score < view.requirement.minScore) {
+      parts.push(`score needs to reach ${view.requirement.minScore}%`);
+    }
+    if (neededKinds.length > 0 && view.sources.length < view.requirement.minSources) {
+      parts.push(`a different kind of activity (${neededKinds.join(' or ')})`);
+    }
+  }
+  const last = mine.length ? mine.reduce((latest, record) => (Date.parse(record.atISO) > Date.parse(latest) ? record.atISO : latest), mine[0].atISO) : null;
+  const age = last ? Math.round((Date.parse(view.lastAt ?? last) - Date.parse(last)) / 86400000) : 0;
+  return `${parts.join('; ')}.${age > 0 ? ` Last evidence ${age} day${age === 1 ? '' : 's'} ago.` : ''}`;
+}
+
 export interface Recommendation {
   competencyId: CompetencyId;
   title: string;
@@ -226,7 +266,7 @@ export function recommendNext(
       const reason =
         view.state === 'not-started'
           ? 'No evidence yet — nothing has been recorded for this competency.'
-          : `${view.score}% from ${view.evidenceCount} result${view.evidenceCount === 1 ? '' : 's'} (${view.trend}); ${view.missing.join('; ') || 'keep it current'}.`;
+          : gapSummary(records, view);
       return {
         competencyId: view.competencyId,
         title: view.title,
