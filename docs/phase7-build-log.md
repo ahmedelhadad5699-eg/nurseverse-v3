@@ -104,3 +104,41 @@ enough evidence" rather than invented advice. Wired in `navigation/types.ts`, `A
 Tests: 744 passing / 76 suites (was 733/75). tsc clean.
 Remaining wiring: the debrief is rendered at the end of a simulation run in 7D's shift report;
 the coach screen currently shows the contract, not a stored past debrief.
+
+## 7C — Clinical Case Factory (engine + templates done)
+
+`src/engine/caseFactory.ts` (pure) + 18 tests in `src/engine/caseFactory.test.ts`,
+two shipped templates in `src/data/caseTemplates.ts`.
+
+- Cases are **data**: a `CaseTemplate` declares presentation, demographics pool, history,
+  risks, assessments, medications, vitals and labs (each with the clinical band its source
+  states), decisions, timed stages, escalation paths, objectives, competency/skill/lesson
+  mapping and the debrief.
+- `generateCase(template, {difficulty, seed})` produces one concrete patient from a seeded
+  mulberry32 PRNG: same seed → identical patient, different seed → a plausible variation that
+  **never leaves the declared band** (asserted across 20 seeds × 3 difficulties). Difficulty
+  scales the spread and adds harder stages (`minDifficulty`), e.g. a second patient arriving.
+- Decision → consequence → new state: `resolveDecision` applies effects (vitals, labs, findings,
+  risks, events, minutes, patient state), opens escalation paths and then fires any stage the
+  decision unlocked or that was due. `advance` lets deterioration continue with no decision.
+- Branching: stages carry `requiresDecision`, so the arrhythmia branch only exists if the insulin
+  bolus was given, and the recovery branch only after fluids. Poor decisions create downstream
+  consequences rather than a flat score.
+- Deterministic safety: `unsafe: true` can never score correct — `validateTemplate` rejects a
+  template that marks one both correct and unsafe (`unsafe-scored-correct`), and
+  `resolveDecision` returns `correct: false` at runtime regardless of the author's flag.
+- Validation also catches: no correct path, no unsafe path (the safety rule would be untested),
+  decisions without rationale or consequence, broken escalation ids, duplicate ids, numeric
+  variation that can leave the band, base outside its own band, unordered stages, stages with no
+  effect, unknown competency, missing source, and **approval without a named reviewer with
+  credentials**.
+- Review gate: `approvalStatus` downgrades any template that claims `approved` without a named
+  reviewer and credentials back to `draft`; `publishable` requires both clean validation and a
+  signed review. Both shipped templates are DRAFT — no clinician has reviewed them.
+- `caseDebrief` answers the five debrief questions from the case's own record (decisions taken,
+  time, end state, risks, the unsafe choices and their rationale).
+
+Tests: 762 passing / 77 suites (was 744/76). tsc clean.
+Not yet wired: a generated case is not yet playable from the learner UI. The VirtualPatient screen
+still plays the hand-authored `SCENARIOS`. Wiring the generated-case player and the authoring
+preview is 7H (authoring CMS) work; until then the factory is exercised by tests only.
