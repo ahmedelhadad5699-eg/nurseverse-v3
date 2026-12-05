@@ -4866,7 +4866,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "استكشف أسباب التوقف بلا لوم"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 29-year-old man with schizophrenia started an antipsychotic four weeks ago. He now has a stiff neck, a temperature of 38.8, is confused and sweating, and his creatine kinase is reported as very high. He is on the ward and has been well until today.",
+      patientAr: "راجل 29 سنة عنده فصام بدأ مضاد ذهان من 4 أسابيع. دلوقتي عنده تيبس في الرقبة، وحرارة 38.8، ومشوش وعرقان، والكرياتين كيناز طالع عالي جدًا. هو في القسم وكان كويس لحد النهاردة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.8 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "126/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "26/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "ضغط الدم",
+          value: "158/96 mmHg"
+        },
+        {
+          label: "Rigidity",
+          labelAr: "التيبس",
+          value: "lead-pipe, neck and limbs"
+        },
+        {
+          label: "Consciousness",
+          labelAr: "الوعي",
+          value: "confused"
+        },
+        {
+          label: "Creatine kinase",
+          labelAr: "الكرياتين كيناز",
+          value: "very high, reported"
+        }
+      ],
+      reasoningEn: "A stiff neck, a high temperature, confusion, sweating and a very high creatine kinase in someone four weeks into an antipsychotic is a neuroleptic malignant syndrome, and it is a medical emergency with a significant mortality if it is not recognised. The care is to stop the medicine, report it at once, cool him, monitor the temperature, the pulse, the blood pressure and the urine at the protocol's interval, and follow the orders for the fluids and the monitoring the protocol names. It is not treated with another antipsychotic and not with a sedative. The difference from the other reaction is the rigidity and the creatine kinase, and both are recorded as findings rather than conclusions, and everything is timed because the deterioration can be fast.",
+      reasoningAr: "تيبس في الرقبة وحرارة عالية وتشوش وعرق وكرياتين كيناز عالي جدًا في حد في أسبوعه الرابع على مضاد ذهان هي متلازمة خبيثة من مضادات الذهان، وهي طارئ طبي بمعدل وفيات معتبر لو ما اتعرفش. الرعاية هي وقف الدوا، والتبليغ فورًا، والتبريد، ومتابعة الحرارة والنبض والضغط والبول في فاصل البروتوكول، واتباع الأوامر للسوائل والمتابعة اللي البروتوكول بيسميها. مش بتتعالج بمضاد ذهان تاني ولا بمهدئ. الفرق عن التفاعل التاني هو التيبس والكرياتين كيناز، والاتنين بيتسجلوا كملاحظات مش كاستنتاجات، وكل حاجة بتتوقّت لأن التدهور ممكن يكون سريع.",
+      steps: [
+        {
+          en: "Report the picture to the doctor at once as a suspected neuroleptic malignant syndrome, and record who was told and when.",
+          ar: "بلّغ الطبيب بالصورة فورًا كمتلازمة خبيثة مشتبهة، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Stop the antipsychotic as ordered and record the time it was stopped.",
+          ar: "وقف مضاد الذهان زي ما اتطلب وسجّل وقت وقفه."
+        },
+        {
+          en: "Record the temperature, the pulse, the blood pressure, the respiration and the consciousness at the interval the protocol sets.",
+          ar: "سجّل الحرارة والنبض والضغط والتنفس والوعي في الفاصل اللي البروتوكول بيحدده."
+        },
+        {
+          en: "Cool him as the protocol says and record what was done and the response.",
+          ar: "برّده زي ما البروتوكول بيقول وسجّل اللي اتعمل والاستجابة."
+        },
+        {
+          en: "Give the fluids as ordered and record the intake and the urine output, because the kidneys are at risk.",
+          ar: "ادي السوائل زي ما اتطلب وسجّل المدخل والبول، لأن الكلى في خطر."
+        },
+        {
+          en: "Record the rigidity and the creatine kinase as findings, and record the times of the bloods.",
+          ar: "سجّل التيبس والكرياتين كيناز كملاحظات، وسجّل أوقات التحاليل."
+        },
+        {
+          en: "Do not give another antipsychotic or a sedative, and record what was avoided and why.",
+          ar: "ما تديش مضاد ذهان تاني ولا مهدئ، وسجّل اللي اتعمل تجنبه وليه."
+        },
+        {
+          en: "Record the plan, the handover and what was explained to him and his family about the medicine.",
+          ar: "سجّل الخطة والتسليم واللي اتشرح له ولأهله عن الدوا."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving another antipsychotic for the agitation.",
+          ar: "تدي مضاد ذهان تاني للهياج."
+        },
+        {
+          en: "Giving a sedative and waiting.",
+          ar: "تدي مهدئ وتستنى."
+        },
+        {
+          en: "Treating it as an infection only.",
+          ar: "تعالجها كعدوى بس."
+        },
+        {
+          en: "Not recording the time the medicine was stopped.",
+          ar: "ما تسجّلش وقت وقف الدوا."
+        },
+        {
+          en: "Not recording the urine output.",
+          ar: "ما تسجّلش البول."
+        }
+      ],
+      escalate: [
+        {
+          en: "A temperature above the protocol's limit, a rising creatine kinase or a falling consciousness needs immediate senior and intensive review.",
+          ar: "حرارة فوق حد البروتوكول، أو كرياتين كيناز بيطلع، أو وعي بينزل، محتاج مراجعة senior وعناية مركزة فورية."
+        },
+        {
+          en: "A very high or very low blood pressure, an irregular pulse or a seizure needs the emergency response at once.",
+          ar: "ضغط عالي جدًا أو واطي جدًا، أو نبض غير منتظم، أو تشنج، محتاج استجابة الطوارئ فورًا."
+        },
+        {
+          en: "No urine for the period the protocol sets needs urgent review, because the kidneys are at risk.",
+          ar: "مفيش بول للفترة اللي البروتوكول بيحددها محتاج مراجعة عاجلة، لأن الكلى في خطر."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is it the medicine?",
+          qAr: "الدوا هو السبب؟",
+          a: "It looks like a rare but serious reaction to the antipsychotic, which is why it has been stopped and he is being monitored closely. The team will decide about the medicine after he is stable.",
+          aAr: "شكله تفاعل نادر لكن خطير على مضاد الذهان، وعشان كده اتوقف وهو بيتابع عن قرب. الفريق هيقرر في الدوا لما يستقر."
+        },
+        {
+          q: "Will he have to stop it forever?",
+          qAr: "هيوقفه للأبد؟",
+          a: "Not necessarily. Once he is well the team reviews which medicine is safe for him, and that is a decision made with him and his family, not during the emergency.",
+          aAr: "مش بالضرورة. لما يبقى كويس الفريق بيراجع أنهي دوا آمن له، وده قرار بيتاخد معاه ومع أهله، مش وقت الطوارئ."
+        },
+        {
+          q: "Why is everyone checking him so often?",
+          qAr: "ليه الكل بيفحصه كتير كده؟",
+          a: "Because this can get worse quickly, and the temperature, the pulse and the urine are the early signs. Each check is written with its time so the team sees the trend.",
+          aAr: "لأن ده ممكن يوحّش بسرعة، والحرارة والنبض والبول هي العلامات المبكرة. كل فحص بيتكتب بوقته عشان الفريق يشوف الاتجاه."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-022",
@@ -4966,7 +5104,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "بطاقة دواء ولا تغيير منفرد"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 41-year-old woman with bipolar disorder has been on lithium for three years. She has been vomiting for two days with a stomach bug and has stopped eating and drinking. She is now shaky, has a coarse tremor and says she feels confused.",
+      patientAr: "ست 41 سنة عندها اضطراب ثنائي القطب وعلى الليثيوم من 3 سنين. بترجع من يومين مع نزلة معدة وبطّلت تاكل وتشرب. دلوقتي بترتجف، وعندها رجفة خشنة، وبتقول حاسة بتشوش.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.6 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "104/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Tremor",
+          labelAr: "الرجفة",
+          value: "coarse, both hands"
+        },
+        {
+          label: "Confusion",
+          labelAr: "التشوش",
+          value: "present"
+        },
+        {
+          label: "Vomiting",
+          labelAr: "الترجيع",
+          value: "2 days, not eating or drinking"
+        },
+        {
+          label: "Urine output",
+          labelAr: "كمية البول",
+          value: "very small"
+        }
+      ],
+      reasoningEn: "Lithium is removed by the kidneys, and vomiting, not eating or drinking and passing very little urine all raise the level in the blood, which is why a stomach bug is dangerous for someone on it. The coarse tremor and the confusion are the signs of that rise, and the care is to report it at once, to get the level the protocol orders, to record the fluid intake and the urine output, and to hold the next dose only as the protocol says rather than deciding it alone. The other medicines that raise the level, the painkillers and the diuretics, are checked and recorded, and the level and the observations are repeated at the protocol's interval. Everything is recorded with times because the level can keep rising after the vomiting stops.",
+      reasoningAr: "الليثيوم بيتشال عن طريق الكلى، والترجيع وعدم الأكل والشرب وقلة البول كلهم بيرفعوا المستوى في الدم، وعشان كده نزلة معدة خطيرة للي بياخده. الرجفة الخشنة والتشوش علامات الارتفاع ده، والرعاية هي التبليغ فورًا، وعمل المستوى اللي البروتوكول بيطلبه، وتسجيل المدخول والبول، ووقف الجرعة الجاية بس زي ما البروتوكول بيقول مش بقرار لوحده. الأدوية التانية اللي بترفع المستوى، المسكنات والمدرات، بتتراجع وبتتسجل، والمستوى والعلامات بيتعادوا في فاصل البروتوكول. كل حاجة بتتسجل بالأوقات لأن المستوى ممكن يفضل يطلع بعد ما الترجيع يقف.",
+      steps: [
+        {
+          en: "Report the tremor, the confusion and the vomiting to the doctor at once, and record who was told and when.",
+          ar: "بلّغ الطبيب بالرجفة والتشوش والترجيع فورًا، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Get the lithium level and the renal bloods the protocol orders and record the times they were sent.",
+          ar: "اعمل مستوى الليثيوم وتحاليل الكلى اللي البروتوكول بيطلبها وسجّل أوقات إرسالها."
+        },
+        {
+          en: "Record the fluid intake and the urine output, and report a urine output below the protocol's limit at once.",
+          ar: "سجّل المدخول والبول، وبلّغ فورًا عن بول تحت حد البروتوكول."
+        },
+        {
+          en: "Hold or give the next dose only as the protocol says, and record what was done and why.",
+          ar: "وقف أو ادي الجرعة الجاية بس زي ما البروتوكول بيقول، وسجّل اللي اتعمل وليه."
+        },
+        {
+          en: "Check and record the other medicines that raise the level, including the painkillers and the diuretics, and report them.",
+          ar: "راجع وسجّل الأدوية التانية اللي بترفع المستوى، بما فيها المسكنات والمدرات، وبلّغ عنها."
+        },
+        {
+          en: "Record the observations, the tremor and the confusion at the interval the protocol sets, and report any worsening at once.",
+          ar: "سجّل العلامات والرجفة والتشوش في الفاصل اللي البروتوكول بيحدده، وبلّغ فورًا عن أي تدهور."
+        },
+        {
+          en: "Cover the fluids and the food she will take, and record it, because rehydration is part of the treatment.",
+          ar: "غطِّ السوائل والأكل اللي هتاخدهم، وسجّله، لأن التعويض جزء من العلاج."
+        },
+        {
+          en: "Record what was explained to her about the illness and the medicine, and record the plan and the handover.",
+          ar: "سجّل اللي اتشرح لها عن المرض والدوا، وسجّل الخطة والتسليم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving the next dose as usual because it is prescribed.",
+          ar: "تدي الجرعة الجاية كالعادة لأنها مكتوبة."
+        },
+        {
+          en: "Giving a painkiller without checking whether it raises the level.",
+          ar: "تدي مسكن بدون مراجعة إذا كان بيرفع المستوى."
+        },
+        {
+          en: "Not recording the urine output.",
+          ar: "ما تسجّلش البول."
+        },
+        {
+          en: "Treating the tremor as anxiety.",
+          ar: "تعالج الرجفة كقلق."
+        },
+        {
+          en: "Waiting for the next routine bloods.",
+          ar: "تستنى التحاليل الروتينية الجاية."
+        }
+      ],
+      escalate: [
+        {
+          en: "A lithium level above the protocol's range, a rising creatinine or a urine output below the protocol's limit needs immediate senior review.",
+          ar: "مستوى ليثيوم فوق مدى البروتوكول، أو كرياتينين بيطلع، أو بول تحت حد البروتوكول، محتاج مراجعة senior فورية."
+        },
+        {
+          en: "A coarse tremor with confusion, a seizure, or a falling consciousness needs the emergency response at once.",
+          ar: "رجفة خشنة مع تشوش، أو تشنج، أو وعي بينزل، محتاج استجابة الطوارئ فورًا."
+        },
+        {
+          en: "Vomiting that stops her taking fluids, or a fever, needs the doctor the same shift.",
+          ar: "ترجيع بيمنعها تشرب، أو حرارة، محتاج الطبيب نفس الوردية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is a stomach bug a problem with lithium?",
+          qAr: "نزلة المعدة مشكلة مع الليثيوم ليه؟",
+          a: "Because the lithium is removed by the kidneys, and vomiting and not drinking reduce what the kidneys can remove, so the level rises. That is why the level is checked and the fluids are pushed.",
+          aAr: "لأن الليثيوم بيتشال عن طريق الكلى، والترجيع وعدم الشرب بيقللوا اللي الكلى تقدر تشيله، فالمستوى بيطلع. عشان كده المستوى بيتفحص والسوائل بتزود."
+        },
+        {
+          q: "Can I just skip the medicine until I feel better?",
+          qAr: "ينفع أوقف الدوا لحد ما أحس أحسن؟",
+          a: "That is a decision for the doctor, not one to make at home, because stopping it suddenly carries its own risk. What is done here is decided on the level and the bloods.",
+          aAr: "ده قرار الطبيب مش قرار في البيت، لأن وقفه فجأة له خطره. اللي بيتعمل هنا بيتقرر على المستوى والتحاليل."
+        },
+        {
+          q: "What should I watch for?",
+          qAr: "أراقب ايه؟",
+          a: "A worse tremor, confusion, vomiting that will not stop, or passing much less urine. Those mean come back or call, and they are written on your sheet.",
+          aAr: "رجفة أسوأ، أو تشوش، أو ترجيع مش بيقف، أو بول أقل بكتير. دول معناهم ارجعي أو اتصلي، وهما مكتوبين في ورقتك."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-023",
@@ -5066,7 +5342,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "أعطِ خطة تخفيض مكتوبة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 68-year-old woman is on a benzodiazepine for anxiety that was started three months ago. She is now unsteady on her feet, has fallen twice at home and is more forgetful. She asks for a higher dose because it is not working as well.",
+      patientAr: "ست 68 سنة على بنزوديازيبين للقلق بدأ من 3 شهور. دلوقتي مش ثابتة على رجليها، ووقعت مرتين في البيت، ونسيانها زاد. بتطلب جرعة أعلى لأن مفعوله بقى أقل.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.5 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "76/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "16/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Falls",
+          labelAr: "الوقوع",
+          value: "2 in 3 months"
+        },
+        {
+          label: "Sedation",
+          labelAr: "التهدئة",
+          value: "drowsy in the morning"
+        },
+        {
+          label: "Cognition",
+          labelAr: "الإدراك",
+          value: "more forgetful than before"
+        },
+        {
+          label: "Dose request",
+          labelAr: "طلب الجرعة",
+          value: "asks for an increase"
+        }
+      ],
+      reasoningEn: "A benzodiazepine started three months ago, unsteadiness, two falls and increasing forgetfulness in an older woman is the pattern of accumulation and of a raised falls risk, and the request for a higher dose because it is not working as well is the tolerance that comes with regular use. The care is to report the falls and the sedation, to assess the falls risk, and to explain that a higher dose would increase the falls and the confusion rather than help. The medicine is not stopped suddenly, because that carries its own risk, and any reduction is done on the plan the doctor sets. The non-drug measures are what is offered in the meantime, and the review is booked rather than left as advice.",
+      reasoningAr: "بنزوديازيبين بدأ من 3 شهور، وعدم ثبات، ووقعتين، ونسيان بيزيد في ست كبيرة، هو نمط تراكم وداء خطر وقوع أعلى، وطلب جرعة أعلى لأن مفعوله قل هو التحمل اللي بييجي مع الاستخدام المنتظم. الرعاية هي تبليغ الوقوع والتهدئة، وتقييم خطر الوقوع، وشرح إن الجرعة الأعلى هتزود الوقوع والتشوش مش هتساعد. الدوا مش بيتوقف فجأة، لأن ده له خطره، وأي تخفيض بيتعمل على الخطة اللي الطبيب بيحددها. التدابير غير الدوائية هي اللي بتتعرض في الوقت ده، والمراجعة بتتحجز مش بتتساب كنصيحة.",
+      steps: [
+        {
+          en: "Assess and record the falls: how many, where, what she was doing and whether she lost consciousness.",
+          ar: "قيّم وسجّل الوقوع: كام مرة، وفين، وكانت بتعمل ايه، وهل فقدت الوعي."
+        },
+        {
+          en: "Assess and record the falls risk: the mobility, the vision, the footwear, the home hazards and the other medicines.",
+          ar: "قيّم وسجّل خطر الوقوع: الحركة، والنظر، والجزمة، ومخاطر البيت، والأدوية التانية."
+        },
+        {
+          en: "Report the falls, the sedation and the forgetfulness to the doctor at once, and record who was told and when.",
+          ar: "بلّغ الطبيب بالوقوع والتهدئة والنسيان فورًا، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Explain plainly that a higher dose would increase the falls and the confusion rather than help, and record what was said.",
+          ar: "اشرح بوضوح إن الجرعة الأعلى هتزود الوقوع والتشوش مش هتساعد، وسجّل اللي اتقال."
+        },
+        {
+          en: "Do not stop the medicine suddenly and do not increase it yourself, and record what was done instead.",
+          ar: "ما توقفش الدوا فجأة وما تزودوش من نفسك، وسجّل اللي اتعمل بدله."
+        },
+        {
+          en: "Offer the non-drug measures for the anxiety and the sleep, and record what was taught.",
+          ar: "اعرض التدابير غير الدوائية للقلق والنوم، وسجّل اللي اتعلم."
+        },
+        {
+          en: "Record the review with the doctor about reducing the medicine on the plan, and record the date.",
+          ar: "سجّل المراجعة مع الطبيب لتخفيض الدوا على الخطة، وسجّل التاريخ."
+        },
+        {
+          en: "Give and record the safety advice for the home, and check she can repeat it.",
+          ar: "ادي وسجّل نصيحة الأمان للبيت، واتأكد إنها تقدر تكررها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Increasing the dose because she asked.",
+          ar: "تزود الجرعة لأنها طلبت."
+        },
+        {
+          en: "Stopping the medicine suddenly.",
+          ar: "توقف الدوا فجأة."
+        },
+        {
+          en: "Telling her the medicine is not addictive.",
+          ar: "تقولها الدوا مش بيسبب إدمان."
+        },
+        {
+          en: "Not assessing the falls.",
+          ar: "ما تقيّمش الوقوع."
+        },
+        {
+          en: "Treating the forgetfulness as dementia without review.",
+          ar: "تتعامل مع النسيان كخرف بدون مراجعة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A fall with a head injury, a loss of consciousness or a new weakness needs immediate medical review.",
+          ar: "وقعة مع إصابة راس، أو فقدان وعي، أو ضعف جديد، محتاجة مراجعة طبية فورية."
+        },
+        {
+          en: "A respiratory rate below the protocol's limit, or a level of drowsiness that is new, needs urgent review.",
+          ar: "معدل تنفس تحت حد البروتوكول، أو درجة نعاس جديدة، محتاج مراجعة عاجلة."
+        },
+        {
+          en: "A request to stop the medicine abruptly, or running out and taking more than prescribed, needs the doctor the same visit.",
+          ar: "طلب وقف الدوا فجأة، أو خلوصه وخد أكتر من المكتوب، محتاج الطبيب نفس الزيارة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why can't I just have a higher dose?",
+          qAr: "ليه مش ينفع آخد جرعة أعلى؟",
+          a: "Because the dose you are on is already making you unsteady and forgetful, and a higher one would make the falls more likely, not the anxiety better. The answer to tolerance is a review of the medicine, not more of it.",
+          aAr: "لأن الجرعة اللي إنتي عليها خلاص بتخليكي مش ثابتة ونسيانك بيزيد، والأعلى هتزود احتمال الوقوع مش هتحسن القلق. حل التحمل هو مراجعة الدوا مش زيادة منه."
+        },
+        {
+          q: "Can I stop it myself?",
+          qAr: "ينفع أوقفه بنفسي؟",
+          a: "No. Stopping it suddenly can cause withdrawal, including seizures. It is reduced slowly on a plan the doctor sets, and that is booked.",
+          aAr: "لأ. وقفه فجأة ممكن يعمل أعراض انسحاب، منها تشنجات. بيتقلل ببطء على خطة الطبيب، والميعاد اتحجز."
+        },
+        {
+          q: "What can I do about the anxiety without medicine?",
+          qAr: "أعمل ايه في القلق بدون دوا؟",
+          a: "The breathing and the sleep routine we went through, and the review for the talking treatment. Those do not cause falls and they work over time.",
+          aAr: "التنفس وروتين النوم اللي مرينا عليهم، والمراجعة للعلاج بالكلام. دول مش بيسببوا وقوع وبيشتغلوا مع الوقت."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-024",
@@ -5166,7 +5580,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "استمر بعلاج الصيانة بعده"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 30-year-old woman with severe depression is having electroconvulsive therapy tomorrow morning. She is nil by mouth from midnight and is frightened. Her blood pressure today is 148/92 and she has not eaten since yesterday evening.",
+      patientAr: "ست 30 سنة عندها اكتئاب شديد وعندها علاج كهربائي بكرة الصبح. صايمة من نص الليل وخايفة. ضغطها النهاردة 148/92 وما أكلتش من امبارح بالليل.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "ضغط الدم",
+          value: "148/92 mmHg"
+        },
+        {
+          label: "Fasting",
+          labelAr: "الصيام",
+          value: "from midnight"
+        },
+        {
+          label: "Anxiety",
+          labelAr: "القلق",
+          value: "frightened of the treatment"
+        },
+        {
+          label: "Last meal",
+          labelAr: "آخر وجبة",
+          value: "yesterday evening"
+        }
+      ],
+      reasoningEn: "The nursing care around electroconvulsive therapy is the preparation and the recovery, and both are recorded: the fasting, the consent, the observations, the medicines the protocol says to hold and the teeth and the jewellery, then the recovery position, the airway, the observations at the protocol's interval and the confusion afterwards. Her fear is treated as part of the care rather than as an obstacle, because an explanation of what will happen in order is what reduces it, and she is told she will not feel the current. The raised blood pressure is reported before the treatment rather than after, and the memory problems after it are expected and recorded and explained to her and her family.",
+      reasoningAr: "الرعاية التمريضية حول العلاج الكهربائي هي التحضير والاسترجاع، والاتنين بيتسجلوا: الصيام، والموافقة، والعلامات، والأدوية اللي البروتوكول بيقول تتوقف، والأسنان والحلي، وبعدها وضعية الاسترجاع ومجرى الهوا والعلامات في فاصل البروتوكول والتشوش بعدها. خوفها بيتعامل كجزء من الرعاية مش عائق، لأن شرح اللي هيحصل بالترتيب هو اللي بيقلله، وبيتقالها إنها مش هتحس بالتيار. الضغط العالي بيتبلغ قبل العلاج مش بعده، ومشاكل الذاكرة بعده متوقعة وبتتسجل وبتتشرح لها ولأهلها.",
+      steps: [
+        {
+          en: "Check and record the consent, the fasting times, the allergies and the last meal, and report anything outside the protocol.",
+          ar: "راجع وسجّل الموافقة وأوقات الصيام والحساسية وآخر وجبة، وبلّغ عن أي حاجة برة البروتوكول."
+        },
+        {
+          en: "Check and record the observations, and report the raised blood pressure to the doctor before the treatment.",
+          ar: "افحص وسجّل العلامات، وبلّغ الطبيب بالضغط العالي قبل العلاج."
+        },
+        {
+          en: "Record the medicines held as the protocol says, and record what was held and why.",
+          ar: "سجّل الأدوية اللي اتوقفت زي ما البروتوكول بيقول، وسجّل اللي اتوقف وليه."
+        },
+        {
+          en: "Check and record the teeth, the dentures, the jewellery and the loose items, and record that they were removed.",
+          ar: "راجع وسجّل الأسنان والطقم والحلي والحاجات السايبة، وسجّل إنها اتشالت."
+        },
+        {
+          en: "Explain the treatment to her in the order it will happen and tell her she will not feel the current, and record what was explained.",
+          ar: "اشرح لها العلاج بالترتيب اللي هيحصل بيه وقولها إنها مش هتحس بالتيار، وسجّل اللي اتشرح."
+        },
+        {
+          en: "After the treatment, put her in the recovery position, check the airway and record the observations at the protocol's interval.",
+          ar: "بعد العلاج، حطها في وضعية الاسترجاع، وافحص مجرى الهوا وسجّل العلامات في فاصل البروتوكول."
+        },
+        {
+          en: "Record the confusion and the memory problems afterwards, reassure her and explain them, and record what was said.",
+          ar: "سجّل التشوش ومشاكل الذاكرة بعدها، وطمّنها واشرحها، وسجّل اللي اتقال."
+        },
+        {
+          en: "Record the plan, the next session and the handover, including what she was told and what she asked.",
+          ar: "سجّل الخطة والجلسة الجاية والتسليم، بما فيه اللي اتقالها واللي سألت عنه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Saying the treatment is painless without explaining what happens.",
+          ar: "تقول العلاج مش بيوجع بدون شرح هيحصل ايه."
+        },
+        {
+          en: "Letting her have a drink in the morning to take her tablets.",
+          ar: "تسيبلها تشرب الصبح عشان تاخد حبوبها."
+        },
+        {
+          en: "Not reporting the raised blood pressure before the treatment.",
+          ar: "ما تبلّغش بالضغط العالي قبل العلاج."
+        },
+        {
+          en: "Leaving her alone and confused after the treatment.",
+          ar: "تسيبلها لوحدها ومشوشة بعد العلاج."
+        },
+        {
+          en: "Not recording the jewellery and the dentures.",
+          ar: "ما تسجّلش الحلي والطقم."
+        }
+      ],
+      escalate: [
+        {
+          en: "A blood pressure or a pulse outside the protocol's range before the treatment needs the doctor told before it goes ahead.",
+          ar: "ضغط أو نبض برة مدى البروتوكول قبل العلاج لازم الطبيب يتقاله قبل ما يتم."
+        },
+        {
+          en: "A slow recovery, a breathing problem or a prolonged confusion after the treatment needs immediate review.",
+          ar: "استرجاع بطيء، أو مشكلة تنفس، أو تشوش طويل بعد العلاج، محتاج مراجعة فورية."
+        },
+        {
+          en: "A headache, vomiting or a new weakness after the treatment needs urgent medical review.",
+          ar: "صداع، أو ترجيع، أو ضعف جديد بعد العلاج، محتاج مراجعة طبية عاجلة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Will it hurt?",
+          qAr: "هيوجع؟",
+          a: "You will be asleep for it and you will not feel the current. What you may have afterwards is a headache or some confusion and memory trouble for a while, and that is expected and checked.",
+          aAr: "هتكوني نايمة ومش هتحسي بالتيار. اللي ممكن يكون بعدها صداع أو شوية تشوش ومشكلة في الذاكرة لفترة، وده متوقع وبيتفحص."
+        },
+        {
+          q: "Why can't I have water?",
+          qAr: "ليه مش ينفع أشرب مية؟",
+          a: "Because you will be asleep and your stomach needs to be empty, which is what makes it safe. The exact time is on your chart, and the staff will tell you when you can drink again.",
+          aAr: "لأنك هتكوني نايمة ومعدتك لازم تكون فاضية، وده اللي بيخليه آمن. الوقت بالظبط في الشارت، والطاقم هيقولك امتى تقدري تشربي تاني."
+        },
+        {
+          q: "Will I forget things?",
+          qAr: "هنسى حاجات؟",
+          a: "Some people have memory trouble for a short while after a course of treatment, and it is recorded and checked each time. Tell us if you notice it, and it is discussed with the doctor.",
+          aAr: "بعض الناس بيكون عندهم مشكلة في الذاكرة لفترة قصيرة بعد كورس العلاج، وبتتسجل وبتتفحص كل مرة. قوليلنا لو لاحظتيها، وبتتناقش مع الطبيب."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-025",
