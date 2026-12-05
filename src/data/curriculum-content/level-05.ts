@@ -3266,7 +3266,115 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "استمر في الزيارة والاستجابة للجرس"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "Mr Ibrahim Zaki, 68, admitted with a cough, fever and a suspected pulmonary tuberculosis. He is in a single room with the door closed and an airborne precautions sign.",
+      patientAr: "السيد إبراهيم زكي، 68 سنة، أُدخل بكحة وحرارة واشتباه سل رئوي. في غرفة منفردة والباب مغلق ولافتة احتياطات الهواء.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "38.2 °C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "100 /min"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "ضغط الدم",
+          value: "126/78 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24 /min"
+        },
+        {
+          label: "Oxygen saturation",
+          labelAr: "تشبع الأكسجين",
+          value: "93% on room air"
+        },
+        {
+          label: "Sputum",
+          labelAr: "البلغم",
+          value: "sent for acid-fast bacilli"
+        }
+      ],
+      reasoningEn: "Tuberculosis travels on tiny airborne particles that stay suspended and travel on air currents, so this is not a gloves-and-apron job. It needs a fit-checked respirator, a closed door and a room whose air is changed and extracted, and it needs you to keep your time inside short and purposeful. The other half of the care is that he is a man in a closed room who cannot hear the corridor: he needs the call bell, an explanation and a plan for how he talks to people, or the precautions become isolation.",
+      reasoningAr: "السل ينتقل بجزيئات هوائية دقيقة تبقى معلقة وتسير مع التيارات الهوائية، فالأمر ليس قفازات ومريولاً. يحتاج كمامة موثوقة الإحكام وباباً مغلقاً وغرفة يُبدل هواؤها ويُسحب منها، ويحتاج أن تُبقي وقتك داخلها قصيراً وهادفاً. والنصف الآخر من الرعاية أنه رجل في غرفة مغلقة لا يسمع الممر: يحتاج جرس النداء وشرحاً وخطة للتواصل مع الناس، وإلا صارت الاحتياطات عزلة.",
+      steps: [
+        {
+          en: "Check the precautions sign and the room first: the door is closed and the air extract is running before you plan to go in.",
+          ar: "تحقق من لافتة الاحتياطات والغرفة أولاً: الباب مغلق وسحب الهواء يعمل قبل أن تخطط للدخول."
+        },
+        {
+          en: "Clean your hands, then put on a fit-checked FFP3 or N95 respirator, checking the seal each time you put it on.",
+          ar: "نظف يديك ثم البس كمامة FFP3 أو N95 موثوقة الإحكام، وتحقق من الإحكام في كل مرة تلبسها."
+        },
+        {
+          en: "Gather everything before you enter and do only what is needed, because the shorter the time inside the better.",
+          ar: "اجمع كل شيء قبل الدخول ولا تفعل إلا ما يلزم، فكلما قصر الوقت داخلها كان أفضل."
+        },
+        {
+          en: "Keep the door closed behind you for the whole visit, and ask him to cover his cough and to wear a mask if he has to leave the room.",
+          ar: "أبقِ الباب مغلقاً خلفك طول الزيارة، واطلب منه تغطية كحته ولبس كمامة إن اضطر للخروج."
+        },
+        {
+          en: "Leave the room, close the door, then remove the respirator outside by the straps without touching the front, and clean your hands.",
+          ar: "اخرج من الغرفة وأغلق الباب ثم اخلع الكمامة خارجاً من الأشرطة دون لمس وجهها الأمامي ونظف يديك."
+        },
+        {
+          en: "Make sure he has the call bell, knows how to use it, and knows who will answer and when, and record the care and the precautions used.",
+          ar: "تأكد أن جرس النداء معه ويعرف كيف يستخدمه ومن سيجيب ومتى، وسجّل الرعاية والاحتياطات المستخدمة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Wearing a surgical mask for a patient on airborne precautions, which does not seal and does not filter the particles that carry tuberculosis.",
+          ar: "لبس كمامة جراحية لمريض على احتياطات الهواء، وهي لا تُحكم ولا ترشح الجزيئات التي تحمل السل."
+        },
+        {
+          en: "Leaving the door open while you are inside, so the extracted air is defeated and the corridor shares his air.",
+          ar: "ترك الباب مفتوحاً وأنت داخلها، فيُهزم سحب الهواء ويشارك الممر هواءه."
+        },
+        {
+          en: "Reusing a disposable respirator from the previous shift, or skipping the seal check because you are in a hurry.",
+          ar: "إعادة استخدام كمامة للاستعمال الواحد من وردية سابقة، أو إهمال فحص الإحكام لأنك مستعجل."
+        }
+      ],
+      escalate: [
+        {
+          en: "He leaves the room without a mask, or the extract fails or the door cannot be kept closed: report it immediately, because other patients are now exposed.",
+          ar: "خروجه من الغرفة بلا كمامة أو تعطل السحب أو تعذر إبقاء الباب مغلقاً: أبلغ فوراً، لأن مرضى آخرين قد تعرضوا."
+        },
+        {
+          en: "His breathing worsens, his saturation falls, or he becomes confused: he needs a medical review, and any aerosol-generating procedure needs the team to plan the precautions first.",
+          ar: "تفاقم تنفسه أو هبوط تشبعه أو تخليطه: يحتاج مراجعة طبية، وأي إجراء يولد رذاذاً يحتاج أن يخطط الفريق للاحتياطات أولاً."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is a surgical mask not enough for suspected tuberculosis?",
+          qAr: "لماذا لا تكفي الكمامة الجراحية في اشتباه السل؟",
+          a: "Tuberculosis travels on fine airborne particles; only a fit-checked respirator filters them and seals to the face.",
+          aAr: "السل ينتقل بجزيئات هوائية دقيقة؛ ولا يرشحها ويُحكم على الوجه إلا كمامة موثوقة الإحكام."
+        },
+        {
+          q: "What do you check before you enter the room?",
+          qAr: "ما الذي تتحقق منه قبل دخول الغرفة؟",
+          a: "That the door is closed and the extract is running, that you have a fit-checked respirator, and that you have everything you need.",
+          aAr: "أن الباب مغلق والسحب يعمل، وأن لديك كمامة موثوقة الإحكام، وأن كل ما تحتاجه معك."
+        },
+        {
+          q: "What does he need so the precautions do not become isolation?",
+          qAr: "ما الذي يحتاجه حتى لا تصبح الاحتياطات عزلة؟",
+          a: "The call bell within reach, a clear explanation, a plan for how he speaks to people, and someone who answers.",
+          aAr: "جرس النداء في متناوله وشرح واضح وخطة لتواصله مع الناس ومن يجيبه."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-017",
@@ -3366,7 +3474,120 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "لا تعدل السوائل بنفسك بل أصعِد"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "Mrs Hoda Sami, 72, day 1 after an abdominal operation. She has intravenous fluids running, a urinary catheter, and has vomited twice.",
+      patientAr: "السيدة هدى سامي، 72 سنة، اليوم الأول بعد عملية بطنية. لديها سوائل وريدية وقسطرة بولية وتقيأت مرتين.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.5 °C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "108 /min"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "ضغط الدم",
+          value: "104/62 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20 /min"
+        },
+        {
+          label: "Oxygen saturation",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on room air"
+        },
+        {
+          label: "Urine output",
+          labelAr: "إدرار البول",
+          value: "15 mL in the last hour, 15 the hour before"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "60 kg"
+        }
+      ],
+      reasoningEn: "A fluid balance chart is only useful if the numbers are real. Her urine output of 15 mL an hour is 0.25 mL/kg/h, below the 0.5 mL/kg/h that says the kidneys are being perfused, and her heart rate of 108 with a systolic of 104 says she is compensating for volume loss. Vomiting is output that is easy to forget, and the fluid still in the giving set is not intake. The chart is what tells the doctor whether to give more fluid, and a chart with estimates in it is worse than no chart.",
+      reasoningAr: "ميزان السوائل مفيد فقط إن كانت أرقامه حقيقية. إدرار بولها 15 مل في الساعة أي 0.25 مل/كغ/ساعة، وهو أقل من 0.5 التي تعني أن الكلى تُروى، ونبضها 108 مع انقباضي 104 يعني أنها تعوض فقد السوائل. والقيء إخراج يسهل نسيانه، والسائل المتبقي في مجموعة الإعطاء ليس دخلاً. والميزان هو ما يخبر الطبيب هل يزيد السوائل، وميزان فيه تقديرات أسوأ من لا ميزان.",
+      steps: [
+        {
+          en: "Record intake as it actually goes in: oral fluids, the volume of each intravenous bag that has infused, and the flush volume with each medicine.",
+          ar: "سجّل الدخل كما يدخل فعلاً: السوائل بالفم وحجم كل كيس وريدي أُعطي وحجم الغسل مع كل دواء."
+        },
+        {
+          en: "Record every output separately: urine, vomit, drain losses and liquid stool, with the time of each.",
+          ar: "سجّل كل إخراج منفصلاً: البول والقيء وإفرازات التصريف والتبرز السائل، مع وقت كل منها."
+        },
+        {
+          en: "Measure urine hourly while she has a catheter, and empty the bag into a measuring jug rather than estimating from the bag markings.",
+          ar: "قِس البول كل ساعة ما دامت القسطرة موجودة، وأفرغ الكيس في إناء قياس لا تقدّر من علامات الكيس."
+        },
+        {
+          en: "Work out her hourly urine in mL per kg: for 60 kg, 30 mL an hour is the line at 0.5 mL/kg/h.",
+          ar: "احسب بولها في الساعة بالمل لكل كغ: لوزن 60 كغ، 30 مل في الساعة هو الحد عند 0.5 مل/كغ/ساعة."
+        },
+        {
+          en: "Add up the 24-hour balance at the same time every day, and note insensible losses such as fever and sweating rather than pretending they are measured.",
+          ar: "اجمع ميزان 24 ساعة في الوقت نفسه كل يوم، ونوّه إلى الفقد غير المحسوس كالحرارة والتعرق بدل التظاهر بقياسه."
+        },
+        {
+          en: "Report a negative balance, a falling urine output or a rising heart rate at the time you see it, not at the end of the shift.",
+          ar: "أبلغ عن ميزان سالب أو هبوط الإدرار أو ارتفاع النبض وقت رؤيته لا في نهاية الوردية."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Writing the whole bag as intake when it was hung, instead of the volume that has actually infused.",
+          ar: "كتابة الكيس كاملاً كدخل عند تعليقه بدل الحجم الذي أُعطي فعلاً."
+        },
+        {
+          en: "Forgetting the flush volumes and the fluid each intravenous medicine is diluted in, which add up over a shift.",
+          ar: "نسيان أحجام الغسل والسائل الذي يُخفف فيه كل دواء وريدي، وهي تتجمع خلال الوردية."
+        },
+        {
+          en: "Estimating urine from the bag markings, so a falling output is missed until the patient is already hypotensive.",
+          ar: "تقدير البول من علامات الكيس، فيهبط الإدرار دون أن يُلاحظ حتى يصبح المريض هابط الضغط."
+        }
+      ],
+      escalate: [
+        {
+          en: "Urine below 0.5 mL/kg/h for two hours in a row, a systolic below 90 mmHg, or a heart rate over 100 with dizziness: report it now as possible hypovolaemia.",
+          ar: "بول أقل من 0.5 مل/كغ/ساعة لساعتين متتاليتين أو انقباضي تحت 90 أو نبض فوق 100 مع دوخة: أبلغ الآن كنقص حجم محتمل."
+        },
+        {
+          en: "Vomiting that continues, a distended abdomen, or no urine at all: possible obstruction or a catheter problem, and it needs urgent review.",
+          ar: "قيء مستمر أو بطن منتفخ أو انعدام البول: انسداد محتمل أو مشكلة في القسطرة ويحتاج مراجعة عاجلة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What urine output per hour tells you the kidneys are being perfused?",
+          qAr: "أي إدرار بول في الساعة يعني أن الكلى تُروى؟",
+          a: "At least 0.5 mL per kg per hour; for a 60 kg patient that is 30 mL an hour.",
+          aAr: "0.5 مل لكل كغ في الساعة على الأقل؛ ولمريضة 60 كغ يعني 30 مل في الساعة."
+        },
+        {
+          q: "Name three things that are easy to leave off an intake chart.",
+          qAr: "اذكر ثلاثة أشياء يسهل إغفالها في سجل الدخل.",
+          a: "The flush volume with medicines, the fluid a drug is diluted in, and the part of the bag that has not infused yet.",
+          aAr: "حجم الغسل مع الأدوية والسائل الذي يُخفف فيه الدواء والجزء الذي لم يُعطَ بعد من الكيس."
+        },
+        {
+          q: "When do you report a falling urine output?",
+          qAr: "متى تبلغ عن هبوط الإدرار؟",
+          a: "At the time you see it, not at the end of the shift, because the treatment decision depends on it.",
+          aAr: "وقت رؤيته لا في نهاية الوردية، لأن قرار العلاج يعتمد عليه."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-018",
@@ -3466,7 +3687,120 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "لا تقيد السوائل دون أمر"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "Mr Nabil Farid, 75, has urgency and wakes three times a night to pass urine. He has had three episodes of incontinence in the last day and is wearing a pad.",
+      patientAr: "السيد نبيل فريد، 75 سنة، لديه إلحاح بولي ويستيقظ ثلاث مرات ليلاً للتبول. تعرض لثلاث نوبات سلس في اليوم الأخير ويلبس حفاضة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.9 °C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "80 /min"
+        },
+        {
+          label: "Blood pressure",
+          labelAr: "ضغط الدم",
+          value: "134/80 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "16 /min"
+        },
+        {
+          label: "Oxygen saturation",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on room air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "74 kg"
+        },
+        {
+          label: "Incontinence episodes",
+          labelAr: "نوبات السلس",
+          value: "3 in 24 hours"
+        }
+      ],
+      reasoningEn: "Incontinence in an older man is usually a symptom with a cause you can act on, not a permanent state. Urgency and night waking point to bladder overactivity, but the first things to rule out are the reversible ones: a urinary infection, constipation pressing on the bladder, a diuretic taken in the evening, and how far he has to walk to the toilet. Putting a pad on and moving on leaves all of those untreated, and the pad hides the problem instead of solving it.",
+      reasoningAr: "السلس عند رجل مسن عادة عرض له سبب يمكن معالجته لا حالة دائمة. الإلحاح والاستيقاظ ليلاً يشيران إلى فرط نشاط المثانة، لكن أول ما يُستبعد هو الأسباب القابلة للعلاج: عدوى بولية أو إمساك يضغط المثانة أو مدر أُخذ مساءً أو بُعد المسافة إلى الحمام. ووضع الحفاضة والمضي يترك كل ذلك بلا علاج، والحفاضة تخفي المشكلة بدل حلها.",
+      steps: [
+        {
+          en: "Keep a bladder diary for three days: what he drinks, when, how often he passes urine, how urgent it is and when the leaks happen.",
+          ar: "احفظ مذكرة مثانة لثلاثة أيام: ماذا يشرب ومتى وكم مرة يتبول ودرجة الإلحاح ومتى يحدث السلس."
+        },
+        {
+          en: "Check the reversible causes: urine dipstick for infection, a bowel history for constipation, and his medicine list for diuretics or sedatives taken late.",
+          ar: "تحقق من الأسباب القابلة للعلاج: تحليل بول للعدوى وتاريخ تبرز للإمساك وقائمة أدويته للمدرات أو المهدئات التي تُؤخذ متأخراً."
+        },
+        {
+          en: "Set a prompted toileting schedule, for example every two hours while awake and once before sleep, and offer the commode rather than waiting to be asked.",
+          ar: "ضع جدول تبول مُذكَّر، مثل كل ساعتين في اليقظة ومرة قبل النوم، واعرض القصرية بدل انتظار الطلب."
+        },
+        {
+          en: "Make the route safe and short: a clear path, a light at night, the walking aid within reach and the commode close by.",
+          ar: "اجعل الطريق آمناً وقصيراً: ممر خالٍ وضوء ليلي ووسيلة المشي في متناوله والقصرية قريبة."
+        },
+        {
+          en: "Protect the skin with a barrier cream after each episode and change the pad promptly, because wet skin breaks down.",
+          ar: "احمِ الجلد بكريم حاجز بعد كل نوبة وغيّر الحفاضة سريعاً، لأن الجلد المبلل يتسلخ."
+        },
+        {
+          en: "Keep his daily fluid intake up but shift the bulk earlier in the day, and review the plan with him rather than deciding it for him.",
+          ar: "أبقِ تناوله اليومي للسوائل مرتفعاً لكن انقل معظمها إلى أول النهار، وراجع الخطة معه لا أن تقررها عنه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Restricting his fluids overall to reduce leaks, which concentrates the urine and makes urgency worse.",
+          ar: "تقليل سوائله عموماً لتقليل السلس، وهذا يركز البول ويزيد الإلحاح سوءاً."
+        },
+        {
+          en: "Catheterising him because it is easier for the ward, which introduces infection risk and reduces his chance of staying continent.",
+          ar: "قسطرته لأن ذلك أسهل للقسم، وهذا يجلب خطر العدوى ويقلل فرصته في البقاء متحكماً."
+        },
+        {
+          en: "Reaching for a pad without looking for a cause, so an infection or constipation goes untreated.",
+          ar: "اللجوء إلى الحفاضة دون البحث عن سبب، فتبقى العدوى أو الإمساك بلا علاج."
+        }
+      ],
+      escalate: [
+        {
+          en: "Fever, new confusion, pain on passing urine or blood in the urine: possible urinary infection, and it needs the doctor the same day.",
+          ar: "حرارة أو تخليط جديد أو ألم عند التبول أو دم في البول: عدوى بولية محتملة وتحتاج الطبيب في اليوم نفسه."
+        },
+        {
+          en: "No urine passed for six to eight hours with a palpable bladder or lower abdominal pain: possible retention, which needs urgent assessment rather than a pad.",
+          ar: "لا بول لست إلى ثماني ساعات مع مثانة محسوسة أو ألم أسفل البطن: احتباس محتمل ويحتاج تقييماً عاجلاً لا حفاضة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Name three reversible causes to look for before accepting incontinence as permanent.",
+          qAr: "اذكر ثلاثة أسباب قابلة للعلاج تبحث عنها قبل اعتبار السلس دائماً.",
+          a: "A urinary infection, constipation, and a diuretic or sedative taken late in the day, plus how easy the toilet is to reach.",
+          aAr: "عدوى بولية وإمساك ومدر أو مهدئ يُؤخذ متأخراً، إضافة إلى سهولة الوصول إلى الحمام."
+        },
+        {
+          q: "Why is restricting fluids the wrong move?",
+          qAr: "لماذا تقليل السوائل خطأ؟",
+          a: "It concentrates the urine, irritates the bladder and makes urgency and infection more likely.",
+          aAr: "يركز البول ويهيج المثانة ويزيد احتمال الإلحاح والعدوى."
+        },
+        {
+          q: "What does prompted toileting mean in practice?",
+          qAr: "ماذا يعني التبول المُذكَّر عملياً؟",
+          a: "Offering the toilet or commode at set times, such as every two hours and before sleep, rather than waiting for him to ask.",
+          aAr: "عرض الحمام أو القصرية في أوقات محددة، مثل كل ساعتين وقبل النوم، بدل انتظار طلبه."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-019",
