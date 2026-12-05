@@ -2643,7 +2643,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "مزيلات الاحتقان ومضادات الالتهاب ترفع الضغط"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 78-year-old man is on ramipril, amlodipine and bendroflumethiazide for blood pressure. He tells you he has been dizzy for a week, especially when he stands up, and he fell in the bathroom yesterday without losing consciousness. Sitting blood pressure 92/58, pulse 74. Standing after two minutes 78/50, pulse 88. He is on no new medicines and has had diarrhoea for three days.",
+      patientAr: "راجل 78 سنة بياخد راميبريل وأملوديبين وبندروفلوميثيازيد للضغط. بيقولك عنده دوخة من أسبوع، خصوصًا لما يقف، ووقع في الحمام امبارح من غير ما يفقد الوعي. الضغط قاعد 92/58، النبض 74. واقف بعد دقيقتين 78/50، النبض 88. مش بياخد أدوية جديدة، وعنده إسهال من تلات أيام.",
+      vitals: [
+        {
+          label: "BP sitting",
+          labelAr: "الضغط قاعد",
+          value: "92/58 mmHg"
+        },
+        {
+          label: "BP standing 2 min",
+          labelAr: "الضغط واقف دقيقتين",
+          value: "78/50 mmHg"
+        },
+        {
+          label: "Pulse sitting",
+          labelAr: "النبض قاعد",
+          value: "74/min"
+        },
+        {
+          label: "Pulse standing",
+          labelAr: "النبض واقف",
+          value: "88/min"
+        },
+        {
+          label: "Diarrhoea",
+          labelAr: "الإسهال",
+          value: "3 days"
+        }
+      ],
+      reasoningEn: "The drop from 92/58 to 78/50 on standing, with the pulse rising, is orthostatic hypotension, and three antihypertensives plus three days of diarrhoea is how it happens. It is not a benign finding in a 78-year-old: it is the mechanism behind the fall, and the next fall may be a hip or a head. The medicines are the cause, and only the prescriber can change them.",
+      reasoningAr: "النزول من 92/58 لـ 78/50 عند الوقوف مع طلوع النبض اسمه هبوط ضغط انتصابي، وتلات أدوية ضغط مع تلات أيام إسهال هو الطريق اللي بيجي منه. مش ملاحظة بسيطة في واحد 78 سنة: ده الميكانيزم ورا الوقعة، والوقعة اللي بعدها ممكن تكون كسر حوض أو راس. الأدوية هي السبب، والطبيب بس اللي يغيّرها.",
+      steps: [
+        {
+          en: "Measure the blood pressure lying or sitting and again after one and three minutes of standing, and record all of them with the pulse at each position.",
+          ar: "قيس الضغط نايم أو قاعد وتاني بعد دقيقة وتلات دقايق من الوقوف، وسجّلهم كلهم مع النبض في كل وضع."
+        },
+        {
+          en: "Ask about the falls properly: when, where, whether he lost consciousness, whether he hit his head, and whether he can remember the moment.",
+          ar: "اسأل عن الوقعات صح: امتى، وفين، وفقد الوعي ولا لأ، وخبط راسه ولا لأ، وفاكر اللحظة ولا لأ."
+        },
+        {
+          en: "Report to the prescriber now with the standing and sitting pressures, the diarrhoea and the fall, and ask whether any of the three medicines should be reduced or stopped while he is unwell.",
+          ar: "بلّغ الطبيب حالًا بضغط الوقوف والقاعد والإسهال والوقعة، واسأل اذا أي واحد من التلات أدوية يتقلل أو يتوقف وهو تعبان."
+        },
+        {
+          en: "Check for the other contributors: dehydration from the diarrhoea, a missed meal, alcohol, or a new over-the-counter medicine for a cold.",
+          ar: "راجع المساهمين التانيين: جفاف من الإسهال، وجبة فايتة، كحول، أو دواء برة الوصفة للبرد."
+        },
+        {
+          en: "Protect him from the next fall: call bell in reach, bed low, assistance to the bathroom, and no standing up quickly from lying.",
+          ar: "احميه من الوقعة الجاية: الجرس في متناوله، السرير واطي، مساعدة للحمام، ومفيش قيام سريع من النوم."
+        },
+        {
+          en: "Record the plan and teach him to stand up in stages and to say if the dizziness comes back, because the dose review and his own behaviour both matter.",
+          ar: "سجّل الخطة وعلّمه يقف على مراحل ويقول لو الدوخة رجعت، لأن مراجعة الجرعة وتصرفه هو الاتنين مهمين."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Charting one sitting blood pressure and calling him stable, when the standing pressure is what explains the fall.",
+          ar: "تسجّل ضغط واحد وهو قاعد وتقول مستقر، وضغط الوقوف هو اللي بيفسّر الوقعة."
+        },
+        {
+          en: "Giving the next antihypertensive dose because it is due, while he is dizzy and dehydrated.",
+          ar: "تدي جرعة الضغط الجاية لأن ميعادها جه، وهو دايخ وجففان."
+        },
+        {
+          en: "Stopping a medicine yourself because the pressure is low, when the prescriber may want a different one reduced.",
+          ar: "توقف دواء بنفسك لأن الضغط واطي، والطبيب ممكن يكون عايز يقلل واحد تاني."
+        },
+        {
+          en: "Missing the head injury question after a fall in an older man on blood-pressure drugs.",
+          ar: "تفوّت سؤال إصابة الراس بعد وقعة في راجل كبير على أدوية ضغط."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any fall with a head injury, a new headache, vomiting or a change in behaviour needs medical assessment the same hour, especially if he takes anything that affects clotting.",
+          ar: "أي وقعة مع إصابة راس، أو صداع جديد، أو ترجيع، أو تغيّر في التصرف محتاجة تقييم طبي في نفس الساعة، خصوصًا لو بياخد أي حاجة بتأثر على التجلط."
+        },
+        {
+          en: "A systolic pressure below 85, chest pain, or a faint with injury needs the doctor now rather than at the next round.",
+          ar: "ضغط انقباضي أقل من 85، أو وجع صدر، أو إغماء مع إصابة محتاج الطبيب حالًا مش في الجولة اللي بعدها."
+        },
+        {
+          en: "Confusion, reduced urine output and a rising creatinine with these pressures suggest the kidneys are underperfused and change the urgency.",
+          ar: "لخبطة وقلة بول وكرياتينين بيزيد مع الضغوط دي بتقول الكلى قليلة التروية وبتغيّر درجة العجلة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "How much of a drop counts as orthostatic hypotension?",
+          qAr: "قد ايه نزول يعتبر هبوط ضغط انتصابي؟",
+          a: "A fall of at least 20 mmHg systolic or 10 mmHg diastolic within three minutes of standing is the usual definition, and the pulse response helps show whether it is volume loss.",
+          aAr: "نزول 20 مللي زئبق انقباضي أو 10 انبساطي على الأقل خلال تلات دقايق من الوقوف هو التعريف المعتاد، واستجابة النبض بتساعد توضح لو فيه فقد سوائل."
+        },
+        {
+          q: "Why is the diarrhoea part of this drug problem?",
+          qAr: "ليه الإسهال جزء من مشكلة الدواء دي؟",
+          a: "It removed fluid and salt while three drugs were still lowering his pressure, so the same doses became too much for his circulation.",
+          aAr: "شال سوائل وأملاح وثلاث أدوية لسه بتنزّل ضغطه، فنفس الجرعات بقت كتير على دورته."
+        },
+        {
+          q: "Why not just stop the tablets and see?",
+          qAr: "ليه ما نوقفش الأقراص ونشوف؟",
+          a: "Because the reason they were started is still there - stopping them can swing the pressure the other way. The dose change is a decision the prescriber makes with the whole picture.",
+          aAr: "لأن السبب اللي اتعملوا عشانه لسه موجود - إيقافهم ممكن يقلب الضغط للناحية التانية. تغيير الجرعة قرار الطبيب بالصورة كلها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-014",
@@ -2743,7 +2854,123 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "القيء أو الإسهال مع المدر يحتاج مراجعة مبكرة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "An 80-year-old woman with heart failure has been on furosemide 80 mg twice a day. She has been off her food for a week, and her daughter says she has been more confused since yesterday. Her weight is 3 kg below last week, her mouth is dry, her urine output is 300 ml in 24 hours, potassium 2.9, sodium 129, creatinine 160. Blood pressure 102/60, pulse 96.",
+      patientAr: "سيدة 80 سنة عندها هبوط قلب وبتاخد فيروسيميد 80 مللي مرتين في اليوم. من أسبوع مش بتاكل، وبنتها بتقول بقت مشوشة من امبارح. وزنها أقل 3 كيلو من الأسبوع اللي فات، وفمها ناشف، وبولها 300 مللي في 24 ساعة، البوتاسيوم 2.9، الصوديوم 129، الكرياتينين 160. الضغط 102/60، النبض 96.",
+      vitals: [
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "2.9 mmol/L"
+        },
+        {
+          label: "Sodium",
+          labelAr: "الصوديوم",
+          value: "129 mmol/L"
+        },
+        {
+          label: "Creatinine",
+          labelAr: "الكرياتينين",
+          value: "160 umol/L"
+        },
+        {
+          label: "Urine 24 h",
+          labelAr: "البول في 24 ساعة",
+          value: "300 ml"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "-3 kg in a week"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "102/60 mmHg"
+        }
+      ],
+      reasoningEn: "A diuretic does its job by removing fluid, and this patient has lost three kilograms in a week while eating and drinking almost nothing, so it has gone past the point of benefit. The low potassium, the low sodium and the confusion are the signs, and the 300 ml of urine says the kidney is now being asked to work with too little fluid. The dose was right for a full patient, not for this one.",
+      reasoningAr: "المدر بيعمل شغله بإخراج سوائل، والمريضة دي نزلت تلات كيلو في أسبوع وهي تقريبًا مش بتاكل ولا بتشرب، فبقى تعدّى نقطة الفايدة. البوتاسيوم القليل والصوديوم القليل واللخبطة هي العلامات، و300 مللي بول بيقولوا إن الكلية بقت مطلوب منها تشتغل بسوائل قليلة أوي. الجرعة كانت صح لمريضة مليانة، مش للمريضة دي.",
+      steps: [
+        {
+          en: "Take a full set of observations, weigh her on the same scale, and look for dehydration: dry mouth, reduced skin turgor, low jugular venous pressure, and a postural drop if she can stand.",
+          ar: "خد ملاحظات كاملة، وزنها على نفس الميزان، ودوّر على الجفاف: فم ناشف، جلد مش مرن، ضغط وريد وداجي واطي، ونزول ضغط بالوقوف لو تقدر تقف."
+        },
+        {
+          en: "Report to the prescriber now with the potassium, the sodium, the creatinine, the weight change and the 24-hour urine volume, and ask whether the diuretic should be held.",
+          ar: "بلّغ الطبيب حالًا بالبوتاسيوم والصوديوم والكرياتينين وتغيّر الوزن وبول 24 ساعة، واسأل اذا المدر يتوقف مؤقتًا."
+        },
+        {
+          en: "Hold the next dose until you have an answer, and say clearly what you held and when.",
+          ar: "وقّف الجرعة الجاية لحد ما يوصلك رد، وقول بوضوح وقفت ايه وامتى."
+        },
+        {
+          en: "Ask what fluid and electrolyte plan is prescribed, and follow it - replacing potassium and fluid in an older patient needs a rate, not a guess.",
+          ar: "اسأل عن خطة السوائل والأملاح المكتوبة واتبعها - تعويض البوتاسيوم والسوائل في مريض كبير محتاج سرعة محددة مش تخمين."
+        },
+        {
+          en: "Chart a strict fluid balance and hourly urine output, because the response to the change is what tells you whether this is working.",
+          ar: "سجّل ميزان سوائل دقيق وبول كل ساعة، لأن الاستجابة للتغيير هي اللي بتقولك ده شغال ولا لأ."
+        },
+        {
+          en: "Before discharge, review with her and her daughter what she should do on days she cannot eat or drink, and who to call, because that is when the next episode starts.",
+          ar: "قبل الخروج، راجع معاها ومع بنتها تعمل ايه في الأيام اللي مش قادرة تاكل أو تشرب فيها، ومين تتصل بيه، لأن دي بداية النوبة الجاية."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving the diuretic because the ankles are still slightly swollen, without looking at the weight, the urine output and the potassium.",
+          ar: "تدي المدر لأن الكعبين لسه فيهم ورم بسيط، من غير ما تبص على الوزن والبول والبوتاسيوم."
+        },
+        {
+          en: "Treating the confusion as dementia or as heart failure worsening, when the electrolytes and dehydration explain it.",
+          ar: "تعالج اللخبطة كخرف أو كتدهور هبوط قلب، والكهرباء والجفاف بيفسّروها."
+        },
+        {
+          en: "Giving a potassium supplement without an order or without checking the renal function.",
+          ar: "تدي بوتاسيوم من غير أمر أو من غير مراجعة وظيفة الكلى."
+        },
+        {
+          en: "Recording the weight only once, so nobody can see the three kilograms that went.",
+          ar: "تسجّل الوزن مرة واحدة بس، فمحدش يقدر يشوف التلات كيلو اللي نزلوا."
+        }
+      ],
+      escalate: [
+        {
+          en: "A potassium below 3.0, a sodium below 130, or new confusion with these numbers needs the doctor now, because electrolyte disturbance can cause arrhythmia and seizures.",
+          ar: "بوتاسيوم أقل من 3.0، أو صوديوم أقل من 130، أو لخبطة جديدة مع الأرقام دي محتاجة الطبيب حالًا، لأن اضطراب الأملاح ممكن يعمل اضطراب نظم وتشنجات."
+        },
+        {
+          en: "A urine output below 0.5 ml per kilogram per hour, or a creatinine that keeps rising, is kidney injury on top of the dehydration.",
+          ar: "بول أقل من 0.5 مللي/كيلو/ساعة، أو كرياتينين بيفضل يزيد، ده إصابة كلى فوق الجفاف."
+        },
+        {
+          en: "A systolic pressure below 90, or a pulse that becomes irregular, needs the same call and continuous monitoring.",
+          ar: "ضغط انقباضي أقل من 90، أو نبض بقى غير منتظم، محتاج نفس النداء ومراقبة مستمرة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does the weight matter more than the ankles here?",
+          qAr: "ليه الوزن أهم من الكعبين هنا؟",
+          a: "The ankles are one place fluid sits; the weight measures the whole body's fluid. Three kilograms down in a week with a dry mouth means the diuretic has taken too much.",
+          aAr: "الكعبين مكان واحد بيتجمع فيه السائل؛ الوزن بيقيس سوائل الجسم كلها. تلات كيلو نزول في أسبوع مع فم ناشف معناه إن المدر خد أكتر من اللازم."
+        },
+        {
+          q: "Why can low potassium be dangerous rather than just a number?",
+          qAr: "ليه البوتاسيوم القليل خطر مش رقم وبس؟",
+          a: "Potassium controls how the heart's electrical signal resets, so a low level can cause irregular rhythms, especially in someone also on other cardiac drugs.",
+          aAr: "البوتاسيوم بيتحكم في إعادة شحن الإشارة الكهربية للقلب، فالمستوى القليل ممكن يعمل اضطراب نظم، خصوصًا في مريض على أدوية قلب تانية."
+        },
+        {
+          q: "What does the 300 ml of urine tell you about the kidney?",
+          qAr: "300 مللي بول بيقولك ايه عن الكلية؟",
+          a: "That it is being asked to filter with very little fluid coming in, so continuing the diuretic risks injury on top of dehydration.",
+          aAr: "إنها مطلوب منها ترشح بسوائل داخلة قليلة جدًا، فاستمرار المدر بيخاطر بإصابة فوق الجفاف."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-015",
@@ -2843,7 +3070,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "تجنب الحقن العضلي وأبلغ عن الجرعات الفائتة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 72-year-old woman with atrial fibrillation takes apixaban. Her daughter mentions she has also been taking aspirin every day for a painful knee, bought from the pharmacy, for about three weeks. Today she has large bruises on both arms and a nosebleed that took twenty minutes to stop. She also fell in the garden yesterday and knocked her head, and says she feels fine.",
+      patientAr: "سيدة 72 سنة عندها رجفة أذينية وبتاخد أبيكسابان. بنتها بتقول إنها كمان بتاخد أسبرين كل يوم لوجع في ركبتها، جابته من الصيدلية، من حوالي تلات أسابيع. النهاردة عندها كدمات كبيرة في الدراعين، ونزيف من المناخير وقف بعد عشرين دقيقة. كمان وقعت في الجنينة امبارح وخبطت راسها، وبتقول حاسة إنها كويسة.",
+      vitals: [
+        {
+          label: "Anticoagulant",
+          labelAr: "مضاد التخثر",
+          value: "apixaban"
+        },
+        {
+          label: "Extra drug",
+          labelAr: "دواء إضافي",
+          value: "aspirin daily, 3 weeks"
+        },
+        {
+          label: "Bruising",
+          labelAr: "الكدمات",
+          value: "both arms, large"
+        },
+        {
+          label: "Nosebleed",
+          labelAr: "نزيف المناخير",
+          value: "20 minutes to stop"
+        },
+        {
+          label: "Head injury",
+          labelAr: "إصابة الراس",
+          value: "yesterday, feels fine"
+        }
+      ],
+      reasoningEn: "Two drugs that both reduce clotting, taken together, is a bleeding risk with no added benefit for her knee, and the bruising and the long nosebleed are already showing it. The head injury is the more urgent fact: on an anticoagulant, a knock to the head can bleed inside without any symptoms at first, and feeling fine proves nothing in the first hours.",
+      reasoningAr: "دواءين بيقللوا التجلط مع بعض خطر نزيف بدون أي فايدة إضافية لركبتها، والكدمات والنزيف الطويل بيّنوا ده بالفعل. إصابة الراس هي الحقيقة الأهم: على مضاد تخثر، خبطة في الراس ممكن تنزف من جوه بدون أعراض في الأول، وإحساسها إنها كويسة مش بيثبت حاجة في الساعات الأولى.",
+      steps: [
+        {
+          en: "Deal with the head injury first: report the fall, the head knock and the anticoagulant to the doctor now, and record the time of the fall, whether she lost consciousness, and any vomiting or headache.",
+          ar: "اتعامل مع إصابة الراس الأول: بلّغ الطبيب حالًا بالوقعة وخبطة الراس ومضاد التخثر، وسجّل وقت الوقعة، وهل فقدت الوعي، وأي ترجيع أو صداع."
+        },
+        {
+          en: "Ask for the head injury plan the unit uses for anticoagulated patients - imaging and an observation period - rather than deciding she looks fine.",
+          ar: "اطلب خطة إصابة الراس اللي وحدتك بتستخدمها لمريض على مضاد تخثر - أشعة وفترة مراقبة - بدل ما تقرر إنها باينة كويسة."
+        },
+        {
+          en: "Report the aspirin: it was bought over the counter, it duplicates the anticoagulant effect, and the prescriber needs to decide whether it stops.",
+          ar: "بلّغ عن الأسبرين: اتجاب من غير وصفة، وبيضاعف تأثير مضاد التخثر، والطبيب لازم يقرر يتوقف ولا لأ."
+        },
+        {
+          en: "Check for bleeding you cannot see: blood pressure, pulse, a full blood count, and ask about black stools, blood in the urine and unusual headaches.",
+          ar: "راجع نزيف مش باين: الضغط والنبض وصورة دم كاملة، واسأل عن براز أسود ودم في البول وصداع غير معتاد."
+        },
+        {
+          en: "Do not stop the apixaban yourself and do not give anything for the knee pain without checking; both decisions belong to the prescriber.",
+          ar: "ما توقفش الأبيكسابان من نفسك وما تديش حاجة لوجع الركبة من غير مراجعة؛ القرارين للطبيب."
+        },
+        {
+          en: "Before discharge, teach her never to add a medicine from the pharmacy without asking, and give her the reason in one sentence: two blood thinners together make bleeding more likely.",
+          ar: "قبل الخروج، علّمها ما تضيفش دواء من الصيدلية من غير ما تسأل، واديها السبب في جملة واحدة: مسيلين دم مع بعض بيخلوا النزيف أكثر احتمالًا."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Accepting 'I feel fine' after a head injury in a patient on an anticoagulant, when the risk is a delayed bleed.",
+          ar: "تقبل \"أنا كويسة\" بعد إصابة راس في مريضة على مضاد تخثر، والخطر نزيف متأخر."
+        },
+        {
+          en: "Giving paracetamol or ibuprofen for the knee without mentioning the aspirin and the anticoagulant.",
+          ar: "تدي باراسيتامول أو أيبوبروفين للركبة من غير ما تذكر الأسبرين ومضاد التخثر."
+        },
+        {
+          en: "Stopping the apixaban because of the bruising, which risks a stroke in atrial fibrillation.",
+          ar: "توقف الأبيكسابان بسبب الكدمات، وده بيخاطر بجلطة في الرجفة الأذينية."
+        },
+        {
+          en: "Recording the nosebleed as resolved and not linking it to the over-the-counter aspirin.",
+          ar: "تسجّل نزيف المناخير إنه خلص وما تربطهوش بالأسبرين اللي من غير وصفة."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any head injury on an anticoagulant needs medical assessment and observation the same day, and a new headache, vomiting, drowsiness or confusion after it is an emergency.",
+          ar: "أي إصابة راس على مضاد تخثر محتاجة تقييم طبي ومراقبة في نفس اليوم، وأي صداع جديد أو ترجيع أو نعاس أو لخبطة بعدها طارئ."
+        },
+        {
+          en: "Bleeding that will not stop, vomiting blood, black stools, or blood in the urine needs the doctor immediately.",
+          ar: "نزيف مش بيقف، أو ترجيع دم، أو براز أسود، أو دم في البول محتاج الطبيب فورًا."
+        },
+        {
+          en: "A fall in blood pressure, a rising pulse or new confusion with this drug history suggests hidden bleeding and overrides the routine review.",
+          ar: "ضغط بينزل، أو نبض بيزيد، أو لخبطة جديدة مع تاريخ الأدوية ده بيقول نزيف مستخبي وبيسبق المراجعة الروتينية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is aspirin on top of apixaban a problem rather than extra protection?",
+          qAr: "ليه الأسبرين فوق الأبيكسابان مشكلة مش حماية زيادة؟",
+          a: "Both reduce clotting by different routes, so together they raise bleeding risk while adding nothing for knee pain. The combination needs a clear reason, and here there is none.",
+          aAr: "الاتنين بيقللوا التجلط بطريقين مختلفين، فمع بعض بيرفعوا خطر النزيف من غير أي فايدة لوجع الركبة. التوليفة محتاجة سبب واضح، وهنا مفيش."
+        },
+        {
+          q: "Why does a head knock matter more on an anticoagulant?",
+          qAr: "ليه خبطة الراس أخطر على مضاد تخثر؟",
+          a: "Bleeding inside the skull can start slowly and show no signs at first, and the anticoagulant keeps it going. That is why imaging and observation are the standard, not how she looks.",
+          aAr: "النزيف جوه الجمجمة ممكن يبدأ ببطء وما يبانش في الأول، ومضاد التخثر بيخليه مستمر. وعشان كده الأشعة والمراقبة هي المعيار مش شكلها."
+        },
+        {
+          q: "Why can you not just stop the anticoagulant to be safe?",
+          qAr: "ليه ما توقفش مضاد التخثر للأمان؟",
+          a: "Stopping it raises the risk of a stroke from her atrial fibrillation. Balancing bleeding against clotting is exactly the decision the prescriber has to make with the whole picture.",
+          aAr: "إيقافه بيرفع خطر جلطة من الرجفة الأذينية. الموازنة بين النزيف والتجلط هي بالظبط القرار اللي الطبيب لازم ياخده بالصورة كلها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-016",
