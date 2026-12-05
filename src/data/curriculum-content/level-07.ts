@@ -8328,7 +8328,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "خذ العينة من المنفذ بعقامة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 78-year-old woman has had a urinary catheter for nine days after a hip replacement. She is now walking with a frame and is continent when the catheter is out of the way. Her temperature is 38.3, her urine is cloudy, and she has discomfort above her pubic bone. Nobody has reviewed whether she still needs the catheter.",
+      patientAr: "سيدة 78 سنة عندها قسطرة بولية من تسع أيام بعد تركيب مفصل حوض. بتمشي بمشاية وبتتحكم في بولها لما القسطرة تتشال. حرارتها 38.3، وبولها عكر، وعندها انزعاج فوق عظمة العانة. محدش راجع إذا كانت لسه محتاجة القسطرة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "38.3 C"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "118/70 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "95% on air"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "58 kg"
+        },
+        {
+          label: "Catheter days",
+          labelAr: "أيام القسطرة",
+          value: "9"
+        },
+        {
+          label: "Urine",
+          labelAr: "البول",
+          value: "cloudy"
+        },
+        {
+          label: "Mobility",
+          labelAr: "الحركة",
+          value: "walking with a frame"
+        }
+      ],
+      reasoningEn: "The single most effective way to prevent a catheter-associated urinary infection is to remove the catheter as soon as it is not needed, and this woman is walking and continent, so it is not needed. Every day it stays adds risk. Cloudy urine on its own is not an infection and does not need antibiotics, but a temperature with suprapubic discomfort does need assessing. If a sample is needed, it comes from a freshly placed catheter or the sampling port, never from the drainage bag, because the bag is where bacteria collect.",
+      reasoningAr: "أكتر طريقة فعالة لمنع العدوى البولية المرتبطة بالقسطرة هي شيل القسطرة بمجرد ما تبقى مش محتاجة، والسيدة دي بتمشي وبتتحكم في بولها، فهي مش محتاجة. كل يوم بتفضل فيه بيضيف خطر. البول العكر لوحده مش عدوى ومش محتاج مضاد حيوي، لكن حرارة مع انزعاج فوق العانة محتاجة تقييم. ولو محتاج عينة، بتتاخد من قسطرة جديدة أو من منفذ العينة، مش من كيس التصريف أبدًا، لأن الكيس مكان تجمع البكتيريا.",
+      steps: [
+        {
+          en: "Assess whether the catheter is still indicated at all: is she continent, mobile, and without retention or a wound that needs it? Write the answer.",
+          ar: "قيّم إذا كانت القسطرة لسه ليها داعي: هل بتتحكم، وبتتحرك، ومفيش احتباس ولا جرح محتاجها؟ اكتب الإجابة."
+        },
+        {
+          en: "Report the temperature, the suprapubic discomfort and the cloudy urine to the doctor, and ask for the plan for the catheter and for a sample if they want one.",
+          ar: "بلّغ الطبيب بالحرارة والانزعاج والبول العكر، واطلب خطة للقسطرة وعينة لو عايزين."
+        },
+        {
+          en: "Take the sample from the sampling port after cleaning it, or from a fresh catheter, and never from the drainage bag.",
+          ar: "خد العينة من منفذ العينة بعد تنضيفه، أو من قسطرة جديدة، ومش من كيس التصريف أبدًا."
+        },
+        {
+          en: "Remove the catheter as soon as it is ordered, and monitor her voiding afterwards: volume, frequency, and whether she can pass urine at all.",
+          ar: "شيل القسطرة بمجرد ما يتكتب، وراقب تبولها بعدها: الحجم، والتكرار، وهل تقدر تعمل بول أصلًا."
+        },
+        {
+          en: "Keep the system closed while it is in place: bag below the bladder, never on the floor, tubing without kinks, and hand hygiene before and after any contact.",
+          ar: "خلي النظام مقفول وهو موجود: الكيس تحت المثانة، مش على الأرض، وأنبوب بدون كسر، ونظافة إيد قبل وبعد أي تعامل."
+        },
+        {
+          en: "Do not change the catheter on a routine schedule, and do not irrigate it unless it is ordered.",
+          ar: "ما تغيّرش القسطرة بجدول روتيني، وما تغسلهاش إلا لو اتكتب."
+        },
+        {
+          en: "Record the removal, the voiding volumes afterwards and the temperature trend, and hand over that she is now being watched for retention.",
+          ar: "سجّل الشيل، وأحجام البول بعدها، واتجاه الحرارة، وسلّم إنها دلوقتي تحت مراقبة الاحتباس."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Keeping the catheter because it is convenient for the staff.",
+          ar: "تسيب القسطرة لأنها مريحة للطاقم."
+        },
+        {
+          en: "Sending a urine sample from the drainage bag.",
+          ar: "تبعت عينة بول من كيس التصريف."
+        },
+        {
+          en: "Treating cloudy urine alone as an infection.",
+          ar: "تعتبر البول العكر لوحده عدوى."
+        },
+        {
+          en: "Changing the catheter routinely every few days.",
+          ar: "تغيّر القسطرة روتيني كل كام يوم."
+        },
+        {
+          en: "Removing the catheter and not monitoring whether she can pass urine.",
+          ar: "تشيل القسطرة وما تراقبش إذا كانت تقدر تعمل بول."
+        }
+      ],
+      escalate: [
+        {
+          en: "Fever with rigors, flank pain or vomiting suggests the infection has reached the kidney and needs urgent review.",
+          ar: "حرارة مع رجفة، أو ألم في الجناب، أو ترجيع، بيقول إن العدوى وصلت الكلية ومحتاجة مراجعة عاجلة."
+        },
+        {
+          en: "No urine output with a distended bladder after removal needs the doctor and likely recatheterisation.",
+          ar: "مفيش بول مع مثانة منتفخة بعد الشيل محتاج الطبيب وعلى الأغلب إعادة قسطرة."
+        },
+        {
+          en: "A falling blood pressure with a rising pulse in a catheterised patient needs the sepsis pathway.",
+          ar: "ضغط بينزل مع نبض بيزيد في مريضة بقسطرة محتاج مسار الإنتان."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is removal the best prevention?",
+          qAr: "ليه الشيل أحسن وقاية؟",
+          a: "Because the catheter is the route: bacteria climb the outside and the inside of the tube into the bladder. Remove the route and the risk falls with it, and every extra day keeps it open.",
+          aAr: "لأن القسطرة هي الطريق: البكتيريا بتطلع على سطح الأنبوب ومن جواه للمثانة. شيل الطريق بيقلل الخطر معاه، وكل يوم زيادة بيسيبه مفتوح."
+        },
+        {
+          q: "Why not send urine from the bag?",
+          qAr: "ليه ما تبعتش بول من الكيس؟",
+          a: "Because the bag is a collecting vessel where bacteria multiply at room temperature, so a sample from it describes the bag, not the bladder. A fresh sample describes the patient.",
+          aAr: "لأن الكيس وعاء تجميع بتتكاثر فيه البكتيريا في حرارة الغرفة، فالعينة منه بتوصف الكيس مش المثانة. العينة الطازة بتوصف المريضة."
+        },
+        {
+          q: "Why is cloudy urine not automatically an infection?",
+          qAr: "ليه البول العكر مش عدوى تلقائيًا؟",
+          a: "Because cloudiness can come from sediment, mucus or concentration without bacteria causing harm, and treating it with antibiotics selects resistant organisms without helping her. Symptoms plus a culture decide.",
+          aAr: "لأن العكارة ممكن تيجي من رواسب أو مخاط أو تركيز بدون بكتيريا بتضر، وعلاجها بمضاد حيوي بينتقي ميكروبات مقاومة بدون فايدة لها. الأعراض مع المزرعة هما اللي بيقرروا."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-037",
@@ -8428,7 +8562,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "التغوط اليومي ليس ضرورياً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 52-year-old man is on day three after back surgery and on regular morphine. He has not opened his bowels for five days, his abdomen is distended and uncomfortable, and he has not passed wind for two days. He says his usual pattern is once every two days and the stool is normally firm. He is eating and drinking reasonably.",
+      patientAr: "راجل 52 سنة في اليوم التالت بعد جراحة ظهر وبياخد مورفين منتظم. مفتحش بطنه من خمس أيام، وبطنه منتفخة ومضايقاه، ومطلعش غازات من يومين. بيقول نظامه المعتاد مرة كل يومين والبراز عادة متماسك. بياكل ويشرب بشكل معقول.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "37.2 C"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "132/80 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "84/min"
+        },
+        {
+          label: "Days without stool",
+          labelAr: "أيام بدون براز",
+          value: "5"
+        },
+        {
+          label: "Flatus",
+          labelAr: "الغازات",
+          value: "none for 2 days"
+        },
+        {
+          label: "Abdomen",
+          labelAr: "البطن",
+          value: "distended, uncomfortable"
+        },
+        {
+          label: "Analgesia",
+          labelAr: "المسكن",
+          value: "regular morphine"
+        },
+        {
+          label: "Usual pattern",
+          labelAr: "النمط المعتاد",
+          value: "once every 2 days, firm"
+        }
+      ],
+      reasoningEn: "Normal bowel habit is wide: anything from three times a day to three times a week can be normal for a person, so what matters is the change from his own pattern and what the stool is like. Five days with no stool, a distended abdomen and no flatus on morphine is constipation with a reason - opioids slow the gut - and the missing flatus is the part that has to be taken seriously, because no gas and a distended abdomen can be an obstruction rather than simple constipation. Assessment comes before any laxative, and the Bristol scale gives you a shared language for consistency.",
+      reasoningAr: "نمط الأمعاء الطبيعي واسع: من تلات مرات في اليوم لتلات مرات في الأسبوع ممكن يكون طبيعي لشخص، فاللي يهم هو التغير عن نمطه هو وشكل البراز. خمس أيام بدون براز، وبطن منتفخة، ومفيش غازات على المورفين = إمساك له سبب - الأفيونيات بتبطّأ الأمعاء - والغازات المفقودة هي الجزء اللي لازم يتأخد بجدية، لأن مفيش غازات مع بطن منتفخة ممكن يكون انسداد مش إمساك بسيط. التقييم بييجي قبل أي مليّن، ومقياس بريستول بيديك لغة مشتركة لوصف القوام.",
+      steps: [
+        {
+          en: "Ask about his own normal pattern and what has changed, and what the stool was like when he last passed it.",
+          ar: "اسأله عن نمطه الطبيعي وايه اللي اتغير، وشكل البراز كان ايه آخر مرة."
+        },
+        {
+          en: "Examine the abdomen: distension, tenderness, whether it is soft or rigid, and listen for bowel sounds.",
+          ar: "افحص البطن: الانتفاخ، والألم، وهل طري ولا متحجر، واتسمع على أصوات الأمعاء."
+        },
+        {
+          en: "Review his medicines for the causes: opioids, anticholinergics, iron, calcium, and any new drug in the last week.",
+          ar: "راجع أدويته على الأسباب: الأفيونيات، والمضادة للكولين، والحديد، والكالسيوم، وأي دواء جديد في آخر اسبوع."
+        },
+        {
+          en: "Report the missing flatus with the distension to the doctor before giving a laxative, because that combination needs excluding obstruction first.",
+          ar: "بلّغ الطبيب بالغازات المفقودة مع الانتفاخ قبل إعطاء مليّن، لأن التركيبة دي محتاجة استبعاد انسداد الأول."
+        },
+        {
+          en: "Once it is simple constipation, give the laxative regimen ordered, encourage fluids, fibre he will actually eat, and get him moving as his surgery allows.",
+          ar: "لما يبقى إمساك بسيط، ادي نظام المليّن المكتوب، وشجعه على السوائل، والألياف اللي هيكلها فعلًا، وحرّكه في حدود ما جراحته بتسمح."
+        },
+        {
+          en: "Record the Bristol type of every stool, the date of the last motion and any flatus, so the next shift sees a trend instead of a word.",
+          ar: "سجّل نوع بريستول لكل براز، وتاريخ آخر مرة، وأي غازات، عشان الوردية الجاية تشوف اتجاه مش كلمة."
+        },
+        {
+          en: "Hand over the plan and the reason for it, including what would make you stop and call the doctor.",
+          ar: "سلّم الخطة وسببها، بما فيه ايه اللي هيخليك توقف وتكلّم الطبيب."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Assuming everyone should have one bowel movement a day.",
+          ar: "تفترض إن كل الناس لازم تعمل براز مرة في اليوم."
+        },
+        {
+          en: "Giving a laxative or a suppository before assessing the abdomen and the flatus.",
+          ar: "تدي مليّن أو لبوس قبل تقييم البطن والغازات."
+        },
+        {
+          en: "Writing 'constipated' with no description of the stool or the last motion date.",
+          ar: "تكتب \"ممسك\" بدون وصف البراز ولا تاريخ آخر مرة."
+        },
+        {
+          en: "Forgetting that his morphine is the cause and needs a plan alongside it.",
+          ar: "تنسى إن المورفين هو السبب ومحتاج خطة معاه."
+        },
+        {
+          en: "Giving a bulking agent alone to a patient on opioids who is not drinking enough.",
+          ar: "تدي عامل زيادة حجم لوحده لمريض على أفيونيات ومش بيشرب كفاية."
+        }
+      ],
+      escalate: [
+        {
+          en: "No flatus with a distended, tender abdomen and vomiting suggests obstruction and needs the surgical team now.",
+          ar: "مفيش غازات مع بطن منتفخة ومؤلمة وترجيع بيقول انسداد ومحتاج فريق الجراحة حالًا."
+        },
+        {
+          en: "A rigid abdomen, or pain that is suddenly much worse, needs emergency review.",
+          ar: "بطن متحجرة، أو ألم زاد فجأة بشكل كبير، محتاج مراجعة طوارئ."
+        },
+        {
+          en: "Rectal bleeding, or a patient who cannot pass stool and has severe pain, needs assessment before any rectal treatment.",
+          ar: "نزيف شرجي، أو مريض مش قادر يعمل براز وعنده ألم شديد، محتاج تقييم قبل أي علاج شرجي."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is the change from his own pattern the clue?",
+          qAr: "ليه التغير عن نمطه هو هو الدليل؟",
+          a: "Because normal is a range, and a person who has always gone every two days is not constipated at day two. What matters is that he is now at day five, distended, and not passing wind, which is different from his normal.",
+          aAr: "لأن الطبيعي مدى، والشخص اللي عمره ما عمل براز غير كل يومين مش ممسك في اليوم التاني. اللي يهم إنه دلوقتي في اليوم الخامس، وبطنه منتفخة، ومش مطلع غازات، وده مختلف عن طبيعته."
+        },
+        {
+          q: "Why does the missing flatus change the plan?",
+          qAr: "ليه الغازات المفقودة بتغيّر الخطة؟",
+          a: "Because gas moving means the bowel is open, and no gas with distension raises obstruction. A laxative given into an obstruction makes it worse, so the assessment comes first.",
+          aAr: "لأن مرور الغازات معناه إن الأمعاء مفتوحة، ومفيش غازات مع انتفاخ بيرفع احتمال الانسداد. مليّن بيتعطى في انسداد بيزوّده، فالتقييم الأول."
+        },
+        {
+          q: "What does the Bristol scale give you that 'soft' or 'hard' does not?",
+          qAr: "مقياس بريستول بيديك ايه مش بتقوله \"طري\" أو \"ناشف\"؟",
+          a: "A shared description. Two nurses saying 'loose' may mean different things, while type 6 and type 7 mean the same to everyone and can be compared across shifts.",
+          aAr: "وصف مشترك. ممرضتين بيقولوا \"سايب\" ممكن يقصدوا حاجات مختلفة، بينما نوع 6 ونوع 7 معناهم واحد للكل ويتقارنوا بين الورديات."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-038",
@@ -8528,7 +8796,137 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "راقب جدول الأمعاء وصعّد عند عدم النتيجة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 66-year-old woman is on day two after a knee replacement. She has a morphine patient-controlled pump and has not opened her bowels for four days. She is straining, passes small hard pellets, and says she is frightened of the pain if she pushes. She is drinking little because she does not want to keep getting up to the toilet.",
+      patientAr: "سيدة 66 سنة في اليوم التاني بعد تركيب مفصل ركبة. عندها مضخة مورفين بيستخدمها بنفسها ومفتحتش بطنها من أربع أيام. بتشد، وبتطلع حبيبات صغيرة ناشفة، وبتقول خايفة من الوجع لو زقت. بتشرب قليل لأنها مش عايزة تقوم للحمام كتير.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.9 C"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "126/78 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Pain score",
+          labelAr: "درجة الألم",
+          value: "3/10 at rest"
+        },
+        {
+          label: "Days without stool",
+          labelAr: "أيام بدون براز",
+          value: "4"
+        },
+        {
+          label: "Stool",
+          labelAr: "البراز",
+          value: "small hard pellets"
+        },
+        {
+          label: "Fluids",
+          labelAr: "السوائل",
+          value: "drinking little"
+        },
+        {
+          label: "Analgesia",
+          labelAr: "المسكن",
+          value: "morphine patient-controlled pump"
+        }
+      ],
+      reasoningEn: "Opioids cause constipation by slowing the gut and drying the stool, and it does not settle on its own - a patient starting an opioid needs a laxative prescribed with it, not when the problem appears. The pattern here is the one that needs a stimulant plus an osmotic, because a bulking agent alone in someone on morphine and drinking little makes the stool bigger and the straining worse. The straining itself matters after joint surgery: it is uncomfortable, it can make her avoid the toilet, and in a patient with heart disease it can be dangerous. Hydration and getting her moving are part of the treatment, not advice.",
+      reasoningAr: "الأفيونيات بتعمل إمساك بتبطئة الأمعاء وتنشيف البراز، ومش بتروح لوحدها - المريض اللي يبدأ أفيوني محتاج مليّن يتكتب معاه، مش لما المشكلة تظهر. النمط هنا محتاج منشط مع أسموزي، لأن عامل زيادة حجم لوحده في مريض على مورفين وبيشرب قليل بيكبّر البراز ويزوّد الشد. والشد نفسه مهم بعد جراحة المفاصل: بيتعبها، وممكن يخليها تتجنب الحمام، وفي مريض عنده مرض قلب ممكن يكون خطر. السوائل وتحريكها جزء من العلاج مش نصيحة.",
+      steps: [
+        {
+          en: "Assess and record: the date of the last motion, the Bristol type, whether there is flatus, and whether the abdomen is distended or tender.",
+          ar: "قيّم وسجّل: تاريخ آخر براز، ونوع بريستول، وهل فيه غازات، وهل البطن منتفخة أو مؤلمة."
+        },
+        {
+          en: "Report the four days and the hard pellets to the team, and ask for a laxative regimen that fits an opioid - usually a stimulant with an osmotic, as their protocol sets.",
+          ar: "بلّغ الفريق بأربع أيام والحبيبات الناشفة، واطلب نظام مليّن يناسب الأفيوني - عادة منشط مع أسموزي، زي بروتوكولهم."
+        },
+        {
+          en: "Explain why the fluids matter and help her solve the reason she is not drinking: a commode or a urinal within reach, and analgesia before she mobilises.",
+          ar: "اشرح ليه السوائل مهمة وساعدها تحل سبب إنها مش بتشرب: كرسي حمام أو قصرية في متناولها، ومسكن قبل ما تتحرك."
+        },
+        {
+          en: "Give the laxative on the schedule, not only when she asks, because the aim is prevention of the next impaction.",
+          ar: "ادي المليّن على الجدول، مش لما تطلب بس، لأن الهدف منع الانحشار الجاي."
+        },
+        {
+          en: "Support her on the toilet or commode with privacy, a comfortable position, and enough time, and do not rush her.",
+          ar: "ساعدها على الحمام أو الكرسي بخصوصية، ووضع مريح، ووقت كافي، وما تستعجلش عليها."
+        },
+        {
+          en: "Record every stool with its Bristol type and the fluid intake, and hand over the regimen and the response.",
+          ar: "سجّل كل براز بنوع بريستول ومدخول السوائل، وسلّم النظام والاستجابة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving a bulking fibre agent alone to a patient on morphine who is drinking little.",
+          ar: "تدي عامل ألياف لوحده لمريضة على مورفين وبتشرب قليل."
+        },
+        {
+          en: "Waiting for her to ask for a laxative instead of giving it on schedule.",
+          ar: "تستنى تطلب مليّن بدل ما تديه على الجدول."
+        },
+        {
+          en: "Giving an enema as the first treatment without assessing for impaction or obstruction.",
+          ar: "تدي حقنة شرجية كأول علاج بدون تقييم للانحشار أو الانسداد."
+        },
+        {
+          en: "Ignoring that she is not drinking because of the toilet problem.",
+          ar: "تتجاهل إنها مش بتشرب بسبب مشكلة الحمام."
+        },
+        {
+          en: "Not documenting the stool type, so nobody can see whether it is working.",
+          ar: "ما تسجلش نوع البراز، فمحدش يعرف إذا كان بيشتغل."
+        }
+      ],
+      escalate: [
+        {
+          en: "A distended abdomen with vomiting and no flatus needs the surgical team now, because it may be an obstruction rather than constipation.",
+          ar: "بطن منتفخة مع ترجيع ومفيش غازات محتاج فريق الجراحة حالًا، لأنه ممكن يكون انسداد مش إمساك."
+        },
+        {
+          en: "Severe pain or a rigid abdomen needs emergency review before any laxative or enema.",
+          ar: "ألم شديد أو بطن متحجرة محتاج مراجعة طوارئ قبل أي مليّن أو حقنة شرجية."
+        },
+        {
+          en: "Chest pain or breathlessness while straining in a patient with heart disease is an emergency.",
+          ar: "ألم صدر أو نهجان أثناء الشد في مريضة عندها مرض قلب طارئ."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does an opioid need a laxative from the start?",
+          qAr: "ليه الأفيوني محتاج مليّن من البداية؟",
+          a: "Because the effect on the gut starts with the first dose and does not wear off while the drug continues, so waiting for constipation means waiting for an impaction. Prevention is the plan, and it is prescribed with the analgesic.",
+          aAr: "لأن التأثير على الأمعاء بيبدأ من أول جرعة ومش بيروح طول ما الدواء مستمر، فالاستنى للإمساك معناه استنى للانحشار. الوقاية هي الخطة، وبتتكتب مع المسكن."
+        },
+        {
+          q: "Why is a bulking agent alone the wrong choice here?",
+          qAr: "ليه عامل الحجم لوحده اختيار غلط هنا؟",
+          a: "Because it adds volume to a stool that is already hard and slow, in a patient not drinking enough, which increases the size and the straining without softening anything. Stimulant plus osmotic addresses the cause.",
+          aAr: "لأنه بيضيف حجم لبراز ناشف وبطيء أصلًا، في مريضة مش بتشرب كفاية، فبيزوّد الحجم والشد بدون ما يطرّي حاجة. المنشط مع الأسموزي بيعالج السبب."
+        },
+        {
+          q: "What is the link between her not drinking and her constipation?",
+          qAr: "ايه الرابط بين إنها مش بتشرب والإمساك؟",
+          a: "She is limiting fluids to avoid getting up to the toilet, which concentrates the stool and makes it harder. Fixing the toilet access fixes the fluid intake, and that is part of the bowel plan.",
+          aAr: "هي بتقلل السوائل عشان ما تقومش للحمام، فده بيركز البراز ويخليه أنشف. حل مشكلة الحمام بيحل مدخول السوائل، وده جزء من خطة الأمعاء."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-039",
@@ -8629,7 +9027,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "العاملون يبتعدون 48 ساعة بعد انتهاء الأعراض"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 72-year-old woman is on day five of intravenous antibiotics for a chest infection. She has had eight watery stools today, her temperature is 38.2, her abdomen is mildly tender, and she is thirsty with a dry mouth. Her white cell count is 16.2 and her creatinine has risen from her baseline. She is on a proton pump inhibitor and has been in a bay with three other patients.",
+      patientAr: "سيدة 72 سنة في اليوم الخامس من مضاد حيوي وريدي لعدوى صدر. عندها تمن مرات براز مايع النهاردة، وحرارتها 38.2، وبطنها مؤلمة شوية، وعطشانة وبقها ناشف. كريات الدم البيضاء 16.2، والكرياتينين طلع عن خط أساسها. بتاخد مثبط لمضخة البروتون وقاعدة في غرفة مع تلات مرضى تانيين.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "38.2 C"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "104/62 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "104/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Stools today",
+          labelAr: "البراز النهاردة",
+          value: "8 watery"
+        },
+        {
+          label: "White cell count",
+          labelAr: "كريات الدم البيضاء",
+          value: "16.2 x10^9/L"
+        },
+        {
+          label: "Creatinine",
+          labelAr: "الكرياتينين",
+          value: "risen from baseline"
+        }
+      ],
+      reasoningEn: "Three or more loose stools in a day is diarrhoea, and eight watery stools on day five of antibiotics with a temperature, a rising white count and a rising creatinine is a hospital-acquired infection until proven otherwise - the one to think of first is C. difficile. The response is contact precautions in a single room with soap and water hand hygiene, because alcohol gel does not kill the spores, plus a stool sample, fluid and electrolyte replacement, and a review of the antibiotics and the acid-suppressing drug with the team. Antidiarrhoeal drugs are avoided, because slowing the bowel keeps the toxin in.",
+      reasoningAr: "تلات مرات براز سايب أو أكتر في اليوم إسهال، وتمن مرات مايع في اليوم الخامس من مضاد حيوي مع حرارة وكريات بيضاء بتزيد وكرياتينين بيزيد = عدوى مكتسبة في المستشفى لحد ما يثبت العكس - واللي يتفكر فيه الأول كلوستريديوم ديفيسيل. الرد احتياطات تلامس في أوضة منفردة ونظافة إيد بمية وصابون، لأن الجل الكحولي مش بيقتل الجراثيم، مع عينة براز، وتعويض سوائل وأملاح، ومراجعة المضاد الحيوي ودواء تقليل الحمض مع الفريق. مضادات الإسهال بتتجنب، لأن تبطيء الأمعاء بيسيب السم جوه.",
+      steps: [
+        {
+          en: "Assess the diarrhoea and the dehydration: frequency, volume, blood or mucus, the postural blood pressure, mucous membranes and urine output.",
+          ar: "قيّم الإسهال والجفاف: التكرار، والحجم، والدم أو المخاط، والضغط بالقعود والمستلقي، والأغشية المخاطية، والبول."
+        },
+        {
+          en: "Move her to a single room with contact precautions, and use soap and water for hand hygiene because alcohol does not remove the spores.",
+          ar: "انقلها لأوضة منفردة مع احتياطات تلامس، واستخدم مية وصابون لنظافة الإيد لأن الكحول مش بيشيل الجراثيم."
+        },
+        {
+          en: "Send a stool sample as ordered and report the frequency, the temperature and the white count to the doctor.",
+          ar: "ابعت عينة براز زي الأمر وبلّغ الطبيب بالتكرار والحرارة وكريات الدم البيضاء."
+        },
+        {
+          en: "Start the fluid and electrolyte replacement prescribed, and monitor the creatinine, the potassium and the urine output.",
+          ar: "ابدأ تعويض السوائل والأملاح المكتوب، وراقب الكرياتينين والبوتاسيوم والبول."
+        },
+        {
+          en: "Ask the team to review the antibiotics and the acid-suppressing drug, and do not stop them yourself.",
+          ar: "اطلب من الفريق مراجعة المضاد الحيوي ودواء تقليل الحمض، وما توقفهاش بنفسك."
+        },
+        {
+          en: "Do not give an antidiarrhoeal medicine unless the team specifically orders it.",
+          ar: "ما تديش دواء مضاد للإسهال إلا لو الفريق طلبه بالتحديد."
+        },
+        {
+          en: "Protect her skin with gentle cleaning, a barrier product, and check it every shift, and record the stools and the intake.",
+          ar: "احمي جلدها بتنظيف لطيف ومنتج حاجز، وافحصه كل شيفت، وسجّل البراز والمدخول."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Using alcohol gel as the only hand hygiene measure for this patient.",
+          ar: "تستخدم الجل الكحولي كوسيلة نظافة إيد وحيدة للمريضة دي."
+        },
+        {
+          en: "Giving an antidiarrhoeal to slow the stools.",
+          ar: "تدي مضاد إسهال يبطّأ البراز."
+        },
+        {
+          en: "Leaving her in a bay with other patients while the stool is unexplained.",
+          ar: "تسيبها في غرفة مع مرضى تانيين والبراز مش مفسر."
+        },
+        {
+          en: "Continuing the antibiotic without asking for a review.",
+          ar: "تكمّل المضاد الحيوي بدون طلب مراجعة."
+        },
+        {
+          en: "Ignoring the rising creatinine because the diarrhoea seems the main problem.",
+          ar: "تتجاهل الكرياتينين اللي بيزيد لأن الإسهال شكله المشكلة الأساسية."
+        }
+      ],
+      escalate: [
+        {
+          en: "A distended abdomen with no stool, severe pain or a very high white count suggests a serious complication and needs emergency review.",
+          ar: "بطن منتفخة ومفيش براز، أو ألم شديد، أو كريات بيضاء عالية جدًا، بيقول مضاعفة خطيرة ومحتاج مراجعة طوارئ."
+        },
+        {
+          en: "A falling blood pressure with a rising pulse and a falling urine output means the fluid loss is outpacing replacement and needs the doctor now.",
+          ar: "ضغط بينزل مع نبض بيزيد وبول بينزل معناه فقد السوائل أسرع من التعويض ومحتاج الطبيب حالًا."
+        },
+        {
+          en: "Bloody diarrhoea, or a temperature that keeps climbing on treatment, needs the team and the infection service the same shift.",
+          ar: "إسهال فيه دم، أو حرارة بتزيد على العلاج، محتاج الفريق وخدمة مكافحة العدوى في نفس الشيفت."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why soap and water rather than alcohol gel?",
+          qAr: "ليه مية وصابون مش جل كحولي؟",
+          a: "Because the C. difficile spores survive alcohol, and the physical action of washing with soap and water removes them. The gel would leave them on your hands to carry to the next patient.",
+          aAr: "لأن جراثيم كلوستريديوم بتعيش مع الكحول، والفعل الميكانيكي للغسل بمية وصابون بيشيلها. الجل هيسيبها على إيدك وتنقلها للمريض اللي بعده."
+        },
+        {
+          q: "Why not give something to stop the diarrhoea?",
+          qAr: "ليه ما نديش حاجة توقف الإسهال؟",
+          a: "Because the diarrhoea is the body getting rid of the toxin, and slowing the bowel keeps the toxin in contact with the colon longer, which is how complications develop.",
+          aAr: "لأن الإسهال طريقة الجسم في التخلص من السم، وتبطيء الأمعاء بيخلي السم في تلامس أطول مع القولون، وده اللي بيطوّر المضاعفات."
+        },
+        {
+          q: "Why does the rising creatinine matter in diarrhoea?",
+          qAr: "ليه الكرياتينين اللي بيزيد مهم في الإسهال؟",
+          a: "Because it shows the fluid loss has already reached the kidneys, so this is not just discomfort - she is becoming dehydrated enough to affect organ function and needs replacement and monitoring.",
+          aAr: "لأنه بيوري إن فقد السوائل وصل للكلى فعلًا، فالموضوع مش مجرد انزعاج - هي بتبقى جففانة لدرجة تأثر على وظايف الأعضاء ومحتاجة تعويض ومتابعة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-040",
