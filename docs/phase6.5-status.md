@@ -51,8 +51,13 @@ recorded" rather than inventing one, and coverage is measurable per content set.
 Skills, scenarios and simulation events already carried governance; they are now
 also mapped into the review workflow.
 
-Still open: the review queue screen lists the workflow state, but there is no
-editor for a reviewer to record a decision inside the app yet.
+Still open: the analytics screen now carries a Clinical validation panel (stage
+counts, the eight registry rows with their labels, and lesson source coverage).
+The string is present in the deployed bundle and the build is green, but the
+panel has not been confirmed on screen yet: the headless run cannot reliably open
+the drawer that reaches that screen, and a deploy briefly serves a GitHub 404
+while Pages rebuilds. A reviewer decision editor inside the app is also still
+open.
 
 ## 6. Competency validation — done
 
