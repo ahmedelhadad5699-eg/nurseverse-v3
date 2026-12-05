@@ -23,7 +23,7 @@
         flex: 1;
       }
     </style>
-  <link rel="shortcut icon" href="/nurseverse-v3/favicon.ico" /><style>html,body{background-color:#030B15;}</style></head>
+  <link rel="shortcut icon" href="/nurseverse-v3/favicon.ico" /><style>html,body{background-color:#030B15;}</style><link rel="manifest" href="./manifest.json" /><meta name="theme-color" content="#030B15" /></head>
 
   <body>
     <!-- Use static rendering with Expo Router to support running without JavaScript. -->
@@ -33,5 +33,13 @@
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
   <script src="/nurseverse-v3/_expo/static/js/web/AppEntry-8aa0cb66ae28d4679eb0a70a33a45eca.js" defer></script>
+
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('./sw.js').catch(function () {});
+  });
+}
+</script>
 </body>
 </html>
