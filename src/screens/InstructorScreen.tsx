@@ -16,7 +16,7 @@ import { Glass } from '../ui/kit2';
 import { COLORS, FONT_SIZE, RADIUS, SPACING } from '../theme';
 import { SCENARIOS } from '../data/scenarios';
 import { SKILLS } from '../data/skills';
-import { ALL_QUIZ_SETS } from '../data/catalog';
+import { loadAllLevels } from '../content/levelContent';
 import { allStates } from '../engine/evidence';
 import {
   addMemberByEmail,
@@ -48,7 +48,6 @@ const SOURCE_LABEL: Record<string, string> = {
 };
 
 const COMPETENCY_TITLES = new Map(allStates([]).map((state) => [state.id as string, state.title]));
-const QUIZ_TITLES = new Map(ALL_QUIZ_SETS.map((set) => [set.id, set.title]));
 const competencyTitle = (id: string) => COMPETENCY_TITLES.get(id) ?? id;
 
 export default function InstructorScreen({ navigation }: Props) {
@@ -68,15 +67,32 @@ export default function InstructorScreen({ navigation }: Props) {
   const [newCohort, setNewCohort] = useState('');
   const [studentEmail, setStudentEmail] = useState('');
   const [profiles, setProfiles] = useState<StudentProfile[]>([]);
+  const [quizSets, setQuizSets] = useState<{ id: string; title: string }[]>([]);
+  const quizTitles = useMemo(() => new Map(quizSets.map((set) => [set.id, set.title])), [quizSets]);
+
+  // Quiz titles come from the level content, fetched on demand: the whole
+  // curriculum is no longer part of the app bundle.
+  useEffect(() => {
+    let alive = true;
+    void loadAllLevels()
+      .then((levels) => {
+        if (!alive) return;
+        setQuizSets(levels.flatMap((level) => level.quizzes.map((set) => ({ id: set.id, title: set.title }))));
+      })
+      .catch(() => undefined);
+    return () => {
+      alive = false;
+    };
+  }, []);
 
   const items = useMemo(() => {
     if (kind === 'scenario') return SCENARIOS.map((s) => ({ id: s.id, title: s.title }));
     if (kind === 'skill') return SKILLS.map((s) => ({ id: s.id, title: s.title }));
     const query = quizQuery.trim().toLowerCase();
-    const pool = ALL_QUIZ_SETS.map((s) => ({ id: s.id, title: s.title }));
+    const pool = quizSets;
     const matched = query ? pool.filter((s) => s.title.toLowerCase().includes(query) || s.id.toLowerCase().includes(query)) : pool;
     return matched.slice(0, 8);
-  }, [kind, quizQuery]);
+  }, [kind, quizQuery, quizSets]);
 
   const refresh = useCallback(async (token: string, id: string | null) => {
     const list = await fetchCohorts(token);
@@ -240,7 +256,7 @@ export default function InstructorScreen({ navigation }: Props) {
                               ? SCENARIOS[0]?.id ?? ''
                               : option === 'skill'
                                 ? SKILLS[0]?.id ?? ''
-                                : ALL_QUIZ_SETS[0]?.id ?? '',
+                                : quizSets[0]?.id ?? '',
                           );
                         }}
                         style={[styles.chip, kind === option && styles.chipActive]}
@@ -286,7 +302,7 @@ export default function InstructorScreen({ navigation }: Props) {
                   {assignments.length === 0 ? <Text style={styles.note}>{'Nothing assigned to this cohort yet.'}</Text> : null}
                   {assignments.map((assignment) => (
                     <Text key={assignment.id} style={styles.note}>
-                      {`• ${assignment.item_kind}: ${assignment.item_kind === 'quiz' ? QUIZ_TITLES.get(assignment.item_id) ?? assignment.item_id : assignment.item_id}${assignment.due_at ? ` — due ${assignment.due_at}` : ''}`}
+                      {`• ${assignment.item_kind}: ${assignment.item_kind === 'quiz' ? quizTitles.get(assignment.item_id) ?? assignment.item_id : assignment.item_id}${assignment.due_at ? ` — due ${assignment.due_at}` : ''}`}
                     </Text>
                   ))}
                 </Glass>

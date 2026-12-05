@@ -37,7 +37,8 @@ import { fetchMyRecords, pushAllCompetencies, resendConfirmation, saveStudentPro
 import type { StudentSession } from '../student/remote';
 import type { CompetencyRecord } from '../instructor/remote';
 import { coverage, lessonEvidence } from '../content/evidenceMeta';
-import { ALL_LESSONS } from '../data/catalog';
+import { loadAllLevels } from '../content/levelContent';
+import type { Lesson } from '../data/types';
 import { SCENARIOS } from '../data/scenarios';
 import { governanceBadge, pendingReview } from '../data/governance';
 
@@ -103,6 +104,21 @@ export default function AnalyticsScreen({ navigation }: Props) {
   const [synced, setSynced] = useState<CompetencyRecord[]>([]);
   const [syncing, setSyncing] = useState(false);
   const [pendingEmail, setPendingEmail] = useState('');
+  const [allLessons, setAllLessons] = useState<Lesson[]>([]);
+
+  // The curriculum is no longer compiled into the bundle: this screen asks for
+  // it when it opens, and the loader serves the cached copy after that.
+  useEffect(() => {
+    let alive = true;
+    void loadAllLevels()
+      .then((levels) => {
+        if (alive) setAllLessons(levels.flatMap((level) => level.lessons));
+      })
+      .catch(() => undefined);
+    return () => {
+      alive = false;
+    };
+  }, []);
 
   const evidenceCount = useCallback(
     (competencyId: string) => records.filter((record) => record.competencyId === competencyId).length,
@@ -306,7 +322,9 @@ export default function AnalyticsScreen({ navigation }: Props) {
         <Glass style={styles.card}>
           <Text style={styles.cardTitle}>{'Clinical validation'}</Text>
           <Text style={styles.cardSub}>
-            {`${clinicalRecords.filter((record) => record.stage === 'draft').length} of ${registrySummary().skills + registrySummary().scenarios} skills and scenarios still need a named clinician. ${coverage(ALL_LESSONS.map(lessonEvidence)).sourcePct}% of the ${ALL_LESSONS.length} lessons record a verified source; the rest say so instead of citing one.`}
+            {allLessons.length === 0
+              ? 'Source coverage is loading: the curriculum is fetched on demand now, not shipped in the app.'
+              : `${clinicalRecords.filter((record) => record.stage === 'draft').length} of ${registrySummary().skills + registrySummary().scenarios} skills and scenarios still need a named clinician. ${coverage(allLessons.map(lessonEvidence)).sourcePct}% of the ${allLessons.length} lessons record a verified source; the rest say so instead of citing one.`}
           </Text>
           <Text style={styles.note}>
             {`Draft ${stageCounts(clinicalRecords).draft} · clinical review ${stageCounts(clinicalRecords).clinical_review} · safety review ${stageCounts(clinicalRecords).safety_review} · approved ${stageCounts(clinicalRecords).approved} · published ${stageCounts(clinicalRecords).published} · retired ${stageCounts(clinicalRecords).retired}`}

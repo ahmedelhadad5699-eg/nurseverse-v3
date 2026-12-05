@@ -10,7 +10,9 @@
     "web": "expo start --web",
     "test": "jest",
     "typecheck": "tsc --noEmit",
-    "export": "expo export --platform web"
+    "export": "expo export --platform web",
+    "content": "tsx scripts/build-content-json.mjs",
+    "build:web": "npm run content && expo export -p web --clear && node scripts/patch-web-html.mjs"
   },
   "dependencies": {
     "@expo/metro-runtime": "^4.0.1",
