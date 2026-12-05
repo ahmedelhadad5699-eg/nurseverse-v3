@@ -1,8 +1,9 @@
 // The seven-element lesson case: a patient with vitals, the reasoning, the
 // ordered actions, the mistakes, the escalation triggers and a self-check.
 //
-// A lesson only earns the case block by carrying all of it. The pilot writes
-// L05 first; this test keeps the shape honest while the rest is written.
+// A lesson only earns the case block by carrying all of it. The pilot wrote the
+// whole of L05, and the level assertion below is what stops a later batch from
+// quietly shipping a lesson without one.
 
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
@@ -45,9 +46,9 @@ describe('lesson case blocks', () => {
     expect(thin).toEqual([]);
   });
 
-  it('keeps the pilot in L05 and grows towards the whole level', () => {
+  it('covers the whole of the pilot level', () => {
     const ids = withCase.map((lesson) => lesson.id);
     expect(ids.every((id) => id.startsWith('NV-L05-'))).toBe(true);
-    expect(ids.length).toBeGreaterThanOrEqual(3);
+    expect(ids.length).toBe(44);
   });
 });

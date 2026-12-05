@@ -8367,7 +8367,122 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "ادعم الأسرة والزملاء بعدها"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "An 82-year-old woman with advanced cancer is in her last days. Overnight she has become drowsy and cannot swallow tablets, her breathing is 8 a minute with long pauses, there is a rattling sound at the back of her throat, she has passed no urine for 14 hours and she winces when she is turned. Her daughter is at the bedside and asks whether she is in pain and whether the rattling means she is choking.",
+      patientAr: "سيدة 82 سنة بسرطان متقدم في أيامها الأخيرة. بالليل بقت نعسانة ومش قادرة تبلع أقراص، تنفسها 8 في الدقيقة مع وقفات طويلة، وفيه صوت خرخرة في زورها، وما بالتتش 14 ساعة، وبتتوجع لما تتقلب. بنتها جنبها وبتسأل اذا كانت بتتوجع واذا الخرخرة معناها إنها بتشرق.",
+      vitals: [
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "8/min with pauses"
+        },
+        {
+          label: "Conscious level",
+          labelAr: "مستوى الوعي",
+          value: "drowsy, unable to swallow"
+        },
+        {
+          label: "Urine",
+          labelAr: "البول",
+          value: "none for 14 h"
+        },
+        {
+          label: "Airway sound",
+          labelAr: "صوت المجرى",
+          value: "rattling secretions"
+        },
+        {
+          label: "Pain",
+          labelAr: "الوجع",
+          value: "winces on turning"
+        }
+      ],
+      reasoningEn: "These changes together are the dying phase, not a sudden new illness to be investigated. The work now is comfort and explanation: pain and distress treated by a route she can still absorb, secretions managed without repeated deep suction that distresses her, mouth care, gentle turning, and answering her daughter truthfully so the family is not left guessing.",
+      reasoningAr: "التغييرات دي مع بعض هي مرحلة الاحتضار، مش مرض جديد مفاجئ محتاج تحقيق. الشغل دلوقتي هو الراحة والتفسير: وجع وضيق بيتعالجوا بطريق لسه جسمها بيمتصه، إفرازات بتتعامل من غير شفط عميق متكرر بيضايقها، عناية بالفم، تقليب لطيف، ورد صادق على بنتها عشان العيلة ما تفضلش تخمّن.",
+      steps: [
+        {
+          en: "Recognise and record that she is in the dying phase, and tell the team and the family what you are seeing, in plain words, once rather than in fragments.",
+          ar: "اعترف وسجّل إنها في مرحلة الاحتضان، وبلّغ الفريق والعيلة اللي انت شايفه بكلام بسيط، مرة واحدة مش على أجزاء."
+        },
+        {
+          en: "Review the medicines with the doctor: tablets she cannot swallow are stopped or changed to a route that works, and everything that no longer adds comfort is stopped.",
+          ar: "راجع الأدوية مع الدكتور: الأقراص اللي مش قادرة تبلعها تتوقف أو تتغير لطريق شغال، وكل حاجة مابقاش ليها فايدة في الراحة تتوقف."
+        },
+        {
+          en: "Treat pain and distress with the prescribed medicine by the prescribed route, given regularly rather than waiting for her to wince, and reassess with a comfort tool rather than a pain score she cannot answer.",
+          ar: "عالج الوجع والضيق بالدواء والطريق المكتوب، بانتظام مش لما تتوجع، وأعد التقييم بأداة راحة مش بدرجة وجع مش قادرة تجاوب عليها."
+        },
+        {
+          en: "Give mouth care every one to two hours: moisten the mouth, clean the teeth or dentures gently and apply lip balm. This is often the single thing that comforts most.",
+          ar: "اعمل عناية بالفم كل ساعة لساعتين: بلّل الفم، نضّف الأسنان أو الطقم برفق، وحط مرطب للشفايف. ده غالبًا أكتر حاجة بتروّح."
+        },
+        {
+          en: "Reposition gently every few hours, or less if it distresses her, and keep the bedding clean and dry. Comfort, not a turning chart, decides.",
+          ar: "قلّبها برفق كل كام ساعة، أو أقل لو ده بيضايقها، وخلّي الفراش نضيف وناشف. الراحة هي اللي تقرر مش جدول التقليب."
+        },
+        {
+          en: "Manage the rattling by repositioning onto the side and, if it is prescribed, an anti-secretory medicine; do not keep suctioning deeply, because it is uncomfortable and does not stop the sound for long.",
+          ar: "تعامل مع الخرخرة بتقليبها على جنبها، ولو فيه دواء مضاد للإفرازات مكتوب ادهوله؛ وما تكررش الشفط العميق، لأنه بيضايق ومش بيوقف الصوت لفترة طويلة."
+        },
+        {
+          en: "Explain to her daughter what the rattling is, that it is not choking and that her mother is not being starved or left thirsty, and ask about religious and cultural wishes now rather than at the end.",
+          ar: "اشرح لبنتها إن الخرخرة مش شرقة وإن أمها مش جوعانة ولا عطشانة، واسأل عن الرغبات الدينية والثقافية دلوقتي مش في الآخر."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Sending her for investigations and blood tests to find the cause of the drowsiness, which takes her away from her family for an answer that will not change the plan.",
+          ar: "تبعتها لتحاليل وأشعة تدور على سبب النعاس، وده بياخدها من عيلتها عشان نتيجة مش هتغير الخطة."
+        },
+        {
+          en: "Leaving the pain medicine until she shows pain, when the aim in the dying phase is to keep her comfortable before the pain appears.",
+          ar: "تستنى المسكن لحد ما تبان عليها علامات الوجع، والهدف في مرحلة الاحتضار إنها تبقى مرتاحة قبل ما الوجع يظهر."
+        },
+        {
+          en: "Suctioning the throat repeatedly because the family is upset by the sound, which distresses her and does not solve it.",
+          ar: "تكرر شفط الزور لأن العيلة متضايقة من الصوت، وده بيضايقها ومش بيحل المشكلة."
+        },
+        {
+          en: "Stopping fluids and medicines without telling the family, so they read it as neglect.",
+          ar: "توقف السوائل والأدوية من غير ما تقول للعيلة، فيفهموها إهمال."
+        }
+      ],
+      escalate: [
+        {
+          en: "Uncontrolled pain, agitation or breathlessness that the prescribed medicine does not settle needs the doctor now, because distress at the end of life is an emergency like any other.",
+          ar: "وجع مش متحكم فيه، أو هياج، أو نهجان مش بيتهدى بالدواء المكتوب، محتاج الدكتور حالًا، لأن الضيق في آخر العمر طارئ زي أي طارئ."
+        },
+        {
+          en: "A sudden large bleed, or a seizure, needs the emergency plan the team has already written, and the family should not be left alone with it.",
+          ar: "نزيف كبير مفاجئ، أو تشنج، محتاج خطة الطوارئ اللي الفريق كتبها، والعيلة ما تفضلش لوحدها معاه."
+        },
+        {
+          en: "A family member asking for treatment to be escalated against the documented plan needs the doctor and the team, not a nurse deciding alone.",
+          ar: "أحد أفراد العيلة بيطلب تصعيد العلاج ضد الخطة المكتوبة، ده محتاج الدكتور والفريق، مش ممرضة تقرر لوحدها."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What tells you a patient has entered the dying phase?",
+          qAr: "ايه اللي بيقولك إن المريض دخل مرحلة الاحتضار؟",
+          a: "A cluster of changes: increasing drowsiness, reduced intake, irregular breathing with pauses, no urine, inability to swallow, and hands that are cool and mottled. It is the pattern, not one sign.",
+          aAr: "مجموعة تغييرات: نعاس بيزيد، أكل وشرب بيقل، تنفس غير منتظم مع وقفات، مفيش بول، عدم قدرة على البلع، وإيدين باردة ومبرقشة. هي الصورة مش علامة واحدة."
+        },
+        {
+          q: "Why stop regular observations and blood tests in this phase?",
+          qAr: "ليه نوقف الملاحظات والتحاليل المنتظمة في المرحلة دي؟",
+          a: "They no longer change what is done and they cause discomfort and distance from the family. Comfort measures replace them.",
+          aAr: "مابقاش ليها تأثير على اللي بيتعمل وبتسبب ضيق وبُعد عن العيلة. إجراءات الراحة بتحل مكانها."
+        },
+        {
+          q: "What do you tell a family about the rattling sound?",
+          qAr: "بتقول ايه للعيلة عن صوت الخرخرة؟",
+          a: "That it comes from secretions sitting in the throat because she cannot clear them, that it is not choking or pain, and that we manage it for her comfort.",
+          aAr: "إنه من إفرازات قعدت في الزور لأنها مش قادرة تطلعها، وإنه مش شرقة ولا وجع، وإننا بنتعامل معاه لراحتها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-041",
@@ -8468,7 +8583,118 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "الإبلاغ الصادق عن أيام الأجهزة والعدوى يُظهر نجاح الحزمة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 60-year-old man has a central venous catheter in his right neck, day seven, used for intravenous feeding. The dressing is loose at one edge and soiled with dried blood. The site underneath looks clean and he has no fever: temperature 36.8, pulse 78, blood pressure 124/76. The dressing is due to be changed and you are about to do it.",
+      patientAr: "راجل 60 سنة عنده قسطرة وريد مركزي في رقبته اليمين، اليوم السابع، بتستخدم لتغذية وريدية. البلاستر مفكوك من حرف وموسخ بدم ناشف. المكان تحته باين نضيف وما عندوش حرارة: 36.8، النبض 78، الضغط 124/76. ميعاد تغيير البلاستر جه وانت هتعمله.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "78/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "124/76 mmHg"
+        },
+        {
+          label: "Catheter day",
+          labelAr: "يوم القسطرة",
+          value: "day 7"
+        },
+        {
+          label: "Dressing",
+          labelAr: "البلاستر",
+          value: "loose, soiled at one edge"
+        }
+      ],
+      reasoningEn: "A central line goes straight into a large vein near the heart, so a break in technique does not stay local. Every element of the dressing change - hand hygiene, a sterile field, masks for you and for him, chlorhexidine that is allowed to dry - exists because each one removes a route for bacteria to reach the bloodstream. The dressing being loose is why it is being changed; the technique is what stops the change causing the infection.",
+      reasoningAr: "القسطرة المركزية داخلة على وريد كبير قريب من القلب، فأي خلل في التقنية مش بيفضل محلي. كل عنصر في تغيير البلاستر - غسل الإيدين، مجال معقم، ماسك ليك وليه، كلورهيكسيدين مسموح ينشف - موجود لأن كل واحد بيقفل طريق للبكتيريا توصل الدم. البلاستر المفكوك هو سبب التغيير؛ والتقنية هي اللي بتمنع التغيير نفسه يعمل العدوى.",
+      steps: [
+        {
+          en: "Prepare everything first: the dressing pack, sterile gloves, chlorhexidine in alcohol, the new dressing, and a sharps bin, so you are not reaching for things once you are sterile.",
+          ar: "جهّز كل حاجة الأول: باكدج البلاستر، جوانتي معقم، كلورهيكسيدين في كحول، البلاستر الجديد، وصندوق الأدوات الحادة، عشان ما تمدش إيدك لحاجة وانت معقم."
+        },
+        {
+          en: "Wash your hands and put on a mask; give him a mask too, and ask him to turn his head away and stop talking during the change.",
+          ar: "اغسل إيديك وإلبس ماسك؛ وادي له ماسك كمان، وقوله يلف راسه ويبطّل كلام أثناء التغيير."
+        },
+        {
+          en: "Open the sterile pack, put on sterile gloves, and lift the old dressing away from the site towards you, never over the site, then look at the exit site and note redness, discharge or tenderness.",
+          ar: "افتح الباكدج المعقم، إلبس الجوانتي المعقم، وارفع البلاستر القديم بعيد عن المكان ناحيتك، مش فوق المكان، وبعدين بص على مكان الخروج وسجّل الاحمرار أو الإفرازات أو الوجع."
+        },
+        {
+          en: "Scrub the site with 2 percent chlorhexidine in alcohol for about 30 seconds and let it dry completely before anything touches it. Blotting it dry or fanning it takes away the effect.",
+          ar: "افرك المكان بكلورهيكسيدين 2% في كحول حوالي 30 ثانية وسيبه ينشف خالص قبل أي حاجة تلمسه. تنشيفه أو الترويح عليه بيشيل التأثير."
+        },
+        {
+          en: "Apply the new sterile dressing, use a chlorhexidine-impregnated dressing if your unit uses them, and press the edges down firmly. Write the date, the time and your initials on it.",
+          ar: "حط البلاستر المعقم الجديد، واستخدم بلاستر مشبع بالكلورهيكسيدين لو وحدتك بتستخدمه، واضغط الحروف كويس. اكتب التاريخ والوقت وحروف اسمك عليه."
+        },
+        {
+          en: "Check the line and the connections, make sure the clamp is closed when nothing is running, and document the site appearance, the dressing and what you used.",
+          ar: "راجع الخط والوصلات، واتأكد إن الكلامب مقفول وقت ما مفيش حاجة بتنزل، وسجّل شكل المكان والبلاستر واللي استخدمته."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Changing the dressing without a mask for yourself or the patient, which is one of the commonest ways a central line gets colonised.",
+          ar: "تغيّر البلاستر بدون ماسك ليك ولا للمريض، وده من أشهر الطرق اللي القسطرة المركزية بتتلوث بيها."
+        },
+        {
+          en: "Cleaning the site and immediately putting the dressing on while it is still wet, which stops the chlorhexidine working.",
+          ar: "تنضف المكان وتحط البلاستر فورًا وهو لسه مبلول، فبيوقف مفعول الكلورهيكسيدين."
+        },
+        {
+          en: "Pulling the old dressing across the exit site, dragging skin bacteria into the puncture.",
+          ar: "تشد البلاستر القديم فوق مكان الخروج، فبتجر بكتيريا الجلد للفتحة."
+        },
+        {
+          en: "Using scissors near the line to cut the dressing, or leaving a connection loose because it was only for a moment.",
+          ar: "تستخدم مقص جنب الخط عشان تقص البلاستر، أو تسيب وصلة مفكوكة لأنها كانت لحظة بس."
+        }
+      ],
+      escalate: [
+        {
+          en: "Redness, pus or tenderness at the exit site, or a temperature of 38 C or more with shivering, means a catheter-related infection and needs the doctor and blood cultures before antibiotics.",
+          ar: "احمرار أو صديد أو وجع عند مكان الخروج، أو حرارة 38 أو أكتر مع رعشة، معناه عدوى مرتبطة بالقسطرة ومحتاج الدكتور ومزارع دم قبل المضاد."
+        },
+        {
+          en: "A line that is cracked, leaking or pulled partly out is not something to push back in or tape over; clamp it, stop using it and call for help.",
+          ar: "خط متشقق أو بيسرّب أو اتشد وطلع جزء منه مش حاجة تزقها تاني أو تلزقها؛ اقفله، وقف استخدامه، واطلب مساعدة."
+        },
+        {
+          en: "Sudden breathlessness, chest pain or a drop in blood pressure while a central line is being handled suggests air embolism: clamp the line, lay him flat on his left side, give oxygen and call for help.",
+          ar: "نهجان مفاجئ، أو وجع صدر، أو ضغط بينزل وانت بتتعامل مع القسطرة المركزية، بيقول دخول هوا: اقفل الخط، نيّمه على ضهره على جنبه الشمال، ادي أكسجين، واطلب مساعدة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does the patient need a mask as well as the nurse?",
+          qAr: "ليه المريض محتاج ماسك زي الممرضة؟",
+          a: "His breath carries bacteria over the open site during the change. A mask on both people reduces what lands on the exit site.",
+          aAr: "نفسه بيحمل بكتيريا فوق المكان المفتوح أثناء التغيير. الماسك على الاتنين بيقلل اللي بيقع على مكان الخروج."
+        },
+        {
+          q: "Why must the chlorhexidine dry before the dressing goes on?",
+          qAr: "ليه الكلورهيكسيدين لازم ينشف قبل البلاستر؟",
+          a: "The antiseptic works while it is wet and drying on the skin. Wiping it or covering it wet removes the contact time it needs.",
+          aAr: "المطهر بيشتغل وهو مبلول وبينشف على الجلد. مسحه أو تغطيته وهو مبلول بيشيل وقت التلامس اللي محتاجه."
+        },
+        {
+          q: "What does aseptic non-touch technique mean in this procedure?",
+          qAr: "يعني ايه تقنية عدم اللمس المعقمة في الإجراء ده؟",
+          a: "The key parts of the equipment and the site are never touched, even with sterile gloves, so contamination cannot be carried from one to the other.",
+          aAr: "الأجزاء المفتاحية من الأدوات والمكان ما تتلمسش أبدًا، ولا حتى بجوانتي معقم، فالتلوث ما ينتقلش من واحد للتاني."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-042",
@@ -8568,7 +8794,118 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "الإدخال المتأخر بوقته الحقيقي أفضل من الفراغ"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "At 02:15 you insert a urinary catheter for a 74-year-old man who was confused overnight and had not passed urine for nine hours. The drainage is 900 ml of clear urine and he settles afterwards. At 07:30 the day nurse reads the record. The entry says only: 'Catheter inserted. Urine drained. Patient comfortable.' There is no time, no consent, no catheter size, no volume and no signature.",
+      patientAr: "الساعة 2:15 ركّبت قسطرة بول لراجل 74 سنة كان مشوش بالليل وما بالتتش تسع ساعات. نزل 900 مللي بول صافي وهدى بعدها. الساعة 7:30 ممرضة النهاردة قرأت الملف. المكتوب: \"تم تركيب قسطرة. تم تصريف البول. المريض مرتاح.\" مفيش وقت، ولا موافقة، ولا مقاس القسطرة، ولا كمية، ولا توقيع.",
+      vitals: [
+        {
+          label: "Time of procedure",
+          labelAr: "وقت الإجراء",
+          value: "02:15"
+        },
+        {
+          label: "Urine drained",
+          labelAr: "البول المصرّف",
+          value: "900 ml clear"
+        },
+        {
+          label: "Hours without urine",
+          labelAr: "ساعات بدون بول",
+          value: "9 h"
+        },
+        {
+          label: "Patient state before",
+          labelAr: "حالته قبل",
+          value: "confused overnight"
+        },
+        {
+          label: "Record quality",
+          labelAr: "جودة التسجيل",
+          value: "no time, size, volume or signature"
+        }
+      ],
+      reasoningEn: "That entry cannot answer the questions anyone will ask later: was it needed, was he able to consent, what size went in, how much came out, who did it. Documentation is the only part of the night that survives into the morning, and a record that cannot be relied on is treated as care that cannot be shown to have happened.",
+      reasoningAr: "التسجيل ده مش قادر يجاوب على الأسئلة اللي أي حد هيسألها بعدين: هل كان لازم، هل كان قادر يوافق، دخل مقاس كام، نزل قد ايه، مين عمله. التسجيل هو الجزء الوحيد من الليل اللي بيفضل للصبح، والسجل اللي مش موثوق بيتعامل كرعاية مش مثبت إنها حصلت.",
+      steps: [
+        {
+          en: "Write it at the time, not at the end of the shift. Memory reconstructs events into a cleaner story than what happened.",
+          ar: "اكتبه في وقته مش آخر الشيفت. الذاكرة بتعيد بناء الأحداث في حكاية أنضف من اللي حصل."
+        },
+        {
+          en: "Record the facts in order: the time, why it was needed, what you assessed before, whether he could consent and who agreed if he could not, the catheter type and size, the volume and appearance of the urine, the specimen if one was taken, and how he tolerated it.",
+          ar: "سجّل الوقائع بالترتيب: الوقت، وليه كان لازم، وقيّمت ايه قبل، وهل كان قادر يوافق ومين وافق لو مش قادر، ونوع القسطرة ومقاسها، وكمية البول وشكله، والعينة لو اتاخدت، وكيف استحمل."
+        },
+        {
+          en: "Use objective language: what you saw, measured and did. 'Patient comfortable' on its own is an opinion with nothing behind it.",
+          ar: "استخدم لغة موضوعية: اللي شفته وقيسته وعملته. \"المريض مرتاح\" لوحدها رأي مفيهوش حاجة وراه."
+        },
+        {
+          en: "Sign it, print your name and grade, and put the date and the time of the entry. An unsigned entry is nobody's.",
+          ar: "وقّع، واكتب اسمك ودرجتك، وحط التاريخ ووقت التسجيل. التسجيل غير الموقّع مش بتاع حد."
+        },
+        {
+          en: "Record what you handed over and to whom, so the next shift's decisions have a starting point.",
+          ar: "سجّل اللي سلّمته ولمين، عشان قرارات الشيفت اللي بعده يبقى ليها نقطة بداية."
+        },
+        {
+          en: "If you find an error in your own entry, draw one line through it so it can still be read, write the correction, and sign and date it. Never overwrite, never use correction fluid, never tear the page out.",
+          ar: "لو لقيت خطأ في تسجيلك، ارسم خط واحد عليه بحيث يفضل يتقرأ، اكتب التصحيح، ووقّع وحدد التاريخ. ما تمسحش، وما تستخدمش سائل تصحيح، وما تنزعش الصفحة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Writing the entry hours later from memory and back-dating it to look contemporaneous.",
+          ar: "تكتب التسجيل بعد ساعات من الذاكرة وتأرخه لورا عشان يبان إنه وقت الحدث."
+        },
+        {
+          en: "Recording an opinion - 'settled', 'comfortable', 'no concerns' - instead of the observations, the volume and the actions.",
+          ar: "تسجّل رأي - \"هدى\"، \"مرتاح\"، \"مفيش قلق\" - بدل الملاحظات والكمية والإجراءات."
+        },
+        {
+          en: "Tidying a colleague's entry or your own with correction fluid, which destroys the record instead of correcting it.",
+          ar: "تنضف تسجيل زميل أو تسجيلك بسائل تصحيح، وده بيهدّ السجل بدل ما يصححه."
+        },
+        {
+          en: "Leaving out the part that went wrong, such as two attempts or a small amount of bleeding, which is exactly what the next shift needs to know.",
+          ar: "تسيب الجزء اللي مشي غلط، زي محاولتين أو شوية دم، وهو بالظبط اللي الشيفت اللي بعده محتاج يعرفه."
+        }
+      ],
+      escalate: [
+        {
+          en: "If you realise a record is missing or wrong and the patient's care could be affected, tell the nurse in charge at once rather than correcting it quietly.",
+          ar: "لو اكتشفت إن تسجيل ناقص أو غلط وحالة المريض ممكن تتأثر، بلّغ مسؤول الوردية فورًا بدل ما تصححه بهدوء."
+        },
+        {
+          en: "A record that has been altered after the fact, or an entry you are asked to write for something you did not see, is a professional issue to raise with the nurse in charge, not to go along with.",
+          ar: "سجل اتعدل بعد الحدث، أو تسجيل بيتطلب منك تكتبه لحاجة ما شفتهاش، دي مسألة مهنية ترفعها لمسؤول الوردية مش تشارك فيها."
+        },
+        {
+          en: "A patient who cannot consent and no documented reason or agreement is a gap that has to be closed before the next procedure, not after the next complaint.",
+          ar: "مريض مش قادر يوافق ومفيش سبب أو موافقة مسجلة، دي ثغرة لازم تتقفل قبل الإجراء اللي بعده مش بعد الشكوى اللي بعده."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What makes a nursing entry usable months later?",
+          qAr: "ايه اللي بيخلي تسجيل التمريض مفيد بعد شهور؟",
+          a: "Time, facts, measurements, the reason, the consent, the actions and your signature - written when it happened, in words that mean the same thing to the next reader.",
+          aAr: "الوقت، الوقائع، القياسات، السبب، الموافقة، الإجراءات، وتوقيعك - مكتوبة وقت الحدث، بكلام معناه واحد للقارئ اللي بعده."
+        },
+        {
+          q: "Why is 'patient comfortable' a weak entry on its own?",
+          qAr: "ليه \"المريض مرتاح\" تسجيل ضعيف لوحده؟",
+          a: "It is an opinion with no observation behind it. What he said, what you measured and what you did are what can be checked.",
+          aAr: "ده رأي مفيهوش ملاحظة وراه. اللي قاله، واللي قسته، واللي عملته هي الحاجات اللي تتأكد."
+        },
+        {
+          q: "How do you correct an error in a paper record?",
+          qAr: "بتصحح خطأ في سجل ورقي إزاي؟",
+          a: "One line through it so it stays readable, then the correction, your signature, and the date and time. Nothing is erased or covered.",
+          aAr: "خط واحد عليه بحيث يفضل مقروء، وبعدها التصحيح وتوقيعك والتاريخ والوقت. مفيش حاجة تتمسح أو تتغطى."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-043",
@@ -8669,7 +9006,127 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "التصعيد غير المتابع يترك المريض منتظراً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 78-year-old woman is admitted from home with a chest infection. She is confused compared with her usual self, saturating 89 percent on air, breathing 28 a minute, blood pressure 96/58, pulse 112, temperature 38.6. She has a catheter that was put in at another hospital with cloudy urine, a sore on her lower back, and antibiotics are due. Her daughter says she was fine and independent until three days ago.",
+      patientAr: "سيدة 78 سنة جاية من البيت بعدوى صدر. مشوشة عن طبيعتها، التشبع 89% على الهوا، التنفس 28، الضغط 96/58، النبض 112، الحرارة 38.6. عندها قسطرة مركّبة في مستشفى تاني والبول عكر، وقرحة في أسفل ضهرها، ومضاد حيوي ميعاده جه. بنتها بتقول كانت كويسة ومستقلة لحد تلات أيام.",
+      vitals: [
+        {
+          label: "SpO2",
+          labelAr: "التشبع",
+          value: "89% on air"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "28/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "96/58 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "112/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "38.6 C"
+        },
+        {
+          label: "Mental state",
+          labelAr: "الحالة الذهنية",
+          value: "new confusion"
+        }
+      ],
+      reasoningEn: "Everything here is real, and only one order of action is safe. The hypoxia and the work of breathing come first, because a brain and a heart starved of oxygen will not be fixed by anything else on the list. Then the low pressure and the fever, which together with the confusion are sepsis until proven otherwise. The sore, the catheter and the antibiotics matter, and they come after the airway and the circulation.",
+      reasoningAr: "كل حاجة هنا حقيقية، وفيه ترتيب واحد آمن للتصرف. نقص الأكسجين ومجهود التنفس الأول، لأن مخ وقلب ناقصين أكسجين مش هيتصلحوا بأي حاجة تانية في القايمة. وبعدين الضغط الواطي والحرارة، وهما مع اللخبطة تعفن دم لحد ما يثبت العكس. القرحة والقسطرة والمضاد مهمين، وبيجوا بعد المجرى الهوائي والدورة.",
+      steps: [
+        {
+          en: "Airway and breathing first: sit her up, give oxygen to the prescribed target, recheck the saturation and respiratory rate within minutes, and call for the doctor while you do it.",
+          ar: "المجرى الهوائي والتنفس الأول: قعّدها، ادي أكسجين للمستوى المكتوب، أعد قياس التشبع والتنفس في دقايق، ونده الدكتور وانت بتعمل ده."
+        },
+        {
+          en: "Circulation and sepsis: take a full set of observations including a repeat blood pressure, get intravenous access, take blood cultures and lactate as ordered before the antibiotic, and start the prescribed fluids.",
+          ar: "الدورة والتعفن: خد ملاحظات كاملة مع إعادة الضغط، افتح خط وريدي، خد مزارع دم ولاكتات حسب الأمر قبل المضاد، وابدأ السوائل المكتوبة."
+        },
+        {
+          en: "Give the antibiotic on time, within the hour if it is prescribed as urgent, and write the exact time it went in.",
+          ar: "ادي المضاد في وقته، خلال الساعة لو مكتوب إنه عاجل، واكتب وقت دخوله بالظبط."
+        },
+        {
+          en: "Assess the confusion properly rather than labelling her: check glucose, pain, her temperature trend and whether she is retaining urine, and ask the daughter what her normal baseline is.",
+          ar: "قيّم اللخبطة بشكل صحيح بدل ما تحطلها اسم: قيس السكر، والوجع، واتجاه الحرارة، وهل محتبسة بول، واسأل بنتها عن طبيعتها المعتادة."
+        },
+        {
+          en: "Then the skin: look at the sore on her back, describe its size, depth and base, keep her off it, and start a turning plan that does not fight the breathing problem.",
+          ar: "وبعدها الجلد: بص على القرحة في ضهرها، اوصف حجمها وعمقها وقاعها، بعّد الضغط عنها، وابدأ خطة تقليب مش متعارضة مع مشكلة التنفس."
+        },
+        {
+          en: "Then the catheter: ask whether it is still needed, and if it is, keep it in a closed system and send a urine sample only if the picture suggests a urinary source, not because the urine looks cloudy.",
+          ar: "وبعدها القسطرة: اسأل اذا كانت لسه محتاجة، ولو محتاجة خلّيها في نظام مغلق، وابعت عينة بول بس لو الصورة بتقول مصدر بولي، مش لأن البول عكر."
+        },
+        {
+          en: "Then document and hand over the whole picture: what you found, what you did in what order, what is pending, and what to watch.",
+          ar: "وبعدها سجّل وسلّم الصورة كلها: اللي لقيته، واللي عملته وبأي ترتيب، واللي لسه معلّق، واللي لازم يتراقب."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Starting with the pressure sore or the catheter because they are visible and quick, while the saturation of 89 waits.",
+          ar: "تبدأ بالقرحة أو القسطرة لأنهم باينين وسريعين، والتشبع 89 مستني."
+        },
+        {
+          en: "Giving the antibiotic before cultures in a patient who is stable enough for the two-minute delay, then having no organism to treat.",
+          ar: "تدي المضاد قبل المزارع في مريضة مستقرة كفاية لتأخير دقيقتين، وبعدها مفيش ميكروب تعالجه."
+        },
+        {
+          en: "Treating the cloudy urine as the explanation for everything, when the chest, the pressure and the fever are all in the same picture.",
+          ar: "تعتبر البول العكر هو تفسير كل حاجة، والصدر والضغط والحرارة كلهم في نفس الصورة."
+        },
+        {
+          en: "Calling the confusion dementia or delirium without checking glucose, pain, retention and temperature.",
+          ar: "تسمي اللخبطة خرف أو هذيان من غير ما تقيس السكر والوجع والاحتباس والحرارة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A saturation that will not hold above the target on oxygen, a respiratory rate climbing past 30, or exhaustion needs senior help now, not the next set of observations.",
+          ar: "تشبع مش ثابت فوق المستهدف على الأكسجين، أو تنفس بيزيد فوق 30، أو إنهاك، محتاج مساعدة عليا حالًا مش الملاحظات اللي بعدها."
+        },
+        {
+          en: "A systolic pressure below 90 that does not respond to the prescribed fluid, or a rising lactate, is septic shock and needs the senior team and critical care.",
+          ar: "ضغط انقباضي أقل من 90 مش مستجيب للسوائل المكتوبة، أو لاكتات بيزيد، ده صدمة تعفنية ومحتاج الفريق الكبير والعناية المركزة."
+        },
+        {
+          en: "A falling level of consciousness or new silence in a breathless patient is a pre-arrest sign and overrides every other task on the list.",
+          ar: "مستوى وعي بينزل، أو سكوت جديد في مريضة بنهجان، دي علامة قبل التوقف القلبي وبتسبق كل مهمة تانية في القايمة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does oxygen come before the antibiotic in this patient?",
+          qAr: "ليه الأكسجين قبل المضاد في المريضة دي؟",
+          a: "Because hypoxia kills in minutes and antibiotics work over hours. The order of action follows what will do harm soonest, not what will fix the underlying diagnosis.",
+          aAr: "لأن نقص الأكسجين بيقتل في دقايق والمضاد بيشتغل على مدار ساعات. ترتيب التصرف بيتبع اللي هيأذي أسرع، مش اللي هيحل التشخيص الأساسي."
+        },
+        {
+          q: "Why is cloudy urine not enough to call this a urinary infection?",
+          qAr: "ليه البول العكر مش كفاية نقول عدوى بول؟",
+          a: "Cloudy urine alone is common and non-specific, especially with a catheter. The source has to be judged with the fever, the chest findings and the cultures, not the appearance of the urine.",
+          aAr: "البول العكر لوحده شائع ومش محدد، خصوصًا مع قسطرة. المصدر بيتحدد مع الحرارة ونتايج الصدر والمزارع، مش من شكل البول."
+        },
+        {
+          q: "What does the daughter add that no observation can?",
+          qAr: "بنتها بتضيف ايه مفيش ملاحظة تقدر تضيفه؟",
+          a: "Her normal baseline. Confusion is only confusion compared with how she usually is, and that is information only someone who knows her can give.",
+          aAr: "طبيعتها المعتادة. اللخبطة مالهاش معنى إلا مقارنة بطبيعتها، ودي معلومة مفيش حد يقدر يدّيها غير اللي يعرفها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-044",
@@ -8770,6 +9227,117 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "اسأل أي هدف على المحك عند غموض السؤال"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "It is the end of a busy shift. You are about to give a 66-year-old man his intravenous antibiotic. The drug trolley has two similar ampoules, one for him and one for the patient in the next bed, and the labels are small. His identity band is partly under the bed sheet, the pump is already programmed from the last dose, and a colleague says 'just give it, it is the same one'.",
+      patientAr: "آخر شيفت مزدحم. هتدي راجل 66 سنة المضاد الوريدي بتاعه. ترولي الأدوية فيه أمبولتين متشابهين، واحدة ليه وواحدة للمريض اللي في السرير اللي جنبه، واللافتات صغيرة. سوار التعريف نصه تحت الملاية، والجهاز مبرمج من الجرعة اللي فاتت، وزميلك بيقول \"اديها وخلاص، هي هي\".",
+      vitals: [
+        {
+          label: "Patient",
+          labelAr: "المريض",
+          value: "66-year-old man, IV antibiotic due"
+        },
+        {
+          label: "Identity band",
+          labelAr: "سوار التعريف",
+          value: "partly hidden"
+        },
+        {
+          label: "Ampoules",
+          labelAr: "الأمبولات",
+          value: "two similar, small labels"
+        },
+        {
+          label: "Pump",
+          labelAr: "الجهاز",
+          value: "programmed from last dose"
+        },
+        {
+          label: "Pressure",
+          labelAr: "الضغط",
+          value: "\"just give it\""
+        }
+      ],
+      reasoningEn: "This is the shape most medication errors arrive in: two look-alikes, a hidden identifier, a pump that is already set, and someone in a hurry telling you it is fine. Nothing here is unusual, and that is exactly why it works. The five rights and two identifiers are not paperwork; they are the five seconds that turn a near miss into nothing at all.",
+      reasoningAr: "ده الشكل اللي أغلب أخطاء الأدوية بتيجي فيه: حاجتين متشابهين، تعريف مستخبي، جهاز مبرمج بالفعل، وحد مستعجل بيقولك تمام. مفيش حاجة غريبة هنا، وده بالظبط سبب إنه بينجح. الحقوق الخمسة والتعريفين مش ورق؛ هما الخمس ثواني اللي بيحولوا الخطأ اللي كان هيحصل لولا حاجة خالص.",
+      steps: [
+        {
+          en: "Stop and read the prescription against the patient, not against what the colleague said. Right patient, right drug, right dose, right route, right time.",
+          ar: "وقّف واقرأ الأمر على المريض نفسه، مش على كلام الزميل. المريض الصح، والدواء الصح، والجرعة الصح، والطريق الصح، والوقت الصح."
+        },
+        {
+          en: "Identify him with two identifiers: ask him his full name and date of birth, and read the identity band yourself, lifting the sheet to see it.",
+          ar: "عرّفه بتعريفين: اسأله اسمه الكامل وتاريخ ميلاده، واقرأ السوار بنفسك، شيل الملاية عشان تشوفه."
+        },
+        {
+          en: "Read the ampoule label yourself at the point of giving, checking the name, the dose and the expiry, and prepare it away from the other patient's ampoule so the two cannot be confused.",
+          ar: "اقرأ لافتة الأمبولة بنفسك وقت الإعطاء، راجع الاسم والجرعة وتاريخ الانتهاء، وحضّرها بعيد عن أمبولة المريض التاني عشان ما يتلخبطوش."
+        },
+        {
+          en: "Check the pump: the drug, the dose, the rate and the volume against the prescription, and reprogram it rather than trusting the last setting.",
+          ar: "راجع الجهاز: الدواء والجرعة والسرعة والكمية على الأمر، وأعد برمجته بدل ما تثق في الإعداد القديم."
+        },
+        {
+          en: "Check for allergies and for interactions with what he is already on, and check the last dose time so the interval is right.",
+          ar: "راجع الحساسية والتفاعلات مع اللي بياخده، وراجع وقت الجرعة اللي فاتت عشان الفاصل يبقى صح."
+        },
+        {
+          en: "Give it, then record the time, the dose, the site or line used and how he tolerated it, and stay with him for the first few minutes.",
+          ar: "اديها، وبعدين سجّل الوقت والجرعة والمكان أو الخط المستخدم وكيف استحمل، واقعد معاه أول كام دقيقة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Accepting a colleague's reassurance as identification, which is how the wrong patient gets the right drug.",
+          ar: "تقبل طمأنة الزميل كتعريف، وده اللي بيخلي المريض الغلط ياخد الدواء الصح."
+        },
+        {
+          en: "Reading the label after drawing up rather than before, when the ampoule is already empty and the error is already made.",
+          ar: "تقرأ اللافتة بعد السحب مش قبله، والأمبولة بقت فاضية والخطأ حصل."
+        },
+        {
+          en: "Trusting a pump that was programmed for the previous dose, or a bag someone else hung.",
+          ar: "تثق في جهاز مبرمج للجرعة اللي فاتت، أو كيس حد تاني علّقه."
+        },
+        {
+          en: "Rushing because the shift is ending, when the handover is exactly the time to slow down on the last drug round.",
+          ar: "تستعجل لأن الشيفت بيخلص، والتسليم هو بالظبط الوقت اللي تبطّئ فيه في آخر جولة أدوية."
+        }
+      ],
+      escalate: [
+        {
+          en: "If you have already given a wrong drug or dose, tell the doctor and the nurse in charge immediately, monitor the patient, and record it honestly; delay is what turns an error into harm.",
+          ar: "لو اديت دواء أو جرعة غلط بالفعل، بلّغ الدكتور ومسؤول الوردية فورًا، راقب المريض، وسجّل بصدق؛ التأخير هو اللي بيحوّل الخطأ لضرر."
+        },
+        {
+          en: "Any reaction during the dose - rash, breathlessness, a fall in blood pressure, or a sudden rise in temperature - means stop the infusion, keep the line with saline, and call for help.",
+          ar: "أي تفاعل أثناء الجرعة - طفح، نهجان، ضغط بينزل، أو حرارة بتطلع فجأة - معناه وقّف المحلول، حافظ على الخط بمحلول ملح، واطلب مساعدة."
+        },
+        {
+          en: "A near miss is reported too, not just a harm. The report is what changes the look-alike packaging or the pump setting for the next patient.",
+          ar: "الخطأ اللي كان هيحصل بيتبلّغ عنه كمان مش الضرر بس. التبليغ هو اللي بيغيّر شكل العبوات المتشابهة أو إعداد الجهاز للمريض اللي بعده."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What are the two identifiers, and why is asking the patient enough on its own?",
+          qAr: "ايه هما التعريفين، وليه السؤال لوحده مش كفاية؟",
+          a: "His full name and date of birth, checked against the identity band that you read yourself. A patient who is confused or drowsy may answer for someone else, and the band is the record.",
+          aAr: "اسمه الكامل وتاريخ ميلاده، مقارنين بالسوار اللي انت قرأته بنفسك. المريض المشوش أو النعسان ممكن يجاوب على حد تاني، والسوار هو السجل."
+        },
+        {
+          q: "Why does the label get read at the point of giving rather than when you collect it?",
+          qAr: "ليه اللافتة تتقرأ وقت الإعطاء مش وقت الاستلام؟",
+          a: "Because the error usually happens between collecting and giving, and reading it in your hand at the bedside is the last chance to catch it.",
+          aAr: "لأن الخطأ غالبًا بيحصل بين الاستلام والإعطاء، وقراءتها في إيدك جنب السرير آخر فرصة تكتشفه."
+        },
+        {
+          q: "What makes a near miss worth reporting when nobody was harmed?",
+          qAr: "ايه اللي بيخلي الخطأ اللي ما حصلش يستاهل تبليغ وهو محدش اتأذى؟",
+          a: "It is the free lesson. The same look-alike packaging and the same programmed pump will be there tomorrow, and the report is what changes them.",
+          aAr: "ده الدرس المجاني. نفس العبوات المتشابهة ونفس الجهاز المبرمج هيكونوا موجودين بكرة، والتبليغ هو اللي بيغيّرهم."
+        }
+      ]
+    }
   }
 ];
