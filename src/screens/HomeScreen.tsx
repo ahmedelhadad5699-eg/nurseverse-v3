@@ -7,15 +7,14 @@ import SideDrawer from '../components/SideDrawer';
 import { DECK_INDEX, LESSON_INDEX, QUIZ_INDEX } from '../data/catalog-index';
 import { DISEASES } from '../data/diseases';
 import { FORUM_POSTS } from '../data/forum';
-import { TOTAL_CURRICULUM_LESSONS } from '../data/curriculum';
+import { TOTAL_CURRICULUM_LESSONS } from '../data/curriculum/levels';
 import { useProgressOptional } from '../state/ProgressContext';
 import { useProfileOptional, initials } from '../state/ProfileContext';
 import { useShellCounts } from '../state/useShellCounts';
 import { dayString, dueByDeck, dueCards } from '../agents/studyCoach';
 import { computeStreak, nextAction } from '../agents/progressAgent';
 import { nextUnattemptedSet } from '../utils/quizStates';
-import { buildLevelRows, currentLevelOf } from './LearningPathScreen';
-import { quizKind } from './QuizzesScreen';
+import { buildLevelRows, currentLevelOf, quizKind } from '../utils/pathRows';
 import { Screen, Glass, Hero, CTA, Ring, Stat, Tile, Pill, Logo, Mascot, UI } from '../ui/kit2';
 
 type AppNavigation = NavigationProp<

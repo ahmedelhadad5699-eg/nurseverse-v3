@@ -54,10 +54,15 @@ describe('AppNavigator', () => {
     expect(typeof AppNavigator).toBe('function');
   });
 
-  it('renders the Welcome splash when started without a signed-in profile', () => {
+  it('renders the Welcome splash when started without a signed-in profile', async () => {
     let renderer: { root: Parameters<typeof allRenderedText>[0]; toJSON: () => unknown; unmount: () => void } | null = null;
-    TestRenderer.act(() => {
+    await TestRenderer.act(async () => {
       renderer = TestRenderer.create(<AppNavigator initialRouteName="Welcome" />);
+    });
+    // A lazy screen resolves through a dynamic import, which settles on a
+    // macrotask; give the Suspense boundary a real tick to flush.
+    await TestRenderer.act(async () => {
+      await new Promise((resolve) => setTimeout(resolve, 0));
     });
     expect(renderer).not.toBeNull();
     expect(renderer!.toJSON()).not.toBeNull();
@@ -70,9 +75,9 @@ describe('AppNavigator', () => {
     });
   });
 
-  it('renders without crashing and lands on the Home tab', () => {
+  it('renders without crashing and lands on the Home tab', async () => {
     let renderer: { root: Parameters<typeof allRenderedText>[0]; toJSON: () => unknown; unmount: () => void } | null = null;
-    TestRenderer.act(() => {
+    await TestRenderer.act(async () => {
       renderer = TestRenderer.create(<AppNavigator />);
     });
     expect(renderer).not.toBeNull();
