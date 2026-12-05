@@ -167,10 +167,11 @@ describe('CLOSE screens render with their fixes', () => {
     expect(texts).toContain('Level 1 · Fundamentals of Nursing Practice');
     expect(texts).toContain('Level 15 · Emergency, Trauma & Critical Care');
     expect(texts).toContain('Level 18 · Advanced, Global & Professional Nursing Practice');
-    // Per-level totals come from the 718-lesson index, not the 25 full lessons.
-    expect(texts.join(' ')).toMatch(/0\/30 lessons/);
+    // Per-level totals are the lessons that actually open in each level.
+    expect(texts.join(' ')).toMatch(/0\/32 lessons/);
+    expect(texts.join(' ')).toMatch(/0\/45 lessons/);
     expect(texts.join(' ')).toMatch(/0\/44 lessons/);
-    expect(texts.join(' ')).toMatch(/0 of 718 lessons/);
+    expect(texts.join(' ')).toMatch(/0 of 751 lessons/);
     // Each level offers its indexed lessons on demand (collapsed by default).
     expect(texts.join(' ')).toMatch(/Show all 30 indexed lessons/);
     expect(texts.join(' ')).toMatch(/Show all 44 indexed lessons/);

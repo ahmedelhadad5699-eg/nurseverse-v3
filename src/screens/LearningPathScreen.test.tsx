@@ -8,15 +8,23 @@ import TestRenderer from 'react-test-renderer';
 import LearningPathScreen, { buildLevelRows, currentLevelOf } from './LearningPathScreen';
 import { ProgressProvider } from '../state/ProgressContext';
 import { ProfileProvider } from '../state/ProfileContext';
-import { TOTAL_CURRICULUM_LESSONS } from '../data/curriculum';
+import { TOTAL_LESSONS } from '../data/catalog-index';
+import { buildLevelRows as buildHomeLevelRows } from '../utils/pathRows';
 
 describe('LearningPathScreen data', () => {
   it('has 18 levels with real lesson totals and the first level current on a fresh profile', () => {
     const rows = buildLevelRows(new Set());
     expect(rows).toHaveLength(18);
-    expect(rows.reduce((n, r) => n + r.total, 0)).toBe(TOTAL_CURRICULUM_LESSONS);
+    // Same source as the home screen: the lessons that actually open.
+    expect(rows.reduce((n, r) => n + r.total, 0)).toBe(TOTAL_LESSONS);
+    expect(rows[0].total).toBe(45);
     expect(currentLevelOf(rows)?.level).toBe(1);
     expect(rows.every((r) => r.done === 0 && r.pct === 0)).toBe(true);
+  });
+  it('shows the same per-level totals as the home screen', () => {
+    const path = buildLevelRows(new Set());
+    const home = buildHomeLevelRows(new Set());
+    expect(path.map((r) => [r.level, r.total])).toEqual(home.map((r) => [r.level, r.total]));
   });
   it('moves the current level past a level whose lessons are all complete', () => {
     const l1 = buildLevelRows(new Set())[0];

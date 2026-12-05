@@ -43,12 +43,16 @@ export function buildLevelRows(completed: ReadonlySet<string>): LevelRow[] {
     const drafts = curriculumLessonsByLevel(lv.number).filter((d) => !full.some((f) => f.id === d.id));
     const done = full.filter((l) => completed.has(l.id)).length;
     const next = [...full, ...drafts].find((l) => !completed.has(l.id));
+    // A level's size is the lessons that actually open in it, read from the
+    // same index the home screen uses — not the curriculum-table target, so
+    // both screens show one number and a learner can reach 100%.
+    const total = full.length + drafts.length;
     return {
       level: lv.number,
       title: lv.title,
       done,
-      total: lv.lessonCount,
-      pct: lv.lessonCount === 0 ? 0 : Math.round((done / lv.lessonCount) * 100),
+      total,
+      pct: total === 0 ? 0 : Math.round((done / total) * 100),
       quizSets: QUIZ_INDEX.filter((q) => q.level === lv.number).length,
       cases: CLINICAL_CASES.filter((c) => c.level === lv.number).length,
       nextLessonId: next?.id,

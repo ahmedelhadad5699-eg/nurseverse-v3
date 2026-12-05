@@ -2,9 +2,8 @@ import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
-import { LESSON_INDEX, lessonMeta } from '../data/catalog-index';
+import { LESSON_INDEX, TOTAL_LESSONS, lessonMeta } from '../data/catalog-index';
 import {
-  CURRICULUM_LESSONS,
   CURRICULUM_LEVELS,
   curriculumLessonsByLevel,
 } from '../data/curriculum';
@@ -37,15 +36,16 @@ export default function LessonsScreen({ navigation }: LessonsScreenProps) {
   const [expandedLevels, setExpandedLevels] = useState<Set<number>>(new Set());
 
   // The 18 curriculum levels (Master Command §3) are the backbone of the
-  // Learning Path. Per-level totals come from the 718-lesson index; the
-  // full-content lessons (25 today) are the ones a learner can open now.
-  // Draft index lessons are never rendered all at once — each level group
-  // expands on demand (max 44 rows), per the Master Command §20 rule.
+  // Learning Path. Per-level totals are the lessons that actually open in
+  // that level, straight from LESSON_INDEX, so this screen and the home
+  // screen can never disagree about a level's size. Draft index lessons are
+  // never rendered all at once — each level group expands on demand, per the
+  // Master Command §20 rule.
   const levelStats = useMemo(() => {
     return CURRICULUM_LEVELS.map((curriculumLevel) => {
       const full = LESSON_INDEX.filter((l) => l.level === curriculumLevel.number);
       const done = full.filter((l) => completedLessonIds.has(l.id)).length;
-      const total = curriculumLevel.lessonCount;
+      const total = full.length;
       return {
         level: curriculumLevel.number,
         levelId: curriculumLevel.id,
@@ -58,7 +58,7 @@ export default function LessonsScreen({ navigation }: LessonsScreenProps) {
     });
   }, [completedLessonIds]);
 
-  const totalIndexed = CURRICULUM_LESSONS.length; // 718 (owner decision: see levels.ts header)
+  const totalIndexed = TOTAL_LESSONS;
   const overallDone = completedLessonIds.size;
   const overallPct =
     totalIndexed === 0 ? 0 : Math.round((overallDone / totalIndexed) * 100);
@@ -257,7 +257,7 @@ export default function LessonsScreen({ navigation }: LessonsScreenProps) {
                     {`Level ${stat.level} · ${stat.levelName}`}
                   </Text>
                   <Text style={styles.groupSub}>
-                    {`${lp.done}/${lp.total} lessons · ${lp.pct}% complete · ${groupStatus} · ${lp.full} with full content`}
+                    {`${lp.done}/${lp.total} lessons · ${lp.pct}% complete · ${groupStatus}`}
                   </Text>
                   <View style={styles.barTrack}>
                     <View style={[styles.barFill, { width: `${lp.pct}%` }]} />
