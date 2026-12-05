@@ -58,6 +58,44 @@ export const LESSONS: Lesson[] = [
           'Accurate documentation is a professional and legal duty',
         ],
       },
+      {
+        title: 'The nursing process: ADPIE',
+        titleAr: 'العملية التمريضية: التقييم والتشخيص والتخطيط والتنفيذ والتقييم النهائي',
+        draft: true,
+        bodyEn:
+          'Nurses organise care with a five-step cycle. Assessment: gather data through interview, examination and records. Diagnosis: identify the human responses that nursing can treat, such as pain, anxiety or risk of falls. Planning: set goals that are specific and measurable, and choose interventions. Implementation: carry out the plan and document it. Evaluation: check whether the goals were met and revise the plan. The cycle never really ends, because each evaluation starts a new assessment.',
+        bodyAr:
+          'العملية التمريضية دورة من خمس خطوات: التقييم بجمع البيانات، ثم التشخيص التمريضي للاستجابات التي يمكن للتمريض علاجها، ثم التخطيط بأهداف قابلة للقياس، ثم التنفيذ والتوثيق، ثم التقييم النهائي ومراجعة الخطة. الدورة لا تنتهي فعلياً لأن كل تقييم نهائي يبدأ تقييماً جديداً.',
+        keyPoints: [
+          'ADPIE: Assess, Diagnose, Plan, Implement, Evaluate',
+          'Goals must be specific and measurable',
+          'Every evaluation restarts the cycle',
+        ],
+        keyPointsAr: [
+          'الخطوات الخمس: التقييم، التشخيص، التخطيط، التنفيذ، التقييم النهائي',
+          'الأهداف يجب أن تكون محددة وقابلة للقياس',
+          'كل تقييم نهائي يعيد بدء الدورة',
+        ],
+      },
+      {
+        title: 'A short history of modern nursing',
+        titleAr: 'نبذة قصيرة عن تاريخ التمريض الحديث',
+        draft: true,
+        bodyEn:
+          'Modern professional nursing grew out of the work of Florence Nightingale, who showed during the Crimean War that clean wards, fresh air and organised care save lives, and who later opened a nursing school at St Thomas\' Hospital in London in 1860. Since then nursing has moved from apprenticeship to a licensed, evidence-based profession with its own research, degrees and codes of ethics. Knowing this history matters: registration, standards and continuing education exist to protect the public.',
+        bodyAr:
+          'نشأ التمريض المهني الحديث مع فلورنس نايتينجيل التي أثبتت في حرب القرم أن النظافة والتهوية والرعاية المنظمة تنقذ الأرواح، ثم افتتحت مدرسة للتمريض في مستشفى سانت توماس بلندن عام 1860. ومنذ ذلك الحين تحول التمريض من تدريب بالممارسة إلى مهنة مرخّصة قائمة على الدليل لها أبحاثها ودرجاتها العلمية ومدونات أخلاقها.',
+        keyPoints: [
+          'Florence Nightingale founded modern nursing in the 19th century',
+          'Nursing is now a licensed, evidence-based profession',
+          'Registration and standards exist to protect the public',
+        ],
+        keyPointsAr: [
+          'فلورنس نايتينجيل أسست التمريض الحديث في القرن التاسع عشر',
+          'التمريض اليوم مهنة مرخّصة قائمة على الدليل',
+          'الترخيص والمعايير موجودان لحماية الجمهور',
+        ],
+      },
     ],
   },
   {
@@ -175,6 +213,44 @@ export const LESSONS: Lesson[] = [
           'Every nursing action has an anatomical or physiological reason',
         ],
       },
+      {
+        title: 'From cells to systems',
+        titleAr: 'من الخلايا إلى الأجهزة',
+        draft: true,
+        bodyEn:
+          'The body is built in levels of rising complexity. Cells are the smallest living units; similar cells form tissues (epithelial, connective, muscle and nervous); tissues form organs such as the heart or kidney; organs work together in systems — cardiovascular, respiratory, nervous, digestive, urinary, musculoskeletal, endocrine, immune and reproductive. Two ideas explain most of physiology: structure fits function (thin alveolar walls for gas exchange, thick ventricular muscle for pumping), and every system depends on the others, so disease in one shows up in the rest.',
+        bodyAr:
+          'يُبنى الجسم في مستويات متصاعدة التعقيد: الخلية أصغر وحدة حية، والخلايا المتشابهة تكوّن الأنسجة (الطلائية والضامة والعضلية والعصبية)، والأنسجة تكوّن الأعضاء كالقلب والكلى، وتعمل الأعضاء معاً في أجهزة — القلب والأوعية والتنفس والعصبي والهضمي والبولي والعضلي الهيكلي والغدد الصماء والمناعي والتناسلي. فكرتان تفسران معظم الفسيولوجيا: البنية تناسب الوظيفة، وكل جهاز يعتمد على غيره فمرض واحد منها يظهر في الباقي.',
+        keyPoints: [
+          'Cell, tissue, organ, system: the body\'s levels of organisation',
+          'Structure fits function at every level',
+          'Systems are interdependent — one failing affects the rest',
+        ],
+        keyPointsAr: [
+          'الخلية فالنسيج فالعضو فالجهاز: مستويات تنظيم الجسم',
+          'البنية تناسب الوظيفة في كل مستوى',
+          'الأجهزة مترابطة وخلل أحدها يؤثر في الباقي',
+        ],
+      },
+      {
+        title: 'Homeostasis and why nurses watch it',
+        titleAr: 'الاتزان الداخلي ولماذا يراقبه الممرض',
+        draft: true,
+        bodyEn:
+          'Homeostasis is the body\'s constant work of holding internal conditions — temperature, glucose, pH, blood pressure, fluid and oxygen — inside narrow safe ranges. Most control loops are negative feedback: a sensor detects a change, a control centre compares it with the set point, and an effector reverses it, as when sweating cools a fever or insulin lowers blood glucose. Vital signs are the nurse\'s window into these loops: a rising temperature, pulse or respiratory rate is often the first measurable sign that homeostasis is failing, hours before a crisis.',
+        bodyAr:
+          'الاتزان الداخلي هو عمل الجسم المستمر لإبقاء الظروف الداخلية — الحرارة والسكر والحموضة والضغط والسوائل والأكسجين — ضمن نطاقات آمنة ضيقة. معظم حلقات التحكم تغذية راجعة سلبية: مستشعر يكشف التغير ومركز تحكم يقارنه بنقطة الضبط ومؤثر يعكسه. العلامات الحيوية نافذة الممرض على هذه الحلقات: ارتفاع الحرارة أو النبض أو معدل التنفس غالباً أول علامة قابلة للقياس على فشل الاتزان قبل الأزمة بساعات.',
+        keyPoints: [
+          'Homeostasis keeps internal conditions in narrow safe ranges',
+          'Negative feedback: sensor, control centre, effector',
+          'Vital signs are the earliest window into failing homeostasis',
+        ],
+        keyPointsAr: [
+          'الاتزان يُبقي الظروف الداخلية في نطاقات آمنة ضيقة',
+          'التغذية الراجعة السلبية: مستشعر ومركز تحكم ومؤثر',
+          'العلامات الحيوية أول نافذة على فشل الاتزان',
+        ],
+      },
     ],
   },
   {
@@ -279,6 +355,44 @@ export const LESSONS: Lesson[] = [
           'Review every line and catheter daily and remove it as soon as possible',
         ],
       },
+      {
+        title: 'Breaking the chain in practice',
+        titleAr: 'كسر السلسلة عملياً',
+        draft: true,
+        bodyEn:
+          'Every link of the chain of infection has a matching defence. Infectious agent: sterilise and disinfect equipment and treat infections promptly. Reservoir: keep the environment clean and cover wounds. Portal of exit and entry: cover coughs, care for skin and mucous membranes, and use aseptic technique for every invasive device. Mode of transmission: hand hygiene before and after every contact, plus gloves, gowns and masks matched to the route. Susceptible host: protect with vaccination, good nutrition and by removing lines and catheters as soon as they are no longer needed.',
+        bodyAr:
+          'لكل حلقة في سلسلة العدوى دفاع يقابلها. العامل المعدي: تعقيم الأدوات وعلاج العدوى مبكراً. المستودع: بيئة نظيفة وتغطية الجروح. بوابتا الخروج والدخول: تغطية السعال والعناية بالجلد والأغشية المخاطية وتقنية معقمة لكل جهاز غازٍ. طريقة الانتقال: نظافة اليدين قبل وبعد كل ملامسة مع قفازات وأردية وكمامات تناسب الطريق. المضيف المعرض: التطعيم والتغذية الجيدة وإزالة القساطر فور عدم الحاجة إليها.',
+        keyPoints: [
+          'Each link of the chain has a matching defence',
+          'Hand hygiene and aseptic technique break transmission',
+          'Remove invasive devices as soon as they are not needed',
+        ],
+        keyPointsAr: [
+          'لكل حلقة دفاع يقابلها',
+          'نظافة اليدين والتقنية المعقمة تقطعان الانتقال',
+          'أزل الأجهزة الغازية فور عدم الحاجة إليها',
+        ],
+      },
+      {
+        title: 'Healthcare-associated infections',
+        titleAr: 'العدوى المرتبطة بالرعاية الصحية',
+        draft: true,
+        bodyEn:
+          'Infections picked up during care are common and largely preventable. The big four are central-line bloodstream infections, catheter-associated urinary tract infections, surgical site infections and ventilator-associated pneumonia; Clostridioides difficile diarrhoea follows antibiotic disruption of gut flora. Prevention comes in bundles: insert devices only when needed, use maximal sterile precautions for central lines, secure and check catheters daily, elevate the head of the bed for ventilated patients, and review every device every day with one question — can it come out today?',
+        bodyAr:
+          'العدوى المكتسبة أثناء الرعاية شائعة ويمكن الوقاية منها إلى حد كبير. الأربعة الكبرى: عدوى مجرى الدم المرتبطة بالقسطرة المركزية، وعدوى المسالك البولية المرتبطة بالقسطرة، وعدوى موقع الجراحة، والالتهاب الرئوي المرتبط بالتنفس الصناعي، ويأتي إسهال كلوستريديوديس ديفيسيل بعد اضطراب المضادات الحيوية لفلورا الأمعاء. الوقاية حزم إجراءات: لا تُدخل الأجهزة إلا عند الحاجة، واحتياطات تعقيم قصوى للقساطر المركزية، وفحص يومي، ورفع رأس السرير لمرضى التنفس الصناعي، وسؤال يومي: هل يمكن إزالته اليوم؟',
+        keyPoints: [
+          'The big four: CLABSI, CAUTI, SSI and ventilator-associated pneumonia',
+          'Antibiotics can trigger C. difficile diarrhoea',
+          'Daily device review: can it come out today?',
+        ],
+        keyPointsAr: [
+          'الأربعة الكبرى: عدوى القسطرة المركزية والمسالك البولية وموقع الجراحة والالتهاب الرئوي',
+          'المضادات الحيوية قد تسبب إسهال كلوستريديوديس ديفيسيل',
+          'مراجعة يومية للجهاز: هل يمكن إزالته اليوم؟',
+        ],
+      },
     ],
   },
   {
@@ -329,6 +443,44 @@ export const LESSONS: Lesson[] = [
           'Match PPE to the exposure risk',
           'Remove PPE without self-contamination, then clean hands',
           'Never recap needles; report sharps injuries immediately',
+        ],
+      },
+      {
+        title: 'The five moments for hand hygiene',
+        titleAr: 'اللحظات الخمس لنظافة اليدين',
+        draft: true,
+        bodyEn:
+          'The WHO defines five moments when hand hygiene protects patients: (1) before touching the patient, (2) before a clean or aseptic procedure, (3) after body fluid exposure risk, (4) after touching the patient, and (5) after touching the patient\'s surroundings. Alcohol-based hand rub is the default for routine care — twenty to thirty seconds, covering all surfaces until dry — while soap and water is required when hands are visibly soiled or after caring for a patient with suspected or confirmed spore-forming infection such as Clostridioides difficile.',
+        bodyAr:
+          'تحدد منظمة الصحة العالمية خمس لحظات تحمي فيها نظافة اليدين المرضى: قبل لمس المريض، وقبل إجراء نظيف أو معقم، وبعد خطر التعرض لسوائل الجسم، وبعد لمس المريض، وبعد لمس محيط المريض. المطهر الكحولي هو الافتراضي للرعاية الروتينية لعشرين إلى ثلاثين ثانية حتى يجف، والماء والصابون واجبان عند اتساخ اليدين ظاهرياً أو بعد رعاية مريض بعدوى بوغية مثل كلوستريديوديس ديفيسيل.',
+        keyPoints: [
+          'Five moments: before patient, before aseptic task, after fluids, after patient, after surroundings',
+          'Alcohol rub for routine care; soap and water for visible soil or spores',
+          'Rub all surfaces until dry — about 20-30 seconds',
+        ],
+        keyPointsAr: [
+          'اللحظات الخمس: قبل المريض وقبل الإجراء المعقم وبعد السوائل وبعد المريض وبعد المحيط',
+          'الكحول للروتين والماء والصابون للاتساخ الظاهر أو الأبواغ',
+          'افرك كل الأسطح حتى يجف المحلول',
+        ],
+      },
+      {
+        title: 'Gloves, gowns and sharps safety',
+        titleAr: 'القفازات والأردية وسلامة الأدوات الحادة',
+        draft: true,
+        bodyEn:
+          'Gloves are for one task on one patient, then off and hand hygiene — they are not a substitute for clean hands, and wearing the same pair between tasks spreads infection. Gowns, masks and eye protection are chosen by anticipating what will splash or spray, not by habit. Sharps injuries carry bloodborne risk: never recap a used needle, activate the safety device, drop it straight into a sharps container at the point of use, and report any injury immediately so post-exposure care can start.',
+        bodyAr:
+          'القفازات لمهمة واحدة لمريض واحد ثم تُخلع مع نظافة اليدين — ليست بديلاً عن اليدين النظيفتين، وارتداء الزوج نفسه بين المهام ينشر العدوى. الأردية والكمامات وواقيات العين تُختار بتوقع ما قد يتناثر لا بالعادة. إصابات الأدوات الحادة تحمل خطر العدوى المنقولة بالدم: لا تُعد تغطية الإبرة المستعملة أبداً، وفعّل جهاز الأمان، وألقها فوراً في حاوية الأدوات الحادة، وأبلغ عن أي إصابة فوراً لبدء رعاية ما بعد التعرض.',
+        keyPoints: [
+          'One pair of gloves, one task, one patient — then hand hygiene',
+          'Choose PPE by anticipated exposure, not habit',
+          'Never recap a used needle; report sharps injuries at once',
+        ],
+        keyPointsAr: [
+          'زوج قفازات واحد لمهمة واحدة لمريض واحد ثم نظافة اليدين',
+          'اختر واقياتك حسب التعرض المتوقع لا بالعادة',
+          'لا تُعد تغطية الإبرة أبداً وأبلغ فوراً عن الإصابات',
         ],
       },
     ],
@@ -392,6 +544,44 @@ export const LESSONS: Lesson[] = [
         keyPoints: [
           'Report new murmurs, irregular rhythm, pulse deficit or chest pain immediately',
           'Document the finding, site, rate and rhythm',
+        ],
+      },
+      {
+        title: 'Listening systematically',
+        titleAr: 'الاستماع بانتظام',
+        draft: true,
+        bodyEn:
+          'Auscultate in a quiet room with the patient leaning forward or on the left side, and move through the four valve areas in order: aortic (right second intercostal space), pulmonic (left second), tricuspid (left lower sternal border) and mitral (the apex, fifth intercostal space, mid-clavicular line). S1 marks the atrioventricular valves closing at the start of systole; S2 marks the semilunar valves closing at the start of diastole. An S3 gallop after S2 suggests volume overload or heart failure; a murmur is turbulent flow and is described by timing, location and grade. Always listen before you palpate or percuss — noise from your hands hides faint sounds.',
+        bodyAr:
+          'أصغِ في غرفة هادئة والمريض مائل للأمام أو على جانبه الأيسر، وتنقل بين مناطق الصمامات الأربع بالترتيب: الأبهري (الوربي الثاني الأيمن)، والرئوي (الثاني الأيسر)، وثلاثي الشرفات (الحافة القصية السفلى اليسرى)، والتاجي (القمة، الوربي الخامس على خط الترقوة الأوسط). S1 إغلاق الصمامات الأذينية البطينية بدء الانقباض، وS2 إغلاق الصمامات الهلالية بدء الانبساط. صوت S3 بعد S2 يوحي بفرط الحجم أو فشل القلب. أصغِ دائماً قبل الجس أو القرع — فضجيج يديك يخفي الأصوات الخافتة.',
+        keyPoints: [
+          'Four areas: aortic, pulmonic, tricuspid, mitral (apex)',
+          'S1 closes AV valves; S2 closes semilunar valves',
+          'S3 after S2 suggests volume overload or heart failure',
+        ],
+        keyPointsAr: [
+          'أربع مناطق: الأبهري والرئوي وثلاثي الشرفات والتاجي',
+          'S1 إغلاق الصمامات الأذينية البطينية وS2 إغلاق الهلالية',
+          'S3 بعد S2 يوحي بفرط الحجم أو فشل القلب',
+        ],
+      },
+      {
+        title: 'Assessing pulses',
+        titleAr: 'تقييم النبضات',
+        draft: true,
+        bodyEn:
+          'Feel rate, rhythm and strength, and always compare both sides. Rate and rhythm over a full minute when irregular; strength on a 0 to 4+ scale, from absent (0) through weak (1+), normal (2+), strong (3+) to bounding (4+). The radial pulse screens the arm; the carotid is the one to find in collapse; the femoral, popliteal, posterior tibial and dorsalis pedis map the leg — cold feet with lost pedal pulses is an emergency of arterial supply, not a warm blanket problem. In atrial fibrillation the radial pulse misses beats the heart actually makes, so pair it with apical listening.',
+        bodyAr:
+          'اجس المعدل والنظم والقوة وقارن الجانبين دائماً. المعدل والنظم لدقيقة كاملة عند عدم الانتظام، والقوة على مقياس من 0 إلى 4+ من الغائب إلى الضعيف فالطبيعي فالقوي فالواثب. النبض الكعبري يفحص الذراع، والسباتي هو المطلوب عند الانهيار، والفخذي والأنسبلي والظنبوبي الخلفي وظهر القدم يرسمون خريطة الساق — قدمان باردتان مع نبض مفقود حالة طارئة في التروية الشريانية لا مشكلة تدفئة. في الرجفان الأذيني يفوّت النبض الكعبري ضربات حقيقية فقارنه بالإصغاء القمّي.',
+        keyPoints: [
+          'Rate, rhythm, strength (0 to 4+), and compare sides',
+          'Cold foot with lost pedal pulse is a vascular emergency',
+          'In atrial fibrillation, compare radial with apical',
+        ],
+        keyPointsAr: [
+          'المعدل والنظم والقوة (0 إلى 4+) وقارن الجانبين',
+          'قدم باردة بنبض مفقود حالة وعائية طارئة',
+          'في الرجفان الأذيني قارن الكعبري بالقمّي',
         ],
       },
     ],
@@ -496,6 +686,44 @@ export const LESSONS: Lesson[] = [
           'High-alert drugs (insulin, heparin, opioids) need independent double-checks',
           'Naloxone → opioids · Protamine → heparin · Vitamin K → warfarin',
           'Never push IV potassium as a bolus — infusion pump only',
+        ],
+      },
+      {
+        title: 'The six rights in practice',
+        titleAr: 'الحقوق الست عملياً',
+        draft: true,
+        bodyEn:
+          'The six rights are a moment-by-moment discipline, not a slogan. Right patient: two identifiers, checked against the wristband, every time. Right drug: compare the label with the order three times — when you pick it up, when you prepare it, and at the bedside. Right dose: recalculate anything unusual and have weight-based or high-alert doses independently double-checked. Right route: a wrong-route error can kill, so never force an oral liquid into an IV line. Right time and right documentation: give as scheduled and record immediately after, never before. Any near-miss is a report, not a secret.',
+        bodyAr:
+          'الحقوق الست انضباط لحظة بلحظة لا شعار. المريض الصحيح: معرّفان يطابقان سوار المعصم في كل مرة. الدواء الصحيح: قارن الملصق بالأمر ثلاث مرات — عند التقاطه وعند تحضيره وعند سرير المريض. الجرعة الصحيحة: أعد حساب أي شيء غير معتاد وافحص الجرعات عالية الخطورة بمراجعة مستقلة. طريقة الإعطاء الصحيحة: خطأ الطريق قد يقتل. الوقت الصحيح والتوثيق الصحيح: أعطِ كما هو مجدول وسجّل فوراً بعد الإعطاء لا قبله. وأي خطأ كاد يقع هو بلاغ لا سر.',
+        keyPoints: [
+          'Two patient identifiers, checked at the bedside, every time',
+          'Check the drug label against the order three times',
+          'Document after giving, never before',
+        ],
+        keyPointsAr: [
+          'معرّفان للمريض عند السرير في كل مرة',
+          'قارن ملصق الدواء بالأمر ثلاث مرات',
+          'وثّق بعد الإعطاء لا قبله',
+        ],
+      },
+      {
+        title: 'High-alert medications',
+        titleAr: 'الأدوية عالية الخطورة',
+        draft: true,
+        bodyEn:
+          'Some drugs injure badly when they err, so they carry extra safeguards. Insulin, anticoagulants, opioids, concentrated potassium and chemotherapy top the list. Standard defences include independent double checks by two clinicians before administration, standardised concentrations, smart-pump limits, and never storing concentrated potassium in ward stock. For insulin, confirm the type and the recent glucose; for anticoagulants, the latest laboratory values; for opioids, sedation and respiratory rate. If anything about a high-alert dose feels wrong, stop — the pause is the safety net working.',
+        bodyAr:
+          'بعض الأدوية تؤذي بشدة عند الخطأ فيها فتحمل ضمانات إضافية، وعلى رأسها الإنسولين ومضادات التجلط والأفيونات والبوتاسيوم المركز والعلاج الكيميائي. الضمانات القياسية: فحص مزدوج مستقل من ممارسَين قبل الإعطاء، وتركيزات قياسية، وحدود المضخات الذكية، وعدم تخزين البوتاسيوم المركز في الجناح. للإنسولين أكّد النوع وسكر الدم الحديث، ولمضادات التجلط آخر التحاليل، وللأفيونات التهوية ومعدل التنفس. إذا شعرت أن شيئاً ما خطأ فتوقف — التوقف هو شبكة الأمان وهي تعمل.',
+        keyPoints: [
+          'High-alert list: insulin, anticoagulants, opioids, concentrated potassium, chemotherapy',
+          'Independent double checks before giving high-alert drugs',
+          'If a dose feels wrong, stop and check',
+        ],
+        keyPointsAr: [
+          'القائمة عالية الخطورة: الإنسولين ومضادات التجلط والأفيونات والبوتاسيوم المركز والعلاج الكيميائي',
+          'فحص مزدوج مستقل قبل إعطاء الأدوية عالية الخطورة',
+          'إن بدت الجرعة خطأ فتوقف وتحقق',
         ],
       },
     ],

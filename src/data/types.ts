@@ -9,6 +9,8 @@ export interface LessonSection {
   bodyAr: string;
   keyPoints: string[];
   keyPointsAr?: string[];
+  /** New clinical text awaiting clinician review: shown with a DRAFT badge, never as approved content. */
+  draft?: boolean;
 }
 
 export interface Lesson {

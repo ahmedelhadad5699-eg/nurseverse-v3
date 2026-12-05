@@ -62,6 +62,44 @@ export const WAVE2_TRACKS_B: SpecialtyTrack[] = [
               'الوزن اليومي وتوازن السوائل الدقيق عمل تمريضي',
             ],
           },
+          {
+            title: 'Key electrolytes and what imbalance looks like',
+            titleAr: 'الشوارد الأساسية وكيف يبدو اختلالها',
+            draft: true,
+            bodyEn:
+              'Four electrolytes dominate daily nursing decisions. Sodium (135-145 mmol/L) drives water balance and brain function: rapid shifts cause confusion and seizures. Potassium (3.5-5.0 mmol/L) drives the heart: high potassium can cause peaked T waves and fatal arrhythmia, low potassium causes weakness and flattened T waves. Calcium and magnesium matter for muscle, nerves and rhythm. Symptoms are often vague — weakness, cramps, palpitations, confusion — so the laboratory value and the ECG, not the complaint alone, guide urgency.',
+            bodyAr:
+              'أربع شوارد تهيمن على القرارات اليومية. الصوديوم (135-145 مليمول/لتر) يقود توازن الماء ووظيفة الدماغ، وتغيراته السريعة تسبب تشوشاً ونوبات. البوتاسيوم (3.5-5.0) يقود القلب: ارتفاعه قد يسبب موجات T مدببة وعدم انتظام قاتل، وانخفاضه ضعفاً وتسطح الموجات. الكالسيوم والمغنيسيوم مهمان للعضلات والأعصاب والنظم. الأعراض غالباً غامضة لذا القيمة المخبرية ورسم القلب هما ما يحددان الاستعجال لا الشكوى وحدها.',
+            keyPoints: [
+              'Sodium 135-145, potassium 3.5-5.0 mmol/L',
+              'High potassium can be fatal — watch the ECG',
+              'Symptoms are vague; labs and ECG guide urgency',
+            ],
+            keyPointsAr: [
+              'الصوديوم 135-145 والبوتاسيوم 3.5-5.0 مليمول/لتر',
+              'ارتفاع البوتاسيوم قد يكون قاتلاً — راقب رسم القلب',
+              'الأعراض غامضة والمختبر ورسم القلب يحددان الاستعجال',
+            ],
+          },
+          {
+            title: 'Urine output as an early warning',
+            titleAr: 'كمية البول كإنذار مبكر',
+            draft: true,
+            bodyEn:
+              'The kidney reports trouble before most organs do. Oliguria — urine output below 0.5 mL per kilogram per hour — is an early sign of poor perfusion or acute kidney injury and should always trigger escalation, not just observation. Accurate intake and output charts, daily weights (a litre of fluid is a kilogram) and awareness of nephrotoxic drugs such as NSAIDs, aminoglycosides and contrast dye let nurses protect renal function. Compare everything with the patient\'s baseline: a creatinine that doubled from last week matters even inside the reference range.',
+            bodyAr:
+              'الكلى تعلن الخطر قبل معظم الأعضاء. قلة البول — أقل من 0.5 مل/كغ/ساعة — علامة مبكرة على ضعف التروية أو إصابة كلوية حادة ويجب أن تستدعي التصعيد لا المراقبة فقط. سجلات المدخول والمخرج الدقيقة والوزن اليومي (لتر السوائل يساوي كيلوغراماً) والوعي بالأدوات السامة للكلى كمضادات الالتهاب والأمينوجليكوزيدات وصبغة التباين تحمي الوظيفة الكلوية. قارن كل شيء بخط الأساس: كرياتينين تضاعف عن الأسبوع الماضي مهم حتى داخل النطاق المرجعي.',
+            keyPoints: [
+              'Oliguria is < 0.5 mL/kg/h — escalate it',
+              'Daily weight: one kilogram is about one litre of fluid',
+              'Know nephrotoxic drugs and compare with baseline',
+            ],
+            keyPointsAr: [
+              'قلة البول أقل من 0.5 مل/كغ/ساعة وتحتاج تصعيداً',
+              'الوزن اليومي: كل كيلوغرام يساوي لتراً من السوائل تقريباً',
+              'اعرف الأدوية السامة للكلى وقارن بخط الأساس',
+            ],
+          },
         ],
       },
       {

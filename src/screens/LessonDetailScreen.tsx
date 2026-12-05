@@ -132,6 +132,13 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
         {!last ? (
           <View style={{ marginTop: 16 }}>
             <Text style={{ color: UI.cyan, fontSize: 12, fontWeight: '800' }}>{`SECTION ${step + 1} OF ${n}`}</Text>
+            {sec.draft ? (
+              <View style={{ flexDirection: 'row', marginTop: 6 }}>
+                <View style={{ backgroundColor: 'rgba(255,176,32,0.14)', borderColor: 'rgba(255,176,32,0.5)', borderWidth: 1, borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 }}>
+                  <Text style={{ color: '#FFB020', fontSize: 11, fontWeight: '800' }}>DRAFT — needs clinician review</Text>
+                </View>
+              </View>
+            ) : null}
             <Text style={{ color: UI.text, fontSize: 21, fontWeight: '800', marginTop: 4 }}>{sec.title}</Text>
             {sec.titleAr ? <Text style={{ color: UI.muted, fontSize: 14, textAlign: 'right', marginTop: 2 }}>{sec.titleAr}</Text> : null}
             <Text style={{ color: UI.text, fontSize: 16, lineHeight: 25, marginTop: 10 }}>{sec.bodyEn}</Text>

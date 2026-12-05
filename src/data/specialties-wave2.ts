@@ -65,6 +65,44 @@ export const WAVE2_TRACKS_A: SpecialtyTrack[] = [
               'تغيير الأدوية يكون بأمر طبي وليس بالعادة',
             ],
           },
+          {
+            title: 'Fasting and medication instructions',
+            titleAr: 'تعليمات الصيام والأدوية',
+            draft: true,
+            bodyEn:
+              'Aspiration of stomach contents during anaesthesia is rare but life-threatening, which is why fasting rules exist. Common adult guidance is no solid food for six to eight hours before anaesthesia and no clear fluids for two hours, but the anaesthesia team\'s orders for this patient always win. Regular medicines need individual decisions: some are usually continued with a sip of water (for example many blood pressure medicines), while others such as anticoagulants, certain diabetes medicines and some herbal products are held or adjusted. Never guess: check the written orders and ask the team when a medicine is not listed.',
+            bodyAr:
+              'استنشاق محتويات المعدة أثناء التخدير نادر لكنه مهدد للحياة، ولهذا توجد قواعد الصيام. الإرشاد الشائع للبالغين: لا طعام صلب لست إلى ثماني ساعات قبل التخدير ولا سوائل صافية لساعتين، وأوامر فريق التخدير لهذا المريض هي المرجع دائماً. بعض الأدوية تُستأنف برشفة ماء وكثير من أدوية الضغط مثالها، وبعضها يُوقف أو يُعدَّل كمضادات التجلط وبعض أدوية السكري. لا تخمّن أبداً: راجع الأوامر المكتوبة واسأل الفريق.',
+            keyPoints: [
+              'Common fasting rule: 6-8 h solids, 2 h clear fluids — team orders win',
+              'Some medicines continue, others are held: check the written orders',
+              'Never guess about a medicine that is not listed',
+            ],
+            keyPointsAr: [
+              'قاعدة صيام شائعة: 6-8 ساعات للطعام الصلب وساعتان للسوائل الصافية وأوامر الفريق تغلب',
+              'بعض الأدوية تُستأنف وأخرى تُوقف: راجع الأوامر المكتوبة',
+              'لا تخمّن أبداً بشأن دواء غير مدرج',
+            ],
+          },
+          {
+            title: 'Informed consent and the day of surgery',
+            titleAr: 'الموافقة المستنيرة ويوم الجراحة',
+            draft: true,
+            bodyEn:
+              'The surgeon explains the procedure, its risks, benefits and alternatives; the nurse confirms the patient understood and still agrees, witnesses the signature and reports any doubt. Consent is a process, not a form — a confused or pressured patient cannot give valid consent, and the patient may withdraw it at any time. On the day of surgery the nurse rechecks identity, allergy band, fasting status, consent, site marking and baseline vitals, removes dentures, jewellery and nail polish, and hands over clearly to the theatre team.',
+            bodyAr:
+              'يشرح الجرّاح العملية ومخاطرها وفوائدها وبدائلها، ويتأكد الممرض أن المريض فهم وما زال موافقاً ويشهد على التوقيع ويبلّغ عن أي شك. الموافقة عملية مستمرة لا ورقة — المريض المشوّش أو المضغوط لا يمكنه منح موافقة صحيحة، وله أن يسحبها في أي وقت. يوم الجراحة يعيد الممرض فحص الهوية وسوار الحساسية وحالة الصيام والموافقة وتحديد الموقع والعلامات الحيوية، ويزيل أطقم الأسنان والمجوهرات وطلاء الأظافر، ويسلّم لفريق العمليات بوضوح.',
+            keyPoints: [
+              'Consent is a process, not a signature',
+              'A patient can withdraw consent at any time',
+              'Day-of-surgery recheck: identity, allergies, fasting, consent, site, vitals',
+            ],
+            keyPointsAr: [
+              'الموافقة عملية مستمرة لا مجرد توقيع',
+              'يمكن للمريض سحب موافقته في أي وقت',
+              'فحص يوم الجراحة: الهوية والحساسية والصيام والموافقة والموقع والعلامات الحيوية',
+            ],
+          },
         ],
       },
       {
@@ -329,6 +367,44 @@ export const WAVE2_TRACKS_A: SpecialtyTrack[] = [
               'التسرب: أوقف التسريب وأبقِ القنية واشفط واتبع البروتوكول',
               'حرارة 38.3 مع نقص العدلات حالة طارئة',
               'المضاد الحيوي خلال ساعة واحدة للحمى مع نقص العدلات',
+            ],
+          },
+          {
+            title: 'Protecting yourself and the patient',
+            titleAr: 'حماية نفسك والمريض',
+            draft: true,
+            bodyEn:
+              'Chemotherapy drugs are hazardous to handle. Wear chemotherapy-tested gloves and a gown when preparing or giving them and when handling the patient\'s vomit, urine or stool for roughly 48 hours after a dose — body fluids can contain active drug. Use closed-system transfer devices where available, never crush or split cytotoxic tablets, and treat every spill with a chemotherapy spill kit. For the patient, check venous access carefully before and during infusion: extravasation of a vesicant drug can destroy tissue, so pain, swelling or a lost blood return means stop the infusion immediately.',
+            bodyAr:
+              'أدوية العلاج الكيميائي خطرة عند التعامل معها. البس قفازات مخصصة للكيماوي ورداءً عند تحضيرها أو إعطائها وعند التعامل مع قيء المريض أو بوله أو برازه لنحو 48 ساعة بعد الجرعة — فسوائل الجسم قد تحوي الدواء الفعال. استخدم أنظمة النقل المغلقة حيث توفرت، ولا تسحق الأقراص السامة للخلايا أبداً، وتعامل مع أي انسكاب بحقيبة مخصصة. وللمريض: افحص الوصول الوريدي قبل التسريب وأثناءه — فتسرّب الدواء الحارق خارج الوريد قد يدمر الأنسجة، وأي ألم أو تورم أو فقدان رجعان الدم يعني أوقف التسريب فوراً.',
+            keyPoints: [
+              'Chemo gloves and gown for handling drug and body fluids (~48 h)',
+              'Never crush cytotoxic tablets; use spill kits',
+              'Pain, swelling or lost blood return: stop the infusion',
+            ],
+            keyPointsAr: [
+              'قفازات ورداء للتعامل مع الدواء وسوائل الجسم نحو 48 ساعة',
+              'لا تسحق أقراص العلاج الكيميائي أبداً',
+              'ألم أو تورم أو فقدان رجعان الدم: أوقف التسريب فوراً',
+            ],
+          },
+          {
+            title: 'Side effects nurses watch for',
+            titleAr: 'الأعراض الجانبية التي يراقبها الممرض',
+            draft: true,
+            bodyEn:
+              'Chemotherapy hits fast-dividing cells, so its familiar side effects follow the body\'s fastest tissues. Bone marrow: neutropenia means infection risk — neutropenic precautions, hand hygiene and reporting a single temperature spike, which can be the only sign of sepsis. Gut: nausea and vomiting are controlled best by giving antiemetics before they start, and mucositis needs gentle mouth care and soft food. Hair follicles: alopecia is temporary but distressing, so acknowledge it. Fatigue accumulates across cycles. Document onset and severity of each effect — the oncologist adjusts the next cycle on your observations.',
+            bodyAr:
+              'العلاج الكيميائي يصيب الخلايا سريعة الانقسام لذا تتبع أعراضه أنسجة الجسم الأسرع. نخاع العظم: قلة العدلات تعني خطر العدوى — احتياطات قلة العدلات ونظافة اليدين والإبلاغ عن أي ارتفاع حرارة فقد يكون العلامة الوحيدة للإنتان. الجهاز الهضمي: الغثيان يُضبط أفضل بإعطاء مضادات القيء قبل بدئه، والتهاب الغشاء المخاطي يحتاج عناية فموية لطيفة وطعاماً ليناً. تساقط الشعر مؤقت لكنه مؤلم نفسياً فاعترف بأثره. وثّق بدء كل عرض وشدته — فطبيب الأورام يعدّل الدورة التالية بناءً على ملاحظاتك.',
+            keyPoints: [
+              'Neutropenia: one fever can be the only sign of sepsis',
+              'Give antiemetics before nausea starts',
+              'Document onset and severity — it shapes the next cycle',
+            ],
+            keyPointsAr: [
+              'قلة العدلات: حمى واحدة قد تكون العلامة الوحيدة للإنتان',
+              'أعطِ مضادات القيء قبل بدء الغثيان',
+              'وثّق بدء الأعراض وشدتها فهي تشكّل الدورة التالية',
             ],
           },
         ],

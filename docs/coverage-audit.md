@@ -1,9 +1,9 @@
 # Exam coverage audit (auto-generated, Dec 5 2026)
 
 - Lessons: 751; quiz sets: 731 (2 not linked to a lesson)
-- Questions: 8686; with an automatic source quote from the lesson: 7901 (all flagged for clinician review)
+- Questions: 8686; with an automatic source quote from the lesson: 7903 (all flagged for clinician review)
 - Lessons with no linked question: 0; with fewer than 10: 20
-- Median lesson body: 266 words
+- Median lesson body: 270 words
 
 ## By level (display order is level number)
 
@@ -32,21 +32,21 @@
 
 | Id | Title | Level | Words |
 |---|---|---|---|
-| found-01 | Introduction to Nursing | 2 | 157 |
-| surg-01 | Pre-Operative Assessment and Preparation | 8 | 158 |
-| micro-01 | Microorganisms & the Chain of Infection | 4 | 163 |
-| anat-01 | Anatomy & Physiology Overview | 3 | 166 |
-| micro-02 | Infection Control: Standard Precautions & Hand Hygiene | 4 | 171 |
-| neph-01 | Kidney Function, Fluids and Electrolytes | 12 | 173 |
-| pharm-01 | Pharmacology Basics: Drug Safety & the Six Rights | 1 | 174 |
-| onc-01 | Chemotherapy Safety and Side Effects | 10 | 175 |
-| cardio-01 | Cardiac Assessment: Heart Sounds & Pulses | 5 | 180 |
-| emerg-01 | Triage: Sorting Patients by Priority | 15 | 182 |
 | cardio-02 | ECG Essentials for Nurses | 5 | 184 |
 | icu-01 | ABCDE Assessment in Critical Care | 15 | 187 |
 | NV-L07-041 | Clinical Integration and Case Synthesis in Nutrition, Hydration and Elimination | 7 | 188 |
 | anat-02 | The Respiratory System | 3 | 189 |
 | NV-L08-026 | Status Epilepticus: Emergency Recognition and Care | 8 | 189 |
+| surg-02 | Post-Operative Monitoring and Wound Care | 8 | 189 |
+| NV-L16-024 | Medication Error Prevention Systems | 16 | 191 |
+| NV-L07-027 | Overhydration and Fluid Overload: Assessment and Care | 7 | 192 |
+| onc-02 | Palliative Symptom Control and Family Support | 10 | 192 |
+| NV-L09-016 | Portal Hypertension and Esophageal Varices | 9 | 193 |
+| NV-L08-020 | Respiratory Failure: Recognition and Nursing Care | 8 | 194 |
+| home-01 | The Safe Home Visit and Medicines Management | 14 | 194 |
+| NV-L07-015 | Nutrition in Older Adults | 7 | 195 |
+| NV-L08-014 | Chronic Obstructive Pulmonary Disease: Assessment and Care | 8 | 195 |
+| NV-L08-016 | Pneumonia: Assessment, Treatment and Prevention | 8 | 196 |
 
 ## Lessons with the fewest questions
 

@@ -332,6 +332,44 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
               'وثّق المستوى والوقت والسبب وأخبر المرضى متى يطلبون المساعدة',
             ],
           },
+          {
+            title: 'The primary survey: ABCDE',
+            titleAr: 'المسح الأولي: مجرى الهواء والتنفس والدورة والإعاقة والكشف',
+            draft: true,
+            bodyEn:
+              'When a patient may be critically ill, assess in the order that kills fastest. Airway: talk to the patient — a clear answer means an open airway; gurgling, stridor or silence does not. Breathing: rate, work, oxygen saturation and chest movement. Circulation: pulse, blood pressure, capillary refill, bleeding and skin temperature. Disability: level of consciousness (AVPU or GCS), pupils and blood glucose. Exposure: look at the whole patient, then keep them warm. Fix what you find before moving on — a blocked airway is corrected before the breathing assessment continues.',
+            bodyAr:
+              'عندما يُحتمل أن يكون المريض حرجاً قيّم بالترتيب الذي يقتل أسرع. مجرى الهواء: كلم المريض — إجابة واضحة تعني مجرى مفتوحاً، والغرغرة أو الصرير أو الصمت لا. التنفس: المعدل والجهد وتشبع الأكسجين وحركة الصدر. الدورة: النبض والضغط وإعادة الامتلاء الشعري والنزيف وحرارة الجلد. الإعاقة: مستوى الوعي (AVPU أو GCS) والحدقتان وسكر الدم. الكشف: انظر للمريض كله ثم أبقه دافئاً. عالج ما تجده قبل الانتقال — مجرى الهواء المسدود يُصحح قبل استكمال تقييم التنفس.',
+            keyPoints: [
+              'ABCDE in order, fix each problem before moving on',
+              'A talking patient has an open airway',
+              'Disability includes glucose — check it in altered consciousness',
+            ],
+            keyPointsAr: [
+              'ABCDE بالترتيب وعالج كل مشكلة قبل الانتقال',
+              'المريض المتكلم مجرى هوائه مفتوح',
+              'الإعاقة تشمل سكر الدم — افحصه عند تغير الوعي',
+            ],
+          },
+          {
+            title: 'Reassessment and waiting-room risk',
+            titleAr: 'إعادة التقييم وخطر غرفة الانتظار',
+            draft: true,
+            bodyEn:
+              'Triage is a snapshot, and patients change. Waiting-room deterioration kills: chest pain becomes arrest, a drowsy patient becomes unresponsive. Set a mental timer for every waiting patient and reassess on schedule — and immediately if anyone voices concern, including the cleaner who says a patient \'looks worse\'. Red flags that jump the queue: new confusion, breathing difficulty, chest pain, signs of stroke, uncontrolled bleeding and a worried parent of a quiet child. Trust the pattern, not the paperwork.',
+            bodyAr:
+              'الفرز لقطة لحظية والمرضى يتغيرون. تدهور غرفة الانتظار قاتل: ألم الصدر يصبح توقف قلب، والمريض النعس يصبح غير مستجيب. اضبط مؤقتاً ذهنياً لكل منتظر وأعد التقييم في موعده — وفوراً إن أبدى أحد قلقاً حتى لو كان عامل النظافة الذي يقول إن المريض يبدو أسوأ. العلامات الحمراء التي تتجاوز الطابور: التشوش الجديد وصعوبة التنفس وألم الصدر وعلامات السكتة والنزيف غير المسيطر ووالدٌ قلق لطفل هادئ بشكل غير معتاد. ثق بالنمط لا بالأوراق.',
+            keyPoints: [
+              'Triage is dynamic — reassess waiting patients on schedule',
+              'Anyone\'s concern is a reason to look again',
+              'Red flags: new confusion, breathing difficulty, chest pain, stroke signs, uncontrolled bleeding',
+            ],
+            keyPointsAr: [
+              'الفرز ديناميكي — أعد تقييم المنتظرين في مواعيدهم',
+              'قلق أي شخص سبب لإعادة النظر',
+              'علامات حمراء: تشوش جديد وصعوبة تنفس وألم صدر وعلامات سكتة ونزيف غير مسيطر',
+            ],
+          },
         ],
       },
       {
