@@ -187,6 +187,38 @@ read 0.
 
 ---
 
+### Gate 0 status at the close of the 5 Dec pass — partially proven
+
+Proven live, against the app's own endpoints:
+
+- Sign-up creates a real server account. `POST /auth/v1/signup` returned 200 with
+  a user id and `confirmation_sent_at` set, `email_verified: false`, so email
+  confirmation is on and the account exists server-side.
+
+Not proven live:
+
+- **The duplicate-email branch.** A second sign-up for an existing address never
+  reached the duplicate check. The first test address
+  (`alaqrateb.eg+e2e1796501976@gmail.com`) now returns HTTP 400
+  `email_address_invalid`, and every later attempt, including a fresh short
+  alias, returned HTTP 429 `over_email_send_rate_limit`.
+- **Resend confirmation.** HTTP 429 `over_email_send_rate_limit` on every
+  attempt, still more than an hour after the first send, so the cap is not an
+  hourly window that resets on the clock.
+
+Covered at code level instead (`f3627c5`): the four branches of sign-up and both
+branches of resend are unit tested. A duplicate message maps to "That email
+already has an account. Sign in instead."; a 200 with no session maps to "check
+your email"; a 429 maps to a retry time; resend is tested for 200 and 429. Suite
+is 893/893 with `tsc` clean. These prove what the app does with a given server
+answer. They do not prove the server's answer, which is what the gate asked for.
+
+Owner decision, 5 Dec: close Gate 0 as partially proven, keep one retry, change
+no project settings. No dashboard-created account and no SQL email-confirm
+shortcut was used at any point in this work. One retry is scheduled for 09:00 on
+6 Dec; if the cap has cleared by then both proofs run and the result is appended
+below.
+
 ## B. Security and RLS audit
 
 Full detail in `docs/phase8-security-audit.md`. Summary:
