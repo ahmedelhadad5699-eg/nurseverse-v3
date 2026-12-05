@@ -9,6 +9,7 @@ import type { Lesson } from '../data/types';
 import { getCurriculumLessonById } from '../data/curriculum';
 import { levelOfLesson } from '../data/catalog-index';
 import { CASE_BRIDGE, lessonObjectives } from '../content/lessonFlow';
+import { lessonImage } from '../content/lessonImages';
 import { getDomainById } from '../data/curriculum/domains';
 import { useProgress } from '../state/ProgressContext';
 import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
@@ -127,12 +128,6 @@ export default function LessonDetailScreen({ navigation, route }: LessonDetailSc
   return <LessonBody lesson={lesson} completed={completed} navigation={navigation} onToggle={() => (completed ? markLessonIncomplete(lesson.id) : markLessonComplete(lesson.id))} />;
 }
 
-/** Real photos, only on lessons whose topic the photo actually shows. Source: Pexels (free licence). */
-const LESSON_PHOTOS: Record<string, { src: number; credit: string }> = {
-  'NV-L04-010': { src: require('../../assets/preview-photos/p6129236.jpg'), credit: 'Photo: Pexels (free licence), a nurse listening to a patient\'s chest. Illustrative.' },
-  'NV-L04-012': { src: require('../../assets/preview-photos/p6129236.jpg'), credit: 'Photo: Pexels (free licence), a nurse listening to a patient\'s chest. Illustrative.' },
-};
-
 type FullLesson = Lesson;
 
 type Block =
@@ -179,7 +174,7 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
   const sec = lesson.sections[current.kind === 'section' ? current.index : 0];
   const cs = lesson.caseStudy;
   const objectives = lessonObjectives(lesson);
-  const photo = LESSON_PHOTOS[lesson.id];
+  const photo = lessonImage(lesson.id);
   const allKeyPoints = lesson.sections.flatMap((section) => section.keyPoints);
   const allKeyPointsAr = lesson.sections.flatMap((section) => section.keyPointsAr ?? []).filter((point) => point.length > 0);
   const nav = navigation as { navigate: (n: string, p?: object) => void; goBack: () => void } | undefined;
