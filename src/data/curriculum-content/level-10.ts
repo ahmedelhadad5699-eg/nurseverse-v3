@@ -6768,7 +6768,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "اشرح العلاج ورتّب فحوص المتابعة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 4-day-old boy is brought because his skin and the whites of his eyes have turned yellow and he is feeding less than before. He was born at 38 weeks and went home on day two. His mother says he is sleepy and hard to wake for feeds.",
+      patientAr: "مولود 4 أيام جاي لأن جلده وبياض عينيه اصفر وبيرضع أقل من الأول. اتولد في الأسبوع 38 وخرج في اليوم التاني. أمه بتقول نعسان وصعب يصحى للرضعات.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "156/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "52/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "2.8 kg, down 9%"
+        },
+        {
+          label: "Bilirubin",
+          labelAr: "البيليروبين",
+          value: "18 mg/dL at 96 hours"
+        },
+        {
+          label: "Feeding",
+          labelAr: "الرضاعة",
+          value: "poor, sleepy"
+        },
+        {
+          label: "Urine and stool",
+          labelAr: "البول والبراز",
+          value: "dark urine, pale stool"
+        },
+        {
+          label: "Skin",
+          labelAr: "الجلد",
+          value: "jaundice to the abdomen"
+        }
+      ],
+      reasoningEn: "Jaundice in the first days is common because the newborn's red cells break down faster and the liver is not yet clearing the pigment quickly, but a level that is above the curve for the baby's age in hours, with poor feeding, a big weight loss, dark urine and pale stool, is not the ordinary kind and needs treatment now. The treatment is phototherapy, and the level is checked against the chart the protocol uses rather than against a single number, because the same level means different things at 24 hours and at 96 hours. The care during phototherapy is what makes it work: as much skin exposed as the protocol allows, the eyes protected, the temperature and the fluids watched, and the level rechecked. Pale stool and dark urine point to a different cause that needs the doctor's assessment.",
+      reasoningAr: "الصفرا في أول أيام شائعة لأن كريات المولود بتتكسر أسرع والكبد لسه مش بيصرف الصبغة بسرعة، لكن مستوى فوق المنحنى لعمر البيبي بالساعات، مع رضاعة ضعيفة ونزول وزن كبير وبول غامق وبراز فاتح، مش النوع العادي ومحتاج علاج دلوقتي. العلاج ضوء، والمستوى بيتقارن بالجدول اللي البروتوكول بيستخدمه مش برقم واحد، لأن نفس المستوى معناه مختلف في 24 ساعة وفي 96 ساعة. الرعاية أثناء العلاج الضوئي هي اللي بتخليه يشتغل: أكبر جلد مكشوف زي ما البروتوكول بيسمح، وعيون محمية، وحرارة وسوائل مراقبة، والمستوى بيتعاد. البراز الفاتح والبول الغامق بيشيروا لسبب تاني محتاج تقييم الطبيب.",
+      steps: [
+        {
+          en: "Report the bilirubin, the age in hours, the weight loss and the feeding to the doctor at once, because the level is read against the chart, not on its own.",
+          ar: "بلّغ الطبيب فورًا بالبيليروبين والعمر بالساعات ونزول الوزن والرضاعة، لأن المستوى بيتقرأ على الجدول مش لوحده."
+        },
+        {
+          en: "Ask and record the questions that change the cause: the colour of the stool and the urine, the feeding, the number of wet nappies, and whether the baby is sleepy or hard to wake.",
+          ar: "اسأل وسجّل الأسئلة اللي بتغير السبب: لون البراز والبول، والرضاعة، وعدد الحفاضات المبلولة، وهل البيبي نعسان أو صعب يصحى."
+        },
+        {
+          en: "Set up the phototherapy exactly as the protocol says: the device at the distance it names, the maximum skin exposed, the eyes covered, and the nappy only as allowed, and record the start time.",
+          ar: "جهّز العلاج الضوئي زي ما البروتوكول بيقول بالظبط: الجهاز على المسافة اللي بيسميها، وأكبر جلد مكشوف، والعيون مغطاة، والحفاضة بس زي ما مسموح، وسجّل وقت البداية."
+        },
+        {
+          en: "Check and record the temperature, the weight and the hydration at the interval the protocol sets, and report a rising temperature or a falling urine output.",
+          ar: "افحص وسجّل الحرارة والوزن والترطيب في الفاصل اللي البروتوكول بيحدده، وبلّغ عن حرارة طالعة أو بول بيقل."
+        },
+        {
+          en: "Cover the feeding: waking him for feeds, the frequency the protocol sets, and the extra fluids if ordered, and record the intake and the nappies.",
+          ar: "غطِّ الرضاعة: يصحى للرضعات، والتكرار اللي البروتوكول بيحدده، والسوائل الزيادة لو مطلوبة، وسجّل المدخول والحفاضات."
+        },
+        {
+          en: "Explain to the mother what phototherapy is and why the eyes are covered, and that the breaks are only as the protocol allows, in words she can repeat.",
+          ar: "اشرح للأم العلاج الضوئي ايه وليه العيون مغطاة، وإن الفواصل بس زي ما البروتوكول بيسمح، بكلام تقدر تكرره."
+        },
+        {
+          en: "Do not put any cream, oil or lotion on the skin during treatment, and record that this was explained.",
+          ar: "ما تحطش أي كريم أو زيت أو لوشن على الجلد أثناء العلاج، وسجّل إن ده اتشرح."
+        },
+        {
+          en: "Record the plan, the recheck time and the safety net, and check the parents can repeat the signs that mean bring him back.",
+          ar: "سجّل الخطة ووقت إعادة التحليل وشبكة الأمان، واتأكد إن الأهل يقدروا يكرروا العلامات اللي معناها رجّعوه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Judging the jaundice by the colour of the skin alone.",
+          ar: "تحكم على الصفرا بلون الجلد لوحده."
+        },
+        {
+          en: "Stopping the phototherapy for feeds without the protocol's allowance.",
+          ar: "توقف العلاج الضوئي للرضعات بدون سماح البروتوكول."
+        },
+        {
+          en: "Leaving the eyes uncovered because he keeps pushing the cover off.",
+          ar: "تسيب العيون مكشوفة لأنه بيشيل الغطا."
+        },
+        {
+          en: "Putting oil on the skin to protect it during treatment.",
+          ar: "تحط زيت على الجلد لحمايته أثناء العلاج."
+        },
+        {
+          en: "Telling the mother the jaundice is normal without the level.",
+          ar: "تقول للأم الصفرا طبيعية بدون مستوى."
+        }
+      ],
+      escalate: [
+        {
+          en: "A bilirubin above the treatment line for the age in hours, or a level that is rising fast, needs treatment and review the same day.",
+          ar: "بيليروبين فوق خط العلاج للعمر بالساعات، أو مستوى بيزيد بسرعة، محتاج علاج ومراجعة نفس اليوم."
+        },
+        {
+          en: "A baby who is very sleepy, will not feed, has a high pitched cry, or becomes floppy needs immediate review, because these are signs of damage from the pigment.",
+          ar: "بيبي نعسان جدًا، أو مش بيرضع، أو صراخه عالي النبرة، أو بقى رخو، محتاج مراجعة فورية، لأن دي علامات أذى من الصبغة."
+        },
+        {
+          en: "Pale stool with dark urine needs urgent review, because it points to a liver cause rather than the ordinary jaundice.",
+          ar: "براز فاتح مع بول غامق محتاج مراجعة عاجلة، لأنه بيشير لسبب في الكبد مش الصفرا العادية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Is jaundice normal?",
+          qAr: "الصفرا طبيعية؟",
+          a: "Mild jaundice is common in the first days, but this level is above what is expected for his age in hours, and with the poor feeding and the weight loss it needs treatment now. The level is compared with a chart for the exact age, not with one number.",
+          aAr: "الصفرا الخفيفة شائعة في أول أيام، لكن المستوى ده فوق المتوقع لعمره بالساعات، ومع الرضاعة الضعيفة ونزول الوزن محتاج علاج دلوقتي. المستوى بيتقارن بجدول للعمر بالظبط، مش برقم واحد."
+        },
+        {
+          q: "Why are his eyes covered?",
+          qAr: "ليه عيونه مغطاة؟",
+          a: "Because the light is bright and can irritate the eyes, so they are protected while as much of the skin as possible is exposed, which is what makes the treatment work. The cover is checked regularly and removed for feeds as the protocol allows.",
+          aAr: "لأن الضوء قوي وممكن يضايق العيون، فبتتحمي وأكبر قدر من الجلد بيتعرض، وده اللي بيخلي العلاج يشتغل. الغطا بيتفحص بانتظام وبيتشال للرضعات زي ما البروتوكول بيسمح."
+        },
+        {
+          q: "When can we go home?",
+          qAr: "نرجع البيت امتى؟",
+          a: "When the level is below the treatment line and staying down after the light is stopped, and when he is feeding and gaining. That decision is made on the rechecked levels, not on how he looks.",
+          aAr: "لما المستوى يبقى تحت خط العلاج ويفضل نازل بعد وقف الضوء، ولما يرضع ويزيد وزنه. القرار بيتاخد على المستويات المعادة، مش على شكله."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-030",
@@ -6868,7 +7006,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "معلومات صادقة ورتّب المتابعة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A baby girl is born at term and at one minute she is not crying, she is blue and floppy, and her heart rate is 80. She has been dried and stimulated and she has not started to breathe.",
+      patientAr: "بيبي بنت اتولدت في التمام وفي الدقيقة الأولى مش بتعيط، زرقا ورخوة، ونبضها 80. اتنشفت واتحفزت ولسه ما بدأتش تتنفس.",
+      vitals: [
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "80/min"
+        },
+        {
+          label: "Respiratory effort",
+          labelAr: "مجهود التنفس",
+          value: "none"
+        },
+        {
+          label: "Muscle tone",
+          labelAr: "قوة العضل",
+          value: "floppy"
+        },
+        {
+          label: "Reflex response",
+          labelAr: "رد الفعل",
+          value: "none"
+        },
+        {
+          label: "Colour",
+          labelAr: "اللون",
+          value: "central cyanosis"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.5 C"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "not reliable yet"
+        },
+        {
+          label: "Time since birth",
+          labelAr: "الوقت من الولادة",
+          value: "1 minute"
+        }
+      ],
+      reasoningEn: "A baby who is not breathing at one minute with a heart rate of 80 needs the resuscitation steps in the order the protocol sets, and the order is what matters: warm, dry, stimulate, open the airway by position, and then breathe for the baby. The heart rate is the number that drives everything, because it says whether the heart is coping, and it is checked after each step rather than once. The steps are done by a team with roles, and the times are recorded, because the decisions at each interval depend on them. Nothing is injected, no drug is given and no suction is done routinely: the protocol names when each is used, and doing them early gets in the way of the two things that work, which are warming and breathing for the baby.",
+      reasoningAr: "بيبي مش بتتنفس في الدقيقة الأولى ونبضها 80 محتاجة خطوات الإنعاش بالترتيب اللي البروتوكول بيحدده، والترتيب هو المهم: دفا، وتجفيف، وتحفيز، وفتح المجرى الهوائي بالوضعية، وبعدين التنفس للبيبي. النبض هو الرقم اللي بيقود كل حاجة، لأنه بيقول القلب متماسك ولا لأ، وبيتفحص بعد كل خطوة مش مرة واحدة. الخطوات بتتعمل بفريق بأدوار، والأوقات بتتسجل، لأن قرارات كل فاصل بتعتمد عليها. مفيش حقن ولا دوا ولا شفط روتيني: البروتوكول بيسمي كل واحد بيتستخدم امتى، وعملهم بدري بيتعارض مع الحاجتين اللي بيشتغلوا: الدفا والتنفس للبيبي.",
+      steps: [
+        {
+          en: "Call the team and the emergency help at once and start the steps in the protocol's order, and record the time of birth and the time of each step.",
+          ar: "نادي الفريق ومساعدة الطوارئ فورًا وابدأ الخطوات بترتيب البروتوكول، وسجّل وقت الولادة ووقت كل خطوة."
+        },
+        {
+          en: "Keep the baby warm and dry, replace the wet towel, and put on the hat, and record it, because a cold baby does not respond to resuscitation.",
+          ar: "خلي البيبي دافية وناشفة، وبدّل الفوطة المبلولة، وحط الطاقية، وسجّل ده، لأن البيبي البارد مش بيستجيب للإنعاش."
+        },
+        {
+          en: "Open the airway by position as the protocol says, without routine suction, and record whether suction was used and why.",
+          ar: "افتح المجرى الهوائي بالوضعية زي ما البروتوكول بيقول، بدون شفط روتيني، وسجّل هل الشفط استخدم وليه."
+        },
+        {
+          en: "Start breathing for the baby with the device and the rate the protocol sets, and record the time and the response.",
+          ar: "ابدأ التنفس للبيبي بالجهاز والمعدل اللي البروتوكول بيحددهم، وسجّل الوقت والاستجابة."
+        },
+        {
+          en: "Check the heart rate at the interval the protocol sets and after each step, and record it, because the heart rate decides the next step.",
+          ar: "افحص النبض في الفاصل اللي البروتوكول بيحدده وبعد كل خطوة، وسجّله، لأن النبض بيقرر الخطوة الجاية."
+        },
+        {
+          en: "Start the compressions if the heart rate is below the level the protocol sets, with the technique and the ratio it names, and record the times.",
+          ar: "ابدأ الضغطات لو النبض تحت المستوى اللي البروتوكول بيحدده، بالطريقة والنسبة اللي بيسميهم، وسجّل الأوقات."
+        },
+        {
+          en: "Give the medicines the protocol names only when it names them, with the dose and route it sets, and record each one.",
+          ar: "ادي الأدوية اللي البروتوكول بيسميها بس لما يسميها، بالجرعة والطريق اللي بيحددهم، وسجّل كل واحد."
+        },
+        {
+          en: "Record the whole sequence with the times and the response, hand over to the team caring for the baby, and explain to the parents what happened in plain words.",
+          ar: "سجّل التسلسل كله بالأوقات والاستجابة، وسلّم لفريق رعاية البيبي، واشرح للأهل اللي حصل بكلام بسيط."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Suctioning the baby routinely before anything else.",
+          ar: "شفط البيبي روتيني قبل أي حاجة."
+        },
+        {
+          en: "Leaving the baby under the warmer wet while getting the equipment.",
+          ar: "تسيب البيبي مبلول تحت الدفاية وقت تجهيز المعدات."
+        },
+        {
+          en: "Checking the heart rate once and deciding on it.",
+          ar: "تفحص النبض مرة واحدة وتقرر عليها."
+        },
+        {
+          en: "Giving a drug before starting breathing for the baby.",
+          ar: "تدي دوا قبل ما تبدأ التنفس للبيبي."
+        },
+        {
+          en: "Not recording the times of the steps.",
+          ar: "ما تسجلش أوقات الخطوات."
+        }
+      ],
+      escalate: [
+        {
+          en: "A heart rate that stays below the level the protocol sets after the steps needs the team lead and the escalation the protocol names.",
+          ar: "نبض بيفضل تحت المستوى اللي البروتوكول بيحدده بعد الخطوات محتاج قائد الفريق والتصعيد اللي البروتوكول بيسميه."
+        },
+        {
+          en: "No breathing and no heart rate at the time the protocol sets needs the full resuscitation sequence and the emergency call at once.",
+          ar: "مفيش تنفس ولا نبض في الوقت اللي البروتوكول بيحدده محتاج تسلسل الإنعاش الكامل ونداء الطوارئ فورًا."
+        },
+        {
+          en: "A baby who responds and then deteriorates needs immediate reassessment from the first step.",
+          ar: "بيبي استجاب وبعدين تدهور محتاج إعادة تقييم فورية من الخطوة الأولى."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is the heart rate checked so often?",
+          qAr: "ليه النبض بيتفحص كتير كده؟",
+          a: "Because the heart rate is the best sign of whether the baby is responding, and each step is judged by what it does to the heart rate. It tells the team whether to keep breathing for the baby, to start compressions, or to move on.",
+          aAr: "لأن النبض أفضل علامة على استجابة البيبي، وكل خطوة بتتحكم بتأثيرها على النبض. بيقول الفريق يكمل تنفس للبيبي، ولا يبدأ ضغطات، ولا يكمل."
+        },
+        {
+          q: "Why no suction straight away?",
+          qAr: "ليه مفيش شفط على طول؟",
+          a: "Because routine suction is not needed for most babies and it can slow the breathing down and injure the airway. It is used when the protocol says there is a reason, such as a blockage that is stopping the breathing.",
+          aAr: "لأن الشفط الروتيني مش محتاج لمعظم البيبي وممكن يبطّأ التنفس ويأذي المجرى. بيتستخدم لما البروتوكول بيقول فيه سبب، زي انسداد بيمنع التنفس."
+        },
+        {
+          q: "Will this affect her later?",
+          qAr: "ده هيأثر عليها بعدين؟",
+          a: "What happens in these first minutes matters, and that is exactly why the steps are done in order and the times recorded. The team will explain her condition after the assessment, and she is watched closely in the hours after.",
+          aAr: "اللي بيحصل في أول دقايق دي بيفرق، وعشان كده الخطوات بتتعمل بالترتيب والأوقات بتتسجل. الفريق هيشرح حالتها بعد التقييم، وهي بتتراقب قريب في الساعات اللي بعدها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-031",
@@ -6968,7 +7244,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "قلل الضوضاء والضوء وجهّز للخروج"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A baby boy is born at 32 weeks and weighs 1.6 kg. He is in an incubator with a hat, on the monitor. He has pauses in his breathing that need a rub to restart, and he is fed through a tube. His mother is frightened to touch him.",
+      patientAr: "مولود ولد في الأسبوع 32 ووزنه 1.6 كيلو. في حضانة بطاقية وعلى المونيتور. عنده وقفات في تنفسه محتاجة فرك عشان يرجع، وبيتغذى بأنبوبة. أمه خايفة تلمسه.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.4 C in incubator"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "158/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "58/min with pauses"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "91% on low flow oxygen"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "1.6 kg"
+        },
+        {
+          label: "Blood glucose",
+          labelAr: "سكر الدم",
+          value: "3.0 mmol/L"
+        },
+        {
+          label: "Feeding",
+          labelAr: "الرضاعة",
+          value: "tube feeds, tolerated"
+        },
+        {
+          label: "Apnoeas",
+          labelAr: "الوقفات",
+          value: "3 in the last hour, self-limiting"
+        }
+      ],
+      reasoningEn: "A baby born at 32 weeks has a body that is not finished: he has little fat to keep heat, his breathing control is immature so he has pauses, his suck and swallow are not coordinated so he is tube fed, and his glucose reserve is small. The care is built around those four, and each has a check and a range. The pauses that need stimulation and come with a falling saturation are reported, because pauses that get longer or need more than stimulation mean the protocol's treatment is needed. His mother being frightened to touch him is part of the clinical picture, because a baby who is handled by his mother feeds better, keeps his temperature better and goes home sooner, so helping her touch him is treatment.",
+      reasoningAr: "المولود في الأسبوع 32 جسمه لسه ما كملش: دهن قليل للدفا، وتحكم تنفسي غير ناضج فبتيجي وقفات، ومص وبلع مش متناسقين فبيتغذى بأنبوبة، واحتياطي السكر صغير. الرعاية مبنية على الأربعة دول، وكل واحد له فحص ومدى. الوقفات اللي محتاجة تحفيز وبتيجي مع تشبع بينزل بتتبلغ، لأن الوقفات اللي بتطول أو محتاجة أكتر من تحفيز معناها إن علاج البروتوكول مطلوب. خوف أمه تلمسه جزء من الصورة السريرية، لأن البيبي اللي أمه بتتعامل معاه بيرضع أحسن وبيحافظ على حرارته أحسن وبيخرج أسرع، فمساعدتها تلمسه علاج.",
+      steps: [
+        {
+          en: "Check and record the temperature at the interval the protocol sets, and report a reading below the range it sets, because a cold preterm baby cannot feed or grow.",
+          ar: "افحص وسجّل الحرارة في الفاصل اللي البروتوكول بيحدده، وبلّغ عن قراية تحت المدى اللي بيحدده، لأن البيبي المبكر البارد مش قادر يرضع ولا ينمو."
+        },
+        {
+          en: "Watch and record the breathing, the pauses and the saturation, and report a pause that needs more than stimulation or comes with a fall in saturation.",
+          ar: "راقب وسجّل التنفس والوقفات والتشبع، وبلّغ عن وقفة محتاجة أكتر من تحفيز أو مع نزول التشبع."
+        },
+        {
+          en: "Cover the feeding as the protocol says: the tube feed volumes, the tolerance, the position and the checks before a feed, and record each.",
+          ar: "غطِّ التغذية زي ما البروتوكول بيقول: كميات الأنبوبة، والتحمل، والوضعية، والفحوصات قبل الرضعة، وسجّل كل واحد."
+        },
+        {
+          en: "Check the glucose as the protocol says and record it, and report a value below the range it sets.",
+          ar: "افحص السكر زي ما البروتوكول بيقول وسجّله، وبلّغ عن قيمة تحت المدى اللي بيحدده."
+        },
+        {
+          en: "Cover the infection watch the protocol names, with the observations at the interval it sets, and report a temperature that swings, a rising breathing rate or a baby who stops tolerating feeds.",
+          ar: "غطِّ مراقبة العدوى اللي البروتوكول بيسميها، بالعلامات في الفاصل اللي بيحدده، وبلّغ عن حرارة بتتقلب، أو تنفس بيزيد، أو بيبي بطّل يتحمل الرضاعة."
+        },
+        {
+          en: "Give the developmental care the protocol names: dim light, quiet, clustered handling, and the nesting position, and record it.",
+          ar: "ادي الرعاية التطورية اللي البروتوكول بيسميها: إضاءة خفيفة، وهدوء، وتجميع التعامل، ووضعية التعشيش، وسجّلها."
+        },
+        {
+          en: "Help his mother touch and handle him as the protocol allows, and record what she managed, because her involvement is part of his progress.",
+          ar: "ساعد أمه تلمسه وتتعامل معاه زي ما البروتوكول بيسمح، وسجّل اللي قدرتعمله، لأن مشاركتها جزء من تقدمه."
+        },
+        {
+          en: "Cover the feeding plan with expressed milk and the support she needs, and record the plan, the review and what was taught.",
+          ar: "غطِّ خطة الرضاعة بلبن الأم والدعم اللي محتاجاه، وسجّل الخطة والمراجعة واللي اتعلم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Rubbing him vigorously for every pause without checking the saturation.",
+          ar: "تدعكه بقوة لكل وقفة بدون فحص التشبع."
+        },
+        {
+          en: "Feeding him by mouth because he is awake.",
+          ar: "ترضعه بالفم لأنه صاحي."
+        },
+        {
+          en: "Leaving him uncovered for the examination with the incubator open.",
+          ar: "تسيبه مكشوف للفحص والحضانة مفتوحة."
+        },
+        {
+          en: "Telling the mother not to touch him so he rests.",
+          ar: "تقول لأمه ما تلمسوش عشان يرتاح."
+        },
+        {
+          en: "Recording the pauses without the time or the saturation.",
+          ar: "تسجّل الوقفات بدون وقت أو تشبع."
+        }
+      ],
+      escalate: [
+        {
+          en: "A pause that does not respond to stimulation, or one with a falling saturation or a slow heart rate, needs immediate review.",
+          ar: "وقفة مش بتستجيب للتحفيز، أو مع تشبع بينزل أو نبض بطيء، محتاجة مراجعة فورية."
+        },
+        {
+          en: "A temperature below the range, a rising breathing rate, or a baby who stops tolerating feeds needs urgent review for infection.",
+          ar: "حرارة تحت المدى، أو تنفس بيزيد، أو بيبي بطّل يتحمل الرضاعة، محتاج مراجعة عاجلة لعدوى."
+        },
+        {
+          en: "A glucose below the range the protocol sets needs treatment and review at once.",
+          ar: "سكر تحت المدى اللي البروتوكول بيحدده محتاج علاج ومراجعة فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does he stop breathing?",
+          qAr: "ليه بيوقف تنفسه؟",
+          a: "Because the part of the brain that controls breathing is not mature at 32 weeks, so he has short pauses. Most are short and settle with a gentle rub, and the ones that are longer or come with a drop in oxygen are treated. It improves as he grows.",
+          aAr: "لأن الجزء اللي بيتحكم في التنفس في المخ مش ناضج في الأسبوع 32، فبتيجي وقفات قصيرة. معظمها قصير ويهدى بفرك لطيف، واللي بيطول أو مع نزول أكسجين بيتعالج. بيتحسن وهو بيكبر."
+        },
+        {
+          q: "Can I hold him?",
+          qAr: "أقدر أشيله؟",
+          a: "Yes, and it helps him, when he is stable enough and with help. Skin to skin, talking to him and gentle containment are good for his temperature, his feeding and his development, and the team will show you how and when.",
+          aAr: "أيوه، وده بيساعده، لما يبقى مستقر كفاية وبمساعدة. التلامس الجلدي والكلام معاه والاحتواء اللطيف كويسين لحرارته ورضاعته وتطوره، والفريق هيوريك ازاي وامتى."
+        },
+        {
+          q: "Why is he fed through a tube?",
+          qAr: "ليه بيتغذى بأنبوبة؟",
+          a: "Because at this age the suck and the swallow are not yet coordinated with breathing, so feeding by mouth would tire him and risk milk going into the airway. Tube feeds give him what he needs until he is mature enough, and the mouth feeds start when he shows the signs.",
+          aAr: "لأن في السن ده المص والبلع لسه مش متناسقين مع التنفس، فالرضاعة بالفم هتعبه وتخاطر بدخول اللبن للمجرى. الأنبوبة بتديه اللي محتاجه لحد ما ينضج، والرضاعة بالفم بتبدأ لما يبان عليه العلامات."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-032",
@@ -7068,7 +7482,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "علّم الوالدين العلامات وأبلغ عن التكرار"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 36-week baby girl is born to a mother with diabetes. She is large for her dates and jittery. Two hours after birth her glucose is 2.1 mmol/L. She is awake but feeding poorly.",
+      patientAr: "بيبي بنت في الأسبوع 36 لأم عندها سكر. حجمها كبير بالنسبة لعمرها وبترتعش. بعد ساعتين من الولادة سكرها 2.1. صاحية لكن رضاعتها ضعيفة.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.6 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "162/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "60/min"
+        },
+        {
+          label: "Blood glucose",
+          labelAr: "سكر الدم",
+          value: "2.1 mmol/L"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "3.9 kg"
+        },
+        {
+          label: "Tone",
+          labelAr: "القوة",
+          value: "jittery, startles easily"
+        },
+        {
+          label: "Feeding",
+          labelAr: "الرضاعة",
+          value: "poor, sleepy at the breast"
+        },
+        {
+          label: "Saturation",
+          labelAr: "التشبع",
+          value: "97% on air"
+        }
+      ],
+      reasoningEn: "A baby born to a mother with diabetes has been used to a high glucose supply and her own insulin is still high after the cord is cut, so her glucose falls in the first hours. The jitteriness with a low glucose is treated as a low glucose until it is proven otherwise, and the treatment is feeding and, when the level is below the threshold the protocol sets, glucose into the vein, with the level rechecked at the interval it names. The threshold depends on the age in hours and on whether the baby is well, which is why the protocol governs it rather than a single number. She is also large for her dates, which is why the birth was watched and why her breathing and her temperature are checked.",
+      reasoningAr: "البيبي المولود لأم عندها سكر كان متعوّد على سكر عالي، والأنسولين بتاعه لسه عالي بعد قطع الحبل، فسكره بينزل في أول ساعات. الرجفة مع سكر واطي بتتعامل كسكر واطي لحد ما يثبت العكس، والعلاج رضاعة، ولما المستوى تحت العتبة اللي البروتوكول بيحددها، جلوكوز في الوريد، والمستوى بيتعاد في الفاصل اللي بيسميه. العتبة بتعتمد على العمر بالساعات وهل البيبي كويس، وعشان كده البروتوكول هو الحاكم مش رقم واحد. وهي كمان كبيرة بالنسبة لعمرها، وعشان كده الولادة كانت مراقبة وتنفسها وحرارتها بيتفحصوا.",
+      steps: [
+        {
+          en: "Report the glucose, the age in hours and the jitteriness to the doctor at once, and record the reading and the time.",
+          ar: "بلّغ الطبيب فورًا بالسكر والعمر بالساعات والرجفة، وسجّل القراية والوقت."
+        },
+        {
+          en: "Feed her as the protocol says: the route, the amount and the frequency, and record the intake and the response, because feeding is the first treatment.",
+          ar: "رضّعها زي ما البروتوكول بيقول: الطريق والكمية والتكرار، وسجّل المدخول والاستجابة، لأن الرضاعة أول علاج."
+        },
+        {
+          en: "Recheck the glucose at the interval the protocol sets and record every reading, and report a level that stays below the threshold.",
+          ar: "أعد قياس السكر في الفاصل اللي البروتوكول بيحدده وسجّل كل قراية، وبلّغ عن مستوى بيفضل تحت العتبة."
+        },
+        {
+          en: "Give the glucose into the vein exactly as the protocol orders when the level is below the threshold, with the rate and the time recorded, and never give it as a bolus unless it is ordered.",
+          ar: "ادي الجلوكوز في الوريد زي ما البروتوكول بيطلب بالظبط لما المستوى تحت العتبة، بالمعدل والوقت مسجلين، وممنوع تديها دفعة إلا لو مطلوب."
+        },
+        {
+          en: "Monitor and record the observations, the temperature, the breathing and the saturation at the interval the protocol sets.",
+          ar: "راقب وسجّل العلامات والحرارة والتنفس والتشبع في الفاصل اللي البروتوكول بيحدده."
+        },
+        {
+          en: "Watch for the signs the protocol lists and report them: jitteriness that continues, a high pitched cry, sweating, poor feeding, or a pause in breathing.",
+          ar: "راقب العلامات اللي البروتوكول بيسردها وبلّغ عنها: رجفة مستمرة، أو صراخ عالي النبرة، أو عرق، أو رضاعة ضعيفة، أو وقفة تنفس."
+        },
+        {
+          en: "Explain to the mother why the glucose is checked and what she can do, including waking her for feeds, in words she can repeat.",
+          ar: "اشرح للأم ليه السكر بيتفحص وتقدر تعمل ايه، بما فيه تصحيتها للرضعات، بكلام تقدر تكرره."
+        },
+        {
+          en: "Record the plan, the feeding support and the review point, and check she knows the signs that mean bring her back.",
+          ar: "سجّل الخطة ودعم الرضاعة ونقطة المراجعة، واتأكد إنها عارفة العلامات اللي معناها رجّعوها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Assuming the jitteriness is because she is cold.",
+          ar: "تفترض إن الرجفة من البرودة."
+        },
+        {
+          en: "Giving glucose into the vein as a bolus without an order.",
+          ar: "تدي جلوكوز في الوريد دفعة بدون طلب."
+        },
+        {
+          en: "Checking the glucose once and stopping when it is normal.",
+          ar: "تفحص السكر مرة وتوقف لما يبقى طبيعي."
+        },
+        {
+          en: "Telling the mother to let her sleep instead of waking her for feeds.",
+          ar: "تقول لأمه تسيبها تنام بدل ما تصحيها للرضعات."
+        },
+        {
+          en: "Feeding her and not rechecking the level.",
+          ar: "ترضّعها وما تعيدش فحص المستوى."
+        }
+      ],
+      escalate: [
+        {
+          en: "A glucose below the threshold the protocol sets that does not come up with feeding needs glucose into the vein and immediate review.",
+          ar: "سكر تحت العتبة اللي البروتوكول بيحددها ومش بيطلع بالرضاعة محتاج جلوكوز في الوريد ومراجعة فورية."
+        },
+        {
+          en: "A baby who becomes floppy, stops responding, has a fit, or has a pause in breathing needs the emergency call at once.",
+          ar: "بيبي بقى رخو، أو بطّل يستجيب، أو جاله تشنج، أو وقفة تنفس، محتاج نداء الطوارئ فورًا."
+        },
+        {
+          en: "A temperature outside the range the protocol sets, or a rising breathing rate, needs urgent review.",
+          ar: "حرارة بره المدى اللي البروتوكول بيحدده، أو تنفس بيزيد، محتاج مراجعة عاجلة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is her sugar low when she is big?",
+          qAr: "ليه سكرها واطي وهي كبيرة؟",
+          a: "Because in the womb she received a lot of glucose from her mother and her body made extra insulin, and after birth the supply stops but the insulin is still high for a while, so her glucose falls. Being large is part of the same picture, not the opposite.",
+          aAr: "لأنها في الرحم كانت بتاخد سكر كتير من أمها وجسمها عمل أنسولين زيادة، وبعد الولادة الإمداد وقف والأنسولين لسه عالي فترة، فسكرها بينزل. كبر حجمها جزء من نفس الصورة مش العكس."
+        },
+        {
+          q: "Will feeding be enough?",
+          qAr: "الرضاعة كفاية؟",
+          a: "Feeding is the first treatment and often enough, and the level is rechecked to prove it. If the level stays below the threshold for her age, glucose into the vein is added until she can hold it with feeds.",
+          aAr: "الرضاعة أول علاج وكثير بيكفي، والمستوى بيتعاد عشان يتثبت. لو المستوى فضل تحت العتبة لعمرها، جلوكوز في الوريد بيتضاف لحد ما تقدر تحافظ عليه بالرضعات."
+        },
+        {
+          q: "Why does she startle so much?",
+          qAr: "ليه بترتعش كتير؟",
+          a: "Jitteriness can come from a low glucose, so it is treated as one until the level is checked and normal. It can also be the normal startle of a newborn, which is why the glucose and the whole picture are checked together.",
+          aAr: "الرجفة ممكن تيجي من سكر واطي، فبتتعامل كده لحد ما المستوى يتفحص ويبقى طبيعي. وممكن تكون رجفة المولود الطبيعية، وعشان كده السكر والصورة كلها بيتفحصوا مع بعض."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-033",
