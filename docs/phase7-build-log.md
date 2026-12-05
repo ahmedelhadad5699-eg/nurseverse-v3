@@ -40,3 +40,35 @@ updated at the end of every run so the next session can pick up here.
    03, cohorts 3271ee31 / a34710a6, orphan 361932da) and verify auth.users = 0.
 4. Start 7A extensions: reviewer credentials, change history, audit trail on
    modification, AI Tutor prioritising approved content and marking review.
+
+## Where Phase 7 stands (2026-12-05, end of run)
+- **7G is finished and verified live.** Instructor sign-in, cohort list, invite
+  from inside the app with a one-time temporary password, forced password change
+  for the invited account, and instructor controls hidden from a student all
+  work on https://ahmedelhadad5699-eg.github.io/nurseverse-v3/ (bundle
+  `AppEntry-15ea2e6b9a1b153465ddeb1dc2909247.js`).
+  - Evidence: the student signs in with the temporary password and lands on
+    "Set your own password" with nothing else on the screen; after the change
+    the panel shows "Cohorts — 1", "Assigned — 0" and "Your record" with their
+    own row only, and no Create / Assign / Add / Invite / Remove control.
+  - Screenshot of the forced-change screen:
+    /downloads/cloud-browser-20261205-092931.png
+  - **Not done:** the student-side scored competency sync (student plays a quiz,
+    instructor reads the score with its provenance). Needs a real quiz run in
+    the browser; the accounts were deleted before it was captured, so it has to
+    be redone end to end.
+- **Test database is empty:** auth.users 0, cohorts 0, cohort_members 0,
+  assignments 0, competency_records 0, student_profiles 0 (verified by SQL).
+- **Suite:** jest 713/713 in 71 suites, tsc clean, before and after the two
+  instructor fixes. No automated test yet covers the two fixes.
+
+## First thing the next agent should do
+1. Add the two automated tests (forced change gate, instructor controls hidden
+   for a student) so the suite covers them. Then run the scored-competency sync
+   run in the browser with fresh accounts and screenshot the instructor view.
+2. Start 7A extensions in this order: reviewer credentials and role on the review
+   record, content change history with an audit trail on modification, and the
+   AI Tutor prioritising APPROVED content while visibly marking content still
+   under review.
+3. Then 7B, 7C, 7D, 7E, 7F, 7H, 7I in the brief's order. Report once per phase
+   with the real pass/fail counts.
