@@ -12,3 +12,5 @@ export function resumeRoute(nextLessonId: string | undefined | null): ResumeRout
   const id = typeof nextLessonId === 'string' ? nextLessonId.trim() : '';
   return id ? { kind: 'lesson', lessonId: id } : { kind: 'levels' };
 }
+
+// Build marker: deployed to confirm the service worker hands phones the new bundle.
