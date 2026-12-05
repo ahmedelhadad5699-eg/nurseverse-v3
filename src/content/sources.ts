@@ -32,6 +32,8 @@ export interface SourceDoc {
   verifiedOn: string;
   /** What clinical scope this source supports. */
   covers: string;
+  /** Version state the publisher states on the page, when it matters. */
+  note?: string;
 }
 
 const V = '2026-12-05';
@@ -67,7 +69,7 @@ export const SOURCES: SourceDoc[] = [
   { id: 'nice-ng5', org: 'NICE', title: 'Medicines optimisation: the safe and effective use of medicines to enable the best possible outcomes', code: 'NG5', section: 'whole guidance', url: 'https://www.nice.org.uk/guidance/ng5', verifiedOn: V, covers: 'medication safety, prescribing and administration' },
   { id: 'nice-ng31', org: 'NICE', title: 'Care of dying adults in the last days of life', code: 'NG31', section: 'whole guidance', url: 'https://www.nice.org.uk/guidance/ng31', verifiedOn: V, covers: 'end-of-life care' },
   { id: 'rcog-gtg63', org: 'RCOG', title: 'Antepartum Haemorrhage (Green-top Guideline No. 63)', code: 'GTG63', section: 'whole guideline', url: 'https://www.rcog.org.uk/guidance/browse%2Dall%2Dguidance/green%2Dtop%2Dguidelines/antepartum%2Dhaemorrhage%2Dgreen%2Dtop%2Dguideline%2Dno%2D63/', verifiedOn: V, covers: 'antepartum haemorrhage, placenta praevia and placental abruption' },
-  { id: 'rcog-gtg52', org: 'RCOG', title: 'Prevention and Management of Postpartum Haemorrhage (Green-top Guideline No. 52)', code: 'GTG52', section: 'whole guideline', url: 'https://www.rcog.org.uk/guidance/browse%2Dall%2Dguidance/green%2Dtop%2Dguidelines/prevention%2Dand%2Dmanagement%2Dof%2Dpostpartum%2Dhaemorrhage%2Dgreen%2Dtop%2Dguideline%2Dno%2D52/', verifiedOn: V, covers: 'postpartum haemorrhage prevention and management' },
+  { id: 'rcog-gtg52', org: 'RCOG', title: 'Prevention and Management of Postpartum Haemorrhage (Green-top Guideline No. 52)', code: 'GTG52', year: '2017', section: 'whole guideline', url: 'https://www.rcog.org.uk/guidance/browse%2Dall%2Dguidance/green%2Dtop%2Dguidelines/prevention%2Dand%2Dmanagement%2Dof%2Dpostpartum%2Dhaemorrhage%2Dgreen%2Dtop%2Dguideline%2Dno%2D52/', verifiedOn: V, covers: 'postpartum haemorrhage prevention and management', note: 'second edition, reviewed 2023; RCOG states a replacement is in development as No 52a and No 52b' },
   { id: 'nice-cg37', org: 'NICE', title: 'Postnatal care up to 8 weeks after birth', code: 'CG37', section: 'whole guidance', url: 'https://www.nice.org.uk/guidance/cg37', verifiedOn: V, covers: 'postnatal assessment and care of the mother' },
   { id: 'bts-oxygen', org: 'British Thoracic Society', title: 'Guideline: oxygen use in healthcare and emergency settings', section: 'whole guideline', url: 'https://www.brit-thoracic.org.uk/quality-improvement/guidelines/emergency-oxygen/', verifiedOn: V, covers: 'oxygen prescription, targets and delivery in acute care' },
   { id: 'sign-asthma', org: 'SIGN / British Thoracic Society', title: 'British guideline on the management of asthma', section: 'whole guideline', url: 'https://www.sign.ac.uk/our-guidelines/british-guideline-on-the-management-of-asthma/', verifiedOn: V, covers: 'asthma assessment and management' },
@@ -97,7 +99,8 @@ export function sourceById(id: string): SourceDoc | undefined {
 export function citation(doc: SourceDoc): string {
   const code = doc.code ? ` ${doc.code}` : '';
   const year = doc.year ? `, ${doc.year}` : '';
-  return `${doc.org}${code} — ${doc.title} (${doc.section}${year}). ${doc.url}`;
+  const note = doc.note ? ` — ${doc.note}` : '';
+  return `${doc.org}${code} — ${doc.title} (${doc.section}${year})${note}. ${doc.url}`;
 }
 
 interface Rule {
