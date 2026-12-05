@@ -370,7 +370,33 @@ and the public read-only view at `#/verify/<public_id>`.
 - **Anyone can check one without an account.** `#/verify/<id>` reads through the public read policy
   and renders the record with no sign-in.
 
-Verified: engine and store covered by tests, screen and public route build and deploy, and the
-deployed route resolves (deploy 4c281e2). Not yet exercised live with a real issued certificate: no
-learner met the requirement during the run, so the issued record and its public view are still only
-test-covered. That is the first thing to do next.
+Verified live (deploy 4c281e2, requirement fix deployed later the same day):
+
+- A learner account was created through the app's own sign-up path (Welcome -> Get Started -> Personal
+  Info -> Academic Info -> Role -> Create Account). The project's signup rate limit had cleared, so no
+  dashboard shortcut was used this time.
+- More -> Certificates showed the requirement, the three requirement lines with their state, score and
+  evidence count, the refusal with what was missing, and Issue certificate disabled. Screenshot
+  cloud-browser-20261205-122618.png.
+- Evidence was earned through real activity on the live site: a 12-question quiz (12/12, source
+  question), three skills checklists at 100% (medication rights, PPE, oxygen therapy; source skill) and
+  the sepsis virtual patient at 100% with every debrief domain 1/1 (source simulation). The passport then
+  read patient assessment 3 results, patient safety 6, medication safety 3, all strong, overall 100%.
+
+Defect found by trying to earn it, fixed and deployed: the Foundations requirement named
+`patient-assessment`, which is not a CompetencyId the engine ever records (the real id is `assessment`),
+so the first requirement could never be met and the certificate could never be issued - the screen said
+"patient-assessment is not part of this passport" no matter what the learner did. The definition is now
+v1.1 with the correct id, and `src/data/certificateDefinitions.test.ts` checks every requirement against
+the engine's id list so it cannot recur.
+
+Still open at the end of this run: the issue step itself. The Certificates screen asks for a sign-in
+before it will issue, and it rejected the account the app had just created ("Wrong email or password"),
+so no certificate row was written and the public verification view has still not been exercised with a
+real issued record. Two things to settle next: whether that screen's sign-in shares the app's auth
+session (the app showed the learner signed in and with progress while this screen asked to sign in), and
+whether the account's password was set correctly at sign-up. Everything up to the issue is proved.
+
+Also measured on this bundle: warm-cache FCP 460/424/548 ms (median 460, spread 124 ms), DCL median
+366 ms, all assets served from cache (transferSize 0); the cold-load figure was not captured this run.
+
