@@ -9710,7 +9710,150 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "عناية الفم وتعويض هرموني مدى الحياة عند الحاجة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 52-year-old woman is on the second day after surgery through the nose to remove a pituitary tumour. She says she is passing a lot of urine and is very thirsty. She also says her vision, which was poor at the sides before the operation, is no better yet. She has a headache and her nose has been running clear.",
+      patientAr: "ست 52 سنة في اليوم التاني بعد جراحة من الأنف لاستئصال ورم في الغدة النخامية. بتقول بتبول كمية كبيرة وعطشانة جدًا. وبتقول نظرها اللي كان ضعيف على الجوانب قبل العملية لسه ما تحسنش. عندها صداع ومناخيرها بتنزل سائل صافي.",
+      vitals: [
+        {
+          label: "Urine output",
+          labelAr: "كمية البول",
+          value: "350 mL/hour for 3 hours"
+        },
+        {
+          label: "Urine colour",
+          labelAr: "لون البول",
+          value: "pale, dilute"
+        },
+        {
+          label: "Serum sodium",
+          labelAr: "الصوديوم",
+          value: "151 mmol/L"
+        },
+        {
+          label: "Serum osmolality",
+          labelAr: "أسمولية الدم",
+          value: "302 mOsm/kg"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "118/74 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "92/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.2 C"
+        },
+        {
+          label: "GCS",
+          labelAr: "مقياس الوعي",
+          value: "15"
+        },
+        {
+          label: "Visual fields",
+          labelAr: "مجال النظر",
+          value: "bitemporal defect, unchanged"
+        }
+      ],
+      reasoningEn: "Passing large volumes of pale urine with a rising sodium after pituitary surgery is the pattern of diabetes insipidus: the brain has stopped releasing the hormone that tells the kidney to hold water, so the water goes out and the sodium climbs. That is a fluid and electrolyte emergency in slow motion, and it is caught by the nurse writing down the hourly urine output and the fluid balance, not by waiting for the patient to look unwell. The clear fluid from her nose matters too, because it may be cerebrospinal fluid leaking through the operation site, and that changes what she is allowed to do - no nose blowing, no straining, and it is reported rather than wiped away. Her vision being unchanged is not a failure yet, but it is measured and recorded every time, because a new loss of vision after this operation is a reason to call the surgeon at once.",
+      reasoningAr: "تبول كميات كبيرة من بول فاتح مع صوديوم بيزيد بعد جراحة النخامية هو نمط البول السكري التفه: المخ بطل يفرز الهرمون اللي بيقول للكلية تحتفظ بالماء، فالماء بيخرج والصوديوم بيطلع. ده طوارئ سوائل وأملاح ببطء، وبيتلقط بأن التمريض بيكتب كمية البول كل ساعة وميزان السوائل، مش بأنه يستنى المريضة تبان تعبانة. السائل الصافي من مناخيرها مهم كمان، لأنه ممكن يكون سائل نخاعي شوكي بيسرب من مكان العملية، وده بيغير المسموح لها - مفيش نفخ في المناخير ولا زق، وبيتبلّغ عنه مش بيتشال بالمناديل. نظرها ما اتغيرش مش فشل لسه، لكنه بيتقاس ويتسجل كل مرة، لأن فقد نظر جديد بعد العملية دي سبب إنك تكلم الجراح فورًا.",
+      steps: [
+        {
+          en: "Measure and record the urine output hourly with the fluid balance, and report output above the volume the protocol sets per hour, because that number is the first sign.",
+          ar: "قيس وسجّل البول كل ساعة مع ميزان السوائل، وبلّغ عن كمية فوق اللي البروتوكول بيحدده في الساعة، لأن الرقم ده أول علامة."
+        },
+        {
+          en: "Report the sodium, the urine output and the thirst together, and ask for the fluid plan and the tests the protocol names, including the urine and serum osmolality.",
+          ar: "بلّغ بالصوديوم وكمية البول والعطش مع بعض، واطلب خطة السوائل والتحاليل اللي البروتوكول بيسميها، بما فيها أسمولية البول والدم."
+        },
+        {
+          en: "Do the neurological observations at the interval the protocol sets, with the conscious level, the pupils and the vision, and record the visual fields the way the protocol describes.",
+          ar: "اعمل الملاحظات العصبية في الفاصل اللي البروتوكول بيحدده، بمستوى الوعي والحدقات والنظر، وسجّل مجالات النظر بالطريقة اللي البروتوكول بيوصفها."
+        },
+        {
+          en: "Report the clear nasal discharge, and test it as the protocol says rather than assuming it is a runny nose, and keep her from blowing her nose or straining.",
+          ar: "بلّغ عن السائل الصافي من الأنف، وحلله زي ما البروتوكول بيقول بدل ما تفترض إنه زكام، ومنعها من نفخ مناخيرها أو الزق."
+        },
+        {
+          en: "Give the fluid replacement exactly as prescribed, whether by mouth or by line, and record what went in against what came out, because the sodium is corrected by the balance and not by a guess.",
+          ar: "ادي تعويض السوائل زي ما هو مكتوب بالظبط، بالفم أو بالخط، وسجّل الداخل مقابل الخارج، لأن الصوديوم بيتصلح بالميزان مش بالتخمين."
+        },
+        {
+          en: "Check her other hormones and her steroid cover as the protocol says, and report a falling blood pressure, a low sugar or a rising temperature, because the pituitary controls the hormones that keep her stable.",
+          ar: "اتشيك على باقي هرموناتها وتغطية الستيرويد زي ما البروتوكول بيقول، وبلّغ عن ضغط بينزل أو سكر واطي أو حرارة بتزيد، لأن النخامية بتتحكم في الهرمونات اللي بتخليها مستقرة."
+        },
+        {
+          en: "Ask about thirst, headache and any change in vision every time you do the observations, because those are the symptoms she can tell you before the numbers move.",
+          ar: "اسأل عن العطش والصداع وأي تغير في النظر كل مرة تعمل العلامات، لأن دي الأعراض اللي تقدر تقولها قبل ما الأرقام تتغير."
+        },
+        {
+          en: "Teach her the discharge rules: no nose blowing, no heavy lifting or straining, sneeze with the mouth open, and come back at once for a severe headache, a fever, clear fluid from the nose or any change in vision.",
+          ar: "علّمها قواعد الخروج: مفيش نفخ في المناخير، ومفيش شيل تقيل أو زق، وتعطس وبقّها مفتوح، وترجع فورًا لو صداع شديد أو حرارة أو سائل صافي من الأنف أو أي تغير في النظر."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Recording the urine output as a shift total and missing the hourly rate.",
+          ar: "تسجّل البول كمجموع وردية وتفوّت المعدل في الساعة."
+        },
+        {
+          en: "Wiping the clear nasal fluid away and writing it up as a runny nose.",
+          ar: "تشيل السائل الصافي بالمناديل وتكتبه زكام."
+        },
+        {
+          en: "Letting her blow her nose to clear the headache.",
+          ar: "تسي بها تنفخ مناخيرها عشان الصداع يروح."
+        },
+        {
+          en: "Restricting fluids because the urine output is high.",
+          ar: "تقيّد السوائل لأن البول كتير."
+        },
+        {
+          en: "Not checking the visual fields because they were abnormal before surgery.",
+          ar: "ما تفحصش مجالات النظر لأنها كانت غير طبيعية قبل العملية."
+        }
+      ],
+      escalate: [
+        {
+          en: "A sodium above the protocol's limit, or a falling conscious level with a rising sodium, needs urgent medical review, because the correction has to be done carefully and not fast.",
+          ar: "صوديوم فوق حد البروتوكول، أو مستوى وعي بينزل مع صوديوم بيزيد، محتاج مراجعة طبية عاجلة، لأن التصحيح لازم يتم بحرص مش بسرعة."
+        },
+        {
+          en: "A new loss of vision, a severe headache, or clear fluid from the nose that keeps coming needs the surgical team at once.",
+          ar: "فقد نظر جديد، أو صداع شديد، أو سائل صافي من الأنف مستمر، محتاج الفريق الجراحي فورًا."
+        },
+        {
+          en: "A fever, neck stiffness or confusion after this operation needs urgent assessment for meningitis.",
+          ar: "حرارة، أو رقبة متيبسة، أو تشوش بعد العملية دي، محتاج تقييم عاجل لالتهاب سحايا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is the hourly urine output the key number?",
+          qAr: "ليه كمية البول كل ساعة هي الرقم المفتاح؟",
+          a: "Because the kidney losing water is the first thing that happens, and the sodium rises afterwards. By the time she looks unwell the sodium is already high, so the hourly volume and the fluid balance are what let the team act before that.",
+          aAr: "لأن الكلية وهي بتفقد مية هي أول حاجة بتحصل، والصوديوم بيطلع بعدها. لما تبان تعبانة يكون الصوديوم عالي خلاص، فكمية البول كل ساعة وميزان السوائل هما اللي بيخلوا الفريق يتحرك قبل كده."
+        },
+        {
+          q: "Why does the clear fluid from her nose matter so much?",
+          qAr: "ليه السائل الصافي من مناخيرها مهم للدرجة دي؟",
+          a: "Because the operation went through the nose, and a leak of cerebrospinal fluid means there is a way for bacteria to reach the brain. It is tested, reported, and she is kept from blowing her nose or straining, because pressure pushes more fluid out.",
+          aAr: "لأن العملية كانت من الأنف، وتسريب السائل النخاعي معناه إن فيه طريق للبكتيريا توصل للمخ. بيتحلل ويتبلّغ، وبتتمنع من نفخ مناخيرها والزق، لأن الضغط بيزق سائل أكتر."
+        },
+        {
+          q: "Why not just give her less fluid?",
+          qAr: "ليه ما نديش سوائل أقل وخلاص؟",
+          a: "Because the water she is losing has to be replaced at the rate the team sets, and restricting it makes the sodium climb faster. The correction is a balance done on measurements, which is why the output, the input and the sodium are recorded together.",
+          aAr: "لأن الماء اللي بتخسره لازم يتعوّض بالمعدل اللي الفريق بيحدده، وتقييده بيخلي الصوديوم يطلع أسرع. التصحيح ميزان بيتم على قياسات، وعشان كده البول والداخل والصوديوم بيتسجلوا مع بعض."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-042",
@@ -9810,7 +9953,150 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "رتّب المتابعة ونصائح طارئة مكتوبة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 45-year-old woman with Graves' disease is brought in by her husband. She has had a chest infection for a week and today she is agitated, sweaty and vomiting, and she does not make sense. Her husband says she stopped her tablets months ago because she felt better. She is hot to touch and her heart is racing irregularly.",
+      patientAr: "ست 45 سنة عندها مرض جريفز جابها جوزها. عندها عدوى صدر من أسبوع والنهارده مهياجة وعرقانة وبترجّع وكلامها مش مفهوم. جوزها بيقول وقفت حبوبها من شهور لأنها حسنت. جسمها سخن للمس وقلبها بيدق بسرعة وغير منتظم.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "40.2 C"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "152/min, irregular"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "142/58 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "28/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "93% on air"
+        },
+        {
+          label: "GCS",
+          labelAr: "مقياس الوعي",
+          value: "14, agitated"
+        },
+        {
+          label: "TSH",
+          labelAr: "هرمون الغدة المنبه",
+          value: "suppressed"
+        },
+        {
+          label: "Free T4",
+          labelAr: "الهرمون الحر",
+          value: "very high"
+        },
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "3.4 mmol/L"
+        }
+      ],
+      reasoningEn: "A fever of 40 with a racing irregular heart, agitation, vomiting and a suppressed thyroid test in a woman with Graves' disease who stopped her treatment is a thyroid storm, and it is triggered by her chest infection. It is one of the few endocrine emergencies that kills within hours, and the treatment is several things at once, in an order that matters: cooling and fluids, a drug that blocks the effect of the hormone on the heart, a drug that stops the gland making more, iodine given only after that drug has started, and steroid. The order exists because iodine given first feeds the gland, and because the heart is the organ that fails. Every effort goes into finding and treating the trigger, because the storm does not settle while the infection burns.",
+      reasoningAr: "حرارة 40 مع قلب سريع غير منتظم وهياج وترجيع وتحليل غدة مكبوت في ست عندها جريفز ووقفت علاجها = عاصفة درقية، ومحفّزها عدوى صدرها. دي واحدة من طوارئ الغدد القليلة اللي بتقتل في ساعات، والعلاج كذا حاجة في نفس الوقت بترتيب مهم: تبريد وسوائل، ودوا بيحجب تأثير الهرمون على القلب، ودوا بيوقف تصنيع الغدة، ويود مش بيتدي إلا بعد ما الدوا ده يبدأ، وستيرويد. الترتيب موجود لأن اليود لو اتدي الأول بيغذي الغدة، ولأن القلب هو العضو اللي بيفشل. كل المجهود بيروح للقاء السبب وعلاجه، لأن العاصفة مش بتهدى والعدوى شغالة.",
+      steps: [
+        {
+          en: "Report the temperature, the pulse, the conscious level and the thyroid results to the doctor immediately as a suspected thyroid storm, and say the numbers out loud.",
+          ar: "بلّغ الطبيب فورًا بالحرارة والنبض ومستوى الوعي ونتايج الغدة كعاصفة درقية مشتبهة، وقول الأرقام بصوت عالي."
+        },
+        {
+          en: "Start the cooling the protocol names, with the measures it lists, and record the temperature at the interval it sets.",
+          ar: "ابدأ التبريد اللي البروتوكول بيسميه، بالإجراءات اللي بيسردها، وسجّل الحرارة في الفاصل اللي بيحدده."
+        },
+        {
+          en: "Give the fluids and the oxygen as prescribed, and record the blood pressure, the pulse and the urine output, because she is losing fluid through sweat and vomiting.",
+          ar: "ادي السوائل والأكسجين زي ما هو مكتوب، وسجّل الضغط والنبض والبول، لأنها بتفقد سوائل بالعرق والترجيع."
+        },
+        {
+          en: "Give the medicines in the order the protocol sets, and make sure the iodine is not given before the drug that blocks the gland's production, because the order is part of the treatment.",
+          ar: "ادي الأدوية بالترتيب اللي البروتوكول بيحدده، واتأكد إن اليود مش بيتدي قبل الدوا اللي بيوقف تصنيع الغدة، لأن الترتيب جزء من العلاج."
+        },
+        {
+          en: "Put her on continuous cardiac monitoring and report any change in the rhythm, because an irregular fast rhythm in this state can turn into a worse one.",
+          ar: "حطها على مراقبة قلب مستمرة وبلّغ عن أي تغير في النظم، لأن نظم سريع غير منتظم في الحالة دي ممكن يتحول لواحد أوحش."
+        },
+        {
+          en: "Find and treat the trigger: the chest infection in her case, with the cultures, the antibiotics and the observations the protocol asks for.",
+          ar: "لاقي وعالج السبب: عدوى الصدر في حالتها، بالمزارع والمضاد الحيوي والعلامات اللي البروتوكول بيطلبها."
+        },
+        {
+          en: "Keep her calm, in a quiet place, with the lights low, and explain each step in short sentences, because agitation raises the heart rate further.",
+          ar: "خليها هادية، في مكان هادي، والنور واطي، واشرح كل خطوة بجمل قصيرة، لأن الهياج بيرفع النبض أكتر."
+        },
+        {
+          en: "Ask about the tablets she stopped, what she was taking, and how long ago, and record it, because the plan and the discharge teaching both depend on it.",
+          ar: "اسأل عن الحبوب اللي وقفتها، وكانت بتاخد ايه، ومن امتى، وسجّله، لأن الخطة وتعليم الخروج الاتنين بيعتمدوا عليه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving the iodine first because it is written on the chart.",
+          ar: "تدي اليود الأول لأنه مكتوب في الأوراق."
+        },
+        {
+          en: "Treating the fever with paracetamol and waiting to see.",
+          ar: "تعالج الحرارة بالباراسيتامول وتستنى."
+        },
+        {
+          en: "Leaving her in a hot, busy bay because the side room is being cleaned.",
+          ar: "تسي بها في غرفة سخنة ومزدحمة لأن الأوضة الفردية بتتنضف."
+        },
+        {
+          en: "Ignoring the chest infection because the thyroid is the main problem.",
+          ar: "تتجاهل عدوى الصدر لأن الغدة هي المشكلة الأساسية."
+        },
+        {
+          en: "Giving a beta-blocker without checking the rhythm and the blood pressure first.",
+          ar: "تدي حاجز بيتا بدون فحص النظم والضغط الأول."
+        }
+      ],
+      escalate: [
+        {
+          en: "A rising temperature that does not respond to cooling, a falling conscious level, or a falling blood pressure needs the critical care team and the protocol's escalation immediately.",
+          ar: "حرارة بتزيد ومش بتستجيب للتبريد، أو مستوى وعي بينزل، أو ضغط بينزل، محتاج فريق الرعاية الحرجة وتصعيد البروتوكول فورًا."
+        },
+        {
+          en: "A rhythm that becomes irregular in a new way, or a pulse that cannot be brought down, needs urgent medical review.",
+          ar: "نظم بقى غير منتظم بشكل جديد، أو نبض مش بينزل، محتاج مراجعة طبية عاجلة."
+        },
+        {
+          en: "A potassium below the protocol's level, or vomiting that stops her taking the tablets, needs same-hour review.",
+          ar: "بوتاسيوم تحت مستوى البروتوكول، أو ترجيع بيمنعها تاخد الحبوب، محتاج مراجعة نفس الساعة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does the order of the medicines matter?",
+          qAr: "ليه ترتيب الأدوية مهم؟",
+          a: "Because iodine both feeds the gland and blocks it depending on what has already happened: given after the drug that stops production, it blocks the release of hormone that is already made. Given first, it is fuel. The protocol's order is the treatment, not a formality.",
+          aAr: "لأن اليود بيغذي الغدة وبيحجبها حسب اللي حصل قبله: لو اتدي بعد الدوا اللي بيوقف التصنيع، بيحجب إفراز الهرمون اللي اتعمل خلاص. لو اتدي الأول، بيبقى وقود. ترتيب البروتوكول هو العلاج مش شكل."
+        },
+        {
+          q: "Why hunt for the infection when the thyroid is the emergency?",
+          qAr: "ليه ندور على العدوى والغدة هي الطوارئ؟",
+          a: "Because an infection is what starts a storm, and the storm does not settle while the infection burns. Treating the thyroid without treating the trigger is treating half the problem, and the half left is what brings her back.",
+          aAr: "لأن العدوى هي اللي بتشعل العاصفة، والعاصفة مش بتهدى والعدوى شغالة. علاج الغدة بدون علاج السبب علاج لنص المشكلة، والنص السايب هو اللي بيرجعها."
+        },
+        {
+          q: "Why does her stopping the tablets matter now?",
+          qAr: "ليه وقفها للحبوب مهم دلوقتي؟",
+          a: "Because untreated Graves' disease is what made the storm possible, and the infection was the spark. It also tells you what the discharge plan has to fix: the reason she stopped, the explanation she needs, and the follow-up that keeps her on treatment.",
+          aAr: "لأن جريفز غير المعالج هو اللي خلا العاصفة ممكنة، والعدوى كانت الشرارة. وده كمان بيقولك خطة الخروج لازم تصلح ايه: سبب وقفها، والشرح اللي محتاجاه، والمتابعة اللي تخليها على العلاج."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-043",
@@ -9911,7 +10197,155 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "تخطيط الخروج المبكر والمتابعة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 74-year-old man with heart failure, chronic kidney disease and an irregular heartbeat is admitted with a chest infection. He takes a diuretic, a blood thinner for his heart rhythm, and tablets for his blood pressure. He has been more breathless for three days and his ankles are more swollen. He is on his usual dose of everything, and nobody has looked at his kidney function since the spring.",
+      patientAr: "راجل 74 سنة عنده فشل قلب ومرض كلى مزمن ونبض غير منتظم متدخل بعدوى صدر. بياخد مدر ومسيل دم لنظم قلبه وحبوب ضغط. بقاله تلات أيام أكتر نهجان وكواحله أكتر تورمًا. هو على جرعاته المعتادة من كل حاجة، ومحدش بص على وظايف كليته من الربيع.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "104/64 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "108/min, irregular"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "28/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "89% on air"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.4 C"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "82 kg"
+        },
+        {
+          label: "Weight two weeks ago",
+          labelAr: "الوزن من أسبوعين",
+          value: "78 kg"
+        },
+        {
+          label: "Creatinine",
+          labelAr: "الكرياتينين",
+          value: "240 umol/L, was 160"
+        },
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "5.7 mmol/L"
+        },
+        {
+          label: "INR",
+          labelAr: "زمن البروثرومبين",
+          value: "4.6"
+        }
+      ],
+      reasoningEn: "This man is the integration case in one bed: an infection has tipped a heart that was already failing, the fluid has built up four kilograms, the kidney has declined because it is short of blood, and the blood thinner has drifted above its range while he is infected. Each problem makes the others worse, and each number on the chart belongs to a different body system that has to be read together. The potassium and the INR are the two that can harm him today, and both come from medicines that were right for him when his kidney function was better. Reading the chart as a whole - the weight, the pressure, the rhythm, the kidney, the clotting - is the skill this lesson is about, and no single specialty owns it.",
+      reasoningAr: "الراجل ده حالة التكامل في سرير واحد: عدوى قلبت قلبًا كان فاشلًا أصلًا، والسوائل تراكمت أربع كيلو، والكلية نزلت لأنها ناقصة دم، ومسيل الدم طلع فوق مداه وهو مريض بعدوى. كل مشكلة بتوحّش التانية، وكل رقم في الأوراق تابع لجهاز مختلف لازم يتقرا مع بعضه. البوتاسيوم والـ INR هما اللي ممكن يأذوه النهارده، والاتنين جايين من أدوية كانت صح له لما كليته كانت أحسن. قراية الأوراق ككل - الوزن والضغط والنظم والكلية والسيولة - هي مهارة الدرس ده، ومفيش تخصص واحد بيملكها.",
+      steps: [
+        {
+          en: "Report the picture as a whole to the doctor: the saturation, the weight gain, the rising creatinine, the potassium of 5.7 and the INR of 4.6, with the medicine list he is actually taking.",
+          ar: "بلّغ الطبيب بالصورة ككل: التشبع، وزيادة الوزن، والكرياتينين الطالع، والبوتاسيوم 5.7، والـ INR 4.6، مع لستة الأدوية اللي بياخدها فعلًا."
+        },
+        {
+          en: "Sit him up, give oxygen to the target range the protocol sets, and record the work of breathing and the saturation after each change.",
+          ar: "قعّده، وادي أكسجين للمدى اللي البروتوكول بيحدده، وسجّل مجهود التنفس والتشبع بعد كل تغيير."
+        },
+        {
+          en: "Start the sepsis screen and the cultures the protocol names, and make sure the antibiotic is given in the time it sets, because the infection is what tipped him.",
+          ar: "ابدأ فحص الإنتان والمزارع اللي البروتوكول بيسميها، واتأكد إن المضاد الحيوي اتدي في الوقت اللي بيحدده، لأن العدوى هي اللي قلبت حالته."
+        },
+        {
+          en: "Record the strict fluid balance and the daily weight, and report a urine output below the protocol's hourly volume, because the kidney is the organ that is telling you about the circulation.",
+          ar: "سجّل ميزان السوائل بدقة والوزن اليومي، وبلّغ عن بول أقل من الحجم اللي البروتوكول بيحدده في الساعة، لأن الكلية هي العضو اللي بيقولك عن الدورة الدموية."
+        },
+        {
+          en: "Report the high potassium and the high INR before any new medicine is given, and check the charts for the drugs that need a dose change at this kidney function.",
+          ar: "بلّغ بالبوتاسيوم العالي والـ INR العالي قبل أي دوا جديد، وراجع الأوراق على الأدوية اللي محتاجة تعديل جرعة عند وظيفة الكلية دي."
+        },
+        {
+          en: "Monitor the rhythm and report a change, because an irregular fast rhythm with a low blood pressure and a high potassium is a combination that can stop the heart.",
+          ar: "راقب النظم وبلّغ بأي تغير، لأن نظم سريع غير منتظم مع ضغط واطي وبوتاسيوم عالي خليط ممكن يوقف القلب."
+        },
+        {
+          en: "Check what he actually takes at home, including anything bought over the counter, and compare it with the chart, because the diuretic dose and the blood thinner are the two that matter most here.",
+          ar: "راجع بياخد ايه فعلًا في البيت، بما فيه أي حاجة من غير روشتة، وقارنه بالأوراق، لأن جرعة المدر ومسيل الدم هما الأهم هنا."
+        },
+        {
+          en: "Record what was found and what was changed, and make sure the discharge plan includes the repeat bloods, the weight monitoring and who to call, because the next admission is prevented there.",
+          ar: "سجّل اللي اتلاقى واللي اتغير، واتأكد إن خطة الخروج فيها تحاليل المتابعة ومراقبة الوزن ومين يتصل بيه، لأن الدخول الجاي بيتمنع من هناك."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Treating the chest infection and leaving the potassium and the INR for the morning.",
+          ar: "تعالج عدوى الصدر وتسيب البوتاسيوم والـ INR للصبح."
+        },
+        {
+          en: "Giving the usual diuretic dose without checking the kidney function and the blood pressure.",
+          ar: "تدي جرعة المدر المعتادة بدون مراجعة وظيفة الكلية والضغط."
+        },
+        {
+          en: "Reading each number alone and reporting them one at a time to different people.",
+          ar: "تقرا كل رقم لوحده وتبلّغ بيهم واحد واحد لناس مختلفة."
+        },
+        {
+          en: "Recording the weight once on admission and not daily.",
+          ar: "تسجّل الوزن مرة عند الدخول ومش كل يوم."
+        },
+        {
+          en: "Assuming the blood thinner dose is right because it is the dose he always takes.",
+          ar: "تفترض إن جرعة مسيل الدم صح لأنها اللي بياخدها دايمًا."
+        }
+      ],
+      escalate: [
+        {
+          en: "A potassium above the protocol's level with any ECG change, or an irregular pulse that is new, needs immediate review and treatment.",
+          ar: "بوتاسيوم فوق مستوى البروتوكول مع أي تغير في رسم القلب، أو نبض غير منتظم جديد، محتاج مراجعة وعلاج فورًا."
+        },
+        {
+          en: "An INR above the protocol's range with any bleeding, or a fall or a bang on the head, needs urgent review and the reversal plan.",
+          ar: "INR فوق مدى البروتوكول مع أي نزيف، أو وقعة أو خبطة على الراس، محتاج مراجعة عاجلة وخطة العكس."
+        },
+        {
+          en: "A falling blood pressure, a rising lactate, or a falling conscious level means septic shock and needs the emergency team now.",
+          ar: "ضغط بينزل، أو لاكتات بتزيد، أو مستوى وعي بينزل، معناها صدمة إنتانية ومحتاجة فريق الطوارئ حالًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why read the numbers together rather than one at a time?",
+          qAr: "ليه نقرا الأرقام مع بعض مش واحد واحد؟",
+          a: "Because each one explains the next: the infection raises the breathing and the pulse, the failing heart backs fluid up, the fluid and the low pressure reduce the kidney's blood supply, and the kidney then cannot clear the potassium or the blood thinner. Treated alone, each fix breaks something else.",
+          aAr: "لأن كل واحد بيفسر اللي بعده: العدوى بترفع التنفس والنبض، والقلب الفاشل بيرجع السوائل، والسوائل والضغط الواطي بيقللوا الدم للكلية، والكلية بعدها مش بتقدر تصرف البوتاسيوم ولا مسيل الدم. لو اتعالجوا لوحدهم، كل تصليح بيكسر حاجة تانية."
+        },
+        {
+          q: "Why does the kidney function change the dose of medicines he has taken for years?",
+          qAr: "ليه وظيفة الكلية بتغير جرعة أدوية بياخدها من سنين؟",
+          a: "Because most of those medicines leave the body through the kidney, so when the kidney slows down the same dose becomes a higher dose in the blood. That is how a correct prescription becomes a high potassium and a high INR during an infection.",
+          aAr: "لأن معظم الأدوية دي بتخرج من الجسم عن طريق الكلية، فلما الكلية تبطأ نفس الجرعة تبقى جرعة أعلى في الدم. وعشان كده روشتة كانت صح بتتحول لبوتاسيوم عالي و INR عالي أثناء عدوى."
+        },
+        {
+          q: "Why is the daily weight part of the emergency, not just the monitoring?",
+          qAr: "ليه الوزن اليومي جزء من الطوارئ مش مجرد متابعة؟",
+          a: "Because the weight is the only measure of the fluid he is carrying that he cannot hide, and four kilograms in two weeks is the diuretic plan failing. It tells the team how much to take off and whether the treatment is working, which is why it is done every day at the same time.",
+          aAr: "لأن الوزن هو المقياس الوحيد للسوائل اللي شايلها اللي مش ممكن يخبيها، وأربع كيلو في أسبوعين معناهم إن خطة المدر فشلت. بيقول للفريق يشيل قد ايه وهل العلاج بيشتغل، وعشان كده بيتقاس كل يوم نفس الوقت."
+        }
+      ]
+    }
   },
   {
     id: "NV-L08-044",
@@ -10012,6 +10446,149 @@ export const LEVEL_08_CONTENT: Lesson[] = [
           "ثبّت المهارات لصحة البالغين الثانية"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 72-year-old woman is being discharged after a chest infection. She takes nine medicines, including insulin, a blood thinner, a diuretic and a potassium supplement. The discharge letter lists a new antibiotic and a new anti-inflammatory for her back. She lives alone and her daughter collects her medicines from the pharmacy. The nurse notices two boxes of the same blood thinner in her bag.",
+      patientAr: "ست 72 سنة بتخرج بعد عدوى صدر. بتاخد تسع أدوية، منهم أنسولين ومسيل دم ومدر ومكمل بوتاسيوم. خطاب الخروج فيه مضاد حيوي جديد ومضاد التهاب جديد لضهرها. عايشة لوحدها وبنتها بتجيب أدويتها من الصيدلية. الممرضة لاحظت علبتين من نفس مسيل الدم في شنطتها.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "128/76 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "84/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "96% on air"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Creatinine",
+          labelAr: "الكرياتينين",
+          value: "150 umol/L"
+        },
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "5.2 mmol/L"
+        },
+        {
+          label: "INR",
+          labelAr: "زمن البروثرومبين",
+          value: "3.4"
+        },
+        {
+          label: "Medicines on the list",
+          labelAr: "عدد الأدوية",
+          value: "9"
+        },
+        {
+          label: "Boxes in the bag",
+          labelAr: "العلب في الشنطة",
+          value: "2 of the same blood thinner"
+        }
+      ],
+      reasoningEn: "This is the last lesson of the level because this is where most harm happens: not in the emergency, but at the discharge of an older woman living alone with nine medicines, two boxes of the same blood thinner and two new drugs added for a back and a chest. The anti-inflammatory she has been given is the one that can hurt a kidney that is already working at a reduced rate and push her potassium up, and the duplicate blood thinner is how an INR of 3.4 becomes a bleed. The check that prevents all of it is unglamorous and it is the nurse's: reconcile every list against every box, ask what she actually takes and who gives it, and make sure she can say back what each medicine is for.",
+      reasoningAr: "ده آخر درس في المستوى لأن هنا بيحصل أغلب الضرر: مش في الطوارئ، لكن عند خروج ست كبيرة عايشة لوحدها بتسع أدوية وعلبتين من نفس مسيل الدم ودواين جداد اتضافوا لضهر وصدر. مضاد الالتهاب اللي اتدي لها هو اللي ممكن يأذي كلية شغالة بمعدل أقل ويرفع بوتاسيومها، ومسيل الدم المكرر هو اللي بيحول INR 3.4 لنزيف. الفحص اللي بيمنع ده كله مش لامع وهو شغل التمريض: طابق كل لستة مع كل علبة، واسأل هي بتاخد ايه فعلًا ومين بيديه، واتأكد إنها تقدر تقول كل دوا ليه.",
+      steps: [
+        {
+          en: "Reconcile the discharge list against every box in her bag and the pharmacy record, and stop at every difference rather than signing the list off.",
+          ar: "طابق لستة الخروج مع كل علبة في شنطتها وسجل الصيدلية، وقف عند كل فرق بدل ما تمضي اللستة."
+        },
+        {
+          en: "Report the duplicate blood thinner and the new anti-inflammatory to the prescriber before she leaves, with her kidney function and her potassium, and ask for the plan in writing.",
+          ar: "بلّغ الطبيب بمسيل الدم المكرر ومضاد الالتهاب الجديد قبل ما تمشي، مع وظيفة كليتها وبوتاسيومها، واطلب الخطة مكتوبة."
+        },
+        {
+          en: "Check the INR and the potassium against the protocol's range and report the values with the medicines that affect them.",
+          ar: "راجع الـ INR والبوتاسيوم على مدى البروتوكول وبلّغ بالقيم مع الأدوية اللي بتأثر فيهم."
+        },
+        {
+          en: "Ask her, in her own words, what each medicine is for and when she takes it, and who fills the box, because the person who gives the medicine is part of the safety check.",
+          ar: "اسألها بكلامها كل دوا ليه وامتى بتاخده ومين بيملا علبة الأدوية، لأن اللي بيدي الدوا جزء من فحص الأمان."
+        },
+        {
+          en: "Check the high-alert medicines separately: the insulin dose, the blood thinner, the potassium and the diuretic, and write the dose and the reason next to each on her copy.",
+          ar: "راجع أدوية الخطر العالي لوحدها: جرعة الأنسولين، ومسيل الدم، والبوتاسيوم، والمدر، واكتب الجرعة والسبب جنب كل واحد في نسختها."
+        },
+        {
+          en: "Give her one list, with the times, the doses and the reason for each medicine, and put the medicines in a box or a chart she can follow, with her daughter shown the same list.",
+          ar: "اديها لستة واحدة، بالمواعيد والجرعات وسبب كل دوا، وحط الأدوية في علبة أو جدول تقدر تمشي عليه، ووري نفس اللستة لبنتها."
+        },
+        {
+          en: "Teach the warning signs to call for: black stools, bruising, a nosebleed that will not stop, a fall or a bang on the head, a low sugar, or a urine output that drops.",
+          ar: "علّمها علامات الخطر اللي تتصل بيها: براز أسود، أو كدمات، أو رعاف مش بيقف، أو وقعة أو خبطة على الراس، أو نقص سكر، أو بول بيقل."
+        },
+        {
+          en: "Make sure the follow-up for the blood test exists before she leaves, and that the person who will take her is the one who heard the plan.",
+          ar: "اتأكد إن متابعة تحليل الدم موجودة قبل ما تمشي، وإن اللي هياخدها هو اللي سمع الخطة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Signing the discharge list without opening the bag.",
+          ar: "تمضي لستة الخروج بدون ما تفتح الشنطة."
+        },
+        {
+          en: "Adding the new anti-inflammatory without checking the kidney function and the potassium.",
+          ar: "تضيف مضاد الالتهاب الجديد بدون مراجعة وظيفة الكلية والبوتاسيوم."
+        },
+        {
+          en: "Giving her a printed list with no explanation and no teach-back.",
+          ar: "تديها لستة مطبوعة بدون شرح وبدون إعادة شرح."
+        },
+        {
+          en: "Assuming the daughter knows the plan because she collects the medicines.",
+          ar: "تفترض إن بنتها عارفة الخطة لأنها بتجيب الأدوية."
+        },
+        {
+          en: "Leaving the duplicate box in the bag because the pharmacy will sort it out.",
+          ar: "تسيب العلبة المكررة في الشنطة لأن الصيدلية هتظبطها."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any bleeding - black stools, vomit with blood, a nosebleed that will not stop, or a fall with a head injury - on a blood thinner needs urgent assessment and the reversal plan.",
+          ar: "أي نزيف - براز أسود، أو ترجيع دم، أو رعاف مش بيقف، أو وقعة مع إصابة راس - على مسيل دم محتاج تقييم عاجل وخطة العكس."
+        },
+        {
+          en: "A potassium above the protocol's level or a new irregular pulse needs same-day review, especially with a kidney that is already reduced.",
+          ar: "بوتاسيوم فوق مستوى البروتوكول أو نبض غير منتظم جديد محتاج مراجعة نفس اليوم، خصوصًا مع كلية متأثرة أصلًا."
+        },
+        {
+          en: "A low sugar she cannot correct herself, or a fever that comes back after the antibiotic, needs same-day assessment.",
+          ar: "نقص سكر مش قادرة تصلحه لوحدها، أو حرارة راجعة بعد المضاد الحيوي، محتاج تقييم نفس اليوم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is discharge the riskiest moment?",
+          qAr: "ليه الخروج أخطر لحظة؟",
+          a: "Because everything that was controlled in hospital is handed to one person at home: the doses, the times, the repeats, the new drugs and the old ones. Most medicine harm happens in the weeks after discharge, and the reconciliation is the cheapest thing that prevents it.",
+          aAr: "لأن كل حاجة كانت متحكم فيها في المستشفى بتتسلم لشخص واحد في البيت: الجرعات والمواعيد والتكرار والأدوية الجديدة والقديمة. أغلب ضرر الأدوية بيحصل في الأسابيع اللي بعد الخروج، والمطابقة أرخص حاجة تمنعه."
+        },
+        {
+          q: "Why does the anti-inflammatory matter for her particularly?",
+          qAr: "ليه مضاد الالتهاب مهم ليها بالتحديد؟",
+          a: "Because her kidney is already working at a reduced rate, and anti-inflammatories reduce its blood supply and raise the potassium, which is already at the top of its range. It is a reasonable drug for a young back and a bad one for her.",
+          aAr: "لأن كليتها شغالة بمعدل أقل أصلًا، ومضادات الالتهاب بتقلل دمها وبترفع البوتاسيوم اللي هو أصلًا على أعلى مداه. دوا معقول لضهر شاب ودوا وحش ليها."
+        },
+        {
+          q: "Why teach her back rather than just giving the list?",
+          qAr: "ليه نعلمها بإعادة الشرح بدل ما ندي اللستة وخلاص؟",
+          a: "Because a list she cannot explain is a list she will not follow, and the teach-back is how you find out which part she has misunderstood while she is still in front of you. The daughter hears the same thing, because she is the one who will be asked at home.",
+          aAr: "لأن لستة مش قادرة تشرحها هي لستة مش هتمشي عليها، وإعادة الشرح هي اللي تعرف بيها أنهي جزء فهمته غلط وهي لسه قدامك. وبنتها تسمع نفس الكلام، لأنها هي اللي هتتسأل في البيت."
+        }
+      ]
+    }
   }
 ];
