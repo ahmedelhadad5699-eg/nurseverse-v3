@@ -29,8 +29,10 @@ import { recommendFor } from '../data/graph';
 import { SKILLS } from '../data/skills';
 import { CLINICAL_REGISTRY, registrySummary } from '../data/clinicalRegistry';
 import { clinicalLabel, clinicalLine, stageCounts } from '../engine/clinicalReview';
-import { loadDecisions, recordDecision, requiredRole, withDecisions } from '../state/clinicalReviews';
-import type { StoredDecision } from '../state/clinicalReviews';
+import { recordDecision, requiredRole, storeFromRows, withDecisions } from '../state/clinicalReviews';
+import type { Store } from '../state/clinicalReviews';
+import { fetchReviewRows, reviewsConfigured, signInReviewer, signOutReviewer } from '../reviews/remote';
+import type { ReviewerSession } from '../reviews/remote';
 import { coverage, lessonEvidence } from '../content/evidenceMeta';
 import { LESSONS } from '../data/lessons';
 import { SCENARIOS } from '../data/scenarios';
@@ -70,35 +72,58 @@ export default function AnalyticsScreen({ navigation }: Props) {
   );
   const recent = useMemo(() => recentEvidence(records, 8), [records]);
   const queue = useMemo(() => pendingReview([...SKILLS, ...SCENARIOS]), []);
-  const [decisions, setDecisions] = useState<Record<string, StoredDecision>>({});
-  const [reviewer, setReviewer] = useState('');
+  // Review decisions come from the review server, never from this browser.
+  const [decisions, setDecisions] = useState<Store>({});
+  const [session, setSession] = useState<ReviewerSession | null>(null);
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const [signingIn, setSigningIn] = useState(false);
   const [reviewDate, setReviewDate] = useState(new Date().toISOString().slice(0, 10));
   const [reviewMessage, setReviewMessage] = useState('');
 
-  useEffect(() => {
-    let live = true;
-    loadDecisions().then((store) => {
-      if (live) setDecisions(store);
-    });
-    return () => {
-      live = false;
-    };
+  const refreshReviews = useCallback(async () => {
+    const rows = await fetchReviewRows();
+    setDecisions(storeFromRows(rows));
   }, []);
+
+  useEffect(() => {
+    void refreshReviews();
+  }, [refreshReviews]);
 
   const clinicalRecords = useMemo(() => withDecisions(decisions), [decisions]);
 
-  const signReview = async (id: string) => {
-    if (!reviewer.trim()) {
-      setReviewMessage('Enter the reviewer name first — a review needs a named person.');
+  const signIn = async () => {
+    setSigningIn(true);
+    const result = await signInReviewer(email, password);
+    setSigningIn(false);
+    if (!result.ok) {
+      setReviewMessage(result.reason);
       return;
     }
-    const result = await recordDecision(id, { actor: reviewer.trim(), at: reviewDate });
+    setPassword('');
+    setSession(result.session);
+    setReviewMessage(`Signed in as ${result.session.displayName} (${result.session.role.replace('_', ' ')}).`);
+    void refreshReviews();
+  };
+
+  const signOut = async () => {
+    if (session) await signOutReviewer(session.accessToken);
+    setSession(null);
+    setReviewMessage('Signed out. The review trail is read-only until a reviewer signs in.');
+  };
+
+  const signReview = async (id: string) => {
+    if (!session) {
+      setReviewMessage('Sign in as a reviewer first. A decision recorded in this browser alone would not be an audit trail.');
+      return;
+    }
+    const result = await recordDecision(session, decisions, id, { at: reviewDate });
     if (!result.ok) {
       setReviewMessage(result.reason ?? 'The workflow refused this step.');
       return;
     }
-    setDecisions(await loadDecisions());
-    setReviewMessage(`${id} moved to ${result.record.stage}.`);
+    await refreshReviews();
+    setReviewMessage(`${id} moved to ${result.record.stage}, recorded on the review server.`);
   };
 
   const openStep = (step: { kind: string; id?: string }) => {
@@ -206,22 +231,57 @@ export default function AnalyticsScreen({ navigation }: Props) {
           <Text style={styles.note}>
             {`Draft ${stageCounts(clinicalRecords).draft} · clinical review ${stageCounts(clinicalRecords).clinical_review} · safety review ${stageCounts(clinicalRecords).safety_review} · approved ${stageCounts(clinicalRecords).approved} · published ${stageCounts(clinicalRecords).published} · retired ${stageCounts(clinicalRecords).retired}`}
           </Text>
-          <View style={styles.reviewForm}>
-            <TextInput
-              style={styles.reviewInput}
-              placeholder="Reviewer name"
-              placeholderTextColor={COLORS.muted}
-              value={reviewer}
-              onChangeText={setReviewer}
-            />
-            <TextInput
-              style={[styles.reviewInput, styles.reviewInputDate]}
-              placeholder="YYYY-MM-DD"
-              placeholderTextColor={COLORS.muted}
-              value={reviewDate}
-              onChangeText={setReviewDate}
-            />
-          </View>
+          {!reviewsConfigured() ? (
+            <Text style={styles.note}>
+              The review server is not configured in this build, so no decision can be recorded here.
+            </Text>
+          ) : session ? (
+            <View style={{ gap: 6 }}>
+              <Text style={styles.note}>{`Signed in: ${session.displayName} · ${session.role.replace('_', ' ')}`}</Text>
+              <View style={styles.reviewForm}>
+                <TextInput
+                  style={[styles.reviewInput, styles.reviewInputDate]}
+                  placeholder="YYYY-MM-DD"
+                  placeholderTextColor={COLORS.muted}
+                  value={reviewDate}
+                  onChangeText={setReviewDate}
+                />
+                <Pressable onPress={() => void signOut()} style={styles.reviewButton}>
+                  <Text style={styles.reviewButtonText}>{'Sign out'}</Text>
+                </Pressable>
+              </View>
+            </View>
+          ) : (
+            <View style={{ gap: 6 }}>
+              <Text style={styles.note}>
+                Reviewer sign-in. Decisions are written to the review server against the signed-in account; this browser
+                only reads them.
+              </Text>
+              <View style={styles.reviewForm}>
+                <TextInput
+                  style={styles.reviewInput}
+                  placeholder="Reviewer email"
+                  placeholderTextColor={COLORS.muted}
+                  autoCapitalize="none"
+                  value={email}
+                  onChangeText={setEmail}
+                />
+              </View>
+              <View style={styles.reviewForm}>
+                <TextInput
+                  style={styles.reviewInput}
+                  placeholder="Password"
+                  placeholderTextColor={COLORS.muted}
+                  secureTextEntry
+                  value={password}
+                  onChangeText={setPassword}
+                />
+                <Pressable onPress={() => void signIn()} style={styles.reviewButton}>
+                  <Text style={styles.reviewButtonText}>{signingIn ? 'Signing in…' : 'Sign in'}</Text>
+                </Pressable>
+              </View>
+            </View>
+          )}
           {reviewMessage ? <Text style={styles.note}>{reviewMessage}</Text> : null}
           {clinicalRecords.map((record) => {
             const role = requiredRole(record);
@@ -230,7 +290,11 @@ export default function AnalyticsScreen({ navigation }: Props) {
                 <Text style={styles.note}>{`• ${record.id} — ${clinicalLabel(record)}`}</Text>
                 <Text style={styles.reason}>{clinicalLine(record)}</Text>
                 {role ? (
-                  <Pressable onPress={() => signReview(record.id)} style={styles.reviewButton}>
+                  <Pressable
+                    onPress={() => void signReview(record.id)}
+                    disabled={!session}
+                    style={[styles.reviewButton, !session && { opacity: 0.45 }]}
+                  >
                     <Text style={styles.reviewButtonText}>{`Record ${role.replace('_', ' ')} decision`}</Text>
                   </Pressable>
                 ) : null}

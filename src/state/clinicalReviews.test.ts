@@ -1,5 +1,5 @@
 import { CLINICAL_REGISTRY } from '../data/clinicalRegistry';
-import { mergeDecision, recordById, requiredRole, withDecisions, type StoredDecision } from './clinicalReviews';
+import { mergeDecision, recordById, recordDecision, requiredRole, storeFromRows, withDecisions, type StoredDecision } from './clinicalReviews';
 
 const id = CLINICAL_REGISTRY[0].id;
 
@@ -43,4 +43,49 @@ test('withDecisions applies decisions across the whole registry', () => {
   const merged = withDecisions({ [id]: stored() });
   expect(merged).toHaveLength(CLINICAL_REGISTRY.length);
   expect(merged.filter((record) => record.stage === 'clinical_review')).toHaveLength(1);
+});
+
+test('the server trail is replayed in order, keeping every signer', () => {
+  const row = (over: Partial<import('../reviews/remote').ReviewRow>) => ({
+    id: 'r',
+    item_id: id,
+    item_kind: 'skill',
+    version: '0.1.0',
+    from_stage: 'draft' as const,
+    to_stage: 'clinical_review' as const,
+    decision: 'advance' as const,
+    reviewer_name: 'A',
+    reviewer_role: 'clinical_reviewer',
+    source: null,
+    reference: null,
+    notes: null,
+    decided_at: '2026-12-05T09:00:00Z',
+    ...over,
+  });
+  const store = storeFromRows([
+    row({}),
+    row({ to_stage: 'safety_review', reviewer_name: 'B', reviewer_role: 'safety_reviewer', decided_at: '2026-12-06T09:00:00Z' }),
+  ]);
+  expect(store[id].stage).toBe('safety_review');
+  expect(store[id].clinicalReviewer).toBe('A');
+  expect(store[id].safetyReviewer).toBe('B');
+  expect(store[id].history.map((entry) => entry.actor)).toEqual(['A', 'B']);
+});
+
+test('with no reviewer session the browser refuses to record a decision', async () => {
+  const result = await recordDecision(null, {}, id);
+  expect(result.ok).toBe(false);
+  expect(result.reason).toContain('Sign in');
+});
+
+test('a decision the workflow refuses is never sent to the server', async () => {
+  const session = {
+    accessToken: 't',
+    userId: 'u',
+    email: 'e@test',
+    displayName: 'Author Only',
+    role: 'author' as const,
+  };
+  const result = await recordDecision(session, {}, id, { at: '2026-12-05' });
+  expect(result.ok).toBe(false);
 });
