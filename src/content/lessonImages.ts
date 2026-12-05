@@ -393,6 +393,176 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
     alt: "Three nursing students study together at a library table in the evening, books open and a pot of tea between them.",
     credit: AI_CREDIT,
   },
+  'anat-01': {
+    src: require('../../assets/lesson-illustrations/anat-01.jpg'),
+    alt: "Four nursing students in an anatomy lab around a standing skeleton and a torso model, one pointing at the collarbone, another taking notes.",
+    credit: AI_CREDIT,
+  },
+  'anat-02': {
+    src: require('../../assets/lesson-illustrations/anat-02.jpg'),
+    alt: "A nurse listens to a seated older patient's back with a stethoscope while the patient breathes in deeply.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-001': {
+    src: require('../../assets/lesson-illustrations/NV-L02-001.jpg'),
+    alt: "Two students peer into microscopes in a university lab, notebooks and slides on the bench.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-002': {
+    src: require('../../assets/lesson-illustrations/NV-L02-002.jpg'),
+    alt: "A nurse in gloves changes the dressing on a patient's healing forearm wound, a clean trolley beside the bed.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-003': {
+    src: require('../../assets/lesson-illustrations/NV-L02-003.jpg'),
+    alt: "A student holds a slide up to the window light while a lecturer in a lab coat explains, others at microscopes.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-004': {
+    src: require('../../assets/lesson-illustrations/NV-L02-004.jpg'),
+    alt: "A nurse takes an older patient's temperature while the patient sits wrapped in a blanket, a glass of water and a fan nearby.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-005': {
+    src: require('../../assets/lesson-illustrations/NV-L02-005.jpg'),
+    alt: "In a birthing room a midwife supports a labouring woman who grips her partner's hand.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-006': {
+    src: require('../../assets/lesson-illustrations/NV-L02-006.jpg'),
+    alt: "A nurse gently inspects the skin of an older patient's back as the patient lies on their side.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-007': {
+    src: require('../../assets/lesson-illustrations/NV-L02-007.jpg'),
+    alt: "A physiotherapist and a nurse help an older woman take a step between parallel bars in a rehabilitation gym.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-008': {
+    src: require('../../assets/lesson-illustrations/NV-L02-008.jpg'),
+    alt: "A patient on the edge of a bed does a straight-leg exercise while a physiotherapist supports the ankle.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-009': {
+    src: require('../../assets/lesson-illustrations/NV-L02-009.jpg'),
+    alt: "A nurse tests a seated patient's knee reflex with a reflex hammer in a clinic room.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-010': {
+    src: require('../../assets/lesson-illustrations/NV-L02-010.jpg'),
+    alt: "A nursing student studies at night with abstract branching light patterns floating above the open book.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-011': {
+    src: require('../../assets/lesson-illustrations/NV-L02-011.jpg'),
+    alt: "A nurse shines a penlight into a patient's eye to check the pupil in a dim room.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-012': {
+    src: require('../../assets/lesson-illustrations/NV-L02-012.jpg'),
+    alt: "A nurse touches a patient's lower leg with a wisp of cotton to test sensation.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-013': {
+    src: require('../../assets/lesson-illustrations/NV-L02-013.jpg'),
+    alt: "A nurse asks a patient to squeeze her two fingers to test grip strength.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-014': {
+    src: require('../../assets/lesson-illustrations/NV-L02-014.jpg'),
+    alt: "A nurse sits beside an anxious patient and speaks calmly, a monitor behind them showing soft abstract lines.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-015': {
+    src: require('../../assets/lesson-illustrations/NV-L02-015.jpg'),
+    alt: "A nurse stands behind a seated patient who covers one ear while the nurse whispers a test phrase.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-016': {
+    src: require('../../assets/lesson-illustrations/NV-L02-016.jpg'),
+    alt: "A nurse presses a stethoscope to a patient's chest, eyes closed in concentration.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-017': {
+    src: require('../../assets/lesson-illustrations/NV-L02-017.jpg'),
+    alt: "A nurse inflates a blood pressure cuff on a middle-aged man's arm in a community clinic.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-018': {
+    src: require('../../assets/lesson-illustrations/NV-L02-018.jpg'),
+    alt: "A nurse presses a cotton ball to a patient's inner elbow after a blood draw.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-019': {
+    src: require('../../assets/lesson-illustrations/NV-L02-019.jpg'),
+    alt: "A nurse coaches a patient breathing through an incentive spirometer.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-020': {
+    src: require('../../assets/lesson-illustrations/NV-L02-020.jpg'),
+    alt: "A patient practices slow pursed-lip breathing while a nurse sits beside the bed, the window open.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-021': {
+    src: require('../../assets/lesson-illustrations/NV-L02-021.jpg'),
+    alt: "A nurse holds a blood gas syringe and studies a monitor with abstract glowing waves, a doctor beside her at night.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-022': {
+    src: require('../../assets/lesson-illustrations/NV-L02-022.jpg'),
+    alt: "A dialysis unit: a patient reclines in a chair with lines to a machine, a nurse checking the connection.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-023': {
+    src: require('../../assets/lesson-illustrations/NV-L02-023.jpg'),
+    alt: "A nurse holds a plain measuring jug at a patient's bedside and records on a blank chart.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-024': {
+    src: require('../../assets/lesson-illustrations/NV-L02-024.jpg'),
+    alt: "A nurse helps a patient in bed eat from a tray, guiding the spoon.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-025': {
+    src: require('../../assets/lesson-illustrations/NV-L02-025.jpg'),
+    alt: "A nurse and a patient sit at a table with plates of vegetables, bread and fruit, talking about the food.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-026': {
+    src: require('../../assets/lesson-illustrations/NV-L02-026.jpg'),
+    alt: "A nurse gently examines the front of a patient's neck while the patient swallows.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-027': {
+    src: require('../../assets/lesson-illustrations/NV-L02-027.jpg'),
+    alt: "A patient pricks their fingertip and holds a small glucose meter while a nurse guides their hand.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-028': {
+    src: require('../../assets/lesson-illustrations/NV-L02-028.jpg'),
+    alt: "A midwife and an expectant mother look together at an ultrasound screen showing only soft abstract shapes.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-029': {
+    src: require('../../assets/lesson-illustrations/NV-L02-029.jpg'),
+    alt: "A nurse hangs a bag of clear fluid on an IV stand beside a patient's bed.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-030': {
+    src: require('../../assets/lesson-illustrations/NV-L02-030.jpg'),
+    alt: "A nurse adjusts an IV line while watching a monitor, a patient asleep in the bed at night.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-031': {
+    src: require('../../assets/lesson-illustrations/NV-L02-031.jpg'),
+    alt: "A doctor and two nurses discuss a case at a patient's bedside, one nurse pointing at the monitor.",
+    credit: AI_CREDIT,
+  },
+  'NV-L02-032': {
+    src: require('../../assets/lesson-illustrations/NV-L02-032.jpg'),
+    alt: "Four nursing students revise together at a table of books and notes, one explaining with a pencil in the air.",
+    credit: AI_CREDIT,
+  },
   'NV-L04-010': {
     src: require('../../assets/preview-photos/p6129236.jpg'),
     alt: 'A nurse listening to a patient\'s chest with a stethoscope.',
