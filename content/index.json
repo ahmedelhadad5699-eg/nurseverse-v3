@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-05T09:02:12.297Z",
+  "levels": [
+    {
+      "level": 1,
+      "lessons": 45,
+      "quizzes": 44,
+      "file": "level-01.json",
+      "bytes": 651665
+    },
+    {
+      "level": 2,
+      "lessons": 32,
+      "quizzes": 30,
+      "file": "level-02.json",
+      "bytes": 549394
+    },
+    {
+      "level": 3,
+      "lessons": 34,
+      "quizzes": 32,
+      "file": "level-03.json",
+      "bytes": 739179
+    },
+    {
+      "level": 4,
+      "lessons": 38,
+      "quizzes": 36,
+      "file": "level-04.json",
+      "bytes": 796223
+    },
+    {
+      "level": 5,
+      "lessons": 45,
+      "quizzes": 43,
+      "file": "level-05.json",
+      "bytes": 731451
+    },
+    {
+      "level": 6,
+      "lessons": 42,
+      "quizzes": 42,
+      "file": "level-06.json",
+      "bytes": 580788
+    },
+    {
+      "level": 7,
+      "lessons": 42,
+      "quizzes": 42,
+      "file": "level-07.json",
+      "bytes": 584539
+    },
+    {
+      "level": 8,
+      "lessons": 46,
+      "quizzes": 45,
+      "file": "level-08.json",
+      "bytes": 614572
+    },
+    {
+      "level": 9,
+      "lessons": 44,
+      "quizzes": 44,
+      "file": "level-09.json",
+      "bytes": 582594
+    },
+    {
+      "level": 10,
+      "lessons": 42,
+      "quizzes": 41,
+      "file": "level-10.json",
+      "bytes": 600829
+    },
+    {
+      "level": 11,
+      "lessons": 44,
+      "quizzes": 43,
+      "file": "level-11.json",
+      "bytes": 572705
+    },
+    {
+      "level": 12,
+      "lessons": 44,
+      "quizzes": 42,
+      "file": "level-12.json",
+      "bytes": 626606
+    },
+    {
+      "level": 13,
+      "lessons": 42,
+      "quizzes": 41,
+      "file": "level-13.json",
+      "bytes": 586485
+    },
+    {
+      "level": 14,
+      "lessons": 44,
+      "quizzes": 42,
+      "file": "level-14.json",
+      "bytes": 689499
+    },
+    {
+      "level": 15,
+      "lessons": 55,
+      "quizzes": 52,
+      "file": "level-15.json",
+      "bytes": 792989
+    },
+    {
+      "level": 16,
+      "lessons": 40,
+      "quizzes": 40,
+      "file": "level-16.json",
+      "bytes": 632403
+    },
+    {
+      "level": 17,
+      "lessons": 36,
+      "quizzes": 36,
+      "file": "level-17.json",
+      "bytes": 636603
+    },
+    {
+      "level": 18,
+      "lessons": 36,
+      "quizzes": 36,
+      "file": "level-18.json",
+      "bytes": 580286
+    }
+  ],
+  "totalLessons": 751,
+  "totalQuizzes": 731
+}
