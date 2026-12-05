@@ -147,3 +147,37 @@ test('a resend refused by the mail budget says when to come back, not "try later
   if (!result.ok) expect(result.reason).toMatch(/allows 2 emails an hour/);
 });
 
+
+test('a sign-up for an address that already has an account says so, and does not look like a crash', async () => {
+  const fetchImpl = jest.fn(async () => reply(400, { msg: 'User already registered' }));
+  const result = await signUpStudent('student@example.com', 'longenough1', fetchImpl as unknown as typeof fetch, CONFIG);
+  expect(result).toEqual({ ok: false, reason: 'That email already has an account. Sign in instead.' });
+});
+
+test('a sign-up the project accepts but will not sign in means "check your email", not success', async () => {
+  const fetchImpl = jest.fn(async () => reply(200, { id: 'user-1', email: 'student@example.com', confirmation_sent_at: '2026-12-05T20:00:00Z' }));
+  const result = await signUpStudent('student@example.com', 'longenough1', fetchImpl as unknown as typeof fetch, CONFIG);
+  expect(result).toEqual({ ok: true, session: null, needsConfirmation: true });
+});
+
+test('a sign-up refused by the email cap reports when to try again', async () => {
+  const fetchImpl = jest.fn(async () => reply(429, { error_code: 'over_email_send_rate_limit', msg: 'email rate limit exceeded' }));
+  const result = await signUpStudent('student@example.com', 'longenough1', fetchImpl as unknown as typeof fetch, CONFIG);
+  expect(result.ok).toBe(false);
+  expect((result as { reason: string }).reason).toMatch(/try again|after|limit/i);
+});
+
+test('a resend the project accepts is reported as sent', async () => {
+  const fetchImpl = jest.fn(async () => reply(200, {}));
+  const result = await resendConfirmation('student@example.com', fetchImpl as unknown as typeof fetch, CONFIG);
+  expect(result.ok).toBe(true);
+  const [url] = fetchImpl.mock.calls[0] as unknown as [string, RequestInit];
+  expect(url).toContain('/auth/v1/resend');
+});
+
+test('a resend refused by the email cap is reported, not retried', async () => {
+  const fetchImpl = jest.fn(async () => reply(429, { error_code: 'over_email_send_rate_limit', msg: 'email rate limit exceeded' }));
+  const result = await resendConfirmation('student@example.com', fetchImpl as unknown as typeof fetch, CONFIG);
+  expect(result.ok).toBe(false);
+  expect(fetchImpl).toHaveBeenCalledTimes(1);
+});
