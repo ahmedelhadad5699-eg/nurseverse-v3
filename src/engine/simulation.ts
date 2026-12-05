@@ -257,6 +257,9 @@ export function finishRun(run: SimRun, scenario: Scenario): SimResult {
   const missedPriorities: string[] = [];
 
   for (const rule of scenario.rules) {
+    // A malformed rule is skipped rather than allowed to throw: scoring must never
+    // take the whole debrief down with it. validateScenario reports it.
+    if (typeof rule.test !== 'function') continue;
     const row = perCategory.get(rule.category) ?? { total: 0, passed: 0 };
     row.total += 1;
     const ok = rule.test(run.trace);

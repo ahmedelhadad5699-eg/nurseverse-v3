@@ -267,6 +267,8 @@ export function scenarioCompetencies(scenario: Scenario): CompetencyId[] {
 export function validateScenario(scenario: Scenario): string[] {
   const problems: string[] = [];
   const actionIds = new Set(scenario.actions.map((action) => action.id));
+  if (!scenario.id) problems.push('scenario: missing id');
+  if (!(scenario.timeLimitMin > 0)) problems.push(`${scenario.id}: needs a positive time limit`);
   if (scenario.actions.length < 4) problems.push(`${scenario.id}: needs at least four actions`);
   if (scenario.rules.length < 4) problems.push(`${scenario.id}: needs at least four scoring rules`);
   if (!scenario.governance) problems.push(`${scenario.id}: missing governance metadata`);
@@ -277,6 +279,7 @@ export function validateScenario(scenario: Scenario): string[] {
     if (!actionIds.has(id)) problems.push(`${scenario.id}: effect ${id} has no matching action`);
   }
   for (const rule of scenario.rules) {
+    if (typeof rule.test !== 'function') problems.push(`${scenario.id}: rule ${rule.id} has no test function`);
     if (!['assessment', 'safety', 'prioritisation', 'communication', 'clinicalReasoning', 'interventionQuality', 'documentation', 'timeSequence'].includes(rule.category)) {
       problems.push(`${scenario.id}: rule ${rule.id} has an unknown category`);
     }
