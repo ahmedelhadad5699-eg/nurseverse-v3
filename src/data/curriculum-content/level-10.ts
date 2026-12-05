@@ -3904,7 +3904,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "راقب آثار الأفيونات وأبقِ النالوكسون"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 25-year-old woman in labour is asking for pain relief. Her contractions are strong every three minutes and she is 5 cm dilated. She says she is exhausted and wants something now. She has no allergies and her labour is progressing normally.",
+      patientAr: "ست 25 سنة في الولادة بتطلب تسكين. الانقباضات قوية كل تلات دقايق والاتساع 5 سم. بتقول إنها تعبت وعايزة حاجة دلوقتي. مفيش حساسية والولادة ماشية طبيعي.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "120/74 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "94/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Dilation",
+          labelAr: "الاتساع",
+          value: "5 cm"
+        },
+        {
+          label: "Contractions",
+          labelAr: "الانقباضات",
+          value: "every 3 min, 50 s"
+        },
+        {
+          label: "Fetal heartbeat",
+          labelAr: "نبض الجنين",
+          value: "142/min, accelerations present"
+        }
+      ],
+      reasoningEn: "Pain relief in labour is not one decision but a ladder, and the non-drug measures come first because they work, they carry no risk and they are available now: position, movement, breathing, heat, massage, water if the unit has it, and someone staying with her. The medicines are added on top as she needs them, and the one she is asking for is chosen with the protocol and her history, not by what is quickest to hand. Whatever is given, the observations, the fetal heart and the progress of labour are checked afterwards, because pain relief can change the blood pressure and the breathing. Her exhaustion matters: a woman who is exhausted and frightened often needs the explanation and the support as much as the drug.",
+      reasoningAr: "تسكين الولادة مش قرار واحد لكن سلّم، والتدابير غير الدوائية بتيجي الأول لأنها بتشتغل ومفيهاش خطر ومتاحة دلوقتي: الوضعية والحركة والتنفس والحرارة والمساج والمية لو الوحدة فيها، وحد يفضل معاها. الأدوية بتتضاف فوقها زي ما تحتاج، واللي بتطلبه بيتختار بالبروتوكول وتاريخها، مش بالأسرع في الإيد. أي حاجة بتتدي، العلامات ونبض الجنين وتقدم الولادة بيتفحصوا بعدها، لأن التسكين ممكن يغير الضغط والتنفس. تعبها مهم: ست تعبانة وخايفة غالبًا محتاجة الشرح والدعم زي الدوا بالظبط.",
+      steps: [
+        {
+          en: "Ask what she is feeling and what she wants from the pain relief, and record it, because the answer decides the choice as much as the protocol does.",
+          ar: "اسأل بتحس بإيه وعايزة ايه من التسكين، وسجّله، لأن الجواب بيقرر الاختيار زي البروتوكول."
+        },
+        {
+          en: "Offer and help with the non-drug measures the protocol allows: position and movement, breathing, heat, massage and water if available, and record what was used and what helped.",
+          ar: "اعرض وساعد في التدابير غير الدوائية اللي البروتوكول بيسمح بيها: الوضعية والحركة والتنفس والحرارة والمساج والمية لو متاحة، وسجّل اللي استخدم واللي ساعد."
+        },
+        {
+          en: "Check her history and the observations before any medicine, and report anything that changes the choice, as the protocol lists.",
+          ar: "افحص تاريخها والعلامات قبل أي دوا، وبلّغ عن أي حاجة بتغير الاختيار زي ما البروتوكول بيسرد."
+        },
+        {
+          en: "Give the medicine the doctor orders exactly as prescribed, with the route, the dose and the time recorded, and never give a medicine that is not ordered for her.",
+          ar: "ادي الدوا اللي الطبيب بيطلبه زي ما موصوف بالظبط، بالطريق والجرعة والوقت مسجلين، وممنوع تدي دوا مش مطلوب ليها."
+        },
+        {
+          en: "Recheck the observations, the fetal heart and the progress at the interval the protocol sets after the medicine, and record them.",
+          ar: "أعد فحص العلامات ونبض الجنين والتقدم في الفاصل اللي البروتوكول بيحدده بعد الدوا، وسجّلهم."
+        },
+        {
+          en: "Watch for the effects the protocol names for that medicine and report them, and know what to do if the breathing or the blood pressure changes.",
+          ar: "راقب الآثار اللي البروتوكول بيسميها للدوا ده وبلّغ عنها، واعرف تعمل ايه لو التنفس أو الضغط اتغير."
+        },
+        {
+          en: "Keep her informed about what each option does, how long it lasts, and what it will not do, so the choice stays hers.",
+          ar: "خليها عارفة كل خيار بيعمل ايه، وبياخد قد ايه، ومش بيعمل ايه، عشان الاختيار يفضل ليها."
+        },
+        {
+          en: "Record what was given, what helped, what was taught and her wishes, and hand over with the times.",
+          ar: "سجّل اللي اتدى واللي ساعد واللي اتعلم ورغباتها، وسلّم بالأوقات."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving an injection that was not ordered because she is begging for relief.",
+          ar: "تدي حقنة مش مطلوبة لأنها بتترجاها."
+        },
+        {
+          en: "Skipping the non-drug measures because she asked for a drug.",
+          ar: "تفوّت التدابير غير الدوائية لأنها طلبت دوا."
+        },
+        {
+          en: "Giving the medicine and not rechecking the observations or the fetal heart.",
+          ar: "تدي الدوا وما تعيدش فحص العلامات ولا نبض الجنين."
+        },
+        {
+          en: "Leaving her alone after the medicine.",
+          ar: "تسيها لوحدها بعد الدوا."
+        },
+        {
+          en: "Telling her the drug will take all the pain away.",
+          ar: "تقولها الدوا هيشيل الوجع كله."
+        }
+      ],
+      escalate: [
+        {
+          en: "A fall in the blood pressure, slow breathing or heavy drowsiness after a medicine needs immediate review.",
+          ar: "ضغط بينزل، أو تنفس بطيء، أو نعاس شديد بعد دوا، محتاج مراجعة فورية."
+        },
+        {
+          en: "A fetal heart tracing that is not reassuring needs immediate review whatever the pain relief is.",
+          ar: "رسم جنين مش مطمن محتاج مراجعة فورية أي كان التسكين."
+        },
+        {
+          en: "A headache, itching, a rash or difficulty breathing after a medicine needs urgent review for a reaction.",
+          ar: "صداع، أو حكة، أو طفح، أو صعوبة تنفس بعد دوا، محتاج مراجعة عاجلة لتفاعل."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Can I have something stronger straight away?",
+          qAr: "أقدر آخد حاجة أقوى على طول؟",
+          a: "Some options need an order and an assessment first, and some work better when they are combined with the simple measures. What you can have now is being checked against your history and the baby's heartbeat, and the choice is made with you, not for you.",
+          aAr: "بعض الخيارات محتاجة طلب وتقييم الأول، وبعضها بيشتغل أحسن لما يتجمع مع التدابير البسيطة. اللي تقدري تاخديه دلوقتي بيتفحص على تاريخك ونبض البيبي، والاختيار بيتعمل معاك مش عنك."
+        },
+        {
+          q: "Will it hurt the baby?",
+          qAr: "هيأذي البيبي؟",
+          a: "The options used in labour are chosen because they are used safely in labour, and the baby's heartbeat is monitored after anything is given, which is how any effect is caught early. Nothing is given without checking the fetal heart.",
+          aAr: "الخيارات المستخدمة في الولادة بتختار لأنها بتستخدم بأمان في الولادة، ونبض البيبي بيتراقب بعد أي حاجة بتتدي، وده طريقة اكتشاف أي تأثير بدري. مفيش حاجة بتتدي بدون فحص نبض الجنين."
+        },
+        {
+          q: "Why do I have to keep moving if I'm tired?",
+          qAr: "ليه لازم أفضل أتحرك وأنا تعبانة؟",
+          a: "Because movement and upright positions help the baby come down and help the cervix open, and they give you something to do with the pain. It can be small: changing sides, standing for a contraction, or rocking. Rest between contractions matters too.",
+          aAr: "لأن الحركة والأوضاع القائمة بتساعد البيبي ينزل وعنق الرحم يفتح، وبتديك حاجة تعمليها مع الوجع. ممكن تكون بسيطة: تغيير الناحية، أو الوقوف لانقباضة، أو التمايل. والراحة بين الانقباضات مهمة كمان."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-018",
@@ -4005,7 +4143,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "أبقِ المرأة على علم وأشركها"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 30-year-old woman in labour is on the monitor. The tracing shows the baby's heart rate dropping to 90 beats a minute after several contractions and taking a long time to come back up. She is lying flat on her back and her blood pressure dropped after her epidural. She is 7 cm dilated.",
+      patientAr: "ست 30 سنة في الولادة على المونيتور. الرسم بيوري نبض البيبي بينزل لـ90 نبضة في الدقيقة بعد كذا انقباضة وبياخد وقت طويل يرجع. نايمة على ضهرها وضغطها نزل بعد الإبيدورال. الاتساع 7 سم.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "92/56 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "108/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "97% on air"
+        },
+        {
+          label: "Baseline fetal heart",
+          labelAr: "النبض الأساسي للجنين",
+          value: "150/min"
+        },
+        {
+          label: "Decelerations",
+          labelAr: "الانخفاضات",
+          value: "to 90/min, slow recovery"
+        },
+        {
+          label: "Dilation",
+          labelAr: "الاتساع",
+          value: "7 cm"
+        }
+      ],
+      reasoningEn: "A baseline of 150 with decelerations that go down to 90 after contractions and recover slowly is a tracing that is not reassuring, and the first things to do are the ones that cost nothing and can fix it in a minute: turn her off her back, because lying flat on her back with a low blood pressure after an epidural reduces the blood flow to the uterus, and the low blood pressure itself needs treating. Oxygen, fluids and stopping any infusion that is driving the contractions come next as the protocol says, and the doctor is called at the same time. The tracing is not read on its own: it is read with her blood pressure, her temperature, her bleeding and the progress of labour, because the cause is often in one of those.",
+      reasoningAr: "النبض الأساسي 150 مع انخفاضات بتنزل لـ90 بعد الانقباضات وبترجع ببطء = رسم مش مطمن، وأول حاجة تتعمل هي اللي مش بتكلف حاجة وممكن تصلحه في دقيقة: تحويلها من على ضهرها، لأن النوم على الضهر مع ضغط واطي بعد الإبيدورال بيقلل الدم للرحم، والضغط الواطي نفسه محتاج علاج. الأكسجين والسوائل ووقف أي محلول بيزود الانقباضات بييجوا بعدها زي ما البروتوكول بيقول، والطبيب بيتنادى في نفس الوقت. الرسم مش بيتقرا لوحده: بيتقرا مع ضغطها وحرارتها ونزيفها وتقدم الولادة، لأن السبب غالبًا في واحدة منهم.",
+      steps: [
+        {
+          en: "Call the doctor at once and report the tracing with the numbers: the baseline, the decelerations, how deep and how long they take to recover.",
+          ar: "نادي الطبيب فورًا وبلّغ بالرسم بالأرقام: الأساسي، والانخفاضات، ومداها، ووقت رجوعها."
+        },
+        {
+          en: "Turn her onto her side at once and record it, because aortocaval compression from lying flat is a common and fixable cause.",
+          ar: "حوّلها على جنبها فورًا وسجّل ده، لأن ضغط الوريد الأجوف من النوم على الضهر سبب شائع وقابل للإصلاح."
+        },
+        {
+          en: "Report and treat the low blood pressure as the protocol says, with the fluids and the medicine ordered, and record the response.",
+          ar: "بلّغ وعالج الضغط الواطي زي ما البروتوكول بيقول، بالسوائل والدوا المطلوب، وسجّل الاستجابة."
+        },
+        {
+          en: "Give the oxygen the protocol orders and record it, and check the saturation.",
+          ar: "ادي الأكسجين اللي البروتوكول بيطلبه وسجّله، وافحص التشبع."
+        },
+        {
+          en: "Stop or reduce the infusion that is increasing the contractions if one is running, as the protocol says, and record the time and the change in the tracing.",
+          ar: "وقّف أو قلل المحلول اللي بيزود الانقباضات لو فيه واحد شغال، زي ما البروتوكول بيقول، وسجّل الوقت وتغير الرسم."
+        },
+        {
+          en: "Do a full check for the causes the protocol lists: the blood pressure, a vaginal examination for cord prolapse, bleeding, a fever, and the uterus for hyperstimulation.",
+          ar: "اعمل فحص كامل للأسباب اللي البروتوكول بيسردها: الضغط، وفحص مهبلي لتدلي الحبل، والنزيف، والحرارة، والرحم لفرط التحفيز."
+        },
+        {
+          en: "Stay with her and keep watching the tracing and the observations, and record every reading with its time, because the trend is what the team acts on.",
+          ar: "افضل معاها وراقب الرسم والعلامات، وسجّل كل قراية بوقتها، لأن الاتجاه هو اللي الفريق بيتحرك عليه."
+        },
+        {
+          en: "Prepare for the escalation the protocol names, including the theatre, and record what was explained to her and her family.",
+          ar: "استعد للتصعيد اللي البروتوكول بيسميه، بما فيه غرفة العمليات، وسجّل اللي اتشرح ليها ولأهلها."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Leaving her flat on her back because the monitor is easier to read that way.",
+          ar: "تسيها على ضهرها لأن المونيتور أسهل في القراية كده."
+        },
+        {
+          en: "Waiting for the next round to report the tracing.",
+          ar: "تستنى الجولة الجاية عشان تبلغ عن الرسم."
+        },
+        {
+          en: "Reading the tracing and ignoring her blood pressure.",
+          ar: "تقرا الرسم وتتجاهل ضغطها."
+        },
+        {
+          en: "Giving oxygen and not turning her.",
+          ar: "تدي أكسجين وما تحولهاش."
+        },
+        {
+          en: "Telling her everything is fine while the tracing is abnormal.",
+          ar: "تقولها كله تمام والرسم غير طبيعي."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any tracing that is not reassuring, a baseline outside the range the protocol sets, or decelerations that do not recover need immediate senior review and preparation for delivery.",
+          ar: "أي رسم مش مطمن، أو أساسي بره المدى اللي البروتوكول بيحدده، أو انخفاضات مش بترجع، محتاج مراجعة senior فورية واستعداد للولادة."
+        },
+        {
+          en: "A cord felt in the vagina, or a sudden gush of blood, needs the emergency call at once.",
+          ar: "حبل محسوس في المهبل، أو نزول دم مفاجئ غزير، محتاج نداء الطوارئ فورًا."
+        },
+        {
+          en: "A fever with a fetal heart that is high and a uterus that is tender needs urgent review for infection.",
+          ar: "حرارة مع نبض جنين عالي ورحم مؤلم محتاجة مراجعة عاجلة لعدوى."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why turn me over when the monitor was fine like this?",
+          qAr: "ليه تحولوني والمونيتور كان كويس كده؟",
+          a: "Because lying flat on your back lets the weight of the uterus press on the large vein, which lowers your blood pressure and reduces the blood going to the uterus and the baby. Turning you onto your side takes that pressure off, and it often improves the tracing within a minute.",
+          aAr: "لأن النوم على ضهرك بيخلي وزن الرحم يضغط على الوريد الكبير، وده بينزل ضغطك ويقلل الدم اللي بيروح للرحم والبيبي. تحويلك على جنبك بيشيل الضغط ده، وغالبًا بيحسن الرسم في دقيقة."
+        },
+        {
+          q: "Is the baby in danger?",
+          qAr: "البيبي في خطر؟",
+          a: "The tracing has changed and that is why everything is being done now: turning you, treating the blood pressure, oxygen and calling the doctor. Many of these changes improve with those steps, and the team is ready to act if it does not.",
+          aAr: "الرسم اتغير وعشان كده كل حاجة بتتعمل دلوقتي: تحويلك، وعلاج الضغط، والأكسجين، ونداء الطبيب. كتير من التغيرات دي بيتحسن بالخطوات دي، والفريق جاهز يتحرك لو ما حصلش."
+        },
+        {
+          q: "What happens if it doesn't improve?",
+          qAr: "لو ما تحسنش بيحصل ايه؟",
+          a: "The doctor decides whether the baby needs to be born sooner, and that can mean an assisted birth or a caesarean depending on how far the labour has come. The decision is made with the whole picture, not the tracing alone.",
+          aAr: "الطبيب بيقرر هل البيبي محتاج يتولد أبدر، وده ممكن يكون ولادة مساعدة أو قيصرية حسب ما الولادة وصلت فين. القرار بيتاخد بالصورة كلها مش بالرسم لوحده."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-019",
@@ -4106,7 +4382,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "راقب العلامات والمقوية والإفراز كل 15 دقيقة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 29-year-old woman is fully dilated and has been pushing for forty minutes. The baby's head is visible and she says she cannot go on. The fetal heart is normal. Her bladder is full and she has not passed urine for four hours.",
+      patientAr: "ست 29 سنة اتساع كامل وبتدفع من أربعين دقيقة. راس البيبي بانت وبتقول مش قادرة تكمل. نبض الجنين طبيعي. مثانتها مليانة وما تبولتش من أربع ساعات.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "124/78 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.0 C"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Dilation",
+          labelAr: "الاتساع",
+          value: "full"
+        },
+        {
+          label: "Fetal heartbeat",
+          labelAr: "نبض الجنين",
+          value: "138/min, normal"
+        },
+        {
+          label: "Bladder",
+          labelAr: "المثانة",
+          value: "full, 4 hours since last void"
+        }
+      ],
+      reasoningEn: "In the second stage the work is to help her push effectively and to keep the baby safe: the fetal heart is checked at the interval the protocol sets, her bladder is emptied because a full bladder blocks the baby's descent and lengthens the pushing, and her position and her pushing technique are coached rather than commanded. Her saying she cannot go on is taken seriously and answered with support and a check, not with pressure, because exhaustion, a full bladder, dehydration and pain each slow the second stage and each can be fixed. The signs that change everything are a fetal heart that is not normal, a head that does not advance, bleeding, or a shoulder that will not deliver, and those are reported the moment they are seen.",
+      reasoningAr: "في المرحلة التانية الشغل هو مساعدتها تدفع بفعالية والحفاظ على سلامة البيبي: نبض الجنين بيتفحص في الفاصل اللي البروتوكول بيحدده، ومثانتها بتتفضى لأن المثانة المليانة بتمنع نزول البيبي وبتطول الدفع، ووضعها وطريقة دفعها بتوجه مش بتأمر. قولها إنها مش قادرة تكمل بيتاخد بجدية وبيترد عليه بدعم وفحص مش بضغط، لأن التعب والمثانة المليانة والجفاف والوجع كلهم بيبطّوا المرحلة التانية وكلهم قابلين للإصلاح. العلامات اللي بتغير كل حاجة هي نبض جنين مش طبيعي، أو راس مش بتتقدم، أو نزيف، أو كتف مش بيخرج، ودول بيتبلغوا في لحظة رؤيتهم.",
+      steps: [
+        {
+          en: "Check the fetal heart at the interval the protocol sets and record it, because in the second stage the baby is checked more often.",
+          ar: "افحص نبض الجنين في الفاصل اللي البروتوكول بيحدده وسجّله، لأن في المرحلة التانية البيبي بيتفحص أكتر."
+        },
+        {
+          en: "Report the full bladder and get it emptied as the protocol says, and record the output, because a full bladder blocks the descent.",
+          ar: "بلّغ بالمثانة المليانة وفضيها زي ما البروتوكول بيقول، وسجّل كمية البول، لأن المثانة المليانة بتمنع النزول."
+        },
+        {
+          en: "Coach the pushing the way the protocol teaches: with the contraction, chin to chest, and rest between, and stop commanding her to hold her breath for long counts.",
+          ar: "وجّه الدفع بالطريقة اللي البروتوكول بيعلمها: مع الانقباضة، والدقن على الصدر، وراحة بينهم، وبلاش تأمرها تكتم نفسها لعدّ طويل."
+        },
+        {
+          en: "Help her into the position the protocol allows for the second stage, and change it if the progress is slow.",
+          ar: "ساعدها تدخل الوضعية اللي البروتوكول بيسمح بيها للمرحلة التانية، وغيرها لو التقدم بطيء."
+        },
+        {
+          en: "Cover the fluids and the mouth care the protocol allows and record it, because exhaustion and a dry mouth make pushing harder.",
+          ar: "غطِّ السوائل والعناية بالفم اللي البروتوكول بيسمح بيهم وسجّلهم، لأن التعب وجفاف البق بيصعبوا الدفع."
+        },
+        {
+          en: "Keep watching for the signs the protocol lists and report them at once: a fetal heart that changes, no advance of the head, bleeding, or a tight perineum that does not stretch.",
+          ar: "افضل راقب العلامات اللي البروتوكول بيسردها وبلّغ فورًا: نبض جنين بيتغير، أو راس مش بتتقدم، أو نزيف، أو عجان مش بيتمدد."
+        },
+        {
+          en: "Support her when she says she cannot go on: tell her what is happening, how far the head has come, and stay with her, because encouragement here is part of the clinical care.",
+          ar: "ادعمها لما تقول مش قادرة: قولها بيحصل ايه، والراس وصلت فين، وافضل معاها، لأن التشجيع هنا جزء من الرعاية السريرية."
+        },
+        {
+          en: "Prepare for the birth as the protocol says, record the times, and record what was explained and what she achieved.",
+          ar: "استعد للولادة زي ما البروتوكول بيقول، وسجّل الأوقات، وسجّل اللي اتشرح واللي حققته."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her to hold her breath and push for as long as possible with every contraction.",
+          ar: "تقولها تكتم نفسها وتدفع أطول مدة ممكنة مع كل انقباضة."
+        },
+        {
+          en: "Ignoring the full bladder because she is pushing.",
+          ar: "تتجاهل المثانة المليانة لأنها بتدفع."
+        },
+        {
+          en: "Checking the fetal heart less often because the birth is close.",
+          ar: "تفحص نبض الجنين أقل لأن الولادة قربت."
+        },
+        {
+          en: "Telling her she must try harder when she says she cannot continue.",
+          ar: "تقولها لازم تحاول أكتر لما تقول مش قادرة."
+        },
+        {
+          en: "Leaving her without fluids or mouth care for the whole second stage.",
+          ar: "تسيها بدون سوائل أو عناية بالفم طول المرحلة التانية."
+        }
+      ],
+      escalate: [
+        {
+          en: "A fetal heart that is not normal in the second stage needs immediate review and preparation for an assisted birth.",
+          ar: "نبض جنين مش طبيعي في المرحلة التانية محتاج مراجعة فورية واستعداد لولادة مساعدة."
+        },
+        {
+          en: "Heavy bleeding, a head that does not advance, or a shoulder that will not deliver needs the emergency call at once.",
+          ar: "نزيف غزير، أو راس مش بتتقدم، أو كتف مش بيخرج، محتاج نداء الطوارئ فورًا."
+        },
+        {
+          en: "A perineum that tears and keeps bleeding needs immediate review and repair.",
+          ar: "عجان اتقطع وبيفضل ينزف محتاج مراجعة فورية وإصلاح."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does my bladder matter now?",
+          qAr: "مثانتي بتفرق ليه دلوقتي؟",
+          a: "Because a full bladder sits in front of the birth canal and stops the baby's head coming down, and it also makes the pushing less effective. Emptying it often speeds the second stage up.",
+          aAr: "لأن المثانة المليانة بتقعد قدام قناة الولادة وبتمنع راس البيبي تنزل، وكمان بتخلي الدفع أقل فعالية. تفضيتها غالبًا بتسرّع المرحلة التانية."
+        },
+        {
+          q: "Why can't I just push as hard as I can?",
+          qAr: "ليه ما ادفعش بأقصى قوة عندي؟",
+          a: "Because long breath-holding pushes reduce the oxygen reaching the baby and tire you faster without moving the head more. Short pushes with the contraction, with a rest between, work better for both of you.",
+          aAr: "لأن الدفع بكتم النفس لمدة طويلة بيقلل الأكسجين اللي يوصل للبيبي وبيعّبك أسرع بدون ما يحرك الراس أكتر. الدفع القصير مع الانقباضة، مع راحة بينهم، بيشتغل أحسن ليكم الاتنين."
+        },
+        {
+          q: "I can't do this, what happens now?",
+          qAr: "مش قادرة، بيحصل ايه دلوقتي؟",
+          a: "You are closer than it feels: the head is visible and the heartbeat is normal, and the team is with you. Emptying your bladder, changing your position and pushing with the contractions are the next steps, and if progress stops the doctor decides what is needed.",
+          aAr: "أنت أقرب مما بتحسي: الراس بانت والنبض طبيعي، والفريق معاك. تفضية المثانة وتغيير الوضع والدفع مع الانقباضات هي الخطوات الجاية، ولو التقدم وقف الطبيب بيقرر المطلوب."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-020",
@@ -4206,7 +4620,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "ناقش الولادات المستقبلية وافحص الضيق"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 34-year-old woman is booked for a caesarean section in the morning because her baby is lying across her uterus. She is anxious and asks whether she can eat before, whether she can have her husband with her, and how soon she can feed the baby. She has had one previous caesarean.",
+      patientAr: "ست 34 سنة محجوزة لعملية قيصرية الصبح لأن البيبي عرضي في رحمها. قلقانة وبتسأل تقدر تاكل قبل، وهل جوزها يقدر يكون معاها، وبعد قد ايه تقدر ترضع البيبي. عملت قيصرية واحدة قبل كده.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "116/72 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "84/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Gestation",
+          labelAr: "عمر الحمل",
+          value: "38 weeks"
+        },
+        {
+          label: "Fetal lie",
+          labelAr: "وضع الجنين",
+          value: "transverse"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "11.2 g/dL"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "78 kg"
+        }
+      ],
+      reasoningEn: "A caesarean is prepared like any operation with the same rules: the fasting time the protocol sets, the bloods and the consent, the checks of the identity and the site, and the plan for the anaesthetic. Her questions are the ones that decide whether she feels safe: she can be told exactly when to stop eating and drinking, who can come with her as the unit allows, and that skin to skin and feeding are started as soon as she and the baby are stable, usually in the first hour. Her previous caesarean matters because it makes the operation and the placenta position something the team has already checked. The preparation is also where the clot prevention and the early movement after the operation are explained, because those are the things that get her home safely.",
+      reasoningAr: "القيصرية بتتجهز زي أي عملية بنفس القواعد: مدة الصيام اللي البروتوكول بيحددها، والتحاليل والموافقة، وفحوصات الهوية والمكان، وخطة التخدير. أسئلتها هي اللي بتقرر إذا كانت هتحس بالأمان: ينفع يتقالها بالظبط تقف تاكل وتشرب امتى، ومين يقدر يدخل معاها زي ما الوحدة بتسمح، وإن التلامس الجلدي والرضاعة بيبدأوا أول ما هي والبيبي يبقوا مستقرين، عادة في أول ساعة. قيصريتها السابقة مهمة لأنها بتخلي العملية ومكان المشيمة حاجة الفريق فحصها أصلًا. التجهيز كمان هو مكان شرح منع الجلطات والحركة البدري بعد العملية، لأن دول اللي بيرجعوها البيت بأمان.",
+      steps: [
+        {
+          en: "Confirm and record the fasting time the protocol sets and explain it to her, and report if she has eaten outside it.",
+          ar: "اتأكد وسجّل مدة الصيام اللي البروتوكول بيحددها واشرحها ليها، وبلّغ لو أكلت بره المدة."
+        },
+        {
+          en: "Check the preparation the protocol lists: the bloods, the consent, the allergies, the medicines, the site marking and the identity checks, and record each one.",
+          ar: "افحص التجهيز اللي البروتوكول بيسرده: التحاليل، والموافقة، والحساسية، والأدوية، وتعليم المكان، وفحوصات الهوية، وسجّل كل واحد."
+        },
+        {
+          en: "Cover the clot prevention the protocol names and record it, including the stockings or the medicine, because a caesarean raises the clot risk.",
+          ar: "غطِّ منع الجلطات اللي البروتوكول بيسميه وسجّله، بما فيه الجوارب أو الدوا، لأن القيصرية بترفع خطر الجلطات."
+        },
+        {
+          en: "Answer her questions plainly: when to stop eating, who may accompany her as the unit allows, and when skin to skin and feeding start, and record what she was told.",
+          ar: "جاوب أسئلتها بوضوح: تقف تاكل امتى، ومين يقدر يدخل معاها زي ما الوحدة بتسمح، وامتى يبدأ التلامس الجلدي والرضاعة، وسجّل اللي اتقالها."
+        },
+        {
+          en: "Prepare the feeding plan with her: the first feed, the position that keeps the wound comfortable, and the support available, because the operation does not stop breastfeeding.",
+          ar: "جهّز خطة الرضاعة معاها: أول رضعة، والوضعية اللي بتراعي الجرح، والدعم المتاح، لأن العملية مش بتوقف الرضاعة."
+        },
+        {
+          en: "Cover the recovery the protocol names: early movement, the breathing exercises, the pain relief, the wound care and the signs of infection, and record that it was taught.",
+          ar: "غطِّ التعافي اللي البروتوكول بيسميه: الحركة البدري، وتمارين التنفس، وتسكين الألم، والعناية بالجرح، وعلامات العدوى، وسجّل إنه اتعلم."
+        },
+        {
+          en: "Ask about her worries and answer them, including the previous caesarean and the anaesthetic, and record what was discussed.",
+          ar: "اسأل عن قلقها وجاوبه، بما فيه القيصرية السابقة والتخدير، وسجّل اللي اتناقش."
+        },
+        {
+          en: "Record the plan and the handover for theatre, with the times and the checks, so nothing is repeated or missed.",
+          ar: "سجّل الخطة والتسليم لغرفة العمليات، بالأوقات والفحوصات، عشان مفيش حاجة تتكرر أو تتفوت."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Letting her eat a full breakfast because the operation is in the afternoon.",
+          ar: "تسيها تاكل فطار كامل لأن العملية بعد الضهر."
+        },
+        {
+          en: "Skipping the consent discussion because she signed at the clinic.",
+          ar: "تفوّت مناقشة الموافقة لأنها وقعت في العيادة."
+        },
+        {
+          en: "Telling her she cannot breastfeed after a caesarean.",
+          ar: "تقولها مش هتقدر ترضع بعد القيصرية."
+        },
+        {
+          en: "Not explaining the clot prevention because it is a small injection.",
+          ar: "ما تشرحش منع الجلطات لأنه حقنة صغيرة."
+        },
+        {
+          en: "Telling her she will be in bed for days.",
+          ar: "تقولها هتفضل في السرير أيام."
+        }
+      ],
+      escalate: [
+        {
+          en: "A fever, a wound that becomes red or discharges, or a rising pulse after the operation needs same-day review for infection.",
+          ar: "حرارة، أو جرح بقى أحمر أو بينزل إفرازات، أو نبض بيزيد بعد العملية، محتاج مراجعة نفس اليوم لعدوى."
+        },
+        {
+          en: "Chest pain, breathlessness or a swollen painful leg needs urgent assessment for a clot.",
+          ar: "ألم صدر، أو نهجان، أو رجل متورمة مؤلمة، محتاج تقييم عاجل لجلطة."
+        },
+        {
+          en: "Heavy bleeding, a wound that opens, or severe abdominal pain needs immediate review.",
+          ar: "نزيف غزير، أو جرح بيتفتح، أو وجع شديد في البطن، محتاج مراجعة فورية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Can I eat before?",
+          qAr: "أقدر آكل قبل؟",
+          a: "You will be told the exact time to stop eating and drinking, which is the fasting time the hospital uses for an anaesthetic. Eating after that time is the thing to avoid, and you should tell the team if it happens.",
+          aAr: "هيتقالك بالظبط تقفي تاكل وتشرب امتى، وهي مدة الصيام اللي المستشفى بتستخدمها للتخدير. الأكل بعد الوقت ده هو اللي تتجنبيه، ولازم تقولي للفريق لو حصل."
+        },
+        {
+          q: "Can my husband be with me?",
+          qAr: "جوزي يقدر يكون معايا؟",
+          a: "That depends on the rules of the unit and on the anaesthetic, and it is arranged before the day so there is no surprise. What is certain is that he will be told where to wait and when he can see you and the baby.",
+          aAr: "ده بيتوقف على قواعد الوحدة والتخدير، وبيترتب قبل اليوم عشان ما يبقاش مفاجأة. المؤكد إنه هيتقاله يستنى فين وامتى يقدر يشوفك أنت والبيبي."
+        },
+        {
+          q: "When can I feed the baby?",
+          qAr: "أرضع البيبي امتى؟",
+          a: "As soon as you and the baby are stable, which is usually within the first hour, with skin to skin and help with the position so the wound is comfortable. The operation does not stop breastfeeding, and the support is arranged for it.",
+          aAr: "أول ما أنت والبيبي تبقوا مستقرين، وده عادة في أول ساعة، مع تلامس جلدي ومساعدة في الوضعية عشان الجرح يبقى مريح. العملية مش بتوقف الرضاعة، والدعم مترتب لها."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-021",
