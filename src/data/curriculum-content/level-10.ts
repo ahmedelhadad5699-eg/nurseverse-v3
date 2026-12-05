@@ -9148,7 +9148,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "قيّم الحماية ووثّق الخطة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A first-time mother is going home with her 3-day-old daughter tomorrow. She is breastfeeding, the baby is passing urine and stool, and the cord is dry. She asks how she will know if something is wrong, and whether she can give water between feeds in this heat.",
+      patientAr: "أم أول مرة هتخرج بكره ببنتها اللي عمرها 3 أيام. بترضع، والبيبي بتتبول وبتتبرز، والحبل ناشف. بتسأل هتعرف ازاي إن فيه حاجة غلط، وهل تقدر تدي مية بين الرضعات في الحر ده.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.9 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "146/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "48/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "3.0 kg, down 7%"
+        },
+        {
+          label: "Feeding",
+          labelAr: "الرضاعة",
+          value: "8-10 feeds a day"
+        },
+        {
+          label: "Nappies",
+          labelAr: "الحفاضات",
+          value: "6 wet, 3 stool in 24 hours"
+        },
+        {
+          label: "Cord",
+          labelAr: "الحبل",
+          value: "dry, clean, no redness"
+        },
+        {
+          label: "Jaundice",
+          labelAr: "الصفرا",
+          value: "mild, face and chest"
+        }
+      ],
+      reasoningEn: "Discharge teaching is what turns a safe hospital stay into a safe first week, and it works when it is specific: the numbers that show the baby is feeding, the signs that mean come back the same day, and the follow-up appointment written down. Water between feeds is not given to a breastfed newborn, because it fills the stomach without calories and can dilute the salts, and the answer in the heat is more breastfeeds, not water. The mild jaundice is recorded with a plan to check it, because jaundice that is mild on day three can rise on day five. The mother's own recovery, her bleeding, her mood and her stitches are part of the discharge too, because she is a patient as well.",
+      reasoningAr: "تعليم الخروج هو اللي بيحول الإقامة الآمنة في المستشفى لأسبوع أول آمن، وبيشتغل لما يبقى محدد: الأرقام اللي بتوري إن البيبي بترضع، والعلامات اللي معناها ترجع نفس اليوم، وميعاد المتابعة مكتوب. المية بين الرضعات مش بتتدي لمولود بيرضع، لأنها بتملا المعدة بدون سعرات وممكن تخفف الأملاح، والجواب في الحر رضعات أكتر مش مية. الصفرا الخفيفة بتتسجل بخطة فحص، لأن الصفرا الخفيفة في اليوم التالت ممكن تطلع في اليوم الخامس. تعافي الأم ونزيفها ومزاجها وخيوطها جزء من الخروج كمان، لأنها مريضة زي البيبي.",
+      steps: [
+        {
+          en: "Check and record the discharge numbers before teaching: the weight, the feeds, the nappies, the temperature and the cord, because the teaching is built on them.",
+          ar: "افحص وسجّل أرقام الخروج قبل التعليم: الوزن، والرضعات، والحفاضات، والحرارة، والحبل، لأن التعليم مبني عليها."
+        },
+        {
+          en: "Teach the signs that the baby is feeding well: the wet nappies, the stools, the weight and the behaviour after feeds, and write the numbers down.",
+          ar: "علّمها علامات إن البيبي بترضع كويس: الحفاضات المبلولة، والبراز، والوزن، والسلوك بعد الرضعة، واكتب الأرقام."
+        },
+        {
+          en: "Answer the water question plainly: no water between feeds for a breastfed newborn, and more feeds in the heat, and record what she was told.",
+          ar: "جاوب سؤال المية بوضوح: مفيش مية بين الرضعات لمولود بيرضع، ورضعات أكتر في الحر، وسجّل اللي اتقالها."
+        },
+        {
+          en: "Teach the cord care as the protocol says and the signs of infection, and record it.",
+          ar: "علّم العناية بالحبل زي ما البروتوكول بيقول وعلامات العدوى، وسجّلها."
+        },
+        {
+          en: "Cover the jaundice plan: what to watch for, the check that is booked, and the signs that mean come back the same day.",
+          ar: "غطِّ خطة الصفرا: تراقب ايه، والفحص المحجوز، والعلامات اللي معناها ترجع نفس اليوم."
+        },
+        {
+          en: "Cover the safe sleep and the transport as the protocol names, and record what was taught.",
+          ar: "غطِّ النوم الآمن والنقل زي ما البروتوكول بيسمي، وسجّل اللي اتعلم."
+        },
+        {
+          en: "Cover the mother's own recovery: her bleeding, her stitches, her mood, her rest and her food, and the signs that mean she needs to be seen.",
+          ar: "غطِّ تعافي الأم نفسها: نزيفها، وخيوطها، ومزاجها، وراحتها، وأكلها، والعلامات اللي معناها محتاجة تتشاف."
+        },
+        {
+          en: "Write the follow-up appointment and the out of hours contact, and check she can repeat the three signs that mean come back, and record it.",
+          ar: "اكتب ميعاد المتابعة ورقم التواصل بره المواعيد، واتأكد إنها تقدر تكرر التلات علامات اللي معناها ترجع، وسجّل ده."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her to give water between feeds in the heat.",
+          ar: "تقولها تدي مية بين الرضعات في الحر."
+        },
+        {
+          en: "Saying the jaundice will go on its own with no check.",
+          ar: "تقول الصفرا هتروح لوحدها بدون فحص."
+        },
+        {
+          en: "Giving the discharge teaching as a leaflet without checking she understood.",
+          ar: "تدي تعليم الخروج كمنشور بدون التأكد إنها فهمت."
+        },
+        {
+          en: "Not asking about the mother's own bleeding and stitches.",
+          ar: "ما تسألش عن نزيف الأم وخيوطها."
+        },
+        {
+          en: "Telling her to come back in six weeks with no earlier contact.",
+          ar: "تقولها ترجع بعد ست أسابيع بدون رقم تواصل أبدر."
+        }
+      ],
+      escalate: [
+        {
+          en: "A baby who stops feeding, has fewer wet nappies, becomes very sleepy, or whose jaundice deepens needs to be seen the same day.",
+          ar: "بيبي بطّلت ترضع، أو حفاضات أقل، أو بقت نعسانة جدًا، أو الصفرا غمقت، محتاجة تتشاف نفس اليوم."
+        },
+        {
+          en: "A temperature outside the range the protocol sets, a cord that becomes red or discharges, or a baby who is floppy needs same-day review.",
+          ar: "حرارة بره المدى اللي البروتوكول بيحدده، أو حبل بقى أحمر أو بينزل إفرازات، أو بيبي رخو، محتاج مراجعة نفس اليوم."
+        },
+        {
+          en: "Heavy bleeding, a fever, a wound that opens, or thoughts of harming herself need immediate review for the mother.",
+          ar: "نزيف غزير، أو حرارة، أو جرح بيتفتح، أو أفكار إيذاء نفس، محتاجة مراجعة فورية للأم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Can I give her water in this heat?",
+          qAr: "أقدر أديها مية في الحر ده؟",
+          a: "No water between feeds. Water fills her stomach without any energy and can dilute the salts in her blood. In the heat she needs more breastfeeds, and your milk is mostly water anyway.",
+          aAr: "مفيش مية بين الرضعات. المية بتملا معدتها بدون طاقة وممكن تخفف الأملاح في دمها. في الحر محتاجة رضعات أكتر، ولبنك معظمه مية أصلًا."
+        },
+        {
+          q: "How will I know she is getting enough?",
+          qAr: "هعرف ازاي إنها بتاخد كفايتها؟",
+          a: "By the wet nappies, the stools, the weight and how settled she is after feeds. The numbers are written for you, and the follow-up weighs her, which is the check that matters most.",
+          aAr: "بالحفاضات المبلولة، والبراز، والوزن، وهدوءها بعد الرضعات. الأرقام مكتوبة ليك، والمتابعة بتوزنها، وده أهم فحص."
+        },
+        {
+          q: "What should make me come back straight away?",
+          qAr: "إيه اللي يخليني أرجع على طول؟",
+          a: "If she stops feeding, has fewer wet nappies, becomes very sleepy or hard to wake, her jaundice deepens, or she feels hot or cold. Those are written down for you with the phone number, and you call rather than wait.",
+          aAr: "لو بطّلت ترضع، أو الحفاضات قلت، أو بقت نعسانة جدًا أو صعب تصحى، أو الصفرا غمقت، أو حرارتها طلعت أو نزلت. دول مكتوبين ليك مع رقم التليفون، وبتتصلي مش بتستني."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-040",
@@ -9248,7 +9386,145 @@ export const LEVEL_10_CONTENT: Lesson[] = [
           "ادعم الأسر الحزينة بلا لوم"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 2-month-old boy is brought for a check. His mother says he sleeps in bed with her and his father, on a soft mattress with a duvet and two pillows, and that he sleeps on his side because he spits up. Both parents smoke. She asks whether this is safe.",
+      patientAr: "مولود شهرين جاي لفحص. أمه بتقول بينام في السرير معاها ومع أبوه، على مرتبة طرية ولحاف ومخدتين، و بينام على جنبه لأنه بيترجع. الاتنين بيدخنوا. بتسأل هل ده آمن.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "132/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "40/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "5.2 kg, gaining"
+        },
+        {
+          label: "Feeding",
+          labelAr: "الرضاعة",
+          value: "breastfed, feeding well"
+        },
+        {
+          label: "Sleep position",
+          labelAr: "وضعية النوم",
+          value: "side, in parents' bed"
+        },
+        {
+          label: "Bedding",
+          labelAr: "الفراش",
+          value: "soft mattress, duvet, two pillows"
+        },
+        {
+          label: "Smoking at home",
+          labelAr: "التدخين في البيت",
+          value: "both parents smoke"
+        }
+      ],
+      reasoningEn: "The way a baby sleeps is one of the few things a parent can change that lowers the risk of death in sleep, and the advice is specific: on the back for every sleep, on a firm flat surface, with no pillows, duvets or soft toys, in the same room as the parents for the first months, and without cigarette smoke in the home. Sleeping on the side is not a safe alternative to the back, and the fear of choking on spit-up is the commonest reason parents give, although the airway is protected when a baby is on his back. Bed sharing on a soft mattress with a duvet and two smokers in the bed is the combination that carries the highest risk, and it is said plainly and without blaming her, because she is asking because she wants to get it right.",
+      reasoningAr: "طريقة نوم البيبي واحدة من الحاجات القليلة اللي الأب والأم يقدروا يغيروها وبتقلل خطر الموت في النوم، والنصيحة محددة: على الضهر في كل نومة، وعلى سطح ثابت مستوي، وبدون مخدات ولا لحاف ولا ألعاب طرية، وفي نفس أوضة الأهل في أول شهور، وبدون دخان سيجارة في البيت. النوم على الجنب مش بديل آمن للضهر، والخوف من الشرقة من الترجيع أشهر سبب بيقوله الأهل، مع إن المجرى الهوائي محمي والبيبي على ضهره. النوم المشترك على مرتبة طرية مع لحاف ومدخنين في السرير هو التركيبة الأعلى خطر، وبيتقال بوضوح وبدون لوم، لأنها بتسأل عشان تعمله صح.",
+      steps: [
+        {
+          en: "Ask about the sleep in detail and record it: the position, the surface, the bedding, who shares the bed, the smoking and the room, because the advice depends on what is actually happening.",
+          ar: "اسأل عن النوم بالتفصيل وسجّله: الوضعية، والسطح، والفراش، ومين بيشارك السرير، والتدخين، والأوضة، لأن النصيحة بتعتمد على اللي بيحصل فعلًا."
+        },
+        {
+          en: "Say plainly that the side position is not safe and that the back is the position for every sleep, and explain why the spit-up fear does not require the side, and record it.",
+          ar: "قول بوضوح إن وضعية الجنب مش آمنة وإن الضهر هو الوضعية في كل نومة، واشرح ليه الخوف من الترجيع مش بيحتاج الجنب، وسجّل ده."
+        },
+        {
+          en: "Cover the sleep surface: a firm flat mattress, a fitted sheet, no pillows, duvets, bumpers or soft toys, and record what was taught.",
+          ar: "غطِّ سطح النوم: مرتبة ثابتة مستوية، وشرشف مشدود، ومفيش مخدات ولا لحاف ولا حواجز ولا ألعاب طرية، وسجّل اللي اتعلم."
+        },
+        {
+          en: "Cover the room sharing as the protocol says, with the baby in the parents' room but in his own cot for the time it names.",
+          ar: "غطِّ المشاركة في الأوضة زي ما البروتوكول بيقول، والبيبي في أوضة الأهل لكن في سريره للوقت اللي بيسميه."
+        },
+        {
+          en: "Cover the smoking plainly: no smoking in the house or the car, and changing clothes after smoking before holding him, and record it, because smoke is one of the strongest risks.",
+          ar: "غطِّ التدخين بوضوح: مفيش تدخين في البيت ولا العربية، وتغيير الهدوم بعد التدخين قبل شيله، وسجّله، لأن الدخان واحد من أقوى المخاطر."
+        },
+        {
+          en: "Cover the bed sharing honestly: the situations where it is not safe, including a soft mattress, bedding, smoking, and anyone who is very tired or has taken alcohol or medicine, and record it.",
+          ar: "غطِّ النوم المشترك بصدق: الحالات اللي مش آمنة، بما فيها المرتبة الطرية والفراش والتدخين وأي حد تعبان جدًا أو خد كحول أو دوا، وسجّله."
+        },
+        {
+          en: "Cover the other points the protocol names: no overheating, the hat off indoors, and the breastfeeding and the dummy if she uses one, and record it.",
+          ar: "غطِّ النقاط التانية اللي البروتوكول بيسميها: مفيش تدفئة زيادة، والطاقية تتشال جوه، والرضاعة واللهاية لو بتستخدمها، وسجّله."
+        },
+        {
+          en: "Record what was taught and check she can repeat the three main points, and set the next visit.",
+          ar: "سجّل اللي اتعلم واتأكد إنها تقدر تكرر التلات نقاط الأساسية، وحدد الزيارة الجاية."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her side sleeping is fine because he spits up.",
+          ar: "تقولها النوم على الجنب كويس لأنه بيترجع."
+        },
+        {
+          en: "Saying bed sharing is always dangerous with no explanation.",
+          ar: "تقول النوم المشترك خطر دايما بدون شرح."
+        },
+        {
+          en: "Not asking about smoking because it is not the presenting problem.",
+          ar: "ما تسألش عن التدخين لأنه مش الشكوى."
+        },
+        {
+          en: "Telling her to put pillows around him to stop him rolling.",
+          ar: "تقولها تحط مخدات حواليه عشان ما يتقلبش."
+        },
+        {
+          en: "Telling her to keep him extra warm so he sleeps better.",
+          ar: "تقولها تدفيه زيادة عشان ينام أحسن."
+        }
+      ],
+      escalate: [
+        {
+          en: "A baby who stops breathing, is found blue or floppy, or does not respond needs the emergency call and resuscitation at once.",
+          ar: "بيبي بطّل يتنفس، أو اتلقي أزرق أو رخو، أو مش بيستجيب، محتاج نداء الطوارئ وإنعاش فورًا."
+        },
+        {
+          en: "A fever, poor feeding or unusual sleepiness needs same-day review.",
+          ar: "حرارة، أو رضاعة ضعيفة، أو نعاس غير معتاد، محتاج مراجعة نفس اليوم."
+        },
+        {
+          en: "A parent who is so exhausted that they cannot stay awake with the baby needs practical help arranged, because that is when unsafe sleep happens.",
+          ar: "أب أو أم تعبانين لدرجة إنهم مش قادرين يفضلوا صاحيين مع البيبي محتاجين مساعدة عملية تترتب، لأن ساعتها بيحصل النوم غير الآمن."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Isn't side sleeping safer if he spits up?",
+          qAr: "النوم على الجنب مش أأمن لو بيترجع؟",
+          a: "No. The back is the safe position for every sleep. When a baby is on his back the airway is positioned so that spit-up drains rather than going down, and the side position is unstable and he can roll onto his front.",
+          aAr: "لأ. الضهر هو الوضعية الآمنة في كل نومة. لما البيبي على ضهره المجرى الهوائي بيبقى في وضع بيخلي الترجيع يصرف مش ينزل، ووضعية الجنب غير ثابتة وممكن يتقلب على بطنه."
+        },
+        {
+          q: "Can he sleep in our bed?",
+          qAr: "ينام في سريرنا؟",
+          a: "The safest place is his own cot in your room. Bed sharing with a soft mattress, a duvet and smoking in the house is the combination with the highest risk, so it is worth changing. If you feed him in bed at night, put him back in his cot afterwards.",
+          aAr: "أأمن مكان هو سريره في أوضتكم. النوم المشترك مع مرتبة طرية ولحاف وتدخين في البيت هو التركيبة الأعلى خطر، فيستاهل التغيير. لو بترضعيه في السرير بالليل، رجعيه لسريره بعدها."
+        },
+        {
+          q: "Does smoking really matter if we don't smoke in his room?",
+          qAr: "التدخين بيفرق فعلًا لو مش بندخن في أوضته؟",
+          a: "Yes. The smoke stays on clothes, on hands and in the air of the house, and it is one of the strongest risks for death in sleep. Not smoking in the house or the car and changing clothes after smoking makes a real difference.",
+          aAr: "أيوه. الدخان بيفضل على الهدوم والإيدين وفي هوا البيت، وهو واحد من أقوى مخاطر الموت في النوم. عدم التدخين في البيت ولا العربية وتغيير الهدوم بعد التدخين بيفرق فعلًا."
+        }
+      ]
+    }
   },
   {
     id: "NV-L10-041",
