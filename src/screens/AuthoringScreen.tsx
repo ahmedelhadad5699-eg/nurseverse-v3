@@ -83,7 +83,7 @@ const seedItems = (): AuthorableContent[] => {
     difficulty: 'moderate',
     source: 'Lewis, Medical-Surgical Nursing, 12e',
     objective: 'Recognise the earliest sign of hypovolaemic shock',
-    competencyIds: ['patient-assessment'],
+    competencyIds: ['assessment'],
   };
   const exam = newItem('exam', 'Shock recognition — midterm');
   exam.id = 'exam-demo-shock';
@@ -94,7 +94,7 @@ const seedItems = (): AuthorableContent[] => {
     minutes: 30,
     source: 'Lewis, Medical-Surgical Nursing, 12e',
     objective: 'Assess shock recognition across the cohort',
-    competencyIds: ['patient-assessment'],
+    competencyIds: ['assessment'],
   };
   return [
     { ...question, record: { ...question.record, source: String(question.fields.source), objective: String(question.fields.objective), competencyIds: asList(question.fields.competencyIds), changeHistory: [] } },
