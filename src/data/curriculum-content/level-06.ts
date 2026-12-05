@@ -5195,7 +5195,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "اسأل عن البلع قبل الأقراص"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 3-year-old boy weighs 14 kg and is admitted with a high temperature after a febrile convulsion. The prescription reads 'paracetamol 210 mg intravenous over 15 minutes'. The ward stocks paracetamol infusion 10 mg per ml, and the nurse has a 20 ml syringe in her hand. The chart also shows a dose of oral paracetamol given at home four hours ago.",
+      patientAr: "طفل 3 سنين وزنه 14 كيلو ودخل بحرارة عالية بعد تشنج حراري. الأمر مكتوب: \"باراسيتامول 210 مللي وريدي على 15 دقيقة\". القسم فيه محلول باراسيتامول 10 مللي في المللي، والممرضة ماسكة سرنجة 20 مللي. الملف كمان بيقول إنه خد باراسيتامول بالفم في البيت من أربع ساعات.",
+      vitals: [
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "14 kg"
+        },
+        {
+          label: "Age",
+          labelAr: "العمر",
+          value: "3 years"
+        },
+        {
+          label: "Order",
+          labelAr: "الأمر",
+          value: "paracetamol 210 mg IV over 15 min"
+        },
+        {
+          label: "Stock",
+          labelAr: "المخزون",
+          value: "10 mg/ml"
+        },
+        {
+          label: "Last oral dose",
+          labelAr: "آخر جرعة فموية",
+          value: "4 hours ago"
+        }
+      ],
+      reasoningEn: "Every paediatric dose starts with the weight, and 210 mg for 14 kg is 15 mg per kilogram, which is the standard intravenous dose. The volume is then a separate step: 210 mg at 10 mg per ml is 21 ml, which does not fit the 20 ml syringe in her hand. And the dose already given at home matters, because the daily maximum is a total, not a per-dose number.",
+      reasoningAr: "كل جرعة أطفال بتبدأ بالوزن، و210 مللي لـ14 كيلو يعني 15 مللي لكل كيلو، وهي الجرعة الوريدية المعتادة. الحجم بعدها خطوة منفصلة: 210 مللي على 10 مللي في المللي تساوي 21 مللي، ودي مش بتدخل في سرنجة 20 مللي اللي في إيدها. والجرعة اللي خدها في البيت مهمة، لأن الحد اليومي إجمالي مش رقم لكل جرعة.",
+      steps: [
+        {
+          en: "Weigh the child, or use a documented weight from today, and never estimate from age.",
+          ar: "وزّن الطفل، أو استخدم وزن موثق من النهاردة، وما تقدّرش من العمر أبدًا."
+        },
+        {
+          en: "Check the prescribed dose against the weight: 210 mg for 14 kg is 15 mg per kilogram, which matches the standard intravenous dose.",
+          ar: "راجع الجرعة المكتوبة على الوزن: 210 مللي لـ14 كيلو يعني 15 مللي لكل كيلو، وده مطابق للجرعة الوريدية المعتادة."
+        },
+        {
+          en: "Calculate the volume from the strength you actually have: 210 divided by 10 gives 21 ml, so you need a 30 ml syringe, not the 20 ml one.",
+          ar: "احسب الحجم من التركيز اللي في إيدك فعلاً: 210 على 10 تساوي 21 مللي، فمحتاج سرنجة 30 مللي مش 20."
+        },
+        {
+          en: "Add up what he has already had today, including the oral dose at home, and check it against the daily maximum for his weight before giving anything more.",
+          ar: "اجمع اللي خده النهاردة، بما فيهم الجرعة الفموية في البيت، وراجعه على الحد اليومي لوزنه قبل ما تدي أي حاجة زيادة."
+        },
+        {
+          en: "Give it over the prescribed 15 minutes through a syringe pump, with a second person checking the calculation, the volume and the rate.",
+          ar: "اديها على 15 دقيقة زي الأمر بمضخة سرنجة، وشخص تاني يراجع الحساب والحجم والسرعة."
+        },
+        {
+          en: "Record the weight, the dose, the volume, the time and the previous doses, and tell the parents what has been given so the same information travels with him.",
+          ar: "سجّل الوزن والجرعة والحجم والوقت والجرعات السابقة، وقول للأهل اتعطى ايه عشان نفس المعلومة تمشي معاه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Estimating the weight from the age, which is how children get adult-sized doses.",
+          ar: "تقدّر الوزن من العمر، وده اللي بيخلي أطفال ياخدوا جرعات بحجم الكبار."
+        },
+        {
+          en: "Drawing up 21 ml into a 20 ml syringe and giving what fits, which changes the dose silently.",
+          ar: "تسحب 21 مللي في سرنجة 20 مللي وتدي اللي يدخل، وده بيغيّر الجرعة في صمت."
+        },
+        {
+          en: "Ignoring the dose given at home, because it was not given on this ward.",
+          ar: "تتجاهل الجرعة اللي خدها في البيت لأنها مش اتعطت في القسم ده."
+        },
+        {
+          en: "Giving it as a bolus because the child is febrile and crying, when the rate is part of the prescription.",
+          ar: "تديها دفعة واحدة لأن الطفل سخن وبيعيط، والسرعة جزء من الأمر."
+        }
+      ],
+      escalate: [
+        {
+          en: "A temperature that does not respond, or a further seizure, needs the doctor now - the antipyretic is not the treatment for the convulsion.",
+          ar: "حرارة مش بتستجيب، أو تشنج تاني، محتاج الطبيب حالًا - خافض الحرارة مش علاج التشنج."
+        },
+        {
+          en: "Any sign of liver injury - vomiting, abdominal pain, jaundice - with repeated paracetamol doses needs urgent review and a paracetamol level.",
+          ar: "أي علامة إصابة كبد - ترجيع، وجع بطن، صفار - مع جرعات باراسيتامول متكررة محتاجة مراجعة عاجلة ومستوى باراسيتامول."
+        },
+        {
+          en: "A child who becomes drowsy, floppy or difficult to rouse needs the emergency team, not another observation round.",
+          ar: "طفل بقى نعسان أو مرتخي أو صعب تصحيته محتاج فريق الطوارئ مش جولة ملاحظات تانية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What is the first number you need before any paediatric dose?",
+          qAr: "ايه أول رقم تحتاجه قبل أي جرعة أطفال؟",
+          a: "The weight. The dose is prescribed per kilogram, so without an accurate weight nothing after it can be right.",
+          aAr: "الوزن. الجرعة بتتكتب لكل كيلو، فمن غير وزن دقيق مفيش حاجة بعده تبقى صح."
+        },
+        {
+          q: "Why does the syringe size matter to the dose?",
+          qAr: "ليه حجم السرنجة مهم للجرعة؟",
+          a: "Because if the calculated volume does not fit, the natural thing to do is give what fits, and the dose changes without anyone deciding it. The right syringe is part of the calculation.",
+          aAr: "لأن لو الحجم المحسوب مش داخل، الطبيعي إنك تدي اللي يدخل، والجرعة بتتغير من غير ما حد يقرر. السرنجة الصح جزء من الحساب."
+        },
+        {
+          q: "Why is the daily maximum checked as a total?",
+          qAr: "ليه الحد اليومي بيتراجع كإجمالي؟",
+          a: "Because toxicity depends on everything given in 24 hours, from the ward and from home. Each individual dose can look correct while the total is not.",
+          aAr: "لأن السمية بتعتمد على كل اللي اتعطى في 24 ساعة، من القسم ومن البيت. كل جرعة لوحدها ممكن تبان صح والإجمالي لأ."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-026",
@@ -5295,7 +5406,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "اسأل عن الأعشاب والمكملات"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 55-year-old woman with an underactive thyroid has been on levothyroxine 100 micrograms for a year and still feels exhausted, has gained weight and is constipated. Her thyroid-stimulating hormone is 12, which is high. She tells you she takes her tablet with breakfast every morning, along with her calcium supplement for her bones, because that is when she remembers.",
+      patientAr: "سيدة 55 سنة عندها قصور في الغدة الدرقية وبتاخد ليفوثيروكسين 100 ميكروجرام من سنة ولسه حاسة بإرهاق، ووزنها زاد، وعندها إمساك. هرمون الغدة المنبه 12، وده عالي. بتقولك بتاخد قرصها مع الفطار كل صباح، مع مكمل الكالسيوم لعضمها، لأن ده الوقت اللي بتفتكره.",
+      vitals: [
+        {
+          label: "TSH",
+          labelAr: "هرمون الغدة المنبه",
+          value: "12 mIU/L (high)"
+        },
+        {
+          label: "Dose",
+          labelAr: "الجرعة",
+          value: "levothyroxine 100 mcg"
+        },
+        {
+          label: "Timing",
+          labelAr: "التوقيت",
+          value: "with breakfast"
+        },
+        {
+          label: "Co-medication",
+          labelAr: "دواء مصاحب",
+          value: "calcium supplement"
+        },
+        {
+          label: "Symptoms",
+          labelAr: "الأعراض",
+          value: "fatigue, weight gain, constipation"
+        }
+      ],
+      reasoningEn: "The tablet is being taken, and it is not working, which is a different problem from not taking it. Levothyroxine is absorbed poorly when it meets food and binds to calcium, so taking it with breakfast and calcium can leave much of the dose unabsorbed - and the high TSH is the evidence. This is a case where the right advice changes the result more than a higher dose would.",
+      reasoningAr: "القرص بيتاخد، ومش بيشتغل، ودي مشكلة مختلفة عن إنها مش بتاخده. الليفوثيروكسين امتصاصه بيقل لما يقابل أكل ويتربط بالكالسيوم، فأخذه مع الفطار والكالسيوم ممكن يسيب جزء كبير من الجرعة غير ممتص - وارتفاع الهرمون المنبه هو الدليل. دي حالة النصيحة الصح فيها بتغيّر النتيجة أكتر من زيادة الجرعة.",
+      steps: [
+        {
+          en: "Take a proper medicine history: what she takes, at what time, with what, and what she has already changed herself.",
+          ar: "خد تاريخ دواء كامل: بتاخد ايه، وامتى، ومع ايه، وايه اللي غيّرته بنفسها."
+        },
+        {
+          en: "Explain the timing rule in plain words: on an empty stomach, with water, at least 30 minutes before breakfast or anything else, because that is when absorption is best.",
+          ar: "اشرح قاعدة التوقيت بكلام بسيط: على معدة فاضية، بماية، 30 دقيقة على الأقل قبل الفطار أو أي حاجة تانية، لأن ده أفضل امتصاص."
+        },
+        {
+          en: "Explain the separation rule: calcium, iron and antacids need to be at least four hours apart from levothyroxine, because they bind it in the gut.",
+          ar: "اشرح قاعدة الفصل: الكالسيوم والحديد ومضادات الحموضة لازم يكونوا بفاصل 4 ساعات على الأقل عن الليفوثيروكسين، لأنها بتربطه في الأمعاء."
+        },
+        {
+          en: "Report the TSH and the timing history to the prescriber, and let them decide whether to change the dose or wait for the timing to take effect.",
+          ar: "بلّغ الطبيب بالـ TSH وتاريخ التوقيت، وخليه هو يقرر يغيّر الجرعة ولا يستنى التوقيت يشتغل."
+        },
+        {
+          en: "Give her a simple written plan with a time of day she can actually keep, and ask her to repeat it back, because adherence depends on the plan fitting her life.",
+          ar: "اديها خطة مكتوبة بسيطة بوقت في اليوم تقدر تلتزم بيه فعلاً، وخلّيها تعيدها بكلامها، لأن الالتزام بيعتمد على الخطة تناسب حياتها."
+        },
+        {
+          en: "Write what you taught and what she agreed to, and arrange the repeat thyroid blood test the doctor wants, because the effect is measured in weeks.",
+          ar: "اكتب اللي علّمته واللي وافقت عليه، ورتّب تحليل الغدة المتكرر اللي الطبيب عايزه، لأن التأثير بيتقاس بالأسابيع."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her she is not taking her medicine, when the timing is the problem.",
+          ar: "تقولها إنها مش بتاخد دوائها، والتوقيت هو المشكلة."
+        },
+        {
+          en: "Giving the calcium at the same time and calling it compliance, which makes the thyroid result worse.",
+          ar: "تدي الكالسيوم في نفس الوقت وتسميه التزام، وده بيوحّش نتيجة الغدة."
+        },
+        {
+          en: "Increasing the dose without fixing the timing, which may overshoot once the absorption improves.",
+          ar: "تزوّد الجرعة من غير ما تصلح التوقيت، وده ممكن يزوّد أكتر لما الامتصاص يتحسن."
+        },
+        {
+          en: "Explaining the rule once in clinic language and not checking she can repeat it.",
+          ar: "تشرح القاعدة مرة بلغة العيادة وما تتأكدش إنها تقدر تعيدها."
+        }
+      ],
+      escalate: [
+        {
+          en: "Chest pain, palpitations, a fast irregular pulse or severe anxiety on levothyroxine suggests too much thyroid hormone and needs the doctor.",
+          ar: "وجع صدر، أو خفقان، أو نبض سريع غير منتظم، أو قلق شديد على الليفوثيروكسين بيقول جرعة زيادة ومحتاج الطبيب."
+        },
+        {
+          en: "New confusion, a very slow pulse or low temperature in someone with underactive thyroid is a thyroid emergency and needs urgent review.",
+          ar: "لخبطة جديدة، أو نبض بطيء جدًا، أو حرارة منخفضة في مريض قصور غدة درقية طارئ غدة ومحتاج مراجعة عاجلة."
+        },
+        {
+          en: "Pregnancy or a new pregnancy plan needs the dose reviewed straight away, because the requirement rises early.",
+          ar: "الحمل أو خطة حمل جديدة محتاجة مراجعة الجرعة فورًا، لأن الاحتياج بيزيد في البداية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does timing change the result of the same tablet?",
+          qAr: "ليه التوقيت بيغيّر نتيجة نفس القرص؟",
+          a: "Levothyroxine is absorbed poorly in the presence of food and binds to calcium and iron in the gut. On an empty stomach, separated from those, more of the dose reaches the blood.",
+          aAr: "الليفوثيروكسين امتصاصه بيقل مع الأكل وبيتربط بالكالسيوم والحديد في الأمعاء. على معدة فاضية وبفاصل عنهم، جزء أكبر من الجرعة بيوصل الدم."
+        },
+        {
+          q: "Why is four hours the usual separation from calcium and iron?",
+          qAr: "ليه الفاصل المعتاد 4 ساعات عن الكالسيوم والحديد؟",
+          a: "Because those minerals bind the drug in the gut, and spacing them by about four hours lets each be absorbed without taking the other with it.",
+          aAr: "لأن المعادن دي بتربط الدواء في الأمعاء، والفاصل حوالي 4 ساعات بيخلي كل واحد يتمتص بدون ما ياخد التاني معاه."
+        },
+        {
+          q: "Why does the dose not get raised straight away?",
+          qAr: "ليه الجرعة ما تتزودش على طول؟",
+          a: "Because the timing may be the whole problem, and the blood test takes weeks to reflect a change. Raising the dose now can overshoot once absorption improves.",
+          aAr: "لأن التوقيت ممكن يكون المشكلة كلها، وتحليل الدم بياخد أسابيع يعكس التغيير. زيادة الجرعة دلوقتي ممكن تزوّد أكتر لما الامتصاص يتحسن."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-027",
@@ -5395,7 +5617,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "أبلغ عن المضاعفات وأكمل تقرير حادث عند اللزوم"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 65-year-old man is receiving intravenous vancomycin for a bone infection. Ten minutes into the infusion he becomes flushed across the face, neck and upper chest, itchy, and his blood pressure drops from 128/76 to 96/58 while his pulse rises to 112. He is breathing normally and his saturation is 96 percent. The infusion was started at the fastest rate the pump allows to fit the round.",
+      patientAr: "راجل 65 سنة بياخد فانكومايسين وريدي لعدوى في العظم. بعد عشر دقايق من المحلول بقى محمر في الوش والرقبة وأعلى الصدر، وبيهرش، والضغط نزل من 128/76 لـ96/58 والنبض طلع 112. بيتنفس طبيعي والتشبع 96%. المحلول بدأ بأسرع سرعة الجهاز بيسمح بيها عشان يلحق الجولة.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "96/58 mmHg (was 128/76)"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "112/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "التشبع",
+          value: "96%"
+        },
+        {
+          label: "Skin",
+          labelAr: "الجلد",
+          value: "flushed face, neck, upper chest, itchy"
+        },
+        {
+          label: "Minutes into infusion",
+          labelAr: "دقايق من بداية المحلول",
+          value: "10"
+        }
+      ],
+      reasoningEn: "This is the vancomycin infusion reaction, sometimes called red man syndrome: it comes from giving the drug too fast, and it is not a true allergy. The flush, the itch and the drop in blood pressure ten minutes in are the pattern, and the first treatment is to slow or stop the infusion, not to reach for adrenaline. Recognising it as rate-related is what stops the patient being labelled allergic to a drug he may need again.",
+      reasoningAr: "ده تفاعل محلول الفانكومايسين، وأحيانًا بيتسمى متلازمة الرجل الأحمر: سببه إن الدواء بيدخل بسرعة أكتر من اللازم، ومش حساسية حقيقية. الاحمرار والهرش ونزول الضغط بعد عشر دقايق هو النمط، وأول علاج إنك تبطّئ أو توقف المحلول مش تمد إيدك للأدرينالين. إدراك إنه مرتبط بالسرعة هو اللي بيمنع وسم المريض بحساسية لدواء ممكن يحتاجه تاني.",
+      steps: [
+        {
+          en: "Stop the infusion at once and stay with him, and take a full set of observations including a repeat blood pressure.",
+          ar: "وقّف المحلول فورًا واقعد معاه، وخد ملاحظات كاملة مع إعادة قياس الضغط."
+        },
+        {
+          en: "Check the airway and breathing first: if he is talking normally with a clear airway and a normal saturation, this is the rate reaction and not anaphylaxis.",
+          ar: "راجع المجرى الهوائي والتنفس الأول: لو بيتكلم طبيعي والمجرى سليم والتشبع طبيعي، ده تفاعل السرعة مش تحسس تأقي."
+        },
+        {
+          en: "Tell the doctor now with the time, the rate, the symptoms and the blood pressure, and ask how to restart and at what rate.",
+          ar: "بلّغ الطبيب حالًا بالوقت والسرعة والأعراض والضغط، واسأل عن طريقة إعادة البدء وبأي سرعة."
+        },
+        {
+          en: "Restart only when the observations have recovered, at the slower rate the doctor or your protocol states - vancomycin is normally given over at least an hour for a standard dose, and longer for larger doses.",
+          ar: "ابدأ تاني بس لما الملاحظات ترجع طبيعية، بالسرعة الأبطأ اللي الطبيب أو بروتوكولك بيقولها - الفانكومايسين عادة بيتعطى على ساعة على الأقل للجرعة المعتادة، وأطول للجرعات الأكبر."
+        },
+        {
+          en: "Record it as an infusion reaction with the rate, and not as an allergy, and say so clearly at handover so nobody avoids the drug unnecessarily.",
+          ar: "سجّله كتفاعل محلول مع السرعة، مش كحساسية، وقول ده بوضوح في التسليم عشان محدش يتجنب الدواء من غير داعي."
+        },
+        {
+          en: "Look at what caused it: the pump set to the fastest rate to fit the round, no rate check at the start, and a ward where the round is the pressure.",
+          ar: "بص على السبب: الجهاز على أسرع سرعة عشان يلحق الجولة، ومفيش مراجعة للسرعة في البداية، وقسم الجولة هي الضغط فيه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving intramuscular adrenaline for a rate-related vancomycin reaction, which treats a problem he does not have.",
+          ar: "تدي أدرينالين عضلي لتفاعل فانكومايسين مرتبط بالسرعة، فبتعالج مشكلة مش موجودة."
+        },
+        {
+          en: "Slowing the infusion but not reporting it, so the next dose is run fast again.",
+          ar: "تبطّئ المحلول وما تبلّغش، فالجرعة الجاية تتنقط بسرعة تاني."
+        },
+        {
+          en: "Recording 'allergic to vancomycin' after a flushing reaction, which removes a needed drug from his options.",
+          ar: "تكتب \"حساسية للفانكومايسين\" بعد تفاعل احمرار، وده بيشيل دواء محتاجه من اختياراته."
+        },
+        {
+          en: "Restarting at the same rate once the flush fades, because the pump was already set.",
+          ar: "تعيد البدء بنفس السرعة لما الاحمرار يخف، لأن الجهاز كان مظبوط أصلًا."
+        }
+      ],
+      escalate: [
+        {
+          en: "Swelling of the lips or tongue, a hoarse voice, wheeze or difficulty breathing means this is anaphylaxis, not a rate reaction: stop, call for help, and give intramuscular adrenaline as your protocol directs.",
+          ar: "ورم في الشفايف أو اللسان، أو صوت مبحوح، أو صفير، أو صعوبة تنفس معناه تحسس تأقي مش تفاعل سرعة: وقف، اطلب مساعدة، وادي أدرينالين عضلي حسب بروتوكولك."
+        },
+        {
+          en: "A blood pressure that keeps falling after the infusion is stopped, or a new confusion, needs the emergency team rather than a slower restart.",
+          ar: "ضغط بيفضل ينزل بعد إيقاف المحلول، أو لخبطة جديدة، محتاج فريق الطوارئ مش إعادة بدء أبطأ."
+        },
+        {
+          en: "Chest pain, a racing irregular pulse or a sudden breathlessness during any infusion needs the doctor immediately.",
+          ar: "وجع صدر، أو نبض سريع غير منتظم، أو نهجان مفاجئ أثناء أي محلول محتاج الطبيب فورًا."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "How do you tell this reaction from anaphylaxis?",
+          qAr: "إزاي تفرّق التفاعل ده عن التحسس التأقي؟",
+          a: "Anaphylaxis involves the airway and breathing - swelling, hoarse voice, wheeze, difficulty breathing - and usually comes on very fast. A rate reaction is flushing, itch and a drop in pressure with a clear airway and normal breathing.",
+          aAr: "التحسس التأقي بيشمل المجرى الهوائي والتنفس - ورم، صوت مبحوح، صفير، صعوبة تنفس - وبييجي بسرعة جدًا. تفاعل السرعة احمرار وهرش ونزول ضغط مع مجرى سليم وتنفس طبيعي."
+        },
+        {
+          q: "Why is it important not to label him allergic?",
+          qAr: "ليه مهم ما توصمش بحساسية؟",
+          a: "Because the label follows him for life and removes a drug that may be the best one for a serious infection. The correct record is an infusion reaction with the rate that caused it.",
+          aAr: "لأن الوسم بيمشي معاه طول العمر وبيشيل دواء ممكن يكون الأفضل لعدوى خطيرة. التسجيل الصح تفاعل محلول مع السرعة اللي عملته."
+        },
+        {
+          q: "What is the actual fix in the process?",
+          qAr: "ايه الإصلاح الحقيقي في العملية؟",
+          a: "Setting and checking the rate against the prescription before the infusion starts, and not letting the speed of the drug round decide how fast a drug goes in.",
+          aAr: "ظبط ومراجعة السرعة على الأمر قبل بدء المحلول، وما تسيبش سرعة جولة الأدوية تقرر سرعة دخول الدواء."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-028",
