@@ -305,23 +305,72 @@ More → Content authoring. Migration `db/schema-v5.1-authoring.sql` applied liv
   older payload as a new draft version and clears the approval, so the text a reviewer approved is
   never silently the text that gets published. A rollback needs a reason.
 
-Verified live (deploy 740e781): throwaway account, More → Content authoring. The seeded question
-showed "Blocking · impossible scoring (correctIndex) — The correct option (4) is outside the 3
-options, so the question can never be answered correctly."; Publish was refused with "Cannot publish
-from Draft. Content must be approved by a named clinical reviewer first."; the history panel read
-"No decisions recorded yet. This is draft, so it carries REVIEW REQUIRED wherever it appears."
-Screenshots: cloud-browser-20261205-110429.png, cloud-browser-20261205-110436.png.
+Verified live (deploys 740e781, 4c281e2, ef7e3bd, and the version-scoped decision fix). A throwaway
+reviewer account walked the whole trail on the live site, every move made from the Authoring screen:
 
-Not proved live in this run: a stage move recorded against a real reviewer account. The reviewer
-sign-in path (`signInReviewer` → password grant → role read from `reviewer_roles`) refused the
-account created for this run with "Wrong email or password" on three attempts, so no decision row was
-written. The account itself existed (dashboard-created with auto-confirm), and its `reviewer_roles`
-row read back correctly as author / A. Reviewer / RN, MSc Nursing Education. The likely cause is the
-password not reaching the dashboard's form state when it was filled programmatically; the app's own
-signup path sets it through React state and is the way to create the next test account. Everything
-behind that sign-in is covered by tests, but the end-to-end move is unverified until an account can
-sign in.
+1. Signed in as **A. Reviewer - author - RN, MSc Nursing Education** (role read from `reviewer_roles`,
+   never typed into the form) and moved the seeded question Draft -> In clinical review:
+   "Recorded: A. Reviewer moved this to In clinical review."
+2. While still `author`, the next move was refused: "Only a clinical reviewer can move this to
+   safety_review." Screenshot cloud-browser-20261205-121318.png.
+3. Role set to `clinical_reviewer` -> In safety review recorded.
+4. Role set to `safety_reviewer` -> Approved recorded: "Stage: Approved - version 1.0 - approved by
+   A. Reviewer".
+5. Publish pressed while Approved -> refused on validation: "Cannot publish: 1 validation error - The
+   correct option (4) is outside the 3 options, so the question can never be answered correctly."
+   Screenshot cloud-browser-20261205-121516.png. The gate checks content, not just the stage.
+6. The question was corrected through the designed route: approved text is read-only, so "Start a new
+   version" (with a trail note: "Correct option index corrected from 4 to 0: the question has three
+   options.") froze 1.0 and opened **1.1 in draft**, and the whole chain ran again on 1.1 - author ->
+   clinical reviewer -> safety reviewer -> approved, then `publisher` -> **Published**:
+   "Recorded: A. Reviewer moved this to Published." Stage: "Published - version 1.1 - approved by
+   A. Reviewer". History lists every step with the role and credentials that made it, ending
+   "Published - A. Reviewer (publisher) - RN, MSc Nursing Education". Screenshot
+   cloud-browser-20261205-122443.png.
 
-Account cleanup: auth.users 0, reviewer_roles 0, clinical_reviews 0 after the run.
+Two defects found by doing it and fixed in the same run:
 
-Tests: 827 passing / 82 suites. tsc clean.
+- **Approved text was editable.** Editing an approved record left the approval standing, so the text a
+  reviewer signed could be changed and then published. Approved and published records are now
+  read-only in the screen, with the reason on screen: a change goes through a new version, which gets
+  its own review and approval.
+- **An approval leaked onto the next version.** `applyDecisions` applied every `clinical_reviews` row
+  for an item, including rows recorded against an older version, so a fresh 1.1 draft replayed 1.0's
+  approval and read as Approved. Decisions are now version-scoped: only rows for the version in hand
+  move that version, and a row can no longer overwrite `record.version`. Two tests cover it (a 1.0
+  approval does not carry onto a 1.1 draft; a matching-version decision still applies).
+
+Account cleanup after the run, read back from the database: auth.users 0, reviewer_roles 0,
+clinical_reviews 0, certificates 0.
+
+Note on the test account: it was created in the Supabase dashboard with a vault-generated password and
+`email_confirmed_at` set by SQL, because the project's signup email rate limit ("email rate limit
+exceeded") refused the app's own Create-an-account path for over two hours. The role was rotated by
+SQL between moves; in production those four stages are four different people, and the database refuses
+each move unless the signed-in account holds the role - that refusal is the part that was proved.
+
+Tests: 847 passing / 83 suites. tsc clean.
+
+## 7I - Certification foundation (engine, store, public verification screen done)
+
+`src/engine/certificates.ts` (engine), `src/state/certificates.ts` (store), migration
+`db/schema-v5.2-certificates.sql` (applied live: `public.certificates`, public read, self-issue only,
+no update policy, 0 rows), `src/screens/CertificatesScreen.tsx` reachable from More -> Certificates,
+and the public read-only view at `#/verify/<public_id>`.
+
+- **A passport entry, not a badge.** The certificate carries the learner's own name and a stable
+  learner id, a short public id plus a public URL that resolves to a read-only view of exactly that
+  record, and an issued-at timestamp. Nothing in it can be edited afterwards: the table has no update
+  policy, so an improvement produces a new row and a new version rather than rewriting the old one.
+- **Requirements are shown, not assumed.** The screen lists the requirement, what is met and what is
+  still missing, and refuses to issue while anything is missing, naming the missing items.
+- **Platform-issued, labelled as such.** Certificates say platform-issued. They do not claim
+  accreditation, licensure or a named external reviewer, and clinical content behind them stays
+  REVIEW REQUIRED.
+- **Anyone can check one without an account.** `#/verify/<id>` reads through the public read policy
+  and renders the record with no sign-in.
+
+Verified: engine and store covered by tests, screen and public route build and deploy, and the
+deployed route resolves (deploy 4c281e2). Not yet exercised live with a real issued certificate: no
+learner met the requirement during the run, so the issued record and its public view are still only
+test-covered. That is the first thing to do next.
