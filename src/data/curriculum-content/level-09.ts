@@ -3981,7 +3981,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "راقب الفشل الكبدي وأرشد وطعّم"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 28-year-old man comes in with yellow eyes, dark urine and pale stools for five days. He is exhausted, has no appetite, and his skin itches. He came back from a trip two months ago, ate a lot of street food, and one of the people he travelled with has the same illness. He drinks alcohol at weekends.",
+      patientAr: "راجل 28 سنة جاي بعينيه مصفرة وبول غامق وبراز فاتح من خمسة أيام. تعبان جدًا ومفيش نفس للأكل وجلده بيتهرش. رجع من سفرة من شهرين، أكل كتير من الأكل في الشارع، وواحد من اللي كانوا معاه عنده نفس المرض. بيشرب كحول في الويكند.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.4 C"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "116/72 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "84/min"
+        },
+        {
+          label: "ALT",
+          labelAr: "إنزيم الكبد",
+          value: "1240 U/L"
+        },
+        {
+          label: "Bilirubin",
+          labelAr: "البيليروبين",
+          value: "96 umol/L"
+        },
+        {
+          label: "INR",
+          labelAr: "زمن البروثرومبين",
+          value: "1.1"
+        },
+        {
+          label: "Albumin",
+          labelAr: "الألبومين",
+          value: "38 g/L"
+        },
+        {
+          label: "Platelets",
+          labelAr: "الصفائح",
+          value: "210 x10^9/L"
+        },
+        {
+          label: "Urine colour",
+          labelAr: "لون البول",
+          value: "dark"
+        }
+      ],
+      reasoningEn: "Yellow eyes with dark urine and pale stools is jaundice from a liver that is inflamed, and the very high liver enzyme with a normal clotting test says the injury is acute and the liver is still doing its main job. His travel, the street food and the friend with the same illness point at hepatitis A, which spreads by food and water and is usually cleared by the body with support. The important part is the monitoring, not the label: the clotting test, the glucose, the conscious level and the urine output are what show if this is going to be a mild illness or the start of a liver that fails. He needs to hear plainly that alcohol and paracetamol are out while his liver is inflamed, and that washing hands is what stops him giving it to anyone else.",
+      reasoningAr: "عينين مصفرة مع بول غامق وبراز فاتح = صفراء من كبد ملتهب، والإنزيم العالي جدًا مع سيولة طبيعية بيقول إن الإصابة حادة والكبد لسه بتعمل شغلها الأساسي. السفر وأكل الشارع والصاحب اللي عنده نفس المرض بيشاوروا على التهاب كبدي A، اللي بينتشر بالأكل والمية وعادة الجسم بيتخلص منه بالدعم. الجزء المهم المراقبة مش الاسم: تحليل السيولة والسكر ومستوى الوعي والبول هما اللي بيبينوا لو ده مرض خفيف ولا بداية كبد بتفشل. محتاج يسمع بصراحة إن الكحول والباراسيتامول ممنوعين وكبده ملتهبة، وإن غسل الإيد هو اللي يمنعه ينقله لحد تاني.",
+      steps: [
+        {
+          en: "Record the observations, the urine output and the weight, and report the liver tests with the clotting test, because the clotting test is the number that shows how the liver is functioning.",
+          ar: "سجّل العلامات والبول والوزن، وبلّغ بتحاليل الكبد مع تحليل السيولة، لأن السيولة هي الرقم اللي بيوضح الكبد شغالة ازاي."
+        },
+        {
+          en: "Report the jaundice, the travel history and the sick travelling companion to the doctor, and ask for the tests the protocol names, including the viral markers.",
+          ar: "بلّغ الطبيب بالصفراء وتاريخ السفر والصاحب المريض، واطلب التحاليل اللي البروتوكول بيسميها، بما فيها دلالات الفيروسات."
+        },
+        {
+          en: "Ask about paracetamol and every other medicine and herbal product he takes, and report them, because a liver that is inflamed cannot handle what it normally would.",
+          ar: "اسأل عن الباراسيتامول وكل دوا ومكمل عشبي بياخده، وبلّغ بيهم، لأن الكبد الملتهبة مش بتتحمل اللي بتتحمله عادة."
+        },
+        {
+          en: "Explain plainly what to avoid: alcohol completely, paracetamol unless the team prescribes it, and anything bought over the counter without asking, and write it down for him.",
+          ar: "اشرح بوضوح يتجنب ايه: الكحول تمامًا، والباراسيتامول إلا لو الفريق كتبه، وأي حاجة من غير روشتة بدون سؤال، واكتبها له."
+        },
+        {
+          en: "Cover the hygiene that stops the spread: hand washing after the toilet and before food, not preparing food for others while he is unwell, and separate towels.",
+          ar: "غطِّ النضافة اللي بتمنع الانتشار: غسل الإيد بعد الحمام وقبل الأكل، ومش يجهز أكل لناس تانية وهو تعبان، وفوط منفصلة."
+        },
+        {
+          en: "Check the glucose and the conscious level at the interval the protocol sets and report a low sugar or any confusion, because those are the early signs of a liver that is failing.",
+          ar: "حلّل السكر ومستوى الوعي في الفاصل اللي البروتوكول بيحدده وبلّغ عن سكر واطي أو أي تشوش، لأن دول أول علامات كبد بتفشل."
+        },
+        {
+          en: "Teach him about rest, fluids, small meals, and that the tiredness can last weeks, because people go back to work too early and end up back in bed.",
+          ar: "علّمه عن الراحة والسوائل والوجبات الصغيرة وإن التعب ممكن يطول أسابيع، لأن الناس بترجع الشغل بدري وبترجع للسرير تاني."
+        },
+        {
+          en: "Explain the follow-up and the vaccine advice for the people close to him, and record what was taught.",
+          ar: "اشرح المتابعة ونصيحة التطعيم للناس القريبين منه، وسجّل اللي اتعلم."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving paracetamol for the fever without checking with the team.",
+          ar: "تدي باراسيتامول للحرارة بدون مراجعة الفريق."
+        },
+        {
+          en: "Telling him a few drinks at the weekend are fine.",
+          ar: "تقول له كام كاس في الويكند مش مشكلة."
+        },
+        {
+          en: "Reassuring him that the high enzyme means nothing because the clotting test is normal.",
+          ar: "تطمنه إن الإنزيم العالي مش مهم لأن السيولة طبيعية."
+        },
+        {
+          en: "Not asking what he takes over the counter.",
+          ar: "ما تسألش بياخد ايه من غير روشتة."
+        },
+        {
+          en: "Discharging him without the follow-up bloods booked.",
+          ar: "تخرجه بدون حجز تحاليل المتابعة."
+        }
+      ],
+      escalate: [
+        {
+          en: "Confusion, drowsiness, a low sugar, or a rising clotting time needs urgent medical review, because these are the signs of a liver that is failing.",
+          ar: "تشوش، أو نعاس، أو سكر واطي، أو سيولة بتطول، محتاج مراجعة طبية عاجلة، لأن دي علامات كبد بتفشل."
+        },
+        {
+          en: "Bleeding from the gums or the nose, or new bruising, needs urgent review, because the liver makes the clotting factors.",
+          ar: "نزيف من اللثة أو الأنف، أو كدمات جديدة، محتاج مراجعة عاجلة، لأن الكبد هي اللي بتعمل عوامل التجلط."
+        },
+        {
+          en: "A fever with abdominal pain, or a fever that returns, needs same-day review, because an infection on top of hepatitis is serious.",
+          ar: "حرارة مع ألم بطن، أو حرارة بترجع، محتاج مراجعة نفس اليوم، لأن عدوى فوق التهاب الكبد خطيرة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does the clotting test matter more than the enzyme level?",
+          qAr: "ليه تحليل السيولة أهم من مستوى الإنزيم؟",
+          a: "Because the enzyme shows how much liver is inflamed and the clotting test shows how much liver is working. A very high enzyme with a normal clotting time is a liver that is hurt but still doing its job; a rising clotting time is the liver losing that job.",
+          aAr: "لأن الإنزيم بيوضح قد ايه الكبد ملتهبة والسيولة بتوضح قد ايه الكبد شغالة. إنزيم عالي جدًا مع سيولة طبيعية = كبد متأذية ولسه بتعمل شغلها؛ سيولة بتطول = الكبد بتفقد الشغل ده."
+        },
+        {
+          q: "Why no paracetamol for his fever?",
+          qAr: "ليه مفيش باراسيتامول لحرارته؟",
+          a: "Because paracetamol is processed by the liver, and a liver that is already inflamed has less reserve, so the dose that is safe for someone else can add to the injury. If he needs it, the team prescribes it, and the nurse does not decide.",
+          aAr: "لأن الباراسيتامول بيتعالج في الكبد، والكبد الملتهبة احتياطيها أقل، فالجرعة الآمنة لحد تاني ممكن تضيف للإصابة. لو محتاجه، الفريق بيكتبه، والتمريض مش بيقرر."
+        },
+        {
+          q: "Why does hand washing deserve its own conversation?",
+          qAr: "ليه غسل الإيد يستاهل كلام لوحده؟",
+          a: "Because hepatitis A leaves the body in the stool and gets in through the mouth, so hand washing after the toilet and before food is the whole prevention. It also protects the people he lives with, who are the ones most likely to catch it.",
+          aAr: "لأن التهاب الكبد A بيخرج من الجسم في البراز وبيدخل من البق، فغسل الإيد بعد الحمام وقبل الأكل هو الوقاية كلها. وهو كمان بيحمي اللي عايشين معاه، وهما الأقرب للإصابة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-018",
@@ -4081,7 +4224,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "أبلغ عن تغير الوعي أو النزف فوراً"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 32-year-old woman is brought in by her sister eight hours after taking a large number of paracetamol tablets. She is awake but sleepy, her eyes are yellow, and she says she has vomited twice. She did not tell anyone at first because she was ashamed. Her clotting test is abnormal and her glucose is low.",
+      patientAr: "ست 32 سنة جابتها أختها بعد تمان ساعات من أخذ عدد كبير من أقراص باراسيتامول. صاحية بس نعسانة، وعينيها مصفرة، وبتقول رجّعت مرتين. ما قالتش لحد في الأول لأنها كانت محرجة. تحليل سيولتها غير طبيعي وسكرها واطي.",
+      vitals: [
+        {
+          label: "GCS",
+          labelAr: "مقياس الوعي",
+          value: "14 (E4 V4 M6)"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "104/62 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.9 C"
+        },
+        {
+          label: "INR",
+          labelAr: "زمن البروثرومبين",
+          value: "3.2"
+        },
+        {
+          label: "ALT",
+          labelAr: "إنزيم الكبد",
+          value: "4200 U/L"
+        },
+        {
+          label: "Glucose",
+          labelAr: "السكر",
+          value: "3.1 mmol/L"
+        },
+        {
+          label: "Bilirubin",
+          labelAr: "البيليروبين",
+          value: "120 umol/L"
+        },
+        {
+          label: "Ammonia",
+          labelAr: "الأمونيا",
+          value: "raised"
+        }
+      ],
+      reasoningEn: "A large paracetamol overdose with a yellow tinge, a clotting time of 3.2 and a liver enzyme over 4000 is acute liver failure, and the clock started eight hours ago. The antidote works best early and is given on the nomogram or the protocol rather than on how she looks, because she will look well before she is well. The low sugar is treated immediately, because the failing liver cannot keep glucose up, and the conscious level is watched because the brain can swell. She needs the transplant centre spoken to early rather than after she deteriorates, and she needs the shame handled carefully, because the sister in the room and the way she is spoken to decide whether she tells the truth about how many tablets she took.",
+      reasoningAr: "جرعة كبيرة من الباراسيتامول مع اصفرار وسيولة 3.2 وإنزيم كبد فوق 4000 = فشل كبدي حاد، والساعة بدأت من تمان ساعات. الترياق بيشتغل أحسن بدري وبيتدي على المنحنى أو البروتوكول مش على شكلها، لأنها هتبان كويسة قبل ما تبقى كويسة. السكر الواطي بيتعالج فورًا، لأن الكبد الفاشلة مش بتحافظ على السكر، ومستوى الوعي بيتراقب لأن المخ ممكن يتورم. محتاجة مركز الزرع يتكلم بدري مش بعد ما تتدهور، ومحتاجة الإحراج يتعامل بحرص، لأن أختها في الأوضة وطريقة الكلام معاها هي اللي بتقرر تقول الحقيقة عن عدد الأقراص ولا لأ.",
+      steps: [
+        {
+          en: "Report the overdose, the time, the amount if known, the INR, the enzyme and the low glucose to the doctor immediately, and start the treatment the protocol orders.",
+          ar: "بلّغ الطبيب فورًا بالجرعة الزيادة والوقت والكمية لو معروفة والـ INR والإنزيم والسكر الواطي، وابدأ العلاج اللي البروتوكول بيطلبه."
+        },
+        {
+          en: "Treat the low glucose with the fast sugar the protocol names and recheck it, because a failing liver cannot keep the sugar up and the brain is running on it.",
+          ar: "عالج السكر الواطي بالسكر السريع اللي البروتوكول بيسميه وأعد تحليله، لأن الكبد الفاشلة مش بتحافظ على السكر والمخ شغال عليه."
+        },
+        {
+          en: "Make sure the antidote is given as the protocol says and on time, and record the times of the dose and of every level after it, because the timing is the treatment.",
+          ar: "اتأكد إن الترياق اتدي زي ما البروتوكول بيقول وفي وقته، وسجّل مواعيد الجرعة وكل مستوى بعدها، لأن التوقيت هو العلاج."
+        },
+        {
+          en: "Monitor the conscious level, the pupils and the glucose at the interval the protocol sets, and report drowsiness, confusion or a headache at once, because the brain can swell.",
+          ar: "راقب مستوى الوعي والحدقات والسكر في الفاصل اللي البروتوكول بيحدده، وبلّغ فورًا عن نعاس أو تشوش أو صداع، لأن المخ ممكن يتورم."
+        },
+        {
+          en: "Ask the transplant centre question early through the team, and make sure the referral the protocol names is started rather than waiting to see.",
+          ar: "اسأل سؤال مركز الزرع بدري من خلال الفريق، واتأكد إن الإحالة اللي البروتوكول بيسميها اتبدأت بدل الاستنى والنظر."
+        },
+        {
+          en: "Protect her from the things that make it worse: no sedatives, no paracetamol, careful fluid, and no unnecessary medicine, and check every order against that list.",
+          ar: "احميها من الحاجات اللي بتوحّش: مفيش مهدئات، ولا باراسيتامول، وسوائل بحرص، ومفيش دوا غير لازم، وراجع كل أمر على اللستة دي."
+        },
+        {
+          en: "Speak to her without judgement and ask directly about the amount and about any other tablets or alcohol, and record exactly what she says, because the treatment depends on it.",
+          ar: "اتكلم معاها بدون إدانة واسأل مباشرة عن الكمية وعن أي أقراص تانية أو كحول، وسجّل اللي بتقوله بالظبط، لأن العلاج بيعتمد عليه."
+        },
+        {
+          en: "Make sure the mental health assessment and the follow-up are arranged before she leaves, and record who spoke to her, because the overdose is the reason she is here.",
+          ar: "اتأكد إن تقييم الصحة النفسية والمتابعة اترتبوا قبل ما تمشي، وسجّل مين كلمها، لأن الجرعة الزيادة هي سبب وجودها هنا."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Waiting for the level to come back before starting the antidote.",
+          ar: "تستنى النتيجة قبل ما تبدأ الترياق."
+        },
+        {
+          en: "Treating her as well because she is awake and talking.",
+          ar: "تعاملها كويسة لأنها صاحية وبتتكلم."
+        },
+        {
+          en: "Giving a sedative for the agitation or for sleep.",
+          ar: "تدي مهدئ للهياج أو للنوم."
+        },
+        {
+          en: "Asking about the tablets in front of the family in a way that makes her deny it.",
+          ar: "تسأل عن الأقراص قدام الأهل بطريقة تخليها تنكر."
+        },
+        {
+          en: "Not arranging the mental health follow-up because the medical part is done.",
+          ar: "ما ترتبش متابعة الصحة النفسية لأن الجزء الطبي خلص."
+        }
+      ],
+      escalate: [
+        {
+          en: "A falling conscious level, a seizure, or a pupil that changes needs the emergency team immediately, because the brain can swell in acute liver failure.",
+          ar: "مستوى وعي بينزل، أو نوبة، أو حدقة بتتغير، محتاج فريق الطوارئ فورًا، لأن المخ ممكن يتورم في الفشل الكبدي الحاد."
+        },
+        {
+          en: "A rising INR, a falling glucose or a rising ammonia needs urgent review, because they show the liver is losing more function.",
+          ar: "سيولة بتطول، أو سكر بينزل، أو أمونيا بتزيد، محتاج مراجعة عاجلة، لأنهم بيبينوا الكبد بتفقد وظايف أكتر."
+        },
+        {
+          en: "Bleeding from any site, or a falling blood pressure, needs urgent assessment and the blood products the protocol names.",
+          ar: "نزيف من أي مكان، أو ضغط بينزل، محتاج تقييم عاجل ومشتقات الدم اللي البروتوكول بيسميها."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why treat before the level comes back?",
+          qAr: "ليه نعالج قبل ما النتيجة تيجي؟",
+          a: "Because the antidote works by how long since the overdose, not by how the patient looks, and waiting for a level loses the hours when it works best. The protocol's timing exists because the damage continues while the tests are running.",
+          aAr: "لأن الترياق بيشتغل حسب الوقت اللي عدى من الجرعة، مش حسب شكل المريضة، والانتظار بيضيع الساعات اللي بيشتغل فيها أحسن. توقيت البروتوكول موجود لأن الضرر بيكمل والتحاليل بتتعمل."
+        },
+        {
+          q: "Why is the low glucose an emergency here?",
+          qAr: "ليه السكر الواطي طوارئ هنا؟",
+          a: "Because the liver stores and releases glucose, and a failing liver cannot, so the sugar drops and the brain is the first thing to suffer. It is corrected immediately and rechecked, because it will drop again.",
+          aAr: "لأن الكبد بتخزن وتطلق السكر، والفاشلة مش بتقدر، فالسكر بينزل والمخ أول اللي بيتأذي. بيتصلح فورًا ويتحلل تاني، لأنه هينزل تاني."
+        },
+        {
+          q: "Why does how she is spoken to matter for the treatment?",
+          qAr: "ليه طريقة الكلام معاها مهمة للعلاج؟",
+          a: "Because the dose and the timing decide the treatment, and a person who feels judged gives a smaller number or says nothing about the other tablets. Being direct and non-judgemental is how the history becomes accurate.",
+          aAr: "لأن الجرعة والتوقيت بيقرروا العلاج، والشخص اللي حاسس إنه محكوم عليه بيقول رقم أصغر أو ما يقولش عن الأقراص التانية. الكلام المباشر بدون إدانة هو اللي بيخلي التاريخ دقيق."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-019",
@@ -4181,7 +4467,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "أبلغ عن الحمى والألم واليرقان والبول الداكن"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 45-year-old woman comes in with severe pain in the right upper abdomen that started after a fatty meal and goes through to her right shoulder. She has vomited twice and feels hot. She has had two shorter attacks like this in the last six months that settled on their own.",
+      patientAr: "ست 45 سنة جاية بوجع شديد في أعلى يمين بطنها بدأ بعد أكل دسم وبيوصل لكتفها اليمين. رجّعت مرتين وحاسة بسخونية. عندها نوبتين أقصر زي دي في الست شهور اللي فاتوا وهدوا لوحدهم.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.2 C"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "102/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "128/78 mmHg"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "White cell count",
+          labelAr: "كرات الدم البيضاء",
+          value: "14.6 x10^9/L"
+        },
+        {
+          label: "CRP",
+          labelAr: "بروتين سي التفاعلي",
+          value: "48 mg/L"
+        },
+        {
+          label: "Bilirubin",
+          labelAr: "البيليروبين",
+          value: "18 umol/L"
+        },
+        {
+          label: "Abdomen",
+          labelAr: "البطن",
+          value: "positive Murphy sign, right upper tenderness"
+        },
+        {
+          label: "ALT",
+          labelAr: "إنزيم الكبد",
+          value: "normal"
+        }
+      ],
+      reasoningEn: "Pain in the right upper abdomen after a fatty meal, going through to the shoulder, with a fever and a positive Murphy sign is inflammation of the gallbladder, and the two shorter attacks before this one were the warning. The treatment is pain relief, fluids and the antibiotics the protocol names, with the gallbladder removed during this admission or shortly after, because leaving it in place means another attack. The numbers that change the plan are the bilirubin and the liver enzymes: a rising bilirubin with a fever and pain means a stone is blocking the duct and that needs a different procedure and a faster timeline. She is not to be fed heavily while she is inflamed, and the food conversation after recovery is about fat, weight and speed of eating.",
+      reasoningAr: "وجع في أعلى يمين البطن بعد أكل دسم وبيوصل للكتف، مع حرارة وعلامة مورفي موجبة = التهاب مرارة، والنوبتين الأقصر قبلها كانوا الإنذار. العلاج تسكين وسوائل والمضاد الحيوي اللي البروتوكول بيسميه، مع استئصال المرارة في نفس الدخول أو بعده قريب، لأن سيبها معناه نوبة تانية. الأرقام اللي بتغير الخطة البيليروبين وإنزيمات الكبد: بيليروبين بيزيد مع حرارة ووجع معناه حصوة بتسد القناة وده محتاج إجراء مختلف وجدول أسرع. ممنوع تاكل دسم وهي ملتهبة، والكلام عن الأكل بعد التحسن عن الدهون والوزن وسرعة الأكل.",
+      steps: [
+        {
+          en: "Record the observations, the pain score and the abdominal examination, including the Murphy sign, and report a rigid abdomen or spreading tenderness at once.",
+          ar: "سجّل العلامات ودرجة الألم وفحص البطن، بما فيه علامة مورفي، وبلّغ عن بطن متصلب أو ألم بينتشر فورًا."
+        },
+        {
+          en: "Report the fever, the white count, the bilirubin and the liver enzymes together, because that set is what separates a simple inflammation from a blocked duct.",
+          ar: "بلّغ بالحرارة وكرات الدم والبيليروبين وإنزيمات الكبد مع بعض، لأن المجموعة دي هي اللي بتفرق بين التهاب بسيط وقناة مسدودة."
+        },
+        {
+          en: "Give the analgesia as prescribed and reassess, because the pain is severe and untreated pain stops her moving and breathing.",
+          ar: "ادي المسكن زي ما هو مكتوب وأعد التقييم، لأن الوجع شديد والألم غير المعالج بيمنعها تتحرك وتتنفس."
+        },
+        {
+          en: "Give the fluids and the antibiotics the protocol orders and record the times, and keep her on the diet the protocol sets rather than a heavy meal.",
+          ar: "ادي السوائل والمضاد الحيوي اللي البروتوكول بيطلبهم وسجّل المواعيد، وخليها على الأكل اللي البروتوكول بيحدده مش وجبة دسمة."
+        },
+        {
+          en: "Monitor for the signs that mean the duct is blocked or the gallbladder is perforated: a rising fever, jaundice, a falling blood pressure, a rigid abdomen or confusion.",
+          ar: "راقب العلامات اللي معناها القناة مسدودة أو المرارة اتثقبت: حرارة بتزيد، أو اصفرار، أو ضغط بينزل، أو بطن متصلب، أو تشوش."
+        },
+        {
+          en: "Prepare her for the imaging and for the operation the protocol names, and record the consent and the fasting status before theatre.",
+          ar: "حضّرها للتصوير وللعملية اللي البروتوكول بيسميهم، وسجّل الموافقة وحالة الصيام قبل العمليات."
+        },
+        {
+          en: "After the operation, cover the wound, the pain, the early movement, the return of bowel function and the signs of infection, and answer her question about food with the real plan.",
+          ar: "بعد العملية، غطِّ الجرح والوجع والحركة المبكرة ورجوع حركة الأمعاء وعلامات العدوى، وجاوب سؤالها عن الأكل بالخطة الحقيقية."
+        },
+        {
+          en: "Teach her the warning signs for the future: fever with jaundice, severe pain, or vomiting that will not stop means come back and not wait.",
+          ar: "علّمها علامات الخطر للمستقبل: حرارة مع اصفرار، أو وجع شديد، أو ترجيع مش بيقف معناها ترجع مش تستنى."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving her a fatty meal because she is hungry after fasting.",
+          ar: "تديها وجبة دسمة لأنها جعانة بعد الصيام."
+        },
+        {
+          en: "Dismissing the fever as unrelated to the abdominal pain.",
+          ar: "تطنش الحرارة كأنها مش مرتبطة بوجع البطن."
+        },
+        {
+          en: "Not checking the bilirubin and the liver enzymes.",
+          ar: "ما تفحصش البيليروبين وإنزيمات الكبد."
+        },
+        {
+          en: "Withholding analgesia until the surgeon reviews.",
+          ar: "تأجل المسكن لحد ما الجراح يراجع."
+        },
+        {
+          en: "Telling her the operation can wait until she has time.",
+          ar: "تقولها العملية تستنى لحد ما يبقى عندها وقت."
+        }
+      ],
+      escalate: [
+        {
+          en: "A fever with jaundice and right upper abdominal pain needs urgent review for a blocked and infected duct, which needs a procedure quickly.",
+          ar: "حرارة مع اصفرار ووجع في أعلى يمين البطن محتاج مراجعة عاجلة لقناة مسدودة وملتهبة، ومحتاجة إجراء بسرعة."
+        },
+        {
+          en: "A rigid abdomen, spreading tenderness or a falling blood pressure means the gallbladder may have perforated and needs the surgical team immediately.",
+          ar: "بطن متصلب، أو ألم بينتشر، أو ضغط بينزل، معناها المرارة ممكن تكون اتثقبت ومحتاجة الفريق الجراحي فورًا."
+        },
+        {
+          en: "Confusion or a rising pulse with a falling urine output in a jaundiced patient needs the sepsis pathway.",
+          ar: "تشوش أو نبض بيزيد مع بول بينزل في مريضة مصفرة محتاج مسار الإنتان."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does the operation not wait?",
+          qAr: "ليه العملية ما تستناش؟",
+          a: "Because the stones are still there and the gallbladder is still inflamed, so another attack is likely and it can come with a complication next time. Removing it during this admission is safer than waiting for the emergency.",
+          aAr: "لأن الحصوات لسه موجودة والمرارة لسه ملتهبة، فنوبة تانية أرجح وممكن تيجي بمضاعفة المرة الجاية. استئصالها في نفس الدخول أأمن من استنى الطوارئ."
+        },
+        {
+          q: "Why does the bilirubin change the plan?",
+          qAr: "ليه البيليروبين بيغير الخطة؟",
+          a: "Because a rising bilirubin with a fever means a stone has moved into the duct and blocked it, which is a different problem from an inflamed gallbladder. That needs the duct cleared, usually by an endoscopic procedure, and it is more urgent.",
+          aAr: "لأن بيليروبين بيزيد مع حرارة معناه حصوة دخلت القناة وسدتها، ودي مشكلة مختلفة عن التهاب المرارة. دي محتاجة تنضيف القناة، عادة بمنظار، وهي أكتر استعجالًا."
+        },
+        {
+          q: "What does she need to know about food afterwards?",
+          qAr: "محتاجة تعرف ايه عن الأكل بعد كده؟",
+          a: "That fatty meals and eating fast are what set off the attacks, and after the gallbladder is removed the fat is handled differently for a while, so smaller meals and less fat are easier at first. The advice is about her own meals, not a list of forbidden foods.",
+          aAr: "إن الوجبات الدسمة والأكل بسرعة هما اللي بيشعلوا النوبات، وبعد استئصال المرارة الدهون بتتعامل بشكل مختلف لفترة، فوجبات أصغر ودهون أقل أسهل في الأول. النصيحة عن أكلها هي مش لستة أكل ممنوع."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-020",
@@ -4281,7 +4710,150 @@ export const LEVEL_09_CONTENT: Lesson[] = [
           "أرشد عن الكحول والشحوم والحصى"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 52-year-old man comes in with severe pain in the upper abdomen that goes through to his back, and vomiting that will not stop. It started after a heavy drinking session two days ago. He is lying still because moving hurts, and he is breathing quickly.",
+      patientAr: "راجل 52 سنة جاي بوجع شديد في أعلى بطنه بيوصل لضهره، وترجيع مش بيقف. بدأ بعد جلسة شرب تقيلة من يومين. نايم مابيتحركش لأن الحركة بتوجعه، وبيتنفس بسرعة.",
+      vitals: [
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "102/60 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "118/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "28/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "92% on air"
+        },
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "38.0 C"
+        },
+        {
+          label: "Lipase",
+          labelAr: "الليباز",
+          value: "more than 3 times normal"
+        },
+        {
+          label: "Calcium",
+          labelAr: "الكالسيوم",
+          value: "1.94 mmol/L"
+        },
+        {
+          label: "Urine output",
+          labelAr: "كمية البول",
+          value: "15 mL/hour"
+        },
+        {
+          label: "Glucose",
+          labelAr: "السكر",
+          value: "12.4 mmol/L"
+        }
+      ],
+      reasoningEn: "Severe upper abdominal pain going through to the back, with vomiting, a lipase more than three times normal and a heavy drinking session behind it, is acute pancreatitis. The danger is not the pain, it is what happens over the next two days: the fluid that leaks into the abdomen leaves the circulation short, so the blood pressure falls and the kidney suffers, and the lungs and the calcium can follow. That is why the fluid replacement is the main treatment and why the urine output, the respiratory rate and the calcium are watched. He needs pain relief, fluids at the rate the protocol sets, and early feeding when he tolerates it rather than a long fast, and he needs the alcohol conversation once he is out of danger.",
+      reasoningAr: "وجع شديد في أعلى البطن بيوصل للضهر مع ترجيع وليباز أكتر من تلات أضعاف الطبيعي وجلسة شرب تقيلة وراه = التهاب بنكرياس حاد. الخطر مش الوجع، الخطر هو اللي بيحصل في اليومين الجايين: السوائل اللي بتتسرب في البطن بتسيب الدورة ناقصة، فالضغط بينزل والكلية بتتأذي، والرئة والكالسيوم ممكن يلحقوهم. عشان كده تعويض السوائل هو العلاج الأساسي وعشان كده البول ومعدل التنفس والكالسيوم بيتراقبوا. محتاج مسكن، وسوائل بالمعدل اللي البروتوكول بيحدده، وأكل بدري لما يتحمل بدل صيام طويل، ومحتاج كلام الكحول بعد ما يخرج من الخطر.",
+      steps: [
+        {
+          en: "Report the pain, the lipase, the calcium, the urine output and the pulse to the doctor as acute pancreatitis, and say the numbers out loud.",
+          ar: "بلّغ الطبيب بالوجع والليباز والكالسيوم والبول والنبض كالتهاب بنكرياس حاد، وقول الأرقام بصوت عالي."
+        },
+        {
+          en: "Start the fluids the protocol orders at the rate it sets, and record the blood pressure, the pulse and the urine output after each volume, because the fluid is the treatment.",
+          ar: "ابدأ السوائل اللي البروتوكول بيطلبها بالمعدل اللي بيحدده، وسجّل الضغط والنبض والبول بعد كل حجم، لأن السائل هو العلاج."
+        },
+        {
+          en: "Give the analgesia prescribed and reassess the pain, because severe pain stops him breathing deeply and that is how a chest infection starts.",
+          ar: "ادي المسكن المكتوب وأعد تقييم الألم، لأن الوجع الشديد بيمنعه يتنفس بعمق وكده بيبدأ التهاب الصدر."
+        },
+        {
+          en: "Measure the urine output hourly and report less than the volume the protocol sets, because the kidney is the first organ to show he is short of fluid.",
+          ar: "قيس البول كل ساعة وبلّغ عن أقل من الحجم اللي البروتوكول بيحدده، لأن الكلية أول عضو بيبان إنه ناقص سوائل."
+        },
+        {
+          en: "Monitor the oxygen and the respiratory rate at the interval the protocol sets, and report a falling saturation or a rising rate, because the lungs are the next organ affected.",
+          ar: "راقب الأكسجين ومعدل التنفس في الفاصل اللي البروتوكول بيحدده، وبلّغ عن تشبع بينزل أو معدل بيزيد، لأن الرئة هي العضو اللي بعده."
+        },
+        {
+          en: "Check the calcium, the glucose and the magnesium as the protocol asks and report a low calcium with any tingling, cramp or twitching.",
+          ar: "حلّل الكالسيوم والسكر والماغنيسيوم زي ما البروتوكول بيطلب وبلّغ عن كالسيوم واطي مع أي تنميل أو كرب أو رجفة."
+        },
+        {
+          en: "Follow the feeding plan the protocol sets, moving to food as he tolerates it rather than keeping him fasting for days, and record what he takes.",
+          ar: "اتبع خطة الأكل اللي البروتوكول بيحددها، من السوائل للأكل بقدر تحمله مش صيام لأيام، وسجّل اللي بياخده."
+        },
+        {
+          en: "Once he is stable, raise alcohol plainly and without blame, record what he says, and connect him to the support the service has, because a second attack is often worse.",
+          ar: "لما يستقر، افتح موضوع الكحول بصراحة وبدون لوم، وسجّل اللي بيقوله، ووصّله للدعم اللي الخدمة بتوفره، لأن النوبة التانية غالبًا أوحش."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Keeping him strictly fasting for a week because of the pancreas.",
+          ar: "تصوّمه صيام صارم لأسبوع بسبب البنكرياس."
+        },
+        {
+          en: "Giving fluid slowly to be safe with his heart, while his urine output falls.",
+          ar: "تدي السوائل ببطء للحفاظ على قلبه، وبوله بينزل."
+        },
+        {
+          en: "Not measuring the urine output hourly.",
+          ar: "ما تقيسش البول كل ساعة."
+        },
+        {
+          en: "Ignoring the low calcium because the pain is the main problem.",
+          ar: "تتجاهل الكالسيوم الواطي لأن الوجع هو المشكلة الأساسية."
+        },
+        {
+          en: "Giving morphine in a dose that leaves him too sedated to breathe deeply.",
+          ar: "تدي مورفين بجرعة تخليه منيم أكتر من اللازم فمش بيتنفس بعمق."
+        }
+      ],
+      escalate: [
+        {
+          en: "A falling blood pressure, a rising pulse with a falling urine output, or a rising lactate means severe pancreatitis with shock and needs the critical care team.",
+          ar: "ضغط بينزل، أو نبض بيزيد مع بول بينزل، أو لاكتات بتزيد، معناها التهاب بنكرياس شديد مع صدمة ومحتاج فريق الرعاية الحرجة."
+        },
+        {
+          en: "A falling saturation, a rising respiratory rate or breathlessness means the lungs are affected and needs urgent review.",
+          ar: "تشبع بينزل، أو معدل تنفس بيزيد، أو نهجان، معناها الرئة اتأثرت ومحتاج مراجعة عاجلة."
+        },
+        {
+          en: "Tingling, cramping or twitching with a low calcium needs immediate review and replacement.",
+          ar: "تنميل، أو كرب، أو رجفة مع كالسيوم واطي محتاج مراجعة فورية وتعويض."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is fluid the main treatment?",
+          qAr: "ليه السوائل هي العلاج الأساسي؟",
+          a: "Because the inflamed pancreas leaks fluid into the abdomen and the circulation runs short, which drops the blood pressure and starves the kidney. Replacing it at the protocol's rate is what keeps the organs perfused, and the urine output is how you see it working.",
+          aAr: "لأن البنكرياس الملتهب بيسرّب سوائل في البطن والدورة بتبقى ناقصة، فالضغط بينزل والكلية بتتعطش. تعويضها بالمعدل اللي البروتوكول بيحدده هو اللي بيخلي الأعضاء مرتوية، والبول هو اللي بيوريك إنها بتشتغل."
+        },
+        {
+          q: "Why feed him early instead of resting the pancreas?",
+          qAr: "ليه نأكله بدري بدل ما نريح البنكرياس؟",
+          a: "Because the old idea of a long fast does not help and leaves him weak and more prone to infection, while feeding as soon as he tolerates it shortens the stay and the complications. The pancreas does not need to be starved to rest.",
+          aAr: "لأن فكرة الصيام الطويل القديمة مش بتساعد وبتسيبه ضعيف وأكتر عرضة للعدوى، والأكل أول ما يتحمل بيقصّر الإقامة والمضاعفات. البنكرياس مش محتاج يتصوّم عشان يرتاح."
+        },
+        {
+          q: "Why check the calcium in pancreatitis?",
+          qAr: "ليه نفحص الكالسيوم في التهاب البنكرياس؟",
+          a: "Because the inflamed pancreas binds calcium and the level falls, and a low calcium causes tingling, cramps, twitching and, in the worst case, rhythm problems. It is one of the markers of how severe the attack is.",
+          aAr: "لأن البنكرياس الملتهب بيربط الكالسيوم والمستوى بينزل، والكالسيوم الواطي بيعمل تنميل وكرب ورجفة وفي أسوأ الحالات مشاكل نظم. وهو واحد من علامات شدة النوبة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L09-021",
