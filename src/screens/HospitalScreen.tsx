@@ -92,6 +92,14 @@ export default function HospitalScreen({ navigation }: Props) {
           {report ? <CTA label="Run the shift again" icon="refresh" ghost onPress={start} /> : null}
         </Glass>
 
+        <Glass style={styles.card}>
+          <Text style={styles.cardTitle}>{'Ward shift V2'}</Text>
+          <Text style={styles.cardSub}>
+            {'Five beds, 120 minutes, and an event queue that does not wait: admissions, medication rounds, a colleague asking for help, an emergency bell. Miss a window and the consequence lands on the patient.'}
+          </Text>
+          <CTA label="Open the V2 ward" icon="git-branch" ghost onPress={() => navigation?.navigate('WardV2')} />
+        </Glass>
+
         {report ? (
           <>
             <Glass glow style={styles.card}>
