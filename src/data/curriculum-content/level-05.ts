@@ -6440,7 +6440,123 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "لا تغير معدلاً موصوفاً بنفسك"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 70-year-old woman came in with two days of vomiting and diarrhoea and was started on 0.9 percent sodium chloride at 500 ml an hour through a pump. Four hours later she is breathless sitting up, with fine crackles at both lung bases, a respiratory rate of 24 and saturation of 92 percent on air. Blood pressure 158/90, pulse 96. She has gained two kilograms since admission and the notes say she has passed only 60 ml of urine in the last four hours.",
+      patientAr: "سيدة 70 سنة جت بعد يومين ترجيع وإسهال وبدأ لها محلول ملح 0.9% بمعدل 500 مللي في الساعة بجهاز. بعد أربع ساعات بقت بتنهج وهي قاعدة، وفيه خراخر ناعمة في قواعد الرئتين الاتنين، التنفس 24، والتشبع 92% على الهوا. الضغط 158/90، النبض 96. وزنها زاد كيلوين من وقت الدخول، والملف بيقول بالت 60 مللي بس في آخر أربع ساعات.",
+      vitals: [
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "التشبع بالأكسجين",
+          value: "92% on air"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "158/90 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "Weight gain",
+          labelAr: "زيادة الوزن",
+          value: "+2 kg since admission"
+        },
+        {
+          label: "Urine last 4 h",
+          labelAr: "البول آخر 4 ساعات",
+          value: "60 ml"
+        }
+      ],
+      reasoningEn: "Fluids are a drug with a dose and a rate. She needed volume four hours ago; now the same infusion is putting fluid into lungs that cannot clear it, and the signs are all there together: breathlessness, basal crackles, a saturation of 92, a raised pressure and two kilograms of weight in a day. Meanwhile 60 ml of urine in four hours says the kidneys are not answering, which is the other half of the picture.",
+      reasoningAr: "المحاليل دواء ليها جرعة وسرعة. كانت محتاجة حجم من أربع ساعات؛ دلوقتي نفس المحلول بيحط سوائل في رئة مش قادرة تتخلص منها، والعلامات كلها مع بعض: نهجان، خراخر في القواعد، تشبع 92، ضغط عالي، وكيلوين زيادة في يوم. وفي نفس الوقت 60 مللي بول في أربع ساعات بيقول الكلى مش بترد، ودي النص التاني من الصورة.",
+      steps: [
+        {
+          en: "Stop and check the prescription against the pump: the rate, the volume and the total in 24 hours. If the pump is running faster than written, correct it to the prescribed rate and record that you did.",
+          ar: "وقّف وراجع الأمر مع الجهاز: السرعة والكمية والإجمالي في 24 ساعة. لو الجهاز ماشي أسرع من المكتوب، ظبّطه على السرعة المكتوبة وسجّل إنك عملت كده."
+        },
+        {
+          en: "Sit her upright, take the oxygen saturation and respiratory rate again, and listen to both lung bases. This is the reassessment that decides everything after it.",
+          ar: "قعّدها، قيس التشبع ومعدل التنفس تاني، واسمع قواعد الرئتين الاتنين. ده التقييم اللي بيحدد كل حاجة بعده."
+        },
+        {
+          en: "Tell the doctor now: the breathlessness, the crackles, the saturation, the weight gain and the low urine output. Ask whether the rate should be reduced or stopped.",
+          ar: "بلّغ الدكتور حالًا: النهجان، الخراخر، التشبع، زيادة الوزن، وقلة البول. اسأل اذا لازم السرعة تقل أو المحلول يتوقف."
+        },
+        {
+          en: "Give oxygen only as prescribed to her target range, and recheck the saturation after a few minutes rather than leaving it unmeasured.",
+          ar: "ادي أكسجين حسب الأمر لمستوى التشبع المستهدف، وأعد قياس التشبع بعد كام دقيقة بدل ما تسيبه من غير قياس."
+        },
+        {
+          en: "Measure and record the fluid balance hourly: what is going in, what is coming out, and the urine volume each hour. A urine output under 0.5 ml per kilogram per hour for six hours is oliguria and belongs in the doctor's hands.",
+          ar: "قيس وسجّل ميزان السوائل كل ساعة: الداخل والخارج وكمية البول في كل ساعة. بول أقل من 0.5 مللي لكل كيلو في الساعة لمدة ست ساعات اسمه قلة بول ولازم يروح للدكتور."
+        },
+        {
+          en: "Weigh her at the same time each day on the same scale, and write the number in the notes, because weight is the clearest measure of fluid she is holding.",
+          ar: "وزّنها في نفس الوقت كل يوم على نفس الميزان، واكتب الرقم في الملف، لأن الوزن أوضح مقياس للسوائل المحتبسة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Turning the rate up because the bag is behind schedule, which is how a dehydrated patient becomes a breathless one.",
+          ar: "تزوّد السرعة لأن الكيس متأخر عن الجدول، وده اللي بيخلي مريضة ناقصة سوائل تبقى مريضة بنهجان."
+        },
+        {
+          en: "Charting the infusion without ever listening to the lungs or looking at the urine output.",
+          ar: "تسجّل المحلول من غير ما تسمع الرئتين ولا تبص على البول."
+        },
+        {
+          en: "Calling the saturation of 92 normal for her age and moving on, when it is new and it came with crackles and weight gain.",
+          ar: "تعتبر تشبع 92 طبيعي لسنها وتكمل، وهو جديد وجاي مع خراخر وزيادة وزن."
+        },
+        {
+          en: "Giving a diuretic without an order because she looks overloaded.",
+          ar: "تدي مدر بول من غير أمر لأنها باينة محتبسة."
+        }
+      ],
+      escalate: [
+        {
+          en: "Saturation falling below 92 percent, a respiratory rate above 24, or pink frothy sputum means pulmonary oedema and needs the doctor and senior help immediately.",
+          ar: "التشبع بينزل تحت 92، أو التنفس فوق 24، أو بلغم رغوي وردي، معناه وذمة رئة ومحتاج الدكتور ومساعدة أكبر فورًا."
+        },
+        {
+          en: "A urine output below 0.5 ml per kilogram per hour for six hours, or a rising creatinine, is kidney injury and changes the fluid plan.",
+          ar: "بول أقل من 0.5 مللي/كيلو/ساعة لمدة ست ساعات، أو كرياتينين بيزيد، ده إصابة كلى وبيغيّر خطة السوائل."
+        },
+        {
+          en: "A falling blood pressure with a rising pulse in this patient is not overload but a different emergency, and it needs the same call made now.",
+          ar: "ضغط بينزل مع نبض بيزيد في المريضة دي مش احتباس لكن طارئ مختلف، ومحتاج نفس النداء دلوقتي."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is weight a better measure of fluid than how puffy she looks?",
+          qAr: "ليه الوزن مقياس أحسن للسوائل من إنها باينة منتفخة؟",
+          a: "Weight change reflects the whole body's fluid over a day, while oedema appears only after litres have accumulated. A two-kilogram gain in a day is fluid until proven otherwise.",
+          aAr: "تغيّر الوزن بيعكس سوائل الجسم كلها خلال يوم، أما الورم فيظهر بعد لترات متجمعة. كيلوين زيادة في يوم سوائل لحد ما يثبت العكس."
+        },
+        {
+          q: "What is the hourly urine volume that should worry you?",
+          qAr: "كمية البول في الساعة اللي لازم تقلقك قد ايه؟",
+          a: "Under 0.5 ml per kilogram per hour for six hours. For a 70 kg woman that is under 35 ml an hour.",
+          aAr: "أقل من 0.5 مللي لكل كيلو في الساعة لمدة ست ساعات. لسيدة 70 كيلو ده أقل من 35 مللي في الساعة."
+        },
+        {
+          q: "What do you check before you touch the pump rate?",
+          qAr: "بتشوف ايه قبل ما تلمس سرعة الجهاز؟",
+          a: "The written prescription and the total planned volume for 24 hours. The rate you set has to match what was ordered, not what catches up the bag.",
+          aAr: "الأمر المكتوب وإجمالي الكمية المخططة في 24 ساعة. السرعة اللي تظبطها لازم تطابق المكتوب، مش تلحق الكيس."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-032",
@@ -6540,7 +6656,123 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "جفاف الأنف وألم الأذن لهما حلول"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 68-year-old man with COPD arrives breathless at 26 breaths a minute, using his neck muscles to breathe, saturation 84 percent on air, pulse 104, blood pressure 138/80, temperature 37.4. He is drowsy but rousable and answers slowly. The prescription says oxygen to a target saturation of 88 to 92 percent.",
+      patientAr: "راجل 68 سنة عنده سدة رئوية مزمنة، واصل بنهجان 26 نفس في الدقيقة، بيستخدم عضلات رقبته في التنفس، التشبع 84% على الهوا، النبض 104، الضغط 138/80، الحرارة 37.4. نعسان لكن بيصحى وبيرد ببطء. الأمر بيقول أكسجين لمستوى تشبع مستهدف 88 لـ 92%.",
+      vitals: [
+        {
+          label: "SpO2 on air",
+          labelAr: "التشبع على الهوا",
+          value: "84%"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "26/min"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "104/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "138/80 mmHg"
+        },
+        {
+          label: "Target range",
+          labelAr: "المستوى المستهدف",
+          value: "88-92%"
+        },
+        {
+          label: "Conscious level",
+          labelAr: "مستوى الوعي",
+          value: "drowsy, rousable"
+        }
+      ],
+      reasoningEn: "He is hypoxic and needs oxygen now, but he is also the patient in whom too much oxygen can slow breathing further and push carbon dioxide up. The prescription names a target of 88 to 92 percent for that reason, so the job is to reach the target and stop there, then watch him rather than turning the flow up until the number looks comfortable.",
+      reasoningAr: "هو ناقص أكسجين ومحتاج أكسجين دلوقتي، لكنه كمان المريض اللي الأكسجين الزيادة عنده ممكن تبطّئ التنفس أكتر وترفع ثاني أكسيد الكربون. الأمر حدد هدف 88 لـ 92% عشان كده، فالشغل إنك توصل للهدف وتقف، وبعدها تراقبه بدل ما تزوّد التدفق لحد ما الرقم يبان مريح.",
+      steps: [
+        {
+          en: "Sit him upright, check the prescription and the target range, and start oxygen at a controlled percentage: a 28 percent Venturi mask at 4 litres a minute is the usual first step for a target of 88 to 92.",
+          ar: "قعّده، راجع الأمر والمستوى المستهدف، وابدأ أكسجين بنسبة متحكم فيها: ماسك فينتوري 28% على 4 لتر في الدقيقة هو أول خطوة معتادة لهدف 88 لـ 92."
+        },
+        {
+          en: "Recheck the saturation after about five minutes and adjust in small steps, changing the Venturi percentage rather than guessing at the flow.",
+          ar: "أعد قياس التشبع بعد حوالي خمس دقايق وظبّط بخطوات صغيرة، بتغيير نسبة الفينتوري مش بالتخمين في التدفق."
+        },
+        {
+          en: "Stop titrating when he is inside the target range. A saturation of 94 or more in this patient is above target and a reason to reduce, not to feel reassured.",
+          ar: "وقّف التظبيط لما يدخل في المستوى المستهدف. تشبع 94 أو أكتر في المريض ده أعلى من الهدف وسبب للتقليل، مش للاطمئنان."
+        },
+        {
+          en: "Ask for a blood gas within 30 to 60 minutes of starting oxygen, because in a patient at risk of retaining carbon dioxide the gas, not the saturation, tells you what is happening.",
+          ar: "اطلب غازات دم خلال 30 لـ 60 دقيقة من بدء الأكسجين، لأن في مريض معرّض لاحتباس ثاني أكسيد الكربون الغازات مش التشبع هي اللي بتقول اللي بيحصل."
+        },
+        {
+          en: "Watch his breathing and his level of consciousness as closely as the number: a falling respiratory rate or increasing drowsiness on oxygen is the warning, not the improvement.",
+          ar: "راقب تنفسه ومستوى وعيه زي الرقم بالظبط: تنفس بيقل أو نعاس بيزيد على الأكسجين ده إنذار، مش تحسّن."
+        },
+        {
+          en: "Document the device, the percentage or flow, the target range and the saturation before and after, and make sure the oxygen is prescribed and reviewed rather than left running indefinitely.",
+          ar: "سجّل نوع الماسك والنسبة أو التدفق والمستوى المستهدف والتشبع قبل وبعد، واتأكد إن الأكسجين مكتوب في الأمر وبيتراجع مش سايب شغال من غير مراجعة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Turning the oxygen up until the saturation reads 98, which in a COPD patient at risk of carbon dioxide retention can slow his breathing and make him drowsy.",
+          ar: "تزوّد الأكسجين لحد ما التشبع يقرأ 98، وده في مريض سدة معرّض لاحتباس ثاني أكسيد الكربون ممكن يبطّئ تنفسه وينعّسه."
+        },
+        {
+          en: "Judging by how he looks rather than by the meter, or leaving a nasal cannula at a fixed flow without rechecking.",
+          ar: "تحكم من شكله مش من الجهاز، أو تسيب كانيولا أنفية بتدفق ثابت من غير إعادة قياس."
+        },
+        {
+          en: "Treating drowsiness after oxygen as a sign he is settling, when it may be the carbon dioxide rising.",
+          ar: "تعتبر النعاس بعد الأكسجين علامة إنه ارتاح، وهو ممكن يكون ثاني أكسيد الكربون بيزيد."
+        },
+        {
+          en: "Running oxygen with no prescription and no target range written anywhere, so nobody knows what to aim for.",
+          ar: "تشغّل أكسجين بدون أمر وبدون مستوى مستهدف مكتوب، فمحدش عارف يستهدف ايه."
+        }
+      ],
+      escalate: [
+        {
+          en: "Increasing drowsiness, a falling respiratory rate, a bounding pulse or a flushed face on oxygen means carbon dioxide is rising and needs the doctor and a blood gas now.",
+          ar: "نعاس بيزيد، أو تنفس بيقل، أو نبض قوي واسع، أو وش محمر على الأكسجين، معناه ثاني أكسيد الكربون بيزيد ومحتاج الدكتور وغازات دم حالًا."
+        },
+        {
+          en: "A saturation that will not reach the target range on a controlled mask, or a respiratory rate above 30, is a reason to call for senior help rather than to keep increasing the flow.",
+          ar: "تشبع مش بيوصل للمستهدف على ماسك متحكم فيه، أو تنفس فوق 30، سبب تطلب مساعدة أكبر بدل ما تفضل تزوّد التدفق."
+        },
+        {
+          en: "New confusion, exhaustion or silence in a breathless patient is a pre-arrest picture and overrides the titration routine.",
+          ar: "لخبطة جديدة، أو إنهاك، أو سكوت في مريض بنهجان، دي صورة قبل التوقف القلبي وبتسبق روتين التظبيط."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does this patient have a target of 88 to 92 percent instead of the usual range?",
+          qAr: "ليه المريض ده مستهدف 88 لـ 92% بدل المدى المعتاد؟",
+          a: "He has COPD and is at risk of retaining carbon dioxide, where high oxygen can slow breathing and raise carbon dioxide further. The lower target keeps him oxygenated without that risk.",
+          aAr: "عنده سدة رئوية ومعرّض لاحتباس ثاني أكسيد الكربون، والأكسجين العالي ممكن يبطّئ تنفسه ويرفع ثاني أكسيد الكربون أكتر. الهدف الأقل بيوصّل الأكسجين بدون الخطر ده."
+        },
+        {
+          q: "What do you do when the saturation comes back at 96 on the mask?",
+          qAr: "تعمل ايه لما التشبع يرجع 96 على الماسك؟",
+          a: "Reduce the percentage towards the target range. Above target in this patient is a risk, not a success.",
+          aAr: "قلّل النسبة ناحية المستهدف. أعلى من الهدف في المريض ده خطر مش نجاح."
+        },
+        {
+          q: "Why is a blood gas needed within the hour?",
+          qAr: "ليه محتاجين غازات دم خلال ساعة؟",
+          a: "Because the saturation cannot tell you whether carbon dioxide is rising. The gas does, and it changes the oxygen plan.",
+          aAr: "لأن التشبع مش بيقول اذا كان ثاني أكسيد الكربون بيزيد. الغازات بتقول، وهي اللي بتغيّر خطة الأكسجين."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-033",
@@ -6640,7 +6872,118 @@ export const LEVEL_05_CONTENT: Lesson[] = [
           "حماية للعين والوجه من الرشاش"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 55-year-old man has a tracheostomy after a prolonged stay in intensive care. He has coarse crackles that can be heard across the bay, visible secretions at the stoma, saturation 90 percent, respiratory rate 28 and pulse 112. He is awake and looks anxious. The notes say he was suctioned 40 minutes ago.",
+      patientAr: "راجل 55 سنة عنده فتحة رقبة (تراكيوستومي) بعد قعدة طويلة في العناية. عنده خراخر خشنة بتتسمع من آخر الأوضة، وإفرازات باينة عند الفتحة، التشبع 90%، التنفس 28، النبض 112. صاحي وباين قلقان. الملف بيقول اتشفط من 40 دقيقة.",
+      vitals: [
+        {
+          label: "SpO2",
+          labelAr: "التشبع",
+          value: "90%"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "28/min"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "112/min"
+        },
+        {
+          label: "Secretions",
+          labelAr: "الإفرازات",
+          value: "visible at stoma / باينة عند الفتحة"
+        },
+        {
+          label: "Last suction",
+          labelAr: "آخر شفط",
+          value: "40 min ago"
+        }
+      ],
+      reasoningEn: "Secretions he cannot clear are blocking the airway he breathes through, and the falling saturation with the rising respiratory rate is what that looks like from the outside. Suctioning clears it, but suction also removes oxygen and irritates the airway, so the technique is short, gentle, and only as often as he needs it - not on a schedule.",
+      reasoningAr: "الإفرازات اللي مش قادر يطلعها بتسد المجرى اللي بيتنفس منه، والتشبع اللي بينزل مع التنفس اللي بيزيد هو شكل ده من برة. الشفط بيشيلها، لكن الشفط كمان بيشيل أكسجين وبيضايق المجرى، فالتقنية قصيرة ولطيفة وبقدر الحاجة - مش بجدول.",
+      steps: [
+        {
+          en: "Assess whether he needs suctioning: visible or audible secretions, a saturation falling from his baseline, a rising respiratory rate, or distress. He does on all four.",
+          ar: "قيّم اذا كان محتاج شفط: إفرازات باينة أو مسموعة، تشبع نازل عن مستواه، تنفس بيزيد، أو ضيق. عنده الأربعة."
+        },
+        {
+          en: "Explain what you are about to do, sit him up, put on goggles, mask and gloves, and pre-oxygenate with 100 percent oxygen for 30 to 60 seconds if he is hypoxic or unstable.",
+          ar: "اشرحله اللي هتعمله، قعّده، إلبس نظارة وماسك وجوانتي، وادي أكسجين 100% لمدة 30 لـ 60 ثانية لو ناقص أكسجين أو حالته مش مستقرة."
+        },
+        {
+          en: "Use a catheter no wider than half the internal diameter of the tracheostomy tube, with suction pressure set between 80 and 120 mmHg for an adult, and check the pressure before you insert.",
+          ar: "استخدم قسطرة مش أوسع من نص القطر الداخلي لأنبوبة التراكيو، واضبط الشفط بين 80 و 120 مللي زئبق للبالغ، وتأكد من الضغط قبل الإدخال."
+        },
+        {
+          en: "Insert the catheter without suction, only as far as needed to reach the secretions, then apply suction while withdrawing, for no more than 10 to 15 seconds in one pass.",
+          ar: "دخّل القسطرة بدون شفط، بقدر ما توصل للإفرازات بس، وبعدين شفط وانت بتسحبها، لمدة ما تزيدش عن 10 لـ 15 ثانية في المرة."
+        },
+        {
+          en: "Give him oxygen and time to recover between passes, at least 30 seconds, and stop after two or three passes. If he is still full of secretions, that is a conversation with the doctor, not a fourth pass.",
+          ar: "اديه أكسجين ووقت يرتاح بين المرات، 30 ثانية على الأقل، ووقف بعد مرتين تلاتة. لو لسه مليان إفرازات، ده كلام مع الدكتور مش مرة رابعة."
+        },
+        {
+          en: "Recheck the saturation, the respiratory rate and the sound of his chest, then record the amount, colour and consistency of what came out and how he tolerated it.",
+          ar: "أعد قياس التشبع والتنفس وصوت صدره، وبعدين سجّل كمية ولون وقوام اللي خرج وكيف استحمل."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Applying suction while pushing the catheter in, which scrapes the airway and removes oxygen on the way down.",
+          ar: "تشغّل الشفط وانت بتدخل القسطرة، وده بيجرح المجرى وبيشيل أكسجين وانت نازل."
+        },
+        {
+          en: "Leaving suction on for 20 or 30 seconds because the secretions are thick, which drops the saturation and can slow the heart through vagal stimulation.",
+          ar: "تسيب الشفط 20 أو 30 ثانية لأن الإفرازات تخينة، وده بينزّل التشبع وممكن يبطّئ القلب بالتحفيز المبهمي."
+        },
+        {
+          en: "Instilling saline into the tube routinely to loosen secretions, which is not recommended and pushes bacteria down the airway.",
+          ar: "تحط محلول ملح في الأنبوبة كروتين عشان الإفرازات تبقى أسهل، وده مش موصى بيه وبيزق بكتيريا لجوه المجرى."
+        },
+        {
+          en: "Suctioning every hour by the clock, or not at all because it was done 40 minutes ago, instead of assessing whether he needs it.",
+          ar: "تشفط كل ساعة بالساعة، أو ما تشفطش خالص لأنه اتشفط من 40 دقيقة، بدل ما تقيّم اذا كان محتاج."
+        }
+      ],
+      escalate: [
+        {
+          en: "A saturation that stays below 90 percent after suctioning, or a respiratory rate that keeps climbing, means the airway is not clear or he is deteriorating; get help now.",
+          ar: "تشبع فاضل تحت 90% بعد الشفط، أو تنفس بيفضل يزيد، معناه المجرى مش مفتوح أو حالته بتسوء؛ اطلب مساعدة حالًا."
+        },
+        {
+          en: "A pulse that drops or an irregular rhythm during suctioning means stop at once, oxygenate and call, because vagal slowing can go on to a bradycardic arrest.",
+          ar: "نبض بينزل أو إيقاع غير منتظم أثناء الشفط معناه وقف فورًا وادي أكسجين ونده، لأن التبطيء المبهمي ممكن يوصل لتوقف بطيء."
+        },
+        {
+          en: "Fresh blood in the secretions, or a catheter that will not pass, is not something to try again harder; it needs the doctor and probably the airway team.",
+          ar: "دم جديد في الإفرازات، أو قسطرة مش بتعدي، مش حاجة تحاول فيها أقوى؛ محتاجة الدكتور وعلى الأغلب فريق المجرى الهوائي."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why insert without suction and apply it only on the way out?",
+          qAr: "ليه تدخل بدون شفط وتشغّله وانت طالع بس؟",
+          a: "Suction on the way in injures the airway lining and removes oxygen before you reach the secretions. On withdrawal it clears them with less damage and less time without oxygen.",
+          aAr: "الشفط وانت نازل بيجرح بطانة المجرى وبيشيل أكسجين قبل ما توصل للإفرازات. وانت طالع بيشيلها بأقل ضرر وأقل وقت بدون أكسجين."
+        },
+        {
+          q: "What limits how long one pass can last, and how many passes you make?",
+          qAr: "ايه اللي بيحدد طول المرة وعدد المرات؟",
+          a: "One pass is 10 to 15 seconds because suction removes oxygen and can slow the heart. Two or three passes with recovery time between them; more than that needs the doctor.",
+          aAr: "المرة 10 لـ 15 ثانية لأن الشفط بيشيل أكسجين وممكن يبطّئ القلب. مرتين تلاتة بوقت راحة بينهم؛ أكتر من كده محتاج الدكتور."
+        },
+        {
+          q: "Why is suctioning on a schedule wrong in both directions?",
+          qAr: "ليه الشفط بجدول غلط في الاتجاهين؟",
+          a: "Too often irritates and injures the airway and removes oxygen; too rarely leaves secretions blocking it. The decision comes from assessment: sounds, saturation, breathing effort and visible secretions.",
+          aAr: "كل شوية بيضايق ويجرح المجرى وبيشيل أكسجين؛ وقليل أوي بيسيب إفرازات سادة. القرار من التقييم: الأصوات والتشبع ومجهود التنفس والإفرازات الباينة."
+        }
+      ]
+    }
   },
   {
     id: "NV-L05-034",
