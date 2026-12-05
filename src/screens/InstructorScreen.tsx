@@ -16,7 +16,7 @@ import { Glass } from '../ui/kit2';
 import { COLORS, FONT_SIZE, RADIUS, SPACING } from '../theme';
 import { SCENARIOS } from '../data/scenarios';
 import { SKILLS } from '../data/skills';
-import { loadAllLevels } from '../content/levelContent';
+import { loadAllContent } from '../content/repository';
 import { allStates } from '../engine/evidence';
 import {
   addMemberByEmail,
@@ -74,10 +74,10 @@ export default function InstructorScreen({ navigation }: Props) {
   // curriculum is no longer part of the app bundle.
   useEffect(() => {
     let alive = true;
-    void loadAllLevels()
-      .then((levels) => {
+    void loadAllContent()
+      .then((bundle) => {
         if (!alive) return;
-        setQuizSets(levels.flatMap((level) => level.quizzes.map((set) => ({ id: set.id, title: set.title }))));
+        setQuizSets(bundle.quizzes.map((set) => ({ id: set.id, title: set.title })));
       })
       .catch(() => undefined);
     return () => {

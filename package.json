@@ -11,7 +11,7 @@
     "test": "jest",
     "typecheck": "tsc --noEmit",
     "export": "expo export --platform web",
-    "content": "tsx scripts/build-content-json.mjs",
+    "content": "NODE_OPTIONS=--experimental-vm-modules npx jest --testMatch \"**/scripts/*.gen.ts\" --silent",
     "build:web": "npm run content && expo export -p web --clear && node scripts/patch-web-html.mjs"
   },
   "dependencies": {

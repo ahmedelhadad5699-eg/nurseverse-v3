@@ -37,7 +37,7 @@ import { fetchMyRecords, pushAllCompetencies, resendConfirmation, saveStudentPro
 import type { StudentSession } from '../student/remote';
 import type { CompetencyRecord } from '../instructor/remote';
 import { coverage, lessonEvidence } from '../content/evidenceMeta';
-import { loadAllLevels } from '../content/levelContent';
+import { loadAllContent } from '../content/repository';
 import type { Lesson } from '../data/types';
 import { SCENARIOS } from '../data/scenarios';
 import { governanceBadge, pendingReview } from '../data/governance';
@@ -110,9 +110,9 @@ export default function AnalyticsScreen({ navigation }: Props) {
   // it when it opens, and the loader serves the cached copy after that.
   useEffect(() => {
     let alive = true;
-    void loadAllLevels()
-      .then((levels) => {
-        if (alive) setAllLessons(levels.flatMap((level) => level.lessons));
+    void loadAllContent()
+      .then((bundle) => {
+        if (alive) setAllLessons(bundle.lessons);
       })
       .catch(() => undefined);
     return () => {
