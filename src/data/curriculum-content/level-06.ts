@@ -735,7 +735,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "تحقق من مجموع الباراسيتامول اليومي"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 58-year-old man with alcohol-related cirrhosis is admitted with a chest infection. His albumin is 28 g/L, bilirubin 45 micromol/L and INR 1.6. He has been taking paracetamol 1 g four times a day for a sore throat and was given diazepam 10 mg at night for sleep. Twenty-four hours later he is difficult to rouse, his speech is slurred and his hands flap when his arms are held out.",
+      patientAr: "راجل 58 سنة عنده تليف كبدي بسبب الكحول، داخال بعدوى صدر. الألبومين 28، البيليروبين 45، والـ INR 1.6. كان بياخد باراسيتامول 1 جرام أربع مرات في اليوم لالتهاب زور، واتعطى ديازيبام 10 مللي بالليل عشان ينام. بعد 24 ساعة صعب تصحيته، كلامه متلخبط، وإيديه بتخبط لما تمدها.",
+      vitals: [
+        {
+          label: "Albumin",
+          labelAr: "الألبومين",
+          value: "28 g/L"
+        },
+        {
+          label: "Bilirubin",
+          labelAr: "البيليروبين",
+          value: "45 umol/L"
+        },
+        {
+          label: "INR",
+          labelAr: "زمن البروثرومبين",
+          value: "1.6"
+        },
+        {
+          label: "Level of consciousness",
+          labelAr: "مستوى الوعي",
+          value: "difficult to rouse"
+        },
+        {
+          label: "Hands",
+          labelAr: "الإيدين",
+          value: "flapping tremor / رجفة خافقة"
+        }
+      ],
+      reasoningEn: "The liver is the organ that breaks most drugs down, and in cirrhosis that work is slower, so a normal dose sits in the body for longer than it should. A single 10 mg dose of diazepam can keep an older, cirrhotic patient drowsy for days, and the flapping hands say this is not just sleepiness. The paracetamol question is separate: at 4 g a day in a damaged liver the safety margin is thinner, and many units cap it lower.",
+      reasoningAr: "الكبد هو العضو اللي بيكسر أغلب الأدوية، وفي التليف الشغل ده بيبقى أبطأ، فالجرعة العادية بتقعد في الجسم أطول من اللازم. جرعة واحدة 10 مللي ديازيبام ممكن تخلي مريض متليف كبير نعسان أيام، وخبط الإيدين بيقول ده مش نعاس وبس. وسؤال الباراسيتامول منفصل: على 4 جرام في اليوم في كبد متضرر الهامش أضيق، ووحدات كتير بتحط حد أقل.",
+      steps: [
+        {
+          en: "Assess him properly: level of consciousness, pupils, respiratory rate, blood pressure, and a blood glucose. Then describe what you see - drowsiness, slurred speech, flapping tremor - rather than writing 'confused'.",
+          ar: "قيّمه صح: مستوى الوعي، الحدقة، التنفس، الضغط، وسكر الدم. وبعدها اوصف اللي شايفه - نعاس، كلام متلخبط، رجفة خافقة - بدل ما تكتب \"مشوش\"."
+        },
+        {
+          en: "Hold the next sedative dose and tell the prescriber now, with the timing of the diazepam and the observations, because the cause is a drug the body cannot clear at the usual speed.",
+          ar: "وقّف جرعة المهدئ الجاية وبلّغ الطبيب حالًا، مع وقت الديازيبام والملاحظات، لأن السبب دواء الجسم مش قادر يتخلص منه بالسرعة المعتادة."
+        },
+        {
+          en: "Report the paracetamol total as a daily number and ask whether it should be reduced in his liver disease; many units cap at 2 to 3 g a day here, and the local protocol governs.",
+          ar: "بلّغ إجمالي الباراسيتامول كرقم يومي واسأل اذا لازم يقل في مرض الكبد؛ وحدات كتير بتحط حد 2 لـ 3 جرام في اليوم هنا، وسياسة الوحدة هي الحاكمة."
+        },
+        {
+          en: "Look for the other things that deepen this picture: constipation, dehydration, infection, a gastrointestinal bleed, or a new sedative from another team.",
+          ar: "دوّر على الحاجات التانية اللي بتعمّق الصورة: إمساك، جفاف، عدوى، نزيف معدي، أو مهدئ جديد من فريق تاني."
+        },
+        {
+          en: "Protect him while he is sedated: bed low, side rails as your policy allows, call bell, assisted walking only, and watch his breathing rather than only his sleep.",
+          ar: "احميه وهو مهدَّأ: السرير واطي، حواجز حسب سياستك، جرس، مشي بمساعدة بس، وراقب تنفسه مش نومه بس."
+        },
+        {
+          en: "Document the drug timeline and hand it over explicitly, because the next shift needs to know that a dose given yesterday is still active today.",
+          ar: "سجّل تسلسل الأدوية وسلّمه صريح، لأن الشيفت اللي بعده محتاج يعرف إن جرعة امبارح لسه شغالة النهاردة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Charting 'drowsy, probably hepatic encephalopathy' and leaving the diazepam out of the explanation, when the drug is the new event.",
+          ar: "تكتب \"نعاس، غالبًا اعتلال دماغي كبدي\" وتسيب الديازيبام برة التفسير، والدواء هو الحدث الجديد."
+        },
+        {
+          en: "Giving the next night's diazepam because it is prescribed, without mentioning the sedation it caused.",
+          ar: "تدي ديازيبام الليلة الجاية لأنه مكتوب، من غير ما تذكر النعاس اللي عمله."
+        },
+        {
+          en: "Assuming paracetamol is always safe at 4 g a day regardless of the liver.",
+          ar: "تفترض إن الباراسيتامول آمن دايمًا على 4 جرام في اليوم مهما كانت حالة الكبد."
+        },
+        {
+          en: "Missing constipation as a contributor, when it is one of the commonest reversible causes of this picture.",
+          ar: "تفوّت الإمساك كسبب مساهم، وهو من أشهر الأسباب القابلة للعلاج للصورة دي."
+        }
+      ],
+      escalate: [
+        {
+          en: "A falling level of consciousness, a respiratory rate under 10, or inability to stay awake needs the doctor immediately; sedative effect can progress to airway compromise.",
+          ar: "مستوى وعي بينزل، أو تنفس أقل من 10، أو مش قادر يفضل صاحي، محتاج الطبيب فورًا؛ تأثير المهدئ ممكن يوصل لتأثر المجرى الهوائي."
+        },
+        {
+          en: "Vomiting blood, black stools or a falling blood pressure means a gastrointestinal bleed, which both worsens the liver and deepens the sedation.",
+          ar: "ترجيع دم، أو براز أسود، أو ضغط بينزل معناه نزيف معدي معوي، وده بيزود الضرر على الكبد وبيعّمق التهدئة."
+        },
+        {
+          en: "A temperature with worsening confusion in a cirrhotic patient needs the doctor the same hour, because infection and encephalopathy arrive together.",
+          ar: "حرارة مع لخبطة بتزيد في مريض تليف محتاجة الطبيب في نفس الساعة، لأن العدوى والاعتلال الدماغي بييجوا مع بعض."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does a normal dose last longer in cirrhosis?",
+          qAr: "ليه الجرعة العادية بتفضل أطول في التليف؟",
+          a: "The liver breaks drugs down, and cirrhosis reduces that capacity, so the drug clears more slowly and accumulates with each dose.",
+          aAr: "الكبد بيكسر الأدوية، والتليف بيقلل القدرة دي، فالدواء بيتخلص منه أبطأ وبيتراكم مع كل جرعة."
+        },
+        {
+          q: "Why is the flapping tremor important?",
+          qAr: "ليه الرجفة الخافقة مهمة؟",
+          a: "It is a sign of hepatic encephalopathy, which means the drowsiness is not just a sedative effect and needs medical review rather than more sleep.",
+          aAr: "دي علامة اعتلال دماغي كبدي، ومعناها إن النعاس مش تأثير مهدئ وبس ومحتاج مراجعة طبية مش نوم أكتر."
+        },
+        {
+          q: "What makes paracetamol a different question in liver disease?",
+          qAr: "ايه اللي بيخلي الباراسيتامول سؤال مختلف في مرض الكبد؟",
+          a: "Its safety margin depends on how much the liver can process, so the same daily total carries more risk and units often set a lower ceiling. The local protocol decides the number.",
+          aAr: "هامش أمانه بيعتمد على قدرة الكبد على المعالجة، فنفس الإجمالي اليومي بيبقى أخطر ووحدات كتير بتحط سقف أقل. سياسة الوحدة هي اللي بتحدد الرقم."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-005",
@@ -835,7 +946,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "تحقق من الكرياتينين ومعدل الترشيح قبل الأدوية الكلوية"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "An 80-year-old woman with heart failure and a creatinine of 180 has been on digoxin for years. She comes in with nausea, no appetite, and says everything looks yellow. Her pulse is 46 and irregular, blood pressure 108/60, potassium 3.1. Her digoxin level comes back at 2.8 micrograms per litre.",
+      patientAr: "سيدة 80 سنة عندها هبوط قلب وكرياتينين 180 وبتاخد ديجوكسين من سنين. جت بغثيان وقلة أكل، وبتقول كل حاجة باينة أصفر. النبض 46 وغير منتظم، الضغط 108/60، البوتاسيوم 3.1. مستوى الديجوكسين طلع 2.8 ميكروجرام في اللتر.",
+      vitals: [
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "46/min, irregular"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "108/60 mmHg"
+        },
+        {
+          label: "Potassium",
+          labelAr: "البوتاسيوم",
+          value: "3.1 mmol/L"
+        },
+        {
+          label: "Creatinine",
+          labelAr: "الكرياتينين",
+          value: "180 umol/L"
+        },
+        {
+          label: "Digoxin level",
+          labelAr: "مستوى الديجوكسين",
+          value: "2.8 ug/L"
+        }
+      ],
+      reasoningEn: "Digoxin leaves the body through the kidneys, so a creatinine of 180 means each dose stays longer than it used to. On top of that, a potassium of 3.1 makes the heart more sensitive to digoxin, so the same level does more harm. Nausea, yellow-tinged vision and a slow irregular pulse are the classic picture, and the number confirms what the bedside already said.",
+      reasoningAr: "الديجوكسين بيخرج من الجسم عن طريق الكلى، فكرياتينين 180 معناه إن كل جرعة بتقعد أطول من الأول. وفوق كده بوتاسيوم 3.1 بيخلي القلب أكثر حساسية للديجوكسين، فنفس المستوى بيعمل ضرر أكبر. الغثيان والرؤية المصفرة والنبض البطيء غير المنتظم هي الصورة الكلاسيكية، والرقم بيأكد اللي السرير قاله.",
+      steps: [
+        {
+          en: "Stop and check the pulse for a full minute and record the rhythm, then take a full set of observations and an ECG as ordered.",
+          ar: "وقّف وقيس النبض دقيقة كاملة وسجّل الإيقاع، وبعدها خد ملاحظات كاملة ورسم قلب حسب الأمر."
+        },
+        {
+          en: "Hold the next dose and tell the prescriber now with the level, the potassium, the creatinine and the pulse, because this is toxicity and not a side effect to watch.",
+          ar: "وقّف الجرعة الجاية وبلّغ الطبيب حالًا بالمستوى والبوتاسيوم والكرياتينين والنبض، لأن ده تسمم مش أعراض جانبية تتراقب."
+        },
+        {
+          en: "Report the potassium as part of the same message: 3.1 makes digoxin toxicity worse, and correcting it is part of the treatment the doctor will order.",
+          ar: "بلّغ البوتاسيوم في نفس الرسالة: 3.1 بيزوّد تسمم الديجوكسين، وتصحيحه جزء من العلاج اللي الطبيب هيأمر بيه."
+        },
+        {
+          en: "Ask about the last few weeks, not just today: a new diuretic, vomiting, poor intake, a change in dose, or a missed blood test are how this builds.",
+          ar: "اسأل عن الأسابيع اللي فاتت مش النهاردة بس: مدر جديد، ترجيع، أكل قليل، تغيير جرعة، أو تحليل دم فات هو الطريق اللي الصورة دي بتبني بيه."
+        },
+        {
+          en: "Watch for the signs that this has reached the heart: dizziness, blackouts, chest pain, a pulse that falls further, or runs of irregular beats on the monitor.",
+          ar: "راقب العلامات اللي بتقول إن الموضوع وصل للقلب: دوخة، غياب عن الوعي، وجع صدر، نبض بينزل أكتر، أو نوبات ضربات غير منتظمة على المونيتور."
+        },
+        {
+          en: "Document the drug, the level, the potassium and every observation with times, and hand over the fact that the next dose is held pending review.",
+          ar: "سجّل الدواء والمستوى والبوتاسيوم وكل ملاحظة بوقتها، وسلّم إن الجرعة الجاية موقوفة لحد المراجعة."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving the next dose because the prescription says so, without looking at the level and the pulse together.",
+          ar: "تدي الجرعة الجاية لأن الأمر بيقول كده، من غير ما تبص على المستوى والنبض مع بعض."
+        },
+        {
+          en: "Treating the nausea as a stomach problem and giving an antiemetic without mentioning digoxin.",
+          ar: "تعالج الغثيان كمشكلة معدة وتدي مضاد قيء من غير ما تذكر الديجوكسين."
+        },
+        {
+          en: "Ignoring the potassium because it is 'only slightly low', when mild hypokalaemia is exactly what makes digoxin dangerous.",
+          ar: "تتجاهل البوتاسيوم لأنه \"ناقص شوية بس\"، والنقص البسيط هو بالظبط اللي بيخلي الديجوكسين خطر."
+        },
+        {
+          en: "Waiting for the next routine bloods before reporting, when the pulse is already 46.",
+          ar: "تستنى التحاليل الروتينية الجاية قبل ما تبلّغ، والنبض بقى 46."
+        }
+      ],
+      escalate: [
+        {
+          en: "A pulse below 50 with dizziness or blackouts, chest pain, or a run of irregular beats needs the doctor and continuous monitoring now.",
+          ar: "نبض أقل من 50 مع دوخة أو غياب عن الوعي، أو وجع صدر، أو نوبة ضربات غير منتظمة، محتاج الطبيب ومراقبة مستمرة حالًا."
+        },
+        {
+          en: "A potassium below 3.0 in a patient on digoxin is a reason to escalate the same hour, not at the next round.",
+          ar: "بوتاسيوم أقل من 3.0 في مريض على ديجوكسين سبب للتصعيد في نفس الساعة مش في الجولة اللي بعدها."
+        },
+        {
+          en: "New confusion or visual change in an older patient on digoxin belongs in the same conversation, because it is part of the same toxicity.",
+          ar: "لخبطة جديدة أو تغيّر في الرؤية في مريض كبير على ديجوكسين داخل في نفس الكلام، لأنه جزء من نفس التسمم."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does kidney function change digoxin toxicity?",
+          qAr: "ليه وظيفة الكلى بتغيّر تسمم الديجوكسين؟",
+          a: "Digoxin is cleared by the kidneys, so when clearance falls the drug accumulates and the level rises even on an unchanged dose.",
+          aAr: "الديجوكسين بيتخلص منه عن طريق الكلى، فلما التخلص يقل الدواء بيتراكم والمستوى بيطلع حتى مع نفس الجرعة."
+        },
+        {
+          q: "Why does potassium matter so much here?",
+          qAr: "ليه البوتاسيوم مهم للدرجة دي هنا؟",
+          a: "Low potassium increases the heart's sensitivity to digoxin, so the same drug level causes more rhythm disturbance. Correcting it is part of treating the toxicity.",
+          aAr: "البوتاسيوم القليل بيزود حساسية القلب للديجوكسين، فنفس المستوى بيعمل اضطراب إيقاع أكتر. تصحيحه جزء من علاج التسمم."
+        },
+        {
+          q: "Which observations would make you call rather than document?",
+          qAr: "أنهي ملاحظات تخليك تتصل مش تسجّل بس؟",
+          a: "A pulse under 50, dizziness or blackouts, chest pain, or irregular runs on the monitor - any of them turns this from a laboratory result into an emergency.",
+          aAr: "نبض أقل من 50، أو دوخة أو غياب عن الوعي، أو وجع صدر، أو نوبات غير منتظمة على المونيتور - أي واحد فيهم بيحوّل الموضوع من نتيجة معمل لطارئ."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-006",
@@ -934,7 +1156,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "حاصرات بيتا قد تخفي علامات الصدمة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 68-year-old man with COPD and atrial fibrillation was started on bisoprolol two days ago for rate control. Tonight he is wheezing audibly, saturating 90 percent on air, breathing 26 a minute, pulse 96, blood pressure 138/82. He says his chest feels tight and he has used his reliever inhaler twice with little effect.",
+      patientAr: "راجل 68 سنة عنده سدة رئوية مزمنة ورجفة أذينية بدأ له بيسوبرولول من يومين عشان يضبط النبض. الليلة عنده صفير مسموع، التشبع 90% على الهوا، التنفس 26، النبض 96، الضغط 138/82. بيقول صدره مكتوم واستخدم بخاخ الإنقاذ مرتين من غير فايدة كبيرة.",
+      vitals: [
+        {
+          label: "SpO2",
+          labelAr: "التشبع",
+          value: "90% on air"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "26/min"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "138/82 mmHg"
+        },
+        {
+          label: "Reliever use",
+          labelAr: "استخدام بخاخ الإنقاذ",
+          value: "twice, little effect"
+        }
+      ],
+      reasoningEn: "Bisoprolol is called cardioselective, but that selectivity fades as the dose rises, and in a patient whose airways are held open by beta-2 stimulation, blocking those receptors narrows them. So a drug started to protect the heart has made him wheeze. Recognising the drug as the cause is what changes the plan, because more reliever alone will not fix a receptor that is being blocked.",
+      reasoningAr: "البيسوبرولول بيتسمى انتقائي للقلب، لكن الانتقائية دي بتقل مع زيادة الجرعة، وفي مريض مجاريه الهوائية بتفضل مفتوحة بتحفيز بيتا-2، حجب المستقبلات دي بيضيّقها. فدواء بدأ يحمي القلب خلى عنده صفير. إدراك إن الدواء هو السبب هو اللي بيغيّر الخطة، لأن بخاخ الإنقاذ لوحده مش هيصلح مستقبل محجوب.",
+      steps: [
+        {
+          en: "Sit him up, give oxygen to the prescribed target range, and give the prescribed reliever through a spacer, then reassess the saturation, the respiratory rate and the air entry within minutes.",
+          ar: "قعّده، ادي أكسجين للمستوى المكتوب، وادي بخاخ الإنقاذ المكتوب بمباعدة (سبيسر)، وأعد تقييم التشبع والتنفس ودخول الهوا في دقايق."
+        },
+        {
+          en: "Report to the doctor now that the wheeze began after bisoprolol was started, and name the drug and the date, because that link is the diagnosis.",
+          ar: "بلّغ الطبيب حالًا إن الصفير بدأ بعد بيسوبرولول، واذكر الدواء والتاريخ، لأن الرابط ده هو التشخيص."
+        },
+        {
+          en: "Ask whether the bisoprolol should be stopped or changed to a drug that does not act on the airways, such as a calcium channel blocker; that decision is the prescriber's.",
+          ar: "اسأل اذا البيسوبرولول يتوقف أو يتغيّر لدواء مش بيأثر على المجاري الهوائية، زي حاجب قنوات الكالسيوم؛ القرار للطبيب."
+        },
+        {
+          en: "Check his inhaler technique while you are there: a spacer used badly delivers little, and this is the moment to see him use it rather than ask whether he can.",
+          ar: "راجع طريقته في استخدام البخاخ وانت هناك: سبيسر مستخدم غلط بيوصل قليل، ودي لحظة تشوفه بيستخدمه مش تسأله يعرف ولا لأ."
+        },
+        {
+          en: "Monitor him closely for the next hours: saturation, respiratory rate, heart rate and how much reliever he needs, and write the numbers down each time.",
+          ar: "راقبه عن قرب الساعات الجاية: التشبع والتنفس والنبض وكم بخاخ محتاج، واكتب الأرقام كل مرة."
+        },
+        {
+          en: "Document the timeline - drug started, wheeze began, treatment given, response - so the next clinician sees a cause and an effect, not two separate facts.",
+          ar: "سجّل التسلسل - الدواء بدأ، الصفير بدأ، العلاج اتعطى، الاستجابة - عشان الطبيب اللي بعده يشوف سبب ونتيجة مش حقيقتين منفصلتين."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving reliever repeatedly without telling anyone that a beta-blocker started two days ago.",
+          ar: "تكرر بخاخ الإنقاذ من غير ما تقول لحد إن حاجب بيتا بدأ من يومين."
+        },
+        {
+          en: "Assuming a cardioselective drug cannot affect the airways at all.",
+          ar: "تفترض إن الدواء الانتقائي للقلب مش بيأثر على المجاري الهوائية خالص."
+        },
+        {
+          en: "Stopping the bisoprolol yourself because it seems obvious, when rate control in atrial fibrillation also matters and the decision is the prescriber's.",
+          ar: "توقف البيسوبرولول بنفسك لأنه باين، والتحكم في النبض في الرجفة الأذينية مهم كمان والقرار للطبيب."
+        },
+        {
+          en: "Recording 'wheeze, given inhaler' with no mention of the new drug, so the pattern is invisible at the next review.",
+          ar: "تسجّل \"صفير، اتعطى بخاخ\" من غير ذكر الدواء الجديد، فالنمط يبقى مش باين في المراجعة اللي بعدها."
+        }
+      ],
+      escalate: [
+        {
+          en: "A saturation that stays below 92 percent after treatment, a respiratory rate above 30, or a silent chest means the airway is closing and needs senior help immediately.",
+          ar: "تشبع فاضل تحت 92% بعد العلاج، أو تنفس فوق 30، أو صدر ساكت معناه المجرى الهوائي بيقفل ومحتاج مساعدة عليا فورًا."
+        },
+        {
+          en: "Drowsiness, exhaustion or difficulty speaking in full sentences is a pre-arrest picture in a wheezing patient.",
+          ar: "نعاس أو إنهاك أو صعوبة في الكلام بجمل كاملة دي صورة قبل التوقف القلبي في مريض عنده صفير."
+        },
+        {
+          en: "A falling pulse with dizziness after rate-control drugs needs review the same hour, because the treatment and the side effect are pulling in opposite directions.",
+          ar: "نبض بينزل مع دوخة بعد أدوية ضبط النبض محتاج مراجعة في نفس الساعة، لأن العلاج والعرض الجانبي بيشدوا في اتجاهين متعاكسين."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "How does a beta-blocker make a COPD patient wheeze?",
+          qAr: "إزاي حاجب بيتا بيعمل صفير في مريض سدة رئوية؟",
+          a: "The airways are kept open partly by beta-2 stimulation. Blocking those receptors, even partly, narrows them, and selectivity is never absolute.",
+          aAr: "المجاري الهوائية بتفضل مفتوحة جزئيًا بتحفيز بيتا-2. حجب المستقبلات دي، ولو جزئيًا، بيضيّقها، والانتقائية مش مطلقة أبدًا."
+        },
+        {
+          q: "Why is naming the drug and its start date to the doctor more useful than describing the wheeze again?",
+          qAr: "ليه ذكر الدواء وتاريخ بدايته للطبيب أنفع من وصف الصفير تاني؟",
+          a: "The wheeze is the symptom; the drug that started two days before is the cause. The cause is what changes the prescription.",
+          aAr: "الصفير هو العَرَض؛ الدواء اللي بدأ قبل يومين هو السبب. والسبب هو اللي بيغيّر الوصفة."
+        },
+        {
+          q: "Why check inhaler technique at this moment?",
+          qAr: "ليه نراجع طريقة البخاخ في اللحظة دي؟",
+          a: "Because the response to treatment decides the next step, and a badly used spacer makes a working drug look ineffective.",
+          aAr: "لأن الاستجابة للعلاج هي اللي بتحدد الخطوة الجاية، وسبيسر مستخدم غلط بيخلي دواء شغال يبان مش شغال."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-007",
