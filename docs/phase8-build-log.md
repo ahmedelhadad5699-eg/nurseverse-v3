@@ -191,9 +191,11 @@ can honestly be shown for section E (validating the 8 skills) and section H
 
 876 tests in 88 suites, `tsc --noEmit` clean.
 
-### Not on the live site yet
+### Deployed
 
-`7fa1a27` and the governance mapping above changed main but the gh-pages bundle
-is still the Gate 0 build. Deploy at the start of the next run, before any live
-proof, so the site and main match.
+The bundle on gh-pages is `AppEntry-3c685268c4404721441bd3f062f87e01.js`, built
+from `7e08107` (verified: the live `index.html` serves that hash, and the bundle
+carries the publishable key so sign-in is compiled in). The gate 0 screenshots
+above were taken on the previous bundle; the only code change since is the stage
+mapping, which moves no shipped content.
 
