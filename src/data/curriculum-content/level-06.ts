@@ -6461,7 +6461,123 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "راجع القائمة كلها للتداخلات"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 70-year-old man started allopurinol three weeks ago for gout. He comes in with a fever of 38.9 C, a widespread red rash that has spread from his trunk to his arms, and swelling of his face. Blood tests show eosinophils 1.8, ALT 180, creatinine 160. He has no new infection symptoms and his chest is clear.",
+      patientAr: "راجل 70 سنة بدأ ألوبيورينول من تلات أسابيع للنقرس. جه بحرارة 38.9، وطفح أحمر منتشر انتشر من جسمه لدراعاته، وورم في وشه. التحاليل: إيوزينوفيل 1.8، إنزيمات كبد 180، كرياتينين 160. مفيش أعراض عدوى جديدة وصدره سليم.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "38.9 C"
+        },
+        {
+          label: "Eosinophils",
+          labelAr: "الإيوزينوفيل",
+          value: "1.8 x10^9/L"
+        },
+        {
+          label: "ALT",
+          labelAr: "إنزيمات الكبد",
+          value: "180 U/L"
+        },
+        {
+          label: "Creatinine",
+          labelAr: "الكرياتينين",
+          value: "160 umol/L"
+        },
+        {
+          label: "Skin",
+          labelAr: "الجلد",
+          value: "widespread red rash, facial swelling"
+        },
+        {
+          label: "New drug",
+          labelAr: "الدواء الجديد",
+          value: "allopurinol, 3 weeks ago"
+        }
+      ],
+      reasoningEn: "Fever, a spreading rash and facial swelling with eosinophilia and liver and kidney changes three weeks after a new drug is a recognised severe drug reaction pattern, not an infection and not a flare of gout. The timeline is the diagnosis: three weeks is exactly the window these reactions appear in. The drug has to be stopped and reported, and it must never be restarted.",
+      reasoningAr: "حرارة وطفح منتشر وورم في الوش مع إيوزينوفيل وتغيّر في الكبد والكلى بعد تلات أسابيع من دواء جديد هو نمط تفاعل دوائي شديد معروف، مش عدوى ولا نوبة نقرس. التوقيت هو التشخيص: تلات أسابيع بالظبط هي نافذة ظهور التفاعلات دي. الدواء لازم يتوقف ويتبلّغ عنه، وما يتنشطش أبدًا.",
+      steps: [
+        {
+          en: "Stop the allopurinol and tell the doctor now with the timeline: the start date, the fever, the rash, the facial swelling and the blood results.",
+          ar: "وقّف الألوبيورينول وبلّغ الطبيب حالًا بالتسلسل: تاريخ البداية، والحرارة، والطفح، وورم الوش، ونتايج التحاليل."
+        },
+        {
+          en: "Take a full set of observations and look at the skin properly: where the rash started, how far it has spread, and whether the mouth, eyes or genitals are involved, which changes the urgency.",
+          ar: "خد ملاحظات كاملة وبص على الجلد صح: الطفح بدأ فين، ووصل لفين، وهل الفم أو العينين أو المناطق التناسلية متأثرة، وده بيغيّر درجة العجلة."
+        },
+        {
+          en: "Ask about every other drug started in the last eight weeks, including over-the-counter ones and herbal products, because the culprit is not always the obvious one.",
+          ar: "اسأل عن كل دواء تاني بدأ في آخر 8 أسابيع، بما فيهم اللي من غير وصفة والأعشاب، لأن السبب مش دايمًا الواضح."
+        },
+        {
+          en: "Monitor what the reaction attacks: temperature, urine output, daily weight, liver and kidney bloods as ordered, and fluid balance.",
+          ar: "راقب اللي التفاعل بيأذيه: الحرارة، والبول، والوزن اليومي، وتحاليل الكبد والكلى حسب الأمر، وميزان السوائل."
+        },
+        {
+          en: "Record it as a severe adverse drug reaction, with the drug name and the dates, and make sure it goes on his alert record and into his discharge letter.",
+          ar: "سجّله كتفاعل دوائي شديد، باسم الدواء والتواريخ، واتأكد إنه يتسجل في سجل التنبيه وفي خطاب الخروج."
+        },
+        {
+          en: "Explain to him and his family in plain words that this drug must never be given again and why, because the next prescriber may only have his word to go on.",
+          ar: "اشرح له ولأهله بكلام بسيط إن الدواء ده ممنوع يتعطى تاني وليه، لأن الطبيب اللي بعده ممكن ميبقاش عنده غير كلامه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Treating the fever as an infection and starting antibiotics without stopping the drug that is causing it.",
+          ar: "تعالج الحرارة كعدوى وتبدأ مضاد حيوي من غير ما توقف الدواء اللي بيعملها."
+        },
+        {
+          en: "Stopping the drug quietly and recording 'rash, allopurinol stopped' with no timeline and no severity, so the alert record stays empty.",
+          ar: "توقف الدواء بهدوء وتسجّل \"طفح، الألوبيورينول اتوقف\" بدون تسلسل ولا درجة خطورة، فسجل التنبيه يفضل فاضي."
+        },
+        {
+          en: "Missing the facial swelling and the mouth check, which are the signs that this is becoming an emergency.",
+          ar: "تفوّت ورم الوش وفحص الفم، وهما العلامات اللي بتقول إن الموضوع بقى طارئ."
+        },
+        {
+          en: "Restarting the drug later at a lower dose to 'see if it was really the cause'.",
+          ar: "ترجع تدّي الدواء بعدين بجرعة أقل \"نشوف هو السبب فعلًا ولا لأ\"."
+        }
+      ],
+      escalate: [
+        {
+          en: "Swelling of the face, lips or tongue, a hoarse voice or difficulty breathing needs the emergency team now, because this reaction can involve the airway.",
+          ar: "ورم في الوش أو الشفايف أو اللسان، أو صوت مبحوح، أو صعوبة تنفس محتاج فريق الطوارئ حالًا، لأن التفاعل ده ممكن يشمل المجرى الهوائي."
+        },
+        {
+          en: "Blistering or skin peeling, or involvement of the mouth, eyes or genitals, needs urgent senior and dermatology review the same day.",
+          ar: "فقاعات أو تقشر جلد، أو إصابة الفم أو العينين أو المناطق التناسلية، محتاجة مراجعة عليا وجلدية عاجلة في نفس اليوم."
+        },
+        {
+          en: "Falling urine output, a rising creatinine or jaundice means organs are being affected and changes this from a rash to a serious reaction.",
+          ar: "بول بيقل، أو كرياتينين بيزيد، أو صفار معناه أعضاء بتتأثر وده بيحوّل الموضوع من طفح لتفاعل خطير."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "What makes the timeline part of the diagnosis?",
+          qAr: "ايه اللي بيخلي التوقيت جزء من التشخيص؟",
+          a: "These reactions appear weeks after the drug starts, not on the first dose. A new drug three weeks ago is the clue that ties the fever, the rash and the blood results together.",
+          aAr: "التفاعلات دي بتظهر بعد أسابيع من بداية الدواء مش مع أول جرعة. دواء جديد من تلات أسابيع هو الخيط اللي بيربط الحرارة والطفح والتحاليل."
+        },
+        {
+          q: "Why stop the drug before anything else is decided?",
+          qAr: "ليه نوقف الدواء قبل ما يتقرر أي حاجة تانية؟",
+          a: "Because the reaction continues as long as the drug is present, and the treatment is removal first. Everything else is support while it settles.",
+          aAr: "لأن التفاعل مستمر طول ما الدواء موجود، والعلاج الأول هو إزالته. أي حاجة تانية دعم لحد ما يهدى."
+        },
+        {
+          q: "Why does the alert record matter more than the discharge summary here?",
+          qAr: "ليه سجل التنبيه أهم من ملخص الخروج هنا؟",
+          a: "Because the alert is what a future prescriber sees before writing the same drug again, and re-exposure to a severe reaction can be worse than the first time.",
+          aAr: "لأن التنبيه هو اللي الطبيب المستقبلي بيشوفه قبل ما يكتب نفس الدواء تاني، والتعرض التاني لتفاعل شديد ممكن يكون أسوأ من الأول."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-032",
@@ -6561,7 +6677,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "أزل الوسم الخاطئ بالعملية الصحيحة فقط"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 40-year-old woman needs an antibiotic for a wound infection. Her record says 'penicillin - rash', entered twenty years ago. She tells you she was given penicillin as a child and vomited afterwards, and cannot remember any rash. The wound is red and spreading, and the doctor has prescribed a penicillin. She asks whether she can take it.",
+      patientAr: "سيدة 40 سنة محتاجة مضاد حيوي لعدوى جرح. ملفها مكتوب فيه \"بنسلين - طفح\"، مسجل من عشرين سنة. بتقولك اتناولت بنسلين وهي صغيرة وترجعت بعده، ومش فاكرة أي طفح. الجرح أحمر وبيتوسع، والطبيب كتب بنسلين. بتسأل تقدر تاخده ولا لأ.",
+      vitals: [
+        {
+          label: "Recorded allergy",
+          labelAr: "الحساسية المسجلة",
+          value: "penicillin - rash (20 years ago)"
+        },
+        {
+          label: "Patient account",
+          labelAr: "كلام المريضة",
+          value: "vomiting as a child, no rash"
+        },
+        {
+          label: "Wound",
+          labelAr: "الجرح",
+          value: "red, spreading"
+        },
+        {
+          label: "Prescription",
+          labelAr: "الوصفة",
+          value: "penicillin"
+        },
+        {
+          label: "Reaction type",
+          labelAr: "نوع التفاعل",
+          value: "unclear"
+        }
+      ],
+      reasoningEn: "An allergy label is not the same as an allergy. Vomiting is a side effect, not a hypersensitivity reaction, and a twenty-year-old entry with no detail is exactly the kind that keeps patients on second-best antibiotics for life. But the decision to challenge it is not a nursing decision and not a casual one: it belongs to the prescriber with the pharmacist, and your job is to get the history accurate and to make sure the label is either confirmed or properly removed.",
+      reasoningAr: "وسم الحساسية مش زي الحساسية. الترجيع عرض جانبي مش تفاعل تحسسي، وسطر عمره عشرين سنة بدون تفاصيل هو بالظبط النوع اللي بيخلي المرضى على مضادات حيوية من الدرجة التانية طول العمر. لكن قرار تجاوزه مش قرار تمريضي ولا قرار عابر: هو للطبيب مع الصيدلي، وشغلك إنك تجيب التاريخ بدقة وتتأكد إن الوسم إما يتأكد أو يتشال بطريقة صحيحة.",
+      steps: [
+        {
+          en: "Take a proper allergy history: what drug, what happened, how soon after the dose, how it was treated, and whether she has had it since.",
+          ar: "خد تاريخ حساسية صح: أنهي دواء، وحصل ايه، وبعد الجرعة بكام، واتعالج إزاي، وهل خدته تاني بعد كده."
+        },
+        {
+          en: "Write down what she says in her words, including that she cannot remember a rash, and do not fill the gap with a guess.",
+          ar: "اكتب اللي بتقوله بكلامها، بما فيه إنها مش فاكرة طفح، وما تملاش الفراغ بتخمين."
+        },
+        {
+          en: "Take it to the prescriber and the pharmacist before the dose is given, and ask whether the label should be clarified, tested in a controlled way, or removed.",
+          ar: "خدها للطبيب والصيدلي قبل الجرعة، واسأل إذا كان الوسم يتوضح، أو يتختبر بشكل متحكم، أو يتشال."
+        },
+        {
+          en: "Make sure the wound is assessed and, if it is spreading, that the urgency of treating it is part of the conversation, because the risk of not treating is real too.",
+          ar: "اتأكد إن الجرح اتقيّم، ولو بيتوسع، إن عجلة علاجه جزء من الكلام، لأن خطر عدم العلاج حقيقي كمان."
+        },
+        {
+          en: "If a dose is given after the review, observe her for the first 30 minutes with the observations recorded, and know where the emergency equipment is.",
+          ar: "لو جرعة اتعطت بعد المراجعة، راقبها أول 30 دقيقة مع تسجيل الملاحظات، واعرف أدوات الطوارئ فين."
+        },
+        {
+          en: "Record the outcome accurately: what was clarified, what was decided, and what the record should say from now on.",
+          ar: "سجّل النتيجة بدقة: ايه اللي اتوضح، واتقرر ايه، والملف المفروض يقول ايه من دلوقتي."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving the penicillin because she says she is probably fine, without the prescriber and pharmacist reviewing the label.",
+          ar: "تدي البنسلين لأنها بتقول غالبًا كويسة، من غير مراجعة الطبيب والصيدلي للوسم."
+        },
+        {
+          en: "Refusing to give it and leaving the infection untreated, without escalating the question.",
+          ar: "ترفض تديها وتسيب العدوى بدون علاج، من غير ما تصعّد السؤال."
+        },
+        {
+          en: "Recording 'penicillin allergy confirmed' without any new information, which keeps a wrong label alive for another twenty years.",
+          ar: "تكتب \"حساسية بنسلين مؤكدة\" بدون أي معلومة جديدة، فبتخلي وسم غلط عايش عشرين سنة كمان."
+        },
+        {
+          en: "Treating the vomiting as an allergy in the history, which is what created the label in the first place.",
+          ar: "تعتبر الترجيع حساسية في التاريخ، وده اللي عمل الوسم من الأول."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any rash with swelling, breathlessness or a drop in blood pressure after a dose is anaphylaxis and needs the emergency team immediately.",
+          ar: "أي طفح مع ورم أو نهجان أو نزول ضغط بعد جرعة ده تحسس تأقي ومحتاج فريق الطوارئ فورًا."
+        },
+        {
+          en: "A spreading, painful wound with fever needs treatment the same hour regardless of the allergy question, so the two conversations happen together.",
+          ar: "جرح بيتوسع ومؤلم مع حرارة محتاج علاج في نفس الساعة بغض النظر عن سؤال الحساسية، فالكلامين يحصلوا مع بعض."
+        },
+        {
+          en: "A delayed rash with fever and blistering days after a dose is a serious reaction and needs the doctor, not an antihistamine.",
+          ar: "طفح متأخر مع حرارة وفقاعات بعد الجرعة بأيام تفاعل خطير ومحتاج الطبيب مش مضاد هيستامين."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is vomiting not an allergy?",
+          qAr: "ليه الترجيع مش حساسية؟",
+          a: "Allergy is an immune reaction - rash, swelling, breathing problems, a drop in blood pressure. Vomiting is a direct effect of the drug on the stomach and does not predict a dangerous reaction.",
+          aAr: "الحساسية تفاعل مناعي - طفح، ورم، مشاكل تنفس، نزول ضغط. الترجيع تأثير مباشر للدواء على المعدة ومش بينبئ بتفاعل خطير."
+        },
+        {
+          q: "Whose decision is it to give a penicillin to someone with this label?",
+          qAr: "قرار مين إن بنسلين يتعطى لواحد عنده الوسم ده؟",
+          a: "The prescriber's, with the pharmacist, after a proper history. A nurse can gather the history and raise the question, but cannot decide to override an allergy label.",
+          aAr: "قرار الطبيب مع الصيدلي بعد تاريخ سليم. الممرضة تجمع التاريخ وترفع السؤال، لكن مش تقرر تتجاوز وسم حساسية."
+        },
+        {
+          q: "Why does an inaccurate label cause harm even though it feels safe?",
+          qAr: "ليه الوسم غير الدقيق بيأذي وهو حاسس إنه آمن؟",
+          a: "Because it pushes patients onto broader, less effective or more expensive antibiotics, and it can make a future infection harder to treat. Removing a wrong label is also a safety act.",
+          aAr: "لأنه بيدفع المرضى لمضادات أوسع أو أقل فاعلية أو أغلى، وممكن يخلي عدوى مستقبلية أصعب في العلاج. شيل وسم غلط هو تصرف سلامة كمان."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-033",
@@ -6661,7 +6888,118 @@ export const LEVEL_06_CONTENT: Lesson[] = [
           "لا تعدل سجلاً لإخفاء تباين"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "It is 21:40 and you are doing the controlled drugs check with a second nurse. The register says there should be 14 morphine sulfate 10 mg tablets in the cupboard. You count 12. The last entry is signed by two nurses at 18:00, and the patient who received a dose at 18:00 is asleep and comfortable. The second nurse says to sign it off and sort it out in the morning.",
+      patientAr: "الساعة 9:40 بالليل وبتعمل جرد الأدوية المراقبة مع ممرضة تانية. السجل بيقول المفروض 14 قرص مورفين 10 مللي في الدولاب. انت عديت 12. آخر تسجيل موقّع من ممرضتين الساعة 6، والمريض اللي خد جرعة الساعة 6 نايم ومرتاح. الممرضة التانية بتقول وقّع وخلص الموضوع الصبح.",
+      vitals: [
+        {
+          label: "Register count",
+          labelAr: "العدد في السجل",
+          value: "14 tablets"
+        },
+        {
+          label: "Actual count",
+          labelAr: "العدد الفعلي",
+          value: "12 tablets"
+        },
+        {
+          label: "Last entry",
+          labelAr: "آخر تسجيل",
+          value: "18:00, two signatures"
+        },
+        {
+          label: "Time of check",
+          labelAr: "وقت الجرد",
+          value: "21:40"
+        },
+        {
+          label: "Patient at 18:00",
+          labelAr: "المريض الساعة 6",
+          value: "asleep, comfortable"
+        }
+      ],
+      reasoningEn: "A controlled drug count that does not balance is a discrepancy, and it is a specific, reportable event with a procedure attached to it. Signing it off to make the numbers match destroys the only record of what happened, and it is the signature that turns a clerical problem into a professional one. The count has to be repeated and the discrepancy reported while it is fresh, not in the morning.",
+      reasoningAr: "جرد دواء مراقب مش متوازن اسمه فرق، وهو حدث محدد بيتبلّغ عنه وله إجراء. التوقيع عشان الأرقام تتطابق بيهدّ السجل الوحيد للي حصل، والتوقيع هو اللي بيحوّل مشكلة ورقية لمشكلة مهنية. الجرد لازم يتكرر والفرق يتبلّغ وهو طازة، مش الصبح.",
+      steps: [
+        {
+          en: "Do not sign anything and do not adjust the register. Say plainly to your colleague that the count does not balance and you are not signing it.",
+          ar: "ما توقّعش أي حاجة وما تعدّلش السجل. قول لزميلتك بصراحة إن الجرد مش متوازن وإنك مش هتوقّع."
+        },
+        {
+          en: "Recount together, slowly, in front of each other, checking the whole cupboard for a misplaced strip, a returns box, or tablets in another patient's named compartment.",
+          ar: "اعدّوا مع بعض، ببطء، قدام بعض، وراجعوا الدولاب كله على شريط في مكان غلط، أو صندوق مرتجعات، أو أقراص في خانة مريض تاني."
+        },
+        {
+          en: "Check the last 24 hours of entries against the drug chart: every dose given, every cancellation, every witnessed waste, and whether the waste was signed by two people.",
+          ar: "راجع تسجيلات آخر 24 ساعة على كارت الأدوية: كل جرعة اتعطت، وكل إلغاء، وكل إتلاف مشهود، وهل الإتلاف موقّع من اتنين."
+        },
+        {
+          en: "Report to the nurse in charge and follow your local controlled drugs procedure, which will say who else is informed and how the discrepancy is recorded.",
+          ar: "بلّغ مسؤول الوردية واتبع إجراء الأدوية المراقبة المحلي، اللي بيقول مين يتبلّغ وإزاي الفرق يتسجل."
+        },
+        {
+          en: "Record the discrepancy exactly as found: the expected count, the actual count, the time, who was present, and what was checked.",
+          ar: "سجّل الفرق زي ما لقيت بالظبط: العدد المتوقع، والعدد الفعلي، والوقت، ومين كان موجود، واتشيّك على ايه."
+        },
+        {
+          en: "Hand over the open discrepancy in writing, so the next shift knows the cupboard is not reconciled and does not sign a fresh count as if it were.",
+          ar: "سلّم الفرق المفتوح كتابةً، عشان الشيفت اللي بعده يعرف إن الدولاب مش متطابق وما يوقّعش جرد جديد كأنه تمام."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Signing the count to match the register because the difference is only two tablets.",
+          ar: "توقّع الجرد ليطابق السجل لأن الفرق قرصين بس."
+        },
+        {
+          en: "Writing off the two tablets as an error without any evidence, which closes the question and hides a possible diversion.",
+          ar: "تشطب القرصين كخطأ بدون دليل، فبتقفل السؤال وتخفي احتمال تحويل الدواء لغير الغرض."
+        },
+        {
+          en: "Waiting until the morning, when the staff who signed the last entry have gone home.",
+          ar: "تستنى الصبح، والموظفين اللي وقّعوا آخر تسجيل مشيوا."
+        },
+        {
+          en: "Discussing it in the corridor instead of reporting it through the procedure.",
+          ar: "تتكلم فيه في الكوريدور بدل ما تبلّغ عنه بالإجراء."
+        }
+      ],
+      escalate: [
+        {
+          en: "Any suspected diversion - a pattern of small shortages, or a colleague repeatedly involved - must go to the nurse in charge and the controlled drugs accountable officer, not be handled inside the team.",
+          ar: "أي شك في تحويل الدواء - نمط نقص صغير متكرر، أو زميل متورط بشكل متكرر - لازم يروح لمسؤول الوردية ومسؤول الأدوية المراقبة، مش يتعالج داخل الفريق."
+        },
+        {
+          en: "A patient who is more drowsy or has a lower respiratory rate than expected after a dose needs the doctor now, whatever the count says.",
+          ar: "مريض أنعس أو تنفسه أقل من المتوقع بعد جرعة محتاج الطبيب حالًا، مهما كان الجرد بيقول."
+        },
+        {
+          en: "Any break in the double-check - one signature, a key left out, a register kept unlocked - is reportable the same shift, because it is the condition that makes a shortage possible.",
+          ar: "أي خلل في المراجعة المزدوجة - توقيع واحد، أو مفتاح متروك، أو سجل مفتوح - بيتبلّغ عنه في نفس الشيفت، لأنه الشرط اللي بيخلي النقص ممكن."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why can you not simply correct the register to match the count?",
+          qAr: "ليه ما تصححش السجل ليطابق العدد؟",
+          a: "Because the register is the record of what happened, and changing it to fit the cupboard erases the evidence of the discrepancy. The count and the register are both evidence, and they have to disagree in writing.",
+          aAr: "لأن السجل هو سجل اللي حصل، وتغييره ليطابق الدولاب بيمسح دليل الفرق. الجرد والسجل الاتنين دليل، ولازم يختلفوا مكتوب."
+        },
+        {
+          q: "What has to be checked before calling it a shortage?",
+          qAr: "ايه اللي لازم يتشيك عليه قبل ما نسميه نقص؟",
+          a: "A joint recount, the whole cupboard, returns and named compartments, and every entry in the last 24 hours including witnessed waste. Then the procedure decides the next step.",
+          aAr: "جرد مشترك، والدولاب كله، والمرتجعات والخانات المخصصة، وكل تسجيل في آخر 24 ساعة بما فيه الإتلاف المشهود. وبعدها الإجراء بيحدد الخطوة الجاية."
+        },
+        {
+          q: "Why is the signature the part that matters most?",
+          qAr: "ليه التوقيع هو الجزء الأهم؟",
+          a: "Because a signature says a count balanced when it did not. That turns a storage problem into a false record, and false records are what make a small shortage into a serious one.",
+          aAr: "لأن التوقيع بيقول إن الجرد اتوازن وهو ما اتوازنش. ده بيحوّل مشكلة تخزين لسجل كاذب، والسجلات الكاذبة هي اللي بتحوّل نقص صغير لنقص خطير."
+        }
+      ]
+    }
   },
   {
     id: "NV-L06-034",
