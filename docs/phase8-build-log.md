@@ -150,14 +150,31 @@ it costs ("no instructor can read it, and it does not follow you to another
 browser"). No retry loop, no silent failure, and the limit message names the
 time to come back. Screenshot: `cloud-browser-20261205-151908.png`.
 
-Two things this run could not do, both because of that same limit:
+### Fresh signup in the next hour, and what the limit really is
 
-- **Duplicate-email signup**: the second sign-up was refused for mail budget
-  before the duplicate could be judged.
-- **Resend confirmation**: there is no resend control on the refusal state, so
-  whether a learner can ask for another confirmation mail is still unproven.
+At 18:08 the same wizard created the account cleanly and reached "Account
+created - one step left. A confirmation link is on its way to
+alaqadelrateb.eg+dup7@gmail.com" (`cloud-browser-20261205-160921.png`).
 
-Both need the next hour's budget; they are the last two Gate 0 items.
+Pressing Create Account again with the same address was refused for mail budget
+again, with "Try again after 19:00, in about 50 minutes". That dates the limit:
+it is a rolling two-per-hour window, not a calendar hour - the reset at 17:08
+plus the signup at 18:08 used it up until 19:00.
+
+- **Resend confirmation: there is no such control.** The "one step left" screen
+  offers only "Go to Sign In" (and the wizard's Back / Create Account). A learner
+  whose confirmation mail never arrives has no in-app way to ask for another one.
+  That is a real gap to fix, not just an untested path.
+- **Duplicate-email signup: still unproven.** The repeat attempt was refused by
+  the mail budget before the duplicate could be judged, and GoTrue answers a
+  repeat signup for an unconfirmed address by trying to send again, so the
+  duplicate case needs a window with budget free.
+
+Cleanup after the run: the dup7 account was deleted
+(`delete from auth.users where email = 'alaqadelrateb.eg+dup7@gmail.com'`) and
+`auth.users` for that pattern, `certificates`, `reviewer_roles`,
+`clinical_reviews`, `student_profiles`, `competency_records` and `profiles` all
+read 0.
 
 ### Suite
 
@@ -267,6 +284,7 @@ from `7e08107` (verified: the live `index.html` serves that hash, and the bundle
 carries the publishable key so sign-in is compiled in). The gate 0 screenshots
 above were taken on the previous bundle; the only code change since is the stage
 mapping, which moves no shipped content.
+
 
 
 
