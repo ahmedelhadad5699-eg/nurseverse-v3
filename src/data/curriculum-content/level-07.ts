@@ -2696,7 +2696,145 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "WHO: رضاعة حصرية 6 أشهر"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 29-year-old woman comes for her first antenatal visit at 10 weeks. She has not taken any folic acid because she did not know she needed it before pregnancy. She eats liver once a week because she was told it is good for blood, drinks two coffees a day, and often has soft cheese and smoked meats. Her haemoglobin is 98 and her ferritin is 12. She asks whether she should eat more now that she is pregnant.",
+      patientAr: "سيدة 29 سنة جاية أول زيارة حمل في الأسبوع 10. مأخدتش أي فوليك أسيد لأنها ما كانتش عارفة إنها محتاجاه قبل الحمل. بتاكل كبدة مرة في الأسبوع لأن حد قالها كويسة للدم، وبتشرب قهوتين في اليوم، وكثير بتاكل جبنة طرية ولحوم مدخنة. الهيموجلوبين 98 والفيريتين 12. بتسأل لو لازم تاكل أكتر وهي حامل.",
+      vitals: [
+        {
+          label: "Gestation",
+          labelAr: "عمر الحمل",
+          value: "10 weeks"
+        },
+        {
+          label: "BP",
+          labelAr: "الضغط",
+          value: "112/68 mmHg"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "68 kg"
+        },
+        {
+          label: "Height",
+          labelAr: "الطول",
+          value: "165 cm"
+        },
+        {
+          label: "BMI",
+          labelAr: "مؤشر كتلة الجسم",
+          value: "25"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "98 g/L"
+        },
+        {
+          label: "Ferritin",
+          labelAr: "مخزون الحديد",
+          value: "12 ug/L"
+        },
+        {
+          label: "Folic acid",
+          labelAr: "الفوليك أسيد",
+          value: "not taken"
+        }
+      ],
+      reasoningEn: "Folic acid matters most in the weeks before conception and the first twelve weeks, when the neural tube closes, so starting now is still worth doing but the window has partly passed - that is why it is recommended before pregnancy, commonly 400 micrograms a day, with a higher dose for women at higher risk as the local protocol sets. Her liver once a week is the opposite of helpful: liver and liver products carry very large amounts of preformed vitamin A, which is harmful in pregnancy, and the same applies to retinol supplements. Soft cheese and smoked meats are the listeria list. And 'eating for two' is not the plan: she needs a little extra energy later in pregnancy and steady protein, iron and calcium throughout.",
+      reasoningAr: "الفوليك أسيد أهميته في الأسابيع اللي قبل الحمل وأول 12 اسبوع، وقت إغلاق الأنبوب العصبي، فالبداية دلوقتي لسه ليها قيمة بس جزء من النافذة فات - عشان كده بيتنصح بيه قبل الحمل، عادة 400 ميكروجرام في اليوم، وجرعة أعلى للحالات الأعلى خطر زي ما البروتوكول المحلي بيحدد. الكبدة مرة في الأسبوع عكس المفيد: الكبدة ومصنعاتها فيها كميات كبيرة جدًا من فيتامين أ الجاهز، وده مضر في الحمل، ونفس الكلام على مكملات الريتينول. والجبنة الطرية واللحوم المدخنة على قايمة الليستيريا. و\"الأكل لاتنين\" مش الخطة: محتاجة طاقة زيادة شوية في آخر الحمل وبروتين وحديد وكالسيوم بانتظام طول الوقت.",
+      steps: [
+        {
+          en: "Take a full diet and supplement history, including what she thought was healthy, because the liver and the soft cheese came from advice she was given.",
+          ar: "خد تاريخ أكل ومكملات كامل، بما فيه اللي هي فاكراه صحي، لأن الكبدة والجبنة الطرية جايين من نصيحة اتقالت لها."
+        },
+        {
+          en: "Ask the prescriber to start folic acid at the dose her risk profile calls for, and explain why the timing matters without making her feel blamed.",
+          ar: "اطلب من الطبيب يبدأ الفوليك أسيد بالجرعة اللي ملف خطرها بيطلبها، واشرح ليه التوقيت مهم بدون ما تحسسها باللوم."
+        },
+        {
+          en: "Report the haemoglobin of 98 and the ferritin of 12 with the pregnancy so iron can be prescribed, and teach her to take it with something containing vitamin C and away from tea and coffee.",
+          ar: "بلّغ بالهيموجلوبين 98 والفيريتين 12 مع الحمل عشان الحديد يتكتب، وعلّمها تاخده مع حاجة فيها فيتامين سي وبعيد عن الشاي والقهوة."
+        },
+        {
+          en: "Teach the avoid list plainly: liver, liver products and pâté, retinol or high-dose vitamin A supplements, unpasteurised dairy and soft cheeses, raw or undercooked eggs and meat, and smoked or cured meats unless cooked through.",
+          ar: "علّمها قايمة اللي تتجنبه بوضوح: الكبدة ومصنعاتها والباتيه، ومكملات الريتينول أو فيتامين أ بجرعة عالية، والألبان غير المبسترة والجبنة الطرية، والبيض واللحم النيء أو غير المستوي، واللحوم المدخنة أو المملحة إلا لو اتطبخت كويس."
+        },
+        {
+          en: "Set the caffeine limit she can work with - commonly up to about 200 mg a day, roughly two cups of coffee - and count the tea, cola and chocolate in it too.",
+          ar: "حدد حد الكافيين اللي تقدر تمشي عليه - عادة لحد حوالي 200 ملليجرام في اليوم، يعني حوالي فنجانين قهوة - واحسب معاهم الشاي والكولا والشوكولاتة."
+        },
+        {
+          en: "Say clearly that no amount of alcohol is safe in pregnancy, and ask about it directly rather than hoping she volunteers it.",
+          ar: "قول بوضوح إن مفيش كمية كحول آمنة في الحمل، واسأل عنها مباشرة بدل ما تستنى تقولها لوحدها."
+        },
+        {
+          en: "Keep oily fish in her diet within the limits her protocol sets - commonly up to two portions a week - and avoid the large fish high in mercury such as shark, swordfish and marlin.",
+          ar: "خلي السمك الدهني في أكلها في حدود بروتوكولها - عادة لحد حصتين في الأسبوع - وابعد عن الأسماك الكبيرة العالية في الزئبق زي القرش وأبو سيف والمارلين."
+        },
+        {
+          en: "Record what she agreed to change, book the follow-up for the iron and the haemoglobin, and hand over the plan so the next visit checks it rather than starting again.",
+          ar: "سجّل هي وافقت تغيّر ايه، واحجز المتابعة للحديد والهيموجلوبين، وسلّم الخطة عشان الزيارة الجاية تراجعها مش تبدأ من جديد."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Telling her to eat for two, which adds energy without adding the nutrients she actually lacks.",
+          ar: "تقولها تاكل لاتنين، فبتضيف طاقة بدون المغذيات اللي ناقصة فعلًا."
+        },
+        {
+          en: "Advising a vitamin A or cod liver oil supplement in pregnancy.",
+          ar: "تنصح بمكمل فيتامين أ أو زيت كبد الحوت في الحمل."
+        },
+        {
+          en: "Leaving the weekly liver in place because 'it is natural food'.",
+          ar: "تسيب الكبدة الأسبوعية مكانها لأنها \"أكل طبيعي\"."
+        },
+        {
+          en: "Not asking when she started folic acid, so the late start is never discussed.",
+          ar: "ما تسألش امتى بدأت الفوليك أسيد، فالبداية المتأخرة ما تتكلمش."
+        },
+        {
+          en: "Telling her to avoid all fish, which removes a useful source of omega-3 and iodine.",
+          ar: "تقولها تبعد عن كل السمك، فبتشيل مصدر مفيد للأوميغا 3 واليود."
+        }
+      ],
+      escalate: [
+        {
+          en: "Vaginal bleeding, severe abdominal pain, or a fever needs urgent obstetric review the same day.",
+          ar: "نزيف مهبلي، أو ألم بطن شديد، أو حرارة محتاج مراجعة توليد عاجلة نفس اليوم."
+        },
+        {
+          en: "Vomiting that stops her keeping any fluids down, with weight loss or dark urine, needs review for dehydration.",
+          ar: "ترجيع بيمنعها تحتفظ بأي سوائل، مع نزول وزن أو بول غامق، محتاج مراجعة للجفاف."
+        },
+        {
+          en: "Breathlessness or a very low haemoglobin with a fast pulse needs the team before the next routine visit, because anaemia in pregnancy can decompensate quickly.",
+          ar: "نهجان أو هيموجلوبين واطي جدًا مع نبض سريع محتاج الفريق قبل الزيارة الروتينية الجاية، لأن الأنيميا في الحمل ممكن تتدهور بسرعة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why does folic acid start before pregnancy?",
+          qAr: "ليه الفوليك أسيد بيبدأ قبل الحمل؟",
+          a: "Because the neural tube closes very early, often before a woman knows she is pregnant. Starting at ten weeks still helps, but the highest-value weeks are already past, which is why it is planned before conception.",
+          aAr: "لأن الأنبوب العصبي بيقفل مبكر جدًا، غالبًا قبل ما تعرف إنها حامل. البداية في الأسبوع 10 لسه بتساعد، بس أهم أسابيع فاتت، وعشان كده بيتخطط له قبل الحمل."
+        },
+        {
+          q: "Why is liver a problem when it is full of iron?",
+          qAr: "ليه الكبدة مشكلة وهي مليانة حديد؟",
+          a: "Because it also carries very large amounts of preformed vitamin A, and too much of that in pregnancy is harmful to the baby. Iron can be given safely as a supplement; the vitamin A in liver cannot be separated out.",
+          aAr: "لأنها كمان فيها كميات كبيرة جدًا من فيتامين أ الجاهز، وزيادته في الحمل مضرة للجنين. الحديد ممكن يتعطى بأمان كمكمل؛ وفيتامين أ اللي في الكبدة مش ممكن تفصله."
+        },
+        {
+          q: "What would you check before telling her the diet caused the low haemoglobin?",
+          qAr: "هتشيك على ايه قبل ما تقول إن الأكل عمل الهيموجلوبين الواطي؟",
+          a: "Her iron intake and any tea or coffee with meals, her ferritin, and whether she has had bleeding - because anaemia in pregnancy is not only dietary.",
+          aAr: "مدخول الحديد والشاي أو القهوة مع الوجبات، والفيريتين، وهل عندها نزيف - لأن الأنيميا في الحمل مش غذائية بس."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-013",
@@ -2796,7 +2934,145 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "لا عسل قبل 12 شهراً وتجنب الملح والسكر والمكسرات الكاملة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 6-month-old boy comes with his mother for a growth check. He is breastfed about seven times a day and is gaining along his centile. His grandmother has told the mother to give him water, herbal tea and a little honey, and to start him on the family food now because he 'looks hungry'. His mother asks what to start with and when.",
+      patientAr: "طفل 6 شهور جه مع مامته لمتابعة النمو. بيرضع طبيعي حوالي 7 مرات في اليوم وبيزيد على نفس المنحنى. جدته قالت لأمه تدي له مية ويانسون وشوية عسل، وتبدأ تأكله أكل البيت دلوقتي لأنه \"شكله جعان\". أمه بتسأل تبدأ بإيه وامتى.",
+      vitals: [
+        {
+          label: "Age",
+          labelAr: "العمر",
+          value: "6 months"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "7.2 kg"
+        },
+        {
+          label: "Birth weight",
+          labelAr: "وزن الولادة",
+          value: "3.2 kg"
+        },
+        {
+          label: "Length",
+          labelAr: "الطول",
+          value: "66 cm"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.8 C"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "130/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "32/min"
+        },
+        {
+          label: "Feeds",
+          labelAr: "الرضعات",
+          value: "breastfeeding about 7 times a day"
+        }
+      ],
+      reasoningEn: "Six months is the age the World Health Organization names for starting complementary foods, alongside continued breastfeeding up to two years and beyond, and his growth chart says the milk is working. What he needs first is iron: the iron stores from before birth are running low around this age, so the first foods should be iron-rich, not tea, water or juice. Honey is the one thing that must wait until after twelve months, because of infant botulism, and added salt and sugar have no place in his food at all. His grandmother is not the enemy - she is feeding him the way she was taught - so the teaching has to include her.",
+      reasoningAr: "ست شهور هو العمر اللي منظمة الصحة العالمية بتسميه لبدء الأغذية التكميلية، مع استمرار الرضاعة الطبيعية لحد سنتين وأكثر، ومنحنى نموه بيقول إن اللبن شغال. اللي محتاجه الأول هو الحديد: مخزون الحديد اللي من قبل الولادة بيقل حوالي العمر ده، فأول الأكلات لازم تكون غنية بالحديد، مش شاي ولا مية ولا عصير. العسل هو الحاجة الوحيدة اللي لازم تستنى بعد 12 شهر، بسبب التسمم الوشيقي عند الرضع، والملح والسكر المضافين مالهمش مكان في أكله خالص. جدته مش العدو - هي بتأكله بالطريقة اللي اتعلمتها - فالتعليم لازم يشملها.",
+      steps: [
+        {
+          en: "Plot his weight and length on the chart and show the mother the line, because the chart answers the 'he looks hungry' question with evidence.",
+          ar: "علّم وزنه وطوله على المنحنى ووري الأم الخط، لأن المنحنى بيرد على سؤال \"شكله جعان\" بدليل."
+        },
+        {
+          en: "Check the signs of readiness: good head control, sitting with support, interest in food, and loss of the tongue-thrust reflex.",
+          ar: "اتشيك على علامات الاستعداد: تحكم كويس في الرقبة، والقعد بمساعدة، والاهتمام بالأكل، واختفاء دفع اللسان."
+        },
+        {
+          en: "Start with iron-rich foods - well cooked egg, mashed legumes, finely shredded meat, iron-fortified cereal - one new food at a time over a few days so a reaction can be traced.",
+          ar: "ابدأ بأكلات غنية بالحديد - بيض مستوي كويس، وقطاني مهروسة، ولحمة مقطعة ناعم، وحبوب مدعمة بالحديد - أكل جديد واحد كل كام يوم عشان أي تفاعل يتتبع."
+        },
+        {
+          en: "Introduce common allergens such as egg and peanut early and in a safe form, one at a time, as current guidance advises, and keep giving them if tolerated.",
+          ar: "قدّم الأكلات المسببة للحساسية الشائعة زي البيض والفول السوداني بدري وبشكل آمن، واحد في المرة، زي ما الإرشادات الحالية بتقول، وكمّل فيهم لو اتحملهم."
+        },
+        {
+          en: "Say plainly that honey waits until after twelve months, and that no salt or sugar is added to his food.",
+          ar: "قول بوضوح إن العسل بيستنى لحد بعد 12 شهر، وإن مفيش ملح ولا سكر بيتضاف لأكله."
+        },
+        {
+          en: "Keep breastfeeding on demand alongside the food, and explain that the milk is still the main source of energy at this age.",
+          ar: "خلي الرضاعة الطبيعية حسب الطلب مع الأكل، واشرح إن اللبن لسه المصدر الأساسي للطاقة في السن ده."
+        },
+        {
+          en: "Give the vitamin D supplement as your policy directs, and check it is actually being given.",
+          ar: "ادي مكمل فيتامين د زي ما سياستك بتوجه، واتأكد إنه بيتعطى فعلًا."
+        },
+        {
+          en: "Include the grandmother in the teaching, in the same language, with the reason for each rule, and give a written sheet with the first foods in it.",
+          ar: "ضمّ الجدة في التعليم، بنفس اللغة، ومع سبب كل قاعدة، وادي ورقة مكتوبة فيها أول الأكلات."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Giving honey before twelve months, which risks infant botulism.",
+          ar: "تدي عسل قبل 12 شهر، وده بيحمل خطر التسمم الوشيقي."
+        },
+        {
+          en: "Starting with tea, water or juice, which fills him without iron or energy.",
+          ar: "تبدأ بشاي أو مية أو عصير، فبيملاه بدون حديد ولا طاقة."
+        },
+        {
+          en: "Adding salt or sugar to make the food taste better.",
+          ar: "تضيف ملح أو سكر عشان الأكل يبقى ألذ."
+        },
+        {
+          en: "Stopping breastfeeding when solids start.",
+          ar: "توقف الرضاعة الطبيعية لما الأكل يبدأ."
+        },
+        {
+          en: "Giving cow's milk as a main drink before twelve months.",
+          ar: "تدي لبن بقر كمشروب أساسي قبل 12 شهر."
+        }
+      ],
+      escalate: [
+        {
+          en: "Choking - unable to breathe or cry - needs the choking steps for an infant immediately, and a suspected swallowed object with drooling or noisy breathing needs emergency review.",
+          ar: "الاختناق - مش قادر يتنفس أو يعيط - محتاج خطوات إنقاذ الرضيع فورًا، واشتباه بلع جسم مع سيلان لعاب أو تنفس بصوت محتاج مراجعة طوارئ."
+        },
+        {
+          en: "Hives, swelling of the face or lips, vomiting with breathing difficulty after a new food is an allergic reaction and needs the emergency team.",
+          ar: "أرتيكاريا، أو ورم في الوش أو الشفايف، أو ترجيع مع صعوبة تنفس بعد أكل جديد ده تفاعل تحسسي ومحتاج فريق الطوارئ."
+        },
+        {
+          en: "Weight that crosses centiles downward, or persistent vomiting or diarrhoea with fewer wet nappies, needs review for faltering growth or dehydration.",
+          ar: "وزن بينزل على المنحنى، أو ترجيع أو إسهال مستمر مع بامبرز مبلولة أقل، محتاج مراجعة لضعف النمو أو الجفاف."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is iron the first thing to think about at six months?",
+          qAr: "ليه الحديد أول حاجة نفكر فيها في ست شهور؟",
+          a: "Because the iron the baby stored before birth is largely used up by around this age, and milk alone no longer covers the need. The first foods are chosen for iron, which is why meat, legumes and fortified cereal come before fruit and juice.",
+          aAr: "لأن الحديد اللي خزنه قبل الولادة تقريبًا بيخلص حوالي العمر ده، واللبن لوحده مش بيغطي الاحتياج. أول الأكلات بتختار للحديد، وعشان كده اللحمة والقطاني والحبوب المدعمة بتيجي قبل الفاكهة والعصير."
+        },
+        {
+          q: "Why does honey wait a year?",
+          qAr: "ليه العسل بيستنى سنة؟",
+          a: "Because honey can carry botulism spores that an infant gut is not mature enough to handle, while an older child's is. It is one rule with no exceptions, even for a tiny taste.",
+          aAr: "لأن العسل ممكن يشيل جراثيم التسمم الوشيقي وأمعاء الرضيع مش ناضجة كفاية تتعامل معاها، بينما الطفل الأكبر أمعاؤه ناضجة. قاعدة ملهاش استثناء، ولا حتى دواقة صغيرة."
+        },
+        {
+          q: "Why include the grandmother in the conversation?",
+          qAr: "ليه نضم الجدة للكلام؟",
+          a: "Because she is part of what the baby eats every day, and a mother told one thing and a grandmother told nothing means the baby gets both. Teaching the whole household is what makes the plan survive at home.",
+          aAr: "لأنها جزء من اللي الطفل بياكله كل يوم، وأم اتقالها حاجة وجدة متقالهاش حاجة معناه إن الطفل بياخد الاتنين. تعليم البيت كله هو اللي بيخلي الخطة تعيش في البيت."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-014",
@@ -2896,7 +3172,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "أحل تعثر النمو ومضاعفات السمنة واضطرابات الأكل"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 2-year-old girl comes for a check-up. Her parents give her whole grapes, popcorn and pieces of hot dog while she runs around, and she has a bottle of juice in bed at night. She drinks about 500 mL of juice a day and eats little at meals. Her weight is 12 kg and her height is 86 cm, and her haemoglobin is 105.",
+      patientAr: "بنت سنتين جاية للفحص. أهلها بيدوها عنب كامل وفشار وقطع هوت دوج وهي بتجري، وعندها ببرونة عصير في السرير بالليل. بتشرب حوالي 500 مللي عصير في اليوم وبتاكل قليل في الوجبات. وزنها 12 كيلو وطولها 86، والهيموجلوبين 105.",
+      vitals: [
+        {
+          label: "Age",
+          labelAr: "العمر",
+          value: "2 years"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "12 kg"
+        },
+        {
+          label: "Height",
+          labelAr: "الطول",
+          value: "86 cm"
+        },
+        {
+          label: "Haemoglobin",
+          labelAr: "الهيموجلوبين",
+          value: "105 g/L"
+        },
+        {
+          label: "Juice intake",
+          labelAr: "كمية العصير",
+          value: "about 500 mL a day"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.9 C"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "110/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "24/min"
+        }
+      ],
+      reasoningEn: "Whole grapes, popcorn and chunks of hot dog are the classic choking foods for this age: round, compressible or hard, and the right size to lodge in a small airway. Eating while running removes the adult's chance to help. The juice has a second cost - 500 mL a day fills a small stomach, displaces food and iron, and the bedtime bottle bathes the teeth in sugar all night. Her haemoglobin of 105 fits that pattern. So the teaching is about the shape of the food, the seat at the table, and the cup instead of the bottle.",
+      reasoningAr: "العنب الكامل والفشار وقطع الهوت دوج هي أكلات الاختناق الكلاسيكية في السن ده: مستديرة، أو قابلة للانضغاط، أو صلبة، وبالحجم اللي يقف في مجرى هوا صغير. الأكل وهي بتجري بيشيل فرصة الكبير إنه يساعد. والعصير له تمن تاني - 500 مللي في اليوم بيملا معدة صغيرة، وبياخد مكان الأكل والحديد، والببرونة بالليل بتغسل السنان بالسكر طول الليل. هيموجلوبين 105 مناسب للنمط ده. فالتعليم عن شكل الأكل، والقعدة على الترابيزة، والكوباية بدل الببرونة.",
+      steps: [
+        {
+          en: "Plot her weight and height and look at the trend rather than one point, then take a 24-hour food and drink recall.",
+          ar: "علّم وزنها وطولها وبص على الاتجاه مش نقطة واحدة، وبعدها خد استرجاع أكل وشرب 24 ساعة."
+        },
+        {
+          en: "Go through the choking foods in her own kitchen: grapes cut lengthways into quarters, no whole nuts or popcorn at this age, hot dog and sausage cut lengthways then small, and no hard raw carrot or whole cherry tomatoes.",
+          ar: "عدّي على أكلات الاختناق في مطبخها هي: العنب يتقطع طولي لأربع، ومفيش مكسرات كاملة ولا فشار في السن ده، والهوت دوج والسجق يتقطع طولي وبعدين صغير، ومفيش جزر نيء صلب ولا طماطم شيري كاملة."
+        },
+        {
+          en: "Set the rule that she eats sitting down, supervised, and never while running, walking or in the car.",
+          ar: "حدد القاعدة إنها تاكل قاعدة، تحت مراقبة، ومش وهي بتجري أو بتمشي أو في العربية."
+        },
+        {
+          en: "Limit juice to a small cup with a meal - commonly no more than about 120 mL a day at this age - and give water between meals instead.",
+          ar: "حدد العصير بكوباية صغيرة مع وجبة - عادة مش أكتر من حوالي 120 مللي في اليوم في السن ده - وادي مية بين الوجبات."
+        },
+        {
+          en: "Stop the bedtime bottle and move to a cup, and explain the dental reason as well as the appetite reason.",
+          ar: "وقّف ببرونة النوم وانتقل لكوباية، واشرح السبب السني زي سبب الشهية."
+        },
+        {
+          en: "Offer iron-rich foods at meals and a fruit or vegetable with vitamin C to help absorption, and give the iron supplement if one is prescribed.",
+          ar: "قدّم أكلات غنية بالحديد في الوجبات وفاكهة أو خضار فيها فيتامين سي للمساعدة في الامتصاص، وادي مكمل الحديد لو اتكتب."
+        },
+        {
+          en: "Record the plan, the choking changes and the juice limit, and book the follow-up to recheck the haemoglobin.",
+          ar: "سجّل الخطة وتغييرات الاختناق وحد العصير، واحجز المتابعة لإعادة الهيموجلوبين."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Cutting grapes in half across, which still leaves a round shape that can block an airway.",
+          ar: "تقطع العنب نصين بالعرض، وده لسه بيسيب شكل مستدير ممكن يسد مجرى الهوا."
+        },
+        {
+          en: "Leaving popcorn and whole nuts in reach because she is 'old enough to chew'.",
+          ar: "تسيب الفشار والمكسرات الكاملة في متناولها لأنها \"كبرت وبقت تمضغ\"."
+        },
+        {
+          en: "Allowing juice through the day and at bedtime in a bottle.",
+          ar: "تسمح بالعصير طول اليوم وبالببرونة في السرير."
+        },
+        {
+          en: "Assuming the low haemoglobin is thalassaemia before looking at the juice and the food.",
+          ar: "تفترض إن الهيموجلوبين الواطي ثلاسيميا قبل ما تبص على العصير والأكل."
+        },
+        {
+          en: "Telling the parents to stop all snacks, which makes the child hungry and the advice impossible to keep.",
+          ar: "تقول للأهل يوقفوا كل السناكس، فالطفلة تجوع والنصيحة تبقى مستحيلة."
+        }
+      ],
+      escalate: [
+        {
+          en: "A choking episode where she cannot breathe, cry or cough needs the choking steps for a child immediately and emergency help.",
+          ar: "نوبة اختناق مش قادرة تتنفس أو تعيط أو تكح محتاجة خطوات إنقاذ الطفل فورًا ومساعدة طوارئ."
+        },
+        {
+          en: "Drooling, noisy breathing or refusal to swallow after a possible swallowed object needs emergency review.",
+          ar: "سيلان لعاب، أو تنفس بصوت، أو رفض البلع بعد بلع جسم محتمل محتاج مراجعة طوارئ."
+        },
+        {
+          en: "Weight crossing centiles downward, or a haemoglobin that keeps falling, needs review rather than more diet advice.",
+          ar: "وزن بينزل على المنحنى، أو هيموجلوبين بيفضل ينزل، محتاج مراجعة مش نصايح أكل أكتر."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why is the shape of the food more important than the amount?",
+          qAr: "ليه شكل الأكل أهم من كميته؟",
+          a: "Because a small round piece can block a small airway completely, while a large soft piece usually cannot. Cutting grapes lengthways and quartering them changes the shape, which is the risk.",
+          aAr: "لأن قطعة صغيرة مستديرة ممكن تسد مجرى هوا صغير تمامًا، بينما قطعة كبيرة طرية عادة لأ. تقطيع العنب طولي وتقسيمه لأربع بيغيّر الشكل، وهو الخطر."
+        },
+        {
+          q: "How does 500 mL of juice a day cause a low haemoglobin?",
+          qAr: "إزاي 500 مللي عصير في اليوم بيعمل هيموجلوبين واطي؟",
+          a: "By displacement: it fills the stomach with sugar water so she eats less food, including the iron-rich food she needs. The bedtime bottle adds the dental harm on top.",
+          aAr: "بالإحلال: بيملا المعدة بماية بسكر فبتاكل أكل أقل، بما فيه الأكل الغني بالحديد اللي محتاجاه. والببرونة بالليل بتضيف الضرر السني فوق كده."
+        },
+        {
+          q: "Why keep some snacks in the plan?",
+          qAr: "ليه نسيب سناكس في الخطة؟",
+          a: "Because a plan that removes everything fails at home. The safe swaps - soft fruit cut small, yogurt, cheese - keep her eating while the dangerous shapes go.",
+          aAr: "لأن خطة بتشيل كل حاجة بتفشل في البيت. البدائل الآمنة - فاكهة طرية مقطعة صغير، زبادي، جبنة - بتخليها تاكل والأشكال الخطرة تمشي."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-015",
@@ -2996,7 +3406,141 @@ export const LEVEL_07_CONTENT: Lesson[] = [
           "خطط للدعم المجتمعي عند الخروج"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "An 82-year-old woman who lives alone is brought in confused and weak. She says she is never thirsty, so she does not bother drinking. She is on furosemide, eats one small meal a day, and has not been out to shop for a week. Her sodium is 150, her urea is high and her urine is dark and scanty. Her blood pressure is 118/70 lying and 98/60 standing.",
+      patientAr: "سيدة 82 سنة عايشة لوحدها اتقبلت بتشوش وضعف. بتقول عمرها ما بتحس بالعطش فمش بتتعب نفسها تشرب. بتاخد فوروسيميد، وبتاكل وجبة صغيرة واحدة في اليوم، ومخرجتش تشتري من اسبوع. الصوديوم 150، واليوريا عالية، وبولها غامق وقليل. الضغط 118/70 مستلقية و98/60 واقفة.",
+      vitals: [
+        {
+          label: "Sodium",
+          labelAr: "الصوديوم",
+          value: "150 mmol/L"
+        },
+        {
+          label: "Urea",
+          labelAr: "اليوريا",
+          value: "high"
+        },
+        {
+          label: "Urine",
+          labelAr: "البول",
+          value: "dark, scanty"
+        },
+        {
+          label: "BP lying",
+          labelAr: "الضغط مستلقية",
+          value: "118/70 mmHg"
+        },
+        {
+          label: "BP standing",
+          labelAr: "الضغط واقفة",
+          value: "98/60 mmHg"
+        },
+        {
+          label: "Pulse",
+          labelAr: "النبض",
+          value: "92/min"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "48 kg"
+        },
+        {
+          label: "Temperature",
+          labelAr: "الحرارة",
+          value: "36.9 C"
+        }
+      ],
+      reasoningEn: "Thirst sensation falls with age, and some medicines blunt it further, so an older adult can be short of fluid without ever feeling thirsty. Her high sodium, high urea, dark scanty urine and postural drop are dehydration with a real fall risk, and the confusion is part of it rather than a separate dementia diagnosis. She also has the other half of the older adult's problem: she needs fewer calories but the same vitamins, minerals and protein, so one small meal a day leaves her short on everything except fluid loss. The plan is drinking by schedule rather than by thirst, and small frequent nourishing food.",
+      reasoningAr: "حاسة العطش بتقل مع السن، وبعض الأدوية بتخدرها أكتر، فكبير السن ممكن يكون ناقص سوائل ومش حاسس بالعطش أبدًا. صوديومها العالي ويوريتها العالية وبولها الغامق القليل ونزول ضغطها بالوقوف = جفاف مع خطر وقوع حقيقي، والتشوش جزء منه مش تشخيص خرف منفصل. وعندها النص التاني من مشكلة الكبير: محتاجة سعرات أقل ونفس الفيتامينات والمعادن والبروتين، فوجبة صغيرة واحدة في اليوم بتسيبها ناقصة كل حاجة ما عدا فقد السوائل. الخطة شرب بجدول مش بالعطش، وأكل مغذي صغير متكرر.",
+      steps: [
+        {
+          en: "Assess hydration properly: postural blood pressure, mucous membranes, urine colour and output, skin turgor with the caveat that older skin is less reliable, and daily weight.",
+          ar: "قيّم الجفاف صح: ضغط واقفة ومستلقية، والأغشية المخاطية، ولون البول وكميته، ومرونة الجلد مع ملاحظة إن جلد الكبار أقل موثوقية، والوزن اليومي."
+        },
+        {
+          en: "Report the sodium of 150 with the confusion and the postural drop to the doctor, and get the fluid plan and the rate of correction written, because sodium is corrected slowly.",
+          ar: "بلّغ الطبيب بصوديوم 150 مع التشوش ونزول الضغط، وخد خطة السوائل وسرعة التصحيح مكتوبة، لأن الصوديوم بيتصحح ببطء."
+        },
+        {
+          en: "Offer drinks by the clock rather than waiting for her to ask: small amounts often, at set times, in a cup she can hold, within reach, and warm drinks count too.",
+          ar: "قدّم السوائل بالساعة بدل ما تستنى تطلب: كميات صغيرة متكررة، في أوقات محددة، في كوباية تقدر تشيلها، في متناول إيدها، والمشروبات السخنة بتحسب كمان."
+        },
+        {
+          en: "Check swallowing and mouth care, because a dry mouth makes drinking unpleasant and a swallow problem makes it unsafe.",
+          ar: "اتشيك على البلع والعناية بالفم، لأن الفم الناشف بيخلي الشرب وحش ومشكلة البلع بتخليه غير آمن."
+        },
+        {
+          en: "Review her medicines with the prescriber, starting with the diuretic and anything that causes fluid loss or confusion, and ask whether the dose still fits her.",
+          ar: "راجع أدويتها مع الطبيب، وابدأ بالمدر وأي حاجة بتعمل فقد سوائل أو تشوش، واسأل إذا كانت الجرعة لسه مناسبة لها."
+        },
+        {
+          en: "Build her food around small energy-dense meals with protein at each one, plus the vitamin D and calcium her protocol calls for, and involve the dietitian.",
+          ar: "ابني أكلها على وجبات صغيرة مركزة الطاقة ومعاها بروتين في كل وجبة، مع فيتامين د والكالسيوم اللي بروتوكولها بيطلبهما، وضمّ الأخصائي."
+        },
+        {
+          en: "Record intake and output, weight and the postural readings, and hand over the schedule so the drinking does not stop at the shift change.",
+          ar: "سجّل المدخول والمخرج والوزن وقراءات الوقوف، وسلّم الجدول عشان الشرب ما يقفش عند تغيير الوردية."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Waiting for her to say she is thirsty before offering a drink.",
+          ar: "تستنى تقول إنها عطشانة قبل ما تعرض عليها شرب."
+        },
+        {
+          en: "Giving a large volume at once, which she cannot finish and which does not correct the deficit.",
+          ar: "تدي كمية كبيرة مرة واحدة، فمش تقدر تخلصها والنقص ما بيتصلحش."
+        },
+        {
+          en: "Deciding the confusion is dementia before correcting the sodium and the fluid.",
+          ar: "تقرر إن التشوش خرف قبل تصحيح الصوديوم والسوائل."
+        },
+        {
+          en: "Leaving the diuretic unchanged because it was prescribed by someone else.",
+          ar: "تسيب المدر زي ما هو لأنه مكتوب من حد تاني."
+        },
+        {
+          en: "Putting a jug of water out of reach 'so she does not spill it'.",
+          ar: "تحط كوباية المية بعيد \"عشان ما تكبش\"."
+        }
+      ],
+      escalate: [
+        {
+          en: "A sodium above 150, or a rapid change in sodium, needs medical review the same shift, because correction has to be slow and monitored.",
+          ar: "صوديوم فوق 150، أو تغير سريع في الصوديوم، محتاج مراجعة طبية في نفس الشيفت، لأن التصحيح لازم يكون بطيء ومتابع."
+        },
+        {
+          en: "A postural drop with fainting, chest pain or a systolic below 90 needs the prescriber now.",
+          ar: "نزول ضغط بالوقوف مع إغماء أو ألم صدر أو انقباضي أقل من 90 محتاج الطبيب حالًا."
+        },
+        {
+          en: "Very low urine output with dark urine, a rising creatinine or worsening confusion means the dehydration is not corrected and needs escalation.",
+          ar: "بول قليل جدًا وغامق، أو كرياتينين بيزيد، أو تشوش بيسوء معناه الجفاف مش بيتصلح ومحتاج تصعيد."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why can you not rely on thirst in an older adult?",
+          qAr: "ليه ما تعتمدش على العطش في كبير السن؟",
+          a: "Because the thirst response weakens with age and some medicines blunt it further, so the sensation arrives late or not at all. Drinking has to be scheduled and offered, not requested.",
+          aAr: "لأن استجابة العطش بتضعف مع السن وبعض الأدوية بتخدرها أكتر، فالإحساس بييجي متأخر أو مبيجيش خالص. الشرب لازم يتجدول ويتعرض، مش يتطلب."
+        },
+        {
+          q: "Why is the confusion part of the dehydration and not a separate diagnosis?",
+          qAr: "ليه التشوش جزء من الجفاف ومش تشخيص منفصل؟",
+          a: "Because her sodium is 150, her urine is dark and scanty and her pressure drops on standing, and confusion is a recognised effect of exactly that. Correct the cause first, then judge what is left.",
+          aAr: "لأن صوديومها 150 وبولها غامق وقليل وضغطها بينزل بالوقوف، والتشوش تأثير معروف للده بالظبط. صلّح السبب الأول وبعدها احكم على اللي فاضل."
+        },
+        {
+          q: "What does 'fewer calories, same nutrients' mean for her plate?",
+          qAr: "\"سعرات أقل ونفس المغذيات\" معناها ايه في طبقها؟",
+          a: "Smaller portions of food chosen for what they carry: protein at each meal, vegetables and fruit, dairy or a fortified drink, and supplements where the protocol says so - not a smaller version of an empty meal.",
+          aAr: "حصص أصغر من أكل متختار على اللي بيشيله: بروتين في كل وجبة، وخضار وفاكهة، وألبان أو مشروب مدعم، ومكملات حيث البروتوكول بيقول - مش نسخة أصغر من وجبة فاضية."
+        }
+      ]
+    }
   },
   {
     id: "NV-L07-016",
