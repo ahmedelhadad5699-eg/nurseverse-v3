@@ -103,7 +103,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "أصلح التمزق بتسميته"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 34-year-old woman is admitted to the mental health unit after an overdose. On her first evening she stays in her room, refuses to join the group and says there is no point talking to anyone. She has been admitted twice before and says the staff always give up on her.",
+      patientAr: "ست 34 سنة متحجزة في قسم الصحة النفسية بعد جرعة زيادة. أول ليلة بتفضل في أوضتها، بترفض تنزل الجروب، وبتقول مفيش فايدة من الكلام مع أي حد. اتججزت مرتين قبل كده وبتقول إن الطاقم دايمًا بيسيبها.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.7 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "88/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "18/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Mood",
+          labelAr: "المزاج",
+          value: "low, hopeless"
+        },
+        {
+          label: "Risk",
+          labelAr: "الخطورة",
+          value: "no current plan stated"
+        },
+        {
+          label: "Sleep",
+          labelAr: "النوم",
+          value: "not sleeping"
+        },
+        {
+          label: "Appetite",
+          labelAr: "الشهية",
+          value: "not eating since admission"
+        }
+      ],
+      reasoningEn: "The therapeutic relationship is the treatment in mental health nursing, and it is built from the first shift by being reliable, honest and predictable rather than by being friendly or by reassuring her that everything will be fine. Her expectation that staff give up is the thing to work against: the same nurse, at the same times, saying what will happen and then doing it. The boundary is part of the relationship, not against it: what the nurse will and will not do is said clearly and kindly, and the risk assessment is done and repeated because an overdose brought her here. Nothing is promised that cannot be kept, and what she says is recorded and handed over, because the relationship is with the team and not only with one person.",
+      reasoningAr: "العلاقة العلاجية هي العلاج في تمريض الصحة النفسية، وبتتبني من أول وردية بالثبات والصدق والانتظام مش بالود ولا بتطمينها إن كل حاجة هتبقى تمام. توقعها إن الطاقم بيسيبها هو اللي بنشتغل ضده: نفس الممرضة، في نفس الأوقات، بتقول هيحصل ايه وبعدين بتعمله. الحدود جزء من العلاقة مش ضدها: اللي الممرضة هتعمله واللي مش هتعمله بيتقال بوضوح وبلطف، وتقييم الخطورة بيتعمل وبيتكرر لأن جرعة زيادة هي اللي جابتها. مفيش وعود مش ممكن الوفاء بيها، واللي بتقوله بيتسجل وبيتسلّم، لأن العلاقة مع الفريق مش مع شخص واحد.",
+      steps: [
+        {
+          en: "Introduce yourself by name and role, say what will happen on this shift and when, and record what she was told.",
+          ar: "عرّف نفسك باسمك ودورك، وقول هيحصل ايه في الوردية دي وامتى، وسجّل اللي اتقالها."
+        },
+        {
+          en: "Assess and record the risk directly: the thoughts of suicide, any plan, the means and any previous attempt.",
+          ar: "قيّم وسجّل الخطورة مباشرة: أفكار الانتحار، وأي خطة، والوسيلة، وأي محاولة قبل كده."
+        },
+        {
+          en: "Record what she says in her own words, and record what she refuses as well as what she accepts.",
+          ar: "سجّل اللي بتقوله بكلامها، وسجّل اللي بترفضه زي اللي بتقبله."
+        },
+        {
+          en: "Say the boundaries plainly: what you can do, what you cannot, and what happens if she asks for something outside them, and record it.",
+          ar: "قول الحدود بوضوح: تقدر تعمل ايه، ومش تقدر تعمل ايه، وبيحصل ايه لو طلبت حاجة برّاها، وسجّله."
+        },
+        {
+          en: "Keep the times you said you would come back, and record each contact with the time.",
+          ar: "التزم بالأوقات اللي قلت هترجع فيها، وسجّل كل تواصل بوقته."
+        },
+        {
+          en: "Do not promise confidentiality you cannot keep, and tell her who is told what and why, and record it.",
+          ar: "ما توعدش بسرية مش قادر تحفظها، وقولها مين هيتقاله ايه وليه، وسجّله."
+        },
+        {
+          en: "Report the risk and her state to the nurse in charge the same shift and record who was told and when.",
+          ar: "بلّغ مسؤول الوردية بالخطورة وحالتها نفس الوردية وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Hand over in writing what she said, what was agreed and what she refused, so the next shift continues rather than restarts.",
+          ar: "سلّم مكتوب اللي قالته، واللي اتفق عليه، واللي رفضته، عشان الوردية الجاية تكمّل مش تبدأ من الأول."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Promising her that everything will be fine.",
+          ar: "توعدها إن كل حاجة هتبقى تمام."
+        },
+        {
+          en: "Promising that nothing she says will be shared.",
+          ar: "توعد إن مفيش حاجة هتقولها هتتشارك."
+        },
+        {
+          en: "Spending the shift in the office and reading the notes instead of meeting her.",
+          ar: "تقضي الوردية في المكتب وتقرا الملفات بدل ما تقابلها."
+        },
+        {
+          en: "Telling her she is attention-seeking.",
+          ar: "تقولها إنها بتلفت النظر."
+        },
+        {
+          en: "Changing the nurse every shift to see how she responds.",
+          ar: "تغير الممرضة كل وردية عشان تشوف بترد ازاي."
+        }
+      ],
+      escalate: [
+        {
+          en: "A stated plan, the means available, a previous attempt or a wish to die needs immediate senior mental health review and observation at the level the protocol sets.",
+          ar: "خطة معلنة، أو وسيلة متاحة، أو محاولة قبل كده، أو رغبة في الموت، محتاجة مراجعة صحة نفسية senior فورية ومراقبة بالمستوى اللي البروتوكول بيحدده."
+        },
+        {
+          en: "Refusing food and fluids for the period the protocol sets, or not sleeping at all, needs the doctor the same shift.",
+          ar: "رفض الأكل والشرب للفترة اللي البروتوكول بيحددها، أو عدم نوم خالص، محتاج الطبيب نفس الوردية."
+        },
+        {
+          en: "Any sign of withdrawal, agitation or a physical deterioration needs immediate medical review, because the admission does not exclude physical illness.",
+          ar: "أي علامة انسحاب، أو هياج، أو تدهور جسدي محتاجة مراجعة طبية فورية، لأن الحجز النفسي مش بيمنع المرض الجسدي."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why won't you just tell me it will be alright?",
+          qAr: "ليه مش هتقولي إن كل حاجة هتبقى تمام؟",
+          a: "Because I do not know that, and if I said it you would have no reason to believe anything else I tell you. What I can say is what will happen on this shift and that I will be here at the times I said.",
+          aAr: "لأني مش عارف ده، ولو قلته مش هيكون عندك سبب تصدقي أي حاجة تانية أقولها. اللي أقدر أقوله هو هيحصل ايه في الوردية دي وإني هكون موجودة في الأوقات اللي قلتها."
+        },
+        {
+          q: "You'll give up on me like the others.",
+          qAr: "هتسيبوني زي الباقيين.",
+          a: "That has happened before and it is why you expect it. What I can do is be here at the times I said and tell you when something changes, and that is written down so the next shift knows it too.",
+          aAr: "ده حصل قبل كده وعشان كده بتتوقعيه. اللي أقدر أعمله إني أكون موجودة في الأوقات اللي قلتها وأقولك لما فيه حاجة تتغير، وده مكتوب عشان الوردية الجاية تعرفه كمان."
+        },
+        {
+          q: "If I tell you something, who else hears it?",
+          qAr: "لو قلتلك حاجة، مين هيسمعها؟",
+          a: "Your care team, because they need it to keep you safe, and I will tell you when I am sharing something and why. If there is a risk to your safety, that is shared whether or not you agree.",
+          aAr: "فريق رعايتك، لأنهم محتاجينها عشان أمانك، وهقولك لما أشارك حاجة وليه. لو فيه خطر على أمانك، ده بيتشارك سواء وافقتي أو لأ."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-002",
@@ -203,7 +341,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "اسأل مباشرة عن الانتحار والإساءة"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 45-year-old man with depression has been silent for most of the interview. He answers in single words, looks at the floor, and says he does not know why he is here. The nurse has twenty minutes and needs to assess his risk.",
+      patientAr: "راجل 45 سنة عنده اكتئاب ساكت معظم المقابلة. بيرد بكلمة واحدة، وبيبص في الأرض، وبيقول مش عارف هو هنا ليه. الممرضة عندها 20 دقيقة ومحتاجة تقيّم خطورته.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.6 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "76/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "16/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "99% on air"
+        },
+        {
+          label: "Speech",
+          labelAr: "الكلام",
+          value: "single words, slow"
+        },
+        {
+          label: "Eye contact",
+          labelAr: "التواصل البصري",
+          value: "avoided"
+        },
+        {
+          label: "Affect",
+          labelAr: "التأثير",
+          value: "flat"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "68 kg, down 6 kg in 2 months"
+        }
+      ],
+      reasoningEn: "Therapeutic communication is not a friendly chat: it is a set of skills used for a purpose, and here the purpose is to get enough to assess the risk in twenty minutes. Open questions, silence that is allowed to sit, reflecting back what he says and asking about the feeling rather than the fact are what move a silent patient, and closed questions used one after another produce the single words he is already giving. Silence from the nurse is a technique, not a gap to fill: it gives him time to say the next thing. The risk question is asked directly and early, and what he says is recorded in his words, and the weight loss is asked about as part of the assessment because it can be the depression and it can be something else.",
+      reasoningAr: "التواصل العلاجي مش دردشة ودية: هو مجموعة مهارات بتتستخدم لغرض، وهنا الغرض إننا نجيب اللي يكفي لتقييم الخطورة في 20 دقيقة. الأسئلة المفتوحة، والسكوت اللي بيتساب، وإعادة اللي بيقوله، والسؤال عن الإحساس مش عن الحقيقة، هي اللي بتحرك مريض ساكت، والأسئلة المغلقة ورا بعضها بتطلع الكلمات الواحدة اللي هو أصلًا بيديها. سكوت الممرضة تقنية مش فراغ لازم يتملى: بيديه وقت يقول اللي بعده. سؤال الخطورة بيتسال مباشرة وبدري، واللي بيقوله بيتسجل بكلامه، والنزول في الوزن بيتسال عنه كجزء من التقييم لأنه ممكن يكون الاكتئاب وممكن يكون حاجة تانية.",
+      steps: [
+        {
+          en: "Start with an open question that cannot be answered in one word, and record what he says.",
+          ar: "ابدأ بسؤال مفتوح مش ممكن يترد عليه بكلمة، وسجّل اللي بيقوله."
+        },
+        {
+          en: "Allow the silence after he stops, and record what he said when he started again.",
+          ar: "اسيب السكوت بعد ما يسكت، وسجّل قال ايه لما بدأ تاني."
+        },
+        {
+          en: "Reflect back the feeling you heard rather than the fact, and record his response.",
+          ar: "اعكس الإحساس اللي سمعته مش الحقيقة، وسجّل ردّه."
+        },
+        {
+          en: "Ask the risk question directly and early, and record his answer in his own words.",
+          ar: "اسأل سؤال الخطورة مباشرة وبدري، وسجّل إجابته بكلامه."
+        },
+        {
+          en: "Ask about the sleep, the appetite, the weight loss and the interest in things, and record the answers and the numbers.",
+          ar: "اسأل عن النوم والشهية ونزول الوزن والاهتمام بالحاجات، وسجّل الإجابات والأرقام."
+        },
+        {
+          en: "Avoid stacking closed questions and avoid asking why he feels that way, and record what was used instead.",
+          ar: "ابعد عن الأسئلة المغلقة المتتابعة وعن سؤال ليه حاسس كده، وسجّل اللي استخدمته بدلها."
+        },
+        {
+          en: "Record the interview in his words, with the quotes, and record what was not answered.",
+          ar: "سجّل المقابلة بكلامه، بالاقتباسات، وسجّل اللي ما اتردش عليه."
+        },
+        {
+          en: "Report the risk and the weight loss to the doctor and record who was told and when.",
+          ar: "بلّغ الطبيب بالخطورة ونزول الوزن وسجّل مين اتبلغ وامتى."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Filling every silence with another question.",
+          ar: "تملى كل سكوت بسؤال تاني."
+        },
+        {
+          en: "Asking why he is depressed.",
+          ar: "تسأل ليه هو مكتئب."
+        },
+        {
+          en: "Asking twenty closed questions in a row.",
+          ar: "تسأل عشرين سؤال مغلق ورا بعض."
+        },
+        {
+          en: "Telling him other people have it worse.",
+          ar: "تقول له ناس تانية حالتها أسوأ."
+        },
+        {
+          en: "Leaving the risk question out because he is quiet.",
+          ar: "تسيب سؤال الخطورة لأنه ساكت."
+        }
+      ],
+      escalate: [
+        {
+          en: "A direct answer about suicide, a plan or a means needs immediate senior review and observation at the protocol's level.",
+          ar: "إجابة مباشرة عن الانتحار، أو خطة، أو وسيلة، محتاجة مراجعة senior فورية ومراقبة بمستوى البروتوكول."
+        },
+        {
+          en: "A weight loss above the protocol's limit, or refusing food and fluids, needs the doctor the same shift.",
+          ar: "نزول وزن فوق حد البروتوكول، أو رفض الأكل والشرب، محتاج الطبيب نفس الوردية."
+        },
+        {
+          en: "A patient who becomes agitated, or who stops responding altogether, needs immediate review.",
+          ar: "مريض بقى هيّج، أو بطّل يستجيب خالص، محتاج مراجعة فورية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why don't you just ask me straight if I want to die?",
+          qAr: "ليه مش بتسألني على طول إذا كنت عايز أموت؟",
+          a: "I will ask straight, because a direct question is what gets an honest answer. I asked it at the start and it is written down in your words.",
+          aAr: "هسأل على طول، لأن السؤال المباشر هو اللي بيجيب إجابة صادقة. سألته في الأول ومكتوب بكلامك."
+        },
+        {
+          q: "Why are you sitting there saying nothing?",
+          qAr: "بتقعد ساكتة ليه؟",
+          a: "Because the silence gives you room to say the next thing, and it is not me waiting to catch you out. You can take the time.",
+          aAr: "لأن السكوت بيديك مساحة تقول اللي بعده، وهو مش أنا مستنية أمسك عليك حاجة. خد وقتك."
+        },
+        {
+          q: "Does this go in my file?",
+          qAr: "ده بيتحط في ملفي؟",
+          a: "Yes, in your words, because the team needs it to care for you properly, and you can ask to see what was written.",
+          aAr: "أيوه، بكلامك، لأن الفريق محتاجه عشان يرعاك صح، وينفع تطلب تشوف اللي اتكتب."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-003",
@@ -304,7 +580,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "اختم بتقييم خطر صريح"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 28-year-old man is brought by his brother because he has not slept for four nights, is talking fast and says the neighbours are putting messages through the walls. He has stopped his medication two weeks ago. He is pacing and cannot sit still.",
+      patientAr: "راجل 28 سنة جابه أخوه لأنه مانامش 4 ليالي، وبيتكلم بسرعة، وبيقول إن الجيران بيبعتوا له رسايل من الحيطة. وقف دواه من أسبوعين. بيمشي رايح جاي ومش قادر يقعد.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "37.1 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "104/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Sleep",
+          labelAr: "النوم",
+          value: "none for 4 nights"
+        },
+        {
+          label: "Speech",
+          labelAr: "الكلام",
+          value: "fast, hard to interrupt"
+        },
+        {
+          label: "Insight",
+          labelAr: "البصيرة",
+          value: "believes the messages are real"
+        },
+        {
+          label: "Agitation",
+          labelAr: "الهياج",
+          value: "pacing, cannot sit"
+        }
+      ],
+      reasoningEn: "The mental state examination is done in a set order so that nothing is missed: the appearance and behaviour, the speech, the mood and affect, the thought and its content, the perception, the cognition, the insight and the risk. Here the picture is four nights without sleep, fast speech that is hard to interrupt, agitation and a fixed belief that the neighbours are sending messages, with the medication stopped two weeks ago, and the risk is both to himself and to others. The examination is recorded in what he does and says rather than in a diagnosis, and the questions are short and calm because a fast, agitated patient cannot follow a long one. The physical causes are looked for too, because no sleep, a fast pulse and agitation can also be something physical.",
+      reasoningAr: "فحص الحالة الذهنية بيتعمل بترتيب ثابت عشان مفيش حاجة تتفوت: المظهر والسلوك، والكلام، والمزاج والتأثير، والتفكير ومحتواه، والإدراك الحسي، والوظائف المعرفية، والبصيرة، والخطورة. هنا الصورة أربع ليالي بدون نوم، وكلام سريع صعب مقاطعته، وهياج، واعتقاد ثابت إن الجيران بيبعتوا رسايل، مع وقف الدوا من أسبوعين، والخطورة على نفسه وعلى غيره. الفحص بيتسجل باللي بيعمله وبيقوله مش بتشخيص، والأسئلة قصيرة وهادية لأن مريض سريع وهياج مش قادر يتابع سؤال طويل. الأسباب الجسدية بتتفحص كمان، لأن عدم النوم والنبض السريع والهياج ممكن يكونوا حاجة جسدية.",
+      steps: [
+        {
+          en: "Record the appearance and behaviour, the speech, the mood, the thought content, the perception, the cognition, the insight and the risk, in that order, and record what you observed.",
+          ar: "سجّل المظهر والسلوك، والكلام، والمزاج، ومحتوى التفكير، والإدراك الحسي، والوظائف المعرفية، والبصيرة، والخطورة، بالترتيب ده، وسجّل اللي شفته."
+        },
+        {
+          en: "Keep the questions short, in a calm voice, at his eye level, and record how he responded.",
+          ar: "خلّي الأسئلة قصيرة، بصوت هادي، في مستوى عينه، وسجّل استجابته."
+        },
+        {
+          en: "Ask what the messages say and what he thinks he should do about them, without arguing, and record his words.",
+          ar: "اسأله الرسايل بتقول ايه وبيعمل ايه بشأنها، بدون جدال، وسجّل كلامه."
+        },
+        {
+          en: "Assess and record the risk to himself and to others, and the risk from the neighbours, directly.",
+          ar: "قيّم وسجّل الخطورة على نفسه وعلى غيره، والخطورة من الجيران، مباشرة."
+        },
+        {
+          en: "Check and record the physical observations, the temperature and the hydration, and report the fast pulse and the sleeplessness.",
+          ar: "افحص وسجّل العلامات الجسدية والحرارة والترطيب، وبلّغ عن النبض السريع وعدم النوم."
+        },
+        {
+          en: "Report the stopped medication and the findings to the doctor at once, and record who was told and when.",
+          ar: "بلّغ الطبيب بوقف الدوا والنتائج فورًا، وسجّل مين اتبلغ وامتى."
+        },
+        {
+          en: "Reduce the stimulation around him and keep him in sight at the level the protocol sets, and record what was done.",
+          ar: "قلل المثيرات حواليه وخلّيه في النظر بالمستوى اللي البروتوكول بيحدده، وسجّل اللي اتعمل."
+        },
+        {
+          en: "Record the examination and the plan and hand over, so the next shift has the baseline to compare against.",
+          ar: "سجّل الفحص والخطة وسلّم، عشان الوردية الجاية يكون عندها الأساس اللي تقارن بيه."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Arguing with him about the messages.",
+          ar: "تجادله في الرسايل."
+        },
+        {
+          en: "Recording a diagnosis instead of what he said and did.",
+          ar: "تسجّل تشخيص بدل اللي قاله وعمله."
+        },
+        {
+          en: "Asking long questions and expecting detailed answers.",
+          ar: "تسأل أسئلة طويلة وتستنى إجابات مفصلة."
+        },
+        {
+          en: "Leaving out the physical observations.",
+          ar: "تسيب العلامات الجسدية."
+        },
+        {
+          en: "Not asking about risk to others.",
+          ar: "ما تسألش عن الخطورة على غيره."
+        }
+      ],
+      escalate: [
+        {
+          en: "A threat to a named person, or a belief that someone is going to be harmed, needs immediate senior review and the security measures the protocol names.",
+          ar: "تهديد لشخص معين، أو اعتقاد إن حد هيتأذى، محتاج مراجعة senior فورية وإجراءات الأمان اللي البروتوكول بيسميها."
+        },
+        {
+          en: "A temperature above the protocol's limit, severe agitation or a change in consciousness needs urgent medical review, because it can be physical.",
+          ar: "حرارة فوق حد البروتوكول، أو هياج شديد، أو تغير في الوعي، محتاج مراجعة طبية عاجلة، لأنه ممكن يكون جسدي."
+        },
+        {
+          en: "Refusing fluids, or not passing urine, needs the doctor the same shift.",
+          ar: "رفض السوائل، أو عدم التبول، محتاج الطبيب نفس الوردية."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Why are you writing all that down?",
+          qAr: "بتكتب كل ده ليه؟",
+          a: "So the team sees what I saw and what you told me, in your words, and so the next shift can tell whether anything has changed.",
+          aAr: "عشان الفريق يشوف اللي شفته واللي قلته، بكلامك، وعشان الوردية الجاية تعرف إذا كان فيه حاجة اتغيرت."
+        },
+        {
+          q: "You don't believe me about the messages.",
+          qAr: "إنت مش مصدقني في الرسايل.",
+          a: "I am not arguing about whether they are real. I am asking what they say and what you want to do, because that is what I need to keep you and the people around you safe.",
+          aAr: "أنا مش بجادل إذا كانت حقيقية. بسأل بتقول ايه وعايز تعمل ايه، لأن ده اللي محتاجه عشان أحافظ عليك وعلى الناس حواليك."
+        },
+        {
+          q: "Why are you asking about my body when this is my head?",
+          qAr: "بتسأل عن جسمي ليه والموضوع في دماغي؟",
+          a: "Because not sleeping, a fast pulse and agitation can come from a physical cause as well, and that has to be ruled out before anything else.",
+          aAr: "لأن عدم النوم والنبض السريع والهياج ممكن يجوا من سبب جسدي كمان، ولازم يتستبعد قبل أي حاجة تانية."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-004",
@@ -404,7 +818,145 @@ export const LEVEL_12_CONTENT: Lesson[] = [
           "أهداف وظيفية لا قلق صفري"
         ]
       }
-    ]
+    ],
+    caseStudy: {
+      patient: "A 22-year-old woman is seen in the clinic for anxiety. She describes constant worry about her family, her work and her health for eight months. She cannot sleep, has muscle tension and headaches, and has stopped going out. She has no thoughts of harming herself.",
+      patientAr: "ست 22 سنة في العيادة بسبب قلق. بتوصف قلق مستمر على أهلها وشغلها وصحتها من 8 شهور. مش بتنام، وعندها شد عضلي وصداع، وبطّلت تخرج. مفيش أفكار إيذاء لنفسها.",
+      vitals: [
+        {
+          label: "Temperature",
+          labelAr: "درجة الحرارة",
+          value: "36.6 C"
+        },
+        {
+          label: "Heart rate",
+          labelAr: "النبض",
+          value: "96/min"
+        },
+        {
+          label: "Respiratory rate",
+          labelAr: "معدل التنفس",
+          value: "20/min"
+        },
+        {
+          label: "SpO2",
+          labelAr: "تشبع الأكسجين",
+          value: "98% on air"
+        },
+        {
+          label: "Sleep",
+          labelAr: "النوم",
+          value: "2-3 hours a night"
+        },
+        {
+          label: "Weight",
+          labelAr: "الوزن",
+          value: "58 kg, down 2 kg"
+        },
+        {
+          label: "Worry",
+          labelAr: "القلق",
+          value: "most days for 8 months"
+        },
+        {
+          label: "Function",
+          labelAr: "الوظيفة",
+          value: "stopped going out, struggling at work"
+        }
+      ],
+      reasoningEn: "Worry that is there most days for months, with muscle tension, headaches, poor sleep and a shrinking life, is the picture of generalised anxiety, and the assessment is about how much of her day it takes rather than whether she is a worrier. The care that works is not reassurance, which feeds the worry for a moment and then needs repeating: it is the breathing and the relaxation taught and practised, the sleep routine, the activity she has stopped, and the talking treatment referred to. The physical causes are checked, because a fast pulse, weight loss and poor sleep can be the thyroid or something else, and the caffeine and the sleep are asked about because they are what keeps it going. The risk is asked about and recorded, and her own goals are what the plan is built on.",
+      reasoningAr: "القلق الموجود معظم الأيام لشهور، مع شد عضلي وصداع ونوم وحش وحياة بتضيق، هو صورة القلق العام، والتقييم عن قد ايه بياخد من يومها مش إذا كانت قلقة بطبعها. الرعاية اللي بتشتغل مش التطمين، لأنه بيغذي القلق للحظة وبعدين يحتاج يتكرر: هي التنفس والاسترخاء اللي بيتعلموا ويتدربوا، وروتين النوم، والنشاط اللي بطّلت تعمله، والعلاج بالكلام اللي بتتحول له. الأسباب الجسدية بتتفحص، لأن النبض السريع ونزول الوزن والنوم الوحش ممكن يكونوا الغدة أو حاجة تانية، والكافيين والنوم بيتسالوا عنهم لأنهم اللي بيخلوه مستمر. الخطورة بتتسال وبتتسجل، وأهدافها هي اللي الخطة بتتبني عليها.",
+      steps: [
+        {
+          en: "Ask and record how much of the day the worry takes, what it stops her doing, and how long it has been there.",
+          ar: "اسأل وسجّل القلق بياخد قد ايه من يومها، وبيمنعها تعمل ايه، ومن امتى."
+        },
+        {
+          en: "Ask and record the physical symptoms, the sleep, the caffeine and the alcohol, because they keep the cycle going.",
+          ar: "اسأل وسجّل الأعراض الجسدية والنوم والكافيين والكحول، لأنهم بيخلوا الدايرة مستمرة."
+        },
+        {
+          en: "Ask the risk question directly and record the answer, even though she has not mentioned it.",
+          ar: "اسأل سؤال الخطورة مباشرة وسجّل الإجابة، حتى لو هي ما ذكرتهوش."
+        },
+        {
+          en: "Report the findings and ask for the physical checks the protocol names, and record what was requested.",
+          ar: "بلّغ بالنتائج واطلب الفحوصات الجسدية اللي البروتوكول بيسميها، وسجّل اللي اتطلب."
+        },
+        {
+          en: "Teach the breathing and the relaxation and practise them with her in the room, and record what she could do.",
+          ar: "علّم التنفس والاسترخاء واتدرب معاها في الأوضة، وسجّل اللي قدرت تعمله."
+        },
+        {
+          en: "Agree the sleep routine and one activity she will start again this week, and record the plan in writing.",
+          ar: "اتفق على روتين النوم ونشاط واحد تبدأه الأسبوع ده، وسجّل الخطة مكتوبة."
+        },
+        {
+          en: "Record the referral to the talking treatment the protocol names, with the date and how she gets it.",
+          ar: "سجّل التحويل للعلاج بالكلام اللي البروتوكول بيسميه، بالتاريخ وطريقة الوصول."
+        },
+        {
+          en: "Give the written safety net and the review date, and record what was taught and when she is seen again.",
+          ar: "ادي شبكة الأمان المكتوبة وميعاد المراجعة، وسجّل اللي اتعلم وامتى هتتشوف تاني."
+        }
+      ],
+      mistakes: [
+        {
+          en: "Reassuring her over and over that there is nothing wrong.",
+          ar: "تطمنها مرة ورا مرة إن مفيش حاجة."
+        },
+        {
+          en: "Telling her to just relax.",
+          ar: "تقولها ارتاحي وخلاص."
+        },
+        {
+          en: "Not asking about caffeine and sleep.",
+          ar: "ما تسألش عن الكافيين والنوم."
+        },
+        {
+          en: "Skipping the risk question because she seems well.",
+          ar: "تفوّت سؤال الخطورة لأنها شكلها كويسة."
+        },
+        {
+          en: "Telling her to stop worrying about her family.",
+          ar: "تقولها بطّلي تقلقي على أهلك."
+        }
+      ],
+      escalate: [
+        {
+          en: "A risk answer that shows thoughts of self-harm, or a panic attack with chest pain and breathlessness, needs urgent review.",
+          ar: "إجابة خطورة بتوري أفكار إيذاء نفس، أو نوبة هلع بألم صدر ونهجان، محتاجة مراجعة عاجلة."
+        },
+        {
+          en: "A weight loss above the protocol's limit, or a pulse that stays high at rest, needs medical review before it is put down to anxiety.",
+          ar: "نزول وزن فوق حد البروتوكول، أو نبض بيفضل عالي وقت الراحة، محتاج مراجعة طبية قبل ما يتحسب على القلق."
+        },
+        {
+          en: "Stopping work and going out altogether, or drinking to cope, needs the team told the same visit.",
+          ar: "بطلان الشغل والخروج خالص، أو الشرب عشان يتحمل، لازم الفريق يتقاله نفس الزيارة."
+        }
+      ],
+      selfCheck: [
+        {
+          q: "Isn't it normal to worry about your family?",
+          qAr: "مش طبيعي نقلق على أهلنا؟",
+          a: "Worry is normal. What is not is worry that is there most days for months, keeps you awake and has stopped you going out. That is what is being treated, not the fact that you care about your family.",
+          aAr: "القلق طبيعي. اللي مش طبيعي إنه موجود معظم الأيام لشهور، وبيسهرك، ومنعك تخرجي. ده اللي بيتعالج، مش إنك بتخافي على أهلك."
+        },
+        {
+          q: "Can you just tell me it's nothing?",
+          qAr: "مش تقوليلي إنه مفيش حاجة؟",
+          a: "I can tell you the physical checks will look for the causes, and that anxiety is treatable. Reassurance only lasts a few minutes and then the worry comes back, so what we practise is what lasts longer.",
+          aAr: "أقدر أقولك إن الفحوصات هتدور على الأسباب، وإن القلق بيتعالج. التطمين بيعيش كام دقيقة وبعدين القلق يرجع، فاللي بنتدرب عليه هو اللي بيعيش أطول."
+        },
+        {
+          q: "What do I do when it starts at night?",
+          qAr: "أعمل ايه لما يبدأ بالليل؟",
+          a: "The breathing we practised, the sleep routine we wrote down, and getting out of bed rather than lying there fighting it. It is all on the sheet, and we go through it again at the review.",
+          aAr: "التنفس اللي اتدربنا عليه، وروتين النوم اللي كتبناه، وإنك تقومي من السرير بدل ما تفضلي تصارعيه. كله في الورقة، وهنراجعه تاني في الميعاد."
+        }
+      ]
+    }
   },
   {
     id: "NV-L12-005",
