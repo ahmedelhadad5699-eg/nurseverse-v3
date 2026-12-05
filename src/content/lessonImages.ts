@@ -563,6 +563,196 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
     alt: "Four nursing students revise together at a table of books and notes, one explaining with a pencil in the air.",
     credit: AI_CREDIT,
   },
+  'micro-01': {
+    src: require('../../assets/lesson-illustrations/micro-01.jpg'),
+    alt: "A nurse in a corridor explains to two colleagues how an infection passes from one place to another, a soft trail of glowing dots behind her.",
+    credit: AI_CREDIT,
+  },
+  'micro-02': {
+    src: require('../../assets/lesson-illustrations/micro-02.jpg'),
+    alt: "A nurse washes her hands at a ward sink with a foot-pedal tap, paper towels beside her, another nurse waiting.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-001': {
+    src: require('../../assets/lesson-illustrations/NV-L03-001.jpg'),
+    alt: "Three nursing students look at closed petri dishes in a microbiology lab, one holding a dish to the light.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-002': {
+    src: require('../../assets/lesson-illustrations/NV-L03-002.jpg'),
+    alt: "A lecturer in a lab coat points at a petri dish while two students lean in, another student at a microscope.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-003': {
+    src: require('../../assets/lesson-illustrations/NV-L03-003.jpg'),
+    alt: "A laboratory technician in gloves holds a petri dish with bacterial colonies up to the light, racks of tubes behind her.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-004': {
+    src: require('../../assets/lesson-illustrations/NV-L03-004.jpg'),
+    alt: "A nurse in full protective equipment leans over a very ill patient and adjusts an oxygen mask.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-005': {
+    src: require('../../assets/lesson-illustrations/NV-L03-005.jpg'),
+    alt: "A researcher in a lab coat and gloves works at a biosafety cabinet with racks of sealed tubes.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-006': {
+    src: require('../../assets/lesson-illustrations/NV-L03-006.jpg'),
+    alt: "A nurse kneels to examine an older patient's foot carefully with gloved hands, a towel beneath the foot.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-007': {
+    src: require('../../assets/lesson-illustrations/NV-L03-007.jpg'),
+    alt: "A community nurse talks with a mother holding her small child in a village doorway, a covered water container beside them.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-008': {
+    src: require('../../assets/lesson-illustrations/NV-L03-008.jpg'),
+    alt: "A mother breastfeeds her baby in a warm room while a nurse quietly arranges a blanket.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-009': {
+    src: require('../../assets/lesson-illustrations/NV-L03-009.jpg'),
+    alt: "A nurse in clean gloves checks an intravenous site on a patient's hand, a dressing tray beside the bed.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-010': {
+    src: require('../../assets/lesson-illustrations/NV-L03-010.jpg'),
+    alt: "A nurse examines a patient's lower leg where redness spreads around a small wound.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-011': {
+    src: require('../../assets/lesson-illustrations/NV-L03-011.jpg'),
+    alt: "A nurse prepares an antibiotic infusion, holding a vial and syringe over a tray with a bag of fluid.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-012': {
+    src: require('../../assets/lesson-illustrations/NV-L03-012.jpg'),
+    alt: "A nurse in gloves seals a specimen container with a blank label and places it in a rack.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-013': {
+    src: require('../../assets/lesson-illustrations/NV-L03-013.jpg'),
+    alt: "A nurse in gloves wipes a patient's bedside table with a disinfectant cloth, a tray of used cups set aside.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-014': {
+    src: require('../../assets/lesson-illustrations/NV-L03-014.jpg'),
+    alt: "A nurse wearing a mask stands in a shared ward where a patient coughs into a tissue, a window open.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-015': {
+    src: require('../../assets/lesson-illustrations/NV-L03-015.jpg'),
+    alt: "A nurse pulls on clean gloves at a patient's bedside before touching the patient's arm.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-016': {
+    src: require('../../assets/lesson-illustrations/NV-L03-016.jpg'),
+    alt: "A nurse in full protective equipment steps through the doorway of a single room with a blank notice on the door.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-017': {
+    src: require('../../assets/lesson-illustrations/NV-L03-017.jpg'),
+    alt: "A nurse rubs alcohol gel into her hands at the foot of a patient's bed while the patient smiles.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-018': {
+    src: require('../../assets/lesson-illustrations/NV-L03-018.jpg'),
+    alt: "A nurse peels off a protective gown and drops it into a bin while a colleague guides her.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-019': {
+    src: require('../../assets/lesson-illustrations/NV-L03-019.jpg'),
+    alt: "A nurse in sterile gloves arranges instruments on a sterile drape over a trolley, an assistant standing back.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-020': {
+    src: require('../../assets/lesson-illustrations/NV-L03-020.jpg'),
+    alt: "A nurse in sterile gloves performs a dressing change while an assistant holds open a sterile pack.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-021': {
+    src: require('../../assets/lesson-illustrations/NV-L03-021.jpg'),
+    alt: "A technician in gloves loads trays of instruments into a large autoclave in a sterile services room.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-022': {
+    src: require('../../assets/lesson-illustrations/NV-L03-022.jpg'),
+    alt: "A cleaner mops a ward floor while a nurse wipes a bed rail and a patient sits up smiling.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-023': {
+    src: require('../../assets/lesson-illustrations/NV-L03-023.jpg'),
+    alt: "A doctor, a nurse and a pharmacist discuss a blank chart at the nurses' station, a computer beside them.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-024': {
+    src: require('../../assets/lesson-illustrations/NV-L03-024.jpg'),
+    alt: "A nurse in protective equipment talks through the glass door of an isolation room to a patient inside, one hand raised in greeting.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-025': {
+    src: require('../../assets/lesson-illustrations/NV-L03-025.jpg'),
+    alt: "A nurse gently cleans a child's scraped knee while the child sits on a parent's lap, a first aid tray beside them.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-026': {
+    src: require('../../assets/lesson-illustrations/NV-L03-026.jpg'),
+    alt: "A nurse examines a patient's red, swollen knee with both hands, the patient lying on a couch.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-027': {
+    src: require('../../assets/lesson-illustrations/NV-L03-027.jpg'),
+    alt: "A young researcher at a microscope with soft glowing abstract cell-like shapes floating around her.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-028': {
+    src: require('../../assets/lesson-illustrations/NV-L03-028.jpg'),
+    alt: "A nurse draws blood into a small rack of tubes in a treatment room, a tourniquet on the patient's arm.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-029': {
+    src: require('../../assets/lesson-illustrations/NV-L03-029.jpg'),
+    alt: "A laboratory technician holds a sealed test tube up to the light with a rack of tubes in front of her.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-030': {
+    src: require('../../assets/lesson-illustrations/NV-L03-030.jpg'),
+    alt: "A lecturer beside a blank board explains to four students, abstract glowing circles drifting around them.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-031': {
+    src: require('../../assets/lesson-illustrations/NV-L03-031.jpg'),
+    alt: "A nurse gives an injection into a young child's upper arm while the mother holds the child close.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-032': {
+    src: require('../../assets/lesson-illustrations/NV-L03-032.jpg'),
+    alt: "A nurse opens a small vaccine fridge and checks a thermometer, trays of vials inside.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-033': {
+    src: require('../../assets/lesson-illustrations/NV-L03-033.jpg'),
+    alt: "An emergency: a nurse and a doctor attend a patient who has collapsed in a chair with a rash on the arm, the nurse holding a syringe.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-034': {
+    src: require('../../assets/lesson-illustrations/NV-L03-034.jpg'),
+    alt: "A nurse in protective equipment cares for a frail patient alone in a single room, adjusting a blanket.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-035': {
+    src: require('../../assets/lesson-illustrations/NV-L03-035.jpg'),
+    alt: "A doctor, a ward nurse and an infection control nurse talk at a patient's bedside, the patient listening.",
+    credit: AI_CREDIT,
+  },
+  'NV-L03-036': {
+    src: require('../../assets/lesson-illustrations/NV-L03-036.jpg'),
+    alt: "Four nursing students revise around a table of books and tea, one holding up a petri dish, all laughing.",
+    credit: AI_CREDIT,
+  },
   'NV-L04-010': {
     src: require('../../assets/preview-photos/p6129236.jpg'),
     alt: 'A nurse listening to a patient\'s chest with a stethoscope.',
