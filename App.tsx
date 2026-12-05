@@ -7,6 +7,16 @@ import { ForumProvider } from './src/state/ForumContext';
 import { ProfileProvider, useProfile } from './src/state/ProfileContext';
 import { OwnerProvider } from './src/state/OwnerContext';
 import { COLORS } from './src/theme';
+import { parseVerifyHash } from './src/engine/certificate';
+
+/**
+ * A verification link must open the certificate on a cold load, with no account
+ * and nothing else in the way. The hash is read once, before React mounts: by the
+ * time the profile gate has finished loading, the SPA has already been through a
+ * render or two and reading it later loses the link.
+ */
+const BOOT_VERIFY_ID: string | null =
+  typeof window !== 'undefined' && window.location ? parseVerifyHash(window.location.hash ?? '') : null;
 
 // The layouts are pixel-matched to the owner's artwork, so system font size
 // is honoured only up to 1.15x; beyond that the live text would spill out of
@@ -24,6 +34,9 @@ InputAny.defaultProps = { ...(InputAny.defaultProps ?? {}), maxFontSizeMultiplie
  */
 function GatedNavigator() {
   const { loaded, profile, signedIn } = useProfile();
+  // A verification link outranks the profile gate: an employer with no account
+  // still has to see the record.
+  if (BOOT_VERIFY_ID) return <AppNavigator verifyId={BOOT_VERIFY_ID} initialRouteName="Main" />;
   if (!loaded) {
     return (
       <View style={styles.loading}>

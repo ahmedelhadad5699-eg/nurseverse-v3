@@ -107,6 +107,20 @@ describe('AppNavigator', () => {
 });
 
 describe('MoreScreen — no demo persona, no invented badges, no Soon rows', () => {
+  it('opens the public certificate screen when a verification link supplies an id', async () => {
+    let renderer: { root: Parameters<typeof allRenderedText>[0]; toJSON: () => unknown; unmount: () => void } | null = null;
+    await TestRenderer.act(async () => {
+      renderer = TestRenderer.create(<AppNavigator verifyId="NV-AAAA-AAAA" />);
+    });
+    const texts = allRenderedText(renderer!.root).join(' ');
+    // The public record page, not the tabs: someone with no account opens this.
+    expect(texts).toContain('Public record');
+    expect(texts).not.toContain('Welcome back,');
+    TestRenderer.act(() => {
+      renderer!.unmount();
+    });
+  });
+
   it('shows real progress, the real deck count and links to real screens', () => {
     let renderer: { root: Parameters<typeof allRenderedText>[0]; unmount: () => void } | null = null;
     TestRenderer.act(() => {

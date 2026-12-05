@@ -240,6 +240,8 @@ function TabNavigator() {
 }
 
 export interface AppNavigatorProps {
+  /** Set from a #/verify/<id> link: render only the public certificate, whatever else is on the device. */
+  verifyId?: string | null;
   /**
    * First stack screen. App.tsx passes 'Welcome' when no profile is
    * signed in and 'Main' otherwise; defaults to 'Main' (e.g. tests
@@ -257,8 +259,8 @@ function verifyIdFromLocation(): string | null {
   return parseVerifyHash(window.location.hash ?? '');
 }
 
-export default function AppNavigator({ initialRouteName = 'Main' }: AppNavigatorProps) {
-  const verifyId = verifyIdFromLocation();
+export default function AppNavigator({ initialRouteName = 'Main', verifyId: bootVerifyId = null }: AppNavigatorProps) {
+  const verifyId = bootVerifyId ?? verifyIdFromLocation();
   return (
     <NavigationContainer
       theme={{
