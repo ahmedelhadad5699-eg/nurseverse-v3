@@ -142,3 +142,31 @@ Tests: 762 passing / 77 suites (was 744/76). tsc clean.
 Not yet wired: a generated case is not yet playable from the learner UI. The VirtualPatient screen
 still plays the hand-authored `SCENARIOS`. Wiring the generated-case player and the authoring
 preview is 7H (authoring CMS) work; until then the factory is exercised by tests only.
+
+## 7D — Virtual Hospital V2 (design note, implementation next)
+
+Current state: `src/engine/hospital.ts` runs four scenarios at once, one nurse, 90 simulated
+minutes. Time is shared: every action costs minutes for the patient you are with and the same
+minutes pass for everyone else. The report scores six categories (safety, prioritisation, time,
+communication, documentation, clinical decisions) and writes competency evidence.
+
+V2 keeps that shift exactly as it is (profile "Ward shift — four beds") and adds a second,
+data-driven profile beside it:
+
+- `src/data/wardV2.ts` — a ward definition made of beds plus an **event queue**: admissions,
+  discharges, handover, medication rounds, reassessment, deterioration, escalation, documentation
+  prompts, delegation requests, interruptions (a colleague needs a hand, a phone call, a relative)
+  and emergency events. Each event carries `atMin`, a target (one patient or the whole ward), an
+  urgency, a handling window, and effects expressed as data.
+- `src/engine/ward.ts` — `startWard`, `tick(minutes)`, `handle(eventId, choiceId)`,
+  `delegate(eventId)`, `document(patientId)`, `endOfShift(state)`. An event left past its window
+  becomes **missed care** and applies its unhandled effects; some effects target another patient or
+  the ward, so poor prioritisation creates downstream consequences instead of only a lower score.
+- Report categories for V2: time, patient safety, prioritisation, communication, documentation,
+  clinical reasoning, missed care, escalation. Every category is computed from the event log, not
+  from a self-report.
+- UI: Hospital screen gets a profile picker (Classic 4-bed / Ward V2), V2 opens `WardV2Screen` with
+  the live event queue, the clock, per-bed state, missed care as it happens, and the end-of-shift
+  report.
+- Nothing clinical is hard-coded in the engine: events, windows, effects and consequences live in
+  the ward definition and carry the same draft/review governance as the scenarios.
