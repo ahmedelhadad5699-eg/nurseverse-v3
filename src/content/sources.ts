@@ -66,7 +66,9 @@ export const SOURCES: SourceDoc[] = [
   { id: 'nice-cg174', org: 'NICE', title: 'Intravenous fluid therapy in adults in hospital', code: 'CG174', section: 'whole guidance', url: 'https://www.nice.org.uk/guidance/cg174', verifiedOn: V, covers: 'intravenous fluids and fluid balance' },
   { id: 'nice-ng5', org: 'NICE', title: 'Medicines optimisation: the safe and effective use of medicines to enable the best possible outcomes', code: 'NG5', section: 'whole guidance', url: 'https://www.nice.org.uk/guidance/ng5', verifiedOn: V, covers: 'medication safety, prescribing and administration' },
   { id: 'nice-ng31', org: 'NICE', title: 'Care of dying adults in the last days of life', code: 'NG31', section: 'whole guidance', url: 'https://www.nice.org.uk/guidance/ng31', verifiedOn: V, covers: 'end-of-life care' },
+  { id: 'rcog-gtg63', org: 'RCOG', title: 'Antepartum Haemorrhage (Green-top Guideline No. 63)', code: 'GTG63', section: 'whole guideline', url: 'https://www.rcog.org.uk/guidance/browse%2Dall%2Dguidance/green%2Dtop%2Dguidelines/antepartum%2Dhaemorrhage%2Dgreen%2Dtop%2Dguideline%2Dno%2D63/', verifiedOn: V, covers: 'antepartum haemorrhage, placenta praevia and placental abruption' },
   { id: 'rcog-gtg52', org: 'RCOG', title: 'Prevention and Management of Postpartum Haemorrhage (Green-top Guideline No. 52)', code: 'GTG52', section: 'whole guideline', url: 'https://www.rcog.org.uk/guidance/browse%2Dall%2Dguidance/green%2Dtop%2Dguidelines/prevention%2Dand%2Dmanagement%2Dof%2Dpostpartum%2Dhaemorrhage%2Dgreen%2Dtop%2Dguideline%2Dno%2D52/', verifiedOn: V, covers: 'postpartum haemorrhage prevention and management' },
+  { id: 'nice-cg37', org: 'NICE', title: 'Postnatal care up to 8 weeks after birth', code: 'CG37', section: 'whole guidance', url: 'https://www.nice.org.uk/guidance/cg37', verifiedOn: V, covers: 'postnatal assessment and care of the mother' },
   { id: 'bts-oxygen', org: 'British Thoracic Society', title: 'Guideline: oxygen use in healthcare and emergency settings', section: 'whole guideline', url: 'https://www.brit-thoracic.org.uk/quality-improvement/guidelines/emergency-oxygen/', verifiedOn: V, covers: 'oxygen prescription, targets and delivery in acute care' },
   { id: 'sign-asthma', org: 'SIGN / British Thoracic Society', title: 'British guideline on the management of asthma', section: 'whole guideline', url: 'https://www.sign.ac.uk/our-guidelines/british-guideline-on-the-management-of-asthma/', verifiedOn: V, covers: 'asthma assessment and management' },
   { id: 'nice-cg178', org: 'NICE', title: 'Psychosis and schizophrenia in adults: prevention and management', code: 'CG178', section: 'whole guidance', url: 'https://www.nice.org.uk/guidance/cg178', verifiedOn: V, covers: 'psychosis and schizophrenia' },
@@ -101,6 +103,8 @@ export function citation(doc: SourceDoc): string {
 interface Rule {
   id: string;
   patterns: string[];
+  /** Titles that must not be matched by this rule, checked first. */
+  exclude?: string[];
 }
 
 /**
@@ -110,9 +114,12 @@ interface Rule {
  */
 export const SOURCE_RULES: Rule[] = [
   { id: 'nice-ng133', patterns: ['pre-eclampsia', 'preeclampsia', 'pre eclampsia', 'hypertension in pregnancy', 'gestational hypertension', 'eclampsia'] },
+  { id: 'nice-cg37', patterns: ['postnatal care', 'postpartum assessment', 'postpartum care', 'postnatal assessment'] },
+  { id: 'rcog-gtg63', patterns: ['antepartum haemorrhage', 'placenta praevia', 'placental abruption', 'abruption'] },
   { id: 'rcog-gtg52', patterns: ['postpartum haemorrhage', 'postpartum hemorrhage', 'pph'] },
   { id: 'nice-ng126', patterns: ['ectopic pregnancy', 'miscarriage', 'early pregnancy loss'] },
   { id: 'nice-ng18', patterns: ['diabetes in children', 'paediatric diabetes', 'pediatric diabetes', 'diabetes in young people'] },
+  { id: 'nice-cg37', patterns: ['postnatal care', 'postpartum assessment', 'postpartum care', 'postnatal assessment'] },
   { id: 'bts-oxygen', patterns: ['oxygen therapy', 'oxygen administration', 'oxygen saturation', 'hypoxaemia', 'hypoxemia', 'oxygen delivery'] },
   { id: 'sign-asthma', patterns: ['asthma'] },
   { id: 'nice-cg178', patterns: ['psychosis', 'schizophren'] },
@@ -150,7 +157,7 @@ export const SOURCE_RULES: Rule[] = [
   { id: 'who-hand-hygiene', patterns: ['hand hygiene', 'handwashing', 'hand washing', 'five moments'] },
   { id: 'who-ipc-core', patterns: ['infection control', 'infection prevention', 'personal protective', 'ppe', 'aseptic', 'steril', 'disinfect', 'isolation precaution', 'standard precaution', 'chain of infection', 'healthcare-associated infection', 'nosocomial', 'transmission-based'] },
   { id: 'nice-ng31', patterns: ['palliative', 'end-of-life', 'end of life', 'dying', 'bereavement', 'hospice'] },
-  { id: 'nice-ng5', patterns: ['medication safety', 'medication error', 'medication reconciliation', 'medicines reconciliation', 'adverse drug', 'polypharmacy', 'medication administration', 'prescribing', 'dose calculation', 'high-alert medication'] },
+  { id: 'nice-ng5', patterns: ['medication', 'medicines', 'prescribing', 'drug'], exclude: ['absorption', 'distribution', 'metabolism', 'excretion', 'pharmacokinetic', 'pharmacodynamic', 'receptor', 'drug names', 'drug development', 'clinical trial'] },
   { id: 'who-pocket-children', patterns: ['neonatal', 'newborn', 'sick child', 'childhood pneumonia', 'paediatric emergency', 'pediatric emergency', 'severe acute malnutrition', 'neonatal jaundice', 'neonatal sepsis'] },
   { id: 'who-mhgap', patterns: ['substance use', 'alcohol withdrawal', 'mental health assessment', 'mental status examination'] },
   { id: 'icn-ethics', patterns: ['ethic', 'advocacy', 'professional identity', 'professionalism', 'accountab', 'scope of practice', 'code of conduct', 'confidentiality'] },
@@ -161,6 +168,7 @@ export const SOURCE_RULES: Rule[] = [
 export function sourceForText(text: string): SourceDoc | null {
   const haystack = text.toLowerCase();
   for (const rule of SOURCE_RULES) {
+    if (rule.exclude?.some((pattern) => haystack.includes(pattern))) continue;
     if (rule.patterns.some((pattern) => haystack.includes(pattern))) {
       const doc = sourceById(rule.id);
       if (doc) return doc;
