@@ -17,6 +17,7 @@ export const LESSONS: Lesson[] = [
     subtitle: 'History, roles and professional standards',
     subtitleAr: 'تاريخ التمريض وأدواره ومعاييره المهنية',
     durationMin: 15,
+    quizSetId: 'quiz-NV-L01-004',
     sections: [
       {
         title: 'What is nursing?',
@@ -68,6 +69,7 @@ export const LESSONS: Lesson[] = [
     subtitle: 'Temperature, pulse, respiration and blood pressure',
     subtitleAr: 'الحرارة والنبض والتنفس وضغط الدم',
     durationMin: 18,
+    quizSetId: 'quiz-NV-L04-004',
     sections: [
       {
         title: 'Why vital signs matter',
@@ -132,6 +134,7 @@ export const LESSONS: Lesson[] = [
     subtitle: 'Body systems and how they work together',
     subtitleAr: 'أجهزة الجسم وكيف تعمل معاً',
     durationMin: 20,
+    quizSetId: 'quiz-NV-L02-004',
     sections: [
       {
         title: 'From cells to systems',
@@ -183,6 +186,7 @@ export const LESSONS: Lesson[] = [
     subtitle: 'Airways, gas exchange and ABG basics',
     subtitleAr: 'المجاري الهوائية وتبادل الغازات وأساسيات غازات الدم',
     durationMin: 18,
+    quizSetId: 'quiz-NV-L02-019',
     sections: [
       {
         title: 'Airways and lungs',
@@ -234,6 +238,7 @@ export const LESSONS: Lesson[] = [
     subtitle: 'Bacteria, viruses, fungi and how infection spreads',
     subtitleAr: 'البكتيريا والفيروسات والفطريات وكيف تنتشر العدوى',
     durationMin: 16,
+    quizSetId: 'quiz-NV-L03-013',
     sections: [
       {
         title: 'Meet the microbes',
@@ -285,6 +290,7 @@ export const LESSONS: Lesson[] = [
     subtitle: 'The five moments, PPE and safe sharps practice',
     subtitleAr: 'اللحظات الخمس ومعدات الوقاية والتعامل الآمن مع الأدوات الحادة',
     durationMin: 14,
+    quizSetId: 'quiz-NV-L03-017',
     sections: [
       {
         title: 'Standard precautions',
@@ -336,6 +342,7 @@ export const LESSONS: Lesson[] = [
     subtitle: 'S1, S2, murmurs and peripheral pulses',
     subtitleAr: 'أصوات القلب S1 وS2 والنفخات والنبض الطرفي',
     durationMin: 18,
+    quizSetId: 'quiz-NV-L04-010',
     sections: [
       {
         title: 'What are S1 and S2?',
@@ -398,6 +405,7 @@ export const LESSONS: Lesson[] = [
     subtitle: 'Reading rhythms and recognising emergencies',
     subtitleAr: 'قراءة إيقاعات القلب وتمييز الطوارئ',
     durationMin: 20,
+    quizSetId: 'quiz-NV-L08-008',
     sections: [
       {
         title: 'Reading an ECG strip',
@@ -449,6 +457,7 @@ export const LESSONS: Lesson[] = [
     subtitle: 'Drug classes, the six rights and high-alert medicines',
     subtitleAr: 'فئات الأدوية والحقوق الستة والأدوية عالية الخطورة',
     durationMin: 16,
+    quizSetId: 'quiz-NV-L06-021',
     sections: [
       {
         title: 'How drugs are named and grouped',
@@ -597,6 +606,7 @@ export const LESSONS: Lesson[] = [
     subtitle: 'Chest pain, heart failure and what to do first',
     subtitleAr: 'ألم الصدر وفشل القلب وما يجب فعله أولاً',
     durationMin: 20,
+    quizSetId: 'quiz-NV-L08-005',
     sections: [
       {
         title: 'Chest pain: act fast',
@@ -648,6 +658,7 @@ export const LESSONS: Lesson[] = [
     subtitle: 'Hypovolemic, cardiogenic, distributive and obstructive shock',
     subtitleAr: 'أنواع الصدمة: نقص الحجم والقلبية والتوزيعية والانسدادية',
     durationMin: 20,
+    quizSetId: 'quiz-NV-L14-014',
     sections: [
       {
         title: 'What shock is',
@@ -700,6 +711,7 @@ export const LESSONS: Lesson[] = [
     subtitle: 'qSOFA, cultures and the first hour of care',
     subtitleAr: 'qSOFA والزرع والساعة الأولى من الرعاية',
     durationMin: 18,
+    quizSetId: 'quiz-NV-L04-038',
     sections: [
       {
         title: 'What sepsis is',

@@ -75,7 +75,13 @@ export function findSourceQuote(
 
 export function buildQuestionIndex(sets: QuizSet[], lessons: Lesson[]): IndexedQuestion[] {
   const lessonBySet = new Map<string, Lesson>();
-  for (const l of lessons) if (l.quizSetId && !lessonBySet.has(l.quizSetId)) lessonBySet.set(l.quizSetId, l);
+  for (const l of lessons) {
+    if (!l.quizSetId) continue;
+    const cur = lessonBySet.get(l.quizSetId);
+    // A set named after its own lesson (quiz-NV-L04-004 -> NV-L04-004) belongs
+    // to that lesson even when a sibling lesson links the same set.
+    if (!cur || (l.quizSetId.includes(l.id) && !l.quizSetId.includes(cur.id))) lessonBySet.set(l.quizSetId, l);
+  }
   const out: IndexedQuestion[] = [];
   for (const set of sets) {
     const lesson = lessonBySet.get(set.id);
@@ -134,8 +140,8 @@ export function pickRound(candidates: IndexedQuestion[], opts: PickOptions): Ind
   return ranked.slice(0, Math.max(0, opts.size)).map((x) => x.c);
 }
 
-export function questionsForLesson(index: IndexedQuestion[], lessonId: string): IndexedQuestion[] {
-  return index.filter((q) => q.lessonId === lessonId);
+export function questionsForLesson(index: IndexedQuestion[], lesson: Lesson): IndexedQuestion[] {
+  return index.filter((q) => q.lessonId === lesson.id || (lesson.quizSetId !== undefined && q.setId === lesson.quizSetId));
 }
 
 /** Record a finished round into the history (pure: returns a new object). */
@@ -173,11 +179,28 @@ export interface CoverageReport {
 export function coverageAudit(index: IndexedQuestion[], lessons: Lesson[]): CoverageReport {
   const per = new Map<string, CoverageRow>();
   for (const l of lessons) per.set(l.id, { lessonId: l.id, title: l.title, level: l.level, questions: 0, withSource: 0 });
+  const bySet = new Map<string, { questions: number; withSource: number }>();
   for (const q of index) {
+    const s = bySet.get(q.setId) ?? { questions: 0, withSource: 0 };
+    s.questions += 1;
+    if (q.sourceQuote) s.withSource += 1;
+    bySet.set(q.setId, s);
     const row = q.lessonId ? per.get(q.lessonId) : undefined;
     if (row) {
       row.questions += 1;
       if (q.sourceQuote) row.withSource += 1;
+    }
+  }
+  // Lessons that share a quiz set with a sibling still have those questions
+  // available: count the linked set when direct attribution found nothing.
+  for (const l of lessons) {
+    const row = per.get(l.id);
+    if (row && row.questions === 0 && l.quizSetId) {
+      const s = bySet.get(l.quizSetId);
+      if (s) {
+        row.questions = s.questions;
+        row.withSource = s.withSource;
+      }
     }
   }
   const rows = [...per.values()];
