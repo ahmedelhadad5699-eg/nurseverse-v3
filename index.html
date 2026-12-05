@@ -23,7 +23,7 @@
         flex: 1;
       }
     </style>
-  <link rel="shortcut icon" href="/nurseverse-v3/favicon.ico" /></head>
+  <link rel="shortcut icon" href="/nurseverse-v3/favicon.ico" /><style>html,body{background-color:#030B15;}</style><link rel="manifest" href="./manifest.json" /><meta name="theme-color" content="#030B15" /><link rel="preload" href="./assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf" as="font" type="font/ttf" crossorigin /></head>
 
   <body>
     <!-- Use static rendering with Expo Router to support running without JavaScript. -->
@@ -32,6 +32,32 @@
     </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="/nurseverse-v3/_expo/static/js/web/AppEntry-7008be6eb7b68e68bbc0ac8e3dce2019.js" defer></script>
+  <script src="/nurseverse-v3/_expo/static/js/web/AppEntry-5539877ae26ec4d0977843cf9e60d4d8.js" defer></script>
+
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('./sw.js').catch(function () {});
+  });
+}
+</script>
+
+<script>
+(function () {
+  var base = '/nurseverse-v3';
+  function fix(a) {
+    var href = a.getAttribute('href');
+    if (!href || href.charAt(0) !== '/' || href.indexOf(base + '/') === 0) return;
+    a.setAttribute('href', base + href);
+  }
+  function scan() {
+    var links = document.querySelectorAll('a[href^="/"]');
+    for (var i = 0; i < links.length; i += 1) fix(links[i]);
+  }
+  document.addEventListener('DOMContentLoaded', scan);
+  if (document.readyState !== 'loading') scan();
+  new MutationObserver(scan).observe(document.documentElement, { childList: true, subtree: true });
+})();
+</script>
 </body>
 </html>
