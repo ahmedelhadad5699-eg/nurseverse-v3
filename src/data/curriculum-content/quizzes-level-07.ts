@@ -804,8 +804,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "32.0"
         ],
         correctIndex: 1,
-        explanation: "The normal adult range is 18.5 to 24.9.",
-        explanationAr: "النطاق الطبيعي للبالغين من 18.5 إلى 24.9، وما فوقه زيادة وزن."
+        explanation: "The normal adult range is 18.5 to 24.9. Children are judged on growth charts, not adult ranges.",
+        explanationAr: "النطاق الطبيعي للبالغين من 18.5 إلى 24.9، وما فوقه زيادة وزن. أطفال يُحكم عليهم بمخططات نمو لا مديات بالغين."
       },
       {
         id: "q-L07-004-03",
@@ -844,8 +844,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "بدين"
         ],
         correctIndex: 3,
-        explanation: "A BMI of 30 or more is obesity.",
-        explanationAr: "مؤشر 30 أو أكثر يعني سمنة، و25 إلى 29.9 زيادة وزن."
+        explanation: "A BMI of 30 or more is obesity. Waist circumference and muscle mass complete the assessment.",
+        explanationAr: "مؤشر 30 أو أكثر يعني سمنة، و25 إلى 29.9 زيادة وزن. محيط خصر وكتلة عضل يكملان تقييماً."
       },
       {
         id: "q-L07-004-05",
@@ -1326,8 +1326,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "لا توجد آلام ملحوظة"
         ],
         correctIndex: 0,
-        explanation: "NPO is nil per os, nothing by mouth.",
-        explanationAr: "NPO تعني لا شيء عن طريق الفم، أي صيام تام قبل الإجراء."
+        explanation: "NPO is nil per os, nothing by mouth. Remove the water jug so the order is unmistakable.",
+        explanationAr: "NPO تعني لا شيء عن طريق الفم، أي صيام تام قبل الإجراء. أزل إبريق ماء ليكون أمراً لا لبس فيه."
       },
       {
         id: "q-L07-006-04",
@@ -2350,8 +2350,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "60%"
         ],
         correctIndex: 1,
-        explanation: "Below 10% of total energy intake.",
-        explanationAr: "الدهون المشبعة يجب أن تكون أقل من 10% من إجمالي الطاقة اليومية."
+        explanation: "Below 10% of total energy intake. Replace saturated fats with unsaturated fats where possible.",
+        explanationAr: "الدهون المشبعة يجب أن تكون أقل من 10% من إجمالي الطاقة اليومية. استبدل دهوناً مشبعة بدهون غير مشبعة حيث أمكن."
       },
       {
         id: "q-L07-010-05",
@@ -2561,8 +2561,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "السكر"
         ],
         correctIndex: 0,
-        explanation: "Eggs supply complete protein.",
-        explanationAr: "البيض يوفر بروتيناً كاملاً يحتوي كل الأحماض الأمينية الأساسية."
+        explanation: "Eggs supply complete protein. Offer protein at every meal during wound healing.",
+        explanationAr: "البيض يوفر بروتيناً كاملاً يحتوي كل الأحماض الأمينية الأساسية. اعرض بروتيناً في كل وجبة أثناء شفاء جرح."
       },
       {
         id: "q-L07-011-03",
@@ -3334,8 +3334,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "مشروبات الطاقة"
         ],
         correctIndex: 0,
-        explanation: "Water supports hydration without sugar.",
-        explanationAr: "الماء يدعم الترطيب دون سكر أو سعرات، فهو أفضل مشروب يومي."
+        explanation: "Water supports hydration without sugar. Limit juice and sugary drinks between meals.",
+        explanationAr: "الماء يدعم الترطيب دون سكر أو سعرات، فهو أفضل مشروب يومي. حد عصيراً ومشروبات سكرية بين وجبات."
       },
       {
         id: "q-L07-014-04",
@@ -3856,8 +3856,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "الهدم"
         ],
         correctIndex: 3,
-        explanation: "Stress hormones drive muscle breakdown.",
-        explanationAr: "هرمونات الإجهاد تقود تحلل العضلات فيزيد فقد البروتين."
+        explanation: "Stress hormones drive muscle breakdown. Early enteral feeding supports gut and recovery.",
+        explanationAr: "هرمونات الإجهاد تقود تحلل العضلات فيزيد فقد البروتين. تغذية معوية مبكرة تدعم أمعاء وتعافياً."
       },
       {
         id: "q-L07-016-05",
@@ -3956,8 +3956,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "تقييد السوائل"
         ],
         correctIndex: 0,
-        explanation: "Activity plus protein rebuilds muscle.",
-        explanationAr: "الحركة المبكرة مع بروتين كافٍ تعيد بناء العضلات وتحفظ الوظيفة."
+        explanation: "Activity plus protein rebuilds muscle. Protein intake must match the mobilisation plan.",
+        explanationAr: "الحركة المبكرة مع بروتين كافٍ تعيد بناء العضلات وتحفظ الوظيفة. مدخول بروتين يجب أن يطابق خطة تحريك."
       },
       {
         id: "q-L07-016-10",
@@ -4047,8 +4047,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "العدس"
         ],
         correctIndex: 1,
-        explanation: "Pork and alcohol are not permitted.",
-        explanationAr: "لحم الخنزير والكحول غير مسموحين في الحمية الحلال."
+        explanation: "Pork and alcohol are not permitted. Check capsules and feeds for pork-derived ingredients.",
+        explanationAr: "لحم الخنزير والكحول غير مسموحين في الحمية الحلال. افحص كبسولات وأغذية لمكونات مشتقة خنزير."
       },
       {
         id: "q-L07-017-02",
@@ -4087,8 +4087,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "من الفجر حتى غروب الشمس"
         ],
         correctIndex: 3,
-        explanation: "The fast runs from dawn to sunset.",
-        explanationAr: "الصيام يمتد من الفجر إلى غروب الشمس، ويُفطر عند المغرب."
+        explanation: "The fast runs from dawn to sunset. Plan medicines and glucose checks around fasting hours.",
+        explanationAr: "الصيام يمتد من الفجر إلى غروب الشمس، ويُفطر عند المغرب. خطط أدوية وفحوص جلوكوز حول ساعات صوم."
       },
       {
         id: "q-L07-017-04",
@@ -4107,8 +4107,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "الماء والشاي"
         ],
         correctIndex: 0,
-        explanation: "Meat and dairy are not combined.",
-        explanationAr: "لا يجمع اللحم والألبان في الوجبة نفسها في الحمية الحلال."
+        explanation: "Meat and dairy are not combined. Ask the patient; practices vary between individuals.",
+        explanationAr: "لا يجمع اللحم والألبان في الوجبة نفسها في حمية الكوشر اليهودية. اسأل مريضاً؛ ممارسات تختلف بين أفراد."
       },
       {
         id: "q-L07-017-05",
@@ -5322,8 +5322,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "رأس السرير بزاوية 30 إلى 45 درجة"
         ],
         correctIndex: 3,
-        explanation: "Elevation reduces reflux.",
-        explanationAr: "رفع الرأس 30 إلى 45 درجة يقلل الارتجاع أثناء التغذية."
+        explanation: "Elevation reduces reflux. Keep the head raised during feeding and for a period afterwards, and stop the feed if aspiration is suspected.",
+        explanationAr: "رفع الرأس 30 إلى 45 درجة يقلل الارتجاع أثناء التغذية. أبقِ الرأس مرفوعاً أثناء التغذية وبعدها فترة، وأوقف الغذاء إن اشتبه شفط."
       },
       {
         id: "q-L07-022-03",
@@ -5362,8 +5362,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "الكدمات"
         ],
         correctIndex: 1,
-        explanation: "Water flushes clear residue.",
-        explanationAr: "غسل الأنبوب بالماء يزيل البقايا ويمنع الانسداد."
+        explanation: "Water flushes clear residue. Flush before and after feeds and medicines, using water as prescribed.",
+        explanationAr: "غسل الأنبوب بالماء يزيل البقايا ويمنع الانسداد. اغسل قبل الأغذية والأدوية وبعدها بماء كما وُصف."
       },
       {
         id: "q-L07-022-05",
@@ -5553,8 +5553,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "مباشرة في الوريد"
         ],
         correctIndex: 3,
-        explanation: "PN bypasses the digestive tract.",
-        explanationAr: "التغذية الوريدية تتجاوز الجهاز الهضمي وتُعطى مباشرة في وريد كبير."
+        explanation: "PN bypasses the digestive tract. Use it when the gut cannot absorb enough.",
+        explanationAr: "التغذية الوريدية تتجاوز الجهاز الهضمي وتُعطى مباشرة في وريد كبير. استخدمها حين لا تستطيع أمعاء امتصاص كفاية."
       },
       {
         id: "q-L07-023-02",
@@ -5593,8 +5593,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "غير مؤلم"
         ],
         correctIndex: 1,
-        explanation: "High osmolarity damages small veins.",
-        explanationAr: "المحاليل عالية الأسمولية تتلف الأوردة الطرفية فتحتاج خطاً مركزياً."
+        explanation: "High osmolarity damages small veins. A dedicated central lumen reduces infection and damage.",
+        explanationAr: "المحاليل عالية الأسمولية تتلف الأوردة الطرفية فتحتاج خطاً مركزياً. تجويف مركزي مخصص يقلل عدوى وتلفاً."
       },
       {
         id: "q-L07-023-04",
@@ -6075,8 +6075,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "التغذية الأنبوبية"
         ],
         correctIndex: 2,
-        explanation: "Vomit and urine are measured outputs.",
-        explanationAr: "القيء والبول مخرجات تُقاس وتُسجل في ميزان السوائل."
+        explanation: "Vomit and urine are measured outputs. Drains, stool and insensible losses complete the picture.",
+        explanationAr: "القيء والبول مخرجات تُقاس وتُسجل في ميزان السوائل. مصارف وبراز وفقدان غير محسوس يكملون صورة."
       },
       {
         id: "q-L07-025-03",
@@ -6095,8 +6095,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "وزن الجسم"
         ],
         correctIndex: 3,
-        explanation: "1 kg is roughly 1 litre of fluid.",
-        explanationAr: "كل 1 كغ من الوزن يعادل تقريباً 1 لتر من السوائل."
+        explanation: "1 kg is roughly 1 litre of fluid. Weigh at the same time, scale and clothing daily.",
+        explanationAr: "كل 1 كغ من الوزن يعادل تقريباً 1 لتر من السوائل. زن بوقت وميزان وملابس نفسها يومياً."
       },
       {
         id: "q-L07-025-04",
@@ -6426,8 +6426,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "إعطاء المزيد من السوائل"
         ],
         correctIndex: 0,
-        explanation: "These are signs of fluid overload.",
-        explanationAr: "هذه علامات حمل سائلي، فيُبطأ التسريب ويُبلّغ فوراً."
+        explanation: "These are signs of fluid overload. Sit the patient up, give oxygen to target and escalate.",
+        explanationAr: "هذه علامات حمل سائلي، فيُبطأ التسريب ويُبلّغ فوراً. أجلس مريضاً منتصباً وأعطِ أكسجيناً لهدف وصعّد."
       },
       {
         id: "q-L07-026-08",
@@ -6526,8 +6526,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "التكيف غير الفعال"
         ],
         correctIndex: 1,
-        explanation: "Findings match fluid volume deficit.",
-        explanationAr: "النتائج تطابق نقص حجم السوائل: عطش وجفاف وبول مركز."
+        explanation: "Findings match fluid volume deficit. Replace fluid and reassess observations and urine output.",
+        explanationAr: "النتائج تطابق نقص حجم السوائل: عطش وجفاف وبول مركز. عوّض سائلاً وأعد تقييم علامات وإخراج بول."
       }
     ]
   },
@@ -6597,8 +6597,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "باراسيتامول"
         ],
         correctIndex: 1,
-        explanation: "Furosemide promotes fluid excretion.",
-        explanationAr: "الفوروسيميد مدر عروة يحفز إخراج السوائل في البول."
+        explanation: "Furosemide promotes fluid excretion. Monitor potassium, urine output and daily weights.",
+        explanationAr: "الفوروسيميد مدر عروة يحفز إخراج السوائل في البول. راقب بوتاسيوماً وإخراج بول وأوزاناً يومية."
       },
       {
         id: "q-L07-027-04",
@@ -6617,8 +6617,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "تخن الجلد"
         ],
         correctIndex: 2,
-        explanation: "1 litre of fluid equals about 1 kg.",
-        explanationAr: "كل لتر سائل يعادل نحو 1 كغ، فيظهر الفائض كزيادة وزن."
+        explanation: "1 litre of fluid equals about 1 kg. Report gains over one kilogram in a day.",
+        explanationAr: "كل لتر سائل يعادل نحو 1 كغ، فيظهر الفائض كزيادة وزن. بلّغ اكتساباً فوق كيلوغرام في يوم."
       },
       {
         id: "q-L07-027-05",
@@ -6657,8 +6657,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "النحاس"
         ],
         correctIndex: 0,
-        explanation: "Loop diuretics cause hypokalaemia.",
-        explanationAr: "مدرات العروة تسبب نقص البوتاسيوم، فيُراقب ويُعوّض."
+        explanation: "Loop diuretics cause hypokalaemia. Check magnesium as well; losses travel together.",
+        explanationAr: "مدرات العروة تسبب نقص البوتاسيوم، فيُراقب ويُعوّض. افحص مغنيسيوم أيضاً؛ فقدان يسافر معاً."
       },
       {
         id: "q-L07-027-07",
@@ -6808,8 +6808,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "120 ممول/لتر فقط"
         ],
         correctIndex: 0,
-        explanation: "The normal range is 135 to 145 mmol/L.",
-        explanationAr: "المدى الطبيعي للصوديوم 135 إلى 145 ملي مول/ل."
+        explanation: "The normal range is 135 to 145 mmol/L. Severe symptoms need urgent senior review and monitoring.",
+        explanationAr: "المدى الطبيعي للصوديوم 135 إلى 145 ملي مول/ل. أعراض شديدة تحتاج مراجعة عليا عاجلة ومراقبة."
       },
       {
         id: "q-L07-028-02",
@@ -7059,8 +7059,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "110 mmol/L"
         ],
         correctIndex: 1,
-        explanation: "Normal is 135 to 145 mmol/L.",
-        explanationAr: "المدى الطبيعي للصوديوم 135 إلى 145 ملي مول/ل."
+        explanation: "Normal is 135 to 145 mmol/L. Above 145 usually signals water deficit, not salt excess.",
+        explanationAr: "المدى الطبيعي للصوديوم 135 إلى 145 ملي مول/ل. فوق 145 يشير عادة لعجز ماء لا فرط ملح."
       },
       {
         id: "q-L07-029-02",
@@ -7079,8 +7079,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "حكة"
         ],
         correctIndex: 2,
-        explanation: "Hyperosmolality triggers thirst.",
-        explanationAr: "فرط الأسمولية يحفز العطش ويسبب هبوط الوعي عند الشدة."
+        explanation: "Hyperosmolality triggers thirst. Patients who cannot ask for water need scheduled fluids.",
+        explanationAr: "فرط الأسمولية يحفز العطش ويسبب هبوط الوعي عند الشدة. مرضى لا يستطيعون طلب ماء يحتاجون سوائل مجدولة."
       },
       {
         id: "q-L07-029-03",
@@ -7139,8 +7139,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "كلوريد البوتاسيوم"
         ],
         correctIndex: 1,
-        explanation: "Hypotonic fluids replace free water.",
-        explanationAr: "السوائل ناقصة التوتر مثل الدكستروز 5% تعوض الماء الحر بأمان."
+        explanation: "Hypotonic fluids replace free water. Correct slowly, about ten millimoles per litre daily at most.",
+        explanationAr: "السوائل ناقصة التوتر مثل الدكستروز 5% تعوض الماء الحر بأمان. صحح ببطء نحو عشرة مليمول لكل لتر يومياً كحد أقصى."
       },
       {
         id: "q-L07-029-06",
@@ -7310,8 +7310,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "2.5 mmol/L فقط"
         ],
         correctIndex: 2,
-        explanation: "Normal is 3.5 to 5.0 mmol/L.",
-        explanationAr: "المدى الطبيعي للبوتاسيوم 3.5 إلى 5.0 ملي مول/ل."
+        explanation: "Normal is 3.5 to 5.0 mmol/L. Severe hypokalaemia risks arrhythmia and needs cardiac monitoring.",
+        explanationAr: "المدى الطبيعي للبوتاسيوم 3.5 إلى 5.0 ملي مول/ل. نقص بوتاسيوم شديد يخاطر باضطراب نظم ويحتاج مراقبة قلبية."
       },
       {
         id: "q-L07-030-02",
@@ -7330,8 +7330,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "موجات U"
         ],
         correctIndex: 3,
-        explanation: "U waves and flat T waves are typical.",
-        explanationAr: "موجات U وتسطح T من علامات نقص البوتاسيوم في التخطيط."
+        explanation: "U waves and flat T waves are typical. Correct magnesium too, or potassium will not stay corrected.",
+        explanationAr: "موجات U وتسطح T من علامات نقص البوتاسيوم في التخطيط. صحح مغنيسيوم أيضاً وإلا لن يبقى بوتاسيوم مصححاً."
       },
       {
         id: "q-L07-030-03",
@@ -7390,8 +7390,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "مع المراقبة"
         ],
         correctIndex: 2,
-        explanation: "A bolus can cause cardiac arrest.",
-        explanationAr: "الدفعة الوريدية السريعة قد تسبب توقف القلب، فيُعطى مخففاً ببطء."
+        explanation: "A bolus can cause cardiac arrest. Dilute it, use a pump, and check urine output first.",
+        explanationAr: "الدفعة الوريدية السريعة قد تسبب توقف القلب، فيُعطى مخففاً ببطء. خففه واستخدم مضخة وافحص إخراج بول أولاً."
       },
       {
         id: "q-L07-030-06",
@@ -7470,8 +7470,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "مضغها"
         ],
         correctIndex: 2,
-        explanation: "This reduces GI irritation.",
-        explanationAr: "تناولها مع الطعام وكوب ماء يقلل تهيج الجهاز الهضمي."
+        explanation: "This reduces GI irritation. Report muscle weakness, cramps or palpitations between blood tests.",
+        explanationAr: "تناولها مع الطعام وكوب ماء يقلل تهيج الجهاز الهضمي. بلّغ ضعف عضل أو تشنجات أو خفقاناً بين فحوص دم."
       },
       {
         id: "q-L07-030-10",
@@ -7581,8 +7581,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "ارتفاع قطعة ST فقط"
         ],
         correctIndex: 0,
-        explanation: "Peaked T waves appear early.",
-        explanationAr: "موجات T المدببة العالية تظهر مبكراً في فرط البوتاسيوم."
+        explanation: "Peaked T waves appear early. Wide QRS and sine wave follow if potassium keeps rising.",
+        explanationAr: "موجات T المدببة العالية تظهر مبكراً في فرط البوتاسيوم. QRS واسع وموجة جيبية يتبعان إن واصل بوتاسيوم ارتفاعاً."
       },
       {
         id: "q-L07-031-03",
@@ -7661,8 +7661,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "خطر الإصابة بالوذمة"
         ],
         correctIndex: 0,
-        explanation: "Insulin can drop glucose hours later.",
-        explanationAr: "الإنسولين قد يخفض الجلوكوز بعد ساعات، فتُراقب السكر."
+        explanation: "Insulin can drop glucose hours later. Check glucose for hours after insulin treatment ends.",
+        explanationAr: "الإنسولين قد يخفض الجلوكوز بعد ساعات، فتُراقب السكر. افحص جلوكوزاً لساعات بعد انتهاء علاج أنسولين."
       },
       {
         id: "q-L07-031-07",
@@ -7872,8 +7872,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "فترة QT المطولة"
         ],
         correctIndex: 3,
-        explanation: "Low calcium prolongs repolarisation.",
-        explanationAr: "نقص الكالسيوم يطيل QT ويخاطر باضطراب نظم بطيني."
+        explanation: "Low calcium prolongs repolarisation. Check magnesium and albumin alongside calcium.",
+        explanationAr: "نقص الكالسيوم يطيل QT ويخاطر باضطراب نظم بطيني. افحص مغنيسيوماً وألبوميناً بجانب كالسيوم."
       },
       {
         id: "q-L07-032-05",
@@ -8123,8 +8123,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "بعد غسيل الكلى فقط"
         ],
         correctIndex: 0,
-        explanation: "They bind phosphate present in food.",
-        explanationAr: "الرابطات تُؤخذ مع الوجبات لترتبط فوسفات الطعام."
+        explanation: "They bind phosphate present in food. Timing with food is what makes binders work.",
+        explanationAr: "الرابطات تُؤخذ مع الوجبات لترتبط فوسفات الطعام. توقيت مع طعام ما يجعل روابط تعمل."
       },
       {
         id: "q-L07-033-05",
@@ -8143,8 +8143,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "إعطاء سوائل فموية"
         ],
         correctIndex: 1,
-        explanation: "These are signs of magnesium toxicity.",
-        explanationAr: "هذه علامات سمية المغنيزيوم: أوقف التسريب واطلب المساعدة."
+        explanation: "These are signs of magnesium toxicity. Calcium gluconate is the antidote; monitor breathing closely.",
+        explanationAr: "هذه علامات سمية المغنيزيوم: أوقف التسريب واطلب المساعدة. غلوكونات كالسيوم مضاد؛ راقب تنفساً عن قرب."
       },
       {
         id: "q-L07-033-06",
@@ -8183,8 +8183,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "مريض يعاني من سوء تغذية وبدأ في تلقي التغذية"
         ],
         correctIndex: 3,
-        explanation: "Refeeding drives phosphate into cells.",
-        explanationAr: "إعادة التغذية تدفع الفوسفات إلى الخلايا فينقص في الدم."
+        explanation: "Refeeding drives phosphate into cells. Start feeding slowly with thiamine and electrolyte monitoring.",
+        explanationAr: "إعادة التغذية تدفع الفوسفات إلى الخلايا فينقص في الدم. ابدأ تغذية ببطء بثيامين ومراقبة شوارد."
       },
       {
         id: "q-L07-033-08",
@@ -8203,8 +8203,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "قصر فترة PR"
         ],
         correctIndex: 0,
-        explanation: "Low magnesium predisposes to torsades.",
-        explanationAr: "نقص المغنيزيوم يطيل QT ويهيئ للتورساد دي بوانت."
+        explanation: "Low magnesium predisposes to torsades. Correct magnesium and potassium and monitor the ECG.",
+        explanationAr: "نقص المغنيزيوم يطيل QT ويهيئ للتورساد دي بوانت. صحح مغنيسيوماً وبوتاسيوماً وراقب تخطيط قلب."
       },
       {
         id: "q-L07-033-09",
@@ -8223,8 +8223,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "انخفاض سكر الدم"
         ],
         correctIndex: 1,
-        explanation: "Phosphate binds calcium and lowers it.",
-        explanationAr: "الفوسفات يرتبط بالكالسيوم فيخفضه ويسبب حكة وتكززاً."
+        explanation: "Phosphate binds calcium and lowers it. Binders with meals and dietitian review control phosphate.",
+        explanationAr: "الفوسفات يرتبط بالكالسيوم فيخفضه ويسبب حكة وتكززاً. روابط مع وجبات ومراجعة أخصائي تغذية يضبطان فوسفات."
       },
       {
         id: "q-L07-033-10",
@@ -8243,8 +8243,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "تروبونين فقط"
         ],
         correctIndex: 2,
-        explanation: "PPIs can cause hypomagnesaemia.",
-        explanationAr: "مثبطات مضخة البروتون قد تسبب نقص مغنيزيوم عند الاستخدام المطول."
+        explanation: "PPIs can cause hypomagnesaemia. Low magnesium also makes potassium hard to correct.",
+        explanationAr: "مثبطات مضخة البروتون قد تسبب نقص مغنيزيوم عند الاستخدام المطول. مغنيسيوم منخفض يجعل بوتاسيوماً صعب تصحيح أيضاً."
       },
       {
         id: "q-L07-033-11",
@@ -8685,8 +8685,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "سلس البول الوظيفي"
         ],
         correctIndex: 1,
-        explanation: "The full bladder leaks small amounts.",
-        explanationAr: "المثانة الممتلئة تسرب كميات صغيرة أي سلس فائض."
+        explanation: "The full bladder leaks small amounts. Scan the bladder and assess for retention urgently.",
+        explanationAr: "المثانة الممتلئة تسرب كميات صغيرة أي سلس فائض. امسح مثانة وقيّم احتباساً بعجلة."
       },
       {
         id: "q-L07-035-08",
@@ -9067,8 +9067,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "كريات صلبة"
         ],
         correctIndex: 1,
-        explanation: "Types 3 and 4 are considered normal.",
-        explanationAr: "النوعان 3 و4 على مقياس بريستول هما الشكل الطبيعي."
+        explanation: "Types 3 and 4 are considered normal. Types one and two suggest constipation; five to seven diarrhoea.",
+        explanationAr: "النوعان 3 و4 على مقياس بريستول هما الشكل الطبيعي. أنواع واحد واثنان تقترح إمساكاً؛ خمسة لسبعة إسهالاً."
       },
       {
         id: "q-L07-037-02",
@@ -9087,8 +9087,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "أخضر"
         ],
         correctIndex: 2,
-        explanation: "Melaena indicates digested blood.",
-        explanationAr: "الميلينا براز أسود قطراني يدل على دم مهضوم من أعلى الجهاز الهضمي."
+        explanation: "Melaena indicates digested blood. Black tarry stool is digested blood until proven otherwise.",
+        explanationAr: "الميلينا براز أسود قطراني يدل على دم مهضوم من أعلى الجهاز الهضمي. براز أسود قطراني دم مهضوم حتى يثبت عكس."
       },
       {
         id: "q-L07-037-03",
@@ -9107,8 +9107,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "الأفيونات"
         ],
         correctIndex: 3,
-        explanation: "Opioids slow gut motility.",
-        explanationAr: "الأفيونات تبطئ حركة الأمعاء وتسبب إمساكاً يحتاج مليناً وقائياً."
+        explanation: "Opioids slow gut motility. Prescribe a laxative alongside opioids from the first dose.",
+        explanationAr: "الأفيونات تبطئ حركة الأمعاء وتسبب إمساكاً يحتاج مليناً وقائياً. اصف مليناً بجانب أفيونيات من جرعة أولى."
       },
       {
         id: "q-L07-037-04",
@@ -9127,8 +9127,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "100 غرام"
         ],
         correctIndex: 0,
-        explanation: "Fibre supports stool bulk and transit.",
-        explanationAr: "الألياف 25 إلى 30 غراماً يومياً تدعم حجم البراز وعبوره."
+        explanation: "Fibre supports stool bulk and transit. Increase fibre gradually with fluid to avoid bloating.",
+        explanationAr: "الألياف 25 إلى 30 غراماً يومياً تدعم حجم البراز وعبوره. زد أليافاً تدريجياً بسائل لتجنب انتفاخ."
       },
       {
         id: "q-L07-037-05",
@@ -9227,8 +9227,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "القرع فقط"
         ],
         correctIndex: 1,
-        explanation: "Palpation can alter bowel sounds.",
-        explanationAr: "الإصغاء قبل الجس لأن الجس قد يغير أصوات الأمعاء."
+        explanation: "Palpation can alter bowel sounds. Inspect first, then auscultate, percuss and palpate last.",
+        explanationAr: "الإصغاء قبل الجس لأن الجس قد يغير أصوات الأمعاء. افحص أولاً ثم تسمع واقرع واجس أخيراً."
       },
       {
         id: "q-L07-037-10",
@@ -9318,8 +9318,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "مضادات الحموضة التي تحتوي على المغنيسيوم"
         ],
         correctIndex: 2,
-        explanation: "Opioids reduce gut motility.",
-        explanationAr: "المورفين يقلل حركة الأمعاء وهو أشيع سبب دوائي للإمساك."
+        explanation: "Opioids reduce gut motility. Add a stimulant or osmotic laxative as prescribed.",
+        explanationAr: "المورفين يقلل حركة الأمعاء وهو أشيع سبب دوائي للإمساك. أضف مليناً منبهاً أو أسموزياً كما وُصف."
       },
       {
         id: "q-L07-038-02",
@@ -9338,8 +9338,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "السوائل المنتظمة، الألياف والتمارين"
         ],
         correctIndex: 3,
-        explanation: "Lifestyle measures are first-line.",
-        explanationAr: "السوائل والألياف والحركة هي الخط الأول للوقاية."
+        explanation: "Lifestyle measures are first-line. Build habits around meals to use the gastrocolic reflex.",
+        explanationAr: "السوائل والألياف والحركة هي الخط الأول للوقاية. ابنِ عادات حول وجبات لاستخدام منعكس معدي قولوني."
       },
       {
         id: "q-L07-038-03",
@@ -9378,8 +9378,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "فقر الدم فقط"
         ],
         correctIndex: 1,
-        explanation: "Straining causes venous engorgement.",
-        explanationAr: "الإجهاد يسبب احتقان الأوردة حول الشرج فتتكون البواسير."
+        explanation: "Straining causes venous engorgement. Prevent straining, especially in cardiac patients.",
+        explanationAr: "الإجهاد يسبب احتقان الأوردة حول الشرج فتتكون البواسير. امنع إجهاداً خاصة في مرضى قلب."
       },
       {
         id: "q-L07-038-05",
@@ -9418,8 +9418,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "انحشار برازي مع تسريب فيضان"
         ],
         correctIndex: 3,
-        explanation: "Liquid stool bypasses a hard mass.",
-        explanationAr: "البراز السائل يتجاوز كتلة صلبة فيحدث سلس فائض."
+        explanation: "Liquid stool bypasses a hard mass. Liquid leakage around impaction is not ordinary diarrhoea.",
+        explanationAr: "البراز السائل يتجاوز كتلة صلبة فيحدث سلس فائض. تسرب سائل حول انحشار ليس إسهالاً عادياً."
       },
       {
         id: "q-L07-038-07",
@@ -9569,8 +9569,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "ثلاثة برازات رخوة أو أكثر يومياً"
         ],
         correctIndex: 3,
-        explanation: "Frequency and consistency define it.",
-        explanationAr: "ثلاث مرات أو أكثر من براز رخو يومياً هو تعريف الإسهال."
+        explanation: "Frequency and consistency define it. Assess dehydration and red flags alongside frequency.",
+        explanationAr: "ثلاث مرات أو أكثر من براز رخو يومياً هو تعريف الإسهال. قيّم جفافاً وعلامات حمراء بجانب تكرار."
       },
       {
         id: "q-L07-039-02",
@@ -9689,8 +9689,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "القهوة"
         ],
         correctIndex: 1,
-        explanation: "ORS replaces fluid and electrolytes.",
-        explanationAr: "محلول الإماهة الفموي يعوض السوائل والشوارد بأمان."
+        explanation: "ORS replaces fluid and electrolytes. Small frequent sips work better than large volumes.",
+        explanationAr: "محلول الإماهة الفموي يعوض السوائل والشوارد بأمان. رشفات صغيرة متكررة تعمل أفضل من أحجام كبيرة."
       },
       {
         id: "q-L07-039-08",
@@ -9709,8 +9709,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "أصوات أمعاء نشطة"
         ],
         correctIndex: 2,
-        explanation: "Hypovolaemia needs urgent IV fluids.",
-        explanationAr: "هبوط الضغط مع انقطاع البول يعني نقص حجم يحتاج سوائل وريدية."
+        explanation: "Hypovolaemia needs urgent IV fluids. Escalate immediately and monitor urine output hourly.",
+        explanationAr: "هبوط الضغط مع انقطاع البول يعني نقص حجم يحتاج سوائل وريدية. صعّد فوراً وراقب إخراج بول كل ساعة."
       },
       {
         id: "q-L07-039-09",
@@ -9729,8 +9729,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "التنظيف اللطيف وكريم حاجز"
         ],
         correctIndex: 3,
-        explanation: "Barrier protection prevents breakdown.",
-        explanationAr: "التنظيف اللطيف والكريم الحاجز يمنعان تلف الجلد."
+        explanation: "Barrier protection prevents breakdown. Protect skin early; breakdown happens within hours.",
+        explanationAr: "التنظيف اللطيف والكريم الحاجز يمنعان تلف الجلد. احمِ جلداً مبكراً؛ تلف يحدث خلال ساعات."
       },
       {
         id: "q-L07-039-10",
@@ -9769,8 +9769,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "العمل في حال الشعور بتحسن"
         ],
         correctIndex: 1,
-        explanation: "This limits outbreak spread.",
-        explanationAr: "البقاء بعيداً عن العمل حتى 48 ساعة بلا أعراض يحد من التفشي."
+        explanation: "This limits outbreak spread. Clean the environment; norovirus survives well on surfaces.",
+        explanationAr: "البقاء بعيداً عن العمل حتى 48 ساعة بلا أعراض يحد من التفشي. نظف بيئة؛ نوروفيروس ينجو جيداً على أسطح."
       },
       {
         id: "q-L07-039-12",
@@ -9860,8 +9860,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "أسبوعياً"
         ],
         correctIndex: 2,
-        explanation: "A heavy bag may leak or detach.",
-        explanationAr: "الكيس ثقيل عند امتلائه بثلث إلى نصفه وقد يسرب أو ينفصل."
+        explanation: "A heavy bag may leak or detach. Weight pulls the flange away and breaks the seal.",
+        explanationAr: "الكيس ثقيل عند امتلائه بثلث إلى نصفه وقد يسرب أو ينفصل. وزن يسحب شفة بعيداً ويكسر ختماً."
       },
       {
         id: "q-L07-040-04",
@@ -9980,8 +9980,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "تأجيل التعليم حتى الخروج"
         ],
         correctIndex: 0,
-        explanation: "Early involvement builds confidence.",
-        explanationAr: "المشاركة المبكرة للمريض مع الخصوصية والدعم تبني الثقة."
+        explanation: "Early involvement builds confidence. Peer support and stoma nurse follow-up sustain confidence.",
+        explanationAr: "المشاركة المبكرة للمريض مع الخصوصية والدعم تبني الثقة. دعم أقران ومتابعة ممرض فغر يحفظان ثقة."
       },
       {
         id: "q-L07-040-10",
@@ -10362,8 +10362,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "عسر التبول (Dysuria)"
         ],
         correctIndex: 0,
-        explanation: "It indicates digested upper GI blood.",
-        explanationAr: "الميلينا براز أسود يدل على دم مهضوم من الجهاز الهضمي العلوي."
+        explanation: "It indicates digested upper GI blood. Report melaena promptly and check observations and haemoglobin.",
+        explanationAr: "الميلينا براز أسود يدل على دم مهضوم من الجهاز الهضمي العلوي. بلّغ ميلينا فوراً وافحص علامات وهيموغلوبيناً."
       },
       {
         id: "q-L07-042-04",
@@ -10402,8 +10402,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "عطش خفيف"
         ],
         correctIndex: 2,
-        explanation: "These suggest aspiration.",
-        explanationAr: "السعال وضيق النفس والحمى توحي بالاستنشاق وتحتاج تقييماً."
+        explanation: "These suggest aspiration. Stop the feed, sit the patient up, assess breathing and escalate immediately.",
+        explanationAr: "السعال وضيق النفس والحمى توحي بالاستنشاق وتحتاج تقييماً. أوقف غذاء وأجلس مريضاً منتصباً وقيّم تنفساً وصعّد فوراً."
       },
       {
         id: "q-L07-042-06",
@@ -10422,8 +10422,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "مراجعة الحاجة يومياً وإزالتها مبكراً"
         ],
         correctIndex: 3,
-        explanation: "Fewer catheter days mean lower risk.",
-        explanationAr: "أيام قسطرة أقل تعني خطر عدوى أقل، فراجع الحاجة يومياً."
+        explanation: "Fewer catheter days mean lower risk. Daily review is the bundle step that shortens catheter duration.",
+        explanationAr: "أيام قسطرة أقل تعني خطر عدوى أقل، فراجع الحاجة يومياً. مراجعة يومية خطوة حزمة تقصر مدة قسطرة."
       },
       {
         id: "q-L07-042-07",
@@ -10502,8 +10502,8 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "إسهال مع ضغط دم 80/50 وانخفاض إخراج البول"
         ],
         correctIndex: 3,
-        explanation: "Hypovolaemia is life threatening.",
-        explanationAr: "إسهال مع ضغط 80/50 وبول متناقص يعني نقص حجم مهدد للحياة."
+        explanation: "Hypovolaemia is life threatening. Unstable circulation outranks routine nutrition or elimination tasks.",
+        explanationAr: "إسهال مع ضغط 80/50 وبول متناقص يعني نقص حجم مهدد للحياة. دورة غير مستقرة تتفوق مهام تغذية أو إخراج روتينية."
       },
       {
         id: "q-L07-042-11",

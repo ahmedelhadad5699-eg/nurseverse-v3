@@ -63,6 +63,10 @@ export type RootStackParamList = {
   SkillGalaxy: undefined;
   /** Body-map explorer: organ/system entry to real lessons, questions, diseases. */
   BodyMap: undefined;
+  /** Partner programs (goals 9/14/11): linked only behind feature flags, licensed-partner gated. */
+  Partners: undefined;
+  /** Code Blue 2D educational simulation (goal 10 foundation, flag-gated). */
+  CodeBlueSim: undefined;
   /** Competency profile dashboard (evidence-based progress). */
   Competency: undefined;
   /** AI tutor: grounded answers from platform content, routed to a specialist. */

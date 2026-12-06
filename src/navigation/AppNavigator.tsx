@@ -26,6 +26,8 @@ import PublicCertificateScreen from '../screens/PublicCertificateScreen';
 import { parseVerifyHash } from '../engine/certificate';
 import SkillGalaxyScreen from '../screens/SkillGalaxyScreen';
 import BodyMapScreen from '../screens/BodyMapScreen';
+import PartnersScreen from '../screens/PartnersScreen';
+import CodeBlueSimScreen from '../screens/CodeBlueSimScreen';
 import ClinicalCasesScreen from '../screens/ClinicalCasesScreen';
 import SimulationLabScreen from '../screens/SimulationLabScreen';
 import OwnerScreen from '../screens/OwnerScreen';
@@ -225,6 +227,10 @@ function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): Re
       return SkillGalaxyScreen;
     case 'BodyMap':
       return BodyMapScreen;
+    case 'Partners':
+      return PartnersScreen;
+    case 'CodeBlueSim':
+      return CodeBlueSimScreen;
     case 'Competency':
       return CompetencyScreen;
     case 'Tutor':
@@ -390,6 +396,16 @@ export default function AppNavigator({
         <Stack.Screen
           name="BodyMap"
           component={resolveScreen('BodyMap')}
+          options={{ headerShown: false }}
+        />
+        <Stack.Screen
+          name="Partners"
+          component={resolveScreen('Partners')}
+          options={{ headerShown: false }}
+        />
+        <Stack.Screen
+          name="CodeBlueSim"
+          component={resolveScreen('CodeBlueSim')}
           options={{ headerShown: false }}
         />
         <Stack.Screen

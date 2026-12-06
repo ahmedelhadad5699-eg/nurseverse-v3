@@ -91,8 +91,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الراحة"
         ],
         correctIndex: 0,
-        explanation: "Both impair healing and increase ulcer risk.",
-        explanationAr: "التدخين ومضادات الالتهاب غير الستيرويدية يعيقان التئام المخاطية ويزيدان خطر القرحة."
+        explanation: "Smoking and NSAIDs impair mucosal healing and increase ulcer risk, so they must be avoided.",
+        explanationAr: "التدخين ومضادات الالتهاب يعيقان التئام الغشاء المخاطي ويزيدان خطر القرحة، لذا يجب تجنبهما."
       },
       {
         id: "q-L09-001-05",
@@ -302,8 +302,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "دم مهضوم جزئياً بواسطة الحمض"
         ],
         correctIndex: 3,
-        explanation: "Stomach acid turns blood dark brown.",
-        explanationAr: "حمض المعدة يحول الدم إلى لون بني داكن فيبدو القيء كتفل القهوة."
+        explanation: "Stomach acid partially digests blood, turning it dark brown to resemble coffee-ground emesis.",
+        explanationAr: "حمض المعدة يهضم الدم جزئياً ويحوله إلى لون بني داكن ليبدو القيء كتفل القهوة."
       },
       {
         id: "q-L09-002-03",
@@ -342,8 +342,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "المشي"
         ],
         correctIndex: 1,
-        explanation: "Endoscopy or surgery may be needed urgently.",
-        explanationAr: "الصيام عن الفم ضروري لأن التنظير أو الجراحة قد تُجرى بشكل عاجل."
+        explanation: "Patients with active bleeding need to be nil by mouth because urgent endoscopy or surgery may occur.",
+        explanationAr: "يجب أن يكون المريض ممنوعاً من الأكل والشرب لوجود نزف نشط قد يتطلب تنظيراً أو جراحة عاجلة."
       },
       {
         id: "q-L09-002-05",
@@ -382,8 +382,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "ارتفاع النبض وانخفاض ضغط الدم"
         ],
         correctIndex: 3,
-        explanation: "Compensation fails as blood volume falls.",
-        explanationAr: "ارتفاع النبض وهبوط الضغط يدلان على فشل التعويض مع انخفاض حجم الدم."
+        explanation: "A rising pulse and falling blood pressure indicate hypovolemic compensation failure from ongoing bleeding.",
+        explanationAr: "ارتفاع النبض وانخفاض ضغط الدم يدلان على فشل التعويض الحجمي بسبب النزف المستمر."
       },
       {
         id: "q-L09-002-07",
@@ -462,8 +462,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "عكس تأثير مضادات التخثر كما هو موصوف والإنعاش"
         ],
         correctIndex: 3,
-        explanation: "Uncontrolled coagulopathy worsens bleeding.",
-        explanationAr: "اعتلال التخثر غير المضبوط يفاقم النزف، فيُعكس أثر مضاد التخثر مع الإنعاش."
+        explanation: "Reversing anticoagulation and resuscitating stops uncontrolled bleeding exacerbated by an elevated INR.",
+        explanationAr: "عكس أثر مضاد التخثر والإنعاش يوقف النزف الذي يصعب السيطرة عليه بسبب ارتفاع الـ INR."
       },
       {
         id: "q-L09-002-11",
@@ -553,8 +553,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التهاب رئوي"
         ],
         correctIndex: 0,
-        explanation: "Diverticular vessels can bleed without pain.",
-        explanationAr: "أوعية الرتوج في القولون قد تنزف بغزارة دون ألم عند كبار السن."
+        explanation: "Diverticular vessels in older adults can erode and bleed heavily without causing abdominal pain.",
+        explanationAr: "أوعية الرتوج لدى كبار السن يمكن أن تنزف بغزارة ودون ألم بطني ملحوظ."
       },
       {
         id: "q-L09-003-03",
@@ -573,8 +573,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الإمساك"
         ],
         correctIndex: 1,
-        explanation: "Soft stool reduces straining.",
-        explanationAr: "الألياف والسوائل تجعل البراز ليناً فتقل الحاجة للإجهاد أثناء التغوط."
+        explanation: "High fibre and adequate fluids soften stool and prevent straining, which helps manage haemorrhoids.",
+        explanationAr: "الألياف العالية والسوائل الكافية تلين البراز وتمنع الإجهاد لتخفيف البواسير."
       },
       {
         id: "q-L09-003-04",
@@ -593,8 +593,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "النظام الغذائي"
         ],
         correctIndex: 2,
-        explanation: "Haemodynamic status guides urgency.",
-        explanationAr: "النبض والضغط يحددان درجة الإلحاح وحالة الدوران في النزف الكبير."
+        explanation: "Pulse and blood pressure assessments quickly reveal hemodynamic stability and determine bleeding severity.",
+        explanationAr: "تقييم النبض وضغط الدم يكشفان سريعاً عن استقرار الدورة الدموية ويحددان شدة النزف."
       },
       {
         id: "q-L09-003-05",
@@ -653,8 +653,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "ملين فقط"
         ],
         correctIndex: 1,
-        explanation: "Anticoagulation worsens bleeding risk.",
-        explanationAr: "مضادات التخثر تزيد خطر النزف، فتُراجع مع الفريق قبل المتابعة."
+        explanation: "Anticoagulants exacerbate bleeding risk and must be reviewed immediately when lower GI bleeding occurs.",
+        explanationAr: "مضادات التخثر تفاقم خطر النزف ويجب مراجعتها فوراً عند حدوث نزف سفلي."
       },
       {
         id: "q-L09-003-08",
@@ -673,8 +673,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "لا توجد تعليمات"
         ],
         correctIndex: 2,
-        explanation: "A clean bowel improves visualisation.",
-        explanationAr: "تحضير الأمعاء والسوائل يضمنان رؤية واضحة أثناء تنظير القولون."
+        explanation: "Bowel preparation and clear fluids ensure a clean colon for optimal visualization during colonoscopy.",
+        explanationAr: "تحضير الأمعاء والسوائل الواضحة يضمنان نظافة القولون لرؤية مثلى أثناء التنظير."
       },
       {
         id: "q-L09-003-09",
@@ -713,8 +713,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الانتظار"
         ],
         correctIndex: 0,
-        explanation: "Orthostatic changes suggest volume loss.",
-        explanationAr: "الدوخة عند الوقوف مع نبض 110 توحي بفقد حجم، فيُرقَد المريض ويُقيَّم ويُصعَّد."
+        explanation: "Dizziness and tachycardia on standing suggest significant volume loss; lie down and escalate care.",
+        explanationAr: "الدوخة وتسرع النبض عند الوقوف توحيان بفقد حجم كبير؛ أرقد المريض وصعّد الرعاية."
       },
       {
         id: "q-L09-003-11",
@@ -733,8 +733,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "سأقوم بالإجهاد"
         ],
         correctIndex: 1,
-        explanation: "Rebleeding can occur and needs urgent care.",
-        explanationAr: "النزف قد يتكرر، لذا يُبلَّغ عن الدوخة أو النزف الكبير فوراً."
+        explanation: "Reporting dizziness or large bleeding ensures prompt intervention if diverticular rebleeding occurs.",
+        explanationAr: "الإبلاغ عن الدوخة أو النزف الغزير يضمن التدخل السريع في حال تكرر نزف الرتوج."
       },
       {
         id: "q-L09-003-12",
@@ -753,8 +753,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "سعال عرضي"
         ],
         correctIndex: 2,
-        explanation: "Hypotension and confusion indicate shock.",
-        explanationAr: "هبوط الضغط مع التشوش يدلان على صدمة نزفية وهي الأكثر إلحاحاً."
+        explanation: "Hypotension and confusion indicate hypovolemic shock, making this the most critical finding to address.",
+        explanationAr: "هبوط الضغط والتشوش يدلان على صدمة حجمية، مما يجعلها العلامة الأكثر خطورة."
       }
     ]
   },
@@ -784,8 +784,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "شرب الكحول"
         ],
         correctIndex: 0,
-        explanation: "Gravity limits acid reflux at night.",
-        explanationAr: "رفع رأس السرير يستفيد من الجاذبية فيقل الارتجاع الحمضي ليلاً."
+        explanation: "Raising the head of the bed uses gravity to prevent stomach acid from refluxing into the oesophagus.",
+        explanationAr: "رفع رأس السرير يستغل الجاذبية لمنع ارتداد حمض المعدة نحو المريء."
       },
       {
         id: "q-L09-004-02",
@@ -804,8 +804,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "كثرة التبول"
         ],
         correctIndex: 1,
-        explanation: "Acid irritates the oesophageal lining.",
-        explanationAr: "الحرقة ناتجة عن تهيج الحمض لبطانة المريء وهي العرض الكلاسيكي."
+        explanation: "Heartburn occurs when acidic stomach contents irritate the sensitive lining of the lower oesophagus.",
+        explanationAr: "تحدث الحرقة عندما تهيج محتويات المعدة الحمضية بطانة المريء السفلية الحساسة."
       },
       {
         id: "q-L09-004-03",
@@ -844,8 +844,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "إبوبروفين"
         ],
         correctIndex: 3,
-        explanation: "NSAIDs reduce protective prostaglandins.",
-        explanationAr: "الإيبوبروفين يقلل البروستاغلاندين الواقي فيزيد تهيج مخاطية المعدة."
+        explanation: "Ibuprofen inhibits protective mucosal prostaglandins, increasing gastric irritation and ulcer risk.",
+        explanationAr: "الإيبوبروفين يثبط البروستاغلاندين الواقي للمخاطية، مما يزيد تهيج المعدة وخطر القرحة."
       },
       {
         id: "q-L09-004-05",
@@ -944,8 +944,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "ألجينات"
         ],
         correctIndex: 0,
-        explanation: "It relaxes the lower oesophageal sphincter.",
-        explanationAr: "حاصرات قنوات الكالسيوم ترخي مصرة المريء السفلية فتزيد الارتجاع."
+        explanation: "Calcium channel blockers relax the lower oesophageal sphincter, allowing acid to reflux more easily.",
+        explanationAr: "حاصرات قنوات الكالسيوم ترخي مصرة المريء السفلية، مما يسهل حدوث الارتجاع الحمضي."
       },
       {
         id: "q-L09-004-10",
@@ -964,8 +964,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التجنّب"
         ],
         correctIndex: 1,
-        explanation: "Alarm features may indicate malignancy.",
-        explanationAr: "الحرقة المستمرة مع فقر الدم وفقد الوزن علامات إنذار تستدعي تنظيراً عاجلاً."
+        explanation: "Persistent heartburn with anaemia and weight loss are alarm features requiring urgent endoscopy.",
+        explanationAr: "الحرقة المستمرة مع فقر الدم وفقد الوزن هي علامات إنذار تتطلب تنظيراً عاجلاً."
       },
       {
         id: "q-L09-004-11",
@@ -1004,8 +1004,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "مستخدم يومي لمضادات الالتهاب غير الستيرويدية والكحول"
         ],
         correctIndex: 3,
-        explanation: "NSAIDs and alcohol both damage the mucosa.",
-        explanationAr: "مضادات الالتهاب اليومية والكحول يضران المخاطية فترفع خطر التهاب المعدة."
+        explanation: "Daily NSAIDs and alcohol synergistically damage the gastric mucosa, raising gastritis risk.",
+        explanationAr: "الاستخدام اليومي لمضادات الالتهاب والكحول يتلفان مخاطية المعدة معاً ليرفعا خطر الالتهاب."
       }
     ]
   },
@@ -1055,8 +1055,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "السوائل"
         ],
         correctIndex: 2,
-        explanation: "Smoking increases relapse and surgery rates.",
-        explanationAr: "التدخين يزيد النكس ومعدل الجراحة في كرون، فالإقلاع جزء من الخطة."
+        explanation: "Smoking worsens Crohn disease severity, increasing both relapse rates and surgical interventions.",
+        explanationAr: "التدخين يفاقم شدة مرض كرون ويزيد من معدلات الانتكاس والتدخل الجراحي."
       },
       {
         id: "q-L09-005-03",
@@ -1075,8 +1075,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التهاب متفرق مع وجود مناطق سليمة بينه"
         ],
         correctIndex: 3,
-        explanation: "They are characteristic of Crohn disease.",
-        explanationAr: "الآفات القافزة تعني التهاباً بقعياً مع مناطق سليمة بينها وهي مميزة لكرون."
+        explanation: "Skip lesions refer to patchy areas of inflammation interspersed with normal bowel tissue in Crohn's.",
+        explanationAr: "الآفات القافزة تعني مناطق التهاب بقعية تتخللها أنسجة أمعاء سليمة في مرض كرون."
       },
       {
         id: "q-L09-005-04",
@@ -1135,8 +1135,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "فيتامين A فقط"
         ],
         correctIndex: 2,
-        explanation: "The terminal ileum absorbs vitamin B12.",
-        explanationAr: "اللفائفي الانتهائي يمتص فيتامين B12، فإصابته تسبب نقصه."
+        explanation: "The terminal ileum is the exclusive site for vitamin B12 absorption, leading to deficiency if diseased.",
+        explanationAr: "اللفائفي الانتهائي هو الموقع الوحيد لامتصاص فيتامين B12، وإصابته تؤدي إلى نقصه."
       },
       {
         id: "q-L09-005-07",
@@ -1195,8 +1195,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "المكسرات"
         ],
         correctIndex: 1,
-        explanation: "Low-residue food reduces obstruction risk.",
-        explanationAr: "الطعام قليل البقايا يقلل خطر الانسداد أثناء النشاط، مع طاقة عالية."
+        explanation: "A low-residue diet minimizes bowel bulk and lowers the risk of obstruction during a stricture flare.",
+        explanationAr: "النظام الغذائي قليل البقايا يقلل حجم الفضلات ويخفض خطر الانسداد أثناء نوبة التضيق."
       },
       {
         id: "q-L09-005-10",
@@ -1406,8 +1406,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "لرفع الهيموجلوبين"
         ],
         correctIndex: 0,
-        explanation: "Active colitis is a prothrombotic state.",
-        explanationAr: "التهاب القولون النشط حالة مخثرة، لذا تُعطى الوقاية من الجلطات الوريدية."
+        explanation: "Active systemic inflammation in IBD creates a prothrombotic state, making VTE prophylaxis vital.",
+        explanationAr: "الالتهاب الجهازي النشط في أمراض الأمعاء الالتهابية يخلق حالة مؤهبة للتخثر، لذا الوقاية ضرورية."
       },
       {
         id: "q-L09-006-08",
@@ -1426,8 +1426,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "النحاس"
         ],
         correctIndex: 1,
-        explanation: "Diarrhoea causes potassium loss.",
-        explanationAr: "الإسهال الشديد يسبب فقد البوتاسيوم، فيُعوَّض ويُراقب."
+        explanation: "Severe diarrhoea leads to significant potassium depletion through GI fluid loss, requiring replacement.",
+        explanationAr: "الإسهال الشديد يؤدي إلى استنزاف كبير للبوتاسيوم عبر فقد سوائل الجهاز الهضمي، مما يتطلب تعويضه."
       },
       {
         id: "q-L09-006-09",
@@ -1506,8 +1506,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "قلة التبرز"
         ],
         correctIndex: 1,
-        explanation: "May indicate blood dyscrasia.",
-        explanationAr: "التهاب الحلق والكدمات غير المبررة على ميسالازين قد يدلان على اضطراب دموي ويجب الإبلاغ."
+        explanation: "A sore throat and bruising on mesalazine can indicate severe bone marrow suppression and blood dyscrasia.",
+        explanationAr: "تهيج الحلق والكدمات مع ميسالازين قد يدلان على تثبيط خطير لنخاع العظم واضطراب بالدم."
       }
     ]
   },
@@ -1537,8 +1537,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الالتصاقات"
         ],
         correctIndex: 3,
-        explanation: "Prior surgery creates scar bands.",
-        explanationAr: "الالتصاقات من جراحة سابقة تنتج أشرطة ندبية تخنق الأمعاء وهي أشيع سبب للانسداد."
+        explanation: "Previous abdominal surgery creates fibrous scar tissue bands, making adhesions the top SBO cause.",
+        explanationAr: "الجراحات البطنية السابقة تخلق أشرطة ندبية ليفية، مما يجعل الالتصاقات السبب الأول للانسداد."
       },
       {
         id: "q-L09-007-02",
@@ -1557,8 +1557,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "ارتجاع"
         ],
         correctIndex: 0,
-        explanation: "Absolute constipation is a key sign.",
-        explanationAr: "غياب الغازات والبراز، أي الإمساك المطلق، علامة رئيسية على الانسداد."
+        explanation: "Absolute constipation and failure to pass flatus are cardinal clinical signs of bowel obstruction.",
+        explanationAr: "الإمساك المطلق وعدم خروج الغازات هما علامتان سريريتان رئيسيتان للانسداد المعوي."
       },
       {
         id: "q-L09-007-03",
@@ -1577,8 +1577,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "على ألياف"
         ],
         correctIndex: 1,
-        explanation: "Oral intake worsens distension and vomiting.",
-        explanationAr: "التناول الفموي يزيد الانتفاخ والقيء، فيُمنع الفم."
+        explanation: "Keeping suspected obstruction patients nil by mouth prevents worsening abdominal distension and vomiting.",
+        explanationAr: "إبقاء مرضى الاشتباه بالانسداد ممنوعين من الأكل والشرب يمنع تفاقم انتفاخ البطن والقيء."
       },
       {
         id: "q-L09-007-04",
@@ -1617,8 +1617,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "انسداد القناة الهضمية البعيدة"
         ],
         correctIndex: 3,
-        explanation: "Contents back up from low in the bowel.",
-        explanationAr: "القيء البرازي يعني انسداداً بعيداً لأن المحتويات ترتد من أسفل الأمعاء."
+        explanation: "Contents back up from low in the bowel, indicating a distal obstruction rather than upper GI conditions like gastritis.",
+        explanationAr: "القيء البرازي يحدث عندما ترتد المحتويات من الأجزاء السفلى للأمعاء، مما يشير إلى وجود انسداد معوي بعيد."
       },
       {
         id: "q-L09-007-06",
@@ -1657,8 +1657,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "نوم"
         ],
         correctIndex: 1,
-        explanation: "Both reduce bowel motility.",
-        explanationAr: "الأفيونات بعد الجراحة ونقص البوتاسيوم يقللان حركة الأمعاء فيسببان شللاً معوياً."
+        explanation: "Both post-operative opioids and hypokalaemia decrease gastrointestinal smooth muscle motility, causing paralytic ileus.",
+        explanationAr: "تؤدي مسكنات الأفيون بعد جراحة البطن ونقص بوتاسيوم الدم إلى تثبيط حركية الأمعاء، مما يسبب الشلل المعوي."
       },
       {
         id: "q-L09-007-08",
@@ -1697,8 +1697,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "تصوير بالأشعة السينية للبطن أو التصوير المقطعي المحوسب"
         ],
         correctIndex: 3,
-        explanation: "It shows dilated loops and air-fluid levels.",
-        explanationAr: "صورة البطن أو الطبقي يظهران العرى المتوسعة ومستويات الهواء والسائل."
+        explanation: "Abdominal X-ray or CT scans clearly show dilated bowel loops and air-fluid levels characteristic of obstruction.",
+        explanationAr: "تظهر صورة البطن الشعاعية أو التصوير المقطعي المحوسب عرى الأمعاء المتوسعة ومستويات السائل والهواء المميزة للانسداد."
       },
       {
         id: "q-L09-007-10",
@@ -1737,8 +1737,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "إعطاء طعام"
         ],
         correctIndex: 1,
-        explanation: "Perforation and sepsis are life threatening.",
-        explanationAr: "بطن متصلب مفاجئ مع ضغط 85/50 يوحي بالانثقاب، وهو مهدد للحياة ويستدعي تصعيداً عاجلاً."
+        explanation: "A rigid abdomen and hypotension (85/50) strongly suggest bowel perforation and septic shock, needing urgent escalation.",
+        explanationAr: "البطن المتصلب وانخفاض ضغط الدم الحاد يشيران إلى انخفاض التروية وانثقاب الأمعاء، مما يتطلب تدخلاً طارئاً عاجلاً."
       },
       {
         id: "q-L09-007-12",
@@ -1828,8 +1828,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "استخدام كمادات ساخنة"
         ],
         correctIndex: 2,
-        explanation: "Fasting is needed for anaesthesia.",
-        explanationAr: "الصيام لازم قبل التخدير، فيبقى المريض صائماً عن الفم."
+        explanation: "Nil by mouth status prevents aspiration of gastric contents during general anaesthesia for emergency surgery.",
+        explanationAr: "الصيام التام عن الطعام والشراب ضروري لمنع استنشاق محتويات المعدة أثناء التخدير العام لإجراء الجراحة."
       },
       {
         id: "q-L09-008-04",
@@ -1888,8 +1888,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "ارتفاع الجلوكوز فقط"
         ],
         correctIndex: 1,
-        explanation: "Inflammation raises these markers.",
-        explanationAr: "الالتهاب يرفع الكريات البيضاء والبروتين التفاعلي، وهما نموذجيان."
+        explanation: "Inflammation from acute appendicitis triggers an elevated white cell count (WCC) and C-reactive protein (CRP).",
+        explanationAr: "يؤدي الالتهاب الحاد في الزائدة الدودية إلى ارتفاع واضح في عدد كريات الدم البيضاء والبروتين المتفاعل C ‏(CRP)."
       },
       {
         id: "q-L09-008-07",
@@ -1908,8 +1908,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "ندبات أكثر"
         ],
         correctIndex: 2,
-        explanation: "Smaller incisions reduce tissue trauma.",
-        explanationAr: "الشقوق الصغيرة في الجراحة التنظيرية تقلل رض الأنسجة فيسرع التعافي ويقل الألم."
+        explanation: "Laparoscopic surgery uses smaller incisions, which minimizes tissue trauma, leading to faster recovery and less pain.",
+        explanationAr: "تستخدم الجراحة التنظيرية شقوقاً صغيرة تقلل من رضح الأنسجة، مما يسرع فترة التعافي ويقلل الألم بشكل ملحوظ."
       },
       {
         id: "q-L09-008-08",
@@ -1948,8 +1948,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "المشي"
         ],
         correctIndex: 0,
-        explanation: "Indicates wound infection or abscess.",
-        explanationAr: "حرارة مع إفراز قيحي من الجرح تدل على عدوى جرح أو خراج وتحتاج إبلاغاً."
+        explanation: "Fever and purulent discharge indicate a surgical site infection or abscess that requires prompt clinical reporting.",
+        explanationAr: "تدل الحمى مع الإفرازات القيحية من الجرح على وجود عدوى جراحية أو خراج يتطلب إبلاغ الطاقم الطبي فوراً."
       },
       {
         id: "q-L09-008-10",
@@ -1968,8 +1968,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "مراقبة"
         ],
         correctIndex: 1,
-        explanation: "Needs resuscitation and emergency surgery.",
-        explanationAr: "هبوط الضغط مع بطن متصلب يوحي بالانثقاب والتهاب الصفاق ويحتاج إنعاشاً وجراحة طارئة."
+        explanation: "Hypotension and a rigid abdomen indicate severe peritonitis from perforation, requiring immediate resuscitation and surgery.",
+        explanationAr: "هبوط الضغط مع بطن متصلب يوحي بالانثقاب والتهاب الصفاق المعمم، ويحتاج لإنعاش فوري وتدخل جراحي طارئ."
       },
       {
         id: "q-L09-008-11",
@@ -1988,8 +1988,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "النقرس"
         ],
         correctIndex: 2,
-        explanation: "Gynaecological causes mimic appendicitis.",
-        explanationAr: "الحمل خارج الرحم وأسباب المبيض تحاكي الزائدة، فتُستبعد عند امرأة في سن الإنجاب."
+        explanation: "Ectopic pregnancy and ovarian pathology must be excluded because gynaecological conditions frequently mimic appendicitis.",
+        explanationAr: "يجب استبعاد الحمل خارج الرحم وأمراض المبيض نظراً لتشابه أعراضها السريرية الكبيرة مع التهاب الزائدة الدودية."
       },
       {
         id: "q-L09-008-12",
@@ -2008,8 +2008,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "عدوى، خراج، أو علوص"
         ],
         correctIndex: 3,
-        explanation: "Needs prompt assessment and escalation.",
-        explanationAr: "حرارة وألم متزايد وغياب أصوات الأمعاء في اليوم الثاني توحي بعدوى أو خراج أو شلل معوي."
+        explanation: "Fever, increasing pain, and absent bowel sounds on Day 2 suggest postoperative complications like infection, abscess, or ileus.",
+        explanationAr: "الحمى وتزايد الألم وغياب أصوات الأمعاء في اليوم الثاني تشير إلى مضاعفات محتملة كالعدوى أو الخراج أو الشلل المعوي."
       }
     ]
   },
@@ -2059,8 +2059,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "داكن اللون"
         ],
         correctIndex: 2,
-        explanation: "Colour indicates good blood supply.",
-        explanationAr: "الفغرة السليمة وردية إلى حمراء ورطبة، واللون يدل على تروية جيدة."
+        explanation: "A healthy stoma is pink to red and moist, which directly indicates adequate vascular perfusion to the tissue.",
+        explanationAr: "الفغرة السليمة ذات لون وردي إلى أحمر ورطبة، مما يدل على تمتع النسيج بإمداد دموي كافٍ."
       },
       {
         id: "q-L09-009-03",
@@ -2079,8 +2079,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "اختبار الدم الخفي في البراز المناعي"
         ],
         correctIndex: 3,
-        explanation: "It detects hidden blood in stool.",
-        explanationAr: "الفحص المناعي للبراز يكشف الدم الخفي ويُستخدم للتحري."
+        explanation: "The faecal immunochemical test (FIT) detects occult blood in stool, making it an effective colorectal cancer screening tool.",
+        explanationAr: "يكشف الفحص المناعي للبراز عن وجود دم خفي، مما يجعله أداة فحص مثالية للتحري المبكر عن سرطانات القولون."
       },
       {
         id: "q-L09-009-04",
@@ -2099,8 +2099,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الكحول"
         ],
         correctIndex: 0,
-        explanation: "Healthy diet and activity reduce risk.",
-        explanationAr: "الحمية الغنية بالألياف والنشاط يقللان خطر سرطان القولون."
+        explanation: "A high fibre diet and regular physical activity promote bowel health and significantly lower colorectal cancer risk.",
+        explanationAr: "تساعد الحمية الغنية بالألياف وممارسة الرياضة بانتظام في تحسين صحة الأمعاء وتقليل خطر الإصابة بسرطان القولون."
       },
       {
         id: "q-L09-009-05",
@@ -2139,8 +2139,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "السعال"
         ],
         correctIndex: 2,
-        explanation: "The lumen is narrower and stool is solid.",
-        explanationAr: "اللمعة الأضيق والبراز الصلب في القولون الأيسر يسببان انسداداً وتغيراً في عادة التغوط."
+        explanation: "Left-sided colon tumours cause obstruction and changes in bowel habits because the lumen is narrower and stool is solid.",
+        explanationAr: "تسبب أورام القولون الأيسر انسدادات وتغييرات في التغوط لضيق تجويف الأمعاء وقوام البراز الصلب مقارنة بالجانب الأيمن."
       },
       {
         id: "q-L09-009-07",
@@ -2159,8 +2159,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "مستضد السرطان المضغي (CEA)"
         ],
         correctIndex: 3,
-        explanation: "Rising CEA can suggest recurrence.",
-        explanationAr: "ارتفاع CEA بعد العلاج قد يوحي بالنكس، فيُستخدم للمتابعة."
+        explanation: "Carcinoembryonic antigen (CEA) is a tumour marker monitored after colorectal cancer treatment to detect potential recurrence.",
+        explanationAr: "يُستخدم المستضد السرطاني المضغي (CEA) كمؤشر لمتابعة فعالية العلاج والكشف المبكر عن أي نكس محتمل للورم."
       },
       {
         id: "q-L09-009-08",
@@ -2179,8 +2179,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الغازات المعوية"
         ],
         correctIndex: 0,
-        explanation: "Indicates ischaemia and possible necrosis.",
-        explanationAr: "لون داكن أو أسود للفغرة يدل على إقفار ونخر محتمل ويستدعي إبلاغاً عاجلاً."
+        explanation: "A dusky or black stoma indicates severe ischaemia and possible tissue necrosis, requiring urgent surgical notification.",
+        explanationAr: "يشير لون الفغرة الداكن أو الأسود إلى نقص تروية خطير ونخر محتمل بالأنسجة، مما يستدعي إبلاغ الطبيب عاجلاً."
       },
       {
         id: "q-L09-009-09",
@@ -2199,8 +2199,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "تخطي الوجبات"
         ],
         correctIndex: 1,
-        explanation: "Ileostomy loses fluid and sodium.",
-        explanationAr: "فغرة اللفائفي تفقد سوائل وصوديوماً، فالحفاظ على الترطيب أساسي."
+        explanation: "Ileostomies produce high volumes of watery output, making patient education on maintaining hydration and sodium vital.",
+        explanationAr: "تنتج فغرة اللفائفي كميات كبيرة من الإفرازات السائلة، مما يجعل الحفاظ على ترطيب الجسم وتعويض الصوديوم أمراً حيوياً."
       },
       {
         id: "q-L09-009-10",
@@ -2219,8 +2219,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التجاهل"
         ],
         correctIndex: 2,
-        explanation: "Needs urgent assessment for blockage.",
-        explanationAr: "غياب الناتج 24 ساعة مع قيء وانتفاخ يوحي بالانسداد ويحتاج تقييماً عاجلاً."
+        explanation: "Lack of stoma output for 24 hours accompanied by vomiting and distension strongly suggests mechanical bowel obstruction.",
+        explanationAr: "غياب الناتج لمدة 24 ساعة مع القيء وانتفاخ البطن يشير بشدة إلى وجود انسداد ميكانيكي يستدعي تقييماً طبياً عاجلاً."
       },
       {
         id: "q-L09-009-11",
@@ -2239,8 +2239,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الإحالة لإجراء تقييم للجهاز الهضمي"
         ],
         correctIndex: 3,
-        explanation: "Occult GI cancer must be excluded.",
-        explanationAr: "فقر الدم الحديدي الجديد عند رجل في الخمسين يستدعي استبعاد سرطان هضمي خفي بالتنظير."
+        explanation: "New-onset iron deficiency anaemia in an older adult requires prompt gastrointestinal investigation to rule out occult cancer.",
+        explanationAr: "فقر الدم الناجم عن نقص الحديد لدى بالغ في منتصف العمر يتطلب إجراء استقصاءات هضمية لاستبعاد وجود ورم خفي."
       },
       {
         id: "q-L09-009-12",
@@ -2330,8 +2330,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الصيام"
         ],
         correctIndex: 0,
-        explanation: "Fibre softens stool and reduces pressure.",
-        explanationAr: "الألياف تلين البراز وتقلل الضغط داخل اللمعة فتقي من الرتوج."
+        explanation: "A high fibre diet softens stool and lowers intraluminal colonic pressure, helping to prevent diverticular disease.",
+        explanationAr: "تعمل الحمية الغنية بالألياف على تليين البراز وتقليل الضغط داخل تجويف القولون، مما يقي من تشكل الرتوج."
       },
       {
         id: "q-L09-010-04",
@@ -2370,8 +2370,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "إنه خافض للحرارة"
         ],
         correctIndex: 2,
-        explanation: "Inflamed bowel wall is fragile.",
-        explanationAr: "جدار الأمعاء الملتهب هش، فالتنظير أثناء الهجمة يخاطر بالانثقاب."
+        explanation: "Colonoscopy is avoided during acute diverticulitis because the inflamed, fragile bowel wall carries a high perforation risk.",
+        explanationAr: "يُمنع إجراء تنظير القولون خلال الهجمة الحادة لالتهاب الرتوج لأن جدار الأمعاء الملتهب يكون هشاً ومعرضاً للانثقاب."
       },
       {
         id: "q-L09-010-06",
@@ -2390,8 +2390,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الانثقاب والتهاب البريتون"
         ],
         correctIndex: 3,
-        explanation: "Needs urgent surgical review.",
-        explanationAr: "بطن متصلب مع حرارة يوحي بالانثقاب والتهاب الصفاق ويحتاج مراجعة جراحية عاجلة."
+        explanation: "A rigid abdomen accompanied by fever indicates localized or generalized peritonitis, requiring urgent surgical evaluation.",
+        explanationAr: "وجود بطن متصلب مع ارتفاع الحرارة يدل على حدوث التهاب صفاق، ويستدعي مراجعة جراحية عاجلة."
       },
       {
         id: "q-L09-010-07",
@@ -2430,8 +2430,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "السلائل"
         ],
         correctIndex: 1,
-        explanation: "A fistula connects bowel and bladder.",
-        explanationAr: "خروج غاز مع البول يوحي بناسور قولوني مثاني يربط الأمعاء بالمثانة."
+        explanation: "Passing gas in the urine (pneumaturia) is a classic sign of a colovesical fistula connecting the bowel and bladder.",
+        explanationAr: "خروج غازات مع البول يعد علامة كلاسيكية تدل على تكوين ناسور بين القولون والمثانة البولية (ناسور قولوني مثاني)."
       },
       {
         id: "q-L09-010-09",
@@ -2470,8 +2470,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "بدء تصعيد علاج تعفن الدم فوراً"
         ],
         correctIndex: 3,
-        explanation: "Signs of septic shock need urgent action.",
-        explanationAr: "حرارة 39 مع نبض 120 وضغط 88/50 علامات صدمة إنتانية تستدعي تصعيداً فورياً."
+        explanation: "Fever, tachycardia, and hypotension in diverticulitis signal severe sepsis, requiring immediate protocol-driven escalation.",
+        explanationAr: "الحمى وتسرع القلب وانخفاض الضغط تشير إلى إنتان حاد وصدمة محتملة، مما يستدعي بدء بروتوكول الإنتان فوراً."
       },
       {
         id: "q-L09-010-11",
@@ -2490,8 +2490,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "تجنب جميع الألياف"
         ],
         correctIndex: 0,
-        explanation: "Evidence shows no increased risk.",
-        explanationAr: "الأدلة لا تظهر زيادة الخطر من المكسرات والبذور، فلا داعي لتجنبها."
+        explanation: "Current evidence shows that patients with diverticular disease do not need to avoid nuts, seeds, or popcorn.",
+        explanationAr: "تؤكد الأدلة الطبية الحديثة عدم وجود ارتباط بين تناول المكسرات والبذور وزيادة خطر الهجمات، فلا داعي لتجنبها."
       },
       {
         id: "q-L09-010-12",
@@ -2510,8 +2510,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الصيام"
         ],
         correctIndex: 1,
-        explanation: "Cancer can mimic diverticulitis.",
-        explanationAr: "السرطان قد يحاكي التهاب الرتوج، لذا يُجرى تنظير القولون بعد التعافي في هذا العمر."
+        explanation: "A follow-up colonoscopy is recommended after acute diverticulitis recovery in older adults to rule out underlying malignancy.",
+        explanationAr: "يُوصى بإجراء تنظير للقولون بعد التعافي من الهجمة الحادة لدى كبار السن لاستبعاد وجود أورام خبيثة تحاكي المرض."
       }
     ]
   },
@@ -2581,8 +2581,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الخروج من المستشفى"
         ],
         correctIndex: 1,
-        explanation: "Resuscitate before definitive care.",
-        explanationAr: "الإنعاش بالمجاري الهوائية والتنفس والدورة وقنوات وريدية يسبق العلاج النهائي."
+        explanation: "Stabilizing the airway, breathing, circulation (ABC) and securing IV access are the immediate priorities in septic shock.",
+        explanationAr: "تأمين المجرى الهوائي والتنفس والدورة الدموية وتأمين خط وريدي يمثل الأولوية القصوى للتعامل مع حالة الصدمة الإنتانية."
       },
       {
         id: "q-L09-011-04",
@@ -2601,8 +2601,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "وجبات خفيفة"
         ],
         correctIndex: 2,
-        explanation: "Surgery may be needed urgently.",
-        explanationAr: "قد تلزم الجراحة عاجلاً، فيبقى المريض صائماً عن الفم."
+        explanation: "Patients with suspected peritonitis must remain nil by mouth as emergency exploratory surgery is frequently required.",
+        explanationAr: "يجب أن يبقى المريض المشتبه بإصابته بالتهاب الصفاق ممنوعاً من الأكل والشرب نظراً للاحتمال الكبير لاحتياجه تدخلاً جراحياً عاجلاً."
       },
       {
         id: "q-L09-011-05",
@@ -2621,8 +2621,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التهاب البريتون"
         ],
         correctIndex: 3,
-        explanation: "White cells make effluent cloudy.",
-        explanationAr: "الكريات البيضاء تجعل سائل الغسيل البريتوني غائماً، وهي علامة التهاب صفاق."
+        explanation: "Cloudy dialysate effluent during peritoneal dialysis is a classic indicator of infection and white cell accumulation (peritonitis).",
+        explanationAr: "تعكر سائل غسيل الكلى الخارج يعتبر علامة أساسية تدل على وجود العدوى وتجمع كريات الدم البيضاء بسبب التهاب الصفاق."
       },
       {
         id: "q-L09-011-06",
@@ -2661,8 +2661,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "2 يوم"
         ],
         correctIndex: 1,
-        explanation: "Early antibiotics reduce mortality.",
-        explanationAr: "المضادات في الإنتان تُعطى خلال ساعة لأن التبكير يقلل الوفيات."
+        explanation: "Administering broad-spectrum intravenous antibiotics within one hour of recognizing sepsis significantly reduces mortality.",
+        explanationAr: "إعطاء المضادات الحيوية الوريدية في غضون ساعة من وقت اكتشاف الإنتان يقلل بشكل كبير من معدلات الوفيات والمراضة."
       },
       {
         id: "q-L09-011-08",
@@ -2701,8 +2701,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "انكماش الرئة والجلطات"
         ],
         correctIndex: 3,
-        explanation: "Early mobilisation and deep breathing help.",
-        explanationAr: "الرقود بعد الجراحة يسبب انخماصاً وجلطات، فالحركة والتنفس العميق وقائيان."
+        explanation: "Prolonged postoperative bed rest promotes venous stasis and shallow breathing, leading to thrombosis and atelectasis.",
+        explanationAr: "يؤدي الاستلقاء المطول في السرير بعد العمليات إلى ركود الدم وضعف التهوية، مما يسبب الجلطات الدموية وانخماص الرئة."
       },
       {
         id: "q-L09-011-10",
@@ -2721,8 +2721,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "تشجيع السوائل"
         ],
         correctIndex: 0,
-        explanation: "Septic shock needs immediate intervention.",
-        explanationAr: "الصدمة الإنتانية تحتاج إنعاشاً فورياً وتصعيداً لجراحة طارئة."
+        explanation: "Tachycardia and hypotension in a perforated ulcer patient indicate septic shock, requiring immediate resuscitation and surgery.",
+        explanationAr: "تسرع القلب وانخفاض ضغط الدم لمريض يعاني من قرحة منثقبة يعكسان وجود صدمة إنتانية تتطلب إنعاشاً وجراحة عاجلة."
       },
       {
         id: "q-L09-011-11",
@@ -2741,8 +2741,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "نظام غذائي عالي الألياف"
         ],
         correctIndex: 1,
-        explanation: "Ascitic fluid analysis confirms SBP.",
-        explanationAr: "بزل الاستسقاء التشخيصي يحلل السائل ويؤكد التهاب الصفاق الجرثومي التلقائي."
+        explanation: "Fever and abdominal pain in a patient with cirrhosis and ascites require a diagnostic paracentesis to rule out spontaneous bacterial peritonitis.",
+        explanationAr: "وجود حمى وألم بطني لدى مريض تشمع الكبد والاستسقاء يستوجب إجراء بزل تشخيصي لسائل الاستسقاء لاستبعاد التهاب الصفاق الجرثومي التلقائي."
       },
       {
         id: "q-L09-011-12",
@@ -2761,8 +2761,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الشهية"
         ],
         correctIndex: 2,
-        explanation: "May signal abscess or dehiscence.",
-        explanationAr: "إفراز من الجرح مع حرارة وألم متزايد قد يشير إلى خراج أو انفتاح الجرح."
+        explanation: "Wound discharge, fever, and worsening pain postoperatively suggest deep infection, abscess formation, or wound dehiscence.",
+        explanationAr: "ظهور إفرازات من الجرح مع حمى وتزايد الألم بعد الجراحة ينذر باحتمال حدوث خراج عميق أو انفتاح في خط خياطة الجرح."
       }
     ]
   },
@@ -2792,8 +2792,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "أسود"
         ],
         correctIndex: 0,
-        explanation: "Contents slide back into the cavity.",
-        explanationAr: "محتوى الفتق القابل للرد يعود إلى التجويف عند الاستلقاء فيختفي النتوء."
+        explanation: "A reducible hernia lump typically flattens or disappears when the patient lies down as contents spontaneously return to the cavity.",
+        explanationAr: "يختفي بروز الفتق القابل للرد أو يعود لمكانه عند استلقاء المريض لأن محتويات الفتق تنزلق بسلاسة إلى داخل التجويف البطني."
       },
       {
         id: "q-L09-012-02",
@@ -2832,8 +2832,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "القراءة"
         ],
         correctIndex: 2,
-        explanation: "They raise intra-abdominal pressure.",
-        explanationAr: "رفع الأثقال والشد يرفعان الضغط داخل البطن فيزيدان خطر الفتق."
+        explanation: "Heavy lifting and straining raise intra-abdominal pressure, sharply increasing hernia risk.",
+        explanationAr: "رفع الأثقال والشد يرفعان الضغط داخل البطن بشكل حاد، مما يزيد خطر الإصابة بالفتق."
       },
       {
         id: "q-L09-012-04",
@@ -2852,8 +2852,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "رفع الأثقال الثقيلة"
         ],
         correctIndex: 3,
-        explanation: "Lifting may strain the repair.",
-        explanationAr: "الرفع بعد الإصلاح يجهد الأنسجة المرممة، فيُتجنب في البداية."
+        explanation: "Lifting increases intra-abdominal pressure, which can strain and disrupt the surgical repair.",
+        explanationAr: "رفع الأثقال يرفع الضغط داخل البطن، مما يجهد ويخرب الإصلاح الجراحي الحديث."
       },
       {
         id: "q-L09-012-05",
@@ -2872,8 +2872,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الجراحي الصغير"
         ],
         correctIndex: 0,
-        explanation: "The femoral canal is narrow and rigid.",
-        explanationAr: "القناة الفخذية ضيقة وصلبة، فخطر الاختناق في الفتق الفخذي أعلى."
+        explanation: "The femoral canal is narrow and rigid, making femoral hernia entrapment prone to strangulation.",
+        explanationAr: "القناة الفخذية ضيقة وصلبة، مما يجعل انحشار الفتق الفخذي عرضة للاختناق بسرعة."
       },
       {
         id: "q-L09-012-06",
@@ -2892,8 +2892,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "أمعاء طبيعية"
         ],
         correctIndex: 1,
-        explanation: "Ischaemic bowel causes pain and obstruction.",
-        explanationAr: "الأمعاء المقفرة في الفتق المخنوق تسبب ألماً شديداً ونتوءاً مؤلماً غير قابل للرد وقيئاً."
+        explanation: "Ischaemic bowel from a strangulated hernia causes severe pain, tenderness, and vomiting.",
+        explanationAr: "نقص التروية المعوية في الفتق المخنوق يسبب ألماً شديداً، وإيلاماً عند اللمس، وقيئاً مستمراً."
       },
       {
         id: "q-L09-012-07",
@@ -2912,8 +2912,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "إحداث الغثيان"
         ],
         correctIndex: 2,
-        explanation: "Splinting protects the repair.",
-        explanationAr: "الإسناد عند السعال يحمي الإصلاح من الشد ويقلل الألم."
+        explanation: "Splinting the wound during coughing provides physical support and reduces strain on the repair.",
+        explanationAr: "دعم الجرح أثناء السعال يوفر إسناداً جسدياً ويقلل الضغط والشد على موقع الإصلاح."
       },
       {
         id: "q-L09-012-08",
@@ -2932,8 +2932,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "عدم القدرة على التبول"
         ],
         correctIndex: 3,
-        explanation: "Retention is a recognised complication.",
-        explanationAr: "احتباس البول مضاعفة معروفة بعد إصلاح الفتق الأربي ويحتاج إبلاغاً."
+        explanation: "Urinary retention is a recognized complication after groin hernia repair due to anaesthesia and pain.",
+        explanationAr: "احتباس البول مضاعفة معروفة بعد جراحة فتق الأربية بسبب التخدير والألم ويجب الإبلاغ عنها."
       },
       {
         id: "q-L09-012-09",
@@ -2952,8 +2952,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "طفح جلدي"
         ],
         correctIndex: 0,
-        explanation: "Stomach protrudes through the diaphragm.",
-        explanationAr: "في فتق الحجاب تبرز المعدة عبر الحجاب فتظهر أعراض كالارتجاع."
+        explanation: "A hiatus hernia allows stomach protrusion through the diaphragm, commonly triggering acid reflux.",
+        explanationAr: "فتق الحجاب الحاجز يسمح ببروز المعدة عبر الحجاب، مما يؤدي عادة إلى أعراض الارتجاع الحمضي."
       },
       {
         id: "q-L09-012-10",
@@ -2992,8 +2992,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "حساسية"
         ],
         correctIndex: 2,
-        explanation: "Bleeding into tissue spaces needs review.",
-        explanationAr: "تورم الصفن المؤلم بعد الإصلاح سببه ورم دموي يحتاج مراجعة."
+        explanation: "Painful scrotal swelling post-repair often points to bleeding into tissue spaces forming a haematoma.",
+        explanationAr: "تورم الصفن المؤلم بعد الجراحة يشير غالباً إلى نزيف في الأنسجة المحيطة مكوناً ورماً دموياً."
       },
       {
         id: "q-L09-012-12",
@@ -3063,8 +3063,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "صلب"
         ],
         correctIndex: 2,
-        explanation: "Excess fat in stool causes this appearance.",
-        explanationAr: "البراز الدهني شاحب وكريه الرائحة ويطفو بسبب فائض الدهون."
+        explanation: "Steatorrhoea features pale, foul-smelling, and floating stools due to fat malabsorption.",
+        explanationAr: "البراز الدهني يتميز بأنه شاحب، كريه الرائحة، ويطفو بسبب سوء امتصاص الدهون."
       },
       {
         id: "q-L09-013-03",
@@ -3083,8 +3083,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "حمية خالية من الجلوتين مدى الحياة"
         ],
         correctIndex: 3,
-        explanation: "Diet allows villi to heal.",
-        explanationAr: "الحمية الخالية من الغلوتين مدى الحياة تسمح بتئام الزغابات المعوية."
+        explanation: "A lifelong gluten-free diet is essential to allow intestinal villi to heal and prevent damage.",
+        explanationAr: "الحمية الخالية من الغلوتين مدى الحياة ضرورية للسماح بشفاء الزغابات المعوية ومنع الضرر."
       },
       {
         id: "q-L09-013-04",
@@ -3103,8 +3103,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "قياس التنفس"
         ],
         correctIndex: 0,
-        explanation: "Antibodies are sensitive while on gluten.",
-        explanationAr: "أضداد الترانسغلوتاميناز حساسة للتحري أثناء تناول الغلوتين."
+        explanation: "Tissue transglutaminase antibodies are the most sensitive initial screening test for coeliac disease.",
+        explanationAr: "أضداد الترانسغلوتاميناز النسيجي هي اختبار التحري الأولي الأكثر حساسية للداء البطني."
       },
       {
         id: "q-L09-013-05",
@@ -3143,8 +3143,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "ارتفاع ضغط الدم"
         ],
         correctIndex: 2,
-        explanation: "Autoimmune conditions cluster together.",
-        explanationAr: "الأمراض المناعية الذاتية تتجمع، وسكري النوع الأول يرتبط بالداء البطني."
+        explanation: "Autoimmune disorders frequently cluster, linking coeliac disease with type 1 diabetes mellitus.",
+        explanationAr: "الأمراض المناعية الذاتية تتجمع غالباً، مما يربط الداء البطني بمرض السكري من النوع الأول."
       },
       {
         id: "q-L09-013-07",
@@ -3203,8 +3203,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "اللحوم الطازجة"
         ],
         correctIndex: 1,
-        explanation: "Check labels for hidden gluten.",
-        explanationAr: "الصلصات وبعض سواغات الأدوية قد تخفي الغلوتين، فتُقرأ الملصقات."
+        explanation: "Hidden gluten is frequently found in processed sauces and some medication fillers, requiring label checks.",
+        explanationAr: "يوجد الغلوتين الخفي غالباً في الصلصات المصنعة وفي بعض سواغات الأدوية، مما يتطلب قراءة الملصقات."
       },
       {
         id: "q-L09-013-10",
@@ -3223,8 +3223,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "تجاهل الأمر"
         ],
         correctIndex: 2,
-        explanation: "Cross-contamination is common.",
-        explanationAr: "التلوث المتبادل شائع، فيُستقصى الغلوتين الخفي ويُحال المريض لأخصائي تغذية."
+        explanation: "Persistent symptoms usually stem from cross-contamination; explore hidden gluten and refer to a dietitian.",
+        explanationAr: "الأعراض المستمرة تنجم غالباً عن التلوث المتبادل؛ لذا يُستقصى الغلوتين الخفي وتتم الإحالة لأخصائي تغذية."
       },
       {
         id: "q-L09-013-11",
@@ -3243,8 +3243,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "هشاشة العظام أو لين العظام الناتج عن سوء امتصاص الكالسيوم وفيتامين D"
         ],
         correctIndex: 3,
-        explanation: "Malabsorption reduces bone mineralisation.",
-        explanationAr: "سوء امتصاص الكالسيوم وفيتامين د يقلل تمعدن العظام فيسبب هشاشة أو تليناً."
+        explanation: "Malabsorption of calcium and vitamin D impairs bone mineralisation, leading to osteoporosis or osteomalacia.",
+        explanationAr: "سوء امتصاص الكالسيوم وفيتامين د يضعف تمعدن العظام، مما يؤدي لهشاشة العظام أو لين العظام."
       },
       {
         id: "q-L09-013-12",
@@ -3263,8 +3263,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "لتقليل البراز"
         ],
         correctIndex: 0,
-        explanation: "Reduced splenic function raises sepsis risk.",
-        explanationAr: "ضعف وظيفة الطحال في الداء البطني يرفع خطر الإنتان بالمكورات الرئوية، فيُوصى باللقاح."
+        explanation: "Hyposplenism from coeliac disease impairs immune clearance, significantly increasing infection risk.",
+        explanationAr: "ضعف وظيفة الطحال الناتج عن الداء البطني يضعف التصفية المناعية ويزيد خطر الإنتان بشكل كبير."
       }
     ]
   },
@@ -3314,8 +3314,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الوحمات العنكبوتية"
         ],
         correctIndex: 3,
-        explanation: "Excess oestrogen causes spider naevi.",
-        explanationAr: "فرط الإستروجين في مرض الكبد يسبب النمشات العنكبوتية."
+        explanation: "Spider naevi develop due to impaired oestrogen metabolism in chronic liver disease.",
+        explanationAr: "تتطور الوحمات العنكبوتية بسبب خلل في استقلاب الإستروجين في أمراض الكبد المزمنة."
       },
       {
         id: "q-L09-014-03",
@@ -3374,8 +3374,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "يمنع النزيف"
         ],
         correctIndex: 2,
-        explanation: "Glycogen stores are poor in cirrhosis.",
-        explanationAr: "وجبة خفيفة متأخرة تقلل الهدم الليلي لأن مخزون الغليكوجين ضعيف في التشمع."
+        explanation: "Cirrhotic patients have depleted glycogen stores, so a late evening snack reduces overnight catabolism.",
+        explanationAr: "مرضى التشمع لديهم مخزون غليكوجين منخفض، لذا وجبة خفيفة متأخرة تقلل الهدم الليلي."
       },
       {
         id: "q-L09-014-06",
@@ -3414,8 +3414,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "قياس التنفس"
         ],
         correctIndex: 0,
-        explanation: "Cirrhosis carries high cancer risk.",
-        explanationAr: "التشمع يحمل خطراً عالياً لسرطان الكبد، فيُجرى تصوير بالموجات كل ستة أشهر."
+        explanation: "Cirrhosis carries a high risk for hepatocellular carcinoma, requiring regular ultrasound surveillance.",
+        explanationAr: "التشمع يحمل خطراً عالياً للإصابة بسرطان الخلايا الكبدية، مما يتطلب مراقبة دورية بالأمواج فوق الصوتية."
       },
       {
         id: "q-L09-014-08",
@@ -3514,8 +3514,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "سأتخلى عن اللاكتولوز"
         ],
         correctIndex: 1,
-        explanation: "Both worsen liver injury and complications.",
-        explanationAr: "الكحول والإيبوبروفين يفاقمان أذى الكبد والمضاعفات، فيُتجنبان."
+        explanation: "Both alcohol and ibuprofen are hepatotoxic and can precipitate severe complications in liver disease.",
+        explanationAr: "كل من الكحول والإيبوبروفين سام للكبد ويمكن أن يسبب مضاعفات خطيرة في مرض الكبد."
       }
     ]
   },
@@ -3545,8 +3545,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الأمونيا"
         ],
         correctIndex: 3,
-        explanation: "Ammonia is not cleared by a failing liver.",
-        explanationAr: "الكبد الفاشل لا يخلص الأمونيا فتتراكم وتسبب اعتلالاً دماغياً."
+        explanation: "A failing liver cannot detoxify gut-derived ammonia, leading to its accumulation in the blood.",
+        explanationAr: "الكبد الفاشل غير قادر على إزالة سمية الأمونيا القادمة من الأمعاء، مما يؤدي لتراكمها في الدم."
       },
       {
         id: "q-L09-015-02",
@@ -3565,8 +3565,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "نفخة قلبية"
         ],
         correctIndex: 0,
-        explanation: "A classic sign of encephalopathy.",
-        explanationAr: "الرفرفة الكبدية رجفان في اليدين الممدودتين وهي علامة كلاسيكية للاعتلال."
+        explanation: "Asterixis is a characteristic flapping tremor of outstretched hands seen in hepatic encephalopathy.",
+        explanationAr: "الرفرفة الكبدية هي رعاش مميز لليدين الممدودتين يظهر في اعتلال الدماغ الكبدي."
       },
       {
         id: "q-L09-015-03",
@@ -3585,8 +3585,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "براز مائي 10 مرات"
         ],
         correctIndex: 1,
-        explanation: "It traps ammonia in the bowel.",
-        explanationAr: "اللاكتولوز يحبس الأمونيا في الأمعاء ويُستهدف 2 إلى 3 مرات لينة يومياً."
+        explanation: "Lactulose acidifies the gut lumen to trap ammonia, with the target of 2 to 3 soft stools daily.",
+        explanationAr: "اللاكتولوز يحمض لمعة الأمعاء لحبس الأمونيا، مع استهداف إخراج 2 إلى 3 مرات لينة يومياً."
       },
       {
         id: "q-L09-015-04",
@@ -3605,8 +3605,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الفيتامينات"
         ],
         correctIndex: 2,
-        explanation: "They can precipitate or mask encephalopathy.",
-        explanationAr: "المهدئات قد تثير الاعتلال الدماغي أو تخفيه، فتُتجنب."
+        explanation: "Sedatives are metabolized poorly by a failing liver and can precipitate or mask encephalopathy.",
+        explanationAr: "المهدئات يضعف استقلابها في الكبد الفاشل ويمكن أن تحفز أو تخفي اعتلال الدماغ."
       },
       {
         id: "q-L09-015-05",
@@ -3625,8 +3625,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "نزيف الجهاز الهضمي أو العدوى"
         ],
         correctIndex: 3,
-        explanation: "Blood protein load and sepsis raise ammonia.",
-        explanationAr: "حمل الدم البروتيني في النزف الهضمي والإنتان يرفعان الأمونيا."
+        explanation: "GI bleeding introduces a heavy protein load to the gut, raising ammonia levels and precipitating encephalopathy.",
+        explanationAr: "النزيف الهضمي يزود الأمعاء بحمل بروتيني كبير، مما يرفع مستويات الأمونيا ويحفز الاعتلال الدماغي."
       },
       {
         id: "q-L09-015-06",
@@ -3665,8 +3665,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "علاج النقرس"
         ],
         correctIndex: 1,
-        explanation: "It reduces ammonia-producing bacteria.",
-        explanationAr: "ريفاكسيمين يقلل البكتيريا المنتجة للأمونيا ويقي من النكس."
+        explanation: "Rifaximin is a non-absorbable antibiotic that targets gut bacteria to reduce ammonia production.",
+        explanationAr: "ريفاكسيمين هو مضاد حيوي غير ممتص يستهدف بكتيريا الأمعاء لتقليل إنتاج الأمونيا."
       },
       {
         id: "q-L09-015-08",
@@ -3685,8 +3685,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "المشي أثناء النوم"
         ],
         correctIndex: 2,
-        explanation: "It signals grade 1 disease.",
-        explanationAr: "انقلاب النوم ليلاً ونهاراً علامة مبكرة على الدرجة الأولى من الاعتلال."
+        explanation: "Day-night sleep reversal is a classic early sign of grade 1 hepatic encephalopathy.",
+        explanationAr: "انقلاب النوم بين الليل والنهار هو علامة مبكرة كلاسيكية على الدرجة الأولى من اعتلال الدماغ الكبدي."
       },
       {
         id: "q-L09-015-09",
@@ -3705,8 +3705,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "بروتين كافٍ مع وجبة خفيفة متأخرة"
         ],
         correctIndex: 3,
-        explanation: "Malnutrition worsens outcomes.",
-        explanationAr: "البروتين الكافي مع وجبة مسائية خفيفة يمنع سوء التغذية الذي يسوء النتائج."
+        explanation: "Adequate protein intake combined with a late evening snack prevents muscle wasting and malnutrition.",
+        explanationAr: "تناول كمية كافية من البروتين مع وجبة مسائية خفيفة يمنع هدم العضلات وسوء التغذية."
       },
       {
         id: "q-L09-015-10",
@@ -3745,8 +3745,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التجاهل"
         ],
         correctIndex: 1,
-        explanation: "Overuse causes dehydration and hypokalaemia.",
-        explanationAr: "الإسهال المائي المتكرر مع الدوخة يعني جرعة لاكتولوز زائدة، فتُراجع الشوارد والحجم."
+        explanation: "Frequent watery stools indicate lactulose overdose, risking dehydration and severe electrolyte imbalance.",
+        explanationAr: "الإسهال المائي المتكرر يشير إلى جرعة زائدة من اللاكتولوز، مما يعرض لخطر التجفاف واختلال الشوارد."
       },
       {
         id: "q-L09-015-12",
@@ -3816,8 +3816,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "طفح جلدي"
         ],
         correctIndex: 1,
-        explanation: "Dilated periumbilical collateral veins.",
-        explanationAr: "رأس الميدوزا أوردة جانبية متوسعة حول السرة تدل على فرط الضغط البابي."
+        explanation: "Caput medusae consists of dilated periumbilical collateral veins caused by portal hypertension.",
+        explanationAr: "رأس الميدوزا يتكون من أوردة جانبية متوسعة حول السرة بسبب فرط الضغط البابي."
       },
       {
         id: "q-L09-016-03",
@@ -3876,8 +3876,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "خزعة"
         ],
         correctIndex: 0,
-        explanation: "Bands strangulate and obliterate the varix.",
-        explanationAr: "الأربطة المطاطية تخنق الوريد الدوالي وتخثره فيزول خطر النزف."
+        explanation: "Endoscopic band ligation mechanically obliterates oesophageal varices to control and prevent bleeding.",
+        explanationAr: "ربط الدوالي بالمنظار يزيل دوالي المريء ميكانيكياً للسيطرة على النزيف ومنعه."
       },
       {
         id: "q-L09-016-06",
@@ -3916,8 +3916,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "يوقف التخثر"
         ],
         correctIndex: 2,
-        explanation: "Restrictive thresholds improve outcomes.",
-        explanationAr: "نقل الدم بسخاء يرفع الضغط البابي ويعيد النزف، لذا تُستخدم عتبات تقييدية."
+        explanation: "Over-transfusion increases portal venous pressure, which can dislodge clots and trigger rebleeding.",
+        explanationAr: "نقل الدم المفرط يرفع ضغط الوريد البابي، مما قد يزيح الخثرات ويحفز معاودة النزيف."
       },
       {
         id: "q-L09-016-08",
@@ -3936,8 +3936,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "ألم في الصدر وصعوبة في البلع"
         ],
         correctIndex: 3,
-        explanation: "Ulceration or perforation may occur.",
-        explanationAr: "قد يحدث تقرح أو انثقاب بعد الربط، فيجب الإبلاغ عن ألم الصدر وصعوبة البلع."
+        explanation: "Chest pain and dysphagia after banding may signal mucosal ulceration, tissue injury, or perforation.",
+        explanationAr: "ألم الصدر وصعوبة البلع بعد الربط قد يشيران إلى تقرح مخاطي، أو أذى نسيجي، أو انثقاب."
       },
       {
         id: "q-L09-016-09",
@@ -3956,8 +3956,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "ارتفاع الكالسيوم"
         ],
         correctIndex: 0,
-        explanation: "The spleen sequesters platelets.",
-        explanationAr: "تضخم الطحال يحتجز الصفيحات فتحدث قلة صفيحات وقلة كريات."
+        explanation: "Hypersplenism from portal hypertension causes sequestration and destruction of circulating platelets.",
+        explanationAr: "فرط نشاط الطحال الناتج عن فرط الضغط البابي يسبب احتجاز وتدمير الصفيحات الدموية الجائلة."
       },
       {
         id: "q-L09-016-10",
@@ -4016,8 +4016,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "اعتلال الدماغ الكبدي"
         ],
         correctIndex: 3,
-        explanation: "Blood in the gut raises ammonia.",
-        explanationAr: "الدم المتبقي في الأمعاء يتحلل ويرفع الأمونيا فيسبب اعتلالاً دماغياً."
+        explanation: "Blood in the gastrointestinal tract provides a massive protein load, triggering hepatic encephalopathy.",
+        explanationAr: "الدم في الجهاز الهضمي يمثل حملاً بروتينيًا ضخمًا، مما يحفز تطور اعتلال الدماغ الكبدي."
       }
     ]
   },
@@ -4047,8 +4047,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "السعال"
         ],
         correctIndex: 1,
-        explanation: "Contaminated food and water spread it.",
-        explanationAr: "فيروس A ينتقل بالطريق البرازي الفموي عبر طعام وماء ملوثين."
+        explanation: "Hepatitis A is primarily transmitted via the faecal-oral route through contaminated food or water.",
+        explanationAr: "فيروس التهاب الكبد A ينتقل أساساً عبر الطريق البرازي الفموي من خلال طعام أو ماء ملوث."
       },
       {
         id: "q-L09-017-02",
@@ -4067,8 +4067,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الراحة"
         ],
         correctIndex: 2,
-        explanation: "Vaccine gives long-term protection.",
-        explanationAr: "لقاح التهاب الكبد B يعطي حماية طويلة الأمد ويمنع العدوى."
+        explanation: "Vaccination induces active immunity, providing long-term protection against the hepatitis B virus.",
+        explanationAr: "التطعيم يحفز المناعة النشطة، مما يوفر حماية طويلة الأمد ضد فيروس التهاب الكبد B."
       },
       {
         id: "q-L09-017-03",
@@ -4107,8 +4107,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "يمكن الوقاية منه باللقاح"
         ],
         correctIndex: 0,
-        explanation: "Direct-acting antivirals cure most patients.",
-        explanationAr: "مضادات الفيروسات المباشرة تشفي أكثر من 95% من مرضى التهاب الكبد C."
+        explanation: "Direct-acting antivirals effectively cure most hepatitis C patients, unlike older treatments.",
+        explanationAr: "مضادات الفيروسات المباشرة تشفي معظم مرضى التهاب الكبد C بفعالية مقارنة بالعلاجات القديمة."
       },
       {
         id: "q-L09-017-05",
@@ -4147,8 +4147,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "مواصلة العمل"
         ],
         correctIndex: 2,
-        explanation: "Early prophylaxis reduces transmission.",
-        explanationAr: "بعد وخز الإبرة يُغسل الموضع ويُبلَّغ ويُطلب مشورة الوقاية بعد التعرض مبكراً."
+        explanation: "Immediate washing and post-exposure prophylaxis significantly reduce the transmission risk after a needlestick.",
+        explanationAr: "الغسل الفوري وبدء الوقاية بعد التعرض يقللان بشكل كبير من خطر انتقال العدوى بعد وخز الإبرة."
       },
       {
         id: "q-L09-017-07",
@@ -4167,8 +4167,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الاحتياطات القياسية واحتياطات الجهاز الهضمي"
         ],
         correctIndex: 3,
-        explanation: "Faecal shedding requires hand hygiene.",
-        explanationAr: "ينتشر التهاب الكبد A برازياً فموياً، فتكفي الاحتياطات القياسية مع نظافة اليدين."
+        explanation: "Hepatitis A spreads via the faecal-oral route, making hand hygiene and enteric precautions essential.",
+        explanationAr: "ينتشر التهاب الكبد A بالطريقة البرازية الفموية، مما يجعل نظافة اليدين والاحتياطات المعوية أساسية."
       },
       {
         id: "q-L09-017-08",
@@ -4187,8 +4187,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الأطفال المصابون بنزلات البرد"
         ],
         correctIndex: 0,
-        explanation: "Prevents vertical transmission.",
-        explanationAr: "تطعيم مولود الأم المصابة مع الغلوبولين المناعي يمنع الانتقال العمودي."
+        explanation: "Newborns of infected mothers receive both vaccine and immunoglobulin to prevent vertical transmission.",
+        explanationAr: "يتلقى مواليد الأمهات المصابات اللقاح والغلوبولين المناعي معاً لمنع انتقال العدوى عمودياً."
       },
       {
         id: "q-L09-017-09",
@@ -4207,8 +4207,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الألياف"
         ],
         correctIndex: 1,
-        explanation: "Overdose causes hepatotoxicity.",
-        explanationAr: "الباراسيتامول بجرعة زائدة يسبب سمية كبدية، فتُحدد الجرعات القصوى."
+        explanation: "Excess paracetamol causes severe hepatotoxicity and liver damage, so doses must be carefully monitored.",
+        explanationAr: "الجرعة الزائدة من الباراسيتامول تسبب سمية كبدية شديدة وتلفاً، لذا يجب مراقبة الجرعات بحذر."
       },
       {
         id: "q-L09-017-10",
@@ -4267,8 +4267,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "سأتناول طعام الشارع فقط"
         ],
         correctIndex: 0,
-        explanation: "Hygiene reduces faecal-oral spread.",
-        explanationAr: "غسل اليدين ومياه الشرب الآمنة يقطعان الانتشار البرازي الفموي."
+        explanation: "Handwashing and safe water eliminate the faecal-oral transmission route responsible for hepatitis A.",
+        explanationAr: "غسل اليدين ومياه الشرب الآمنة يقطعان مسار الانتقال البرازي الفموي المسؤول عن التهاب الكبد A."
       }
     ]
   },
@@ -4298,8 +4298,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الأنسولين فقط"
         ],
         correctIndex: 2,
-        explanation: "Paracetamol metabolites injure hepatocytes.",
-        explanationAr: "نواتج الباراسيتامول السامة تتراكم عند الجرعة الزائدة وتتلف الخلايا الكبدية."
+        explanation: "Paracetamol overdose generates toxic metabolites that directly injure hepatocytes, causing acute liver failure.",
+        explanationAr: "جرعة الباراسيتامول الزائدة تنتج مستقلبات سامة تؤذي الخلايا الكبدية مباشرة مسببة فشلاً كبدياً حاداً."
       },
       {
         id: "q-L09-018-02",
@@ -4318,8 +4318,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "إن-أستيل سيستهين"
         ],
         correctIndex: 3,
-        explanation: "It restores glutathione stores.",
-        explanationAr: "الأسيتيل سيستئين يعيد مخزون الجلوتاثيون ويحمي الخلايا الكبدية."
+        explanation: "N-acetylcysteine replenishes hepatic glutathione stores, neutralizing toxic paracetamol metabolites.",
+        explanationAr: "إن-أسيتيل سيستئين يعيد مخزون الجلوتاثيون بالكبد لمعادلة مستقلبات الباراسيتامول السامة."
       },
       {
         id: "q-L09-018-03",
@@ -4358,8 +4358,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الرأس للأسفل"
         ],
         correctIndex: 1,
-        explanation: "This aids venous drainage.",
-        explanationAr: "رفع رأس السرير 30 درجة يحسن التصريف الوريدي ويقلل الضغط داخل القحف."
+        explanation: "Elevating the head of the bed to 30 degrees promotes cerebral venous drainage and lowers ICP.",
+        explanationAr: "رفع رأس السرير إلى 30 درجة يعزز التصريف الوريدي الدماغي ويخفض الضغط داخل القحف."
       },
       {
         id: "q-L09-018-05",
@@ -4378,8 +4378,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "درجة حرارة الغرفة"
         ],
         correctIndex: 2,
-        explanation: "Hypoglycaemia is common and dangerous.",
-        explanationAr: "نقص السكر شائع وخطير في الفشل الكبدي الحاد، فيُفحص كل ساعة."
+        explanation: "Hypoglycaemia is a common, life-threatening complication of acute liver failure requiring hourly monitoring.",
+        explanationAr: "نقص السكر في الدم مضاعفة شائعة ومهددة للحياة في الفشل الكبدي الحاد وتتطلب مراقبة كل ساعة."
       },
       {
         id: "q-L09-018-06",
@@ -4418,8 +4418,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "المضادات الحيوية عند الإشارة إليها"
         ],
         correctIndex: 0,
-        explanation: "Sedatives mask neurological decline.",
-        explanationAr: "المهدئات تخفي التدهور العصبي، لذا تُتجنب في الفشل الكبدي الحاد."
+        explanation: "Sedatives should be avoided because they mask neurological decline and worsen hepatic encephalopathy.",
+        explanationAr: "يجب تجنب المهدئات لأنها تخفي التدهور العصبي وتزيد الاعتلال الدماغي الكبدي سوءاً."
       },
       {
         id: "q-L09-018-08",
@@ -4438,8 +4438,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الأكزيما"
         ],
         correctIndex: 1,
-        explanation: "Hepatorenal injury is common.",
-        explanationAr: "الإصابة الكلوية الكبدية شائعة في الفشل الكبدي وقد تحتاج دعماً كلوياً."
+        explanation: "Hepatorenal syndrome causes acute kidney injury, frequently requiring renal replacement therapy.",
+        explanationAr: "متلازمة الكبد الكلوية تسبب إصابة كلوية حادّة تتطلب غالباً العلاج بالبدائل الكلوية."
       },
       {
         id: "q-L09-018-09",
@@ -4458,8 +4458,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "يظهر الوزن"
         ],
         correctIndex: 2,
-        explanation: "Raised lactate predicts poor outcome.",
-        explanationAr: "ارتفاع اللاكتات يعكس نقص التروية وتلف الكبد وينبئ بسوء الإنذار."
+        explanation: "Raised lactate indicates tissue hypoperfusion and cellular hypoxia, reflecting severe disease progression.",
+        explanationAr: "ارتفاع اللاكتات يشير إلى نقص تروية الأنسجة ونقص الأكسجة الخلوية، مما يعكس تفاقم المرض الشديد."
       },
       {
         id: "q-L09-018-10",
@@ -4478,8 +4478,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التصعيد بشكل عاجل لارتفاع الضغط القحفي"
         ],
         correctIndex: 3,
-        explanation: "Cerebral oedema is life threatening.",
-        explanationAr: "الوذمة الدماغية مهددة للحياة، فتستدعي تصعيداً عاجلاً لضغط قحفي مرتفع."
+        explanation: "Drowsiness and unequal pupils indicate life-threatening cerebral oedema requiring urgent escalation.",
+        explanationAr: "النعاس وعدم تساوي الحدقتين يشير إلى وذمة دماغية مهددة للحياة تتطلب تدخلاً عاجلاً."
       },
       {
         id: "q-L09-018-11",
@@ -4498,8 +4498,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التجاهل"
         ],
         correctIndex: 0,
-        explanation: "The liver cannot make glucose.",
-        explanationAr: "الكبد الفاشل لا ينتج الغلوكوز، فيُعطى غلوكوز وريدياً ويُعاد الفحص."
+        explanation: "Failing livers cannot produce glucose; prompt IV glucose administration corrects severe hypoglycaemia.",
+        explanationAr: "الكبد الفاشل لا يستطيع إنتاج الغلوكوز؛ لذا فإن إعطاء الغلوكوز الوريدي يعالج نقص السكر الشديد فوراً."
       },
       {
         id: "q-L09-018-12",
@@ -4589,8 +4589,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الفتق"
         ],
         correctIndex: 1,
-        explanation: "Pain on inspiration during palpation.",
-        explanationAr: "علامة مورفي إيجابية تعني ألماً عند الشهيق أثناء جس المرارة وتوحي بالتهابها."
+        explanation: "A positive Murphy sign causes inspiratory arrest during deep palpation, strongly indicating cholecystitis.",
+        explanationAr: "علامة مورفي الإيجابية تسبب توقف الشهيق أثناء الجس العميق، مما يشير بقوة إلى التهاب المرارة."
       },
       {
         id: "q-L09-019-04",
@@ -4629,8 +4629,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الألم، والحمى، واليرقان"
         ],
         correctIndex: 3,
-        explanation: "It indicates ascending cholangitis.",
-        explanationAr: "ثلاثية شاركو هي ألم وحرارة ويرقان وتدل على التهاب القنوات الصاعد."
+        explanation: "Charcot's triad of pain, fever, and jaundice points directly to acute ascending cholangitis.",
+        explanationAr: "ثلاثية شاركو المكونة من الألم والحرارة واليرقان تشير مباشرة إلى التهاب القنوات الصفراوية الصاعد الحاد."
       },
       {
         id: "q-L09-019-06",
@@ -4669,8 +4669,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "فقر الدم"
         ],
         correctIndex: 1,
-        explanation: "Bilirubin cannot enter the gut.",
-        explanationAr: "انسداد القناة الصفراوية يمنع وصول البيليروبين للأمعاء فيبهت البراز ويغمق البول."
+        explanation: "Bile duct obstruction prevents bilirubin excretion into the gut, resulting in pale stools and dark urine.",
+        explanationAr: "انسداد القناة الصفراوية يمنع إفراز البيليروبين للأمعاء، مما ينتج برازاً شاحباً وبولاً داكناً."
       },
       {
         id: "q-L09-019-08",
@@ -4709,8 +4709,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "السمنة"
         ],
         correctIndex: 3,
-        explanation: "Weight control lowers risk.",
-        explanationAr: "السمنة عامل خطر قابل للتعديل، فضبط الوزن يخفض خطر الحصى."
+        explanation: "Obesity is a modifiable risk factor; losing weight effectively decreases gallstone formation risk.",
+        explanationAr: "السمنة عامل خطر قابل للتعديل؛ وفقدان الوزن يقلل بفعالية من خطر تكوين حصى المرارة."
       },
       {
         id: "q-L09-019-10",
@@ -4769,8 +4769,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "تناول الدهون فقط"
         ],
         correctIndex: 2,
-        explanation: "Rapid loss promotes stone formation.",
-        explanationAr: "الفقد السريع للوزن يحفز تكوين الحصى، فالفقد التدريجي أسلم."
+        explanation: "Rapid weight loss increases biliary cholesterol saturation, whereas gradual weight loss lowers gallstone risk.",
+        explanationAr: "فقدان الوزن السريع يزيد إشباع الكوليسترول الصفراوي، بينما الفقدان التدريجي يقلل خطر الحصى."
       }
     ]
   },
@@ -4800,8 +4800,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "البرد والسعال"
         ],
         correctIndex: 0,
-        explanation: "Together they cause most cases.",
-        explanationAr: "الحصى الصفراوية والكحول معاً يسببان معظم حالات التهاب البنكرياس الحاد."
+        explanation: "Gallstones and alcohol abuse account for the vast majority of acute pancreatitis cases globally.",
+        explanationAr: "الحصى الصفراوية وإساءة استخدام الكحول تشكلان الغالبية العظمى من حالات التهاب البنكرياس الحاد عالمياً."
       },
       {
         id: "q-L09-020-02",
@@ -4820,8 +4820,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "تناول الطعام"
         ],
         correctIndex: 1,
-        explanation: "Posture reduces pancreatic stretch.",
-        explanationAr: "الميل للأمام يقلل شد البنكرياس ويخفف الألم، وهو وضع نموذجي."
+        explanation: "Leaning forward relieves pancreatitis pain by reducing retroperitoneal stretch on the inflamed organ.",
+        explanationAr: "الميل للأمام يخفف ألم البنكرياس عن طريق تقليل الشد خلف الغشاء البريتوني على العضو الملتهب."
       },
       {
         id: "q-L09-020-03",
@@ -4840,8 +4840,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "النسبة المعيارية الدولية (INR)"
         ],
         correctIndex: 2,
-        explanation: "Lipase is specific for the pancreas.",
-        explanationAr: "الليباز إنزيم نوعي للبنكرياس ويرتفع في التهاب البنكرياس الحاد."
+        explanation: "Serum lipase is a specific enzymatic marker that rises significantly during acute pancreatic inflammation.",
+        explanationAr: "ليباز المصل هو علامة إنزيمية نوعية ترتفع بشكل ملحوظ أثناء التهاب البنكرياس الحاد."
       },
       {
         id: "q-L09-020-04",
@@ -4860,8 +4860,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "كدمات حول السرة"
         ],
         correctIndex: 3,
-        explanation: "It indicates haemorrhagic pancreatitis.",
-        explanationAr: "علامة كولين كدمات حول السرة تدل على التهاب بنكرياس نزفي شديد."
+        explanation: "Cullen's sign presents as periumbilical bruising, indicating retroperitoneal haemorrhage in severe pancreatitis.",
+        explanationAr: "علامة كولين تظهر ككدمات حول السرة، مما يشير إلى نزيف خلف الغشاء البريتوني في التهاب البنكرياس الشديد."
       },
       {
         id: "q-L09-020-05",
@@ -4880,8 +4880,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الملينات"
         ],
         correctIndex: 0,
-        explanation: "Third spacing causes hypovolaemia.",
-        explanationAr: "التسرب إلى الحيز الثالث يسبب نقص حجم، فالسوائل الوريدية والأكسجين أولوية."
+        explanation: "Aggressive fluid resuscitation and oxygen prevent hypovolaemic shock and organ failure from third-spacing.",
+        explanationAr: "التعويض المكثف بالسوائل والأكسجين يمنعان صدمة نقص الحجم وفشل الأعضاء الناتج عن تسرب السوائل إلى الحيز الثالث."
       },
       {
         id: "q-L09-020-06",
@@ -4900,8 +4900,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الحديد"
         ],
         correctIndex: 1,
-        explanation: "Fat saponification binds calcium.",
-        explanationAr: "تصبن الدهون يربط الكالسيوم فينخفض مستواه في التهاب البنكرياس."
+        explanation: "Fat necrosis and saponification bind free serum calcium, frequently causing hypocalcaemia in pancreatitis.",
+        explanationAr: "نخر الدهون والتصبن يربطان كالسيوم المصل الحر، مما يسبب غالباً نقص كالسيوم الدم في التهاب البنكرياس."
       },
       {
         id: "q-L09-020-07",
@@ -4940,8 +4940,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "مبكرًا عن طريق الفم أو التغذية المعوية حسب تحمل المريض"
         ],
         correctIndex: 3,
-        explanation: "Early feeding protects the gut barrier.",
-        explanationAr: "التغذية المبكرة فموياً أو معوياً تحافظ على حاجز الأمعاء وتقلل العدوى."
+        explanation: "Early enteral or oral nutrition maintains gut mucosal integrity and reduces infectious complications.",
+        explanationAr: "التغذية المعوية أو الفموية المبكرة تحافظ على سلامة الغشاء المخاطي للأمعاء وتقلل المضاعفات الإنتانية."
       },
       {
         id: "q-L09-020-09",
@@ -4960,8 +4960,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الإمساك"
         ],
         correctIndex: 0,
-        explanation: "Systemic inflammation injures lungs.",
-        explanationAr: "الالتهاب الجهازي يؤذي الرئتين فيسبب متلازمة ضيق نفس حادة وضيقاً في التنفس."
+        explanation: "Systemic inflammation triggers acute respiratory distress syndrome (ARDS), causing severe breathlessness.",
+        explanationAr: "الالتهاب الجهازي يطلق متلازمة ضيق التنفس الحاد (ARDS)، مما يسبب ضيقاً شديداً في التنفس."
       },
       {
         id: "q-L09-020-10",
@@ -4980,8 +4980,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "المشي"
         ],
         correctIndex: 1,
-        explanation: "Signs of ARDS and AKI need critical care.",
-        explanationAr: "تسرع النفس ونقص الأكسجة وقلة البول تشير إلى ARDS وفشل كلوي يحتاجان رعاية مركزة."
+        explanation: "Tachypnoea, hypoxia, and oliguria indicate multi-organ failure and ARDS requiring immediate critical care.",
+        explanationAr: "تسرع النفس، نقص الأكسجة، وقلة البول تشير إلى فشل متعدد الأعضاء وARDS تتطلب رعاية حرجة فورية."
       },
       {
         id: "q-L09-020-11",
@@ -5071,8 +5071,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "أسبوعياً"
         ],
         correctIndex: 2,
-        explanation: "They must mix with food to digest fat.",
-        explanationAr: "الإنزيمات يجب أن تمتزج بالطعام، لذا تُؤخذ مع أول لقيمات الوجبة."
+        explanation: "Pancreatic enzyme supplements must be taken with the first bites of meals to properly mix with food.",
+        explanationAr: "يجب تناول مكملات إنزيمات البنكرياس مع اللقمات الأولى للوجبات لتمتزج جيداً مع الطعام."
       },
       {
         id: "q-L09-021-03",
@@ -5091,8 +5091,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "ورم رأس البنكرياس"
         ],
         correctIndex: 3,
-        explanation: "A head tumour compresses the bile duct.",
-        explanationAr: "ورم رأس البنكرياس يضغط القناة الصفراوية فيسبب يرقاناً بلا ألم."
+        explanation: "A tumour in the pancreatic head progressively obstructs the common bile duct, causing painless jaundice.",
+        explanationAr: "الورم في رأس البنكرياس يسد القناة الصفراوية المشتركة تدريجياً، مما يسبب يرقاناً غير مصحوب بألم."
       },
       {
         id: "q-L09-021-04",
@@ -5111,8 +5111,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "ضخامة النهايات"
         ],
         correctIndex: 0,
-        explanation: "Islet cells are destroyed.",
-        explanationAr: "تلف الخلايا الجزيرية في التهاب البنكرياس المزمن يسبب السكري."
+        explanation: "Chronic inflammation destroys the pancreatic islets of Langerhans, eventually leading to secondary diabetes.",
+        explanationAr: "الالتهاب المزمن يدمر جزر لانغرهانس في البنكرياس، مما يؤدي في النهاية إلى الإصابة بالسكري الثانوي."
       },
       {
         id: "q-L09-021-05",
@@ -5131,8 +5131,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "انخفاض الألياف"
         ],
         correctIndex: 1,
-        explanation: "Fat is not digested without lipase.",
-        explanationAr: "نقص الليباز يمنع هضم الدهون فتظهر براز دهني شاحب كريه الرائحة."
+        explanation: "Lipase deficiency prevents adequate fat breakdown, resulting in pale, fatty, foul-smelling stools (steatorrhoea).",
+        explanationAr: "نقص الليباز يمنع تفكيك الدهون بشكل كافٍ، مما ينتج برازاً دهنياً شاحباً كريه الرائحة (إسهال دهني)."
       },
       {
         id: "q-L09-021-06",
@@ -5151,8 +5151,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "سعال"
         ],
         correctIndex: 2,
-        explanation: "Suggests malignant biliary obstruction.",
-        explanationAr: "علامة كورفوزييه: مرارة محسوسة غير مؤلمة مع يرقان، وتوحي بانسداد صفراوي خبيث."
+        explanation: "Courvoisier's law describes a palpable, non-tender gallbladder with jaundice, pointing to malignant obstruction.",
+        explanationAr: "علامة كورفوازييه يصف مرارة محسوسة وغير مؤلمة مع يرقان، مما يشير إلى انسداد خبيث."
       },
       {
         id: "q-L09-021-07",
@@ -5211,8 +5211,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "لاشيء"
         ],
         correctIndex: 1,
-        explanation: "Fat-soluble vitamins are poorly absorbed.",
-        explanationAr: "سوء الامتصاص يقلل امتصاص الفيتامينات الذائبة في الدهون A وD وE وK."
+        explanation: "Malabsorption syndromes impair the uptake of fat-soluble vitamins, requiring routine supplementation of A, D, E, and K.",
+        explanationAr: "متلازمات سوء الامتصاص تعيق امتصاص الفيتامينات الذائبة في الدهون، مما يتطلب مكملات روتينية لفيتامينات A وD وE وK."
       },
       {
         id: "q-L09-021-10",
@@ -5271,8 +5271,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "إعطاء الباراسيتامول فقط"
         ],
         correctIndex: 0,
-        explanation: "Effective pain control is a priority.",
-        explanationAr: "ضبط الألم الفعال أولوية، فتُطلب رعاية تلطيفية ومراجعة للمسكنات."
+        explanation: "Effective pain control is the top priority in palliative care, requiring analgesic review to relieve intractable symptoms.",
+        explanationAr: "ضبط الألم الفعال أولوية قصوى في الرعاية التلطيفية، مما يتطلب مراجعة المسكنات لتخفيف الأعراض المستعصية."
       }
     ]
   },
@@ -5302,8 +5302,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "لا يوجد تورم"
         ],
         correctIndex: 2,
-        explanation: "Contamination causes high infection risk.",
-        explanationAr: "الكسر المفتوح جرح يتصل بالكسر، وخطر العدوى فيه عالٍ."
+        explanation: "An open fracture involves a skin wound communicating with the bone break, creating a very high risk of contamination and infection.",
+        explanationAr: "الكسر المفتوح يتضمن جرحاً في الجلد يتصل بكسر العظم، مما يخلق خطراً عالياً جداً للتلوث والعدوى."
       },
       {
         id: "q-L09-022-02",
@@ -5322,8 +5322,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الحالة الوعائية العصبية"
         ],
         correctIndex: 3,
-        explanation: "They detect nerve or circulation compromise.",
-        explanationAr: "الخمسة P تقيّم الحالة العصبية الوعائية: ألم وشحوب وحركة وحس ونبض."
+        explanation: "The five Ps (pain, pallor, pulselessness, paresthesia, paralysis) are used to assess neurovascular status and detect compromise.",
+        explanationAr: "العلامات الخمس (P) تُستخدم لتقييم الحالة العصبية الوعائية وكشف أي قصور في التروية أو الأعصاب."
       },
       {
         id: "q-L09-022-03",
@@ -5342,8 +5342,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التقويم بقوة"
         ],
         correctIndex: 0,
-        explanation: "Splinting reduces pain and further damage.",
-        explanationAr: "تجبير الطرف المكسور يقلل الألم ويمنع أذى الأنسجة والأوعية الإضافي."
+        explanation: "Immobilising the fractured limb with a splint reduces pain and prevents further damage to surrounding tissues and vessels.",
+        explanationAr: "تثبيت الطرف المكسور بجبيرة يقلل الألم ويمنع حدوث أضرار إضافية للأنسجة والأوعية الدموية المحيطة."
       },
       {
         id: "q-L09-022-04",
@@ -5362,8 +5362,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "ثلاثة مستويات"
         ],
         correctIndex: 1,
-        explanation: "Two views avoid missed fractures.",
-        explanationAr: "صورة الكسر تُؤخذ بمستويين لأن مستوى واحداً قد يغفل كسراً."
+        explanation: "X-rays for suspected fractures are usually taken in two planes to ensure that underlying injuries are not missed.",
+        explanationAr: "صور الأشعة السينية للكسور عادة ما تُؤخذ في مستويين لضمان عدم إغفال الإصابات الكامنة."
       },
       {
         id: "q-L09-022-05",
@@ -5402,8 +5402,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "العظام الطويلة مثل عظمة الفخذ"
         ],
         correctIndex: 3,
-        explanation: "Marrow fat enters circulation.",
-        explanationAr: "دهن النقي يدخل الدوران بعد كسر العظام الطويلة كالفخذ فيسبب انصماماً دهنياً."
+        explanation: "Fat embolism syndrome typically occurs after long bone fractures, such as the femur, when marrow fat enters the circulation.",
+        explanationAr: "متلازمة الانصمام الدهني تحدث عادة بعد كسور العظام الطويلة كالفخذ، عندما يدخل دهن النقي إلى الدورة الدموية."
       },
       {
         id: "q-L09-022-07",
@@ -5462,8 +5462,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الجفاف"
         ],
         correctIndex: 2,
-        explanation: "Respiratory and neurological signs follow.",
-        explanationAr: "علامات تنفسية وعصبية مع نمشات بعد كسر عظم طويل توحي بالانصمام الدهني."
+        explanation: "Respiratory distress, neurological changes, and petechiae appearing 24 to 72 hours after a long bone fracture indicate fat embolism.",
+        explanationAr: "الضيق التنفسي والتغيرات العصبية والحبرات التي تظهر بعد 24 إلى 72 ساعة من كسر عظم طويل تشير إلى انصمام دهني."
       },
       {
         id: "q-L09-022-10",
@@ -5482,8 +5482,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الإبلاغ بشكل عاجل كاحتمال الإصابة بمتلازمة الحيز"
         ],
         correctIndex: 3,
-        explanation: "Delay can cause permanent damage.",
-        explanationAr: "تأخر العلاج قد يسبب ضرراً دائماً، فيُبلَّغ فوراً عن متلازمة الحيز المحتملة."
+        explanation: "Severe worsening pain, tense swelling, and tingling under a cast are signs of compartment syndrome requiring urgent reporting.",
+        explanationAr: "الألم الشديد المتزايد والتورم المشدود والتنميل تحت الجبيرة هي علامات متلازمة الحيز التي تتطلب إبلاغاً عاجلاً."
       },
       {
         id: "q-L09-022-11",
@@ -5502,8 +5502,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "القلق"
         ],
         correctIndex: 0,
-        explanation: "Needs oxygen and urgent medical review.",
-        explanationAr: "الانزعاج التنفسي والبقع النزفية بعد كسر الفخذ تشير إلى انصمام دهني يحتاج أكسجيناً ومراجعة عاجلة."
+        explanation: "Breathlessness, confusion, and petechiae following a femur fracture strongly suggest fat embolism, requiring urgent oxygen and review.",
+        explanationAr: "ضيق التنفس والارتباك والحبرات بعد كسر الفخذ توحي بقوة بانصمام دهني يتطلب أكسجيناً ومراجعة طبية عاجلة."
       },
       {
         id: "q-L09-022-12",
@@ -5613,8 +5613,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "تلمس السرير"
         ],
         correctIndex: 2,
-        explanation: "Continuous pull is needed for alignment.",
-        explanationAr: "الأثقال في الشد يجب أن تتدلى حرة ليبقى الشد المستمر للمحاذاة."
+        explanation: "Traction weights must hang freely without touching the bed or floor to maintain continuous, correct skeletal alignment.",
+        explanationAr: "يجب أن تتدلى أثقال الشد بحرية دون أن تلمس السرير أو الأرض للحفاظ على استقامة مستمرة للعظم وصحيحة."
       },
       {
         id: "q-L09-023-05",
@@ -5653,8 +5653,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "فقدان الوزن"
         ],
         correctIndex: 0,
-        explanation: "Pins create a pathway to bone.",
-        explanationAr: "المسامير تخلق ممراً إلى العظم، فنظافة موضع المسمار تمنع العدوى."
+        explanation: "Proper pin site care in skeletal traction prevents bacteria from traveling down the metal pathway to cause bone infection.",
+        explanationAr: "العناية السليمة بموقع المسمار في الشد الهيكلي تمنع انتقال البكتيريا عبر المسار المعدني لتسبب عدوى العظم."
       },
       {
         id: "q-L09-023-07",
@@ -5673,8 +5673,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "تجنب السوائل"
         ],
         correctIndex: 1,
-        explanation: "Immobility raises clotting risk.",
-        explanationAr: "عدم الحركة يرفع خطر التخثر، فتفيد تمارين الساق والوقاية الدوائية."
+        explanation: "Leg exercises and thromboprophylaxis are essential to reduce deep vein thrombosis caused by immobility in traction.",
+        explanationAr: "تمارين الساق والوقاية من التخثر أمران أساسيان للتقليل من تجلط الأوردة العميقة الناتج عن عدم الحركة في الشد."
       },
       {
         id: "q-L09-023-08",
@@ -5693,8 +5693,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الدهون فقط"
         ],
         correctIndex: 2,
-        explanation: "They provide bone matrix and mineralisation.",
-        explanationAr: "البروتين والكالسيوم وفيتامين د توفر مصفوفة العظم والتمعدن للالتئام."
+        explanation: "Protein, calcium, and vitamin D supply the necessary organic matrix and mineralisation required for optimal bone healing.",
+        explanationAr: "البروتين والكالسيوم وفيتامين د توفر المصفوفة العضوية والتمعدن اللازمين للشفاء الأمثل للعظام."
       },
       {
         id: "q-L09-023-09",
@@ -5733,8 +5733,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "وضع الثلج فقط"
         ],
         correctIndex: 0,
-        explanation: "May be compartment syndrome.",
-        explanationAr: "ألم متزايد لا يستجيب للمسكن مع تنميل يوحي بمتلازمة الحيز، فيُبلَّغ فوراً."
+        explanation: "Increasing unmanaged pain and numb toes in a new cast indicate acute neurovascular compromise like compartment syndrome.",
+        explanationAr: "الألم المتزايد غير المسيطر عليه وتنميل الأصابع في جبيرة جديدة يشير إلى قصور عصبي وعائي حاد كمتلازمة الحيز."
       },
       {
         id: "q-L09-023-11",
@@ -5804,8 +5804,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "طبيعي"
         ],
         correctIndex: 0,
-        explanation: "Muscle pull displaces the fracture.",
-        explanationAr: "شد العضلات يزيح الكسر فتكون الساق أقصر ومدارة للخارج."
+        explanation: "A typical hip fracture presents with the affected leg shortened and externally rotated due to unopposed muscle pull.",
+        explanationAr: "يظهر كسر الورك النموذجي بساق مصابة أقصر ومدارة للخارج بسبب شد العضلات غير المقاوم."
       },
       {
         id: "q-L09-024-02",
@@ -5824,8 +5824,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "أبداً"
         ],
         correctIndex: 1,
-        explanation: "Early surgery reduces complications.",
-        explanationAr: "الجراحة خلال 36 ساعة تقلل المضاعفات والوفيات في كسر الورك."
+        explanation: "Performing hip fracture surgery within 36 hours significantly reduces systemic complications and mortality rates.",
+        explanationAr: "إجراء جراحة كسر الورك في غضون 36 ساعة يقلل بشكل كبير من المضاعفات الجهازية ومعدلات الوفيات."
       },
       {
         id: "q-L09-024-03",
@@ -5844,8 +5844,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الرجال الأصحاء في سن 20"
         ],
         correctIndex: 2,
-        explanation: "Bone density falls after menopause.",
-        explanationAr: "كثافة العظم تنخفض بعد سن اليأس، فترتفع مخاطر الكسر عند المسنات."
+        explanation: "Older women with osteoporosis are at the highest risk for hip fractures due to age-related bone mineral density loss.",
+        explanationAr: "النساء المسنات المصابات بهشاشة العظام هن الأكثر عرضة لكسور الورك بسبب فقدان كثافة المعادن العظمية المرتبط بالعمر."
       },
       {
         id: "q-L09-024-04",
@@ -5884,8 +5884,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الجلوس منخفضاً بشكل متكرر"
         ],
         correctIndex: 0,
-        explanation: "Prevents dislocation of the prosthesis.",
-        explanationAr: "ثني الورك أكثر من 90 درجة قد يخلع المفصل الاصطناعي، فيُتجنب."
+        explanation: "Avoiding hip flexion beyond 90 degrees after hemiarthroplasty prevents the femoral head from dislodging from the socket.",
+        explanationAr: "تجنب ثني الورك لأكثر من 90 درجة بعد استبدال نصف المفصل يمنع خروج رأس الفخذ من تجويفه."
       },
       {
         id: "q-L09-024-06",
@@ -5924,8 +5924,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "إنسولين"
         ],
         correctIndex: 2,
-        explanation: "Anticoagulant prophylaxis is standard.",
-        explanationAr: "الهيبارين منخفض الوزن الجزيئي وقاية معيارية من الجلطات بعد جراحة الورك."
+        explanation: "Low-molecular-weight heparin provides standard pharmacological thromboprophylaxis to prevent DVT following orthopaedic surgery.",
+        explanationAr: "الهيبارين منخفض الوزن الجزيئي يوفر الوقاية الدوائية القياسية من الجلطات لمنع تخثر الأوردة بعد جراحة العظام."
       },
       {
         id: "q-L09-024-08",
@@ -5964,8 +5964,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "حكة"
         ],
         correctIndex: 0,
-        explanation: "Needs urgent orthopaedic review.",
-        explanationAr: "ألم مفاجئ مع قصر ودوران بعد تركيب الورك يوحي بالخلع ويحتاج مراجعة عاجلة."
+        explanation: "Sudden pain, limb shortening, and external rotation strongly suggest hip prosthesis dislocation requiring urgent orthopaedic review.",
+        explanationAr: "الألم المفاجئ وقصر الطرف والدوران الخارج يوحي بشدة بخلع مفصل الورك الاصطناعي ويتطلب مراجعة عاجلة."
       },
       {
         id: "q-L09-024-10",
@@ -6024,8 +6024,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "العلاج الطبيعي، وفحص سلامة المنزل، والوقاية من السقوط"
         ],
         correctIndex: 3,
-        explanation: "Reduces recurrence and loss of independence.",
-        explanationAr: "العلاج الطبيعي وفحص أمان المنزل والوقاية من السقوط تقلل تكرار الكسر وفقد الاستقلال."
+        explanation: "Comprehensive discharge planning involving physiotherapy, home safety checks, and falls prevention reduces recurrence and disability.",
+        explanationAr: "التخطيط الشامل للخروج الذي يتضمن العلاج الطبيعي وفحوصات أمان المنزل والوقاية من السقوط يقلل التكرار والإعاقة."
       }
     ]
   },
@@ -6075,8 +6075,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "اختبار وظائف التنفس (قياس التنفس)"
         ],
         correctIndex: 2,
-        explanation: "It measures bone mineral density.",
-        explanationAr: "فحص DXA يقيس كثافة المعادن العظمية ويشخص الهشاشة."
+        explanation: "Dual-energy X-ray absorptiometry (DXA scan) is the gold standard diagnostic tool used to measure bone mineral density.",
+        explanationAr: "قياس امتصاص الأشعة السينية ثنائي الطاقة (DXA) هو المعيار الذهبي التشخيصي لقياس كثافة المعادن العظمية."
       },
       {
         id: "q-L09-025-03",
@@ -6095,8 +6095,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "تمارين تحمل الوزن"
         ],
         correctIndex: 3,
-        explanation: "Mechanical load stimulates bone formation.",
-        explanationAr: "التمارين الحاملة للوزن تُحمّل العظم ميكانيكياً فتحفز تكوينه وتزيد كثافته."
+        explanation: "Weight-bearing exercises subject bones to mechanical stress, which stimulates osteoblast activity and increases density.",
+        explanationAr: "التمارين الحاملة للوزن تعرض العظام لإجهاد ميكانيكي يحفز نشاط الخلايا البانية للعظم ويزيد الكثافة."
       },
       {
         id: "q-L09-025-04",
@@ -6135,8 +6135,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "مع الطعام"
         ],
         correctIndex: 1,
-        explanation: "Prevents oesophagitis and aids absorption.",
-        explanationAr: "تناوله صباحاً مع الماء والبقاء جالساً 30 دقيقة يمنع التهاب المريء ويساعد الامتصاص."
+        explanation: "Alendronate must be taken on waking with plain water while remaining upright for 30 minutes to prevent severe oesophagitis.",
+        explanationAr: "يجب تناول ألندرونات عند الاستيقاظ مع الماء العادي مع البقاء منتصباً لمدة 30 دقيقة لمنع التهاب المريء الشديد."
       },
       {
         id: "q-L09-025-06",
@@ -6175,8 +6175,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الكورتيكوستيرويدات طويلة الأمد"
         ],
         correctIndex: 3,
-        explanation: "Steroids reduce bone formation.",
-        explanationAr: "الستيرويدات طويلة الأمد تقلل تكوين العظم وترفع خطر الهشاشة."
+        explanation: "Long-term corticosteroid therapy suppresses bone formation and increases bone resorption, significantly raising osteoporosis risk.",
+        explanationAr: "العلاج طويل الأمد بالستيرويدات يحبط تكوين العظم ويزيد ارتشافه، مما يرفع خطر الإصابة بهشاشة العظام بشكل ملحوظ."
       },
       {
         id: "q-L09-025-08",
@@ -6235,8 +6235,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "إيقاف جميع الأدوية"
         ],
         correctIndex: 2,
-        explanation: "Oesophagitis can result from poor technique.",
-        explanationAr: "الحرقة الصدرية بعد تناول ألندورنات مستلقياً تشير إلى التهاب مريء من سوء التقنية."
+        explanation: "Chest burning after taking bisphosphonates while lying down indicates oesophagitis, requiring reinforcement of upright instructions.",
+        explanationAr: "الحرقة الصدرية بعد تناول البيسفوسفونات أثناء الاستلقاء تشير إلى التهاب المريء، مما يتطلب تعزيز تعليمات الوضع العمودي."
       },
       {
         id: "q-L09-025-11",
@@ -6255,8 +6255,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "امرأة بعد تعرضها لكسر في الرسغ نتيجة السقوط من وضعية الوقوف"
         ],
         correctIndex: 3,
-        explanation: "A fragility fracture indicates osteoporosis.",
-        explanationAr: "الكسر الهش من ارتفاع الوقوف يدل على هشاشة ويستدعي تقييماً عاجلاً."
+        explanation: "A fragility fracture from standing height in an older woman indicates compromised bone strength, requiring urgent osteoporosis assessment.",
+        explanationAr: "الكسر الهش من ارتفاع الوقوف لدى امرأة مسنة يدل على ضعف قوة العظام، ويستدعي تقييماً عاجلاً لهشاشة العظام."
       },
       {
         id: "q-L09-025-12",
@@ -6275,8 +6275,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "إضافة أدوية مهدئة"
         ],
         correctIndex: 0,
-        explanation: "Addresses environmental and medicine causes.",
-        explanationAr: "إزالة السجاد وتحسين الإضاءة ومراجعة المهدئات تعالج أسباب السقوط البيئية والدوائية."
+        explanation: "Removing environmental hazards like rugs, improving lighting, and reviewing sedatives effectively prevents falls in vulnerable patients.",
+        explanationAr: "إزالة المخاطر البيئية كالسجاد وتحسين الإضاءة ومراجعة المهدئات يمنع بفعالية السقوط لدى المرضى المعرضين للخطر."
       }
     ]
   },
@@ -6306,8 +6306,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "يكون ليلاً فقط"
         ],
         correctIndex: 2,
-        explanation: "Mechanical joint loading causes pain.",
-        explanationAr: "الحمل الميكانيكي على غضروف متآكل يسبب ألماً يزداد بالحركة ويهدأ بالراحة."
+        explanation: "Osteoarthritis pain is mechanical in nature, typically worsening with joint activity and easing with periods of rest.",
+        explanationAr: "ألم الفصال العظمي ذو طبيعة ميكانيكية، وعادة ما يزداد سوءاً مع حركة المفصل ويخف مع فترات الراحة."
       },
       {
         id: "q-L09-026-02",
@@ -6326,8 +6326,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "أقل من 30 دقيقة"
         ],
         correctIndex: 3,
-        explanation: "Inflammatory arthritis has longer stiffness.",
-        explanationAr: "تيبس الصباح في الفصال العظمي أقل من 30 دقيقة، والتهاب المفاصل الالتهابي أطول."
+        explanation: "Morning stiffness associated with osteoarthritis is typically brief, lasting under 30 minutes compared to inflammatory arthritis.",
+        explanationAr: "التيبس الصباحي المرتبط بالفصال العظمي يكون عادة لفترة وجيزة، ويستمر لأقل من 30 دقيقة مقارنة بالتهاب المفاصل الالتهابي."
       },
       {
         id: "q-L09-026-03",
@@ -6346,8 +6346,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الفك فقط"
         ],
         correctIndex: 0,
-        explanation: "Weight-bearing joints suffer wear.",
-        explanationAr: "الركبة مفصل حامل للوزن يتآكل غضروفه في الفصال العظمي."
+        explanation: "The knee is a major weight-bearing joint frequently subjected to chronic mechanical wear and tear, making it prone to OA.",
+        explanationAr: "الركبة مفصل رئيسي حامل للوزن يتعرض بشكل متكرر للبلى والتآكل الميكانيكي المزمن، مما يجعلها عرضة للفصال العظمي."
       },
       {
         id: "q-L09-026-04",
@@ -6366,8 +6366,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التدخين"
         ],
         correctIndex: 1,
-        explanation: "Reduces load and strengthens muscles.",
-        explanationAr: "فقد الوزن والتمارين يقللان الحمل على المفصل ويقويان العضلات."
+        explanation: "Weight loss combined with appropriate exercise decreases joint load and strengthens supporting muscles to alleviate OA symptoms.",
+        explanationAr: "فقدان الوزن مجتمعاً مع التمارين المناسبة يقلل الحمل على المفصل ويقوي العضلات الداعمة لتخفيف أعراض الفصال العظمي."
       },
       {
         id: "q-L09-026-05",
@@ -6386,8 +6386,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "وركين"
         ],
         correctIndex: 2,
-        explanation: "They are bony enlargements at fingertips.",
-        explanationAr: "عقد هيبردين تضخمات عظمية في المفاصل السلامية البعيدة لأطراف الأصابع."
+        explanation: "Heberden's nodes are characteristic hard bony enlargements that develop at the distal interphalangeal joints in osteoarthritis.",
+        explanationAr: "عقد هيبردين هي تضخمات عظمية صلبة مميزة تتطور في المفاصل السلامية البعيدة في حالات الفصال العظمي."
       },
       {
         id: "q-L09-026-06",
@@ -6426,8 +6426,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "بدون مراجعة طبية"
         ],
         correctIndex: 0,
-        explanation: "Reduces GI and renal risk.",
-        explanationAr: "مضادات الالتهاب الفموية بأقل جرعة مع حماية للمعدة تقلل خطر المعدة والكلى."
+        explanation: "Oral NSAIDs should be prescribed at the lowest effective dose alongside gastroprotection to minimise gastrointestinal and renal risks.",
+        explanationAr: "يجب وصف مضادات الالتهاب غير الستيرويدية الفموية بأقل جرعة فعالة إلى جانب حماية المعدة لتقليل المخاطر المعوية والكلوية."
       },
       {
         id: "q-L09-026-08",
@@ -6466,8 +6466,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "المريض صغير في السن ونشيط"
         ],
         correctIndex: 2,
-        explanation: "Surgery is for refractory cases.",
-        explanationAr: "استبدال المفصل يُنظر إليه عند استمرار الألم الشديد والعجز رغم العلاج."
+        explanation: "Joint replacement surgery is indicated when conservative measures fail to relieve severe, disabling pain and functional loss.",
+        explanationAr: "جراحة استبدال المفصل تكون مستطبة عندما تفشل التدابير المحافظة في تخفيف الألم الشديد والمعطل والفقد الوظيفي."
       },
       {
         id: "q-L09-026-10",
@@ -6486,8 +6486,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "تمارين منخفضة التأثير مع دعم إنقاص الوزن"
         ],
         correctIndex: 3,
-        explanation: "Exercise improves pain and function.",
-        explanationAr: "التمارين منخفضة الحمل مع دعم فقد الوزن تحسن الألم والوظيفة."
+        explanation: "Low-impact exercises combined with weight management improve joint function and pain without excessively stressing osteoarthritic knees.",
+        explanationAr: "التمارين منخفضة التأثير مع إدارة الوزن تحسن وظيفة المفصل والألم دون إجهاد مفرط لركبتين مصابتين بالفصال العظمي."
       },
       {
         id: "q-L09-026-11",
@@ -6506,8 +6506,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التجاهل"
         ],
         correctIndex: 0,
-        explanation: "NSAIDs can cause ulcers and bleeding.",
-        explanationAr: "مضادات الالتهاب غير الستيرويدية تسبب قرحات ونزفاً هضمياً، والبراز الأسود علامة."
+        explanation: "NSAIDs can cause gastric ulcers and gastrointestinal bleeding, making black stools an urgent sign of internal bleeding.",
+        explanationAr: "مضادات الالتهاب غير الستيرويدية تسبب قرحاً ونزفاً هضمياً، والبراز الأسود علامة طارئة."
       },
       {
         id: "q-L09-026-12",
@@ -6526,8 +6526,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "سأتجاهل الألم"
         ],
         correctIndex: 1,
-        explanation: "Reduces joint stress while staying active.",
-        explanationAr: "تنظيم النشاط واستخدام مساعد المشي يقللان إجهاد المفصل مع بقاء النشاط."
+        explanation: "Pacing activity and using walking aids reduce joint stress while helping the patient remain safely active.",
+        explanationAr: "تنظيم النشاط واستخدام وسائل المساعدة على المشي يقللان إجهاد المفصل مع بقاء المريض نشطاً."
       }
     ]
   },
@@ -6557,8 +6557,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "بشكل متناظر"
         ],
         correctIndex: 3,
-        explanation: "Symmetry is a hallmark of RA.",
-        explanationAr: "التهاب المفاصل الروماتويدي يصيب المفاصل بشكل متناظر، والتناظر صفة مميزة."
+        explanation: "Symmetrical joint involvement is a hallmark clinical feature of rheumatoid arthritis, unlike asymmetrical osteoarthritis.",
+        explanationAr: "إصابة المفاصل بشكل متناظر هي صفة مميزة لالتهاب المفاصل الروماتويدي."
       },
       {
         id: "q-L09-027-02",
@@ -6577,8 +6577,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "دقيقة واحدة"
         ],
         correctIndex: 0,
-        explanation: "It indicates inflammatory arthritis.",
-        explanationAr: "تيبس الصباح في الروماتويدي يزيد عن 30 دقيقة ويدل على التهاب."
+        explanation: "Morning stiffness lasting over 30 minutes indicates active inflammatory arthritis rather than simple mechanical wear.",
+        explanationAr: "تيبس الصباح الذي يزيد عن 30 دقيقة يدل على وجود التهاب مفصلي نشط."
       },
       {
         id: "q-L09-027-03",
@@ -6617,8 +6617,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "شهرياً"
         ],
         correctIndex: 2,
-        explanation: "Daily dosing causes toxicity.",
-        explanationAr: "الميثوتريكسات يُعطى أسبوعياً، والجرعة اليومية تسبب سمية خطيرة."
+        explanation: "Methotrexate is prescribed on a strict weekly schedule; daily dosing leads to severe, life-threatening toxicity.",
+        explanationAr: "الميثوتريكسات يُعطى أسبوعياً، بينما الجرعة اليومية تسبب سمية خطيرة ومهددة للحياة."
       },
       {
         id: "q-L09-027-05",
@@ -6657,8 +6657,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "قياس التنفس (Spirometry) فقط"
         ],
         correctIndex: 0,
-        explanation: "Toxicity affects marrow, liver and kidney.",
-        explanationAr: "الميثوتريكسات سام للنخاع والكبد والكلى، فيلزم فحص الدم والوظائف دورياً."
+        explanation: "Methotrexate causes bone marrow suppression and organ toxicity, requiring regular blood counts, liver, and kidney tests.",
+        explanationAr: "الميثوتريكسات سام للنخاع والكبد والكلى، لذا يلزم فحص الدم والوظائف دورياً."
       },
       {
         id: "q-L09-027-07",
@@ -6717,8 +6717,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "تجنب اللقاحات الحية والإبلاغ عن الحمى"
         ],
         correctIndex: 3,
-        explanation: "Immunosuppression increases infection risk.",
-        explanationAr: "كبت المناعة بالبيولوجيات يمنع اللقاحات الحية ويستدعي الإبلاغ عن الحرارة."
+        explanation: "Biologic therapies cause immunosuppression, increasing infection risks, so live vaccines must be avoided and fevers reported.",
+        explanationAr: "كبت المناعة بالبيولوجيات يزيد خطر العدوى، فتُمنع اللقاحات الحية ويُبلغ عن الحرارة."
       },
       {
         id: "q-L09-027-10",
@@ -6737,8 +6737,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "زيادة الجرعة"
         ],
         correctIndex: 0,
-        explanation: "May indicate bone marrow suppression.",
-        explanationAr: "التهاب الحلق وتقرحات الفم على الميثوتريكسات قد يدلان على كبت نقي العظم ويجب الإبلاغ."
+        explanation: "Sore throat and mouth ulcers during methotrexate therapy may indicate bone marrow suppression and require urgent blood counts.",
+        explanationAr: "التهاب الحلق وتقرحات الفم مع الميثوتريكسات قد تدلان على كبت نقي العظم وتستدعي فحوصات عاجلة."
       },
       {
         id: "q-L09-027-11",
@@ -6757,8 +6757,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "القلق"
         ],
         correctIndex: 1,
-        explanation: "Needs urgent aspiration and antibiotics.",
-        explanationAr: "مفصل واحد ساخن متورم مع حرارة عند مريض روماتويدي يوحي بالتهاب جرثومي عاجل."
+        explanation: "A single hot, swollen joint with fever in an RA patient strongly suggests septic arthritis, requiring urgent aspiration.",
+        explanationAr: "مفصل ساخن ومتورم وحيد مع حرارة يوحي بالتهاب جرثومي يتطلب سحباً وتحليلاً عاجلاً."
       },
       {
         id: "q-L09-027-12",
@@ -6777,8 +6777,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "تجنب المراجعة الطبية"
         ],
         correctIndex: 2,
-        explanation: "Adherence and activity prevent damage.",
-        explanationAr: "تنظيم النشاط والتمارين والالتزام بالمراقبة تمنعان تلف المفاصل."
+        explanation: "Pacing activity, exercising, and attending monitoring appointments help manage symptoms and prevent long-term joint damage.",
+        explanationAr: "تنظيم النشاط والتمارين والالتزام بالمراقبة تساعد في السيطرة ومنع تلف المفاصل."
       }
     ]
   },
@@ -6828,8 +6828,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "العمود الفقري"
         ],
         correctIndex: 1,
-        explanation: "The big toe is the typical site.",
-        explanationAr: "النقرس يصيب عادة مفصل مشط السلامية الأول للإبهام."
+        explanation: "The first metatarsophalangeal joint is the classic and most frequent initial site for acute gouty arthritis.",
+        explanationAr: "المفصل المشطي السلامي الأول لإبهام القدم هو الموقع الكلاسيكي والأكثر شيوعاً لنوبات النقرس."
       },
       {
         id: "q-L09-028-03",
@@ -6868,8 +6868,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التقليل من اللحوم الحمراء والمأكولات البحرية والكحول"
         ],
         correctIndex: 3,
-        explanation: "These foods raise uric acid.",
-        explanationAr: "تقليل اللحوم الحمراء والمأكولات البحرية والكحول يخفض حمض اليوريك."
+        explanation: "Reducing red meat, seafood, and alcohol decreases uric acid production and helps prevent recurrent gout attacks.",
+        explanationAr: "تقليل اللحوم الحمراء والمأكولات البحرية والكحول يخفض حمض اليوريك ويقي من النوبات."
       },
       {
         id: "q-L09-028-05",
@@ -6888,8 +6888,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "مع كل مضاد للالتهاب غير استروئيدي (NSAID)"
         ],
         correctIndex: 0,
-        explanation: "Starting during an attack can prolong it.",
-        explanationAr: "البدء بالألوبيورينول أثناء النوبة قد يطيلها، فيُبدأ بعد استقرارها."
+        explanation: "Starting allopurinol during an acute gout attack can mobilize urate crystals and prolong inflammation; wait until it settles.",
+        explanationAr: "البدء بالألوبيورينول أثناء النوبة الحادة قد يطيلها، لذا يُبدأ بعد استقرار الحالة."
       },
       {
         id: "q-L09-028-06",
@@ -6908,8 +6908,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "طفح جلدي فقط"
         ],
         correctIndex: 1,
-        explanation: "Dose is reduced if diarrhoea occurs.",
-        explanationAr: "الإسهال أشيع تأثير للكولشيسين، وعند حدوثه تُخفض الجرعة."
+        explanation: "Diarrhoea is a very common side effect of colchicine, signaling that the dose may need to be reduced.",
+        explanationAr: "الإسهال هو التأثير الجانبي الأكثر شيوعاً للكولشيسين، وعند حدوثه قد تُخفض الجرعة."
       },
       {
         id: "q-L09-028-07",
@@ -6928,8 +6928,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "فيتامين C"
         ],
         correctIndex: 2,
-        explanation: "Reduced renal urate excretion.",
-        explanationAr: "مدرات الثيازيد تقلل إفراز اليورات الكلوي فترفع حمض اليوريك."
+        explanation: "Thiazide diuretics reduce renal urate excretion, which can elevate blood uric acid levels and trigger gout.",
+        explanationAr: "مدرات الثيازيد تقلل إفراز اليورات الكلوي، مما يرفع مستوى حمض اليوريك بالدم."
       },
       {
         id: "q-L09-028-08",
@@ -6968,8 +6968,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "أكياس سائلة فقط"
         ],
         correctIndex: 0,
-        explanation: "They occur in chronic gout.",
-        explanationAr: "الطوفات ترسبات يورات تحت الجلد تظهر في النقرس المزمن."
+        explanation: "Tophi are hard deposits of sodium urate crystals that accumulate under the skin in patients with chronic gout.",
+        explanationAr: "التوفات هي ترسبات صلبة من بلورات يورات الصوديوم تحت الجلد في حالات النقرس المزمن."
       },
       {
         id: "q-L09-028-10",
@@ -7008,8 +7008,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التجاهل"
         ],
         correctIndex: 2,
-        explanation: "NSAIDs can worsen kidney function.",
-        explanationAr: "مضادات الالتهاب قد تفاقم وظيفة الكلى في القصور الكلوي، فيجب استشارة الطبيب."
+        explanation: "NSAIDs can impair renal blood flow and worsen chronic kidney disease, so prescribing them requires careful medical review.",
+        explanationAr: "مضادات الالتهاب تفاقم قصور الكلى وتضعف ترويتها، لذا يلزم مراجعة طبية دقيقة."
       },
       {
         id: "q-L09-028-12",
@@ -7059,8 +7059,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "كسر"
         ],
         correctIndex: 1,
-        explanation: "Serious causes are uncommon.",
-        explanationAr: "معظم آلام أسفل الظهر ميكانيكية غير نوعية، والأسباب الخطيرة غير شائعة."
+        explanation: "Most low back pain is mechanical and non-specific, meaning serious underlying pathology is rare.",
+        explanationAr: "معظم آلام أسفل الظهر ميكانيكية غير نوعية، مما يعني ندرة وجود أمراض خطيرة كامنة."
       },
       {
         id: "q-L09-029-02",
@@ -7139,8 +7139,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "ألم خفيف"
         ],
         correctIndex: 1,
-        explanation: "Suggests cauda equina syndrome.",
-        explanationAr: "تنميل السرج واحتباس البول علامة خطر توحي بمتلازمة ذنب الفرس."
+        explanation: "Saddle numbness and urinary retention are classic red flags indicating cauda equina syndrome, a surgical emergency.",
+        explanationAr: "تنميل السرج واحتباس البول علامات خطر توحي بمتلازمة ذنب الفرس وتتطلب تدخلاً جراحياً."
       },
       {
         id: "q-L09-029-06",
@@ -7179,8 +7179,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الأفيونيات"
         ],
         correctIndex: 3,
-        explanation: "Poor benefit and risk of dependence.",
-        explanationAr: "الأفيونات لا تُوصى لآلام الظهر المزمنة لفائدة ضعيفة وخطر اعتماد."
+        explanation: "Opioids are not recommended for chronic back pain due to poor long-term benefits and high risk of dependence.",
+        explanationAr: "الأفيونات لا تُنصح لآلام الظهر المزمنة لضعف فائدتها طويلة الأمد وخطر الاعتماد عليها."
       },
       {
         id: "q-L09-029-08",
@@ -7219,8 +7219,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التبول الطبيعي"
         ],
         correctIndex: 1,
-        explanation: "May indicate cord or root compression.",
-        explanationAr: "احتباس البول أو سلس جديد قد يدل على ضغط نخاعي أو جذري ويحتاج إبلاغاً عاجلاً."
+        explanation: "New urinary retention or incontinence indicates spinal cord or nerve root compression requiring urgent medical evaluation.",
+        explanationAr: "احتباس البول أو السلس الجديد يدل على ضغط عصبي خطير يستوجب تقييماً طبياً عاجلاً."
       },
       {
         id: "q-L09-029-10",
@@ -7239,8 +7239,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الخروج من المستشفى"
         ],
         correctIndex: 2,
-        explanation: "Discitis or abscess needs urgent imaging.",
-        explanationAr: "ألم الظهر مع الحمى وتاريخ تعاطي وريدي يثير التهاب القرص أو الخراج، ويحتاج تصويراً عاجلاً."
+        explanation: "Fever and IV drug use combined with back pain raise strong suspicion of a spinal infection like discitis or abscess.",
+        explanationAr: "وجود حمى وتعاطٍ وريدي مع ألم الظهر يثير اشتباهاً قوياً بالتهاب القرص أو خراج شوكي."
       },
       {
         id: "q-L09-029-11",
@@ -7259,8 +7259,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "تصعيد الحالة كطوارئ لمتلازمة ذيل الفرس"
         ],
         correctIndex: 3,
-        explanation: "Emergency decompression may be needed.",
-        explanationAr: "ضعف الساقين الثنائي مع احتباس البول بعد استئصال القرص يوحي بذنب الفرس ويستدعي تصعيداً طارئاً."
+        explanation: "Bilateral leg weakness and inability to void following spinal surgery suggest cauda equina syndrome, requiring emergency escalation.",
+        explanationAr: "ضعف الساقين الثنائي وعدم القدرة على التبول بعد جراحة الظهر يوحي بذنب الفرس كحالة طارئة."
       },
       {
         id: "q-L09-029-12",
@@ -7390,8 +7390,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "النوم"
         ],
         correctIndex: 2,
-        explanation: "Noxious stimuli below the injury trigger it.",
-        explanationAr: "أي منبه مؤذٍ تحت مستوى الإصابة، وأشيعها امتلاء المثانة، يثير فرط المنعكسات."
+        explanation: "Bladder distension is the most frequent noxious stimulus below the level of injury that triggers autonomic dysreflexia.",
+        explanationAr: "امتلاء المثانة هو المنبه المؤذي الأكثر شيوعاً تحت مستوى الإصابة والذي يثير فرط المنعكسات اللاإرادية."
       },
       {
         id: "q-L09-030-06",
@@ -7410,8 +7410,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الجلوس في وضع مستقيم والبحث عن المسبب"
         ],
         correctIndex: 3,
-        explanation: "Lowers blood pressure and removes cause.",
-        explanationAr: "الجلوس منتصباً يخفض الضغط ثم يُبحث عن المحرض كامتلاء المثانة في خلل الانعكاس."
+        explanation: "Sitting the patient upright lowers blood pressure, and immediately searching for the trigger removes the cause.",
+        explanationAr: "جلوس المريض منتصباً يخفض ضغط الدم، والبحث الفوري عن المحرض يزيل السبب الأساسي."
       },
       {
         id: "q-L09-030-07",
@@ -7430,8 +7430,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "فقر الدم"
         ],
         correctIndex: 0,
-        explanation: "Insensate skin is vulnerable.",
-        explanationAr: "الجلد عديم الإحساس عرضة للتقرح، فيُقلَّب المريض كل ساعتين."
+        explanation: "Insensate and immobile skin is highly vulnerable to ischemia, making regular turning every two hours essential.",
+        explanationAr: "الجلد عديم الإحساس وغير المتحرك عرضة لنقص التروية، لذا يلزم تقليبه كل ساعتين."
       },
       {
         id: "q-L09-030-08",
@@ -7470,8 +7470,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الرؤية"
         ],
         correctIndex: 2,
-        explanation: "Phrenic nerve origin C3 to C5.",
-        explanationAr: "إصابة الفقرة العنقية العالية تهدد التنفس لأن العصب الحجابي ينشأ من C3 إلى C5."
+        explanation: "High cervical spinal injuries can paralyze the phrenic nerve (C3-C5), threatening the patient's ability to breathe.",
+        explanationAr: "إصابات الفقرات العنقية العالية تهدد التنفس لشلل العصب الحجابي الخارج من C3 إلى C5."
       },
       {
         id: "q-L09-030-10",
@@ -7510,8 +7510,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التجاهل"
         ],
         correctIndex: 0,
-        explanation: "Bladder distension can trigger dysreflexia.",
-        explanationAr: "انسداد القسطرة يملأ المثانة وقد يثير فرط المنعكسات، فيجب فك الانسداد أولاً."
+        explanation: "A kinked catheter stops urine flow, causing bladder distension that can rapidly trigger autonomic dysreflexia.",
+        explanationAr: "انسداد القسطرة يوقف تدفق البول ويسبب امتلاء المثانة مما قد يثير فرط المنعكسات اللاإرادية."
       },
       {
         id: "q-L09-030-12",
@@ -7561,8 +7561,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الألم الشديد والعجز"
         ],
         correctIndex: 3,
-        explanation: "Done when conservative treatment fails.",
-        explanationAr: "استبدال الورك الكامل يُجرى عند فشل العلاج المحافظ مع ألم شديد وعجز."
+        explanation: "Total hip replacement is primarily indicated to relieve severe, disabling pain when conservative treatments fail.",
+        explanationAr: "استبدال الورك الكامل يُجرى أساساً لتخفيف الألم الشديد والعجز عند فشل العلاج المحافظ."
       },
       {
         id: "q-L09-031-02",
@@ -7621,8 +7621,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "عدم تناول السوائل"
         ],
         correctIndex: 2,
-        explanation: "Immobility raises clot risk.",
-        explanationAr: "مضاد التخثر مع الحركة المبكرة يقيان الجلطات بعد استبدال الورك."
+        explanation: "Combining anticoagulants with early mobilisation significantly reduces the high risk of deep vein thrombosis post-surgery.",
+        explanationAr: "استخدام مضادات التخثر مع الحركة المبكرة يقلل بشكل كبير خطر الإصابة بالخثار الوريدي."
       },
       {
         id: "q-L09-031-05",
@@ -7681,8 +7681,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الحكة فقط"
         ],
         correctIndex: 1,
-        explanation: "Early recognition prevents deep infection.",
-        explanationAr: "الاحمرار والإفرازات والحمى علامات عدوى جرح مبكرة، والتعرف المبكر يمنع انتشارها."
+        explanation: "Redness, localized discharge, and fever are key clinical signs of wound infection that require prompt reporting.",
+        explanationAr: "الاحمرار والإفرازات الموضعية والحمى هي علامات أساسية لعدوى الجرح وتستوجب التبليغ."
       },
       {
         id: "q-L09-031-08",
@@ -7721,8 +7721,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "يوم الجراحة أو اليوم التالي لها"
         ],
         correctIndex: 3,
-        explanation: "Early movement reduces complications.",
-        explanationAr: "الحركة تبدأ في يوم الجراحة أو اليوم التالي لتقليل المضاعفات."
+        explanation: "Starting mobilisation on the day of or day after surgery improves circulation and prevents post-operative complications.",
+        explanationAr: "بدء الحركة في يوم الجراحة أو اليوم التالي يحسن الدورة الدموية ويمنع المضاعفات."
       },
       {
         id: "q-L09-031-10",
@@ -7741,8 +7741,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "إعطاء السوائل"
         ],
         correctIndex: 0,
-        explanation: "Pulmonary embolism is life threatening.",
-        explanationAr: "ألم صدر وضيق نفس بعد الجراحة يوحي بصمة رئوية، فيُعطى أكسجين ويُصعَّد فوراً."
+        explanation: "Sudden chest pain and breathlessness post-surgery are classic signs of a pulmonary embolism, a life-threatening emergency.",
+        explanationAr: "ألم الصدر المفاجئ وضيق النفس بعد الجراحة يوحيان بانصمام رئوي وهي حالة طارئة خطيرة."
       },
       {
         id: "q-L09-031-11",
@@ -7812,8 +7812,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الأدوية فقط"
         ],
         correctIndex: 0,
-        explanation: "Improves recovery after surgery.",
-        explanationAr: "التأهيل المسبق تمارين وتحضير قبل الجراحة يحسنان التعافي."
+        explanation: "Prehabilitation involves structured exercise and education before surgery to improve overall functional recovery.",
+        explanationAr: "التأهيل المسبق يتضمن تمارين وتثقيفاً قبل الجراحة لتحسين التعافي الوظيفي العام."
       },
       {
         id: "q-L09-032-02",
@@ -7852,8 +7852,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الوزن"
         ],
         correctIndex: 2,
-        explanation: "Basic post-operative measures.",
-        explanationAr: "الثلج والرفع يقللان التورم والألم بعد الجراحة."
+        explanation: "Applying ice and elevating the affected limb are standard post-operative measures to control swelling and pain.",
+        explanationAr: "وضع الثلج ورفع الطرف المصاب هما إجراءان قياسيان لتقليل التورم والألم بعد الجراحة."
       },
       {
         id: "q-L09-032-04",
@@ -7912,8 +7912,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "فقر الدم"
         ],
         correctIndex: 1,
-        explanation: "Thrombosis blocks venous return.",
-        explanationAr: "تورم الساق يوحي بخثار وريدي عميق يعيق العودة الوريدية."
+        explanation: "Unilateral calf swelling, pain, and tenderness are classic clinical presentations of deep vein thrombosis (DVT).",
+        explanationAr: "تورم ساق واحدة والألم والإيلام عند اللمس هي العلامات الكلاسيكية للخثار الوريدي العميق."
       },
       {
         id: "q-L09-032-07",
@@ -7932,8 +7932,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "يعالج الغثيان"
         ],
         correctIndex: 2,
-        explanation: "Pain limits participation.",
-        explanationAr: "تسكين كافٍ قبل العلاج الفيزيائي يمكّن الحركة ويقلل التيبس."
+        explanation: "Analgesia reduces joint pain and stiffness, enabling the patient to participate effectively in physiotherapy.",
+        explanationAr: "التسكين يقلل ألم المفصل والتيبس، مما يمكّن المريض من المشاركة بفعالية في العلاج الطبيعي."
       },
       {
         id: "q-L09-032-08",
@@ -7992,8 +7992,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "إعطاء السوائل فقط"
         ],
         correctIndex: 1,
-        explanation: "Prosthetic infection is serious.",
-        explanationAr: "حرارة مع جرح ساخن أحمر وإفراز بعد ثلاثة أيام توحي بعدوى المفصل الاصطناعي ويجب الإبلاغ."
+        explanation: "Fever and hot, red discharge indicate a deep prosthetic infection requiring immediate medical reporting.",
+        explanationAr: "الحرارة وإفرازات ساخنة محمرة من الجرح تدل على عدوى عميقة تستوجب الإبلاغ الفوري."
       },
       {
         id: "q-L09-032-11",
@@ -8012,8 +8012,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التجاهل"
         ],
         correctIndex: 2,
-        explanation: "Stiffness develops without movement.",
-        explanationAr: "تحسين التسكين والتشجيع التدريجي يحافظان على الحركة لأن التيبس يتطور بدونها."
+        explanation: "Optimizing analgesia controls pain, while gradual activity prevents joint stiffness and contractures.",
+        explanationAr: "تحسين التسكين يسيطر على الألم، بينما النشاط التدريجي يمنع تيبس المفصل والتقفعات."
       },
       {
         id: "q-L09-032-12",
@@ -8103,8 +8103,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "تقنية الشكل الرقم ثمانية"
         ],
         correctIndex: 3,
-        explanation: "Shapes the limb for prosthesis fitting.",
-        explanationAr: "التضميد بشكل 8 يشكل الجذع ويقلل التورم تحضيراً للطرف الاصطناعي."
+        explanation: "The figure-of-eight bandage technique effectively shapes the residual limb and reduces swelling for a prosthesis.",
+        explanationAr: "تقنية الضماد على شكل رقم 8 تُشكّل الطرف المتبقي بفعالية وتقلل التورم تحضيراً للطرف الاصطناعي."
       },
       {
         id: "q-L09-033-04",
@@ -8123,8 +8123,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "نفس الشيء"
         ],
         correctIndex: 0,
-        explanation: "Preserving the knee reduces energy cost.",
-        explanationAr: "البتر تحت الركبة يحفظ الركبة فيقلل الجهد ويحسن المشي."
+        explanation: "Preserving the knee joint lowers energy expenditure and significantly improves future mobility outcomes.",
+        explanationAr: "الحفاظ على مفصل الركبة يقلل استهلاك الطاقة ويحسن نتائج الحركة المستقبلية بشكل كبير."
       },
       {
         id: "q-L09-033-05",
@@ -8143,8 +8143,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "وارفارين"
         ],
         correctIndex: 1,
-        explanation: "Neuropathic pain responds to it.",
-        explanationAr: "الغابابنتين يعالج ألم الطرف الشبحي لأنه ألم عصبي."
+        explanation: "Gabapentin is an anticonvulsant commonly used to treat neuropathic pain, such as phantom limb pain.",
+        explanationAr: "الجابابنتين مضاد اختلاج يُستخدم لعلاج اعتلال الأعصاب والألم العصبي مثل ألم الطرف الشبحي."
       },
       {
         id: "q-L09-033-06",
@@ -8163,8 +8163,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الموسيقى"
         ],
         correctIndex: 2,
-        explanation: "Visual feedback reduces phantom pain.",
-        explanationAr: "العلاج بالمرآة يستخدم التغذية البصرية لتقليل ألم الطرف الشبحي."
+        explanation: "Mirror therapy provides visual feedback that helps trick the brain into reducing phantom limb pain.",
+        explanationAr: "العلاج بالمرآة يوفر تغذية راجعة بصرية تساعد في خداع الدماغ لتقليل ألم الطرف الشبحي."
       },
       {
         id: "q-L09-033-07",
@@ -8183,8 +8183,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "يسبب انقباض ثني الورك"
         ],
         correctIndex: 3,
-        explanation: "Contractures hinder prosthesis use.",
-        explanationAr: "الرفع المطول للجذمور تحت الركبة يسبب تقلص ثني الورك فيعيق استخدام الطرف."
+        explanation: "Prolonged hip elevation leads to hip flexion contractures, which hinder proper prosthesis fitting.",
+        explanationAr: "الرفع المطول للورك يسبب تقفع ثني الورك، مما يعيق تركيب الطرف الاصطناعي بشكل صحيح."
       },
       {
         id: "q-L09-033-08",
@@ -8203,8 +8203,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "حزمة ضماد فقط"
         ],
         correctIndex: 0,
-        explanation: "Stump haemorrhage can be life threatening.",
-        explanationAr: "نزف الجذمور قد يهدد الحياة، فيبقى ربط ضاغط بجانب السرير."
+        explanation: "A tourniquet at the bedside is critical because stump hemorrhage can cause rapid, life-threatening blood loss.",
+        explanationAr: "رباط ضاغط بجانب السرير أمر بالغ الأهمية لأن نزف الطرف المبتور يمكن أن يسبب فقداناً سريعاً وخطيراً للدم."
       },
       {
         id: "q-L09-033-09",
@@ -8223,8 +8223,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الجوع"
         ],
         correctIndex: 1,
-        explanation: "Entrapped nerve ending is tender.",
-        explanationAr: "ألم موضعي مع تنميل في الجذمور يوحي بورم عصبي محتبس."
+        explanation: "Localized sharp pain and tingling at one spot typically indicate a tender, entrapped neuroma.",
+        explanationAr: "الألم الحاد الموضعي والتنميل في نقطة واحدة يشير عادةً إلى وجود ورم عصبي مؤلم."
       },
       {
         id: "q-L09-033-10",
@@ -8243,8 +8243,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "تجنب الموضوع"
         ],
         correctIndex: 2,
-        explanation: "Reassurance and treatment are effective.",
-        explanationAr: "الطمأنة بأن إحساس الطرف الشبحي شائع وقابل للعلاج تخفف القلق وتشجع العلاج."
+        explanation: "Reassuring the patient that phantom sensations are normal helps reduce anxiety and validates their experience.",
+        explanationAr: "طمأنة المريض بأن الإحساس الشبحي طبيعي تساعد في تقليل القلق وتؤكد صحة تجربته."
       },
       {
         id: "q-L09-033-11",
@@ -8283,8 +8283,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "سأتجاهل الاحمرار"
         ],
         correctIndex: 0,
-        explanation: "Prevents skin breakdown and contracture.",
-        explanationAr: "فحص الجذع يومياً وإبقاء الركبة مستقيمة يمنعان تلف الجلد والتقلص."
+        explanation: "Daily skin inspection prevents breakdown, and keeping the knee straight avoids flexion contractures.",
+        explanationAr: "الفحص اليومي للجلد يمنع تقرحه، وإبقاء الركبة مستقيمة يتجنب تقفع الثني."
       }
     ]
   },
@@ -8314,8 +8314,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الحرارة"
         ],
         correctIndex: 2,
-        explanation: "Moisturising restores the skin barrier.",
-        explanationAr: "المرطبات تعيد حاجز الجلد المائي وتقلل الحكة والجفاف في الإكزيما."
+        explanation: "Emollients are the foundation of eczema care because they hydrate and restore the damaged skin barrier.",
+        explanationAr: "المرطبات هي أساس العناية بالإكزيما لأنها ترطب وتستعيد حاجز الجلد التالف."
       },
       {
         id: "q-L09-034-02",
@@ -8334,8 +8334,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "قشور فضية"
         ],
         correctIndex: 3,
-        explanation: "Rapid turnover causes scale.",
-        explanationAr: "تبدل الخلايا السريع في الصدفية يكوّن قشوراً فضية سميكة."
+        explanation: "Rapid epidermal cell turnover in psoriasis leads to the classic buildup of thick, silvery scales.",
+        explanationAr: "التبدل السريع لخلايا البشرة في الصدفية يؤدي إلى تراكم القشور الفضية السميكة الكلاسيكية."
       },
       {
         id: "q-L09-034-03",
@@ -8434,8 +8434,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "إنسولين"
         ],
         correctIndex: 0,
-        explanation: "Some drugs worsen psoriasis.",
-        explanationAr: "الليثيوم وحاصرات بيتا من الأدوية التي تفاقم الصدفية."
+        explanation: "Systemic medications like lithium are well-documented triggers that can worsen plaque psoriasis outbreaks.",
+        explanationAr: "الأدوية الجهازية مثل الليثيوم هي محفزات مثبتة يمكن أن تفاقم نوبات الصدفية."
       },
       {
         id: "q-L09-034-08",
@@ -8514,8 +8514,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "استخدمه على العينين"
         ],
         correctIndex: 0,
-        explanation: "Facial skin is thin and sensitive.",
-        explanationAr: "جلد الوجه رقيق، والاستخدام السميك الطويل للستيرويد يسبب ترققه."
+        explanation: "Facial skin is delicate; overuse of potent topical steroids quickly causes skin thinning and atrophy.",
+        explanationAr: "جلد الوجه رقيق؛ والإفراط في استخدام الستيرويدات الموضعية القوية يسبب ترقق الجلد وضموره بسرعة."
       },
       {
         id: "q-L09-034-12",
@@ -8534,8 +8534,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الراحة فقط"
         ],
         correctIndex: 1,
-        explanation: "Early treatment prevents joint damage.",
-        explanationAr: "ألم وتورم الأصابع في الصدفية يشير إلى التهاب مفاصل صدفي يحتاج تقييماً وعلاجاً مبكراً."
+        explanation: "Joint pain and swelling in a psoriasis patient suggest psoriatic arthritis requiring early rheumatology referral.",
+        explanationAr: "ألم المفاصل وتورمها لدى مريض الصدفية يشيران إلى التهاب مفاصل صدفي يتطلب إحالة مبكرة."
       }
     ]
   },
@@ -8645,8 +8645,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الرفع بدلاً من السحب"
         ],
         correctIndex: 3,
-        explanation: "Dragging damages skin layers.",
-        explanationAr: "السحب يتلف طبقات الجلد، فالرفع بدل السحب يقلل قوى القص."
+        explanation: "Lifting a patient completely prevents friction and shear forces that drag and damage delicate skin layers.",
+        explanationAr: "رفع المريض كلياً يمنع الاحتكاك وقوى القص التي تسحب وتتلف طبقات الجلد الرقيقة."
       },
       {
         id: "q-L09-035-06",
@@ -8665,8 +8665,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "جفاف الجلد"
         ],
         correctIndex: 0,
-        explanation: "Full thickness tissue loss.",
-        explanationAr: "المرحلة الرابعة تعني فقد نسيج كامل السماكة مع عظم أو وتر أو عضلة مكشوفة."
+        explanation: "Stage 4 pressure injuries involve full-thickness tissue loss with exposed bone, tendon, or muscle.",
+        explanationAr: "إصابات الضغط من المرحلة الرابعة تتضمن فقدان كامل السماكة للأنسجة مع عظم أو وتر أو عضلة مكشوفة."
       },
       {
         id: "q-L09-035-07",
@@ -8685,8 +8685,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "جلوس"
         ],
         correctIndex: 1,
-        explanation: "Avoids direct trochanter pressure.",
-        explanationAr: "وضعية الجانب عند 30 درجة تتجنب الضغط المباشر على المدور."
+        explanation: "The 30-degree lateral position avoids direct, prolonged pressure on the vulnerable greater trochanter.",
+        explanationAr: "الوضعية الجانبية بزاوية 30 درجة تتجنب الضغط المباشر والمطول على المدور الكبير المعرض للخطر."
       },
       {
         id: "q-L09-035-08",
@@ -8705,8 +8705,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الصيام"
         ],
         correctIndex: 2,
-        explanation: "Tissue repair needs nutrients.",
-        explanationAr: "إصلاح النسيج يحتاج بروتيناً وسعرات وسوائل كافية."
+        explanation: "Adequate protein, calories, and hydration supply essential building blocks for wound healing and tissue repair.",
+        explanationAr: "البروتين والسعرات الحرارية والترطيب الكافي توفر اللبنات الأساسية لالتئام الجروح وإصلاح الأنسجة."
       },
       {
         id: "q-L09-035-09",
@@ -8745,8 +8745,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "كدمة فقط"
         ],
         correctIndex: 0,
-        explanation: "Can evolve rapidly into a deep ulcer.",
-        explanationAr: "جلد داكن أحمر بنفسجي سليم مع ألم فوق العجز يوحي بإصابة نسيج عميقة تتطور سريعاً."
+        explanation: "Persistent dark red or purple discoloration of intact skin indicates deep tissue injury from sustained pressure.",
+        explanationAr: "التغير الداكن المستمر باللون الأحمر أو البنفسجي للجلد السليم يشير إلى إصابة عميقة بالأنسجة."
       },
       {
         id: "q-L09-035-11",
@@ -8765,8 +8765,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "ملتئمة"
         ],
         correctIndex: 1,
-        explanation: "Base depth cannot be seen.",
-        explanationAr: "القرحة المغطاة بوسخ أسود لا يمكن تحديد عمقها، فتُصنف غير قابلة للتصنيف."
+        explanation: "Eschar obscures the wound bed, making it impossible to accurately stage the pressure ulcer's depth.",
+        explanationAr: "الخُشارة تحجب قاع الجرح، مما يجعل من المستحيل تحديد عمق قرحة الضغط بدقة."
       },
       {
         id: "q-L09-035-12",
@@ -8785,8 +8785,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التغطية بالبلاستيك"
         ],
         correctIndex: 2,
-        explanation: "May need antibiotics or debridement.",
-        explanationAr: "القيح والرائحة والحرارة توحي بعدوى القرحة، فيُبلَّغ ويُؤخذ مسحة حسب البروتوكول."
+        explanation: "Pus, odor, and fever are classic signs of wound infection requiring prompt reporting and a swab culture.",
+        explanationAr: "القيح والرائحة والحرارة هي علامات كلاسيكية لعدوى الجرح تتطلب إبلاغاً فورياً ومزرعة مسحة."
       }
     ]
   },
@@ -8836,8 +8836,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "ضمادة نظيفة"
         ],
         correctIndex: 1,
-        explanation: "Ice causes further tissue injury.",
-        explanationAr: "الثلج يسبب أذى إضافياً للنسيج المحروق ولا يُوصى به."
+        explanation: "Applying ice to a burn causes vasoconstriction and deepens tissue injury, making it strictly contraindicated.",
+        explanationAr: "وضع الثلج على الحرق يسبب تضيق الأوعية ويعمق تلف الأنسجة، مما يجعله ممنوعاً تماماً."
       },
       {
         id: "q-L09-036-03",
@@ -8856,8 +8856,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "وردي"
         ],
         correctIndex: 2,
-        explanation: "Nerve endings are destroyed.",
-        explanationAr: "الحرق كامل السماكة جلدي متين كالجلد المدبوغ وغير مؤلم لدمار النهايات العصبية."
+        explanation: "Full-thickness burns destroy nerve endings completely, presenting as leathery, painless, white, or charred skin.",
+        explanationAr: "الحروق كاملة السماكة تدمر النهايات العصبية تماماً، وتظهر كجلد قاسٍ كالجلد المدبوغ، غير مؤلم وشاحب أو متفحم."
       },
       {
         id: "q-L09-036-04",
@@ -8876,8 +8876,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "مساحة سطح الحروق"
         ],
         correctIndex: 3,
-        explanation: "Guides fluid resuscitation and referral.",
-        explanationAr: "قاعدة التسعات تقدّر مساحة سطح الحرق وتوجه الإنعاش والإحالة."
+        explanation: "The rule of nines provides a rapid, standard estimation of total body surface area affected by burns.",
+        explanationAr: "قاعدة التسعات توفر تقديراً سريعاً ومعيارياً لإجمالي مساحة سطح الجسم المتأثر بالحروق."
       },
       {
         id: "q-L09-036-05",
@@ -8896,8 +8896,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "ربو فقط"
         ],
         correctIndex: 0,
-        explanation: "Airway swelling may follow.",
-        explanationAr: "شعر أنف محروق وبحة صوت توحي بإصابة استنشاقية قد يتبعها تورم الطريق الهوائي."
+        explanation: "Singed nasal hairs and hoarseness strongly suggest smoke inhalation, which risks life-threatening airway edema.",
+        explanationAr: "شعر الأنف المحروق وبحة الصوت توحيان بشدة باستنشاق الدخان، مما يعرض لخطر تورم مجرى الهواء."
       },
       {
         id: "q-L09-036-06",
@@ -8916,8 +8916,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "حرق سطحي صغير"
         ],
         correctIndex: 1,
-        explanation: "High risk of functional loss.",
-        explanationAr: "حرق الوجه أو اليدين يحتاج إحالة لوحدة الحروق لخطر فقد الوظيفة."
+        explanation: "Burns to the face or hands carry high risks of severe scarring and functional impairment, needing specialist care.",
+        explanationAr: "حروق الوجه أو اليدين تحمل مخاطر عالية لندوب شديدة وعجز وظيفي، وتحتاج رعاية متخصصة."
       },
       {
         id: "q-L09-036-07",
@@ -8956,8 +8956,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "تنظيف المسحوق بالفرشاة قبل الغسل"
         ],
         correctIndex: 3,
-        explanation: "Water may activate some chemicals.",
-        explanationAr: "المسحوق الكيميائي الجاف يُكنس قبل الغسل لأن الماء قد ينشط بعض المواد."
+        explanation: "Dry chemical powders must be brushed off first, because water activation can worsen the chemical reaction and injury.",
+        explanationAr: "يجب كنس المساحيق الكيميائية الجافة أولاً، لأن تفاعلها مع الماء قد يفاقم التفاعل الكيميائي والإصابة."
       },
       {
         id: "q-L09-036-09",
@@ -8996,8 +8996,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "إزالة البطانيات"
         ],
         correctIndex: 1,
-        explanation: "Hypothermia worsens outcome.",
-        explanationAr: "الرجفة والبرودة بعد التبريد المطول تستدعي التدفئة وإيقاف التبريد."
+        explanation: "Prolonged cooling causes hypothermia; shivering patients must have cooling stopped and warming initiated.",
+        explanationAr: "التبريد المطول يسبب انخفاض حرارة الجسم؛ يجب إيقاف التبريد للمرضى الذين يعانون من الرجفة وبدء التدفئة."
       },
       {
         id: "q-L09-036-11",
@@ -9087,8 +9087,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "10 مل/كغ/ساعة"
         ],
         correctIndex: 2,
-        explanation: "Shows adequate perfusion without overload.",
-        explanationAr: "هدف البول 0.5 إلى 1 مل لكل كغم في الساعة يدل على تروية كافية دون فرط تحميل."
+        explanation: "Targeting 0.5-1 mL/kg/h urine output ensures adequate end-organ perfusion while avoiding fluid overload.",
+        explanationAr: "استهداف إخراج بول من 0.5 إلى 1 مل/كغ/ساعة يضمن تروية كافية للأعضاء مع تجنب فرط السوائل."
       },
       {
         id: "q-L09-037-03",
@@ -9107,8 +9107,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "مبجراً خلال 24 ساعة"
         ],
         correctIndex: 3,
-        explanation: "Hypermetabolism needs early feeding.",
-        explanationAr: "فرط الاستقلاب بعد الحرق يحتاج تغذية مبكرة خلال 24 ساعة."
+        explanation: "Early enteral nutrition within 24 hours counters the hypermetabolic response and supports gut mucosal integrity.",
+        explanationAr: "التغذية المعوية المبكرة خلال 24 ساعة تقاوم استجابة فرط الاستقلاب وتدعم سلامة الغشاء المخاطي للأمعاء."
       },
       {
         id: "q-L09-037-04",
@@ -9127,8 +9127,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "لاشيء"
         ],
         correctIndex: 0,
-        explanation: "They do not heal well alone.",
-        explanationAr: "الحروق العميقة لا تلتئم جيداً وحدها فتحتاج استئصالاً وترقيعاً جلدياً."
+        explanation: "Deep burns lack the dermal elements needed to heal spontaneously and require surgical excision and grafting.",
+        explanationAr: "الحروق العميقة تفتقر لعناصر الأدمة اللازمة للشفاء التلقائي وتتطلب استئصالاً جراحياً وترقيعاً."
       },
       {
         id: "q-L09-037-05",
@@ -9147,8 +9147,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الأسبوع الأول"
         ],
         correctIndex: 1,
-        explanation: "Fluid loss is greatest early.",
-        explanationAr: "نصف السوائل يُعطى في أول ثماني ساعات لأن فقد السوائل أكبر مبكراً."
+        explanation: "The Parkland formula dictates giving half of the calculated resuscitation fluids in the first 8 hours post-burn.",
+        explanationAr: "صيغة باركلاند تقضي إعطاء نصف سوائل الإنعاش المحسوبة خلال أول 8 ساعات بعد الحرق."
       },
       {
         id: "q-L09-037-06",
@@ -9167,8 +9167,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "فقر الدم"
         ],
         correctIndex: 2,
-        explanation: "Too much fluid increases tissue swelling.",
-        explanationAr: "الإنعاش المفرط بالسوائل يزيد تورم الأنسجة ويسبب متلازمة الحيز."
+        explanation: "Over-resuscitation with IV fluids causes severe tissue edema, increasing the risk of life-threatening compartment syndrome.",
+        explanationAr: "الإنعاش المفرط بالسوائل الوريدية يسبب تورماً شديداً بالأنسجة، مما يزيد خطر متلازمة الحيز المهددة للحياة."
       },
       {
         id: "q-L09-037-07",
@@ -9187,8 +9187,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الانقباضات (التقلصات)"
         ],
         correctIndex: 3,
-        explanation: "Movement preserves joint range.",
-        explanationAr: "العلاج الفيزيائي المبكر يحفظ مدى المفصل ويقلل التقلصات."
+        explanation: "Movement preserves joint range of motion and prevents stiffness. Contractures occur when immobilized joints shorten, so early physiotherapy is vital.",
+        explanationAr: "الحركة تحافظ على مدى حركة المفصل وتمنع التيبس. التقفعات تحدث عندما تقصر الأنسجة حول المفاصل المثبتة، لذا العلاج الفيزيائي ضروري."
       },
       {
         id: "q-L09-037-08",
@@ -9247,8 +9247,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التجاهل"
         ],
         correctIndex: 2,
-        explanation: "Output below 0.5 mL/kg/hour is inadequate.",
-        explanationAr: "بولة 20 مل/ساعة لوزن 70 كغ أقل من 0.5 مل/كغ/ساعة، فيجب الإبلاغ وزيادة المعدل."
+        explanation: "An output below 0.5 mL/kg/hour in burns indicates poor tissue perfusion, requiring the nurse to report and anticipate fluid resuscitation increases.",
+        explanationAr: "إخراج البول دون 0.5 مل/كغ/ساعة في الحروق تدل على ضعف التروية، مما يتطلب إبلاغ الطبيب وتوقع زيادة السوائل."
       },
       {
         id: "q-L09-037-11",
@@ -9267,8 +9267,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الإبلاغ عن الاشتباه بوجود عدوى وأخذ مسحة"
         ],
         correctIndex: 3,
-        explanation: "May need systemic antibiotics.",
-        explanationAr: "احمرار منتشر ورائحة كريهة في جرح الحرق يوحي بعدوى تستدعي إبلاغاً ومسحة."
+        explanation: "Spreading redness and foul odour strongly suggest wound infection, requiring prompt reporting and a swab before starting antibiotics.",
+        explanationAr: "الاحمرار المنتشر والرائحة الكريهة توحيان بوجود عدوى في الجرح، مما يستوجب الإبلاغ الفوري وأخذ مسحة."
       },
       {
         id: "q-L09-037-12",
@@ -9318,8 +9318,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "قصور الغدة الدرقية"
         ],
         correctIndex: 2,
-        explanation: "Low iron reduces haemoglobin synthesis.",
-        explanationAr: "نقص الحديد يقلل تصنيع الهيموغلوبين فتصغر الكريات ويقل لونها."
+        explanation: "Iron deficiency limits haemoglobin production, leading to microcytic hypochromic red blood cells. Conditions like B12 deficiency cause macrocytic anaemia instead.",
+        explanationAr: "نقص الحديد يحد من إنتاج الهيموغلوبين، مما يؤدي إلى خلايا دم حمراء صغيرة الحجم ناقصة الصباغ. أما نقص B12 فيسبب فقر دم كبير الكريات."
       },
       {
         id: "q-L09-038-02",
@@ -9338,8 +9338,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "البراز الداكن والإمساك"
         ],
         correctIndex: 3,
-        explanation: "Expected and harmless effects.",
-        explanationAr: "الحديد الفموي يسبب برازاً داكناً وإمساكاً، وهي آثار متوقعة غير ضارة."
+        explanation: "Oral iron commonly causes harmless side effects like dark stools and constipation. Patients should be warned rather than stopping the medication.",
+        explanationAr: "الحديد الفموي يسبب عادة آثاراً جانبية غير ضارة كالبراز الداكن والإمساك، وينبغي تنبيه المريض بدلاً من إيقافه."
       },
       {
         id: "q-L09-038-03",
@@ -9358,8 +9358,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "مضاد الحموضة"
         ],
         correctIndex: 0,
-        explanation: "Vitamin C increases absorption.",
-        explanationAr: "فيتامين C يزيد امتصاص الحديد، فيُؤخذ مع الحمضيات."
+        explanation: "Vitamin C enhances non-haem iron absorption in the gut by creating an acidic environment. Tea and calcium actually inhibit iron absorption.",
+        explanationAr: "فيتامين C يعزز امتصاص الحديد في الأمعاء عبر خلق بيئة حامضية. بينما الشاي والكالسيوم يثبطان امتصاصه."
       },
       {
         id: "q-L09-038-04",
@@ -9498,8 +9498,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "إعطاء الأكسجين والتصعيد بشكل عاجل"
         ],
         correctIndex: 3,
-        explanation: "Severe anaemia can cause cardiac ischaemia.",
-        explanationAr: "فقر الدم الشديد قد يسبب إقفار عضلة القلب، فألم الصدر والضيق بالراحة طارئ."
+        explanation: "Chest pain and breathlessness at rest in severe anaemia indicate myocardial ischaemia, requiring urgent oxygen and medical escalation.",
+        explanationAr: "ألم الصدر وضيق النفس بالراحة في فقر الدم الشديد يشيران إلى إقفار عضلة القلب، ويستدعيان أكسجين وتصعيداً طبياً عاجلاً."
       },
       {
         id: "q-L09-038-11",
@@ -9518,8 +9518,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "السكري"
         ],
         correctIndex: 0,
-        explanation: "B12 is found in animal foods.",
-        explanationAr: "تنميل القدمين والتهاب اللسان عند نباتي يوحي بنقص B12 الموجود في الأطعمة الحيوانية."
+        explanation: "Paresthesia and a sore tongue in a vegan point to vitamin B12 deficiency, as plant diets lack natural B12 sources.",
+        explanationAr: "التنميل والتهاب اللسان لدى شخص نباتي يشيران إلى نقص فيتامين B12، لأن الأغذية النباتية تخلو منه."
       },
       {
         id: "q-L09-038-12",
@@ -9538,8 +9538,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "إعطاء ملين"
         ],
         correctIndex: 1,
-        explanation: "Symptoms suggest GI bleeding.",
-        explanationAr: "الأعراض مع الدوخة توحي بنزف هضمي، فلا تُنسب تلقائياً لتأثير الحديد."
+        explanation: "Black stools from iron are painless; severe abdominal pain and dizziness suggest acute gastrointestinal bleeding requiring immediate assessment.",
+        explanationAr: "البراز الأسود الناتج عن الحديد غير مؤلم؛ أما ألم البطن الشديد والدوخة فيوحيان بنزف هضمي حاد يتطلب تقييماً فورياً."
       }
     ]
   },
@@ -9569,8 +9569,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "السرطان الليمفاوي الحاد للأرومة الليمفاوية"
         ],
         correctIndex: 3,
-        explanation: "ALL peaks in early childhood.",
-        explanationAr: "سرطان الدم اللمفاوي الحاد هو الأشيع في الطفولة ويبلغ ذروته بين 2 و5 سنوات."
+        explanation: "Acute lymphoblastic leukaemia is the most frequent childhood malignancy, typically peaking between two and five years of age.",
+        explanationAr: "سرطان الدم اللمفاوي الحاد هو الورم الخبيث الأكثر شيوعاً لدى الأطفال، ويبلغ ذروته بين سن الثانية والخامسة."
       },
       {
         id: "q-L09-039-02",
@@ -9589,8 +9589,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "السعال"
         ],
         correctIndex: 0,
-        explanation: "Platelets are needed for clotting.",
-        explanationAr: "نقص الصفيحات يسبب كدمات ونزفاً لأنها لازمة لتكوين الخثرة."
+        explanation: "Platelets are essential for primary haemostasis; their reduction leads to petechiae, bruising, and spontaneous bleeding.",
+        explanationAr: "الصفيحات أساسية للإرقاء الدموي الأولي؛ ونقصها يؤدي إلى ظهور الحبرات والكدمات والنزف العفوي."
       },
       {
         id: "q-L09-039-03",
@@ -9609,8 +9609,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الوذمة"
         ],
         correctIndex: 1,
-        explanation: "Neutrophils defend against bacteria.",
-        explanationAr: "العدلات تدافع ضد البكتيريا، فنقصها يرفع خطر العدوى."
+        explanation: "Neutrophils are key white blood cells that fight bacterial pathogens. Severe neutropenia leaves the patient vulnerable to overwhelming infection.",
+        explanationAr: "العدلات خلايا بيضاء رئيسية تقاوم مسببات الأمراض البكتيرية. نقصها الشديد يجعل المريض عرضة لعدوى ساحقة."
       },
       {
         id: "q-L09-039-04",
@@ -9649,8 +9649,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "سرطان الدم النخاعي المزمن"
         ],
         correctIndex: 3,
-        explanation: "It inhibits tyrosine kinase.",
-        explanationAr: "إيماتينيب يثبط تيروزين كيناز ويُستخدم في اللوكيميا النقوية المزمنة."
+        explanation: "Imatinib is a targeted tyrosine kinase inhibitor specifically used to treat chronic myeloid leukaemia with the Philadelphia chromosome.",
+        explanationAr: "إيماتينيب هو مثبط تيروزين كيناز موجه يُستخدم خصيصاً لعلاج اللوكيميا النقوية المزمنة الحامل لصبغي فيلادلفيا."
       },
       {
         id: "q-L09-039-06",
@@ -9669,8 +9669,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "1 أسبوع"
         ],
         correctIndex: 0,
-        explanation: "Sepsis can progress rapidly.",
-        explanationAr: "حرارة قلة العدلات تستدعي مضادات خلال ساعة لأن الإنتان يتقدم سريعاً."
+        explanation: "Neutropenic fever is a medical emergency; broad-spectrum antibiotics must be administered within one hour to prevent rapid septic shock.",
+        explanationAr: "حمى قلة العدلات حالة طارئة؛ يجب إعطاء المضادات الحيوية واسعة الطيف خلال ساعة لمنع الصدمة الإنتانية السريعة."
       },
       {
         id: "q-L09-039-07",
@@ -9689,8 +9689,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "انخفاض حمض اليوريك"
         ],
         correctIndex: 1,
-        explanation: "Rapid cell death releases contents.",
-        explanationAr: "موت الخلايا السريع بعد العلاج يطلق البوتاسيوم واليورات والفوسفات في الدم."
+        explanation: "Tumour lysis syndrome causes hyperkalaemia, hyperuricaemia, and hyperphosphataemia due to massive intracellular ion release from lysed cancer cells.",
+        explanationAr: "متلازمة تحلل الورم تسبب فرط بوتاسيوم الدم وفرط حمض اليوريك وفرط فوسفات الدم بسبب التحرر الهائل للأيونات من الخلايا المنحلة."
       },
       {
         id: "q-L09-039-08",
@@ -9709,8 +9709,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "لقاح المكورات الرئوية"
         ],
         correctIndex: 2,
-        explanation: "Immunosuppression makes them unsafe.",
-        explanationAr: "اللقاحات الحية غير آمنة مع كبت المناعة، فتُتجنب."
+        explanation: "Live vaccines can cause uncontrolled systemic infection in immunocompromised patients and are strictly contraindicated during chemotherapy.",
+        explanationAr: "اللقاحات الحية قد تسبب عدوى جهازية جامحة لدى مرضى نقص المناعة، وهي ممنوعة منعاً باتاً أثناء العلاج الكيميائي."
       },
       {
         id: "q-L09-039-09",
@@ -9729,8 +9729,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "فرشاة أسنان ناعمة ومضمضة"
         ],
         correctIndex: 3,
-        explanation: "Reduces mucositis and infection.",
-        explanationAr: "فرشاة ناعمة وغسول فموي يقللان التهاب المخاطية والعدوى."
+        explanation: "Gentle oral hygiene with a soft toothbrush and saline rinses prevents trauma and reduces the risk of painful mucositis and infection.",
+        explanationAr: "العناية الفموية اللطيفة بفرشاة ناعمة ومحاليل ملحية تمنع الرض وتقلل خطر التهاب المخاطية المؤلم والعدوى."
       },
       {
         id: "q-L09-039-10",
@@ -9749,8 +9749,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التأجيل"
         ],
         correctIndex: 0,
-        explanation: "Neutropenic sepsis is life threatening.",
-        explanationAr: "حرارة 38.5 مع عدلات 0.3 إنتان قلة عدلات مهدد للحياة، فيبدأ مسار الإنتان والمضادات فوراً."
+        explanation: "A febrile neutropenic patient can deteriorate rapidly. The nurse must immediately initiate sepsis protocols and administer IV antibiotics.",
+        explanationAr: "مريض قلة العدلات المصاب بالحمى يتدهور بسرعة. يجب على الممرض البدء ببروتوكولات الإنتان وإعطاء المضادات فوراً."
       },
       {
         id: "q-L09-039-11",
@@ -9789,8 +9789,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التأجيل"
         ],
         correctIndex: 2,
-        explanation: "Preservation options need early discussion.",
-        explanationAr: "خيارات حفظ الخصوبة تحتاج نقاشاً مبكراً قبل بدء العلاج، فتُرتَّب مشورة."
+        explanation: "Chemotherapy can impair future fertility. Discussing and arranging fertility preservation before treatment starts is essential for patient choices.",
+        explanationAr: "العلاج الكيميائي قد يضعف الخصوبة المستقبلية. مناقشة وترتيب حفظ الخصوبة قبل بدء العلاج أمر أساسي لخيارات المريض."
       }
     ]
   },
@@ -9820,8 +9820,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "إسهال فقط"
         ],
         correctIndex: 0,
-        explanation: "Nodes enlarge from lymphocyte proliferation.",
-        explanationAr: "تضخم العقد اللمفاوية غير المؤلم ينتج من تكاثر الخلايا اللمفاوية داخل العقدة."
+        explanation: "Lymphomas typically present with painless peripheral lymphadenopathy, often in the cervical or supraclavicular regions.",
+        explanationAr: "اللمفوما تظهر عادة بتضخم عقد لمفاوية محيطية غير مؤلم، وغالباً في المنطقة الرقبية أو فوق الترقوة."
       },
       {
         id: "q-L09-040-02",
@@ -9940,8 +9940,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "النقرس"
         ],
         correctIndex: 2,
-        explanation: "A mediastinal mass compresses the vein.",
-        explanationAr: "تورم الوجه وضيق النفس يوحي بانسداد الوريد الأجوف العلوي بضغط كتلة المنصف."
+        explanation: "Superior vena cava obstruction is caused by mediastinal mass compression, leading to facial oedema, jugular venous distension, and dyspnoea.",
+        explanationAr: "انسداد الوريد الأجوف العلوي ينجم عن ضغط كتلة منصفية، مما يؤدي لوذمة الوجه وانتفاخ الأوردة الوداجية وضيق النفس."
       },
       {
         id: "q-L09-040-08",
@@ -9960,8 +9960,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "انضغاط الحبل الشوكي"
         ],
         correctIndex: 3,
-        explanation: "Needs urgent imaging and steroids.",
-        explanationAr: "ألم الظهر مع ضعف الساقين في اللمفوما يوحي بضغط الحبل الشوكي ويحتاج تصويراً وستيرويدات عاجلة."
+        explanation: "New back pain and lower limb weakness in lymphoma patients indicate spinal cord compression, requiring urgent MRI and corticosteroids.",
+        explanationAr: "ألم الظهر الجديد وضعف الأطراف السفلية لدى مرضى اللمفوما يدلان على ضغط الحبل الشوكي، ويتطلبان تصويراً بالرنين وستيرويدات."
       },
       {
         id: "q-L09-040-09",
@@ -10000,8 +10000,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الخروج من المستشفى"
         ],
         correctIndex: 1,
-        explanation: "Neutropenic sepsis is an emergency.",
-        explanationAr: "حرارة 38.4 مع تدهور عام على R-CHOP تُعالج كإنتان قلة عدلات وتُصعَّد فوراً."
+        explanation: "Fever in a patient receiving R-CHOP indicates possible neutropenic sepsis, which requires urgent clinical escalation and broad-spectrum antibiotics.",
+        explanationAr: "الحرارة لدى مريض يتلقى R-CHOP تشير لاحتمال إنتان قلة العدلات، مما يتطلب تصعيداً سريرياً عاجلاً ومضادات واسعة."
       },
       {
         id: "q-L09-040-11",
@@ -10020,8 +10020,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التأجيل"
         ],
         correctIndex: 2,
-        explanation: "Chemotherapy may cause infertility.",
-        explanationAr: "العلاج الكيميائي قد يسبب عقراً، فتُناقش حماية الخصوبة قبل البدء."
+        explanation: "Lymphoma treatments carry a risk of permanent infertility; healthcare providers must discuss preservation options prior to initiating therapy.",
+        explanationAr: "علاجات اللمفوما تحمل خطراً بحدوث عقم دائم؛ ويجب على مقدمي الرعاية مناقشة خيارات الحفظ قبل بدء العلاج."
       },
       {
         id: "q-L09-040-12",
@@ -10040,8 +10040,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التعرق الليلي هو أحد أعراض (بي) ويجب الإبلاغ عنه"
         ],
         correctIndex: 3,
-        explanation: "B symptoms influence staging and prognosis.",
-        explanationAr: "التعرق الليلي الغزير عرض B يؤثر على التصنيف والإنذار ويجب الإبلاغ عنه."
+        explanation: "Drenching night sweats are classic 'B symptoms' in lymphoma, reflecting systemic disease activity and altering clinical staging and prognosis.",
+        explanationAr: "التعرق الليلي الغزير هو من أعراض B الكلاسيكية في اللمفوما، ويعكس نشاط المرض الجهازي ويغير التصنيف والإنذار."
       }
     ]
   },
@@ -10071,8 +10071,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الخلايا العصبية"
         ],
         correctIndex: 1,
-        explanation: "This destroys cell-mediated immunity.",
-        explanationAr: "HIV يصيب خلايا CD4 التائية فيدمر المناعة الخلوية."
+        explanation: "HIV specifically targets and destroys CD4 T lymphocytes, progressively impairing cell-mediated immunity and increasing infection risk.",
+        explanationAr: "فيروس العوز المناعي البشري يستهدف ويدمر خلايا CD4 التائية، مما يضعف المناعة الخلوية ويزيد خطر العدوى."
       },
       {
         id: "q-L09-041-02",
@@ -10111,8 +10111,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "عداد CD4"
         ],
         correctIndex: 3,
-        explanation: "CD4 guides prophylaxis and staging.",
-        explanationAr: "عدّ CD4 يقيس حالة المناعة ويوجه الوقاية وتصنيف المرض."
+        explanation: "CD4 cell counts quantify immune system health, helping clinicians stage HIV disease and determine when to start prophylactic medications.",
+        explanationAr: "تعداد خلايا CD4 يقيس صحة جهاز المناعة، مما يساعد الأطباء في تصنيف مرحلة عدوى HIV وتحديد بدء الوقاية."
       },
       {
         id: "q-L09-041-04",
@@ -10131,8 +10131,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "قدم الرياضي"
         ],
         correctIndex: 0,
-        explanation: "It occurs with severe immunosuppression.",
-        explanationAr: "التهاب رئة المتكيسة الرئوية يحدث مع كبت مناعة شديد ويُعرّف الإيدز."
+        explanation: "Pneumocystis jirovecii pneumonia is an AIDS-defining opportunistic infection that occurs when cellular immunity is profoundly suppressed.",
+        explanationAr: "التهاب الرئة بالمتكيسة الرئوية هو عدوى انتهازية تعرّف الإيدز وتحدث عند تثبيط المناعة الخلوية بشدة."
       },
       {
         id: "q-L09-041-05",
@@ -10151,8 +10151,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "يتجنب الفحوصات"
         ],
         correctIndex: 1,
-        explanation: "Missed doses allow mutation.",
-        explanationAr: "الالتزام بالعلاج يكبت الحمل الفيروسي ويمنع الطفرات المقاومة."
+        explanation: "Consistent adherence to antiretroviral therapy suppresses viral replication to undetectable levels and prevents the emergence of drug resistance.",
+        explanationAr: "الالتزام المستمر بالعلاج المضاد للفيروسات القهقرية يكبت تكاثر الفيروس لمستويات غير قابلة للكشف ويمنع ظهور مقاومة الأدوية."
       },
       {
         id: "q-L09-041-06",
@@ -10171,8 +10171,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "لقاح"
         ],
         correctIndex: 2,
-        explanation: "Prevents Pneumocystis pneumonia.",
-        explanationAr: "كوتريموكسازول يُعطى وقاية عند انخفاض CD4 لمنع التهاب رئة المتكيسة."
+        explanation: "Cotrimoxazole prophylaxis is prescribed for patients with HIV whose CD4 counts drop below specific thresholds to prevent Pneumocystis pneumonia.",
+        explanationAr: "وقاية الكوتريموكسازول توصف لمرضى HIV الذين تنخفض لديهم خلايا CD4 تحت حدود معينة لمنع التهاب الرئة."
       },
       {
         id: "q-L09-041-07",
@@ -10211,8 +10211,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "متابعة العمل"
         ],
         correctIndex: 0,
-        explanation: "Early prophylaxis reduces risk.",
-        explanationAr: "بعد وخز الإبرة يُغسل الموضع ويُبلَّغ ويُقيَّم للوقاية بعد التعرض مبكراً."
+        explanation: "After a needlestick injury, the wound must be washed, the incident reported, and an immediate assessment for post-exposure prophylaxis initiated.",
+        explanationAr: "بعد وخز الإبرة، يجب غسل الجرح والإبلاغ عن الحادثة وبدء تقييم فوري للوقاية بعد التعرض."
       },
       {
         id: "q-L09-041-09",
@@ -10231,8 +10231,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "لا شيء"
         ],
         correctIndex: 1,
-        explanation: "Universal precautions apply.",
-        explanationAr: "الاحتياطات القياسية تكفي لكل مريض HIV عند التعامل مع الدم وسوائل الجسم."
+        explanation: "Standard precautions apply to all patient care regardless of HIV status, as they protect against bloodborne pathogen transmission.",
+        explanationAr: "الاحتياطات القياسية تطبق على جميع المرضى بغض النظر عن حالتهم، لأنها تحمي من انتقال مسببات الأمراض بالدم."
       },
       {
         id: "q-L09-041-10",
@@ -10251,8 +10251,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "القلق"
         ],
         correctIndex: 2,
-        explanation: "Needs urgent assessment and treatment.",
-        explanationAr: "CD4 منخفض مع ضيق نفس وسعال جاف يوحي بالالتهاب الرئوي بالرشاشية ويحتاج علاجاً عاجلاً."
+        explanation: "A low CD4 count combined with breathlessness and a dry cough strongly suggests Pneumocystis pneumonia, requiring urgent medical evaluation.",
+        explanationAr: "انخفاض CD4 مع ضيق نفس وسعال جاف يشير بشدة لالتهاب الرئة بالمتكيسة، مما يتطلب تقييماً طبياً عاجلاً."
       },
       {
         id: "q-L09-041-11",
@@ -10362,8 +10362,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "1 أسبوع"
         ],
         correctIndex: 0,
-        explanation: "Early treatment saves lives.",
-        explanationAr: "المضادات الحيوية خلال ساعة من الإنتان تقلل الوفيات بشكل واضح."
+        explanation: "Administering broad-spectrum antibiotics within the first hour of recognizing sepsis significantly reduces mortality and prevents septic shock.",
+        explanationAr: "إعطاء المضادات واسعة الطيف خلال الساعة الأولى من تمييز الإنتان يقلل الوفيات ويمنع الصدمة الإنتانية."
       },
       {
         id: "q-L09-042-04",
@@ -10442,8 +10442,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "0.1"
         ],
         correctIndex: 0,
-        explanation: "Raised lactate reflects hypoperfusion.",
-        explanationAr: "اللاكتات فوق 2 ملليمول/لتر يعكس نقص تروية الأنسجة ويرفع خطر الوفاة."
+        explanation: "A blood lactate level above 2 mmol/L reflects cellular hypoperfusion and metabolic stress, indicating high risk for severe sepsis and death.",
+        explanationAr: "مستوى لاكتات الدم فوق 2 ملليمول/لتر يعكس نقص تروية الخلايا والإجهاد الاستقلابي، دالاً على خطر الإنتان الشديد."
       },
       {
         id: "q-L09-042-08",
@@ -10462,8 +10462,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الربو"
         ],
         correctIndex: 1,
-        explanation: "Lines are a portal for bacteria.",
-        explanationAr: "الخطوط الوريدية بوابة شائعة للبكتيريا في المستشفى وتسبب تجرثم الدم."
+        explanation: "Central venous catheters bypass skin defences, making catheter-related bloodstream infections a frequent hospital-acquired sepsis source.",
+        explanationAr: "القسطرات الوريدية المركزية تتجاوز دفاعات الجلد، مما يجعل عدوى مجرى الدم المرتبطة بها مصدراً شائعاً لإنتان المستشفيات."
       },
       {
         id: "q-L09-042-09",
@@ -10522,8 +10522,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "مدرات البول"
         ],
         correctIndex: 0,
-        explanation: "Septic shock needs vasopressors.",
-        explanationAr: "بقاء الضغط منخفضاً بعد 30 مل/كغ يعني صدمة إنتانية تحتاج مقبضات أوعية وعناية مركزة."
+        explanation: "Septic shock unresponsive to fluids requires vasopressors to restore vascular tone and ICU care for advanced hemodynamic monitoring.",
+        explanationAr: "بقاء الضغط منخفضاً بعد 30 مل/كغ يعني صدمة إنتانية تحتاج مقبضات أوعية وعناية مركزة لاستعادة توتر الأوعية."
       },
       {
         id: "q-L09-042-12",
@@ -10542,8 +10542,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "طفل مع طفح جلدي"
         ],
         correctIndex: 1,
-        explanation: "Immunosuppression removes defences.",
-        explanationAr: "نقص العدلات يزيل الدفاعات، فتصبح الحمى الجديدة طارئة إنتانية."
+        explanation: "Immunosuppression strips away primary infection defenses, making a new fever in a neutropenic patient a medical emergency.",
+        explanationAr: "نقص العدلات يزيل الدفاعات، فتصبح الحمى الجديدة طارئة إنتانية تتطلب تدخلاً عاجلاً وفحصاً سريعاً."
       }
     ]
   },
@@ -10573,8 +10573,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "انسداد مجرى الهواء"
         ],
         correctIndex: 3,
-        explanation: "ABC order governs priority.",
-        explanationAr: "ترتيب ABC يجعل انسداد الطريق الهوائي أول ما يُعالج دائماً."
+        explanation: "The ABC priority framework places airway patency above all else because hypoxia causes rapid cardiac arrest.",
+        explanationAr: "ترتيب ABC يجعل انسداد المجرى الهوائي أول ما يُعالج دائماً لأن نقص الأكسجة يؤدي لتوقف القلب سريعاً."
       },
       {
         id: "q-L09-043-02",
@@ -10613,8 +10613,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "محلول ملحي للتنظيف"
         ],
         correctIndex: 1,
-        explanation: "High-alert medicines need extra checks.",
-        explanationAr: "الإنسولين دواء عالي الخطورة يحتاج تحققاً مزدوجاً من الجرعة والنوع."
+        explanation: "Insulin is a high-alert medication that carries a high risk of causing significant patient harm if given in error.",
+        explanationAr: "الإنسولين دواء عالي الخطورة يحتاج تحققاً مزدوجاً لمنع وقوع أخطاء دوائية جسيمة."
       },
       {
         id: "q-L09-043-04",
@@ -10733,8 +10733,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الصيدلي"
         ],
         correctIndex: 3,
-        explanation: "They optimise and check interactions.",
-        explanationAr: "الصيدلي يراجع التداخلات والجرعات ويحسن قائمة الأدوية في الحالات المعقدة."
+        explanation: "Pharmacists are medication experts who optimize regimens, screen for drug interactions, and ensure safety in complex cases.",
+        explanationAr: "الصيدلي يراجع التداخلات والجرعات ويحسن قائمة الأدوية في الحالات المعقدة لضمان السلامة."
       },
       {
         id: "q-L09-043-10",
@@ -10773,8 +10773,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التخدير"
         ],
         correctIndex: 1,
-        explanation: "Addressing fear and pain enables recovery.",
-        explanationAr: "معالجة الخوف والألم تتيح للمريض المسن المشاركة في الحركة والتعافي."
+        explanation: "Addressing the patient's underlying fear and pain enables safe mobilization, preventing complications like DVT.",
+        explanationAr: "معالجة الخوف والألم تتيح للمريض المسن المشاركة في الحركة والتعافي بأمان."
       },
       {
         id: "q-L09-043-12",
@@ -10793,8 +10793,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "تجاهل البروتوكول"
         ],
         correctIndex: 2,
-        explanation: "Transparency supports improvement.",
-        explanationAr: "الإبلاغ عن الأخطاء الوشيكة ومراجعة الممارسة يعكسان ثقافة سلامة QSEN."
+        explanation: "Reporting near misses promotes system transparency and organizational learning, which directly aligns with QSEN safety goals.",
+        explanationAr: "الإبلاغ عن الأخطاء الوشيكة ومراجعة الممارسة يعكسان ثقافة سلامة QSEN في دعم التحسين المستمر."
       }
     ]
   },
@@ -10824,8 +10824,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "GCS فقط"
         ],
         correctIndex: 0,
-        explanation: "Airway, breathing and circulation.",
-        explanationAr: "إطار ABC يرتب الأولويات: الطريق الهوائي ثم التنفس ثم الدوران."
+        explanation: "The ABC mnemonic prioritizes Airway, Breathing, and Circulation as the most critical life-support assessments.",
+        explanationAr: "إطار ABC يرتب الأولويات: المجرى الهوائي ثم التنفس ثم الدوران لإنقاذ الحياة."
       },
       {
         id: "q-L09-044-02",
@@ -10864,7 +10864,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "التوثيق"
         ],
         correctIndex: 2,
-        explanation: "Unless immediate danger exists.",
+        explanation: "In urgent prioritization questions, always address immediate physiological needs or safety before teaching or documentation.",
         explanationAr: "في سؤال الإجراء الأول اختر التقييم أو السلامة الفورية إلا إذا وُجد خطر مباشر."
       },
       {
@@ -10884,8 +10884,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "مضاد التخثر"
         ],
         correctIndex: 3,
-        explanation: "It requires double checks.",
-        explanationAr: "مضادات التخثر أدوية عالية الخطورة تحتاج تحققاً مزدوجاً قبل الإعطاء."
+        explanation: "Anticoagulants carry high bleeding risks, requiring independent double-checks to prevent fatal dosing errors.",
+        explanationAr: "مضادات التخثر أدوية عالية الخطورة تحتاج تحققاً مزدوجاً لمنع النزف المميت."
       },
       {
         id: "q-L09-044-05",
@@ -10904,8 +10904,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الخروج"
         ],
         correctIndex: 0,
-        explanation: "Airway obstruction is imminent.",
-        explanationAr: "الصرير بعد الحروق يعني انسداداً وشيكاً للطريق الهوائي، فالأولوية تأمينه."
+        explanation: "Stridor indicates upper airway edema from smoke inhalation, making immediate airway security the top priority.",
+        explanationAr: "الصرير بعد الحروق يعني انسداداً وشيكاً للطريق الهوائي، فالأولوية تأمينه بالتدخل السريع."
       },
       {
         id: "q-L09-044-06",
@@ -10964,8 +10964,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "وصف أدوية جديدة بشكل مستقل"
         ],
         correctIndex: 3,
-        explanation: "Work within scope and escalate.",
-        explanationAr: "كتابة وصفة دواء جديد بشكل مستقل خارج نطاق التمريض، فيجب التصعيد للطبيب."
+        explanation: "Independent prescribing is outside the standard nursing scope of practice and must be escalated to a licensed provider.",
+        explanationAr: "كتابة وصفة دواء جديد بشكل مستقل خارج نطاق التمريض، فيجب التصعيد للطبيب المعالج."
       },
       {
         id: "q-L09-044-09",
@@ -10984,8 +10984,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "تسليم متسرع"
         ],
         correctIndex: 0,
-        explanation: "Consistent structure reduces error.",
-        explanationAr: "تسليم SBAR المنظم يقلل نسيان المعلومات والأخطاء في نقل الرعاية."
+        explanation: "Structured communication tools like SBAR standardize handovers, reducing omissions and critical miscommunications.",
+        explanationAr: "تسليم SBAR المنظم يقلل نسيان المعلومات والأخطاء في نقل الرعاية بين الطاقم."
       },
       {
         id: "q-L09-044-10",
@@ -11044,8 +11044,8 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "الإبلاغ وتقييم المريض والتوثيق بصدق"
         ],
         correctIndex: 3,
-        explanation: "Transparency protects patients.",
-        explanationAr: "الإبلاغ وتقييم المريض والتوثيق الصادق تحمي المرضى وتدعم التحسين."
+        explanation: "Prompt reporting and honest documentation ensure patient safety, clinical monitoring, and root-cause analysis.",
+        explanationAr: "الإبلاغ وتقييم المريض والتوثيق الصادق تحمي المرضى وتدعم التحسين التنظيمي."
       }
     ]
   }

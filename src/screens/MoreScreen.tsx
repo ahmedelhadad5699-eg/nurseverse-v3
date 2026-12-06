@@ -66,10 +66,14 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
     ...(isFeatureEnabled('nclexDiagnostic') ? [{ id: 'nclex-diagnostic', title: 'NCLEX Readiness Diagnostic', sub: '30 questions · weakness breakdown · study plan · Arabic explanations', onPress: () => navigation?.navigate('NclexDiagnostic') }] : []),
     ...(isFeatureEnabled('skillGalaxy') ? [{ id: 'skill-galaxy', title: 'Skill Galaxy', sub: '18-level competency map lit by your real progress', onPress: () => navigation?.navigate('SkillGalaxy') }] : []),
     ...(isFeatureEnabled('bodyMapExplorer') ? [{ id: 'body-map', title: 'Body Map Explorer', sub: 'Tap an organ or system for its lessons and questions', onPress: () => navigation?.navigate('BodyMap') }] : []),
+    // Partner programs (goals 9/14/11) appear only when at least one
+    // program flag is on; all ship off until a licensed partner exists.
+    ...((isFeatureEnabled('b2bSponsorship') || isFeatureEnabled('jobsBoard') || isFeatureEnabled('insuranceLegal')) ? [{ id: 'partners', title: 'Partners', sub: 'Sponsorship, international jobs, insurance & legal support — licensed partners only', onPress: () => navigation?.navigate('Partners') }] : []),
     { id: 'library', title: 'Library & Resources', sub: 'Books, guides and study files', onPress: () => navigation?.navigate('Library') },
     { id: 'study-plan', title: 'Study Plan', sub: 'This week’s tasks, goals and schedule', onPress: () => navigation?.navigate('StudyPlan') },
     { id: 'clinical-cases', title: 'Clinical Cases', sub: 'Real patients, real decisions', onPress: () => navigation?.navigate('ClinicalCases') },
     { id: 'simulation-lab', title: 'Simulation Lab', sub: 'Hands-on practice scenarios', onPress: () => navigation?.navigate('SimulationLab') },
+    ...(isFeatureEnabled('codeBlueSimulation') ? [{ id: 'code-blue-sim', title: 'Code Blue Simulation', sub: 'Timed cardiac-arrest scenario · live vitals · scored debrief (educational)', onPress: () => navigation?.navigate('CodeBlueSim') }] : []),
     { id: 'tutor', title: 'AI tutor', sub: 'Ask about any topic — answers come only from NurseVerse content', onPress: () => navigation?.navigate('Tutor') },
     { id: 'virtual-patient', title: 'Virtual patient', sub: 'Work a live case: the patient changes as you act', onPress: () => navigation?.navigate('VirtualPatient') },
     { id: 'hospital', title: 'Virtual hospital', sub: 'Four beds, one shift, competing priorities', onPress: () => navigation?.navigate('Hospital') },
@@ -103,7 +107,7 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
   ];
 
   const ICON: Record<string, string> = {
-    'nclex-diagnostic': 'compass', 'skill-galaxy': 'planet', 'body-map': 'body', library: 'library', 'study-plan': 'calendar', 'clinical-cases': 'medkit', 'simulation-lab': 'pulse', review: 'refresh-circle',
+    'nclex-diagnostic': 'compass', 'skill-galaxy': 'planet', 'body-map': 'body', partners: 'briefcase', library: 'library', 'study-plan': 'calendar', 'clinical-cases': 'medkit', 'simulation-lab': 'pulse', 'code-blue-sim': 'heart', review: 'refresh-circle',
     challenges: 'trophy', dka: 'water', flashcards: 'albums', tools: 'calculator', store: 'bag', forum: 'chatbubbles',
     specialties: 'git-branch', doctors: 'videocam', community: 'people', messages: 'mail', notifications: 'notifications',
     profile: 'person', settings: 'settings', owner: 'shield-checkmark', about: 'information-circle',

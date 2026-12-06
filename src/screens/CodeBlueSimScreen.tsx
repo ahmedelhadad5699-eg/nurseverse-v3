@@ -1,0 +1,454 @@
+/**
+ * NurseVerse V3 — Code Blue simulation screen (goal 10 foundation).
+ *
+ * A playable 2D educational simulation: live vitals monitor with an
+ * ECG trace drawn from the rhythm model (react-native-svg, same
+ * convention as BodyMapScreen), a free action palette judged by
+ * src/simulation/engine.ts, a 3× simulation clock, and a debrief
+ * with per-decision scoring (English first, Arabic underneath) and
+ * links to real related lessons from the catalog.
+ *
+ * Honest labelling: educational simulation only — not VR/AR, not a
+ * certification, not clinically approved. The vrSimulation flag
+ * stays off; this screen is gated by codeBlueSimulation.
+ * Reduced motion: the ECG trace freezes (values and clock still
+ * update — they are content, not decoration).
+ */
+
+import React, { useEffect, useMemo, useState } from 'react';
+import { Pressable, StyleSheet, Text, View } from 'react-native';
+import Svg, { Path } from 'react-native-svg';
+import PageShell from '../ui/PageShell';
+import { useReducedMotion } from '../components/phase2/LivePulse';
+import { lessonMeta } from '../data/catalog-index';
+import {
+  ACTIONS,
+  CAUSE_OPTIONS,
+  RELATED_LESSON_IDS,
+  SCENARIO_STEM,
+  SIM_DISCLAIMER,
+  applyAction,
+  compressionFraction,
+  createScenario,
+  displayRhythm,
+  ecgPath,
+  endScenario,
+  nextPrompt,
+  scoreScenario,
+  secondsToRhythmCheck,
+  tick,
+  type ActionId,
+  type SimState,
+} from '../simulation';
+import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
+
+/** Simulation-seconds per real second. Labelled on screen. */
+const SIM_SPEED = 3;
+const TICK_MS = 250;
+const ECG_WIDTH = 320;
+const ECG_HEIGHT = 84;
+
+type Nav = {
+  goBack?: () => void;
+  navigate?: (route: string, params?: Record<string, unknown>) => void;
+};
+
+function formatClock(simSeconds: number): string {
+  const total = Math.max(0, Math.floor(simSeconds));
+  const mm = String(Math.floor(total / 60)).padStart(2, '0');
+  const ss = String(total % 60).padStart(2, '0');
+  return `${mm}:${ss}`;
+}
+
+const RHYTHM_LABEL: Record<string, { en: string; ar: string }> = {
+  'no-monitor': { en: 'No monitor attached', ar: 'لا توجد مراقبة مركّبة' },
+  vf: { en: 'Ventricular fibrillation — shockable', ar: 'رجفان بطيني — قابل للصدمة' },
+  artifact: { en: 'Compression artifact — check at 2 min', ar: 'تشويش الضغطات — افحص عند دقيقتين' },
+  pea: { en: 'PEA — organised rhythm, no pulse, do not shock', ar: 'PEA — نظم منظّم بلا نبض، لا تصدم' },
+  sinus: { en: 'Sinus rhythm with pulse — ROSC', ar: 'نظم جيبي مع نبض — عاد النبض' },
+};
+
+export default function CodeBlueSimScreen({ navigation }: { navigation?: Nav }) {
+  const reducedMotion = useReducedMotion();
+  const [state, setState] = useState<SimState>(() => createScenario());
+  const [started, setStarted] = useState(false);
+  const [paused, setPaused] = useState(false);
+  const [causesOpen, setCausesOpen] = useState(false);
+  const [phase, setPhase] = useState(0);
+
+  const running = started && !paused && state.phase !== 'ended';
+
+  useEffect(() => {
+    if (!running) return undefined;
+    const id = setInterval(() => {
+      setState((prev) => tick(prev, (TICK_MS / 1000) * SIM_SPEED));
+      if (!reducedMotion) setPhase((p) => p + (TICK_MS / 1000) * SIM_SPEED);
+    }, TICK_MS);
+    return () => clearInterval(id);
+  }, [running, reducedMotion]);
+
+  const display = displayRhythm(state);
+  const prompt = nextPrompt(state);
+  const score = useMemo(
+    () => (state.phase === 'ended' ? scoreScenario(state) : null),
+    [state],
+  );
+  const lessons = useMemo(
+    () =>
+      RELATED_LESSON_IDS.map((id) => lessonMeta(id)).filter(
+        (lesson): lesson is NonNullable<typeof lesson> => lesson !== undefined,
+      ),
+    [],
+  );
+
+  const act = (action: ActionId, causeId?: string) => {
+    if (action === 'checkCauses' && causeId === undefined) {
+      setCausesOpen((open) => !open);
+      return;
+    }
+    setCausesOpen(false);
+    setState((prev) => applyAction(prev, action, causeId));
+  };
+
+  const restart = () => {
+    setState(createScenario());
+    setStarted(false);
+    setPaused(false);
+    setCausesOpen(false);
+    setPhase(0);
+  };
+
+  const vitals = state.vitals;
+  const checkIn = Math.ceil(secondsToRhythmCheck(state));
+
+  return (
+    <PageShell
+      title="Code Blue Simulation"
+      subtitle="Timed adult cardiac-arrest scenario — recognise, call, compress, shock VF, epinephrine, reversible causes."
+      navigation={navigation}
+      current="CodeBlueSim"
+      back
+    >
+      <View style={[sharedStyles.card, styles.disclaimer]}>
+        <Text style={styles.disclaimerEn}>{SIM_DISCLAIMER.en}</Text>
+        <Text style={sharedStyles.arabicText}>{SIM_DISCLAIMER.ar}</Text>
+      </View>
+
+      <View style={[sharedStyles.card, styles.block]}>
+        <Text style={styles.stemEn}>{SCENARIO_STEM.en}</Text>
+        <Text style={sharedStyles.arabicText}>{SCENARIO_STEM.ar}</Text>
+      </View>
+
+      {/* Vitals monitor */}
+      <View style={[sharedStyles.card, styles.block]} accessibilityLabel="Vitals monitor">
+        <View style={styles.monitorHeader}>
+          <Text style={styles.rhythmLabel}>{RHYTHM_LABEL[display].en}</Text>
+          <Text style={styles.clock}>{formatClock(state.t)}</Text>
+        </View>
+        <Text style={[sharedStyles.arabicText, styles.rhythmAr]}>{RHYTHM_LABEL[display].ar}</Text>
+        <Svg
+          width="100%"
+          height={ECG_HEIGHT}
+          viewBox={`0 0 ${ECG_WIDTH} ${ECG_HEIGHT}`}
+          preserveAspectRatio="none"
+        >
+          <Path
+            d={ecgPath(display, ECG_WIDTH, ECG_HEIGHT, reducedMotion ? 0 : phase)}
+            stroke={display === 'vf' || display === 'pea' ? COLORS.danger : COLORS.cyan}
+            strokeWidth={2}
+            fill="none"
+          />
+        </Svg>
+        <View style={styles.vitalsRow}>
+          <VitalTile
+            label="HR"
+            value={vitals.heartRate === null ? '—' : String(vitals.heartRate)}
+            unit="/min"
+          />
+          <VitalTile
+            label="SpO₂"
+            value={vitals.spo2 === null ? '—' : String(Math.round(vitals.spo2))}
+            unit="%"
+          />
+          <VitalTile label="ETCO₂" value={String(Math.round(vitals.etco2))} unit="mmHg" />
+          <VitalTile
+            label="Compressions"
+            value={`${Math.round(compressionFraction(state) * 100)}%`}
+            unit="fraction"
+          />
+        </View>
+        <Text style={styles.monitorNote}>
+          {state.phase === 'arrest'
+            ? `Simulation clock ${SIM_SPEED}× real time · rhythm check ${checkIn > 0 ? `in ${checkIn} s` : 'due now'} · shocks ${state.shocksDelivered} · epinephrine ${state.epinephrineDoses.length} dose(s)`
+            : `Simulation clock ${SIM_SPEED}× real time · shocks ${state.shocksDelivered} · epinephrine ${state.epinephrineDoses.length} dose(s)`}
+        </Text>
+      </View>
+
+      {!started ? (
+        <Pressable
+          onPress={() => setStarted(true)}
+          accessibilityRole="button"
+          accessibilityLabel="Start scenario"
+          style={[sharedStyles.primaryButton, styles.block]}
+        >
+          <Text style={sharedStyles.primaryButtonText}>Start scenario</Text>
+          <Text style={styles.buttonAr}>ابدأ السيناريو</Text>
+        </Pressable>
+      ) : state.phase !== 'ended' ? (
+        <>
+          <View style={[sharedStyles.card, styles.block, styles.promptCard]}>
+            <Text style={styles.promptEn}>{prompt.en}</Text>
+            <Text style={sharedStyles.arabicText}>{prompt.ar}</Text>
+          </View>
+
+          <View style={styles.actionGrid}>
+            {ACTIONS.map((action) => {
+              const isCompressions = action.id === 'toggleCompressions';
+              const label = isCompressions && state.compressionsOn
+                ? { en: 'Pause compressions', ar: 'أوقف الضغطات مؤقتاً' }
+                : action.label;
+              return (
+                <Pressable
+                  key={action.id}
+                  onPress={() => act(action.id)}
+                  accessibilityRole="button"
+                  accessibilityLabel={label.en}
+                  style={[
+                    styles.actionButton,
+                    isCompressions && state.compressionsOn ? styles.actionActive : null,
+                  ]}
+                >
+                  <Text style={styles.actionEn}>{label.en}</Text>
+                  <Text style={styles.actionAr}>{label.ar}</Text>
+                  <Text style={styles.actionHint}>{action.hint.en}</Text>
+                </Pressable>
+              );
+            })}
+          </View>
+
+          {causesOpen ? (
+            <View style={[sharedStyles.card, styles.block]}>
+              <Text style={sharedStyles.sectionTitle}>Reversible causes (Hs &amp; Ts)</Text>
+              <Text style={sharedStyles.arabicText}>الأسباب القابلة للعلاج — اختر ما تدعمه أدلة الملف</Text>
+              {CAUSE_OPTIONS.map((option) => (
+                <Pressable
+                  key={option.id}
+                  onPress={() => act('checkCauses', option.id)}
+                  accessibilityRole="button"
+                  accessibilityLabel={option.label.en}
+                  style={styles.causeButton}
+                >
+                  <Text style={styles.actionEn}>{option.label.en}</Text>
+                  <Text style={styles.actionAr}>{option.label.ar}</Text>
+                </Pressable>
+              ))}
+            </View>
+          ) : null}
+
+          <View style={styles.controlsRow}>
+            <Pressable
+              onPress={() => setPaused((p) => !p)}
+              accessibilityRole="button"
+              accessibilityLabel={paused ? 'Resume clock' : 'Pause clock'}
+              style={[sharedStyles.outlineButton, styles.controlButton]}
+            >
+              <Text style={sharedStyles.outlineButtonText}>{paused ? 'Resume' : 'Pause'}</Text>
+            </Pressable>
+            <Pressable
+              onPress={() => setState((prev) => endScenario(prev))}
+              accessibilityRole="button"
+              accessibilityLabel={state.phase === 'rosc' ? 'Finish and see debrief' : 'End scenario and see debrief'}
+              style={[sharedStyles.primaryButton, styles.controlButton]}
+            >
+              <Text style={sharedStyles.primaryButtonText}>
+                {state.phase === 'rosc' ? 'Finish & debrief' : 'End & debrief'}
+              </Text>
+            </Pressable>
+          </View>
+        </>
+      ) : null}
+
+      {/* Feedback log */}
+      <View style={[sharedStyles.card, styles.block]}>
+        <Text style={sharedStyles.sectionTitle}>Team feedback</Text>
+        {state.feedback.slice(-5).map((entry, index) => (
+          <View key={`${entry.t}-${index}`} style={styles.feedbackRow}>
+            <Text
+              style={[
+                styles.feedbackTime,
+                {
+                  color:
+                    entry.kind === 'good'
+                      ? COLORS.success
+                      : entry.kind === 'bad'
+                        ? COLORS.danger
+                        : entry.kind === 'warn'
+                          ? COLORS.warning
+                          : COLORS.muted,
+                },
+              ]}
+            >
+              {formatClock(entry.t)}
+            </Text>
+            <View style={styles.feedbackText}>
+              <Text style={styles.feedbackEn}>{entry.text.en}</Text>
+              <Text style={sharedStyles.arabicText}>{entry.text.ar}</Text>
+            </View>
+          </View>
+        ))}
+      </View>
+
+      {/* Debrief */}
+      {score ? (
+        <View style={[sharedStyles.card, styles.block]}>
+          <Text style={sharedStyles.sectionTitle}>
+            {score.outcome === 'rosc' ? 'Debrief — ROSC achieved' : 'Debrief — no ROSC in this run'}
+          </Text>
+          <Text style={sharedStyles.arabicText}>
+            {score.outcome === 'rosc' ? 'التقييم — عاد النبض' : 'التقييم — لم يعد النبض في هذه المحاولة'}
+          </Text>
+          <Text style={styles.scoreBig}>
+            {score.total} / {score.maxTotal}
+          </Text>
+          {score.decisions.map((decision) => (
+            <View key={decision.id} style={styles.decisionRow}>
+              <View style={styles.decisionText}>
+                <Text style={styles.decisionEn}>{decision.label.en}</Text>
+                <Text style={sharedStyles.arabicText}>{decision.label.ar}</Text>
+                <Text style={styles.decisionDetail}>{decision.detail.en}</Text>
+                <Text style={sharedStyles.arabicText}>{decision.detail.ar}</Text>
+              </View>
+              <Text
+                style={[
+                  styles.decisionPoints,
+                  {
+                    color:
+                      decision.points === decision.maxPoints
+                        ? COLORS.success
+                        : decision.points === 0
+                          ? COLORS.danger
+                          : COLORS.warning,
+                  },
+                ]}
+              >
+                {decision.points}/{decision.maxPoints}
+              </Text>
+            </View>
+          ))}
+
+          <Text style={[sharedStyles.sectionTitle, styles.lessonsTitle]}>Study the real lessons</Text>
+          <Text style={sharedStyles.arabicText}>ادرس الدروس الحقيقية المرتبطة</Text>
+          {lessons.map((lesson) => (
+            <Pressable
+              key={lesson.id}
+              onPress={() => navigation?.navigate?.('LessonDetail', { lessonId: lesson.id })}
+              accessibilityRole="button"
+              accessibilityLabel={lesson.title}
+              style={styles.lessonButton}
+            >
+              <Text style={styles.actionEn}>{lesson.title}</Text>
+              {lesson.subtitleAr ? (
+                <Text style={styles.actionAr}>{lesson.subtitleAr}</Text>
+              ) : null}
+            </Pressable>
+          ))}
+
+          <Pressable
+            onPress={restart}
+            accessibilityRole="button"
+            accessibilityLabel="Run the scenario again"
+            style={[sharedStyles.primaryButton, styles.block]}
+          >
+            <Text style={sharedStyles.primaryButtonText}>Run it again</Text>
+            <Text style={styles.buttonAr}>أعد المحاولة</Text>
+          </Pressable>
+        </View>
+      ) : null}
+    </PageShell>
+  );
+}
+
+function VitalTile({ label, value, unit }: { label: string; value: string; unit: string }) {
+  return (
+    <View style={styles.vitalTile}>
+      <Text style={styles.vitalLabel}>{label}</Text>
+      <Text style={styles.vitalValue}>{value}</Text>
+      <Text style={styles.vitalUnit}>{unit}</Text>
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  block: { marginTop: SPACING.md },
+  disclaimer: { borderColor: COLORS.warning },
+  disclaimerEn: { color: COLORS.warning, fontSize: FONT_SIZE.sm, lineHeight: 20, fontWeight: '700' },
+  stemEn: { color: COLORS.text, fontSize: FONT_SIZE.md, lineHeight: 22 },
+  monitorHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
+  rhythmLabel: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '800', flex: 1 },
+  rhythmAr: { fontSize: FONT_SIZE.xs },
+  clock: { color: COLORS.cyan, fontSize: FONT_SIZE.xl, fontWeight: '800' },
+  vitalsRow: { flexDirection: 'row', gap: SPACING.sm, marginTop: SPACING.sm },
+  vitalTile: {
+    flex: 1,
+    backgroundColor: COLORS.surface,
+    borderWidth: 1,
+    borderColor: COLORS.borderSoft,
+    borderRadius: RADIUS.md,
+    padding: SPACING.sm,
+    alignItems: 'center',
+  },
+  vitalLabel: { color: COLORS.muted, fontSize: FONT_SIZE.xs, fontWeight: '700' },
+  vitalValue: { color: COLORS.cyan, fontSize: FONT_SIZE.xl, fontWeight: '800' },
+  vitalUnit: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs },
+  monitorNote: { color: COLORS.muted, fontSize: FONT_SIZE.xs, marginTop: SPACING.sm, lineHeight: 17 },
+  buttonAr: { color: COLORS.background, fontSize: FONT_SIZE.sm, fontWeight: '600' },
+  promptCard: { borderColor: COLORS.cyan },
+  promptEn: { color: COLORS.cyan, fontSize: FONT_SIZE.md, fontWeight: '800', lineHeight: 22 },
+  actionGrid: { marginTop: SPACING.md, gap: SPACING.sm },
+  actionButton: {
+    backgroundColor: COLORS.surface,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    borderRadius: RADIUS.lg,
+    padding: SPACING.md,
+  },
+  actionActive: { backgroundColor: COLORS.cyanDim, borderColor: COLORS.cyan },
+  actionEn: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700', lineHeight: 21 },
+  actionAr: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 21, textAlign: 'right' },
+  actionHint: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, marginTop: 2 },
+  causeButton: {
+    borderWidth: 1,
+    borderColor: COLORS.borderSoft,
+    borderRadius: RADIUS.md,
+    padding: SPACING.md,
+    marginTop: SPACING.sm,
+    backgroundColor: COLORS.surface2,
+  },
+  controlsRow: { flexDirection: 'row', gap: SPACING.sm, marginTop: SPACING.md },
+  controlButton: { flex: 1 },
+  feedbackRow: { flexDirection: 'row', gap: SPACING.sm, marginTop: SPACING.sm },
+  feedbackTime: { fontSize: FONT_SIZE.sm, fontWeight: '800', width: 44 },
+  feedbackText: { flex: 1 },
+  feedbackEn: { color: COLORS.text, fontSize: FONT_SIZE.sm, lineHeight: 20 },
+  scoreBig: { color: COLORS.cyan, fontSize: 40, fontWeight: '800', marginVertical: SPACING.sm },
+  decisionRow: {
+    flexDirection: 'row',
+    gap: SPACING.sm,
+    paddingVertical: SPACING.sm,
+    borderTopWidth: 1,
+    borderTopColor: COLORS.borderSoft,
+  },
+  decisionText: { flex: 1 },
+  decisionEn: { color: COLORS.text, fontSize: FONT_SIZE.sm, fontWeight: '700', lineHeight: 20 },
+  decisionDetail: { color: COLORS.muted, fontSize: FONT_SIZE.xs, marginTop: 2 },
+  decisionPoints: { fontSize: FONT_SIZE.md, fontWeight: '800' },
+  lessonsTitle: { marginTop: SPACING.lg },
+  lessonButton: {
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    borderRadius: RADIUS.md,
+    padding: SPACING.md,
+    marginTop: SPACING.sm,
+    backgroundColor: COLORS.surface,
+  },
+});
