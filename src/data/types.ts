@@ -301,6 +301,10 @@ export interface ForumReply {
   body: string;
   timeAgo: string;
   likes: number;
+  /** True when the signed-in learner wrote it; undefined = written on this device. */
+  mine?: boolean;
+  /** True when this reply was pulled from the community backend. */
+  remote?: boolean;
 }
 
 export interface ForumPost {
@@ -314,6 +318,10 @@ export interface ForumPost {
   likes: number;
   comments: number;
   tags: string[];
+  /** True when the signed-in learner wrote it; undefined = written on this device. */
+  mine?: boolean;
+  /** True when this post was pulled from the community backend. */
+  remote?: boolean;
 }
 
 export interface ForumStats {
@@ -324,15 +332,28 @@ export interface ForumStats {
   popularGroups: { name: string; members: string }[];
 }
 
+/**
+ * One generic product type in the supplies reference catalog (goal 3).
+ * Deliberately has NO brand, rating, review count, discount or stock:
+ * nothing is for sale yet, so none of those may be invented. The price
+ * is a planning reference only until Ahmed approves real selling with
+ * real inventory, fulfilment and payment (guardrails §12).
+ */
 export interface StoreProduct {
   id: string;
   name: string;
+  nameAr: string;
   description: string;
-  descriptionAr?: string;
-  price: number;
-  originalPrice?: number;
-  rating: number;
-  reviews: number;
-  tag?: string;
+  descriptionAr: string;
+  /** Category display name; must match a STORE_CATEGORY_DEFS entry. */
   category: string;
+  /** Stable category id, e.g. 'medical-supplies'. */
+  categoryId: string;
+  /** What one unit is, e.g. 'set', 'each', 'box of 100'. */
+  unit: string;
+  /** Example planning price in USD — NOT an offer for sale. */
+  referencePrice: number;
+  currency: 'USD';
+  priceStatus: 'reference-not-for-sale';
+  availability: 'not-for-sale';
 }

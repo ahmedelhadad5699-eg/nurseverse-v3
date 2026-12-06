@@ -1346,8 +1346,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "موقف أقصر على ساق واحدة"
         ],
         correctIndex: 1,
-        explanation: "Weak dorsiflexion makes the toes drag.",
-        explanationAr: "ضعف الثني الظهري يجعل الأصابع تُسحب."
+        explanation: "Weak dorsiflexion makes the toes drag. Report a new foot drag the same shift and check footwear and walking aids, because it raises trip risk and may signal a new neurological change.",
+        explanationAr: "ضعف الثني الظهري يجعل الأصابع تُسحب. بلّغ عن جرّ قدم جديد في الوردية نفسها وافحص الحذاء ووسائل المشي، لأنه يرفع خطر التعثر وقد ينذر بتغيّر عصبي جديد."
       },
       {
         id: "q-L05-006-05",
@@ -1828,8 +1828,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "حتى يشكو المريض بقوة"
         ],
         correctIndex: 2,
-        explanation: "Forcing past resistance causes injury.",
-        explanationAr: "الدفع بعد المقاومة يسبب إصابة."
+        explanation: "Forcing past resistance causes injury. Stop at resistance, support the limb, and record the range achieved and any pain, so change over days is visible rather than guessed.",
+        explanationAr: "الدفع بعد المقاومة يسبب إصابة. توقف عند المقاومة وادعم الطرف وسجل المدى المحقق وأي ألم، ليظهر التغيّر عبر الأيام بدل تخمينه."
       },
       {
         id: "q-L05-008-04",
@@ -2561,8 +2561,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "بواسطة الطبيب فقط"
         ],
         correctIndex: 0,
-        explanation: "Straight cutting prevents ingrowing nails.",
-        explanationAr: "القص المستعرض يمنع الظفر الناشب."
+        explanation: "Straight cutting prevents ingrowing nails. In diabetes or poor circulation, follow local policy on who may cut nails, and inspect the feet while you work for cuts or pressure areas.",
+        explanationAr: "القص المستعرض يمنع الظفر الناشب. في السكري أو ضعف الدورة اتبع السياسة المحلية بشأن من يقص الأظافر وافحص القدمين أثناء العمل عن جروح أو مناطق ضغط."
       },
       {
         id: "q-L05-011-03",
@@ -3103,8 +3103,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "تقييد السوائل"
         ],
         correctIndex: 0,
-        explanation: "The basics address the commonest causes.",
-        explanationAr: "الأساسيات تعالج أشهر الأسباب."
+        explanation: "The basics address the commonest causes. Offer toileting with privacy after meals, when bowel activity is naturally stronger, and record stool frequency so constipation is caught early.",
+        explanationAr: "الأساسيات تعالج أشهر الأسباب. اعرض التبرز بخصوصية بعد الوجبات عندما ينشط الأمعاء طبيعياً وسجل تكرار البراز ليُكتشف الإمساك مبكراً."
       },
       {
         id: "q-L05-013-05",
@@ -4107,8 +4107,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "عدد مرات التبول"
         ],
         correctIndex: 0,
-        explanation: "A rising weight reflects accumulating fluid.",
-        explanationAr: "زيادة الوزن تعكس تراكم السوائل."
+        explanation: "A rising weight reflects accumulating fluid. Weigh at the same time, on the same scales and in similar clothing, and report a steady rise alongside breathlessness or oedema.",
+        explanationAr: "زيادة الوزن تعكس تراكم السوائل. زن في الوقت نفسه وعلى الميزان نفسه وبملابس مشابهة وبلّغ عن صعود ثابت مع ضيق نفس أو وذمة."
       },
       {
         id: "q-L05-017-05",
@@ -5111,8 +5111,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "للمرضى المسنين فقط"
         ],
         correctIndex: 0,
-        explanation: "Direct contact causes burns and cold injury.",
-        explanationAr: "التلامس المباشر يسبب حروقاً وإصابة برد."
+        explanation: "Direct contact causes burns and cold injury. Check the skin during application as well as before and after, especially where sensation is reduced and the patient cannot warn you.",
+        explanationAr: "التلامس المباشر يسبب حروقاً وإصابة برد. افحص الجلد أثناء التطبيق كما قبله وبعده، خاصة حيث يقل الإحساس ولا يستطيع المريض تحذيرك."
       },
       {
         id: "q-L05-021-05",
@@ -5342,8 +5342,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "تقدير المريض نفسه"
         ],
         correctIndex: 0,
-        explanation: "Numbers allow comparison over time.",
-        explanationAr: "الأرقام تتيح المقارنة عبر الزمن."
+        explanation: "Numbers allow comparison over time. Measure the same way each time and record depth and any undermining, because a wound can deepen while its surface looks smaller.",
+        explanationAr: "الأرقام تتيح المقارنة عبر الزمن. قس بالطريقة نفسها كل مرة وسجل العمق وأي تقويض، لأن الجرح قد يعمق بينما يبدو سطحه أصغر."
       },
       {
         id: "q-L05-022-04",
@@ -5362,8 +5362,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "حكة خفيفة في الحافة"
         ],
         correctIndex: 1,
-        explanation: "Those are classic local signs of infection.",
-        explanationAr: "هذه علامات موضعية كلاسيكية للعدوى."
+        explanation: "Those are classic local signs of infection. Compare with the previous record and check temperature and pain trend, then escalate rather than waiting for pus to appear.",
+        explanationAr: "هذه علامات موضعية كلاسيكية للعدوى. قارن بالسجل السابق وافحص اتجاه الحرارة والألم ثم صعّد بدل انتظار ظهور الصديد."
       },
       {
         id: "q-L05-022-05",
@@ -5613,8 +5613,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "استخدامها فقط على حافة الجرح"
         ],
         correctIndex: 2,
-        explanation: "Uncertainty is treated as contamination.",
-        explanationAr: "الشك في العقامة يُعامل كتلوث ويجب استبدال الأداة."
+        explanation: "Uncertainty is treated as contamination. Restarting with a replaced item costs minutes; dressing a wound with a possibly contaminated item can cost the patient an infection.",
+        explanationAr: "الشك في العقامة يُعامل كتلوث ويجب استبدال الأداة. البدء من جديد بغرض مستبدل يكلف دقائق؛ وتضميد جرح بغرض ربما ملوث قد يكلف المريض عدوى."
       },
       {
         id: "q-L05-023-05",
@@ -5904,8 +5904,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "لأن البقية قابلة للامتصاص"
         ],
         correctIndex: 1,
-        explanation: "It tests the wound while support remains.",
-        explanationAr: "يختبر الجرح مع بقاء الدعم."
+        explanation: "It tests the wound while support remains. If the wound separates or weeps under cough pressure, stop, support it with a sterile dressing and escalate for surgical review.",
+        explanationAr: "يختبر الجرح مع بقاء الدعم. إن انفصل الجرح أو رشح تحت ضغط السعال توقف وادعمه بضمادة معقمة وصعّد لمراجعة جراحية."
       },
       {
         id: "q-L05-024-07",
@@ -6135,8 +6135,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "يسرب الوعاء"
         ],
         correctIndex: 1,
-        explanation: "Delay causes overgrowth and false results.",
-        explanationAr: "التأخير يسبب فرط نمو ونتائج خاطئة."
+        explanation: "Delay causes overgrowth and false results. If transport will be delayed, follow local policy on refrigeration and record collection and dispatch times on the request.",
+        explanationAr: "التأخير يسبب فرط نمو ونتائج خاطئة. إن تأخر النقل اتبع السياسة المحلية للتبريد وسجل وقتي الجمع والإرسال على الطلب."
       },
       {
         id: "q-L05-025-06",
@@ -6326,8 +6326,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "سميك وقيحي من كحة عميقة"
         ],
         correctIndex: 3,
-        explanation: "Saliva does not represent the lower airway.",
-        explanationAr: "اللعاب لا يمثل المسالك السفلية."
+        explanation: "Saliva does not represent the lower airway. Coach a deep cough sitting upright, and note antibiotics already given, because they change what the laboratory can grow.",
+        explanationAr: "اللعاب لا يمثل المسالك السفلية. درّب على سعال عميق جالساً منتصباً ودوّن المضادات المعطاة بالفعل لأنها تغيّر ما يستطيع المختبر إنماءه."
       },
       {
         id: "q-L05-026-03",
@@ -6597,8 +6597,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "يُستبدل باليود"
         ],
         correctIndex: 1,
-        explanation: "Wet alcohol stings and causes haemolysis.",
-        explanationAr: "الكحول الرطب يسبب لسعة وانحلال الدم."
+        explanation: "Wet alcohol stings and causes haemolysis. Do not blow on the site or touch it after cleaning, or the antisepsis you waited for is undone.",
+        explanationAr: "الكحول الرطب يسبب لسعة وانحلال الدم. لا تنفخ على الموضع ولا تلمسه بعد التنظيف وإلا بطل التطهير الذي انتظرت من أجله."
       },
       {
         id: "q-L05-027-04",
@@ -6717,8 +6717,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "القلب بلطف يمنع الانحلال الدموي والنتائج غير الدقيقة"
         ],
         correctIndex: 3,
-        explanation: "Haemolysis invalidates many tests.",
-        explanationAr: "انحلال الدم يفسد كثيراً من الفحوص."
+        explanation: "Haemolysis invalidates many tests. Invert gently the number of times the tube instructions state, so additive mixes without damaging red cells.",
+        explanationAr: "انحلال الدم يفسد كثيراً من الفحوص. اقلب بلطف عدد المرات التي تنص عليها تعليمات الأنبوب ليمتزج المضاف دون إتلاف خلايا الدم الحمراء."
       },
       {
         id: "q-L05-027-10",
@@ -6828,8 +6828,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "معلقاً على حامل المحلول"
         ],
         correctIndex: 1,
-        explanation: "Gravity drainage prevents backflow.",
-        explanationAr: "التصريف بالجاذبية يمنع الرجوع."
+        explanation: "Gravity drainage prevents backflow. Check the tubing for kinks and dependent loops at every round, and empty the bag before it is full enough to pull.",
+        explanationAr: "التصريف بالجاذبية يمنع الرجوع. افحص الأنابيب عن انثناءات وحلقات متدلية في كل جولة وفرّغ الكيس قبل أن يمتلئ بما يشد."
       },
       {
         id: "q-L05-028-03",
@@ -7561,8 +7561,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "سائل يحتوي على البوتاسيوم"
         ],
         correctIndex: 3,
-        explanation: "Rapid potassium can cause fatal arrhythmia.",
-        explanationAr: "البوتاسيوم السريع قد يسبب اضطراب نظم قاتلاً."
+        explanation: "Rapid potassium can cause fatal arrhythmia. Potassium is given only at the prescribed diluted rate with the monitoring local policy requires; never speed it up to catch up.",
+        explanationAr: "البوتاسيوم السريع قد يسبب اضطراب نظم قاتلاً. يُعطى البوتاسيوم فقط بالمعدل المخفف الموصوف وبالمراقبة التي تتطلبها السياسة المحلية؛ ولا تسرّعه أبداً للتعويض."
       },
       {
         id: "q-L05-031-02",
@@ -7681,8 +7681,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "حجم بؤبؤ العين"
         ],
         correctIndex: 1,
-        explanation: "Potassium affects cardiac conduction.",
-        explanationAr: "البوتاسيوم يؤثر على التوصيل القلبي."
+        explanation: "Potassium affects cardiac conduction. Also watch the infusion site and rate, and escalate palpitations, weakness or ECG changes rather than waiting for the bag to finish.",
+        explanationAr: "البوتاسيوم يؤثر على التوصيل القلبي. راقب أيضاً موضع التسريب ومعدله وصعّد الخفقان أو الضعف أو تغيرات تخطيط القلب بدل انتظار انتهاء الكيس."
       },
       {
         id: "q-L05-031-08",
@@ -8103,8 +8103,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "عشر إلى خمس عشرة ثانية"
         ],
         correctIndex: 3,
-        explanation: "Long passes cause hypoxia and arrhythmia.",
-        explanationAr: "التمريرات الطويلة تسبب نقص أكسجة واضطراب نظم."
+        explanation: "Long passes cause hypoxia and arrhythmia. Between passes, let the patient recover and re-oxygenate as prescribed, and stop sooner if saturation or heart rate falls.",
+        explanationAr: "التمريرات الطويلة تسبب نقص أكسجة واضطراب نظم. بين التمريرات دع المريض يتعافى ويعيد الأكسجة كما هو موصوف وتوقف أبكر إن انخفض التشبع أو النبض."
       },
       {
         id: "q-L05-033-04",
@@ -8123,8 +8123,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "فرط سكر الدم"
         ],
         correctIndex: 0,
-        explanation: "Vagal stimulation slows the heart.",
-        explanationAr: "التنبيه المبهمي يبطئ القلب."
+        explanation: "Vagal stimulation slows the heart. If bradycardia occurs, stop suctioning, oxygenate as prescribed and escalate if the rate does not recover promptly.",
+        explanationAr: "التنبيه المبهمي يبطئ القلب. إن حدث بطء قلب أوقف الشفط وأكسج كما هو موصوف وصعّد إن لم يتعافَ النبض فوراً."
       },
       {
         id: "q-L05-033-05",
@@ -8223,8 +8223,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "لا توجد حماية"
         ],
         correctIndex: 1,
-        explanation: "Suctioning generates splashes and droplets.",
-        explanationAr: "الشفط يولّد رشاشاً ورشاشات."
+        explanation: "Suctioning generates splashes and droplets. Perform hand hygiene before and after, and dispose of the catheter and secretions as clinical waste per local policy.",
+        explanationAr: "الشفط يولّد رشاشاً ورشاشات. نظّف اليدين قبل وبعد وتخلص من القسطرة والإفرازات كنفايات سريرية وفق السياسة المحلية."
       },
       {
         id: "q-L05-033-10",
@@ -8334,8 +8334,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "30 إلى 45 درجة أو أكثر، ويُترك في وضعية الجلوس بعدها"
         ],
         correctIndex: 3,
-        explanation: "Upright positioning reduces aspiration risk.",
-        explanationAr: "الوضعية المنتصبة تقلل خطر الشفط."
+        explanation: "Upright positioning reduces aspiration risk. Keep the patient upright after the feed for the time local policy states, and confirm tube position before every feed or medicine.",
+        explanationAr: "الوضعية المنتصبة تقلل خطر الشفط. أبقِ المريض منتصباً بعد التغذية للمدة التي تنص عليها السياسة المحلية وأكّد موضع الأنبوبة قبل كل تغذية أو دواء."
       },
       {
         id: "q-L05-034-03",
@@ -9127,8 +9127,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "الحاجة لاستخدام المرحاض"
         ],
         correctIndex: 0,
-        explanation: "Bleeding and severe pain suggest injury.",
-        explanationAr: "النزف والألم الشديد يوحيان بإصابة."
+        explanation: "Bleeding and severe pain suggest injury. Stop further enemas, assess observations and abdomen, and escalate the same shift rather than recording and waiting.",
+        explanationAr: "النزف والألم الشديد يوحيان بإصابة. أوقف مزيداً من الحقن وقيّم العلامات والبطن وصعّد في الوردية نفسها بدل التسجيل والانتظار."
       },
       {
         id: "q-L05-037-05",
@@ -9167,8 +9167,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "مريض يعاني من ندبة ملتئمة"
         ],
         correctIndex: 2,
-        explanation: "An anastomosis can be disrupted by pressure.",
-        explanationAr: "المفاغرة قد تُمزق بالضغط."
+        explanation: "An anastomosis can be disrupted by pressure. Recent bowel surgery, obstruction signs or severe abdominal pain all need medical review before any enema is given.",
+        explanationAr: "المفاغرة قد تُمزق بالضغط. جراحة أمعاء حديثة أو علامات انسداد أو ألم بطني شديد كلها تحتاج مراجعة طبية قبل أي حقنة شرجية."
       },
       {
         id: "q-L05-037-07",
@@ -9187,8 +9187,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "المحلول البارد يسبب تشنجاً وعدم راحة"
         ],
         correctIndex: 3,
-        explanation: "Temperature affects comfort and retention.",
-        explanationAr: "الحرارة تؤثر على الراحة والاحتفاظ."
+        explanation: "Temperature affects comfort and retention. Warm means comfortably warm, never hot, and the temperature is checked before administration to avoid mucosal injury.",
+        explanationAr: "الحرارة تؤثر على الراحة والاحتفاظ. دافئ يعني دافئاً مريحاً لا ساخناً أبداً، وتُفحص الحرارة قبل الإعطاء لتجنب إصابة الغشاء المخاطي."
       },
       {
         id: "q-L05-037-08",
@@ -9318,8 +9318,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "أسود وصلب"
         ],
         correctIndex: 2,
-        explanation: "Colour and moisture show good blood supply.",
-        explanationAr: "اللون والرطوبة يدلان على تروية جيدة."
+        explanation: "Colour and moisture show good blood supply. A dusky, pale or black stoma suggests compromised blood supply and needs urgent escalation, not routine pouch change.",
+        explanationAr: "اللون والرطوبة يدلان على تروية جيدة. فغرة داكنة أو شاحبة أو سوداء توحي بضعف الإمداد الدموي وتحتاج تصعيداً عاجلاً لا تغيير كيس روتينياً."
       },
       {
         id: "q-L05-038-02",
@@ -9358,8 +9358,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "بشكل مربع"
         ],
         correctIndex: 0,
-        explanation: "A large opening exposes skin to effluent.",
-        explanationAr: "الفتحة الكبيرة تعرض الجلد للإفراز."
+        explanation: "A large opening exposes skin to effluent. Remeasure the stoma as swelling settles after surgery, because yesterday's template becomes today's leak.",
+        explanationAr: "الفتحة الكبيرة تعرض الجلد للإفراز. أعد قياس الفغرة مع استقرار التورم بعد الجراحة، لأن قالب الأمس يصبح تسرب اليوم."
       },
       {
         id: "q-L05-038-04",
@@ -9378,8 +9378,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "محلول مطهر يومياً"
         ],
         correctIndex: 1,
-        explanation: "Harsh products damage the skin barrier.",
-        explanationAr: "المنتجات القاسية تتلف حاجز الجلد."
+        explanation: "Harsh products damage the skin barrier. Dry the skin fully before applying the new flange, because adhesive will not seal reliably on damp skin.",
+        explanationAr: "المنتجات القاسية تتلف حاجز الجلد. جفف الجلد تماماً قبل وضع الشفة الجديدة، لأن اللاصق لن يختم بموثوقية على جلد رطب."
       },
       {
         id: "q-L05-038-05",
@@ -9438,8 +9438,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "قصه"
         ],
         correctIndex: 0,
-        explanation: "Adhesive trauma damages the skin barrier.",
-        explanationAr: "رض اللاصق يتلف حاجز الجلد."
+        explanation: "Adhesive trauma damages the skin barrier. Support the skin with one hand and peel the flange back low and slow, so removal does not strip the surface.",
+        explanationAr: "رض اللاصق يتلف حاجز الجلد. ادعم الجلد بيد وانزع الشفة للخلف منخفضاً وببطء حتى لا تنزع الإزالة السطح."
       },
       {
         id: "q-L05-038-08",
@@ -9629,8 +9629,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "عدوى فقط"
         ],
         correctIndex: 2,
-        explanation: "Rapid filling can mean haemorrhage.",
-        explanationAr: "الامتلاء السريع قد يعني نزفاً."
+        explanation: "Rapid filling can mean haemorrhage. Check observations and the wound, keep the drain patent and measured, and escalate immediately with volume and rate of filling.",
+        explanationAr: "الامتلاء السريع قد يعني نزفاً. افحص العلامات والجرح وأبقِ المصرف سالكاً ومقاساً وصعّد فوراً بالحجم ومعدل الامتلاء."
       },
       {
         id: "q-L05-039-05",
@@ -9840,8 +9840,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "تعظيم المدخول"
         ],
         correctIndex: 1,
-        explanation: "Comfort is the treatment goal.",
-        explanationAr: "الراحة هي هدف العلاج."
+        explanation: "Comfort is the treatment goal. Assess pain, breathlessness, secretions, mouth and bladder regularly, because comfort is actively managed, not passively hoped for.",
+        explanationAr: "الراحة هي هدف العلاج. قيّم الألم وضيق النفس والإفرازات والفم والمثانة بانتظام، لأن الراحة تُدار بنشاط لا تُرجى بسلبية."
       },
       {
         id: "q-L05-040-03",
@@ -9900,8 +9900,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "طحنها في الماء وإعطائها على أي حال"
         ],
         correctIndex: 0,
-        explanation: "Symptom control continues by another route.",
-        explanationAr: "ضبط الأعراض يستمر بطريق آخر."
+        explanation: "Symptom control continues by another route. Keep giving mouth care and explain the change of route to the family, so they do not read it as care being withdrawn.",
+        explanationAr: "ضبط الأعراض يستمر بطريق آخر. استمر في العناية بالفم واشرح تغيير الطريق للأسرة حتى لا يقرؤوه سحباً للرعاية."
       },
       {
         id: "q-L05-040-06",
@@ -9960,8 +9960,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "فهي لا تغير الرعاية وتزعج الراحة"
         ],
         correctIndex: 3,
-        explanation: "Care shifts from monitoring to comfort.",
-        explanationAr: "الرعاية تنتقل من المراقبة إلى الراحة."
+        explanation: "Care shifts from monitoring to comfort. Continue observing comfort directly and document symptom reviews, so stopping numbers never means stopping attention.",
+        explanationAr: "الرعاية تنتقل من المراقبة إلى الراحة. استمر في ملاحظة الراحة مباشرة ووثّق مراجعات الأعراض، حتى لا يعني إيقاف الأرقام إيقاف الانتباه أبداً."
       },
       {
         id: "q-L05-040-09",
@@ -10071,8 +10071,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "حمية المريض"
         ],
         correctIndex: 1,
-        explanation: "Skin and hands are the dominant sources.",
-        explanationAr: "الجلد واليدان المصدران الغالبان."
+        explanation: "Skin and hands are the dominant sources. That is why skin antisepsis must dry fully and hands and key parts must stay clean throughout the procedure.",
+        explanationAr: "الجلد واليدان المصدران الغالبان. لذا يجب أن يجف تطهير الجلد تماماً وأن تبقى اليدان والأجزاء الأساسية نظيفة طوال الإجراء."
       },
       {
         id: "q-L05-041-02",
@@ -10131,8 +10131,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "يُعاد استخدامه بين المرضى"
         ],
         correctIndex: 0,
-        explanation: "Key parts are the entry route for organisms.",
-        explanationAr: "الأجزاء المفتاحية مدخل الكائنات."
+        explanation: "Key parts are the entry route for organisms. If a key part is touched, replace or re-prepare it rather than continuing and hoping the breach did not matter.",
+        explanationAr: "الأجزاء المفتاحية مدخل الكائنات. إن لُمس جزء أساسي استبدله أو أعد تحضيره بدل الاستمرار والأمل أن الانتهاك لم يهم."
       },
       {
         id: "q-L05-041-05",
@@ -10251,8 +10251,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "تغطيتها بملاءة أخرى"
         ],
         correctIndex: 2,
-        explanation: "Moisture wicks organisms through a drape.",
-        explanationAr: "الرطوبة تنقل الكائنات عبر الملاءة."
+        explanation: "Moisture wicks organisms through a drape. Replace the drape and anything that contacted the wet area, because a wet field is no longer a sterile field.",
+        explanationAr: "الرطوبة تنقل الكائنات عبر الملاءة. استبدل الملاءة وأي شيء لامس المنطقة الرطبة، لأن مجالاً رطباً لم يعد مجالاً معقماً."
       },
       {
         id: "q-L05-041-11",
@@ -10573,8 +10573,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "التهديد الذي سيضر المريض في أسرع وقت وأشد حدة"
         ],
         correctIndex: 3,
-        explanation: "Time-critical threats come first.",
-        explanationAr: "التهديدات الحساسة للوقت تأتي أولاً."
+        explanation: "Time-critical threats come first. Reassess after each intervention, because priorities reorder as soon as the most urgent threat is controlled.",
+        explanationAr: "التهديدات الحساسة للوقت تأتي أولاً. أعد التقييم بعد كل تدخل، لأن الأولويات تترتب من جديد بمجرد السيطرة على التهديد الأعجل."
       },
       {
         id: "q-L05-043-02",
@@ -10824,8 +10824,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "سرعة الحساب"
         ],
         correctIndex: 0,
-        explanation: "Clinical judgment and safety are the focus.",
-        explanationAr: "الحكم السريري والسلامة هما التركيز."
+        explanation: "Clinical judgment and safety are the focus. Revise by scenario: for each procedure know why it is done, the checks before it and the danger signs after it.",
+        explanationAr: "الحكم السريري والسلامة هما التركيز. راجع بالسيناريو: لكل إجراء اعرف لماذا يُجرى والفحوص قبله وعلامات الخطر بعده."
       },
       {
         id: "q-L05-044-02",
@@ -10844,8 +10844,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "ما يفضله المريض"
         ],
         correctIndex: 1,
-        explanation: "Priority by risk is the consistent rule.",
-        explanationAr: "الأولوية بالخطر هي القاعدة الثابتة."
+        explanation: "Priority by risk is the consistent rule. Then reassess, because addressing the greatest risk first often reveals what the second priority really is.",
+        explanationAr: "الأولوية بالخطر هي القاعدة الثابتة. ثم أعد التقييم، لأن معالجة الخطر الأكبر أولاً تكشف غالباً ما الأولوية الثانية حقاً."
       },
       {
         id: "q-L05-044-03",
@@ -10864,8 +10864,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "استخدام المزلق فقط دائماً"
         ],
         correctIndex: 2,
-        explanation: "Force causes trauma and false passages.",
-        explanationAr: "الدفع يسبب الرض والمسارات الكاذبة."
+        explanation: "Force causes trauma and false passages. Stop, reassess position and patient comfort, and escalate rather than using a smaller tube with more force.",
+        explanationAr: "الدفع يسبب الرض والمسارات الكاذبة. توقف وأعد تقييم الموضع وراحة المريض وصعّد بدل استخدام أنبوبة أصغر بقوة أكبر."
       },
       {
         id: "q-L05-044-04",
@@ -10904,8 +10904,8 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "التوثيق والانتظار"
         ],
         correctIndex: 0,
-        explanation: "Airway and breathing always take precedence.",
-        explanationAr: "مجرى الهواء والتنفس لهما الأسبقية دائماً."
+        explanation: "Airway and breathing always take precedence. Call for help, position the patient upright if safe, and give oxygen as prescribed while you assess.",
+        explanationAr: "مجرى الهواء والتنفس لهما الأسبقية دائماً. اطلب المساعدة وضع المريض منتصباً إن كان آمناً وأعطِ الأكسجين كما هو موصوف أثناء التقييم."
       },
       {
         id: "q-L05-044-06",

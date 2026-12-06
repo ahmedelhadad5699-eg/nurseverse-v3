@@ -122,9 +122,16 @@ describe('Phase 3 store (goals 3/12)', () => {
     const r = renderWithProviders(<StoreManage navigation={stubNav} />);
     const texts = allText(r.root);
     const joined = texts.join(' ');
-    expect(joined).toMatch(/Special Offers \(8\)/);
+    // Phase 4: fake-discount Special Offers removed; 24-type reference
+    // catalog + premium plan + self-tracked CPD instead.
+    expect(joined).not.toMatch(/Special Offers/);
+    expect(joined).toMatch(/Reference Catalog \(24\)/);
     expect(joined).toMatch(/Reference price — not for sale/);
-    expect(joined).toMatch(/not live offers/i);
+    expect(joined).toMatch(/not offers for sale/i);
+    expect(joined).toMatch(/Free — available now/);
+    expect(joined).toMatch(/Premium — planned, not yet available/);
+    expect(joined).toMatch(/CPD hours — self-tracked/);
+    expect(joined).toMatch(/not accredited/i);
     expect(joined).toMatch(/Premium is not available yet/);
     expect(joined).toMatch(/no subscription to buy/i);
     expect(joined).not.toMatch(/Best Seller|4\.8 \(124\)|4\.9 \(208\)/);

@@ -20,8 +20,10 @@ const CATEGORY_ICONS: Record<string, IconName> = {
 };
 import type { StoreProduct } from '../data/types';
 import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
-import { useStore, specialOffers, type Receipt } from '../state/StoreContext';
-import { isFeatureEnabled } from '../config/featureFlags';
+import { useStore, type Receipt } from '../state/StoreContext';
+import { categoryCounts } from '../commerce/catalog';
+import PremiumCard from '../commerce/PremiumCard';
+import CpdCard from '../commerce/CpdCard';
 import Card from '../components/Card';
 import EmptyState from '../components/EmptyState';
 import ScreenShell from '../components/ScreenShell';
@@ -46,7 +48,7 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
 
   const cartItems = STORE_PRODUCTS.filter((p) => (cart[p.id] ?? 0) > 0);
   const libraryItems = STORE_PRODUCTS.filter((p) => library.includes(p.id));
-  const offers = specialOffers(STORE_PRODUCTS);
+  const counts = categoryCounts();
   const wishlistItems = STORE_PRODUCTS.filter((p) => store.wishlist.includes(p.id));
 
   const handleCheckout = () => {
@@ -62,10 +64,10 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
         <View style={styles.productTop}>
           <View style={styles.productText}>
             <Text style={styles.productName}>{product.name}</Text>
+            <Text style={styles.productSubAr}>{product.nameAr}</Text>
             <Text style={styles.productSub}>{product.description}</Text>
-            {product.descriptionAr ? (
-              <Text style={styles.productSubAr}>{product.descriptionAr}</Text>
-            ) : null}
+            <Text style={styles.productSubAr}>{product.descriptionAr}</Text>
+            <Text style={styles.productSub}>Unit: {product.unit} · Not for sale yet</Text>
             {owned ? <Text style={styles.ownedLabel}>In your library ✓</Text> : null}
           </View>
           <View style={styles.badgeColumn}>
@@ -85,12 +87,7 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
         </View>
         <View style={styles.productBottom}>
           <View>
-            <Text style={styles.price}>
-              ${product.price.toFixed(2)}
-              {product.originalPrice !== undefined ? (
-                <Text style={styles.oldPrice}> ${product.originalPrice.toFixed(2)}</Text>
-              ) : null}
-            </Text>
+            <Text style={styles.price}>${product.referencePrice.toFixed(2)}</Text>
             <Text style={styles.referencePriceNote}>Reference price — not for sale</Text>
           </View>
           {qty === 0 ? (
@@ -155,9 +152,11 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
 
       <Card style={styles.localNote}>
         <Text style={styles.localNoteText}>
-          Reference catalog only — these products and prices are examples from the design
-          reference, not offers for sale. No payment is processed and nothing is shipped; saving
-          an item only stores it in your on-device library for study reference.
+          Reference catalog only — generic product types with example planning prices, not offers
+          for sale and not verified market prices. No brands, ratings or discounts are shown
+          because nothing is being sold. No payment is processed and nothing is shipped; saving
+          an item only stores it in your on-device library for study reference. Selling starts
+          only if the owner approves it with real inventory, fulfilment and payment.
         </Text>
         <Text style={styles.localNoteAr}>
           كتالوج مرجعي فقط — المنتجات والأسعار أمثلة وليست للبيع، ولا يتم أي دفع أو شحن.
@@ -193,7 +192,7 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
                 <View style={styles.cartLineText}>
                   <Text style={styles.cartLineName}>{product.name}</Text>
                   <Text style={styles.cartLinePrice}>
-                    ${product.price.toFixed(2)} × {qty} = ${(product.price * qty).toFixed(2)}
+                    ${product.referencePrice.toFixed(2)} × {qty} = ${(product.referencePrice * qty).toFixed(2)}
                   </Text>
                 </View>
                 <View style={styles.stepper}>
@@ -262,37 +261,6 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
         ))
       )}
 
-      <SectionHeader title={`Special Offers (${offers.length})`} />
-      <Card style={styles.localNote}>
-        <Text style={styles.localNoteText}>
-          These are not live offers: the “discounts” are reference prices from the design
-          reference. Saving an item only adds it to your on-device library; no payment is ever
-          processed and nothing is shipped.
-        </Text>
-      </Card>
-      {offers.map((product) => (
-        <Card key={`offer-${product.id}`} style={styles.productCard}>
-          <View style={styles.productTop}>
-            <View style={styles.productText}>
-              <Text style={styles.productName}>{product.name}</Text>
-              <Text style={styles.referencePriceNote}>Reference price — not for sale</Text>
-            </View>
-          </View>
-          <View style={styles.productBottom}>
-            <Text style={styles.price}>
-              $ {product.price.toFixed(2)}{' '}
-              <Text style={styles.originalPrice}>$ {product.originalPrice?.toFixed(2)}</Text>
-            </Text>
-            <TouchableOpacity
-              style={sharedStyles.primaryButton}
-              onPress={() => store.addToCart(product.id)}
-            >
-              <Text style={sharedStyles.primaryButtonText}>Add to Cart</Text>
-            </TouchableOpacity>
-          </View>
-        </Card>
-      ))}
-
       <SectionHeader title={`Wishlist (${store.wishlist.length})`} />
       {wishlistItems.length === 0 ? (
         <Card>
@@ -305,16 +273,10 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
       )}
 
       <SectionHeader title="Premium" />
-      <Card style={styles.localNote}>
-        <Text style={styles.localNoteText}>
-          {isFeatureEnabled('premiumCheckout')
-            ? 'Premium checkout is enabled.'
-            : 'Premium is not available yet. There is no subscription to buy and no payment is taken in this app — everything you can open today is already available without paying. This section will only offer a subscription when real checkout exists.'}
-        </Text>
-        <Text style={styles.localNoteAr}>
-          الاشتراك المميز غير متاح بعد — لا يوجد اشتراك للشراء ولا يتم أي دفع داخل التطبيق.
-        </Text>
-      </Card>
+      <PremiumCard />
+
+      <SectionHeader title="CPD Hours" />
+      <CpdCard />
 
       <SectionHeader
         title="Shop by Category"
@@ -334,7 +296,10 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
               <View style={styles.categoryIconWrap}>
                 <Ionicons name={CATEGORY_ICONS[c] ?? 'medkit-outline'} size={22} color={COLORS.cyan} />
               </View>
-              <Text style={styles.categoryName}>{c}</Text>
+              <View style={styles.categoryText}>
+                <Text style={styles.categoryName}>{c}</Text>
+                <Text style={styles.categoryCount}>{counts[c] ?? 0} product types</Text>
+              </View>
               <Text style={styles.categoryArrow}>›</Text>
             </TouchableOpacity>
           );
@@ -342,7 +307,7 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
       </View>
 
       <SectionHeader
-        title="Featured Products"
+        title={`Reference Catalog (${visible.length})`}
         actionLabel={category === 'All' ? undefined : 'View All'}
         onAction={() => setCategory('All')}
       />
@@ -361,28 +326,6 @@ const styles = StyleSheet.create({
   badgeColumn: {
     alignItems: 'flex-end',
     gap: SPACING.sm,
-  },
-  wishlistHeart: {
-    color: COLORS.muted,
-    fontSize: 22,
-  },
-  wishlistHeartActive: {
-    color: COLORS.cyan,
-  },
-  discountBadge: {
-    color: COLORS.background,
-    backgroundColor: COLORS.cyan,
-    fontSize: FONT_SIZE.sm,
-    fontWeight: '800',
-    paddingHorizontal: SPACING.sm,
-    paddingVertical: 2,
-    borderRadius: 8,
-    overflow: 'hidden',
-  },
-  originalPrice: {
-    color: COLORS.muted,
-    fontSize: FONT_SIZE.sm,
-    textDecorationLine: 'line-through',
   },
   heroBanner: {
     borderRadius: 16,
@@ -439,11 +382,15 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  categoryIcon: {
-    fontSize: 18,
+  categoryText: {
+    flex: 1,
+  },
+  categoryCount: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.xs,
+    marginTop: 2,
   },
   categoryName: {
-    flex: 1,
     color: COLORS.text,
     fontSize: FONT_SIZE.sm,
     fontWeight: '700',
@@ -576,11 +523,6 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     fontWeight: '700',
   },
-  chips: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: SPACING.sm,
-  },
   productCard: {
     marginBottom: SPACING.md,
   },
@@ -608,32 +550,11 @@ const styles = StyleSheet.create({
     marginTop: 2,
     textAlign: 'right',
   },
-  ratingRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-  },
-  productRating: {
-    color: COLORS.warning,
-    fontSize: FONT_SIZE.sm,
-    fontWeight: '700',
-    marginTop: 4,
-  },
   ownedLabel: {
     color: COLORS.success,
     fontSize: FONT_SIZE.sm,
     fontWeight: '700',
     marginTop: 4,
-  },
-  badge: {
-    color: COLORS.background,
-    backgroundColor: COLORS.warning,
-    fontSize: FONT_SIZE.xs,
-    fontWeight: '800',
-    paddingHorizontal: SPACING.sm,
-    paddingVertical: 4,
-    borderRadius: 999,
-    overflow: 'hidden',
-    alignSelf: 'flex-start',
   },
   productBottom: {
     flexDirection: 'row',
@@ -648,12 +569,6 @@ const styles = StyleSheet.create({
     color: COLORS.cyan,
     fontSize: FONT_SIZE.lg,
     fontWeight: '800',
-  },
-  oldPrice: {
-    color: COLORS.mutedDark,
-    fontSize: FONT_SIZE.sm,
-    fontWeight: '400',
-    textDecorationLine: 'line-through',
   },
   addButton: {
     backgroundColor: COLORS.cyan,

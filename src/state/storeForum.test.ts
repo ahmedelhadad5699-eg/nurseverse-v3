@@ -25,10 +25,31 @@ import {
 } from './ForumContext';
 import type { ForumPost, StoreProduct } from '../data/types';
 
+const fixture = (
+  id: string,
+  name: string,
+  referencePrice: number,
+  category: string,
+  categoryId: string,
+): StoreProduct => ({
+  id,
+  name,
+  nameAr: name,
+  description: 'd',
+  descriptionAr: 'd',
+  referencePrice,
+  category,
+  categoryId,
+  unit: 'each',
+  currency: 'USD',
+  priceStatus: 'reference-not-for-sale',
+  availability: 'not-for-sale',
+});
+
 const PRODUCTS: StoreProduct[] = [
-  { id: 'p1', name: 'Scrub Set', description: 'd', price: 34.99, originalPrice: 42.99, rating: 4.8, reviews: 10, category: 'Scrubs' },
-  { id: 'p2', name: 'Lab Coat', description: 'd', price: 29.99, originalPrice: 39.99, rating: 4.7, reviews: 5, category: 'Lab Coats' },
-  { id: 'p3', name: 'Badge Reel', description: 'd', price: 7.99, rating: 4.6, reviews: 3, category: 'Nursing Accessories' },
+  fixture('p1', 'Scrub Set', 34.99, 'Scrubs', 'scrubs'),
+  fixture('p2', 'Lab Coat', 29.99, 'Lab Coats', 'lab-coats'),
+  fixture('p3', 'Badge Reel', 7.99, 'Nursing Accessories', 'nursing-accessories'),
 ];
 
 const seedPost = (overrides: Partial<ForumPost> = {}): ForumPost => ({
@@ -45,12 +66,11 @@ const seedPost = (overrides: Partial<ForumPost> = {}): ForumPost => ({
 });
 
 describe('cartTotal', () => {
-  it('sums price × quantity', () => {
+  it('sums reference price × quantity (never charged)', () => {
     expect(cartTotal({ p1: 2, p3: 1 }, PRODUCTS)).toBeCloseTo(34.99 * 2 + 7.99, 2);
   });
 
-  it('uses the sale price and ignores originalPrice', () => {
-    // p1 originalPrice is 42.99; the total must use 34.99.
+  it('uses the reference price only — there is no sale/discount price', () => {
     expect(cartTotal({ p1: 1 }, PRODUCTS)).toBe(34.99);
     expect(cartTotal({ p2: 3 }, PRODUCTS)).toBeCloseTo(29.99 * 3, 2);
   });

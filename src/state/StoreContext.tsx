@@ -4,11 +4,13 @@
  * The store is NOT a shop: no payment is ever processed, nothing is
  * shipped, and no order leaves the device. "Checkout" only saves the
  * cart items into the on-device library for study reference. Catalog
- * prices are reference/example prices from the design reference, not
- * offers for sale; ratings/review counts in the catalog data are demo
- * values and are not displayed. Premium checkout (goal 12) stays OFF
- * in featureFlags until a real payment provider exists — no copy may
- * promise a subscription that cannot be bought.
+ * prices are example reference prices for planning, not offers for
+ * sale; the catalog carries no brands, ratings, reviews or discounts
+ * (src/data/store.ts). Premium checkout (goal 12) stays OFF in
+ * featureFlags until a real payment provider exists — no copy may
+ * promise a subscription that cannot be bought. The only premium
+ * state kept here is an on-device "interested" marker; it is never
+ * sent anywhere and buys nothing.
  * State is persisted to AsyncStorage, following the ProgressContext
  * pattern (try/catch, load-then-save with a hasLoadedRef guard).
  */
@@ -51,7 +53,7 @@ export function isKnownProduct(productId: string): boolean {
   return KNOWN_PRODUCT_IDS.has(productId);
 }
 
-/** Pure helper: cart total using the sale price only (originalPrice ignored). */
+/** Pure helper: reference total of a cart (never charged). */
 export function cartTotal(cart: Cart, products: StoreProduct[]): number {
   const byId = new Map(products.map((p) => [p.id, p]));
   let total = 0;
@@ -59,7 +61,7 @@ export function cartTotal(cart: Cart, products: StoreProduct[]): number {
     const product = byId.get(productId);
     const q = Math.floor(qty);
     if (!product || !Number.isFinite(q) || q <= 0) continue;
-    total += product.price * q;
+    total += product.referencePrice * q;
   }
   // Round to cents to avoid floating-point artefacts (e.g. 34.99 * 2).
   return Math.round(total * 100) / 100;
@@ -86,20 +88,6 @@ export function toggleWishlistId(wishlist: string[], productId: string): string[
     : [...wishlist, productId];
 }
 
-/** Pure helper: whole-percentage discount of a product, 0 when there is none. */
-export function discountPct(product: StoreProduct): number {
-  const original = product.originalPrice;
-  if (original === undefined || original <= product.price || original <= 0) return 0;
-  return Math.round(((original - product.price) / original) * 100);
-}
-
-/** Pure helper: every product with a real discount, best discount first. */
-export function specialOffers(products: StoreProduct[]): StoreProduct[] {
-  return products
-    .filter((p) => discountPct(p) > 0)
-    .sort((a, b) => discountPct(b) - discountPct(a));
-}
-
 export interface StoreContextValue {
   loaded: boolean;
   cart: Cart;
@@ -118,6 +106,9 @@ export interface StoreContextValue {
   removeFromLibrary: (productId: string) => void;
   toggleWishlist: (productId: string) => void;
   isWishlisted: (productId: string) => boolean;
+  /** On-device "tell me if premium launches" marker. Never sent, buys nothing. */
+  premiumInterest: boolean;
+  setPremiumInterest: (interested: boolean) => void;
 }
 
 const StoreContext = createContext<StoreContextValue | null>(null);
@@ -126,6 +117,7 @@ interface PersistedStore {
   cart: Cart;
   library: string[];
   wishlist: string[];
+  premiumInterest?: boolean;
 }
 
 function parsePersisted(raw: string | null): PersistedStore | null {
@@ -143,12 +135,18 @@ function parsePersisted(raw: string | null): PersistedStore | null {
     }
     return {
       cart,
+      // Unknown ids (e.g. from an older catalog) never resurrect.
       library: Array.isArray(p.library)
-        ? p.library.filter((id): id is string => typeof id === 'string')
+        ? p.library.filter(
+            (id): id is string => typeof id === 'string' && isKnownProduct(id),
+          )
         : [],
       wishlist: Array.isArray(p.wishlist)
-        ? p.wishlist.filter((id): id is string => typeof id === 'string')
+        ? p.wishlist.filter(
+            (id): id is string => typeof id === 'string' && isKnownProduct(id),
+          )
         : [],
+      premiumInterest: p.premiumInterest === true,
     };
   } catch {
     return null;
@@ -159,6 +157,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   const [cart, setCart] = useState<Cart>({});
   const [library, setLibrary] = useState<string[]>([]);
   const [wishlist, setWishlist] = useState<string[]>([]);
+  const [premiumInterest, setPremiumInterest] = useState(false);
   const [loaded, setLoaded] = useState(false);
   const hasLoadedRef = useRef(false);
 
@@ -171,6 +170,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
           setCart(persisted.cart);
           setLibrary(persisted.library);
           setWishlist(persisted.wishlist);
+          setPremiumInterest(persisted.premiumInterest === true);
         }
       } catch {
         // Storage unavailable — start empty.
@@ -190,12 +190,15 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     if (!hasLoadedRef.current) return;
     (async () => {
       try {
-        await AsyncStorage.setItem(STORE_STORAGE_KEY, JSON.stringify({ cart, library, wishlist }));
+        await AsyncStorage.setItem(
+          STORE_STORAGE_KEY,
+          JSON.stringify({ cart, library, wishlist, premiumInterest }),
+        );
       } catch {
         // Storage unavailable — state stays in memory only.
       }
     })();
-  }, [cart, library, wishlist]);
+  }, [cart, library, wishlist, premiumInterest]);
 
   const addToCart = useCallback((productId: string) => {
     if (!isKnownProduct(productId)) return;
@@ -283,6 +286,8 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       removeFromLibrary,
       toggleWishlist,
       isWishlisted,
+      premiumInterest,
+      setPremiumInterest,
     }),
     [
       loaded,
@@ -300,6 +305,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       removeFromLibrary,
       toggleWishlist,
       isWishlisted,
+      premiumInterest,
     ],
   );
 

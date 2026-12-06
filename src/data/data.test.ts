@@ -299,10 +299,13 @@ describe('FORUM — 8 posts + stats', () => {
   });
 });
 
-describe('STORE — 8 products + 8 categories', () => {
-  it('has exactly 8 products and 8 categories', () => {
-    expect(STORE_PRODUCTS).toHaveLength(8);
+describe('STORE — 24 reference product types + 8 categories (Phase 4)', () => {
+  it('has exactly 24 products and 8 categories, 3 product types each', () => {
+    expect(STORE_PRODUCTS).toHaveLength(24);
     expect(STORE_CATEGORIES).toHaveLength(8);
+    for (const category of STORE_CATEGORIES) {
+      expect(STORE_PRODUCTS.filter((p) => p.category === category)).toHaveLength(3);
+    }
   });
 
   it('every category name is non-empty and unique', () => {
@@ -312,19 +315,24 @@ describe('STORE — 8 products + 8 categories', () => {
     expect(new Set(STORE_CATEGORIES).size).toBe(STORE_CATEGORIES.length);
   });
 
-  it('every product has a non-empty id, name, description and category, a positive price and a 0–5 rating', () => {
+  it('every product is bilingual, generic and honestly not for sale', () => {
     for (const product of STORE_PRODUCTS) {
       expect(product.id.trim()).not.toBe('');
       expect(product.name.trim()).not.toBe('');
+      expect(product.nameAr.trim()).not.toBe('');
       expect(product.description.trim()).not.toBe('');
+      expect(product.descriptionAr.trim()).not.toBe('');
       expect(product.category.trim()).not.toBe('');
-      expect(product.price).toBeGreaterThan(0);
-      expect(product.rating).toBeGreaterThanOrEqual(0);
-      expect(product.rating).toBeLessThanOrEqual(5);
-      expect(product.reviews).toBeGreaterThanOrEqual(0);
-      if (product.originalPrice !== undefined) {
-        expect(product.originalPrice).toBeGreaterThan(product.price);
-      }
+      expect(product.unit.trim()).not.toBe('');
+      expect(product.referencePrice).toBeGreaterThan(0);
+      expect(product.priceStatus).toBe('reference-not-for-sale');
+      expect(product.availability).toBe('not-for-sale');
+      // No invented brands/ratings/reviews/discounts may return.
+      const extra = product as unknown as Record<string, unknown>;
+      expect(extra.rating).toBeUndefined();
+      expect(extra.reviews).toBeUndefined();
+      expect(extra.originalPrice).toBeUndefined();
+      expect(extra.brand).toBeUndefined();
     }
   });
 

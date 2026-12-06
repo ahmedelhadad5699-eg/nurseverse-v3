@@ -40,15 +40,16 @@ const TABS: CommunityTab[] = ['Home', 'My Groups', 'Trending', 'Following'];
  * Real-data rules:
  * - Groups are the catalog's real specialty tracks, with their real
  *   lesson/quiz counts. No member counts exist, so none are shown.
- * - The feed contains ONLY posts the learner wrote on this device.
- *   The old demo/seed posts (invented authors and like/comment counts)
- *   are no longer rendered; with no posts yet the feed is an honest
- *   empty state with a working "write the first post" action.
+ * - The feed contains real posts only: the learner's own
+ *   (local-first) plus, when signed in and the community backend is
+ *   switched on (db/schema-v5.4-community-competitions.sql applied
+ *   by Ahmed), other signed-in learners' posts. The old demo/seed
+ *   posts (invented authors and like/comment counts) are never
+ *   rendered; with no posts yet the feed is an honest empty state.
  * - Trending topics and Top Contributors are computed from the
  *   learner's own activity only.
- * - Joining a group is a persisted on-device preference; it does not
- *   claim other members. Cross-device community needs the backend
- *   migration db/schema-v5.4-community-competitions.sql (not applied).
+ * - Joining a group is persisted on this device and syncs to the
+ *   account when the backend is on; no member counts are claimed.
  */
 export function CommunityDetail({ navigation }: CommunityScreenProps) {
   const forum = useForum();
@@ -58,18 +59,23 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
   const [selectedGroupId, setSelectedGroupId] = useState<string | null>(null);
 
   const visiblePosts = useMemo(
+    () => forum.allPosts.filter((p) => !forum.hiddenPostIds.includes(p.id)),
+    [forum.allPosts, forum.hiddenPostIds],
+  );
+  const myVisiblePosts = useMemo(
     () => forum.userPosts.filter((p) => !forum.hiddenPostIds.includes(p.id)),
     [forum.userPosts, forum.hiddenPostIds],
   );
+  const syncLive = forum.syncStatus === 'synced';
   const groups = useMemo(
-    () => deriveSpecialtyGroups(SPECIALTY_TRACKS, visiblePosts, forum.joinedGroupIds),
-    [visiblePosts, forum.joinedGroupIds],
+    () => deriveSpecialtyGroups(SPECIALTY_TRACKS, myVisiblePosts, forum.joinedGroupIds),
+    [myVisiblePosts, forum.joinedGroupIds],
   );
   const myGroups = useMemo(() => groups.filter((g) => g.joined), [groups]);
-  const trending = useMemo(() => trendingTopics(visiblePosts, 5), [visiblePosts]);
+  const trending = useMemo(() => trendingTopics(myVisiblePosts, 5), [myVisiblePosts]);
   const contributors = useMemo(
-    () => computeTopContributors([], forum.userPosts, forum.replies, forum.likedPostIds),
-    [forum.userPosts, forum.replies, forum.likedPostIds],
+    () => computeTopContributors([], forum.userPosts, forum.ownReplies, forum.likedPostIds),
+    [forum.userPosts, forum.ownReplies, forum.likedPostIds],
   );
   const dailyChallenge = useMemo(
     () => nextUnattemptedSet(QUIZ_INDEX, quizAttempts),
@@ -105,20 +111,25 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
   return (
     <ScreenShell
       title="Community"
-      subtitle="Specialty groups from your real course tracks. Your posts stay on this device until the community backend is switched on."
+      subtitle={
+        syncLive
+          ? 'Specialty groups from your real course tracks. Community sync is on — your posts are shared with signed-in learners.'
+          : 'Specialty groups from your real course tracks. Your posts stay on this device until you are signed in and the community backend is switched on.'
+      }
       showBack
       onBack={() => navigation?.goBack()}
     >
       <Card style={styles.bannerCard}>
         <Text style={styles.bannerTitle}>NurseVerse Community</Text>
         <Text style={styles.bannerSub}>
-          {groups.length} specialty groups from the real catalog · {visiblePosts.length} post
-          {visiblePosts.length === 1 ? '' : 's'} written by you on this device ·{' '}
+          {groups.length} specialty groups from the real catalog · {myVisiblePosts.length} post
+          {myVisiblePosts.length === 1 ? '' : 's'} written by you ·{' '}
           {myGroups.length} group{myGroups.length === 1 ? '' : 's'} joined.
         </Text>
         <Text style={styles.bannerSubAr}>
-          مجموعات تخصصية من المسارات الحقيقية — منشوراتك محفوظة على هذا الجهاز فقط حتى يتم تفعيل
-          خادم المجتمع.
+          {syncLive
+            ? 'مجموعات تخصصية من المسارات الحقيقية — مزامنة المجتمع مفعّلة ومنشوراتك تُشارك مع المتعلمين المسجلين.'
+            : 'مجموعات تخصصية من المسارات الحقيقية — منشوراتك محفوظة على هذا الجهاز حتى تسجّل الدخول ويتم تفعيل خادم المجتمع.'}
         </Text>
         <TouchableOpacity style={[sharedStyles.primaryButton, styles.bannerButton]} onPress={openForum}>
           <Text style={sharedStyles.primaryButtonText}>Open the Forum ›</Text>
@@ -149,7 +160,11 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
       {tab === 'Following' ? (
         <EmptyState
           title="No one to follow yet"
-          message="Following needs real accounts on a server. That backend is not switched on yet, so there is nobody to follow — your joined specialty groups are under My Groups instead."
+          message={
+            syncLive
+              ? 'Following individual learners is not part of the community backend yet — your joined specialty groups are under My Groups instead.'
+              : 'Following needs real accounts on a server. That backend is not switched on yet, so there is nobody to follow — your joined specialty groups are under My Groups instead.'
+          }
           actionLabel="See my groups"
           onAction={() => setTab('My Groups')}
         />
@@ -168,14 +183,20 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
           {tab === 'My Groups' && myGroups.length === 0 ? (
             <EmptyState
               title="You have not joined a group yet"
-              message="Join a specialty group below and its posts will collect here. Joining is saved on this device."
+              message={
+                syncLive
+                  ? 'Join a specialty group below and its posts will collect here. Joining syncs to your account.'
+                  : 'Join a specialty group below and its posts will collect here. Joining is saved on this device and syncs once the backend is on.'
+              }
             />
           ) : feedPosts.length === 0 ? (
             <EmptyState
               title={visiblePosts.length === 0 ? 'No posts yet' : 'No posts match'}
               message={
                 visiblePosts.length === 0
-                  ? 'This feed only shows real posts — yours. Sample posts with invented authors are not shown. Write the first post in the Forum.'
+                  ? syncLive
+                    ? 'This feed only shows real posts from signed-in learners. Sample posts with invented authors are not shown. Write the first post in the Forum.'
+                    : 'This feed only shows real posts — yours, on this device for now. Sample posts with invented authors are not shown. Write the first post in the Forum.'
                   : 'Try a different search, tab or group.'
               }
               actionLabel="Write a post"
@@ -213,8 +234,8 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
       <SectionHeader title="Popular Groups" />
       <Text style={styles.sectionNote}>
         Specialty groups derived from the real catalog tracks — lesson and quiz counts are the
-        track&apos;s actual content. Member counts are not shown because there is no membership
-        server yet.
+        track&apos;s actual content. Member counts are not shown: membership is private to each
+        learner, so no count is invented.
       </Text>
       {groups.map((g) => (
         <Card key={g.id} style={styles.groupCard}>
@@ -313,8 +334,8 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
         ))
       )}
       <Text style={styles.sectionNote}>
-        Ranked from your on-device activity only. When the community backend is switched on, real
-        members will rank here too.
+        Ranked from your own activity only — other learners are not ranked under one shared name,
+        so nobody is credited with someone else&apos;s posts.
       </Text>
     </ScreenShell>
   );

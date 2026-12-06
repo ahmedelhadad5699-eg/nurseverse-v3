@@ -11,6 +11,13 @@
  * promises nothing about exams, licensing, immigration or jobs. The
  * waitlist and last result are stored on this device only
  * (AsyncStorage); nothing is sent anywhere yet, and the screen says so.
+ *
+ * Phase 4 (goal 7): a finished diagnostic also generates a structured
+ * multi-week study pathway from the real weakness categories, with
+ * tickable lesson tasks, on-device progress and a scheduled re-test
+ * (src/diagnostic/pathway.ts), plus honest informational Gulf exam
+ * tracks — SCFHS, DHA, DOH (src/diagnostic/gulfTracks.ts). The tracks
+ * promise nothing and invent no fees, dates or pass rates.
  */
 
 import React, { useEffect, useMemo, useRef, useState } from 'react';
@@ -52,6 +59,17 @@ import type {
   WaitlistEntry,
   WaitlistErrors,
 } from '../diagnostic/logic';
+import {
+  buildPathwayPlan,
+  loadPathwayPlan,
+  pathwayProgress,
+  retestStatus,
+  savePathwayPlan,
+  togglePathwayTask,
+} from '../diagnostic/pathway';
+import type { PathwayPlan } from '../diagnostic/pathway';
+import { GULF_EXAM_TRACKS, GULF_TRACKS_DISCLAIMER } from '../diagnostic/gulfTracks';
+import type { GulfExamTrack } from '../diagnostic/gulfTracks';
 
 type NclexDiagnosticScreenProps = {
   navigation?: NativeStackScreenProps<RootStackParamList, 'NclexDiagnostic'>['navigation'];
@@ -154,6 +172,290 @@ function Disclaimer() {
         تابعاً لـ NCSBN، ولا يضمن أي نتيجة في الامتحان أو الترخيص أو الهجرة أو التوظيف.
       </Text>
     </Glass>
+  );
+}
+
+/** "7 Dec" style label for a date-only ISO string (yyyy-mm-dd). */
+function formatDateOnly(iso: string): string {
+  const [y, m, d] = iso.split('-').map(Number);
+  const date = new Date(y, m - 1, d);
+  return Number.isNaN(date.getTime())
+    ? iso
+    : date.toLocaleDateString(undefined, { day: 'numeric', month: 'short' });
+}
+
+function TaskCheckbox({
+  done,
+  label,
+  onToggle,
+}: {
+  done: boolean;
+  label: string;
+  onToggle: () => void;
+}) {
+  return (
+    <Pressable
+      onPress={onToggle}
+      accessibilityRole="checkbox"
+      accessibilityLabel={label}
+      accessibilityState={{ checked: done }}
+      style={styles.checkbox}
+    >
+      <Ionicons
+        name={done ? 'checkmark-circle' : 'ellipse-outline'}
+        size={26}
+        color={done ? COLORS.success : COLORS.muted}
+      />
+    </Pressable>
+  );
+}
+
+/**
+ * The multi-week study pathway: tickable real-lesson tasks per week,
+ * overall progress, and the scheduled diagnostic re-test. Progress is
+ * saved on this device only.
+ */
+function PathwaySection({
+  plan,
+  reducedMotion,
+  onToggleTask,
+  onOpenLesson,
+  onRetake,
+}: {
+  plan: PathwayPlan;
+  reducedMotion: boolean;
+  onToggleTask: (taskId: string, done: boolean) => void;
+  onOpenLesson: (lessonId: string) => void;
+  onRetake: () => void;
+}) {
+  const progress = pathwayProgress(plan);
+  const retest = retestStatus(plan);
+  const retestDone = plan.completedTaskIds.includes('retest');
+  return (
+    <>
+      <Text style={[styles.sectionTitle, styles.planHeading]}>
+        {`Your ${plan.weeks.length}-week study pathway`}
+      </Text>
+      <Text style={styles.arabicInline}>
+        {`خطة مذاكرتك لمدة ${plan.weeks.length} أسابيع — مبنية على نقاط ضعفك الحقيقية`}
+      </Text>
+      <Glass style={styles.block} glow>
+        <View style={styles.rowBetween}>
+          <Text style={[styles.body, styles.flex]}>
+            {`${progress.done}/${progress.total} tasks done · ${progress.pct}%`}
+          </Text>
+          <Pill label={`Re-test ${formatDateOnly(plan.retestDate)}`} on={retest.state !== 'scheduled'} />
+        </View>
+        <AnimatedBar pct={progress.pct} color={COLORS.cyan} reducedMotion={reducedMotion} />
+        <Text style={styles.muted}>
+          {`Built from your diagnostic (${plan.basedOnCorrect}/${plan.basedOnTotal}, ${plan.basedOnPct}%). ` +
+            'Tick each lesson after studying it and finishing its quiz. Progress is saved ' +
+            'on this device only. Retaking the diagnostic builds a fresh pathway.'}
+        </Text>
+        <Text style={styles.arabic}>
+          مبنية على نتيجتك في الاختبار التشخيصي. علّم على كل درس بعد مذاكرته وإنهاء
+          اختباره. يُحفظ التقدم على هذا الجهاز فقط، وإعادة الاختبار التشخيصي تبني خطة
+          جديدة.
+        </Text>
+      </Glass>
+
+      {plan.weeks.map((week) => {
+        const category = categoryOf(week.category);
+        return (
+          <Glass key={week.week} style={styles.block}>
+            <View style={styles.rowBetween}>
+              <View style={styles.stepBadge}>
+                <Text style={styles.stepBadgeText}>{week.week}</Text>
+              </View>
+              <Text style={[styles.body, styles.flex]}>
+                {`Week ${week.week} · ${category?.title}`}
+              </Text>
+              <Pill label={`${formatDateOnly(week.startDate)} – ${formatDateOnly(week.endDate)}`} />
+            </View>
+            <Text style={styles.arabicInline}>{category?.titleAr}</Text>
+            <Text style={styles.muted}>{week.goal}</Text>
+            <Text style={styles.arabic}>{week.goalAr}</Text>
+            {week.tasks.map((task) => {
+              const lesson = task.lessonId ? lessonMeta(task.lessonId) : null;
+              if (!lesson || !task.lessonId) return null;
+              const done = plan.completedTaskIds.includes(task.id);
+              return (
+                <View key={task.id} style={styles.taskRow}>
+                  <TaskCheckbox
+                    done={done}
+                    label={`${done ? 'Mark not done' : 'Mark done'}: ${lesson.title}`}
+                    onToggle={() => onToggleTask(task.id, !done)}
+                  />
+                  <Pressable
+                    onPress={() => onOpenLesson(task.lessonId as string)}
+                    accessibilityRole="button"
+                    accessibilityLabel={`Open lesson: ${lesson.title}`}
+                    style={[styles.lessonRow, styles.taskLesson]}
+                  >
+                    <View style={styles.lessonIcon}>
+                      <Ionicons name="book-outline" size={19} color={COLORS.cyan} />
+                    </View>
+                    <View style={styles.flex}>
+                      <Text style={[styles.body, done ? styles.doneText : null]}>
+                        {lesson.title}
+                      </Text>
+                      <Text style={styles.muted}>
+                        {`Level ${lesson.level} · ${lesson.levelName} · ${lesson.durationMin} min` +
+                          (task.kind === 'review-lesson' ? ' · review again' : '')}
+                      </Text>
+                    </View>
+                    <Ionicons name="chevron-forward" size={18} color={COLORS.muted} />
+                  </Pressable>
+                </View>
+              );
+            })}
+          </Glass>
+        );
+      })}
+
+      <Glass style={styles.block}>
+        <View style={styles.taskRow}>
+          <TaskCheckbox
+            done={retestDone}
+            label={retestDone ? 'Mark re-test not done' : 'Mark re-test done'}
+            onToggle={() => onToggleTask('retest', !retestDone)}
+          />
+          <View style={styles.flex}>
+            <Text style={styles.body}>
+              {`Re-test: retake the diagnostic on ${formatDateOnly(plan.retestDate)}`}
+            </Text>
+            <Text style={styles.muted}>
+              {retest.state === 'done'
+                ? 'Done — compare your new weakness breakdown with this plan.'
+                : retest.state === 'due'
+                  ? 'Your re-test is due. Retake the diagnostic to measure movement — it is a progress check, not an official predictor.'
+                  : `In ${retest.daysUntil} ${retest.daysUntil === 1 ? 'day' : 'days'}. Finish the weeks above first, then retake the diagnostic to measure movement.`}
+            </Text>
+            <Text style={styles.arabic}>
+              إعادة الاختبار التشخيصي لقياس تقدمك — فحص للتقدم فقط وليس متنبئاً رسمياً.
+            </Text>
+          </View>
+        </View>
+        {retest.state === 'due' ? (
+          <View style={styles.buttonGap}>
+            <CTA label="Retake the diagnostic now" icon="refresh-outline" onPress={onRetake} />
+          </View>
+        ) : null}
+      </Glass>
+    </>
+  );
+}
+
+function GulfTrackCard({
+  track,
+  onOpenLesson,
+}: {
+  track: GulfExamTrack;
+  onOpenLesson: (lessonId: string) => void;
+}) {
+  const [open, setOpen] = useState(false);
+  return (
+    <Glass style={styles.block}>
+      <Pressable
+        onPress={() => setOpen((value) => !value)}
+        accessibilityRole="button"
+        accessibilityLabel={`${open ? 'Hide' : 'Show'} ${track.name} track details`}
+        accessibilityState={{ expanded: open }}
+        style={styles.rowBetween}
+      >
+        <View style={styles.lessonIcon}>
+          <Ionicons name="globe-outline" size={20} color={COLORS.cyan} />
+        </View>
+        <View style={styles.flex}>
+          <Text style={styles.body}>{track.name}</Text>
+          <Text style={styles.arabicInline}>{track.nameAr}</Text>
+          <Text style={styles.muted}>{`${track.regulator} · via ${track.officialSystem}`}</Text>
+        </View>
+        <Ionicons
+          name={open ? 'chevron-up' : 'chevron-down'}
+          size={20}
+          color={COLORS.muted}
+        />
+      </Pressable>
+
+      {open ? (
+        <>
+          <Text style={[styles.label, styles.topGap]}>What this exam is</Text>
+          <Text style={styles.muted}>{track.whatItIs}</Text>
+          <Text style={styles.arabic}>{track.whatItIsAr}</Text>
+
+          <Text style={[styles.label, styles.topGap]}>Who requires it</Text>
+          <Text style={styles.muted}>{track.whoRequiresIt}</Text>
+          <Text style={styles.arabic}>{track.whoRequiresItAr}</Text>
+
+          <Text style={[styles.label, styles.topGap]}>Typical process steps</Text>
+          {track.steps.map((step, stepIndex) => (
+            <View key={step.title} style={styles.topGap}>
+              <Text style={styles.body}>{`${stepIndex + 1}. ${step.title}`}</Text>
+              <Text style={styles.arabicInline}>{step.titleAr}</Text>
+              <Text style={styles.muted}>{step.detail}</Text>
+              <Text style={styles.arabic}>{step.detailAr}</Text>
+            </View>
+          ))}
+
+          <Text style={[styles.label, styles.topGap]}>Prepare with NurseVerse</Text>
+          <Text style={styles.muted}>{track.mappingNote}</Text>
+          <Text style={styles.arabic}>{track.mappingNoteAr}</Text>
+          <View style={[styles.chipWrap, styles.topGap]}>
+            {track.focusCategories.map((categoryId) => (
+              <Pill key={categoryId} label={categoryOf(categoryId)?.title ?? categoryId} />
+            ))}
+          </View>
+          {track.lessonIds.map((lessonId) => {
+            const lesson = lessonMeta(lessonId);
+            if (!lesson) return null;
+            return (
+              <Pressable
+                key={lessonId}
+                onPress={() => onOpenLesson(lessonId)}
+                accessibilityRole="button"
+                accessibilityLabel={`Open lesson: ${lesson.title}`}
+                style={styles.lessonRow}
+              >
+                <View style={styles.lessonIcon}>
+                  <Ionicons name="book-outline" size={19} color={COLORS.cyan} />
+                </View>
+                <View style={styles.flex}>
+                  <Text style={styles.body}>{lesson.title}</Text>
+                  <Text style={styles.muted}>
+                    {`Level ${lesson.level} · ${lesson.levelName} · ${lesson.durationMin} min`}
+                  </Text>
+                </View>
+                <Ionicons name="chevron-forward" size={18} color={COLORS.muted} />
+              </Pressable>
+            );
+          })}
+        </>
+      ) : null}
+    </Glass>
+  );
+}
+
+/** Informational Gulf tracks (SCFHS / DHA / DOH) with the honesty disclaimer. */
+function GulfTracksSection({ onOpenLesson }: { onOpenLesson: (lessonId: string) => void }) {
+  return (
+    <>
+      <Text style={[styles.sectionTitle, styles.planHeading]}>
+        {GULF_TRACKS_DISCLAIMER.title}
+      </Text>
+      <Text style={styles.arabicInline}>{GULF_TRACKS_DISCLAIMER.titleAr}</Text>
+      <Glass style={styles.block}>
+        <View style={styles.rowTop}>
+          <Ionicons name="information-circle-outline" size={20} color={COLORS.cyan} />
+          <Text style={[styles.body, styles.flex]}>No promises — check the official regulator</Text>
+        </View>
+        <Text style={styles.muted}>{GULF_TRACKS_DISCLAIMER.body}</Text>
+        <Text style={styles.arabic}>{GULF_TRACKS_DISCLAIMER.bodyAr}</Text>
+      </Glass>
+      {GULF_EXAM_TRACKS.map((track) => (
+        <GulfTrackCard key={track.id} track={track} onOpenLesson={onOpenLesson} />
+      ))}
+    </>
   );
 }
 
@@ -340,6 +642,7 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
   const [checked, setChecked] = useState(false);
   const [result, setResult] = useState<DiagnosticResult | null>(null);
   const [lastStored, setLastStored] = useState<StoredDiagnosticResult | null>(null);
+  const [pathway, setPathway] = useState<PathwayPlan | null>(null);
   const [showReview, setShowReview] = useState(false);
   const reducedMotion = useReducedMotion();
   const feedbackScale = useRef(new Animated.Value(1)).current;
@@ -370,10 +673,30 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
         if (alive) setLastStored(stored);
       })
       .catch(() => undefined);
+    loadPathwayPlan()
+      .then((plan) => {
+        if (alive) setPathway(plan);
+      })
+      .catch(() => undefined);
     return () => {
       alive = false;
     };
   }, []);
+
+  const createPathway = (fromResult: DiagnosticResult) => {
+    const plan = buildPathwayPlan(fromResult);
+    setPathway(plan);
+    savePathwayPlan(plan).catch(() => undefined);
+  };
+
+  const toggleTask = (taskId: string, done: boolean) => {
+    setPathway((prev) => {
+      if (!prev) return prev;
+      const next = togglePathwayTask(prev, taskId, done);
+      savePathwayPlan(next).catch(() => undefined);
+      return next;
+    });
+  };
 
   const start = () => {
     setAnswers({});
@@ -401,6 +724,8 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
     const finalResult = scoreDiagnostic(answers);
     setResult(finalResult);
     setPhase('results');
+    // Fresh diagnostic -> fresh multi-week pathway from its weaknesses.
+    createPathway(finalResult);
     saveDiagnosticResult(finalResult, answers)
       .then((stored) => setLastStored(stored))
       .catch(() => undefined);
@@ -471,8 +796,24 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
               <Text style={styles.muted}>
                 {`${lastStored.correct}/${lastStored.total} correct (${lastStored.pct}%)${formatDate(lastStored.completedAt) ? ` · ${formatDate(lastStored.completedAt)}` : ''} · saved on this device`}
               </Text>
+              {pathway ? (
+                <Text style={styles.muted}>
+                  {(() => {
+                    const progress = pathwayProgress(pathway);
+                    const retest = retestStatus(pathway);
+                    return (
+                      `${pathway.weeks.length}-week pathway: ${progress.done}/${progress.total} tasks done (${progress.pct}%) · ` +
+                      (retest.state === 'done'
+                        ? 're-test done'
+                        : retest.state === 'due'
+                          ? `re-test due (${formatDateOnly(pathway.retestDate)})`
+                          : `re-test on ${formatDateOnly(pathway.retestDate)}`)
+                    );
+                  })()}
+                </Text>
+              ) : null}
               <View style={styles.buttonGap}>
-                <CTA label="Review last result & study plan" icon="eye-outline" ghost onPress={reviewLast} />
+                <CTA label="Review last result & study pathway" icon="eye-outline" ghost onPress={reviewLast} />
               </View>
             </Glass>
           ) : null}
@@ -503,6 +844,8 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
           <Text style={[styles.muted, styles.center, styles.topGap]}>
             About 20–30 minutes · one best answer per question · free
           </Text>
+
+          <GulfTracksSection onOpenLesson={openLesson} />
 
           <WaitlistForm />
         </>
@@ -676,6 +1019,36 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
               </Glass>
             );
           })}
+
+          {pathway ? (
+            <PathwaySection
+              plan={pathway}
+              reducedMotion={reducedMotion}
+              onToggleTask={toggleTask}
+              onOpenLesson={openLesson}
+              onRetake={start}
+            />
+          ) : (
+            <Glass style={styles.block} glow>
+              <Text style={styles.sectionTitle}>Turn this into a multi-week pathway</Text>
+              <Text style={styles.muted}>
+                Generate a structured week-by-week study pathway from your weakness
+                categories, with tickable lesson tasks, progress saved on this device
+                and a scheduled re-test date.
+              </Text>
+              <Text style={styles.arabic}>
+                حوّل نتيجتك إلى خطة مذاكرة أسبوعية منظمة من نقاط ضعفك، بمهام دروس
+                قابلة للتعليم وتقدم محفوظ على جهازك وموعد محدد لإعادة الاختبار.
+              </Text>
+              <View style={styles.buttonGap}>
+                <CTA
+                  label="Create my study pathway"
+                  icon="calendar-outline"
+                  onPress={() => createPathway(result)}
+                />
+              </View>
+            </Glass>
+          )}
 
           <CTA
             label={showReview ? 'Hide answer review' : 'Review all 30 answers'}
@@ -852,6 +1225,15 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   stepBadgeText: { color: COLORS.background, fontSize: FONT_SIZE.md, fontWeight: '800' },
+  taskRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: SPACING.sm,
+    marginTop: SPACING.md,
+  },
+  taskLesson: { flex: 1, marginTop: 0 },
+  checkbox: { padding: SPACING.xs },
+  doneText: { color: COLORS.muted, textDecorationLine: 'line-through' },
   field: { marginTop: SPACING.md },
   label: { color: UI.text, fontSize: FONT_SIZE.sm, fontWeight: '700', marginBottom: SPACING.sm },
   chipWrap: { flexDirection: 'row', flexWrap: 'wrap', gap: SPACING.sm },

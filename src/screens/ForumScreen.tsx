@@ -34,16 +34,20 @@ interface ForumScreenProps {
 }
 
 /**
- * Forum (goal 5), Phase 3.
+ * Forum (goal 5), Phase 3 + Phase 4 sync.
  *
- * Only posts the learner wrote on this device are shown. Sample/demo
- * posts with invented authors and like/comment counts are NOT shown.
- * Posts can belong to a real specialty group (catalog track), are
- * validated before storing (empty / over-limit / profanity / link
- * spam), and can be liked, replied to, hidden, reported or deleted —
- * all persisted on this device. Reports are recorded locally and sent
- * nowhere until the backend migration
- * (db/schema-v5.4-community-competitions.sql) is applied by Ahmed.
+ * Only real posts are shown: the learner's own (local-first) plus,
+ * when signed in and the community backend is switched on
+ * (db/schema-v5.4-community-competitions.sql applied by Ahmed),
+ * other signed-in learners' posts pulled by ForumContext.
+ * Sample/demo posts with invented authors and like/comment counts
+ * are NOT shown. Posts can belong to a real specialty group
+ * (catalog track), are validated before storing (empty / over-limit
+ * / profanity / link spam), and can be liked, replied to, hidden or
+ * reported; only the learner's own posts/replies can be deleted.
+ * Reports are recorded on this device and sent to moderators only
+ * when sync actually succeeds — the copy reflects the live
+ * syncStatus instead of claiming multi-user sync before it exists.
  */
 export function ForumDetail({ navigation }: ForumScreenProps) {
   const [query, setQuery] = useState('');
@@ -66,21 +70,19 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
     [forum.userPosts, forum.joinedGroupIds],
   );
   const visiblePosts = useMemo(
-    () => forum.userPosts.filter((p) => !forum.hiddenPostIds.includes(p.id)),
-    [forum.userPosts, forum.hiddenPostIds],
+    () => forum.allPosts.filter((p) => !forum.hiddenPostIds.includes(p.id)),
+    [forum.allPosts, forum.hiddenPostIds],
   );
   const hiddenPosts = useMemo(
-    () => forum.userPosts.filter((p) => forum.hiddenPostIds.includes(p.id)),
-    [forum.userPosts, forum.hiddenPostIds],
+    () => forum.allPosts.filter((p) => forum.hiddenPostIds.includes(p.id)),
+    [forum.allPosts, forum.hiddenPostIds],
   );
   const contributors = useMemo(
-    () => computeTopContributors([], forum.userPosts, forum.replies, forum.likedPostIds),
-    [forum.userPosts, forum.replies, forum.likedPostIds],
+    () => computeTopContributors([], forum.userPosts, forum.ownReplies, forum.likedPostIds),
+    [forum.userPosts, forum.ownReplies, forum.likedPostIds],
   );
-  const totalReplies = useMemo(
-    () => Object.values(forum.replies).reduce((sum, list) => sum + list.length, 0),
-    [forum.replies],
-  );
+  const totalReplies = forum.ownReplyCount;
+  const syncLive = forum.syncStatus === 'synced';
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -192,24 +194,28 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
           >
             <Text style={styles.reportButtonText}>Report</Text>
           </TouchableOpacity>
-          <TouchableOpacity
-            style={styles.deleteButton}
-            onPress={() => forum.deleteUserPost(post.id)}
-            accessibilityLabel={`Delete ${post.title}`}
-          >
-            <Text style={styles.deleteButtonText}>Delete</Text>
-          </TouchableOpacity>
+          {forum.isUserPost(post.id) ? (
+            <TouchableOpacity
+              style={styles.deleteButton}
+              onPress={() => forum.deleteUserPost(post.id)}
+              accessibilityLabel={`Delete ${post.title}`}
+            >
+              <Text style={styles.deleteButtonText}>Delete</Text>
+            </TouchableOpacity>
+          ) : null}
         </View>
         {reportingId === post.id ? (
           <View style={styles.reportSection}>
             <Text style={styles.reportTitle}>Report this post</Text>
             <Text style={styles.reportNote}>
-              The report is recorded on this device and the post is hidden from your feed. It is
-              sent to moderators only after the community backend is switched on.
+              {syncLive
+                ? 'The report is recorded on this device, sent to moderators, and the post is hidden from your feed.'
+                : 'The report is recorded on this device and the post is hidden from your feed. It is sent to moderators once you are signed in and the community backend is switched on.'}
             </Text>
             <Text style={styles.reportNoteAr}>
-              يُحفظ البلاغ على هذا الجهاز ويُخفى المنشور من خلاصتك، ولن يُرسل إلا بعد تفعيل خادم
-              المجتمع.
+              {syncLive
+                ? 'يُحفظ البلاغ على هذا الجهاز ويُرسل للمشرفين، ويُخفى المنشور من خلاصتك.'
+                : 'يُحفظ البلاغ على هذا الجهاز ويُخفى المنشور من خلاصتك، ولن يُرسل إلا بعد تسجيل الدخول وتفعيل خادم المجتمع.'}
             </Text>
             <View style={styles.chips}>
               {REPORT_REASONS.map((reason) => (
@@ -232,12 +238,14 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
                     <Text style={styles.replyAuthor}>
                       {reply.author} · {reply.timeAgo}
                     </Text>
-                    <TouchableOpacity
-                      onPress={() => forum.deleteReply(post.id, reply.id)}
-                      accessibilityLabel="Delete reply"
-                    >
-                      <Text style={styles.deleteButtonText}>Delete</Text>
-                    </TouchableOpacity>
+                    {reply.mine !== false ? (
+                      <TouchableOpacity
+                        onPress={() => forum.deleteReply(post.id, reply.id)}
+                        accessibilityLabel="Delete reply"
+                      >
+                        <Text style={styles.deleteButtonText}>Delete</Text>
+                      </TouchableOpacity>
+                    ) : null}
                   </View>
                   <Text style={styles.replyBody}>{reply.body}</Text>
                 </View>
@@ -273,7 +281,11 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
   return (
     <ScreenShell
       title="Forum"
-      subtitle="Your posts, replies and likes — saved on this device. Specialty groups come from the real course tracks."
+      subtitle={
+        syncLive
+          ? 'Your posts, replies and likes — synced to your account. Specialty groups come from the real course tracks.'
+          : 'Your posts, replies and likes — saved on this device first, synced when you are signed in and the community backend is on. Specialty groups come from the real course tracks.'
+      }
       showBack
       onBack={() => navigation?.goBack()}
     >
@@ -285,12 +297,14 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
 
       <Card style={styles.localNote}>
         <Text style={styles.localNoteText}>
-          On-device forum only — Sample posts with invented authors are not shown, and your posts
-          are not shared with anyone until the community backend is switched on.
+          {syncLive
+            ? 'Community sync is on — posts you write while signed in are shared with other signed-in learners. Sample posts with invented authors are never shown.'
+            : 'On-device forum for now — sample posts with invented authors are not shown, and your posts are not shared with anyone until you are signed in and the community backend is switched on.'}
         </Text>
         <Text style={styles.localNoteAr}>
-          منتدى على هذا الجهاز فقط — لا تُعرض منشورات تجريبية بكتّاب وهميين، ومنشوراتك لا تُشارك
-          مع أحد حتى يتم تفعيل خادم المجتمع.
+          {syncLive
+            ? 'مزامنة المجتمع مفعّلة — منشوراتك أثناء تسجيل الدخول تُشارك مع المتعلمين المسجلين. لا تُعرض أبداً منشورات تجريبية بكتّاب وهميين.'
+            : 'منتدى على هذا الجهاز حالياً — لا تُعرض منشورات تجريبية بكتّاب وهميين، ومنشوراتك لا تُشارك مع أحد حتى تسجّل الدخول ويتم تفعيل خادم المجتمع.'}
         </Text>
       </Card>
 
@@ -402,7 +416,9 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
           title={visiblePosts.length === 0 ? 'No posts yet' : 'No posts match'}
           message={
             visiblePosts.length === 0
-              ? 'Write the first post above. It will be saved on this device and appear here and in Community.'
+              ? syncLive
+                ? 'Write the first post above. It will be saved on this device, synced to your account, and appear here and in Community.'
+                : 'Write the first post above. It will be saved on this device and appear here and in Community.'
               : 'Try a different search or group.'
           }
           actionLabel={visiblePosts.length === 0 ? 'Write a post' : undefined}
@@ -429,9 +445,11 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
                 <TouchableOpacity onPress={() => forum.unhidePost(post.id)}>
                   <Text style={styles.repliesButtonText}>Unhide</Text>
                 </TouchableOpacity>
-                <TouchableOpacity onPress={() => forum.deleteUserPost(post.id)}>
-                  <Text style={styles.deleteButtonText}>Delete</Text>
-                </TouchableOpacity>
+                {forum.isUserPost(post.id) ? (
+                  <TouchableOpacity onPress={() => forum.deleteUserPost(post.id)}>
+                    <Text style={styles.deleteButtonText}>Delete</Text>
+                  </TouchableOpacity>
+                ) : null}
               </View>
             </Card>
           ))}

@@ -134,7 +134,7 @@ describe('CLOSE screens render with their fixes', () => {
     r.unmount();
     const d = renderWithProviders(<ForumScreen navigation={stubNav} />);
     const t = allText(d.root).join(' ');
-    expect(t).toMatch(/Demo|Sample/);
+    expect(t).toMatch(/[Dd]emo|[Ss]ample/);
     expect(t).not.toMatch(/842|1\.2K/);
     d.unmount();
     const r2 = renderWithProviders(<ForumScreen navigation={stubNav} />);
@@ -199,11 +199,12 @@ describe('CLOSE screens render with their fixes', () => {
     r.unmount();
   });
 
-  it('StoreScreen shows wishlist hearts and Special Offers', () => {
+  it('StoreScreen shows wishlist hearts and the reference catalog', () => {
     const r = renderWithProviders(<StoreManage navigation={stubNav} />);
     const texts = allText(r.root);
     expect(texts).toContain('Store');
-    expect(texts.join(' ')).toMatch(/Special Offers \(8\)/);
+    expect(texts.join(' ')).toMatch(/Reference Catalog \(24\)/);
+    expect(texts.join(' ')).not.toMatch(/Special Offers/);
     expect(texts.join(' ')).toMatch(/Wishlist \(0\)/);
     r.unmount();
   });

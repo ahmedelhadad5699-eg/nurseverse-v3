@@ -35,6 +35,7 @@ import TestRenderer from 'react-test-renderer';
 import NclexDiagnosticScreen from './NclexDiagnosticScreen';
 import MoreScreen from './MoreScreen';
 import { DIAGNOSTIC_QUESTIONS } from '../diagnostic/questions';
+import { PATHWAY_PLAN_KEY } from '../diagnostic/pathway';
 
 type Node = {
   props: Record<string, unknown> & { children?: unknown };
@@ -211,6 +212,84 @@ describe('NclexDiagnosticScreen', () => {
     expect(text).toContain('Egypt');
     expect(text).toContain('aiming for Canada');
     expect(text).toContain('Update waitlist details (on this device)');
+    TestRenderer.act(() => unmount());
+  });
+});
+
+describe('Gulf exam tracks and study pathway (phase 4)', () => {
+  it('shows honest Gulf tracks and expands SCFHS details', async () => {
+    const navigation = { navigate: jest.fn(), goBack: jest.fn() };
+    const { root, unmount } = await render(
+      <NclexDiagnosticScreen navigation={navigation as never} />,
+    );
+    let text = allText(root);
+    expect(text).toContain('Gulf exam tracks — information only');
+    expect(text).toContain('SCFHS — Saudi Arabia');
+    expect(text).toContain('DHA — Dubai');
+    expect(text).toContain('DOH — Abu Dhabi');
+    expect(text).toContain('check the official regulator');
+    expect(text).not.toContain('guaranteed');
+
+    await pressByLabel(root, 'Show SCFHS — Saudi Arabia track details');
+    text = allText(root);
+    expect(text).toContain('What this exam is');
+    expect(text).toContain('Who requires it');
+    expect(text).toContain('Typical process steps');
+    expect(text).toContain('Mumaris Plus');
+    expect(text).toContain('not an official exam blueprint');
+    expect(text).toContain('does not by itself give you a licence, a job or a visa');
+    TestRenderer.act(() => unmount());
+  });
+
+  it('builds a multi-week pathway after the diagnostic and persists ticked tasks', async () => {
+    const navigation = { navigate: jest.fn(), goBack: jest.fn() };
+    const { root, unmount } = await render(
+      <NclexDiagnosticScreen navigation={navigation as never} />,
+    );
+    await pressByText(root, 'Start the diagnostic');
+    for (let i = 0; i < DIAGNOSTIC_QUESTIONS.length; i += 1) {
+      const q = DIAGNOSTIC_QUESTIONS[i];
+      // Miss every pharmacology question: 25/30 = 83% is still strong, so
+      // also miss psychosocial to land in a multi-week band (20/30 = 67%).
+      const miss = q.category === 'pharmacology' || q.category === 'psychosocial';
+      const pick = miss ? q.options[(q.correctIndex + 1) % 4] : q.options[q.correctIndex];
+      await pressByText(root, pick);
+      await pressByText(root, 'Check answer');
+      await pressByText(
+        root,
+        i === DIAGNOSTIC_QUESTIONS.length - 1 ? 'See my results' : 'Next question',
+      );
+    }
+
+    let text = allText(root);
+    expect(text).toContain('20/30 correct');
+    expect(text).toContain('Your 4-week study pathway');
+    expect(text).toContain('Week 1 ·');
+    expect(text).toContain('0/13 tasks done');
+    expect(text).toContain('Re-test: retake the diagnostic on');
+
+    // The plan was persisted on-device.
+    const stored = await mockAsyncStorage.getItem(PATHWAY_PLAN_KEY);
+    expect(stored).toBeTruthy();
+    expect(JSON.parse(stored as string).weeks).toHaveLength(4);
+
+    // Tick the first pathway task; progress updates and persists.
+    const checkboxes = root.findAll(
+      (node) =>
+        typeof node.props.accessibilityLabel === 'string' &&
+        (node.props.accessibilityLabel as string).startsWith('Mark done: ') &&
+        typeof node.props.onPress === 'function',
+    );
+    expect(checkboxes.length).toBeGreaterThan(0);
+    await TestRenderer.act(async () => {
+      (checkboxes[0].props.onPress as () => void)();
+    });
+    text = allText(root);
+    expect(text).toContain('1/13 tasks done');
+    const updated = JSON.parse(
+      (await mockAsyncStorage.getItem(PATHWAY_PLAN_KEY)) as string,
+    );
+    expect(updated.completedTaskIds).toHaveLength(1);
     TestRenderer.act(() => unmount());
   });
 });

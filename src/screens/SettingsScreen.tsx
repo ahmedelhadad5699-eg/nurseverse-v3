@@ -369,9 +369,11 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         {expanded === 'data' ? (
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
-              Profile details, store library and forum posts stay on this device. When signed
-              in, progress and competency records sync to your server account. Use “Reset all
-              local data” below to erase device data and sign out everywhere on this device.
+              Profile details and store library stay on this device. When signed in, progress,
+              competency records, forum posts and competition scores sync to your server account
+              once their backend tables are switched on; until then they stay on this device.
+              Use “Reset all local data” below to erase device data and sign out everywhere on
+              this device.
             </Text>
           </View>
         ) : null}
@@ -518,10 +520,11 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         {expanded === 'terms' ? (
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
-              Your profile details, store library and forum posts stay on this device. With an
-              account, your email, display name, competency record and synced progress are
-              stored on the server under row-level security. No ads, no payments. Resetting
-              local data erases this device and signs it out; it does not delete the account.
+              Your profile details and store library stay on this device. With an account, your
+              email, display name, competency record and synced progress are stored on the server
+              under row-level security; forum posts and competition scores sync the same way once
+              their backend tables are switched on. No ads, no payments. Resetting local data
+              erases this device and signs it out; it does not delete the account.
             </Text>
           </View>
         ) : null}
