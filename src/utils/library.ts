@@ -2,10 +2,10 @@
  * NurseVerse V3 — Library index (LibraryScreen).
  *
  * The library is a real index of the app's ACTUAL content — nothing is
- * invented. Counts are computed from the data modules at build time:
- * 25 lessons (13 core + 12 specialty), 222 diseases, 1 DKA care plan,
- * 11 flashcard decks (5 core + 6 specialty), 10 calculators,
- * 6 specialty tracks = 275 items. There are no clinical-case items:
+ * invented. Counts are computed from the data modules at build time
+ * (lessons, diseases, the DKA care plan, flashcard decks, calculators
+ * and specialty tracks); the screen shows items.length, never a typed
+ * total. There are no clinical-case items:
  * the app has no clinical-cases data module, so the library does not
  * pretend to list any (named difference vs the reference, which shows
  * clinical cases as a separate area).

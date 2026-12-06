@@ -47,7 +47,6 @@ import CurriculumScreen from '../screens/CurriculumScreen';
 import PassportScreen from '../screens/PassportScreen';
 import AuthoringScreen from '../screens/AuthoringScreen';
 import CertificateScreen from '../screens/CertificateScreen';
-import LessonsScreen from '../screens/LessonsScreen';
 import LearningPathScreen from '../screens/LearningPathScreen';
 import QuizzesScreen from '../screens/QuizzesScreen';
 import FlashcardsScreen from '../screens/FlashcardsScreen';
@@ -76,6 +75,7 @@ import DoctorChannelsScreen from '../screens/DoctorChannelsScreen';
 import CommunityScreen from '../screens/CommunityScreen';
 import LibraryScreen from '../screens/LibraryScreen';
 import ResetPasswordScreen from '../screens/ResetPasswordScreen';
+import { COLORS as THEME } from '../theme';
 
 // Detail screens load on demand so Home stays light on phones and the
 // entry bundle stays publishable in bounded snapshot pushes.
@@ -134,13 +134,14 @@ import ResetPasswordScreen from '../screens/ResetPasswordScreen';
 // itself, but calling this explicitly is harmless on all platforms).
 enableScreens();
 
+// Identity tokens only (src/theme.ts) — no local palette copy.
 const COLORS = {
-  background: '#04101F',
-  surface: '#0A1E33',
-  text: '#FFFFFF',
-  accent: '#00E5FF',
-  inactive: '#7FA8C9',
-  muted: '#9DB8CF',
+  background: THEME.background,
+  surface: THEME.surface,
+  text: THEME.text,
+  accent: THEME.cyan,
+  inactive: THEME.muted,
+  muted: THEME.muted,
 };
 
 const Stack = createNativeStackNavigator<RootStackParamList>();
@@ -286,7 +287,7 @@ function TabNavigator() {
           const pair = TAB_ICONS[route.name] ?? ['ellipse', 'ellipse-outline'];
           return (
             <View style={{ width: 46, height: 30, borderRadius: 15, alignItems: 'center', justifyContent: 'center', backgroundColor: focused ? COLORS.accent : 'transparent' }}>
-              <Ionicons name={(focused ? pair[0] : pair[1]) as never} size={20} color={focused ? '#032030' : color} />
+              <Ionicons name={(focused ? pair[0] : pair[1]) as never} size={20} color={focused ? COLORS.background : color} />
             </View>
           );
         },
@@ -295,7 +296,7 @@ function TabNavigator() {
         headerStyle: { backgroundColor: COLORS.background },
         headerTitleStyle: { color: COLORS.text },
         headerTintColor: COLORS.accent,
-        tabBarStyle: { backgroundColor: '#0A1B2E', borderTopWidth: 1, borderTopColor: 'rgba(127,168,201,0.22)' },
+        tabBarStyle: { backgroundColor: COLORS.surface, borderTopWidth: 1, borderTopColor: THEME.borderSoft },
         tabBarActiveTintColor: COLORS.accent,
         tabBarInactiveTintColor: COLORS.inactive,
       })}

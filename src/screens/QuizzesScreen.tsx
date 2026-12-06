@@ -22,7 +22,7 @@ interface QuizzesScreenProps {
  * In Progress = attempted, Not started), best score as the bar. The app has
  * no timer or locks, so cards show "Pass 70%" and "Not started".
  */
-const CYAN = '#19E6F4';
+const CYAN = UI.cyan; // identity cyan, not a third cyan
 const PER_PAGE = 10;
 const FILTERS = ['All', 'Quizzes', 'Exams', 'Practice', 'By Level'] as const;
 type Filter = (typeof FILTERS)[number];
@@ -76,7 +76,7 @@ function Inner({ navigation }: { navigation?: AppNavigation }) {
         </View>
         {searching ? (
           <View style={{ marginTop: 12, height: 46, borderRadius: 14, borderWidth: 1, borderColor: 'rgba(0,200,230,0.45)', backgroundColor: 'rgba(255,255,255,0.05)', justifyContent: 'center', paddingHorizontal: 14 }}>
-            <TextInput value={query} onChangeText={(t) => { setQuery(t); setPage(1); }} placeholder="Search quizzes..." placeholderTextColor="#7F9BB8"
+            <TextInput value={query} onChangeText={(t) => { setQuery(t); setPage(1); }} placeholder="Search quizzes..." placeholderTextColor={UI.muted}
               accessibilityLabel="Search quizzes" autoFocus style={{ color: '#fff', fontSize: 15, paddingVertical: 0, outlineStyle: 'none' } as never} />
           </View>
         ) : null}
@@ -124,14 +124,14 @@ function Inner({ navigation }: { navigation?: AppNavigation }) {
                 </View>
                 <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 12 }}>
                   <View style={{ flex: 1, height: 6, borderRadius: 3, backgroundColor: 'rgba(255,255,255,0.12)', overflow: 'hidden' }}>
-                    <View style={{ width: `${pct}%`, height: '100%', backgroundColor: done ? '#22C55E' : CYAN }} />
+                    <View style={{ width: `${pct}%`, height: '100%', backgroundColor: done ? UI.ok : CYAN }} />
                   </View>
                   <Text style={{ color: UI.muted, fontSize: 12 }}>{`${pct}%`}</Text>
                 </View>
                 <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 10 }}>
                   <Text style={{ color: done ? '#7DF5C4' : UI.muted, fontSize: 12.5, fontWeight: '700' }}>{label}</Text>
                   <View style={{ backgroundColor: CYAN, borderRadius: 999, paddingHorizontal: 16, paddingVertical: 7 }}>
-                    <Text style={{ color: '#04101F', fontSize: 12.5, fontWeight: '800' }}>{`${btn} →`}</Text>
+                    <Text style={{ color: UI.bg, fontSize: 12.5, fontWeight: '800' }}>{`${btn} →`}</Text>
                   </View>
                 </View>
               </Glass>

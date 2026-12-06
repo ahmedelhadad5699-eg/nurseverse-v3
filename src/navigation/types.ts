@@ -101,7 +101,7 @@ export type RootStackParamList = {
   DoctorChannels: undefined;
   /** Groups, events and top contributors from real forum data. */
   Community: undefined;
-  /** Searchable index of all real learning content (275 items). */
+  /** Searchable index of all real learning content (count computed live). */
   Library: undefined;
   /** Owner-only console: stats, users, data and security. PIN gated. */
   Owner: undefined;

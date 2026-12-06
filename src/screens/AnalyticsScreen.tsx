@@ -42,6 +42,9 @@ import { loadAllContent } from '../content/repository';
 import type { Lesson } from '../data/types';
 import { SCENARIOS } from '../data/scenarios';
 import { governanceBadge, pendingReview } from '../data/governance';
+import { useProgressOptional } from '../state/ProgressContext';
+import { buildSimulationAnalytics } from '../simulation/analytics';
+import { isFeatureEnabled } from '../config/featureFlags';
 
 type Props = { navigation?: NativeStackScreenProps<RootStackParamList, 'Analytics'>['navigation'] };
 
@@ -53,7 +56,28 @@ const CONFIDENCE_LABEL: Record<string, string> = {
   high: 'high confidence',
 };
 
+/** Simulation-run length is stored in simulation-seconds. */
+function formatSimDuration(totalSeconds: number): string {
+  const total = Math.max(0, Math.round(totalSeconds));
+  const mm = Math.floor(total / 60);
+  const ss = String(total % 60).padStart(2, '0');
+  return `${mm}:${ss}`;
+}
+
 export default function AnalyticsScreen({ navigation }: Props) {
+  // Real persisted simulation results from learner progress
+  // (on-device). Empty progress yields an honest empty state below.
+  const { simulationProgress } = useProgressOptional();
+  const simulation = useMemo(
+    () => buildSimulationAnalytics(simulationProgress),
+    [simulationProgress],
+  );
+  const enabledSimulationNames = [
+    ...(isFeatureEnabled('codeBlueSimulation') ? ['Code Blue'] : []),
+    ...(isFeatureEnabled('sepsisSimulation') ? ['Sepsis'] : []),
+    ...(isFeatureEnabled('anaphylaxisSimulation') ? ['Anaphylaxis'] : []),
+  ];
+  const simulationEnabled = enabledSimulationNames.length > 0;
   const [records, setRecords] = useState<EvidenceRecord[]>([]);
   const [loading, setLoading] = useState(true);
 
@@ -352,6 +376,61 @@ export default function AnalyticsScreen({ navigation }: Props) {
         </Glass>
 
         <Glass style={styles.card}>
+          <Text style={styles.cardTitle}>Simulation results</Text>
+          <Text style={styles.arabicSub}>نتائج المحاكاة</Text>
+          {!simulation.hasAttempts ? (
+            <>
+              <Text style={styles.cardSub}>
+                {`No simulation attempts recorded yet on this device. Complete a ${enabledSimulationNames.join(', ')} run and its real score will appear here — attempts, best and latest per scenario.`}
+              </Text>
+              <Text style={styles.arabicSub}>
+                لا توجد محاولات محاكاة مسجلة بعد على هذا الجهاز. أكمل محاولة محاكاة وستظهر نتيجتك
+                الحقيقية هنا.
+              </Text>
+            </>
+          ) : (
+            <>
+              <Text style={styles.cardSub}>
+                {`${simulation.totalAttempts} attempt${simulation.totalAttempts === 1 ? '' : 's'} · ${simulation.scenariosAttempted} of ${simulation.totalScenarios} scenarios attempted · best ${simulation.bestPct}%`}
+              </Text>
+              {simulation.latest ? (
+                <Text style={styles.note}>
+                  {`Latest: ${simulation.latest.label.en} — ${simulation.latest.score}/${simulation.latest.maxScore} (${simulation.latest.pct}%) · ${simulation.latest.outcomeLabel.en} · ${simulation.latest.completedAtISO.slice(0, 10)} · run length ${formatSimDuration(simulation.latest.durationSeconds)} simulation time`}
+                </Text>
+              ) : null}
+              {simulation.rows.map((row) => (
+                <View key={row.scenarioId} style={styles.simRow}>
+                  <View style={{ flex: 1 }}>
+                    <Text style={styles.stepAction}>{row.label.en}</Text>
+                    <Text style={styles.arabicSub}>{row.label.ar}</Text>
+                    {row.attempted ? (
+                      <Text style={styles.stepLabel}>
+                        {`${row.attempts} attempt${row.attempts === 1 ? '' : 's'} · best ${row.bestScore}/${row.bestMaxScore} (${row.bestPct}%) · latest ${row.lastScore}/${row.lastMaxScore} (${row.lastPct}%) · ${row.lastOutcomeLabel?.en} · ${(row.lastCompletedAtISO ?? '').slice(0, 10)} · last run ${formatSimDuration(row.lastDurationSeconds ?? 0)} simulation time`}
+                      </Text>
+                    ) : (
+                      <Text style={styles.stepLabel}>Not attempted yet</Text>
+                    )}
+                  </View>
+                  {row.attempted ? <Text style={styles.pct}>{`${row.bestPct}%`}</Text> : null}
+                </View>
+              ))}
+            </>
+          )}
+          <Text style={styles.note}>
+            Educational simulation scores saved on this device only — not a certification and not
+            clinical competence evidence. They do not sync to your account yet.
+          </Text>
+          {simulationEnabled ? (
+            <CTA
+              label={simulation.hasAttempts ? 'Run a simulation' : 'Start a simulation'}
+              icon="pulse"
+              ghost
+              onPress={() => navigation?.navigate('CodeBlueSim')}
+            />
+          ) : null}
+        </Glass>
+
+        <Glass style={styles.card}>
           <Text style={styles.cardTitle}>{'Clinical validation'}</Text>
           <Text style={styles.cardSub}>
             {allLessons.length === 0
@@ -609,6 +688,15 @@ const styles = StyleSheet.create({
   stepIndex: { color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '800', width: 14 },
   stepAction: { color: COLORS.text, fontSize: FONT_SIZE.sm },
   stepLabel: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs },
+  arabicSub: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 19, textAlign: 'right' },
+  simRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: SPACING.sm,
+    paddingVertical: 8,
+    borderTopWidth: 1,
+    borderTopColor: COLORS.borderSoft,
+  },
   evidenceRow: { flexDirection: 'row', alignItems: 'center', gap: SPACING.sm, paddingVertical: 6 },
   evidenceScore: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, fontWeight: '800', width: 42 },
 });

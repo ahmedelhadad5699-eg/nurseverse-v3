@@ -7,6 +7,11 @@
 // (title, summary, objectives, domains, difficulty) is merged from the
 // canonical index in ../curriculum/level-16.ts by content-builder.ts.
 // Standards are cited as "aligned to, not certified by".
+// Phase 7 (2026-12-06): a tied-in practice scenario (English first,
+// Arabic underneath) was appended to every section body, and every
+// rationale at/below the floor was deepened in English and Arabic.
+// No question stem, option or correct answer changed. Educational
+// content, council-reviewed only; NOT human/clinically approved.
 import { buildLevel } from './content-builder';
 import type { AuthoredLesson } from './content-builder';
 import { LEVEL_16_LESSONS } from '../curriculum/level-16';
@@ -22,8 +27,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Leadership is not a title',
         tAr: 'القيادة ليست لقباً',
-        en: 'Clinical leadership is the ability to influence care and the people delivering it, whatever the job title. A staff nurse who notices a deteriorating patient, speaks up and coordinates the response is leading. Leadership behaviours include setting a standard, modelling safe practice, making decisions with incomplete information, and taking responsibility for the outcome rather than only the task.',
-        ar: 'القيادة الإكلينيكية القدرة على التأثير في الرعاية ومن يقدمها أياً كان المسمى الوظيفي. فممرض السرير الذي يلاحظ تدهور المريض ويتحدث وينسق الاستجابة يمارس القيادة. وسلوكيات القيادة تشمل وضع معيار وقدوة في الممارسة الآمنة واتخاذ قرار بمعلومات ناقصة وتحمل مسؤولية النتيجة لا المهمة فقط.',
+        en: 'Clinical leadership is the ability to influence care and the people delivering it, whatever the job title. A staff nurse who notices a deteriorating patient, speaks up and coordinates the response is leading. Leadership behaviours include setting a standard, modelling safe practice, making decisions with incomplete information, and taking responsibility for the outcome rather than only the task. Practice scenario: You notice a patient\'s condition worsening. You speak up, coordinate the team response, and check safe practices are followed. Though not formally in charge, you take responsibility for the outcome, not just your tasks, demonstrating clinical leadership by influencing care and the team\'s actions.',
+        ar: 'القيادة الإكلينيكية القدرة على التأثير في الرعاية ومن يقدمها أياً كان المسمى الوظيفي. فممرض السرير الذي يلاحظ تدهور المريض ويتحدث وينسق الاستجابة يمارس القيادة. وسلوكيات القيادة تشمل وضع معيار وقدوة في الممارسة الآمنة واتخاذ قرار بمعلومات ناقصة وتحمل مسؤولية النتيجة لا المهمة فقط. سيناريو عملي: تلاحظ تدهور حالة مريض. تتحدث وتنسق استجابة الفريق، وتدعم اتباع ممارسات آمنة. على الرغم من عدم توليك المسؤولية رسميًا، إلا أنك تتحمل مسؤولية النتيجة، وليس فقط مهامك، مما يظهر القيادة السريرية من خلال التأثير على الرعاية وإجراءات الفريق.',
         kp: [
           'Influence over care and people, not a job title',
           'Speak up, coordinate, model safe practice',
@@ -38,8 +43,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The main styles',
         tAr: 'الأنماط الرئيسية',
-        en: 'Autocratic leadership decides quickly and suits emergencies and unstable situations. Democratic leadership consults and builds commitment, and suits planning and quality work. Laissez-faire leaves the team to decide and only works with expert, motivated staff. Transformational leadership inspires through a shared vision and develops people; transactional leadership trades reward for performance. No style is best everywhere: the skilled leader matches style to situation.',
-        ar: 'القيادة الأوتوقراطية تقرر سريعاً وتناسب الطوارئ والمواقف غير المستقرة. والديمقراطية تشاور وتبني الالتزام وتناسب التخطيط وعمل الجودة. والاتكالية تترك القرار للفريق ولا تنجح إلا مع عاملين خبراء ومتحمسين. والتحويلية تلهم برؤية مشتركة وتطور الناس، والتبادلية تقايض المكافأة بالأداء. ولا نمط أفضل في كل مكان: القائد الماهر يوائم النمط مع الموقف.',
+        en: 'Autocratic leadership decides quickly and suits emergencies and unstable situations. Democratic leadership consults and builds commitment, and suits planning and quality work. Laissez-faire leaves the team to decide and only works with expert, motivated staff. Transformational leadership inspires through a shared vision and develops people; transactional leadership trades reward for performance. No style is best everywhere: the skilled leader matches style to situation. Practice scenario: During a shift, an emergency arises. You quickly make decisions, directing the team with authority to stabilize the situation. Later, during a quality improvement meeting, you involve the team in discussions, seeking their input and building consensus, demonstrating the ability to switch between autocratic and democratic leadership styles as needed.',
+        ar: 'القيادة الأوتوقراطية تقرر سريعاً وتناسب الطوارئ والمواقف غير المستقرة. والديمقراطية تشاور وتبني الالتزام وتناسب التخطيط وعمل الجودة. والاتكالية تترك القرار للفريق ولا تنجح إلا مع عاملين خبراء ومتحمسين. والتحويلية تلهم برؤية مشتركة وتطور الناس، والتبادلية تقايض المكافأة بالأداء. ولا نمط أفضل في كل مكان: القائد الماهر يوائم النمط مع الموقف. سيناريو عملي: أثناء النوبة، تحدث حالة طوارئ. تتخذ قرارات سريعة، وتوجه الفريق بسلطة لتثبيت الوضع. لاحقًا، خلال اجتماع تحسين الجودة، تشرك الفريق في المناقشات، وتلتمس مدخلاتهم وبناء التوافق، مما يظهر القدرة على التبديل بين أساليب القيادة الاستبدادية والديمقراطية حسب الحاجة.',
         kp: [
           'Autocratic: fast, for emergencies',
           'Democratic: consultative, for planning and quality',
@@ -54,8 +59,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Situational leadership',
         tAr: 'القيادة الموقفية',
-        en: 'Situational leadership matches support and direction to the person competence and commitment. A new nurse needs clear direction and close supervision; a competent but anxious nurse needs encouragement more than instruction; an expert needs autonomy. The commonest error is giving an expert detailed instructions or leaving a novice alone. Assess the person, then choose the approach.',
-        ar: 'القيادة الموقفية توائم الدعم والتوجيه مع كفاءة الشخص والتزامه. فالممرض الجديد يحتاج توجيهاً واضحاً وإشرافاً قريباً، والكفء القلق يحتاج تشجيعاً أكثر من تعليمات، والخبير يحتاج استقلالية. وأشيع خطأ هو إعطاء الخبير تعليمات مفصلة أو ترك المبتدئ وحده. قيّم الشخص ثم اختر النهج.',
+        en: 'Situational leadership matches support and direction to the person competence and commitment. A new nurse needs clear direction and close supervision; a competent but anxious nurse needs encouragement more than instruction; an expert needs autonomy. The commonest error is giving an expert detailed instructions or leaving a novice alone. Assess the person, then choose the approach. Practice scenario: A new nurse is struggling with a procedure. You provide clear, step-by-step guidance and stay close to supervise. With an experienced nurse facing a challenging situation, you offer support but allow autonomy, demonstrating situational leadership by tailoring your approach to each nurse\'s competence and confidence.',
+        ar: 'القيادة الموقفية توائم الدعم والتوجيه مع كفاءة الشخص والتزامه. فالممرض الجديد يحتاج توجيهاً واضحاً وإشرافاً قريباً، والكفء القلق يحتاج تشجيعاً أكثر من تعليمات، والخبير يحتاج استقلالية. وأشيع خطأ هو إعطاء الخبير تعليمات مفصلة أو ترك المبتدئ وحده. قيّم الشخص ثم اختر النهج. سيناريو عملي: يواجه ممرض جديد صعوبة في إجراء ما. تقدم إرشادات واضحة خطوة بخطوة وتظل قريبًا للإشراف. مع ممرض ذي خبرة يواجه موقفًا صعبًا، تقدم الدعم ولكن تتيح الاستقلالية، مما يظهر القيادة الموقفية من خلال تكييف نهجك مع كفاءة وثقة كل ممرض.',
         kp: [
           'Match direction and support to competence and commitment',
           'Novice needs direction; expert needs autonomy',
@@ -70,8 +75,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Emotional intelligence and trust',
         tAr: 'الذكاء العاطفي والثقة',
-        en: 'Leaders with emotional intelligence recognise their own reactions, read the team mood and manage both. They stay calm when things go wrong, listen before judging, and give credit publicly and correction privately. Trust is built by consistency: doing what you said, admitting mistakes and protecting staff who report problems. Teams follow people they trust, not people with the loudest voice.',
-        ar: 'القادة ذوو الذكاء العاطفي يعرفون ردود أفعالهم ويقرؤون مزاج الفريق ويديرون الاثنين. ويبقون هادئين عند الخطأ ويستمعون قبل الحكم ويعطون الفضل علناً والتصحيح سراً. والثقة تُبنى بالاتساق: فعل ما قلت والاعتراف بالخطأ وحماية من يبلغ عن المشكلات. والفرق تتبع من تثق به لا من صوته أعلى.',
+        en: 'Leaders with emotional intelligence recognise their own reactions, read the team mood and manage both. They stay calm when things go wrong, listen before judging, and give credit publicly and correction privately. Trust is built by consistency: doing what you said, admitting mistakes and protecting staff who report problems. Teams follow people they trust, not people with the loudest voice. Practice scenario: You notice tension in the team after a mistake. You remain calm, listen to concerns, and acknowledge the error openly. You address the issue privately with the involved staff and publicly commend the team\'s efforts to improve, building trust through emotional intelligence and consistent, fair actions.',
+        ar: 'القادة ذوو الذكاء العاطفي يعرفون ردود أفعالهم ويقرؤون مزاج الفريق ويديرون الاثنين. ويبقون هادئين عند الخطأ ويستمعون قبل الحكم ويعطون الفضل علناً والتصحيح سراً. والثقة تُبنى بالاتساق: فعل ما قلت والاعتراف بالخطأ وحماية من يبلغ عن المشكلات. والفرق تتبع من تثق به لا من صوته أعلى. سيناريو عملي: تلاحظ توترًا في الفريق بعد خطأ. تظل هادئًا، وتستمع إلى المخاوف، وتعترف بالخطأ علنًا. تتناول المشكلة بشكل خاص مع الموظفين المعنيين وتشيد بجهود الفريق لتحسين الأداء علنًا، مما يبني الثقة من خلال الذكاء العاطفي والإجراءات المتسقة والعادلة.',
         kp: [
           'Recognise own reactions and read the team mood',
           'Consistency builds trust: do what you said, admit mistakes',
@@ -91,8 +96,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Holding a management title', 'Influencing care and the people who deliver it', 'Completing tasks on time', 'Following policy exactly'],
         oAr: ['حمل لقب إداري', 'التأثير في الرعاية ومن يقدمها', 'إنجاز المهام في الوقت', 'اتباع السياسة بدقة'],
         c: 1,
-        e: 'Leadership is behavioural and available at every level.',
-        eAr: 'القيادة سلوكية ومتاحة في كل مستوى وظيفي لا رتبة فقط.',
+        e: 'Leadership is behavioural and available at every level. Titles alone don\'t support influence over care delivery.',
+        eAr: 'القيادة سلوكية ومتاحة في كل مستوى وظيفي لا رتبة فقط. المناصب وحدها لا تدعم التأثير على تقديم الرعاية.',
       },
       {
         q: 'Which style suits a cardiac arrest?',
@@ -100,8 +105,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Democratic', 'Autocratic', 'Laissez-faire', 'Consensus'],
         oAr: ['الديمقراطي', 'الأوتوقراطي', 'الاتكالي', 'التوافقي'],
         c: 1,
-        e: 'Rapid, clear direction is needed when seconds matter.',
-        eAr: 'التوجيه السريع الواضح مطلوب حين تهم الثواني في الطوارئ.',
+        e: 'Rapid, clear direction is needed when seconds matter. Autocratic leadership supports immediate action without debate in critical moments.',
+        eAr: 'التوجيه السريع الواضح مطلوب حين تهم الثواني في الطوارئ. القيادة الاستبدادية تدعم العمل الفوري دون نقاش في اللحظات الحرجة.',
       },
       {
         q: 'Democratic leadership is most useful for:',
@@ -109,8 +114,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['An emergency', 'Quality improvement and planning', 'A single urgent decision', 'Disciplining staff'],
         oAr: ['الطوارئ', 'تحسين الجودة والتخطيط', 'قرار عاجل واحد', 'تأديب العاملين'],
         c: 1,
-        e: 'Consultation builds ownership of change.',
-        eAr: 'التشاور مع الفريق يبني ملكية التغيير والالتزام به.',
+        e: 'Consultation builds ownership of change. Democratic approaches foster collaboration and long-term commitment to improvements.',
+        eAr: 'التشاور مع الفريق يبني ملكية التغيير والالتزام به. النهج الديمقراطي يعزز التعاون والالتزام طويل الأمد بالتحسينات.',
       },
       {
         q: 'Laissez-faire leadership works best with:',
@@ -118,8 +123,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['New graduates', 'Experienced, motivated experts', 'Unstable patients', 'A new team'],
         oAr: ['الخريجين الجدد', 'خبراء متحمسين ذوي خبرة', 'المرضى غير المستقرين', 'فريق جديد'],
         c: 1,
-        e: 'It relies on internal motivation and competence.',
-        eAr: 'تعتمد على الدافعية الداخلية والكفاءة لا على المكافأة.',
+        e: 'It relies on internal motivation and competence. Laissez-faire thrives where self-directed professionals need minimal oversight.',
+        eAr: 'تعتمد على الدافعية الداخلية والكفاءة لا على المكافأة. القيادة الحرة تزدهر حيث يحتاج المحترفون الموجهون ذاتيًا إلى إشراف محدود.',
       },
       {
         q: 'Transformational leadership focuses on:',
@@ -127,8 +132,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Rewards for tasks', 'Shared vision and developing people', 'Strict rules', 'Avoiding decisions'],
         oAr: ['المكافآت على المهام', 'رؤية مشتركة وتطوير الناس', 'قواعد صارمة', 'تجنب القرارات'],
         c: 1,
-        e: 'It raises motivation and capability beyond simple exchange.',
-        eAr: 'ترفع الدافعية والقدرة فوق منطق التبادل البسيط.',
+        e: 'It raises motivation and capability beyond simple exchange. It creates lasting change by aligning efforts with a shared purpose.',
+        eAr: 'ترفع الدافعية والقدرة فوق منطق التبادل البسيط. تُحدث تغييرًا دائمًا بمواءمة الجهود مع غاية مشتركة.',
       },
       {
         q: 'Situational leadership means:',
@@ -136,8 +141,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Using one style always', 'Matching direction and support to the person and situation', 'Letting the team decide everything', 'Following the loudest voice'],
         oAr: ['استخدام نمط واحد دائماً', 'مواءمة التوجيه والدعم مع الشخص والموقف', 'ترك كل قرار للفريق', 'اتباع أعلى صوت'],
         c: 1,
-        e: 'Flexibility is the skill; consistency of standards remains.',
-        eAr: 'المرونة هي المهارة مع ثبات المعايير والسلامة.',
+        e: 'Flexibility is the skill; consistency of standards remains. The correct style adapts to the person\'s skill and situation while maintaining standards.',
+        eAr: 'المرونة هي المهارة مع ثبات المعايير والسلامة. الأسلوب الصحيح يتوافق مع مهارة الشخص والموقف مع الحفاظ على المعايير.',
       },
       {
         q: 'A new graduate is competent in theory but hesitant. The best approach is:',
@@ -145,8 +150,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Leave them alone', 'Give clear direction with support and close supervision', 'Give detailed instructions to the whole team', 'Assign the most complex patients'],
         oAr: ['تركه وحده', 'توجيه واضح مع دعم وإشراف قريب', 'تعليمات مفصلة للفريق كله', 'تكليفه بأعقد المرضى'],
         c: 1,
-        e: 'Direction plus support builds confidence and safety.',
-        eAr: 'التوجيه مع الدعم يبني الثقة والسلامة عند حديثي الخبرة.',
+        e: 'Direction plus support builds confidence and safety. Clear direction with support helps the new graduate gain confidence and competence.',
+        eAr: 'التوجيه مع الدعم يبني الثقة والسلامة عند حديثي الخبرة. التوجيه الواضح مع الدعم يساعد حديث التخرج على اكتساب الثقة والكفاءة.',
       },
       {
         q: 'Which behaviour builds trust fastest?',
@@ -154,8 +159,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Promising more than you can deliver', 'Doing what you said and admitting mistakes', 'Hiding problems', 'Blaming the previous shift'],
         oAr: ['الوعد بأكثر مما تستطيع', 'فعل ما قلت والاعتراف بالأخطاء', 'إخفاء المشكلات', 'لوم الوردية السابقة'],
         c: 1,
-        e: 'Consistency and honesty are the foundation of followership.',
-        eAr: 'الاتساق والصدق أساس المتابعة والثقة في القائد.',
+        e: 'Consistency and honesty are the foundation of followership. Doing what you said you would do and admitting mistakes builds trust through reliability.',
+        eAr: 'الاتساق والصدق أساس المتابعة والثقة في القائد. تنفيذ الوعود والاعتراف بالأخطاء يبني الثقة من خلال الموثوقية.',
       },
       {
         q: 'Emotional intelligence in a leader includes:',
@@ -172,8 +177,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Silence out of respect', 'Speaking up through the right channel to protect patients', 'Telling other staff only', 'Waiting for someone else'],
         oAr: ['الصمت احتراماً', 'التحدث عبر القناة الصحيحة لحماية المرضى', 'إخبار العاملين فقط', 'انتظار شخص آخر'],
         c: 1,
-        e: 'Moral courage is a leadership behaviour, not a rank.',
-        eAr: 'الشجاعة الأخلاقية سلوك قيادي مطلوب من كل ممرض لا رتبة إدارية.',
+        e: 'Moral courage is a leadership behaviour, not a rank. Speaking up through the right channel protects patients and demonstrates leadership integrity.',
+        eAr: 'الشجاعة الأخلاقية سلوك قيادي مطلوب من كل ممرض لا رتبة إدارية. الحديث عبر القناة الصحيحة يحمي المرضى ويوضح نزاهة القيادة.',
       },
       {
         q: 'Which is transactional leadership?',
@@ -181,8 +186,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Inspiring a shared vision', 'Rewarding performance and correcting deviation', 'Leaving the team to decide', 'Consulting on every decision'],
         oAr: ['إلهام برؤية مشتركة', 'مكافأة الأداء وتصحيح الانحراف', 'ترك القرار للفريق', 'التشاور في كل قرار'],
         c: 1,
-        e: 'It maintains standards through exchange and monitoring.',
-        eAr: 'تحفظ المعايير بالتبادل والمراقبة المنتظمة للأداء.',
+        e: 'It maintains standards through exchange and monitoring. Rewarding performance and correcting deviation focuses on maintaining standards through exchange.',
+        eAr: 'تحفظ المعايير بالتبادل والمراقبة المنتظمة للأداء. مكافأة الأداء وتصحيح الانحراف يركز على الحفاظ على المعايير من خلال التبادل.',
       },
       {
         q: 'A charge nurse gives an expert nurse step-by-step instructions during a routine shift. The result is likely:',
@@ -190,8 +195,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Higher motivation', 'Frustration and reduced autonomy', 'Faster learning', 'Better teamwork'],
         oAr: ['دافعية أعلى', 'إحباط وتقليل الاستقلالية', 'تعلم أسرع', 'عمل جماعي أفضل'],
         c: 1,
-        e: 'Over-direction of competent staff signals distrust.',
-        eAr: 'الإفراط في التوجيه للكفء يوحي بانعدام الثقة فيه.',
+        e: 'Over-direction of competent staff signals distrust. Step-by-step instructions for an expert nurse can lead to frustration and reduced autonomy.',
+        eAr: 'الإفراط في التوجيه للكفء يوحي بانعدام الثقة فيه. التعليمات التفصيلية للممرض الخبير قد تؤدي إلى الإحباط وتقليل الاستقلالية.',
       },
     ],
   },
@@ -205,8 +210,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The distinction',
         tAr: 'الفرق بين الدورين',
-        en: 'Management is about order: planning, budgeting, staffing, controlling and problem solving. Leadership is about movement: direction, vision, alignment and motivating people through change. Both are needed. A unit with strong management and weak leadership is orderly but stagnant; strong leadership with weak management inspires people and then runs out of supplies. Nurses do both, often in the same hour.',
-        ar: 'الإدارة عن النظام: التخطيط والميزانية والتوظيف والرقابة وحل المشكلات. والقيادة عن الحركة: الاتجاه والرؤية والمواءمة وتحفيز الناس خلال التغيير. وكلتاهما لازمة. فالقسم بإدارة قوية وقيادة ضعيفة منظم لكنه راكد، والقيادة القوية بإدارة ضعيفة تلهم الناس ثم تنفد المستلزمات. والممرضون يفعلون الاثنين غالباً في الساعة نفسها.',
+        en: 'Management is about order: planning, budgeting, staffing, controlling and problem solving. Leadership is about movement: direction, vision, alignment and motivating people through change. Both are needed. A unit with strong management and weak leadership is orderly but stagnant; strong leadership with weak management inspires people and then runs out of supplies. Nurses do both, often in the same hour. Practice scenario: You notice your unit is well-organized but staff seem uninspired. You realize strong management has created order, but leadership is needed to motivate. You plan a meeting to discuss a new vision, aligning the team\'s goals and motivating them to embrace change, checking the unit moves forward with both management and leadership driving progress.',
+        ar: 'الإدارة عن النظام: التخطيط والميزانية والتوظيف والرقابة وحل المشكلات. والقيادة عن الحركة: الاتجاه والرؤية والمواءمة وتحفيز الناس خلال التغيير. وكلتاهما لازمة. فالقسم بإدارة قوية وقيادة ضعيفة منظم لكنه راكد، والقيادة القوية بإدارة ضعيفة تلهم الناس ثم تنفد المستلزمات. والممرضون يفعلون الاثنين غالباً في الساعة نفسها. سيناريو عملي: تلاحظ أن وحدتك منظمة جيدًا ولكن الموظفين يبدون غير متحمسين. تدرك أن الإدارة القوية خلقت النظام، ولكن القيادة ضرورية لتحفيز الفريق. تخطط لاجتماع لمناقشة رؤية جديدة، ومواءمة أهداف الفريق وتحفيزهم على تبني التغيير، لدعم تقدم الوحدة بقيادة الإدارة والقيادة معًا.',
         kp: [
           'Management: planning, budgeting, staffing, controlling, problem solving',
           'Leadership: direction, vision, alignment, motivation through change',
@@ -221,8 +226,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Authority and responsibility',
         tAr: 'السلطة والمسؤولية',
-        en: 'A manager has delegated authority over resources and people, and is accountable for outcomes. A leader may have no formal authority and still influence practice. Responsibility cannot be delegated without the authority to carry it out: telling a nurse to fix staffing without giving them control over the roster sets them up to fail. Match authority, responsibility and accountability.',
-        ar: 'المدير يملك سلطة مفوضة على الموارد والناس ومسؤول عن النتائج. والقائد قد لا يملك سلطة رسمية ويؤثر في الممارسة. ولا تُفوَّض المسؤولية دون سلطة تنفيذها: فتكليف ممرض بإصلاح التوزيع دون منحه التحكم بالجدول يهيئه للفشل. وطابق السلطة والمسؤولية والمساءلة.',
+        en: 'A manager has delegated authority over resources and people, and is accountable for outcomes. A leader may have no formal authority and still influence practice. Responsibility cannot be delegated without the authority to carry it out: telling a nurse to fix staffing without giving them control over the roster sets them up to fail. Match authority, responsibility and accountability. Practice scenario: You\'re asked to improve staffing issues but lack control over the roster. You assess the situation, escalate to management for authority, and check responsibility is matched with the power to act. You then coordinate with the team to implement changes, demonstrating how authority and accountability must align for success.',
+        ar: 'المدير يملك سلطة مفوضة على الموارد والناس ومسؤول عن النتائج. والقائد قد لا يملك سلطة رسمية ويؤثر في الممارسة. ولا تُفوَّض المسؤولية دون سلطة تنفيذها: فتكليف ممرض بإصلاح التوزيع دون منحه التحكم بالجدول يهيئه للفشل. وطابق السلطة والمسؤولية والمساءلة. سيناريو عملي: يُطلب منك تحسين مشاكل التوظيف ولكنك تفتقر إلى التحكم في جدول العمل. تقيم الوضع، وتصعد الأمر إلى الإدارة للحصول على الصلاحية، وتدعم أن المسؤولية تقترن بالقدرة على التصرف. ثم تنسق مع الفريق لتنفيذ التغييرات، موضحًا كيف يجب أن تتوافق السلطة والمساءلة لتحقيق النجاح.',
         kp: [
           'Managers hold delegated authority and accountability',
           'Leaders can influence without formal authority',
@@ -237,8 +242,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Clinical governance',
         tAr: 'الحوكمة الإكلينيكية',
-        en: 'Clinical governance is the system that makes quality everybody business: clear standards, audit, risk management, incident reporting, education and accountability for safe care. The nurse manager is accountable for the environment in which care happens: staffing, skill mix, equipment, escalation culture. Governance fails when it exists only in documents and not in the daily conversation on the ward.',
-        ar: 'الحوكمة الإكلينيكية النظام الذي يجعل الجودة مسؤولية الجميع: معايير واضحة وتدقيق وإدارة مخاطر وإبلاغ عن الحوادث وتعليم ومساءلة عن الرعاية الآمنة. والمدير التمريضي مسؤول عن البيئة التي تحدث فيها الرعاية: التوزيع ومزيج المهارات والمعدات وثقافة التصعيد. وتفشل الحوكمة حين توجد في الوثائق فقط لا في الحوار اليومي بالقسم.',
+        en: 'Clinical governance is the system that makes quality everybody business: clear standards, audit, risk management, incident reporting, education and accountability for safe care. The nurse manager is accountable for the environment in which care happens: staffing, skill mix, equipment, escalation culture. Governance fails when it exists only in documents and not in the daily conversation on the ward. Practice scenario: You observe incidents are under-reported and governance feels distant. You assess the culture, escalate concerns to the manager, and document gaps in staffing and equipment. You then teach the team about the importance of reporting and accountability, fostering a daily conversation on the ward to bring governance to life.',
+        ar: 'الحوكمة الإكلينيكية النظام الذي يجعل الجودة مسؤولية الجميع: معايير واضحة وتدقيق وإدارة مخاطر وإبلاغ عن الحوادث وتعليم ومساءلة عن الرعاية الآمنة. والمدير التمريضي مسؤول عن البيئة التي تحدث فيها الرعاية: التوزيع ومزيج المهارات والمعدات وثقافة التصعيد. وتفشل الحوكمة حين توجد في الوثائق فقط لا في الحوار اليومي بالقسم. سيناريو عملي: تلاحظ أن الحوادث غير مبلغ عنها بشكل كافٍ وأن الحوكمة تبدو بعيدة. تقيم الثقافة، وتصعد المخاوف إلى المدير، وتوثق الفجوات في التوظيف والمعدات. ثم تعلم الفريق أهمية الإبلاغ والمساءلة، وتعزز حوارًا يوميًا في القسم لجعل الحوكمة حية.',
         kp: [
           'Standards, audit, risk, incidents, education, accountability',
           'Manager accountable for staffing, skill mix and escalation culture',
@@ -253,8 +258,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Moving between the roles',
         tAr: 'الانتقال بين الدورين',
-        en: 'A new manager often keeps doing clinical work and neglects the managerial role, or swings the other way and loses touch with the ward. The balance is deliberate: protect time for planning and quality, stay visible clinically, and use the team expertise rather than proving your own. Ask for feedback early and find a mentor; management is a new skill, not a promotion for clinical excellence alone.',
-        ar: 'المدير الجديد كثيراً ما يستمر في العمل الإكلينيكي ويغفل الدور الإداري أو ينقلب فيفقد الصلة بالقسم. والتوازن مقصود: احمِ وقتاً للتخطيط والجودة وابقَ حاضراً إكلينيكياً واستخدم خبرة الفريق بدل إثبات خبرتك. واطلب التغذية الراجعة مبكراً وابحث عن مرشد؛ فالإدارة مهارة جديدة لا ترقية للتميز الإكلينيكي وحده.',
+        en: 'A new manager often keeps doing clinical work and neglects the managerial role, or swings the other way and loses touch with the ward. The balance is deliberate: protect time for planning and quality, stay visible clinically, and use the team expertise rather than proving your own. Ask for feedback early and find a mentor; management is a new skill, not a promotion for clinical excellence alone. Practice scenario: As a new manager, you find yourself neglecting planning while focusing on clinical tasks. You assess your time allocation, escalate the need for balance to your mentor, and protect time for managerial duties. You stay visible on the ward, seek feedback, and use the team\'s expertise, balancing clinical contact with your new managerial role.',
+        ar: 'المدير الجديد كثيراً ما يستمر في العمل الإكلينيكي ويغفل الدور الإداري أو ينقلب فيفقد الصلة بالقسم. والتوازن مقصود: احمِ وقتاً للتخطيط والجودة وابقَ حاضراً إكلينيكياً واستخدم خبرة الفريق بدل إثبات خبرتك. واطلب التغذية الراجعة مبكراً وابحث عن مرشد؛ فالإدارة مهارة جديدة لا ترقية للتميز الإكلينيكي وحده. سيناريو عملي: كمدير جديد، تجد نفسك تهمل التخطيط بينما تركز على المهام السريرية. تقيم توزيع وقتك، وتصعد الحاجة إلى التوازن إلى مرشدك، وتحمي الوقت للواجبات الإدارية. تظل مرئيًا في القسم، وتطلب الملاحظات، وتستخدم خبرة الفريق، موازنًا بين التواصل السريري ودورك الإداري الجديد.',
         kp: [
           'Avoid neglecting management or losing clinical contact',
           'Protect time for planning and quality; stay visible',
@@ -274,8 +279,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Vision and inspiration', 'Planning, organising, staffing and controlling', 'Personal charisma', 'Clinical procedures'],
         oAr: ['الرؤية والإلهام', 'التخطيط والتنظيم والتوظيف والرقابة', 'الكاريزما الشخصية', 'الإجراءات الإكلينيكية'],
         c: 1,
-        e: 'Order, resources and control are management work.',
-        eAr: 'النظام والموارد والرقابة عمل إداري يومي متكرر.',
+        e: 'Order, resources and control are management work. Planning, organizing, staffing, and controlling are essential for maintaining order and resources.',
+        eAr: 'النظام والموارد والرقابة عمل إداري يومي متكرر. التخطيط والتنظيم والتوظيف والرقابة ضرورية للحفاظ على النظام والموارد.',
       },
       {
         q: 'Leadership is primarily concerned with:',
@@ -283,8 +288,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Budgets', 'Direction, alignment and motivating change', 'Rota completion', 'Equipment ordering'],
         oAr: ['الميزانيات', 'الاتجاه والمواءمة وتحفيز التغيير', 'إكمال الجدول', 'طلب المعدات'],
         c: 1,
-        e: 'Leadership creates movement and commitment.',
-        eAr: 'القيادة تخلق الحركة والالتزام بالتغيير بين الفريق.',
+        e: 'Leadership creates movement and commitment. Direction, alignment, and motivating change are key to creating movement and commitment.',
+        eAr: 'القيادة تخلق الحركة والالتزام بالتغيير بين الفريق. التوجيه والمواءمة وتحفيز التغيير عناصر أساسية لخلق الحركة والالتزام.',
       },
       {
         q: 'A unit with strong management and weak leadership tends to be:',
@@ -292,8 +297,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Chaotic', 'Orderly but stagnant', 'Innovative', 'Understaffed always'],
         oAr: ['فوضوي', 'منظماً لكن راكداً', 'مبتكراً', 'ناقص العاملين دائماً'],
         c: 1,
-        e: 'Processes work but improvement and engagement stall.',
-        eAr: 'العمليات تعمل لكن التحسين والمشاركة يتوقفان عند غياب القيادة.',
+        e: 'Processes work but improvement and engagement stall. Staff follow procedures but lack direction for growth or motivation to excel.',
+        eAr: 'العمليات تعمل لكن التحسين والمشاركة يتوقفان عند غياب القيادة. يتبع الموظفون الإجراءات لكنهم يفتقرون لتوجيه النمو أو حافز التميز.',
       },
       {
         q: 'Responsibility should be delegated only with:',
@@ -301,8 +306,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['A warning', 'Matching authority and resources', 'A longer shift', 'A written apology'],
         oAr: ['تحذير', 'سلطة وموارد مناظرة', 'وردية أطول', 'اعتذار مكتوب'],
         c: 1,
-        e: 'Accountability without authority is a setup for failure.',
-        eAr: 'المساءلة بلا سلطة تهيئة للفشل وتوقع غير عادل.',
+        e: 'Accountability without authority is a setup for failure. Resources and decision-making power are essential to fulfill assigned duties.',
+        eAr: 'المساءلة بلا سلطة تهيئة للفشل وتوقع غير عادل. الموارد وسلطة اتخاذ القرار ضرورية لأداء الواجبات الموكلة.',
       },
       {
         q: 'Clinical governance includes all except:',
@@ -310,8 +315,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Audit and risk management', 'Incident reporting', 'Education and standards', 'Ignoring near misses'],
         oAr: ['التدقيق وإدارة المخاطر', 'الإبلاغ عن الحوادث', 'التعليم والمعايير', 'إغفال الحوادث الوشيكة'],
         c: 3,
-        e: 'Near misses are the cheapest source of learning.',
-        eAr: 'الحوادث الوشيكة أرخص مصدر للتعلم والتحسين في الوحدة.',
+        e: 'Near misses are the cheapest source of learning. Ignoring near misses wastes valuable opportunities to prevent future harm.',
+        eAr: 'الحوادث الوشيكة أرخص مصدر للتعلم والتحسين في الوحدة. تجاهل الحوادث الوشيكة يهدر فرصاً ثمينة لمنع الضرر المستقبلي.',
       },
       {
         q: 'A new nurse manager spends all shift on the floor doing clinical tasks. The main risk is:',
@@ -319,8 +324,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Losing clinical skill', 'Neglecting planning, quality and staff support', 'Being disliked', 'Overstaffing'],
         oAr: ['فقد المهارة الإكلينيكية', 'إغفال التخطيط والجودة ودعم العاملين', 'عدم المحبة', 'زيادة العاملين'],
         c: 1,
-        e: 'The managerial role is not optional and fails silently.',
-        eAr: 'الدور الإداري ليس اختيارياً ويفشل بصمت عند إغفاله.',
+        e: 'The managerial role is not optional and fails silently. Strategic oversight supports quality, staff development, and long-term unit success.',
+        eAr: 'الدور الإداري ليس اختيارياً ويفشل بصمت عند إغفاله. الإشراف الاستراتيجي يدعم الجودة وتطوير الفريق ونجاح الوحدة طويل الأمد.',
       },
       {
         q: 'Which statement about authority is correct?',
@@ -337,8 +342,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['National health policy', 'Staffing, skill mix and escalation culture', 'Drug licensing', 'Medical school curricula'],
         oAr: ['السياسة الصحية الوطنية', 'التوزيع ومزيج المهارات وثقافة التصعيد', 'ترخيص الأدوية', 'مناهج كليات الطب'],
         c: 1,
-        e: 'The ward environment is the manager sphere of influence.',
-        eAr: 'بيئة القسم هي نطاق تأثير المدير المباشر على الرعاية.',
+        e: 'The ward environment is the manager sphere of influence. The manager directly controls staffing levels, skill distribution, and response protocols.',
+        eAr: 'بيئة القسم هي نطاق تأثير المدير المباشر على الرعاية. يتحكم المدير مباشرة بمستويات التوظيف وتوزيع المهارات وبروتوكولات الاستجابة.',
       },
       {
         q: 'What should a new manager do first?',
@@ -346,8 +351,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Change everything', 'Understand the unit, build relationships and seek feedback', 'Reduce staff', 'Rewrite all policies'],
         oAr: ['تغيير كل شيء', 'فهم القسم وبناء العلاقات وطلب التغذية الراجعة', 'تقليل العاملين', 'إعادة كتابة كل السياسات'],
         c: 1,
-        e: 'Change without diagnosis fails and damages trust.',
-        eAr: 'التغيير دون تشخيص يفشل ويضر الثقة بالفريق وبالقائد.',
+        e: 'Change without diagnosis fails and damages trust. Rushing changes without understanding the unit\'s dynamics breeds resentment and chaos.',
+        eAr: 'التغيير دون تشخيص يفشل ويضر الثقة بالفريق وبالقائد. التسرع في التغيير دون فهم ديناميكيات الوحدة يولد الاستياء والفوضى.',
       },
       {
         q: 'Which is a leadership behaviour rather than a management task?',
@@ -364,8 +369,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Policies exist in a folder', 'Staff discuss safety openly and improvements are acted on', 'Meetings happen monthly', 'No incidents are reported'],
         oAr: ['السياسات موجودة في ملف', 'العاملون يناقشون السلامة بانفتاح والتحسينات تُنفذ', 'اجتماعات شهرية', 'لا حوادث مبلغة'],
         c: 1,
-        e: 'Silence about incidents usually means fear, not safety.',
-        eAr: 'الصمت عن الحوادث يعني الخوف عادة لا السلامة. فالإبلاغ بلا عقاب شرط التعلم.',
+        e: 'Silence about incidents usually means fear, not safety. Open discussion and action on safety issues demonstrate a healthy reporting culture.',
+        eAr: 'الصمت عن الحوادث يعني الخوف عادة لا السلامة. فالإبلاغ بلا عقاب شرط التعلم. مناقشة قضايا السلامة علناً واتخاذ إجراءات بشأنها يدل على ثقافة إبلاغ صحية.',
       },
       {
         q: 'A manager is asked to improve handover with no authority over shift times. The manager should:',
@@ -373,8 +378,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Refuse the task', 'Negotiate the authority or escalate the constraint', 'Blame the staff', 'Ignore it'],
         oAr: ['رفض المهمة', 'التفاوض على السلطة أو تصعيد العائق', 'لوم العاملين', 'إغفالها'],
         c: 1,
-        e: 'Naming the constraint prevents predictable failure.',
-        eAr: 'تسمية العائق تمنع فشلاً متوقعاً وتبني خطة بديلة.',
+        e: 'Naming the constraint prevents predictable failure. Addressing constraints directly enables realistic planning and alternative solutions.',
+        eAr: 'تسمية العائق تمنع فشلاً متوقعاً وتبني خطة بديلة. معالجة العوائق مباشرة تمكن من التخطيط الواقعي والحلول البديلة.',
       },
     ],
   },
@@ -388,8 +393,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Delegation defined',
         tAr: 'تعريف التفويض',
-        en: 'Delegation is the transfer of responsibility for performing a task to a competent person while the delegating nurse keeps accountability for the outcome. The task moves; the accountability does not. Delegation is not dumping work, and it is not assignment, which distributes the work the nurse already owns across the team. Confusing the two is how unsafe practice starts.',
-        ar: 'التفويض نقل مسؤولية أداء مهمة إلى شخص كفء مع احتفاظ الممرض المفوّض بالمساءلة عن النتيجة. فالمهمة تنتقل والمساءلة لا تنتقل. والتفويض ليس إلقاء العمل على الآخرين، وليس توزيعاً للمهام التي يملكها الممرض أصلاً على الفريق. والخلط بينهما بداية الممارسة غير الآمنة.',
+        en: 'Delegation is the transfer of responsibility for performing a task to a competent person while the delegating nurse keeps accountability for the outcome. The task moves; the accountability does not. Delegation is not dumping work, and it is not assignment, which distributes the work the nurse already owns across the team. Confusing the two is how unsafe practice starts. Practice scenario: You are a charge nurse on a busy ward. A junior nurse asks you to assign a complex wound dressing change to a healthcare assistant. You must explain that this is not delegation but dumping work, as the assistant lacks the training. You then assign the task to a competent staff nurse, retaining accountability for the outcome.',
+        ar: 'التفويض نقل مسؤولية أداء مهمة إلى شخص كفء مع احتفاظ الممرض المفوّض بالمساءلة عن النتيجة. فالمهمة تنتقل والمساءلة لا تنتقل. والتفويض ليس إلقاء العمل على الآخرين، وليس توزيعاً للمهام التي يملكها الممرض أصلاً على الفريق. والخلط بينهما بداية الممارسة غير الآمنة. سيناريو عملي: أنت ممرض مسؤول في قسم مزدحم. يطلب منك ممرض مبتدئ تكليف مساعد رعاية صحية بتغيير ضمادة معقدة. يجب أن توضح أن هذا ليس تفويضًا بل إلقاء عمل، حيث يفتقر المساعد إلى التدريب. ثم تقوم بتكليف المهمة لممرض موظف كفء، مع الاحتفاظ بالمساءلة عن النتيجة.',
         kp: [
           'Task responsibility transfers, accountability does not',
           'Delegation is not dumping work',
@@ -404,8 +409,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The five rights',
         tAr: 'الحقوق الخمسة',
-        en: 'Safe delegation rests on five rights: the right task, the right circumstance, the right person, the right direction and communication, and the right supervision and evaluation. Each right is a question the nurse answers before handing anything over. If any one fails, the delegation is unsafe even if the other four are perfect.',
-        ar: 'يقوم التفويض الآمن على خمسة حقوق: المهمة الصحيحة، والظرف الصحيح، والشخص الصحيح، والتوجيه والتواصل الصحيحان، والإشراف والتقييم الصحيحان. وكل حق سؤال يجيب عنه الممرض قبل تسليم أي شيء. وإذا فشل حق واحد صار التفويض غير آمن ولو كانت الأربعة الأخرى كاملة.',
+        en: 'Safe delegation rests on five rights: the right task, the right circumstance, the right person, the right direction and communication, and the right supervision and evaluation. Each right is a question the nurse answers before handing anything over. If any one fails, the delegation is unsafe even if the other four are perfect. Practice scenario: You consider delegating routine observations for a stable patient. You check the five rights: the task is suitable, the circumstances are stable, the person is competent, your instructions state exactly what to report, and you plan supervision and follow-up. If any right fails, you keep the task or escalate, and you document your decision.',
+        ar: 'يقوم التفويض الآمن على خمسة حقوق: المهمة الصحيحة، والظرف الصحيح، والشخص الصحيح، والتوجيه والتواصل الصحيحان، والإشراف والتقييم الصحيحان. وكل حق سؤال يجيب عنه الممرض قبل تسليم أي شيء. وإذا فشل حق واحد صار التفويض غير آمن ولو كانت الأربعة الأخرى كاملة. سيناريو عملي: تفكر في تفويض قياسات روتينية لمريض مستقر. تتحقق من الحقوق الخمسة: المهمة مناسبة، والظروف مستقرة، والشخص كفء، وتعليماتك تحدد بالضبط ما يجب الإبلاغ عنه، وتخطط للإشراف والمتابعة. وإذا فشل أي حق، تحتفظ بالمهمة أو تصعّد، وتوثق قرارك.',
         kp: [
           'Right task, circumstance, person, direction, supervision',
           'Each right is a pre-handover question',
@@ -420,8 +425,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Applying each right',
         tAr: 'تطبيق كل حق',
-        en: 'The right task is routine, predictable and within the delegatee scope. The right circumstance means the patient is stable and the setting predictable. The right person has the training, the competence and, where required, the legal authority. The right direction means clear expectations of what, when, what to report and what to do if something changes. The right supervision means follow-up, evaluation and feedback, not silence after handover.',
-        ar: 'المهمة الصحيحة روتينية ومتوقعة وداخل نطاق المفوّض إليه. والظرف الصحيح يعني استقرار المريض وتوقع الموقف. والشخص الصحيح لديه التدريب والكفاءة والصلاحية القانونية عند اللزوم. والتوجيه الصحيح يعني توقعات واضحة عن المطلوب ووقته وما يُبلَّغ عنه وما يُفعل عند التغير. والإشراف الصحيح متابعة وتقييم وتغذية راجعة لا صمتاً بعد التسليم.',
+        en: 'The right task is routine, predictable and within the delegatee scope. The right circumstance means the patient is stable and the setting predictable. The right person has the training, the competence and, where required, the legal authority. The right direction means clear expectations of what, when, what to report and what to do if something changes. The right supervision means follow-up, evaluation and feedback, not silence after handover. Practice scenario: You delegate a routine blood pressure check to a student nurse. You check the task is within their scope, the patient is stable, and you provide clear instructions on what to report. After handover, you follow up to evaluate their work and give feedback, checking the right supervision is in place.',
+        ar: 'المهمة الصحيحة روتينية ومتوقعة وداخل نطاق المفوّض إليه. والظرف الصحيح يعني استقرار المريض وتوقع الموقف. والشخص الصحيح لديه التدريب والكفاءة والصلاحية القانونية عند اللزوم. والتوجيه الصحيح يعني توقعات واضحة عن المطلوب ووقته وما يُبلَّغ عنه وما يُفعل عند التغير. والإشراف الصحيح متابعة وتقييم وتغذية راجعة لا صمتاً بعد التسليم. سيناريو عملي: تفوض فحص ضغط دم روتيني لممرض طالب. تتأكد من أن المهمة ضمن نطاق عمله، المريض مستقر، وتعطي تعليمات واضحة حول ما يجب الإبلاغ عنه. بعد التسليم، تتابع لتقييم عمله وتقدم ملاحظات، مما يدعم وجود الإشراف الصحيح.',
         kp: [
           'Routine, predictable task; stable patient',
           'Competent, authorised delegatee',
@@ -436,8 +441,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What never leaves the nurse',
         tAr: 'ما لا يخرج من يد الممرض أبداً',
-        en: 'The nursing process itself cannot be delegated: assessment, nursing diagnosis, planning, evaluation and the judgement that goes with them. Initial patient teaching, triage and any decision that needs nursing judgement stay with the nurse. The nurse may delegate data collection but not the interpretation. Handing over the interpretation is the commonest boundary error in practice.',
-        ar: 'لا يمكن تفويض العملية التمريضية نفسها: التقييم والتشخيص التمريضي والتخطيط والتقييم والحكم المرتبط بها. والتعليم الأولي للمريض والفرز وأي قرار يحتاج حكماً تمريضياً تبقى مع الممرض. ويجوز تفويض جمع البيانات لا تفسيرها. وتسليم التفسير هو أشيع خطأ في الحدود عملياً.',
+        en: 'The nursing process itself cannot be delegated: assessment, nursing diagnosis, planning, evaluation and the judgement that goes with them. Initial patient teaching, triage and any decision that needs nursing judgement stay with the nurse. The nurse may delegate data collection but not the interpretation. Handing over the interpretation is the commonest boundary error in practice. Practice scenario: A new nurse asks if they can delegate initial patient teaching to a healthcare assistant. You explain that this is not delegable, as it requires nursing judgement. You demonstrate how to delegate data collection, like recording vital signs, but emphasize that interpretation and planning remain the nurse\'s responsibility.',
+        ar: 'لا يمكن تفويض العملية التمريضية نفسها: التقييم والتشخيص التمريضي والتخطيط والتقييم والحكم المرتبط بها. والتعليم الأولي للمريض والفرز وأي قرار يحتاج حكماً تمريضياً تبقى مع الممرض. ويجوز تفويض جمع البيانات لا تفسيرها. وتسليم التفسير هو أشيع خطأ في الحدود عملياً. سيناريو عملي: يسأل ممرض جديد إذا كان يمكنه تفويض التعليم الأولي للمريض لمساعد رعاية صحية. توضح أن هذا غير قابل للتفويض، حيث يتطلب حكمًا تمريضيًا. توضح كيفية تفويض جمع البيانات، مثل تسجيل العلامات الحيوية، لكنك تؤكد أن التفسير والتخطيط يبقيان مسؤولية الممرض.',
         kp: [
           'Assessment, diagnosis, planning, evaluation stay with the nurse',
           'Data collection can be delegated, interpretation cannot',
@@ -691,8 +696,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Who the UAP is',
         tAr: 'من هو المساعد غير المرخص',
-        en: 'An unlicensed assistive person is trained to give basic care under the direction of a licensed nurse. Typical tasks include hygiene, positioning, ambulation, feeding, intake and output, routine vital signs, and simple specimen collection. The UAP does not assess, teach, plan or evaluate, and cannot give medications or perform sterile procedures unless specifically authorised by law and policy.',
-        ar: 'المساعد غير المرخص شخص مدرب على تقديم الرعاية الأساسية تحت توجيه ممرض مرخص. ومهامه المعتادة النظافة وتغيير الوضعية والمشي والتغذية والمدخلات والمخرجات والعلامات الحيوية الروتينية وجمع عينات بسيطة. ولا يقيّم ولا يعلّم ولا يخطط ولا يقيّم النتائج، ولا يعطي أدوية أو يجري إجراءات معقمة إلا إذا أجازه القانون والسياسة صراحة.',
+        en: 'An unlicensed assistive person is trained to give basic care under the direction of a licensed nurse. Typical tasks include hygiene, positioning, ambulation, feeding, intake and output, routine vital signs, and simple specimen collection. The UAP does not assess, teach, plan or evaluate, and cannot give medications or perform sterile procedures unless specifically authorised by law and policy. Practice scenario: A patient needs help with bathing and getting out of bed. You delegate hygiene and ambulation to the UAP, but keep assessing the patient\'s skin and mobility yourself. If the UAP notices a new rash, they report it to you, and you assess and escalate as needed before documenting the findings.',
+        ar: 'المساعد غير المرخص شخص مدرب على تقديم الرعاية الأساسية تحت توجيه ممرض مرخص. ومهامه المعتادة النظافة وتغيير الوضعية والمشي والتغذية والمدخلات والمخرجات والعلامات الحيوية الروتينية وجمع عينات بسيطة. ولا يقيّم ولا يعلّم ولا يخطط ولا يقيّم النتائج، ولا يعطي أدوية أو يجري إجراءات معقمة إلا إذا أجازه القانون والسياسة صراحة. سيناريو عملي: يحتاج مريض إلى مساعدة في الاستحمام والنهوض من السرير. يمكنك تفويض مهام النظافة والحركة إلى مساعد الرعاية غير المرخص، ولكن عليك تقييم حالة جلد المريض وحركته بنفسك. إذا لاحظ مساعد الرعاية طفحًا جلديًا جديدًا، فإنه يبلغك بذلك، وتقوم أنت بتقييم الحالة وتصعيدها حسب الحاجة قبل توثيق النتائج.',
         kp: [
           'Trained for basic care under licensed direction',
           'Hygiene, mobility, feeding, routine vital signs',
@@ -707,8 +712,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Choosing what to hand over',
         tAr: 'اختيار ما يُسلَّم',
-        en: 'Delegate tasks that are routine, have a predictable outcome and carry low risk if the patient condition changes. Keep tasks that need judgement, teaching, sterile technique or rapid clinical response. A useful test is to ask what could go wrong and whether the UAP could recognise and act on it. If the answer is no, the task stays with the nurse.',
-        ar: 'فوّض المهام الروتينية ذات النتيجة المتوقعة والمخاطر المنخفضة إذا تغيرت حالة المريض. واحتفظ بالمهام التي تحتاج حكماً أو تعليماً أو تقنية معقمة أو استجابة إكلينيكية سريعة. والاختبار المفيد أن تسأل ما قد يخطئ وهل يستطيع المساعد تمييزه والتصرف حياله. فإن كانت الإجابة لا بقيت المهمة مع الممرض.',
+        en: 'Delegate tasks that are routine, have a predictable outcome and carry low risk if the patient condition changes. Keep tasks that need judgement, teaching, sterile technique or rapid clinical response. A useful test is to ask what could go wrong and whether the UAP could recognise and act on it. If the answer is no, the task stays with the nurse. Practice scenario: You need to delegate routine vital signs but keep the assessment of a patient with fluctuating blood pressure. You ask the UAP if they can recognize signs of hypotension, and when they say no, you keep that task. You delegate routine vitals but assess and escalate any abnormalities yourself before documenting.',
+        ar: 'فوّض المهام الروتينية ذات النتيجة المتوقعة والمخاطر المنخفضة إذا تغيرت حالة المريض. واحتفظ بالمهام التي تحتاج حكماً أو تعليماً أو تقنية معقمة أو استجابة إكلينيكية سريعة. والاختبار المفيد أن تسأل ما قد يخطئ وهل يستطيع المساعد تمييزه والتصرف حياله. فإن كانت الإجابة لا بقيت المهمة مع الممرض. سيناريو عملي: تحتاج إلى تفويض قياس العلامات الحيوية الروتينية، ولكن عليك الاحتفاظ بتقييم مريض يعاني من تقلبات في ضغط الدم. تسأل مساعد الرعاية غير المرخص إذا كان يستطيع التعرف على علامات انخفاض ضغط الدم، وعندما يجيب بالنفي، تحتفظ بهذه المهمة. يمكنك تفويض قياس العلامات الحيوية الروتينية، ولكن عليك تقييم أي حالات شاذة وتصعيدها بنفسك قبل التوثيق.',
         kp: [
           'Routine, predictable, low risk if condition changes',
           'Keep judgement, teaching, sterile and rapid response tasks',
@@ -723,8 +728,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Supervising and giving feedback',
         tAr: 'الإشراف والتغذية الراجعة',
-        en: 'Supervision is active. The nurse checks that delegated care is done, done correctly and documented, and gives feedback promptly. If a UAP reports something abnormal, the nurse assesses the patient rather than accepting the report as an assessment. Supervision also means protecting the UAP from tasks beyond their role when staffing pressure pushes work downhill.',
-        ar: 'الإشراف فعّال. يتحقق الممرض من أداء الرعاية المفوّضة وصحتها وتوثيقها ويعطي تغذية راجعة سريعة. وإذا أبلغ المساعد عن أمر غير طبيعي قيّم الممرض المريض ولا يقبل التقرير كتقييم. والإشراف يعني أيضاً حماية المساعد من مهام خارج دوره حين يدفع نقص العاملين العمل نزولاً.',
+        en: 'Supervision is active. The nurse checks that delegated care is done, done correctly and documented, and gives feedback promptly. If a UAP reports something abnormal, the nurse assesses the patient rather than accepting the report as an assessment. Supervision also means protecting the UAP from tasks beyond their role when staffing pressure pushes work downhill. Practice scenario: A UAP reports a patient\'s blood pressure is lower than usual. You assess the patient directly instead of accepting the report as an assessment. You verify the UAP documented the vital signs correctly and give feedback. If the patient\'s condition worsens, you escalate and protect the UAP from tasks beyond their role.',
+        ar: 'الإشراف فعّال. يتحقق الممرض من أداء الرعاية المفوّضة وصحتها وتوثيقها ويعطي تغذية راجعة سريعة. وإذا أبلغ المساعد عن أمر غير طبيعي قيّم الممرض المريض ولا يقبل التقرير كتقييم. والإشراف يعني أيضاً حماية المساعد من مهام خارج دوره حين يدفع نقص العاملين العمل نزولاً. سيناريو عملي: يبلغ مساعد الرعاية غير المرخص عن انخفاض ضغط دم المريض عن المعتاد. تقوم بتقييم المريض مباشرة بدلاً من قبول التقرير كتقييم. تتحقق من توثيق مساعد الرعاية للعلامات الحيوية بشكل صحيح وتقدم له ملاحظات. إذا ساءت حالة المريض، تقوم بالتصعيد وحماية مساعد الرعاية من المهام التي تتجاوز دوره.',
         kp: [
           'Verify the care was done, correctly, and documented',
           'An abnormal report triggers nurse assessment',
@@ -739,8 +744,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Pressure and unsafe delegation',
         tAr: 'الضغط والتفويض غير الآمن',
-        en: 'Short staffing is the commonest driver of unsafe delegation. Common errors are asking a UAP to give a medication, do a dressing change, teach a patient or "just check" a deteriorating patient. The UAP may also refuse a task they feel unprepared for, and that refusal is legitimate. The nurse should not retaliate but should reassess competence and circumstance, and escalate the staffing problem.',
-        ar: 'نقص العاملين أشيع دافع للتفويض غير الآمن. والأخطاء الشائعة أن يُطلب من المساعد إعطاء دواء أو تغيير ضماد أو تعليم مريض أو "مجرد التحقق" من مريض متدهور. وقد يرفض المساعد مهمة لا يشعر بالاستعداد لها، والرفض مشروع. ولا ينتقم الممرض بل يعيد تقييم الكفاءة والظرف ويصعّد مشكلة العاملين.',
+        en: 'Short staffing is the commonest driver of unsafe delegation. Common errors are asking a UAP to give a medication, do a dressing change, teach a patient or "just check" a deteriorating patient. The UAP may also refuse a task they feel unprepared for, and that refusal is legitimate. The nurse should not retaliate but should reassess competence and circumstance, and escalate the staffing problem. Practice scenario: During a busy shift, a UAP refuses to give a medication, saying they\'re not trained. You don\'t retaliate but reassess the situation and escalate the staffing issue. You check swallowing safety, then delegate feeding only if it is safe to do so and check the UAP\'s refusal is respected, keeping medication administration within your scope.',
+        ar: 'نقص العاملين أشيع دافع للتفويض غير الآمن. والأخطاء الشائعة أن يُطلب من المساعد إعطاء دواء أو تغيير ضماد أو تعليم مريض أو "مجرد التحقق" من مريض متدهور. وقد يرفض المساعد مهمة لا يشعر بالاستعداد لها، والرفض مشروع. ولا ينتقم الممرض بل يعيد تقييم الكفاءة والظرف ويصعّد مشكلة العاملين. سيناريو عملي: أثناء نوبة عمل مزدحمة، يرفض مساعد التمريض غير المرخص إعطاء دواء، قائلاً إنه غير مدرب على ذلك. لا ترد بالمثل ولكن تعيد تقييم الموقف وتصعد قضية نقص الموظفين. تتحقق من سلامة البلع، ثم تفوض عملية التغذية فقط إذا كانت آمنة للقيام بذلك وتتأكد من احترام رفض مساعد التمريض، مع الحفاظ على إدارة الدواء ضمن نطاق عملك.',
         kp: [
           'Short staffing drives unsafe delegation',
           'Medication, dressings, teaching are out of role',
@@ -994,8 +999,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Supervision is a process',
         tAr: 'الإشراف عملية',
-        en: 'Supervision runs through the whole shift, not once at handover. It has four parts: setting expectations before the task, monitoring while it happens, evaluating the result, and giving feedback. Monitoring can be direct observation, checking documentation or asking the patient. The nurse decides how close the supervision must be from the risk of the task and the competence of the person.',
-        ar: 'الإشراف يمتد عبر الوردية كلها لا مرة عند التسليم. وله أربعة أجزاء: وضع التوقعات قبل المهمة، والمراقبة أثناءها، وتقييم النتيجة، وتقديم التغذية الراجعة. وقد تكون المراقبة ملاحظة مباشرة أو مراجعة توثيق أو سؤال المريض. ويحدد الممرض قرب الإشراف من خطورة المهمة وكفاءة الشخص.',
+        en: 'Supervision runs through the whole shift, not once at handover. It has four parts: setting expectations before the task, monitoring while it happens, evaluating the result, and giving feedback. Monitoring can be direct observation, checking documentation or asking the patient. The nurse decides how close the supervision must be from the risk of the task and the competence of the person. Practice scenario: You are supervising a nursing assistant with a new patient admission. Before the task, you explain the admission process and your expectations for documentation. During the admission, you observe the assistant struggling with the electronic health record. After the task, you evaluate the documentation together and provide feedback on improving accuracy. You decide to monitor future admissions more closely until the assistant demonstrates consistent competence.',
+        ar: 'الإشراف يمتد عبر الوردية كلها لا مرة عند التسليم. وله أربعة أجزاء: وضع التوقعات قبل المهمة، والمراقبة أثناءها، وتقييم النتيجة، وتقديم التغذية الراجعة. وقد تكون المراقبة ملاحظة مباشرة أو مراجعة توثيق أو سؤال المريض. ويحدد الممرض قرب الإشراف من خطورة المهمة وكفاءة الشخص. سيناريو عملي: أنت تشرف على مساعد تمريض مع مريض جديد. قبل المهمة، تشرح عملية القبول وتوقعاتك للتوثيق. أثناء القبول، تلاحظ أن المساعد يواجه صعوبة مع السجل الصحي الإلكتروني. بعد المهمة، تقيم التوثيق معًا وتقدم تعليقات حول تحسين الدقة. تقرر مراقبة عمليات القبول المستقبلية عن كثب حتى يظهر المساعد كفاءة متسقة.',
         kp: [
           'Expectations, monitoring, evaluation, feedback',
           'Direct observation, chart checks or asking the patient',
@@ -1010,8 +1015,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Accountability in law and policy',
         tAr: 'المساءلة قانوناً وسياسة',
-        en: 'The licensed nurse is accountable to the regulator, the employer and the patient. Accountability cannot be handed to an unlicensed worker, and a physician order does not transfer it either. If the nurse accepts an assignment that cannot be staffed safely, the nurse must document and escalate through the chain of command rather than absorb the risk silently.',
-        ar: 'الممرض المرخص مساءل أمام الجهة المنظمة وجهة العمل والمريض. ولا يمكن تسليم المساءلة لعامل غير مرخص، ولا ينقلها الأمر الطبي أيضاً. وإذا قبل الممرض تكليفاً لا يمكن تأديته بأمان وجب عليه التوثيق والتصعيد عبر سلسلة القيادة لا استيعاب المخاطرة بصمت.',
+        en: 'The licensed nurse is accountable to the regulator, the employer and the patient. Accountability cannot be handed to an unlicensed worker, and a physician order does not transfer it either. If the nurse accepts an assignment that cannot be staffed safely, the nurse must document and escalate through the chain of command rather than absorb the risk silently. Practice scenario: A physician asks an unlicensed assistant to perform a complex wound dressing without supervision. You pause the assignment, assess the patient and wound, and escalate to the charge nurse and physician with the specific risk. You arrange a licensed, competent nurse for the task and document the concern and outcome.',
+        ar: 'الممرض المرخص مساءل أمام الجهة المنظمة وجهة العمل والمريض. ولا يمكن تسليم المساءلة لعامل غير مرخص، ولا ينقلها الأمر الطبي أيضاً. وإذا قبل الممرض تكليفاً لا يمكن تأديته بأمان وجب عليه التوثيق والتصعيد عبر سلسلة القيادة لا استيعاب المخاطرة بصمت. سيناريو عملي: يطلب طبيب من مساعد غير مرخص إجراء ضماد جرح معقد دون إشراف. توقف التكليف، وتقيّم المريض والجرح، وتصعّد الأمر إلى الممرض المسؤول والطبيب مع بيان الخطر المحدد. ترتب ممرضاً مرخصاً وكفئاً للمهمة وتوثق القلق والنتيجة.',
         kp: [
           'Accountable to regulator, employer and patient',
           'Accountability cannot be transferred, even by order',
@@ -1026,8 +1031,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Escalation and the chain of command',
         tAr: 'التصعيد وسلسلة القيادة',
-        en: 'Escalation is a clinical skill. When a concern is not acted on, the nurse moves up the chain of command: charge nurse, nurse manager, supervisor, on-call administrator. Escalation should state the concern, the evidence, the action already taken and the help needed. Documenting each step protects the patient and the nurse, and repeated failure to escalate is a recognised contributor to harm events.',
-        ar: 'التصعيد مهارة إكلينيكية. وعندما لا يُستجاب للقلق ينتقل الممرض صعوداً في سلسلة القيادة: قائدة الوردية فمدير التمريض فالمشرف فالمسؤول المناوب. ويجب أن يذكر التصعيد القلق ودليله والإجراء المتخذ والمساعدة المطلوبة. وتوثيق كل خطوة يحمي المريض والممرض، وفشل التصعيد المتكرر سبب معروف لأحداث الضرر.',
+        en: 'Escalation is a clinical skill. When a concern is not acted on, the nurse moves up the chain of command: charge nurse, nurse manager, supervisor, on-call administrator. Escalation should state the concern, the evidence, the action already taken and the help needed. Documenting each step protects the patient and the nurse, and repeated failure to escalate is a recognised contributor to harm events. Practice scenario: You notice a medication error in a patient\'s chart. You assess the patient first, stop further doses if needed, and notify the prescriber and pharmacy, then complete the incident report. If the charge nurse dismisses your concern, you escalate through the chain of command, documenting each step and the patient\'s condition.',
+        ar: 'التصعيد مهارة إكلينيكية. وعندما لا يُستجاب للقلق ينتقل الممرض صعوداً في سلسلة القيادة: قائدة الوردية فمدير التمريض فالمشرف فالمسؤول المناوب. ويجب أن يذكر التصعيد القلق ودليله والإجراء المتخذ والمساعدة المطلوبة. وتوثيق كل خطوة يحمي المريض والممرض، وفشل التصعيد المتكرر سبب معروف لأحداث الضرر. سيناريو عملي: تلاحظ خطأ دوائياً في ملف مريض. تقيّم المريض أولاً، وتوقف الجرعات التالية عند الحاجة، وتبلغ الواصف والصيدلية، ثم تكمل تقرير الحادثة. وإذا تجاهل الممرض المسؤول قلقك، تصعّد عبر سلسلة القيادة، موثقاً كل خطوة وحالة المريض.',
         kp: [
           'Move up: charge nurse, manager, supervisor, administrator',
           'State concern, evidence, action taken, help needed',
@@ -1042,8 +1047,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'When supervision exposes a gap',
         tAr: 'حين يكشف الإشراف فجوة',
-        en: 'Supervision sometimes shows that the delegatee lacks competence or that the system set them up to fail. The response is neither silence nor punishment: stop unsafe practice, make the patient safe, retrain or reassign, and report through the incident system so the cause is fixed. A just response separates human error from reckless behaviour and asks what made the error possible.',
-        ar: 'يكشف الإشراف أحياناً أن المفوّض إليه يفتقر للكفاءة أو أن النظام هيأه للفشل. والاستجابة ليست صمتاً ولا عقاباً: أوقف الممارسة غير الآمنة وأمّن المريض وأعد التدريب أو أعد التوزيع وأبلغ عبر نظام الحوادث ليُصلح السبب. والاستجابة العادلة تفصل الخطأ البشري عن السلوك المتهور وتسأل ما الذي جعل الخطأ ممكناً.',
+        en: 'Supervision sometimes shows that the delegatee lacks competence or that the system set them up to fail. The response is neither silence nor punishment: stop unsafe practice, make the patient safe, retrain or reassign, and report through the incident system so the cause is fixed. A just response separates human error from reckless behaviour and asks what made the error possible. Practice scenario: During supervision you see a nursing assistant give a medication incorrectly. You stop further administration, assess the patient, and escalate to the prescriber and pharmacy for advice. You report the incident, support honest disclosure through the proper process, and arrange retraining and clearer instructions before the assistant resumes related tasks.',
+        ar: 'يكشف الإشراف أحياناً أن المفوّض إليه يفتقر للكفاءة أو أن النظام هيأه للفشل. والاستجابة ليست صمتاً ولا عقاباً: أوقف الممارسة غير الآمنة وأمّن المريض وأعد التدريب أو أعد التوزيع وأبلغ عبر نظام الحوادث ليُصلح السبب. والاستجابة العادلة تفصل الخطأ البشري عن السلوك المتهور وتسأل ما الذي جعل الخطأ ممكناً. سيناريو عملي: أثناء الإشراف ترى مساعد تمريض يعطي دواءً بشكل خاطئ. توقف الإعطاء الإضافي، وتقيّم المريض، وتصعّد إلى الواصف والصيدلية للمشورة. تبلغ عن الحادثة، وتدعم الإفصاح الصادق عبر العملية الصحيحة، وترتب إعادة تدريب وتعليمات أوضح قبل استئناف المساعد مهام مشابهة.',
         kp: [
           'Stop unsafe practice and make the patient safe first',
           'Retrain, reassign, report through the incident system',
@@ -1297,8 +1302,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Stages of team development',
         tAr: 'مراحل تطور الفريق',
-        en: 'Teams move through forming, storming, norming, performing and later adjourning. Forming is polite and uncertain; storming brings conflict over roles and power; norming settles shared rules; performing is focused on the work; adjourning closes the group. Knowing the stage stops a leader from treating normal storming as failure and from expecting performance too early.',
-        ar: 'تمر الفرق بمراحل التكوين والعصف والتقنين والأداء ثم الانفضاض. فالتكوين مهذب وغير محدد، والعصف يجلب صراعاً على الأدوار والسلطة، والتقنين يستقر على قواعد مشتركة، والأداء يتركز على العمل، والانفضاض ينهي المجموعة. ومعرفة المرحلة تمنع القائد من اعتبار العصف الطبيعي فشلاً ومن توقع الأداء مبكراً.',
+        en: 'Teams move through forming, storming, norming, performing and later adjourning. Forming is polite and uncertain; storming brings conflict over roles and power; norming settles shared rules; performing is focused on the work; adjourning closes the group. Knowing the stage stops a leader from treating normal storming as failure and from expecting performance too early. Practice scenario: You notice tension rising in your new team, with arguments over tasks and credit. Recognizing this as the storming stage, you assess if patient care is at risk, then escalate to your manager for support. After checking safety, you document the conflicts and later teach the team about the stages of development, emphasizing that this friction is normal and temporary.',
+        ar: 'تمر الفرق بمراحل التكوين والعصف والتقنين والأداء ثم الانفضاض. فالتكوين مهذب وغير محدد، والعصف يجلب صراعاً على الأدوار والسلطة، والتقنين يستقر على قواعد مشتركة، والأداء يتركز على العمل، والانفضاض ينهي المجموعة. ومعرفة المرحلة تمنع القائد من اعتبار العصف الطبيعي فشلاً ومن توقع الأداء مبكراً. سيناريو عملي: تلاحظ توترًا متزايدًا في فريقك الجديد، مع جدال حول المهام والفضل. بعد التعرف على هذه المرحلة كمرحلة العاصفة، تقيّم ما إذا كانت رعاية المريض في خطر، ثم تصعّد الأمر إلى مديرك للحصول على الدعم. بعد دعم السلامة، توثق النزاعات، ثم تشرح للفريق لاحقًا مراحل التطوير، مؤكدًا أن هذا الاحتكاك طبيعي ومؤقت.',
         kp: [
           'Forming, storming, norming, performing, adjourning',
           'Storming is a normal stage, not failure',
@@ -1313,8 +1318,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What effective teams share',
         tAr: 'ما تشترك فيه الفرق الفعّالة',
-        en: 'Effective clinical teams share a clear purpose, defined roles, mutual trust, psychological safety and closed-loop communication. Psychological safety is the belief that speaking up will not be punished, and it is the strongest predictor of safety behaviour. Closed-loop communication means the receiver repeats back the message, so a request cannot quietly disappear.',
-        ar: 'تتشترك الفرق الإكلينيكية الفعّالة في هدف واضح وأدوار محددة وثقة متبادلة وأمان نفسي وتواصل مغلق الحلقة. والأمان النفسي هو الاعتقاد بأن التحدث لن يُعاقب، وهو أقوى منبئ بسلوك السلامة. والتواصل مغلق الحلقة يعني أن يعيد المتلقي الرسالة، فلا يضيع طلب بصمت.',
+        en: 'Effective clinical teams share a clear purpose, defined roles, mutual trust, psychological safety and closed-loop communication. Psychological safety is the belief that speaking up will not be punished, and it is the strongest predictor of safety behaviour. Closed-loop communication means the receiver repeats back the message, so a request cannot quietly disappear. Practice scenario: During a shift, a junior nurse hesitates to report a medication error, fearing blame. You assess the patient, notify the prescriber and pharmacy, complete the incident report, and escalate to the charge nurse. Later, you teach the team about psychological safety, encouraging open communication, and model closed-loop communication by repeating back a colleague\'s request to confirm understanding.',
+        ar: 'تتشترك الفرق الإكلينيكية الفعّالة في هدف واضح وأدوار محددة وثقة متبادلة وأمان نفسي وتواصل مغلق الحلقة. والأمان النفسي هو الاعتقاد بأن التحدث لن يُعاقب، وهو أقوى منبئ بسلوك السلامة. والتواصل مغلق الحلقة يعني أن يعيد المتلقي الرسالة، فلا يضيع طلب بصمت. سيناريو عملي: أثناء نوبة عمل، يتردد ممرض مبتدئ في الإبلاغ عن خطأ في الدواء، خوفاً من اللوم. تقيم حالة المريض، وتخطر الطبيب المختص والصيدلية، وتكمل تقرير الحادث، وتصعد الأمر إلى الممرض المسؤول. لاحقاً، تعلم الفريق حول الأمان النفسي، وتشجع التواصل المفتوح، وتطبق التواصل المغلق من خلال تكرار طلب الزميل للتأكد من الفهم.',
         kp: [
           'Purpose, roles, trust, psychological safety',
           'Psychological safety predicts speaking up',
@@ -1329,8 +1334,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Roles, handover and shared mental models',
         tAr: 'الأدوار والتسليم والنماذج الذهنية المشتركة',
-        en: 'A team needs each member to know who is doing what, and a shared mental model of the patient plan. Structured handover tools such as SBAR and briefings build that model quickly. Team briefings at the start of a shift and debriefings at the end reduce omissions, surface concerns early and let the team learn together.',
-        ar: 'يحتاج الفريق أن يعرف كل عضو من يفعل ماذا، وأن يملك نموذجاً ذهنياً مشتركاً لخطة المريض. وأدوات التسليم المنظمة مثل SBAR والإحاطات تبني هذا النموذج سريعاً. وإحاطة الفريق في بداية الوردية والمراجعة في نهايتها تقللان الإغفال وتكشفان القلق مبكراً وتتيحان للفريق التعلم معاً.',
+        en: 'A team needs each member to know who is doing what, and a shared mental model of the patient plan. Structured handover tools such as SBAR and briefings build that model quickly. Team briefings at the start of a shift and debriefings at the end reduce omissions, surface concerns early and let the team learn together. Practice scenario: At shift change, you realize a critical task was missed due to unclear roles. You assess the patient\'s condition, escalate to the team lead if needed, and document the omission. Later, you teach the team about the importance of clear roles and shared mental models, and practice SBAR handovers to improve communication and coordination.',
+        ar: 'يحتاج الفريق أن يعرف كل عضو من يفعل ماذا، وأن يملك نموذجاً ذهنياً مشتركاً لخطة المريض. وأدوات التسليم المنظمة مثل SBAR والإحاطات تبني هذا النموذج سريعاً. وإحاطة الفريق في بداية الوردية والمراجعة في نهايتها تقللان الإغفال وتكشفان القلق مبكراً وتتيحان للفريق التعلم معاً. سيناريو عملي: في تغيير النوبة، تدرك أن مهمة حرجة فُقدت بسبب أدوار غير واضحة. تقيّم حالة المريض، وتصعّد الأمر إلى قائد الفريق إذا لزم الأمر، وتوثق الإغفال. لاحقًا، تشرح للفريق أهمية الأدوار الواضحة والنماذج الذهنية المشتركة، وتمارس عمليات تسليم SBAR لتحسين التواصل والتنسيق.',
         kp: [
           'Everyone knows who does what',
           'SBAR and briefings build a shared mental model',
@@ -1345,8 +1350,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Leadership behaviours that build teams',
         tAr: 'سلوكيات قيادية تبني الفرق',
-        en: 'Leaders build teams by being consistent, crediting the team rather than themselves, protecting time for learning and inviting dissent. Recognising good work in public and correcting in private strengthens trust. Modelling vulnerability, such as admitting uncertainty or a mistake, gives others permission to speak up and turns silence into safety.',
-        ar: 'يبني القائد الفريق بالثبات ونسبة الإنجاز للفريق لا لنفسه وحماية وقت التعلم ودعوة الرأي المخالف. والتقدير العلني للعمل الجيد والتصحيح على انفراد يقويان الثقة. وإظهار القائد لقابليته للتأثر كالاعتراف بعدم اليقين أو بخطأ يمنح الآخرين إذناً بالتحدث ويحول الصمت إلى سلامة.',
+        en: 'Leaders build teams by being consistent, crediting the team rather than themselves, protecting time for learning and inviting dissent. Recognising good work in public and correcting in private strengthens trust. Modelling vulnerability, such as admitting uncertainty or a mistake, gives others permission to speak up and turns silence into safety. Practice scenario: A team member makes a minor error, and you notice others are hesitant to speak up. You assess the situation, check patient safety, and document the incident. Later, you praise the team member for their honesty in private, and in the next briefing, you model vulnerability by admitting a past mistake, encouraging open dialogue and learning.',
+        ar: 'يبني القائد الفريق بالثبات ونسبة الإنجاز للفريق لا لنفسه وحماية وقت التعلم ودعوة الرأي المخالف. والتقدير العلني للعمل الجيد والتصحيح على انفراد يقويان الثقة. وإظهار القائد لقابليته للتأثر كالاعتراف بعدم اليقين أو بخطأ يمنح الآخرين إذناً بالتحدث ويحول الصمت إلى سلامة. سيناريو عملي: يرتكب أحد أعضاء الفريق خطأً بسيطًا، وتلاحظ تردد الآخرين في التحدث. تقيّم الموقف، وتدعم سلامة المريض، وتوثق الحادث. لاحقًا، تثني على عضو الفريق لصراحته في الخاص، وفي الإحاطة التالية، تُظهر الضعف من خلال الاعتراف بخطأ سابق، مشجعًا الحوار المفتوح والتعلم.',
         kp: [
           'Consistency, credit the team, protect learning time',
           'Praise in public, correct in private',
@@ -1600,8 +1605,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Conflict is normal',
         tAr: 'الصراع أمر طبيعي',
-        en: 'Conflict in clinical teams is normal and often useful. It arises from differences in goals, values, information, roles or resources, and from stress and fatigue. Task conflict about the work can improve decisions; relationship conflict about people damages trust. The leader aim is not to remove conflict but to keep it about the problem.',
-        ar: 'الصراع في الفرق الإكلينيكية طبيعي ومفيد غالباً. وينشأ من اختلاف الأهداف والقيم والمعلومات والأدوار أو الموارد، ومن الضغط والإجهاد. وصراع المهمة حول العمل قد يحسّن القرارات، وصراع العلاقة حول الأشخاص يضر بالثقة. وهدف القائد ليس إزالة الصراع بل إبقاءه حول المشكلة.',
+        en: 'Conflict in clinical teams is normal and often useful. It arises from differences in goals, values, information, roles or resources, and from stress and fatigue. Task conflict about the work can improve decisions; relationship conflict about people damages trust. The leader aim is not to remove conflict but to keep it about the problem. Practice scenario: You notice tension between two nurses over patient discharge plans. One prioritizes efficiency, the other family readiness. You assess the conflict as task-focused, not personal. You facilitate a discussion on the patient\'s needs, helping them find a solution that balances speed and support, improving the decision without damaging trust.',
+        ar: 'الصراع في الفرق الإكلينيكية طبيعي ومفيد غالباً. وينشأ من اختلاف الأهداف والقيم والمعلومات والأدوار أو الموارد، ومن الضغط والإجهاد. وصراع المهمة حول العمل قد يحسّن القرارات، وصراع العلاقة حول الأشخاص يضر بالثقة. وهدف القائد ليس إزالة الصراع بل إبقاءه حول المشكلة. سيناريو عملي: تلاحظ توترًا بين ممرضتين حول خطط خروج المريض. إحداهما تركز على الكفاءة، والأخرى على جاهزية العائلة. تقيّم النزاع على أنه مرتبط بالمهمة، وليس شخصيًا. تسهّل نقاشًا حول احتياجات المريض، مما يساعدهما على إيجاد حل يوازن بين السرعة والدعم، ويحسّن القرار دون الإضرار بالثقة.',
         kp: [
           'Conflict comes from goals, values, roles, resources, stress',
           'Task conflict can improve decisions',
@@ -1616,8 +1621,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Five approaches',
         tAr: 'خمسة أساليب',
-        en: 'People handle conflict by competing, avoiding, accommodating, compromising or collaborating. Competing suits emergencies and safety. Avoiding suits trivial or cooling-off moments. Accommodating preserves a relationship when the issue matters little. Compromising splits the difference quickly. Collaborating seeks a solution that meets both needs and is best for important, long-term issues.',
-        ar: 'يتعامل الناس مع الصراع بالمنافسة أو التجنب أو التكيّف أو التسوية أو التعاون. فالمنافسة تناسب الطوارئ والسلامة. والتجنب يناسب الأمور التافهة أو لحظات التهدئة. والتكيّف يحفظ العلاقة عندما تكون المسألة قليلة الأهمية. والتسوية تقسم الفرق سريعاً. والتعاون يبحث عن حل يلبي الحاجتين وهو الأفضل للمسائل المهمة طويلة الأمد.',
+        en: 'People handle conflict by competing, avoiding, accommodating, compromising or collaborating. Competing suits emergencies and safety. Avoiding suits trivial or cooling-off moments. Accommodating preserves a relationship when the issue matters little. Compromising splits the difference quickly. Collaborating seeks a solution that meets both needs and is best for important, long-term issues. Practice scenario: During a busy shift, a nurse insists on following a strict protocol, while another suggests a quicker method. You recognize this as a task conflict. You choose to collaborate, discussing both approaches to find a safe, efficient solution that meets the immediate need and respects long-term standards.',
+        ar: 'يتعامل الناس مع الصراع بالمنافسة أو التجنب أو التكيّف أو التسوية أو التعاون. فالمنافسة تناسب الطوارئ والسلامة. والتجنب يناسب الأمور التافهة أو لحظات التهدئة. والتكيّف يحفظ العلاقة عندما تكون المسألة قليلة الأهمية. والتسوية تقسم الفرق سريعاً. والتعاون يبحث عن حل يلبي الحاجتين وهو الأفضل للمسائل المهمة طويلة الأمد. سيناريو عملي: أثناء نوبة عمل مزدحمة، يصر ممرض على اتباع بروتوكول صارم، بينما يقترح آخر طريقة أسرع. تدرك أن هذا نزاع مرتبط بالمهمة. تختار التعاون، وتناقش كلا النهجين لإيجاد حل آمن وفعال يلبي الحاجة الفورية ويحترم المعايير طويلة المدى.',
         kp: [
           'Compete, avoid, accommodate, compromise, collaborate',
           'Compete for safety and emergencies',
@@ -1632,8 +1637,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'A structured conversation',
         tAr: 'محادثة منظمة',
-        en: 'A useful sequence is: agree a time and place, state the issue factually without blame, invite the other view, find shared interests, generate options, agree an action and a review date. Using "I noticed" rather than "you always" reduces defensiveness. Separate the person from the problem, and keep the conversation about behaviour and its effect.',
-        ar: 'تسلسل مفيد: اتفق على وقت ومكان، واذكر المسألة بحقائق دون لوم، وادعُ للرأي الآخر، وابحث عن المصالح المشتركة، وولّد خيارات، واتفق على إجراء وتاريخ مراجعة. واستخدام "لاحظت" بدلاً من "أنت دائماً" يقلل الدفاعية. وافصل الشخص عن المشكلة وأبقِ الحوار حول السلوك وأثره.',
+        en: 'A useful sequence is: agree a time and place, state the issue factually without blame, invite the other view, find shared interests, generate options, agree an action and a review date. Using "I noticed" rather than "you always" reduces defensiveness. Separate the person from the problem, and keep the conversation about behaviour and its effect. Practice scenario: Two team members disagree over medication administration timing. You arrange a private meeting, start with facts, and invite their perspectives. You identify the shared goal of patient safety, generate options, and agree on a revised schedule with a follow-up date to check effectiveness.',
+        ar: 'تسلسل مفيد: اتفق على وقت ومكان، واذكر المسألة بحقائق دون لوم، وادعُ للرأي الآخر، وابحث عن المصالح المشتركة، وولّد خيارات، واتفق على إجراء وتاريخ مراجعة. واستخدام "لاحظت" بدلاً من "أنت دائماً" يقلل الدفاعية. وافصل الشخص عن المشكلة وأبقِ الحوار حول السلوك وأثره. سيناريو عملي: يختلف عضوان في الفريق حول توقيت إعطاء الدواء. ترتب اجتماعًا خاصًا، تبدأ بالحقائق، وتدعو إلى وجهات نظرهما. تحدد الهدف المشترك المتمثل في سلامة المريض، وتولد خيارات، وتتفق على جدول زمني منقح مع موعد متابعة لدعم الفعالية.',
         kp: [
           'Facts first, no blame, invite the other view',
           'Find shared interests, then options',
@@ -1648,8 +1653,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'When conflict becomes unsafe',
         tAr: 'حين يصبح الصراع غير آمن',
-        en: 'Some conflict crosses a line: aggression, threats, discrimination, bullying or sabotage of care. These are not communication problems to be smoothed over. The nurse protects patients and staff, documents what happened, and reports through the formal channel. Repeated incivility is linked to errors, staff turnover and worse patient outcomes, so it is a safety issue, not a personality clash.',
-        ar: 'بعض الصراع يتجاوز الحد: العدوان والتهديد والتمييز والتنمر أو تخريب الرعاية. وهذه ليست مشكلات تواصل تُلطَّف. فيحمي الممرض المرضى والموظفين ويوثق ما حدث ويبلغ عبر القناة الرسمية. ويرتبط عدم اللباقة المتكرر بالأخطاء ودوران الموظفين وسوء نتائج المرضى، فهو مسألة سلامة لا خلاف شخصيات.',
+        en: 'Some conflict crosses a line: aggression, threats, discrimination, bullying or sabotage of care. These are not communication problems to be smoothed over. The nurse protects patients and staff, documents what happened, and reports through the formal channel. Repeated incivility is linked to errors, staff turnover and worse patient outcomes, so it is a safety issue, not a personality clash. Practice scenario: You witness a nurse raising their voice and making derogatory comments to a colleague. You immediately protect the colleague, document the incident, and report it formally. You emphasize that such behavior is a safety issue, not a personal clash, and follow up to check a supportive environment.',
+        ar: 'بعض الصراع يتجاوز الحد: العدوان والتهديد والتمييز والتنمر أو تخريب الرعاية. وهذه ليست مشكلات تواصل تُلطَّف. فيحمي الممرض المرضى والموظفين ويوثق ما حدث ويبلغ عبر القناة الرسمية. ويرتبط عدم اللباقة المتكرر بالأخطاء ودوران الموظفين وسوء نتائج المرضى، فهو مسألة سلامة لا خلاف شخصيات. سيناريو عملي: تشهد ممرضًا يرفع صوته ويدلي بتعليقات مهينة لزميل. تقوم على الفور بحماية الزميل، وتوثيق الحادث، والإبلاغ عنه رسميًا. تؤكد أن هذا السلوك يعد قضية سلامة، وليس خلافًا شخصيًا، وتتابع لدعم بيئة داعمة.',
         kp: [
           'Aggression, threats, discrimination and bullying cross the line',
           'Protect people, document, report formally',
@@ -1903,8 +1908,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Why change fails',
         tAr: 'لماذا يفشل التغيير',
-        en: 'Most change fails not from a bad plan but from people. Common reasons are no clear reason for change, no visible leadership support, poor communication, insufficient training, and no early win to show it works. Nurses experience change fatigue when initiatives pile up without finishing, so sequencing matters as much as content.',
-        ar: 'يفشل معظم التغيير لا لسوء الخطة بل بسبب الناس. والأسباب الشائعة غياب سبب واضح للتغيير وغياب دعم قيادي مرئي وضعف التواصل وقلة التدريب وغياب نجاح مبكر يثبت الجدوى. ويصاب الممرضون بإجهاد التغيير حين تتراكم المبادرات دون إتمام، فالتتابع لا يقل أهمية عن المضمون.',
+        en: 'Most change fails not from a bad plan but from people. Common reasons are no clear reason for change, no visible leadership support, poor communication, insufficient training, and no early win to show it works. Nurses experience change fatigue when initiatives pile up without finishing, so sequencing matters as much as content. Practice scenario: A new electronic health record system is introduced, but nurses are hesitant to adopt it. You notice that the reason for the change was not clearly communicated, and there is no visible support from leadership. Assess the situation, escalate concerns to management, and suggest a town hall meeting to clarify the benefits and provide training, checking an early success story is shared to build confidence.',
+        ar: 'يفشل معظم التغيير لا لسوء الخطة بل بسبب الناس. والأسباب الشائعة غياب سبب واضح للتغيير وغياب دعم قيادي مرئي وضعف التواصل وقلة التدريب وغياب نجاح مبكر يثبت الجدوى. ويصاب الممرضون بإجهاد التغيير حين تتراكم المبادرات دون إتمام، فالتتابع لا يقل أهمية عن المضمون. سيناريو عملي: يتم تقديم نظام سجلات صحية إلكتروني جديد، لكن الممرضين مترددون في اعتماده. تلاحظ أن سبب التغيير لم يتم توضيحه بشكل جيد، ولا يوجد دعم واضح من القيادة. قم بتقييم الوضع، وصعّد المخاوف إلى الإدارة، واقترح اجتماعًا عامًا لتوضيح الفوائد وتوفير التدريب، مع التأكد من مشاركة قصة نجاح مبكرة لبناء الثقة.',
         kp: [
           'Failure is usually about people, not the plan',
           'Clear reason, visible support, communication, training, early win',
@@ -1919,8 +1924,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'A model for change',
         tAr: 'نموذج للتغيير',
-        en: 'Kotter sequence is widely used: create urgency, build a guiding coalition, form a vision, communicate it, remove barriers, create short-term wins, build on them, and anchor the change in culture. Lewin simpler model describes unfreezing, moving and refreezing. Both agree that change must be planned, communicated and made part of daily routine to last.',
-        ar: 'تسلسل كوتر شائع: خلق الإلحاح وبناء تحالف قائد وتشكيل رؤية وإبلاغها وإزالة العوائق وتحقيق نجاحات قصيرة الأمد والبناء عليها وتثبيت التغيير في الثقافة. ونموذج ليفن الأبسط يصف الإذابة والتحريك والتجميد. ويتفق النموذجان على أن التغيير يجب أن يُخطط ويُبلَّغ ويصبح جزءاً من الروتين اليومي ليدوم.',
+        en: 'Kotter sequence is widely used: create urgency, build a guiding coalition, form a vision, communicate it, remove barriers, create short-term wins, build on them, and anchor the change in culture. Lewin simpler model describes unfreezing, moving and refreezing. Both agree that change must be planned, communicated and made part of daily routine to last. Practice scenario: Your unit is implementing a new patient safety protocol. You decide to use Kotter\'s model by first creating urgency through a staff meeting highlighting recent incidents. Form a small team to develop a clear vision, communicate it widely, and remove barriers like outdated equipment. Celebrate small wins, like completed training, and check the new protocol becomes part of daily rounds to anchor the change.',
+        ar: 'تسلسل كوتر شائع: خلق الإلحاح وبناء تحالف قائد وتشكيل رؤية وإبلاغها وإزالة العوائق وتحقيق نجاحات قصيرة الأمد والبناء عليها وتثبيت التغيير في الثقافة. ونموذج ليفن الأبسط يصف الإذابة والتحريك والتجميد. ويتفق النموذجان على أن التغيير يجب أن يُخطط ويُبلَّغ ويصبح جزءاً من الروتين اليومي ليدوم. سيناريو عملي: تقوم وحدتك بتنفيذ بروتوكول جديد لسلامة المرضى. تقرر استخدام نموذج كوتير من خلال خلق إلحاح أولاً عبر اجتماع مع الموظفين لتسليط الضوء على الحوادث الأخيرة. تشكل فريقاً صغيراً لتطوير رؤية واضحة، وتتواصل بها على نطاق واسع، وتزيل العوائق مثل المعدات القديمة. تحتفل بالإنجازات الصغيرة، مثل إكمال التدريب، وتتحقق من أن البروتوكول الجديد يصبح جزءاً من الجولات اليومية لترسيخ التغيير.',
         kp: [
           'Kotter: urgency, coalition, vision, remove barriers, wins, anchor',
           'Lewin: unfreeze, move, refreeze',
@@ -1935,8 +1940,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Managing resistance',
         tAr: 'إدارة المقاومة',
-        en: 'Resistance is information, not disobedience. It often signals a real loss, such as lost autonomy or competence, or a valid concern the planners missed. The leader listens, explains the reason, addresses the loss, involves staff in designing the how, and offers training and support. Coercion produces compliance that disappears when attention moves away.',
-        ar: 'المقاومة معلومة لا عصيان. وهي غالباً إشارة إلى خسارة حقيقية كفقدان الاستقلالية أو الكفاءة أو قلق صحيح فاته المخططون. فيستمع القائد ويشرح السبب ويعالج الخسارة ويشرك الموظفين في تصميم الكيفية ويوفر التدريب والدعم. والإكراه ينتج امتثالاً يزول حين ينتقل الانتباه.',
+        en: 'Resistance is information, not disobedience. It often signals a real loss, such as lost autonomy or competence, or a valid concern the planners missed. The leader listens, explains the reason, addresses the loss, involves staff in designing the how, and offers training and support. Coercion produces compliance that disappears when attention moves away. Practice scenario: Some nurses resist a new shift scheduling system, fearing loss of control over their hours. You listen to their concerns, acknowledge the potential loss of autonomy, and involve them in adjusting the implementation plan. Offer additional training and check the change is explained as a way to improve work-life balance, not just efficiency. Avoid forcing compliance, as it may lead to temporary adherence only.',
+        ar: 'المقاومة معلومة لا عصيان. وهي غالباً إشارة إلى خسارة حقيقية كفقدان الاستقلالية أو الكفاءة أو قلق صحيح فاته المخططون. فيستمع القائد ويشرح السبب ويعالج الخسارة ويشرك الموظفين في تصميم الكيفية ويوفر التدريب والدعم. والإكراه ينتج امتثالاً يزول حين ينتقل الانتباه. سيناريو عملي: يقاوم بعض الممرضين نظامًا جديدًا لجدولة المناوبات، خوفًا من فقدان السيطرة على ساعات عملهم. استمع إلى مخاوفهم، واعترف بفقدان الاستقلالية المحتمل، وأشركهم في تعديل خطة التنفيذ. قدم تدريبًا إضافيًا وتأكد من شرح التغيير كطريقة لتحسين التوازن بين العمل والحياة، وليس فقط الكفاءة. تجنب فرض الامتثال، حيث قد يؤدي ذلك إلى الالتزام المؤقت فقط.',
         kp: [
           'Resistance is information',
           'It often signals loss or a missed concern',
@@ -1951,8 +1956,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Making change stick',
         tAr: 'تثبيت التغيير',
-        en: 'Sustainable change needs hard-wiring: updated policy, documentation built into the record, competencies, audit and feedback, and visible reinforcement. Celebrating the first measurable win keeps momentum. The leader also checks that the new process did not simply shift work to the least powerful staff, which is a common failure in quality improvement.',
-        ar: 'التغيير المستدام يحتاج تثبيتاً: سياسة محدثة وتوثيق مدمج في السجل وكفاءات ومراجعة وتغذية راجعة وتعزيزاً مرئياً. والاحتفال بأول نجاح قابل للقياس يحفظ الزخم. ويتحقق القائد أيضاً من أن العملية الجديدة لم تنقل العمل فقط إلى أقل الموظفين سلطة، وهو فشل شائع في تحسين الجودة.',
+        en: 'Sustainable change needs hard-wiring: updated policy, documentation built into the record, competencies, audit and feedback, and visible reinforcement. Celebrating the first measurable win keeps momentum. The leader also checks that the new process did not simply shift work to the least powerful staff, which is a common failure in quality improvement. Practice scenario: After implementing a new discharge process, you notice that the workload has shifted to junior nurses. Assess the impact, escalate the issue to the manager, and suggest a review of the process to check fairness. Update the policy to reflect the changes, document successes in the audit, and celebrate the first improvement in discharge times with the entire team to maintain momentum.',
+        ar: 'التغيير المستدام يحتاج تثبيتاً: سياسة محدثة وتوثيق مدمج في السجل وكفاءات ومراجعة وتغذية راجعة وتعزيزاً مرئياً. والاحتفال بأول نجاح قابل للقياس يحفظ الزخم. ويتحقق القائد أيضاً من أن العملية الجديدة لم تنقل العمل فقط إلى أقل الموظفين سلطة، وهو فشل شائع في تحسين الجودة. سيناريو عملي: بعد تنفيذ عملية خروج جديدة، تلاحظ أن عبء العمل قد انتقل إلى الممرضين المبتدئين. قم بتقييم التأثير، وصعّد القضية إلى المدير، واقترح مراجعة العملية لدعم العدالة. قم بتحديث السياسة لتعكس التغييرات، ووثق النجاحات في المراجعة، واحتفل بأول تحسن في أوقات الخروج مع الفريق بأكمله للحفاظ على الزخم.',
         kp: [
           'Hard-wire with policy, documentation, competencies, audit',
           'Celebrate the first measurable win',
@@ -2206,8 +2211,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Staffing is more than numbers',
         tAr: 'التوظيف أكثر من أرقام',
-        en: 'Safe staffing matches the number, skill mix and experience of staff to the acuity and dependency of patients. A ratio alone can hide risk: six stable patients and six ventilated patients need different staffing. Acuity tools score each patient need, and workload tools add the non-patient work such as admissions, transfers and documentation.',
-        ar: 'التوظيف الآمن يوائم العدد ومزيج المهارات والخبرة مع حدة المرضى واعتمادهم على الرعاية. والنسبة وحدها قد تخفي الخطورة: ستة مرضى مستقرين وستة مرضى على التنفس الآلي يحتاجان توظيفاً مختلفاً. وأدوات الحدة تقيّم حاجة كل مريض، وأدوات عبء العمل تضيف العمل غير المباشر كالقبول والنقل والتوثيق.',
+        en: 'Safe staffing matches the number, skill mix and experience of staff to the acuity and dependency of patients. A ratio alone can hide risk: six stable patients and six ventilated patients need different staffing. Acuity tools score each patient need, and workload tools add the non-patient work such as admissions, transfers and documentation. Practice scenario: You notice your ward\'s staffing ratio seems adequate, but the acuity tool shows high scores for several patients, and the workload tool highlights pending admissions. You assess the situation, recognizing the risk of inadequate staffing for ventilated patients. You escalate to the charge nurse, suggesting reallocation of staff to match skill mix and experience with patient needs, and document the concern for safety.',
+        ar: 'التوظيف الآمن يوائم العدد ومزيج المهارات والخبرة مع حدة المرضى واعتمادهم على الرعاية. والنسبة وحدها قد تخفي الخطورة: ستة مرضى مستقرين وستة مرضى على التنفس الآلي يحتاجان توظيفاً مختلفاً. وأدوات الحدة تقيّم حاجة كل مريض، وأدوات عبء العمل تضيف العمل غير المباشر كالقبول والنقل والتوثيق. سيناريو عملي: تلاحظ أن نسبة التمريض في القسم تبدو كافية، ولكن أداة قياس حدة الحالات تظهر درجات عالية لعدة مرضى، وأداة عبء العمل تشير إلى وجود حالات دخول معلقة. تقيّم الوضع، وتدرك خطر عدم كفاية التمريض للمرضى الذين يحتاجون إلى تهوية. تصعّد الأمر إلى الممرضة المسؤولة، مقترحًا إعادة توزيع الموظفين لمطابقة مزيج المهارات والخبرة مع احتياجات المرضى، وتوثق القلق بشأن السلامة.',
         kp: [
           'Number, skill mix and experience versus acuity',
           'Ratios alone can hide risk',
@@ -2222,8 +2227,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Models and their trade-offs',
         tAr: 'النماذج ومقايضاتها',
-        en: 'Total patient care gives one nurse full responsibility for a group of patients and provides continuity. Team nursing uses a leader with assistants and copes with skill shortage but risks fragmented care. Primary nursing assigns one nurse long-term accountability with 24-hour coverage. Functional nursing divides tasks and is efficient but impersonal. Each model shifts where continuity and accountability sit.',
-        ar: 'الرعاية الشاملة للمريض تعطي ممرضاً مسؤولية كاملة عن مجموعة مرضى وتوفر الاستمرارية. وتمريض الفريق يستخدم قائداً بمساعدين ويواجه نقص المهارات لكنه يخاطر بتفتت الرعاية. والتمريض الأولي يعيّن ممرضاً مساءلاً طويل الأمد مع تغطية 24 ساعة. والتمريض الوظيفي يقسم المهام وهو كفوء لكنه غير شخصي. وكل نموذج ينقل موقع الاستمرارية والمساءلة.',
+        en: 'Total patient care gives one nurse full responsibility for a group of patients and provides continuity. Team nursing uses a leader with assistants and copes with skill shortage but risks fragmented care. Primary nursing assigns one nurse long-term accountability with 24-hour coverage. Functional nursing divides tasks and is efficient but impersonal. Each model shifts where continuity and accountability sit. Practice scenario: You are assigned to a team nursing model, but notice fragmentation in care as tasks are divided among assistants. You assess the impact on patient continuity, and escalate to the team leader, suggesting a shift towards total patient care for better accountability. You document the concern and teach the team about the benefits of continuity in care.',
+        ar: 'الرعاية الشاملة للمريض تعطي ممرضاً مسؤولية كاملة عن مجموعة مرضى وتوفر الاستمرارية. وتمريض الفريق يستخدم قائداً بمساعدين ويواجه نقص المهارات لكنه يخاطر بتفتت الرعاية. والتمريض الأولي يعيّن ممرضاً مساءلاً طويل الأمد مع تغطية 24 ساعة. والتمريض الوظيفي يقسم المهام وهو كفوء لكنه غير شخصي. وكل نموذج ينقل موقع الاستمرارية والمساءلة. سيناريو عملي: يتم تعيينك في نموذج التمريض الجماعي، لكنك تلاحظ تفتتًا في الرعاية حيث يتم تقسيم المهام بين المساعدين. تقيّم تأثير ذلك على استمرارية رعاية المريض، وتصعّد الأمر إلى قائد الفريق، مقترحًا التحول نحو رعاية المريض الكاملة لتحسين المساءلة. توثق القلق وتعلم الفريق حول فوائد الاستمرارية في الرعاية.',
         kp: [
           'Total patient care: continuity',
           'Team nursing: copes with shortage, risks fragmentation',
@@ -2238,8 +2243,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Evidence on staffing and outcomes',
         tAr: 'الدليل على التوظيف والنتائج',
-        en: 'Higher patient-to-nurse ratios are consistently linked with more medication errors, more falls, higher infection rates, more failure to rescue and higher mortality. The mechanism is not only time: overload causes missed care, task switching and delayed recognition of deterioration. Safe staffing is therefore a patient safety intervention, not only a budget line.',
-        ar: 'ترتبط زيادة عدد المرضى لكل ممرض باستمرار بأخطاء دوائية أكثر وسقوط أكثر ومعدلات عدوى أعلى وفشل إنقاذ أكثر ووفيات أعلى. والآلية ليست الوقت فقط: فالحمل الزائد يسبب رعاية فائتة وتنقلاً بين المهام وتأخراً في تمييز التدهور. لذا فالتوظيف الآمن تدخل سلامة مريض لا بند ميزانية فقط.',
+        en: 'Higher patient-to-nurse ratios are consistently linked with more medication errors, more falls, higher infection rates, more failure to rescue and higher mortality. The mechanism is not only time: overload causes missed care, task switching and delayed recognition of deterioration. Safe staffing is therefore a patient safety intervention, not only a budget line. Practice scenario: You observe a high patient-to-nurse ratio on your shift, leading to missed care and delayed recognition of a patient\'s deterioration. You assess and escalate the deteriorating patient immediately, then raise the staffing concern with the manager and document missed care. You document the incident and coordinate with the team to check timely interventions.',
+        ar: 'ترتبط زيادة عدد المرضى لكل ممرض باستمرار بأخطاء دوائية أكثر وسقوط أكثر ومعدلات عدوى أعلى وفشل إنقاذ أكثر ووفيات أعلى. والآلية ليست الوقت فقط: فالحمل الزائد يسبب رعاية فائتة وتنقلاً بين المهام وتأخراً في تمييز التدهور. لذا فالتوظيف الآمن تدخل سلامة مريض لا بند ميزانية فقط. سيناريو عملي: تلاحظ نسبة عالية من المرضى إلى الممرضين في نوبتك، مما يؤدي إلى تفويت الرعاية وتأخر اكتشاف تدهور حالة مريض. تقيم حالة المريض المتدهورة وتصعد الأمر على الفور، ثم تثير قضية نقص الموظفين مع المدير وتوثق الرعاية المفقودة. توثق الحادث وتنسق مع الفريق للتأكد من التدخلات في الوقت المناسب.',
         kp: [
           'Higher ratios: more errors, falls, infections, mortality',
           'Missed care and delayed deterioration recognition',
@@ -2254,8 +2259,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The nurse response to unsafe staffing',
         tAr: 'استجابة الممرض لنقص العاملين غير الآمن',
-        en: 'The nurse cannot fix staffing alone, but has clear duties: report the concern, document it, escalate through the chain of command, prioritise by clinical risk, and hand over what was missed. Documenting missed care honestly is part of safe practice. Accepting an unsafe assignment silently leaves the risk hidden and unprotected.',
-        ar: 'لا يستطيع الممرض إصلاح التوظيف وحده لكن عليه واجبات واضحة: الإبلاغ عن القلق وتوثيقه والتصعيد عبر سلسلة القيادة وترتيب الأولويات بحسب الخطورة الإكلينيكية وتسليم ما فات. وتوثيق الرعاية الفائتة بصدق جزء من الممارسة الآمنة. وقبول التكليف غير الآمن بصمت يبقي المخاطرة مخفية وغير محمية.',
+        en: 'The nurse cannot fix staffing alone, but has clear duties: report the concern, document it, escalate through the chain of command, prioritise by clinical risk, and hand over what was missed. Documenting missed care honestly is part of safe practice. Accepting an unsafe assignment silently leaves the risk hidden and unprotected. Practice scenario: You are assigned an unsafe workload, but hesitate to speak up. You assess the risk to patients, recognizing the potential for missed care. You report the concern to the charge nurse, document it in the incident report, and escalate through the chain of command. You prioritize patient safety, handing over missed tasks honestly during shift change.',
+        ar: 'لا يستطيع الممرض إصلاح التوظيف وحده لكن عليه واجبات واضحة: الإبلاغ عن القلق وتوثيقه والتصعيد عبر سلسلة القيادة وترتيب الأولويات بحسب الخطورة الإكلينيكية وتسليم ما فات. وتوثيق الرعاية الفائتة بصدق جزء من الممارسة الآمنة. وقبول التكليف غير الآمن بصمت يبقي المخاطرة مخفية وغير محمية. سيناريو عملي: يتم تعيينك في عبء عمل غير آمن، لكنك تتردد في التحدث. تقيّم الخطر على المرضى، مدركًا احتمال تفويت الرعاية. تبلغ عن القلق إلى الممرضة المسؤولة، توثقه في تقرير الحادث، وتصعّد الأمر عبر سلسلة القيادة. تعطي الأولوية لسلامة المريض، وتسلم المهام المفقودة بصدق أثناء تغيير النوبة.',
         kp: [
           'Report, document, escalate, prioritise by risk',
           'Hand over missed care honestly',
@@ -2509,8 +2514,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Priority frameworks',
         tAr: 'أطر ترتيب الأولويات',
-        en: 'Prioritisation starts with clinical risk, not with the easiest or loudest task. ABCDE (airway, breathing, circulation, disability, exposure) orders immediate assessment. Maslow orders needs from physiological to self-actualisation. Acute over chronic, unstable over stable, and actual problems over potential problems guide the order. The nurse reassesses priorities every time a patient condition changes.',
-        ar: 'يبدأ ترتيب الأولويات بالخطورة الإكلينيكية لا بالمهمة الأسهل أو الأعلى صوتاً. وABCDE (المجرى والتنفس والدورة والوعي والكشف) يرتب التقييم الفوري. وهرم ماسلو يرتب الحاجات من الفسيولوجية إلى تحقيق الذات. والحاد قبل المزمن وغير المستقر قبل المستقر والمشكلة الفعلية قبل المحتملة توجه الترتيب. ويعيد الممرض تقييم الأولويات كلما تغيرت حالة مريض.',
+        en: 'Prioritisation starts with clinical risk, not with the easiest or loudest task. ABCDE (airway, breathing, circulation, disability, exposure) orders immediate assessment. Maslow orders needs from physiological to self-actualisation. Acute over chronic, unstable over stable, and actual problems over potential problems guide the order. The nurse reassesses priorities every time a patient condition changes. Practice scenario: You notice a patient with labored breathing and another with a chronic wound. You assess the patient\'s airway and breathing first using the ABCDE approach, checking their immediate needs are met. You then address the chronic wound, recognizing acute issues take precedence, and reassess priorities as conditions evolve.',
+        ar: 'يبدأ ترتيب الأولويات بالخطورة الإكلينيكية لا بالمهمة الأسهل أو الأعلى صوتاً. وABCDE (المجرى والتنفس والدورة والوعي والكشف) يرتب التقييم الفوري. وهرم ماسلو يرتب الحاجات من الفسيولوجية إلى تحقيق الذات. والحاد قبل المزمن وغير المستقر قبل المستقر والمشكلة الفعلية قبل المحتملة توجه الترتيب. ويعيد الممرض تقييم الأولويات كلما تغيرت حالة مريض. سيناريو عملي: تلاحظ مريضًا يعاني من ضيق في التنفس وآخر يعاني من جرح مزمن. تقيم مجرى الهواء والتنفس أولاً باستخدام نهج ABCDE، وتدعم تلبية احتياجاته الفورية. ثم تعالج الجرح المزمن، مع إدراك أن المشاكل الحادة لها الأولوية، وتعيد تقييم الأولويات مع تطور الحالات.',
         kp: [
           'Risk first, not ease or noise',
           'ABCDE for immediate assessment',
@@ -2525,8 +2530,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Urgent, important, and the rest',
         tAr: 'العاجل والمهم وما سواهما',
-        en: 'The urgent-important grid sorts tasks into four groups. Important and urgent tasks are done now; important but not urgent tasks are scheduled and protected, because they prevent future crises; urgent but unimportant tasks are delegated where possible; neither urgent nor important is dropped. Most clinical work fails because important-not-urgent work such as teaching, repositioning and documentation is squeezed out.',
-        ar: 'شبكة العاجل والمهم تصنف المهام أربع مجموعات. فالمهم والعاجل يُنجز الآن، والمهم غير العاجل يُجدول ويُحمى لأنه يمنع أزمات مستقبلية، والعاجل غير المهم يُفوَّض إن أمكن، وما ليس عاجلاً ولا مهماً يُسقَط. ومعظم العمل الإكلينيكي يتعثر لأن المهم غير العاجل كالتعليم وتغيير الوضعية والتوثيق يُزاح خارج الجدول.',
+        en: 'The urgent-important grid sorts tasks into four groups. Important and urgent tasks are done now; important but not urgent tasks are scheduled and protected, because they prevent future crises; urgent but unimportant tasks are delegated where possible; neither urgent nor important is dropped. Most clinical work fails because important-not-urgent work such as teaching, repositioning and documentation is squeezed out. Practice scenario: One patient needs repositioning, another has a high fever, and documentation is pending. You assess the febrile patient yourself first because fever can signal deterioration, delegate repositioning with clear instructions and a report-back, and schedule documentation after urgent care. You protect planned teaching by building it into the shift.',
+        ar: 'شبكة العاجل والمهم تصنف المهام أربع مجموعات. فالمهم والعاجل يُنجز الآن، والمهم غير العاجل يُجدول ويُحمى لأنه يمنع أزمات مستقبلية، والعاجل غير المهم يُفوَّض إن أمكن، وما ليس عاجلاً ولا مهماً يُسقَط. ومعظم العمل الإكلينيكي يتعثر لأن المهم غير العاجل كالتعليم وتغيير الوضعية والتوثيق يُزاح خارج الجدول. سيناريو عملي: مريض يحتاج تغيير وضعية، وآخر لديه حمى عالية، والتوثيق معلق. تقيّم المريض المحموم بنفسك أولاً لأن الحمى قد تشير إلى تدهور، وتفوض تغيير الوضعية بتعليمات واضحة وإبلاغ راجع، وتجدول التوثيق بعد الرعاية العاجلة. تحمي التعليم المخطط بإدخاله في النوبة.',
         kp: [
           'Do now, schedule, delegate, drop',
           'Protect important-not-urgent work',
@@ -2541,8 +2546,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Time wasters and batching',
         tAr: 'مضيعات الوقت والتجميع',
-        en: 'Interruptions consume a large share of a nurse day, and each one costs re-orientation time. Batching similar tasks, such as doing all observations on one round, reduces travel and switching. Planning the shift at the start, clustering care to protect patient rest, and writing down requests instead of relying on memory all reduce omissions. Delegation and saying no to non-essential tasks are legitimate time tools.',
-        ar: 'تستهلك المقاطعات حصة كبيرة من يوم الممرض، وكل مقاطعة تكلف وقتاً لإعادة التوجه. وتجميع المهام المتشابهة كإجراء كل الملاحظات في جولة واحدة يقلل التنقل والتنقل الذهني. والتخطيط في بداية الوردية وتجميع الرعاية لحماية راحة المريض وكتابة الطلبات بدلاً من الاعتماد على الذاكرة كلها تقلل الإغفال. والتفويض ورفض المهام غير الضرورية أدوات وقت مشروعة.',
+        en: 'Interruptions consume a large share of a nurse day, and each one costs re-orientation time. Batching similar tasks, such as doing all observations on one round, reduces travel and switching. Planning the shift at the start, clustering care to protect patient rest, and writing down requests instead of relying on memory all reduce omissions. Delegation and saying no to non-essential tasks are legitimate time tools. Practice scenario: During your shift, you receive multiple interruptions. You batch vital sign checks to minimize travel, write down requests to avoid omissions, and delegate non-essential tasks. You decline a non-urgent request, protecting your time for clustered care and reducing re-orientation costs.',
+        ar: 'تستهلك المقاطعات حصة كبيرة من يوم الممرض، وكل مقاطعة تكلف وقتاً لإعادة التوجه. وتجميع المهام المتشابهة كإجراء كل الملاحظات في جولة واحدة يقلل التنقل والتنقل الذهني. والتخطيط في بداية الوردية وتجميع الرعاية لحماية راحة المريض وكتابة الطلبات بدلاً من الاعتماد على الذاكرة كلها تقلل الإغفال. والتفويض ورفض المهام غير الضرورية أدوات وقت مشروعة. سيناريو عملي: أثناء نوبتك، تتلقى عدة مقاطعات. تجمع فحوصات العلامات الحيوية لتقليل التنقل، وتدون الطلبات لتجنب السهو، وتفوض المهام غير الضرورية. ترفض طلبًا غير عاجل، وتحمي وقتك للرعاية المجمعة وتقليل تكاليف إعادة التوجيه.',
         kp: [
           'Interruptions cost re-orientation time',
           'Batch tasks and cluster care',
@@ -2557,8 +2562,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Prioritising in a crisis',
         tAr: 'ترتيب الأولويات في الأزمة',
-        en: 'In a crisis the nurse triages all assigned patients quickly: who is deteriorating now, who is at risk, who is stable. The deteriorating patient comes first even if another patient is complaining louder. Calling for help early is a priority skill, not a failure. After the crisis the nurse reassesses, documents what was delayed, and reviews whether the plan needs to change.',
-        ar: 'في الأزمة يفرز الممرض كل مرضاه سريعاً: من يتدهور الآن ومن في خطر ومن مستقر. والمريض المتدهور أول حتى لو كان مريض آخر أعلى صوتاً في الشكوى. وطلب المساعدة مبكراً مهارة أولوية لا فشل. وبعد الأزمة يعيد الممرض التقييم ويوثق ما تأخر ويراجع إن كانت الخطة تحتاج تغييراً.',
+        en: 'In a crisis the nurse triages all assigned patients quickly: who is deteriorating now, who is at risk, who is stable. The deteriorating patient comes first even if another patient is complaining louder. Calling for help early is a priority skill, not a failure. After the crisis the nurse reassesses, documents what was delayed, and reviews whether the plan needs to change. Practice scenario: In a crisis, you have a deteriorating patient and another complaining loudly. You prioritize the deteriorating patient, call for help early, and manage the situation. Afterward, you reassess all patients, document delayed tasks, and revise your plan to check comprehensive care.',
+        ar: 'في الأزمة يفرز الممرض كل مرضاه سريعاً: من يتدهور الآن ومن في خطر ومن مستقر. والمريض المتدهور أول حتى لو كان مريض آخر أعلى صوتاً في الشكوى. وطلب المساعدة مبكراً مهارة أولوية لا فشل. وبعد الأزمة يعيد الممرض التقييم ويوثق ما تأخر ويراجع إن كانت الخطة تحتاج تغييراً. سيناريو عملي: في حالة أزمة، لديك مريض حالته تتدهور وآخر يشتكي بصوت عالٍ. تعطي الأولوية للمريض الذي تتدهور حالته، وتطلب المساعدة مبكرًا، وتدير الموقف. بعد ذلك، تعيد تقييم جميع المرضى، وتوثق المهام المؤجلة، وتراجع خطتك لدعم الرعاية الشاملة.',
         kp: [
           'Deteriorating first, not the loudest',
           'Call for help early',
@@ -2812,8 +2817,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What the charge nurse owns',
         tAr: 'ما تملكه قائدة الوردية',
-        en: 'The charge nurse owns the flow and safety of the whole unit for the shift. That includes patient assignment, skill mix, bed flow, escalation of deteriorating patients, staffing gaps, and supporting staff through the shift. The charge nurse usually carries a reduced patient load or none, because coordination disappears the moment the role becomes another bedside assignment.',
-        ar: 'تملك قائدة الوردية انسيابية الوحدة وسلامتها خلال الوردية. ويشمل ذلك توزيع المرضى ومزيج المهارات وتدفق الأسرّة وتصعيد المرضى المتدهورين وفجوات العاملين ودعم الموظفين خلال الوردية. وتحمل عادة عبئاً مخففاً من المرضى أو لا تحمل، لأن التنسيق يختفي لحظة أن يصبح الدور تكليفاً سريرياً آخر.',
+        en: 'The charge nurse owns the flow and safety of the whole unit for the shift. That includes patient assignment, skill mix, bed flow, escalation of deteriorating patients, staffing gaps, and supporting staff through the shift. The charge nurse usually carries a reduced patient load or none, because coordination disappears the moment the role becomes another bedside assignment. Practice scenario: You\'re the charge nurse on a busy shift. A deteriorating patient needs the rapid response team, so you escalate that first and support the bedside nurse. Only then do you assess the new admission, consider skill mix, assign them to a nurse with the right expertise, and update the assignment board.',
+        ar: 'تملك قائدة الوردية انسيابية الوحدة وسلامتها خلال الوردية. ويشمل ذلك توزيع المرضى ومزيج المهارات وتدفق الأسرّة وتصعيد المرضى المتدهورين وفجوات العاملين ودعم الموظفين خلال الوردية. وتحمل عادة عبئاً مخففاً من المرضى أو لا تحمل، لأن التنسيق يختفي لحظة أن يصبح الدور تكليفاً سريرياً آخر. سيناريو عملي: أنت الممرضة المسؤولة في نوبة عمل مزدحمة. يحتاج مريض حالته متدهورة إلى فريق الاستجابة السريعة، لذا تقوم بتصعيد الموقف أولاً ودعم الممرضة الموجودة بجانب السرير. بعد ذلك فقط، تقيم المريض الجديد، وتنظر في مزيج المهارات، وتسنده إلى ممرضة ذات خبرة مناسبة، وتحدث لوحة المهام.',
         kp: [
           'Owns unit flow and safety for the shift',
           'Assignment, skill mix, escalation, staffing gaps',
@@ -2828,8 +2833,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Making the assignment',
         tAr: 'إعداد التوزيع',
-        en: 'A good assignment balances acuity, geography, continuity and staff competence. It avoids giving one nurse all the unstable patients and avoids splitting a nurse between distant rooms. It considers who is new, who needs supervision and who is returning from leave. It should also match the patient needs with the nurse strengths, and it must be revised when the situation changes.',
-        ar: 'التوزيع الجيد يوازن الحدة والجغرافيا والاستمرارية وكفاءة الموظفين. ويتجنب إعطاء ممرض كل المرضى غير المستقرين وتشتيت ممرض بين غرف متباعدة. ويراعي من هو جديد ومن يحتاج إشرافاً ومن عاد من إجازة. ويوائم حاجات المرضى مع نقاط قوة الممرضين، ويجب تعديله عند تغير الموقف.',
+        en: 'A good assignment balances acuity, geography, continuity and staff competence. It avoids giving one nurse all the unstable patients and avoids splitting a nurse between distant rooms. It considers who is new, who needs supervision and who is returning from leave. It should also match the patient needs with the nurse strengths, and it must be revised when the situation changes. Practice scenario: You\'re creating the shift assignment. You balance acuity by spreading unstable patients across nurses, avoiding overloading any one nurse. You group patients geographically to minimize travel time, and consider staff competence, assigning a new nurse to a stable patient with supervision. When a patient\'s condition changes, you revise the assignment to maintain safety.',
+        ar: 'التوزيع الجيد يوازن الحدة والجغرافيا والاستمرارية وكفاءة الموظفين. ويتجنب إعطاء ممرض كل المرضى غير المستقرين وتشتيت ممرض بين غرف متباعدة. ويراعي من هو جديد ومن يحتاج إشرافاً ومن عاد من إجازة. ويوائم حاجات المرضى مع نقاط قوة الممرضين، ويجب تعديله عند تغير الموقف. سيناريو عملي: أنت تقوم بإنشاء تعيينات النوبة. توازن بين حدة الحالات من خلال توزيع المرضى غير المستقرين على الممرضين، وتجنب تحميل ممرض واحد بأكثر من طاقته. تجمع المرضى جغرافيًا لتقليل وقت التنقل، وتأخذ في الاعتبار كفاءة الموظفين، وتعين ممرضًا جديدًا لمريض مستقر مع الإشراف. عندما تتغير حالة المريض، تقوم بمراجعة التعيين للحفاظ على السلامة.',
         kp: [
           'Balance acuity, geography, continuity, competence',
           'Spread unstable patients; avoid splitting staff across distances',
@@ -2844,8 +2849,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Coordinating the shift',
         tAr: 'تنسيق الوردية',
-        en: 'The charge nurse rounds deliberately, checks on the sickest patients, and keeps an eye on the unit dashboard of risk: falls, pressure injuries, deteriorating patients and overdue medications. Anticipating admissions and discharges prevents bottlenecks. The charge nurse also manages the phone, the bed board and the requests that would otherwise fragment the bedside nurses time.',
-        ar: 'تقوم قائدة الوردية بجولات مقصودة وتتابع أشد المرضى وتراقب لوحة مخاطر الوحدة: السقوط وقرح الضغط والمرضى المتدهورون والأدوية المتأخرة. وتوقع القبول والخروج يمنع الاختناقات. وتدير أيضاً الهاتف ولوحة الأسرّة والطلبات التي كانت ستشتت وقت ممرضي السرير.',
+        en: 'The charge nurse rounds deliberately, checks on the sickest patients, and keeps an eye on the unit dashboard of risk: falls, pressure injuries, deteriorating patients and overdue medications. Anticipating admissions and discharges prevents bottlenecks. The charge nurse also manages the phone, the bed board and the requests that would otherwise fragment the bedside nurses time. Practice scenario: As the charge nurse, you round on the sickest patients, checking their status and anticipating potential issues. You monitor the risk dashboard, noticing a patient at risk for falls. You coordinate with the bedside nurse to implement fall precautions. You also anticipate an admission, preparing the room and equipment to prevent delays and check a smooth transition.',
+        ar: 'تقوم قائدة الوردية بجولات مقصودة وتتابع أشد المرضى وتراقب لوحة مخاطر الوحدة: السقوط وقرح الضغط والمرضى المتدهورون والأدوية المتأخرة. وتوقع القبول والخروج يمنع الاختناقات. وتدير أيضاً الهاتف ولوحة الأسرّة والطلبات التي كانت ستشتت وقت ممرضي السرير. سيناريو عملي: كمسؤول نوبة، تقوم بجولة على المرضى الأكثر خطورة، وتتحقق من حالتهم وتتوقع المشكلات المحتملة. تراقب لوحة مخاطر الوحدة، وتلاحظ مريضًا معرضًا لخطر السقوط. تنسق مع ممرض السرير لتنفيذ احتياطات السقوط. كما تتوقع وصول مريض، وتجهز الغرفة والمعدات لمنع التأخير ودعم انتقال سلس.',
         kp: [
           'Deliberate rounds on the sickest patients',
           'Watch the risk dashboard',
@@ -2860,8 +2865,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Supporting and escalating',
         tAr: 'الدعم والتصعيد',
-        en: 'The charge nurse is the first escalation point and the person who calls for rapid response without hesitation. Supporting staff means being reachable, calm and fair, checking that breaks happen, and noticing when someone is struggling. A charge nurse who is invisible or punitive drives staff to hide problems until they become incidents.',
-        ar: 'قائدة الوردية أول نقطة تصعيد ومن تستدعي الاستجابة السريعة دون تردد. ودعم الموظفين يعني أن تكون متاحة وهادئة وعادلة وأن تتحقق من حصول الجميع على الراحة وتلاحظ من يتعثر. وقائدة الوردية الغائبة أو العقابية تدفع الموظفين لإخفاء المشكلات حتى تصبح حوادث.',
+        en: 'The charge nurse is the first escalation point and the person who calls for rapid response without hesitation. Supporting staff means being reachable, calm and fair, checking that breaks happen, and noticing when someone is struggling. A charge nurse who is invisible or punitive drives staff to hide problems until they become incidents. Practice scenario: A nurse approaches you, concerned about a patient\'s rapid deterioration. You immediately escalate, calling the rapid response team. You remain calm and reachable, supporting the nurse through the situation. After the patient is stabilised and cover is arranged, you offer the nurse a break and check how they are. Your visibility and fairness encourage staff to report issues early.',
+        ar: 'قائدة الوردية أول نقطة تصعيد ومن تستدعي الاستجابة السريعة دون تردد. ودعم الموظفين يعني أن تكون متاحة وهادئة وعادلة وأن تتحقق من حصول الجميع على الراحة وتلاحظ من يتعثر. وقائدة الوردية الغائبة أو العقابية تدفع الموظفين لإخفاء المشكلات حتى تصبح حوادث. سيناريو عملي: تقترب منك ممرضة قلقة بشأن تدهور سريع في حالة مريض. تقوم على الفور بتصعيد الموقف، واستدعاء فريق الاستجابة السريعة. تظل هادئًا ومتاحًا، وتدعم الممرضة خلال الموقف. بعد استقرار حالة المريض وترتيب التغطية، تعرض على الممرضة أخذ استراحة وتتحقق من حالها. يُشجع حضورك ونزاهتك الموظفين على الإبلاغ عن المشكلات مبكرًا.',
         kp: [
           'First escalation point; call rapid response early',
           'Be reachable, calm, fair; protect breaks',
@@ -3115,8 +3120,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Why handover fails',
         tAr: 'لماذا يفشل التسليم',
-        en: 'Handover is one of the highest-risk moments in care. Failures come from interruption, unclear structure, omissions, assumptions and hierarchy that stops the receiver asking questions. Most handover errors are omissions rather than wrong information, and the patient most at risk is the one whose plan is complex or changing.',
-        ar: 'التسليم من أخطر لحظات الرعاية. وتأتي الإخفاقات من المقاطعة وغياب الهيكل الواضح والإغفال والافتراضات والتسلسل الهرمي الذي يمنع المتلقي من السؤال. ومعظم أخطاء التسليم إغفال لا معلومات خاطئة، وأكثر مريض عرضة هو من خطته معقدة أو متغيرة.',
+        en: 'Handover is one of the highest-risk moments in care. Failures come from interruption, unclear structure, omissions, assumptions and hierarchy that stops the receiver asking questions. Most handover errors are omissions rather than wrong information, and the patient most at risk is the one whose plan is complex or changing. Practice scenario: You\'re handing over a patient with a complex care plan. Before starting, you check for interruptions and check the receiver is ready. You structure the handover to include all critical details, avoiding assumptions. If the patient\'s condition is changing, you highlight this and clarify the current plan, checking the receiver understands the risks and next steps.',
+        ar: 'التسليم من أخطر لحظات الرعاية. وتأتي الإخفاقات من المقاطعة وغياب الهيكل الواضح والإغفال والافتراضات والتسلسل الهرمي الذي يمنع المتلقي من السؤال. ومعظم أخطاء التسليم إغفال لا معلومات خاطئة، وأكثر مريض عرضة هو من خطته معقدة أو متغيرة. سيناريو عملي: أثناء تسليم مريض بخطة رعاية معقدة، تتحقق من عدم وجود مقاطعات وتتأكد من جاهزية المستلم. تنظم عملية التسليم لتتدعم جميع التفاصيل الحرجة، وتتجنب الافتراضات. إذا كانت حالة المريض متغيرة، تبرز ذلك وتوضح الخطة الحالية، مع التأكد من فهم المستلم للمخاطر والخطوات التالية.',
         kp: [
           'Handover is high risk',
           'Omissions are the commonest error',
@@ -3131,8 +3136,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Structured tools',
         tAr: 'أدوات منظمة',
-        en: 'SBAR gives a shared sequence: situation, background, assessment, recommendation. I-PASS adds illness severity, patient summary, action list, situation awareness and contingency planning, plus synthesis by the receiver. Both work by making the content predictable, so the receiver knows what is coming and what to ask. The tool matters less than consistent use.',
-        ar: 'SBAR يعطي تسلسلاً مشتركاً: الموقف والخلفية والتقييم والتوصية. ويضيف I-PASS شدة المرض وملخص المريض وقائمة الإجراءات والوعي بالموقف والتخطيط للطوارئ مع تلخيص من المتلقي. وكلاهما يعمل بجعل المحتوى متوقعاً فيعرف المتلقي ما سيأتي وما يسأل عنه. والأداة أقل أهمية من الاستخدام المتسق.',
+        en: 'SBAR gives a shared sequence: situation, background, assessment, recommendation. I-PASS adds illness severity, patient summary, action list, situation awareness and contingency planning, plus synthesis by the receiver. Both work by making the content predictable, so the receiver knows what is coming and what to ask. The tool matters less than consistent use. Practice scenario: You\'re using SBAR to hand over a patient with multiple issues. You clearly state the situation, background, assessment, and recommendation. If using I-PASS, you add the action list and contingency plan. You check the receiver confirms understanding by summarizing back, and you emphasize consistent use of the tool for clarity.',
+        ar: 'SBAR يعطي تسلسلاً مشتركاً: الموقف والخلفية والتقييم والتوصية. ويضيف I-PASS شدة المرض وملخص المريض وقائمة الإجراءات والوعي بالموقف والتخطيط للطوارئ مع تلخيص من المتلقي. وكلاهما يعمل بجعل المحتوى متوقعاً فيعرف المتلقي ما سيأتي وما يسأل عنه. والأداة أقل أهمية من الاستخدام المتسق. سيناريو عملي: تستخدم SBAR لتسليم مريض يعاني من مشاكل متعددة. توضح الحالة، الخلفية، التقييم، والتوصية. إذا استخدمت I-PASS، تضيف قائمة الإجراءات وخطة الطوارئ. تتأكد من تأكيد المستلم للفهم من خلال التلخيص، وتشدد على الاستخدام المتسق للأداة لتحقيق الوضوح.',
         kp: [
           'SBAR: situation, background, assessment, recommendation',
           'I-PASS adds action list and contingency planning',
@@ -3147,8 +3152,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Doing handover well',
         tAr: 'أداء التسليم جيداً',
-        en: 'Good handover happens at the bedside where possible, involves the patient, and is protected from interruption. The receiver summarises back to confirm understanding. It states the plan, the risks, what to watch for and the triggers to escalate, not only the history. Reading the chart silently in front of the receiver is not handover.',
-        ar: 'التسليم الجيد يحدث عند السرير حيث أمكن ويشرك المريض ويُحمى من المقاطعة. ويلخص المتلقي ليؤكد الفهم. ويذكر الخطة والمخاطر وما يجب مراقبته ومحفزات التصعيد لا التاريخ فقط. وقراءة السجل بصمت أمام المتلقي ليست تسليماً.',
+        en: 'Good handover happens at the bedside where possible, involves the patient, and is protected from interruption. The receiver summarises back to confirm understanding. It states the plan, the risks, what to watch for and the triggers to escalate, not only the history. Reading the chart silently in front of the receiver is not handover. Practice scenario: You\'re conducting a bedside handover for a patient with a new diagnosis. You involve the patient, explaining the plan and risks in simple terms. You ask the receiver to summarize back to check understanding. You highlight escalation triggers and emphasize that silent chart reading is not a substitute for verbal handover.',
+        ar: 'التسليم الجيد يحدث عند السرير حيث أمكن ويشرك المريض ويُحمى من المقاطعة. ويلخص المتلقي ليؤكد الفهم. ويذكر الخطة والمخاطر وما يجب مراقبته ومحفزات التصعيد لا التاريخ فقط. وقراءة السجل بصمت أمام المتلقي ليست تسليماً. سيناريو عملي: تجري تسليمًا سريريًا لمريض بتشخيص جديد. تشرك المريض، وتشرح الخطة والمخاطر بلغة بسيطة. تطلب من المستلم تلخيص ما فهمه للتأكد من الاستيعاب. تبرز محفزات التصعيد وتشدد على أن قراءة السجل صامتًا ليست بديلًا عن التسليم الشفهي.',
         kp: [
           'Bedside where possible, involve the patient',
           'Receiver summarises back',
@@ -3163,8 +3168,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Communication within the team',
         tAr: 'التواصل داخل الفريق',
-        en: 'Team communication needs closed-loop confirmation, named receivers and a way to flag urgency. Assertive tools such as CUS (concerned, uncomfortable, safety issue) or two-challenge rules give a nurse language to escalate when a concern is dismissed. Speaking up is a trainable skill, and the leader sets the norm that it will be heard.',
-        ar: 'يحتاج تواصل الفريق تأكيداً مغلق الحلقة ومتلقين محددين بالاسم وطريقة لإبراز الإلحاح. وأدوات الحزم مثل CUS (قلق، غير مرتاح، مسألة سلامة) أو قاعدة التحدي مرتين تمنح الممرض لغة للتصعيد حين يُستهان بقلقه. والتحدث مهارة قابلة للتدريب، والقائد يضع القاعدة بأنه سيُسمَع.',
+        en: 'Team communication needs closed-loop confirmation, named receivers and a way to flag urgency. Assertive tools such as CUS (concerned, uncomfortable, safety issue) or two-challenge rules give a nurse language to escalate when a concern is dismissed. Speaking up is a trainable skill, and the leader sets the norm that it will be heard. Practice scenario: You notice a concern during a shift but hesitate to speak up. Using the CUS framework, you express your concern clearly, stating you\'re uncomfortable and flagging a potential safety issue. You check the receiver acknowledges your concern and takes action. If dismissed, you use the two-challenge rule to escalate, following team norms set by the leader.',
+        ar: 'يحتاج تواصل الفريق تأكيداً مغلق الحلقة ومتلقين محددين بالاسم وطريقة لإبراز الإلحاح. وأدوات الحزم مثل CUS (قلق، غير مرتاح، مسألة سلامة) أو قاعدة التحدي مرتين تمنح الممرض لغة للتصعيد حين يُستهان بقلقه. والتحدث مهارة قابلة للتدريب، والقائد يضع القاعدة بأنه سيُسمَع. سيناريو عملي: تلاحظ قلقًا أثناء النوبة لكنك تتردد في التعبير عنه. باستخدام إطار CUS، تعبر عن قلقك بوضوح، وتذكر أنك غير مرتاح وتشير إلى مشكلة سلامة محتملة. تتأكد من اعتراف المستلم بقلقك واتخاذه إجراءً. إذا تم تجاهلك، تستخدم قاعدة التحدي المزدوج للتصعيد، وفقًا لمعايير الفريق التي يحددها القائد.',
         kp: [
           'Closed loop, named receivers, urgency flag',
           'CUS and two-challenge give language to escalate',
@@ -3418,8 +3423,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Mentoring, coaching and precepting',
         tAr: 'الإرشاد والتوجيه والتهيئة',
-        en: 'Mentoring is a long-term relationship that develops the whole person, usually outside the line of reporting. Coaching is short-term and skill focused, asking questions more than giving answers. Precepting is teaching a student or new staff member in the clinical area against defined competencies. All three need a clear purpose, agreed time and honest feedback.',
-        ar: 'الإرشاد علاقة طويلة الأمد تنمي الشخص كله، وتكون عادة خارج خط الإدارة المباشرة. والتوجيه قصير الأمد ويركز على مهارة ويسأل أكثر مما يجيب. والتهيئة تعليم طالب أو موظف جديد في المجال الإكلينيكي وفق كفاءات محددة. والثلاثة تحتاج هدفاً واضحاً ووقتاً متفقاً وتغذية راجعة صادقة.',
+        en: 'Mentoring is a long-term relationship that develops the whole person, usually outside the line of reporting. Coaching is short-term and skill focused, asking questions more than giving answers. Precepting is teaching a student or new staff member in the clinical area against defined competencies. All three need a clear purpose, agreed time and honest feedback. Practice scenario: You notice a junior nurse struggling with time management. In a mentoring role, you plan a long-term strategy to improve their overall well-being and work-life balance. As a coach, you focus on specific skills like prioritization, asking questions to guide their thinking. Precepting involves teaching them to meet competency standards in patient care, checking a clear purpose and regular feedback.',
+        ar: 'الإرشاد علاقة طويلة الأمد تنمي الشخص كله، وتكون عادة خارج خط الإدارة المباشرة. والتوجيه قصير الأمد ويركز على مهارة ويسأل أكثر مما يجيب. والتهيئة تعليم طالب أو موظف جديد في المجال الإكلينيكي وفق كفاءات محددة. والثلاثة تحتاج هدفاً واضحاً ووقتاً متفقاً وتغذية راجعة صادقة. سيناريو عملي: تلاحظ ممرضًا مبتدئًا يواجه صعوبة في إدارة الوقت. في دور التوجيه، تخطط لاستراتيجية طويلة الأمد لتحسين رفاهيته العامة وتوازن حياته العملية. كمدرب، تركز على مهارات محددة مثل تحديد الأولويات، وتطرح أسئلة لتوجيه تفكيره. الإشراف يتدعم تعليمه لتحقيق معايير الكفاءة في رعاية المرضى، مع دعم وضوح الهدف وتقديم الملاحظات بانتظام.',
         kp: [
           'Mentoring: long term, whole person',
           'Coaching: short term, skill focused, asks questions',
@@ -3434,8 +3439,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'A coaching conversation',
         tAr: 'محادثة توجيهية',
-        en: 'A practical coaching sequence is: ask what happened, ask what the learner noticed, ask what they would do differently, then agree one action. Questions such as "what would you do next time?" build reasoning better than a lecture. The coach resists solving the problem for the learner, because the learner must be able to think when the coach is not there.',
-        ar: 'تسلسل توجيهي عملي: اسأل عما حدث، وعما لاحظه المتعلم، وعما سيفعله بشكل مختلف، ثم اتفق على إجراء واحد. وأسئلة مثل "ماذا ستفعل في المرة القادمة؟" تبني التفكير أفضل من المحاضرة. ويقاوم الموجّه حل المشكلة بدل المتعلم، لأن المتعلم يجب أن يستطيع التفكير حين لا يكون الموجّه موجوداً.',
+        en: 'A practical coaching sequence is: ask what happened, ask what the learner noticed, ask what they would do differently, then agree one action. Questions such as "what would you do next time?" build reasoning better than a lecture. The coach resists solving the problem for the learner, because the learner must be able to think when the coach is not there. Practice scenario: After a junior nurse administers a medication late, you first check the patient and notify the prescriber or pharmacy if needed, then initiate a coaching conversation. You ask what happened, what they noticed about the delay, and what they would change next time. Together, you agree on one action, like setting an alarm for time-sensitive tasks, fostering their ability to think independently.',
+        ar: 'تسلسل توجيهي عملي: اسأل عما حدث، وعما لاحظه المتعلم، وعما سيفعله بشكل مختلف، ثم اتفق على إجراء واحد. وأسئلة مثل "ماذا ستفعل في المرة القادمة؟" تبني التفكير أفضل من المحاضرة. ويقاوم الموجّه حل المشكلة بدل المتعلم، لأن المتعلم يجب أن يستطيع التفكير حين لا يكون الموجّه موجوداً. سيناريو عملي: بعد أن أعطت ممرضة مبتدئة دواءً في وقت متأخر، تتحقق أولاً من المريض وتخطر الطبيب أو الصيدلية إذا لزم الأمر، ثم تبدأ محادثة توجيهية. تسأل عما حدث، وما لاحظته بشأن التأخير، وما الذي ستغيره في المرة القادمة. معًا، تتفقان على إجراء واحد، مثل ضبط منبه للمهام الحساسة للوقت، لتعزيز قدرتها على التفكير بشكل مستقل.',
         kp: [
           'What happened, what did you notice, what would you change',
           'Agree one action',
@@ -3450,8 +3455,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Creating a safe learning climate',
         tAr: 'خلق مناخ تعلم آمن',
-        en: 'Learning requires permission to be imperfect. A learner who fears humiliation hides gaps until a patient is harmed. Good mentors name the standard, allow practice, give feedback on the behaviour rather than the person, and keep learning private where possible. They also model their own learning, including saying "I do not know, let us find out".',
-        ar: 'التعلم يحتاج إذناً بأن يكون المرء غير كامل. والمتعلم الذي يخاف الإذلال يخفي فجواته حتى يتضرر مريض. والمرشد الجيد يسمّي المعيار ويتيح التدريب ويعطي تغذية راجعة على السلوك لا الشخص ويحفظ التعلم على انفراد حيث أمكن. ويقدم أيضاً قدوة في تعلمه هو بما في ذلك قول "لا أعرف، لنبحث".',
+        en: 'Learning requires permission to be imperfect. A learner who fears humiliation hides gaps until a patient is harmed. Good mentors name the standard, allow practice, give feedback on the behaviour rather than the person, and keep learning private where possible. They also model their own learning, including saying "I do not know, let us find out". Practice scenario: A junior nurse hesitates to ask questions, fearing judgment. You create a safe learning climate by acknowledging that everyone makes mistakes. You model learning by admitting when you don\'t know something and offer feedback on their technique, not their character. This encourages them to practice without fear of humiliation.',
+        ar: 'التعلم يحتاج إذناً بأن يكون المرء غير كامل. والمتعلم الذي يخاف الإذلال يخفي فجواته حتى يتضرر مريض. والمرشد الجيد يسمّي المعيار ويتيح التدريب ويعطي تغذية راجعة على السلوك لا الشخص ويحفظ التعلم على انفراد حيث أمكن. ويقدم أيضاً قدوة في تعلمه هو بما في ذلك قول "لا أعرف، لنبحث". سيناريو عملي: يتردد ممرض مبتدئ في طرح الأسئلة، خوفًا من الحكم عليه. تخلق مناخًا آمنًا للتعلم من خلال الاعتراف بأن الجميع يرتكبون أخطاء. تقدم نموذجًا للتعلم من خلال الاعتراف عندما لا تعرف شيئًا وتقدم ملاحظات على تقنيته، وليس على شخصيته. هذا يشجعه على الممارسة دون خوف من الإذلال.',
         kp: [
           'Fear of humiliation hides gaps',
           'Feedback on behaviour, not the person',
@@ -3466,8 +3471,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Mentoring ethics and boundaries',
         tAr: 'أخلاقيات الإرشاد وحدوده',
-        en: 'A mentor holds power and must not exploit it. Boundaries include no romantic involvement, no financial dealings and no using the relationship for personal gain. Confidentiality applies with the same limits as any professional relationship, and safety concerns must still be reported. If the mentor cannot help, the honest move is to redirect the learner to someone who can.',
-        ar: 'المرشد يملك سلطة ولا يجوز أن يستغلها. والحدود تشمل عدم وجود علاقة عاطفية أو تعاملات مالية أو استخدام العلاقة لمصلحة شخصية. والسرية تنطبق بنفس حدود أي علاقة مهنية، ويجب الإبلاغ عن قلق السلامة رغم ذلك. وإذا لم يستطع المرشد المساعدة فالخطوة الصادقة إحالة المتعلم لمن يستطيع.',
+        en: 'A mentor holds power and must not exploit it. Boundaries include no romantic involvement, no financial dealings and no using the relationship for personal gain. Confidentiality applies with the same limits as any professional relationship, and safety concerns must still be reported. If the mentor cannot help, the honest move is to redirect the learner to someone who can. Practice scenario: A junior nurse confides in you about a personal issue affecting their work. You maintain ethical boundaries by not engaging romantically or financially. You assure confidentiality but clarify that safety concerns must be reported. When you realize you cannot provide the needed support, you redirect them to a specialized resource.',
+        ar: 'المرشد يملك سلطة ولا يجوز أن يستغلها. والحدود تشمل عدم وجود علاقة عاطفية أو تعاملات مالية أو استخدام العلاقة لمصلحة شخصية. والسرية تنطبق بنفس حدود أي علاقة مهنية، ويجب الإبلاغ عن قلق السلامة رغم ذلك. وإذا لم يستطع المرشد المساعدة فالخطوة الصادقة إحالة المتعلم لمن يستطيع. سيناريو عملي: يبوح لك ممرض مبتدئ بمشكلة شخصية تؤثر على عمله. تحافظ على الحدود الأخلاقية بعدم الدخول في علاقة عاطفية أو مالية. تؤكد على السرية ولكن توضح أن مخاوف السلامة يجب أن يتم الإبلاغ عنها. عندما تدرك أنك لا تستطيع تقديم الدعم المطلوب، توجهه إلى مورد متخصص.',
         kp: [
           'Power must not be exploited',
           'No romantic or financial involvement',
@@ -3721,8 +3726,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What performance management is for',
         tAr: 'الغرض من إدارة الأداء',
-        en: 'Performance management sets clear expectations, supports people to meet them and addresses persistent shortfalls fairly. It is not a punishment system. Most performance problems are really clarity, training, equipment or workload problems, so the first question is always whether the person knew what was expected and had what they needed to deliver it.',
-        ar: 'إدارة الأداء تحدد توقعات واضحة وتدعم الناس لتحقيقها وتعالج القصور المستمر بعدل. وهي ليست نظام عقاب. ومعظم مشكلات الأداء في الحقيقة مشكلات وضوح أو تدريب أو معدات أو عبء عمل، فالسؤال الأول دائماً هل عرف الشخص ما هو متوقع وهل ملك ما يحتاجه لأدائه.',
+        en: 'Performance management sets clear expectations, supports people to meet them and addresses persistent shortfalls fairly. It is not a punishment system. Most performance problems are really clarity, training, equipment or workload problems, so the first question is always whether the person knew what was expected and had what they needed to deliver it. Practice scenario: You notice a nurse consistently missing documentation steps. Before assuming poor performance, you check if the expectations were clear, if they received adequate training, and if the workload is manageable. You then discuss the issue, offering support and clarifying expectations, checking it\'s not a punishment but a chance to improve.',
+        ar: 'إدارة الأداء تحدد توقعات واضحة وتدعم الناس لتحقيقها وتعالج القصور المستمر بعدل. وهي ليست نظام عقاب. ومعظم مشكلات الأداء في الحقيقة مشكلات وضوح أو تدريب أو معدات أو عبء عمل، فالسؤال الأول دائماً هل عرف الشخص ما هو متوقع وهل ملك ما يحتاجه لأدائه. سيناريو عملي: تلاحظ أن ممرضة تُفوّت خطوات التوثيق باستمرار. قبل افتراض سوء الأداء، تتحقق مما إذا كانت التوقعات واضحة، وما إذا كانت قد تلقت التدريب الكافي، وما إذا كان عبء العمل قابلاً للإدارة. ثم تناقش المشكلة، وتقدم الدعم وتوضح التوقعات، مع التأكد من أنها ليست عقابًا بل فرصة للتحسين.',
         kp: [
           'Clear expectations, support, fair handling of shortfalls',
           'Not a punishment system',
@@ -3737,8 +3742,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Giving feedback well',
         tAr: 'تقديم التغذية الراجعة جيداً',
-        en: 'Effective feedback is specific, timely, behavioural and owned by the giver. "I saw you check the patient identity before the blood transfusion" is useful; "you are good" is not. Feedback should describe the behaviour and its effect, ask for the person view, and end with an agreed next step. Praise in public, correct in private.',
-        ar: 'التغذية الراجعة الفعّالة محددة وفي وقتها وسلوكية ويتبناها من يقدمها. فقول "رأيتك تتحقق من هوية المريض قبل نقل الدم" مفيد، أما "أنت جيد" فلا. ويجب أن تصف السلوك وأثره وتطلب رأي الشخص وتنتهي بخطوة تالية متفق عليها. امدح علناً وصحّح على انفراد.',
+        en: 'Effective feedback is specific, timely, behavioural and owned by the giver. "I saw you check the patient identity before the blood transfusion" is useful; "you are good" is not. Feedback should describe the behaviour and its effect, ask for the person view, and end with an agreed next step. Praise in public, correct in private. Practice scenario: You observe a colleague correctly verifying a patient\'s identity before administering medication. You provide specific feedback: \'I noticed you checked the patient\'s identity before giving the medication, which checks safety.\' You ask for their perspective and end with a positive note, reinforcing the behavior.',
+        ar: 'التغذية الراجعة الفعّالة محددة وفي وقتها وسلوكية ويتبناها من يقدمها. فقول "رأيتك تتحقق من هوية المريض قبل نقل الدم" مفيد، أما "أنت جيد" فلا. ويجب أن تصف السلوك وأثره وتطلب رأي الشخص وتنتهي بخطوة تالية متفق عليها. امدح علناً وصحّح على انفراد. سيناريو عملي: تلاحظ زميلًا يتحقق بشكل صحيح من هوية المريض قبل إعطاء الدواء. تقدم تعليقًا محددًا: \'لاحظت أنك تحققت من هوية المريض قبل إعطاء الدواء، مما يدعم السلامة.\' تطلب وجهة نظرهم وتنهي بملاحظة إيجابية، معززًا السلوك.',
         kp: [
           'Specific, timely, behavioural, owned',
           'Describe behaviour and effect, ask their view',
@@ -3753,8 +3758,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Difficult and formal conversations',
         tAr: 'الحوارات الصعبة والرسمية',
-        en: 'When informal feedback has not worked, a formal conversation follows: state the gap with evidence, hear the response, agree a written improvement plan with dates and support, and set a review. The person must know the consequences of not improving. Document facts, not opinions, and keep the process private and consistent with policy and any union or HR process.',
-        ar: 'حين لا تنجح التغذية الراجعة غير الرسمية يأتي حوار رسمي: اذكر الفجوة بالأدلة واسمع الرد واتفق على خطة تحسين مكتوبة بتواريخ ودعم وحدد مراجعة. ويجب أن يعرف الشخص عواقب عدم التحسن. ووثّق الحقائق لا الآراء وأبقِ العملية سرية ومتسقة مع السياسة وأي عملية نقابية أو موارد بشرية.',
+        en: 'When informal feedback has not worked, a formal conversation follows: state the gap with evidence, hear the response, agree a written improvement plan with dates and support, and set a review. The person must know the consequences of not improving. Document facts, not opinions, and keep the process private and consistent with policy and any union or HR process. Practice scenario: After repeated informal feedback, a nurse continues to miss critical patient assessments. You increase supervision immediately so patients are assessed safely, then schedule a formal meeting, present evidence of the gaps, and listen to their response. Together, you agree on a written improvement plan with clear dates and support, checking they understand the consequences of not improving.',
+        ar: 'حين لا تنجح التغذية الراجعة غير الرسمية يأتي حوار رسمي: اذكر الفجوة بالأدلة واسمع الرد واتفق على خطة تحسين مكتوبة بتواريخ ودعم وحدد مراجعة. ويجب أن يعرف الشخص عواقب عدم التحسن. ووثّق الحقائق لا الآراء وأبقِ العملية سرية ومتسقة مع السياسة وأي عملية نقابية أو موارد بشرية. سيناريو عملي: بعد تعليقات غير رسمية متكررة، تستمر ممرضة في تفويت تقييمات حرجة للمرضى. تزيد الإشراف على الفور لدعم تقييم المرضى بأمان، ثم تحدد موعدًا لاجتماع رسمي، وتقدم أدلة على الفجوات، وتستمع إلى ردها. معًا، تتفقان على خطة تحسين مكتوبة مع تواريخ واضحة ودعم، وتتحقق من فهمها لعواقب عدم التحسن.',
         kp: [
           'State gap with evidence, hear the response',
           'Written improvement plan with dates and support',
@@ -3769,8 +3774,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Recognising good performance',
         tAr: 'تقدير الأداء الجيد',
-        en: 'Recognition is a performance tool, not a courtesy. Specific recognition of the behaviour you want repeated is far more powerful than generic praise, and it should be timely, fair and visible. Units that only notice mistakes teach staff that the only way to be seen is to fail. Fair recognition also means not rewarding the loudest person while the quiet reliable staff go unnoticed.',
-        ar: 'التقدير أداة أداء لا مجاملة. والتقدير المحدد للسلوك المرغوب في تكراره أقوى بكثير من المدح العام، ويجب أن يكون في وقته وعادلاً ومرئياً. والوحدات التي تلاحظ الأخطاء فقط تعلم موظفيها أن الطريق الوحيد للظهور هو الفشل. والتقدير العادل يعني أيضاً عدم مكافأة الأعلى صوتاً بينما يبقى الهادئ الموثوق دون تقدير.',
+        en: 'Recognition is a performance tool, not a courtesy. Specific recognition of the behaviour you want repeated is far more powerful than generic praise, and it should be timely, fair and visible. Units that only notice mistakes teach staff that the only way to be seen is to fail. Fair recognition also means not rewarding the loudest person while the quiet reliable staff go unnoticed. Practice scenario: You notice a quiet nurse consistently completing tasks accurately and on time. You publicly recognize their reliability: \'I appreciate how you consistently complete tasks accurately and on time, setting a great example for the team.\' This checks their efforts are visible and encourages others to follow suit.',
+        ar: 'التقدير أداة أداء لا مجاملة. والتقدير المحدد للسلوك المرغوب في تكراره أقوى بكثير من المدح العام، ويجب أن يكون في وقته وعادلاً ومرئياً. والوحدات التي تلاحظ الأخطاء فقط تعلم موظفيها أن الطريق الوحيد للظهور هو الفشل. والتقدير العادل يعني أيضاً عدم مكافأة الأعلى صوتاً بينما يبقى الهادئ الموثوق دون تقدير. سيناريو عملي: تلاحظ ممرضة هادئة تنجز المهام بدقة وفي الوقت المحدد باستمرار. تعترف بموثوقيتها علنًا: \'أقدر كيف تنجزين المهام بدقة وفي الوقت المحدد باستمرار، مما يضع مثالًا رائعًا للفريق.\' هذا يدعم أن جهودها مرئية ويشجع الآخرين على الاحتذاء بها.',
         kp: [
           'Recognise the behaviour you want repeated',
           'Timely, fair, visible',
@@ -4024,8 +4029,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Where policy meets the bedside',
         tAr: 'حيث تلتقي السياسة بالسرير',
-        en: 'Health policy is the set of decisions about funding, access, staffing, scope and standards that shape what a nurse can do at the bedside. A staffing ratio, a prescribing rule or a discharge criterion is policy. Nurses see the consequences of policy first, which makes their evidence valuable in policy debates, yet they are often absent from the table where decisions are made.',
-        ar: 'السياسة الصحية مجموعة القرارات حول التمويل والوصول والتوظيف والنطاق والمعايير التي تحدد ما يمكن للممرض فعله عند السرير. فنسبة التوظيف وقاعدة الوصف ومعيار الخروج كلها سياسة. ويرى الممرضون نتائج السياسة أولاً وهذا يجعل أدلتهم قيمة في النقاش، لكنهم غالباً غائبون عن طاولة القرار.',
+        en: 'Health policy is the set of decisions about funding, access, staffing, scope and standards that shape what a nurse can do at the bedside. A staffing ratio, a prescribing rule or a discharge criterion is policy. Nurses see the consequences of policy first, which makes their evidence valuable in policy debates, yet they are often absent from the table where decisions are made. Practice scenario: You notice a new staffing policy leads to delayed discharges. You assess a patient\'s condition worsening due to prolonged stay, escalate to the charge nurse, and document the incident. You then teach the patient about their rights and involve them in advocating for timely care, coordinating with the unit manager to discuss policy impact.',
+        ar: 'السياسة الصحية مجموعة القرارات حول التمويل والوصول والتوظيف والنطاق والمعايير التي تحدد ما يمكن للممرض فعله عند السرير. فنسبة التوظيف وقاعدة الوصف ومعيار الخروج كلها سياسة. ويرى الممرضون نتائج السياسة أولاً وهذا يجعل أدلتهم قيمة في النقاش، لكنهم غالباً غائبون عن طاولة القرار. سيناريو عملي: تلاحظ أن سياسة التوظيف الجديدة تؤدي إلى تأخير خروج المرضى. تقيّم حالة مريض تتدهور بسبب الإقامة الطويلة، وتصعّد الأمر إلى الممرض المسؤول، وتوثّق الحادثة. بعد ذلك، تثقف المريض حول حقوقه وتشركه في الدعوة للحصول على رعاية في الوقت المناسب، وتنسق مع مدير الوحدة لمناقشة تأثير السياسة.',
         kp: [
           'Policy sets funding, access, staffing, scope',
           'Nurses see consequences first',
@@ -4040,8 +4045,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Advocacy at three levels',
         tAr: 'المناصرة على ثلاثة مستويات',
-        en: 'Advocacy happens for a patient, for a group and for a population. Patient advocacy means protecting an individual choice and safety. Professional advocacy means speaking for the conditions of safe practice. Population advocacy means working on access, prevention and social determinants. The same skills apply at each level: evidence, a clear ask, and a credible messenger.',
-        ar: 'المناصرة تكون لمريض ولجماعة ولسكان. فمناصرة المريض تعني حماية خياره وسلامته. والمناصرة المهنية تعني التحدث عن ظروف الممارسة الآمنة. ومناصرة السكان تعني العمل على الوصول والوقاية والمحددات الاجتماعية. والمهارات نفسها تنطبق في كل مستوى: الدليل والطلب الواضح والرسول الموثوق.',
+        en: 'Advocacy happens for a patient, for a group and for a population. Patient advocacy means protecting an individual choice and safety. Professional advocacy means speaking for the conditions of safe practice. Population advocacy means working on access, prevention and social determinants. The same skills apply at each level: evidence, a clear ask, and a credible messenger. Practice scenario: You identify a patient struggling with medication costs. You assess their financial barriers, escalate to the social worker, and document the issue. You teach the patient about available resources and advocate for professional changes to improve affordability, coordinating with the pharmacy team to explore solutions.',
+        ar: 'المناصرة تكون لمريض ولجماعة ولسكان. فمناصرة المريض تعني حماية خياره وسلامته. والمناصرة المهنية تعني التحدث عن ظروف الممارسة الآمنة. ومناصرة السكان تعني العمل على الوصول والوقاية والمحددات الاجتماعية. والمهارات نفسها تنطبق في كل مستوى: الدليل والطلب الواضح والرسول الموثوق. سيناريو عملي: تلاحظ مريضًا يعاني من تكاليف الأدوية. تقيّم العوائق المالية، وتصعّد الأمر إلى الأخصائي الاجتماعي، وتوثّق المشكلة. تثقف المريض حول الموارد المتاحة وتدافع عن تغييرات مهنية لتحسين القدرة على تحمل التكاليف، وتنسق مع فريق الصيدلة لاستكشاف الحلول.',
         kp: [
           'Patient, professional and population advocacy',
           'Same skills at each level',
@@ -4056,8 +4061,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'How nurses influence policy',
         tAr: 'كيف يؤثر الممرضون في السياسة',
-        en: 'Nurses influence policy by voting and engaging with professional associations, contributing data and case examples, joining committees, responding to consultations, and building relationships with decision makers. Testimony is strongest when it pairs a patient story with a number and a specific recommendation. Persistence matters: policy moves in windows, and prepared people use them.',
-        ar: 'يؤثر الممرضون في السياسة بالتصويت والانخراط في الجمعيات المهنية وتقديم البيانات والأمثلة الواقعية والانضمام للجان والرد على الاستشارات وبناء علاقات مع صناع القرار. والشهادة أقوى حين تجمع قصة مريض مع رقم وتوصية محددة. والمثابرة مهمة: فالسياسة تتحرك في نوافذ، والمستعدون يستغلونها.',
+        en: 'Nurses influence policy by voting and engaging with professional associations, contributing data and case examples, joining committees, responding to consultations, and building relationships with decision makers. Testimony is strongest when it pairs a patient story with a number and a specific recommendation. Persistence matters: policy moves in windows, and prepared people use them. Practice scenario: You witness a recurring issue with equipment shortages. You assess the impact on patient care, escalate to the unit manager, and document the pattern. You contribute data to a committee meeting, pairing a patient story with a specific ask for improved supply management, and build relationships with decision-makers to advocate for change.',
+        ar: 'يؤثر الممرضون في السياسة بالتصويت والانخراط في الجمعيات المهنية وتقديم البيانات والأمثلة الواقعية والانضمام للجان والرد على الاستشارات وبناء علاقات مع صناع القرار. والشهادة أقوى حين تجمع قصة مريض مع رقم وتوصية محددة. والمثابرة مهمة: فالسياسة تتحرك في نوافذ، والمستعدون يستغلونها. سيناريو عملي: تلاحظ مشكلة متكررة في نقص المعدات. تقيّم تأثيرها على رعاية المرضى، وتصعّد الأمر إلى مدير الوحدة، وتوثّق النمط. تساهم بالبيانات في اجتماع اللجنة، وتربط قصة مريض بطلب محدد لتحسين إدارة الإمدادات، وتبني علاقات مع صناع القرار للدعوة إلى التغيير.',
         kp: [
           'Associations, committees, consultations, relationships',
           'Pair a patient story with a number and a specific ask',
@@ -4072,8 +4077,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Ethics in advocacy',
         tAr: 'أخلاقيات المناصرة',
-        en: 'Advocacy must respect the person being advocated for. Speak with people, not about them, and protect confidentiality when telling their story. Do not use a patient case for influence without consent and anonymisation. Advocacy also carries a duty of accuracy: overstating evidence to win an argument damages the credibility nurses need for the next debate.',
-        ar: 'يجب أن تحترم المناصرة من تُناصَر عنه. تحدث مع الناس لا عنهم، واحمِ السرية عند رواية قصتهم. ولا تستخدم حالة مريض للتأثير دون موافقة وإخفاء هوية. وتحمل المناصرة واجب الدقة أيضاً: فالمبالغة في الدليل لكسب الجدل تضر بالمصداقية التي يحتاجها الممرضون في النقاش التالي.',
+        en: 'Advocacy must respect the person being advocated for. Speak with people, not about them, and protect confidentiality when telling their story. Do not use a patient case for influence without consent and anonymisation. Advocacy also carries a duty of accuracy: overstating evidence to win an argument damages the credibility nurses need for the next debate. Practice scenario: A patient asks you to share their story to improve hospital policies. You assess their consent and anonymize details, escalating to the ethics committee if needed. You teach the patient about advocacy boundaries and accurately represent their experience, checking confidentiality and credibility in your efforts.',
+        ar: 'يجب أن تحترم المناصرة من تُناصَر عنه. تحدث مع الناس لا عنهم، واحمِ السرية عند رواية قصتهم. ولا تستخدم حالة مريض للتأثير دون موافقة وإخفاء هوية. وتحمل المناصرة واجب الدقة أيضاً: فالمبالغة في الدليل لكسب الجدل تضر بالمصداقية التي يحتاجها الممرضون في النقاش التالي. سيناريو عملي: يطلب منك مريض مشاركة قصته لتحسين سياسات المستشفى. تقيّم موافقته وتخفي تفاصيل الهوية، وتصعّد الأمر إلى لجنة الأخلاقيات إذا لزم الأمر. تثقف المريض حول حدود الدعوة وتمثل تجربته بدقة، مع دعم السرية والمصداقية في جهودك.',
         kp: [
           'Speak with people, not about them',
           'Consent and anonymisation for patient stories',
@@ -4327,8 +4332,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What speaking up means',
         tAr: 'معنى التحدث',
-        en: 'Speaking up is raising a concern about unsafe, unethical or illegal practice, including when the person concerned is senior. It ranges from a question at the bedside to a formal protected disclosure. Most harm is preventable and most preventable harm was known to someone who did not feel able to say it.',
-        ar: 'التحدث هو إثارة قلق حول ممارسة غير آمنة أو غير أخلاقية أو غير قانونية، بما في ذلك حين يكون المعني أعلى مرتبة. ويمتد من سؤال عند السرير إلى إفصاح رسمي محمي. ومعظم الضرر يمكن منعه ومعظم الضرر الممكن منعه كان معروفاً لشخص لم يشعر بالقدرة على قوله.',
+        en: 'Speaking up is raising a concern about unsafe, unethical or illegal practice, including when the person concerned is senior. It ranges from a question at the bedside to a formal protected disclosure. Most harm is preventable and most preventable harm was known to someone who did not feel able to say it. Practice scenario: You notice a senior nurse consistently skipping hand hygiene before procedures. Speaking up means you raise this concern, even though it involves a senior staff member. You prompt them before patient contact, and if the pattern continues you raise it through the proper route because silence puts patients at risk.',
+        ar: 'التحدث هو إثارة قلق حول ممارسة غير آمنة أو غير أخلاقية أو غير قانونية، بما في ذلك حين يكون المعني أعلى مرتبة. ويمتد من سؤال عند السرير إلى إفصاح رسمي محمي. ومعظم الضرر يمكن منعه ومعظم الضرر الممكن منعه كان معروفاً لشخص لم يشعر بالقدرة على قوله. سيناريو عملي: تلاحظ أن ممرضة أقدم تتجاهل باستمرار نظافة اليدين قبل الإجراءات. التحدث عن ذلك يعني أنك تثير هذا القلق، حتى لو كان يتعلق بموظف أقدم. تقوم بتذكيرها قبل التواصل مع المريض، وإذا استمر النمط تثير القضية من خلال القناة المناسبة لأن الصمت يعرض المرضى للخطر.',
         kp: [
           'Raising concerns about unsafe, unethical or illegal practice',
           'Includes concerns about senior staff',
@@ -4343,8 +4348,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Barriers and enablers',
         tAr: 'العوائق والممكّنات',
-        en: 'Barriers include hierarchy, fear of reprisal, uncertainty about the concern, loyalty to colleagues and the belief that nothing will change. Enablers include psychological safety, clear escalation routes, leaders who thank people for raising concerns, and visible action afterwards. A single example of a colleague being punished for speaking up can silence a unit for years.',
-        ar: 'العوائق تشمل التسلسل الهرمي والخوف من الانتقام وعدم اليقين بشأن القلق والولاء للزملاء والاعتقاد بأن لا شيء سيتغير. والممكّنات تشمل الأمان النفسي ومسارات تصعيد واضحة وقادة يشكرون من يثير القلق وإجراءً مرئياً بعدها. ومثال واحد لزميل عوقب على تحدثه قد يُسكت وحدة لسنوات.',
+        en: 'Barriers include hierarchy, fear of reprisal, uncertainty about the concern, loyalty to colleagues and the belief that nothing will change. Enablers include psychological safety, clear escalation routes, leaders who thank people for raising concerns, and visible action afterwards. A single example of a colleague being punished for speaking up can silence a unit for years. Practice scenario: You witness a colleague being reprimanded for raising a safety concern. This creates fear and uncertainty, silencing others. To enable speaking up, you should advocate for psychological safety, clear escalation routes, and leaders who appreciate and act on concerns, checking a supportive environment for all.',
+        ar: 'العوائق تشمل التسلسل الهرمي والخوف من الانتقام وعدم اليقين بشأن القلق والولاء للزملاء والاعتقاد بأن لا شيء سيتغير. والممكّنات تشمل الأمان النفسي ومسارات تصعيد واضحة وقادة يشكرون من يثير القلق وإجراءً مرئياً بعدها. ومثال واحد لزميل عوقب على تحدثه قد يُسكت وحدة لسنوات. سيناريو عملي: تشهد توبيخ زميل لرفعه مخاوف تتعلق بالسلامة. هذا يخلق الخوف وعدم اليقين، ويجعل الآخرين صامتين. لتمكين التحدث، يجب أن تدعو إلى الأمان النفسي، وطرق تصعيد واضحة، وقادة يقدرون المخاوف ويتخذون إجراءات بشأنها، مما يدعم بيئة داعمة للجميع.',
         kp: [
           'Hierarchy, fear of reprisal, uncertainty, loyalty',
           'Psychological safety and clear routes enable speaking up',
@@ -4359,8 +4364,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'How to raise a concern well',
         tAr: 'كيفية إثارة القلق جيداً',
-        en: 'Raise the concern early, privately where possible, with facts rather than accusations. Describe what you observed, why it worries you and what you think should happen. Use assertive tools such as CUS or the two-challenge rule if the first attempt is dismissed. Record dates, times and what was said. If the concern is not addressed, escalate in writing through the chain of command.',
-        ar: 'أثر القلق مبكراً وعلى انفراد حيث أمكن وبحقائق لا اتهامات. صف ما لاحظته ولماذا يقلقك وما تعتقد أنه يجب فعله. استخدم أدوات الحزم كـ CUS أو قاعدة التحدي مرتين إذا استُهين بالمحاولة الأولى. سجّل التواريخ والأوقات وما قيل. وإذا لم يُعالج القلق فصعّد كتابياً عبر سلسلة القيادة.',
+        en: 'Raise the concern early, privately where possible, with facts rather than accusations. Describe what you observed, why it worries you and what you think should happen. Use assertive tools such as CUS or the two-challenge rule if the first attempt is dismissed. Record dates, times and what was said. If the concern is not addressed, escalate in writing through the chain of command. Practice scenario: You observe a medication error but are unsure how to address it. First make the patient safe and notify the prescriber and pharmacy, then raise the concern privately, stating the facts without accusation. Describe what you saw, why it worries you, and suggest immediate corrective action. If ignored, record details and escalate in writing to check patient safety.',
+        ar: 'أثر القلق مبكراً وعلى انفراد حيث أمكن وبحقائق لا اتهامات. صف ما لاحظته ولماذا يقلقك وما تعتقد أنه يجب فعله. استخدم أدوات الحزم كـ CUS أو قاعدة التحدي مرتين إذا استُهين بالمحاولة الأولى. سجّل التواريخ والأوقات وما قيل. وإذا لم يُعالج القلق فصعّد كتابياً عبر سلسلة القيادة. سيناريو عملي: تلاحظ خطأ في الدواء ولكنك غير متأكد من كيفية معالجته. أولاً، تأكد من سلامة المريض وأبلغ الطبيب والصيدلية، ثم أثير القلق بشكل خاص، مع ذكر الحقائق دون اتهام. صف ما رأيته، ولماذا يقلقك، واقترح إجراءً تصحيحياً فورياً. إذا تم تجاهله، سجل التفاصيل وصعد القضية كتابياً للتأكد من سلامة المريض.',
         kp: [
           'Early, private, facts not accusations',
           'Say what you saw, why it worries you, what should happen',
@@ -4375,8 +4380,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Protection and aftermath',
         tAr: 'الحماية وما بعدها',
-        en: 'Many systems give legal protection to disclosures made in good faith through the proper channel, and prohibit retaliation. Protection usually depends on following the defined route and on the concern being reasonable, not on being proved right. After speaking up, the person may need support, and the organisation owes feedback about what happened as a result.',
-        ar: 'تمنح أنظمة كثيرة حماية قانونية للإفصاحات المقدمة بحسن نية عبر القناة الصحيحة وتحظر الانتقام. وتعتمد الحماية عادة على اتباع المسار المحدد وعلى معقولية القلق لا على إثبات صحته. وبعد التحدث قد يحتاج الشخص دعماً، وتدين المؤسسة بتغذية راجعة عما حدث نتيجة لذلك.',
+        en: 'Many systems give legal protection to disclosures made in good faith through the proper channel, and prohibit retaliation. Protection usually depends on following the defined route and on the concern being reasonable, not on being proved right. After speaking up, the person may need support, and the organisation owes feedback about what happened as a result. Practice scenario: After reporting a safety issue, you face subtle retaliation from colleagues. You seek support through the speaking-up route, keep factual records, and ask for feedback on the outcome of your report and what protection applies locally.',
+        ar: 'تمنح أنظمة كثيرة حماية قانونية للإفصاحات المقدمة بحسن نية عبر القناة الصحيحة وتحظر الانتقام. وتعتمد الحماية عادة على اتباع المسار المحدد وعلى معقولية القلق لا على إثبات صحته. وبعد التحدث قد يحتاج الشخص دعماً، وتدين المؤسسة بتغذية راجعة عما حدث نتيجة لذلك. سيناريو عملي: بعد الإبلاغ عن قضية سلامة، تواجه انتقاماً خفياً من الزملاء. تطلب الدعم من خلال قناة التحدث، وتحتفظ بسجلات وقائعية، وتطلب ردود فعل حول نتيجة تقريرك وما هي الحماية المطبقة محلياً.',
         kp: [
           'Protection usually requires good faith and the proper channel',
           'Retaliation is prohibited',
@@ -4630,8 +4635,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Ethical leadership in practice',
         tAr: 'القيادة الأخلاقية في الممارسة',
-        en: 'Ethical leadership means decisions are transparent, fair, consistent and defensible, even when nobody is watching. It includes treating staff and patients with respect, keeping promises, admitting mistakes, and refusing to let targets override safety. Leaders set the ethical climate: when a leader bends a rule for convenience, staff learn that rules are optional.',
-        ar: 'القيادة الأخلاقية تعني قرارات شفافة وعادلة ومتسقة وقابلة للدفاع حتى حين لا يراقب أحد. وتشمل معاملة الموظفين والمرضى باحترام والوفاء بالوعود والاعتراف بالأخطاء ورفض ترك الأهداف تتجاوز السلامة. والقادة يضعون المناخ الأخلاقي: فحين يلوي قائد قاعدة للمصلحة يتعلم الموظفون أن القواعد اختيارية.',
+        en: 'Ethical leadership means decisions are transparent, fair, consistent and defensible, even when nobody is watching. It includes treating staff and patients with respect, keeping promises, admitting mistakes, and refusing to let targets override safety. Leaders set the ethical climate: when a leader bends a rule for convenience, staff learn that rules are optional. Practice scenario: A patient needs urgent transfer, but the ambulance is delayed. You notice a colleague wants to bend the rules to use a private vehicle, citing the patient\'s condition. Remember, ethical leadership means decisions are transparent and fair. You must assess the patient\'s stability, escalate to a senior if needed, and document the situation, checking safety isn\'t compromised for convenience.',
+        ar: 'القيادة الأخلاقية تعني قرارات شفافة وعادلة ومتسقة وقابلة للدفاع حتى حين لا يراقب أحد. وتشمل معاملة الموظفين والمرضى باحترام والوفاء بالوعود والاعتراف بالأخطاء ورفض ترك الأهداف تتجاوز السلامة. والقادة يضعون المناخ الأخلاقي: فحين يلوي قائد قاعدة للمصلحة يتعلم الموظفون أن القواعد اختيارية. سيناريو عملي: يحتاج مريض إلى نقل عاجل، لكن سيارة الإسعاف متأخرة. تلاحظ أن زميلًا يريد خرق القواعد لاستخدام مركبة خاصة، مستشهدًا بحالة المريض. تذكر أن القيادة الأخلاقية تعني أن تكون القرارات شفافة وعادلة. يجب عليك تقييم استقرار المريض، والتصعيد إلى مسؤول إذا لزم الأمر، وتوثيق الموقف، مع دعم عدم التضحية بالسلامة من أجل الراحة.',
         kp: [
           'Transparent, fair, consistent, defensible',
           'Respect, keep promises, admit mistakes',
@@ -4646,8 +4651,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Moral distress and moral courage',
         tAr: 'الضيق الأخلاقي والشجاعة الأخلاقية',
-        en: 'Moral distress is what a nurse feels when they know the right action but are prevented from taking it, for example by resources, policy or hierarchy. It is not a personal weakness and, unaddressed, it drives burnout and leaving. Moral courage is acting on the right course despite the risk to yourself, such as insisting on an escalation when a senior colleague disagrees.',
-        ar: 'الضيق الأخلاقي ما يشعر به الممرض حين يعرف الإجراء الصحيح لكن يُمنع من اتخاذه بسبب الموارد أو السياسة أو التسلسل. وهو ليس ضعفاً شخصياً، وإذا لم يُعالج يؤدي للاحتراق وترك المهنة. والشجاعة الأخلاقية التصرف وفق المسار الصحيح رغم المخاطرة على النفس كالإصرار على التصعيد حين يخالف زميل أكبر.',
+        en: 'Moral distress is what a nurse feels when they know the right action but are prevented from taking it, for example by resources, policy or hierarchy. It is not a personal weakness and, unaddressed, it drives burnout and leaving. Moral courage is acting on the right course despite the risk to yourself, such as insisting on an escalation when a senior colleague disagrees. Practice scenario: You believe a patient needs an urgent test, but a senior nurse dismisses your concern. You feel moral distress, knowing the right action but blocked by hierarchy. You must assess the patient\'s condition, escalate your concern to a doctor or manager, and document your actions, demonstrating moral courage by advocating for the patient despite the risk of disagreement.',
+        ar: 'الضيق الأخلاقي ما يشعر به الممرض حين يعرف الإجراء الصحيح لكن يُمنع من اتخاذه بسبب الموارد أو السياسة أو التسلسل. وهو ليس ضعفاً شخصياً، وإذا لم يُعالج يؤدي للاحتراق وترك المهنة. والشجاعة الأخلاقية التصرف وفق المسار الصحيح رغم المخاطرة على النفس كالإصرار على التصعيد حين يخالف زميل أكبر. سيناريو عملي: تعتقد أن المريض يحتاج إلى فحص عاجل، لكن ممرضة أقدم تتجاهل قلقك. تشعر بالضيق الأخلاقي، مع معرفة الإجراء الصحيح ولكن تمنعك التسلسل الهرمي. يجب عليك تقييم حالة المريض، والتصعيد إلى طبيب أو مدير، وتوثيق إجراءاتك، وإظهار الشجاعة الأخلاقية من خلال الدفاع عن المريض على الرغم من خطر الخلاف.',
         kp: [
           'Moral distress: knowing the right action but being blocked',
           'Unaddressed, it drives burnout and attrition',
@@ -4662,8 +4667,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Ethical frameworks',
         tAr: 'الأطر الأخلاقية',
-        en: 'Four principles guide most clinical decisions: autonomy (respect the person choice), beneficence (act for their good), non-maleficence (avoid harm) and justice (fair use of resources). Deontology judges the act itself; consequentialism judges the outcome; virtue ethics asks what a good nurse would do. When principles conflict, the nurse names the conflict and seeks a structured ethics discussion rather than deciding alone.',
-        ar: 'أربعة مبادئ توجه معظم القرارات الإكلينيكية: الاستقلالية (احترام خيار الشخص) والإحسان (العمل لمصلحته) وعدم الإضرار (تجنب الضرر) والعدالة (الاستخدام العادل للموارد). والواجبية تحكم على الفعل نفسه، والنتائجية على النتيجة، وأخلاقيات الفضيلة تسأل ما يفعله ممرض صالح. وعند تعارض المبادئ يسمي الممرض التعارض ويسعى لحوار أخلاقي منظم لا لقرار منفرد.',
+        en: 'Four principles guide most clinical decisions: autonomy (respect the person choice), beneficence (act for their good), non-maleficence (avoid harm) and justice (fair use of resources). Deontology judges the act itself; consequentialism judges the outcome; virtue ethics asks what a good nurse would do. When principles conflict, the nurse names the conflict and seeks a structured ethics discussion rather than deciding alone. Practice scenario: A family insists on a treatment the team believes may not benefit the patient, raising questions of beneficence and non-maleficence. You must assess the patient\'s wishes and condition, escalate to an ethics consultation, and document the conflict. Use a structured ethics process, naming the principles at stake, to check a fair and respectful resolution for all involved.',
+        ar: 'أربعة مبادئ توجه معظم القرارات الإكلينيكية: الاستقلالية (احترام خيار الشخص) والإحسان (العمل لمصلحته) وعدم الإضرار (تجنب الضرر) والعدالة (الاستخدام العادل للموارد). والواجبية تحكم على الفعل نفسه، والنتائجية على النتيجة، وأخلاقيات الفضيلة تسأل ما يفعله ممرض صالح. وعند تعارض المبادئ يسمي الممرض التعارض ويسعى لحوار أخلاقي منظم لا لقرار منفرد. سيناريو عملي: تصر عائلة على علاج يعتقد الفريق أنه قد لا يفيد المريض، مما يثير تساؤلات حول النفع وعدم الإضرار. يجب عليك تقييم رغبات المريض وحالته، وتصعيد الأمر إلى استشارة أخلاقية، وتوثيق النزاع. استخدم عملية أخلاقية منظمة، مع ذكر المبادئ المعنية، للتحقق من حل عادل ومحترم لجميع الأطراف المعنية.',
         kp: [
           'Autonomy, beneficence, non-maleficence, justice',
           'Different frameworks judge act, outcome or character',
@@ -4678,8 +4683,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Ethics support and prevention',
         tAr: 'الدعم الأخلاقي والوقاية',
-        en: 'Ethics committees, clinical ethics consultation, debriefs and supervision give staff a legitimate space to reason through hard cases. Leaders reduce moral distress by involving staff in decisions that affect them, being honest about constraints, and shielding staff from being made to carry avoidable ethical compromise. Silence about constraint is what turns a resource problem into a moral injury.',
-        ar: 'لجان الأخلاقيات والاستشارة الأخلاقية الإكلينيكية والمراجعات والإشراف تمنح الموظفين مساحة مشروعة للتفكير في الحالات الصعبة. ويقلل القادة الضيق الأخلاقي بإشراك الموظفين في القرارات التي تمسهم والصدق بشأن القيود وحماية الموظفين من تحمل تسويات أخلاقية يمكن تجنبها. والصمت عن القيود هو ما يحول مشكلة موارد إلى جرح أخلاقي.',
+        en: 'Ethics committees, clinical ethics consultation, debriefs and supervision give staff a legitimate space to reason through hard cases. Leaders reduce moral distress by involving staff in decisions that affect them, being honest about constraints, and shielding staff from being made to carry avoidable ethical compromise. Silence about constraint is what turns a resource problem into a moral injury. Practice scenario: Staff are frustrated by resource shortages affecting patient care. You notice silence about these constraints is causing moral injury. You must assess the impact on staff and patients, escalate to leadership for ethics consultation, and document the issues. Involve staff in finding solutions, being honest about limitations, to prevent further moral distress and promote ethical practice.',
+        ar: 'لجان الأخلاقيات والاستشارة الأخلاقية الإكلينيكية والمراجعات والإشراف تمنح الموظفين مساحة مشروعة للتفكير في الحالات الصعبة. ويقلل القادة الضيق الأخلاقي بإشراك الموظفين في القرارات التي تمسهم والصدق بشأن القيود وحماية الموظفين من تحمل تسويات أخلاقية يمكن تجنبها. والصمت عن القيود هو ما يحول مشكلة موارد إلى جرح أخلاقي. سيناريو عملي: يشعر الموظفون بالإحباط بسبب نقص الموارد الذي يؤثر على رعاية المرضى. تلاحظ أن الصمت حول هذه القيود يسبب إصابة أخلاقية. يجب عليك تقييم التأثير على الموظفين والمرضى، والتصعيد إلى القيادة من أجل الاستشارة الأخلاقية، وتوثيق القضايا. إشراك الموظفين في إيجاد الحلول، مع الصدق حول القيود، لمنع المزيد من الضيق الأخلاقي وتعزيز الممارسة الأخلاقية.',
         kp: [
           'Ethics committees and consultation are legitimate routes',
           'Involve staff, be honest about constraints',
@@ -4933,8 +4938,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What rounds are for',
         tAr: 'الغرض من الجولات',
-        en: 'Interprofessional rounds bring medicine, nursing, pharmacy, physiotherapy, nutrition and others together to agree one plan for the patient. Done well, they reduce duplication, catch conflicting orders, shorten stays and improve discharge planning. Done badly, they become a physician monologue at the end of the bed with the nurse silent and the patient absent from the conversation.',
-        ar: 'الجولات بين التخصصات تجمع الطب والتمريض والصيدلة والعلاج الطبيعي والتغذية وغيرهم للاتفاق على خطة واحدة للمريض. وإذا أُديرت جيداً قللت التكرار وكشفت تعارض الأوامر وقصرت الإقامة وحسّنت التخطيط للخروج. وإذا أُديرت سيئاً صارت حديثاً طبياً منفرداً عند نهاية السرير والممرض صامت والمريض غائب عن الحوار.',
+        en: 'Interprofessional rounds bring medicine, nursing, pharmacy, physiotherapy, nutrition and others together to agree one plan for the patient. Done well, they reduce duplication, catch conflicting orders, shorten stays and improve discharge planning. Done badly, they become a physician monologue at the end of the bed with the nurse silent and the patient absent from the conversation. Practice scenario: You notice a patient\'s care plan includes conflicting orders from different professions. During interprofessional rounds, you raise this issue, checking all team members agree on one plan. By doing so, you prevent potential harm and streamline the patient\'s care, demonstrating the value of collaborative decision-making.',
+        ar: 'الجولات بين التخصصات تجمع الطب والتمريض والصيدلة والعلاج الطبيعي والتغذية وغيرهم للاتفاق على خطة واحدة للمريض. وإذا أُديرت جيداً قللت التكرار وكشفت تعارض الأوامر وقصرت الإقامة وحسّنت التخطيط للخروج. وإذا أُديرت سيئاً صارت حديثاً طبياً منفرداً عند نهاية السرير والممرض صامت والمريض غائب عن الحوار. سيناريو عملي: تلاحظ وجود أوامر متضاربة من مهن مختلفة في خطة رعاية المريض. خلال الجولات متعددة التخصصات، تثير هذه القضية، وتدعم اتفاق جميع أعضاء الفريق على خطة واحدة. من خلال ذلك، تمنع حدوث ضرر محتمل وتنسق رعاية المريض، مما يظهر قيمة صنع القرار التعاوني.',
         kp: [
           'One agreed plan across professions',
           'Reduces duplication and conflicting orders',
@@ -4949,8 +4954,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The nurse contribution',
         tAr: 'إسهام الممرض',
-        en: 'The nurse holds the 24-hour view: what changed overnight, how the patient responded, what they ate, whether they slept, what the family said. That perspective is essential to safe decisions. Coming prepared with a short structured summary, the current concerns and a clear question makes the nurse contribution count instead of being squeezed out.',
-        ar: 'يملك الممرض رؤية 24 ساعة: ما تغير ليلاً وكيف استجاب المريض وماذا أكل وهل نام وماذا قالت الأسرة. وهذا المنظور أساسي للقرارات الآمنة. والحضور مستعداً بملخص منظم قصير والقلق الحالي وسؤال واضح يجعل إسهام الممرض مؤثراً لا مُزاحاً.',
+        en: 'The nurse holds the 24-hour view: what changed overnight, how the patient responded, what they ate, whether they slept, what the family said. That perspective is essential to safe decisions. Coming prepared with a short structured summary, the current concerns and a clear question makes the nurse contribution count instead of being squeezed out. Practice scenario: You prepare a structured summary of a patient\'s overnight changes, including their response to treatment, intake, sleep, and family concerns. During rounds, you present this information clearly and ask a specific question about the patient\'s care. Your contribution checks the team makes informed decisions, highlighting the nurse\'s unique perspective.',
+        ar: 'يملك الممرض رؤية 24 ساعة: ما تغير ليلاً وكيف استجاب المريض وماذا أكل وهل نام وماذا قالت الأسرة. وهذا المنظور أساسي للقرارات الآمنة. والحضور مستعداً بملخص منظم قصير والقلق الحالي وسؤال واضح يجعل إسهام الممرض مؤثراً لا مُزاحاً. سيناريو عملي: تعد ملخصًا منظمًا للتغيرات التي طرأت على المريض أثناء الليل، بما في ذلك استجابته للعلاج، والتناول، والنوم، ومخاوف الأسرة. خلال الجولات، تقدم هذه المعلومات بوضوح وتطرح سؤالًا محددًا حول رعاية المريض. يدعم إسهامك اتخاذ الفريق لقرارات مستنيرة، مما يسلط الضوء على منظور الممرضة الفريد.',
         kp: [
           'The nurse holds the 24-hour view',
           'What changed, response, intake, sleep, family',
@@ -4965,8 +4970,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Making rounds work',
         tAr: 'جعل الجولات فعّالة',
-        en: 'Effective rounds have a fixed time, a chair, a checklist and a plan for each patient that names the responsible person and the timeframe. Actions are recorded and read back. The patient is included where possible, and their goals are on the agenda. A short huddle afterwards confirms who does what, which is what turns discussion into care.',
-        ar: 'الجولات الفعّالة لها وقت ثابت ورئيس قائمة تحقق وخطة لكل مريض تسمي المسؤول والزمن. وتُسجل الإجراءات وتُقرأ مرة أخرى. ويُشرك المريض حيث أمكن وتكون أهدافه على جدول الأعمال. واجتماع قصير بعدها يؤكد من يفعل ماذا، وهو ما يحول الحوار إلى رعاية.',
+        en: 'Effective rounds have a fixed time, a chair, a checklist and a plan for each patient that names the responsible person and the timeframe. Actions are recorded and read back. The patient is included where possible, and their goals are on the agenda. A short huddle afterwards confirms who does what, which is what turns discussion into care. Practice scenario: You lead interprofessional rounds, checking a fixed time, a designated chair, and a checklist for each patient. You record actions and read them back to the team, including the patient\'s goals. After rounds, you hold a brief huddle to assign tasks, checking everyone knows their responsibilities and turning discussion into actionable care.',
+        ar: 'الجولات الفعّالة لها وقت ثابت ورئيس قائمة تحقق وخطة لكل مريض تسمي المسؤول والزمن. وتُسجل الإجراءات وتُقرأ مرة أخرى. ويُشرك المريض حيث أمكن وتكون أهدافه على جدول الأعمال. واجتماع قصير بعدها يؤكد من يفعل ماذا، وهو ما يحول الحوار إلى رعاية. سيناريو عملي: تقود الجولات متعددة التخصصات، وتدعم وجود وقت محدد، ورئيس محدد للجولة، وقائمة مرجعية لكل مريض. تسجل الإجراءات وتعيد قراءتها للفريق، بما في ذلك أهداف المريض. بعد الجولات، تعقد اجتماعًا قصيرًا لتوزيع المهام، مما يدعم معرفة الجميع لمسؤولياتهم وتحويل المناقشة إلى رعاية قابلة للتنفيذ.',
         kp: [
           'Fixed time, chair, checklist, named owner and timeframe',
           'Record actions and read them back',
@@ -4981,8 +4986,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'When rounds go wrong',
         tAr: 'حين تسوء الجولات',
-        en: 'Common failures are hierarchy that silences junior voices, unclear leadership, missing professions, and no record of decisions. Safety risks appear when a plan changes on rounds and the bedside nurse is not told. The nurse response is to ask for the plan in writing or repeat it back, to name the concern clearly, and to escalate if a decision seems unsafe.',
-        ar: 'الإخفاقات الشائعة هي التسلسل الذي يُسكت الأصوات الصغيرة وغياب القيادة الواضحة ونقص المهن وعدم تسجيل القرارات. وتظهر مخاطر السلامة حين تتغير الخطة في الجولة ولا يُبلَّغ ممرض السرير. واستجابة الممرض طلب الخطة كتابةً أو إعادتها والتصريح بالقلق والتصعيد إن بدا القرار غير آمن.',
+        en: 'Common failures are hierarchy that silences junior voices, unclear leadership, missing professions, and no record of decisions. Safety risks appear when a plan changes on rounds and the bedside nurse is not told. The nurse response is to ask for the plan in writing or repeat it back, to name the concern clearly, and to escalate if a decision seems unsafe. Practice scenario: During rounds, you notice a plan change that could impact patient safety, but the bedside nurse is not informed. You ask for the plan in writing, repeat it back to confirm understanding, and clearly express your concern. If the decision still seems unsafe, you escalate the issue to check the patient\'s well-being.',
+        ar: 'الإخفاقات الشائعة هي التسلسل الذي يُسكت الأصوات الصغيرة وغياب القيادة الواضحة ونقص المهن وعدم تسجيل القرارات. وتظهر مخاطر السلامة حين تتغير الخطة في الجولة ولا يُبلَّغ ممرض السرير. واستجابة الممرض طلب الخطة كتابةً أو إعادتها والتصريح بالقلق والتصعيد إن بدا القرار غير آمن. سيناريو عملي: خلال الجولات، تلاحظ تغييرًا في الخطة قد يؤثر على سلامة المريض، ولكن ممرضة السرير غير مطلعة. تطلب الخطة كتابيًا، وتعيد قراءتها للتأكد من الفهم، وتعبر بوضوح عن قلقك. إذا بدا القرار غير آمن، تصعد القضية لدعم رفاهية المريض.',
         kp: [
           'Hierarchy, unclear leadership, missing professions, no record',
           'Plan changes must reach the bedside nurse',
@@ -5236,8 +5241,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Why they are avoided',
         tAr: 'لماذا تُتجنب',
-        en: 'Difficult conversations involve bad news, poor performance, conflict or grief. Leaders avoid them because they fear damaging relationships or being disliked, and because they feel unprepared. Avoidance is more costly than the conversation: problems grow, other staff lose trust in fairness, and the eventual conversation becomes bigger and later than it needed to be.',
-        ar: 'الحوارات الصعبة تتضمن أخباراً سيئة أو أداءً ضعيفاً أو صراعاً أو حزناً. ويتجنبها القادة خوفاً من إيذاء العلاقات أو عدم المحبة ولشعورهم بعدم الاستعداد. والتجنب أكلف من الحوار: فالمشكلات تنمو ويفقد بقية الموظفين الثقة بالعدالة ويصبح الحوار لاحقاً أكبر وأكثر تأخراً مما كان يجب.',
+        en: 'Difficult conversations involve bad news, poor performance, conflict or grief. Leaders avoid them because they fear damaging relationships or being disliked, and because they feel unprepared. Avoidance is more costly than the conversation: problems grow, other staff lose trust in fairness, and the eventual conversation becomes bigger and later than it needed to be. Practice scenario: A staff nurse consistently misses documentation deadlines. You notice other nurses covering for them, creating resentment. Avoiding this conversation risks worsening morale and trust in your leadership. Assess the situation, then kindly but directly address the issue with the nurse, focusing on the impact of missed deadlines on the team.',
+        ar: 'الحوارات الصعبة تتضمن أخباراً سيئة أو أداءً ضعيفاً أو صراعاً أو حزناً. ويتجنبها القادة خوفاً من إيذاء العلاقات أو عدم المحبة ولشعورهم بعدم الاستعداد. والتجنب أكلف من الحوار: فالمشكلات تنمو ويفقد بقية الموظفين الثقة بالعدالة ويصبح الحوار لاحقاً أكبر وأكثر تأخراً مما كان يجب. سيناريو عملي: ممرض يتجاهل باستمرار مواعيد توثيق السجلات. تلاحظ أن الممرضين الآخرين يغطون عليه، مما يخلق استياءً. تجنب هذا الحوار يهدد بتفاقم الروح المعنوية والثقة في قيادتك. قيّم الوضع، ثم ناقش المشكلة مع الممرض بصراحة ولطف، مع التركيز على تأثير التأخير على الفريق.',
         kp: [
           'Bad news, performance, conflict, grief',
           'Avoided from fear of damaging relationships',
@@ -5252,8 +5257,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Structure for a hard conversation',
         tAr: 'هيكل للحوار الصعب',
-        en: 'Prepare the purpose in one sentence, the facts you will state, and the outcome you need. Open directly but kindly, without small talk that builds dread. Describe the behaviour and its impact, pause and listen to the response, then agree what happens next. Close by summarising what was agreed and when you will speak again.',
-        ar: 'حدد الغرض في جملة واحدة والحقائق التي ستذكرها والنتيجة التي تحتاجها. افتح مباشرة لكن بلطف دون حديث جانبي يزيد التوجس. صف السلوك وأثره وتوقف واستمع للرد ثم اتفق على ما يحدث تالياً. واختم بتلخيص ما اتفق عليه ومتى ستتحدثان مجدداً.',
+        en: 'Prepare the purpose in one sentence, the facts you will state, and the outcome you need. Open directly but kindly, without small talk that builds dread. Describe the behaviour and its impact, pause and listen to the response, then agree what happens next. Close by summarising what was agreed and when you will speak again. Practice scenario: You need to discuss a medication error with a nurse. Prepare by stating the purpose: \'We need to check patient safety and prevent future errors.\' Present the facts without preamble, describe the impact, listen to their response, and agree on immediate reporting, patient follow-up and fact-finding before any retraining decision. Summarise the plan and schedule a follow-up.',
+        ar: 'حدد الغرض في جملة واحدة والحقائق التي ستذكرها والنتيجة التي تحتاجها. افتح مباشرة لكن بلطف دون حديث جانبي يزيد التوجس. صف السلوك وأثره وتوقف واستمع للرد ثم اتفق على ما يحدث تالياً. واختم بتلخيص ما اتفق عليه ومتى ستتحدثان مجدداً. سيناريو عملي: تحتاج إلى مناقشة خطأ دوائي مع ممرضة. استعد بتوضيح الغرض: \'نحتاج إلى التحقق من سلامة المريض ومنع الأخطاء المستقبلية.\' قدم الحقائق دون مقدمة، واصفًا التأثير، واستمع إلى ردها، واتفق على الإبلاغ الفوري، ومتابعة المريض، وتقصي الحقائق قبل اتخاذ أي قرار بإعادة التدريب. لخص الخطة وحدد موعدًا للمتابعة.',
         kp: [
           'One-sentence purpose, the facts, the needed outcome',
           'Open directly and kindly, no dread-building small talk',
@@ -5268,8 +5273,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Emotion in the room',
         tAr: 'الانفعال في الغرفة',
-        en: 'Strong emotion is normal in these conversations and is not a failure of the meeting. Name it calmly, allow silence, and avoid arguing with feelings. If the person becomes too distressed to continue, pause and reschedule rather than pushing through. If they become threatening, end the conversation, ensure safety and follow the policy for unacceptable behaviour.',
-        ar: 'الانفعال الشديد طبيعي في هذه الحوارات وليس فشلاً للاجتماع. سمّه بهدوء وأتح الصمت ولا تجادل المشاعر. وإذا أصبح الشخص غير قادر على الاستمرار فأوقف وأعد الجدولة بدلاً من المضي. وإذا صار مهدداً فأنهِ الحوار وأمّن السلامة واتبع سياسة السلوك غير المقبول.',
+        en: 'Strong emotion is normal in these conversations and is not a failure of the meeting. Name it calmly, allow silence, and avoid arguing with feelings. If the person becomes too distressed to continue, pause and reschedule rather than pushing through. If they become threatening, end the conversation, ensure safety and follow the policy for unacceptable behaviour. Practice scenario: During a performance discussion, a nurse becomes visibly upset and raises their voice. You acknowledge their distress: \'This is clearly difficult for you.\' Allow silence, avoid debating their feelings, and suggest a brief pause. If they remain overwhelmed, reschedule. If they become threatening, end the meeting and follow safety protocols.',
+        ar: 'الانفعال الشديد طبيعي في هذه الحوارات وليس فشلاً للاجتماع. سمّه بهدوء وأتح الصمت ولا تجادل المشاعر. وإذا أصبح الشخص غير قادر على الاستمرار فأوقف وأعد الجدولة بدلاً من المضي. وإذا صار مهدداً فأنهِ الحوار وأمّن السلامة واتبع سياسة السلوك غير المقبول. سيناريو عملي: أثناء مناقشة الأداء، يصبح الممرض منزعجًا ويرفع صوته. اعترف بضيقهم: \'من الواضح أن هذا صعب عليك.\' اسمح بالصمت، تجنب مناقشة مشاعرهم، واقترح استراحة قصيرة. إذا استمر الانزعاج، أعد الجدولة. إذا أصبح تهديديًا، أنهِ الاجتماع واتبع بروتوكولات السلامة.',
         kp: [
           'Emotion is normal, not failure',
           'Name it, allow silence, do not argue with feelings',
@@ -5284,8 +5289,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Bad news and support',
         tAr: 'الأخبار السيئة والدعم',
-        en: 'When the conversation carries bad news, give it clearly and early, in plain words, without false reassurance. Stop talking and let the person respond. Offer concrete support such as an employee assistance programme, time, a mentor, or a phased return. Follow up afterwards, because the days after the conversation are often harder than the conversation itself.',
-        ar: 'حين يحمل الحوار خبراً سيئاً فأعطه بوضوح ومبكراً بكلمات بسيطة دون طمأنة كاذبة. توقف عن الكلام ودع الشخص يستجيب. واعرض دعماً ملموساً كبرنامج مساعدة الموظفين أو وقت أو مرشد أو عودة تدريجية. وتابع بعدها لأن الأيام التالية للحوار غالباً أصعب من الحوار نفسه.',
+        en: 'When the conversation carries bad news, give it clearly and early, in plain words, without false reassurance. Stop talking and let the person respond. Offer concrete support such as an employee assistance programme, time, a mentor, or a phased return. Follow up afterwards, because the days after the conversation are often harder than the conversation itself. Practice scenario: You must inform a nurse their position is being restructured. Deliver the news clearly and early: \'Unfortunately, your role is changing.\' Stop talking, allow them to respond, and offer concrete support like HR assistance or a mentor. Follow up the next day, as the aftermath is often harder than the initial news.',
+        ar: 'حين يحمل الحوار خبراً سيئاً فأعطه بوضوح ومبكراً بكلمات بسيطة دون طمأنة كاذبة. توقف عن الكلام ودع الشخص يستجيب. واعرض دعماً ملموساً كبرنامج مساعدة الموظفين أو وقت أو مرشد أو عودة تدريجية. وتابع بعدها لأن الأيام التالية للحوار غالباً أصعب من الحوار نفسه. سيناريو عملي: يجب إبلاغ ممرض بإعادة هيكلة وظيفته. قدم الخبر بوضوح وفي وقت مبكر: \'للأسف، دورك يتغير.\' توقف عن الكلام، واسمح لهم بالرد، وقدم دعمًا ملموسًا مثل مساعدة الموارد البشرية أو مرشد. تابع في اليوم التالي، لأن ما بعد الخبر غالبًا أصعب من الخبر نفسه.',
         kp: [
           'Clear, early, plain words, no false reassurance',
           'Stop talking and let them respond',
@@ -5539,8 +5544,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What safety culture is',
         tAr: 'ما هي ثقافة السلامة',
-        en: 'Safety culture is the shared beliefs and behaviours about risk in an organisation: whether people report, whether they are heard, and whether anything changes. It is measured by staff surveys on teamwork, openness, feedback and staffing. Culture is not a poster campaign; it is what happens to the person who reports a problem.',
-        ar: 'ثقافة السلامة هي المعتقدات والسلوكيات المشتركة حول المخاطرة في المؤسسة: هل يبلغ الناس وهل يُسمعون وهل يتغير شيء. وتُقاس باستبيانات الموظفين عن العمل الجماعي والانفتاح والتغذية الراجعة والتوظيف. والثقافة ليست حملة ملصقات بل ما يحدث لمن يبلغ عن مشكلة.',
+        en: 'Safety culture is the shared beliefs and behaviours about risk in an organisation: whether people report, whether they are heard, and whether anything changes. It is measured by staff surveys on teamwork, openness, feedback and staffing. Culture is not a poster campaign; it is what happens to the person who reports a problem. Practice scenario: You notice a colleague hesitates to report a medication error, fearing blame. You first check the patient and notify the prescriber and pharmacy, then encourage them to report, emphasizing that safety culture values openness and learning from mistakes. After reporting, you check they receive feedback on system changes, reinforcing that culture is about support, not punishment.',
+        ar: 'ثقافة السلامة هي المعتقدات والسلوكيات المشتركة حول المخاطرة في المؤسسة: هل يبلغ الناس وهل يُسمعون وهل يتغير شيء. وتُقاس باستبيانات الموظفين عن العمل الجماعي والانفتاح والتغذية الراجعة والتوظيف. والثقافة ليست حملة ملصقات بل ما يحدث لمن يبلغ عن مشكلة. سيناريو عملي: تلاحظ تردد زميل في الإبلاغ عن خطأ دوائي خوفًا من اللوم. أولاً، تحقق من حالة المريض وأبلغ الطبيب والصيدلية، ثم شجعه على الإبلاغ، مؤكدًا أن ثقافة السلامة تقدر الانفتاح والتعلم من الأخطاء. بعد الإبلاغ، تأكد من تلقيه ردود فعل حول التغييرات النظامية، معززًا أن الثقافة تتعلق بالدعم وليس العقاب.',
         kp: [
           'Shared beliefs about risk: report, hear, change',
           'Measured by staff surveys',
@@ -5555,8 +5560,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Just culture',
         tAr: 'الثقافة العادلة',
-        en: 'Just culture separates three things: human error, at-risk behaviour and reckless behaviour. Human error is unintended and calls for support and system change. At-risk behaviour is a shortcut taken without realising the risk, and calls for coaching and system redesign. Reckless behaviour knowingly ignores substantial risk and calls for sanction. Blaming everything destroys reporting; excusing everything destroys accountability.',
-        ar: 'تفصل الثقافة العادلة ثلاثة أمور: الخطأ البشري والسلوك المحفوف بالمخاطرة والسلوك المتهور. فالخطأ البشري غير مقصود ويستدعي الدعم وتغيير النظام. والسلوك المحفوف بالمخاطرة اختصار يُتخذ دون إدراك المخاطرة ويستدعي التوجيه وإعادة تصميم النظام. والسلوك المتهور يتجاهل عمداً مخاطرة كبيرة ويستدعي جزاءً. ولوم كل شيء يدمر الإبلاغ وتبرير كل شيء يدمر المساءلة.',
+        en: 'Just culture separates three things: human error, at-risk behaviour and reckless behaviour. Human error is unintended and calls for support and system change. At-risk behaviour is a shortcut taken without realising the risk, and calls for coaching and system redesign. Reckless behaviour knowingly ignores substantial risk and calls for sanction. Blaming everything destroys reporting; excusing everything destroys accountability. Practice scenario: You observe a nurse taking a shortcut with infection control procedures, unaware of the risk. You stop the shortcut before patient contact, then address the behavior, offering coaching on safer practices and suggesting system redesign to prevent recurrence. You document the incident, focusing on improvement, not blame.',
+        ar: 'تفصل الثقافة العادلة ثلاثة أمور: الخطأ البشري والسلوك المحفوف بالمخاطرة والسلوك المتهور. فالخطأ البشري غير مقصود ويستدعي الدعم وتغيير النظام. والسلوك المحفوف بالمخاطرة اختصار يُتخذ دون إدراك المخاطرة ويستدعي التوجيه وإعادة تصميم النظام. والسلوك المتهور يتجاهل عمداً مخاطرة كبيرة ويستدعي جزاءً. ولوم كل شيء يدمر الإبلاغ وتبرير كل شيء يدمر المساءلة. سيناريو عملي: تلاحظ ممرضة تأخذ اختصارًا في إجراءات مكافحة العدوى، غير مدركة للمخاطر. أوقف الاختصار قبل الاتصال بالمريض، ثم ناقش السلوك، وقدم تدريبًا على الممارسات الأكثر أمانًا، واقترح إعادة تصميم النظام لمنع التكرار. وثق الحادث مع التركيز على التحسين، وليس اللوم.',
         kp: [
           'Human error, at-risk behaviour, reckless behaviour',
           'Error: support and system change; at-risk: coach and redesign',
@@ -5571,8 +5576,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Reporting and learning',
         tAr: 'الإبلاغ والتعلم',
-        en: 'Reporting systems capture incidents and near misses, which are far more numerous and just as instructive. Good systems are easy to use, non-punitive, confidential and, critically, give feedback to the reporter. Data should be analysed for patterns rather than stored. A unit that reports a lot but changes nothing has better paperwork, not better safety.',
-        ar: 'أنظمة الإبلاغ تسجل الحوادث والحوادث الوشيكة، وهي أكثر بكثير ومفيدة بالقدر نفسه. والأنظمة الجيدة سهلة الاستخدام وغير عقابية وسرية والأهم أنها تعطي تغذية راجعة للمُبلِّغ. ويجب تحليل البيانات بحثاً عن الأنماط لا تخزينها. والوحدة التي تبلغ كثيراً ولا تغير شيئاً لديها ورق أفضل لا سلامة أفضل.',
+        en: 'Reporting systems capture incidents and near misses, which are far more numerous and just as instructive. Good systems are easy to use, non-punitive, confidential and, critically, give feedback to the reporter. Data should be analysed for patterns rather than stored. A unit that reports a lot but changes nothing has better paperwork, not better safety. Practice scenario: You witness a near miss during a procedure and report it through the confidential system. You follow up to check the data is analyzed for patterns and that changes are implemented. You share the feedback with your team, emphasizing that reporting without action undermines safety.',
+        ar: 'أنظمة الإبلاغ تسجل الحوادث والحوادث الوشيكة، وهي أكثر بكثير ومفيدة بالقدر نفسه. والأنظمة الجيدة سهلة الاستخدام وغير عقابية وسرية والأهم أنها تعطي تغذية راجعة للمُبلِّغ. ويجب تحليل البيانات بحثاً عن الأنماط لا تخزينها. والوحدة التي تبلغ كثيراً ولا تغير شيئاً لديها ورق أفضل لا سلامة أفضل. سيناريو عملي: تشهد حادثة كادت تحدث أثناء إجراء وتبلغ عنها عبر النظام السري. تتابع للتأكد من تحليل البيانات للبحث عن الأنماط وتنفيذ التغييرات. تشارك التعليقات مع فريقك، مؤكدًا أن الإبلاغ دون إجراءات يقوض السلامة.',
         kp: [
           'Near misses are numerous and instructive',
           'Easy, non-punitive, confidential, with feedback',
@@ -5587,8 +5592,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Building the culture',
         tAr: 'بناء الثقافة',
-        en: 'Culture changes through leadership behaviour, not exhortation: leaders thank people for reporting, respond visibly, share learning widely and hold the line on unsafe shortcuts. Safety huddles, walkrounds, briefings and after-action reviews embed the habit. Psychological safety is the foundation, because without it the reporting systems stay empty.',
-        ar: 'تتغير الثقافة بسلوك القيادة لا بالخطب: يشكر القادة من يبلغون ويستجيبون بشكل مرئي ويشاركون التعلم على نطاق واسع ويصمدون أمام الاختصارات غير الآمنة. والاجتماعات الأمنية والجولات والإحاطات ومراجعات ما بعد الحدث ترسخ العادة. والأمان النفسي هو الأساس، فبدونه تبقى أنظمة الإبلاغ فارغة.',
+        en: 'Culture changes through leadership behaviour, not exhortation: leaders thank people for reporting, respond visibly, share learning widely and hold the line on unsafe shortcuts. Safety huddles, walkrounds, briefings and after-action reviews embed the habit. Psychological safety is the foundation, because without it the reporting systems stay empty. Practice scenario: You lead a safety huddle, thanking staff for recent reports and sharing lessons learned from incidents. You address a recurring unsafe practice, holding the line on standards while encouraging open dialogue. You check psychological safety by actively listening and valuing input from all team members.',
+        ar: 'تتغير الثقافة بسلوك القيادة لا بالخطب: يشكر القادة من يبلغون ويستجيبون بشكل مرئي ويشاركون التعلم على نطاق واسع ويصمدون أمام الاختصارات غير الآمنة. والاجتماعات الأمنية والجولات والإحاطات ومراجعات ما بعد الحدث ترسخ العادة. والأمان النفسي هو الأساس، فبدونه تبقى أنظمة الإبلاغ فارغة. سيناريو عملي: تقود جلسة سلامة، وتشكر الموظفين على التقارير الأخيرة وتشاطر الدروس المستفادة من الحوادث. تتناول ممارسة غير آمنة متكررة، مع الحفاظ على المعايير مع تشجيع الحوار المفتوح. تدعم السلامة النفسية من خلال الاستماع الفعال وتقدير مساهمات جميع أعضاء الفريق.',
         kp: [
           'Leadership behaviour, not exhortation',
           'Thank reporters, respond visibly, share learning',
@@ -5842,8 +5847,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What gets reported',
         tAr: 'ما يُبلَّغ عنه',
-        en: 'Incident reporting covers harm events, near misses and unsafe conditions. Near misses and unsafe conditions are the most valuable because no one was hurt yet and the same failure will recur. Reporting should be prompt, factual and non-judgemental: what happened, when, where, who was involved, what the patient condition was and what was done immediately.',
-        ar: 'الإبلاغ عن الحوادث يشمل أحداث الضرر والحوادث الوشيكة والظروف غير الآمنة. والحوادث الوشيكة والظروف غير الآمنة هي الأثمن لأن أحداً لم يتضرر بعد والفشل نفسه سيتكرر. ويجب أن يكون الإبلاغ سريعاً وواقعياً وغير حُكمي: ما حدث ومتى وأين ومن شارك وحالة المريض وما فُعل فوراً.',
+        en: 'Incident reporting covers harm events, near misses and unsafe conditions. Near misses and unsafe conditions are the most valuable because no one was hurt yet and the same failure will recur. Reporting should be prompt, factual and non-judgemental: what happened, when, where, who was involved, what the patient condition was and what was done immediately. Practice scenario: You notice a near miss where a medication error was caught before administration. You must report this promptly, focusing on facts: what happened, when, where, who was involved, the patient\'s condition, and immediate actions. This non-judgemental approach checks learning from the event without harm.',
+        ar: 'الإبلاغ عن الحوادث يشمل أحداث الضرر والحوادث الوشيكة والظروف غير الآمنة. والحوادث الوشيكة والظروف غير الآمنة هي الأثمن لأن أحداً لم يتضرر بعد والفشل نفسه سيتكرر. ويجب أن يكون الإبلاغ سريعاً وواقعياً وغير حُكمي: ما حدث ومتى وأين ومن شارك وحالة المريض وما فُعل فوراً. سيناريو عملي: تلاحظ خطأً دوائيًا كاد يحدث ولكن تم اكتشافه قبل إعطاء الدواء. يجب عليك الإبلاغ عنه فورًا، مع التركيز على الحقائق: ما حدث، متى، أين، من كان متورطًا، حالة المريض، والإجراءات الفورية. هذا النهج غير الحكمي يدعم التعلم من الحدث دون وقوع ضرر.',
         kp: [
           'Harm events, near misses and unsafe conditions',
           'Near misses are most valuable',
@@ -5858,8 +5863,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Immediate priorities after an event',
         tAr: 'الأولويات الفورية بعد حدث',
-        en: 'The patient comes first: stabilise, assess and treat. Then disclose to the patient and family honestly, as policy and the duty of candour require. Preserve evidence such as the device, packaging or infusion set, and document facts in the record without blame. Report in the incident system, inform the responsible clinician and manager, and support the staff involved.',
-        ar: 'المريض أولاً: استقرار وتقييم وعلاج. ثم الإفصاح للمريض والأسرة بصدق كما تتطلب السياسة وواجب الصراحة. وحافظ على الأدلة كالجهاز أو العبوة أو طقم التسريب ووثّق الحقائق في السجل دون لوم. وأبلغ في نظام الحوادث وأخبر الطبيب المسؤول والمدير وادعم الموظفين المعنيين.',
+        en: 'The patient comes first: stabilise, assess and treat. Then disclose to the patient and family honestly, as policy and the duty of candour require. Preserve evidence such as the device, packaging or infusion set, and document facts in the record without blame. Report in the incident system, inform the responsible clinician and manager, and support the staff involved. Practice scenario: A patient experiences a fall, and you are the first responder. You stabilise the patient, assess their condition, and provide treatment. You then disclose the event honestly to the patient and family, preserve evidence, document facts, and report the incident while supporting the staff involved.',
+        ar: 'المريض أولاً: استقرار وتقييم وعلاج. ثم الإفصاح للمريض والأسرة بصدق كما تتطلب السياسة وواجب الصراحة. وحافظ على الأدلة كالجهاز أو العبوة أو طقم التسريب ووثّق الحقائق في السجل دون لوم. وأبلغ في نظام الحوادث وأخبر الطبيب المسؤول والمدير وادعم الموظفين المعنيين. سيناريو عملي: يتعرض مريض للسقوط، وتكون أنت أول المستجيبين. تقوم بتثبيت المريض، وتقييم حالته، وتقديم العلاج. ثم تبلغ المريض وعائلته بصدق عن الحدث، وتحافظ على الأدلة، وتوثق الحقائق، وتبلغ عن الحادث مع دعم الموظفين المعنيين.',
         kp: [
           'Patient first: stabilise, assess, treat',
           'Disclose honestly; preserve evidence; document facts',
@@ -5874,8 +5879,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'From report to learning',
         tAr: 'من التقرير إلى التعلم',
-        en: 'A report is not an investigation and an investigation is not an improvement. The learning cycle runs: triage by severity, investigate proportionately, identify contributing factors, agree actions with owners and dates, implement, then re-audit to see whether harm actually fell. Closing the loop back to the reporter is what keeps reporting alive.',
-        ar: 'التقرير ليس تحقيقاً والتحقيق ليس تحسيناً. ودورة التعلم: فرز بالخطورة وتحقيق متناسب وتحديد العوامل المساهمة والاتفاق على إجراءات بمسؤولين وتواريخ وتنفيذ ثم إعادة مراجعة لمعرفة هل انخفض الضرر فعلاً. وإغلاق الحلقة مع المُبلِّغ هو ما يبقي الإبلاغ حياً.',
+        en: 'A report is not an investigation and an investigation is not an improvement. The learning cycle runs: triage by severity, investigate proportionately, identify contributing factors, agree actions with owners and dates, implement, then re-audit to see whether harm actually fell. Closing the loop back to the reporter is what keeps reporting alive. Practice scenario: You receive a report of a medication error. You first confirm the patient was assessed and followed up, then triage the severity and investigate contributing factors, and agree on actions with owners and deadlines. After implementation, you re-audit to check harm reduction and provide feedback to the reporter to close the learning loop.',
+        ar: 'التقرير ليس تحقيقاً والتحقيق ليس تحسيناً. ودورة التعلم: فرز بالخطورة وتحقيق متناسب وتحديد العوامل المساهمة والاتفاق على إجراءات بمسؤولين وتواريخ وتنفيذ ثم إعادة مراجعة لمعرفة هل انخفض الضرر فعلاً. وإغلاق الحلقة مع المُبلِّغ هو ما يبقي الإبلاغ حياً. سيناريو عملي: تتلقى تقريرًا عن خطأ دوائي. أولاً، تأكد من تقييم المريض ومتابعته، ثم قيم شدة الخطأ، وحقق في العوامل المساهمة، واتفق على الإجراءات مع المسؤولين والمواعيد النهائية. بعد التنفيذ، أعد التدقيق للتحقق من تقليل الضرر، وقدم ردود فعل للمبلغ لإغلاق حلقة التعلم.',
         kp: [
           'Triage, investigate proportionately, find contributing factors',
           'Actions with owners and dates, then re-audit',
@@ -5890,8 +5895,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Supporting the second victim',
         tAr: 'دعم الضحية الثانية',
-        en: 'Staff involved in a serious event are often traumatised, and some leave the profession. They need acknowledgement, privacy, a chance to tell their story, practical support and, where appropriate, a structured debrief. Punitive responses to honest error drive concealment and remove the organisation best source of information about what really happened.',
-        ar: 'الموظفون المعنيون بحدث خطير غالباً مصدومون وبعضهم يترك المهنة. ويحتاجون اعترافاً وخصوصية وفرصة لرواية ما حدث ودعماً عملياً ومراجعة منظمة عند اللزوم. والاستجابات العقابية للخطأ الصادق تدفع للإخفاء وتزيل أفضل مصدر للمؤسسة عن ما حدث حقاً.',
+        en: 'Staff involved in a serious event are often traumatised, and some leave the profession. They need acknowledgement, privacy, a chance to tell their story, practical support and, where appropriate, a structured debrief. Punitive responses to honest error drive concealment and remove the organisation best source of information about what really happened. Practice scenario: A nurse is distressed after a medication error. You acknowledge their feelings, check privacy, and listen to their account. You offer practical support and arrange a structured debrief, avoiding punitive actions to encourage open reporting and learning from the event.',
+        ar: 'الموظفون المعنيون بحدث خطير غالباً مصدومون وبعضهم يترك المهنة. ويحتاجون اعترافاً وخصوصية وفرصة لرواية ما حدث ودعماً عملياً ومراجعة منظمة عند اللزوم. والاستجابات العقابية للخطأ الصادق تدفع للإخفاء وتزيل أفضل مصدر للمؤسسة عن ما حدث حقاً. سيناريو عملي: تشعر ممرضة بالضيق بعد خطأ دوائي. تعترف بمشاعرها، وتدعم خصوصيتها، وتستمع إلى روايتها. تقدم الدعم العملي وترتب جلسة مناقشة منظمة، مع تجنب الإجراءات العقابية لتشجيع الإبلاغ المفتوح والتعلم من الحدث.',
         kp: [
           'Staff involved may be traumatised',
           'Acknowledge, protect privacy, listen, support',
@@ -6145,8 +6150,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Systems thinking',
         tAr: 'التفكير النظامي',
-        en: 'Systems thinking asks how the design of work made an error likely: staffing, equipment, workflow, communication, training and culture. In a complex system, the same person in a better designed process would not have erred. This does not remove individual responsibility; it explains why blaming one person rarely prevents recurrence.',
-        ar: 'التفكير النظامي يسأل كيف جعل تصميم العمل الخطأ محتملاً: التوظيف والمعدات وسير العمل والتواصل والتدريب والثقافة. وفي نظام معقد، الشخص نفسه في عملية أفضل تصميماً لما أخطأ. وهذا لا يلغي المسؤولية الفردية بل يفسر لماذا نادراً ما يمنع لوم شخص واحد التكرار.',
+        en: 'Systems thinking asks how the design of work made an error likely: staffing, equipment, workflow, communication, training and culture. In a complex system, the same person in a better designed process would not have erred. This does not remove individual responsibility; it explains why blaming one person rarely prevents recurrence. Practice scenario: You notice a medication error on your ward. Instead of blaming the nurse, you ask how the system allowed this. You find understaffing meant no second check, and similar-looking drug packaging confused staff. You propose a redesign: mandatory double-checking and clearer labeling. This systems approach reduces recurrence risk better than punishment alone.',
+        ar: 'التفكير النظامي يسأل كيف جعل تصميم العمل الخطأ محتملاً: التوظيف والمعدات وسير العمل والتواصل والتدريب والثقافة. وفي نظام معقد، الشخص نفسه في عملية أفضل تصميماً لما أخطأ. وهذا لا يلغي المسؤولية الفردية بل يفسر لماذا نادراً ما يمنع لوم شخص واحد التكرار. سيناريو عملي: تلاحظ خطأ دوائي في القسم. بدلاً من لوم الممرضة، تسأل كيف سمح النظام بحدوث ذلك. تكتشف أن نقص الموظفين أدى إلى عدم وجود تحقق مزدوج، وأن التغليف المتشابه للأدوية أربك الموظفين. تقترح إعادة تصميم: التحقق المزدوج الإلزامي وتوسيم أوضح. هذا النهج النظامي يقلل من خطر التكرار بشكل أفضل من العقاب وحده.',
         kp: [
           'Ask how work design made error likely',
           'Same person, better process, no error',
@@ -6161,8 +6166,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Root cause analysis',
         tAr: 'تحليل الجذر السببي',
-        en: 'Root cause analysis is a structured team review of a serious event. It gathers a timeline, identifies what happened, then asks why at each step to find contributing factors rather than a single root. Methods include the five whys, cause and effect (fishbone) diagrams and barrier analysis, which asks which defences should have caught the failure and why they did not.',
-        ar: 'تحليل الجذر السببي مراجعة فريق منظمة لحدث خطير. يجمع تسلسلاً زمنياً ويحدد ما حدث ثم يسأل لماذا في كل خطوة لإيجاد عوامل مساهمة لا جذر واحد. والأساليب تشمل الأسئلة الخمسة لماذا ومخطط السبب والأثر (عظمة السمكة) وتحليل الحواجز الذي يسأل أي الدفاعات كان يجب أن تلتقط الفشل ولماذا لم تفعل.',
+        en: 'Root cause analysis is a structured team review of a serious event. It gathers a timeline, identifies what happened, then asks why at each step to find contributing factors rather than a single root. Methods include the five whys, cause and effect (fishbone) diagrams and barrier analysis, which asks which defences should have caught the failure and why they did not. Practice scenario: After a patient fall has been assessed, treated and reported, you later lead a root cause analysis. You gather the team, create a timeline, and ask \'why\' at each step. You find contributing factors: low staffing, broken call bell, and untrained staff. Using a fishbone diagram, you map these to plan system changes, not just blame the nurse on duty.',
+        ar: 'تحليل الجذر السببي مراجعة فريق منظمة لحدث خطير. يجمع تسلسلاً زمنياً ويحدد ما حدث ثم يسأل لماذا في كل خطوة لإيجاد عوامل مساهمة لا جذر واحد. والأساليب تشمل الأسئلة الخمسة لماذا ومخطط السبب والأثر (عظمة السمكة) وتحليل الحواجز الذي يسأل أي الدفاعات كان يجب أن تلتقط الفشل ولماذا لم تفعل. سيناريو عملي: بعد تقييم وعلاج والإبلاغ عن سقوط مريض، تقود لاحقًا تحليلًا للأسباب الجذرية. تجمع الفريق، وتنشئ جدولًا زمنيًا، وتسأل \'لماذا\' في كل خطوة. تكتشف عوامل مساهمة: نقص الموظفين، جرس استدعاء معطل، وموظفين غير مدربين. باستخدام مخطط عظم السمكة، تقوم برسم هذه العوامل لتخطيط تغييرات النظام، وليس فقط لوم الممرضة المناوبة.',
         kp: [
           'Structured team review of a serious event',
           'Timeline, then why at each step',
@@ -6177,8 +6182,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Contributing factors and actions',
         tAr: 'العوامل المساهمة والإجراءات',
-        en: 'Contributing factors usually span several categories: patient factors, individual, team, task, environment, equipment and organisational. Actions should be strong, meaning they change the system rather than remind people to be careful. Forcing functions and standardisation are stronger than education and warnings, which are weakest.',
-        ar: 'العوامل المساهمة تمتد عادة على فئات عدة: عوامل المريض والفرد والفريق والمهمة والبيئة والمعدات والتنظيم. ويجب أن تكون الإجراءات قوية أي تغير النظام لا تذكّر الناس بالحذر. ووظائف الإلزام والتوحيد أقوى من التعليم والتحذيرات وهي الأضعف.',
+        en: 'Contributing factors usually span several categories: patient factors, individual, team, task, environment, equipment and organisational. Actions should be strong, meaning they change the system rather than remind people to be careful. Forcing functions and standardisation are stronger than education and warnings, which are weakest. Practice scenario: A pressure injury occurs despite protocol. You identify contributing factors: patient\'s limited mobility, staff shortage, and missing pressure-relieving mattress. You propose strong actions: an individualised repositioning schedule that is actually staffed, staffing review, and mattress inventory check. These system changes are stronger than just reminding staff of the protocol.',
+        ar: 'العوامل المساهمة تمتد عادة على فئات عدة: عوامل المريض والفرد والفريق والمهمة والبيئة والمعدات والتنظيم. ويجب أن تكون الإجراءات قوية أي تغير النظام لا تذكّر الناس بالحذر. ووظائف الإلزام والتوحيد أقوى من التعليم والتحذيرات وهي الأضعف. سيناريو عملي: تحدث إصابة ضغط على الرغم من البروتوكول. تحدد العوامل المساهمة: محدودية حركة المريض، نقص الموظفين، وغياب مرتبة تخفيف الضغط. تقترح إجراءات قوية: جدول إعادة وضع فردي يتم تنفيذه فعليًا، مراجعة التوظيف، وفحص مخزون المراتب. هذه التغييرات النظامية أقوى من مجرد تذكير الموظفين بالبروتوكول.',
         kp: [
           'Patient, individual, team, task, environment, equipment, organisation',
           'Strong actions change the system',
@@ -6193,8 +6198,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Limits and pitfalls',
         tAr: 'الحدود والمزالق',
-        en: 'Root cause analysis can fail when it hunts a single cause, when the team lacks frontline staff, when hindsight bias makes actions look obvious, or when recommendations are unowned and never checked. Its purpose is learning, not producing a document. The strongest test is whether the same event could now happen again.',
-        ar: 'قد يفشل تحليل الجذر السببي حين يبحث عن سبب واحد أو يفتقد الفريق موظفي الخط الأول أو يجعل تحيّز الإدراك المتأخر الإجراءات تبدو بديهية أو تبقى التوصيات بلا مالك ولا تُتحقق. وغرضه التعلم لا إنتاج وثيقة. وأقوى اختبار هل يمكن أن يحدث الحدث نفسه الآن مرة أخرى.',
+        en: 'Root cause analysis can fail when it hunts a single cause, when the team lacks frontline staff, when hindsight bias makes actions look obvious, or when recommendations are unowned and never checked. Its purpose is learning, not producing a document. The strongest test is whether the same event could now happen again. Practice scenario: A near-miss medication error occurs. You involve frontline staff in the review, avoiding hindsight bias by focusing on system flaws. You check actions are owned by assigning leads. You test the changes by observing if the error could still occur. This prevents unimplemented recommendations and promotes learning.',
+        ar: 'قد يفشل تحليل الجذر السببي حين يبحث عن سبب واحد أو يفتقد الفريق موظفي الخط الأول أو يجعل تحيّز الإدراك المتأخر الإجراءات تبدو بديهية أو تبقى التوصيات بلا مالك ولا تُتحقق. وغرضه التعلم لا إنتاج وثيقة. وأقوى اختبار هل يمكن أن يحدث الحدث نفسه الآن مرة أخرى. سيناريو عملي: يحدث خطأ دوائي كاد أن يقع. تشرك موظفي الخط الأمامي في المراجعة، وتتجنب التحيز بأثر رجعي من خلال التركيز على عيوب النظام. تدعم امتلاك الإجراءات من خلال تعيين قادة. تختبر التغييرات من خلال مراقبة ما إذا كان الخطأ يمكن أن يحدث مرة أخرى. هذا يمنع التوصيات غير المنفذة ويعزز التعلم.',
         kp: [
           'Fails with a single cause, no frontline voice, hindsight bias',
           'Unowned recommendations are never implemented',
@@ -6448,8 +6453,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Definitions',
         tAr: 'التعريفات',
-        en: 'A sentinel event is an unexpected event that causes death or serious harm, or the risk of it, and signals a need for immediate investigation. A never event is a serious, largely preventable error that should not occur, such as surgery on the wrong site, a retained surgical item, a wrong route medication or an air embolism from a misplaced line. Never events are a subset of sentinel events and are reportable.',
-        ar: 'الحدث الجسيم حدث غير متوقع يسبب الوفاة أو ضرراً جسيماً أو خطر ذلك ويشير للحاجة لتحقيق فوري. والحدث الذي لا يجب أن يحدث خطأ جسيم يمكن منعه غالباً ولا ينبغي حدوثه كالجراحة في موضع خاطئ أو بقاء جسم جراحي أو إعطاء دواء بطريق خاطئ أو انصمام هوائي من قسطرة في غير موضعها. وهي فئة من الأحداث الجسيمة وقابلة للإبلاغ.',
+        en: 'A sentinel event is an unexpected event that causes death or serious harm, or the risk of it, and signals a need for immediate investigation. A never event is a serious, largely preventable error that should not occur, such as surgery on the wrong site, a retained surgical item, a wrong route medication or an air embolism from a misplaced line. Never events are a subset of sentinel events and are reportable. Practice scenario: During the final count the scrub team finds an instrument unaccounted for. You keep the patient and field safe, tell the surgeon immediately, and support the search and imaging the protocol requires before closure decisions are made. You document the discrepancy, actions and outcome, and the team discloses honestly to the patient.',
+        ar: 'الحدث الجسيم حدث غير متوقع يسبب الوفاة أو ضرراً جسيماً أو خطر ذلك ويشير للحاجة لتحقيق فوري. والحدث الذي لا يجب أن يحدث خطأ جسيم يمكن منعه غالباً ولا ينبغي حدوثه كالجراحة في موضع خاطئ أو بقاء جسم جراحي أو إعطاء دواء بطريق خاطئ أو انصمام هوائي من قسطرة في غير موضعها. وهي فئة من الأحداث الجسيمة وقابلة للإبلاغ. سيناريو عملي: أثناء العد النهائي يجد فريق العمليات أداة غير محسوبة. تبقي المريض والحقل آمنين، وتبلغ الجراح فوراً، وتدعم البحث والتصوير الذي يتطلبه البروتوكول قبل اتخاذ قرارات الإغلاق. توثق الاختلاف والإجراءات والنتيجة، ويفصح الفريق بصدق للمريض.',
         kp: [
           'Sentinel: unexpected death or serious harm, needs investigation',
           'Never event: serious, largely preventable, should not happen',
@@ -6464,8 +6469,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Common examples',
         tAr: 'أمثلة شائعة',
-        en: 'Recognised never events include wrong patient, wrong site or wrong procedure surgery; retained instruments or swabs; wrong implant; misidentification of a patient; incompatible blood transfusion; medication by the wrong route such as oral medicine given intravenously; maternal death from a recognised cause in low-risk pregnancy; and death or serious injury from a fall in a facility. The list varies by country, so nurses check the national and local list.',
-        ar: 'تشمل الأحداث المعترف بها الجراحة في مريض خاطئ أو موضع خاطئ أو إجراء خاطئ وبقاء أدوات أو شاش والزرع الخاطئ وسوء تحديد هوية المريض ونقل دم غير متوافق وإعطاء دواء بطريق خاطئ كإعطاء دواء فموي وريدياً ووفاة أم بسبب معروف في حمل منخفض الخطورة والوفاة أو الإصابة الجسيمة من سقوط في منشأة. والقائمة تختلف بالبلد فيتحقق الممرض من القائمة الوطنية والمحلية.',
+        en: 'Recognised never events include wrong patient, wrong site or wrong procedure surgery; retained instruments or swabs; wrong implant; misidentification of a patient; incompatible blood transfusion; medication by the wrong route such as oral medicine given intravenously; maternal death from a recognised cause in low-risk pregnancy; and death or serious injury from a fall in a facility. The list varies by country, so nurses check the national and local list. Practice scenario: You notice a medication prescribed for a patient with a recorded allergy to that drug group. You withhold the dose, check the allergy record with the patient, and escalate to the prescriber and pharmacy for an alternative. You document the near miss and check the allergy alert is visible for the next clinician.',
+        ar: 'تشمل الأحداث المعترف بها الجراحة في مريض خاطئ أو موضع خاطئ أو إجراء خاطئ وبقاء أدوات أو شاش والزرع الخاطئ وسوء تحديد هوية المريض ونقل دم غير متوافق وإعطاء دواء بطريق خاطئ كإعطاء دواء فموي وريدياً ووفاة أم بسبب معروف في حمل منخفض الخطورة والوفاة أو الإصابة الجسيمة من سقوط في منشأة. والقائمة تختلف بالبلد فيتحقق الممرض من القائمة الوطنية والمحلية. سيناريو عملي: تلاحظ دواءً موصوفاً لمريض لديه حساسية مسجلة من مجموعة الدواء تلك. تحجب الجرعة، وتتحقق من سجل الحساسية مع المريض، وتصعّد إلى الواصف والصيدلية لبديل. توثق الحادثة القريبة وتتحقق من ظهور تنبيه الحساسية للطبيب التالي.',
         kp: [
           'Wrong patient, site or procedure; retained items',
           'Misidentification, incompatible transfusion, wrong route',
@@ -6480,8 +6485,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Immediate response',
         tAr: 'الاستجابة الفورية',
-        en: 'Response is the same as for any serious event but faster and more formal: make the patient safe, escalate to senior clinicians and management, disclose to the patient and family, secure evidence, report to the regulator where required, and begin a formal review. Early notification allows immediate organisation-wide alerts, such as withdrawing a batch of drug or quarantining a device.',
-        ar: 'الاستجابة كأي حدث خطير لكن أسرع وأكثر رسمية: أمّن المريض وصعّد لكبار الإكلينيكيين والإدارة وأفصح للمريض والأسرة وأمّن الأدلة وأبلغ الجهة المنظمة عند اللزوم وابدأ مراجعة رسمية. والإخطار المبكر يتيح تنبيهات فورية على مستوى المؤسسة كسحب دفعة دواء أو حجر جهاز.',
+        en: 'Response is the same as for any serious event but faster and more formal: make the patient safe, escalate to senior clinicians and management, disclose to the patient and family, secure evidence, report to the regulator where required, and begin a formal review. Early notification allows immediate organisation-wide alerts, such as withdrawing a batch of drug or quarantining a device. Practice scenario: You notice a patient has received the wrong medication. Make the patient safe by stopping administration, then escalate to senior clinicians and management. Disclose the error to the patient and family, secure evidence, and report to the regulator. Early notification allows immediate alerts, such as withdrawing the medication batch.',
+        ar: 'الاستجابة كأي حدث خطير لكن أسرع وأكثر رسمية: أمّن المريض وصعّد لكبار الإكلينيكيين والإدارة وأفصح للمريض والأسرة وأمّن الأدلة وأبلغ الجهة المنظمة عند اللزوم وابدأ مراجعة رسمية. والإخطار المبكر يتيح تنبيهات فورية على مستوى المؤسسة كسحب دفعة دواء أو حجر جهاز. سيناريو عملي: تلاحظ أن المريض تلقى دواءً خاطئًا. قم بتأمين المريض عن طريق إيقاف الإدارة، ثم قم بالتصعيد إلى الأطباء والإدارة العليا. أفصح عن الخطأ للمريض وعائلته، وآمن الأدلة، وأبلغ المنظم. يسمح الإخطار المبكر بالتنبيهات الفورية، مثل سحب دفعة الدواء.',
         kp: [
           'Make safe, escalate, disclose, secure evidence, report',
           'Formal review begins immediately',
@@ -6496,8 +6501,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Prevention',
         tAr: 'الوقاية',
-        en: 'Most never events are prevented by standardised, hard-wired processes: surgical safety checklists and site marking, barcode identity checks, independent double checks for high-alert drugs, standard concentrations, line labelling and traceability of swabs and instruments. Prevention depends on reliable human factors design, not on individual memory or vigilance.',
-        ar: 'تُمنع معظم الأحداث التي لا يجب أن تحدث بعمليات موحدة ومثبتة: قوائم سلامة الجراحة وتعليم الموضع وفحص الهوية بالباركود والفحص المزدوج المستقل للأدوية عالية الخطورة والتراكيز الموحدة ووسم الخطوط وتتبع الشاش والأدوات. والوقاية تعتمد على تصميم موثوق للعوامل البشرية لا على ذاكرة الأفراد أو يقظتهم.',
+        en: 'Most never events are prevented by standardised, hard-wired processes: surgical safety checklists and site marking, barcode identity checks, independent double checks for high-alert drugs, standard concentrations, line labelling and traceability of swabs and instruments. Prevention depends on reliable human factors design, not on individual memory or vigilance. Practice scenario: Before administering a high-alert medication, you use a barcode scanner to verify the patient\'s identity and medication details. Perform an independent double-check with a colleague, checking the correct medication and route. Document the process, then teach the patient about the safety measures in place to prevent medication errors.',
+        ar: 'تُمنع معظم الأحداث التي لا يجب أن تحدث بعمليات موحدة ومثبتة: قوائم سلامة الجراحة وتعليم الموضع وفحص الهوية بالباركود والفحص المزدوج المستقل للأدوية عالية الخطورة والتراكيز الموحدة ووسم الخطوط وتتبع الشاش والأدوات. والوقاية تعتمد على تصميم موثوق للعوامل البشرية لا على ذاكرة الأفراد أو يقظتهم. سيناريو عملي: قبل إعطاء دواء عالي الخطورة، استخدم ماسح الباركود للتحقق من هوية المريض وتفاصيل الدواء. قم بفحص مزدوج مستقل مع زميل، للتأكد من الدواء الصحيح والطريقة الصحيحة. قم بتوثيق العملية، ثم علم المريض حول تدابير السلامة المتبعة لمنع أخطاء الدواء.',
         kp: [
           'Checklists, site marking, barcode identity',
           'Independent double checks, standard concentrations',
@@ -6751,8 +6756,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Where medication errors happen',
         tAr: 'أين تحدث الأخطاء الدوائية',
-        en: 'Medication errors occur at prescribing, transcribing, dispensing, administering and monitoring. Administration errors are the most visible to nurses, but many originate earlier: an unclear order, a look-alike name, a missing allergy check. Most errors are intercepted before harm, which is why near-miss data is essential.',
-        ar: 'تحدث الأخطاء الدوائية عند الوصف والنسخ والصرف والإعطاء والمراقبة. وأخطاء الإعطاء هي الأظهر للممرضين لكن كثيراً منها ينشأ أبكر: أمر غير واضح أو اسم متشابه أو غياب فحص الحساسية. ومعظم الأخطاء تُعترض قبل الضرر ولهذا فبيانات الحوادث الوشيكة أساسية.',
+        en: 'Medication errors occur at prescribing, transcribing, dispensing, administering and monitoring. Administration errors are the most visible to nurses, but many originate earlier: an unclear order, a look-alike name, a missing allergy check. Most errors are intercepted before harm, which is why near-miss data is essential. Practice scenario: You notice a prescription order for a patient with a known penicillin allergy, but the order specifies amoxicillin. Before administering, you verify the allergy status with the prescriber, preventing a potential error. This near-miss highlights the importance of intercepting errors early, as many originate at the prescribing stage.',
+        ar: 'تحدث الأخطاء الدوائية عند الوصف والنسخ والصرف والإعطاء والمراقبة. وأخطاء الإعطاء هي الأظهر للممرضين لكن كثيراً منها ينشأ أبكر: أمر غير واضح أو اسم متشابه أو غياب فحص الحساسية. ومعظم الأخطاء تُعترض قبل الضرر ولهذا فبيانات الحوادث الوشيكة أساسية. سيناريو عملي: تلاحظ وصفة طبية لمريض لديه حساسية معروفة من البنسلين، ولكن الوصفة تحدد الأموكسيسيلين. قبل إعطاء الدواء، تتحقق من حالة الحساسية مع الطبيب، مما يمنع حدوث خطأ محتمل. يسلط هذا الخطأ القريب الضوء على أهمية اعتراض الأخطاء مبكرًا، حيث أن العديد منها ينشأ في مرحلة الوصف.',
         kp: [
           'Prescribing, transcribing, dispensing, administering, monitoring',
           'Many errors start before administration',
@@ -6767,8 +6772,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The rights and their limits',
         tAr: 'الحقوق وحدودها',
-        en: 'The classic rights are right patient, drug, dose, route and time, with documentation, reason and response added in many frameworks. Checking rights is necessary but not sufficient: tired people performing repeated manual checks make slips. Reliable systems add barcode scanning, standard concentrations and independent double checks for high-alert drugs.',
-        ar: 'الحقوق الكلاسيكية هي المريض الصحيح والدواء والجرعة والطريق والوقت مع إضافة التوثيق والسبب والاستجابة في أطر كثيرة. والتحقق من الحقوق ضروري لكنه غير كافٍ: فالأشخاص المتعبون الذين يجرون فحوصاً يدوية متكررة يرتكبون هفوات. والأنظمة الموثوقة تضيف مسح الباركود والتراكيز الموحدة والفحص المزدوج المستقل للأدوية عالية الخطورة.',
+        en: 'The classic rights are right patient, drug, dose, route and time, with documentation, reason and response added in many frameworks. Checking rights is necessary but not sufficient: tired people performing repeated manual checks make slips. Reliable systems add barcode scanning, standard concentrations and independent double checks for high-alert drugs. Practice scenario: You are preparing to administer a high-alert medication, but the barcode scanner fails to read the label. You stop, double-check the patient identity and medication details manually, and involve a colleague for an independent verification. This checks adherence to the rights and adds an extra layer of safety through a double check.',
+        ar: 'الحقوق الكلاسيكية هي المريض الصحيح والدواء والجرعة والطريق والوقت مع إضافة التوثيق والسبب والاستجابة في أطر كثيرة. والتحقق من الحقوق ضروري لكنه غير كافٍ: فالأشخاص المتعبون الذين يجرون فحوصاً يدوية متكررة يرتكبون هفوات. والأنظمة الموثوقة تضيف مسح الباركود والتراكيز الموحدة والفحص المزدوج المستقل للأدوية عالية الخطورة. سيناريو عملي: أنت تستعد لإعطاء دواء عالي الخطورة، ولكن ماسح الباركود يفشل في قراءة الملصق. تتوقف، وتعيد التحقق يدويًا من هوية المريض وتفاصيل الدواء، وتشرك زميلًا للتحقق المستقل. هذا يدعم الالتزام بالحقوق ويضيف طبقة إضافية من الأمان من خلال التحقق المزدوج.',
         kp: [
           'Right patient, drug, dose, route, time',
           'Rights are necessary but not sufficient',
@@ -6783,8 +6788,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'High-alert medications',
         tAr: 'الأدوية عالية الخطورة',
-        en: 'High-alert drugs carry a heightened risk of significant harm: insulin, anticoagulants, opioids, concentrated electrolytes such as potassium, chemotherapy and neuromuscular blockers. Controls include separate storage, distinctive labelling, limited availability, standard order sets and an independent double check in which a second competent person verifies the calculation and preparation separately.',
-        ar: 'تحمل الأدوية عالية الخطورة خطراً مرتفعاً لضرر كبير: الإنسولين ومضادات التخثر والأفيونيات والكهارل المركزة كالبوتاسيوم والعلاج الكيميائي وموسعات العضلات. والضوابط تشمل تخزيناً منفصلاً ووسماً مميزاً وتوفيراً محدوداً ومجموعات أوامر موحدة وفحصاً مزدوجاً مستقلاً يتحقق فيه شخص كفء ثانٍ من الحساب والتحضير بشكل منفصل.',
+        en: 'High-alert drugs carry a heightened risk of significant harm: insulin, anticoagulants, opioids, concentrated electrolytes such as potassium, chemotherapy and neuromuscular blockers. Controls include separate storage, distinctive labelling, limited availability, standard order sets and an independent double check in which a second competent person verifies the calculation and preparation separately. Practice scenario: You are tasked with administering insulin to a patient. You retrieve the insulin from a separate, clearly labeled high-alert medications cabinet. Before proceeding, you ask a colleague to independently verify your calculation and preparation. This adherence to protocol minimizes the risk of error with this high-alert medication.',
+        ar: 'تحمل الأدوية عالية الخطورة خطراً مرتفعاً لضرر كبير: الإنسولين ومضادات التخثر والأفيونيات والكهارل المركزة كالبوتاسيوم والعلاج الكيميائي وموسعات العضلات. والضوابط تشمل تخزيناً منفصلاً ووسماً مميزاً وتوفيراً محدوداً ومجموعات أوامر موحدة وفحصاً مزدوجاً مستقلاً يتحقق فيه شخص كفء ثانٍ من الحساب والتحضير بشكل منفصل. سيناريو عملي: أنت مكلف بإعطاء الإنسولين لمريض. تحصل على الإنسولين من خزانة أدوية عالية الخطورة منفصلة ومميزة بوضوح. قبل المتابعة، تطلب من زميل التحقق بشكل مستقل من حساباتك وتحضيرك. يقلل هذا الالتزام بالبروتوكول من خطر الخطأ مع هذا الدواء عالي الخطورة.',
         kp: [
           'Insulin, anticoagulants, opioids, concentrated electrolytes',
           'Separate storage, distinctive labels, standard order sets',
@@ -6799,8 +6804,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Reporting and system learning',
         tAr: 'الإبلاغ وتعلم النظام',
-        en: 'Medication error reporting should capture the stage, the drug, the type and the contributing factors. Aggregated data drives system fixes: removing concentrated potassium from wards, separating look-alike packaging, adding weight-based dosing calculators, and improving discharge medication reconciliation. Blaming the last person in the chain hides the upstream causes.',
-        ar: 'يجب أن يسجل الإبلاغ عن الخطأ الدوائي المرحلة والدواء والنوع والعوامل المساهمة. والبيانات المجمعة تدفع إصلاحات نظامية: إزالة البوتاسيوم المركز من الأقسام وفصل العبوات المتشابهة وإضافة حاسبات جرعات بالوزن وتحسين مطابقة أدوية الخروج. ولوم آخر شخص في السلسلة يخفي الأسباب الأولية.',
+        en: 'Medication error reporting should capture the stage, the drug, the type and the contributing factors. Aggregated data drives system fixes: removing concentrated potassium from wards, separating look-alike packaging, adding weight-based dosing calculators, and improving discharge medication reconciliation. Blaming the last person in the chain hides the upstream causes. Practice scenario: You witness a near-miss where a patient almost received the wrong dose due to a transcription error. You report the incident, detailing the stage, drug, type of error, and contributing factors. Your report contributes to aggregated data that identifies systemic issues, leading to improvements like implementing weight-based dosing calculators.',
+        ar: 'يجب أن يسجل الإبلاغ عن الخطأ الدوائي المرحلة والدواء والنوع والعوامل المساهمة. والبيانات المجمعة تدفع إصلاحات نظامية: إزالة البوتاسيوم المركز من الأقسام وفصل العبوات المتشابهة وإضافة حاسبات جرعات بالوزن وتحسين مطابقة أدوية الخروج. ولوم آخر شخص في السلسلة يخفي الأسباب الأولية. سيناريو عملي: تشهد خطأ قريبًا حيث كاد مريض أن يتلقى جرعة خاطئة بسبب خطأ في النقل. تبلغ عن الحادث، مع تفصيل المرحلة والدواء ونوع الخطأ والعوامل المساهمة. يساهم تقريرك في البيانات المجمعة التي تحدد المشكلات النظامية، مما يؤدي إلى تحسينات مثل تنفيذ حاسبات الجرعات القائمة على الوزن.',
         kp: [
           'Capture stage, drug, type and contributing factors',
           'Aggregate data drives system fixes',
@@ -6816,8 +6821,8 @@ const AUTHORED: AuthoredLesson[] = [
         t: 'Barriers and defences that catch errors',
         tAr: 'الحواجز والدفاعات التي تصيد الأخطاء',
         draft: true,
-        en: 'No single barrier catches every error, so hospitals stack them. Barcode medication administration matches the patient\'s wristband to the drug and the order before a dose is given. Smart infusion pumps carry drug libraries with soft and hard dose limits. Tall-man lettering (such as predniSONE versus prednisoLONE) and separate storage pull look-alike medicines apart. Independent double checks place two clinicians on high-alert doses. Each barrier has holes — barcode workarounds, alarm fatigue — which is why the last barrier is always the clinician at the bedside: if anything about a dose surprises you, stop and resolve the surprise before giving it.',
-        ar: 'لا يصيد حاجز واحد كل خطأ لذا تكدّس المستشفيات الحواجز. إعطاء الدواء بالباركود يطابق سوار المريض مع الدواء والأمر قبل إعطاء الجرعة. المضخات الذكية تحمل مكتبات أدوية بحدود جرعات مرنة وصارمة. كتابة الأحرف البارزة والتخزين المنفصل يفرقان الأدوية المتشابهة. والفحص المزدوج المستقل يضع ممارسَين على الجرعات عالية الخطورة. لكل حاجز ثغرات — التفافات الباركود وإجهاد الإنذارات — ولهذا الحاجز الأخير دائماً هو الممارس عند السرير: إن فاجأك شيء في جرعة فتوقف وحلّ المفاجأة قبل الإعطاء.',
+        en: 'No single barrier catches every error, so hospitals stack them. Barcode medication administration matches the patient\'s wristband to the drug and the order before a dose is given. Smart infusion pumps carry drug libraries with soft and hard dose limits. Tall-man lettering (such as predniSONE versus prednisoLONE) and separate storage pull look-alike medicines apart. Independent double checks place two clinicians on high-alert doses. Each barrier has holes — barcode workarounds, alarm fatigue — which is why the last barrier is always the clinician at the bedside: if anything about a dose surprises you, stop and resolve the surprise before giving it. Practice scenario: You are about to give a high-alert medication when the barcode system goes down. You do not bypass the check silently: you follow the downtime procedure, verify the wristband and prescription with a colleague independently, and escalate the outage so the missing electronic check is recorded.',
+        ar: 'لا يصيد حاجز واحد كل خطأ لذا تكدّس المستشفيات الحواجز. إعطاء الدواء بالباركود يطابق سوار المريض مع الدواء والأمر قبل إعطاء الجرعة. المضخات الذكية تحمل مكتبات أدوية بحدود جرعات مرنة وصارمة. كتابة الأحرف البارزة والتخزين المنفصل يفرقان الأدوية المتشابهة. والفحص المزدوج المستقل يضع ممارسَين على الجرعات عالية الخطورة. لكل حاجز ثغرات — التفافات الباركود وإجهاد الإنذارات — ولهذا الحاجز الأخير دائماً هو الممارس عند السرير: إن فاجأك شيء في جرعة فتوقف وحلّ المفاجأة قبل الإعطاء. سيناريو عملي: أنت على وشك إعطاء دواء عالي الخطورة عندما يتوقف نظام الباركود. لا تتجاوز التحقق بصمت: تتبع إجراءات التوقف، تتحقق من السوار والوصفة مع زميل بشكل مستقل، وتصعد العطل بحيث يتم تسجيل التحقق الإلكتروني المفقود.',
         kp: [
           'Stacked defences: barcodes, smart pumps, tall-man lettering, double checks',
           'Every barrier has holes — workarounds and alarm fatigue',
@@ -6833,8 +6838,8 @@ const AUTHORED: AuthoredLesson[] = [
         t: 'Reporting, near misses and just culture',
         tAr: 'الإبلاغ والأخطاء الوشيكة وثقافة العدل',
         draft: true,
-        en: 'An error that is hidden repeats; an error that is reported teaches. Report every error and every near miss — the dose caught at the bedside is as valuable as the one that reached the patient, because both reveal the same weak barrier. A just culture separates human error (console, support, redesign the system) from reckless behaviour (accountability), so staff keep reporting instead of hiding. Reports feed root cause analysis: not who failed, but which step in the process allowed the failure. Nurses file most medication reports not because they err most but because they are the final checkpoint — the last chance to catch everyone else\'s error too.',
-        ar: 'الخطأ المخفي يتكرر والمبلَّغ عنه يعلّم. أبلغ عن كل خطأ وكل خطأ وشيك — الجرعة التي أُمسكت عند السرير بقيمة التي وصلت للمريض لأن كليهما يكشف الحاجز الضعيف نفسه. ثقافة العدل تفصل الخطأ البشري (مواساة ودعم وإعادة تصميم النظام) عن السلوك المتهور (مساءلة) ليستمر الموظفون في الإبلاغ بدل الإخفاء. تغذي البلاغات تحليل الجذور: ليس من أخطأ بل أي خطوة في العملية سمحت بالخطأ. يقدّم الممرضون معظم بلاغات الأدوية لا لأنهم الأكثر خطأً بل لأنهم نقطة التفتيش الأخيرة — الفرصة الأخيرة لصيد أخطاء الجميع أيضاً.',
+        en: 'An error that is hidden repeats; an error that is reported teaches. Report every error and every near miss — the dose caught at the bedside is as valuable as the one that reached the patient, because both reveal the same weak barrier. A just culture separates human error (console, support, redesign the system) from reckless behaviour (accountability), so staff keep reporting instead of hiding. Reports feed root cause analysis: not who failed, but which step in the process allowed the failure. Nurses file most medication reports not because they err most but because they are the final checkpoint — the last chance to catch everyone else\'s error too. Practice scenario: You catch a near miss where a colleague almost administered the wrong dose. You report it immediately, emphasizing the system flaw that allowed the error. In a just culture meeting, you focus on process improvements rather than blaming the individual, checking lessons are learned without fear of retaliation.',
+        ar: 'الخطأ المخفي يتكرر والمبلَّغ عنه يعلّم. أبلغ عن كل خطأ وكل خطأ وشيك — الجرعة التي أُمسكت عند السرير بقيمة التي وصلت للمريض لأن كليهما يكشف الحاجز الضعيف نفسه. ثقافة العدل تفصل الخطأ البشري (مواساة ودعم وإعادة تصميم النظام) عن السلوك المتهور (مساءلة) ليستمر الموظفون في الإبلاغ بدل الإخفاء. تغذي البلاغات تحليل الجذور: ليس من أخطأ بل أي خطوة في العملية سمحت بالخطأ. يقدّم الممرضون معظم بلاغات الأدوية لا لأنهم الأكثر خطأً بل لأنهم نقطة التفتيش الأخيرة — الفرصة الأخيرة لصيد أخطاء الجميع أيضاً. سيناريو عملي: تلاحظ خطأ كاد يحدث عندما كاد زميل أن يعطي جرعة خاطئة. تبلغ عنه على الفور، مع التركيز على خلل النظام الذي سمح بالخطأ. في اجتماع ثقافة عادلة، تركز على تحسين العمليات بدلًا من لوم الفرد، لدعم استخلاص الدروس دون خوف من الانتقام.',
         kp: [
           'Report near misses as well as errors — same weak barrier',
           'Just culture: system redesign for error, accountability for recklessness',
@@ -7088,8 +7093,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Why falls matter',
         tAr: 'لماذا يهم السقوط',
-        en: 'Falls are among the commonest preventable harms in hospital. They cause fractures, head injury, fear of falling, longer stays and loss of independence. Most inpatient falls are multifactorial: medication, delirium, mobility limitation, toileting urgency, environment and footwear. A fall is rarely caused by one factor, so single interventions rarely work.',
-        ar: 'السقوط من أشيع الأضرار الممكن منعها في المستشفى. ويسبب الكسور وإصابات الرأس والخوف من السقوط وطول الإقامة وفقدان الاستقلالية. ومعظم حالات السقوط داخل المستشفى متعددة العوامل: الأدوية والهذيان ومحدودية الحركة وإلحاح التبول والبيئة والحذاء. ونادراً ما ينتج السقوط عن عامل واحد ولهذا نادراً ما تنجح التدخلات المنفردة.',
+        en: 'Falls are among the commonest preventable harms in hospital. They cause fractures, head injury, fear of falling, longer stays and loss of independence. Most inpatient falls are multifactorial: medication, delirium, mobility limitation, toileting urgency, environment and footwear. A fall is rarely caused by one factor, so single interventions rarely work. Practice scenario: A patient on sedatives expresses urgency to use the bathroom. You assess their mobility, footwear, and environment, then assist them to the toilet with a walker. You also lower the bed and check call bell accessibility to minimize fall risk during future attempts.',
+        ar: 'السقوط من أشيع الأضرار الممكن منعها في المستشفى. ويسبب الكسور وإصابات الرأس والخوف من السقوط وطول الإقامة وفقدان الاستقلالية. ومعظم حالات السقوط داخل المستشفى متعددة العوامل: الأدوية والهذيان ومحدودية الحركة وإلحاح التبول والبيئة والحذاء. ونادراً ما ينتج السقوط عن عامل واحد ولهذا نادراً ما تنجح التدخلات المنفردة. سيناريو عملي: مريض يتناول أدوية مهدئة يعبر عن حاجته الملحة لاستخدام الحمام. تقيم حركته، حذائه، والبيئة المحيطة، ثم تساعده للذهاب إلى الحمام باستخدام مشاية. تخفض السرير أيضًا وتدعم سهولة الوصول إلى جرس الاستدعاء لتقليل خطر السقوط في المحاولات المستقبلية.',
         kp: [
           'Common preventable harm with serious consequences',
           'Multifactorial: medication, delirium, mobility, toileting, environment',
@@ -7104,8 +7109,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Assessment and risk',
         tAr: 'التقييم والمخاطرة',
-        en: 'Falls risk assessment on admission and after any change identifies modifiable factors: medication review, cognition, continence, mobility, vision, footwear and environment. Risk scores help communication but are not a substitute for clinical judgement, and a low score does not mean no risk. Reassessment after a fall, a new sedative or a change in condition matters more than the first score.',
-        ar: 'تقييم مخاطرة السقوط عند القبول وبعد أي تغير يحدد العوامل القابلة للتعديل: مراجعة الأدوية والإدراك والتحكم بالبول والحركة والبصر والحذاء والبيئة. ودرجات المخاطرة تساعد التواصل لكنها ليست بديلاً عن الحكم الإكلينيكي، والدرجة المنخفضة لا تعني انعدام المخاطرة. وإعادة التقييم بعد سقوط أو مهدئ جديد أو تغير الحالة أهم من الدرجة الأولى.',
+        en: 'Falls risk assessment on admission and after any change identifies modifiable factors: medication review, cognition, continence, mobility, vision, footwear and environment. Risk scores help communication but are not a substitute for clinical judgement, and a low score does not mean no risk. Reassessment after a fall, a new sedative or a change in condition matters more than the first score. Practice scenario: A patient with a low fall risk score becomes confused after a new medication. You reassess their cognition, gait, and environment, noting the change. You escalate concerns to the team, adjust the care plan, and educate the patient\'s family on fall prevention strategies.',
+        ar: 'تقييم مخاطرة السقوط عند القبول وبعد أي تغير يحدد العوامل القابلة للتعديل: مراجعة الأدوية والإدراك والتحكم بالبول والحركة والبصر والحذاء والبيئة. ودرجات المخاطرة تساعد التواصل لكنها ليست بديلاً عن الحكم الإكلينيكي، والدرجة المنخفضة لا تعني انعدام المخاطرة. وإعادة التقييم بعد سقوط أو مهدئ جديد أو تغير الحالة أهم من الدرجة الأولى. سيناريو عملي: مريض ذو درجة خطر سقوط منخفضة يصبح مرتبكًا بعد دواء جديد. تعيد تقييم إدراكه، مشيته، والبيئة المحيطة، مع ملاحظة التغيير. تصعد المخاوف إلى الفريق، تعدل خطة الرعاية، وتثقف عائلة المريض حول استراتيجيات الوقاية من السقوط.',
         kp: [
           'Assess on admission and after any change',
           'Modifiable factors: drugs, cognition, continence, mobility, vision, footwear',
@@ -7120,8 +7125,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Multifactorial interventions',
         tAr: 'تدخلات متعددة العوامل',
-        en: 'Effective programmes bundle interventions: scheduled toileting and assistance to the bathroom, call bell within reach, bed at the lowest height with brakes on, adequate lighting, non-slip footwear, clutter removal, vision aids within reach, delirium prevention, medication review to reduce sedatives, and supervised mobility rather than restriction. Restraint and bed rails are not falls prevention and can increase injury.',
-        ar: 'البرامج الفعّالة تجمع تدخلات: تبول مجدول ومساعدة على الحمام وجرس في المتناول وسرير بأدنى ارتفاع مع المكابح وإضاءة كافية وحذاء مانع للانزلاق وإزالة الفوضى ومساعدات بصرية في المتناول والوقاية من الهذيان ومراجعة الأدوية لتقليل المهدئات وحركة تحت إشراف لا تقييد. والتقييد والدرابزين ليسا وقاية من السقوط وقد يزيدان الإصابة.',
+        en: 'Effective programmes bundle interventions: scheduled toileting and assistance to the bathroom, call bell within reach, bed at the lowest height with brakes on, adequate lighting, non-slip footwear, clutter removal, vision aids within reach, delirium prevention, medication review to reduce sedatives, and supervised mobility rather than restriction. Restraint and bed rails are not falls prevention and can increase injury. Practice scenario: You notice a patient at risk of falling. You bundle interventions: assist with toileting, check the call bell is reachable, lower the bed, check lighting, provide non-slip footwear, and remove clutter. You also ask the prescriber and pharmacist to review sedating medications and encourage supervised mobility instead of restraint.',
+        ar: 'البرامج الفعّالة تجمع تدخلات: تبول مجدول ومساعدة على الحمام وجرس في المتناول وسرير بأدنى ارتفاع مع المكابح وإضاءة كافية وحذاء مانع للانزلاق وإزالة الفوضى ومساعدات بصرية في المتناول والوقاية من الهذيان ومراجعة الأدوية لتقليل المهدئات وحركة تحت إشراف لا تقييد. والتقييد والدرابزين ليسا وقاية من السقوط وقد يزيدان الإصابة. سيناريو عملي: تلاحظ أن المريض معرض لخطر السقوط. تقوم بتجميع التدخلات: المساعدة في استخدام المرحاض، والتأكد من أن جرس الاستدعاء في متناول اليد، وخفض السرير، وفحص الإضاءة، وتوفير أحذية مانعة للانزلاق، وإزالة الفوضى. كما تطلب من الطبيب والصيدلي مراجعة الأدوية المسببة للنعاس وتشجع على الحركة تحت الإشراف بدلاً من التقييد.',
         kp: [
           'Bundle: toileting, call bell, low bed, lighting, footwear',
           'Delirium prevention and medication review',
@@ -7136,8 +7141,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'After a fall',
         tAr: 'بعد السقوط',
-        en: 'After any fall the nurse does not move the patient immediately if injury is possible: assess for pain, deformity, head injury and neurological change, check for anticoagulant use, and follow the local protocol for imaging and observation. Then document, report, inform the family, review why it happened and change the plan. Post-fall huddles reduce repeat falls.',
-        ar: 'بعد أي سقوط لا تحرك الممرضة المريض فوراً إذا كانت الإصابة محتملة: قيّم الألم والتشوه وإصابة الرأس والتغير العصبي وتحقق من استخدام مضادات التخثر واتبع البروتوكول المحلي للتصوير والمراقبة. ثم وثّق وأبلغ وأخبر الأسرة وراجع سبب الحدوث وغيّر الخطة. والاجتماعات بعد السقوط تقلل تكراره.',
+        en: 'After any fall the nurse does not move the patient immediately if injury is possible: assess for pain, deformity, head injury and neurological change, check for anticoagulant use, and follow the local protocol for imaging and observation. Then document, report, inform the family, review why it happened and change the plan. Post-fall huddles reduce repeat falls. Practice scenario: A patient falls, and you assess for injury, pain, deformity, head injury, and neurological changes before moving them. You check for anticoagulant use, follow the imaging protocol, document the incident, report it, inform the family, and review the fall prevention plan with the team.',
+        ar: 'بعد أي سقوط لا تحرك الممرضة المريض فوراً إذا كانت الإصابة محتملة: قيّم الألم والتشوه وإصابة الرأس والتغير العصبي وتحقق من استخدام مضادات التخثر واتبع البروتوكول المحلي للتصوير والمراقبة. ثم وثّق وأبلغ وأخبر الأسرة وراجع سبب الحدوث وغيّر الخطة. والاجتماعات بعد السقوط تقلل تكراره. سيناريو عملي: يسقط مريض، وتقوم بتقييم الإصابة والألم والتشوه وإصابة الرأس والتغيرات العصبية قبل تحريكه. تتحقق من استخدام مضادات التخثر، وتتبع بروتوكول التصوير، وتوثق الحادث، وتبلغ عنه، وتخبر العائلة، وتراجع خطة الوقاية من السقوط مع الفريق.',
         kp: [
           'Do not move immediately if injury possible',
           'Assess injury, head injury, anticoagulant status',
@@ -7391,8 +7396,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'How pressure injuries develop',
         tAr: 'كيف تتكون قرح الضغط',
-        en: 'Pressure injuries result from sustained pressure, or pressure combined with shear and friction, over a bony prominence, causing ischaemic damage to skin and underlying tissue. Risk factors include immobility, sensory loss, malnutrition, moisture, poor perfusion, age and devices. Damage can begin in hours, and deep tissue injury may appear as intact skin before it declares itself.',
-        ar: 'تنتج قرح الضغط عن ضغط مستمر أو ضغط مع قوة قص واحتكاك فوق بروز عظمي فيحدث ضرر إقفاري للجلد والنسيج تحته. وعوامل الخطر تشمل عدم الحركة وفقدان الإحساس وسوء التغذية والرطوبة وضعف التروية والعمر والأجهزة. وقد يبدأ الضرر في ساعات، وإصابة النسيج العميق قد تظهر كجلد سليم قبل أن تتكشف.',
+        en: 'Pressure injuries result from sustained pressure, or pressure combined with shear and friction, over a bony prominence, causing ischaemic damage to skin and underlying tissue. Risk factors include immobility, sensory loss, malnutrition, moisture, poor perfusion, age and devices. Damage can begin in hours, and deep tissue injury may appear as intact skin before it declares itself. Practice scenario: You identify a patient at risk of pressure injuries due to immobility and poor nutrition. You assess their skin over bony areas for signs of pressure, shear, or friction. You implement preventive measures: regular repositioning, nutrition support, moisture management, and checking devices do not cause pressure.',
+        ar: 'تنتج قرح الضغط عن ضغط مستمر أو ضغط مع قوة قص واحتكاك فوق بروز عظمي فيحدث ضرر إقفاري للجلد والنسيج تحته. وعوامل الخطر تشمل عدم الحركة وفقدان الإحساس وسوء التغذية والرطوبة وضعف التروية والعمر والأجهزة. وقد يبدأ الضرر في ساعات، وإصابة النسيج العميق قد تظهر كجلد سليم قبل أن تتكشف. سيناريو عملي: تحدد مريضًا معرضًا لخطر الإصابة بقرح الفراش بسبب قلة الحركة وسوء التغذية. تقيم جلده فوق المناطق العظمية بحثًا عن علامات الضغط أو القص أو الاحتكاك. تنفذ تدابير وقائية: تغيير الوضعية بانتظام، ودعم التغذية، وإدارة الرطوبة، والتأكد من أن الأجهزة لا تسبب ضغطًا.',
         kp: [
           'Sustained pressure plus shear and friction over bone',
           'Immobility, nutrition, moisture, perfusion, devices',
@@ -7407,8 +7412,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Assessment and staging',
         tAr: 'التقييم والتصنيف',
-        en: 'Risk assessment tools such as Braden score skin integrity risk but do not replace inspection. Staging describes depth: stage 1 is non-blanchable erythema, stage 2 partial thickness loss, stage 3 full thickness loss, stage 4 full thickness with exposed bone, tendon or muscle. Deep tissue injury and unstageable injuries are classified separately. Accurate staging matters because it directs treatment and because it is used for audit.',
-        ar: 'أدوات تقييم المخاطرة كدرجة برادن تقيّم مخاطرة سلامة الجلد لكنها لا تستبدل الفحص. والتصنيف يصف العمق: المرحلة 1 احمرار لا يبيض، والمرحلة 2 فقدان جزئي للسمك، والمرحلة 3 فقدان كامل للسمك، والمرحلة 4 فقدان كامل مع انكشاف العظم أو الوتر أو العضلة. وتُصنف إصابة النسيج العميق والقرح غير القابلة للتصنيف بشكل منفصل. والتصنيف الدقيق مهم لأنه يوجه العلاج ويُستخدم في المراجعة.',
+        en: 'Risk assessment tools such as Braden score skin integrity risk but do not replace inspection. Staging describes depth: stage 1 is non-blanchable erythema, stage 2 partial thickness loss, stage 3 full thickness loss, stage 4 full thickness with exposed bone, tendon or muscle. Deep tissue injury and unstageable injuries are classified separately. Accurate staging matters because it directs treatment and because it is used for audit. Practice scenario: You notice a patient has a dark purple patch on their sacrum that does not blanch under pressure. Using the Braden scale, you assess their risk factors, but you also inspect the area closely. You offload the area immediately, document this as a suspected deep tissue injury rather than a staged pressure injury, and escalate to the wound care team for further evaluation and treatment planning.',
+        ar: 'أدوات تقييم المخاطرة كدرجة برادن تقيّم مخاطرة سلامة الجلد لكنها لا تستبدل الفحص. والتصنيف يصف العمق: المرحلة 1 احمرار لا يبيض، والمرحلة 2 فقدان جزئي للسمك، والمرحلة 3 فقدان كامل للسمك، والمرحلة 4 فقدان كامل مع انكشاف العظم أو الوتر أو العضلة. وتُصنف إصابة النسيج العميق والقرح غير القابلة للتصنيف بشكل منفصل. والتصنيف الدقيق مهم لأنه يوجه العلاج ويُستخدم في المراجعة. سيناريو عملي: تلاحظ وجود بقعة بنفسجية داكنة على منطقة العجز لدى المريض لا تبيض تحت الضغط. باستخدام مقياس برادن، تقيم عوامل الخطر، ولكنك تفحص المنطقة عن كثب. تقوم بتخفيف الضغط عن المنطقة على الفور، وتوثق ذلك كإصابة مشتبه بها في الأنسجة العميقة بدلاً من إصابة ضغط مصنفة، وتصعد الحالة إلى فريق رعاية الجروح لمزيد من التقييم والتخطيط للعلاج.',
         kp: [
           'Braden supports but does not replace inspection',
           'Stage 1 non-blanchable erythema to stage 4 deep exposure',
@@ -7423,8 +7428,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The prevention bundle',
         tAr: 'حزمة الوقاية',
-        en: 'Prevention combines repositioning on an individualised schedule, pressure-redistributing surfaces, skin inspection each shift, keeping skin clean and dry with a barrier cream, adequate nutrition and hydration with dietitian referral, mobilisation, and offloading devices such as heel protectors and specialised cushions. Medical devices need their own checks, because device-related injury is common and often missed.',
-        ar: 'تجمع الوقاية بين تغيير الوضعية بجدول فردي وأسطح تعيد توزيع الضغط وفحص الجلد كل وردية والحفاظ على الجلد نظيفاً وجافاً بكريم حاجز وتغذية وترطيب كافيين مع إحالة لأخصائي تغذية وتحريك الجسد وأجهزة إزالة الحمل كواقيات الكعب والوسائد المخصصة. وتحتاج الأجهزة الطبية فحوصها الخاصة لأن الإصابة المتعلقة بالجهاز شائعة وغالباً ما تُغفل.',
+        en: 'Prevention combines repositioning on an individualised schedule, pressure-redistributing surfaces, skin inspection each shift, keeping skin clean and dry with a barrier cream, adequate nutrition and hydration with dietitian referral, mobilisation, and offloading devices such as heel protectors and specialised cushions. Medical devices need their own checks, because device-related injury is common and often missed. Practice scenario: You notice a patient at risk for pressure injuries due to immobility. You assess their skin, escalate concerns to the nurse in charge, and document findings. You then individualise their repositioning schedule, check a pressure-redistributing surface, and teach them about skin care, nutrition, and offloading devices like heel protectors.',
+        ar: 'تجمع الوقاية بين تغيير الوضعية بجدول فردي وأسطح تعيد توزيع الضغط وفحص الجلد كل وردية والحفاظ على الجلد نظيفاً وجافاً بكريم حاجز وتغذية وترطيب كافيين مع إحالة لأخصائي تغذية وتحريك الجسد وأجهزة إزالة الحمل كواقيات الكعب والوسائد المخصصة. وتحتاج الأجهزة الطبية فحوصها الخاصة لأن الإصابة المتعلقة بالجهاز شائعة وغالباً ما تُغفل. سيناريو عملي: تلاحظ مريضًا معرضًا لخطر الإصابة بقرح الفراش بسبب قلة الحركة. تقيم حالة جلده، وتصعد المخاوف إلى الممرضة المسؤولة، وتوثق النتائج. ثم تضع جدولًا فرديًا لتغيير وضعيته، وتدعم استخدام سطح لتوزيع الضغط، وتعلمه حول العناية بالجلد، والتغذية، وأجهزة تفريغ الضغط مثل واقيات الكعب.',
         kp: [
           'Individualised repositioning, pressure-redistributing surfaces',
           'Skin inspection each shift; keep clean and dry',
@@ -7439,8 +7444,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Programme level prevention',
         tAr: 'الوقاية على مستوى البرنامج',
-        en: 'Unit programmes work when they standardise risk assessment, provide the right surfaces and devices, audit both process and outcome, feed results back to staff, and investigate every stage 3, stage 4 and device-related injury as a system event. Counting prevalence and incidence properly matters: without reliable measurement, improvement cannot be shown.',
-        ar: 'تنجح برامج الوحدات حين توحد تقييم المخاطرة وتوفر الأسطح والأجهزة المناسبة وتراجع العملية والنتيجة وتعيد النتائج للموظفين وتحقق في كل إصابة من المرحلة 3 و4 والمتعلقة بالأجهزة كحدث نظامي. والقياس الصحيح للانتشار والحدوث مهم: فبدون قياس موثوق لا يمكن إثبات التحسن.',
+        en: 'Unit programmes work when they standardise risk assessment, provide the right surfaces and devices, audit both process and outcome, feed results back to staff, and investigate every stage 3, stage 4 and device-related injury as a system event. Counting prevalence and incidence properly matters: without reliable measurement, improvement cannot be shown. Practice scenario: You review your unit pressure injury data and notice audits record completed risk assessments but not whether the right support surfaces were actually provided. You feed both process and outcome results back to staff, check surface and device availability, and arrange for a new device-related injury to be investigated as a system event rather than blamed on one nurse.',
+        ar: 'تنجح برامج الوحدات حين توحد تقييم المخاطرة وتوفر الأسطح والأجهزة المناسبة وتراجع العملية والنتيجة وتعيد النتائج للموظفين وتحقق في كل إصابة من المرحلة 3 و4 والمتعلقة بالأجهزة كحدث نظامي. والقياس الصحيح للانتشار والحدوث مهم: فبدون قياس موثوق لا يمكن إثبات التحسن. سيناريو عملي: تراجع بيانات إصابات الضغط في وحدتك وتلاحظ أن التدقيقات تسجل إتمام تقييمات الخطر لكنها لا تسجل ما إذا كانت أسطح الدعم المناسبة قد وُفرت فعلاً. تعيد نتائج العملية والنتيجة معاً إلى الموظفين، وتتحقق من توفر الأسطح والأجهزة، وترتب للتحقيق في إصابة جديدة مرتبطة بجهاز كحدث نظامي بدلاً من إلقاء اللوم على ممرض واحد.',
         kp: [
           'Standardise assessment, supply surfaces and devices',
           'Audit process and outcome, feed back to staff',
@@ -7694,8 +7699,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Why hand hygiene still fails',
         tAr: 'لماذا تفشل نظافة اليدين رغم ذلك',
-        en: 'Hand hygiene is the single most effective infection prevention measure, yet compliance in busy clinical areas often sits far below what staff believe it is. The reasons are systemic: too few sinks or dispensers, high workload, glove misuse, poor role modelling and a culture where nobody mentions it. Education alone rarely shifts compliance.',
-        ar: 'نظافة اليدين أنجع تدبير منفرد للوقاية من العدوى، ومع ذلك يكون الالتزام في المناطق الإكلينيكية المزدحمة أدنى بكثير مما يعتقده الموظفون. والأسباب نظامية: قلة الأحواض أو الموزعات وعبء العمل العالي وسوء استخدام القفازات وضعف القدوة وثقافة لا يذكر فيها أحد الأمر. والتعليم وحده نادراً ما يغير الالتزام.',
+        en: 'Hand hygiene is the single most effective infection prevention measure, yet compliance in busy clinical areas often sits far below what staff believe it is. The reasons are systemic: too few sinks or dispensers, high workload, glove misuse, poor role modelling and a culture where nobody mentions it. Education alone rarely shifts compliance. Practice scenario: You observe a colleague skipping hand hygiene due to a busy shift. You prompt them to clean their hands before patient contact, then discuss the pattern and escalate system barriers to the infection control team. You then advocate for more dispensers, model proper hand hygiene, and discuss with the team how workload affects compliance, emphasising that education alone is not enough.',
+        ar: 'نظافة اليدين أنجع تدبير منفرد للوقاية من العدوى، ومع ذلك يكون الالتزام في المناطق الإكلينيكية المزدحمة أدنى بكثير مما يعتقده الموظفون. والأسباب نظامية: قلة الأحواض أو الموزعات وعبء العمل العالي وسوء استخدام القفازات وضعف القدوة وثقافة لا يذكر فيها أحد الأمر. والتعليم وحده نادراً ما يغير الالتزام. سيناريو عملي: تلاحظ أن زميلًا يتجاهل نظافة اليدين بسبب انشغاله. تذكره بتنظيف يديه قبل لمس المريض، ثم تناقش معه هذا النمط وتصعد الحواجز النظامية إلى فريق مكافحة العدوى. بعد ذلك، تدعو إلى توفير المزيد من موزعات المطهر، وتقدم نموذجًا لنظافة اليدين الصحيحة، وتناقش مع الفريق كيف يؤثر عبء العمل على الامتثال، مع التأكيد على أن التثقيف وحده لا يكفي.',
         kp: [
           'Most effective single measure, yet compliance is overestimated',
           'Causes are systemic: access, workload, gloves, modelling',
@@ -7710,8 +7715,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The five moments',
         tAr: 'اللحظات الخمس',
-        en: 'The WHO five moments are: before touching a patient, before a clean or aseptic procedure, after body fluid exposure risk, after touching a patient, and after touching patient surroundings. Hand hygiene must also happen when moving between contaminated and clean body sites on the same patient. Gloves do not replace hand hygiene, and gloves worn for a whole sequence spread organisms.',
-        ar: 'لحظات منظمة الصحة العالمية الخمس هي: قبل لمس المريض وقبل إجراء نظيف أو معقم وبعد خطر التعرض لسوائل الجسم وبعد لمس المريض وبعد لمس محيط المريض. ويجب أيضاً تنظيف اليدين عند الانتقال بين موضع ملوث وموضع نظيف في المريض نفسه. والقفازات لا تستبدل نظافة اليدين، والقفازات المرتدية لتسلسل كامل تنشر الكائنات.',
+        en: 'The WHO five moments are: before touching a patient, before a clean or aseptic procedure, after body fluid exposure risk, after touching a patient, and after touching patient surroundings. Hand hygiene must also happen when moving between contaminated and clean body sites on the same patient. Gloves do not replace hand hygiene, and gloves worn for a whole sequence spread organisms. Practice scenario: You are caring for a patient with a wound dressing. You perform hand hygiene before touching the patient, before changing the dressing, after contact with wound fluids, after touching the patient, and after handling their belongings. You also clean your hands when moving from the wound to a clean site, and remind a colleague that gloves do not replace hand hygiene.',
+        ar: 'لحظات منظمة الصحة العالمية الخمس هي: قبل لمس المريض وقبل إجراء نظيف أو معقم وبعد خطر التعرض لسوائل الجسم وبعد لمس المريض وبعد لمس محيط المريض. ويجب أيضاً تنظيف اليدين عند الانتقال بين موضع ملوث وموضع نظيف في المريض نفسه. والقفازات لا تستبدل نظافة اليدين، والقفازات المرتدية لتسلسل كامل تنشر الكائنات. سيناريو عملي: تعتني بمريض لديه ضمادة جرح. تقوم بنظافة اليدين قبل لمس المريض، وقبل تغيير الضمادة، وبعد التعرض لسائل الجرح، وبعد لمس المريض، وبعد التعامل مع أغراضه. كما تنظف يديك عند الانتقال من الجرح إلى موقع نظيف، وتذكر زميلًا بأن القفازات لا تحل محل نظافة اليدين.',
         kp: [
           'Before patient, before aseptic, after fluids, after patient, after surroundings',
           'Clean to dirty site within the same patient',
@@ -7726,8 +7731,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What actually improves compliance',
         tAr: 'ما يحسن الالتزام فعلاً',
-        en: 'Multimodal strategies work: system change such as alcohol rub at every bed space, staff training, observation and feedback, reminders in the workplace, and an institutional safety climate. Feedback must be timely, visible and non-punitive, and it should be unit level rather than naming individuals. Leadership modelling has a strong effect.',
-        ar: 'تنجح الاستراتيجيات متعددة العناصر: تغيير النظام كتوفير مطهر كحولي عند كل سرير والتدريب والملاحظة والتغذية الراجعة والتذكيرات في مكان العمل ومناخ سلامة مؤسسي. ويجب أن تكون التغذية الراجعة في وقتها ومرئية وغير عقابية وأن تكون على مستوى الوحدة لا بأسماء الأفراد. وقدوة القيادة أثرها قوي.',
+        en: 'Multimodal strategies work: system change such as alcohol rub at every bed space, staff training, observation and feedback, reminders in the workplace, and an institutional safety climate. Feedback must be timely, visible and non-punitive, and it should be unit level rather than naming individuals. Leadership modelling has a strong effect. Practice scenario: You notice hand hygiene compliance is low on your unit. Assess the situation, then escalate to your manager, suggesting a multimodal strategy. Document the current system\'s gaps, like missing alcohol rubs, and propose changes. Teach staff about the importance of feedback being timely and non-punitive, and coordinate with leadership to model good practices, checking reminders are visible throughout the unit.',
+        ar: 'تنجح الاستراتيجيات متعددة العناصر: تغيير النظام كتوفير مطهر كحولي عند كل سرير والتدريب والملاحظة والتغذية الراجعة والتذكيرات في مكان العمل ومناخ سلامة مؤسسي. ويجب أن تكون التغذية الراجعة في وقتها ومرئية وغير عقابية وأن تكون على مستوى الوحدة لا بأسماء الأفراد. وقدوة القيادة أثرها قوي. سيناريو عملي: تلاحظ انخفاض الامتثال لنظافة اليدين في وحدتك. قيم الوضع، ثم صعد الأمر إلى مديرك، واقترح استراتيجية متعددة الوسائط. وثق الفجوات في النظام الحالي، مثل نقص المطهر الكحولي لليدين، واقترح التغييرات. علم الموظفين حول أهمية أن تكون التعليقات في الوقت المناسب وغير عقابية، ونسق مع القيادة لنمذجة الممارسات الجيدة، مع دعم وضوح التذكيرات في جميع أنحاء الوحدة.',
         kp: [
           'System access, training, observation, feedback, reminders',
           'Feedback timely, visible, unit level, non-punitive',
@@ -7742,8 +7747,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Measuring properly',
         tAr: 'القياس الصحيح',
-        en: 'Direct observation with a standard tool is the reference method, but it is subject to the Hawthorne effect and samples only what is seen. Product consumption per patient day gives a cheap continuous proxy. Audits should report the number of opportunities observed, not only a percentage, and should be frequent enough to detect change without becoming surveillance.',
-        ar: 'الملاحظة المباشرة بأداة موحدة هي الطريقة المرجعية لكنها تتأثر بتأثير هوثورن وتقيس فقط ما يُرى. واستهلاك المنتج لكل يوم مريض يعطي مؤشراً بديلاً رخيصاً ومستمراً. ويجب أن تذكر المراجعات عدد الفرص المرصودة لا نسبة فقط وأن تكون متكررة بما يكفي لكشف التغير دون أن تصبح مراقبة.',
+        en: 'Direct observation with a standard tool is the reference method, but it is subject to the Hawthorne effect and samples only what is seen. Product consumption per patient day gives a cheap continuous proxy. Audits should report the number of opportunities observed, not only a percentage, and should be frequent enough to detect change without becoming surveillance. Practice scenario: You are tasked with measuring hand hygiene compliance. Assess the unit\'s current methods, then escalate concerns about the Hawthorne effect in direct observation. Document product consumption per patient day as a proxy measure. Teach staff to report the number of opportunities observed, not just percentages, and coordinate frequent audits to detect changes without constant surveillance.',
+        ar: 'الملاحظة المباشرة بأداة موحدة هي الطريقة المرجعية لكنها تتأثر بتأثير هوثورن وتقيس فقط ما يُرى. واستهلاك المنتج لكل يوم مريض يعطي مؤشراً بديلاً رخيصاً ومستمراً. ويجب أن تذكر المراجعات عدد الفرص المرصودة لا نسبة فقط وأن تكون متكررة بما يكفي لكشف التغير دون أن تصبح مراقبة. سيناريو عملي: كلفت بقياس الامتثال لنظافة اليدين. قيم الطرق الحالية للوحدة، ثم صعد المخاوف بشأن تأثير هوثورن في الملاحظة المباشرة. وثق استهلاك المنتج لكل مريض في اليوم كمقياس بديل. علم الموظفين الإبلاغ عن عدد الفرص التي تمت ملاحظتها، وليس النسب المئوية فقط، ونسق عمليات تدقيق متكررة للكشف عن التغييرات دون مراقبة مستمرة.',
         kp: [
           'Direct observation is reference but biased by being watched',
           'Product consumption per patient day is a proxy',
@@ -7997,8 +8002,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The model for improvement',
         tAr: 'نموذج التحسين',
-        en: 'Improvement work answers three questions: what are we trying to accomplish, how will we know that a change is an improvement, and what changes can we make that will result in improvement. PDSA then tests a change: plan it, do it on a small scale, study the result, and act by adopting, adapting or abandoning. It is a learning cycle, not a project management template.',
-        ar: 'عمل التحسين يجيب عن ثلاثة أسئلة: ما الذي نحاول تحقيقه وكيف نعرف أن التغيير تحسين وما التغييرات التي قد تؤدي للتحسين. ثم تختبر PDSA التغيير: خطط ونفذ على نطاق صغير وادرس النتيجة وتصرف بالتبني أو التعديل أو الإلغاء. وهي دورة تعلم لا قالب إدارة مشروعات.',
+        en: 'Improvement work answers three questions: what are we trying to accomplish, how will we know that a change is an improvement, and what changes can we make that will result in improvement. PDSA then tests a change: plan it, do it on a small scale, study the result, and act by adopting, adapting or abandoning. It is a learning cycle, not a project management template. Practice scenario: You want to improve medication administration accuracy. Assess the current process, then escalate the need for a PDSA cycle. Document the aim, measure, and change ideas. Teach the team to plan, do, study, and act on a small scale, starting with one nurse and one patient. Coordinate with leadership to check it\'s a learning cycle, not just a project template.',
+        ar: 'عمل التحسين يجيب عن ثلاثة أسئلة: ما الذي نحاول تحقيقه وكيف نعرف أن التغيير تحسين وما التغييرات التي قد تؤدي للتحسين. ثم تختبر PDSA التغيير: خطط ونفذ على نطاق صغير وادرس النتيجة وتصرف بالتبني أو التعديل أو الإلغاء. وهي دورة تعلم لا قالب إدارة مشروعات. سيناريو عملي: تريد تحسين دقة إعطاء الأدوية. قيم العملية الحالية، ثم صعد الحاجة إلى دورة PDSA. وثق الهدف، والمقياس، وأفكار التغيير. علم الفريق التخطيط، والتنفيذ، والدراسة، والعمل على نطاق صغير، بدءًا من ممرضة واحدة ومريض واحد. نسق مع القيادة لدعم أن تكون دورة تعلم، وليس مجرد قالب مشروع.',
         kp: [
           'Aim, measure, change ideas',
           'Plan, do, study, act on a small scale',
@@ -8013,8 +8018,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Planning a good test',
         tAr: 'تخطيط اختبار جيد',
-        en: 'A good PDSA states the prediction explicitly, defines who will do what and when, and specifies the measure. Start small: one nurse, one shift, one patient. Small tests fail cheaply and reveal practical problems that a pilot on a whole ward would hide. Scale up only after the process works at small scale.',
-        ar: 'تذكر PDSA الجيدة التوقع بوضوح وتحدد من سيفعل ماذا ومتى وتحدد المقياس. ابدأ صغيراً: ممرضة واحدة ووردية واحدة ومريض واحد. والاختبارات الصغيرة تفشل بتكلفة منخفضة وتكشف مشكلات عملية يخفيها تجربة على وحدة كاملة. ولا توسّع إلا بعد نجاح العملية على النطاق الصغير.',
+        en: 'A good PDSA states the prediction explicitly, defines who will do what and when, and specifies the measure. Start small: one nurse, one shift, one patient. Small tests fail cheaply and reveal practical problems that a pilot on a whole ward would hide. Scale up only after the process works at small scale. Practice scenario: You plan to test a new hand hygiene reminder system. Assess the current compliance, then escalate the need for a small-scale test. Document the prediction, who will implement it, when, and how it will be measured. Teach the selected nurse to start with one shift and one patient. Coordinate with the team to scale up only after the process is successful at a small scale.',
+        ar: 'تذكر PDSA الجيدة التوقع بوضوح وتحدد من سيفعل ماذا ومتى وتحدد المقياس. ابدأ صغيراً: ممرضة واحدة ووردية واحدة ومريض واحد. والاختبارات الصغيرة تفشل بتكلفة منخفضة وتكشف مشكلات عملية يخفيها تجربة على وحدة كاملة. ولا توسّع إلا بعد نجاح العملية على النطاق الصغير. سيناريو عملي: تخطط لاختبار نظام تذكير جديد لنظافة اليدين. قيم الامتثال الحالي، ثم صعد الحاجة إلى اختبار على نطاق صغير. وثق التنبؤ، ومن سينفذه، ومتى، وكيف سيتم قياسه. علم الممرضة المختارة البدء بنوبة واحدة ومريض واحد. نسق مع الفريق للتوسع فقط بعد نجاح العملية على نطاق صغير.',
         kp: [
           'State the prediction, the who, the when and the measure',
           'Start with one nurse, one shift, one patient',
@@ -8029,8 +8034,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Study, not just do',
         tAr: 'الدراسة لا التنفيذ فقط',
-        en: 'The study step is the one most often skipped. It compares the prediction with what actually happened and asks why. Data can be simple: counts, times, a run chart of a few points. Act then decides: adopt if it worked, adapt if it partly worked, abandon if it did not. Recording each cycle keeps learning visible across staff changes.',
-        ar: 'خطوة الدراسة هي الأكثر إغفالاً. وهي تقارن التوقع بما حدث فعلاً وتسأل لماذا. والبيانات قد تكون بسيطة: أعداد وأوقات ومخطط انسياب لبعض النقاط. ثم يقرر التصرف: تبنٍ إن نجح وتعديل إن نجح جزئياً وإلغاء إن لم ينجح. وتسجيل كل دورة يبقي التعلم مرئياً عبر تغير الموظفين.',
+        en: 'The study step is the one most often skipped. It compares the prediction with what actually happened and asks why. Data can be simple: counts, times, a run chart of a few points. Act then decides: adopt if it worked, adapt if it partly worked, abandon if it did not. Recording each cycle keeps learning visible across staff changes. Practice scenario: A patient\'s discharge process was predicted to improve with a new checklist. You observe the process, counting steps and timing each. You find the checklist reduced steps but added time. You document this, deciding to adapt the checklist to streamline further, and record the cycle for future reference.',
+        ar: 'خطوة الدراسة هي الأكثر إغفالاً. وهي تقارن التوقع بما حدث فعلاً وتسأل لماذا. والبيانات قد تكون بسيطة: أعداد وأوقات ومخطط انسياب لبعض النقاط. ثم يقرر التصرف: تبنٍ إن نجح وتعديل إن نجح جزئياً وإلغاء إن لم ينجح. وتسجيل كل دورة يبقي التعلم مرئياً عبر تغير الموظفين. سيناريو عملي: تم التنبؤ بتحسين عملية خروج المريض باستخدام قائمة مراجعة جديدة. ستراقب العملية، مع حساب الخطوات وتوقيت كل منها. ستجد أن قائمة المراجعة قللت الخطوات ولكنها أضافت وقتًا. ستوثق ذلك، وتقرر تعديل القائمة لتبسيطها أكثر، وتسجل الدورة للاستفادة المستقبلية.',
         kp: [
           'Compare prediction with what happened',
           'Simple data such as counts, times, run charts',
@@ -8045,8 +8050,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Pitfalls',
         tAr: 'المزالق',
-        en: 'Common failures are testing a change with no measure, running one huge pilot instead of cycles, skipping the study step, blaming staff when a change does not work, and declaring success from a single good week. Improvement also needs to check that the change did not shift burden or risk elsewhere, and that it holds after attention moves on.',
-        ar: 'الإخفاقات الشائعة اختبار تغيير دون مقياس وتشغيل تجربة واحدة ضخمة بدلاً من دورات وإغفال خطوة الدراسة ولوم الموظفين عند فشل التغيير وإعلان النجاح من أسبوع جيد واحد. ويحتاج التحسين أيضاً للتحقق من أن التغيير لم ينقل العبء أو المخاطرة لمكان آخر وأنه يصمد بعد انتقال الانتباه.',
+        en: 'Common failures are testing a change with no measure, running one huge pilot instead of cycles, skipping the study step, blaming staff when a change does not work, and declaring success from a single good week. Improvement also needs to check that the change did not shift burden or risk elsewhere, and that it holds after attention moves on. Practice scenario: You notice a new protocol reduced falls but increased nurse workload. You measure both outcomes and find the risk shifted to staff burnout. You study the data, deciding to adapt the protocol to balance safety and workload, and confirm the change sustains after initial focus.',
+        ar: 'الإخفاقات الشائعة اختبار تغيير دون مقياس وتشغيل تجربة واحدة ضخمة بدلاً من دورات وإغفال خطوة الدراسة ولوم الموظفين عند فشل التغيير وإعلان النجاح من أسبوع جيد واحد. ويحتاج التحسين أيضاً للتحقق من أن التغيير لم ينقل العبء أو المخاطرة لمكان آخر وأنه يصمد بعد انتقال الانتباه. سيناريو عملي: تلاحظ أن بروتوكولًا جديدًا قلل من السقوط ولكنه زاد من عبء العمل على الممرضات. ستقيس كلا النتيجتين وتجد أن الخطر تحول إلى إرهاق الموظفين. ستدرس البيانات، وتقرر تعديل البروتوكول لتحقيق التوازن بين السلامة وعبء العمل، وتؤكد استمرارية التغيير بعد التركيز الأولي.',
         kp: [
           'No measure, one big pilot, no study, premature success',
           'Check burden and risk were not shifted',
@@ -8300,8 +8305,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Value and waste',
         tAr: 'القيمة والهدر',
-        en: 'Lean starts from the patient perspective: value is any step that improves the patient experience or outcome. Everything else is waste. The classic wastes in healthcare include waiting, duplication, unnecessary movement of staff or patients, excess inventory, over-processing such as repeated documentation, defects requiring rework, and unused staff talent.',
-        ar: 'يبدأ التفكير الرشيق من منظور المريض: القيمة أي خطوة تحسن تجربة المريض أو نتيجته. وكل ما عداها هدر. والهدر الكلاسيكي في الرعاية يشمل الانتظار والتكرار والحركة غير الضرورية للموظفين أو المرضى والمخزون الزائد والإفراط في المعالجة كالتوثيق المتكرر والعيوب التي تحتاج إعادة عمل ومواهب الموظفين غير المستغلة.',
+        en: 'Lean starts from the patient perspective: value is any step that improves the patient experience or outcome. Everything else is waste. The classic wastes in healthcare include waiting, duplication, unnecessary movement of staff or patients, excess inventory, over-processing such as repeated documentation, defects requiring rework, and unused staff talent. Practice scenario: A patient waits long hours for test results. You identify this as waste and duplication in paperwork. You propose a streamlined process, reducing wait time and improving patient experience. You involve staff to check their talent is used effectively, minimizing defects and rework.',
+        ar: 'يبدأ التفكير الرشيق من منظور المريض: القيمة أي خطوة تحسن تجربة المريض أو نتيجته. وكل ما عداها هدر. والهدر الكلاسيكي في الرعاية يشمل الانتظار والتكرار والحركة غير الضرورية للموظفين أو المرضى والمخزون الزائد والإفراط في المعالجة كالتوثيق المتكرر والعيوب التي تحتاج إعادة عمل ومواهب الموظفين غير المستغلة. سيناريو عملي: ينتظر المريض ساعات طويلة للحصول على نتائج الفحوصات. ستحدد هذا كهدر وتكرار في الأوراق. ستقترح عملية مبسطة، مما يقلل وقت الانتظار ويحسن تجربة المريض. ستشرك الموظفين لدعم استخدام مواهبهم بفعالية، والتقليل من العيوب وإعادة العمل.',
         kp: [
           'Value is defined by the patient',
           'Waste: waiting, duplication, movement, inventory, over-processing',
@@ -8316,8 +8321,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Mapping the process',
         tAr: 'رسم العملية',
-        en: 'A value stream map follows one patient pathway step by step, marking the time each step takes and where waits occur. It usually reveals that most of the elapsed time is waiting, not care. Mapping with the staff who do the work is essential, because the documented process and the real process usually differ.',
-        ar: 'يتبع مخطط تدفق القيمة مسار مريض واحد خطوة بخطوة ويحدد زمن كل خطوة وأين يحدث الانتظار. ويكشف عادة أن معظم الزمن المنقضي انتظار لا رعاية. والرسم مع الموظفين الذين يؤدون العمل ضروري لأن العملية الموثقة والعملية الحقيقية تختلفان عادة.',
+        en: 'A value stream map follows one patient pathway step by step, marking the time each step takes and where waits occur. It usually reveals that most of the elapsed time is waiting, not care. Mapping with the staff who do the work is essential, because the documented process and the real process usually differ. Practice scenario: You map a patient\'s journey from admission to discharge, marking each step\'s time. You find most time is spent waiting. You involve ward staff to map the real process, identifying delays. Together, you redesign the process to reduce waits and improve care flow.',
+        ar: 'يتبع مخطط تدفق القيمة مسار مريض واحد خطوة بخطوة ويحدد زمن كل خطوة وأين يحدث الانتظار. ويكشف عادة أن معظم الزمن المنقضي انتظار لا رعاية. والرسم مع الموظفين الذين يؤدون العمل ضروري لأن العملية الموثقة والعملية الحقيقية تختلفان عادة. سيناريو عملي: سترسم رحلة المريض من الدخول إلى الخروج، مع تحديد وقت كل خطوة. ستجد أن معظم الوقت يقضى في الانتظار. ستشرك طاقم الجناح لرسم العملية الحقيقية، وتحديد التأخيرات. معًا، ستقومون بإعادة تصميم العملية لتقليل فترات الانتظار وتحسين تدفق الرعاية.',
         kp: [
           'Follow one patient pathway, mark times and waits',
           'Most elapsed time is usually waiting',
@@ -8332,8 +8337,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Flow, pull and standard work',
         tAr: 'التدفق والسحب والعمل الموحد',
-        en: 'Lean redesign aims for flow: patients move smoothly without queues, and work is pulled by demand rather than pushed by schedule. Standard work means the best known sequence is documented and followed, which reduces variation and makes improvement measurable. Standardisation is not rigidity; it is the baseline that lets you test a better way.',
-        ar: 'يهدف إعادة التصميم الرشيق للتدفق: يتحرك المرضى بسلاسة دون طوابير ويُسحب العمل بالطلب لا يُدفع بالجدول. والعمل الموحد يعني توثيق أفضل تسلسل معروف واتباعه فيقلل التباين ويجعل التحسين قابلاً للقياس. والتوحيد ليس جموداً بل خط الأساس الذي يتيح اختبار طريقة أفضل.',
+        en: 'Lean redesign aims for flow: patients move smoothly without queues, and work is pulled by demand rather than pushed by schedule. Standard work means the best known sequence is documented and followed, which reduces variation and makes improvement measurable. Standardisation is not rigidity; it is the baseline that lets you test a better way. Practice scenario: You notice a patient waiting area is often crowded, with patients waiting longer than scheduled. You observe that the current process pushes patients through based on appointment times, not actual readiness. To improve flow, you propose a pull system where the next step in care starts only when the patient is ready, reducing wait times and smoothing the process.',
+        ar: 'يهدف إعادة التصميم الرشيق للتدفق: يتحرك المرضى بسلاسة دون طوابير ويُسحب العمل بالطلب لا يُدفع بالجدول. والعمل الموحد يعني توثيق أفضل تسلسل معروف واتباعه فيقلل التباين ويجعل التحسين قابلاً للقياس. والتوحيد ليس جموداً بل خط الأساس الذي يتيح اختبار طريقة أفضل. سيناريو عملي: تلاحظ أن منطقة انتظار المرضى مزدحمة غالبًا، مع انتظار المرضى لفترات أطول من المواعيد المحددة. تلاحظ أن العملية الحالية تدفع المرضى بناءً على أوقات المواعيد، وليس الاستعداد الفعلي. لتحسين التدفق، تقترح نظام سحب حيث تبدأ الخطوة التالية في الرعاية فقط عندما يكون المريض جاهزًا، مما يقلل أوقات الانتظار ويجعل العملية أكثر سلاسة.',
         kp: [
           'Flow: no queues; pull by demand',
           'Standard work reduces variation',
@@ -8348,8 +8353,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Lean in a clinical setting',
         tAr: 'الرشاقة في بيئة إكلينيكية',
-        en: 'Lean works well for supply rooms, clinic flow, specimen turnaround and medication processes. It works badly when applied as headcount reduction or when staff are pushed to work faster without removing the waste. In care, the goal is time returned to the patient, not fewer people. Any efficiency change must be checked for safety and for shifted burden.',
-        ar: 'تنجح الرشاقة في غرف المستلزمات وتدفق العيادات وزمن تسليم العينات وعمليات الأدوية. وتفشل حين تُطبق كتقليص عدد العاملين أو حين يُدفع الموظفون للعمل أسرع دون إزالة الهدر. وهدفها في الرعاية إعادة الوقت للمريض لا تقليل الناس. وأي تغيير كفاءة يجب التحقق من سلامته ومن عدم نقل العبء.',
+        en: 'Lean works well for supply rooms, clinic flow, specimen turnaround and medication processes. It works badly when applied as headcount reduction or when staff are pushed to work faster without removing the waste. In care, the goal is time returned to the patient, not fewer people. Any efficiency change must be checked for safety and for shifted burden. Practice scenario: In the medication process, you identify delays due to missing supplies. You implement a lean approach by reorganizing the supply room to check essential items are readily available, reducing turnaround time. You also check that any changes do not compromise safety or increase workload for staff, focusing on time returned to patient care.',
+        ar: 'تنجح الرشاقة في غرف المستلزمات وتدفق العيادات وزمن تسليم العينات وعمليات الأدوية. وتفشل حين تُطبق كتقليص عدد العاملين أو حين يُدفع الموظفون للعمل أسرع دون إزالة الهدر. وهدفها في الرعاية إعادة الوقت للمريض لا تقليل الناس. وأي تغيير كفاءة يجب التحقق من سلامته ومن عدم نقل العبء. سيناريو عملي: في عملية الأدوية، تحدد تأخيرات بسبب نقص الإمدادات. تطبق نهجًا رشيقًا من خلال إعادة تنظيم غرفة الإمدادات لدعم توفر العناصر الأساسية بسهولة، مما يقلل وقت الدوران. كما تتأكد من أن أي تغييرات لا تعرض السلامة للخطر أو تزيد من عبء العمل على الموظفين، مع التركيز على الوقت العائد لرعاية المريض.',
         kp: [
           'Good for supply, flow, turnaround, medication processes',
           'Fails as headcount reduction or speed-up',
@@ -8603,8 +8608,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What six sigma adds',
         tAr: 'ما تضيفه ستة سيجما',
-        en: 'Six sigma is a data-driven method for reducing variation and defects in a process. Where lean removes waste, six sigma reduces variation. The DMAIC sequence is define, measure, analyse, improve and control. In healthcare it suits processes with measurable defects, such as medication turnaround, specimen rejection rates or appointment no-shows.',
-        ar: 'ستة سيجما منهج قائم على البيانات لتقليل التباين والعيوب في العملية. فبينما تزيل الرشاقة الهدر تقلل ستة سيجما التباين. وتسلسل DMAIC هو التعريف والقياس والتحليل والتحسين والتحكم. وفي الرعاية الصحية يناسب العمليات ذات العيوب القابلة للقياس كزمن دورة الدواء ونسب رفض العينات وعدم حضور المواعيد.',
+        en: 'Six sigma is a data-driven method for reducing variation and defects in a process. Where lean removes waste, six sigma reduces variation. The DMAIC sequence is define, measure, analyse, improve and control. In healthcare it suits processes with measurable defects, such as medication turnaround, specimen rejection rates or appointment no-shows. Practice scenario: You notice high specimen rejection rates in the lab. Using the DMAIC approach, you define the problem, measure current rejection rates, analyze root causes, implement changes to reduce variation, and control the process to sustain improvements. This data-driven method helps you systematically reduce defects and improve quality.',
+        ar: 'ستة سيجما منهج قائم على البيانات لتقليل التباين والعيوب في العملية. فبينما تزيل الرشاقة الهدر تقلل ستة سيجما التباين. وتسلسل DMAIC هو التعريف والقياس والتحليل والتحسين والتحكم. وفي الرعاية الصحية يناسب العمليات ذات العيوب القابلة للقياس كزمن دورة الدواء ونسب رفض العينات وعدم حضور المواعيد. سيناريو عملي: تلاحظ ارتفاع معدلات رفض العينات في المختبر. باستخدام نهج DMAIC، تحدد المشكلة، وتقيس معدلات الرفض الحالية، وتحلل الأسباب الجذرية، وتنفذ تغييرات لتقليل التباين، وتتحكم في العملية للحفاظ على التحسينات. يساعدك هذا الأسلوب القائم على البيانات في تقليل العيوب وتحسين الجودة بشكل منهجي.',
         kp: [
           'Data-driven reduction of variation and defects',
           'DMAIC: define, measure, analyse, improve, control',
@@ -8619,8 +8624,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Measurement discipline',
         tAr: 'انضباط القياس',
-        en: 'Six sigma demands a clear operational definition of the defect, a reliable measurement system and enough data to see variation. Common tools are the Pareto chart, which ranks causes by frequency, the fishbone diagram for cause analysis, control charts for distinguishing normal variation from real change, and process capability measures. Poor measurement makes every later step meaningless.',
-        ar: 'تتطلب ستة سيجما تعريفاً تشغيلياً واضحاً للعيب ونظام قياس موثوقاً وبيانات كافية لرؤية التباين. والأدوات الشائعة مخطط باريتو الذي يرتب الأسباب بالتكرار ومخطط عظمة السمكة لتحليل الأسباب ومخططات التحكم لتمييز التباين الطبيعي عن التغير الحقيقي ومقاييس قدرة العملية. والقياس الضعيف يجعل كل خطوة لاحقة بلا معنى.',
+        en: 'Six sigma demands a clear operational definition of the defect, a reliable measurement system and enough data to see variation. Common tools are the Pareto chart, which ranks causes by frequency, the fishbone diagram for cause analysis, control charts for distinguishing normal variation from real change, and process capability measures. Poor measurement makes every later step meaningless. Practice scenario: You are tasked with reducing appointment no-shows. You start by clearly defining what constitutes a no-show and establish a reliable measurement system. Using a Pareto chart, you identify the most frequent causes and a fishbone diagram to analyze them. You then implement targeted interventions, checking the measurement system remains robust to validate the effectiveness of your changes.',
+        ar: 'تتطلب ستة سيجما تعريفاً تشغيلياً واضحاً للعيب ونظام قياس موثوقاً وبيانات كافية لرؤية التباين. والأدوات الشائعة مخطط باريتو الذي يرتب الأسباب بالتكرار ومخطط عظمة السمكة لتحليل الأسباب ومخططات التحكم لتمييز التباين الطبيعي عن التغير الحقيقي ومقاييس قدرة العملية. والقياس الضعيف يجعل كل خطوة لاحقة بلا معنى. سيناريو عملي: يتم تكليفك بتقليل حالات عدم الحضور للمواعيد. تبدأ بتحديد واضح لما يشكل عدم حضور وإنشاء نظام قياس موثوق. باستخدام مخطط باريتو، تحدد الأسباب الأكثر تكرارًا، ومخطط السمكة لتحليلها. ثم تنفذ تدخلات مستهدفة، مع دعم بقاء نظام القياس قويًا للتحقق من فعالية تغييراتك.',
         kp: [
           'Clear defect definition and reliable measurement',
           'Pareto, fishbone, control charts',
@@ -8635,8 +8640,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Improve and control',
         tAr: 'التحسين والتحكم',
-        en: 'The improve phase tests changes that address the verified causes, not the assumed ones. The control phase is what stops improvement decaying: standard work, monitoring with a control chart, a named owner, response plans for out-of-control signals and handover into routine practice. Without control, gains drift back within months.',
-        ar: 'مرحلة التحسين تختبر تغييرات تعالج الأسباب المتحقق منها لا المفترضة. ومرحلة التحكم هي ما يمنع تلاشي التحسين: عمل موحد ومراقبة بمخطط تحكم ومالك محدد وخطط استجابة لإشارات الخروج عن التحكم وتسليم للممارسة الروتينية. وبدون تحكم تعود المكاسب للانحدار خلال أشهر.',
+        en: 'The improve phase tests changes that address the verified causes, not the assumed ones. The control phase is what stops improvement decaying: standard work, monitoring with a control chart, a named owner, response plans for out-of-control signals and handover into routine practice. Without control, gains drift back within months. Practice scenario: A patient\'s wound healing time improved after you tested a new dressing protocol, addressing verified causes. Now, in the control phase, you must establish standard work, monitor with a control chart, assign an owner, and create a response plan for any deviations. Without these controls, the improved healing times may deteriorate, undoing your hard work.',
+        ar: 'مرحلة التحسين تختبر تغييرات تعالج الأسباب المتحقق منها لا المفترضة. ومرحلة التحكم هي ما يمنع تلاشي التحسين: عمل موحد ومراقبة بمخطط تحكم ومالك محدد وخطط استجابة لإشارات الخروج عن التحكم وتسليم للممارسة الروتينية. وبدون تحكم تعود المكاسب للانحدار خلال أشهر. سيناريو عملي: تحسن وقت التئام جرح مريض بعد أن قمت بتجربة بروتوكول جديد للضمادات، معالجة الأسباب المؤكدة. الآن، في مرحلة التحكم، يجب عليك وضع إجراءات عمل قياسية، والمراقبة باستخدام مخطط تحكم، وتعيين مسؤول، وإنشاء خطة استجابة لأي انحرافات. بدون هذه الضوابط، قد تتدهور أوقات الالتئام المحسنة، مما يلغي عملك الجاد.',
         kp: [
           'Improve addresses verified causes',
           'Control: standard work, control chart, owner, response plan',
@@ -8651,8 +8656,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Using it wisely in nursing',
         tAr: 'استخدامها بحكمة في التمريض',
-        en: 'Six sigma is heavy for small problems. A two-week PDSA cycle is often better than a months-long project. The method also risks measuring what is easy rather than what matters, and treating clinicians as process operators. Nurses add most value when they define the defect clinically, own the measurement and interpret the data with patients in view.',
-        ar: 'ستة سيجما ثقيلة على المشكلات الصغيرة. ودورة PDSA لأسبوعين غالباً أفضل من مشروع يمتد شهوراً. والمنهج يخاطر أيضاً بقياس ما هو سهل لا ما هو مهم ومعاملة الإكلينيكيين كمشغلي عملية. ويضيف الممرضون أكبر قيمة حين يعرفون العيب إكلينيكياً ويملكون القياس ويفسرون البيانات بعين على المرضى.',
+        en: 'Six sigma is heavy for small problems. A two-week PDSA cycle is often better than a months-long project. The method also risks measuring what is easy rather than what matters, and treating clinicians as process operators. Nurses add most value when they define the defect clinically, own the measurement and interpret the data with patients in view. Practice scenario: You notice a small issue with medication administration timing. Instead of a lengthy Six Sigma project, you opt for a PDSA cycle. You define the clinical defect, measure the current process, and involve patients in interpreting the data. This approach allows you to quickly test and implement improvements without treating clinicians as mere process operators.',
+        ar: 'ستة سيجما ثقيلة على المشكلات الصغيرة. ودورة PDSA لأسبوعين غالباً أفضل من مشروع يمتد شهوراً. والمنهج يخاطر أيضاً بقياس ما هو سهل لا ما هو مهم ومعاملة الإكلينيكيين كمشغلي عملية. ويضيف الممرضون أكبر قيمة حين يعرفون العيب إكلينيكياً ويملكون القياس ويفسرون البيانات بعين على المرضى. سيناريو عملي: تلاحظ مشكلة صغيرة في توقيت إعطاء الدواء. بدلاً من مشروع طويل باستخدام منهجية Six Sigma، تختار دورة PDSA. تقوم بتعريف العيب السريري، وقياس العملية الحالية، وإشراك المرضى في تفسير البيانات. يسمح لك هذا النهج باختبار وتنفيذ التحسينات بسرعة دون معاملة الأطباء كمجرد مشغلين للعمليات.',
         kp: [
           'Heavy method; PDSA is better for small problems',
           'Risk of measuring what is easy, not what matters',
@@ -8906,8 +8911,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What clinical audit is',
         tAr: 'ما هي المراجعة الإكلينيكية',
-        en: 'Clinical audit compares current practice with an agreed standard, feeds the difference back to those delivering care, and then re-audits to see whether practice changed. It is not research: research creates new knowledge, audit checks whether known best practice is being delivered. The re-audit is what separates audit from a data collection exercise.',
-        ar: 'تقارن المراجعة الإكلينيكية الممارسة الحالية بمعيار متفق عليه وتعيد الفرق لمن يقدمون الرعاية ثم تعيد المراجعة لمعرفة هل تغيرت الممارسة. وهي ليست بحثاً: فالبحث ينتج معرفة جديدة والمراجعة تتحقق من تقديم أفضل ممارسة معروفة. وإعادة المراجعة هي ما يميز المراجعة عن مجرد جمع بيانات.',
+        en: 'Clinical audit compares current practice with an agreed standard, feeds the difference back to those delivering care, and then re-audits to see whether practice changed. It is not research: research creates new knowledge, audit checks whether known best practice is being delivered. The re-audit is what separates audit from a data collection exercise. Practice scenario: You identify a gap in hand hygiene compliance. You design an audit comparing current practice to WHO standards, collect data, and provide feedback to the team. After implementing changes, you re-audit to check the gap is closed, separating this from a mere data collection exercise and checking best practice is followed.',
+        ar: 'تقارن المراجعة الإكلينيكية الممارسة الحالية بمعيار متفق عليه وتعيد الفرق لمن يقدمون الرعاية ثم تعيد المراجعة لمعرفة هل تغيرت الممارسة. وهي ليست بحثاً: فالبحث ينتج معرفة جديدة والمراجعة تتحقق من تقديم أفضل ممارسة معروفة. وإعادة المراجعة هي ما يميز المراجعة عن مجرد جمع بيانات. سيناريو عملي: حددت فجوة في الامتثال لنظافة اليدين. تصمم تدقيقًا يقارن الممارسة الحالية بمعايير منظمة الصحة العالمية، تجمع البيانات، وتقدم الملاحظات للفريق. بعد تنفيذ التغييرات، تعيد التدقيق للتأكد من إغلاق الفجوة، مما يميز هذا عن مجرد عملية جمع بيانات ويدعم اتباع أفضل الممارسات.',
         kp: [
           'Compare practice with a standard, feed back, re-audit',
           'Audit checks known best practice; research creates new knowledge',
@@ -8922,8 +8927,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The audit cycle',
         tAr: 'دورة المراجعة',
-        en: 'The cycle runs: choose a topic with high volume, high risk or known variation; set a standard with a source; define the sample and the data items; collect data; compare with the standard; identify the cause of the gap; implement change; re-audit. Choosing a standard from a guideline or national requirement, and stating the exception criteria, keeps the comparison fair.',
-        ar: 'الدورة: اختر موضوعاً عالي الحجم أو عالي الخطورة أو معروف التباين وحدد معياراً بمصدر وعيّن العينة وعناصر البيانات واجمع البيانات وقارن بالمعيار وحدد سبب الفجوة ونفذ التغيير وأعد المراجعة. واختيار المعيار من دليل إرشادي أو متطلب وطني وتحديد معايير الاستثناء يحفظان عدالة المقارنة.',
+        en: 'The cycle runs: choose a topic with high volume, high risk or known variation; set a standard with a source; define the sample and the data items; collect data; compare with the standard; identify the cause of the gap; implement change; re-audit. Choosing a standard from a guideline or national requirement, and stating the exception criteria, keeps the comparison fair. Practice scenario: You choose to audit the management of diabetes patients, a high-risk area. You set a standard from national guidelines, define the sample and data items, and collect data. After identifying gaps, you implement changes and re-audit, checking a fair comparison by stating exception criteria and keeping the process transparent.',
+        ar: 'الدورة: اختر موضوعاً عالي الحجم أو عالي الخطورة أو معروف التباين وحدد معياراً بمصدر وعيّن العينة وعناصر البيانات واجمع البيانات وقارن بالمعيار وحدد سبب الفجوة ونفذ التغيير وأعد المراجعة. واختيار المعيار من دليل إرشادي أو متطلب وطني وتحديد معايير الاستثناء يحفظان عدالة المقارنة. سيناريو عملي: تختار تدقيق إدارة مرضى السكري، وهو مجال عالي الخطورة. تضع معيارًا من الإرشادات الوطنية، تحدد العينة وعناصر البيانات، وتجمع البيانات. بعد تحديد الفجوات، تنفذ التغييرات وتعيد التدقيق، مما يدعم مقارنة عادلة من خلال ذكر معايير الاستثناء والحفاظ على شفافية العملية.',
         kp: [
           'Topic, standard with source, sample, data, compare, change, re-audit',
           'Choose high volume, high risk or variable practice',
@@ -8938,8 +8943,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Sampling and data quality',
         tAr: 'العينة وجودة البيانات',
-        en: 'A small, well-chosen sample is enough for most audits. A common approach is to review a defined number of consecutive cases, or all cases in a period if the volume is low. Data must be collected against explicit definitions, ideally by two people on a subset to check agreement. Incomplete records should be counted as exceptions, not quietly excluded.',
-        ar: 'عينة صغيرة مختارة جيداً تكفي لمعظم المراجعات. والنهج الشائع مراجعة عدد محدد من الحالات المتتالية أو كل الحالات في فترة إن كان الحجم منخفضاً. ويجب جمع البيانات وفق تعريفات صريحة ويفضل أن يجمعها شخصان على مجموعة جزئية للتحقق من التوافق. والسجلات الناقصة تُعد استثناءات ولا تُستبعد بهدوء.',
+        en: 'A small, well-chosen sample is enough for most audits. A common approach is to review a defined number of consecutive cases, or all cases in a period if the volume is low. Data must be collected against explicit definitions, ideally by two people on a subset to check agreement. Incomplete records should be counted as exceptions, not quietly excluded. Practice scenario: You\'re auditing handovers and notice incomplete records in some cases. Assess if these omissions impact patient safety, then escalate to the audit lead. Document each incomplete record as an exception, checking transparency. Teach the team the importance of explicit definitions in data collection to improve accuracy.',
+        ar: 'عينة صغيرة مختارة جيداً تكفي لمعظم المراجعات. والنهج الشائع مراجعة عدد محدد من الحالات المتتالية أو كل الحالات في فترة إن كان الحجم منخفضاً. ويجب جمع البيانات وفق تعريفات صريحة ويفضل أن يجمعها شخصان على مجموعة جزئية للتحقق من التوافق. والسجلات الناقصة تُعد استثناءات ولا تُستبعد بهدوء. سيناريو عملي: أثناء مراجعة تسليم المهام، تلاحظ سجلات غير مكتملة في بعض الحالات. قيم ما إذا كانت هذه النواقص تؤثر على سلامة المريض، ثم صعد الأمر إلى قائد المراجعة. وثق كل سجل غير مكتمل كاستثناء، مع دعم الشفافية. علم الفريق أهمية التعريفات الواضحة في جمع البيانات لتحسين الدقة.',
         kp: [
           'Small, well-chosen sample is enough',
           'Explicit definitions; check inter-rater agreement',
@@ -8954,8 +8959,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Feedback and change',
         tAr: 'التغذية الراجعة والتغيير',
-        en: 'Audit changes practice only when results are fed back to the team in a form they can act on, close to the time of care and in a non-punitive way. Naming the gap and agreeing one or two practical changes works better than a long list. If the gap is a system problem, the action is a system fix, not a reminder to try harder.',
-        ar: 'لا تغير المراجعة الممارسة إلا حين تعاد النتائج للفريق بصيغة قابلة للتنفيذ وقريبة من وقت الرعاية وبطريقة غير عقابية. وتسمية الفجوة والاتفاق على تغيير أو اثنين عمليين أفضل من قائمة طويلة. وإذا كانت الفجوة مشكلة نظامية فالإجراء إصلاح نظامي لا تذكير بمزيد من الجهد.',
+        en: 'Audit changes practice only when results are fed back to the team in a form they can act on, close to the time of care and in a non-punitive way. Naming the gap and agreeing one or two practical changes works better than a long list. If the gap is a system problem, the action is a system fix, not a reminder to try harder. Practice scenario: After an audit reveals a gap in medication reconciliation, you prepare feedback for the team. Assess the impact of the gap on patient care, then escalate to the manager if systemic issues are identified. Document the discussion and agreed changes. Teach the team how one practical change, like a new checklist, can improve practice.',
+        ar: 'لا تغير المراجعة الممارسة إلا حين تعاد النتائج للفريق بصيغة قابلة للتنفيذ وقريبة من وقت الرعاية وبطريقة غير عقابية. وتسمية الفجوة والاتفاق على تغيير أو اثنين عمليين أفضل من قائمة طويلة. وإذا كانت الفجوة مشكلة نظامية فالإجراء إصلاح نظامي لا تذكير بمزيد من الجهد. سيناريو عملي: بعد أن كشفت مراجعة عن فجوة في مطابقة الأدوية، تعد ملاحظات للفريق. قيم تأثير الفجوة على رعاية المريض، ثم صعد الأمر إلى المدير إذا تم تحديد مشكلات نظامية. وثق المناقشة والتغييرات المتفق عليها. علم الفريق كيف يمكن لتغيير عملي واحد، مثل قائمة مرجعية جديدة، أن يحسن الممارسة.',
         kp: [
           'Feed back to the team, close to care, non-punitive',
           'One or two practical changes beat a long list',
@@ -9209,8 +9214,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Structure, process and outcome',
         tAr: 'البنية والعملية والنتيجة',
-        en: 'Donabedian framework divides quality measures into structure, process and outcome. Structure is what you have: staffing, equipment, policies. Process is what you do: whether the checklist was completed. Outcome is what happened: infection rate, mortality, patient experience. Structure and process measures are easier to attribute and improve; outcome measures matter most to patients but move slowly and are affected by many factors.',
-        ar: 'يقسم إطار دونابيديان مقاييس الجودة إلى البنية والعملية والنتيجة. فالبنية ما تملكه: التوظيف والمعدات والسياسات. والعملية ما تفعله: هل أُكملت القائمة. والنتيجة ما حدث: معدل العدوى والوفيات وتجربة المريض. ومقاييس البنية والعملية أسهل في نسبتها وتحسينها، ومقاييس النتيجة أهم للمرضى لكنها تتحرك ببطء وتتأثر بعوامل كثيرة.',
+        en: 'Donabedian framework divides quality measures into structure, process and outcome. Structure is what you have: staffing, equipment, policies. Process is what you do: whether the checklist was completed. Outcome is what happened: infection rate, mortality, patient experience. Structure and process measures are easier to attribute and improve; outcome measures matter most to patients but move slowly and are affected by many factors. Practice scenario: You\'re reviewing a process measure for wound dressing changes. Assess if the checklist was completed for each patient, then escalate any missed steps to the nurse in charge. Document compliance and non-compliance. Teach the team how process measures help identify areas for improvement before outcomes are affected.',
+        ar: 'يقسم إطار دونابيديان مقاييس الجودة إلى البنية والعملية والنتيجة. فالبنية ما تملكه: التوظيف والمعدات والسياسات. والعملية ما تفعله: هل أُكملت القائمة. والنتيجة ما حدث: معدل العدوى والوفيات وتجربة المريض. ومقاييس البنية والعملية أسهل في نسبتها وتحسينها، ومقاييس النتيجة أهم للمرضى لكنها تتحرك ببطء وتتأثر بعوامل كثيرة. سيناريو عملي: أثناء مراجعة مقياس عملية لتغيير ضمادات الجروح، قيم ما إذا تم إكمال القائمة المرجعية لكل مريض، ثم صعد أي خطوات مفقودة إلى الممرضة المسؤولة. وثق الامتثال وعدم الامتثال. علم الفريق كيف تساعد مقاييس العملية في تحديد مجالات التحسين قبل تأثر النتائج.',
         kp: [
           'Structure: resources; process: what you do; outcome: what happened',
           'Process measures are easier to act on',
@@ -9225,8 +9230,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What makes a good indicator',
         tAr: 'ما يجعل المؤشر جيداً',
-        en: 'A good indicator is specific, measurable, attributable to the team being measured, and important to patients. It needs a clear numerator, denominator and exclusions, so two people calculating it get the same answer. Too many indicators dilute attention, and indicators that are easy to count but unrelated to harm create an illusion of control.',
-        ar: 'المؤشر الجيد محدد وقابل للقياس وقابل للنسبة للفريق المقاس ومهم للمرضى. ويحتاج بسطاً ومقاماً واستثناءات واضحة ليجد شخصان يحسبانه الإجابة نفسها. والمؤشرات الكثيرة تخفف الانتباه، والمؤشرات السهلة العد غير المرتبطة بالضرر تخلق وهم السيطرة.',
+        en: 'A good indicator is specific, measurable, attributable to the team being measured, and important to patients. It needs a clear numerator, denominator and exclusions, so two people calculating it get the same answer. Too many indicators dilute attention, and indicators that are easy to count but unrelated to harm create an illusion of control. Practice scenario: You\'re developing an indicator for timely pain assessments. Assess if the indicator is specific, measurable, and important to patients, then escalate to the quality team for approval. Document the numerator, denominator, and exclusions clearly. Teach the team why too many indicators can dilute focus and reduce effectiveness.',
+        ar: 'المؤشر الجيد محدد وقابل للقياس وقابل للنسبة للفريق المقاس ومهم للمرضى. ويحتاج بسطاً ومقاماً واستثناءات واضحة ليجد شخصان يحسبانه الإجابة نفسها. والمؤشرات الكثيرة تخفف الانتباه، والمؤشرات السهلة العد غير المرتبطة بالضرر تخلق وهم السيطرة. سيناريو عملي: أثناء تطوير مؤشر لتقييم الألم في الوقت المناسب، قيم ما إذا كان المؤشر محددًا وقابلًا للقياس ومهمًا للمرضى، ثم صعد الأمر إلى فريق الجودة للموافقة. وثق البسط والمقام والاستثناءات بوضوح. علم الفريق سبب تشتيت العديد من المؤشرات للتركيز وتقليل الفعالية.',
         kp: [
           'Specific, measurable, attributable, important',
           'Clear numerator, denominator, exclusions',
@@ -9241,8 +9246,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Dashboards and variation',
         tAr: 'لوحات المتابعة والتباين',
-        en: 'A dashboard presents key indicators together so a team can see priorities at a glance. Good dashboards use run or control charts rather than single numbers, so normal variation is not mistaken for improvement or failure. They show the trend, the target and the direction of travel, and they are reviewed in a regular forum where actions are agreed.',
-        ar: 'تعرض لوحة المتابعة مؤشرات رئيسية معاً ليرى الفريق الأولويات بنظرة. واللوحات الجيدة تستخدم مخططات انسياب أو تحكم لا أرقاماً مفردة، فلا يُخطئ التباين الطبيعي على أنه تحسن أو فشل. وتُظهر الاتجاه والهدف ومسار الحركة وتُراجع في منتدى منتظم تُتفق فيه الإجراءات.',
+        en: 'A dashboard presents key indicators together so a team can see priorities at a glance. Good dashboards use run or control charts rather than single numbers, so normal variation is not mistaken for improvement or failure. They show the trend, the target and the direction of travel, and they are reviewed in a regular forum where actions are agreed. Practice scenario: You notice a dashboard showing a single number for patient wait times, which seems to fluctuate daily. You suggest replacing it with a run chart to display trends, checking the team understands normal variation. In the next review meeting, you highlight the chart\'s direction and propose actions to improve wait times, focusing on sustainable changes rather than quick fixes.',
+        ar: 'تعرض لوحة المتابعة مؤشرات رئيسية معاً ليرى الفريق الأولويات بنظرة. واللوحات الجيدة تستخدم مخططات انسياب أو تحكم لا أرقاماً مفردة، فلا يُخطئ التباين الطبيعي على أنه تحسن أو فشل. وتُظهر الاتجاه والهدف ومسار الحركة وتُراجع في منتدى منتظم تُتفق فيه الإجراءات. سيناريو عملي: تلاحظ لوحة معلومات تعرض رقمًا واحدًا لأوقات انتظار المرضى، والذي يبدو أنه يتقلب يوميًا. تقترح استبداله بمخطط تتابعي لعرض الاتجاهات، مما يدعم فهم الفريق للتباين الطبيعي. في اجتماع المراجعة التالي، تسلط الضوء على اتجاه المخطط وتقترح إجراءات لتحسين أوقات الانتظار، مع التركيز على التغييرات المستدامة بدلاً من الحلول السريعة.',
         kp: [
           'Key indicators together, priorities at a glance',
           'Use run or control charts, not single numbers',
@@ -9257,8 +9262,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Gaming and unintended effects',
         tAr: 'التلاعب والآثار غير المقصودة',
-        en: 'Any measure that becomes a target invites distortion. Staff may avoid complex patients, reclassify cases, delay documentation or focus on the measured task while other care suffers. The safeguard is a balanced set of measures across structure, process and outcome, with qualitative feedback and clinical review alongside the numbers.',
-        ar: 'أي مقياس يصبح هدفاً يدعو للتحريف. فقد يتجنب الموظفون المرضى المعقدين أو يعيدون تصنيف الحالات أو يؤخرون التوثيق أو يركزون على المهمة المقاسة بينما تتضرر رعاية أخرى. والضمانة مجموعة متوازنة من المقاييس عبر البنية والعملية والنتيجة مع تغذية راجعة نوعية ومراجعة إكلينيكية إلى جانب الأرقام.',
+        en: 'Any measure that becomes a target invites distortion. Staff may avoid complex patients, reclassify cases, delay documentation or focus on the measured task while other care suffers. The safeguard is a balanced set of measures across structure, process and outcome, with qualitative feedback and clinical review alongside the numbers. Practice scenario: You observe that the emergency department is meeting its target for patient discharge times, but some patients are being discharged without proper follow-up plans. You raise this in the quality meeting, suggesting a qualitative review alongside the quantitative measures. You propose a balanced scorecard to check comprehensive care and prevent gaming the system.',
+        ar: 'أي مقياس يصبح هدفاً يدعو للتحريف. فقد يتجنب الموظفون المرضى المعقدين أو يعيدون تصنيف الحالات أو يؤخرون التوثيق أو يركزون على المهمة المقاسة بينما تتضرر رعاية أخرى. والضمانة مجموعة متوازنة من المقاييس عبر البنية والعملية والنتيجة مع تغذية راجعة نوعية ومراجعة إكلينيكية إلى جانب الأرقام. سيناريو عملي: تلاحظ أن قسم الطوارئ يحقق هدفه في أوقات خروج المرضى، ولكن يتم إخراج بعض المرضى دون خطط متابعة مناسبة. تثير هذا الأمر في اجتماع الجودة، مقترحًا مراجعة نوعية إلى جانب المقاييس الكمية. تقترح بطاقة أداء متوازنة لدعم الرعاية الشاملة ومنع التلاعب بالنظام.',
         kp: [
           'Measures that become targets get distorted',
           'Risks: patient selection, reclassification, neglected care',
@@ -9512,8 +9517,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Experience is not the same as satisfaction',
         tAr: 'التجربة ليست الرضا',
-        en: 'Patient experience describes what actually happened during care: whether staff introduced themselves, whether pain was controlled, whether information was clear. Satisfaction is a judgement that mixes experience with expectations and other factors. Experience measures are more actionable because they point to specific behaviours that can be changed.',
-        ar: 'تجربة المريض تصف ما حدث فعلاً خلال الرعاية: هل عرّف الموظفون أنفسهم وهل ضُبط الألم وهل كانت المعلومة واضحة. والرضا حكم يخلط التجربة بالتوقعات وعوامل أخرى. ومقاييس التجربة أكثر قابلية للتنفيذ لأنها تشير لسلوكيات محددة يمكن تغييرها.',
+        en: 'Patient experience describes what actually happened during care: whether staff introduced themselves, whether pain was controlled, whether information was clear. Satisfaction is a judgement that mixes experience with expectations and other factors. Experience measures are more actionable because they point to specific behaviours that can be changed. Practice scenario: A patient reports being dissatisfied with their care, but you review the experience data and find that all standard procedures were followed. You sit down with the patient to understand their expectations and specific concerns. You then work with the team to address the actionable points, such as improving communication and checking staff introductions, to enhance future experiences.',
+        ar: 'تجربة المريض تصف ما حدث فعلاً خلال الرعاية: هل عرّف الموظفون أنفسهم وهل ضُبط الألم وهل كانت المعلومة واضحة. والرضا حكم يخلط التجربة بالتوقعات وعوامل أخرى. ومقاييس التجربة أكثر قابلية للتنفيذ لأنها تشير لسلوكيات محددة يمكن تغييرها. سيناريو عملي: يبلغ مريض عن عدم رضاه عن الرعاية، ولكنك تراجع بيانات التجربة وتجد أن جميع الإجراءات القياسية قد اتبعت. تجلس مع المريض لفهم توقعاته ومخاوفه المحددة. ثم تعمل مع الفريق لمعالجة النقاط القابلة للتنفيذ، مثل تحسين التواصل ودعم تقديم الموظفين لأنفسهم، لتحسين التجارب المستقبلية.',
         kp: [
           'Experience: what happened. Satisfaction: a judgement',
           'Experience mixes with expectations',
@@ -9528,8 +9533,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What patients consistently value',
         tAr: 'ما يقدّره المرضى باستمرار',
-        en: 'Patients consistently report the same core themes: being treated with dignity, being listened to, receiving clear information, having pain controlled, being involved in decisions, and coordinated care between teams. Communication and responsiveness matter more than hotel-style amenities in most surveys, and they are within nursing control.',
-        ar: 'يذكر المرضى باستمرار الموضوعات الأساسية نفسها: المعاملة بكرامة والاستماع إليهم وتلقي معلومات واضحة وضبط الألم وإشراكهم في القرارات وتنسيق الرعاية بين الفرق. والتواصل والاستجابة أهم من وسائل الراحة الفندقية في معظم الاستبيانات وهي في نطاق سيطرة التمريض.',
+        en: 'Patients consistently report the same core themes: being treated with dignity, being listened to, receiving clear information, having pain controlled, being involved in decisions, and coordinated care between teams. Communication and responsiveness matter more than hotel-style amenities in most surveys, and they are within nursing control. Practice scenario: You notice a patient seems anxious and in pain, but their medical chart shows all vital signs are stable. You take a moment to listen to their concerns, explain the care plan clearly, and involve them in decisions about their pain management. You document the interaction and coordinate with the team to check consistent, dignified care, focusing on communication and responsiveness.',
+        ar: 'يذكر المرضى باستمرار الموضوعات الأساسية نفسها: المعاملة بكرامة والاستماع إليهم وتلقي معلومات واضحة وضبط الألم وإشراكهم في القرارات وتنسيق الرعاية بين الفرق. والتواصل والاستجابة أهم من وسائل الراحة الفندقية في معظم الاستبيانات وهي في نطاق سيطرة التمريض. سيناريو عملي: تلاحظ أن مريضًا يبدو قلقًا ويعاني من الألم، ولكن ملفه الطبي يظهر أن جميع العلامات الحيوية مستقرة. تأخذ لحظة للاستماع إلى مخاوفه، وتشرح خطة الرعاية بوضوح، وتشركه في القرارات المتعلقة بإدارة الألم. توثق التفاعل وتنسق مع الفريق لدعم رعاية متسقة وكريمة، مع التركيز على التواصل والاستجابة.',
         kp: [
           'Dignity, listening, clear information, pain control',
           'Involvement in decisions and coordination',
@@ -9544,8 +9549,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Collecting and using feedback',
         tAr: 'جمع التغذية الراجعة واستخدامها',
-        en: 'Feedback comes from surveys, complaints, compliments, focus groups and real-time conversations. Complaints are a gift: they describe a specific failure that can be fixed. The commonest mistake is collecting data and never closing the loop, either with the patient or with staff. Real-time feedback, such as a short conversation before discharge, changes practice faster than an annual survey.',
-        ar: 'تأتي التغذية الراجعة من الاستبيانات والشكاوى والإطراءات والمجموعات البؤرية والحوارات الفورية. والشكاوى هدية: تصف فشلاً محدداً يمكن إصلاحه. وأشيع خطأ جمع البيانات دون إغلاق الحلقة لا مع المريض ولا مع الموظفين. والتغذية الراجعة الفورية كحوار قصير قبل الخروج تغير الممارسة أسرع من استبيان سنوي.',
+        en: 'Feedback comes from surveys, complaints, compliments, focus groups and real-time conversations. Complaints are a gift: they describe a specific failure that can be fixed. The commonest mistake is collecting data and never closing the loop, either with the patient or with staff. Real-time feedback, such as a short conversation before discharge, changes practice faster than an annual survey. Practice scenario: You notice a patient seems upset after a procedure. You ask for feedback and they mention a long wait without updates. You record the feedback, and a formal complaint if the patient wishes, then discuss it with the team to improve communication. Later, you check in with the patient, explain changes made, and thank them for their input.',
+        ar: 'تأتي التغذية الراجعة من الاستبيانات والشكاوى والإطراءات والمجموعات البؤرية والحوارات الفورية. والشكاوى هدية: تصف فشلاً محدداً يمكن إصلاحه. وأشيع خطأ جمع البيانات دون إغلاق الحلقة لا مع المريض ولا مع الموظفين. والتغذية الراجعة الفورية كحوار قصير قبل الخروج تغير الممارسة أسرع من استبيان سنوي. سيناريو عملي: تلاحظ أن المريض يبدو منزعجًا بعد إجراء ما. تطلب منه تعليقاته فيذكر انتظارًا طويلًا دون تحديثات. تسجل التعليقات، وشكوى رسمية إذا رغب المريض، ثم تناقش الأمر مع الفريق لتحسين التواصل. لاحقًا، تتابع مع المريض، وتشرح التغييرات التي تم إجراؤها، وتشكره على مساهمته.',
         kp: [
           'Surveys, complaints, compliments, groups, real-time talk',
           'Complaints describe specific fixable failures',
@@ -9560,8 +9565,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Responding well and the limits',
         tAr: 'الاستجابة الجيدة والحدود',
-        en: 'A good response acknowledges the experience, apologises for the harm or distress without defensiveness, explains what will happen, and follows up. It does not argue about facts in the first conversation. Patient experience scores should not be pursued by avoiding honest conversations or by pressuring staff to please; dignity and truthfulness come before a good rating.',
-        ar: 'الاستجابة الجيدة تعترف بالتجربة وتعتذر عن الضرر أو الضيق دون دفاعية وتشرح ما سيحدث وتتابع. ولا تجادل في الحقائق في الحوار الأول. ولا يجوز السعي لدرجات تجربة المريض بتجنب الحوارات الصادقة أو بالضغط على الموظفين للإرضاء، فالكرامة والصدق قبل التقييم الجيد.',
+        en: 'A good response acknowledges the experience, apologises for the harm or distress without defensiveness, explains what will happen, and follows up. It does not argue about facts in the first conversation. Patient experience scores should not be pursued by avoiding honest conversations or by pressuring staff to please; dignity and truthfulness come before a good rating. Practice scenario: A family complains about a delay in pain relief. You assess the patient and give prescribed relief first, then acknowledge their distress, apologise, and explain the steps taken to address it. You avoid debating details initially, follow up with the family, and check staff are informed to prevent recurrence.',
+        ar: 'الاستجابة الجيدة تعترف بالتجربة وتعتذر عن الضرر أو الضيق دون دفاعية وتشرح ما سيحدث وتتابع. ولا تجادل في الحقائق في الحوار الأول. ولا يجوز السعي لدرجات تجربة المريض بتجنب الحوارات الصادقة أو بالضغط على الموظفين للإرضاء، فالكرامة والصدق قبل التقييم الجيد. سيناريو عملي: تشتكي عائلة من تأخر في تخفيف الألم. تقوم بتقييم المريض وإعطاء المسكنات الموصوفة أولاً، ثم تعترف بقلقهم، وتعتذر، وتشرح الخطوات المتخذة لمعالجة الأمر. تتجنب مناقشة التفاصيل في البداية، وتتابع مع العائلة، وتتحقق من إبلاغ الموظفين لمنع التكرار.',
         kp: [
           'Acknowledge, apologise, explain, follow up',
           'Do not argue facts in the first conversation',
@@ -9815,8 +9820,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What the checklist does',
         tAr: 'ما تفعله القائمة',
-        en: 'The WHO Surgical Safety Checklist has three phases: sign in before induction of anaesthesia, time out before skin incision, and sign out before the patient leaves theatre. It is a communication tool, not a tick-box form. Its value comes from the team stopping together, confirming identity, site, procedure, allergies, airway risk, blood loss and instrument counts, and speaking up about concerns.',
-        ar: 'لقائمة منظمة الصحة العالمية لسلامة الجراحة ثلاث مراحل: التسجيل قبل تحريض التخدير والوقفة قبل شق الجلد والتسجيل قبل خروج المريض من غرفة العمليات. وهي أداة تواصل لا نموذج تعليم مربعات. وقيمتها من توقف الفريق معاً وتأكيد الهوية والموضع والإجراء والحساسية وخطر المجرى الهوائي وفقد الدم وعدّ الأدوات والتحدث عن القلق.',
+        en: 'The WHO Surgical Safety Checklist has three phases: sign in before induction of anaesthesia, time out before skin incision, and sign out before the patient leaves theatre. It is a communication tool, not a tick-box form. Its value comes from the team stopping together, confirming identity, site, procedure, allergies, airway risk, blood loss and instrument counts, and speaking up about concerns. Practice scenario: During the time-out phase, you notice the surgical site marked does not match the planned procedure. You pause the process, confirm the patient\'s identity and procedure details with the team, and speak up about the discrepancy. You check all concerns are addressed before proceeding.',
+        ar: 'لقائمة منظمة الصحة العالمية لسلامة الجراحة ثلاث مراحل: التسجيل قبل تحريض التخدير والوقفة قبل شق الجلد والتسجيل قبل خروج المريض من غرفة العمليات. وهي أداة تواصل لا نموذج تعليم مربعات. وقيمتها من توقف الفريق معاً وتأكيد الهوية والموضع والإجراء والحساسية وخطر المجرى الهوائي وفقد الدم وعدّ الأدوات والتحدث عن القلق. سيناريو عملي: أثناء مرحلة التوقف المؤقت، تلاحظ أن موقع الجراحة المحدد لا يتطابق مع الإجراء المخطط له. توقف العملية، تؤكد هوية المريض وتفاصيل الإجراء مع الفريق، وتتحدث عن التناقض. تتأكد من معالجة جميع المخاوف قبل المتابعة.',
         kp: [
           'Sign in, time out, sign out',
           'A communication tool, not a tick box',
@@ -9831,8 +9836,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Evidence and limits',
         tAr: 'الدليل والحدود',
-        en: 'Introduction of the checklist has been associated with reductions in surgical complications and mortality in large studies, though results vary with implementation quality. A checklist ticked by one person after the operation has no effect and may be worse than none, because it creates false assurance. The effect comes from the team behaviour, not the paper.',
-        ar: 'ارتبط إدخال القائمة بانخفاض المضاعفات الجراحية والوفيات في دراسات كبيرة وإن اختلفت النتائج بجودة التنفيذ. والقائمة التي يعلمها شخص واحد بعد العملية بلا أثر وقد تكون أسوأ من عدمها لأنها تخلق طمأنة كاذبة. والأثر يأتي من سلوك الفريق لا من الورقة.',
+        en: 'Introduction of the checklist has been associated with reductions in surgical complications and mortality in large studies, though results vary with implementation quality. A checklist ticked by one person after the operation has no effect and may be worse than none, because it creates false assurance. The effect comes from the team behaviour, not the paper. Practice scenario: You observe a colleague ticking the checklist after the surgery without team involvement. You approach them, explain the importance of team behavior in reducing complications, and encourage a proper time-out with the entire team before the next procedure.',
+        ar: 'ارتبط إدخال القائمة بانخفاض المضاعفات الجراحية والوفيات في دراسات كبيرة وإن اختلفت النتائج بجودة التنفيذ. والقائمة التي يعلمها شخص واحد بعد العملية بلا أثر وقد تكون أسوأ من عدمها لأنها تخلق طمأنة كاذبة. والأثر يأتي من سلوك الفريق لا من الورقة. سيناريو عملي: تلاحظ زميلًا يقوم بتأشير القائمة بعد الجراحة دون مشاركة الفريق. تقترب منه، تشرح أهمية سلوك الفريق في تقليل المضاعفات، وتشجع على إجراء توقف مؤقت صحيح مع الفريق بأكمله قبل الإجراء التالي.',
         kp: [
           'Associated with fewer complications and deaths',
           'Retrospective ticking has no effect and gives false assurance',
@@ -9847,8 +9852,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Barriers to use',
         tAr: 'عوائق الاستخدام',
-        en: 'Barriers include hierarchy that stops junior staff speaking, time pressure, poor team familiarity, unclear leadership of the process and duplication with other lists. Enablers include a named coordinator, briefing before the list starts, audit with feedback and leadership that visibly values the pause. Briefings and debriefings around the list strengthen it further.',
-        ar: 'العوائق تشمل التسلسل الذي يمنع الأصغر من التحدث وضغط الوقت وقلة معرفة الفريق ببعضه وغياب قيادة واضحة للعملية والتكرار مع قوائم أخرى. والممكّنات تشمل منسقاً معيناً وإحاطة قبل بدء القائمة ومراجعة مع تغذية راجعة وقيادة تقدّر التوقف بشكل مرئي. والإحاطات والمراجعات حول القائمة تقويها أكثر.',
+        en: 'Barriers include hierarchy that stops junior staff speaking, time pressure, poor team familiarity, unclear leadership of the process and duplication with other lists. Enablers include a named coordinator, briefing before the list starts, audit with feedback and leadership that visibly values the pause. Briefings and debriefings around the list strengthen it further. Practice scenario: You notice a junior nurse hesitates to speak up during the checklist due to hierarchy. Time pressure mounts as the team rushes. You, as the named coordinator, pause the process, clarify roles, and check everyone\'s input is heard. After the procedure, you conduct a debriefing to discuss improvements, emphasizing the value of every team member\'s voice.',
+        ar: 'العوائق تشمل التسلسل الذي يمنع الأصغر من التحدث وضغط الوقت وقلة معرفة الفريق ببعضه وغياب قيادة واضحة للعملية والتكرار مع قوائم أخرى. والممكّنات تشمل منسقاً معيناً وإحاطة قبل بدء القائمة ومراجعة مع تغذية راجعة وقيادة تقدّر التوقف بشكل مرئي. والإحاطات والمراجعات حول القائمة تقويها أكثر. سيناريو عملي: تلاحظ أن ممرضة مبتدئة تتردد في التحدث أثناء القائمة بسبب التسلسل الهرمي. يزداد ضغط الوقت مع استعجال الفريق. أنت، كمنسق معين، توقف العملية، توضح الأدوار، وتدعم سماع رأي الجميع. بعد الإجراء، تجري جلسة مناقشة لبحث التحسينات، مع التأكيد على قيمة صوت كل عضو في الفريق.',
         kp: [
           'Hierarchy, time pressure, unfamiliar teams, duplication',
           'Named coordinator, briefing, audit and feedback',
@@ -9863,8 +9868,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The nurse role',
         tAr: 'دور الممرض',
-        en: 'The circulating or scrub nurse often coordinates the checklist, confirms sterility and instrument counts, and is the person most likely to notice a missing item. Nurses are also best placed to speak up about consent, allergies, site marking and patient concerns. A nurse who has been empowered to halt the process when something does not reconcile is the practical safeguard the checklist depends on.',
-        ar: 'غالباً تنسق ممرضة الدوران أو المساعدة القائمة وتؤكد التعقيم وعدّ الأدوات وهي الأرجح لملاحظة نقص. والممرضون أيضاً الأقدر على التحدث عن الموافقة والحساسية وتعليم الموضع ومخاوف المريض. والممرضة المُمكَّنة من إيقاف العملية عند عدم التطابق هي الضمانة العملية التي تعتمد عليها القائمة.',
+        en: 'The circulating or scrub nurse often coordinates the checklist, confirms sterility and instrument counts, and is the person most likely to notice a missing item. Nurses are also best placed to speak up about consent, allergies, site marking and patient concerns. A nurse who has been empowered to halt the process when something does not reconcile is the practical safeguard the checklist depends on. Practice scenario: You are the circulating nurse and notice the site marking is unclear. You speak up, halting the process until the marking is confirmed. Later, you empower a scrub nurse to pause if they spot any discrepancies, reinforcing the checklist\'s safeguard. You document the incident and coordinate a team briefing to improve future practices.',
+        ar: 'غالباً تنسق ممرضة الدوران أو المساعدة القائمة وتؤكد التعقيم وعدّ الأدوات وهي الأرجح لملاحظة نقص. والممرضون أيضاً الأقدر على التحدث عن الموافقة والحساسية وتعليم الموضع ومخاوف المريض. والممرضة المُمكَّنة من إيقاف العملية عند عدم التطابق هي الضمانة العملية التي تعتمد عليها القائمة. سيناريو عملي: أنت الممرض الجوّال وتلاحظ أن علامة الموقع غير واضحة. تتحدث، وتوقف العملية حتى يتم تأكيد العلامة. لاحقًا، تمكّن الممرض المعقم المساعد من التوقف إذا لاحظ أي اختلافات، معززًا دعم القائمة. توثق الحادث وتنسق جلسة فريق لتحسين الممارسات المستقبلية.',
         kp: [
           'Nurse often coordinates the checklist and counts',
           'Speaks up on consent, allergy, site marking',
@@ -10118,8 +10123,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Which drugs count as high alert',
         tAr: 'أي الأدوية تُعد عالية الخطورة',
-        en: 'High-alert medicines carry a heightened risk of catastrophic harm when used in error, even when the error is small. Core examples are insulin, anticoagulants, opioids, concentrated electrolytes, chemotherapy and neuromuscular blocking agents. The list is set locally, and every unit should know its own high-alert list and where those drugs are stored.',
-        ar: 'تحمل الأدوية عالية الخطورة خطراً مرتفعاً لضرر كارثي عند الخطأ حتى إن كان الخطأ صغيراً. والأمثلة الأساسية الإنسولين ومضادات التخثر والأفيونيات والكهارل المركزة والعلاج الكيميائي وموسعات العضلات. وتُحدد القائمة محلياً ويجب أن تعرف كل وحدة قائمتها ومكان تخزين تلك الأدوية.',
+        en: 'High-alert medicines carry a heightened risk of catastrophic harm when used in error, even when the error is small. Core examples are insulin, anticoagulants, opioids, concentrated electrolytes, chemotherapy and neuromuscular blocking agents. The list is set locally, and every unit should know its own high-alert list and where those drugs are stored. Practice scenario: You are preparing medications and realize the insulin vial is from a high-alert list. You verify its storage location and confirm it\'s correct. A colleague asks for assistance with an opioid dose, and you double-check the calculation, checking accuracy. You teach the team about the local high-alert list and the importance of proper storage.',
+        ar: 'تحمل الأدوية عالية الخطورة خطراً مرتفعاً لضرر كارثي عند الخطأ حتى إن كان الخطأ صغيراً. والأمثلة الأساسية الإنسولين ومضادات التخثر والأفيونيات والكهارل المركزة والعلاج الكيميائي وموسعات العضلات. وتُحدد القائمة محلياً ويجب أن تعرف كل وحدة قائمتها ومكان تخزين تلك الأدوية. سيناريو عملي: أنت تحضر الأدوية وتدرك أن قارورة الأنسولين من قائمة عالية الخطورة. تتحقق من موقع تخزينها وتؤكد صحته. يطلب منك زميل المساعدة في جرعة الأفيون، فتتحقق من الحساب، وتدعم الدقة. تعلم الفريق حول قائمة عالية الخطورة المحلية وأهمية التخزين السليم.',
         kp: [
           'Small errors cause catastrophic harm',
           'Insulin, anticoagulants, opioids, concentrated electrolytes',
@@ -10134,8 +10139,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What an independent double check is',
         tAr: 'ما هو الفحص المزدوج المستقل',
-        en: 'An independent double check means a second competent person verifies the drug, dose, calculation, preparation and pump settings without being told the first person answer. Independence is what makes it a real check: if the first nurse says the dose aloud, the second simply agrees. The check should be documented with both names, and it does not remove the administering nurse accountability.',
-        ar: 'الفحص المزدوج المستقل يعني أن شخصاً كفؤاً ثانياً يتحقق من الدواء والجرعة والحساب والتحضير وإعدادات المضخة دون إخباره بإجابة الشخص الأول. والاستقلال هو ما يجعله فحصاً حقيقياً: فإذا ذكرت الممرضة الأولى الجرعة بصوت عالٍ وافق الثاني فقط. ويجب توثيق الفحص بالاسمين، ولا يزيل مساءلة الممرضة المعطية.',
+        en: 'An independent double check means a second competent person verifies the drug, dose, calculation, preparation and pump settings without being told the first person answer. Independence is what makes it a real check: if the first nurse says the dose aloud, the second simply agrees. The check should be documented with both names, and it does not remove the administering nurse accountability. Practice scenario: You are administering a high-alert medication and ask a colleague for an independent double check. They verify the drug, dose, and preparation without knowing your initial assessment. You document both names and check the process is followed. Later, you discuss the importance of independence in double-checking to maintain accountability and patient safety.',
+        ar: 'الفحص المزدوج المستقل يعني أن شخصاً كفؤاً ثانياً يتحقق من الدواء والجرعة والحساب والتحضير وإعدادات المضخة دون إخباره بإجابة الشخص الأول. والاستقلال هو ما يجعله فحصاً حقيقياً: فإذا ذكرت الممرضة الأولى الجرعة بصوت عالٍ وافق الثاني فقط. ويجب توثيق الفحص بالاسمين، ولا يزيل مساءلة الممرضة المعطية. سيناريو عملي: أنت تدير دواءً عالي الخطورة وتطلب من زميل إجراء تحقق مزدوج مستقل. يتحقق من الدواء والجرعة والإعداد دون معرفة تقييمك الأولي. توثق كلا الاسمين وتدعم اتباع العملية. لاحقًا، تناقش أهمية الاستقلالية في التحقق المزدوج للحفاظ على المساءلة وسلامة المريض.',
         kp: [
           'Second person verifies without being told the answer',
           'Independence is what makes it real',
@@ -10150,8 +10155,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'System controls beyond the check',
         tAr: 'ضوابط النظام بعد الفحص',
-        en: 'Double checking is one layer, not the whole defence. Stronger controls include standard concentrations, ready-to-administer products, removing concentrated electrolytes from ward stock, smart pumps with drug libraries and dose error reduction software, weight-based dosing calculators, barcode scanning, distinct labelling and restricted access storage.',
-        ar: 'الفحص المزدوج طبقة واحدة لا الدفاع كله. والضوابط الأقوى تشمل التراكيز الموحدة والمنتجات الجاهزة للإعطاء وإزالة الكهارل المركزة من مخزون الأقسام والمضخات الذكية بمكتبات أدوية وبرمجيات تقليل خطأ الجرعة وحاسبات الجرعة بالوزن ومسح الباركود والوسم المميز والتخزين المقيد الوصول.',
+        en: 'Double checking is one layer, not the whole defence. Stronger controls include standard concentrations, ready-to-administer products, removing concentrated electrolytes from ward stock, smart pumps with drug libraries and dose error reduction software, weight-based dosing calculators, barcode scanning, distinct labelling and restricted access storage. Practice scenario: You are preparing a high-alert medication for a patient. The smart pump alerts you to a potential dose error. You pause without overriding the alert, verify the prescription, patient weight and pump programming, and check with pharmacy or the prescriber if anything disagrees. You then document the steps taken and inform the team of the near-miss, checking the system controls worked as intended.',
+        ar: 'الفحص المزدوج طبقة واحدة لا الدفاع كله. والضوابط الأقوى تشمل التراكيز الموحدة والمنتجات الجاهزة للإعطاء وإزالة الكهارل المركزة من مخزون الأقسام والمضخات الذكية بمكتبات أدوية وبرمجيات تقليل خطأ الجرعة وحاسبات الجرعة بالوزن ومسح الباركود والوسم المميز والتخزين المقيد الوصول. سيناريو عملي: تقوم بتحضير دواء عالي الخطورة لمريض. ينبهك المضخة الذكية إلى خطأ محتمل في الجرعة. تتوقف دون تجاوز التنبيه، وتتحقق من الوصفة الطبية، ووزن المريض، وبرمجة المضخة، وتتحقق مع الصيدلية أو الطبيب إذا كان هناك أي اختلاف. ثم توثق الخطوات المتخذة وتبلغ الفريق بالحادثة القريبة، وتتحقق من أن ضوابط النظام عملت كما هو مقصود.',
         kp: [
           'Standard concentrations and ready-to-administer products',
           'Smart pumps, dose error reduction software',
@@ -10166,8 +10171,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'When the check is not possible',
         tAr: 'حين لا يكون الفحص ممكناً',
-        en: 'In an emergency, a second competent person may genuinely be unavailable. The nurse then follows the local policy: for example documenting the reason, using technology checks, and informing the team as soon as possible. A common failure is a check performed by someone without the competence to detect the error, or a check that becomes a ritual signature with no real verification.',
-        ar: 'في الطوارئ قد لا يتوفر شخص كفء ثانٍ فعلاً. فتتبع الممرضة السياسة المحلية: توثيق السبب واستخدام الفحوص التقنية وإبلاغ الفريق في أقرب وقت مثلاً. والإخفاق الشائع فحص يقوم به شخص لا يملك الكفاءة لكشف الخطأ أو فحص يصبح توقيعاً طقسياً دون تحقق حقيقي.',
+        en: 'In an emergency, a second competent person may genuinely be unavailable. The nurse then follows the local policy: for example documenting the reason, using technology checks, and informing the team as soon as possible. A common failure is a check performed by someone without the competence to detect the error, or a check that becomes a ritual signature with no real verification. Practice scenario: You are in a busy emergency situation and need to administer a high-alert medication, but no second checker is available. You escalate for a checker and follow policy: a single check happens only if policy permits an emergency exception, with barcode verification and the reason documented. Once the situation stabilizes, you inform the team and check the event is recorded for review.',
+        ar: 'في الطوارئ قد لا يتوفر شخص كفء ثانٍ فعلاً. فتتبع الممرضة السياسة المحلية: توثيق السبب واستخدام الفحوص التقنية وإبلاغ الفريق في أقرب وقت مثلاً. والإخفاق الشائع فحص يقوم به شخص لا يملك الكفاءة لكشف الخطأ أو فحص يصبح توقيعاً طقسياً دون تحقق حقيقي. سيناريو عملي: أنت في حالة طوارئ مزدحمة وتحتاج إلى إعطاء دواء عالي الخطورة، ولكن لا يوجد مدقق ثانٍ متاح. تصعد الأمر للحصول على مدقق وتتبع السياسة: يتم التحقق مرة واحدة فقط إذا سمحت السياسة باستثناء طارئ، مع التحقق من الشفرة الشريطية وتوثيق السبب. بمجرد استقرار الوضع، تبلغ الفريق وتتحقق من تسجيل الحدث للمراجعة.',
         kp: [
           'Follow policy when no second person is available',
           'Document the reason and inform the team',
@@ -10421,8 +10426,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Human factors basics',
         tAr: 'أساسيات العوامل البشرية',
-        en: 'Human factors is the study of how people interact with tasks, tools and environments. It accepts that humans are capable of error, are affected by fatigue and stress, and rely on memory and attention that can fail under load. Design should fit the human rather than expecting the human to fit the design.',
-        ar: 'العوامل البشرية دراسة تفاعل الناس مع المهام والأدوات والبيئات. وتقر بأن البشر قادرون على الخطأ ويتأثرون بالإجهاد والضغط ويعتمدون على ذاكرة وانتباه قد يفشلان تحت الحمل. ويجب أن يلائم التصميم الإنسان لا أن يُتوقع من الإنسان أن يلائم التصميم.',
+        en: 'Human factors is the study of how people interact with tasks, tools and environments. It accepts that humans are capable of error, are affected by fatigue and stress, and rely on memory and attention that can fail under load. Design should fit the human rather than expecting the human to fit the design. Practice scenario: You notice a colleague struggling with a complex medication preparation due to fatigue and a noisy environment. You suggest moving to a quieter area and offer to assist with the task, reducing their cognitive load. You also recommend using a checklist to check all steps are followed accurately.',
+        ar: 'العوامل البشرية دراسة تفاعل الناس مع المهام والأدوات والبيئات. وتقر بأن البشر قادرون على الخطأ ويتأثرون بالإجهاد والضغط ويعتمدون على ذاكرة وانتباه قد يفشلان تحت الحمل. ويجب أن يلائم التصميم الإنسان لا أن يُتوقع من الإنسان أن يلائم التصميم. سيناريو عملي: تلاحظ أن زميلًا يكافح مع تحضير دواء معقد بسبب التعب والبيئة الصاخبة. تقترح الانتقال إلى منطقة أكثر هدوءًا وتعرض المساعدة في المهمة، مما يقلل من الحمل المعرفي. كما توصي باستخدام قائمة مرجعية لدعم اتباع جميع الخطوات بدقة.',
         kp: [
           'People interact with tasks, tools, environments',
           'Error is normal; fatigue and load affect performance',
@@ -10437,8 +10442,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Cognitive load and interruptions',
         tAr: 'الحمل المعرفي والمقاطعات',
-        en: 'Working memory holds only a few items, so a nurse interrupted during a calculation may lose the number entirely. Interruptions during medication preparation are among the strongest predictors of error. Mitigations include protected preparation areas, do-not-disturb protocols, checklists that externalise memory, and closing the loop on tasks before switching.',
-        ar: 'تحتفظ الذاكرة العاملة بعدد قليل من العناصر، فالممرضة التي تُقاطع أثناء حساب قد تفقد الرقم كلياً. والمقاطعات أثناء تحضير الدواء من أقوى منبئات الخطأ. والتخفيف يشمل مناطق تحضير محمية وبروتوكولات عدم الإزعاج وقوائم تحفظ الذاكرة خارجياً وإغلاق حلقة المهام قبل التبديل.',
+        en: 'Working memory holds only a few items, so a nurse interrupted during a calculation may lose the number entirely. Interruptions during medication preparation are among the strongest predictors of error. Mitigations include protected preparation areas, do-not-disturb protocols, checklists that externalise memory, and closing the loop on tasks before switching. Practice scenario: You are interrupted by a phone call while preparing a medication. You secure the medication, deal with the call, and then restart your checks from the beginning against the prescription rather than resuming from memory. If you cannot verify every step, you discard and reprepare according to policy, and you record the interruption.',
+        ar: 'تحتفظ الذاكرة العاملة بعدد قليل من العناصر، فالممرضة التي تُقاطع أثناء حساب قد تفقد الرقم كلياً. والمقاطعات أثناء تحضير الدواء من أقوى منبئات الخطأ. والتخفيف يشمل مناطق تحضير محمية وبروتوكولات عدم الإزعاج وقوائم تحفظ الذاكرة خارجياً وإغلاق حلقة المهام قبل التبديل. سيناريو عملي: تقاطعك مكالمة هاتفية أثناء تحضير دواء. تؤمّن الدواء، وتتعامل مع المكالمة، ثم تعيد فحوصك من البداية مقابل الوصفة بدلاً من الاستئناف من الذاكرة. وإذا تعذر التحقق من كل خطوة، تتخلص من التحضير وتعده وفق السياسة، وتسجل المقاطعة.',
         kp: [
           'Working memory holds few items',
           'Interruptions during preparation strongly predict error',
@@ -10453,8 +10458,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Fatigue, shifts and staffing',
         tAr: 'الإجهاد والورديات والتوظيف',
-        en: 'Long shifts, night work and insufficient recovery impair attention, reaction time and mood, with measurable effects on error rates and needle-stick injury. Countermeasures include limits on consecutive hours, protected breaks, strategic napping where policy allows, and matching workload to staffing. Personal caffeine and effort are not a substitute for adequate rest.',
-        ar: 'الورديات الطويلة والعمل الليلي وعدم كفاية التعافي تضعف الانتباه وزمن الاستجابة والمزاج بأثر قابل للقياس على الأخطاء وإصابات الإبر. والتدابير تشمل حدود الساعات المتتالية وفترات راحة محمية وقيلولة استراتيجية حيث تسمح السياسة ومواءمة عبء العمل مع التوظيف. والكافيين والجهد الشخصي ليسا بديلاً عن الراحة الكافية.',
+        en: 'Long shifts, night work and insufficient recovery impair attention, reaction time and mood, with measurable effects on error rates and needle-stick injury. Countermeasures include limits on consecutive hours, protected breaks, strategic napping where policy allows, and matching workload to staffing. Personal caffeine and effort are not a substitute for adequate rest. Practice scenario: You notice a colleague struggling to focus after a long night shift, risking a needle-stick injury. You relieve them from sharps and other high-risk tasks, arrange a break, escalate safe staffing, and document the concern. Teach the team about strategic napping and protected breaks to improve rest.',
+        ar: 'الورديات الطويلة والعمل الليلي وعدم كفاية التعافي تضعف الانتباه وزمن الاستجابة والمزاج بأثر قابل للقياس على الأخطاء وإصابات الإبر. والتدابير تشمل حدود الساعات المتتالية وفترات راحة محمية وقيلولة استراتيجية حيث تسمح السياسة ومواءمة عبء العمل مع التوظيف. والكافيين والجهد الشخصي ليسا بديلاً عن الراحة الكافية. سيناريو عملي: تلاحظ أن زميلًا يواجه صعوبة في التركيز بعد نوبة ليلية طويلة، مما يعرضه لخطر الإصابة بوخز الإبرة. تعفيه من المهام الحادة وغيرها من المهام عالية الخطورة، وترتب له استراحة، وتصعد الأمر لدعم التمريض الآمن، وتوثق القلق. تعلم الفريق حول القيلولة الاستراتيجية والاستراحات المحمية لتحسين الراحة.',
         kp: [
           'Long and night shifts impair attention and safety',
           'Limit consecutive hours, protect breaks, allow strategic naps',
@@ -10469,8 +10474,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Designing safer systems',
         tAr: 'تصميم أنظمة أكثر أماناً',
-        en: 'Hierarchy of effectiveness ranks controls from weakest to strongest: education and reminders, then rules and double checks, then simplification and standardisation, then automation and forcing functions. Ergonomics also matters physically: bed heights, patient handling equipment, lighting and workstation layout reduce musculoskeletal injury and error. The best design makes the right action the easy action.',
-        ar: 'ترتيب الفعالية يرتب الضوابط من الأضعف للأقوى: التعليم والتذكيرات ثم القواعد والفحوص المزدوجة ثم التبسيط والتوحيد ثم الأتمتة ووظائف الإلزام. وبيئة العمل تهم مادياً أيضاً: ارتفاعات الأسرّة ومعدات مناولة المرضى والإضاءة وتصميم محطة العمل تقلل الإصابة العضلية الهيكلية والخطأ. وأفضل تصميم يجعل الإجراء الصحيح هو الإجراء السهل.',
+        en: 'Hierarchy of effectiveness ranks controls from weakest to strongest: education and reminders, then rules and double checks, then simplification and standardisation, then automation and forcing functions. Ergonomics also matters physically: bed heights, patient handling equipment, lighting and workstation layout reduce musculoskeletal injury and error. The best design makes the right action the easy action. Practice scenario: You observe a nurse straining to lift a patient with poorly designed equipment. You stop the lift, get help and suitable handling equipment, assess the patient, then escalate the ergonomic problem and document it. Teach the team how to use patient handling equipment safely and advocate for design changes that make safe actions easier.',
+        ar: 'ترتيب الفعالية يرتب الضوابط من الأضعف للأقوى: التعليم والتذكيرات ثم القواعد والفحوص المزدوجة ثم التبسيط والتوحيد ثم الأتمتة ووظائف الإلزام. وبيئة العمل تهم مادياً أيضاً: ارتفاعات الأسرّة ومعدات مناولة المرضى والإضاءة وتصميم محطة العمل تقلل الإصابة العضلية الهيكلية والخطأ. وأفضل تصميم يجعل الإجراء الصحيح هو الإجراء السهل. سيناريو عملي: تلاحظ ممرضة تجهد لرفع مريض باستخدام معدات غير مصممة بشكل جيد. توقف عملية الرفع، تستدعي المساعدة وتحضر معدات مناولة مناسبة، تقيم حالة المريض، ثم تصعد المشكلة المتعلقة بالتصميم البيئي وتوثقها. تدرب الفريق على كيفية استخدام معدات مناولة المرضى بشكل آمن وتدعو إلى إجراء تغييرات في التصميم تسهل الإجراءات الآمنة.',
         kp: [
           'Hierarchy: education weakest, forcing functions strongest',
           'Physical ergonomics reduces injury and error',
@@ -10724,8 +10729,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What a learning organisation does',
         tAr: 'ما تفعله المنظمة المتعلمة',
-        en: 'A learning organisation turns daily work into knowledge and knowledge into changed practice. It does this by capturing problems early, sharing what is learned across teams rather than keeping it in one unit, and building the changes into policy, training and design. Learning is a loop, not an event: experience, reflection, action, verification.',
-        ar: 'المنظمة المتعلمة تحول العمل اليومي إلى معرفة والمعرفة إلى ممارسة متغيرة. وتفعل ذلك بالتقاط المشكلات مبكراً ومشاركة ما يُتعلم بين الفرق لا حصره في وحدة واحدة ودمج التغييرات في السياسة والتدريب والتصميم. والتعلم حلقة لا حدث: تجربة وتأمل وإجراء وتحقق.',
+        en: 'A learning organisation turns daily work into knowledge and knowledge into changed practice. It does this by capturing problems early, sharing what is learned across teams rather than keeping it in one unit, and building the changes into policy, training and design. Learning is a loop, not an event: experience, reflection, action, verification. Practice scenario: You identify a recurring medication error in your unit. Assess the root cause, escalate to share findings across teams, and document the process. Teach the team how to reflect on the experience, implement changes, and verify their effectiveness through policy updates.',
+        ar: 'المنظمة المتعلمة تحول العمل اليومي إلى معرفة والمعرفة إلى ممارسة متغيرة. وتفعل ذلك بالتقاط المشكلات مبكراً ومشاركة ما يُتعلم بين الفرق لا حصره في وحدة واحدة ودمج التغييرات في السياسة والتدريب والتصميم. والتعلم حلقة لا حدث: تجربة وتأمل وإجراء وتحقق. سيناريو عملي: تحدد خطأ متكررًا في الأدوية في وحدتك. قيم السبب الجذري، صعّد لمشاركة النتائج عبر الفرق، ووثق العملية. علم الفريق كيفية التفكير في التجربة، وتنفيذ التغييرات، والتحقق من فعاليتها من خلال تحديثات السياسة.',
         kp: [
           'Work becomes knowledge, knowledge changes practice',
           'Share across teams, not just within one unit',
@@ -10740,8 +10745,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The disciplines that make it work',
         tAr: 'الانضباطات التي تجعله يعمل',
-        en: 'Learning organisations build personal mastery, shared mental models, team learning, a shared vision and systems thinking. In practice this looks like structured debriefs, communities of practice, journal clubs, protected time for reflection, and leaders who ask questions rather than only give answers. It also requires memory: what was tried, what happened and what was decided.',
-        ar: 'تبني المنظمات المتعلمة التمكين الشخصي والنماذج الذهنية المشتركة وتعلم الفريق والرؤية المشتركة والتفكير النظامي. وعملياً يظهر ذلك في مراجعات منظمة ومجتمعات ممارسة ونوادي دوريات ووقت محمي للتأمل وقادة يسألون لا يجيبون فقط. ويحتاج أيضاً ذاكرة: ما جُرّب وما حدث وما تقرر.',
+        en: 'Learning organisations build personal mastery, shared mental models, team learning, a shared vision and systems thinking. In practice this looks like structured debriefs, communities of practice, journal clubs, protected time for reflection, and leaders who ask questions rather than only give answers. It also requires memory: what was tried, what happened and what was decided. Practice scenario: After a complex patient discharge, you notice confusion among team members about roles. Assess the situation, escalate to organize a structured debrief, and document lessons learned. Teach the team about building shared mental models and the importance of protected reflection time.',
+        ar: 'تبني المنظمات المتعلمة التمكين الشخصي والنماذج الذهنية المشتركة وتعلم الفريق والرؤية المشتركة والتفكير النظامي. وعملياً يظهر ذلك في مراجعات منظمة ومجتمعات ممارسة ونوادي دوريات ووقت محمي للتأمل وقادة يسألون لا يجيبون فقط. ويحتاج أيضاً ذاكرة: ما جُرّب وما حدث وما تقرر. سيناريو عملي: بعد خروج مريض معقد، تلاحظ ارتباكًا بين أعضاء الفريق حول الأدوار. قيم الموقف، صعّد لتنظيم جلسة مراجعة منظمة، ووثق الدروس المستفادة. علم الفريق حول بناء النماذج العقلية المشتركة وأهمية وقت التفكير المحمي.',
         kp: [
           'Mastery, mental models, team learning, vision, systems thinking',
           'Debriefs, communities of practice, protected reflection',
@@ -10756,8 +10761,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Barriers',
         tAr: 'العوائق',
-        en: 'Learning stops when blame follows disclosure, when staff have no time to reflect, when knowledge stays with individuals who leave, and when the same failure is treated as a new surprise each time. High turnover destroys organisational memory, which is why documenting decisions and lessons matters as much as documenting care.',
-        ar: 'يتوقف التعلم حين يتبع الإفصاح لوم وحين لا يملك الموظفون وقتاً للتأمل وحين تبقى المعرفة مع أفراد يرحلون وحين يُعامل الفشل نفسه كمفاجأة جديدة كل مرة. ودوران الموظفين العالي يدمر الذاكرة المؤسسية ولهذا فتوثيق القرارات والدروس لا يقل أهمية عن توثيق الرعاية.',
+        en: 'Learning stops when blame follows disclosure, when staff have no time to reflect, when knowledge stays with individuals who leave, and when the same failure is treated as a new surprise each time. High turnover destroys organisational memory, which is why documenting decisions and lessons matters as much as documenting care. Practice scenario: You notice a recurring issue with medication errors on your ward. Instead of blaming individuals, you document the pattern and share it with your team, encouraging open discussion. You then work together to implement a new system for double-checking medications, checking knowledge is shared and not lost when staff leave.',
+        ar: 'يتوقف التعلم حين يتبع الإفصاح لوم وحين لا يملك الموظفون وقتاً للتأمل وحين تبقى المعرفة مع أفراد يرحلون وحين يُعامل الفشل نفسه كمفاجأة جديدة كل مرة. ودوران الموظفين العالي يدمر الذاكرة المؤسسية ولهذا فتوثيق القرارات والدروس لا يقل أهمية عن توثيق الرعاية. سيناريو عملي: تلاحظ تكرار أخطاء في الأدوية في قسمك. بدلًا من إلقاء اللوم على الأفراد، تقوم بتوثيق النمط ومشاركته مع فريقك، وتشجيع النقاش المفتوح. ثم تعملون معًا على تنفيذ نظام جديد للتحقق المزدوج من الأدوية، لدعم مشاركة المعرفة وعدم فقدانها عند مغادرة الموظفين.',
         kp: [
           'Blame, no time, knowledge held by individuals, repeated surprise',
           'High turnover destroys memory',
@@ -10772,8 +10777,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Making learning visible',
         tAr: 'جعل التعلم مرئياً',
-        en: 'Leaders make learning visible by reporting what changed as a result of reported problems, by celebrating teams that find and fix issues, and by resourcing improvement. A simple test of maturity is whether a staff member can describe a change their unit made because of a problem they raised. If nobody can, the learning system is not working.',
-        ar: 'يجعل القادة التعلم مرئياً بالإبلاغ عما تغير نتيجة المشكلات المُبلَّغ عنها وبالاحتفاء بالفرق التي تكتشف المشكلات وتصلحها وبتمويل التحسين. والاختبار البسيط للنضج هو هل يستطيع موظف وصف تغيير أحدثته وحدته بسبب مشكلة أثارها. فإن لم يستطع أحد ف نظام التعلم لا يعمل.',
+        en: 'Leaders make learning visible by reporting what changed as a result of reported problems, by celebrating teams that find and fix issues, and by resourcing improvement. A simple test of maturity is whether a staff member can describe a change their unit made because of a problem they raised. If nobody can, the learning system is not working. Practice scenario: A nurse reports a near-miss incident involving a patient fall. You check the issue is addressed by implementing new fall prevention protocols. At the next team meeting, you celebrate this change, highlighting the nurse\'s contribution. You ask staff to share examples of improvements they\'ve influenced, fostering a culture of visible learning.',
+        ar: 'يجعل القادة التعلم مرئياً بالإبلاغ عما تغير نتيجة المشكلات المُبلَّغ عنها وبالاحتفاء بالفرق التي تكتشف المشكلات وتصلحها وبتمويل التحسين. والاختبار البسيط للنضج هو هل يستطيع موظف وصف تغيير أحدثته وحدته بسبب مشكلة أثارها. فإن لم يستطع أحد ف نظام التعلم لا يعمل. سيناريو عملي: يبلغ ممرض عن حادثة كادت تقع تتعلق بسقوط مريض. تتأكد من معالجة القضية من خلال تنفيذ بروتوكولات جديدة للوقاية من السقوط. في الاجتماع التالي للفريق، تحتفل بهذا التغيير، وتسلط الضوء على مساهمة الممرض. تطلب من الموظفين مشاركة أمثلة على التحسينات التي أثروا فيها، لتعزيز ثقافة التعلم المرئي.',
         kp: [
           'Report what changed because of reported problems',
           'Celebrate teams that find and fix issues',
@@ -11027,8 +11032,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The main device-related infections',
         tAr: 'العدوى الرئيسية المرتبطة بالأجهزة',
-        en: 'Most preventable healthcare-associated infections are device related: catheter-associated urinary tract infection, central line-associated bloodstream infection and ventilator-associated pneumonia. Each has an evidence-based bundle. The strongest single intervention for all of them is avoiding the device in the first place, through daily review of whether it is still needed.',
-        ar: 'معظم العدوى المرتبطة بالرعاية الممكن منعها متعلقة بالأجهزة: عدوى المسالك المرتبطة بالقسطرة وعدوى الدم المرتبطة بالخط المركزي والالتهاب الرئوي المرتبط بالتنفس الآلي. ولكل منها حزمة قائمة على الدليل. وأقوى تدخل منفرد لها جميعاً تجنب الجهاز أصلاً بمراجعة يومية للحاجة إليه.',
+        en: 'Most preventable healthcare-associated infections are device related: catheter-associated urinary tract infection, central line-associated bloodstream infection and ventilator-associated pneumonia. Each has an evidence-based bundle. The strongest single intervention for all of them is avoiding the device in the first place, through daily review of whether it is still needed. Practice scenario: You assess a patient with a urinary catheter and notice it\'s been in place for several days without clear indication. You escalate the concern to the physician, suggesting a daily review of its necessity. You educate the patient on the risks of device-related infections and the importance of prompt removal when no longer needed.',
+        ar: 'معظم العدوى المرتبطة بالرعاية الممكن منعها متعلقة بالأجهزة: عدوى المسالك المرتبطة بالقسطرة وعدوى الدم المرتبطة بالخط المركزي والالتهاب الرئوي المرتبط بالتنفس الآلي. ولكل منها حزمة قائمة على الدليل. وأقوى تدخل منفرد لها جميعاً تجنب الجهاز أصلاً بمراجعة يومية للحاجة إليه. سيناريو عملي: تقيم مريضًا لديه قسطرة بولية وتلاحظ أنها كانت في مكانها لعدة أيام دون مؤشر واضح. تصعد القلق إلى الطبيب، مقترحًا مراجعة يومية لضرورتها. تقوم بتوعية المريض بمخاطر الالتهابات المرتبطة بالأجهزة وأهمية الإزالة الفورية عند عدم الحاجة إليها.',
         kp: [
           'CAUTI, CLABSI, VAP are the main device infections',
           'Each has an evidence-based bundle',
@@ -11043,8 +11048,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What the bundles contain',
         tAr: 'ما تحتويه الحزم',
-        en: 'Urinary bundles: appropriate indication, aseptic insertion, closed drainage, bag below bladder, unobstructed flow, daily review. Central line bundles: hand hygiene, maximal barrier precautions, chlorhexidine skin antisepsis, optimal site selection, daily review and prompt removal. Ventilator bundles: head elevation, sedation holds, oral care, stress ulcer and clot prophylaxis, and readiness to wean.',
-        ar: 'حزم القسطرة البولية: مؤشر مناسب وإدخال معقم وتصريف مغلق وكيس أسفل المثانة وتدفق غير معوق ومراجعة يومية. وحزم الخط المركزي: نظافة اليدين وأقصى احتياطات الحاجز وتطهير الجلد بالكلورهيكسيدين واختيار الموضع الأمثل والمراجعة اليومية والإزالة السريعة. وحزم التنفس الآلي: رفع الرأس وتوقفات التهدئة والعناية الفموية والوقاية من قرحة الضغط ونقص التروية والاستعداد لفطام.',
+        en: 'Urinary bundles: appropriate indication, aseptic insertion, closed drainage, bag below bladder, unobstructed flow, daily review. Central line bundles: hand hygiene, maximal barrier precautions, chlorhexidine skin antisepsis, optimal site selection, daily review and prompt removal. Ventilator bundles: head elevation, sedation holds, oral care, stress ulcer and clot prophylaxis, and readiness to wean. Practice scenario: You care for a patient with a central line and notice redness and pain at the insertion site. You assess temperature and the line, perform hand hygiene, and escalate promptly to the medical team for review of infection and line necessity. You document the site findings and teach the patient to report pain, leakage or fever.',
+        ar: 'حزم القسطرة البولية: مؤشر مناسب وإدخال معقم وتصريف مغلق وكيس أسفل المثانة وتدفق غير معوق ومراجعة يومية. وحزم الخط المركزي: نظافة اليدين وأقصى احتياطات الحاجز وتطهير الجلد بالكلورهيكسيدين واختيار الموضع الأمثل والمراجعة اليومية والإزالة السريعة. وحزم التنفس الآلي: رفع الرأس وتوقفات التهدئة والعناية الفموية والوقاية من قرحة الضغط ونقص التروية والاستعداد لفطام. سيناريو عملي: تعتني بمريض لديه خط مركزي وتلاحظ احمراراً وألماً في موقع الإدخال. تقيّم الحرارة والخط، وتمارس نظافة اليدين، وتصعّد بسرعة إلى الفريق الطبي لمراجعة العدوى وضرورة الخط. توثق ملاحظات الموقع وتعلم المريض الإبلاغ عن الألم أو التسرب أو الحمى.',
         kp: [
           'Urinary: indication, aseptic insertion, closed system, daily review',
           'Central line: barrier precautions, chlorhexidine, site choice, prompt removal',
@@ -11059,8 +11064,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Transmission and isolation',
         tAr: 'الانتقال والعزل',
-        en: 'Standard precautions apply to every patient: hand hygiene, gloves, apron, safe sharps handling and safe waste disposal. Transmission-based precautions add contact, droplet or airborne measures for specific organisms. Isolation is often applied late or removed late, and both errors spread infection. Screening, cohorting and environmental cleaning complete the picture.',
-        ar: 'الاحتياطات القياسية تنطبق على كل مريض: نظافة اليدين والقفازات والمريول والتعامل الآمن مع الأدوات الحادة والتخلص الآمن من النفايات. وتضيف الاحتياطات القائمة على الانتقال تدابير التلامس أو الرشاشات أو الهواء لكائنات محددة. وغالباً يُطبق العزل متأخراً أو يُرفع متأخراً وكلاهما ينشر العدوى. ويكمل الصورة الفحص والتجميع والتنظيف البيئي.',
+        en: 'Standard precautions apply to every patient: hand hygiene, gloves, apron, safe sharps handling and safe waste disposal. Transmission-based precautions add contact, droplet or airborne measures for specific organisms. Isolation is often applied late or removed late, and both errors spread infection. Screening, cohorting and environmental cleaning complete the picture. Practice scenario: You notice a colleague about to change a wound dressing without hand hygiene or the protective equipment the task requires. You pause them before patient contact, model hand hygiene and risk-assessed gloves and apron use, and help them restart aseptically. You later discuss what made the shortcut likely so the system can be fixed.',
+        ar: 'الاحتياطات القياسية تنطبق على كل مريض: نظافة اليدين والقفازات والمريول والتعامل الآمن مع الأدوات الحادة والتخلص الآمن من النفايات. وتضيف الاحتياطات القائمة على الانتقال تدابير التلامس أو الرشاشات أو الهواء لكائنات محددة. وغالباً يُطبق العزل متأخراً أو يُرفع متأخراً وكلاهما ينشر العدوى. ويكمل الصورة الفحص والتجميع والتنظيف البيئي. سيناريو عملي: تلاحظ زميلاً على وشك تغيير ضماد جرح دون نظافة يدين أو معدات الحماية التي تتطلبها المهمة. توقفه قبل ملامسة المريض، وتقدم نموذجاً لنظافة اليدين واستخدام القفازات والمئزر حسب تقييم الخطر، وتساعده على البدء من جديد بتعقيم. وتناقش لاحقاً ما جعل الاختصار محتملاً لإصلاح النظام.',
         kp: [
           'Standard precautions for every patient',
           'Contact, droplet, airborne add-ons for specific organisms',
@@ -11075,8 +11080,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Antimicrobial stewardship and measurement',
         tAr: 'ترشيد المضادات الحيوية والقياس',
-        en: 'Antimicrobial resistance grows with unnecessary and prolonged antibiotic use, so stewardship is an infection prevention measure. Nurses contribute by reviewing allergy status, ensuring cultures are taken before antibiotics, prompting review of continued need and supporting timely IV-to-oral switch. Programmes measure infection rates per device days, hand hygiene compliance and cleaning audits together.',
-        ar: 'تنمو مقاومة المضادات الحيوية مع الاستخدام غير الضروري والمطول، فترشيدها تدبير وقاية. ويسهم الممرضون بمراجعة حالة الحساسية والتأكد من أخذ المزارع قبل المضادات وتذكير مراجعة استمرار الحاجة ودعم التحويل المبكر من الوريد للفم. وتقيس البرامج معدلات العدوى لكل أيام الجهاز والالتزام بنظافة اليدين ومراجعات التنظيف معاً.',
+        en: 'Antimicrobial resistance grows with unnecessary and prolonged antibiotic use, so stewardship is an infection prevention measure. Nurses contribute by reviewing allergy status, ensuring cultures are taken before antibiotics, prompting review of continued need and supporting timely IV-to-oral switch. Programmes measure infection rates per device days, hand hygiene compliance and cleaning audits together. Practice scenario: A patient with a suspected UTI is prescribed IV antibiotics without a urine culture. You advocate for cultures before antibiotics where possible, without delaying urgent treatment if the patient is septic, explaining that unnecessary antibiotics drive resistance. You coordinate with the team to collect the sample, review the need for IV access, and plan an early switch to oral antibiotics if appropriate, aligning with stewardship principles.',
+        ar: 'تنمو مقاومة المضادات الحيوية مع الاستخدام غير الضروري والمطول، فترشيدها تدبير وقاية. ويسهم الممرضون بمراجعة حالة الحساسية والتأكد من أخذ المزارع قبل المضادات وتذكير مراجعة استمرار الحاجة ودعم التحويل المبكر من الوريد للفم. وتقيس البرامج معدلات العدوى لكل أيام الجهاز والالتزام بنظافة اليدين ومراجعات التنظيف معاً. سيناريو عملي: مريض يشتبه بإصابته بعدوى الجهاز البولي يوصف له مضاد حيوي وريدي دون إجراء مزرعة بول. تدعو إلى إجراء المزارع قبل المضادات الحيوية عند الإمكان، دون تأخير العلاج العاجل إذا كان المريض يعاني من الإنتان، موضحاً أن المضادات الحيوية غير الضرورية تزيد من مقاومة البكتيريا. تنسق مع الفريق لجمع العينة، تراجع الحاجة إلى الوصول الوريدي، وتخطط للتحول المبكر إلى المضادات الحيوية الفموية إذا كان ذلك مناسباً، بما يتوافق مع مبادئ الإدارة الرشيدة.',
         kp: [
           'Resistance grows with unnecessary antibiotic use',
           'Cultures before antibiotics; review need; IV to oral switch',
@@ -11330,8 +11335,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Seeing one case through three lenses',
         tAr: 'رؤية حالة واحدة عبر ثلاث عدسات',
-        en: 'A single clinical situation usually contains all three domains at once. A deteriorating patient on a short-staffed night shift needs clinical judgement (quality of care), delegation and escalation (leadership and management), and an incident review if something was missed (quality improvement). The skilled nurse moves between the lenses without losing the patient in the middle.',
-        ar: 'الموقف الإكلينيكي الواحد يحتوي عادة المجالات الثلاثة معاً. فمريض متدهور في وردية ليلية ناقصة العاملين يحتاج حكماً إكلينيكياً (جودة الرعاية) وتفويضاً وتصعيداً (قيادة وإدارة) ومراجعة حادث إن فات شيء (تحسين الجودة). والممرض الماهر ينتقل بين العدسات دون أن يفقد المريض في المنتصف.',
+        en: 'A single clinical situation usually contains all three domains at once. A deteriorating patient on a short-staffed night shift needs clinical judgement (quality of care), delegation and escalation (leadership and management), and an incident review if something was missed (quality improvement). The skilled nurse moves between the lenses without losing the patient in the middle. Practice scenario: During a night shift, you notice a post-surgical patient\'s condition worsening. You use clinical judgement to assess the patient, delegate tasks to a junior nurse, and escalate concerns to the doctor. After stabilization, you lead a review, checking the patient remains central while improving team response and handover processes.',
+        ar: 'الموقف الإكلينيكي الواحد يحتوي عادة المجالات الثلاثة معاً. فمريض متدهور في وردية ليلية ناقصة العاملين يحتاج حكماً إكلينيكياً (جودة الرعاية) وتفويضاً وتصعيداً (قيادة وإدارة) ومراجعة حادث إن فات شيء (تحسين الجودة). والممرض الماهر ينتقل بين العدسات دون أن يفقد المريض في المنتصف. سيناريو عملي: أثناء نوبة ليلية، تلاحظ تدهور حالة مريض بعد عملية جراحية. تستخدم الحكم السريري لتقييم المريض، وتفوض المهام لممرضة مبتدئة، وتصعد المخاوف إلى الطبيب. بعد الاستقرار، تقود مراجعة، مع دعم بقاء المريض محوريًا أثناء تحسين استجابة الفريق وعمليات التسليم.',
         kp: [
           'One situation contains all three domains',
           'Clinical judgement, delegation, escalation, review',
@@ -11346,8 +11351,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Case one: the missed observation',
         tAr: 'الحالة الأولى: الملاحظة الفائتة',
-        en: 'A postoperative patient on a busy ward has observations due but the nurse is behind. The patient becomes hypotensive and is found later. Analysis shows a staffing gap, an unstructured handover and no escalation trigger at the bedside. The response combines immediate clinical care, an honest review, a changed handover structure and an escalation protocol, plus reporting the staffing concern.',
-        ar: 'مريض بعد الجراحة في قسم مزدحم تستحق ملاحظاته لكن الممرضة متأخرة. يصبح منخفض الضغط ويُكتشف لاحقاً. يُظهر التحليل فجوة توظيف وتسليماً غير منظم وغياب محفز تصعيد عند السرير. وتجمع الاستجابة بين رعاية إكلينيكية فورية ومراجعة صادقة وتغيير هيكل التسليم وبروتوكول تصعيد مع الإبلاغ عن قلق التوظيف.',
+        en: 'A postoperative patient on a busy ward has observations due but the nurse is behind. The patient becomes hypotensive and is found later. Analysis shows a staffing gap, an unstructured handover and no escalation trigger at the bedside. The response combines immediate clinical care, an honest review, a changed handover structure and an escalation protocol, plus reporting the staffing concern. Practice scenario: You find a postoperative patient hypotensive after missed observations. You prioritize immediate care, then honestly document the incident, including staffing concerns. You propose a structured handover with escalation triggers, checking future observations are not missed and staffing issues are addressed in the response plan.',
+        ar: 'مريض بعد الجراحة في قسم مزدحم تستحق ملاحظاته لكن الممرضة متأخرة. يصبح منخفض الضغط ويُكتشف لاحقاً. يُظهر التحليل فجوة توظيف وتسليماً غير منظم وغياب محفز تصعيد عند السرير. وتجمع الاستجابة بين رعاية إكلينيكية فورية ومراجعة صادقة وتغيير هيكل التسليم وبروتوكول تصعيد مع الإبلاغ عن قلق التوظيف. سيناريو عملي: تجد مريضًا بعد العملية الجراحية يعاني من انخفاض ضغط الدم بعد تفويت الملاحظات. تعطي الأولوية للرعاية الفورية، ثم توثق الحادث بصدق، بما في ذلك مخاوف التوظيف. تقترح تسليمًا منظمًا مع محفزات التصعيد، لدعم عدم تفويت الملاحظات المستقبلية ومعالجة مشكلات التوظيف في خطة الاستجابة.',
         kp: [
           'Immediate care plus honest review',
           'Change handover structure and add escalation triggers',
@@ -11362,8 +11367,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Case two: the resistant staff member',
         tAr: 'الحالة الثانية: الموظف المقاوم',
-        en: 'A senior nurse refuses to use the new checklist, saying it wastes time. The leader avoids a public argument, explores the concern, finds that the checklist duplicates a form and takes twice as long. The process is simplified, the nurse is invited to co-design the change and compliance rises. The lesson is that resistance often identifies a real design flaw.',
-        ar: 'ترفض ممرضة كبيرة استخدام القائمة الجديدة بحجة أنها تهدر الوقت. يتجنب القائد الجدال العلني ويستكشف القلق فيجد أن القائمة تكرر نموذجاً وتستغرق ضعف الوقت. فتُبسَّط العملية وتُدعى الممرضة للمشاركة في تصميم التغيير فيرتفع الالتزام. والدرس أن المقاومة غالباً تكشف عيباً حقيقياً في التصميم.',
+        en: 'A senior nurse refuses to use the new checklist, saying it wastes time. The leader avoids a public argument, explores the concern, finds that the checklist duplicates a form and takes twice as long. The process is simplified, the nurse is invited to co-design the change and compliance rises. The lesson is that resistance often identifies a real design flaw. Practice scenario: A staff member refuses to use a new protocol, calling it inefficient. You approach them privately, listen to their concerns, and discover the protocol adds unnecessary steps. You involve them in redesigning it through the proper governance route, while the safety-critical steps continue meanwhile. This shows resistance can highlight flaws, and co-design enhances buy-in.',
+        ar: 'ترفض ممرضة كبيرة استخدام القائمة الجديدة بحجة أنها تهدر الوقت. يتجنب القائد الجدال العلني ويستكشف القلق فيجد أن القائمة تكرر نموذجاً وتستغرق ضعف الوقت. فتُبسَّط العملية وتُدعى الممرضة للمشاركة في تصميم التغيير فيرتفع الالتزام. والدرس أن المقاومة غالباً تكشف عيباً حقيقياً في التصميم. سيناريو عملي: يرفض أحد الموظفين استخدام بروتوكول جديد، واصفاً إياه بأنه غير فعال. تقترب منه بشكل خاص، تستمع إلى مخاوفه، وتكتشف أن البروتوكول يضيف خطوات غير ضرورية. تشركه في إعادة تصميم البروتوكول من خلال القنوات الإدارية المناسبة، مع استمرار الخطوات الحرجة للسلامة في الوقت نفسه. هذا يظهر أن المقاومة يمكن أن تسلط الضوء على العيوب، وأن التصميم المشترك يعزز القبول.',
         kp: [
           'Avoid public argument; explore the concern',
           'Resistance often identifies a design flaw',
@@ -11378,8 +11383,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Case three: the unsafe discharge',
         tAr: 'الحالة الثالثة: الخروج غير الآمن',
-        en: 'A patient is being discharged without a medication reconciliation and with a dressing that needs review. The nurse notices, pauses the discharge, obtains the reconciliation and arranges follow-up. Reporting the near miss leads to a checklist change at the point of discharge. Advocacy for one patient produces a system fix that protects the next hundred.',
-        ar: 'يُخرج مريض دون مطابقة أدوية ومع ضماد يحتاج مراجعة. تلاحظ الممرضة فتوقف الخروج وتحصل على المطابقة وترتب المتابعة. ويؤدي الإبلاغ عن الحادث الوشيك إلى تغيير قائمة عند نقطة الخروج. فالمناصرة لمريض واحد تنتج إصلاحاً نظامياً يحمي المئة التالين.',
+        en: 'A patient is being discharged without a medication reconciliation and with a dressing that needs review. The nurse notices, pauses the discharge, obtains the reconciliation and arranges follow-up. Reporting the near miss leads to a checklist change at the point of discharge. Advocacy for one patient produces a system fix that protects the next hundred. Practice scenario: You notice a patient is being discharged without medication reconciliation and an unreviewed dressing. You pause the discharge, address the immediate needs, and arrange follow-up. You report the near miss and propose a discharge checklist so the same gap is less likely for future patients.',
+        ar: 'يُخرج مريض دون مطابقة أدوية ومع ضماد يحتاج مراجعة. تلاحظ الممرضة فتوقف الخروج وتحصل على المطابقة وترتب المتابعة. ويؤدي الإبلاغ عن الحادث الوشيك إلى تغيير قائمة عند نقطة الخروج. فالمناصرة لمريض واحد تنتج إصلاحاً نظامياً يحمي المئة التالين. سيناريو عملي: تلاحظ أن مريضاً يخرج دون مطابقة الأدوية وضماد غير مراجع. توقف عملية الخروج، تعالج الاحتياجات الفورية، وترتب للمتابعة. تبلغ عن الحادثة التي كادت تقع وتقترح قائمة مرجعية للخروج لتجنب حدوث نفس الفجوة للمرضى في المستقبل.',
         kp: [
           'Pause the process when it is unsafe',
           'Fix the immediate need then report the near miss',
@@ -11633,8 +11638,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The core ideas in one page',
         tAr: 'الأفكار الأساسية في صفحة واحدة',
-        en: 'Leadership is influence over care and people. Delegation transfers the task but never accountability, and it needs five rights. Quality is measured through structure, process and outcome, improved through PDSA, audit and systems analysis. Safety culture decides whether problems are reported and fixed. Every one of these depends on communication and psychological safety.',
-        ar: 'القيادة تأثير في الرعاية والناس. والتفويض ينقل المهمة ولا ينقل المساءلة أبداً ويحتاج خمسة حقوق. وتُقاس الجودة بالبنية والعملية والنتيجة وتُحسَّن بـ PDSA والمراجعة وتحليل الأنظمة. وثقافة السلامة تحدد هل تُبلَّغ المشكلات وتُصلح. وكل ذلك يعتمد على التواصل والأمان النفسي.',
+        en: 'Leadership is influence over care and people. Delegation transfers the task but never accountability, and it needs five rights. Quality is measured through structure, process and outcome, improved through PDSA, audit and systems analysis. Safety culture decides whether problems are reported and fixed. Every one of these depends on communication and psychological safety. Practice scenario: You are leading a team implementing a new quality initiative. You delegate tasks but retain accountability, checking the five rights of delegation. You use PDSA cycles to improve processes and conduct audits. You foster psychological safety, encouraging open communication. This approach enhances quality and team engagement.',
+        ar: 'القيادة تأثير في الرعاية والناس. والتفويض ينقل المهمة ولا ينقل المساءلة أبداً ويحتاج خمسة حقوق. وتُقاس الجودة بالبنية والعملية والنتيجة وتُحسَّن بـ PDSA والمراجعة وتحليل الأنظمة. وثقافة السلامة تحدد هل تُبلَّغ المشكلات وتُصلح. وكل ذلك يعتمد على التواصل والأمان النفسي. سيناريو عملي: تقود فريقًا ينفذ مبادرة جودة جديدة. تفوض المهام مع الاحتفاظ بالمساءلة، مع دعم الحقوق الخمسة للتفويض. تستخدم دورات PDSA لتحسين العمليات وإجراء عمليات التدقيق. تعزز السلامة النفسية، وتشجع التواصل المفتوح. يعزز هذا النهج الجودة ومشاركة الفريق.',
         kp: [
           'Leadership is influence; delegation keeps accountability',
           'Quality: structure, process, outcome; improve with PDSA and audit',
@@ -11649,8 +11654,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Exam strategy for this domain',
         tAr: 'استراتيجية الامتحان في هذا المجال',
-        en: 'Questions in this domain usually ask for the first or best action. Ask what threatens the patient most right now, and choose the answer that assesses or protects the patient before the one that documents or reports. When two options are both good, prefer the one that keeps the nurse accountable and escalates through the chain of command. Answers that avoid the problem, blame others or exceed scope are usually wrong.',
-        ar: 'أسئلة هذا المجال تطلب عادة أول إجراء أو أفضله. اسأل ما يهدد المريض أكثر الآن واختر الإجابة التي تقيّم المريض أو تحميه قبل التي توثق أو تبلغ. وحين تكون إجابتان جيدتين فضّل التي تحفظ مساءلة الممرض وتصعّد عبر سلسلة القيادة. والإجابات التي تتجنب المشكلة أو تلوم الآخرين أو تتجاوز النطاق خاطئة عادة.',
+        en: 'Questions in this domain usually ask for the first or best action. Ask what threatens the patient most right now, and choose the answer that assesses or protects the patient before the one that documents or reports. When two options are both good, prefer the one that keeps the nurse accountable and escalates through the chain of command. Answers that avoid the problem, blame others or exceed scope are usually wrong. Practice scenario: During an exam, you encounter a question about a patient with multiple issues. You prioritize assessing and protecting the patient from immediate harm before documenting or reporting. You choose the answer that escalates the issue through the chain of command, keeping accountability. This approach checks patient safety and aligns with nursing scope.',
+        ar: 'أسئلة هذا المجال تطلب عادة أول إجراء أو أفضله. اسأل ما يهدد المريض أكثر الآن واختر الإجابة التي تقيّم المريض أو تحميه قبل التي توثق أو تبلغ. وحين تكون إجابتان جيدتين فضّل التي تحفظ مساءلة الممرض وتصعّد عبر سلسلة القيادة. والإجابات التي تتجنب المشكلة أو تلوم الآخرين أو تتجاوز النطاق خاطئة عادة. سيناريو عملي: أثناء الامتحان، تواجه سؤالًا عن مريض يعاني من مشاكل متعددة. تعطي الأولوية لتقييم المريض وحمايته من الضرر الفوري قبل التوثيق أو الإبلاغ. تختار الإجابة التي تصعد القضية من خلال سلسلة القيادة، مع الحفاظ على المساءلة. يدعم هذا النهج سلامة المريض ويتوافق مع نطاق التمريض.',
         kp: [
           'Ask what threatens the patient now',
           'Assess and protect before documenting or reporting',
@@ -11665,8 +11670,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Common traps',
         tAr: 'المزالق الشائعة',
-        en: 'Traps include choosing the most senior person rather than the correct action, confusing delegation with assignment, treating a near miss as unimportant, accepting a policy statement as evidence of practice, and assuming that a low risk score means no risk. Another trap is choosing an option that fixes the individual but leaves the system unchanged, when the question asks about preventing recurrence.',
-        ar: 'المزالق تشمل اختيار أكبر شخص لا الإجراء الصحيح والخلط بين التفويض والتوزيع ومعاملة الحادث الوشيك كغير مهم وقبول بيان السياسة كدليل على الممارسة وافتراض أن درجة المخاطرة المنخفضة تعني انعدامها. ومن المزالق أيضاً اختيار إجابة تصلح الفرد وتترك النظام دون تغيير حين يسأل السؤال عن منع التكرار.',
+        en: 'Traps include choosing the most senior person rather than the correct action, confusing delegation with assignment, treating a near miss as unimportant, accepting a policy statement as evidence of practice, and assuming that a low risk score means no risk. Another trap is choosing an option that fixes the individual but leaves the system unchanged, when the question asks about preventing recurrence. Practice scenario: You are reviewing a case where a senior nurse chose to follow policy instead of escalating a deteriorating patient. The patient had a low risk score but showed signs of decline. You must decide: assess the patient\'s condition first, then document the near miss, and advocate for system changes to reduce recurrence, checking the focus is on patient safety, not just policy adherence.',
+        ar: 'المزالق تشمل اختيار أكبر شخص لا الإجراء الصحيح والخلط بين التفويض والتوزيع ومعاملة الحادث الوشيك كغير مهم وقبول بيان السياسة كدليل على الممارسة وافتراض أن درجة المخاطرة المنخفضة تعني انعدامها. ومن المزالق أيضاً اختيار إجابة تصلح الفرد وتترك النظام دون تغيير حين يسأل السؤال عن منع التكرار. سيناريو عملي: أنت تراجع حالة اختارت فيها ممرضة كبيرة اتباع السياسة بدلاً من تصعيد حالة مريض متدهورة. كان لدى المريض درجة خطورة منخفضة ولكنه أظهر علامات تدهور. يجب عليك اتخاذ القرار: تقييم حالة المريض أولاً، ثم توثيق الحادثة التي كادت أن تحدث، والدعوة إلى تغييرات في النظام للحد من التكرار، مع التأكد من أن التركيز ينصب على سلامة المريض، وليس فقط على الالتزام بالسياسة.',
         kp: [
           'Correct action beats seniority',
           'Near misses and low scores are not "no risk"',
@@ -11681,8 +11686,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Synthesis case',
         tAr: 'حالة تركيبية',
-        en: 'On a night shift a nurse is responsible for six patients, one of whom is confused and climbing out of bed, while a second has new chest pain. The nurse delegates observation of stable patients to an assistant with clear report parameters, assesses the chest pain patient personally, calls for help, requests a safer bed space and a special for the confused patient, then reports the staffing gap and the near miss. Every domain is used, and the patient stays at the centre.',
-        ar: 'في وردية ليلية تكون ممرضة مسؤولة عن ستة مرضى أحدهم مشوش ويحاول النهوض من السرير وآخر لديه ألم صدري جديد. تفوّض ملاحظة المرضى المستقرين لمساعد بمعايير إبلاغ واضحة وتقيّم مريض ألم الصدر بنفسها وتطلب المساعدة وتطلب مكاناً أكثر أماناً ومرافقاً خاصاً للمشوش ثم تبلغ عن فجوة العاملين والحادث الوشيك. فتُستخدم كل المجالات ويبقى المريض في المركز.',
+        en: 'On a night shift a nurse is responsible for six patients, one of whom is confused and climbing out of bed, while a second has new chest pain. The nurse delegates observation of stable patients to an assistant with clear report parameters, assesses the chest pain patient personally, calls for help, requests a safer bed space and a special for the confused patient, then reports the staffing gap and the near miss. Every domain is used, and the patient stays at the centre. Practice scenario: On a night shift, one patient is confused and climbing out of bed while another reports new chest pain. You call for help, ask an assistant to stay with the confused patient, and assess the chest pain patient yourself while escalating urgently. You hand over the remaining patients, then report the staffing gap and near miss.',
+        ar: 'في وردية ليلية تكون ممرضة مسؤولة عن ستة مرضى أحدهم مشوش ويحاول النهوض من السرير وآخر لديه ألم صدري جديد. تفوّض ملاحظة المرضى المستقرين لمساعد بمعايير إبلاغ واضحة وتقيّم مريض ألم الصدر بنفسها وتطلب المساعدة وتطلب مكاناً أكثر أماناً ومرافقاً خاصاً للمشوش ثم تبلغ عن فجوة العاملين والحادث الوشيك. فتُستخدم كل المجالات ويبقى المريض في المركز. سيناريو عملي: في نوبة ليلية، مريض مرتبك يحاول الخروج من السرير وآخر يبلغ عن ألم صدري جديد. تطلب المساعدة، وتطلب من مساعد البقاء مع المريض المرتبك، وتقيّم مريض الألم الصدري بنفسك مع التصعيد العاجل. تسلّم بقية المرضى، ثم تبلغ عن فجوة التوظيف والحادثة القريبة.',
         kp: [
           'Triage by risk: chest pain first, safety for the confused patient',
           'Delegate with clear parameters; call for help early',

@@ -63,6 +63,7 @@ export default function DiseasesScreen({ navigation }: DiseasesScreenProps) {
               <Card
                 key={disease.id}
                 style={styles.diseaseCard}
+                accessibilityLabel={disease.name}
                 onPress={() => navigation?.navigate('DiseaseDetail', { diseaseId: disease.id })}
               >
                 <Text style={styles.name}>{disease.name}</Text>

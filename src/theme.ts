@@ -15,7 +15,7 @@ export const COLORS = {
   cyanSoft: '#4DEFFF',
   text: '#E8F4FF',
   muted: '#7FA8C9',
-  mutedDark: '#5B7E9E',
+  mutedDark: '#7398BA', // AA (>=4.5:1) on background/surface/surface2; was #5B7E9E (3.7-4.5:1)
   border: 'rgba(0, 229, 255, 0.25)',
   borderSoft: 'rgba(127, 168, 201, 0.25)',
   success: '#22C55E',
@@ -100,6 +100,8 @@ export const sharedStyles = StyleSheet.create({
     lineHeight: 20,
   },
   chip: {
+    minHeight: 44,
+    justifyContent: 'center',
     paddingHorizontal: SPACING.md,
     paddingVertical: SPACING.sm,
     borderRadius: RADIUS.pill,

@@ -189,17 +189,17 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
         <Hero style={{ marginTop: 14 }}>
           <Pill on label={`${lesson.durationMin} MIN · LEVEL ${lesson.level}`} />
           <Text style={{ color: '#fff', fontSize: 24, fontWeight: '800', marginTop: 10 }}>{lesson.title}</Text>
-          <Text style={{ color: '#CFE6F7', fontSize: 13, marginTop: 6 }}>{lesson.unit && lesson.unit !== lesson.levelName ? `${lesson.levelName} · ${lesson.unit}` : lesson.levelName}</Text>
-          {lesson.subtitleAr ? <Text style={{ color: '#CFE6F7', fontSize: 13, marginTop: 8, textAlign: 'right' }}>{lesson.subtitleAr}</Text> : null}
+          <Text style={{ color: UI.muted, fontSize: 13, marginTop: 6 }}>{lesson.unit && lesson.unit !== lesson.levelName ? `${lesson.levelName} · ${lesson.unit}` : lesson.levelName}</Text>
+          {lesson.subtitleAr ? <Text style={{ color: UI.muted, fontSize: 13, marginTop: 8, textAlign: 'right' }}>{lesson.subtitleAr}</Text> : null}
           {objectives.length > 0 ? (
             <View style={{ marginTop: 14, borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.18)', paddingTop: 10 }}>
               <Text style={{ color: UI.cyan, fontSize: 11, fontWeight: '800', letterSpacing: 0.4 }}>WHAT YOU WILL LEARN</Text>
               {objectives.map((objective, i) => (
                 <View key={i} style={{ flexDirection: 'row', gap: 8, marginTop: 6 }}>
-                  <Text style={{ color: '#3FE6F2', fontSize: 13, lineHeight: 20 }}>{'•'}</Text>
+                  <Text style={{ color: UI.cyan, fontSize: 13, lineHeight: 20 }}>{'•'}</Text>
                   <View style={{ flex: 1 }}>
                     <Text style={{ color: '#fff', fontSize: 13.5, lineHeight: 20 }}>{objective.en}</Text>
-                    {objective.ar ? <Text style={{ color: '#CFE6F7', fontSize: 12.5, lineHeight: 19, textAlign: 'right' }}>{objective.ar}</Text> : null}
+                    {objective.ar ? <Text style={{ color: UI.muted, fontSize: 12.5, lineHeight: 19, textAlign: 'right' }}>{objective.ar}</Text> : null}
                   </View>
                 </View>
               ))}
@@ -267,7 +267,7 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
         {current.kind === 'safety' && cs ? (
           <View style={{ marginTop: 6 }}>
             <Glass style={{ gap: 6 }}>
-              <Text style={{ color: '#FFB020', fontSize: 12, fontWeight: '800' }}>COMMON MISTAKES</Text>
+              <Text style={{ color: COLORS.warning, fontSize: 12, fontWeight: '800' }}>COMMON MISTAKES</Text>
               {cs.mistakes.map((item, i) => (
                 <View key={i} style={{ marginTop: 4 }}>
                   <Text style={{ color: UI.text, fontSize: 15, lineHeight: 23 }}>{`• ${item.en}`}</Text>
@@ -276,7 +276,7 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
               ))}
             </Glass>
             <Glass style={{ marginTop: 12, gap: 6 }}>
-              <Text style={{ color: '#FF5C7A', fontSize: 12, fontWeight: '800' }}>ESCALATE WHEN</Text>
+              <Text style={{ color: COLORS.danger, fontSize: 12, fontWeight: '800' }}>ESCALATE WHEN</Text>
               {cs.escalate.map((item, i) => (
                 <View key={i} style={{ marginTop: 4 }}>
                   <Text style={{ color: UI.text, fontSize: 15, lineHeight: 23 }}>{`• ${item.en}`}</Text>
@@ -314,7 +314,7 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
             {sec.draft ? (
               <View style={{ flexDirection: 'row', marginTop: 6 }}>
                 <View style={{ backgroundColor: 'rgba(255,176,32,0.14)', borderColor: 'rgba(255,176,32,0.5)', borderWidth: 1, borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 }}>
-                  <Text style={{ color: '#FFB020', fontSize: 11, fontWeight: '800' }}>DRAFT — needs clinician review</Text>
+                  <Text style={{ color: COLORS.warning, fontSize: 11, fontWeight: '800' }}>DRAFT — needs clinician review</Text>
                 </View>
               </View>
             ) : null}

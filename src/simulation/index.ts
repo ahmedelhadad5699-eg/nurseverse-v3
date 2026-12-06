@@ -3,4 +3,7 @@ export * from './vitals';
 export * from './engine';
 export * from './sepsisScenario';
 export * from './sepsisEngine';
+export * from './anaphylaxisScenario';
+export * from './anaphylaxisEngine';
 export * from './progress';
+export * from './analytics';

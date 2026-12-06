@@ -17,6 +17,7 @@ export default function SearchBar({ value, onChangeText, placeholder }: SearchBa
         onChangeText={onChangeText}
         placeholder={placeholder ?? 'Search...'}
         placeholderTextColor={COLORS.mutedDark}
+        accessibilityLabel={placeholder ?? 'Search'}
         returnKeyType="search"
       />
     </View>
@@ -33,6 +34,7 @@ const styles = StyleSheet.create({
     borderColor: COLORS.border,
     borderRadius: RADIUS.pill,
     paddingHorizontal: SPACING.lg,
+    minHeight: 44,
     paddingVertical: 11,
     color: COLORS.text,
     fontSize: 15,

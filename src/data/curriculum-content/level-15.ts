@@ -7,6 +7,11 @@
 // (title, summary, objectives, domains, difficulty) is merged from the
 // canonical index in ../curriculum/level-15.ts by content-builder.ts.
 // Standards are cited as "aligned to, not certified by".
+// Phase 7 (2026-12-06): a tied-in bedside scenario (English first,
+// Arabic underneath) was appended to every section body, and every
+// rationale at/below the floor was deepened in English and Arabic.
+// No question stem, option or correct answer changed. Educational
+// content, council-reviewed only; NOT human/clinically approved.
 import { buildLevel } from './content-builder';
 import type { AuthoredLesson } from './content-builder';
 import { LEVEL_15_LESSONS } from '../curriculum/level-15';
@@ -22,8 +27,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Why preoperative assessment matters',
         tAr: 'لماذا يهم تقييم ما قبل الجراحة',
-        en: 'Preoperative assessment finds the problems that make surgery dangerous before the patient is anaesthetised. It is not a formality: undiagnosed anaemia, uncontrolled diabetes, untreated hypertension, a chest infection or a difficult airway all change the plan. The nurse takes a focused history, reviews medicines and allergies, records baseline observations and weight, and flags anything that needs the anaesthetist before the day of surgery.',
-        ar: 'يكشف تقييم ما قبل الجراحة المشكلات التي تجعل الجراحة خطرة قبل تخدير المريض. وهو ليس شكلياً: فقر الدم غير المشخص والسكري غير المضبوط وارتفاع الضغط غير المعالج وعدوى الصدر والمجرى الصعب كلها تغير الخطة. ويأخذ الممرض تاريخاً مركزاً ويراجع الأدوية والحساسية ويسجل القياسات الأساسية والوزن ويرصد أي شيء يحتاج طبيب التخدير قبل يوم الجراحة.',
+        en: 'Preoperative assessment finds the problems that make surgery dangerous before the patient is anaesthetised. It is not a formality: undiagnosed anaemia, uncontrolled diabetes, untreated hypertension, a chest infection or a difficult airway all change the plan. The nurse takes a focused history, reviews medicines and allergies, records baseline observations and weight, and flags anything that needs the anaesthetist before the day of surgery. Bedside scenario: You notice a patient scheduled for knee replacement has a resting tachycardia, uncontrolled hypertension, and a history of diabetes. You assess for signs of infection, check their airway, and escalate concerns to the anaesthetist immediately. After documenting baseline observations, you teach the patient about preoperative fasting and the importance of reporting any new symptoms.',
+        ar: 'يكشف تقييم ما قبل الجراحة المشكلات التي تجعل الجراحة خطرة قبل تخدير المريض. وهو ليس شكلياً: فقر الدم غير المشخص والسكري غير المضبوط وارتفاع الضغط غير المعالج وعدوى الصدر والمجرى الصعب كلها تغير الخطة. ويأخذ الممرض تاريخاً مركزاً ويراجع الأدوية والحساسية ويسجل القياسات الأساسية والوزن ويرصد أي شيء يحتاج طبيب التخدير قبل يوم الجراحة. سيناريو سريري: تلاحظ أن مريضًا مقررًا له جراحة استبدال الركبة يعاني من تسارع في معدل ضربات القلب في حالة الراحة، وارتفاع ضغط الدم غير المنضبط، وتاريخ من داء السكري. تقوم بتقييم علامات العدوى، وفحص مجرى الهواء، وتصعيد المخاوف إلى أخصائي التخدير على الفور. بعد توثيق الملاحظات الأساسية، تقوم بتوعية المريض حول الصيام قبل الجراحة وأهمية الإبلاغ عن أي أعراض جديدة.',
         kp: [
           'Assessment finds what makes surgery dangerous',
           'Anaemia, diabetes, infection and airway problems change the plan',
@@ -38,8 +43,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Risk tools',
         tAr: 'أدوات الخطر',
-        en: 'Risk is scored, not guessed. ASA physical status runs from I (healthy) to V (moribund), with VI for brain-dead organ donors. Cardiac risk tools such as the Revised Cardiac Risk Index count predictors like ischaemic heart disease, insulin-dependent diabetes, renal impairment and type of surgery. Frailty scores and functional capacity, measured in metabolic equivalents, add what the numbers miss. A patient who cannot climb one flight of stairs has poor functional reserve.',
-        ar: 'يُقاس الخطر ولا يُخمَّن. وحالة ASA الجسدية تمتد من الأول (سليم) إلى الخامس (محتضر) والسادس لمتبرعي الأعضاء دماغياً. وأدوات خطر القلب مثل مؤشر الخطر القلبي المعدل تعد منبئات كأمراض القلب الإقفارية والسكري المعتمد على الإنسولين والخلل الكلوي ونوع الجراحة. وتضيف درجات الهشاشة والقدرة الوظيفية المقاسة بالمكافئ الأيضي ما تفوته الأرقام. فمن لا يستطيع صعود طابق واحد لديه احتياطي وظيفي ضعيف.',
+        en: 'Risk is scored, not guessed. ASA physical status runs from I (healthy) to V (moribund), with VI for brain-dead organ donors. Cardiac risk tools such as the Revised Cardiac Risk Index count predictors like ischaemic heart disease, insulin-dependent diabetes, renal impairment and type of surgery. Frailty scores and functional capacity, measured in metabolic equivalents, add what the numbers miss. A patient who cannot climb one flight of stairs has poor functional reserve. Bedside scenario: You assess a patient with a history of renal impairment and insulin-dependent diabetes scheduled for vascular surgery. You use the Revised Cardiac Risk Index to identify predictors, note their frailty, and estimate functional capacity by asking about stair-climbing ability. You document findings and coordinate with the anaesthetist to discuss risk stratification.',
+        ar: 'يُقاس الخطر ولا يُخمَّن. وحالة ASA الجسدية تمتد من الأول (سليم) إلى الخامس (محتضر) والسادس لمتبرعي الأعضاء دماغياً. وأدوات خطر القلب مثل مؤشر الخطر القلبي المعدل تعد منبئات كأمراض القلب الإقفارية والسكري المعتمد على الإنسولين والخلل الكلوي ونوع الجراحة. وتضيف درجات الهشاشة والقدرة الوظيفية المقاسة بالمكافئ الأيضي ما تفوته الأرقام. فمن لا يستطيع صعود طابق واحد لديه احتياطي وظيفي ضعيف. سيناريو سريري: تقوم بتقييم مريض يعاني من قصور كلوي وداء السكري المعتمد على الأنسولين ومقرر له جراحة الأوعية الدموية. تستخدم الفهرس المنقح لتقييم المخاطر القلبية لتحديد العوامل التنبؤية، وتلاحظ ضعفه، وتقوم بتقدير القدرة الوظيفية من خلال سؤاله عن قدرته على صعود السلالم. تقوم بتوثيق النتائج والتنسيق مع أخصائي التخدير لمناقشة تصنيف المخاطر.',
         kp: [
           'ASA I-V (VI for organ donors) grades physical status',
           'Cardiac risk indices count specific predictors',
@@ -54,8 +59,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Optimisation',
         tAr: 'التحسين قبل الجراحة',
-        en: 'Where there is time, the patient is optimised: treat anaemia, control blood pressure and glucose, stop smoking for at least four weeks, review anticoagulants with the prescriber, and treat infection. Deconditioning improves with prehabilitation, especially before major abdominal and thoracic surgery. Delay is a clinical decision, not a failure, when the risk of operating now exceeds the risk of waiting.',
-        ar: 'حيث يوجد وقت يُحسَّن المريض: عالج فقر الدم واضبط الضغط والسكر وأوقف التدخين أربعة أسابيع على الأقل وراجع مضادات التخثر مع الواصف وعالج العدوى. ويتحسن ضعف اللياقة بالتأهيل المسبق خاصة قبل جراحات البطن والصدر الكبرى. والتأجيل قرار إكلينيكي لا فشل عندما يتجاوز خطر الجراحة الآن خطر الانتظار.',
+        en: 'Where there is time, the patient is optimised: treat anaemia, control blood pressure and glucose, stop smoking for at least four weeks, review anticoagulants with the prescriber, and treat infection. Deconditioning improves with prehabilitation, especially before major abdominal and thoracic surgery. Delay is a clinical decision, not a failure, when the risk of operating now exceeds the risk of waiting. Bedside scenario: You identify a patient with anaemia, uncontrolled blood pressure, and an active chest infection scheduled for elective cholecystectomy. You escalate concerns to the surgical team, asking the team to consider optimisation of anaemia, blood pressure and the chest infection before elective surgery. You teach the patient about smoking cessation and the benefits of prehabilitation.',
+        ar: 'حيث يوجد وقت يُحسَّن المريض: عالج فقر الدم واضبط الضغط والسكر وأوقف التدخين أربعة أسابيع على الأقل وراجع مضادات التخثر مع الواصف وعالج العدوى. ويتحسن ضعف اللياقة بالتأهيل المسبق خاصة قبل جراحات البطن والصدر الكبرى. والتأجيل قرار إكلينيكي لا فشل عندما يتجاوز خطر الجراحة الآن خطر الانتظار. سيناريو سريري: تحدد مريضًا يعاني من فقر الدم، وضغط دم غير متحكم به، وعدوى صدرية نشطة، ومقرر له استئصال المرارة الاختياري. تصعد مخاوفك إلى الفريق الجراحي، وتطلب منهم النظر في تحسين حالة فقر الدم، وضغط الدم، والعدوى الصدرية قبل الجراحة الاختيارية. تعلم المريض حول الإقلاع عن التدخين وفوائد إعادة التأهيل قبل الجراحة.',
         kp: [
           'Correct anaemia, blood pressure, glucose and infection',
           'Stop smoking at least four weeks before surgery',
@@ -70,8 +75,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The nurse role and documentation',
         tAr: 'دور الممرض والتوثيق',
-        en: 'The nurse is the last checkpoint. Verify identity, consent, allergies, fasting status, dentures, loose teeth, jewellery, prostheses, hearing aids, contact lenses and nail polish. Confirm the site and side are marked and match the consent and the imaging. Document weight for drug dosing, baseline observations for comparison after anaesthesia, and any conversation about concerns. Report a new cough, fever or rash on the morning of surgery rather than proceeding.',
-        ar: 'الممرض آخر نقطة تحقق. تحقق من الهوية والموافقة والحساسية وحالة الصيام وأطقم الأسنان والأسنان المتخلخلة والحلي والأطراف الصناعية والمعينات السمعية والعدسات وطلاء الأظافر. وتأكد من وسم الموقع والجانب ومطابقته للموافقة والتصوير. ووثّق الوزن لجرعات الأدوية والقياسات الأساسية للمقارنة بعد التخدير وأي حوار عن القلق. وأبلغ عن سعال أو حمى أو طفح جديد صباح الجراحة بدل المضي.',
+        en: 'The nurse is the last checkpoint. Verify identity, consent, allergies, fasting status, dentures, loose teeth, jewellery, prostheses, hearing aids, contact lenses and nail polish. Confirm the site and side are marked and match the consent and the imaging. Document weight for drug dosing, baseline observations for comparison after anaesthesia, and any conversation about concerns. Report a new cough, fever or rash on the morning of surgery rather than proceeding. Bedside scenario: On the morning of surgery, you notice a new rash on a patient scheduled for hip replacement. You assess for fever, verify fasting status, and confirm site marking. You escalate the new symptoms to the surgical team, suggesting delaying the procedure. After documenting observations, you teach the patient about the importance of reporting symptoms promptly.',
+        ar: 'الممرض آخر نقطة تحقق. تحقق من الهوية والموافقة والحساسية وحالة الصيام وأطقم الأسنان والأسنان المتخلخلة والحلي والأطراف الصناعية والمعينات السمعية والعدسات وطلاء الأظافر. وتأكد من وسم الموقع والجانب ومطابقته للموافقة والتصوير. ووثّق الوزن لجرعات الأدوية والقياسات الأساسية للمقارنة بعد التخدير وأي حوار عن القلق. وأبلغ عن سعال أو حمى أو طفح جديد صباح الجراحة بدل المضي. سيناريو سريري: في صباح يوم الجراحة، تلاحظ طفحًا جلديًا جديدًا على مريض مقرر له جراحة استبدال الورك. تقوم بتقييم وجود الحمى، والتحقق من حالة الصيام، وتأكيد علامة موقع الجراحة. تقوم بتصعيد الأعراض الجديدة إلى الفريق الجراحي، مقترحًا تأجيل الإجراء. بعد توثيق الملاحظات، تقوم بتوعية المريض حول أهمية الإبلاغ عن الأعراض بسرعة.',
         kp: [
           'Verify identity, consent, allergies, fasting, prostheses and site marking',
           'Document weight and baseline observations',
@@ -91,8 +96,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Complete paperwork', 'Identify and reduce risks before anaesthesia', 'Choose the surgeon', 'Set the fee'],
         oAr: ['إكمال الأوراق', 'تحديد المخاطر وتقليلها قبل التخدير', 'اختيار الجراح', 'تحديد الأجرة'],
         c: 1,
-        e: 'Assessment changes the plan when it finds modifiable risk.',
-        eAr: 'التقييم يغير الخطة عندما يجد خطراً قابلاً للتعديل.',
+        e: 'Assessment changes the plan when it finds modifiable risk. Identifying risks preoperatively allows for interventions to improve outcomes.',
+        eAr: 'التقييم يغير الخطة عندما يجد خطراً قابلاً للتعديل. تحديد المخاطر قبل الجراحة يسمح بالتدخلات لتحسين النتائج.',
       },
       {
         q: 'ASA physical status IV describes a patient who is:',
@@ -172,8 +177,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['For billing', 'For drug dosing and fluid planning', 'For the diet kitchen only', 'It is not needed'],
         oAr: ['للفاتورة', 'لجرعات الأدوية وتخطيط السوائل', 'للمطبخ فقط', 'غير مطلوب'],
         c: 1,
-        e: 'Anaesthetic and antibiotic doses are weight-based.',
-        eAr: 'جرعات التخدير والمضادات الحيوية تُحسب بالوزن.',
+        e: 'Anaesthetic and antibiotic doses are weight-based. Accurate weight supports safe and effective medication administration.',
+        eAr: 'جرعات التخدير والمضادات الحيوية تُحسب بالوزن. الوزن الدقيق يدعم إعطاء الأدوية بشكل آمن وفعال.',
       },
       {
         q: 'Prehabilitation is most useful before:',
@@ -205,8 +210,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What valid consent requires',
         tAr: 'ما تتطلبه الموافقة الصحيحة',
-        en: 'Valid consent needs capacity, adequate information, voluntariness and a specific decision. The patient must understand the diagnosis, the proposed procedure, the material risks, alternatives including doing nothing, and the likely outcome. Consent is a process, not a signature: the signature only records that the conversation happened. A signed form from a patient who did not understand the operation is not consent.',
-        ar: 'تتطلب الموافقة الصحيحة أهلية ومعلومات كافية وإرادة حرة وقراراً محدداً. ويجب أن يفهم المريض التشخيص والإجراء المقترح والمخاطر الجوهرية والبدائل بما فيها عدم الفعل والنتيجة المتوقعة. والموافقة عملية لا توقيع: فالتوقيع يسجل فقط أن الحوار حدث. ونموذج موقّع من مريض لم يفهم العملية ليس موافقة.',
+        en: 'Valid consent needs capacity, adequate information, voluntariness and a specific decision. The patient must understand the diagnosis, the proposed procedure, the material risks, alternatives including doing nothing, and the likely outcome. Consent is a process, not a signature: the signature only records that the conversation happened. A signed form from a patient who did not understand the operation is not consent. Bedside scenario: A patient scheduled for cholecystectomy seems confused and cannot explain the procedure, its risks or the alternatives. You do not treat a signature as valid consent: you escalate to the surgeon for a capacity assessment, involve the appropriate representative if capacity is lacking, and document what the patient could and could not understand.',
+        ar: 'تتطلب الموافقة الصحيحة أهلية ومعلومات كافية وإرادة حرة وقراراً محدداً. ويجب أن يفهم المريض التشخيص والإجراء المقترح والمخاطر الجوهرية والبدائل بما فيها عدم الفعل والنتيجة المتوقعة. والموافقة عملية لا توقيع: فالتوقيع يسجل فقط أن الحوار حدث. ونموذج موقّع من مريض لم يفهم العملية ليس موافقة. سيناريو سريري: يبدو مريض مقرر له استئصال المرارة مرتبكاً ولا يستطيع شرح الإجراء أو مخاطره أو البدائل. لا تعتبر التوقيع موافقة صحيحة: تصعّد الأمر إلى الجراح لتقييم الأهلية، وتشرك الممثل المناسب إذا غابت الأهلية، وتوثق ما استطاع المريض فهمه وما لم يستطع.',
         kp: [
           'Capacity, information, voluntariness and a specific decision',
           'Material risks and alternatives, including no treatment',
@@ -221,8 +226,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Who does what',
         tAr: 'من يفعل ماذا',
-        en: 'The person performing the procedure is responsible for obtaining consent, because they hold the knowledge of risks and alternatives. The nurse verifies that consent was given freely, that the patient can describe the operation in their own words, that the form matches the planned procedure and side, and that questions are answered. The nurse does not obtain consent for the surgeon and must not pressure a wavering patient.',
-        ar: 'المسؤول عن الحصول على الموافقة هو من ينفذ الإجراء لأنه يملك معرفة المخاطر والبدائل. ويتحقق الممرض من أن الموافقة أُعطيت بحرية وأن المريض يستطيع وصف العملية بكلماته وأن النموذج يطابق الإجراء المخطط والجانب وأن الأسئلة أُجيبت. ولا يحصل الممرض على الموافقة نيابة عن الجراح ولا يجوز أن يضغط على مريض متردد.',
+        en: 'The person performing the procedure is responsible for obtaining consent, because they hold the knowledge of risks and alternatives. The nurse verifies that consent was given freely, that the patient can describe the operation in their own words, that the form matches the planned procedure and side, and that questions are answered. The nurse does not obtain consent for the surgeon and must not pressure a wavering patient. Bedside scenario: A patient about to undergo knee arthroscopy asks you to explain the procedure. You verify they gave consent freely and can describe it in their own words. They struggle, so you escalate to the surgeon for clarification. The patient\'s questions are answered, and you check the consent form matches the planned procedure.',
+        ar: 'المسؤول عن الحصول على الموافقة هو من ينفذ الإجراء لأنه يملك معرفة المخاطر والبدائل. ويتحقق الممرض من أن الموافقة أُعطيت بحرية وأن المريض يستطيع وصف العملية بكلماته وأن النموذج يطابق الإجراء المخطط والجانب وأن الأسئلة أُجيبت. ولا يحصل الممرض على الموافقة نيابة عن الجراح ولا يجوز أن يضغط على مريض متردد. سيناريو سريري: مريض على وشك الخضوع لتنظير الركبة يطلب منك شرح الإجراء. تتحقق من أنه أعطى الموافقة طواعية ويمكنه وصفها بكلماته. يواجه صعوبة، لذا تصعد الأمر للجراح للتوضيح. يتم الإجابة على أسئلة المريض، وتتأكد من تطابق نموذج الموافقة مع الإجراء المخطط له.',
         kp: [
           'The operator obtains consent',
           'The nurse verifies understanding in the patient own words',
@@ -237,8 +242,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Capacity, minors and emergencies',
         tAr: 'الأهلية والقُصّر والطوارئ',
-        en: 'Capacity is decision-specific and can fluctuate: a patient may be able to consent to a dressing change but not to a laparotomy. Assess by asking them to explain the decision, the alternatives and the consequences. Minors need a parent or guardian except in defined situations, and an adolescent assent should still be sought. In a life-threatening emergency with no representative available, treatment may proceed under the doctrine of necessity, documented carefully.',
-        ar: 'الأهلية خاصة بالقرار وقد تتقلب: قد يستطيع المريض الموافقة على تغيير ضماد لا على فتح بطن. وقيم بطلب شرح القرار والبدائل والعواقب. ويحتاج القُصّر ولياً إلا في حالات محددة ويبقى طلب موافقة المراهق مستحباً. وفي طارئ مهدد للحياة دون ممثل متاح يمكن المضي بموجب ضرورة العلاج مع توثيق دقيق.',
+        en: 'Capacity is decision-specific and can fluctuate: a patient may be able to consent to a dressing change but not to a laparotomy. Assess by asking them to explain the decision, the alternatives and the consequences. Minors need a parent or guardian except in defined situations, and an adolescent assent should still be sought. In a life-threatening emergency with no representative available, treatment may proceed under the doctrine of necessity, documented carefully. Bedside scenario: A minor with appendicitis needs surgery. You confirm the guardian\'s consent and seek the adolescent\'s assent. They agree but seem unsure. You assess their understanding and escalate concerns to the surgeon. In a life-threatening emergency with no guardian available, you support the team to treat under necessity and document why it could not wait.',
+        ar: 'الأهلية خاصة بالقرار وقد تتقلب: قد يستطيع المريض الموافقة على تغيير ضماد لا على فتح بطن. وقيم بطلب شرح القرار والبدائل والعواقب. ويحتاج القُصّر ولياً إلا في حالات محددة ويبقى طلب موافقة المراهق مستحباً. وفي طارئ مهدد للحياة دون ممثل متاح يمكن المضي بموجب ضرورة العلاج مع توثيق دقيق. سيناريو سريري: يحتاج قاصر مصاب بالتهاب الزائدة الدودية إلى جراحة. تؤكد موافقة الوصي وتلتمس موافقة المراهق. يوافق ولكنه يبدو غير متأكد. تقيم فهمه وتصعد المخاوف إلى الجراح. في حالة طوارئ تهدد الحياة دون وجود الوصي، تدعم الفريق للعلاج تحت الضرورة وتوثق سبب عدم إمكانية الانتظار.',
         kp: [
           'Capacity is decision-specific and can fluctuate',
           'Minors need a guardian; seek adolescent assent',
@@ -253,8 +258,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Barriers and cultural care',
         tAr: 'العوائق والرعاية الثقافية',
-        en: 'Language, fear, pain, sedation and hearing loss all block understanding. Use a professional interpreter, not a child relative. Speak at the patient level, avoid jargon, and check understanding by teach-back. Respect modesty, same-gender care requests and religious needs where possible. Document who gave consent, what was discussed, the interpreter used, and any questions deferred to the surgeon.',
-        ar: 'اللغة والخوف والألم والتهدئة وفقد السمع كلها تعوق الفهم. واستخدم مترجماً مهنياً لا قريباً طفلاً. وتحدث بمستوى المريض وتجنب المصطلحات وتحقق من الفهم بإعادة الشرح. واحترم الحشمة وطلبات الجنس نفسه والاحتياجات الدينية حيث أمكن. ووثّق من وافق وما نوقش والمترجم المستخدم وأي أسئلة أُحيلت للجراح.',
+        en: 'Language, fear, pain, sedation and hearing loss all block understanding. Use a professional interpreter, not a child relative. Speak at the patient level, avoid jargon, and check understanding by teach-back. Respect modesty, same-gender care requests and religious needs where possible. Document who gave consent, what was discussed, the interpreter used, and any questions deferred to the surgeon. Bedside scenario: A non-English speaking patient needs consent for hernia repair. You use a professional interpreter, not their child. After the surgeon explains, you use teach-back to confirm understanding. The patient repeats key points correctly. You document the interpreter\'s details and any deferred questions in the consent record.',
+        ar: 'اللغة والخوف والألم والتهدئة وفقد السمع كلها تعوق الفهم. واستخدم مترجماً مهنياً لا قريباً طفلاً. وتحدث بمستوى المريض وتجنب المصطلحات وتحقق من الفهم بإعادة الشرح. واحترم الحشمة وطلبات الجنس نفسه والاحتياجات الدينية حيث أمكن. ووثّق من وافق وما نوقش والمترجم المستخدم وأي أسئلة أُحيلت للجراح. سيناريو سريري: مريض لا يتحدث الإنجليزية يحتاج إلى موافقة لإصلاح الفتق. تستخدم مترجمًا محترفًا، وليس طفله. بعد شرح الجراح، تستخدم طريقة إعادة الشرح للتأكد من الفهم. يكرر المريض النقاط الرئيسية بشكل صحيح. توثق تفاصيل المترجم وأي أسئلة مؤجلة في سجل الموافقة.',
         kp: [
           'Use a professional interpreter, never a child',
           'Teach-back confirms understanding',
@@ -292,8 +297,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Explain the risks instead of the surgeon', 'Verify understanding, voluntariness and that the form matches the plan', 'Sign as a witness for the surgeon', 'Persuade a hesitant patient'],
         oAr: ['شرح المخاطر بدل الجراح', 'التحقق من الفهم والإرادة ومطابقة النموذج للخطة', 'التوقيع كشاهد للجراح', 'إقناع مريض متردد'],
         c: 1,
-        e: 'The nurse verifies and advocates; the surgeon discloses.',
-        eAr: 'الممرض يتحقق ويدافع والجراح يفصح، والأدوار محددة بوضوح.',
+        e: 'The nurse verifies and advocates; the surgeon discloses. Verifying understanding supports the patient\'s informed decision-making.',
+        eAr: 'الممرض يتحقق ويدافع والجراح يفصح، والأدوار محددة بوضوح. التحقق من الفهم يدعم اتخاذ المريض لقرار مستنير.',
       },
       {
         q: 'Which technique best confirms the patient understood the operation?',
@@ -301,8 +306,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Asking "do you understand?"', 'Teach-back: asking them to explain it in their own words', 'Reading the form aloud', 'Giving a leaflet'],
         oAr: ['سؤال "هل تفهم؟"', 'إعادة الشرح بكلمات المريض', 'قراءة النموذج بصوت عالٍ', 'إعطاء منشور'],
         c: 1,
-        e: 'Teach-back exposes gaps that a yes answer hides.',
-        eAr: 'إعادة الشرح تكشف الثغرات التي يخفيها جواب بنعم.',
+        e: 'Teach-back exposes gaps that a yes answer hides. Teach-back actively demonstrates comprehension better than a yes/no question.',
+        eAr: 'إعادة الشرح تكشف الثغرات التي يخفيها جواب بنعم. إعادة الشرح تثبت الفهم بشكل أفضل من سؤال بنعم أو لا.',
       },
       {
         q: 'An interpreter should be:',
@@ -364,8 +369,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Only the signature', 'Who consented, what was discussed, interpreter use and deferred questions', 'The surgeon opinion only', 'Nothing if the form is signed'],
         oAr: ['التوقيع فقط', 'من وافق وما نوقش واستخدام المترجم والأسئلة المحالة', 'رأي الجراح فقط', 'لا شيء إن وُقّع النموذج'],
         c: 1,
-        e: 'A complete record shows the process was genuine.',
-        eAr: 'السجل الكامل يثبت أن العملية كانت حقيقية وموثقة زمنياً.',
+        e: 'A complete record shows the process was genuine. Detailed documentation protects both patient and healthcare providers legally.',
+        eAr: 'السجل الكامل يثبت أن العملية كانت حقيقية وموثقة زمنياً. التفاصيل الموثقة تحمي المريض ومقدمي الرعاية الصحية قانونياً.',
       },
       {
         q: 'A patient asks the nurse a detailed question about surgical risks. The best response is:',
@@ -388,8 +393,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Fasting that is safe, not excessive',
         tAr: 'صيام آمن لا مفرط',
-        en: 'The aim of fasting is an empty stomach at induction without dehydration or hypoglycaemia. Clear fluids are usually allowed up to two hours before, breast milk four hours, and light meals six hours; fatty or fried food and meat need longer. Prolonged fasting causes thirst, headache, irritability and insulin resistance, and it is no safer. Give carbohydrate drinks where the protocol allows and document the last intake precisely.',
-        ar: 'هدف الصيام معدة فارغة عند التحريض دون جفاف أو نقص سكر. وتُسمح السوائل الصافية عادة حتى ساعتين قبل واللبن الأم أربع ساعات والوجبة الخفيفة ست ساعات، والأطعمة الدهنية أو المقلية واللحم تحتاج أطول. والصيام المطول يسبب العطش والصداع والتهيج ومقاومة الإنسولين وليس أكثر أماناً. وأعطِ مشروبات الكربوهيدرات حيث يسمح البروتوكول ووثّق آخر تناول بدقة.',
+        en: 'The aim of fasting is an empty stomach at induction without dehydration or hypoglycaemia. Clear fluids are usually allowed up to two hours before, breast milk four hours, and light meals six hours; fatty or fried food and meat need longer. Prolonged fasting causes thirst, headache, irritability and insulin resistance, and it is no safer. Give carbohydrate drinks where the protocol allows and document the last intake precisely. Bedside scenario: You notice a patient scheduled for elective surgery has not eaten for over twelve hours. You assess for dehydration and hypoglycaemia, then escalate to the anaesthetist, who advises a carbohydrate drink. You give this, document the exact time, and teach the patient about safe fasting for future procedures.',
+        ar: 'هدف الصيام معدة فارغة عند التحريض دون جفاف أو نقص سكر. وتُسمح السوائل الصافية عادة حتى ساعتين قبل واللبن الأم أربع ساعات والوجبة الخفيفة ست ساعات، والأطعمة الدهنية أو المقلية واللحم تحتاج أطول. والصيام المطول يسبب العطش والصداع والتهيج ومقاومة الإنسولين وليس أكثر أماناً. وأعطِ مشروبات الكربوهيدرات حيث يسمح البروتوكول ووثّق آخر تناول بدقة. سيناريو سريري: تلاحظ أن مريضًا مجدولًا لعملية جراحية اختيارية لم يتناول الطعام لأكثر من اثنتي عشرة ساعة. تقيم حالة الجفاف ونقص السكر في الدم، ثم تصعد الحالة إلى طبيب التخدير، الذي ينصح بمشروب الكربوهيدرات. تقدم المشروب، وتوثق الوقت بدقة، وتعلم المريض حول الصيام الآمن للإجراءات المستقبلية.',
         kp: [
           'Clear fluids 2 h, breast milk 4 h, light meal 6 h before induction',
           'Prolonged fasting harms and is not safer',
@@ -404,8 +409,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Medication review',
         tAr: 'مراجعة الأدوية',
-        en: 'Some medicines must continue, some must stop. Continue beta-blockers and most antihypertensives to avoid rebound; continue steroids and give stress doses if prescribed. Stop metformin and some diabetes drugs as the protocol directs, and hold insulin with a documented plan. Anticoagulants and antiplatelets need a prescriber-led bridging plan. Herbal remedies and supplements matter too: ginkgo, ginseng and high-dose vitamin E increase bleeding risk.',
-        ar: 'بعض الأدوية تستمر وبعضها يتوقف. واصل حاصرات بيتا ومعظم خافضات الضغط لتفادي الارتداد، وواصل الستيرويدات وأعطِ جرعات الإجهاد إن وُصفت. وأوقف الميتفورمين وبعض أدوية السكري حسب البروتوكول وأوقف الإنسولين وفق خطة موثقة. وتحتاج مضادات التخثر والصفيحات خطة جسر بقيادة الواصف. والأعشاب والمكملات مهمة أيضاً: الجنكة والجينسنغ وفيتامين هـ بجرعات عالية تزيد النزف.',
+        en: 'Some medicines must continue, some must stop. Continue beta-blockers and most antihypertensives to avoid rebound; continue steroids and give stress doses if prescribed. Stop metformin and some diabetes drugs as the protocol directs, and hold insulin with a documented plan. Anticoagulants and antiplatelets need a prescriber-led bridging plan. Herbal remedies and supplements matter too: ginkgo, ginseng and high-dose vitamin E increase bleeding risk. Bedside scenario: You review a patient\'s medications before surgery and find they take metformin and a herbal supplement. You assess for bleeding risks, escalate to the prescriber for a diabetes plan, and document the decisions. You teach the patient the plan the prescriber agreed for metformin and supplements, rather than telling them to stop medicines on their own.',
+        ar: 'بعض الأدوية تستمر وبعضها يتوقف. واصل حاصرات بيتا ومعظم خافضات الضغط لتفادي الارتداد، وواصل الستيرويدات وأعطِ جرعات الإجهاد إن وُصفت. وأوقف الميتفورمين وبعض أدوية السكري حسب البروتوكول وأوقف الإنسولين وفق خطة موثقة. وتحتاج مضادات التخثر والصفيحات خطة جسر بقيادة الواصف. والأعشاب والمكملات مهمة أيضاً: الجنكة والجينسنغ وفيتامين هـ بجرعات عالية تزيد النزف. سيناريو سريري: تراجع أدوية المريض قبل الجراحة وتجد أنه يتناول الميتفورمين ومكملًا عشبيًا. تقيم مخاطر النزيف، وتصعد إلى الطبيب الموصوف لوضع خطة لمرض السكري، وتوثق القرارات. تعلم المريض الخطة التي وافق عليها الطبيب للميتفورمين والمكملات، بدلًا من إخباره بالتوقف عن الأدوية بمفرده.',
         kp: [
           'Continue beta-blockers, antihypertensives, steroids',
           'Diabetes and anticoagulant plans are prescriber-led and documented',
@@ -420,8 +425,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Skin and bowel preparation',
         tAr: 'تحضير الجلد والأمعاء',
-        en: 'Shower or bathe with soap, or chlorhexidine where the protocol requires it, and keep the skin intact: no shaving with a razor, because micro-cuts harbour bacteria; use clippers if hair must be removed. Mark the site. Bowel preparation is now used selectively, mainly for colorectal surgery, and it dehydrates and disturbs electrolytes, especially in older patients, so monitor for hypotension and low potassium.',
-        ar: 'استحم بماء وصابون أو بالكلورهيكسيدين حيث يتطلب البروتوكول وحافظ على سلامة الجلد: لا حلاقة بالموس لأن الجروح الدقيقة تأوي البكتيريا واستخدم الماكينة إن لزم إزالة الشعر. ووسم الموقع. وتحضير الأمعاء يُستخدم الآن انتقائياً أساساً في جراحة القولون والمستقيم ويسبب جفافاً واضطراب شوارد خاصة في المسنين فراقب هبوط الضغط ونقص البوتاسيوم.',
+        en: 'Shower or bathe with soap, or chlorhexidine where the protocol requires it, and keep the skin intact: no shaving with a razor, because micro-cuts harbour bacteria; use clippers if hair must be removed. Mark the site. Bowel preparation is now used selectively, mainly for colorectal surgery, and it dehydrates and disturbs electrolytes, especially in older patients, so monitor for hypotension and low potassium. Bedside scenario: You prepare a patient for colorectal surgery, checking a chlorhexidine shower and clipping hair where needed. You assess for dehydration and electrolyte imbalance after bowel preparation, escalate to the surgeon, and document the findings. You teach the patient to report dizziness, vomiting or feeling faint, and you recheck observations and fluids as directed.',
+        ar: 'استحم بماء وصابون أو بالكلورهيكسيدين حيث يتطلب البروتوكول وحافظ على سلامة الجلد: لا حلاقة بالموس لأن الجروح الدقيقة تأوي البكتيريا واستخدم الماكينة إن لزم إزالة الشعر. ووسم الموقع. وتحضير الأمعاء يُستخدم الآن انتقائياً أساساً في جراحة القولون والمستقيم ويسبب جفافاً واضطراب شوارد خاصة في المسنين فراقب هبوط الضغط ونقص البوتاسيوم. سيناريو سريري: تعد مريضًا لجراحة القولون والمستقيم، فتتحقق من استحمامه بالكلورهيكسيدين وتقص الشعر عند الحاجة. تقيم الجفاف وعدم توازن الإلكتروليت بعد تحضير الأمعاء، وتصعد إلى الجراح، وتوثق النتائج. تعلم المريض بالإبلاغ عن الدوار أو القيء أو الشعور بالإغماء، وتعيد فحص الملاحظات والسوائل حسب التوجيهات.',
         kp: [
           'Chlorhexidine shower where required; clip, never shave',
           'Bowel prep is selective, mainly colorectal',
@@ -436,8 +441,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Teaching and reassurance',
         tAr: 'التعليم والطمأنة',
-        en: 'Preoperative teaching reduces anxiety and complications. Teach deep breathing and coughing, incentive spirometry, how to support the wound, early mobilisation, and what the drains and catheters will be. Explain pain control and that asking for analgesia early is right. Answer what you can and refer the rest. An anxious patient who understands the plan needs less sedation and recovers better.',
-        ar: 'التعليم قبل الجراحة يقلل القلق والمضاعفات. علّم التنفس العميق والكح والتنفس الحثي وكيف يدعم الجرح والحركة المبكرة وما ستكون عليه المصارف والقساطر. واشرح ضبط الألم وأن طلب التسكين مبكراً صحيح. وأجب عما تستطيع وأحل الباقي. والمريض المطمئن الذي يفهم الخطة يحتاج تهدئة أقل ويتعافى أفضل.',
+        en: 'Preoperative teaching reduces anxiety and complications. Teach deep breathing and coughing, incentive spirometry, how to support the wound, early mobilisation, and what the drains and catheters will be. Explain pain control and that asking for analgesia early is right. Answer what you can and refer the rest. An anxious patient who understands the plan needs less sedation and recovers better. Bedside scenario: You teach a preoperative patient deep breathing and coughing techniques, and explain the use of drains and early mobilisation. You assess their understanding and anxiety level, escalate concerns to the nurse in charge, and document the teaching session. You reassure the patient that asking for pain relief early aids recovery.',
+        ar: 'التعليم قبل الجراحة يقلل القلق والمضاعفات. علّم التنفس العميق والكح والتنفس الحثي وكيف يدعم الجرح والحركة المبكرة وما ستكون عليه المصارف والقساطر. واشرح ضبط الألم وأن طلب التسكين مبكراً صحيح. وأجب عما تستطيع وأحل الباقي. والمريض المطمئن الذي يفهم الخطة يحتاج تهدئة أقل ويتعافى أفضل. سيناريو سريري: تعلم مريضًا قبل الجراحة تقنيات التنفس العميق والسعال، وتشرح استخدام الأنابيب والحركة المبكرة. تقيم فهم المريض ومستوى قلقه، وتصعد المخاوف إلى الممرضة المسؤولة، وتوثق جلسة التعليم. تطمئن المريض بأن طلب مسكنات الألم مبكرًا يساعد على الشفاء.',
         kp: [
           'Teach deep breathing, coughing, spirometry and wound support',
           'Explain drains, catheters, mobilisation and analgesia',
@@ -466,8 +471,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['2 hours', '4 hours', '6 hours', '8 hours'],
         oAr: ['ساعتين', '4 ساعات', '6 ساعات', '8 ساعات'],
         c: 2,
-        e: 'Six hours for a light meal; fatty food needs longer.',
-        eAr: 'ست ساعات لوجبة خفيفة، والطعام الدهني يحتاج أطول من ذلك.',
+        e: 'Six hours for a light meal; fatty food needs longer. Fasting reduces the risk of aspiration during induction.',
+        eAr: 'ست ساعات لوجبة خفيفة، والطعام الدهني يحتاج أطول من ذلك. الصيام يقلل من خطر الشفط أثناء التخدير.',
       },
       {
         q: 'Prolonged preoperative fasting is:',
@@ -520,8 +525,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Bed rest', 'Deep breathing, coughing and incentive spirometry', 'Fluid restriction', 'Avoiding movement'],
         oAr: ['الراحة في السرير', 'التنفس العميق والكح والتنفس الحثي', 'تقييد السوائل', 'تجنب الحركة'],
         c: 1,
-        e: 'Lung expansion prevents atelectasis and pneumonia.',
-        eAr: 'توسيع الرئة يمنع الانخماص والالتهاب الرئوي بعد الجراحة.',
+        e: 'Lung expansion prevents atelectasis and pneumonia. Active breathing exercises improve lung function and oxygenation.',
+        eAr: 'توسيع الرئة يمنع الانخماص والالتهاب الرئوي بعد الجراحة. تمارين التنفس النشطة تحسن وظيفة الرئة والأكسجة.',
       },
       {
         q: 'Which supplement increases bleeding risk?',
@@ -571,8 +576,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'General anaesthesia',
         tAr: 'التخدير العام',
-        en: 'General anaesthesia is a controlled, reversible state of unconsciousness with amnesia, analgesia and muscle relaxation. It runs through induction, maintenance and emergence. Drugs include propofol or volatile agents for hypnosis, opioids for analgesia, and a neuromuscular blocker when needed. The anaesthetist manages the airway, ventilation and haemodynamics while the surgeon operates, and the nurse watches what the anaesthetist cannot: position, pressure points, eyes, temperature and the surgical field.',
-        ar: 'التخدير العام حالة وعي مضبوطة قابلة للعكس مع فقد ذاكرة وتسكين وارتخاء عضلي. ويمر بالتحريض والاستدامة والإفاقة. والأدوية تشمل البروبوفول أو العوامل المتطايرة للتنويم والأفيونات للتسكين ومرخي عضلي عند الحاجة. ويدير طبيب التخدير المجرى والتهوية والدورة بينما يعمل الجراح، ويراقب الممرض ما لا يراه الطبيب: الوضع ونقاط الضغط والعينين والحرارة والحقل الجراحي.',
+        en: 'General anaesthesia is a controlled, reversible state of unconsciousness with amnesia, analgesia and muscle relaxation. It runs through induction, maintenance and emergence. Drugs include propofol or volatile agents for hypnosis, opioids for analgesia, and a neuromuscular blocker when needed. The anaesthetist manages the airway, ventilation and haemodynamics while the surgeon operates, and the nurse watches what the anaesthetist cannot: position, pressure points, eyes, temperature and the surgical field. Bedside scenario: A patient is under general anaesthesia for abdominal surgery. You notice an arm is positioned awkwardly, risking pressure or nerve injury, so you alert the anaesthetist and help reposition it safely. You check pressure points, eye protection and temperature, and document the position change and the checks you completed.',
+        ar: 'التخدير العام حالة وعي مضبوطة قابلة للعكس مع فقد ذاكرة وتسكين وارتخاء عضلي. ويمر بالتحريض والاستدامة والإفاقة. والأدوية تشمل البروبوفول أو العوامل المتطايرة للتنويم والأفيونات للتسكين ومرخي عضلي عند الحاجة. ويدير طبيب التخدير المجرى والتهوية والدورة بينما يعمل الجراح، ويراقب الممرض ما لا يراه الطبيب: الوضع ونقاط الضغط والعينين والحرارة والحقل الجراحي. سيناريو سريري: مريض تحت التخدير العام لجراحة في البطن. تلاحظ أن ذراعه في وضع غير سليم قد يسبب إصابة ضغط أو عصب، فتنبه طبيب التخدير وتساعد في إعادة وضعها بأمان. تتحقق من نقاط الضغط وحماية العينين ودرجة الحرارة، وتوثق تغيير الوضعية والفحوص التي أتممتها.',
         kp: [
           'Unconsciousness plus amnesia, analgesia and relaxation',
           'Induction, maintenance, emergence',
@@ -587,8 +592,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Regional and local techniques',
         tAr: 'التقنيات الموضعية والجهوية',
-        en: 'Spinal and epidural anaesthesia block sensation below a level while the patient stays awake. Spinal is a single injection into cerebrospinal fluid, used for lower limb, pelvic and caesarean surgery; epidural is a catheter for continuous block, used in labour and postoperative analgesia. Both cause vasodilation and hypotension, so fluids and vasopressors are ready, and both can cause urinary retention, headache and, rarely, nerve injury. Local infiltration numbs a small area for minor procedures.',
-        ar: 'التخدير الشوكي والقطني يحجب الإحساس تحت مستوى مع بقاء المريض مستيقظاً. والشوكي حقنة واحدة في السائل الدماغي الشوكي للأطراف السفلية والحوض والقيصرية، والقطني قسطرة لحجب مستمر يستخدم في المخاض وتسكين ما بعد الجراحة. وكلاهما يسبب توسعاً وهبوط ضغط فجهّز السوائل والرافعات، وكلاهما قد يسبب احتباس بول وصداعاً ونادراً إصابة عصبية. والتسكين الموضعي يخدر منطقة صغيرة للإجراءات البسيطة.',
+        en: 'Spinal and epidural anaesthesia block sensation below a level while the patient stays awake. Spinal is a single injection into cerebrospinal fluid, used for lower limb, pelvic and caesarean surgery; epidural is a catheter for continuous block, used in labour and postoperative analgesia. Both cause vasodilation and hypotension, so fluids and vasopressors are ready, and both can cause urinary retention, headache and, rarely, nerve injury. Local infiltration numbs a small area for minor procedures. Bedside scenario: A woman in labour has an epidural catheter for pain relief. You notice her blood pressure dropping. You immediately position her on her side, administer oxygen, and alert the anaesthetist. You prepare fluids and vasopressors as ordered, monitor her vitals, and document the episode, checking the catheter site is intact.',
+        ar: 'التخدير الشوكي والقطني يحجب الإحساس تحت مستوى مع بقاء المريض مستيقظاً. والشوكي حقنة واحدة في السائل الدماغي الشوكي للأطراف السفلية والحوض والقيصرية، والقطني قسطرة لحجب مستمر يستخدم في المخاض وتسكين ما بعد الجراحة. وكلاهما يسبب توسعاً وهبوط ضغط فجهّز السوائل والرافعات، وكلاهما قد يسبب احتباس بول وصداعاً ونادراً إصابة عصبية. والتسكين الموضعي يخدر منطقة صغيرة للإجراءات البسيطة. سيناريو سريري: امرأة في المخاض لديها قسطرة فوق الجافية لتخفيف الألم. تلاحظ انخفاض ضغط دمها. تقوم على الفور بوضعها على جانبها، تقدم لها الأكسجين، وتنبه طبيب التخدير. تحضر السوائل والأدوية المضادة لانخفاض ضغط الدم حسب الطلب، تراقب علاماتها الحيوية، وتوثق الحادثة، مع التأكد من سلامة موقع القسطرة.',
         kp: [
           'Spinal: single dose; epidural: catheter for continuous block',
           'Both cause hypotension; fluids and vasopressors ready',
@@ -603,8 +608,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Monitoring and safety',
         tAr: 'المراقبة والسلامة',
-        en: 'Standard monitoring is pulse oximetry, capnography, ECG, non-invasive blood pressure and temperature. Capnography is the most reliable confirmation of correct tracheal tube placement. Check the WHO surgical safety checklist at three points: sign in before induction, time out before incision, sign out before the patient leaves. Confirm identity, procedure, site, allergies, consent and imaging aloud with the whole team.',
-        ar: 'المراقبة المعيارية هي مقياس التأكسج والقياس الكابنوغرافي وتخطيط القلب والضغط غير الغزوي والحرارة. والكابنوغرافيا أدق تأكيد لموضع الأنبوب الرغامي الصحيح. وافحص قائمة السلامة الجراحية لمنظمة الصحة العالمية في ثلاث نقاط: التسجيل قبل التحريض والتوقف قبل الشق والخروج قبل مغادرة المريض. وأكّد الهوية والإجراء والموقع والحساسية والموافقة والتصوير بصوت مسموع مع الفريق كله.',
+        en: 'Standard monitoring is pulse oximetry, capnography, ECG, non-invasive blood pressure and temperature. Capnography is the most reliable confirmation of correct tracheal tube placement. Check the WHO surgical safety checklist at three points: sign in before induction, time out before incision, sign out before the patient leaves. Confirm identity, procedure, site, allergies, consent and imaging aloud with the whole team. Bedside scenario: A patient is being prepared for surgery. You confirm the WHO checklist at sign-in, verifying identity, procedure, and consent with the team. You notice capnography is not set up. You escalate this to the anaesthetist immediately, checking it\'s in place before induction. You document the delay and confirm all monitors are functioning.',
+        ar: 'المراقبة المعيارية هي مقياس التأكسج والقياس الكابنوغرافي وتخطيط القلب والضغط غير الغزوي والحرارة. والكابنوغرافيا أدق تأكيد لموضع الأنبوب الرغامي الصحيح. وافحص قائمة السلامة الجراحية لمنظمة الصحة العالمية في ثلاث نقاط: التسجيل قبل التحريض والتوقف قبل الشق والخروج قبل مغادرة المريض. وأكّد الهوية والإجراء والموقع والحساسية والموافقة والتصوير بصوت مسموع مع الفريق كله. سيناريو سريري: يتم تحضير مريض للجراحة. تؤكد قائمة التحقق الجراحية لمنظمة الصحة العالمية عند التسجيل، التحقق من الهوية والإجراء والموافقة مع الفريق. تلاحظ أن قياس ثاني أكسيد الكربون غير مثبت. تصعد الأمر فورًا إلى طبيب التخدير، وتتأكد من تثبيته قبل التخدير. توثق التأخير وتؤكد أن جميع أجهزة المراقبة تعمل.',
         kp: [
           'Pulse oximetry, capnography, ECG, blood pressure, temperature',
           'Capnography confirms tube placement',
@@ -619,8 +624,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Recovery from anaesthesia',
         tAr: 'الإفاقة من التخدير',
-        en: 'Emergence carries its own risks: airway obstruction from the tongue, laryngospasm, shivering, nausea, agitation and residual paralysis. The patient is transferred to recovery with oxygen, monitoring and a handover of drugs given, fluids, blood loss and any complication. Never leave an anaesthetised or recovering patient alone, and never remove monitoring because the patient "looks awake".',
-        ar: 'الإفاقة تحمل مخاطرها: انسداد المجرى باللسان وتشنج الحنجرة والرعشة والغثيان والهياج والشلل المتبقي. ويُنقل المريض للإنعاش بالأكسجين والمراقبة وتسليم الأدوية المعطاة والسوائل وفقد الدم وأي مضاعفة. ولا تترك مريضاً مخدراً أو مفيقاً وحده أبداً ولا تُزل المراقبة لأن المريض "يبدو مستيقظاً".',
+        en: 'Emergence carries its own risks: airway obstruction from the tongue, laryngospasm, shivering, nausea, agitation and residual paralysis. The patient is transferred to recovery with oxygen, monitoring and a handover of drugs given, fluids, blood loss and any complication. Never leave an anaesthetised or recovering patient alone, and never remove monitoring because the patient "looks awake". Bedside scenario: A patient recovering from general anaesthesia is shivering with a partially obstructed airway. You call for help, position the patient and support the jaw, give oxygen, and suction only if secretions are present. You apply warm blankets, keep monitoring airway and breathing, and hand over the drugs and fluids given.',
+        ar: 'الإفاقة تحمل مخاطرها: انسداد المجرى باللسان وتشنج الحنجرة والرعشة والغثيان والهياج والشلل المتبقي. ويُنقل المريض للإنعاش بالأكسجين والمراقبة وتسليم الأدوية المعطاة والسوائل وفقد الدم وأي مضاعفة. ولا تترك مريضاً مخدراً أو مفيقاً وحده أبداً ولا تُزل المراقبة لأن المريض "يبدو مستيقظاً". سيناريو سريري: مريض يتعافى من التخدير العام يرتجف ولديه انسداد جزئي في مجرى الهواء. تطلب المساعدة، وتضع المريض في وضعية مناسبة وتدعم الفك، وتعطي الأكسجين، وتشفط فقط إذا وجدت إفرازات. تضع بطانيات دافئة، وتواصل مراقبة مجرى الهواء والتنفس، وتسلّم تفاصيل الأدوية والسوائل المعطاة.',
         kp: [
           'Airway obstruction, laryngospasm, shivering, residual paralysis',
           'Structured handover of drugs, fluids, blood loss, complications',
@@ -694,8 +699,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Laryngospasm and airway obstruction', 'Permanent paralysis', 'Hyperactivity of all reflexes', 'Immediate full consciousness'],
         oAr: ['تشنج الحنجرة وانسداد المجرى', 'شلل دائم', 'فرط نشاط كل المنعكسات', 'وعي كامل فوري'],
         c: 0,
-        e: 'The airway is at risk as muscle tone and reflexes return.',
-        eAr: 'المجرى في خطر مع عودة التوتر العضلي والمنعكسات.',
+        e: 'The airway is at risk as muscle tone and reflexes return. Laryngospasm can cause life-threatening airway obstruction during emergence.',
+        eAr: 'المجرى في خطر مع عودة التوتر العضلي والمنعكسات. تشنج الحنجرة قد يسبب انسداداً تنفسياً يهدد الحياة أثناء الإفاقة.',
       },
       {
         q: 'Regional anaesthesia may cause urinary retention because it:',
@@ -754,8 +759,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Bedside airway assessment',
         tAr: 'تقييم المجرى عند السرير',
-        en: 'Predicting a difficult airway prevents surprise. Look at mouth opening (three finger widths), thyromental distance (three fingers), Mallampati class, neck mobility, jaw protrusion, dentition and body habitus. Add history: previous difficulty, snoring, sleep apnoea, beard, obesity, and any condition affecting the neck or face. No single test predicts difficulty; combine findings and assume difficulty when several are abnormal.',
-        ar: 'توقع المجرى الصعب يمنع المفاجأة. انظر لفتح الفم (ثلاثة أصابع) ومسافة الغدة الدرقية للذقن (ثلاثة أصابع) وتصنيف مالامباتي وحركة الرقبة وبروز الفك والأسنان ونمط الجسم. وأضف التاريخ: صعوبة سابقة والشخير وانقطاع النفس النومي واللحية والسمنة وأي حالة تؤثر على الرقبة أو الوجه. ولا اختبار واحد يتنبأ بالصعوبة فاجمع النتائج وافترض الصعوبة عند شذوذ عدة نتائج.',
+        en: 'Predicting a difficult airway prevents surprise. Look at mouth opening (three finger widths), thyromental distance (three fingers), Mallampati class, neck mobility, jaw protrusion, dentition and body habitus. Add history: previous difficulty, snoring, sleep apnoea, beard, obesity, and any condition affecting the neck or face. No single test predicts difficulty; combine findings and assume difficulty when several are abnormal. Bedside scenario: You notice a patient has a small mouth opening, a high Mallampati score, and a thick neck. You assess further, finding a history of snoring and sleep apnoea. Combining these findings, you escalate concerns to the anaesthetist, suggesting a difficult airway plan, and prepare the necessary equipment before induction.',
+        ar: 'توقع المجرى الصعب يمنع المفاجأة. انظر لفتح الفم (ثلاثة أصابع) ومسافة الغدة الدرقية للذقن (ثلاثة أصابع) وتصنيف مالامباتي وحركة الرقبة وبروز الفك والأسنان ونمط الجسم. وأضف التاريخ: صعوبة سابقة والشخير وانقطاع النفس النومي واللحية والسمنة وأي حالة تؤثر على الرقبة أو الوجه. ولا اختبار واحد يتنبأ بالصعوبة فاجمع النتائج وافترض الصعوبة عند شذوذ عدة نتائج. سيناريو سريري: تلاحظ أن لدى المريض فتحة فم صغيرة، درجة عالية في تصنيف مالامباتي، وعنق سميك. تقوم بتقييم إضافي، وتجد تاريخًا من الشخير وانقطاع النفس النومي. بدمج هذه النتائج، تصعّد مخاوفك إلى طبيب التخدير، وتقترح خطة صعبة للمجاري التنفسية، وتجهز المعدات اللازمة قبل التحريض.',
         kp: [
           'Mouth opening, thyromental distance, Mallampati, neck mobility, dentition',
           'History of previous difficulty, apnoea, obesity matters',
@@ -770,8 +775,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Preparing for difficulty',
         tAr: 'التحضير للصعوبة',
-        en: 'A planned difficult airway means the right people and equipment are present before induction: a senior anaesthetist, a second skilled operator, video laryngoscope, different blade sizes, supraglottic airway, bougie, cricothyroidotomy kit and a working suction. Preoxygenate well, position with ear-to-sternal-notch alignment, and consider an awake technique when the risk of losing the airway is high.',
-        ar: 'المجرى الصعب المخطط يعني وجود الأشخاص والمعدات المناسبة قبل التحريض: طبيب تخدير أقدم ومنفذ ماهر ثانٍ ومنظار فيديو وأنصال بأحجام مختلفة ومجرى فوق المزمار ومرشد وطقم فتح الحنجرة وشفط يعمل. وأكسجِن جيداً وضع الأذن على الثلمة القصية وفكر في تقنية اليقظان عندما يكون خطر فقد المجرى عالياً.',
+        en: 'A planned difficult airway means the right people and equipment are present before induction: a senior anaesthetist, a second skilled operator, video laryngoscope, different blade sizes, supraglottic airway, bougie, cricothyroidotomy kit and a working suction. Preoxygenate well, position with ear-to-sternal-notch alignment, and consider an awake technique when the risk of losing the airway is high. Bedside scenario: You identify a patient at high risk for difficult airway due to obesity and limited neck mobility. You call for senior help, gather a video laryngoscope, supraglottic airway, and bougie. You preoxygenate the patient, position them carefully, and discuss an awake technique to minimize risks.',
+        ar: 'المجرى الصعب المخطط يعني وجود الأشخاص والمعدات المناسبة قبل التحريض: طبيب تخدير أقدم ومنفذ ماهر ثانٍ ومنظار فيديو وأنصال بأحجام مختلفة ومجرى فوق المزمار ومرشد وطقم فتح الحنجرة وشفط يعمل. وأكسجِن جيداً وضع الأذن على الثلمة القصية وفكر في تقنية اليقظان عندما يكون خطر فقد المجرى عالياً. سيناريو سريري: تحدد مريضًا معرضًا لخطر صعوبة المجاري التنفسية بسبب السمنة ومحدودية حركة الرقبة. تستدعي مساعدة كبيرة، وتجمع منظار الحنجرة الفيديوي، والمجاري التنفسية فوق المزمار، والبوجي. تقوم بإعطاء الأكسجين للمريض، وتضعه بعناية، وتناقش تقنية اليقظة لتقليل المخاطر.',
         kp: [
           'Senior help, video laryngoscope, supraglottic airway, bougie, surgical airway kit',
           'Preoxygenate and position carefully',
@@ -786,8 +791,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'When intubation fails',
         tAr: 'عند فشل التنبيب',
-        en: 'Follow a declared plan with limits: how many attempts, by whom, and what happens next. Limit attempts to avoid trauma and bleeding that make everything harder. Maintain oxygenation above all: a supraglottic airway or face mask that oxygenates is better than repeated traumatic attempts. If the patient cannot be oxygenated and cannot be intubated, declare a cannot-intubate cannot-oxygenate emergency and perform a surgical airway immediately.',
-        ar: 'اتبع خطة معلنة بحدود: كم محاولة ومن ينفذ وما التالي. وحدد المحاولات لتفادي الرضح والنزف الذي يصعّب كل شيء. وحافظ على الأكسجة قبل كل شيء: مجرى فوق المزمار أو قناع يوكسجِن أفضل من محاولات رضحية متكررة. وإن تعذرت الأكسجة والتنبيب أعلن حالة "لا تنبيب ولا أكسجة" ونفّذ مجرى جراحياً فوراً.',
+        en: 'Follow a declared plan with limits: how many attempts, by whom, and what happens next. Limit attempts to avoid trauma and bleeding that make everything harder. Maintain oxygenation above all: a supraglottic airway or face mask that oxygenates is better than repeated traumatic attempts. If the patient cannot be oxygenated and cannot be intubated, declare a cannot-intubate cannot-oxygenate emergency and perform a surgical airway immediately. Bedside scenario: After repeated failed intubation attempts, you support the anaesthetist in stopping further attempts and prioritising oxygenation with a face mask or supraglottic airway. If the patient cannot be oxygenated, the team declares a cannot-intubate cannot-oxygenate emergency and you prepare equipment and assist the trained clinician with the surgical airway.',
+        ar: 'اتبع خطة معلنة بحدود: كم محاولة ومن ينفذ وما التالي. وحدد المحاولات لتفادي الرضح والنزف الذي يصعّب كل شيء. وحافظ على الأكسجة قبل كل شيء: مجرى فوق المزمار أو قناع يوكسجِن أفضل من محاولات رضحية متكررة. وإن تعذرت الأكسجة والتنبيب أعلن حالة "لا تنبيب ولا أكسجة" ونفّذ مجرى جراحياً فوراً. سيناريو سريري: بعد محاولات تنبيب فاشلة متكررة، تدعم طبيب التخدير في إيقاف المحاولات الإضافية وإعطاء الأولوية للأكسجة بقناع الوجه أو مجرى هوائي فوق المزمار. وإذا تعذرت أكسجة المريض، يعلن الفريق طارئ تعذر التنبيب والأكسجة، فتجهز المعدات وتساعد الطبيب المدرب في المجرى الهوائي الجراحي.',
         kp: [
           'Declare attempt limits and the next step in advance',
           'Oxygenation outranks intubation',
@@ -802,8 +807,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Extubation and the recovery airway',
         tAr: 'نزع الأنبوب ومجرى الإفاقة',
-        en: 'Extubation is as risky as intubation. Confirm the patient is awake, obeying commands, breathing adequately with a good cough, and that swelling, blood or vomit are not in the airway. Have suction and re-intubation equipment ready, and sit the patient up. After difficult intubation, document the difficulty clearly and tell the patient, so the next anaesthetist knows.',
-        ar: 'نزع الأنبوب خطر كالتنبيب. تأكد من إفاقة المريض واستجابته للأوامر وتنفسه الكافي وكحه الجيد وخلو المجرى من التورم أو الدم أو القيء. وجهّز الشفط ومعدات إعادة التنبيب وأجلس المريض. وبعد التنبيب الصعب وثّق الصعوبة بوضوح وأخبر المريض ليعرف طبيب التخدير التالي.',
+        en: 'Extubation is as risky as intubation. Confirm the patient is awake, obeying commands, breathing adequately with a good cough, and that swelling, blood or vomit are not in the airway. Have suction and re-intubation equipment ready, and sit the patient up. After difficult intubation, document the difficulty clearly and tell the patient, so the next anaesthetist knows. Bedside scenario: Before extubation, you confirm the patient is awake, obeying commands, and breathing adequately with a strong cough. You have suction and re-intubation equipment ready, and sit the patient up. After a difficult intubation, you document the details clearly and inform the patient about the potential challenges for future procedures.',
+        ar: 'نزع الأنبوب خطر كالتنبيب. تأكد من إفاقة المريض واستجابته للأوامر وتنفسه الكافي وكحه الجيد وخلو المجرى من التورم أو الدم أو القيء. وجهّز الشفط ومعدات إعادة التنبيب وأجلس المريض. وبعد التنبيب الصعب وثّق الصعوبة بوضوح وأخبر المريض ليعرف طبيب التخدير التالي. سيناريو سريري: قبل نزع الأنبوب، تتأكد من أن المريض مستيقظ، يطيع الأوامر، ويتنفس بشكل كافٍ مع سعال قوي. لديك معدات الشفط وإعادة التنبيب جاهزة، وتجلس المريض. بعد تنبيب صعب، توثق التفاصيل بوضوح وتخبر المريض عن التحديات المحتملة للإجراءات المستقبلية.',
         kp: [
           'Awake, obeying commands, adequate breathing and cough before extubation',
           'Suction and re-intubation kit ready; sit the patient up',
@@ -850,8 +855,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Another attempt in 10 minutes', 'Immediate surgical airway', 'Waiting for the consultant', 'Nebulised salbutamol'],
         oAr: ['محاولة أخرى بعد 10 دقائق', 'مجرى جراحياً فورياً', 'انتظار الاستشاري', 'سالبوتامول بالرذاذ'],
         c: 1,
-        e: 'This is the most time-critical emergency in anaesthesia.',
-        eAr: 'هذا أخطر طارئ زمنياً في التخدير ويحتاج تدخلاً فورياً.',
+        e: 'This is the most time-critical emergency in anaesthesia. A surgical airway restores oxygenation when other routes have failed, reducing the risk of hypoxic injury.',
+        eAr: 'هذا أخطر طارئ زمنياً في التخدير ويحتاج تدخلاً فورياً. المجرى الهوائي الجراحي يعيد الأكسجة عندما تفشل الطرق الأخرى، مما يقلل خطر إصابة نقص الأكسجة.',
       },
       {
         q: 'Preoxygenation before induction aims to:',
@@ -904,8 +909,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Previous easy intubation', 'Previous difficult intubation', 'Appendicectomy', 'Childhood asthma'],
         oAr: ['تنبيب سهل سابق', 'تنبيب صعب سابق', 'استئصال زائدة', 'ربو في الطفولة'],
         c: 1,
-        e: 'Previous difficulty is the strongest single predictor.',
-        eAr: 'الصعوبة السابقة أقوى منبئ مفرد لصعوبة المجرى الهوائي.',
+        e: 'Previous difficulty is the strongest single predictor. A history of difficult intubation indicates anatomical or pathological airway challenges.',
+        eAr: 'الصعوبة السابقة أقوى منبئ مفرد لصعوبة المجرى الهوائي. تاريخ صعوبة التنبيب يشير إلى تحديات تشريحية أو مرضية في المجرى الهوائي.',
       },
       {
         q: 'Positioning for intubation aims for alignment of:',
@@ -913,8 +918,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Ear to sternal notch', 'Chin to chest', 'Head below the heart', 'Neck fully flexed'],
         oAr: ['الأذن مع الثلمة القصية', 'الذقن مع الصدر', 'الرأس أسفل القلب', 'ثني الرقبة كاملاً'],
         c: 0,
-        e: 'Ear-to-sternal-notch alignment opens the laryngeal view.',
-        eAr: 'محاذاة الأذن مع الثلمة القصية تفتح رؤية الحنجرة.',
+        e: 'Ear-to-sternal-notch alignment opens the laryngeal view. This position maximises the view of the glottis during laryngoscopy.',
+        eAr: 'محاذاة الأذن مع الثلمة القصية تفتح رؤية الحنجرة. هذه الوضعية تعظم رؤية المزمار أثناء التنظير الحنجري.',
       },
       {
         q: 'A patient with a known difficult airway needs emergency surgery. The safest plan is likely:',
@@ -937,8 +942,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Role and preparation',
         tAr: 'الدور والتحضير',
-        en: 'The scrub nurse works within the sterile field, preparing instruments, sutures and swabs, passing them to the surgeon and anticipating the next step. Preparation starts before the patient arrives: check the set against the operation, confirm sterility and expiry, and arrange instruments in the order they will be used. Scrub, gown and glove without contaminating, and keep hands above waist level once sterile.',
-        ar: 'يعمل ممرض الجراحة المعقم داخل الحقل المعقم فيحضر الأدوات والخيوط والمسحات ويمررها للجراح ويتوقع الخطوة التالية. ويبدأ التحضير قبل وصول المريض: تحقق من الطقم مقابل العملية وأكد التعقيم والصلاحية ورتب الأدوات بترتيب استخدامها. وافرك وارتدي الروب والقفازات دون تلويث وأبقِ يديك فوق مستوى الخصر بعد التعقيم.',
+        en: 'The scrub nurse works within the sterile field, preparing instruments, sutures and swabs, passing them to the surgeon and anticipating the next step. Preparation starts before the patient arrives: check the set against the operation, confirm sterility and expiry, and arrange instruments in the order they will be used. Scrub, gown and glove without contaminating, and keep hands above waist level once sterile. Bedside scenario: You are the scrub nurse for an appendectomy. Before the patient arrives, you check the instrument set, confirm sterility and expiry dates, and arrange the instruments in the order they will be used. You scrub, gown, and glove, checking your hands remain above waist level once sterile. As the surgeon begins, you anticipate their needs, passing instruments and sutures without delay.',
+        ar: 'يعمل ممرض الجراحة المعقم داخل الحقل المعقم فيحضر الأدوات والخيوط والمسحات ويمررها للجراح ويتوقع الخطوة التالية. ويبدأ التحضير قبل وصول المريض: تحقق من الطقم مقابل العملية وأكد التعقيم والصلاحية ورتب الأدوات بترتيب استخدامها. وافرك وارتدي الروب والقفازات دون تلويث وأبقِ يديك فوق مستوى الخصر بعد التعقيم. سيناريو سريري: أنت الممرض المعقم المساعد في عملية استئصال الزائدة الدودية. قبل وصول المريض، تفحص مجموعة الأدوات، وتأكد من التعقيم وتواريخ انتهاء الصلاحية، وترتب الأدوات حسب ترتيب استخدامها. تقوم بتعقيم اليدين وارتداء الملابس والقفازات، مع الحفاظ على يديك فوق مستوى الخصر بمجرد التعقيم. أثناء بدء الجراح، تتوقع احتياجاته، وتمرر الأدوات والخيوط الجراحية دون تأخير.',
         kp: [
           'Works inside the sterile field and anticipates the surgeon needs',
           'Check the set, sterility and expiry before the patient arrives',
@@ -953,8 +958,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The sterile field',
         tAr: 'الحقل المعقم',
-        en: 'Sterile means sterile: anything below waist level, out of sight, or touched by unsterile clothing is contaminated. A wet drape wicks bacteria, so replace it. Do not turn your back on the field, do not reach across a sterile area, and do not let unscrubbed staff lean over it. When in doubt, consider it contaminated and change it. Call out contamination immediately; silence is how infection gets in.',
-        ar: 'المعقم يعني معقماً: أي شيء تحت الخصر أو خارج الرؤية أو لامس ملابس غير معقمة ملوث. والملاءة المبللة تنقل البكتيريا فاستبدلها. ولا تُدر ظهرك للحقل ولا تمد يدك عبر منطقة معقمة ولا تدع غير المعقمين ينحنون فوقه. وعند الشك اعتبره ملوثاً وغيّره. وأعلن التلوث فوراً فالصمت طريق العدوى.',
+        en: 'Sterile means sterile: anything below waist level, out of sight, or touched by unsterile clothing is contaminated. A wet drape wicks bacteria, so replace it. Do not turn your back on the field, do not reach across a sterile area, and do not let unscrubbed staff lean over it. When in doubt, consider it contaminated and change it. Call out contamination immediately; silence is how infection gets in. Bedside scenario: During a cholecystectomy, a wet drape is noticed near the sterile field. You immediately call out the contamination and replace the drape to prevent bacterial wicking. You check all items remain above waist level and within sight, maintaining the integrity of the sterile field throughout the procedure.',
+        ar: 'المعقم يعني معقماً: أي شيء تحت الخصر أو خارج الرؤية أو لامس ملابس غير معقمة ملوث. والملاءة المبللة تنقل البكتيريا فاستبدلها. ولا تُدر ظهرك للحقل ولا تمد يدك عبر منطقة معقمة ولا تدع غير المعقمين ينحنون فوقه. وعند الشك اعتبره ملوثاً وغيّره. وأعلن التلوث فوراً فالصمت طريق العدوى. سيناريو سريري: أثناء عملية استئصال المرارة، يُلاحظ غطاء جراحي مبلل بالقرب من الحقل المعقم. تقوم على الفور بالإبلاغ عن التلوث واستبدال الغطاء لمنع انتشار البكتيريا. تتأكد من أن جميع العناصر تبقى فوق مستوى الخصر وفي نطاق الرؤية، مع الحفاظ على سلامة الحقل المعقم طوال الإجراء.',
         kp: [
           'Below waist, out of sight or unsterile contact means contaminated',
           'Wet drapes wick bacteria and must be replaced',
@@ -969,8 +974,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Counting and accountability',
         tAr: 'العد والمساءلة',
-        en: 'Swabs, needles and instruments are counted aloud with the circulating nurse before the operation, before closing a cavity, before skin closure and at the end. The count is recorded with signatures. A discrepancy stops closure until it is resolved and, if needed, an X-ray is taken. Never assume a missing swab will turn up; retained items cause abscess, obstruction and death.',
-        ar: 'تُعد المسحات والإبر والأدوات بصوت مسموع مع ممرضة الدوران قبل العملية وقبل إغلاق الجوف وقبل إغلاق الجلد وفي النهاية. ويُسجل العد بالتوقيعات. والاختلاف يوقف الإغلاق حتى يُحل وتُؤخذ صورة إن لزم. ولا تفترض أن مسحة مفقودة ستظهر فالأجسام المحتبسة تسبب خراجاً وانسداداً وموتاً.',
+        en: 'Swabs, needles and instruments are counted aloud with the circulating nurse before the operation, before closing a cavity, before skin closure and at the end. The count is recorded with signatures. A discrepancy stops closure until it is resolved and, if needed, an X-ray is taken. Never assume a missing swab will turn up; retained items cause abscess, obstruction and death. Bedside scenario: You are assisting in a hysterectomy. Before the operation, you count swabs, needles, and instruments aloud with the circulating nurse. During cavity closure, a discrepancy is found. You stop the closure, recount, and resolve the issue before proceeding. You document the count with signatures, checking patient safety.',
+        ar: 'تُعد المسحات والإبر والأدوات بصوت مسموع مع ممرضة الدوران قبل العملية وقبل إغلاق الجوف وقبل إغلاق الجلد وفي النهاية. ويُسجل العد بالتوقيعات. والاختلاف يوقف الإغلاق حتى يُحل وتُؤخذ صورة إن لزم. ولا تفترض أن مسحة مفقودة ستظهر فالأجسام المحتبسة تسبب خراجاً وانسداداً وموتاً. سيناريو سريري: أنت تساعد في عملية استئصال الرحم. قبل العملية، تقوم بعد الشاش والإبر والأدوات بصوت عالٍ مع الممرض الجوّال. أثناء إغلاق التجويف، يتم العثور على اختلاف. تتوقف عن الإغلاق، وتعيد العد، وتحل المشكلة قبل المتابعة. تقوم بتوثيق العد مع التوقيعات، مع دعم سلامة المريض.',
         kp: [
           'Count before, before cavity closure, before skin closure and at the end',
           'A discrepancy stops closure until resolved',
@@ -985,8 +990,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Anticipation and communication',
         tAr: 'التوقع والتواصل',
-        en: 'A good scrub nurse knows the operation and the surgeon preferences: which suture, which retractor, when the next instrument is needed. Watch the field rather than the clock, keep the instrument ready in the correct orientation, and warn early when a supply is running low. Speak up when something is wrong: a mislabelled syringe, a blunt needle or a patient who is not the one on the list.',
-        ar: 'ممرض الجراحة المعقم الجيد يعرف العملية وتفضيلات الجراح: أي خيط وأي مبعد ومتى تُحتاج الأداة التالية. وراقب الحقل لا الساعة وأبقِ الأداة جاهزة بالاتجاه الصحيح ونبّه مبكراً عند نقص المستلزم. وتحدث عند وجود خطأ: محقنة موسومة خطأ أو إبرة ثلمة أو مريض ليس المدرج.',
+        en: 'A good scrub nurse knows the operation and the surgeon preferences: which suture, which retractor, when the next instrument is needed. Watch the field rather than the clock, keep the instrument ready in the correct orientation, and warn early when a supply is running low. Speak up when something is wrong: a mislabelled syringe, a blunt needle or a patient who is not the one on the list. Bedside scenario: You are the scrub nurse for a hernia repair. Knowing the surgeon\'s preferences, you prepare the preferred suture and retractor. You notice a mislabelled syringe and immediately speak up, preventing a potential error. You keep an eye on the field, checking instruments are ready and supplies are sufficient, maintaining smooth communication throughout.',
+        ar: 'ممرض الجراحة المعقم الجيد يعرف العملية وتفضيلات الجراح: أي خيط وأي مبعد ومتى تُحتاج الأداة التالية. وراقب الحقل لا الساعة وأبقِ الأداة جاهزة بالاتجاه الصحيح ونبّه مبكراً عند نقص المستلزم. وتحدث عند وجود خطأ: محقنة موسومة خطأ أو إبرة ثلمة أو مريض ليس المدرج. سيناريو سريري: أنت الممرض المعقم المساعد في عملية إصلاح الفتق. مع معرفة تفضيلات الجراح، تقوم بتحضير الخيط الجراحي والمبعد المفضلين. تلاحظ حقنة غير موسومة بشكل صحيح وتتحدث على الفور، مما يمنع حدوث خطأ محتمل. تراقب الحقل، وتدعم جاهزية الأدوات وكفاية الإمدادات، مع الحفاظ على التواصل السلس طوال الوقت.',
         kp: [
           'Know the operation and the surgeon preferences',
           'Watch the field; keep instruments ready in the right orientation',
@@ -1015,8 +1020,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['A pack opened in front of you', 'A sterile glove that touched your unsterile gown', 'An instrument on the sterile trolley', 'A drape just placed'],
         oAr: ['طقم فُتح أمامك', 'قفاز معقم لامس روبك غير المعقم', 'أداة على العربة المعقمة', 'ملاءة وُضعت للتو'],
         c: 1,
-        e: 'Contact with unsterile material contaminates immediately.',
-        eAr: 'ملامسة مادة غير معقمة تلوث الحقل المعقم فوراً.',
+        e: 'Contact with unsterile material contaminates immediately. Sterile gloves must avoid contact with unsterile surfaces to maintain sterility.',
+        eAr: 'ملامسة مادة غير معقمة تلوث الحقل المعقم فوراً. القفازات المعقمة يجب أن تتجنب ملامسة الأسطح غير المعقمة للحفاظ على التعقيم.',
       },
       {
         q: 'A wet sterile drape should be:',
@@ -1024,8 +1029,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Left in place', 'Replaced, because moisture wicks bacteria', 'Dried with a sterile swab', 'Covered with another wet drape'],
         oAr: ['تُترك', 'تُستبدل لأن الرطوبة تنقل البكتيريا', 'تُجفف بمسحة معقمة', 'تُغطى بملاءة مبللة أخرى'],
         c: 1,
-        e: 'Strike-through contamination makes the field unsafe.',
-        eAr: 'التلوث بالنفاذ عبر القماش المبلل يجعل الحقل غير آمن.',
+        e: 'Strike-through contamination makes the field unsafe. Moisture can compromise the integrity of the sterile barrier.',
+        eAr: 'التلوث بالنفاذ عبر القماش المبلل يجعل الحقل غير آمن. الرطوبة قد تضعف سلامة الحاجز المعقم وتسمح بمرور الملوثات.',
       },
       {
         q: 'Surgical counts are performed:',
@@ -1042,8 +1047,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Close and check later', 'Stop closure and resolve the discrepancy, using X-ray if needed', 'Add a swab to the count', 'Ask the patient later'],
         oAr: ['الإغلاق والفحص لاحقاً', 'إيقاف الإغلاق وحل الاختلاف مع صورة إن لزم', 'إضافة مسحة للعد', 'سؤال المريض لاحقاً'],
         c: 1,
-        e: 'Closure waits until the count is reconciled.',
-        eAr: 'الإغلاق ينتظر حتى يُطابق العد ويُحل الاختلاف.',
+        e: 'Closure waits until the count is reconciled. Retained swabs can cause severe postoperative complications.',
+        eAr: 'الإغلاق ينتظر حتى يُطابق العد ويُحل الاختلاف. بقاء الشاش داخل الجسم يسبب مضاعفات خطيرة بعد العملية.',
       },
       {
         q: 'Once gowned and gloved, the scrub nurse keeps hands:',
@@ -1051,8 +1056,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['At sides', 'Above waist level and in view', 'In pockets', 'Below the sterile trolley'],
         oAr: ['على الجانبين', 'فوق الخصر وفي مجال الرؤية', 'في الجيوب', 'تحت العربة المعقمة'],
         c: 1,
-        e: 'Below waist level is outside the sterile field.',
-        eAr: 'ما تحت مستوى الخصر خارج الحقل المعقم ولا يُستخدم.',
+        e: 'Below waist level is outside the sterile field. Hands above waist and in view support they remain within the sterile field.',
+        eAr: 'ما تحت مستوى الخصر خارج الحقل المعقم ولا يُستخدم. وضع اليدين فوق الخصر وفي مجال الرؤية يدعم بقاءهما ضمن الحقل المعقم.',
       },
       {
         q: 'Anticipating the surgeon means:',
@@ -1060,8 +1065,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Waiting to be asked each time', 'Knowing the steps and having the next instrument ready', 'Talking during the operation', 'Leaving the theatre'],
         oAr: ['الانتظار للطلب كل مرة', 'معرفة الخطوات وتجهيز الأداة التالية', 'الكلام أثناء العملية', 'مغادرة الغرفة'],
         c: 1,
-        e: 'Anticipation shortens operating time and reduces errors.',
-        eAr: 'التوقع يقصر زمن العملية ويقلل الأخطاء الجراحية.',
+        e: 'Anticipation shortens operating time and reduces errors. Knowing the surgical steps streamlines instrument handover and enhances efficiency.',
+        eAr: 'التوقع يقصر زمن العملية ويقلل الأخطاء الجراحية. معرفة خطوات العملية يسهل تسليم الأدوات ويعزز كفاءة الفريق.',
       },
       {
         q: 'The scrub nurse notices a syringe label does not match its contents. The nurse should:',
@@ -1078,8 +1083,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Letting them lean over the field', 'Keeping them at a distance and not reaching across', 'Sharing instruments', 'Opening packs over the field'],
         oAr: ['السماح بالانحناء فوق الحقل', 'إبقاؤهم بعيداً وعدم المد عبر الحقل', 'مشاركة الأدوات', 'فتح الأطقم فوق الحقل'],
         c: 1,
-        e: 'Movement and reaching across the field spread contamination.',
-        eAr: 'الحركة والمد عبر الحقل ينشران التلوث الجرثومي.',
+        e: 'Movement and reaching across the field spread contamination. Staff not scrubbed for surgery carry skin flora that contaminate instruments and wounds when they reach across.',
+        eAr: 'الحركة والمد عبر الحقل ينشران التلوث الجرثومي. الموظفون غير المعقمين يحملون فلورا جلدية تلوث الأدوات والجروح عند مدهم عبر الحقل.',
       },
       {
         q: 'Why is the count recorded with signatures?',
@@ -1087,8 +1092,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['For decoration', 'To create accountability for a safety-critical check', 'To bill the patient', 'To shorten the operation'],
         oAr: ['للزينة', 'لخلق مساءلة عن فحص حرج للسلامة', 'لفاتورة المريض', 'لتقصير العملية'],
         c: 1,
-        e: 'Named responsibility makes the check real and auditable.',
-        eAr: 'المسؤولية المسماة تجعل الفحص حقيقياً قابلاً للتدقيق.',
+        e: 'Named responsibility makes the check real and auditable. Signatures enforce individual responsibility, reducing errors and ensuring compliance with safety protocols.',
+        eAr: 'المسؤولية المسماة تجعل الفحص حقيقياً قابلاً للتدقيق. التوقيعات تفرض المسؤولية الفردية، مما يقلل الأخطاء ويدعم الامتثال لبروتوكولات السلامة.',
       },
       {
         q: 'The scrub nurse notices the patient wristband name differs from the list. The nurse should:',
@@ -1096,8 +1101,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Proceed', 'Stop and raise it immediately with the team', 'Change the wristband', 'Ask the family to confirm later'],
         oAr: ['المضي', 'التوقف وإثارتها فوراً مع الفريق', 'تغيير السوار', 'سؤال الأسرة لاحقاً'],
         c: 1,
-        e: 'Identity discrepancy is a stop-the-line event.',
-        eAr: 'اختلاف الهوية حدث يوقف العمل حتى يُحل كاملاً.',
+        e: 'Identity discrepancy is a stop-the-line event. Proceeding without verification risks wrong-site surgery, a critical patient safety hazard.',
+        eAr: 'اختلاف الهوية حدث يوقف العمل حتى يُحل كاملاً. المتابعة دون التحقق تعرض لخطر الجراحة في الموقع الخطأ، وهي خطر جسيم على سلامة المريض.',
       },
       {
         q: 'Which instrument handling reduces injury risk?',
@@ -1120,8 +1125,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The role',
         tAr: 'دور ممرضة الدوران',
-        en: 'The circulating nurse stays unsterile and manages the room. That means documentation, supplies, positioning, counts with the scrub nurse, specimen handling, communication with the ward and family, and being the patient advocate while the patient cannot speak. The circulating nurse is the only person in the room whose attention can be on the whole picture rather than the wound.',
-        ar: 'تبقى ممرضة الدوران غير معقمة وتدير الغرفة. وهذا يعني التوثيق والمستلزمات ووضع المريض والعد مع ممرضة المعقم والتعامل مع العينات والتواصل مع القسم والأسرة والدفاع عن المريض بينما لا يستطيع الكلام. وهي الشخص الوحيد في الغرفة الذي يمكن أن تكون انتباهه على الصورة كلها لا على الجرح فقط.',
+        en: 'The circulating nurse stays unsterile and manages the room. That means documentation, supplies, positioning, counts with the scrub nurse, specimen handling, communication with the ward and family, and being the patient advocate while the patient cannot speak. The circulating nurse is the only person in the room whose attention can be on the whole picture rather than the wound. Bedside scenario: You notice the patient\'s blood pressure cuff is deflating mid-surgery. As the circulating nurse, you pause documentation to check the monitor, escalate to the anaesthetist, then fetch a new cuff. You check the patient\'s arm is repositioned safely before resuming your paperwork, demonstrating how you manage the room while advocating for the patient\'s safety.',
+        ar: 'تبقى ممرضة الدوران غير معقمة وتدير الغرفة. وهذا يعني التوثيق والمستلزمات ووضع المريض والعد مع ممرضة المعقم والتعامل مع العينات والتواصل مع القسم والأسرة والدفاع عن المريض بينما لا يستطيع الكلام. وهي الشخص الوحيد في الغرفة الذي يمكن أن تكون انتباهه على الصورة كلها لا على الجرح فقط. سيناريو سريري: تلاحظ أن كمّ قياس ضغط الدم يفرغ من الهواء أثناء العملية. بصفتك الممرض الجوّال، تتوقف عن التوثيق للتحقق من الشاشة، وتصعد الأمر إلى طبيب التخدير، ثم تجلب جهازًا جديدًا. تدعم إعادة وضع ذراع المريض بشكل آمن قبل استئناف عملك الورقي، مما يدل على كيفية إدارة الغرفة مع الدفاع عن سلامة المريض.',
         kp: [
           'Unsterile role managing the room',
           'Documentation, supplies, positioning, counts, specimens',
@@ -1136,8 +1141,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Positioning and pressure care',
         tAr: 'الوضع ورعاية الضغط',
-        en: 'Anaesthetised patients cannot complain. Position with the whole team, protect pressure points, keep the arms within 90 degrees of abduction to protect the brachial plexus, pad the eyes closed to prevent corneal injury, and avoid pressure on the ears and heels. Check that no tube, line or finger is trapped under the patient. A nerve injury from positioning lasts a lifetime and is preventable.',
-        ar: 'المرضى المخدرون لا يشكون. ضع المريض مع الفريق كله واحمِ نقاط الضغط وأبقِ الذراعين داخل 90 درجة من التبعيد لحماية الضفيرة العضدية وأغلق العينين بضماد لمنع إصابة القرنية وتجنب الضغط على الأذنين والكعبين. وتأكد من عدم احتباس أنبوب أو خط أو إصبع تحت المريض. وإصابة العصب من الوضع تدوم مدى الحياة ويمكن منعها.',
+        en: 'Anaesthetised patients cannot complain. Position with the whole team, protect pressure points, keep the arms within 90 degrees of abduction to protect the brachial plexus, pad the eyes closed to prevent corneal injury, and avoid pressure on the ears and heels. Check that no tube, line or finger is trapped under the patient. A nerve injury from positioning lasts a lifetime and is preventable. Bedside scenario: During positioning, you see a tube partially trapped under the patient\'s back. You stop the team, check the tube is safely removed, and check for any pressure points. Once the patient is stable, you document the issue and confirm eye padding is in place.',
+        ar: 'المرضى المخدرون لا يشكون. ضع المريض مع الفريق كله واحمِ نقاط الضغط وأبقِ الذراعين داخل 90 درجة من التبعيد لحماية الضفيرة العضدية وأغلق العينين بضماد لمنع إصابة القرنية وتجنب الضغط على الأذنين والكعبين. وتأكد من عدم احتباس أنبوب أو خط أو إصبع تحت المريض. وإصابة العصب من الوضع تدوم مدى الحياة ويمكن منعها. سيناريو سريري: أثناء التموضع، تلاحظ أن أنبوبًا عالق جزئيًا تحت ظهر المريض. توقف الفريق، وتتأكد من إزالة الأنبوب بأمان، وتتحقق من نقاط الضغط. بمجرد استقرار المريض، تقوم بتوثيق المشكلة والتأكد من وجود حشوة العين في مكانها.',
         kp: [
           'Protect pressure points and keep arms within 90 degrees',
           'Close and pad the eyes; protect ears and heels',
@@ -1152,8 +1157,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Specimens and documentation',
         tAr: 'العينات والتوثيق',
-        en: 'Specimens are patient identity: label them at the bedside, in the room, immediately, with the patient identifiers, the site, the specimen type and the time. Never pre-label and never label away from the patient. Record implants, lot numbers and prostheses. Document the intraoperative period in real time: position, skin preparation, tourniquet times, implants, counts, specimens and any event that could matter later.',
-        ar: 'العينات هي هوية المريض: وسمها عند السرير وفي الغرفة وفوراً بمعرفات المريض والموقع ونوع العينة والوقت. ولا توسم مسبقاً ولا توسم بعيداً عن المريض. وسجل الغرسات وأرقام التشغيلات والأطراف. ووثّق الفترة داخل العملية فوراً: الوضع وتحضير الجلد وأوقات الرقابة والغرسات والعد والعينات وأي حدث قد يهم لاحقاً.',
+        en: 'Specimens are patient identity: label them at the bedside, in the room, immediately, with the patient identifiers, the site, the specimen type and the time. Never pre-label and never label away from the patient. Record implants, lot numbers and prostheses. Document the intraoperative period in real time: position, skin preparation, tourniquet times, implants, counts, specimens and any event that could matter later. Bedside scenario: A specimen is handed to you without proper labeling. You keep it with the team and have it labelled immediately in theatre, confirming patient identifiers, site, type and time with the scrub nurse before it leaves the room. After checking accuracy, you document the specimen and record the implant details in real time.',
+        ar: 'العينات هي هوية المريض: وسمها عند السرير وفي الغرفة وفوراً بمعرفات المريض والموقع ونوع العينة والوقت. ولا توسم مسبقاً ولا توسم بعيداً عن المريض. وسجل الغرسات وأرقام التشغيلات والأطراف. ووثّق الفترة داخل العملية فوراً: الوضع وتحضير الجلد وأوقات الرقابة والغرسات والعد والعينات وأي حدث قد يهم لاحقاً. سيناريو سريري: يتم تسليمك عينة دون تسميات مناسبة. تحتفظ بها مع الفريق وتطلب تسميتها فورًا في غرفة العمليات، وتؤكد مع الممرض المعقم المساعد على محددات المريض والموقع والنوع والوقت قبل خروجها من الغرفة. بعد التحقق من الدقة، توثق العينة وتسجل تفاصيل الزرع في الوقت الفعلي.',
         kp: [
           'Label specimens at the bedside, immediately, never in advance',
           'Record implants and lot numbers',
@@ -1168,8 +1173,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Traffic, temperature and teamwork',
         tAr: 'الحركة والحرارة والفريق',
-        en: 'Movement spreads bacteria: keep doors closed, limit traffic, and question anyone entering without a reason. Monitor room temperature, warming devices and fluid warmers to prevent hypothermia, which increases infection, bleeding and cardiac events. Speak up about breaks in technique, a missing consent, a count discrepancy or a patient who is deteriorating. The circulating nurse is the team memory and the patient voice.',
-        ar: 'الحركة تنشر البكتيريا: أغلق الأبواب وحد الحركة واسأل أي داخل بلا سبب. وراقب حرارة الغرفة وأجهزة التدفئة ومدفئات السوائل لمنع انخفاض الحرارة الذي يزيد العدوى والنزف وأحداث القلب. وتحدث عن أي خرق للتقنية أو موافقة ناقصة أو اختلاف عد أو مريض متدهور. وممرضة الدوران ذاكرة الفريق وصوت المريض.',
+        en: 'Movement spreads bacteria: keep doors closed, limit traffic, and question anyone entering without a reason. Monitor room temperature, warming devices and fluid warmers to prevent hypothermia, which increases infection, bleeding and cardiac events. Speak up about breaks in technique, a missing consent, a count discrepancy or a patient who is deteriorating. The circulating nurse is the team memory and the patient voice. Bedside scenario: You notice the room temperature dropping and the patient shivering. You immediately activate warming devices, check fluids are warmed, and document the intervention. You also question a visitor entering without a reason, maintaining a sterile environment and patient safety.',
+        ar: 'الحركة تنشر البكتيريا: أغلق الأبواب وحد الحركة واسأل أي داخل بلا سبب. وراقب حرارة الغرفة وأجهزة التدفئة ومدفئات السوائل لمنع انخفاض الحرارة الذي يزيد العدوى والنزف وأحداث القلب. وتحدث عن أي خرق للتقنية أو موافقة ناقصة أو اختلاف عد أو مريض متدهور. وممرضة الدوران ذاكرة الفريق وصوت المريض. سيناريو سريري: تلاحظ انخفاض درجة حرارة الغرفة وارتعاش المريض. تقوم على الفور بتشغيل أجهزة التدفئة، والتأكد من تدفئة السوائل، وتوثيق التدخل. كما تستفسر عن زائر يدخل دون سبب، للحفاظ على بيئة معقمة وسلامة المريض.',
         kp: [
           'Limit traffic and keep doors closed',
           'Prevent hypothermia with warming devices and fluids',
@@ -1225,8 +1230,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Before the operation starts', 'At the bedside, immediately, with patient identifiers', 'At the end of the shift', 'In the laboratory'],
         oAr: ['قبل بدء العملية', 'عند السرير وفوراً بمعرفات المريض', 'في نهاية الوردية', 'في المختبر'],
         c: 1,
-        e: 'Immediate bedside labelling prevents specimen mix-ups.',
-        eAr: 'الوسم الفوري عند سرير المريض يمنع اختلاط العينات. والوسم المتأخر يقبل الخطأ.',
+        e: 'Immediate bedside labelling prevents specimen mix-ups. Delayed labelling risks specimen mix-ups, compromising patient safety and diagnostic accuracy.',
+        eAr: 'الوسم الفوري عند سرير المريض يمنع اختلاط العينات. والوسم المتأخر يقبل الخطأ. التأخر في الوسم يخاطر باختلاط العينات، مما يهدد سلامة المريض ودقة التشخيص.',
       },
       {
         q: 'Pre-labelling specimen containers is unsafe because:',
@@ -1243,8 +1248,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Keeping theatre doors open', 'Limiting traffic and keeping doors closed', 'More staff in theatre', 'Removing caps'],
         oAr: ['إبقاء الأبواب مفتوحة', 'تقليل الحركة وإغلاق الأبواب', 'مزيد من العاملين', 'إزالة الأغطية'],
         c: 1,
-        e: 'Airborne organisms rise with movement and door openings.',
-        eAr: 'الكائنات المحمولة جواً تزيد بالحركة وفتح الأبواب.',
+        e: 'Airborne organisms rise with movement and door openings. Limiting traffic and door openings maintains a stable, clean environment, reducing airborne contamination.',
+        eAr: 'الكائنات المحمولة جواً تزيد بالحركة وفتح الأبواب. تقليل الحركة وإغلاق الأبواب يحافظ على بيئة مستقرة ونظيفة، مما يقلل التلوث المحمول جواً.',
       },
       {
         q: 'Intraoperative hypothermia increases:',
@@ -1261,8 +1266,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['It affects billing', 'Prolonged ischaemia causes nerve and muscle injury', 'It is optional', 'The surgeon likes records'],
         oAr: ['يؤثر على الفاتورة', 'نقص الإرواء المطول يسبب إصابة عصب وعضلة', 'اختياري', 'الجراح يحب السجلات'],
         c: 1,
-        e: 'Documented inflation and deflation times guide safe limits.',
-        eAr: 'أوقات النفخ والتفريغ الموثقة توجه الحدود الآمنة.',
+        e: 'Documented inflation and deflation times guide safe limits. Prolonged ischaemia from tourniquet use causes irreversible nerve and muscle damage if not monitored.',
+        eAr: 'أوقات النفخ والتفريغ الموثقة توجه الحدود الآمنة. الإقفار المطول من استخدام الرباط الضاغط يسبب ضرراً عصبياً وعضلياً لا رجعة فيه إذا لم يتم رصده.',
       },
       {
         q: 'The circulating nurse notices a colleague leave the room without a cap. The best action is:',
@@ -1270,8 +1275,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Ignore it', 'Ask them to put on a cap before re-entering', 'Report them after the case', 'Close the door only'],
         oAr: ['إغفالها', 'طلب وضع غطاء قبل الدخول مجدداً', 'الإبلاغ بعد الحالة', 'إغلاق الباب فقط'],
         c: 1,
-        e: 'Immediate, respectful correction protects the patient now.',
-        eAr: 'التصحيح الفوري المحترم يحمي المريض الآن ويحفظ الفريق.',
+        e: 'Immediate, respectful correction protects the patient now. Allowing re-entry without a cap compromises the sterile field, increasing infection risk.',
+        eAr: 'التصحيح الفوري المحترم يحمي المريض الآن ويحفظ الفريق. السماح بإعادة الدخول دون غطاء رأس يهدد الحقل المعقم، مما يزيد خطر العدوى.',
       },
       {
         q: 'The circulating nurse is the patient advocate, meaning:',
@@ -1303,8 +1308,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'How surgical site infection happens',
         tAr: 'كيف تحدث عدوى موقع الجراحة',
-        en: 'Surgical site infection comes from the patient own skin flora, from the team hands and equipment, and from the air. It is prevented in layers: treat remote infection first, control glucose, stop smoking, decolonise with chlorhexidine where indicated, give the right antibiotic at the right time, keep the patient warm and oxygenated, and handle tissue gently. Each layer removes some risk; none removes all of it.',
-        ar: 'عدوى موقع الجراحة تأتي من نبيت جلد المريض ومن أيدي الفريق والمعدات ومن الهواء. وتُمنع بطبقات: عالج العدوى البعيدة أولاً واضبط السكر وأوقف التدخين وأزل الاستيطان بالكلورهيكسيدين حيث يُستطب وأعطِ المضاد الحيوي الصحيح في الوقت الصحيح وأبقِ المريض دافئاً مؤكسجاً وتعامل مع الأنسجة بلطف. كل طبقة تزيل بعض الخطر ولا طبقة تزيله كله.',
+        en: 'Surgical site infection comes from the patient own skin flora, from the team hands and equipment, and from the air. It is prevented in layers: treat remote infection first, control glucose, stop smoking, decolonise with chlorhexidine where indicated, give the right antibiotic at the right time, keep the patient warm and oxygenated, and handle tissue gently. Each layer removes some risk; none removes all of it. Bedside scenario: You notice a patient\'s glucose levels are elevated pre-surgery. You assess for signs of infection and escalate concerns to the surgeon, emphasizing the risk of surgical site infection. After documentation, you teach the patient about the importance of glucose control and smoking cessation in reducing infection risk.',
+        ar: 'عدوى موقع الجراحة تأتي من نبيت جلد المريض ومن أيدي الفريق والمعدات ومن الهواء. وتُمنع بطبقات: عالج العدوى البعيدة أولاً واضبط السكر وأوقف التدخين وأزل الاستيطان بالكلورهيكسيدين حيث يُستطب وأعطِ المضاد الحيوي الصحيح في الوقت الصحيح وأبقِ المريض دافئاً مؤكسجاً وتعامل مع الأنسجة بلطف. كل طبقة تزيل بعض الخطر ولا طبقة تزيله كله. سيناريو سريري: تلاحظ ارتفاع مستويات الجلوكوز لدى المريض قبل الجراحة. تقيم علامات العدوى وتصعد المخاوف إلى الجراح، مع التأكيد على خطر العدوى في موقع الجراحة. بعد التوثيق، تعلم المريض أهمية التحكم في الجلوكوز والإقلاع عن التدخين في تقليل خطر العدوى.',
         kp: [
           'Sources: patient skin flora, team hands, equipment and air',
           'Layered prevention: treat infection, glucose, smoking, decolonisation',
@@ -1319,8 +1324,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Prophylactic antibiotics',
         tAr: 'المضادات الحيوية الوقائية',
-        en: 'Prophylaxis is not treatment: it covers the incision during the operation. Give it within 60 minutes before incision, or within 120 minutes for vancomycin and fluoroquinolones, and re-dose during long operations or major blood loss. Confirm the allergy history first, because a wrong antibiotic is a direct harm. Stop prophylaxis after 24 hours; longer courses do not prevent infection and breed resistance.',
-        ar: 'الوقاية ليست علاجاً: فهي تغطي الشق أثناء العملية. أعطِها خلال 60 دقيقة قبل الشق أو 120 دقيقة للفانكومايسين والفلوروكينولونات وأعد الجرعة في العمليات الطويلة أو فقد الدم الكبير. وأكد تاريخ الحساسية أولاً فالمضاد الخطأ ضرر مباشر. وأوقف الوقاية بعد 24 ساعة فالمدد الأطول لا تمنع العدوى وتولّد مقاومة.',
+        en: 'Prophylaxis is not treatment: it covers the incision during the operation. Give it within 60 minutes before incision, or within 120 minutes for vancomycin and fluoroquinolones, and re-dose during long operations or major blood loss. Confirm the allergy history first, because a wrong antibiotic is a direct harm. Stop prophylaxis after 24 hours; longer courses do not prevent infection and breed resistance. Bedside scenario: You prepare to administer prophylactic antibiotics to a patient scheduled for surgery. You confirm the allergy history and check the antibiotic is given within the appropriate time frame before the incision. You document the administration and teach the patient why timely antibiotic use is crucial for preventing infection.',
+        ar: 'الوقاية ليست علاجاً: فهي تغطي الشق أثناء العملية. أعطِها خلال 60 دقيقة قبل الشق أو 120 دقيقة للفانكومايسين والفلوروكينولونات وأعد الجرعة في العمليات الطويلة أو فقد الدم الكبير. وأكد تاريخ الحساسية أولاً فالمضاد الخطأ ضرر مباشر. وأوقف الوقاية بعد 24 ساعة فالمدد الأطول لا تمنع العدوى وتولّد مقاومة. سيناريو سريري: تستعد لإعطاء المضادات الحيوية الوقائية لمريض مقرر له جراحة. تؤكد تاريخ الحساسية وتدعم إعطاء المضاد الحيوي ضمن الإطار الزمني المناسب قبل الشق الجراحي. توثق الإعطاء وتعلم المريض سبب أهمية استخدام المضادات الحيوية في الوقت المناسب للوقاية من العدوى.',
         kp: [
           'Give within 60 minutes before incision (120 for vancomycin)',
           'Re-dose in long surgery or major blood loss',
@@ -1335,8 +1340,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Asepsis in practice',
         tAr: 'التعقيم في الممارسة',
-        en: 'Hand hygiene is the single most effective measure. Surgical hand antisepsis, sterile gowns and gloves, caps and masks, and correct draping create the field. Keep the field dry, replace strike-through drapes, and separate clean from contaminated instruments. Double-glove for high-risk cases and change gloves after suspected perforation. Follow the local protocol for skin antisepsis and let it dry before draping.',
-        ar: 'نظافة اليدين أنجع إجراء منفرد. وفرك اليدين الجراحي والروب والقفازات المعقمة والأغطية والكمامات والتغطية الصحيحة تصنع الحقل. وأبقِ الحقل جافاً واستبدل الملاءات المنفذة وافصل الأدوات النظيفة عن الملوثة. وارتدِ قفازين في الحالات عالية الخطورة وغيّر القفازات بعد الشك في ثقبها. واتبع البروتوكول المحلي لمطهر الجلد واتركه يجف قبل التغطية.',
+        en: 'Hand hygiene is the single most effective measure. Surgical hand antisepsis, sterile gowns and gloves, caps and masks, and correct draping create the field. Keep the field dry, replace strike-through drapes, and separate clean from contaminated instruments. Double-glove for high-risk cases and change gloves after suspected perforation. Follow the local protocol for skin antisepsis and let it dry before draping. Bedside scenario: During a surgical procedure, you notice a strike-through on the drape. You immediately replace the drape to maintain a sterile field and assess for any contamination. After the procedure, you document the incident and coordinate with the team to review aseptic practices.',
+        ar: 'نظافة اليدين أنجع إجراء منفرد. وفرك اليدين الجراحي والروب والقفازات المعقمة والأغطية والكمامات والتغطية الصحيحة تصنع الحقل. وأبقِ الحقل جافاً واستبدل الملاءات المنفذة وافصل الأدوات النظيفة عن الملوثة. وارتدِ قفازين في الحالات عالية الخطورة وغيّر القفازات بعد الشك في ثقبها. واتبع البروتوكول المحلي لمطهر الجلد واتركه يجف قبل التغطية. سيناريو سريري: أثناء عملية جراحية، تلاحظ تسرباً عبر الغطاء الجراحي. تستبدل الغطاء على الفور للحفاظ على مجال معقم وتقييم أي تلوث. بعد الإجراء، توثق الحادث وتنسق مع الفريق لمراجعة ممارسات التعقيم.',
         kp: [
           'Hand hygiene is the most effective single measure',
           'Keep the field dry; replace strike-through drapes',
@@ -1351,8 +1356,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The WHO checklist as a safety net',
         tAr: 'قائمة منظمة الصحة كشبكة أمان',
-        en: 'The checklist works only if it is used as a conversation, not a tick-box. Sign in confirms identity, site, consent, allergies and anaesthetic risk. Time out pauses the room: patient, procedure, site, imaging, antibiotics, blood loss expectation, sterility and equipment problems. Sign out confirms counts, specimens, equipment problems and the recovery plan. Speaking up is expected, not brave.',
-        ar: 'قائمة التحقق تعمل فقط إن استُخدمت كحوار لا كصندوق علامات. فالتسجيل يؤكد الهوية والموقع والموافقة والحساسية وخطر التخدير. والتوقف يوقف الغرفة: المريض والإجراء والموقع والتصوير والمضادات وفقد الدم المتوقع والتعقيم ومشكلات المعدات. والخروج يؤكد العد والعينات ومشكلات المعدات وخطة الإفاقة. والتحدث متوقع لا شجاعة.',
+        en: 'The checklist works only if it is used as a conversation, not a tick-box. Sign in confirms identity, site, consent, allergies and anaesthetic risk. Time out pauses the room: patient, procedure, site, imaging, antibiotics, blood loss expectation, sterility and equipment problems. Sign out confirms counts, specimens, equipment problems and the recovery plan. Speaking up is expected, not brave. Bedside scenario: You lead the time-out conversation before the incision, checking all team members confirm the patient\'s identity, procedure, and site. You encourage speaking up about any concerns, such as equipment issues. After the procedure, you document the conversation and teach the team the importance of using the checklist as a safety net.',
+        ar: 'قائمة التحقق تعمل فقط إن استُخدمت كحوار لا كصندوق علامات. فالتسجيل يؤكد الهوية والموقع والموافقة والحساسية وخطر التخدير. والتوقف يوقف الغرفة: المريض والإجراء والموقع والتصوير والمضادات وفقد الدم المتوقع والتعقيم ومشكلات المعدات. والخروج يؤكد العد والعينات ومشكلات المعدات وخطة الإفاقة. والتحدث متوقع لا شجاعة. سيناريو سريري: تقود محادثة التوقف المؤقت قبل الشق الجراحي، وتتأكد من أن جميع أعضاء الفريق يؤكدون هوية المريض والإجراء والموقع. تشجع على التعبير عن أي مخاوف، مثل مشاكل المعدات. بعد الإجراء، توثق المحادثة وتعلم الفريق أهمية استخدام القائمة المرجعية كشبكة أمان.',
         kp: [
           'Use it as a conversation, not a tick-box',
           'Sign in, time out and sign out each cover specific items',
@@ -1381,8 +1386,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['The night before', 'Within 60 minutes before incision', 'After skin closure', 'For 7 days'],
         oAr: ['الليلة السابقة', 'خلال 60 دقيقة قبل الشق', 'بعد إغلاق الجلد', 'لمدة 7 أيام'],
         c: 1,
-        e: 'Tissue levels must be adequate at the moment of incision.',
-        eAr: 'يجب أن تكون مستويات النسيج كافية لحظة الشق الجراحي.',
+        e: 'Tissue levels must be adequate at the moment of incision. Administering antibiotics too early reduces efficacy, while too late fails to prevent initial contamination.',
+        eAr: 'يجب أن تكون مستويات النسيج كافية لحظة الشق الجراحي. إعطاء المضادات الحيوية مبكراً جداً يقلل الفعالية، بينما إعطاؤها متأخراً يفشل في منع التلوث الأولي.',
       },
       {
         q: 'Surgical prophylaxis is usually stopped after:',
@@ -1408,8 +1413,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['It is sterile', 'Moisture has passed through, making it contaminated', 'It is too small', 'It is disposable'],
         oAr: ['أنها معقمة', 'نفاذ الرطوبة عبرها فصارت ملوثة', 'أنها صغيرة', 'أنها للاستعمال مرة'],
         c: 1,
-        e: 'Fluid carries bacteria through the fabric to the wound.',
-        eAr: 'السائل ينقل البكتيريا عبر القماش المبلل إلى الجرح. فالحقل المبلل يُستبدل قبل الاستمرار.',
+        e: 'Fluid carries bacteria through the fabric to the wound. Moisture indicates fluid has passed through, potentially carrying bacteria to the wound.',
+        eAr: 'السائل ينقل البكتيريا عبر القماش المبلل إلى الجرح. فالحقل المبلل يُستبدل قبل الاستمرار. الرطوبة تدل على مرور السائل عبر القماش، مما قد ينقل البكتيريا إلى الجرح.',
       },
       {
         q: 'Chlorhexidine-alcohol skin antisepsis must be allowed to:',
@@ -1426,8 +1431,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Well-controlled hypertension', 'Poorly controlled diabetes', 'Mild anxiety', 'Use of glasses'],
         oAr: ['ضغط مضبوط', 'سكري غير مضبوط', 'قلق خفيف', 'استخدام نظارة'],
         c: 1,
-        e: 'Hyperglycaemia impairs neutrophil function and healing.',
-        eAr: 'فرط السكر يضعف وظيفة العدلات ويؤخر التئام الجرح. وضبط السكر جزء من الوقاية من العدوى.',
+        e: 'Hyperglycaemia impairs neutrophil function and healing. Poor diabetes control elevates blood glucose, impairing immune response and wound healing.',
+        eAr: 'فرط السكر يضعف وظيفة العدلات ويؤخر التئام الجرح. وضبط السكر جزء من الوقاية من العدوى. ضعف ضبط السكري يرفع السكر في الدم، مما يضعف الاستجابة المناعية والتئام الجرح.',
       },
       {
         q: 'The time out pauses the team to confirm:',
@@ -1444,8 +1449,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['All minor cases', 'High-risk cases with sharp bone or high blood loss', 'Cases without instruments', 'Never'],
         oAr: ['كل الحالات البسيطة', 'الحالات عالية الخطورة بعظم حاد أو فقد دم كبير', 'الحالات بلا أدوات', 'أبداً'],
         c: 1,
-        e: 'Double-gloving reduces perforation and blood exposure risk.',
-        eAr: 'القفازان يقللان خطر ثقب القفاز والتعرض للدم. وتُستبدل القفازات المثقوبة فوراً.',
+        e: 'Double-gloving reduces perforation and blood exposure risk. High-risk cases involve greater exposure to sharp objects and blood, increasing perforation risk.',
+        eAr: 'القفازان يقللان خطر ثقب القفاز والتعرض للدم. وتُستبدل القفازات المثقوبة فوراً. الحالات عالية الخطورة تزيد التعرض للأدوات الحادة والدم، مما يرفع خطر ثقب القفاز.',
       },
       {
         q: 'A nurse notices the antibiotic was not given before incision. The correct action is:',
@@ -1486,8 +1491,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The first ten minutes',
         tAr: 'الدقائق العشر الأولى',
-        en: 'Every patient arriving in recovery is assessed the same way, in the same order: airway, breathing, circulation, consciousness, then the surgical site, drains, lines and pain. Handover from the anaesthetist covers drugs, airway management, fluids, blood loss, allergies and complications. Oxygen is applied, monitoring attached, and the patient is never left alone until criteria are met.',
-        ar: 'كل مريض يصل للإنعاش يُقيَّم بالطريقة نفسها وبالترتيب نفسه: المجرى والتنفس والدورة والوعي ثم موقع الجراحة والمصارف والخطوط والألم. والتسليم من طبيب التخدير يغطي الأدوية وإدارة المجرى والسوائل وفقد الدم والحساسية والمضاعفات. ويُطبق الأكسجين وتُوصل المراقبة ولا يُترك المريض وحده حتى تتحقق المعايير.',
+        en: 'Every patient arriving in recovery is assessed the same way, in the same order: airway, breathing, circulation, consciousness, then the surgical site, drains, lines and pain. Handover from the anaesthetist covers drugs, airway management, fluids, blood loss, allergies and complications. Oxygen is applied, monitoring attached, and the patient is never left alone until criteria are met. Bedside scenario: You receive a patient from theatre, and the anaesthetist hands over details of a difficult airway, significant blood loss, and opioid use. You apply oxygen, attach monitors, and assess airway, breathing, circulation, and consciousness before checking the surgical site and drains. You stay with the patient, reassessing until all criteria are met and the patient is stable.',
+        ar: 'كل مريض يصل للإنعاش يُقيَّم بالطريقة نفسها وبالترتيب نفسه: المجرى والتنفس والدورة والوعي ثم موقع الجراحة والمصارف والخطوط والألم. والتسليم من طبيب التخدير يغطي الأدوية وإدارة المجرى والسوائل وفقد الدم والحساسية والمضاعفات. ويُطبق الأكسجين وتُوصل المراقبة ولا يُترك المريض وحده حتى تتحقق المعايير. سيناريو سريري: تستقبل مريضًا من غرفة العمليات، ويقدم لك طبيب التخدير تفاصيل عن صعوبة في مجرى الهواء، وفقدان دم كبير، واستخدام الأفيونيات. تقوم بتوصيل الأكسجين، وربط أجهزة المراقبة، وتقييم مجرى الهواء، والتنفس، والدورة الدموية، والوعي قبل فحص موقع الجراحة والصرف. تبقى مع المريض، وتعيد التقييم حتى يتم استيفاء جميع المعايير واستقرار المريض.',
         kp: [
           'Airway, breathing, circulation, consciousness, then site, drains, pain',
           'Structured anaesthetic handover',
@@ -1502,8 +1507,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Airway and breathing in recovery',
         tAr: 'المجرى والتنفس في الإنعاش',
-        en: 'The tongue falls back in the sedated patient; reposition, chin lift or a jaw thrust, and use an airway adjunct if needed. Listen for stridor, which suggests laryngospasm and needs immediate call for help, suction and positive pressure. Watch the respiratory rate, depth and oxygen saturation continuously: opioids and residual anaesthetic depress breathing, and hypoventilation shows as a rising carbon dioxide before desaturation.',
-        ar: 'يرتخي اللسان في المريض المهدأ فأعد الوضع وارفع الذقن أو ادفع الفك واستخدم معيناً للمجرى عند الحاجة. واستمع للصفير الشهيقي الذي يوحي بتشنج الحنجرة ويستدعي طلب المساعدة فوراً والشفط والضغط الموجب. وراقب معدل التنفس وعمقه والتشبع باستمرار: فالأفيونات وبقايا التخدير تكبت التنفس ونقص التهوية يظهر بارتفاع ثاني أكسيد الكربون قبل هبوط التشبع.',
+        en: 'The tongue falls back in the sedated patient; reposition, chin lift or a jaw thrust, and use an airway adjunct if needed. Listen for stridor, which suggests laryngospasm and needs immediate call for help, suction and positive pressure. Watch the respiratory rate, depth and oxygen saturation continuously: opioids and residual anaesthetic depress breathing, and hypoventilation shows as a rising carbon dioxide before desaturation. Bedside scenario: You notice a sedated patient\'s oxygen saturation dropping, with audible stridor. You immediately call for help, apply a chin lift and airway adjunct, and prepare suction and positive pressure ventilation. You monitor respiratory rate and depth, knowing opioids can depress breathing and cause hypoventilation before desaturation.',
+        ar: 'يرتخي اللسان في المريض المهدأ فأعد الوضع وارفع الذقن أو ادفع الفك واستخدم معيناً للمجرى عند الحاجة. واستمع للصفير الشهيقي الذي يوحي بتشنج الحنجرة ويستدعي طلب المساعدة فوراً والشفط والضغط الموجب. وراقب معدل التنفس وعمقه والتشبع باستمرار: فالأفيونات وبقايا التخدير تكبت التنفس ونقص التهوية يظهر بارتفاع ثاني أكسيد الكربون قبل هبوط التشبع. سيناريو سريري: تلاحظ انخفاض تشبع الأكسجين لدى مريض مخدر مع وجود صرير مسموع. تطلب المساعدة فورًا، وتطبق رفع الذقن ودعامة مجرى الهواء، وتجهز الشفط والتهوية بالضغط الإيجابي. تراقب معدل وعمق التنفس، مع معرفة أن الأفيونيات يمكن أن تثبط التنفس وتسبب نقص التهوية قبل انخفاض تشبع الأكسجين.',
         kp: [
           'Reposition, chin lift, jaw thrust, airway adjunct',
           'Stridor means laryngospasm: call for help, suction, positive pressure',
@@ -1518,8 +1523,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Circulation, drains and the wound',
         tAr: 'الدورة والمصارف والجرح',
-        en: 'Check pulse, blood pressure, capillary refill and urine output. Look at the wound and drains every 15 minutes: a drain filling fast with fresh blood, a distended abdomen, a tense swelling or a falling blood pressure with tachycardia means bleeding until proven otherwise. Report it immediately; do not adjust the drain or press on a swollen site without surgical advice.',
-        ar: 'افحص النبض والضغط وإعادة الامتلاء الشعري وإدرار البول. وانظر للجرح والمصارف كل 15 دقيقة: فمصرف يمتلئ سريعاً بدم طازج أو بطن منتفخ أو تورم متوتر أو هبوط ضغط مع تسرع يعني نزفاً حتى يثبت العكس. وأبلغ فوراً ولا تعدل المصرف ولا تضغط على موقع متورم دون مشورة جراحية.',
+        en: 'Check pulse, blood pressure, capillary refill and urine output. Look at the wound and drains every 15 minutes: a drain filling fast with fresh blood, a distended abdomen, a tense swelling or a falling blood pressure with tachycardia means bleeding until proven otherwise. Report it immediately; do not adjust the drain or press on a swollen site without surgical advice. Bedside scenario: You assess a post-abdominal surgery patient and notice a drain filling rapidly with fresh blood, accompanied by tachycardia and falling blood pressure. You immediately report this to the surgical team, without adjusting the drain or pressing on the swollen site. You continue monitoring pulse, capillary refill, and urine output while awaiting further instructions.',
+        ar: 'افحص النبض والضغط وإعادة الامتلاء الشعري وإدرار البول. وانظر للجرح والمصارف كل 15 دقيقة: فمصرف يمتلئ سريعاً بدم طازج أو بطن منتفخ أو تورم متوتر أو هبوط ضغط مع تسرع يعني نزفاً حتى يثبت العكس. وأبلغ فوراً ولا تعدل المصرف ولا تضغط على موقع متورم دون مشورة جراحية. سيناريو سريري: تقيم مريضًا بعد جراحة البطن وتلاحظ أن الصرف يمتلئ بسرعة بالدم الطازج، مصحوبًا بتسارع ضربات القلب وانخفاض ضغط الدم. تبلغ الفريق الجراحي على الفور، دون تعديل الصرف أو الضغط على الموقع المتورم. تواصل مراقبة النبض، وعودة امتلاء الشعيرات الدموية، وإخراج البول أثناء انتظار التعليمات الإضافية.',
         kp: [
           'Pulse, blood pressure, capillary refill, urine output',
           'Check wound and drains every 15 minutes',
@@ -1534,8 +1539,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Pain, nausea and discharge criteria',
         tAr: 'الألم والغثيان ومعايير الخروج',
-        en: 'Treat pain early and reassess: unrelieved pain drives tachycardia, hypertension, poor breathing and delayed mobilisation. Treat nausea before it becomes vomiting, which risks aspiration and wound stress. Discharge from recovery requires stable observations, a patent airway, adequate oxygenation on room air or prescribed oxygen, controlled pain, no active bleeding, and a documented plan. Use a scoring system such as the Aldrete score.',
-        ar: 'عالج الألم مبكراً وأعد التقييم: فالألم غير المعالج يسبب تسرعاً وارتفاع ضغط وتنفساً ضعيفاً وتأخر حركة. وعالج الغثيان قبل أن يصبح قيئاً يخاطر بالشفط وإجهاد الجرح. ويشترط الخروج من الإنعاش استقرار القياسات وسالكة مجرى وتأكسجاً كافياً على هواء الغرفة أو أكسجين موصوف وألماً مضبوطاً ولا نزف نشطاً وخطة موثقة. واستخدم نظام تنقيط مثل ألدريت.',
+        en: 'Treat pain early and reassess: unrelieved pain drives tachycardia, hypertension, poor breathing and delayed mobilisation. Treat nausea before it becomes vomiting, which risks aspiration and wound stress. Discharge from recovery requires stable observations, a patent airway, adequate oxygenation on room air or prescribed oxygen, controlled pain, no active bleeding, and a documented plan. Use a scoring system such as the Aldrete score. Bedside scenario: You assess a patient complaining of severe pain and nausea after surgery. You administer prescribed pain relief and anti-nausea medication, then reassess the patient\'s vital signs, airway, and oxygenation. You use the Aldrete score to determine readiness for discharge, checking stable observations, controlled pain, and no active bleeding before documenting the plan.',
+        ar: 'عالج الألم مبكراً وأعد التقييم: فالألم غير المعالج يسبب تسرعاً وارتفاع ضغط وتنفساً ضعيفاً وتأخر حركة. وعالج الغثيان قبل أن يصبح قيئاً يخاطر بالشفط وإجهاد الجرح. ويشترط الخروج من الإنعاش استقرار القياسات وسالكة مجرى وتأكسجاً كافياً على هواء الغرفة أو أكسجين موصوف وألماً مضبوطاً ولا نزف نشطاً وخطة موثقة. واستخدم نظام تنقيط مثل ألدريت. سيناريو سريري: تقيم مريضًا يشكو من ألم شديد وغثيان بعد الجراحة. تعطي مسكنات الألم والأدوية المضادة للغثيان الموصوفة، ثم تعيد تقييم العلامات الحيوية للمريض، ومجرى الهواء، والأكسجة. تستخدم مقياس ألدريتي لتحديد الاستعداد للخروج، مع دعم استقرار الملاحظات، والسيطرة على الألم، وعدم وجود نزيف نشط قبل توثيق الخطة.',
         kp: [
           'Treat pain and nausea early; reassess after treatment',
           'Discharge needs stable vitals, patent airway, adequate oxygenation, controlled pain, no bleeding',
@@ -1555,8 +1560,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Pain, wound, airway', 'Airway, breathing, circulation, consciousness, then site and pain', 'Documentation first', 'Blood pressure only'],
         oAr: ['الألم والجرح والمجرى', 'المجرى والتنفس والدورة والوعي ثم الموقع والألم', 'التوثيق أولاً', 'ضغط الدم فقط'],
         c: 1,
-        e: 'The ABCDE order protects against missing a life threat.',
-        eAr: 'ترتيب ABCDE يحمي من إغفال خطر حياتي في الإفاقة.',
+        e: 'The ABCDE order protects against missing a life threat. ABCDE supports immediate attention to life-threatening issues like airway obstruction or circulatory collapse.',
+        eAr: 'ترتيب ABCDE يحمي من إغفال خطر حياتي في الإفاقة. ترتيب ABCDE يدعم الاهتمام الفوري بالمشاكل المهددة للحياة مثل انسداد مجرى الهواء أو انهيار الدورة الدموية.',
       },
       {
         q: 'Stridor in recovery most likely indicates:',
@@ -1591,8 +1596,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['The patient is asleep', 'Stable vital signs, patent airway and adequate oxygenation', 'A family request', 'A completed meal'],
         oAr: ['المريض نائم', 'قياسات مستقرة ومجرى سالك وتأكسج كافٍ', 'طلب الأسرة', 'وجبة مكتملة'],
         c: 1,
-        e: 'Discharge criteria are physiological, not time-based.',
-        eAr: 'معايير الخروج فسيولوجية لا زمنية. فالمريض يخرج عندما يستوفيها لا بعد دقائق محددة.',
+        e: 'Discharge criteria are physiological, not time-based. Stable vitals, clear airway, and adequate oxygenation are essential for safe discharge, not time elapsed.',
+        eAr: 'معايير الخروج فسيولوجية لا زمنية. فالمريض يخرج عندما يستوفيها لا بعد دقائق محددة. استقرار العلامات الحيوية، ونفاذية مجرى الهواء، والأكسجة الكافية ضرورية للخروج الآمن، وليس الوقت المنقضي.',
       },
       {
         q: 'The Aldrete score assesses:',
@@ -1600,8 +1605,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Surgical complexity', 'Activity, breathing, circulation, consciousness and oxygenation', 'Pain only', 'Wound size'],
         oAr: ['تعقيد الجراحة', 'الحركة والتنفس والدورة والوعي والأكسجة', 'الألم فقط', 'حجم الجرح'],
         c: 1,
-        e: 'It gives a numeric threshold for safe transfer.',
-        eAr: 'يعطي حداً رقمياً للنقل الآمن من غرفة الإفاقة.',
+        e: 'It gives a numeric threshold for safe transfer. The score quantifies recovery in key areas, ensuring the patient is stable before transfer.',
+        eAr: 'يعطي حداً رقمياً للنقل الآمن من غرفة الإفاقة. الدرجة تقيس التعافي في مجالات رئيسية، مما يدعم استقرار المريض قبل النقل.',
       },
       {
         q: 'Unrelieved postoperative pain causes:',
@@ -1609,8 +1614,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Tachycardia, shallow breathing and delayed mobilisation', 'Faster recovery', 'Lower blood pressure only', 'No physiological effect'],
         oAr: ['تسرعاً وتنفساً سطحياً وتأخر حركة', 'تعافياً أسرع', 'انخفاض ضغط فقط', 'لا أثر فسيولوجي'],
         c: 0,
-        e: 'Pain is physiological stress, not just discomfort.',
-        eAr: 'الألم إجهاد فسيولوجي يرفع النبض والضغط. وليس مجرد انزعاج نفسي يمكن تحمله.',
+        e: 'Pain is physiological stress, not just discomfort. Uncontrolled pain triggers stress responses like tachycardia and shallow breathing, delaying recovery.',
+        eAr: 'الألم إجهاد فسيولوجي يرفع النبض والضغط. وليس مجرد انزعاج نفسي يمكن تحمله. الألم غير المسيطر عليه يسبب استجابات إجهاد مثل تسارع القلب والتنفس السطحي، مما يؤخر التعافي.',
       },
       {
         q: 'Nausea should be treated early because vomiting risks:',
@@ -1618,8 +1623,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Aspiration and wound stress', 'Hyperglycaemia', 'Bradycardia', 'Polyuria'],
         oAr: ['الشفط وإجهاد الجرح', 'فرط السكر', 'تباطؤ القلب', 'كثرة البول'],
         c: 0,
-        e: 'A sedated patient cannot protect the airway during vomiting.',
-        eAr: 'المريض المهدأ لا يستطيع حماية مجراه أثناء القيء.',
+        e: 'A sedated patient cannot protect the airway during vomiting. Vomiting in a sedated patient risks aspiration pneumonia and wound dehiscence from increased pressure.',
+        eAr: 'المريض المهدأ لا يستطيع حماية مجراه أثناء القيء. القيء لدى المريض المهدأ يعرضه لخطر استنشاق محتويات المعدة وتمزق الجرح بسبب زيادة الضغط.',
       },
       {
         q: 'A patient in recovery becomes agitated and confused. The nurse should first:',
@@ -1669,8 +1674,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Vital signs with meaning',
         tAr: 'علامات حيوية ذات معنى',
-        en: 'Postoperative observations are a trend, not single numbers. Tachycardia is often the first sign of hypovolaemia, pain, infection or hypoxia, and it appears before hypotension. A rising respiratory rate is an early warning of sepsis, atelectasis and acidosis. Low-grade fever in the first 48 hours is often atelectasis; fever after day three suggests infection, urine, wound or line. Report trends, not just values outside limits.',
-        ar: 'قياسات ما بعد الجراحة اتجاه لا أرقام مفردة. والتسرع غالباً أول علامة نقص حجم أو ألم أو عدوى أو نقص أكسجة ويظهر قبل هبوط الضغط. وارتفاع معدل التنفس إنذار مبكر للإنتان والانخماص والحُماض. والحمى الخفيفة في أول 48 ساعة غالباً انخماص، وبعد اليوم الثالث توحي بعدوى بول أو جرح أو خط. وأبلغ عن الاتجاهات لا القيم الشاذة فقط.',
+        en: 'Postoperative observations are a trend, not single numbers. Tachycardia is often the first sign of hypovolaemia, pain, infection or hypoxia, and it appears before hypotension. A rising respiratory rate is an early warning of sepsis, atelectasis and acidosis. Low-grade fever in the first 48 hours is often atelectasis; fever after day three suggests infection, urine, wound or line. Report trends, not just values outside limits. Bedside scenario: You notice a postoperative patient\'s heart rate rising steadily over four hours, with increasing respiratory rate but normal blood pressure. You assess for pain, infection, and hypoxia, then escalate to the medical team, reporting the trend. After their assessment, you document the observations and teach the patient about deep breathing to prevent atelectasis.',
+        ar: 'قياسات ما بعد الجراحة اتجاه لا أرقام مفردة. والتسرع غالباً أول علامة نقص حجم أو ألم أو عدوى أو نقص أكسجة ويظهر قبل هبوط الضغط. وارتفاع معدل التنفس إنذار مبكر للإنتان والانخماص والحُماض. والحمى الخفيفة في أول 48 ساعة غالباً انخماص، وبعد اليوم الثالث توحي بعدوى بول أو جرح أو خط. وأبلغ عن الاتجاهات لا القيم الشاذة فقط. سيناريو سريري: تلاحظ ارتفاعًا مستمرًا في معدل ضربات قلب مريض بعد العملية على مدى أربع ساعات، مع زيادة في معدل التنفس ولكن ضغط الدم طبيعي. تقيم الألم والعدوى ونقص الأكسجة، ثم تصعد الحالة إلى الفريق الطبي مع الإبلاغ عن الاتجاه. بعد تقييمهم، توثق الملاحظات وتعّلم المريض عن التنفس العميق للوقاية من الانخماص الرئوي.',
         kp: [
           'Tachycardia and tachypnoea precede hypotension',
           'Fever under 48 hours suggests atelectasis; later suggests infection',
@@ -1685,8 +1690,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Assessing the wound and drains',
         tAr: 'تقييم الجرح والمصارف',
-        en: 'Inspect the dressing for strike-through, look at the surrounding skin for redness, warmth, swelling and separation, and note the character and volume of drainage: serous is normal, purulent or faecal is not. Mark the edge of any redness so progression can be judged objectively. A drain that suddenly stops may be blocked, and a blocked drain hides bleeding or infection. Never re-site or remove a drain without an order.',
-        ar: 'افحص الضماد بحثاً عن النفاذ وانظر للجلد المحيط للاحمرار والدفء والتورم والانفصال ولاحظ طبيعة التصريف وحجمه: المصلية طبيعية والقيحية أو البرازية ليست كذلك. وحدد حدود الاحمرار ليمكن الحكم على تقدمه بموضوعية. والمصرف الذي يتوقف فجأة قد يكون مسدوداً والمصرف المسدود يخفي نزفاً أو عدوى. ولا تعد موضع مصرف ولا تزله دون أمر.',
+        en: 'Inspect the dressing for strike-through, look at the surrounding skin for redness, warmth, swelling and separation, and note the character and volume of drainage: serous is normal, purulent or faecal is not. Mark the edge of any redness so progression can be judged objectively. A drain that suddenly stops may be blocked, and a blocked drain hides bleeding or infection. Never re-site or remove a drain without an order. Bedside scenario: You inspect a surgical dressing and find strike-through with purulent drainage. You assess the surrounding skin, noting redness and warmth, mark the edges, and escalate to the surgeon. After their assessment, you document the findings and teach the patient about signs of infection to watch for.',
+        ar: 'افحص الضماد بحثاً عن النفاذ وانظر للجلد المحيط للاحمرار والدفء والتورم والانفصال ولاحظ طبيعة التصريف وحجمه: المصلية طبيعية والقيحية أو البرازية ليست كذلك. وحدد حدود الاحمرار ليمكن الحكم على تقدمه بموضوعية. والمصرف الذي يتوقف فجأة قد يكون مسدوداً والمصرف المسدود يخفي نزفاً أو عدوى. ولا تعد موضع مصرف ولا تزله دون أمر. سيناريو سريري: تفحص ضمادة جراحية وتجد تسربًا مع إفرازات قيحية. تقيم الجلد المحيط، ملاحظًا الاحمرار والدفء، وتعّلم الحواف، ثم تصعد الحالة إلى الجراح. بعد تقييمه، توثق النتائج وتعّلم المريض عن علامات الالتهاب التي يجب مراقبتها.',
         kp: [
           'Inspect dressing and surrounding skin; mark the edge of redness',
           'Note drainage character and volume; purulent or faecal is abnormal',
@@ -1701,8 +1706,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Fluid balance and electrolytes',
         tAr: 'توازن السوائل والشوارد',
-        en: 'Count everything in and out: intravenous fluids, oral intake, urine, drains, vomit and insensible loss. Oliguria under 0.5 mL per kg per hour for two hours needs assessment: is it hypovolaemia, obstruction, or kidney injury? Watch sodium after large fluid shifts, potassium after nasogastric loss and diuretics, and magnesium after prolonged fasting. Daily weight is more reliable than intake charts alone.',
-        ar: 'احسب كل داخل وخارج: السوائل الوريدية والفموية والبول والمصارف والقيء والفقد غير المحسوس. وقلة البول تحت 0.5 مل/كغ/ساعة لساعتين تحتاج تقييماً: هل نقص حجم أو انسداد أو إصابة كلوية؟ وراقب الصوديوم بعد التحولات الكبيرة والبوتاسيوم بعد فقد أنبوب المعدة والمدرات والمغنيسيوم بعد صيام مطول. والوزن اليومي أدق من جداول التناول وحدها.',
+        en: 'Count everything in and out: intravenous fluids, oral intake, urine, drains, vomit and insensible loss. Oliguria under 0.5 mL per kg per hour for two hours needs assessment: is it hypovolaemia, obstruction, or kidney injury? Watch sodium after large fluid shifts, potassium after nasogastric loss and diuretics, and magnesium after prolonged fasting. Daily weight is more reliable than intake charts alone. Bedside scenario: You notice a postoperative patient\'s urine output has dropped significantly over two hours, with no other obvious cause. You assess for hypovolaemia, obstruction, or kidney injury, then escalate to the medical team. After their assessment, you document the fluid balance and teach the patient about reporting changes in urine output.',
+        ar: 'احسب كل داخل وخارج: السوائل الوريدية والفموية والبول والمصارف والقيء والفقد غير المحسوس. وقلة البول تحت 0.5 مل/كغ/ساعة لساعتين تحتاج تقييماً: هل نقص حجم أو انسداد أو إصابة كلوية؟ وراقب الصوديوم بعد التحولات الكبيرة والبوتاسيوم بعد فقد أنبوب المعدة والمدرات والمغنيسيوم بعد صيام مطول. والوزن اليومي أدق من جداول التناول وحدها. سيناريو سريري: تلاحظ انخفاضًا كبيرًا في كمية بول مريض بعد العملية على مدى ساعتين، دون سبب واضح آخر. تقيم نقص حجم الدم أو الانسداد أو إصابة الكلى، ثم تصعد الحالة إلى الفريق الطبي. بعد تقييمهم، توثق توازن السوائل وتعّلم المريض عن الإبلاغ عن التغيرات في إنتاج البول.',
         kp: [
           'Count all intake and output including drains and insensible loss',
           'Oliguria under 0.5 mL/kg/h for 2 hours needs assessment',
@@ -1717,8 +1722,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Mobilisation, breathing and gut',
         tAr: 'الحركة والتنفس والأمعاء',
-        en: 'Early mobilisation prevents pneumonia, thromboembolism, pressure injury and ileus. Sit up, deep breathe and cough every hour while awake, use incentive spirometry, and walk with help on day one where the surgery allows. Listen for bowel sounds, ask about flatus and distension, and treat pain and nausea well enough that the patient can move. Splint the wound with a pillow for coughing.',
-        ar: 'الحركة المبكرة تمنع الالتهاب الرئوي والانصمام وإصابة الضغط والشلل المعوي. وأجلس المريض وتنفس بعمق واكح كل ساعة أثناء اليقظة واستخدم التنفس الحثي وامشِ بمساعدة في اليوم الأول حيث تسمح الجراحة. واستمع لأصوات الأمعاء واسأل عن الغازات والانتفاخ وعالج الألم والغثيان بما يكفي للحركة. وادعم الجرح بوسادة عند الكح.',
+        en: 'Early mobilisation prevents pneumonia, thromboembolism, pressure injury and ileus. Sit up, deep breathe and cough every hour while awake, use incentive spirometry, and walk with help on day one where the surgery allows. Listen for bowel sounds, ask about flatus and distension, and treat pain and nausea well enough that the patient can move. Splint the wound with a pillow for coughing. Bedside scenario: You find a postoperative patient lying in bed, not using their incentive spirometer, with absent bowel sounds. You assess pain and nausea, administer prescribed treatments, then assist with sitting up, deep breathing, and coughing. You document the interventions and teach the patient about the importance of early mobilisation and bowel function.',
+        ar: 'الحركة المبكرة تمنع الالتهاب الرئوي والانصمام وإصابة الضغط والشلل المعوي. وأجلس المريض وتنفس بعمق واكح كل ساعة أثناء اليقظة واستخدم التنفس الحثي وامشِ بمساعدة في اليوم الأول حيث تسمح الجراحة. واستمع لأصوات الأمعاء واسأل عن الغازات والانتفاخ وعالج الألم والغثيان بما يكفي للحركة. وادعم الجرح بوسادة عند الكح. سيناريو سريري: تجد مريضًا بعد العملية مستلقيًا في السرير، لا يستخدم جهاز قياس التنفس التحفيزي، مع غياب الأصوات المعوية. تقيم الألم والغثيان، وتعطي العلاجات الموصوفة، ثم تساعد في الجلوس والتنفس العميق والسعال. توثق التدخلات وتعّلم المريض عن أهمية الحركة المبكرة ووظيفة الأمعاء.',
         kp: [
           'Early mobilisation prevents pneumonia, clot, pressure injury and ileus',
           'Hourly deep breathing, coughing and spirometry while awake',
@@ -1801,8 +1806,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Strict bed rest', 'Deep breathing, coughing and early mobilisation', 'Fluid restriction', 'Sedation'],
         oAr: ['الراحة الصارمة', 'التنفس العميق والكح والحركة المبكرة', 'تقييد السوائل', 'التهدئة'],
         c: 1,
-        e: 'Lung expansion and movement clear secretions.',
-        eAr: 'توسيع الرئة والحركة يزيلان الإفرازات المحتبسة.',
+        e: 'Lung expansion and movement clear secretions. Early mobilisation prevents stasis and promotes secretion clearance.',
+        eAr: 'توسيع الرئة والحركة يزيلان الإفرازات المحتبسة. التعبئة المبكرة تمنع الركودة وتعزز إزالة الإفرازات.',
       },
       {
         q: 'A drain stops draining suddenly after producing blood. The nurse should:',
@@ -1810,8 +1815,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Assume bleeding stopped', 'Assess the patient and drain and report possible blockage', 'Remove the drain', 'Irrigate it'],
         oAr: ['افتراض توقف النزف', 'تقييم المريض والمصرف والإبلاغ عن انسداد محتمل', 'إزالة المصرف', 'غسله'],
         c: 1,
-        e: 'A blocked drain can hide haemorrhage or infection.',
-        eAr: 'المصرف المسدود قد يخفي نزفاً أو عدوى تحت الجرح.',
+        e: 'A blocked drain can hide haemorrhage or infection. Sudden cessation may indicate clotting or kinking requiring immediate action.',
+        eAr: 'المصرف المسدود قد يخفي نزفاً أو عدوى تحت الجرح. التوقف المفاجئ قد يشير لتجلط أو التواء يتطلب تدخلاً عاجلاً.',
       },
       {
         q: 'Daily weight is more reliable than intake charts because it:',
@@ -1819,8 +1824,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Is easier', 'Reflects total fluid balance including insensible losses', 'Needs no scale', 'Replaces urine measurement'],
         oAr: ['أسهل', 'يعكس التوازن الكلي بما فيه الفقد غير المحسوس', 'لا يحتاج ميزاناً', 'يستبدل قياس البول'],
         c: 1,
-        e: 'Charts miss insensible loss and errors accumulate.',
-        eAr: 'الجداول تفوت الفقد غير المحسوس وتتراكم فيها الأخطاء.',
+        e: 'Charts miss insensible loss and errors accumulate. Weight reflects all fluid shifts including unmeasured losses from skin and lungs.',
+        eAr: 'الجداول تفوت الفقد غير المحسوس وتتراكم فيها الأخطاء. الوزن يعكس كل التغيرات بما فيها الفقد غير المحسوس من الجلد والرئتين.',
       },
       {
         q: 'Which finding after abdominal surgery is most urgent?',
@@ -1852,8 +1857,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Why the lungs collapse',
         tAr: 'لماذا تنخمص الرئتان',
-        en: 'After anaesthesia, diaphragm movement is reduced, secretions thicken, cough is weak and pain stops the patient taking a deep breath. Small airways close and alveoli collapse: that is atelectasis. It appears within hours of surgery, causes low-grade fever, tachypnoea and falling saturation, and it is the ground in which pneumonia grows. Prevention starts in the recovery room, not on day three.',
-        ar: 'بعد التخدير تقل حركة الحجاب ويتكاثف الإفراز ويضعف الكح ويمنع الألم المريض من التنفس العميق. وتُغلق المسالك الصغيرة وتنخمص الحويصلات وهذا هو الانخماص. ويظهر خلال ساعات من الجراحة ويسبب حمى خفيفة وزيادة تنفس وهبوط تشبع وهو الأرض التي ينمو فيها الالتهاب الرئوي. والوقاية تبدأ في الإنعاش لا في اليوم الثالث.',
+        en: 'After anaesthesia, diaphragm movement is reduced, secretions thicken, cough is weak and pain stops the patient taking a deep breath. Small airways close and alveoli collapse: that is atelectasis. It appears within hours of surgery, causes low-grade fever, tachypnoea and falling saturation, and it is the ground in which pneumonia grows. Prevention starts in the recovery room, not on day three. Bedside scenario: You notice a postoperative patient breathing shallowly with a weak cough and falling oxygen saturation. You sit them up, give oxygen as prescribed to the target range, assess airway and breathing, and escalate urgently to the doctor. Once reviewed, you support pain control, deep breathing and coughing, and document the trend.',
+        ar: 'بعد التخدير تقل حركة الحجاب ويتكاثف الإفراز ويضعف الكح ويمنع الألم المريض من التنفس العميق. وتُغلق المسالك الصغيرة وتنخمص الحويصلات وهذا هو الانخماص. ويظهر خلال ساعات من الجراحة ويسبب حمى خفيفة وزيادة تنفس وهبوط تشبع وهو الأرض التي ينمو فيها الالتهاب الرئوي. والوقاية تبدأ في الإنعاش لا في اليوم الثالث. سيناريو سريري: تلاحظ أن مريضاً بعد الجراحة يتنفس بسطحية ويسعل بضعف وتشبع الأكسجين لديه ينخفض. تجلسه، وتعطي الأكسجين كما هو موصوف ضمن النطاق المستهدف، وتقيّم مجرى الهواء والتنفس، وتصعّد الأمر عاجلاً إلى الطبيب. وبعد المراجعة تدعم السيطرة على الألم والتنفس العميق والسعال، وتوثق الاتجاه.',
         kp: [
           'Reduced diaphragm movement, thick secretions and weak cough',
           'Atelectasis appears within hours and causes fever, tachypnoea, desaturation',
@@ -1868,8 +1873,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Prevention that works',
         tAr: 'وقاية فعالة',
-        en: 'Sit the patient up, teach deep breathing and coughing every hour while awake, use incentive spirometry with a visible target, and mobilise early. Control pain well enough for a deep breath: a patient in severe pain cannot expand the lung. Hydrate to loosen secretions, use humidified oxygen, and add chest physiotherapy or positive pressure devices for high-risk patients. Suction only when the patient cannot clear secretions.',
-        ar: 'أجلس المريض وعلّم التنفس العميق والكح كل ساعة أثناء اليقظة واستخدم التنفس الحثي بهدف مرئي وحرّك مبكراً. واضبط الألم بما يكفي لتنفس عميق، فالمريض بالألم الشديد لا يستطيع توسيع الرئة. ورطّب السوائل لإرخاء الإفراز واستخدم أكسجيناً مرطباً وأضف علاجاً صدرياً أو أجهزة ضغط موجب للمرضى عالي الخطورة. واشفط فقط عندما لا يستطيع المريض إخراج الإفراز.',
+        en: 'Sit the patient up, teach deep breathing and coughing every hour while awake, use incentive spirometry with a visible target, and mobilise early. Control pain well enough for a deep breath: a patient in severe pain cannot expand the lung. Hydrate to loosen secretions, use humidified oxygen, and add chest physiotherapy or positive pressure devices for high-risk patients. Suction only when the patient cannot clear secretions. Bedside scenario: You observe a patient struggling to take deep breaths due to pain after surgery. Assess pain level, escalate for analgesia, then document the intervention. Teach the patient to use the incentive spirometer, demonstrate proper coughing techniques, and encourage hourly practice while awake to prevent atelectasis.',
+        ar: 'أجلس المريض وعلّم التنفس العميق والكح كل ساعة أثناء اليقظة واستخدم التنفس الحثي بهدف مرئي وحرّك مبكراً. واضبط الألم بما يكفي لتنفس عميق، فالمريض بالألم الشديد لا يستطيع توسيع الرئة. ورطّب السوائل لإرخاء الإفراز واستخدم أكسجيناً مرطباً وأضف علاجاً صدرياً أو أجهزة ضغط موجب للمرضى عالي الخطورة. واشفط فقط عندما لا يستطيع المريض إخراج الإفراز. سيناريو سريري: تلاحظ أن مريضًا يعاني من صعوبة في أخذ أنفاس عميقة بسبب الألم بعد العملية الجراحية. قيم مستوى الألم، صعّد للحصول على مسكنات، ثم وثّق التدخل. علم المريض استخدام جهاز قياس التنفس التحفيزي، وضح تقنيات السعال الصحيحة، وشجع على الممارسة كل ساعة أثناء اليقظة للوقاية من الانخماص الرئوي.',
         kp: [
           'Sit up, hourly deep breathing and coughing, incentive spirometry',
           'Adequate analgesia enables deep breathing',
@@ -1884,8 +1889,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Recognising pneumonia',
         tAr: 'التعرف على الالتهاب الرئوي',
-        en: 'Postoperative pneumonia looks like fever, productive cough, tachypnoea, hypoxaemia, dullness and crackles over one area, and confusion in older patients. Report it, obtain sputum and blood cultures before antibiotics where possible, and expect a chest X-ray. Aspiration during induction or recovery is a common route, which is why fasting and airway care matter. Antibiotics treat infection; they do not open a collapsed lung.',
-        ar: 'الالتهاب الرئوي بعد الجراحة يبدو كحمى وكحة منتجة وزيادة تنفس ونقص أكسجة وبلاهة وخراخر فوق منطقة وتشوش في المسنين. وأبلغ عنه وخذ البلغم ومزارع الدم قبل المضادات حيث أمكن وتوقع صورة صدر. والشفط أثناء التحريض أو الإفاقة طريق شائع ولهذا يهم الصيام ورعاية المجرى. والمضادات تعالج العدوى ولا تفتح رئة منخمصة.',
+        en: 'Postoperative pneumonia looks like fever, productive cough, tachypnoea, hypoxaemia, dullness and crackles over one area, and confusion in older patients. Report it, obtain sputum and blood cultures before antibiotics where possible, and expect a chest X-ray. Aspiration during induction or recovery is a common route, which is why fasting and airway care matter. Antibiotics treat infection; they do not open a collapsed lung. Bedside scenario: You suspect pneumonia in a postoperative patient who has fever, a productive cough and new confusion. You assess airway, breathing and circulation, give oxygen as prescribed, and escalate urgently for medical review and sepsis screening. You collect sputum and other samples as ordered, support effective coughing, and document your findings.',
+        ar: 'الالتهاب الرئوي بعد الجراحة يبدو كحمى وكحة منتجة وزيادة تنفس ونقص أكسجة وبلاهة وخراخر فوق منطقة وتشوش في المسنين. وأبلغ عنه وخذ البلغم ومزارع الدم قبل المضادات حيث أمكن وتوقع صورة صدر. والشفط أثناء التحريض أو الإفاقة طريق شائع ولهذا يهم الصيام ورعاية المجرى. والمضادات تعالج العدوى ولا تفتح رئة منخمصة. سيناريو سريري: تشك في التهاب رئوي لدى مريض بعد الجراحة لديه حمى وسعال منتج وارتباك جديد. تقيّم مجرى الهواء والتنفس والدورة الدموية، وتعطي الأكسجين كما هو موصوف، وتصعّد الأمر عاجلاً للمراجعة الطبية وفحص الإنتان. تجمع البلغم والعينات الأخرى كما هو مطلوب، وتدعم السعال الفعال، وتوثق ملاحظاتك.',
         kp: [
           'Fever, productive cough, tachypnoea, hypoxaemia, focal crackles, confusion in older patients',
           'Cultures before antibiotics where possible; expect a chest X-ray',
@@ -1900,8 +1905,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Patients at highest risk',
         tAr: 'المرضى الأعلى خطورة',
-        en: 'Risk rises with upper abdominal and thoracic surgery, smoking, chronic lung disease, obesity, age, immobility, prolonged anaesthesia and poor pain control. Plan extra prevention for these patients before they arrive: teach spirometry preoperatively, arrange physiotherapy, and set clear mobilisation goals. The nurse who knows the risk can prevent the complication instead of treating it.',
-        ar: 'يرتفع الخطر مع جراحة أعلى البطن والصدر والتدخين وأمراض الرئة المزمنة والسمنة والعمر وعدم الحركة والتخدير المطول وسوء ضبط الألم. وخطّط وقاية إضافية لهؤلاء قبل وصولهم: علّم التنفس الحثي قبل الجراحة ورتب علاجاً طبيعياً وحدد أهداف حركة واضحة. والممرض الذي يعرف الخطر يمنع المضاعفة بدل علاجها.',
+        en: 'Risk rises with upper abdominal and thoracic surgery, smoking, chronic lung disease, obesity, age, immobility, prolonged anaesthesia and poor pain control. Plan extra prevention for these patients before they arrive: teach spirometry preoperatively, arrange physiotherapy, and set clear mobilisation goals. The nurse who knows the risk can prevent the complication instead of treating it. Bedside scenario: You identify a high-risk patient scheduled for upper abdominal surgery with a history of smoking and obesity. Assess mobility and pain control, escalate for preoperative physiotherapy, and document the plan. Teach the patient how to use the incentive spirometer before surgery, emphasizing early mobilization and lung expansion to reduce complications.',
+        ar: 'يرتفع الخطر مع جراحة أعلى البطن والصدر والتدخين وأمراض الرئة المزمنة والسمنة والعمر وعدم الحركة والتخدير المطول وسوء ضبط الألم. وخطّط وقاية إضافية لهؤلاء قبل وصولهم: علّم التنفس الحثي قبل الجراحة ورتب علاجاً طبيعياً وحدد أهداف حركة واضحة. والممرض الذي يعرف الخطر يمنع المضاعفة بدل علاجها. سيناريو سريري: تحدد مريضًا عالي الخطورة مقررًا له جراحة في الجزء العلوي من البطن مع تاريخ من التدخين والسمنة. قيم الحركة والسيطرة على الألم، صعّد للحصول على العلاج الطبيعي قبل الجراحة، ووثّق الخطة. علم المريض كيفية استخدام جهاز قياس التنفس التحفيزي قبل الجراحة، مع التأكيد على التبكير بالحركة وتوسيع الرئة لتقليل المضاعفات.',
         kp: [
           'Upper abdominal and thoracic surgery, smoking, lung disease, obesity, immobility',
           'Plan extra prevention preoperatively for high-risk patients',
@@ -1921,8 +1926,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Excess oxygen', 'Airway closure and alveolar collapse from shallow breathing', 'Too much coughing', 'Early mobilisation'],
         oAr: ['أكسجين زائد', 'إغلاق المسالك وانخماص الحويصلات من التنفس السطحي', 'كح كثير', 'حركة مبكرة'],
         c: 1,
-        e: 'Reduced lung expansion closes small airways and alveoli.',
-        eAr: 'قلة توسيع الرئة تغلق المسالك الصغيرة والحويصلات.',
+        e: 'Reduced lung expansion closes small airways and alveoli. Shallow breathing after surgery promotes small airway collapse.',
+        eAr: 'قلة توسيع الرئة تغلق المسالك الصغيرة والحويصلات. التنفس السطحي بعد الجراحة يعزز انسداد المسالك الصغيرة.',
       },
       {
         q: 'Which sign in the first 24 hours suggests atelectasis?',
@@ -1939,8 +1944,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Antibiotics for everyone', 'Deep breathing, coughing, spirometry and early mobilisation', 'Strict bed rest', 'Fluid restriction'],
         oAr: ['مضادات للجميع', 'التنفس العميق والكح والتنفس الحثي والحركة المبكرة', 'راحة صارمة', 'تقييد سوائل'],
         c: 1,
-        e: 'Lung expansion and movement are the core of prevention.',
-        eAr: 'توسيع الرئة والحركة جوهر الوقاية من الانخماص.',
+        e: 'Lung expansion and movement are the core of prevention. Active techniques directly counteract postoperative hypoventilation.',
+        eAr: 'توسيع الرئة والحركة جوهر الوقاية من الانخماص. التقنيات النشطة تعاكس مباشرة نقص التهوية بعد الجراحة.',
       },
       {
         q: 'Why is good pain control part of respiratory prevention?',
@@ -1957,8 +1962,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Day-case skin surgery', 'Upper abdominal or thoracic surgery with smoking', 'Cataract surgery', 'Minor dental work'],
         oAr: ['جراحة جلد نهارية', 'جراحة أعلى البطن أو الصدر مع تدخين', 'جراحة ساد', 'عمل أسنان بسيط'],
         c: 1,
-        e: 'Incision site and lung reserve combine to raise risk.',
-        eAr: 'موقع الشق واحتياطي الرئة يجتمعان لرفع خطر الانخماص. فجراحات البطن والعلوية أعلى خطراً.',
+        e: 'Incision site and lung reserve combine to raise risk. Smoking impairs lung reserve while upper surgeries restrict breathing mechanics.',
+        eAr: 'موقع الشق واحتياطي الرئة يجتمعان لرفع خطر الانخماص. فجراحات البطن والعلوية أعلى خطراً. التدخين يضعف احتياطي الرئة بينما الجراحات العلوية تقيد ميكانيكا التنفس.',
       },
       {
         q: 'Incentive spirometry works best when:',
@@ -1966,8 +1971,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Used once a day', 'Used hourly while awake with a visible target', 'Used only by physiotherapists', 'Used after discharge'],
         oAr: ['يُستخدم مرة يومياً', 'يُستخدم كل ساعة أثناء اليقظة بهدف مرئي', 'يستخدمه المعالجون فقط', 'يُستخدم بعد الخروج'],
         c: 1,
-        e: 'Frequency and feedback drive sustained lung expansion.',
-        eAr: 'التكرار والتغذية الراجعة يحافظان على توسيع الرئة.',
+        e: 'Frequency and feedback drive sustained lung expansion. Hourly use with visual targets maximises patient engagement and compliance.',
+        eAr: 'التكرار والتغذية الراجعة يحافظان على توسيع الرئة. الاستخدام بالساعة مع أهداف مرئية يزيد التفاعل والالتزام.',
       },
       {
         q: 'Which finding suggests pneumonia rather than simple atelectasis?',
@@ -1984,8 +1989,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Replace physiotherapy', 'Treat infection but do not re-expand a collapsed lung', 'Are never needed', 'Should be given for 6 weeks'],
         oAr: ['تستبدل العلاج الطبيعي', 'تعالج العدوى ولا تعيد توسيع الرئة المنخمصة', 'غير لازمة أبداً', 'تُعطى 6 أسابيع'],
         c: 1,
-        e: 'Both infection control and lung expansion are required.',
-        eAr: 'مكافحة العدوى وتوسيع الرئة كلاهما مطلوب معاً.',
+        e: 'Both infection control and lung expansion are required. Physiotherapy remains essential to re-expand atelectatic lung tissue.',
+        eAr: 'مكافحة العدوى وتوسيع الرئة كلاهما مطلوب معاً. العلاج الطبيعي يبقى ضرورياً لإعادة توسيع النسيج الرئوي المنخمص.',
       },
       {
         q: 'Aspiration risk is reduced by:',
@@ -2002,8 +2007,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Ignore it', 'Assist coughing, consider suction, and report for review', 'Give a cough suppressant', 'Restrict fluids'],
         oAr: ['إغفالها', 'مساعدة الكح والنظر في الشفط والإبلاغ للمراجعة', 'إعطاء كابت سعال', 'تقييد السوائل'],
         c: 1,
-        e: 'Retained secretions worsen collapse and infection.',
-        eAr: 'الإفراز المحتبس يفاقم الانخماص والعدوى معاً. ولهذا تُشجع الحركة والسعال الفعال.',
+        e: 'Retained secretions worsen collapse and infection. Assisted coughing and suction help clear secretions, improving oxygenation and reducing infection risk.',
+        eAr: 'الإفراز المحتبس يفاقم الانخماص والعدوى معاً. ولهذا تُشجع الحركة والسعال الفعال. يساعد السعال المدعوم والشفط على إزالة الإفرازات، مما يحسن الأكسجة ويقلل خطر العدوى.',
       },
       {
         q: 'Which instruction should the nurse give before surgery to reduce lung complications?',
@@ -2035,8 +2040,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Venous thromboembolism',
         tAr: 'الانصمام الوريدي',
-        en: 'Surgery, immobility and inflammation make blood clot. Virchow triad: stasis, endothelial injury and hypercoagulability, and major surgery supplies all three. Deep vein thrombosis presents with calf pain, swelling, warmth and dilated superficial veins, but half are silent. Prophylaxis works: early mobilisation, leg exercises, compression stockings or intermittent pneumatic devices, adequate hydration and prescribed anticoagulant.',
-        ar: 'الجراحة وعدم الحركة والالتهاب تجعل الدم يتجلط. ثالوث فيرشو: ركود وإصابة البطانة وفرط تخثر والجراحة الكبرى توفر الثلاثة. والجلطة الوريدية العميقة تظهر بألم السمانة وتورم ودفء وتوسع أوردة سطحية لكن نصفها صامت. والوقاية فعالة: حركة مبكرة وتمارين أرجل وجوارب ضغط أو أجهزة هوائية متقطعة وترطيب كافٍ ومضاد تخثر موصوف.',
+        en: 'Surgery, immobility and inflammation make blood clot. Virchow triad: stasis, endothelial injury and hypercoagulability, and major surgery supplies all three. Deep vein thrombosis presents with calf pain, swelling, warmth and dilated superficial veins, but half are silent. Prophylaxis works: early mobilisation, leg exercises, compression stockings or intermittent pneumatic devices, adequate hydration and prescribed anticoagulant. Bedside scenario: You notice a postoperative patient with swelling and warmth in one calf. You assess pain, both legs and any breathlessness or chest pain, keep the leg supported, and escalate promptly to the medical team for assessment. You do not massage the leg or apply stockings as treatment, and you document your findings.',
+        ar: 'الجراحة وعدم الحركة والالتهاب تجعل الدم يتجلط. ثالوث فيرشو: ركود وإصابة البطانة وفرط تخثر والجراحة الكبرى توفر الثلاثة. والجلطة الوريدية العميقة تظهر بألم السمانة وتورم ودفء وتوسع أوردة سطحية لكن نصفها صامت. والوقاية فعالة: حركة مبكرة وتمارين أرجل وجوارب ضغط أو أجهزة هوائية متقطعة وترطيب كافٍ ومضاد تخثر موصوف. سيناريو سريري: تلاحظ تورماً ودفئاً في ربلة ساق واحدة لدى مريض بعد الجراحة. تقيّم الألم والساقين معاً وأي ضيق تنفس أو ألم صدري، وتبقي الساق مدعومة، وتصعّد الأمر بسرعة إلى الفريق الطبي للتقييم. لا تدلك الساق ولا تضع الجوارب كعلاج، وتوثق ملاحظاتك.',
         kp: [
           'Virchow triad: stasis, endothelial injury, hypercoagulability',
           'Half of deep vein thromboses are silent',
@@ -2051,8 +2056,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Pulmonary embolism',
         tAr: 'الانصمام الرئوي',
-        en: 'A clot that travels to the lung causes sudden breathlessness, pleuritic chest pain, tachycardia, hypoxaemia and sometimes haemoptysis, collapse or cardiac arrest. It can kill within minutes. Suspect it with any unexplained tachycardia or desaturation after surgery. Sit the patient up, give oxygen, call for urgent help, prepare for anticoagulation or thrombolysis, and do not massage the legs of a patient with a suspected clot.',
-        ar: 'الجلطة المنتقلة للرئة تسبب ضيق نفس مفاجئاً وألماً جنبياً وتسرعاً ونقص أكسجة وأحياناً نفث دم أو انهياراً أو توقف قلب. وقد تقتل في دقائق. واشتبه بها مع أي تسرع أو هبوط تشبع غير مفسر بعد الجراحة. وأجلس المريض وأعطِ الأكسجين واطلب مساعدة عاجلة وجهّز لمضاد التخثر أو حال الجلطة ولا تدلك أرجل مريض بجلطة مشتبهة.',
+        en: 'A clot that travels to the lung causes sudden breathlessness, pleuritic chest pain, tachycardia, hypoxaemia and sometimes haemoptysis, collapse or cardiac arrest. It can kill within minutes. Suspect it with any unexplained tachycardia or desaturation after surgery. Sit the patient up, give oxygen, call for urgent help, prepare for anticoagulation or thrombolysis, and do not massage the legs of a patient with a suspected clot. Bedside scenario: A postoperative patient develops sudden breathlessness and chest pain. You call for urgent help, assess airway, breathing and circulation, give oxygen as prescribed, and keep the patient monitored and still. You prepare for investigations and prescribed treatment, remembering bleeding risk after surgery, and document the episode and response.',
+        ar: 'الجلطة المنتقلة للرئة تسبب ضيق نفس مفاجئاً وألماً جنبياً وتسرعاً ونقص أكسجة وأحياناً نفث دم أو انهياراً أو توقف قلب. وقد تقتل في دقائق. واشتبه بها مع أي تسرع أو هبوط تشبع غير مفسر بعد الجراحة. وأجلس المريض وأعطِ الأكسجين واطلب مساعدة عاجلة وجهّز لمضاد التخثر أو حال الجلطة ولا تدلك أرجل مريض بجلطة مشتبهة. سيناريو سريري: يصاب مريض بعد الجراحة بضيق تنفس مفاجئ وألم في الصدر. تطلب مساعدة عاجلة، وتقيّم مجرى الهواء والتنفس والدورة الدموية، وتعطي الأكسجين كما هو موصوف، وتبقي المريض مراقباً وساكناً. تستعد للفحوص والعلاج الموصوف مع مراعاة خطر النزيف بعد الجراحة، وتوثق الحادثة والاستجابة.',
         kp: [
           'Sudden dyspnoea, pleuritic pain, tachycardia, hypoxaemia',
           'Can cause collapse or arrest within minutes',
@@ -2067,8 +2072,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Wound dehiscence',
         tAr: 'انفصال الجرح',
-        en: 'Dehiscence is separation of the wound edges; evisceration is bowel coming through. Risk factors are obesity, coughing, vomiting, infection, poor nutrition, diabetes, steroids and raised abdominal pressure. A patient may report a popping sensation with serosanguinous discharge. Lay the patient flat with knees bent, cover the wound with sterile saline-soaked dressings, do not push anything back, keep the patient nil by mouth and call the surgeon immediately.',
-        ar: 'الانفصال هو تباعد حواف الجرح والقيلة خروج الأمعاء. وعوامل الخطر السمنة والكح والقيء والعدوى وسوء التغذية والسكري والستيرويدات وارتفاع ضغط البطن. وقد يشكو المريض من إحساس بالفرقعة مع تصريف مصلي دموي. وأضجع المريض مع ثني الركبتين وغطِّ الجرح بضمادات معقمة مبللة بمحلول ملحي ولا تُعد أي شيء للداخل وأوقف الطعام واتصل بالجراح فوراً.',
+        en: 'Dehiscence is separation of the wound edges; evisceration is bowel coming through. Risk factors are obesity, coughing, vomiting, infection, poor nutrition, diabetes, steroids and raised abdominal pressure. A patient may report a popping sensation with serosanguinous discharge. Lay the patient flat with knees bent, cover the wound with sterile saline-soaked dressings, do not push anything back, keep the patient nil by mouth and call the surgeon immediately. Bedside scenario: You find a postoperative patient with wound edges separating and serosanguinous discharge. You lay them flat with knees bent, apply sterile saline dressings without pushing tissue, and call the surgeon immediately. You document the findings and keep the patient nil by mouth.',
+        ar: 'الانفصال هو تباعد حواف الجرح والقيلة خروج الأمعاء. وعوامل الخطر السمنة والكح والقيء والعدوى وسوء التغذية والسكري والستيرويدات وارتفاع ضغط البطن. وقد يشكو المريض من إحساس بالفرقعة مع تصريف مصلي دموي. وأضجع المريض مع ثني الركبتين وغطِّ الجرح بضمادات معقمة مبللة بمحلول ملحي ولا تُعد أي شيء للداخل وأوقف الطعام واتصل بالجراح فوراً. سيناريو سريري: تجد مريضًا بعد الجراحة مع انفصال حواف الجرح وإفرازات مصلية دموية. تمدده بشكل مسطح مع ثني الركبتين، تضع ضمادات مبللة بالمحلول الملحي دون إعادة الأنسجة، وتستدعي الجراح فورًا. توثّق الحالة وتمنع الطعام والشراب عن المريض.',
         kp: [
           'Dehiscence: edges separate; evisceration: bowel protrudes',
           'Lay flat, knees bent, sterile saline-soaked dressing, nil by mouth',
@@ -2083,8 +2088,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Prevention and teaching',
         tAr: 'الوقاية والتعليم',
-        en: 'Teach ankle pumps and leg exercises, explain why stockings and devices are worn and when they come off, and encourage walking. Hydrate unless restricted. Watch for bleeding with anticoagulants: bruising, haematuria, melaena and a falling haemoglobin. Teach the patient the warning signs to report after discharge: calf pain, sudden breathlessness, chest pain. Most postoperative deaths from clot are preventable.',
-        ar: 'علّم تمارين الكاحل والأرجل واشرح سبب الجوارب والأجهزة ومتى تُزال وشجع المشي. ورطّب ما لم يكن مقيداً. وراقب النزف مع مضادات التخثر: كدمات ودم في البول وبراز أسود وهبوط الهيموغلوبين. وعلّم المريض علامات الإنذار بعد الخروج: ألم السمانة وضيق نفس مفاجئ وألم صدر. ومعظم وفيات الجلطة بعد الجراحة يمكن منعها.',
+        en: 'Teach ankle pumps and leg exercises, explain why stockings and devices are worn and when they come off, and encourage walking. Hydrate unless restricted. Watch for bleeding with anticoagulants: bruising, haematuria, melaena and a falling haemoglobin. Teach the patient the warning signs to report after discharge: calf pain, sudden breathlessness, chest pain. Most postoperative deaths from clot are preventable. Bedside scenario: You teach a post-op patient ankle pumps and explain the purpose of their stockings. You demonstrate how to check for bruising and emphasise reporting sudden breathlessness. You coordinate with the ward to check early mobilisation, illustrating your role in preventing complications through education and care planning.',
+        ar: 'علّم تمارين الكاحل والأرجل واشرح سبب الجوارب والأجهزة ومتى تُزال وشجع المشي. ورطّب ما لم يكن مقيداً. وراقب النزف مع مضادات التخثر: كدمات ودم في البول وبراز أسود وهبوط الهيموغلوبين. وعلّم المريض علامات الإنذار بعد الخروج: ألم السمانة وضيق نفس مفاجئ وألم صدر. ومعظم وفيات الجلطة بعد الجراحة يمكن منعها. سيناريو سريري: تعلم مريضًا بعد العملية كيفية تحريك الكاحلين وتشرح له أهمية الجوارب الضاغطة. توضح كيفية التحقق من الكدمات وتشدد على الإبلاغ عن ضيق التنفس المفاجئ. تنسق مع القسم لدعم الحركة المبكرة، مما يوضح دورك في الوقاية من المضاعفات من خلال التثقيف وتخطيط الرعاية.',
         kp: [
           'Teach ankle pumps, walking, and the purpose of stockings and devices',
           'Watch for bleeding on anticoagulants',
@@ -2104,8 +2109,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Stasis, endothelial injury and hypercoagulability', 'Pain, swelling and redness', 'Fever, tachycardia and tachypnoea', 'Hypoxia, acidosis and hypotension'],
         oAr: ['الركود وإصابة البطانة وفرط التخثر', 'الألم والتورم والاحمرار', 'الحمى والتسرع وزيادة التنفس', 'نقص الأكسجة والحُماض وهبوط الضغط'],
         c: 0,
-        e: 'These three conditions allow a clot to form.',
-        eAr: 'هذه الشروط الثلاثة تتيح تشكل الجلطة داخل الوريد.',
+        e: 'These three conditions allow a clot to form. Stasis, endothelial injury, and hypercoagulability directly contribute to thrombus formation.',
+        eAr: 'هذه الشروط الثلاثة تتيح تشكل الجلطة داخل الوريد. الركود الوريدي، وإصابة البطانة الغشائية، وفرط التخثر تساهم مباشرة في تشكل الخثرة.',
       },
       {
         q: 'Which is a sign of deep vein thrombosis?',
@@ -2131,8 +2136,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Massage the legs', 'Sit the patient up, give oxygen and call for urgent help', 'Ambulate the patient', 'Withhold oxygen'],
         oAr: ['دلك الأرجل', 'إجلاس المريض وإعطاء الأكسجين وطلب مساعدة عاجلة', 'تحريك المريض', 'حجب الأكسجين'],
         c: 1,
-        e: 'Oxygenation and urgent escalation come before investigation.',
-        eAr: 'الأكسجة والتصعيد العاجل قبل الفحوص التشخيصية.',
+        e: 'Oxygenation and urgent escalation come before investigation. Sitting up improves ventilation, and oxygen stabilizes the patient while awaiting urgent care.',
+        eAr: 'الأكسجة والتصعيد العاجل قبل الفحوص التشخيصية. الجلوس يحسن التهوية، والأكسجين يثبت حالة المريض أثناء انتظار الرعاية العاجلة.',
       },
       {
         q: 'Which measure prevents venous thromboembolism?',
@@ -2140,8 +2145,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Prolonged bed rest', 'Early mobilisation, leg exercises and compression devices', 'Fluid restriction', 'Keeping legs dependent'],
         oAr: ['راحة مطولة', 'حركة مبكرة وتمارين أرجل وأجهزة ضغط', 'تقييد سوائل', 'إبقاء الأرجل متدلية'],
         c: 1,
-        e: 'Prevention targets stasis and is highly effective.',
-        eAr: 'الوقاية تستهدف الركود الوريدي وهي فعالة جداً.',
+        e: 'Prevention targets stasis and is highly effective. Early mobilisation, leg exercises, and compression devices reduce stasis and clot risk.',
+        eAr: 'الوقاية تستهدف الركود الوريدي وهي فعالة جداً. التعبئة المبكرة، وتمارين الساق، وأجهزة الضغط تقلل الركود الوريدي وخطر الخثار.',
       },
       {
         q: 'Wound dehiscence means:',
@@ -2149,8 +2154,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Infection of the wound', 'Separation of the wound edges', 'Bowel protruding through the wound', 'A hypertrophic scar'],
         oAr: ['عدوى الجرح', 'تباعد حواف الجرح', 'خروج الأمعاء عبر الجرح', 'ندبة ضخامية'],
         c: 1,
-        e: 'Evisceration is the more severe stage where bowel protrudes.',
-        eAr: 'القيلة المرحلة الأشد حيث تخرج الأمعاء خارج الجرح.',
+        e: 'Evisceration is the more severe stage where bowel protrudes. Separation of wound edges exposes deeper tissues and requires immediate surgical intervention.',
+        eAr: 'القيلة المرحلة الأشد حيث تخرج الأمعاء خارج الجرح. انفصال حواف الجرح يعرض الأنسجة العميقة ويتطلب تدخلاً جراحياً فورياً.',
       },
       {
         q: 'A patient reports a popping sensation and serosanguinous drainage from the abdomen. The nurse should:',
@@ -2218,8 +2223,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Multimodal analgesia',
         tAr: 'التسكين متعدد الوسائل',
-        en: 'Multimodal analgesia combines drugs with different mechanisms so each can be used at a lower dose: paracetamol and NSAIDs for inflammation, opioids for severe pain, local anaesthetic infiltration or nerve blocks for the source, and adjuvants such as ketamine or gabapentinoids in selected cases. The result is better pain relief with fewer opioid side effects: less sedation, less nausea, less constipation and less respiratory depression.',
-        ar: 'التسكين متعدد الوسائل يجمع أدوية بآليات مختلفة ليُستخدم كل منها بجرعة أقل: الباراسيتامول ومضادات الالتهاب غير الستيرويدية للالتهاب والأفيونات للألم الشديد والتخدير الموضعي أو حجب الأعصاب للمصدر ومساعدات كالكيتامين والغابابنتين في حالات مختارة. والنتيجة تسكين أفضل بآثار أفيونية أقل: تهدئة وغثيان وإمساك وكبت تنفسي أقل.',
+        en: 'Multimodal analgesia combines drugs with different mechanisms so each can be used at a lower dose: paracetamol and NSAIDs for inflammation, opioids for severe pain, local anaesthetic infiltration or nerve blocks for the source, and adjuvants such as ketamine or gabapentinoids in selected cases. The result is better pain relief with fewer opioid side effects: less sedation, less nausea, less constipation and less respiratory depression. Bedside scenario: Your post-abdominal surgery patient has moderate pain. You check the prescription and contraindications, then give the prescribed paracetamol and NSAID, with a prescribed opioid only for breakthrough pain. You teach the patient about multimodal analgesia, explaining how each drug works differently to control pain with fewer side effects, and document the plan, checking a balanced approach to pain management.',
+        ar: 'التسكين متعدد الوسائل يجمع أدوية بآليات مختلفة ليُستخدم كل منها بجرعة أقل: الباراسيتامول ومضادات الالتهاب غير الستيرويدية للالتهاب والأفيونات للألم الشديد والتخدير الموضعي أو حجب الأعصاب للمصدر ومساعدات كالكيتامين والغابابنتين في حالات مختارة. والنتيجة تسكين أفضل بآثار أفيونية أقل: تهدئة وغثيان وإمساك وكبت تنفسي أقل. سيناريو سريري: يعاني مريضك بعد جراحة البطن من ألم معتدل. تتحقق من الوصفة الطبية وموانع الاستعمال، ثم تعطي الباراسيتامول ومضاد الالتهاب اللاستيرويدي الموصوفين، مع استخدام الأفيونيات الموصوفة فقط للألم الاختراقي. تعلم المريض عن المسكنات متعددة الوسائط، موضحًا كيف يعمل كل دواء بشكل مختلف للسيطرة على الألم مع تقليل الآثار الجانبية، وتوثق الخطة مع التحقق من نهج متوازن لإدارة الألم.',
         kp: [
           'Different mechanisms allow lower doses of each drug',
           'Paracetamol, NSAIDs, opioids, local anaesthetic, adjuvants',
@@ -2234,8 +2239,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Assessing pain properly',
         tAr: 'تقييم الألم بشكل صحيح',
-        en: 'Ask the patient to score pain at rest and on movement, using a 0 to 10 scale, a faces scale for those who cannot use numbers, or behavioural observation for patients who cannot report, such as the sedated or the confused. Record the site, character, radiation and what relieves it. Reassess after every intervention and document the effect: an assessment without a response is an unfinished loop.',
-        ar: 'اطلب من المريض تنقيط الألم في الراحة وعند الحركة بمقياس 0-10 أو مقياس الوجوه لمن لا يستخدم الأرقام أو بالملاحظة السلوكية لمن لا يستطيع الإبلاغ كالمهدأ أو المشوش. وسجل الموقع والطبيعة والانتشار وما يخففه. وأعد التقييم بعد كل تدخل ووثّق الأثر: فالتقييم دون استجابة حلقة غير مكتملة.',
+        en: 'Ask the patient to score pain at rest and on movement, using a 0 to 10 scale, a faces scale for those who cannot use numbers, or behavioural observation for patients who cannot report, such as the sedated or the confused. Record the site, character, radiation and what relieves it. Reassess after every intervention and document the effect: an assessment without a response is an unfinished loop. Bedside scenario: Your patient cannot report pain due to sedation. You use a behavioural pain scale, noting facial expressions and body movements. You record the pain characteristics and reassess after administering an analgesic, documenting the response to check the intervention\'s effectiveness and adjust the plan accordingly.',
+        ar: 'اطلب من المريض تنقيط الألم في الراحة وعند الحركة بمقياس 0-10 أو مقياس الوجوه لمن لا يستخدم الأرقام أو بالملاحظة السلوكية لمن لا يستطيع الإبلاغ كالمهدأ أو المشوش. وسجل الموقع والطبيعة والانتشار وما يخففه. وأعد التقييم بعد كل تدخل ووثّق الأثر: فالتقييم دون استجابة حلقة غير مكتملة. سيناريو سريري: مريضك لا يستطيع الإبلاغ عن الألم بسبب التخدير. تستخدم مقياس الألم السلوكي، ملاحظًا تعابير الوجه وحركات الجسم. تسجل خصائص الألم وتعيد التقييم بعد إعطاء المسكن، وتوثق الاستجابة لدعم فعالية التدخل وتعديل الخطة وفقًا لذلك.',
         kp: [
           'Score at rest and on movement; use faces or behaviour scales when needed',
           'Record site, character, radiation and relieving factors',
@@ -2250,8 +2255,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Opioids used safely',
         tAr: 'استخدام الأفيونات بأمان',
-        en: 'Opioids are effective and dangerous. Give the smallest dose that relieves pain, reassess in 15 to 30 minutes, and watch sedation, respiratory rate, oxygen saturation and carbon dioxide. Sedation precedes respiratory depression: a patient who is difficult to rouse needs assessment before another dose. Have naloxone available. Patient-controlled analgesia gives control but needs teaching, and only the patient must press the button.',
-        ar: 'الأفيونات فعالة وخطرة. أعطِ أصغر جرعة تخفف الألم وأعد التقييم بعد 15-30 دقيقة وراقب التهدئة ومعدل التنفس والتشبع وثاني أكسيد الكربون. والتهدئة تسبق الكبت التنفسي: فالمريض صعب الإيقاظ يحتاج تقييماً قبل جرعة أخرى. وأبقِ النالوكسون متاحاً. والتسكين الذي يتحكم به المريض يمنح سيطرة لكنه يحتاج تعليماً ولا يضغط الزر إلا المريض نفسه.',
+        en: 'Opioids are effective and dangerous. Give the smallest dose that relieves pain, reassess in 15 to 30 minutes, and watch sedation, respiratory rate, oxygen saturation and carbon dioxide. Sedation precedes respiratory depression: a patient who is difficult to rouse needs assessment before another dose. Have naloxone available. Patient-controlled analgesia gives control but needs teaching, and only the patient must press the button. Bedside scenario: Your patient receives a small opioid dose for severe pain. You reassess in a timely manner, observing for sedation and respiratory changes. You check naloxone is available and teach the patient about patient-controlled analgesia, emphasizing that only they should press the button, and document the response to the opioid.',
+        ar: 'الأفيونات فعالة وخطرة. أعطِ أصغر جرعة تخفف الألم وأعد التقييم بعد 15-30 دقيقة وراقب التهدئة ومعدل التنفس والتشبع وثاني أكسيد الكربون. والتهدئة تسبق الكبت التنفسي: فالمريض صعب الإيقاظ يحتاج تقييماً قبل جرعة أخرى. وأبقِ النالوكسون متاحاً. والتسكين الذي يتحكم به المريض يمنح سيطرة لكنه يحتاج تعليماً ولا يضغط الزر إلا المريض نفسه. سيناريو سريري: مريضك يتلقى جرعة صغيرة من الأفيونيات للألم الشديد. تعيد التقييم في الوقت المناسب، ملاحظًا التخدير والتغيرات التنفسية. تتأكد من توفر النالوكسون وتعّلم المريض عن المسكنات التي يتحكم فيها المريض، مؤكدًا على أنهم فقط يجب أن يضغطوا الزر، وتوثق الاستجابة للأفيونيات.',
         kp: [
           'Smallest effective dose; reassess in 15-30 minutes',
           'Sedation precedes respiratory depression; assess before repeating',
@@ -2266,8 +2271,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Blocks, catheters and non-drug care',
         tAr: 'الحجب والقساطر والرعاية غير الدوائية',
-        en: 'Nerve blocks and wound catheters give excellent pain relief with little systemic effect, but need monitoring for motor block, catheter dislodgement, leakage and local anaesthetic toxicity: tinnitus, metallic taste, perioral tingling, confusion, seizures. Non-drug measures add real benefit: positioning, splinting, ice, relaxation, distraction and sleep. Relieving pain is what allows the deep breathing and walking that prevent complications.',
-        ar: 'حجب الأعصاب وقساطر الجرح تعطي تسكيناً ممتازاً بأثر جهازي قليل لكنها تحتاج مراقبة الحجب الحركي وانخلاع القسطرة والتسرب وسمية التخدير الموضعي: طنين وطعم معدني وتنميل حول الفم وتشوش واختلاج. والإجراءات غير الدوائية تضيف نفعاً حقيقياً: الوضع والدعم والثلج والاسترخاء والتشتيت والنوم. وتسكين الألم هو ما يتيح التنفس العميق والمشي اللذين يمنعان المضاعفات.',
+        en: 'Nerve blocks and wound catheters give excellent pain relief with little systemic effect, but need monitoring for motor block, catheter dislodgement, leakage and local anaesthetic toxicity: tinnitus, metallic taste, perioral tingling, confusion, seizures. Non-drug measures add real benefit: positioning, splinting, ice, relaxation, distraction and sleep. Relieving pain is what allows the deep breathing and walking that prevent complications. Bedside scenario: Your patient has a nerve block for postoperative pain. You protect the numb limb, check its position and circulation, and monitor for motor block and signs of local anaesthetic toxicity such as perioral tingling, escalating any concern. You supervise mobilisation because weakness raises falls risk, and you document the checks.',
+        ar: 'حجب الأعصاب وقساطر الجرح تعطي تسكيناً ممتازاً بأثر جهازي قليل لكنها تحتاج مراقبة الحجب الحركي وانخلاع القسطرة والتسرب وسمية التخدير الموضعي: طنين وطعم معدني وتنميل حول الفم وتشوش واختلاج. والإجراءات غير الدوائية تضيف نفعاً حقيقياً: الوضع والدعم والثلج والاسترخاء والتشتيت والنوم. وتسكين الألم هو ما يتيح التنفس العميق والمشي اللذين يمنعان المضاعفات. سيناريو سريري: لدى مريضك حصار عصبي لألم ما بعد الجراحة. تحمي الطرف المخدر، وتتحقق من وضعيته ودورته الدموية، وتراقب الحصار الحركي وعلامات سمية المخدر الموضعي مثل الوخز حول الفم، وتصعّد أي قلق. تشرف على الحركة لأن الضعف يرفع خطر السقوط، وتوثق الفحوص.',
         kp: [
           'Blocks and catheters: monitor motor block, dislodgement and toxicity',
           'Local anaesthetic toxicity: tinnitus, metallic taste, perioral tingling, seizures',
@@ -2305,8 +2310,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Only at rest', 'At rest and on movement, with reassessment after treatment', 'Once a day', 'Only if the patient complains'],
         oAr: ['في الراحة فقط', 'في الراحة وعند الحركة مع إعادة تقييم بعد العلاج', 'مرة يومياً', 'فقط إن شكا المريض'],
         c: 1,
-        e: 'Movement pain is what limits breathing and walking.',
-        eAr: 'ألم الحركة هو ما يحد من التنفس والمشي ويؤخر التعافي. فالتسكين الكافي شرط للتأهيل.',
+        e: 'Movement pain is what limits breathing and walking. Reassessment after treatment supports pain control, enabling effective rehabilitation.',
+        eAr: 'ألم الحركة هو ما يحد من التنفس والمشي ويؤخر التعافي. فالتسكين الكافي شرط للتأهيل. إعادة التقييم بعد العلاج تدعم السيطرة على الألم، مما يمكن من إعادة التأهيل الفعال.',
       },
       {
         q: 'Which sign precedes opioid-induced respiratory depression?',
@@ -2350,8 +2355,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Falling because of motor weakness', 'Hypertension', 'Hyperthermia', 'Polycythaemia'],
         oAr: ['السقوط بسبب ضعف حركي', 'ارتفاع الضغط', 'فرط حرارة', 'كثرة الحمر'],
         c: 0,
-        e: 'Motor block means the leg cannot bear weight safely.',
-        eAr: 'الحجب الحركي يعني أن الساق لا تحمل الوزن بأمان.',
+        e: 'Motor block means the leg cannot bear weight safely. Motor weakness from the block increases fall risk due to impaired weight-bearing ability.',
+        eAr: 'الحجب الحركي يعني أن الساق لا تحمل الوزن بأمان. الضعف الحركي الناتج عن الحجب يزيد خطر السقوط بسبب ضعف القدرة على تحمل الوزن.',
       },
       {
         q: 'Which non-drug measure helps postoperative pain?',
@@ -2401,8 +2406,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Carcinogenesis',
         tAr: 'تكون السرطان',
-        en: 'Cancer begins with damage to DNA in a single cell. Initiators such as radiation, tobacco carcinogens and some viruses mutate genes; promoters such as chronic inflammation and hormones encourage the damaged cell to multiply. Several mutations must accumulate before a cell escapes normal control. That is why cancer usually takes years to develop and why reducing exposure early matters more than any single test.',
-        ar: 'يبدأ السرطان بتلف الحمض النووي في خلية واحدة. والمحرضات كالإشعاع ومسرطنات التبغ وبعض الفيروسات تطفّر الجينات، والمعززات كالالتهاب المزمن والهرمونات تشجع الخلية المتضررة على التكاثر. ويجب تراكم عدة طفرات قبل أن تفلت الخلية من التحكم الطبيعي. ولهذا يستغرق السرطان سنوات ولهذا يهم تقليل التعرض مبكراً أكثر من أي فحص منفرد.',
+        en: 'Cancer begins with damage to DNA in a single cell. Initiators such as radiation, tobacco carcinogens and some viruses mutate genes; promoters such as chronic inflammation and hormones encourage the damaged cell to multiply. Several mutations must accumulate before a cell escapes normal control. That is why cancer usually takes years to develop and why reducing exposure early matters more than any single test. Bedside scenario: A patient with a history of heavy smoking presents with a persistent cough. You assess for signs of respiratory distress and escalate concerns to the medical team. After stabilization, you teach the patient about carcinogenesis, explaining how tobacco carcinogens can mutate genes and promote cancer development over years, emphasizing the importance of early intervention.',
+        ar: 'يبدأ السرطان بتلف الحمض النووي في خلية واحدة. والمحرضات كالإشعاع ومسرطنات التبغ وبعض الفيروسات تطفّر الجينات، والمعززات كالالتهاب المزمن والهرمونات تشجع الخلية المتضررة على التكاثر. ويجب تراكم عدة طفرات قبل أن تفلت الخلية من التحكم الطبيعي. ولهذا يستغرق السرطان سنوات ولهذا يهم تقليل التعرض مبكراً أكثر من أي فحص منفرد. سيناريو سريري: مريض لديه تاريخ من التدخين الشره يعاني من سعال مستمر. تقوم بتقييم علامات ضيق التنفس وتصعيد المخاوف إلى الفريق الطبي. بعد الاستقرار، تشرح للمريض عملية التسرطن، موضحًا كيف يمكن لمواد التبغ المسرطنة أن تسبب طفرات جينية وتعزز نمو السرطان على مدى سنوات، مع التأكيد على أهمية التدخل المبكر.',
         kp: [
           'DNA damage in a single cell starts the process',
           'Initiators mutate; promoters encourage multiplication',
@@ -2417,8 +2422,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The hallmarks of cancer',
         tAr: 'سمات السرطان',
-        en: 'Cancer cells share capabilities: they multiply without growth signals, ignore stop signals, resist programmed death, divide indefinitely, build their own blood supply, invade and metastasise. Metastasis spreads through lymphatics, blood and direct seeding, which is why staging looks at nodes and distant organs. Understanding these hallmarks explains why treatments target angiogenesis, immune checkpoints and specific mutations.',
-        ar: 'تشترك الخلايا السرطانية في قدرات: تتكاثر بلا إشارات نمو وتتجاهل إشارات التوقف وتقاوم الموت المبرمج وتنقسم بلا حد وتبني إمدادها الدموي وتغزو وتنتشر. والانتشار يتم عبر الأوعية اللمفية والدم والبذر المباشر ولهذا ينظر التصنيف للعقد والأعضاء البعيدة. وفهم هذه السمات يفسر استهداف العلاجات لتكوين الأوعية ونقاط التفتيش المناعية والطفرات المحددة.',
+        en: 'Cancer cells share capabilities: they multiply without growth signals, ignore stop signals, resist programmed death, divide indefinitely, build their own blood supply, invade and metastasise. Metastasis spreads through lymphatics, blood and direct seeding, which is why staging looks at nodes and distant organs. Understanding these hallmarks explains why treatments target angiogenesis, immune checkpoints and specific mutations. Bedside scenario: A patient with advanced cancer is experiencing rapid tumor growth and new metastases. You assess for pain and distress, and escalate to the oncology team. After assessment, you explain the hallmarks of cancer, highlighting how the tumor\'s ability to build its own blood supply and metastasize influences the treatment plan, including targeted therapies.',
+        ar: 'تشترك الخلايا السرطانية في قدرات: تتكاثر بلا إشارات نمو وتتجاهل إشارات التوقف وتقاوم الموت المبرمج وتنقسم بلا حد وتبني إمدادها الدموي وتغزو وتنتشر. والانتشار يتم عبر الأوعية اللمفية والدم والبذر المباشر ولهذا ينظر التصنيف للعقد والأعضاء البعيدة. وفهم هذه السمات يفسر استهداف العلاجات لتكوين الأوعية ونقاط التفتيش المناعية والطفرات المحددة. سيناريو سريري: مريض يعاني من سرطان متقدم ويواجه نموًا سريعًا للأورام وانتشار نقائل جديدة. تقوم بتقييم الألم والضيق، وتصعيد الحالة إلى فريق الأورام. بعد التقييم، تشرح للمريض خصائص السرطان، مع التركيز على كيفية تأثير قدرة الورم على بناء أوعيته الدموية والانتشار على خطة العلاج، بما في ذلك العلاجات الموجهة.',
         kp: [
           'Uncontrolled growth, resistance to death, angiogenesis, invasion',
           'Metastasis via lymphatics, blood and seeding',
@@ -2433,8 +2438,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Benign versus malignant',
         tAr: 'الحميد مقابل الخبيث',
-        en: 'Benign tumours grow slowly, stay encapsulated, do not invade or metastasise and are named by tissue plus the suffix -oma. Malignant tumours invade, spread and are graded by how much they resemble normal tissue. Grade predicts aggressiveness; stage predicts survival. A low-grade tumour can still be advanced in stage, and the two answer different questions.',
-        ar: 'الأورام الحميدة تنمو ببطء وتبقى محاطة بكبسولة ولا تغزو ولا تنتشر وتُسمى بالنسيج مع لاحقة -oma. والخبيثة تغزو وتنتشر وتُدرَّج بمقدار شبهها بالنسيج الطبيعي. والدرجة تتنبأ بالشراسة والمرحلة بالبقيا. وقد يكون ورم منخفض الدرجة متقدماً في المرحلة وهما يجيبان عن سؤالين مختلفين.',
+        en: 'Benign tumours grow slowly, stay encapsulated, do not invade or metastasise and are named by tissue plus the suffix -oma. Malignant tumours invade, spread and are graded by how much they resemble normal tissue. Grade predicts aggressiveness; stage predicts survival. A low-grade tumour can still be advanced in stage, and the two answer different questions. Bedside scenario: A patient awaiting results for a breast lump is anxious about whether it is benign or malignant. You assess the patient\'s understanding and escalate concerns to the surgeon. After assessment, you explain the differences between benign and malignant tumors, focusing on how malignancy involves invasion and spread, and discuss the importance of grading and staging in planning care.',
+        ar: 'الأورام الحميدة تنمو ببطء وتبقى محاطة بكبسولة ولا تغزو ولا تنتشر وتُسمى بالنسيج مع لاحقة -oma. والخبيثة تغزو وتنتشر وتُدرَّج بمقدار شبهها بالنسيج الطبيعي. والدرجة تتنبأ بالشراسة والمرحلة بالبقيا. وقد يكون ورم منخفض الدرجة متقدماً في المرحلة وهما يجيبان عن سؤالين مختلفين. سيناريو سريري: مريضة تنتظر نتائج فحص كتلة في الثدي وتشعر بالقلق حول ما إذا كانت حميدة أو خبيثة. تقيّم فهم المريضة وتصعّد المخاوف إلى الجراح. بعد التقييم، تشرح الفروق بين الأورام الحميدة والخبيثة، مع التركيز على أن الخباثة تتدعم الغزو والانتشار، وتناقش أهمية التصنيف والمرحلة في تخطيط الرعاية.',
         kp: [
           'Benign: slow, encapsulated, no invasion or spread',
           'Malignant: invasive and metastatic',
@@ -2449,8 +2454,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Risk factors and prevention',
         tAr: 'عوامل الخطر والوقاية',
-        en: 'Around a third of cancers are linked to modifiable factors: tobacco, alcohol, obesity, physical inactivity, poor diet, sun exposure and some infections such as HPV, hepatitis B and H. pylori. Prevention is vaccination, screening, smoking cessation and weight and activity change. Nurses deliver most of this: they explain screening, give vaccines and support behaviour change without blaming the patient for their illness.',
-        ar: 'نحو ثلث السرطانات مرتبط بعوامل قابلة للتعديل: التبغ والكحول والسمنة وقلة النشاط وسوء التغذية والتعرض للشمس وبعض العدوى كفيروس الورم الحلمي والتهاب الكبد ب والملوية البوابية. والوقاية تطعيم وفحص وإيقاف تدخين وتغيير وزن ونشاط. والممرضون يقدمون معظم ذلك: يشرحون الفحص ويعطون التطعيمات ويدعمون تغيير السلوك دون لوم المريض على مرضه.',
+        en: 'Around a third of cancers are linked to modifiable factors: tobacco, alcohol, obesity, physical inactivity, poor diet, sun exposure and some infections such as HPV, hepatitis B and H. pylori. Prevention is vaccination, screening, smoking cessation and weight and activity change. Nurses deliver most of this: they explain screening, give vaccines and support behaviour change without blaming the patient for their illness. Bedside scenario: A patient with a history of obesity and physical inactivity is concerned about cancer risk. You assess their readiness for change and escalate to the dietitian and physiotherapist. After assessment, you teach the patient about modifiable risk factors, emphasizing the role of weight management and physical activity in prevention, and support them in setting achievable goals without blame.',
+        ar: 'نحو ثلث السرطانات مرتبط بعوامل قابلة للتعديل: التبغ والكحول والسمنة وقلة النشاط وسوء التغذية والتعرض للشمس وبعض العدوى كفيروس الورم الحلمي والتهاب الكبد ب والملوية البوابية. والوقاية تطعيم وفحص وإيقاف تدخين وتغيير وزن ونشاط. والممرضون يقدمون معظم ذلك: يشرحون الفحص ويعطون التطعيمات ويدعمون تغيير السلوك دون لوم المريض على مرضه. سيناريو سريري: مريض لديه تاريخ من السمنة والخمول البدني يشعر بالقلق بشأن خطر الإصابة بالسرطان. تقوم بتقييم استعداده للتغيير وتصعيد الحالة إلى أخصائي التغذية والعلاج الطبيعي. بعد التقييم، تشرح للمريض العوامل القابلة للتعديل، مع التركيز على دور إدارة الوزن والنشاط البدني في الوقاية، وتدعمه في وضع أهداف قابلة للتحقيق دون لوم.',
         kp: [
           'About a third of cancers relate to modifiable factors',
           'Vaccination, screening, smoking cessation, weight and activity',
@@ -2470,8 +2475,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['A bacterial infection', 'DNA damage in a single cell', 'A hormonal imbalance alone', 'An injury'],
         oAr: ['عدوى بكتيرية', 'تلف الحمض النووي في خلية واحدة', 'اختلال هرموني وحده', 'إصابة'],
         c: 1,
-        e: 'Accumulated mutations allow a cell to escape normal control.',
-        eAr: 'الطفرات المتراكمة تتيح للخلية الإفلات من التحكم الطبيعي.',
+        e: 'Accumulated mutations allow a cell to escape normal control. DNA damage initiates uncontrolled cell division, leading to tumor formation.',
+        eAr: 'الطفرات المتراكمة تتيح للخلية الإفلات من التحكم الطبيعي. الضرر في الحمض النووي يبدأ الانقسام الخلوي غير المنضبط، مما يؤدي إلى تكوين الورم.',
       },
       {
         q: 'A promoter in carcinogenesis:',
@@ -2497,8 +2502,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Encapsulation', 'Invasion and metastasis', 'Slow growth', 'Similarity to normal tissue'],
         oAr: ['المكبسلة', 'الغزو والانتشار', 'النمو البطيء', 'الشبه بالنسيج الطبيعي'],
         c: 1,
-        e: 'Invasion and metastasis define malignancy.',
-        eAr: 'الغزو والانتشار يعرّفان الخباثة. وليس حجم الورم وحده ما يحدد الخباثة.',
+        e: 'Invasion and metastasis define malignancy. Benign tumours remain localized, while malignancy invades locally and spreads distantly.',
+        eAr: 'الغزو والانتشار يعرّفان الخباثة. وليس حجم الورم وحده ما يحدد الخباثة. الأورام الحميدة تبقى محصورة، بينما الخبيثة تغزو محلياً وتنتشر بعيداً.',
       },
       {
         q: 'Tumour grade describes:',
@@ -2506,8 +2511,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['How far it has spread', 'How much the cells resemble normal tissue', 'The patient age', 'The tumour size only'],
         oAr: ['مدى انتشاره', 'مقدار شبه الخلايا بالنسيج الطبيعي', 'عمر المريض', 'حجم الورم فقط'],
         c: 1,
-        e: 'Grade is differentiation; stage is extent.',
-        eAr: 'الدرجة تمايز والمرحلة امتداد، وهما مختلفان تماماً.',
+        e: 'Grade is differentiation; stage is extent. Well-differentiated cells resemble normal tissue, reflecting lower grade.',
+        eAr: 'الدرجة تمايز والمرحلة امتداد، وهما مختلفان تماماً. الخلايا المتمايزة جيداً تشبه النسيج الطبيعي، مما يعكس درجة منخفضة.',
       },
       {
         q: 'Which infection is linked to cervical cancer?',
@@ -2524,8 +2529,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Family history', 'Tobacco smoking', 'Age', 'Genetic mutation'],
         oAr: ['التاريخ العائلي', 'تدخين التبغ', 'العمر', 'الطفرة الجينية'],
         c: 1,
-        e: 'Smoking cessation reduces risk at any age.',
-        eAr: 'إيقاف التدخين يقلل الخطر في أي عمر. ويُطلب قبل الجراحة بأربعة أسابيع على الأقل.',
+        e: 'Smoking cessation reduces risk at any age. Unlike age or genetics, tobacco exposure is modifiable, and stopping reduces future risk.',
+        eAr: 'إيقاف التدخين يقلل الخطر في أي عمر. ويُطلب قبل الجراحة بأربعة أسابيع على الأقل. على عكس العمر أو الجينات، التعرض للتبغ قابل للتعديل، والإقلاع يقلل الخطر المستقبلي.',
       },
       {
         q: 'Metastasis occurs through:',
@@ -2542,8 +2547,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Blame them for their illness', 'Offer support, explain cessation benefits and avoid judgment', 'Ignore the topic', 'Refuse care'],
         oAr: ['لومه على مرضه', 'تقديم الدعم وشرح فوائد الإيقاف دون حكم', 'إغفال الموضوع', 'رفض الرعاية'],
         c: 1,
-        e: 'Judgment damages trust and reduces the chance of change.',
-        eAr: 'الحكم يضر الثقة ويقلل فرصة التغيير السلوكي عند المريض. فالحوار المحترم أنجع.',
+        e: 'Judgment damages trust and reduces the chance of change. Supportive communication motivates patients to consider quitting smoking.',
+        eAr: 'الحكم يضر الثقة ويقلل فرصة التغيير السلوكي عند المريض. فالحوار المحترم أنجع. التواصل الداعم يحفز المرضى على التفكير في الإقلاع عن التدخين.',
       },
       {
         q: 'Which statement about benign tumours is correct?',
@@ -2560,8 +2565,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Because cells divide slowly', 'Because several mutations must accumulate', 'Because it is always inherited', 'Because the immune system blocks it permanently'],
         oAr: ['لأن الخلايا تنقسم ببطء', 'لأن عدة طفرات يجب أن تتراكم', 'لأنه وراثي دائماً', 'لأن المناعة تحجبه دائماً'],
         c: 1,
-        e: 'Multiple hits are needed before control mechanisms fail.',
-        eAr: 'تلزم ضربات متعددة قبل فشل آليات التحكم الخلوية. ولهذا تُجمع عوامل الخطر لا تُعد منفردة.',
+        e: 'Multiple hits are needed before control mechanisms fail. Accumulated mutations gradually disable protective cellular mechanisms.',
+        eAr: 'تلزم ضربات متعددة قبل فشل آليات التحكم الخلوية. ولهذا تُجمع عوامل الخطر لا تُعد منفردة. الطفرات المتراكمة تعطل تدريجياً آليات الحماية الخلوية.',
       },
       {
         q: 'Which prevention measure has the strongest evidence for cervical cancer?',
@@ -2584,8 +2589,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'TNM staging explained',
         tAr: 'نظام TNM',
-        en: 'TNM describes the anatomical extent of cancer: T is the primary tumour size and invasion, N is regional node involvement, M is distant metastasis. Each gets a number, and the combination gives a stage from I to IV. Stage is the strongest single predictor of survival and decides whether treatment aims at cure or control. It is a clinical stage before surgery and a pathological stage after.',
-        ar: 'يصف TNM الامتداد التشريحي للسرطان: T حجم الورم الأولي وغزوه وN إصابة العقد الإقليمية وM الانتشار البعيد. ولكل رقم والتركيب يعطي مرحلة من الأولى للرابعة. والمرحلة أقوى منبئ مفرد للبقيا وتقرر هل يهدف العلاج للشفاء أم للضبط. وهي مرحلة إكلينيكية قبل الجراحة ومرضية بعدها.',
+        en: 'TNM describes the anatomical extent of cancer: T is the primary tumour size and invasion, N is regional node involvement, M is distant metastasis. Each gets a number, and the combination gives a stage from I to IV. Stage is the strongest single predictor of survival and decides whether treatment aims at cure or control. It is a clinical stage before surgery and a pathological stage after. Bedside scenario: You admit a patient with a new lung mass. You assess for symptoms suggesting metastasis, like bone pain or headaches, and escalate concerns to the team. Later, you explain the TNM system: the T for the tumour size, N for lymph node involvement, and M for metastasis, which together give a stage that guides treatment goals.',
+        ar: 'يصف TNM الامتداد التشريحي للسرطان: T حجم الورم الأولي وغزوه وN إصابة العقد الإقليمية وM الانتشار البعيد. ولكل رقم والتركيب يعطي مرحلة من الأولى للرابعة. والمرحلة أقوى منبئ مفرد للبقيا وتقرر هل يهدف العلاج للشفاء أم للضبط. وهي مرحلة إكلينيكية قبل الجراحة ومرضية بعدها. سيناريو سريري: تستقبل مريضًا مصابًا بورم رئوي جديد. تقيّم الأعراض التي تشير إلى النقائل، مثل آلام العظام أو الصداع، وتصعّد المخاوف إلى الفريق. لاحقًا، تشرح نظام TNM: T لحجم الورم، N لتأثر العقد اللمفاوية، وM للنقائل، والتي تعطي معًا مرحلة تحدد أهداف العلاج.',
         kp: [
           'T tumour, N nodes, M metastasis',
           'Combination gives stage I to IV',
@@ -2600,8 +2605,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Grade and biology',
         tAr: 'الدرجة والبيولوجيا',
-        en: 'Grade describes differentiation: well differentiated looks like normal tissue and grows slowly; poorly differentiated is aggressive. Beyond anatomy, biology matters: hormone receptor status in breast cancer, HER2 amplification, EGFR and ALK mutations in lung cancer, mismatch repair status in colorectal cancer. These markers decide whether targeted therapy or immunotherapy will work, which is why tissue is tested, not just measured.',
-        ar: 'تصف الدرجة التمايز: المتمايز جيداً يشبه النسيج الطبيعي وينمو ببطء والسيئ التمايز شرس. وخارج التشريح تهم البيولوجيا: حالة مستقبلات الهرمون في سرطان الثدي وتضاعف HER2 وطفرات EGFR وALK في الرئة وحالة إصلاح عدم التطابق في القولون. وهذه الواسمات تقرر نجاح العلاج الموجه أو المناعي ولهذا يُفحص النسيج لا يُقاس فقط.',
+        en: 'Grade describes differentiation: well differentiated looks like normal tissue and grows slowly; poorly differentiated is aggressive. Beyond anatomy, biology matters: hormone receptor status in breast cancer, HER2 amplification, EGFR and ALK mutations in lung cancer, mismatch repair status in colorectal cancer. These markers decide whether targeted therapy or immunotherapy will work, which is why tissue is tested, not just measured. Bedside scenario: You explain to a breast cancer patient that her tumour is hormone receptor-positive. You clarify how this guides targeted therapy, not just surgery. You coordinate with the oncologist to check tissue testing, demonstrating your role in linking biology to treatment decisions.',
+        ar: 'تصف الدرجة التمايز: المتمايز جيداً يشبه النسيج الطبيعي وينمو ببطء والسيئ التمايز شرس. وخارج التشريح تهم البيولوجيا: حالة مستقبلات الهرمون في سرطان الثدي وتضاعف HER2 وطفرات EGFR وALK في الرئة وحالة إصلاح عدم التطابق في القولون. وهذه الواسمات تقرر نجاح العلاج الموجه أو المناعي ولهذا يُفحص النسيج لا يُقاس فقط. سيناريو سريري: تشرح لمريضة مصابة بسرطان الثدي أن الورم لديها إيجابي لمستقبلات الهرمونات. توضح كيف يوجه هذا العلاج المستهدف، وليس الجراحة فقط. تنسق مع أخصائي الأورام لدعم فحص الأنسجة، مما يظهر دورك في ربط البيولوجيا بقرارات العلاج.',
         kp: [
           'Grade: well to poorly differentiated',
           'Receptors and mutations guide targeted therapy',
@@ -2616,8 +2621,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Other prognostic factors',
         tAr: 'عوامل مآل أخرى',
-        en: 'Performance status predicts tolerance of treatment better than age. Comorbidities, nutrition, weight loss, and biomarkers such as lactate dehydrogenase and circulating tumour markers add information. Lymphovascular invasion and margin status after surgery affect recurrence. The nurse contributes functional assessment: can the patient walk, eat, self-care? That is often what decides whether intensive treatment is safe.',
-        ar: 'الحالة الوظيفية تتنبأ بتحمل العلاج أفضل من العمر. والأمراض المصاحبة والتغذية وفقد الوزن وواسمات كنازعة هيدروجين اللاكتات وواسمات الورم الجائلة تضيف معلومات. والغزو اللمفي الوعائي وحالة الهوامش بعد الجراحة تؤثر على النكس. ويسهم الممرض في التقييم الوظيفي: هل يستطيع المريض المشي والأكل والعناية بنفسه؟ وهذا غالباً ما يقرر أمان العلاج المكثف.',
+        en: 'Performance status predicts tolerance of treatment better than age. Comorbidities, nutrition, weight loss, and biomarkers such as lactate dehydrogenase and circulating tumour markers add information. Lymphovascular invasion and margin status after surgery affect recurrence. The nurse contributes functional assessment: can the patient walk, eat, self-care? That is often what decides whether intensive treatment is safe. Bedside scenario: You notice a patient with colorectal cancer is losing weight and struggling to eat. You assess their performance status, noting they need help with self-care, and document this. You escalate concerns about nutrition and tolerance of treatment, and coordinate a dietitian referral to support their needs before the next therapy session.',
+        ar: 'الحالة الوظيفية تتنبأ بتحمل العلاج أفضل من العمر. والأمراض المصاحبة والتغذية وفقد الوزن وواسمات كنازعة هيدروجين اللاكتات وواسمات الورم الجائلة تضيف معلومات. والغزو اللمفي الوعائي وحالة الهوامش بعد الجراحة تؤثر على النكس. ويسهم الممرض في التقييم الوظيفي: هل يستطيع المريض المشي والأكل والعناية بنفسه؟ وهذا غالباً ما يقرر أمان العلاج المكثف. سيناريو سريري: تلاحظين أن مريضًا مصابًا بسرطان القولون يفقد الوزن ويواجه صعوبة في الأكل. تقيّمين حالته الوظيفية، وتلاحظين أنه يحتاج إلى مساعدة في العناية الشخصية، وتوثّقين ذلك. تصعّدين المخاوف المتعلقة بالتغذية وقدرته على تحمل العلاج، وتنسقين لإحالته إلى أخصائي التغذية لدعم احتياجاته قبل الجلسة العلاجية التالية.',
         kp: [
           'Performance status predicts tolerance better than age',
           'Nutrition, weight loss and biomarkers add information',
@@ -2632,8 +2637,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What staging means for the patient',
         tAr: 'ماذا يعني التصنيف للمريض',
-        en: 'Staging is frightening, and the nurse often explains it. Use plain language: where the cancer is, whether it has spread, and what the stage means for the plan. Avoid predicting survival from a stage number; ranges are wide and individuals differ. Encourage questions, write down what the team said, and check understanding. Hope and honesty can coexist: the plan can change, and treatment aims are discussed openly.',
-        ar: 'التصنيف مخيف وكثيراً ما يشرحه الممرض. استخدم لغة بسيطة: أين السرطان وهل انتشر وماذا تعني المرحلة للخطة. وتجنب التنبؤ بالبقيا من رقم المرحلة فالنطاقات واسعة والأفراد يختلفون. وشجع الأسئلة واكتب ما قاله الفريق وتحقق من الفهم. ويمكن للأمل والصدق أن يتعايشا: فالخطة قد تتغير وأهداف العلاج تُناقش بصراحة.',
+        en: 'Staging is frightening, and the nurse often explains it. Use plain language: where the cancer is, whether it has spread, and what the stage means for the plan. Avoid predicting survival from a stage number; ranges are wide and individuals differ. Encourage questions, write down what the team said, and check understanding. Hope and honesty can coexist: the plan can change, and treatment aims are discussed openly. Bedside scenario: A patient with stage III lung cancer is anxious about survival. You explain the stage reflects the cancer\'s location and spread, not a timeline. You use simple terms, write down key points, and check his understanding. You reassure him that the treatment plan is tailored, and hope and honesty guide every step.',
+        ar: 'التصنيف مخيف وكثيراً ما يشرحه الممرض. استخدم لغة بسيطة: أين السرطان وهل انتشر وماذا تعني المرحلة للخطة. وتجنب التنبؤ بالبقيا من رقم المرحلة فالنطاقات واسعة والأفراد يختلفون. وشجع الأسئلة واكتب ما قاله الفريق وتحقق من الفهم. ويمكن للأمل والصدق أن يتعايشا: فالخطة قد تتغير وأهداف العلاج تُناقش بصراحة. سيناريو سريري: يشعر مريض مصاب بسرطان الرئة في المرحلة الثالثة بالقلق بشأن البقاء. توضح له أن المرحلة تعكس موقع السرطان وانتشاره، وليست جدولًا زمنيًا. تستخدم مصطلحات بسيطة، وتدون النقاط الرئيسية، وتتحقق من فهمه. تطمئنه بأن خطة العلاج مصممة خصيصًا له، وأن الأمل والصدق يوجهان كل خطوة.',
         kp: [
           'Explain location, spread and what stage means for the plan',
           'Do not predict survival from a stage number',
@@ -2653,8 +2658,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Tumour size', 'Regional lymph nodes', 'Distant metastasis', 'Grade'],
         oAr: ['حجم الورم', 'العقد اللمفية الإقليمية', 'الانتشار البعيد', 'الدرجة'],
         c: 1,
-        e: 'T is tumour, N is nodes and M is metastasis.',
-        eAr: 'T الورم وN العقد وM الانتشار في تصنيف المرحلة. وكل حرف يصف امتداد المرض.',
+        e: 'T is tumour, N is nodes and M is metastasis. Node involvement reflects regional spread, a key staging factor.',
+        eAr: 'T الورم وN العقد وM الانتشار في تصنيف المرحلة. وكل حرف يصف امتداد المرض. تأثر العقد يعكس الانتشار الإقليمي، وهو عامل رئيسي في تحديد المرحلة.',
       },
       {
         q: 'Stage IV cancer generally means:',
@@ -2698,8 +2703,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Performance status', 'Blood group', 'Height', 'Tumour grade'],
         oAr: ['الحالة الوظيفية', 'زمرة الدم', 'الطول', 'درجة الورم'],
         c: 0,
-        e: 'Functional capacity reflects physiological reserve.',
-        eAr: 'القدرة الوظيفية تعكس الاحتياطي الفسيولوجي قبل العلاج الشديد. والهشاشة تكشف الخطر الخفي.',
+        e: 'Functional capacity reflects physiological reserve. Performance status assesses daily function, not just chronological age.',
+        eAr: 'القدرة الوظيفية تعكس الاحتياطي الفسيولوجي قبل العلاج الشديد. والهشاشة تكشف الخطر الخفي. حالة الأداء تقيّم الوظيفة اليومية، وليس العمر الزمني فقط.',
       },
       {
         q: 'A positive surgical margin means:',
@@ -2725,8 +2730,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['A better prognosis', 'Higher risk of recurrence and spread', 'A benign lesion', 'No need for follow-up'],
         oAr: ['مآل أفضل', 'خطر أعلى للنكس والانتشار', 'آفة حميدة', 'لا حاجة لمتابعة'],
         c: 1,
-        e: 'Tumour cells in vessels signal a route for metastasis.',
-        eAr: 'خلايا الورم في الأوعية تشير لطريق للانتشار عبر الدم. وهذا يرفع خطر النكس.',
+        e: 'Tumour cells in vessels signal a route for metastasis. Vascular invasion increases the likelihood of distant metastasis.',
+        eAr: 'خلايا الورم في الأوعية تشير لطريق للانتشار عبر الدم. وهذا يرفع خطر النكس. الغزو الوعائي يزيد احتمال الانتشار البعيد.',
       },
       {
         q: 'Why is tissue testing needed beyond measuring the tumour?',
@@ -2767,8 +2772,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'How chemotherapy works',
         tAr: 'كيف يعمل العلاج الكيميائي',
-        en: 'Cytotoxic chemotherapy kills rapidly dividing cells, which includes cancer cells but also bone marrow, hair follicles, gut lining and mucous membranes. That explains the side effect pattern. Drugs act at different points in the cell cycle, which is why combinations and schedules matter. Treatment can be curative, adjuvant after surgery, neoadjuvant before surgery, or palliative to control symptoms.',
-        ar: 'يقتل العلاج الكيميائي السام للخلايا الخلايا سريعة الانقسام، وهذا يشمل الخلايا السرطانية وأيضاً نخاع العظم وبصيلات الشعر وبطانة الأمعاء والأغشية المخاطية. ولهذا يظهر نمط الآثار الجانبية. والأدوية تعمل في نقاط مختلفة من دورة الخلية ولهذا تهم التوليفات والجداول. وقد يكون العلاج شافياً أو مساعداً بعد الجراحة أو قبلها أو تلطيفياً لضبط الأعراض.',
+        en: 'Cytotoxic chemotherapy kills rapidly dividing cells, which includes cancer cells but also bone marrow, hair follicles, gut lining and mucous membranes. That explains the side effect pattern. Drugs act at different points in the cell cycle, which is why combinations and schedules matter. Treatment can be curative, adjuvant after surgery, neoadjuvant before surgery, or palliative to control symptoms. Bedside scenario: You notice your patient\'s mucous membranes are inflamed after starting chemotherapy. You assess for other side effects like hair loss or gut symptoms, then escalate concerns to the team. You document findings and teach the patient that these effects come from the drug targeting fast-growing cells, not just cancer.',
+        ar: 'يقتل العلاج الكيميائي السام للخلايا الخلايا سريعة الانقسام، وهذا يشمل الخلايا السرطانية وأيضاً نخاع العظم وبصيلات الشعر وبطانة الأمعاء والأغشية المخاطية. ولهذا يظهر نمط الآثار الجانبية. والأدوية تعمل في نقاط مختلفة من دورة الخلية ولهذا تهم التوليفات والجداول. وقد يكون العلاج شافياً أو مساعداً بعد الجراحة أو قبلها أو تلطيفياً لضبط الأعراض. سيناريو سريري: تلاحظ التهاب الأغشية المخاطية لدى مريضك بعد بدء العلاج الكيميائي. تقيّم الأعراض الجانبية الأخرى مثل تساقط الشعر أو اضطرابات الجهاز الهضمي، ثم تتصاعد المخاوف إلى الفريق. توثق النتائج وتشرح للمريض أن هذه التأثيرات ناتجة عن استهداف الدواء للخلايا سريعة الانقسام، وليس فقط الخلايا السرطانية.',
         kp: [
           'Kills rapidly dividing cells, including normal marrow, hair and gut',
           'Explains the side effect pattern',
@@ -2783,8 +2788,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Safe handling',
         tAr: 'التداول الآمن',
-        en: 'Cytotoxic drugs are hazardous to the nurse as well as the patient. Prepare in a biological safety cabinet, wear double gloves, a gown, eye protection and a mask, use closed systems and luer-lock connections, and never eat, drink or apply cosmetics in the preparation area. Spills need a spill kit and a documented procedure. Pregnant and breastfeeding staff should not handle these drugs.',
-        ar: 'الأدوية السامة للخلايا خطرة على الممرض كما على المريض. حضّر في خزانة سلامة بيولوجية وارتدِ قفازين وروباً وواقي عين وقناعاً واستخدم أنظمة مغلقة ووصلات قفل وامتنع عن الأكل والشرب ومستحضرات التجميل في منطقة التحضير. والانسكاب يحتاج طقماً وإجراءً موثقاً. ولا تداول الحوامل والمرضعات هذه الأدوية.',
+        en: 'Cytotoxic drugs are hazardous to the nurse as well as the patient. Prepare in a biological safety cabinet, wear double gloves, a gown, eye protection and a mask, use closed systems and luer-lock connections, and never eat, drink or apply cosmetics in the preparation area. Spills need a spill kit and a documented procedure. Pregnant and breastfeeding staff should not handle these drugs. Bedside scenario: You check a prepared chemotherapy dose against the prescription with a colleague, wearing the protective equipment local policy requires and using closed connections where provided. You keep food and cosmetics away from the handling area, follow the spill procedure if needed, and document the checks before administration.',
+        ar: 'الأدوية السامة للخلايا خطرة على الممرض كما على المريض. حضّر في خزانة سلامة بيولوجية وارتدِ قفازين وروباً وواقي عين وقناعاً واستخدم أنظمة مغلقة ووصلات قفل وامتنع عن الأكل والشرب ومستحضرات التجميل في منطقة التحضير. والانسكاب يحتاج طقماً وإجراءً موثقاً. ولا تداول الحوامل والمرضعات هذه الأدوية. سيناريو سريري: تتحقق من جرعة علاج كيميائي محضرة مقابل الوصفة مع زميل، مرتدياً معدات الحماية التي تتطلبها السياسة المحلية ومستخدماً الوصلات المغلقة حيث تتوفر. تبقي الطعام ومستحضرات التجميل بعيداً عن منطقة التعامل، وتتبع إجراء الانسكاب عند الحاجة، وتوثق الفحوص قبل الإعطاء.',
         kp: [
           'Prepare in a biological safety cabinet with full protective equipment',
           'Closed systems, luer-lock connections, no eating or cosmetics',
@@ -2799,8 +2804,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Administration safety',
         tAr: 'سلامة الإعطاء',
-        en: 'Two nurses independently verify the drug, dose, patient, regimen, height and weight, and cumulative dose limits such as doxorubicin cardiotoxicity. Check blood results before giving: neutrophils and platelets decide whether treatment can proceed. Use a central line where the drug is a vesicant. Watch the site throughout: pain, swelling or redness means stop immediately and manage extravasation with the antidote kit, not with a flush.',
-        ar: 'يتحقق ممرضان باستقلال من الدواء والجرعة والمريض والنظام والطول والوزن وحدود الجرعة التراكمية كسمية الدوكسوروبيسين القلبية. وافحص نتائج الدم قبل الإعطاء: فالعدلات والصفيحات تقرر المضي. واستخدم خطاً مركزياً حيث يكون الدواء محرقاً للنسيج. وراقب الموقع طوال الوقت: فالألم أو التورم أو الاحمرار يعني التوقف فوراً وإدارة التسرب بطقم الترياق لا بالغسل.',
+        en: 'Two nurses independently verify the drug, dose, patient, regimen, height and weight, and cumulative dose limits such as doxorubicin cardiotoxicity. Check blood results before giving: neutrophils and platelets decide whether treatment can proceed. Use a central line where the drug is a vesicant. Watch the site throughout: pain, swelling or redness means stop immediately and manage extravasation with the antidote kit, not with a flush. Bedside scenario: You double-check the chemotherapy drug, dose, regimen and cumulative limits with a colleague, then review the blood counts and find low neutrophils. You withhold administration and escalate to the prescriber for a decision before proceeding. If treatment is approved, you monitor the line site and stop and escalate at any pain or swelling.',
+        ar: 'يتحقق ممرضان باستقلال من الدواء والجرعة والمريض والنظام والطول والوزن وحدود الجرعة التراكمية كسمية الدوكسوروبيسين القلبية. وافحص نتائج الدم قبل الإعطاء: فالعدلات والصفيحات تقرر المضي. واستخدم خطاً مركزياً حيث يكون الدواء محرقاً للنسيج. وراقب الموقع طوال الوقت: فالألم أو التورم أو الاحمرار يعني التوقف فوراً وإدارة التسرب بطقم الترياق لا بالغسل. سيناريو سريري: تتحقق مع زميل من دواء العلاج الكيميائي وجرعته ونظامه وحدوده التراكمية، ثم تراجع تعداد الدم فتجد انخفاض العدلات. توقف الإعطاء وتصعّد الأمر إلى الواصف لاتخاذ قرار قبل المضي. وإذا اعتُمد العلاج، تراقب موقع الخط وتتوقف وتصعّد عند أي ألم أو تورم.',
         kp: [
           'Independent double check of drug, dose, regimen and cumulative limits',
           'Check blood counts before treatment',
@@ -2815,8 +2820,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Patient teaching',
         tAr: 'تعليم المريض',
-        en: 'Teach what to expect and when to call: fever of 38 degrees or more is an emergency, as is uncontrolled vomiting, diarrhoea, bleeding or bruising. Explain hair loss is temporary, that fatigue is real and not laziness, and that contraception matters during treatment. Encourage oral fluids, mouth care and hand hygiene. Write the emergency number down. The patient who knows what is normal calls at the right time.',
-        ar: 'علّم ما يُتوقع ومتى يتصل: فحمى 38 درجة أو أكثر طارئ، وكذلك القيء أو الإسهال غير المضبوط والنزف أو الكدمات. واشرح أن فقد الشعر مؤقت وأن الإجهاد حقيقي لا كسل وأن منع الحمل مهم أثناء العلاج. وشجع السوائل الفموية ورعاية الفم ونظافة اليدين. واكتب رقم الطوارئ. والمريض الذي يعرف الطبيعي يتصل في الوقت الصحيح.',
+        en: 'Teach what to expect and when to call: fever of 38 degrees or more is an emergency, as is uncontrolled vomiting, diarrhoea, bleeding or bruising. Explain hair loss is temporary, that fatigue is real and not laziness, and that contraception matters during treatment. Encourage oral fluids, mouth care and hand hygiene. Write the emergency number down. The patient who knows what is normal calls at the right time. Bedside scenario: You teach your patient that a fever is an emergency, and to call the number you provide. You explain hair loss is often temporary and fatigue is common, emphasizing contraception. You assess their understanding, document the session, and encourage fluids, mouth care, and hand hygiene.',
+        ar: 'علّم ما يُتوقع ومتى يتصل: فحمى 38 درجة أو أكثر طارئ، وكذلك القيء أو الإسهال غير المضبوط والنزف أو الكدمات. واشرح أن فقد الشعر مؤقت وأن الإجهاد حقيقي لا كسل وأن منع الحمل مهم أثناء العلاج. وشجع السوائل الفموية ورعاية الفم ونظافة اليدين. واكتب رقم الطوارئ. والمريض الذي يعرف الطبيعي يتصل في الوقت الصحيح. سيناريو سريري: تعلّم مريضك أن الحمى حالة طارئة، وتطلب منه الاتصال بالرقم الذي تقدمه. تشرح أن تساقط الشعر غالبًا ما يكون مؤقتًا وأن التعب شائع، مع التأكيد على أهمية وسائل منع الحمل. تقيّم فهم المريض، توثق الجلسة، وتشجع على شرب السوائل، والعناية بالفم، ونظافة اليدين.',
         kp: [
           'Fever of 38 degrees or more is an emergency',
           'Hair loss is temporary; fatigue is real; contraception matters',
@@ -2863,8 +2868,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Blood group', 'Neutrophil and platelet counts', 'Height only', 'Urine colour'],
         oAr: ['زمرة الدم', 'عدد العدلات والصفيحات', 'الطول فقط', 'لون البول'],
         c: 1,
-        e: 'Myelosuppression may make treatment unsafe on that day.',
-        eAr: 'كبت النخاع قد يجعل العلاج غير آمن في ذلك اليوم.',
+        e: 'Myelosuppression may make treatment unsafe on that day. The team checks counts against protocol limits because low neutrophils raise infection risk and low platelets raise bleeding risk.',
+        eAr: 'كبت النخاع قد يجعل العلاج غير آمن في ذلك اليوم. يتحقق الفريق من التعداد مقابل حدود البروتوكول لأن انخفاض العدلات يرفع خطر العدوى وانخفاض الصفائح يرفع خطر النزيف.',
       },
       {
         q: 'A vesicant drug should be given through:',
@@ -2872,8 +2877,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['A small peripheral vein', 'A central venous line where possible', 'An intramuscular injection', 'A subcutaneous site'],
         oAr: ['وريد محيطي صغير', 'خط وريدي مركزي حيث أمكن', 'حقن عضلي', 'موقع تحت الجلد'],
         c: 1,
-        e: 'Central access reduces the consequence of extravasation.',
-        eAr: 'الوصول المركزي يقلل عواقب التسرب خارج الوريد.',
+        e: 'Central access reduces the consequence of extravasation. Peripheral veins are more prone to irritation and damage from vesicants.',
+        eAr: 'الوصول المركزي يقلل عواقب التسرب خارج الوريد. الأوردة الطرفية أكثر عرضة للتهيج والتلف من الأدوية المسببة للتقرح.',
       },
       {
         q: 'During infusion the patient reports burning at the cannula site. The nurse should:',
@@ -2890,8 +2895,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Give paracetamol and wait', 'Treat as an emergency: assess and report immediately for cultures and antibiotics', 'Advise rest at home', 'Delay reporting until morning'],
         oAr: ['إعطاء باراسيتامول والانتظار', 'التعامل كطارئ: تقييم وإبلاغ فوري للمزارع والمضادات', 'نصح بالراحة في المنزل', 'تأخير الإبلاغ للصباح'],
         c: 1,
-        e: 'Febrile neutropenia can progress to sepsis within hours.',
-        eAr: 'نقص العدلات الحموي قد يتطور لإنتان في ساعات قليلة. فالمضادات تبدأ بعد السحب فوراً.',
+        e: 'Febrile neutropenia can progress to sepsis within hours. Immediate action is crucial as delays increase the risk of life-threatening complications.',
+        eAr: 'نقص العدلات الحموي قد يتطور لإنتان في ساعات قليلة. فالمضادات تبدأ بعد السحب فوراً. العمل الفوري ضروري لأن التأخير يزيد من خطر المضاعفات المهددة للحياة.',
       },
       {
         q: 'Which instruction about hair loss is accurate?',
@@ -2908,8 +2913,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Before surgery to shrink the tumour', 'After surgery to reduce recurrence risk', 'Only for symptom control', 'Only in stage IV'],
         oAr: ['قبل الجراحة لتصغير الورم', 'بعد الجراحة لتقليل خطر النكس', 'لضبط الأعراض فقط', 'في المرحلة الرابعة فقط'],
         c: 1,
-        e: 'Neoadjuvant is before surgery; adjuvant is after.',
-        eAr: 'قبل الجراحة هو الممهّد وبعدها هو المساعد. والغرض تصغير الورم أو إزالة الخلايا المتبقية.',
+        e: 'Neoadjuvant is before surgery; adjuvant is after. Adjuvant therapy targets residual microscopic disease to reduce recurrence risk.',
+        eAr: 'قبل الجراحة هو الممهّد وبعدها هو المساعد. والغرض تصغير الورم أو إزالة الخلايا المتبقية. العلاج المساعد يستهدف المرض المجهري المتبقي لتقليل خطر الانتكاس.',
       },
       {
         q: 'Which cumulative toxicity must be tracked for doxorubicin?',
@@ -2950,8 +2955,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Nausea and vomiting',
         tAr: 'الغثيان والقيء',
-        en: 'Chemotherapy-induced nausea comes in three patterns: acute within 24 hours, delayed from 24 hours to several days, and anticipatory before treatment starts, driven by memory and anxiety. Prevention beats rescue: give antiemetics on schedule according to the emetogenic risk of the regimen, combine classes such as 5-HT3 antagonists, NK1 antagonists, dexamethasone and dopamine antagonists, and add non-drug measures: small meals, avoidance of strong smells, relaxation and ginger where preferred.',
-        ar: 'الغثيان الناتج عن العلاج الكيميائي ثلاثة أنماط: حاد خلال 24 ساعة ومتأخر من 24 ساعة لعدة أيام ومتوقع قبل بدء العلاج بدافع الذاكرة والقلق. والوقاية أفضل من الإنقاذ: أعطِ مضادات القيء بجدول حسب خطر الدواء المقيئ واجمع أصنافاً ك مضادات 5-HT3 وNK1 والديكساميثازون ومضادات الدوبامين وأضف تدابير غير دوائية: وجبات صغيرة وتجنب الروائح القوية والاسترخاء والزنجبيل حيث يُفضل.',
+        en: 'Chemotherapy-induced nausea comes in three patterns: acute within 24 hours, delayed from 24 hours to several days, and anticipatory before treatment starts, driven by memory and anxiety. Prevention beats rescue: give antiemetics on schedule according to the emetogenic risk of the regimen, combine classes such as 5-HT3 antagonists, NK1 antagonists, dexamethasone and dopamine antagonists, and add non-drug measures: small meals, avoidance of strong smells, relaxation and ginger where preferred. Bedside scenario: You notice a patient becoming nauseous two days after chemotherapy. You assess for dehydration, escalate to the prescriber for antiemetic review, and document the pattern. You teach small meals, smell avoidance, and relaxation techniques, coordinating ginger tea if preferred.',
+        ar: 'الغثيان الناتج عن العلاج الكيميائي ثلاثة أنماط: حاد خلال 24 ساعة ومتأخر من 24 ساعة لعدة أيام ومتوقع قبل بدء العلاج بدافع الذاكرة والقلق. والوقاية أفضل من الإنقاذ: أعطِ مضادات القيء بجدول حسب خطر الدواء المقيئ واجمع أصنافاً ك مضادات 5-HT3 وNK1 والديكساميثازون ومضادات الدوبامين وأضف تدابير غير دوائية: وجبات صغيرة وتجنب الروائح القوية والاسترخاء والزنجبيل حيث يُفضل. سيناريو سريري: تلاحظ أن المريض يعاني من الغثيان بعد يومين من العلاج الكيميائي. تقيّم حالة الجفاف، وتصعّد الحالة إلى الطبيب لمراجعة مضادات القيء، وتوثّق النمط. تعلّم المريض تناول وجبات صغيرة، وتجنب الروائح القوية، وتقنيات الاسترخاء، وتنسق لتقديم شاي الزنجبيل إذا كان مفضلاً.',
         kp: [
           'Acute, delayed and anticipatory patterns',
           'Prevent on schedule, combine antiemetic classes by emetogenic risk',
@@ -2966,8 +2971,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Myelosuppression',
         tAr: 'كبت النخاع',
-        en: 'White cells fall first, around day 7 to 14, then platelets, then red cells. Neutropenia is the dangerous one: fever of 38 degrees or more is an emergency needing cultures and antibiotics within an hour. Teach hand hygiene, avoid crowds and sick contacts, avoid rectal temperatures and suppositories, and report any fever immediately. Bleeding risk rises with low platelets: watch bruising, gums, urine and stool. Anaemia causes fatigue and breathlessness; treat the cause, not just the symptom.',
-        ar: 'تنخفض الكريات البيضاء أولاً نحو اليوم 7-14 ثم الصفيحات ثم الحمراء. ونقص العدلات هو الخطر: فحمى 38 درجة أو أكثر طارئ يحتاج مزارع ومضادات خلال ساعة. وعلّم نظافة اليدين وتجنب الزحام والمخالطين المرضى وتجنب الحرارة الشرجية والتحاميل والإبلاغ الفوري عن أي حمى. ويرتفع خطر النزف مع نقص الصفيحات: راقب الكدمات واللثة والبول والبراز. وفقر الدم يسبب إجهاداً وضيق نفس فاعالج السبب لا العَرَض فقط.',
+        en: 'White cells fall first, around day 7 to 14, then platelets, then red cells. Neutropenia is the dangerous one: fever of 38 degrees or more is an emergency needing cultures and antibiotics within an hour. Teach hand hygiene, avoid crowds and sick contacts, avoid rectal temperatures and suppositories, and report any fever immediately. Bleeding risk rises with low platelets: watch bruising, gums, urine and stool. Anaemia causes fatigue and breathlessness; treat the cause, not just the symptom. Bedside scenario: You notice a chemotherapy patient has a fever and neutropenia. You immediately assess for infection signs, escalate to the doctor, and arrange cultures and antibiotics within an hour. You teach the patient hand hygiene, avoiding crowds, and reporting any fever promptly, checking they understand the risks of rectal temperatures and the importance of monitoring for bleeding signs like bruising or gum bleeding.',
+        ar: 'تنخفض الكريات البيضاء أولاً نحو اليوم 7-14 ثم الصفيحات ثم الحمراء. ونقص العدلات هو الخطر: فحمى 38 درجة أو أكثر طارئ يحتاج مزارع ومضادات خلال ساعة. وعلّم نظافة اليدين وتجنب الزحام والمخالطين المرضى وتجنب الحرارة الشرجية والتحاميل والإبلاغ الفوري عن أي حمى. ويرتفع خطر النزف مع نقص الصفيحات: راقب الكدمات واللثة والبول والبراز. وفقر الدم يسبب إجهاداً وضيق نفس فاعالج السبب لا العَرَض فقط. سيناريو سريري: تلاحظ أن مريضًا يتلقى العلاج الكيميائي يعاني من حمى وقلة العدلات. تقوم على الفور بتقييم علامات الالتهاب، وتصعيد الحالة إلى الطبيب، وترتيب أخذ عينات الزرع والمضادات الحيوية في غضون ساعة. تعلم المريض نظافة اليدين، وتجنب التجمعات، والإبلاغ الفوري عن أي حمى، مع التأكد من فهمه لمخاطر قياس الحرارة الشرجي وأهمية مراقبة علامات النزيف مثل الكدمات أو نزيف اللثة.',
         kp: [
           'Neutrophils fall first (day 7-14), then platelets, then red cells',
           'Fever 38 or more with neutropenia is an emergency within an hour',
@@ -2982,8 +2987,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Mucositis and the mouth',
         tAr: 'التهاب المخاطية والفم',
-        en: 'Mucositis appears 5 to 10 days after treatment: redness, ulcers, pain and difficulty eating, with infection risk from broken mucosa. Assess the mouth daily with a light and a tongue depressor. Use a soft toothbrush, saline or bicarbonate rinses, avoid alcohol-based mouthwash, and give analgesia before meals. Cold therapy during bolus infusions can reduce mucositis. Report white patches, which suggest fungal infection.',
-        ar: 'يظهر التهاب المخاطية بعد 5-10 أيام: احمرار وتقرحات وألم وصعوبة أكل مع خطر عدوى من المخاطية المتشققة. وقيّم الفم يومياً بضوء وخافض لسان. واستخدم فرشاة ناعمة وغسولاً ملحياً أو بيكربونات وتجنب الغسول الكحولي وأعطِ مسكناً قبل الوجبات. والعلاج البارد أثناء الجرعات السريعة يقلل الالتهاب. وأبلغ عن البقع البيضاء التي توحي بعدوى فطرية.',
+        en: 'Mucositis appears 5 to 10 days after treatment: redness, ulcers, pain and difficulty eating, with infection risk from broken mucosa. Assess the mouth daily with a light and a tongue depressor. Use a soft toothbrush, saline or bicarbonate rinses, avoid alcohol-based mouthwash, and give analgesia before meals. Cold therapy during bolus infusions can reduce mucositis. Report white patches, which suggest fungal infection. Bedside scenario: You observe mouth redness and ulcers in a patient after chemotherapy. You assess the mouth daily, escalate to the prescriber for analgesia, and document findings. You teach the patient to use a soft toothbrush, saline rinses, and avoid alcohol mouthwash.',
+        ar: 'يظهر التهاب المخاطية بعد 5-10 أيام: احمرار وتقرحات وألم وصعوبة أكل مع خطر عدوى من المخاطية المتشققة. وقيّم الفم يومياً بضوء وخافض لسان. واستخدم فرشاة ناعمة وغسولاً ملحياً أو بيكربونات وتجنب الغسول الكحولي وأعطِ مسكناً قبل الوجبات. والعلاج البارد أثناء الجرعات السريعة يقلل الالتهاب. وأبلغ عن البقع البيضاء التي توحي بعدوى فطرية. سيناريو سريري: تلاحظ احمرارًا وتقرحات في فم المريض بعد العلاج الكيميائي. تقوم بتقييم الفم يوميًا، وتصعد الحالة إلى الطبيب لوصف المسكنات، وتوثق النتائج. تعلم المريض استخدام فرشاة أسنان ناعمة، وغسولات الملح، وتجنب غسول الفم الكحولي.',
         kp: [
           'Appears 5-10 days after treatment; assess the mouth daily',
           'Soft brush, saline or bicarbonate rinses, no alcohol mouthwash',
@@ -2998,8 +3003,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Fatigue, fertility and the whole person',
         tAr: 'الإجهاد والخصوبة والشخص كله',
-        en: 'Cancer-related fatigue is not ordinary tiredness: it does not resolve with rest and affects the whole day. Treat contributing causes such as anaemia, pain, poor sleep, depression and hypothyroidism, and prescribe activity rather than bed rest. Discuss fertility before treatment starts, because some regimens cause permanent gonadal damage, and offer sperm or egg banking in time. Ask about work, money, caring duties and body image; these decide whether treatment finishes.',
-        ar: 'إجهاد السرطان ليس تعباً عادياً: لا يزول بالراحة ويؤثر على اليوم كله. وعالج الأسباب المسهمة كفقر الدم والألم وسوء النوم والاكتئاب وقصور الدرقية ووصف النشاط لا الراحة في السرير. وناقش الخصوبة قبل بدء العلاج لأن بعض الأنظمة تسبب ضرراً تناسلياً دائماً واعرض حفظ الحيوانات المنوية أو البويضات في الوقت المناسب. واسأل عن العمل والمال وأعباء الرعاية وصورة الجسد فهذه تقرر إكمال العلاج.',
+        en: 'Cancer-related fatigue is not ordinary tiredness: it does not resolve with rest and affects the whole day. Treat contributing causes such as anaemia, pain, poor sleep, depression and hypothyroidism, and prescribe activity rather than bed rest. Discuss fertility before treatment starts, because some regimens cause permanent gonadal damage, and offer sperm or egg banking in time. Ask about work, money, caring duties and body image; these decide whether treatment finishes. Bedside scenario: You assess a patient with persistent fatigue after chemotherapy. You evaluate contributing factors, escalate to the team for management, and document the impact on daily life. You discuss fertility concerns, work, and financial issues with the patient to check holistic care.',
+        ar: 'إجهاد السرطان ليس تعباً عادياً: لا يزول بالراحة ويؤثر على اليوم كله. وعالج الأسباب المسهمة كفقر الدم والألم وسوء النوم والاكتئاب وقصور الدرقية ووصف النشاط لا الراحة في السرير. وناقش الخصوبة قبل بدء العلاج لأن بعض الأنظمة تسبب ضرراً تناسلياً دائماً واعرض حفظ الحيوانات المنوية أو البويضات في الوقت المناسب. واسأل عن العمل والمال وأعباء الرعاية وصورة الجسد فهذه تقرر إكمال العلاج. سيناريو سريري: تقوم بتقييم مريض يعاني من إرهاق مستمر بعد العلاج الكيميائي. تقيم العوامل المساهمة، وتصعد الحالة إلى الفريق لإدارتها، وتوثق تأثيرها على الحياة اليومية. تناقش مخاوف الخصوبة، والعمل، والقضايا المالية مع المريض لدعم رعاية شاملة.',
         kp: [
           'Cancer fatigue does not resolve with rest',
           'Treat contributing causes and prescribe activity, not bed rest',
@@ -3028,8 +3033,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Given only after vomiting starts', 'Given on schedule according to emetogenic risk', 'Given once weekly', 'Given orally only'],
         oAr: ['تُعطى فقط بعد بدء القيء', 'تُعطى بجدول حسب خطر الدواء المقيئ', 'تُعطى أسبوعياً', 'تُعطى فموياً فقط'],
         c: 1,
-        e: 'Prophylaxis beats rescue treatment.',
-        eAr: 'الوقاية أفضل من علاج الإنقاذ المكلف والمحفوف بالخطر. فدعم النخاع يبدأ مبكراً.',
+        e: 'Prophylaxis beats rescue treatment. Scheduled antiemetics maintain therapeutic levels and prevent nausea onset.',
+        eAr: 'الوقاية أفضل من علاج الإنقاذ المكلف والمحفوف بالخطر. فدعم النخاع يبدأ مبكراً. مضادات القيء المجدولة تحافظ على المستويات العلاجية وتمنع بدء الغثيان.',
       },
       {
         q: 'Which blood cell line falls first after chemotherapy?',
@@ -3037,8 +3042,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Red cells', 'White cells', 'Platelets', 'Plasma proteins'],
         oAr: ['الحمراء', 'البيضاء', 'الصفيحات', 'بروتينات البلازما'],
         c: 1,
-        e: 'The neutrophil nadir is usually around day 7 to 14.',
-        eAr: 'قاع العدلات عادة نحو اليوم 7 إلى 14 من الدورة.',
+        e: 'The neutrophil nadir is usually around day 7 to 14. White cells, especially neutrophils, have a shorter lifespan and are first affected.',
+        eAr: 'قاع العدلات عادة نحو اليوم 7 إلى 14 من الدورة. خلايا الدم البيضاء، خاصة العدلات، لها عمر أقصر وتتأثر أولاً.',
       },
       {
         q: 'A neutropenic patient with a temperature of 38.2 needs:',
@@ -3091,8 +3096,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Complete bed rest', 'Treating contributing causes and planned activity', 'Stimulants for everyone', 'Ignoring it'],
         oAr: ['راحة تامة', 'علاج الأسباب المسهمة ونشاط مبرمج', 'منشطات للجميع', 'إغفاله'],
         c: 1,
-        e: 'Activity reduces fatigue; immobility worsens it.',
-        eAr: 'النشاط يقلل الإجهاد وعدم الحركة يفاقمه على المدى الطويل. والتعب لا يمنع الحركة الخفيفة.',
+        e: 'Activity reduces fatigue; immobility worsens it. Addressing underlying causes and maintaining activity improves quality of life.',
+        eAr: 'النشاط يقلل الإجهاد وعدم الحركة يفاقمه على المدى الطويل. والتعب لا يمنع الحركة الخفيفة. معالجة الأسباب الكامنة والحفاظ على النشاط يحسن جودة الحياة.',
       },
       {
         q: 'Why must fertility be discussed before chemotherapy starts?',
@@ -3109,8 +3114,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['New bruising and bleeding gums', 'Mild fatigue', 'Increased appetite', 'Dry skin'],
         oAr: ['كدمات جديدة ونزف لثة', 'إجهاد خفيف', 'زيادة الشهية', 'جلد جاف'],
         c: 0,
-        e: 'Bleeding signs may precede a serious haemorrhage.',
-        eAr: 'علامات النزف قد تسبق نزفاً خطيراً في أي وقت. فيُفحص الجلد والبول والبراز يومياً.',
+        e: 'Bleeding signs may precede a serious haemorrhage. Bruising and bleeding gums indicate platelet dysfunction and potential bleeding risks.',
+        eAr: 'علامات النزف قد تسبق نزفاً خطيراً في أي وقت. فيُفحص الجلد والبول والبراز يومياً. الكدمات ونزيف اللثة تشير إلى خلل الصفائح الدموية ومخاطر النزيف المحتملة.',
       },
       {
         q: 'Which non-drug measure helps chemotherapy nausea?',
@@ -3133,8 +3138,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'How radiotherapy works',
         tAr: 'كيف يعمل العلاج الإشعاعي',
-        en: 'Radiotherapy damages DNA so cells cannot divide. It is delivered externally by a linear accelerator or internally by brachytherapy, where a source is placed in or near the tumour. It acts locally, so side effects appear in the treated area: skin, mucosa, bowel, bladder or lung. Fractionation, small doses over many days, spares normal tissue and allows it to recover. The patient is not radioactive with external beam treatment.',
-        ar: 'يتلف العلاج الإشعاعي الحمض النووي فلا تستطيع الخلايا الانقسام. ويُعطى خارجياً بمعجل خطي أو داخلياً بالعلاج الجذري الموضعي حيث يوضع المصدر في الورم أو قربه. وهو يعمل موضعياً فتظهر الآثار في المنطقة المعالجة: الجلد أو المخاطية أو الأمعاء أو المثانة أو الرئة. والتجزئة، جرعات صغيرة عبر أيام، تحمي النسيج الطبيعي وتتيح تعافيه. والمريض غير مشع في العلاج الخارجي.',
+        en: 'Radiotherapy damages DNA so cells cannot divide. It is delivered externally by a linear accelerator or internally by brachytherapy, where a source is placed in or near the tumour. It acts locally, so side effects appear in the treated area: skin, mucosa, bowel, bladder or lung. Fractionation, small doses over many days, spares normal tissue and allows it to recover. The patient is not radioactive with external beam treatment. Bedside scenario: You notice a patient\'s skin in the treated area is becoming red and dry after external beam radiotherapy. You assess the skin reaction, escalate concerns to the radiation therapist, and document the findings. You teach the patient about fractionation, explaining how small daily doses spare normal tissue, and reassure them they are not radioactive.',
+        ar: 'يتلف العلاج الإشعاعي الحمض النووي فلا تستطيع الخلايا الانقسام. ويُعطى خارجياً بمعجل خطي أو داخلياً بالعلاج الجذري الموضعي حيث يوضع المصدر في الورم أو قربه. وهو يعمل موضعياً فتظهر الآثار في المنطقة المعالجة: الجلد أو المخاطية أو الأمعاء أو المثانة أو الرئة. والتجزئة، جرعات صغيرة عبر أيام، تحمي النسيج الطبيعي وتتيح تعافيه. والمريض غير مشع في العلاج الخارجي. سيناريو سريري: تلاحظ احمرارًا وجفافًا في جلد المريض في منطقة العلاج بعد العلاج الإشعاعي الخارجي. تقوم بتقييم رد الفعل الجلدي، وتصعيد المخاوف إلى أخصائي العلاج الإشعاعي، وتوثيق النتائج. تشرح للمريض كيفية عمل التجزئة، موضحًا أن الجرعات الصغيرة اليومية تحمي الأنسجة السليمة، وتطمئنه بأنه غير مشع.',
         kp: [
           'Damages DNA so cells cannot divide; acts locally',
           'Side effects appear in the treated area',
@@ -3149,8 +3154,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Skin care in the treated field',
         tAr: 'رعاية الجلد في الحقل المعالج',
-        en: 'Radiation dermatitis ranges from redness and dryness to moist desquamation and ulceration. Wash gently with mild soap and warm water, pat dry, and do not rub. Mark the field only with approved markers, never with ink that the team has not specified. Avoid sun, heat, cold packs, tight clothing and adhesive tape in the field. Use prescribed emollients; do not apply deodorant, talc or creams before treatment unless the team approves.',
-        ar: 'التهاب الجلد الإشعاعي يمتد من الاحمرار والجفاف إلى التقشر الرطب والتقرح. واغسل بلطف بصابون لطيف وماء دافئ وجفف بالتربيت دون فرك. وعلّم الحقل بأقلام معتمدة فقط لا بحبر لم يحدده الفريق. وتجنب الشمس والحرارة والكمادات الباردة والملابس الضيقة واللاصق في الحقل. واستخدم المرطبات الموصوفة ولا تضع مزيل عرق أو بودرة أو كريمات قبل العلاج دون موافقة الفريق.',
+        en: 'Radiation dermatitis ranges from redness and dryness to moist desquamation and ulceration. Wash gently with mild soap and warm water, pat dry, and do not rub. Mark the field only with approved markers, never with ink that the team has not specified. Avoid sun, heat, cold packs, tight clothing and adhesive tape in the field. Use prescribed emollients; do not apply deodorant, talc or creams before treatment unless the team approves. Bedside scenario: A patient with radiation dermatitis asks if they can use an unprescribed cream. You assess the skin, noting moist desquamation, and escalate to the team. You teach the patient to wash gently, pat dry, and avoid tight clothing, then document the conversation and the team\'s advice on approved products.',
+        ar: 'التهاب الجلد الإشعاعي يمتد من الاحمرار والجفاف إلى التقشر الرطب والتقرح. واغسل بلطف بصابون لطيف وماء دافئ وجفف بالتربيت دون فرك. وعلّم الحقل بأقلام معتمدة فقط لا بحبر لم يحدده الفريق. وتجنب الشمس والحرارة والكمادات الباردة والملابس الضيقة واللاصق في الحقل. واستخدم المرطبات الموصوفة ولا تضع مزيل عرق أو بودرة أو كريمات قبل العلاج دون موافقة الفريق. سيناريو سريري: يسأل مريض يعاني من التهاب الجلد الإشعاعي عما إذا كان يمكنه استخدام كريم غير موصوف. تقوم بتقييم الجلد، ملاحظًا التقشر الرطب، وتصعيد الحالة إلى الفريق. تعلم المريض كيفية الغسل بلطف، والتجفيف بالتربيت، وتجنب الملابس الضيقة، ثم توثق المحادثة ونصيحة الفريق بشأن المنتجات المعتمدة.',
         kp: [
           'Wash gently, pat dry, never rub',
           'Avoid sun, heat, cold, tight clothing and tape in the field',
@@ -3165,8 +3170,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Site-specific effects',
         tAr: 'آثار حسب الموقع',
-        en: 'Head and neck treatment causes mucositis, dry mouth, taste change and tooth decay, so fluoride and dental review matter. Chest treatment causes oesophagitis, cough and, later, pneumonitis. Abdominal and pelvic treatment causes diarrhoea, nausea, cystitis and sexual effects. Fatigue is common to all. Report severe diarrhoea, painful urination, fever, breathlessness or a moist, weeping skin reaction promptly.',
-        ar: 'علاج الرأس والرقبة يسبب التهاب مخاطية وجفاف فم وتغير طعم وتسوساً فتهم الفلورايد ومراجعة الأسنان. وعلاج الصدر يسبب التهاب مريء وكحة ولاحقاً التهاب رئة. وعلاج البطن والحوض يسبب إسهالاً وغثياناً والتهاب مثانة وآثاراً جنسية. والإجهاد شائع للجميع. وأبلغ فوراً عن إسهال شديد أو تبول مؤلم أو حمى أو ضيق نفس أو تفاعل جلدي رطب سائل.',
+        en: 'Head and neck treatment causes mucositis, dry mouth, taste change and tooth decay, so fluoride and dental review matter. Chest treatment causes oesophagitis, cough and, later, pneumonitis. Abdominal and pelvic treatment causes diarrhoea, nausea, cystitis and sexual effects. Fatigue is common to all. Report severe diarrhoea, painful urination, fever, breathlessness or a moist, weeping skin reaction promptly. Bedside scenario: A head and neck patient reports severe mouth pain and difficulty swallowing. You assess for mucositis, escalate to the team, and document the symptoms. You teach the patient about fluoride use and dental care, and coordinate a dental review to prevent further complications.',
+        ar: 'علاج الرأس والرقبة يسبب التهاب مخاطية وجفاف فم وتغير طعم وتسوساً فتهم الفلورايد ومراجعة الأسنان. وعلاج الصدر يسبب التهاب مريء وكحة ولاحقاً التهاب رئة. وعلاج البطن والحوض يسبب إسهالاً وغثياناً والتهاب مثانة وآثاراً جنسية. والإجهاد شائع للجميع. وأبلغ فوراً عن إسهال شديد أو تبول مؤلم أو حمى أو ضيق نفس أو تفاعل جلدي رطب سائل. سيناريو سريري: يبلغ مريض في الرأس والرقبة عن ألم شديد في الفم وصعوبة في البلع. تقوم بتقييم التهاب الغشاء المخاطي، وتصعيد الحالة إلى الفريق، وتوثيق الأعراض. تعلم المريض عن استخدام الفلورايد والعناية بالأسنان، وتنسق مراجعة الأسنان لمنع المزيد من المضاعفات.',
         kp: [
           'Head and neck: mucositis, dry mouth, dental damage',
           'Chest: oesophagitis and pneumonitis; pelvis: diarrhoea, cystitis',
@@ -3181,8 +3186,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Safety and support',
         tAr: 'السلامة والدعم',
-        en: 'External beam therapy does not make the patient radioactive; there is no risk to pregnant visitors or children. Brachytherapy is different: the source stays in place for a time, and visitors are limited and time-restricted per protocol. Tell the patient to keep the area clean and report skin changes rather than treating them alone. Fatigue peaks towards the end of treatment and improves after it finishes; plan rest and transport realistically.',
-        ar: 'العلاج الخارجي لا يجعل المريض مشعاً ولا خطر على الزوار الحوامل أو الأطفال. أما العلاج الجذري الموضعي فمختلف: يبقى المصدر مدة وتُحدد الزيارات وتوقيتها بالبروتوكول. وأخبر المريض بإبقاء المنطقة نظيفة والإبلاغ عن تغيرات الجلد بدل معالجتها وحده. والإجهاد يبلغ ذروته قرب نهاية العلاج ويتحسن بعده فخطّط للراحة والانتقال بواقعية.',
+        en: 'External beam therapy does not make the patient radioactive; there is no risk to pregnant visitors or children. Brachytherapy is different: the source stays in place for a time, and visitors are limited and time-restricted per protocol. Tell the patient to keep the area clean and report skin changes rather than treating them alone. Fatigue peaks towards the end of treatment and improves after it finishes; plan rest and transport realistically. Bedside scenario: A brachytherapy patient has visitors who want to stay longer than the protocol allows. You assess the situation, escalate to the radiation therapist, and document the visitor limits. You teach the patient about keeping the area clean and reporting skin changes, and support them in planning rest and transport during fatigue.',
+        ar: 'العلاج الخارجي لا يجعل المريض مشعاً ولا خطر على الزوار الحوامل أو الأطفال. أما العلاج الجذري الموضعي فمختلف: يبقى المصدر مدة وتُحدد الزيارات وتوقيتها بالبروتوكول. وأخبر المريض بإبقاء المنطقة نظيفة والإبلاغ عن تغيرات الجلد بدل معالجتها وحده. والإجهاد يبلغ ذروته قرب نهاية العلاج ويتحسن بعده فخطّط للراحة والانتقال بواقعية. سيناريو سريري: يرغب زوار مريض في العلاج الإشعاعي الموضعي بالبقاء لفترة أطول مما يسمح به البروتوكول. تقوم بتقييم الموقف، وتصعيد الحالة إلى أخصائي العلاج الإشعاعي، وتوثيق حدود الزيارة. تعلم المريض كيفية الحفاظ على نظافة المنطقة والإبلاغ عن التغيرات الجلدية، وتدعمه في التخطيط للراحة والنقل أثناء التعب.',
         kp: [
           'External beam: patient is not radioactive',
           'Brachytherapy: source in place, visitor limits per protocol',
@@ -3211,8 +3216,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Throughout the body equally', 'In the treated area', 'Only in the hair', 'Only in the blood'],
         oAr: ['في الجسم كله بالتساوي', 'في المنطقة المعالجة', 'في الشعر فقط', 'في الدم فقط'],
         c: 1,
-        e: 'Local treatment produces local effects.',
-        eAr: 'العلاج الموضعي ينتج آثاراً موضعية فقط لا جهازية. فآثاره تُقيم في الجلد والأغشية المعالجة.',
+        e: 'Local treatment produces local effects. Radiation effects are confined to the treated tissues, not systemic.',
+        eAr: 'العلاج الموضعي ينتج آثاراً موضعية فقط لا جهازية. فآثاره تُقيم في الجلد والأغشية المعالجة. تأثيرات الإشعاع محصورة في الأنسجة المعالجة، وليست جهازية.',
       },
       {
         q: 'A patient receiving external beam radiotherapy is:',
@@ -3247,8 +3252,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Mucositis and dry mouth', 'Haematuria', 'Peripheral neuropathy', 'Cataract only'],
         oAr: ['التهاب مخاطية وجفاف فم', 'بيلة دموية', 'اعتلال أعصاب محيطي', 'ساد فقط'],
         c: 0,
-        e: 'Salivary glands and oral mucosa lie in the field.',
-        eAr: 'الغدد اللعابية والمخاطية الفموية في حقل العلاج.',
+        e: 'Salivary glands and oral mucosa lie in the field. Radiation directly affects tissues within its path, including saliva production.',
+        eAr: 'الغدد اللعابية والمخاطية الفموية في حقل العلاج. الإشعاع يؤثر مباشرة على الأنسجة في مساره، بما في ذلك إنتاج اللعاب.',
       },
       {
         q: 'Pelvic radiotherapy may cause:',
@@ -3256,8 +3261,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Diarrhoea and cystitis', 'Hair loss on the scalp', 'Dry eyes', 'Hearing loss'],
         oAr: ['إسهالاً والتهاب مثانة', 'فقد شعر الرأس', 'جفاف عينين', 'فقد سمع'],
         c: 0,
-        e: 'Bowel and bladder are close to the target volume.',
-        eAr: 'الأمعاء والمثانة قريبتان من حجم الهدف فتُحمى بحدود الجرعة. والمثانة الممتلئة تدفعها للحقل.',
+        e: 'Bowel and bladder are close to the target volume. Radiation to the pelvis can irritate nearby organs like the bowel and bladder.',
+        eAr: 'الأمعاء والمثانة قريبتان من حجم الهدف فتُحمى بحدود الجرعة. والمثانة الممتلئة تدفعها للحقل. الإشعاع على الحوض قد يهيج الأعضاء القريبة مثل الأمعاء والمثانة.',
       },
       {
         q: 'Which reaction must be reported promptly?',
@@ -3301,8 +3306,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Wash them off daily', 'Keep the approved markings visible and do not overdraw them', 'Use any pen to redraw', 'Cover with tape'],
         oAr: ['اغسلها يومياً', 'أبقِ العلامات المعتمدة ظاهرة ولا ترسم فوقها', 'استخدم أي قلم لإعادة الرسم', 'غطها بلاصق'],
         c: 1,
-        e: 'Markings guide accurate daily positioning.',
-        eAr: 'العلامات توجه التموضع الدقيق اليومي للجلسات المتكررة. وبدونها تخطئ الجلسة هدفها.',
+        e: 'Markings guide accurate daily positioning. Preserving markings supports consistent treatment delivery to the intended area.',
+        eAr: 'العلامات توجه التموضع الدقيق اليومي للجلسات المتكررة. وبدونها تخطئ الجلسة هدفها. الحفاظ على العلامات يدعم توصيل العلاج بشكل متسق إلى المنطقة المستهدفة.',
       },
     ],
   },
@@ -3316,8 +3321,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Recognising the emergency',
         tAr: 'التعرف على الطارئ',
-        en: 'Febrile neutropenia is a fever of 38 degrees or more sustained, or 38.3 once, with an absolute neutrophil count under 0.5, or expected to fall below that within 48 hours. It is an emergency because there is no inflammatory response to contain infection: the patient can be septic and look well. Mortality rises with every hour of delay to antibiotics. Treat the number and the history, not how the patient appears.',
-        ar: 'نقص العدلات الحموي هو حمى 38 درجة أو أكثر مستمرة أو 38.3 مرة واحدة مع عدد عدلات مطلق تحت 0.5 أو متوقع هبوطه تحت ذلك خلال 48 ساعة. وهو طارئ لغياب الاستجابة الالتهابية التي تحاصر العدوى: فقد يكون المريض إنتانياً ويبدو بحال جيدة. وترتفع الوفيات مع كل ساعة تأخير في المضادات. عامل الرقم والتاريخ لا المظهر.',
+        en: 'Febrile neutropenia is a fever of 38 degrees or more sustained, or 38.3 once, with an absolute neutrophil count under 0.5, or expected to fall below that within 48 hours. It is an emergency because there is no inflammatory response to contain infection: the patient can be septic and look well. Mortality rises with every hour of delay to antibiotics. Treat the number and the history, not how the patient appears. Bedside scenario: You assess a patient with a fever and recent chemotherapy, suspecting febrile neutropenia. You escalate to the doctor, emphasizing the patient\'s history and lab results, not their stable appearance. You coordinate rapid cultures and antibiotics, knowing every hour of delay increases risk. You document the patient\'s condition and actions taken, checking continuity of care.',
+        ar: 'نقص العدلات الحموي هو حمى 38 درجة أو أكثر مستمرة أو 38.3 مرة واحدة مع عدد عدلات مطلق تحت 0.5 أو متوقع هبوطه تحت ذلك خلال 48 ساعة. وهو طارئ لغياب الاستجابة الالتهابية التي تحاصر العدوى: فقد يكون المريض إنتانياً ويبدو بحال جيدة. وترتفع الوفيات مع كل ساعة تأخير في المضادات. عامل الرقم والتاريخ لا المظهر. سيناريو سريري: تقيّم مريضًا يعاني من حمى وبعد العلاج الكيميائي، وتشك في وجود حمى وقلة العدلات. تصعد الحالة إلى الطبيب، مع التركيز على تاريخ المريض والنتائج المخبرية، وليس مظهره المستقر. تنسق أخذ عينات الزرع والمضادات الحيوية بسرعة، مع علمك أن كل ساعة تأخير تزيد من الخطورة. توثق حالة المريض والإجراءات المتخذة، لدعم استمرارية الرعاية.',
         kp: [
           'Fever 38 sustained or 38.3 once plus neutrophils under 0.5',
           'No inflammatory reserve: a septic patient can look well',
@@ -3332,8 +3337,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Immediate management',
         tAr: 'الإدارة الفورية',
-        en: 'Assess, take blood cultures from peripheral and central sites, and give empirical broad-spectrum antibiotics within one hour, adjusted to local protocol and previous organisms. Do not wait for the results. Take a full set of observations including lactate, and look for a source: mouth, skin, line site, perianal area, urine and lungs, remembering that classic signs may be absent. Fluid-resuscitate if hypotensive and escalate early.',
-        ar: 'قيّم وخذ مزارع دم من مواقع محيطية ومركزية وأعطِ مضادات حيوية واسعة الطيف تجريبية خلال ساعة معدلة حسب البروتوكول المحلي والكائنات السابقة. ولا تنتظر النتائج. وخذ مجموعة قياسات كاملة بما فيها اللاكتات وابحث عن المصدر: الفم والجلد وموقع الخط والمنطقة حول الشرج والبول والرئة مع تذكر أن العلامات الكلاسيكية قد تغيب. وأنعش بالسوائل عند هبوط الضغط وصعّد مبكراً.',
+        en: 'Assess, take blood cultures from peripheral and central sites, and give empirical broad-spectrum antibiotics within one hour, adjusted to local protocol and previous organisms. Do not wait for the results. Take a full set of observations including lactate, and look for a source: mouth, skin, line site, perianal area, urine and lungs, remembering that classic signs may be absent. Fluid-resuscitate if hypotensive and escalate early. Bedside scenario: You assess a febrile neutropenic patient, take blood cultures from both peripheral and central lines, and start broad-spectrum antibiotics within the hour. You include lactate in observations, check mouth, skin, line site, perianal area, urine, and lungs, and give prescribed fluids while monitoring for overload.',
+        ar: 'قيّم وخذ مزارع دم من مواقع محيطية ومركزية وأعطِ مضادات حيوية واسعة الطيف تجريبية خلال ساعة معدلة حسب البروتوكول المحلي والكائنات السابقة. ولا تنتظر النتائج. وخذ مجموعة قياسات كاملة بما فيها اللاكتات وابحث عن المصدر: الفم والجلد وموقع الخط والمنطقة حول الشرج والبول والرئة مع تذكر أن العلامات الكلاسيكية قد تغيب. وأنعش بالسوائل عند هبوط الضغط وصعّد مبكراً. سيناريو سريري: تقيّم مريضًا يعاني من الحمى وقلة العدلات، تأخذ مزارع دم من الخطوط الطرفية والمركزية، وتبدأ بالمضادات الحيوية واسعة الطيف خلال ساعة. تشمل اللاكتات في الملاحظات، تفحص الفم والجلد وموقع الخط والمنطقة الشرجية والبول والرئتين، وتعطي السوائل الموصوفة مع مراقبة علامات فرط الحجم.',
         kp: [
           'Blood cultures then empirical broad-spectrum antibiotics within one hour',
           'Do not wait for results; include lactate in observations',
@@ -3348,8 +3353,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Protective care',
         tAr: 'الرعاية الوقائية',
-        en: 'Until recovery, protect the patient: hand hygiene from every visitor and staff member, no fresh flowers or standing water, well-cooked food, avoid rectal procedures, and daily mouth care. Use a soft toothbrush and inspect skin and line sites each shift. Do not give antipyretics to hide a fever without discussing it, and do not use granulocyte colony-stimulating factor unless prescribed for the regimen.',
-        ar: 'حتى التعافي احمِ المريض: نظافة يدين من كل زائر وعامل ولا زهور طازجة ولا ماء راكد وطعام مطهو جيداً وتجنب الإجراءات الشرجية ورعاية فم يومية. واستخدم فرشاة ناعمة وافحص الجلد ومواقع الخطوط كل وردية. ولا تعطِ خافضات حرارة لإخفاء الحمى دون مناقشة ولا تستخدم عامل تحفيز المستعمرات المحببة إلا إن وُصف للنظام.',
+        en: 'Until recovery, protect the patient: hand hygiene from every visitor and staff member, no fresh flowers or standing water, well-cooked food, avoid rectal procedures, and daily mouth care. Use a soft toothbrush and inspect skin and line sites each shift. Do not give antipyretics to hide a fever without discussing it, and do not use granulocyte colony-stimulating factor unless prescribed for the regimen. Bedside scenario: You check all visitors and staff perform hand hygiene before entering the room of a neutropenic patient. You remove standing water and flowers, provide well-cooked meals, avoid rectal procedures, and perform daily mouth and skin checks, checking no antipyretics are given without discussion.',
+        ar: 'حتى التعافي احمِ المريض: نظافة يدين من كل زائر وعامل ولا زهور طازجة ولا ماء راكد وطعام مطهو جيداً وتجنب الإجراءات الشرجية ورعاية فم يومية. واستخدم فرشاة ناعمة وافحص الجلد ومواقع الخطوط كل وردية. ولا تعطِ خافضات حرارة لإخفاء الحمى دون مناقشة ولا تستخدم عامل تحفيز المستعمرات المحببة إلا إن وُصف للنظام. سيناريو سريري: تتأكد من أن جميع الزوار والموظفين يقومون بتعقيم اليدين قبل دخول غرفة مريض مصاب بقلة العدلات. تزيل المياه الراكدة والزهور، وتقدم وجبات مطهوة جيدًا، وتتجنب الإجراءات الشرجية، وتجري فحوصات يومية للفم والجلد، مع التأكد من عدم إعطاء خافضات الحرارة دون مناقشة.',
         kp: [
           'Hand hygiene, no flowers or standing water, well-cooked food',
           'No rectal procedures; daily mouth and skin checks',
@@ -3364,8 +3369,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Teaching the patient at home',
         tAr: 'تعليم المريض في المنزل',
-        en: 'Most febrile neutropenia starts at home. Give a thermometer, a written threshold and a phone number that answers at night. Teach the patient to take their temperature if they feel unwell, shivery or hot, and to attend immediately rather than wait for a morning appointment. Explain that they must not take paracetamol and stay home with a fever. Ask about pets, gardening and travel plans that raise exposure risk.',
-        ar: 'معظم حالات نقص العدلات الحموي تبدأ في المنزل. وأعطِ مقياس حرارة وحداً مكتوباً ورقماً يرد ليلاً. وعلّم المريض قياس الحرارة عند الشعور بالتوعك أو الرجفة أو الحرارة والحضور فوراً بدل انتظار موعد صباحي. واشرح أنه لا يجوز أخذ باراسيتامول والبقاء في المنزل مع حمى. واسأل عن الحيوانات والبستنة وخطط السفر التي ترفع خطر التعرض.',
+        en: 'Most febrile neutropenia starts at home. Give a thermometer, a written threshold and a phone number that answers at night. Teach the patient to take their temperature if they feel unwell, shivery or hot, and to attend immediately rather than wait for a morning appointment. Explain that they must not take paracetamol and stay home with a fever. Ask about pets, gardening and travel plans that raise exposure risk. Bedside scenario: You are discharging a patient after chemotherapy and ask them to show you how they will use the thermometer at home. You check they have the written fever threshold and the night-time phone number, and you use teach-back to confirm they will attend immediately and will not take paracetamol and stay home. You also ask about pets, gardening and travel plans before they leave.',
+        ar: 'معظم حالات نقص العدلات الحموي تبدأ في المنزل. وأعطِ مقياس حرارة وحداً مكتوباً ورقماً يرد ليلاً. وعلّم المريض قياس الحرارة عند الشعور بالتوعك أو الرجفة أو الحرارة والحضور فوراً بدل انتظار موعد صباحي. واشرح أنه لا يجوز أخذ باراسيتامول والبقاء في المنزل مع حمى. واسأل عن الحيوانات والبستنة وخطط السفر التي ترفع خطر التعرض. سيناريو سريري: تُخرج مريضاً بعد العلاج الكيميائي وتطلب منه أن يريك كيف سيستخدم مقياس الحرارة في المنزل. تتحقق من أن لديه حد الحمى المكتوب ورقم الهاتف الليلي، وتستخدم إعادة الشرح للتأكد من أنه سيحضر فوراً ولن يتناول الباراسيتامول ويبقى في المنزل. وتسأله أيضاً عن الحيوانات الأليفة والبستنة وخطط السفر قبل مغادرته.',
         kp: [
           'Give a thermometer, a written threshold and a 24-hour number',
           'Attend immediately; do not mask a fever with paracetamol at home',
@@ -3394,8 +3399,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Because fever is uncomfortable', 'Because infection can progress to sepsis rapidly without classic signs', 'Because it needs a chest X-ray', 'Because it always requires isolation'],
         oAr: ['لأن الحمى مزعجة', 'لأن العدوى قد تتطور لإنتان سريعاً دون علامات كلاسيكية', 'لأنه يحتاج صورة صدر', 'لأنه يتطلب عزلاً دائماً'],
         c: 1,
-        e: 'Mortality rises steeply with delayed antibiotics.',
-        eAr: 'الوفيات ترتفع بشدة مع تأخر المضادات الحيوية كل ساعة. فالتأخير ليس خياراً آمناً.',
+        e: 'Mortality rises steeply with delayed antibiotics. Neutropenia masks infection signs, requiring prompt action to prevent sepsis.',
+        eAr: 'الوفيات ترتفع بشدة مع تأخر المضادات الحيوية كل ساعة. فالتأخير ليس خياراً آمناً. نقص العدلات يخفي علامات العدوى، مما يتطلب إجراءً سريعاً لمنع الإنتان.',
       },
       {
         q: 'Antibiotics for febrile neutropenia should be given within:',
@@ -3421,8 +3426,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Raw salads and unpeeled fruit are encouraged', 'Well-cooked food and peeled fruit', 'Unpasteurised dairy is fine', 'Any takeaway'],
         oAr: ['السلطات النيئة والفواكه غير المقشرة مستحبة', 'طعام مطهو جيداً وفواكه مقشرة', 'الألبان غير المبسترة مقبولة', 'أي وجبة جاهزة'],
         c: 1,
-        e: 'Food-borne organisms cause serious infection in neutropenia.',
-        eAr: 'الكائنات المنقولة بالغذاء تسبب عدوى خطيرة في نقص العدلات.',
+        e: 'Food-borne organisms cause serious infection in neutropenia. Thorough cooking and peeling reduce microbial contamination risk during neutropenia.',
+        eAr: 'الكائنات المنقولة بالغذاء تسبب عدوى خطيرة في نقص العدلات. الطهي الجيد والتقشير يقللان من خطر التلوث الميكروبي أثناء نقص العدلات.',
       },
       {
         q: 'Which environmental exposure should be avoided?',
@@ -3430,8 +3435,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Fresh flowers and standing water', 'Air conditioning', 'Cooked vegetables', 'Walking indoors'],
         oAr: ['الزهور الطازجة والماء الراكد', 'التكييف', 'الخضار المطهوة', 'المشي داخلياً'],
         c: 0,
-        e: 'Flowers and standing water harbour gram-negative organisms.',
-        eAr: 'الزهور والماء الراكد تأوي كائنات سالبة الغرام.',
+        e: 'Flowers and standing water harbour gram-negative organisms. Stagnant environments foster bacterial growth, increasing infection risk in neutropenia.',
+        eAr: 'الزهور والماء الراكد تأوي كائنات سالبة الغرام. البيئات الراكدة تعزز نمو البكتيريا، مما يزيد من خطر العدوى في نقص العدلات.',
       },
       {
         q: 'Which procedure should be avoided in a neutropenic patient?',
@@ -3439,8 +3444,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Oral care', 'Rectal suppositories and enemas', 'Blood pressure measurement', 'Skin inspection'],
         oAr: ['رعاية الفم', 'التحاميل والحقن الشرجية', 'قياس الضغط', 'فحص الجلد'],
         c: 1,
-        e: 'Rectal trauma can seed gut flora into the bloodstream.',
-        eAr: 'الرضح الشرجي قد يبذر نبيت الأمعاء في الدم مباشرة. فالنزف الشرجي في الصدمة يحتاج تغطية.',
+        e: 'Rectal trauma can seed gut flora into the bloodstream. Invasive rectal procedures risk introducing bacteria into the bloodstream in neutropenia.',
+        eAr: 'الرضح الشرجي قد يبذر نبيت الأمعاء في الدم مباشرة. فالنزف الشرجي في الصدمة يحتاج تغطية. الإجراءات الشرجية الغازية تخاطر بإدخال البكتيريا إلى مجرى الدم في نقص العدلات.',
       },
       {
         q: 'A neutropenic patient has a temperature of 38.4 but appears well. The nurse should:',
@@ -3457,8 +3462,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Take paracetamol for fever and wait', 'Measure temperature and attend immediately if febrile', 'Only call during office hours', 'Stop antibiotics when feeling better'],
         oAr: ['أخذ باراسيتامول للحمى والانتظار', 'قياس الحرارة والحضور فوراً عند الحمى', 'الاتصال في ساعات العمل فقط', 'إيقاف المضادات عند التحسن'],
         c: 1,
-        e: 'Early presentation is the main determinant of survival.',
-        eAr: 'الحضور المبكر هو المحدد الأساسي للبقيا في الإنتان. والوقت من ظهور الأعراض هو المهم.',
+        e: 'Early presentation is the main determinant of survival. Fever may be the earliest sepsis sign, and prompt attendance allows cultures and antibiotics without delay.',
+        eAr: 'الحضور المبكر هو المحدد الأساسي للبقيا في الإنتان. والوقت من ظهور الأعراض هو المهم. قد تكون الحمى أبكر علامة للإنتان، والحضور السريع يتيح الزرع والمضادات دون تأخير.',
       },
       {
         q: 'Which observation is most useful in detecting sepsis in neutropenia?',
@@ -3475,8 +3480,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['A clean dry dressing', 'Redness, tenderness or discharge at the exit site', 'A secure suture', 'A transparent dressing'],
         oAr: ['ضماد نظيف جاف', 'احمرار أو إيلام أو إفراز عند موقع الخروج', 'خيط ثابت', 'ضماد شفاف'],
         c: 1,
-        e: 'Central line infection is a common and dangerous source.',
-        eAr: 'عدوى الخط المركزي مصدر شائع وخطير للإنتان في المستشفى. فيُراجع موضع الخط يومياً.',
+        e: 'Central line infection is a common and dangerous source. Local signs at the exit site can indicate early infection.',
+        eAr: 'عدوى الخط المركزي مصدر شائع وخطير للإنتان في المستشفى. فيُراجع موضع الخط يومياً. العلامات الموضعية في موضع الخروج قد تشير لعدوى مبكرة.',
       },
       {
         q: 'Antipyretics in neutropenic fever should be:',
@@ -3499,8 +3504,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What happens',
         tAr: 'ما يحدث',
-        en: 'Tumour lysis syndrome happens when many cancer cells die at once, usually after starting treatment for a fast-growing tumour such as high-grade lymphoma or acute leukaemia. Potassium, phosphate and uric acid flood the blood; calcium falls as phosphate binds it. The result is hyperkalaemia with arrhythmia, hyperphosphataemia, hypocalcaemia with tetany and seizures, and urate crystals blocking renal tubules, causing acute kidney injury.',
-        ar: 'تحدث متلازمة تحلل الورم عندما تموت خلايا سرطانية كثيرة دفعة واحدة غالباً بعد بدء علاج ورم سريع النمو كاللمفومة عالية الدرجة أو اللوكيميا الحادة. فيتكدس البوتاسيوم والفوسفات وحمض اليوريك في الدم وينخفض الكالسيوم بارتباطه بالفوسفات. والنتيجة فرط بوتاسيوم مع اضطراب نظم وفرط فوسفات ونقص كالسيوم مع تكزز واختلاج وبلورات يورات تسد الأنابيب الكلوية مسببة إصابة كلوية حادة.',
+        en: 'Tumour lysis syndrome happens when many cancer cells die at once, usually after starting treatment for a fast-growing tumour such as high-grade lymphoma or acute leukaemia. Potassium, phosphate and uric acid flood the blood; calcium falls as phosphate binds it. The result is hyperkalaemia with arrhythmia, hyperphosphataemia, hypocalcaemia with tetany and seizures, and urate crystals blocking renal tubules, causing acute kidney injury. Bedside scenario: You are caring for a patient with acute leukaemia who has just started treatment. They develop nausea, muscle cramps, and reduced urine output. You assess their vital signs, noting an irregular heartbeat, and immediately report these findings to the medical team, suspecting tumour lysis syndrome.',
+        ar: 'تحدث متلازمة تحلل الورم عندما تموت خلايا سرطانية كثيرة دفعة واحدة غالباً بعد بدء علاج ورم سريع النمو كاللمفومة عالية الدرجة أو اللوكيميا الحادة. فيتكدس البوتاسيوم والفوسفات وحمض اليوريك في الدم وينخفض الكالسيوم بارتباطه بالفوسفات. والنتيجة فرط بوتاسيوم مع اضطراب نظم وفرط فوسفات ونقص كالسيوم مع تكزز واختلاج وبلورات يورات تسد الأنابيب الكلوية مسببة إصابة كلوية حادة. سيناريو سريري: أنت ترعى مريضًا مصابًا باللوكيميا الحادة بدأ العلاج للتو. يعاني من الغثيان وتشنجات العضلات وانخفاض في كمية البول. تقيم علاماته الحيوية، وتلاحظ عدم انتظام ضربات القلب، وتبلغ الفريق الطبي على الفور، وتشك في متلازمة انحلال الورم.',
         kp: [
           'Massive cell death after starting treatment for fast-growing tumours',
           'Potassium, phosphate and uric acid rise; calcium falls',
@@ -3515,8 +3520,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Prevention',
         tAr: 'الوقاية',
-        en: 'Prevention is the treatment: identify high-risk patients, hydrate generously to keep urine flowing, give allopurinol to block uric acid production or rasburicase to break it down, monitor electrolytes and urine output, and treat the underlying disease promptly. Rasburicase is contraindicated in G6PD deficiency because it causes haemolysis. Record strict fluid balance; urine output is the earliest warning.',
-        ar: 'الوقاية هي العلاج: حدد المرضى عالي الخطورة وأكثِر السوائل ليبقى البول جارياً وأعطِ الألوبيورينول لمنع إنتاج حمض اليوريك أو الراسبوريكاز لتفكيكه وراقب الشوارد وإدرار البول وعالج المرض الأساسي فوراً. والراسبوريكاز ممنوع في نقص G6PD لأنه يسبب انحلال دم. وسجل توازناً دقيقاً فإدرار البول أقدم إنذار.',
+        en: 'Prevention is the treatment: identify high-risk patients, hydrate generously to keep urine flowing, give allopurinol to block uric acid production or rasburicase to break it down, monitor electrolytes and urine output, and treat the underlying disease promptly. Rasburicase is contraindicated in G6PD deficiency because it causes haemolysis. Record strict fluid balance; urine output is the earliest warning. Bedside scenario: You identify a patient at high risk for tumour lysis syndrome before starting chemotherapy. You give the prescribed hydration, administer allopurinol as prescribed, and keep a strict fluid balance chart so falling urine output is escalated early.',
+        ar: 'الوقاية هي العلاج: حدد المرضى عالي الخطورة وأكثِر السوائل ليبقى البول جارياً وأعطِ الألوبيورينول لمنع إنتاج حمض اليوريك أو الراسبوريكاز لتفكيكه وراقب الشوارد وإدرار البول وعالج المرض الأساسي فوراً. والراسبوريكاز ممنوع في نقص G6PD لأنه يسبب انحلال دم. وسجل توازناً دقيقاً فإدرار البول أقدم إنذار. سيناريو سريري: تحدد مريضًا معرضًا لخطر متلازمة انحلال الورم قبل بدء العلاج الكيميائي. تعطي السوائل الموصوفة، وتدير الألوبورينول حسب الوصفة، وتحافظ على مخطط دقيق لتوازن السوائل حتى يتم تصعيد انخفاض إنتاج البول مبكرًا.',
         kp: [
           'Hydration, allopurinol or rasburicase, strict monitoring',
           'Rasburicase is contraindicated in G6PD deficiency',
@@ -3531,8 +3536,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Monitoring and recognition',
         tAr: 'المراقبة والتعرف',
-        en: 'Check potassium, phosphate, calcium, uric acid, creatinine and lactate dehydrogenase before treatment and at least daily, more often in high risk. Watch the cardiac monitor for peaked T waves, a widening QRS and arrhythmia. Watch for muscle cramps, tingling, tetany, Chvostek and Trousseau signs, nausea, lethargy, seizures and reduced urine output. Report a rising potassium immediately: it can stop the heart.',
-        ar: 'افحص البوتاسيوم والفوسفات والكالسيوم وحمض اليوريك والكرياتينين ونازعة هيدروجين اللاكتات قبل العلاج ويومياً على الأقل وأكثر في عالي الخطورة. وراقب مرقاب القلب لموجات T المدببة واتساع QRS واضطراب النظم. وراقب تشنجات العضل والتنميل والتكزز وعلامتي تشفوستيك وتروسو والغثيان والخمول والاختلاج وقلة البول. وأبلغ فوراً عن ارتفاع البوتاسيوم فقد يوقف القلب.',
+        en: 'Check potassium, phosphate, calcium, uric acid, creatinine and lactate dehydrogenase before treatment and at least daily, more often in high risk. Watch the cardiac monitor for peaked T waves, a widening QRS and arrhythmia. Watch for muscle cramps, tingling, tetany, Chvostek and Trousseau signs, nausea, lethargy, seizures and reduced urine output. Report a rising potassium immediately: it can stop the heart. Bedside scenario: You are monitoring a patient treated for high-grade lymphoma and notice peaked T waves on the cardiac monitor with muscle tingling. You call for urgent help, keep continuous cardiac monitoring, and escalate immediately for blood tests and prescribed emergency treatment. You document the rhythm changes, symptoms and the team response.',
+        ar: 'افحص البوتاسيوم والفوسفات والكالسيوم وحمض اليوريك والكرياتينين ونازعة هيدروجين اللاكتات قبل العلاج ويومياً على الأقل وأكثر في عالي الخطورة. وراقب مرقاب القلب لموجات T المدببة واتساع QRS واضطراب النظم. وراقب تشنجات العضل والتنميل والتكزز وعلامتي تشفوستيك وتروسو والغثيان والخمول والاختلاج وقلة البول. وأبلغ فوراً عن ارتفاع البوتاسيوم فقد يوقف القلب. سيناريو سريري: تراقب مريضاً يعالج من لمفوما عالية الدرجة وتلاحظ موجات تي بارزة على مراقب القلب مع تنميل عضلي. تطلب مساعدة عاجلة، وتبقي مراقبة القلب مستمرة، وتصعّد الأمر فوراً لفحوص الدم والعلاج الطارئ الموصوف. توثق تغيرات النظم والأعراض واستجابة الفريق.',
         kp: [
           'Electrolytes, uric acid, creatinine and LDH before and during treatment',
           'ECG: peaked T waves, wide QRS, arrhythmia',
@@ -3547,8 +3552,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Managing the crisis',
         tAr: 'إدارة الأزمة',
-        en: 'Treat hyperkalaemia with calcium gluconate to protect the heart, insulin with glucose to shift potassium into cells, and a beta agonist; use a potassium binder and dialysis if refractory. Do not give calcium and bicarbonate through the same line. Treat hypocalcaemia only if symptomatic, because calcium can precipitate with phosphate. Continue hydration, avoid potassium-containing fluids, and involve nephrology early when urine output falls.',
-        ar: 'عالج فرط البوتاسيوم بغلوكونات الكالسيوم لحماية القلب والإنسولين مع الغلوكوز لنقل البوتاسيوم داخل الخلايا وناهض بيتا واستخدم رابط بوتاسيوم والغسيل إن كان مقاومًا. ولا تعطِ الكالسيوم والبيكربونات عبر الخط نفسه. وعالج نقص الكالسيوم فقط إن كان عرضياً لأن الكالسيوم يترسب مع الفوسفات. وواصل السوائل وتجنب السوائل الحاوية بوتاسيوم وأشرك الكلى مبكراً عند هبوط البول.',
+        en: 'Treat hyperkalaemia with calcium gluconate to protect the heart, insulin with glucose to shift potassium into cells, and a beta agonist; use a potassium binder and dialysis if refractory. Do not give calcium and bicarbonate through the same line. Treat hypocalcaemia only if symptomatic, because calcium can precipitate with phosphate. Continue hydration, avoid potassium-containing fluids, and involve nephrology early when urine output falls. Bedside scenario: A patient with tumour lysis syndrome develops severe hyperkalaemia with ECG changes and falling urine output. You call for emergency help, maintain continuous cardiac monitoring, and give only the emergency treatment prescribed for this patient. You escalate early to critical care and nephrology, repeat observations as directed, and document each intervention.',
+        ar: 'عالج فرط البوتاسيوم بغلوكونات الكالسيوم لحماية القلب والإنسولين مع الغلوكوز لنقل البوتاسيوم داخل الخلايا وناهض بيتا واستخدم رابط بوتاسيوم والغسيل إن كان مقاومًا. ولا تعطِ الكالسيوم والبيكربونات عبر الخط نفسه. وعالج نقص الكالسيوم فقط إن كان عرضياً لأن الكالسيوم يترسب مع الفوسفات. وواصل السوائل وتجنب السوائل الحاوية بوتاسيوم وأشرك الكلى مبكراً عند هبوط البول. سيناريو سريري: يصاب مريض بمتلازمة انحلال الورم بفرط بوتاسيوم شديد مع تغيرات في تخطيط القلب وانخفاض إخراج البول. تطلب مساعدة طارئة، وتبقي مراقبة القلب مستمرة، وتعطي فقط العلاج الطارئ الموصوف لهذا المريض. تصعّد مبكراً إلى العناية الحرجة وطب الكلى، وتعيد القياسات كما يوجهك الفريق، وتوثق كل تدخل.',
         kp: [
           'Calcium gluconate, insulin with glucose, beta agonist, binder, dialysis',
           'Never give calcium and bicarbonate through the same line',
@@ -3682,8 +3687,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'How these drugs differ',
         tAr: 'كيف تختلف هذه الأدوية',
-        en: 'Targeted therapy attacks a specific molecular abnormality, such as a mutated kinase or an overexpressed receptor, so it works only when the tumour carries that marker. Immunotherapy does not attack the tumour directly: it removes the brakes on the immune system, letting T cells act. That explains the side effect profile: targeted drugs cause rash, diarrhoea and organ-specific toxicity, while immunotherapy causes immune-related inflammation in any organ.',
-        ar: 'العلاج الموجه يهاجم شذوذاً جزيئياً محدداً ككيناز مطفّر أو مستقبل مفرط التعبير فيعمل فقط عندما يحمل الورم ذلك الواسم. والعلاج المناعي لا يهاجم الورم مباشرة بل يزيل المكابح عن الجهاز المناعي لتعمل الخلايا التائية. ويفسر ذلك نمط الآثار: فالموجه يسبب طفحاً وإسهالاً وسمية خاصة بعضو، والمناعي يسبب التهاباً مناعياً في أي عضو.',
+        en: 'Targeted therapy attacks a specific molecular abnormality, such as a mutated kinase or an overexpressed receptor, so it works only when the tumour carries that marker. Immunotherapy does not attack the tumour directly: it removes the brakes on the immune system, letting T cells act. That explains the side effect profile: targeted drugs cause rash, diarrhoea and organ-specific toxicity, while immunotherapy causes immune-related inflammation in any organ. Bedside scenario: You notice a patient on immunotherapy develops breathlessness and a dry cough weeks after starting treatment. You assess for pneumonitis, escalate to the medical team, and document the symptoms. You teach the patient to report any new symptoms promptly, emphasizing that early reporting helps the team act sooner.',
+        ar: 'العلاج الموجه يهاجم شذوذاً جزيئياً محدداً ككيناز مطفّر أو مستقبل مفرط التعبير فيعمل فقط عندما يحمل الورم ذلك الواسم. والعلاج المناعي لا يهاجم الورم مباشرة بل يزيل المكابح عن الجهاز المناعي لتعمل الخلايا التائية. ويفسر ذلك نمط الآثار: فالموجه يسبب طفحاً وإسهالاً وسمية خاصة بعضو، والمناعي يسبب التهاباً مناعياً في أي عضو. سيناريو سريري: تلاحظ أن مريضًا يتلقى العلاج المناعي يعاني من ضيق في التنفس وسعال جاف بعد أسابيع من بدء العلاج. تقيم حالته للتحقق من وجود التهاب رئوي، وتصعد الحالة إلى الفريق الطبي، وتوثق الأعراض. تعلم المريض بأهمية الإبلاغ الفوري عن أي أعراض جديدة، مؤكدًا أن الإبلاغ المبكر يساعد الفريق على التدخل بشكل أسرع.',
         kp: [
           'Targeted therapy needs a matching molecular marker',
           'Immunotherapy releases immune brakes rather than attacking the tumour',
@@ -3698,8 +3703,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Immune-related adverse events',
         tAr: 'الأحداث الضائرة المناعية',
-        en: 'Immune-related events can appear weeks to months after treatment and after it stops. The common ones are skin rash, colitis with diarrhoea, hepatitis with rising transaminases, thyroiditis and hypophysitis with fatigue and headache, and pneumonitis with cough and breathlessness. Any new diarrhoea, breathlessness or fatigue needs reporting, not reassurance. High-dose steroids treat most events, so early recognition prevents permanent damage.',
-        ar: 'قد تظهر الأحداث المناعية بعد أسابيع أو أشهر من العلاج وبعد إيقافه. والشائعة طفح جلدي والتهاب قولون بإسهال والتهاب كبد بارتفاع الإنزيمات والتهاب درقية ونخامية بإجهاد وصداع والتهاب رئة بكحة وضيق نفس. وأي إسهال أو ضيق نفس أو إجهاد جديد يحتاج إبلاغاً لا طمأنة. والستيرويدات بجرعات عالية تعالج معظم الأحداث فالكشف المبكر يمنع ضرراً دائماً.',
+        en: 'Immune-related events can appear weeks to months after treatment and after it stops. The common ones are skin rash, colitis with diarrhoea, hepatitis with rising transaminases, thyroiditis and hypophysitis with fatigue and headache, and pneumonitis with cough and breathlessness. Any new diarrhoea, breathlessness or fatigue needs reporting, not reassurance. High-dose steroids treat most events, so early recognition prevents permanent damage. Bedside scenario: A patient on immunotherapy reports new diarrhoea and fatigue. You assess for colitis and hepatitis, escalate to the medical team, and document the symptoms. You teach the patient about the importance of early reporting and explain that the team may prescribe steroids after assessing severity and excluding infection.',
+        ar: 'قد تظهر الأحداث المناعية بعد أسابيع أو أشهر من العلاج وبعد إيقافه. والشائعة طفح جلدي والتهاب قولون بإسهال والتهاب كبد بارتفاع الإنزيمات والتهاب درقية ونخامية بإجهاد وصداع والتهاب رئة بكحة وضيق نفس. وأي إسهال أو ضيق نفس أو إجهاد جديد يحتاج إبلاغاً لا طمأنة. والستيرويدات بجرعات عالية تعالج معظم الأحداث فالكشف المبكر يمنع ضرراً دائماً. سيناريو سريري: يبلغ مريض يتلقى العلاج المناعي عن إصابته بإسهال جديد وإرهاق. تقيم حالته للتحقق من وجود التهاب القولون والتهاب الكبد، وتصعد الحالة إلى الفريق الطبي، وتوثق الأعراض. تعلم المريض بأهمية الإبلاغ المبكر وتوضح أن الفريق قد يصف الستيرويدات بعد تقييم شدة الحالة واستبعاد العدوى.',
         kp: [
           'Can start weeks to months later, even after treatment stops',
           'Rash, colitis, hepatitis, thyroiditis, hypophysitis, pneumonitis',
@@ -3714,8 +3719,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Infusion reactions',
         tAr: 'تفاعلات التسريب',
-        en: 'Monoclonal antibodies commonly cause infusion reactions: fever, chills, flushing, back pain, rash, breathlessness and hypotension, usually in the first infusion and within the first hour. Slow the rate, stop if severe, give antihistamine, paracetamol and steroids as prescribed, and restart cautiously. Premedication and a graded rate reduce recurrence. Distinguish a cytokine release reaction from anaphylaxis; both need immediate action.',
-        ar: 'تسبب الأجسام المضادة وحيدة النسيلة تفاعلات تسريب شائعة: حمى وقشعريرة واحتقان وألم ظهر وطفح وضيق نفس وهبوط ضغط، عادة في التسريب الأول وخلال الساعة الأولى. وأبطئ المعدل وأوقف إن كان شديداً وأعطِ مضاد هيستامين وباراسيتامول وستيرويدات حسب الوصف وأعد البدء بحذر. والتمهيد الدوائي والمعدل المتدرج يقللان التكرار. وميّز تفاعل إطلاق السيتوكين من التأق فكلاهما يحتاج تصرفاً فورياً.',
+        en: 'Monoclonal antibodies commonly cause infusion reactions: fever, chills, flushing, back pain, rash, breathlessness and hypotension, usually in the first infusion and within the first hour. Slow the rate, stop if severe, give antihistamine, paracetamol and steroids as prescribed, and restart cautiously. Premedication and a graded rate reduce recurrence. Distinguish a cytokine release reaction from anaphylaxis; both need immediate action. Bedside scenario: During a first infusion the patient develops fever and chills. You assess airway, breathing and circulation, pause or stop the infusion according to severity and local protocol while keeping venous access, and escalate to the prescriber. You give prescribed treatment, monitor closely, and document the reaction and response.',
+        ar: 'تسبب الأجسام المضادة وحيدة النسيلة تفاعلات تسريب شائعة: حمى وقشعريرة واحتقان وألم ظهر وطفح وضيق نفس وهبوط ضغط، عادة في التسريب الأول وخلال الساعة الأولى. وأبطئ المعدل وأوقف إن كان شديداً وأعطِ مضاد هيستامين وباراسيتامول وستيرويدات حسب الوصف وأعد البدء بحذر. والتمهيد الدوائي والمعدل المتدرج يقللان التكرار. وميّز تفاعل إطلاق السيتوكين من التأق فكلاهما يحتاج تصرفاً فورياً. سيناريو سريري: أثناء أول تسريب يصاب المريض بحمى وقشعريرة. تقيّم مجرى الهواء والتنفس والدورة الدموية، وتوقف التسريب مؤقتاً أو نهائياً حسب الشدة والبروتوكول المحلي مع الحفاظ على المنفذ الوريدي، وتصعّد الأمر إلى الواصف. تعطي العلاج الموصوف، وتراقب عن قرب، وتوثق التفاعل والاستجابة.',
         kp: [
           'Fever, chills, back pain, rash, breathlessness in the first infusion',
           'Slow or stop, treat as prescribed, restart cautiously',
@@ -3730,8 +3735,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Targeted therapy practicalities',
         tAr: 'تطبيقات عملية للعلاج الموجه',
-        en: 'Many targeted drugs are oral and taken daily at home, so adherence and interactions matter: grapefruit, St John wort and acid reducers can change levels. Skin toxicity is common with EGFR inhibitors: dry skin, acneiform rash, paronychia. Teach sun protection, emollients and early reporting rather than stopping the drug. Diarrhoea and hypertension need monitoring. Remind patients that oral does not mean harmless.',
-        ar: 'كثير من الأدوية الموجهة فموية تؤخذ يومياً في المنزل فتهم الالتزام والتفاعلات: الجريب فروت وعشبة القديس يوحنا وخافضات الحموضة تغير المستويات. والسمية الجلدية شائعة مع مثبطات EGFR: جفاف جلد وطفح شبيه بالحب و التهاب حوائط الأظافر. وعلّم الحماية من الشمس والمرطبات والإبلاغ المبكر بدل إيقاف الدواء. والإسهال وارتفاع الضغط يحتاجان مراقبة. وذكّر المرضى أن الفموي ليس بلا ضرر.',
+        en: 'Many targeted drugs are oral and taken daily at home, so adherence and interactions matter: grapefruit, St John wort and acid reducers can change levels. Skin toxicity is common with EGFR inhibitors: dry skin, acneiform rash, paronychia. Teach sun protection, emollients and early reporting rather than stopping the drug. Diarrhoea and hypertension need monitoring. Remind patients that oral does not mean harmless. Bedside scenario: A patient on oral EGFR inhibitors develops a rash and paronychia. You assess the skin, escalate to the medical team, and document the symptoms. You teach the patient about sun protection, emollients, and early reporting, emphasizing not to stop the medication without advice.',
+        ar: 'كثير من الأدوية الموجهة فموية تؤخذ يومياً في المنزل فتهم الالتزام والتفاعلات: الجريب فروت وعشبة القديس يوحنا وخافضات الحموضة تغير المستويات. والسمية الجلدية شائعة مع مثبطات EGFR: جفاف جلد وطفح شبيه بالحب و التهاب حوائط الأظافر. وعلّم الحماية من الشمس والمرطبات والإبلاغ المبكر بدل إيقاف الدواء. والإسهال وارتفاع الضغط يحتاجان مراقبة. وذكّر المرضى أن الفموي ليس بلا ضرر. سيناريو سريري: يطور مريض يتناول مثبطات EGFR عن طريق الفم طفحًا جلديًا والتهابًا في الأظافر. تقيم حالة الجلد، وتصعد الحالة إلى الفريق الطبي، وتوثق الأعراض. تعلم المريض عن الحماية من الشمس، واستخدام المرطبات، والإبلاغ المبكر، مع التأكيد على عدم التوقف عن الدواء دون استشارة.',
         kp: [
           'Oral targeted drugs: adherence and food or drug interactions matter',
           'EGFR inhibitors cause acneiform rash and paronychia',
@@ -3778,8 +3783,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Only during the infusion', 'Weeks to months after treatment, even after it stops', 'Only in the first hour', 'Only with oral drugs'],
         oAr: ['أثناء التسريب فقط', 'بعد أسابيع أو أشهر وحتى بعد الإيقاف', 'في الساعة الأولى فقط', 'مع الأدوية الفموية فقط'],
         c: 1,
-        e: 'Delayed presentation is common and easy to miss.',
-        eAr: 'الظهور المتأخر شائع ويسهل إغفاله بعد الحقن. فقد تظهر الأعراض بعد ساعات أو أيام.',
+        e: 'Delayed presentation is common and easy to miss. Immune reactions may emerge long after treatment, requiring ongoing vigilance.',
+        eAr: 'الظهور المتأخر شائع ويسهل إغفاله بعد الحقن. فقد تظهر الأعراض بعد ساعات أو أيام. ردود الفعل المناعية قد تظهر بعد العلاج بوقت طويل، مما يتطلب يقظة مستمرة.',
       },
       {
         q: 'Which symptom in a patient on immunotherapy needs urgent reporting?',
@@ -3796,8 +3801,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Antibiotics', 'High-dose corticosteroids', 'More immunotherapy', 'Radiotherapy'],
         oAr: ['مضادات حيوية', 'ستيرويدات بجرعات عالية', 'مزيد من العلاج المناعي', 'إشعاع'],
         c: 1,
-        e: 'Immunosuppression calms the reaction; timing matters.',
-        eAr: 'كبت المناعة يهدئ التفاعل والتوقيت مهم للتعرف عليه. فتأخر الظهور يخدع الفريق.',
+        e: 'Immunosuppression calms the reaction; timing matters. Corticosteroids suppress the immune reaction effectively.',
+        eAr: 'كبت المناعة يهدئ التفاعل والتوقيت مهم للتعرف عليه. فتأخر الظهور يخدع الفريق. الكورتيكوستيرويدات تثبط التفاعل المناعي بفعالية.',
       },
       {
         q: 'An infusion reaction to a monoclonal antibody typically starts:',
@@ -3805,8 +3810,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Days later', 'During the first infusion, often within an hour', 'After discharge', 'Only with the tenth dose'],
         oAr: ['بعد أيام', 'أثناء التسريب الأول وغالباً خلال ساعة', 'بعد الخروج', 'مع الجرعة العاشرة فقط'],
         c: 1,
-        e: 'Slow rates and premedication reduce the risk.',
-        eAr: 'المعدلات البطيئة والتمهيد يقللان الخطر في كل جلسة. والإيقاف الفوري عند أول علامة واجب.',
+        e: 'Slow rates and premedication reduce the risk. First-dose reactions are common with monoclonal antibodies.',
+        eAr: 'المعدلات البطيئة والتمهيد يقللان الخطر في كل جلسة. والإيقاف الفوري عند أول علامة واجب. تفاعلات الجرعة الأولى شائعة مع الأجسام المضادة وحيدة النسيلة.',
       },
       {
         q: 'A patient develops fever, chills and back pain during an infusion. The nurse should:',
@@ -3814,8 +3819,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Speed up the infusion', 'Stop or slow the infusion and treat per protocol', 'Ignore it', 'Give the next drug'],
         oAr: ['تسريع التسريب', 'إيقاف أو إبطاء التسريب والعلاج حسب البروتوكول', 'إغفاله', 'إعطاء الدواء التالي'],
         c: 1,
-        e: 'Continuing can escalate to a severe reaction.',
-        eAr: 'الاستمرار قد يتصاعد لتفاعل شديد بعد جرعة أخرى. فالإيقاف الفوري أهم من إكمال الجرعة.',
+        e: 'Continuing can escalate to a severe reaction. Assess airway, breathing and circulation, stop or slow the infusion by severity and protocol, and escalate.',
+        eAr: 'الاستمرار قد يتصاعد لتفاعل شديد بعد جرعة أخرى. فالإيقاف الفوري أهم من إكمال الجرعة. قيّم مجرى الهواء والتنفس والدورة الدموية، وأوقف التسريب أو أبطئه حسب الشدة والبروتوكول، وصعّد الأمر.',
       },
       {
         q: 'Which interaction matters with oral targeted therapy?',
@@ -3841,8 +3846,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['They have no side effects', 'They still cause serious toxicity and need monitoring', 'They can be taken with any supplement', 'They replace all follow-up'],
         oAr: ['بلا آثار جانبية', 'تسبب سمية جسيمة وتحتاج مراقبة', 'تُؤخذ مع أي مكمل', 'تستبدل كل المتابعة'],
         c: 1,
-        e: 'The route changes convenience, not the need for vigilance.',
-        eAr: 'الطريق يغير السهولة لا الحاجة للحذر والمراقبة. فالتفاعل يحدث مع كل الطرق.',
+        e: 'The route changes convenience, not the need for vigilance. Oral drugs still require careful monitoring for toxicity.',
+        eAr: 'الطريق يغير السهولة لا الحاجة للحذر والمراقبة. فالتفاعل يحدث مع كل الطرق. الأدوية الفموية تتطلب مراقبة دقيقة للسمية.',
       },
       {
         q: 'Which organ inflammation is a recognised immunotherapy emergency?',
@@ -3865,8 +3870,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What palliative care is',
         tAr: 'ما هي الرعاية التلطيفية',
-        en: 'Palliative care improves quality of life for patients with serious illness and their families, through pain and symptom control, communication and support. It is not the same as end-of-life care and not the same as giving up: it can start at diagnosis alongside curative treatment. The aim is to add life to days when days cannot be added to life.',
-        ar: 'الرعاية التلطيفية تحسن جودة حياة المرضى ذوي المرض الجسيم وأسرهم عبر ضبط الألم والأعراض والتواصل والدعم. وهي ليست رعاية نهاية الحياة وليست استسلاماً: قد تبدأ عند التشخيص مع العلاج الشافي. والهدف إضافة حياة إلى الأيام حين لا يمكن إضافة أيام إلى الحياة.',
+        en: 'Palliative care improves quality of life for patients with serious illness and their families, through pain and symptom control, communication and support. It is not the same as end-of-life care and not the same as giving up: it can start at diagnosis alongside curative treatment. The aim is to add life to days when days cannot be added to life. Bedside scenario: You notice a patient newly diagnosed with advanced cancer seems anxious. You clarify palliative care isn\'t about giving up, but about adding comfort now alongside treatment. You connect them with the team to start symptom control and support, showing it\'s about living better, not just longer.',
+        ar: 'الرعاية التلطيفية تحسن جودة حياة المرضى ذوي المرض الجسيم وأسرهم عبر ضبط الألم والأعراض والتواصل والدعم. وهي ليست رعاية نهاية الحياة وليست استسلاماً: قد تبدأ عند التشخيص مع العلاج الشافي. والهدف إضافة حياة إلى الأيام حين لا يمكن إضافة أيام إلى الحياة. سيناريو سريري: تلاحظ أن مريضًا تم تشخيصه حديثًا بسرطان متقدم يبدو قلقًا. توضح له أن الرعاية التلطيفية ليست استسلامًا، بل تهدف إلى إضافة الراحة إلى حياته إلى جانب العلاج. تربطه بالفريق لبدء السيطرة على الأعراض والدعم، مما يظهر أن الهدف هو تحسين الحياة وليس مجرد إطالتها.',
         kp: [
           'Improves quality of life through symptom control and support',
           'Not the same as end-of-life care; can start at diagnosis',
@@ -3881,8 +3886,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Assessment in palliative care',
         tAr: 'التقييم في الرعاية التلطيفية',
-        en: 'Assess the whole person: physical symptoms, function, psychological distress, social needs, spiritual concerns and what matters most to them. Use structured tools for symptoms and for performance status, and ask directly about fear, money, children, faith and unfinished business. The answer to "what matters most" often decides the plan more than any scan. Reassess regularly because priorities change as illness progresses.',
-        ar: 'قيّم الشخص كله: الأعراض الجسدية والوظيفة والضيق النفسي والاحتياجات الاجتماعية والهموم الروحية وما يهمه أكثر. واستخدم أدوات منظمة للأعراض والحالة الوظيفية واسأل صراحة عن الخوف والمال والأطفال والإيمان والأمور غير المكتملة. والإجابة عن "ما الأهم" غالباً تحدد الخطة أكثر من أي تصوير. وأعد التقييم بانتظام لأن الأولويات تتغير مع تقدم المرض.',
+        en: 'Assess the whole person: physical symptoms, function, psychological distress, social needs, spiritual concerns and what matters most to them. Use structured tools for symptoms and for performance status, and ask directly about fear, money, children, faith and unfinished business. The answer to "what matters most" often decides the plan more than any scan. Reassess regularly because priorities change as illness progresses. Bedside scenario: You assess a patient with worsening breathlessness, noting physical symptoms and functional decline. You ask about fears and priorities, learning family time matters most. You escalate care for breathlessness and document their wishes, checking the plan centers on what gives their days meaning.',
+        ar: 'قيّم الشخص كله: الأعراض الجسدية والوظيفة والضيق النفسي والاحتياجات الاجتماعية والهموم الروحية وما يهمه أكثر. واستخدم أدوات منظمة للأعراض والحالة الوظيفية واسأل صراحة عن الخوف والمال والأطفال والإيمان والأمور غير المكتملة. والإجابة عن "ما الأهم" غالباً تحدد الخطة أكثر من أي تصوير. وأعد التقييم بانتظام لأن الأولويات تتغير مع تقدم المرض. سيناريو سريري: تقيم مريضًا يعاني من ضيق تنفس متزايد، ملاحظًا الأعراض الجسدية والتدهور الوظيفي. تسأله عن مخاوفه وأولوياته، وتكتشف أن قضاء الوقت مع العائلة هو الأهم. تصعد الرعاية لتخفيف ضيق التنفس وتوثق رغباته، مما يدعم أن تركز الخطة على ما يعطي معنى لأيامه.',
         kp: [
           'Physical, functional, psychological, social and spiritual assessment',
           'Ask what matters most to the patient',
@@ -3897,8 +3902,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The team',
         tAr: 'الفريق',
-        en: 'Palliative care is team work: nurse, doctor, pharmacist, social worker, physiotherapist, occupational therapist, dietitian, chaplain and volunteers. The nurse is usually the coordinator and the person who notices change first. Refer early rather than in the last days; late referral removes the chance to build trust, control symptoms and support the family. Community and hospice services extend the team beyond the hospital.',
-        ar: 'الرعاية التلطيفية عمل فريق: ممرض وطبيب وصيدلي وأخصائي اجتماعي ومعالج طبيعي ووظيفي وأخصائي تغذية ومرشد روحاني ومتطوعون. والممرض عادة المنسق ومن يلاحظ التغير أولاً. وأحل مبكراً لا في الأيام الأخيرة، فالإحالة المتأخرة تلغي فرصة بناء الثقة وضبط الأعراض ودعم الأسرة. وخدمات المجتمع والرعاية النهارية توسع الفريق خارج المستشفى.',
+        en: 'Palliative care is team work: nurse, doctor, pharmacist, social worker, physiotherapist, occupational therapist, dietitian, chaplain and volunteers. The nurse is usually the coordinator and the person who notices change first. Refer early rather than in the last days; late referral removes the chance to build trust, control symptoms and support the family. Community and hospice services extend the team beyond the hospital. Bedside scenario: You notice a patient\'s pain is uncontrolled and their family is overwhelmed. You refer early to the palliative team, including a pharmacist for medication review and a social worker for support. You coordinate with community services to extend care beyond the hospital, checking continuity and trust.',
+        ar: 'الرعاية التلطيفية عمل فريق: ممرض وطبيب وصيدلي وأخصائي اجتماعي ومعالج طبيعي ووظيفي وأخصائي تغذية ومرشد روحاني ومتطوعون. والممرض عادة المنسق ومن يلاحظ التغير أولاً. وأحل مبكراً لا في الأيام الأخيرة، فالإحالة المتأخرة تلغي فرصة بناء الثقة وضبط الأعراض ودعم الأسرة. وخدمات المجتمع والرعاية النهارية توسع الفريق خارج المستشفى. سيناريو سريري: تلاحظ أن ألم المريض غير مسيطر عليه وأن عائلته تشعر بالإرهاق. تحيله مبكرًا إلى فريق الرعاية التلطيفية، بما في ذلك الصيدلي لمراجعة الأدوية والأخصائي الاجتماعي للدعم. تنسق مع خدمات المجتمع لتوسيع الرعاية خارج المستشفى، مما يدعم الاستمرارية والثقة.',
         kp: [
           'Nurse, doctor, pharmacist, allied health, spiritual and social support',
           'Refer early, not in the last days',
@@ -3913,8 +3918,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Communication and hope',
         tAr: 'التواصل والأمل',
-        en: 'Honesty without cruelty is a skill. Ask what the patient already understands, then give information in small pieces, checking as you go. Silence and tears are allowed; do not fill them. Avoid phrases like "nothing more we can do" and replace them with what will be done: comfort, support, presence. Hope changes shape rather than disappearing: hope for cure can become hope for comfort, dignity or time at home.',
-        ar: 'الصدق بلا قسوة مهارة. اسأل عما يفهمه المريض ثم أعطِ المعلومة بأجزاء صغيرة متحققاً أثناءها. والصمت والدموع مسموحان ولا تملأهما. وتجنب عبارات مثل "لا شيء آخر نفعله" واستبدلها بما سيُفعل: راحة ودعم وحضور. والأمل يغير شكله ولا يختفي: فأمل الشفاء قد يصبح أملاً في الراحة أو الكرامة أو وقت في المنزل.',
+        en: 'Honesty without cruelty is a skill. Ask what the patient already understands, then give information in small pieces, checking as you go. Silence and tears are allowed; do not fill them. Avoid phrases like "nothing more we can do" and replace them with what will be done: comfort, support, presence. Hope changes shape rather than disappearing: hope for cure can become hope for comfort, dignity or time at home. Bedside scenario: A patient asks if there\'s nothing more to be done. You pause, then explain honestly but gently that the focus now is on comfort and presence. You explore their hopes, shifting from cure to dignity and time at home, and document their preferences for ongoing care.',
+        ar: 'الصدق بلا قسوة مهارة. اسأل عما يفهمه المريض ثم أعطِ المعلومة بأجزاء صغيرة متحققاً أثناءها. والصمت والدموع مسموحان ولا تملأهما. وتجنب عبارات مثل "لا شيء آخر نفعله" واستبدلها بما سيُفعل: راحة ودعم وحضور. والأمل يغير شكله ولا يختفي: فأمل الشفاء قد يصبح أملاً في الراحة أو الكرامة أو وقت في المنزل. سيناريو سريري: يسألك مريض إذا لم يعد هناك شيء يمكن فعله. تتوقف، ثم تشرح بصدق ولكن بلطف أن التركيز الآن هو على الراحة والوجود. تستكشف آماله، وتحولها من الشفاء إلى الكرامة وقضاء الوقت في المنزل، وتوثق تفضيلاته للرعاية المستمرة.',
         kp: [
           'Ask what the patient understands, then give small pieces and check',
           'Replace "nothing more we can do" with what will be done',
@@ -3934,8 +3939,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Cure the disease', 'Improve quality of life through symptom control and support', 'Shorten life', 'Replace all treatment'],
         oAr: ['شفاء المرض', 'تحسين جودة الحياة بضبط الأعراض والدعم', 'تقصير الحياة', 'استبدال كل علاج'],
         c: 1,
-        e: 'It addresses suffering, whatever the stage of disease.',
-        eAr: 'تعالج المعاناة أيّاً كانت مرحلة المرض. ولا ترتبط الرعاية الملطفة بنهاية قريبة.',
+        e: 'It addresses suffering, whatever the stage of disease. Symptom control is central to palliative care at any stage.',
+        eAr: 'تعالج المعاناة أيّاً كانت مرحلة المرض. ولا ترتبط الرعاية الملطفة بنهاية قريبة. السيطرة على الأعراض مركزية في الرعاية الملطفة في أي مرحلة.',
       },
       {
         q: 'Palliative care can begin:',
@@ -3952,8 +3957,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Only the physical symptoms', 'Physical, psychological, social and spiritual needs', 'Only the tumour size', 'Only the family opinion'],
         oAr: ['الأعراض الجسدية فقط', 'الاحتياجات الجسدية والنفسية والاجتماعية والروحية', 'حجم الورم فقط', 'رأي الأسرة فقط'],
         c: 1,
-        e: 'Total pain includes all these dimensions.',
-        eAr: 'الألم الكلي يشمل كل هذه الأبعاد ويحتاج كل بعد تدخلاً. فالألم الجسدي وحده لا يفسر المعاناة.',
+        e: 'Total pain includes all these dimensions. Addressing all needs improves quality of life, not just survival.',
+        eAr: 'الألم الكلي يشمل كل هذه الأبعاد ويحتاج كل بعد تدخلاً. فالألم الجسدي وحده لا يفسر المعاناة. تلبية كل الاحتياجات تحسن نوعية الحياة لا مجرد البقاء على قيد الحياة.',
       },
       {
         q: 'The question "what matters most to you" is useful because it:',
@@ -3970,8 +3975,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Is a sign of giving up', 'Allows time to build trust and control symptoms', 'Shortens life', 'Should be avoided'],
         oAr: ['علامة استسلام', 'تتيح وقتاً لبناء الثقة وضبط الأعراض', 'تقصر الحياة', 'يجب تجنبها'],
         c: 1,
-        e: 'Late referral leaves no time for the work that matters.',
-        eAr: 'الإحالة المتأخرة لا تترك وقتاً للعمل المهم مع الأسرة. فالتعريف المبكر جزء من الرعاية.',
+        e: 'Late referral leaves no time for the work that matters. Early involvement helps families understand care goals.',
+        eAr: 'الإحالة المتأخرة لا تترك وقتاً للعمل المهم مع الأسرة. فالتعريف المبكر جزء من الرعاية. المشاركة المبكرة تساعد الأسر على فهم أهداف الرعاية وتقلل الارتباك.',
       },
       {
         q: 'Which phrase should be avoided?',
@@ -3988,8 +3993,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['The nurse', 'The radiographer', 'The porter', 'The administrator'],
         oAr: ['الممرض', 'فني الأشعة', 'الناقل', 'الإداري'],
         c: 0,
-        e: 'The nurse is present continuously and notices change first.',
-        eAr: 'الممرض حاضر باستمرار ويلاحظ التغير أولاً بين الفريق. فالمتابعة المتقاربة تكشف التدهور.',
+        e: 'The nurse is present continuously and notices change first. Nurses coordinate care and communicate changes to the team.',
+        eAr: 'الممرض حاضر باستمرار ويلاحظ التغير أولاً بين الفريق. فالمتابعة المتقاربة تكشف التدهور. الممرضون ينسقون الرعاية وينقلون التغيرات للفريق.',
       },
       {
         q: 'Total pain in palliative care includes:',
@@ -4033,8 +4038,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Done once on admission', 'Regular and repeated as the illness changes', 'Based on the scan only', 'Left to the family'],
         oAr: ['مرة عند الدخول', 'منتظماً ومتكرراً مع تغير المرض', 'على التصوير فقط', 'متروكاً للأسرة'],
         c: 1,
-        e: 'Symptoms and priorities shift, so assessment is continuous.',
-        eAr: 'الأعراض والأولويات تتغير فالتقييم مستمر لا لمرة واحدة. ويعاد السؤال في كل زيارة.',
+        e: 'Symptoms and priorities shift, so assessment is continuous. Repeated assessment catches subtle changes needing intervention.',
+        eAr: 'الأعراض والأولويات تتغير فالتقييم مستمر لا لمرة واحدة. ويعاد السؤال في كل زيارة. التقييم المتكرر يلتقط التغيرات الخفية التي تحتاج تدخلاً مبكراً.',
       },
     ],
   },
@@ -4048,8 +4053,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Pain at the end of life',
         tAr: 'الألم في نهاية الحياة',
-        en: 'Pain at the end of life is treated with what works, given by a route the patient can use: oral while they can swallow, subcutaneous or intravenous when they cannot, and transdermal patches for stable pain. The principle of double effect allows opioid doses needed for comfort even if they may shorten life; the intention is relief of suffering. Give regularly, not only on demand, and reassess with a behavioural scale when the patient cannot report.',
-        ar: 'يُعالج ألم نهاية الحياة بما ينفع وبطريق يستطيعه المريض: فموي ما دام يبلع وتحت الجلد أو وريدي حين لا يستطيع ولاصقات جلدية للألم المستقر. ومبدأ الأثر المزدوج يجيز جرعات الأفيونات اللازمة للراحة حتى إن قصّرت الحياة، فالقصد تخفيف المعاناة. وأعطِ بانتظام لا عند الطلب فقط وأعد التقييم بمقياس سلوكي حين لا يستطيع المريض الإبلاغ.',
+        en: 'Pain at the end of life is treated with what works, given by a route the patient can use: oral while they can swallow, subcutaneous or intravenous when they cannot, and transdermal patches for stable pain. The principle of double effect allows opioid doses needed for comfort even if they may shorten life; the intention is relief of suffering. Give regularly, not only on demand, and reassess with a behavioural scale when the patient cannot report. Bedside scenario: You notice a patient with advanced cancer struggling to swallow. You assess their pain and escalate to the doctor for a subcutaneous opioid plan, checking regular administration. You document the behavioural pain scale score and teach the family how to observe for comfort.',
+        ar: 'يُعالج ألم نهاية الحياة بما ينفع وبطريق يستطيعه المريض: فموي ما دام يبلع وتحت الجلد أو وريدي حين لا يستطيع ولاصقات جلدية للألم المستقر. ومبدأ الأثر المزدوج يجيز جرعات الأفيونات اللازمة للراحة حتى إن قصّرت الحياة، فالقصد تخفيف المعاناة. وأعطِ بانتظام لا عند الطلب فقط وأعد التقييم بمقياس سلوكي حين لا يستطيع المريض الإبلاغ. سيناريو سريري: تلاحظ مريضًا مصابًا بالسرطان في مراحله المتقدمة يعاني من صعوبة في البلع. تقوم بتقييم ألمه وتصعيد حالته إلى الطبيب لوضع خطة لتخفيف الألم عن طريق الحقن تحت الجلد، مع دعم إعطاء الدواء بانتظام. توثق درجة مقياس الألم السلوكي وتعلم العائلة كيفية مراقبة راحة المريض.',
         kp: [
           'Match the route to what the patient can use',
           'Double effect: intention is comfort, not hastening death',
@@ -4064,8 +4069,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Breathlessness',
         tAr: 'ضيق النفس',
-        en: 'Breathlessness at the end of life is frightening and is not always about oxygen saturation. Treat with low-dose opioids, which reduce the sensation of air hunger, a fan or cool air on the face, upright positioning, relaxation and calm presence. Oxygen helps only if the patient is hypoxic. Do not restrict morphine because of a fear of respiratory depression in a dying patient who is distressed.',
-        ar: 'ضيق النفس في نهاية الحياة مخيف وليس دائماً عن التشبع. وعالجه بأفيونات بجرعات منخفضة تقلل إحساس الجوع الهوائي وبمروحة أو هواء بارد على الوجه والجلوس المستقيم والاسترخاء والحضور الهادئ. والأكسجين يفيد فقط إن كان المريض ناقص الأكسجة. ولا تحجب المورفين خوفاً من الكبت التنفسي في مريض محتضر متضايق.',
+        en: 'Breathlessness at the end of life is frightening and is not always about oxygen saturation. Treat with low-dose opioids, which reduce the sensation of air hunger, a fan or cool air on the face, upright positioning, relaxation and calm presence. Oxygen helps only if the patient is hypoxic. Do not restrict morphine because of a fear of respiratory depression in a dying patient who is distressed. Bedside scenario: A patient with end-stage lung disease is breathless and anxious. You give the prescribed low-dose opioid, position them upright, and use a fan for comfort. You explain to the family that oxygen may not relieve breathlessness when saturation is already adequate, so you keep assessing comfort, and you document the intervention.',
+        ar: 'ضيق النفس في نهاية الحياة مخيف وليس دائماً عن التشبع. وعالجه بأفيونات بجرعات منخفضة تقلل إحساس الجوع الهوائي وبمروحة أو هواء بارد على الوجه والجلوس المستقيم والاسترخاء والحضور الهادئ. والأكسجين يفيد فقط إن كان المريض ناقص الأكسجة. ولا تحجب المورفين خوفاً من الكبت التنفسي في مريض محتضر متضايق. سيناريو سريري: يعاني مريض في المرحلة النهائية من مرض الرئة من ضيق في التنفس والقلق. تعطي المريض جرعة منخفضة من الأفيونيات الموصوفة، وتضعه في وضعية الجلوس، وتستخدم مروحة لزيادة الراحة. تشرح للعائلة أن الأكسجين قد لا يخفف ضيق التنفس عندما يكون التشبع كافيًا بالفعل، لذا تواصل تقييم الراحة وتوثق التدخل.',
         kp: [
           'Low-dose opioids reduce air hunger',
           'Fan, cool air, upright position, calm presence',
@@ -4080,8 +4085,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Secretions and the death rattle',
         tAr: 'الإفرازات وخرخرة الموت',
-        en: 'Noisy breathing from pooled secretions is common in the last days and is often more distressing to the family than to the patient. Reposition and sit the patient up, reduce unnecessary intravenous fluids, and use an anticholinergic such as glycopyrronium if prescribed. Suctioning rarely helps and causes distress. Explain to the family that the noise does not mean the patient is choking or in pain.',
-        ar: 'التنفس الصاخب من تراكم الإفرازات شائع في الأيام الأخيرة وغالباً أكثر إزعاجاً للأسرة من المريض. وأعد الوضع وأجلس المريض وقلل السوائل الوريدية غير اللازمة واستخدم مضاداً كولينياً كالغليكوبيرونيوم إن وُصف. والشفط نادراً ما يفيد ويسبب ضيقاً. واشرح للأسرة أن الصوت لا يعني أن المريض يختنق أو يتألم.',
+        en: 'Noisy breathing from pooled secretions is common in the last days and is often more distressing to the family than to the patient. Reposition and sit the patient up, reduce unnecessary intravenous fluids, and use an anticholinergic such as glycopyrronium if prescribed. Suctioning rarely helps and causes distress. Explain to the family that the noise does not mean the patient is choking or in pain. Bedside scenario: You hear noisy breathing from a patient in their last days. You reposition them onto their side with the head supported, review fluids and medicines with the prescriber, and give prescribed glycopyrronium only if it is part of the plan. You explain to the family that the sound is often more distressing to hear than it is for the patient, while you keep assessing comfort.',
+        ar: 'التنفس الصاخب من تراكم الإفرازات شائع في الأيام الأخيرة وغالباً أكثر إزعاجاً للأسرة من المريض. وأعد الوضع وأجلس المريض وقلل السوائل الوريدية غير اللازمة واستخدم مضاداً كولينياً كالغليكوبيرونيوم إن وُصف. والشفط نادراً ما يفيد ويسبب ضيقاً. واشرح للأسرة أن الصوت لا يعني أن المريض يختنق أو يتألم. سيناريو سريري: تسمع تنفساً صاخباً من مريض في أيامه الأخيرة. تعيد وضعه على جانبه مع دعم الرأس، وتراجع السوائل والأدوية مع الواصف، وتعطي الغليكوبيرونيوم الموصوف فقط إذا كان جزءاً من الخطة. تشرح للعائلة أن الصوت غالباً ما يكون أكثر إزعاجاً لمن يسمعه منه للمريض، بينما تواصل تقييم الراحة.',
         kp: [
           'Reposition, sit up, reduce unnecessary fluids',
           'Anticholinergics if prescribed; suction rarely helps',
@@ -4096,8 +4101,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The last days',
         tAr: 'الأيام الأخيرة',
-        en: 'In the last days the patient becomes drowsy, stops eating and drinking, and breathing changes. Do not force food or fluids; explain that this is part of dying and that mouth care is what relieves thirst. Stop unnecessary drugs and monitoring, continue analgesia and sedation for distress, and keep the patient clean, warm and positioned comfortably. Care for the family too: they need permission to rest, to step out, and to be told what is happening.',
-        ar: 'في الأيام الأخيرة يصبح المريض نعساناً ويتوقف عن الأكل والشرب ويتغير تنفسه. ولا تُجبر الطعام أو السوائل واشرح أن هذا جزء من الموت وأن رعاية الفم هي ما يخفف العطش. وأوقف الأدوية والمراقبة غير اللازمة وواصل التسكين والتهدئة للضيق وأبقِ المريض نظيفاً دافئاً في وضع مريح. واعتنِ بالأسرة أيضاً: تحتاج إذناً بالراحة والخروج وإخباراً بما يحدث.',
+        en: 'In the last days the patient becomes drowsy, stops eating and drinking, and breathing changes. Do not force food or fluids; explain that this is part of dying and that mouth care is what relieves thirst. Stop unnecessary drugs and monitoring, continue analgesia and sedation for distress, and keep the patient clean, warm and positioned comfortably. Care for the family too: they need permission to rest, to step out, and to be told what is happening. Bedside scenario: A patient in the last days of life becomes drowsy and stops eating. You provide mouth care to relieve thirst, ask the prescriber to stop unnecessary medications, and continue comfort measures. You support the family by giving them permission to rest and providing clear updates on the patient\'s condition.',
+        ar: 'في الأيام الأخيرة يصبح المريض نعساناً ويتوقف عن الأكل والشرب ويتغير تنفسه. ولا تُجبر الطعام أو السوائل واشرح أن هذا جزء من الموت وأن رعاية الفم هي ما يخفف العطش. وأوقف الأدوية والمراقبة غير اللازمة وواصل التسكين والتهدئة للضيق وأبقِ المريض نظيفاً دافئاً في وضع مريح. واعتنِ بالأسرة أيضاً: تحتاج إذناً بالراحة والخروج وإخباراً بما يحدث. سيناريو سريري: يصبح مريض في أيامه الأخيرة خاملاً ويتوقف عن تناول الطعام. توفر رعاية الفم لتخفيف العطش، وتطلب من الطبيب المعالج إيقاف الأدوية غير الضرورية، وتستمر في تدابير الراحة. تدعم العائلة من خلال السماح لهم بالراحة وتقديم تحديثات واضحة عن حالة المريض.',
         kp: [
           'Do not force food or fluids; mouth care relieves thirst',
           'Stop unnecessary drugs and monitoring; continue comfort drugs',
@@ -4126,8 +4131,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Any dose of opioid', 'Opioid doses needed for comfort even if they may shorten life', 'Euthanasia', 'Withholding all analgesia'],
         oAr: ['أي جرعة أفيونية', 'جرعات الأفيونات اللازمة للراحة حتى إن قصّرت الحياة', 'القتل الرحيم', 'حجب كل تسكين'],
         c: 1,
-        e: 'The intention is relief of suffering, not hastening death.',
-        eAr: 'القصد تخفيف المعاناة لا تعجيل الموت. وهذا ما يميزها عن القتل الرحيم.',
+        e: 'The intention is relief of suffering, not hastening death. The principle distinguishes palliative care from euthanasia.',
+        eAr: 'القصد تخفيف المعاناة لا تعجيل الموت. وهذا ما يميزها عن القتل الرحيم. هذا المبدأ يميز الرعاية التلطيفية عن القتل الرحيم بشكل واضح.',
       },
       {
         q: 'Which measure relieves end-of-life breathlessness?',
@@ -4162,8 +4167,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Means the patient is choking', 'Does not mean the patient is in pain or choking', 'Requires immediate intubation', 'Is a sign of recovery'],
         oAr: ['يعني اختناق المريض', 'لا يعني أن المريض يتألم أو يختنق', 'يستدعي تنبيباً فورياً', 'علامة تعافٍ'],
         c: 1,
-        e: 'Explanation removes a source of severe family distress.',
-        eAr: 'الشرح يزيل مصدر ضيق شديد للأسرة بعد الوفاة. فالفهم يقلل الشعور بالذنب.',
+        e: 'Explanation removes a source of severe family distress. Reassurance reduces family anxiety during end-of-life care.',
+        eAr: 'الشرح يزيل مصدر ضيق شديد للأسرة بعد الوفاة. فالفهم يقلل الشعور بالذنب. الطمأنة تقلل قلق الأسرة في الرعاية النهاية.',
       },
       {
         q: 'A dying patient refuses food and fluids. The nurse should:',
@@ -4231,8 +4236,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Preparation',
         tAr: 'التحضير',
-        en: 'Before the conversation, find out what the patient already knows, who they want present, and how much they want to know. Arrange privacy, sit down, silence phones and allow time. Have tissues and a plan for what happens next. Never break bad news in a corridor, standing over the patient, or with a stranger present by accident. Preparation is what makes honesty bearable.',
-        ar: 'قبل الحوار اعرف ما يعرفه المريض ومن يريد حضوره وكم يريد أن يعرف. ورتب خصوصية واجلس وأسكت الهواتف وأتح وقتاً. وجهّز مناديل وخطة لما يلي. ولا تُبلغ خبراً سيئاً في ممر أو واقفاً فوق المريض أو بحضور غريب بالخطأ. والتحضير هو ما يجعل الصدق محتملاً.',
+        en: 'Before the conversation, find out what the patient already knows, who they want present, and how much they want to know. Arrange privacy, sit down, silence phones and allow time. Have tissues and a plan for what happens next. Never break bad news in a corridor, standing over the patient, or with a stranger present by accident. Preparation is what makes honesty bearable. Bedside scenario: A patient\'s family asks you to delay sharing a serious diagnosis until they arrive. You first assess the patient\'s wishes and current knowledge. Then, you arrange a private, seated conversation, silence your phone, and prepare tissues. After confirming the patient\'s preferences, you document the plan and coordinate with the family to check support.',
+        ar: 'قبل الحوار اعرف ما يعرفه المريض ومن يريد حضوره وكم يريد أن يعرف. ورتب خصوصية واجلس وأسكت الهواتف وأتح وقتاً. وجهّز مناديل وخطة لما يلي. ولا تُبلغ خبراً سيئاً في ممر أو واقفاً فوق المريض أو بحضور غريب بالخطأ. والتحضير هو ما يجعل الصدق محتملاً. سيناريو سريري: تطلب عائلة مريض منك تأجيل مشاركة تشخيص خطير حتى وصولهم. أولاً، تقيّم رغبات المريض ومعرفته الحالية. ثم، ترتب محادثة خاصة وجالسة، وتُسكِت هاتفك، وتجهز المناديل. بعد تأكيد تفضيلات المريض، توثق الخطة وتنسق مع العائلة لدعم الدعم.',
         kp: [
           'Find out what the patient knows and wants to know',
           'Privacy, sitting down, no interruptions, time',
@@ -4247,8 +4252,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Delivering the news',
         tAr: 'إبلاغ الخبر',
-        en: 'Use a warning shot, then plain words: "I am afraid I have some difficult news." Say cancer, dying, or whatever the truth is, rather than a euphemism the patient must decode. Pause after the headline. Then be quiet and let the reaction come. Do not fill silence with facts, do not rush to reassurance, and do not answer questions the patient has not asked.',
-        ar: 'استخدم تمهيداً ثم كلمات واضحة: "للأسف لدي خبر صعب". قل سرطان أو يحتضر أو الحقيقة كما هي لا عبارة ملطفة على المريض فك رموزها. وتوقف بعد العنوان. ثم اصمت ودع رد الفعل يأتي. ولا تملأ الصمت بمعلومات ولا تسرع للطمأنة ولا تُجب عن أسئلة لم يسألها المريض.',
+        en: 'Use a warning shot, then plain words: "I am afraid I have some difficult news." Say cancer, dying, or whatever the truth is, rather than a euphemism the patient must decode. Pause after the headline. Then be quiet and let the reaction come. Do not fill silence with facts, do not rush to reassurance, and do not answer questions the patient has not asked. Bedside scenario: You are present while difficult news is shared with a patient. The conversation begins with a warning shot: "I\'m afraid I have some difficult news." You pause after stating the truth clearly, allowing the patient to react. You avoid filling the silence or offering premature reassurance, focusing on their immediate response.',
+        ar: 'استخدم تمهيداً ثم كلمات واضحة: "للأسف لدي خبر صعب". قل سرطان أو يحتضر أو الحقيقة كما هي لا عبارة ملطفة على المريض فك رموزها. وتوقف بعد العنوان. ثم اصمت ودع رد الفعل يأتي. ولا تملأ الصمت بمعلومات ولا تسرع للطمأنة ولا تُجب عن أسئلة لم يسألها المريض. سيناريو سريري: تكون حاضرًا أثناء مشاركة أخبار صعبة مع مريض. يبدأ الحديث بتحذير: "أخشى أن لدي بعض الأخبار الصعبة". تتوقف بعد ذكر الحقيقة بوضوح، وتسمح للمريض بالتفاعل. تتجنب ملء الصمت أو تقديم تطمينات مبكرة، وتركز على استجابته الفورية.',
         kp: [
           'Warning shot, then plain words',
           'Pause after the headline and allow the reaction',
@@ -4263,8 +4268,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Responding to emotion',
         tAr: 'الاستجابة للانفعال',
-        en: 'Name what you see: "you look shocked", "this is not what you expected". Acknowledge, do not correct. Allow anger and tears without defensiveness. Offer practical presence: water, a hand, time. Summarise what has been said and what happens next, write it down, and offer to tell the people the patient chooses. Check that the patient has understood, using their own words rather than "do you understand".',
-        ar: 'سمِّ ما تراه: "تبدو مصدوماً" و"هذا ليس ما توقعته". واعترف ولا تصحح. وأتح الغضب والدموع دون دفاعية. واعرض حضوراً عملياً: ماء ويداً ووقتاً. ولخّص ما قيل وما سيحدث واكتبه واعرض إبلاغ من يختار المريض. وتأكد من فهم المريض بكلماته لا بسؤال "هل تفهم".',
+        en: 'Name what you see: "you look shocked", "this is not what you expected". Acknowledge, do not correct. Allow anger and tears without defensiveness. Offer practical presence: water, a hand, time. Summarise what has been said and what happens next, write it down, and offer to tell the people the patient chooses. Check that the patient has understood, using their own words rather than "do you understand". Bedside scenario: A patient becomes visibly upset after receiving bad news. You acknowledge their emotion: "You look shocked; this is not what you expected." You offer water and sit quietly, allowing them to express their feelings. You summarize the discussion, write down key points, and check their understanding using their own words.',
+        ar: 'سمِّ ما تراه: "تبدو مصدوماً" و"هذا ليس ما توقعته". واعترف ولا تصحح. وأتح الغضب والدموع دون دفاعية. واعرض حضوراً عملياً: ماء ويداً ووقتاً. ولخّص ما قيل وما سيحدث واكتبه واعرض إبلاغ من يختار المريض. وتأكد من فهم المريض بكلماته لا بسؤال "هل تفهم". سيناريو سريري: يصبح المريض منزعجًا بشكل واضح بعد تلقي أخبار سيئة. تعترف بمشاعره: “تبدو مصدومًا؛ هذا ليس ما كنت تتوقعه”. تقدم الماء وتجلس بهدوء، وتسمح له بالتعبير عن مشاعره. تلخص المناقشة، وتدون النقاط الرئيسية، وتتحقق من فهمه باستخدام كلماته الخاصة.',
         kp: [
           'Name the emotion and acknowledge it',
           'Allow anger and tears without defensiveness',
@@ -4279,8 +4284,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Cultural and family considerations',
         tAr: 'اعتبارات ثقافية وعائلية',
-        en: 'Some families ask that the diagnosis be hidden from the patient, and some patients want the family told first. Explore the reason before agreeing or refusing: protection, fear, or a belief that disclosure harms. Ask the patient what they want to know, which usually resolves the conflict without dishonesty. Use an interpreter where needed, and never use a child. Document who was told what and by whom.',
-        ar: 'تطلب بعض الأسر إخفاء التشخيص عن المريض وبعض المرضى يريدون إبلاغ الأسرة أولاً. واستكشف السبب قبل الموافقة أو الرفض: حماية أو خوف أو اعتقاد أن الإفصاح يضر. واسأل المريض عما يريد معرفته وهذا يحل التعارض عادة دون كذب. واستخدم مترجماً عند الحاجة ولا تستخدم طفلاً. ووثّق من أُبلغ بماذا ومن أبلغه.',
+        en: 'Some families ask that the diagnosis be hidden from the patient, and some patients want the family told first. Explore the reason before agreeing or refusing: protection, fear, or a belief that disclosure harms. Ask the patient what they want to know, which usually resolves the conflict without dishonesty. Use an interpreter where needed, and never use a child. Document who was told what and by whom. Bedside scenario: A family requests you withhold a diagnosis from the patient. You explore their reasoning, asking if it\'s about protection or fear. You involve the patient in deciding what to know, using an interpreter if needed. You document the discussion and who was informed, checking transparency and respect for all involved.',
+        ar: 'تطلب بعض الأسر إخفاء التشخيص عن المريض وبعض المرضى يريدون إبلاغ الأسرة أولاً. واستكشف السبب قبل الموافقة أو الرفض: حماية أو خوف أو اعتقاد أن الإفصاح يضر. واسأل المريض عما يريد معرفته وهذا يحل التعارض عادة دون كذب. واستخدم مترجماً عند الحاجة ولا تستخدم طفلاً. ووثّق من أُبلغ بماذا ومن أبلغه. سيناريو سريري: تطلب عائلة حجب التشخيص عن المريض. تستكشف أسبابهم، وتسأل إذا كان الأمر يتعلق بالحماية أو الخوف. تشرك المريض في تحديد ما يريد معرفته، وتستخدم مترجمًا إذا لزم الأمر. توثق المناقشة ومن تم إبلاغه، مع دعم الشفافية واحترام جميع الأطراف.',
         kp: [
           'Explore the reason behind requests to hide the diagnosis',
           'Ask the patient what they want to know',
@@ -4300,8 +4305,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Prepare the discharge letter', 'Find out what the patient already knows and wants to know', 'Call the family', 'Book the next scan'],
         oAr: ['تحضير ورقة الخروج', 'معرفة ما يعرفه المريض وما يريد معرفته', 'الاتصال بالأسرة', 'حجز التصوير التالي'],
         c: 1,
-        e: 'Baseline understanding shapes how the news is given.',
-        eAr: 'الفهم الأساسي يحدد كيفية إبلاغ الخبر للمريض. فمن لا يعرف تشخيصه يحتاج تمهيداً.',
+        e: 'Baseline understanding shapes how the news is given. Patients have a right to decide how much they want to know.',
+        eAr: 'الفهم الأساسي يحدد كيفية إبلاغ الخبر للمريض. فمن لا يعرف تشخيصه يحتاج تمهيداً. للمريض حق تقرير كم يريد أن يعرف عن حالته قبل إعطاء التفاصيل.',
       },
       {
         q: 'Which setting is appropriate for breaking bad news?',
@@ -4318,8 +4323,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Giving the full diagnosis at once', 'Signalling that difficult news is coming before saying it', 'Avoiding the topic', 'Telling the family first'],
         oAr: ['إعطاء التشخيص كاملاً دفعة واحدة', 'الإشارة إلى أن خبراً صعباً قادم قبل قوله', 'تجنب الموضوع', 'إبلاغ الأسرة أولاً'],
         c: 1,
-        e: 'It lets the patient prepare to listen.',
-        eAr: 'يتيح للمريض الاستعداد للسماع والتفكير قبل الرد. فالصمت القصير بعد الخبر جزء من الحوار.',
+        e: 'It lets the patient prepare to listen. Warning shots reduce shock and improve information retention.',
+        eAr: 'يتيح للمريض الاستعداد للسماع والتفكير قبل الرد. فالصمت القصير بعد الخبر جزء من الحوار. التحذير المسبق يقلل الصدمة ويحسن استيعاب المعلومات.',
       },
       {
         q: 'Which wording is best?',
@@ -4327,8 +4332,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['The growth is not benign in nature', 'I am afraid the tests show cancer', 'We will see how things go', 'There is a little problem'],
         oAr: ['النمو ليس حميداً بطبيعته', 'للأسف أظهرت الفحوص سرطاناً', 'سنرى كيف تسير الأمور', 'هناك مشكلة صغيرة'],
         c: 1,
-        e: 'Plain words are kinder than euphemisms that must be decoded.',
-        eAr: 'الكلمات الواضحة أرحم من العبارات الملطفة التي تحتاج فك رموز.',
+        e: 'Plain words are kinder than euphemisms that must be decoded. Direct language reduces confusion and allows patients to ask clarifying questions immediately.',
+        eAr: 'الكلمات الواضحة أرحم من العبارات الملطفة التي تحتاج فك رموز. اللغة المباشرة تقلل الالتباس وتسمح للمريض بطرح الأسئلة التوضيحية فوراً.',
       },
       {
         q: 'After giving the headline, the nurse should:',
@@ -4354,8 +4359,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Asking "do you understand?"', 'Asking the patient to repeat in their own words', 'Reading the notes aloud', 'Giving a leaflet'],
         oAr: ['سؤال "هل تفهم؟"', 'طلب إعادة الكلام بكلمات المريض', 'قراءة السجلات بصوت عالٍ', 'إعطاء منشور'],
         c: 1,
-        e: 'Teach-back shows whether the message was received.',
-        eAr: 'إعادة الشرح تُظهر هل وصلت الرسالة فعلاً. فالفهم الخاطئ شائع بعد الأخبار الصعبة.',
+        e: 'Teach-back shows whether the message was received. Patients may say they understand but misinterpret, so verification is key.',
+        eAr: 'إعادة الشرح تُظهر هل وصلت الرسالة فعلاً. فالفهم الخاطئ شائع بعد الأخبار الصعبة. قد يقول المرضى إنهم فهموا لكنهم يسيئون التفسير، لذا التحقق أساسي.',
       },
       {
         q: 'A family asks that the diagnosis be hidden from the patient. The nurse should first:',
@@ -4414,8 +4419,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What grief looks like',
         tAr: 'كيف يبدو الحزن',
-        en: 'Grief is the response to loss and it is not an illness. It shows as sadness, anger, guilt, numbness, forgetfulness, sleep and appetite change, and physical symptoms such as chest tightness. Anticipatory grief begins before the death and can be as intense. There is no fixed sequence of stages and no correct timetable; most people adapt with support, not treatment.',
-        ar: 'الحزن استجابة للفقد وليس مرضاً. ويظهر حزناً وغضباً وشعوراً بالذنب وتخديراً ونسياناً وتغير نوم وشهية وأعراضاً جسدية كضيق الصدر. والحزن المسبق يبدأ قبل الموت وقد يكون بنفس الشدة. ولا يوجد تتابع ثابت للمراحل ولا جدول صحيح؛ ومعظم الناس يتكيفون بالدعم لا بالعلاج.',
+        en: 'Grief is the response to loss and it is not an illness. It shows as sadness, anger, guilt, numbness, forgetfulness, sleep and appetite change, and physical symptoms such as chest tightness. Anticipatory grief begins before the death and can be as intense. There is no fixed sequence of stages and no correct timetable; most people adapt with support, not treatment. Bedside scenario: You notice a patient\'s family member expressing anticipatory grief through anger and forgetfulness. Assess the situation, escalate concerns if needed, and document observations. Teach the family that grief is a normal response, not an illness, and that there\'s no fixed timetable for their emotions.',
+        ar: 'الحزن استجابة للفقد وليس مرضاً. ويظهر حزناً وغضباً وشعوراً بالذنب وتخديراً ونسياناً وتغير نوم وشهية وأعراضاً جسدية كضيق الصدر. والحزن المسبق يبدأ قبل الموت وقد يكون بنفس الشدة. ولا يوجد تتابع ثابت للمراحل ولا جدول صحيح؛ ومعظم الناس يتكيفون بالدعم لا بالعلاج. سيناريو سريري: تلاحظ أن أحد أفراد عائلة المريض يعبر عن الحزن التوقعي من خلال الغضب والنسيان. قم بتقييم الوضع، ورفع المخاوف إذا لزم الأمر، وتوثيق الملاحظات. علم العائلة أن الحزن استجابة طبيعية، وليس مرضًا، وأنه لا يوجد جدول زمني محدد لمشاعرهم.',
         kp: [
           'Grief is a normal response, not an illness',
           'Anticipatory grief can be as intense as after death',
@@ -4430,8 +4435,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Supporting the bereaved',
         tAr: 'دعم المكلومين',
-        en: 'Presence matters more than words. Say the person name, acknowledge the loss, and avoid "at least" and "it was for the best". Offer practical help with specific choices: a meal, a lift, sitting with children. Allow repeated telling of the story. Ask about cultural and religious practices and follow them where safe. Give written information about what to do next, because memory fails in acute grief.',
-        ar: 'الحضور أهم من الكلام. اذكر اسم الشخص واعترف بالفقد وتجنب "على الأقل" و"كان هذا أفضل". واعرض مساعدة عملية بخيارات محددة: وجبة أو توصيل أو الجلوس مع الأطفال. وأتح تكرار الحكاية. واسأل عن الممارسات الثقافية والدينية واتبعها حيث آمن. وأعطِ معلومات مكتوبة عما يجب فعله تالياً لأن الذاكرة تخذل في الحزن الحاد.',
+        en: 'Presence matters more than words. Say the person name, acknowledge the loss, and avoid "at least" and "it was for the best". Offer practical help with specific choices: a meal, a lift, sitting with children. Allow repeated telling of the story. Ask about cultural and religious practices and follow them where safe. Give written information about what to do next, because memory fails in acute grief. Bedside scenario: A bereaved family struggles with their loss, repeatedly sharing their story. You sit with them, say the deceased\'s name, and offer specific help like arranging a meal. Assess their needs, escalate if required, and document your support. Provide written next steps, acknowledging their cultural practices.',
+        ar: 'الحضور أهم من الكلام. اذكر اسم الشخص واعترف بالفقد وتجنب "على الأقل" و"كان هذا أفضل". واعرض مساعدة عملية بخيارات محددة: وجبة أو توصيل أو الجلوس مع الأطفال. وأتح تكرار الحكاية. واسأل عن الممارسات الثقافية والدينية واتبعها حيث آمن. وأعطِ معلومات مكتوبة عما يجب فعله تالياً لأن الذاكرة تخذل في الحزن الحاد. سيناريو سريري: تكافح عائلة منكوبة مع فقدانها، وتكرر مشاركة قصتها. اجلس معهم، وقل اسم الفقيد، وقدم مساعدة محددة مثل ترتيب وجبة. قم بتقييم احتياجاتهم، ورفعها إذا لزم الأمر، وتوثيق دعمك. قدم الخطوات التالية مكتوبة، مع الاعتراف بممارساتهم الثقافية.',
         kp: [
           'Presence over words; say the name and acknowledge the loss',
           'Offer specific practical help, not vague offers',
@@ -4446,8 +4451,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'When grief becomes complicated',
         tAr: 'عندما يصبح الحزن معقداً',
-        en: 'Most grief settles with time. Refer for specialist help when grief persists intensely beyond a year, when functioning does not return, when there is persistent guilt or self-neglect, or when there is suicidal thinking. Risk rises with isolation, previous mental illness, multiple losses, sudden or violent death and a dependent relationship. Always ask directly about thoughts of being better off dead.',
-        ar: 'معظم الحزن يهدأ مع الوقت. وأحل لمختص عندما يستمر الحزن شديداً أكثر من سنة أو لا تعود الوظيفة أو يوجد ذنب مستمر أو إهمال للذات أو تفكير انتحاري. ويرتفع الخطر مع العزلة ومرض نفسي سابق وفقد متعدد وموت مفاجئ أو عنيف وعلاقة اعتمادية. واسأل دائماً صراحة عن أفكار أن الموت أفضل.',
+        en: 'Most grief settles with time. Refer for specialist help when grief persists intensely beyond a year, when functioning does not return, when there is persistent guilt or self-neglect, or when there is suicidal thinking. Risk rises with isolation, previous mental illness, multiple losses, sudden or violent death and a dependent relationship. Always ask directly about thoughts of being better off dead. Bedside scenario: You observe a family member exhibiting persistent guilt and self-neglect a year after a loss. Assess their mental state, escalate to specialist help, and document concerns. Ask directly about suicidal thoughts; if there is immediate risk, stay with them and escalate urgently for a safety plan. Coordinate follow-up support, considering their risk factors like isolation and previous illness.',
+        ar: 'معظم الحزن يهدأ مع الوقت. وأحل لمختص عندما يستمر الحزن شديداً أكثر من سنة أو لا تعود الوظيفة أو يوجد ذنب مستمر أو إهمال للذات أو تفكير انتحاري. ويرتفع الخطر مع العزلة ومرض نفسي سابق وفقد متعدد وموت مفاجئ أو عنيف وعلاقة اعتمادية. واسأل دائماً صراحة عن أفكار أن الموت أفضل. سيناريو سريري: تلاحظ أحد أفراد الأسرة يعاني من الشعور بالذنب المستمر وإهمال الذات بعد عام من فقدان أحد الأحباء. تقيم حالته النفسية، وتصعد الأمر إلى مساعدة متخصصة، وتوثق المخاوف. تسأل مباشرة عن الأفكار الانتحارية؛ إذا كان هناك خطر فوري، ابق معه وصعد الأمر بشكل عاجل لوضع خطة أمان. نسق الدعم للمتابعة، مع مراعاة عوامل الخطر مثل العزلة والأمراض السابقة.',
         kp: [
           'Refer when grief is intense beyond a year or functioning does not return',
           'Risk: isolation, previous illness, multiple losses, sudden death',
@@ -4462,8 +4467,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Caring for children and the team',
         tAr: 'رعاية الأطفال والفريق',
-        en: 'Children grieve too, in bursts and through behaviour. Use simple honest words, reassure them that they are not to blame and will be cared for, and include them in rituals if they wish. Avoid saying the person "went to sleep". Staff grief is real: after a death, a short debrief and permission to feel help prevent burnout and preserve compassion for the next family.',
-        ar: 'الأطفال يحزنون أيضاً بدفعات وعبر السلوك. استخدم كلمات بسيطة صادقة وطمئنهم أنهم ليسوا سبباً وأنهم سيُعتنى بهم وأشركهم في الطقوس إن أرادوا. وتجنب القول إن الشخص "ذهب للنوم". وحزن العاملين حقيقي: بعد الموت تساعد مناقشة قصيرة وإذن بالشعور على منع الاحتراق والحفاظ على التعاطف للأسرة التالية.',
+        en: 'Children grieve too, in bursts and through behaviour. Use simple honest words, reassure them that they are not to blame and will be cared for, and include them in rituals if they wish. Avoid saying the person "went to sleep". Staff grief is real: after a death, a short debrief and permission to feel help prevent burnout and preserve compassion for the next family. Bedside scenario: A child grieves in bursts after a loss, acting out in behavior. You use simple, honest words to reassure them they\'re not to blame and include them in rituals. Assess their understanding, escalate concerns, and document your interaction. Support staff by organizing a debrief to address their grief and prevent burnout.',
+        ar: 'الأطفال يحزنون أيضاً بدفعات وعبر السلوك. استخدم كلمات بسيطة صادقة وطمئنهم أنهم ليسوا سبباً وأنهم سيُعتنى بهم وأشركهم في الطقوس إن أرادوا. وتجنب القول إن الشخص "ذهب للنوم". وحزن العاملين حقيقي: بعد الموت تساعد مناقشة قصيرة وإذن بالشعور على منع الاحتراق والحفاظ على التعاطف للأسرة التالية. سيناريو سريري: يحزن الطفل على فترات بعد الفقدان، ويعبر عن ذلك من خلال السلوك. استخدم كلمات بسيطة وصادقة لطمأنتهم بأنهم ليسوا مذنبين وإشراكهم في الطقوس. قم بتقييم فهمهم، ورفع المخاوف، وتوثيق تفاعلك. دعم الموظفين من خلال تنظيم جلسة لمراجعة تجربتهم ومعالجة حزنهم ومنع الإرهاق.',
         kp: [
           'Children grieve in bursts; use simple honest words',
           'Reassure them they are not to blame; avoid "went to sleep"',
@@ -4501,8 +4506,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['I am so sorry', 'At least he is not suffering any more', 'Tell me about her', 'Would you like me to sit with you?'],
         oAr: ['أنا آسف جداً', 'على الأقل لم يعد يتألم', 'حدثني عنها', 'هل تريد أن أجلس معك؟'],
         c: 1,
-        e: '"At least" minimises the loss and closes the conversation.',
-        eAr: 'عبارة على الأقل تقلل من الفقد وتغلق الحوار. فالتفاؤل الكاذب يمنع الأسرة من الاستعداد.',
+        e: '"At least" minimises the loss and closes the conversation. Phrases like this can unintentionally dismiss the family\'s pain and hinder their grieving process.',
+        eAr: 'عبارة على الأقل تقلل من الفقد وتغلق الحوار. فالتفاؤل الكاذب يمنع الأسرة من الاستعداد. عبارات كهذه قد تقلل من ألم الأسرة وتعيق عملية الحداد بشكل غير مقصود.',
       },
       {
         q: 'Which support is most helpful?',
@@ -4510,8 +4515,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Vague offers to help anytime', 'Specific practical help such as a meal or a lift', 'Advice to move on', 'Silence and avoidance'],
         oAr: ['عروض غامضة بالمساعدة في أي وقت', 'مساعدة عملية محددة كوجبة أو توصيل', 'نصيحة بالمضي قدماً', 'الصمت والتجنب'],
         c: 1,
-        e: 'Specific offers are easier to accept than open-ended ones.',
-        eAr: 'العروض المحددة أسهل قبولاً من المفتوحة للأسرة. فتحديد ما يمكن فعله يقلل العجز.',
+        e: 'Specific offers are easier to accept than open-ended ones. Vague offers often go unaccepted because families struggle to identify what they need in the moment.',
+        eAr: 'العروض المحددة أسهل قبولاً من المفتوحة للأسرة. فتحديد ما يمكن فعله يقلل العجز. العروض المبهمة غالباً لا تُقبل لأن الأسر تجد صعوبة في تحديد احتياجاتها في اللحظة.',
       },
       {
         q: 'Complicated grief should be referred when:',
@@ -4546,8 +4551,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Say the person went to sleep', 'Use simple honest words and reassure the child they are not to blame', 'Avoid the topic', 'Say nothing happened'],
         oAr: ['القول إن الشخص ذهب للنوم', 'استخدام كلمات بسيطة صادقة وطمأنة الطفل أنه ليس السبب', 'تجنب الموضوع', 'القول إن شيئاً لم يحدث'],
         c: 1,
-        e: '"Went to sleep" creates fear of sleep and misunderstanding.',
-        eAr: 'ذهب للنوم تخلق خوفاً من النوم وسوء فهم عند الأطفال. فيُستخدم الموت أو التوقف بوضوح.',
+        e: '"Went to sleep" creates fear of sleep and misunderstanding. Honesty builds trust and prevents children from developing fears or misconceptions about death.',
+        eAr: 'ذهب للنوم تخلق خوفاً من النوم وسوء فهم عند الأطفال. فيُستخدم الموت أو التوقف بوضوح. الصدق يبني الثقة ويمنع الأطفال من تطوير مخاوف أو مفاهيم خاطئة عن الموت.',
       },
       {
         q: 'Which is a normal grief response?',
@@ -4555,8 +4560,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Forgetfulness and poor concentration', 'Permanent inability to function', 'Complete absence of emotion forever', 'Refusal to eat for months'],
         oAr: ['النسيان وضعف التركيز', 'عجز دائم عن الوظيفة', 'غياب كامل للانفعال للأبد', 'رفض الأكل لأشهر'],
         c: 0,
-        e: 'Cognitive changes are common and usually improve with time.',
-        eAr: 'التغيرات المعرفية شائعة وتتحسن عادة مع الوقت.',
+        e: 'Cognitive changes are common and usually improve with time. These symptoms are part of the normal grieving process and typically resolve as the individual copes with their loss.',
+        eAr: 'التغيرات المعرفية شائعة وتتحسن عادة مع الوقت. هذه الأعراض جزء من عملية الحداد الطبيعية وتتحسن عادة مع تعامل الفرد مع الفقد.',
       },
       {
         q: 'Why give written information to a bereaved family?',
@@ -4564,8 +4569,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['For the medical record', 'Because memory and concentration fail in acute grief', 'To avoid speaking', 'It is legally required'],
         oAr: ['للسجل الطبي', 'لأن الذاكرة والتركيز يخذلان في الحزن الحاد', 'لتجنب الكلام', 'لأنه مطلب قانوني'],
         c: 1,
-        e: 'Practical steps are easily lost in the first days.',
-        eAr: 'الخطوات العملية تضيع بسهولة في الأيام الأولى.',
+        e: 'Practical steps are easily lost in the first days. Written information serves as a reference when emotional overload impairs recall of verbal instructions.',
+        eAr: 'الخطوات العملية تضيع بسهولة في الأيام الأولى. المعلومات المكتوبة تكون مرجعاً عندما يضعف الحمل العاطفي تذكر التعليمات الشفهية.',
       },
       {
         q: 'How should cultural rituals be handled after a death?',
@@ -4573,8 +4578,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Ignored for efficiency', 'Asked about and accommodated where safe and possible', 'Standardised for everyone', 'Left entirely to the family without support'],
         oAr: ['تُغفل للكفاءة', 'تُسأل وتُيسَّر حيث آمن وممكن', 'تُوحد للجميع', 'تُترك للأسرة بلا دعم'],
         c: 1,
-        e: 'Respecting ritual supports grieving and trust.',
-        eAr: 'احترام الطقوس يدعم الحزن والثقة بالأسرة. فالتقاليد جزء من الرعاية لا عائق لها.',
+        e: 'Respecting ritual supports grieving and trust. Accommodating cultural rituals shows respect and helps build trust with the family during a difficult time.',
+        eAr: 'احترام الطقوس يدعم الحزن والثقة بالأسرة. فالتقاليد جزء من الرعاية لا عائق لها. تلبية الطقوس الثقافية تظهر الاحترام وتساعد في بناء الثقة مع الأسرة في الأوقات الصعبة.',
       },
       {
         q: 'Staff debriefing after a patient death helps because:',
@@ -4582,8 +4587,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Assign responsibility', 'Process emotion and prevent burnout', 'Reduce staffing', 'Replace supervision'],
         oAr: ['تحدد المسؤولية', 'تعالج الانفعال وتمنع الاحتراق', 'تقلل العاملين', 'تستبدل الإشراف'],
         c: 1,
-        e: 'Unprocessed grief erodes compassion and increases error.',
-        eAr: 'الحزن غير المعالج يتلف التعاطف ويزيد الأخطاء.',
+        e: 'Unprocessed grief erodes compassion and increases error. Debriefing provides a safe space to express emotions, which is essential for healing.',
+        eAr: 'الحزن غير المعالج يتلف التعاطف ويزيد الأخطاء. توفّر جلسات النقاش مساحة آمنة للتعبير عن المشاعر، وهذا ضروري للتعافي.',
       },
     ],
   },
@@ -4597,8 +4602,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What advance care planning is',
         tAr: 'ما هو تخطيط الرعاية المسبق',
-        en: 'Advance care planning is a conversation, not a form: it records what matters to a person, what treatments they would accept and who should speak for them. It applies when the person can no longer decide. Start early, while the person is well enough to think clearly, and revisit it as health changes. A plan that nobody can find is the same as no plan.',
-        ar: 'تخطيط الرعاية المسبق حوار لا نموذج: يسجل ما يهم الشخص وما العلاجات التي يقبلها ومن يتحدث عنه. ويُطبق عندما لا يعود قادراً على القرار. وابدأ مبكراً وهو قادر على التفكير بوضوح وراجعه مع تغير الصحة. والخطة التي لا يجدها أحد كعدمها.',
+        en: 'Advance care planning is a conversation, not a form: it records what matters to a person, what treatments they would accept and who should speak for them. It applies when the person can no longer decide. Start early, while the person is well enough to think clearly, and revisit it as health changes. A plan that nobody can find is the same as no plan. Bedside scenario: You notice a patient\'s condition is worsening, and they\'ve mentioned wanting to discuss their preferences. You initiate a conversation about their values, acceptable treatments, and who should speak for them if they can\'t. You document their wishes clearly, checking the plan is accessible to the team, and revisit it as their health changes.',
+        ar: 'تخطيط الرعاية المسبق حوار لا نموذج: يسجل ما يهم الشخص وما العلاجات التي يقبلها ومن يتحدث عنه. ويُطبق عندما لا يعود قادراً على القرار. وابدأ مبكراً وهو قادر على التفكير بوضوح وراجعه مع تغير الصحة. والخطة التي لا يجدها أحد كعدمها. سيناريو سريري: تلاحظ تدهور حالة المريض، وقد أشار إلى رغبته في مناقشة تفضيلاته. تبدأ محادثة حول قيمه، والعلاجات المقبولة، ومن يجب أن يتحدث نيابةً عنه إذا لم يتمكن من ذلك. توثق رغباته بوضوح، وتدعم أن تكون الخطة متاحة للفريق، وتعيد زيارتها مع تغير حالته الصحية.',
         kp: [
           'A conversation about values, acceptable treatments and a substitute decision maker',
           'Applies when the person can no longer decide',
@@ -4613,8 +4618,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Capacity and substitute decisions',
         tAr: 'الأهلية وقرارات النيابة',
-        en: 'A person with capacity decides, even if the family disagrees. When capacity is lost, the substitute decision maker follows the person known wishes, not their own preferences; only when wishes are unknown do they act in the person best interests. Document the conversation, the named decision maker and the legal form used locally. Nurses do not make these decisions, but they make sure the right person is asked.',
-        ar: 'صاحب الأهلية يقرر حتى إن خالفت الأسرة. وعند فقد الأهلية يتبع النائب رغبات الشخص المعروفة لا تفضيلاته، وحين تُجهل الرغبات يتصرف بمصلحة الشخص الفضلى. ووثّق الحوار والنائب المسمى والنموذج القانوني المحلي. والممرضون لا يتخذون هذه القرارات لكنهم يضمنون سؤال الشخص الصحيح.',
+        en: 'A person with capacity decides, even if the family disagrees. When capacity is lost, the substitute decision maker follows the person known wishes, not their own preferences; only when wishes are unknown do they act in the person best interests. Document the conversation, the named decision maker and the legal form used locally. Nurses do not make these decisions, but they make sure the right person is asked. Bedside scenario: A patient with capacity insists on a treatment their family opposes. You check their decision is respected and documented, noting the substitute decision maker and legal form. When capacity is later questioned, you verify the patient\'s known wishes are followed, not the family\'s preferences, and escalate concerns if needed.',
+        ar: 'صاحب الأهلية يقرر حتى إن خالفت الأسرة. وعند فقد الأهلية يتبع النائب رغبات الشخص المعروفة لا تفضيلاته، وحين تُجهل الرغبات يتصرف بمصلحة الشخص الفضلى. ووثّق الحوار والنائب المسمى والنموذج القانوني المحلي. والممرضون لا يتخذون هذه القرارات لكنهم يضمنون سؤال الشخص الصحيح. سيناريو سريري: يصر مريض لديه أهلية على علاج تعارضه عائلته. تدعم احترام قراره وتوثيقه، مع تسجيل صانع القرار البديل والشكل القانوني. عندما يتم التشكيك في الأهلية لاحقًا، تتحقق من اتباع رغبات المريض المعروفة، وليس تفضيلات العائلة، وتصعد المخاوف إذا لزم الأمر.',
         kp: [
           'Capacity decides; family disagreement does not override it',
           'Substitute follows known wishes, then best interests',
@@ -4629,8 +4634,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Specific treatments',
         tAr: 'علاجات محددة',
-        en: 'Plans often address cardiopulmonary resuscitation, ventilation, dialysis, antibiotics, artificial nutrition and admission to intensive care. Explain what each actually involves, including the likely outcome, so consent or refusal is informed. "Do not attempt resuscitation" is a treatment decision, not a withdrawal of care: comfort, fluids for comfort, oxygen and symptom control continue.',
-        ar: 'تعالج الخطط غالباً الإنعاش القلبي الرئوي والتهوية والغسيل والمضادات الحيوية والتغذية الاصطناعية والدخول للعناية. واشرح ما يعنيه كل منها فعلاً بما فيه النتيجة المحتملة ليكون القبول أو الرفض مستنيراً. و"عدم محاولة الإنعاش" قرار علاجي لا سحب رعاية: فالراحة والسوائل للراحة والأكسجين وضبط الأعراض تستمر.',
+        en: 'Plans often address cardiopulmonary resuscitation, ventilation, dialysis, antibiotics, artificial nutrition and admission to intensive care. Explain what each actually involves, including the likely outcome, so consent or refusal is informed. "Do not attempt resuscitation" is a treatment decision, not a withdrawal of care: comfort, fluids for comfort, oxygen and symptom control continue. Bedside scenario: A patient asks about ventilation and CPR options. You arrange for the doctor to explain what each involves and the likely outcomes, and you check the patient has understood. If they choose \'do not attempt resuscitation,\' you clarify it doesn\'t stop comfort care and document their choice, checking the team understands their decision.',
+        ar: 'تعالج الخطط غالباً الإنعاش القلبي الرئوي والتهوية والغسيل والمضادات الحيوية والتغذية الاصطناعية والدخول للعناية. واشرح ما يعنيه كل منها فعلاً بما فيه النتيجة المحتملة ليكون القبول أو الرفض مستنيراً. و"عدم محاولة الإنعاش" قرار علاجي لا سحب رعاية: فالراحة والسوائل للراحة والأكسجين وضبط الأعراض تستمر. سيناريو سريري: يسأل مريض عن خيارات التنفس الصناعي والإنعاش القلبي الرئوي. ترتب للطبيب أن يشرح ما يتدعمه كل منهما والنتائج المحتملة، وتتحقق من فهم المريض. إذا اختار "عدم محاولة الإنعاش"، توضح أن ذلك لا يمنع الرعاية التلطيفية وتوثق اختياره، مع التأكد من فهم الفريق لقراره.',
         kp: [
           'CPR, ventilation, dialysis, antibiotics, artificial nutrition, ICU admission',
           'Explain what each involves and the likely outcome',
@@ -4645,8 +4650,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The nurse role',
         tAr: 'دور الممرض',
-        en: 'Nurses raise the topic, answer what they can, and make sure the plan is in the record and known to the team, including out-of-hours staff and ambulance crews. Check that the plan is reviewed after any change in condition. Advocate when a plan exists but is being ignored, and when a family asks for treatment the patient refused. Never sign a form for the patient or witness a decision the patient did not make.',
-        ar: 'يثير الممرضون الموضوع ويجيبون عما يستطيعون ويضمنون أن الخطة في السجل ومعروفة للفريق بما فيهم من يعمل خارج الساعات وفريق الإسعاف. وتأكد من مراجعة الخطة بعد أي تغير في الحالة. ودافع عندما توجد خطة تُتجاهل أو تطلب الأسرة علاجاً رفضه المريض. ولا توقّع نموذجاً عن المريض ولا تشهد على قرار لم يتخذه.',
+        en: 'Nurses raise the topic, answer what they can, and make sure the plan is in the record and known to the team, including out-of-hours staff and ambulance crews. Check that the plan is reviewed after any change in condition. Advocate when a plan exists but is being ignored, and when a family asks for treatment the patient refused. Never sign a form for the patient or witness a decision the patient did not make. Bedside scenario: You notice a patient\'s condition has worsened, and their advance care plan hasn\'t been reviewed. You assess the patient, escalate concerns to the team, and check the plan is updated. Later, you advocate for the patient\'s documented wishes when a family member requests treatment the patient previously refused, and you politely decline to sign any forms on the patient\'s behalf.',
+        ar: 'يثير الممرضون الموضوع ويجيبون عما يستطيعون ويضمنون أن الخطة في السجل ومعروفة للفريق بما فيهم من يعمل خارج الساعات وفريق الإسعاف. وتأكد من مراجعة الخطة بعد أي تغير في الحالة. ودافع عندما توجد خطة تُتجاهل أو تطلب الأسرة علاجاً رفضه المريض. ولا توقّع نموذجاً عن المريض ولا تشهد على قرار لم يتخذه. سيناريو سريري: تلاحظ أن حالة المريض قد ساءت، ولم تتم مراجعة خطة الرعاية المسبقة الخاصة به. تقوم بتقييم المريض، وتصعيد المخاوف إلى الفريق، والتأكد من تحديث الخطة. لاحقًا، تدافع عن رغبات المريض الموثقة عندما يطلب أحد أفراد الأسرة علاجًا رفضه المريض مسبقًا، وترفض بأدب التوقيع على أي مستندات نيابةً عن المريض.',
         kp: [
           'Raise the topic and ensure the plan is recorded and known',
           'Review after any change in condition',
@@ -4675,8 +4680,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['In the last hours', 'Early, while the person can think clearly', 'Only after intubation', 'Only by a lawyer'],
         oAr: ['في الساعات الأخيرة', 'مبكراً وهو قادر على التفكير بوضوح', 'بعد التنبيب فقط', 'بمحامٍ فقط'],
         c: 1,
-        e: 'Capacity is needed to express wishes, so timing matters.',
-        eAr: 'الأهلية لازمة للتعبير عن الرغبات فالتوقيت مهم.',
+        e: 'Capacity is needed to express wishes, so timing matters. Early planning supports the person\'s values guide decisions when they cannot speak.',
+        eAr: 'الأهلية لازمة للتعبير عن الرغبات فالتوقيت مهم. التخطيط المبكر يدعم أن توجه قيم الشخص القرارات عندما يعجز عن التعبير.',
       },
       {
         q: 'A patient with capacity refuses dialysis and the family disagrees. The nurse should:',
@@ -4693,8 +4698,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Their own preferences', 'The patient known wishes, then best interests', 'The doctor recommendation only', 'The cheapest option'],
         oAr: ['تفضيلاته', 'رغبات المريض المعروفة ثم المصلحة الفضلى', 'توصية الطبيب فقط', 'الخيار الأرخص'],
         c: 1,
-        e: 'Substituted judgement preserves the patient autonomy.',
-        eAr: 'الحكم بالنيابة يحفظ استقلالية المريض المفقودة. فيُستند إلى قيمه هو لا قيم الأسرة.',
+        e: 'Substituted judgement preserves the patient autonomy. Following the patient\'s known wishes respects their autonomy even when they cannot decide.',
+        eAr: 'الحكم بالنيابة يحفظ استقلالية المريض المفقودة. فيُستند إلى قيمه هو لا قيم الأسرة. اتباع رغبات المريض المعروفة يحترم استقلاليته حتى عندما يعجز عن اتخاذ القرار.',
       },
       {
         q: 'A do not attempt resuscitation decision means:',
@@ -4711,8 +4716,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Choice of dressing', 'Artificial nutrition and admission to intensive care', 'Physiotherapy schedule', 'Visiting hours'],
         oAr: ['اختيار الضماد', 'التغذية الاصطناعية والدخول للعناية', 'جدول العلاج الطبيعي', 'ساعات الزيارة'],
         c: 1,
-        e: 'Plans focus on treatments that cannot be decided later.',
-        eAr: 'الخطط تركز على علاجات لا يمكن تقريرها لاحقاً.',
+        e: 'Plans focus on treatments that cannot be decided later. Intensive care and artificial nutrition often require urgent decisions, so advance planning is crucial.',
+        eAr: 'الخطط تركز على علاجات لا يمكن تقريرها لاحقاً. العناية المركزة والتغذية الصناعية تتطلبان قرارات عاجلة، لذا التخطيط المسبق حاسم.',
       },
       {
         q: 'Why must the plan be known to out-of-hours staff and ambulance crews?',
@@ -4756,8 +4761,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Discussing what CPR involves', 'Signing the consent form on the patient behalf', 'Checking the plan is in the record', 'Explaining that comfort care continues'],
         oAr: ['شرح ما يتضمنه الإنعاش', 'التوقيع على الموافقة نيابة عن المريض', 'التحقق من وجود الخطة في السجل', 'شرح استمرار رعاية الراحة'],
         c: 1,
-        e: 'Signing for a patient is misrepresentation and legally void.',
-        eAr: 'التوقيع عن المريض تحريف وباطل قانوناً. فلا يوقع أحد عن مريض قادر أو نائب معتمد.',
+        e: 'Signing for a patient is misrepresentation and legally void. Nurses can witness consent but cannot sign legally binding documents for patients.',
+        eAr: 'التوقيع عن المريض تحريف وباطل قانوناً. فلا يوقع أحد عن مريض قادر أو نائب معتمد. يمكن للممرضين أن يكونوا شهوداً على الموافقة ولكن لا يمكنهم التوقيع على وثائق ملزمة قانونياً للمرضى.',
       },
       {
         q: 'Which is the best opening question for an advance care planning conversation?',
@@ -4780,8 +4785,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What rehabilitation is for',
         tAr: 'ما الغرض من التأهيل',
-        en: 'Rehabilitation helps a person reach the best function possible after illness or injury, in body, activity and participation. It is not a rest period and not only exercises: it addresses mobility, self-care, communication, cognition, work and social roles. Goals are set with the patient, not for them, and they are specific enough to measure: walking to the bathroom unaided, dressing independently, returning to part-time work.',
-        ar: 'يساعد التأهيل الشخص على بلوغ أفضل وظيفة ممكنة بعد المرض أو الإصابة في الجسد والنشاط والمشاركة. وهو ليس فترة راحة ولا تمارين فقط: يعالج الحركة والعناية بالذات والتواصل والإدراك والعمل والأدوار الاجتماعية. والأهداف تُوضع مع المريض لا له وهي محددة بما يكفي للقياس: المشي للحمام بلا مساعدة أو اللبس باستقلال أو العودة لعمل جزئي.',
+        en: 'Rehabilitation helps a person reach the best function possible after illness or injury, in body, activity and participation. It is not a rest period and not only exercises: it addresses mobility, self-care, communication, cognition, work and social roles. Goals are set with the patient, not for them, and they are specific enough to measure: walking to the bathroom unaided, dressing independently, returning to part-time work. Bedside scenario: You notice a patient post-stroke is struggling with self-care tasks. You assess their current abilities and involve them in setting a measurable goal, like brushing their teeth independently. You escalate concerns about their mobility to the physiotherapist and document their baseline function before teaching them techniques to improve their grip strength.',
+        ar: 'يساعد التأهيل الشخص على بلوغ أفضل وظيفة ممكنة بعد المرض أو الإصابة في الجسد والنشاط والمشاركة. وهو ليس فترة راحة ولا تمارين فقط: يعالج الحركة والعناية بالذات والتواصل والإدراك والعمل والأدوار الاجتماعية. والأهداف تُوضع مع المريض لا له وهي محددة بما يكفي للقياس: المشي للحمام بلا مساعدة أو اللبس باستقلال أو العودة لعمل جزئي. سيناريو سريري: تلاحظ أن مريضًا بعد السكتة الدماغية يعاني من صعوبة في مهام العناية الذاتية. تقيّم قدراته الحالية وتشركه في تحديد هدف قابل للقياس، مثل تنظيف أسنانه بشكل مستقل. تصعّد المخاوف المتعلقة بحركته إلى أخصائي العلاج الطبيعي وتوثّق وظائفه الأساسية قبل تعليمه تقنيات لتحسين قوة قبضته.',
         kp: [
           'Best possible function in body, activity and participation',
           'Not rest and not only exercise',
@@ -4796,8 +4801,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The team and the nurse role',
         tAr: 'الفريق ودور الممرض',
-        en: 'The team includes physiotherapy, occupational therapy, speech and language therapy, dietetics, psychology, social work and prosthetics. The nurse is with the patient all day, which makes the nurse the person who turns therapy into practice: encouraging the swallow the speech therapist taught, the transfer technique, the correct use of a walking aid. Nurses also detect complications that stop progress: pain, constipation, depression, pressure injury, urinary infection.',
-        ar: 'يضم الفريق العلاج الطبيعي والوظيفي وتأهيل النطق والتغذية وعلم النفس والعمل الاجتماعي والأطراف الصناعية. والممرض مع المريض طوال اليوم ولهذا يحول العلاج إلى ممارسة: يشجع البلع الذي علمه أخصائي النطق وتقنية النقل والاستخدام الصحيح لمعين المشي. ويكشف الممرضون أيضاً المضاعفات التي توقف التقدم: الألم والإمساك والاكتئاب وإصابة الضغط وعدوى البول.',
+        en: 'The team includes physiotherapy, occupational therapy, speech and language therapy, dietetics, psychology, social work and prosthetics. The nurse is with the patient all day, which makes the nurse the person who turns therapy into practice: encouraging the swallow the speech therapist taught, the transfer technique, the correct use of a walking aid. Nurses also detect complications that stop progress: pain, constipation, depression, pressure injury, urinary infection. Bedside scenario: A patient with a new prosthetic leg is discouraged by their slow progress. You assess their pain and mobility, then escalate concerns about their mood to the psychologist. You reinforce the physiotherapist\'s walking aid techniques throughout the day and document their progress, checking the team knows about any complications like skin irritation.',
+        ar: 'يضم الفريق العلاج الطبيعي والوظيفي وتأهيل النطق والتغذية وعلم النفس والعمل الاجتماعي والأطراف الصناعية. والممرض مع المريض طوال اليوم ولهذا يحول العلاج إلى ممارسة: يشجع البلع الذي علمه أخصائي النطق وتقنية النقل والاستخدام الصحيح لمعين المشي. ويكشف الممرضون أيضاً المضاعفات التي توقف التقدم: الألم والإمساك والاكتئاب وإصابة الضغط وعدوى البول. سيناريو سريري: يشعر مريض بساق اصطناعية جديدة بالإحباط بسبب تقدمه البطيء. تقيّم ألمه وحركته، ثم تصعّد المخاوف المتعلقة بمزاجه إلى أخصائي علم النفس. تعزز تقنيات استخدام وسيلة المساعدة على المشي التي علمها أخصائي العلاج الطبيعي طوال اليوم وتوثّق تقدمه، مع التأكد من إبلاغ الفريق بأي مضاعفات مثل تهيج الجلد.',
         kp: [
           'Multidisciplinary team; nurse reinforces therapy all day',
           'Nurse turns therapy into daily practice',
@@ -4812,8 +4817,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Setting and progressing goals',
         tAr: 'وضع الأهداف وتقدمها',
-        en: 'Start with what the patient can do, not what they cannot. Break goals into small steps and celebrate each one. Use the therapy plan consistently: if the patient is allowed to stand with one person, do not use two, and do not do for the patient what they can do themselves. Progress is often slow and setbacks are normal; record what was achieved each shift so the next team continues rather than repeats.',
-        ar: 'ابدأ بما يستطيعه المريض لا بما يعجز عنه. وقسّم الأهداف لخطوات صغيرة واحتفل بكل خطوة. واتبع خطة العلاج باستمرار: إن كان مسموحاً الوقوف بشخص واحد فلا تستخدم اثنين ولا تفعل للمريض ما يستطيع فعله. والتقدم بطيء غالباً والانتكاسات طبيعية؛ وسجل ما تحقق كل وردية ليكمل الفريق التالي لا يعيد.',
+        en: 'Start with what the patient can do, not what they cannot. Break goals into small steps and celebrate each one. Use the therapy plan consistently: if the patient is allowed to stand with one person, do not use two, and do not do for the patient what they can do themselves. Progress is often slow and setbacks are normal; record what was achieved each shift so the next team continues rather than repeats. Bedside scenario: You observe a patient with a spinal injury attempting to transfer from bed to chair. You assess their safety and follow the therapy plan, providing minimal assistance as they practice. You document their achievement of completing the transfer independently and encourage them to continue practicing, checking the next shift knows their progress.',
+        ar: 'ابدأ بما يستطيعه المريض لا بما يعجز عنه. وقسّم الأهداف لخطوات صغيرة واحتفل بكل خطوة. واتبع خطة العلاج باستمرار: إن كان مسموحاً الوقوف بشخص واحد فلا تستخدم اثنين ولا تفعل للمريض ما يستطيع فعله. والتقدم بطيء غالباً والانتكاسات طبيعية؛ وسجل ما تحقق كل وردية ليكمل الفريق التالي لا يعيد. سيناريو سريري: تلاحظ مريضًا بإصابة في العمود الفقري يحاول الانتقال من السرير إلى الكرسي. تقيّم سلامته وتتبع خطة العلاج، مع تقديم مساعدة بسيطة أثناء تدريبه. توثّق إنجازه في إكمال الانتقال بشكل مستقل وتشجعه على الاستمرار في الممارسة، مع التأكد من أن الفريق التالي يعرف تقدمه.',
         kp: [
           'Build on what the patient can do',
           'Follow the therapy plan consistently; do not over-help',
@@ -4828,8 +4833,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Motivation and mood',
         tAr: 'الدافعية والمزاج',
-        en: 'Depression after stroke, injury or prolonged illness is common and it looks like poor motivation. Ask about mood, sleep, appetite and hopelessness, and treat it, because rehabilitation does not work without engagement. Involve family in a supportive role rather than a critical one. Celebrate function, not perfection, and give the patient control over small choices to restore autonomy.',
-        ar: 'الاكتئاب بعد السكتة أو الإصابة أو المرض المطول شائع ويبدو كضعف دافعية. اسأل عن المزاج والنوم والشهية واليأس وعالجه، فالتأهيل لا يعمل بلا مشاركة. وأشرك الأسرة بدور داعم لا ناقد. واحتفل بالوظيفة لا بالكمال وأعطِ المريض سيطرة على خيارات صغيرة لاستعادة استقلاليته.',
+        en: 'Depression after stroke, injury or prolonged illness is common and it looks like poor motivation. Ask about mood, sleep, appetite and hopelessness, and treat it, because rehabilitation does not work without engagement. Involve family in a supportive role rather than a critical one. Celebrate function, not perfection, and give the patient control over small choices to restore autonomy. Bedside scenario: A patient recovering from a traumatic injury seems disengaged in their rehabilitation. You assess their mood and sleep patterns, then escalate concerns about possible depression to the psychologist. You involve their family in a supportive role and give the patient choices like selecting their therapy time, documenting their increased participation.',
+        ar: 'الاكتئاب بعد السكتة أو الإصابة أو المرض المطول شائع ويبدو كضعف دافعية. اسأل عن المزاج والنوم والشهية واليأس وعالجه، فالتأهيل لا يعمل بلا مشاركة. وأشرك الأسرة بدور داعم لا ناقد. واحتفل بالوظيفة لا بالكمال وأعطِ المريض سيطرة على خيارات صغيرة لاستعادة استقلاليته. سيناريو سريري: يبدو مريض يتعافى من إصابة رضحية غير منخرط في إعادة تأهيله. تقيّم مزاجه وأنماط نومه، ثم تصعّد المخاوف المتعلقة بالاكتئاب المحتمل إلى أخصائي علم النفس. تشرك عائلته في دور داعم وتعطي المريض خيارات مثل اختيار وقت العلاج، مع توثيق زيادة مشاركته.',
         kp: [
           'Depression can look like poor motivation',
           'Rehabilitation needs engagement; treat mood',
@@ -4885,8 +4890,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Untreated pain, constipation or depression', 'A supportive family', 'Good sleep', 'Adequate nutrition'],
         oAr: ['الألم غير المعالج أو الإمساك أو الاكتئاب', 'أسرة داعمة', 'نوم جيد', 'تغذية كافية'],
         c: 0,
-        e: 'Treatable problems are often misread as poor motivation.',
-        eAr: 'المشكلات القابلة للعلاج كثيراً ما تُفسر كضعف دافعية.',
+        e: 'Treatable problems are often misread as poor motivation. Addressing pain, constipation, and depression improves engagement and outcomes.',
+        eAr: 'المشكلات القابلة للعلاج كثيراً ما تُفسر كضعف دافعية. معالجة الألم والإمساك والاكتئاب تحسن المشاركة والنتائج.',
       },
       {
         q: 'Which approach supports autonomy?',
@@ -4921,8 +4926,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Poor motivation and participation', 'Improved appetite', 'Increased energy', 'Better sleep'],
         oAr: ['ضعف دافعية ومشاركة', 'تحسن الشهية', 'زيادة الطاقة', 'نوم أفضل'],
         c: 0,
-        e: 'Screening for mood is part of rehabilitation assessment.',
-        eAr: 'فحص المزاج جزء من تقييم التأهيل الشامل. فالاكتئاب يقلل المشاركة والنتيجة الوظيفية.',
+        e: 'Screening for mood is part of rehabilitation assessment. Depression after stroke often manifests as apathy and reduced participation in therapy.',
+        eAr: 'فحص المزاج جزء من تقييم التأهيل الشامل. فالاكتئاب يقلل المشاركة والنتيجة الوظيفية. الاكتئاب بعد السكتة الدماغية غالباً ما يظهر كلامبالاة ومشاركة أقل في العلاج.',
       },
       {
         q: 'Why record what the patient achieved each shift?',
@@ -4930,8 +4935,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['For billing', 'So the next team continues from there instead of repeating', 'To compare patients', 'It is optional'],
         oAr: ['للفاتورة', 'ليكمل الفريق التالي من هناك بدل التكرار', 'لمقارنة المرضى', 'اختياري'],
         c: 1,
-        e: 'Continuity of therapy is what produces functional gains.',
-        eAr: 'استمرارية العلاج هي ما ينتج مكاسب وظيفية دائمة. فانقطاع الجلسات يضيع المكتسب.',
+        e: 'Continuity of therapy is what produces functional gains. Documenting progress supports consistent care and avoids redundant efforts.',
+        eAr: 'استمرارية العلاج هي ما ينتج مكاسب وظيفية دائمة. فانقطاع الجلسات يضيع المكتسب. توثيق التقدم يدعم رعاية متسقة ويتجنب الجهود المتكررة.',
       },
       {
         q: 'Which is a participation-level goal?',
@@ -4939,8 +4944,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Increase knee flexion to 90 degrees', 'Return to part-time work', 'Reduce swelling', 'Improve grip strength'],
         oAr: ['زيادة ثني الركبة إلى 90 درجة', 'العودة لعمل جزئي', 'تقليل التورم', 'تحسين قوة القبضة'],
         c: 1,
-        e: 'Participation goals connect function to real life roles.',
-        eAr: 'أهداف المشاركة تربط الوظيفة بأدوار الحياة الحقيقية.',
+        e: 'Participation goals connect function to real life roles. Returning to work is a real-life role, unlike increasing knee flexion or reducing swelling, which are functional but not participatory.',
+        eAr: 'أهداف المشاركة تربط الوظيفة بأدوار الحياة الحقيقية. العودة للعمل دور حياتي حقيقي، بخلاف زيادة انثناء الركبة أو تقليل التورم، فهما وظيفيان لكن غير مشاركين.',
       },
       {
         q: 'How should the family be involved?',
@@ -4963,8 +4968,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Mobility and the weak side',
         tAr: 'الحركة والجانب الضعيف',
-        en: 'After a stroke, the affected side is at risk: the shoulder can sublux, the hand swells, the hip can be injured by careless pulling. Support the affected arm in a sling or on a table, never pull it to move the patient, and position the shoulder in alignment. Encourage use of the affected side in daily tasks, because learned non-use is hard to reverse. Sit up early and mobilise as soon as safe.',
-        ar: 'بعد السكتة يكون الجانب المصاب في خطر: فقد ينخلع الكتف وتتورم اليد وقد تُصاب الورك بسحب مهمل. وادعم الذراع المصابة بحمالة أو على طاولة ولا تسحبها لتحريك المريض وضع الكتف بمحاذاة. وشجع استخدام الجانب المصاب في المهام اليومية لأن عدم الاستخدام المكتسب يصعب عكسه. وأجلس مبكراً وحرّك بأسرع ما يكون آمناً.',
+        en: 'After a stroke, the affected side is at risk: the shoulder can sublux, the hand swells, the hip can be injured by careless pulling. Support the affected arm in a sling or on a table, never pull it to move the patient, and position the shoulder in alignment. Encourage use of the affected side in daily tasks, because learned non-use is hard to reverse. Sit up early and mobilise as soon as safe. Bedside scenario: You notice a patient after stroke struggling to use their affected arm at breakfast. You support the arm on a pillow or table in good alignment, check for shoulder pain, and encourage them to use the hand as the therapy plan allows. You document the attempt and escalate concerns to the therapy team.',
+        ar: 'بعد السكتة يكون الجانب المصاب في خطر: فقد ينخلع الكتف وتتورم اليد وقد تُصاب الورك بسحب مهمل. وادعم الذراع المصابة بحمالة أو على طاولة ولا تسحبها لتحريك المريض وضع الكتف بمحاذاة. وشجع استخدام الجانب المصاب في المهام اليومية لأن عدم الاستخدام المكتسب يصعب عكسه. وأجلس مبكراً وحرّك بأسرع ما يكون آمناً. سيناريو سريري: تلاحظ مريضاً بعد السكتة الدماغية يعاني في استخدام ذراعه المصابة أثناء الإفطار. تدعم الذراع على وسادة أو طاولة بمحاذاة جيدة، وتتحقق من ألم الكتف، وتشجعه على استخدام اليد كما تسمح خطة العلاج. توثق المحاولة وتصعّد المخاوف إلى فريق التأهيل.',
         kp: [
           'Support the affected arm; never pull it',
           'Encourage use of the affected side to prevent learned non-use',
@@ -4979,8 +4984,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Swallowing and nutrition',
         tAr: 'البلع والتغذية',
-        en: 'Dysphagia affects up to half of stroke patients and causes aspiration pneumonia. Screen before any oral intake, keep the patient nil by mouth until assessed, and follow the recommended texture and fluid thickness. Sit upright for meals, keep the chin tucked, give small spoonfuls, and check the mouth for pocketed food. Watch for coughing, a wet voice, fever or dropping saturation after eating.',
-        ar: 'عسر البلع يصيب حتى نصف مرضى السكتة ويسبب التهاب رئة بالشفط. وافحص قبل أي تناول فموي وأوقف الطعام حتى التقييم واتبع القوام الموصى به وسماكة السوائل. وأجلس المريض مستقيماً للوجبات وأبقِ الذقن مضمومة وأعطِ ملاعق صغيرة وافحص الفم بحثاً عن طعام محتبس. وراقب الكح أو الصوت الرطب أو الحمى أو هبوط التشبع بعد الأكل.',
+        en: 'Dysphagia affects up to half of stroke patients and causes aspiration pneumonia. Screen before any oral intake, keep the patient nil by mouth until assessed, and follow the recommended texture and fluid thickness. Sit upright for meals, keep the chin tucked, give small spoonfuls, and check the mouth for pocketed food. Watch for coughing, a wet voice, fever or dropping saturation after eating. Bedside scenario: A patient with suspected dysphagia is hungry but has not yet had a swallow assessment. You explain why they must wait, keep them nil by mouth until screening or assessment clears them, sit them upright, and give mouth care. You escalate to the speech and language therapist and document the plan.',
+        ar: 'عسر البلع يصيب حتى نصف مرضى السكتة ويسبب التهاب رئة بالشفط. وافحص قبل أي تناول فموي وأوقف الطعام حتى التقييم واتبع القوام الموصى به وسماكة السوائل. وأجلس المريض مستقيماً للوجبات وأبقِ الذقن مضمومة وأعطِ ملاعق صغيرة وافحص الفم بحثاً عن طعام محتبس. وراقب الكح أو الصوت الرطب أو الحمى أو هبوط التشبع بعد الأكل. سيناريو سريري: مريض يشتبه في صعوبة بلعه يشعر بالجوع لكنه لم يخضع بعد لتقييم البلع. تشرح له سبب الانتظار، وتبقيه دون طعام أو شراب حتى يسمح الفحص أو التقييم، وتجلسه منتصباً، وتعتني بفمه. تصعّد الأمر إلى أخصائي النطق واللغة وتوثق الخطة.',
         kp: [
           'Screen swallowing before oral intake; nil by mouth until assessed',
           'Upright position, chin tuck, small spoonfuls',
@@ -4995,8 +5000,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Communication',
         tAr: 'التواصل',
-        en: 'Aphasia is a language problem, not an intelligence problem. Speak to the patient directly, not to the family about them, use short sentences, allow time, and use gestures, pictures or a communication board. Do not pretend to understand; ask them to show you. For dysarthria, speech is unclear but language is intact, so encourage slow speech and do not finish their sentences. Depression and frustration are common; patience is treatment.',
-        ar: 'الحبسة مشكلة لغة لا مشكلة ذكاء. تحدث للمريض مباشرة لا للأسرة عنه واستخدم جملاً قصيرة وأتح وقتاً واستخدم الإيماءات أو الصور أو لوح تواصل. ولا تدّعِ الفهم بل اطلب منه أن يوضح. وفي عسر التلفظ يكون الكلام غير واضح واللغة سليمة فشجع الكلام البطيء ولا تُكمل جمله. والاكتئاب والإحباط شائعان والصبر علاج.',
+        en: 'Aphasia is a language problem, not an intelligence problem. Speak to the patient directly, not to the family about them, use short sentences, allow time, and use gestures, pictures or a communication board. Do not pretend to understand; ask them to show you. For dysarthria, speech is unclear but language is intact, so encourage slow speech and do not finish their sentences. Depression and frustration are common; patience is treatment. Bedside scenario: A patient with aphasia is frustrated trying to communicate. You use short sentences, gestures, and a communication board, allowing extra time. You avoid finishing their sentences and ask them to point to pictures. You document their progress and involve the family in supportive communication strategies.',
+        ar: 'الحبسة مشكلة لغة لا مشكلة ذكاء. تحدث للمريض مباشرة لا للأسرة عنه واستخدم جملاً قصيرة وأتح وقتاً واستخدم الإيماءات أو الصور أو لوح تواصل. ولا تدّعِ الفهم بل اطلب منه أن يوضح. وفي عسر التلفظ يكون الكلام غير واضح واللغة سليمة فشجع الكلام البطيء ولا تُكمل جمله. والاكتئاب والإحباط شائعان والصبر علاج. سيناريو سريري: مريض مصاب بفقدان القدرة على الكلام يشعر بالإحباط أثناء محاولة التواصل. تستخدم جملًا قصيرة، وإيماءات، ولوحة تواصل، مع إتاحة وقت إضافي. تتجنب إكمال جملهم وتطلب منهم الإشارة إلى الصور. توثق تقدمهم وتشرك العائلة في استراتيجيات التواصل الداعمة.',
         kp: [
           'Aphasia is language, not intelligence',
           'Short sentences, extra time, gestures and pictures',
@@ -5011,8 +5016,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Safety, mood and the carer',
         tAr: 'السلامة والمزاج ومقدم الرعاية',
-        en: 'Stroke survivors fall, burn themselves, and take the wrong medicines. Assess the home for rugs, stairs, bathroom access and lighting before discharge. Screen for depression and for cognitive change that affects money, driving and medication. Teach the carer the warning signs of a new stroke and when to call emergency services. Caring is exhausting: ask the carer how they are coping, and arrange respite.',
-        ar: 'الناجون من السكتة يسقطون ويحرقون أنفسهم ويأخذون أدوية خطأ. وقيّم المنزل للسجاد والسلالم والحمام والإضاءة قبل الخروج. وافحص الاكتئاب والتغير المعرفي الذي يؤثر على المال والقيادة والدواء. وعلّم مقدم الرعاية علامات السكتة الجديدة ومتى يتصل بالطوارئ. والرعاية مرهقة: اسأل مقدم الرعاية كيف يتدبر ورتب فترات راحة.',
+        en: 'Stroke survivors fall, burn themselves, and take the wrong medicines. Assess the home for rugs, stairs, bathroom access and lighting before discharge. Screen for depression and for cognitive change that affects money, driving and medication. Teach the carer the warning signs of a new stroke and when to call emergency services. Caring is exhausting: ask the carer how they are coping, and arrange respite. Bedside scenario: A stroke survivor is ready for discharge, but you notice trip hazards at home. You assess the home environment, screen for cognitive changes affecting medication, and teach the carer stroke warning signs. You arrange respite care and document the safety plan, checking the carer feels supported.',
+        ar: 'الناجون من السكتة يسقطون ويحرقون أنفسهم ويأخذون أدوية خطأ. وقيّم المنزل للسجاد والسلالم والحمام والإضاءة قبل الخروج. وافحص الاكتئاب والتغير المعرفي الذي يؤثر على المال والقيادة والدواء. وعلّم مقدم الرعاية علامات السكتة الجديدة ومتى يتصل بالطوارئ. والرعاية مرهقة: اسأل مقدم الرعاية كيف يتدبر ورتب فترات راحة. سيناريو سريري: ناجٍ من السكتة الدماغية جاهز للخروج، لكنك تلاحظ مخاطر التعثر في المنزل. تقيم بيئة المنزل، وتفحص التغيرات المعرفية التي تؤثر على الأدوية، وتعلم مقدم الرعاية علامات التحذير من السكتة الدماغية. ترتب رعاية مؤقتة وتوثق خطة السلامة، مع دعم شعور مقدم الرعاية بالدعم.',
         kp: [
           'Home safety assessment before discharge',
           'Screen depression and cognitive change affecting money, driving, medicines',
@@ -5041,8 +5046,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['The limb is paralysed permanently', 'The patient stops using a recoverable limb, which worsens recovery', 'The limb is painful', 'The patient prefers the other hand'],
         oAr: ['الطرف مشلول دائماً', 'المريض يتوقف عن استخدام طرف قابل للتحسن فيسوء التعافي', 'الطرف مؤلم', 'المريض يفضل اليد الأخرى'],
         c: 1,
-        e: 'Encouraging use of the affected side prevents this pattern.',
-        eAr: 'تشجيع استخدام الجانب المصاب يمنع هذا النمط. وتُقيَّد اليد السليمة عند الحاجة فقط.',
+        e: 'Encouraging use of the affected side prevents this pattern. Constraint of the unaffected hand is used only for selected patients within a supervised therapy programme.',
+        eAr: 'تشجيع استخدام الجانب المصاب يمنع هذا النمط. وتُقيَّد اليد السليمة عند الحاجة فقط. يُستخدم تقييد اليد السليمة فقط لمرضى مختارين ضمن برنامج علاجي مشرف عليه.',
       },
       {
         q: 'Before any oral intake after a stroke, the patient should be:',
@@ -5050,8 +5055,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Given water to test', 'Kept nil by mouth until swallowing is screened', 'Fed lying flat', 'Given thick fluids only'],
         oAr: ['أُعطي ماء للاختبار', 'صائماً حتى فحص البلع', 'مُطعمًا مستلقياً', 'أُعطي سوائل غليظة فقط'],
         c: 1,
-        e: 'An unscreened swallow risks aspiration pneumonia.',
-        eAr: 'بلع غير مفحوص يخاطر بالتهاب رئة بالشفط. فلا يُطعم المريض قبل نجاح فحص البلع.',
+        e: 'An unscreened swallow risks aspiration pneumonia. No oral intake should occur before a successful swallow screen to prevent aspiration risk.',
+        eAr: 'بلع غير مفحوص يخاطر بالتهاب رئة بالشفط. فلا يُطعم المريض قبل نجاح فحص البلع. لا يُطعم المريض قبل نجاح فحص البلع لمنع خطر الشفط.',
       },
       {
         q: 'Which position is safest for eating with dysphagia?',
@@ -5059,8 +5064,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Lying flat', 'Sitting upright with the chin tucked', 'Head tilted back', 'Lying on the affected side'],
         oAr: ['الاستلقاء', 'الجلوس مستقيماً مع ضم الذقن', 'إمالة الرأس للخلف', 'الاستلقاء على الجانب المصاب'],
         c: 1,
-        e: 'Upright posture and chin tuck protect the airway.',
-        eAr: 'الوضع المستقيم وضم الذقن يحميان المجرى الهوائي. وهما أسهل تعديلين قبل الأكل.',
+        e: 'Upright posture and chin tuck protect the airway. These are the easiest modifications to make before eating to support safety.',
+        eAr: 'الوضع المستقيم وضم الذقن يحميان المجرى الهوائي. وهما أسهل تعديلين قبل الأكل. هما أسهل تعديلين قبل الأكل لدعم السلامة.',
       },
       {
         q: 'Which sign after eating suggests aspiration?',
@@ -5068,8 +5073,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Coughing and a wet voice', 'Improved appetite', 'Deep sleep', 'Warm hands'],
         oAr: ['الكح وصوت رطب', 'تحسن الشهية', 'نوم عميق', 'دفء اليدين'],
         c: 0,
-        e: 'Silent aspiration can also present as fever or desaturation.',
-        eAr: 'الشفط الصامت قد يظهر أيضاً كحمى أو هبوط تشبع.',
+        e: 'Silent aspiration can also present as fever or desaturation. Coughing and a wet voice are immediate signs of aspiration during or after eating.',
+        eAr: 'الشفط الصامت قد يظهر أيضاً كحمى أو هبوط تشبع. السعال والصوت الرطب علامتان فوريتان للشفط أثناء أو بعد الأكل.',
       },
       {
         q: 'Aphasia is best described as:',
@@ -5086,8 +5091,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Loudly and slowly, as if deaf', 'Directly, with short sentences and extra time', 'Through the family only', 'In long detailed sentences'],
         oAr: ['بصوت عالٍ وببطء كأنه أصم', 'مباشرة بجمل قصيرة ووقت إضافي', 'عبر الأسرة فقط', 'بجمل طويلة مفصلة'],
         c: 1,
-        e: 'Hearing is not the problem; language processing is.',
-        eAr: 'السمع ليس المشكلة بل معالجة اللغة. فرفع الصوت لا يفيد بل يزيد الضيق.',
+        e: 'Hearing is not the problem; language processing is. Speaking directly with clear, concise language helps patients with aphasia understand and communicate more effectively.',
+        eAr: 'السمع ليس المشكلة بل معالجة اللغة. فرفع الصوت لا يفيد بل يزيد الضيق. التحدث مباشرة بلغة واضحة ومختصرة يساعد مرضى فقدان القدرة على الكلام على الفهم والتواصل بشكل أكثر فعالية.',
       },
       {
         q: 'Which action is unhelpful with a patient with dysarthria?',
@@ -5095,8 +5100,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Giving time to speak', 'Finishing their sentences for them', 'Asking them to repeat', 'Using yes or no questions'],
         oAr: ['إتاحة وقت للكلام', 'إكمال جملهم عنهم', 'طلب الإعادة', 'استخدام أسئلة بنعم أو لا'],
         c: 1,
-        e: 'Finishing sentences removes practice and confidence.',
-        eAr: 'إكمال الجمل يزيل التدريب والثقة. فيُمنح المريض وقتاً كافياً للكلام.',
+        e: 'Finishing sentences removes practice and confidence. The patient needs time to practice speaking to regain confidence.',
+        eAr: 'إكمال الجمل يزيل التدريب والثقة. فيُمنح المريض وقتاً كافياً للكلام. يُمنح المريض وقتاً كافياً للتدريب على الكلام واستعادة الثقة.',
       },
       {
         q: 'Which home assessment is essential before discharge after stroke?',
@@ -5131,8 +5136,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Tell them to cope better', 'Acknowledge it, assess support needs and arrange respite', 'Ignore it', 'Increase their duties'],
         oAr: ['القول بأن يتدبر أفضل', 'الاعتراف به وتقييم احتياجات الدعم وترتيب فترات راحة', 'إغفاله', 'زيادة مهامهم'],
         c: 1,
-        e: 'Carer burnout leads to patient neglect and readmission.',
-        eAr: 'احتراق مقدم الرعاية يؤدي لإهمال المريض وإعادة الدخول.',
+        e: 'Carer burnout leads to patient neglect and readmission. Addressing carer exhaustion is crucial to prevent patient neglect and hospital readmission.',
+        eAr: 'احتراق مقدم الرعاية يؤدي لإهمال المريض وإعادة الدخول. معالجة إرهاق مقدم الرعاية ضروري لمنع إهمال المريض وإعادة دخوله المستشفى.',
       },
     ],
   },
@@ -5146,8 +5151,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Why cardiac rehabilitation works',
         tAr: 'لماذا يعمل تأهيل القلب',
-        en: 'Cardiac rehabilitation combines supervised exercise, risk factor management, education and psychological support. It reduces cardiovascular death and readmission and improves fitness, mood and return to work. It is underused: women, older patients, those living far from centres and those with depression are least likely to be referred. Referral should follow myocardial infarction, revascularisation, stable heart failure and some valve surgery.',
-        ar: 'يجمع تأهيل القلب بين تمرين مشرف وإدارة عوامل الخطر وتثقيف ودعم نفسي. ويقلل الوفاة القلبية وإعادة الدخول ويحسن اللياقة والمزاج والعودة للعمل. وهو أقل استخداماً مما ينبغي: النساء والمسنون ومن يسكنون بعيداً ومن لديهم اكتئاب أقل إحالة. والإحالة تجب بعد الاحتشاء وإعادة التوعية وفشل القلب المستقر وبعض جراحات الصمام.',
+        en: 'Cardiac rehabilitation combines supervised exercise, risk factor management, education and psychological support. It reduces cardiovascular death and readmission and improves fitness, mood and return to work. It is underused: women, older patients, those living far from centres and those with depression are least likely to be referred. Referral should follow myocardial infarction, revascularisation, stable heart failure and some valve surgery. Bedside scenario: You admit a woman post-myocardial infarction. You assess her readiness for cardiac rehabilitation, noting her anxiety about exercise. You escalate her case to the multidisciplinary team, advocating for referral despite her living remotely. You document her concerns and teach her about the benefits of supervised exercise, risk factor management, and psychological support. You coordinate follow-up to check she accesses rehabilitation services.',
+        ar: 'يجمع تأهيل القلب بين تمرين مشرف وإدارة عوامل الخطر وتثقيف ودعم نفسي. ويقلل الوفاة القلبية وإعادة الدخول ويحسن اللياقة والمزاج والعودة للعمل. وهو أقل استخداماً مما ينبغي: النساء والمسنون ومن يسكنون بعيداً ومن لديهم اكتئاب أقل إحالة. والإحالة تجب بعد الاحتشاء وإعادة التوعية وفشل القلب المستقر وبعض جراحات الصمام. سيناريو سريري: تستقبلين امرأة بعد احتشاء عضلة القلب. تقيّمين استعدادها لإعادة التأهيل القلبي، ملاحظة قلقها بشأن التمارين. تصعّدين حالتها إلى الفريق متعدد التخصصات، داعيةً للإحالة رغم سكنها البعيد. توثقين مخاوفها وتعلمينها فوائد التمارين المشرفة، وإدارة عوامل الخطر، والدعم النفسي. تنسقين المتابعة لدعم حصولها على خدمات إعادة التأهيل.',
         kp: [
           'Supervised exercise plus risk factors, education and psychological support',
           'Reduces cardiovascular death and readmission',
@@ -5162,8 +5167,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Exercise prescription and monitoring',
         tAr: 'وصفة التمرين والمراقبة',
-        en: 'Exercise is prescribed as frequency, intensity, time and type. Intensity is set from a baseline exercise test or a target heart rate and a perceived exertion scale of 11 to 13 on the Borg scale. Warm up and cool down. Monitor symptoms, heart rate, blood pressure and rhythm. Stop for chest pain, severe breathlessness, dizziness, pallor, palpitations or an inappropriate fall in blood pressure.',
-        ar: 'يُوصف التمرين بالتكرار والشدة والمدة والنوع. وتُحدد الشدة من اختبار أساسي أو معدل قلب مستهدف ومقياس إجهاد مدرك من 11 إلى 13 على مقياس بورغ. وأحمِ وبرّد. وراقب الأعراض ومعدل القلب والضغط والنظم. وأوقف عند ألم الصدر أو ضيق نفس شديد أو دوار أو شحوب أو خفقان أو هبوط ضغط غير مناسب.',
+        en: 'Exercise is prescribed as frequency, intensity, time and type. Intensity is set from a baseline exercise test or a target heart rate and a perceived exertion scale of 11 to 13 on the Borg scale. Warm up and cool down. Monitor symptoms, heart rate, blood pressure and rhythm. Stop for chest pain, severe breathlessness, dizziness, pallor, palpitations or an inappropriate fall in blood pressure. Bedside scenario: You monitor a patient during cardiac rehabilitation exercise. You assess their symptoms, heart rate, and blood pressure, noting severe breathlessness and dizziness. You stop the exercise immediately, escalate to the physician, and document the episode. You teach the patient about the importance of warm-up, cool-down, and recognizing symptoms like chest pain or palpitations that require stopping exercise.',
+        ar: 'يُوصف التمرين بالتكرار والشدة والمدة والنوع. وتُحدد الشدة من اختبار أساسي أو معدل قلب مستهدف ومقياس إجهاد مدرك من 11 إلى 13 على مقياس بورغ. وأحمِ وبرّد. وراقب الأعراض ومعدل القلب والضغط والنظم. وأوقف عند ألم الصدر أو ضيق نفس شديد أو دوار أو شحوب أو خفقان أو هبوط ضغط غير مناسب. سيناريو سريري: تراقبين مريضًا أثناء تمارين إعادة التأهيل القلبي. تقيّمين أعراضه، ومعدل ضربات القلب، وضغط الدم، ملاحظة ضيق التنفس الشديد والدوار. توقفين التمرين فورًا، تصعّدين للطبيب، وتوثقين الحادثة. تعلمين المريض أهمية الإحماء، التهدئة، والتعرف على الأعراض مثل ألم الصدر أو الخفقان التي تتطلب إيقاف التمرين.',
         kp: [
           'Frequency, intensity, time and type with warm up and cool down',
           'Intensity from exercise test or target heart rate and Borg 11-13',
@@ -5178,8 +5183,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Risk factor management',
         tAr: 'إدارة عوامل الخطر',
-        en: 'Rehabilitation is where secondary prevention becomes real: antiplatelet and statin adherence, blood pressure and glucose control, smoking cessation, weight and diet, alcohol reduction and influenza vaccination. Explain why each drug continues even when the patient feels well, because stopping is common and dangerous. Address depression and sleep, which affect adherence more than knowledge does.',
-        ar: 'في التأهيل تصبح الوقاية الثانوية حقيقية: الالتزام بمضاد الصفيحات والستاتين وضبط الضغط والسكر وإيقاف التدخين والوزن والغذاء وتقليل الكحول وتطعيم الإنفلونزا. واشرح لماذا يستمر كل دواء حتى إن شعر المريض بالتحسن، فالإيقاف شائع وخطير. وعالج الاكتئاب والنوم فهما يؤثران على الالتزام أكثر من المعرفة.',
+        en: 'Rehabilitation is where secondary prevention becomes real: antiplatelet and statin adherence, blood pressure and glucose control, smoking cessation, weight and diet, alcohol reduction and influenza vaccination. Explain why each drug continues even when the patient feels well, because stopping is common and dangerous. Address depression and sleep, which affect adherence more than knowledge does. Bedside scenario: You encounter a patient who stopped their statin because they felt well. You assess their understanding of secondary prevention, noting their depression and poor sleep. You escalate their case to the pharmacist for medication review and the psychologist for support. You document their concerns and teach them why continuing medications is crucial, even when asymptomatic. You coordinate follow-up to improve adherence.',
+        ar: 'في التأهيل تصبح الوقاية الثانوية حقيقية: الالتزام بمضاد الصفيحات والستاتين وضبط الضغط والسكر وإيقاف التدخين والوزن والغذاء وتقليل الكحول وتطعيم الإنفلونزا. واشرح لماذا يستمر كل دواء حتى إن شعر المريض بالتحسن، فالإيقاف شائع وخطير. وعالج الاكتئاب والنوم فهما يؤثران على الالتزام أكثر من المعرفة. سيناريو سريري: تقابلين مريضًا أوقف الستاتين لأنه شعر بتحسن. تقيّمين فهمه للوقاية الثانوية، ملاحظة اكتئابه ونومه السيئ. تصعّدين حالته للصيدلي لمراجعة الأدوية وللطبيب النفسي للدعم. توثقين مخاوفه وتعلمينه أهمية الاستمرار في الأدوية، حتى دون أعراض. تنسقين المتابعة لتحسين الالتزام.',
         kp: [
           'Antiplatelet, statin, blood pressure, glucose, smoking, diet, vaccination',
           'Explain why drugs continue when the patient feels well',
@@ -5194,8 +5199,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Sex, work and daily life',
         tAr: 'الجنس والعمل والحياة اليومية',
-        en: 'Patients rarely ask about sex and are often anxious about it. Advise that sexual activity can resume when the patient can climb two flights of stairs without symptoms, and that erectile dysfunction treatment may be safe with nitrates contraindicated. Discuss return to work, driving rules and lifting limits explicitly. Anxiety after a cardiac event is normal and treatable; ignoring it leads to excessive invalidism.',
-        ar: 'نادراً ما يسأل المرضى عن الجنس وهم قلقون منه غالباً. وانصح بأن النشاط الجنسي يمكن أن يعود عندما يستطيع المريض صعود طابقين بلا أعراض وأن علاج ضعف الانتصاب قد يكون آمناً مع منع النترات. وناقش العودة للعمل وقواعد القيادة وحدود الرفع صراحة. والقلق بعد الحدث القلبي طبيعي وقابل للعلاج وإغفاله يؤدي لعجز مفرط.',
+        en: 'Patients rarely ask about sex and are often anxious about it. Advise that sexual activity can resume when the patient can climb two flights of stairs without symptoms, and that erectile dysfunction treatment may be safe with nitrates contraindicated. Discuss return to work, driving rules and lifting limits explicitly. Anxiety after a cardiac event is normal and treatable; ignoring it leads to excessive invalidism. Bedside scenario: You care for a patient anxious about resuming sexual activity post-myocardial infarction. You assess their functional capacity, noting they tolerate stair climbing without symptoms. You document their concerns and teach them about safe resumption of sexual activity and the risks of erectile dysfunction drugs with nitrates. You discuss work, driving and lifting, advise them to follow the cardiac team and licensing guidance, and refer them for anxiety support.',
+        ar: 'نادراً ما يسأل المرضى عن الجنس وهم قلقون منه غالباً. وانصح بأن النشاط الجنسي يمكن أن يعود عندما يستطيع المريض صعود طابقين بلا أعراض وأن علاج ضعف الانتصاب قد يكون آمناً مع منع النترات. وناقش العودة للعمل وقواعد القيادة وحدود الرفع صراحة. والقلق بعد الحدث القلبي طبيعي وقابل للعلاج وإغفاله يؤدي لعجز مفرط. سيناريو سريري: تعتني بمريض قلق بشأن استئناف النشاط الجنسي بعد احتشاء عضلة القلب. تقيم قدرته الوظيفية، ملاحظًا أنه يتحمل صعود السلالم دون أعراض. توثق مخاوفه وتعلمه عن الاستئناف الآمن للنشاط الجنسي ومخاطر أدوية ضعف الانتصاب مع النترات. تناقش العمل والقيادة ورفع الأشياء، وتنصحه باتباع إرشادات الفريق القلبي وترخيص القيادة، وتحيله لدعم القلق.',
         kp: [
           'Sexual activity when two flights of stairs are tolerated without symptoms',
           'Nitrates contraindicate erectile dysfunction drugs',
@@ -5215,8 +5220,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Only exercise', 'Exercise, risk factor management, education and psychological support', 'Only medication review', 'Only diet advice'],
         oAr: ['تمريناً فقط', 'تمريناً وإدارة عوامل خطر وتثقيفاً ودعماً نفسياً', 'مراجعة أدوية فقط', 'نصيحة غذائية فقط'],
         c: 1,
-        e: 'The combination is what reduces mortality and readmission.',
-        eAr: 'التركيب هو ما يقلل الوفيات وإعادة الدخول. فالأدوية وحدها لا تكفي بعد الاحتشاء.',
+        e: 'The combination is what reduces mortality and readmission. Education and support help patients manage their condition long-term.',
+        eAr: 'التركيب هو ما يقلل الوفيات وإعادة الدخول. فالأدوية وحدها لا تكفي بعد الاحتشاء. التثقيف والدعم يساعدان المرضى على إدارة حالتهم على المدى الطويل.',
       },
       {
         q: 'Which patient is least likely to be referred to rehabilitation?',
@@ -5242,8 +5247,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Mild sweating', 'Chest pain or severe breathlessness', 'Feeling warm', 'Slight muscle tiredness'],
         oAr: ['تعرق خفيف', 'ألم صدر أو ضيق نفس شديد', 'الشعور بالدفء', 'تعب عضلي خفيف'],
         c: 1,
-        e: 'These are warning signs of ischaemia or arrhythmia.',
-        eAr: 'هذه علامات إنذار لنقص إرواء أو اضطراب نظم. فتُستدعى المساعدة قبل حدوث التوقف.',
+        e: 'These are warning signs of ischaemia or arrhythmia. Stopping and seeking assessment allows ischaemia or arrhythmia to be treated before it worsens.',
+        eAr: 'هذه علامات إنذار لنقص إرواء أو اضطراب نظم. فتُستدعى المساعدة قبل حدوث التوقف. التوقف وطلب التقييم يتيحان علاج الإقفار أو اضطراب النظم قبل تفاقمه.',
       },
       {
         q: 'A patient asks why the statin continues when cholesterol is normal. The best answer is:',
@@ -5251,8 +5256,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['It is a habit', 'It lowers the risk of another event even at normal cholesterol', 'It treats blood pressure', 'You can stop it'],
         oAr: ['لأنه عادة', 'يقلل خطر حدث آخر حتى مع كوليسترول طبيعي', 'يعالج الضغط', 'يمكنك إيقافه'],
         c: 1,
-        e: 'Secondary prevention is about risk, not a single number.',
-        eAr: 'الوقاية الثانوية عن الخطر لا عن رقم واحد. فالخطر الكلي يحدد شدة العلاج.',
+        e: 'Secondary prevention is about risk, not a single number. Statins stabilize plaques and reduce inflammation beyond cholesterol.',
+        eAr: 'الوقاية الثانوية عن الخطر لا عن رقم واحد. فالخطر الكلي يحدد شدة العلاج. الستاتين يثبت اللويحات ويقلل الالتهاب إلى جانب خفض الكوليسترول.',
       },
       {
         q: 'Sexual activity is generally safe when the patient can:',
@@ -5269,8 +5274,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Aspirin', 'Sildenafil for erectile dysfunction', 'Statin', 'Paracetamol'],
         oAr: ['الأسبرين', 'السيلدينافيل لضعف الانتصاب', 'الستاتين', 'الباراسيتامول'],
         c: 1,
-        e: 'The combination causes severe hypotension.',
-        eAr: 'الجمع يسبب هبوط ضغط شديداً. فيُتابع الضغط بعد أول جرعة مشتركة.',
+        e: 'The combination causes severe hypotension. Both drugs lower blood pressure through different mechanisms.',
+        eAr: 'الجمع يسبب هبوط ضغط شديداً. فيُتابع الضغط بعد أول جرعة مشتركة. كلاهما يخفض الضغط بآليات مختلفة، مما يزيد الهبوط.',
       },
       {
         q: 'Which is part of secondary prevention after myocardial infarction?',
@@ -5278,8 +5283,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Stopping all medication when well', 'Antiplatelet, statin, blood pressure control, smoking cessation', 'Bed rest for months', 'Avoiding all exercise'],
         oAr: ['إيقاف كل دواء عند التحسن', 'مضاد صفيحات وستاتين وضبط ضغط وإيقاف تدخين', 'راحة أشهراً', 'تجنب كل تمرين'],
         c: 1,
-        e: 'These measures reduce recurrence and mortality.',
-        eAr: 'هذه الإجراءات تقلل النكس والوفيات. والالتزام بها يستمر مدى الحياة.',
+        e: 'These measures reduce recurrence and mortality. These interventions are essential for preventing further cardiac events and improving long-term outcomes.',
+        eAr: 'هذه الإجراءات تقلل النكس والوفيات. والالتزام بها يستمر مدى الحياة. هذه التدخلات ضرورية لمنع الأحداث القلبية اللاحقة وتحسين النتائج على المدى الطويل.',
       },
       {
         q: 'Anxiety after a cardiac event should be:',
@@ -5296,8 +5301,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['To fill time', 'To reduce cardiovascular and musculoskeletal risk', 'To increase intensity', 'To shorten the session'],
         oAr: ['لملء الوقت', 'لتقليل الخطر القلبي والعضلي الهيكلي', 'لزيادة الشدة', 'لتقصير الجلسة'],
         c: 1,
-        e: 'Gradual change reduces arrhythmia and injury risk.',
-        eAr: 'التغير التدريجي يقلل خطر اضطراب النظم والإصابة.',
+        e: 'Gradual change reduces arrhythmia and injury risk. Sudden changes trigger reflex tachycardia or bradycardia.',
+        eAr: 'التغير التدريجي يقلل خطر اضطراب النظم والإصابة. التغيرات المفاجئة تسبب تسرع أو تباطؤ القلب الانعكاسي.',
       },
       {
         q: 'Which factor most affects adherence to cardiac medication?',
@@ -5305,8 +5310,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Intelligence', 'Depression and poor sleep', 'Height', 'Blood group'],
         oAr: ['الذكاء', 'الاكتئاب وسوء النوم', 'الطول', 'زمرة الدم'],
         c: 1,
-        e: 'Mood and sleep shape behaviour more than information does.',
-        eAr: 'المزاج والنوم يشكلان السلوك أكثر من المعلومات.',
+        e: 'Mood and sleep shape behaviour more than information does. Addressing depression and sleep issues can significantly improve a patient\'s ability to follow their medication regimen.',
+        eAr: 'المزاج والنوم يشكلان السلوك أكثر من المعلومات. معالجة الاكتئاب ومشاكل النوم يمكن أن تحسن بشكل كبير قدرة المريض على اتباع نظام الدواء.',
       },
       {
         q: 'Which is a realistic rehabilitation goal for a patient after bypass surgery?',
@@ -5329,8 +5334,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Who benefits',
         tAr: 'من يستفيد',
-        en: 'Pulmonary rehabilitation helps people with chronic obstructive pulmonary disease, interstitial lung disease, bronchiectasis and before and after lung surgery. It improves breathlessness, exercise capacity and quality of life and reduces readmission, even when lung function does not change. The main barrier is referral: patients and clinicians often accept breathlessness as untreatable.',
-        ar: 'يستفيد من تأهيل الرئة مرضى الانسداد الرئوي المزمن وأمراض الرئة الخلالية وتوسع القصبات وقبل وبعد جراحة الرئة. ويحسن ضيق النفس وقدرة التمرين وجودة الحياة ويقلل إعادة الدخول حتى عندما لا تتغير وظيفة الرئة. والعائق الأساسي هو الإحالة: فكثير من المرضى والأطباء يقبلون ضيق النفس كأمر غير قابل للعلاج.',
+        en: 'Pulmonary rehabilitation helps people with chronic obstructive pulmonary disease, interstitial lung disease, bronchiectasis and before and after lung surgery. It improves breathlessness, exercise capacity and quality of life and reduces readmission, even when lung function does not change. The main barrier is referral: patients and clinicians often accept breathlessness as untreatable. Bedside scenario: You notice a patient with chronic obstructive pulmonary disease who struggles with breathlessness during daily activities. Assess their symptoms and escalate concerns to the healthcare team, emphasizing the potential benefits of pulmonary rehabilitation. Document their functional limitations and advocate for a referral, addressing the common misconception that breathlessness is untreatable.',
+        ar: 'يستفيد من تأهيل الرئة مرضى الانسداد الرئوي المزمن وأمراض الرئة الخلالية وتوسع القصبات وقبل وبعد جراحة الرئة. ويحسن ضيق النفس وقدرة التمرين وجودة الحياة ويقلل إعادة الدخول حتى عندما لا تتغير وظيفة الرئة. والعائق الأساسي هو الإحالة: فكثير من المرضى والأطباء يقبلون ضيق النفس كأمر غير قابل للعلاج. سيناريو سريري: تلاحظ مريضًا مصابًا بمرض الانسداد الرئوي المزمن يعاني من ضيق التنفس أثناء الأنشطة اليومية. قيم أعراضه وصعّد المخاوف إلى الفريق الطبي، مع التأكيد على الفوائد المحتملة لإعادة التأهيل الرئوي. وثق قيوده الوظيفية ونادِ بالإحالة، مع معالجة الاعتقاد الخاطئ الشائع بأن ضيق التنفس لا يمكن علاجه.',
         kp: [
           'COPD, interstitial disease, bronchiectasis, perioperative lung surgery',
           'Improves breathlessness and capacity even without change in lung function',
@@ -5345,8 +5350,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Techniques that help',
         tAr: 'تقنيات مفيدة',
-        en: 'Teach pursed-lip breathing to slow expiration and reduce air trapping, and diaphragmatic breathing to reduce accessory muscle use. Use positions of ease: leaning forward on a table or a wall. Teach airway clearance with the active cycle of breathing, huffing and, where prescribed, a positive expiratory pressure device. Plan activity with pacing and breathing control rather than avoidance.',
-        ar: 'علّم التنفس بشفاه مضمومة لإبطاء الزفير وتقليل احتباس الهواء والتنفس الحجابي لتقليل استخدام العضلات المساعدة. واستخدم أوضاع الراحة: الميل للأمام على طاولة أو جدار. وعلّم إخراج الإفراز بالدورة النشطة للتنفس والكح المفتوح وجهاز ضغط زفيري موجب حيث وُصف. وخطّط النشاط بتنظيم الجهد وضبط التنفس لا بالتجنب.',
+        en: 'Teach pursed-lip breathing to slow expiration and reduce air trapping, and diaphragmatic breathing to reduce accessory muscle use. Use positions of ease: leaning forward on a table or a wall. Teach airway clearance with the active cycle of breathing, huffing and, where prescribed, a positive expiratory pressure device. Plan activity with pacing and breathing control rather than avoidance. Bedside scenario: You observe a patient with bronchiectasis struggling to clear secretions. Assess their breathing pattern and escalate if there\'s deterioration. Teach pursed-lip breathing to slow expiration, demonstrate a position of ease, and guide them through airway clearance techniques, checking they understand the active cycle of breathing and huffing.',
+        ar: 'علّم التنفس بشفاه مضمومة لإبطاء الزفير وتقليل احتباس الهواء والتنفس الحجابي لتقليل استخدام العضلات المساعدة. واستخدم أوضاع الراحة: الميل للأمام على طاولة أو جدار. وعلّم إخراج الإفراز بالدورة النشطة للتنفس والكح المفتوح وجهاز ضغط زفيري موجب حيث وُصف. وخطّط النشاط بتنظيم الجهد وضبط التنفس لا بالتجنب. سيناريو سريري: تلاحظ مريضاً مصاباً بتوسع القصبات يعاني من صعوبة في إخراج الإفرازات. قيم نمط تنفسه وصعّد إذا كان هناك تدهور. علمه التنفس بالشفاه المزمومة لإبطاء الزفير، وبيّن له وضعية الراحة، ووجهه خلال تقنيات تنظيف المجاري الهوائية، مع التأكد من فهمه لدورة التنفس النشطة والزفير القسري القصير.',
         kp: [
           'Pursed-lip breathing slows expiration and reduces air trapping',
           'Positions of ease and diaphragmatic breathing',
@@ -5361,8 +5366,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Exercise and safety',
         tAr: 'التمرين والسلامة',
-        en: 'Exercise includes aerobic walking or cycling and resistance training, starting at a tolerated level and progressing. Breathlessness during exercise is expected; use a Borg score and a symptom action plan. Stop for chest pain, dizziness, sudden severe breathlessness, confusion or an irregular pulse. Give oxygen during exercise only if prescribed, and monitor saturation targets, which are often 88 to 92 percent in COPD.',
-        ar: 'يشمل التمرين مشياً هوائياً أو دراجة وتدريب مقاومة يبدأ بمستوى محتمل ويتقدم. وضيق النفس أثناء التمرين متوقع فاستخدم مقياس بورغ وخطة عمل للأعراض. وأوقف عند ألم الصدر أو الدوار أو ضيق نفس شديد مفاجئ أو تشوش أو نبض غير منتظم. وأعطِ الأكسجين أثناء التمرين إن وُصف فقط وراقب أهداف التشبع وهي غالباً 88-92% في الانسداد المزمن.',
+        en: 'Exercise includes aerobic walking or cycling and resistance training, starting at a tolerated level and progressing. Breathlessness during exercise is expected; use a Borg score and a symptom action plan. Stop for chest pain, dizziness, sudden severe breathlessness, confusion or an irregular pulse. Give oxygen during exercise only if prescribed, and monitor saturation targets, which are often 88 to 92 percent in COPD. Bedside scenario: You\'re assisting a patient with interstitial lung disease during an exercise session. Monitor for signs of deterioration, such as sudden severe breathlessness or confusion, and stop the activity if necessary. Use the Borg score to assess their breathlessness and check they understand their symptom action plan, promoting safety during exercise.',
+        ar: 'يشمل التمرين مشياً هوائياً أو دراجة وتدريب مقاومة يبدأ بمستوى محتمل ويتقدم. وضيق النفس أثناء التمرين متوقع فاستخدم مقياس بورغ وخطة عمل للأعراض. وأوقف عند ألم الصدر أو الدوار أو ضيق نفس شديد مفاجئ أو تشوش أو نبض غير منتظم. وأعطِ الأكسجين أثناء التمرين إن وُصف فقط وراقب أهداف التشبع وهي غالباً 88-92% في الانسداد المزمن. سيناريو سريري: تساعد مريضًا مصابًا بمرض رئوي خلال جلسة تمارين. راقب علامات التدهور، مثل ضيق التنفس الشديد المفاجئ أو الارتباك، وتوقف عن النشاط إذا لزم الأمر. استخدم مقياس بورغ لتقييم ضيق التنفس لديه وتأكد من فهمه لخطة العمل الخاصة بالأعراض، معززًا السلامة أثناء التمارين.',
         kp: [
           'Aerobic plus resistance training, progressive',
           'Breathlessness is expected; use Borg and a symptom action plan',
@@ -5377,8 +5382,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Self-management',
         tAr: 'الإدارة الذاتية',
-        en: 'Self-management is what keeps gains after the programme ends: inhaler technique checked at every visit, a written action plan for worsening symptoms, vaccination, smoking cessation, nutrition and energy conservation. Teach the difference between a bad day and an exacerbation, and when to call. Anxiety and depression are common and treatable and they predict readmission.',
-        ar: 'الإدارة الذاتية هي ما يحفظ المكاسب بعد انتهاء البرنامج: فحص تقنية البخاخ في كل زيارة وخطة عمل مكتوبة لتدهور الأعراض وتطعيم وإيقاف تدخين وتغذية وترشيد الطاقة. وعلّم الفرق بين يوم سيئ وانتكاسة ومتى يتصل. والقلق والاكتئاب شائعان وقابلان للعلاج ويتنبآن بإعادة الدخول.',
+        en: 'Self-management is what keeps gains after the programme ends: inhaler technique checked at every visit, a written action plan for worsening symptoms, vaccination, smoking cessation, nutrition and energy conservation. Teach the difference between a bad day and an exacerbation, and when to call. Anxiety and depression are common and treatable and they predict readmission. Bedside scenario: You\'re educating a patient who completed pulmonary rehabilitation about self-management. Check their inhaler technique and check they have a written action plan. Discuss the importance of distinguishing between a bad day and an exacerbation, and encourage them to seek help for anxiety or depression, emphasizing their impact on readmission risk.',
+        ar: 'الإدارة الذاتية هي ما يحفظ المكاسب بعد انتهاء البرنامج: فحص تقنية البخاخ في كل زيارة وخطة عمل مكتوبة لتدهور الأعراض وتطعيم وإيقاف تدخين وتغذية وترشيد الطاقة. وعلّم الفرق بين يوم سيئ وانتكاسة ومتى يتصل. والقلق والاكتئاب شائعان وقابلان للعلاج ويتنبآن بإعادة الدخول. سيناريو سريري: تقوم بتثقيف مريض أكمل إعادة التأهيل الرئوي حول الإدارة الذاتية. تحقق من تقنية استخدامه للاستنشاق وتأكد من وجود خطة عمل مكتوبة لديه. ناقش أهمية التمييز بين اليوم السيئ والتفاقم، وشجعه على طلب المساعدة للقلق أو الاكتئاب، مع التأكيد على تأثيرهما على خطر إعادة الدخول.',
         kp: [
           'Inhaler technique, written action plan, vaccination, smoking cessation',
           'Distinguish a bad day from an exacerbation',
@@ -5398,8 +5403,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Only lung function tests', 'Breathlessness, exercise capacity and quality of life', 'Only oxygen saturation', 'Only weight'],
         oAr: ['اختبارات وظيفة الرئة فقط', 'ضيق النفس وقدرة التمرين وجودة الحياة', 'التشبع فقط', 'الوزن فقط'],
         c: 1,
-        e: 'Benefits appear even when spirometry does not change.',
-        eAr: 'الفوائد تظهر حتى دون تغير في التنفس القياسي. فالتحمل والجودة يتحسنان أولاً.',
+        e: 'Benefits appear even when spirometry does not change. Exercise training improves skeletal muscle efficiency and gas exchange.',
+        eAr: 'الفوائد تظهر حتى دون تغير في التنفس القياسي. فالتحمل والجودة يتحسنان أولاً. التدريب يحسن كفاءة العضلات الهيكلية وتبادل الغازات.',
       },
       {
         q: 'Pursed-lip breathing helps by:',
@@ -5443,8 +5448,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Mild sweating', 'Chest pain or confusion', 'Feeling warm', 'Slight leg ache'],
         oAr: ['تعرق خفيف', 'ألم صدر أو تشوش', 'الشعور بالدفء', 'ألم ساق خفيف'],
         c: 1,
-        e: 'These suggest ischaemia or hypoxia and need assessment.',
-        eAr: 'هذه توحي بنقص إرواء أو أكسجة وتحتاج تقييماً. ولا تُفسر كخوف من التمرين.',
+        e: 'These suggest ischaemia or hypoxia and need assessment. Chest pain or confusion may indicate serious cardiac or neurological issues requiring immediate attention.',
+        eAr: 'هذه توحي بنقص إرواء أو أكسجة وتحتاج تقييماً. ولا تُفسر كخوف من التمرين. قد يشير ألم الصدر أو الارتباك إلى مشاكل قلبية أو عصبية خطيرة تتطلب اهتمامًا فوريًا.',
       },
       {
         q: 'Which is a key self-management skill?',
@@ -5452,8 +5457,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Correct inhaler technique', 'Ignoring worsening symptoms', 'Avoiding all activity', 'Stopping vaccines'],
         oAr: ['تقنية البخاخ الصحيحة', 'إغفال تفاقم الأعراض', 'تجنب كل نشاط', 'إيقاف التطعيمات'],
         c: 0,
-        e: 'Poor technique means the drug never reaches the lung.',
-        eAr: 'التقنية السيئة تعني أن الدواء لا يصل للرئة. فيُفحص الاستخدام بجهاز مساعد.',
+        e: 'Poor technique means the drug never reaches the lung. Proper inhaler use helps medication reach the lungs, improving symptom control and reducing exacerbation risk.',
+        eAr: 'التقنية السيئة تعني أن الدواء لا يصل للرئة. فيُفحص الاستخدام بجهاز مساعد. الاستخدام الصحيح للبخاخ يساعد الدواء على الوصول إلى الرئتين، مما يحسن السيطرة على الأعراض ويقلل خطر الانتكاسات.',
       },
       {
         q: 'A written action plan helps the patient to:',
@@ -5461,8 +5466,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Avoid all decisions', 'Recognise an exacerbation and act early', 'Stop all medication', 'Skip follow-up'],
         oAr: ['تجنب كل القرارات', 'التعرف على الانتكاسة والتصرف مبكراً', 'إيقاف كل دواء', 'تخطي المتابعة'],
         c: 1,
-        e: 'Early treatment of exacerbations reduces admission.',
-        eAr: 'العلاج المبكر للانتكاسات يقلل الدخول. وخطة العمل المكتوبة تسرع البدء.',
+        e: 'Early treatment of exacerbations reduces admission. A written action plan empowers patients to recognize early signs of exacerbation and initiate timely treatment.',
+        eAr: 'العلاج المبكر للانتكاسات يقلل الدخول. وخطة العمل المكتوبة تسرع البدء. خطة العمل المكتوبة تمكن المرضى من التعرف على العلامات المبكرة للانتكاسة وبدء العلاج في الوقت المناسب.',
       },
       {
         q: 'Airway clearance techniques are used to:',
@@ -5470,8 +5475,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Increase lung volume only', 'Clear secretions and reduce infection', 'Lower blood pressure', 'Improve sleep'],
         oAr: ['زيادة حجم الرئة فقط', 'إخراج الإفراز وتقليل العدوى', 'خفض الضغط', 'تحسين النوم'],
         c: 1,
-        e: 'Retained secretions cause infection and worsen obstruction.',
-        eAr: 'الإفراز المحتبس يسبب العدوى ويفاقم الانسداد. وتقنيات إزالة الإفراز جزء من الروتين.',
+        e: 'Retained secretions cause infection and worsen obstruction. Effective airway clearance reduces the risk of infection and improves lung function by removing excess mucus.',
+        eAr: 'الإفراز المحتبس يسبب العدوى ويفاقم الانسداد. وتقنيات إزالة الإفراز جزء من الروتين. التنظيف الفعال لمجرى الهواء يقلل من خطر العدوى ويحسن وظائف الرئة عن طريق إزالة المخاط الزائد.',
       },
       {
         q: 'Which factor most predicts readmission in chronic lung disease?',
@@ -5479,8 +5484,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Anxiety and depression', 'Height', 'Blood group', 'Handedness'],
         oAr: ['القلق والاكتئاب', 'الطول', 'زمرة الدم', 'اليد المفضلة'],
         c: 0,
-        e: 'Mood affects self-care, adherence and help-seeking.',
-        eAr: 'المزاج يؤثر على الرعاية الذاتية والالتزام وطلب المساعدة.',
+        e: 'Mood affects self-care, adherence and help-seeking. Anxiety and depression can lead to poor self-management, increased hospitalizations, and higher readmission rates.',
+        eAr: 'المزاج يؤثر على الرعاية الذاتية والالتزام وطلب المساعدة. القلق والاكتئاب يمكن أن يؤديان إلى سوء الإدارة الذاتية، وزيادة حالات الدخول إلى المستشفى، وارتفاع معدلات إعادة الدخول.',
       },
       {
         q: 'Pacing activity means:',
@@ -5488,8 +5493,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Doing everything at once', 'Breaking tasks into parts with rest and breathing control', 'Avoiding all tasks', 'Increasing speed'],
         oAr: ['فعل كل شيء دفعة واحدة', 'تقسيم المهام مع راحة وضبط تنفس', 'تجنب كل المهام', 'زيادة السرعة'],
         c: 1,
-        e: 'Pacing allows more activity with less breathlessness.',
-        eAr: 'تنظيم الجهد يتيح نشاطاً أكثر بضيق نفس أقل. فالتوقف للراحة قبل الإجهاد الخطر.',
+        e: 'Pacing allows more activity with less breathlessness. Breaking tasks into manageable parts with rest periods prevents overexertion and reduces the risk of fatigue.',
+        eAr: 'تنظيم الجهد يتيح نشاطاً أكثر بضيق نفس أقل. فالتوقف للراحة قبل الإجهاد الخطر. تقسيم المهام إلى أجزاء قابلة للإدارة مع فترات راحة يمنع الإجهاد المفرط ويقلل من خطر التعب.',
       },
       {
         q: 'Which is the main barrier to pulmonary rehabilitation?',
@@ -5497,8 +5502,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Lack of evidence', 'Failure to refer eligible patients', 'Cost of equipment only', 'Patient age'],
         oAr: ['قلة الأدلة', 'عدم إحالة المرضى المؤهلين', 'تكلفة المعدات فقط', 'عمر المريض'],
         c: 1,
-        e: 'Active referral by nurses and clinicians increases uptake.',
-        eAr: 'الإحالة الفعالة من الممرضين والأطباء تزيد الإقبال.',
+        e: 'Active referral by nurses and clinicians increases uptake. Failure to refer eligible patients to pulmonary rehabilitation limits their access to beneficial interventions and support.',
+        eAr: 'الإحالة الفعالة من الممرضين والأطباء تزيد الإقبال. عدم إحالة المرضى المؤهلين لإعادة التأهيل الرئوي يحد من وصولهم إلى التدخلات والدعم المفيد.',
       },
     ],
   },
@@ -5512,8 +5517,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What self-management means',
         tAr: 'ماذا تعني الإدارة الذاتية',
-        en: 'Self-management is what the person does every day between appointments: taking medicines, monitoring symptoms, choosing food, deciding when to seek help. It is not the same as compliance. People manage better when they have knowledge, skills, confidence and a plan. The nurse role shifts from instructing to coaching: asking what gets in the way and solving it together.',
-        ar: 'الإدارة الذاتية ما يفعله الشخص يومياً بين المواعيد: أخذ الأدوية ومراقبة الأعراض واختيار الطعام وتقرير متى يطلب المساعدة. وهي ليست الالتزام الأعمى. ويدير الناس أفضل عندما يملكون المعرفة والمهارات والثقة وخطة. ويتحول دور الممرض من الإرشاد إلى التدريب: السؤال عما يعوق وحل المشكلة معاً.',
+        en: 'Self-management is what the person does every day between appointments: taking medicines, monitoring symptoms, choosing food, deciding when to seek help. It is not the same as compliance. People manage better when they have knowledge, skills, confidence and a plan. The nurse role shifts from instructing to coaching: asking what gets in the way and solving it together. Bedside scenario: A patient with diabetes returns for a check-up. You notice their blood sugar log is incomplete. Instead of lecturing, you ask, \'What makes it hard to check your sugar daily?\' Together, you identify barriers and create a simpler plan. You assess their understanding, escalate concerns to the doctor if needed, and document the new plan.',
+        ar: 'الإدارة الذاتية ما يفعله الشخص يومياً بين المواعيد: أخذ الأدوية ومراقبة الأعراض واختيار الطعام وتقرير متى يطلب المساعدة. وهي ليست الالتزام الأعمى. ويدير الناس أفضل عندما يملكون المعرفة والمهارات والثقة وخطة. ويتحول دور الممرض من الإرشاد إلى التدريب: السؤال عما يعوق وحل المشكلة معاً. سيناريو سريري: يعود مريض مصاب بالسكري للفحص الدوري. تلاحظ أن سجل قياس السكر غير مكتمل. بدلًا من التوبيخ، تسأل: \'ما الذي يجعل قياس السكر يوميًا صعبًا؟\' معًا، تحددان العوائق وتضعان خطة أبسط. تقيّم فهم المريض، تصعّد المخاوف للطبيب عند الحاجة، وتوثق الخطة الجديدة.',
         kp: [
           'Daily decisions between appointments, not just compliance',
           'Knowledge, skills, confidence and a written plan',
@@ -5528,8 +5533,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Techniques that change behaviour',
         tAr: 'تقنيات تغير السلوك',
-        en: 'Motivational interviewing explores the patient own reasons for change instead of arguing for them. Ask open questions, reflect back, and summarise the patient words. Set one specific goal at a time, plan the when and where, and rehearse the obstacle. Teach-back confirms understanding, and a written plan with a phone number extends support beyond the clinic.',
-        ar: 'المقابلة التحفيزية تستكشف أسباب المريض نفسه للتغيير بدل الجدال معه. اسأل أسئلة مفتوحة واعكس الكلام ولخص كلمات المريض. وضع هدفاً محدداً واحداً في كل مرة وخطّط للوقت والمكان وتدرّب على العائق. وإعادة الشرح تؤكد الفهم وخطة مكتوبة مع رقم هاتف تمد الدعم خارج العيادة.',
+        en: 'Motivational interviewing explores the patient own reasons for change instead of arguing for them. Ask open questions, reflect back, and summarise the patient words. Set one specific goal at a time, plan the when and where, and rehearse the obstacle. Teach-back confirms understanding, and a written plan with a phone number extends support beyond the clinic. Bedside scenario: A smoker with COPD wants to quit but struggles. You use motivational interviewing: \'What would be good about quitting?\' They say, \'Breathing easier.\' You help set a goal: \'Let\'s plan to cut down this week.\' You rehearse a refusal, teach-back the plan, and give a contact number. You assess readiness, escalate if they worsen, and document the goal.',
+        ar: 'المقابلة التحفيزية تستكشف أسباب المريض نفسه للتغيير بدل الجدال معه. اسأل أسئلة مفتوحة واعكس الكلام ولخص كلمات المريض. وضع هدفاً محدداً واحداً في كل مرة وخطّط للوقت والمكان وتدرّب على العائق. وإعادة الشرح تؤكد الفهم وخطة مكتوبة مع رقم هاتف تمد الدعم خارج العيادة. سيناريو سريري: مدخن مصاب بمرض الانسداد الرئوي المزمن يرغب بالإقلاع لكنه يعاني. تستخدم المقابلة التحفيزية: \'ما الجيد في الإقلاع؟\' يجيب: \'التنفس بسهولة.\' تساعد في وضع هدف: \'لنخطط لتقليل التدخين هذا الأسبوع.\' تتدربان على الرفض، تتحقق من فهم الخطة، وتعطي رقمًا للتواصل. تقيّم الاستعداد، تصعّد إذا ساءت حالته، وتوثق الهدف.',
         kp: [
           'Motivational interviewing explores the patient own reasons',
           'One specific goal at a time with a plan and rehearsal',
@@ -5544,8 +5549,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Health literacy and access',
         tAr: 'محو الأمية الصحية والوصول',
-        en: 'Low health literacy is common and hidden: patients may not read well, may not ask, and may nod politely. Use plain words, pictures, demonstration and repetition. Check numeracy for insulin and inhaler doses. Consider cost: a drug the patient cannot afford is a drug they will not take. Ask about transport, work shifts, caring duties and housing before writing a plan that cannot be followed.',
-        ar: 'ضعف محو الأمية الصحية شائع وخفيف الظهور: قد لا يقرأ المرضى جيداً ولا يسألون ويوافقون بأدب. استخدم كلمات بسيطة وصوراً وعرضاً عملياً وتكراراً. وتحقق من مهارة الحساب لجرعات الإنسولين والبخاخ. وضع التكلفة في الحسبان: الدواء الذي لا يستطيع المريض تحمله لن يأخذه. واسأل عن الانتقال والورديات وأعباء الرعاية والسكن قبل كتابة خطة لا يمكن اتباعها.',
+        en: 'Low health literacy is common and hidden: patients may not read well, may not ask, and may nod politely. Use plain words, pictures, demonstration and repetition. Check numeracy for insulin and inhaler doses. Consider cost: a drug the patient cannot afford is a drug they will not take. Ask about transport, work shifts, caring duties and housing before writing a plan that cannot be followed. Bedside scenario: A patient with asthma misses doses. You use pictures to explain inhaler use and ask, \'Can you show me how you use it?\' You discover they struggle with numbers. You simplify instructions, check transport access, and ask about costs. You assess symptoms, escalate if breathing worsens, and document the adjusted plan.',
+        ar: 'ضعف محو الأمية الصحية شائع وخفيف الظهور: قد لا يقرأ المرضى جيداً ولا يسألون ويوافقون بأدب. استخدم كلمات بسيطة وصوراً وعرضاً عملياً وتكراراً. وتحقق من مهارة الحساب لجرعات الإنسولين والبخاخ. وضع التكلفة في الحسبان: الدواء الذي لا يستطيع المريض تحمله لن يأخذه. واسأل عن الانتقال والورديات وأعباء الرعاية والسكن قبل كتابة خطة لا يمكن اتباعها. سيناريو سريري: مريض مصاب بالربو يفوّت الجرعات. تستخدم الصور لشرح استخدام البخاخ وتسأل: \'هل يمكنك أن تظهر لي كيف تستخدمه؟\' تكتشف صعوبة في فهم الأرقام. تبسط التعليمات، تتحقق من وسائل النقل، وتسأل عن التكاليف. تقيّم الأعراض، تصعّد إذا ساء التنفس، وتوثق الخطة المعدلة.',
         kp: [
           'Plain words, pictures, demonstration and repetition',
           'Check numeracy for insulin and inhalers',
@@ -5560,8 +5565,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Support that lasts',
         tAr: 'دعم يستمر',
-        en: 'Group programmes, peer support and community health workers extend contact and reduce isolation. Digital reminders help some and burden others; ask before prescribing an app. Schedule follow-up early after any change, because the first weeks decide whether the plan survives. Review goals at each contact and retire the ones that no longer fit.',
-        ar: 'البرامج الجماعية ودعم الأقران والعاملون الصحيون المجتمعيون تمد التواصل وتقلل العزلة. والتذكيرات الرقمية تفيد بعضاً وتثقل على آخرين فاسأل قبل وصف تطبيق. واجدول متابعة مبكرة بعد أي تغيير لأن الأسابيع الأولى تقرر بقاء الخطة. وراجع الأهداف في كل تواصل وأوقف ما لم يعد مناسباً.',
+        en: 'Group programmes, peer support and community health workers extend contact and reduce isolation. Digital reminders help some and burden others; ask before prescribing an app. Schedule follow-up early after any change, because the first weeks decide whether the plan survives. Review goals at each contact and retire the ones that no longer fit. Bedside scenario: A patient with heart failure feels isolated and is missing daily weights. You suggest a support group, ask what reminder would help, and agree phone calls because they prefer them. You keep the weight and fluid plan, simplify how they record it, review breathlessness and swelling, and document the updated plan.',
+        ar: 'البرامج الجماعية ودعم الأقران والعاملون الصحيون المجتمعيون تمد التواصل وتقلل العزلة. والتذكيرات الرقمية تفيد بعضاً وتثقل على آخرين فاسأل قبل وصف تطبيق. واجدول متابعة مبكرة بعد أي تغيير لأن الأسابيع الأولى تقرر بقاء الخطة. وراجع الأهداف في كل تواصل وأوقف ما لم يعد مناسباً. سيناريو سريري: مريض بقصور القلب يشعر بالعزلة ويفوّت الوزن اليومي. تقترح مجموعة دعم، وتسأله عن التذكير الذي يساعده، وتتفقان على المكالمات الهاتفية لأنه يفضلها. تبقي خطة الوزن والسوائل، وتبسط طريقة تسجيلها، وتراجع ضيق التنفس والتورم، وتوثق الخطة المحدثة.',
         kp: [
           'Group programmes, peer support and community workers extend reach',
           'Ask before recommending digital tools',
@@ -5608,8 +5613,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Test intelligence', 'Confirm the patient understood by explaining in their own words', 'Save time', 'Document attendance'],
         oAr: ['اختبار الذكاء', 'تأكيد فهم المريض بشرحه بكلماته', 'توفير الوقت', 'توثيق الحضور'],
         c: 1,
-        e: 'It reveals gaps that a nod hides.',
-        eAr: 'يكشف الثغرات التي يخفيها الإيماء بالرأس. فيُطلب من المريض إعادة الشرح بكلماته.',
+        e: 'It reveals gaps that a nod hides. Teach-back supports patient comprehension, reducing misunderstandings and improving adherence to treatment plans.',
+        eAr: 'يكشف الثغرات التي يخفيها الإيماء بالرأس. فيُطلب من المريض إعادة الشرح بكلماته. التعليم بالشرح يعزز فهم المريض، ويقلل من سوء الفهم، ويحسن الالتزام بخطط العلاج.',
       },
       {
         q: 'Which factor most often makes a care plan impossible to follow?',
@@ -5617,8 +5622,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Cost, transport and work shifts', 'The patient handwriting', 'The clinic colour scheme', 'The brand of scales'],
         oAr: ['التكلفة والانتقال والورديات', 'خط يد المريض', 'ألوان العيادة', 'ماركة الميزان'],
         c: 0,
-        e: 'Practical barriers are the commonest reason plans fail.',
-        eAr: 'العوائق العملية أكثر أسباب فشل الخطط شيوعاً. فالكلفة والمواصلات تُسأل عنها صراحة.',
+        e: 'Practical barriers are the commonest reason plans fail. Cost, transport and work shifts are practical barriers that directly impact a patient\'s ability to follow a care plan.',
+        eAr: 'العوائق العملية أكثر أسباب فشل الخطط شيوعاً. فالكلفة والمواصلات تُسأل عنها صراحة. الكلفة والمواصلات ودوامات العمل عوائق عملية تؤثر مباشرة على قدرة المريض على اتباع الخطة العلاجية.',
       },
       {
         q: 'Low health literacy may present as:',
@@ -5626,8 +5631,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Asking many questions', 'Agreeing politely without understanding', 'Refusing all care', 'Reading leaflets carefully'],
         oAr: ['طرح أسئلة كثيرة', 'الموافقة بأدب دون فهم', 'رفض كل رعاية', 'قراءة المنشورات بعناية'],
         c: 1,
-        e: 'Silent agreement is common and needs gentle checking.',
-        eAr: 'الموافقة الصامتة شائعة وتحتاج تحققاً لطيفاً. فالإيماء قد يعني عدم الفهم.',
+        e: 'Silent agreement is common and needs gentle checking. Patients with low health literacy may agree politely to avoid embarrassment, even if they do not understand the instructions.',
+        eAr: 'الموافقة الصامتة شائعة وتحتاج تحققاً لطيفاً. فالإيماء قد يعني عدم الفهم. قد يوافق المرضى ذوو الثقافة الصحية المنخفضة بلطف لتجنب الإحراج، حتى لو لم يفهموا التعليمات.',
       },
       {
         q: 'Which teaching method suits a patient with limited literacy?',
@@ -5635,8 +5640,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['A long written leaflet', 'Demonstration, pictures and repetition', 'Technical terms', 'A website link only'],
         oAr: ['منشور مكتوب طويل', 'العرض العملي والصور والتكرار', 'مصطلحات فنية', 'رابط موقع فقط'],
         c: 1,
-        e: 'Multi-modal teaching works regardless of reading ability.',
-        eAr: 'التعليم متعدد الوسائط يعمل بصرف النظر عن القدرة على القراءة.',
+        e: 'Multi-modal teaching works regardless of reading ability. Demonstration, pictures, and repetition support understanding regardless of reading ability, making it ideal for limited literacy.',
+        eAr: 'التعليم متعدد الوسائط يعمل بصرف النظر عن القدرة على القراءة. الشرح العملي والصور والتكرار تدعم الفهم بغض النظر عن القدرة على القراءة، مما يجعلها مثالية لمحدودي الثقافة.',
       },
       {
         q: 'Why check numeracy for insulin dosing?',
@@ -5644,8 +5649,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['To grade the patient', 'Because calculation errors cause dangerous hypoglycaemia or hyperglycaemia', 'To decide the insulin type', 'It is not needed'],
         oAr: ['لتصنيف المريض', 'لأن أخطاء الحساب تسبب نقص سكر أو فرط سكر خطيراً', 'لتحديد نوع الإنسولين', 'غير مطلوب'],
         c: 1,
-        e: 'Dosing requires arithmetic, and errors can be fatal.',
-        eAr: 'الجرعة تحتاج حساباً والأخطاء قد تكون قاتلة. فيُستخدم جدول أو صيدلي للتحقق.',
+        e: 'Dosing requires arithmetic, and errors can be fatal. Insulin dosing requires precise calculations, and even small errors can lead to severe hypoglycaemia or hyperglycaemia.',
+        eAr: 'الجرعة تحتاج حساباً والأخطاء قد تكون قاتلة. فيُستخدم جدول أو صيدلي للتحقق. جرعة الإنسولين تتطلب حسابات دقيقة، وحتى الأخطاء الصغيرة قد تؤدي إلى نقص سكر الدم أو ارتفاعه الشديد.',
       },
       {
         q: 'Peer support programmes help by:',
@@ -5653,8 +5658,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Replacing clinical care', 'Reducing isolation and sharing practical strategies', 'Reducing medication', 'Avoiding follow-up'],
         oAr: ['استبدال الرعاية الإكلينيكية', 'تقليل العزلة ومشاركة استراتيجيات عملية', 'تقليل الدواء', 'تجنب المتابعة'],
         c: 1,
-        e: 'Lived experience adds credibility and sustained contact.',
-        eAr: 'التجربة الحياتية تضيف مصداقية وتواصلاً مستمراً.',
+        e: 'Lived experience adds credibility and sustained contact. Peer support reduces isolation by providing emotional support and practical strategies from someone with shared experiences.',
+        eAr: 'التجربة الحياتية تضيف مصداقية وتواصلاً مستمراً. الدعم من الأقران يقلل العزلة من خلال تقديم الدعم العاطفي والاستراتيجيات العملية من شخص لديه تجارب مشتركة.',
       },
       {
         q: 'Follow-up should be scheduled:',
@@ -5662,8 +5667,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Only annually', 'Early after any change in the plan', 'Only if the patient asks', 'After a year'],
         oAr: ['سنوياً فقط', 'مبكراً بعد أي تغيير في الخطة', 'فقط إن طلب المريض', 'بعد سنة'],
         c: 1,
-        e: 'Early contact catches problems while they are small.',
-        eAr: 'التواصل المبكر يكشف المشكلات وهي صغيرة. والمكالمة المبكرة تقلل دخول الطوارئ.',
+        e: 'Early contact catches problems while they are small. Early follow-up after changes allows for quick identification and resolution of issues before they escalate.',
+        eAr: 'التواصل المبكر يكشف المشكلات وهي صغيرة. والمكالمة المبكرة تقلل دخول الطوارئ. المتابعة المبكرة بعد التغييرات تسمح بالتعرف السريع على المشكلات وحلها قبل تفاقمها.',
       },
       {
         q: 'A patient cannot afford a prescribed medicine. The nurse should:',
@@ -5671,8 +5676,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Ignore it', 'Discuss cost openly and explore alternatives with the prescriber', 'Tell them to borrow money', 'Stop the drug without telling anyone'],
         oAr: ['إغفاله', 'مناقشة التكلفة بصراحة واستكشاف بدائل مع الواصف', 'القول بالاقتراض', 'إيقاف الدواء دون إبلاغ'],
         c: 1,
-        e: 'An unaffordable drug is an untreated condition.',
-        eAr: 'الدواء غير المحتمل يعني مرضاً غير معالج. فتُسأل الكلفة قبل الخروج.',
+        e: 'An unaffordable drug is an untreated condition. Discussing cost openly allows for finding affordable alternatives, ensuring the patient receives necessary treatment.',
+        eAr: 'الدواء غير المحتمل يعني مرضاً غير معالج. فتُسأل الكلفة قبل الخروج. مناقشة الكلفة بصراحة تسمح بإيجاد بدائل ميسورة، مما يدعم حصول المريض على العلاج اللازم.',
       },
       {
         q: 'Which digital support should be recommended?',
@@ -5680,8 +5685,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Any popular app', 'One the patient agrees to and can use', 'The most expensive device', 'None ever'],
         oAr: ['أي تطبيق شائع', 'ما يوافق عليه المريض ويستطيع استخدامه', 'أغلى جهاز', 'لا شيء أبداً'],
         c: 1,
-        e: 'Tools only help if they fit the person daily life.',
-        eAr: 'الأدوات تفيد فقط إن ناسبت حياة الشخص. فالخطة المكتوبة لمن لا يقرأ لا تفيد.',
+        e: 'Tools only help if they fit the person daily life. Recommending a tool the patient agrees to and can use supports adherence and effectiveness in their daily life.',
+        eAr: 'الأدوات تفيد فقط إن ناسبت حياة الشخص. فالخطة المكتوبة لمن لا يقرأ لا تفيد. التوصية بأداة يوافق عليها المريض ويستطيع استخدامها تدعم الالتزام والفعالية في حياته اليومية.',
       },
     ],
   },
@@ -5695,8 +5700,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The daily work',
         tAr: 'العمل اليومي',
-        en: 'Diabetes self-management is a daily job: medicines or insulin, glucose monitoring, food choices, activity, foot checks and knowing what to do when ill. Targets are individualised; older people with frailty may have higher targets to avoid hypoglycaemia. The nurse teaches skills, not just facts, and checks technique by watching the patient do it.',
-        ar: 'الإدارة الذاتية للسكري عمل يومي: أدوية أو إنسولين ومراقبة الغلوكوز واختيارات الطعام والنشاط وفحص القدمين ومعرفة ما يُفعل عند المرض. والأهداف تُخصص؛ فقد يكون للمسنين الهشين أهداف أعلى لتفادي نقص السكر. ويعلّم الممرض مهارات لا معلومات فقط ويتحقق من التقنية بمشاهدة المريض ينفذها.',
+        en: 'Diabetes self-management is a daily job: medicines or insulin, glucose monitoring, food choices, activity, foot checks and knowing what to do when ill. Targets are individualised; older people with frailty may have higher targets to avoid hypoglycaemia. The nurse teaches skills, not just facts, and checks technique by watching the patient do it. Bedside scenario: You notice a resident with diabetes struggling to manage their glucose levels. You observe their insulin injection technique, noticing they\'re not rotating sites properly. You assess their understanding of individualized targets, especially since they\'re frail and at higher risk of hypoglycemia. You escalate concerns to the healthcare team, document your findings, and teach the resident proper injection techniques, emphasizing the importance of site rotation and personalized targets.',
+        ar: 'الإدارة الذاتية للسكري عمل يومي: أدوية أو إنسولين ومراقبة الغلوكوز واختيارات الطعام والنشاط وفحص القدمين ومعرفة ما يُفعل عند المرض. والأهداف تُخصص؛ فقد يكون للمسنين الهشين أهداف أعلى لتفادي نقص السكر. ويعلّم الممرض مهارات لا معلومات فقط ويتحقق من التقنية بمشاهدة المريض ينفذها. سيناريو سريري: تلاحظ أن أحد المقيمين المصابين بمرض السكري يعاني من صعوبة في التحكم بمستويات الجلوكوز. تراقب تقنية حقن الأنسولين الخاصة به، وتلاحظ أنه لا يغير مواقع الحقن بشكل صحيح. تقيم فهمه للأهداف الفردية، خاصةً أنه يعاني من الهشاشة ويواجه خطرًا أكبر للإصابة بنقص السكر في الدم. تصعد المخاوف إلى الفريق الطبي، توثق ملاحظاتك، وتعلم المقيم تقنيات الحقن الصحيحة، مع التركيز على أهمية تغيير مواقع الحقن والأهداف الشخصية.',
         kp: [
           'Medicines, monitoring, food, activity, foot checks, sick-day rules',
           'Targets are individualised; higher in frail older people',
@@ -5711,8 +5716,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Hypoglycaemia',
         tAr: 'نقص السكر',
-        en: 'Hypoglycaemia below 4 mmol/L causes sweating, tremor, hunger, palpitations, confusion and, if untreated, seizures and coma. Treat with 15 to 20 grams of fast carbohydrate, recheck in 15 minutes and repeat if still low, then give a longer-acting carbohydrate. If the patient cannot swallow, use glucagon or intravenous glucose. Teach the patient to carry glucose and to tell others.',
-        ar: 'نقص السكر تحت 4 مليمول/ل يسبب تعرقاً ورجفة وجوعاً وخفقاناً وتشوشاً وإن لم يُعالج اختلاجاً وغيبوبة. عالج بـ15-20 غراماً من الكربوهيدرات السريعة وأعد الفحص بعد 15 دقيقة وكرر إن بقي منخفضاً ثم أعطِ كربوهيدرات أبطأ. وإن لم يستطع البلع استخدم الغلوكاغون أو الغلوكوز الوريدي. وعلّم المريض حمل الغلوكوز وإخبار الآخرين.',
+        en: 'Hypoglycaemia below 4 mmol/L causes sweating, tremor, hunger, palpitations, confusion and, if untreated, seizures and coma. Treat with 15 to 20 grams of fast carbohydrate, recheck in 15 minutes and repeat if still low, then give a longer-acting carbohydrate. If the patient cannot swallow, use glucagon or intravenous glucose. Teach the patient to carry glucose and to tell others. Bedside scenario: A resident with diabetes becomes confused and sweaty after missing a meal, and their glucose is low. You check whether they can swallow safely: if they can, you give fast-acting carbohydrate and recheck; if swallowing is unsafe, you call for help and follow the prescribed emergency protocol. You document the episode and review meal and medicine timing with the team.',
+        ar: 'نقص السكر تحت 4 مليمول/ل يسبب تعرقاً ورجفة وجوعاً وخفقاناً وتشوشاً وإن لم يُعالج اختلاجاً وغيبوبة. عالج بـ15-20 غراماً من الكربوهيدرات السريعة وأعد الفحص بعد 15 دقيقة وكرر إن بقي منخفضاً ثم أعطِ كربوهيدرات أبطأ. وإن لم يستطع البلع استخدم الغلوكاغون أو الغلوكوز الوريدي. وعلّم المريض حمل الغلوكوز وإخبار الآخرين. سيناريو سريري: يصبح مقيم مصاب بالسكري مرتبكاً ومتعرقاً بعد تفويت وجبة، وجلوكوزه منخفض. تتحقق مما إذا كان يستطيع البلع بأمان: إن استطاع تعطيه كربوهيدرات سريعة المفعول وتعيد القياس، وإن كان البلع غير آمن تطلب المساعدة وتتبع بروتوكول الطوارئ الموصوف. توثق الحادثة وتراجع توقيت الوجبات والأدوية مع الفريق.',
         kp: [
           'Under 4 mmol/L: sweating, tremor, confusion, seizures',
           '15-20 g fast carbohydrate, recheck at 15 minutes, then longer-acting carbohydrate',
@@ -5727,8 +5732,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Sick-day rules and feet',
         tAr: 'قواعد يوم المرض والقدمان',
-        en: 'Illness raises glucose even when eating less. Never stop insulin during illness; check glucose more often, keep fluids, and know when to call. Steroids, infection and dehydration all push glucose up. Check feet daily for cuts, blisters, redness and nail problems, and never walk barefoot. Teach that a foot wound needs urgent review, because neuropathy hides early damage.',
-        ar: 'المرض يرفع الغلوكوز حتى مع قلة الأكل. لا توقف الإنسولين أثناء المرض أبداً وافحص الغلوكوز أكثر وحافظ على السوائل واعرف متى تتصل. والستيرويدات والعدوى والجفاف كلها ترفع الغلوكوز. وافحص القدمين يومياً بحثاً عن جروح وفقاعات واحمرار ومشكلات أظافر ولا تمشِ حافياً. وعلّم أن جرح القدم يحتاج مراجعة عاجلة لأن الاعتلال العصبي يخفي الضرر المبكر.',
+        en: 'Illness raises glucose even when eating less. Never stop insulin during illness; check glucose more often, keep fluids, and know when to call. Steroids, infection and dehydration all push glucose up. Check feet daily for cuts, blisters, redness and nail problems, and never walk barefoot. Teach that a foot wound needs urgent review, because neuropathy hides early damage. Bedside scenario: You assess a resident with diabetes who has a fever and decreased appetite. You notice they\'ve stopped taking insulin due to reduced food intake. You escalate concerns to the healthcare team, emphasizing the risk of diabetic ketoacidosis. You document your findings, teach the resident about sick-day rules, and coordinate with the team to adjust their insulin regimen and check adequate fluid intake.',
+        ar: 'المرض يرفع الغلوكوز حتى مع قلة الأكل. لا توقف الإنسولين أثناء المرض أبداً وافحص الغلوكوز أكثر وحافظ على السوائل واعرف متى تتصل. والستيرويدات والعدوى والجفاف كلها ترفع الغلوكوز. وافحص القدمين يومياً بحثاً عن جروح وفقاعات واحمرار ومشكلات أظافر ولا تمشِ حافياً. وعلّم أن جرح القدم يحتاج مراجعة عاجلة لأن الاعتلال العصبي يخفي الضرر المبكر. سيناريو سريري: تقيم أحد المقيمين المصابين بمرض السكري يعاني من الحمى وفقدان الشهية. تلاحظ أنه توقف عن أخذ الأنسولين بسبب انخفاض تناول الطعام. تصعد المخاوف إلى الفريق الطبي، مؤكدًا على خطر الحماض الكيتوني السكري. توثق ملاحظاتك، تعلم المقيم حول قواعد أيام المرض، وتنسق مع الفريق لتعديل نظام الأنسولين ودعم تناول السوائل الكافية.',
         kp: [
           'Never stop insulin when ill; monitor more often and keep fluids',
           'Daily foot checks; never walk barefoot',
@@ -5743,8 +5748,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Long-term prevention and support',
         tAr: 'الوقاية طويلة المدى والدعم',
-        en: 'Control of glucose, blood pressure and lipids prevents microvascular and macrovascular complications. Annual eye, kidney and foot screening detects problems early. Address weight, smoking and activity with realistic goals. Diabetes distress and depression are common and reduce self-care; ask about them. Cultural and religious food practices, fasting and family cooking all shape the plan.',
-        ar: 'ضبط الغلوكوز والضغط والدهون يمنع المضاعفات الدقيقة والكبيرة. والفحص السنوي للعين والكلى والقدم يكشف المشكلات مبكراً. وعالج الوزن والتدخين والنشاط بأهداف واقعية. وضيق السكري والاكتئاب شائعان ويقللان الرعاية الذاتية فاسأل عنهما. والممارسات الغذائية الثقافية والدينية والصيام وطبخ الأسرة كلها تشكل الخطة.',
+        en: 'Control of glucose, blood pressure and lipids prevents microvascular and macrovascular complications. Annual eye, kidney and foot screening detects problems early. Address weight, smoking and activity with realistic goals. Diabetes distress and depression are common and reduce self-care; ask about them. Cultural and religious food practices, fasting and family cooking all shape the plan. Bedside scenario: During a routine assessment, you notice a resident with diabetes has missed their annual eye screening. You assess their glucose control and blood pressure, finding them poorly managed. You escalate concerns to the healthcare team, document your findings, and teach the resident about the importance of regular screenings and long-term prevention. You also address their cultural food practices, offering support to integrate them into their diabetes management plan.',
+        ar: 'ضبط الغلوكوز والضغط والدهون يمنع المضاعفات الدقيقة والكبيرة. والفحص السنوي للعين والكلى والقدم يكشف المشكلات مبكراً. وعالج الوزن والتدخين والنشاط بأهداف واقعية. وضيق السكري والاكتئاب شائعان ويقللان الرعاية الذاتية فاسأل عنهما. والممارسات الغذائية الثقافية والدينية والصيام وطبخ الأسرة كلها تشكل الخطة. سيناريو سريري: أثناء تقييم روتيني، تلاحظ أن أحد المقيمين المصابين بمرض السكري فاتته الفحوصات السنوية للعين. تقيم التحكم في الجلوكوز وضغط الدم، وتجدهما غير منتظمين. تصعد المخاوف إلى الفريق الطبي، توثق ملاحظاتك، وتعلم المقيم حول أهمية الفحوصات المنتظمة والوقاية طويلة المدى. كما تتناول الممارسات الغذائية الثقافية، وتقدم الدعم لدمجها في خطة إدارة السكري الخاصة به.',
         kp: [
           'Glucose, blood pressure and lipid control prevent complications',
           'Annual eye, kidney and foot screening',
@@ -5764,8 +5769,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['10 mmol/L', '7 mmol/L', '4 mmol/L', '2 mmol/L'],
         oAr: ['10 مليمول/ل', '7 مليمول/ل', '4 مليمول/ل', '2 مليمول/ل'],
         c: 2,
-        e: 'Below 4 mmol/L needs immediate treatment.',
-        eAr: 'تحت 4 مليمول/ل يحتاج علاجاً فورياً. ولا يُنتظر ظهور الأعراض قبل التصحيح.',
+        e: 'Below 4 mmol/L needs immediate treatment. Levels below 4 mmol/L are a widely accepted threshold for clinical hypoglycaemia.',
+        eAr: 'تحت 4 مليمول/ل يحتاج علاجاً فورياً. ولا يُنتظر ظهور الأعراض قبل التصحيح. المستوى تحت 4 مليمول/ل عتبة معتمدة سريرياً لنقص السكر.',
       },
       {
         q: 'Which is a sign of hypoglycaemia?',
@@ -5773,8 +5778,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Sweating and tremor', 'Polyuria', 'Thirst', 'Blurred vision for weeks'],
         oAr: ['تعرق ورجفة', 'كثرة بول', 'عطش', 'تشوش رؤية لأسابيع'],
         c: 0,
-        e: 'Adrenergic symptoms appear early and are a warning.',
-        eAr: 'الأعراض الأدرينالية تظهر مبكراً وهي إنذار. ومن يتناول حاصرات بيتا قد لا يشعر بها.',
+        e: 'Adrenergic symptoms appear early and are a warning. Sweating and tremor are classic adrenergic responses to low glucose.',
+        eAr: 'الأعراض الأدرينالية تظهر مبكراً وهي إنذار. ومن يتناول حاصرات بيتا قد لا يشعر بها. التعرق والرعشة استجابة أدرينالية كلاسيكية لانخفاض الغلوكوز.',
       },
       {
         q: 'Initial treatment of a conscious hypoglycaemic patient is:',
@@ -5791,8 +5796,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Oral glucose', 'Glucagon or intravenous glucose', 'Insulin', 'Nothing by mouth and wait'],
         oAr: ['غلوكوز فموي', 'غلوكاغون أو غلوكوز وريدياً', 'إنسولين', 'لا شيء فموياً والانتظار'],
         c: 1,
-        e: 'An unconscious patient cannot swallow safely.',
-        eAr: 'فاقد الوعي لا يستطيع البلع بأمان. فالغلوكاجون أو الجلوكوز الوريدي هو الطريق.',
+        e: 'An unconscious patient cannot swallow safely. Glucagon stimulates glycogen breakdown while intravenous glucose acts immediately.',
+        eAr: 'فاقد الوعي لا يستطيع البلع بأمان. فالغلوكاجون أو الجلوكوز الوريدي هو الطريق. الغلوكاجون يحفز تحلل الغلايكوجين والجلوكوز الوريدي يعمل فورياً.',
       },
       {
         q: 'During acute illness a patient on insulin should:',
@@ -5800,8 +5805,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Stop insulin', 'Continue insulin and monitor glucose more often', 'Double all doses', 'Stop eating and drinking'],
         oAr: ['إيقاف الإنسولين', 'الاستمرار بالإنسولين ومراقبة الغلوكوز أكثر', 'مضاعفة كل الجرعات', 'إيقاف الأكل والشرب'],
         c: 1,
-        e: 'Illness raises glucose; stopping insulin risks ketoacidosis.',
-        eAr: 'المرض يرفع الغلوكوز وإيقاف الإنسولين يخاطر بالحماض الكيتوني.',
+        e: 'Illness raises glucose; stopping insulin risks ketoacidosis. Stress hyperglycaemia during illness requires continued insulin titration.',
+        eAr: 'المرض يرفع الغلوكوز وإيقاف الإنسولين يخاطر بالحماض الكيتوني. فرط سكر التوتر بالمرض يتطلب مواصلة تعديل الإنسولين.',
       },
       {
         q: 'Which foot care instruction is correct?',
@@ -5818,8 +5823,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Advise waiting a month', 'Arrange urgent review and offloading', 'Recommend walking more', 'Apply a tight bandage'],
         oAr: ['نصح الانتظار شهراً', 'ترتيب مراجعة عاجلة وإزالة الحمل', 'نصح المشي أكثر', 'تطبيق ضماد محكم'],
         c: 1,
-        e: 'Early specialist care prevents amputation.',
-        eAr: 'الرعاية المختصة المبكرة تمنع البتر. وتقييم التروية والقدم يومياً شرط لذلك.',
+        e: 'Early specialist care prevents amputation. Offloading reduces pressure on the ulcer to promote healing.',
+        eAr: 'الرعاية المختصة المبكرة تمنع البتر. وتقييم التروية والقدم يومياً شرط لذلك. تخفيف الضغط عن القرحة يعزز الالتئام.',
       },
       {
         q: 'Why may an older frail patient have a higher glucose target?',
@@ -5836,8 +5841,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Eye, kidney and foot assessment', 'Chest X-ray', 'Brain MRI', 'Bone density only'],
         oAr: ['تقييم العين والكلى والقدم', 'صورة صدر', 'رنين دماغ', 'كثافة عظم فقط'],
         c: 0,
-        e: 'These detect complications when treatment still helps.',
-        eAr: 'هذه تكشف المضاعفات حين لا يزال العلاج مفيداً.',
+        e: 'These detect complications when treatment still helps. Retinopathy, nephropathy and neuropathy are diabetes-specific complications.',
+        eAr: 'هذه تكشف المضاعفات حين لا يزال العلاج مفيداً. اعتلال الشبكية والكلى والأعصاب مضاعفات خاصة بالسكري.',
       },
       {
         q: 'Inhaled or injectable technique should be checked by:',
@@ -5845,8 +5850,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Asking if they know how', 'Watching the patient demonstrate it', 'Reading the leaflet together', 'Assuming it is fine'],
         oAr: ['السؤال هل يعرفون', 'مشاهدة المريض ينفذها', 'قراءة المنشور معاً', 'افتراض أنها سليمة'],
         c: 1,
-        e: 'Observation reveals errors that questions miss.',
-        eAr: 'الملاحظة تكشف أخطاء تفوتها الأسئلة. فمشاهدة الحقن تكشف خطأ التقنية.',
+        e: 'Observation reveals errors that questions miss. Direct observation supports correct technique for inhalers and injections.',
+        eAr: 'الملاحظة تكشف أخطاء تفوتها الأسئلة. فمشاهدة الحقن تكشف خطأ التقنية. الملاحظة المباشرة تدعم تقنية صحيحة للاستنشاق والحقن.',
       },
       {
         q: 'Which factor can raise glucose during hospital admission?',
@@ -5878,8 +5883,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The first days after joint replacement',
         tAr: 'الأيام الأولى بعد استبدال المفصل',
-        en: 'After hip or knee replacement the priorities are safe mobility, pain control, wound care and clot prevention. Stand and walk on the first day where the protocol allows, with the correct aid and technique. Follow the surgical precautions for the approach used: posterior hip precautions limit flexion beyond 90 degrees, crossing the legs and internal rotation, while anterior approaches have fewer restrictions.',
-        ar: 'بعد استبدال الورك أو الركبة تكون الأولويات حركة آمنة وضبط الألم ورعاية الجرح ومنع الجلطات. وقف وامشِ في اليوم الأول حيث يسمح البروتوكول بالمعين والتقنية الصحيحة. واتبع احتياطات الجراحة للطريق المستخدم: فاحتياطات الورك الخلفي تحد ثني أكثر من 90 درجة وتشابك الساقين والدوران الداخلي، والطرق الأمامية أقل قيوداً.',
+        en: 'After hip or knee replacement the priorities are safe mobility, pain control, wound care and clot prevention. Stand and walk on the first day where the protocol allows, with the correct aid and technique. Follow the surgical precautions for the approach used: posterior hip precautions limit flexion beyond 90 degrees, crossing the legs and internal rotation, while anterior approaches have fewer restrictions. Bedside scenario: You assess a post-op hip replacement patient on day one. You check safe mobility by using a walker and teach the correct technique. You remind them of the hip precautions the surgical and therapy teams prescribed for their approach, such as avoiding leg crossing and deep flexion if instructed, before documenting your assessment and escalating any concerns.',
+        ar: 'بعد استبدال الورك أو الركبة تكون الأولويات حركة آمنة وضبط الألم ورعاية الجرح ومنع الجلطات. وقف وامشِ في اليوم الأول حيث يسمح البروتوكول بالمعين والتقنية الصحيحة. واتبع احتياطات الجراحة للطريق المستخدم: فاحتياطات الورك الخلفي تحد ثني أكثر من 90 درجة وتشابك الساقين والدوران الداخلي، والطرق الأمامية أقل قيوداً. سيناريو سريري: تقييم مريض بعد عملية استبدال مفصل الورك في اليوم الأول. التحقق من الحركة الآمنة باستخدام المشاية وتعليم التقنية الصحيحة. تذكير المريض باحتياطات الورك التي وصفها الفريق الجراحي والعلاجي، مثل تجنب تقاطع الساقين والثني العميق إذا تم توجيهه، قبل توثيق التقييم وتصعيد أي مخاوف.',
         kp: [
           'Mobility, analgesia, wound care and clot prevention',
           'Mobilise day one with the right aid and technique',
@@ -5894,8 +5899,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Pain, swelling and exercises',
         tAr: 'الألم والتورم والتمارين',
-        en: 'Pain and swelling limit progress, so treat both: regular multimodal analgesia, ice, elevation and compression as prescribed. Teach the prescribed exercises and do them several times a day: ankle pumps, quadriceps and gluteal sets, straight-leg raises and, after knee replacement, knee flexion and extension. Progress walking distance daily. Do not allow the patient to avoid exercise because of discomfort; stiffness is harder to fix later than pain now.',
-        ar: 'الألم والتورم يحدان التقدم فعالج كليهما: تسكين متعدد الوسائل منتظم وثلج ورفع وضغط حسب الوصف. وعلّم التمارين الموصوفة ونفذها عدة مرات يومياً: تمارين الكاحل والرباعية والألوية ورفع الساق المستقيم وبعد استبدال الركبة ثني وبسط الركبة. وتقدم مسافة المشي يومياً. ولا تدع المريض يتجنب التمرين بسبب الانزعاج فالتصلب أصعب علاجاً لاحقاً من الألم الآن.',
+        en: 'Pain and swelling limit progress, so treat both: regular multimodal analgesia, ice, elevation and compression as prescribed. Teach the prescribed exercises and do them several times a day: ankle pumps, quadriceps and gluteal sets, straight-leg raises and, after knee replacement, knee flexion and extension. Progress walking distance daily. Do not allow the patient to avoid exercise because of discomfort; stiffness is harder to fix later than pain now. Bedside scenario: You notice a knee replacement patient avoiding exercises due to discomfort. You explain stiffness risks and demonstrate elevation and, if prescribed and sensation is intact, ice with a barrier and skin checks. You assist with ankle pumps and straight-leg raises, checking correct form, before documenting progress and escalating pain management needs.',
+        ar: 'الألم والتورم يحدان التقدم فعالج كليهما: تسكين متعدد الوسائل منتظم وثلج ورفع وضغط حسب الوصف. وعلّم التمارين الموصوفة ونفذها عدة مرات يومياً: تمارين الكاحل والرباعية والألوية ورفع الساق المستقيم وبعد استبدال الركبة ثني وبسط الركبة. وتقدم مسافة المشي يومياً. ولا تدع المريض يتجنب التمرين بسبب الانزعاج فالتصلب أصعب علاجاً لاحقاً من الألم الآن. سيناريو سريري: ملاحظة مريض بعد عملية استبدال الركبة يتجنب التمارين بسبب عدم الراحة. شرح مخاطر التصلب وبيان كيفية الارتفاع، وإذا تم وصفه وكانت الإحساس سليمًا، استخدام الثلج مع حاجز وفحص الجلد. المساعدة في تمارين ضخ الكاحل ورفع الساق المستقيمة، مع التحقق من الشكل الصحيح، قبل توثيق التقدم وتصعيد احتياجات إدارة الألم.',
         kp: [
           'Control pain and swelling with analgesia, ice, elevation, compression',
           'Prescribed exercises several times daily; progress walking distance',
@@ -5910,8 +5915,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Complications to catch early',
         tAr: 'مضاعفات تُكتشف مبكراً',
-        en: 'Watch for wound infection, dehiscence, excessive swelling, calf pain suggesting deep vein thrombosis, sudden breathlessness suggesting pulmonary embolism, and neurological change in the operated limb. A dislocated hip presents as sudden severe pain, shortening and external rotation with inability to bear weight: do not try to reduce it, immobilise and call for help. Nerve injury shows as numbness or foot drop.',
-        ar: 'راقب عدوى الجرح وانفصاله والتورم المفرط وألم السمانة الموحي بجلطة وضيق النفس المفاجئ الموحي بانصمام والتغير العصبي في الطرف المعمول. وخلع الورك يظهر كألم شديد مفاجئ وقصر ودوران خارجي مع تعذر تحمل الوزن: لا تحاول رده بل ثبّت واطلب المساعدة. وإصابة العصب تظهر كتنميل أو قدم ساقطة.',
+        en: 'Watch for wound infection, dehiscence, excessive swelling, calf pain suggesting deep vein thrombosis, sudden breathlessness suggesting pulmonary embolism, and neurological change in the operated limb. A dislocated hip presents as sudden severe pain, shortening and external rotation with inability to bear weight: do not try to reduce it, immobilise and call for help. Nerve injury shows as numbness or foot drop. Bedside scenario: You observe sudden severe pain, leg shortening, and external rotation in a post-op hip patient. You immobilise the leg, call for urgent assistance, and monitor vital signs. You document findings and prepare for potential transfer, checking continuity of care.',
+        ar: 'راقب عدوى الجرح وانفصاله والتورم المفرط وألم السمانة الموحي بجلطة وضيق النفس المفاجئ الموحي بانصمام والتغير العصبي في الطرف المعمول. وخلع الورك يظهر كألم شديد مفاجئ وقصر ودوران خارجي مع تعذر تحمل الوزن: لا تحاول رده بل ثبّت واطلب المساعدة. وإصابة العصب تظهر كتنميل أو قدم ساقطة. سيناريو سريري: تلاحظ ألمًا شديدًا مفاجئًا، قصرًا في الساق، ودورانًا خارجيًا في مريض بعد عملية الورك. تثبّت الساق، تستدعي مساعدة عاجلة، وتراقب العلامات الحيوية. توثّق النتائج وتستعد للنقل المحتمل، مع دعم استمرارية الرعاية.',
         kp: [
           'Infection, dehiscence, DVT and pulmonary embolism',
           'Dislocation: severe pain, shortening, external rotation; immobilise and call',
@@ -5926,8 +5931,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Fractures and the older patient',
         tAr: 'الكسور والمريض المسن',
-        en: 'After hip fracture, early surgery and mobilisation reduce mortality. Delirium is common: look for pain, constipation, urinary retention, dehydration, infection and drug causes before assuming dementia. Prevent pressure injury and pneumonia with turning, sitting out and breathing exercises. Treat osteoporosis, review falls risk and arrange home adaptations before discharge.',
-        ar: 'بعد كسر الورك تقلل الجراحة والحركة المبكرة الوفيات. والهذيان شائع: ابحث عن الألم والإمساك واحتباس البول والجفاف والعدوى والأسباب الدوائية قبل افتراض الخرف. وامنع إصابة الضغط والالتهاب الرئوي بالتقليب والجلوس خارج السرير وتمارين التنفس. وعالج هشاشة العظام وراجع خطر السقوط ورتب تعديلات المنزل قبل الخروج.',
+        en: 'After hip fracture, early surgery and mobilisation reduce mortality. Delirium is common: look for pain, constipation, urinary retention, dehydration, infection and drug causes before assuming dementia. Prevent pressure injury and pneumonia with turning, sitting out and breathing exercises. Treat osteoporosis, review falls risk and arrange home adaptations before discharge. Bedside scenario: You assess an older hip fracture patient post-surgery. You address delirium by checking for pain, constipation, and hydration. You turn the patient regularly, encourage deep breathing, and review osteoporosis management. You document findings and coordinate discharge planning with home adaptations.',
+        ar: 'بعد كسر الورك تقلل الجراحة والحركة المبكرة الوفيات. والهذيان شائع: ابحث عن الألم والإمساك واحتباس البول والجفاف والعدوى والأسباب الدوائية قبل افتراض الخرف. وامنع إصابة الضغط والالتهاب الرئوي بالتقليب والجلوس خارج السرير وتمارين التنفس. وعالج هشاشة العظام وراجع خطر السقوط ورتب تعديلات المنزل قبل الخروج. سيناريو سريري: تقيّم مريضًا كبيرًا بعد جراحة كسر الورك. تعالج الارتباك من خلال التحقق من الألم، الإمساك، والترطيب. تقلب المريض بانتظام، تشجعه على التنفس العميق، وتراجع إدارة هشاشة العظام. توثّق النتائج وتنسّق تخطيط الخروج مع تعديلات المنزل.',
         kp: [
           'Early surgery and mobilisation reduce mortality after hip fracture',
           'Delirium: look for pain, constipation, retention, dehydration, infection, drugs',
@@ -5947,8 +5952,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Standing', 'Flexion beyond 90 degrees, leg crossing and internal rotation', 'Walking aids', 'Ice application'],
         oAr: ['الوقوف', 'ثنياً أكثر من 90 درجة وتشابك الساقين والدوران الداخلي', 'معينات المشي', 'تطبيق الثلج'],
         c: 1,
-        e: 'These movements risk dislocation with a posterior approach.',
-        eAr: 'هذه الحركات تخاطر بالخلع مع الطريق الخلفي. فيُمنع الثني والتدوير الداخلي.',
+        e: 'These movements risk dislocation with a posterior approach. Internal rotation and crossing legs can dislocate a posterior hip replacement.',
+        eAr: 'هذه الحركات تخاطر بالخلع مع الطريق الخلفي. فيُمنع الثني والتدوير الداخلي. التدوير الداخلي وتقاطع الرجلين قد يخلع مفصل الورك الخلفي.',
       },
       {
         q: 'Why is early mobilisation encouraged after joint replacement?',
@@ -5956,8 +5961,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['To discharge faster only', 'To prevent clot, pneumonia and stiffness while restoring function', 'To reduce pain immediately', 'To avoid physiotherapy'],
         oAr: ['لخروج أسرع فقط', 'لمنع الجلطة والالتهاب الرئوي والتصلب مع استعادة الوظيفة', 'لتقليل الألم فوراً', 'لتجنب العلاج الطبيعي'],
         c: 1,
-        e: 'Immobility causes complications that delay recovery.',
-        eAr: 'عدم الحركة يسبب مضاعفات تؤخر التعافي. فالحركة المبكرة جزء من الخطة.',
+        e: 'Immobility causes complications that delay recovery. Early movement prevents clots in legs, pneumonia from weak breathing, and joint stiffness while restoring daily function.',
+        eAr: 'عدم الحركة يسبب مضاعفات تؤخر التعافي. فالحركة المبكرة جزء من الخطة. الحركة المبكرة تمنع جلطات الساق والالتهاب الرئوي وضعف التنفس وتيبس المفاصل مع استعادة الوظيفة.',
       },
       {
         q: 'Which sign suggests hip dislocation?',
@@ -5983,8 +5988,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Increase swelling', 'Restore range of motion and function', 'Prevent clot only', 'Reduce wound drainage'],
         oAr: ['زيادة التورم', 'استعادة المدى والوظيفة', 'منع الجلطة فقط', 'تقليل تصريف الجرح'],
         c: 1,
-        e: 'Lost range of motion is difficult to regain later.',
-        eAr: 'المدى المفقود يصعب استعادته لاحقاً. فيبدأ التمرين في الأيام الأولى.',
+        e: 'Lost range of motion is difficult to regain later. Flexion exercises in the first days after surgery are vital to regain bending ability for stairs and sitting.',
+        eAr: 'المدى المفقود يصعب استعادته لاحقاً. فيبدأ التمرين في الأيام الأولى. تمارين الثني في الأيام الأولى بعد الجراحة حيوية لاستعادة القدرة على الانحناء للصعود والجلوس.',
       },
       {
         q: 'After hip fracture surgery, delirium should prompt the nurse to look for:',
@@ -5992,8 +5997,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Dementia immediately', 'Pain, constipation, retention, dehydration and infection', 'A need for sedation', 'Discharge planning'],
         oAr: ['الخرف فوراً', 'الألم والإمساك والاحتباس والجفاف والعدوى', 'حاجة للتهدئة', 'تخطيط الخروج'],
         c: 1,
-        e: 'Reversible causes are common and treatable.',
-        eAr: 'الأسباب القابلة للعكس شائعة وقابلة للعلاج. فالأدوية والجفاف والعدوى تُراجع أولاً.',
+        e: 'Reversible causes are common and treatable. Pain from surgery, fluid imbalance from fasting, and infection risk from immobility are common delirium causes.',
+        eAr: 'الأسباب القابلة للعكس شائعة وقابلة للعلاج. فالأدوية والجفاف والعدوى تُراجع أولاً. الألم من الجراحة، واختلال السوائل من الصيام، وخطر العدوى من قلة الحركة أسباب شائعة للهذيان.',
       },
       {
         q: 'Which measure prevents pressure injury in an immobile orthopaedic patient?',
@@ -6001,8 +6006,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Leaving the patient flat', 'Regular repositioning, sitting out and skin inspection', 'Restricting fluids', 'Sedation'],
         oAr: ['ترك المريض مستلقياً', 'إعادة الوضع المنتظمة والجلوس خارج السرير وفحص الجلد', 'تقييد السوائل', 'التهدئة'],
         c: 1,
-        e: 'Pressure and shear are relieved by movement and inspection.',
-        eAr: 'الضغط والقص يُخففان بالحركة والفحص. وتغيير الوضع كل ساعتين أساس الوقاية.',
+        e: 'Pressure and shear are relieved by movement and inspection. An individualised repositioning schedule, sitting out of bed, and regular skin checks reduce pressure damage.',
+        eAr: 'الضغط والقص يُخففان بالحركة والفحص. وتغيير الوضع كل ساعتين أساس الوقاية. جدول تغيير وضعية فردي، والجلوس خارج السرير، وفحص الجلد بانتظام تقلل تلف الضغط.',
       },
       {
         q: 'Foot drop after hip surgery suggests:',
@@ -6019,8 +6024,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Pain should stop all exercise', 'Adequate analgesia allows exercise that prevents stiffness', 'Pain means failure of surgery', 'Ice is harmful'],
         oAr: ['الألم يجب أن يوقف كل تمرين', 'التسكين الكافي يتيح التمرين الذي يمنع التصلب', 'الألم يعني فشل الجراحة', 'الثلج ضار'],
         c: 1,
-        e: 'Analgesia is a tool for rehabilitation, not a reward.',
-        eAr: 'التسكين أداة للتأهيل لا مكافأة. فإعطاؤه قبل الجلسة يرفع المشاركة.',
+        e: 'Analgesia is a tool for rehabilitation, not a reward. Controlled pain allows safe exercise to prevent joint contractures, which are harder to treat than pain.',
+        eAr: 'التسكين أداة للتأهيل لا مكافأة. فإعطاؤه قبل الجلسة يرفع المشاركة. الألم المتحكم به يسمح بالتمرين الآمن لمنع تيبس المفاصل، الذي أصعب من علاج الألم.',
       },
       {
         q: 'Osteoporosis after a fragility fracture should be:',
@@ -6046,8 +6051,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['A list of exercises only', 'Home assessment, equipment, falls risk review and follow-up plan', 'A new pair of shoes', 'Stopping all analgesia'],
         oAr: ['قائمة تمارين فقط', 'تقييم المنزل والمعدات ومراجعة خطر السقوط وخطة متابعة', 'حذاء جديد', 'إيقاف كل تسكين'],
         c: 1,
-        e: 'Discharge without adaptation leads to falls and readmission.',
-        eAr: 'الخروج دون تعديل يؤدي للسقوط وإعادة الدخول. فالبيئة تُعدل قبل الخروج.',
+        e: 'Discharge without adaptation leads to falls and readmission. Home assessment supports safe environment, equipment availability, and fall prevention strategies before discharge.',
+        eAr: 'الخروج دون تعديل يؤدي للسقوط وإعادة الدخول. فالبيئة تُعدل قبل الخروج. تقييم المنزل يدعم بيئة آمنة، وتوفر المعدات، واستراتيجيات منع السقوط قبل الخروج.',
       },
     ],
   },
@@ -6061,8 +6066,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Understanding the level',
         tAr: 'فهم المستوى',
-        en: 'The level and completeness of a spinal cord injury determine what is lost. Cervical injuries affect arms, trunk and legs; thoracic injuries spare the arms; lumbar injuries affect the legs and bladder. Above T6 the sympathetic outflow is interrupted, which creates the risk of autonomic dysreflexia. Complete injuries have no function below the level; incomplete injuries may recover partially over months.',
-        ar: 'يحدد مستوى إصابة الحبل الشوكي واكتمالها ما يُفقد. فإصابات العنق تؤثر على الذراعين والجذع والساقين والصدرية تحفظ الذراعين والقطنية تؤثر على الساقين والمثانة. وفوق T6 ينقطع التدفق الودي فينشأ خطر خلل المنعكسات اللاإرادي. والإصابات الكاملة بلا وظيفة تحت المستوى والناقصة قد تتحسن جزئياً عبر أشهر.',
+        en: 'The level and completeness of a spinal cord injury determine what is lost. Cervical injuries affect arms, trunk and legs; thoracic injuries spare the arms; lumbar injuries affect the legs and bladder. Above T6 the sympathetic outflow is interrupted, which creates the risk of autonomic dysreflexia. Complete injuries have no function below the level; incomplete injuries may recover partially over months. Bedside scenario: You assess a patient with a suspected spinal cord injury, maintaining spinal precautions while checking airway, breathing, circulation and neurological function. You escalate urgently to the medical and spinal teams, monitor observations and bladder function, and document the level of movement and sensation you found without predicting recovery.',
+        ar: 'يحدد مستوى إصابة الحبل الشوكي واكتمالها ما يُفقد. فإصابات العنق تؤثر على الذراعين والجذع والساقين والصدرية تحفظ الذراعين والقطنية تؤثر على الساقين والمثانة. وفوق T6 ينقطع التدفق الودي فينشأ خطر خلل المنعكسات اللاإرادي. والإصابات الكاملة بلا وظيفة تحت المستوى والناقصة قد تتحسن جزئياً عبر أشهر. سيناريو سريري: تقيّم مريضاً يشتبه في إصابة نخاعه الشوكي، محافظاً على احتياطات العمود الفقري أثناء فحص مجرى الهواء والتنفس والدورة الدموية والوظيفة العصبية. تصعّد الأمر عاجلاً إلى الفريقين الطبي والشوكي، وتراقب القياسات ووظيفة المثانة، وتوثق مستوى الحركة والإحساس الذي وجدته دون التنبؤ بالتعافي.',
         kp: [
           'Level and completeness determine the functional loss',
           'Above T6 risks autonomic dysreflexia',
@@ -6077,8 +6082,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Autonomic dysreflexia',
         tAr: 'خلل المنعكسات اللاأرادي',
-        en: 'Autonomic dysreflexia is a medical emergency in injuries above T6: a noxious stimulus below the injury, usually a full bladder or bowel, causes severe hypertension, pounding headache, flushing, sweating and bradycardia. Sit the patient up immediately, loosen clothing, check and empty the bladder and bowel, look for pressure sores, ingrown nails or tight clothing, and call for help. If the cause is not found and pressure stays high, treat as a hypertensive emergency.',
-        ar: 'خلل المنعكسات اللاإرادي طارئ طبي في الإصابات فوق T6: محفز مؤلم تحت الإصابة وغالباً مثانة أو أمعاء ممتلئة يسبب ارتفاع ضغط شديداً وصداعاً نابضاً واحتقاناً وتعرقاً وتباطؤ قلب. وأجلس المريض فوراً وأرخِ الملابس وافحص وأفرغ المثانة والأمعاء وابحث عن قرح ضغط أو أظافر ناشبة أو ملابس ضيقة واطلب المساعدة. وإن لم يوجد السبب وبقي الضغط مرتفعاً عالجه كطارئ ضغطي.',
+        en: 'Autonomic dysreflexia is a medical emergency in injuries above T6: a noxious stimulus below the injury, usually a full bladder or bowel, causes severe hypertension, pounding headache, flushing, sweating and bradycardia. Sit the patient up immediately, loosen clothing, check and empty the bladder and bowel, look for pressure sores, ingrown nails or tight clothing, and call for help. If the cause is not found and pressure stays high, treat as a hypertensive emergency. Bedside scenario: A patient with a high spinal injury develops a pounding headache, flushed face and sweating. You call for help, sit them up if spinal precautions allow, loosen tight clothing, and check blood pressure. You look for a blocked catheter or full bowel as the trigger, escalate as an emergency, and document the response.',
+        ar: 'خلل المنعكسات اللاإرادي طارئ طبي في الإصابات فوق T6: محفز مؤلم تحت الإصابة وغالباً مثانة أو أمعاء ممتلئة يسبب ارتفاع ضغط شديداً وصداعاً نابضاً واحتقاناً وتعرقاً وتباطؤ قلب. وأجلس المريض فوراً وأرخِ الملابس وافحص وأفرغ المثانة والأمعاء وابحث عن قرح ضغط أو أظافر ناشبة أو ملابس ضيقة واطلب المساعدة. وإن لم يوجد السبب وبقي الضغط مرتفعاً عالجه كطارئ ضغطي. سيناريو سريري: يصاب مريض بإصابة شوكية عالية بصداع شديد واحمرار وجه وتعرق. تطلب المساعدة، وتجلسه إن سمحت احتياطات العمود الفقري، وترخي الملابس الضيقة، وتقيس ضغط الدم. تبحث عن قسطرة مسدودة أو أمعاء ممتلئة كمحفز، وتصعّد الحالة كطارئ، وتوثق الاستجابة.',
         kp: [
           'Severe hypertension, headache, flushing, sweating, bradycardia',
           'Sit up, find and remove the stimulus (bladder, bowel, skin, nails)',
@@ -6093,8 +6098,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Bladder, bowel and skin',
         tAr: 'المثانة والأمعاء والجلد',
-        en: 'Bladder management moves from an indwelling catheter to intermittent catheterisation, which reduces infection and preserves the bladder. Bowel programmes use timing, diet, fluids and suppositories to establish regularity. Skin is the greatest risk: insensate areas over pressure points break down quickly, so turn every two hours, check skin at each turn, keep the skin dry, and inspect under splints and braces.',
-        ar: 'تنتقل إدارة المثانة من القسطرة المقيمة إلى القسطرة المتقطعة التي تقلل العدوى وتحفظ المثانة. وبرامج الأمعاء تستخدم التوقيت والغذاء والسوائل والتحاميل لتحقيق الانتظام. والجلد أكبر خطر: فالمناطق فاقدة الإحساس فوق نقاط الضغط تتقرح سريعاً فقلّب كل ساعتين وافحص الجلد مع كل تقليب وأبقِه جافاً وافحص تحت الجبائر والدعامات.',
+        en: 'Bladder management moves from an indwelling catheter to intermittent catheterisation, which reduces infection and preserves the bladder. Bowel programmes use timing, diet, fluids and suppositories to establish regularity. Skin is the greatest risk: insensate areas over pressure points break down quickly, so turn every two hours, check skin at each turn, keep the skin dry, and inspect under splints and braces. Bedside scenario: You manage a patient\'s bladder with intermittent catheterisation, reducing infection risk. You establish a bowel programme, adjusting diet and fluids. You turn the patient every two hours, inspecting skin under braces, teaching them to maintain dryness and prevent pressure injuries.',
+        ar: 'تنتقل إدارة المثانة من القسطرة المقيمة إلى القسطرة المتقطعة التي تقلل العدوى وتحفظ المثانة. وبرامج الأمعاء تستخدم التوقيت والغذاء والسوائل والتحاميل لتحقيق الانتظام. والجلد أكبر خطر: فالمناطق فاقدة الإحساس فوق نقاط الضغط تتقرح سريعاً فقلّب كل ساعتين وافحص الجلد مع كل تقليب وأبقِه جافاً وافحص تحت الجبائر والدعامات. سيناريو سريري: تدير مثانة المريض بالقسطرة المتقطعة، مما يقلل من خطر العدوى. تضع برنامجًا للأمعاء، وتعدل النظام الغذائي والسوائل. تقلب المريض كل ساعتين، وتفحص الجلد تحت الدعامات، وتعليمه الحفاظ على جفاف الجلد ومنع تقرحات الضغط.',
         kp: [
           'Intermittent catheterisation reduces infection versus indwelling catheter',
           'Bowel programme uses timing, diet, fluids and suppositories',
@@ -6109,8 +6114,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Rehabilitation and life roles',
         tAr: 'التأهيل وأدوار الحياة',
-        en: 'Rehabilitation builds strength in the spared muscles, teaches transfers, wheelchair skills and equipment use, and adapts the home. Address sexuality and fertility explicitly, because patients rarely raise it and misinformation is common. Work, driving, sport and peer support shape identity after injury. Depression is common and treatable, and substance use and pressure injury are the main causes of readmission.',
-        ar: 'يبني التأهيل قوة العضلات المحفوظة ويعلم النقل ومهارات الكرسي واستخدام المعدات ويعدّل المنزل. وناقش الجنس والخصوبة صراحة لأن المرضى نادراً ما يطرحونه والمعلومات الخاطئة شائعة. والعمل والقيادة والرياضة ودعم الأقران تشكل الهوية بعد الإصابة. والاكتئاب شائع وقابل للعلاج وتعاطي المواد وإصابة الضغط أهم أسباب إعادة الدخول.',
+        en: 'Rehabilitation builds strength in the spared muscles, teaches transfers, wheelchair skills and equipment use, and adapts the home. Address sexuality and fertility explicitly, because patients rarely raise it and misinformation is common. Work, driving, sport and peer support shape identity after injury. Depression is common and treatable, and substance use and pressure injury are the main causes of readmission. Bedside scenario: You work with a patient to build strength in spared muscles, teaching wheelchair transfers. You discuss sexuality and fertility openly, addressing misconceptions. You coordinate peer support and mental health care, teaching pressure injury prevention and substance use risks to reduce readmission.',
+        ar: 'يبني التأهيل قوة العضلات المحفوظة ويعلم النقل ومهارات الكرسي واستخدام المعدات ويعدّل المنزل. وناقش الجنس والخصوبة صراحة لأن المرضى نادراً ما يطرحونه والمعلومات الخاطئة شائعة. والعمل والقيادة والرياضة ودعم الأقران تشكل الهوية بعد الإصابة. والاكتئاب شائع وقابل للعلاج وتعاطي المواد وإصابة الضغط أهم أسباب إعادة الدخول. سيناريو سريري: تعمل مع المريض لبناء القوة في العضلات السليمة، وتعليمه نقل الكرسي المتحرك. تناقش الحياة الجنسية والخصوبة بشكل مفتوح، وتصحح المفاهيم الخاطئة. تنسق الدعم النفسي والرعاية الصحية العقلية، وتعليم الوقاية من تقرحات الضغط ومخاطر تعاطي المواد لتقليل إعادة الدخول.',
         kp: [
           'Build spared muscle strength; teach transfers, wheelchair and equipment skills',
           'Discuss sexuality and fertility explicitly',
@@ -6139,8 +6144,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['A full bladder or bowel', 'Cold weather', 'Exercise', 'Loud noise'],
         oAr: ['مثانة أو أمعاء ممتلئة', 'طقس بارد', 'التمرين', 'ضوضاء عالية'],
         c: 0,
-        e: 'Distension of a hollow organ is the classic stimulus.',
-        eAr: 'تمدد عضو أجوف هو المحفز الكلاسيكي. فامتلاء المثانة والمعدة يثير الغثيان.',
+        e: 'Distension of a hollow organ is the classic stimulus. Bladder distension from retention and bowel impaction are the most frequent triggers of autonomic dysreflexia.',
+        eAr: 'تمدد عضو أجوف هو المحفز الكلاسيكي. فامتلاء المثانة والمعدة يثير الغثيان. تمدد المثانة من الاحتباس وتأثير الأمعاء هما أكثر محفزات انعكاس الجهاز العصبي الذاتي شيوعاً.',
       },
       {
         q: 'First action in suspected autonomic dysreflexia is:',
@@ -6148,8 +6153,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Lay the patient flat', 'Sit the patient up and loosen clothing', 'Give a hot drink', 'Massage the legs'],
         oAr: ['إضجاع المريض', 'إجلاس المريض وإرخاء الملابس', 'إعطاء مشروب ساخن', 'دلك الساقين'],
         c: 1,
-        e: 'Sitting lowers blood pressure while the cause is sought.',
-        eAr: 'الجلوس يخفض الضغط بينما يُبحث عن السبب. فالوضعية علاج فوري غير دوائي.',
+        e: 'Sitting lowers blood pressure while the cause is sought. Sitting position reduces venous return, lowering blood pressure while searching for the triggering cause.',
+        eAr: 'الجلوس يخفض الضغط بينما يُبحث عن السبب. فالوضعية علاج فوري غير دوائي. وضعية الجلوس تقلل العودة الوريدية، مما يخفض الضغط أثناء البحث عن المسبب.',
       },
       {
         q: 'Which symptom is typical of autonomic dysreflexia?',
@@ -6166,8 +6171,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Is easier for staff', 'Reduces infection and preserves bladder function', 'Requires no teaching', 'Prevents all complications'],
         oAr: ['أسهل للعاملين', 'تقلل العدوى وتحفظ وظيفة المثانة', 'لا تحتاج تعليماً', 'تمنع كل المضاعفات'],
         c: 1,
-        e: 'An indwelling catheter carries a constant infection risk.',
-        eAr: 'القسطرة المقيمة تحمل خطر عدوى مستمراً. فتُزال في أول فرصة ممكنة.',
+        e: 'An indwelling catheter carries a constant infection risk. Intermittent catheterisation avoids the constant presence of a foreign body.',
+        eAr: 'القسطرة المقيمة تحمل خطر عدوى مستمراً. فتُزال في أول فرصة ممكنة. القسطرة المتقطعة تتجنب وجود جسم غريب دائم.',
       },
       {
         q: 'How often should an immobile patient with a spinal injury be repositioned?',
@@ -6175,8 +6180,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Every 8 hours', 'Every 2 hours or per individualised schedule', 'Once a day', 'Only when the patient asks'],
         oAr: ['كل 8 ساعات', 'كل ساعتين أو حسب جدول مخصص', 'مرة يومياً', 'فقط إن طلب المريض'],
         c: 1,
-        e: 'Insensate skin breaks down faster than sensate skin.',
-        eAr: 'الجلد فاقد الإحساس يتقرح أسرع من الحساس. فيُفحص يومياً عند مرضى الأعصاب.',
+        e: 'Insensate skin breaks down faster than sensate skin. Frequent turning reduces pressure injury risk where skin cannot sense prolonged pressure.',
+        eAr: 'الجلد فاقد الإحساس يتقرح أسرع من الحساس. فيُفحص يومياً عند مرضى الأعصاب. التقليب المتكرر يقلل خطر إصابة الضغط حيث لا يشعر الجلد بالضغط المطول.',
       },
       {
         q: 'Which area is easy to miss during skin inspection?',
@@ -6193,8 +6198,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Visiting hours', 'Sexuality and fertility', 'Hospital food', 'Parking'],
         oAr: ['ساعات الزيارة', 'الجنس والخصوبة', 'طعام المستشفى', 'موقف السيارات'],
         c: 1,
-        e: 'Misinformation is common and silence increases distress.',
-        eAr: 'المعلومات الخاطئة شائعة والصمت يزيد الضيق. فيُسأل عما يعرفه المريض أولاً.',
+        e: 'Misinformation is common and silence increases distress. Proactive discussion reduces stigma and empowers informed choices.',
+        eAr: 'المعلومات الخاطئة شائعة والصمت يزيد الضيق. فيُسأل عما يعرفه المريض أولاً. المناقشة الاستباقية تقلل الوصمة وتمكن من خيارات واعية.',
       },
       {
         q: 'Which complication most often causes readmission after spinal injury?',
@@ -6211,8 +6216,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Give an analgesic and wait', 'Sit up, check blood pressure and look for bladder distension', 'Lay flat and give fluids', 'Start antibiotics'],
         oAr: ['إعطاء مسكن والانتظار', 'إجلاسه وقياس الضغط والبحث عن احتباس بولي', 'إضجاعه وإعطاء سوائل', 'بدء مضادات حيوية'],
         c: 1,
-        e: 'Recognising dysreflexia early prevents stroke and seizure.',
-        eAr: 'الكشف المبكر عن خلل المنعكسات يمنع السكتة والاختلاج.',
+        e: 'Recognising dysreflexia early prevents stroke and seizure. Sitting up reduces venous return and may lower elevated blood pressure.',
+        eAr: 'الكشف المبكر عن خلل المنعكسات يمنع السكتة والاختلاج. الجلوس يقلل عودة الدم الوريدي وقد يخفض ضغط الدم المرتفع.',
       },
       {
         q: 'Which goal belongs to spinal injury rehabilitation?',
@@ -6229,8 +6234,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Random laxatives', 'Timing, diet, fluids and suppositories', 'Fasting', 'Bed rest only'],
         oAr: ['ملينات عشوائية', 'التوقيت والغذاء والسوائل والتحاميل', 'الصيام', 'الراحة فقط'],
         c: 1,
-        e: 'Predictable routines prevent constipation and accidents.',
-        eAr: 'الروتين المتوقع يمنع الإمساك والحوادث. فالتوقيت الثابت للوجبات والتبول يساعد.',
+        e: 'Predictable routines prevent constipation and accidents. Suppositories stimulate reflex bowel action when oral measures alone are insufficient.',
+        eAr: 'الروتين المتوقع يمنع الإمساك والحوادث. فالتوقيت الثابت للوجبات والتبول يساعد. التحاميل تحفز انعكاس الأمعاء عندما تكون الإجراءات الفموية غير كافية.',
       },
     ],
   },
@@ -6244,8 +6249,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Chronic pain is different',
         tAr: 'الألم المزمن مختلف',
-        en: 'Chronic pain lasts beyond normal tissue healing, usually more than three months, and it is not a simple signal of damage. Central sensitisation makes the nervous system more responsive, so pain spreads, persists and is triggered by things that used to be harmless. Understanding this reduces fear and self-blame. Chronic pain is real even when scans are normal, and imaging does not measure suffering.',
-        ar: 'الألم المزمن يستمر بعد الشفاء الطبيعي للنسيج عادة أكثر من ثلاثة أشهر وليس إشارة بسيطة لضرر. والتحسس المركزي يجعل الجهاز العصبي أكثر استجابة فينتشر الألم ويستمر ويُحرَّض بأمور كانت غير ضارة. وفهم ذلك يقلل الخوف ولوم الذات. والألم المزمن حقيقي حتى إن كانت الصور طبيعية والتصوير لا يقيس المعاناة.',
+        en: 'Chronic pain lasts beyond normal tissue healing, usually more than three months, and it is not a simple signal of damage. Central sensitisation makes the nervous system more responsive, so pain spreads, persists and is triggered by things that used to be harmless. Understanding this reduces fear and self-blame. Chronic pain is real even when scans are normal, and imaging does not measure suffering. Bedside scenario: You notice a patient with chronic back pain becoming withdrawn and anxious after normal MRI results. Explain central sensitisation as a nervous system change, not tissue damage, to reduce their self-blame. Assess their mood and escalate to the team if you suspect depression, then document their response and teach pacing techniques to prevent overactivity.',
+        ar: 'الألم المزمن يستمر بعد الشفاء الطبيعي للنسيج عادة أكثر من ثلاثة أشهر وليس إشارة بسيطة لضرر. والتحسس المركزي يجعل الجهاز العصبي أكثر استجابة فينتشر الألم ويستمر ويُحرَّض بأمور كانت غير ضارة. وفهم ذلك يقلل الخوف ولوم الذات. والألم المزمن حقيقي حتى إن كانت الصور طبيعية والتصوير لا يقيس المعاناة. سيناريو سريري: تلاحظ مريضًا يعاني من ألم مزمن في الظهر يصبح منطويًا وقلقًا بعد نتائج تصوير الرنين المغناطيسي الطبيعية. اشرح التحسس المركزي كتغيير في الجهاز العصبي، وليس كضرر نسيجي، لتقليل لومه لنفسه. قيّم حالته المزاجية وصعّد إلى الفريق إذا شككت في الاكتئاب، ثم وثّق استجابته وعلّمه تقنيات تحديد الوتيرة لمنع الإفراط في النشاط.',
         kp: [
           'Lasts beyond healing, usually over three months',
           'Central sensitisation spreads and maintains pain',
@@ -6260,8 +6265,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Multimodal and non-drug treatment',
         tAr: 'العلاج متعدد الوسائل وغير الدوائي',
-        en: 'Effective care combines education, graded activity and exercise, sleep and mood treatment, and selected drugs: gabapentinoids or tricyclics for neuropathic pain, topical agents, and simple analgesics. Opioids have a limited role and carry dependence and tolerance risk. Non-drug measures are not optional extras: pacing, goal setting, relaxation, heat and cold, and physiotherapy change outcomes.',
-        ar: 'الرعاية الفعالة تجمع التثقيف والنشاط المتدرج والتمرين وعلاج النوم والمزاج وأدوية مختارة: غابابنتينويدات أو مضادات ثلاثية الحلقات للألم العصبي وموضعية ومسكنات بسيطة. وللأفيونات دور محدود وتخاطر بالاعتماد والتحمل. والتدابير غير الدوائية ليست إضافات اختيارية: تنظيم الجهد ووضع الأهداف والاسترخاء والحرارة والبرودة والعلاج الطبيعي تغير النتائج.',
+        en: 'Effective care combines education, graded activity and exercise, sleep and mood treatment, and selected drugs: gabapentinoids or tricyclics for neuropathic pain, topical agents, and simple analgesics. Opioids have a limited role and carry dependence and tolerance risk. Non-drug measures are not optional extras: pacing, goal setting, relaxation, heat and cold, and physiotherapy change outcomes. Bedside scenario: A patient with neuropathic pain asks why exercise and sleep matter when drugs could fix the pain. You explain that non-drug measures like graded activity and relaxation change outcomes, not just manage symptoms. Assess their pain level and escalate if severe, then document their understanding and teach them a simple relaxation technique to use daily.',
+        ar: 'الرعاية الفعالة تجمع التثقيف والنشاط المتدرج والتمرين وعلاج النوم والمزاج وأدوية مختارة: غابابنتينويدات أو مضادات ثلاثية الحلقات للألم العصبي وموضعية ومسكنات بسيطة. وللأفيونات دور محدود وتخاطر بالاعتماد والتحمل. والتدابير غير الدوائية ليست إضافات اختيارية: تنظيم الجهد ووضع الأهداف والاسترخاء والحرارة والبرودة والعلاج الطبيعي تغير النتائج. سيناريو سريري: يسأل مريض يعاني من ألم عصبي لماذا يهم التمرين والنوم عندما يمكن للأدوية إصلاح الألم. اشرح أن التدابير غير الدوائية مثل النشاط المتدرج والاسترخاء تغير النتائج، وليس فقط إدارة الأعراض. قيّم مستوى الألم وصعّد إذا كان شديدًا، ثم وثّق فهمه وعلّمه تقنية استرخاء بسيطة ليستخدمها يوميًا.',
         kp: [
           'Education, graded activity, exercise, sleep and mood treatment',
           'Neuropathic pain: gabapentinoids or tricyclics; opioids limited',
@@ -6276,8 +6281,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Graded activity and pacing',
         tAr: 'النشاط المتدرج وتنظيم الجهد',
-        en: 'The boom-bust cycle is the commonest trap: a good day leads to overactivity, then days of severe pain and rest. Graded activity sets a baseline the patient can do even on a bad day, then increases by small planned steps regardless of pain level. The aim is function, not pain elimination. Flare-up plans let the patient manage a bad period without abandoning the programme.',
-        ar: 'دورة الاندفاع والانقطاع أكثر الفخاخ شيوعاً: يوم جيد يقود لنشاط مفرط ثم أيام من ألم شديد وراحة. ويحدد النشاط المتدرج أساساً يستطيعه المريض حتى في يوم سيئ ثم يزيد بخطوات صغيرة مخططة بصرف النظر عن مستوى الألم. والهدف الوظيفة لا إزالة الألم. وخطة الانتكاسة تتيح للمريض إدارة فترة سيئة دون التخلي عن البرنامج.',
+        en: 'The boom-bust cycle is the commonest trap: a good day leads to overactivity, then days of severe pain and rest. Graded activity sets a baseline the patient can do even on a bad day, then increases by small planned steps regardless of pain level. The aim is function, not pain elimination. Flare-up plans let the patient manage a bad period without abandoning the programme. Bedside scenario: A patient with chronic pain overdoes on a good day and now fears moving due to severe pain. You help set a baseline activity they can do even today, like walking to the bathroom, and plan small steps to increase it. Assess their pain and mobility, escalate if they cannot manage, then document the plan and teach them to use heat for flare-ups only if the team advises it and sensation is intact.',
+        ar: 'دورة الاندفاع والانقطاع أكثر الفخاخ شيوعاً: يوم جيد يقود لنشاط مفرط ثم أيام من ألم شديد وراحة. ويحدد النشاط المتدرج أساساً يستطيعه المريض حتى في يوم سيئ ثم يزيد بخطوات صغيرة مخططة بصرف النظر عن مستوى الألم. والهدف الوظيفة لا إزالة الألم. وخطة الانتكاسة تتيح للمريض إدارة فترة سيئة دون التخلي عن البرنامج. سيناريو سريري: مريض يعاني من ألم مزمن يبالغ في النشاط في يوم جيد والآن يخشى الحركة بسبب الألم الشديد. المساعدة في تحديد نشاط أساسي يمكنه القيام به حتى اليوم، مثل المشي إلى الحمام، والتخطيط لخطوات صغيرة لزيادته. تقييم الألم والحركة، والتصعيد إذا لم يتمكن من الإدارة، ثم توثيق الخطة وتعليمه استخدام الحرارة للانتكاسات فقط إذا نصح الفريق بذلك وكان الإحساس سليمًا.',
         kp: [
           'Break the boom-bust cycle',
           'Set a baseline possible even on a bad day and increase in small steps',
@@ -6292,8 +6297,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Communication and opioid safety',
         tAr: 'التواصل وأمان الأفيونات',
-        en: 'Believe the patient. Avoid saying the pain is in their head, and avoid promising to remove it. Explain the plan in terms of function: sitting through a meal, walking to the shop, sleeping better. If opioids are prescribed, check a contract, a single prescriber and a single pharmacy, monitor sedation and bowel function, and review regularly. Watch for opioid-induced hyperalgesia, where more opioid means more pain.',
-        ar: 'صدّق المريض. وتجنب القول إن الألم في رأسه وتجنب الوعد بإزالته. واشرح الخطة بلغة الوظيفة: الجلوس خلال وجبة والمشي للدكان والنوم أفضل. وإن وُصفت الأفيونات فتحقق من عقد وواصف واحد وصيدلية واحدة وراقب التهدئة ووظيفة الأمعاء وراجع بانتظام. وترقب فرط الألم المحرض بالأفيونات حيث يزيد الدواء الألم.',
+        en: 'Believe the patient. Avoid saying the pain is in their head, and avoid promising to remove it. Explain the plan in terms of function: sitting through a meal, walking to the shop, sleeping better. If opioids are prescribed, check a contract, a single prescriber and a single pharmacy, monitor sedation and bowel function, and review regularly. Watch for opioid-induced hyperalgesia, where more opioid means more pain. Bedside scenario: A patient on opioids for chronic pain reports increased pain and constipation. You review the opioid agreement, check sedation and bowel function, and escalate to the prescriber because rising pain can have several causes that need assessment. Assess their pain and escalate if you suspect worsening, then document findings and teach them to track symptoms daily for safer opioid use.',
+        ar: 'صدّق المريض. وتجنب القول إن الألم في رأسه وتجنب الوعد بإزالته. واشرح الخطة بلغة الوظيفة: الجلوس خلال وجبة والمشي للدكان والنوم أفضل. وإن وُصفت الأفيونات فتحقق من عقد وواصف واحد وصيدلية واحدة وراقب التهدئة ووظيفة الأمعاء وراجع بانتظام. وترقب فرط الألم المحرض بالأفيونات حيث يزيد الدواء الألم. سيناريو سريري: مريض يتناول الأفيونيات للألم المزمن يبلغ عن زيادة الألم والإمساك. مراجعة اتفاقية الأفيونيات، وفحص التخدير ووظيفة الأمعاء، والتصعيد إلى الطبيب الموصوف لأن زيادة الألم قد يكون لها أسباب متعددة تحتاج إلى تقييم. تقييم الألم والتصعيد إذا اشتبه في التدهور، ثم توثيق النتائج وتعليمه تتبع الأعراض يوميًا لاستخدام أكثر أمانًا للأفيونيات.',
         kp: [
           'Believe the patient; do not promise to remove the pain',
           'Frame the plan in function, not pain scores',
@@ -6313,8 +6318,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['More than 3 months, beyond normal healing', 'More than 24 hours', 'Only after surgery', 'Only with tissue damage on imaging'],
         oAr: ['أكثر من 3 أشهر بعد الشفاء الطبيعي', 'أكثر من 24 ساعة', 'بعد الجراحة فقط', 'مع ضرر نسيجي في التصوير فقط'],
         c: 0,
-        e: 'Duration and persistence beyond healing define it.',
-        eAr: 'المدة والاستمرار بعد الشفاء يعرّفانه. فالألم الذي يتجاوز الشفاء المتوقع يحتاج تقييماً.',
+        e: 'Duration and persistence beyond healing define it. Three months marks the transition from acute to chronic pain.',
+        eAr: 'المدة والاستمرار بعد الشفاء يعرّفانه. فالألم الذي يتجاوز الشفاء المتوقع يحتاج تقييماً. ثلاثة أشهر تميز الانتقال من الألم الحاد إلى المزمن.',
       },
       {
         q: 'Central sensitisation means:',
@@ -6340,8 +6345,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Zero pain', 'Improved function and quality of life', 'Stopping all activity', 'Long-term opioids'],
         oAr: ['ألم صفر', 'تحسين الوظيفة وجودة الحياة', 'إيقاف كل نشاط', 'أفيونات طويلة المدى'],
         c: 1,
-        e: 'Function is achievable even when pain persists.',
-        eAr: 'الوظيفة قابلة للتحقيق حتى مع استمرار الألم. فالهدف التدرج لا الانتظار حتى الزوال.',
+        e: 'Function is achievable even when pain persists. Quality of life improvements are measurable even without complete pain resolution.',
+        eAr: 'الوظيفة قابلة للتحقيق حتى مع استمرار الألم. فالهدف التدرج لا الانتظار حتى الزوال. تحسينات جودة الحياة قابلة للقياس حتى دون زوال الألم تماماً.',
       },
       {
         q: 'Which drug class is used for neuropathic pain?',
@@ -6367,8 +6372,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['The pain is all in your head', 'The pain is real; let us build your function step by step', 'Nothing can help you', 'You need more opioids'],
         oAr: ['الألم في رأسك', 'الألم حقيقي ولنبنِ وظيفتك خطوة بخطوة', 'لا شيء يمكن أن يساعدك', 'تحتاج أفيونات أكثر'],
         c: 1,
-        e: 'Validation plus a functional plan builds engagement.',
-        eAr: 'الاعتراف مع خطة وظيفية يبني المشاركة. فالإنكار يقطع العلاج.',
+        e: 'Validation plus a functional plan builds engagement. Acknowledging pain reality fosters trust and collaborative problem-solving.',
+        eAr: 'الاعتراف مع خطة وظيفية يبني المشاركة. فالإنكار يقطع العلاج. الاعتراف بواقع الألم يعزز الثقة وحل المشكلات التعاوني.',
       },
       {
         q: 'Which safety measure applies when opioids are prescribed?',
@@ -6376,8 +6381,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Multiple prescribers', 'Single prescriber and pharmacy with regular review', 'No monitoring needed', 'Unlimited dose escalation'],
         oAr: ['واصفون متعددون', 'واصف وصيدلية واحدة مع مراجعة منتظمة', 'لا حاجة لمراقبة', 'زيادة غير محدودة للجرعة'],
         c: 1,
-        e: 'Structure reduces misuse and accidental overdose.',
-        eAr: 'البنية تقلل إساءة الاستخدام والجرعة الزائدة العارضة.',
+        e: 'Structure reduces misuse and accidental overdose. A single prescriber and pharmacy support consistent monitoring and reduce the risk of conflicting prescriptions.',
+        eAr: 'البنية تقلل إساءة الاستخدام والجرعة الزائدة العارضة. يدعم المُوصِف والصيدلية الواحدة مراقبة متسقة ويقللان خطر الوصفات المتعارضة.',
       },
       {
         q: 'Opioid-induced hyperalgesia means:',
@@ -6385,8 +6390,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['More opioid gives more pain', 'Opioids always work', 'Pain disappears with higher doses', 'The patient is addicted'],
         oAr: ['زيادة الأفيونات تزيد الألم', 'الأفيونات تعمل دائماً', 'الألم يختفي بجرعات أعلى', 'المريض مدمن'],
         c: 0,
-        e: 'Escalating doses in this situation worsen the problem.',
-        eAr: 'زيادة الجرعة في هذه الحالة تفاقم المشكلة. فالتحمل والاعتماد يتطوران سريعاً.',
+        e: 'Escalating doses in this situation worsen the problem. Paradoxically, opioids can increase pain sensitivity, making higher doses counterproductive.',
+        eAr: 'زيادة الجرعة في هذه الحالة تفاقم المشكلة. فالتحمل والاعتماد يتطوران سريعاً. تناقضياً، يمكن أن تزيد الأفيونيات حساسية الألم، مما يجعل الجرعات الأعلى غير مجدية.',
       },
       {
         q: 'A flare-up plan helps the patient to:',
@@ -6403,8 +6408,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Relaxation and heat or cold application', 'Complete bed rest', 'Avoiding all movement', 'Ignoring sleep'],
         oAr: ['الاسترخاء وتطبيق الحرارة أو البرودة', 'راحة تامة', 'تجنب كل حركة', 'إغفال النوم'],
         c: 0,
-        e: 'These reduce muscle tension and improve coping.',
-        eAr: 'هذه تقلل توتر العضلات وتحسن التأقلم. وتُمارس بانتظام لا عند الألم فقط.',
+        e: 'These reduce muscle tension and improve coping. Heat and cold therapy, combined with relaxation, provide both physical and psychological relief.',
+        eAr: 'هذه تقلل توتر العضلات وتحسن التأقلم. وتُمارس بانتظام لا عند الألم فقط. يوفر العلاج بالحرارة والبرودة، مع الاسترخاء، راحة جسدية ونفسية معاً.',
       },
       {
         q: 'Why should sleep be addressed in chronic pain?',
@@ -6412,8 +6417,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['It is unrelated', 'Poor sleep worsens pain sensitivity and mood', 'Sleep aids cure pain', 'It reduces medication needs only'],
         oAr: ['غير مرتبط', 'سوء النوم يفاقم حساسية الألم والمزاج', 'أدوية النوم تشفي الألم', 'تقلل الحاجة للدواء فقط'],
         c: 1,
-        e: 'Sleep and pain amplify each other in both directions.',
-        eAr: 'النوم والألم يضخمان بعضهما في الاتجاهين. فتحسين النوم يقلل شدة الألم.',
+        e: 'Sleep and pain amplify each other in both directions. Addressing sleep issues can break the cycle of pain and discomfort, improving overall well-being.',
+        eAr: 'النوم والألم يضخمان بعضهما في الاتجاهين. فتحسين النوم يقلل شدة الألم. معالجة مشاكل النوم يمكن أن تكسر حلقة الألم وعدم الراحة، مما يحسن الصحة العامة.',
       },
     ],
   },
@@ -6427,8 +6432,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Frailty',
         tAr: 'الهشاشة',
-        en: 'Frailty is a state of reduced reserve that makes a small stressor cause a large decline. It shows as unintentional weight loss, exhaustion, slow walking, low grip strength and low activity. A frail person admitted with a minor illness can lose the ability to walk within days. Frailty is not the same as age, and it can improve with nutrition, exercise and review of medicines.',
-        ar: 'الهشاشة حالة احتياطي منخفض تجعل ضغطاً صغيراً يسبب تدهوراً كبيراً. وتظهر كفقد وزن غير مقصود وإجهاد ومشي بطيء وضعف قبضة ونشاط قليل. والهشين المصاب بمرض بسيط قد يفقد القدرة على المشي في أيام. والهشاشة ليست العمر ويمكن أن تتحسن بالتغذية والتمرين ومراجعة الأدوية.',
+        en: 'Frailty is a state of reduced reserve that makes a small stressor cause a large decline. It shows as unintentional weight loss, exhaustion, slow walking, low grip strength and low activity. A frail person admitted with a minor illness can lose the ability to walk within days. Frailty is not the same as age, and it can improve with nutrition, exercise and review of medicines. Bedside scenario: You notice a patient has lost weight, walks slowly, and seems exhausted. You assess for frailty, noting these signs, and escalate to the team, suggesting nutrition and exercise. You document the findings and teach the patient that frailty can improve for some people with nutrition, activity and treatment of causes.',
+        ar: 'الهشاشة حالة احتياطي منخفض تجعل ضغطاً صغيراً يسبب تدهوراً كبيراً. وتظهر كفقد وزن غير مقصود وإجهاد ومشي بطيء وضعف قبضة ونشاط قليل. والهشين المصاب بمرض بسيط قد يفقد القدرة على المشي في أيام. والهشاشة ليست العمر ويمكن أن تتحسن بالتغذية والتمرين ومراجعة الأدوية. سيناريو سريري: تلاحظ أن المريض قد فقد الوزن، يمشي ببطء، ويبدو مرهقًا. تقيم حالة الهشاشة، ملاحظًا هذه العلامات، وتصعد الأمر إلى الفريق، مقترحًا التغذية والتمارين. توثق النتائج وتعلم المريض أن الهشاشة يمكن أن تتحسن لدى بعض الأشخاص مع التغذية، النشاط، وعلاج الأسباب.',
         kp: [
           'Reduced reserve: small stressor, large decline',
           'Weight loss, exhaustion, slow gait, weak grip, low activity',
@@ -6443,8 +6448,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Why falls happen',
         tAr: 'لماذا يحدث السقوط',
-        en: 'Falls are usually multifactorial: muscle weakness, poor balance, vision, foot problems, cognitive impairment, fear of falling, environment, and medicines. Sedatives, antihypertensives, diuretics, anticholinergics and opioids all raise risk. Postural hypotension is common after bed rest and after drug changes. Ask about previous falls, because a previous fall is the strongest predictor of the next.',
-        ar: 'السقوط متعدد العوامل عادة: ضعف عضلي وسوء توازن ومشكلات بصرية وقدمان وضعف إدراكي وخوف من السقوط وبيئة وأدوية. والمهدئات وخافضات الضغط والمدرات ومضادات الكولين والأفيونات كلها ترفع الخطر. وهبوط الضغط الانتصابي شائع بعد الراحة وبعد تغيير الأدوية. واسأل عن سقوط سابق فالسابق أقوى منبئ للتالي.',
+        en: 'Falls are usually multifactorial: muscle weakness, poor balance, vision, foot problems, cognitive impairment, fear of falling, environment, and medicines. Sedatives, antihypertensives, diuretics, anticholinergics and opioids all raise risk. Postural hypotension is common after bed rest and after drug changes. Ask about previous falls, because a previous fall is the strongest predictor of the next. Bedside scenario: You assess a patient who fell recently, noting their balance issues and sedative use. You ask about previous falls and escalate concerns to the doctor, suggesting a medicine review. You document the risk factors and coordinate a falls prevention plan with the team.',
+        ar: 'السقوط متعدد العوامل عادة: ضعف عضلي وسوء توازن ومشكلات بصرية وقدمان وضعف إدراكي وخوف من السقوط وبيئة وأدوية. والمهدئات وخافضات الضغط والمدرات ومضادات الكولين والأفيونات كلها ترفع الخطر. وهبوط الضغط الانتصابي شائع بعد الراحة وبعد تغيير الأدوية. واسأل عن سقوط سابق فالسابق أقوى منبئ للتالي. سيناريو سريري: تقيم مريضًا سقط مؤخرًا، ملاحظًا مشاكل التوازن واستخدامه للمهدئات. تسأل عن السقطات السابقة وتصعد المخاوف إلى الطبيب، مقترحًا مراجعة الأدوية. توثق عوامل الخطر وتنسق خطة للوقاية من السقطات مع الفريق.',
         kp: [
           'Multifactorial: weakness, balance, vision, feet, cognition, environment, drugs',
           'Sedatives, antihypertensives, diuretics, opioids raise risk',
@@ -6459,8 +6464,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Prevention that works',
         tAr: 'وقاية فعالة',
-        en: 'Multifactorial intervention works: strength and balance training, medicine review, vision and footwear correction, home hazard removal, vitamin D where deficient and osteoporosis treatment. In hospital, keep the call bell in reach, the bed low, the floor dry, and the walking aid within reach. Do not restrain or sedate to prevent falls; that increases injury and delirium.',
-        ar: 'التدخل متعدد العوامل فعال: تدريب القوة والتوازن ومراجعة الأدوية وتصحيح البصر والحذاء وإزالة مخاطر المنزل وفيتامين د عند نقصه وعلاج الهشاشة. وفي المستشفى أبقِ جرس النداء في المتناول والسرير منخفضاً والأرض جافة والمعين قريباً. ولا تقيد المريض ولا تهدئه لمنع السقوط فذلك يزيد الإصابة والهذيان.',
+        en: 'Multifactorial intervention works: strength and balance training, medicine review, vision and footwear correction, home hazard removal, vitamin D where deficient and osteoporosis treatment. In hospital, keep the call bell in reach, the bed low, the floor dry, and the walking aid within reach. Do not restrain or sedate to prevent falls; that increases injury and delirium. Bedside scenario: You observe a patient\'s room and notice hazards like a high bed and wet floor. You lower the bed, dry the floor, and check the call bell is within reach. You teach the patient about strength exercises and coordinate a medicine review to reduce fall risks.',
+        ar: 'التدخل متعدد العوامل فعال: تدريب القوة والتوازن ومراجعة الأدوية وتصحيح البصر والحذاء وإزالة مخاطر المنزل وفيتامين د عند نقصه وعلاج الهشاشة. وفي المستشفى أبقِ جرس النداء في المتناول والسرير منخفضاً والأرض جافة والمعين قريباً. ولا تقيد المريض ولا تهدئه لمنع السقوط فذلك يزيد الإصابة والهذيان. سيناريو سريري: تلاحظ في غرفة المريض مخاطر مثل سرير عالٍ وأرضية مبللة. تخفض السرير، تجفف الأرضية، وتتأكد من أن جرس الاستدعاء في متناول اليد. تعلم المريض عن تمارين القوة وتنسق مراجعة للأدوية لتقليل مخاطر السقوط.',
         kp: [
           'Strength and balance training plus medicine review and home hazard removal',
           'Hospital: bed low, call bell and aid within reach, dry floor',
@@ -6475,8 +6480,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'After a fall',
         tAr: 'بعد السقوط',
-        en: 'Check for injury before moving the patient: pain, deformity, head injury and, in patients on anticoagulants, a low threshold for imaging. Assess for a long lie, dehydration, hypothermia and rhabdomyolysis. Look for the cause: syncope, arrhythmia, infection, hypoglycaemia, new medicine. Document the fall honestly, tell the family, and review the plan rather than only adding a bed rail.',
-        ar: 'افحص الإصابة قبل تحريك المريض: الألم والتشوه وإصابة الرأس، وفي المرضى على مضادات التخثر خفّض عتبة التصوير. وقيّم الرقاد الطويل والجفاف وانخفاض الحرارة وتحلل العضل. وابحث عن السبب: إغماء أو اضطراب نظم أو عدوى أو نقص سكر أو دواء جديد. ووثّق السقوط بصدق وأبلغ الأسرة وراجع الخطة بدل إضافة حاجز سرير فقط.',
+        en: 'Check for injury before moving the patient: pain, deformity, head injury and, in patients on anticoagulants, a low threshold for imaging. Assess for a long lie, dehydration, hypothermia and rhabdomyolysis. Look for the cause: syncope, arrhythmia, infection, hypoglycaemia, new medicine. Document the fall honestly, tell the family, and review the plan rather than only adding a bed rail. Bedside scenario: You find a patient on the floor after a fall. You check for injuries before moving them, noting pain and deformity. You escalate to the doctor, suggesting imaging due to anticoagulant use. You document the fall, assess for dehydration, and review the plan with the team.',
+        ar: 'افحص الإصابة قبل تحريك المريض: الألم والتشوه وإصابة الرأس، وفي المرضى على مضادات التخثر خفّض عتبة التصوير. وقيّم الرقاد الطويل والجفاف وانخفاض الحرارة وتحلل العضل. وابحث عن السبب: إغماء أو اضطراب نظم أو عدوى أو نقص سكر أو دواء جديد. ووثّق السقوط بصدق وأبلغ الأسرة وراجع الخطة بدل إضافة حاجز سرير فقط. سيناريو سريري: تجد مريضًا على الأرض بعد سقوط. تفحص الإصابات قبل تحريكه، ملاحظًا الألم والتشوه. تصعد الأمر إلى الطبيب، مقترحًا التصوير بسبب استخدام مضادات التخثر. توثق السقوط، تقيم الجفاف، وتراجع الخطة مع الفريق.',
         kp: [
           'Check for injury before moving; low threshold for imaging on anticoagulants',
           'Assess long lie, dehydration, hypothermia, rhabdomyolysis',
@@ -6496,8 +6501,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Normal ageing', 'Reduced physiological reserve so small stressors cause large decline', 'A specific disease', 'Weakness from laziness'],
         oAr: ['شيخوخة طبيعية', 'احتياطي فسيولوجي منخفض فضغط صغير يسبب تدهوراً كبيراً', 'مرض محدد', 'ضعف من الكسل'],
         c: 1,
-        e: 'It is a clinical state distinct from chronological age.',
-        eAr: 'حالة إكلينيكية مختلفة عن العمر الزمني. فالشيخوخة البيولوجية تختلف عن التقويمية.',
+        e: 'It is a clinical state distinct from chronological age. Frailty reflects cumulative decline across systems, not just age-related changes.',
+        eAr: 'حالة إكلينيكية مختلفة عن العمر الزمني. فالشيخوخة البيولوجية تختلف عن التقويمية. تعكس الهشاشة تدهوراً تراكمياً في الأنظمة، وليس فقط التغيرات المرتبطة بالعمر.',
       },
       {
         q: 'Which finding suggests frailty?',
@@ -6514,8 +6519,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Age over 65', 'A previous fall', 'Living alone', 'Poor eyesight'],
         oAr: ['العمر فوق 65', 'سقوط سابق', 'العيش وحيداً', 'ضعف البصر'],
         c: 1,
-        e: 'Ask every older patient about falls in the past year.',
-        eAr: 'اسأل كل مريض مسن عن السقوط في السنة الماضية. فالسقوط السابق أقوى منبئ.',
+        e: 'Ask every older patient about falls in the past year. Past falls indicate increased vulnerability to future incidents, requiring proactive prevention.',
+        eAr: 'اسأل كل مريض مسن عن السقوط في السنة الماضية. فالسقوط السابق أقوى منبئ. تشير السقطات السابقة إلى زيادة التعرض للحوادث المستقبلية، مما يتطلب الوقاية الاستباقية.',
       },
       {
         q: 'Which medicine class increases fall risk?',
@@ -6523,8 +6528,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Sedatives and antihypertensives', 'Inhaled salbutamol', 'Topical emollient', 'Vitamin C'],
         oAr: ['المهدئات وخافضات الضغط', 'سالبوتامول المستنشق', 'مرطب موضعي', 'فيتامين ج'],
         c: 0,
-        e: 'Sedation, hypotension and polypharmacy are modifiable risks.',
-        eAr: 'التهدئة وهبوط الضغط وتعدد الأدوية مخاطر قابلة للتعديل.',
+        e: 'Sedation, hypotension and polypharmacy are modifiable risks. Sedatives and antihypertensives can impair balance and cause dizziness, increasing fall risk.',
+        eAr: 'التهدئة وهبوط الضغط وتعدد الأدوية مخاطر قابلة للتعديل. يمكن أن تؤثر المهدئات وخافضات الضغط على التوازن وتسبب الدوار، مما يزيد خطر السقوط.',
       },
       {
         q: 'Which intervention reduces falls in frail older people?',
@@ -6532,8 +6537,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Bed rest', 'Strength and balance training with medicine review', 'Restraints', 'Sedation'],
         oAr: ['الراحة في السرير', 'تدريب القوة والتوازن مع مراجعة الأدوية', 'التقييد', 'التهدئة'],
         c: 1,
-        e: 'Exercise and deprescribing address the main causes.',
-        eAr: 'التمرين وإيقاف الأدوية غير اللازمة يعالجان الأسباب الأساسية.',
+        e: 'Exercise and deprescribing address the main causes. Combining exercise with medication review optimizes physical function and minimizes side effects.',
+        eAr: 'التمرين وإيقاف الأدوية غير اللازمة يعالجان الأسباب الأساسية. دمج التمارين مع مراجعة الأدوية يحسن الوظيفة الجسدية ويقلل الآثار الجانبية.',
       },
       {
         q: 'Why is restraint use inappropriate for fall prevention?',
@@ -6550,8 +6555,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Help the patient up quickly', 'Assess for injury before moving', 'Give analgesia and walk them', 'Document later'],
         oAr: ['رفع المريض سريعاً', 'تقييم الإصابة قبل التحريك', 'إعطاء مسكن والمشي به', 'التوثيق لاحقاً'],
         c: 1,
-        e: 'Moving a fracture or spinal injury can cause further harm.',
-        eAr: 'تحريك كسر أو إصابة شوكية قد يسبب ضرراً إضافياً.',
+        e: 'Moving a fracture or spinal injury can cause further harm. Assessing first supports safe movement and prevents worsening injuries.',
+        eAr: 'تحريك كسر أو إصابة شوكية قد يسبب ضرراً إضافياً. التقييم أولاً يدعم الحركة الآمنة ويمنع تفاقم الإصابات.',
       },
       {
         q: 'A patient on warfarin falls and hits their head. The nurse should:',
@@ -6568,8 +6573,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Keeping the bed high', 'Low bed, dry floor and the call bell within reach', 'Dim lighting', 'Removing walking aids'],
         oAr: ['إبقاء السرير عالياً', 'سرير منخفض وأرض جافة وجرس في المتناول', 'إضاءة خافتة', 'إزالة معينات المشي'],
         c: 1,
-        e: 'Environmental adjustments remove the commonest hazards.',
-        eAr: 'تعديلات البيئة تزيل أكثر المخاطر شيوعاً. فالإضاءة والسطوح والمقابض تُراجع.',
+        e: 'Environmental adjustments remove the commonest hazards. A low bed, dry floor, and accessible call bell directly address key fall risks.',
+        eAr: 'تعديلات البيئة تزيل أكثر المخاطر شيوعاً. فالإضاءة والسطوح والمقابض تُراجع. السرير المنخفض والأرض الجافة وجرس النداء في المتناول تعالج مباشرة مخاطر السقوط الرئيسية.',
       },
       {
         q: 'Postural hypotension should be checked in a frail patient because it:',
@@ -6610,8 +6615,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What assistive technology is',
         tAr: 'ما هي التقنية المساعدة',
-        en: 'Assistive technology is any device or system that maintains or improves function: a walking frame, a raised toilet seat, a hearing aid, a communication board, a modified keyboard, a hoist. The right device compensates for an impairment and reduces the work of carers. It is chosen by matching the person, the task and the environment, not by ordering the most familiar item.',
-        ar: 'التقنية المساعدة أي جهاز أو نظام يحفظ الوظيفة أو يحسنها: مشاية أو مقعد مرحاض مرتفع أو معين سمعي أو لوح تواصل أو لوحة مفاتيح معدلة أو رافعة. والجهاز الصحيح يعوض العجز ويقلل جهد مقدمي الرعاية. ويُختار بمطابقة الشخص والمهمة والبيئة لا بطلب العنصر الأكثر شيوعاً.',
+        en: 'Assistive technology is any device or system that maintains or improves function: a walking frame, a raised toilet seat, a hearing aid, a communication board, a modified keyboard, a hoist. The right device compensates for an impairment and reduces the work of carers. It is chosen by matching the person, the task and the environment, not by ordering the most familiar item. Bedside scenario: You are assisting a patient who has difficulty walking due to a recent stroke. A walking frame is suggested, but you notice the patient struggles with balance and has a narrow bathroom door. You assess the patient\'s needs, considering their balance, the door width, and the home environment, then consult the therapist to check the device matches the person, task, and environment.',
+        ar: 'التقنية المساعدة أي جهاز أو نظام يحفظ الوظيفة أو يحسنها: مشاية أو مقعد مرحاض مرتفع أو معين سمعي أو لوح تواصل أو لوحة مفاتيح معدلة أو رافعة. والجهاز الصحيح يعوض العجز ويقلل جهد مقدمي الرعاية. ويُختار بمطابقة الشخص والمهمة والبيئة لا بطلب العنصر الأكثر شيوعاً. سيناريو سريري: تساعد مريضًا يعاني من صعوبة في المشي بسبب سكتة دماغية حديثة. يُقترح استخدام إطار مشي، لكنك تلاحظ أن المريض يعاني من عدم التوازن ولديه باب حمام ضيق. تقيّم احتياجات المريض، مع مراعاة توازنه، وعرض الباب، والبيئة المنزلية، ثم تتشاور مع المعالج لدعم تطابق الجهاز مع الشخص والمهمة والبيئة.',
         kp: [
           'Any device that maintains or improves function',
           'Compensates for impairment and reduces carer burden',
@@ -6626,8 +6631,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Assessment before prescribing',
         tAr: 'التقييم قبل الوصف',
-        en: 'Assessment covers strength, range, balance, cognition, vision, hearing, continence, home layout, door widths, stairs, floor surfaces, and who will help. Measure rather than guess. Involve the occupational therapist and physiotherapist. A device that is too heavy, too wide for the bathroom door or too complex will be abandoned, and abandonment wastes money and confidence.',
-        ar: 'يشمل التقييم القوة والمدى والتوازن والإدراك والبصر والسمع والتحكم بالبول وتخطيط المنزل وعرض الأبواب والسلالم وأسطح الأرض ومن سيساعد. وقِس ولا تخمّن. وأشرك المعالج الوظيفي والطبيعي. والجهاز الثقيل أو الأعرض من باب الحمام أو المعقد سيُهمل، والإهمال يهدر المال والثقة.',
+        en: 'Assessment covers strength, range, balance, cognition, vision, hearing, continence, home layout, door widths, stairs, floor surfaces, and who will help. Measure rather than guess. Involve the occupational therapist and physiotherapist. A device that is too heavy, too wide for the bathroom door or too complex will be abandoned, and abandonment wastes money and confidence. Bedside scenario: A patient with weakened leg muscles needs a walking aid. You assess their strength, balance, and home layout, measuring the bathroom door width and noting the stairs. You involve the occupational therapist to check the device fits the patient\'s needs and environment, avoiding a heavy or wide aid that might be abandoned due to impracticality.',
+        ar: 'يشمل التقييم القوة والمدى والتوازن والإدراك والبصر والسمع والتحكم بالبول وتخطيط المنزل وعرض الأبواب والسلالم وأسطح الأرض ومن سيساعد. وقِس ولا تخمّن. وأشرك المعالج الوظيفي والطبيعي. والجهاز الثقيل أو الأعرض من باب الحمام أو المعقد سيُهمل، والإهمال يهدر المال والثقة. سيناريو سريري: يحتاج مريض يعاني من ضعف في عضلات الساقين إلى جهاز مساعدة على المشي. تقيّم قوته، وتوازنه، وتخطيط منزله، وتقيس عرض باب الحمام، وتلاحظ وجود السلالم. تشرك أخصائي العلاج الوظيفي لدعم ملاءمة الجهاز لاحتياجات المريض وبيئته، وتتجنب الأجهزة الثقيلة أو العريضة التي قد يتم التخلي عنها بسبب عدم عملية استخدامها.',
         kp: [
           'Assess strength, balance, cognition, senses and home layout',
           'Measure doors, stairs and surfaces; involve therapists',
@@ -6642,8 +6647,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Teaching and safety',
         tAr: 'التعليم والسلامة',
-        en: 'Teach and observe the patient using the device before discharge: how to sit, stand, turn, go up and down stairs and store it. Check brakes, rubber ferrules, frame height and weight limits. A walking aid that is too high causes shoulder pain and poor posture; too low causes stooping and falls. Document the equipment provided and who trained the patient and family.',
-        ar: 'علّم وراقب المريض يستخدم الجهاز قبل الخروج: كيف يجلس ويقف ويستدير ويصعد وينزل السلالم ويخزنه. وافحص المكابح والحلقات المطاطية وارتفاع الإطار وحدود الوزن. والمعين العالي يسبب ألم كتف وسوء قوام والمنخفض يسبب انحناءً وسقوطاً. ووثّق المعدات المقدمة ومن درّب المريض والأسرة.',
+        en: 'Teach and observe the patient using the device before discharge: how to sit, stand, turn, go up and down stairs and store it. Check brakes, rubber ferrules, frame height and weight limits. A walking aid that is too high causes shoulder pain and poor posture; too low causes stooping and falls. Document the equipment provided and who trained the patient and family. Bedside scenario: Before discharge with a new walking frame, you observe the patient transferring and walking on level ground, and check the brakes, ferrules and height with the therapist. You explain that a frame is not for stairs unless the therapy team has assessed a specific method, and you document the training and storage advice.',
+        ar: 'علّم وراقب المريض يستخدم الجهاز قبل الخروج: كيف يجلس ويقف ويستدير ويصعد وينزل السلالم ويخزنه. وافحص المكابح والحلقات المطاطية وارتفاع الإطار وحدود الوزن. والمعين العالي يسبب ألم كتف وسوء قوام والمنخفض يسبب انحناءً وسقوطاً. ووثّق المعدات المقدمة ومن درّب المريض والأسرة. سيناريو سريري: قبل الخروج بإطار مشي جديد، تراقب المريض أثناء الانتقال والمشي على أرض مستوية، وتفحص المكابح والأطراف المطاطية والارتفاع مع المعالج. تشرح أن الإطار ليس للسلالم ما لم يقيّم فريق التأهيل طريقة محددة، وتوثق التدريب ونصائح التخزين.',
         kp: [
           'Observe use before discharge, including stairs and storage',
           'Check brakes, ferrules, height and weight limits',
@@ -6658,8 +6663,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Funding, maintenance and adaptation',
         tAr: 'التمويل والصيانة والتعديل',
-        en: 'Equipment has to be paid for, delivered, maintained and repaired. Explain funding routes, waiting times and what to do if it breaks. Housing adaptation, such as a level-access shower, grab rails and ramps, often matters more than any single device. Plan for progression: a device needed now may be replaced as strength returns, and goals should be reviewed.',
-        ar: 'المعدات تحتاج تمويلاً وتوصيلاً وصيانة وإصلاحاً. واشرح طرق التمويل وأوقات الانتظار وما يُفعل عند العطل. وتعديل السكن كدش بلا درج وقضبان إمساك ومنحدرات غالباً أهم من أي جهاز منفرد. وخطّط للتقدم: فالجهاز اللازم الآن قد يُستبدل مع عودة القوة وينبغي مراجعة الأهداف.',
+        en: 'Equipment has to be paid for, delivered, maintained and repaired. Explain funding routes, waiting times and what to do if it breaks. Housing adaptation, such as a level-access shower, grab rails and ramps, often matters more than any single device. Plan for progression: a device needed now may be replaced as strength returns, and goals should be reviewed. Bedside scenario: You explain to a patient and their family the funding options for a hoist and the process for repairs. You discuss housing adaptations like grab rails and ramps, which may be more beneficial than the hoist. You plan for progression, suggesting a review of goals as the patient\'s strength improves and their needs change.',
+        ar: 'المعدات تحتاج تمويلاً وتوصيلاً وصيانة وإصلاحاً. واشرح طرق التمويل وأوقات الانتظار وما يُفعل عند العطل. وتعديل السكن كدش بلا درج وقضبان إمساك ومنحدرات غالباً أهم من أي جهاز منفرد. وخطّط للتقدم: فالجهاز اللازم الآن قد يُستبدل مع عودة القوة وينبغي مراجعة الأهداف. سيناريو سريري: تشرح للمريض وعائلته خيارات التمويل لرافعة وكيفية إجراء الإصلاحات. تناقش تعديلات السكن مثل قضبان الدعم والممرات المنحدرة، والتي قد تكون أكثر فائدة من الرافعة. تخطط للتقدم، وتقترح مراجعة الأهداف مع تحسن قوة المريض وتغير احتياجاته.',
         kp: [
           'Explain funding, delivery, maintenance and repair',
           'Housing adaptation often matters more than a device',
@@ -6688,8 +6693,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Only the diagnosis', 'Function, cognition, home layout and who will help', 'Only the patient weight', 'The hospital budget'],
         oAr: ['التشخيص فقط', 'الوظيفة والإدراك وتخطيط المنزل ومن سيساعد', 'وزن المريض فقط', 'ميزانية المستشفى'],
         c: 1,
-        e: 'A device must fit the person and the place it will be used.',
-        eAr: 'الجهاز يجب أن يناسب الشخص والمكان الذي سيُستخدم فيه.',
+        e: 'A device must fit the person and the place it will be used. Assessing function, cognition, home layout, and support supports the equipment is practical and usable.',
+        eAr: 'الجهاز يجب أن يناسب الشخص والمكان الذي سيُستخدم فيه. تقييم الوظيفة والإدراك وتصميم المنزل والدعم يدعم أن يكون الجهاز عملياً وقابلاً للاستخدام.',
       },
       {
         q: 'Which device measurement must be checked?',
@@ -6697,8 +6702,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Colour', 'Frame height and weight limit', 'Brand name', 'Country of origin'],
         oAr: ['اللون', 'ارتفاع الإطار وحد الوزن', 'اسم العلامة', 'بلد المنشأ'],
         c: 1,
-        e: 'Wrong height causes pain, poor posture and falls.',
-        eAr: 'الارتفاع الخاطئ يسبب ألماً وسوء قوام وسقوطاً.',
+        e: 'Wrong height causes pain, poor posture and falls. Checking frame height and weight limit supports the device is safe and effective for the user.',
+        eAr: 'الارتفاع الخاطئ يسبب ألماً وسوء قوام وسقوطاً. فحص ارتفاع الإطار وحد الوزن يدعم أن يكون الجهاز آمناً وفعالاً للمستخدم.',
       },
       {
         q: 'Which factor most often leads to equipment abandonment?',
@@ -6706,8 +6711,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Poor fit with the person or the home', 'Too much training', 'A written manual', 'Follow-up visits'],
         oAr: ['سوء الملاءمة للشخص أو المنزل', 'تدريب كثير', 'دليل مكتوب', 'زيارات متابعة'],
         c: 0,
-        e: 'Devices that are hard to use or store are not used.',
-        eAr: 'الأجهزة الصعبة الاستخدام أو التخزين لا تُستخدم.',
+        e: 'Devices that are hard to use or store are not used. Equipment that doesn\'t fit the person or home is often abandoned due to impracticality.',
+        eAr: 'الأجهزة الصعبة الاستخدام أو التخزين لا تُستخدم. الأجهزة التي لا تناسب الشخص أو المنزل غالباً ما تُهمل بسبب عدم ملاءمتها.',
       },
       {
         q: 'Which home adaptation has high impact?',
@@ -6715,8 +6720,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['A new sofa', 'Grab rails and a level-access shower', 'A larger television', 'Carpet in the bathroom'],
         oAr: ['أريكة جديدة', 'قضبان إمساك ودش بلا درج', 'تلفزيون أكبر', 'سجاد في الحمام'],
         c: 1,
-        e: 'Bathroom safety prevents the most common fall injuries.',
-        eAr: 'سلامة الحمام تمنع أكثر إصابات السقوط شيوعاً. فالقضبان والسطح غير القابل للانزلاق.',
+        e: 'Bathroom safety prevents the most common fall injuries. Grab rails and a level-access shower directly reduce fall risks in the most hazardous area.',
+        eAr: 'سلامة الحمام تمنع أكثر إصابات السقوط شيوعاً. فالقضبان والسطح غير القابل للانزلاق. القضبان والدش ذو الوصول المستوي يقللان مباشرة مخاطر السقوط في أكثر المناطق خطورة.',
       },
       {
         q: 'Before discharge the nurse must:',
@@ -6733,8 +6738,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Shoulder pain and poor posture', 'Faster walking', 'Better balance always', 'No effect'],
         oAr: ['ألم كتف وسوء قوام', 'مشياً أسرع', 'توازناً أفضل دائماً', 'لا أثر'],
         c: 0,
-        e: 'Correct height places the hand grip at the wrist crease.',
-        eAr: 'الارتفاع الصحيح يضع المقبض عند ثنية الرسغ. فالارتفاع الخاطئ يسبب ألماً وتقوساً.',
+        e: 'Correct height places the hand grip at the wrist crease. An incorrectly high frame forces shoulder shrugging and poor posture, causing strain and imbalance.',
+        eAr: 'الارتفاع الصحيح يضع المقبض عند ثنية الرسغ. فالارتفاع الخاطئ يسبب ألماً وتقوساً. الإطار المرتفع أكثر من اللازم يجبر على رفع الكتفين ووضعية سيئة، مما يسبب إجهاداً وعدم توازن.',
       },
       {
         q: 'Which is essential documentation after providing equipment?',
@@ -6742,8 +6747,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Nothing', 'What was provided and who was trained', 'The delivery company only', 'The cost only'],
         oAr: ['لا شيء', 'ما قُدم ومن دُرّب', 'شركة التوصيل فقط', 'التكلفة فقط'],
         c: 1,
-        e: 'The record shows the plan and the training happened.',
-        eAr: 'السجل يُظهر الخطة وحدوث التدريب. وبلا توثيق لا يمكن إثبات التدريب.',
+        e: 'The record shows the plan and the training happened. Documenting what was provided and who was trained supports accountability and continuity of care.',
+        eAr: 'السجل يُظهر الخطة وحدوث التدريب. وبلا توثيق لا يمكن إثبات التدريب. توثيق ما تم توفيره ومن تم تدريبه يدعم المساءلة واستمرارية الرعاية.',
       },
       {
         q: 'Why plan for equipment progression?',
@@ -6751,8 +6756,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['To sell more devices', 'Because needs change as strength returns and goals should be reviewed', 'Because devices expire', 'To reduce training'],
         oAr: ['لبيع أجهزة أكثر', 'لأن الاحتياجات تتغير مع عودة القوة وتُراجع الأهداف', 'لأن الأجهزة تنتهي صلاحيتها', 'لتقليل التدريب'],
         c: 1,
-        e: 'Over-supporting a recovering patient slows independence.',
-        eAr: 'الإفراط في الدعم لمريض يتعافى يبطئ الاستقلال.',
+        e: 'Over-supporting a recovering patient slows independence. Progressing equipment use as strength improves maintains challenge and motivation.',
+        eAr: 'الإفراط في الدعم لمريض يتعافى يبطئ الاستقلال. تطوير استخدام المعدات مع تحسن القوة يحافظ على التحدي والدافع.',
       },
       {
         q: 'Which professional usually leads equipment assessment?',
@@ -6760,8 +6765,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Occupational therapist', 'Radiographer', 'Phlebotomist', 'Porter'],
         oAr: ['المعالج الوظيفي', 'فني الأشعة', 'فني سحب الدم', 'الناقل'],
         c: 0,
-        e: 'Occupational therapy assesses daily tasks and adaptations.',
-        eAr: 'العلاج الوظيفي يقيّم المهام اليومية والتعديلات.',
+        e: 'Occupational therapy assesses daily tasks and adaptations. Occupational therapists are trained to evaluate and recommend equipment that supports independence in daily activities.',
+        eAr: 'العلاج الوظيفي يقيّم المهام اليومية والتعديلات. أخصائيو العلاج الوظيفي مدربون على تقييم وتوصية المعدات التي تدعم الاستقلالية في الأنشطة اليومية.',
       },
       {
         q: 'Which question matters when choosing a device?',
@@ -6769,8 +6774,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Does it match the brand used in the ward?', 'Can the patient use, store and transport it?', 'Is it the newest model?', 'Is it the same for everyone?'],
         oAr: ['هل يطابق ماركة القسم؟', 'هل يستطيع المريض استخدامه وتخزينه ونقله؟', 'هل هو الأحدث؟', 'هل هو نفسه للجميع؟'],
         c: 1,
-        e: 'Practical usability decides whether it is used at home.',
-        eAr: 'قابلية الاستخدام العملية تقرر استخدامه في المنزل.',
+        e: 'Practical usability decides whether it is used at home. If it\'s not practical, the patient won\'t use it consistently.',
+        eAr: 'قابلية الاستخدام العملية تقرر استخدامه في المنزل. إذا لم يكن عمليًا، لن يستخدمه المريض باستمرار.',
       },
       {
         q: 'A device breaks down at home. The patient should be told:',
@@ -6793,8 +6798,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Discharge planning starts at admission',
         tAr: 'تخطيط الخروج يبدأ عند الدخول',
-        en: 'Discharge planning begins on day one, not on the day the bed is needed. Ask early about the home, who lives there, stairs, money, work and caring duties. Identify what the patient will need to do at home and what must be true before they can: walk to the bathroom, manage medicines, prepare food, get to follow-up. Start referrals and equipment early because waiting times decide the date.',
-        ar: 'يبدأ تخطيط الخروج في اليوم الأول لا في يوم الحاجة للسرير. واسأل مبكراً عن المنزل ومن يسكن فيه والسلالم والمال والعمل وأعباء الرعاية. وحدد ما سيحتاج المريض فعله في المنزل وما يجب أن يتحقق قبل ذلك: المشي للحمام وإدارة الأدوية وتحضير الطعام والوصول للمتابعة. وابدأ الإحالات والمعدات مبكراً فأوقات الانتظار تحدد التاريخ.',
+        en: 'Discharge planning begins on day one, not on the day the bed is needed. Ask early about the home, who lives there, stairs, money, work and caring duties. Identify what the patient will need to do at home and what must be true before they can: walk to the bathroom, manage medicines, prepare food, get to follow-up. Start referrals and equipment early because waiting times decide the date. Bedside scenario: You admit a patient after a stroke. You ask about their home, work, and caring duties. You find they live alone, have stairs, and manage finances independently. You start discharge planning by referring to occupational therapy for home assessment and equipment needs, checking a timely discharge.',
+        ar: 'يبدأ تخطيط الخروج في اليوم الأول لا في يوم الحاجة للسرير. واسأل مبكراً عن المنزل ومن يسكن فيه والسلالم والمال والعمل وأعباء الرعاية. وحدد ما سيحتاج المريض فعله في المنزل وما يجب أن يتحقق قبل ذلك: المشي للحمام وإدارة الأدوية وتحضير الطعام والوصول للمتابعة. وابدأ الإحالات والمعدات مبكراً فأوقات الانتظار تحدد التاريخ. سيناريو سريري: تستقبل مريضًا بعد إصابته بسكتة دماغية. تسأله عن منزله، وعمله، ومسؤولياته في الرعاية. تكتشف أنه يعيش بمفرده، ولديه سلالم، ويدير شؤونه المالية بشكل مستقل. تبدأ التخطيط للخروج من المستشفى عن طريق إحالته إلى العلاج الوظيفي لتقييم المنزل واحتياجات المعدات، مما يدعم خروجًا في الوقت المناسب.',
         kp: [
           'Begins at admission, not when the bed is needed',
           'Ask about home, stairs, money, work and caring duties',
@@ -6809,8 +6814,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'A safe discharge',
         tAr: 'خروج آمن',
-        en: 'Safe discharge requires stable clinical condition, a written plan, correct medicines with explanation, equipment in place, follow-up booked, warning signs taught and a contact route. Reconcile medicines against what the patient was taking before, stopping what is no longer needed. Check that the patient can actually open the containers and read the labels. Give the plan to the patient and the carer.',
-        ar: 'الخروج الآمن يتطلب حالة إكلينيكية مستقرة وخطة مكتوبة وأدوية صحيحة مع شرح ومعدات موجودة ومتابعة محجوزة وعلامات إنذار معلّمة وطريق تواصل. وطابق الأدوية مع ما كان يتناوله المريض وأوقف ما لم يعد لازماً. وتأكد من قدرته على فتح العبوات وقراءة الملصقات. وأعطِ الخطة للمريض ومقدم الرعاية.',
+        en: 'Safe discharge requires stable clinical condition, a written plan, correct medicines with explanation, equipment in place, follow-up booked, warning signs taught and a contact route. Reconcile medicines against what the patient was taking before, stopping what is no longer needed. Check that the patient can actually open the containers and read the labels. Give the plan to the patient and the carer. Bedside scenario: You prepare a patient for discharge after a hip replacement. You reconcile their medicines and query with the prescriber or pharmacist any that may no longer be needed, and check they can open containers and read labels. You give the written plan to the patient and their carer, checking they understand warning signs and whom to contact.',
+        ar: 'الخروج الآمن يتطلب حالة إكلينيكية مستقرة وخطة مكتوبة وأدوية صحيحة مع شرح ومعدات موجودة ومتابعة محجوزة وعلامات إنذار معلّمة وطريق تواصل. وطابق الأدوية مع ما كان يتناوله المريض وأوقف ما لم يعد لازماً. وتأكد من قدرته على فتح العبوات وقراءة الملصقات. وأعطِ الخطة للمريض ومقدم الرعاية. سيناريو سريري: تعد مريضًا للخروج بعد استبدال الورك. تقوم بمطابقة أدويته والتحقق مع الطبيب أو الصيدلي من أي أدوية قد لا تكون ضرورية بعد الآن، وتتأكد من قدرته على فتح العبوات وقراءة الملصقات. تعطي الخطة المكتوبة للمريض ومقدم الرعاية، وتتأكد من فهمهم لعلامات التحذير ومن يجب الاتصال به.',
         kp: [
           'Stable condition, written plan, correct medicines, equipment, follow-up',
           'Reconcile medicines and stop what is no longer needed',
@@ -6825,8 +6830,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Transitions and communication',
         tAr: 'الانتقالات والتواصل',
-        en: 'Most harm happens at transitions. Send a discharge summary that the next clinician can read: diagnosis, procedures, medicines with reasons, results pending, follow-up and what to do if worse. Use a structured handover to community services. Confirm the patient knows who to call and when, and that the community team knows the patient is coming. A phone call after discharge catches problems early.',
-        ar: 'معظم الضرر يحدث عند الانتقالات. أرسل ملخص خروج يستطيع الطبيب التالي قراءته: التشخيص والإجراءات والأدوية مع أسبابها والنتائج المعلقة والمتابعة وما يُفعل عند التدهور. واستخدم تسليماً منظماً لخدمات المجتمع. وأكد أن المريض يعرف بمن يتصل ومتى وأن فريق المجتمع يعرف بقدومه. ومكالمة بعد الخروج تكشف المشكلات مبكراً.',
+        en: 'Most harm happens at transitions. Send a discharge summary that the next clinician can read: diagnosis, procedures, medicines with reasons, results pending, follow-up and what to do if worse. Use a structured handover to community services. Confirm the patient knows who to call and when, and that the community team knows the patient is coming. A phone call after discharge catches problems early. Bedside scenario: You discharge a patient after a complex surgery. You send a detailed summary to the community team, including pending results and follow-up plans. You confirm the patient knows who to call and when, and you schedule a follow-up call to catch any early issues.',
+        ar: 'معظم الضرر يحدث عند الانتقالات. أرسل ملخص خروج يستطيع الطبيب التالي قراءته: التشخيص والإجراءات والأدوية مع أسبابها والنتائج المعلقة والمتابعة وما يُفعل عند التدهور. واستخدم تسليماً منظماً لخدمات المجتمع. وأكد أن المريض يعرف بمن يتصل ومتى وأن فريق المجتمع يعرف بقدومه. ومكالمة بعد الخروج تكشف المشكلات مبكراً. سيناريو سريري: تُخرج مريضاً بعد عملية جراحية معقدة. ترسل ملخصًا مفصلاً إلى فريق المجتمع، بما في ذلك النتائج المعلقة وخطط المتابعة. تتأكد من أن المريض يعرف من يتصل ومتى، وتخطط لمكالمة متابعة لاكتشاف أي مشاكل مبكرة.',
         kp: [
           'Send a readable discharge summary including pending results',
           'Confirm the patient knows who to call and community knows they are coming',
@@ -6841,8 +6846,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Community reintegration',
         tAr: 'الاندماج المجتمعي',
-        en: 'Reintegration means returning to roles: work, school, caring, worship, social life and hobbies. Ask about transport, accessibility, benefits and housing. Link the patient to peer support and community groups. Consider vocational rehabilitation and reasonable adjustments at work. Loneliness after discharge is common and predicts readmission; a named contact and a planned first outing help.',
-        ar: 'الاندماج يعني العودة للأدوار: العمل والدراسة والرعاية والعبادة والحياة الاجتماعية والهوايات. واسأل عن الانتقال وإمكانية الوصول والمزايا والسكن. واربط المريض بدعم الأقران والمجموعات المجتمعية. وفكر في التأهيل المهني والتعديلات المعقولة في العمل. والوحدة بعد الخروج شائعة وتتنبأ بإعادة الدخول؛ واسم شخص للتواصل وأول خروج مخطط يساعدان.',
+        en: 'Reintegration means returning to roles: work, school, caring, worship, social life and hobbies. Ask about transport, accessibility, benefits and housing. Link the patient to peer support and community groups. Consider vocational rehabilitation and reasonable adjustments at work. Loneliness after discharge is common and predicts readmission; a named contact and a planned first outing help. Bedside scenario: You support a patient returning to work after rehabilitation. You discuss transport, accessibility, and workplace adjustments. You link them to vocational rehabilitation services and a peer support group. You plan a first outing and provide a named contact to reduce loneliness and support reintegration.',
+        ar: 'الاندماج يعني العودة للأدوار: العمل والدراسة والرعاية والعبادة والحياة الاجتماعية والهوايات. واسأل عن الانتقال وإمكانية الوصول والمزايا والسكن. واربط المريض بدعم الأقران والمجموعات المجتمعية. وفكر في التأهيل المهني والتعديلات المعقولة في العمل. والوحدة بعد الخروج شائعة وتتنبأ بإعادة الدخول؛ واسم شخص للتواصل وأول خروج مخطط يساعدان. سيناريو سريري: تدعم مريضًا يعود إلى العمل بعد إعادة التأهيل. تناقش معه النقل، وإمكانية الوصول، والتعديلات في مكان العمل. تربطه بخدمات إعادة التأهيل المهني ومجموعة دعم الأقران. تخطط لأول نزهة وتقدم له جهة اتصال محددة لتقليل الشعور بالوحدة ودعم إعادة الاندماج.',
         kp: [
           'Return to work, school, caring, worship and social roles',
           'Ask about transport, accessibility, benefits and housing',
@@ -6880,8 +6885,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Giving all previous medicines', 'Comparing the new list with what the patient took before and stopping what is not needed', 'Stopping everything', 'Prescribing the cheapest drugs'],
         oAr: ['إعطاء كل الأدوية السابقة', 'مقارنة القائمة الجديدة بما كان يتناوله وإيقاف غير اللازم', 'إيقاف كل شيء', 'وصف أرخص الأدوية'],
         c: 1,
-        e: 'Unreconciled lists cause duplication, omission and overdose.',
-        eAr: 'القوائم غير المطابقة تسبب التكرار والإغفال والجرعة الزائدة.',
+        e: 'Unreconciled lists cause duplication, omission and overdose. Only necessary medicines should continue after discharge.',
+        eAr: 'القوائم غير المطابقة تسبب التكرار والإغفال والجرعة الزائدة. يجب أن تستمر الأدوية الضرورية فقط بعد الخروج.',
       },
       {
         q: 'Which item must be in a discharge summary?',
@@ -6898,8 +6903,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Poor transitions and communication gaps', 'Too much information', 'Early follow-up', 'Written plans'],
         oAr: ['الانتقالات السيئة وفجوات التواصل', 'معلومات كثيرة', 'متابعة مبكرة', 'خطط مكتوبة'],
         c: 0,
-        e: 'Handover failures at transitions are the leading cause.',
-        eAr: 'إخفاقات التسليم عند الانتقالات السبب الأول. فالتسليم المنظم شرط للسلامة.',
+        e: 'Handover failures at transitions are the leading cause. Effective communication and coordination during transitions are crucial to preventing harm and ensuring patient safety.',
+        eAr: 'إخفاقات التسليم عند الانتقالات السبب الأول. فالتسليم المنظم شرط للسلامة. الاتصال الفعال والتنسيق أثناء الانتقالات أمر بالغ الأهمية لمنع الضرر ودعم سلامة المريض.',
       },
       {
         q: 'Which check ensures the patient can manage medicines at home?',
@@ -6907,8 +6912,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Asking if they understand', 'Watching them open containers and read labels', 'Giving a leaflet', 'Assuming a carer will do it'],
         oAr: ['السؤال هل يفهمون', 'مشاهدتهم يفتحون العبوات ويقرؤون الملصقات', 'إعطاء منشور', 'افتراض أن مقدم الرعاية سيفعل'],
         c: 1,
-        e: 'Practical ability, vision and dexterity all matter.',
-        eAr: 'القدرة العملية والبصر والمهارة اليدوية كلها مهمة.',
+        e: 'Practical ability, vision and dexterity all matter. Direct observation reveals actual ability better than self-report.',
+        eAr: 'القدرة العملية والبصر والمهارة اليدوية كلها مهمة. الملاحظة المباشرة تكشف القدرة الفعلية أفضل من التقرير الذاتي.',
       },
       {
         q: 'A follow-up phone call after discharge is valuable because it:',
@@ -6916,8 +6921,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Replaces the clinic visit', 'Detects problems early and answers questions', 'Reduces documentation', 'Is required by law'],
         oAr: ['تستبدل زيارة العيادة', 'تكشف المشكلات مبكراً وتجيب عن الأسئلة', 'تقلل التوثيق', 'مطلوبة قانوناً'],
         c: 1,
-        e: 'Early contact prevents avoidable readmission.',
-        eAr: 'التواصل المبكر يمنع إعادة دخول يمكن تجنبها. فالمكالمة بعد يومين تكشف التدهور.',
+        e: 'Early contact prevents avoidable readmission. Proactive outreach identifies issues before they escalate into crises.',
+        eAr: 'التواصل المبكر يمنع إعادة دخول يمكن تجنبها. فالمكالمة بعد يومين تكشف التدهور. التواصل الاستباقي يحدد المشاكل قبل أن تتفاقم إلى أزمات.',
       },
       {
         q: 'Which is part of community reintegration?',
@@ -6925,8 +6930,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Returning to work and social roles', 'Staying indoors', 'Avoiding all transport', 'Stopping hobbies'],
         oAr: ['العودة للعمل والأدوار الاجتماعية', 'البقاء في المنزل', 'تجنب كل وسائل الانتقال', 'إيقاف الهوايات'],
         c: 0,
-        e: 'Reintegration is about participation, not just survival.',
-        eAr: 'الاندماج عن المشاركة لا مجرد البقاء. فالعودة للعمل والهوايات هدف.',
+        e: 'Reintegration is about participation, not just survival. Full participation in life activities is the ultimate goal.',
+        eAr: 'الاندماج عن المشاركة لا مجرد البقاء. فالعودة للعمل والهوايات هدف. المشاركة الكاملة في أنشطة الحياة هي الهدف النهائي.',
       },
       {
         q: 'Why ask about transport before discharge?',
@@ -6934,8 +6939,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['To arrange a taxi for staff', 'Because inability to travel makes follow-up and rehabilitation impossible', 'To calculate parking', 'It is not relevant'],
         oAr: ['لترتيب سيارة للعاملين', 'لأن تعذر الانتقال يجعل المتابعة والتأهيل مستحيلين', 'لحساب الوقوف', 'غير مهم'],
         c: 1,
-        e: 'A plan that cannot be reached is not a plan.',
-        eAr: 'الخطة التي لا يمكن الوصول إليها ليست خطة. فالكلفة والمواصلات تُحسب.',
+        e: 'A plan that cannot be reached is not a plan. Transport barriers prevent access to care, making follow-up and rehabilitation impossible.',
+        eAr: 'الخطة التي لا يمكن الوصول إليها ليست خطة. فالكلفة والمواصلات تُحسب. حواجز النقل تمنع الوصول للرعاية، مما يجعل المتابعة وإعادة التأهيل مستحيلة.',
       },
       {
         q: 'Which patient is at highest risk after discharge?',
@@ -6952,8 +6957,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Is unrelated to health', 'Predicts readmission and worsens self-care', 'Only affects mood', 'Is inevitable'],
         oAr: ['غير مرتبطة بالصحة', 'تتنبأ بإعادة الدخول وتضعف الرعاية الذاتية', 'تؤثر على المزاج فقط', 'حتمية'],
         c: 1,
-        e: 'Social connection is a clinical variable.',
-        eAr: 'الارتباط الاجتماعي متغير إكلينيكي. فالعزلة ترفع الوفيات مثل عوامل الخطر.',
+        e: 'Social connection is a clinical variable. Loneliness worsens self-care and predicts readmission, impacting health outcomes.',
+        eAr: 'الارتباط الاجتماعي متغير إكلينيكي. فالعزلة ترفع الوفيات مثل عوامل الخطر. العزلة تضعف العناية الذاتية وتتنبأ بإعادة الدخول، مما يؤثر على النتائج الصحية.',
       },
       {
         q: 'Which instruction about warning signs is essential at discharge?',
@@ -6976,8 +6981,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Following the journey',
         tAr: 'متابعة الرحلة',
-        en: 'A surgical oncology patient moves through assessment, preparation, operation, recovery, adjuvant treatment and rehabilitation. Each phase carries risks that start in the one before: poor nutrition before surgery delays wound healing after it, uncontrolled pain on day one prevents mobilisation on day two, and untreated nausea after chemotherapy causes dehydration that cancels the next cycle. Think forward two steps, not one.',
-        ar: 'مريض الأورام الجراحي يمر بالتقييم والتحضير والعملية والتعافي والعلاج المساعد والتأهيل. وكل مرحلة تحمل مخاطر تبدأ في التي قبلها: فسوء التغذية قبل الجراحة يؤخر شفاء الجرح بعدها، والألم غير المضبوط في اليوم الأول يمنع الحركة في الثاني، والغثيان غير المعالج بعد العلاج الكيميائي يسبب جفافاً يلغي الجرعة التالية. فكر بخطوتين للأمام لا واحدة.',
+        en: 'A surgical oncology patient moves through assessment, preparation, operation, recovery, adjuvant treatment and rehabilitation. Each phase carries risks that start in the one before: poor nutrition before surgery delays wound healing after it, uncontrolled pain on day one prevents mobilisation on day two, and untreated nausea after chemotherapy causes dehydration that cancels the next cycle. Think forward two steps, not one. Bedside scenario: You notice a patient scheduled for surgery has poor nutritional intake. Thinking two steps ahead, you assess their nutritional status and escalate concerns to the team, knowing this could delay wound healing post-operation. You document your findings and teach the patient about the importance of nutrition in recovery, coordinating with dietetics for a plan.',
+        ar: 'مريض الأورام الجراحي يمر بالتقييم والتحضير والعملية والتعافي والعلاج المساعد والتأهيل. وكل مرحلة تحمل مخاطر تبدأ في التي قبلها: فسوء التغذية قبل الجراحة يؤخر شفاء الجرح بعدها، والألم غير المضبوط في اليوم الأول يمنع الحركة في الثاني، والغثيان غير المعالج بعد العلاج الكيميائي يسبب جفافاً يلغي الجرعة التالية. فكر بخطوتين للأمام لا واحدة. سيناريو سريري: تلاحظ أن مريضًا مقررًا للجراحة يعاني من سوء التغذية. بالتفكير خطوتين إلى الأمام، تقيّم حالته الغذائية وتصعّد المخاوف إلى الفريق، مدركًا أن ذلك قد يؤخر التئام الجروح بعد الجراحة. توثق ملاحظاتك وتشرح للمريض أهمية التغذية في التعافي، وتنسق مع أخصائي التغذية لوضع خطة.',
         kp: [
           'Assessment, preparation, operation, recovery, adjuvant treatment, rehabilitation',
           'Risks in one phase begin in the one before',
@@ -6992,8 +6997,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Prioritising across problems',
         tAr: 'ترتيب الأولويات بين المشكلات',
-        en: 'When several problems compete, ask what will cause harm first. A patient with a new fever, a painful wound and anxiety needs the fever investigated first. A patient who is breathless, hypotensive and bleeding needs circulation and airway before analgesia. Ranking is clinical judgement, and it changes as the situation changes: reassess after every action rather than following a fixed list.',
-        ar: 'عندما تتنافس عدة مشكلات اسأل ما سيسبب الضرر أولاً. فالمريض بحمى جديدة وجرح مؤلم وقلق يحتاج تقصي الحمى أولاً. والمريض بضيق نفس وهبوط ضغط ونزف يحتاج الدورة والمجرى قبل التسكين. والترتيب حكم إكلينيكي يتغير مع تغير الحالة: أعد التقييم بعد كل إجراء بدل اتباع قائمة ثابتة.',
+        en: 'When several problems compete, ask what will cause harm first. A patient with a new fever, a painful wound and anxiety needs the fever investigated first. A patient who is breathless, hypotensive and bleeding needs circulation and airway before analgesia. Ranking is clinical judgement, and it changes as the situation changes: reassess after every action rather than following a fixed list. Bedside scenario: A postoperative patient has fever, wound pain and anxiety. You assess airway, breathing and circulation first, escalate the fever for prompt medical review and sepsis screening, and give prescribed treatment. You then reassess pain and anxiety, support comfort, and document each step and the response.',
+        ar: 'عندما تتنافس عدة مشكلات اسأل ما سيسبب الضرر أولاً. فالمريض بحمى جديدة وجرح مؤلم وقلق يحتاج تقصي الحمى أولاً. والمريض بضيق نفس وهبوط ضغط ونزف يحتاج الدورة والمجرى قبل التسكين. والترتيب حكم إكلينيكي يتغير مع تغير الحالة: أعد التقييم بعد كل إجراء بدل اتباع قائمة ثابتة. سيناريو سريري: مريض بعد الجراحة لديه حمى وألم جرح وقلق. تقيّم مجرى الهواء والتنفس والدورة الدموية أولاً، وتصعّد الحمى لمراجعة طبية سريعة وفحص إنتان، وتعطي العلاج الموصوف. ثم تعيد تقييم الألم والقلق، وتدعم الراحة، وتوثق كل خطوة والاستجابة.',
         kp: [
           'Ask what will cause harm first',
           'Fever outranks anxiety; circulation outranks analgesia in shock',
@@ -7008,8 +7013,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Keeping comfort and dignity central',
         tAr: 'إبقاء الراحة والكرامة في المركز',
-        en: 'In a case driven by scans and schedules, the person can disappear. Introduce yourself, explain what is happening, cover the patient during examinations, ask about pain, thirst and the toilet, and involve them in decisions. Ask what matters to them this week, not only what the plan is this month. Dignity is a clinical outcome, not a courtesy.',
-        ar: 'في حالة تحركها الصور والجداول قد يغيب الشخص. عرّف بنفسك واشرح ما يحدث وغطِّ المريض أثناء الفحص واسأل عن الألم والعطش والحمام وأشركه في القرارات. واسأل عما يهمه هذا الأسبوع لا فقط ما الخطة هذا الشهر. والكرامة نتيجة إكلينيكية لا مجاملة.',
+        en: 'In a case driven by scans and schedules, the person can disappear. Introduce yourself, explain what is happening, cover the patient during examinations, ask about pain, thirst and the toilet, and involve them in decisions. Ask what matters to them this week, not only what the plan is this month. Dignity is a clinical outcome, not a courtesy. Bedside scenario: During a busy shift, you take a moment to introduce yourself to a chemotherapy patient, explain the procedure, and cover them during examination. You ask about their pain, thirst, and toileting needs, and what matters most to them this week. You document their responses and involve them in decisions, checking their dignity remains central.',
+        ar: 'في حالة تحركها الصور والجداول قد يغيب الشخص. عرّف بنفسك واشرح ما يحدث وغطِّ المريض أثناء الفحص واسأل عن الألم والعطش والحمام وأشركه في القرارات. واسأل عما يهمه هذا الأسبوع لا فقط ما الخطة هذا الشهر. والكرامة نتيجة إكلينيكية لا مجاملة. سيناريو سريري: خلال نوبة عمل مزدحمة، تأخذ لحظة لتقديم نفسك لمريض يخضع للعلاج الكيميائي، وتشرح الإجراء، وتغطيه أثناء الفحص. تسأل عن الألم والعطش واحتياجات التبول، وما هو أهم شيء بالنسبة لهم هذا الأسبوع. توثق إجاباتهم وتشركهم في القرارات، مع دعم بقاء كرامتهم في الصدارة.',
         kp: [
           'Introduce yourself, explain, cover the patient, ask about pain, thirst and toileting',
           'Ask what matters this week',
@@ -7024,8 +7029,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Communication across teams',
         tAr: 'التواصل بين الفرق',
-        en: 'Surgical, oncology, palliative and rehabilitation teams see different parts of the same patient. Use structured handovers and write down decisions with the date and the decision maker. Repeat the plan back to the patient in one version so they are not given three. When teams disagree, escalate to a named clinician rather than leaving the patient in the gap.',
-        ar: 'فرق الجراحة والأورام والتلطيف والتأهيل ترى أجزاء مختلفة من المريض نفسه. واستخدم تسليماً منظماً واكتب القرارات بتاريخها وصاحبها. وأعد الخطة للمريض بصيغة واحدة حتى لا يُعطى ثلاثاً. وعند اختلاف الفرق صعّد لطبيب مسمى بدل ترك المريض في الفراغ.',
+        en: 'Surgical, oncology, palliative and rehabilitation teams see different parts of the same patient. Use structured handovers and write down decisions with the date and the decision maker. Repeat the plan back to the patient in one version so they are not given three. When teams disagree, escalate to a named clinician rather than leaving the patient in the gap. Bedside scenario: You notice conflicting information in a patient\'s plan from different teams. You use a structured handover to clarify dated decisions and named decision-makers. You repeat the unified plan to the patient, checking they receive one clear version. When teams disagree, you escalate to a named clinician, documenting the process and outcome.',
+        ar: 'فرق الجراحة والأورام والتلطيف والتأهيل ترى أجزاء مختلفة من المريض نفسه. واستخدم تسليماً منظماً واكتب القرارات بتاريخها وصاحبها. وأعد الخطة للمريض بصيغة واحدة حتى لا يُعطى ثلاثاً. وعند اختلاف الفرق صعّد لطبيب مسمى بدل ترك المريض في الفراغ. سيناريو سريري: تلاحظ معلومات متضاربة في خطة المريض من فرق مختلفة. تستخدم تسليمًا منظمًا لتوضيح القرارات المؤرخة وأسماء صانعي القرار. تكرر الخطة الموحدة للمريض، مع دعم حصوله على نسخة واضحة واحدة. عند اختلاف الفرق، تصعد الأمر إلى طبيب معين، مع توثيق العملية والنتيجة.',
         kp: [
           'Structured handovers with dated decisions and named decision makers',
           'Give the patient one version of the plan',
@@ -7072,8 +7077,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Wound healing directly', 'Mobilisation, breathing and discharge', 'Laboratory results', 'Visiting hours'],
         oAr: ['شفاء الجرح مباشرة', 'الحركة والتنفس والخروج', 'نتائج المختبر', 'ساعات الزيارة'],
         c: 1,
-        e: 'Pain prevents the activity that prevents complications.',
-        eAr: 'الألم يمنع النشاط الذي يمنع المضاعفات. فالتسكين الجيد يسرع التعافي.',
+        e: 'Pain prevents the activity that prevents complications. Pain hinders mobilisation and breathing, delaying discharge and increasing complications.',
+        eAr: 'الألم يمنع النشاط الذي يمنع المضاعفات. فالتسكين الجيد يسرع التعافي. الألم يعيق الحركة والتنفس، مما يؤخر الخروج ويزيد المضاعفات.',
       },
       {
         q: 'Untreated chemotherapy nausea can lead to:',
@@ -7081,8 +7086,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Dehydration that delays the next cycle', 'Better absorption', 'Improved appetite', 'Faster recovery'],
         oAr: ['جفاف يؤخر الجرعة التالية', 'امتصاص أفضل', 'تحسن الشهية', 'تعافٍ أسرع'],
         c: 0,
-        e: 'Fluid loss and poor intake interrupt planned treatment.',
-        eAr: 'فقد السوائل وقلة التناول يعطلان العلاج المخطط.',
+        e: 'Fluid loss and poor intake interrupt planned treatment. Dehydration from untreated nausea can delay the next chemotherapy cycle.',
+        eAr: 'فقد السوائل وقلة التناول يعطلان العلاج المخطط. الجفاف الناتج عن الغثيان غير المعالج قد يؤخر الدورة التالية من العلاج الكيميائي.',
       },
       {
         q: 'When teams disagree about the plan, the nurse should:',
@@ -7090,8 +7095,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Choose one silently', 'Escalate to a named clinician and ensure a decision is documented', 'Ask the patient to decide', 'Delay all care'],
         oAr: ['اختيار واحدة بصمت', 'التصعيد لطبيب مسمى وضمان توثيق قرار', 'سؤال المريض للقرار', 'تأخير كل رعاية'],
         c: 1,
-        e: 'The patient should not be left in the gap between teams.',
-        eAr: 'لا يجوز ترك المريض في الفراغ بين الفرق. فالمسؤولية تُحدد بالاسم.',
+        e: 'The patient should not be left in the gap between teams. Escalating to a named clinician supports accountability and timely decision-making.',
+        eAr: 'لا يجوز ترك المريض في الفراغ بين الفرق. فالمسؤولية تُحدد بالاسم. التصعيد إلى طبيب محدد بالاسم يدعم المساءلة واتخاذ القرار في الوقت المناسب.',
       },
       {
         q: 'Which handover practice reduces harm across phases?',
@@ -7099,8 +7104,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Verbal messages only', 'Structured handover with dated decisions and named owners', 'Assuming the next team knows', 'Skipping palliative input'],
         oAr: ['رسائل شفهية فقط', 'تسليم منظم مع قرارات مؤرخة وأصحاب مسمين', 'افتراض أن الفريق التالي يعرف', 'تخطي رأي التلطيف'],
         c: 1,
-        e: 'Written, owned decisions survive shift changes.',
-        eAr: 'القرارات المكتوبة ذات الصاحب تصمد أمام تغير الورديات.',
+        e: 'Written, owned decisions survive shift changes. Structured handovers with dated decisions and named owners reduce errors across shifts.',
+        eAr: 'القرارات المكتوبة ذات الصاحب تصمد أمام تغير الورديات. التسليم المنظم مع قرارات مؤرخة وأصحاب محددين يقلل الأخطاء بين الورديات.',
       },
       {
         q: 'Asking "what matters to you this week" helps because:',
@@ -7117,8 +7122,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Proceed without comment', 'Report so nutrition is addressed before treatment', 'Give a high-dose vitamin', 'Delay all appointments indefinitely'],
         oAr: ['المضي دون تعليق', 'الإبلاغ لمعالجة التغذية قبل العلاج', 'إعطاء فيتامين بجرعة عالية', 'تأجيل كل المواعيد بلا حد'],
         c: 1,
-        e: 'Malnutrition reduces tolerance and increases complications.',
-        eAr: 'سوء التغذية يقلل التحمل ويزيد المضاعفات. فالتغذية جزء من التأهيل.',
+        e: 'Malnutrition reduces tolerance and increases complications. Addressing malnutrition before treatment improves tolerance and reduces complications.',
+        eAr: 'سوء التغذية يقلل التحمل ويزيد المضاعفات. فالتغذية جزء من التأهيل. معالجة سوء التغذية قبل العلاج تحسن التحمل وتقلل المضاعفات.',
       },
       {
         q: 'Which action is a nursing priority in a bleeding postoperative patient with low blood pressure?',
@@ -7135,8 +7140,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Discussing only with the family', 'Giving one consistent version of the plan and checking understanding', 'Giving each team version separately', 'Avoiding the patient'],
         oAr: ['الحوار مع الأسرة فقط', 'إعطاء صيغة واحدة متسقة والتحقق من الفهم', 'إعطاء نسخة كل فريق منفصلة', 'تجنب المريض'],
         c: 1,
-        e: 'Consistent messaging reduces confusion and anxiety.',
-        eAr: 'الرسائل المتسقة تقلل الالتباس والقلق. فيُتفق على متحدث واحد للأسرة.',
+        e: 'Consistent messaging reduces confusion and anxiety. One consistent plan version supports the patient understands and adheres to care.',
+        eAr: 'الرسائل المتسقة تقلل الالتباس والقلق. فيُتفق على متحدث واحد للأسرة. نسخة واحدة متسقة من الخطة تدعم فهم المريض والتزامه بالرعاية.',
       },
       {
         q: 'Which patient need is easiest to overlook during a busy surgical list?',
@@ -7159,8 +7164,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The facts examiners test',
         tAr: 'الحقائق التي يختبرها الممتحنون',
-        en: 'Certain facts appear again and again: fasting intervals, prophylactic antibiotic timing within 60 minutes, WHO checklist stages, PACU discharge criteria, drain output that means bleeding, febrile neutropenia thresholds and time to antibiotics, tumour lysis electrolyte pattern, dysreflexia triggers and first action, and the hypoglycaemia rule of 15. Learn them as patterns, not lists.',
-        ar: 'حقائق معينة تتكرر: فواصل الصيام وتوقيت المضاد الوقائي خلال 60 دقيقة ومراحل قائمة منظمة الصحة ومعايير الخروج من الإنعاش وتصريف المصرف الذي يعني نزفاً وحدود نقص العدلات الحموي والزمن للمضادات ونمط شوارد تحلل الورم ومحفزات خلل المنعكسات وأول إجراء وقاعدة 15 لنقص السكر. تعلمها كأنماط لا قوائم.',
+        en: 'Certain facts appear again and again: fasting intervals, prophylactic antibiotic timing within 60 minutes, WHO checklist stages, PACU discharge criteria, drain output that means bleeding, febrile neutropenia thresholds and time to antibiotics, tumour lysis electrolyte pattern, dysreflexia triggers and first action, and the hypoglycaemia rule of 15. Learn them as patterns, not lists. Bedside scenario: You are preparing a patient for surgery. You notice the antibiotic prophylaxis was given outside the usual timing window. You assess the patient\'s stability, escalate concerns to the surgeon, and document the timing discrepancy. Later, you teach the patient about drain output patterns to watch for, linking this to the WHO checklist stages you followed earlier.',
+        ar: 'حقائق معينة تتكرر: فواصل الصيام وتوقيت المضاد الوقائي خلال 60 دقيقة ومراحل قائمة منظمة الصحة ومعايير الخروج من الإنعاش وتصريف المصرف الذي يعني نزفاً وحدود نقص العدلات الحموي والزمن للمضادات ونمط شوارد تحلل الورم ومحفزات خلل المنعكسات وأول إجراء وقاعدة 15 لنقص السكر. تعلمها كأنماط لا قوائم. سيناريو سريري: أثناء تحضير مريض للجراحة، تلاحظ أن المضاد الحيوي الوقائي أعطي خارج النافذة الزمنية المعتادة. تقيم استقرار المريض، تصعد المخاوف إلى الجراح، وتوثق التباين الزمني. لاحقًا، تعلم المريض عن أنماط تصريف الأنبوب التي يجب مراقبتها، وتربط ذلك بمراحل قائمة التحقق التي اتبعتها سابقًا.',
         kp: [
           'Fasting, antibiotic timing, checklist stages, PACU criteria',
           'Neutropenic fever, tumour lysis pattern, dysreflexia',
@@ -7175,8 +7180,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Reading the stem correctly',
         tAr: 'قراءة السؤال بشكل صحيح',
-        en: 'Most lost marks come from answering the wrong question. Look for "first", "initial", "priority", "most likely" and "which requires immediate action". Decide whether the patient is stable or unstable: in an unstable patient, act and assess together; in a stable one, assess first. Eliminate options that are unsafe, that delegate nursing judgement, or that delay treatment for paperwork.',
-        ar: 'معظم الدرجات المفقودة تأتي من الإجابة عن سؤال آخر. ابحث عن "أولاً" و"مبدئياً" و"الأولوية" و"الأرجح" و"أي يستدعي إجراءً فورياً". وحدد هل المريض مستقر أم غير مستقر: فغير المستقر يُعالج ويُقيَّم معاً والمستقر يُقيَّم أولاً. واستبعد الخيارات غير الآمنة أو التي تفوض حكماً تمريضياً أو تؤخر العلاج لأجل الأوراق.',
+        en: 'Most lost marks come from answering the wrong question. Look for "first", "initial", "priority", "most likely" and "which requires immediate action". Decide whether the patient is stable or unstable: in an unstable patient, act and assess together; in a stable one, assess first. Eliminate options that are unsafe, that delegate nursing judgement, or that delay treatment for paperwork. Bedside scenario: You read a stem about a post-operative patient with fever and tachycardia. The question asks for the \'first\' action. You recognize the patient as unstable, so you act and assess together, starting fluids and checking for infection signs. You eliminate options that delay treatment for charting, focusing on immediate care.',
+        ar: 'معظم الدرجات المفقودة تأتي من الإجابة عن سؤال آخر. ابحث عن "أولاً" و"مبدئياً" و"الأولوية" و"الأرجح" و"أي يستدعي إجراءً فورياً". وحدد هل المريض مستقر أم غير مستقر: فغير المستقر يُعالج ويُقيَّم معاً والمستقر يُقيَّم أولاً. واستبعد الخيارات غير الآمنة أو التي تفوض حكماً تمريضياً أو تؤخر العلاج لأجل الأوراق. سيناريو سريري: تقرأ سؤالًا عن مريض بعد العملية يعاني من حمى وتسارع في ضربات القلب. يطلب السؤال أول إجراء. تدرك أن المريض غير مستقر، لذا تتصرف وتقيّم معًا، تبدأ السوائل وتتحقق من علامات العدوى. تستبعد الخيارات التي تؤخر العلاج من أجل التوثيق، وتركز على الرعاية الفورية.',
         kp: [
           'Watch for first, initial, priority, most likely',
           'Unstable: act and assess together; stable: assess first',
@@ -7191,8 +7196,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Safety synthesis',
         tAr: 'تركيب السلامة',
-        en: 'Across every level, the same safety habits prevent most harm: correct identification, hand hygiene, medicine reconciliation, independent double checks for high-alert drugs, structured handover, speaking up, and documenting what was done and what was not. Errors are usually system failures with a human at the end; report them so the system changes.',
-        ar: 'عبر كل المستويات تمنع عادات السلامة نفسها معظم الضرر: التحقق من الهوية ونظافة اليدين ومطابقة الأدوية والتحقق المزدوج المستقل للأدوية عالية الخطورة والتسليم المنظم والتحدث والتوثيق لما فُعل وما لم يُفعل. والأخطاء غالباً إخفاقات نظام في نهايتها إنسان؛ فأبلغ عنها ليتغير النظام.',
+        en: 'Across every level, the same safety habits prevent most harm: correct identification, hand hygiene, medicine reconciliation, independent double checks for high-alert drugs, structured handover, speaking up, and documenting what was done and what was not. Errors are usually system failures with a human at the end; report them so the system changes. Bedside scenario: You are administering a high-alert medication. You perform an independent double check, verify patient identification, and check hand hygiene. After administration, you document the exact actions taken and speak up about a near miss you noticed earlier. You report the system issue to improve future safety.',
+        ar: 'عبر كل المستويات تمنع عادات السلامة نفسها معظم الضرر: التحقق من الهوية ونظافة اليدين ومطابقة الأدوية والتحقق المزدوج المستقل للأدوية عالية الخطورة والتسليم المنظم والتحدث والتوثيق لما فُعل وما لم يُفعل. والأخطاء غالباً إخفاقات نظام في نهايتها إنسان؛ فأبلغ عنها ليتغير النظام. سيناريو سريري: أثناء إعطاء دواء عالي الخطورة، تقوم بفحص مزدوج مستقل، تتحقق من هوية المريض، وتدعم نظافة اليدين. بعد الإعطاء، توثق الإجراءات المتخذة بالضبط وتتحدث عن حادثة كادت تحدث لاحظتها سابقًا. تبلغ عن المشكلة النظامية لتحسين السلامة المستقبلية.',
         kp: [
           'Identification, hand hygiene, reconciliation, double checks, handover',
           'Speak up and document what was and was not done',
@@ -7207,8 +7212,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Holding the whole patient',
         tAr: 'احتواء المريض كله',
-        en: 'Technical skill is not enough. The nurse who notices the patient has stopped eating, that the family is falling apart, that the pain is not just physical, or that the person has given up, changes the outcome. Ask one extra question, sit down for one minute, and write down what you saw. That is what makes care safe and humane at the same time.',
-        ar: 'المهارة التقنية لا تكفي. فالممرض الذي يلاحظ توقف المريض عن الأكل أو تفكك الأسرة أو أن الألم ليس جسدياً فقط أو أن الشخص استسلم يغير النتيجة. اسأل سؤالاً إضافياً واجلس دقيقة واكتب ما رأيت. هذا ما يجعل الرعاية آمنة وإنسانية في الوقت نفسه.',
+        en: 'Technical skill is not enough. The nurse who notices the patient has stopped eating, that the family is falling apart, that the pain is not just physical, or that the person has given up, changes the outcome. Ask one extra question, sit down for one minute, and write down what you saw. That is what makes care safe and humane at the same time. Bedside scenario: You notice a patient has stopped eating and seems withdrawn. You ask one extra question about their concerns, sit down to listen, and record your observations. You coordinate with the team to address non-physical pain and family strain, checking care is both safe and humane.',
+        ar: 'المهارة التقنية لا تكفي. فالممرض الذي يلاحظ توقف المريض عن الأكل أو تفكك الأسرة أو أن الألم ليس جسدياً فقط أو أن الشخص استسلم يغير النتيجة. اسأل سؤالاً إضافياً واجلس دقيقة واكتب ما رأيت. هذا ما يجعل الرعاية آمنة وإنسانية في الوقت نفسه. سيناريو سريري: تلاحظ أن المريض توقف عن الأكل ويبدو منطويًا. تسأل سؤالًا إضافيًا عن مخاوفه، تجلس للاستماع، وتسجل ملاحظاتك. تنسق مع الفريق لمعالجة الألم غير الجسدي والضغط الأسري، مع دعم أن تكون الرعاية آمنة وإنسانية في نفس الوقت.',
         kp: [
           'Notice eating, family strain, non-physical pain and giving up',
           'Ask one extra question and record what you saw',
@@ -7273,8 +7278,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['1 hour', '4 hours', '12 hours', '24 hours'],
         oAr: ['ساعة', '4 ساعات', '12 ساعة', '24 ساعة'],
         c: 0,
-        e: 'Every hour of delay increases mortality.',
-        eAr: 'كل ساعة تأخير تزيد الوفيات. فالوقت من ظهور الأعراض هو ما يُقاس.',
+        e: 'Every hour of delay increases mortality. Cultures and antibiotics are arranged urgently because delay allows sepsis to progress.',
+        eAr: 'كل ساعة تأخير تزيد الوفيات. فالوقت من ظهور الأعراض هو ما يُقاس. يُرتَّب الزرع والمضادات الحيوية عاجلاً لأن التأخير يسمح بتقدم الإنتان.',
       },
       {
         q: 'First action in autonomic dysreflexia is:',
@@ -7300,8 +7305,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Give a treatment immediately', 'Assess the symptom and its meaning before acting', 'Call the family', 'Document the symptom'],
         oAr: ['إعطاء علاج فوراً', 'تقييم العرض ومعناه قبل التصرف', 'الاتصال بالأسرة', 'توثيق العرض'],
         c: 1,
-        e: 'In a stable patient, assessment directs the right action.',
-        eAr: 'في المريض المستقر يوجه التقييم الإجراء الصحيح.',
+        e: 'In a stable patient, assessment directs the right action. Rushing to treat without understanding can waste time or cause harm.',
+        eAr: 'في المريض المستقر يوجه التقييم الإجراء الصحيح. الاندفاع للعلاج دون فهم قد يضيع الوقت أو يسبب ضررًا.',
       },
       {
         q: 'Which habit most reduces hospital-acquired infection?',
@@ -7309,8 +7314,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Longer antibiotic courses', 'Hand hygiene at the right moments', 'More gloves', 'Fewer observations'],
         oAr: ['مدد أطول من المضادات', 'نظافة اليدين في اللحظات الصحيحة', 'قفازات أكثر', 'قياسات أقل'],
         c: 1,
-        e: 'Hand hygiene remains the single most effective measure.',
-        eAr: 'نظافة اليدين تبقى أنجع إجراء منفرد. وهي أفضل نقطة للتحسين في المستشفى.',
+        e: 'Hand hygiene remains the single most effective measure. Gloves alone do not replace hand hygiene, which stops pathogen spread.',
+        eAr: 'نظافة اليدين تبقى أنجع إجراء منفرد. وهي أفضل نقطة للتحسين في المستشفى. القفازات وحدها لا تغني عن نظافة اليدين التي توقف انتشار الممرضات.',
       },
       {
         q: 'An error occurs and no harm results. The nurse should:',

@@ -14,6 +14,9 @@ export default function Chip({ label, selected, onPress }: ChipProps) {
       style={[sharedStyles.chip, selected ? sharedStyles.chipActive : null]}
       onPress={onPress}
       activeOpacity={0.8}
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      accessibilityState={{ selected: !!selected }}
     >
       <Text style={[sharedStyles.chipText, selected ? sharedStyles.chipTextActive : null]}>
         {label}

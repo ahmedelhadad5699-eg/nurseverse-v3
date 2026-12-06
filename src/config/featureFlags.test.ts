@@ -29,6 +29,7 @@ describe('feature flags', () => {
   it('enables the playable educational simulations (not VR)', () => {
     expect(isFeatureEnabled('codeBlueSimulation')).toBe(true);
     expect(isFeatureEnabled('sepsisSimulation')).toBe(true);
+    expect(isFeatureEnabled('anaphylaxisSimulation')).toBe(true);
     expect(isFeatureEnabled('vrSimulation')).toBe(false);
   });
 

@@ -73,7 +73,7 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
     { id: 'study-plan', title: 'Study Plan', sub: 'This week’s tasks, goals and schedule', onPress: () => navigation?.navigate('StudyPlan') },
     { id: 'clinical-cases', title: 'Clinical Cases', sub: 'Real patients, real decisions', onPress: () => navigation?.navigate('ClinicalCases') },
     { id: 'simulation-lab', title: 'Simulation Lab', sub: 'Hands-on practice scenarios', onPress: () => navigation?.navigate('SimulationLab') },
-    ...((isFeatureEnabled('codeBlueSimulation') || isFeatureEnabled('sepsisSimulation')) ? [{ id: 'code-blue-sim', title: 'Clinical Simulation', sub: 'Code Blue + Sepsis scenarios · live simulated vitals · scored debrief (educational)', onPress: () => navigation?.navigate('CodeBlueSim') }] : []),
+    ...((isFeatureEnabled('codeBlueSimulation') || isFeatureEnabled('sepsisSimulation') || isFeatureEnabled('anaphylaxisSimulation')) ? [{ id: 'code-blue-sim', title: 'Clinical Simulation', sub: 'Code Blue + Sepsis + Anaphylaxis scenarios · live simulated vitals · scored debrief (educational)', onPress: () => navigation?.navigate('CodeBlueSim') }] : []),
     { id: 'tutor', title: 'AI tutor', sub: 'Ask about any topic — answers come only from NurseVerse content', onPress: () => navigation?.navigate('Tutor') },
     { id: 'virtual-patient', title: 'Virtual patient', sub: 'Work a live case: the patient changes as you act', onPress: () => navigation?.navigate('VirtualPatient') },
     { id: 'hospital', title: 'Virtual hospital', sub: 'Four beds, one shift, competing priorities', onPress: () => navigation?.navigate('Hospital') },

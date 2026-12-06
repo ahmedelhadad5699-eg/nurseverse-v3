@@ -12,10 +12,11 @@
  * certification, not clinically approved. The vrSimulation flag
  * stays off; this screen is gated by codeBlueSimulation.
  *
- * This route also hosts the second playable scenario (Sepsis,
- * SepsisSimScreen panel) behind a scenario picker — deliberately
- * no new route, so navigation structure is unchanged. Completed
- * runs of both scenarios are recorded once into learner progress.
+ * This route also hosts the second and third playable scenarios
+ * (Sepsis and Anaphylaxis panels) behind a scenario picker —
+ * deliberately no new route, so navigation structure is unchanged.
+ * Completed runs of all scenarios are recorded once into learner
+ * progress and surfaced in learner analytics.
  * Reduced motion: the ECG trace freezes (values and clock still
  * update — they are content, not decoration).
  */
@@ -49,6 +50,7 @@ import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
 import { isFeatureEnabled } from '../config/featureFlags';
 import { useProgressOptional } from '../state/ProgressContext';
 import SepsisSimPanel from './SepsisSimScreen';
+import AnaphylaxisSimPanel from './AnaphylaxisSimScreen';
 
 /** Simulation-seconds per real second. Labelled on screen. */
 const SIM_SPEED = 3;
@@ -76,49 +78,76 @@ const RHYTHM_LABEL: Record<string, { en: string; ar: string }> = {
   sinus: { en: 'Sinus rhythm with pulse — ROSC', ar: 'نظم جيبي مع نبض — عاد النبض' },
 };
 
+type SimScenarioId = 'code-blue' | 'sepsis' | 'anaphylaxis';
+
+const SCENARIO_PICKER: {
+  id: SimScenarioId;
+  flag: 'codeBlueSimulation' | 'sepsisSimulation' | 'anaphylaxisSimulation';
+  en: string;
+  ar: string;
+  title: string;
+  subtitle: string;
+}[] = [
+  {
+    id: 'code-blue',
+    flag: 'codeBlueSimulation',
+    en: 'Code Blue',
+    ar: 'توقف القلب',
+    title: 'Code Blue Simulation',
+    subtitle:
+      'Timed adult cardiac-arrest scenario — recognise, call, compress, shock VF, epinephrine, reversible causes.',
+  },
+  {
+    id: 'sepsis',
+    flag: 'sepsisSimulation',
+    en: 'Sepsis',
+    ar: 'الإنتان',
+    title: 'Sepsis Simulation',
+    subtitle:
+      'First-hour sepsis bundle scenario — recognise, escalate, oxygen, cultures + lactate, antibiotics, fluids, reassess.',
+  },
+  {
+    id: 'anaphylaxis',
+    flag: 'anaphylaxisSimulation',
+    en: 'Anaphylaxis',
+    ar: 'التأق',
+    title: 'Anaphylaxis Simulation',
+    subtitle:
+      'Adrenaline-first anaphylaxis scenario — recognise, stop the trigger, call for help, IM adrenaline, position, oxygen, fluids, reassess.',
+  },
+];
+
 export default function CodeBlueSimScreen({ navigation }: { navigation?: Nav }) {
-  const sepsisEnabled = isFeatureEnabled('sepsisSimulation');
-  const [scenario, setScenario] = useState<'code-blue' | 'sepsis'>('code-blue');
-  const active = sepsisEnabled ? scenario : 'code-blue';
+  const enabledScenarios = SCENARIO_PICKER.filter((s) => isFeatureEnabled(s.flag));
+  const [scenario, setScenario] = useState<SimScenarioId>('code-blue');
+  const active =
+    enabledScenarios.find((s) => s.id === scenario) ?? enabledScenarios[0] ?? SCENARIO_PICKER[0];
   return (
     <PageShell
-      title={active === 'sepsis' ? 'Sepsis Simulation' : 'Code Blue Simulation'}
-      subtitle={
-        active === 'sepsis'
-          ? 'First-hour sepsis bundle scenario — recognise, escalate, oxygen, cultures + lactate, antibiotics, fluids, reassess.'
-          : 'Timed adult cardiac-arrest scenario — recognise, call, compress, shock VF, epinephrine, reversible causes.'
-      }
+      title={active.title}
+      subtitle={active.subtitle}
       navigation={navigation}
       current="CodeBlueSim"
       back
     >
-      {sepsisEnabled ? (
+      {enabledScenarios.length > 1 ? (
         <View style={styles.pickerBlock}>
           <View style={styles.pickerRow}>
-            <Pressable
-              onPress={() => setScenario('code-blue')}
-              accessibilityRole="button"
-              accessibilityLabel="Code Blue scenario"
-              accessibilityState={{ selected: active === 'code-blue' }}
-              style={[styles.pickerChip, active === 'code-blue' && styles.pickerChipActive]}
-            >
-              <Text style={[styles.pickerEn, active === 'code-blue' && styles.pickerEnActive]}>
-                Code Blue
-              </Text>
-              <Text style={styles.pickerAr}>توقف القلب</Text>
-            </Pressable>
-            <Pressable
-              onPress={() => setScenario('sepsis')}
-              accessibilityRole="button"
-              accessibilityLabel="Sepsis scenario"
-              accessibilityState={{ selected: active === 'sepsis' }}
-              style={[styles.pickerChip, active === 'sepsis' && styles.pickerChipActive]}
-            >
-              <Text style={[styles.pickerEn, active === 'sepsis' && styles.pickerEnActive]}>
-                Sepsis
-              </Text>
-              <Text style={styles.pickerAr}>الإنتان</Text>
-            </Pressable>
+            {enabledScenarios.map((s) => (
+              <Pressable
+                key={s.id}
+                onPress={() => setScenario(s.id)}
+                accessibilityRole="button"
+                accessibilityLabel={`${s.en} scenario`}
+                accessibilityState={{ selected: active.id === s.id }}
+                style={[styles.pickerChip, active.id === s.id && styles.pickerChipActive]}
+              >
+                <Text style={[styles.pickerEn, active.id === s.id && styles.pickerEnActive]}>
+                  {s.en}
+                </Text>
+                <Text style={styles.pickerAr}>{s.ar}</Text>
+              </Pressable>
+            ))}
           </View>
           <Text style={styles.pickerNote}>
             Switching scenario restarts the current run.
@@ -126,8 +155,10 @@ export default function CodeBlueSimScreen({ navigation }: { navigation?: Nav }) 
           <Text style={sharedStyles.arabicText}>التبديل بين السيناريوهات يعيد بدء المحاولة الحالية.</Text>
         </View>
       ) : null}
-      {active === 'sepsis' ? (
+      {active.id === 'sepsis' ? (
         <SepsisSimPanel navigation={navigation} />
+      ) : active.id === 'anaphylaxis' ? (
+        <AnaphylaxisSimPanel navigation={navigation} />
       ) : (
         <CodeBlueScenario navigation={navigation} />
       )}

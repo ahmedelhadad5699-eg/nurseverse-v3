@@ -292,7 +292,7 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
             onPress={() => handleSocial(row.provider)}
             disabled={busyProvider !== null}
             accessibilityRole="button"
-            accessibilityLabel={row.label}
+            accessibilityLabel={providerReady(row.provider) ? row.label : `${row.label} — ${row.provider === 'facebook' ? 'coming soon' : 'unavailable'}, not available yet`}
             style={{
               flexDirection: 'row',
               alignItems: 'center',

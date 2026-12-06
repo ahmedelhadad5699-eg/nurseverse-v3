@@ -80,6 +80,18 @@ export const FEATURE_FLAGS = {
    */
   sepsisSimulation: true,
   /**
+   * Anaphylaxis 2D simulation (goal 10 foundation, Phase 7). ON: a
+   * fully playable adrenaline-first scenario (src/simulation/
+   * anaphylaxisEngine.ts + AnaphylaxisSimScreen panel inside the
+   * existing CodeBlueSim route — no navigation change) with
+   * simulated vitals, protocol-sequenced scoring, debrief links to
+   * real lessons, and results recorded into learner progress and
+   * surfaced in learner analytics. Honestly labelled educational
+   * only — not VR, not a certification, not clinically approved,
+   * no drug doses modelled.
+   */
+  anaphylaxisSimulation: true,
+  /**
    * Live workshops / practical training for hospitals (goal 13,
    * foundation). OFF: no verified hospital/training partner, venue,
    * instructor or date exists, so no workshop may render or be

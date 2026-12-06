@@ -29,10 +29,10 @@ export function Header({ title, left = 'menu', right }: { title?: string; left?:
 export function Card({ children, style, accent }: { children: React.ReactNode; style?: ViewStyle; accent?: boolean }) {
   return <View style={[k.card, accent && { borderColor: 'rgba(0,229,255,0.5)' }, style]}>{children}</View>;
 }
-export function Button({ label, kind = 'primary', icon, style }: { label: string; kind?: 'primary' | 'ghost'; icon?: IconName; style?: ViewStyle }) {
+export function Button({ label, kind = 'primary', icon, style, onPress, disabled }: { label: string; kind?: 'primary' | 'ghost'; icon?: IconName; style?: ViewStyle; onPress?: () => void; disabled?: boolean }) {
   const p = kind === 'primary';
   return (
-    <Pressable style={({ pressed }) => [k.btn, p ? { backgroundColor: UI.cyan } : { borderWidth: 1, borderColor: UI.line }, pressed && { opacity: 0.8 }, style]}>
+    <Pressable onPress={onPress} disabled={disabled || !onPress} accessibilityRole="button" accessibilityLabel={label} accessibilityState={{ disabled: disabled || !onPress }} style={({ pressed }) => [k.btn, p ? { backgroundColor: UI.cyan } : { borderWidth: 1, borderColor: UI.line }, pressed && { opacity: 0.8 }, (disabled || !onPress) && { opacity: 0.5 }, style]}>
       {icon ? <Ionicons name={icon} size={20} color={p ? '#032030' : UI.text} /> : null}
       <Text style={[k.btnT, { color: p ? '#032030' : UI.text }]}>{label}</Text>
     </Pressable>

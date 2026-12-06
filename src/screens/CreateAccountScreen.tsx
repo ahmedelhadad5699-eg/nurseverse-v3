@@ -299,7 +299,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
         Create Your <Text style={{ color: UI.cyan }}>Account</Text>
       </Text>
       {errors.length > 0 ? (
-        <Text style={{ color: '#FF8A8A', fontSize: 13, fontWeight: '700', lineHeight: 18 }}>{errors[0]}</Text>
+        <Text style={{ color: UI.bad, fontSize: 13, fontWeight: '700', lineHeight: 18 }}>{errors[0]}</Text>
       ) : (
         <Text style={{ color: UI.muted, fontSize: 13.5 }}>Fill in your details to get started.</Text>
       )}
@@ -325,17 +325,17 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
           key={row.label}
           onPress={() => void handleSocial(row.label.includes('Google') ? 'google' : 'facebook')}
           accessibilityRole="button"
-          accessibilityLabel={row.label}
+          accessibilityLabel={row.soon ? `${row.label} — coming soon, not available yet` : row.label}
           style={{ flexDirection: 'row', alignItems: 'center', gap: 12, height: 52, borderRadius: 16, borderWidth: 1, borderColor: UI.line, backgroundColor: 'rgba(255,255,255,0.05)', paddingHorizontal: 14 }}
         >
           <Ionicons name={row.icon} size={22} color={row.color} />
           <Text style={{ flex: 1, color: UI.text, fontSize: 14.5 }}>{row.label}</Text>
           {row.soon ? (
-            <Text style={{ color: '#FFC857', fontSize: 11, fontWeight: '700' }}>Coming soon</Text>
+            <Text style={{ color: UI.warn, fontSize: 11, fontWeight: '700' }}>Coming soon</Text>
           ) : null}
         </Pressable>
       ))}
-      {notice ? <Text style={{ color: '#FFC857', fontSize: 12.5, fontWeight: '600', textAlign: 'center' }}>{notice}</Text> : null}
+      {notice ? <Text style={{ color: UI.warn, fontSize: 12.5, fontWeight: '600', textAlign: 'center' }}>{notice}</Text> : null}
       <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center' }}>
         <Text style={{ color: UI.muted, fontSize: 13.5 }}>Already have an account? </Text>
         <Pressable onPress={() => navigation?.navigate('SignIn')}>
@@ -379,7 +379,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
         <Ionicons name="cloud-upload-outline" size={24} color={UI.cyan} />
         <View style={{ flex: 1 }}>
           <Text style={{ color: UI.text, fontSize: 13.5, fontWeight: '700' }}>Upload Academic Document (Optional)</Text>
-          <Text style={{ color: notice ? '#FFC857' : UI.muted, fontSize: 11.5, marginTop: 2 }}>
+          <Text style={{ color: notice ? UI.warn : UI.muted, fontSize: 11.5, marginTop: 2 }}>
             {notice ?? 'Upload your student ID or enrollment document (PDF / JPG / PNG)'}
           </Text>
         </View>
@@ -416,7 +416,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
           </Pressable>
         );
       })}
-      {errors.length > 0 ? <Text style={{ color: '#FF8A8A', fontSize: 13, fontWeight: '700', textAlign: 'center' }}>{errors[0]}</Text> : null}
+      {errors.length > 0 ? <Text style={{ color: UI.bad, fontSize: 13, fontWeight: '700', textAlign: 'center' }}>{errors[0]}</Text> : null}
       {navRow(() => setStep(2), goNextFromStep3, 'Next')}
     </>
   );
@@ -490,7 +490,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
           Student ID: {orDash(studentId)}   |   Graduation Year: {orDash(graduationYear)}
         </Text>
       </Glass>
-      {errors.length > 0 ? <Text style={{ color: '#FF8A8A', fontSize: 13, fontWeight: '700', textAlign: 'center' }}>{errors[0]}</Text> : null}
+      {errors.length > 0 ? <Text style={{ color: UI.bad, fontSize: 13, fontWeight: '700', textAlign: 'center' }}>{errors[0]}</Text> : null}
       {outcome?.kind === 'check-email' ? (
         <Glass style={{ padding: 14, gap: 8 }}>
           <Text style={{ color: UI.cyan, fontSize: 13, fontWeight: '800' }}>Account created - one step left</Text>
@@ -509,7 +509,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
       ) : null}
       {outcome?.kind === 'error' ? (
         <Glass style={{ padding: 14, gap: 8 }}>
-          <Text style={{ color: '#FF8A8A', fontSize: 13, fontWeight: '800' }}>No account was created</Text>
+          <Text style={{ color: UI.bad, fontSize: 13, fontWeight: '800' }}>No account was created</Text>
           <Text style={{ color: UI.text, fontSize: 12.5, lineHeight: 18 }}>{outcome.message}</Text>
           <CTA ghost label="Continue on this device only" onPress={continueOnDeviceOnly} />
           <Text style={{ color: UI.muted, fontSize: 11, lineHeight: 16 }}>

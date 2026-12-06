@@ -15,7 +15,7 @@ export default function EmptyState({ title, message, actionLabel, onAction }: Em
       <Text style={styles.title}>{title}</Text>
       {message ? <Text style={styles.message}>{message}</Text> : null}
       {actionLabel && onAction ? (
-        <TouchableOpacity style={sharedStyles.outlineButton} onPress={onAction}>
+        <TouchableOpacity style={sharedStyles.outlineButton} onPress={onAction} accessibilityRole="button" accessibilityLabel={actionLabel}>
           <Text style={sharedStyles.outlineButtonText}>{actionLabel}</Text>
         </TouchableOpacity>
       ) : null}
