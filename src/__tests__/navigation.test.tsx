@@ -155,7 +155,7 @@ describe('MoreScreen — no demo persona, no invented badges, no Soon rows', () 
       'Notifications',
       'Profile',
       'Settings',
-      'About NurseVerse V3',
+      'Settings & About',
     ]) {
       expect(texts).toContain(title);
     }

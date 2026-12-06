@@ -276,9 +276,30 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
   );
 
   const footer = (
-    <Text style={{ color: UI.cyan, fontSize: 11, letterSpacing: 1.6, fontWeight: '600', textAlign: 'center', marginTop: 6 }}>
-      BETTER NURSES  •  HEALTHIER TOMORROWS
-    </Text>
+    <>
+      <Text style={{ color: UI.muted, fontSize: 12, lineHeight: 18, textAlign: 'center', marginTop: 10 }}>
+        By creating an account you agree to the{' '}
+        <Text
+          style={{ color: UI.cyan, fontWeight: '700' }}
+          onPress={() => navigation?.navigate('Legal', { doc: 'terms' })}
+          accessibilityRole="link"
+        >
+          Terms of Use
+        </Text>{' '}
+        and{' '}
+        <Text
+          style={{ color: UI.cyan, fontWeight: '700' }}
+          onPress={() => navigation?.navigate('Legal', { doc: 'privacy' })}
+          accessibilityRole="link"
+        >
+          Privacy Policy
+        </Text>
+        .
+      </Text>
+      <Text style={{ color: UI.cyan, fontSize: 11, letterSpacing: 1.6, fontWeight: '600', textAlign: 'center', marginTop: 6 }}>
+        BETTER NURSES  •  HEALTHIER TOMORROWS
+      </Text>
+    </>
   );
 
   const navRow = (onBack: () => void, onNext: () => void, nextLabel: string) => (

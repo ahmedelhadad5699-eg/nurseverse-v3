@@ -136,6 +136,8 @@ export interface StoreContextValue {
   clearOrderDraft: () => void;
   /** Premium intent stopped at the payment boundary. */
   subscriptionIntent: SubscriptionIntent;
+  /** Clear every in-memory store record (full local reset / deletion). */
+  clearAllStore: () => void;
 }
 
 const StoreContext = createContext<StoreContextValue | null>(null);
@@ -388,6 +390,16 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     [ownerCommerceSettings],
   );
 
+  const clearAllStore = useCallback(() => {
+    setCart({});
+    setLibrary([]);
+    setWishlist([]);
+    setPremiumInterestState(false);
+    setOwnerCommerceSettings({ ...DEFAULT_OWNER_COMMERCE_SETTINGS });
+    setOrderDraft(null);
+    setSubscriptionIntent(NO_SUBSCRIPTION_INTENT);
+  }, []);
+
   const cartCount = useMemo(
     () => Object.values(cart).reduce((sum, qty) => sum + Math.max(0, Math.floor(qty)), 0),
     [cart],
@@ -419,6 +431,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       prepareOrderDraft,
       clearOrderDraft,
       subscriptionIntent,
+      clearAllStore,
     }),
     [
       loaded,
@@ -444,6 +457,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       prepareOrderDraft,
       clearOrderDraft,
       subscriptionIntent,
+      clearAllStore,
     ],
   );
 

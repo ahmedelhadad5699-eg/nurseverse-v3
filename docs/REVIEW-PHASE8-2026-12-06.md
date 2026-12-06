@@ -13,12 +13,12 @@ Council work only; free only; no APK; identity locked
 - Web export: `bun run build:web` (legal HTML generation + content
   chunks + Expo export + HTML patch) succeeds with bun only; the old
   `npm run`/`npx` script chain was replaced.
-- Entry bundle: **5,439,574 B raw / 1,170,916 B gzip**, down from
+- Entry bundle: **5,441,745 B raw / 1,171,649 B gzip**, down from
   Phase 7's 5,807,861 B / ~1,292,353 B gzip (−368,287 B raw, −6.3%).
-  Split for publishing into `AppEntry-p8a.js` (2,785,331 B) +
-  `AppEntry-p8b.js` (2,654,243 B) at a Metro module boundary; both
+  Split for publishing into `AppEntry-p8a.js` (2,785,159 B) +
+  `AppEntry-p8b.js` (2,656,586 B) at a Metro module boundary; both
   parts pass `node --check`.
-- `dist/` total **45,539,792 B**, down from 55,209,686 B. The
+- `dist/` total **45,541,963 B**, down from 55,209,686 B. The
   unreferenced orphan bundle is no longer published, and icon fonts
   dropped from 19 TTF files to **1** (Ionicons only).
 - Bundle string check: `ScreenDesign`, `LessonsScreen` and
@@ -168,6 +168,25 @@ payment boundary and stops there:
   Phase 8 controls are labelled. Guarantee-language hits are
   negations or quiz distractors, not promises. Sample/fake-data
   strings remaining are comments explaining their absence.
+- Independent QA/commerce audits (3 read-only council audits) were
+  integrated before final publish. Fixed from their findings:
+  invisible ghost-button text on Certificate/Authoring (dark text on
+  transparent, ~1.1:1 → cyan); misleading headlines ("trusted
+  doctors", "Real Patients", More subtitles, About row); Settings
+  notification/reminder toggles now disclose they are preferences
+  with no push/system notification yet; global font-scaling cap
+  (1.15×) removed for Dynamic Type; Profile drawer Settings row no
+  longer dead; Tutor question citations and answer steps are plain
+  text, not dead pressables; label-only Chips are no longer buttons;
+  Authoring seed examples labelled "Example (deliberately broken)";
+  full reset/delete now clears in-memory Store/Forum state so erased
+  records cannot re-persist; Create Account links Terms/Privacy;
+  profile email edit labelled device-only; sync copy narrowed to
+  progress/competency; account-deletion RPC also blocks
+  owner/publisher self-deletion lockout. Remaining audit debt,
+  honestly carried: systemic a11y (labels/roles/live regions/target
+  sizes), artwork token migration, StudyPlan artwork text/target
+  sizes — next-phase work, not claimed done.
 - Five review gates applied: identity vs references, clinical
   accuracy (no content changed; still not human-reviewed), code/
   tests (tsc + 1,318 tests green), UX honesty (no dead buttons, no

@@ -95,7 +95,7 @@ export function buildLocalDataExport(
     exportedAtISO,
     noteEn:
       'Your on-device NurseVerse data. Session tokens and password/PIN hashes are redacted. ' +
-      'Entries marked syncs-when-signed-in may also exist on your server account.',
+      'Entries marked syncs-when-signed-in may also exist on your server account; server-side records are not included in this file.',
     noteAr:
       'بيانات NurseVerse المحفوظة على هذا الجهاز. رموز الجلسة وبصمات كلمات المرور محذوفة من هذا الملف.',
     entries: LOCAL_DATA_INVENTORY.map((entry) => {

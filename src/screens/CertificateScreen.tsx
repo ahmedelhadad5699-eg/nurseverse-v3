@@ -152,7 +152,7 @@ export default function CertificateScreen({ navigation }: Props) {
           </>
         )}
         <Pressable style={[styles.button, styles.buttonGhost]} onPress={() => void issue()} disabled={busy}>
-          <Text style={styles.buttonText}>{busy ? 'Working…' : 'Issue certificate'}</Text>
+          <Text style={styles.buttonGhostText}>{busy ? 'Working…' : 'Issue certificate'}</Text>
         </Pressable>
         {message ? <Text style={styles.message}>{message}</Text> : null}
       </View>
@@ -195,6 +195,7 @@ const styles = StyleSheet.create({
   button: { backgroundColor: COLORS.cyan, borderRadius: RADIUS.md, paddingVertical: 11, alignItems: 'center', marginTop: SPACING.sm },
   buttonGhost: { backgroundColor: 'transparent', borderWidth: 1, borderColor: COLORS.cyan },
   buttonText: { color: COLORS.background, fontWeight: '700', fontSize: FONT_SIZE.sm },
+  buttonGhostText: { color: COLORS.cyan, fontWeight: '700', fontSize: FONT_SIZE.sm },
   message: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, marginTop: SPACING.sm, lineHeight: 19 },
   row: { borderTopWidth: 1, borderTopColor: COLORS.border, paddingTop: 8, marginTop: 8 },
   mono: { color: COLORS.cyanSoft, fontSize: FONT_SIZE.sm, letterSpacing: 1 },

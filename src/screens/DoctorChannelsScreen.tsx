@@ -134,7 +134,7 @@ export function DoctorChannelsDetail({ navigation }: DoctorChannelsScreenProps) 
   return (
     <ScreenShell
       title="Doctor Channels"
-      subtitle="Learn from the best — trusted doctors and healthcare experts. Follow trusted doctors and healthcare experts for real insights, practical tips and the latest medical knowledge."
+      subtitle="Specialty lesson tracks from NurseVerse content — no real doctors, subscribers or live sessions."
       showBack
       onBack={() => navigation?.goBack()}
     >

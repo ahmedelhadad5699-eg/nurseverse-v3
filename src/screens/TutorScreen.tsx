@@ -192,18 +192,29 @@ export default function TutorScreen({ navigation, route }: TutorScreenProps) {
                     ? `Quoted from NurseVerse content · agent: ${agentById(message.answer.agentId as never).title}`
                     : `${message.answer.provider}${message.answer.model ? ` · ${message.answer.model}` : ''} · agent: ${agentById(message.answer.agentId as never).title}`}
                 </Text>
-                {message.answer.citations.slice(0, 4).map((citation) => (
-                  <Pressable
-                    key={`${message.id}-${citation.id}-${citation.section ?? ''}`}
-                    onPress={() => openCitation(citation.id, citation.kind)}
-                    accessibilityRole="button"
-                    style={styles.citation}
-                  >
-                    <Text style={styles.citationText}>
-                      {`${citation.kind === 'lesson' ? 'Lesson' : 'Question'} ${citation.id}${citation.section ? ` · ${citation.section}` : ''}${citation.reviewRequired ? ' · under review' : ''}`}
-                    </Text>
-                  </Pressable>
-                ))}
+                {message.answer.citations.slice(0, 4).map((citation) => {
+                  const label = `${citation.kind === 'lesson' ? 'Lesson' : 'Question'} ${citation.id}${citation.section ? ` · ${citation.section}` : ''}${citation.reviewRequired ? ' · under review' : ''}`;
+                  // Only lesson citations open anything; question
+                  // citations are plain text, not dead buttons.
+                  return citation.kind === 'lesson' ? (
+                    <Pressable
+                      key={`${message.id}-${citation.id}-${citation.section ?? ''}`}
+                      onPress={() => openCitation(citation.id, citation.kind)}
+                      accessibilityRole="button"
+                      accessibilityLabel={`Open ${label}`}
+                      style={styles.citation}
+                    >
+                      <Text style={styles.citationText}>{label}</Text>
+                    </Pressable>
+                  ) : (
+                    <View
+                      key={`${message.id}-${citation.id}-${citation.section ?? ''}`}
+                      style={styles.citation}
+                    >
+                      <Text style={styles.citationText}>{label}</Text>
+                    </View>
+                  );
+                })}
                 {message.answer.citations.length === 0 ? (
                   <Text style={styles.metaText}>
                     No matching content was found, so there is nothing to ground an answer in.
@@ -221,18 +232,30 @@ export default function TutorScreen({ navigation, route }: TutorScreenProps) {
                   }`}
                 </Text>
                 <Text style={styles.planReason}>{message.plan.reason}</Text>
-                {message.plan.steps.map((step, index) => (
-                  <Pressable
-                    key={`${message.id}-step-${index}`}
-                    onPress={() => openStep(step)}
-                    accessibilityRole="button"
-                    accessibilityLabel={`${step.kind}: ${step.label}`}
-                    style={styles.planStep}
-                  >
-                    <Text style={styles.planStepIndex}>{index + 1}</Text>
-                    <Text style={styles.planStepText}>{step.label}</Text>
-                  </Pressable>
-                ))}
+                {message.plan.steps.map((step, index) => {
+                  const actionable = Boolean(step.id) && step.kind !== 'answer';
+                  const inner = (
+                    <>
+                      <Text style={styles.planStepIndex}>{index + 1}</Text>
+                      <Text style={styles.planStepText}>{step.label}</Text>
+                    </>
+                  );
+                  return actionable ? (
+                    <Pressable
+                      key={`${message.id}-step-${index}`}
+                      onPress={() => openStep(step)}
+                      accessibilityRole="button"
+                      accessibilityLabel={`${step.kind}: ${step.label}`}
+                      style={styles.planStep}
+                    >
+                      {inner}
+                    </Pressable>
+                  ) : (
+                    <View key={`${message.id}-step-${index}`} style={styles.planStep}>
+                      {inner}
+                    </View>
+                  );
+                })}
               </View>
             ) : null}
           </View>

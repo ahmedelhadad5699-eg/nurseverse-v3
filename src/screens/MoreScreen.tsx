@@ -69,9 +69,9 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
     // Partner programs (goals 9/14/11/13) appear only when at least one
     // program flag is on; all ship off until a licensed partner exists.
     ...((isFeatureEnabled('b2bSponsorship') || isFeatureEnabled('jobsBoard') || isFeatureEnabled('insuranceLegal') || isFeatureEnabled('liveWorkshops')) ? [{ id: 'partners', title: 'Partners', sub: 'Sponsorship, international jobs, insurance & legal support, live workshops — licensed partners only', onPress: () => navigation?.navigate('Partners') }] : []),
-    { id: 'library', title: 'Library & Resources', sub: 'Books, guides and study files', onPress: () => navigation?.navigate('Library') },
+    { id: 'library', title: 'Library & Resources', sub: 'Lessons, diseases, decks and calculators in one index', onPress: () => navigation?.navigate('Library') },
     { id: 'study-plan', title: 'Study Plan', sub: 'This week’s tasks, goals and schedule', onPress: () => navigation?.navigate('StudyPlan') },
-    { id: 'clinical-cases', title: 'Clinical Cases', sub: 'Real patients, real decisions', onPress: () => navigation?.navigate('ClinicalCases') },
+    { id: 'clinical-cases', title: 'Clinical Cases', sub: 'Simulated cases, real decision practice', onPress: () => navigation?.navigate('ClinicalCases') },
     { id: 'simulation-lab', title: 'Simulation Lab', sub: 'Hands-on practice scenarios', onPress: () => navigation?.navigate('SimulationLab') },
     ...((isFeatureEnabled('codeBlueSimulation') || isFeatureEnabled('sepsisSimulation') || isFeatureEnabled('anaphylaxisSimulation')) ? [{ id: 'code-blue-sim', title: 'Clinical Simulation', sub: 'Code Blue + Sepsis + Anaphylaxis scenarios · live simulated vitals · scored debrief (educational)', onPress: () => navigation?.navigate('CodeBlueSim') }] : []),
     { id: 'tutor', title: 'AI tutor', sub: 'Ask about any topic — answers come only from NurseVerse content', onPress: () => navigation?.navigate('Tutor') },
@@ -93,17 +93,17 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
     { id: 'dka', title: 'DKA Care Plan', sub: 'Full nursing care plan with hourly monitoring', onPress: () => navigation?.navigate('DKACarePlan') },
     { id: 'flashcards', title: 'Flashcards', sub: `${DECK_INDEX.length} decks — flip, review and master`, onPress: () => navigation?.navigate('Flashcards') },
     { id: 'tools', title: 'Clinical Tools', sub: 'Bedside calculators for daily practice', onPress: () => navigation?.navigate('Tools') },
-    { id: 'store', title: 'Store', sub: 'Scrubs, books & supplies', onPress: () => navigation?.navigate('Store') },
+    { id: 'store', title: 'Store', sub: 'Reference catalog — nothing for sale yet', onPress: () => navigation?.navigate('Store') },
     { id: 'forum', title: 'Forum', sub: 'Ask & discuss with nurses', onPress: () => navigation?.navigate('Forum') },
     { id: 'specialties', title: 'Specialty Tracks', sub: 'Tracks for every nursing field', onPress: () => navigation?.navigate('Specialties') },
-    { id: 'doctors', title: 'Doctor Channels', sub: 'Learn from specialists', onPress: () => navigation?.navigate('DoctorChannels') },
-    { id: 'community', title: 'Community', sub: 'Groups, events and top contributors', onPress: () => navigation?.navigate('Community') },
+    { id: 'doctors', title: 'Doctor Channels', sub: 'Specialty lesson tracks', onPress: () => navigation?.navigate('DoctorChannels') },
+    { id: 'community', title: 'Community', sub: 'Specialty groups and your own activity', onPress: () => navigation?.navigate('Community') },
     { id: 'messages', title: 'Messages', sub: 'Study Coach, NurseVerse and your notes', onPress: () => navigation?.navigate('Messages') },
-    { id: 'notifications', title: 'Notifications', sub: 'Replies, reminders and updates', onPress: () => navigation?.navigate('Notifications') },
+    { id: 'notifications', title: 'Notifications', sub: 'Updates from your own progress', onPress: () => navigation?.navigate('Notifications') },
     { id: 'profile', title: 'Profile', sub: 'Your account, achievements and progress', onPress: () => navigation?.navigate('Profile') },
     { id: 'settings', title: 'Settings', sub: 'Account, language and preferences', onPress: () => navigation?.navigate('Settings') },
     ...(isOwner ? [{ id: 'owner', title: 'Owner Console', sub: 'Private owner access — stats, users and data control', onPress: () => navigation?.navigate('Owner') }] : []),
-    { id: 'about', title: 'About NurseVerse V3', sub: 'Global Nursing Education · Version 3.0', onPress: () => navigation?.navigate('Settings') },
+    { id: 'about', title: 'Settings & About', sub: 'Global Nursing Education · Version 3.0 · privacy and terms', onPress: () => navigation?.navigate('Settings') },
   ];
 
   const ICON: Record<string, string> = {

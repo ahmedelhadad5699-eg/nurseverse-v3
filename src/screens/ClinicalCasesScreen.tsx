@@ -327,7 +327,7 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
       onBack={() => navigation?.goBack?.()}
     >
       <Card style={styles.heroCard}>
-        <Text style={styles.heroEyebrow}>Real Patients. Real Decisions.</Text>
+        <Text style={styles.heroEyebrow}>Simulated Patients. Real Decision Practice.</Text>
         <Text style={styles.heroTitle}>Clinical Cases</Text>
         <Text style={styles.heroBody}>
           Build your clinical reasoning skills with real-world patient scenarios.

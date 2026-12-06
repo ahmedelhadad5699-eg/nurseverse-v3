@@ -51,9 +51,10 @@ const BOOT_LESSON: string | null =
 // is honoured only up to 1.15x; beyond that the live text would spill out of
 // the art's boxes.
 const TextAny = Text as unknown as { defaultProps?: Record<string, unknown> };
-TextAny.defaultProps = { ...(TextAny.defaultProps ?? {}), maxFontSizeMultiplier: 1.15 };
+// Phase 8 QA: no global font-scaling cap — Dynamic Type / large text
+// must work for low-vision learners; layouts wrap instead.
 const InputAny = TextInput as unknown as { defaultProps?: Record<string, unknown> };
-InputAny.defaultProps = { ...(InputAny.defaultProps ?? {}), maxFontSizeMultiplier: 1.15 };
+
 
 /**
  * First-launch gating. "Signed in" means the on-device profile is

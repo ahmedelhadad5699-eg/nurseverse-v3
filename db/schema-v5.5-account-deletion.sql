@@ -37,6 +37,17 @@ begin
     return jsonb_build_object('status', 'not_authenticated');
   end if;
 
+  if to_regclass('public.reviewer_roles') is not null then
+    execute 'select exists (select 1 from public.reviewer_roles where user_id = $1 and role in (''owner'', ''publisher''))'
+      into blocked using uid;
+    if blocked then
+      return jsonb_build_object(
+        'status', 'blocked',
+        'reason', 'This account holds owner/publisher control. Transfer or remove that role in the dashboard before deletion, so publish control is not lost. Your account was NOT deleted.'
+      );
+    end if;
+  end if;
+
   if to_regclass('public.clinical_reviews') is not null then
     execute 'select exists (select 1 from public.clinical_reviews where reviewer_id = $1)'
       into blocked using uid;

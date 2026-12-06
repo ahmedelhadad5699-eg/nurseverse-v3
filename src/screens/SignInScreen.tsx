@@ -338,7 +338,7 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
 
         <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center', gap: 6 }}>
           <Ionicons name="shield-checkmark-outline" size={16} color={UI.cyan} />
-          <Text style={{ color: UI.muted, fontSize: 12 }}>Offline-first · Account syncs when signed in</Text>
+          <Text style={{ color: UI.muted, fontSize: 12 }}>Offline-first · Progress & competency sync when signed in</Text>
         </View>
       </ScrollView>
     </Screen>

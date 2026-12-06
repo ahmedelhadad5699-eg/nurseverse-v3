@@ -18,6 +18,8 @@ import { changeMyPassword, deleteMyAccount } from '../student/remote';
 import { collectLocalDataExport, deliverLocalDataExport } from '../state/localData';
 import { downloadContentForOffline, offlineDownloadSupported } from '../offline/contentCache';
 import { useProgressOptional } from '../state/ProgressContext';
+import { useStore } from '../state/StoreContext';
+import { useForumOptional } from '../state/ForumContext';
 import {
   APP_VERSION,
   DEFAULT_SETTINGS,
@@ -52,6 +54,8 @@ interface SettingsScreenProps {
 export function SettingsDetail({ navigation }: SettingsScreenProps) {
   const { profile, signedIn, signOut, clearProfile, changePin } = useProfileOptional();
   const { resetProgress } = useProgressOptional();
+  const store = useStore();
+  const forum = useForumOptional();
 
   const [settings, setSettings] = useState<AppSettings>({ ...DEFAULT_SETTINGS });
   const [settingsLoaded, setSettingsLoaded] = useState(false);
@@ -158,6 +162,10 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
   const handleReset = async () => {
     await resetAllLocalData();
     resetProgress();
+    // Clear in-memory contexts too, or the next cart/forum change
+    // would re-persist the "erased" records (Phase 8 QA finding).
+    store.clearAllStore();
+    forum.clearMyActivity();
     clearProfile();
     const defaults = { ...DEFAULT_SETTINGS };
     setSettings(defaults);
@@ -204,6 +212,8 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
       }
       await resetAllLocalData();
       resetProgress();
+      store.clearAllStore();
+      forum.clearMyActivity();
       clearProfile();
       setDeleteText('');
       setDeleteMessage('Server account deleted and this device erased.');
@@ -293,7 +303,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         ) : (
           <View style={styles.profileText}>
             <Text style={styles.profileName}>No local profile yet</Text>
-            <Text style={styles.profileRole}>Create one — profile on-device, account syncs your record.</Text>
+            <Text style={styles.profileRole}>Create one — profile on-device; progress & competency sync when signed in.</Text>
             <TouchableOpacity
               style={[sharedStyles.primaryButton, styles.createButton]}
               onPress={() => navigation?.navigate('CreateAccount')}
@@ -396,7 +406,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         {settingRow(
           'notifications',
           'Notifications',
-          'Manage your notification settings',
+          'In-app updates from your progress — no push notifications yet',
           <Switch
             value={settings.notificationsEnabled}
             onValueChange={(value) =>
@@ -404,13 +414,19 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
             }
             trackColor={{ false: COLORS.surface3, true: COLORS.cyan }}
             thumbColor={COLORS.white}
+            accessibilityLabel="Notifications preference. No push notifications are sent yet."
           />,
-          () =>
-            setSettings((prev) => ({
-              ...prev,
-              notificationsEnabled: !prev.notificationsEnabled,
-            })),
+          () => toggleExpanded('notifications'),
         )}
+        {expanded === 'notifications' ? (
+          <View style={styles.expanded}>
+            <Text style={styles.expandedText}>
+              This switch records your preference on this device. NurseVerse does not send
+              push notifications yet; the Notifications screen shows updates derived from
+              your own progress.
+            </Text>
+          </View>
+        ) : null}
         {settingRow(
           'appearance',
           'Appearance',
@@ -466,8 +482,8 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
           'reminders',
           'Learning Reminders',
           settings.dailyReminderEnabled
-            ? `Daily study reminder at ${formatReminderTime(settings.reminderTime)}`
-            : 'Daily study reminders are off',
+            ? `Preference saved for ${formatReminderTime(settings.reminderTime)} — no system notification yet`
+            : 'Daily study reminders are off — preference only, no system notification yet',
           <Switch
             value={settings.dailyReminderEnabled}
             onValueChange={(value) =>
@@ -730,7 +746,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
               NurseVerse V3 — Global Nursing Education.{'\n'}Version {APP_VERSION}.{'\n'}
-              Offline-first, with account sync. Learn Today · Care Tomorrow.
+              Offline-first; progress & competency sync when signed in. Learn Today · Care Tomorrow.
             </Text>
           </View>
         ) : null}
@@ -753,7 +769,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
 
       <Text style={styles.footer}>
         NurseVerse V3 · Version {APP_VERSION}
-        {'\n'}Offline-first · Account sync when signed in
+        {'\n'}Offline-first · Progress & competency sync when signed in
       </Text>
       {!settingsLoaded ? <Text style={styles.footer}>Loading settings…</Text> : null}
     </ScrollView>

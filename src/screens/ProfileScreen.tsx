@@ -185,7 +185,7 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
       rows.push({
         id: 'profile-created',
         title: 'Profile created on this device',
-        detail: 'Profile on this device; account syncs your record',
+        detail: 'Profile on this device; progress and competency sync when signed in',
         time: formatDate(profile.createdAtISO),
       });
     }
@@ -318,7 +318,8 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
           <Text style={styles.label}>Full Name *</Text>
           <TextInput style={sharedStyles.input} value={editName} onChangeText={setEditName} placeholder="Full Name" placeholderTextColor={COLORS.mutedDark} autoCapitalize="words" />
           <Text style={styles.label}>Email</Text>
-          <TextInput style={sharedStyles.input} value={editEmail} onChangeText={setEditEmail} placeholder="Email (optional)" placeholderTextColor={COLORS.mutedDark} keyboardType="email-address" autoCapitalize="none" autoCorrect={false} />
+          <TextInput style={sharedStyles.input} value={editEmail} onChangeText={setEditEmail} placeholder="Email (optional)" placeholderTextColor={COLORS.mutedDark} keyboardType="email-address" autoCapitalize="none" autoCorrect={false} accessibilityLabel="Email (device profile only)" />
+          <Text style={styles.label}>Device profile only — this does not change your server account email.</Text>
           <Text style={styles.label}>Phone</Text>
           <TextInput style={sharedStyles.input} value={editPhone} onChangeText={setEditPhone} placeholder="Phone (optional)" placeholderTextColor={COLORS.mutedDark} keyboardType="phone-pad" />
           <Text style={styles.label}>Date of Birth</Text>
@@ -906,7 +907,7 @@ export default function ProfileScreen({ navigation }: ProfileScreenProps) {
     if (done > 0) rows.push({ t: `Completed ${done} lesson${done === 1 ? '' : 's'}`, d: `${done} of ${total} lessons done`, w: 'To date' });
     if (streak > 0) rows.push({ t: `${streak}-day study streak`, d: 'Keep it going tomorrow', w: 'Today' });
     if (known > 0) rows.push({ t: `Marked ${known} flashcard${known === 1 ? '' : 's'} as known`, d: `${known} of ${cards} cards`, w: 'To date' });
-    if (profile) rows.push({ t: 'Profile created on this device', d: 'Profile on this device; account syncs your record', w: formatDate(profile.createdAtISO) });
+    if (profile) rows.push({ t: 'Profile created on this device', d: 'Profile on this device; progress and competency sync when signed in', w: formatDate(profile.createdAtISO) });
     return rows.slice(0, 5);
   }, [quizAttempts, done, total, profile, streak, known, cards]);
 
@@ -1032,7 +1033,7 @@ export default function ProfileScreen({ navigation }: ProfileScreenProps) {
           <CTA label="Edit profile" icon="create-outline" onPress={() => setDetail(true)} />
         </View>
       </ScrollView>
-      <SideDrawer open={menuOpen} onClose={() => setMenuOpen(false)} navigation={nav as never} current="Settings" />
+      <SideDrawer open={menuOpen} onClose={() => setMenuOpen(false)} navigation={nav as never} current="Profile" />
     </Screen>
   );
 }

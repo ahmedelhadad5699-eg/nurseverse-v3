@@ -73,7 +73,7 @@ const newItem = (kind: AuthorableKind, title: string): AuthorableContent => {
 
 /** Two worked examples, so the screen has something real to validate on first open. */
 const seedItems = (): AuthorableContent[] => {
-  const question = newItem('question', 'Early hypovolaemic shock — first sign');
+  const question = newItem('question', 'Example (deliberately broken): Early hypovolaemic shock — first sign');
   question.id = 'q-demo-shock';
   question.fields = {
     prompt: 'A patient 2 hours post-op has a rising respiratory rate and cool peripheries. Which finding appears first?',
@@ -85,7 +85,7 @@ const seedItems = (): AuthorableContent[] => {
     objective: 'Recognise the earliest sign of hypovolaemic shock',
     competencyIds: ['assessment'],
   };
-  const exam = newItem('exam', 'Shock recognition — midterm');
+  const exam = newItem('exam', 'Example (deliberately broken): Shock recognition — midterm');
   exam.id = 'exam-demo-shock';
   exam.fields = {
     questionIds: ['q-demo-shock', 'q-missing'],
@@ -454,10 +454,10 @@ export default function AuthoringScreen({ navigation }: Props) {
               <Text style={styles.small}>This content is retired.</Text>
             )}
             <Pressable style={[styles.button, styles.buttonGhost]} onPress={() => void publish()}>
-              <Text style={styles.buttonText}>Publish (checks the gate)</Text>
+              <Text style={styles.buttonGhostText}>Publish (checks the gate)</Text>
             </Pressable>
             <Pressable style={[styles.button, styles.buttonGhost]} onPress={() => void revise()}>
-              <Text style={styles.buttonText}>Start a new version (freezes this one)</Text>
+              <Text style={styles.buttonGhostText}>Start a new version (freezes this one)</Text>
             </Pressable>
             {message ? <Text style={styles.message}>{message}</Text> : null}
           </View>
@@ -493,7 +493,7 @@ export default function AuthoringScreen({ navigation }: Props) {
               placeholderTextColor={COLORS.mutedDark}
             />
             <Pressable style={[styles.button, styles.buttonGhost]} onPress={() => void restore()}>
-              <Text style={styles.buttonText}>Restore that version</Text>
+              <Text style={styles.buttonGhostText}>Restore that version</Text>
             </Pressable>
             <Text style={styles.small}>
               A restore becomes a new version in draft and clears any approval: the text a reviewer approved is not the text that would be published.
@@ -515,6 +515,7 @@ const styles = StyleSheet.create({
   button: { backgroundColor: COLORS.cyan, borderRadius: RADIUS.md, paddingVertical: 11, alignItems: 'center', marginTop: SPACING.sm },
   buttonGhost: { backgroundColor: 'transparent', borderWidth: 1, borderColor: COLORS.cyan },
   buttonText: { color: COLORS.background, fontWeight: '700', fontSize: FONT_SIZE.sm },
+  buttonGhostText: { color: COLORS.cyan, fontWeight: '700', fontSize: FONT_SIZE.sm },
   row: { paddingVertical: 10, borderBottomWidth: 1, borderBottomColor: COLORS.border },
   rowActive: { backgroundColor: COLORS.background, borderRadius: RADIUS.sm, paddingHorizontal: SPACING.sm },
   rowTitle: { color: COLORS.text, fontSize: FONT_SIZE.sm, fontWeight: '600' },

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Text, TouchableOpacity } from 'react-native';
+import { Text, TouchableOpacity, View } from 'react-native';
 import { sharedStyles } from '../theme';
 
 interface ChipProps {
@@ -9,18 +9,27 @@ interface ChipProps {
 }
 
 export default function Chip({ label, selected, onPress }: ChipProps) {
+  const style = [sharedStyles.chip, selected ? sharedStyles.chipActive : null];
+  const text = (
+    <Text style={[sharedStyles.chipText, selected ? sharedStyles.chipTextActive : null]}>
+      {label}
+    </Text>
+  );
+  // Phase 8 QA: a label-only chip is not a button. Only chips with a
+  // real handler are pressable/announced as buttons.
+  if (!onPress) {
+    return <View style={style}>{text}</View>;
+  }
   return (
     <TouchableOpacity
-      style={[sharedStyles.chip, selected ? sharedStyles.chipActive : null]}
+      style={style}
       onPress={onPress}
       activeOpacity={0.8}
       accessibilityRole="button"
       accessibilityLabel={label}
       accessibilityState={{ selected: !!selected }}
     >
-      <Text style={[sharedStyles.chipText, selected ? sharedStyles.chipTextActive : null]}>
-        {label}
-      </Text>
+      {text}
     </TouchableOpacity>
   );
 }
