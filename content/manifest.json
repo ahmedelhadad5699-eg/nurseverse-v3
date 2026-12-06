@@ -18,11 +18,11 @@
   },
   {
    "level": 4,
-   "bytes": 818680
+   "bytes": 882654
   },
   {
    "level": 5,
-   "bytes": 1092281
+   "bytes": 1148918
   },
   {
    "level": 6,
@@ -77,5 +77,5 @@
    "bytes": 678511
   }
  ],
- "totalBytes": 16208389
+ "totalBytes": 16329000
 }
