@@ -26,11 +26,11 @@
   },
   {
    "level": 6,
-   "bytes": 1104518
+   "bytes": 1213674
   },
   {
    "level": 7,
-   "bytes": 1177611
+   "bytes": 1233073
   },
   {
    "level": 8,
@@ -46,19 +46,19 @@
   },
   {
    "level": 11,
-   "bytes": 1000592
+   "bytes": 1200846
   },
   {
    "level": 12,
-   "bytes": 956325
+   "bytes": 1174997
   },
   {
    "level": 13,
-   "bytes": 753381
+   "bytes": 883393
   },
   {
    "level": 14,
-   "bytes": 794362
+   "bytes": 967169
   },
   {
    "level": 15,
@@ -77,5 +77,5 @@
    "bytes": 678511
   }
  ],
- "totalBytes": 17090200
+ "totalBytes": 17976563
 }
