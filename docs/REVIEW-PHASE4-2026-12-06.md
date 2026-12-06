@@ -103,3 +103,10 @@ cyan `#00E5FF`; zero fake data; zero dead buttons; free only.
 Level 6+ content parity sweep, live sync acceptance once SQL is
 applied, B2B/sponsorship foundations (goal 9) as honest shells,
 jobs-board design (goal 14) behind licensed-partner gate.
+
+## Publish record
+- main: 96f672b4 + eec57359 + 848c3815 (57 files).
+- gh-pages: 22c24244 (entry bundle split AppEntry-p4a..d at module
+  boundaries, content chunks, index + .nojekyll). Live index verified
+  referencing the Phase 4 parts; site returns HTTP 200 (JS app, no
+  extractable text — first open on Ahmed's phone remains his check).
