@@ -116,11 +116,15 @@ describe('Level 05 Phase 4 standard (44 lessons, Level 1/2/3 parity)', () => {
         expect(question.correctIndex).toBeLessThan(4);
         expect(question.question.trim().length).toBeGreaterThan(10);
         expect(question.questionAr ?? '').toMatch(ARABIC);
-        // Rationale quality floor after Phase 4 deepening of the 40
-        // shortest rationales (pre-Phase-4 minimum was 30 EN characters).
-        expect(question.explanation.trim().length).toBeGreaterThan(40);
+        // Level 3 rationale floor (EN > 60, AR > 40). Phase 4 deepened
+        // the 40 shortest; Phase 5 (2026-12-06) found 162 English and 90
+        // Arabic rationales still at or below the floor and deepened all
+        // 175 affected questions in gen/content/l05-*.mjs, then
+        // regenerated quizzes-level-05.ts. No stem, option or correct
+        // answer changed.
+        expect(question.explanation.trim().length).toBeGreaterThan(60);
         expect(question.explanationAr ?? '').toMatch(ARABIC);
-        expect((question.explanationAr ?? '').trim().length).toBeGreaterThan(20);
+        expect((question.explanationAr ?? '').trim().length).toBeGreaterThan(40);
         expect(question.optionsAr).toHaveLength(4);
         question.optionsAr?.forEach((optionAr, index) => {
           expect(optionAr.trim().length).toBeGreaterThan(0);

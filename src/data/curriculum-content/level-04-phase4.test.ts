@@ -28,12 +28,16 @@
 // not retried. Content is educational, machine/council-reviewed only,
 // and has NOT had human clinical review; no approval is claimed.
 //
-// Honest remaining gap, outside this phase's file scope (the quiz bank
-// lives in quizzes-level-04.ts): 22 of 504 English rationales are
-// <= 60 characters and 25 Arabic rationales are <= 40 characters, below
-// the Level 3 rationale floor; five Arabic options are abbreviation-only
-// (cranial nerve numerals VII/XI/V/III, SBAR). The floors asserted below
-// are the current verified minima, not the Level 3 floor.
+// Phase 4 left 22 of 504 English rationales <= 60 characters and 25
+// Arabic rationales <= 40 characters, below the Level 3 rationale floor
+// (EN > 60, AR > 40). Phase 5 (2026-12-06) deepened all 31 affected
+// questions in the authored sources gen/content/l04-*.mjs (English and
+// Arabic) and regenerated quizzes-level-04.ts; no stem, option or
+// correct answer changed, and level-04.ts lesson bodies were preserved
+// as Phase 4 left them (they are not yet backported to gen sources —
+// regeneration of level-04.ts would drop them). Five Arabic options
+// remain abbreviation-only (cranial nerve numerals VII/XI/V/III, SBAR).
+// The floors asserted below are now the Level 3 floor itself.
 import { describe, expect, it } from '@jest/globals';
 import { LEVEL_04_CONTENT } from './level-04';
 import { LEVEL_04_QUIZZES } from './quizzes-level-04';
@@ -128,11 +132,10 @@ describe('Level 04 Phase 4 standard (42 lessons, Level 1/2/3 parity)', () => {
         expect(question.correctIndex).toBeLessThan(4);
         expect(question.question.trim().length).toBeGreaterThan(10);
         expect(question.questionAr ?? '').toMatch(ARABIC);
-        // Current verified rationale minima (see header: deepening the
-        // shortest rationales to the Level 3 floor is still owed).
-        expect(question.explanation.trim().length).toBeGreaterThan(40);
+        // Level 3 rationale floor, reached in Phase 5 (see header).
+        expect(question.explanation.trim().length).toBeGreaterThan(60);
         expect(question.explanationAr ?? '').toMatch(ARABIC);
-        expect((question.explanationAr ?? '').trim().length).toBeGreaterThan(20);
+        expect((question.explanationAr ?? '').trim().length).toBeGreaterThan(40);
         expect(question.optionsAr).toHaveLength(4);
         question.optionsAr?.forEach((optionAr, index) => {
           expect(optionAr.trim().length).toBeGreaterThan(0);
