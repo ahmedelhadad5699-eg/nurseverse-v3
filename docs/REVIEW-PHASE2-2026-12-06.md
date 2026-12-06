@@ -157,5 +157,24 @@ re-checked before integration; neither had moved. All pushes additive.
   applies the migration and assigns the owner role.
 
 ## Publish record
-Updated after the `gh-pages` push with commit SHAs and read-back
-verification.
+- `main`: `45b35833ee63aa42a845f29a3dfbee4db38c222f` (Phase 2, 66
+  files) + `a0c2fe23db5a77f076ce866540ab3d60275bc01e` (lazy-screen
+  publish fix). Read back: head `a0c2fe23`.
+- `gh-pages`: content chunks, lazy screen bundles, entry bundle, and
+  index pushed in bounded batches (first entry-bundle attempt at
+  5.42 MB was rejected HTTP 413; rebuilt at 4.57 MB and accepted).
+  Head `02859c32b7fac0610bec8f6d2ed4791e6eaa8ae3`. Read back:
+  `index.html` (2,390 bytes) references
+  `AppEntry-998bdb0053e5e010ad6715827226bd81.js` (4,570,913 bytes);
+  54 JS files present (new lazy bundles plus prior hashed bundles,
+  which snapshot pushes cannot delete); `content/` 20 files,
+  15,867,992 bytes; `.nojekyll`, `404.html`, manifest, service
+  worker present; all 211 binary assets already at identical paths.
+- Live URL: https://ahmedelhadad5699-eg.github.io/nurseverse-v3/ —
+  the published files above are what Pages serves. A direct live
+  fetch in this session returned HTTP 200 for the pre-publish build
+  with no extractable text (JS app shell); post-publish live
+  rendering was not re-fetched, so first-open confirmation on a
+  phone remains Ahmed's check. Diagnostic reachability is verified
+  in code/tests/bundle (More → NCLEX Readiness Diagnostic) and the
+  diagnostic screen is in the published lazy bundles.
