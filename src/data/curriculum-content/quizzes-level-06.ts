@@ -31,8 +31,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "رمز الشركة المصنعة"
         ],
         correctIndex: 1,
-        explanation: "The generic name is stable across brands and countries.",
-        explanationAr: "الاسم الجنيس ثابت بين الأسماء التجارية والبلدان."
+        explanation: "The generic name is stable across brands and countries. Using the generic name rather than the brand name prevents confusion and medication errors during handovers.",
+        explanationAr: "الاسم الجنيس ثابت بين الأسماء التجارية والبلدان. استخدام الاسم الجنيس بدلاً من الاسم التجاري يمنع الالتباس وأخطاء الأدوية أثناء تسليم الوردية."
       },
       {
         id: "q-L06-001-02",
@@ -51,8 +51,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تحديد طريق الإعطاء"
         ],
         correctIndex: 2,
-        explanation: "It highlights the difference between similar names.",
-        explanationAr: "تُبرز الفرق بين الأسماء المتشابهة."
+        explanation: "It highlights the difference between similar names. Tall-man lettering uses mixed-case letters to emphasize the unique parts of look-alike drug names so errors drop.",
+        explanationAr: "تُبرز الفرق بين الأسماء المتشابهة. تستخدم الحروف المميزة أحرفاً كبيرة في مقاطع محددة لإبراز الأجزاء المختلفة في الأسماء المتشابهة وتقليل الأخطاء."
       },
       {
         id: "q-L06-001-03",
@@ -71,8 +71,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الارتباط بمستقبل أو إنزيم أو ناقل أو قناة"
         ],
         correctIndex: 3,
-        explanation: "Binding a target changes a physiological process.",
-        explanationAr: "الارتباط بهدف يغير عملية فسيولوجية."
+        explanation: "Binding a target changes a physiological process. Drugs work by interacting with specific targets rather than altering diet or replacing blood components.",
+        explanationAr: "الارتباط بهدف يغير عملية فسيولوجية. تعدل الأدوية العمليات بالتفاعل مع أهداف محددة بدلاً من تغيير النظام الغذائي أو استبدال الدم."
       },
       {
         id: "q-L06-001-04",
@@ -91,8 +91,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "خطأ في الوصف"
         ],
         correctIndex: 0,
-        explanation: "It follows from the mechanism and is anticipated.",
-        explanationAr: "ينتج من الميكانيزم ويُتوقع."
+        explanation: "It follows from the mechanism and is anticipated. Because opioids consistently slow gut motility, healthcare teams anticipate constipation rather than treating it as a rare allergy.",
+        explanationAr: "ينتج من الميكانيزم ويُتوقع. لأن الأفيونات تبطئ حركية الأمعاء باستمرار، يتوقع الفريق الصحي الإمساك بدلاً من معاملته كحساسية نادرة."
       },
       {
         id: "q-L06-001-05",
@@ -151,8 +151,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "لماذا وُصف هذا، وما الذي يجب أن أراقب؟"
         ],
         correctIndex: 3,
-        explanation: "Indication and monitoring are the core nursing knowledge.",
-        explanationAr: "الدليل والمراقبة هما المعرفة التمريضية الأساسية."
+        explanation: "Indication and monitoring are the core nursing knowledge. Asking why a drug is prescribed helps the nurse monitor the correct therapeutic response rather than just checking tablet colours.",
+        explanationAr: "سبب الوصف والمراقبة هما المعرفة التمريضية الأساسية. السؤال عن سبب وصف الدواء يساعد الممرض على مراقبة الاستجابة العلاجية الصحيحة بدلاً من فحص الألوان فقط."
       },
       {
         id: "q-L06-001-08",
@@ -171,8 +171,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يحدث فقط مع الحقن"
         ],
         correctIndex: 0,
-        explanation: "Adverse reactions are not simply dose-related.",
-        explanationAr: "التفاعلات الضارة ليست متعلقة بالجرعة فقط."
+        explanation: "Adverse reactions are not simply dose-related. Because the reaction is not a predictable extension of the drug action, a previous reaction must be recorded and reported before any re-exposure.",
+        explanationAr: "التفاعلات الضارة ليست متعلقة بالجرعة فقط. لأن التفاعل ليس امتداداً متوقعاً لعمل الدواء، يجب تسجيل أي تفاعل سابق والإبلاغ عنه قبل إعادة التعرض للدواء."
       },
       {
         id: "q-L06-001-09",
@@ -191,8 +191,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يزيل الحاجة إلى الموافقة"
         ],
         correctIndex: 1,
-        explanation: "Mechanism predicts both benefit and harm.",
-        explanationAr: "الميكانيزم يتوقع الفائدة والضرر."
+        explanation: "Mechanism predicts both benefit and harm. Knowing the mechanism helps the nurse anticipate both expected benefits and adverse effects so monitoring is targeted.",
+        explanationAr: "الميكانيزم يتوقع الفائدة والضرر. معرفة الميكانيزم تساعد الممرض على توقع الفوائد والآثار الضارة بحيث تكون المراقبة موجهة بدقة."
       },
       {
         id: "q-L06-001-10",
@@ -282,8 +282,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الكلى إلى البول"
         ],
         correctIndex: 2,
-        explanation: "It is the entry step into the circulation.",
-        explanationAr: "هو خطوة الدخول إلى الدورة."
+        explanation: "It is the entry step into the circulation. Absorption is the movement from the administration site into the bloodstream, which precedes tissue distribution.",
+        explanationAr: "هو خطوة الدخول إلى الدورة. الامتصاص هو الانتقال من موقع الإعطاء إلى مجرى الدم، وهو يسبق عملية التوزيع للأنسجة."
       },
       {
         id: "q-L06-002-02",
@@ -302,8 +302,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "وريدي"
         ],
         correctIndex: 3,
-        explanation: "No absorption step is needed for an intravenous dose.",
-        explanationAr: "لا حاجة لخطوة امتصاص في الجرعة الوريدية."
+        explanation: "No absorption step is needed for an intravenous dose. The intravenous route achieves 100 percent bioavailability immediately because it bypasses all absorption barriers.",
+        explanationAr: "لا حاجة لخطوة امتصاص في الجرعة الوريدية. يحقق الطريق الوريدي توافراً حيوياً بنسبة مئة بالمئة فوراً لأنه يتجاوز جميع حواجز الامتصاص."
       },
       {
         id: "q-L06-002-03",
@@ -322,8 +322,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الفم"
         ],
         correctIndex: 0,
-        explanation: "Surface area and blood supply are greatest there.",
-        explanationAr: "المساحة والتروية أكبر هناك."
+        explanation: "Surface area and blood supply are greatest there. The small intestine has villi that create a vast surface area, which makes it the primary site for oral drug absorption.",
+        explanationAr: "المساحة والتروية أكبر هناك. تحتوي الأمعاء الدقيقة على خملات تخلق مساحة سطح واسعة، مما يجعلها الموقع الرئيسي لامتصاص الأدوية الفموية."
       },
       {
         id: "q-L06-002-04",
@@ -342,8 +342,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "منع الإدمان"
         ],
         correctIndex: 1,
-        explanation: "Direct venous drainage gives rapid onset.",
-        explanationAr: "التصريف الوريدي المباشر يعطي بداية سريعة."
+        explanation: "Direct venous drainage gives rapid onset. Sublingual tablets enter mucosal capillaries directly, which means they bypass the liver and prevent first-pass metabolism.",
+        explanationAr: "التصريف الوريدي المباشر يعطي بداية سريعة. تدخل الأقراص تحت اللسان شعيرات الغشاء المخاطي مباشرة، مما يعني أنها تتجاوز الكبد وتتجنب الأيض الأولي فيه."
       },
       {
         id: "q-L06-002-05",
@@ -362,8 +362,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إيقاف جميع الأدوية"
         ],
         correctIndex: 2,
-        explanation: "The route change needs an order because doses differ.",
-        explanationAr: "تغيير الطريق يحتاج أمراً لأن الجرعات تختلف."
+        explanation: "The route change needs an order because doses differ. When a patient vomits, the nurse must request an alternative route rather than crushing oral tablets without a prescription.",
+        explanationAr: "تغيير الطريق يحتاج أمراً لأن الجرعات تختلف. عندما يتقيأ المريض، يجب على الممرض طلب طريق بديل بدلاً من طحن الأقراص الفموية دون وصفة."
       },
       {
         id: "q-L06-002-06",
@@ -382,8 +382,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تدفق الدم إلى النسيج منخفض"
         ],
         correctIndex: 3,
-        explanation: "Absorption depends on perfusion of the injection site.",
-        explanationAr: "الامتصاص يعتمد على تروية موضع الحقن."
+        explanation: "Absorption depends on perfusion of the injection site. Shock shunts blood away from the skin, which means subcutaneous absorption is impaired due to poor local tissue perfusion.",
+        explanationAr: "الامتصاص يعتمد على تروية موضع الحقن. تحول الصدمة الدم بعيداً عن الجلد، مما يضعف الامتصاص تحت الجلد بسبب ضعف تروية الأنسجة المحلية."
       },
       {
         id: "q-L06-002-07",
@@ -402,8 +402,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تناول الدواء مع الماء"
         ],
         correctIndex: 0,
-        explanation: "Slower emptying delays delivery to the small intestine.",
-        explanationAr: "الإفراغ البطيء يؤخر الوصول إلى الأمعاء الدقيقة."
+        explanation: "Slower emptying delays delivery to the small intestine. Delayed gastric emptying holds the drug in the stomach longer, which slows its arrival at the absorptive surfaces below.",
+        explanationAr: "الإفراغ البطيء يؤخر الوصول إلى الأمعاء الدقيقة. إفراغ المعدة المتأخر يبقي الدواء في المعدة لفترة أطول، مما يبطئ وصوله إلى أسطح الامتصاص في الأسفل."
       },
       {
         id: "q-L06-002-08",
@@ -442,8 +442,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "المرضى يفضلونه"
         ],
         correctIndex: 2,
-        explanation: "Bioavailability differs, so the dose must compensate.",
-        explanationAr: "التوافر الحيوي يختلف فالجرعة يجب أن تعوض."
+        explanation: "Bioavailability differs, so the dose must compensate. Different routes have varying bioavailability, so the dose must be adjusted to ensure enough drug reaches the blood.",
+        explanationAr: "التوافر الحيوي يختلف فالجرعة يجب أن تعوض. للطرق المختلفة توافر حيوي متفاوت، لذا يجب تعديل الجرعة لضمان وصول كمية كافية من الدواء إلى الدم."
       },
       {
         id: "q-L06-002-10",
@@ -462,8 +462,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "فصل الدواء عن التغذية بالإيقاف والغسل، حسب التوجيهات"
         ],
         correctIndex: 3,
-        explanation: "Separation prevents the binding that reduces absorption.",
-        explanationAr: "الفصل يمنع الارتباط الذي يقلل الامتصاص."
+        explanation: "Separation prevents the binding that reduces absorption. Pausing feeds and flushing the tube prevents drug-feed binding, which preserves the intended absorption level.",
+        explanationAr: "الفصل يمنع الارتباط الذي يقلل الامتصاص. إيقاف التغذية وغسل الأنبوب يمنع ارتباط الدواء بالتغذية، مما يحافظ على مستوى الامتصاص المقصود."
       },
       {
         id: "q-L06-002-11",
@@ -482,8 +482,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مريض يعاني من ارتجاع خفيف"
         ],
         correctIndex: 0,
-        explanation: "Gastrointestinal loss and rapid transit reduce absorption.",
-        explanationAr: "الفقد المعدي المعوي والمرور السريع يقللان الامتصاص."
+        explanation: "Gastrointestinal loss and rapid transit reduce absorption. Severe vomiting and diarrhoea speed transit time through the gut, which drastically reduces oral drug absorption.",
+        explanationAr: "الفقد المعدي المعوي والمرور السريع يقللان الامتصاص. القيء والإسهال الشديدان يسرعان وقت المرور عبر القناة، مما يقلل بشكل كبير امتصاص الدواء الفموي."
       },
       {
         id: "q-L06-002-12",
@@ -502,8 +502,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "طلب اختيار العائلة"
         ],
         correctIndex: 1,
-        explanation: "Tolerance plus the written order govern the choice.",
-        explanationAr: "التحمل مع الأمر المكتوب يحكمان الاختيار."
+        explanation: "Tolerance plus the written order govern the choice. The nurse must follow the prescriber order and patient tolerance rather than choosing an unprescribed route independently.",
+        explanationAr: "التحمل مع الأمر المكتوب يحكمان الاختيار. يجب على الممرض اتباع أمر الطبيب الواصف وتحمل المريض بدلاً من اختيار طريق غير موصوف بشكل مستقل."
       }
     ]
   },
@@ -533,8 +533,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تدفق الدم، والوصول إلى الأنسجة، والارتباط بالبروتين"
         ],
         correctIndex: 3,
-        explanation: "Perfusion, membranes and binding shape where drug goes.",
-        explanationAr: "التروية والأغشية والارتباط تشكل أين يذهب الدواء."
+        explanation: "Perfusion, membranes and binding shape where drug goes. Blood flow, capillary permeability, and plasma protein binding determine how a drug distributes throughout body tissues.",
+        explanationAr: "التروية والأغشية والارتباط تشكل أين يذهب الدواء. تدفق الدم ونفاذية الشعيرات الدموية والارتباط بالبروتين تحدد كيف يتوزع الدواء في أنسجة الجسم."
       },
       {
         id: "q-L06-003-02",
@@ -593,8 +593,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الكسر المُطرح"
         ],
         correctIndex: 2,
-        explanation: "Only free drug leaves the blood and reaches the target.",
-        explanationAr: "الدواء الحر فقط يغادر الدم ويصل إلى الهدف."
+        explanation: "Only free drug leaves the blood and reaches the target. Unbound drug molecules can cross cell membranes freely, whereas protein-bound molecules remain trapped in the circulation.",
+        explanationAr: "الدواء الحر فقط يغادر الدم ويصل إلى الهدف. تستطيع جزيئات الدواء غير المرتبطة عبور أغشية الخلايا بحرية، بينما تبقى الجزيئات المرتبطة بالبروتين داخل الدورة الدموية."
       },
       {
         id: "q-L06-003-05",
@@ -613,8 +613,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "المراقبة بحذر لحدوث سمية بجرعة عادية والإبلاغ عن الآثار غير العادية"
         ],
         correctIndex: 3,
-        explanation: "More free drug means a stronger effect than expected.",
-        explanationAr: "المزيد من الدواء الحر يعني أثراً أقوى من المتوقع."
+        explanation: "More free drug means a stronger effect than expected. Low albumin leaves more free drug available, so the nurse must watch for signs of toxicity even at standard doses.",
+        explanationAr: "المزيد من الدواء الحر يعني أثراً أقوى من المتوقع. الألبومين المنخفض يترك المزيد من الدواء الحر متاحاً، لذا يجب على الممرض مراقبة علامات السمية حتى بالجرعات العادية."
       },
       {
         id: "q-L06-003-06",
@@ -633,8 +633,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "لاستبدال جرعة الصيانة"
         ],
         correctIndex: 0,
-        explanation: "It fills the volume before maintenance keeps it steady.",
-        explanationAr: "تملأ الحجم قبل أن تحفظه الصيانة."
+        explanation: "It fills the volume before maintenance keeps it steady. A loading dose saturates the large volume of distribution quickly so therapeutic effects appear without waiting days.",
+        explanationAr: "تملأ الحجم قبل أن تحفظه الصيانة. تشبع جرعة التحميل حجم التوزيع الكبير بسرعة لكي تظهر الآثار العلاجية دون الانتظار لأيام."
       },
       {
         id: "q-L06-003-07",
@@ -653,8 +653,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مريض يعاني من وذمة فقط"
         ],
         correctIndex: 1,
-        explanation: "A larger fat compartment increases the volume of distribution.",
-        explanationAr: "الحيز الدهني الأكبر يزيد حجم التوزيع."
+        explanation: "A larger fat compartment increases the volume of distribution. High body fat increases the volume of distribution for lipophilic drugs, which means a larger dose may be required.",
+        explanationAr: "الحيز الدهني الأكبر يزيد حجم التوزيع. دهون الجسم العالية تزيد حجم التوزيع للأدوية المحبة للدهون، مما يعني أن جرعة أكبر قد تكون مطلوبة."
       },
       {
         id: "q-L06-003-08",
@@ -673,8 +673,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ليس له ارتباط بالبروتين"
         ],
         correctIndex: 2,
-        explanation: "Cerebral blood flow delivers it almost immediately.",
-        explanationAr: "التدفق الدماغي يوصله فوراً تقريباً."
+        explanation: "Cerebral blood flow delivers it almost immediately. Sedatives act rapidly because high cardiac output delivers the drug directly to the highly perfused brain tissue.",
+        explanationAr: "التدفق الدماغي يوصله فوراً تقريباً. تعمل المهدئات بسرعة لأن ناتج القلب العالي يوصل الدواء مباشرة إلى أنسجة الدماغ جيدة التروية."
       },
       {
         id: "q-L06-003-09",
@@ -693,8 +693,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "كمية أقل من العضلات والماء، لذا تركيز أعلى"
         ],
         correctIndex: 3,
-        explanation: "A smaller volume of distribution raises concentration.",
-        explanationAr: "حجم توزيع أصغر يرفع التركيز."
+        explanation: "A smaller volume of distribution raises concentration. Because lean mass and total body water decrease in older age, a water-soluble drug achieves a higher peak concentration.",
+        explanationAr: "حجم توزيع أصغر يرفع التركيز. لأن الكتلة النحيلة ومياه الجسم الإجمالية تقل في الشيخوخة، يحقق الدواء الذواب في الماء تركيزاً أقصى أعلى."
       },
       {
         id: "q-L06-003-10",
@@ -713,8 +713,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تفاعل تحسسي"
         ],
         correctIndex: 0,
-        explanation: "Displacement raises free drug and effect.",
-        explanationAr: "الإزاحة ترفع الدواء الحر والأثر."
+        explanation: "Displacement raises free drug and effect. Because protein binding sites are limited, the second drug displaces the first and raises the free fraction.",
+        explanationAr: "الإزاحة ترفع الدواء الحر والأثر. لأن مواقع الارتباط بالبروتين محدودة، يزاحم الدواء الثاني الأول ويزيد الكسر الحر."
       },
       {
         id: "q-L06-003-11",
@@ -733,8 +733,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الجرعة متساوية للجميع"
         ],
         correctIndex: 1,
-        explanation: "The target site must be reached for the drug to work.",
-        explanationAr: "يجب الوصول إلى الموقع الهدف ليعمل الدواء."
+        explanation: "The target site must be reached for the drug to work. Because bacterial meningitis requires targeted treatment, only antibiotics crossing the barrier reach the infection.",
+        explanationAr: "يجب الوصول إلى الموقع الهدف ليعمل الدواء. لأن التهاب السحايا البكتيري يتطلب علاجاً مستهدفاً، فقط المضادات الحيويّة التي تعبر الحاجز تصل للعدوى."
       },
       {
         id: "q-L06-003-12",
@@ -753,8 +753,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الارتباط ليس له تأثير سريري"
         ],
         correctIndex: 2,
-        explanation: "Body composition and binding make dosing individual.",
-        explanationAr: "تركيب الجسم والارتباط يجعلان الجرعة فردية."
+        explanation: "Body composition and binding make dosing individual. Because body composition and binding vary by individual, identical doses produce different plasma concentrations.",
+        explanationAr: "تركيب الجسم والارتباط يجعلان الجرعة فردية. لأن تركيب الجسم والارتباط يختلفان بين الأفراد، تنتج الجرعات المتطابقة تراكيز بلازما مختلفة."
       }
     ]
   },
@@ -784,8 +784,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "غير قادر على مغادرة الكبد"
         ],
         correctIndex: 0,
-        explanation: "The change prepares it for renal excretion.",
-        explanationAr: "التغيير يهيئه للإخراج الكلوي."
+        explanation: "The change prepares it for renal excretion. Because lipophilic compounds cannot be easily excreted by the kidneys, metabolism converts them to polar metabolites.",
+        explanationAr: "التغيير يهيئه للإخراج الكلوي. لأن المركبات المحبة للدهون لا تُطرح بسهولة عبر الكلى، يحولها الأيض إلى مستقلبات قطبية."
       },
       {
         id: "q-L06-004-02",
@@ -824,8 +824,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "عصير الجريب فروت"
         ],
         correctIndex: 2,
-        explanation: "Inducers speed the metabolism of other drugs.",
-        explanationAr: "المحرضات تسرع أيض أدوية أخرى."
+        explanation: "Inducers speed the metabolism of other drugs. Because rifampicin upregulates hepatic enzymes, concurrent medications are broken down much faster.",
+        explanationAr: "المحرضات تسرع أيض أدوية أخرى. لأن الريفامبيسين يحفز إنزيمات الكبد، تتحلل الأدوية المتزامنة بسرعة أكبر بكثير."
       },
       {
         id: "q-L06-004-04",
@@ -844,8 +844,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يصبح نشطاً بعد الأيض"
         ],
         correctIndex: 3,
-        explanation: "It needs metabolic conversion to work.",
-        explanationAr: "يحتاج تحولاً استقلابياً ليعمل."
+        explanation: "It needs metabolic conversion to work. Because a prodrug lacks intrinsic activity initially, therapeutic effects only appear after hepatic metabolism.",
+        explanationAr: "يحتاج تحولاً استقلابياً ليعمل. لأن الدواء الطليعة يفتقر للفعالية الذاتية مبدئياً، تظهر التأثيرات العلاجية فقط بعد الأيض الكبدي."
       },
       {
         id: "q-L06-004-05",
@@ -864,8 +864,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "افتراض أنه سيكون غير فعال"
         ],
         correctIndex: 0,
-        explanation: "Slower metabolism causes accumulation and oversedation.",
-        explanationAr: "الأيض الأبطأ يسبب التراكم وفرط التهدئة."
+        explanation: "Slower metabolism causes accumulation and oversedation. Because cirrhosis impairs hepatic metabolism, standard sedative doses accumulate and cause excessive sedation.",
+        explanationAr: "الأيض الأبطأ يسبب التراكم وفرط التهدئة. لأن التشمع يضعف الأيض الكبدي، تتراكم جرعات المهدئ العادية وتسبب تهدئة مفرطة."
       },
       {
         id: "q-L06-004-06",
@@ -884,8 +884,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يغير الطعم فقط"
         ],
         correctIndex: 1,
-        explanation: "Inhibition can push levels into the toxic range.",
-        explanationAr: "التثبيط قد يدفع المستويات إلى المدى السام."
+        explanation: "Inhibition can push levels into the toxic range. Because grapefruit juice inhibits cytochrome enzymes, substrate drug levels rise into the toxic range.",
+        explanationAr: "التثبيط قد يدفع المستويات إلى المدى السام. لأن عصير الجريب فروت يثبط إنزيمات السيتوكروم، ترتفع مستويات الدواء الركيزة إلى النطاق السام."
       },
       {
         id: "q-L06-004-07",
@@ -924,8 +924,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ارتفاع النسبة المعيارية الدولية (INR) وألبومين منخفض"
         ],
         correctIndex: 3,
-        explanation: "Clotting factors and albumin are made by the liver.",
-        explanationAr: "عوامل التخثر والألبومين يصنعها الكبد."
+        explanation: "Clotting factors and albumin are made by the liver. Because the liver makes clotting factors and albumin, failing synthetic function raises the INR while albumin falls.",
+        explanationAr: "عوامل التخثر والألبومين يصنعها الكبد. لأن الكبد يصنع عوامل التخثر والألبومين، فإن فشل وظيفته التصنيعية يرفع نسبة INR بينما ينخفض الألبومين."
       },
       {
         id: "q-L06-004-09",
@@ -944,8 +944,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "التفاعلات فورية دائماً"
         ],
         correctIndex: 0,
-        explanation: "Enzyme changes are gradual in onset and offset.",
-        explanationAr: "تغيرات الإنزيمات تدريجية في الظهور والانتهاء."
+        explanation: "Enzyme changes are gradual in onset and offset. Enzyme induction needs synthesis of new enzyme protein, so the full change in drug levels builds over several days.",
+        explanationAr: "تغيرات الإنزيمات تدريجية في الظهور والانتهاء. يحتاج تحريض الإنزيمات إلى تصنيع بروتين إنزيمي جديد، لذا يتراكم التغير الكامل في مستويات الدواء على مدى عدة أيام."
       },
       {
         id: "q-L06-004-10",
@@ -984,8 +984,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مريض يعاني من إكزيما خفيفة"
         ],
         correctIndex: 2,
-        explanation: "Liver impairment plus a narrow margin is the highest risk combination.",
-        explanationAr: "ضعف الكبد مع هامش ضيق أعلى مزيج خطر."
+        explanation: "Liver impairment plus a narrow margin is the highest risk combination. Because cirrhosis impairs metabolism and the drug has a narrow index, minor changes cause severe toxicity.",
+        explanationAr: "ضعف الكبد مع هامش ضيق أعلى مزيج خطر. لأن التشمع يضعف الأيض وللدواء مؤشر ضيق، فإن التغيرات الطفيفة تسبب سمية شديدة."
       },
       {
         id: "q-L06-004-12",
@@ -1004,8 +1004,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ابدأ منخفضاً، وتط ببطء، وراجع التأثير وتجنب تكرار الباراسيتامول"
         ],
         correctIndex: 3,
-        explanation: "Reduced metabolism requires lower, reviewed dosing.",
-        explanationAr: "الأيض المنخفض يستلزم جرعات أقل ومراجعة."
+        explanation: "Reduced metabolism requires lower, reviewed dosing. Because hepatic clearance is reduced in liver disease, prescribers must start low and review paracetamol use.",
+        explanationAr: "الأيض المنخفض يستلزم جرعات أقل ومراجعة. لأن التصفية الكبدية تنخفض في مرض الكبد، يجب على الطبيب الواصف البدء بجرعة منخفضة ومراجعة استخدام الباراسيتامول."
       }
     ]
   },
@@ -1055,8 +1055,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "حليب الثدي"
         ],
         correctIndex: 2,
-        explanation: "Water-soluble drugs and metabolites leave in urine.",
-        explanationAr: "الأدوية والمستقلبات الذوابة تخرج في البول."
+        explanation: "Water-soluble drugs and metabolites leave in urine. Because the kidneys filter water-soluble molecules, urine is the primary pathway for drug elimination.",
+        explanationAr: "الأدوية والمستقلبات الذوابة تخرج في البول. لأن الكلى ترشح الجزيئات الذوابة في الماء، يعتبر البول المسار الأساسي لإطراح الدواء."
       },
       {
         id: "q-L06-005-03",
@@ -1095,8 +1095,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ساعتان"
         ],
         correctIndex: 0,
-        explanation: "Four to five half-lives is roughly 20 hours.",
-        explanationAr: "أربعة إلى خمسة أعمار نصف نحو ٢٠ ساعة."
+        explanation: "Four to five half-lives is roughly 20 hours. Because four to five half-lives eliminate about ninety seven percent of a drug, four-hour intervals equal roughly a day.",
+        explanationAr: "أربعة إلى خمسة أعمار نصف نحو ٢٠ ساعة. لأن أربعة إلى خمسة أعمار نصف تزيل نحو سبعة وتسعين بالمئة من الدواء، فإن الفترات البالغة أربع ساعات تعادل نحو يوم."
       },
       {
         id: "q-L06-005-05",
@@ -1115,8 +1115,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إيقاف جميع الأدوية"
         ],
         correctIndex: 1,
-        explanation: "Reduced clearance risks accumulation and toxicity.",
-        explanationAr: "انخفاض التصفية يخاطر بالتراكم والسمية."
+        explanation: "Reduced clearance risks accumulation and toxicity. Because renal impairment delays elimination, the nurse must confirm creatinine and eGFR values before administration.",
+        explanationAr: "انخفاض التصفية يخاطر بالتراكم والسمية. لأن الضعف الكلوي يؤخر الإطراح، يجب على الممرض تأكيد قيم الكرياتينين ومعدل الترشيح الكبيبي قبل الإعطاء."
       },
       {
         id: "q-L06-005-06",
@@ -1135,8 +1135,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "دواء يُعطى أسبوعياً"
         ],
         correctIndex: 2,
-        explanation: "The level falls quickly when the half-life is short.",
-        explanationAr: "المستوى ينخفض سريعاً حين يقصر عمر النصف."
+        explanation: "The level falls quickly when the half-life is short. Because a short half-life causes rapid elimination, missing a dose leads to a fast drop in therapeutic levels.",
+        explanationAr: "المستوى ينخفض سريعاً حين يقصر عمر النصف. لأن عمر النصف القصير يسبب إطراحاً سريعاً، يؤدي تفويت الجرعة إلى انخفاض سريع في المستويات العلاجية."
       },
       {
         id: "q-L06-005-07",
@@ -1155,8 +1155,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الجلسة تزيل الدواء من الدورة الدموية"
         ],
         correctIndex: 3,
-        explanation: "Removal during dialysis lowers the level.",
-        explanationAr: "الإزالة أثناء الغسيل تخفض المستوى."
+        explanation: "Removal during dialysis lowers the level. Because hemodialysis filters small molecules from the blood, clearance during the session removes the drug.",
+        explanationAr: "الإزالة أثناء الغسيل تخفض المستوى. لأن غسيل الدم يرشح الجزيئات الصغيرة من الدم، فإن التصفية أثناء الجلسة تزيل الدواء من الدورة الدموية."
       },
       {
         id: "q-L06-005-08",
@@ -1175,8 +1175,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "صداع خفيف"
         ],
         correctIndex: 0,
-        explanation: "Both indicate reduced renal elimination.",
-        explanationAr: "كلاهما يدل على إخراج كلوي منخفض."
+        explanation: "Both indicate reduced renal elimination. Because renal failure causes oliguria and retention, falling urine output paired with rising creatinine signals failure.",
+        explanationAr: "كلاهما يدل على إخراج كلوي منخفض. لأن الفشل الكلوي يسبب قلّة البول والاحتباس، فإن انخفاض إخراج البول مع ارتفاع الكرياتينين يشير للفشل."
       },
       {
         id: "q-L06-005-09",
@@ -1195,8 +1195,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعادة البدء به فوراً"
         ],
         correctIndex: 1,
-        explanation: "A long half-life means the drug may still be active.",
-        explanationAr: "عمر النصف الطويل يعني أن الدواء قد يبقى فعالاً."
+        explanation: "A long half-life means the drug may still be active. Because a long half-life means residual molecules persist, the nurse must calculate elapsed half-lives with the team.",
+        explanationAr: "عمر النصف الطويل يعني أن الدواء قد يبقى فعالاً. لأن عمر النصف الطويل يعني بقاء الجزيئات المتبقية، يجب على الممرض حساب أعمار النصف المنقضية مع الفريق."
       },
       {
         id: "q-L06-005-10",
@@ -1215,8 +1215,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعطاء الجرعة التالية مبكراً"
         ],
         correctIndex: 2,
-        explanation: "Worsening renal function risks toxic accumulation.",
-        explanationAr: "تدهور وظيفة الكلى يخاطر بتراكم سام."
+        explanation: "Worsening renal function risks toxic accumulation. Because a doubling creatinine indicates acute kidney injury, the nurse must report it so the prescriber adjusts the dose.",
+        explanationAr: "تدهور وظيفة الكلى يخاطر بتراكم سام. لأن تضاعف الكرياتينين يشير لإصابة حادة بالكلى، يجب على الممرض الإبلاغ عنه لكي يعدل الطبيب الواصف الجرعة."
       },
       {
         id: "q-L06-005-11",
@@ -1235,8 +1235,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الامتصاص والتوزيع والايض والإخراج كلها تختلف"
         ],
         correctIndex: 3,
-        explanation: "All four pharmacokinetic processes vary between people.",
-        explanationAr: "العمليات الأربع تختلف بين الناس."
+        explanation: "All four pharmacokinetic processes vary between people. Because absorption, distribution, metabolism, and excretion all differ between people, pharmacokinetic profiles vary.",
+        explanationAr: "العمليات الأربع تختلف بين الناس. لأن الامتصاص والتوزيع والأيض والإخراج تختلف بين الناس، فإن الملفات الدوائية الحركية تتباين."
       },
       {
         id: "q-L06-005-12",
@@ -1255,8 +1255,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الدواء لا يُمتص"
         ],
         correctIndex: 0,
-        explanation: "Steady state balances input and output.",
-        explanationAr: "المستوى الثابت يوازن الداخل والخارج."
+        explanation: "Steady state balances input and output. Because regular dosing establishes a steady state, the amount of drug absorbed equals the amount excreted daily.",
+        explanationAr: "المستوى الثابت يوازن الداخل والخارج. لأن الجرعات المنتظمة تؤسس مستوى ثابتاً، فإن كمية الدواء الممتصة تساوي الكمية المطروحة يومياً."
       }
     ]
   },
@@ -1286,8 +1286,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ليس له هدف"
         ],
         correctIndex: 2,
-        explanation: "It activates the receptor like the natural messenger.",
-        explanationAr: "يفعّل المستقبل كالرسول الطبيعي."
+        explanation: "It activates the receptor like the natural messenger. Because an agonist mimics endogenous messengers, binding to the receptor initiates a cellular response.",
+        explanationAr: "يفعّل المستقبل كالرسول الطبيعي. لأن الناهض يقلد الرسائل الداخلية، فإن الارتباط بالمستقبل يبدأ استجابة خلوية."
       },
       {
         id: "q-L06-006-02",
@@ -1346,8 +1346,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يتضاعف الأثر"
         ],
         correctIndex: 1,
-        explanation: "Receptors are saturated so extra drug only harms.",
-        explanationAr: "المستقبلات تتشبع فالدواء الزائد يضر فقط."
+        explanation: "Receptors are saturated so extra drug only harms. Adding extra doses past the receptor saturation point for this drug increases adverse reactions without improving therapeutic efficacy.",
+        explanationAr: "المستقبلات تتشبع فالدواء الزائد يضر فقط. إضافة جرعات إضافية بعد نقطة تشبع المستقبل لهذا الدواء تزيد التفاعلات العكسية دون تحسين الفعالية العلاجية."
       },
       {
         id: "q-L06-006-05",
@@ -1386,8 +1386,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يحجب مستقبلات الأفيون ويعكس الأثر"
         ],
         correctIndex: 3,
-        explanation: "Antagonism at the receptor reverses the depression.",
-        explanationAr: "الحجب عند المستقبل يعكس التثبيط."
+        explanation: "Antagonism at the receptor reverses the depression. Naloxone acts as a pure antagonist, which means it displaces the opioid from the receptor to rapidly restore spontaneous breathing.",
+        explanationAr: "الحجب عند المستقبل يعكس التثبيط. يعمل النالوكسون كمضاد نقي، مما يعني أنه يزيح الأفيون من المستقبل لاستعادة التنفس التلقائي بسرعة."
       },
       {
         id: "q-L06-006-07",
@@ -1406,8 +1406,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الدواء ليس له أثر قلبي"
         ],
         correctIndex: 0,
-        explanation: "The normal compensatory signal is blunted.",
-        explanationAr: "الإشارة التعويضية الطبيعية تتبلد."
+        explanation: "The normal compensatory signal is blunted. The beta-blocker occupies adrenergic receptors so that adrenaline cannot increase the heart rate during hypovolemic shock.",
+        explanationAr: "الإشارة التعويضية الطبيعية تتبلد. يشغل حاصر بيتا المستقبلات الأدرينالية بحيث لا يستطيع الأدرينالين زيادة معدل ضربات القلب أثناء صدمة نقص حجم الدم."
       },
       {
         id: "q-L06-006-08",
@@ -1426,8 +1426,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يعمل على الكلى فقط"
         ],
         correctIndex: 1,
-        explanation: "Competition can be out-competed by raising agonist concentration.",
-        explanationAr: "التنافس يُتغلب عليه برفع تركيز الناهض."
+        explanation: "Competition can be out-competed by raising agonist concentration. A competitive antagonist binds reversibly at the agonist site, whereas a non-competitive one reduces the maximum response that more agonist can restore.",
+        explanationAr: "التنافس يُتغلب عليه برفع تركيز الناهض. يرتبط المضاد التنافسي بشكل عكوس في موقع الناهض، بينما يقلل غير التنافسي الاستجابة القصوى التي لا يستعيدها مزيد من الناهض."
       },
       {
         id: "q-L06-006-09",
@@ -1446,8 +1446,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يعمل كمضاد لجميع الأدوية"
         ],
         correctIndex: 2,
-        explanation: "It occupies receptors while producing less effect.",
-        explanationAr: "يشغل المستقبلات منتجاً أثراً أقل."
+        explanation: "It occupies receptors while producing less effect. The partial agonist binds the receptor with lower intrinsic activity, so it prevents the full agonist from reaching maximum effect.",
+        explanationAr: "يشغل المستقبلات منتجاً أثراً أقل. يرتبط الناهض الجزئي بالمستقبل بنشاط جوهري أقل، لذا فهو يمنع الناهض الكامل من الوصول إلى الحد الأقصى للأثر."
       },
       {
         id: "q-L06-006-10",
@@ -1486,8 +1486,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "هل تم تخطيطه؟"
         ],
         correctIndex: 0,
-        explanation: "The measured target effect is the evidence of action.",
-        explanationAr: "الأثر المقاس على الهدف هو دليل الفعل."
+        explanation: "The measured target effect is the evidence of action. Evaluating the specific physiological parameter like heart rate or peak flow confirms whether the prescribed drug achieved its goal.",
+        explanationAr: "الأثر المقاس على الهدف هو دليل الفعل. تقييم المعيار الفسيولوجي المحدد مثل معدل ضربات القلب أو التدفق الذروي يؤكد ما إذا كان الدواء الموصوف قد حقق هدفه."
       },
       {
         id: "q-L06-006-12",
@@ -1577,8 +1577,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "معدل التدفق القسري"
         ],
         correctIndex: 1,
-        explanation: "It measures the anticoagulant effect.",
-        explanationAr: "يقيس أثر مضاد التخثر."
+        explanation: "It measures the anticoagulant effect. The international normalised ratio standardises prothrombin time so the prescriber can safely adjust the warfarin dose.",
+        explanationAr: "يقيس أثر مضاد التخثر. توحّد النسبة المعيارية الدولية زمن البروثرومبين، لكي يتمكن الطبيب الواصف من تعديل جرعة الوارفارين بأمان."
       },
       {
         id: "q-L06-007-04",
@@ -1597,8 +1597,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "اوميبرازول"
         ],
         correctIndex: 2,
-        explanation: "That combination is the digoxin signature.",
-        explanationAr: "هذا المزيج بصمة الديجوكسين."
+        explanation: "That combination is the digoxin signature. Visual halos and bradycardia indicate digoxin toxicity, which requires holding the medication and checking serum levels immediately.",
+        explanationAr: "هذا المزيج بصمة الديجوكسين. الهالات البصرية وبطء القلب تشير إلى سمية الديجوكسين، مما يتطلب إيقاف الدواء وفحص المستويات في الدم فوراً."
       },
       {
         id: "q-L06-007-05",
@@ -1617,8 +1617,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "حجز الجرعة القادمة، الإبلاغ عنها وترتيب فحص للمستوى حسب الطلب"
         ],
         correctIndex: 3,
-        explanation: "Those are toxicity signs needing level and review.",
-        explanationAr: "هذه علامات سمية تحتاج مستوى ومراجعة."
+        explanation: "Those are toxicity signs needing level and review. Tremor and vomiting are early symptoms of lithium toxicity, so the nurse must withhold the dose rather than give it.",
+        explanationAr: "هذه علامات سمية تحتاج مستوى ومراجعة. الرجفة والقيء من الأعراض المبكرة لسمية الليثيوم، لذا يجب على الممرض حجب الجرعة بدلاً من إعطائها."
       },
       {
         id: "q-L06-007-06",
@@ -1637,8 +1637,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يهم الأدوية الفموية فقط"
         ],
         correctIndex: 0,
-        explanation: "Trough and peak values mean different things.",
-        explanationAr: "قيم القاع والذروة تعني أشياء مختلفة."
+        explanation: "Trough and peak values mean different things. Drawing a drug level at the wrong time fails to capture peak or trough concentrations, making the lab result clinically useless.",
+        explanationAr: "قيم القاع والذروة تعني أشياء مختلفة. سحب مستوى الدواء في وقت خاطئ يفشل في التقاط تراكيز الذروة أو القاع، مما يجعل نتيجة المختبر عديمة الفائدة سريرياً."
       },
       {
         id: "q-L06-007-07",
@@ -1657,8 +1657,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مراقبة الممرض الأول وهو يحسب"
         ],
         correctIndex: 1,
-        explanation: "Independence is what catches the error.",
-        explanationAr: "الاستقلال هو ما يكشف الخطأ."
+        explanation: "Independence is what catches the error. Independent double checks prevent calculation errors because the second nurse calculates the dose without seeing the first value.",
+        explanationAr: "الاستقلال هو ما يكشف الخطأ. عمليات التحقق المزدوج المستقلة تمنع أخطاء الحساب لأن الممرض الثاني يحسب الجرعة دون رؤية القيمة الأولى."
       },
       {
         id: "q-L06-007-08",
@@ -1677,8 +1677,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مريض مصاب بالتواء في الكاحل"
         ],
         correctIndex: 2,
-        explanation: "Age and reduced clearance both raise the level.",
-        explanationAr: "العمر وانخفاض التصفية يرفعان المستوى."
+        explanation: "Age and reduced clearance both raise the level. An older patient with renal impairment clears digoxin slowly, which rapidly leads to toxic drug accumulation in the blood.",
+        explanationAr: "العمر وانخفاض التصفية يرفعان المستوى. المريض المسن الذي يعاني من قصور كلوي يصفي الديجوكسين ببطء، مما يؤدي بسرعة إلى تراكم الدواء السام في الدم."
       },
       {
         id: "q-L06-007-09",
@@ -1697,8 +1697,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الإبلاغ عن العلامات كسمية محتملة وفحص المستوى"
         ],
         correctIndex: 3,
-        explanation: "Nystagmus and ataxia are the classic toxicity signs.",
-        explanationAr: "الرأرأة والترنح علامتا السمية الكلاسيكيتان."
+        explanation: "Nystagmus and ataxia are the classic toxicity signs. Slurred speech and unsteady gait reflect phenytoin toxicity, requiring the nurse to report the findings and check the blood level.",
+        explanationAr: "الرأرأة والترنح علامتا السمية الكلاسيكيتان. ثقل الكلام ومشية غير ثابتة تعكس سمية الفينيتوين، مما يتطلب من الممرض الإبلاغ عن النتائج وفحص مستوى الدم."
       },
       {
         id: "q-L06-007-10",
@@ -1717,8 +1717,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تجاهله كأمر طفيف"
         ],
         correctIndex: 0,
-        explanation: "Bleeding plus anticoagulation needs INR and review.",
-        explanationAr: "النزف مع مضاد التخثر يحتاج نسبة ومراجعة."
+        explanation: "Bleeding plus anticoagulation needs INR and review. A nosebleed and bruising in a patient taking warfarin suggest excessive anticoagulation, so the nurse must assess the INR urgently.",
+        explanationAr: "النزف مع مضاد التخثر يحتاج نسبة ومراجعة. الرعاف والكدمات لدى مريض يتناول الوارفارين يوحيان بفرط منع التخثر، لذا يجب على الممرض فحص INR بشكل عاجل."
       },
       {
         id: "q-L06-007-11",
@@ -1757,8 +1757,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعادة الاختبار خلال أسبوع"
         ],
         correctIndex: 2,
-        explanation: "A high level needs action even before symptoms appear.",
-        explanationAr: "المستوى المرتفع يحتاج إجراءً قبل ظهور الأعراض."
+        explanation: "A high level needs action even before symptoms appear. A high drug level requires immediate reporting and adherence to orders because toxicity can develop before visible symptoms appear.",
+        explanationAr: "المستوى المرتفع يحتاج إجراءً قبل ظهور الأعراض. مستوى الدواء المرتفع يتطلب إبلاغاً فورياً والالتزام بالطلبات لأن السمية قد تتطور قبل ظهور الأعراض المرئية."
       }
     ]
   },
@@ -1788,8 +1788,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "نموذج الوصفة الطبية"
         ],
         correctIndex: 0,
-        explanation: "It alters what the body does to the drug.",
-        explanationAr: "يغير ما يفعله الجسم بالدواء."
+        explanation: "It alters what the body does to the drug. Pharmacokinetic interactions alter drug absorption, distribution, metabolism or excretion rather than changing the receptor response.",
+        explanationAr: "يغير ما يفعله الجسم بالدواء. التفاعلات الحركية الدوائية تغير امتصاص الدواء وتوزيعه واستقلابه أو إخراجه بدلاً من تغيير استجابة المستقبل."
       },
       {
         id: "q-L06-008-02",
@@ -1808,8 +1808,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "خطأ في الجرعات"
         ],
         correctIndex: 1,
-        explanation: "Incompatibility in solution is pharmaceutical.",
-        explanationAr: "عدم التوافق في المحلول صيدلاني."
+        explanation: "Incompatibility in solution is pharmaceutical. Mixing two incompatible drugs in one line creates a visible precipitate, which is a physical pharmaceutical drug interaction.",
+        explanationAr: "عدم التوافق في المحلول صيدلاني. خلط دواءين غير متوافقين في خط واحد يخلق راسباً مرئياً، وهو تفاعل دوائي صيدلاني فيزيائي."
       },
       {
         id: "q-L06-008-03",
@@ -1828,8 +1828,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مضاد للحموضة مع ملين"
         ],
         correctIndex: 2,
-        explanation: "That combination risks serious bleeding.",
-        explanationAr: "هذا المزيج يخاطر بنزف خطير."
+        explanation: "That combination risks serious bleeding. Combining two anticoagulants without a clear plan dramatically increases the risk of severe haemorrhage and fatal bleeding.",
+        explanationAr: "هذا المزيج يخاطر بنزف خطير. الجمع بين مضادي تخثر بدون خطة واضحة يزيد بشكل كبير من خطر الإصابة بنزيف حاد ونزيف مميت."
       },
       {
         id: "q-L06-008-04",
@@ -1848,8 +1848,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الأثر الجانبي لدواء واحد يُعالج بدواء آخر"
         ],
         correctIndex: 3,
-        explanation: "Each new drug treats a problem the previous one caused.",
-        explanationAr: "كل دواء جديد يعالج مشكلة سببها السابق."
+        explanation: "Each new drug treats a problem the previous one caused. A prescribing cascade occurs when a new drug is added to treat a side effect caused by the initial medication.",
+        explanationAr: "كل دواء جديد يعالج مشكلة سببها السابق. تحدث السلسلة الوصفية عندما يُضاف دواء جديد لعلاج أثر جانبي سببه الدواء الأولي."
       },
       {
         id: "q-L06-008-05",
@@ -1868,8 +1868,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تجاهل الأمر"
         ],
         correctIndex: 0,
-        explanation: "Antibiotics can raise the INR and bleeding risk.",
-        explanationAr: "المضادات قد ترفع النسبة وخطر النزف."
+        explanation: "Antibiotics can raise the INR and bleeding risk. Starting an antibiotic alongside warfarin can alter metabolism, so the nurse must monitor for bleeding and check the INR.",
+        explanationAr: "المضادات قد ترفع النسبة وخطر النزف. بدء مضاد حيوي بجانب الوارفارين يمكن أن يغير الاستقلاب، لذا يجب على الممرض مراقبة النزيف وفحص INR."
       },
       {
         id: "q-L06-008-06",
@@ -1888,8 +1888,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تغير لون البول"
         ],
         correctIndex: 1,
-        explanation: "Hypokalaemia potentiates digoxin toxicity.",
-        explanationAr: "نقص البوتاسيوم يعزز سمية الديجوكسين."
+        explanation: "Hypokalaemia potentiates digoxin toxicity. A falling potassium level induced by a diuretic increases binding at the receptor site, which worsens digoxin toxicity.",
+        explanationAr: "نقص البوتاسيوم يعزز سمية الديجوكسين. انخفاض مستوى البوتاسيوم الناتج عن المدر يزيد الارتباط بموقع المستقبل، مما يفاقم سمية الديجوكسين."
       },
       {
         id: "q-L06-008-07",
@@ -1908,8 +1908,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تؤثر على الطعم فقط"
         ],
         correctIndex: 2,
-        explanation: "Herbal products cause real interactions, often unreported.",
-        explanationAr: "الأعشاب تسبب تفاعلات حقيقية غالباً غير مبلّغ عنها."
+        explanation: "Herbal products cause real interactions, often unreported. Patients often omit herbal products from their medication list, which leads clinicians to miss dangerous metabolic interactions.",
+        explanationAr: "الأعشاب تسبب تفاعلات حقيقية غالباً غير مبلّغ عنها. غالباً ما يحذف المرضى منتجات الأعشاب من قائمة أدويتهم، مما يجعل الفريق يفوت تفاعلات استقلابية خطيرة."
       },
       {
         id: "q-L06-008-08",
@@ -1928,8 +1928,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مريض مسن له عدة أطباء ومصاب بحقن أو سقطات"
         ],
         correctIndex: 3,
-        explanation: "Multiple prescribers plus age and falls multiply the risk.",
-        explanationAr: "تعدد الواصفين مع العمر والسقوط يضاعف الخطر."
+        explanation: "Multiple prescribers plus age and falls multiply the risk. An older patient with several prescribers and falls faces high polypharmacy risks due to complex regimens and impaired clearance.",
+        explanationAr: "تعدد الواصفين مع العمر والسقوط يضاعف الخطر. المريض المسن الذي لديه عدة أطباء وسقوط يواجه مخاطر عالية لتعدد الأدوية بسبب الأنظمة المعقدة وضعف التصفية."
       },
       {
         id: "q-L06-008-09",
@@ -1948,8 +1948,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "طلب من المريض أن يقرر"
         ],
         correctIndex: 0,
-        explanation: "Holding plus informing plus documenting is the safe route.",
-        explanationAr: "الإيقاف مع الإبلاغ والتوثيق هو الطريق الآمن."
+        explanation: "Holding plus informing plus documenting is the safe route. Holding the dose and informing the prescriber prevents potential patient harm from a serious drug-drug interaction.",
+        explanationAr: "الإيقاف مع الإبلاغ والتوثيق هو الطريق الآمن. حجب الجرعة وإبلاغ الطبيب الواصف يمنع الضرر المحتمل للمريض الناتج عن تفاعل خطير بين الأدوية."
       },
       {
         id: "q-L06-008-10",
@@ -2008,8 +2008,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مدر البول يقلل إفراز الليثيوم ويرفع مستواه"
         ],
         correctIndex: 3,
-        explanation: "Sodium and water loss raise lithium concentration.",
-        explanationAr: "فقد الصوديوم والماء يرفع تركيز الليثيوم."
+        explanation: "Sodium and water loss raise lithium concentration. Because the diuretic reduces renal clearance, sodium depletion increases lithium reabsorption, which means the level rises rapidly.",
+        explanationAr: "فقد الصوديوم والماء يرفع تركيز الليثيوم. لأن مدر البول يقلل التخلص الكلوي، يزيد استنفاد الصوديوم إعادة امتصاص الليثيوم مما يعني ارتفاع مستواه بسرعة."
       }
     ]
   },
@@ -2039,8 +2039,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إتلاف الخلايا البشرية"
         ],
         correctIndex: 1,
-        explanation: "Cell wall synthesis inhibition is its mechanism.",
-        explanationAr: "تثبيط تصنيع الجدار هو ميكانيزمه."
+        explanation: "Cell wall synthesis inhibition is its mechanism. Vancomycin targets peptidoglycan cross-linking rather than protein synthesis, which means the bacterial cell wall ruptures.",
+        explanationAr: "تثبيط تصنيع الجدار هو ميكانيزمه. يستهدف الفانكومايسين ربط الببتيدوغليكان بدلاً من تخليق البروتينات، مما يعني تمزق جدار الخلية البكتيرية."
       },
       {
         id: "q-L06-009-02",
@@ -2079,8 +2079,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يحدد كائنات مقاومة ويخاطر بـ C. difficile"
         ],
         correctIndex: 3,
-        explanation: "Collateral damage to flora is a real harm.",
-        explanationAr: "الضرر الجانبي على النبات ضرر حقيقي."
+        explanation: "Collateral damage to flora is a real harm. Broad-spectrum agents destroy normal flora instead of targeting a specific pathogen, which selects resistant organisms.",
+        explanationAr: "الضرر الجانبي على النبات ضرر حقيقي. تدمر المضادات واسعة الطيف الفلورا الطبيعية بدلاً من استهداف ممرض محدد، مما ينتقي الكائنات المقاومة."
       },
       {
         id: "q-L06-009-04",
@@ -2099,8 +2099,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "فشل نخاع العظم"
         ],
         correctIndex: 0,
-        explanation: "Tendinopathy is a known serious effect.",
-        explanationAr: "اعتلال الوتر أثر خطير معروف."
+        explanation: "Tendinopathy is a known serious effect. Fluoroquinolones carry a black box warning because tendon rupture can occur without prior joint injury.",
+        explanationAr: "اعتلال الوتر أثر خطير معروف. تحمل الفلوروكينولونات تحذيراً شديداً لأن تمزق الأوتار يمكن أن يحدث دون إصابة سابقة في المفاصل."
       },
       {
         id: "q-L06-009-05",
@@ -2119,8 +2119,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعطاؤه بشكل أسرع"
         ],
         correctIndex: 1,
-        explanation: "Aminoglycosides are nephrotoxic and need dose adjustment.",
-        explanationAr: "الأمينوغليكوزيدات سامة كلوياً وتحتاج تعديل جرعة."
+        explanation: "Aminoglycosides are nephrotoxic and need dose adjustment. Gentamicin is cleared by the kidney and can injure it further, so a rising creatinine needs a dose and level review before the next dose.",
+        explanationAr: "الأمينوغليكوزيدات سامة كلوياً وتحتاج تعديل جرعة. يُطرح الجنتاميسين عبر الكلى وقد يزيد إصابتها، لذا يحتاج ارتفاع الكرياتينين إلى مراجعة الجرعة والمستوى قبل الجرعة التالية."
       },
       {
         id: "q-L06-009-06",
@@ -2139,8 +2139,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ليس له تأثير سريري"
         ],
         correctIndex: 2,
-        explanation: "Sub-therapeutic levels fail and select resistance.",
-        explanationAr: "المستويات دون العلاجية تفشل وتنتقي المقاومة."
+        explanation: "Sub-therapeutic levels fail and select resistance. Antibiotic doses must maintain levels above the minimum inhibitory concentration so that resistant mutants do not survive.",
+        explanationAr: "المستويات دون العلاجية تفشل وتنتقي المقاومة. يجب أن تحافظ جرعات المضاد على مستويات أعلى من التركيز المثبط الأدنى لكي لا تنجو الطفرات المقاومة."
       },
       {
         id: "q-L06-009-07",
@@ -2159,8 +2159,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تفاعل تسريب ناجم عن معدل سريع جداً"
         ],
         correctIndex: 3,
-        explanation: "Slowing the infusion prevents this reaction.",
-        explanationAr: "إبطاء التسريب يمنع هذا التفاعل."
+        explanation: "Slowing the infusion prevents this reaction. Vancomycin releases histamine when infused too quickly, which causes flushing rather than a true drug allergy.",
+        explanationAr: "إبطاء التسريب يمنع هذا التفاعل. يطلق الفانكومايسين الهيستامين عند التسريب بسرعة كبيرة، مما يسبب الاحمرار بدلاً من الحساسية الدوائية الحقيقية."
       },
       {
         id: "q-L06-009-08",
@@ -2179,8 +2179,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إيقاف جميع المضادات الحيوية"
         ],
         correctIndex: 0,
-        explanation: "Failure to improve needs reassessment, not more of the same.",
-        explanationAr: "عدم التحسن يحتاج إعادة تقييم لا مزيداً من نفسه."
+        explanation: "Failure to improve needs reassessment, not more of the same. Clinical failure after three days of antibiotics means the prescriber must re-evaluate the culture results and source.",
+        explanationAr: "عدم التحسن يحتاج إعادة تقييم لا مزيداً من نفسه. الفشل السريري بعد ثلاثة أيام من المضادات يعني أن على الطبيب الواصف إعادة تقييم نتائج المزرعة والمصدر."
       },
       {
         id: "q-L06-009-09",
@@ -2199,8 +2199,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مريض لديه نزلة برد"
         ],
         correctIndex: 1,
-        explanation: "It affects developing teeth and bone.",
-        explanationAr: "يؤثر على الأسنان والعظام النامية."
+        explanation: "It affects developing teeth and bone. Tetracyclines bind to calcium in growing tissue, so a pregnant patient must avoid them to prevent fetal bone defects.",
+        explanationAr: "يؤثر على الأسنان والعظام النامية. ترتبط التتراسيكلينات بالكالسيوم في الأنسجة النامية، لذا يجب على الحامل تجنبها لمنع عيوب العظام الجنينية."
       },
       {
         id: "q-L06-009-10",
@@ -2239,8 +2239,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "العوامل الأضيق نطاقاً والفعالة، وتوقيت الجرعة الصحيح والمدة المناسبة"
         ],
         correctIndex: 3,
-        explanation: "Stewardship principles protect the drug for future patients.",
-        explanationAr: "مبادئ الترشيد تحمي الدواء للمرضى المستقبليين."
+        explanation: "Stewardship principles protect the drug for future patients. Selecting the narrowest effective agent prevents resistance, whereas broad agents destroy harmless flora needlessly.",
+        explanationAr: "مبادئ الترشيد تحمي الدواء للمرضى المستقبليين. يمنع اختيار أضيق عامل فعال المقاومة، بينما تدمر العوامل الواسعة الفلورا غير الضارة بلا داعٍ."
       },
       {
         id: "q-L06-009-12",
@@ -2259,8 +2259,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مقاومة"
         ],
         correctIndex: 0,
-        explanation: "The interaction causes acetaldehyde accumulation.",
-        explanationAr: "التفاعل يسبب تراكم الأسيتالديهيد."
+        explanation: "The interaction causes acetaldehyde accumulation. Metronidazole inhibits aldehyde dehydrogenase, so consuming alcohol leads to acetaldehyde accumulation and severe vomiting.",
+        explanationAr: "التفاعل يسبب تراكم الأسيتالديهيد. يثبط الميترونيدازول إنزيم ألديهيد ديهيدروجيناس، لذا يؤدي تناول الكحول لتراكم الأسيتالديهيد والقيء الشديد."
       }
     ]
   },
@@ -2290,8 +2290,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إنتاج أجسام مضادة"
         ],
         correctIndex: 2,
-        explanation: "Those are the main resistance mechanisms.",
-        explanationAr: "هذه هي ميكانيزمات المقاومة الرئيسية."
+        explanation: "Those are the main resistance mechanisms. Bacteria survive through efflux pumps, beta-lactamase enzymes and changed targets, so the drug no longer reaches or binds its site.",
+        explanationAr: "هذه هي ميكانيزمات المقاومة الرئيسية. تنجو البكتيريا عبر مضخات الطرد وإنزيمات بيتا-لاكتاماز وتغير الأهداف، فلا يصل الدواء إلى موقعه أو لا يرتبط به."
       },
       {
         id: "q-L06-010-02",
@@ -2310,8 +2310,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الجرعات دون العلاجية والدورات غير المكتملة"
         ],
         correctIndex: 3,
-        explanation: "Low levels let organisms survive and adapt.",
-        explanationAr: "المستويات المنخفضة تتيح للكائنات النجاة والتكيف."
+        explanation: "Low levels let organisms survive and adapt. Sub-therapeutic doses fail to eradicate resistant mutants, which allows these surviving strains to multiply rapidly.",
+        explanationAr: "المستويات المنخفضة تتيح للكائنات النجاة والتكيف. تفشل الجرعات دون العلاجية في القضاء على الطفرات المقاومة، مما يسمح لهذه السلالات الناجية بالتكاثر بسرعة."
       },
       {
         id: "q-L06-010-03",
@@ -2330,8 +2330,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "علامة جفاف فقط"
         ],
         correctIndex: 0,
-        explanation: "Treating it is a common stewardship error.",
-        explanationAr: "علاجه خطأ ترشيدي شائع."
+        explanation: "Treating it is a common stewardship error. Asymptomatic bacteriuria represents colonization rather than infection, which means antibiotics will only promote resistance.",
+        explanationAr: "علاجه خطأ ترشيدي شائع. تمثل بكتيريا البول بلا أعراض استعماراً لا عدوى، مما يعني أن المضادات ستعزز المقاومة فقط."
       },
       {
         id: "q-L06-010-04",
@@ -2370,8 +2370,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعطاء ثلاث جرعات دفعة واحدة"
         ],
         correctIndex: 2,
-        explanation: "Doubling does not restore the level safely and needs advice.",
-        explanationAr: "المضاعفة لا تعيد المستوى بأمان وتحتاج مشورة."
+        explanation: "Doubling does not restore the level safely and needs advice. The nurse must consult the prescriber instead of doubling the next dose, because excessive blood levels cause toxicity.",
+        explanationAr: "المضاعفة لا تعيد المستوى بأمان وتحتاج مشورة. يجب على الممرض استشارة الطبيب الواصف بدلاً من مضاعفة الجرعة التالية، لأن المستويات المرتفعة بالدم تسبب سمية."
       },
       {
         id: "q-L06-010-06",
@@ -2410,8 +2410,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يجعل الدواء يعمل بشكل أسرع"
         ],
         correctIndex: 0,
-        explanation: "Treatment before culture can make the organism undetectable.",
-        explanationAr: "العلاج قبل المزرعة قد يجعل الكائن غير قابل للكشف."
+        explanation: "Treatment before culture can make the organism undetectable. Obtaining cultures before starting the antibiotic ensures the pathogen is identified before the drug alters the sample.",
+        explanationAr: "العلاج قبل المزرعة قد يجعل الكائن غير قابل للكشف. يضمن أخذ المزارع قبل بدء المضاد تحديد الممرض قبل أن يغير الدواء العينة."
       },
       {
         id: "q-L06-010-08",
@@ -2430,8 +2430,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "قول إن الطبيب هو من يقرر"
         ],
         correctIndex: 1,
-        explanation: "Explanation with safety-netting is both respectful and effective.",
-        explanationAr: "الشرح مع التوجيه للعودة محترم وفعال."
+        explanation: "Explanation with safety-netting is both respectful and effective. Explaining that colds are viral reassures the patient, whereas giving antibiotics creates resistance without clinical benefit.",
+        explanationAr: "الشرح مع التوجيه للعودة محترم وفعال. شرح أن نزلات البرد فيروسية يطمئن المريض، بينما إعطاء المضادات يخلق مقاومة دون فائدة سريرية."
       },
       {
         id: "q-L06-010-09",
@@ -2490,8 +2490,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مريض لديه نزلة برد"
         ],
         correctIndex: 0,
-        explanation: "Previous exposure and hospital contact select resistance.",
-        explanationAr: "التعرض السابق والاحتكاك بالمستشفى ينتقيان المقاومة."
+        explanation: "Previous exposure and hospital contact select resistance. Frequent hospital admissions and prior broad-spectrum antibiotics increase the colonization of resistant bacteria significantly.",
+        explanationAr: "التعرض السابق والاحتكاك بالمستشفى ينتقيان المقاومة. التنويم المتكرر بالمستشفى والمضادات واسعة النطاق السابقة تزيد استعمار البكتيريا المقاومة بشكل كبير."
       },
       {
         id: "q-L06-010-12",
@@ -2510,8 +2510,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "علاج كل مزرعة إيجابية"
         ],
         correctIndex: 1,
-        explanation: "Those five actions cover start, continue and stop decisions.",
-        explanationAr: "هذه الإجراءات الخمسة تغطي قرارات البدء والاستمرار والإيقاف."
+        explanation: "Those five actions cover start, continue and stop decisions. Stewardship relies on cultures, 48-hour reviews, and timely stopping, which prevents unnecessary broad-spectrum exposure.",
+        explanationAr: "هذه الإجراءات الخمسة تغطي قرارات البدء والاستمرار والإيقاف. يعتمد الترشيد على المزارع، ومراجعات 48 ساعة، والإيقاف في وقته، مما يمنع التعرض الواسع غير الضروري."
       }
     ]
   },
@@ -2541,8 +2541,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "4 جرام، أقل في أمراض الكبد وانخفاض وزن الجسم"
         ],
         correctIndex: 3,
-        explanation: "The ceiling exists because of liver toxicity.",
-        explanationAr: "السقف موجود بسبب السمية الكبدية."
+        explanation: "The ceiling exists because of liver toxicity. Exceeding four grams of paracetamol saturates safe metabolic pathways and raises the risk of liver necrosis, especially at low body weight.",
+        explanationAr: "السقف موجود بسبب السمية الكبدية. تجاوز أربعة غرامات من الباراسيتامول يُشبع مسارات الأيض الآمنة ويرفع خطر نخر الكبد، خاصة مع انخفاض وزن الجسم."
       },
       {
         id: "q-L06-011-02",
@@ -2601,8 +2601,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مريض مصاب بنزلة برد"
         ],
         correctIndex: 2,
-        explanation: "Ulcer risk is a clear contraindication.",
-        explanationAr: "خطر القرحة مانع واضح."
+        explanation: "Ulcer risk is a clear contraindication. NSAIDs inhibit protective gastric prostaglandins, which raises the risk that an active peptic ulcer bleeds or perforates.",
+        explanationAr: "خطر القرحة مانع واضح. تثبط مضادات الالتهاب البروستاغلاندينات المعدية الواقية، مما يرفع خطر نزف القرحة الهضمية النشطة أو انثقابها."
       },
       {
         id: "q-L06-011-05",
@@ -2621,8 +2621,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "التحقق من إجمالي الباراسيتامول اليومي قبل إعطاء المزيد"
         ],
         correctIndex: 3,
-        explanation: "Duplicate paracetamol is the commonest accidental overdose.",
-        explanationAr: "تكرار الباراسيتامول أشهر جرعة زائدة عرضية."
+        explanation: "Duplicate paracetamol is the commonest accidental overdose. Combination cold products often contain paracetamol, so the nurse must check the total daily dose to prevent toxicity.",
+        explanationAr: "تكرار الباراسيتامول أشهر جرعة زائدة عرضية. غالباً ما تحتوي منتجات البرد المركبة على باراسيتامول، لذا يجب على الممرض فحص إجمالي الجرعة اليومية لمنع السمية."
       },
       {
         id: "q-L06-011-06",
@@ -2661,8 +2661,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يسبب فقدان السمع"
         ],
         correctIndex: 1,
-        explanation: "Prostaglandins maintain renal perfusion under stress.",
-        explanationAr: "البروستاغلاندينات تحفظ التروية الكلوية تحت الضغط."
+        explanation: "Prostaglandins maintain renal perfusion under stress. Dehydrated older adults rely on prostaglandins to maintain renal blood flow, so NSAIDs cause acute kidney injury.",
+        explanationAr: "البروستاغلاندينات تحفظ التروية الكلوية تحت الضغط. يعتمد المسنون المصابون بالجفاف على البروستاغلاندينات للحفاظ على تدفق الدم الكلوي، لذا قد تسبب مضادات الالتهاب إصابة كلوية حادة."
       },
       {
         id: "q-L06-011-08",
@@ -2681,8 +2681,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ندبة ملتئمة"
         ],
         correctIndex: 2,
-        explanation: "Fluid retention and hypertension are known effects.",
-        explanationAr: "احتباس السوائل وارتفاع الضغط آثار معروفة."
+        explanation: "Fluid retention and hypertension are known effects. NSAIDs cause sodium and water retention, which means the nurse observes ankle swelling and a rising blood pressure.",
+        explanationAr: "احتباس السوائل وارتفاع الضغط آثار معروفة. تسبب مضادات الالتهاب احتباس الصوديوم والماء، مما يعني أن الممرض يلاحظ تورم الكاحل وارتفاع ضغط الدم."
       },
       {
         id: "q-L06-011-09",
@@ -2701,8 +2701,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تفضيل الباراسيتامول والتشكيك في أي أمر لمضاد الالتهاب"
         ],
         correctIndex: 3,
-        explanation: "NSAIDs add bleeding risk on anticoagulation.",
-        explanationAr: "مضادات الالتهاب تضيف خطر نزف مع مضاد التخثر."
+        explanation: "NSAIDs add bleeding risk on anticoagulation. Because anticoagulants already impair clotting, adding an NSAID creates a dangerous compounding bleed risk.",
+        explanationAr: "مضادات الالتهاب تضيف خطر نزف مع مضاد التخثر. لأن مضادات التخثر تعطل التجلط أصلاً، فإن إضافة مضاد التهاب تخلق خطر نزف مضاعفاً خطيراً."
       },
       {
         id: "q-L06-011-10",
@@ -2741,8 +2741,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إيقاف جميع المسكنات"
         ],
         correctIndex: 1,
-        explanation: "Escalating need suggests an untreated cause.",
-        explanationAr: "الحاجة المتزايدة توحي بسبب غير معالج."
+        explanation: "Escalating need suggests an untreated cause. Escalating needs mean the prescriber must investigate the underlying tissue pathology rather than ignoring it.",
+        explanationAr: "الحاجة المتزايدة توحي بسبب غير معالج. الحاجات المتزايدة تعني أن على الطبيب الواصف استقصاء أمراض الأنسجة الكامنة بدلاً من تجاهلها."
       },
       {
         id: "q-L06-011-12",
@@ -2761,8 +2761,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مضاد التهاب دون مراجعة"
         ],
         correctIndex: 2,
-        explanation: "Dose, duration and monitoring limit the harm.",
-        explanationAr: "الجرعة والمدة والمراقبة تحد من الضرر."
+        explanation: "Dose, duration and monitoring limit the harm. Older organs handle NSAID toxicity poorly, so minimizing both dose and duration protects the stomach and kidneys.",
+        explanationAr: "الجرعة والمدة والمراقبة تحد من الضرر. الأعضاء المسنة تتحمل سمية مضاد الالتهاب بشكل سيء، لذا فإن تقليل الجرعة والمدة يحمي المعدة والكلى."
       }
     ]
   },
@@ -2792,8 +2792,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الإسهال"
         ],
         correctIndex: 0,
-        explanation: "Sedation changes before the respiratory rate falls.",
-        explanationAr: "التهدئة تتغير قبل انخفاض معدل التنفس."
+        explanation: "Sedation changes before the respiratory rate falls. Sedation deepens before the respiratory rate falls, so a patient who is hard to rouse is an earlier warning than slow breathing.",
+        explanationAr: "التهدئة تتغير قبل انخفاض معدل التنفس. تزداد التهدئة قبل أن ينخفض معدل التنفس، لذا فإن صعوبة إيقاظ المريض إنذار أبكر من بطء التنفس."
       },
       {
         id: "q-L06-012-02",
@@ -2812,8 +2812,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "النعاس"
         ],
         correctIndex: 1,
-        explanation: "It needs prevention from the first dose.",
-        explanationAr: "يحتاج منعاً من الجرعة الأولى."
+        explanation: "It needs prevention from the first dose. Unlike sedation, tolerance does not develop to constipation, which means prophylactic laxatives are necessary.",
+        explanationAr: "يحتاج منعاً من الجرعة الأولى. على عكس التهدئة، لا يتطور تحمل للإمساك، مما يعني أن الملينات الوقائية ضرورية."
       },
       {
         id: "q-L06-012-03",
@@ -2832,8 +2832,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "جرعة ثابتة لجميع المرضى"
         ],
         correctIndex: 2,
-        explanation: "Relief of pain that restores function is the aim.",
-        explanationAr: "تسكين يعيد الوظيفة هو الهدف."
+        explanation: "Relief of pain that restores function is the aim. Pain control must balance relief against oversedation so the patient can breathe deeply and move safely.",
+        explanationAr: "تسكين يعيد الوظيفة هو الهدف. يجب أن يوازن التحكم في الألم بين التسكين والتخدير المفرط لكي يتمكن المريض من التنفس بعمق والحركة بأمان."
       },
       {
         id: "q-L06-012-04",
@@ -2872,8 +2872,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إيقاظ المريض وإعطاؤها"
         ],
         correctIndex: 0,
-        explanation: "An already drowsy patient may be accumulating opioid.",
-        explanationAr: "المريض النعسان قد يتراكم لديه الأفيوني."
+        explanation: "An already drowsy patient may be accumulating opioid. Giving an extra opioid dose to an already drowsy patient risks precipitating fatal respiratory depression.",
+        explanationAr: "المريض النعسان قد يتراكم لديه الأفيوني. إعطاء جرعة أفيونية إضافية لمريض نعسان أصلاً قد يفاقم تثبيط التنفس إلى درجة مميتة."
       },
       {
         id: "q-L06-012-06",
@@ -2892,8 +2892,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعطاء جرعة صغيرة جداً دون قول شيء"
         ],
         correctIndex: 1,
-        explanation: "Undertreating pain in this group is a recognised harm.",
-        explanationAr: "نقص تسكين هذه المجموعة ضرر معروف."
+        explanation: "Undertreating pain in this group is a recognised harm. Substance use history does not invalidate real pain, so structured opioid therapy prevents needless suffering.",
+        explanationAr: "نقص تسكين هذه المجموعة ضرر معروف. تاريخ التعاطي لا يلغي الألم الحقيقي، لذا فإن العلاج الأفيوني المنظم يمنع معاناة لا داعي لها."
       },
       {
         id: "q-L06-012-07",
@@ -2912,8 +2912,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مريض ألم سرطان على جرعة مستقرة"
         ],
         correctIndex: 2,
-        explanation: "No tolerance plus reduced clearance means high sensitivity.",
-        explanationAr: "غياب التحمل مع انخفاض التصفية يعني حساسية عالية."
+        explanation: "No tolerance plus reduced clearance means high sensitivity. Renal impairment slows drug clearance, leaving the older patient vulnerable to opioid accumulation and toxicity.",
+        explanationAr: "غياب التحمل مع انخفاض التصفية يعني حساسية عالية. قصور الكلى يبطئ تصفية الدواء، مما يجعل المريض المسن عرضة لتراكم الأفيوني والسمية."
       },
       {
         id: "q-L06-012-08",
@@ -2932,8 +2932,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "انخفاض التشبع يوضح التأثير على الأكسجة"
         ],
         correctIndex: 3,
-        explanation: "Oxygenation falls as ventilation falls.",
-        explanationAr: "الأكسجة تنخفض بانخفاض التهوية."
+        explanation: "Oxygenation falls as ventilation falls. Monitoring oxygen saturation catches failing gas exchange when respiratory depression reduces ventilation.",
+        explanationAr: "الأكسجة تنخفض بانخفاض التهوية. مراقبة تشبع الأكسجين ترصد فشل تبادل الغازات عندما يقلل تثبيط التنفس من التهوية."
       },
       {
         id: "q-L06-012-09",
@@ -2952,8 +2952,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعطاء حقنة شرجية يومياً"
         ],
         correctIndex: 0,
-        explanation: "Prevention is expected, and treatment is needed once it occurs.",
-        explanationAr: "الوقاية متوقعة والعلاج لازم عند الحدوث."
+        explanation: "Prevention is expected, and treatment is needed once it occurs. Opioids paralyze bowel motility, so starting a laxative regimen prevents severe impaction from developing.",
+        explanationAr: "الوقاية متوقعة والعلاج لازم عند الحدوث. الأفيونيات تشل حركات الأمعاء، لذا فإن بدء برنامج الملينات يمنع تطور انحشار شديد."
       },
       {
         id: "q-L06-012-10",
@@ -3012,8 +3012,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "أعراض الانسحاب من الاعتماد الجسدي"
         ],
         correctIndex: 3,
-        explanation: "Physical dependence causes withdrawal on abrupt cessation.",
-        explanationAr: "الاعتماد الجسدي يسبب انسحاباً عند الإيقاف المفاجئ."
+        explanation: "Physical dependence causes withdrawal on abrupt cessation. Stopping opioids abruptly after prolonged use triggers acute withdrawal because the body has adapted physically.",
+        explanationAr: "الاعتماد الجسدي يسبب انسحاباً عند الإيقاف المفاجئ. إيقاف الأفيونيات فجأة بعد الاستخدام المطول يثير انسحاباً حاداً لأن الجسم قد تكيّف جسدياً."
       }
     ]
   },
@@ -3043,8 +3043,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "علامة على المقاومة"
         ],
         correctIndex: 1,
-        explanation: "It is common and usually managed by switching drug.",
-        explanationAr: "شائع ويُدار عادة بتغيير الدواء."
+        explanation: "It is common and usually managed by switching drug. The persistent dry cough stems from bradykinin accumulation, prompting the prescriber to switch medication classes.",
+        explanationAr: "شائع ويُدار عادة بتغيير الدواء. ينبع السعال الجاف المستمر من تراكم البراديكينين، مما يدفع الطبيب الواصف لتغيير فئة الدواء."
       },
       {
         id: "q-L06-013-02",
@@ -3063,8 +3063,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "انخفاض الكالسيوم"
         ],
         correctIndex: 2,
-        explanation: "Renal function and potassium are monitored after starting.",
-        explanationAr: "وظيفة الكلى والبوتاسيوم تُراقبان بعد البدء."
+        explanation: "Renal function and potassium are monitored after starting. Angiotensin-converting enzyme inhibitors reduce aldosterone, which can dangerously elevate both potassium and creatinine.",
+        explanationAr: "وظيفة الكلى والبوتاسيوم تُراقبان بعد البدء. مثبطات الإنزيم المحول للأنجيوتنسين تقلل الألدوستيرون، مما قد يرفع بشكل خطير كلاً من البوتاسيوم والكرياتينين."
       },
       {
         id: "q-L06-013-03",
@@ -3083,8 +3083,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "أثر جانبي معروف مرتبط بتوسع الأوعية الدموية"
         ],
         correctIndex: 3,
-        explanation: "Arteriolar dilation causes dependent oedema.",
-        explanationAr: "توسع الشرينات يسبب وذمة انسدادية."
+        explanation: "Arteriolar dilation causes dependent oedema. Calcium channel blockers dilate precapillary arterioles more than venules, so fluid shifts into dependent tissues such as the ankles.",
+        explanationAr: "توسع الشرينات يسبب وذمة انسدادية. توسع حواصر قنوات الكالسيوم الشريانات قبل الشعيرية أكثر من الوريدات، فتنتقل السوائل إلى الأنسجة السفلية كالكاحلين."
       },
       {
         id: "q-L06-013-04",
@@ -3103,8 +3103,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "منع كل حالات هبوط السكر"
         ],
         correctIndex: 0,
-        explanation: "The warning signs of hypoglycaemia can be blunted.",
-        explanationAr: "علامات نقص السكر قد تتبلد."
+        explanation: "The warning signs of hypoglycaemia can be blunted. Beta-blockers block sympathetic effects, so the patient may not notice a fast heart rate during hypoglycaemia.",
+        explanationAr: "علامات نقص السكر قد تتبلد. حاصرات بيتا تعيق تأثير الجهاز السمبثاوي، لذا قد لا يلاحظ المريض تسارع القلب أثناء نقص السكر."
       },
       {
         id: "q-L06-013-05",
@@ -3163,8 +3163,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "لتقليل تأثير هبوط الضغط مع الجرعة الأولى بينما يكون المريض مستلقياً"
         ],
         correctIndex: 3,
-        explanation: "Postural drop is less dangerous when supine.",
-        explanationAr: "الهبوط الوضعي أقل خطراً في الاستلقاء."
+        explanation: "Postural drop is less dangerous when supine. Taking the first dose at bedtime allows the patient to sleep through orthostatic blood pressure drops safely.",
+        explanationAr: "الهبوط الوضعي أقل خطراً في الاستلقاء. تناول الجرعة الأولى وقت النوم يتيح للمريض النوم خلال هبوط ضغط الدم الانتصابي بأمان."
       },
       {
         id: "q-L06-013-08",
@@ -3183,8 +3183,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إيقاف المراقبة"
         ],
         correctIndex: 0,
-        explanation: "Adherence depends on understanding the preventive purpose.",
-        explanationAr: "الالتزام يعتمد على فهم الغرض الوقائي."
+        explanation: "Adherence depends on understanding the preventive purpose. Antihypertensives control vascular resistance silently, rather than curing the underlying condition when symptoms disappear.",
+        explanationAr: "الالتزام يعتمد على فهم الغرض الوقائي. خافضات الضغط تسيطر بصمت على المقاومة الوعائية، بدلاً من شفاء الحالة الكامنة عندما تختفي الأعراض."
       },
       {
         id: "q-L06-013-09",
@@ -3203,8 +3203,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مضاد الحموضة"
         ],
         correctIndex: 1,
-        explanation: "Decongestants cause vasoconstriction and raise pressure.",
-        explanationAr: "مزيلات الاحتقان تسبب تقلص أوعية وترفع الضغط."
+        explanation: "Decongestants cause vasoconstriction and raise pressure. Decongestants stimulate alpha receptors to cause vasoconstriction, which directly raises blood pressure.",
+        explanationAr: "مزيلات الاحتقان تسبب تقلص أوعية وترفع الضغط. مزيلات الاحتقان تحفز مستقبلات ألفا لتسبب تضيق الأوعية، مما يرفع ضغط الدم بشكل مباشر."
       },
       {
         id: "q-L06-013-10",
@@ -3314,8 +3314,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يرفع البوتاسيوم"
         ],
         correctIndex: 3,
-        explanation: "It spares potassium, so hyperkalaemia is the risk.",
-        explanationAr: "يحفظ البوتاسيوم فخطر فرط البوتاسيوم هو المخاطرة."
+        explanation: "It spares potassium, so hyperkalaemia is the risk. Spironolactone blocks aldosterone in the distal nephron, which prevents potassium excretion and causes hyperkalaemia.",
+        explanationAr: "يحفظ البوتاسيوم فخطر فرط البوتاسيوم هو المخاطرة. السبيرونولاكتون يحجب الألدوستيرون في النيفرون القاصي، مما يمنع إطراح البوتاسيوم ويسبب فرط بوتاسيوم الدم."
       },
       {
         id: "q-L06-014-03",
@@ -3354,8 +3354,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "فقط عندما يطلب المريض"
         ],
         correctIndex: 1,
-        explanation: "Morning dosing reduces nocturia and night falls.",
-        explanationAr: "الجرعة الصباحية تقلل التبول الليلي والسقوط."
+        explanation: "Morning dosing reduces nocturia and night falls. Taking diuretics early in the day prevents frequent nocturnal urination, allowing uninterrupted restorative sleep.",
+        explanationAr: "الجرعة الصباحية تقلل التبول الليلي والسقوط. تناول المدرات مبكراً في اليوم يمنع التبول المتكرر ليلاً، مما يتيح نوماً تعويضياً دون انقطاع."
       },
       {
         id: "q-L06-014-05",
@@ -3374,8 +3374,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تقييد السوائل"
         ],
         correctIndex: 2,
-        explanation: "Hypokalaemia is dangerous and needs correction as ordered.",
-        explanationAr: "نقص البوتاسيوم خطر ويحتاج تصحيحاً حسب الأمر."
+        explanation: "Hypokalaemia is dangerous and needs correction as ordered. Furosemide wastes potassium rapidly, so levels must be corrected to prevent life-threatening cardiac arrhythmias.",
+        explanationAr: "نقص البوتاسيوم خطر ويحتاج تصحيحاً حسب الأمر. الفوروسيميد يهدر البوتاسيوم بسرعة، لذا يجب تصحيح المستويات لمنع اضطرابات النظم القلبي المهددة للحياة."
       },
       {
         id: "q-L06-014-06",
@@ -3394,8 +3394,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "فقدان كيلوغرامين من الوزن في يومين مع دوار"
         ],
         correctIndex: 3,
-        explanation: "Rapid loss with symptoms suggests over-diuresis.",
-        explanationAr: "الفقد السريع مع الأعراض يوحي بإدرار مفرط."
+        explanation: "Rapid loss with symptoms suggests over-diuresis. Losing two kilograms rapidly alongside dizziness indicates excessive fluid loss and hypovolaemia from diuresis.",
+        explanationAr: "الفقد السريع مع الأعراض يوحي بإدرار مفرط. فقدان كيلوغرامين بسرعة إلى جانب الدوار يشير إلى فقدان سوائل مفرط ونقص حجم الدم بسبب الإدرار."
       },
       {
         id: "q-L06-014-07",
@@ -3434,8 +3434,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يقلل التوثيق"
         ],
         correctIndex: 1,
-        explanation: "Balance and weight show the drug effect.",
-        explanationAr: "التوازن والوزن يُظهران أثر الدواء."
+        explanation: "Balance and weight show the drug effect. Daily fluid balance records show a net negative balance, which confirms the diuretic is effectively removing excess fluid.",
+        explanationAr: "التوازن والوزن يُظهران أثر الدواء. سجلات توازن السوائل اليومية توضح صافي توازن سلبي، مما يؤكد أن المدر يزيل السوائل الزائدة بفعالية."
       },
       {
         id: "q-L06-014-09",
@@ -3454,8 +3454,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "وضع حفاض وتركه"
         ],
         correctIndex: 2,
-        explanation: "Prompt help prevents falls and preserves dignity.",
-        explanationAr: "المساعدة السريعة تمنع السقوط وتحفظ الكرامة."
+        explanation: "Prompt help prevents falls and preserves dignity. Diuretics cause a rapid increase in urine output; delaying toileting can lead to bladder overdistension and loss of dignity.",
+        explanationAr: "المساعدة السريعة تمنع السقوط وتحفظ الكرامة. تزيد المدرات إدرار البول بسرعة، فتأخير الذهاب إلى الحمام قد يسبب تمدد المثانة وفقدان الكرامة."
       },
       {
         id: "q-L06-014-10",
@@ -3494,8 +3494,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "عطش المريض فقط"
         ],
         correctIndex: 0,
-        explanation: "The combination shows effect and harm together.",
-        explanationAr: "المجموعة تُظهر الأثر والضرر معاً."
+        explanation: "The combination shows effect and harm together. Daily weight detects fluid shifts, while serum electrolytes reveal diuretic-induced imbalances that can affect cardiac rhythm.",
+        explanationAr: "المجموعة تُظهر الأثر والضرر معاً. يرصد الوزن اليومي تغيرات السوائل، بينما تكشف كهارل المصل اختلالات المدر التي قد تؤثر في نظم القلب."
       },
       {
         id: "q-L06-014-12",
@@ -3514,8 +3514,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إيقاف المدر"
         ],
         correctIndex: 1,
-        explanation: "Failure to respond needs review of the cause and the plan.",
-        explanationAr: "عدم الاستجابة يحتاج مراجعة السبب والخطة."
+        explanation: "Failure to respond needs review of the cause and the plan. The lack of weight loss suggests fluid retention persists, so the nurse must notify the prescriber to reassess diuretic regimen.",
+        explanationAr: "عدم الاستجابة يحتاج مراجعة السبب والخطة. عدم فقدان الوزن يدل على احتباس سوائل، لذا يجب على الممرض إبلاغ الطبيب الواصف لإعادة تقييم جرعة مدر البول."
       }
     ]
   },
@@ -3545,8 +3545,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "النسبة المعيارية الدولية"
         ],
         correctIndex: 3,
-        explanation: "The INR reflects the anticoagulant effect.",
-        explanationAr: "النسبة تعكس أثر مضاد التخثر."
+        explanation: "The INR reflects the anticoagulant effect. INR measures the clotting time prolongation caused by warfarin inhibition of vitamin K dependent factors II, VII, IX, and X.",
+        explanationAr: "النسبة تعكس أثر مضاد التخثر. تقيس النسبة المعيارية الدولية إطالة زمن التخثر الناتجة عن تثبيط الوارفارين لعوامل فيتامين ك II وVII وIX وX."
       },
       {
         id: "q-L06-015-02",
@@ -3565,8 +3565,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ارتفاع ضغط الدم"
         ],
         correctIndex: 0,
-        explanation: "Platelet aggregation drives arterial thrombosis.",
-        explanationAr: "تجميع الصفيحات يقود التخثر الشرياني."
+        explanation: "Platelet aggregation drives arterial thrombosis. Antiplatelet drugs inhibit platelet activation, directly targeting arterial thrombosis mechanisms.",
+        explanationAr: "تجميع الصفيحات يقود التخثر الشرياني. مضادات الصفيحات تثبط تنشيط الصفيحات، مستهدفةً آليات التخثر الشرياني مباشرةً."
       },
       {
         id: "q-L06-015-03",
@@ -3585,8 +3585,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "كرياتينين المصل فقط"
         ],
         correctIndex: 1,
-        explanation: "It reflects the heparin effect and is adjusted to protocol.",
-        explanationAr: "يعكس أثر الهيبارين ويُعدل وفق البروتوكول."
+        explanation: "It reflects the heparin effect and is adjusted to protocol. The activated partial thromboplastin time test measures the intrinsic pathway, which is most affected by heparin.",
+        explanationAr: "يعكس أثر الهيبارين ويُعدل وفق البروتوكول. يقيس زمن الثرومبوبلاستين الجزئي المنشط المسار الداخلي للتخثر، وهو الأكثر تأثراً بالهيبارين."
       },
       {
         id: "q-L06-015-04",
@@ -3605,8 +3605,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مهمة فقط في حال وجود صداع"
         ],
         correctIndex: 2,
-        explanation: "Intracranial bleeding can develop without early symptoms.",
-        explanationAr: "النزف داخل القحف قد يتطور دون أعراض مبكرة."
+        explanation: "Intracranial bleeding can develop without early symptoms. Even minor head injuries can lead to delayed intracranial bleeding due to impaired clotting.",
+        explanationAr: "النزف داخل القحف قد يتطور دون أعراض مبكرة. حتى الإصابات الرأسية البسيطة قد تؤدي إلى نزف داخل القحف متأخر بسبب ضعف التخثر."
       },
       {
         id: "q-L06-015-05",
@@ -3625,8 +3625,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "التصعيد كاحتمال نزف معوي معدي وفحص النسبة المعيارية الدولية"
         ],
         correctIndex: 3,
-        explanation: "Melaena on anticoagulation suggests bleeding.",
-        explanationAr: "البراز الأسود مع مضاد التخثر يوحي بنزف."
+        explanation: "Melaena on anticoagulation suggests bleeding. Black stool indicates possible gastrointestinal bleeding, requiring urgent INR assessment to guide management.",
+        explanationAr: "البراز الأسود مع مضاد التخثر يوحي بنزف. البراز الأسود يشير إلى نزف معدي معوي محتمل، ويتطلب تقييماً عاجلاً للنسبة المعيارية الدولية لتوجيه العلاج."
       },
       {
         id: "q-L06-015-06",
@@ -3645,8 +3645,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "القول بأن النظام الغذائي لا يهم"
         ],
         correctIndex: 0,
-        explanation: "Consistency keeps the INR stable; avoidance causes swings.",
-        explanationAr: "الثبات يحفظ النسبة وتجنبها يسبب تقلبات."
+        explanation: "Consistency keeps the INR stable; avoidance causes swings. Vitamin K in greens affects warfarin’s action, so consistent intake maintains a stable INR level.",
+        explanationAr: "الثبات يحفظ النسبة وتجنبها يسبب تقلبات. فيتامين ك في الخضروات يؤثر على فعالية الوارفارين، لذا الثبات يحافظ على استقرار النسبة."
       },
       {
         id: "q-L06-015-07",
@@ -3685,8 +3685,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مؤلم فقط"
         ],
         correctIndex: 2,
-        explanation: "Deep bleeding into muscle is a real risk.",
-        explanationAr: "النزف العميق في العضل خطر حقيقي."
+        explanation: "Deep bleeding into muscle is a real risk. Anticoagulation increases bleeding risk, making intramuscular injections prone to large haematomas.",
+        explanationAr: "النزف العميق في العضل خطر حقيقي. مضادات التخثر تزيد خطر النزف، مما يجعل الحقن العضلي عرضة للورم الدموي الكبير."
       },
       {
         id: "q-L06-015-09",
@@ -3705,8 +3705,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الإبلاغ واتباع المشورة بدلاً من مضاعفة الجرعة التالية"
         ],
         correctIndex: 3,
-        explanation: "Doubling risks bleeding; the plan must come from the team.",
-        explanationAr: "المضاعفة تخاطر بالنزف والخطة من الفريق."
+        explanation: "Doubling risks bleeding; the plan must come from the team. Doubling the dose increases bleeding risk without prescriber guidance, which is unsafe.",
+        explanationAr: "المضاعفة تخاطر بالنزف والخطة من الفريق. مضاعفة الجرعة تزيد خطر النزف دون توجيه الطبيب الواصف، وهو غير آمن."
       },
       {
         id: "q-L06-015-10",
@@ -3725,8 +3725,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مضاعفة الجرعة"
         ],
         correctIndex: 0,
-        explanation: "Procedure timing and reversal need a documented plan.",
-        explanationAr: "توقيت الإجراء والعكس يحتاجان خطة موثقة."
+        explanation: "Procedure timing and reversal need a documented plan. The timing of the last dose and kidney function decide when surgery is safe, and some of these drugs have a specific reversal agent.",
+        explanationAr: "توقيت الإجراء والعكس يحتاجان خطة موثقة. يحدد توقيت الجرعة الأخيرة ووظيفة الكلى متى تكون الجراحة آمنة، ولبعض هذه الأدوية عامل عكس محدد."
       },
       {
         id: "q-L06-015-11",
@@ -3745,8 +3745,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "طلب بطانية"
         ],
         correctIndex: 1,
-        explanation: "Drowsiness with vomiting suggests intracranial bleeding.",
-        explanationAr: "النعاس مع القيء يوحي بنزف داخل القحف."
+        explanation: "Drowsiness with vomiting suggests intracranial bleeding. New drowsiness with vomiting indicates possible intracranial bleeding, a critical complication of anticoagulation.",
+        explanationAr: "النعاس مع القيء يوحي بنزف داخل القحف. النعاس مع القيء يشير إلى نزف داخل القحف محتمل، مضاعفة حرجة لمضادات التخثر."
       },
       {
         id: "q-L06-015-12",
@@ -3765,8 +3765,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "استخدام مضادات الصفيحات بدلاً من ذلك"
         ],
         correctIndex: 2,
-        explanation: "Checks, monitoring, education and planning cover the risks.",
-        explanationAr: "التحقق والمراقبة والتعليم والتخطيط تغطي المخاطر."
+        explanation: "Checks, monitoring, education and planning cover the risks. Independent double checks and correct monitoring directly reduce medication errors and bleeding risks.",
+        explanationAr: "التحقق والمراقبة والتعليم والتخطيط تغطي المخاطر. التحقق المزدوج المستقل والمراقبة الصحيحة يقللان أخطاء الدواء ومخاطر النزف مباشرةً."
       }
     ]
   },
@@ -3796,8 +3796,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مرة يومياً عند الظهر"
         ],
         correctIndex: 0,
-        explanation: "It peaks within one to two hours and needs food to cover it.",
-        explanationAr: "يبلغ ذروته في ساعة إلى ساعتين ويحتاج طعاماً يغطيه."
+        explanation: "It peaks within one to two hours and needs food to cover it. Rapid-acting insulin’s onset aligns with meal digestion, preventing post-meal hyperglycaemia.",
+        explanationAr: "يبلغ ذروته في ساعة إلى ساعتين ويحتاج طعاماً يغطيه. يتوافق بدء مفعول الأنسولين سريع المفعول مع هضم الوجبة، فيمنع ارتفاع السكر بعد الأكل."
       },
       {
         id: "q-L06-016-02",
@@ -3816,8 +3816,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "دواء منخفض الخطورة"
         ],
         correctIndex: 1,
-        explanation: "Errors cause serious harm in both directions.",
-        explanationAr: "الأخطاء تسبب أذى جسيماً في الاتجاهين."
+        explanation: "Errors cause serious harm in both directions. High-alert status reflects insulin's narrow therapeutic index, risking severe hypo- or hyperglycaemia.",
+        explanationAr: "الأخطاء تسبب أذى جسيماً في الاتجاهين. التصنيف عالي الخطورة يعكس المؤشر العلاجي الضيق للأنسولين، مما يهدد بنقص أو ارتفاع السكر الحاد."
       },
       {
         id: "q-L06-016-03",
@@ -3836,8 +3836,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تنفس عميق سريع"
         ],
         correctIndex: 2,
-        explanation: "Adrenergic and neurological signs dominate.",
-        explanationAr: "العلامات الودية والعصبية هي الغالبة."
+        explanation: "Adrenergic and neurological signs dominate. Sweating and tremor reflect adrenergic surge from glucose counter-regulatory hormones.",
+        explanationAr: "العلامات الودية والعصبية هي الغالبة. التعرق والرعشة يعكسان زيادة الهرمونات الودية استجابةً لانخفاض الجلوكوز."
       },
       {
         id: "q-L06-016-04",
@@ -3856,8 +3856,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الجلوكوز الوريدي أو الجلوكاجون العضلي كما وُصف"
         ],
         correctIndex: 3,
-        explanation: "Oral intake risks aspiration when consciousness is impaired.",
-        explanationAr: "التناول الفموي يخاطر بالشفط عند ضعف الوعي."
+        explanation: "Oral intake risks aspiration when consciousness is impaired. Both routes bypass the unsafe oral route, because an unconscious patient cannot swallow or protect the airway.",
+        explanationAr: "التناول الفموي يخاطر بالشفط عند ضعف الوعي. كلا الطريقين يتجاوز الطريق الفموي غير الآمن، لأن المريض فاقد الوعي لا يستطيع البلع أو حماية مجرى الهواء."
       },
       {
         id: "q-L06-016-05",
@@ -3876,8 +3876,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الانتظار لساعة"
         ],
         correctIndex: 0,
-        explanation: "Treat then retest then sustain is the standard sequence.",
-        explanationAr: "العلاج ثم إعادة الفحص ثم الاستدامة هو التسلسل المعتاد."
+        explanation: "Treat then retest then sustain is the standard sequence. Fast carbs raise glucose quickly, rechecking confirms efficacy, and long-acting carbs prevent recurrence.",
+        explanationAr: "العلاج ثم إعادة الفحص ثم الاستدامة هو التسلسل المعتاد. الكربوهيدرات السريعة ترفع السكر بسرعة، وإعادة الفحص تؤكد الفعالية، والبطيئة تمنع التكرار."
       },
       {
         id: "q-L06-016-06",
@@ -3916,8 +3916,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يجعل الحقن غير مؤلمة"
         ],
         correctIndex: 2,
-        explanation: "Scarred fat absorbs insulin unpredictably.",
-        explanationAr: "الدهن المتندب يمتص الأنسولين بشكل غير متوقع."
+        explanation: "Scarred fat absorbs insulin unpredictably. Lipohypertrophy from repeated injections alters subcutaneous blood flow, delaying insulin onset.",
+        explanationAr: "الدهن المتندب يمتص الأنسولين بشكل غير متوقع. فرط تنسج الدهون يغير تدفق الدم تحت الجلد، مما يؤخر بداية مفعول الأنسولين."
       },
       {
         id: "q-L06-016-08",
@@ -3936,8 +3936,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الرفض، لأن الأقلام أجهزة مخصصة لمريض واحد"
         ],
         correctIndex: 3,
-        explanation: "Shared pens transmit blood-borne infection.",
-        explanationAr: "الأقلام المشتركة تنقل عدوى منقولة بالدم."
+        explanation: "Shared pens transmit blood-borne infection. Blood can reflux into a used pen cartridge, so sharing risks transmitting blood-borne infection to the next user.",
+        explanationAr: "الأقلام المشتركة تنقل عدوى منقولة بالدم. قد يرتد الدم إلى خرطوشة القلم المستعمل، لذا فإن المشاركة تهدد بنقل عدوى منقولة بالدم إلى المستخدم التالي."
       },
       {
         id: "q-L06-016-09",
@@ -3956,8 +3956,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "قيمة صيام مستقرة"
         ],
         correctIndex: 0,
-        explanation: "Sustained high values with symptoms need review.",
-        explanationAr: "القيم المرتفعة المستمرة مع الأعراض تحتاج مراجعة."
+        explanation: "Sustained high values with symptoms need review. Persistent high glucose with symptoms shows the current plan is failing, so it needs prescriber review rather than routine recording.",
+        explanationAr: "القيم المرتفعة المستمرة مع الأعراض تحتاج مراجعة. الارتفاع المستمر للجلوكوز مع الأعراض يدل على فشل الخطة الحالية، لذا يحتاج إلى مراجعة الطبيب الواصف بدلاً من التسجيل الروتيني."
       },
       {
         id: "q-L06-016-10",
@@ -3976,8 +3976,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعطاء مهدئ"
         ],
         correctIndex: 1,
-        explanation: "Hypoglycaemia is the likely cause and treatment comes first.",
-        explanationAr: "نقص السكر السبب المرجح والعلاج أولاً."
+        explanation: "Hypoglycaemia is the likely cause and treatment comes first. Confusion is the brain starved of glucose and sweating is the adrenaline response, so treatment comes before further assessment.",
+        explanationAr: "نقص السكر السبب المرجح والعلاج أولاً. الارتباك هو حرمان الدماغ من الجلوكوز والتعرق هو استجابة الأدرينالين، لذا يأتي العلاج قبل مزيد من التقييم."
       },
       {
         id: "q-L06-016-11",
@@ -3996,8 +3996,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "استخدام قلم واحد للقسم"
         ],
         correctIndex: 2,
-        explanation: "Checks plus device plus timing cover the main failure modes.",
-        explanationAr: "التحقق مع الجهاز والتوقيت يغطي أوجه الفشل الرئيسية."
+        explanation: "Checks plus device plus timing cover the main failure modes. Double checks reduce errors in dose, concentration, and timing, critical for insulin safety.",
+        explanationAr: "التحقق مع الجهاز والتوقيت يغطي أوجه الفشل الرئيسية. التحقق المزدوج يقلل أخطاء الجرعة والتركيز والتوقيت، وهي حرجة لسلامة الأنسولين."
       },
       {
         id: "q-L06-016-12",
@@ -4047,8 +4047,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مثبط الناقل المشترك صوديوم-جلوكوز-2"
         ],
         correctIndex: 1,
-        explanation: "It is effective, safe alone and well established.",
-        explanationAr: "فعال وآمن وحده وراسخ."
+        explanation: "It is effective, safe alone and well established. Metformin remains the preferred initial choice because it lowers blood glucose without causing weight gain or hypoglycaemia.",
+        explanationAr: "فعال وآمن وحده وراسخ. يظل الميتفورمين الخيار الأولي المفضل لأنه يخفض سكر الدم دون أن يسبب زيادة الوزن أو نقص السكر."
       },
       {
         id: "q-L06-017-02",
@@ -4067,8 +4067,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مثبط الناقل المشترك صوديوم-جلوكوز-2 وحده"
         ],
         correctIndex: 2,
-        explanation: "It stimulates insulin release regardless of glucose.",
-        explanationAr: "يحفز إفراز الأنسولين بغض النظر عن السكر."
+        explanation: "It stimulates insulin release regardless of glucose. A sulfonylurea forces the pancreas to release insulin, which means low blood sugar can happen if meals are missed.",
+        explanationAr: "يحفز إفراز الأنسولين بغض النظر عن السكر. تدفع السلفونيل يوريا البنكرياس لإفراز الأنسولين، مما يعني أن انخفاض سكر الدم قد يحدث إذا فاتت المريض وجبة."
       },
       {
         id: "q-L06-017-03",
@@ -4087,8 +4087,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "البتدء بجرعة منخفضة وتناوله مع الطعام"
         ],
         correctIndex: 3,
-        explanation: "Titration and food improve tolerance.",
-        explanationAr: "التدرج والطعام يحسنان التحمل."
+        explanation: "Titration and food improve tolerance. Taking metformin with food buffers the gastrointestinal tract, rather than causing nausea like empty stomach dosing.",
+        explanationAr: "التدرج والطعام يحسنان التحمل. تناول الميتفورمين مع الطعام يقلل تهيج الجهاز الهضمي، بدلاً من إحداث الغثيان كما عند أخذه على معدة فارغة."
       },
       {
         id: "q-L06-017-04",
@@ -4107,8 +4107,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "زكام شایع"
         ],
         correctIndex: 0,
-        explanation: "Reduced clearance and tissue hypoxia are the key risks.",
-        explanationAr: "انخفاض التصفية ونقص الأكسجة النسيجية هما الخطران الأساسيان."
+        explanation: "Reduced clearance and tissue hypoxia are the key risks. Severe kidney impairment prevents metformin excretion, which causes the dangerous build-up of lactic acid in tissues.",
+        explanationAr: "انخفاض التصفية ونقص الأكسجة النسيجية هما الخطران الأساسيان. يمنع قصور الكلى الشديد إطراح الميتفورمين، مما يسبب تراكم حمض اللبن الخطير في الأنسجة."
       },
       {
         id: "q-L06-017-05",
@@ -4127,8 +4127,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تجاهله"
         ],
         correctIndex: 1,
-        explanation: "A taken tablet without food is a common cause of hypoglycaemia.",
-        explanationAr: "قرص مأخوذ بلا طعام سبب شائع لنقص السكر."
+        explanation: "A taken tablet without food is a common cause of hypoglycaemia. Checking the blood glucose helps the nurse decide if the sulfonylurea dose must be held until food is eaten.",
+        explanationAr: "قرص مأخوذ بلا طعام سبب شائع لنقص السكر. فحص سكر الدم يساعد الممرض في تحديد ما إذا كان يجب تأجيل جرعة السلفونيل يوريا حتى يتم تناول الطعام."
       },
       {
         id: "q-L06-017-06",
@@ -4167,8 +4167,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "التصعيد لاحتمال الإصابة بالحُماض اللبني"
         ],
         correctIndex: 3,
-        explanation: "That combination is the lactic acidosis signature.",
-        explanationAr: "هذا المزيج بصمة الحُماض اللبني."
+        explanation: "That combination is the lactic acidosis signature. Deep breathing and abdominal pain signal severe acidosis from metformin, which requires immediate escalation to the doctor.",
+        explanationAr: "هذا المزيج بصمة الحُماض اللبني. التنفس العميق وألم البطن ينذران بحُماض شديد من الميتفورمين، مما يتطلب التصعيد الفوري للطبيب الواصف."
       },
       {
         id: "q-L06-017-08",
@@ -4187,8 +4187,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يمنع زيادة الوزن"
         ],
         correctIndex: 0,
-        explanation: "Prompt self-treatment prevents a severe episode.",
-        explanationAr: "العلاج الذاتي السريع يمنع حلقة شديدة."
+        explanation: "Prompt self-treatment prevents a severe episode. A sulfonylurea user carries fast carbohydrate so that unexpected low glucose can be treated before severe symptoms start.",
+        explanationAr: "العلاج الذاتي السريع يمنع حلقة شديدة. يحمل مستخدم السلفونيل يوريا كربوهيدرات سريعة بحيث يمكن علاج انخفاض السكر غير المتوقع قبل بدء الأعراض الشديدة."
       },
       {
         id: "q-L06-017-09",
@@ -4207,8 +4207,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تناول قرصين في الوجبة التالية"
         ],
         correctIndex: 1,
-        explanation: "Doubling risks hypoglycaemia depending on the drug.",
-        explanationAr: "المضاعفة تخاطر بنقص السكر حسب الدواء."
+        explanation: "Doubling risks hypoglycaemia depending on the drug. The nurse checks the specific protocol for the prescribed drug rather than doubling doses, which prevents accidental toxicity.",
+        explanationAr: "المضاعفة تخاطر بنقص السكر حسب الدواء. يفحص الممرض البروتوكول المحدد للدواء الموصوف بدلاً من مضاعفة الجرعات، مما يمنع السمية العرضية."
       },
       {
         id: "q-L06-017-10",
@@ -4247,8 +4247,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "شرح الغرض، والتوقيت، وما يعنيه كل أثر جانبي"
         ],
         correctIndex: 3,
-        explanation: "Understanding purpose and timing improves adherence.",
-        explanationAr: "فهم الغرض والتوقيت يحسن الالتزام."
+        explanation: "Understanding purpose and timing improves adherence. Explaining side effects helps the patient separate harmless drug adjustments from dangerous reactions that need the doctor.",
+        explanationAr: "فهم الغرض والتوقيت يحسن الالتزام. شرح الآثار الجانبية يساعد المريض على فصل تعديلات الدواء غير الضارة عن التفاعلات الخطيرة التي تحتاج الطبيب."
       },
       {
         id: "q-L06-017-12",
@@ -4267,8 +4267,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مريض بجرح ملتئم"
         ],
         correctIndex: 0,
-        explanation: "Hypoglycaemia risk plus living alone is the highest concern.",
-        explanationAr: "خطر نقص السكر مع العيش وحده أعلى قلق."
+        explanation: "Hypoglycaemia risk plus living alone is the highest concern. An older patient on a sulfonylurea living alone lacks supervision, so any hypoglycaemia episode becomes life-threatening.",
+        explanationAr: "خطر نقص السكر مع العيش وحده أعلى قلق. المريض المسن الذي يأخذ سلفونيل يوريا ويعيش وحده يفتقر إلى الإشراف، لذا قد تصبح أي نوبة نقص سكر مهددة للحياة."
       }
     ]
   },
@@ -4298,8 +4298,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "في الليل فقط"
         ],
         correctIndex: 2,
-        explanation: "Rapid bronchodilation relieves acute symptoms.",
-        explanationAr: "التوسيع السريع يخفف الأعراض الحادة."
+        explanation: "Rapid bronchodilation relieves acute symptoms. A reliever inhaler relaxes airway smooth muscle within minutes, rather than working slowly like a daily preventer steroid.",
+        explanationAr: "التوسيع السريع يخفف الأعراض الحادة. بخاخ الإسعاف يرخي العضلات الملساء للمجاري الهوائية خلال دقائق، بدلاً من العمل ببطء مثل الستيرويد الوقائي اليومي."
       },
       {
         id: "q-L06-018-02",
@@ -4318,8 +4318,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تقليل التهاب المجاري الهوائية على مدى أيام إلى أسابيع"
         ],
         correctIndex: 3,
-        explanation: "Its effect is anti-inflammatory and delayed.",
-        explanationAr: "أثره مضاد للالتهاب ومتأخر."
+        explanation: "Its effect is anti-inflammatory and delayed. An inhaled corticosteroid targets the underlying inflammation over days, which means it cannot stop an acute asthma attack.",
+        explanationAr: "أثره مضاد للالتهاب ومتأخر. الستيرويد المستنشق يستهدف الالتهاب الكامن على مدار أيام، مما يعني أنه لا يستطيع إيقاف نوبة الربو الحادة."
       },
       {
         id: "q-L06-018-03",
@@ -4338,8 +4338,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الصداع"
         ],
         correctIndex: 0,
-        explanation: "Steroid residue in the mouth promotes candidiasis.",
-        explanationAr: "بقايا الستيرويد في الفم تشجع المبيضات."
+        explanation: "Steroid residue in the mouth promotes candidiasis. Rinsing the mouth removes local steroid deposits, which stops oral thrush from developing after inhaler use.",
+        explanationAr: "بقايا الستيرويد في الفم تشجع المبيضات. غسل الفم يزيل ترسبات الستيرويد المحلية، مما يمنع تطور القلاع الفموي بعد استخدام البخاخ."
       },
       {
         id: "q-L06-018-04",
@@ -4358,8 +4358,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "للبالغين فقط"
         ],
         correctIndex: 1,
-        explanation: "It helps coordination and reduces local side effects.",
-        explanationAr: "يساعد التنسيق ويقلل الآثار الموضعية."
+        explanation: "It helps coordination and reduces local side effects. A spacer traps large drug particles so that more medicine reaches the lungs instead of sticking in the mouth.",
+        explanationAr: "يساعد التنسيق ويقلل الآثار الموضعية. الفاصل يحتجز جزيئات الدواء الكبيرة بحيث يصل المزيد من الدواء للرئتين بدلاً من الالتصاق في الفم."
       },
       {
         id: "q-L06-018-05",
@@ -4378,8 +4378,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "عدم فعل شيء"
         ],
         correctIndex: 2,
-        explanation: "Frequent reliever use means the disease is not controlled.",
-        explanationAr: "كثرة استخدام الموسع تعني عدم ضبط المرض."
+        explanation: "Frequent reliever use means the disease is not controlled. Frequent reliever use indicates uncontrolled asthma, which requires the doctor to evaluate the need for a stronger preventer.",
+        explanationAr: "كثرة استخدام الموسع تعني عدم ضبط المرض. الاستخدام المتكرر للموسع يشير إلى ربو غير مضبوط، مما يتطلب تقييم الطبيب للحاجة إلى واقي أقوى."
       },
       {
         id: "q-L06-018-06",
@@ -4418,8 +4418,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إيقاف العلاج بالاستنشاق"
         ],
         correctIndex: 0,
-        explanation: "A spacer compensates for poor coordination.",
-        explanationAr: "الفاصل يعوض ضعف التنسيق."
+        explanation: "A spacer compensates for poor coordination. A spacer device helps patients with poor coordination inhale the medication correctly rather than missing the dose.",
+        explanationAr: "الفاصل يعوض ضعف التنسيق. جهاز الفاصل يساعد المرضى ذوي التنسيق الضعيف على استنشاق الدواء بشكل صحيح بدلاً من تفويت الجرعة."
       },
       {
         id: "q-L06-018-08",
@@ -4438,8 +4438,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "فقدان السمع"
         ],
         correctIndex: 1,
-        explanation: "Beta-2 stimulation causes tremor and tachycardia.",
-        explanationAr: "تنبيه بيتا٢ يسبب رجفة وتسارعاً."
+        explanation: "Beta-2 stimulation causes tremor and tachycardia. A beta-2 agonist stimulates sympathetic receptors, which causes temporary hand tremor and a fast heart rate.",
+        explanationAr: "تنبيه بيتا٢ يسبب رجفة وتسارعاً. ناهض بيتا 2 يحفز المستقبلات الودية، مما يسبب رجفة مؤقتة في اليد وتسارعاً في ضربات القلب."
       },
       {
         id: "q-L06-018-09",
@@ -4498,8 +4498,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "استخدام بخاخين في نفس الوقت"
         ],
         correctIndex: 0,
-        explanation: "Technique plus understanding is what makes the drug work.",
-        explanationAr: "التقنية مع الفهم هي ما يجعل الدواء يعمل."
+        explanation: "Technique plus understanding is what makes the drug work. Checking technique ensures the patient inhales the drug properly, so that the medicine reaches the small airways.",
+        explanationAr: "التقنية مع الفهم هي ما يجعل الدواء يعمل. فحص التقنية يضمن استنشاق المريض للدواء بشكل صحيح، لكي يصل الدواء إلى المجاري الهوائية الصغيرة."
       },
       {
         id: "q-L06-018-12",
@@ -4549,8 +4549,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "قبل الوجبة، عادة في الصباح"
         ],
         correctIndex: 3,
-        explanation: "It needs active pumps to bind effectively.",
-        explanationAr: "يحتاج مضخات نشطة ليرتبط بفعالية."
+        explanation: "It needs active pumps to bind effectively. A proton pump inhibitor is taken before a meal because eating activates acid pumps, and the drug binds those activated pumps.",
+        explanationAr: "يحتاج مضخات نشطة ليرتبط بفعالية. يُؤخذ مثبط مضخة البروتون قبل الوجبة لأن الأكل ينشط مضخات الحمض، ويرتبط الدواء بتلك المضخات المنشطة."
       },
       {
         id: "q-L06-019-02",
@@ -4569,8 +4569,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "حجب المستشعرات"
         ],
         correctIndex: 0,
-        explanation: "Spacing doses apart reduces the interaction.",
-        explanationAr: "فصل الجرعات يقلل التفاعل."
+        explanation: "Spacing doses apart reduces the interaction. Antacids bind other oral medicines in the stomach and raise gastric pH, so doses are spaced apart by the interval the reference advises.",
+        explanationAr: "فصل الجرعات يقلل التفاعل. ترتبط مضادات الحموضة بالأدوية الفموية الأخرى في المعدة وترفع درجة حموضتها، لذا تُباعد الجرعات بالفاصل الذي يوصي به المرجع."
       },
       {
         id: "q-L06-019-03",
@@ -4609,8 +4609,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تساقط الشعر"
         ],
         correctIndex: 2,
-        explanation: "It is stopped if such movements appear.",
-        explanationAr: "يُوقف إن ظهرت هذه الحركات."
+        explanation: "It is stopped if such movements appear. Metoclopramide blocks dopamine receptors, which can cause abnormal facial and body movements that require stopping the drug.",
+        explanationAr: "يُوقف إن ظهرت هذه الحركات. يحجب الميتوكلوبراميد مستقبلات الدوبامين، مما قد يسبب حركات وجه وجسم غير طبيعية تتطلب إيقاف الدواء."
       },
       {
         id: "q-L06-019-05",
@@ -4629,8 +4629,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "نقص فيتامين B12 والمغنيسيوم"
         ],
         correctIndex: 3,
-        explanation: "Reduced acid impairs B12 absorption.",
-        explanationAr: "الحمض المنخفض يعوق امتصاص ب١٢."
+        explanation: "Reduced acid impairs B12 absorption. Long-term acid suppression prevents proper nutrient absorption, which leads to vitamin B12 and magnesium deficiency.",
+        explanationAr: "الحمض المنخفض يعوق امتصاص ب١٢. كبح الحمض طويل الأمد يمنع امتصاص المغذيات بشكل سليم، مما يؤدي إلى نقص فيتامين B12 والمغنيسيوم."
       },
       {
         id: "q-L06-019-06",
@@ -4649,8 +4649,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تقييد السوائل كافة"
         ],
         correctIndex: 0,
-        explanation: "Slowing the bowel can trap toxin in invasive infection.",
-        explanationAr: "إبطاء الأمعاء قد يحتجز السم في العدوى الغازية."
+        explanation: "Slowing the bowel can trap toxin in invasive infection. Giving antidiarrhoeals in bloody diarrhoea can trap infectious pathogens, so the nurse must report for stool assessment.",
+        explanationAr: "إبطاء الأمعاء قد يحتجز السم في العدوى الغازية. إعطاء مضادات الإسهال في الإسهال الدموي قد يحتجز مسببات الأمراض المعدية، لذا يجب على الممرض الإبلاغ للتقييم."
       },
       {
         id: "q-L06-019-07",
@@ -4669,8 +4669,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ساعات الزيارة"
         ],
         correctIndex: 1,
-        explanation: "Laxatives in obstruction or ileus cause harm.",
-        explanationAr: "الملينات في الانسداد أو الشلل تسبب ضرراً."
+        explanation: "Laxatives in obstruction or ileus cause harm. Checking for obstruction matters because a stimulant laxative against a blocked bowel raises pain and perforation risk instead of relieving constipation.",
+        explanationAr: "الملينات في الانسداد أو الشلل تسبب ضرراً. التحقق من الانسداد مهم لأن الملين المنبه أمام أمعاء مسدودة يرفع الألم وخطر الانثقاب بدلاً من تخفيف الإمساك."
       },
       {
         id: "q-L06-019-08",
@@ -4689,8 +4689,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مضاد حموضة وحده"
         ],
         correctIndex: 2,
-        explanation: "Lactulose reduces ammonia absorption.",
-        explanationAr: "اللاكتولوز يقلل امتصاص الأمونيا."
+        explanation: "Lactulose reduces ammonia absorption. Lactulose acidifies the colon and traps ammonia in the stool, so stool frequency and mental state are monitored rather than giving an antidiarrhoeal.",
+        explanationAr: "اللاكتولوز يقلل امتصاص الأمونيا. يُحمّض اللاكتولوز القولون ويحبس الأمونيا في البراز، لذا يُراقب تكرار البراز والحالة العقلية بدلاً من إعطاء مضاد للإسهال."
       },
       {
         id: "q-L06-019-09",
@@ -4709,8 +4709,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "أن يتم توقيته بعيداً عن الأدوية الأخرى"
         ],
         correctIndex: 3,
-        explanation: "It coats the stomach and blocks absorption of other drugs.",
-        explanationAr: "يغطي المعدة ويعوق امتصاص غيره."
+        explanation: "It coats the stomach and blocks absorption of other drugs. Because sucralfate coats and binds in the stomach, it is timed apart from other medicines rather than taken alongside them.",
+        explanationAr: "يغطي المعدة ويعوق امتصاص غيره. لأن السكرالفيت يغطي ويرتبط في المعدة، يُباعد توقيته عن الأدوية الأخرى بدلاً من تناوله معها."
       },
       {
         id: "q-L06-019-10",
@@ -4729,8 +4729,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "لا يوجد تدخل"
         ],
         correctIndex: 0,
-        explanation: "Prevention plus addressing the cause is the standard.",
-        explanationAr: "الوقاية مع معالجة السبب هي المعيار."
+        explanation: "Prevention plus addressing the cause is the standard. Because opioids consistently slow gut motility, a preventive regimen is required rather than waiting for constipation to appear.",
+        explanationAr: "الوقاية مع معالجة السبب هي المعيار. لأن الأفيونيات تبطئ حركة الأمعاء باستمرار، يلزم وجود نظام وقائي بدلاً من الانتظار حتى يظهر الإمساك."
       },
       {
         id: "q-L06-019-11",
@@ -4749,8 +4749,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تجاهل الأمر"
         ],
         correctIndex: 1,
-        explanation: "Electrolyte loss and dehydration can be dangerous.",
-        explanationAr: "فقد الإلكتروليتات والجفاف قد يكونان خطيرين."
+        explanation: "Electrolyte loss and dehydration can be dangerous. Because repeated vomiting causes rapid electrolyte loss, the nurse must assess fluid balance rather than relying on oral fluids alone.",
+        explanationAr: "فقد الإلكتروليتات والجفاف قد يكونان خطيرين. لأن القيء المتكرر يسبب فقدانًا سريعًا للكهارل، يجب على الممرض تقييم توازن السوائل بدلاً من الاعتماد على السوائل الفموية وحدها."
       },
       {
         id: "q-L06-019-12",
@@ -4769,8 +4769,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مضاعفة جرعة مضاد الحموضة"
         ],
         correctIndex: 2,
-        explanation: "Spacing prevents binding and lost effect.",
-        explanationAr: "الفصل يمنع الارتباط وفقد الأثر."
+        explanation: "Spacing prevents binding and lost effect. Because antacids can chelate other medicines, spacing doses prevents impaired absorption rather than causing therapeutic failure.",
+        explanationAr: "الفصل يمنع الارتباط وفقد الأثر. لأن مضادات الحموضة يمكن أن تخلب الأدوية الأخرى، فإن تباعد الجرعات يمنع ضعف الامتصاص بدلاً من حدوث فشل علاجي."
       }
     ]
   },
@@ -4800,8 +4800,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مخصص للأطفال فقط"
         ],
         correctIndex: 0,
-        explanation: "The risk relates to errors, not correct use.",
-        explanationAr: "الخطر يتعلق بالأخطاء لا بالاستخدام الصحيح."
+        explanation: "The risk relates to errors, not correct use. Because high-alert medications carry devastating risks during errors, they require special safeguards rather than standard handling.",
+        explanationAr: "الخطر يتعلق بالأخطاء لا بالاستخدام الصحيح. لأن الأدوية عالية الخطورة تحمل مخاطر مدمرة عند حدوث أخطاء، فهي تتطلب وقاية خاصة بدلاً من التعامل العادي."
       },
       {
         id: "q-L06-020-02",
@@ -4820,8 +4820,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "قرص فيتامين"
         ],
         correctIndex: 1,
-        explanation: "A bolus of concentrated potassium can be fatal.",
-        explanationAr: "دفعة من البوتاسيوم المركز قد تكون قاتلة."
+        explanation: "A bolus of concentrated potassium can be fatal. Concentrated potassium chloride can cause cardiac arrest if given undiluted or pushed, which is why it carries high-alert safeguards.",
+        explanationAr: "دفعة من البوتاسيوم المركز قد تكون قاتلة. قد يسبب كلوريد البوتاسيوم المركز توقف القلب إذا أُعطي دون تخفيف أو بالدفع، ولهذا تحيط به ضمانات الأدوية عالية الخطورة."
       },
       {
         id: "q-L06-020-03",
@@ -4840,8 +4840,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يوقّع صيدلي لاحقاً"
         ],
         correctIndex: 2,
-        explanation: "Agreeing without separate work defeats the purpose.",
-        explanationAr: "الموافقة دون عمل منفصل تبطل الغرض."
+        explanation: "Agreeing without separate work defeats the purpose. Because independent double checks require separate calculations, comparing notes afterward prevents confirmation bias rather than relying on one nurse.",
+        explanationAr: "الموافقة دون عمل منفصل تبطل الغرض. لأن التحقق المزدوج المستقل يتطلب حسابات منفصلة، فإن مقارنة النتائج تمنع التحيز التأكيدي بدلاً من الاعتماد على ممرض واحد."
       },
       {
         id: "q-L06-020-04",
@@ -4860,8 +4860,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "جرعة عرضية قد تقتل مريضاً واعياً"
         ],
         correctIndex: 3,
-        explanation: "They cause paralysis and respiratory arrest.",
-        explanationAr: "تسبب شللاً وتوقف تنفس."
+        explanation: "They cause paralysis and respiratory arrest. Because neuromuscular blockers cause immediate respiratory arrest, storing them separately prevents accidental lethal administration.",
+        explanationAr: "تسبب شللاً وتوقف تنفس. لأن مرخيات العضلات تسبب توقفاً تنفسياً فورياً، فإن تخزينها بشكل منفصل يمنع الإعطاء المميت العرضي."
       },
       {
         id: "q-L06-020-05",
@@ -4900,8 +4900,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يُعطى غير مخفف ببطء"
         ],
         correctIndex: 1,
-        explanation: "Rapid infusion causes fatal arrhythmia.",
-        explanationAr: "التسريب السريع يسبب اضطراب نظم قاتل."
+        explanation: "Rapid infusion causes fatal arrhythmia. Because rapid potassium infusion induces lethal arrhythmias, the nurse must dilute the solution so it is given at a controlled rate.",
+        explanationAr: "التسريب السريع يسبب اضطراب نظم قاتل. لأن التسريب السريع للبوتاسيوم يسبب اضطرابات نظم قاتلة، يجب على الممرض تخفيف المحلول ليعطى بمعدل متحكم به."
       },
       {
         id: "q-L06-020-07",
@@ -4920,8 +4920,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تقلل احتياجات التوظيف"
         ],
         correctIndex: 2,
-        explanation: "They are a barrier, not a substitute for checks.",
-        explanationAr: "هي حاجز لا بديل عن التحقق."
+        explanation: "They are a barrier, not a substitute for checks. Because smart pumps enforce dose limits, they catch programming mistakes rather than replacing the need for nurse verification.",
+        explanationAr: "هي حاجز لا بديل عن التحقق. لأن المضخات الذكية تفرض حدود الجرعات، فهي تلتقط أخطاء البرمجة بدلاً من استبدال الحاجة لتحقق الممرض."
       },
       {
         id: "q-L06-020-08",
@@ -4940,8 +4940,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يوقف أو يخفض التسريب، ويدعم التنفس ويصعد الأمر للعكس حسب الوصفة"
         ],
         correctIndex: 3,
-        explanation: "Respiratory depression is the key opioid danger.",
-        explanationAr: "تثبيط التنفس هو خطر الأفيونيات الأساسي."
+        explanation: "Respiratory depression is the key opioid danger. Because respiratory depression threatens opioid safety, the nurse must stop the infusion rather than waiting for spontaneous recovery.",
+        explanationAr: "تثبيط التنفس هو خطر الأفيونيات الأساسي. لأن تثبيط التنفس يهدد سلامة الأفيون، يجب على الممرض إيقاف التسريب بدلاً من الانتظار للتعافي التلقائي."
       },
       {
         id: "q-L06-020-09",
@@ -4960,8 +4960,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تربك الصيدلية فقط"
         ],
         correctIndex: 0,
-        explanation: "Similar packaging is a known error source.",
-        explanationAr: "التغليف المتشابه مصدر خطأ معروف."
+        explanation: "Similar packaging is a known error source. Because look-alike packaging creates visual confusion, the nurse might pick the wrong drug unless shelf separation is enforced.",
+        explanationAr: "التغليف المتشابه مصدر خطأ معروف. لأن التغليف المتشابه يخلق ارتباكاً بصرياً، فقد يختار الممرض الدواء الخاطئ ما لم يتم فرض الفصل على الرفوف."
       },
       {
         id: "q-L06-020-10",
@@ -4980,8 +4980,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ينتظر تغير المناوبة"
         ],
         correctIndex: 1,
-        explanation: "Patient safety comes before documentation.",
-        explanationAr: "سلامة المريض قبل التوثيق."
+        explanation: "Patient safety comes before documentation. Because a tenfold rate error threatens life, stopping the infusion takes priority over completing incident paperwork.",
+        explanationAr: "سلامة المريض قبل التوثيق. لأن خطأ المعدل بعشرة أضعاف يهدد الحياة، فإن إيقاف التسريب يأخذ الأولوية على إكمال أوراق الحادث."
       },
       {
         id: "q-L06-020-11",
@@ -5000,8 +5000,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إزالة التحقق المزدوج لتوفير الوقت"
         ],
         correctIndex: 2,
-        explanation: "Systems and honesty reduce harm most.",
-        explanationAr: "الأنظمة والصدق يقللان الضرر أكثر."
+        explanation: "Systems and honesty reduce harm most. Because punitive cultures drive errors underground, non-punitive reporting and double checks reduce harm most effectively.",
+        explanationAr: "الأنظمة والصدق يقللان الضرر أكثر. لأن الثقافات العقابية تدفع الأخطاء للسرية، فإن الإبلاغ غير العقابي والتحقق المزدوج يقللان الضرر بشكل أكثر فاعلية."
       },
       {
         id: "q-L06-020-12",
@@ -5020,8 +5020,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "لأن خطأً صغيراً في الأنسولين قد يسبب ضرراً خطيرًا، لذا نتحقق معاً"
         ],
         correctIndex: 3,
-        explanation: "Explaining the reason builds trust and understanding.",
-        explanationAr: "شرح السبب يبني الثقة والفهم."
+        explanation: "Explaining the reason builds trust and understanding. Because insulin dosing errors cause severe harm, two nurses check together so safety is maintained rather than relying on one person.",
+        explanationAr: "شرح السبب يبني الثقة والفهم. لأن أخطاء جرعات الأنسولين تسبب ضرراً بالغاً، يتحقق ممرضان معاً لضمان السلامة بدلاً من الاعتماد على شخص واحد."
       }
     ]
   },
@@ -5051,8 +5051,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "رقم التعريف في المستشفى"
         ],
         correctIndex: 1,
-        explanation: "Bed numbers change and are not patient specific.",
-        explanationAr: "أرقام الأسرّة تتغير وليست خاصة بالمريض."
+        explanation: "Bed numbers change and are not patient specific. Because bed numbers change frequently, they cannot serve as unique patient identifiers whereas hospital numbers remain constant.",
+        explanationAr: "أرقام الأسرّة تتغير وليست خاصة بالمريض. لأن أرقام الأسرّة تتغير بشكل متكرر، فلا يمكن أن تكون معرّفات فريدة للمريض بينما تبقى أرقام المستشفى ثابتة."
       },
       {
         id: "q-L06-021-02",
@@ -5071,8 +5071,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "في نهاية المناوبة"
         ],
         correctIndex: 2,
-        explanation: "Three points catch different errors.",
-        explanationAr: "ثلاث نقاط تلتقط أخطاء مختلفة."
+        explanation: "Three points catch different errors. Because errors occur at multiple stages, checking the rights at removal, preparation, and bedside catches mistakes early.",
+        explanationAr: "ثلاث نقاط تلتقط أخطاء مختلفة. لأن الأخطاء تحدث في مراحل متعددة، فإن التحقق من الحقوق عند الإزالة والتحضير والسرير يلتقط الأخطاء مبكراً."
       },
       {
         id: "q-L06-021-03",
@@ -5091,8 +5091,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يُبلع كاملاً كما وُجه، ولا يُطحن"
         ],
         correctIndex: 3,
-        explanation: "Crushing destroys the release mechanism.",
-        explanationAr: "السحق يهدم آلية الإطلاق."
+        explanation: "Crushing destroys the release mechanism. Because crushing modified-release tablets causes a dangerous drug surge, the nurse must ensure the pill is swallowed whole.",
+        explanationAr: "السحق يهدم آلية الإطلاق. لأن سحق القرص ممتد المفعول يسبب تدفقاً دوائياً خطيراً، يجب على الممرض التأكد من بلع الحبة كاملة."
       },
       {
         id: "q-L06-021-04",
@@ -5111,8 +5111,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "هدد المريض"
         ],
         correctIndex: 0,
-        explanation: "Refusal is a right, not a discipline problem.",
-        explanationAr: "الرفض حق لا مشكلة انضباط."
+        explanation: "Refusal is a right, not a discipline problem. Because competent patients retain the right to refuse, the nurse must inform the prescriber rather than force treatment.",
+        explanationAr: "الرفض حق لا مشكلة انضباط. لأن المريض ذا الأهلية يحتفظ بحق الرفض، يجب على الممرض إبلاغ الطبيب الواصف بدلاً من إجبار المريض على العلاج."
       },
       {
         id: "q-L06-021-05",
@@ -5151,8 +5151,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "اسأل الزائر"
         ],
         correctIndex: 2,
-        explanation: "Two identifiers protect against mix-ups.",
-        explanationAr: "المعرّفان يحميان من الالتباس."
+        explanation: "Two identifiers protect against mix-ups. Because patients with identical surnames risk medication mix-ups, using two distinct identifiers prevents administration errors.",
+        explanationAr: "المعرّفان يحميان من الالتباس. لأن المرضى الذين يحملون نفس الألقاب يواجهون خطر التباس الأدوية، فإن استخدام معرّفين مميزين يمنع أخطاء الإعطاء."
       },
       {
         id: "q-L06-021-07",
@@ -5171,8 +5171,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الإنسولين قبل الوجبة"
         ],
         correctIndex: 3,
-        explanation: "Timing is linked to food and to glucose control.",
-        explanationAr: "التوقيت مرتبط بالطعام وضبط السكر."
+        explanation: "Timing is linked to food and to glucose control. Because insulin action must match food intake, it requires a strict time window whereas a vitamin has a flexible schedule.",
+        explanationAr: "التوقيت مرتبط بالطعام وضبط السكر. لأن مفعول الأنسولين يجب أن يتماشى مع تناول الطعام، فهو يتطلب نافذة زمنية صارمة بينما الفيتامين له جدول مرن."
       },
       {
         id: "q-L06-021-08",
@@ -5191,8 +5191,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "توقيع فقط"
         ],
         correctIndex: 0,
-        explanation: "The reason supports continuity and review.",
-        explanationAr: "السبب يدعم الاستمرارية والمراجعة."
+        explanation: "The reason supports continuity and review. Because omitted doses affect treatment plans, documenting the specific reason supports clinical review rather than leaving gaps.",
+        explanationAr: "السبب يدعم الاستمرارية والمراجعة. لأن الجرعات المغفلة تؤثر على خطط العلاج، فإن توثيق السبب المحدد يدعم المراجعة السريرية بدلاً من ترك ثغرات."
       },
       {
         id: "q-L06-021-09",
@@ -5211,8 +5211,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تخطّه صامتاً"
         ],
         correctIndex: 1,
-        explanation: "Verification before administration is the standard.",
-        explanationAr: "التحقق قبل الإعطاء هو المعيار."
+        explanation: "Verification before administration is the standard. Because uncertainty threatens patient safety, the nurse must clarify the dose with a reference or prescriber before giving it.",
+        explanationAr: "التحقق قبل الإعطاء هو المعيار. لأن عدم اليقين يهدد سلامة المريض، يجب على الممرض توضيح الجرعة مع مرجع أو الطبيب الواصف قبل إعطائها."
       },
       {
         id: "q-L06-021-10",
@@ -5231,8 +5231,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تخلص منه صامتاً"
         ],
         correctIndex: 2,
-        explanation: "A patient’s observation is valuable safety information.",
-        explanationAr: "ملاحظة المريض معلومة سلامة قيمة."
+        explanation: "A patient’s observation is valuable safety information. The nurse must stop rather than assume the stock is correct, because a mismatch often indicates a dispensing or transcription error.",
+        explanationAr: "ملاحظة المريض معلومة سلامة قيمة. يجب على الممرض التوقف بدلاً من افتراض صحة المخزون، لأن عدم التطابق غالباً ما يشير إلى خطأ في الصرف أو النقل."
       },
       {
         id: "q-L06-021-11",
@@ -5251,8 +5251,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "التحقق من معرّفين اثنين عند السرير مقابل سوار المعصم في كل مرة"
         ],
         correctIndex: 3,
-        explanation: "Consistent bedside identification is the strongest barrier.",
-        explanationAr: "التعرف المتسق عند السرير أقوى حاجز."
+        explanation: "Consistent bedside identification is the strongest barrier. Bed numbers change when patients move, so two identifiers checked against the wristband and chart prevent wrong-patient administration.",
+        explanationAr: "التعرف المتسق عند السرير أقوى حاجز. تتغير أرقام الأسرّة عند نقل المرضى، لذا فإن التحقق من معرّفين مقابل سوار المعصم والملف يمنع الإعطاء لمريض خاطئ."
       },
       {
         id: "q-L06-021-12",
@@ -5271,8 +5271,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "اطلب من المريض أن يقرر"
         ],
         correctIndex: 0,
-        explanation: "The nurse is accountable for what is administered.",
-        explanationAr: "الممرض مسؤول عما يُعطى."
+        explanation: "The nurse is accountable for what is administered. Administering the drug and documenting the concern later leaves the patient exposed, whereas escalating protects patient safety directly.",
+        explanationAr: "الممرض مسؤول عما يُعطى. إعطاء الدواء وتوثيق القلق لاحقاً يعرض المريض للخطر، بينما التصعيد يحمي سلامة المريض مباشرة."
       }
     ]
   },
@@ -5302,8 +5302,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "اسم الصيدلية"
         ],
         correctIndex: 2,
-        explanation: "All elements are needed before administration.",
-        explanationAr: "كل العناصر لازمة قبل الإعطاء."
+        explanation: "All elements are needed before administration. Omitting the route or frequency creates ambiguity, which means the prescription cannot be safely executed by the nurse.",
+        explanationAr: "كل العناصر لازمة قبل الإعطاء. إغفال طريق الإعطاء أو التكرار يخلق غموضاً، مما يعني عدم إمكانية تنفيذ الوصفة بأمان."
       },
       {
         id: "q-L06-022-02",
@@ -5322,8 +5322,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "U للوحدات"
         ],
         correctIndex: 3,
-        explanation: "It has been misread as a zero, causing overdoses.",
-        explanationAr: "قُرئ خطأً كصفر فسبب جرعات زائدة."
+        explanation: "It has been misread as a zero, causing overdoses. Using U instead of writing units leads to fatal overdoses because the letter is easily mistaken for a zero or four.",
+        explanationAr: "قُرئ خطأً كصفر فسبب جرعات زائدة. استخدام الحرف U بدلاً من كتابة كلمة وحدات يؤدي إلى جرعات زائدة قاتلة لأنه يُخلط بسهولة مع الصفر أو الأربعة."
       },
       {
         id: "q-L06-022-03",
@@ -5342,8 +5342,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ليس جرعة حقيقية"
         ],
         correctIndex: 0,
-        explanation: "The trailing zero invites a tenfold error.",
-        explanationAr: "الصفر الزائد يدعو لخطأ عشرة أضعاف."
+        explanation: "The trailing zero invites a tenfold error. A prescriber should write 1 mg rather than 1.0 mg so that the decimal point is never overlooked during administration.",
+        explanationAr: "الصفر الزائد يدعو لخطأ عشرة أضعاف. يجب على الطبيب كتابة 1 ملغ بدلاً من 1.0 ملغ لكي لا يتم إغفال العلامة العشرية أبداً أثناء الإعطاء."
       },
       {
         id: "q-L06-022-04",
@@ -5362,8 +5362,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تجاهله"
         ],
         correctIndex: 1,
-        explanation: "Guessing is unsafe and outside practice.",
-        explanationAr: "التخمين غير آمن وخارج الممارسة."
+        explanation: "Guessing is unsafe and outside practice. The nurse must clarify an illegible order with the prescriber rather than guessing, which prevents catastrophic medication mistakes.",
+        explanationAr: "التخمين غير آمن وخارج الممارسة. يجب على الممرض توضيح الأمر غير المقروء مع الطبيب الواصف بدلاً من التخمين، مما يمنع أخطاء الأدوية الكارثية."
       },
       {
         id: "q-L06-022-05",
@@ -5382,8 +5382,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "انتظر الجولة"
         ],
         correctIndex: 2,
-        explanation: "Read back and prompt signature close the loop.",
-        explanationAr: "القراءة مرة أخرى والتوقيع يغلقان الحلقة."
+        explanation: "Read back and prompt signature close the loop. Reading the order back to the prescriber confirms shared understanding before any medication is drawn up or administered.",
+        explanationAr: "القراءة مرة أخرى والتوقيع يغلقان الحلقة. قراءة الأمر مرة أخرى على الطبيب الواصف تؤكد الفهم المشترك قبل تحضير أو إعطاء أي دواء."
       },
       {
         id: "q-L06-022-06",
@@ -5402,8 +5402,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "وضّح الجرعة القصوى والتكرار قبل الإعطاء"
         ],
         correctIndex: 3,
-        explanation: "Without a limit there is no safe boundary.",
-        explanationAr: "بلا حد لا يوجد سقف آمن."
+        explanation: "Without a limit there is no safe boundary. Giving a drug without a maximum limit risks toxicity, so the nurse must clarify the frequency and ceiling dose first.",
+        explanationAr: "بلا حد لا يوجد سقف آمن. إعطاء دواء بدون حد أقصى يعرض للخطر، لذا يجب على الممرض توضيح التكرار وجرعة السقف أولاً."
       },
       {
         id: "q-L06-022-07",
@@ -5422,8 +5422,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "المريض"
         ],
         correctIndex: 0,
-        explanation: "The nurse reports and clarifies, not edits.",
-        explanationAr: "الممرض يبلّغ ويستوضح لا يعدل."
+        explanation: "The nurse reports and clarifies, not edits. The nurse reports discrepancies to the prescriber because only the doctor who ordered the medication holds the authority to alter it.",
+        explanationAr: "الممرض يبلّغ ويستوضح لا يعدل. يبلّغ الممرض عن التناقضات للطبيب الواصف لأن الطبيب وحده هو من يمتلك صلاحية تعديلها."
       },
       {
         id: "q-L06-022-08",
@@ -5442,8 +5442,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تجاهل الاستثناءات"
         ],
         correctIndex: 1,
-        explanation: "Exclusions define who is not covered.",
-        explanationAr: "الاستثناءات تحدد من لا يشملهم."
+        explanation: "Exclusions define who is not covered. Protocol exclusions dictate who cannot receive the treatment, so checking them prevents giving a therapy to an unsafe patient.",
+        explanationAr: "الاستثناءات تحدد من لا يشملهم. استثناءات البروتوكول تحدد من لا يمكنه تلقي العلاج، لذا فإن فحصها يمنع تقديم العلاج لمريض غير آمن."
       },
       {
         id: "q-L06-022-09",
@@ -5462,8 +5462,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "اسأل العائلة"
         ],
         correctIndex: 2,
-        explanation: "A documented allergy is a hard stop.",
-        explanationAr: "الحساسية المسجلة توقف تام."
+        explanation: "A documented allergy is a hard stop. Withholding the allergic drug prevents anaphylaxis, whereas giving it despite the record leads to severe immune reactions.",
+        explanationAr: "الحساسية المسجلة توقف تام. حجب الدواء المتحسس منه يمنع الحساسية المفرطة، بينما إعطاؤه رغم السجل يؤدي لتفاعلات مناعية شديدة."
       },
       {
         id: "q-L06-022-10",
@@ -5482,8 +5482,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "توقف، تحقق من الهوية ووضّح قبل الإعطاء"
         ],
         correctIndex: 3,
-        explanation: "Systems add selection errors; identity checks catch them.",
-        explanationAr: "الأنظمة تضيف أخطاء اختيار والتعرف يلتقطها."
+        explanation: "Systems add selection errors; identity checks catch them. A prescription opened under the wrong patient profile looks correct on screen, so identity is verified against the wristband before anything is given.",
+        explanationAr: "الأنظمة تضيف أخطاء اختيار والتعرف يلتقطها. الوصفة المفتوحة في ملف مريض خاطئ تبدو صحيحة على الشاشة، لذا تُتحقق الهوية مقابل سوار المعصم قبل إعطاء أي شيء."
       },
       {
         id: "q-L06-022-11",
@@ -5502,8 +5502,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "أعطه وتحقق لاحقاً"
         ],
         correctIndex: 0,
-        explanation: "Transcription is an error-prone step.",
-        explanationAr: "النقل خطوة معرضة للخطأ."
+        explanation: "Transcription is an error-prone step. Checking the transcribed order against the original stops copy errors from reaching the patient.",
+        explanationAr: "النقل خطوة معرضة للخطأ. التحقق من الأمر المنقول مقابل الأصلي يمنع أخطاء النسخ من الوصول إلى المريض."
       },
       {
         id: "q-L06-022-12",
@@ -5522,8 +5522,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "أعطِ ربع جرعة"
         ],
         correctIndex: 1,
-        explanation: "Holding and reporting protects the patient and the system.",
-        explanationAr: "الإيقاف والإبلاغ يحميان المريض والنظام."
+        explanation: "Holding and reporting protects the patient and the system. Reporting a tenfold error through the incident system rather than staying quiet allows the facility to fix systemic risks.",
+        explanationAr: "الإيقاف والإبلاغ يحميان المريض والنظام. الإبلاغ عن خطأ العشرة أضعاف عبر نظام الحوادث بدلاً من الصمت يسمح للمنشأة بإصلاح المخاطر النظامية."
       }
     ]
   },
@@ -5553,8 +5553,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "2.5 مل"
         ],
         correctIndex: 3,
-        explanation: "250 divided by 500 times 5 equals 2.5.",
-        explanationAr: "٢٥٠ على ٥٠٠ في ٥ تساوي ٢٫٥."
+        explanation: "250 divided by 500 times 5 equals 2.5. Dividing the ordered 250 mg by the available 500 mg and multiplying by the 5 mL volume yields 2.5 mL.",
+        explanationAr: "٢٥٠ على ٥٠٠ في ٥ تساوي ٢٫٥. قسمة 250 ملغ المطلوبة على 500 ملغ المتوفرة والضرب في حجم 5 مل ينتج عنه 2.5 مل."
       },
       {
         id: "q-L06-023-02",
@@ -5593,8 +5593,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "10 غرامات في 100 مل"
         ],
         correctIndex: 1,
-        explanation: "Percentage is grams per hundred millilitres.",
-        explanationAr: "النسبة غرامات لكل مئة مليلتر."
+        explanation: "Percentage is grams per hundred millilitres. A one per cent solution contains 1 gram of solute in every 100 mL of total solution volume.",
+        explanationAr: "النسبة غرامات لكل مئة مليلتر. المحلول بنسبة واحد بالمئة يحتوي على غرام واحد من المذاب في كل 100 مل من حجم المحلول الإجمالي."
       },
       {
         id: "q-L06-023-04",
@@ -5653,8 +5653,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "استخدام تخمين مقرب"
         ],
         correctIndex: 0,
-        explanation: "Actual and adjusted weights can change the dose greatly.",
-        explanationAr: "الوزن الفعلي والمعدل قد يغيران الجرعة كثيراً."
+        explanation: "Actual and adjusted weights can change the dose greatly. Weighing the patient and using the weight type the protocol specifies keeps the milligrams per kilogram calculation accurate.",
+        explanationAr: "الوزن الفعلي والمعدل قد يغيران الجرعة كثيراً. وزن المريض واستخدام نوع الوزن الذي يحدده البروتوكول يبقي حساب المليغرام لكل كيلوغرام دقيقاً."
       },
       {
         id: "q-L06-023-07",
@@ -5673,8 +5673,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "استخدام دواء مختلف"
         ],
         correctIndex: 1,
-        explanation: "An impossible volume signals an error somewhere.",
-        explanationAr: "حجم مستحيل يدل على خطأ في مكان ما."
+        explanation: "An impossible volume signals an error somewhere. An impossible volume means the calculation or order is flawed, which requires stopping rather than guessing.",
+        explanationAr: "حجم مستحيل يدل على خطأ في مكان ما. الحجم المستحيل يعني وجود خطأ في الحساب أو الأمر، مما يتطلب التوقف بدلاً من التخمين."
       },
       {
         id: "q-L06-023-08",
@@ -5693,8 +5693,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تقدير بالعين"
         ],
         correctIndex: 2,
-        explanation: "Household spoons vary widely in volume.",
-        explanationAr: "ملاعق المنزل تتفاوت كثيراً."
+        explanation: "Household spoons vary widely in volume. Using an oral syringe ensures precise measurement, whereas household spoons vary and cause dosing mistakes.",
+        explanationAr: "ملاعق المنزل تتفاوت كثيراً. استخدام محقنة فموية يضمن قياساً دقيقاً، بينما ملاعق المنزل تتفاوت وتسبب أخطاء في الجرعات."
       },
       {
         id: "q-L06-023-09",
@@ -5733,8 +5733,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "أخذ المتوسط بينهما"
         ],
         correctIndex: 0,
-        explanation: "A discrepancy must be resolved, never averaged.",
-        explanationAr: "التباين يجب أن يُحل لا أن يُتوسط."
+        explanation: "A discrepancy must be resolved, never averaged. A discrepancy between nurses must be recalculated together and clarified rather than averaged to prevent harm.",
+        explanationAr: "التباين يجب أن يُحل لا أن يُتوسط. يجب إعادة حساب التباين بين الممرضين معاً والتوضيح بدلاً من أخذ المتوسط لمنع الضرر."
       },
       {
         id: "q-L06-023-11",
@@ -5753,8 +5753,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعطاؤها والمراقبة"
         ],
         correctIndex: 1,
-        explanation: "Maximum limits are safety boundaries.",
-        explanationAr: "الحدود القصوى حدود سلامة."
+        explanation: "Maximum limits are safety boundaries. Holding the dose and contacting the prescriber prevents toxicity when the order exceeds safe reference limits.",
+        explanationAr: "الحدود القصوى حدود سلامة. حجب الجرعة والاتصال بالطبيب الواصف يمنع السمية عندما يتجاوز الأمر حدود المرجع الآمنة."
       },
       {
         id: "q-L06-023-12",
@@ -5773,8 +5773,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "استخدام الآلة الحاسبة فقط"
         ],
         correctIndex: 2,
-        explanation: "Zero discipline removes a common fatal error.",
-        explanationAr: "ضبط الأصفار يزيل خطأً قاتلاً شائعاً."
+        explanation: "Zero discipline removes a common fatal error. Writing a leading zero such as 0.5 mg prevents it from being read as 5 mg, which stops a tenfold overdose.",
+        explanationAr: "ضبط الأصفار يزيل خطأً قاتلاً شائعاً. كتابة صفر البداية مثل 0.5 ملغ يمنع قراءته كـ 5 ملغ، مما يوقف جرعة زائدة بعشرة أضعاف."
       }
     ]
   },
@@ -5804,8 +5804,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "250 مل في الساعة"
         ],
         correctIndex: 0,
-        explanation: "Volume divided by hours gives the hourly rate.",
-        explanationAr: "نقسم الحجم الكلي على عدد الساعات لنحصل على المعدل."
+        explanation: "Volume divided by hours gives the hourly rate. Dividing the total 500 mL volume by 4 hours gives the exact infusion pump rate of 125 mL per hour.",
+        explanationAr: "نقسم الحجم الكلي على عدد الساعات لنحصل على المعدل. قسمة حجم 500 مل الكلي على 4 ساعات تعطي معدل مضخة التسريب الدقيق البالغ 125 مل في الساعة."
       },
       {
         id: "q-L06-024-02",
@@ -5824,8 +5824,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "15 قطرة لكل مل"
         ],
         correctIndex: 1,
-        explanation: "That is why it is used for small volumes.",
-        explanationAr: "لهذا تُستخدم للأحجام الصغيرة."
+        explanation: "That is why it is used for small volumes. Because a macro set delivers fifteen or twenty drops per millilitre, a micro set is chosen for precision when infusing small volumes.",
+        explanationAr: "لهذا تُستخدم للأحجام الصغيرة. لأن المجموعة الكبيرة تعطي خمس عشرة أو عشرين قطرة لكل مل، تُختار المجموعة الدقيقة للدقة عند تسريب أحجام صغيرة."
       },
       {
         id: "q-L06-024-03",
@@ -5844,8 +5844,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "حجم صغير"
         ],
         correctIndex: 2,
-        explanation: "Rapid delivery overwhelms circulation.",
-        explanationAr: "الإيصال السريع يرهق الدورة."
+        explanation: "Rapid delivery overwhelms circulation. An infusion running too fast floods the vascular system with a high concentration, which causes speed shock rather than a slow reaction.",
+        explanationAr: "الإيصال السريع يرهق الدورة. التسريب السريع جداً يغرق الدورة الدموية بتركيز عالٍ، مما يسبب صدمة السرعة بدلاً من تفاعل بطيء."
       },
       {
         id: "q-L06-024-04",
@@ -5864,8 +5864,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ألم، وتورم، وبرودة في الموقع"
         ],
         correctIndex: 3,
-        explanation: "Fluid is entering tissue, not the vein.",
-        explanationAr: "السائل يدخل النسيج لا الوريد."
+        explanation: "Fluid is entering tissue, not the vein. Infusion pain, swelling and coolness at the site occur because the fluid enters surrounding tissue rather than staying inside the vein.",
+        explanationAr: "السائل يدخل النسيج لا الوريد. يحدث ألم التسريب والتورم والبرودة في الموقع لأن السائل يدخل النسيج المحيط بدلاً من البقاء داخل الوريد."
       },
       {
         id: "q-L06-024-05",
@@ -5904,8 +5904,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعطاء جرعة تحميلية"
         ],
         correctIndex: 1,
-        explanation: "Catching up without an order can overload the patient.",
-        explanationAr: "اللحاق بلا أمر قد يفرط حمل المريض."
+        explanation: "Catching up without an order can overload the patient. The nurse should continue at the prescribed rate and report the delay, because doubling the infusion rate can cause circulatory overload.",
+        explanationAr: "اللحاق بلا أمر قد يفرط حمل المريض. يجب على الممرض الاستمرار بالمعدل الموصوف والإبلاغ عن التأخير، لأن مضاعفة معدل التسريب قد تسبب فرط حمل دوراني."
       },
       {
         id: "q-L06-024-07",
@@ -5924,8 +5924,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مريض مصاب باكزيما خفيفة"
         ],
         correctIndex: 2,
-        explanation: "Impaired cardiac reserve limits tolerance.",
-        explanationAr: "ضعف احتياطي القلب يحد التحمل."
+        explanation: "Impaired cardiac reserve limits tolerance. A patient with heart failure needs the closest watch because impaired cardiac reserve cannot handle extra fluid without failing.",
+        explanationAr: "ضعف احتياطي القلب يحد التحمل. مريض مصاب بفشل قلبي يحتاج أدق مراقبة لأن ضعف احتياطي القلب لا يتحمل سائلاً إضافياً دون قصور."
       },
       {
         id: "q-L06-024-08",
@@ -5944,8 +5944,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إجراء تحقق مزدوج مستقل للمعدل والتركيز"
         ],
         correctIndex: 3,
-        explanation: "Independent checking is the standard safeguard.",
-        explanationAr: "التحقق المستقل هو الضمانة المعتادة."
+        explanation: "Independent checking is the standard safeguard. When a high-alert drug is used, an independent double check of the rate and concentration prevents calculation errors before infusion.",
+        explanationAr: "التحقق المستقل هو الضمانة المعتادة. عند استخدام دواء عالي الخطورة، يمنع التحقق المزدوج المستقل للمعدل والتركيز أخطاء الحساب قبل التسريب."
       },
       {
         id: "q-L06-024-09",
@@ -5964,8 +5964,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "وضع حرارة فقط"
         ],
         correctIndex: 0,
-        explanation: "Tissue damage can be severe and rapid.",
-        explanationAr: "تلف النسيج قد يكون شديداً وسريعاً."
+        explanation: "Tissue damage can be severe and rapid. Stopping the infusion and escalating for antidote and review is vital because a vesicant drug causes rapid and severe tissue necrosis.",
+        explanationAr: "تلف النسيج قد يكون شديداً وسريعاً. إيقاف التسريب والتصعيد للحصول على الترياق والمراجعة أمران حيويان لأن الدواء المحرق للأنسجة يسبب نخراً نسيجياً سريعاً وشديداً."
       },
       {
         id: "q-L06-024-10",
@@ -5984,8 +5984,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعادة تشغيل المضخة فقط"
         ],
         correctIndex: 1,
-        explanation: "A silent drift is a real error needing investigation.",
-        explanationAr: "الانحراف الصامت خطأ حقيقي يحتاج تحقيقاً."
+        explanation: "A silent drift is a real error needing investigation. The nurse must check the line, the site and the pump, then report the discrepancy because a lower volume indicates a delivery error.",
+        explanationAr: "الانحراف الصامت خطأ حقيقي يحتاج تحقيقاً. يجب على الممرض فحص الخط والموقع والمضخة ثم الإبلاغ عن التباين لأن الحجم الأقل يشير إلى خطأ في الإيصال."
       },
       {
         id: "q-L06-024-11",
@@ -6004,8 +6004,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "لا حاجة لمجموعة"
         ],
         correctIndex: 2,
-        explanation: "Short volumes need accurate delivery.",
-        explanationAr: "الأحجام القصيرة تحتاج إيصالاً دقيقاً."
+        explanation: "Short volumes need accurate delivery. Short volumes like one hundred millilitres over thirty minutes need a pump or micro set so the infusion remains accurate and safe.",
+        explanationAr: "الأحجام القصيرة تحتاج إيصالاً دقيقاً. الأحجام القصيرة مثل مائة مل خلال ثلاثين دقيقة تحتاج مضخة أو مجموعة دقيقة ليبقى التسريب دقيقاً وآمناً."
       },
       {
         id: "q-L06-024-12",
@@ -6024,8 +6024,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مقارنة معدل المضخة المُبرمج مع الأمر المكتوب قبل البدء"
         ],
         correctIndex: 3,
-        explanation: "The order is the reference for the programme.",
-        explanationAr: "الأمر هو المرجع للبرمجة."
+        explanation: "The order is the reference for the programme. Comparing the programmed pump rate with the written order before starting prevents wrong-rate errors rather than relying on memory.",
+        explanationAr: "الأمر هو المرجع للبرمجة. مقارنة معدل المضخة المُبرمج مع الأمر المكتوب قبل البدء تمنع أخطاء المعدل بدلاً من الاعتماد على الذاكرة."
       }
     ]
   },
@@ -6055,8 +6055,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مساحة الجسم فقط"
         ],
         correctIndex: 1,
-        explanation: "Weight-based dosing is the standard approach.",
-        explanationAr: "الجرعة على الوزن هي النهج المعتاد."
+        explanation: "Weight-based dosing is the standard approach. Body weight in kilograms is the standard basis for dosing because paediatric organ maturity and clearance correlate directly with mass.",
+        explanationAr: "الجرعة على الوزن هي النهج المعتاد. وزن الجسم بالكيلوغرامات هو الأساس المعياري للجرعة لأن نضج الأعضاء لدى الأطفال وتصفيتها يرتبطان ارتباطاً مباشراً بالكتلة."
       },
       {
         id: "q-L06-025-02",
@@ -6075,8 +6075,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الأطفال يستقلبون أسرع من البالغين في كل حالة"
         ],
         correctIndex: 2,
-        explanation: "Small differences are large relative doses.",
-        explanationAr: "الفروق الصغيرة جرعات نسبية كبيرة."
+        explanation: "Small differences are large relative doses. A tenfold error is dangerous in a child because the therapeutic margin is narrow, so small calculation flaws lead to toxicity.",
+        explanationAr: "الفروق الصغيرة جرعات نسبية كبيرة. خطأ عشرة أضعاف خطير عند الطفل لأن هامش العلاج ضيق، لذا تقود عيوب الحساب الصغيرة إلى التسمم."
       },
       {
         id: "q-L06-025-03",
@@ -6095,8 +6095,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "محقنة فموية"
         ],
         correctIndex: 3,
-        explanation: "Household spoons vary too much to be accurate.",
-        explanationAr: "ملاعق المنزل تتفاوت كثيراً فلا تكون دقيقة."
+        explanation: "Household spoons vary too much to be accurate. An oral syringe must be used for liquid delivery rather than a household spoon, which varies too much in capacity to be safe.",
+        explanationAr: "ملاعق المنزل تتفاوت كثيراً فلا تكون دقيقة. يجب استخدام محقنة فموية لإيصال السائل بدلاً من ملعقة منزلية تتفاوت كثيراً في السعة بحيث تكون غير آمنة."
       },
       {
         id: "q-L06-025-04",
@@ -6115,8 +6115,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "التخفيف بالنصف دائماً"
         ],
         correctIndex: 0,
-        explanation: "Strength on the label is the calculation basis.",
-        explanationAr: "القوة على الملصق هي أساس الحساب."
+        explanation: "Strength on the label is the calculation basis. Because paediatric liquids have multiple concentrations, the nurse must check the strength on the actual container before calculating.",
+        explanationAr: "القوة على الملصق هي أساس الحساب. لأن المستحضرات السائلة للأطفال لها تراكيز متعددة، يجب على الممرض التحقق من التركيز على العبوة الفعلية قبل الحساب."
       },
       {
         id: "q-L06-025-05",
@@ -6135,8 +6135,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تخطي الجرعة"
         ],
         correctIndex: 1,
-        explanation: "Forcing risks aspiration and harms trust.",
-        explanationAr: "الإجبار يخاطر بالشفط ويضر الثقة."
+        explanation: "Forcing risks aspiration and harms trust. Giving small amounts slowly to the side of the mouth with gentle holding prevents aspiration rather than forcing a large volume.",
+        explanationAr: "الإجبار يخاطر بالشفط ويضر الثقة. إعطاء كميات صغيرة ببطء إلى جانب الفم مع التثبيت اللطيف يمنع الشفط بدلاً من إجبار حجم كبير."
       },
       {
         id: "q-L06-025-06",
@@ -6155,8 +6155,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعطاؤه بدون تخفيف"
         ],
         correctIndex: 2,
-        explanation: "A volume that small cannot be measured safely.",
-        explanationAr: "هذا الحجم الصغير لا يُقاس بأمان."
+        explanation: "A volume that small cannot be measured safely. A calculated volume of point zero five millilitres cannot be measured safely, so the nurse must ask for a more dilute preparation.",
+        explanationAr: "هذا الحجم الصغير لا يُقاس بأمان. حجم محسوب قدره 0.05 مل لا يمكن قياسه بأمان، لذا يجب على الممرض طلب مستحضر أكثر تخفيفاً."
       },
       {
         id: "q-L06-025-07",
@@ -6175,8 +6175,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "قد لا ينتهي الطفل منه، لذا تكون الجرعة غير معروفة"
         ],
         correctIndex: 3,
-        explanation: "An unfinished bottle means an unknown dose.",
-        explanationAr: "قنينة غير مكتملة تعني جرعة مجهولة."
+        explanation: "An unfinished bottle means an unknown dose. Medicine should never be added to a full feed bottle because the child may not finish it, leaving an unknown fraction of the dose.",
+        explanationAr: "قنينة غير مكتملة تعني جرعة مجهولة. يجب عدم إضافة الدواء أبداً إلى قنينة حليب كاملة لأن الطفل قد لا ينهيها، فيبقى جزء مجهول من الجرعة."
       },
       {
         id: "q-L06-025-08",
@@ -6195,8 +6195,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "شفهي فقط"
         ],
         correctIndex: 0,
-        explanation: "Written specific advice prevents errors at home.",
-        explanationAr: "النصيحة المكتوبة المحددة تمنع أخطاء المنزل."
+        explanation: "Written specific advice prevents errors at home. Parent teaching about a missed dose should be specific for that medicine and written down so families avoid accidental double dosing.",
+        explanationAr: "النصيحة المكتوبة المحددة تمنع أخطاء المنزل. تعليم الوالدين عن الجرعة الفائتة يجب أن يكون محدداً لذلك الدواء ومكتوباً لكي تتجنب العائلات الجرعة المزدوجة العرضية."
       },
       {
         id: "q-L06-025-09",
@@ -6215,8 +6215,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "وقت الزيارة"
         ],
         correctIndex: 1,
-        explanation: "Choking risk depends on swallowing ability.",
-        explanationAr: "خطر الاختناق يعتمد على القدرة على البلع."
+        explanation: "Choking risk depends on swallowing ability. Before giving a tablet to a child, the nurse should assess the ability to swallow because a solid pill creates a severe choking risk.",
+        explanationAr: "خطر الاختناق يعتمد على القدرة على البلع. قبل إعطاء قرص لطفل، يجب على الممرض تقييم القدرة على البلع لأن الحبة الصلبة تخلق خطر اختناق شديداً."
       },
       {
         id: "q-L06-025-10",
@@ -6235,8 +6235,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "120 ملغ"
         ],
         correctIndex: 2,
-        explanation: "Five times twelve equals sixty milligrams.",
-        explanationAr: "خمسة في اثني عشر تساوي ستين ملغ."
+        explanation: "Five times twelve equals sixty milligrams. Multiplying 12 kilograms by 5 milligrams per kilogram gives 60 milligrams as the weight-based dose for this child.",
+        explanationAr: "خمسة في اثني عشر تساوي ستين ملغ. ضرب 12 كيلوغراماً في 5 مليغرامات لكل كيلوغرام يعطي 60 مليغراماً كجرعة قائمة على الوزن لهذا الطفل."
       },
       {
         id: "q-L06-025-11",
@@ -6255,8 +6255,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "استخدام حد البالغ الأقصى كحد أعلى والتوضيح مع الطبيب المعالج"
         ],
         correctIndex: 3,
-        explanation: "The maximum is a ceiling that is never exceeded.",
-        explanationAr: "الحد الأقصى سقف لا يُتجاوز."
+        explanation: "The maximum is a ceiling that is never exceeded. If a calculated paediatric dose exceeds the adult maximum, the nurse should use the adult maximum as a ceiling and clarify with the prescriber.",
+        explanationAr: "الحد الأقصى سقف لا يُتجاوز. إذا تجاوزت الجرعة الطفلية المحسوبة حد البالغ الأقصى، يجب على الممرض استخدام الحد الأقصى كحد أعلى والتوضيح مع الطبيب الواصف."
       },
       {
         id: "q-L06-025-12",
@@ -6275,8 +6275,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "المراجعة الفردية لتوفير الوقت"
         ],
         correctIndex: 0,
-        explanation: "Layers of verification catch the errors that matter.",
-        explanationAr: "طبقات التحقق تلتقط الأخطاء المهمة."
+        explanation: "Layers of verification catch the errors that matter. Combining weight in kilograms, actual concentration, independent double check and a reference range check prevents paediatric errors.",
+        explanationAr: "طبقات التحقق تلتقط الأخطاء المهمة. الجمع بين الوزن بالكيلوغرامات والتركيز الفعلي والمراجعة المزدوجة المستقلة والتحقق من النطاق المرجعي يمنع أخطاء الأطفال."
       }
     ]
   },
@@ -6306,8 +6306,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "المريض كبير السن"
         ],
         correctIndex: 2,
-        explanation: "Swallowing and absorption must work for oral drugs.",
-        explanationAr: "يجب أن يعمل البلع والامتصاص للدواء الفموي."
+        explanation: "Swallowing and absorption must work for oral drugs. The oral route is unsuitable when the patient is vomiting or unconscious because swallowing failure leads straight to airway aspiration.",
+        explanationAr: "يجب أن يعمل البلع والامتصاص للدواء الفموي. المسار الفموي غير مناسب عندما يتقيأ المريض أو يكون فاقد الوعي لأن فشل البلع يؤدي مباشرة إلى شفط مجرى الهواء."
       },
       {
         id: "q-L06-026-02",
@@ -6326,8 +6326,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إطلاق الجرعة بأكملها مرة واحدة"
         ],
         correctIndex: 3,
-        explanation: "The release mechanism is destroyed.",
-        explanationAr: "آلية الإطلاق البطيء تُهدم فتخرج الجرعة كلها معاً."
+        explanation: "The release mechanism is destroyed. Crushing a modified-release tablet destroys its slow-release mechanism, which releases the whole dose at once and raises toxicity risk.",
+        explanationAr: "آلية الإطلاق البطيء تُهدم فتخرج الجرعة كلها معاً. سحق قرص ممتد المفعول يدمر آلية الإطلاق البطيء، مما يطلق جرعة الدواء بأكملها مرة واحدة ويرفع خطر السمية."
       },
       {
         id: "q-L06-026-03",
@@ -6366,8 +6366,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "المرهم المالح"
         ],
         correctIndex: 1,
-        explanation: "Calcium reduces absorption of some antibiotics.",
-        explanationAr: "الكالسيوم يقلل امتصاص بعض المضادات."
+        explanation: "Calcium reduces absorption of some antibiotics. Calcium in dairy forms insoluble complexes with tetracyclines and quinolones, reducing gut absorption.",
+        explanationAr: "الكالسيوم يقلل امتصاص بعض المضادات. الكالسيوم يكون مركبات غير قابلة للذوبان مع التتراسيكلين والكينولون، مما يقلل امتصاص الأمعاء."
       },
       {
         id: "q-L06-026-05",
@@ -6406,8 +6406,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "البلإبلاغ عن ذلك والتوضيح بدلاً من تكرار الجرعة"
         ],
         correctIndex: 3,
-        explanation: "Absorption is unknown, so repeating is unsafe.",
-        explanationAr: "الامتصاص مجهول فالإعادة غير آمنة."
+        explanation: "Absorption is unknown, so repeating is unsafe. Reporting allows prescriber to assess absorption and adjust, avoiding potential toxicity from redosing.",
+        explanationAr: "الامتصاص مجهول فالإعادة غير آمنة. الإبلاغ يسمح للطبيب بتقييم الامتصاص والتعديل، مما يتجنب السمية المحتملة من إعادة الجرعة."
       },
       {
         id: "q-L06-026-07",
@@ -6426,8 +6426,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يغير الدواء"
         ],
         correctIndex: 0,
-        explanation: "Bedside leaving bypasses verification.",
-        explanationAr: "الترك عند السرير يتجاوز التحقق."
+        explanation: "Bedside leaving bypasses verification. Bedside storage bypasses the verification step, increasing risk of wrong patient or dose errors.",
+        explanationAr: "الترك عند السرير يتجاوز التحقق. التخزين عند السرير يتجاوز خطوة التحقق، مما يزيد خطر الخطأ في المريض أو الجرعة."
       },
       {
         id: "q-L06-026-08",
@@ -6446,8 +6446,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الأنسولين فقط"
         ],
         correctIndex: 1,
-        explanation: "It alters drug metabolism for certain medicines.",
-        explanationAr: "يغير استقلاب أدوية معينة."
+        explanation: "It alters drug metabolism for certain medicines. Grapefruit juice inhibits CYP3A4 enzyme affecting cardiac drug levels.",
+        explanationAr: "يغير استقلاب أدوية معينة. يثبط عصير الجريب فروت إنزيم CYP3A4 مما يؤثر على مستويات أدوية القلب."
       },
       {
         id: "q-L06-026-09",
@@ -6466,8 +6466,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مضاعفة الجرعات"
         ],
         correctIndex: 2,
-        explanation: "Consistency keeps the effect predictable.",
-        explanationAr: "الثبات يجعل الأثر متوقعاً."
+        explanation: "Consistency keeps the effect predictable. A sudden increase in vitamin K intake lowers the INR, while stopping greens raises it, so steady intake keeps the dose predictable.",
+        explanationAr: "الثبات يجعل الأثر متوقعاً. الزيادة المفاجئة في تناول فيتامين ك تخفض النسبة المعيارية، وترك الخضروات يرفعها، لذا يبقي الثبات الجرعة قابلة للتنبؤ."
       },
       {
         id: "q-L06-026-10",
@@ -6506,8 +6506,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مريض يعاني من ندبة ملتئمة"
         ],
         correctIndex: 0,
-        explanation: "An obstruction blocks absorption and risks harm.",
-        explanationAr: "الانسداد يمنع الامتصاص ويخاطر بالضرر."
+        explanation: "An obstruction blocks absorption and risks harm. Bowel obstruction impairs medication passage through the digestive tract.",
+        explanationAr: "الانسداد يمنع الامتصاص ويخاطر بالضرر. انسداد الأمعاء يعيق مرور الدواء عبر الجهاز الهضمي."
       },
       {
         id: "q-L06-026-12",
@@ -6557,8 +6557,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "أن الخط سالك وفي الوريد"
         ],
         correctIndex: 3,
-        explanation: "Patency and position prevent infiltration.",
-        explanationAr: "السلامة والموضع يمنعان التسلل."
+        explanation: "Patency and position prevent infiltration. A patent line ensures medication reaches the bloodstream effectively.",
+        explanationAr: "السلامة والموضع يمنعان التسلل. الخط السليم يضمن وصول الدواء إلى مجرى الدم بفعالية."
       },
       {
         id: "q-L06-027-02",
@@ -6577,8 +6577,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "حواجز السرير"
         ],
         correctIndex: 0,
-        explanation: "Aseptic care at the hub is essential.",
-        explanationAr: "العناية المعقمة عند الفتحة ضرورية."
+        explanation: "Aseptic care at the hub is essential. The hub is a critical site for microbial entry if not sterilized.",
+        explanationAr: "العناية المعقمة عند الفتحة ضرورية. محور القسطرة موقع حاسم لدخول الميكروبات إلى مجرى الدم إذا لم يُطهّر قبل كل استخدام."
       },
       {
         id: "q-L06-027-03",
@@ -6597,8 +6597,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "طفح جلدي على الجذع"
         ],
         correctIndex: 1,
-        explanation: "Inflammation follows the vein course.",
-        explanationAr: "الالتهاب يتبع مسار الوريد."
+        explanation: "Inflammation follows the vein course. Phlebitis symptoms reflect localized vein inflammation from irritation.",
+        explanationAr: "الالتهاب يتبع مسار الوريد. أعراض التهاب الوريد تعكس التهاباً موضعياً بسبب التهيج."
       },
       {
         id: "q-L06-027-04",
@@ -6637,8 +6637,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "التخفيف حسب متطلبات المنتج وإعطاؤه بالمعدل الموصوف"
         ],
         correctIndex: 3,
-        explanation: "Undiluted administration can damage veins and tissue.",
-        explanationAr: "الإعطاء غير المخفف قد يتلف الأوردة والنسيج."
+        explanation: "Undiluted administration can damage veins and tissue. Dilution lowers the concentration touching the vein wall, and the prescribed rate limits how fast the drug reaches the circulation.",
+        explanationAr: "الإعطاء غير المخفف قد يتلف الأوردة والنسيج. التخفيف يقلل التركيز الملامس لجدار الوريد، والمعدل الموصوف يحدد سرعة وصول الدواء إلى الدورة الدموية."
       },
       {
         id: "q-L06-027-06",
@@ -6657,8 +6657,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعطاؤهما معاً دائماً"
         ],
         correctIndex: 0,
-        explanation: "Incompatibility can form harmful precipitates.",
-        explanationAr: "عدم التوافق قد يُكوّن رواسب ضارة."
+        explanation: "Incompatibility can form harmful precipitates. Incompatible drugs can precipitate inside the line, blocking it or sending particles into the patient, so compatibility is checked first.",
+        explanationAr: "عدم التوافق قد يُكوّن رواسب ضارة. الأدوية غير المتوافقة قد تترسب داخل الخط فتسده أو ترسل جسيمات إلى المريض، لذا يُتحقق من التوافق أولاً."
       },
       {
         id: "q-L06-027-07",
@@ -6677,8 +6677,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تجاهله"
         ],
         correctIndex: 1,
-        explanation: "These are infiltration signs needing prompt action.",
-        explanationAr: "هذه علامات تسلل تحتاج إجراءً عاجلاً."
+        explanation: "These are infiltration signs needing prompt action. Cool swelling means fluid is leaking into tissue instead of the vein, so the infusion stops before more volume collects there.",
+        explanationAr: "هذه علامات تسلل تحتاج إجراءً عاجلاً. التورم البارد يعني تسرب السائل إلى النسيج بدلاً من الوريد، لذا يوقف التسريب قبل تجمع مزيد من الحجم هناك."
       },
       {
         id: "q-L06-027-08",
@@ -6697,8 +6697,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ماء عقيم للري"
         ],
         correctIndex: 2,
-        explanation: "Rapid infusion causes flushing and harm.",
-        explanationAr: "التسريب السريع يسبب احمراراً وضرراً."
+        explanation: "Rapid infusion causes flushing and harm. Vancomycin infused too fast releases histamine and causes flushing of the face and neck, so its rate has a strict maximum.",
+        explanationAr: "التسريب السريع يسبب احمراراً وضرراً. تسريب الفانكومايسين بسرعة زائدة يطلق الهيستامين ويسبب احمرار الوجه والرقبة، لذا لمعدله حد أقصى صارم."
       },
       {
         id: "q-L06-027-09",
@@ -6717,8 +6717,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إيقاف التسريب، التقييم والتصعيد"
         ],
         correctIndex: 3,
-        explanation: "A reaction or infection needs immediate assessment.",
-        explanationAr: "التفاعل أو العدوى يحتاج تقييماً فورياً."
+        explanation: "A reaction or infection needs immediate assessment. Fever and chills during an infusion may signal a drug reaction or line infection, so the infusion stops while the patient is assessed.",
+        explanationAr: "التفاعل أو العدوى يحتاج تقييماً فورياً. الحمى والقشعريرة أثناء التسريب قد تشيران إلى تفاعل دوائي أو عدوى في الخط، لذا يوقف التسريب أثناء تقييم المريض."
       },
       {
         id: "q-L06-027-10",
@@ -6737,8 +6737,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الاستمرار بمعدل بطيء"
         ],
         correctIndex: 0,
-        explanation: "Protocol driven management limits tissue loss.",
-        explanationAr: "الإدارة وفق البروتوكول تحد من فقد النسيج."
+        explanation: "Protocol driven management limits tissue loss. A vesicant outside the vein destroys surrounding tissue, so stopping early and following the protocol limits the area injured.",
+        explanationAr: "الإدارة وفق البروتوكول تحد من فقد النسيج. الدواء المحرق خارج الوريد يدمر النسيج المحيط، لذا يحد الإيقاف المبكر واتباع البروتوكول من مساحة الإصابة."
       },
       {
         id: "q-L06-027-11",
@@ -6757,8 +6757,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "غسلها بقوة أكبر"
         ],
         correctIndex: 1,
-        explanation: "A red streak suggests phlebitis needing removal.",
-        explanationAr: "الخط الأحمر يوحي بالتهاب وريد يحتاج الإزالة."
+        explanation: "A red streak suggests phlebitis needing removal. Bacterial migration along the cannula track causes systemic risk.",
+        explanationAr: "الخط الأحمر يوحي بالتهاب وريد يحتاج الإزالة. هجرة البكتيريا على طول مسار القسطرة تسبب خطراً جهازياً."
       },
       {
         id: "q-L06-027-12",
@@ -6777,8 +6777,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الفحص الفردي تحت ضغط الوقت"
         ],
         correctIndex: 2,
-        explanation: "Programmed and checked delivery is the strongest barrier.",
-        explanationAr: "الإيصال المبرمج والمتحقق أقوى حاجز."
+        explanation: "Programmed and checked delivery is the strongest barrier. Independent double-checks reduce high-alert drug administration errors.",
+        explanationAr: "الإيصال المبرمج والمتحقق أقوى حاجز. التحقق المزدوج المستقل يقلل أخطاء إعطاء الأدوية عالية الخطورة."
       }
     ]
   },
@@ -6828,8 +6828,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يحمل حجماً كبيراً"
         ],
         correctIndex: 1,
-        explanation: "Steady absorption matches insulin needs.",
-        explanationAr: "الامتصاص الثابت يناسب حاجة الأنسولين."
+        explanation: "Steady absorption matches insulin needs. Subcutaneous tissue provides a depot for gradual insulin release.",
+        explanationAr: "الامتصاص الثابت يناسب حاجة الأنسولين. النسيج تحت الجلد يوفر مخزناً لإطلاق الأنسولين التدريجي."
       },
       {
         id: "q-L06-028-03",
@@ -6848,8 +6848,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تجنب تنظيف الجلد"
         ],
         correctIndex: 2,
-        explanation: "It prevents leakage back along the track.",
-        explanationAr: "تمنع التسرب عبر المسار."
+        explanation: "It prevents leakage back along the track. Z-track displaces tissue, trapping irritant drugs within muscle.",
+        explanationAr: "تمنع التسرب عبر المسار. إزاحة الجلد بطريقة Z-track تحبس الدواء المهيج داخل العضلة وتمنع تسربه إلى الأنسجة السطحية."
       },
       {
         id: "q-L06-028-04",
@@ -6868,8 +6868,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "وضعها في حاوية الأدوات الحادة عند نقطة الاستخدام دون إعادة الغطاء"
         ],
         correctIndex: 3,
-        explanation: "Recapping causes needlestick injuries.",
-        explanationAr: "إعادة التغطية تسبب إصابات الإبر."
+        explanation: "Recapping causes needlestick injuries. Immediate disposal without recapping removes the exposed sharp, which is where needlestick injuries happen.",
+        explanationAr: "إعادة التغطية تسبب إصابات الإبر. التخلص الفوري دون إعادة تغطية الإبرة يزيل الأداة الحادة المكشوفة، وهي موضع حدوث إصابات وخز الإبر."
       },
       {
         id: "q-L06-028-05",
@@ -6888,8 +6888,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الحقن في العضل"
         ],
         correctIndex: 0,
-        explanation: "Massage and aspiration increase bruising.",
-        explanationAr: "التدليك والشفط يزيدان الكدمات."
+        explanation: "Massage and aspiration increase bruising. Heparin increases bleeding risk, so pressure limits hematoma formation.",
+        explanationAr: "التدليك والشفط يزيدان الكدمات. الهيبارين يزيد خطر النزيف، لذا يحد الضغط من تكوين الورم الدموي."
       },
       {
         id: "q-L06-028-06",
@@ -6908,8 +6908,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تجاهله"
         ],
         correctIndex: 1,
-        explanation: "Nerve injury needs assessment and reporting.",
-        explanationAr: "إصابة العصب تحتاج تقييماً وإبلاغاً."
+        explanation: "Nerve injury needs assessment and reporting. Numbness may indicate nerve compression or direct injury from needle placement.",
+        explanationAr: "إصابة العصب تحتاج تقييماً وإبلاغاً. الخدر قد يشير إلى ضغط العصب أو إصابة مباشرة من وضع الإبرة."
       },
       {
         id: "q-L06-028-07",
@@ -6928,8 +6928,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يقلل التكلفة"
         ],
         correctIndex: 2,
-        explanation: "Depth determines which tissue absorbs the drug.",
-        explanationAr: "العمق يحدد النسيج الذي يمتص الدواء."
+        explanation: "Depth determines which tissue absorbs the drug. Short needles in obese patients risk subcutaneous instead of intramuscular delivery.",
+        explanationAr: "العمق يحدد النسيج الذي يمتص الدواء. الإبر القصيرة لدى المرضى البدينين تخاطر بالإعطاء تحت الجلد بدلاً من العضل."
       },
       {
         id: "q-L06-028-08",
@@ -6948,8 +6948,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تناوب المواقع وتوثيق الموقع"
         ],
         correctIndex: 3,
-        explanation: "Rotation prevents fat changes and erratic absorption.",
-        explanationAr: "التدوير يمنع تغيرات الدهن والامتصاص غير المتوقع."
+        explanation: "Rotation prevents fat changes and erratic absorption. Documenting sites ensures systematic rotation and prevents lipodystrophy.",
+        explanationAr: "التدوير يمنع تغيرات الدهن والامتصاص غير المتوقع. توثيق المواقع يضمن التدوير المنهجي ويمنع تشوه الدهون."
       },
       {
         id: "q-L06-028-09",
@@ -6968,8 +6968,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ندبة باهتة"
         ],
         correctIndex: 0,
-        explanation: "Spreading inflammation with fever needs review.",
-        explanationAr: "التهاب منتشر مع حمى يحتاج مراجعة."
+        explanation: "Spreading inflammation with fever needs review. Fever with local signs indicates systemic infection risk from injection.",
+        explanationAr: "التهاب منتشر مع حمى يحتاج مراجعة. الحمى مع العلامات الموضعية تشير إلى خطر عدوى جهازية من الحقن."
       },
       {
         id: "q-L06-028-10",
@@ -6988,8 +6988,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تقسيمها على أربعة مواقع"
         ],
         correctIndex: 1,
-        explanation: "Depth and site must fit the patient and volume.",
-        explanationAr: "العمق والموضع يجب أن يناسبا المريض والحجم."
+        explanation: "Depth and site must fit the patient and volume. Longer needles ensure drug deposition in deep muscle, not fascia.",
+        explanationAr: "العمق والموضع يجب أن يناسبا المريض والحجم. الإبر الأطول تضمن ترسب الدواء في العضلة العميقة لا في اللفافة أو الدهون."
       },
       {
         id: "q-L06-028-11",
@@ -7008,8 +7008,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الطمأنة فقط"
         ],
         correctIndex: 2,
-        explanation: "Haematoma or abscess may be developing.",
-        explanationAr: "قد يتكون ورم دموي أو خراج."
+        explanation: "Haematoma or abscess may be developing. Pain and swelling hours later may signal a developing haematoma or abscess, so the site needs assessment and review.",
+        explanationAr: "قد يتكون ورم دموي أو خراج. الألم والتورم بعد ساعات قد يشيران إلى ورم دموي أو خراج نامٍ، لذا يحتاج الموقع إلى تقييم ومراجعة."
       },
       {
         id: "q-L06-028-12",
@@ -7028,8 +7028,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "استخدام الأجهزة المصممة للسلامة والتخلص الفوري"
         ],
         correctIndex: 3,
-        explanation: "Immediate disposal removes the exposure.",
-        explanationAr: "التخلص الفوري يزيل التعرض."
+        explanation: "Immediate disposal removes the exposure. Safety-engineered devices have built-in shields to cover needles after use.",
+        explanationAr: "التخلص الفوري يزيل التعرض. الأجهزة الآمنة تحتوي على دروع مدمجة لتغطية الإبر بعد الاستخدام."
       }
     ]
   },
@@ -7059,8 +7059,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "القناة الدمعية مباشرة"
         ],
         correctIndex: 1,
-        explanation: "The cornea is sensitive and easily damaged.",
-        explanationAr: "القرنية حساسة وسهلة التلف."
+        explanation: "The cornea is sensitive and easily damaged. The lower sac allows the drops to spread evenly without direct corneal contact.",
+        explanationAr: "القرنية حساسة وسهلة التلف. الكيس الملتحمي السفلي يسمح بانتشار القطرات بشكل متساوٍ دون ملامسة القرنية."
       },
       {
         id: "q-L06-029-02",
@@ -7079,8 +7079,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تاريخ الانتهاء"
         ],
         correctIndex: 2,
-        explanation: "It limits drainage into the nose and throat.",
-        explanationAr: "يحد من الصرف إلى الأنف والحلق."
+        explanation: "It limits drainage into the nose and throat. Pressing the punctum closes the nasolacrimal duct, reducing systemic drug entry.",
+        explanationAr: "يحد من الصرف إلى الأنف والحلق. الضغط على النقطة الدمعية يغلق القناة الدمعية الأنفية، مما يقلل دخول الدواء إلى الدورة الجهازية."
       },
       {
         id: "q-L06-029-03",
@@ -7099,8 +7099,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الدوخة"
         ],
         correctIndex: 3,
-        explanation: "The vestibular apparatus reacts to temperature.",
-        explanationAr: "الجهاز الدهليزي يتفاعل مع الحرارة."
+        explanation: "The vestibular apparatus reacts to temperature. Cold drops stimulate the inner ear, triggering dizziness via the vestibular system.",
+        explanationAr: "الجهاز الدهليزي يتفاعل مع الحرارة. القطرات الباردة تحفز الأذن الداخلية، مما يسبب الدوار عبر الجهاز الدهليزي."
       },
       {
         id: "q-L06-029-04",
@@ -7119,8 +7119,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "طفح جلدي فقط"
         ],
         correctIndex: 0,
-        explanation: "Two patches mean twice the delivery.",
-        explanationAr: "لاصقتان تعني ضعف الإيصال."
+        explanation: "Two patches mean twice the delivery. A double dose increases the risk of systemic toxicity from excessive absorption.",
+        explanationAr: "لاصقتان تعني ضعف الإيصال. الجرعة المزدوجة تزيد خطر السمية الجهازية بسبب الامتصاص المفرط."
       },
       {
         id: "q-L06-029-05",
@@ -7139,8 +7139,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "وضع المرهم أولاً"
         ],
         correctIndex: 1,
-        explanation: "Spacing and order affect absorption.",
-        explanationAr: "الفصل والترتيب يؤثران على الامتصاص."
+        explanation: "Spacing and order affect absorption. Ointments are thicker and can block drop absorption if applied first.",
+        explanationAr: "الفصل والترتيب يؤثران على الامتصاص. المراهم أكثر كثافة وقد تعيق امتصاص القطرات إذا طبقت أولاً."
       },
       {
         id: "q-L06-029-06",
@@ -7199,8 +7199,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "غير ضروري"
         ],
         correctIndex: 0,
-        explanation: "Nurses can absorb potent steroids too.",
-        explanationAr: "الممرضون قد يمتصون الستيرويدات القوية أيضاً."
+        explanation: "Nurses can absorb potent steroids too. Gloves prevent skin absorption of potent steroids, reducing nurse exposure risk.",
+        explanationAr: "الممرضون قد يمتصون الستيرويدات القوية أيضاً. القفازات تمنع امتصاص الجلد للستيرويدات القوية، مما يقلل خطر تعرض الممرض."
       },
       {
         id: "q-L06-029-09",
@@ -7239,8 +7239,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "التطبيق على جلد متجرح"
         ],
         correctIndex: 2,
-        explanation: "Children absorb more through thinner skin.",
-        explanationAr: "الأطفال يمتصون أكثر عبر جلد أرق."
+        explanation: "Children absorb more through thinner skin. Thinner skin in children allows higher systemic absorption, increasing side effect risks.",
+        explanationAr: "الأطفال يمتصون أكثر عبر جلد أرق. جلد الأطفال الرقيق يسمح بامتصاص جهازي أعلى، مما يزيد خطر الآثار الجانبية."
       },
       {
         id: "q-L06-029-11",
@@ -7259,8 +7259,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إيقاف القطرات والتصعيد للتقييم"
         ],
         correctIndex: 3,
-        explanation: "A reaction or infection needs urgent review.",
-        explanationAr: "التفاعل أو العدوى يحتاج مراجعة عاجلة."
+        explanation: "A reaction or infection needs urgent review. Redness and pain may indicate a reaction or infection requiring immediate assessment.",
+        explanationAr: "التفاعل أو العدوى يحتاج مراجعة عاجلة. الاحمرار والألم قد يشيران إلى تفاعل أو عدوى تتطلب تقييماً فورياً."
       },
       {
         id: "q-L06-029-12",
@@ -7279,8 +7279,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الاحتفاظ بالزجاجات المفتوحة لأشهر"
         ],
         correctIndex: 0,
-        explanation: "Single patient use prevents transmission.",
-        explanationAr: "الاستخدام لمريض واحد يمنع الانتقال."
+        explanation: "Single patient use prevents transmission. Discarding bottles after treatment prevents bacterial growth and patient-to-patient transfer.",
+        explanationAr: "الاستخدام لمريض واحد يمنع الانتقال. التخلص من الزجاجات بعد العلاج يمنع نمو البكتيريا وانتقالها بين المرضى."
       }
     ]
   },
@@ -7310,8 +7310,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعطاء مضاد هيستامين فقط"
         ],
         correctIndex: 2,
-        explanation: "Stopping limits the dose while access is preserved.",
-        explanationAr: "الإيقاف يحد الجرعة مع الحفاظ على الوصول."
+        explanation: "Stopping limits the dose while access is preserved. Keeping the line open allows for emergency medication administration if needed.",
+        explanationAr: "الإيقاف يحد الجرعة مع الحفاظ على الوصول. الحفاظ على الخط مفتوحاً يسمح بإعطاء الأدوية الطارئة عند الحاجة."
       },
       {
         id: "q-L06-030-02",
@@ -7330,8 +7330,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الأدرينالين العضلي"
         ],
         correctIndex: 3,
-        explanation: "Adrenaline reverses the airway and circulatory effects.",
-        explanationAr: "الأدرينالين يعكس تأثيرات المسلك والدورة."
+        explanation: "Adrenaline reverses the airway and circulatory effects. Intramuscular adrenaline acts rapidly to constrict vessels and dilate airways.",
+        explanationAr: "الأدرينالين يعكس تأثيرات المسلك والدورة. الأدرينالين العضلي يعمل بسرعة لتضييق الأوعية وتوسيع المسالك الهوائية."
       },
       {
         id: "q-L06-030-03",
@@ -7370,8 +7370,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تساقط الشعر"
         ],
         correctIndex: 1,
-        explanation: "It follows contaminated or pyrogen containing fluid.",
-        explanationAr: "يتبع سائلاً ملوثاً أو محتوياً على مواد مولدة للحرارة."
+        explanation: "It follows contaminated or pyrogen containing fluid. Pyrogens trigger cytokine release, and those cytokines reset the temperature set point, causing fever and rigors.",
+        explanationAr: "يتبع سائلاً ملوثاً أو محتوياً على مواد مولدة للحرارة. تحفز المواد المولدة للحرارة إطلاق السيتوكينات، وتعيد تلك السيتوكينات ضبط نقطة الحرارة فتسبب الحمى والقشعريرة."
       },
       {
         id: "q-L06-030-05",
@@ -7390,8 +7390,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "التوثيق والانتظار"
         ],
         correctIndex: 2,
-        explanation: "This is anaphylaxis until proven otherwise.",
-        explanationAr: "هذا تفاعل صدمي حتى يُثبت العكس."
+        explanation: "This is anaphylaxis until proven otherwise. Adrenaline treats anaphylaxis by constricting vessels and relaxing airways.",
+        explanationAr: "هذا تفاعل صدمي حتى يُثبت العكس. يعالج الأدرينالين التأق بتضييق الأوعية وإرخاء الشعب الهوائية."
       },
       {
         id: "q-L06-030-06",
@@ -7410,8 +7410,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الفخذ الخارجي"
         ],
         correctIndex: 3,
-        explanation: "The thigh gives rapid reliable absorption.",
-        explanationAr: "الفخذ يعطي امتصاصاً سريعاً موثوقاً."
+        explanation: "The thigh gives rapid reliable absorption. The outer thigh avoids major nerves and vessels for safer injection.",
+        explanationAr: "الفخذ يعطي امتصاصاً سريعاً موثوقاً. الفخذ الخارجي يتجنب الأعصاب والأوعية الرئيسية لحقن أكثر أماناً."
       },
       {
         id: "q-L06-030-07",
@@ -7430,8 +7430,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعطاؤه بشكل أسرع"
         ],
         correctIndex: 0,
-        explanation: "Documentation prevents an accidental repeat.",
-        explanationAr: "التوثيق يمنع التكرار العرضي."
+        explanation: "Documentation prevents an accidental repeat. Clear allergy records guide prescribers to avoid re-exposure risks.",
+        explanationAr: "التوثيق يمنع التكرار العرضي. السجلات الواضحة للحساسية توجه الطبيب الواصف لتجنب مخاطر إعادة التعرض."
       },
       {
         id: "q-L06-030-08",
@@ -7450,8 +7450,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مريض رفض الدواء"
         ],
         correctIndex: 1,
-        explanation: "A biphasic response can recur later.",
-        explanationAr: "الاستجابة ثنائية الطور قد تتكرر لاحقاً."
+        explanation: "A biphasic response can recur later. Anaphylaxis patients risk delayed biphasic reactions needing prolonged monitoring.",
+        explanationAr: "الاستجابة ثنائية الطور قد تتكرر لاحقاً. مرضى التأق معرضون لاستجابة ثنائية الطور متأخرة تتطلب مراقبة مطولة."
       },
       {
         id: "q-L06-030-09",
@@ -7470,8 +7470,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "فحصها مرة سنوياً"
         ],
         correctIndex: 2,
-        explanation: "Access and readiness decide outcomes.",
-        explanationAr: "الوصول والجاهزية يحددان النتائج."
+        explanation: "Access and readiness decide outcomes. Regular checks ensure equipment functions when urgently needed.",
+        explanationAr: "الوصول والجاهزية يحددان النتائج. الفحوصات المنتظمة تضمن عمل المعدات عند الحاجة الملحة."
       },
       {
         id: "q-L06-030-10",
@@ -7490,8 +7490,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إيقاف التسريب، طلب المساعدة، تقييم المجرى الهوائي، إعطاء الأدرينالين كما هو موصوف"
         ],
         correctIndex: 3,
-        explanation: "Airway and adrenaline come before documentation.",
-        explanationAr: "المسلك والأدرينالين قبل التوثيق."
+        explanation: "Airway and adrenaline come before documentation. Hypotension and swelling indicate anaphylaxis needing immediate adrenaline.",
+        explanationAr: "المسلك والأدرينالين قبل التوثيق. انخفاض الضغط والتورم يشيران إلى تأق يتطلب أدرينالين فورياً."
       },
       {
         id: "q-L06-030-11",
@@ -7510,8 +7510,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "غير ضروري"
         ],
         correctIndex: 0,
-        explanation: "Access is critical when the patient deteriorates.",
-        explanationAr: "الوصول حاسم عند تدهور المريض."
+        explanation: "Access is critical when the patient deteriorates. Saline keeps the IV line patent for rapid emergency drug administration.",
+        explanationAr: "الوصول حاسم عند تدهور المريض. المحلول الملحي يحافظ على خط الوريد مفتوحاً لإعطاء الأدوية الطارئة بسرعة."
       },
       {
         id: "q-L06-030-12",
@@ -7530,8 +7530,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "عدم الإدخال لتجنب اللوم"
         ],
         correctIndex: 1,
-        explanation: "A complete entry prevents re-exposure.",
-        explanationAr: "الإدخال الكامل يمنع التعرض المتكرر."
+        explanation: "A complete entry prevents re-exposure. Detailed records include drug, reaction, time, and treatment for future safety.",
+        explanationAr: "الإدخال الكامل يمنع التعرض المتكرر. السجلات المفصلة تتضمن الدواء والتفاعل والوقت والعلاج لضمان السلامة المستقبلية."
       }
     ]
   },
@@ -7561,8 +7561,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "متوقع ومرتبط بالجرعة"
         ],
         correctIndex: 3,
-        explanation: "It follows the known pharmacology of the drug.",
-        explanationAr: "يتبع علم أدوية الدواء المعروف."
+        explanation: "It follows the known pharmacology of the drug. Type A reactions are extensions of the drug’s known pharmacological effects.",
+        explanationAr: "يتبع علم أدوية الدواء المعروف. التفاعلات من النوع أ هي امتدادات لتأثيرات الدواء الدوائية المعروفة."
       },
       {
         id: "q-L06-031-02",
@@ -7581,8 +7581,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تأثير وهمي"
         ],
         correctIndex: 0,
-        explanation: "It is the drug’s known effect exaggerated.",
-        explanationAr: "هو أثر الدواء المعروف مبالغاً فيه."
+        explanation: "It is the drug’s known effect exaggerated. Anticoagulant bleeding is a dose-related exaggeration of its intended effect.",
+        explanationAr: "هو أثر الدواء المعروف مبالغاً فيه. النزيف مع مضادات التخثر مبالغة في تأثيره المقصود مرتبطة بالجرعة."
       },
       {
         id: "q-L06-031-03",
@@ -7621,8 +7621,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "جرعة فائتة"
         ],
         correctIndex: 2,
-        explanation: "Signals depend on reporting suspected cases.",
-        explanationAr: "الإشارات تعتمد على الإبلاغ عن المشتبه."
+        explanation: "Signals depend on reporting suspected cases. Reporting suspected reactions identifies potential drug safety signals early.",
+        explanationAr: "الإشارات تعتمد على الإبلاغ عن المشتبه. الإبلاغ عن التفاعلات المشتبهة يحدد إشارات سلامة الدواء مبكراً."
       },
       {
         id: "q-L06-031-05",
@@ -7641,8 +7641,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تقييم الشدة، النظر في الدواء والإبلاغ عن التفاعل"
         ],
         correctIndex: 3,
-        explanation: "Antibiotic-associated diarrhoea can be serious.",
-        explanationAr: "الإسهال المرتبط بالمضادات قد يكون خطيراً."
+        explanation: "Antibiotic-associated diarrhoea can be serious. New diarrhoea on an antibiotic can signal Clostridioides difficile infection, so severity, hydration and stool testing need review.",
+        explanationAr: "الإسهال المرتبط بالمضادات قد يكون خطيراً. الإسهال الجديد مع مضاد حيوي قد يشير إلى عدوى المطثية العسيرة، لذا تحتاج الشدة والترطيب وفحص البراز إلى مراجعة."
       },
       {
         id: "q-L06-031-06",
@@ -7661,8 +7661,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تجاهله"
         ],
         correctIndex: 0,
-        explanation: "Bradycardia is a dose-related adverse effect.",
-        explanationAr: "بطء القلب أثر ضائر متعلق بالجرعة."
+        explanation: "Bradycardia is a dose-related adverse effect. Beta blockers directly suppress sinoatrial node pacemaker activity.",
+        explanationAr: "بطء القلب أثر ضائر متعلق بالجرعة. حاصرات بيتا تثبط مباشرة نشاط العقدة الجيبية الأذينية."
       },
       {
         id: "q-L06-031-07",
@@ -7681,8 +7681,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مضاد حموضة يؤخذ عند الحاجة"
         ],
         correctIndex: 1,
-        explanation: "Abrupt withdrawal can cause adrenal crisis.",
-        explanationAr: "السحب المفاجئ يسبب أزمة كظرية."
+        explanation: "Abrupt withdrawal can cause adrenal crisis. Long-term steroids suppress the hypothalamic-pituitary-adrenal axis.",
+        explanationAr: "السحب المفاجئ يسبب أزمة كظرية. الستيرويدات طويلة الأمد تثبط محور الوطاء-النخامية-الكظرية."
       },
       {
         id: "q-L06-031-08",
@@ -7701,8 +7701,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تجاهله"
         ],
         correctIndex: 2,
-        explanation: "New confusion after a new drug is a red flag.",
-        explanationAr: "التشوش الجديد بعد دواء جديد راية حمراء."
+        explanation: "New confusion after a new drug is a red flag. Sedatives potentiate GABAergic inhibition in the central nervous system.",
+        explanationAr: "التشوش الجديد بعد دواء جديد راية حمراء. تعزز المهدئات التثبيط عبر مستقبلات GABA في الجهاز العصبي المركزي، فيظهر التشوش خاصة لدى كبار السن."
       },
       {
         id: "q-L06-031-09",
@@ -7721,8 +7721,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "قد يكون السبب تداخلًا دوائيًا وليس دواءً واحدًا"
         ],
         correctIndex: 3,
-        explanation: "Interactions cause many adverse reactions.",
-        explanationAr: "التداخلات تسبب كثيراً من التفاعلات الضائرة."
+        explanation: "Interactions cause many adverse reactions. Cytochrome P450 enzyme induction or inhibition alters drug metabolism.",
+        explanationAr: "التداخلات تسبب كثيراً من التفاعلات الضائرة. استحثاث أو تثبيط إنزيم السيتوكروم P450 يغير استقلاب الدواء."
       },
       {
         id: "q-L06-031-10",
@@ -7741,8 +7741,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تطبيق كريم فقط"
         ],
         correctIndex: 0,
-        explanation: "This pattern can signal a severe systemic reaction.",
-        explanationAr: "هذا النمط قد يدل على تفاعل جهازي شديد."
+        explanation: "This pattern can signal a severe systemic reaction. Drug-induced rash with eosinophilia and systemic symptoms (DRESS) is suspected.",
+        explanationAr: "هذا النمط قد يدل على تفاعل جهازي شديد. يُشتبه بمتلازمة فرط الحمضات مع طفح جلدي وأعراض جهازية."
       },
       {
         id: "q-L06-031-11",
@@ -7761,8 +7761,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "عدم الإبلاغ لتجنب اللوم"
         ],
         correctIndex: 1,
-        explanation: "Detail and volume build the safety signal.",
-        explanationAr: "التفصيل والحجم يبنيان إشارة السلامة."
+        explanation: "Detail and volume build the safety signal. Under-reporting delays identification of rare but serious adverse events.",
+        explanationAr: "التفصيل والحجم يبنيان إشارة السلامة. النقص في الإبلاغ يؤخر تحديد الأحداث الضائرة النادرة لكن الخطيرة."
       },
       {
         id: "q-L06-031-12",
@@ -7781,8 +7781,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "لا يوجد خطر"
         ],
         correctIndex: 2,
-        explanation: "Alerts are what the next prescriber actually sees.",
-        explanationAr: "التنبيهات هي ما يراه الواصف التالي فعلاً."
+        explanation: "Alerts are what the next prescriber actually sees. Alert fields trigger automated contraindication checks in prescribing systems.",
+        explanationAr: "التنبيهات هي ما يراه الواصف التالي فعلاً. حقول التنبيه تفعّل فحوصات موانع الاستعمال التلقائية في أنظمة الوصف الإلكترونية."
       }
     ]
   },
@@ -7832,8 +7832,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مطلوب قانوناً"
         ],
         correctIndex: 1,
-        explanation: "Wrong labels narrow future treatment.",
-        explanationAr: "الوسوم الخاطئة تضيق العلاج مستقبلاً."
+        explanation: "Wrong labels narrow future treatment. Nausea mislabelled as allergy excludes penicillin derivatives unnecessarily.",
+        explanationAr: "الوسوم الخاطئة تضيق العلاج مستقبلاً. الغثيان الموسوم كحساسية يستبعد مشتقات البنسلين دون داعٍ."
       },
       {
         id: "q-L06-032-03",
@@ -7852,8 +7852,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "موسع برونشي بالمباخر وحده"
         ],
         correctIndex: 2,
-        explanation: "It is given immediately and repeated as prescribed.",
-        explanationAr: "يُعطى فوراً ويكرر حسب الأمر."
+        explanation: "It is given immediately and repeated as prescribed. Adrenaline reverses vasodilation and bronchoconstriction in anaphylaxis.",
+        explanationAr: "يُعطى فوراً ويكرر حسب الأمر. الأدرينالين يعكس توسع الأوعية وتضييق القصبات في التأق."
       },
       {
         id: "q-L06-032-04",
@@ -7872,8 +7872,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إيقاف الدواء ومراجعة عاجلة"
         ],
         correctIndex: 3,
-        explanation: "It may be a severe cutaneous reaction.",
-        explanationAr: "قد يكون تفاعلاً جلدياً شديداً."
+        explanation: "It may be a severe cutaneous reaction. Blistering with fever may be a severe cutaneous reaction such as Stevens-Johnson syndrome, which progresses rapidly.",
+        explanationAr: "قد يكون تفاعلاً جلدياً شديداً. التقرح مع الحمى قد يكون تفاعلاً جلدياً شديداً كمتلازمة ستيفن-جونسون، وهو يتقدم بسرعة."
       },
       {
         id: "q-L06-032-05",
@@ -7892,8 +7892,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعطاء الدواء بدون ملاحظة"
         ],
         correctIndex: 0,
-        explanation: "Accurate labelling keeps options open.",
-        explanationAr: "الوسم الدقيق يحفظ الخيارات."
+        explanation: "Accurate labelling keeps options open. Vomiting alone is usually intolerance rather than immune allergy, and labelling it allergy removes a useful antibiotic class.",
+        explanationAr: "الوسم الدقيق يحفظ الخيارات. القيء وحده عادة عدم تحمل لا حساسية مناعية، ووسمه بالحساسية يحرم المريض من فئة مضادات مفيدة."
       },
       {
         id: "q-L06-032-06",
@@ -7912,8 +7912,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يغير الجرعة"
         ],
         correctIndex: 1,
-        explanation: "The reaction history guides safe choices.",
-        explanationAr: "تاريخ التفاعل يوجه الخيارات الآمنة."
+        explanation: "The reaction history guides safe choices. Swelling within an hour suggests immune allergy, whereas nausea alone suggests intolerance, and the two carry very different risks.",
+        explanationAr: "تاريخ التفاعل يوجه الخيارات الآمنة. التورم خلال ساعة يشير إلى حساسية مناعية، بينما الغثيان وحده يشير إلى عدم تحمل، ومخاطرهما مختلفة جداً."
       },
       {
         id: "q-L06-032-07",
@@ -7932,8 +7932,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "التخريج"
         ],
         correctIndex: 2,
-        explanation: "Airway swelling can progress quickly.",
-        explanationAr: "تورم المسلك قد يتطور سريعاً."
+        explanation: "Airway swelling can progress quickly. Airway swelling can obstruct breathing with little warning, so close observation detects progression early enough to act.",
+        explanationAr: "تورم المسلك قد يتطور سريعاً. تورم مجرى الهواء قد يسد التنفس دون إنذار يذكر، لذا تكشف المراقبة الدقيقة التقدم مبكراً بما يكفي للتصرف."
       },
       {
         id: "q-L06-032-08",
@@ -7952,8 +7952,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الاستلقاء بمسطح مع رفع الساقين"
         ],
         correctIndex: 3,
-        explanation: "It supports venous return and blood pressure.",
-        explanationAr: "تدعم عودة الدم والضغط."
+        explanation: "It supports venous return and blood pressure. Lying flat with legs raised supports venous return when blood pressure falls, unless breathing difficulty makes sitting up necessary.",
+        explanationAr: "تدعم عودة الدم والضغط. الاستلقاء مع رفع الساقين يدعم العود الوريدي عند هبوط الضغط، ما لم يجعل ضيق التنفس الجلوس ضرورياً."
       },
       {
         id: "q-L06-032-09",
@@ -7972,8 +7972,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "افتراض أنه كان خفيفاً"
         ],
         correctIndex: 0,
-        explanation: "Precise detail makes the record useful.",
-        explanationAr: "التفصيل الدقيق يجعل السجل مفيداً."
+        explanation: "Precise detail makes the record useful. Vague entries may omit critical details like severity or timing.",
+        explanationAr: "التفصيل الدقيق يجعل السجل مفيداً. السجلات الغامضة قد تهمل تفاصيل حاسمة مثل الشدة أو التوقيت."
       },
       {
         id: "q-L06-032-10",
@@ -7992,8 +7992,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعطاء جرعة معالجة مثلية"
         ],
         correctIndex: 1,
-        explanation: "Delay can be more dangerous than the unknown risk.",
-        explanationAr: "التأخير قد يكون أخطر من الخطر المجهول."
+        explanation: "Delay can be more dangerous than the unknown risk. Withholding risks untreated conditions worsening without benefit.",
+        explanationAr: "التأخير قد يكون أخطر من الخطر المجهول. الامتناع قد يفاقم الحالات غير المعالجة دون فائدة."
       },
       {
         id: "q-L06-032-11",
@@ -8012,8 +8012,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الاعتماد على السجل وحده"
         ],
         correctIndex: 2,
-        explanation: "The patient is the one constant across settings.",
-        explanationAr: "المريض هو الثابت في كل الأماكن."
+        explanation: "The patient is the one constant across settings. Records do not always follow the patient between services, so declaring the allergy at each contact catches gaps in the record.",
+        explanationAr: "المريض هو الثابت في كل الأماكن. السجلات لا تتبع المريض دائماً بين الخدمات، لذا فإن إعلان الحساسية عند كل تواصل يسد ثغرات السجل."
       },
       {
         id: "q-L06-032-12",
@@ -8032,8 +8032,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "كحساسية مع الدواء، التوقيت والتفاعل الموصوف"
         ],
         correctIndex: 3,
-        explanation: "Timing and description define the risk.",
-        explanationAr: "التوقيت والوصف يحددان الخطر."
+        explanation: "Timing and description define the risk. Rapid swelling after a first dose is recorded as allergy with drug, timing and reaction, so no clinician re-exposes the patient unknowingly.",
+        explanationAr: "التوقيت والوصف يحددان الخطر. يُسجل التورم السريع بعد أول جرعة حساسية مع الدواء والتوقيت والتفاعل، فلا يعيد أي طبيب تعريض المريض دون علم."
       }
     ]
   },
@@ -8063,8 +8063,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "حساسية للضوء"
         ],
         correctIndex: 1,
-        explanation: "Legal control follows misuse potential.",
-        explanationAr: "الرقابة القانونية تتبع احتمال إساءة الاستخدام."
+        explanation: "Legal control follows misuse potential. Misuse potential triggers legal restrictions on access and storage.",
+        explanationAr: "الرقابة القانونية تتبع احتمال إساءة الاستخدام. احتمال إساءة الاستخدام يفرض قيودًا قانونية على الوصول والتخزين."
       },
       {
         id: "q-L06-033-02",
@@ -8083,8 +8083,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "فقط عندما يُشتبه في وجود تباين"
         ],
         correctIndex: 2,
-        explanation: "Regular independent counting deters diversion.",
-        explanationAr: "الجرد المستقل المنتظم يردع التحويل."
+        explanation: "Regular independent counting deters diversion. Counting with two people at handover makes any discrepancy visible while both nurses can still account for the stock.",
+        explanationAr: "الجرد المستقل المنتظم يردع التحويل. الجرد بشخصين عند التسليم يجعل أي تباين ظاهراً بينما يستطيع الممرضان تفسير المخزون."
       },
       {
         id: "q-L06-033-03",
@@ -8123,8 +8123,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "موافقة المريض"
         ],
         correctIndex: 0,
-        explanation: "Witnessing prevents false wastage records.",
-        explanationAr: "الشهادة تمنع سجلات إتلاف كاذبة."
+        explanation: "Witnessing prevents false wastage records. A witness confirms the unused part was really discarded, which prevents diversion being hidden as wastage.",
+        explanationAr: "الشهادة تمنع سجلات إتلاف كاذبة. يؤكد الشاهد أن الجزء غير المستخدم أُتلف فعلاً، مما يمنع إخفاء التحويل غير المشروع بوصفه إتلافاً."
       },
       {
         id: "q-L06-033-05",
@@ -8143,8 +8143,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعطاء دواء غير أفيوني وعدم قول شي"
         ],
         correctIndex: 1,
-        explanation: "Transfer between patients is a serious violation.",
-        explanationAr: "النقل بين المرضى مخالفة جسيمة."
+        explanation: "Transfer between patients is a serious violation. Transfers violate patient-specific prescriptions and tracking protocols.",
+        explanationAr: "النقل بين المرضى مخالفة جسيمة. النقل ينتهك الوصفات الخاصة بالمريض وبروتوكولات التتبع."
       },
       {
         id: "q-L06-033-06",
@@ -8163,8 +8163,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعطاء دواء وهمي"
         ],
         correctIndex: 2,
-        explanation: "Undertreated pain is harm, and monitoring manages risk.",
-        explanationAr: "الألم غير المعالج ضرر والمراقبة تدير الخطر."
+        explanation: "Undertreated pain is harm, and monitoring manages risk. Adequate dosing balances analgesia with respiratory monitoring needs.",
+        explanationAr: "الألم غير المعالج ضرر والمراقبة تدير الخطر. الجرعة الكافية توازن بين تسكين الألم ومراقبة التنفس."
       },
       {
         id: "q-L06-033-07",
@@ -8183,8 +8183,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "لكي يبقى السجل والتوثيق دقيقين"
         ],
         correctIndex: 3,
-        explanation: "Delay creates a false record and a false count.",
-        explanationAr: "التأخير يخلق سجلاً كاذباً وجرداً كاذباً."
+        explanation: "Delay creates a false record and a false count. Immediate recording prevents discrepancies between the register and patient records.",
+        explanationAr: "التأخير يخلق سجلاً كاذباً وجرداً كاذباً. التسجيل الفوري يمنع التباين بين السجل وسجلات المريض."
       },
       {
         id: "q-L06-033-08",
@@ -8203,8 +8203,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "عدم قول شي"
         ],
         correctIndex: 0,
-        explanation: "The proper channel protects patients and staff.",
-        explanationAr: "القناة الصحيحة تحمي المرضى والطاقم."
+        explanation: "The proper channel protects patients and staff. Reporting through the proper channel ensures accountability and prevents further misuse.",
+        explanationAr: "القناة الصحيحة تحمي المرضى والطاقم. الإبلاغ عبر القناة الصحيحة يضمن المساءلة ويمنع سوء الاستخدام."
       },
       {
         id: "q-L06-033-09",
@@ -8223,8 +8223,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "استخدامها لمرضى آخرين"
         ],
         correctIndex: 1,
-        explanation: "Policy keeps the record and the stock accurate.",
-        explanationAr: "السياسة تحفظ دقة السجل والمخزون."
+        explanation: "Policy keeps the record and the stock accurate. Storing patient-brought medicines according to policy ensures traceability and safety.",
+        explanationAr: "السياسة تحفظ دقة السجل والمخزون. تخزين أدوية المريض وفق السياسة يضمن التتبع والسلامة."
       },
       {
         id: "q-L06-033-10",
@@ -8243,8 +8243,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تعديل السجل"
         ],
         correctIndex: 2,
-        explanation: "Signing an inaccurate count hides a real problem.",
-        explanationAr: "التوقيع على جرد غير دقيق يخفي مشكلة حقيقية."
+        explanation: "Signing an inaccurate count hides a real problem. Completing the count accurately prevents medication errors and ensures patient safety.",
+        explanationAr: "التوقيع على جرد غير دقيق يخفي مشكلة حقيقية. إكمال الجرد بدقة يمنع أخطاء الدواء ويضمن سلامة المريض."
       },
       {
         id: "q-L06-033-11",
@@ -8263,8 +8263,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "طرحه من خلال عملية الدعم السرية"
         ],
         correctIndex: 3,
-        explanation: "Support and honesty protect patients and the nurse.",
-        explanationAr: "الدعم والصدق يحميان المرضى والممرض."
+        explanation: "Support and honesty protect patients and the nurse. Raising the issue confidentially allows for professional support and early intervention.",
+        explanationAr: "الدعم والصدق يحميان المرضى والممرض. إثارة القضية سراً يسمح بالدعم المهني والتدخل المبكر."
       },
       {
         id: "q-L06-033-12",
@@ -8314,8 +8314,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مرحلة الوصف فقط"
         ],
         correctIndex: 2,
-        explanation: "Every step in the chain is a potential failure point.",
-        explanationAr: "كل خطوة في السلسلة نقطة فشل محتملة."
+        explanation: "Every step in the chain is a potential failure point. Errors can occur at any stage due to human or systemic failures in the medication process.",
+        explanationAr: "كل خطوة في السلسلة نقطة فشل محتملة. الأخطاء قد تحدث في أي مرحلة بسبب فشل بشري أو نظامي في عملية الدواء."
       },
       {
         id: "q-L06-034-02",
@@ -8354,8 +8354,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الكتابة في الملاحظات"
         ],
         correctIndex: 0,
-        explanation: "Assessment of the patient comes before any documentation or report.",
-        explanationAr: "سلامة المريض قبل الأوراق."
+        explanation: "Assessment of the patient comes before any documentation or report. Assessing the patient first ensures immediate management of any adverse effects.",
+        explanationAr: "سلامة المريض قبل الأوراق. تقييم المريض أولاً يضمن إدارة فورية لأي آثار عكسية."
       },
       {
         id: "q-L06-034-04",
@@ -8374,8 +8374,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تفاعلات دوائية"
         ],
         correctIndex: 1,
-        explanation: "Distraction breaks the check sequence.",
-        explanationAr: "التشتت يكسر تسلسل التحقق."
+        explanation: "Distraction breaks the check sequence. Interruptions during preparation increase the risk of selecting the wrong medication or dose.",
+        explanationAr: "التشتت يكسر تسلسل التحقق. المقاطعات أثناء التحضير تزيد خطر اختيار الدواء أو الجرعة الخاطئة."
       },
       {
         id: "q-L06-034-05",
@@ -8414,8 +8414,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "في نظام الإبلاغ عن الحوادث، وليس كبديل للملاحظات السريرية"
         ],
         correctIndex: 3,
-        explanation: "It is a safety document with its own route.",
-        explanationAr: "وثيقة سلامة لها مسارها."
+        explanation: "It is a safety document with its own route. The incident reporting system ensures systematic review and improvement of safety protocols.",
+        explanationAr: "وثيقة سلامة لها مسارها. نظام الإبلاغ عن الحوادث يضمن المراجعة المنهجية وتحسين بروتوكولات السلامة."
       },
       {
         id: "q-L06-034-07",
@@ -8434,8 +8434,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تغيير السجل"
         ],
         correctIndex: 0,
-        explanation: "Omissions have real clinical consequences.",
-        explanationAr: "الإغفال له عواقب سريرية حقيقية."
+        explanation: "Omissions have real clinical consequences. Informing the prescriber allows for timely adjustment of the treatment plan.",
+        explanationAr: "الإغفال له عواقب سريرية حقيقية. إبلاغ الطبيب الواصف يسمح بتعديل خطة العلاج في الوقت المناسب."
       },
       {
         id: "q-L06-034-08",
@@ -8454,8 +8454,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يحل محل السجل السريري"
         ],
         correctIndex: 1,
-        explanation: "Near miss review prevents the next error.",
-        explanationAr: "مراجعة الحادثة الوشيكة تمنع الخطأ التالي."
+        explanation: "Near miss review prevents the next error. Reporting a near miss identifies system vulnerabilities before they cause harm.",
+        explanationAr: "مراجعة الحادثة الوشيكة تمنع الخطأ التالي. الإبلاغ عن الحادثة الوشيكة يحدد نقاط الضعف قبل أن تسبب ضرراً."
       },
       {
         id: "q-L06-034-09",
@@ -8474,8 +8474,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تحضير جميع الأدوية في بداية الوردية"
         ],
         correctIndex: 2,
-        explanation: "System changes beat reminders to be careful.",
-        explanationAr: "تغيير النظام أفضل من التذكير بالحذر."
+        explanation: "System changes beat reminders to be careful. Creating an interruption-free area reduces the risk of preparation errors.",
+        explanationAr: "تغيير النظام أفضل من التذكير بالحذر. إنشاء منطقة خالية من المقاطعات يقلل خطر أخطاء التحضير."
       },
       {
         id: "q-L06-034-10",
@@ -8494,8 +8494,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "دعم الإفصاح الصادق للمريض مع الفريق"
         ],
         correctIndex: 3,
-        explanation: "Honest disclosure preserves trust and is expected.",
-        explanationAr: "الإفصاح الأمين يحفظ الثقة وهو متوقع."
+        explanation: "Honest disclosure preserves trust and is expected. Honest disclosure involves the team to ensure consistent and supportive communication.",
+        explanationAr: "الإفصاح الأمين يحفظ الثقة وهو متوقع. الإفصاح الأمين يشمل الفريق لضمان تواصل متسق وداعم."
       },
       {
         id: "q-L06-034-11",
@@ -8514,8 +8514,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الاعتماد على اليقظة الفردية"
         ],
         correctIndex: 0,
-        explanation: "Systems plus honesty outperform blame.",
-        explanationAr: "الأنظمة مع الصدق تتفوق على اللوم."
+        explanation: "Systems plus honesty outperform blame. Near miss review identifies system flaws before they cause harm.",
+        explanationAr: "الأنظمة مع الصدق تتفوق على اللوم. مراجعة الحوادث الوشيكة تحدد عيوب النظام قبل أن تسبب ضرراً."
       },
       {
         id: "q-L06-034-12",
@@ -8534,8 +8534,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إزالة الدواء من المخزون بالكامل"
         ],
         correctIndex: 1,
-        explanation: "Physical separation targets the actual failure.",
-        explanationAr: "الفصل المادي يستهدف الفشل الفعلي."
+        explanation: "Physical separation targets the actual failure. Distinct labelling prevents confusion between similar-looking routes.",
+        explanationAr: "الفصل المادي يستهدف الفشل الفعلي. التمييز الواضح في الملصقات وفصل التخزين يمنعان الخلط بين طرق الإعطاء المختلفة."
       }
     ]
   },
@@ -8565,8 +8565,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "أن يشرح بكلماتهم الخاصة ما سيقومون به"
         ],
         correctIndex: 3,
-        explanation: "It verifies understanding, not politeness.",
-        explanationAr: "إنه يتحقق من الفهم لا من الأدب."
+        explanation: "It verifies understanding, not politeness. Explaining in own words confirms the patient truly understands the instructions.",
+        explanationAr: "إنه يتحقق من الفهم لا من الأدب. الشرح بكلمات المريض يؤكد فهمه الحقيقي للتعليمات."
       },
       {
         id: "q-L06-035-02",
@@ -8605,8 +8605,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الدورة هي متطلب قانوني"
         ],
         correctIndex: 1,
-        explanation: "Incomplete courses fail and breed resistance.",
-        explanationAr: "الجرعات الناقصة تفشل وتولد المقاومة."
+        explanation: "Incomplete courses fail and breed resistance. Stopping early allows surviving bacteria to develop resistance mechanisms.",
+        explanationAr: "الجرعات الناقصة تفشل وتولد المقاومة. التوقف المبكر يسمح للبكتيريا الناجية بتطوير آليات مقاومة."
       },
       {
         id: "q-L06-035-04",
@@ -8645,8 +8645,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "استكشاف المشكلة بدون إحكام ومناقشة الخيارات مع الوصف الطبي"
         ],
         correctIndex: 3,
-        explanation: "The barrier must be solved, not scolded.",
-        explanationAr: "الحاجز يجب حله لا لومه."
+        explanation: "The barrier must be solved, not scolded. Exploring the problem identifies specific side effects hindering adherence.",
+        explanationAr: "الحاجز يجب حله لا لومه. استكشاف المشكلة يحدد الآثار الجانبية التي تعيق الالتزام."
       },
       {
         id: "q-L06-035-06",
@@ -8665,8 +8665,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "زيادة الجرعة"
         ],
         correctIndex: 0,
-        explanation: "Teaching adapts to the patient’s ability.",
-        explanationAr: "التعليم يتكيف مع قدرة المريض."
+        explanation: "Teaching adapts to the patient’s ability. Verbal teaching ensures critical information is conveyed despite reading barriers.",
+        explanationAr: "التعليم يتكيف مع قدرة المريض. التعليم الشفهي يضمن نقل المعلومات الحرجة رغم عوائق القراءة."
       },
       {
         id: "q-L06-035-07",
@@ -8725,8 +8725,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تعليم مقدم الرعاية وتسجيل المسؤول عن ذلك"
         ],
         correctIndex: 3,
-        explanation: "The person who gives the doses needs the teaching.",
-        explanationAr: "من يعطي الجرعات يحتاج التعليم."
+        explanation: "The person who gives the doses needs the teaching. The carer who actually gives each dose needs the teaching, and recording responsibility prevents doses being missed or doubled.",
+        explanationAr: "من يعطي الجرعات يحتاج التعليم. مقدم الرعاية الذي يعطي كل جرعة فعلاً يحتاج التعليم، وتسجيل المسؤولية يمنع تفويت الجرعات أو مضاعفتها."
       },
       {
         id: "q-L06-035-10",
@@ -8745,8 +8745,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إيقاف الدواء"
         ],
         correctIndex: 0,
-        explanation: "Cost is a real adherence barrier with solutions.",
-        explanationAr: "التكلفة حاجز حقيقي وله حلول."
+        explanation: "Cost is a real adherence barrier with solutions. Affordable alternatives address cost barriers to medication adherence.",
+        explanationAr: "التكلفة حاجز حقيقي وله حلول. البدائل الميسورة تعالج عوائق التكلفة للالتزام بالدواء."
       },
       {
         id: "q-L06-035-11",
@@ -8765,8 +8765,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تعليم العائلة بدون المريض"
         ],
         correctIndex: 1,
-        explanation: "Repetition and verification improve retention.",
-        explanationAr: "التكرار والتحقق يحسنان التذكر."
+        explanation: "Repetition and verification improve retention. Written backup provides a reference for forgotten details after sessions.",
+        explanationAr: "التكرار والتحقق يحسنان التذكر. الدعم المكتوب يوفر مرجعًا للتفاصيل المنسية بعد الجلسات."
       },
       {
         id: "q-L06-035-12",
@@ -8785,8 +8785,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مضاعفة الجرعة إذا تم تفويت وجبة"
         ],
         correctIndex: 2,
-        explanation: "Consistency matters more than avoidance.",
-        explanationAr: "الثبات أهم من التجنب."
+        explanation: "Consistency matters more than avoidance. Consistent vitamin K intake stabilizes warfarin’s anticoagulant effect.",
+        explanationAr: "الثبات أهم من التجنب. ثبات تناول فيتامين ك يثبت تأثير الوارفارين المضاد للتخثر."
       }
     ]
   },
@@ -8816,8 +8816,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "لا شيء عند الجرعات العلاجية"
         ],
         correctIndex: 0,
-        explanation: "Occupational exposure is a documented risk.",
-        explanationAr: "التعرض المهني خطر موثق."
+        explanation: "Occupational exposure is a documented risk. Repeated low-level exposure to cytotoxic drugs is linked to infertility, fetal harm and later cancer in staff who handle them.",
+        explanationAr: "التعرض المهني خطر موثق. التعرض المتكرر المنخفض للأدوية السامة للخلايا مرتبط بالعقم وضرر الجنين وسرطان لاحق لدى من يتعاملون معها."
       },
       {
         id: "q-L06-036-02",
@@ -8896,8 +8896,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ارتداء القفازات فقط"
         ],
         correctIndex: 0,
-        explanation: "Containment prevents aerosol and surface contamination.",
-        explanationAr: "الاحتواء يمنع تلوث الرشاش والأسطح."
+        explanation: "Containment prevents aerosol and surface contamination. Closed systems prevent drug vapor inhalation during preparation.",
+        explanationAr: "الاحتواء يمنع تلوث الرشاش والأسطح. الأجهزة المغلقة تمنع استنشاق بخار الدواء أثناء التحضير."
       },
       {
         id: "q-L06-036-06",
@@ -8936,8 +8936,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مضاعفة الجرعة"
         ],
         correctIndex: 2,
-        explanation: "Neutropenic sepsis can escalate fast.",
-        explanationAr: "إنتان نقص الكريات قد يتصاعد سريعاً."
+        explanation: "Neutropenic sepsis can escalate fast. Hand hygiene and mask use reduce infection risk in neutropenia.",
+        explanationAr: "إنتان نقص الكريات قد يتصاعد سريعاً. نظافة اليدين واستخدام الكمامة يقللان خطر العدوى في نقص الكريات."
       },
       {
         id: "q-L06-036-08",
@@ -8976,8 +8976,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "بواسطة العائلة فقط"
         ],
         correctIndex: 0,
-        explanation: "Active drug can be present for days.",
-        explanationAr: "الدواء الفعال قد يبقى أياماً."
+        explanation: "Active drug can be present for days. Active drug and metabolites leave in urine and faeces for days, so gloves and hygiene protect staff and family carers.",
+        explanationAr: "الدواء الفعال قد يبقى أياماً. يخرج الدواء الفعال ومستقلباته في البول والبراز لأيام، لذا تحمي القفازات والنظافة الطاقم ومقدمي الرعاية من الأسرة."
       },
       {
         id: "q-L06-036-10",
@@ -8996,8 +8996,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إخبارهم أن الدواء غير ضار"
         ],
         correctIndex: 1,
-        explanation: "Accurate reassurance with practical steps is best.",
-        explanationAr: "الطمأنة الدقيقة مع خطوات عملية أفضل."
+        explanation: "Accurate reassurance with practical steps is best. Normal contact and cuddling are safe; the precautions are hand hygiene and careful handling of body fluids for a few days.",
+        explanationAr: "الطمأنة الدقيقة مع خطوات عملية أفضل. التلامس والاحتضان العاديان آمنان؛ الاحتياطات هي نظافة اليدين والتعامل الحذر مع سوائل الجسم لبضعة أيام."
       },
       {
         id: "q-L06-036-11",
@@ -9016,8 +9016,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "التحضير بجانب السرير"
         ],
         correctIndex: 2,
-        explanation: "Engineering controls reduce exposure most.",
-        explanationAr: "ضوابط الهندسة تقلل التعرض أكثر."
+        explanation: "Engineering controls reduce exposure most. Closed transfer devices contain vapour and droplets at source, which protects staff more than gloves and masks alone.",
+        explanationAr: "ضوابط الهندسة تقلل التعرض أكثر. أجهزة النقل المغلقة تحتوي البخار والقطرات عند المصدر، مما يحمي الطاقم أكثر من القفازات والكمامات وحدها."
       },
       {
         id: "q-L06-036-12",
@@ -9036,8 +9036,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "غسل المنطقة واتباع بروتوكول التعرض فوراً"
         ],
         correctIndex: 3,
-        explanation: "Immediate washing and protocol reduce risk.",
-        explanationAr: "الغسل الفوري والبروتوكول يقللان الخطر."
+        explanation: "Immediate washing and protocol reduce risk. Washing removes surface drug at once, and the exposure protocol then assesses the injury and any follow-up needed.",
+        explanationAr: "الغسل الفوري والبروتوكول يقللان الخطر. الغسل يزيل الدواء عن السطح فوراً، ثم يقيم بروتوكول التعرض الإصابة وأي متابعة لازمة."
       }
     ]
   },
@@ -9067,8 +9067,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مرة واحدة في السنة"
         ],
         correctIndex: 1,
-        explanation: "Every transition of care is a risk point.",
-        explanationAr: "كل انتقال للرعاية نقطة خطر."
+        explanation: "Every transition of care is a risk point. Omissions and duplications happen when care moves between teams, so the list is reconciled at admission, transfer and discharge.",
+        explanationAr: "كل انتقال للرعاية نقطة خطر. تحدث الإغفالات والتكرارات عند انتقال الرعاية بين الفرق، لذا تُطابق القائمة عند الدخول والنقل والخروج."
       },
       {
         id: "q-L06-037-02",
@@ -9087,8 +9087,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "موظف القبول"
         ],
         correctIndex: 2,
-        explanation: "Actual medicines reveal what is really taken.",
-        explanationAr: "الأدوية الفعلية تكشف ما يُؤخذ حقاً."
+        explanation: "Actual medicines reveal what is really taken. The actual boxes show dose, timing and what is really taken, including medicines bought without prescription or stopped.",
+        explanationAr: "الأدوية الفعلية تكشف ما يُؤخذ حقاً. تظهر العلب الفعلية الجرعة والتوقيت وما يؤخذ حقاً، بما فيه أدوية دون وصفة أو متوقفة."
       },
       {
         id: "q-L06-037-03",
@@ -9107,8 +9107,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "السبب"
         ],
         correctIndex: 3,
-        explanation: "Without a reason the drug may be restarted by habit.",
-        explanationAr: "بلا سبب قد يُستأنف الدواء بالعادة."
+        explanation: "Without a reason the drug may be restarted by habit. Recording why a drug was stopped prevents another clinician restarting it by habit and recreating the original problem.",
+        explanationAr: "بلا سبب قد يُستأنف الدواء بالعادة. تسجيل سبب إيقاف الدواء يمنع طبيباً آخر من إعادة بدئه بالعادة وإعادة المشكلة الأصلية."
       },
       {
         id: "q-L06-037-04",
@@ -9147,8 +9147,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "استخدام قائمة المريض السابق"
         ],
         correctIndex: 1,
-        explanation: "Multiple sources build an accurate list.",
-        explanationAr: "مصادر متعددة تبني قائمة دقيقة."
+        explanation: "Multiple sources build an accurate list. Pharmacy, care home and family doctor records each hold part of the list, and together they prevent omissions.",
+        explanationAr: "مصادر متعددة تبني قائمة دقيقة. سجلات الصيدلية ودار الرعاية وطبيب الأسرة يحمل كل منها جزءاً من القائمة، ومعاً تمنع الإغفالات."
       },
       {
         id: "q-L06-037-06",
@@ -9187,8 +9187,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مريض يتناول اثني عشر دواءً تم نقله بين الأقسام"
         ],
         correctIndex: 3,
-        explanation: "Polypharmacy plus transfer is the highest risk.",
-        explanationAr: "تعدد الأدوية مع النقل أعلى خطر."
+        explanation: "Polypharmacy plus transfer is the highest risk. Twelve medicines across a transfer multiply interaction and omission risks, so every item is checked against the previous list.",
+        explanationAr: "تعدد الأدوية مع النقل أعلى خطر. اثنا عشر دواء عبر نقل يضاعف مخاطر التفاعلات والإغفال، لذا يُتحقق من كل بند مقابل القائمة السابقة."
       },
       {
         id: "q-L06-037-08",
@@ -9207,8 +9207,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "افتراض أنها فيتامينات"
         ],
         correctIndex: 0,
-        explanation: "Unidentified tablets are a serious hazard.",
-        explanationAr: "الأقراص المجهولة خطر جسيم."
+        explanation: "Unidentified tablets are a serious hazard. Unlabelled tablets cannot be identified safely by appearance, so pharmacy identification prevents a wrong drug or dose.",
+        explanationAr: "الأقراص المجهولة خطر جسيم. الأقراص دون ملصق لا يمكن التعرف عليها بأمان من مظهرها، لذا يمنع تعريف الصيدلية دواء أو جرعة خاطئة."
       },
       {
         id: "q-L06-037-09",
@@ -9227,8 +9227,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ليست مفيدة"
         ],
         correctIndex: 1,
-        explanation: "Continuity prevents duplication and gaps.",
-        explanationAr: "الاستمرارية تمنع التكرار والفجوات."
+        explanation: "Continuity prevents duplication and gaps. The community pharmacy then dispenses the current list rather than the old one, preventing duplication and omitted drugs.",
+        explanationAr: "الاستمرارية تمنع التكرار والفجوات. تصرف صيدلية المجتمع عندئذ القائمة الحالية لا القديمة، مما يمنع التكرار والأدوية المغفلة."
       },
       {
         id: "q-L06-037-10",
@@ -9247,8 +9247,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعطاء جرعة مضاعفة لاحقاً"
         ],
         correctIndex: 2,
-        explanation: "Abrupt steroid withdrawal is dangerous.",
-        explanationAr: "سحب الستيرويد المفاجئ خطير."
+        explanation: "Abrupt steroid withdrawal is dangerous. Immediate reporting prevents adrenal insufficiency from sudden steroid cessation.",
+        explanationAr: "سحب الستيرويد المفاجئ خطير. الإبلاغ الفوري يمنع قصور الغدة الكظرية الناتج عن التوقف المفاجئ للستيرويد."
       },
       {
         id: "q-L06-037-11",
@@ -9267,8 +9267,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "قائمة نهائية مطابقة تم التحقق منها مقابل ما تم إعطاؤه فعلياً"
         ],
         correctIndex: 3,
-        explanation: "The list must reflect actual administration.",
-        explanationAr: "القائمة يجب أن تعكس الإعطاء الفعلي."
+        explanation: "The list must reflect actual administration. Cross-checking the final list with administered doses ensures accuracy and safety.",
+        explanationAr: "القائمة يجب أن تعكس الإعطاء الفعلي. التحقق من القائمة النهائية مع الجرعات المعطاة يضمن الدقة والسلامة."
       },
       {
         id: "q-L06-037-12",
@@ -9287,8 +9287,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "طلب تخمين المريض"
         ],
         correctIndex: 0,
-        explanation: "Identification from records avoids a wrong substitution.",
-        explanationAr: "التحديد من السجلات يمنع الاستبدال الخاطئ."
+        explanation: "Identification from records avoids a wrong substitution. Using records and patient supply prevents accidental substitution with a different drug.",
+        explanationAr: "التحديد من السجلات يمنع الاستبدال الخاطئ. استخدام السجلات ومخزون المريض يمنع الاستبدال العرضي بدواء مختلف."
       }
     ]
   },
@@ -9318,8 +9318,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "زيادة حموضة المعدة دائماً"
         ],
         correctIndex: 2,
-        explanation: "Slower clearance raises blood levels.",
-        explanationAr: "التصفية الأبطأ ترفع المستويات."
+        explanation: "Slower clearance raises blood levels. Reduced kidney and liver function leads to drug accumulation and toxicity risk.",
+        explanationAr: "التصفية الأبطأ ترفع المستويات. انخفاض وظيفة الكلى والكبد يؤدي إلى تراكم الدواء وخطر السمية."
       },
       {
         id: "q-L06-038-02",
@@ -9338,8 +9338,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "المهدئات ومنومات"
         ],
         correctIndex: 3,
-        explanation: "Sedation impairs balance and reaction.",
-        explanationAr: "التهدئة تعوق التوازن والاستجابة."
+        explanation: "Sedation impairs balance and reaction. Sedatives impair gait and reflexes, increasing fall risk in older adults.",
+        explanationAr: "التهدئة تعوق التوازن والاستجابة. المهدئات تعيق المشي وردود الفعل، مما يزيد خطر السقوط لدى كبار السن."
       },
       {
         id: "q-L06-038-03",
@@ -9358,8 +9358,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "نمو الشعر"
         ],
         correctIndex: 0,
-        explanation: "These effects are classic and additive.",
-        explanationAr: "هذه الآثار كلاسيكية وتتراكم."
+        explanation: "These effects are classic and additive. Anticholinergics block acetylcholine, causing cognitive and peripheral effects.",
+        explanationAr: "هذه الآثار كلاسيكية وتتراكم. مضادات الكولين تثبط الأسيتيل كولين، مما يسبب آثاراً إدراكية ومحيطية."
       },
       {
         id: "q-L06-038-04",
@@ -9378,8 +9378,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "بجرعة عالية على المدى الطويل"
         ],
         correctIndex: 1,
-        explanation: "They raise stroke and mortality risk.",
-        explanationAr: "ترفع خطر الجلطة والوفاة."
+        explanation: "They raise stroke and mortality risk. Limited use minimizes cerebrovascular and mortality risks in dementia patients.",
+        explanationAr: "ترفع خطر الجلطة والوفاة. الاستخدام المحدود يقلل من مخاطر الأوعية الدماغية والوفاة لدى مرضى الخرف."
       },
       {
         id: "q-L06-038-05",
@@ -9398,8 +9398,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تقييد المريض"
         ],
         correctIndex: 2,
-        explanation: "New confusion after a new drug is a warning sign.",
-        explanationAr: "التشوش الجديد بعد دواء جديد علامة تحذير."
+        explanation: "New confusion after a new drug is a warning sign. Drug-induced confusion requires immediate review to prevent worsening symptoms.",
+        explanationAr: "التشوش الجديد بعد دواء جديد علامة تحذير. التشوش الناتج عن الدواء يتطلب مراجعة فورية لمنع تفاقم الأعراض."
       },
       {
         id: "q-L06-038-06",
@@ -9418,8 +9418,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الإبلاغ لمراجعة الدواء والجرعة"
         ],
         correctIndex: 3,
-        explanation: "Prolonged hypoglycaemia is dangerous in older adults.",
-        explanationAr: "نقص السكر المطول خطير في المسنين."
+        explanation: "Prolonged hypoglycaemia is dangerous in older adults. Recurrent hypoglycemia warrants dose adjustment to prevent complications.",
+        explanationAr: "نقص السكر المطول خطير في المسنين. نقص السكر المتكرر يتطلب تعديل الجرعة لمنع المضاعفات."
       },
       {
         id: "q-L06-038-07",
@@ -9438,8 +9438,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "هل قرأ المريض النشرة؟"
         ],
         correctIndex: 0,
-        explanation: "Indication and dose are the core questions.",
-        explanationAr: "الدلالة والجرعة هما السؤالان الأساسيان."
+        explanation: "Indication and dose are the core questions. Assessing indication and dose ensures ongoing appropriateness of therapy.",
+        explanationAr: "الدلالة والجرعة هما السؤالان الأساسيان. تقييم سبب الوصف والجرعة يضمن استمرار ملاءمة العلاج للمريض."
       },
       {
         id: "q-L06-038-08",
@@ -9458,8 +9458,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تجنب النقاش"
         ],
         correctIndex: 1,
-        explanation: "Simultaneous changes hide cause and effect.",
-        explanationAr: "التغييرات المتزامنة تخفي السبب والأثر."
+        explanation: "Simultaneous changes hide cause and effect. Sequential deprescribing allows clear monitoring of each drug’s impact.",
+        explanationAr: "التغييرات المتزامنة تخفي السبب والأثر. إيقاف الأدوية واحداً تلو الآخر يسمح بمراقبة واضحة لأثر كل تغيير."
       },
       {
         id: "q-L06-038-09",
@@ -9498,8 +9498,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "التقييم بحثاً عن نزيف، التصعيد والمراقبة عن كثب"
         ],
         correctIndex: 3,
-        explanation: "Head injury on anticoagulation risks intracranial bleeding.",
-        explanationAr: "إصابة الرأس مع مضاد التخثر تخاطر بنزف داخل القحف."
+        explanation: "Head injury on anticoagulation risks intracranial bleeding. Close monitoring detects early signs of intracranial hemorrhage, allowing timely intervention.",
+        explanationAr: "إصابة الرأس مع مضاد التخثر تخاطر بنزف داخل القحف. المراقبة الدقيقة تكشف علامات النزف داخل القحف مبكرًا، مما يسمح بالتدخل في الوقت المناسب."
       },
       {
         id: "q-L06-038-11",
@@ -9538,8 +9538,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "رفض النقاش"
         ],
         correctIndex: 1,
-        explanation: "Simplification must keep the drug’s pharmacology.",
-        explanationAr: "التبسيط يجب أن يحفظ علم أدوية الدواء."
+        explanation: "Simplification must keep the drug’s pharmacology. Discussing with the prescriber ensures the new regimen maintains therapeutic levels without compromising safety.",
+        explanationAr: "التبسيط يجب أن يحفظ علم أدوية الدواء. مناقشة الطبيب الواصف تضمن أن النظام الجديد يحافظ على المستويات العلاجية دون المساس بالسلامة."
       }
     ]
   },
@@ -9569,8 +9569,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "بارد، جاف وبعيد عن الضوء المباشر"
         ],
         correctIndex: 3,
-        explanation: "Heat, moisture and light degrade drugs.",
-        explanationAr: "الحرارة والرطوبة والضوء تتلف الأدوية."
+        explanation: "Heat, moisture and light degrade drugs. Direct light accelerates drug degradation, reducing efficacy over time.",
+        explanationAr: "الحرارة والرطوبة والضوء تتلف الأدوية. الضوء المباشر يعجل بتلف الدواء، مما يقلل من فعاليته مع الوقت."
       },
       {
         id: "q-L06-039-02",
@@ -9589,8 +9589,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "بدون مراقبة"
         ],
         correctIndex: 0,
-        explanation: "Temperature must be verified and stable.",
-        explanationAr: "يجب التحقق من الحرارة وثباتها."
+        explanation: "Temperature must be verified and stable. Food in the fridge risks temperature fluctuations, compromising medication stability.",
+        explanationAr: "يجب التحقق من الحرارة وثباتها. وجود الطعام في الثلاجة يسبب تقلبات في الحرارة، مما يؤثر على ثبات الدواء."
       },
       {
         id: "q-L06-039-03",
@@ -9609,8 +9609,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعادته للمرضى"
         ],
         correctIndex: 1,
-        explanation: "Potency and safety cannot be assumed.",
-        explanationAr: "لا يمكن افتراض الفعالية والسلامة."
+        explanation: "Potency and safety cannot be assumed. Immediate removal prevents accidental use of potentially ineffective or harmful medications.",
+        explanationAr: "لا يمكن افتراض الفعالية والسلامة. الإزالة الفورية تمنع الاستخدام العرضي للأدوية التي قد تكون غير فعالة أو ضارة."
       },
       {
         id: "q-L06-039-04",
@@ -9629,8 +9629,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "يُترك في ضوء الشمس"
         ],
         correctIndex: 2,
-        explanation: "Freezing destroys it and heat degrades it.",
-        explanationAr: "التجميد يتلفه والحرارة تفسده."
+        explanation: "Freezing destroys it and heat degrades it. Keeping insulin cool preserves its structure, ensuring it remains effective for use.",
+        explanationAr: "التجميد يتلفه والحرارة تفسده. الحفاظ على الأنسولين باردًا يحافظ على تركيبه، مما يضمن بقاءه فعالًا للاستخدام."
       },
       {
         id: "q-L06-039-05",
@@ -9649,8 +9649,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "عدم استخدامه والإبلاغ عنه"
         ],
         correctIndex: 3,
-        explanation: "A change in appearance means discard.",
-        explanationAr: "تغير المظهر يعني التخلص منه."
+        explanation: "A change in appearance means discard. Cloudiness indicates potential contamination or degradation, making the solution unsafe for injection.",
+        explanationAr: "تغير المظهر يعني التخلص منه. العكارة تشير إلى تلوث أو تلف محتمل، مما يجعل المحلول غير آمن للحقن."
       },
       {
         id: "q-L06-039-06",
@@ -9669,8 +9669,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تخزينها معاً"
         ],
         correctIndex: 0,
-        explanation: "Separation at the shelf prevents selection errors.",
-        explanationAr: "الفصل عند الرف يمنع أخطاء الاختيار."
+        explanation: "Separation at the shelf prevents selection errors. Shelf alerts provide a visual cue, reducing the risk of selecting the wrong medication.",
+        explanationAr: "الفصل عند الرف يمنع أخطاء الاختيار. تنبيهات الرف توفر إشارة بصرية، مما يقلل من خطر اختيار الدواء الخاطئ."
       },
       {
         id: "q-L06-039-07",
@@ -9689,8 +9689,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعطاؤها دون فحص"
         ],
         correctIndex: 1,
-        explanation: "Documented safe storage prevents confusion.",
-        explanationAr: "التخزين الآمن الموثق يمنع الالتباس."
+        explanation: "Documented safe storage prevents confusion. Safe storage and documentation ensure the patient’s medications are accessible and accounted for.",
+        explanationAr: "التخزين الآمن الموثق يمنع الالتباس. التخزين الآمن والتوثيق يضمنان أن أدوية المريض متاحة ومسجلة."
       },
       {
         id: "q-L06-039-08",
@@ -9709,8 +9709,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مستودع بارد وجاف"
         ],
         correctIndex: 2,
-        explanation: "Humidity and heat degrade medicines.",
-        explanationAr: "الرطوبة والحرارة تفسدان الأدوية."
+        explanation: "Humidity and heat degrade medicines. Bathroom humidity and temperature fluctuations degrade medications, reducing their potency.",
+        explanationAr: "الرطوبة والحرارة تفسدان الأدوية. رطوبة الحمام وتقلبات الحرارة تفسدان الأدوية، مما يقلل من فعاليتها."
       },
       {
         id: "q-L06-039-09",
@@ -9729,8 +9729,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "المخزون المنتهي أو المفقود يؤخر علاج الطوارئ"
         ],
         correctIndex: 3,
-        explanation: "Readiness decides outcomes in an emergency.",
-        explanationAr: "الجاهزية تحدد النتائج في الطارئ."
+        explanation: "Readiness decides outcomes in an emergency. Regular checks ensure all emergency medications are available and functional when needed.",
+        explanationAr: "الجاهزية تحدد النتائج في الطارئ. الفحوصات المنتظمة تضمن أن جميع أدوية الطوارئ متاحة وفعالة عند الحاجة."
       },
       {
         id: "q-L06-039-10",
@@ -9749,8 +9749,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الاحتفاظ بها في الثلاجة"
         ],
         correctIndex: 0,
-        explanation: "Leftover antibiotics are unsafe and drive resistance.",
-        explanationAr: "المضادات المتبقية غير آمنة وتزيد المقاومة."
+        explanation: "Leftover antibiotics are unsafe and drive resistance. Returning antibiotics to the pharmacy prevents misuse and supports proper disposal practices.",
+        explanationAr: "المضادات المتبقية غير آمنة وتزيد المقاومة. إعادة المضادات الحيوية إلى الصيدلية تمنع سوء الاستخدام وتدعم ممارسات التخلص السليم."
       },
       {
         id: "q-L06-039-11",
@@ -9769,8 +9769,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إعطاء جرعة أكبر"
         ],
         correctIndex: 1,
-        explanation: "Stability limits are defined by the product.",
-        explanationAr: "حدود الاستقرار يحددها المنتج."
+        explanation: "Stability limits are defined by the product. Product stability data ensures safety after temperature exposure.",
+        explanationAr: "حدود الاستقرار يحددها المنتج. بيانات استقرار المنتج تضمن السلامة بعد التعرض لدرجة الحرارة."
       },
       {
         id: "q-L06-039-12",
@@ -9789,8 +9789,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "التخزين بجانب السرير"
         ],
         correctIndex: 2,
-        explanation: "Accountability plus security limits access.",
-        explanationAr: "المساءلة مع الأمان تحد من الوصول."
+        explanation: "Accountability plus security limits access. Locked storage with named key holders makes access accountable, and regular checks reveal missing stock early.",
+        explanationAr: "المساءلة مع الأمان تحد من الوصول. التخزين المقفل مع حاملي مفاتيح محددين يجعل الوصول خاضعاً للمساءلة، والفحوص المنتظمة تكشف النقص مبكراً."
       }
     ]
   },
@@ -9820,8 +9820,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "اليوم التالي"
         ],
         correctIndex: 0,
-        explanation: "Concurrent recording keeps it truthful.",
-        explanationAr: "التسجيل المتزامن يبقيه صادقاً."
+        explanation: "Concurrent recording keeps it truthful. Recording at administration prevents a second nurse repeating the dose and keeps the record true to what happened.",
+        explanationAr: "التسجيل المتزامن يبقيه صادقاً. التسجيل عند الإعطاء يمنع ممرضاً ثانياً من تكرار الجرعة ويبقي السجل مطابقاً لما حدث."
       },
       {
         id: "q-L06-040-02",
@@ -9880,8 +9880,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "الأدوية المُعطاة، المستحقة، الموقوفة، الجارية والجديدة"
         ],
         correctIndex: 3,
-        explanation: "The next nurse needs the whole plan.",
-        explanationAr: "الممرض التالي يحتاج الخطة كاملة."
+        explanation: "The next nurse needs the whole plan. Given, due, withheld, running and new medicines together tell the next nurse exactly what still needs action.",
+        explanationAr: "الممرض التالي يحتاج الخطة كاملة. الأدوية المعطاة والمستحقة والمحجوبة والجارية والجديدة معاً تخبر الممرض التالي بما يحتاج إجراء بالضبط."
       },
       {
         id: "q-L06-040-05",
@@ -9900,8 +9900,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تسجيله كملغي"
         ],
         correctIndex: 0,
-        explanation: "The actual time prevents a duplicate dose.",
-        explanationAr: "الوقت الفعلي يمنع تكرار الجرعة."
+        explanation: "The actual time prevents a duplicate dose. Recording the actual time given, rather than the time of writing, prevents the dose being repeated too soon.",
+        explanationAr: "الوقت الفعلي يمنع تكرار الجرعة. تسجيل وقت الإعطاء الفعلي لا وقت الكتابة يمنع تكرار الجرعة قبل أوانها."
       },
       {
         id: "q-L06-040-06",
@@ -9940,8 +9940,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تركه خاطئاً"
         ],
         correctIndex: 2,
-        explanation: "Audit trails require the original to remain.",
-        explanationAr: "مسار التدقيق يتطلب بقاء الأصل."
+        explanation: "Audit trails require the original to remain. An addendum keeps the original entry visible for audit, whereas deleting it hides what was first recorded.",
+        explanationAr: "مسار التدقيق يتطلب بقاء الأصل. الإضافة التصحيحية تبقي القيد الأصلي ظاهراً للتدقيق، بينما حذفه يخفي ما سُجل أولاً."
       },
       {
         id: "q-L06-040-08",
@@ -9960,8 +9960,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "معدل التسريحة ودواء جديد عالي الإنذار"
         ],
         correctIndex: 3,
-        explanation: "Errors in these cause immediate harm.",
-        explanationAr: "الأخطاء فيها تسبب ضرراً فورياً."
+        explanation: "Errors in these cause immediate harm. Critical details like infusion rates require verification to prevent errors.",
+        explanationAr: "الأخطاء فيها تسبب ضرراً فورياً. التفاصيل الحرجة مثل معدلات التسريب تتطلب التحقق لمنع الأخطاء."
       },
       {
         id: "q-L06-040-09",
@@ -9980,8 +9980,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "جرعة مضاعفة لاحقاً"
         ],
         correctIndex: 0,
-        explanation: "Refusal documentation supports continuity.",
-        explanationAr: "توثيق الرفض يدعم الاستمرارية."
+        explanation: "Refusal documentation supports continuity. Recording the refusal and its reason lets the prescriber review the plan instead of the dose simply disappearing.",
+        explanationAr: "توثيق الرفض يدعم الاستمرارية. تسجيل الرفض وسببه يتيح للطبيب الواصف مراجعة الخطة بدلاً من اختفاء الجرعة ببساطة."
       },
       {
         id: "q-L06-040-10",
@@ -10000,8 +10000,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "التوقيع لكليهما"
         ],
         correctIndex: 1,
-        explanation: "Signing for another person breaks accountability.",
-        explanationAr: "التوقيع عن آخر يكسر المساءلة."
+        explanation: "Signing for another person breaks accountability. Personal signatures ensure individual responsibility for administration.",
+        explanationAr: "التوقيع عن آخر يكسر المساءلة. التوقيعات الشخصية تضمن المسؤولية الفردية عن الإعطاء."
       },
       {
         id: "q-L06-040-11",
@@ -10020,8 +10020,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تخطي المراجعة عند الانشغال"
         ],
         correctIndex: 2,
-        explanation: "Accurate records and clear handover close the gap.",
-        explanationAr: "السجلات الدقيقة والتسليم الواضح يغلقان الفجوة."
+        explanation: "Accurate records and clear handover close the gap. Structured handovers with read-back minimize shift-related errors.",
+        explanationAr: "السجلات الدقيقة والتسليم الواضح يغلقان الفجوة. التسليم المنظم مع إعادة القراءة للتأكيد يقلل الأخطاء المتعلقة بتغير الوردية."
       },
       {
         id: "q-L06-040-12",
@@ -10040,8 +10040,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "طرح النمط لمراجعة الدواء والتوقيت"
         ],
         correctIndex: 3,
-        explanation: "A repeated pattern needs clinical review.",
-        explanationAr: "النمط المتكرر يحتاج مراجعة سريرية."
+        explanation: "A repeated pattern needs clinical review. Vomiting after every dose suggests the drug, dose or timing is wrong, so the pattern is raised for prescriber review.",
+        explanationAr: "النمط المتكرر يحتاج مراجعة سريرية. القيء بعد كل جرعة يشير إلى خطأ في الدواء أو الجرعة أو التوقيت، لذا يُرفع النمط لمراجعة الطبيب الواصف."
       }
     ]
   },
@@ -10071,8 +10071,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "أوقات الوجبات"
         ],
         correctIndex: 1,
-        explanation: "Reduced clearance means accumulation.",
-        explanationAr: "انخفاض التصفية يعني التراكم."
+        explanation: "Reduced clearance means accumulation. When creatinine rises, renally cleared drugs accumulate at the usual dose, so dose or interval must be reviewed.",
+        explanationAr: "انخفاض التصفية يعني التراكم. عند ارتفاع الكرياتينين تتراكم الأدوية المطروحة كلوياً بالجرعة المعتادة، لذا يجب مراجعة الجرعة أو الفاصل."
       },
       {
         id: "q-L06-041-02",
@@ -10091,8 +10091,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "استبدال الوارفارين"
         ],
         correctIndex: 2,
-        explanation: "Infection and interaction both raise INR.",
-        explanationAr: "العدوى والتداخل يرفعان النسبة."
+        explanation: "Infection and interaction both raise INR. Some antibiotics reduce vitamin K production or warfarin metabolism, and the infection itself can raise the INR further.",
+        explanationAr: "العدوى والتداخل يرفعان النسبة. بعض المضادات تقلل إنتاج فيتامين ك أو استقلاب الوارفارين، والعدوى نفسها قد ترفع النسبة المعيارية أكثر."
       },
       {
         id: "q-L06-041-03",
@@ -10111,8 +10111,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مضاد حيوي ضمن نافذته الزمنية"
         ],
         correctIndex: 3,
-        explanation: "Delayed antibiotics reduce effectiveness.",
-        explanationAr: "تأخير المضادات يقلل الفعالية."
+        explanation: "Delayed antibiotics reduce effectiveness. Time-sensitive antibiotics require prompt administration to maintain efficacy.",
+        explanationAr: "تأخير المضادات يقلل الفعالية. المضادات الحساسة للوقت تتطلب إعطاءً سريعاً للحفاظ على فعاليتها."
       },
       {
         id: "q-L06-041-04",
@@ -10151,8 +10151,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تقييد السوائل"
         ],
         correctIndex: 1,
-        explanation: "Low potassium risks arrhythmia, especially with digoxin.",
-        explanationAr: "انخفاض البوتاسيوم يخاطر بالنظم خاصة مع الديجوكسين."
+        explanation: "Low potassium risks arrhythmia, especially with digoxin. Hypokalemia from furosemide increases arrhythmia risk, especially with concurrent digoxin.",
+        explanationAr: "انخفاض البوتاسيوم يخاطر بالنظم خاصة مع الديجوكسين. نقص البوتاسيوم الناتج عن الفوروسيميد يزيد خطر اضطراب النظم، خاصة مع الديجوكسين."
       },
       {
         id: "q-L06-041-06",
@@ -10171,8 +10171,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "المغادرة دون إخبار أحد"
         ],
         correctIndex: 2,
-        explanation: "Honesty and escalation protect the patient.",
-        explanationAr: "الصدق والتصعيد يحميان المريض."
+        explanation: "Honesty and escalation protect the patient. Escalation ensures tasks are completed safely by the next shift.",
+        explanationAr: "الصدق والتصعيد يحميان المريض. التصعيد يضمن إكمال المهام المتبقية بأمان من قبل الوردية التالية."
       },
       {
         id: "q-L06-041-07",
@@ -10191,8 +10191,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إيقاف الجرعة حسب التعليمات والإبلاغ للتقييم"
         ],
         correctIndex: 3,
-        explanation: "Dehydration raises lactic acidosis risk.",
-        explanationAr: "الجفاف يرفع خطر الحُماض اللبني."
+        explanation: "Dehydration raises lactic acidosis risk. Metformin in dehydration increases lactic acidosis risk, requiring dose withholding.",
+        explanationAr: "الجفاف يرفع خطر الحُماض اللبني. الميتفورمين في حالة الجفاف يزيد خطر الحُماض اللبني، مما يتطلب إيقاف الجرعة."
       },
       {
         id: "q-L06-041-08",
@@ -10211,8 +10211,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تجاهل الدرجة"
         ],
         correctIndex: 0,
-        explanation: "Effect and sedation must both be checked.",
-        explanationAr: "يجب فحص الأثر والتهدئة معاً."
+        explanation: "Effect and sedation must both be checked. Pain relief and sedation levels must be reassessed to ensure patient safety.",
+        explanationAr: "يجب فحص الأثر والتهدئة معاً. يجب إعادة تقييم مستوى تخفيف الألم والتهدئة لضمان سلامة المريض."
       },
       {
         id: "q-L06-041-09",
@@ -10231,8 +10231,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "درجة حرارة 36.8"
         ],
         correctIndex: 1,
-        explanation: "Symptomatic bradycardia needs review.",
-        explanationAr: "بطء القلب المصحوب بأعراض يحتاج مراجعة."
+        explanation: "Symptomatic bradycardia needs review. Bradycardia with dizziness indicates potential beta blocker toxicity.",
+        explanationAr: "بطء القلب المصحوب بأعراض يحتاج مراجعة. بطء القلب مع الدوار يشير إلى احتمال سمية حاصرات بيتا."
       },
       {
         id: "q-L06-041-10",
@@ -10271,8 +10271,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "مدرر، ومثبط الإنزيم المحول للأنجيوتنسين، ومضاد التهاب لا ستيرويدي لدى مريض مسن"
         ],
         correctIndex: 3,
-        explanation: "The triple combination risks acute kidney injury.",
-        explanationAr: "التركيب الثلاثي يخاطر بإصابة كلوية حادة."
+        explanation: "The triple combination risks acute kidney injury. Diuretics, ACE inhibitors, and NSAIDs together reduce renal perfusion in elderly patients.",
+        explanationAr: "التركيب الثلاثي يخاطر بإصابة كلوية حادة. مدرات البول ومثبطات الإنزيم المحول للأنجيوتنسين ومضادات الالتهاب غير الستيرويدية معاً تقلل التروية الكلوية لدى كبار السن."
       },
       {
         id: "q-L06-041-12",
@@ -10291,8 +10291,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "التوثيق والمتابعة"
         ],
         correctIndex: 0,
-        explanation: "Assessment and monitoring close the loop.",
-        explanationAr: "التقييم والمراقبة يغلقان الحلقة."
+        explanation: "Assessment and monitoring close the loop. Monitoring effects ensures appropriate adjustments to medication therapy.",
+        explanationAr: "التقييم والمراقبة يغلقان الحلقة. مراقبة الآثار تضمن تعديلات مناسبة للعلاج الدوائي."
       }
     ]
   },
@@ -10322,8 +10322,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "تخطيه"
         ],
         correctIndex: 2,
-        explanation: "Principles answer more questions than facts.",
-        explanationAr: "المبادئ تجيب على أسئلة أكثر من الحقائق."
+        explanation: "Principles answer more questions than facts. Safe practice principles apply across unfamiliar medication scenarios.",
+        explanationAr: "المبادئ تجيب على أسئلة أكثر من الحقائق. مبادئ الممارسة الآمنة تنطبق على جميع سيناريوهات الأدوية غير المألوفة."
       },
       {
         id: "q-L06-042-02",
@@ -10382,8 +10382,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "إجابة بلا وحدة"
         ],
         correctIndex: 1,
-        explanation: "Decimal placement is the usual cause.",
-        explanationAr: "موضع الفاصلة هو السبب المعتاد."
+        explanation: "Decimal placement is the usual cause. Decimal errors in calculations often lead to extreme dose discrepancies.",
+        explanationAr: "موضع الفاصلة هو السبب المعتاد. أخطاء الفاصلة العشرية في الحسابات تؤدي غالباً إلى اختلافات كبيرة في الجرعات."
       },
       {
         id: "q-L06-042-05",
@@ -10402,8 +10402,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "زيادة السرعة"
         ],
         correctIndex: 2,
-        explanation: "Stopping limits exposure immediately.",
-        explanationAr: "الإيقاف يحد التعرض فوراً."
+        explanation: "Stopping limits exposure immediately. Stopping the infusion limits how much drug the patient receives while airway, breathing and circulation are assessed.",
+        explanationAr: "الإيقاف يحد التعرض فوراً. إيقاف التسريب يحد كمية الدواء التي يتلقاها المريض أثناء تقييم مجرى الهواء والتنفس والدورة الدموية."
       },
       {
         id: "q-L06-042-06",
@@ -10422,8 +10422,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "التوقف توضيح الأمر والحساب"
         ],
         correctIndex: 3,
-        explanation: "Clarification is safer than a guess.",
-        explanationAr: "الاستيضاح أسلم من التخمين."
+        explanation: "Clarification is safer than a guess. Stopping to clarify prevents potential medication errors from incorrect volumes.",
+        explanationAr: "الاستيضاح أسلم من التخمين. التوقف للاستيضاح يمنع أخطاء الدواء الناتجة عن الحجم الخاطئ."
       },
       {
         id: "q-L06-042-07",
@@ -10442,8 +10442,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "فيتامين"
         ],
         correctIndex: 0,
-        explanation: "Withdrawal can cause adrenal insufficiency.",
-        explanationAr: "السحب قد يسبب قصوراً كظرياً."
+        explanation: "Withdrawal can cause adrenal insufficiency. Long-term steroids suppress the hypothalamic-pituitary-adrenal axis, so stopping suddenly leaves too little cortisol.",
+        explanationAr: "السحب قد يسبب قصوراً كظرياً. الستيرويدات طويلة الأمد تثبط محور الوطاء-النخامية-الكظر، لذا يترك الإيقاف المفاجئ كورتيزولاً غير كافٍ."
       },
       {
         id: "q-L06-042-08",
@@ -10482,8 +10482,8 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "قرص فوار"
         ],
         correctIndex: 2,
-        explanation: "Crushing releases the whole dose at once.",
-        explanationAr: "السحق يطلق الجرعة كلها."
+        explanation: "Crushing releases the whole dose at once. Modified-release tablets have a controlled-release matrix that crushing destroys.",
+        explanationAr: "السحق يطلق الجرعة كلها. الأقراص ممتدة المفعول تحتوي آلية تحرر متحكم به يدمرها السحق."
       },
       {
         id: "q-L06-042-10",

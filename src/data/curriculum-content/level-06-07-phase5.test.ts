@@ -18,10 +18,32 @@
 // after: Level 6 average 423 words (min 364), Level 7 average 432
 // (min 366). The 59 shortest Level 6 rationales and 60 shortest
 // Level 7 rationales were deepened in English and Arabic; shortest
-// rationale is now 35 English chars in Level 6 and 39 in Level 7.
-// Honest gap: 178 Level 6 and 50 Level 7 English rationales remain
-// below the 45-char floor, and 299 Level 6 Arabic rationales remain
-// below 40 chars; closing those needs another rationale pass.
+// rationale was then 35 English chars in Level 6 and 39 in Level 7,
+// with 178 Level 6 and 50 Level 7 English rationales still below the
+// 45-char floor and 299 Level 6 Arabic rationales below 40 chars.
+//
+// Phase 6 (2026-12-06) closed that rationale gap to the Level 3 floor
+// (English > 60 chars, Arabic > 40 chars) in the authored sources
+// gen/content/l06-*.mjs and l07-*.mjs: every question below either
+// floor — 402 of 504 in Level 6 (395 English <= 60, 318 Arabic
+// <= 40) and 226 of 504 in Level 7 (226 English <= 60, none Arabic)
+// — received one appended, question-specific sentence in English with
+// its Arabic translation (mechanism, monitoring, nursing action or
+// why a wrong option fails). After regeneration no rationale in
+// either level is at or below the floor: Level 6 minimum 61 English
+// / 41 Arabic chars (average 142/113), Level 7 minimum 61/45
+// (average 109/99); the deepened rationales themselves average
+// 155/124 chars in Level 6 and 147/135 in Level 7. No stem, option,
+// Arabic option or correct answer changed in Phase 6 (verified
+// mechanically for all 1,008 questions against the Phase 6 baseline;
+// lesson files level-06.ts and level-07.ts are byte-identical to
+// before the pass). One pre-existing Arabic mistranslation was
+// corrected in a deepened rationale (NV-L06-001: "indication" had
+// been rendered as "evidence"). Drafting was council-assisted
+// (Gemini 239, Cohere 385, Groq 4 extensions; Gemini then hit its
+// free daily quota and Groq its rate limit, so neither was retried),
+// every extension was read on review, and 228 were corrected or
+// rewritten where they were inaccurate, mistranslated or generic.
 //
 // No question stem, option or correct answer was changed in either
 // level (verified mechanically against the pre-Phase-5 sources for
@@ -73,8 +95,8 @@ const LEVELS = [
     lessons: LEVEL_06_LESSONS,
     first: 'NV-L06-001',
     last: 'NV-L06-042',
-    rationaleFloorEn: 34,
-    rationaleFloorAr: 20,
+    rationaleFloorEn: 60,
+    rationaleFloorAr: 40,
   },
   {
     level: 7,
@@ -83,8 +105,8 @@ const LEVELS = [
     lessons: LEVEL_07_LESSONS,
     first: 'NV-L07-001',
     last: 'NV-L07-042',
-    rationaleFloorEn: 38,
-    rationaleFloorAr: 44,
+    rationaleFloorEn: 60,
+    rationaleFloorAr: 40,
   },
 ];
 
@@ -177,10 +199,9 @@ for (const { level, content, quizzes, lessons, first, last, rationaleFloorEn, ra
           expect(question.correctIndex).toBeLessThan(4);
           expect(question.question.trim().length).toBeGreaterThanOrEqual(10);
           expect(question.questionAr ?? '').toMatch(ARABIC);
-          // Rationale floors after Phase 5 deepening of the shortest
-          // rationales (pre-Phase-5 minima were 27 EN chars in L6 and
-          // 25 in L7). Remaining below-45 gap is documented in the
-          // header; these floors lock in the gain without claiming it.
+          // Level 3 rationale floor (EN > 60, AR > 40), reached for
+          // every question in Phase 6 (see header); pre-Phase-5
+          // minima were 27 EN chars in L6 and 25 in L7.
           expect(question.explanation.trim().length).toBeGreaterThan(rationaleFloorEn);
           expect(question.explanationAr ?? '').toMatch(ARABIC);
           expect((question.explanationAr ?? '').trim().length).toBeGreaterThan(rationaleFloorAr);

@@ -33,11 +33,19 @@
 // (EN > 60, AR > 40). Phase 5 (2026-12-06) deepened all 31 affected
 // questions in the authored sources gen/content/l04-*.mjs (English and
 // Arabic) and regenerated quizzes-level-04.ts; no stem, option or
-// correct answer changed, and level-04.ts lesson bodies were preserved
-// as Phase 4 left them (they are not yet backported to gen sources —
-// regeneration of level-04.ts would drop them). Five Arabic options
-// remain abbreviation-only (cranial nerve numerals VII/XI/V/III, SBAR).
-// The floors asserted below are now the Level 3 floor itself.
+// correct answer changed. The Phase 4 lesson-body edits, which Phase 4
+// had made directly in the generated level-04.ts, were backported to
+// the authored sources gen/content/l04-*.mjs in Phase 6 (2026-12-06):
+// 138 body strings (bodyEn + bodyAr) across 69 sections — the 68
+// scenario additions plus the four clinical corrections above (three
+// of which also carry a scenario; NV-L04-019 is correction-only).
+// Regeneration after the backport reproduced quizzes-level-04.ts
+// byte-identically and level-04.ts identically except for the removal
+// of the old Phase 4 header note, whose history is recorded here; no
+// lesson content was lost, and regeneration is now safe. Five Arabic
+// options remain abbreviation-only (cranial nerve numerals
+// VII/XI/V/III, SBAR). The floors asserted below are now the Level 3
+// floor itself.
 import { describe, expect, it } from '@jest/globals';
 import { LEVEL_04_CONTENT } from './level-04';
 import { LEVEL_04_QUIZZES } from './quizzes-level-04';
