@@ -32,6 +32,12 @@ export const FEATURE_FLAGS = {
    * the UI says so — no rival teams or scores are invented.
    */
   competitions: true,
+  /**
+   * CPD self-tracking log (goal 8 foundation, Phase 4). ON: hours are
+   * computed on-device from real completed lessons/quiz attempts and
+   * labelled self-tracked, NOT accredited (src/commerce/cpd.ts).
+   */
+  cpdSelfTracking: true,
   /** Accredited CPD/CME hours (goal 8) — needs licensed partner. */
   cpdCme: false,
   /** International jobs board (goal 14) — needs licensed partners. */

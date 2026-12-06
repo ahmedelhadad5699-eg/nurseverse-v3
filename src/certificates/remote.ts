@@ -7,6 +7,7 @@
  * and there is no update path at all, so an issued record cannot be rewritten.
  */
 import type { Certificate, CertificateStatus, CertificateRequirementResult } from '../engine/certificate';
+import { SUPABASE_ANON_KEY, SUPABASE_URL } from '../backend/config';
 
 export interface CertificateApi {
   url: string;
@@ -14,8 +15,13 @@ export interface CertificateApi {
 }
 
 export function certificateApiConfig(): CertificateApi {
-  const url = (process.env.EXPO_PUBLIC_SUPABASE_URL ?? '').replace(/\/+$/, '');
-  const key = process.env.EXPO_PUBLIC_SUPABASE_APP_KEY ?? '';
+  // Same fallback as reviews/remote.ts apiConfig(): a build made without
+  // the EXPO_PUBLIC_* variables must still reach the one public project
+  // in src/backend/config.ts, or certificates silently report "not
+  // configured" while sign-in and progress sync work. The publishable
+  // key is public by design; RLS is the protection, not key secrecy.
+  const url = ((process.env.EXPO_PUBLIC_SUPABASE_URL ?? '').trim() || SUPABASE_URL).replace(/\/+$/, '');
+  const key = (process.env.EXPO_PUBLIC_SUPABASE_APP_KEY ?? '').trim() || SUPABASE_ANON_KEY;
   return { url, key };
 }
 

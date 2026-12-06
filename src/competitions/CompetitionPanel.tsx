@@ -1,13 +1,16 @@
 /**
  * NurseVerse V3 — University Competitions panel (goal 6).
  *
- * Rendered inside Challenges. Everything here is real and local:
- * teams are created/joined by code and persisted on this device,
- * rounds use real questions from the NCLEX diagnostic bank with a
- * real countdown, and the leaderboard aggregates only results
- * recorded on this device. Cross-device scores need the backend
- * migration (db/schema-v5.4-community-competitions.sql, applied
- * manually by Ahmed) — the copy says so instead of faking rivals.
+ * Rendered inside Challenges. Everything here is real and
+ * local-first: teams are created/joined by code and persisted on
+ * this device, rounds use real questions from the NCLEX diagnostic
+ * bank with a real countdown, and the leaderboard aggregates results
+ * recorded on this device. Phase 4 wires sync through
+ * src/competitions/remote.ts: when signed in and Ahmed has applied
+ * db/schema-v5.4-community-competitions.sql, teams/membership/results
+ * push to the server and the server leaderboard merges in. Until
+ * then sync attempts fail honestly, scores stay on this device, and
+ * the copy says so instead of faking rivals.
  */
 
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
@@ -29,6 +32,7 @@ import {
   createTeam,
   joinTeam,
   loadCompetitionsState,
+  mergeLeaderboards,
   normalizeTeamCode,
   recordResult,
   saveCompetitionsState,
@@ -36,8 +40,15 @@ import {
   validateTeamInput,
   type CompetitionTeam,
   type CompetitionsState,
+  type LeaderboardRow,
   type RoundResult,
 } from './logic';
+import {
+  fetchRemoteLeaderboard,
+  submitRemoteResult,
+  syncTeamToRemote,
+  type CompetitionResult,
+} from './remote';
 
 interface ActiveRound {
   team: CompetitionTeam;
@@ -68,10 +79,59 @@ export default function CompetitionPanel() {
   const [lastResult, setLastResult] = useState<RoundResult | null>(null);
   const [lastQuestions, setLastQuestions] = useState<DiagnosticQuestion[]>([]);
   const [lastAnswers, setLastAnswers] = useState<Record<string, number>>({});
+  // Server leaderboard rows; null until a real fetch succeeds.
+  const [remoteLeaderboard, setRemoteLeaderboard] = useState<LeaderboardRow[] | null>(null);
+  const [syncMessage, setSyncMessage] = useState<string | null>(null);
   const stateRef = useRef(state);
   stateRef.current = state;
   const roundRef = useRef(round);
   roundRef.current = round;
+
+  const noteSync = useCallback(<T,>(result: CompetitionResult<T>): boolean => {
+    if (result.ok) {
+      setSyncMessage(null);
+      return true;
+    }
+    setSyncMessage(result.message);
+    return false;
+  }, []);
+
+  const refreshRemoteLeaderboard = useCallback(async (): Promise<boolean> => {
+    const result = await fetchRemoteLeaderboard();
+    if (result.ok) {
+      setRemoteLeaderboard(result.data);
+      setSyncMessage(null);
+      return true;
+    }
+    setSyncMessage(result.message);
+    return false;
+  }, []);
+
+  /**
+   * Push local teams + results, then pull the server leaderboard.
+   * submitRemoteResult dedupes by (user, team, finished_at), so
+   * backfilling history never double-counts. Any failure leaves the
+   * local state untouched and the copy honest.
+   */
+  const syncCompetitions = useCallback(
+    async (snapshot: CompetitionsState) => {
+      const syncedCodes = new Set<string>();
+      let firstFailure: string | null = null;
+      for (const team of snapshot.teams) {
+        const result = await syncTeamToRemote(team);
+        if (result.ok) syncedCodes.add(team.code);
+        else if (!firstFailure) firstFailure = result.message;
+      }
+      for (const result of snapshot.results.slice(-100)) {
+        if (!syncedCodes.has(result.teamCode)) continue;
+        const submitted = await submitRemoteResult(result);
+        if (!submitted.ok && !firstFailure) firstFailure = submitted.message;
+      }
+      const pulled = await refreshRemoteLeaderboard();
+      if (!pulled && firstFailure) setSyncMessage(firstFailure);
+    },
+    [refreshRemoteLeaderboard],
+  );
 
   useEffect(() => {
     let cancelled = false;
@@ -79,12 +139,14 @@ export default function CompetitionPanel() {
       if (!cancelled) {
         setState(loadedState);
         setLoaded(true);
+        // Local first, sync after — failure changes nothing local.
+        void syncCompetitions(loadedState);
       }
     });
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, [syncCompetitions]);
 
   // Prefill from the real local profile when it exists (never invented).
   useEffect(() => {
@@ -104,7 +166,11 @@ export default function CompetitionPanel() {
     () => state.teams.find((t) => t.code === state.activeTeamCode) ?? null,
     [state.teams, state.activeTeamCode],
   );
-  const leaderboard = useMemo(() => computeLeaderboard(state.results), [state.results]);
+  const leaderboard = useMemo(
+    () => mergeLeaderboards(computeLeaderboard(state.results), remoteLeaderboard ?? []),
+    [state.results, remoteLeaderboard],
+  );
+  const syncLive = remoteLeaderboard !== null;
   const history = useMemo(
     () => [...state.results].sort((a, b) => (a.finishedAtISO < b.finishedAtISO ? 1 : -1)),
     [state.results],
@@ -128,8 +194,16 @@ export default function CompetitionPanel() {
       setLastQuestions(finished.questions);
       setLastAnswers(answers);
       setRound(null);
+      // Local result is saved first; sync after (team membership
+      // first, RLS requires it). Failure keeps the local score.
+      void (async () => {
+        const teamSync = await syncTeamToRemote(finished.team);
+        if (!noteSync(teamSync)) return;
+        const submitted = await submitRemoteResult(result);
+        if (noteSync(submitted)) await refreshRemoteLeaderboard();
+      })();
     },
-    [persist],
+    [persist, noteSync, refreshRemoteLeaderboard],
   );
 
   // Real countdown; at zero the round auto-submits with the answers given.
@@ -159,6 +233,7 @@ export default function CompetitionPanel() {
     try {
       const team = createTeam(input, new Date().toISOString(), String(Math.random()));
       persist(addCreatedTeam(stateRef.current, team));
+      void syncTeamToRemote(team).then(noteSync);
       setFormError('');
       setNotice(
         `Team created. Share code ${team.code} with your university teammates so they can join with the same code.`,
@@ -179,6 +254,7 @@ export default function CompetitionPanel() {
         new Date().toISOString(),
       );
       persist(next);
+      void syncTeamToRemote(team).then(noteSync);
       setFormError('');
       setNotice(
         `Joined ${team.name} (${team.code}). Rounds you play on this device now count for this team.`,
@@ -244,10 +320,11 @@ export default function CompetitionPanel() {
           أسئلة مؤقتة من بنك أسئلة NCLEX الحقيقي، ونفس الأسئلة لفريقك كله في اليوم نفسه.
         </Text>
         <Text style={styles.scopeNote}>
-          Scores are recorded on this device. Scores from teammates&apos; devices join the
-          leaderboard after the competition backend is switched on — no rival teams or scores are
-          invented meanwhile.
+          {syncLive
+            ? 'Competition sync is on: your teams and scores sync to your account, and the leaderboard includes real scores from signed-in teammates.'
+            : 'Scores are recorded on this device first. They sync — and teammates’ scores join the leaderboard — once you are signed in and the competition backend is switched on. No rival teams or scores are invented meanwhile.'}
         </Text>
+        {!syncLive && syncMessage ? <Text style={styles.scopeNote}>{syncMessage}</Text> : null}
       </Card>
 
       {notice ? (
@@ -447,7 +524,11 @@ export default function CompetitionPanel() {
       {leaderboard.length === 0 ? (
         <EmptyState
           title="No recorded scores yet"
-          message="The leaderboard is built only from rounds actually played and recorded on this device. Finish a round and your team appears here."
+          message={
+            syncLive
+              ? 'The leaderboard is built only from rounds actually played and recorded. Finish a round and your team appears here.'
+              : 'The leaderboard is built only from rounds actually played and recorded on this device. Finish a round and your team appears here.'
+          }
         />
       ) : (
         leaderboard.map((row, index) => (
@@ -463,8 +544,9 @@ export default function CompetitionPanel() {
         ))
       )}
       <Text style={styles.scopeNote}>
-        Only scores recorded on this device are ranked. Other universities appear when the
-        competition backend is switched on and their real scores arrive.
+        {syncLive
+          ? 'Ranked from real recorded scores, including synced scores from signed-in teammates’ devices.'
+          : 'Only scores recorded on this device are ranked for now. Other universities appear once the competition backend is switched on, you are signed in, and their real scores sync.'}
       </Text>
 
       <SectionHeader title="Round history" />

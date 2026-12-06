@@ -8,6 +8,8 @@ describe('feature flags', () => {
     // Phase 3: competitions are real end-to-end locally (team codes,
     // timed rounds, recorded-score leaderboard).
     expect(isFeatureEnabled('competitions')).toBe(true);
+    // Phase 4: CPD self-tracking log is real on-device (not accredited).
+    expect(isFeatureEnabled('cpdSelfTracking')).toBe(true);
   });
 
   it('keeps unbuilt/regulated modules off until they are real', () => {

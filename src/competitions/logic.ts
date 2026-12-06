@@ -9,15 +9,18 @@
  *   diagnostic bank (src/diagnostic/questions.ts). The question set is
  *   chosen deterministically from team code + date, so teammates who
  *   play the same day on any device face the same questions.
- * - Scoring is computed from the answers actually given; the
+ * - Scoring is computed from the answers actually given; the local
  *   leaderboard aggregates ONLY results recorded on this device.
  *   No other universities, teams, scores or rankings are invented.
- * - Cross-device sync needs the tables in
- *   db/schema-v5.4-community-competitions.sql (Ahmed applies it
- *   manually). Until then the UI says plainly that scores from other
- *   devices are not included — that is honest scope, not a dead end:
- *   create/join/play/score/leaderboard all work end-to-end locally,
- *   which is why the competitions flag is ON.
+ * - Cross-device sync is wired in src/competitions/remote.ts and
+ *   switches on when Ahmed applies
+ *   db/schema-v5.4-community-competitions.sql and the learner is
+ *   signed in: teams/membership/results are pushed and the server
+ *   leaderboard is merged in (mergeLeaderboards below). Until the
+ *   SQL is applied every sync attempt fails honestly and the UI
+ *   says scores from other devices are not included yet — that is
+ *   honest scope, not a dead end: create/join/play/score/leaderboard
+ *   all work end-to-end locally, which is why the flag is ON.
  *
  * AsyncStorage is loaded lazily inside the storage helpers only (same
  * pattern as src/diagnostic/logic.ts) so the pure functions stay
@@ -168,8 +171,10 @@ export function createTeam(
  * team identity (name/university) wins — a joiner cannot rename a team.
  * If it does not exist here, the joiner supplies the name/university
  * their captain shared; that registers the code on this device so
- * rounds played here count for that team. Scores from other devices
- * are NOT fetched (no backend yet) and the UI says so.
+ * rounds played here count for that team. When signed in and the
+ * competition backend is switched on (v5.4 applied), membership and
+ * scores also sync via src/competitions/remote.ts; until then the UI
+ * says scores from other devices are not included yet.
  */
 export function joinTeam(
   state: CompetitionsState,
@@ -336,6 +341,46 @@ export function computeLeaderboard(results: RoundResult[]): LeaderboardRow[] {
     row.bestPct = Math.max(row.bestPct, r.pct);
     if (r.finishedAtISO > row.lastPlayedISO) row.lastPlayedISO = r.finishedAtISO;
     byCode.set(r.teamCode, row);
+  }
+  return Array.from(byCode.values()).sort(
+    (a, b) =>
+      b.totalPoints - a.totalPoints ||
+      b.bestPct - a.bestPct ||
+      a.teamName.localeCompare(b.teamName),
+  );
+}
+
+/**
+ * Merge the on-device leaderboard with the server one (real synced
+ * scores from signed-in teammates' devices). Per team the larger
+ * recorded totals win — the server row includes other devices, the
+ * local row may include rounds not synced yet — so merging never
+ * double-counts a round that exists on both sides and never invents
+ * points. With no server rows this is exactly the local leaderboard.
+ */
+export function mergeLeaderboards(
+  local: LeaderboardRow[],
+  remote: LeaderboardRow[],
+): LeaderboardRow[] {
+  const byCode = new Map<string, LeaderboardRow>();
+  for (const row of [...local, ...remote]) {
+    const current = byCode.get(row.teamCode);
+    if (!current) {
+      byCode.set(row.teamCode, { ...row });
+      continue;
+    }
+    byCode.set(row.teamCode, {
+      teamCode: row.teamCode,
+      teamName: current.teamName || row.teamName,
+      university: current.university || row.university,
+      totalPoints: Math.max(current.totalPoints, row.totalPoints),
+      rounds: Math.max(current.rounds, row.rounds),
+      bestPct: Math.max(current.bestPct, row.bestPct),
+      lastPlayedISO:
+        current.lastPlayedISO > row.lastPlayedISO
+          ? current.lastPlayedISO
+          : row.lastPlayedISO,
+    });
   }
   return Array.from(byCode.values()).sort(
     (a, b) =>

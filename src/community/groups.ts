@@ -4,11 +4,13 @@
  * Groups are DERIVED from the real specialty tracks in the catalog
  * (src/data/specialties.ts) — never invented. A group shows only counts
  * that exist: the track's real lesson/quiz counts, and the number of
- * posts the learner actually wrote in that group on this device.
- * There are no member counts, because there is no membership server
- * yet (see db/schema-v5.4-community-competitions.sql, not applied).
- * "Joining" a group is a real on-device preference persisted by
- * ForumContext; it does not claim anyone else is in the group.
+ * posts the learner actually wrote in that group.
+ * There are no member counts: membership rows are private to each
+ * learner (RLS in db/schema-v5.4-community-competitions.sql), so a
+ * count would be invented. "Joining" a group is persisted by
+ * ForumContext on this device and synced to the account via
+ * src/community/remote.ts when signed in and the backend is on; it
+ * does not claim anyone else is in the group.
  */
 
 import type { ForumPost } from '../data/types';

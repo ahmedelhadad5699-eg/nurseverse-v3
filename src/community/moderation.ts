@@ -6,7 +6,8 @@
  * a substitute for server-side moderation. The matching server rules
  * (length checks, report table, hidden flag) live in
  * db/schema-v5.4-community-competitions.sql, which Ahmed applies
- * manually; until then posts never leave this device.
+ * manually; posts sync only when signed in and that backend is on,
+ * otherwise they stay on this device.
  */
 
 export const POST_TITLE_MAX = 120;
