@@ -31,8 +31,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "عشوائي"
         ],
         correctIndex: 1,
-        explanation: "Head control precedes trunk control in the cephalocaudal sequence.",
-        explanationAr: "التحكم في الرأس يسبق الجذع في التسلسل الرأسي الذيلي."
+        explanation: "Head control precedes trunk control in the cephalocaudal sequence, meaning development proceeds from head to toe.",
+        explanationAr: "التحكم في الرأس يسبق الجذع في التسلسل الرأسي الذيلي، مما يعني أن التطور يتجه من الرأس إلى القدمين."
       },
       {
         id: "q-L11-001-02",
@@ -51,8 +51,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "12 شهراً"
         ],
         correctIndex: 2,
-        explanation: "A responsive social smile is expected by six to eight weeks.",
-        explanationAr: "الابتسامة الاجتماعية المتجاوبة متوقعة في الأسبوع السادس إلى الثامن."
+        explanation: "A responsive social smile is expected by six to eight weeks, reflecting visual tracking and caregiver attachment.",
+        explanationAr: "الابتسامة الاجتماعية المتجاوبة متوقعة في الأسبوع السادس إلى الثامن، مما يعكس التعقب البصري والتعلق بمقدم الرعاية."
       },
       {
         id: "q-L11-001-03",
@@ -71,8 +71,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "9 أشهر"
         ],
         correctIndex: 3,
-        explanation: "Independent sitting is a nine month milestone.",
-        explanationAr: "الجلوس المستقل معلم في الشهر التاسع."
+        explanation: "Independent sitting is a nine month milestone when back strength and spinal curves mature sufficiently.",
+        explanationAr: "الجلوس المستقل معلم في الشهر التاسع عندما تنضج قوة الظهر وانحناءات العمود الفقري بشكل كافٍ."
       },
       {
         id: "q-L11-001-04",
@@ -91,8 +91,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "15 كغم"
         ],
         correctIndex: 0,
-        explanation: "Birth weight usually triples by one year.",
-        explanationAr: "وزن الولادة يتضاعف ثلاث مرات عادة في السنة الأولى."
+        explanation: "Birth weight usually triples by one year, reflecting rapid infant growth and nutritional demands.",
+        explanationAr: "وزن الولادة يتضاعف ثلاث مرات عادة في السنة الأولى، مما يعكس النمو السريع للرضيع والاحتياجات التغذوية."
       },
       {
         id: "q-L11-001-05",
@@ -111,8 +111,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "البلوغ"
         ],
         correctIndex: 1,
-        explanation: "Head growth is fastest in early infancy.",
-        explanationAr: "نمو الرأس أسرع في الرضاعة المبكرة."
+        explanation: "Head growth is fastest in early infancy due to rapid brain development in the first three months.",
+        explanationAr: "نمو الرأس أسرع في الرضاعة المبكرة بسبب النمو السريع للدماغ خلال الأشهر الثلاثة الأولى."
       },
       {
         id: "q-L11-001-06",
@@ -131,8 +131,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ظهور قبضة الكماشة"
         ],
         correctIndex: 2,
-        explanation: "Inability to sit unsupported by nine to ten months needs assessment.",
-        explanationAr: "عدم القدرة على الجلوس بلا سند بحلول 9-10 أشهر يستدعي التقييم."
+        explanation: "Inability to sit unsupported by nine to ten months needs assessment as it indicates potential motor delay.",
+        explanationAr: "عدم القدرة على الجلوس بلا سند بحلول 9-10 أشهر يستدعي التقييم لأنه يشير إلى تأخير حركي محتمل."
       },
       {
         id: "q-L11-001-07",
@@ -151,8 +151,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "رسم الاتجاه عبر الزيارات"
         ],
         correctIndex: 3,
-        explanation: "Growth is a trajectory, so trend matters more than a point.",
-        explanationAr: "النمو مسار، لذلك الاتجاه أهم من نقطة."
+        explanation: "Growth is a trajectory, so tracking a trend across multiple visits matters more than a single point.",
+        explanationAr: "النمو مسار، لذلك تتبع الاتجاه عبر زيارات متعددة أهم بكثير من قياس نقطة واحدة منفردة."
       },
       {
         id: "q-L11-001-08",
@@ -171,8 +171,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "10 سنوات"
         ],
         correctIndex: 0,
-        explanation: "Standing height is used from about two years.",
-        explanationAr: "يُستخدم الطول واقفاً من نحو سنتين."
+        explanation: "Standing height is used from about two years; before that, recumbent length on a board is essential.",
+        explanationAr: "يُستخدم الطول واقفاً من نحو سنتين؛ وقبل ذلك، يعد قياس الطول بالاستلقاء على لوح أمراً أساسياً."
       },
       {
         id: "q-L11-001-09",
@@ -191,8 +191,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "بدء تمارين النطق فقط"
         ],
         correctIndex: 1,
-        explanation: "Absent babbling and words at 15 months needs hearing and developmental review.",
-        explanationAr: "غياب الغمغمة والكلمات في 15 شهراً يستدعي فحص السمع والتطور."
+        explanation: "Absent babbling and words at 15 months needs hearing and developmental review to rule out sensory loss.",
+        explanationAr: "غياب الغمغمة والكلمات في 15 شهراً يستدعي فحص السمع والتطور لاستبعاد فقدان حاسة السمع."
       },
       {
         id: "q-L11-001-10",
@@ -211,8 +211,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تسنين"
         ],
         correctIndex: 2,
-        explanation: "Loss of previously gained skills is a serious red flag.",
-        explanationAr: "فقدان مهارات مكتسبة علامة حمراء خطيرة."
+        explanation: "Loss of previously gained skills is a serious red flag requiring urgent neurological evaluation.",
+        explanationAr: "فقدان مهارات مكتسبة سابقة علامة حمراء خطيرة تتطلب تقييماً عصبياً عاجلاً لتحديد السبب."
       },
       {
         id: "q-L11-001-11",
@@ -231,8 +231,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تقييم عصبي عاجل"
         ],
         correctIndex: 3,
-        explanation: "These signs suggest a motor disorder such as cerebral palsy and need early referral.",
-        explanationAr: "هذه العلامات توحي باضطراب حركي مثل الشلل الدماغي وتحتاج إحالة مبكرة."
+        explanation: "These signs suggest a motor disorder such as cerebral palsy and need early referral for therapy.",
+        explanationAr: "هذه العلامات توحي باضطراب حركي مثل الشلل الدماغي وتحتاج إحالة مبكرة لبدء العلاج المناسب."
       },
       {
         id: "q-L11-001-12",
@@ -251,8 +251,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "أصوات مسجلة فقط"
         ],
         correctIndex: 0,
-        explanation: "Responsive face to face interaction builds language.",
-        explanationAr: "التفاعل المتجاوب وجهاً لوجه يبني اللغة."
+        explanation: "Responsive face to face interaction builds language skills far better than passive recorded sounds.",
+        explanationAr: "التفاعل المتجاوب وجهاً لوجه يبني مهارات اللغة بشكل أفضل بكثير من الأصوات المسجلة السلبية."
       }
     ]
   },
@@ -282,8 +282,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "8 كغم"
         ],
         correctIndex: 2,
-        explanation: "Growth slows to about two to three kilograms a year.",
-        explanationAr: "يتباطأ النمو إلى نحو اثنين إلى ثلاثة كيلوغرامات سنوياً."
+        explanation: "Growth slows to about two to three kilograms a year after the rapid infancy phase.",
+        explanationAr: "يتباطأ النمو إلى نحو اثنين إلى ثلاثة كيلوغرامات سنوياً بعد مرحلة الرضاعة السريعة."
       },
       {
         id: "q-L11-002-02",
@@ -302,8 +302,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "بين 9 و18 شهراً"
         ],
         correctIndex: 3,
-        explanation: "Closure between nine and eighteen months is normal.",
-        explanationAr: "الإغلاق بين تسعة وثمانية عشر شهراً طبيعي."
+        explanation: "Closure between nine and eighteen months is normal for the anterior fontanelle as skull bones fuse.",
+        explanationAr: "الإغلاق بين تسعة وثمانية عشر شهراً طبيعي لليافوخ الأمامي مع تلاحم عظام الجمجمة."
       },
       {
         id: "q-L11-002-03",
@@ -322,8 +322,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الهوية مقابل اضطراب الدور"
         ],
         correctIndex: 0,
-        explanation: "The toddler works on independence.",
-        explanationAr: "يعمل الطفل في هذا السن على الاستقلال."
+        explanation: "The toddler works on independence, developing autonomy versus shame and doubt according to Erikson.",
+        explanationAr: "يعمل الطفل في هذا السن على الاستقلال، مطوراً الاستقلالية مقابل الخجل والشك بحسب إريكسون."
       },
       {
         id: "q-L11-002-04",
@@ -342,8 +342,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "1000 كلمة"
         ],
         correctIndex: 1,
-        explanation: "About fifty words with two word phrases is expected at two years.",
-        explanationAr: "نحو خمسين كلمة مع عبارات من كلمتين متوقعة في سنتين."
+        explanation: "About fifty words with two word phrases is expected at two years, showing expanding cognition.",
+        explanationAr: "نحو خمسين كلمة مع عبارات من كلمتين متوقعة في سنتين، مما يُظهر توسع الإدراك."
       },
       {
         id: "q-L11-002-05",
@@ -362,8 +362,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ترك الطفل وحده في المتجر"
         ],
         correctIndex: 2,
-        explanation: "Calm consistent response avoids rewarding the behaviour.",
-        explanationAr: "الاستجابة الهادئة الثابتة تمنع مكافأة السلوك."
+        explanation: "Calm consistent response avoids rewarding the behaviour, helping the toddler learn emotional control.",
+        explanationAr: "الاستجابة الهادئة الثابتة تمنع مكافأة السلوك، مما يساعد الطفل على تعلم السيطرة العاطفية."
       },
       {
         id: "q-L11-002-06",
@@ -382,8 +382,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "جاف لساعة ونصف أو ساعتين والاهتمام بالحمام"
         ],
         correctIndex: 3,
-        explanation: "Readiness signs, not age alone, guide timing.",
-        explanationAr: "علامات الجاهزية لا العمر وحده تحدد التوقيت."
+        explanation: "Readiness signs, not age alone, guide timing for successful toilet training without power struggles.",
+        explanationAr: "علامات الجاهزية لا العمر وحده تحدد توقيت التدريب الناجح على الحمام دون صراع قوى."
       },
       {
         id: "q-L11-002-07",
@@ -402,8 +402,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "في الليل فقط"
         ],
         correctIndex: 0,
-        explanation: "About two cups supports calcium without displacing iron rich food.",
-        explanationAr: "نحو كوبين يوفر الكالسيوم دون إزاحة الأطعمة الغنية بالحديد."
+        explanation: "About two cups supports calcium without displacing iron rich food, preventing toddler anaemia.",
+        explanationAr: "نحو كوبين يوفر الكالسيوم دون إزاحة الأطعمة الغنية بالحديد، مما يمنع فقر الدم."
       },
       {
         id: "q-L11-002-08",
@@ -422,8 +422,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "بيض مخفوق"
         ],
         correctIndex: 1,
-        explanation: "Round firm foods obstruct the airway.",
-        explanationAr: "الأطعمة المستديرة الصلبة تسد المسالك الهوائية."
+        explanation: "Round firm foods obstruct the airway easily, making whole grapes a major choking hazard.",
+        explanationAr: "الأطعمة المستديرة الصلبة تسد المسالك الهوائية بسهولة، مما يجعل العنب الكامل خطراً."
       },
       {
         id: "q-L11-002-09",
@@ -442,8 +442,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "بلا حدود"
         ],
         correctIndex: 2,
-        explanation: "Water above fifty degrees scalds young skin quickly.",
-        explanationAr: "الماء فوق خمسين درجة يحرق جلد الطفل سريعاً."
+        explanation: "Water above fifty degrees scalds young skin quickly, so lowering the heater setting prevents injury.",
+        explanationAr: "الماء فوق خمسين درجة يحرق جلد الطفل سريعاً، لذا فإن خفض ضبط السخان يمنع الإصابة."
       },
       {
         id: "q-L11-002-10",
@@ -462,8 +462,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "التحكم الليلي غالباً يتأخر حتى 3 إلى 4 سنوات"
         ],
         correctIndex: 3,
-        explanation: "Nocturnal control follows daytime control and is expected later.",
-        explanationAr: "التحكم الليلي يتبع النهاري ويتأخر عادة."
+        explanation: "Nocturnal control follows daytime control and is expected later, often by age three to four years.",
+        explanationAr: "التحكم الليلي يتبع النهاري ويتأخر عادة، وغالباً ما يُكتسب بحلول سن الثالثة أو الرابعة."
       },
       {
         id: "q-L11-002-11",
@@ -482,8 +482,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تجاهل كل مخاوف الحركة"
         ],
         correctIndex: 0,
-        explanation: "Running is expected around eighteen to twenty four months.",
-        explanationAr: "الركض متوقع بين 18 و24 شهراً."
+        explanation: "Running is expected around eighteen to twenty four months, so a 20 month old is still on track.",
+        explanationAr: "الركض متوقع بين 18 و24 شهراً، لذا فإن طفل الـ 20 شهراً لا يزال ضمن المسار الطبيعي."
       },
       {
         id: "q-L11-002-12",
@@ -502,8 +502,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تسجيل رياضي"
         ],
         correctIndex: 1,
-        explanation: "Mobility without danger awareness makes injury prevention the priority.",
-        explanationAr: "الحركة دون إدراك للخطر تجعل الوقاية من الإصابة الأولوية."
+        explanation: "Mobility without danger awareness makes injury prevention and home safety the primary nursing focus.",
+        explanationAr: "الحركة دون إدراك للخطر تجعل الوقاية من الإصابة وسلامة المنزل التركيز التمريضي الأساسي."
       }
     ]
   },
@@ -533,8 +533,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "5 إلى 7 سم و2 كغم سنوياً"
         ],
         correctIndex: 3,
-        explanation: "Growth slows but continues steadily.",
-        explanationAr: "يتباطأ النمو لكنه يستمر بثبات."
+        explanation: "Growth slows during preschool years but follows a predictable pattern of about 5 to 7 cm and 2 kg annually, reflecting steady physical maturation.",
+        explanationAr: "يبطأ النمو في سن ما قبل المدرسة لكنه يتبع نمطاً متوقعاً بنحو 5 إلى 7 سم و2 كغ سنوياً."
       },
       {
         id: "q-L11-003-02",
@@ -553,8 +553,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "8 سنوات"
         ],
         correctIndex: 0,
-        explanation: "Copying a cross is a four year fine motor milestone.",
-        explanationAr: "نسخ العلامة المتقاطعة معلم حركي دقيق في الرابعة."
+        explanation: "Fine motor skills progress steadily; a four-year-old child typically gains the coordination required to copy a cross and draw basic shapes accurately.",
+        explanationAr: "تتقدم المهارات الدقيقة بثبات؛ ويملك طفل الرابعة التنسيق المطلوب لنسخ علامة متقاطعة."
       },
       {
         id: "q-L11-003-03",
@@ -573,8 +573,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الألفية مقابل العزلة"
         ],
         correctIndex: 1,
-        explanation: "The child plans and initiates activity.",
-        explanationAr: "الطفل يخطط ويبدأ النشاط."
+        explanation: "According to Erikson, preschoolers face initiative versus guilt, where energetic exploration and planning tasks foster purpose rather than self-doubt.",
+        explanationAr: "حسب إريكسون، يواجه الأطفال المبادرة مقابل الذنب، حيث يعزز الاستكشاف الهادف الغرض لا الشك."
       },
       {
         id: "q-L11-003-04",
@@ -593,8 +593,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "يجب معاقبتها"
         ],
         correctIndex: 2,
-        explanation: "Imaginary companions are a normal part of imaginative play.",
-        explanationAr: "الرفيق الخيالي جزء طبيعي من اللعب التخيلي."
+        explanation: "Imaginary companions are common during preschool years, serving as a healthy outlet for creativity and social rehearsal rather than indicating pathology.",
+        explanationAr: "الرفقاء الخياليون شائعون ومنافذ صحية للإبداع، ولا يدلّون على مرض."
       },
       {
         id: "q-L11-003-05",
@@ -613,8 +613,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "اللعب التعاوني بالأدوار والقواعد"
         ],
         correctIndex: 3,
-        explanation: "Preschool play becomes associative then cooperative.",
-        explanationAr: "لعب ما قبل المدرسة ترابطي ثم تعاوني."
+        explanation: "By age four, social play advances from associative to cooperative play, allowing children to share structured roles and follow simple group rules.",
+        explanationAr: "في الرابعة، يتطور اللعب ليشمل أدواراً منظمة وقواعد جماعية بسيطة."
       },
       {
         id: "q-L11-003-06",
@@ -633,8 +633,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "خطط ليومك"
         ],
         correctIndex: 0,
-        explanation: "Short two step directions match attention span.",
-        explanationAr: "التعليمات القصيرة من خطوتين تناسب مدى الانتباه."
+        explanation: "Preschoolers have limited working memory; short, sequential two-step directions prevent cognitive overload and help them complete tasks successfully.",
+        explanationAr: "لدى أطفال ما قبل المدرسة ذاكرة عمل محدودة؛ لذا تناسبهم التوجيهات القصيرة من خطوتين."
       },
       {
         id: "q-L11-003-07",
@@ -653,8 +653,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "لوحة الحساسية"
         ],
         correctIndex: 1,
-        explanation: "Vision and hearing problems are common and silent.",
-        explanationAr: "مشكلات النظر والسمع شائعة وصامتة."
+        explanation: "Routine vision and hearing screening is essential because sensory deficits in this age group are often silent yet significantly impact learning.",
+        explanationAr: "فحص الرؤية والسمع روتيني وضروري لأن العجز الحسي صامت ولكنه يؤثر على التعلم."
       },
       {
         id: "q-L11-003-08",
@@ -673,8 +673,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "10000 كلمة"
         ],
         correctIndex: 2,
-        explanation: "Vocabulary reaches about two thousand words by five.",
-        explanationAr: "تبلغ الحصيلة نحو ألفين في الخامسة."
+        explanation: "Language explodes during early childhood, and a typical five-year-old commands a rich expressive vocabulary of roughly 2000 words or more.",
+        explanationAr: "تزدهر اللغة مبكراً، وتمتلك حصيلة تعبيرية غنية بنحو ألفي كلمة أو أكثر في الخامسة."
       },
       {
         id: "q-L11-003-09",
@@ -693,8 +693,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الكذب لتجنب العواقب"
         ],
         correctIndex: 3,
-        explanation: "Avoidance lying is typical at this age and handled with calm limits.",
-        explanationAr: "الكذب لتفادي العواقب نمطي ويُدار بحدود هادئة."
+        explanation: "Developmental lying to escape punishment is common at age four due to magical thinking; the nurse advises parents to set firm, calm behavioural limits.",
+        explanationAr: "الكذب لتفادي العقاب شائع في الرابعة بسبب التفكير السحري؛ وتُنصح الأسرة بوضع حدود هادئة."
       },
       {
         id: "q-L11-003-10",
@@ -713,8 +713,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "نصح بمزيد من رسوم متحركة فقط"
         ],
         correctIndex: 0,
-        explanation: "Multiple delays at four need assessment now.",
-        explanationAr: "تأخرات متعددة في الرابعة تستدعي تقييماً الآن."
+        explanation: "Multiple delays across motor, speech, and social domains at age four signal potential neurodevelopmental concerns requiring urgent comprehensive assessment.",
+        explanationAr: "التأخرات المتعددة في مجالات الحركة والنطق والاجتماع في الرابعة تستدعي تقييماً شاملاً."
       },
       {
         id: "q-L11-003-11",
@@ -733,8 +733,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "معاقبة الفوضى"
         ],
         correctIndex: 1,
-        explanation: "Choices and praise build initiative without guilt.",
-        explanationAr: "الخيارات والمدح تبني المبادرة بلا ذنب."
+        explanation: "Providing limited choices and praising effort fosters healthy autonomy and initiative, preventing the stagnation associated with excessive criticism.",
+        explanationAr: "تقديم خيارات محدودة ومدح الجهود يعزز الاستقلالية الصحية ويمنع الشعور بالذنب."
       },
       {
         id: "q-L11-003-12",
@@ -753,8 +753,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "رسم شخص"
         ],
         correctIndex: 2,
-        explanation: "Unintelligible speech at five needs speech assessment.",
-        explanationAr: "الكلام غير المفهوم في الخامسة يستدعي تقييم النطق."
+        explanation: "Speech that remains completely unintelligible to strangers at age five deviates from normal articulation milestones and requires formal speech referral.",
+        explanationAr: "الكلام غير المفهوم للغرباء في الخامسة يحيد عن المعالم الطبيعية ويستدعي إحالة لإخصائي نطق."
       }
     ]
   },
@@ -784,8 +784,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "لا يوجد نمو حتى البلوغ"
         ],
         correctIndex: 0,
-        explanation: "Growth is steady at about five centimetres a year.",
-        explanationAr: "النمو ثابت نحو خمسة سنتيمترات سنوياً."
+        explanation: "School-age children experience predictable, steady physical growth averaging about five centimetres per year until pubertal growth spurts occur.",
+        explanationAr: "يشهد أطفال سن المدرسة نمواً بدنياً ثابتاً ومتوقعاً بنحو خمسة سنتيمترات سنوياً حتى البلوغ."
       },
       {
         id: "q-L11-004-02",
@@ -804,8 +804,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "بعد عمر 12"
         ],
         correctIndex: 1,
-        explanation: "They appear at about six years without a primary tooth falling out.",
-        explanationAr: "تظهر نحو ست سنوات دون سقوط سن لبني."
+        explanation: "First permanent molars erupt distal to the primary teeth at approximately six years of age, without the prior loss of any deciduous teeth.",
+        explanationAr: "تبزغ الأضراس الدائمة الأولى خلف الأسنان اللبنية في عمر ست سنوات دون سقوط أسنان."
       },
       {
         id: "q-L11-004-03",
@@ -824,8 +824,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الإنتاجية مقابل الجمود"
         ],
         correctIndex: 2,
-        explanation: "Competence is built through achievement.",
-        explanationAr: "تُبنى الكفاءة عبر الإنجاز."
+        explanation: "Erikson identifies industry versus inferiority as the core school-age crisis, where mastering academic and social tasks builds lifelong competence.",
+        explanationAr: "يحدد إريكسون الكفاءة مقابل الدونية كأزمة مركزية، حيث يبني إتقان المهام ثقة مستدامة."
       },
       {
         id: "q-L11-004-04",
@@ -844,8 +844,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "التصنيف وفهم حفظ الكمية"
         ],
         correctIndex: 3,
-        explanation: "Concrete operations include classification and conservation.",
-        explanationAr: "العمليات الملموسة تشمل التصنيف والثبات."
+        explanation: "Concrete operational thought allows school-age children to logically classify objects and comprehend conservation principles regarding mass and volume.",
+        explanationAr: "يسمح التفكير الملموس لأطفال سن المدرسة بتصنيف الأشياء وفهم مبادئ الثبات والكتلة."
       },
       {
         id: "q-L11-004-05",
@@ -864,8 +864,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "7 ساعات"
         ],
         correctIndex: 0,
-        explanation: "School-age children need nine to eleven hours.",
-        explanationAr: "يحتاج أطفال سن المدرسة تسع إلى إحدى عشرة ساعة."
+        explanation: "Growing school-age children require adequate rest, and nine to eleven hours of nightly sleep is the recommended amount at this age.",
+        explanationAr: "يحتاج أطفال سن المدرسة قسطاً كافياً من الراحة، وتسع إلى إحدى عشرة ساعة نوم ليلاً هي الكمية الموصى بها في هذا العمر."
       },
       {
         id: "q-L11-004-06",
@@ -884,8 +884,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الرؤية فقط في عمر 12"
         ],
         correctIndex: 1,
-        explanation: "Hearing loss commonly presents as inattention.",
-        explanationAr: "ضعف السمع يظهر عادة كقلة انتباه."
+        explanation: "Subtle sensory deficits often mask themselves as behavioral or academic inattention; hence, a hearing check is vital for struggling students.",
+        explanationAr: "غالباً ما يخفي العجز الحسي نفسه كقلة انتباه؛ لذا يُعد فحص السمع أمراً حيوياً للطلاب."
       },
       {
         id: "q-L11-004-07",
@@ -904,8 +904,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "حزام حضن للبالغين فقط"
         ],
         correctIndex: 2,
-        explanation: "Booster seats are used until the seat belt fits correctly.",
-        explanationAr: "يُستخدم مقعد الرفع حتى يناسب الحزام الجسم."
+        explanation: "Booster seats remain needed until children are tall enough for adult seat belts to fit properly across the lap and shoulder, usually well beyond age seven.",
+        explanationAr: "تبقى مقاعد الرفع لازمة حتى يناسب حزام الأمان الجسم تماماً، وغالباً بعد السابعة بمدة."
       },
       {
         id: "q-L11-004-08",
@@ -924,8 +924,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "60 دقيقة"
         ],
         correctIndex: 3,
-        explanation: "Sixty minutes a day is the international recommendation.",
-        explanationAr: "ستون دقيقة يومياً هي التوصية الدولية."
+        explanation: "At least sixty minutes of moderate-to-vigorous daily physical activity supports school-age cardiovascular, bone and mental health.",
+        explanationAr: "ستون دقيقة على الأقل من النشاط البدني اليومي المتوسط إلى الشديد تدعم صحة القلب والعظام والصحة النفسية في سن المدرسة."
       },
       {
         id: "q-L11-004-09",
@@ -944,8 +944,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "مشاركة الملاحظات مع الزملاء"
         ],
         correctIndex: 0,
-        explanation: "Privacy and direct communication build trust.",
-        explanationAr: "الخصوصية والتواصل المباشر يبنيان الثقة."
+        explanation: "Respecting a school-age child's developing autonomy involves ensuring privacy during clinical examinations and securing direct assent alongside parental consent.",
+        explanationAr: "احترام استقلالية الطفل يتضمن ضمان الخصوصية أثناء الفحص الطبي والحصول على موافقته."
       },
       {
         id: "q-L11-004-10",
@@ -964,8 +964,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الكسل"
         ],
         correctIndex: 1,
-        explanation: "Secondary enuresis with school decline suggests stress or illness.",
-        explanationAr: "التبول الثانوي مع تراجع مدرسي يوحي بضغط أو مرض."
+        explanation: "Secondary enuresis paired with sudden academic decline and social withdrawal flags potential psychosocial stressors, bullying, or underlying pathology.",
+        explanationAr: "التبول الثانوي المترافق مع تراجع دراسي يوحي بوجود ضغوط نفسية أو تعرض للتنمر."
       },
       {
         id: "q-L11-004-11",
@@ -984,8 +984,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "زيادة الوزن 2 كغم سنوياً"
         ],
         correctIndex: 2,
-        explanation: "Crossing lines downward suggests disease or inadequate intake.",
-        explanationAr: "عبور خطين للأسفل يوحي بمرض أو مدخول غير كافٍ."
+        explanation: "Crossing two major centile lines downward on growth charts suggests chronic illness, nutritional deficiency, or endocrine pathology requiring investigation.",
+        explanationAr: "عبور خطين للأسفل على مخططات النمو يوحي بمرض مزمن أو سوء تغذية يتطلب التحقيق."
       },
       {
         id: "q-L11-004-12",
@@ -1004,8 +1004,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "حوالي 10 إلى 12 سنة حيث توفر الخدمة ذلك"
         ],
         correctIndex: 3,
-        explanation: "Adolescent growth spurt is when curves progress.",
-        explanationAr: "قفزة نمو المراهقة وقت تطور الانحناء."
+        explanation: "Adolescent growth spurts accelerate spinal curvature progression, making ages ten to twelve the window when scoliosis screening, where the service provides it, matters most.",
+        explanationAr: "تسرع طفرات نمو المراهقة تقدم انحناء العمود الفقري، مما يجعل فحص الجنف ضرورياً بعمر 10-12."
       }
     ]
   },
@@ -1035,8 +1035,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "شعر الإبط"
         ],
         correctIndex: 1,
-        explanation: "Thelarche is the first visible change.",
-        explanationAr: "برعم الثدي أول تغير ظاهر."
+        explanation: "Thelarche is the first visible change. Thelarche marks the beginning of puberty in girls, usually preceding menarche by about two years.",
+        explanationAr: "برعم الثدي أول تغير ظاهر. يمثل بداية البلوغ لدى الفتيات ويسبق الحيض بنحو عامين."
       },
       {
         id: "q-L11-005-02",
@@ -1055,8 +1055,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "قفزة النمو"
         ],
         correctIndex: 2,
-        explanation: "Testicular volume increases first.",
-        explanationAr: "يزيد حجم الخصية أولاً."
+        explanation: "Testicular volume increases first. Testicular enlargement signals the onset of male puberty before voice changes or growth spurts occur.",
+        explanationAr: "يزيد حجم الخصية أولاً. نمو الخصيتين يؤذن ببدء البلوغ الذكري قبل تغير الصوت."
       },
       {
         id: "q-L11-005-03",
@@ -1075,8 +1075,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الهوية مقابل ضياع الدور"
         ],
         correctIndex: 3,
-        explanation: "The task is forming an identity.",
-        explanationAr: "المهمة تكوين الهوية."
+        explanation: "The task is forming an identity. Adolescents resolve identity versus role confusion to develop a stable sense of self and personal values.",
+        explanationAr: "المهمة تكوين الهوية. يحل المراهقون أزمة الهوية مقابل ارتباك الدور لبناء ذات مستقرة."
       },
       {
         id: "q-L11-005-04",
@@ -1095,8 +1095,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "نفس الأسبوع"
         ],
         correctIndex: 0,
-        explanation: "Menarche follows thelarche by about two years.",
-        explanationAr: "الحيض يتبع برعم الثدي بنحو سنتين."
+        explanation: "Menarche follows thelarche by about two years. This timeline allows secondary sexual characteristics to mature before the first menstrual cycle.",
+        explanationAr: "الحيض يتبع برعم الثدي بنحو سنتين. يتيح هذا النضج للصفات الجنسية قبل أول دورة حيض."
       },
       {
         id: "q-L11-005-05",
@@ -1115,8 +1115,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "التمحور حول الذات في الرضاعة"
         ],
         correctIndex: 1,
-        explanation: "Elkind described the imaginary audience.",
-        explanationAr: "وصف إلكايند الجمهور المتخيل."
+        explanation: "Adolescents with an imaginary audience believe everyone is constantly observing and evaluating their appearance and behaviour.",
+        explanationAr: "يعتقد المراهقون ذوو الجمهور المتخيل أن الجميع يراقب ويقيم مظهرهم وسلوكهم باستمرار."
       },
       {
         id: "q-L11-005-06",
@@ -1135,8 +1135,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "فيتامين K"
         ],
         correctIndex: 2,
-        explanation: "Menstrual loss raises iron requirements.",
-        explanationAr: "فقد الحيض يرفع الحاجة للحديد."
+        explanation: "Menstrual loss raises iron requirements. Adolescent girls need extra iron to compensate for regular menstrual blood loss alongside rapid growth and expanding blood volume.",
+        explanationAr: "فقد الحيض يرفع الحاجة للحديد. تحتاج الفتيات حديداً إضافياً لتعويض دم الحيض المفقود مع النمو السريع وتوسع حجم الدم."
       },
       {
         id: "q-L11-005-07",
@@ -1155,8 +1155,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "8 إلى 10 ساعات"
         ],
         correctIndex: 3,
-        explanation: "Delayed sleep phase plus early school causes chronic deficit.",
-        explanationAr: "تأخر طور النوم مع بداية مدرسة مبكرة يسبب نقصاً مزمناً."
+        explanation: "Delayed sleep phase plus early school causes chronic deficit. Adolescents biologically require 8 to 10 hours, but early schedules disrupt rest.",
+        explanationAr: "تأخر طور النوم مع بداية مدرسة مبكرة يسبب نقصاً مزمناً. يحتاج المراهقون 8-10 ساعات بيولوجياً."
       },
       {
         id: "q-L11-005-08",
@@ -1175,8 +1175,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "اططلب تواصل بصري"
         ],
         correctIndex: 0,
-        explanation: "Private, non-judgemental questions get honest answers.",
-        explanationAr: "الأسئلة الخاصة غير الحاكمة تعطي إجابات صادقة."
+        explanation: "Private, non-judgemental questions get honest answers. Adolescents share sensitive health details more freely when interviewed alone without parents.",
+        explanationAr: "الأسئلة الخاصة غير الحاكمة تعطي إجابات صادقة. يفصح المراهقون بمرونة أكبر عند مقابلتهم بمفردهم."
       },
       {
         id: "q-L11-005-09",
@@ -1195,8 +1195,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الكبار محقون دائماً"
         ],
         correctIndex: 1,
-        explanation: "The sense of invulnerability reduces perceived risk.",
-        explanationAr: "الشعور بالمناعة يقلل إدراك الخطر."
+        explanation: "The sense of invulnerability reduces perceived risk. The personal fable convinces adolescents that negative consequences happen only to other people.",
+        explanationAr: "الشعور بالمناعة يقلل إدراك الخطر. تقنع الحكاية الشخصية المراهقين بأن العواقب السيئة تصيب الآخرين فقط."
       },
       {
         id: "q-L11-005-10",
@@ -1215,8 +1215,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الانتظار حتى عمر 18"
         ],
         correctIndex: 2,
-        explanation: "Absent pubertal signs at 14 need evaluation.",
-        explanationAr: "غياب علامات البلوغ في 14 يستدعي تقييماً."
+        explanation: "Absent pubertal signs at 14 need evaluation. Lack of breast development by age 14 warrants endocrine referral to investigate the cause of delayed puberty.",
+        explanationAr: "غياب علامات البلوغ في 14 يستدعي تقييماً. عدم نمو الثدي يستوجب تحويلاً للغدد الصماء للتحقيق."
       },
       {
         id: "q-L11-005-11",
@@ -1235,8 +1235,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "اشرح حدود السرية وأشرك الفريق للحفاظ على سلامتهم"
         ],
         correctIndex: 3,
-        explanation: "Risk of serious harm overrides confidentiality, explained honestly.",
-        explanationAr: "خطر الأذى الجسيم يتجاوز السرية مع شرح صادق."
+        explanation: "Risk of serious harm overrides confidentiality, explained honestly. Nurses must break confidentiality to protect a suicidal or self-harming minor.",
+        explanationAr: "خطر الأذى الجسيم يتجاوز السرية مع شرح صادق. يجب كسر السرية لحماية المراهق المعرض لخطر الأذى."
       },
       {
         id: "q-L11-005-12",
@@ -1255,8 +1255,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "قفزة النمو عند 14"
         ],
         correctIndex: 0,
-        explanation: "Absent testicular growth by fourteen warrants assessment.",
-        explanationAr: "غياب نمو الخصية في 14 يستدعي التقييم."
+        explanation: "Absent testicular growth by fourteen warrants assessment. Boys who show no pubertal signs by age 14 require investigation for delayed development.",
+        explanationAr: "غياب نمو الخصية في 14 يستدعي التقييم. الأولاد الذين لا تظهر عليهم علامات بلوغ يستوجبون فحصاً."
       }
     ]
   },
@@ -1286,8 +1286,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الوزن"
         ],
         correctIndex: 2,
-        explanation: "Respiratory rate rises before other signs.",
-        explanationAr: "معدل التنفس يرتفع قبل العلامات الأخرى."
+        explanation: "Respiratory rate rises before other signs. Compensatory tachypnoea is the earliest physiological response to hypoxia or distress in children.",
+        explanationAr: "معدل التنفس يرتفع قبل العلامات الأخرى. التسرع التنفسي هو الاستجابة الأبكر لنقص الأكسجة أو الضيق."
       },
       {
         id: "q-L11-006-02",
@@ -1306,8 +1306,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "نقص الأكسجين وتوقف قريب"
         ],
         correctIndex: 3,
-        explanation: "Bradycardia is a late, ominous sign in children.",
-        explanationAr: "بطء القلب علامة متأخرة ومنذرة."
+        explanation: "Bradycardia is a late, ominous sign in children. A slow heart rate usually reflects severe hypoxia, cardiac exhaustion, and impending arrest.",
+        explanationAr: "بطء القلب علامة متأخرة ومنذرة. يعكس عادة نقصاً شديداً بالأكسجين وإرهاقاً قلبياً ينذر بتوقف القلب."
       },
       {
         id: "q-L11-006-03",
@@ -1326,8 +1326,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "طبيعي"
         ],
         correctIndex: 0,
-        explanation: "Compensation maintains pressure until it fails.",
-        explanationAr: "التعويض يحفظ الضغط حتى يفشل."
+        explanation: "Compensation maintains pressure until it fails. Children maintain cardiac output via vasoconstriction and tachycardia until shock becomes profound.",
+        explanationAr: "التعويض يحفظ الضغط حتى يفشل. يحافظ الأطفال على النتاج القلبي عبر تضييق الأوعية حتى تشتد الصدمة."
       },
       {
         id: "q-L11-006-04",
@@ -1346,8 +1346,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "10 ثوانٍ"
         ],
         correctIndex: 1,
-        explanation: "Irregular breathing makes short counts inaccurate.",
-        explanationAr: "التنفس غير المنتظم يجعل العد القصير غير دقيق."
+        explanation: "Irregular breathing makes short counts inaccurate. Infants have periodic breathing patterns, so a full sixty-second count is clinically required.",
+        explanationAr: "التنفس غير المنتظم يجعل العد القصير غير دقيق. لدى الرضع أنماط دورية، لذا يلزم عدّ دقيقة كاملة."
       },
       {
         id: "q-L11-006-05",
@@ -1366,8 +1366,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الرسغ"
         ],
         correctIndex: 2,
-        explanation: "A small cuff falsely raises the reading.",
-        explanationAr: "الكفة الصغيرة ترفع القراءة كذباً."
+        explanation: "A small cuff falsely raises the reading. The bladder width must span two-thirds of the upper arm to ensure accurate blood pressure measurement.",
+        explanationAr: "الكفة الصغيرة ترفع القراءة كذباً. يجب أن يغطي عرض الكيس ثلثي العضد لضمان دقة قياس الضغط."
       },
       {
         id: "q-L11-006-06",
@@ -1386,8 +1386,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "82 mmHg"
         ],
         correctIndex: 3,
-        explanation: "Seventy plus twice the age gives eighty two.",
-        explanationAr: "سبعون زائد ضعف العمر تساوي 82."
+        explanation: "Seventy plus twice the age gives eighty two. The formula 70 + (2 × age in years) calculates the lower limit of normal systolic pressure.",
+        explanationAr: "سبعون زائد ضعف العمر تساوي 82. تحسب المعادلة الحد الأدنى للضغط الانقباضي الطبيعي."
       },
       {
         id: "q-L11-006-07",
@@ -1406,8 +1406,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "180"
         ],
         correctIndex: 0,
-        explanation: "School-age resting rate is lower than in infancy.",
-        explanationAr: "معدل سن المدرسة أقل من الرضاعة."
+        explanation: "School-age resting rate is lower than in infancy. As children grow older, normal baseline heart rates gradually decrease toward adult values.",
+        explanationAr: "معدل سن المدرسة أقل من الرضاعة. مع تقدم الأطفال بالعمر تنخفض معدلات ضربات القلب تدريجياً."
       },
       {
         id: "q-L11-006-08",
@@ -1426,8 +1426,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الطبيلي فقط"
         ],
         correctIndex: 1,
-        explanation: "Axillary is safe and standard in newborns.",
-        explanationAr: "الإبطي آمن ومعياري عند الولدان."
+        explanation: "Axillary is safe and standard in newborns. Axillary temperatures avoid rectal trauma while providing a reliable estimate of core body temperature.",
+        explanationAr: "الإبطي آمن ومعياري عند الولدان. تتجنب درجات الإبط الرضوض الشرجية مع تقدير موثوق للحرارة."
       },
       {
         id: "q-L11-006-09",
@@ -1446,8 +1446,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ارتفاع ضغط الدم والاحمرار"
         ],
         correctIndex: 2,
-        explanation: "Perfusion signs reveal compensated shock.",
-        explanationAr: "علامات التروية تكشف الصدمة المعوضة."
+        explanation: "Perfusion signs reveal compensated shock. Tachycardia, cool extremities, and prolonged capillary refill occur while blood pressure remains normal.",
+        explanationAr: "علامات التروية تكشف الصدمة المعوضة. تسرع القلب وبرودة الأطراف تحدث بينما يبقى الضغط طبيعياً."
       },
       {
         id: "q-L11-006-10",
@@ -1466,8 +1466,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "صعّد فوراً للدعم التنفسي"
         ],
         correctIndex: 3,
-        explanation: "These are signs of respiratory distress needing urgent help.",
-        explanationAr: "هذه علامات ضيق تنفس تحتاج مساعدة عاجلة."
+        explanation: "These are signs of respiratory distress needing urgent help. Tachypnoea, grunting, and retractions indicate impending respiratory failure.",
+        explanationAr: "هذه علامات ضيق تنفس تحتاج مساعدة عاجلة. تشير إلى التسرع والأنين والسحب إلى فشل تنفسي وشيك."
       },
       {
         id: "q-L11-006-11",
@@ -1486,8 +1486,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "استخدم كفة بالغين"
         ],
         correctIndex: 0,
-        explanation: "Crying and a wrong cuff size both distort readings.",
-        explanationAr: "البكاء وحجم الكفة الخاطئ يشوهان القراءة."
+        explanation: "Crying and a wrong cuff size both distort readings. Distracting and calming the toddler ensures an accurate blood pressure measurement.",
+        explanationAr: "البكاء وحجم الكفة الخاطئ يشوهان القراءة. إلهاء وتهدئة طفل المشي يضمنان قياساً دقيقاً للضغط."
       },
       {
         id: "q-L11-006-12",
@@ -1506,8 +1506,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "درجة الحرارة 37.5"
         ],
         correctIndex: 1,
-        explanation: "Poor perfusion with lethargy suggests decompensated shock.",
-        explanationAr: "سوء التروية مع الخمول يوحي بصدمة متدهورة."
+        explanation: "Poor perfusion with lethargy suggests decompensated shock. Delayed refill and altered mental status require immediate emergency escalation.",
+        explanationAr: "سوء التروية مع الخمول يوحي بصدمة متدهورة. تأخر الامتلاء وتغير الحالة العقلية يستوجبان تصعيداً."
       }
     ]
   },
@@ -1537,8 +1537,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الوالدين أو المرافق"
         ],
         correctIndex: 3,
-        explanation: "Carers supply most of the history, so record who gave it.",
-        explanationAr: "مقدمو الرعاية يعطون معظم التاريخ فسجل من أعطاه."
+        explanation: "Carers supply most of the history for young children. Always document who provided the details to ensure clinical reliability.",
+        explanationAr: "يقدم مقدمو الرعاية معظم التاريخ المرضي للطفل. وثق دائماً من قدم التفاصيل لضمان موثوقيتها."
       },
       {
         id: "q-L11-007-02",
@@ -1557,8 +1557,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ابدأ بالمنطقة المؤلمة"
         ],
         correctIndex: 0,
-        explanation: "Palpation last reduces crying and guarding.",
-        explanationAr: "الجس أخيراً يقلل البكاء والتشنج."
+        explanation: "Palpation and painful procedures are done last. This reduces child anxiety, crying, and muscle guarding for accuracy.",
+        explanationAr: "يُجرى الجس أخيراً لتقليل القلق والشد العضلي والبكاء والحصول على نتائج دقيقة."
       },
       {
         id: "q-L11-007-03",
@@ -1577,8 +1577,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "سوء النشوء والتغذية"
         ],
         correctIndex: 1,
-        explanation: "Bulging indicates increased pressure; sunken indicates dehydration.",
-        explanationAr: "الانتفاخ يعني ارتفاع الضغط والغور يعني الجفاف."
+        explanation: "A bulging fontanelle reflects raised intracranial pressure. A sunken fontanelle typically indicates dehydration.",
+        explanationAr: "اليافوخ المنتفخ يعكس ارتفاع الضغط داخل القحف، بينما الغائر يشير إلى الجفاف."
       },
       {
         id: "q-L11-007-04",
@@ -1597,8 +1597,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "جس البطن"
         ],
         correctIndex: 2,
-        explanation: "Examining the throat provokes crying.",
-        explanationAr: "فحص الحلق يثير البكاء."
+        explanation: "Examining the throat provokes crying and distress. Leave it until the very end of the physical examination.",
+        explanationAr: "فحص الحلق يثير بكاء الطفل وانزعاجه، لذا يؤجل إلى نهاية الفحص البدني."
       },
       {
         id: "q-L11-007-05",
@@ -1617,8 +1617,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "على حجر المرافق، دافئاً ومستقراً"
         ],
         correctIndex: 3,
-        explanation: "Comfort and warmth give truer findings.",
-        explanationAr: "الراحة والدفء يعطيان موجودات أصدق."
+        explanation: "Examining an infant on the carer's lap while warm keeps them calm, yielding more accurate clinical findings.",
+        explanationAr: "فحص الرضيع بحضن مقدم الرعاية وبشكل دافئ يبقيه هادئاً ويعطي موجودات سريرية أدق."
       },
       {
         id: "q-L11-007-06",
@@ -1637,8 +1637,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "غياب منعكس مورو"
         ],
         correctIndex: 0,
-        explanation: "A soft flat fontanelle is expected.",
-        explanationAr: "اليافوخ اللين المسطح متوقع."
+        explanation: "A soft and flat anterior fontanelle is a normal finding. Bulging or sunken indicates pathology.",
+        explanationAr: "اليافوخ الأمامي اللين والمسطح يعد موجودة طبيعية، بينما الانتفاخ أو الغور يشير لمرض."
       },
       {
         id: "q-L11-007-07",
@@ -1657,8 +1657,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الفحص بدون كلام"
         ],
         correctIndex: 1,
-        explanation: "Honest simple explanations reduce fear.",
-        explanationAr: "الشرح البسيط الصادق يقلل الخوف."
+        explanation: "Simple honest explanations and play reduce preschool fear and encourage cooperation during the assessment.",
+        explanationAr: "الشرح الصادق البسيط واللعب يقللان خوف طفل ما قبل المدرسة ويشجعان تعاونه."
       },
       {
         id: "q-L11-007-08",
@@ -1677,8 +1677,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الإنتان فقط"
         ],
         correctIndex: 2,
-        explanation: "Asymmetry suggests trauma or neurological injury.",
-        explanationAr: "عدم التماثل يوحي برضح أو إصابة عصبية."
+        explanation: "Asymmetry of the Moro reflex suggests trauma such as a clavicle fracture or a brachial plexus injury.",
+        explanationAr: "عدم تماثل منعكس مورو يوحي برضح ككسر الترقوة أو إصابة الضفيرة العضدية."
       },
       {
         id: "q-L11-007-09",
@@ -1697,8 +1697,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تقييم عاجل لعدوى خطيرة أو اضطراب نزفي"
         ],
         correctIndex: 3,
-        explanation: "Non-blanching petechiae can signal meningococcal disease.",
-        explanationAr: "الحبرات غير المبيضة قد تعني مرضاً سحائياً."
+        explanation: "Non-blanching petechiae are a medical red flag. Assess urgently for serious infection such as meningococcal disease, or a bleeding disorder.",
+        explanationAr: "الحبرات غير المبيضة علامة تحذيرية عاجلة للبحث عن عدوى خطيرة كالمكورات السحائية أو اضطراب نزف."
       },
       {
         id: "q-L11-007-10",
@@ -1717,8 +1717,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "أعطِ سوائل فموية"
         ],
         correctIndex: 0,
-        explanation: "Altered consciousness in an infant is an emergency.",
-        explanationAr: "تغير الوعي عند الرضيع حالة طارئة."
+        explanation: "An unresponsive infant is a medical emergency. Immediately assess the airway, breathing, and circulation.",
+        explanationAr: "الرضيع غير المستجيب حالة طارئة؛ قيّم فوراً مجرى الهواء والتنفس والدورة الدموية."
       },
       {
         id: "q-L11-007-11",
@@ -1737,8 +1737,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تجاهل الأمر إذا كان الوالد هادئاً"
         ],
         correctIndex: 1,
-        explanation: "Injury inconsistent with development or story needs safeguarding action.",
-        explanationAr: "إصابة لا تناسب التطور أو الرواية تستدعي إجراءات حماية."
+        explanation: "Unexplained injuries require safeguarding action. Document the account objectively and follow local protocol.",
+        explanationAr: "الإصابات غير المبررة تتطلب إجراءات حماية. وثق القصة بموضوعية واتبع البروتوكول."
       },
       {
         id: "q-L11-007-12",
@@ -1757,8 +1757,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تخطي رسم النمو"
         ],
         correctIndex: 2,
-        explanation: "Observation across the visit reveals what a focused exam misses.",
-        explanationAr: "الملاحظة خلال الزيارة تكشف ما يفوته الفحص المركز."
+        explanation: "Observing the child across the visit reveals natural behaviours that a focused examination might miss.",
+        explanationAr: "ملاحظة الطفل طوال الزيارة تكشف السلوكيات الطبيعية التي قد يفوّتها الفحص المركز."
       }
     ]
   },
@@ -1788,8 +1788,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الطول بالسنتيمترات"
         ],
         correctIndex: 0,
-        explanation: "Weight-based dosing is standard in children.",
-        explanationAr: "الجرعات على أساس الوزن معيارية عند الأطفال."
+        explanation: "Body weight in kilograms is the standard metric for safe paediatric medication calculations.",
+        explanationAr: "وزن الجسم بالكيلوغرام هو المقياس القياسي لحساب جرعات أدوية الأطفال بأمان."
       },
       {
         id: "q-L11-008-02",
@@ -1808,8 +1808,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تضاعف"
         ],
         correctIndex: 1,
-        explanation: "Exceeding the adult maximum suggests an error.",
-        explanationAr: "تجاوز الحد الأقصى للبالغ يوحي بخطأ."
+        explanation: "A dose exceeding the adult maximum suggests a calculation error. Stop and verify with the prescriber.",
+        explanationAr: "تجاوز الجرعة للحد الأقصى للبالغ يوحي بخطأ حسابي؛ توقف وتحقق من الطبيب."
       },
       {
         id: "q-L11-008-03",
@@ -1828,8 +1828,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "كوب"
         ],
         correctIndex: 2,
-        explanation: "Household spoons vary widely and cause errors.",
-        explanationAr: "ملاعق المنزل تتباين كثيراً وتسبب أخطاء."
+        explanation: "An oral syringe ensures precise measurement. Household spoons vary in capacity and cause dosing errors.",
+        explanationAr: "المحقنة الفموية تضمن قياساً دقيقاً؛ ملاعق المنزل تتباين في السعة وتسبب أخطاء."
       },
       {
         id: "q-L11-008-04",
@@ -1848,8 +1848,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "180 mg"
         ],
         correctIndex: 3,
-        explanation: "12 multiplied by 15 equals 180 mg.",
-        explanationAr: "حاصل ضرب 12 في 15 يساوي 180 مليغراماً."
+        explanation: "Multiply the child's weight (12 kg) by the ordered dose (15 mg/kg) to obtain 180 mg total.",
+        explanationAr: "اضرب وزن الطفل (12 كغم) في الجرعة الموصوفة (15 مغ/كغم) لتحصل على 180 مغ."
       },
       {
         id: "q-L11-008-05",
@@ -1868,8 +1868,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "0.36 mL"
         ],
         correctIndex: 0,
-        explanation: "180 divided by 250 times 5 equals 3.6 mL.",
-        explanationAr: "180 ÷ 250 × 5 = 3.6 مل."
+        explanation: "Divide the dose (180 mg) by stock (250 mg) and multiply by volume (5 mL) to get 3.6 mL.",
+        explanationAr: "اقسم الجرعة (180) على المخزون (250) واضربها في الحجم (5 مل) لتعطي 3.6 مل."
       },
       {
         id: "q-L11-008-06",
@@ -1888,8 +1888,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الأليوية البطنية"
         ],
         correctIndex: 1,
-        explanation: "The thigh has the largest safe muscle mass in infancy.",
-        explanationAr: "الفخذ أكبر كتلة عضلية آمنة في الرضاعة."
+        explanation: "The vastus lateralis is the largest safe muscle mass for intramuscular injections in infants.",
+        explanationAr: "العضلة الوحشية الواسعة هي أكبر كتلة عضلية آمنة للحقن العضلي عند الرضع."
       },
       {
         id: "q-L11-008-07",
@@ -1908,8 +1908,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "لا شيء على الإطلاق"
         ],
         correctIndex: 2,
-        explanation: "The infant canal is angled, so the pinna goes down and back.",
-        explanationAr: "قناة الرضيع منحنية فيُسحب الصيوان للأسفل والخلف."
+        explanation: "For infants, pull the pinna down and back to straighten the external auditory canal properly.",
+        explanationAr: "للرضع، اسحب الصيوان للأسفل والخلف لاستقامة قناة الأذن الخارجية بالشكل الصحيح."
       },
       {
         id: "q-L11-008-08",
@@ -1928,8 +1928,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "جنتاميسين"
         ],
         correctIndex: 3,
-        explanation: "Aminoglycosides have narrow therapeutic windows.",
-        explanationAr: "الأمينوغليكوزيدات ذات نافذة علاجية ضيقة."
+        explanation: "Gentamicin has a narrow therapeutic window, requiring blood level monitoring to prevent toxicity.",
+        explanationAr: "الجنتاميسين ذو نافذة علاجية ضيقة، ويتطلب مراقبة مستوى الدم لمنع السمية."
       },
       {
         id: "q-L11-008-09",
@@ -1948,8 +1948,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ليلاً فقط"
         ],
         correctIndex: 0,
-        explanation: "Identification is required at each administration.",
-        explanationAr: "التحقق من الهوية مطلوب عند كل إعطاء."
+        explanation: "Check two patient identifiers before every medicine administration to prevent medication errors.",
+        explanationAr: "تحقق من معرّفي المريض قبل كل إعطاء دواء لمنع حدوث أخطاء دوائية."
       },
       {
         id: "q-L11-008-10",
@@ -1968,8 +1968,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "أعطها شرجياً بدلاً من ذلك"
         ],
         correctIndex: 1,
-        explanation: "120 mg is 20 mg/kg, above the safe range.",
-        explanationAr: "120 مغ تعادل 20 مغ/كغم فوق المدى الآمن."
+        explanation: "The prescribed 120 mg is 20 mg/kg, exceeding the 10-15 mg/kg safe range. Withhold and query.",
+        explanationAr: "الجرعة 120 مغ تعادل 20 مغ/كغم متجاوزة المدى الآمن (10-15). احجب واستفسر."
       },
       {
         id: "q-L11-008-11",
@@ -1988,8 +1988,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "5 kg"
         ],
         correctIndex: 2,
-        explanation: "Divide pounds by 2.2 to get kilograms.",
-        explanationAr: "اقسم الأرطال على 2.2 لتحصل على الكيلوغرامات."
+        explanation: "To convert pounds to kilograms, divide the weight in pounds by 2.2, giving approximately 10 kg.",
+        explanationAr: "لتحويل الأرطال إلى كيلوغرامات، اقسم الوزن بالأرطال على 2.2 ليعطي نحو 10 كغم."
       },
       {
         id: "q-L11-008-12",
@@ -2008,8 +2008,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "مراجعة ثانية مستقلة للحساب"
         ],
         correctIndex: 3,
-        explanation: "An independent check catches decimal and unit errors.",
-        explanationAr: "التحقق المستقل يكتشف أخطاء الفاصلة والوحدات."
+        explanation: "An independent double check of calculations effectively catches decimal and unit conversion errors.",
+        explanationAr: "التحقق المزدوج المستقل للحسابات يكتشف بفعالية أخطاء الفاصلة العشرية والوحدات."
       }
     ]
   },
@@ -2039,8 +2039,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "جرعات الكبار تنطبق دائماً"
         ],
         correctIndex: 1,
-        explanation: "Weight-based dosing multiplies the effect of small mistakes.",
-        explanationAr: "الجرعات بالوزن تضاعف أثر الأخطاء الصغيرة."
+        explanation: "Because doses are calculated from measured weight, a small weighing or decimal error scales into a large dose error in a small body.",
+        explanationAr: "لأن الجرعات تُحسب من الوزن المقاس، يتحول خطأ صغير في الوزن أو الفاصلة إلى خطأ كبير في الجرعة عند جسم صغير."
       },
       {
         id: "q-L11-009-02",
@@ -2059,8 +2059,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تتحقق من الملصق فقط"
         ],
         correctIndex: 2,
-        explanation: "Independence prevents shared error.",
-        explanationAr: "الاستقلال يمنع الخطأ المشترك."
+        explanation: "Recalculating independently ensures errors in the first calculation are caught, unlike copying, signing, or label-only checks.",
+        explanationAr: "إعادة الحساب باستقلالية تضمن اكتشاف أخطاء الحساب الأول، بخلاف النسخ أو التوقيع أو التحقق من الملصق فقط."
       },
       {
         id: "q-L11-009-03",
@@ -2079,8 +2079,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الأنسولين"
         ],
         correctIndex: 3,
-        explanation: "Insulin errors cause severe hypoglycaemia.",
-        explanationAr: "أخطاء الأنسولين تسبب نقص سكر شديداً."
+        explanation: "Insulin is high alert due to severe hypoglycaemia risk from errors, unlike saline spray, calcium, or vitamin D.",
+        explanationAr: "الأنسولين عالي الخطورة بسبب خطر نقص السكر الشديد من الأخطاء، بخلاف رذاذ الملح أو الكالسيوم أو فيتامين د."
       },
       {
         id: "q-L11-009-04",
@@ -2099,8 +2099,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "10 مغم"
         ],
         correctIndex: 0,
-        explanation: "A trailing zero can be misread as ten times the dose.",
-        explanationAr: "الصفر الزائد قد يُقرأ عشرة أضعاف الجرعة."
+        explanation: "Removing the decimal point avoids misreading 10.0 mg as 100 mg, a risk with trailing zeros or incorrect separators.",
+        explanationAr: "حذف النقطة العشرية يمنع قراءة 10.0 مغ كـ 100 مغ، خطر الصفر الزائد أو الفواصل الخاطئة."
       },
       {
         id: "q-L11-009-05",
@@ -2119,8 +2119,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "90 مغ/كغم"
         ],
         correctIndex: 1,
-        explanation: "Divide the daily total by the number of doses.",
-        explanationAr: "اقسم المجموع اليومي على عدد الجرعات."
+        explanation: "Dividing 30 mg/kg/day by three doses gives 10 mg/kg per dose, not 30, 15, or 90 mg/kg.",
+        explanationAr: "قسم 30 مغ/كغم/يوم على ثلاث جرعات يعطي 10 مغ/كغم لكل جرعة، ليس 30 أو 15 أو 90 مغ/كغم."
       },
       {
         id: "q-L11-009-06",
@@ -2139,8 +2139,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "رضّاعة أطفال"
         ],
         correctIndex: 2,
-        explanation: "Household spoons vary and cause dosing error.",
-        explanationAr: "ملاعق المنزل تتباين وتسبب أخطاء جرعة."
+        explanation: "Oral syringes provide accurate measurement, unlike household spoons, medicine glasses, or baby bottles which vary.",
+        explanationAr: "المحقنة الفموية توفر قياساً دقيقاً، بخلاف ملاعق المنزل أو أكواب الدواء أو الزجاجات التي تتباين."
       },
       {
         id: "q-L11-009-07",
@@ -2159,8 +2159,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "منتجان يحتويان على الباراسيتامول"
         ],
         correctIndex: 3,
-        explanation: "Duplicate ingredients cause overdose.",
-        explanationAr: "تكرار العنصر يسبب جرعة زائدة."
+        explanation: "Combining paracetamol products risks overdose, unlike food or juice, which do not duplicate active ingredients.",
+        explanationAr: "جمع منتجات الباراسيتامول يسبب جرعة زائدة، بعكس الطعام أو العصير الذي لا يكرر المادة الفعالة."
       },
       {
         id: "q-L11-009-08",
@@ -2179,8 +2179,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "النساء الحوامل فقط"
         ],
         correctIndex: 0,
-        explanation: "They carry no proven benefit and real harm in young children.",
-        explanationAr: "لا فائدة مثبتة ولها ضرر حقيقي عند الصغار."
+        explanation: "Cough and cold medicines lack proven benefit and carry real risks in young children, so they are not recommended for them.",
+        explanationAr: "أدوية الكحة تفتقر لفائدة مثبتة وتشكل خطراً حقيقياً عند الصغار، بعكس الفئات الأخرى."
       },
       {
         id: "q-L11-009-09",
@@ -2199,8 +2199,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "التوثيق فقط في حال حدوث ضرر"
         ],
         correctIndex: 1,
-        explanation: "Prompt assessment and honest reporting protect the child.",
-        explanationAr: "التقييم الفوري والإبلاغ الصادق يحميان الطفل."
+        explanation: "Assessment and reporting protect the child by addressing harm and preventing recurrence, unlike hiding or waiting.",
+        explanationAr: "التقييم والإبلاغ يحميان الطفل بمعالجة الضرر ومنع التكرار، بعكس الإخفاء أو الانتظار."
       },
       {
         id: "q-L11-009-10",
@@ -2219,8 +2219,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "اسأل الوالد"
         ],
         correctIndex: 2,
-        explanation: "A tenfold discrepancy must be resolved before administration.",
-        explanationAr: "تناقض عشرة أضعاف يجب حله قبل الإعطاء."
+        explanation: "A tenfold discrepancy requires double-checking to prevent overdose, not administration or partial dosing.",
+        explanationAr: "تناقض عشرة أضعاف يتطلب إعادة التحقق لمنع الجرعة الزائدة، لا الإعطاء أو التجزئة."
       },
       {
         id: "q-L11-009-11",
@@ -2239,8 +2239,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "يوضحون قياس الجرعة بالمحقنة"
         ],
         correctIndex: 3,
-        explanation: "A teach-back demonstration proves understanding.",
-        explanationAr: "العرض العملي يثبت الفهم."
+        explanation: "Demonstrating syringe use proves practical understanding, unlike repetition or signing, which only show recall.",
+        explanationAr: "عرض استخدام المحقنة يثبت الفهم العملي، بعكس التكرار أو التوقيع الذي يظهر التذكر فقط."
       },
       {
         id: "q-L11-009-12",
@@ -2259,8 +2259,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "يُلام الوصف للكاتب"
         ],
         correctIndex: 0,
-        explanation: "Near misses show the failure before harm.",
-        explanationAr: "الحوادث الكادئة تكشف الخلل قبل الضرر."
+        explanation: "Reporting near misses identifies system flaws before harm, unlike ignoring or blaming, which miss improvements.",
+        explanationAr: "الإبلاغ عن الحوادث الوشيكة يكشف الخلل قبل الضرر، بعكس التجاهل أو اللوم الذي يفوّت التحسينات."
       }
     ]
   },
@@ -2290,8 +2290,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "مُترافق"
         ],
         correctIndex: 2,
-        explanation: "Live vaccines can cause disease in immunodeficiency.",
-        explanationAr: "اللقاح الحي قد يسبب المرض في نقص المناعة."
+        explanation: "Live attenuated vaccines replicate, risking infection in immunodeficiency; inactivated vaccines contain no live organism and are generally safe in immunodeficiency.",
+        explanationAr: "اللقاحات الحية الموهنة تتكاثر، مما قد يسبب عدوى في نقص المناعة؛ اللقاحات المعطلة لا تحتوي كائناً حياً وهي آمنة عموماً في نقص المناعة."
       },
       {
         id: "q-L11-010-02",
@@ -2310,8 +2310,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "عند الولادة"
         ],
         correctIndex: 3,
-        explanation: "Birth doses protect early.",
-        explanationAr: "جرعات الولادة تحمي مبكراً."
+        explanation: "BCG and hepatitis B at birth provide immediate protection, crucial for newborns; later doses may delay immunity.",
+        explanationAr: "إعطاء السل والتهاب الكبد ب عند الولادة يوفر حماية فورية، مهمة للمواليد؛ الجرعات المتأخرة قد تؤخر المناعة."
       },
       {
         id: "q-L11-010-03",
@@ -2330,8 +2330,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "30 درجة"
         ],
         correctIndex: 0,
-        explanation: "Most vaccines are stored at two to eight degrees.",
-        explanationAr: "تُحفظ معظم اللقاحات بين درجتين وثماني درجات."
+        explanation: "Two to eight degrees Celsius maintains vaccine potency; other ranges risk degradation, reducing effectiveness.",
+        explanationAr: "درجتان إلى ثماني درجات مئوية تحافظ على فعالية اللقاح؛ النطاقات الأخرى تخاطر بتدهوره، مما يقلل الفعالية."
       },
       {
         id: "q-L11-010-04",
@@ -2350,8 +2350,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "يُعطى نصف الجرعة"
         ],
         correctIndex: 1,
-        explanation: "Mild illness is not a contraindication.",
-        explanationAr: "المرض الخفيف ليس مانعاً."
+        explanation: "Vaccination proceeds as scheduled with mild illness, as it does not compromise immune response; delaying is unnecessary.",
+        explanationAr: "يتم التطعيم حسب الجدول مع المرض الخفيف، لأنه لا يؤثر على الاستجابة المناعية؛ التأجيل غير ضروري."
       },
       {
         id: "q-L11-010-05",
@@ -2370,8 +2370,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إنتان"
         ],
         correctIndex: 2,
-        explanation: "Local soreness and mild fever are expected.",
-        explanationAr: "الألم الموضعي والحرارة الخفيفة متوقعة."
+        explanation: "Local soreness and mild fever are common post-vaccination, indicating immune response; severe reactions like anaphylaxis are rare.",
+        explanationAr: "الألم الموضعي والحرارة الخفيفة شائعة بعد التحصين، مما يشير إلى استجابة مناعية؛ التفاعلات الشديدة مثل التأق نادرة."
       },
       {
         id: "q-L11-010-06",
@@ -2390,8 +2390,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "15 دقيقة"
         ],
         correctIndex: 3,
-        explanation: "Anaphylaxis usually begins within fifteen minutes.",
-        explanationAr: "التأق يبدأ عادة خلال خمس عشرة دقيقة."
+        explanation: "Fifteen minutes of observation detects immediate anaphylaxis; shorter periods miss risks, longer ones are unnecessary.",
+        explanationAr: "خمس عشرة دقيقة من المراقبة تكشف التأق الفوري؛ الفترات الأقصر تفوت المخاطر، والأطول غير ضرورية."
       },
       {
         id: "q-L11-010-07",
@@ -2410,8 +2410,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "البطن"
         ],
         correctIndex: 0,
-        explanation: "The infant thigh has adequate muscle mass.",
-        explanationAr: "فخذ الرضيع فيه كتلة عضلية كافية."
+        explanation: "The anterolateral thigh is best as infants have adequate muscle mass here, unlike the deltoid or buttock which are less developed.",
+        explanationAr: "الفخذ الأمامي الوحشي الأفضل لكتلة عضلية كافية عند الرضيع، بخلاف الدلتويد أو الأرداف الأقل نموًا."
       },
       {
         id: "q-L11-010-08",
@@ -2430,8 +2430,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "أكزيما خفيفة"
         ],
         correctIndex: 1,
-        explanation: "Previous anaphylaxis is absolute.",
-        explanationAr: "التأق السابق مانع مطلق."
+        explanation: "Anaphylaxis to a previous dose is an absolute contraindication, while crying, family history, or mild eczema are not.",
+        explanationAr: "التأق السابق مانع مطلق، بينما البكاء أو التاريخ العائلي أو الأكزيما الخفيفة ليست كذلك."
       },
       {
         id: "q-L11-010-09",
@@ -2450,8 +2450,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "صرف العائلة"
         ],
         correctIndex: 2,
-        explanation: "Non-judgemental counselling and documentation are correct.",
-        explanationAr: "النصح غير الحاكم والتوثيق صحيحان."
+        explanation: "Listening, explaining with local data, and documenting refusal is correct, while arguing or secretive actions are unethical.",
+        explanationAr: "الاستماع والشرح ببيانات محلية والتوثيق صحيحان، بينما الجدال أو التحصين سرًا غير أخلاقيين."
       },
       {
         id: "q-L11-010-10",
@@ -2470,8 +2470,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تأجيل التحصين وتقييم المرض"
         ],
         correctIndex: 3,
-        explanation: "Acute severe illness requires assessment and postponement.",
-        explanationAr: "المرض الحاد الشديد يستدعي التقييم والتأجيل."
+        explanation: "Postpone vaccination and assess the acute illness first; a febrile, lethargic infant needs medical review before routine immunisation.",
+        explanationAr: "أجّل التحصين وقيّم المرض الحاد أولاً؛ فالرضيع المحموم الخامل يحتاج مراجعة طبية قبل التحصين الروتيني."
       },
       {
         id: "q-L11-010-11",
@@ -2490,8 +2490,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "يقلل التكلفة فقط"
         ],
         correctIndex: 0,
-        explanation: "Protection of others shields those who cannot be immunised.",
-        explanationAr: "حماية الآخرين تحمي من لا يمكن تحصينه."
+        explanation: "Herd immunity protects the child with leukaemia who cannot receive live vaccines, relying on others' vaccination.",
+        explanationAr: "مناعة القطيع تحمي الطفل المصاب بابيضاض الدم الذي لا يمكن تحصينه باللقاحات الحية، معتمدًا على تحصين الآخرين."
       },
       {
         id: "q-L11-010-12",
@@ -2510,8 +2510,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "استخدمه للكبار فقط"
         ],
         correctIndex: 1,
-        explanation: "Out of range vaccine potency cannot be assumed.",
-        explanationAr: "لا يمكن افتراض فاعلية لقاح خارج المدى."
+        explanation: "The vaccine should not be used as potency cannot be assumed outside the cold chain range; follow incident policy.",
+        explanationAr: "لا يجب استخدام اللقاح لعدم افتراض فاعليته خارج مدى سلسلة التبريد؛ اتبع سياسة الحادث."
       }
     ]
   },
@@ -2541,8 +2541,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تقييم عاجل"
         ],
         correctIndex: 3,
-        explanation: "Young infants can deteriorate without localising signs.",
-        explanationAr: "الرضع الصغار قد يتدهورون دون علامات موضعية."
+        explanation: "Young infants can rapidly deteriorate without showing localising signs, requiring urgent assessment to prevent serious complications.",
+        explanationAr: "الرضع الصغار قد يتدهورون بسرعة دون علامات موضعية، مما يتطلب تقييماً عاجلاً لمنع المضاعفات الخطيرة."
       },
       {
         id: "q-L11-011-02",
@@ -2561,8 +2561,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إسهال دموي"
         ],
         correctIndex: 0,
-        explanation: "Barking cough and stridor are classic.",
-        explanationAr: "الكحة النباحية والصرير نموذجيان."
+        explanation: "A barking cough and inspiratory stridor are classic symptoms of croup, distinguishing it from other respiratory conditions.",
+        explanationAr: "الكحة النباحية والصرير الشهيقي أعراض نموذجية للخانوق، تميزه عن الحالات التنفسية الأخرى."
       },
       {
         id: "q-L11-011-03",
@@ -2581,8 +2581,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "طفح"
         ],
         correctIndex: 1,
-        explanation: "Drooling and a muffled voice point to the airway above the larynx.",
-        explanationAr: "سيلان اللعاب والصوت المكتوم يشيران إلى مجرى علوي."
+        explanation: "Drooling and sitting forward indicate epiglottitis, as they suggest upper airway obstruction, unlike croup's barking cough.",
+        explanationAr: "سيلان اللعاب والجلوس للأمام يشيران لالتهاب لسان المزمار، حيث يوحي ذلك بانسداد مجرى التنفس العلوي، بخلاف الكحة النباحية للخانوق."
       },
       {
         id: "q-L11-011-04",
@@ -2601,8 +2601,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تقصير مدة المرض"
         ],
         correctIndex: 2,
-        explanation: "Comfort is the goal, not seizure prevention.",
-        explanationAr: "الراحة هي الهدف لا منع التشنج."
+        explanation: "Antipyretics aim to relieve discomfort in febrile children, not prevent seizures, which is a common misconception.",
+        explanationAr: "تهدف خافضات الحرارة لتخفيف الانزعاج لدى الطفل المحموم، لا منع التشنجات، وهو سوء فهم شائع."
       },
       {
         id: "q-L11-011-05",
@@ -2621,8 +2621,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الجفاف"
         ],
         correctIndex: 3,
-        explanation: "Fluid loss leads to dehydration and shock.",
-        explanationAr: "فقد السوائل يؤدي للجفاف والصدمة."
+        explanation: "Fluid loss in acute gastroenteritis leads to dehydration and potential shock, making it the primary concern in management.",
+        explanationAr: "فقد السوائل في النزلة المعوية الحادة يؤدي للجفاف واحتمال الصدمة، مما يجعله الاهتمام الرئيسي في الإدارة."
       },
       {
         id: "q-L11-011-06",
@@ -2641,8 +2641,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الماء العادي فقط"
         ],
         correctIndex: 0,
-        explanation: "Balanced glucose and electrolyte solution is best.",
-        explanationAr: "محلول متوازن من الغلوكوز والأملاح أفضل."
+        explanation: "Oral rehydration solution is best for mild dehydration as it provides balanced glucose and electrolytes, unlike fizzy drinks or plain water.",
+        explanationAr: "محلول الإماهة الفموي أفضل للجفاف الخفيف، حيث يوفر توازناً من الغلوكوز والأملاح، بخلاف المشروبات الغازية أو الماء العادي."
       },
       {
         id: "q-L11-011-07",
@@ -2661,8 +2661,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "يد وفم ولسان"
         ],
         correctIndex: 1,
-        explanation: "They appear before the measles rash.",
-        explanationAr: "تظهر قبل طفح الحصبة."
+        explanation: "Koplik spots in the mouth precede the measles rash and point to the diagnosis early, before the rash spreads.",
+        explanationAr: "بقع كوبليك في الفم تسبق طفح الحصبة وتشير للتشخيص مبكراً قبل انتشار الطفح."
       },
       {
         id: "q-L11-011-08",
@@ -2681,8 +2681,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "يومان من الطفح"
         ],
         correctIndex: 2,
-        explanation: "Crusted lesions are no longer infectious.",
-        explanationAr: "الآفات المتقشرة لم تعد معدية."
+        explanation: "Once all lesions have crusted the child is no longer infectious; returning while new vesicles appear risks spreading chickenpox.",
+        explanationAr: "عندما تتقشر كل الآفات لا يعود الطفل معدياً؛ والعودة مع ظهور حويصلات جديدة تخاطر بنشر الجديري."
       },
       {
         id: "q-L11-011-09",
@@ -2701,8 +2701,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "طفح لا يزول بالضغط"
         ],
         correctIndex: 3,
-        explanation: "Non-blanching rash suggests meningococcal disease.",
-        explanationAr: "الطفح غير المبيض يوحي بمرض سحائي."
+        explanation: "Non-blanching rash indicates possible meningococcal sepsis, requiring immediate action. Other symptoms are less urgent.",
+        explanationAr: "الطفح غير المبيض يشير لإنتان مكورات سحائية محتمل، يتطلب إجراءً فورياً. الأعراض الأخرى أقل إلحاحاً."
       },
       {
         id: "q-L11-011-10",
@@ -2721,8 +2721,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ابدأ المضادات الحيوية"
         ],
         correctIndex: 0,
-        explanation: "Stridor at rest with recession is severe croup needing urgent treatment.",
-        explanationAr: "الصرير في الراحة مع السحب خانوق شديد يحتاج علاجاً عاجلاً."
+        explanation: "Stridor at rest with recession indicates severe airway obstruction, needing oxygen, steroids and urgent escalation.",
+        explanationAr: "الصرير في الراحة مع السحب يشير لانسداد مجرى شديد، يحتاج أكسجين وكورتيزون وتصعيداً عاجلاً."
       },
       {
         id: "q-L11-011-11",
@@ -2741,8 +2741,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "طمئن واصرف"
         ],
         correctIndex: 1,
-        explanation: "Suspected epiglottitis needs airway protection, not examination.",
-        explanationAr: "الاشتباه بلسان المزمار يحتاج حماية المجرى لا فحصاً."
+        explanation: "Epiglottitis risks airway compromise from examination. Priority is securing airway, not visual inspection.",
+        explanationAr: "التهاب لسان المزمار قد يسد المجرى عند الفحص. الأولوية مساعدة مجرى عاجلة لا الفحص البصري."
       },
       {
         id: "q-L11-011-12",
@@ -2761,8 +2761,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "متابعة الحضور المدرسي"
         ],
         correctIndex: 2,
-        explanation: "Measles spreads by droplets and air, so isolation of susceptible contacts matters.",
-        explanationAr: "الحصبة تنتشر بالرذاذ والهواء فعزل المعرضين مهم."
+        explanation: "Hand hygiene and isolation prevent airborne/droplet spread. Sharing towels or closed windows increase risk.",
+        explanationAr: "نظافة اليدين والعزل يمنعان الانتشار بالهواء والرذاذ. مشاركة المناشف أو إغلاق النوافذ يزيد الخطر."
       }
     ]
   },
@@ -2792,8 +2792,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "التشبع 96 بالمئة"
         ],
         correctIndex: 0,
-        explanation: "Minimal air movement makes the chest silent.",
-        explanationAr: "قلة حركة الهواء تجعل الصدر صامتاً."
+        explanation: "A silent chest indicates severe airway obstruction, unlike loud wheezing, which suggests some airflow. The nurse must act fast to prevent respiratory arrest.",
+        explanationAr: "الصدر الصامت يدل على انسداد شديد، بعكس الصفير العالي الذي يشير لوجود تدفق هواء. على الممرضة التصرف سريعاً لمنع توقف التنفس."
       },
       {
         id: "q-L11-012-02",
@@ -2812,8 +2812,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "قلق فقط"
         ],
         correctIndex: 1,
-        explanation: "Word only speech is a sign of severe obstruction.",
-        explanationAr: "الكلام بكلمات علامة انسداد شديد."
+        explanation: "Single-word speech shows severe obstruction, not mild attack or anxiety. The nurse should prepare for urgent treatment and monitor breathing closely.",
+        explanationAr: "الكلام بكلمات مفردة يظهر انسداداً شديداً، لا نوبة خفيفة أو قلق. على الممرضة الاستعداد للعلاج العاجل ومراقبة التنفس بدقة."
       },
       {
         id: "q-L11-012-03",
@@ -2832,8 +2832,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "حقنة"
         ],
         correctIndex: 2,
-        explanation: "A spacer is as effective as a nebuliser.",
-        explanationAr: "الحاجز فعال كالبخاخة."
+        explanation: "An inhaler with a spacer is as effective as a nebuliser, easier to use, and delivers medication directly. The nurse should educate on proper technique.",
+        explanationAr: "البخاخ مع الحاجز فعال كجهاز الاستنشاق بالرذاذ، أسهل استعمالاً، ويوصل الدواء مباشرة. على الممرضة التثقيف بالتقنية الصحيحة."
       },
       {
         id: "q-L11-012-04",
@@ -2852,8 +2852,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "94 إلى 98 بالمئة"
         ],
         correctIndex: 3,
-        explanation: "This corrects hypoxaemia without hyperoxia.",
-        explanationAr: "هذا يصحح نقص الأكسجة دون فرطها."
+        explanation: "94 to 98 per cent saturation corrects hypoxaemia without causing hyperoxia, unlike 100 per cent. The nurse adjusts oxygen to maintain this range.",
+        explanationAr: "تشبع 94 إلى 98 بالمئة يصحح نقص الأكسجة دون فرطها، بعكس 100 بالمئة. على الممرضة تعديل الأكسجين للحفاظ على هذا النطاق."
       },
       {
         id: "q-L11-012-05",
@@ -2872,8 +2872,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "مرة شهرياً"
         ],
         correctIndex: 0,
-        explanation: "Daily anti-inflammatory treatment controls the disease.",
-        explanationAr: "العلاج المضاد للالتهاب اليومي يضبط المرض."
+        explanation: "Daily preventer use controls inflammation, preventing attacks, not just treating them. The nurse educates on consistent use, even when asymptomatic.",
+        explanationAr: "الاستخدام اليومي للبخاخ الواقي يضبط الالتهاب، يمنع النوبات لا يعالجها فقط. على الممرضة التثقيف بالاستخدام المستمر، حتى بدون أعراض."
       },
       {
         id: "q-L11-012-06",
@@ -2892,8 +2892,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "لا شيء"
         ],
         correctIndex: 1,
-        explanation: "Five breaths allow the dose to reach the airway.",
-        explanationAr: "خمسة أنفاس تتيح وصول الجرعة للمجرى."
+        explanation: "Five breaths between puffs ensure medication reaches the airway, unlike one or none. The nurse demonstrates and supervises the technique.",
+        explanationAr: "خمسة أنفاس بين النفخات تضمن وصول الجرعة للمجرى، بعكس نفس واحد أو لا شيء. على الممرضة التوضيح والإشراف على التقنية."
       },
       {
         id: "q-L11-012-07",
@@ -2912,8 +2912,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تجنب كل التمارين"
         ],
         correctIndex: 2,
-        explanation: "Tobacco smoke worsens control and is modifiable.",
-        explanationAr: "دخان التبغ يسوء التحكم وقابل للتعديل."
+        explanation: "A smoke-free environment reduces asthma triggers, because tobacco smoke is a proven trigger that worsens control and attacks.",
+        explanationAr: "بيئة خالية من الدخان تقلل محرضات الربو، لأن دخان التبغ محرض مثبت يسيء الضبط والنوبات."
       },
       {
         id: "q-L11-012-08",
@@ -2932,8 +2932,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ما يجب فعله عند تغير الأعراض ومتى تحصل على المساعدة"
         ],
         correctIndex: 3,
-        explanation: "An action plan improves outcomes and safety.",
-        explanationAr: "الخطة تحسن النتائج والسلامة."
+        explanation: "The plan guides symptom management and help-seeking, unlike diagnosis or pharmacy details, which don't address immediate needs.",
+        explanationAr: "الخطة توجه إدارة الأعراض وطلب المساعدة، بعكس التشخيص أو عنوان الصيدلية اللذين لا يلبيان الاحتياجات الفورية."
       },
       {
         id: "q-L11-012-09",
@@ -2952,8 +2952,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "هل يحب الطفل الرياضة"
         ],
         correctIndex: 0,
-        explanation: "Night waking is a core control measure.",
-        explanationAr: "الاستيقاظ الليلي مقياس أساسي للتحكم."
+        explanation: "Night waking reflects symptom control, unlike height, colds, or sport preference, which don't measure asthma severity.",
+        explanationAr: "الاستيقاظ الليلي يعكس التحكم بالأعراض، بعكس الطول أو نزلات البرد أو تفضيل الرياضة التي لا تقيس شدة الربو."
       },
       {
         id: "q-L11-012-10",
@@ -2972,8 +2972,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "أعطِ مضادات حيوية"
         ],
         correctIndex: 1,
-        explanation: "This is a severe attack needing combined urgent therapy.",
-        explanationAr: "هذه نوبة شديدة تحتاج علاجاً عاجلاً مركباً."
+        explanation: "Low saturation, retractions, and word-only speech indicate severity, requiring urgent combined therapy, not observation or antibiotics.",
+        explanationAr: "انخفاض التشبع والسحب والكلام المتقطع تدل على شدة، تتطلب علاجاً عاجلاً مركباً، لا مراقبة أو مضادات حيوية."
       },
       {
         id: "q-L11-012-11",
@@ -2992,8 +2992,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "لا شيء مهم"
         ],
         correctIndex: 2,
-        explanation: "Frequent reliever use signals inadequate control.",
-        explanationAr: "الاستخدام المتكرر للموسع يعني تحكماً غير كافٍ."
+        explanation: "Frequent reliever use indicates poor control, needing review, not implying good control or inhaler fault.",
+        explanationAr: "الاستخدام المتكرر للموسع يدل على تحكم سيء، يتطلب مراجعة، لا يعني تحكماً جيداً أو عطلاً بالجهاز."
       },
       {
         id: "q-L11-012-12",
@@ -3012,8 +3012,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "شجع النشاط مع علاج مسبق إذا نُصح بذلك"
         ],
         correctIndex: 3,
-        explanation: "Children with controlled asthma should be active.",
-        explanationAr: "أطفال الربو المضبوط يجب أن يتحركوا."
+        explanation: "Encouraging activity with pretreatment supports controlled asthma, unlike forbidding or limiting sport, which isn't advised.",
+        explanationAr: "تشجيع النشاط مع علاج وقائي يدعم الربو المضبوط، بعكس منع أو تقييد الرياضة، غير الموصى به."
       }
     ]
   },
@@ -3043,8 +3043,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "أكثر من 15 بالمئوية"
         ],
         correctIndex: 1,
-        explanation: "Classification is by percentage of body weight lost.",
-        explanationAr: "التصنيف بنسبة وزن الجسم المفقود."
+        explanation: "Under 5% is mild dehydration; higher losses classify as moderate or severe. This option correctly reflects the clinical definition.",
+        explanationAr: "فقدان أقل من 5% هو جفاف خفيف؛ الفقدان الأعلى يصنف كمتوسط أو شديد. هذا الخيار يعكس التعريف السريري."
       },
       {
         id: "q-L11-013-02",
@@ -3063,8 +3063,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "مضاد حيوي"
         ],
         correctIndex: 2,
-        explanation: "Oral rehydration is effective and safe.",
-        explanationAr: "الإماهة الفموية فعالة وآمنة."
+        explanation: "Oral rehydration is safe and effective for moderate dehydration without shock. Intravenous bolus is unnecessary and riskier here.",
+        explanationAr: "الإماهة الفموية آمنة وفعالة للجفاف المتوسط بلا صدمة. البلعة الوريدية غير ضرورية وأكثر خطورة هنا."
       },
       {
         id: "q-L11-013-03",
@@ -3083,8 +3083,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "خمول مع ضعف التروية"
         ],
         correctIndex: 3,
-        explanation: "Lethargy and poor perfusion mean decompensation.",
-        explanationAr: "الخمول وسوء التروية يعنيان تدهوراً."
+        explanation: "Lethargy and poor perfusion indicate severe dehydration due to decompensation. Dry mouth alone is milder.",
+        explanationAr: "الخمول وسوء التروية يدلان على جفاف شديد بسبب التدهور. جفاف الفم وحده أخف."
       },
       {
         id: "q-L11-013-04",
@@ -3103,8 +3103,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "فقط عند العطش"
         ],
         correctIndex: 0,
-        explanation: "Small frequent amounts are better tolerated.",
-        explanationAr: "الكميات الصغيرة المتكررة أفضل تحملاً."
+        explanation: "Small, frequent amounts (5 mL every 1-2 minutes) are better tolerated and reduce vomiting risk compared to larger volumes.",
+        explanationAr: "الكميات الصغيرة المتكررة (5 مل كل 1-2 دقيقة) أفضل تحملاً وتقلل خطر القيء مقارنة بالكميات الأكبر."
       },
       {
         id: "q-L11-013-05",
@@ -3123,8 +3123,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "لا تعويض"
         ],
         correctIndex: 1,
-        explanation: "Stool replacement keeps pace with losses.",
-        explanationAr: "تعويض التبرز يواكب الفقد."
+        explanation: "Replacing 10 mL/kg per loose stool matches ongoing losses. Lower or higher amounts risk under- or over-replacement.",
+        explanationAr: "تعويض 10 مل/كغ لكل تبرز يواكب الفقد. الكميات الأقل أو الأعلى تخاطر بالنقص أو الزيادة."
       },
       {
         id: "q-L11-013-06",
@@ -3143,8 +3143,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "دكستروز 50 بالمئوية"
         ],
         correctIndex: 2,
-        explanation: "Isotonic fluid at twenty millilitres per kilogram is standard.",
-        explanationAr: "المتوازن بعشرين مليلتراً لكل كيلوغرام هو المعيار."
+        explanation: "Isotonic crystalloid at 20 mL/kg is the standard bolus for paediatric shock. Hypotonic or glucose solutions are inappropriate.",
+        explanationAr: "المحلول متساوي التوتر بعشرين مل/كغ هو بلعة صدمة الأطفال المعتادة. ناقص التوتر أو الغلوكوز غير مناسبين."
       },
       {
         id: "q-L11-013-07",
@@ -3163,8 +3163,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "لأنه يطيل أمد الإسهال ويؤخر التعافي"
         ],
         correctIndex: 3,
-        explanation: "Early refeeding shortens the illness.",
-        explanationAr: "إعادة التغذية المبكرة تقصر المرض."
+        explanation: "Fasting delays recovery by prolonging diarrhoea, while early refeeding shortens the illness duration and aids healing.",
+        explanationAr: "الصيام يؤخر الشفاء بإطالة الإسهال، بينما إعادة التغذية المبكرة تقصر مدة المرض وتساعد على التعافي."
       },
       {
         id: "q-L11-013-08",
@@ -3183,8 +3183,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الكالسيوم"
         ],
         correctIndex: 0,
-        explanation: "Zinc reduces duration and severity.",
-        explanationAr: "الزنك يقلل المدة والشدة."
+        explanation: "Zinc reduces both the duration and severity of diarrhoea, unlike other supplements which do not have this effect.",
+        explanationAr: "الزنك يقلل المدة والشدة للإسهال، بعكس المكملات الأخرى التي لا تؤثر كذلك."
       },
       {
         id: "q-L11-013-09",
@@ -3203,8 +3203,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تحسن جفاف الفم"
         ],
         correctIndex: 1,
-        explanation: "Overload shows as respiratory distress and oedema.",
-        explanationAr: "الحمل الزائد يظهر كضيق تنفس ووذمة."
+        explanation: "Fluid overload manifests as rising respiratory rate and new oedema, not as improved urine output or dry mouth.",
+        explanationAr: "الحمل الزائد يظهر بارتفاع معدل التنفس ووذمة جديدة، وليس كتحسن في البول أو جفاف الفم."
       },
       {
         id: "q-L11-013-10",
@@ -3223,8 +3223,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "20 مل من دكستروز"
         ],
         correctIndex: 2,
-        explanation: "Twenty millilitres per kilogram gives two hundred millilitres.",
-        explanationAr: "عشرون مليلتراً لكل كيلوغرام تعطي مئتي مليلتر."
+        explanation: "The correct bolus is 200 mL of sodium chloride 0.9%, calculated as 20 mL/kg for a 10 kg infant in shock.",
+        explanationAr: "البلعة الصحيحة هي 200 مليلتر من كلوريد الصوديوم 0.9%، محسوبة كعشرين مليلتراً لكل كيلوغرام لرضيع 10 كغم في صدمة."
       },
       {
         id: "q-L11-013-11",
@@ -3243,8 +3243,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "التقييم بحثاً عن صدمة وبدء الإماهة العاجلة"
         ],
         correctIndex: 3,
-        explanation: "These signs suggest severe dehydration needing urgent treatment.",
-        explanationAr: "هذه العلامات توحي بجفاف شديد يحتاج علاجاً عاجلاً."
+        explanation: "The nurse must assess for shock and start urgent rehydration, as sunken fontanelle and no urine indicate severe dehydration.",
+        explanationAr: "على الممرضة تقييم الصدمة وبدء الإماهة العاجلة، لأن اليافوخ الغائر وانعدام البول يدلان على جفاف شديد."
       },
       {
         id: "q-L11-013-12",
@@ -3263,8 +3263,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "يمكن أن يحل محل التقييم الطبي"
         ],
         correctIndex: 0,
-        explanation: "Inaccurate home recipes cause electrolyte errors.",
-        explanationAr: "الوصفات المنزلية غير الدقيقة تسبب أخطاء كهارل."
+        explanation: "Home-made solutions are a last resort and must follow an exact recipe to avoid electrolyte errors from inaccurate preparations.",
+        explanationAr: "المحلول المنزلي هو الملاذ الأخير ويجب اتباع وصفة دقيقة لتجنب أخطاء الكهارل من التحضيرات غير الدقيقة."
       }
     ]
   },
@@ -3294,8 +3294,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ثنائي الاتجاه فقط"
         ],
         correctIndex: 2,
-        explanation: "Oxygenated blood recirculates to the lungs.",
-        explanationAr: "الدم المؤكسج يعود إلى الرئتين."
+        explanation: "Left to right shunt occurs as oxygenated blood from the left ventricle flows to the right ventricle through the defect, recirculating to the lungs.",
+        explanationAr: "التحويل من اليسار لليمين يحدث عندما يتدفق الدم المؤكسج من البطين الأيسر إلى الأيمن عبر العيب، ويعود إلى الرئتين."
       },
       {
         id: "q-L11-014-02",
@@ -3314,8 +3314,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تبادل الأوعية الكبرى"
         ],
         correctIndex: 3,
-        explanation: "Parallel circulations need a duct to mix blood.",
-        explanationAr: "الدورانان المتوازيان يحتاجان قناة للخلط."
+        explanation: "Transposition of the great arteries requires a patent ductus arteriosus to mix oxygenated and deoxygenated blood, ensuring systemic circulation.",
+        explanationAr: "يعتمد تبديل الشرايين الكبرى على القناة الشريانية المفتوحة لخلط الدم المؤكسج وغير المؤكسج، لضمان الدوران الجهازي."
       },
       {
         id: "q-L11-014-03",
@@ -3334,8 +3334,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "يعني فشل القلب"
         ],
         correctIndex: 0,
-        explanation: "Squatting reduces the right to left shunt.",
-        explanationAr: "القرفصاء تقلل التحويل من اليمين إلى اليسار."
+        explanation: "Squatting increases systemic vascular resistance, reducing the right to left shunt and temporarily improving oxygenation in cyanotic heart disease.",
+        explanationAr: "القرفصاء تزيد المقاومة الجهازية، وتقلل التحويل من اليمين إلى اليسار، محسنة الأكسجة مؤقتًا في المرض الزرقاوي."
       },
       {
         id: "q-L11-014-04",
@@ -3354,8 +3354,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "غياب النبض في الساقين"
         ],
         correctIndex: 1,
-        explanation: "Pulmonary overcirculation causes feeding difficulty and poor growth.",
-        explanationAr: "فرط الدوران الرئوي يسبب صعوبة تغذية وضعف نمو."
+        explanation: "A large left to right shunt causes pulmonary overcirculation, leading to increased work of breathing, poor feeding, and failure to thrive in infants.",
+        explanationAr: "التحويل الكبير من اليسار لليمين يسبب فرط الدوران الرئوي، مؤديًا لصعوبة التنفس والتغذية وضعف النمو عند الرضع."
       },
       {
         id: "q-L11-014-05",
@@ -3374,8 +3374,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إعطاء مضادات حيوية"
         ],
         correctIndex: 2,
-        explanation: "Positioning and oxygen reduce the shunt.",
-        explanationAr: "الوضعية والأكسجين يقللان التحويل."
+        explanation: "Knee to chest position with oxygen is first-line to reduce the right to left shunt and alleviate symptoms during a hypercyanotic spell.",
+        explanationAr: "وضعية الركبة إلى الصدر مع الأكسجين إجراء أولي لتقليل التحويل من اليمين إلى اليسار وتخفيف الأعراض في نوبة فرط الزرقة."
       },
       {
         id: "q-L11-014-06",
@@ -3394,8 +3394,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "قياس التأكسج النبضي قبل وبعد القناة"
         ],
         correctIndex: 3,
-        explanation: "Saturation difference detects critical defects.",
-        explanationAr: "فرق التشبع يكشف العيوب الحرجة."
+        explanation: "Pre and post ductal pulse oximetry identifies critical congenital heart disease by detecting oxygen saturation differences between the right hand and lower extremities.",
+        explanationAr: "قياس التأكسج قبل وبعد القناة يكشف فرق التشبع بين اليد اليمنى والأطراف السفلية، مشيرًا إلى عيوب القلب الحرجة."
       },
       {
         id: "q-L11-014-07",
@@ -3414,8 +3414,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "علاج العدوى"
         ],
         correctIndex: 0,
-        explanation: "Duct patency maintains pulmonary blood flow.",
-        explanationAr: "سالكة القناة تحفظ التدفق الرئوي."
+        explanation: "Keeping the ductus open maintains pulmonary or systemic blood flow, or mixing, in duct-dependent lesions until definitive treatment.",
+        explanationAr: "إبقاء القناة سالكة يحفظ التدفق الرئوي أو الجهازي أو الخلط في الآفات المعتمدة على القناة حتى العلاج النهائي."
       },
       {
         id: "q-L11-014-08",
@@ -3434,8 +3434,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ضغط مرتفع في الساقين"
         ],
         correctIndex: 1,
-        explanation: "Coarctation obstructs flow to the lower body.",
-        explanationAr: "التضيق يعيق التدفق للجسم السفلي."
+        explanation: "Higher arm pressures indicate coarctation obstructs lower body flow. Equal pressures would suggest no obstruction, which is incorrect here.",
+        explanationAr: "ضغط أعلى بالذراعين يوحي بأن التضيق يعيق التدفق للجسم السفلي. ضغط متساوٍ ينفي الانسداد، وهذا غير صحيح هنا."
       },
       {
         id: "q-L11-014-09",
@@ -3454,8 +3454,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "لا أحد أبداً"
         ],
         correctIndex: 2,
-        explanation: "Guidance restricts prophylaxis to high risk groups.",
-        explanationAr: "الإرشاد يقصر الوقاية على مجموعات عالية الخطورة."
+        explanation: "Current practice restricts prophylaxis to the highest-risk lesions to minimise antibiotic overuse. Broad use is no longer recommended due to resistance risks.",
+        explanationAr: "الممارسة الحالية تقصر الوقاية على الآفات الأعلى خطورة لتقليل الإفراط بالمضادات. الاستخدام الواسع لم يعد موصى به بسبب مخاطر المقاومة."
       },
       {
         id: "q-L11-014-10",
@@ -3474,8 +3474,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "التقييم بحثاً عن فشل القلب ودعم الرضاعة والعلاج"
         ],
         correctIndex: 3,
-        explanation: "Signs of heart failure with poor growth need prompt management.",
-        explanationAr: "علامات فشل القلب مع ضعف النمو تحتاج تدبيراً عاجلاً."
+        explanation: "Heart failure signs with poor growth need urgent assessment and feeding support. Delay risks deterioration. Antibiotics are not first-line here.",
+        explanationAr: "علامات فشل القلب مع ضعف النمو تحتاج تقييماً عاجلاً ودعم التغذية. التأخير يهدد بالتدهور. المضادات ليست أولوية هنا."
       },
       {
         id: "q-L11-014-11",
@@ -3494,8 +3494,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "انتان فقط"
         ],
         correctIndex: 0,
-        explanation: "Falling murmur with deep cyanosis marks a spell.",
-        explanationAr: "خبوض اللغط مع زرقة عميقة يعني نوبة."
+        explanation: "Deep cyanosis with a softer murmur indicates a hypercyanotic spell, requiring urgent treatment. It is not a normal variant or recovery sign.",
+        explanationAr: "زرقة شديدة مع لغط أخفض تعني نوبة فرط زرقة، تحتاج علاجاً عاجلاً. ليست متغيراً طبيعياً أو علامة شفاء."
       },
       {
         id: "q-L11-014-12",
@@ -3514,8 +3514,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تجنب جميع التطعيمات"
         ],
         correctIndex: 1,
-        explanation: "Feeding strategy and weight trend detect deterioration early.",
-        explanationAr: "استراتيجية التغذية واتجاه الوزن يكشفان التدهور مبكراً."
+        explanation: "Small frequent feeds aid tolerance, and regular weights plotted over time detect early deterioration. Large feeds or stopping diuretics prematurely risks worsening failure.",
+        explanationAr: "وجبات صغيرة متكررة تساعد التحمل، والوزن المنتظم المرسوم عبر الوقت يكشف التدهور مبكراً. الوجبات الكبيرة أو إيقاف المدرات مبكراً يفاقم الفشل."
       }
     ]
   },
@@ -3545,8 +3545,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "التدمير المناعي الذاتي خلايا بيتا"
         ],
         correctIndex: 3,
-        explanation: "Absolute insulin deficiency requires insulin therapy.",
-        explanationAr: "نقص الأنسولين المطلق يستلزم الأنسولين."
+        explanation: "Autoimmune destruction of beta cells causes insulin deficiency, requiring therapy. Insulin resistance or sugar intake don't destroy cells.",
+        explanationAr: "تدمير الخلايا بيتا المناعي يسبب نقص الأنسولين، فيستلزم العلاج. مقاومة الأنسولين أو السكر لا تدمر الخلايا."
       },
       {
         id: "q-L11-015-02",
@@ -3565,8 +3565,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "بطء القلب"
         ],
         correctIndex: 0,
-        explanation: "Kussmaul breathing with vomiting marks DKA.",
-        explanationAr: "تنفس كوسماول مع القيء يعني الحماض الكيتوني."
+        explanation: "Vomiting, abdominal pain, and deep Kussmaul breathing indicate DKA. Mild thirst or bradycardia aren't specific to DKA.",
+        explanationAr: "القيء وألم البطن وتنفس كوسماول العميق يعني الحماض الكيتوني. العطش الخفيف أو بطء القلب ليسا خاصين بالحماض."
       },
       {
         id: "q-L11-015-03",
@@ -3585,8 +3585,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "2.0 ميمول/لتر فقط"
         ],
         correctIndex: 1,
-        explanation: "Below 3.9 mmol/L needs treatment.",
-        explanationAr: "تحت 3.9 يحتاج علاجاً."
+        explanation: "Below 3.9 mmol/L is hypoglycaemia needing treatment. Higher levels don't require urgent action.",
+        explanationAr: "تحت 3.9 ملليمول/لتر هو نقص السكر الذي يحتاج علاجاً. المستويات الأعلى لا تتطلب إجراءً عاجلاً."
       },
       {
         id: "q-L11-015-04",
@@ -3605,8 +3605,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ماء فقط"
         ],
         correctIndex: 2,
-        explanation: "Fast glucose is absorbed quickest.",
-        explanationAr: "الغلوكوز السريع يُهضم أسرع."
+        explanation: "Fast-acting carbohydrate raises glucose quickest. Chocolate or water are slower; insulin lowers glucose further.",
+        explanationAr: "الكربوهيدرات سريعة المفعول ترفع السكر أسرع. الشوكولاتة أو الماء أبطأ؛ الأنسولين يخفض السكر أكثر."
       },
       {
         id: "q-L11-015-05",
@@ -3625,8 +3625,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "15 دقيقة"
         ],
         correctIndex: 3,
-        explanation: "Fifteen minutes is the standard recheck.",
-        explanationAr: "خمس عشرة دقيقة هي إعادة الفحص المعيارية."
+        explanation: "Recheck after 15 minutes to assess treatment effect. Shorter or longer waits may miss glucose changes.",
+        explanationAr: "أعد الفحص بعد خمس عشرة دقيقة لتقييم تأثير العلاج. الانتظار الأقصر أو الأطول قد يفوّت تغيرات السكر."
       },
       {
         id: "q-L11-015-06",
@@ -3645,8 +3645,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "عصير عن طريق الفم"
         ],
         correctIndex: 0,
-        explanation: "Oral fluids risk aspiration when unconscious.",
-        explanationAr: "السوائل الفموية تخاطر بالشرقة عند فقدان الوعي."
+        explanation: "Glucagon raises glucose safely in unconscious patients. Oral fluids risk aspiration; insulin lowers glucose further.",
+        explanationAr: "الغلوكاغون يرفع السكر بأمان في المرضى فاقدي الوعي. السوائل الفموية تخاطر بدخولها إلى المجرى الهوائي؛ الأنسولين يخفض السكر أكثر."
       },
       {
         id: "q-L11-015-07",
@@ -3665,8 +3665,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الإعطاء فقط عند الأكل"
         ],
         correctIndex: 1,
-        explanation: "Insulin is still needed and omission causes DKA.",
-        explanationAr: "الأنسولين ما زال لازماً وإيقافه يسبب الحماض."
+        explanation: "Insulin must continue to prevent DKA, even without food. Stopping it risks ketoacidosis, while checks guide adjustments.",
+        explanationAr: "يجب استمرار الأنسولين لمنع الحماض الكيتوني، حتى بدون طعام. إيقافه يسبب الحماض، والفحوصات توجه التعديلات."
       },
       {
         id: "q-L11-015-08",
@@ -3685,8 +3685,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إعادة استخدام الإبر لمدة أسبوع"
         ],
         correctIndex: 2,
-        explanation: "Rotation prevents lipohypertrophy.",
-        explanationAr: "التبديل يمنع فرط التنسج الشحمي."
+        explanation: "Rotating sites prevents lipohypertrophy and absorption issues. Reusing needles or fixed spots risks tissue damage.",
+        explanationAr: "تبديل المواقع يمنع فرط التنسج الشحمي ومشاكل الامتصاص. إعادة استخدام الإبر أو المواقع الثابتة تسبب ضرراً نسيجياً."
       },
       {
         id: "q-L11-015-09",
@@ -3705,8 +3705,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "أقل من 7 بالمئوية"
         ],
         correctIndex: 3,
-        explanation: "Below seven per cent balances control and hypoglycaemia.",
-        explanationAr: "تحت سبعة يوازن التحكم ونقص السكر."
+        explanation: "Below 7% balances glycaemic control and hypoglycaemia risk. Lower targets increase danger, higher reduce control.",
+        explanationAr: "تحت 7% يوازن التحكم السكري وخطر نقص السكر. الأهداف الأقل تزيد الخطر، والأعلى تقلل التحكم."
       },
       {
         id: "q-L11-015-10",
@@ -3725,8 +3725,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إعطاء وجبة خفيفة كبيرة"
         ],
         correctIndex: 0,
-        explanation: "Vomiting with high ketones needs urgent hospital management.",
-        explanationAr: "القيء مع كيتونات عالية يحتاج تدبيراً مستشفى عاجلاً."
+        explanation: "High ketones with vomiting indicate impending DKA. Urgent fluids and insulin are critical, not home management.",
+        explanationAr: "الكيتونات العالية مع القيء تشير لحماض كيتوني وشيك. السوائل والأنسولين العاجلان حاسمان، لا التدبير المنزلي."
       },
       {
         id: "q-L11-015-11",
@@ -3745,8 +3745,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "عدم توقيت الوجبات"
         ],
         correctIndex: 1,
-        explanation: "Prompt hypoglycaemia treatment saves lives at school.",
-        explanationAr: "العلاج الفوري لنقص السكر ينقذ الحياة في المدرسة."
+        explanation: "Fast carbs and glucagon with trained staff enable immediate hypoglycaemia treatment. Other options delay care.",
+        explanationAr: "الكربوهيدرات السريعة والغلوكاغون مع موظفين مدربين يتيحان علاج نقص السكر الفوري. الخيارات الأخرى تؤخر الرعاية."
       },
       {
         id: "q-L11-015-12",
@@ -3765,8 +3765,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تجاهل النمط"
         ],
         correctIndex: 2,
-        explanation: "Early morning growth hormone rise raises glucose.",
-        explanationAr: "ارتفاع هرمون النمو فجراً يرفع السكر."
+        explanation: "The dawn phenomenon raises glucose via growth hormone. Reviewing basal insulin addresses this, not stopping it.",
+        explanationAr: "ظاهرة الفجر ترفع السكر عبر هرمون النمو. مراجعة الأنسولين القاعدي تعالجها، لا إيقافه."
       }
     ]
   },
@@ -3796,8 +3796,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "عدة ساعات"
         ],
         correctIndex: 0,
-        explanation: "Duration under fifteen minutes defines a simple seizure.",
-        explanationAr: "المدة تحت خمس عشرة دقيقة تحدد البسيط."
+        explanation: "Under 15 minutes defines a simple seizure, distinguishing it from complex seizures that last longer or have focal features.",
+        explanationAr: "تحت 15 دقيقة يحدد التشنج البسيط، يميزه عن المعقد الذي يدوم أطول أو له ميزات بؤرية."
       },
       {
         id: "q-L11-016-02",
@@ -3816,8 +3816,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "أي عمر"
         ],
         correctIndex: 1,
-        explanation: "Outside this range other causes must be sought.",
-        explanationAr: "خارج هذا المدى تُبحث أسباب أخرى."
+        explanation: "Febrile seizures typically occur between 6 months and 5 years; outside this range, other causes of seizures must be investigated.",
+        explanationAr: "تحدث التشنجات الحرارية عادة بين 6 أشهر و5 سنوات؛ خارج هذا المدى، يجب البحث عن أسباب أخرى."
       },
       {
         id: "q-L11-016-03",
@@ -3836,8 +3836,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إعطاء سوائل فموية"
         ],
         correctIndex: 2,
-        explanation: "Safety and timing are the priorities.",
-        explanationAr: "السلامة والتوقيت هما الأولوية."
+        explanation: "Protecting the child from injury and timing the seizure are priorities to ensure safety and guide further management.",
+        explanationAr: "حماية الطفل من الإصابة وتوقيت التشنج أولويات لضمان السلامة وتوجيه التدبير اللاحق."
       },
       {
         id: "q-L11-016-04",
@@ -3856,8 +3856,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "وضع الطفل في وضعية الإفاقة"
         ],
         correctIndex: 3,
-        explanation: "The recovery position protects the airway.",
-        explanationAr: "وضع الإفاقة يحمي المجرى الهوائي."
+        explanation: "Placing the child in the recovery position after movements stop ensures airway protection and prevents aspiration.",
+        explanationAr: "وضع الطفل في وضع الإفاقة بعد توقف الحركات يضمن حماية المجرى الهوائي ويمنع دخول السوائل إلى المجرى الهوائي."
       },
       {
         id: "q-L11-016-05",
@@ -3876,8 +3876,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "غير مصحوب بحمى"
         ],
         correctIndex: 0,
-        explanation: "Focal features or prolonged duration define complexity.",
-        explanationAr: "المصلية أو المدة المطولة تحدد التعقيد."
+        explanation: "A complex febrile seizure is defined by focal features or lasting longer than 15 minutes, requiring further evaluation.",
+        explanationAr: "يُعرَّف التشنج الحراري المعقد بالخصائص البؤرية أو المدة التي تزيد عن 15 دقيقة، يتطلب تقييمًا إضافيًا."
       },
       {
         id: "q-L11-016-06",
@@ -3896,8 +3896,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "مضادة للاستطباب"
         ],
         correctIndex: 1,
-        explanation: "Fever control does not prevent febrile seizures.",
-        explanationAr: "التحكم بالحرارة لا يمنع التشنجات."
+        explanation: "Antipyretics relieve fever discomfort but do not prevent febrile seizures, as fever control does not stop seizure occurrence.",
+        explanationAr: "خافضات الحرارة تخفف عدم الراحة لكنها لا تمنع التشنجات، حيث التحكم بالحرارة لا يوقف حدوث التشنجات."
       },
       {
         id: "q-L11-016-07",
@@ -3916,8 +3916,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تصوير الرأس المقطعي"
         ],
         correctIndex: 2,
-        explanation: "A well child with a clear source needs no routine tests.",
-        explanationAr: "الطفل الجيد بمصدر واضح لا يحتاج فحوصاً."
+        explanation: "No tests are routinely needed as the child is well and the fever source is clear, avoiding unnecessary procedures.",
+        explanationAr: "لا حاجة لفحوص روتينية لأن الطفل بحالة جيدة ومصدر الحمى واضح، لتجنب الإجراءات غير الضرورية."
       },
       {
         id: "q-L11-016-08",
@@ -3936,8 +3936,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ثلث الأطفال"
         ],
         correctIndex: 3,
-        explanation: "Roughly one in three recurs.",
-        explanationAr: "نحو واحد من ثلاثة يتكرر."
+        explanation: "One third of children experience recurrent febrile seizures, not almost all, as the risk is moderate.",
+        explanationAr: "ثلث الأطفال يعانون من تكرار التشنجات، ليس الجميع، لأن الخطر معتدل."
       },
       {
         id: "q-L11-016-09",
@@ -3956,8 +3956,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إذا نام الطفل بعد ذلك"
         ],
         correctIndex: 0,
-        explanation: "Five minutes is the threshold for emergency help.",
-        explanationAr: "خمس دقائق حد طلب المساعدة الطارئة."
+        explanation: "Emergency services should be called if the seizure lasts over 5 minutes, not for a runny nose or fever alone.",
+        explanationAr: "يجب الاتصال بالطوارئ إذا استمر التشنج أكثر من 5 دقائق، ليس لزكام أو حمى فقط."
       },
       {
         id: "q-L11-016-10",
@@ -3976,8 +3976,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "بدء مضادات الاختلاج"
         ],
         correctIndex: 1,
-        explanation: "Infants under 12 months need careful assessment.",
-        explanationAr: "الرضع تحت 12 شهراً يحتاجون تقييماً دقيقاً."
+        explanation: "Urgent assessment is needed for infants under 12 months to rule out CNS infection, not immediate discharge or anticonvulsants.",
+        explanationAr: "يحتاج الرضع تحت 12 شهراً تقييماً عاجلاً لاستبعاد عدوى الجهاز العصبي المركزي، لا الخروج الفوري أو مضادات التشنج."
       },
       {
         id: "q-L11-016-11",
@@ -3996,8 +3996,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "يتطلب أدوية مدى الحياة"
         ],
         correctIndex: 2,
-        explanation: "Accurate reassurance reduces parental distress.",
-        explanationAr: "الطمأنة الدقيقة تقلل ضيق الوالدين."
+        explanation: "Reassure parents that simple febrile seizures do not cause brain damage, avoiding misinformation about epilepsy or medication.",
+        explanationAr: "طمئن الوالدين بأن التشنجات البسيطة لا تسبب تلفاً دماغياً، تجنباً لمعلومات خاطئة عن الصرع أو الأدوية."
       },
       {
         id: "q-L11-016-12",
@@ -4016,8 +4016,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "يبقى الطفل نعساً ولا يعود لحالته الطبيعية"
         ],
         correctIndex: 3,
-        explanation: "Failure to return to baseline suggests another cause.",
-        explanationAr: "عدم العودة للخط الأساسي يوحي بسبب آخر."
+        explanation: "Immediate escalation is needed if the child remains drowsy, as it suggests another cause, not just crying or fever.",
+        explanationAr: "التصعيد الفوري لازم إذا بقي الطفل نعساناً، إذ يوحي ذلك بسبب آخر، ليس البكاء أو الحمى فقط."
       }
     ]
   },
@@ -4047,8 +4047,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "حجم البؤبؤ فقط"
         ],
         correctIndex: 1,
-        explanation: "FLACC is a five item behavioural scale.",
-        explanationAr: "FLACC مقياس سلوكي من خمسة بنود."
+        explanation: "FLACC measures face, legs, activity, cry, and consolability, assessing behaviour, not vital signs or tests, which are indirect pain markers.",
+        explanationAr: "يقيس FLACC الوجه والساقين والنشاط والبكاء والقابلية للتهدئة، فيقيّم السلوك لا العلامات الحيوية أو الفحوصات."
       },
       {
         id: "q-L11-017-02",
@@ -4067,8 +4067,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تخمين الوالدين"
         ],
         correctIndex: 2,
-        explanation: "Pain is subjective and self report is most valid.",
-        explanationAr: "الألم ذاتي وتبليغ الطفل أصح."
+        explanation: "The child's report is most valid as pain is subjective; heart rate and impressions are less reliable, while parents may underestimate.",
+        explanationAr: "تبليغ الطفل أصح لأن الألم ذاتي؛ النبض والانطباعات أقل موثوقية، وقد يقلل الأهل من شدته."
       },
       {
         id: "q-L11-017-03",
@@ -4087,8 +4087,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "8 سنوات"
         ],
         correctIndex: 3,
-        explanation: "Abstract number scales need cognitive maturity.",
-        explanationAr: "المقاييس الرقمية تحتاج نضجاً معرفياً."
+        explanation: "Numeric scales need cognitive maturity, typically developing around 8 years, not earlier when abstract thinking is limited.",
+        explanationAr: "المقاييس الرقمية تحتاج نضجاً معرفياً يتطور عادة عند 8 سنوات، لا قبلها حيث التفكير المجرد محدود."
       },
       {
         id: "q-L11-017-04",
@@ -4107,8 +4107,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "المقياس التناظري البصري"
         ],
         correctIndex: 0,
-        explanation: "Neonatal scales use behavioural and physiological items.",
-        explanationAr: "مقاييس الولدان تستخدم بنوداً سلوكية وفسيولوجية."
+        explanation: "PIPP/NIPS use behavioural and physiological items suitable for neonates, unlike numeric or visual scales requiring verbal/cognitive skills.",
+        explanationAr: "تستخدم مقاييس الولدان بنوداً سلوكية وفسيولوجية تناسبهم، لا المقاييس الرقمية أو البصرية التي تتطلب مهارات لفظية أو معرفية."
       },
       {
         id: "q-L11-017-05",
@@ -4127,8 +4127,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الألم مستحيل"
         ],
         correctIndex: 1,
-        explanation: "Withdrawal can be a pain behaviour.",
-        explanationAr: "الانسحاب قد يكون سلوك ألم."
+        explanation: "Withdrawal may indicate pain, not comfort or sleep, so assessment is needed to ensure adequate analgesia, not assuming resolution.",
+        explanationAr: "الانسحاب قد يشير للألم لا الراحة أو النوم، لذا يلزم التقييم لضمان المسكنات الكافية لا افتراض زواله."
       },
       {
         id: "q-L11-017-06",
@@ -4147,8 +4147,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "زيادة الوزن"
         ],
         correctIndex: 2,
-        explanation: "Heart rate rises with acute pain but for many reasons.",
-        explanationAr: "يتسارع القلب مع الألم لأسباب كثيرة."
+        explanation: "Tachycardia rises with acute pain but is non-specific, as it occurs in anxiety or fever, unlike bradycardia or hypothermia.",
+        explanationAr: "يتسارع القلب مع الألم الحاد لكنه غير نوعي، إذ يحدث مع القلق أو الحمى، بخلاف تباطؤه أو انخفاض الحرارة."
       },
       {
         id: "q-L11-017-07",
@@ -4167,8 +4167,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "بعد كل تدخل"
         ],
         correctIndex: 3,
-        explanation: "Reassessment proves the intervention worked.",
-        explanationAr: "إعادة التقييم تثبت نجاح التدخل."
+        explanation: "Reassessment after every intervention ensures effectiveness and allows timely adjustments if pain persists or worsens.",
+        explanationAr: "إعادة التقييم بعد كل تدخل تضمن الفعالية وتسمح بتعديلات فورية إذا استمر الألم أو تفاقم."
       },
       {
         id: "q-L11-017-08",
@@ -4187,8 +4187,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "غير موثوق به في جميع الحالات"
         ],
         correctIndex: 0,
-        explanation: "Parents know their child's baseline behaviour.",
-        explanationAr: "الوالدان يعرفان سلوك الطفل الأساسي."
+        explanation: "Parents' reports are valuable as they understand the child's normal behaviour, aiding assessment, especially in non-verbal children.",
+        explanationAr: "تقارير الوالدين قيمة لأنهم يفهمون سلوك الطفل الطبيعي، مما يساعد التقييم، خاصة لدى الأطفال غير اللفظيين."
       },
       {
         id: "q-L11-017-09",
@@ -4207,8 +4207,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إنه أكثر دقة"
         ],
         correctIndex: 1,
-        explanation: "Consistency allows trend comparison.",
-        explanationAr: "الاتساق يتيح مقارنة الاتجاه."
+        explanation: "Using the same tool ensures consistent scoring, enabling accurate trend analysis and informed decision-making over time.",
+        explanationAr: "استخدام نفس الأداة يضمن اتساق التقييم، مما يسمح بتحليل الاتجاهات واتخاذ قرارات مستنيرة بمرور الوقت."
       },
       {
         id: "q-L11-017-10",
@@ -4227,8 +4227,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "التثبيت بالقوة بدون كلام"
         ],
         correctIndex: 2,
-        explanation: "Honesty and play reduce fear and build trust.",
-        explanationAr: "الصدق واللعب يقللان الخوف ويبنيان الثقة."
+        explanation: "Honest explanations with play reduce anxiety, build trust, and empower the child, making the procedure less stressful.",
+        explanationAr: "الشرح الصادق مع اللعب يقلل القلق، يبني الثقة، ويمكّن الطفل، مما يجعل الإجراء أقل توتراً."
       },
       {
         id: "q-L11-017-11",
@@ -4247,8 +4247,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "التصعيد لمراجعة المسكن"
         ],
         correctIndex: 3,
-        explanation: "Persisting high scores need a treatment review.",
-        explanationAr: "الدرجات العالية المستمرة تحتاج مراجعة العلاج."
+        explanation: "Persistent high scores despite analgesia indicate inadequate pain control, requiring immediate review and adjustment of treatment.",
+        explanationAr: "الدرجات العالية المستمرة رغم المسكنات تشير إلى تحكم غير كافٍ بالألم، تتطلب مراجعة فورية وتعديل العلاج."
       },
       {
         id: "q-L11-017-12",
@@ -4267,8 +4267,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تسجيل درجة واحدة لكل دخول"
         ],
         correctIndex: 0,
-        explanation: "Structured assessment and reassessment drive treatment.",
-        explanationAr: "التقييم المنظم وإعادة التقييم يقودان العلاج."
+        explanation: "Documenting tool, score, intervention, and reassessment ensures systematic pain management, improving care quality and outcomes.",
+        explanationAr: "توثيق الأداة، الدرجة، التدخل، وإعادة التقييم يضمن إدارة منهجية للألم، مما يحسن جودة الرعاية والنتائج."
       }
     ]
   },
@@ -4298,8 +4298,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تجنب جميع الأدوية"
         ],
         correctIndex: 2,
-        explanation: "Several mechanisms allow lower doses and fewer side effects.",
-        explanationAr: "آليات متعددة تسمح بجرعات أقل وآثار أقل."
+        explanation: "Combining drugs and non-drug measures reduces side effects by targeting pain through multiple pathways, unlike single-drug approaches.",
+        explanationAr: "دمج الأدوية والتدابير غير الدوائية يقلل الآثار الجانبية باستهداف الألم عبر مسارات متعددة، بخلاف النهج الأحادي."
       },
       {
         id: "q-L11-018-02",
@@ -4318,8 +4318,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "متلازمة راي"
         ],
         correctIndex: 3,
-        explanation: "Aspirin is linked to Reye syndrome.",
-        explanationAr: "الأسبرين مرتبط بمتلازمة راي."
+        explanation: "Aspirin triggers Reye syndrome in viral illnesses, not renal failure, deafness, or anaemia, which are unrelated risks.",
+        explanationAr: "الأسبرين يسبب متلازمة راي في الأمراض الفيروسية، وليس الفشل الكلوي أو الصمم أو فقر الدم، وهي مخاطر غير مرتبطة."
       },
       {
         id: "q-L11-018-03",
@@ -4338,8 +4338,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "غلوكاغون"
         ],
         correctIndex: 0,
-        explanation: "Naloxone reverses opioid respiratory depression.",
-        explanationAr: "النالوكسون يعكس تثبيط التنفس الأفيوني."
+        explanation: "Naloxone reverses opioid-induced respiratory depression, unlike flumazenil, atropine, or glucagon, which target other conditions.",
+        explanationAr: "النالوكسون يعكس تثبيط التنفس الأفيوني، بخلاف الفلومازينيل أو الأتروبين أو الغلوكاغون، التي تستهدف حالات أخرى."
       },
       {
         id: "q-L11-018-04",
@@ -4358,8 +4358,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "100 ملغ/كغ مرة واحدة"
         ],
         correctIndex: 1,
-        explanation: "Ten to fifteen milligrams per kilogram is standard.",
-        explanationAr: "عشرة إلى خمسة عشر مليغراماً لكل كيلوغرام هي المعيار."
+        explanation: "10-15 mg/kg every 4-6 hours is safe; higher or more frequent doses risk liver toxicity, so the daily maximum must also be checked.",
+        explanationAr: "10-15 ملغ/كغ كل 4-6 ساعات آمنة؛ الجرعات الأعلى أو الأقرب تسبب سمية كبدية، لذا يجب فحص الحد اليومي الأقصى أيضاً."
       },
       {
         id: "q-L11-018-05",
@@ -4378,8 +4378,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الألم بعد الجراحة"
         ],
         correctIndex: 2,
-        explanation: "NSAIDs risk renal injury when perfusion is poor.",
-        explanationAr: "مضادات الالتهاب تخاطر بالكلية عند سوء التروية."
+        explanation: "Ibuprofen can worsen renal function in dehydration or renal impairment, so it is avoided until perfusion and urine output recover.",
+        explanationAr: "قد يسيء الإيبوبروفين وظيفة الكلى في الجفاف أو القصور الكلوي، لذا يُتجنب حتى تعود التروية وإدرار البول."
       },
       {
         id: "q-L11-018-06",
@@ -4398,8 +4398,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "التطمير والسكروز"
         ],
         correctIndex: 3,
-        explanation: "Comfort measures reduce distress in infants.",
-        explanationAr: "تدابير الراحة تقلل الضيق عند الرضع."
+        explanation: "Swaddling and sucrose comfort infants during procedures, unlike aspirin, naloxone, or opioids, which are pharmacological interventions.",
+        explanationAr: "التقميط والسكروز يريحان الرضع أثناء الإجراءات، بخلاف الأسبرين أو النالوكسون أو الأفيونات، وهي تدخلات دوائية."
       },
       {
         id: "q-L11-018-07",
@@ -4418,8 +4418,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الوزن"
         ],
         correctIndex: 0,
-        explanation: "Respiratory depression is the main risk.",
-        explanationAr: "تثبيط التنفس هو الخطر الأساسي."
+        explanation: "Sedation score and respiratory rate are vital as opioids depress breathing, risking hypoxia. Urine colour is irrelevant here.",
+        explanationAr: "مراقبة درجة التهدئة ومعدل التنفس حيوية لأن الأفيونات تثبط التنفس، مما يعرض لخطر نقص الأكسجة. لون البول غير ذي صلة هنا."
       },
       {
         id: "q-L11-018-08",
@@ -4438,8 +4438,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "فقدان الوزن"
         ],
         correctIndex: 1,
-        explanation: "Bowel care should start with the opioid.",
-        explanationAr: "رعاية الأمعاء تبدأ مع الأفيون."
+        explanation: "Constipation is a common opioid side effect, so proactive bowel care is essential. Hair loss and tooth decay are not opioid-related.",
+        explanationAr: "الإمساك أثر جانبي شائع للأفيونات، لذا رعاية الأمعاء الاستباقية ضرورية. تساقط الشعر وتسوس الأسنان ليسا مرتبطين بالأفيونات."
       },
       {
         id: "q-L11-018-09",
@@ -4458,8 +4458,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "بدلاً من المسكنات للجراحة"
         ],
         correctIndex: 2,
-        explanation: "It reduces needle pain when applied in advance.",
-        explanationAr: "يقلل ألم الإبرة عند وضعه مسبقاً."
+        explanation: "Topical anaesthetic cream numbs the skin before needle procedures, reducing pain. It's ineffective after or instead of surgery analgesia.",
+        explanationAr: "كريم التخدير الموضعي يخدر الجلد قبل إجراءات الإبرة، ويقلل الألم. غير فعال بعد الجراحة أو بدلاً من المسكنات الجراحية."
       },
       {
         id: "q-L11-018-10",
@@ -4478,8 +4478,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إيقاف الأفيون، دعم مجرى الهواء والتنفس، وإعطاء النالوكسون"
         ],
         correctIndex: 3,
-        explanation: "This is opioid induced respiratory depression.",
-        explanationAr: "هذا تثبيط تنفسي أفيوني."
+        explanation: "Respiratory rate of 8 and difficulty rousing indicate opioid-induced respiratory depression. Stop the opioid, support airway and breathing, call for help and give naloxone as prescribed.",
+        explanationAr: "معدل تنفس 8 وصعوبة الإيقاظ يشيران لتثبيط تنفسي أفيوني. أوقف الأفيون وادعم المجرى والتنفس واطلب المساعدة وأعط النالوكسون كما وُصف."
       },
       {
         id: "q-L11-018-11",
@@ -4498,8 +4498,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تدابير غير دوائية فقط"
         ],
         correctIndex: 0,
-        explanation: "Scheduled multimodal cover with rescue doses works best.",
-        explanationAr: "التغطية المجدولة المتعددة مع جرعات إنقاذ أفضل."
+        explanation: "Scheduled paracetamol and ibuprofen with opioid for breakthrough pain provide consistent multimodal control. Opioid alone is inadequate.",
+        explanationAr: "الباراسيتامول والإيبوبروفين المجدولان مع الأفيون لآلام الاختراق يوفران تحكماً متعدد الوسائط. الأفيون وحده غير كافٍ."
       },
       {
         id: "q-L11-018-12",
@@ -4518,8 +4518,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "بدون مراقبة"
         ],
         correctIndex: 1,
-        explanation: "Abrupt cessation causes withdrawal symptoms.",
-        explanationAr: "الإيقاف المفاجئ يسبب أعراض انسحاب."
+        explanation: "Gradual weaning prevents withdrawal symptoms from prolonged opioid use. Abrupt stopping causes severe symptoms, requiring careful management.",
+        explanationAr: "الفطام التدريجي يمنع أعراض الانسحاب من الاستخدام المطول للأفيونات. الإيقاف المفاجئ يسبب أعراضاً شديدة، تتطلب إدارة دقيقة."
       }
     ]
   },
@@ -4549,8 +4549,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "شريك في الرعاية والقرارات"
         ],
         correctIndex: 3,
-        explanation: "Partnership is the core principle.",
-        explanationAr: "الشراكة هي المبدأ الأساسي."
+        explanation: "Partnership is the core principle, involving families in decisions, not just visiting or seeing them as barriers or risks.",
+        explanationAr: "الشراكة هي المبدأ الأساسي، بإشراك الأسر في القرارات، وليس فقط الزيارة أو اعتبارهم عوائق أو مخاطر."
       },
       {
         id: "q-L11-019-02",
@@ -4569,8 +4569,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "سن المراهقة"
         ],
         correctIndex: 0,
-        explanation: "Young children cannot understand time or reason.",
-        explanationAr: "الأطفال الصغار لا يفهمون الوقت ولا السبب."
+        explanation: "Young children cannot understand time or reason, so separation anxiety peaks when they start recognising caregivers but cannot grasp absence.",
+        explanationAr: "الأطفال الصغار لا يفهمون الوقت ولا السبب، لذا يبلغ قلق الانفصال ذروته عند تعرفهم على مقدمي الرعاية دون فهم الغياب."
       },
       {
         id: "q-L11-019-03",
@@ -4589,8 +4589,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تجنب جميع الإجراءات"
         ],
         correctIndex: 1,
-        explanation: "It minimises the trauma of care itself.",
-        explanationAr: "تقلل صدمة الرعاية نفسها."
+        explanation: "It minimises the trauma of care itself, addressing both physical pain and emotional distress, not just discharge speed or costs.",
+        explanationAr: "تقلل صدمة الرعاية نفسها، وتعالج الألم الجسدي والضيق العاطفي، وليس فقط سرعة الخروج أو التكاليف."
       },
       {
         id: "q-L11-019-04",
@@ -4609,8 +4609,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "نقل الطفل بين الأقسام"
         ],
         correctIndex: 2,
-        explanation: "Keeping the carer present protects the child.",
-        explanationAr: "بقاء مقدم الرعاية يحمي الطفل."
+        explanation: "Keeping the carer present protects the child from distress, unlike restricted visits, sending parents away, or frequent ward moves.",
+        explanationAr: "بقاء مقدم الرعاية يحمي الطفل من الضيق، على عكس الزيارات المقيدة أو إرسال الوالدين أو التنقل بين الأقسام."
       },
       {
         id: "q-L11-019-05",
@@ -4629,8 +4629,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "اختيار أي ذراع للكانولا"
         ],
         correctIndex: 3,
-        explanation: "Small real choices reduce helplessness.",
-        explanationAr: "الخيارات الصغيرة الحقيقية تقلل العجز."
+        explanation: "Small real choices reduce helplessness, like choosing an arm for cannulation, not deciding doses or refusing care entirely.",
+        explanationAr: "الخيارات الصغيرة الحقيقية تقلل العجز، مثل اختيار الذراع للقسطرة، وليس تحديد الجرعات أو رفض الرعاية كلياً."
       },
       {
         id: "q-L11-019-06",
@@ -4649,8 +4649,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "عامل نظافة يتحدث اللغة"
         ],
         correctIndex: 0,
-        explanation: "Children must not carry adult information.",
-        explanationAr: "لا يحمل الأطفال معلومات الكبار."
+        explanation: "Children must not carry adult information or responsibilities, so a trained interpreter is needed, never the child or a sibling.",
+        explanationAr: "لا يحمل الأطفال معلومات الكبار أو مسؤولياتهم، لذا يلزم مترجم مدرب، لا الطفل أبداً ولا أحد الأشقاء."
       },
       {
         id: "q-L11-019-07",
@@ -4669,8 +4669,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "العقاب على التراجع السلوكي"
         ],
         correctIndex: 1,
-        explanation: "Involvement reduces fear and jealousy.",
-        explanationAr: "الإشراك يقلل الخوف والغيرة."
+        explanation: "Explanation reduces fear and jealousy, while keeping siblings away increases isolation. Involving them with a role supports coping.",
+        explanationAr: "الشرح يقلل الخوف والغيرة، بينما إبعاد الأشقاء يزيد العزلة. إشراكهم بدور يدعم التأقلم."
       },
       {
         id: "q-L11-019-08",
@@ -4689,8 +4689,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "فقط إذا طلبت الأسرة"
         ],
         correctIndex: 2,
-        explanation: "Early planning prevents readmission.",
-        explanationAr: "التخطيط المبكر يمنع إعادة الدخول."
+        explanation: "Early planning on admission reduces readmission risk by ensuring families understand care needs before discharge.",
+        explanationAr: "التخطيط المبكر عند الدخول يقلل خطر إعادة الدخول عبر ضمان فهم الأسرة للاحتياجات قبل الخروج."
       },
       {
         id: "q-L11-019-09",
@@ -4709,8 +4709,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "شرح أو إظهار الرعاية بكلماتهم الخاصة"
         ],
         correctIndex: 3,
-        explanation: "Teach-back confirms real understanding.",
-        explanationAr: "الشرح العكسي يؤكد الفهم الحقيقي."
+        explanation: "Asking families to explain care confirms real understanding, unlike signing forms or repeating rules which don't assess comprehension.",
+        explanationAr: "طلب شرح الرعاية من الأسرة يؤكد الفهم الحقيقي، بخلاف التوقيع أو تكرار القواعد الذي لا يقيم الاستيعاب."
       },
       {
         id: "q-L11-019-10",
@@ -4729,8 +4729,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تجاهل القلق"
         ],
         correctIndex: 0,
-        explanation: "Practical barriers need practical solutions.",
-        explanationAr: "العوائق العملية تحتاج حلولاً عملية."
+        explanation: "Practical barriers like cost need practical solutions. Involving social work addresses the issue better than ignoring or cancelling follow up.",
+        explanationAr: "العوائق العملية كالكلفة تحتاج حلولاً عملية. إشراك الخدمة الاجتماعية يعالج المشكلة أفضل من التجاهل أو الإلغاء."
       },
       {
         id: "q-L11-019-11",
@@ -4749,8 +4749,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إيقاف جميع قيلولات النوم"
         ],
         correctIndex: 1,
-        explanation: "Play and routine protect development during admission.",
-        explanationAr: "اللعب والروتين يحميان التطور خلال الدخول."
+        explanation: "Play and routine protect development during admission, while bed rest or stopping naps disrupts growth and well-being.",
+        explanationAr: "اللعب والروتين يحميان التطور خلال الدخول، بينما الراحة بالسرير أو إيقاف القيلولة يعيقان النمو والرفاه."
       },
       {
         id: "q-L11-019-12",
@@ -4769,8 +4769,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تجاهل الأسرة"
         ],
         correctIndex: 2,
-        explanation: "Negotiation respects culture while keeping safety.",
-        explanationAr: "التفاوض يحترم الثقافة مع حفظ السلامة."
+        explanation: "Negotiation respects culture while keeping safety, unlike refusing requests or ignoring families which damages trust and care.",
+        explanationAr: "التفاوض يحترم الثقافة مع حفظ السلامة، بخلاف رفض الطلبات أو التجاهل الذي يضر الثقة والرعاية."
       }
     ]
   },
@@ -4800,8 +4800,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "التسمم"
         ],
         correctIndex: 0,
-        explanation: "Neglect accounts for most cases.",
-        explanationAr: "الإهمال يمثل معظم الحالات."
+        explanation: "Neglect, failure to meet basic needs, is the commonest form of maltreatment and often coexists with other abuse. Sexual abuse, though serious, is less common.",
+        explanationAr: "الإهمال، أي عدم تلبية الاحتياجات الأساسية، أشيع أشكال سوء المعاملة وكثيراً ما يجتمع مع إساءات أخرى. الاعتداء الجنسي خطير لكنه أقل شيوعاً."
       },
       {
         id: "q-L11-020-02",
@@ -4820,8 +4820,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إخفاؤها"
         ],
         correctIndex: 1,
-        explanation: "A non-mobile infant cannot bruise accidentally.",
-        explanationAr: "الرضيع غير المتحرك لا يتكدم عرضاً."
+        explanation: "A baby who cannot yet move independently cannot bruise themselves, so any bruising is suspicious and must be referred.",
+        explanationAr: "الرضيع الذي لا يتحرك مستقلاً بعد لا يكدم نفسه، لذا أي كدمة مشتبهة ويجب إحالتها."
       },
       {
         id: "q-L11-020-03",
@@ -4840,8 +4840,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تقرير شرطة أولاً"
         ],
         correctIndex: 2,
-        explanation: "Referral is based on concern, not proof.",
-        explanationAr: "الإحالة تقوم على القلق لا الإثبات."
+        explanation: "Nurses must refer based on reasonable concern, not proof, to ensure timely protection. Investigation and proof are for the safeguarding agencies, not the nurse.",
+        explanationAr: "على الممرضة الإحالة بقلق معقول لا بإثبات لضمان الحماية. التحقيق والإثبات لجهات الحماية لا للممرضة."
       },
       {
         id: "q-L11-020-04",
@@ -4860,8 +4860,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "كدمة صغيرة على رضيع صغير"
         ],
         correctIndex: 3,
-        explanation: "Sentinel injuries precede severe harm.",
-        explanationAr: "الإصابات المنذرة تسبق أذى شديداً."
+        explanation: "Small bruises in young infants signal potential abuse, unlike age-appropriate injuries like grazes or blisters.",
+        explanationAr: "الكدمات الصغيرة عند الرضع تنذر بإساءة محتملة، بخلاف الإصابات المناسبة للسن كالجروح أو الفقاعات."
       },
       {
         id: "q-L11-020-05",
@@ -4880,8 +4880,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "مواجهة الوالدين"
         ],
         correctIndex: 0,
-        explanation: "Leading questions damage evidence and trust.",
-        explanationAr: "الأسئلة الموجّهة تتلف الدليل والثقة."
+        explanation: "Calm listening preserves trust and evidence integrity. Leading questions risk distorting the child's account and damaging trust and evidence.",
+        explanationAr: "الاستماع الهادئ يحفظ الثقة وسلامة الدليل. الأسئلة الموجّهة تخاطر بتشويه رواية الطفل وإضرار الثقة والدليل."
       },
       {
         id: "q-L11-020-06",
@@ -4900,8 +4900,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "طلب إخبار صديق"
         ],
         correctIndex: 1,
-        explanation: "Safety overrides secrecy, explained honestly.",
-        explanationAr: "السلامة تتجاوز السرية مع شرح صادق."
+        explanation: "Honest explanation prioritizes safety, ensuring help without breaking trust. Secrecy promises endanger the child.",
+        explanationAr: "الشرح الصادق يقدّم السلامة، يضمن المساعدة دون كسر الثقة. وعد السرية يعرض الطفل للخطر."
       },
       {
         id: "q-L11-020-07",
@@ -4920,8 +4920,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "علامة عدوى"
         ],
         correctIndex: 2,
-        explanation: "Patterned marks indicate an implement.",
-        explanationAr: "العلامات المنمطة تدل على أداة."
+        explanation: "Patterned bruising matches an object, indicating non-accidental injury, unlike birthmarks or infections which lack this pattern.",
+        explanationAr: "الكدمات المنمطة تطابق أداة، مما يشير إلى إصابة غير عرضية، على عكس الوحمات أو الالتهابات التي تفتقر لهذا النمط."
       },
       {
         id: "q-L11-020-08",
@@ -4940,8 +4940,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "المواعيد المتكررة الفائتة وسوء النمو"
         ],
         correctIndex: 3,
-        explanation: "Unmet health and growth needs suggest neglect.",
-        explanationAr: "احتياجات صحية ونمو غير ملباة توحي بالإهمال."
+        explanation: "Missed appointments and poor growth reflect unmet health needs, key neglect signs, unlike minor injuries or illnesses.",
+        explanationAr: "المواعيد الفائتة والنمو الضعيف يعكسان احتياجات صحية غير ملباة، علامات رئيسية للإهمال، على عكس الإصابات أو الأمراض البسيطة."
       },
       {
         id: "q-L11-020-09",
@@ -4960,8 +4960,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تُكتب بعد أيام"
         ],
         correctIndex: 0,
-        explanation: "Objective contemporaneous records are essential.",
-        explanationAr: "السجلات الوقائعية المعاصرة ضرورية."
+        explanation: "Factual, timed records in the child's words ensure accuracy and objectivity, avoiding interpretation or delay in documentation.",
+        explanationAr: "السجلات الوقائعية الموقوتة بكلمات الطفل تضمن الدقة والموضوعية، وتتجنب التفسير أو التأخير في التوثيق."
       },
       {
         id: "q-L11-020-10",
@@ -4980,8 +4980,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "انتظار الموعد القادم"
         ],
         correctIndex: 1,
-        explanation: "Serious injury with inconsistent history needs immediate protection.",
-        explanationAr: "إصابة خطيرة بتاريخ متعارض تحتاج حماية فورية."
+        explanation: "Any fracture in a non-mobile infant is concerning, and differing accounts require immediate safeguarding referral alongside injury treatment.",
+        explanationAr: "أي كسر عند رضيع لا يتحرك مقلق، والروايات المتعارضة تتطلب إحالة فورية للحماية مع علاج الإصابة."
       },
       {
         id: "q-L11-020-11",
@@ -5000,8 +5000,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "علاج إصابات الطفل"
         ],
         correctIndex: 2,
-        explanation: "Investigation belongs to specialist services.",
-        explanationAr: "التحقيق من اختصاص الخدمات المتخصصة."
+        explanation: "Interviewing to test allegations is investigative, outside nursing scope; focus on observation, referral, and treatment.",
+        explanationAr: "المقابلة لاختبار الادعاءات تحقيق، خارج نطاق التمريض؛ التركيز على الملاحظة والإحالة والعلاج."
       },
       {
         id: "q-L11-020-12",
@@ -5020,8 +5020,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "التقييم والتحويل وفق إجراءات الحماية"
         ],
         correctIndex: 3,
-        explanation: "These signs warrant careful assessment and referral.",
-        explanationAr: "هذه العلامات تستدعي تقييماً وإحالة."
+        explanation: "Genital soreness and sexualised behaviour indicate possible abuse, requiring assessment and safeguarding referral, not discipline or neglect.",
+        explanationAr: "الألم التناسلي والسلوك الجنسي يشيران إلى احتمال الاعتداء، يتطلبان تقييماً وإحالة، وليس التوبيخ أو التجاهل."
       }
     ]
   },
@@ -5051,8 +5051,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "اضطراب ثنائي القطب"
         ],
         correctIndex: 1,
-        explanation: "Anxiety is the most prevalent group.",
-        explanationAr: "القلق هو أشيع مجموعة من الاضطرابات النفسية في هذه المرحلة."
+        explanation: "Anxiety disorders are most common in adolescence due to developmental changes, while schizophrenia and bipolar disorder typically emerge later.",
+        explanationAr: "اضطرابات القلق هي الأشيع في المراهقة بسبب التغيرات النمائية، بينما يظهر الفصام وثنائي القطب لاحقاً."
       },
       {
         id: "q-L11-021-02",
@@ -5071,8 +5071,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "لا تغير في الوظيفة"
         ],
         correctIndex: 2,
-        explanation: "Irritability is a common adolescent presentation.",
-        explanationAr: "التهيج عرض شائع عند المراهقين."
+        explanation: "Irritability and withdrawal reflect adolescent depression, unlike euphoria or hyperactivity, which are not typical depressive symptoms.",
+        explanationAr: "التهيج والانعزال يعكسان اكتئاب المراهق، بعكس النشوة أو فرط النشاط غير النموذجي للاكتئاب."
       },
       {
         id: "q-L11-021-03",
@@ -5091,8 +5091,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "لا يزرع الفكرة ويمكن أن يفتح نقاشاً صادقاً"
         ],
         correctIndex: 3,
-        explanation: "Direct questions are safe and useful.",
-        explanationAr: "الأسئلة المباشرة آمنة ومفيدة."
+        explanation: "Directly asking about suicide does not increase risk; it encourages openness and allows for timely intervention and support.",
+        explanationAr: "السؤال المباشر عن الانتحار لا يزيد الخطر؛ بل يشجع الصراحة ويتيح التدخل والدعم في الوقت المناسب."
       },
       {
         id: "q-L11-021-04",
@@ -5111,8 +5111,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "مرحلة طبيعية"
         ],
         correctIndex: 0,
-        explanation: "Intent distinguishes it from a suicide attempt.",
-        explanationAr: "النية تميزه عن محاولة الانتحار."
+        explanation: "Non-suicidal self-injury involves intentional harm without suicidal intent, unlike suicide attempts which aim to end life.",
+        explanationAr: "إيذاء الذات غير الانتحاري يتضمن الأذى المتعمد دون نية الموت، بعكس محاولات الانتحار التي تهدف لإنهاء الحياة."
       },
       {
         id: "q-L11-021-05",
@@ -5131,8 +5131,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "القبول بالمستشفى"
         ],
         correctIndex: 1,
-        explanation: "CBT has the strongest evidence.",
-        explanationAr: "المعرفي السلوكي أقوى الأدلة."
+        explanation: "Cognitive behavioural therapy is first-line for adolescent anxiety due to strong evidence, unlike psychoanalysis or sedatives.",
+        explanationAr: "العلاج المعرفي السلوكي هو أول علاج لقلق المراهق لأدلة قوية، بعكس التحليل النفسي أو المهدئات."
       },
       {
         id: "q-L11-021-06",
@@ -5151,8 +5151,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ليثيوم"
         ],
         correctIndex: 2,
-        explanation: "Fluoxetine is the best evidenced SSRI in this age group.",
-        explanationAr: "الفلوكستين أفضل مثبط موثق في هذا العمر."
+        explanation: "Fluoxetine is the best-evidenced SSRI for adolescent depression, unlike diazepam, haloperidol, or lithium, which are not first-line.",
+        explanationAr: "الفلوكستين أفضل مثبط موثق لاكتئاب المراهق، بعكس الديازيبام أو الهالوبيريدول أو الليثيوم غير الموصى بها أولاً."
       },
       {
         id: "q-L11-021-07",
@@ -5171,8 +5171,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الأسابيع القليلة الأولى"
         ],
         correctIndex: 3,
-        explanation: "Activation and suicidal thinking can increase early.",
-        explanationAr: "التهيج والأفكار الانتحارية قد تزيد مبكراً."
+        explanation: "The first few weeks need closest monitoring as activation and suicidal thinking can increase early, not after one year or stopping.",
+        explanationAr: "الفترة الأولى تحتاج أدق مراقبة لأن التهيج والأفكار الانتحارية قد تزيد مبكراً، ليس بعد سنة أو التوقف."
       },
       {
         id: "q-L11-021-08",
@@ -5191,8 +5191,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "لا توجد مشاركة عائلية"
         ],
         correctIndex: 0,
-        explanation: "A written plan reduces risk at the moment of crisis.",
-        explanationAr: "الخطة المكتوبة تقلل الخطر وقت الأزمة."
+        explanation: "A safety plan must include warning signs, coping steps, contacts, and restricting access to means, as a written plan reduces risk at the moment of crisis.",
+        explanationAr: "خطة الأمان يجب أن تشمل علامات التحذير وخطوات التكيف وجهات الاتصال وتقييد الوصول إلى الوسائل، لأن الخطة المكتوبة تقلل الخطر وقت الأزمة."
       },
       {
         id: "q-L11-021-09",
@@ -5211,8 +5211,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "متابعو وسائل التواصل الاجتماعي"
         ],
         correctIndex: 1,
-        explanation: "A reliable adult buffers stress.",
-        explanationAr: "بالغ موثوق يخفف الضغط."
+        explanation: "One trusted adult relationship matters most as a reliable adult buffers stress, unlike high income, academic prizes, or social media following.",
+        explanationAr: "علاقة مع بالغ موثوق أهم لأن البالغ الموثوق يخفف الضغط، بعكس الدخل المرتفع أو الجوائز الأكاديمية أو متابعي وسائل التواصل."
       },
       {
         id: "q-L11-021-10",
@@ -5231,8 +5231,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إخبار المدرسة بأكملها"
         ],
         correctIndex: 2,
-        explanation: "Risk of harm requires sharing with those who can help.",
-        explanationAr: "خطر الأذى يستلزم المشاركة مع القادرين على المساعدة."
+        explanation: "The nurse should explain confidentiality limits and involve the mental health team, as risk of harm requires sharing with those who can help, not secrecy.",
+        explanationAr: "على الممرضة توضيح حدود السرية وإشراك فريق الصحة النفسية، لأن خطر الأذى يستلزم المشاركة مع القادرين على المساعدة، ليس السرية."
       },
       {
         id: "q-L11-021-11",
@@ -5251,8 +5251,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تقييم صحي نفسي عاجل"
         ],
         correctIndex: 3,
-        explanation: "Functional collapse with depression needs prompt assessment.",
-        explanationAr: "الانهيار الوظيفي مع الاكتئاب يحتاج تقييماً عاجلاً."
+        explanation: "The priority is urgent mental health assessment as functional collapse with depression needs prompt assessment, not encouragement or more sleep.",
+        explanationAr: "الأولوية تقييم عاجل للصحة النفسية لأن الانهيار الوظيفي مع الاكتئاب يحتاج تقييماً عاجلاً، ليس التشجيع أو زيادة النوم."
       },
       {
         id: "q-L11-021-12",
@@ -5271,8 +5271,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "محاولات الانتحار فقط تحتاج تقييماً"
         ],
         correctIndex: 0,
-        explanation: "Self-injury is a significant risk marker.",
-        explanationAr: "إيذاء الذات مؤشر خطر مهم."
+        explanation: "Self-harm raises the risk of later suicide attempts, making it a significant risk marker, unlike protecting against suicide or being unrelated.",
+        explanationAr: "إيذاء الذات يرفع خطر محاولات الانتحار لاحقاً، مما يجعله مؤشر خطر مهم، ليس حماية من الانتحار أو غير مرتبط."
       }
     ]
   },
@@ -5302,8 +5302,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الذاكرة ضعيفة"
         ],
         correctIndex: 2,
-        explanation: "Reward develops earlier than impulse control.",
-        explanationAr: "المكافأة تنضج قبل التحكم بالاندفاع."
+        explanation: "The reward system matures earlier, increasing addiction risk, while the control system lags, making impulse management harder.",
+        explanationAr: "تنضج المكافأة قبل التحكم بالاندفاع، مما يزيد خطر الإدمان ويصعب إدارة النزوات."
       },
       {
         id: "q-L11-022-02",
@@ -5322,8 +5322,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "CRAFFT"
         ],
         correctIndex: 3,
-        explanation: "CRAFFT is a validated adolescent screen.",
-        explanationAr: "CRAFFT أداة معتمدة للمراهقين."
+        explanation: "CRAFFT is specifically validated for adolescents, unlike FLACC, Glasgow Coma Scale, or Apgar, which target other conditions.",
+        explanationAr: "CRAFFT معتمدة خصيصًا للمراهقين، بخلاف FLACC أو مقياس غلاسكو أو أبغار المخصصة لحالات أخرى."
       },
       {
         id: "q-L11-022-03",
@@ -5342,8 +5342,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "موصى به للتوتر"
         ],
         correctIndex: 0,
-        explanation: "It delivers high nicotine and irritates airways.",
-        explanationAr: "يعطي نيكوتيناً عالياً ويهيج المجرى."
+        explanation: "Vaping delivers high nicotine levels, irritating airways, and is not harmless, contradicting claims of safety or stress relief.",
+        explanationAr: "التدخين الإلكتروني يعطي نيكوتيناً عالياً ويهيج المجرى، وليس آمناً أو مفيداً للتوتر."
       },
       {
         id: "q-L11-022-04",
@@ -5362,8 +5362,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الخروج الفوري"
         ],
         correctIndex: 1,
-        explanation: "Motivational approaches reduce harm.",
-        explanationAr: "المقاربة التحفيزية تقلل الضرر."
+        explanation: "Motivational interviewing reduces harm by engaging adolescents, unlike lecturing, ignoring, or immediate discharge, which are ineffective.",
+        explanationAr: "المقاربة التحفيزية تقلل الضرر عبر إشراك المراهق، بخلاف التوبيخ أو التجاهل أو الخروج الفوري غير الفعالة."
       },
       {
         id: "q-L11-022-05",
@@ -5382,8 +5382,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "استخدم بشكل أسرع للانتهاء مبكراً"
         ],
         correctIndex: 2,
-        explanation: "These measures reduce overdose and infection risk.",
-        explanationAr: "هذه الإجراءات تقلل الجرعة الزائدة والعدوى."
+        explanation: "Avoiding driving and sharing needles reduces overdose and infection risk, while other options increase harm.",
+        explanationAr: "تجنب القيادة ومشاركة الإبر يقلل الجرعة الزائدة والعدوى، بينما الخيارات الأخرى تزيد الضرر."
       },
       {
         id: "q-L11-022-06",
@@ -5402,8 +5402,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "نوبات صرع وهذيان"
         ],
         correctIndex: 3,
-        explanation: "Withdrawal needs medical management.",
-        explanationAr: "الانسحاب يحتاج تدبيراً طبياً."
+        explanation: "Abrupt cessation causes seizures and delirium, requiring medical management, not just improved sleep or weight gain.",
+        explanationAr: "الإيقاف المفاجئ يسبب تشنجات وهذياناً، ويحتاج تدبيراً طبياً، ليس فقط تحسن النوم أو زيادة الوزن."
       },
       {
         id: "q-L11-022-07",
@@ -5422,8 +5422,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الصمت"
         ],
         correctIndex: 0,
-        explanation: "Consent must be informed and free.",
-        explanationAr: "الموافقة مستنيرة وحرة."
+        explanation: "Freedom and understanding ensure informed, voluntary consent, not just age or silence, which may hide coercion.",
+        explanationAr: "الحرية والفهم يضمنان موافقة مستنيرة وطوعية، لا العمر أو الصمت، اللذان قد يخفيان الإكراه."
       },
       {
         id: "q-L11-022-08",
@@ -5442,8 +5442,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "التعقيم"
         ],
         correctIndex: 1,
-        explanation: "Condoms are the only dual protection method.",
-        explanationAr: "الواقي الوسيلة الوحيدة للحماية المزدوجة."
+        explanation: "Condoms prevent both STIs and pregnancy, unlike withdrawal, calendar methods, or sterilisation, which only address one.",
+        explanationAr: "الواقي يمنع العدوى والحمل معاً، بخلاف الانسحاب أو التقويم أو التعقيم، التي تعالج جانباً واحداً."
       },
       {
         id: "q-L11-022-09",
@@ -5462,8 +5462,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تتم مشاركتها مع العائلة بأكملها"
         ],
         correctIndex: 2,
-        explanation: "Honest limits build trust.",
-        explanationAr: "الحدود الصادقة تبني الثقة."
+        explanation: "Explaining limits upfront fosters trust, unlike absolute secrecy or denial, which may harm care or relationships.",
+        explanationAr: "شرح الحدود مسبقاً يعزز الثقة، بخلاف السرية المطلقة أو الرفض، اللذان قد يضران الرعاية أو العلاقات."
       },
       {
         id: "q-L11-022-10",
@@ -5482,8 +5482,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تقديم مشورة سرية، اختبارات ووسائل منع الحمل ضمن القانون المحلي"
         ],
         correctIndex: 3,
-        explanation: "Confidential youth-friendly care improves outcomes.",
-        explanationAr: "الرعاية السرية الصديقة للشباب تحسن النتائج."
+        explanation: "Confidential care within legal bounds supports health, unlike parental notification or refusal, which may deter help-seeking.",
+        explanationAr: "الرعاية السرية ضمن القانون تدعم الصحة، بخلاف إبلاغ الأهل أو الرفض، اللذان قد يمنعان طلب المساعدة."
       },
       {
         id: "q-L11-022-11",
@@ -5502,8 +5502,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "السكري"
         ],
         correctIndex: 0,
-        explanation: "Pinpoint pupils and withdrawal suggest opioids.",
-        explanationAr: "الحدقات النقطية والانسحاب توحي بالأفيونات."
+        explanation: "Pinpoint pupils with weight loss and social withdrawal suggest opioid use, not anxiety, asthma, or diabetes, which lack these specific indicators.",
+        explanationAr: "الحدقات النقطية مع فقد الوزن والانسحاب الاجتماعي توحي بتعاطي الأفيونات، لا القلق أو الربو أو السكري، التي تفتقر لهذه المؤشرات."
       },
       {
         id: "q-L11-022-12",
@@ -5522,8 +5522,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "القنب العرضي في عطلات نهاية الأسبوع"
         ],
         correctIndex: 1,
-        explanation: "Control and gifts suggest coercion or trafficking.",
-        explanationAr: "السيطرة والهدايا توحي بالإكراه أو الاتجار."
+        explanation: "Control, gifts, and unexplained items indicate exploitation, unlike experimentation, which lacks coercive elements.",
+        explanationAr: "السيطرة والهدايا والأشياء غير المبررة توحي بالاستغلال، بخلاف التجربة، التي تفتقر لعناصر الإكراه."
       }
     ]
   },
@@ -5553,8 +5553,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "المظهر، جهد التنفس والدورة الدموية"
         ],
         correctIndex: 3,
-        explanation: "The triangle is a rapid first impression.",
-        explanationAr: "المثلث انطباعة أولى سريعة."
+        explanation: "It assesses appearance, breathing, and circulation for quick triage, unlike weight or tests, which are slower and less urgent.",
+        explanationAr: "يقيّم المظهر والتنفس والدورة الدموية للفرز السريع، بعكس الوزن أو الفحوصات الأبطأ والأقل إلحاحًا."
       },
       {
         id: "q-L11-023-02",
@@ -5573,8 +5573,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "رفض رضعة واحدة"
         ],
         correctIndex: 0,
-        explanation: "Appearance changes early in serious illness.",
-        explanationAr: "المظهر يتغير مبكراً في المرض الخطير."
+        explanation: "Abnormal appearance is most sensitive as it reflects early deterioration, while mild fever or missed feeds are less specific.",
+        explanationAr: "المظهر غير الطبيعي أدق لأنه يعكس التدهور المبكر، بينما الحمى الخفيفة أو رفض الرضعة أقل خصوصية."
       },
       {
         id: "q-L11-023-03",
@@ -5593,8 +5593,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "24 ساعة"
         ],
         correctIndex: 1,
-        explanation: "Five minutes is the treatment threshold.",
-        explanationAr: "خمس دقائق حد العلاج."
+        explanation: "Five minutes defines status epilepticus, triggering urgent treatment, because prolonged seizures risk brain injury and need rescue treatment.",
+        explanationAr: "خمس دقائق تعرّف حالة الصرع المستمر، مما يستدعي العلاج العاجل، لأن التشنجات المطولة تخاطر بإصابة الدماغ وتحتاج علاج إنقاذ."
       },
       {
         id: "q-L11-023-04",
@@ -5613,8 +5613,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "0.001 ملغ/كغ"
         ],
         correctIndex: 2,
-        explanation: "This is the standard paediatric dose.",
-        explanationAr: "هذه الجرعة المعيارية للأطفال."
+        explanation: "0.01 mg/kg of the 1 in 1000 (1 mg/mL) solution is the intramuscular dose, repeated after five minutes if needed.",
+        explanationAr: "0.01 ملغ/كغ من محلول 1 في 1000 (1 ملغ/مل) هي الجرعة العضلية، تُكرر بعد خمس دقائق عند الحاجة."
       },
       {
         id: "q-L11-023-05",
@@ -5633,8 +5633,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "المضادات الحيوية بعد المزارع"
         ],
         correctIndex: 3,
-        explanation: "Early antibiotics reduce mortality.",
-        explanationAr: "المضاد الحيوي المبكر يقلل الوفيات."
+        explanation: "Antibiotics after cultures are given within the hour to reduce mortality, without waiting for every test result before the first dose.",
+        explanationAr: "يُعطى المضاد الحيوي بعد أخذ المزارع خلال الساعة الأولى لتقليل الوفيات، دون انتظار كل نتائج الفحوص قبل الجرعة الأولى."
       },
       {
         id: "q-L11-023-06",
@@ -5653,8 +5653,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "مسح بالإصبع"
         ],
         correctIndex: 0,
-        explanation: "Chest thrusts suit the infant anatomy.",
-        explanationAr: "الدفعات الصدرية تناسب تشريح الرضيع."
+        explanation: "Back blows and chest thrusts clear infant airways safely, unlike abdominal thrusts or water, which are inappropriate for infants.",
+        explanationAr: "الضربات الظهرية والدفعات الصدرية تُنظف مجرى هواء الرضيع بأمان، بعكس الدفعات البطنية أو الماء غير المناسبة للرضع."
       },
       {
         id: "q-L11-023-07",
@@ -5673,8 +5673,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "10 إلى 1"
         ],
         correctIndex: 1,
-        explanation: "Paediatric resuscitation uses fifteen to two.",
-        explanationAr: "إنعاش الأطفال يستخدم 15 إلى 2."
+        explanation: "Two rescuers use 15:2 to balance compressions and breaths effectively, unlike 30:2 which is for single rescuers.",
+        explanationAr: "يستخدم منقذان 15:2 لموازنة الضغط والتنفس بفعالية، بخلاف 30:2 المخصص لمنقذ واحد."
       },
       {
         id: "q-L11-023-08",
@@ -5693,8 +5693,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الإمساك"
         ],
         correctIndex: 2,
-        explanation: "Hypoglycaemia causes altered consciousness.",
-        explanationAr: "نقص السكر يسبب تغير الوعي."
+        explanation: "Altered consciousness can be caused by hypoglycaemia, so glucose is checked urgently, not mild conditions like rashes or constipation.",
+        explanationAr: "قد يسبب نقص السكر تغير الوعي، لذا يُفحص السكر عاجلاً، لا الحالات البسيطة كالطفح أو الإمساك."
       },
       {
         id: "q-L11-023-09",
@@ -5713,8 +5713,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "داخل العظام"
         ],
         correctIndex: 3,
-        explanation: "Intraosseous access is fast and reliable in emergencies.",
-        explanationAr: "المسار داخل العظم سريع وموثوق في الطوارئ."
+        explanation: "Intraosseous access is fast and reliable when IV fails, unlike rectal or subcutaneous routes which are slower in emergencies.",
+        explanationAr: "المسار داخل العظم سريع وموثوق عند فشل الوريد، بخلاف الشرجي أو تحت الجلد البطيئين في الطوارئ."
       },
       {
         id: "q-L11-023-10",
@@ -5733,8 +5733,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "المراقبة"
         ],
         correctIndex: 0,
-        explanation: "Adrenaline is first line in anaphylaxis.",
-        explanationAr: "الأدرينالين خط أول في التأق."
+        explanation: "Intramuscular adrenaline is first-line for anaphylaxis with stridor and hypotension, not antihistamines, which are only secondary treatment.",
+        explanationAr: "الأدرينالين العضلي خط أول للتأق مع الصرير وهبوط الضغط، لا مضادات الهيستامين التي هي علاج ثانوي فقط."
       },
       {
         id: "q-L11-023-11",
@@ -5753,8 +5753,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ترتيب مراجعة روتينية"
         ],
         correctIndex: 1,
-        explanation: "This is decompensated shock needing immediate action.",
-        explanationAr: "هذه صدمة متدهورة تحتاج تصرفاً فورياً."
+        explanation: "Floppiness, mottling, and slow capillary refill indicate shock needing oxygen, fluids, and help, not waiting or oral fluids.",
+        explanationAr: "الارتخاء والتبقع وبطء الامتلاء الشعيري تشير لصدمة تحتاج أكسجين وسوائل ومساعدة، لا الانتظار أو السوائل الفموية."
       },
       {
         id: "q-L11-023-12",
@@ -5773,8 +5773,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "شخص واحد يفعل كل شيء"
         ],
         correctIndex: 2,
-        explanation: "Clear roles and closed loop talk prevent error.",
-        explanationAr: "الأدوار الواضحة والتواصل المغلق يمنعان الخطأ."
+        explanation: "Closed loop communication with named roles reduces errors, unlike independent actions or silence which increase confusion.",
+        explanationAr: "التواصل المغلق مع أدوار واضحة يقلل الأخطاء، بخلاف التصرف المستقل أو الصمت اللذين يزيدان الارتباك."
       }
     ]
   },
@@ -5804,8 +5804,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الانفلونزا ب فقط"
         ],
         correctIndex: 0,
-        explanation: "RSV is the commonest cause of bronchiolitis in infancy.",
-        explanationAr: "الفيروس المخلوي يسبب معظم الحالات."
+        explanation: "RSV is the leading viral cause in infants, unlike Streptococcus pneumoniae, which is bacterial and causes pneumonia.",
+        explanationAr: "الفيروس المخلوي هو المسبب الفيروسي الرئيسي عند الرضع، بعكس المكورات الرئوية البكتيرية التي تسبب الالتهاب الرئوي."
       },
       {
         id: "q-L11-024-02",
@@ -5824,8 +5824,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تيبس الرقبة"
         ],
         correctIndex: 1,
-        explanation: "Apnoea can precede cough and wheeze.",
-        explanationAr: "انقطاع التنفس قد يسبق الكحة والصفير."
+        explanation: "Apnoea can be an early sign, preceding typical respiratory symptoms like cough, unlike rash or neck stiffness, which suggest other conditions.",
+        explanationAr: "انقطاع التنفس قد يكون علامة مبكرة، تسبق الأعراض التنفسية كالكحة، بعكس الطفح أو تيبس الرقبة التي تشير لأمراض أخرى."
       },
       {
         id: "q-L11-024-03",
@@ -5844,8 +5844,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "بلغم دموي"
         ],
         correctIndex: 2,
-        explanation: "A barking cough with inspiratory stridor points to laryngotracheal swelling.",
-        explanationAr: "كحة نباحية مع صرير شهيقي تشير إلى تورم الحنجرة والرغامى."
+        explanation: "A barking cough with inspiratory stridor indicates laryngotracheal swelling, distinguishing croup from wheezing conditions like asthma.",
+        explanationAr: "الكحة النباحية مع صرير شهيقي تشير إلى تورم الحنجرة والرغامى، تميز الخانوق عن حالات الصفير كالربو."
       },
       {
         id: "q-L11-024-04",
@@ -5864,8 +5864,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ديكساميثازون والأدرينالين المستنشق بالرذاذ"
         ],
         correctIndex: 3,
-        explanation: "Steroid plus adrenaline treats severe croup.",
-        explanationAr: "الستيرويد والأدرينالين يعالجان الخانوق الشديد."
+        explanation: "Dexamethasone treats croup; with stridor at rest add nebulised adrenaline and close monitoring, not antibiotics.",
+        explanationAr: "الديكساميثازون يعالج الخانوق؛ ومع صرير في الراحة أضف الأدرينالين المستنشق ومراقبة قريبة، لا المضادات الحيوية."
       },
       {
         id: "q-L11-024-05",
@@ -5884,8 +5884,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "شفط الإفرازات"
         ],
         correctIndex: 0,
-        explanation: "Bronchodilators do not help bronchiolitis.",
-        explanationAr: "الموسعات لا تفيد في التهاب القصيبات."
+        explanation: "Routine nebulised salbutamol is not recommended as bronchodilators are ineffective in bronchiolitis, while oxygen and feeding support are the mainstay of care.",
+        explanationAr: "الموسعات القصبية لا تفيد في التهاب القصيبات، لذا لا يُوصى بالسالبيوتامول الروتيني، بينما الأكسجين ودعم التغذية هما أساس الرعاية."
       },
       {
         id: "q-L11-024-06",
@@ -5904,8 +5904,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "80 بالمئة"
         ],
         correctIndex: 1,
-        explanation: "Below ninety to ninety two per cent is the usual threshold.",
-        explanationAr: "تحت 90-92 هي العتبة المعتادة."
+        explanation: "Oxygen is started at 90-92% saturation, balancing need and risk, unlike lower thresholds (80-85%) or higher (98%), which are less common.",
+        explanationAr: "يُبدأ الأكسجين عند تشبع 90-92%، يوازن بين الحاجة والمخاطر، بعكس العتبات الأدنى (80-85%) أو الأعلى (98%) الأقل شيوعًا."
       },
       {
         id: "q-L11-024-07",
@@ -5924,8 +5924,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الحجاب الحاجز"
         ],
         correctIndex: 2,
-        explanation: "Stridor is an inspiratory upper airway sound.",
-        explanationAr: "الصرير صوت شهيقي من مجرى علوي."
+        explanation: "Stridor is an inspiratory noise from upper airway narrowing, not alveoli, pleura, or diaphragm issues.",
+        explanationAr: "الصرير صوت شهيقي من تضيق مجرى علوي، ليس من الحويصلات أو الجنبة أو الحجاب الحاجز."
       },
       {
         id: "q-L11-024-08",
@@ -5944,8 +5944,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الصدر الصامت"
         ],
         correctIndex: 3,
-        explanation: "A silent chest means minimal air movement.",
-        explanationAr: "الصدر الصامت يعني قلة حركة الهواء."
+        explanation: "A silent chest indicates severe airway obstruction needing urgent action, unlike loud wheeze or mild symptoms.",
+        explanationAr: "الصدر الصامت يدل على انسداد شديد يحتاج تدخلاً عاجلاً، بخلاف الصفير العالي أو الأعراض الخفيفة."
       },
       {
         id: "q-L11-024-09",
@@ -5964,8 +5964,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "وريدي فقط للجميع"
         ],
         correctIndex: 0,
-        explanation: "Small frequent feeds maintain hydration without tiring the infant.",
-        explanationAr: "الوجبات الصغيرة المتكررة تحفظ الترطيب دون إنهاك."
+        explanation: "Small frequent feeds or a nasogastric tube prevent dehydration and fatigue, unlike large feeds or no fluids.",
+        explanationAr: "الوجبات الصغيرة أو الأنبوب الأنفي المعدي يمنعان الجفاف والإرهاق، بخلاف الوجبات الكبيرة أو منع السوائل."
       },
       {
         id: "q-L11-024-10",
@@ -5984,8 +5984,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إعطاء المضادات الحيوية"
         ],
         correctIndex: 1,
-        explanation: "Severe distress needs respiratory support.",
-        explanationAr: "الضيق الشديد يحتاج دعماً تنفسياً."
+        explanation: "High respiratory rate, grunting, and poor feeding indicate severe bronchiolitis needing oxygen and feeding support.",
+        explanationAr: "معدل التنفس المرتفع والأنين وضعف التغذية تدل على شدة تحتاج أكسجيناً عالي التدفق ودعم تغذية."
       },
       {
         id: "q-L11-024-11",
@@ -6004,8 +6004,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "التحويل للجناح دون مراقبة"
         ],
         correctIndex: 2,
-        explanation: "Adrenaline is short acting and stridor may return.",
-        explanationAr: "الأدرينالين قصير المفعول وقد يعود الصرير."
+        explanation: "Nebulised adrenaline's effect is temporary, so close monitoring is needed to catch stridor recurrence.",
+        explanationAr: "مفعول الأدرينالين المستنشق مؤقت، لذا يجب المراقبة الدقيقة تحسباً لعودة الصرير."
       },
       {
         id: "q-L11-024-12",
@@ -6024,8 +6024,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "سيلان اللعاب والصوت المكتوم في طفل يجلس مائلًا للأمام"
         ],
         correctIndex: 3,
-        explanation: "Drooling and muffled voice indicate a supraglottic emergency.",
-        explanationAr: "اللعاب والصوت المكتوم يعنيان طارئاً فوق المزمار."
+        explanation: "Drooling and muffled voice with forward sitting position indicate epiglottitis, not croup's bark or runny nose.",
+        explanationAr: "اللعاب والصوت المكتوم مع الجلوس للأمام يدلان على التهاب لسان المزمار، لا سعال الخانوق أو سيلان الأنف."
       }
     ]
   },
@@ -6055,8 +6055,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "150 مل/كغم/يوم"
         ],
         correctIndex: 1,
-        explanation: "The Holliday-Segar rule starts at one hundred.",
-        explanationAr: "قاعدة هوليدي سيغار تبدأ بمئة."
+        explanation: "The Holliday-Segar formula starts at 100 mL/kg/day for the first 10 kg, ensuring adequate hydration without overloading.",
+        explanationAr: "تبدأ قاعدة هوليدي سيغار بـ 100 مل/كغم/يوم لأول 10 كغم لضمان الترطيب الكافي دون إرهاق."
       },
       {
         id: "q-L11-025-02",
@@ -6075,8 +6075,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "400 مل"
         ],
         correctIndex: 2,
-        explanation: "One thousand plus five hundred plus one hundred.",
-        explanationAr: "ألف زائد خمسمئة زائد مئة تساوي 1600 مليلتر يومياً."
+        explanation: "Using Holliday-Segar: 1000 mL (first 10 kg) + 500 mL (next 10 kg) + 100 mL (remaining 5 kg) totals 1600 mL daily.",
+        explanationAr: "بحسب هوليدي سيغار: 1000 مل (أول 10 كغم) + 500 مل (10 كغم التالية) + 100 مل (5 كغم المتبقية) = 1600 مل يومياً."
       },
       {
         id: "q-L11-025-03",
@@ -6095,8 +6095,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "محلول متوازن التوتر مع جلوكوز"
         ],
         correctIndex: 3,
-        explanation: "Isotonic fluid avoids hyponatraemia.",
-        explanationAr: "المتوازن يتجنب نقص الصوديوم."
+        explanation: "Isotonic fluids with glucose prevent hyponatraemia, unlike hypotonic saline, which can lower sodium levels dangerously.",
+        explanationAr: "المحلول متساوي التوتر مع الغلوكوز يمنع نقص الصوديوم، بخلاف ناقص التوتر الذي قد يخفضه خطيراً."
       },
       {
         id: "q-L11-025-04",
@@ -6115,8 +6115,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "30 مل في الساعة"
         ],
         correctIndex: 0,
-        explanation: "Forty for the first ten plus ten for the next five.",
-        explanationAr: "أربعون لأول عشرة وعشرة للخمسة التالية."
+        explanation: "For 15 kg: 40 mL/hour (first 10 kg) + 10 mL/hour (next 5 kg) = 50 mL/hour, following the Holliday-Segar rule.",
+        explanationAr: "لـ 15 كغم: 40 مل/ساعة (أول 10 كغم) + 10 مل/ساعة (5 كغم التالية) = 50 مل/ساعة حسب هوليدي سيغار."
       },
       {
         id: "q-L11-025-05",
@@ -6135,8 +6135,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "500 مل/كغم"
         ],
         correctIndex: 1,
-        explanation: "Severe dehydration corresponds to about ten per cent.",
-        explanationAr: "الجفاف الشديد يعادل نحو عشرة بالمئة."
+        explanation: "Severe dehydration equates to 10% deficit, replaced at 100 mL/kg over 24 hours to correct fluid loss safely.",
+        explanationAr: "الجفاف الشديد يعادل 10% عجز، يُعوض بـ 100 مل/كغم خلال 24 ساعة لتصحيح الفقدان بأمان."
       },
       {
         id: "q-L11-025-06",
@@ -6155,8 +6155,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "يُعطى قبل إخراج البول"
         ],
         correctIndex: 2,
-        explanation: "A potassium bolus can cause cardiac arrest.",
-        explanationAr: "بلعة البوتاسيوم تسبب توقف القلب."
+        explanation: "Potassium boluses risk cardiac arrest; always infuse slowly via pump to maintain safe serum levels.",
+        explanationAr: "بلعة البوتاسيوم تسبب توقف القلب، لذا تُعطى ببطء عبر المضخة للحفاظ على مستويات آمنة."
       },
       {
         id: "q-L11-025-07",
@@ -6175,8 +6175,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "1 مل/كغم/ساعة"
         ],
         correctIndex: 3,
-        explanation: "One millilitre per kilogram per hour is the target.",
-        explanationAr: "مليلتر لكل كيلوغرام في الساعة هو الهدف."
+        explanation: "At least 1 mL/kg/hour shows the kidneys are perfused; falling below this signals dehydration or poor perfusion needing escalation.",
+        explanationAr: "إدرار 1 مل/كغم/ساعة على الأقل يدل على تروية الكلى؛ والهبوط دونه يعني جفافاً أو سوء تروية يستدعي التصعيد."
       },
       {
         id: "q-L11-025-08",
@@ -6195,8 +6195,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "جلد عجيني"
         ],
         correctIndex: 0,
-        explanation: "Cerebral oedema causes confusion and seizures.",
-        explanationAr: "وذمة الدماغ تسبب تشوشاً وتشنجات."
+        explanation: "Headache, confusion and seizures indicate cerebral oedema from hyponatraemia and need urgent escalation and fluid review.",
+        explanationAr: "الصداع والتشوش والتشنجات تشير لوذمة دماغية من نقص الصوديوم وتستدعي تصعيداً عاجلاً ومراجعة السوائل."
       },
       {
         id: "q-L11-025-09",
@@ -6215,8 +6215,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "فقدان وزن فقط"
         ],
         correctIndex: 1,
-        explanation: "Irritability, high cry and doughy skin are typical.",
-        explanationAr: "التهيج والصراخ الحاد والجلد العجيني نمطية."
+        explanation: "High-pitched cry, doughy skin reflect hypernatraemia's irritability. Hypotonia links to hypovolaemia, not hypernatraemia.",
+        explanationAr: "الصراخ الحاد والجلد العجيني يعكسان تهيج فرط الصوديوم. انخفاض التوتر يرتبط بنقص الحجم، ليس فرط الصوديوم."
       },
       {
         id: "q-L11-025-10",
@@ -6235,8 +6235,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "حجب السوائل"
         ],
         correctIndex: 2,
-        explanation: "Failed oral therapy with lethargy needs intravenous fluid.",
-        explanationAr: "فشل الفموي مع الخمول يحتاج سوائل وريدية."
+        explanation: "Intravenous isotonic fluid corrects dehydration and lethargy. Hypotonic fluid risks hyponatraemia, oral fluid insufficient.",
+        explanationAr: "السوائل الوريدية متساوية التوتر تصحح الجفاف والخمول. ناقصة التوتر تخاطر بنقص الصوديوم، والفموية غير كافية هنا."
       },
       {
         id: "q-L11-025-11",
@@ -6255,8 +6255,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الاشتباه بفرط الحمل السائلي والتصعيد"
         ],
         correctIndex: 3,
-        explanation: "Rapid weight gain with respiratory signs suggests overload.",
-        explanationAr: "زيادة الوزن السريعة مع علامات تنفسية توحي بالحمل الزائد."
+        explanation: "Weight gain and tachypnoea indicate fluid overload. Escalate care, avoid increasing rate or giving bolus.",
+        explanationAr: "زيادة الوزن وتسرع التنفس يدلان على الحمل الزائد. صعّد الرعاية، وتجنب زيادة المعدل أو إعطاء بلعة."
       },
       {
         id: "q-L11-025-12",
@@ -6275,8 +6275,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "استخدام معدلات حاجة البالغين"
         ],
         correctIndex: 0,
-        explanation: "Measured balance and review prevent errors.",
-        explanationAr: "التوازن المقيس والمراجعة يمنعان الأخطاء."
+        explanation: "Daily reviewed charts ensure accurate fluid management. Estimating or changing without review risks imbalance.",
+        explanationAr: "مخططات التوازن المراجعة يومياً تضمن تدبيراً دقيقاً. التقدير أو التغيير دون مراجعة يخاطر بعدم التوازن."
       }
     ]
   },
@@ -6306,8 +6306,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "سنتان"
         ],
         correctIndex: 2,
-        explanation: "Solids start at about six months.",
-        explanationAr: "تبدأ الأطعمة الصلبة نحو ستة أشهر."
+        explanation: "Solids start at about six months, as the infant's digestive system matures and nutrient needs increase, not earlier or later.",
+        explanationAr: "تبدأ الأطعمة الصلبة نحو ستة أشهر، عند نضج الجهاز الهضمي وزيادة الاحتياجات الغذائية، ليس قبل أو بعد."
       },
       {
         id: "q-L11-026-02",
@@ -6326,8 +6326,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "التسمم الممباري للرضع"
         ],
         correctIndex: 3,
-        explanation: "Honey can carry botulinum spores.",
-        explanationAr: "العسل قد يحمل أبواغ التسمم السجقي."
+        explanation: "Honey can carry botulinum spores, which infants under 12 months cannot process, risking botulism, not just allergies or tooth decay.",
+        explanationAr: "العسل قد يحمل أبواغ التسمم السجقي، التي لا يستطيع الرضع دون سنة معالجتها، مما يخاطر بالتسمم السجقي، ليس فقط الحساسية أو تسوس الأسنان."
       },
       {
         id: "q-L11-026-03",
@@ -6346,8 +6346,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "عالي الحديد جداً"
         ],
         correctIndex: 0,
-        explanation: "It risks iron deficiency and renal solute load.",
-        explanationAr: "يخاطر بنقص الحديد وحمل مذاب كلوي."
+        explanation: "It risks iron deficiency and renal solute load due to high protein and sodium, not low protein or high iron content.",
+        explanationAr: "يخاطر بنقص الحديد وحمل مذاب كلوي بسبب البروتين والصوديوم العاليين، ليس انخفاض البروتين أو ارتفاع الحديد."
       },
       {
         id: "q-L11-026-04",
@@ -6366,8 +6366,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "يرفض الحليب"
         ],
         correctIndex: 1,
-        explanation: "Readiness includes head control and interest in food.",
-        explanationAr: "الجاهزية تشمل التحكم بالرأس والاهتمام بالطعام."
+        explanation: "Readiness includes head control and interest in food at about 6 months, not age, teeth, or milk refusal alone.",
+        explanationAr: "الجاهزية تشمل التحكم بالرأس والاهتمام بالطعام نحو ستة أشهر، ليس العمر أو الأسنان أو رفض الحليب وحده."
       },
       {
         id: "q-L11-026-05",
@@ -6386,8 +6386,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ألياف فقط"
         ],
         correctIndex: 2,
-        explanation: "Iron stores fall around six months.",
-        explanationAr: "مخزون الحديد ينخفض نحو ستة أشهر."
+        explanation: "Iron stores fall around six months, requiring iron-rich foods, not sugar, salt, or fibre alone for first foods.",
+        explanationAr: "مخزون الحديد ينخفض نحو ستة أشهر، مما يتطلب أطعمة غنية بالحديد، ليس السكر أو الملح أو الألياف وحدها."
       },
       {
         id: "q-L11-026-06",
@@ -6406,8 +6406,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "العنب الكامل"
         ],
         correctIndex: 3,
-        explanation: "Grapes and whole nuts are round and firm, so they lodge in a toddler airway.",
-        explanationAr: "العنب والمكسرات الكاملة مستديرة وصلبة فتنحشر في مجرى طفل المشي."
+        explanation: "Grapes and whole nuts are round and firm, so they lodge in a toddler airway, unlike mashed banana, scrambled egg, or yoghurt.",
+        explanationAr: "العنب والمكسرات الكاملة مستديرة وصلبة فتنحشر في مجرى طفل المشي، بخلاف الموز المهروس أو البيض المخفوق أو اللبن."
       },
       {
         id: "q-L11-026-07",
@@ -6426,8 +6426,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "مكافآت بالحلويات"
         ],
         correctIndex: 0,
-        explanation: "Pressure and bargaining worsen neophobia.",
-        explanationAr: "الضغط والمساومة يسوآن الخوف من الطعام."
+        explanation: "Repeated exposure reduces food neophobia over time; pressure increases anxiety. Forcing or rewarding creates negative associations.",
+        explanationAr: "التعريض المتكرر يقلل نفور الطعام مع الوقت؛ الضغط يزيد القلق. الإجبار أو المكافأة يخلقان ارتباطات سلبية."
       },
       {
         id: "q-L11-026-08",
@@ -6446,8 +6446,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "بصق كميات صغيرة"
         ],
         correctIndex: 1,
-        explanation: "Cough and cyanosis during feeds suggest aspiration.",
-        explanationAr: "الكحة والزرقة أثناء الرضعة توحيان بالشرقة."
+        explanation: "Coughing and cyanosis during feeds directly indicate aspiration risk. Other options are normal or nonspecific.",
+        explanationAr: "الكحة والزرقة أثناء الرضعة تشير مباشرة لخطر دخول الطعام إلى المجرى الهوائي. الخيارات الأخرى طبيعية أو غير محددة."
       },
       {
         id: "q-L11-026-09",
@@ -6466,8 +6466,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "لا توجد مراجعة أسنان"
         ],
         correctIndex: 2,
-        explanation: "Fluoride brushing prevents caries.",
-        explanationAr: "تنظيف بالفلورايد يمنع التسوس."
+        explanation: "Fluoride toothpaste strengthens enamel and prevents caries. Bottles at bedtime or with juice increase sugar exposure.",
+        explanationAr: "معجون الفلورايد يقوي المينا ويمنع التسوس. الزجاجة وقت النوم أو بالعصير تزيد تعرض السكر."
       },
       {
         id: "q-L11-026-10",
@@ -6486,8 +6486,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تقييم التغذية والبلع والتحويل"
         ],
         correctIndex: 3,
-        explanation: "Prolonged feeds with cough and poor growth need assessment.",
-        explanationAr: "الرضعات الطويلة مع الكحة وضعف النمو تحتاج تقييماً."
+        explanation: "Prolonged feeding, cough, and no weight gain suggest swallowing issues needing urgent assessment. Reassurance alone delays care.",
+        explanationAr: "الرضاعة الطويلة والكحة وعدم زيادة الوزن توحي بمشاكل بلع تحتاج تقييماً عاجلاً. الطمأنة وحدها تؤخر الرعاية."
       },
       {
         id: "q-L11-026-11",
@@ -6506,8 +6506,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "التعرض للشمس فقط"
         ],
         correctIndex: 0,
-        explanation: "Breast milk is low in vitamin D.",
-        explanationAr: "حليب الأم منخفض في فيتامين د."
+        explanation: "Breast milk lacks sufficient vitamin D; supplementation from soon after birth is advised in national guidance. Sunlight alone is unreliable.",
+        explanationAr: "حليب الأم يفتقر لفيتامين د الكافي؛ يُنصح بالمكملات من بعد الولادة بقليل حسب الإرشاد الوطني. الشمس وحدها غير موثوقة."
       },
       {
         id: "q-L11-026-12",
@@ -6526,8 +6526,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تخطي وجبة الإفطار"
         ],
         correctIndex: 1,
-        explanation: "The family environment shapes the child's habits.",
-        explanationAr: "بيئة الأسرة تشكل عادات الطفل."
+        explanation: "Family changes address environmental factors driving obesity. Diets, pills, or skipping meals risk disordered eating.",
+        explanationAr: "تغييرات الأسرة تعالج العوامل البيئية المسببة للسمنة. الحمية أو الحبوب أو تخطي الوجبات تخاطر باضطرابات الأكل."
       }
     ]
   },
@@ -6557,8 +6557,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "قياسات متسلسلة مرسومة على مخطط نمو"
         ],
         correctIndex: 3,
-        explanation: "The trend across visits is diagnostic.",
-        explanationAr: "الاتجاه بين الزيارات تشخيصي."
+        explanation: "Serial measurements show trends over time, identifying growth patterns; one measurement is insufficient for diagnosis.",
+        explanationAr: "القياسات المتسلسلة تظهر الاتجاهات بمرور الوقت، وتحدد أنماط النمو؛ القياس الواحد غير كافٍ للتشخيص."
       },
       {
         id: "q-L11-027-02",
@@ -6577,8 +6577,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "متلازمة جينية"
         ],
         correctIndex: 0,
-        explanation: "Underfeeding is the most frequent cause.",
-        explanationAr: "نقص المدخول أشيع سبب."
+        explanation: "Inadequate intake is the most frequent cause, as underfeeding directly impacts growth; other options are rare.",
+        explanationAr: "نقص المدخول أشيع سبب، إذ يؤثر نقص التغذية مباشرة على النمو؛ الخيارات الأخرى نادرة."
       },
       {
         id: "q-L11-027-03",
@@ -6597,8 +6597,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الثامن والتسعون"
         ],
         correctIndex: 1,
-        explanation: "Below the lowest line is a red flag.",
-        explanationAr: "تحت أدنى خط علامة حمراء."
+        explanation: "A weight below the lowest centile line is a concern needing assessment, especially with a falling trend across lines.",
+        explanationAr: "الوزن تحت أدنى خط مئوي مدعاة قلق تستدعي التقييم، خاصة مع اتجاه هابط عبر الخطوط."
       },
       {
         id: "q-L11-027-04",
@@ -6617,8 +6617,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "مقاس حذاء الطفل"
         ],
         correctIndex: 2,
-        explanation: "Preparation errors and intake recall find the cause.",
-        explanationAr: "أخطاء التحضير واسترجاع المدخول يجدان السبب."
+        explanation: "Assessing preparation and intake identifies errors or insufficiencies, unlike irrelevant factors like cup colour.",
+        explanationAr: "تقييم التحضير والمدخول يحدد الأخطاء أو النقص، بخلاف العوامل غير ذات الصلة مثل لون الكوب."
       },
       {
         id: "q-L11-027-05",
@@ -6637,8 +6637,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "مرض الاضطرابات الهضمية"
         ],
         correctIndex: 3,
-        explanation: "Malabsorption from coeliac disease impairs growth.",
-        explanationAr: "سوء الامتصاص في السيلياك يضعف النمو."
+        explanation: "Coeliac disease causes malabsorption, impairing growth, while picky eating or teething are non-organic.",
+        explanationAr: "السيلياك يسبب سوء الامتصاص، مما يضعف النمو، بينما الانتقائية في الأكل أو التسنين غير عضوية."
       },
       {
         id: "q-L11-027-06",
@@ -6657,8 +6657,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الإدخال لاستقصاء شامل"
         ],
         correctIndex: 0,
-        explanation: "Energy dense feeding treats the commonest cause.",
-        explanationAr: "التغذية عالية الطاقة تعالج أشيع سبب."
+        explanation: "Increasing energy density addresses inadequate intake, the commonest cause, before considering investigations or hormones.",
+        explanationAr: "زيادة كثافة الطاقة تعالج نقص المدخول، أشيع سبب، قبل التفكير في التحقيقات أو الهرمونات."
       },
       {
         id: "q-L11-027-07",
@@ -6677,8 +6677,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "أب مشغول"
         ],
         correctIndex: 1,
-        explanation: "Inconsistent history plus disengagement suggests neglect.",
-        explanationAr: "تاريخ متغير مع انقطاع يوحي بالإهمال."
+        explanation: "Inconsistent history and missed appointments indicate possible neglect, unlike isolated vomiting or parental busyness.",
+        explanationAr: "تاريخ متغير ومواعيد فائتة يوحيان بإهمال محتمل، بخلاف القيء المنعزل أو انشغال الوالدين."
       },
       {
         id: "q-L11-027-08",
@@ -6697,8 +6697,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "فقدان وزن"
         ],
         correctIndex: 2,
-        explanation: "Catch up growth aims for double the usual rate.",
-        explanationAr: "نمو التعويض يستهدف ضعف المعدل."
+        explanation: "Catch-up growth targets double the normal rate, not no gain, excessive gain, or weight loss.",
+        explanationAr: "نمو التعويض يستهدف ضعف المعدل الطبيعي، لا عدم الزيادة أو الزيادة المفرطة أو فقدان الوزن."
       },
       {
         id: "q-L11-027-09",
@@ -6717,8 +6717,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "نظام غذائي منخفض الدهون لزيادة الجودة"
         ],
         correctIndex: 3,
-        explanation: "Infants need fat for brain growth.",
-        explanationAr: "الرضع يحتاجون الدهن لنمو الدماغ."
+        explanation: "Low-fat diets harm brain growth; correct advice includes fortified feeds and frequent energy-dense meals.",
+        explanationAr: "الحميات قليلة الدسم تضر نمو الدماغ؛ النصائح الصحيحة تشمل الأغذية المدعمة والوجبات المتكررة عالية الطاقة."
       },
       {
         id: "q-L11-027-10",
@@ -6737,8 +6737,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "نمو طبيعي"
         ],
         correctIndex: 0,
-        explanation: "A normal length with low weight points to acute undernutrition.",
-        explanationAr: "طول طبيعي مع وزن منخفض يوحي بنقص تغذية حاد."
+        explanation: "Normal length with low weight suggests recent undernutrition, not chronic conditions or genetic syndromes.",
+        explanationAr: "الطول الطبيعي مع وزن منخفض يوحي بنقص تغذية حديث، لا حالات مزمنة أو متلازمات وراثية."
       },
       {
         id: "q-L11-027-11",
@@ -6757,8 +6757,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إيقاف الرضعات"
         ],
         correctIndex: 1,
-        explanation: "Poverty needs practical help, not blame.",
-        explanationAr: "الفقر يحتاج مساعدة عملية لا لوماً."
+        explanation: "Practical support and social services address poverty, not blaming or stopping feeds.",
+        explanationAr: "الدعم العملي والخدمات الاجتماعية تعالج الفقر، لا اللوم أو إيقاف التغذية."
       },
       {
         id: "q-L11-027-12",
@@ -6777,8 +6777,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "فقط الطول كل 6 أشهر"
         ],
         correctIndex: 2,
-        explanation: "Frequent review detects response early.",
-        explanationAr: "المراجعة المتكررة تكشف الاستجابة مبكراً."
+        explanation: "Weekly weight and intake reviews detect early response, unlike infrequent or absent monitoring.",
+        explanationAr: "المراجعة الأسبوعية للوزن والمدخول تكشف الاستجابة مبكراً، بخلاف المتابعة غير المتكررة أو الغائبة."
       }
     ]
   },
@@ -6808,8 +6808,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "لا يوجد خطر"
         ],
         correctIndex: 0,
-        explanation: "Normal childhood experience is disrupted.",
-        explanationAr: "الخبرة الطفولية الطبيعية تتعطل."
+        explanation: "Chronic illness disrupts normal activities like play, school, and friendships, hindering development. Faster growth or early puberty are not universal risks.",
+        explanationAr: "المرض المزمن يعطل الأنشطة الطبيعية مثل اللعب والمدرسة والصداقات، مما يعيق النمو. النمو السريع أو البلوغ المبكر ليسا مخاطر شاملة."
       },
       {
         id: "q-L11-028-02",
@@ -6828,8 +6828,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ثابت وغير قابل للتغيير"
         ],
         correctIndex: 1,
-        explanation: "Support and simplification improve it.",
-        explanationAr: "الدعم والتبسيط يحسنان الالتزام."
+        explanation: "Adherence is a family behaviour shaped by barriers, not willpower or intelligence. Support and simplification address these barriers, improving adherence.",
+        explanationAr: "الالتزام سلوك أسري تشكله العوائق، ليس الإرادة أو الذكاء. الدعم والتبسيط يعالجان هذه العوائق، مما يحسن الالتزام."
       },
       {
         id: "q-L11-028-03",
@@ -6848,8 +6848,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تجنب مناقشة المرض"
         ],
         correctIndex: 2,
-        explanation: "Autonomy is the developmental task.",
-        explanationAr: "الاستقلالية مهمة المرحلة."
+        explanation: "Negotiating directly with the adolescent respects their need for autonomy, a key developmental task. Parental decisions alone may hinder this growth.",
+        explanationAr: "التفاوض المباشر مع المراهق يحترم حاجته للاستقلالية، وهي مهمة المرحلة. قرارات الأهل وحدهم قد تعيق هذا النمو."
       },
       {
         id: "q-L11-028-04",
@@ -6868,8 +6868,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "انتباه أقل وقلق أو شعور بالذنب"
         ],
         correctIndex: 3,
-        explanation: "Siblings are affected and need support.",
-        explanationAr: "الأشقاء يتأثرون ويحتاجون دعماً."
+        explanation: "Siblings often receive less attention and feel anxiety or guilt. They are not unaffected and require support, contrary to assumptions of no effect or more attention.",
+        explanationAr: "الأشقاء غالباً يتلقون اهتماماً أقل ويشعرون بالقلق أو الذنب. هم ليسوا غير متأثرين ويحتاجون دعماً، خلافاً لافتراضات عدم التأثير أو المزيد من الاهتمام."
       },
       {
         id: "q-L11-028-05",
@@ -6888,8 +6888,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "عزل الطفل"
         ],
         correctIndex: 0,
-        explanation: "Normal activities maintain development.",
-        explanationAr: "الأنشطة الطبيعية تحفظ النمو."
+        explanation: "Maintaining school work, play, and routines in hospital preserves normal development. Cancelling play or isolating the child disrupts growth.",
+        explanationAr: "الحفاظ على الأعمال المدرسية واللعب والروتين في المستشفى يحفظ النمو الطبيعي. إلغاء اللعب أو عزل الطفل يعطل النمو."
       },
       {
         id: "q-L11-028-06",
@@ -6908,8 +6908,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "فقط إذا طُلب"
         ],
         correctIndex: 1,
-        explanation: "Gradual transition prevents loss of care.",
-        explanationAr: "الانتقال التدريجي يمنع فقد الرعاية."
+        explanation: "Starting transition in early adolescence with stepwise self-management ensures continuity. Sudden changes at 18 or delaying until requested risk care loss.",
+        explanationAr: "بدء الانتقال في المراهقة المبكرة بإدارة ذاتية تدريجية يضمن الاستمرارية. التغييرات المفاجئة عند 18 أو التأخير حتى الطلب تخاطر بفقد الرعاية."
       },
       {
         id: "q-L11-028-07",
@@ -6928,8 +6928,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "يستبعد السيطرة على الأعراض"
         ],
         correctIndex: 2,
-        explanation: "Early palliative care improves quality of life.",
-        explanationAr: "التلطيفية المبكرة تحسن جودة الحياة."
+        explanation: "Palliative care alongside treatment improves life quality, not stopping it, as it includes symptom control throughout illness.",
+        explanationAr: "الرعاية التلطيفية مع العلاج تحسن جودة الحياة، لا توقف العلاج، وتشمل السيطرة على الأعراض طوال المرض."
       },
       {
         id: "q-L11-028-08",
@@ -6948,8 +6948,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "أخصائي رئيسي مسمى ينسق الفريق"
         ],
         correctIndex: 3,
-        explanation: "Coordination prevents fragmented care.",
-        explanationAr: "التنسيق يمنع تشتت الرعاية."
+        explanation: "A named key worker coordinates care, preventing fragmentation, unlike relying solely on a pharmacist, radiographer, or porter.",
+        explanationAr: "منسق الرعاية الرئيسي يمنع تشتت الرعاية، بخلاف الاعتماد فقط على الصيدلي أو فني الأشعة أو عامل النقل."
       },
       {
         id: "q-L11-028-09",
@@ -6968,8 +6968,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "مضاعفة الجرعة إذا فُتِت"
         ],
         correctIndex: 0,
-        explanation: "Routine linkage improves adherence.",
-        explanationAr: "ربط الجرعات بالروتين يحسن الالتزام."
+        explanation: "Linking doses to routines and using reminders improves adherence, unlike taking all at bedtime or stopping when well.",
+        explanationAr: "ربط الجرعات بالروتين واستخدام التذكيرات يحسن الالتزام، بخلاف تناولها كلها ليلاً أو التوقف عند الشعور بالتحسن."
       },
       {
         id: "q-L11-028-10",
@@ -6988,8 +6988,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تجاهله"
         ],
         correctIndex: 1,
-        explanation: "Understanding the motive allows a realistic plan.",
-        explanationAr: "فهم الدافع يتيح خطة واقعية."
+        explanation: "Exploring reasons and negotiating a plan addresses the motive, unlike threatening admission, telling parents only, or ignoring it.",
+        explanationAr: "فهم الدافع والتفاوض على خطة يعالج المشكلة، بخلاف التهديد بالدخول أو إخبار الأهل فقط أو التجاهل."
       },
       {
         id: "q-L11-028-11",
@@ -7008,8 +7008,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تخريجهم بسرعة"
         ],
         correctIndex: 2,
-        explanation: "Carer wellbeing affects the child's outcomes.",
-        explanationAr: "صحة مقدم الرعاية تؤثر في نتائج الطفل."
+        explanation: "Treating exhaustion and arranging respite supports carer wellbeing, which affects child outcomes, unlike ignoring it or rushing discharge.",
+        explanationAr: "معالجة الإرهاق وتوفير الراحة يدعم صحة مقدم الرعاية، مما يؤثر في نتائج الطفل، بخلاف التجاهل أو التسريع بالخروج."
       },
       {
         id: "q-L11-028-12",
@@ -7028,8 +7028,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "نصائح متضاربة من فرق مختلفة"
         ],
         correctIndex: 3,
-        explanation: "Inconsistent messages show coordination failure.",
-        explanationAr: "الرسائل المتناقضة تدل على فشل التنسيق."
+        explanation: "Conflicting advice shows coordination failure, unlike a named worker, written plan, or shared records indicating structured support.",
+        explanationAr: "الرسائل المتناقضة تدل على فشل التنسيق، بخلاف وجود منسق أو خطة مكتوبة أو سجلات مشتركة التي تشير لدعم منظم."
       }
     ]
   },
@@ -7059,8 +7059,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ميتوكوندري"
         ],
         correctIndex: 1,
-        explanation: "Both parents are carriers.",
-        explanationAr: "كلا الوالدين حامل للمرض وكل حمل يحمل خطراً واحداً من أربعة."
+        explanation: "Autosomal recessive means the child inherits a faulty copy from each parent, who are usually healthy carriers.",
+        explanationAr: "الجسمية المتنحية تعني أن الطفل يرث نسخة معيبة من كل والد، وكلاهما حامل سليم عادة."
       },
       {
         id: "q-L11-029-02",
@@ -7079,8 +7079,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "براز مائي صافٍ"
         ],
         correctIndex: 2,
-        explanation: "Fat malabsorption causes greasy bulky stools.",
-        explanationAr: "سوء امتصاص الدهن يسبب برازاً دهنياً ضخماً."
+        explanation: "Greasy stools with poor weight gain indicate fat malabsorption, a key sign of pancreatic insufficiency, not constipation or diarrhoea.",
+        explanationAr: "البراز الدهني مع ضعف زيادة الوزن يشير إلى سوء امتصاص الدهن، علامة رئيسية للقصور البنكرياسي، وليس الإمساك أو الإسهال."
       },
       {
         id: "q-L11-029-03",
@@ -7099,8 +7099,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "مع كل وجبة رئيسية وخفيفة"
         ],
         correctIndex: 3,
-        explanation: "They must accompany food to work.",
-        explanationAr: "يجب أن ترافق الطعام لتعمل."
+        explanation: "Enzymes must be given with every meal and snack to aid digestion, not just once daily or intravenously.",
+        explanationAr: "يجب إعطاء الإنزيمات مع كل وجبة ووجبة خفيفة للمساعدة في الهضم، وليس مرة واحدة يوميًا أو عن طريق الوريد."
       },
       {
         id: "q-L11-029-04",
@@ -7119,8 +7119,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تصوير الصدر بالأشعة السينية"
         ],
         correctIndex: 0,
-        explanation: "PEP masks create back pressure.",
-        explanationAr: "أقنعة الضغط الزبفيري الإيجابي تصنع ضغطاً خلفياً."
+        explanation: "PEP masks provide back pressure during exhalation, aiding mucus clearance, unlike postural drainage or incentive spirometry.",
+        explanationAr: "أقنعة الضغط الزفيري الإيجابي توفر ضغطًا خلفيًا أثناء الزفير، مما يساعد على تصريف المخاط، على عكس التصريف الوضعي أو قياس التنفس التحفيزي."
       },
       {
         id: "q-L11-029-05",
@@ -7139,8 +7139,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تقليل الالتهاب"
         ],
         correctIndex: 1,
-        explanation: "It breaks down neutrophil DNA in mucus.",
-        explanationAr: "يحلل دنا العدلات في المخاط."
+        explanation: "Dornase alfa reduces sputum viscosity by breaking down DNA in mucus, not by dilating bronchi or reducing inflammation.",
+        explanationAr: "يعمل الدورناز ألفا على تقليل لزوجة البلغم عن طريق تحليل الحمض النووي في المخاط، وليس بتوسيع الشعب الهوائية أو تقليل الالتهاب."
       },
       {
         id: "q-L11-029-06",
@@ -7159,8 +7159,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ثلاثة أضعاف الطبيعي"
         ],
         correctIndex: 2,
-        explanation: "Malabsorption and increased work raise needs.",
-        explanationAr: "سوء الامتصاص وزيادة الجهد يرفعان الحاجة."
+        explanation: "Energy needs are 1.5 times normal due to malabsorption and increased work of breathing, not half or three times normal.",
+        explanationAr: "احتياجات الطاقة تبلغ 1.5 ضعف الطبيعي بسبب سوء الامتصاص وزيادة جهد التنفس، وليس نصف أو ثلاثة أضعاف الطبيعي."
       },
       {
         id: "q-L11-029-07",
@@ -7179,8 +7179,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "منع العدوى المتبادلة بالكائنات المقاومة"
         ],
         correctIndex: 3,
-        explanation: "Cross infection can be devastating.",
-        explanationAr: "العدوى المتبادلة قد تكون كارثية."
+        explanation: "Resistant organisms spread easily between CF patients, causing severe infections. Other options ignore this risk.",
+        explanationAr: "الكائنات المقاومة تنتشر بسهولة بين مرضى التليف الكيسي، مسببة التهابات شديدة. الخيارات الأخرى تتجاهل هذا الخطر."
       },
       {
         id: "q-L11-029-08",
@@ -7199,8 +7199,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "التيفوئيد"
         ],
         correctIndex: 0,
-        explanation: "Respiratory viruses worsen lung disease.",
-        explanationAr: "الفيروسات التنفسية تسوء مرض الرئة."
+        explanation: "Annual influenza vaccination prevents influenza, which can trigger serious chest exacerbations in cystic fibrosis lung disease.",
+        explanationAr: "التحصين السنوي ضد الإنفلونزا يمنع الإنفلونزا التي قد تثير تفاقمات صدرية خطيرة في مرض رئة التليف الكيسي."
       },
       {
         id: "q-L11-029-09",
@@ -7219,8 +7219,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "سكري"
         ],
         correctIndex: 1,
-        explanation: "CFTR dysfunction causes salty sweat and salt loss.",
-        explanationAr: "خلل CFTR يسبب عرقاً مالحاً وفقد ملح."
+        explanation: "CFTR dysfunction causes excessive salt loss in sweat, leading to salty skin and cravings. Other options are unrelated.",
+        explanationAr: "خلل CFTR يسبب فقدان مفرط للملح في العرق، مما يؤدي إلى جلد مالح ورغبة في الملح. الخيارات الأخرى غير مرتبطة."
       },
       {
         id: "q-L11-029-10",
@@ -7239,8 +7239,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تقليل السوائل"
         ],
         correctIndex: 2,
-        explanation: "A change in cough and lung function suggests exacerbation.",
-        explanationAr: "تغير الكحة ووظيفة الرئة يوحي بنوبة."
+        explanation: "Increased cough, sputum, and spirometry decline indicate exacerbation, requiring urgent review and antibiotics. Other actions delay care.",
+        explanationAr: "زيادة الكحة والبلغم وانخفاض قياس التنفس يشير إلى تفاقم، يتطلب مراجعة عاجلة ومضادات حيوية. الإجراءات الأخرى تؤخر الرعاية."
       },
       {
         id: "q-L11-029-11",
@@ -7259,8 +7259,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "شرح أن الأنزيمات يجب أن تُبتلع كاملة مع مشروب بارد"
         ],
         correctIndex: 3,
-        explanation: "Crushing reduces efficacy and irritates the mouth.",
-        explanationAr: "الطحن يقلل الفاعلية ويهيج الفم."
+        explanation: "Crushing enzymes reduces their effectiveness and irritates the mouth. They must be swallowed whole with a cold drink.",
+        explanationAr: "طحن الإنزيمات يقلل فعاليتها ويهيج الفم. يجب بلعها كاملة مع مشروب بارد."
       },
       {
         id: "q-L11-029-12",
@@ -7279,8 +7279,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "انقطاع الطمث المبكر فقط"
         ],
         correctIndex: 0,
-        explanation: "Adherence often drops in adolescence.",
-        explanationAr: "الالتزام يقل غالباً في المراهقة."
+        explanation: "Adolescents with CF often reduce treatment adherence as they seek independence. Other options contradict CF progression.",
+        explanationAr: "المراهقون المصابون بالتليف الكيسي يقللون الالتزام بالعلاج مع زيادة الاستقلالية. الخيارات الأخرى تتعارض مع تطور المرض."
       }
     ]
   },
@@ -7310,8 +7310,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الورم الميلانيني"
         ],
         correctIndex: 2,
-        explanation: "ALL accounts for most cases.",
-        explanationAr: "أبيضاض الدم اللمفاوي يمثل معظم الحالات."
+        explanation: "Acute lymphoblastic leukaemia is the most common childhood cancer, unlike lung or colorectal cancers, which are rare in children.",
+        explanationAr: "ابيضاض الدم اللمفاوي الحاد هو أشيع سرطان في الطفولة، بخلاف سرطان الرئة أو القولون النادرين لدى الأطفال."
       },
       {
         id: "q-L11-030-02",
@@ -7330,8 +7330,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "خلال ساعة واحدة"
         ],
         correctIndex: 3,
-        explanation: "Delay increases mortality.",
-        explanationAr: "التأخير يزيد الوفيات."
+        explanation: "Antibiotics must start within one hour for febrile neutropenia to prevent fatal infections, not within 24 hours, which risks delay.",
+        explanationAr: "يجب بدء المضادات الحيوية خلال ساعة لانخفاض العدلات مع حرارة لتجنب الالتهابات القاتلة، وليس خلال 24 ساعة مما قد يؤخر العلاج."
       },
       {
         id: "q-L11-030-03",
@@ -7350,8 +7350,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إرهاق خفيف"
         ],
         correctIndex: 0,
-        explanation: "Raised intracranial pressure causes morning symptoms.",
-        explanationAr: "ارتفاع الضغط داخل الجمجمة يسبب أعراضاً صباحية."
+        explanation: "Morning vomiting and headache suggest raised intracranial pressure from a brain tumour, not mild fatigue or a runny nose.",
+        explanationAr: "التقيؤ الصباحي والصداع يشيران لارتفاع الضغط داخل الجمجمة من ورم دماغي، وليس التعب الخفيف أو سيلان الأنف."
       },
       {
         id: "q-L11-030-04",
@@ -7370,8 +7370,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ارتفاع ضغط الدم"
         ],
         correctIndex: 1,
-        explanation: "All three blood lines fall.",
-        explanationAr: "تنخفض خطوط الدم الثلاثة."
+        explanation: "Myelosuppression reduces red cells, white cells, and platelets, causing anaemia, infection, and bleeding, not hair growth or weight gain.",
+        explanationAr: "تثبيط النقي يخفض الكريات الحمراء والبيضاء والصفائح، مسبباً فقر الدم والعدوى والنزف، وليس نمو الشعر أو زيادة الوزن."
       },
       {
         id: "q-L11-030-05",
@@ -7390,8 +7390,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إعتام عدسة العين"
         ],
         correctIndex: 2,
-        explanation: "Vincristine causes peripheral neuropathy.",
-        explanationAr: "الفينكريستين يسبب اعتلال أعصاب محيطية."
+        explanation: "Vincristine causes neurotoxicity like peripheral neuropathy, not cardiotoxicity, pulmonary fibrosis, or cataracts.",
+        explanationAr: "الفينكريستين يسبب اعتلال أعصاب محيطية، وليس سمية قلبية أو تليفاً رئوياً أو إعتاماً في العدسة."
       },
       {
         id: "q-L11-030-06",
@@ -7410,8 +7410,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "حالة طارئة تتطلب تدخلاً فورياً"
         ],
         correctIndex: 3,
-        explanation: "It can cause severe tissue necrosis.",
-        explanationAr: "قد يسبب تنخراً نسيجياً شديداً."
+        explanation: "Extravasation of a vesicant drug is an emergency needing immediate action to prevent severe tissue necrosis, not a cosmetic issue.",
+        explanationAr: "تسرب دواء مخرّش للأنسجة حالة طارئة تتطلب تدخلاً فورياً لتجنب تنخر نسيجي شديد، وليست مشكلة تجميلية."
       },
       {
         id: "q-L11-030-07",
@@ -7430,8 +7430,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ألعاب مشتركة بدون تنظيف"
         ],
         correctIndex: 0,
-        explanation: "Hand hygiene is the single most effective measure.",
-        explanationAr: "نظافة اليدين أنجع إجراء منفرد."
+        explanation: "Hand hygiene prevents pathogen transmission, unlike flowers, crowds, or uncleaned toys, which increase infection risk.",
+        explanationAr: "نظافة اليدين تمنع نقل الممرضات، بخلاف الزهور أو الازدحام أو اللعب غير المعقمة التي تزيد خطر العدوى."
       },
       {
         id: "q-L11-030-08",
@@ -7450,8 +7450,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إذا طلب الطفل"
         ],
         correctIndex: 1,
-        explanation: "Prophylaxis controls chemotherapy nausea.",
-        explanationAr: "الوقاية تضبط الغثيان."
+        explanation: "Administering antiemetics before chemotherapy prevents nausea onset, unlike waiting until vomiting starts, which is less effective.",
+        explanationAr: "إعطاء مضادات الغثيان قبل الكيميائي يمنع بدء الغثيان، بخلاف الانتظار حتى البدء بالتقيؤ، الأقل فعالية."
       },
       {
         id: "q-L11-030-09",
@@ -7470,8 +7470,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إنه يقلل التكاليف"
         ],
         correctIndex: 2,
-        explanation: "Fertility preservation must be considered before treatment.",
-        explanationAr: "حفظ الخصوبة يجب أن يُنظر قبل العلاج."
+        explanation: "Early discussion allows fertility preservation options before treatment impacts fertility, unlike delaying, which limits choices.",
+        explanationAr: "المناقشة المبكرة تسمح بخيارات حفظ الخصوبة قبل تأثير العلاج، بخلاف التأخير الذي يحد الخيارات."
       },
       {
         id: "q-L11-030-10",
@@ -7490,8 +7490,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "أخذ المزارع وإعطاء المضادات الحيوية الوريدية خلال ساعة"
         ],
         correctIndex: 3,
-        explanation: "This is febrile neutropenia, an emergency.",
-        explanationAr: "هذا انخفاض عدلات مع حرارة، وهو طارئ."
+        explanation: "Febrile neutropenia requires urgent cultures and IV antibiotics within an hour to prevent sepsis, not observation or delay.",
+        explanationAr: "انخفاض العدلات مع حرارة يتطلب مزارع دم ومضادات وريدية خلال ساعة لمنع الإنتان، لا المراقبة أو التأخير."
       },
       {
         id: "q-L11-030-11",
@@ -7510,8 +7510,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "المضادات الحيوية وحدها"
         ],
         correctIndex: 0,
-        explanation: "Mucositis needs combined symptom control.",
-        explanationAr: "التهاب المخاط يحتاج ضبطاً مركباً للأعراض."
+        explanation: "Combined oral care, topical and systemic analgesia, and nutrition support manage mucositis, unlike antibiotics alone or stopping intake.",
+        explanationAr: "الرعاية الفموية والمسكنات الموضعية والعامة والدعم الغذائي تضبط التهاب الغشاء المخاطي، بخلاف المضادات وحدها أو وقف الأكل."
       },
       {
         id: "q-L11-030-12",
@@ -7530,8 +7530,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إنه يستثني العائلة"
         ],
         correctIndex: 1,
-        explanation: "Early integration improves quality of life.",
-        explanationAr: "الإدماج المبكر يحسن جودة الحياة."
+        explanation: "Early palliative care alongside curative treatment improves quality of life, unlike delaying until the final week or excluding family.",
+        explanationAr: "الإدماج المبكر للتلطيفية مع العلاج الشافي يحسن جودة الحياة، بخلاف التأخير أو استبعاد العائلة."
       }
     ]
   },
@@ -7561,8 +7561,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ساعتان"
         ],
         correctIndex: 3,
-        explanation: "Two hours is the modern fasting rule for clear fluids.",
-        explanationAr: "ساعتان هي قاعدة الصيام الحديثة للسوائل الصافية."
+        explanation: "Two hours is the modern fasting rule for clear fluids, balancing hydration against aspiration risk. Eight hours is outdated, increasing dehydration risk.",
+        explanationAr: "ساعتان هي قاعدة الصيام الحديثة للسوائل الصافية، تضمن الترطيب دون خطر الشفط. ثماني ساعات قديمة، تزيد خطر الجفاف."
       },
       {
         id: "q-L11-031-02",
@@ -7581,8 +7581,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "بح صوت"
         ],
         correctIndex: 0,
-        explanation: "Frequent swallowing may mean swallowing blood.",
-        explanationAr: "البلع المتكرر قد يعني بلع الدم."
+        explanation: "Frequent swallowing and vomiting fresh blood indicate bleeding post-tonsillectomy. Mild sore throat is normal, not a bleeding sign.",
+        explanationAr: "البلع المتكرر والتقيؤ الدموي الطازج يشيران لنزف بعد استئصال اللوزتين. ألم الحلق الخفيف طبيعي، ليس علامة نزف."
       },
       {
         id: "q-L11-031-03",
@@ -7601,8 +7601,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إمساك"
         ],
         correctIndex: 1,
-        explanation: "Non-bilious projectile vomiting is classic.",
-        explanationAr: "القيء النافوري غير الصفراوي نموذجي."
+        explanation: "Projectile non-bilious vomiting at 3 to 6 weeks is classic for pyloric stenosis. Bilious vomiting suggests bowel obstruction, not pyloric stenosis.",
+        explanationAr: "القيء النافوري غير الصفراوي بين 3 إلى 6 أسابيع نموذجي لتضيق البواب. القيء الصفراوي يشير لانسداد معوي، ليس تضيق البواب."
       },
       {
         id: "q-L11-031-04",
@@ -7621,8 +7621,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "كمادات الثلج"
         ],
         correctIndex: 2,
-        explanation: "Children lose heat quickly under anaesthesia.",
-        explanationAr: "الأطفال يفقدون الحرارة سريعاً."
+        explanation: "Active warming and covering prevent hypothermia post-anaesthesia, as children lose heat quickly. Cold fluids worsen heat loss.",
+        explanationAr: "التدفئة الفعالة والتغطية تمنع انخفاض الحرارة بعد التخدير، لأن الأطفال يفقدون الحرارة سريعاً. السوائل الباردة تزيد فقدان الحرارة."
       },
       {
         id: "q-L11-031-05",
@@ -7641,8 +7641,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "التسكين الذيلي أو النخاعي"
         ],
         correctIndex: 3,
-        explanation: "Regional analgesia can block bladder emptying.",
-        explanationAr: "التسكين الجهوي قد يعطل تفريغ المثانة."
+        explanation: "Caudal or spinal analgesia can block bladder emptying, causing urinary retention. Oral paracetamol does not affect bladder function.",
+        explanationAr: "التسكين النخاعي أو القطني قد يعطل تفريغ المثانة، مسبباً احتباس البول. الباراسيتامول الفموي لا يؤثر على وظيفة المثانة."
       },
       {
         id: "q-L11-031-06",
@@ -7661,8 +7661,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "البقاء لمدة 24 ساعة دائماً"
         ],
         correctIndex: 0,
-        explanation: "A responsible adult must supervise the child.",
-        explanationAr: "يجب أن يشرف بالغ مسؤول على الطفل."
+        explanation: "A responsible adult and transport are required for safe discharge after day case surgery. A taxi alone lacks supervision, risking complications.",
+        explanationAr: "يجب أن يشرف بالغ مسؤول على الطفل مع وسيلة نقل آمنة لخروج جراحة اليوم الواحد. سيارة الأجرة وحدها تفتقر للإشراف، مما يعرض للمضاعفات."
       },
       {
         id: "q-L11-031-07",
@@ -7681,8 +7681,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "النعاس بعد التخدير"
         ],
         correctIndex: 1,
-        explanation: "Fever with pain suggests infection.",
-        explanationAr: "الحرارة مع الألم توحي بعدوى."
+        explanation: "Rising fever and pain indicate possible infection, needing review. Mild tenderness is normal post-surgery.",
+        explanationAr: "ارتفاع الحرارة والألم يشيران لعدوى محتملة تحتاج مراجعة. الألم الخفيف طبيعي بعد الجراحة."
       },
       {
         id: "q-L11-031-08",
@@ -7701,8 +7701,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "لانه يقلل الألم"
         ],
         correctIndex: 2,
-        explanation: "Long fasting causes dehydration and distress.",
-        explanationAr: "الصيام الطويل يسبب جفافاً وضيقاً."
+        explanation: "Prolonged fasting risks dehydration and induction issues. It doesn't improve sleep, prevent infection, or reduce pain.",
+        explanationAr: "الصيام المطول يسبب جفافاً ومشاكل بالتخدير. لا يحسن النوم أو يمنع العدوى أو يقلل الألم."
       },
       {
         id: "q-L11-031-09",
@@ -7721,8 +7721,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إعادة الشرح (Teach-back) مع معلومات مكتوبة"
         ],
         correctIndex: 3,
-        explanation: "Demonstration confirms real understanding.",
-        explanationAr: "العرض العملي يؤكد الفهم الحقيقي."
+        explanation: "Teach-back ensures active understanding. Verbal explanations, leaflets, or calls alone may miss comprehension gaps.",
+        explanationAr: "الشرح العكسي يؤكد الفهم النشط. الشرح اللفظي أو المنشورات أو المكالمات وحدها قد تفوت فجوات الفهم."
       },
       {
         id: "q-L11-031-10",
@@ -7741,8 +7741,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "طمأنة الوالدين"
         ],
         correctIndex: 0,
-        explanation: "Post tonsillectomy bleeding can be massive.",
-        explanationAr: "نزف ما بعد اللوزتين قد يكون غزيراً."
+        explanation: "Fresh blood vomiting post-tonsillectomy signals severe bleeding. Urgent surgical help and resuscitation prep are critical.",
+        explanationAr: "التقيؤ الدموي بعد اللوزتين يشير لنزف شديد. المساعدة الجراحية العاجلة والاستعداد للإنعاش حاسمان."
       },
       {
         id: "q-L11-031-11",
@@ -7761,8 +7761,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الخروج من المستشفى"
         ],
         correctIndex: 1,
-        explanation: "Hypochloraemic alkalosis must be corrected first.",
-        explanationAr: "يجب تصحيح القلاء بنقص الكلور أولاً."
+        explanation: "Projectile non-bilious vomiting suggests gastric outlet obstruction; correct dehydration and electrolytes before surgery, not after.",
+        explanationAr: "القيء النافوري غير الصفراوي يشير لانسداد مخرج المعدة؛ صحّح الجفاف والكهارل قبل الجراحة لا بعدها."
       },
       {
         id: "q-L11-031-12",
@@ -7781,8 +7781,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "طفل أكل"
         ],
         correctIndex: 2,
-        explanation: "Drinking and voiding are discharge criteria.",
-        explanationAr: "الشرب والتبول معايير خروج."
+        explanation: "A child not drinking or urinating fails discharge criteria. Mild pain, eating, or play don't preclude discharge.",
+        explanationAr: "الطفل الذي لا يشرب أو يتبول لا يستوفي معايير الخروج. الألم الخفيف أو الأكل أو اللعب لا تمنع الخروج."
       }
     ]
   },
@@ -7812,8 +7812,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "مكتوب فقط"
         ],
         correctIndex: 0,
-        explanation: "Cognitive level limits sentence complexity.",
-        explanationAr: "المستوى المعرفي يحد من تعقيد الجملة."
+        explanation: "Short, concrete messages match toddlers' cognitive development; longer explanations overwhelm their limited attention and memory.",
+        explanationAr: "الرسائل القصيرة الملموسة تناسب النمو المعرفي لسن المشي؛ الشرح الطويل يربك انتباههم وذاكرتهم المحدودة."
       },
       {
         id: "q-L11-032-02",
@@ -7832,8 +7832,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ليس له تأثير"
         ],
         correctIndex: 1,
-        explanation: "Fear based compliance harms future care.",
-        explanationAr: "الطاعة بالخوف تضر الرعاية اللاحقة."
+        explanation: "Threats create fear-based compliance, damaging trust and future cooperation with healthcare providers.",
+        explanationAr: "التهديدات تخلق طاعة مبنية على الخوف، مما يضر الثقة والتعاون المستقبلي مع مقدمي الرعاية."
       },
       {
         id: "q-L11-032-03",
@@ -7852,8 +7852,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ليس شيئاً على الإطلاق"
         ],
         correctIndex: 2,
-        explanation: "Magical thinking leads to self blame.",
-        explanationAr: "التفكير السحري يؤدي للوم الذات."
+        explanation: "Preschoolers' magical thinking links illness to punishment, leading to unnecessary guilt and self-blame.",
+        explanationAr: "التفكير السحري لدى أطفال ما قبل المدرسة يربط المرض بالعقاب، مما يؤدي للذنب ولوم الذات."
       },
       {
         id: "q-L11-032-04",
@@ -7872,8 +7872,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "شرح الكيفية والسبب بعبارات بسيطة"
         ],
         correctIndex: 3,
-        explanation: "They understand cause and effect.",
-        explanationAr: "يفهمون السبب والنتيجة."
+        explanation: "School-age children grasp cause-and-effect relationships, so clear explanations empower understanding and cooperation.",
+        explanationAr: "أطفال سن المدرسة يفهمون العلاقة بين السبب والنتيجة، لذا التوضيح البسيط يعزز الفهم والتعاون."
       },
       {
         id: "q-L11-032-05",
@@ -7892,8 +7892,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "عدم إخباره بشيء عن السرية"
         ],
         correctIndex: 0,
-        explanation: "Respect and autonomy build engagement.",
-        explanationAr: "الاحترام والاستقلالية يبنيان المشاركة."
+        explanation: "Direct, private communication respects adolescents' need for autonomy, fostering trust and active engagement in care.",
+        explanationAr: "التواصل المباشر والخاص يحترم حاجة المراهق للاستقلالية، مما يعزز الثقة والمشاركة الفعالة في الرعاية."
       },
       {
         id: "q-L11-032-06",
@@ -7912,8 +7912,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "اختبار الذكاء"
         ],
         correctIndex: 1,
-        explanation: "Play is a child's language for processing.",
-        explanationAr: "اللعب لغة الطفل للمعالجة."
+        explanation: "Medical play allows children to express and process healthcare experiences through their natural language of play.",
+        explanationAr: "اللعب الطبي يسمح للأطفال بالتعبير عن تجارب الرعاية ومعالجتها من خلال لغتهم الطبيعية وهي اللعب."
       },
       {
         id: "q-L11-032-07",
@@ -7932,8 +7932,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "لاصق طبي"
         ],
         correctIndex: 2,
-        explanation: "Frightening words increase distress.",
-        explanationAr: "الكلمات المخيفة تزيد الضيق."
+        explanation: "'Needle' is scary and unnecessary; use 'special pen' instead. 'Medicine' is neutral, so less distressing.",
+        explanationAr: "«إبرة» مخيفة وغير ضرورية؛ استخدم «قلم خاص» بدلها. «دواء» محايدة، فهي أقل إزعاجاً."
       },
       {
         id: "q-L11-032-08",
@@ -7952,8 +7952,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "قبل الإجراء بقليل بكلمات بسيطة وصادقة"
         ],
         correctIndex: 3,
-        explanation: "Young children cannot wait long with anxiety.",
-        explanationAr: "الصغار لا يحتملون انتظاراً طويلاً بالقلق."
+        explanation: "Explaining briefly beforehand reduces anxiety. Days of waiting or no preparation increase distress.",
+        explanationAr: "الشرح المختصر مسبقاً يقلل القلق. الانتظار أياماً أو عدم التحضير يزيد الضيق."
       },
       {
         id: "q-L11-032-09",
@@ -7972,8 +7972,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "سؤال الوالد فقط"
         ],
         correctIndex: 0,
-        explanation: "Teach-back reveals misunderstanding.",
-        explanationAr: "الشرح العكسي يكشف سوء الفهم."
+        explanation: "Asking the child to explain confirms understanding. Just asking 'Do you understand?' may get automatic 'yes'.",
+        explanationAr: "طلب الشرح من الطفل يؤكد الفهم. سؤال «هل فهمت؟» قد يعطي «نعم» تلقائية."
       },
       {
         id: "q-L11-032-10",
@@ -7992,8 +7992,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إخبارها بأن تكون عاقلة"
         ],
         correctIndex: 1,
-        explanation: "Correcting magical self blame reduces distress.",
-        explanationAr: "تصحيح لوم الذات السحري يقلل الضيق."
+        explanation: "Correcting self-blame reduces distress. Agreeing or ignoring reinforces harmful beliefs.",
+        explanationAr: "تصحيح لوم الذات يقلل الضيق. الموافقة أو التجاهل يعززان معتقدات مؤذية."
       },
       {
         id: "q-L11-032-11",
@@ -8012,8 +8012,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تخطي تغيير الضماد لأجل غير مسمى"
         ],
         correctIndex: 2,
-        explanation: "Autonomy negotiation preserves dignity and care.",
-        explanationAr: "التفاوض على الاستقلالية يحفظ الكرامة والرعاية."
+        explanation: "Negotiation respects autonomy and ensures care. Forcing or skipping harms dignity and health.",
+        explanationAr: "التفاوض يحترم الاستقلالية ويضمن الرعاية. الإجبار أو التجاوز يضر الكرامة والصحة."
       },
       {
         id: "q-L11-032-12",
@@ -8032,8 +8032,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "طلب وقت بمفردك مع المراهق"
         ],
         correctIndex: 3,
-        explanation: "Private time supports honest communication.",
-        explanationAr: "الوقت الخاص يدعم تواصلاً صادقاً."
+        explanation: "Private time allows honest answers. Accepting parental dominance or stopping consultation fails the adolescent.",
+        explanationAr: "الوقت الخاص يسمح بإجابات صادقة. قبول سيطرة الوالد أو إيقاف الاستشارة يخذل المراهق."
       }
     ]
   },
@@ -8063,8 +8063,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "للأطفال في سن المدرسة فقط"
         ],
         correctIndex: 1,
-        explanation: "Play is part of the care plan.",
-        explanationAr: "اللعب جزء من خطة الرعاية."
+        explanation: "Play supports development and healing, not just behaviour. It's integral to care, not optional.",
+        explanationAr: "يدعم اللعب النمو والشفاء، ليس السلوك فقط. هو جزء أساسي من الرعاية، ليس اختيارياً."
       },
       {
         id: "q-L11-033-02",
@@ -8083,8 +8083,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "مطلوب للسيطرة على العدوى"
         ],
         correctIndex: 2,
-        explanation: "Play is a right and a therapeutic tool.",
-        explanationAr: "اللعب حق وأداة علاجية."
+        explanation: "Withholding play denies a right and therapeutic benefit. Nurses must advocate for consistent access.",
+        explanationAr: "حرمان اللعب ينكر حقاً وفائدة علاجية. يجب على الممرضين الدفاع عن الوصول المستمر."
       },
       {
         id: "q-L11-033-03",
@@ -8103,8 +8103,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "معدات حقيقية أو ألعاب واستكشاف بقيادة الطفل"
         ],
         correctIndex: 3,
-        explanation: "The child leads the play to process experience.",
-        explanationAr: "الطفل يقود اللعب لمعالجة الخبرة."
+        explanation: "Child-led exploration with equipment helps process medical experiences. Staff direction limits therapeutic value.",
+        explanationAr: "استكشاف الطفل بقيادة ذاتية باستخدام الأدوات يساعد في معالجة التجارب الطبية. توجيه الطاقم يحد من القيمة العلاجية."
       },
       {
         id: "q-L11-033-04",
@@ -8123,8 +8123,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "أقلام التلوين"
         ],
         correctIndex: 0,
-        explanation: "These are hard to clean and carry risk.",
-        explanationAr: "هذه يصعب تنظيفها وتحمل خطراً."
+        explanation: "Latex and soft toys harbour pathogens. Plastic toys, books, and crayons are safer and cleanable.",
+        explanationAr: "تحمل البالونات اللاتكسية والدمى الناعمة ممرضات. الألعاب البلاستيكية والكتب والأقلام أكثر أماناً وقابلة للتنظيف."
       },
       {
         id: "q-L11-033-05",
@@ -8143,8 +8143,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إشراف مستمر"
         ],
         correctIndex: 1,
-        explanation: "Adolescent development needs autonomy and peer contact.",
-        explanationAr: "نمو المراهق يحتاج استقلالية وتواصلاً مع الأقران."
+        explanation: "Non-childish spaces foster autonomy. Privacy and peer interaction support adolescent emotional needs.",
+        explanationAr: "الفضاءات غير الطفولية تعزز الاستقلالية. الخصوصية والتواصل مع الأقران يدعمان احتياجات المراهق العاطفية."
       },
       {
         id: "q-L11-033-06",
@@ -8163,8 +8163,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "التثبيت بهدوء"
         ],
         correctIndex: 2,
-        explanation: "Practice reduces fear and improves cooperation.",
-        explanationAr: "التمرين يقلل الخوف ويحسن التعاون."
+        explanation: "Practising on a doll with safe tools familiarises procedures. Promises or restraint increase anxiety.",
+        explanationAr: "التمرين على دمية بأدوات آمنة يعرّف الطفل بالإجراء. الوعود أو التقييد يزيدان القلق."
       },
       {
         id: "q-L11-033-07",
@@ -8183,8 +8183,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "يُستخدم لإعادة التمثيل واستعادة السيطرة"
         ],
         correctIndex: 3,
-        explanation: "Replay helps the child process the event.",
-        explanationAr: "إعادة التمثيل تساعد الطفل على المعالجة."
+        explanation: "Replay helps the child process the event, while stopping or ignoring play denies this therapeutic outlet.",
+        explanationAr: "إعادة التمثيل تساعد الطفل على معالجة الحدث، بينما يمنع التوقف أو التجاهل هذه الوسيلة العلاجية."
       },
       {
         id: "q-L11-033-08",
@@ -8203,8 +8203,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "اللعب بالسيارات"
         ],
         correctIndex: 0,
-        explanation: "Repeated themes may signal distress.",
-        explanationAr: "الموضوعات المتكررة قد تدل على ضيق."
+        explanation: "Persistent themes of fear or aggression may signal distress, unlike neutral play themes which are developmentally typical.",
+        explanationAr: "الموضوعات المستمرة للخوف أو العدوان قد تدل على ضيق، على عكس مواضيع اللعب المحايدة الطبيعية نموياً."
       },
       {
         id: "q-L11-033-09",
@@ -8223,8 +8223,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "لا يوجد لعب"
         ],
         correctIndex: 1,
-        explanation: "Infection control shapes the play plan.",
-        explanationAr: "مكافحة العدوى تحدد خطة اللعب."
+        explanation: "Washable items brought to the room allow safe play in isolation, as infection control restricts shared or group activities.",
+        explanationAr: "الأدوات القابلة للغسل التي تجلب للغرفة تسمح باللعب الآمن في العزل، حيث تقيد مكافحة العدوى الأنشطة المشتركة أو الجماعية."
       },
       {
         id: "q-L11-033-10",
@@ -8243,8 +8243,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "المهدئ في كل مرة"
         ],
         correctIndex: 2,
-        explanation: "Preparation and distraction reduce distress.",
-        explanationAr: "التحضير والتشتيت يقللان الضيق."
+        explanation: "Play preparation and distraction reduce distress during procedures, rather than holding the child down, which adds trauma without addressing the fear.",
+        explanationAr: "التحضير باللعب والتشتيت يقللان الضيق أثناء الإجراءات، بدل تثبيت الطفل بالقوة الذي يضيف صدمة دون معالجة الخوف."
       },
       {
         id: "q-L11-033-11",
@@ -8263,8 +8263,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الخوف الذي يحتاج إلى استكشاف ولعب لطيف"
         ],
         correctIndex: 3,
-        explanation: "Avoidance in play reveals fear.",
-        explanationAr: "التجنب في اللعب يكشف الخوف."
+        explanation: "Avoidance of the cannulated doll reveals fear needing exploration through gentle play, not discipline or dismissal as unimportant.",
+        explanationAr: "تجنب الدمية بالقسطرة يكشف خوفاً يحتاج للاستكشاف عبر اللعب اللطيف، لا للتأديب أو اعتباره غير مهم."
       },
       {
         id: "q-L11-033-12",
@@ -8283,8 +8283,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "يستبدل اللعب"
         ],
         correctIndex: 0,
-        explanation: "Normal activity supports coping and development.",
-        explanationAr: "النشاط الطبيعي يدعم التكيف والنمو."
+        explanation: "Continuing schoolwork maintains identity and normal life routines, supporting coping and development beyond mere time-filling.",
+        explanationAr: "استمرار الدراسة يحافظ على الهوية والروتين الطبيعي، ويدعم التكيف والنمو وليس فقط ملء الوقت."
       }
     ]
   },
@@ -8314,8 +8314,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "في المستشفى فقط"
         ],
         correctIndex: 2,
-        explanation: "It runs alongside other treatment.",
-        explanationAr: "تسير مع العلاج الآخر."
+        explanation: "It begins at diagnosis to support families early, not just end-stage. 'Only in hospital' limits access.",
+        explanationAr: "تبدأ مع التشخيص لدعم الأسر مبكراً، ليس فقط في المرحلة النهائية. 'فقط في المستشفى' يحد الوصول."
       },
       {
         id: "q-L11-034-02",
@@ -8334,8 +8334,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الراحة جودة الحياة"
         ],
         correctIndex: 3,
-        explanation: "Comfort guides every decision.",
-        explanationAr: "الراحة توجه كل قرار."
+        explanation: "Comfort guides every decision, not life prolongation. 'Reducing costs' is not a primary goal.",
+        explanationAr: "الراحة توجه كل قرار، ليس إطالة الحياة. 'تقليل التكاليف' ليس هدفاً أساسياً."
       },
       {
         id: "q-L11-034-03",
@@ -8354,8 +8354,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تجاهلها"
         ],
         correctIndex: 0,
-        explanation: "Suction distresses the child and does not help.",
-        explanationAr: "الشفط يزعج الطفل ولا يفيد."
+        explanation: "Repositioning and medication ease breathing without distress. Repeated deep suction distresses the child and rarely clears pooled secretions.",
+        explanationAr: "تغيير الوضعية والأدوية يسهلان التنفس دون إزعاج. الشفط العميق المتكرر يزعج الطفل ونادراً ما يزيل الإفرازات المتجمعة."
       },
       {
         id: "q-L11-034-04",
@@ -8374,8 +8374,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "اترك الطفل يخمن"
         ],
         correctIndex: 1,
-        explanation: "Honesty at the child's own level preserves trust and prevents fear.",
-        explanationAr: "الصدق بمستوى الطفل يحفظ الثقة ويمنع الخوف."
+        explanation: "Honesty at the child's level preserves trust and prevents fear. False promises or avoidance harm.",
+        explanationAr: "الصدق بمستوى الطفل يحفظ الثقة ويمنع الخوف. الوعود الكاذبة أو التجنب يضران."
       },
       {
         id: "q-L11-034-05",
@@ -8394,8 +8394,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "العقاب على الأسئلة"
         ],
         correctIndex: 2,
-        explanation: "Siblings grieve too and need inclusion.",
-        explanationAr: "الأشقاء يحزنون أيضاً ويحتاجون الإشراك."
+        explanation: "Siblings grieve too and need inclusion. Exclusion or punishment increases distress.",
+        explanationAr: "الأشقاء يحزنون أيضاً ويحتاجون الإشراك. الاستبعاد أو العقاب يزيد الضيق."
       },
       {
         id: "q-L11-034-06",
@@ -8414,8 +8414,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "يوفر شيئاً للتمسك به بعد الموت"
         ],
         correctIndex: 3,
-        explanation: "Objects and images support grieving.",
-        explanationAr: "الأشياء والصور تدعم الحزن."
+        explanation: "Objects and images support grieving by providing lasting memories. They don't replace support.",
+        explanationAr: "الأشياء والصور تدعم الحزن بتوفير ذكريات دائمة. لا تحل محل الدعم."
       },
       {
         id: "q-L11-034-07",
@@ -8434,8 +8434,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الألم فقط"
         ],
         correctIndex: 0,
-        explanation: "Preparation reduces fear at the end.",
-        explanationAr: "التحضير يقلل الخوف في النهاية."
+        explanation: "Parents need realistic expectations to prepare emotionally; incorrect options like 'sudden recovery' offer false hope, increasing distress.",
+        explanationAr: "يحتاج الوالدان لتوقعات واقعية للاستعداد عاطفياً؛ الخيارات الخاطئة مثل 'الشفاء المفاجئ' تعطي أملاً زائفاً يزيد الضيق."
       },
       {
         id: "q-L11-034-08",
@@ -8454,8 +8454,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "لا أحد"
         ],
         correctIndex: 1,
-        explanation: "Bereavement support is part of care.",
-        explanationAr: "دعم الفقد جزء من الرعاية."
+        explanation: "Bereavement services are integral to holistic care, ensuring families receive ongoing support; other options neglect this critical need.",
+        explanationAr: "خدمات الفقد جزء من الرعاية الشاملة، تضمن دعم الأسر المستمر؛ الخيارات الأخرى تهمل هذه الحاجة الحرجة."
       },
       {
         id: "q-L11-034-09",
@@ -8474,8 +8474,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ضغط الدم"
         ],
         correctIndex: 2,
-        explanation: "Doses are titrated to comfort, not to a limit.",
-        explanationAr: "تُعاير الجرعات للراحة لا لحد ثابت."
+        explanation: "Titration focuses on symptom control and comfort, not rigid limits, ensuring individualised care; fixed doses may cause under/overtreatment.",
+        explanationAr: "تركز المعايرة على التحكم بالأعراض والراحة، لا على حدود صارمة، تضمن رعاية فردية؛ الجرعات الثابتة قد تسبب نقص/إفراط العلاج."
       },
       {
         id: "q-L11-034-10",
@@ -8494,8 +8494,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "استكشاف مخاوف العائلة وأسئلة الطفل الخاصة قبل اتخاذ القرار"
         ],
         correctIndex: 3,
-        explanation: "Sensitive negotiation protects trust with the whole family.",
-        explanationAr: "التفاوض الحساس يحمي الثقة مع الأسرة."
+        explanation: "Exploring concerns balances truth-telling with family dynamics, preserving trust; immediate disclosure or agreement without discussion risks harm.",
+        explanationAr: "استكشاف المخاوف يوازن بين قول الحقيقة وديناميكيات الأسرة، يحافظ على الثقة؛ الإفصاح الفوري أو الموافقة دون نقاش يخاطر بالضرر."
       },
       {
         id: "q-L11-034-11",
@@ -8514,8 +8514,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الطمأنة وحدها"
         ],
         correctIndex: 0,
-        explanation: "Breathlessness needs combined measures.",
-        explanationAr: "ضيق النفس يحتاج تدابير مركبة."
+        explanation: "Multimodal management addresses physiological and psychological distress; single interventions like sedation alone may inadequately relieve symptoms.",
+        explanationAr: "التدبير متعدد الوسائط يعالج الضيق الجسدي والنفسي؛ التدخلات الفردية مثل التهدئة وحدها قد لا تخفف الأعراض بشكل كافٍ."
       },
       {
         id: "q-L11-034-12",
@@ -8534,8 +8534,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "لوم الفريق"
         ],
         correctIndex: 1,
-        explanation: "Debriefing helps staff process and continue safely.",
-        explanationAr: "المراجعة تساعد الطاقم على المعالجة والاستمرار."
+        explanation: "Structured debriefing allows staff to process emotions and ensure safe practice; ignoring or rushing compromises care quality and staff well-being.",
+        explanationAr: "المراجعة المنظمة تسمح للطاقم بمعالجة المشاعر وضمان الممارسة الآمنة؛ التجاهل أو التسرع يهدد جودة الرعاية ورفاهية الطاقم."
       }
     ]
   },
@@ -8565,8 +8565,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الهندسة والتشريع مع التعليم"
         ],
         correctIndex: 3,
-        explanation: "Product and environment design protect everyone.",
-        explanationAr: "تصميم المنتج والبيئة يحمي الجميع."
+        explanation: "Engineering and legislation create safer environments and products, while education alone relies on individual behaviour, which can be inconsistent.",
+        explanationAr: "الهندسة والتشريعات تخلق بيئات ومنتجات أكثر أمانًا، بينما يعتمد التعليم وحده على السلوك الفردي، والذي قد يكون غير متسق."
       },
       {
         id: "q-L11-035-02",
@@ -8585,8 +8585,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إصابة رياضية"
         ],
         correctIndex: 0,
-        explanation: "Soft bedding and falls from heights are key risks.",
-        explanationAr: "الفراش الطري والسقوط من ارتفاع مخاطر أساسية."
+        explanation: "Suffocation from soft bedding and falls from heights are the primary risks in infancy, not road traffic or sports injuries.",
+        explanationAr: "الاختناق من الفراش الطري والسقوط من الارتفاعات هي المخاطر الأساسية في الرضاعة، وليس حوادث الطرق أو إصابات الرياضة."
       },
       {
         id: "q-L11-035-03",
@@ -8605,8 +8605,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "التخزين في خزانة منخفضة"
         ],
         correctIndex: 1,
-        explanation: "Physical barriers work when supervision fails.",
-        explanationAr: "الحواجز المادية تعمل عند فشل الإشراف."
+        explanation: "Locked storage out of reach provides a physical barrier, whereas telling the child not to touch or storing medicines in accessible places relies on supervision.",
+        explanationAr: "التخزين المغلق بعيدًا عن متناول اليد يوفر حاجزًا ماديًا، بينما الاعتماد على إخبار الطفل بعدم اللمس أو تخزين الأدوية في أماكن يمكن الوصول إليها يعتمد على الإشراف."
       },
       {
         id: "q-L11-035-04",
@@ -8625,8 +8625,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "في سرير الكبار مع الوالدين"
         ],
         correctIndex: 2,
-        explanation: "Back sleeping reduces sudden infant death risk.",
-        explanationAr: "النوم على الظهر يقلل خطر الموت المفاجئ."
+        explanation: "Sleeping on the back on a firm surface without soft items reduces the risk of sudden infant death, unlike other positions that may increase risks.",
+        explanationAr: "النوم على الظهر على سطح صلب بدون أغراض طرية يقلل خطر الموت المفاجئ للرضيع، على عكس الأوضاع الأخرى التي قد تزيد المخاطر."
       },
       {
         id: "q-L11-035-05",
@@ -8645,8 +8645,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "محددات النوافذ"
         ],
         correctIndex: 3,
-        explanation: "Restrictors physically limit opening.",
-        explanationAr: "المحددات تحد من الفتح مادياً."
+        explanation: "Window restrictors physically limit how far a window can open, preventing falls, whereas open windows or beds near windows increase the risk.",
+        explanationAr: "محددات النوافذ تحد من مدى فتح النافذة ماديًا، مما يمنع السقوط، بينما النوافذ المفتوحة أو الأسرة قرب النوافذ تزيد الخطر."
       },
       {
         id: "q-L11-035-06",
@@ -8665,8 +8665,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "بواسطة الطفل"
         ],
         correctIndex: 0,
-        explanation: "A thermostatic valve and checking prevent scalds.",
-        explanationAr: "الصمام الحراري والفحص يمنعان الحروق."
+        explanation: "Checking bath water temperature with an elbow or thermometer before bathing prevents scalds, unlike checking by hand after the child enters or not checking at all.",
+        explanationAr: "فحص حرارة ماء الحمام بالمرفق أو مقياس الحرارة قبل الاستحمام يمنع الحروق، على عكس الفحص باليد بعد دخول الطفل أو عدم الفحص إطلاقًا."
       },
       {
         id: "q-L11-035-07",
@@ -8685,8 +8685,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "لا فرق"
         ],
         correctIndex: 1,
-        explanation: "Young drivers and passengers face the highest risk.",
-        explanationAr: "السائقون والركاب الشباب أعلى خطراً."
+        explanation: "Adolescents face higher risks due to inexperience and risk-taking, unlike younger children who are less exposed to traffic.",
+        explanationAr: "يواجه المراهقون مخاطر أعلى بسبب قلة الخبرة والميل للمغامرة، على عكس الأطفال الأصغر سناً الأقل تعرضاً للمرور."
       },
       {
         id: "q-L11-035-08",
@@ -8705,8 +8705,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إنه مكلف للغاية"
         ],
         correctIndex: 2,
-        explanation: "Knowledge does not always change action.",
-        explanationAr: "المعرفة لا تغير الفعل دائماً."
+        explanation: "Behaviour changes require specific, repeated advice and environmental design, not just knowledge, to effectively prevent injuries.",
+        explanationAr: "تتطلب تغييرات السلوك نصائح محددة ومتكررة وتصميم بيئي، وليس المعرفة فقط، لمنع الإصابات بفعالية."
       },
       {
         id: "q-L11-035-09",
@@ -8725,8 +8725,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إصابة لا تتناسب مع المرحلة النمائية"
         ],
         correctIndex: 3,
-        explanation: "Developmental mismatch raises concern.",
-        explanationAr: "عدم ملاءمة المرحلة يثير القلق."
+        explanation: "An injury inconsistent with a child's developmental stage raises concern, unlike typical injuries from age-appropriate activities.",
+        explanationAr: "تثير الإصابة غير المتسقة مع المرحلة النمائية للطفل القلق، على عكس الإصابات النموذجية من أنشطة مناسبة للعمر."
       },
       {
         id: "q-L11-035-10",
@@ -8745,8 +8745,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تجاهل الأمر"
         ],
         correctIndex: 0,
-        explanation: "Practical support prevents injury.",
-        explanationAr: "الدعم العملي يمنع الإصابة."
+        explanation: "Offering practical help and local schemes addresses the issue directly, unlike unsafe advice or ignoring the problem.",
+        explanationAr: "تقديم المساعدة العملية والبرامج المحلية يعالج المشكلة مباشرة، على عكس النصائح غير الآمنة أو تجاهل المشكلة."
       },
       {
         id: "q-L11-035-11",
@@ -8765,8 +8765,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تجاهل السبب"
         ],
         correctIndex: 1,
-        explanation: "Blame reduces honesty and future safety.",
-        explanationAr: "اللوم يقلل الصدق والسلامة اللاحقة."
+        explanation: "Teaching without blame encourages honesty and future safety, while scolding reduces trust and openness.",
+        explanationAr: "التعليم دون لوم يشجع الصدق والسلامة المستقبلية، بينما يقلل التوبيخ الثقة والانفتاح."
       },
       {
         id: "q-L11-035-12",
@@ -8785,8 +8785,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "مكالمة هاتفية"
         ],
         correctIndex: 2,
-        explanation: "Barriers plus supervision are most effective.",
-        explanationAr: "الحواجز مع الإشراف أنجع."
+        explanation: "Fencing, emptying buckets, and constant supervision are most effective, unlike lessons or signs alone, which are insufficient.",
+        explanationAr: "الحواجز وإفراغ الدلاء والإشراف المستمر أنجع، على عكس الدروس أو العلامات وحدها، غير الكافية."
       }
     ]
   },
@@ -8816,8 +8816,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ارتعاش ذراع واحدة"
         ],
         correctIndex: 0,
-        explanation: "Absence seizures are brief staring spells.",
-        explanationAr: "تشنجات الغياب تحليق قصير."
+        explanation: "Brief staring with loss of awareness is correct as absence seizures involve sudden, short lapses in attention, unlike tonic stiffening or jerking movements.",
+        explanationAr: "التحديق القصير مع فقدان الوعي صحيح لأن تشنجات الغياب تتضمن فترات قصيرة مفاجئة من فقدان الانتباه، على عكس التصلب التوتري أو الحركات الارتجاجية."
       },
       {
         id: "q-L11-036-02",
@@ -8836,8 +8836,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إعطاء دواء فموي"
         ],
         correctIndex: 1,
-        explanation: "Protect the head, do not restrain, and time the seizure from onset.",
-        explanationAr: "احمِ الرأس ولا تقيد الحركة واحسب مدة التشنج من بدايته."
+        explanation: "Protecting from injury and timing the seizure is vital; inserting objects risks choking, restraining causes harm, and oral medicine is ineffective during seizures.",
+        explanationAr: "حماية الطفل من الإصابة وحساب مدة التشنج أمر حيوي؛ إدخال أشياء في الفم يسبب الاختناق، وتقييد الحركة يسبب الأذى، والدواء الفموي غير فعال أثناء التشنج."
       },
       {
         id: "q-L11-036-03",
@@ -8856,8 +8856,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ساعة واحدة"
         ],
         correctIndex: 2,
-        explanation: "Rescue medication is due at five minutes of continuous seizure activity.",
-        explanationAr: "دواء الإنقاذ واجب عند خمس دقائق من استمرار التشنج."
+        explanation: "Rescue medicine is indicated after 5 minutes to stop prolonged seizures, not 30 seconds, 20 minutes, or 1 hour, as these times are incorrect thresholds.",
+        explanationAr: "دواء الإنقاذ يُعطى بعد 5 دقائق لوقف التشنجات المطولة، وليس 30 ثانية أو 20 دقيقة أو ساعة، لأن هذه الأوقات عتبات غير صحيحة."
       },
       {
         id: "q-L11-036-04",
@@ -8876,8 +8876,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الجرعات الفائتة"
         ],
         correctIndex: 3,
-        explanation: "Adherence is the main modifiable factor.",
-        explanationAr: "الالتزام العامل القابل للتعديل الأساسي."
+        explanation: "Missed doses are the commonest cause as non-adherence reduces seizure control, unlike weather, diet, or exercise, which are less directly linked.",
+        explanationAr: "تفويت الجرعات هو الأشيع لأن عدم الالتزام يقلل من السيطرة على التشنجات، على عكس الطقس أو الحمية أو التمارين، والتي ترتبط بشكل أقل مباشرة."
       },
       {
         id: "q-L11-036-05",
@@ -8896,8 +8896,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "مشاهدة التلفزيون"
         ],
         correctIndex: 0,
-        explanation: "Seizures in water can be fatal.",
-        explanationAr: "التشنج في الماء قد يكون قاتلاً."
+        explanation: "Swimming unsupervised needs most caution as seizures in water risk drowning, unlike reading, walking, or watching TV, which are safer activities.",
+        explanationAr: "السباحة دون إشراف تحتاج أكبر حذر لأن التشنج في الماء قد يسبب الغرق، على عكس القراءة أو المشي أو مشاهدة التلفاز، وهي أنشطة أكثر أمانًا."
       },
       {
         id: "q-L11-036-06",
@@ -8916,8 +8916,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "بدون رحلات مدرسية"
         ],
         correctIndex: 1,
-        explanation: "The plan must be practical and known to staff.",
-        explanationAr: "الخطة يجب أن تكون عملية ومعروفة للطاقم."
+        explanation: "The plan must include rescue medicine details and ambulance criteria, not just diagnosis, as staff need practical guidance for emergency response.",
+        explanationAr: "الخطة يجب أن تشمل تفاصيل دواء الإنقاذ ومعايير الاتصال بالإسعاف، وليس التشخيص فقط، لأن الطاقم يحتاج إرشادات عملية للاستجابة الطارئة."
       },
       {
         id: "q-L11-036-07",
@@ -8936,8 +8936,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "يبتلع فموياً مع الماء"
         ],
         correctIndex: 2,
-        explanation: "Buccal route works when the child is convulsing.",
-        explanationAr: "المسار الشدقي يعمل أثناء التشنج."
+        explanation: "The buccal route is absorbed through the cheek mucosa into the bloodstream, avoiding the need for swallowing or intravenous access during seizures.",
+        explanationAr: "يُمتص الدواء الشدقي عبر الغشاء المخاطي للخد إلى الدم، دون الحاجة للبلع أو الوريد أثناء التشنج."
       },
       {
         id: "q-L11-036-08",
@@ -8956,8 +8956,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تخطيط الدماغ الكهربائي (EEG)"
         ],
         correctIndex: 3,
-        explanation: "A normal EEG does not exclude epilepsy.",
-        explanationAr: "تخطيط طبيعي لا ينفي الصرع."
+        explanation: "EEG supports diagnosis by detecting abnormal brain activity but cannot replace clinical history, as normal results do not rule out epilepsy.",
+        explanationAr: "تخطيط كهربية الدماغ يدعم التشخيص بكشف نشاط دماغي غير طبيعي لكنه لا يغني عن التاريخ السريري، لأن النتائج الطبيعية لا تستبعد الصرع."
       },
       {
         id: "q-L11-036-09",
@@ -8976,8 +8976,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الرياضة الفردية مسموحة فقط"
         ],
         correctIndex: 0,
-        explanation: "Inclusion with sensible precautions is the aim.",
-        explanationAr: "الإشراك باحتياطات معقولة هو الهدف."
+        explanation: "Most children with epilepsy can safely participate in sports with precautions to manage risks, promoting inclusion and well-being.",
+        explanationAr: "معظم الأطفال المصابين بالصرع يمكنهم المشاركة في الرياضة باحتياطات لإدارة المخاطر، مما يعزز الإشراك والرفاهية."
       },
       {
         id: "q-L11-036-10",
@@ -8996,8 +8996,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تقييد الطفل"
         ],
         correctIndex: 1,
-        explanation: "Prolonged seizures need rescue medicine and help.",
-        explanationAr: "التشنج المطول يحتاج دواء إنقاذ ومساعدة."
+        explanation: "Prolonged seizures require immediate rescue medication to stop the seizure and emergency services to prevent complications.",
+        explanationAr: "التشنج المطول يتطلب دواء إنقاذ فوري لإيقافه واستدعاء الطوارئ لمنع المضاعفات."
       },
       {
         id: "q-L11-036-11",
@@ -9016,8 +9016,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إخباره بالكذب بشأن ذلك"
         ],
         correctIndex: 2,
-        explanation: "Local law sets a seizure free period before licensing.",
-        explanationAr: "القانون المحلي يحدد مدة خالٍ من التشنج قبل الرخصة."
+        explanation: "The nurse must explain the legal seizure-free period required before driving and review seizure control to ensure safety and compliance.",
+        explanationAr: "على الممرضة شرح المدة القانونية الخالية من التشنج المطلوبة قبل القيادة ومراجعة التحكم بالتشنجات لضمان السلامة والالتزام."
       },
       {
         id: "q-L11-036-12",
@@ -9036,8 +9036,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "العينان مغمضتان، حركات غير متزامنة ولا ارتباك ما بعد النوبة"
         ],
         correctIndex: 3,
-        explanation: "These features suggest an alternative diagnosis.",
-        explanationAr: "هذه الموجودات توحي بتشخيص بديل."
+        explanation: "Closed eyes, asynchronous movements, and lack of post-ictal confusion suggest a non-epileptic event, indicating an alternative diagnosis.",
+        explanationAr: "إغلاق العينين، الحركات غير المتزامنة، وعدم وجود ارتباك بعد النوبة توحي بحدث غير صرعي، مما يشير إلى تشخيص بديل."
       }
     ]
   },
@@ -9067,8 +9067,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "منتجات الدم"
         ],
         correctIndex: 1,
-        explanation: "Food allergy dominates in childhood.",
-        explanationAr: "حساسية الطعام تغلب في الطفولة."
+        explanation: "Food is the commonest trigger in children, while insect stings are more typical in adults.",
+        explanationAr: "الطعام هو أشيع محرض عند الأطفال، بينما لسعات الحشرات أكثر شيوعًا عند البالغين."
       },
       {
         id: "q-L11-037-02",
@@ -9087,8 +9087,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الستيرويد الوريدي"
         ],
         correctIndex: 2,
-        explanation: "Adrenaline is the only first line drug.",
-        explanationAr: "الأدرينالين هو الدواء الأول الوحيد."
+        explanation: "Intramuscular adrenaline is the only first-line treatment, as antihistamines and steroids are adjuncts.",
+        explanationAr: "الأدرينالين العضلي هو العلاج الأول الوحيد، بينما مضادات الهيستامين والكورتيزون علاجات مساعدة."
       },
       {
         id: "q-L11-037-03",
@@ -9107,8 +9107,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الجانب الأمامي الوحشي للفخذ"
         ],
         correctIndex: 3,
-        explanation: "The thigh gives rapid absorption.",
-        explanationAr: "الفخذ يعطي امتصاصاً سريعاً."
+        explanation: "The mid-anterolateral thigh has a large muscle mass, so adrenaline is absorbed rapidly and reliably.",
+        explanationAr: "منتصف الفخذ الأمامي الوحشي ذو كتلة عضلية كبيرة، لذا يُمتص الأدرينالين بسرعة وموثوقية."
       },
       {
         id: "q-L11-037-04",
@@ -9127,8 +9127,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "0.5 مغم/كغ"
         ],
         correctIndex: 0,
-        explanation: "This is the standard dose.",
-        explanationAr: "هذه الجرعة المعيارية."
+        explanation: "0.01 mg/kg of 1 in 1000, up to the adult dose, is the paediatric intramuscular adrenaline dose.",
+        explanationAr: "0.01 ملغ/كغ من تركيز 1 في 1000، حتى جرعة البالغ، هي جرعة الأدرينالين العضلية للأطفال."
       },
       {
         id: "q-L11-037-05",
@@ -9147,8 +9147,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الرأس للأسفل فوق كرسي"
         ],
         correctIndex: 1,
-        explanation: "Sudden standing can cause fatal collapse.",
-        explanationAr: "الوقوف المفاجئ قد يسبب انهياراً قاتلاً."
+        explanation: "Flat with legs raised improves circulation, while standing risks hypotensive collapse.",
+        explanationAr: "الوضع مستلقيًا مع رفع الساقين يحسن الدورة الدموية، بينما الوقوف يخاطر بانهيار هبوط الضغط."
       },
       {
         id: "q-L11-037-06",
@@ -9167,8 +9167,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "24 ساعة فقط في حال سوء الحالة"
         ],
         correctIndex: 2,
-        explanation: "Biphasic reactions can occur later.",
-        explanationAr: "التفاعلات ثنائية الطور قد تحدث لاحقاً."
+        explanation: "Six hours of observation is needed as biphasic reactions can occur after initial recovery.",
+        explanationAr: "المراقبة ست ساعات لازمة لأن التفاعلات ثنائية الطور قد تحدث بعد التحسن الأولي."
       },
       {
         id: "q-L11-037-07",
@@ -9187,8 +9187,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "صوت أجش وصرير"
         ],
         correctIndex: 3,
-        explanation: "Hoarseness and stridor indicate laryngeal oedema.",
-        explanationAr: "البحة والصرير يدلان على وذمة حنجرية."
+        explanation: "Hoarseness and stridor indicate laryngeal oedema, a critical airway issue, while itchy skin and sneezing are less severe.",
+        explanationAr: "البحة والصرير يدلان على وذمة حنجرية، مشكلة تنفسية حرجة، بينما الحكة والعطس أقل خطورة."
       },
       {
         id: "q-L11-037-08",
@@ -9207,8 +9207,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الطفح الجلدي يعني مرضاً شديداً"
         ],
         correctIndex: 0,
-        explanation: "Absence of rash does not exclude anaphylaxis.",
-        explanationAr: "غياب الطفح لا ينفي التأق."
+        explanation: "Anaphylaxis can occur without a rash, so absence of rash does not exclude it, unlike the other options which are incorrect.",
+        explanationAr: "التأق قد يحدث بلا طفح، لذا غياب الطفح لا ينفيه، بعكس الخيارات الخاطئة الأخرى."
       },
       {
         id: "q-L11-037-09",
@@ -9227,8 +9227,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "معروفة لدى الطبيب فقط"
         ],
         correctIndex: 1,
-        explanation: "Schools and carers must know what to do.",
-        explanationAr: "المدرسة ومقدمو الرعاية يجب أن يعرفوا."
+        explanation: "Written plans shared with schools and rehearsed ensure carers know what to do, unlike verbal-only or home-kept plans.",
+        explanationAr: "الخطط المكتوبة والمشاركة مع المدرسة والتدريب تضمن معرفة مقدمي الرعاية، بعكس الشفهية أو المنزلية."
       },
       {
         id: "q-L11-037-10",
@@ -9247,8 +9247,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إعطاء سوائل فموية"
         ],
         correctIndex: 2,
-        explanation: "Collapse after exposure is anaphylaxis until proved otherwise.",
-        explanationAr: "الانهيار بعد التعرض تأق حتى يُثبت العكس."
+        explanation: "Collapse after exposure is anaphylaxis until proved otherwise, so immediate adrenaline is vital, not waiting or giving antihistamines.",
+        explanationAr: "الانهيار بعد التعرض تأق حتى يُثبت العكس، لذا الأدرينالين الفوري حيوي، لا الانتظار أو مضاد الهيستامين."
       },
       {
         id: "q-L11-037-11",
@@ -9267,8 +9267,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "نصح بفحص التواريخ بانتظام وحمل جهازين"
         ],
         correctIndex: 3,
-        explanation: "Out of date devices fail and two devices may be needed.",
-        explanationAr: "المنتهي يفشل وقد يُحتاج جهازان."
+        explanation: "Expired devices may deliver less adrenaline, and a second dose may be needed, so advise regular checks and carrying two, not relying on one.",
+        explanationAr: "المنتهي الصلاحية قد يعطي أدرينالين أقل، وقد تلزم جرعة ثانية، لذا ننصح بفحص التواريخ وحمل جهازين، لا الاعتماد على واحد."
       },
       {
         id: "q-L11-037-12",
@@ -9287,8 +9287,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تجنب جميع المطاعم"
         ],
         correctIndex: 0,
-        explanation: "Hidden ingredients and shared equipment cause reactions.",
-        explanationAr: "المكونات الخفية والمعدات المشتركة تسبب تفاعلات."
+        explanation: "Hidden ingredients and shared equipment cause reactions, so always ask about them, not assuming safety or avoiding all restaurants.",
+        explanationAr: "المكونات الخفية والمعدات المشتركة تسبب تفاعلات، لذا اسأل دائماً عنها، لا تفترض الأمان أو تتجنب المطاعم."
       }
     ]
   },
@@ -9318,8 +9318,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "عندما تسأل العائلة"
         ],
         correctIndex: 2,
-        explanation: "Home needs shape the whole plan.",
-        explanationAr: "احتياجات المنزل تحدد الخطة."
+        explanation: "Starting on admission ensures home needs shape the whole plan, not just the end. Later planning risks overlooking key details.",
+        explanationAr: "البدء عند الدخول يضمن أن احتياجات المنزل تحدد الخطة بالكامل، وليس النهاية فقط. التخطيط المتأخر يخاطر بإغفال تفاصيل مهمة."
       },
       {
         id: "q-L11-038-02",
@@ -9338,8 +9338,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الأدوية، علامات التحذير، ومن يجب الاتصال به"
         ],
         correctIndex: 3,
-        explanation: "These prevent harm at home.",
-        explanationAr: "هذه تمنع الضرر في المنزل."
+        explanation: "Medicines, warning signs, and contacts prevent harm at home. Other options like parking rules are irrelevant to immediate safety.",
+        explanationAr: "الأدوية، علامات التحذير، وجهات الاتصال تمنع الضرر في المنزل. الخيارات الأخرى مثل قواعد الوقوف غير ذات صلة بالسلامة الفورية."
       },
       {
         id: "q-L11-038-03",
@@ -9358,8 +9358,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تجنب المعلومات المكتوبة"
         ],
         correctIndex: 0,
-        explanation: "It reveals gaps before discharge.",
-        explanationAr: "يكشف الفجوات قبل الخروج."
+        explanation: "Teach-back confirms understanding by asking families to explain, revealing gaps before discharge. It's not a test but a safety check.",
+        explanationAr: "الشرح العكسي يؤكد الفهم بطلب شرح العائلات، ويكشف الفجوات قبل الخروج. ليس اختبارًا بل فحص للسلامة."
       },
       {
         id: "q-L11-038-04",
@@ -9378,8 +9378,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "طويلة جداً وشاملة"
         ],
         correctIndex: 1,
-        explanation: "Comprehension depends on language and literacy.",
-        explanationAr: "الفهم يعتمد على اللغة والقراءة."
+        explanation: "Plain language and the family's language ensure comprehension. Technical English or verbal-only info fails those with low literacy.",
+        explanationAr: "اللغة البسيطة ولغة العائلة تضمن الفهم. الإنجليزية التقنية أو المعلومات الشفهية فقط تفشل مع ضعاف القراءة."
       },
       {
         id: "q-L11-038-05",
@@ -9398,8 +9398,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الخروج على أي حال"
         ],
         correctIndex: 2,
-        explanation: "Ask about transport costs and refer to social work for practical help.",
-        explanationAr: "اسأل عن تكلفة المواصلات وأحل للخدمة الاجتماعية للمساعدة العملية."
+        explanation: "Asking about barriers and involving social work addresses practical issues. Ignoring transport costs or cancelling follow-up harms care continuity.",
+        explanationAr: "السؤال عن العوائق وإشراك الخدمة الاجتماعية يعالج المشاكل العملية. تجاهل تكلفة المواصلات أو إلغاء المتابعة يضر باستمرارية الرعاية."
       },
       {
         id: "q-L11-038-06",
@@ -9418,8 +9418,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "إجراء واحد أو إجراءان ذو أولوية متفق عليهما مع العائلة"
         ],
         correctIndex: 3,
-        explanation: "Focused goals are more likely to be achieved.",
-        explanationAr: "الأهداف المركزة أكثر قابلية للتحقيق."
+        explanation: "One or two priority actions agreed with the family are more achievable. Long lists or lectures overwhelm and reduce adherence.",
+        explanationAr: "إجراء أو إجراءان أولويان متفق عليهما مع العائلة أكثر قابلية للتحقيق. القوائم الطويلة أو المحاضرات تُربك وتقلل الالتزام."
       },
       {
         id: "q-L11-038-07",
@@ -9438,8 +9438,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "حيوان أليف"
         ],
         correctIndex: 0,
-        explanation: "Basic needs must be met for safe care.",
-        explanationAr: "الاحتياجات الأساسية شرط للرعاية الآمنة."
+        explanation: "Lack of heating or food directly endangers health, unlike busy parents or small flats, which are indirect risks.",
+        explanationAr: "نقص التدفئة أو الطعام يهدد الصحة مباشرة، بخلاف انشغال الوالدين أو المسكن الصغير، وهي مخاطر غير مباشرة."
       },
       {
         id: "q-L11-038-08",
@@ -9458,8 +9458,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "طفل مصاب بالزكام"
         ],
         correctIndex: 1,
-        explanation: "Repeat admissions signal high risk.",
-        explanationAr: "تكرار الدخول يعني خطراً عالياً."
+        explanation: "Repeat admissions show ongoing risk, needing follow-up, while minor falls, plasters, or colds are low-risk.",
+        explanationAr: "تكرار الدخول يدل على خطر مستمر، يتطلب متابعة، بينما السقوط البسيط أو الجبيرة أو الزكام مخاطر منخفضة."
       },
       {
         id: "q-L11-038-09",
@@ -9478,8 +9478,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "أبدًا في المستشفى"
         ],
         correctIndex: 2,
-        explanation: "Every contact is a chance to catch up.",
-        explanationAr: "كل تواصل فرصة للاستدراك."
+        explanation: "Checking at every contact ensures timely updates, so missed doses are caught up rather than discovered late.",
+        explanationAr: "الفحص في كل تواصل يضمن تحديثاً في الوقت المناسب، حتى تُستدرك الجرعات الفائتة بدل اكتشافها متأخراً."
       },
       {
         id: "q-L11-038-10",
@@ -9498,8 +9498,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "استخدام مترجم محترف، معلومات مكتوبة بلغتهم، والشرح العكسي"
         ],
         correctIndex: 3,
-        explanation: "Language barriers cause medication errors.",
-        explanationAr: "حواجز اللغة تسبب أخطاء دوائية."
+        explanation: "Professional interpreters and written materials prevent errors, unlike child translation or verbal-only instructions.",
+        explanationAr: "المترجمون المحترفون والمواد المكتوبة تمنع الأخطاء، بخلاف ترجمة الطفل أو التعليمات الشفهية فقط."
       },
       {
         id: "q-L11-038-11",
@@ -9518,8 +9518,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تجاهل الأمر"
         ],
         correctIndex: 0,
-        explanation: "Safe transport is part of safe discharge.",
-        explanationAr: "النقل الآمن جزء من الخروج الآمن."
+        explanation: "Arranging safe transport is essential for discharge safety, unlike ignoring it or advising unsafe practices.",
+        explanationAr: "ترتيب النقل الآمن ضروري لسلامة الخروج، بخلاف تجاهله أو نصح ممارسات غير آمنة."
       },
       {
         id: "q-L11-038-12",
@@ -9538,8 +9538,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "مكالمة هاتفية واحدة بعد شهر"
         ],
         correctIndex: 1,
-        explanation: "Shared written plans prevent gaps.",
-        explanationAr: "الخطط المكتوبة المشتركة تمنع الفجوات."
+        explanation: "Written plans shared with teams ensure consistent care, unlike verbal messages or single calls, which lack coordination.",
+        explanationAr: "الخطط المكتوبة المشتركة مع الفرق تضمن رعاية متسقة، بخلاف الرسائل الشفهية أو المكالمات الفردية، التي تفتقر للتنسيق."
       }
     ]
   },
@@ -9569,8 +9569,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ربط عدة مشكلات ببعضها وتحديد ما يسبب الضرر أولاً"
         ],
         correctIndex: 3,
-        explanation: "Real children present with combined problems.",
-        explanationAr: "الأطفال الحقيقيون يأتون بمشكلات مركبة."
+        explanation: "Correct option integrates multiple issues, prioritising harm. Treating one diagnosis ignores co-existing problems, risking incomplete care.",
+        explanationAr: "الخيار الصحيح يدمج مشكلات متعددة، يحدد الأولويات. معالجة تشخيص واحد تتجاهل المشكلات المصاحبة، تخاطر برعاية غير مكتملة."
       },
       {
         id: "q-L11-039-02",
@@ -9589,8 +9589,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "درجة الألم"
         ],
         correctIndex: 0,
-        explanation: "Airway, breathing and circulation come first.",
-        explanationAr: "المجرى والتنفس والدوران أولاً."
+        explanation: "ABCDE prioritises airway, breathing, circulation, disability, exposure. Other options lack immediate life-saving focus.",
+        explanationAr: "ABCDE يرتب الأولويات: المجرى، التنفس، الدوران، الوعي، الكشف. الخيارات الأخرى تفتقر للتركيز على إنقاذ الحياة الفوري."
       },
       {
         id: "q-L11-039-03",
@@ -9609,8 +9609,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Safety, balance, activity, rest (السلامة، التوازن، النشاط، الراحة)"
         ],
         correctIndex: 1,
-        explanation: "It structures clinical handover.",
-        explanationAr: "تبني التسليم الإكلينيكي."
+        explanation: "SBAR structures handover with situation, background, assessment, recommendation. Other options misrepresent its clinical communication purpose.",
+        explanationAr: "SBAR يبني التسليم بالوضع، الخلفية، التقييم، التوصية. الخيارات الأخرى تحرف غرضه في التواصل السريري."
       },
       {
         id: "q-L11-039-04",
@@ -9629,8 +9629,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "وظيفة الوالد"
         ],
         correctIndex: 2,
-        explanation: "Doses and decisions depend on weight.",
-        explanationAr: "الجرعات والقرارات تعتمد على الوزن."
+        explanation: "Weight, allergies, access are critical for safe dosing. Other details like favourite food or school name are irrelevant to immediate care.",
+        explanationAr: "الوزن والحساسية والمنفذ الوعائي حاسمة للجرعات الآمنة. التفاصيل الأخرى مثل الطعام المفضل أو اسم المدرسة غير ذات صلة بالرعاية الفورية."
       },
       {
         id: "q-L11-039-05",
@@ -9649,8 +9649,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "أن الصدمة كانت موجودة"
         ],
         correctIndex: 3,
-        explanation: "Response to treatment supports the diagnosis.",
-        explanationAr: "الاستجابة للعلاج تدعم التشخيص."
+        explanation: "Improvement after a fluid bolus supports that shock was present; reassessment decides the next step. Assuming cure or no review is premature.",
+        explanationAr: "التحسن بعد بلعة السوائل يدعم وجود الصدمة؛ وإعادة التقييم تقرر الخطوة التالية. افتراض الشفاء أو عدم الحاجة للمراجعة سابق لأوانه."
       },
       {
         id: "q-L11-039-06",
@@ -9669,8 +9669,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "هل تناول الطفل طعاماً"
         ],
         correctIndex: 0,
-        explanation: "Threat and trend guide action.",
-        explanationAr: "التهديد والاتجاه يوجهان التصرف."
+        explanation: "Assessing airway, breathing, circulation and trend guides immediate action. Other questions lack urgency for abnormal findings.",
+        explanationAr: "تقييم المجرى، التنفس، الدوران، والاتجاه يوجه التصرف الفوري. الأسئلة الأخرى تفتقر إلى الإلحاح للموجودات غير الطبيعية."
       },
       {
         id: "q-L11-039-07",
@@ -9689,8 +9689,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تعليق لزميل"
         ],
         correctIndex: 1,
-        explanation: "Clear requests get clear responses.",
-        explanationAr: "الطلبات الواضحة تحصل على استجابات واضحة."
+        explanation: "Specific requests ensure immediate action, unlike notes or messages which may delay care. Clear communication is key.",
+        explanationAr: "الطلبات المحددة تضمن إجراءً فورياً، بخلاف الملاحظات أو الرسائل التي قد تؤخر الرعاية. التواصل الواضح أساسي."
       },
       {
         id: "q-L11-039-08",
@@ -9709,8 +9709,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "غير بحالة جيدة منذ الأمس"
         ],
         correctIndex: 2,
-        explanation: "A good summary conveys the story and status.",
-        explanationAr: "الملخص الجيد ينقل الحكاية والحالة."
+        explanation: "The correct summary highlights age, condition, and response to treatment, providing a clear clinical picture for action.",
+        explanationAr: "الملخص الصحيح يبرز العمر والحالة والاستجابة للعلاج، مما يوفر صورة سريرية واضحة للتصرف."
       },
       {
         id: "q-L11-039-09",
@@ -9729,8 +9729,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تدرك الممرضة التالية سبب تغير الخطة"
         ],
         correctIndex: 3,
-        explanation: "Reasoning supports continuity and safety.",
-        explanationAr: "الاستدلال يدعم الاستمرارية والسلامة."
+        explanation: "Documenting reasoning ensures the next nurse understands decisions, supporting safe and consistent care, not just legal compliance.",
+        explanationAr: "توثيق الاستدلال يضمن فهم الممرضة التالية للقرارات، مما يدعم الرعاية الآمنة والمتسقة، وليس الامتثال القانوني فقط."
       },
       {
         id: "q-L11-039-10",
@@ -9749,8 +9749,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تجاهل وضع المنزل"
         ],
         correctIndex: 0,
-        explanation: "Integrated plans prevent repeat presentations.",
-        explanationAr: "الخطط المتكاملة تمنع تكرار الحضور."
+        explanation: "Addressing all needs together prevents recurrence and ensures holistic care, unlike focusing solely on medical stability.",
+        explanationAr: "معالجة جميع الاحتياجات معاً تمنع التكرار وتضمن رعاية شاملة، بخلاف التركيز على الاستقرار الطبي فقط."
       },
       {
         id: "q-L11-039-11",
@@ -9769,8 +9769,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "طمأنة الوالد"
         ],
         correctIndex: 1,
-        explanation: "Clinical intuition plus escalation prevents delay.",
-        explanationAr: "الحدس الإكلينيكي مع التصعيد يمنع التأخير."
+        explanation: "Escalating on clinical concern and reassessing ensures timely intervention, even with normal observations, avoiding potential delays.",
+        explanationAr: "التصعيد بناءً على القلق السريري وإعادة التقييم يضمن تدخلاً في الوقت المناسب، حتى مع الملاحظات الطبيعية، لتجنب التأخير."
       },
       {
         id: "q-L11-039-12",
@@ -9789,8 +9789,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الكتابة في الملاحظات فقط"
         ],
         correctIndex: 2,
-        explanation: "Confirmation prevents lost requests.",
-        explanationAr: "التأكيد يمنع ضياع الطلبات."
+        explanation: "Confirming receipt and documenting the response ensures accountability and prevents requests from being overlooked or forgotten.",
+        explanationAr: "تأكيد الاستلام وتوثيق الاستجابة يضمن المساءلة ويمنع إهمال الطلبات أو نسيانها."
       }
     ]
   },
@@ -9820,8 +9820,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الحشو في الليلة السابقة"
         ],
         correctIndex: 0,
-        explanation: "Testing yourself builds durable memory.",
-        explanationAr: "اختبار نفسك يبني ذاكرة ثابتة."
+        explanation: "Active recall strengthens memory by engaging retrieval practice, unlike passive rereading or cramming, which offer temporary retention.",
+        explanationAr: "التذكر النشط يعزز الذاكرة عبر ممارسة الاسترجاع، بخلاف إعادة القراءة أو الحفظ المكثف اللذين يوفران حفظًا مؤقتًا."
       },
       {
         id: "q-L11-040-02",
@@ -9840,8 +9840,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "130 mmHg"
         ],
         correctIndex: 1,
-        explanation: "Seventy plus twice the age gives eighty six.",
-        explanationAr: "سبعون زائد ضعف العمر تساوي 86."
+        explanation: "The formula seventy plus twice the age calculates 86 mmHg, making other options too low or high for an 8-year-old.",
+        explanationAr: "صيغة سبعين زائد ضعف العمر تعطي 86 ملم زئبق، مما يجعل الخيارات الأخرى منخفضة أو مرتفعة لطفل الثامنة."
       },
       {
         id: "q-L11-040-03",
@@ -9860,8 +9860,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "100 mL/kg بسرعة"
         ],
         correctIndex: 2,
-        explanation: "Twenty millilitres per kilogram is standard.",
-        explanationAr: "عشرون مليلتراً لكل كيلوغرام هي المعيار."
+        explanation: "Twenty mL/kg is the standard initial bolus for shock, while higher volumes risk overload, and glucose is inappropriate for resuscitation.",
+        explanationAr: "عشرون مل/كغ هي البلعة الأولية القياسية للصدمة، بينما الكميات الأعلى تخاطر بالتحميل الزائد، والجلوكوز غير مناسب للإنعاش."
       },
       {
         id: "q-L11-040-04",
@@ -9880,8 +9880,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "المخدرات الأفيونية"
         ],
         correctIndex: 3,
-        explanation: "Opioids can cause respiratory arrest.",
-        explanationAr: "الأفيونات قد تسبب توقف تنفس."
+        explanation: "Opioids are high alert due to respiratory depression risk, so sedation and respiratory rate are monitored after every dose.",
+        explanationAr: "الأفيونات عالية الخطورة بسبب خطر تثبيط التنفس، لذا تُراقب التهدئة ومعدل التنفس بعد كل جرعة."
       },
       {
         id: "q-L11-040-05",
@@ -9900,8 +9900,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "10 مل/كغ/ساعة"
         ],
         correctIndex: 0,
-        explanation: "This detects poor renal perfusion.",
-        explanationAr: "هذا يكشف سوء التروية الكلوية."
+        explanation: "One mL/kg/hour is the minimum to assess renal perfusion, with lower values indicating potential acute kidney injury.",
+        explanationAr: "مل/كغ/ساعة هو الحد الأدنى لتقييم التروية الكلوية، والقيم الأقل تشير لإصابة كلوية حادة محتملة."
       },
       {
         id: "q-L11-040-06",
@@ -9920,8 +9920,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "24 ساعة"
         ],
         correctIndex: 1,
-        explanation: "Modern fasting guidance allows two hours.",
-        explanationAr: "الإرشاد الحديث يسمح بساعتين."
+        explanation: "Clear fluids are allowed until two hours before anaesthesia, balancing aspiration risk against dehydration.",
+        explanationAr: "تُسمح السوائل الصافية حتى ساعتين قبل التخدير، موازنةً خطر الشفط مع الجفاف."
       },
       {
         id: "q-L11-040-07",
@@ -9940,8 +9940,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "الاعتماد على الذاكرة"
         ],
         correctIndex: 2,
-        explanation: "Correct weight and a second check catch most errors.",
-        explanationAr: "الوزن الصحيح والتحقق الثاني يكتشفان معظم الأخطاء."
+        explanation: "Accurate weight measurement and an independent double-check reduce errors more than estimation or memory, ensuring precise dosing.",
+        explanationAr: "قياس الوزن الدقيق والتحقق المزدوج المستقل يقللان الأخطاء أكثر من التقدير أو الذاكرة، لضمان الجرعة الدقيقة."
       },
       {
         id: "q-L11-040-08",
@@ -9960,8 +9960,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "يعالج مجرى الهواء أو التنفس أو الدورة الدموية أولاً"
         ],
         correctIndex: 3,
-        explanation: "Immediate threats come before everything.",
-        explanationAr: "التهديدات الفورية قبل كل شيء."
+        explanation: "Addressing airway, breathing, or circulation first is critical as it prioritises immediate life-threatening issues over other actions.",
+        explanationAr: "معالجة مجرى الهواء أو التنفس أو الدورة الدموية أولاً حاسم لأنها تعطي الأولوية للمشاكل المهددة للحياة فوراً."
       },
       {
         id: "q-L11-040-09",
@@ -9980,8 +9980,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "التوثيق يمنع كل الضرر"
         ],
         correctIndex: 0,
-        explanation: "Systematic habits target known error types.",
-        explanationAr: "العادات المنهجية تستهدف أنواع الخطأ المعروفة."
+        explanation: "Most harm stems from recurring errors, so systematic habits target these known issues, unlike random errors or documentation alone.",
+        explanationAr: "معظم الضرر ينبع من الأخطاء المتكررة، لذا العادات المنهجية تستهدف هذه المشاكل المعروفة، بخلاف الأخطاء العشوائية أو التوثيق وحده."
       },
       {
         id: "q-L11-040-10",
@@ -10000,8 +10000,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "طلب اتخاذ القرار من الوالد"
         ],
         correctIndex: 1,
-        explanation: "A known allergy is a hard stop.",
-        explanationAr: "الحساسية المعروفة توقف صارم."
+        explanation: "Withholding the drug and querying the prescriber is essential when a known allergy exists, as giving it could cause severe harm.",
+        explanationAr: "حجب الدواء واستشارة الواصف ضروري عند وجود حساسية معروفة، لأن إعطاءه قد يسبب ضرراً شديداً."
       },
       {
         id: "q-L11-040-11",
@@ -10020,8 +10020,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "تجاهل الاثنين"
         ],
         correctIndex: 2,
-        explanation: "Clinical safety outranks comfort and conflict.",
-        explanationAr: "السلامة الإكلينيكية تسبق الراحة والخلاف."
+        explanation: "The child's clinical safety must be addressed first, even if the mother is distressed, as safety supersedes comfort and conflict.",
+        explanationAr: "سلامة الطفل السريرية يجب معالجتها أولاً، حتى لو كانت الأم منزعجة، لأن السلامة تسبق الراحة والخلاف."
       },
       {
         id: "q-L11-040-12",
@@ -10040,8 +10040,8 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "متابعة اتجاهات درجات الإنذار المبكر والتصعيد عند القلق"
         ],
         correctIndex: 3,
-        explanation: "Trends and concern detect deterioration early.",
-        explanationAr: "الاتجاهات والقلق يكشفان التدهور مبكراً."
+        explanation: "Trending early warning scores and escalating concerns detect deterioration early, unlike single observations or waiting for abnormal results.",
+        explanationAr: "متابعة اتجاهات درجات الإنذار المبكر وتصعيد القلق يكشفان التدهور مبكراً، بخلاف الملاحظات الفردية أو انتظار النتائج الشاذة."
       }
     ]
   }
