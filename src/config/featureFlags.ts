@@ -42,10 +42,32 @@ export const FEATURE_FLAGS = {
   cpdCme: false,
   /** International jobs board (goal 14) — needs licensed partners. */
   jobsBoard: false,
+  /**
+   * B2B sponsorship placements (goal 9, Phase 5 foundation). OFF: no
+   * sponsor agreement exists, so no sponsored placement may render
+   * (src/partners/). Sponsors would pay NurseVerse; learners never pay
+   * and sponsors never control clinical content.
+   */
+  b2bSponsorship: false,
+  /**
+   * Professional insurance / legal support (goal 11, Phase 5
+   * foundation). OFF: needs a licensed insurer/law firm verified per
+   * jurisdiction (src/partners/). NurseVerse sells no insurance and
+   * gives no legal advice.
+   */
+  insuranceLegal: false,
   /** Premium subscription checkout (goal 12) — needs real payment. */
   premiumCheckout: false,
-  /** VR/AR simulation labs (goal 10). */
+  /** VR/AR simulation labs (goal 10) — no VR/AR exists yet. */
   vrSimulation: false,
+  /**
+   * Code Blue 2D simulation (goal 10 foundation, Phase 5). ON: a
+   * fully playable timed adult-arrest scenario (src/simulation/ +
+   * CodeBlueSimScreen) with live vitals, scoring and debrief links
+   * to real lessons. Honestly labelled educational only — not VR,
+   * not a certification, not clinically approved.
+   */
+  codeBlueSimulation: true,
 } as const;
 
 export type FeatureFlag = keyof typeof FEATURE_FLAGS;

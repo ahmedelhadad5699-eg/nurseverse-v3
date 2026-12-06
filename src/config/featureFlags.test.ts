@@ -15,6 +15,10 @@ describe('feature flags', () => {
   it('keeps unbuilt/regulated modules off until they are real', () => {
     expect(isFeatureEnabled('cpdCme')).toBe(false);
     expect(isFeatureEnabled('jobsBoard')).toBe(false);
+    // Phase 5: partner programs (goals 9/11) stay off until a licensed
+    // partner is verified — no fake sponsors, jobs or products.
+    expect(isFeatureEnabled('b2bSponsorship')).toBe(false);
+    expect(isFeatureEnabled('insuranceLegal')).toBe(false);
     expect(isFeatureEnabled('premiumCheckout')).toBe(false);
     expect(isFeatureEnabled('vrSimulation')).toBe(false);
   });
