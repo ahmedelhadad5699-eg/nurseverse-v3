@@ -89,7 +89,14 @@ export function checkLevelContent({ level, lessons, quizzes, index }: LevelCheck
         expect(quiz.questions.length).toBeGreaterThanOrEqual(12);
         for (const question of quiz.questions) {
           expect(question.options).toHaveLength(4);
-          expect(question.optionsAr).toBeUndefined();
+          // Arabic options are authored for most levels and must reach
+          // the learner intact when present (Phase 1 review fix).
+          if (question.optionsAr !== undefined) {
+            expect(question.optionsAr).toHaveLength(4);
+            for (const optionAr of question.optionsAr) {
+              expect(optionAr.trim().length).toBeGreaterThan(0);
+            }
+          }
           expect(question.correctIndex).toBeGreaterThanOrEqual(0);
           expect(question.correctIndex).toBeLessThan(4);
           expect(question.question.trim().length).toBeGreaterThan(10);

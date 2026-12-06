@@ -94,7 +94,12 @@ publishing remains Ahmed's decision.
    had no test coverage — deepened to parity + certification test.
 5. **Orem requisites incomplete** in `level-01-ext.ts` — corrected
    EN + AR.
-6. **No identity/goal/developer contract in repo** — added `AGENTS.md`,
+6. **Arabic answer options were authored but dropped** by
+   `content-builder.ts` before reaching learners (levels 1-ext, 2, 3,
+   13–18). Fixed: builder now passes `optionsAr` through; the quiz
+   runner reveals them after answering. Levels 4–6 and 11–12 have no
+   authored Arabic options yet — Phase 2 content work.
+7. **No identity/goal/developer contract in repo** — added `AGENTS.md`,
    `docs/DESIGN-GUARDRAILS.md` (§12 goal map, §13 GUI ambition),
    `DEVELOPERS.md`, platform section in `ROADMAP.md`, feature flags.
 

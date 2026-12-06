@@ -163,8 +163,10 @@ function buildQuizSet(authored: AuthoredLesson, index: CurriculumLesson[]): Quiz
     question: question.q,
     questionAr: question.qAr,
     options: question.o,
-    // optionsAr intentionally omitted: Level 1 (the reference schema) does not
-    // carry Arabic option text, so every level matches it exactly.
+    // Arabic options authored alongside the English ones; the quiz runner
+    // reveals them after the learner checks an answer (Phase 1 review fix:
+    // they were previously dropped here, so learners never saw them).
+    optionsAr: question.oAr && question.oAr.length === 4 ? question.oAr : undefined,
     correctIndex: question.c,
     explanation: question.e,
     explanationAr: question.eAr,
