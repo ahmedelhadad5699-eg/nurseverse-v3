@@ -3585,8 +3585,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "مثانة ممتلئة"
         ],
         correctIndex: 1,
-        explanation: "Air in a hollow viscus produces the drum-like tympanic note.",
-        explanationAr: "الهواء في عضو أجوف ينتج النغمة الطبلية."
+        explanation: "Air in a hollow viscus produces the drum-like tympanic note. Solid organs and fluid give a dull note instead, so tympany helps map where gas-filled bowel lies.",
+        explanationAr: "الهواء في عضو أجوف ينتج النغمة الطبلية. أما الأعضاء الصلبة والسوائل فتعطي نغمة باهتة، لذا يساعد الطبل على تحديد موضع الأمعاء المملوءة بالغاز."
       },
       {
         id: "q-L04-015-04",
@@ -3816,8 +3816,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "حركة مع إلغاء الجاذبية"
         ],
         correctIndex: 1,
-        explanation: "Zero records no palpable or visible contraction at all.",
-        explanationAr: "الصفر يسجل عدم وجود انقباض محسوس أو مرئي إطلاقاً."
+        explanation: "Zero records no palpable or visible contraction at all. It is the bottom of the 0 to 5 scale, below even a flicker of contraction, and is compared with the other side.",
+        explanationAr: "الصفر يسجل عدم وجود انقباض محسوس أو مرئي إطلاقاً. وهي أدنى درجة في مقياس من صفر إلى خمسة، دون حتى ارتعاشة انقباض، وتُقارن بالجانب الآخر."
       },
       {
         id: "q-L04-016-03",
@@ -4067,8 +4067,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "عقدة عميقة"
         ],
         correctIndex: 2,
-        explanation: "Macules are flat and change colour only, without elevation.",
-        explanationAr: "البقع مسطحة وتغير اللون فقط دون ارتفاع."
+        explanation: "Macules are flat and change colour only, without elevation. A raised fluid lesion is a vesicle or bulla and a pus lesion is a pustule, so palpation separates them.",
+        explanationAr: "البقع مسطحة وتغير اللون فقط دون ارتفاع. أما الآفة المرتفعة المملوءة بسائل فهي حويصلة أو فقاعة، والصديدية بثرة، فيفصل الجس بينها."
       },
       {
         id: "q-L04-017-03",
@@ -5593,8 +5593,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "متحمل"
         ],
         correctIndex: 1,
-        explanation: "Every goal states when it will be evaluated.",
-        explanationAr: "كل هدف يذكر موعد تقويمه."
+        explanation: "Every goal states when it will be evaluated. Without a deadline a goal cannot be judged met or unmet, so the time frame is written into the goal itself.",
+        explanationAr: "كل هدف يذكر موعد تقويمه. وبلا موعد نهائي لا يمكن الحكم على الهدف بأنه تحقق أو لم يتحقق، لذا يُكتب الإطار الزمني في الهدف نفسه."
       },
       {
         id: "q-L04-023-04",
@@ -6597,8 +6597,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "اتباع بروتوكول دون سؤال"
         ],
         correctIndex: 1,
-        explanation: "It connects the details into the patient’s own account and context.",
-        explanationAr: "يربط التفاصيل في رواية المريض وسياقه."
+        explanation: "It connects the details into the patient’s own account and context. It asks what the illness means in the life of this person, not only which rule the numbers trigger.",
+        explanationAr: "يربط التفاصيل في رواية المريض وسياقه. فهو يسأل عن معنى المرض في حياة هذا الشخص، لا فقط عن القاعدة التي تطلقها الأرقام."
       },
       {
         id: "q-L04-027-04",
@@ -6617,8 +6617,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "اختيار جرعة الدواء"
         ],
         correctIndex: 2,
-        explanation: "Change is only visible against a known starting point.",
-        explanationAr: "التغير لا يُرى إلا مقابل نقطة بداية معروفة."
+        explanation: "Change is only visible against a known starting point. A small drift in pulse, appetite or alertness is only recognisable when the usual values were recorded first.",
+        explanationAr: "التغير لا يُرى إلا مقابل نقطة بداية معروفة. فالانحراف البسيط في النبض أو الشهية أو اليقظة لا يُعرف إلا إذا سُجلت القيم المعتادة أولاً."
       },
       {
         id: "q-L04-027-05",
@@ -7179,8 +7179,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "نسخ الإدخال السابق مع تغييرات طفيفة"
         ],
         correctIndex: 3,
-        explanation: "Copied entries erase the direction and timing of change.",
-        explanationAr: "المدخلات المنسوخة تمحو اتجاه التغير وتوقيته."
+        explanation: "Copied entries erase the direction and timing of change. Each entry looks normal alone, while the slow rise in pulse or fall in urine output never becomes visible.",
+        explanationAr: "المدخلات المنسوخة تمحو اتجاه التغير وتوقيته. فكل مدخل يبدو طبيعياً وحده، بينما لا يظهر أبداً الارتفاع البطيء في النبض أو انخفاض إخراج البول."
       },
       {
         id: "q-L04-029-08",
@@ -7812,8 +7812,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "تصرف المريض بشكل سيء"
         ],
         correctIndex: 0,
-        explanation: "It records what happened and what the patient reported, without judgement.",
-        explanationAr: "يسجل ما حدث وما ذكره المريض دون حكم."
+        explanation: "It records what happened and what the patient reported, without judgement. Labels such as difficult or lazy record the feelings of the nurse and cannot be verified or acted on.",
+        explanationAr: "يسجل ما حدث وما ذكره المريض دون حكم. أما أوصاف مثل صعب أو كسول فتسجل مشاعر الممرض ولا يمكن التحقق منها أو التصرف بناءً عليها."
       },
       {
         id: "q-L04-032-02",
@@ -7892,8 +7892,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "ملاحظة من قدم المعلومات"
         ],
         correctIndex: 0,
-        explanation: "Copying forward records care that may not have happened.",
-        explanationAr: "النسخ للأمام يسجل رعاية قد لا تكون حدثت."
+        explanation: "Copying forward records care that may not have happened. It is a legal and safety failure, because the next clinician trusts observations that were never taken.",
+        explanationAr: "النسخ للأمام يسجل رعاية قد لا تكون حدثت. وهو إخفاق قانوني وسلامتي، لأن الطبيب أو الممرض التالي يثق بملاحظات لم تُؤخذ أصلاً."
       },
       {
         id: "q-L04-032-06",
@@ -7912,8 +7912,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "لا شيء، لتجنب النزاع"
         ],
         correctIndex: 1,
-        explanation: "The context shows informed refusal and that the team was told.",
-        explanationAr: "السياق يظهر رفضاً مطلعاً وإبلاغ الفريق."
+        explanation: "The context shows informed refusal and that the team was told. Writing only refused leaves unclear whether the patient understood the risk or whether anyone acted on it.",
+        explanationAr: "السياق يظهر رفضاً مطلعاً وإبلاغ الفريق. أما كتابة رفض فقط فتترك غامضاً هل فهم المريض الخطر وهل تصرف أحد بناءً على ذلك."
       },
       {
         id: "q-L04-032-07",
@@ -8063,8 +8063,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "خراخر في القاعدة اليسرى"
         ],
         correctIndex: 1,
-        explanation: "Nausea is known only from the patient’s report.",
-        explanationAr: "الغثيان لا يُعرف إلا من إبلاغ المريض."
+        explanation: "Nausea is known only from the patient’s report. Temperature, pulse and crackles are measured or heard by the nurse, so they are objective data.",
+        explanationAr: "الغثيان لا يُعرف إلا من إبلاغ المريض. أما الحرارة والنبض والخراخر فيقيسها الممرض أو يسمعها، فهي بيانات موضوعية."
       },
       {
         id: "q-L04-033-02",
@@ -8103,8 +8103,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "درجة الألم التي بلغ عنها المريض"
         ],
         correctIndex: 3,
-        explanation: "Its origin is the patient’s report, even though it is expressed as a number.",
-        explanationAr: "أصلها إبلاغ المريض وإن عُبر عنها برقم."
+        explanation: "Its origin is the patient’s report, even though it is expressed as a number. Two patients with the same injury can report very different scores, and both reports are believed.",
+        explanationAr: "أصلها إبلاغ المريض وإن عُبر عنها برقم. فمريضان بنفس الإصابة قد يبلغان عن درجتين مختلفتين جداً، ويُصدق كلا البلاغين."
       },
       {
         id: "q-L04-033-04",
@@ -8143,8 +8143,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "النبض 104"
         ],
         correctIndex: 1,
-        explanation: "It states a judgement without the behaviour behind it.",
-        explanationAr: "تذكر حكماً دون السلوك الذي بني عليه."
+        explanation: "It states a judgement without the behaviour behind it. Recording the trembling hands, pacing or repeated questions lets the next nurse judge for herself.",
+        explanationAr: "تذكر حكماً دون السلوك الذي بني عليه. أما تسجيل ارتجاف اليدين أو المشي ذهاباً وإياباً أو تكرار الأسئلة فيتيح للممرض التالي أن يحكم بنفسه."
       },
       {
         id: "q-L04-033-06",
@@ -8334,8 +8334,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "حمى، وتسرع نبض، وتشوش جديد"
         ],
         correctIndex: 3,
-        explanation: "The three findings suggest one process such as infection.",
-        explanationAr: "النتائج الثلاث تشير إلى عملية واحدة كالعدوى."
+        explanation: "The three findings suggest one process such as infection. A cluster is meaningful when the cues point to one explanation and together demand action.",
+        explanationAr: "النتائج الثلاث تشير إلى عملية واحدة كالعدوى. وتكون المجموعة ذات معنى حين تشير القرائن إلى تفسير واحد وتستلزم مجتمعة تصرفاً."
       },
       {
         id: "q-L04-034-03",
@@ -8354,8 +8354,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "الإبلاغ عنها كخطأ"
         ],
         correctIndex: 0,
-        explanation: "It may be the finding that changes the conclusion.",
-        explanationAr: "قد تكون هي النتيجة التي تغيّر الاستنتاج."
+        explanation: "It may be the finding that changes the conclusion. Deleting it to protect a tidy cluster is how an early warning sign gets lost.",
+        explanationAr: "قد تكون هي النتيجة التي تغيّر الاستنتاج. أما حذفه لحماية مجموعة مرتبة فهو كيف تضيع علامة إنذار مبكرة."
       },
       {
         id: "q-L04-034-04",
@@ -8374,8 +8374,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "خروج المريض بسرعة"
         ],
         correctIndex: 1,
-        explanation: "It stops the nurse from testing alternatives against the data.",
-        explanationAr: "يمنع الممرض من اختبار البدائل بالبيانات."
+        explanation: "It stops the nurse from testing alternatives against the data. The first explanation may be right, but it must survive comparison with at least one alternative.",
+        explanationAr: "يمنع الممرض من اختبار البدائل بالبيانات. فقد يكون التفسير الأول صحيحاً، لكنه يجب أن يصمد أمام المقارنة ببديل واحد على الأقل."
       },
       {
         id: "q-L04-034-05",
@@ -8585,8 +8585,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "مُحقَّق: كانت العائلة راضية"
         ],
         correctIndex: 0,
-        explanation: "It states the criterion and the evidence together.",
-        explanationAr: "يذكر المعيار والدليل معاً."
+        explanation: "It states the criterion and the evidence together. Saying the patient seems better gives the next nurse nothing measurable to continue or change.",
+        explanationAr: "يذكر المعيار والدليل معاً. أما القول إن المريض يبدو أفضل فلا يعطي الممرض التالي شيئاً قابلاً للقياس ليواصله أو يغيره."
       },
       {
         id: "q-L04-035-03",
@@ -8605,8 +8605,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "مغادرة المريض مبكراً"
         ],
         correctIndex: 1,
-        explanation: "It carries accurate information forward so the plan can change.",
-        explanationAr: "ينقل معلومات دقيقة لتتغير الخطة."
+        explanation: "It carries accurate information forward so the plan can change. Marking an unmet goal as met hides the problem and repeats the same failing plan.",
+        explanationAr: "ينقل معلومات دقيقة لتتغير الخطة. أما وضع علامة تحقق على هدف لم يتحقق فيخفي المشكلة ويكرر نفس الخطة الفاشلة."
       },
       {
         id: "q-L04-035-04",
@@ -8685,8 +8685,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "المريض لديه قسطرة بولية"
         ],
         correctIndex: 1,
-        explanation: "It compares the outcome with the goal that was set.",
-        explanationAr: "يقارن النتيجة بالهدف المحدد."
+        explanation: "It compares the outcome with the goal that was set. Assessment states what is happening now, while evaluation judges it against the target and the time frame.",
+        explanationAr: "يقارن النتيجة بالهدف المحدد. فالتقييم الأولي يذكر ما يحدث الآن، أما التقويم فيحكم عليه مقابل الهدف والإطار الزمني."
       },
       {
         id: "q-L04-035-08",
@@ -8816,8 +8816,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "اتباع الأوامر دون تساؤل"
         ],
         correctIndex: 0,
-        explanation: "It is learned and practised, and it shows in everyday verification.",
-        explanationAr: "هو متعلم ومتدرب ويظهر في التحقق اليومي."
+        explanation: "It is learned and practised, and it shows in everyday verification. It can be taught, observed and improved, which is why students practise it on every placement.",
+        explanationAr: "هو متعلم ومتدرب ويظهر في التحقق اليومي. ويمكن تعليمه وملاحظته وتحسينه، ولذا يتدرب عليه الطلاب في كل تدريب سريري."
       },
       {
         id: "q-L04-036-02",
@@ -8836,8 +8836,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "مؤشراً للجودة"
         ],
         correctIndex: 1,
-        explanation: "Tradition does not establish effectiveness or safety.",
-        explanationAr: "التقليد لا يثبت الفعالية أو السلامة."
+        explanation: "Tradition does not establish effectiveness or safety. A habit may be harmless, but it stays a habit until evidence shows it helps patients.",
+        explanationAr: "التقليد لا يثبت الفعالية أو السلامة. فقد تكون العادة غير ضارة، لكنها تبقى عادة حتى يظهر الدليل أنها تفيد المرضى."
       },
       {
         id: "q-L04-036-03",
@@ -8916,8 +8916,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "التفكير في الفعل"
         ],
         correctIndex: 1,
-        explanation: "Ignoring disconfirming cues keeps a wrong hypothesis alive.",
-        explanationAr: "إغفال القرائن المخالفة يبقي فرضية خاطئة حية."
+        explanation: "Ignoring disconfirming cues keeps a wrong hypothesis alive. Deliberately looking for the cue that does not fit is the habit that breaks this error.",
+        explanationAr: "إغفال القرائن المخالفة يبقي فرضية خاطئة حية. والبحث المتعمد عن القرينة التي لا تنسجم هو العادة التي تكسر هذا الخطأ."
       },
       {
         id: "q-L04-036-07",
@@ -9067,8 +9067,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "إعادة تخزين عربة الإسعافات"
         ],
         correctIndex: 1,
-        explanation: "Deterioration outranks scheduled and administrative tasks.",
-        explanationAr: "التدهور يسبق المهام المجدولة والإدارية."
+        explanation: "Deterioration outranks scheduled and administrative tasks. A rising score signals possible deterioration, so review comes before routine and paperwork tasks.",
+        explanationAr: "التدهور يسبق المهام المجدولة والإدارية. فارتفاع الدرجة يشير إلى تدهور محتمل، لذا تسبق المراجعة المهام الروتينية والورقية."
       },
       {
         id: "q-L04-037-02",
@@ -9207,8 +9207,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "قم بالملاحظات"
         ],
         correctIndex: 0,
-        explanation: "It states the task, the time and what to report back.",
-        explanationAr: "يذكر المهمة والوقت وما يجب الإبلاغ عنه."
+        explanation: "It states the task, the time and what to report back. Vague instructions such as keep an eye on him cannot be checked, timed or handed over safely.",
+        explanationAr: "يذكر المهمة والوقت وما يجب الإبلاغ عنه. أما التعليمات الغامضة مثل راقبه فلا يمكن التحقق منها أو توقيتها أو تسليمها بأمان."
       },
       {
         id: "q-L04-037-09",
@@ -9589,8 +9589,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "انخفاض ضغط الدم الانتصابي"
         ],
         correctIndex: 0,
-        explanation: "It belongs to the environment rather than to the patient.",
-        explanationAr: "ينتمي إلى البيئة لا إلى المريض."
+        explanation: "It belongs to the environment rather than to the patient. Extrinsic factors can often be fixed at once by drying the floor and improving lighting and footwear.",
+        explanationAr: "ينتمي إلى البيئة لا إلى المريض. وغالباً يمكن إصلاح العوامل الخارجية فوراً بتجفيف الأرضية وتحسين الإضاءة والحذاء."
       },
       {
         id: "q-L04-039-03",
@@ -9840,8 +9840,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "قائمة المهام فقط"
         ],
         correctIndex: 1,
-        explanation: "The four headings keep it short, complete and predictable.",
-        explanationAr: "العناوين الأربعة تحفظه قصيراً وكاملاً ومتوقعاً."
+        explanation: "The four headings keep it short, complete and predictable. SBAR moves from situation and background to assessment and recommendation, so nothing essential is left to memory.",
+        explanationAr: "العناوين الأربعة تحفظه قصيراً وكاملاً ومتوقعاً. وينتقل SBAR من الوضع والخلفية إلى التقييم والتوصية، فلا يُترك شيء أساسي للذاكرة."
       },
       {
         id: "q-L04-040-03",
@@ -9860,8 +9860,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "قائمة الزوار"
         ],
         correctIndex: 2,
-        explanation: "Identification and allergies are verified with a second pair of eyes.",
-        explanationAr: "يُتحقق من التعريف والحساسية بعين ثانية."
+        explanation: "Identification and allergies are verified with a second pair of eyes. Wrong-patient and allergy errors are prevented at the bedside, not discovered after the medicine is given.",
+        explanationAr: "يُتحقق من التعريف والحساسية بعين ثانية. فأخطاء المريض الخطأ والحساسية تُمنع بجانب السرير، لا تُكتشف بعد إعطاء الدواء."
       },
       {
         id: "q-L04-040-04",
@@ -10171,8 +10171,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "ألم مصحوب بتعرق وغثيان"
         ],
         correctIndex: 2,
-        explanation: "Pleuritic, positional pain points away from infarction.",
-        explanationAr: "الألم الجنبي الموضعي يبعد الاحتشاء."
+        explanation: "Pleuritic, positional pain points away from infarction. Pain from infarction is usually central, exertional and not changed by breathing or posture.",
+        explanationAr: "الألم الجنبي الموضعي يبعد الاحتشاء. أما ألم الاحتشاء فعادة مركزي وجهدي ولا يتغير بالتنفس أو الوضعية."
       },
       {
         id: "q-L04-041-07",
@@ -10211,8 +10211,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "إمساك، وطنين، وندبة"
         ],
         correctIndex: 0,
-        explanation: "Urinary infection in an older adult commonly presents with confusion.",
-        explanationAr: "عدوى البول في المسن تظهر كثيراً بالتشوش."
+        explanation: "Urinary infection in an older adult commonly presents with confusion. In a younger adult the same infection more often shows burning, frequency and fever instead.",
+        explanationAr: "عدوى البول في المسن تظهر كثيراً بالتشوش. أما في البالغ الأصغر فتظهر نفس العدوى غالباً بحرقان وتكرار وحمى بدلاً من ذلك."
       },
       {
         id: "q-L04-041-09",
@@ -10362,8 +10362,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "خطة الخروج"
         ],
         correctIndex: 0,
-        explanation: "Physiological stability comes before everything else.",
-        explanationAr: "الاستقرار الفسيولوجي قبل كل شيء."
+        explanation: "Physiological stability comes before everything else. History, skin and discharge planning matter only once the patient is physiologically safe.",
+        explanationAr: "الاستقرار الفسيولوجي قبل كل شيء. فالتاريخ والجلد وخطة الخروج لا تهم إلا بعد أن يكون المريض آمناً فسيولوجياً."
       },
       {
         id: "q-L04-042-04",
@@ -10402,8 +10402,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "الخيار الأول"
         ],
         correctIndex: 2,
-        explanation: "Knowing the question shapes which findings matter.",
-        explanationAr: "معرفة السؤال تحدد أي النتائج يهم."
+        explanation: "Knowing the question shapes which findings matter. Reading the options first invites choosing a true statement that does not answer the question.",
+        explanationAr: "معرفة السؤال تحدد أي النتائج يهم. أما قراءة الخيارات أولاً فتدعو لاختيار عبارة صحيحة لا تجيب عن السؤال."
       },
       {
         id: "q-L04-042-06",
