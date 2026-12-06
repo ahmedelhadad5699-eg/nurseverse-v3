@@ -1,6 +1,6 @@
 /**
  * NurseVerse V3 — honest informational content for the partner
- * programs (goals 9, 14, 11). English first, Arabic underneath.
+ * programs (goals 9, 14, 11, 13). English first, Arabic underneath.
  *
  * This copy explains each program, who pays, and the licensed-partner
  * gate. It names no sponsor, employer, insurer or law firm, shows no
@@ -73,6 +73,23 @@ export const PARTNER_PROGRAMS: PartnerProgramInfo[] = [
     gateAr:
       'لا يُعرض شيء حتى يُتحقق من شركة تأمين أو مكتب محاماة مرخص لبلدك. ولا توجد منتجات أو أسعار أو شركاء لعرضهم اليوم.',
   },
+  {
+    id: 'live-workshops',
+    titleEn: 'Live workshops & practical training',
+    titleAr: 'ورش حية وتدريب عملي',
+    whatEn:
+      'When it opens, this section will list real live workshops and practical training run with verified hospitals and training partners — in person, live online, or hybrid — with the audience, place, date and instructor stated plainly for each session.',
+    whatAr:
+      'عندما يفتح، سيعرض هذا القسم ورشاً حية حقيقية وتدريباً عملياً مع مستشفيات وشركاء تدريب تم التحقق منهم — حضورياً أو مباشرة عبر الإنترنت أو مدمجاً — مع ذكر الجمهور والمكان والتاريخ والمدرب بوضوح لكل جلسة.',
+    whoPaysEn:
+      'Training commissioned by a hospital or employer is paid for by them. If a session ever carries a learner fee, the verified partner sets it and discloses it in full before registration opens; NurseVerse shows no price and takes no payment today. A workshop fee is never a recruitment fee in disguise.',
+    whoPaysAr:
+      'التدريب الذي تطلبه مستشفى أو جهة توظيف تدفع ثمنه هي. وإذا حملت جلسة يوماً رسماً على المتعلم، فالشريك المتحقق منه يحدده ويفصح عنه كاملاً قبل فتح التسجيل؛ وNurseVerse لا تعرض سعراً ولا تأخذ دفعاً اليوم. ورسم الورشة ليس أبداً رسم توظيف مقنّعاً.',
+    gateEn:
+      'No workshop is listed until the hospital or training partner, venue and instructor are verified and a real date exists. There are no workshops, dates, prices or partners to show today. Attendance is training, not a guarantee of competence, certification, a job or a licence, and CPD hours are claimed only when the accrediting body is named and verified.',
+    gateAr:
+      'لا تُعرض أي ورشة حتى يُتحقق من المستشفى أو شريك التدريب والمكان والمدرب ويوجد تاريخ حقيقي. ولا توجد ورش أو تواريخ أو أسعار أو شركاء لعرضهم اليوم. والحضور تدريب، لا ضمان كفاءة أو شهادة أو وظيفة أو ترخيص، وساعات التعليم المستمر لا تُدّعى إلا عندما تُسمى جهة الاعتماد ويُتحقق منها.',
+  },
 ];
 
 export const PARTNER_COMMON_RULES = {
@@ -83,11 +100,13 @@ export const PARTNER_COMMON_RULES = {
     'No program here guarantees a job, immigration, a licence or an exam pass.',
     'Nothing is listed or sold until a licensed partner is verified for that program and jurisdiction.',
     'Sponsorship is always labelled, and sponsors never control clinical content.',
+    'No workshop, date or price is shown until a verified hospital or training partner offers a real session.',
   ],
   linesAr: [
     'الممرضون لا يدفعون أبداً رسوم توظيف، في أونتاريو أو أي مكان آخر.',
     'لا يضمن أي برنامج هنا وظيفة أو هجرة أو ترخيصاً أو نجاحاً في امتحان.',
     'لا يُعرض أو يُباع شيء حتى يُتحقق من شريك مرخص لذلك البرنامج والبلد.',
     'الرعاية موسومة دائماً، والرعاة لا يتحكمون أبداً في المحتوى السريري.',
+    'لا تُعرض ورشة أو تاريخ أو سعر حتى يقدم شريك مستشفى أو تدريب متحقق منه جلسة حقيقية.',
   ],
 } as const;

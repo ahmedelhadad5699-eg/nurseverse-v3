@@ -1,10 +1,13 @@
 /**
- * NurseVerse V3 — Partners screen (Phase 5 foundations, goals 9/14/11).
+ * NurseVerse V3 — Partners screen (Phase 5 foundations, goals
+ * 9/14/11, plus goal 13 live workshops foundation).
  *
  * Honest informational screen for B2B sponsorship, the international
- * jobs board, and professional insurance/legal support. Each program
- * section renders only when its feature flag is on (all three ship
- * off, and MoreScreen only links here when at least one is on). Even
+ * jobs board, professional insurance/legal support, and live
+ * workshops. Each program section renders only when its feature
+ * flag is on (all ship off, and MoreScreen only links here when at
+ * least one is on — so while gated there is no visible dead
+ * control). Even
  * with a flag on, no sponsor, job or product renders without a
  * verified licensed partner (src/partners/gates.ts) — the registry is
  * empty today, so each open section says so plainly instead of showing
@@ -14,7 +17,7 @@
  * labelled as such; it sends nothing and promises nothing.
  */
 import React, { useEffect, useState } from 'react';
-import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Linking, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import PageShell from '../ui/PageShell';
 import { Glass } from '../ui/kit2';
@@ -27,6 +30,7 @@ import {
   createExpressionOfInterest,
   loadExpressionsOfInterest,
   programGateState,
+  renderableLiveWorkshops,
   saveExpressionOfInterest,
   validateExpressionOfInterest,
   type ExpressionOfInterest,
@@ -98,7 +102,7 @@ export default function PartnersScreen({ navigation }: { navigation?: AppNavigat
   return (
     <PageShell
       title="Partners"
-      subtitle="Sponsorship, international jobs, and professional insurance & legal support — each opens only with a verified licensed partner."
+      subtitle="Sponsorship, international jobs, professional insurance & legal support, and live workshops — each opens only with a verified partner."
       navigation={navigation}
       back
     >
@@ -140,6 +144,43 @@ export default function PartnersScreen({ navigation }: { navigation?: AppNavigat
               ? 'الحالة: مفتوح مع شريك مرخص تم التحقق منه.'
               : 'الحالة: غير مفتوح بعد — بانتظار شريك مرخص تم التحقق منه. لا تُعرض أي قوائم.'}
           </Text>
+          {info.id === 'live-workshops'
+            ? renderableLiveWorkshops().map((workshop) => (
+                <View key={workshop.id} style={styles.workshopRow}>
+                  <Text style={styles.label}>{workshop.titleEn}</Text>
+                  <Text style={styles.arabic}>{workshop.titleAr}</Text>
+                  <Text style={styles.body}>{workshop.summaryEn}</Text>
+                  <Text style={styles.arabic}>{workshop.summaryAr}</Text>
+                  <Text style={styles.body}>
+                    {`${workshop.audienceEn} · ${workshop.deliveryMode} · ${
+                      workshop.venueCity ? `${workshop.venueCity}, ` : ''
+                    }${workshop.jurisdiction} · ${workshop.startsAt.slice(0, 10)}`}
+                  </Text>
+                  <Text style={styles.arabic}>{workshop.audienceAr}</Text>
+                  <Text style={styles.body}>
+                    {workshop.accreditation.status === 'accredited'
+                      ? `Accredited by ${workshop.accreditation.accreditingBody} · ${workshop.accreditation.cpdHours} CPD hours`
+                      : 'Not accredited — no CPD hours are claimed for this session.'}
+                  </Text>
+                  {workshop.registrationUrl ? (
+                    <Pressable
+                      accessibilityRole="button"
+                      accessibilityLabel={`Register with the partner for ${workshop.titleEn}`}
+                      onPress={() => {
+                        Linking.openURL(workshop.registrationUrl as string).catch(
+                          () => undefined,
+                        );
+                      }}
+                      style={sharedStyles.outlineButton}
+                    >
+                      <Text style={sharedStyles.outlineButtonText}>
+                        Register with the partner
+                      </Text>
+                    </Pressable>
+                  ) : null}
+                </View>
+              ))
+            : null}
         </Glass>
       ))}
 
@@ -277,6 +318,12 @@ const styles = StyleSheet.create({
   error: {
     color: COLORS.danger,
     fontSize: FONT_SIZE.sm,
+  },
+  workshopRow: {
+    borderTopWidth: 1,
+    borderTopColor: COLORS.borderSoft,
+    paddingTop: SPACING.sm,
+    gap: SPACING.sm,
   },
   chipRow: {
     flexDirection: 'row',

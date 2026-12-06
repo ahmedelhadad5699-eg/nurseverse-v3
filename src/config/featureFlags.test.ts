@@ -21,6 +21,15 @@ describe('feature flags', () => {
     expect(isFeatureEnabled('insuranceLegal')).toBe(false);
     expect(isFeatureEnabled('premiumCheckout')).toBe(false);
     expect(isFeatureEnabled('vrSimulation')).toBe(false);
+    // Goal 13: live workshops stay off until a verified hospital /
+    // training partner with a real session exists.
+    expect(isFeatureEnabled('liveWorkshops')).toBe(false);
+  });
+
+  it('enables the playable educational simulations (not VR)', () => {
+    expect(isFeatureEnabled('codeBlueSimulation')).toBe(true);
+    expect(isFeatureEnabled('sepsisSimulation')).toBe(true);
+    expect(isFeatureEnabled('vrSimulation')).toBe(false);
   });
 
   it('every flag is a boolean (fail-closed shape)', () => {

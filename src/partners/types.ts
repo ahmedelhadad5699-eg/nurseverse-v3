@@ -1,10 +1,13 @@
 /**
  * NurseVerse V3 — partner-program data models (Phase 5 foundations).
  *
- * Goals 9 (B2B sponsorship), 14 (international jobs board) and 11
- * (professional insurance / legal support) all sit behind a
+ * Goals 9 (B2B sponsorship), 14 (international jobs board), 11
+ * (professional insurance / legal support) and 13 (live workshops /
+ * practical training for hospitals) all sit behind a
  * licensed-partner gate: accreditation, insurance and recruitment need
- * licensed partners (owner decision, 2026-12-06, AGENTS.md). These are
+ * licensed partners, and a workshop needs a verified hospital /
+ * training partner, venue and instructor (owner decision,
+ * 2026-12-06, AGENTS.md). These are
  * the typed shapes those programs will use when a real licensed partner
  * exists. There are NO partner, sponsor, job or product instances in
  * the app today — the registry in gates.ts is empty, the feature flags
@@ -23,7 +26,11 @@
  *   one.
  */
 
-export type PartnerProgramId = 'b2b-sponsorship' | 'jobs-board' | 'insurance-legal';
+export type PartnerProgramId =
+  | 'b2b-sponsorship'
+  | 'jobs-board'
+  | 'insurance-legal'
+  | 'live-workshops';
 
 /**
  * A real organisation licensed for one program in one jurisdiction.
@@ -118,6 +125,52 @@ export interface InsuranceLegalInfo {
   /** Where the cover/service applies; insurance and law are jurisdiction-specific. */
   jurisdiction: string;
   status: 'draft' | 'published' | 'withdrawn';
+}
+
+export type WorkshopDeliveryMode = 'in-person' | 'live-online' | 'hybrid';
+
+/**
+ * A live workshop / practical-training session (goal 13) offered by a
+ * verified hospital or training partner. Deliberately has NO price
+ * and NO booking/payment field: any fee is set and disclosed by the
+ * verified partner before registration opens, and NurseVerse takes
+ * no payment until a real checkout exists. Accreditation is a
+ * discriminated union so CPD hours cannot be claimed without naming
+ * the accrediting body — and the gate (gates.ts) additionally
+ * requires the partner itself to be verified before anything
+ * renders. No field promises competence, certification, a job or a
+ * licence.
+ */
+export interface LiveWorkshop {
+  id: string;
+  partnerId: string;
+  titleEn: string;
+  titleAr: string;
+  summaryEn: string;
+  summaryAr: string;
+  /** Who the session is for, stated plainly (e.g. ward nurses). */
+  audienceEn: string;
+  audienceAr: string;
+  deliveryMode: WorkshopDeliveryMode;
+  /** Where it runs; training/venue rules are jurisdiction-specific. */
+  jurisdiction: string;
+  /** City for in-person/hybrid sessions; omitted for live-online. */
+  venueCity?: string;
+  startsAt: string; // ISO timestamp
+  endsAt: string; // ISO timestamp
+  /** Seats the partner can actually staff; omitted = not stated. */
+  capacity?: number;
+  accreditation:
+    | { status: 'not-accredited' }
+    | {
+        status: 'accredited';
+        /** Body that accredited it; must be verifiable. */
+        accreditingBody: string;
+        cpdHours: number;
+      };
+  /** Registration route owned by the verified partner, if any. */
+  registrationUrl?: string;
+  status: 'draft' | 'published' | 'cancelled' | 'completed';
 }
 
 /**

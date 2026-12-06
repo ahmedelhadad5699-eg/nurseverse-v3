@@ -22,8 +22,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What the Manchester system does',
         tAr: 'ما يفعله نظام مانشستر',
-        en: 'The Manchester Triage System sorts patients arriving at an emergency department by clinical urgency, not by arrival order or diagnosis. The nurse selects a presentational flow chart (for example chest pain, shortness of breath, abdominal pain), then applies discriminators: the signs and symptoms that move a patient between priority levels. The output is a maximum time to be seen, not a diagnosis.',
-        ar: 'يرتب نظام مانشستر المرضى الواصلين لقسم الطوارئ حسب الإلحاح السريري لا حسب ترتيب الوصول أو التشخيص. يختار الممرض مخطط العرض (كألم الصدر أو ضيق النفس أو ألم البطن) ثم يطبق المميزات: العلامات والأعراض التي تنقل المريض بين مستويات الأولوية. والمخرج هو أقصى وقت للرؤية لا تشخيص.',
+        en: 'The Manchester Triage System sorts patients arriving at an emergency department by clinical urgency, not by arrival order or diagnosis. The nurse selects a presentational flow chart (for example chest pain, shortness of breath, abdominal pain), then applies discriminators: the signs and symptoms that move a patient between priority levels. The output is a maximum time to be seen, not a diagnosis. In the emergency department, you greet a distressed patient who struggles for breath and points to his chest. You quickly choose the correct presentational flow chart and apply the critical discriminators to determine his urgency level. You document the output time frame, explain the process clearly, and hand over the details to the waiting clinical team.',
+        ar: 'يرتب نظام مانشستر المرضى الواصلين لقسم الطوارئ حسب الإلحاح السريري لا حسب ترتيب الوصول أو التشخيص. يختار الممرض مخطط العرض (كألم الصدر أو ضيق النفس أو ألم البطن) ثم يطبق المميزات: العلامات والأعراض التي تنقل المريض بين مستويات الأولوية. والمخرج هو أقصى وقت للرؤية لا تشخيص. في قسم الطوارئ، تستقبل مريضاً مصاباً بضيق شديد في التنفس ويشير إلى صدره. تقوم بسرعة باختيار مخطط العرض الصحيح وتطبيق المميزات لتحديد مستوى إلحاحه. توثق أقصى وقت للرؤية، وتوضح العملية، وتسلم التفاصيل إلى الفريق المعالج.',
         kp: [
           'Urgency, not arrival order or diagnosis',
           'Flow chart first, then discriminators',
@@ -38,8 +38,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The five priorities',
         tAr: 'الأولويات الخمس',
-        en: 'Red is immediate, life threat. Orange is very urgent, seen within 10 minutes. Yellow is urgent, within 60 minutes. Green is standard, within 120 minutes. Blue is non-urgent, within 240 minutes. The colour is a promise about waiting time, so it must reflect the clinical picture, not the patient volume or the queue.',
-        ar: 'الأحمر فوري وتهديد للحياة. والبرتقالي عاجل جداً ويُرى خلال ١٠ دقائق. والأصفر عاجل خلال ٦٠ دقيقة. والأخضر معياري خلال ١٢٠ دقيقة. والأزرق غير عاجل خلال ٢٤٠ دقيقة. واللون وعد بشأن وقت الانتظار، فيجب أن يعكس الصورة السريرية لا حجم المرضى أو الطابور.',
+        en: 'Red is immediate, life threat. Orange is very urgent, seen within 10 minutes. Yellow is urgent, within 60 minutes. Green is standard, within 120 minutes. Blue is non-urgent, within 240 minutes. The colour is a promise about waiting time, so it must reflect the clinical picture, not the patient volume or the queue. On your shift, you assess an unstable patient who shows critical signs of sudden shock and severe distress. You assign the highest red priority level so immediate life-saving care starts without delay. You monitor his vital parameters continuously, maintain prescribed oxygen therapy, and escalate any deterioration to the senior doctor right away.',
+        ar: 'الأحمر فوري وتهديد للحياة. والبرتقالي عاجل جداً ويُرى خلال ١٠ دقائق. والأصفر عاجل خلال ٦٠ دقيقة. والأخضر معياري خلال ١٢٠ دقيقة. والأزرق غير عاجل خلال ٢٤٠ دقيقة. واللون وعد بشأن وقت الانتظار، فيجب أن يعكس الصورة السريرية لا حجم المرضى أو الطابور. في نوبتك، تقيّم مريضاً غير مستقر تظهر عليه علامات حرجة لصدمة مفاجئة وضيق شديد. تعين أعلى مستوى أولوية أحمر حتى تبدأ الرعاية الفورية المنقذة للحياة دون تأخير. تراقب علاماته الحيوية بشكل مستمر، وتحافظ على العلاج بالأكسجين الموصوف، وتصعد أي تدهور إلى الطبيب المسؤول فوراً.',
         kp: [
           'Red immediate, orange 10, yellow 60, green 120, blue 240 minutes',
           'Colour is a waiting-time promise',
@@ -54,8 +54,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Discriminators and safe practice',
         tAr: 'المميزات والممارسة الآمنة',
-        en: 'Discriminators are objective findings: vital sign thresholds, pain severity, haemorrhage, level of consciousness, mechanism of injury. Use the worst finding to set priority. Re-triage if the patient waits and changes, and never leave a waiting patient unobserved. Document the chart used, the discriminators found and the priority given, because the record is what shows the decision was sound.',
-        ar: 'المميزات موجودات موضوعية: حدود العلامات الحيوية وشدة الألم والنزف ومستوى الوعي وميكانيزم الإصابة. استخدم أسوأ موجود لتحديد الأولوية. وأعد الفرز إن انتظر المريض وتغيرت حالته، ولا تترك منتظراً بلا مراقبة. ووثّق المخطط المستخدم والمميزات الموجودة والأولوية الممنوحة، فالسجل هو ما يُظهر سلامة القرار.',
+        en: 'Discriminators are objective findings: vital sign thresholds, pain severity, haemorrhage, level of consciousness, mechanism of injury. Use the worst finding to set priority. Re-triage if the patient waits and changes, and never leave a waiting patient unobserved. Document the chart used, the discriminators found and the priority given, because the record is what shows the decision was sound. During handover, you evaluate a waiting patient who reports severe abdominal pain and note an alarming drop in his blood pressure. You select the worst objective finding to set the correct priority and prevent any delay in his urgent care. You keep him under close observation, repeat the full assessment, and document every finding accurately.',
+        ar: 'المميزات موجودات موضوعية: حدود العلامات الحيوية وشدة الألم والنزف ومستوى الوعي وميكانيزم الإصابة. استخدم أسوأ موجود لتحديد الأولوية. وأعد الفرز إن انتظر المريض وتغيرت حالته، ولا تترك منتظراً بلا مراقبة. ووثّق المخطط المستخدم والمميزات الموجودة والأولوية الممنوحة، فالسجل هو ما يُظهر سلامة القرار. خلال تسليم الوردية، تقيّم مريضاً منتظراً يبلغ عن ألم حاد في البطن وتلاحظ انخفاضاً مقلقاً في ضغط دمه. تختار أسوأ موجود موضوعي لتحديد الأولوية الصحيحة ومنع أي تأخير في رعايته العاجلة. تبقيه تحت المراقبة الدقيقة، وتكرر التقييم الكامل، وتوثق كل موجود بدقة.',
         kp: [
           'Objective findings; use the worst one',
           'Re-triage waiting patients who change',
@@ -70,8 +70,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Where triage goes wrong',
         tAr: 'أين يخطئ الفرز',
-        en: 'Under-triage happens when a serious presentation is missed: atypical cardiac pain in a woman or a diabetic, sepsis mistaken for flu, an older patient who is vague rather than obviously unwell. Over-triage floods the resus area and delays others. Both are reduced by systematic use of the tool, full vital signs including temperature, and a low threshold for escalating a priority when something does not fit.',
-        ar: 'يحدث الفرز الناقص عندما يُغفل عرض خطير: ألم قلبي غير نمطي عند امرأة أو مريض سكري أو إنتان يُظن إنفلونزا أو مسن مشوش لا يبدو مريضاً بوضوح. والفرز الزائد يغرق منطقة الإنعاش ويؤخر الآخرين. وكلاهما يقل باستخدام الأداة بانتظام وأخذ العلامات كاملة بما فيها الحرارة وعتبة منخفضة لرفع الأولوية عندما لا تتفق الصورة.',
+        en: 'Under-triage happens when a serious presentation is missed: atypical cardiac pain in a woman or a diabetic, sepsis mistaken for flu, an older patient who is vague rather than obviously unwell. Over-triage floods the resus area and delays others. Both are reduced by systematic use of the tool, full vital signs including temperature, and a low threshold for escalating a priority when something does not fit. At the bedside, you examine an older patient who seems vague and lethargic rather than obviously acutely unwell. You take a full set of vital signs including temperature and suspect sepsis despite the misleading presentation. You escalate the priority immediately, inform the medical team, and record your clinical observations before leaving the patient.',
+        ar: 'يحدث الفرز الناقص عندما يُغفل عرض خطير: ألم قلبي غير نمطي عند امرأة أو مريض سكري أو إنتان يُظن إنفلونزا أو مسن مشوش لا يبدو مريضاً بوضوح. والفرز الزائد يغرق منطقة الإنعاش ويؤخر الآخرين. وكلاهما يقل باستخدام الأداة بانتظام وأخذ العلامات كاملة بما فيها الحرارة وعتبة منخفضة لرفع الأولوية عندما لا تتفق الصورة. بجانب السرير، تفحص مريضاً كبيراً في السن يبدو غامضاً وخاملاً بدلاً من أن يبدو مريضاً بوضوح. تأخذ مجموعة كاملة من العلامات الحيوية بما في ذلك الحرارة وتشتبه في الإنتان على الرغم من العرض المضلل. تصعد الأولوية فوراً، وتخبر الفريق الطبي، وتسجل ملاحظاتك السريرية قبل مغادرة المريض.',
         kp: [
           'Under-triage: atypical cardiac pain, sepsis as flu, vague older patient',
           'Over-triage floods resus and delays others',
@@ -205,8 +205,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'How ESI works',
         tAr: 'كيف يعمل مؤشر شدة الطوارئ',
-        en: 'The Emergency Severity Index assigns five levels using two questions. First, does this patient need an immediate life-saving intervention? If yes, ESI 1. Second, is this a patient who should not wait (high-risk situation, new confusion, severe pain or distress)? If yes, ESI 2. If neither, the level depends on how many resources the patient is expected to need: none is 5, one is 4, two or more is 3.',
-        ar: 'يحدد مؤشر شدة الطوارئ خمسة مستويات بسؤالين. أولاً هل يحتاج المريض تدخلاً منقذاً للحياة فوراً؟ إن نعم فهو المستوى ١. ثانياً هل هو مريض لا يجب أن ينتظر (موقف عالي الخطورة أو تشوش جديد أو ألم أو ضيق شديد)؟ إن نعم فهو ٢. وإن لا يعتمد المستوى على عدد الموارد المتوقعة: لا شيء ٥ وواحد ٤ واثنان أو أكثر ٣.',
+        en: 'The Emergency Severity Index assigns five levels using two questions. First, does this patient need an immediate life-saving intervention? If yes, ESI 1. Second, is this a patient who should not wait (high-risk situation, new confusion, severe pain or distress)? If yes, ESI 2. If neither, the level depends on how many resources the patient is expected to need: none is 5, one is 4, two or more is 3. In the resuscitation bay, you ask the two priority questions for a breathless patient who collapses and needs immediate breathing support, making this a level one encounter. You quickly initiate prescribed resuscitation measures and then recheck vital signs, escalate to the medical team, and document the intervention.',
+        ar: 'يحدد مؤشر شدة الطوارئ خمسة مستويات بسؤالين. أولاً هل يحتاج المريض تدخلاً منقذاً للحياة فوراً؟ إن نعم فهو المستوى ١. ثانياً هل هو مريض لا يجب أن ينتظر (موقف عالي الخطورة أو تشوش جديد أو ألم أو ضيق شديد)؟ إن نعم فهو ٢. وإن لا يعتمد المستوى على عدد الموارد المتوقعة: لا شيء ٥ وواحد ٤ واثنان أو أكثر ٣. في منطقة الإنعاش، تطرح السؤالين ذوي الأولوية للمريض الذي يعاني من ضيق التنفس وينهار ويحتاج إلى دعم فوري للتنفس، مما يجعل هذه الحالة من المستوى الأول. تبدأ بسرعة بتدابير الإنعاش الموصوفة ثم تعيد فحص العلامات الحيوية، وتصعد الحالة إلى الفريق الطبي، وتوثق التدخل.',
         kp: [
           'ESI 1: needs immediate life-saving intervention',
           'ESI 2: should not wait (high risk, new confusion, severe pain)',
@@ -221,8 +221,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Resources, not severity, decide 3 to 5',
         tAr: 'الموارد لا الشدة تحدد ٣ إلى ٥',
-        en: 'A resource is a piece of emergency department work: laboratory tests, ECG, imaging, intravenous fluids, intravenous or intramuscular medication, specialty consultation, simple procedure, complex procedure. History, physical examination, oral medication, tetanus prophylaxis, prescription refills and a single simple wound check are not counted. Counting resources requires knowing your department practice, so apply it consistently.',
-        ar: 'المورد هو عمل في قسم الطوارئ: تحاليل مخبرية وتخطيط قلب وتصوير وسوائل وريدية ودواء وريدي أو عضلي واستشارة تخصصية وإجراء بسيط وإجراء معقد. ولا يُحتسب التاريخ والفحص السريري والدواء الفموي والوقاية من الكزاز وتجديد الوصفات وفحص جرح بسيط واحد. وعدّ الموارد يتطلب معرفة ممارسة قسمك فطبقه باتساق.',
+        en: 'A resource is a piece of emergency department work: laboratory tests, ECG, imaging, intravenous fluids, intravenous or intramuscular medication, specialty consultation, simple procedure, complex procedure. History, physical examination, oral medication, tetanus prophylaxis, prescription refills and a single simple wound check are not counted. Counting resources requires knowing your department practice, so apply it consistently. During handover, you count the planned laboratory tests and intravenous fluids for a stable patient to determine the correct resource tier. You apply departmental practice consistently and then recheck the treatment schedule, escalate any delays, and document the resource count.',
+        ar: 'المورد هو عمل في قسم الطوارئ: تحاليل مخبرية وتخطيط قلب وتصوير وسوائل وريدية ودواء وريدي أو عضلي واستشارة تخصصية وإجراء بسيط وإجراء معقد. ولا يُحتسب التاريخ والفحص السريري والدواء الفموي والوقاية من الكزاز وتجديد الوصفات وفحص جرح بسيط واحد. وعدّ الموارد يتطلب معرفة ممارسة قسمك فطبقه باتساق. أثناء التسليم، تحسب فحوصات المختبر المخططة والسوائل الوريدية لمريض مستقر لتحديد فئة الموارد الصحيحة. تطبق ممارسة القسم باستمرار ثم تعيد فحص جدول العلاج، وتصعد أي تأخيرات، وتوثق تعداد الموارد.',
         kp: [
           'Resources: labs, ECG, imaging, IV fluids, IV/IM drugs, consults, procedures',
           'Not counted: history, exam, oral drugs, tetanus, refills, simple wound check',
@@ -237,8 +237,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'High-risk presentations that make ESI 2',
         tAr: 'العروض عالية الخطورة التي تجعل المستوى ٢',
-        en: 'ESI 2 exists for patients who look stable but carry a serious risk: suspected ectopic pregnancy, possible appendicitis with controlled pain, a patient on anticoagulants with a head strike, new confusion in an older person, severe abdominal pain rated 8 out of 10, or a non-verbal child who cannot be assessed reliably. The clinical judgement of danger is the point of level 2.',
-        ar: 'المستوى ٢ لمن يبدو مستقراً لكنه يحمل خطراً جسيماً: حمل خارج الرحم المحتمل أو التهاب الزائدة المحتمل بألم مضبوط أو مريض على مضادات تخثر مع رض رأس أو تشوش جديد عند مسن أو ألم بطن شديد ٨ من ١٠ أو طفل غير ناطق لا يمكن تقييمه بثقة. والحكم السريري على الخطر هو جوهر المستوى ٢.',
+        en: 'ESI 2 exists for patients who look stable but carry a serious risk: suspected ectopic pregnancy, possible appendicitis with controlled pain, a patient on anticoagulants with a head strike, new confusion in an older person, severe abdominal pain rated 8 out of 10, or a non-verbal child who cannot be assessed reliably. The clinical judgement of danger is the point of level 2. On your shift, you identify a stable patient on anticoagulants who sustained a head strike and presents with a serious risk requiring level two triage. You carefully assess the clinical danger and then monitor neurological status, escalate immediately, and document the findings.',
+        ar: 'المستوى ٢ لمن يبدو مستقراً لكنه يحمل خطراً جسيماً: حمل خارج الرحم المحتمل أو التهاب الزائدة المحتمل بألم مضبوط أو مريض على مضادات تخثر مع رض رأس أو تشوش جديد عند مسن أو ألم بطن شديد ٨ من ١٠ أو طفل غير ناطق لا يمكن تقييمه بثقة. والحكم السريري على الخطر هو جوهر المستوى ٢. في نوبتك، تحدد مريضاً مستقراً يتناول مضادات التخثر وتعرض لضربة في الرأس ويحضر بخطر خطير يتطلب فرز المستوى الثاني. تقيّم الخطر السريري بعناية ثم تراقب الحالة العصبية، وتصعد فوراً، وتوثق النتائج.',
         kp: [
           'Looks stable but carries serious risk',
           'Examples: possible ectopic, anticoagulated head strike, new confusion',
@@ -253,8 +253,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Reliability and pitfalls',
         tAr: 'الموثوقية والمزالق',
-        en: 'ESI is reliable when applied as designed: intervene first for level 1, do not let a normal-looking patient with a dangerous mechanism slip to level 4, and do not use the resource count to override the danger criteria. Under-triage of sepsis and cardiac events is the main harm. Reassess waiting patients, because a level 3 who deteriorates becomes a level 2 or 1 without changing the initial record.',
-        ar: 'المؤشر موثوق عند تطبيقه كما صُمم: تدخل أولاً للمستوى ١ ولا تدع مريضاً بمظهر عادي وميكانيزم خطير ينزلق للمستوى ٤ ولا تستخدم عدد الموارد لتجاوز معايير الخطر. والفرز الناقص للإنتان والأحداث القلبية هو الضرر الأساسي. وأعد تقييم المنتظرين، فالمستوى ٣ الذي يتدهور يصبح ٢ أو ١ دون تغيير السجل الأولي.',
+        en: 'ESI is reliable when applied as designed: intervene first for level 1, do not let a normal-looking patient with a dangerous mechanism slip to level 4, and do not use the resource count to override the danger criteria. Under-triage of sepsis and cardiac events is the main harm. Reassess waiting patients, because a level 3 who deteriorates becomes a level 2 or 1 without changing the initial record. At the bedside, you notice a waiting patient with a sepsis risk who must not be under-triaged because of a deceptive normal appearance. You remain vigilant and then reassess the clinical condition, escalate deterioration early, and document every change in status.',
+        ar: 'المؤشر موثوق عند تطبيقه كما صُمم: تدخل أولاً للمستوى ١ ولا تدع مريضاً بمظهر عادي وميكانيزم خطير ينزلق للمستوى ٤ ولا تستخدم عدد الموارد لتجاوز معايير الخطر. والفرز الناقص للإنتان والأحداث القلبية هو الضرر الأساسي. وأعد تقييم المنتظرين، فالمستوى ٣ الذي يتدهور يصبح ٢ أو ١ دون تغيير السجل الأولي. بجانب السرير، تلاحظ مريضاً منتظراً معرضاً لخطر الإنتان ويجب ألا يتعرض لفرز ناقص بسبب المظهر الطبيعي المضلل. تظل يقظاً ثم تعيد تقييم الحالة السريرية، وتصعد التدهور مبكراً، وتوثق كل تغيير في الحالة.',
         kp: [
           'Intervene first for level 1',
           'Do not let dangerous mechanisms slip to level 4',
@@ -283,8 +283,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Needs two resources', 'Has a minor complaint', 'Needs no resources', 'Should not wait because of high risk, new confusion or severe pain'],
         oAr: ['يحتاج موردين', 'لديه شكوى بسيطة', 'لا يحتاج موارد', 'لا يجب أن ينتظر بسبب خطر عالٍ أو تشوش جديد أو ألم شديد'],
         c: 3,
-        e: 'Level 2 is the danger category, not a resource count.',
-        eAr: 'المستوى ٢ فئة الخطر لا عدد الموارد، فأي معيار خطر يرفع التصنيف فوراً.',
+        e: 'Level 2 is the danger category, not a resource count. A patient who should not wait is placed here even when the vital signs still look reassuring, because the risk is in the presentation itself.',
+        eAr: 'المستوى ٢ فئة الخطر لا عدد الموارد، فأي معيار خطر يرفع التصنيف فوراً. ويوضع هنا المريض الذي لا يجب أن ينتظر حتى لو بدت علاماته الحيوية مطمئنة، لأن الخطر كامن في العرض نفسه.',
       },
       {
         q: 'A stable patient is expected to need an ECG and blood tests. The ESI level is:',
@@ -337,8 +337,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['2', '3', '4', '1'],
         oAr: ['٢', '٣', '٤', '١'],
         c: 2,
-        e: 'One resource with no danger criteria is level 4.',
-        eAr: 'مورد واحد بلا معايير خطر يعني المستوى ٤، وبدون موارد المستوى ٥.',
+        e: 'One resource with no danger criteria is level 4. Resources are counted only after the danger questions are answered no, so a single investigation does not by itself make the patient urgent.',
+        eAr: 'مورد واحد بلا معايير خطر يعني المستوى ٤، وبدون موارد المستوى ٥. وتُحسب الموارد فقط بعد الإجابة بالنفي عن أسئلة الخطر، ففحص واحد وحده لا يجعل المريض عاجلاً.',
       },
       {
         q: 'Which statement about resource counting is correct?',
@@ -388,8 +388,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Why mass casualty triage is different',
         tAr: 'لماذا يختلف فرز الإصابات الجماعية',
-        en: 'In a mass casualty incident the goal changes from doing the most for each patient to doing the most for the most patients. Sorting takes seconds per casualty, treatment is minimal, and transport priority is assigned before definitive care. The greatest good principle is uncomfortable but it is what saves the most lives when resources are overwhelmed.',
-        ar: 'في حادث إصابات جماعية يتغير الهدف من فعل الأكثر لكل مريض إلى فعل الأكثر لأكبر عدد. والفرز يستغرق ثواني لكل مصاب والعلاج أدنى وتُحدد أولوية النقل قبل الرعاية النهائية. ومبدأ أكبر خير غير مريح لكنه ما ينقذ أكبر عدد عندما تُغرق الموارد.',
+        en: 'In a mass casualty incident the goal changes from doing the most for each patient to doing the most for the most patients. Sorting takes seconds per casualty, treatment is minimal, and transport priority is assigned before definitive care. The greatest good principle is uncomfortable but it is what saves the most lives when resources are overwhelmed. In the emergency department, you face a massive influx of casualties where casualties outnumber the resources available. You shift your focus immediately from treating one individual to securing the greatest good for the most patients. You ensure rapid sorting and hand over this prioritised information to the team.',
+        ar: 'في حادث إصابات جماعية يتغير الهدف من فعل الأكثر لكل مريض إلى فعل الأكثر لأكبر عدد. والفرز يستغرق ثواني لكل مصاب والعلاج أدنى وتُحدد أولوية النقل قبل الرعاية النهائية. ومبدأ أكبر خير غير مريح لكنه ما ينقذ أكبر عدد عندما تُغرق الموارد. في قسم الطوارئ، تواجه تدفقاً هائلاً من المصابين يفوق الموارد المتاحة. تحول تركيزك فوراً من علاج فرد واحد إلى تأمين أكبر مصلحة لأكبر عدد من المرضى. تضمن الفرز السريع وتسلم معلومات الفرز هذه إلى الفريق.',
         kp: [
           'Do the most for the most patients',
           'Seconds per casualty, minimal treatment',
@@ -404,8 +404,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The START sequence',
         tAr: 'تسلسل START',
-        en: 'START sorts adults in under a minute each. First, can the patient walk? If yes, they are green and are moved to a safe area. For those who cannot walk: check breathing. Not breathing after repositioning the airway is black (deceased or expectant). Breathing over 30 per minute is red. Then check perfusion: capillary refill over 2 seconds or no radial pulse is red. Then mental status: cannot follow simple commands is red. Everyone else is yellow.',
-        ar: 'يفرز START البالغين في أقل من دقيقة لكل مصاب. أولاً هل يستطيع المريض المشي؟ إن نعم فهو أخضر ويُنقل لمكان آمن. ولمن لا يمشي: افحص التنفس. لا يتنفس بعد تعديل المجرى هو أسود (متوفى أو مؤجل). والتنفس فوق ٣٠ بالدقيقة أحمر. ثم افحص الإرواء: امتلاء شعري فوق ٢ ثانية أو غياب النبض الكعبري أحمر. ثم الحالة الذهنية: عدم اتباع أوامر بسيطة أحمر. والباقي أصفر.',
+        en: 'START sorts adults in under a minute each. First, can the patient walk? If yes, they are green and are moved to a safe area. For those who cannot walk: check breathing. Not breathing after repositioning the airway is black (deceased or expectant). Breathing over 30 per minute is red. Then check perfusion: capillary refill over 2 seconds or no radial pulse is red. Then mental status: cannot follow simple commands is red. Everyone else is yellow. On your shift, a nonambulatory casualty lies before you during rapid sorting. You assess spontaneous breathing and find the respiratory rate exceeds thirty breaths per minute. You immediately apply a red tag and escalate the finding for urgent transport.',
+        ar: 'يفرز START البالغين في أقل من دقيقة لكل مصاب. أولاً هل يستطيع المريض المشي؟ إن نعم فهو أخضر ويُنقل لمكان آمن. ولمن لا يمشي: افحص التنفس. لا يتنفس بعد تعديل المجرى هو أسود (متوفى أو مؤجل). والتنفس فوق ٣٠ بالدقيقة أحمر. ثم افحص الإرواء: امتلاء شعري فوق ٢ ثانية أو غياب النبض الكعبري أحمر. ثم الحالة الذهنية: عدم اتباع أوامر بسيطة أحمر. والباقي أصفر. في مناوبتك، يرقد أمامك مصاب غير قادر على المشي أثناء الفرز السريع. تقيم التنفّس التلقائي وتجد أن معدل التنفس يتجاوز ثلاثين نفساً في الدقيقة. تقوم فوراً بوضع علامة حمراء وتصعّد الملاحظة للنقل العاجل.',
         kp: [
           'Walk? Green',
           'Not breathing after airway reposition: black; over 30 breaths: red',
@@ -420,8 +420,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Colours and what they mean for transport',
         tAr: 'الألوان ومعناها للنقل',
-        en: 'Red is immediate, life-threatening but treatable, transport first. Yellow is delayed, serious but stable for now. Green is minor, walking wounded. Black is deceased or, where resources are exhausted, expectant. The system is repeated as casualties are re-sorted, because a yellow can become red. Tag with the colour visible, record time and a casualty number, and never spend time on treatment that delays sorting the rest.',
-        ar: 'الأحمر فوري يهدد الحياة لكنه قابل للعلاج ويُنقل أولاً. والأصفر مؤجل خطير لكنه مستقر حالياً. والأخضر بسيط وماشٍ. والأسود متوفى أو مؤجل عند نفاد الموارد. ويُعاد النظام مع إعادة فرز المصابين فقد يصبح الأصفر أحمر. وضع البطاقة بلون ظاهر وسجّل الوقت ورقم المصاب ولا تصرف وقتاً على علاج يؤخر فرز الباقين.',
+        en: 'Red is immediate, life-threatening but treatable, transport first. Yellow is delayed, serious but stable for now. Green is minor, walking wounded. Black is deceased or, where resources are exhausted, expectant. The system is repeated as casualties are re-sorted, because a yellow can become red. Tag with the colour visible, record time and a casualty number, and never spend time on treatment that delays sorting the rest. During handover, a patient previously categorized as yellow shows signs of deterioration. You re-sort the casualty immediately because clinical status can change rapidly in these situations. You update the visible colour tag and document the new time and findings for transport.',
+        ar: 'الأحمر فوري يهدد الحياة لكنه قابل للعلاج ويُنقل أولاً. والأصفر مؤجل خطير لكنه مستقر حالياً. والأخضر بسيط وماشٍ. والأسود متوفى أو مؤجل عند نفاد الموارد. ويُعاد النظام مع إعادة فرز المصابين فقد يصبح الأصفر أحمر. وضع البطاقة بلون ظاهر وسجّل الوقت ورقم المصاب ولا تصرف وقتاً على علاج يؤخر فرز الباقين. أثناء تسليم الوردية، يُظهر مريض تم تصنيفه مسبقاً على أنه أصفر علامات تدهور. تعيد فرز المصاب فوراً لأن الحالة السريرية يمكن أن تتغير بسرعة في هذه المواقف. تقوم بتحديث بطاقة اللون المرئية وتوثيق الوقت الجديد والموجودات لأغراض النقل.',
         kp: [
           'Red first transport, yellow delayed, green minor, black deceased or expectant',
           'Re-sort: yellow can become red',
@@ -436,8 +436,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Paediatric differences and command',
         tAr: 'الفروق عند الأطفال والقيادة',
-        en: 'Children are sorted with JumpSTART: the breathing threshold is lower, and children who are apnoeic may be given five rescue breaths before being categorised. Hypoxia and hypothermia develop fast in small bodies, so keep them warm. Command and control matters as much as clinical skill: one person assigns sectors, controls access, tracks casualty numbers and prevents rescuers from converging on the most dramatic casualty.',
-        ar: 'يُفرز الأطفال بنظام JumpSTART: عتبة التنفس أدنى، والطفل المتوقف التنفس قد يُعطى خمس أنفاس إنقاذية قبل التصنيف. ونقص الأكسجين وانخفاض الحرارة يتطوران سريعاً في الأجسام الصغيرة فحافظ على الدفء. والقيادة والسيطرة لا تقل أهمية عن المهارة: شخص واحد يحدد القطاعات ويضبط الوصول ويتتبع أرقام المصابين ويمنع تركيز المنقذين على الحالة الأكثر إثارة.',
+        en: 'Children are sorted with JumpSTART: the breathing threshold is lower, and children who are apnoeic may be given five rescue breaths before being categorised. Hypoxia and hypothermia develop fast in small bodies, so keep them warm. Command and control matters as much as clinical skill: one person assigns sectors, controls access, tracks casualty numbers and prevents rescuers from converging on the most dramatic casualty. At the bedside, a small child requires specialised assessment using the JumpSTART method. You check the airway and prepare to deliver rescue breaths while keeping the small body warm against rapid hypothermia. You document the steps and report the status to the sector commander.',
+        ar: 'يُفرز الأطفال بنظام JumpSTART: عتبة التنفس أدنى، والطفل المتوقف التنفس قد يُعطى خمس أنفاس إنقاذية قبل التصنيف. ونقص الأكسجين وانخفاض الحرارة يتطوران سريعاً في الأجسام الصغيرة فحافظ على الدفء. والقيادة والسيطرة لا تقل أهمية عن المهارة: شخص واحد يحدد القطاعات ويضبط الوصول ويتتبع أرقام المصابين ويمنع تركيز المنقذين على الحالة الأكثر إثارة. عند السرير، يتطلب طفل صغير تقييماً متخصصاً باستخدام نظام فرز الأطفال JumpSTART. تفحص مجرى الهواء وتستعد لإعطاء أنفاس الإنقاذ مع إبقاء الجسم الصغير دافئاً ضد انخفاض حرارة الجسم السريع. توثق الخطوات وتُبلغ عن الحالة لقائد القطاع.',
         kp: [
           'JumpSTART: lower breathing threshold, five rescue breaths',
           'Children lose heat and oxygen fast; keep warm',
@@ -571,8 +571,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Why a fixed order',
         tAr: 'لماذا ترتيب ثابت',
-        en: 'ABCDE is airway, breathing, circulation, disability, exposure. It exists because life threats kill in a predictable order: an obstructed airway kills in minutes, a tension pneumothorax in minutes, a major haemorrhage in minutes, a rising intracranial pressure in hours. A fixed order means no life threat is skipped under pressure, and every clinician covers the same ground.',
-        ar: 'ABCDE هو المجرى والتنفس والدوران والعجز والكشف. ووُجد لأن مهددات الحياة تقتل بترتيب متوقع: انسداد المجرى يقتل في دقائق وريح الصدر الضاغطة في دقائق والنزف الكبير في دقائق وارتفاع الضغط داخل القحف في ساعات. والترتيب الثابت يعني عدم إغفال أي مهدد تحت الضغط وتغطية كل طبيب الأرضية نفسها.',
+        en: 'ABCDE is airway, breathing, circulation, disability, exposure. It exists because life threats kill in a predictable order: an obstructed airway kills in minutes, a tension pneumothorax in minutes, a major haemorrhage in minutes, a rising intracranial pressure in hours. A fixed order means no life threat is skipped under pressure, and every clinician covers the same ground. In the emergency department, you notice a breathless patient gasping for air and clutching the chest while staff rush around the room. You immediately follow the fixed order of the primary survey to address potential life threats without missing a single step. You then escalate your findings to the senior team and document every action taken.',
+        ar: 'ABCDE هو المجرى والتنفس والدوران والعجز والكشف. ووُجد لأن مهددات الحياة تقتل بترتيب متوقع: انسداد المجرى يقتل في دقائق وريح الصدر الضاغطة في دقائق والنزف الكبير في دقائق وارتفاع الضغط داخل القحف في ساعات. والترتيب الثابت يعني عدم إغفال أي مهدد تحت الضغط وتغطية كل طبيب الأرضية نفسها. في قسم الطوارئ، تلاحظ مريضاً يعاني من ضيق في التنفس ويلتقط أنفاسه بينما يتسرع الطاقم حول الغرفة. أنت تتبع فوراً الترتيب الثابت للتقييم الأولي لمعالجة التهديدات المحتملة للحياة دون تفويت أي خطوة واحدة. ثم تصعّد الموجودات إلى الفريق المسؤول وتوثيق كل إجراء تم اتخاذه.',
         kp: [
           'Airway, Breathing, Circulation, Disability, Exposure',
           'Threats kill in a predictable order',
@@ -587,8 +587,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Treat as you assess',
         tAr: 'عالج أثناء التقييم',
-        en: 'The primary survey is not a data collection exercise. If the airway is obstructed you open it, then move on. If there is no breathing you ventilate. If there is catastrophic haemorrhage you control it, which in trauma is done before airway as a C-ABC modification. You do not complete the survey before acting on a threat you have found; you treat and re-check.',
-        ar: 'المسح الأولي ليس جمع بيانات. إن كان المجرى مسدوداً تفتحه ثم تتقدم. وإن لم يكن هناك تنفس تُهوّي. وإن كان هناك نزف كارثي تضبطه، وهذا في الرضح يُفعل قبل المجرى كتعديل C-ABC. ولا تكمل المسح قبل التصرف على مهدد وجدته، بل تعالج وتعيد الفحص.',
+        en: 'The primary survey is not a data collection exercise. If the airway is obstructed you open it, then move on. If there is no breathing you ventilate. If there is catastrophic haemorrhage you control it, which in trauma is done before airway as a C-ABC modification. You do not complete the survey before acting on a threat you have found; you treat and re-check. On your shift, you discover a silent patient with severe facial trauma and catastrophic haemorrhage requiring immediate physical intervention. You do not wait to finish the entire assessment before controlling the bleeding and opening the airway. You quickly treat the acute threat, recheck the vital signs, and call for urgent medical assistance.',
+        ar: 'المسح الأولي ليس جمع بيانات. إن كان المجرى مسدوداً تفتحه ثم تتقدم. وإن لم يكن هناك تنفس تُهوّي. وإن كان هناك نزف كارثي تضبطه، وهذا في الرضح يُفعل قبل المجرى كتعديل C-ABC. ولا تكمل المسح قبل التصرف على مهدد وجدته، بل تعالج وتعيد الفحص. في مناوبتك، تكتشف مريضاً صامتاً يعاني من إصابة حادة في الوجه ونزيف كارثي يتطلب تدخلاً جسدياً فورياً. أنت لا تنتظر حتى تنتهي من التقييم بأكمله قبل السيطرة على النزيف وفتح مجرى الهواء. تقوم بسرعة بمعالجة التهديد الحاد، وإعادة فحص العلامات الحيوية، وطلب المساعدة الطبية العاجلة.',
         kp: [
           'Find a threat, treat it, then continue',
           'Trauma: catastrophic haemorrhage control before airway (C-ABC)',
@@ -603,8 +603,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What each letter looks for',
         tAr: 'ما يبحث عنه كل حرف',
-        en: 'A: can the patient speak? Is there stridor, gurgling or a foreign body? B: respiratory rate, effort, symmetry, oxygen saturation, breath sounds, and speaking in full sentences. C: pulse, blood pressure, capillary refill, skin colour and temperature, mental state, and visible bleeding. D: level of consciousness, pupils, blood glucose. E: undress, look for hidden bleeding, rashes, burns, and keep the patient warm.',
-        ar: 'A: هل يتكلم المريض؟ هل هناك صرير أو غرغرة أو جسم غريب؟ B: معدل التنفس والجهد والتناظر والتشبع وأصوات التنفس والتحدث بجمل كاملة. C: النبض والضغط والامتلاء الشعري ولون الجلد وحرارته والحالة الذهنية والنزف الظاهر. D: مستوى الوعي والحدقات وسكر الدم. E: اكشف وابحث عن نزف خفي وطفح وحروق وأبقِ المريض دافئاً.',
+        en: 'A: can the patient speak? Is there stridor, gurgling or a foreign body? B: respiratory rate, effort, symmetry, oxygen saturation, breath sounds, and speaking in full sentences. C: pulse, blood pressure, capillary refill, skin colour and temperature, mental state, and visible bleeding. D: level of consciousness, pupils, blood glucose. E: undress, look for hidden bleeding, rashes, burns, and keep the patient warm. During handover, you examine a quiet patient and check the airway for stridor, the breathing for tachypnoea, and the circulation for cool skin. You note the capillary refill time, assess the conscious level, and expose the body fully, keeping the patient warm and covered as far as possible, to inspect for hidden rashes or burns. You immediately record these physical signs and report any concerns.',
+        ar: 'A: هل يتكلم المريض؟ هل هناك صرير أو غرغرة أو جسم غريب؟ B: معدل التنفس والجهد والتناظر والتشبع وأصوات التنفس والتحدث بجمل كاملة. C: النبض والضغط والامتلاء الشعري ولون الجلد وحرارته والحالة الذهنية والنزف الظاهر. D: مستوى الوعي والحدقات وسكر الدم. E: اكشف وابحث عن نزف خفي وطفح وحروق وأبقِ المريض دافئاً. خلال تسليم العمل، تفحص مريضاً هادئاً وتفحص مجرى الهواء بحثاً عن الصرير، والتنفس بحثاً عن سرعة التنفس، والدورة الدموية بحثاً عن الجلد البارد. تلاحظ زمن امتلاء الشعيرات، وتقيّم مستوى الوعي، وتكشف الجسم كاملاً مع إبقاء المريض دافئاً ومغطى قدر الإمكان لفحص أي طفح أو حروق خفية. تسجل هذه العلامات الجسدية فوراً وتبلغ عن أي مخاوف.',
         kp: [
           'A: speech, stridor, gurgling, foreign body',
           'B: rate, effort, symmetry, saturation, full sentences',
@@ -619,8 +619,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Reassessment and handover',
         tAr: 'إعادة التقييم والتسليم',
-        en: 'Reassess after any intervention and whenever the patient changes. Record a full set of observations including respiratory rate, which is the earliest and most neglected sign of deterioration. Hand over with a structure that names the problem, the interventions and the trend: the receiving team needs to know whether the patient is improving or worsening, not only the latest number.',
-        ar: 'أعد التقييم بعد أي تدخل وكلما تغير المريض. وسجّل مجموعة كاملة من العلامات بما فيها معدل التنفس، فهو أبكر علامات التدهور وأكثرها إغفالاً. وسلّم ببنية تسمي المشكلة والتدخلات والاتجاه: يحتاج الفريق المستلم معرفة إن كان المريض يتحسن أو يسوء لا آخر رقم فقط.',
+        en: 'Reassess after any intervention and whenever the patient changes. Record a full set of observations including respiratory rate, which is the earliest and most neglected sign of deterioration. Hand over with a structure that names the problem, the interventions and the trend: the receiving team needs to know whether the patient is improving or worsening, not only the latest number. In the critical care unit, you reassess the patient after every intervention and carefully record the respiratory rate as the earliest sign of deterioration. You hand over the clinical trend to the receiving team to show whether the condition is improving or worsening. You document all observations and maintain clear communication with colleagues.',
+        ar: 'أعد التقييم بعد أي تدخل وكلما تغير المريض. وسجّل مجموعة كاملة من العلامات بما فيها معدل التنفس، فهو أبكر علامات التدهور وأكثرها إغفالاً. وسلّم ببنية تسمي المشكلة والتدخلات والاتجاه: يحتاج الفريق المستلم معرفة إن كان المريض يتحسن أو يسوء لا آخر رقم فقط. في وحدة العناية المركزة، تعيد تقييم المريض بعد كل تدخل وتسجل بعناية معدل التنفس باعتباره العلامة الأبكر للتدهور. تقوم بتسليم الاتجاه السريري إلى الفريق المتلقي لتوضيح ما إذا كانت الحالة تتحسن أو تسوء. توثق جميع الملاحظات وتحافظ على التواصل الواضح مع الزملاء.',
         kp: [
           'Reassess after every intervention and on any change',
           'Respiratory rate is the earliest, most neglected sign',
@@ -640,8 +640,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Airway, Breathing, Circulation, Disability, Exposure', 'Assessment, Baseline, Care, Discharge, Evaluation', 'Airway, Bleeding, Consciousness, Drugs, Environment', 'Alert, Blood, Chest, Deficit, Extremities'],
         oAr: ['المجرى والتنفس والدوران والعجز والكشف', 'التقييم والأساس والرعاية والخروج والتقييم', 'المجرى والنزف والوعي والأدوية والبيئة', 'الانتباه والدم والصدر والعجز والأطراف'],
         c: 0,
-        e: 'The sequence follows the order in which life threats kill.',
-        eAr: 'التسلسل يتبع ترتيب قتل مهددات الحياة: الطريق الهوائي ثم التنفس ثم الدوران.',
+        e: 'The sequence follows the order in which life threats kill. Airway and breathing problems are treated before circulation, and exposure comes last so nothing hidden is missed once the immediate threats are controlled.',
+        eAr: 'التسلسل يتبع ترتيب قتل مهددات الحياة: الطريق الهوائي ثم التنفس ثم الدوران. وتعالج مشكلات مجرى الهواء والتنفس قبل الدوران، ويأتي الكشف أخيراً حتى لا يفوت شيء مخفي بعد السيطرة على التهديدات الفورية.',
       },
       {
         q: 'The correct approach when a life threat is found during the primary survey is to:',
@@ -685,8 +685,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['A', 'B', 'C', 'E'],
         oAr: ['A', 'B', 'C', 'E'],
         c: 2,
-        e: 'These are perfusion findings, assessed in circulation.',
-        eAr: 'هذه موجودات إرواء تُقيَّم في الدوران: النبض والجلد ومستوى الوعي.',
+        e: 'These are perfusion findings, assessed in circulation. Pale clammy skin, delayed refill and a weak pulse together point to poor tissue perfusion, so the nurse escalates rather than waiting for the blood pressure to fall.',
+        eAr: 'هذه موجودات إرواء تُقيَّم في الدوران: النبض والجلد ومستوى الوعي. فالجلد الشاحب الرطب وتأخر الامتلاء وضعف النبض معاً تدل على ضعف إرواء الأنسجة، فيصعد الممرض الحالة ولا ينتظر هبوط ضغط الدم.',
       },
       {
         q: 'In D, which two checks are essential?',
@@ -754,8 +754,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Recognising a threatened airway',
         tAr: 'التعرف على مجرى مهدد',
-        en: 'A threatened airway shows itself before it obstructs: stridor, a muffled or hoarse voice, drooling, difficulty swallowing, a snoring or gurgling sound, and paradoxical chest movement. Look at the patient: are they agitated, sitting forward, refusing to lie flat? A patient who cannot speak in full sentences has a problem. Trust these signs more than the oxygen saturation, which stays normal until obstruction is nearly complete.',
-        ar: 'يُظهر المجرى المهدد نفسه قبل أن ينسد: صرير وصوت مكتوم أو أجش وسيلان لعاب وصعوبة بلع وشخير أو غرغرة وحركة صدر متناقضة. انظر للمريض: هل هو متململ جالس للأمام رافض للاستلقاء؟ من لا يستطيع التحدث بجمل كاملة لديه مشكلة. ثق بهذه العلامات أكثر من التشبع الذي يبقى طبيعياً حتى يقترب الانسداد من الاكتمال.',
+        en: 'A threatened airway shows itself before it obstructs: stridor, a muffled or hoarse voice, drooling, difficulty swallowing, a snoring or gurgling sound, and paradoxical chest movement. Look at the patient: are they agitated, sitting forward, refusing to lie flat? A patient who cannot speak in full sentences has a problem. Trust these signs more than the oxygen saturation, which stays normal until obstruction is nearly complete. In the emergency department, you notice stridor and a muffled voice in an agitated patient sitting upright. You immediately escalate your concerns to the medical team and prepare suction equipment. You recheck breathing sounds and document the airway threat clearly.',
+        ar: 'يُظهر المجرى المهدد نفسه قبل أن ينسد: صرير وصوت مكتوم أو أجش وسيلان لعاب وصعوبة بلع وشخير أو غرغرة وحركة صدر متناقضة. انظر للمريض: هل هو متململ جالس للأمام رافض للاستلقاء؟ من لا يستطيع التحدث بجمل كاملة لديه مشكلة. ثق بهذه العلامات أكثر من التشبع الذي يبقى طبيعياً حتى يقترب الانسداد من الاكتمال. في قسم الطوارئ، تلاحظ صريراً وصوتاً مكتوماً لدى مريض مضطرب يجلس في وضعية منتصبة. تقوم فوراً بتصعيد مخاوفك إلى الفريق الطبي وتجهيز معدات الشفط. تعيد فحص أصوات التنفس وتوثق خطر مجرى الهواء بوضوح.',
         kp: [
           'Stridor, hoarse voice, drooling, gurgling, paradoxical movement',
           'Sitting forward, agitation, cannot speak in sentences',
@@ -770,8 +770,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Positioning and simple manoeuvres',
         tAr: 'التوضيح والمناورات البسيطة',
-        en: 'Head tilt and chin lift opens the airway in most patients; jaw thrust is used when cervical injury is suspected. Recovery position protects a breathing patient with a reduced consciousness. Sit up any patient who can tolerate it and who is breathless. In an obstructed patient who is still coughing, encourage coughing; start back blows and abdominal thrusts only when the cough becomes silent or ineffective.',
-        ar: 'رفع الرأس والذقن يفتح المجرى في معظم المرضى، ويُستخدم دفع الفك عند الشك بإصابة عنقية. ووضعية الإفاقة تحمي المريض المتنفس منخفض الوعي. وأجلس من يتحمل الجلوس ويعاني ضيق نفس. وفي المريض المنسد الذي ما زال يسعل شجعه على السعال، وابدأ الضربات الظهرية والدفعات البطنية فقط عندما يصبح السعال صامتاً أو غير فعال.',
+        en: 'Head tilt and chin lift opens the airway in most patients; jaw thrust is used when cervical injury is suspected. Recovery position protects a breathing patient with a reduced consciousness. Sit up any patient who can tolerate it and who is breathless. In an obstructed patient who is still coughing, encourage coughing; start back blows and abdominal thrusts only when the cough becomes silent or ineffective. On your shift, you find a drowsy patient snoring with a partially obstructed airway and no suspected neck injury. You apply head tilt and chin lift, clear visible secretions, and call for help while watching chest movement and breathing sounds. You recheck oxygenation and responsiveness, escalate if obstruction persists, and document what worked.',
+        ar: 'رفع الرأس والذقن يفتح المجرى في معظم المرضى، ويُستخدم دفع الفك عند الشك بإصابة عنقية. ووضعية الإفاقة تحمي المريض المتنفس منخفض الوعي. وأجلس من يتحمل الجلوس ويعاني ضيق نفس. وفي المريض المنسد الذي ما زال يسعل شجعه على السعال، وابدأ الضربات الظهرية والدفعات البطنية فقط عندما يصبح السعال صامتاً أو غير فعال. في مناوبتك، تجد مريضاً نعساناً يشخر ومجرى هوائه مسدود جزئياً دون اشتباه في إصابة بالرقبة. تطبق إمالة الرأس ورفع الذقن، وتزيل الإفرازات الظاهرة، وتطلب المساعدة بينما تراقب حركة الصدر وأصوات التنفس. تعيد فحص الأكسجة والاستجابة، وتصعّد الحالة إن استمر الانسداد، وتوثق ما نجح.',
         kp: [
           'Head tilt chin lift; jaw thrust with suspected cervical injury',
           'Recovery position for reduced consciousness; sit breathless patients up',
@@ -786,8 +786,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Adjuncts and when to escalate',
         tAr: 'المساعدات ومتى تُصعّد',
-        en: 'An oropharyngeal airway keeps the tongue off the posterior pharynx in an unconscious patient with no gag reflex; a nasopharyngeal airway suits a patient with trismus, but is avoided with base of skull fracture. Both are bridges. Supraglottic devices and intubation need trained staff. Escalate early: a patient needing frequent suctioning, tiring, or with rising carbon dioxide needs a definitive airway, not another adjunct.',
-        ar: 'المجرى الفموي البلعومي يبعد اللسان عن البلعوم الخلفي في فاقد الوعي بلا منعكس تقيؤ، والمجرى الأنفي البلعومي يناسب مريضاً بتشنج فكي لكنه يُتجنب في كسر قاعدة القحف. وكلاهما جسر. والأجهزة فوق المزمارية والتنبيب تحتاج فريقاً مدرباً. وصعّد مبكراً: من يحتاج شفطاً متكرراً أو يتعب أو يرتفع ثاني أكسيد الكربون لديه يحتاج مجرى نهائياً لا مساعداً آخر.',
+        en: 'An oropharyngeal airway keeps the tongue off the posterior pharynx in an unconscious patient with no gag reflex; a nasopharyngeal airway suits a patient with trismus, but is avoided with base of skull fracture. Both are bridges. Supraglottic devices and intubation need trained staff. Escalate early: a patient needing frequent suctioning, tiring, or with rising carbon dioxide needs a definitive airway, not another adjunct. In the critical care unit, you see an unconscious patient with no gag reflex and the tongue obstructing the airway. You safely insert an oropharyngeal airway to keep the posterior pharynx clear. You recheck oxygenation and escalate early for a definitive airway.',
+        ar: 'المجرى الفموي البلعومي يبعد اللسان عن البلعوم الخلفي في فاقد الوعي بلا منعكس تقيؤ، والمجرى الأنفي البلعومي يناسب مريضاً بتشنج فكي لكنه يُتجنب في كسر قاعدة القحف. وكلاهما جسر. والأجهزة فوق المزمارية والتنبيب تحتاج فريقاً مدرباً. وصعّد مبكراً: من يحتاج شفطاً متكرراً أو يتعب أو يرتفع ثاني أكسيد الكربون لديه يحتاج مجرى نهائياً لا مساعداً آخر. في وحدة العناية المركزة، ترى مريضاً فاقداً للوعي ليس لديه منعكس تقيؤ ولسانه يسد مجرى الهواء. تقوم بأمان بإدخال مجرى هواء فموي بلعومي لإبقاء البلعوم الخلفي مفتوحاً. تعيد فحص الأكسجة وتصعد مبكراً للحصول على مجرى هواء نهائي.',
         kp: [
           'Oropharyngeal: no gag reflex; nasopharyngeal: trismus, avoid base of skull fracture',
           'Adjuncts are bridges; supraglottic and intubation need trained staff',
@@ -802,8 +802,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Nursing care of the intubated patient',
         tAr: 'الرعاية التمريضية للمنَبَّب',
-        en: 'Confirm tube position, secure it, and record the depth at the teeth. Monitor for a rising airway pressure, a leak, or a change in the waveform. Keep the head at 30 degrees, provide oral care with chlorhexidine where policy supports it, and check cuff pressure. Watch for the two common failures: an unplanned extubation during turning, and a blocked tube from dried secretions.',
-        ar: 'أكد موضع الأنبوب وثبته وسجّل العمق عند الأسنان. وراقب ارتفاع ضغط المجرى أو تسريباً أو تغيراً في الموجة. وأبقِ الرأس على ٣٠ درجة وقدّم رعاية الفم بالكلورهيكسيدين حيث تدعم السياسة وتحقق من ضغط الحزامة. وراقب الفشلين الشائعين: النزع غير المخطط أثناء التقليب وانسداد الأنبوب بالإفرازات الجافة.',
+        en: 'Confirm tube position, secure it, and record the depth at the teeth. Monitor for a rising airway pressure, a leak, or a change in the waveform. Keep the head at 30 degrees, provide oral care with chlorhexidine where policy supports it, and check cuff pressure. Watch for the two common failures: an unplanned extubation during turning, and a blocked tube from dried secretions. During handover, you check an intubated patient and record the exact depth of the tube at the teeth. You maintain the head elevation and carefully monitor for rising airway pressure. You recheck the tube security and document your findings.',
+        ar: 'أكد موضع الأنبوب وثبته وسجّل العمق عند الأسنان. وراقب ارتفاع ضغط المجرى أو تسريباً أو تغيراً في الموجة. وأبقِ الرأس على ٣٠ درجة وقدّم رعاية الفم بالكلورهيكسيدين حيث تدعم السياسة وتحقق من ضغط الحزامة. وراقب الفشلين الشائعين: النزع غير المخطط أثناء التقليب وانسداد الأنبوب بالإفرازات الجافة. خلال تسليم العمل، تفحص مريضاً منبّباً وتسجل العمق الدقيق للأنبوب عند الأسنان. تحافظ على رفع رأس السرير وتراقب بعناية ارتفاع ضغط مجرى الهواء. تعيد فحص تثبيت الأنبوب وتوثق نتائجك.',
         kp: [
           'Confirm and secure tube, record depth',
           'Head up 30 degrees, oral care, cuff pressure',
@@ -937,8 +937,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Indications, not routine',
         tAr: 'دواعي لا روتين',
-        en: 'Suction when the patient cannot clear secretions: visible secretions, coarse or bubbling breath sounds, a cough that does not clear, rising airway pressure, or desaturation with a known cause. Suctioning is not a scheduled task; routine intervals cause trauma, hypoxia and infection. Assess first, suction on evidence, and reassess after.',
-        ar: 'اشفط عندما يعجز المريض عن إفرازاته: إفرازات ظاهرة أو أصوات خشنة أو فقاعية أو سعال لا ينظف أو ارتفاع ضغط المجرى أو هبوط تشبع بسببه معروف. والشفط ليس مهمة مجدولة، والفترات الروتينية تسبب رضحاً ونقص أكسجين وعدوى. قيّم أولاً واشفط بالدليل وأعد التقييم بعد.',
+        en: 'Suction when the patient cannot clear secretions: visible secretions, coarse or bubbling breath sounds, a cough that does not clear, rising airway pressure, or desaturation with a known cause. Suctioning is not a scheduled task; routine intervals cause trauma, hypoxia and infection. Assess first, suction on evidence, and reassess after. During handover, you notice visible secretions and hear coarse bubbling breath sounds as the patient struggles to clear fluid independently. You assess the clinical signs to confirm the need for intervention rather than performing routine scheduled suctioning. You then reassess the airway and document the findings clearly.',
+        ar: 'اشفط عندما يعجز المريض عن إفرازاته: إفرازات ظاهرة أو أصوات خشنة أو فقاعية أو سعال لا ينظف أو ارتفاع ضغط المجرى أو هبوط تشبع بسببه معروف. والشفط ليس مهمة مجدولة، والفترات الروتينية تسبب رضحاً ونقص أكسجين وعدوى. قيّم أولاً واشفط بالدليل وأعد التقييم بعد. وأثناء التسليم، تلاحظ إفرازات واضحة وتسمع أصوات تنفس خشنة وفقاعية بينما يكافح المريض لإخراج الإفرازات بنفسه. أنت تقيم العلامات السريرية لتأكيد الحاجة إلى التدخل بدلاً من إجراء عملية شفط روتينية مجدولة. بعد ذلك، تعيد تقييم مجرى الهواء وتوثق النتائج بوضوح.',
         kp: [
           'Indications: visible secretions, coarse sounds, ineffective cough, high pressure, desaturation',
           'Not a scheduled task',
@@ -953,8 +953,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Technique and limits',
         tAr: 'التقنية والحدود',
-        en: 'Pre-oxygenate with 100 percent oxygen for at least 30 seconds when the patient is hypoxic, use a sterile catheter for artificial airways, and keep the procedure under 15 seconds with no more than two passes. Limit negative pressure to about 120 mmHg in adults and less in children. Insert without suction, apply suction only on withdrawal, and rotate gently.',
-        ar: 'أعطِ أكسجيناً ١٠٠٪ لمدة ٣٠ ثانية على الأقل عند نقص الأكسجين واستخدم قسطرة معقمة للمجاري الصناعية وأبقِ الإجراء تحت ١٥ ثانية وبمرورين كحد أقصى. وحدّد الضغط السلبي بنحو ١٢٠ ملم زئبق في البالغين وأقل في الأطفال. أدخل دون شفط وطبّق الشفط عند السحب فقط وأدر بلطف.',
+        en: 'Pre-oxygenate with 100 percent oxygen for at least 30 seconds when the patient is hypoxic, use a sterile catheter for artificial airways, and keep the procedure under 15 seconds with no more than two passes. Limit negative pressure to about 120 mmHg in adults and less in children. Insert without suction, apply suction only on withdrawal, and rotate gently. On your shift, you pre-oxygenate the hypoxic patient and select a sterile catheter to keep the procedure under the fifteen second limit with no more than two passes. You insert the catheter without suction, apply negative pressure only on withdrawal while rotating gently, and monitor the response. You then check vital signs and document the procedure.',
+        ar: 'أعطِ أكسجيناً ١٠٠٪ لمدة ٣٠ ثانية على الأقل عند نقص الأكسجين واستخدم قسطرة معقمة للمجاري الصناعية وأبقِ الإجراء تحت ١٥ ثانية وبمرورين كحد أقصى. وحدّد الضغط السلبي بنحو ١٢٠ ملم زئبق في البالغين وأقل في الأطفال. أدخل دون شفط وطبّق الشفط عند السحب فقط وأدر بلطف. في ورديتك، تقوم بالأكسجة المسبقة للمريض المصاب بنقص الأكسجة وتختار قسطرة معقمة لإبقاء الإجراء ضمن حد الخمس عشرة ثانية وبما لا يزيد عن محاولتين. تدخل القسطرة بدون شفط، وتطبق الضغط السلبي فقط عند السحب مع التدوير بلطف، وتراقب الاستجابة. بعد ذلك تفحص العلامات الحيوية وتوثق الإجراء.',
         kp: [
           'Pre-oxygenate 30 seconds when hypoxic',
           'Under 15 seconds, two passes maximum',
@@ -969,8 +969,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Complications to watch for',
         tAr: 'المضاعفات المطلوب مراقبتها',
-        en: 'Hypoxia from prolonged suctioning and atelectasis; bradycardia from vagal stimulation, which is most dangerous in infants; mucosal trauma and bleeding; raised intracranial pressure; and infection from non-sterile technique. Stop immediately if the heart rate falls, the patient desaturates badly, or bleeding appears. Record the character and amount of secretions, which tell you about infection and hydration.',
-        ar: 'نقص الأكسجين من الشفط المطول وانخدار الرئة، وبطء القلب من التنبيه المبهمي وهو أخطر في الرضع، ورضح المخاطية والنزف، وارتفاع الضغط داخل القحف، والعدوى من تقنية غير معقمة. توقف فوراً إن هبط معدل القلب أو هبط التشبع بشدة أو ظهر نزف. وسجّل صفة الإفرازات وكميتها فهي تخبر عن العدوى والترطيب.',
+        en: 'Hypoxia from prolonged suctioning and atelectasis; bradycardia from vagal stimulation, which is most dangerous in infants; mucosal trauma and bleeding; raised intracranial pressure; and infection from non-sterile technique. Stop immediately if the heart rate falls, the patient desaturates badly, or bleeding appears. Record the character and amount of secretions, which tell you about infection and hydration. In the critical care unit, you watch closely for sudden bradycardia or mucosal trauma during the airway clearance procedure. You stop immediately if the heart rate falls or bleeding appears, as vagal stimulation and tissue damage can occur. You then record the character and amount of secretions in the notes.',
+        ar: 'نقص الأكسجين من الشفط المطول وانخدار الرئة، وبطء القلب من التنبيه المبهمي وهو أخطر في الرضع، ورضح المخاطية والنزف، وارتفاع الضغط داخل القحف، والعدوى من تقنية غير معقمة. توقف فوراً إن هبط معدل القلب أو هبط التشبع بشدة أو ظهر نزف. وسجّل صفة الإفرازات وكميتها فهي تخبر عن العدوى والترطيب. في وحدة العناية المركزة، تراقب عن كثب بحثاً عن بطء القلب المفاجئ أو رض الغشاء المخاطي أثناء إجراء تنظيف مجرى الهواء. تتوقف فوراً إذا انخفض معدل ضربات القلب أو ظهر نزيف، حيث يمكن أن يحدث تحفيز مبهمي وتلف في الأنسجة. بعد ذلك تسجل طبيعة وكمية الإفرازات في الملاحظات.',
         kp: [
           'Hypoxia, atelectasis, vagal bradycardia, trauma, raised ICP, infection',
           'Stop on bradycardia, severe desaturation or bleeding',
@@ -985,8 +985,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Alternatives that reduce suctioning',
         tAr: 'بدائل تقلل الشفط',
-        en: 'Hydration, humidification, chest physiotherapy, positioning, effective cough coaching and pain control reduce the need to suction. In a patient with a weak cough, a cough-assist device moves secretions higher where they can be cleared. Review whether the patient is dry, whether the humidifier is working, and whether analgesia is limiting the cough, before adding another suction pass.',
-        ar: 'الترطيب والترطيب الرطب والعلاج الفيزيائي الصدري والتوضيح وتدريب السعال الفعال وضبط الألم تقلل الحاجة للشفط. وفي مريض بسعال ضعيف ينقل جهاز مساعدة السعال الإفرازات لأعلى حيث يمكن إخراجها. وراجع إن كان المريض جافاً أو المرطب معطلاً أو الألم يحد السعال قبل إضافة مرور شفط آخر.',
+        en: 'Hydration, humidification, chest physiotherapy, positioning, effective cough coaching and pain control reduce the need to suction. In a patient with a weak cough, a cough-assist device moves secretions higher where they can be cleared. Review whether the patient is dry, whether the humidifier is working, and whether analgesia is limiting the cough, before adding another suction pass. In the emergency department, you review whether the patient is dry, whether the humidifier is working, and whether analgesia is limiting the cough before adding another suction pass. You ensure proper positioning and hydration to help move secretions higher naturally. You then reassess the breathing effort and update the medical team.',
+        ar: 'الترطيب والترطيب الرطب والعلاج الفيزيائي الصدري والتوضيح وتدريب السعال الفعال وضبط الألم تقلل الحاجة للشفط. وفي مريض بسعال ضعيف ينقل جهاز مساعدة السعال الإفرازات لأعلى حيث يمكن إخراجها. وراجع إن كان المريض جافاً أو المرطب معطلاً أو الألم يحد السعال قبل إضافة مرور شفط آخر. في قسم الطوارئ، تراجع ما إذا كان المريض جافاً، وما إذا كان المرطب يعمل، وما إذا كان تسكين الألم يحد من السعال قبل إضافة خطوة شفط أخرى. تتأكد من الوضعية الصحيحة والترطيب للمساعدة في تحريك الإفرازات لأعلى بشكل طبيعي. بعد ذلك تعيد تقييم جهد التنفس وتبلغ الفريق الطبي.',
         kp: [
           'Hydration, humidification, physiotherapy, positioning, cough coaching, analgesia',
           'Cough-assist for weak cough',
@@ -1120,8 +1120,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The chain of survival',
         tAr: 'سلسلة البقاء',
-        en: 'Survival after out-of-hospital cardiac arrest depends on a chain: early recognition and call for help, early CPR, early defibrillation, advanced care, and post-arrest care. Every minute without CPR and defibrillation reduces survival by roughly 7 to 10 percent. The nurse part is recognition, immediate high-quality compressions and rapid access to a defibrillator.',
-        ar: 'يعتمد البقاء بعد توقف القلب خارج المستشفى على سلسلة: التعرف المبكر وطلب المساعدة والإنعاش المبكر والرجفان المبكر والرعاية المتقدمة ورعاية ما بعد التوقف. وكل دقيقة دون إنعاش ورجفان تقلل البقاء بنحو ٧ إلى ١٠ بالمئة. ودور الممرض هو التعرف والضغطات الفورية عالية الجودة والوصول السريع لجهاز الرجفان.',
+        en: 'Survival after out-of-hospital cardiac arrest depends on a chain: early recognition and call for help, early CPR, early defibrillation, advanced care, and post-arrest care. Every minute without CPR and defibrillation reduces survival by roughly 7 to 10 percent. The nurse part is recognition, immediate high-quality compressions and rapid access to a defibrillator. In the emergency department, you find a collapsed patient who is unresponsive and not breathing normally. You immediately recognise cardiac arrest, shout for emergency assistance, and begin rapid chest compressions. As compressions continue, you note the exact time of collapse and hand over the events to the arriving resuscitation team.',
+        ar: 'يعتمد البقاء بعد توقف القلب خارج المستشفى على سلسلة: التعرف المبكر وطلب المساعدة والإنعاش المبكر والرجفان المبكر والرعاية المتقدمة ورعاية ما بعد التوقف. وكل دقيقة دون إنعاش ورجفان تقلل البقاء بنحو ٧ إلى ١٠ بالمئة. ودور الممرض هو التعرف والضغطات الفورية عالية الجودة والوصول السريع لجهاز الرجفان. في قسم الطوارئ، تجد مريضاً منهاراً لا يستجيب ولا يتنفس بشكل طبيعي. أنت تتعرف فوراً على توقف القلب، وتصرخ طلباً للمساعدة الطارئة، وتبدأ ضغطات الصدر السريعة. وبينما تستمر الضغطات توثق وقت الانهيار بدقة وتسلم مجريات الأمور إلى فريق الإنعاش القادم.',
         kp: [
           'Recognition, CPR, defibrillation, advanced care, post-arrest care',
           'Each minute without CPR or defibrillation costs 7 to 10 percent survival',
@@ -1136,8 +1136,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'High-quality compressions',
         tAr: 'ضغطات عالية الجودة',
-        en: 'Push hard and fast at the lower half of the sternum: 5 to 6 cm deep, 100 to 120 per minute, with full recoil and minimal interruption. Ratio is 30 compressions to 2 breaths for a single rescuer, and with an advanced airway compressions become continuous at 100 to 120 with one breath every 6 seconds. Change the compressor every 2 minutes, because quality falls before the rescuer notices fatigue.',
-        ar: 'اضغط بقوة وسرعة على النصف السفلي من القص: عمق ٥ إلى ٦ سم وبمعدل ١٠٠ إلى ١٢٠ بالدقيقة مع ارتداد كامل وأقل انقطاع. والنسبة ٣٠ ضغطة لنفسين لمنقذ واحد، ومع مجرى متقدم تصبح الضغطات مستمرة ١٠٠ إلى ١٢٠ مع نفس كل ٦ ثوانٍ. وبدّل الضاغط كل دقيقتين لأن الجودة تهبط قبل أن يلاحظ المنقذ التعب.',
+        en: 'Push hard and fast at the lower half of the sternum: 5 to 6 cm deep, 100 to 120 per minute, with full recoil and minimal interruption. Ratio is 30 compressions to 2 breaths for a single rescuer, and with an advanced airway compressions become continuous at 100 to 120 with one breath every 6 seconds. Change the compressor every 2 minutes, because quality falls before the rescuer notices fatigue. On your shift, you position the unresponsive patient flat on a firm surface and kneel beside the bed. You deliver deep, rapid chest compressions while maintaining the correct ratio, ensuring full recoil. You then rotate compressors before fatigue sets in and hand over the ongoing compressions to the next nurse.',
+        ar: 'اضغط بقوة وسرعة على النصف السفلي من القص: عمق ٥ إلى ٦ سم وبمعدل ١٠٠ إلى ١٢٠ بالدقيقة مع ارتداد كامل وأقل انقطاع. والنسبة ٣٠ ضغطة لنفسين لمنقذ واحد، ومع مجرى متقدم تصبح الضغطات مستمرة ١٠٠ إلى ١٢٠ مع نفس كل ٦ ثوانٍ. وبدّل الضاغط كل دقيقتين لأن الجودة تهبط قبل أن يلاحظ المنقذ التعب. في مناوبتك، تضع المريض غير المستجيب بشكل مسطح على سطح صلب وتركع بجوار السرير. أنت تقدم ضغطات صدر عميقة وسريعة مع الحفاظ على النسبة الصحيحة، وتضمن ارتداد الصدر بالكامل. ثم تبدل الضاغطين قبل أن يبتدئ التعب وتسلم الضغطات المستمرة للممرض التالي.',
         kp: [
           '5 to 6 cm deep, 100 to 120 per minute, full recoil',
           '30:2 without advanced airway; continuous with one breath per 6 seconds',
@@ -1152,8 +1152,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Defibrillation and the AED',
         tAr: 'الرجفان وجهاز الرجفان الآلي',
-        en: 'Attach the AED as soon as it arrives and let it analyse without anyone touching the patient. Shock for ventricular fibrillation and pulseless ventricular tachycardia; do not shock asystole or pulseless electrical activity. Resume compressions immediately after the shock without checking a pulse, because a perfusing rhythm rarely returns at once and hands-off time costs lives. Dry the chest and remove patches if needed.',
-        ar: 'ألصق جهاز الرجفان الآلي بمجرد وصوله ودعه يحلل دون لمس أحد للمريض. اصدم في الرجفان البطيني وتسرع البطين بلا نبض، ولا تصدم في اللانظمية أو النشاط الكهربائي بلا نبض. واستأنف الضغطات فوراً بعد الصدمة دون فحص النبض، فنادراً ما يعود نظم مروٍ فوراً ووقت رفع الأيدي يكلف أرواحاً. وجفف الصدر وأزل اللواصق إن لزم.',
+        en: 'Attach the AED as soon as it arrives and let it analyse without anyone touching the patient. Shock for ventricular fibrillation and pulseless ventricular tachycardia; do not shock asystole or pulseless electrical activity. Resume compressions immediately after the shock without checking a pulse, because a perfusing rhythm rarely returns at once and hands-off time costs lives. Dry the chest and remove patches if needed. During handover, you quickly attach the automated external defibrillator pads to the bare, dry chest of the pulseless patient. You ensure no one touches the patient while the device analyses the rhythm and delivers a shock. You then resume chest compressions immediately and document the shock delivery time.',
+        ar: 'ألصق جهاز الرجفان الآلي بمجرد وصوله ودعه يحلل دون لمس أحد للمريض. اصدم في الرجفان البطيني وتسرع البطين بلا نبض، ولا تصدم في اللانظمية أو النشاط الكهربائي بلا نبض. واستأنف الضغطات فوراً بعد الصدمة دون فحص النبض، فنادراً ما يعود نظم مروٍ فوراً ووقت رفع الأيدي يكلف أرواحاً. وجفف الصدر وأزل اللواصق إن لزم. أثناء التسليم، تقوم بسرعة بتثبيت لصاقات مزيل الرجفان الخارجي الآلي على صدر المريض فاقد النبض الجاف والعاري. وتتأكد من عدم لمس أحد للمريض بينما يقوم الجهاز بتحليل النظم وإعطاء صدمة. ثم تستأنف ضغطات الصدر فوراً وتوثق وقت إعطاء الصدمة.',
         kp: [
           'Analyse with nobody touching; shock VF and pulseless VT only',
           'Resume compressions immediately, no pulse check',
@@ -1168,8 +1168,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Teamwork and human factors',
         tAr: 'العمل الجماعي والعوامل البشرية',
-        en: 'A resuscitation is a team performance: a leader who names roles, a compressor, an airway person, a monitor and drugs person, and a recorder with a timer. Close the loop by name ("Ahmed, give adrenaline 1 mg now"). Announce when 2 minutes have passed. Call for help early and nominate someone to meet the team. Debrief afterwards, because the next arrest is improved by what the team learns from this one.',
-        ar: 'الإنعاش أداء جماعي: قائد يسمي الأدوار وضاغط وشخص للمجرى وآخر للمراقبة والأدوية ومسجل بمؤقت. وأغلق الحلقة بالاسم ("أحمد، أعطِ أدرينالين ١ ملغ الآن"). وأعلن مرور دقيقتين. واطلب المساعدة مبكراً وحدد من يستقبل الفريق. وناقش بعدها، فالتوقف التالي يتحسن بما يتعلمه الفريق من هذا.',
+        en: 'A resuscitation is a team performance: a leader who names roles, a compressor, an airway person, a monitor and drugs person, and a recorder with a timer. Close the loop by name ("Ahmed, give adrenaline 1 mg now"). Announce when 2 minutes have passed. Call for help early and nominate someone to meet the team. Debrief afterwards, because the next arrest is improved by what the team learns from this one. In the critical care unit, you assign specific resuscitation roles clearly to every available staff member around the arrested patient. You use closed loop communication to direct urgent tasks and announce when two minutes of compressions have elapsed. You then record all interventions meticulously and participate in the post event team debrief.',
+        ar: 'الإنعاش أداء جماعي: قائد يسمي الأدوار وضاغط وشخص للمجرى وآخر للمراقبة والأدوية ومسجل بمؤقت. وأغلق الحلقة بالاسم ("أحمد، أعطِ أدرينالين ١ ملغ الآن"). وأعلن مرور دقيقتين. واطلب المساعدة مبكراً وحدد من يستقبل الفريق. وناقش بعدها، فالتوقف التالي يتحسن بما يتعلمه الفريق من هذا. في وحدة العناية المركزة، توزع أدوار الإنعاش المحددة بوضوح على كل فرد متاح من الطاقم حول المريض المتوقف قلبه. وتستخدم التواصل المغلق لتوجيه المهام العاجلة وتعلن عندما تنقضي دقيقتان من الضغطات. ثم تسجل جميع التدخلات بدقة وتشارك في مناقشة ما بعد الحدث مع الفريق.',
         kp: [
           'Named roles: leader, compressor, airway, monitor/drugs, recorder',
           'Close the loop by name; announce the 2-minute cycle',
@@ -1303,8 +1303,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The adult cardiac arrest algorithm',
         tAr: 'خوارزمية توقف القلب عند البالغ',
-        en: 'Advanced life support builds on high-quality CPR: a rhythm check every 2 minutes, a shock for VF or pulseless VT, adrenaline 1 mg every 3 to 5 minutes, and amiodarone after the third shock. For non-shockable rhythms, give adrenaline as early as possible and continue CPR while you search for reversible causes. Nothing in the algorithm replaces good compressions.',
-        ar: 'يُبنى دعم الحياة المتقدم على إنعاش عالي الجودة: فحص النظم كل دقيقتين وصدمة في الرجفان البطيني أو تسرع البطين بلا نبض وأدرينالين ١ ملغ كل ٣ إلى ٥ دقائق وأميودارون بعد الصدمة الثالثة. وفي النظم غير القابلة للصدم أعطِ الأدرينالين مبكراً وواصل الإنعاش أثناء البحث عن الأسباب القابلة للعكس. ولا شيء في الخوارزمية يغني عن ضغطات جيدة.',
+        en: 'Advanced life support builds on high-quality CPR: a rhythm check every 2 minutes, a shock for VF or pulseless VT, adrenaline 1 mg every 3 to 5 minutes, and amiodarone after the third shock. For non-shockable rhythms, give adrenaline as early as possible and continue CPR while you search for reversible causes. Nothing in the algorithm replaces good compressions. At the bedside, you notice the rhythm monitor shows a non-shockable trace while you continue uninterrupted chest compressions. You immediately administer the prescribed adrenaline as early as possible to the patient. Next, you prepare for the upcoming two-minute rhythm check and escalate your findings to the team leader.',
+        ar: 'يُبنى دعم الحياة المتقدم على إنعاش عالي الجودة: فحص النظم كل دقيقتين وصدمة في الرجفان البطيني أو تسرع البطين بلا نبض وأدرينالين ١ ملغ كل ٣ إلى ٥ دقائق وأميودارون بعد الصدمة الثالثة. وفي النظم غير القابلة للصدم أعطِ الأدرينالين مبكراً وواصل الإنعاش أثناء البحث عن الأسباب القابلة للعكس. ولا شيء في الخوارزمية يغني عن ضغطات جيدة. عند السرير، تلاحظ أن شاشة مراقبة نظم القلب تظهر تخطيطاً غير قابل للصدمة بينما تستمر في ضغط الصدر دون انقطاع. تقوم فوراً بإعطاء الأدرينالين الموصوف في أقرب وقت ممكن للمريض. بعد ذلك، تستعد لفحص النظم القادم خلال دقيقتين وتصعد ملاحظاتك إلى قائد الفريق.',
         kp: [
           'Rhythm check every 2 minutes; shock VF/pulseless VT',
           'Adrenaline 1 mg every 3 to 5 minutes; amiodarone after the third shock',
@@ -1319,8 +1319,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Reversible causes',
         tAr: 'الأسباب القابلة للعكس',
-        en: 'The four Hs and four Ts: hypoxia, hypovolaemia, hypo or hyperkalaemia and metabolic causes, hypothermia; thrombosis (coronary or pulmonary), tamponade, tension pneumothorax, toxins. A resuscitation that does not respond usually has one of these. The team should ask out loud which cause is being treated, and use ultrasound where available to answer the question rather than guess.',
-        ar: 'الأربعة H والأربعة T: نقص الأكسجين ونقص الحجم واضطراب البوتاسيوم والأسباب الاستقلابية وانخفاض الحرارة، والتخثر (تاجي أو رئوي) والدكّ وريح الصدر الضاغطة والسموم. والإنعاش الذي لا يستجيب غالباً لديه أحدها. وعلى الفريق أن يسأل بصوت مسموع أي سبب يُعالج وأن يستخدم الموجات فوق الصوتية حيث توفرت للإجابة بدل التخمين.',
+        en: 'The four Hs and four Ts: hypoxia, hypovolaemia, hypo or hyperkalaemia and metabolic causes, hypothermia; thrombosis (coronary or pulmonary), tamponade, tension pneumothorax, toxins. A resuscitation that does not respond usually has one of these. The team should ask out loud which cause is being treated, and use ultrasound where available to answer the question rather than guess. In the emergency department, you observe that the patient fails to respond to ongoing resuscitation efforts despite continuous chest compressions. You prompt the team aloud to consider possible reversible causes such as hypovolaemia or tension pneumothorax. Finally, you assist with bedside ultrasound to guide treatment and document the discussion clearly.',
+        ar: 'الأربعة H والأربعة T: نقص الأكسجين ونقص الحجم واضطراب البوتاسيوم والأسباب الاستقلابية وانخفاض الحرارة، والتخثر (تاجي أو رئوي) والدكّ وريح الصدر الضاغطة والسموم. والإنعاش الذي لا يستجيب غالباً لديه أحدها. وعلى الفريق أن يسأل بصوت مسموع أي سبب يُعالج وأن يستخدم الموجات فوق الصوتية حيث توفرت للإجابة بدل التخمين. في قسم الطوارئ، تلاحظ أن المريض لا يستجيب لجهود إنعاش القلب المستمرة على الرغم من ضغط الصدر المتواصل. تحث الفريق بصوت عالٍ على النظر في الأسباب القابلة للعكس المحتملة مثل نقص حجم الدم أو استرواح الصدر الضاغظ. أخيراً، تساعد في إجراء الموجات فوق الصوتية بجانب السرير لتوجيه العلاج وتوثيق المناقشة بوضوح.',
         kp: [
           '4 Hs and 4 Ts',
           'Non-responding arrest usually has a reversible cause',
@@ -1335,8 +1335,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Airway and drugs in ALS',
         tAr: 'المجرى والأدوية في الدعم المتقدم',
-        en: 'A supraglottic airway or intubation is placed by trained staff without interrupting compressions; once in place, ventilate 10 times per minute and do not hyperventilate, which raises intrathoracic pressure and reduces coronary flow. Drugs go intravenously where possible, otherwise intraosseously. Flush after each drug so it reaches the circulation, and record the time of every dose.',
-        ar: 'يُركب المجرى فوق المزماري أو الأنبوب من فريق مدرب دون إيقاف الضغطات، وبعد تثبيته هوِّ ١٠ مرات بالدقيقة ولا تفرط التهوية لأنها ترفع الضغط داخل الصدر وتقلل الإرواء التاجي. والأدوية وريدياً حيث أمكن وإلا داخل العظم. واغسل بعد كل دواء ليصل للدوران وسجّل وقت كل جرعة.',
+        en: 'A supraglottic airway or intubation is placed by trained staff without interrupting compressions; once in place, ventilate 10 times per minute and do not hyperventilate, which raises intrathoracic pressure and reduces coronary flow. Drugs go intravenously where possible, otherwise intraosseously. Flush after each drug so it reaches the circulation, and record the time of every dose. In the critical care unit, a trained clinician inserts an advanced airway into the patient without interrupting your ongoing compressions. You then monitor ventilation to ensure breaths are delivered at the correct rate without hyperventilation. Afterwards, you flush the vascular access and document the exact time of the drug administration.',
+        ar: 'يُركب المجرى فوق المزماري أو الأنبوب من فريق مدرب دون إيقاف الضغطات، وبعد تثبيته هوِّ ١٠ مرات بالدقيقة ولا تفرط التهوية لأنها ترفع الضغط داخل الصدر وتقلل الإرواء التاجي. والأدوية وريدياً حيث أمكن وإلا داخل العظم. واغسل بعد كل دواء ليصل للدوران وسجّل وقت كل جرعة. في وحدة العناية المركزة، يقوم ممارس مدرب بإدخال مجرى هواء متقدم للمريض دون مقاطعة ضغط الصدر المستمر. تقوم بعد ذلك بمراقبة التهوية للتأكد من إعطاء الأنفاس بالمعدل الصحيح دون فرط التهوية. بعد ذلك، تغسل المنفذ الوريدي بعد الدواء وتوثيق الوقت الدقيق لإعطاء الدواء.',
         kp: [
           'Advanced airway without stopping compressions',
           '10 breaths per minute; avoid hyperventilation',
@@ -1351,8 +1351,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Leadership and after the event',
         tAr: 'القيادة وبعد الحدث',
-        en: 'The leader stands back, names the plan aloud, allocates tasks and asks for the next rhythm check. They also decide when to stop: after 20 minutes of asystole with no reversible cause, or when the team agrees futility applies, and they communicate that decision clearly. Afterwards: debrief the team, document times and drugs, support the family, and consider the staff involved, who may need a break.',
-        ar: 'يقف القائد للخلف ويعلن الخطة بصوت مسموع ويوزع المهام ويطلب فحص النظم التالي. ويقرر أيضاً متى يتوقف: بعد ٢٠ دقيقة من اللانظمية بلا سبب قابل للعكس أو عندما يتفق الفريق على انطباق عدم الجدوى، ويبلغ القرار بوضوح. وبعدها: ناقش الفريق ووثّق الأوقات والأدوية وادعم الأسرة واعتبر العاملين المشاركين الذين قد يحتاجون راحة.',
+        en: 'The leader stands back, names the plan aloud, allocates tasks and asks for the next rhythm check. They also decide when to stop: after 20 minutes of asystole with no reversible cause, or when the team agrees futility applies, and they communicate that decision clearly. Afterwards: debrief the team, document times and drugs, support the family, and consider the staff involved, who may need a break. On your shift, the team leader stands back to name the clear resuscitation plan and allocate specific tasks during the cardiac arrest. You actively participate in the subsequent debriefing session with the patient care team after the event. Lastly, you complete the required documentation of all times and medications while supporting the staff.',
+        ar: 'يقف القائد للخلف ويعلن الخطة بصوت مسموع ويوزع المهام ويطلب فحص النظم التالي. ويقرر أيضاً متى يتوقف: بعد ٢٠ دقيقة من اللانظمية بلا سبب قابل للعكس أو عندما يتفق الفريق على انطباق عدم الجدوى، ويبلغ القرار بوضوح. وبعدها: ناقش الفريق ووثّق الأوقات والأدوية وادعم الأسرة واعتبر العاملين المشاركين الذين قد يحتاجون راحة. في نوبتك، يتراجع قائد الفريق إلى الخلف لتحديد خطة الإنعاش الواضحة وتوزيع المهام المحددة أثناء توقف القلب. تشارك بفعالية في مناقشة ما بعد الحدث مع فريق الرعاية بعد الحدث. أخيراً، تكمل التوثيق المطلوب لجميع الأوقات والأدوية مع دعم طاقم العمل.',
         kp: [
           'Leader names the plan, allocates and calls rhythm checks',
           'Decide and communicate when to stop',
@@ -1486,8 +1486,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What defibrillation does',
         tAr: 'ما يفعله الرجفان',
-        en: 'Defibrillation delivers a transthoracic current that depolarises a critical mass of myocardium at once, so the disorganised ventricular fibrillation stops and the natural pacemakers can resume. It works only when the heart is in a shockable rhythm and the current reaches the myocardium, so pad position, contact and chest preparation matter as much as the energy setting.',
-        ar: 'يُمرر الرجفان تياراً عبر الصدر يزيل استقطاب كتلة حرجة من العضلة القلبية دفعة واحدة فيتوقف الرجفان البطيني غير المنظم وتستطيع منظمات النظم الطبيعية العودة. ولا ينجح إلا إذا كان القلب في نظم قابل للصدم ووصل التيار للعضلة، فموضع الأقطاب والتلامس وتحضير الصدر لا تقل أهمية عن الطاقة.',
+        en: 'Defibrillation delivers a transthoracic current that depolarises a critical mass of myocardium at once, so the disorganised ventricular fibrillation stops and the natural pacemakers can resume. It works only when the heart is in a shockable rhythm and the current reaches the myocardium, so pad position, contact and chest preparation matter as much as the energy setting. At the bedside, you notice the monitor shows chaotic ventricular fibrillation and the patient is unresponsive. You immediately ensure the conductive pads make firm contact with the chest to deliver the transthoracic current. You then quickly recheck that the disorganised rhythm stops so natural pacemakers can resume.',
+        ar: 'يُمرر الرجفان تياراً عبر الصدر يزيل استقطاب كتلة حرجة من العضلة القلبية دفعة واحدة فيتوقف الرجفان البطيني غير المنظم وتستطيع منظمات النظم الطبيعية العودة. ولا ينجح إلا إذا كان القلب في نظم قابل للصدم ووصل التيار للعضلة، فموضع الأقطاب والتلامس وتحضير الصدر لا تقل أهمية عن الطاقة. بجانب السرير، تلاحظ أن الشاشة تعرض رجفاناً بطينياً فوضوياً وأن المريض فاقد للوعي. تتأكد فوراً من أن اللصاقات الموصلة تلامس الصدر بقوة لتوصيل التيار عبر الصدر. ثم تعيد التحقق بسرعة من توقف النظم غير المنظم لكي تستعيد ناظمات القلب الطبيعية عملها.',
         kp: [
           'Depolarises a critical mass of myocardium at once',
           'Only for shockable rhythms',
@@ -1502,8 +1502,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Energy and safety',
         tAr: 'الطاقة والسلامة',
-        en: 'Use the manufacturer recommended energy for the device, typically 150 to 200 joules biphasic for the first adult shock, and follow the device guidance for subsequent shocks. Safety is absolute: announce "shocking, stand clear", check nobody is touching the bed or patient, confirm oxygen is away from the chest, and only then deliver. Never defibrillate a patient with a pulse or in asystole.',
-        ar: 'استخدم الطاقة الموصى بها من المصنع للجهاز، عادة ١٥٠ إلى ٢٠٠ جول ثنائي الطور للصدمة الأولى للبالغ، واتبع إرشاد الجهاز للصدمات التالية. والسلامة مطلقة: أعلن "صدم، ابتعدوا" وتحقق من عدم لمس أحد للسرير أو المريض وتأكد من إبعاد الأكسجين عن الصدر ثم أطلق. ولا تصدم مريضاً بنبض أو في اللانظمية.',
+        en: 'Use the manufacturer recommended energy for the device, typically 150 to 200 joules biphasic for the first adult shock, and follow the device guidance for subsequent shocks. Safety is absolute: announce "shocking, stand clear", check nobody is touching the bed or patient, confirm oxygen is away from the chest, and only then deliver. Never defibrillate a patient with a pulse or in asystole. In the critical care unit, you prepare to deliver the manufacturer recommended energy for the device to the adult patient. You announce clear safety warnings and check that nobody is touching the bed before you press the button. You deliver the shock only to a pulseless patient in a shockable rhythm, then document the time and energy used.',
+        ar: 'استخدم الطاقة الموصى بها من المصنع للجهاز، عادة ١٥٠ إلى ٢٠٠ جول ثنائي الطور للصدمة الأولى للبالغ، واتبع إرشاد الجهاز للصدمات التالية. والسلامة مطلقة: أعلن "صدم، ابتعدوا" وتحقق من عدم لمس أحد للسرير أو المريض وتأكد من إبعاد الأكسجين عن الصدر ثم أطلق. ولا تصدم مريضاً بنبض أو في اللانظمية. في وحدة العناية المركزة، تستعد لتوصيل الطاقة الموصى بها من قبل الشركة المصنعة للجهاز للمريض البالغ. تعلن تحذيرات الأمان الواضحة وتتحقق من عدم لمس أي شخص للسرير قبل الضغط على الزر. ولا تصدم إلا مريضاً بلا نبض وفي نظم قابل للصدم، ثم توثق وقت الصدمة والطاقة المستخدمة.',
         kp: [
           '150 to 200 J biphasic for the first adult shock, per device guidance',
           'Announce, check everyone clear, oxygen away',
@@ -1518,8 +1518,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Immediately after the shock',
         tAr: 'مباشرة بعد الصدمة',
-        en: 'Resume compressions at once for 2 minutes without a pulse check or rhythm analysis. Then reassess. If a perfusing rhythm returns, move to post-resuscitation care: airway and oxygenation targeted at normal saturations, blood pressure support, a 12-lead ECG, treatment of the cause, and controlled temperature where indicated. Do not give oxygen to excess; titrate to 94 to 98 percent.',
-        ar: 'استأنف الضغطات فوراً لدقيقتين دون فحص نبض أو تحليل نظم. ثم أعد التقييم. وإن عاد نظم مروٍ فانتقل لرعاية ما بعد الإنعاش: مجرى وأكسجة بهدف تشبع طبيعي ودعم الضغط وتخطيط ١٢ قطباً وعلاج السبب وضبط الحرارة حيث يُستطب. ولا تفرط الأكسجين بل اضبطه على ٩٤ إلى ٩٨ بالمئة.',
+        en: 'Resume compressions at once for 2 minutes without a pulse check or rhythm analysis. Then reassess. If a perfusing rhythm returns, move to post-resuscitation care: airway and oxygenation targeted at normal saturations, blood pressure support, a 12-lead ECG, treatment of the cause, and controlled temperature where indicated. Do not give oxygen to excess; titrate to 94 to 98 percent. During handover, you watch the team resume chest compressions at once for two minutes without a pulse check. You then reassess, and if a perfusing rhythm has returned you help provide blood pressure support while monitoring oxygen saturation carefully. You promptly document the findings and escalate any clinical concerns to the senior clinician.',
+        ar: 'استأنف الضغطات فوراً لدقيقتين دون فحص نبض أو تحليل نظم. ثم أعد التقييم. وإن عاد نظم مروٍ فانتقل لرعاية ما بعد الإنعاش: مجرى وأكسجة بهدف تشبع طبيعي ودعم الضغط وتخطيط ١٢ قطباً وعلاج السبب وضبط الحرارة حيث يُستطب. ولا تفرط الأكسجين بل اضبطه على ٩٤ إلى ٩٨ بالمئة. خلال تسليم العمل، تشاهد الفريق يستأنف ضغطات الصدر فوراً لمدة دقيقتين دون فحص النبض. ثم تعيد التقييم، وإذا عاد نظم مُروٍّ تساعد في دعم ضغط الدم مع مراقبة تشبع الأكسجين بعناية. توثق النتائج فوراً وتصعد أي مخاوف سريرية إلى الطبيب المسؤول.',
         kp: [
           'Compressions at once for 2 minutes, no pulse check',
           'If ROSC: airway, oxygen 94 to 98 percent, BP support, 12-lead, treat cause',
@@ -1534,8 +1534,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Special situations',
         tAr: 'حالات خاصة',
-        en: 'In a wet patient dry the chest before pads go on. Remove transdermal patches and move them away from the pads. An implanted device may need pads placed clear of it, and a pacemaker will need checking afterwards. In pregnancy, defibrillate with standard energy and prioritise maternal survival. Do not delay a shock to move a patient unless the environment is unsafe for the team.',
-        ar: 'في المريض المبلل جفف الصدر قبل الأقطاب. وأزل اللواصق الجلدية وباعدها عن الأقطاب. وقد يحتاج الجهاز المزروع لوضع الأقطاب بعيداً عنه، ويُفحص الناظم بعده. وفي الحمل اصدم بالطاقة المعيارية وأعطِ الأولوية لبقاء الأم. ولا تؤخر الصدمة لنقل المريض إلا إذا كانت البيئة غير آمنة للفريق.',
+        en: 'In a wet patient dry the chest before pads go on. Remove transdermal patches and move them away from the pads. An implanted device may need pads placed clear of it, and a pacemaker will need checking afterwards. In pregnancy, defibrillate with standard energy and prioritise maternal survival. Do not delay a shock to move a patient unless the environment is unsafe for the team. In the emergency department, you notice the wet patient needs a dried chest before you apply the pads. You remove transdermal patches from the pad site and place the pads clear of any implanted device. You then check the pacemaker afterwards and document all interventions in the patient record.',
+        ar: 'في المريض المبلل جفف الصدر قبل الأقطاب. وأزل اللواصق الجلدية وباعدها عن الأقطاب. وقد يحتاج الجهاز المزروع لوضع الأقطاب بعيداً عنه، ويُفحص الناظم بعده. وفي الحمل اصدم بالطاقة المعيارية وأعطِ الأولوية لبقاء الأم. ولا تؤخر الصدمة لنقل المريض إلا إذا كانت البيئة غير آمنة للفريق. في قسم الطوارئ، تلاحظ أن المريض المبلل يحتاج إلى تجفيف صدره قبل وضع اللصاقات. تزيل اللصاقات عبر الجلد من موضع اللصاقات وتضع لصاقات الجهاز بعيداً عن أي جهاز مزروع. ثم تتأكد من فحص ناظم القلب بعد ذلك وتوثق جميع التدخلات في سجل المريض.',
         kp: [
           'Dry wet chests, remove patches, work around implanted devices',
           'Pregnancy: standard energy, maternal survival first',
@@ -1669,8 +1669,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Read it the same way every time',
         tAr: 'اقرأه بالطريقة نفسها كل مرة',
-        en: 'Read every ECG in a fixed order: rate, rhythm, axis, then intervals and waveforms, then ST segments. Ask first whether the patient is stable, because a sick patient with a slow rhythm needs treatment before a full interpretation. A systematic read catches what a quick glance misses, and it protects you from seeing only the abnormality you expected.',
-        ar: 'اقرأ كل تخطيط بترتيب ثابت: المعدل والنظم والمحور ثم الفواصل والموجات ثم قطع ST. واسأل أولاً إن كان المريض مستقراً، فالمريض المتدهور بنظم بطيء يحتاج علاجاً قبل تفسير كامل. والقراءة المنظمة تلتقط ما يفوته النظر السريع وتحميك من رؤية الشذوذ المتوقع فقط.',
+        en: 'Read every ECG in a fixed order: rate, rhythm, axis, then intervals and waveforms, then ST segments. Ask first whether the patient is stable, because a sick patient with a slow rhythm needs treatment before a full interpretation. A systematic read catches what a quick glance misses, and it protects you from seeing only the abnormality you expected. In the emergency department, you inspect the monitor of a breathless patient using a fixed reading order to protect yourself from missing subtle findings. You check stability before you calculate the rate, axes and intervals to decide if immediate therapy is required. You document your systematic findings and escalate any acute changes to the senior team.',
+        ar: 'اقرأ كل تخطيط بترتيب ثابت: المعدل والنظم والمحور ثم الفواصل والموجات ثم قطع ST. واسأل أولاً إن كان المريض مستقراً، فالمريض المتدهور بنظم بطيء يحتاج علاجاً قبل تفسير كامل. والقراءة المنظمة تلتقط ما يفوته النظر السريع وتحميك من رؤية الشذوذ المتوقع فقط. في قسم الطوارئ، تفحص شاشة مراقبة مريض ضيق النفس باستخدام ترتيب ثابت لقراءة التخطيط حتى لا تفوتك الموجودات الدقيقة. تتحقق من استقرار المريض قبل حساب المعدل والمحاور والفواصل لتحديد ما إذا كان العلاج الفوري مطلوبا. توثق موجوداتك المنهجية وتصعّد أي تغيرات حادة إلى الفريق المسؤول.',
         kp: [
           'Rate, rhythm, axis, intervals, waveforms, ST segments',
           'Is the patient stable? Treatment before full interpretation',
@@ -1685,8 +1685,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Rate and rhythm',
         tAr: 'المعدل والنظم',
-        en: 'Rate: count large squares between R waves and divide 300 by that number, or count QRS complexes in 30 large squares and multiply by 10 for irregular rhythms. Rhythm: is every QRS preceded by a P wave, is the PR constant, is the rhythm regular? Sinus rhythm has upright P waves in lead II with a constant PR. Irregular narrow-complex rhythms are usually atrial fibrillation.',
-        ar: 'المعدل: عدّ المربعات الكبيرة بين موجتي R واقسم ٣٠٠ على العدد، أو عدّ مركبات QRS في ٣٠ مربعاً كبيراً واضرب في ١٠ للنظم غير المنتظم. والنظم: هل كل QRS مسبوق بموجة P وهل PR ثابت وهل النظم منتظم؟ ونظم الجيب له موجات P موجبة في المسرى II مع PR ثابت. والنظم غير المنتظم ضيق المركب هو غالباً رجفان أذيني.',
+        en: 'Rate: count large squares between R waves and divide 300 by that number, or count QRS complexes in 30 large squares and multiply by 10 for irregular rhythms. Rhythm: is every QRS preceded by a P wave, is the PR constant, is the rhythm regular? Sinus rhythm has upright P waves in lead II with a constant PR. Irregular narrow-complex rhythms are usually atrial fibrillation. On your shift, you calculate the heart rate and assess the rhythm to check if every complex has a preceding P wave. You measure the intervals carefully to determine if the narrow-complex rhythm is irregular or regular. You document the rate and rhythm accurately and hand over the details to the incoming nurse.',
+        ar: 'المعدل: عدّ المربعات الكبيرة بين موجتي R واقسم ٣٠٠ على العدد، أو عدّ مركبات QRS في ٣٠ مربعاً كبيراً واضرب في ١٠ للنظم غير المنتظم. والنظم: هل كل QRS مسبوق بموجة P وهل PR ثابت وهل النظم منتظم؟ ونظم الجيب له موجات P موجبة في المسرى II مع PR ثابت. والنظم غير المنتظم ضيق المركب هو غالباً رجفان أذيني. في مناوبتك، تحسب معدل ضربات القلب وتقيم النظم للتحقق مما إذا كان كل مركب تسبقه موجة أذينية. تقيس الفترات بعناية لتحديد ما إذا كان النظم ضيق المركب منتظماً أو غير منتظم. توثق المعدل والنظم بدقة وتسلم التفاصيل إلى الممرض القادم.',
         kp: [
           'Rate: 300 divided by large squares, or count in 30 squares times 10',
           'Sinus: upright P in lead II, constant PR',
@@ -1701,8 +1701,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The rhythms that change management',
         tAr: 'النظم التي تغير التدبير',
-        en: 'Bradycardia matters when there is hypotension, confusion, chest pain or syncope, not by rate alone. Tachycardia is narrow or broad; broad-complex tachycardia is treated as ventricular until proven otherwise. Atrial fibrillation needs rate control and attention to stroke risk. Heart block: first degree is PR prolongation, second degree Mobitz I is progressive PR, Mobitz II is dropped beats with constant PR, third degree is complete dissociation.',
-        ar: 'بطء القلب يهم عند وجود هبوط ضغط أو تشوش أو ألم صدر أو إغماء لا بالمعدل وحده. وتسارع القلب ضيق أو عريض المركب، والعريض يُعالج كبطيني حتى يُثبت غير ذلك. والرجفان الأذيني يحتاج ضبط المعدل والانتباه لخطر الجلطة. وحصار القلب: الدرجة الأولى إطالة PR، والثانية موبيتز ١ تطاول PR، وموبيتز ٢ سقوط مركبات مع PR ثابت، والثالثة انفصال تام.',
+        en: 'Bradycardia matters when there is hypotension, confusion, chest pain or syncope, not by rate alone. Tachycardia is narrow or broad; broad-complex tachycardia is treated as ventricular until proven otherwise. Atrial fibrillation needs rate control and attention to stroke risk. Heart block: first degree is PR prolongation, second degree Mobitz I is progressive PR, Mobitz II is dropped beats with constant PR, third degree is complete dissociation. During handover, you notice a broad-complex tachycardia, escalate it promptly and prepare to treat it as ventricular until proven otherwise. You monitor the patient closely for signs of haemodynamic compromise and prepare the emergency equipment. You escalate your findings immediately and document the intervention in the bedside notes.',
+        ar: 'بطء القلب يهم عند وجود هبوط ضغط أو تشوش أو ألم صدر أو إغماء لا بالمعدل وحده. وتسارع القلب ضيق أو عريض المركب، والعريض يُعالج كبطيني حتى يُثبت غير ذلك. والرجفان الأذيني يحتاج ضبط المعدل والانتباه لخطر الجلطة. وحصار القلب: الدرجة الأولى إطالة PR، والثانية موبيتز ١ تطاول PR، وموبيتز ٢ سقوط مركبات مع PR ثابت، والثالثة انفصال تام. أثناء التسليم، تلاحظ تسرعاً واسع المركب وتصعّده فوراً وتستعد لمعاملته كبطيني حتى يثبت العكس. تراقب المريض عن كثب بحثا عن علامات تدهور الدورة الدموية وتجهز معدات الطوارئ. تصعد نتائجك فورا وتوثق التدخل في ملاحظات جانب السرير.',
         kp: [
           'Bradycardia matters with symptoms, not by rate alone',
           'Broad-complex tachycardia is treated as VT until proven otherwise',
@@ -1717,8 +1717,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Ischaemia and artefact',
         tAr: 'الإقفار والتشويش',
-        en: 'ST elevation in two contiguous leads suggests acute injury and needs urgent reperfusion; ST depression and T inversion suggest ischaemia. Compare with previous tracings. Beware artefact: a wandering baseline from movement, tremor that mimics flutter, and a loose electrode. Always interpret in the context of the patient, the lead placement and the clinical picture, not the strip alone.',
-        ar: 'ارتفاع ST في مسريين متجاورين يوحي بإصابة حادة ويحتاج إعادة إرواء عاجلة، وانخفاض ST وانعكاس T يوحيان بالإقفار. وقارن بالتخطيطات السابقة. واحذر التشويش: خط أساس متجول من الحركة ورجفة تحاكي الرفرفة وإلكتروداً مرتخياً. وفسّر دائماً في سياق المريض وموضع الأقطاب والصورة السريرية لا الشريط وحده.',
+        en: 'ST elevation in two contiguous leads suggests acute injury and needs urgent reperfusion; ST depression and T inversion suggest ischaemia. Compare with previous tracings. Beware artefact: a wandering baseline from movement, tremor that mimics flutter, and a loose electrode. Always interpret in the context of the patient, the lead placement and the clinical picture, not the strip alone. At the bedside, you see ST elevation in contiguous leads and suspect acute injury while checking for any wandering baseline artefact. You compare the current tracing with previous records and assess the clinical picture to ensure correct lead placement. You escalate the suspected injury urgently and document all your observations for the clinical team.',
+        ar: 'ارتفاع ST في مسريين متجاورين يوحي بإصابة حادة ويحتاج إعادة إرواء عاجلة، وانخفاض ST وانعكاس T يوحيان بالإقفار. وقارن بالتخطيطات السابقة. واحذر التشويش: خط أساس متجول من الحركة ورجفة تحاكي الرفرفة وإلكتروداً مرتخياً. وفسّر دائماً في سياق المريض وموضع الأقطاب والصورة السريرية لا الشريط وحده. بجانب السرير، ترى ارتفاعاً في قطعة ST في اتجاهات متجاورة وتشتبه في حدوث إصابة حادة أثناء التحقق من أي تشويش في خط الأساس. تقارن التخطيط الحالي بالسجلات السابقة وتقيم الصورة السريرية للتأكد من الموضع الصحيح للأقطاب. تصعد الإصابة المشتبه بها بشكل عاجل وتوثق جميع ملاحظاتك للفريق السريري.',
         kp: [
           'ST elevation in contiguous leads: urgent reperfusion',
           'ST depression and T inversion: ischaemia',
@@ -1747,8 +1747,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['50 per minute', '75 per minute', '100 per minute', '150 per minute'],
         oAr: ['٥٠ بالدقيقة', '٧٥ بالدقيقة', '١٠٠ بالدقيقة', '١٥٠ بالدقيقة'],
         c: 1,
-        e: '300 divided by 4 equals 75 beats per minute.',
-        eAr: '٣٠٠ مقسومة على ٤ مربعات كبيرة تساوي ٧٥ نبضة في الدقيقة.',
+        e: '300 divided by 4 equals 75 beats per minute. This shortcut works only for a regular rhythm; an irregular rhythm needs the rate counted over a longer strip instead.',
+        eAr: '٣٠٠ مقسومة على ٤ مربعات كبيرة تساوي ٧٥ نبضة في الدقيقة. وهذه الطريقة المختصرة تصلح للنظم المنتظم فقط، أما النظم غير المنتظم فيحتاج عد المعدل على شريط أطول.',
       },
       {
         q: 'An irregularly irregular narrow-complex rhythm with no clear P waves is most likely:',
@@ -1852,8 +1852,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Shockable versus non-shockable',
         tAr: 'قابل للصدم وغير قابل',
-        en: 'In cardiac arrest there are only two decisions that matter first: is there a shockable rhythm, and are we compressing well? Ventricular fibrillation and pulseless ventricular tachycardia are shockable. Pulseless electrical activity and asystole are not. Both groups get high-quality CPR, and the difference is the shock and the speed of finding a reversible cause.',
-        ar: 'في توقف القلب قرارَان مهمان أولاً: هل النظم قابل للصدم وهل نضغط بجودة؟ والرجفان البطيني وتسرع البطين بلا نبض قابلان للصدم. والنشاط الكهربائي بلا نبض واللانظمية غير قابلين. وكلتا المجموعتين تتلقيان إنعاشاً عالي الجودة، والفرق هو الصدمة وسرعة إيجاد سبب قابل للعكس.',
+        en: 'In cardiac arrest there are only two decisions that matter first: is there a shockable rhythm, and are we compressing well? Ventricular fibrillation and pulseless ventricular tachycardia are shockable. Pulseless electrical activity and asystole are not. Both groups get high-quality CPR, and the difference is the shock and the speed of finding a reversible cause. On your shift, you see the monitor show a chaotic rhythm without any QRS complexes in an unresponsive patient. You immediately start high quality chest compressions while calling for the defibrillator team. You then recheck the rhythm to see if it is shockable and prepare to escalate care.',
+        ar: 'في توقف القلب قرارَان مهمان أولاً: هل النظم قابل للصدم وهل نضغط بجودة؟ والرجفان البطيني وتسرع البطين بلا نبض قابلان للصدم. والنشاط الكهربائي بلا نبض واللانظمية غير قابلين. وكلتا المجموعتين تتلقيان إنعاشاً عالي الجودة، والفرق هو الصدمة وسرعة إيجاد سبب قابل للعكس. في ورديتك، ترى الشاشة تعرض نظماً فوضوياً بدون أي مركبات كيو آر إس في مريض فاقد للوعي. تبدأ فوراً بعمل ضغطات صدر عالية الجودة بينما تستدعي فريق جهاز مزيل الرجفان. ثم تعيد فحص النظم لمعرفة ما إذا كان قابلاً للصدم وتستعد لتصعيد الرعاية.',
         kp: [
           'Shockable: VF and pulseless VT',
           'Non-shockable: PEA and asystole',
@@ -1868,8 +1868,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Recognising each rhythm',
         tAr: 'التعرف على كل نظم',
-        en: 'VF is chaotic with no identifiable QRS; coarse VF has large amplitude, fine VF looks almost flat. Pulseless VT is a broad regular tachycardia at 150 to 250 with no output. PEA is an organised rhythm on the monitor with no palpable pulse, which is why you must always check for a pulse in an unresponsive patient. Asystole is a flat line, confirmed in two leads and with the leads connected.',
-        ar: 'الرجفان فوضوي بلا QRS مميز، والخشن بسعة كبيرة والناعم يكاد يكون مسطحاً. وتسرع البطين بلا نبض تسارع عريض منتظم ١٥٠ إلى ٢٥٠ بلا نتاج. والنشاط الكهربائي بلا نبض نظم منظم على الشاشة بلا نبض محسوس، ولهذا يجب دائماً فحص النبض في فاقد الاستجابة. واللانظمية خط مسطح يُؤكد في مسريين مع توصيل الأقطاب.',
+        en: 'VF is chaotic with no identifiable QRS; coarse VF has large amplitude, fine VF looks almost flat. Pulseless VT is a broad regular tachycardia at 150 to 250 with no output. PEA is an organised rhythm on the monitor with no palpable pulse, which is why you must always check for a pulse in an unresponsive patient. Asystole is a flat line, confirmed in two leads and with the leads connected. In the resuscitation bay, you notice a broad regular tachycardia on the screen and confirm the patient has no palpable pulse. You promptly deliver the prescribed shock and resume uninterrupted chest compressions. You then recheck the monitor, escalate for pharmacological support, and document the rhythm transition.',
+        ar: 'الرجفان فوضوي بلا QRS مميز، والخشن بسعة كبيرة والناعم يكاد يكون مسطحاً. وتسرع البطين بلا نبض تسارع عريض منتظم ١٥٠ إلى ٢٥٠ بلا نتاج. والنشاط الكهربائي بلا نبض نظم منظم على الشاشة بلا نبض محسوس، ولهذا يجب دائماً فحص النبض في فاقد الاستجابة. واللانظمية خط مسطح يُؤكد في مسريين مع توصيل الأقطاب. في ردهة الإنعاش، تلاحظ تسارعاً واسعاً ومنتظماً في نبضات القلب على الشاشة وتؤكد أن المريض ليس لديه نبض محسوس. تقوم فوراً بإعطاء الصدمة الموصوفة وتستأنف ضغطات الصدر دون انقطاع. ثم تعيد فحص الشاشة، وتطلب تصعيد الدعم الدوائي، وتوثق انتقال النظم.',
         kp: [
           'VF chaotic, no identifiable QRS; coarse versus fine',
           'Pulseless VT: broad regular 150 to 250, no output',
@@ -1884,8 +1884,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Treatment differences',
         tAr: 'فروق العلاج',
-        en: 'For VF and pulseless VT: shock immediately, then CPR, then shock again after 2 minutes, with adrenaline every 3 to 5 minutes and amiodarone after the third shock. For PEA and asystole: CPR, adrenaline as early as possible, and aggressive treatment of the cause. Do not shock asystole, and do not confuse a flat line caused by disconnected leads with asystole.',
-        ar: 'في الرجفان وتسرع البطين: اصدم فوراً ثم أنعش ثم اصدم بعد دقيقتين مع أدرينالين كل ٣ إلى ٥ دقائق وأميودارون بعد الصدمة الثالثة. وفي النشاط الكهربائي واللانظمية: أنعش وأدرينالين مبكراً وعلاجاً مكثفاً للسبب. ولا تصدم اللانظمية ولا تخلط بين خط مسطح من أقطاب مفصولة واللانظمية.',
+        en: 'For VF and pulseless VT: shock immediately, then CPR, then shock again after 2 minutes, with adrenaline every 3 to 5 minutes and amiodarone after the third shock. For PEA and asystole: CPR, adrenaline as early as possible, and aggressive treatment of the cause. Do not shock asystole, and do not confuse a flat line caused by disconnected leads with asystole. During handover, you spot a flat line on the monitor and immediately check that the leads are connected and confirm the trace in another lead. You start continuous chest compressions and administer the prescribed adrenaline as early as possible. You then recheck the patient response and escalate to treat any reversible causes.',
+        ar: 'في الرجفان وتسرع البطين: اصدم فوراً ثم أنعش ثم اصدم بعد دقيقتين مع أدرينالين كل ٣ إلى ٥ دقائق وأميودارون بعد الصدمة الثالثة. وفي النشاط الكهربائي واللانظمية: أنعش وأدرينالين مبكراً وعلاجاً مكثفاً للسبب. ولا تصدم اللانظمية ولا تخلط بين خط مسطح من أقطاب مفصولة واللانظمية. أثناء تسليم الوردية، ترصد خطاً مسطحاً على الشاشة وتتحقق فوراً من اتصال الأسلاك وتؤكد التخطيط في اتجاه آخر. تبدأ بضغطات الصدر المستمرة وتعطي الأدرينالين الموصوف في أسرع وقت ممكن. ثم تعيد فحص استجابة المريض وتصعيد الإجراءات لعلاج أي أسباب قابلة للعكس.',
         kp: [
           'Shock, CPR, shock, adrenaline, amiodarone after third shock',
           'PEA and asystole: CPR plus early adrenaline plus cause treatment',
@@ -1900,8 +1900,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Prognosis and honesty',
         tAr: 'الإنذار والصدق',
-        en: 'Witnessed VF with immediate CPR and defibrillation has the best survival; asystole and PEA have poor survival, especially when prolonged. A flat line after 20 minutes of good CPR with no reversible cause usually means stopping is appropriate, and that decision is made by the team leader and communicated to the family in plain, honest language. Do not offer false hope, and do not withdraw abruptly either.',
-        ar: 'الرجفان المشهود بإنعاش ورجفان فوريين له أفضل بقاء، واللانظمية والنشاط الكهربائي إنذارهما سيئ خاصة مع التطاول. والخط المسطح بعد ٢٠ دقيقة من إنعاش جيد بلا سبب قابل للعكس يعني عادة أن التوقف مناسب، ويأخذ القرار قائد الفريق ويُبلغ الأسرة بلغة واضحة صادقة. لا تمنح أملاً زائفاً ولا تنسحب فجأة.',
+        en: 'Witnessed VF with immediate CPR and defibrillation has the best survival; asystole and PEA have poor survival, especially when prolonged. A flat line after 20 minutes of good CPR with no reversible cause usually means stopping is appropriate, and that decision is made by the team leader and communicated to the family in plain, honest language. Do not offer false hope, and do not withdraw abruptly either. At the bedside, you observe prolonged asystole despite sustained good-quality chest compressions with no reversible cause found. You support the team leader who communicates the outcome clearly and honestly to the family. You then ensure no false hope is given, remain with the family rather than withdrawing abruptly, and document the events carefully.',
+        ar: 'الرجفان المشهود بإنعاش ورجفان فوريين له أفضل بقاء، واللانظمية والنشاط الكهربائي إنذارهما سيئ خاصة مع التطاول. والخط المسطح بعد ٢٠ دقيقة من إنعاش جيد بلا سبب قابل للعكس يعني عادة أن التوقف مناسب، ويأخذ القرار قائد الفريق ويُبلغ الأسرة بلغة واضحة صادقة. لا تمنح أملاً زائفاً ولا تنسحب فجأة. بجانب السرير، تلاحظ خطاً مسطحاً مطولاً رغم ضغطات صدر جيدة ومستمرة دون العثور على سبب قابل للعكس. تدعم قائد الفريق الذي يبلغ النتيجة بوضوح وبأمانة للعائلة. ثم تتأكد من عدم تقديم أمل كاذب، وتبقى مع الأسرة ولا تنسحب فجأة، وتوثق الأحداث بعناية.',
         kp: [
           'Witnessed VF with immediate CPR and shock has best survival',
           'Asystole and PEA have poor survival when prolonged',
@@ -2035,8 +2035,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What shock is',
         tAr: 'ما هي الصدمة',
-        en: 'Shock is inadequate tissue perfusion, so cells switch to anaerobic metabolism and produce lactate. It is not the same as low blood pressure: a young fit patient can maintain a normal pressure while profoundly shocked, and an older hypertensive patient can be shocked at a pressure that looks normal. Look for the earlier signs: tachycardia, cool peripheries, prolonged capillary refill, tachypnoea, anxiety, and rising lactate.',
-        ar: 'الصدمة إرواء نسيجي غير كافٍ فتتحول الخلايا للأيض اللاهوائي وتنتج اللاكتات. وهي ليست هبوط ضغط، فالشاب الليّق يمكنه الحفاظ على ضغط طبيعي وهو مصدوم بشدة، والمسن المصاب بارتفاع ضغط قد يكون مصدوماً بضغط يبدو طبيعياً. ابحث عن العلامات المبكرة: تسرع القلب وبرودة الأطراف وتأخر الامتلاء الشعري وتسارع التنفس والقلق وارتفاع اللاكتات.',
+        en: 'Shock is inadequate tissue perfusion, so cells switch to anaerobic metabolism and produce lactate. It is not the same as low blood pressure: a young fit patient can maintain a normal pressure while profoundly shocked, and an older hypertensive patient can be shocked at a pressure that looks normal. Look for the earlier signs: tachycardia, cool peripheries, prolonged capillary refill, tachypnoea, anxiety, and rising lactate. On your shift, you notice a young patient with normal blood pressure appearing anxious and breathing fast with cold peripheries. You check the capillary refill and lactate level while monitoring the tissue perfusion closely. You escalate these findings to the medical team immediately and document the vital signs.',
+        ar: 'الصدمة إرواء نسيجي غير كافٍ فتتحول الخلايا للأيض اللاهوائي وتنتج اللاكتات. وهي ليست هبوط ضغط، فالشاب الليّق يمكنه الحفاظ على ضغط طبيعي وهو مصدوم بشدة، والمسن المصاب بارتفاع ضغط قد يكون مصدوماً بضغط يبدو طبيعياً. ابحث عن العلامات المبكرة: تسرع القلب وبرودة الأطراف وتأخر الامتلاء الشعري وتسارع التنفس والقلق وارتفاع اللاكتات. في نوبتك، تلاحظ مريضا شابا يتمتع بضغط دم طبيعي لكنه يبدو قلقا ويتنفس بسرعة مع أطراف باردة. أنت تفحص زمن امتلاء الشعيرات الدموية ومستوى اللاكتات بينما تراقب إرواء الأنسجة عن كثب. تصعّد هذه الموجودات إلى الفريق الطبي فوراً وتوثق العلامات الحيوية.',
         kp: [
           'Inadequate perfusion with anaerobic metabolism and lactate',
           'Not the same as hypotension',
@@ -2051,8 +2051,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The four categories',
         tAr: 'الفئات الأربع',
-        en: 'Hypovolaemic: loss of blood or fluid. Cardiogenic: pump failure. Distributive: widespread vasodilation, as in sepsis, anaphylaxis and neurogenic shock. Obstructive: something physically blocks filling or output, as in tension pneumothorax, tamponade and massive pulmonary embolism. The category predicts treatment, so name it early.',
-        ar: 'نقص الحجم: فقد دم أو سوائل. والقلبية المنشأ: فشل المضخة. والتوزيعية: توسع وعائي واسع كما في الإنتان والتأق والصدمة العصبية. والانسدادية: شيء يعوق الملء أو النتاج كما في ريح الصدر الضاغطة والدكّ والانسداد الرئوي الكبير. والفئة تتنبأ بالعلاج فسمّها مبكراً.',
+        en: 'Hypovolaemic: loss of blood or fluid. Cardiogenic: pump failure. Distributive: widespread vasodilation, as in sepsis, anaphylaxis and neurogenic shock. Obstructive: something physically blocks filling or output, as in tension pneumothorax, tamponade and massive pulmonary embolism. The category predicts treatment, so name it early. In the resuscitation bay, you assess a patient presenting with severe fluid loss from acute gastrointestinal bleeding and signs of hypovolaemia. You prepare the prescribed replacement fluids while naming the category early to guide the upcoming treatment. You monitor the response and report the progress to the senior nurse.',
+        ar: 'نقص الحجم: فقد دم أو سوائل. والقلبية المنشأ: فشل المضخة. والتوزيعية: توسع وعائي واسع كما في الإنتان والتأق والصدمة العصبية. والانسدادية: شيء يعوق الملء أو النتاج كما في ريح الصدر الضاغطة والدكّ والانسداد الرئوي الكبير. والفئة تتنبأ بالعلاج فسمّها مبكراً. في ردهة الإنعاش، تقيم مريضا يعاني من فقدان حاد للسوائل بسبب نزيف معدي معوي حاد وعلامات نقص حجم الدم. أنت تجهز سوائل التعويض الموصوفة بينما تسمي الفئة مبكرا لتوجيه العلاج القادم. أنت تراقب الاستجابة وتبلغ عن التقدم المحرز إلى الممرض المسؤول.',
         kp: [
           'Hypovolaemic, cardiogenic, distributive, obstructive',
           'Distributive: sepsis, anaphylaxis, neurogenic',
@@ -2067,8 +2067,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Distinguishing them at the bedside',
         tAr: 'التمييز بينها عند السرير',
-        en: 'Warm peripheries with a low pressure points to distributive shock. Cold clammy skin with distended neck veins and crackles suggests cardiogenic. Cold peripheries with flat neck veins and a history of loss suggests hypovolaemic. Distended neck veins with clear lungs and sudden breathlessness suggests obstructive. These patterns guide the first actions while investigations are pending.',
-        ar: 'أطراف دافئة مع ضغط منخفض تشير للصدمة التوزيعية. والجلد البارد المتعرق مع انتفاخ أوردة العنق وخراخر يوحي بالقلبية. والأطراف الباردة مع أوردة عنق مسطحة وتاريخ فقد يوحي بنقص الحجم. وانتفاخ أوردة العنق مع رئتين صافيتين وضيق نفس مفاجئ يوحي بالانسدادية. وهذه الأنماط توجه الإجراءات الأولى أثناء انتظار الفحوص.',
+        en: 'Warm peripheries with a low pressure points to distributive shock. Cold clammy skin with distended neck veins and crackles suggests cardiogenic. Cold peripheries with flat neck veins and a history of loss suggests hypovolaemic. Distended neck veins with clear lungs and sudden breathlessness suggests obstructive. These patterns guide the first actions while investigations are pending. At the bedside, you observe cold clammy skin and distended neck veins with crackles in the lungs of a deteriorating patient. You suspect cardiogenic shock based on these specific physical examination patterns and prepare the prescribed interventions. You recheck the respiratory status and escalate the changes to the clinician.',
+        ar: 'أطراف دافئة مع ضغط منخفض تشير للصدمة التوزيعية. والجلد البارد المتعرق مع انتفاخ أوردة العنق وخراخر يوحي بالقلبية. والأطراف الباردة مع أوردة عنق مسطحة وتاريخ فقد يوحي بنقص الحجم. وانتفاخ أوردة العنق مع رئتين صافيتين وضيق نفس مفاجئ يوحي بالانسدادية. وهذه الأنماط توجه الإجراءات الأولى أثناء انتظار الفحوص. بجانب السرير، تلاحظ جلداً بارداً رطباً وأوردة عنق متوسعة مع خرخرة في رئتي مريض تدهورت حالته. أنت تشتبه في حدوث صدمة قلبية المنشأ بناء على أنماط الفحص السريري المحددة هذه وتجهز التدخلات الموصوفة. أنت تعيد فحص الحالة التنفسية وتصعد التغيرات إلى الطبيب.',
         kp: [
           'Warm peripheries: distributive',
           'Cold and clammy with distended neck veins and crackles: cardiogenic',
@@ -2083,8 +2083,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Nursing priorities in any shock',
         tAr: 'أولويات التمريض في أي صدمة',
-        en: 'Oxygen and airway, two large-bore IV lines, continuous monitoring, urinary catheter for hourly output, and early senior help. Give fluids or blood for hypovolaemia, inotropes for cardiogenic, vasopressors and antibiotics for septic, and immediate decompression or drainage for obstructive causes. Reassess perfusion after every intervention, and record the trend, because response to treatment is the best indicator of the diagnosis.',
-        ar: 'أكسجين ومجرى وخطان وريديان كبيران ومراقبة مستمرة وقسطرة بول لإدرار كل ساعة ومساعدة خبير مبكراً. وأعطِ سوائل أو دماً لنقص الحجم ومقويات عضلة للقلبية ورافعات وعائية ومضادات حيوية للإنتانية وتفريغاً أو تصريفاً فورياً للأسباب الانسدادية. وأعد تقييم الإرواء بعد كل تدخل وسجّل الاتجاه، فالاستجابة للعلاج أفضل مؤشر على التشخيص.',
+        en: 'Oxygen and airway, two large-bore IV lines, continuous monitoring, urinary catheter for hourly output, and early senior help. Give fluids or blood for hypovolaemia, inotropes for cardiogenic, vasopressors and antibiotics for septic, and immediate decompression or drainage for obstructive causes. Reassess perfusion after every intervention, and record the trend, because response to treatment is the best indicator of the diagnosis. During handover, you secure two large-bore intravenous lines and attach continuous monitoring for an unstable patient showing signs of circulatory failure. You administer the prescribed oxygen and call for early senior help to manage the acute deterioration. You reassess tissue perfusion after every intervention and record the trend clearly.',
+        ar: 'أكسجين ومجرى وخطان وريديان كبيران ومراقبة مستمرة وقسطرة بول لإدرار كل ساعة ومساعدة خبير مبكراً. وأعطِ سوائل أو دماً لنقص الحجم ومقويات عضلة للقلبية ورافعات وعائية ومضادات حيوية للإنتانية وتفريغاً أو تصريفاً فورياً للأسباب الانسدادية. وأعد تقييم الإرواء بعد كل تدخل وسجّل الاتجاه، فالاستجابة للعلاج أفضل مؤشر على التشخيص. أثناء تسليم الوردية، تقوم بتأمين خطين وريديين كبيرين وتصل المراقبة المستمرة لمريض غير مستقر تظهر عليه علامات فشل الدوران. أنت تعطي الأكسجين الموصوف وتطلب مساعدة مبكرة من ذوي الخبرة لإدارة التدهور الحاد. أنت تعيد تقييم إرواء الأنسجة بعد كل تدخل وتسجل الاتجاه بوضوح.',
         kp: [
           'Oxygen, two large IVs, monitoring, hourly urine output, early senior help',
           'Treatment differs by category; reassess after each intervention',
@@ -2218,8 +2218,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Causes and the staged picture',
         tAr: 'الأسباب والصورة المتدرجة',
-        en: 'Causes are haemorrhage (trauma, gastrointestinal bleeding, postpartum), severe dehydration (diarrhoea, vomiting, heat), and burns with plasma loss. The classic staged picture: up to 15 percent loss shows anxiety and mild tachycardia; 15 to 30 percent shows tachycardia, tachypnoea, reduced pulse pressure and delayed capillary refill; 30 to 40 percent adds hypotension and confusion; beyond 40 percent, profound shock and loss of consciousness.',
-        ar: 'الأسباب هي النزف (رضح أو نزف هضمي أو بعد الولادة) والجفاف الشديد (إسهال أو تقيؤ أو حرارة) والحروق بفقد البلازما. والصورة المتدرجة الكلاسيكية: حتى ١٥٪ فقد يظهر قلق وتسارع خفيف، و١٥ إلى ٣٠٪ تسرع قلب وتسارع تنفس وتقارب ضغط النبض وتأخر امتلاء شعري، و٣٠ إلى ٤٠٪ يضاف هبوط ضغط وتشوش، وفوق ٤٠٪ صدمة عميقة وفقدان وعي.',
+        en: 'Causes are haemorrhage (trauma, gastrointestinal bleeding, postpartum), severe dehydration (diarrhoea, vomiting, heat), and burns with plasma loss. The classic staged picture: up to 15 percent loss shows anxiety and mild tachycardia; 15 to 30 percent shows tachycardia, tachypnoea, reduced pulse pressure and delayed capillary refill; 30 to 40 percent adds hypotension and confusion; beyond 40 percent, profound shock and loss of consciousness. In the emergency department, you notice the patient looks pale and anxious following a severe gastrointestinal bleed, showing early signs of hypovolaemia. You immediately secure intravenous access, administer prescribed fluids, and escalate the findings to the medical team. Finally, you document the vital signs and reassess the heart rate closely.',
+        ar: 'الأسباب هي النزف (رضح أو نزف هضمي أو بعد الولادة) والجفاف الشديد (إسهال أو تقيؤ أو حرارة) والحروق بفقد البلازما. والصورة المتدرجة الكلاسيكية: حتى ١٥٪ فقد يظهر قلق وتسارع خفيف، و١٥ إلى ٣٠٪ تسرع قلب وتسارع تنفس وتقارب ضغط النبض وتأخر امتلاء شعري، و٣٠ إلى ٤٠٪ يضاف هبوط ضغط وتشوش، وفوق ٤٠٪ صدمة عميقة وفقدان وعي. في قسم الطوارئ، تلاحظ أن المريض يبدو شاحباً وقلقاً إثر نزيف هضمي حاد، مما يظهر علامات مبكرة لنقص حجم الدم. تقوم فوراً بتأمين خط وريدي، وإعطاء السوائل الموصوفة، وتصعيد النتائج إلى الفريق الطبي. وأخيراً، توثق العلامات الحيوية وتُعيد تقييم معدل ضربات القلب عن قرب.',
         kp: [
           'Haemorrhage, severe dehydration, burns',
           '15 percent: anxiety, mild tachycardia',
@@ -2234,8 +2234,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Resuscitation principles',
         tAr: 'مبادئ الإنعاش',
-        en: 'Two large-bore lines, warmed fluids or blood products, and treat the cause. In trauma with active bleeding, give blood products early in a balanced ratio rather than large volumes of crystalloid, and use permissive hypotension until bleeding is controlled. In dehydration, an isotonic crystalloid bolus with reassessment is appropriate. In burns, calculate fluid from the time of injury, not the time of arrival.',
-        ar: 'خطان وريديان كبيران وسوائل أو منتجات دم مدفأة وعلاج السبب. وفي الرضح بنزف نشط أعطِ منتجات الدم مبكراً بنسبة متوازنة بدل أحجام كبيرة من البلوريات واستخدم هبوط الضغط المسموح حتى يُضبط النزف. وفي الجفاف جرعة بلورية متساوية الأسمولية مع إعادة تقييم مناسبة. وفي الحروق احسب السوائل من وقت الإصابة لا وقت الوصول.',
+        en: 'Two large-bore lines, warmed fluids or blood products, and treat the cause. In trauma with active bleeding, give blood products early in a balanced ratio rather than large volumes of crystalloid, and use permissive hypotension until bleeding is controlled. In dehydration, an isotonic crystalloid bolus with reassessment is appropriate. In burns, calculate fluid from the time of injury, not the time of arrival. On your shift, you observe the trauma patient bleeding actively from a wound and suspect significant blood loss requiring urgent intervention. You quickly insert two large-bore lines, prepare the prescribed warm blood products, and call for senior medical support. Then, you monitor the response and document every fluid administration carefully.',
+        ar: 'خطان وريديان كبيران وسوائل أو منتجات دم مدفأة وعلاج السبب. وفي الرضح بنزف نشط أعطِ منتجات الدم مبكراً بنسبة متوازنة بدل أحجام كبيرة من البلوريات واستخدم هبوط الضغط المسموح حتى يُضبط النزف. وفي الجفاف جرعة بلورية متساوية الأسمولية مع إعادة تقييم مناسبة. وفي الحروق احسب السوائل من وقت الإصابة لا وقت الوصول. في مناوبتك، تلاحظ أن مريض الإصابات ينزف بغزارة من جرح وتشتبه في فقدان كبير للدم يتطلب تدخلاً عاجلاً. تقوم بسرعة بإدخال خطين واسعي التجويف، وتحضير منتجات الدم الدافئة الموصوفة، وطلب الدعم الطبي المتقدم. بعد ذلك، تراقِب الاستجابة وتوثق كل إعطاء للسوائل بعناية.',
         kp: [
           'Two large lines, warmed products, treat the cause',
           'Trauma: balanced blood products early, permissive hypotension',
@@ -2250,8 +2250,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Monitoring the response',
         tAr: 'مراقبة الاستجابة',
-        en: 'Watch mental state, heart rate, blood pressure, capillary refill, urine output of at least 0.5 mL per kg per hour, and lactate clearance. A rising blood pressure with a persisting tachycardia and low urine output means resuscitation is incomplete. Over-resuscitation causes oedema, coagulopathy and pulmonary complications, so reassess after every bolus rather than following a fixed volume order.',
-        ar: 'راقب الحالة الذهنية ومعدل القلب والضغط والامتلاء الشعري وإدرار بول لا يقل عن ٠٫٥ مل/كغ/ساعة وتصفية اللاكتات. وارتفاع الضغط مع استمرار التسرع وقلة الإدرار يعني أن الإنعاش غير مكتمل. والإفراط في الإنعاش يسبب وذمة واعتلال تخثر ومضاعفات رئوية، فأعد التقييم بعد كل جرعة لا باتباع أمر بحجم ثابت.',
+        en: 'Watch mental state, heart rate, blood pressure, capillary refill, urine output of at least 0.5 mL per kg per hour, and lactate clearance. A rising blood pressure with a persisting tachycardia and low urine output means resuscitation is incomplete. Over-resuscitation causes oedema, coagulopathy and pulmonary complications, so reassess after every bolus rather than following a fixed volume order. In the critical care unit, you check the patient and see a rising blood pressure accompanied by a persisting tachycardia and low urine output. You recognize that resuscitation remains incomplete, notify the clinician immediately and seek urgent review of the fluid plan rather than simply continuing fixed volumes. Afterwards, you recheck the mental state and document the ongoing clinical response.',
+        ar: 'راقب الحالة الذهنية ومعدل القلب والضغط والامتلاء الشعري وإدرار بول لا يقل عن ٠٫٥ مل/كغ/ساعة وتصفية اللاكتات. وارتفاع الضغط مع استمرار التسرع وقلة الإدرار يعني أن الإنعاش غير مكتمل. والإفراط في الإنعاش يسبب وذمة واعتلال تخثر ومضاعفات رئوية، فأعد التقييم بعد كل جرعة لا باتباع أمر بحجم ثابت. في وحدة العناية المركزة، تفحص المريض وتَرى ارتفاعاً في ضغط الدم يرافقه تسارع مستمر في ضربات القلب وانخفاض في إخراج البول. تدرك أن عملية الإنعاش لا تزال غير مكتملة، وتُبلغ الطبيب فوراً وتطلب مراجعة عاجلة لخطة السوائل بدل الاستمرار في أحجام ثابتة. بعد ذلك، تعيد تقييم الحالة العقلية وتوثق الاستجابة السريرية الجارية.',
         kp: [
           'Mental state, HR, BP, refill, urine 0.5 mL/kg/h, lactate',
           'Persisting tachycardia and low urine output mean incomplete resuscitation',
@@ -2266,8 +2266,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Special cases',
         tAr: 'حالات خاصة',
-        en: 'In pregnancy, maternal blood volume rises, so significant loss can occur before signs appear; position left lateral to relieve vena caval compression. In older patients, beta blockers mask tachycardia and diuretics may have already depleted volume. In children, compensate well until sudden decompensation, and bradycardia in a shocked child is a pre-arrest sign.',
-        ar: 'في الحمل يرتفع حجم دم الأم فقد يحدث فقد كبير قبل ظهور العلامات، ووضعية الجانب الأيسر تخفف ضغط الوريد الأجوف. وفي المسنين تحجب حاصرات بيتا التسرع وقد تكون المدرات استنفدت الحجم. وفي الأطفال يعاوضون جيداً حتى تدهور مفاجئ، وبطء القلب في طفل مصدوم علامة ما قبل التوقف.',
+        en: 'In pregnancy, maternal blood volume rises, so significant loss can occur before signs appear; position left lateral to relieve vena caval compression. In older patients, beta blockers mask tachycardia and diuretics may have already depleted volume. In children, compensate well until sudden decompensation, and bradycardia in a shocked child is a pre-arrest sign. During handover, you assess the pregnant patient and immediately place her in the left lateral position to relieve vena caval compression while you check for blood loss. You check for hidden signs of hypovolaemia, administer the prescribed oxygen, and escalate your concerns to the midwife and doctor. Lastly, you document the positioning and continue monitoring vital signs.',
+        ar: 'في الحمل يرتفع حجم دم الأم فقد يحدث فقد كبير قبل ظهور العلامات، ووضعية الجانب الأيسر تخفف ضغط الوريد الأجوف. وفي المسنين تحجب حاصرات بيتا التسرع وقد تكون المدرات استنفدت الحجم. وفي الأطفال يعاوضون جيداً حتى تدهور مفاجئ، وبطء القلب في طفل مصدوم علامة ما قبل التوقف. أثناء التسليم، تقيم المريضة الحامل وتضعها فوراً في وضعية الاستلقاء الجانبي الأيسر لتخفيف الضغط على الوريد الأجوف الناتج عن الفقد المحتمل للدم. تفحص علامات نقص حجم الدم الخفية، وتُعطي الأكسجين الموصوف، وتصعّد مخاوفك إلى القابلة والطبيب. وأخيراً، توثق وضعيتها وتستمر في مراقبة العلامات الحيوية.',
         kp: [
           'Pregnancy: larger reserve, left lateral position',
           'Older patients: masked tachycardia, prior diuretic use',
@@ -2401,8 +2401,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Recognising pump failure',
         tAr: 'التعرف على فشل المضخة',
-        en: 'Cardiogenic shock is inadequate output despite adequate filling, usually after a large myocardial infarction, but also in cardiomyopathy, valve failure and arrhythmia. Signs: hypotension, cold clammy skin, confusion, oliguria, raised jugular venous pressure, crackles, and a third heart sound. Mortality is high, so early recognition and urgent cardiology involvement change outcomes.',
-        ar: 'الصدمة القلبية نتاج غير كافٍ رغم ملء كافٍ، وغالباً بعد احتشاء كبير لكنها تحدث أيضاً في اعتلال العضلة وفشل الصمام واضطراب النظم. والعلامات: هبوط ضغط وجلد بارد متعرق وتشوش وقلة بول وارتفاع الضغط الوريدي الوداجي وخراخر وصوت قلبي ثالث. والوفيات عالية، فالتعرف المبكر وإشراك القلب العاجل يغيران النتائج.',
+        en: 'Cardiogenic shock is inadequate output despite adequate filling, usually after a large myocardial infarction, but also in cardiomyopathy, valve failure and arrhythmia. Signs: hypotension, cold clammy skin, confusion, oliguria, raised jugular venous pressure, crackles, and a third heart sound. Mortality is high, so early recognition and urgent cardiology involvement change outcomes. At the bedside, you notice your patient looks pale and confused while struggling to pass urine. You immediately check their cool skin and raised jugular venous pressure, suspecting pump failure. You then call for urgent cardiology involvement and document these findings clearly for the oncoming team.',
+        ar: 'الصدمة القلبية نتاج غير كافٍ رغم ملء كافٍ، وغالباً بعد احتشاء كبير لكنها تحدث أيضاً في اعتلال العضلة وفشل الصمام واضطراب النظم. والعلامات: هبوط ضغط وجلد بارد متعرق وتشوش وقلة بول وارتفاع الضغط الوريدي الوداجي وخراخر وصوت قلبي ثالث. والوفيات عالية، فالتعرف المبكر وإشراك القلب العاجل يغيران النتائج. عند السرير، تلاحظ أن مريضك يبدو شاحباً ومرتبكاً بينما يعاني من صعوبة في إخراج البول. تفحص فوراً جلده البارد وارتفاع الضغط الوريدي الوداجي، مع الاشتباه في فشل المضخة. ثم تطلب تدخل طب القلب العاجل وتوثق هذه النتائج بوضوح للفريق القادم.',
         kp: [
           'Inadequate output despite adequate filling, usually after large MI',
           'Hypotension, cold clammy skin, raised JVP, crackles, S3',
@@ -2417,8 +2417,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What helps and what harms',
         tAr: 'ما ينفع وما يضر',
-        en: 'Oxygen for hypoxia, cautious fluid only if the patient is truly hypovolaemic, inotropes to support contractility, vasopressors if pressure remains low, and urgent revascularisation for ischaemic cause. Diuretics and nitrates help pulmonary congestion but drop the pressure further, so they are used carefully. Large fluid boluses are harmful: a failing heart cannot forward them and the lungs fill.',
-        ar: 'أكسجين عند نقص الأكسجة وسوائل حذرة فقط إن كان المريض فعلاً ناقص الحجم ومقويات لعضلة القلب ورافعات وعائية إن بقي الضغط منخفضاً وإعادة إرواء عاجلة للسبب الإقفاري. والمدرات والنترات تفيد الاحتقان الرئوي لكنها تخفض الضغط أكثر فتُستخدم بحذر. والجرعات الكبيرة من السوائل ضارة، فالقلب الفاشل لا يدفعها فتمتلئ الرئتان.',
+        en: 'Oxygen for hypoxia, cautious fluid only if the patient is truly hypovolaemic, inotropes to support contractility, vasopressors if pressure remains low, and urgent revascularisation for ischaemic cause. Diuretics and nitrates help pulmonary congestion but drop the pressure further, so they are used carefully. Large fluid boluses are harmful: a failing heart cannot forward them and the lungs fill. On your shift, you notice a patient with pulmonary congestion whose blood pressure falls after prescribed treatment for congestion. You avoid large fluid boluses, give only cautious prescribed fluid if true hypovolaemia is suspected, and escalate the falling pressure at once. You recheck breathing, perfusion and urine output, and document the response.',
+        ar: 'أكسجين عند نقص الأكسجة وسوائل حذرة فقط إن كان المريض فعلاً ناقص الحجم ومقويات لعضلة القلب ورافعات وعائية إن بقي الضغط منخفضاً وإعادة إرواء عاجلة للسبب الإقفاري. والمدرات والنترات تفيد الاحتقان الرئوي لكنها تخفض الضغط أكثر فتُستخدم بحذر. والجرعات الكبيرة من السوائل ضارة، فالقلب الفاشل لا يدفعها فتمتلئ الرئتان. في مناوبتك، تلاحظ مريضاً لديه احتقان رئوي يهبط ضغط دمه بعد علاج موصوف للاحتقان. تتجنب دفعات السوائل الكبيرة، ولا تعطي إلا سوائل موصوفة بحذر عند الاشتباه في نقص حجم حقيقي، وتصعّد هبوط الضغط فوراً. تعيد فحص التنفس والإرواء وإخراج البول، وتوثق الاستجابة.',
         kp: [
           'Oxygen, cautious fluid, inotropes, vasopressors, urgent revascularisation',
           'Diuretics and nitrates: benefit congestion, risk pressure',
@@ -2433,8 +2433,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Monitoring and devices',
         tAr: 'المراقبة والأجهزة',
-        en: 'Continuous ECG, arterial line for accurate pressure, central access for inotropes, and urine output. An echocardiogram shows whether the problem is contractility, a valve or a mechanical complication. Mechanical support (intra-aortic balloon pump or other devices) may be used in specialist centres. Nurses watch for arrhythmia, worsening congestion and the side effects of inotropes, which can cause tachyarrhythmia and ischaemia.',
-        ar: 'تخطيط مستمر وخط شرياني لضغط دقيق ووصول مركزي للمقويات وإدرار بول. وتُظهر الموجات فوق الصوتية القلبية إن كانت المشكلة انقباضاً أو صماماً أو مضاعفة ميكانيكية. وقد يُستخدم الدعم الميكانيكي (مضخة البالون الأبهري أو غيرها) في مراكز متخصصة. ويراقب الممرضون اضطراب النظم وسوء الاحتقان وآثار المقويات التي قد تسبب تسرعاً وإقفاراً.',
+        en: 'Continuous ECG, arterial line for accurate pressure, central access for inotropes, and urine output. An echocardiogram shows whether the problem is contractility, a valve or a mechanical complication. Mechanical support (intra-aortic balloon pump or other devices) may be used in specialist centres. Nurses watch for arrhythmia, worsening congestion and the side effects of inotropes, which can cause tachyarrhythmia and ischaemia. In the critical care unit, you monitor continuous electrocardiography and notice a sudden onset of tachyarrhythmia. You quickly check the arterial line and central access site while watching for side effects of inotropes. You then record the hourly urine output and immediately report the rhythm change to the medical team.',
+        ar: 'تخطيط مستمر وخط شرياني لضغط دقيق ووصول مركزي للمقويات وإدرار بول. وتُظهر الموجات فوق الصوتية القلبية إن كانت المشكلة انقباضاً أو صماماً أو مضاعفة ميكانيكية. وقد يُستخدم الدعم الميكانيكي (مضخة البالون الأبهري أو غيرها) في مراكز متخصصة. ويراقب الممرضون اضطراب النظم وسوء الاحتقان وآثار المقويات التي قد تسبب تسرعاً وإقفاراً. في وحدة العناية المركزة، تراقب تخطيط القلب الكهربائي المستمر وتلاحظ بداية مفاجئة لاضطراب نظم سريع. تفحص بسرعة الخط الشرياني وموقع القسطرة المركزية بينما تراقب الآثار الجانبية لمقويات التقلص. ثم تسجل كمية البول الساعية وتُبلغ الفريق الطبي فوراً بالتغير في نظم القلب.',
         kp: [
           'Continuous ECG, arterial line, central access, urine output',
           'Echocardiography identifies the mechanism',
@@ -2449,8 +2449,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Nursing judgement under pressure',
         tAr: 'الحكم التمريضي تحت الضغط',
-        en: 'When a patient with chest pain becomes cold, clammy and confused, the nurse does not wait for the next set of observations: they call for urgent help, start oxygen and monitoring, get IV access, and prepare for transfer to a critical care area. Suspicion of cardiogenic shock is a time-critical call, and the nurse who makes it early is the one who changes the outcome.',
-        ar: 'عندما يصبح مريض ألم الصدر بارداً متعرقاً مشوشاً لا ينتظر الممرض القياس التالي: بل يطلب مساعدة عاجلة ويبدأ الأكسجين والمراقبة ويؤمّن وصولاً وريدياً ويستعد للنقل لمنطقة رعاية حرجة. والشك بالصدمة القلبية نداء حرج الوقت، والممرض الذي يجريه مبكراً هو من يغير النتيجة.',
+        en: 'When a patient with chest pain becomes cold, clammy and confused, the nurse does not wait for the next set of observations: they call for urgent help, start oxygen and monitoring, get IV access, and prepare for transfer to a critical care area. Suspicion of cardiogenic shock is a time-critical call, and the nurse who makes it early is the one who changes the outcome. In the resuscitation bay, you see that the patient with chest pain has become cold and clammy. You do not wait for routine observations, but instead start oxygen and monitoring while securing intravenous access. You then call for urgent help and prepare the patient for immediate transfer to a critical care area.',
+        ar: 'عندما يصبح مريض ألم الصدر بارداً متعرقاً مشوشاً لا ينتظر الممرض القياس التالي: بل يطلب مساعدة عاجلة ويبدأ الأكسجين والمراقبة ويؤمّن وصولاً وريدياً ويستعد للنقل لمنطقة رعاية حرجة. والشك بالصدمة القلبية نداء حرج الوقت، والممرض الذي يجريه مبكراً هو من يغير النتيجة. في ردهة الإنعاش، ترى أن المريض المصاب بألم في الصدر قد أصبح بارداً ورطباً. أنت لا تنتظر الملاحظات الروتينية، بل تبدأ بالأكسجين والمراقبة بينما تؤمن الوصول الوريدي. ثم تطلب المساعدة العاجلة وتجهز المريض للنقل الفوري إلى منطقة العناية المركزة.',
         kp: [
           'Do not wait for the next observation round',
           'Call, oxygenate, monitor, secure access, prepare transfer',
@@ -2584,8 +2584,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Recognising sepsis early',
         tAr: 'التعرف المبكر على الإنتان',
-        en: 'Sepsis is life-threatening organ dysfunction caused by a dysregulated response to infection. Suspect it in any patient with infection plus a change in mental state, a respiratory rate above 22, a systolic pressure below 100, or mottled skin. The earliest signs are subtle: new confusion, tachypnoea, a rising oxygen requirement and reduced urine output. A normal temperature does not exclude sepsis, especially in older patients.',
-        ar: 'الإنتان خلل وظيفي عضوي مهدد للحياة بسبب استجابة غير منظمة للعدوى. اشتبه به في أي مريض بعدوى مع تغير في الحالة الذهنية أو معدل تنفس فوق ٢٢ أو ضغط انقباضي تحت ١٠٠ أو جلد مرقش. وأبكر العلامات خفية: تشوش جديد وتسارع تنفس وزيادة الحاجة للأكسجين وقلة إدرار البول. والحرارة الطبيعية لا تنفي الإنتان خاصة عند المسنين.',
+        en: 'Sepsis is life-threatening organ dysfunction caused by a dysregulated response to infection. Suspect it in any patient with infection plus a change in mental state, a respiratory rate above 22, a systolic pressure below 100, or mottled skin. The earliest signs are subtle: new confusion, tachypnoea, a rising oxygen requirement and reduced urine output. A normal temperature does not exclude sepsis, especially in older patients. In the emergency department, you notice the older patient appears newly confused and drowsy despite normal readings on the monitor. You immediately check the respiratory rate and skin perfusion, finding tachypnoea and mottled skin. You escalate these subtle findings to the senior clinician to suspect possible sepsis early.',
+        ar: 'الإنتان خلل وظيفي عضوي مهدد للحياة بسبب استجابة غير منظمة للعدوى. اشتبه به في أي مريض بعدوى مع تغير في الحالة الذهنية أو معدل تنفس فوق ٢٢ أو ضغط انقباضي تحت ١٠٠ أو جلد مرقش. وأبكر العلامات خفية: تشوش جديد وتسارع تنفس وزيادة الحاجة للأكسجين وقلة إدرار البول. والحرارة الطبيعية لا تنفي الإنتان خاصة عند المسنين. في قسم الطوارئ، تلاحظ أن المريض المسن يبدو عليه الارتباك والنعاس بشكل جديد على الرغم من قراءات الشاشة الطبيعية. تقوم فوراً بفحص معدل التنفس وتروية الجلد، وتجد سرعة التنفس وتبقع الجلد. تصعّد هذه الموجودات الدقيقة إلى الطبيب المسؤول للاشتباه في الإصابة بالإنتان مبكراً.',
         kp: [
           'Infection plus organ dysfunction',
           'Suspect with new confusion, RR over 22, SBP under 100, mottling',
@@ -2600,8 +2600,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The bundle and the first hour',
         tAr: 'الحزمة والساعة الأولى',
-        en: 'Take blood cultures before antibiotics if it causes no delay, measure lactate, give broad-spectrum antibiotics within one hour of recognition, and start fluid resuscitation for hypotension or a lactate of 4 or more. Reassess fluid responsiveness rather than giving unlimited boluses, and start vasopressors if the pressure remains low after fluids. Escalate to a senior clinician early.',
-        ar: 'خذ مزارع الدم قبل المضادات إن لم يسبب تأخيراً وقس اللاكتات وأعطِ مضادات واسعة الطيف خلال ساعة من التعرف وابدأ إنعاشاً بالسوائل عند هبوط الضغط أو لاكتات ٤ أو أكثر. وأعد تقييم الاستجابة للسوائل بدل جرعات غير محدودة وابدأ رافعات وعائية إن بقي الضغط منخفضاً بعد السوائل. وصعّد لطبيب خبير مبكراً.',
+        en: 'Take blood cultures before antibiotics if it causes no delay, measure lactate, give broad-spectrum antibiotics within one hour of recognition, and start fluid resuscitation for hypotension or a lactate of 4 or more. Reassess fluid responsiveness rather than giving unlimited boluses, and start vasopressors if the pressure remains low after fluids. Escalate to a senior clinician early. On your shift, you obtain blood cultures and measure the lactate level and give prescribed broad-spectrum antibiotics promptly without letting sampling delay them. You start fluid resuscitation because of hypotension, ensuring you carefully monitor the response. You recheck the blood pressure and escalate early to the medical team if the pressure remains low.',
+        ar: 'خذ مزارع الدم قبل المضادات إن لم يسبب تأخيراً وقس اللاكتات وأعطِ مضادات واسعة الطيف خلال ساعة من التعرف وابدأ إنعاشاً بالسوائل عند هبوط الضغط أو لاكتات ٤ أو أكثر. وأعد تقييم الاستجابة للسوائل بدل جرعات غير محدودة وابدأ رافعات وعائية إن بقي الضغط منخفضاً بعد السوائل. وصعّد لطبيب خبير مبكراً. في مناوبتك، تأخذ مزارع الدم وتقيس اللاكتات وتعطي المضادات الحيوية واسعة الطيف الموصوفة بسرعة دون أن يؤخرها أخذ العينات. تبدأ بالإنعاش بالسوائل بسبب انخفاض ضغط الدم، مع الحرص على مراقبة الاستجابة بعناية. تعيد فحص ضغط الدم وتصعد الأمر مبكراً إلى الفريق الطبي إذا ظل الضغط منخفضاً.',
         kp: [
           'Cultures before antibiotics if no delay; lactate; antibiotics within 1 hour',
           'Fluids for hypotension or lactate 4 or more',
@@ -2616,8 +2616,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Source control and nursing vigilance',
         tAr: 'ضبط المصدر ويقظة التمريض',
-        en: 'Antibiotics do not fix a collection of pus, an infected line or an obstructed urinary tract. Source control means removing the line, draining the abscess or relieving the obstruction, and the nurse is often the one who notices the line has been in for ten days or that the patient has not passed urine. Document the time of recognition, antibiotics and fluids, because the timeline shows whether the bundle was delivered.',
-        ar: 'المضادات لا تعالج تجمعاً قيحياً أو خطاً مصاباً أو انسداداً بولياً. وضبط المصدر يعني إزالة الخط أو تصريف الخراج أو إزالة الانسداد، وكثيراً ما يلاحظ الممرض أن الخط مضى عليه عشرة أيام أو أن المريض لم يتبول. ووثّق وقت التعرف والمضادات والسوائل، فالتسلسل الزمني يُظهر إن نُفذت الحزمة.',
+        en: 'Antibiotics do not fix a collection of pus, an infected line or an obstructed urinary tract. Source control means removing the line, draining the abscess or relieving the obstruction, and the nurse is often the one who notices the line has been in for ten days or that the patient has not passed urine. Document the time of recognition, antibiotics and fluids, because the timeline shows whether the bundle was delivered. During handover, you discover the central venous line has been in place for some time and suspect an infected line as the source of sepsis. You promptly report this finding to the medical team so they can arrange source control. You accurately document the exact times of recognition, antibiotics, and fluids in the notes.',
+        ar: 'المضادات لا تعالج تجمعاً قيحياً أو خطاً مصاباً أو انسداداً بولياً. وضبط المصدر يعني إزالة الخط أو تصريف الخراج أو إزالة الانسداد، وكثيراً ما يلاحظ الممرض أن الخط مضى عليه عشرة أيام أو أن المريض لم يتبول. ووثّق وقت التعرف والمضادات والسوائل، فالتسلسل الزمني يُظهر إن نُفذت الحزمة. أثناء التسليم، تكتشف أن الخط الوريدي المركزي موجود منذ مدة وتشك في أن الخط المصاب هو مصدر الإنتان. تبلغ عن هذه النتيجة فوراً للفريق الطبي حتى يتمكنوا من ترتيب السيطرة على المصدر. توثق بدقة الأوقات الفعلية للتعرف على الإنتان والمضادات الحيوية والسوائل في الملاحظات.',
         kp: [
           'Antibiotics do not replace source control',
           'Remove lines, drain collections, relieve obstruction',
@@ -2632,8 +2632,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'After the first hour',
         tAr: 'بعد الساعة الأولى',
-        en: 'Continue monitoring lactate clearance, urine output, mental state and skin perfusion. Watch for deterioration to septic shock, which carries high mortality, and for complications: acute kidney injury, respiratory failure and coagulopathy. Support the family with honest information, and remember the patient may need critical care, which is a decision to make early rather than at the point of collapse.',
-        ar: 'واصل مراقبة تصفية اللاكتات وإدرار البول والحالة الذهنية وإرواء الجلد. وراقب التدهور لصدمة إنتانية عالية الوفيات والمضاعفات: إصابة كلوية حادة وفشل تنفسي واعتلال تخثر. وادعم الأسرة بمعلومات صادقة وتذكّر أن المريض قد يحتاج رعاية حرجة، وهو قرار يُتخذ مبكراً لا عند الانهيار.',
+        en: 'Continue monitoring lactate clearance, urine output, mental state and skin perfusion. Watch for deterioration to septic shock, which carries high mortality, and for complications: acute kidney injury, respiratory failure and coagulopathy. Support the family with honest information, and remember the patient may need critical care, which is a decision to make early rather than at the point of collapse. In the critical care unit, you continuously monitor lactate clearance, urine output, and skin perfusion while watching for signs of deterioration to septic shock. You keep the family informed with honest updates about the condition. You recheck the vital signs and advocate early for critical care input rather than waiting for collapse.',
+        ar: 'واصل مراقبة تصفية اللاكتات وإدرار البول والحالة الذهنية وإرواء الجلد. وراقب التدهور لصدمة إنتانية عالية الوفيات والمضاعفات: إصابة كلوية حادة وفشل تنفسي واعتلال تخثر. وادعم الأسرة بمعلومات صادقة وتذكّر أن المريض قد يحتاج رعاية حرجة، وهو قرار يُتخذ مبكراً لا عند الانهيار. في وحدة العناية المركزة، تواصل مراقبة انخفاض اللاكتات، وإخراج البول، وتروية الجلد بينما تترقب علامات التدهور نحو الصدمة الإنتانية. تبقي العائلة على اطلاع بمعلومات صادقة حول الحالة. تعيد فحص العلامات الحيوية وتطلب مبكراً تدخل العناية المركزة بدلاً من الانتظار حتى حدوث الانهيار.',
         kp: [
           'Track lactate clearance, urine output, mental state, skin',
           'Complications: AKI, respiratory failure, coagulopathy',
@@ -2767,8 +2767,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Recognising anaphylaxis',
         tAr: 'التعرف على التأق',
-        en: 'Anaphylaxis is a severe systemic hypersensitivity reaction that is rapid in onset and can kill. It usually involves skin or mucosal changes plus either respiratory compromise or hypotension, but skin signs can be absent in severe cases. Suspect it when a patient develops sudden stridor, wheeze, widespread urticaria, vomiting or collapse after a trigger: food, drug, sting, latex or contrast.',
-        ar: 'التأق تفاعل فرط حساسية جهازي شديد سريع البدء وقد يقتل. ويشمل عادة تغيرات جلدية أو مخاطية مع ضيق تنفسي أو هبوط ضغط، لكن العلامات الجلدية قد تغيب في الحالات الشديدة. واشتبه به عند ظهور صرير مفاجئ أو أزيز أو أرتيكاريا منتشرة أو تقيؤ أو انهيار بعد محفز: طعام أو دواء أو لسعة أو لاتكس أو صبغة.',
+        en: 'Anaphylaxis is a severe systemic hypersensitivity reaction that is rapid in onset and can kill. It usually involves skin or mucosal changes plus either respiratory compromise or hypotension, but skin signs can be absent in severe cases. Suspect it when a patient develops sudden stridor, wheeze, widespread urticaria, vomiting or collapse after a trigger: food, drug, sting, latex or contrast. On your shift, you notice a patient develop sudden stridor and widespread urticaria after receiving a new antibiotic. You immediately suspect anaphylaxis and check the airway while calling out for emergency assistance. You reassess vital signs and document the exact onset of these severe systemic skin and mucosal changes.',
+        ar: 'التأق تفاعل فرط حساسية جهازي شديد سريع البدء وقد يقتل. ويشمل عادة تغيرات جلدية أو مخاطية مع ضيق تنفسي أو هبوط ضغط، لكن العلامات الجلدية قد تغيب في الحالات الشديدة. واشتبه به عند ظهور صرير مفاجئ أو أزيز أو أرتيكاريا منتشرة أو تقيؤ أو انهيار بعد محفز: طعام أو دواء أو لسعة أو لاتكس أو صبغة. في نوبتك، تلاحظ أن المريض يصاب بصرير مفاجئ وشرى واسع الانتشار بعد تلقي مضاد حيوي جديد. تشتبه فوراً في الإصابة بالحساسية المفرطة وتفحص مجرى الهواء بينما تطلب المساعدة الطارئة. تعيد تقييم العلامات الحيوية وتوثق البداية الدقيقة لهذه التغيرات الجهازية الشديدة في الجلد والأغشية المخاطية.',
         kp: [
           'Rapid systemic hypersensitivity, life-threatening',
           'Skin or mucosal change plus respiratory compromise or hypotension',
@@ -2783,8 +2783,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Adrenaline is the treatment',
         tAr: 'الأدرينالين هو العلاج',
-        en: 'Give intramuscular adrenaline into the anterolateral thigh without delay: 0.5 mg of the 1 mg/mL solution for adults, repeated after 5 minutes if there is no improvement. Adrenaline reverses vasodilation, reduces mucosal oedema and stabilises mast cells. Antihistamines and steroids are adjuncts and never replace adrenaline. Lie the patient flat with legs raised unless breathing is easier sitting up.',
-        ar: 'أعطِ أدرينالين عضلياً في الفخذ الأمامي الوحشي دون تأخير: ٠٫٥ ملغ من محلول ١ ملغ/مل للبالغين ويكرر بعد ٥ دقائق إن لم يحدث تحسن. والأدرينالين يعكس توسع الأوعية ويقلل وذمة المخاطية ويثبت الخلايا البدينة. ومضادات الهيستامين والستيرويدات مساعدة ولا تغني عن الأدرينالين. وأرقِد المريض مع رفع الساقين إلا إن كان الجلوس أسهل للتنفس.',
+        en: 'Give intramuscular adrenaline into the anterolateral thigh without delay: 0.5 mg of the 1 mg/mL solution for adults, repeated after 5 minutes if there is no improvement. Adrenaline reverses vasodilation, reduces mucosal oedema and stabilises mast cells. Antihistamines and steroids are adjuncts and never replace adrenaline. Lie the patient flat with legs raised unless breathing is easier sitting up. At the bedside, you see a collapsed patient with suspected anaphylaxis and prepare to administer intramuscular adrenaline into the anterolateral thigh without delay. You lie the patient flat with legs raised unless breathing is easier sitting up. You quickly recheck the response and document the precise time of the administered treatment.',
+        ar: 'أعطِ أدرينالين عضلياً في الفخذ الأمامي الوحشي دون تأخير: ٠٫٥ ملغ من محلول ١ ملغ/مل للبالغين ويكرر بعد ٥ دقائق إن لم يحدث تحسن. والأدرينالين يعكس توسع الأوعية ويقلل وذمة المخاطية ويثبت الخلايا البدينة. ومضادات الهيستامين والستيرويدات مساعدة ولا تغني عن الأدرينالين. وأرقِد المريض مع رفع الساقين إلا إن كان الجلوس أسهل للتنفس. بجانب السرير، ترى مريضاً منهاراً مع الاشتباه في إصابته بالحساسية المفرطة وتستعد لإعطاء الأدرينالين عضلياً في الفخذ الأمامي الوحشي دون تأخير. تضع المريض مستلقياً مع رفع الساقين ما لم يكن التنفس أسهل جالساً. تعيد فحص الاستجابة بسرعة وتوثق الوقت الدقيق للعلاج المُعطى.',
         kp: [
           'IM adrenaline 0.5 mg anterolateral thigh, repeat after 5 minutes',
           'Adrenaline reverses vasodilation and mucosal oedema',
@@ -2799,8 +2799,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Airway, oxygen and the refractory patient',
         tAr: 'المجرى والأكسجين والمريض المقاوم',
-        en: 'Give high-flow oxygen, call for help and prepare airway equipment, because laryngeal oedema can progress in minutes. A patient who does not respond to two doses needs an infusion and critical care support; do not delay by trying adjuncts first. Anticipate a biphasic reaction: observation for at least 6 hours after a severe reaction, and a longer period if the reaction was severe or the patient needed repeated doses.',
-        ar: 'أعطِ أكسجيناً عالياً واطلب المساعدة وجهّز معدات المجرى، فوذمة الحنجرة قد تتقدم في دقائق. ومن لا يستجيب لجرعتين يحتاج تسريباً ودعماً حرجاً، ولا تؤخر بتجربة المساعدات أولاً. وتوقع تفاعلاً ثنائي الطور: راقب ٦ ساعات على الأقل بعد التفاعل الشديد وفترة أطول إن كان شديداً أو احتاج جرعات متكررة.',
+        en: 'Give high-flow oxygen, call for help and prepare airway equipment, because laryngeal oedema can progress in minutes. A patient who does not respond to two doses needs an infusion and critical care support; do not delay by trying adjuncts first. Anticipate a biphasic reaction: observation for at least 6 hours after a severe reaction, and a longer period if the reaction was severe or the patient needed repeated doses. In the resuscitation bay, you provide high flow oxygen and call for help because laryngeal oedema can progress rapidly. You prepare advanced airway equipment and monitor the patient closely for signs of a refractory reaction. You escalate to critical care support and document the continuous observations during this vulnerable period.',
+        ar: 'أعطِ أكسجيناً عالياً واطلب المساعدة وجهّز معدات المجرى، فوذمة الحنجرة قد تتقدم في دقائق. ومن لا يستجيب لجرعتين يحتاج تسريباً ودعماً حرجاً، ولا تؤخر بتجربة المساعدات أولاً. وتوقع تفاعلاً ثنائي الطور: راقب ٦ ساعات على الأقل بعد التفاعل الشديد وفترة أطول إن كان شديداً أو احتاج جرعات متكررة. في غرفة الإنعاش، توفر الأكسجين عالي التدفق وتطلب المساعدة لأن الوذمة الحنجرية يمكن أن تتطور بسرعة. تجهز معدات مجرى الهواء المتقدمة وتراقب المريض عن كثب بحثاً عن علامات تفاعل مقاوم للعلاج. تصعّد الحالة إلى دعم العناية المركزة وتوثق الملاحظات المستمرة خلال هذه الفترة الحرجة.',
         kp: [
           'High-flow oxygen, call for help, prepare airway kit',
           'No response to two doses: infusion and critical care',
@@ -2815,8 +2815,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Aftercare and prevention',
         tAr: 'الرعاية اللاحقة والوقاية',
-        en: 'Identify and document the trigger, refer to allergy services, and teach the patient to use an adrenaline autoinjector and when to call emergency services. Record the drug, dose, route and time of every adrenaline dose. Counsel on avoidance and provide a written emergency plan. A patient discharged without an autoinjector and advice after a severe reaction is at risk of a fatal repeat.',
-        ar: 'حدد المحفز ووثقه وأحل لخدمات الحساسية وعلّم المريض استخدام قلم الأدرينالين الذاتي ومتى يتصل بالطوارئ. وسجّل الدواء والجرعة والطريق ووقت كل جرعة. وأرشد لتجنب المحفز وقدّم خطة طوارئ مكتوبة. والمريض الذي يُخرج بلا قلم ونصيحة بعد تفاعل شديد معرض لتكرار قاتل.',
+        en: 'Identify and document the trigger, refer to allergy services, and teach the patient to use an adrenaline autoinjector and when to call emergency services. Record the drug, dose, route and time of every adrenaline dose. Counsel on avoidance and provide a written emergency plan. A patient discharged without an autoinjector and advice after a severe reaction is at risk of a fatal repeat. During handover, you identify and document the trigger before planning discharge education for the patient. You teach the patient how to use an adrenaline autoinjector and provide a written emergency plan. You ensure the drug record is complete and hand over the referral to allergy services.',
+        ar: 'حدد المحفز ووثقه وأحل لخدمات الحساسية وعلّم المريض استخدام قلم الأدرينالين الذاتي ومتى يتصل بالطوارئ. وسجّل الدواء والجرعة والطريق ووقت كل جرعة. وأرشد لتجنب المحفز وقدّم خطة طوارئ مكتوبة. والمريض الذي يُخرج بلا قلم ونصيحة بعد تفاعل شديد معرض لتكرار قاتل. خلال تسليم الوردية، تحدد المسبب وتوثقه قبل التخطيط لتعليم الخروج للمريض. تعلّم المريض كيفية استخدام قلم الأدرينالين الذاتي وتوفر خطة طوارئ مكتوبة. تتأكد من اكتمال سجل الأدوية وتسلم الإحالة إلى خدمات الحساسية.',
         kp: [
           'Identify and document the trigger; refer to allergy services',
           'Teach autoinjector use and when to call emergency services',
@@ -2950,8 +2950,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'From bundle to targets',
         tAr: 'من الحزمة إلى الأهداف',
-        en: 'A sepsis bundle groups the actions that must happen together in a defined time. Early goal-directed care adds measurable endpoints so the team knows whether resuscitation is working: a mean arterial pressure of at least 65 mmHg, urine output of 0.5 mL per kg per hour, falling lactate, and improving mental state and skin perfusion. Targets turn resuscitation from a series of orders into a monitored process.',
-        ar: 'تجمع حزمة الإنتان الإجراءات التي يجب أن تحدث معاً في وقت محدد. وتضيف الرعاية الموجهة بالأهداف نقاط نهاية قابلة للقياس ليعرف الفريق إن كان الإنعاش يعمل: ضغط شرياني متوسط ٦٥ ملم زئبق على الأقل وإدرار بول ٠٫٥ مل/كغ/ساعة ولاكتات هابطة وتحسن الحالة الذهنية وإرواء الجلد. والأهداف تحول الإنعاش من أوامر متفرقة إلى عملية مراقبة.',
+        en: 'A sepsis bundle groups the actions that must happen together in a defined time. Early goal-directed care adds measurable endpoints so the team knows whether resuscitation is working: a mean arterial pressure of at least 65 mmHg, urine output of 0.5 mL per kg per hour, falling lactate, and improving mental state and skin perfusion. Targets turn resuscitation from a series of orders into a monitored process. In the resuscitation bay, you notice the patient has cold mottled skin and a low mean arterial pressure despite initial intravenous fluids. You immediately inform the medical team and administer the prescribed vasopressor to reach the prescribed target pressure. You then recheck the urine output and document the response.',
+        ar: 'تجمع حزمة الإنتان الإجراءات التي يجب أن تحدث معاً في وقت محدد. وتضيف الرعاية الموجهة بالأهداف نقاط نهاية قابلة للقياس ليعرف الفريق إن كان الإنعاش يعمل: ضغط شرياني متوسط ٦٥ ملم زئبق على الأقل وإدرار بول ٠٫٥ مل/كغ/ساعة ولاكتات هابطة وتحسن الحالة الذهنية وإرواء الجلد. والأهداف تحول الإنعاش من أوامر متفرقة إلى عملية مراقبة. في ردهة الإنعاش، تلاحظ أن المريض لديه جلد بارد ومبقع وضغط شرياني متوسط منخفض على الرغم من السوائل الوريدية الأولية. تقوم فوراً بإبلاغ الفريق الطبي وإعطاء رافع الضغط الموصوف للوصول إلى الضغط المستهدف الموصوف. ثم تقوم بإعادة فحص كمية البول وتوثيق الاستجابة.',
         kp: [
           'Bundles group actions within a defined time',
           'Endpoints: MAP 65 or more, urine 0.5 mL/kg/h, falling lactate, mental state, skin',
@@ -2966,8 +2966,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Measuring the endpoints',
         tAr: 'قياس نقاط النهاية',
-        en: 'An arterial line gives continuous and accurate pressure for titrating vasopressors. A urinary catheter gives hourly output, which is the simplest perfusion measure available at the bedside. Lactate is measured serially, and a fall of 10 percent or more suggests improvement. Capillary refill and mottling scores are free and repeatable. Document each endpoint at set intervals so the trend is visible to the whole team.',
-        ar: 'الخط الشرياني يعطي ضغطاً مستمراً ودقيقاً لمعايرة الرافعات. والقسطرة البولية تعطي إدراراً كل ساعة وهو أبسط مقياس إرواء متاح عند السرير. واللاكتات تُقاس متسلسلة وانخفاضها ١٠٪ أو أكثر يوحي بالتحسن. والامتلاء الشعري ودرجات الترقش مجانية وقابلة للتكرار. ووثّق كل نقطة نهاية على فترات محددة ليظهر الاتجاه للفريق كله.',
+        en: 'An arterial line gives continuous and accurate pressure for titrating vasopressors. A urinary catheter gives hourly output, which is the simplest perfusion measure available at the bedside. Lactate is measured serially, and a fall of 10 percent or more suggests improvement. Capillary refill and mottling scores are free and repeatable. Document each endpoint at set intervals so the trend is visible to the whole team. On your shift, you connect the arterial line and secure the urinary catheter to measure the hourly output for this patient. You take serial lactate blood samples and notice a clear fall, which suggests clinical improvement. You document each endpoint at set intervals so the trend remains visible to the whole team.',
+        ar: 'الخط الشرياني يعطي ضغطاً مستمراً ودقيقاً لمعايرة الرافعات. والقسطرة البولية تعطي إدراراً كل ساعة وهو أبسط مقياس إرواء متاح عند السرير. واللاكتات تُقاس متسلسلة وانخفاضها ١٠٪ أو أكثر يوحي بالتحسن. والامتلاء الشعري ودرجات الترقش مجانية وقابلة للتكرار. ووثّق كل نقطة نهاية على فترات محددة ليظهر الاتجاه للفريق كله. في مناوبتك، تقوم بتوصيل الخط الشرياني وتأمين القسطرة البولية لقياس الناتج الساعي لهذا المريض. تأخذ عينات دم اللاكتات على التوالي وتلاحظ انخفاضاً واضحاً يشير إلى التحسن السريري. توثق كل مؤشر على فترات محددة بحيث يظل الاتجاه مرئياً للفريق بأكمله.',
         kp: [
           'Arterial line for accurate MAP and titration',
           'Urinary catheter for hourly output',
@@ -2982,8 +2982,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'When targets are not met',
         tAr: 'عندما لا تتحقق الأهداف',
-        en: 'If the pressure is low despite fluids, add a vasopressor rather than more fluid. If the pressure is adequate but urine output and lactate do not improve, look for another problem: an uncontrolled source, a pneumothorax, a cardiac cause, or an adrenal insufficiency. Not meeting targets is information, not failure; it directs the next investigation. Avoid chasing numbers with fluid until the patient is overloaded.',
-        ar: 'إن كان الضغط منخفضاً رغم السوائل أضف رافعاً وعائياً لا مزيداً من السوائل. وإن كان الضغط كافياً ولم يتحسن الإدرار واللاكتات ابحث عن مشكلة أخرى: مصدر غير مضبوط أو ريح صدر أو سبب قلبي أو قصور كظري. وعدم تحقق الأهداف معلومة لا فشل، فهو يوجه الفحص التالي. وتجنب ملاحقة الأرقام بالسوائل حتى يتعرض المريض لفرط التحميل.',
+        en: 'If the pressure is low despite fluids, add a vasopressor rather than more fluid. If the pressure is adequate but urine output and lactate do not improve, look for another problem: an uncontrolled source, a pneumothorax, a cardiac cause, or an adrenal insufficiency. Not meeting targets is information, not failure; it directs the next investigation. Avoid chasing numbers with fluid until the patient is overloaded. During handover, you see that the patient pressure remains inadequate even after fluid administration, so you prepare the prescribed vasopressor infusion and seek senior review rather than simply giving more fluid. You check for an uncontrolled source and inform the senior clinician that the targets are not met. You document the findings and continue monitoring the vital signs closely.',
+        ar: 'إن كان الضغط منخفضاً رغم السوائل أضف رافعاً وعائياً لا مزيداً من السوائل. وإن كان الضغط كافياً ولم يتحسن الإدرار واللاكتات ابحث عن مشكلة أخرى: مصدر غير مضبوط أو ريح صدر أو سبب قلبي أو قصور كظري. وعدم تحقق الأهداف معلومة لا فشل، فهو يوجه الفحص التالي. وتجنب ملاحقة الأرقام بالسوائل حتى يتعرض المريض لفرط التحميل. خلال تسليم العمل، ترى أن ضغط المريض يظل غير كافٍ حتى بعد إعطاء السوائل، لذا تحضّر تسريب رافع الضغط الموصوف وتطلب مراجعة المسؤول بدل الاكتفاء بمزيد من السوائل. تتحقق من وجود مصدر غير مسيطر عليه وتخبر الطبيب المسؤول بأن الأهداف لم تتحقق. توثق الموجودات وتستمر في مراقبة العلامات الحيوية عن كثب.',
         kp: [
           'Low pressure despite fluids: add a vasopressor',
           'Adequate pressure but poor perfusion: look for another cause',
@@ -2998,8 +2998,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Teamwork and the record',
         tAr: 'العمل الجماعي والسجل',
-        en: 'Bundle care works when roles are clear: one person charts times, one prepares antibiotics, one secures access and takes cultures, one monitors and communicates. A time-based checklist keeps the team honest and makes the next audit possible. The nurse is usually the person who notices a missed element, and saying so out loud is part of the job, not an interruption.',
-        ar: 'تنجح رعاية الحزمة عندما تكون الأدوار واضحة: شخص يسجل الأوقات وآخر يجهز المضادات وآخر يؤمن الوصول ويأخذ المزارع وآخر يراقب ويتواصل. وقائمة تحقق زمنية تحفظ دقة الفريق وتتيح التدقيق التالي. والممرض عادة من يلاحظ عنصراً فائتاً، وقوله بصوت مسموع جزء من العمل لا مقاطعة.',
+        en: 'Bundle care works when roles are clear: one person charts times, one prepares antibiotics, one secures access and takes cultures, one monitors and communicates. A time-based checklist keeps the team honest and makes the next audit possible. The nurse is usually the person who notices a missed element, and saying so out loud is part of the job, not an interruption. Critical care unit staff rely on you to speak up when you notice a missed element on the time-based checklist for this patient. You clearly communicate the delayed antibiotic timing to the team while another nurse prepares the prescribed medication. You document the exact intervention times to ensure an accurate record for the next audit.',
+        ar: 'تنجح رعاية الحزمة عندما تكون الأدوار واضحة: شخص يسجل الأوقات وآخر يجهز المضادات وآخر يؤمن الوصول ويأخذ المزارع وآخر يراقب ويتواصل. وقائمة تحقق زمنية تحفظ دقة الفريق وتتيح التدقيق التالي. والممرض عادة من يلاحظ عنصراً فائتاً، وقوله بصوت مسموع جزء من العمل لا مقاطعة. يعتمد طاقم وحدة العناية المركزة عليك لأن تتكلم بوضوح عندما تلاحظ عنصراً مفقوداً في قائمة التحقق المستندة إلى الوقت لهذا المريض. تبلغ الفريق بوضوح بتأخر توقيت المضاد الحيوي بينما تقوم ممرضة أخرى بتحضير الدواء الموصوف. توثق أوقات التدخل الدقيقة لضمان سجل دقيق للتدقيق القادم.',
         kp: [
           'Clear roles: times, antibiotics, access and cultures, monitoring',
           'A time-based checklist supports audit',
@@ -3133,8 +3133,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Mechanism and the team',
         tAr: 'الميكانيزم والفريق',
-        en: 'Mechanism of injury predicts what you should look for: a high-speed collision suggests aortic and pelvic injury, a fall from height suggests spinal and calcaneal injury, a blast suggests lung injury and burns. The trauma team works in parallel: airway, breathing, circulation, monitoring and history at the same time. A pre-alert from the ambulance lets the team prepare before the patient arrives.',
-        ar: 'ميكانيزم الإصابة يتنبأ بما يجب البحث عنه: تصادم عالي السرعة يوحي بإصابة أبهري وحوضية والسقوط من ارتفاع بإصابة فقرية وعقبية والانفجار بإصابة رئوية وحروق. ويعمل فريق الرضح بالتوازي: المجرى والتنفس والدوران والمراقبة والتاريخ في وقت واحد. والتنبيه المسبق من الإسعاف يتيح للفريق الاستعداد قبل الوصول.',
+        en: 'Mechanism of injury predicts what you should look for: a high-speed collision suggests aortic and pelvic injury, a fall from height suggests spinal and calcaneal injury, a blast suggests lung injury and burns. The trauma team works in parallel: airway, breathing, circulation, monitoring and history at the same time. A pre-alert from the ambulance lets the team prepare before the patient arrives. In the emergency department, a pre-alert describes a high-speed collision, prompting you to anticipate pelvic injury as the patient arrives. You coordinate with the trauma team to assess airway, breathing and circulation in parallel. You then document the handover findings and prepare for immediate resuscitation.',
+        ar: 'ميكانيزم الإصابة يتنبأ بما يجب البحث عنه: تصادم عالي السرعة يوحي بإصابة أبهري وحوضية والسقوط من ارتفاع بإصابة فقرية وعقبية والانفجار بإصابة رئوية وحروق. ويعمل فريق الرضح بالتوازي: المجرى والتنفس والدوران والمراقبة والتاريخ في وقت واحد. والتنبيه المسبق من الإسعاف يتيح للفريق الاستعداد قبل الوصول. في قسم الطوارئ، يصف الإنذار المسبق تصادماً عالي السرعة، مما يدفعك إلى توقع إصابة في الحوض لدى وصول المريض. أنت تنسق مع فريق الإصابات لتقييم مجرى الهواء والتنفس والدورة الدموية بالتوازي. ثم تسجل معلومات التسليم والاستعداد للإنعاش الفوري.',
         kp: [
           'Mechanism predicts likely injuries',
           'Team works in parallel, not in sequence',
@@ -3149,8 +3149,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Primary survey with resuscitation',
         tAr: 'المسح الأولي مع الإنعاش',
-        en: 'Catastrophic haemorrhage control, airway with cervical protection, breathing with chest examination and oxygen, circulation with two large lines and blood products, disability with GCS and pupils, exposure with temperature control. Treat each threat as you find it, and reassess after every intervention. The primary survey is repeated whenever the patient deteriorates, because new threats appear.',
-        ar: 'ضبط النزف الكارثي والمجرى مع حماية عنقية والتنفس مع فحص الصدر والأكسجين والدوران مع خطين كبيرين ومنتجات دم والعجز مع مقياس غلاسكو والحدقات والكشف مع ضبط الحرارة. وعالج كل مهدد عند إيجاده وأعد التقييم بعد كل تدخل. ويُعاد المسح الأولي كلما تدهور المريض لأن مهددات جديدة تظهر.',
+        en: 'Catastrophic haemorrhage control, airway with cervical protection, breathing with chest examination and oxygen, circulation with two large lines and blood products, disability with GCS and pupils, exposure with temperature control. Treat each threat as you find it, and reassess after every intervention. The primary survey is repeated whenever the patient deteriorates, because new threats appear. On your shift, you notice severe tachypnoea and apply oxygen while checking for catastrophic haemorrhage during the primary survey. You administer prescribed blood products through large lines and reassess vital signs immediately after the intervention. You escalate to the medical team and document every response.',
+        ar: 'ضبط النزف الكارثي والمجرى مع حماية عنقية والتنفس مع فحص الصدر والأكسجين والدوران مع خطين كبيرين ومنتجات دم والعجز مع مقياس غلاسكو والحدقات والكشف مع ضبط الحرارة. وعالج كل مهدد عند إيجاده وأعد التقييم بعد كل تدخل. ويُعاد المسح الأولي كلما تدهور المريض لأن مهددات جديدة تظهر. في مناوبتك، تلاحظ سرعة تنفس شديدة وتطبق الأكسجين أثناء التحقق من النزف الكارثي أثناء المسح الأولي. أنت تعطي منتجات الدم الموصوفة من خلال خطوط كبيرة وتعيد تقييم العلامات الحيوية فوراً بعد التدخل. أنت تصعد الحالة إلى الفريق الطبي وتوثق كل استجابة.',
         kp: [
           'C-ABCDE with haemorrhage control first in trauma',
           'Treat as you find, reassess after each intervention',
@@ -3165,8 +3165,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Secondary survey',
         tAr: 'المسح الثانوي',
-        en: 'Only when the primary survey is complete and the patient is stable: a head-to-toe examination with a full history (allergies, medications, past history, last meal, events), log-rolling with spinal precautions, and a review of every region including back, perineum and all limbs. Reassess the primary survey if anything changes during the secondary survey, because deterioration takes priority over completeness.',
-        ar: 'فقط عند اكتمال المسح الأولي واستقرار المريض: فحص من الرأس للقدم مع تاريخ كامل (الحساسية والأدوية والتاريخ السابق وآخر وجبة والأحداث) وتقليب مع احتياطات فقرية ومراجعة كل منطقة بما فيها الظهر والعجان وكل الأطراف. وأعد المسح الأولي إن تغير شيء أثناء الثانوي، فالتدهور يتقدم على الاكتمال.',
+        en: 'Only when the primary survey is complete and the patient is stable: a head-to-toe examination with a full history (allergies, medications, past history, last meal, events), log-rolling with spinal precautions, and a review of every region including back, perineum and all limbs. Reassess the primary survey if anything changes during the secondary survey, because deterioration takes priority over completeness. During handover, you ensure the primary survey is complete and the patient is stable before starting the secondary survey. You perform a head-to-toe examination and log-rolling with spinal precautions while checking every region. You reassess the primary survey immediately if deterioration occurs and document all findings.',
+        ar: 'فقط عند اكتمال المسح الأولي واستقرار المريض: فحص من الرأس للقدم مع تاريخ كامل (الحساسية والأدوية والتاريخ السابق وآخر وجبة والأحداث) وتقليب مع احتياطات فقرية ومراجعة كل منطقة بما فيها الظهر والعجان وكل الأطراف. وأعد المسح الأولي إن تغير شيء أثناء الثانوي، فالتدهور يتقدم على الاكتمال. أثناء تسليم الحالات، تتأكد من اكتمال المسح الأولي وأن المريض مستقر قبل بدء الفحص الثانوي. أنت تجري فحصاً من الرأس إلى أخمص القدمين وتدحرجاً جماعياً مع احتياطات العمود الفقري أثناء فحص كل منطقة. تعيد تقييم المسح الأولي فوراً في حال حدوث تدهور وتوثق جميع النتائج.',
         kp: [
           'Secondary survey only when primary is complete and patient stable',
           'Head to toe, full history, log-roll with spinal precautions',
@@ -3181,8 +3181,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Preventing the second hit',
         tAr: 'منع الضربة الثانية',
-        en: 'After the initial injury, hypothermia, acidosis and coagulopathy form a lethal triad that worsens bleeding and organ failure. The nurse prevents it: warm fluids and blankets, avoid unnecessary exposure, monitor temperature, give blood products rather than large crystalloid volumes, and control pain. Missed injuries are the other classic failure, reduced by a systematic examination and a low threshold for imaging.',
-        ar: 'بعد الإصابة الأولية تشكل انخفاض الحرارة والحماض واعتلال التخثر ثلاثياً قاتلاً يسوء النزف والفشل العضوي. ويمنعه الممرض: سوائل وأغطية مدفأة وتجنب الكشف غير الضروري ومراقبة الحرارة ومنتجات دم بدل أحجام بلورية كبيرة وضبط الألم. والإصابات الفائتة هي الفشل الكلاسيكي الآخر وتقل بالفحص المنهجي وعتبة منخفضة للتصوير.',
+        en: 'After the initial injury, hypothermia, acidosis and coagulopathy form a lethal triad that worsens bleeding and organ failure. The nurse prevents it: warm fluids and blankets, avoid unnecessary exposure, monitor temperature, give blood products rather than large crystalloid volumes, and control pain. Missed injuries are the other classic failure, reduced by a systematic examination and a low threshold for imaging. In the critical care unit, you prevent the lethal triad by applying warm blankets and administering warm fluids to the patient. You monitor temperature closely, avoid unnecessary exposure, and control pain while watching for missed injuries. You escalate any cooling or bleeding signs and document the ongoing care.',
+        ar: 'بعد الإصابة الأولية تشكل انخفاض الحرارة والحماض واعتلال التخثر ثلاثياً قاتلاً يسوء النزف والفشل العضوي. ويمنعه الممرض: سوائل وأغطية مدفأة وتجنب الكشف غير الضروري ومراقبة الحرارة ومنتجات دم بدل أحجام بلورية كبيرة وضبط الألم. والإصابات الفائتة هي الفشل الكلاسيكي الآخر وتقل بالفحص المنهجي وعتبة منخفضة للتصوير. في وحدة العناية المركزة، تمنع الثلاثي القاتل بوضع بطانيات دافئة وإعطاء سوائل دافئة للمريض. تراقب الحرارة عن كثب، وتتجنب التعرض غير الضروري، وتسيطر على الألم بينما تبحث عن الإصابات الفائتة. أنت تصعد أي علامات تبريد أو نزيف وتوثق الرعاية المستمرة.',
         kp: [
           'Lethal triad: hypothermia, acidosis, coagulopathy',
           'Warm the patient, avoid exposure, give blood products',
@@ -3316,8 +3316,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Direct pressure and packing',
         tAr: 'الضغط المباشر والحشو',
-        en: 'Firm direct pressure on the bleeding point with a dressing is the first step and controls most external bleeding. If bleeding continues, pack the wound deeply with haemostatic gauze and hold pressure for at least 3 minutes without lifting to check. For junctional wounds at the neck, axilla or groin, use a junctional device or deep packing. Do not repeatedly remove dressings to look.',
-        ar: 'الضغط المباشر القوي على نقطة النزف بضمادة هو الخطوة الأولى ويضبط معظم النزف الخارجي. وإن استمر النزف احشُ الجرح بعمق بشاش مرقئ واضغط ٣ دقائق على الأقل دون رفع للفحص. وفي جروح الوصل كالعنق والإبط والأربية استخدم جهازاً للوصل أو حشواً عميقاً. ولا تزل الضمادات المتكرر للنظر.',
+        en: 'Firm direct pressure on the bleeding point with a dressing is the first step and controls most external bleeding. If bleeding continues, pack the wound deeply with haemostatic gauze and hold pressure for at least 3 minutes without lifting to check. For junctional wounds at the neck, axilla or groin, use a junctional device or deep packing. Do not repeatedly remove dressings to look. In the resuscitation bay, you notice blood soaking through the initial bandage on a deep laceration. You apply firm continuous direct pressure using additional gauze without lifting to check the wound. You maintain pressure, escalate at once if blood keeps soaking through, and ease off only when the team advises, documenting the response clearly.',
+        ar: 'الضغط المباشر القوي على نقطة النزف بضمادة هو الخطوة الأولى ويضبط معظم النزف الخارجي. وإن استمر النزف احشُ الجرح بعمق بشاش مرقئ واضغط ٣ دقائق على الأقل دون رفع للفحص. وفي جروح الوصل كالعنق والإبط والأربية استخدم جهازاً للوصل أو حشواً عميقاً. ولا تزل الضمادات المتكرر للنظر. في غرفة الإنعاش، تلاحظ تسرب الدم عبر الضمادة الأولية فوق جرح عميق. أنت تطبق ضغطاً مباشراً ثابتاً ومستمراً باستخدام الشاش الإضافي دون رفع الضمادة لفحص الجرح. تحافظ على الضغط، وتصعّد الحالة فوراً إن استمر تسرب الدم، ولا تخفف الضغط إلا بنصيحة الفريق، وتوثق الاستجابة بوضوح.',
         kp: [
           'Direct pressure controls most external bleeding',
           'Deep packing with haemostatic gauze, hold 3 minutes without checking',
@@ -3332,8 +3332,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Tourniquets and when to use them',
         tAr: 'العاصبات ومتى تُستخدم',
-        en: 'A tourniquet is for life-threatening limb bleeding that direct pressure and packing do not control, or when there are multiple casualties and no time for packing. Place it 5 to 7 cm above the wound, not over a joint, tighten until bleeding stops and the distal pulse disappears, and record the time visibly on the patient. Do not loosen it in the field; pain is expected and is not a reason to release it.',
-        ar: 'العاصبة للنزف الطرفي المهدد للحياة الذي لا يضبطه الضغط والحشو أو عند تعدد المصابين وعدم توفر وقت للحشو. ضعها ٥ إلى ٧ سم فوق الجرح لا فوق مفصل وأحكمها حتى يتوقف النزف ويغيب النبض البعيد وسجّل الوقت بشكل ظاهر على المريض. ولا ترخها في الميدان، فالألم متوقع وليس سبباً لتحريرها.',
+        en: 'A tourniquet is for life-threatening limb bleeding that direct pressure and packing do not control, or when there are multiple casualties and no time for packing. Place it 5 to 7 cm above the wound, not over a joint, tighten until bleeding stops and the distal pulse disappears, and record the time visibly on the patient. Do not loosen it in the field; pain is expected and is not a reason to release it. On your shift, you see bright red pulsatile bleeding from a lower limb wound that continues despite previous direct pressure. You place a tourniquet high above the injury, tighten it until the distal pulse disappears, and record the exact application time. You check the patient regularly and reassure them that the expected pain is not a reason to loosen it.',
+        ar: 'العاصبة للنزف الطرفي المهدد للحياة الذي لا يضبطه الضغط والحشو أو عند تعدد المصابين وعدم توفر وقت للحشو. ضعها ٥ إلى ٧ سم فوق الجرح لا فوق مفصل وأحكمها حتى يتوقف النزف ويغيب النبض البعيد وسجّل الوقت بشكل ظاهر على المريض. ولا ترخها في الميدان، فالألم متوقع وليس سبباً لتحريرها. في مناوبتك، ترى نزفاً نابضاً باللون الأحمر الفاتح من جرح في الطرف السفلي يستمر على الرغم من الضغط المباشر السابق. تضع عاصبة عالية فوق الإصابة وتشدها حتى يختفي النبض البعيد، وتسجل وقت الاستخدام الدقيق. أنت تفحص المريض بانتظام وتطمئنه إلى أن الألم المتوقع ليس سبباً لفكها.',
         kp: [
           'Uncontrolled limb bleeding or multiple casualties',
           '5 to 7 cm above the wound, not over a joint, until bleeding stops',
@@ -3348,8 +3348,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Massive transfusion',
         tAr: 'نقل الدم الكبير',
-        en: 'A massive transfusion protocol replaces red cells, plasma and platelets in a balanced ratio, approximating whole blood, while the source is controlled. Activate it early for ongoing haemorrhage with shock, and give tranexamic acid within 3 hours of injury. Warm all products, monitor calcium because citrate binds it, and watch for both ongoing bleeding and overload. The protocol ends when bleeding is controlled, not when a number of units is reached.',
-        ar: 'يستبدل بروتوكول نقل الدم الكبير الكريات الحمراء والبلازما والصفائح بنسبة متوازنة تقارب الدم الكامل مع ضبط المصدر. ونشّطه مبكراً للنزف المستمر مع الصدمة وأعطِ حمض الترانيكساميك خلال ٣ ساعات من الإصابة. ودفّئ كل المنتجات وراقب الكالسيوم لأن السترات تربطه واحذر النزف المستمر والتحميل الزائد. وينتهي البروتوكول بضبط النزف لا بعدد وحدات.',
+        en: 'A massive transfusion protocol replaces red cells, plasma and platelets in a balanced ratio, approximating whole blood, while the source is controlled. Activate it early for ongoing haemorrhage with shock, and give tranexamic acid within 3 hours of injury. Warm all products, monitor calcium because citrate binds it, and watch for both ongoing bleeding and overload. The protocol ends when bleeding is controlled, not when a number of units is reached. During handover, you identify ongoing severe haemorrhage and signs of shock requiring immediate escalation. You activate the massive transfusion protocol early to ensure balanced replacement of red cells, plasma and platelets. You monitor for complications such as hypocalcaemia and fluid overload while warmed products are given.',
+        ar: 'يستبدل بروتوكول نقل الدم الكبير الكريات الحمراء والبلازما والصفائح بنسبة متوازنة تقارب الدم الكامل مع ضبط المصدر. ونشّطه مبكراً للنزف المستمر مع الصدمة وأعطِ حمض الترانيكساميك خلال ٣ ساعات من الإصابة. ودفّئ كل المنتجات وراقب الكالسيوم لأن السترات تربطه واحذر النزف المستمر والتحميل الزائد. وينتهي البروتوكول بضبط النزف لا بعدد وحدات. خلال تسليم العمل، تحدد وجود نزف حاد مستمر وعلامات صدمة تتطلب تصعيداً فورياً. أنت تفعل بروتوكول نقل الدم الضخم مبكراً لضمان الاستبدال المتوازن لكريات الدم الحمراء والبلازما والصفائح الدموية. أنت تراقب المضاعفات مثل نقص كالسيوم الدم وفرط السوائل أثناء إعطاء المنتجات المدفأة.',
         kp: [
           'Balanced ratio of red cells, plasma and platelets',
           'Activate early; tranexamic acid within 3 hours',
@@ -3364,8 +3364,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Hidden bleeding and monitoring',
         tAr: 'النزف الخفي والمراقبة',
-        en: 'A trauma patient can lose litres into the chest, abdomen, pelvis or thigh without visible blood. Watch for tachycardia, narrowing pulse pressure, falling urine output, and a distended abdomen or unstable pelvis. Blood in the chest needs a drain; a pelvic binder reduces pelvic volume; a long bone fracture needs traction splinting. Reassess after every intervention, and never assume bleeding has stopped because the dressing looks dry.',
-        ar: 'قد يفقد مريض الرضح لترات في الصدر أو البطن أو الحوض أو الفخذ دون دم ظاهر. راقب تسرع القلب وتقارب ضغط النبض وهبوط الإدرار وانتفاخ البطن أو عدم استقرار الحوض. والدم في الصدر يحتاج أنبوب تصريف وحزام الحوض يقلل حجم الحوض وكسر العظم الطويل يحتاج شداً وتجبيراً. وأعد التقييم بعد كل تدخل ولا تفترض توقف النزف لأن الضمادة تبدو جافة.',
+        en: 'A trauma patient can lose litres into the chest, abdomen, pelvis or thigh without visible blood. Watch for tachycardia, narrowing pulse pressure, falling urine output, and a distended abdomen or unstable pelvis. Blood in the chest needs a drain; a pelvic binder reduces pelvic volume; a long bone fracture needs traction splinting. Reassess after every intervention, and never assume bleeding has stopped because the dressing looks dry. At the bedside, you observe the patient becoming increasingly tachycardic and restless despite dry external dressings. You suspect hidden internal haemorrhage and immediately assess for a distended abdomen or a pelvic fracture. You escalate your findings to the medical team, prepare for rapid intervention, and continue frequent reassessments.',
+        ar: 'قد يفقد مريض الرضح لترات في الصدر أو البطن أو الحوض أو الفخذ دون دم ظاهر. راقب تسرع القلب وتقارب ضغط النبض وهبوط الإدرار وانتفاخ البطن أو عدم استقرار الحوض. والدم في الصدر يحتاج أنبوب تصريف وحزام الحوض يقلل حجم الحوض وكسر العظم الطويل يحتاج شداً وتجبيراً. وأعد التقييم بعد كل تدخل ولا تفترض توقف النزف لأن الضمادة تبدو جافة. بجانب السرير، تلاحظ أن المريض أصبح متسارع ضربات القلب بشكل متزايد ومضطرباً على الرغم من جفاف الضمادات الخارجية. أنت تشتبه في وجود نزف داخلي خفي وتقيّم فوراً وجود بطن منتفخ أو كسر في الحوض. أنت تصعد نتائجك إلى الفريق الطبي، وتستعد للتدخل السريع، وتتابع عمليات إعادة التقييم المتكررة.',
         kp: [
           'Hidden loss into chest, abdomen, pelvis, thigh',
           'Chest drain, pelvic binder, traction splint',
@@ -3499,8 +3499,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Assessment and the GCS',
         tAr: 'التقييم ومقياس غلاسكو',
-        en: 'Assess eye opening, verbal response and best motor response; the motor score carries the most prognostic weight. Record the components separately, not just the total, because a total hides which part changed. A drop of two or more points, or any drop in the motor score, is significant. Check pupils and their reactivity, and check blood glucose, because hypoglycaemia mimics a head injury.',
-        ar: 'قيّم فتح العين والاستجابة اللفظية وأفضل استجابة حركية، والدرجة الحركية تحمل أكبر وزن إنذاري. وسجّل المكونات منفصلة لا المجموع فقط، فالمجموع يخفي أي جزء تغير. وانخفاض درجتين أو أكثر أو أي انخفاض في الحركية مهم. وافحص الحدقات وتفاعلها وسكر الدم لأن نقص السكر يحاكي إصابة الرأس.',
+        en: 'Assess eye opening, verbal response and best motor response; the motor score carries the most prognostic weight. Record the components separately, not just the total, because a total hides which part changed. A drop of two or more points, or any drop in the motor score, is significant. Check pupils and their reactivity, and check blood glucose, because hypoglycaemia mimics a head injury. In the resuscitation bay, you notice the patient opens eyes to pain, makes incomprehensible sounds, and localises, while your capillary blood glucose reading rules out hypoglycaemia. You document each component score separately in the notes and inform the medical team immediately. You recheck the vital signs and motor response to catch any significant drop.',
+        ar: 'قيّم فتح العين والاستجابة اللفظية وأفضل استجابة حركية، والدرجة الحركية تحمل أكبر وزن إنذاري. وسجّل المكونات منفصلة لا المجموع فقط، فالمجموع يخفي أي جزء تغير. وانخفاض درجتين أو أكثر أو أي انخفاض في الحركية مهم. وافحص الحدقات وتفاعلها وسكر الدم لأن نقص السكر يحاكي إصابة الرأس. في ردهة الإنعاش، تلاحظ أن المريض يفتح عينيه للاستجابة للألم، ويصدر أصواتاً غير مفهومة، ويحدد مكان الألم، بينما يستبعد قياس سكر الدم الشعري لديك حالة نقص سكر الدم. تسجل درجة كل مكون بشكل منفصل في السجلات وتُبلغ الفريق الطبي فوراً. تعيد فحص العلامات الحيوية والاستجابة الحركية لالتقاط أي انخفاض ملحوظ.',
         kp: [
           'Record GCS components separately, not only the total',
           'A drop of 2 or more, or any motor drop, is significant',
@@ -3515,8 +3515,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Recognising rising intracranial pressure',
         tAr: 'التعرف على ارتفاع الضغط داخل القحف',
-        en: 'Early signs: headache, vomiting, drowsiness, and a falling GCS. Later signs: unequal or fixed pupils, a rising blood pressure with a slowing pulse (Cushing response), irregular breathing, and posturing. A patient who was talking and becomes quiet is deteriorating. Treat the trend, not the single reading, and escalate before the pupil changes.',
-        ar: 'العلامات المبكرة: صداع وتقيؤ ونعاس وهبوط في غلاسكو. والعلامات المتأخرة: حدقات غير متساوية أو ثابتة وارتفاع ضغط مع بطء نبض (استجابة كوشينغ) وتنفس غير منتظم وتوضيع. والمريض الذي كان يتكلم ثم يصمت يتدهور. عالج الاتجاه لا القراءة الواحدة وصعّد قبل تغير الحدقة.',
+        en: 'Early signs: headache, vomiting, drowsiness, and a falling GCS. Later signs: unequal or fixed pupils, a rising blood pressure with a slowing pulse (Cushing response), irregular breathing, and posturing. A patient who was talking and becomes quiet is deteriorating. Treat the trend, not the single reading, and escalate before the pupil changes. On your shift, you observe that the patient who was talking is now drowsy and vomiting repeatedly, showing early signs of raised intracranial pressure. You immediately assess the rising blood pressure trend and slowing pulse while keeping the airway clear. You escalate your concerns to the senior clinician before any pupil changes occur.',
+        ar: 'العلامات المبكرة: صداع وتقيؤ ونعاس وهبوط في غلاسكو. والعلامات المتأخرة: حدقات غير متساوية أو ثابتة وارتفاع ضغط مع بطء نبض (استجابة كوشينغ) وتنفس غير منتظم وتوضيع. والمريض الذي كان يتكلم ثم يصمت يتدهور. عالج الاتجاه لا القراءة الواحدة وصعّد قبل تغير الحدقة. في مناوبتك، تلاحظ أن المريض الذي كان يتحدث أصبح الآن ناعساً ويتقيأ بشكل متكرر، مما يظهر علامات مبكرة على ارتفاع الضغط داخل القحف. تقوم فوراً بتقييم اتجاه ارتفاع ضغط الدم وبطء النبض مع الحفاظ على مجرى الهواء سالكاً. تقوم بتصعيد مخاوفك إلى الطبيب المسؤول قبل حدوث أي تغيرات في بؤبؤ العين.',
         kp: [
           'Early: headache, vomiting, drowsiness, falling GCS',
           'Late: unequal pupils, Cushing response, irregular breathing, posturing',
@@ -3531,8 +3531,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Protecting cerebral perfusion',
         tAr: 'حماية الإرواء الدماغي',
-        en: 'Cerebral perfusion depends on mean arterial pressure minus intracranial pressure, so avoid hypotension: keep the systolic pressure up with fluids and vasopressors as needed. Keep the head at 30 degrees with a neutral neck, avoid tight collars and ties, prevent hypoxia and hypercapnia, control fever, treat pain and agitation, and avoid hypotonic fluids. Seizures increase metabolic demand and must be treated.',
-        ar: 'يعتمد الإرواء الدماغي على الضغط الشرياني المتوسط ناقص الضغط داخل القحف، فتجنب هبوط الضغط: أبقِ الضغط الانقباضي مرتفعاً بالسوائل والرافعات حسب الحاجة. وأبقِ الرأس على ٣٠ درجة والرقبة محايدة وتجنب الأطواق والربطات الضيقة وامنع نقص الأكسجين وفرط ثاني أكسيد الكربون واضبط الحرارة وعالج الألم والهياج وتجنب السوائل منخفضة التوتر. والاختلاجات ترفع الحاجة الاستقلابية ويجب علاجها.',
+        en: 'Cerebral perfusion depends on mean arterial pressure minus intracranial pressure, so avoid hypotension: keep the systolic pressure up with fluids and vasopressors as needed. Keep the head at 30 degrees with a neutral neck, avoid tight collars and ties, prevent hypoxia and hypercapnia, control fever, treat pain and agitation, and avoid hypotonic fluids. Seizures increase metabolic demand and must be treated. In the critical care unit, you see the patient restless with a mild fever and a systolic pressure drifting below the safe target for cerebral perfusion. You give the prescribed intravenous fluids, escalate the falling pressure, and position the head straight and raised with a neutral neck alignment. You recheck the temperature and neurological status to prevent further secondary brain injury.',
+        ar: 'يعتمد الإرواء الدماغي على الضغط الشرياني المتوسط ناقص الضغط داخل القحف، فتجنب هبوط الضغط: أبقِ الضغط الانقباضي مرتفعاً بالسوائل والرافعات حسب الحاجة. وأبقِ الرأس على ٣٠ درجة والرقبة محايدة وتجنب الأطواق والربطات الضيقة وامنع نقص الأكسجين وفرط ثاني أكسيد الكربون واضبط الحرارة وعالج الألم والهياج وتجنب السوائل منخفضة التوتر. والاختلاجات ترفع الحاجة الاستقلابية ويجب علاجها. في وحدة العناية المركزة، ترى المريض مضطرباً مع حمى خفيفة وضغط انقباضي يتراجع دون المستوى الآمن لإرواء الدماغ. تعطي السوائل الوريدية الموصوفة وتصعّد هبوط الضغط، وتضع رأس المريض مستقيماً ومرفوعاً مع محاذاة محايدة للرقبة. تعيد فحص درجة الحرارة والحالة العصبية لمنع حدوث أي إصابة دماغية ثانوية أخرى.',
         kp: [
           'CPP equals MAP minus ICP: avoid hypotension',
           'Head up 30 degrees, neutral neck, avoid hypoxia and hypercapnia',
@@ -3547,8 +3547,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Anticoagulants, imaging and communication',
         tAr: 'مضادات التخثر والتصوير والتواصل',
-        en: 'A patient on anticoagulants can bleed intracranially after a minor blow, so a head strike on warfarin or a direct oral anticoagulant needs imaging and a low threshold for observation. Record the time of injury and any lucid interval, which matters for surgery. Explain to the family what to watch for after discharge: worsening headache, vomiting, drowsiness, weakness, and when to return immediately.',
-        ar: 'المريض على مضادات التخثر قد ينزف داخل القحف بعد رض خفيف، فرض الرأس على الوارفارين أو مضاد فموي مباشر يحتاج تصويراً وعتبة منخفضة للمراقبة. وسجّل وقت الإصابة وأي فترة صفاء ذهني، فهي تهم الجراحة. واشرح للأسرة ما يجب مراقبته بعد الخروج: صداع متفاقم وتقيؤ ونعاس وضعف ومتى تعود فوراً.',
+        en: 'A patient on anticoagulants can bleed intracranially after a minor blow, so a head strike on warfarin or a direct oral anticoagulant needs imaging and a low threshold for observation. Record the time of injury and any lucid interval, which matters for surgery. Explain to the family what to watch for after discharge: worsening headache, vomiting, drowsiness, weakness, and when to return immediately. During handover, you discover the patient hit their head after a fall and takes oral anticoagulants for a previous condition. You immediately escalate for an urgent neuroimaging decision and check the exact time of the injury and any lucid interval. You document the timeline clearly and explain discharge warning signs to the concerned family members.',
+        ar: 'المريض على مضادات التخثر قد ينزف داخل القحف بعد رض خفيف، فرض الرأس على الوارفارين أو مضاد فموي مباشر يحتاج تصويراً وعتبة منخفضة للمراقبة. وسجّل وقت الإصابة وأي فترة صفاء ذهني، فهي تهم الجراحة. واشرح للأسرة ما يجب مراقبته بعد الخروج: صداع متفاقم وتقيؤ ونعاس وضعف ومتى تعود فوراً. أثناء التسليم، تكتشف أن المريض ضرب رأسه بعد السقوط وأنه يتناول مضادات التخثر الفموية لحالة سابقة. تصعّد الحالة فوراً لاتخاذ قرار تصوير عصبي عاجل وتتحقق من وقت الإصابة وأي فترة إفاقة. توثق الجدول الزمني بوضوح وتشرح علامات التحذير عند الخروج لأفراد العائلة المعنيين.',
         kp: [
           'Anticoagulated head strike needs imaging and observation',
           'Record injury time and lucid interval',
@@ -3682,8 +3682,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Tension pneumothorax',
         tAr: 'ريح الصدر الضاغطة',
-        en: 'Air enters the pleural space and cannot escape, so pressure builds and collapses the lung, then pushes the mediastinum and obstructs venous return. Signs: severe breathlessness, absent breath sounds on one side, hyperresonance, tracheal deviation away from the affected side, distended neck veins and hypotension. It is a clinical diagnosis: decompress immediately with a needle or finger thoracostomy, then place a chest drain.',
-        ar: 'يدخل الهواء للفراغ الجنبي ولا يستطيع الخروج فيرتفع الضغط وينخدش الرئة ثم يدفع المنصف ويعيق العود الوريدي. والعلامات: ضيق نفس شديد وغياب أصوات التنفس من جهة وفرط رنين وانحراف الرغامى بعيداً عن الجهة المصابة وانتفاخ أوردة العنق وهبوط ضغط. والتشخيص سريري: فرّغ فوراً بإبرة أو فغر صدري إصبعي ثم ضع أنبوب تصريف.',
+        en: 'Air enters the pleural space and cannot escape, so pressure builds and collapses the lung, then pushes the mediastinum and obstructs venous return. Signs: severe breathlessness, absent breath sounds on one side, hyperresonance, tracheal deviation away from the affected side, distended neck veins and hypotension. It is a clinical diagnosis: decompress immediately with a needle or finger thoracostomy, then place a chest drain. In the resuscitation bay, you notice a patient with severe breathlessness, absent breath sounds on the left side, and distended neck veins. You immediately call for assistance and prepare for needle decompression, suspecting a tension pneumothorax. After the procedure, you recheck breath sounds, monitor vital signs, and document the intervention, ensuring the patient is stable before handover.',
+        ar: 'يدخل الهواء للفراغ الجنبي ولا يستطيع الخروج فيرتفع الضغط وينخدش الرئة ثم يدفع المنصف ويعيق العود الوريدي. والعلامات: ضيق نفس شديد وغياب أصوات التنفس من جهة وفرط رنين وانحراف الرغامى بعيداً عن الجهة المصابة وانتفاخ أوردة العنق وهبوط ضغط. والتشخيص سريري: فرّغ فوراً بإبرة أو فغر صدري إصبعي ثم ضع أنبوب تصريف. في غرفة الإنعاش، تلاحظ مريضًا يعاني من ضيق تنفس شديد، وغياب أصوات التنفس في الجانب الأيسر، وتوسع أوردة الرقبة. تقوم على الفور بطلب المساعدة والاستعداد لإجراء فك الضغط بالإبرة، للاشتباه في استرواح صدر ضاغط. بعد الإجراء، تعيد فحص أصوات التنفس، وتراقب العلامات الحيوية، وتوثق التدخل، مع التأكد من استقرار المريض قبل التسليم.',
         kp: [
           'Air trapped, lung collapse, mediastinal shift, obstructed venous return',
           'Absent breath sounds, hyperresonance, tracheal deviation, distended neck veins',
@@ -3698,8 +3698,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Open pneumothorax and haemothorax',
         tAr: 'ريح الصدر المفتوحة والتجمع الدموي',
-        en: 'An open chest wound sucks air, so cover it with a vented chest seal: a non-vented seal can convert it into a tension pneumothorax as air accumulates. A haemothorax produces dullness, reduced breath sounds and shock from blood loss; it needs a chest drain and often surgery. Massive haemothorax is more than 1500 mL drained at once or 200 mL per hour for 2 to 4 hours.',
-        ar: 'الجرح الصدري المفتوح يمتص الهواء فغطه بخاتم صدري مهوّى، فالسد غير المهوّى قد يحوله لريح ضاغطة مع تراكم الهواء. والتجمع الدموي ينتج بلادة وأصوات تنفس منقوصة وصدمة من فقد الدم ويحتاج تصريفاً وغالباً جراحة. والتجمع الكبير أكثر من ١٥٠٠ مل دفعة أو ٢٠٠ مل بالساعة لمدة ٢ إلى ٤ ساعات.',
+        en: 'An open chest wound sucks air, so cover it with a vented chest seal: a non-vented seal can convert it into a tension pneumothorax as air accumulates. A haemothorax produces dullness, reduced breath sounds and shock from blood loss; it needs a chest drain and often surgery. Massive haemothorax is more than 1500 mL drained at once or 200 mL per hour for 2 to 4 hours. In the emergency department, a patient arrives with an open chest wound and signs of haemorrhagic shock. You quickly apply a vented chest seal to prevent air accumulation and call for a chest drain setup. After initial stabilisation, you monitor for ongoing bleeding, reassess vital signs, and prepare for potential surgery, documenting all findings.',
+        ar: 'الجرح الصدري المفتوح يمتص الهواء فغطه بخاتم صدري مهوّى، فالسد غير المهوّى قد يحوله لريح ضاغطة مع تراكم الهواء. والتجمع الدموي ينتج بلادة وأصوات تنفس منقوصة وصدمة من فقد الدم ويحتاج تصريفاً وغالباً جراحة. والتجمع الكبير أكثر من ١٥٠٠ مل دفعة أو ٢٠٠ مل بالساعة لمدة ٢ إلى ٤ ساعات. في قسم الطوارئ، يصل مريض مصاب بجرح صدري مفتوح وعلامات صدمة نزفية. تقوم بسرعة بتطبيق غطاء صدري مُنَفَّس لمنع تراكم الهواء، وتطلب تجهيز أنبوب الصدر. بعد التثبيت الأولي، تراقب النزيف المستمر، وتعيد تقييم العلامات الحيوية، وتستعد لإمكانية إجراء جراحة، مع توثيق جميع النتائج.',
         kp: [
           'Open wound: vented chest seal; a non-vented seal risks tension',
           'Haemothorax: dullness, reduced sounds, shock from blood loss',
@@ -3714,8 +3714,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Other chest injuries',
         tAr: 'إصابات صدرية أخرى',
-        en: 'Flail chest, where several ribs break in two places, causes paradoxical movement and underlying lung contusion; treatment is analgesia, oxygen and ventilation if needed. A pulmonary contusion worsens over 24 to 48 hours, so a patient who looks well initially can deteriorate. Aortic injury after deceleration causes chest pain, unequal arm pressures and a widened mediastinum. Cardiac tamponade gives muffled heart sounds, hypotension and distended neck veins.',
-        ar: 'الصدر القفصي حيث تنكسر أضلاع في مكانين يسبب حركة متناقضة وكدمة رئوية تحته، والعلاج تسكين وأكسجين وتهوية عند الحاجة. والكدمة الرئوية تتفاقم خلال ٢٤ إلى ٤٨ ساعة، فالمريض الذي يبدو بحال جيدة أولاً قد يتدهور. وإصابة الأبهر بعد التباطؤ تسبب ألم صدر واختلاف ضغط الذراعين واتساع المنصف. والدكّ القلبي يعطي أصواتاً مكتومة وهبوط ضغط وانتفاخ أوردة عنق.',
+        en: 'Flail chest, where several ribs break in two places, causes paradoxical movement and underlying lung contusion; treatment is analgesia, oxygen and ventilation if needed. A pulmonary contusion worsens over 24 to 48 hours, so a patient who looks well initially can deteriorate. Aortic injury after deceleration causes chest pain, unequal arm pressures and a widened mediastinum. Cardiac tamponade gives muffled heart sounds, hypotension and distended neck veins. During handover, you receive a patient with a flail chest and paradoxical movement, who initially appeared stable but now has increased work of breathing. You administer prescribed analgesia, provide high-flow oxygen, and monitor for signs of lung contusion deterioration. You reassess breath sounds and document any changes, escalating care if needed.',
+        ar: 'الصدر القفصي حيث تنكسر أضلاع في مكانين يسبب حركة متناقضة وكدمة رئوية تحته، والعلاج تسكين وأكسجين وتهوية عند الحاجة. والكدمة الرئوية تتفاقم خلال ٢٤ إلى ٤٨ ساعة، فالمريض الذي يبدو بحال جيدة أولاً قد يتدهور. وإصابة الأبهر بعد التباطؤ تسبب ألم صدر واختلاف ضغط الذراعين واتساع المنصف. والدكّ القلبي يعطي أصواتاً مكتومة وهبوط ضغط وانتفاخ أوردة عنق. أثناء التسليم، تستلم مريضًا يعاني من صدر سائب وحركة تناقضية، كان يبدو مستقرًا في البداية ولكن الآن يعاني من زيادة في جهد التنفس. تقوم بإعطاء المسكنات الموصوفة، وتوفير الأكسجين عالي التدفق، ومراقبة علامات تدهور رض الرئة. تعيد فحص أصوات التنفس وتوثق أي تغييرات، مع تصعيد الرعاية إذا لزم الأمر.',
         kp: [
           'Flail chest: paradoxical movement, analgesia and ventilation',
           'Contusion worsens over 24 to 48 hours',
@@ -3730,8 +3730,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Nursing priorities',
         tAr: 'أولويات التمريض',
-        en: 'Sit the patient up if tolerated, give high-flow oxygen, monitor continuously, secure IV access on the opposite side to the injury if a central line is needed, and prepare for decompression or a drain. Reassess breath sounds and work of breathing after every intervention. Watch for deterioration in the first 48 hours, which is when contusion and bleeding evolve, and never leave a patient with a chest injury unmonitored.',
-        ar: 'أجلس المريض إن تحمل وأعطِ أكسجيناً عالياً وراقب باستمرار وأمّن وصولاً وريدياً في الجهة المقابلة للإصابة إن لزم خط مركزي واستعد للتفريغ أو التصريف. وأعد تقييم أصوات التنفس وجهد التنفس بعد كل تدخل. وراقب التدهور في أول ٤٨ ساعة حيث تتطور الكدمة والنزف ولا تترك مريض رضح صدري بلا مراقبة.',
+        en: 'Sit the patient up if tolerated, give high-flow oxygen, monitor continuously, secure IV access on the opposite side to the injury if a central line is needed, and prepare for decompression or a drain. Reassess breath sounds and work of breathing after every intervention. Watch for deterioration in the first 48 hours, which is when contusion and bleeding evolve, and never leave a patient with a chest injury unmonitored. In the critical care unit, you assess a patient with a chest injury who is sitting upright and receiving high-flow oxygen. You secure intravenous access, prepare for central access on the opposite side to the injury if the team needs it, and prepare for potential decompression, and continuously monitor vital signs. After each intervention, you reassess breath sounds and work of breathing, documenting all observations and ensuring the patient remains stable.',
+        ar: 'أجلس المريض إن تحمل وأعطِ أكسجيناً عالياً وراقب باستمرار وأمّن وصولاً وريدياً في الجهة المقابلة للإصابة إن لزم خط مركزي واستعد للتفريغ أو التصريف. وأعد تقييم أصوات التنفس وجهد التنفس بعد كل تدخل. وراقب التدهور في أول ٤٨ ساعة حيث تتطور الكدمة والنزف ولا تترك مريض رضح صدري بلا مراقبة. في وحدة العناية المركزة، تقيم مريضًا مصابًا بإصابة صدرية يجلس في وضع مستقيم ويتلقى أكسجينًا عالي التدفق. تؤمن منفذاً وريدياً، وتستعد لمنفذ مركزي في الجانب المقابل للإصابة إن احتاجه الفريق، وتستعد لفك الضغط المحتمل، ومراقبة العلامات الحيوية باستمرار. بعد كل تدخل، تعيد تقييم أصوات التنفس وجهد التنفس، وتوثق جميع الملاحظات، مع التأكد من بقاء المريض مستقرًا.',
         kp: [
           'Sit up, high-flow oxygen, continuous monitoring',
           'Prepare for decompression or drain; reassess after each step',
@@ -3760,8 +3760,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Wait for a chest X-ray', 'Immediate needle or finger decompression', 'Give a nebuliser', 'Start antibiotics'],
         oAr: ['انتظار صورة صدر', 'تفريغ فوري بإبرة أو إصبع', 'إعطاء رذاذ', 'بدء مضادات'],
         c: 1,
-        e: 'It is a clinical diagnosis; delay for imaging can be fatal.',
-        eAr: 'التشخيص سريري والتأخير للتصوير قد يكون قاتلاً.',
+        e: 'It is a clinical diagnosis; delay for imaging can be fatal. Rising pressure inside the chest obstructs venous return and ventilation, so decompression by a trained clinician comes before any confirmatory test.',
+        eAr: 'التشخيص سريري والتأخير للتصوير قد يكون قاتلاً. فارتفاع الضغط داخل الصدر يعيق العودة الوريدية والتهوية، لذا يأتي تخفيف الضغط بيد ممارس مدرب قبل أي فحص تأكيدي.',
       },
       {
         q: 'An open chest wound should be covered with:',
@@ -3865,8 +3865,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'How the drain works',
         tAr: 'كيف يعمل الأنبوب',
-        en: 'A chest drain restores negative pleural pressure so the lung can re-expand. The underwater seal is a one-way valve: air leaves on expiration and cannot return. Keep the drainage unit upright and below the level of the chest, and check that the tube is not kinked or looping. Bubbling in the water seal chamber means air is escaping from the pleural space, which is expected early after insertion for a pneumothorax.',
-        ar: 'يعيد أنبوب الصدر الضغط الجنبي السالب ليتمدد الرئة. والخاتم المائي صمام أحادي الاتجاه: يخرج الهواء في الزفير ولا يعود. وأبقِ وحدة التصريف منتصبة وأسفل مستوى الصدر وتحقق من عدم انثناء الأنبوب أو التفافه. والفقاعات في غرفة الخاتم المائي تعني خروج هواء من الفراغ الجنبي وهو متوقع مبكراً بعد التركيب لريح صدر.',
+        en: 'A chest drain restores negative pleural pressure so the lung can re-expand. The underwater seal is a one-way valve: air leaves on expiration and cannot return. Keep the drainage unit upright and below the level of the chest, and check that the tube is not kinked or looping. Bubbling in the water seal chamber means air is escaping from the pleural space, which is expected early after insertion for a pneumothorax. In the critical care unit, you notice a patient with a chest drain has bubbling in the water seal chamber and the lung is re-expanding on the chest X-ray. You ensure the drainage unit is upright and below chest level, checking for kinks or loops in the tube. You document the bubbling as expected post-insertion and monitor for any changes in the patient’s respiratory status.',
+        ar: 'يعيد أنبوب الصدر الضغط الجنبي السالب ليتمدد الرئة. والخاتم المائي صمام أحادي الاتجاه: يخرج الهواء في الزفير ولا يعود. وأبقِ وحدة التصريف منتصبة وأسفل مستوى الصدر وتحقق من عدم انثناء الأنبوب أو التفافه. والفقاعات في غرفة الخاتم المائي تعني خروج هواء من الفراغ الجنبي وهو متوقع مبكراً بعد التركيب لريح صدر. في وحدة العناية المركزة، تلاحظ أن المريض الذي لديه أنبوب صدري لديه فقاعات في حجرة الختم المائي وأن الرئة تعيد التوسع في صورة الصدر الشعاعية. تتأكد من أن وحدة التصريف عمودية وأسفل مستوى الصدر، وتتحقق من عدم وجود انحناءات أو حلقات في الأنبوب. توثق الفقاعات كمتوقعة بعد الإدخال وتراقب أي تغييرات في حالة المريض التنفسية.',
         kp: [
           'Restores negative pleural pressure for lung re-expansion',
           'Underwater seal is a one-way valve; keep unit upright and below the chest',
@@ -3881,8 +3881,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Nursing management',
         tAr: 'التدبير التمريضي',
-        en: 'Observe the swing of fluid in the tube with breathing, which shows the tube is patent and in the pleural space. Record the volume, colour and rate of drainage every hour initially. Do not clamp a bubbling drain, and do not strip or milk the tube unless policy allows. Encourage deep breathing and sitting up to help the lung expand. Check the insertion site for surgical emphysema and leakage.',
-        ar: 'راقب تذبذب السائل في الأنبوب مع التنفس فهو يُظهر سالكية الأنبوب ووجوده في الفراغ الجنبي. وسجّل حجم التصريف ولونه ومعدله كل ساعة في البداية. ولا تُحكم أنبوباً يفقّع ولا تعصر الأنبوب إلا إن سمحت السياسة. وشجع التنفس العميق والجلوس لمساعدة تمدد الرئة. وافحص موقع الإدخال من انتفاخ رئوي جراحي وتسريب.',
+        en: 'Observe the swing of fluid in the tube with breathing, which shows the tube is patent and in the pleural space. Record the volume, colour and rate of drainage every hour initially. Do not clamp a bubbling drain, and do not strip or milk the tube unless policy allows. Encourage deep breathing and sitting up to help the lung expand. Check the insertion site for surgical emphysema and leakage. On your shift, a patient with a chest drain has clear fluid swinging in the tube with each breath, indicating it is patent. You record the drainage volume, colour, and rate hourly, noting it is serous and slow. You encourage the patient to sit up and take deep breaths to aid lung expansion, checking the insertion site for leakage or surgical emphysema.',
+        ar: 'راقب تذبذب السائل في الأنبوب مع التنفس فهو يُظهر سالكية الأنبوب ووجوده في الفراغ الجنبي. وسجّل حجم التصريف ولونه ومعدله كل ساعة في البداية. ولا تُحكم أنبوباً يفقّع ولا تعصر الأنبوب إلا إن سمحت السياسة. وشجع التنفس العميق والجلوس لمساعدة تمدد الرئة. وافحص موقع الإدخال من انتفاخ رئوي جراحي وتسريب. أثناء مناوبتك، تلاحظ أن المريض الذي لديه أنبوب صدري لديه سائل صافٍ يتأرجح في الأنبوب مع كل نفس، مما يشير إلى أنه سالك. تسجل حجم التصريف ولونه ومعدله كل ساعة، ملاحظاً أنه مصلي وبطيء. تشجع المريض على الجلوس وأخذ أنفاس عميقة لمساعدة الرئة على التوسع، وتتحقق من موقع الإدخال من التسرب أو النفاخ الجراحي.',
         kp: [
           'Swing with breathing shows patency',
           'Record volume, colour, rate hourly; do not clamp a bubbling drain',
@@ -3897,8 +3897,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Troubleshooting and emergencies',
         tAr: 'حل المشكلات والطوارئ',
-        en: 'If the tube disconnects, do not reinsert it: cover the site with a sterile occlusive dressing taped on three sides and call for urgent help. If the unit tips over or cracks, keep it below chest level and replace it with a new unit, because a broken seal allows air back in. Sudden breathlessness with absent breath sounds after clamping or disconnection suggests tension pneumothorax.',
-        ar: 'إن انفصل الأنبوب لا تعده: غطِّ الموقع بضمادة معقمة محكمة ملصقة من ثلاث جهات واطلب مساعدة عاجلة. وإن انقلبت الوحدة أو تشققت أبقها أسفل الصدر واستبدلها بوحدة جديدة، فانكسار الخاتم يتيح عودة الهواء. وضيق النفس المفاجئ مع غياب أصوات التنفس بعد الإحكام أو الانفصال يوحي بريح ضاغطة.',
+        en: 'If the tube disconnects, do not reinsert it: cover the site with a sterile occlusive dressing taped on three sides and call for urgent help. If the unit tips over or cracks, keep it below chest level and replace it with a new unit, because a broken seal allows air back in. Sudden breathlessness with absent breath sounds after clamping or disconnection suggests tension pneumothorax. In the emergency department, a patient’s chest drain disconnects accidentally, and you do not try to reinsert it, covering the site at once with a sterile occlusive dressing taped on three sides. You call for urgent assistance and keep the drainage unit below chest level. You monitor the patient closely for signs of tension pneumothorax, such as sudden breathlessness or absent breath sounds.',
+        ar: 'إن انفصل الأنبوب لا تعده: غطِّ الموقع بضمادة معقمة محكمة ملصقة من ثلاث جهات واطلب مساعدة عاجلة. وإن انقلبت الوحدة أو تشققت أبقها أسفل الصدر واستبدلها بوحدة جديدة، فانكسار الخاتم يتيح عودة الهواء. وضيق النفس المفاجئ مع غياب أصوات التنفس بعد الإحكام أو الانفصال يوحي بريح ضاغطة. في قسم الطوارئ، ينفصل أنبوب الصدر الخاص بالمريض عن طريق الخطأ، فلا تحاول إعادة إدخاله، وتغطي الموقع فوراً بضمادة محكمة معقمة مثبتة من ثلاث جهات. تطلب مساعدة عاجلة وتحافظ على وحدة التصريف أسفل مستوى الصدر. تراقب المريض عن كثب بحثًا عن علامات استرواح الصدر التوتري، مثل ضيق التنفس المفاجئ أو غياب الأصوات التنفسية.',
         kp: [
           'Disconnection: occlusive dressing taped on three sides, do not reinsert',
           'Broken or tipped unit: replace, keep below chest level',
@@ -3913,8 +3913,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Removal and aftercare',
         tAr: 'الإزالة والرعاية اللاحقة',
-        en: 'Removal happens when the lung is expanded, there is no air leak and drainage is minimal, and is usually done at end-expiration or with a Valsalva manoeuvre while an occlusive dressing is ready. After removal, monitor for breathlessness and check that the dressing is intact. Re-expansion is confirmed by imaging and by reduced work of breathing, not by the absence of bubbling alone.',
-        ar: 'تحدث الإزالة عند تمدد الرئة وغياب تسرب الهواء وكون التصريف ضئيلاً، وتُجرى عادة في نهاية الزفير أو مع مناورة فالسالفا مع تجهيز ضمادة محكمة. وبعد الإزالة راقب ضيق النفس وتأكد من سلامة الضمادة. ويُؤكد التمدد بالتصوير وبتقليل جهد التنفس لا بغياب الفقاعات وحده.',
+        en: 'Removal happens when the lung is expanded, there is no air leak and drainage is minimal, and is usually done at end-expiration or with a Valsalva manoeuvre while an occlusive dressing is ready. After removal, monitor for breathlessness and check that the dressing is intact. Re-expansion is confirmed by imaging and by reduced work of breathing, not by the absence of bubbling alone. At the bedside, a patient is ready for chest drain removal with minimal drainage and no air leak. You prepare an occlusive dressing and assist with removal at end-expiration as directed, applying the dressing immediately. You monitor the patient for breathlessness, ensure the dressing is intact, and document the removal, noting that re-expansion will be confirmed by imaging and reduced work of breathing.',
+        ar: 'تحدث الإزالة عند تمدد الرئة وغياب تسرب الهواء وكون التصريف ضئيلاً، وتُجرى عادة في نهاية الزفير أو مع مناورة فالسالفا مع تجهيز ضمادة محكمة. وبعد الإزالة راقب ضيق النفس وتأكد من سلامة الضمادة. ويُؤكد التمدد بالتصوير وبتقليل جهد التنفس لا بغياب الفقاعات وحده. بجانب السرير، يكون المريض جاهزًا لإزالة أنبوب الصدر مع تصريف ضئيل وعدم وجود تسرب هوائي. تحضر ضمادة محكمة وتساعد في إزالة الأنبوب في نهاية الزفير كما هو موجه، وتضع الضمادة فوراً. تراقب المريض بحثًا عن ضيق التنفس، وتتأكد من أن الضمادة سليمة، وتوثق الإزالة، مع ملاحظة أن إعادة التوسع سيتم تأكيدها بالتصوير وانخفاض جهد التنفس.',
         kp: [
           'Remove when lung expanded, no air leak, minimal drainage',
           'At end-expiration or with Valsalva; occlusive dressing ready',
@@ -3970,8 +3970,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['The tube is patent and in the pleural space', 'The lung is infected', 'The patient needs suction', 'The drain should be removed'],
         oAr: ['الأنبوب سالك وفي الفراغ الجنبي', 'الرئة مصابة', 'المريض يحتاج شفطاً', 'يجب إزالة الأنبوب'],
         c: 0,
-        e: 'Loss of swing suggests obstruction, kinking or displacement.',
-        eAr: 'فقدان التذبذب يوحي بالانسداد أو الانثناء أو الانزياح.',
+        e: 'Loss of swing suggests obstruction, kinking or displacement. Swinging therefore reassures the nurse that the drain is communicating with the pleural space, and its sudden loss should trigger a check of the whole system.',
+        eAr: 'فقدان التذبذب يوحي بالانسداد أو الانثناء أو الانزياح. لذا يطمئن التذبذب الممرض أن الأنبوب متصل بالحيز الجنبي، وفقدانه المفاجئ يستوجب فحص النظام بأكمله.',
       },
       {
         q: 'A bubbling chest drain must not be:',
@@ -4048,8 +4048,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Depth and extent',
         tAr: 'العمق والامتداد',
-        en: 'Superficial burns are red and painful without blisters; partial-thickness burns blister and are intensely painful; full-thickness burns are white or charred, dry and often painless because nerve endings are destroyed. Estimate extent with the rule of nines in adults: each arm 9, each leg 18, anterior trunk 18, posterior trunk 18, head 9, perineum 1. Use the palm of the patient hand as about 1 percent for small or irregular areas.',
-        ar: 'الحروق السطحية حمراء مؤلمة بلا فقاعات، والجزئية السمك تفقّع وشديدة الألم، والكاملة السمك بيضاء أو متفحمة وجافة وغالباً غير مؤلمة لتلف النهايات العصبية. وقدّر الامتداد بقاعدة التسعات للبالغين: كل ذراع ٩ وكل ساق ١٨ والصدر الأمامي ١٨ والخلفي ١٨ والرأس ٩ والعجان ١. واستخدم راحة يد المريض نحو ١٪ للمناطق الصغيرة أو غير المنتظمة.',
+        en: 'Superficial burns are red and painful without blisters; partial-thickness burns blister and are intensely painful; full-thickness burns are white or charred, dry and often painless because nerve endings are destroyed. Estimate extent with the rule of nines in adults: each arm 9, each leg 18, anterior trunk 18, posterior trunk 18, head 9, perineum 1. Use the palm of the patient hand as about 1 percent for small or irregular areas. In the emergency department, you inspect a painful partial-thickness burn across the anterior trunk and use the rule of nines to estimate the extent. You check that the patient hand covers about one percent for irregular patches nearby. You document these findings clearly and report them during your handover.',
+        ar: 'الحروق السطحية حمراء مؤلمة بلا فقاعات، والجزئية السمك تفقّع وشديدة الألم، والكاملة السمك بيضاء أو متفحمة وجافة وغالباً غير مؤلمة لتلف النهايات العصبية. وقدّر الامتداد بقاعدة التسعات للبالغين: كل ذراع ٩ وكل ساق ١٨ والصدر الأمامي ١٨ والخلفي ١٨ والرأس ٩ والعجان ١. واستخدم راحة يد المريض نحو ١٪ للمناطق الصغيرة أو غير المنتظمة. في قسم الإنعاش الطارئ، تفحص حرقاً مؤلماً جزئي السُمك عبر الجذع الأمامي وتستخدم قاعدة التسعات لتقدير المدى. تتحقق من أن كف المريض يغطي نحو واحد بالمئة للبقع غير المنتظمة القريبة. توثق هذه النتائج بوضوح وتبلغ عنها خلال عملية تسليم الوردية.',
         kp: [
           'Depth: superficial, partial thickness, full thickness',
           'Rule of nines: arm 9, leg 18, trunk 36, head 9',
@@ -4064,8 +4064,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Airway and the first priorities',
         tAr: 'المجرى والأولويات الأولى',
-        en: 'Airway comes first: burns to the face, singed nasal hair, soot in the mouth, hoarseness or stridor suggest inhalation injury and progressive oedema. Intubate early if there is any doubt, because the airway can close within hours. Give high-flow humidified oxygen, consider carbon monoxide and cyanide exposure in enclosed-space fires, and remove all jewellery and clothing, including anything that is hot or chemical-soaked.',
-        ar: 'المجرى أولاً: حروق الوجه وشعر أنف محروق وسخام في الفم وبحة أو صرير توحي بإصابة استنشاقية ووذمة متقدمة. ونبّب مبكراً عند أي شك، فالمجرى قد ينسد في ساعات. وأعطِ أكسجيناً رطباً عالياً واعتبر التعرض لأول أكسيد الكربون والسيانيد في حرائق الأماكن المغلقة وأزل كل الحلي والملابس بما فيها الساخنة أو المشبعة بالمواد الكيميائية.',
+        en: 'Airway comes first: burns to the face, singed nasal hair, soot in the mouth, hoarseness or stridor suggest inhalation injury and progressive oedema. Intubate early if there is any doubt, because the airway can close within hours. Give high-flow humidified oxygen, consider carbon monoxide and cyanide exposure in enclosed-space fires, and remove all jewellery and clothing, including anything that is hot or chemical-soaked. On your shift, you notice facial burns and singed nasal hair in the patient and suspect progressive airway oedema. You apply high-flow humidified oxygen and remove jewellery and any hot or chemical-soaked clothing immediately. You escalate your concerns to the medical team and prepare for early intubation.',
+        ar: 'المجرى أولاً: حروق الوجه وشعر أنف محروق وسخام في الفم وبحة أو صرير توحي بإصابة استنشاقية ووذمة متقدمة. ونبّب مبكراً عند أي شك، فالمجرى قد ينسد في ساعات. وأعطِ أكسجيناً رطباً عالياً واعتبر التعرض لأول أكسيد الكربون والسيانيد في حرائق الأماكن المغلقة وأزل كل الحلي والملابس بما فيها الساخنة أو المشبعة بالمواد الكيميائية. في ورديتك، تلاحظ حروقاً في الوجه وشعراً محترقاً في الأنف لدى المريض وتشتبه في حدوث تورم تدريجي في المجرى الهوائي. تعطي الأكسجين المرطب عالي التدفق وتزيل المجوهرات وأي ملابس ساخنة أو مبللة بالمواد الكيميائية فوراً. تصعد مخاوفك إلى الفريق الطبي وتستعد للتنبيب المبكر.',
         kp: [
           'Facial burns, soot, hoarseness, stridor: inhalation injury',
           'Intubate early; the airway can close within hours',
@@ -4080,8 +4080,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Fluid resuscitation',
         tAr: 'الإنعاش بالسوائل',
-        en: 'Fluids are calculated from the time of injury, not the time of arrival, using a formula such as 2 to 4 mL per kg per percent of total body surface area in the first 24 hours, with half in the first 8 hours. Titrate to a urine output of 0.5 mL per kg per hour in adults, and reassess. Over-resuscitation causes oedema, compartment syndromes and respiratory failure, so the formula is a starting point, not a target to follow blindly.',
-        ar: 'تُحسب السوائل من وقت الإصابة لا وقت الوصول بصيغة مثل ٢ إلى ٤ مل/كغ لكل ١٪ من المساحة الكلية في أول ٢٤ ساعة ونصفها في أول ٨ ساعات. وعاير لإدرار بول ٠٫٥ مل/كغ/ساعة للبالغين وأعد التقييم. والإفراط يسبب وذمة ومتلازمات حيّز وفشلاً تنفسياً، فالصيغة نقطة بداية لا هدفاً يُتبع بلا تفكير.',
+        en: 'Fluids are calculated from the time of injury, not the time of arrival, using a formula such as 2 to 4 mL per kg per percent of total body surface area in the first 24 hours, with half in the first 8 hours. Titrate to a urine output of 0.5 mL per kg per hour in adults, and reassess. Over-resuscitation causes oedema, compartment syndromes and respiratory failure, so the formula is a starting point, not a target to follow blindly. In the critical care unit, you check the prescribed fluid calculation from the time of injury and monitor the hourly urine output of the patient closely. You adjust the infusion only as prescribed and escalate signs of over-resuscitation or respiratory failure. You reassess the clinical response continuously and document the exact fluid balance.',
+        ar: 'تُحسب السوائل من وقت الإصابة لا وقت الوصول بصيغة مثل ٢ إلى ٤ مل/كغ لكل ١٪ من المساحة الكلية في أول ٢٤ ساعة ونصفها في أول ٨ ساعات. وعاير لإدرار بول ٠٫٥ مل/كغ/ساعة للبالغين وأعد التقييم. والإفراط يسبب وذمة ومتلازمات حيّز وفشلاً تنفسياً، فالصيغة نقطة بداية لا هدفاً يُتبع بلا تفكير. في وحدة العناية المركزة، تتحقق من حساب السوائل الموصوف من وقت الإصابة وتراقب كمية البول الساعية للمريض عن كثب. تعدل التسريب كما هو موصوف فقط وتصعّد علامات فرط الإنعاش أو فشل التنفس. تعيد تقييم الاستجابة السريرية باستمرار وتوثق توازن السوائل الدقيق.',
         kp: [
           'Calculate from time of injury; half in the first 8 hours',
           'Titrate to urine output 0.5 mL/kg/h in adults',
@@ -4096,8 +4096,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Wound care, pain and infection',
         tAr: 'رعاية الجرح والألم والعدوى',
-        en: 'Cool running water for 20 minutes for thermal burns within 3 hours of injury; do not use ice. Cover with cling film or a clean non-adherent dressing; leave blisters intact. Provide adequate analgesia, which often needs intravenous opioids, and keep the patient warm because burns lose heat fast. Refer to a burns centre for large, deep, facial, hand, perineal or circumferential burns, inhalation injury, or burns in children and older people.',
-        ar: 'ماء جارٍ بارد ٢٠ دقيقة للحروق الحرارية خلال ٣ ساعات من الإصابة، ولا تستخدم الثلج. وغطِّ بغلاف بلاستيكي أو ضمادة نظيفة غير لاصقة واترك الفقاعات سليمة. وأعطِ تسكيناً كافياً وغالباً يحتاج أفيونات وريدية وأبقِ المريض دافئاً فالحروق تفقد الحرارة سريعاً. وأحل لمركز حروق للحروق الكبيرة والعميقة وحروق الوجه واليد والعجان والدائرية وإصابة الاستنشاق وحروق الأطفال والمسنين.',
+        en: 'Cool running water for 20 minutes for thermal burns within 3 hours of injury; do not use ice. Cover with cling film or a clean non-adherent dressing; leave blisters intact. Provide adequate analgesia, which often needs intravenous opioids, and keep the patient warm because burns lose heat fast. Refer to a burns centre for large, deep, facial, hand, perineal or circumferential burns, inhalation injury, or burns in children and older people. During handover, you cover the burn with a clean non-adherent dressing and ensure that the patient stays warm to prevent rapid heat loss. You administer the prescribed intravenous analgesia and monitor the vital signs. You arrange a prompt referral to a burns centre for this large circumferential injury.',
+        ar: 'ماء جارٍ بارد ٢٠ دقيقة للحروق الحرارية خلال ٣ ساعات من الإصابة، ولا تستخدم الثلج. وغطِّ بغلاف بلاستيكي أو ضمادة نظيفة غير لاصقة واترك الفقاعات سليمة. وأعطِ تسكيناً كافياً وغالباً يحتاج أفيونات وريدية وأبقِ المريض دافئاً فالحروق تفقد الحرارة سريعاً. وأحل لمركز حروق للحروق الكبيرة والعميقة وحروق الوجه واليد والعجان والدائرية وإصابة الاستنشاق وحروق الأطفال والمسنين. أثناء تسليم الوردية، تغطي الحرق بضماد نظيف غير لاصق وتضمن بقاء المريض دافئاً لمنع فقدان الحرارة السريع. تعطي المسكنات الوريدية الموصوفة وتراقب العلامات الحيوية. ترتب إحالة فورية إلى مركز الحروق لهذه الإصابة الدائرية الكبيرة.',
         kp: [
           'Cool running water 20 minutes within 3 hours; no ice',
           'Analgesia and warmth; keep blisters intact',
@@ -4231,8 +4231,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Stabilise first',
         tAr: 'الاستقرار أولاً',
-        en: 'In every poisoning the first priorities are the same as any emergency: airway, breathing, circulation, then glucose and temperature. Many poisoned patients are hypoxic, hypoglycaemic or have a reduced consciousness, and correcting those changes the picture. Do not give antidotes before resuscitation unless the antidote is immediate and specific, such as naloxone in opioid toxicity.',
-        ar: 'في كل تسمم الأولويات الأولى كأي طارئ: المجرى والتنفس والدوران ثم السكر والحرارة. وكثير من المرضى المسمومين لديهم نقص أكسجين أو نقص سكر أو وعي منخفض، وتصحيح ذلك يغير الصورة. ولا تعطِ الترياقات قبل الإنعاش إلا إن كان الترياق فورياً ونوعياً كالنالوكسون في سمية الأفيونات.',
+        en: 'In every poisoning the first priorities are the same as any emergency: airway, breathing, circulation, then glucose and temperature. Many poisoned patients are hypoxic, hypoglycaemic or have a reduced consciousness, and correcting those changes the picture. Do not give antidotes before resuscitation unless the antidote is immediate and specific, such as naloxone in opioid toxicity. In the emergency department, you notice a patient with shallow breathing, pinpoint pupils and reduced consciousness after a suspected overdose. You assess airway, breathing and circulation, check glucose and temperature, call for help and prepare prescribed naloxone while ventilating if needed. You recheck breathing and consciousness, monitor for recurrence, and document the response.',
+        ar: 'في كل تسمم الأولويات الأولى كأي طارئ: المجرى والتنفس والدوران ثم السكر والحرارة. وكثير من المرضى المسمومين لديهم نقص أكسجين أو نقص سكر أو وعي منخفض، وتصحيح ذلك يغير الصورة. ولا تعطِ الترياقات قبل الإنعاش إلا إن كان الترياق فورياً ونوعياً كالنالوكسون في سمية الأفيونات. في قسم الطوارئ، تلاحظ مريضاً بتنفس سطحي وحدقتين ضيقتين وانخفاض في الوعي بعد جرعة زائدة مشتبه بها. تقيّم مجرى الهواء والتنفس والدوران، وتفحص السكر والحرارة، وتطلب المساعدة وتحضر النالوكسون الموصوف مع التهوية عند الحاجة. تعيد فحص التنفس والوعي، وتراقب عودة الأعراض، وتوثق الاستجابة.',
         kp: [
           'ABCDE then glucose and temperature',
           'Correct hypoxia and hypoglycaemia before interpreting the picture',
@@ -4247,8 +4247,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'History and toxidromes',
         tAr: 'التاريخ والتناذرات السمية',
-        en: 'Ask what, how much, when, with what else, and why. Look for packets, prescriptions, syringes and the patient phone, and contact the poison information service early. Toxidromes guide treatment: opioid (pinpoint pupils, slow breathing), anticholinergic (dry hot skin, dilated pupils, agitation), cholinergic (sweating, salivation, bradycardia), sympathomimetic (tachycardia, hypertension, dilated pupils) and sedative-hypnotic (drowsiness with normal pupils).',
-        ar: 'اسأل ماذا وبكم ومتى ومع ماذا ولماذا. وابحث عن علب ووصفات وحقن وهاتف المريض واتصل بخدمة معلومات السموم مبكراً. والتناذرات توجه العلاج: أفيوني (حدقات نقطية وتنفس بطيء) ومضاد كوليني (جلد جاف حار وحدقات متسعة وهياج) وكوليني (تعرق وسيلان لعاب وبطء قلب) وودي (تسرع قلب وارتفاع ضغط وحدقات متسعة) ومنوم (نعاس مع حدقات طبيعية).',
+        en: 'Ask what, how much, when, with what else, and why. Look for packets, prescriptions, syringes and the patient phone, and contact the poison information service early. Toxidromes guide treatment: opioid (pinpoint pupils, slow breathing), anticholinergic (dry hot skin, dilated pupils, agitation), cholinergic (sweating, salivation, bradycardia), sympathomimetic (tachycardia, hypertension, dilated pupils) and sedative-hypnotic (drowsiness with normal pupils). During handover, you learn a patient ingested an unknown substance, found with empty pill packets nearby. You promptly contact the poison information service, examine the packets, and assess for toxidrome signs like agitation or dilated pupils. You document the findings, escalate care if needed, and ensure continuous monitoring.',
+        ar: 'اسأل ماذا وبكم ومتى ومع ماذا ولماذا. وابحث عن علب ووصفات وحقن وهاتف المريض واتصل بخدمة معلومات السموم مبكراً. والتناذرات توجه العلاج: أفيوني (حدقات نقطية وتنفس بطيء) ومضاد كوليني (جلد جاف حار وحدقات متسعة وهياج) وكوليني (تعرق وسيلان لعاب وبطء قلب) وودي (تسرع قلب وارتفاع ضغط وحدقات متسعة) ومنوم (نعاس مع حدقات طبيعية). أثناء التسليم، تعلم أن مريضًا تناول مادة غير معروفة، ووجدت عبوات أقراص فارغة بالقرب منه. تقوم على الفور بالاتصال بمركز معلومات السموم، وفحص العبوات، وتقييم علامات التسمم مثل الاضطراب أو توسع الحدقة. توثق النتائج، وتصعد الرعاية إذا لزم الأمر، وتضمن المراقبة المستمرة.',
         kp: [
           'What, how much, when, with what else, and why',
           'Contact poison information early',
@@ -4263,8 +4263,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Decontamination',
         tAr: 'إزالة التلوث',
-        en: 'Activated charcoal binds some poisons if given within about an hour and the airway is protected, but it is avoided with corrosives, hydrocarbons and a reduced consciousness without a protected airway. Gastric lavage is rarely used and never for corrosives. Wash skin and eyes copiously for topical exposure and remove contaminated clothing. Do not induce vomiting.',
-        ar: 'يربط الفحم المنشط بعض السموم إن أُعطي خلال ساعة تقريباً وكان المجرى محمياً، لكنه يُتجنب مع المواد الكاوية والهيدروكربونات وانخفاض الوعي بلا مجرى محمي. وغسيل المعدة نادر الاستخدام ولا يُستخدم أبداً للمواد الكاوية. واغسل الجلد والعينين بغزارة للتعرض الموضعي وأزل الملابس الملوثة. ولا تحفز التقيؤ.',
+        en: 'Activated charcoal binds some poisons if given within about an hour and the airway is protected, but it is avoided with corrosives, hydrocarbons and a reduced consciousness without a protected airway. Gastric lavage is rarely used and never for corrosives. Wash skin and eyes copiously for topical exposure and remove contaminated clothing. Do not induce vomiting. At the bedside, you observe a patient with chemical burns on their skin and eyes after a suspected corrosive exposure. Wearing protective equipment, you remove contaminated clothing and irrigate skin and eyes copiously with water as advised, while protecting the airway. You reassess for ongoing contamination, monitor for systemic effects, and document the decontamination process.',
+        ar: 'يربط الفحم المنشط بعض السموم إن أُعطي خلال ساعة تقريباً وكان المجرى محمياً، لكنه يُتجنب مع المواد الكاوية والهيدروكربونات وانخفاض الوعي بلا مجرى محمي. وغسيل المعدة نادر الاستخدام ولا يُستخدم أبداً للمواد الكاوية. واغسل الجلد والعينين بغزارة للتعرض الموضعي وأزل الملابس الملوثة. ولا تحفز التقيؤ. بجانب السرير، تلاحظ مريضًا يعاني من حروق كيميائية على الجلد والعينين بعد تعرض محتمل لمادة كاوية. مرتدياً معدات الحماية، تزيل الملابس الملوثة وتغسل الجلد والعينين بماء غزير كما هو موصى، مع حماية مجرى الهواء. تعيد تقييم استمرار التلوث، وتراقب التأثيرات الجهازية، وتوثق عملية إزالة التلوث.',
         kp: [
           'Charcoal within about an hour, protected airway, not for corrosives',
           'Lavage rarely used, never for corrosives',
@@ -4279,8 +4279,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Specific antidotes and observation',
         tAr: 'الترياقات النوعية والمراقبة',
-        en: 'Naloxone for opioids, but its effect is shorter than many opioids, so repeat doses or an infusion and observation are needed. N-acetylcysteine for paracetamol, given early after a timed level. Sodium bicarbonate for tricyclic cardiotoxicity, and specific treatments for beta blocker, calcium channel blocker, iron, methanol and cyanide poisoning. Observe for delayed effects, and assess mental health risk before discharge in intentional overdose.',
-        ar: 'النالوكسون للأفيونات لكن مفعوله أقصر من كثير منها فتلزم جرعات متكررة أو تسريب ومراقبة. والأسيتيل سيستئين للباراسيتامول مبكراً بعد مستوى موقوت. وبيكربونات الصوديوم لسمية مضادات الاكتئاب الثلاثية الحلقات وعلاجات نوعية لحاصرات بيتا وحاصرات قنوات الكالسيوم والحديد والميثانول والسيانيد. وراقب التأثيرات المتأخرة وقيّم خطر الصحة النفسية قبل الخروج في الجرعة المتعمدة.',
+        en: 'Naloxone for opioids, but its effect is shorter than many opioids, so repeat doses or an infusion and observation are needed. N-acetylcysteine for paracetamol, given early after a timed level. Sodium bicarbonate for tricyclic cardiotoxicity, and specific treatments for beta blocker, calcium channel blocker, iron, methanol and cyanide poisoning. Observe for delayed effects, and assess mental health risk before discharge in intentional overdose. In the critical care unit, a patient with suspected opioid overdose receives naloxone but shows recurrent drowsiness. You administer repeated doses as prescribed, monitor respiratory rate and mental status, and prepare for a possible infusion. You document the response, escalate concerns, and assess for delayed effects before considering discharge.',
+        ar: 'النالوكسون للأفيونات لكن مفعوله أقصر من كثير منها فتلزم جرعات متكررة أو تسريب ومراقبة. والأسيتيل سيستئين للباراسيتامول مبكراً بعد مستوى موقوت. وبيكربونات الصوديوم لسمية مضادات الاكتئاب الثلاثية الحلقات وعلاجات نوعية لحاصرات بيتا وحاصرات قنوات الكالسيوم والحديد والميثانول والسيانيد. وراقب التأثيرات المتأخرة وقيّم خطر الصحة النفسية قبل الخروج في الجرعة المتعمدة. في وحدة العناية المركزة، يتلقى مريض يشتبه في تناوله جرعة زائدة من الأفيونيات النالوكسون ولكنه يظهر نعاسًا متكررًا. تقوم بإعطاء جرعات متكررة حسب الوصفة، ومراقبة معدل التنفس والحالة العقلية، والاستعداد لإمكانية بدء تسريب وريدي. توثق الاستجابة، وتصعد المخاوف، وتقيّم التأثيرات المتأخرة قبل التفكير في الخروج.',
         kp: [
           'Naloxone is shorter acting than many opioids; repeat or infuse',
           'N-acetylcysteine for paracetamol; bicarbonate for tricyclics',
@@ -4399,8 +4399,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['The patient address', 'The substance, amount, time and patient weight with current symptoms', 'The insurance provider', 'The family history'],
         oAr: ['عنوان المريض', 'المادة والكمية والوقت ووزن المريض مع الأعراض الحالية', 'شركة التأمين', 'التاريخ العائلي'],
         c: 1,
-        e: 'These determine the risk and the specific treatment advice.',
-        eAr: 'هذه تحدد مستوى الخطر والنصيحة العلاجية النوعية المطلوبة.',
+        e: 'These determine the risk and the specific treatment advice. Without the substance, amount and timing, advice can only be generic, and the patient weight is what turns an amount into a dose per kilogram.',
+        eAr: 'هذه تحدد مستوى الخطر والنصيحة العلاجية النوعية المطلوبة. فبدون المادة والكمية والتوقيت لا تكون النصيحة إلا عامة، ووزن المريض هو ما يحول الكمية إلى جرعة لكل كيلوغرام.',
       },
     ],
   },
@@ -4414,8 +4414,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Recognising opioid toxicity',
         tAr: 'التعرف على سمية الأفيونات',
-        en: 'The classic triad is pinpoint pupils, respiratory depression and reduced consciousness. Breathing may be slow, shallow or absent, and the patient may be snoring or gurgling. Look for evidence: prescriptions, patches, needles, or a known history of opioid use. Fentanyl and other potent synthetic opioids can cause arrest within minutes, and mixed overdose with alcohol or benzodiazepines worsens respiratory depression.',
-        ar: 'الثلاثي الكلاسيكي هو حدقات نقطية وكبت تنفسي وانخفاض وعي. وقد يكون التنفس بطيئاً أو سطحياً أو غائباً وقد يشخر المريض أو يغرغر. وابحث عن دليل: وصفات أو لواصق أو إبر أو تاريخ معروف لاستخدام الأفيونات. والفنتانيل والأفيونات الصناعية القوية قد تسبب توقفاً في دقائق، والخلط مع الكحول أو البنزوديازيبينات يسوء الكبت التنفسي.',
+        en: 'The classic triad is pinpoint pupils, respiratory depression and reduced consciousness. Breathing may be slow, shallow or absent, and the patient may be snoring or gurgling. Look for evidence: prescriptions, patches, needles, or a known history of opioid use. Fentanyl and other potent synthetic opioids can cause arrest within minutes, and mixed overdose with alcohol or benzodiazepines worsens respiratory depression. In the emergency department, you notice a patient with pinpoint pupils, shallow breathing, and a decreased level of consciousness. They are snoring loudly, and you find a fentanyl patch on their arm. You suspect opioid toxicity and immediately call for assistance, preparing to administer oxygen and naloxone as per protocol.',
+        ar: 'الثلاثي الكلاسيكي هو حدقات نقطية وكبت تنفسي وانخفاض وعي. وقد يكون التنفس بطيئاً أو سطحياً أو غائباً وقد يشخر المريض أو يغرغر. وابحث عن دليل: وصفات أو لواصق أو إبر أو تاريخ معروف لاستخدام الأفيونات. والفنتانيل والأفيونات الصناعية القوية قد تسبب توقفاً في دقائق، والخلط مع الكحول أو البنزوديازيبينات يسوء الكبت التنفسي. في قسم الطوارئ، تلاحظ مريضًا بحدقات دبوسية، وتنفس سطحي، وانخفاض في مستوى الوعي. يصدر شخيرًا عاليًا، وتجد لاصقة فنتانيل على ذراعه. تشتبه في تسمم أفيوني وتطلب المساعدة على الفور، مستعدًا لإعطاء الأكسجين والنالوكسون وفقًا للبروتوكول.',
         kp: [
           'Pinpoint pupils, respiratory depression, reduced consciousness',
           'Slow, shallow or absent breathing; snoring or gurgling',
@@ -4430,8 +4430,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Airway first, then naloxone',
         tAr: 'المجرى أولاً ثم النالوكسون',
-        en: 'Open the airway, ventilate with a bag-valve mask and give oxygen; ventilation is what saves the patient, and naloxone follows. Give naloxone intravenously, intramuscularly or intranasally, titrating to adequate breathing rather than full wakefulness, because abrupt reversal in a chronic user precipitates severe withdrawal and agitation. Repeat every 2 to 3 minutes as needed, and start an infusion if repeated doses are required.',
-        ar: 'افتح المجرى وهَوِّ بكيس وقناع وأعطِ أكسجيناً، فالتهوية هي ما ينقذ المريض ويتبعها النالوكسون. وأعطِ النالوكسون وريدياً أو عضلياً أو أنفياً وعاير لتنفس كافٍ لا ليقظة كاملة، فالعكس المفاجئ عند المستخدم المزمن ي precipitates انسحاباً شديداً وهياجاً. وكرر كل ٢ إلى ٣ دقائق حسب الحاجة وابدأ تسريباً إن لزمت جرعات متكررة.',
+        en: 'Open the airway, ventilate with a bag-valve mask and give oxygen; ventilation is what saves the patient, and naloxone follows. Give naloxone intravenously, intramuscularly or intranasally, titrating to adequate breathing rather than full wakefulness, because abrupt reversal in a chronic user precipitates severe withdrawal and agitation. Repeat every 2 to 3 minutes as needed, and start an infusion if repeated doses are required. At the bedside, you find a patient with absent breathing and a gurgling sound. You quickly open the airway, provide bag-valve mask ventilation, and administer naloxone intravenously. After the first dose, you recheck their breathing, titrating further doses to maintain adequate ventilation without causing withdrawal.',
+        ar: 'افتح المجرى وهَوِّ بكيس وقناع وأعطِ أكسجيناً، فالتهوية هي ما ينقذ المريض ويتبعها النالوكسون. وأعطِ النالوكسون وريدياً أو عضلياً أو أنفياً وعاير لتنفس كافٍ لا ليقظة كاملة، فالعكس المفاجئ عند المستخدم المزمن ي precipitates انسحاباً شديداً وهياجاً. وكرر كل ٢ إلى ٣ دقائق حسب الحاجة وابدأ تسريباً إن لزمت جرعات متكررة. بجانب السرير، تجد مريضًا بدون تنفس مع صوت غرغرة. تفتح مجرى الهواء بسرعة، وتقدم تهوية بقناع الصمام والكيس، وتعطي النالوكسون وريديًا. بعد الجرعة الأولى، تعيد فحص تنفسه، وتعاير الجرعات الإضافية الموصوفة للحفاظ على تهوية كافية دون التسبب في أعراض الانسحاب.',
         kp: [
           'Ventilate first; ventilation saves the patient',
           'Titrate naloxone to adequate breathing, not full wakefulness',
@@ -4446,8 +4446,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'After reversal',
         tAr: 'بعد العكس',
-        en: 'Naloxone has a shorter half-life than most opioids, so respiratory depression can return after 30 to 90 minutes. Observe for at least 4 to 6 hours, longer for long-acting or sustained-release preparations. Watch for acute withdrawal: agitation, vomiting, diarrhoea, piloerection, tachycardia and hypertension. Do not discharge a patient immediately after a single dose, and never leave them unobserved.',
-        ar: 'عمر النصف للنالوكسون أقصر من معظم الأفيونات فقد يعود الكبت التنفسي بعد ٣٠ إلى ٩٠ دقيقة. وراقب ٤ إلى ٦ ساعات على الأقل وأطول للمستحضرات طويلة المفعول أو الممتدة. وراقب الانسحاب الحاد: هياج وتقيؤ وإسهال وانتصاب الشعر وتسرع قلب وارتفاع ضغط. ولا تُخرج المريض فوراً بعد جرعة واحدة ولا تتركه بلا مراقبة.',
+        en: 'Naloxone has a shorter half-life than most opioids, so respiratory depression can return after 30 to 90 minutes. Observe for at least 4 to 6 hours, longer for long-acting or sustained-release preparations. Watch for acute withdrawal: agitation, vomiting, diarrhoea, piloerection, tachycardia and hypertension. Do not discharge a patient immediately after a single dose, and never leave them unobserved. In the critical care unit, a patient who received naloxone earlier starts to show signs of respiratory depression again. You observe them closely for acute withdrawal symptoms, including agitation and tachycardia. You document the recurrence and notify the medical team to consider an infusion or extended monitoring.',
+        ar: 'عمر النصف للنالوكسون أقصر من معظم الأفيونات فقد يعود الكبت التنفسي بعد ٣٠ إلى ٩٠ دقيقة. وراقب ٤ إلى ٦ ساعات على الأقل وأطول للمستحضرات طويلة المفعول أو الممتدة. وراقب الانسحاب الحاد: هياج وتقيؤ وإسهال وانتصاب الشعر وتسرع قلب وارتفاع ضغط. ولا تُخرج المريض فوراً بعد جرعة واحدة ولا تتركه بلا مراقبة. في وحدة العناية المركزة، يبدأ مريض تلقى النالوكسون سابقاً في إظهار علامات تثبيط التنفس مرة أخرى. تراقبه عن كثب لأعراض الانسحاب الحاد، بما في ذلك التهيج وتسارع ضربات القلب. توثق التكرار وتخطر الفريق الطبي للنظر في بدء تسريب وريدي أو مراقبة ممتدة.',
         kp: [
           'Respiratory depression can recur after 30 to 90 minutes',
           'Observe 4 to 6 hours, longer for long-acting opioids',
@@ -4462,8 +4462,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Harm reduction and dignity',
         tAr: 'تقليل الضرر والكرامة',
-        en: 'Treat the patient without judgement: overdose is a medical emergency, not a moral failure. Offer take-home naloxone and explain how to use it, discuss referral to treatment services, and provide information on never using alone. Document the dose, route and response of naloxone. For staff, remember that fentanyl exposure from a patient is a low but real risk, so use gloves and avoid unnecessary handling of powders or patches.',
-        ar: 'عالج المريض بلا حكم: الجرعة الزائدة طارئ طبي لا فشل أخلاقي. واعرض نالوكسون منزلياً واشرح استخدامه وناقش الإحالة لخدمات العلاج وقدّم معلومات عن عدم الاستخدام وحيداً. ووثّق جرعة النالوكسون وطريقها واستجابتها. وللعاملين تذكّر أن التعرض للفنتانيل من مريض خطر منخفض لكنه حقيقي، فاستخدم القفازات وتجنب التعامل غير الضروري مع المساحيق أو اللواصق.',
+        en: 'Treat the patient without judgement: overdose is a medical emergency, not a moral failure. Offer take-home naloxone and explain how to use it, discuss referral to treatment services, and provide information on never using alone. Document the dose, route and response of naloxone. For staff, remember that fentanyl exposure from a patient is a low but real risk, so use gloves and avoid unnecessary handling of powders or patches. During handover, you learn that a patient who overdosed on opioids is being discharged. You ensure they receive take-home naloxone, explain how to use it, and provide information on harm reduction, including never using alone. You document the naloxone dose and route, and remind staff to use gloves when handling patches.',
+        ar: 'عالج المريض بلا حكم: الجرعة الزائدة طارئ طبي لا فشل أخلاقي. واعرض نالوكسون منزلياً واشرح استخدامه وناقش الإحالة لخدمات العلاج وقدّم معلومات عن عدم الاستخدام وحيداً. ووثّق جرعة النالوكسون وطريقها واستجابتها. وللعاملين تذكّر أن التعرض للفنتانيل من مريض خطر منخفض لكنه حقيقي، فاستخدم القفازات وتجنب التعامل غير الضروري مع المساحيق أو اللواصق. أثناء التسليم، تعلم أن مريضاً تناول جرعة زائدة من الأفيونيات على وشك الخروج. تتأكد من حصوله على النالوكسون المنزلي، وتشرح كيفية استخدامه، وتقدم معلومات عن الحد من الضرر، بما في ذلك عدم التعاطي أبدًا بمفرده. توثق جرعة النالوكسون وطريقه، وتذكر الموظفين باستخدام القفازات عند التعامل مع اللاصقات.',
         kp: [
           'No judgement; overdose is a medical emergency',
           'Offer take-home naloxone and treatment referral',
@@ -4597,8 +4597,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Assessing the breathless patient',
         tAr: 'تقييم المريض بضيق النفس',
-        en: 'Assess respiratory rate, work of breathing, ability to speak, oxygen saturation, chest expansion, breath sounds and mental state. A silent chest with a falling saturation is more dangerous than a loud wheeze. Look for the cause: asthma, pulmonary oedema, pneumonia, pulmonary embolism, pneumothorax, metabolic acidosis or anxiety. Position upright and treat the cause, not only the number on the oximeter.',
-        ar: 'قيّم معدل التنفس وجهد التنفس والقدرة على الكلام وتشبع الأكسجين وتمدد الصدر وأصوات التنفس والحالة الذهنية. والصدر الصامت مع هبوط التشبع أخطر من أزيز عالٍ. وابحث عن السبب: ربو أو وذمة رئوية أو التهاب رئوي أو انسداد رئوي أو ريح صدر أو حماض استقلابي أو قلق. وأجلس المريض وعالج السبب لا رقم المقياس فقط.',
+        en: 'Assess respiratory rate, work of breathing, ability to speak, oxygen saturation, chest expansion, breath sounds and mental state. A silent chest with a falling saturation is more dangerous than a loud wheeze. Look for the cause: asthma, pulmonary oedema, pneumonia, pulmonary embolism, pneumothorax, metabolic acidosis or anxiety. Position upright and treat the cause, not only the number on the oximeter. In the emergency department, you notice a patient with tachypnoea, using accessory muscles and unable to complete sentences. You assess respiratory rate, work of breathing and oxygen saturation, finding a silent chest and falling saturation. You sit the patient upright, give prescribed oxygen, call for senior help at once and treat this as impending respiratory failure.',
+        ar: 'قيّم معدل التنفس وجهد التنفس والقدرة على الكلام وتشبع الأكسجين وتمدد الصدر وأصوات التنفس والحالة الذهنية. والصدر الصامت مع هبوط التشبع أخطر من أزيز عالٍ. وابحث عن السبب: ربو أو وذمة رئوية أو التهاب رئوي أو انسداد رئوي أو ريح صدر أو حماض استقلابي أو قلق. وأجلس المريض وعالج السبب لا رقم المقياس فقط. في قسم الطوارئ، تلاحظ مريضاً متسرع التنفس يستخدم عضلات إضافية وغير قادر على إكمال الجمل. تقيّم معدل التنفس وجهد التنفس وتشبع الأكسجين، فتجد صدراً صامتاً وتشبعاً منخفضاً. تجلس المريض منتصباً، وتعطي الأكسجين الموصوف، وتطلب مساعدة المسؤول فوراً وتعامل الحالة كفشل تنفسي وشيك.',
         kp: [
           'Rate, work of breathing, speech, saturation, chest, sounds, mental state',
           'A silent chest is more dangerous than a loud wheeze',
@@ -4613,8 +4613,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Targets and delivery',
         tAr: 'الأهداف والتوصيل',
-        en: 'For most acutely ill adults target 94 to 98 percent, and 88 to 92 percent for those at risk of hypercapnic respiratory failure, such as some patients with COPD. Start with a reservoir mask at 15 L per minute for critical illness, then titrate down. Nasal cannulae deliver about 1 to 4 L, a simple mask 5 to 10 L, and a venturi mask gives a precise fraction. Humidify high flows.',
-        ar: 'لمعظم البالغين المرضى بحالة حادة استهدف ٩٤ إلى ٩٨٪، و٨٨ إلى ٩٢٪ لمن يخاطر بفشل تنفسي بفرط ثاني أكسيد الكربون كبعض مرضى الانسداد الرئوي المزمن. وابدأ بقناع خزان ١٥ لتراً بالدقيقة في الحالة الحرجة ثم أنزل تدريجياً. والكانيولا الأنفية تعطي ١ إلى ٤ لتر والقناع البسيط ٥ إلى ١٠ لتر وقناع فينتوري يعطي كسراً دقيقاً. ورطّب التدفقات العالية.',
+        en: 'For most acutely ill adults target 94 to 98 percent, and 88 to 92 percent for those at risk of hypercapnic respiratory failure, such as some patients with COPD. Start with a reservoir mask at 15 L per minute for critical illness, then titrate down. Nasal cannulae deliver about 1 to 4 L, a simple mask 5 to 10 L, and a venturi mask gives a precise fraction. Humidify high flows. On your shift, a patient with a suspected COPD exacerbation has oxygen saturation above the prescribed lower target range on a simple mask. You titrate oxygen down as prescribed, switching to a Venturi mask for a precise fraction if directed. You document the device, flow and saturation, recheck breathing and drowsiness, and escalate any rise in carbon dioxide symptoms.',
+        ar: 'لمعظم البالغين المرضى بحالة حادة استهدف ٩٤ إلى ٩٨٪، و٨٨ إلى ٩٢٪ لمن يخاطر بفشل تنفسي بفرط ثاني أكسيد الكربون كبعض مرضى الانسداد الرئوي المزمن. وابدأ بقناع خزان ١٥ لتراً بالدقيقة في الحالة الحرجة ثم أنزل تدريجياً. والكانيولا الأنفية تعطي ١ إلى ٤ لتر والقناع البسيط ٥ إلى ١٠ لتر وقناع فينتوري يعطي كسراً دقيقاً. ورطّب التدفقات العالية. في مناوبتك، لدى مريض يشتبه في تفاقم داء الانسداد الرئوي المزمن تشبع أكسجين فوق النطاق المستهدف الأدنى الموصوف وهو على قناع بسيط. تخفض الأكسجين كما هو موصوف، وتنتقل إلى قناع فنتوري لنسبة دقيقة إن وُجهت بذلك. توثق الجهاز والتدفق والتشبع، وتعيد فحص التنفس والنعاس، وتصعّد أي أعراض لارتفاع ثاني أكسيد الكربون.',
         kp: [
           'Target 94 to 98 percent; 88 to 92 percent if at risk of hypercapnia',
           'Reservoir mask 15 L for critical illness, then titrate',
@@ -4629,8 +4629,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Harm from too much oxygen',
         tAr: 'ضرر الأكسجين الزائد',
-        en: 'Oxygen is a drug with dose-related harm: hyperoxia increases mortality after cardiac arrest and in critical illness, and high-flow oxygen can cause absorption atelectasis and mucosal drying. In patients who depend on hypoxic drive, uncontrolled oxygen can raise carbon dioxide and cause drowsiness. Titrate to the target range, document the device and flow, and wean as soon as the target is met on less support.',
-        ar: 'الأكسجين دواء له ضرر متعلق بالجرعة: فرط الأكسجة يزيد الوفيات بعد توقف القلب وفي الحالات الحرجة، والتدفق العالي قد يسبب انخدار امتصاصي وجفاف مخاطية. وفي من يعتمدون على الدافع الناقص الأكسجيني قد يرفع الأكسجين غير المضبوط ثاني أكسيد الكربون ويسبب نعاساً. وعاير للمدى المستهدف ووثّق الجهاز والتدفق وافطم مبكراً عند تحقيق الهدف بدعم أقل.',
+        en: 'Oxygen is a drug with dose-related harm: hyperoxia increases mortality after cardiac arrest and in critical illness, and high-flow oxygen can cause absorption atelectasis and mucosal drying. In patients who depend on hypoxic drive, uncontrolled oxygen can raise carbon dioxide and cause drowsiness. Titrate to the target range, document the device and flow, and wean as soon as the target is met on less support. In the critical care unit, a post-cardiac arrest patient remains on high-flow oxygen with saturation above the prescribed target and a dry, sore mouth. You humidify the oxygen, titrate it down to the target range as prescribed, and document the device and flow. You monitor breathing, drowsiness and carbon dioxide results, and escalate any deterioration.',
+        ar: 'الأكسجين دواء له ضرر متعلق بالجرعة: فرط الأكسجة يزيد الوفيات بعد توقف القلب وفي الحالات الحرجة، والتدفق العالي قد يسبب انخدار امتصاصي وجفاف مخاطية. وفي من يعتمدون على الدافع الناقص الأكسجيني قد يرفع الأكسجين غير المضبوط ثاني أكسيد الكربون ويسبب نعاساً. وعاير للمدى المستهدف ووثّق الجهاز والتدفق وافطم مبكراً عند تحقيق الهدف بدعم أقل. في وحدة العناية المركزة، يبقى مريض بعد توقف القلب على أكسجين عالي التدفق وتشبعه فوق الهدف الموصوف وفمه جاف ومؤلم. ترطب الأكسجين وتخفضه إلى النطاق المستهدف كما هو موصوف، وتوثق الجهاز والتدفق. تراقب التنفس والنعاس ونتائج ثاني أكسيد الكربون، وتصعّد أي تدهور.',
         kp: [
           'Hyperoxia increases mortality in critical illness and after arrest',
           'Uncontrolled oxygen can raise CO2 in CO2 retainers',
@@ -4645,8 +4645,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Escalation and monitoring',
         tAr: 'التصعيد والمراقبة',
-        en: 'If the patient remains hypoxic or is tiring despite high-flow oxygen, escalate: consider non-invasive ventilation for pulmonary oedema or COPD exacerbation, and call for senior or critical care help early. Reassess after every change of device or flow. Warning signs of impending failure: rising carbon dioxide, exhaustion, a silent chest, falling conscious level, and inability to lie flat or speak.',
-        ar: 'إن بقي المريض بنقص أكسجين أو يتعب رغم الأكسجين العالي فصعّد: اعتبر التهوية غير الباضعة في الوذمة الرئوية أو تفاقم الانسداد الرئوي واطلب مساعدة خبيرة أو رعاية حرجة مبكراً. وأعد التقييم بعد كل تغيير في الجهاز أو التدفق. وعلامات الفشل الوشيك: ارتفاع ثاني أكسيد الكربون والإعياء والصدر الصامت وهبوط الوعي وعدم القدرة على الاستلقاء أو الكلام.',
+        en: 'If the patient remains hypoxic or is tiring despite high-flow oxygen, escalate: consider non-invasive ventilation for pulmonary oedema or COPD exacerbation, and call for senior or critical care help early. Reassess after every change of device or flow. Warning signs of impending failure: rising carbon dioxide, exhaustion, a silent chest, falling conscious level, and inability to lie flat or speak. During handover, you receive a patient with pulmonary oedema who remains hypoxic below the prescribed target despite high-flow oxygen. You reassess their work of breathing and mental state, noting exhaustion and inability to lie flat. You escalate care, considering non-invasive ventilation, and call for critical care support, documenting the warning signs of impending failure.',
+        ar: 'إن بقي المريض بنقص أكسجين أو يتعب رغم الأكسجين العالي فصعّد: اعتبر التهوية غير الباضعة في الوذمة الرئوية أو تفاقم الانسداد الرئوي واطلب مساعدة خبيرة أو رعاية حرجة مبكراً. وأعد التقييم بعد كل تغيير في الجهاز أو التدفق. وعلامات الفشل الوشيك: ارتفاع ثاني أكسيد الكربون والإعياء والصدر الصامت وهبوط الوعي وعدم القدرة على الاستلقاء أو الكلام. أثناء التسليم، تستلم مريضًا يعاني من وذمة رئوية ولا يزال ناقص الأكسجة دون الهدف الموصوف رغم الأكسجين عالي التدفق. تعيد تقييم جهد التنفس والحالة العقلية، وتلاحظ الإرهاق وعدم القدرة على الاستلقاء. تصعّد الرعاية وتستعد للتهوية غير الغازية إن قررها الفريق، وتستدعي دعم العناية المركزة، وتوثق علامات الفشل الوشيك.',
         kp: [
           'Escalate if hypoxic or tiring despite high-flow oxygen',
           'Consider NIV for pulmonary oedema or COPD exacerbation',
@@ -4780,8 +4780,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What CPAP and BiPAP do',
         tAr: 'ما يفعله CPAP وBiPAP',
-        en: 'CPAP delivers a constant positive pressure that keeps alveoli open, reduces the work of breathing and improves oxygenation. BiPAP adds a higher pressure during inspiration and a lower pressure during expiration, which also helps clear carbon dioxide. Both need a cooperative patient who can protect their airway and a mask that fits without leaking.',
-        ar: 'يوصل CPAP ضغطاً موجباً ثابتاً يبقي الحويصلات مفتوحة ويقلل جهد التنفس ويحسن الأكسجة. ويضيف BiPAP ضغطاً أعلى في الشهيق وأقل في الزفير فيساعد أيضاً على تصريف ثاني أكسيد الكربون. وكلاهما يحتاج مريضاً متعاوناً يستطيع حماية مجراه وقناعاً مناسباً بلا تسريب.',
+        en: 'CPAP delivers a constant positive pressure that keeps alveoli open, reduces the work of breathing and improves oxygenation. BiPAP adds a higher pressure during inspiration and a lower pressure during expiration, which also helps clear carbon dioxide. Both need a cooperative patient who can protect their airway and a mask that fits without leaking. In the critical care unit, you notice a patient with acute cardiogenic pulmonary oedema struggling to breathe, with tachypnoea and poor oxygenation. You set up prescribed CPAP to deliver constant positive pressure, keeping their alveoli open and reducing breathing effort. Soon afterwards, you recheck their saturations, respiratory rate, and comfort, ensuring the mask fits well and there are no leaks.',
+        ar: 'يوصل CPAP ضغطاً موجباً ثابتاً يبقي الحويصلات مفتوحة ويقلل جهد التنفس ويحسن الأكسجة. ويضيف BiPAP ضغطاً أعلى في الشهيق وأقل في الزفير فيساعد أيضاً على تصريف ثاني أكسيد الكربون. وكلاهما يحتاج مريضاً متعاوناً يستطيع حماية مجراه وقناعاً مناسباً بلا تسريب. في وحدة العناية المركزة، تلاحظ مريضًا يعاني من وذمة رئوية قلبية حادة مع صعوبة في التنفس وتسرع التنفس ونقص الأكسجة. تقوم بضبط جهاز الضغط الإيجابي المستمر (CPAP) لتوفير ضغط ثابت يفتح الحويصلات الهوائية ويقلل من جهد التنفس. بعد ذلك بوقت قصير، تعيد فحص تشبع الأكسجين ومعدل التنفس وراحة المريض، مع التأكد من ملاءمة القناع وعدم وجود تسريبات.',
         kp: [
           'CPAP: constant pressure, opens alveoli, improves oxygenation',
           'BiPAP: higher inspiratory, lower expiratory pressure, also clears CO2',
@@ -4796,8 +4796,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Indications and contraindications',
         tAr: 'الدواعي والموانع',
-        en: 'Common indications: acute cardiogenic pulmonary oedema, COPD exacerbation with respiratory acidosis, and post-extubation support in selected patients. Contraindications: inability to protect the airway, vomiting, facial trauma or surgery, pneumothorax without a drain, severe agitation, and haemodynamic instability. If the patient is not improving within an hour, the plan must change; NIV should not delay intubation.',
-        ar: 'الدواعي الشائعة: وذمة رئوية قلبية حادة وتفاقم انسداد رئوي مع حماض تنفسي ودعم بعد نزع الأنبوب في مرضى مختارين. والموانع: عدم القدرة على حماية المجرى والتقيؤ ورضح أو جراحة الوجه وريح صدر بلا تصريف وهياج شديد وعدم استقرار دوراني. وإن لم يتحسن المريض خلال ساعة يجب تغيير الخطة، فالتهوية غير الباضعة يجب ألا تؤخر التنبيب.',
+        en: 'Common indications: acute cardiogenic pulmonary oedema, COPD exacerbation with respiratory acidosis, and post-extubation support in selected patients. Contraindications: inability to protect the airway, vomiting, facial trauma or surgery, pneumothorax without a drain, severe agitation, and haemodynamic instability. If the patient is not improving within an hour, the plan must change; NIV should not delay intubation. In the emergency department, a patient with suspected COPD exacerbation and respiratory acidosis is drowsy but cooperative, hypoxic and protecting the airway. You prepare BiPAP to provide prescribed inspiratory support and carbon dioxide clearance, while you keep checking airway protection. After an hour, you assess their response, checking for improvement in acidosis and hypoxia, and escalate urgently for possible intubation if there is no progress.',
+        ar: 'الدواعي الشائعة: وذمة رئوية قلبية حادة وتفاقم انسداد رئوي مع حماض تنفسي ودعم بعد نزع الأنبوب في مرضى مختارين. والموانع: عدم القدرة على حماية المجرى والتقيؤ ورضح أو جراحة الوجه وريح صدر بلا تصريف وهياج شديد وعدم استقرار دوراني. وإن لم يتحسن المريض خلال ساعة يجب تغيير الخطة، فالتهوية غير الباضعة يجب ألا تؤخر التنبيب. في قسم الطوارئ، يوجد مريض يشتبه في تفاقم داء الانسداد الرئوي المزمن مع حماض تنفسي، وهو نعسان لكنه متعاون وناقص الأكسجة ويحمي مجرى هوائه. تقوم بإعداد جهاز الضغط الإيجابي ثنائي المستوى (BiPAP) لتوفير دعم الشهيق والمساعدة في التخلص من ثاني أكسيد الكربون، مع مواصلة فحص حمايته لمجرى الهواء. بعد ساعة، تقيم استجابته، وتراقب تحسن الحماض التنفسي ونقص الأكسجة، وتصعّد الحالة عاجلاً لاحتمال التنبيب إن لم يحدث تحسن.',
         kp: [
           'Pulmonary oedema, COPD with acidosis, selected post-extubation',
           'Contraindicated: unprotected airway, vomiting, facial injury, undrained pneumothorax',
@@ -4812,8 +4812,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Nursing management',
         tAr: 'التدبير التمريضي',
-        en: 'Choose the right mask size and check for leaks around the eyes and nose; a poor fit causes conjunctivitis and pressure injury. Protect the bridge of the nose with a dressing, and rotate mask types. Sit the patient up, coach them to keep the mask on, and start with a low pressure while they adapt. Monitor saturations, respiratory rate, carbon dioxide, conscious level and comfort continuously in the first hour.',
-        ar: 'اختر مقاس القناع المناسب وتحقق من التسريب حول العينين والأنف، فالمقاس السيئ يسبب التهاب ملتحمة وإصابة ضغط. واحمِ جسر الأنف بضمادة وبدّل أنواع الأقنعة. وأجلس المريض وشجعه على إبقاء القناع وابدأ بضغط منخفض أثناء التكيف. وراقب التشبع ومعدل التنفس وثاني أكسيد الكربون ومستوى الوعي والراحة باستمرار في الساعة الأولى.',
+        en: 'Choose the right mask size and check for leaks around the eyes and nose; a poor fit causes conjunctivitis and pressure injury. Protect the bridge of the nose with a dressing, and rotate mask types. Sit the patient up, coach them to keep the mask on, and start with a low pressure while they adapt. Monitor saturations, respiratory rate, carbon dioxide, conscious level and comfort continuously in the first hour. At the bedside, you assist a post-extubation patient who is anxious and pulling at their BiPAP mask. You check for the correct mask size, refit it gently, and place a dressing on the nose bridge. Sitting them upright, you encourage slow breaths and monitor saturations, respiratory rate, and comfort closely for the first hour, documenting any changes.',
+        ar: 'اختر مقاس القناع المناسب وتحقق من التسريب حول العينين والأنف، فالمقاس السيئ يسبب التهاب ملتحمة وإصابة ضغط. واحمِ جسر الأنف بضمادة وبدّل أنواع الأقنعة. وأجلس المريض وشجعه على إبقاء القناع وابدأ بضغط منخفض أثناء التكيف. وراقب التشبع ومعدل التنفس وثاني أكسيد الكربون ومستوى الوعي والراحة باستمرار في الساعة الأولى. بجانب السرير، تساعد مريضاً بعد نزع الأنبوب يشعر بالقلق ويحاول إزالة قناع BiPAP. تتحقق من حجم القناع الصحيح وتعيد تثبيته بلطف، وتضع ضمادة على جسر الأنف. تجلسه في وضع مستقيم، وتشجعه على التنفس ببطء، وتراقب تشبع الأكسجين ومعدل التنفس والراحة عن كثب خلال الساعة الأولى، مع توثيق أي تغيرات.',
         kp: [
           'Correct mask size, check leaks, protect the nose bridge',
           'Sit up, coach tolerance, start low and adapt',
@@ -4828,8 +4828,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Troubleshooting and ending',
         tAr: 'حل المشكلات والإنهاء',
-        en: 'If the patient desaturates, check the mask position, circuit connections, pressure settings and for secretions. A distended stomach suggests swallowed air, which may need a gastric tube. Wean by reducing pressure or adding periods off the mask while monitoring. Document the settings, the patient tolerance and the response, because the trend decides whether the patient stays on NIV or needs a tube.',
-        ar: 'إن هبط التشبع افحص موضع القناع ووصلات الدائرة وإعدادات الضغط والإفرازات. وانتفاخ المعدة يوحي بهواء مبتلع وقد يحتاج أنبوباً معدنياً. وافطم بتقليل الضغط أو إضافة فترات بلا قناع مع المراقبة. ووثّق الإعدادات وتحمل المريض والاستجابة، فالاتجاه يقرر بقاء المريض على التهوية أو حاجته لأنبوب.',
+        en: 'If the patient desaturates, check the mask position, circuit connections, pressure settings and for secretions. A distended stomach suggests swallowed air, which may need a gastric tube. Wean by reducing pressure or adding periods off the mask while monitoring. Document the settings, the patient tolerance and the response, because the trend decides whether the patient stays on NIV or needs a tube. During handover, you receive a patient on CPAP who has developed abdominal distension and desaturation. You check the mask fit, circuit connections, and pressure settings, then check for secretions and suction only if needed. Suspecting swallowed air, you prepare for a prescribed gastric tube and monitor for improvement, documenting the intervention and the patient’s response to guide further weaning decisions.',
+        ar: 'إن هبط التشبع افحص موضع القناع ووصلات الدائرة وإعدادات الضغط والإفرازات. وانتفاخ المعدة يوحي بهواء مبتلع وقد يحتاج أنبوباً معدنياً. وافطم بتقليل الضغط أو إضافة فترات بلا قناع مع المراقبة. ووثّق الإعدادات وتحمل المريض والاستجابة، فالاتجاه يقرر بقاء المريض على التهوية أو حاجته لأنبوب. أثناء التسليم، تستلم مريضًا على جهاز CPAP يعاني من انتفاخ البطن ونقص الأكسجة. تفحص ملاءمة القناع ووصلات الدائرة وإعدادات الضغط، ثم تتحقق من الإفرازات ولا تشفط إلا عند الحاجة. وعند الاشتباه في ابتلاع الهواء، تستعد لأنبوب معدي موصوف وتراقب التحسن، مع توثيق التدخل واستجابة المريض لتوجيه قرارات الفطام اللاحقة.',
         kp: [
           'Desaturation: check mask, circuit, settings, secretions',
           'Gastric distension from swallowed air may need a tube',
@@ -4963,8 +4963,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Modes and settings',
         tAr: 'الأنماط والإعدادات',
-        en: 'The common modes are volume control, where each breath delivers a set tidal volume, and pressure control, where a set pressure produces a variable volume. SIMV and assisted modes let the patient trigger breaths. Key settings: tidal volume usually 6 to 8 mL per kg of predicted body weight, positive end-expiratory pressure to keep alveoli open, respiratory rate, inspired oxygen fraction, and peak pressure alarms.',
-        ar: 'الأنماط الشائعة هي التحكم بالحجم حيث يعطي كل نفس حجماً مدياً محدداً والتحكم بالضغط حيث يعطي ضغطاً محدداً حجماً متغيراً. وأنماط SIMV والمساعدة تتيح للمريض إطلاق الأنفاس. والإعدادات المهمة: حجم مدي عادة ٦ إلى ٨ مل/كغ من الوزن المتوقع والضغط الزفيري الموجب لإبقاء الحويصلات مفتوحة ومعدل التنفس وكسر الأكسجين المستنشق وأجهزة إنذار الضغط.',
+        en: 'The common modes are volume control, where each breath delivers a set tidal volume, and pressure control, where a set pressure produces a variable volume. SIMV and assisted modes let the patient trigger breaths. Key settings: tidal volume usually 6 to 8 mL per kg of predicted body weight, positive end-expiratory pressure to keep alveoli open, respiratory rate, inspired oxygen fraction, and peak pressure alarms. In the critical care unit, your patient on volume control ventilation has a rising peak pressure but normal plateau pressure. You suction the endotracheal tube to clear possible secretions and check for bronchospasm. Recheck the waveforms, auscultate breath sounds, and document the findings and actions taken.',
+        ar: 'الأنماط الشائعة هي التحكم بالحجم حيث يعطي كل نفس حجماً مدياً محدداً والتحكم بالضغط حيث يعطي ضغطاً محدداً حجماً متغيراً. وأنماط SIMV والمساعدة تتيح للمريض إطلاق الأنفاس. والإعدادات المهمة: حجم مدي عادة ٦ إلى ٨ مل/كغ من الوزن المتوقع والضغط الزفيري الموجب لإبقاء الحويصلات مفتوحة ومعدل التنفس وكسر الأكسجين المستنشق وأجهزة إنذار الضغط. في وحدة العناية المركزة، يظهر مريضك على جهاز التنفس الصناعي بضبط الحجم ارتفاعًا في الضغط الأقصى مع ضغط هضبة طبيعي. تشفط الأنبوب الرغامي لإزالة الإفرازات المحتملة وتتحقق من وجود تشنج قصبي. تعيد فحص موجات جهاز التنفس، وتسمع أصوات التنفس، وتوثق الموجودات والإجراءات.',
         kp: [
           'Volume control: set volume; pressure control: set pressure',
           'Tidal volume 6 to 8 mL/kg predicted body weight',
@@ -4979,8 +4979,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Reading the monitor',
         tAr: 'قراءة الشاشة',
-        en: 'Check the waveforms and numbers together: peak pressure, plateau pressure, tidal volume, minute volume and compliance. A rising peak pressure with a normal plateau suggests resistance, such as secretions or bronchospasm. A rising plateau suggests a stiff lung or a pneumothorax. Look at the patient before the numbers: chest movement, breath sounds, colour, and whether they are fighting the ventilator.',
-        ar: 'اقرأ الموجات والأرقام معاً: ضغط الذروة وضغط الهضبة والحجم المدي والحجم الدقيقي والمطاوعة. وارتفاع ضغط الذروة مع هضبة طبيعية يوحي بمقاومة كالإفرازات أو تشنج قصبي. وارتفاع الهضبة يوحي برئة متيبسة أو ريح صدر. وانظر للمريض قبل الأرقام: حركة الصدر وأصوات التنفس واللون وهل يقاوم المنفسة.',
+        en: 'Check the waveforms and numbers together: peak pressure, plateau pressure, tidal volume, minute volume and compliance. A rising peak pressure with a normal plateau suggests resistance, such as secretions or bronchospasm. A rising plateau suggests a stiff lung or a pneumothorax. Look at the patient before the numbers: chest movement, breath sounds, colour, and whether they are fighting the ventilator. At the bedside, you notice your patient’s chest movement is asymmetrical and the ventilator monitor shows a rising plateau pressure. You assess for possible pneumothorax, check breath sounds, and inspect the chest drain site. Escalate to the medical team, reassess the patient’s colour and oxygenation, and document the observations.',
+        ar: 'اقرأ الموجات والأرقام معاً: ضغط الذروة وضغط الهضبة والحجم المدي والحجم الدقيقي والمطاوعة. وارتفاع ضغط الذروة مع هضبة طبيعية يوحي بمقاومة كالإفرازات أو تشنج قصبي. وارتفاع الهضبة يوحي برئة متيبسة أو ريح صدر. وانظر للمريض قبل الأرقام: حركة الصدر وأصوات التنفس واللون وهل يقاوم المنفسة. بجانب السرير، تلاحظ أن حركة صدر مريضك غير متناظرة وأن شاشة جهاز التنفس الصناعي تظهر ارتفاعًا في ضغط الهضبة. تقيّم احتمال استرواح الصدر، وتتحقق من أصوات التنفس، وتفحص موقع أنبوب الصدر إن وجد. تصعّد الحالة إلى الفريق الطبي، وتعيد تقييم لون المريض والأكسجة، وتوثق الملاحظات.',
         kp: [
           'Peak pressure up with normal plateau: resistance',
           'Plateau up: stiff lung or pneumothorax',
@@ -4995,8 +4995,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Alarms and safety',
         tAr: 'الإنذارات والسلامة',
-        en: 'Never silence an alarm without checking the patient. High pressure: secretions, biting, kinking, bronchospasm, pneumothorax. Low volume: a leak, disconnection or cuff problem. Low pressure: disconnection or a large leak. Apnoea: the patient is not triggering. Check the patient first, then the circuit, then the machine, and document what you found and did.',
-        ar: 'لا تُسكت إنذاراً أبداً دون فحص المريض. الضغط العالي: إفرازات أو عضّ أو انثناء أو تشنج قصبي أو ريح صدر. الحجم المنخفض: تسريب أو انفصال أو مشكلة حزامة. الضغط المنخفض: انفصال أو تسريب كبير. انقطاع النفس: المريض لا يطلق أنفاساً. افحص المريض أولاً ثم الدائرة ثم الجهاز ووثّق ما وجدته وفعلته.',
+        en: 'Never silence an alarm without checking the patient. High pressure: secretions, biting, kinking, bronchospasm, pneumothorax. Low volume: a leak, disconnection or cuff problem. Low pressure: disconnection or a large leak. Apnoea: the patient is not triggering. Check the patient first, then the circuit, then the machine, and document what you found and did. On your shift, a high-pressure alarm sounds for your intubated patient. You find the patient biting the endotracheal tube, check the bite block and tube position without pushing or pulling it, and call for help. After the alarm resolves, you reassess the circuit, ensure proper cuff pressure, and document the event and your interventions.',
+        ar: 'لا تُسكت إنذاراً أبداً دون فحص المريض. الضغط العالي: إفرازات أو عضّ أو انثناء أو تشنج قصبي أو ريح صدر. الحجم المنخفض: تسريب أو انفصال أو مشكلة حزامة. الضغط المنخفض: انفصال أو تسريب كبير. انقطاع النفس: المريض لا يطلق أنفاساً. افحص المريض أولاً ثم الدائرة ثم الجهاز ووثّق ما وجدته وفعلته. أثناء مناوبتك، ينطلق إنذار الضغط العالي لمريضك المنبّب. تجده يعض الأنبوب الرغامي، فتفحص واقي العض وموضع الأنبوب دون دفعه أو سحبه وتطلب المساعدة. بعد حل الإنذار، أعد فحص الدائرة، وتأكد من ضغط الكفة المناسب، وقم بتوثيق الحدث والإجراءات التي اتخذتها.',
         kp: [
           'Never silence without checking the patient',
           'High pressure: secretions, biting, kink, bronchospasm, pneumothorax',
@@ -5011,8 +5011,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Preventing complications',
         tAr: 'منع المضاعفات',
-        en: 'Ventilator-associated pneumonia is reduced by head elevation at 30 degrees, oral care, sedation holds and daily assessment of readiness to wean. Lung-protective ventilation limits tidal volume and plateau pressure. Watch for barotrauma, ventilator-induced lung injury, deep vein thrombosis, pressure injuries, delirium and weakness. Bundle care is nursing work, and it changes survival.',
-        ar: 'تقل الالتهابات الرئوية المرتبطة بالمنفسة برفع الرأس ٣٠ درجة ورعاية الفم وفترات إيقاف التهدئة وتقييم يومي للجاهزية للفطام. والتهوية الواقية للرئة تحدد الحجم المدي وضغط الهضبة. وراقب الرضح الضغطي وإصابة الرئة الناتجة عن المنفسة والخثار الوريدي العميق وإصابات الضغط والهذيان والضعف. ورعاية الحزمة عمل تمريضي ويغير البقاء.',
+        en: 'Ventilator-associated pneumonia is reduced by head elevation at 30 degrees, oral care, sedation holds and daily assessment of readiness to wean. Lung-protective ventilation limits tidal volume and plateau pressure. Watch for barotrauma, ventilator-induced lung injury, deep vein thrombosis, pressure injuries, delirium and weakness. Bundle care is nursing work, and it changes survival. In the critical care unit, your ventilated patient desaturates and the alarm sounds. You check the patient first, then the airway and circuit, call for help and follow the prescribed emergency response rather than silencing the alarm. Once stable, you restore head elevation and oral care, reassess oxygenation, document the event and hand over the concern.',
+        ar: 'تقل الالتهابات الرئوية المرتبطة بالمنفسة برفع الرأس ٣٠ درجة ورعاية الفم وفترات إيقاف التهدئة وتقييم يومي للجاهزية للفطام. والتهوية الواقية للرئة تحدد الحجم المدي وضغط الهضبة. وراقب الرضح الضغطي وإصابة الرئة الناتجة عن المنفسة والخثار الوريدي العميق وإصابات الضغط والهذيان والضعف. ورعاية الحزمة عمل تمريضي ويغير البقاء. في وحدة العناية المركزة، ينخفض تشبع مريضك على جهاز التنفس وينطلق الإنذار. تفحص المريض أولاً، ثم مجرى الهواء والدائرة، وتطلب المساعدة وتتبع الاستجابة الطارئة الموصوفة بدل إسكات الإنذار. وبعد الاستقرار، تعيد رفع رأس السرير والعناية الفموية، وتعيد تقييم الأكسجة، وتوثق الحدث وتسلم المخاوف.',
         kp: [
           'Head up 30 degrees, oral care, sedation holds, daily weaning assessment',
           'Lung-protective volumes and plateau limits',
@@ -5146,8 +5146,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Which drug for which problem',
         tAr: 'أي دواء لأي مشكلة',
-        en: 'Vasopressors (noradrenaline, vasopressin, phenylephrine) constrict vessels and raise pressure when vasodilation dominates, as in septic shock. Inotropes (dobutamine, milrinone, low-dose adrenaline) increase contractility when the pump is failing. Noradrenaline is first line in septic shock; dobutamine is added in cardiogenic shock with low output. Adrenaline is used in anaphylaxis and refractory shock.',
-        ar: 'الرافعات (نورأدرينالين وفازوبريسين وفينيليفرين) تضيق الأوعية وترفع الضغط عندما يسود توسع الأوعية كما في الصدمة الإنتانية. والمقويات (دوبوتامين وميلرينون وأدرينالين بجرعة منخفضة) تزيد الانقباضية عند فشل المضخة. والنورأدرينالين خط أول في الصدمة الإنتانية ويضاف الدوبوتامين في القلبية بنتاج منخفض. والأدرينالين للتأق والصدمة المقاومة.',
+        en: 'Vasopressors (noradrenaline, vasopressin, phenylephrine) constrict vessels and raise pressure when vasodilation dominates, as in septic shock. Inotropes (dobutamine, milrinone, low-dose adrenaline) increase contractility when the pump is failing. Noradrenaline is first line in septic shock; dobutamine is added in cardiogenic shock with low output. Adrenaline is used in anaphylaxis and refractory shock. In the critical care unit, your patient with suspected septic shock has worsening hypotension despite fluids. You notice their skin is pale and cool, with delayed capillary refill. You administer noradrenaline as prescribed, monitoring for a rise in blood pressure, and reassess their perfusion status, including urine output and mental state, ready to escalate if needed.',
+        ar: 'الرافعات (نورأدرينالين وفازوبريسين وفينيليفرين) تضيق الأوعية وترفع الضغط عندما يسود توسع الأوعية كما في الصدمة الإنتانية. والمقويات (دوبوتامين وميلرينون وأدرينالين بجرعة منخفضة) تزيد الانقباضية عند فشل المضخة. والنورأدرينالين خط أول في الصدمة الإنتانية ويضاف الدوبوتامين في القلبية بنتاج منخفض. والأدرينالين للتأق والصدمة المقاومة. في وحدة العناية المركزة، يعاني مريضك المصاب بصدمة إنتانية محتملة من انخفاض ضغط الدم رغم السوائل. تلاحظ أن جلده شاحب وبارد مع امتلاء شعيري بطيء. تعطي النورادرينالين حسب الوصفة الطبية، وتراقب ارتفاع ضغط الدم، وتعيد تقييم حالة الإرواء، بما في ذلك إنتاج البول والحالة العقلية، مستعدًا للتصعيد إذا لزم الأمر.',
         kp: [
           'Vasopressors for vasodilation: noradrenaline, vasopressin, phenylephrine',
           'Inotropes for pump failure: dobutamine, milrinone',
@@ -5162,8 +5162,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Safe administration',
         tAr: 'الإعطاء الآمن',
-        en: 'Give through a central line where possible, because extravasation of noradrenaline causes tissue necrosis; if a peripheral line is used, it must be a good large vein with close observation. Use a dedicated pump and line, label it clearly, and never bolus a vasopressor. Titrate to a target mean arterial pressure, usually 65 mmHg, and reassess perfusion rather than chasing a number.',
-        ar: 'أعطِ عبر خط مركزي حيث أمكن، فتسرب النورأندينالين يسبب تنخر الأنسجة، وإن استُخدم خط طرفي فيجب أن يكون وريداً كبيراً جيداً مع مراقبة لصيقة. واستخدم مضخة وخطاً مخصصين وبطاقة واضحة ولا تعطِ رافعاً كجرعة سريعة. وعاير لهدف ضغط شرياني متوسط عادة ٦٥ ملم زئبق وأعد تقييم الإرواء لا ملاحقة رقم.',
+        en: 'Give through a central line where possible, because extravasation of noradrenaline causes tissue necrosis; if a peripheral line is used, it must be a good large vein with close observation. Use a dedicated pump and line, label it clearly, and never bolus a vasopressor. Titrate to a target mean arterial pressure, usually 65 mmHg, and reassess perfusion rather than chasing a number. On your shift, a patient with septic shock needs prescribed noradrenaline through a peripheral line as a bridge while central access is prepared. You select a large antecubital vein, ensure a dedicated pump and clear labelling, and observe the site closely for any signs of extravasation, ready to act if the infusion infiltrates.',
+        ar: 'أعطِ عبر خط مركزي حيث أمكن، فتسرب النورأندينالين يسبب تنخر الأنسجة، وإن استُخدم خط طرفي فيجب أن يكون وريداً كبيراً جيداً مع مراقبة لصيقة. واستخدم مضخة وخطاً مخصصين وبطاقة واضحة ولا تعطِ رافعاً كجرعة سريعة. وعاير لهدف ضغط شرياني متوسط عادة ٦٥ ملم زئبق وأعد تقييم الإرواء لا ملاحقة رقم. أثناء مناوبتك، يحتاج مريض بصدمة إنتانية إلى نورادرينالين موصوف عبر خط محيطي كجسر أثناء تحضير منفذ مركزي. تختار وريدًا أمام المرفق كبيرًا، وتضمن مضخة مخصصة وتسمية واضحة، وتراقب الموقع عن كثب بحثًا عن أي علامات للتسرب، مستعدًا للتصرف إذا تسرب المحلول.',
         kp: [
           'Central line preferred; extravasation causes necrosis',
           'Dedicated pump and line, labelled, never bolus',
@@ -5178,8 +5178,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Complications to watch',
         tAr: 'المضاعفات المطلوب مراقبتها',
-        en: 'Vasopressors cause peripheral and digital ischaemia, mesenteric ischaemia and arrhythmia; check extremities, urine output and lactate. Inotropes cause tachyarrhythmia, hypotension and increased oxygen demand. Watch the infusion site every hour, know the concentration and the dose in micrograms per kilogram per minute, and act immediately if the line tisses or the patient develops chest pain.',
-        ar: 'تسبب الرافعات إقفاراً طرفياً وإقفاراً مساريقياً واضطراب نظم، فافحص الأطراف وإدرار البول واللاكتات. وتسبب المقويات تسرعاً نظمياً وهبوط ضغط وزيادة حاجة الأكسجين. وراقب موقع التسريب كل ساعة واعرف التركيز والجرعة بالميكروغرام/كغ/دقيقة وتصرف فوراً إن تسربت الإبرة أو ظهر ألم صدر.',
+        en: 'Vasopressors cause peripheral and digital ischaemia, mesenteric ischaemia and arrhythmia; check extremities, urine output and lactate. Inotropes cause tachyarrhythmia, hypotension and increased oxygen demand. Watch the infusion site every hour, know the concentration and the dose in micrograms per kilogram per minute, and act immediately if the line tisses or the patient develops chest pain. At the bedside, your patient on dobutamine develops tachycardia and chest tightness. You check the infusion site for phlebitis, confirm the concentration and dose, and observe for any signs of increased oxygen demand or hypotension, and notify the doctor immediately.',
+        ar: 'تسبب الرافعات إقفاراً طرفياً وإقفاراً مساريقياً واضطراب نظم، فافحص الأطراف وإدرار البول واللاكتات. وتسبب المقويات تسرعاً نظمياً وهبوط ضغط وزيادة حاجة الأكسجين. وراقب موقع التسريب كل ساعة واعرف التركيز والجرعة بالميكروغرام/كغ/دقيقة وتصرف فوراً إن تسربت الإبرة أو ظهر ألم صدر. بجانب السرير، يعاني مريضك الذي يتلقى الدوبوتامين من تسارع القلب وضيق في الصدر. تفحص موقع الحقن بحثًا عن التهاب الوريد، وتتأكد من التركيز والجرعة، وتراقب أي علامات لزيادة الطلب على الأكسجين أو انخفاض ضغط الدم، وتبلغ الطبيب فوراً.',
         kp: [
           'Peripheral, digital and mesenteric ischaemia; arrhythmia',
           'Inotropes: tachyarrhythmia and higher oxygen demand',
@@ -5194,8 +5194,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'When to question the plan',
         tAr: 'متى تُشكك في الخطة',
-        en: 'If the dose keeps rising with no improvement in perfusion, the problem may not be pressure: consider a missed source, tamponade, pneumothorax, adrenal insufficiency or an ischaemic cause needing revascularisation. A very high dose of vasopressor with cold mottled skin and rising lactate is a sign of a dying circulation, and the team should discuss escalation or limitation of treatment honestly with the family.',
-        ar: 'إن ارتفعت الجرعة باستمرار بلا تحسن في الإرواء فقد لا تكون المشكلة في الضغط: اعتبر مصدراً فائتاً أو دكّاً أو ريح صدر أو قصوراً كظرياً أو سبباً إقفارياً يحتاج إعادة إرواء. والجرعة العالية جداً مع جلد بارد مرقش ولاكتات صاعدة علامة دوران يحتضر، وعلى الفريق مناقشة التصعيد أو تحديد العلاج بصدق مع الأسرة.',
+        en: 'If the dose keeps rising with no improvement in perfusion, the problem may not be pressure: consider a missed source, tamponade, pneumothorax, adrenal insufficiency or an ischaemic cause needing revascularisation. A very high dose of vasopressor with cold mottled skin and rising lactate is a sign of a dying circulation, and the team should discuss escalation or limitation of treatment honestly with the family. During handover, you learn a patient on high-dose adrenaline has cold, mottled skin and a rising lactate despite stable pressure. You review for possible causes like occult haemorrhage or ischaemia, and discuss with the team the need for honest family communication about the patient’s deteriorating circulation.',
+        ar: 'إن ارتفعت الجرعة باستمرار بلا تحسن في الإرواء فقد لا تكون المشكلة في الضغط: اعتبر مصدراً فائتاً أو دكّاً أو ريح صدر أو قصوراً كظرياً أو سبباً إقفارياً يحتاج إعادة إرواء. والجرعة العالية جداً مع جلد بارد مرقش ولاكتات صاعدة علامة دوران يحتضر، وعلى الفريق مناقشة التصعيد أو تحديد العلاج بصدق مع الأسرة. أثناء التسليم، تعلم أن مريضًا يتلقى جرعة عالية من الأدرينالين يعاني من جلد بارد ومبقع مع ارتفاع اللاكتات رغم استقرار الضغط. تراجع الأسباب المحتملة مثل النزيف الخفي أو نقص التروية، وتناقش مع الفريق الحاجة إلى تواصل صادق مع العائلة حول تدهور الدورة الدموية لدى المريض.',
         kp: [
           'Rising dose without perfusion gain means another cause',
           'Consider missed source, tamponade, pneumothorax, adrenal, ischaemia',
@@ -5329,8 +5329,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Why an arterial line',
         tAr: 'لماذا الخط الشرياني',
-        en: 'An arterial line gives continuous, beat-to-beat pressure and allows frequent blood sampling without repeated stabs. It is used when vasopressors are running, when pressure is labile, when accurate low pressures matter, and when frequent gases are needed. The radial artery is the usual site; the femoral is used when peripheral access fails or during resuscitation.',
-        ar: 'يعطي الخط الشرياني ضغطاً مستمراً نبضة بنبضة ويتيح سحب دم متكرراً دون وخز متكرر. ويُستخدم عند تشغيل الرافعات أو تقلب الضغط أو أهمية الضغوط المنخفضة الدقيقة أو الحاجة المتكررة لغازات الدم. والشريان الكعبري الموقع المعتاد ويُستخدم الفخذي عند فشل الوصول الطرفي أو أثناء الإنعاش.',
+        en: 'An arterial line gives continuous, beat-to-beat pressure and allows frequent blood sampling without repeated stabs. It is used when vasopressors are running, when pressure is labile, when accurate low pressures matter, and when frequent gases are needed. The radial artery is the usual site; the femoral is used when peripheral access fails or during resuscitation. In the critical care unit, your patient on vasopressors has labile blood pressure and requires frequent blood gas sampling. Radial access has failed during resuscitation, so you prepare for femoral arterial line insertion by the clinician, ensuring the site is accessible and the equipment is sterile. After insertion, you recheck the waveform, escalate care if needed, and document the procedure and findings.',
+        ar: 'يعطي الخط الشرياني ضغطاً مستمراً نبضة بنبضة ويتيح سحب دم متكرراً دون وخز متكرر. ويُستخدم عند تشغيل الرافعات أو تقلب الضغط أو أهمية الضغوط المنخفضة الدقيقة أو الحاجة المتكررة لغازات الدم. والشريان الكعبري الموقع المعتاد ويُستخدم الفخذي عند فشل الوصول الطرفي أو أثناء الإنعاش. في وحدة العناية المركزة، يعاني مريضك الذي يتلقى رافعات الضغط من تقلبات في ضغط الدم ويحتاج إلى سحب متكرر لعينات غازات الدم. تعذر المنفذ الكعبري أثناء الإنعاش، لذا تستعد لإدخال الطبيب قسطرة شريانية فخذية، مع التأكد من سهولة الوصول إلى الموقع وتعقيم المعدات. بعد الإدخال، تعيد التحقق من الموجة، وتصعد الرعاية إذا لزم الأمر، وتوثق الإجراء والنتائج.',
         kp: [
           'Continuous beat-to-beat pressure and easy sampling',
           'Indicated with vasopressors, labile pressure, frequent gases',
@@ -5345,8 +5345,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Zeroing and accuracy',
         tAr: 'التصفير والدقة',
-        en: 'Level the transducer at the phlebostatic axis, roughly the fourth intercostal space at mid-axillary line, and zero it to atmosphere. Re-level whenever the patient position changes, because a transducer above or below the heart reads falsely low or high. Check the waveform for damping (an over-damped trace flattens the systolic peak) and for resonance (an under-damped trace overshoots).',
-        ar: 'اضبط المستشعر على المحور الوريدي عند الفراغ الوربي الرابع على الخط الإبطي الأوسط تقريباً وصفّره على الغلاف الجوي. وأعد الضبط عند كل تغيير لوضع المريض، فالمستشعر الأعلى أو الأسفل من القلب يقرأ منخفضاً أو مرتفعاً زائفاً. وافحص الموجة من التخميد (الموجة المخمدة تسطح قمة الانقباضي) والرنين (الموجة غير المخمدة تبالغ).',
+        en: 'Level the transducer at the phlebostatic axis, roughly the fourth intercostal space at mid-axillary line, and zero it to atmosphere. Re-level whenever the patient position changes, because a transducer above or below the heart reads falsely low or high. Check the waveform for damping (an over-damped trace flattens the systolic peak) and for resonance (an under-damped trace overshoots). At the bedside, you notice the arterial line waveform appears over-damped, flattening the systolic peak. You re-level the transducer to the phlebostatic axis and zero it to atmosphere, ensuring accuracy. After adjusting, you recheck the waveform for proper damping and resonance, escalate to the team if issues persist, and document the changes.',
+        ar: 'اضبط المستشعر على المحور الوريدي عند الفراغ الوربي الرابع على الخط الإبطي الأوسط تقريباً وصفّره على الغلاف الجوي. وأعد الضبط عند كل تغيير لوضع المريض، فالمستشعر الأعلى أو الأسفل من القلب يقرأ منخفضاً أو مرتفعاً زائفاً. وافحص الموجة من التخميد (الموجة المخمدة تسطح قمة الانقباضي) والرنين (الموجة غير المخمدة تبالغ). بجانب السرير، تلاحظ أن موجة الخط الشرياني تبدو مفرطة التخميد، مما يُسطح الذروة الانقباضية. تعيد ضبط محوّل الضغط عند مستوى القلب المرجعي وتصفّره إلى الضغط الجوي، مع ضمان الدقة. بعد التعديل، تعيد التحقق من الموجة للتأكد من التخميد والرنين المناسبين، وتصعد الأمر إلى الفريق إذا استمرت المشكلات، وتوثق التغييرات.',
         kp: [
           'Level at the phlebostatic axis and zero to atmosphere',
           'Re-level with position changes',
@@ -5361,8 +5361,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Complications and care',
         tAr: 'المضاعفات والرعاية',
-        en: 'Risks are bleeding, haematoma, infection, thrombosis, ischaemia of the hand, and accidental intra-arterial drug injection. Check the distal pulse, colour, warmth and sensation regularly, keep the site dressed and visible, and never inject anything that is not clearly labelled for arterial use. Remove the line as soon as it is no longer needed, and apply pressure for at least 5 minutes after removal.',
-        ar: 'المخاطر هي النزف والورم الدموي والعدوى والخثار وإقفار اليد والحقن العرضي داخل الشريان. وافحص النبض البعيد واللون والدفء والحس بانتظام وأبقِ الموقع مضمداً ومرئياً ولا تحقن شيئاً غير مكتوب بوضوح أنه للاستخدام الشرياني. وأزل الخط بمجرد عدم الحاجة واضغط ٥ دقائق على الأقل بعد الإزالة.',
+        en: 'Risks are bleeding, haematoma, infection, thrombosis, ischaemia of the hand, and accidental intra-arterial drug injection. Check the distal pulse, colour, warmth and sensation regularly, keep the site dressed and visible, and never inject anything that is not clearly labelled for arterial use. Remove the line as soon as it is no longer needed, and apply pressure for at least 5 minutes after removal. On your shift, a patient with an arterial line in the radial artery develops hand pallor and weakened pulse. You immediately check distal circulation, colour, warmth, and sensation, suspecting ischaemia. You escalate urgently, keep the site visible and dressed, prepare for line removal as directed, and document the findings.',
+        ar: 'المخاطر هي النزف والورم الدموي والعدوى والخثار وإقفار اليد والحقن العرضي داخل الشريان. وافحص النبض البعيد واللون والدفء والحس بانتظام وأبقِ الموقع مضمداً ومرئياً ولا تحقن شيئاً غير مكتوب بوضوح أنه للاستخدام الشرياني. وأزل الخط بمجرد عدم الحاجة واضغط ٥ دقائق على الأقل بعد الإزالة. أثناء نوبتك، يصاب مريض بقسطرة شريانية في الشريان الكعبري بشحوب اليد وضعف النبض. على الفور، تفحص الدورة الدموية الطرفية، واللون، والدفء، والإحساس، تشتبه في نقص التروية. تصعّد الحالة عاجلاً، وتبقي الموقع ظاهراً ومغطى، وتستعد لإزالة الخط كما يوجه الفريق، وتوثق الموجودات.',
         kp: [
           'Bleeding, haematoma, infection, thrombosis, hand ischaemia, wrong-route injection',
           'Check distal pulse, colour, warmth and sensation',
@@ -5377,8 +5377,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Using the numbers well',
         tAr: 'استخدام الأرقام بحكمة',
-        en: 'Arterial pressure is more accurate than a cuff in low-flow states, but it still needs interpretation: compare it with the patient perfusion, mental state and urine output. A mean pressure can look adequate while the pulse pressure is narrow, which suggests low stroke volume. Do not treat a number that does not fit the patient without reassessing the patient first.',
-        ar: 'الضغط الشرياني أدق من الكفة في حالات التدفق المنخفض لكنه يحتاج تفسيراً: قارنه بإرواء المريض وحالته الذهنية وإدرار البول. وقد يبدو المتوسط كافياً مع تقارب ضغط النبض الذي يوحي بحجم ضربة منخفض. ولا تعالج رقماً لا يناسب المريض دون إعادة تقييم المريض أولاً.',
+        en: 'Arterial pressure is more accurate than a cuff in low-flow states, but it still needs interpretation: compare it with the patient perfusion, mental state and urine output. A mean pressure can look adequate while the pulse pressure is narrow, which suggests low stroke volume. Do not treat a number that does not fit the patient without reassessing the patient first. In the emergency department, a patient with suspected hypovolaemia has a narrow pulse pressure despite adequate mean arterial pressure. You compare the readings with their mental state, urine output, and skin perfusion, noting the discrepancy. You reassess the patient, escalate concerns to the team, and document the findings before adjusting any treatment.',
+        ar: 'الضغط الشرياني أدق من الكفة في حالات التدفق المنخفض لكنه يحتاج تفسيراً: قارنه بإرواء المريض وحالته الذهنية وإدرار البول. وقد يبدو المتوسط كافياً مع تقارب ضغط النبض الذي يوحي بحجم ضربة منخفض. ولا تعالج رقماً لا يناسب المريض دون إعادة تقييم المريض أولاً. في قسم الطوارئ، يعاني مريض يشتبه في إصابته بنقص حجم الدم من ضغط نبض ضيق على الرغم من ضغط شرياني متوسط مناسب. تقارن القراءات مع حالته العقلية، وإدرار البول، وتروية الجلد، ملاحظاً التناقض. تعيد تقييم المريض، وتصعد المخاوف إلى الفريق، وتوثق النتائج قبل تعديل أي علاج.',
         kp: [
           'More accurate than a cuff in low-flow states',
           'Narrow pulse pressure suggests low stroke volume',
@@ -5512,8 +5512,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Why and where',
         tAr: 'لماذا وأين',
-        en: 'A central venous catheter ends in the vena cava or right atrium. It is used for vasopressors, irritant drugs, poor peripheral access, central venous pressure monitoring, dialysis and long-term antibiotics. Sites are internal jugular, subclavian and femoral. The internal jugular is common in emergencies; the subclavian has lower infection rates but higher pneumothorax risk; the femoral is easy in resuscitation but carries higher infection and thrombosis risk.',
-        ar: 'ينتهي القسطرة الوريدية المركزية في الوريد الأجوف أو الأذين الأيمن. وتُستخدم للرافعات والأدوية المهيجة وضعف الوصول الطرفي ومراقبة الضغط الوريدي المركزي والغسيل الكلوي والمضادات طويلة الأمد. والمواقع هي الوداجي الداخلي وتحت الترقوة والفخذي. والوداجي شائع في الطوارئ وتحت الترقوة أقل عدوى لكنه أعلى خطر ريح صدر والفخذي سهل في الإنعاش لكنه أعلى خطر عدوى وخثار.',
+        en: 'A central venous catheter ends in the vena cava or right atrium. It is used for vasopressors, irritant drugs, poor peripheral access, central venous pressure monitoring, dialysis and long-term antibiotics. Sites are internal jugular, subclavian and femoral. The internal jugular is common in emergencies; the subclavian has lower infection rates but higher pneumothorax risk; the femoral is easy in resuscitation but carries higher infection and thrombosis risk. In the emergency department, you notice a patient with septic shock requiring vasopressor and irritant drugs. The central venous catheter is inserted via the internal jugular vein due to its accessibility in emergencies. You confirm the line ends in the vena cava on imaging and monitor the waveform and central venous pressure as one measure alongside perfusion.',
+        ar: 'ينتهي القسطرة الوريدية المركزية في الوريد الأجوف أو الأذين الأيمن. وتُستخدم للرافعات والأدوية المهيجة وضعف الوصول الطرفي ومراقبة الضغط الوريدي المركزي والغسيل الكلوي والمضادات طويلة الأمد. والمواقع هي الوداجي الداخلي وتحت الترقوة والفخذي. والوداجي شائع في الطوارئ وتحت الترقوة أقل عدوى لكنه أعلى خطر ريح صدر والفخذي سهل في الإنعاش لكنه أعلى خطر عدوى وخثار. في قسم الطوارئ، تلاحظ مريضاً بصدمة إنتانية يحتاج إلى رافعات ضغط وأدوية مهيجة. يتم إدخال القسطرة الوريدية المركزية عبر الوريد الودجي الداخلي بسبب سهولة الوصول إليه في الحالات الطارئة. تأكد من أن القسطرة تنتهي في الوريد الأجوف العلوي عبر التصوير، ثم تراقب الموجة والضغط الوريدي المركزي كمؤشر واحد إلى جانب الإرواء.',
         kp: [
           'Ends in vena cava or right atrium; for vasopressors, irritants, poor access, CVP, dialysis',
           'Jugular, subclavian, femoral',
@@ -5528,8 +5528,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Insertion and immediate checks',
         tAr: 'الإدخال والفحوص الفورية',
-        en: 'Insertion is a sterile procedure with full barrier precautions, ultrasound guidance where available and a checklist. Watch for immediate complications: pneumothorax, arterial puncture, arrhythmia from the guidewire, air embolism and bleeding. After insertion confirm position on imaging before using the line for irritant drugs, check the waveform and pressure, and confirm that all lumens are labelled.',
-        ar: 'الإدخال إجراء معقم باحتياطات حاجز كاملة وتوجيه بالموجات حيث توفرت وقائمة تحقق. وراقب المضاعفات الفورية: ريح صدر وثقب شرياني واضطراب نظم من السلك وهواء صمي ونزف. وبعد الإدخال أكد الموضع بالتصوير قبل استخدام الخط للمهيجات وافحص الموجة والضغط وتأكد من وسم كل التجاويف.',
+        en: 'Insertion is a sterile procedure with full barrier precautions, ultrasound guidance where available and a checklist. Watch for immediate complications: pneumothorax, arterial puncture, arrhythmia from the guidewire, air embolism and bleeding. After insertion confirm position on imaging before using the line for irritant drugs, check the waveform and pressure, and confirm that all lumens are labelled. During handover, you observe a patient who just had a central line inserted via the subclavian approach. You check the imaging to confirm proper placement and note a normal waveform and pressure. You watch for breathlessness or chest pain, and before irritant drugs you ensure all lumens are correctly labelled and functional.',
+        ar: 'الإدخال إجراء معقم باحتياطات حاجز كاملة وتوجيه بالموجات حيث توفرت وقائمة تحقق. وراقب المضاعفات الفورية: ريح صدر وثقب شرياني واضطراب نظم من السلك وهواء صمي ونزف. وبعد الإدخال أكد الموضع بالتصوير قبل استخدام الخط للمهيجات وافحص الموجة والضغط وتأكد من وسم كل التجاويف. أثناء التسليم، تلاحظ مريضًا أُدخلت له قسطرة وريدية مركزية عبر النهج تحت الترقوة. تفحص التصوير لتأكيد الوضع الصحيح وتلاحظ موجة ضغط طبيعية. تراقب ضيق التنفس أو ألم الصدر، وقبل الأدوية المهيجة تتأكد من أن جميع التجاويف موسومة وتعمل.',
         kp: [
           'Full barrier sterility, ultrasound, checklist',
           'Immediate risks: pneumothorax, arterial puncture, arrhythmia, air embolism, bleeding',
@@ -5544,8 +5544,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Preventing infection',
         tAr: 'منع العدوى',
-        en: 'Catheter-related bloodstream infection is the main late risk. Prevention: hand hygiene, chlorhexidine skin antisepsis, full barrier at insertion, daily review of whether the line is still needed, sterile dressing changes, and scrubbing the hub before every access. A line that is no longer indicated should be removed; every extra day adds risk.',
-        ar: 'عدوى الدم المرتبطة بالقسطرة هي الخطر المتأخر الأساسي. والوقاية: نظافة اليدين وتطهير الجلد بالكلورهيكسيدين وحاجز كامل عند الإدخال ومراجعة يومية للحاجة للخط وتغيير مضمد معقم وفرك المنفذ قبل كل وصول. والخط غير المستطب يجب إزالته، فكل يوم إضافي يضيف خطراً.',
+        en: 'Catheter-related bloodstream infection is the main late risk. Prevention: hand hygiene, chlorhexidine skin antisepsis, full barrier at insertion, daily review of whether the line is still needed, sterile dressing changes, and scrubbing the hub before every access. A line that is no longer indicated should be removed; every extra day adds risk. In the critical care unit, you assess a patient with a central line in place for long-term antibiotics. You notice the dressing is loose and partially detached. You perform hand hygiene, change the dressing using sterile technique, and scrub the hub before accessing the line to prevent infection.',
+        ar: 'عدوى الدم المرتبطة بالقسطرة هي الخطر المتأخر الأساسي. والوقاية: نظافة اليدين وتطهير الجلد بالكلورهيكسيدين وحاجز كامل عند الإدخال ومراجعة يومية للحاجة للخط وتغيير مضمد معقم وفرك المنفذ قبل كل وصول. والخط غير المستطب يجب إزالته، فكل يوم إضافي يضيف خطراً. في وحدة العناية المركزة، تقيّم مريضًا لديه قسطرة وريدية مركزية مثبتة لإعطاء مضادات حيوية طويلة الأمد. تلاحظ أن الضماد مرتخٍ ومنفصل جزئيًا. تقوم بنظافة اليدين، وتغيير الضماد بتقنية معقمة، ومسح محور القسطرة قبل الوصول إليها لمنع العدوى.',
         kp: [
           'CRBSI is the main late risk',
           'Hand hygiene, chlorhexidine, barrier, hub scrub, sterile dressings',
@@ -5560,8 +5560,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Troubleshooting and safety',
         tAr: 'حل المشكلات والسلامة',
-        en: 'A line that will not aspirate may be kinked, clotted or malpositioned: do not force a flush, which can dislodge a clot. Suspect infection with fever, chills or redness at the site, and never infuse through a line while a new fever is being investigated without discussing it. Air embolism presents with sudden breathlessness and chest pain; clamp the line, place the patient on the left side head down and give oxygen.',
-        ar: 'الخط الذي لا يُسحب منه قد يكون منثنياً أو متخثراً أو في موضع خاطئ: لا تدفع الغسل بالقوة فقد يزيح خثرة. واشتبه بالعدوى عند حرارة أو رجفة أو احمرار بالموقع ولا تسرب عبر خط أثناء التحقيق بحرارة جديدة دون مناقشة. والهواء الصمي يظهر بضيق نفس مفاجئ وألم صدر: أحكم الخط وضع المريض على الجانب الأيسر برأس منخفض وأعطِ أكسجيناً.',
+        en: 'A line that will not aspirate may be kinked, clotted or malpositioned: do not force a flush, which can dislodge a clot. Suspect infection with fever, chills or redness at the site, and never infuse through a line while a new fever is being investigated without discussing it. Air embolism presents with sudden breathlessness and chest pain; clamp the line, place the patient on the left side head down and give oxygen. At the bedside, you notice a patient with a central line complaining of sudden breathlessness and chest pain. Suspecting air embolism, you call for urgent help, immediately clamp the line, position the patient on the left side head down, and administer oxygen. You reassess symptoms and document the intervention for further review.',
+        ar: 'الخط الذي لا يُسحب منه قد يكون منثنياً أو متخثراً أو في موضع خاطئ: لا تدفع الغسل بالقوة فقد يزيح خثرة. واشتبه بالعدوى عند حرارة أو رجفة أو احمرار بالموقع ولا تسرب عبر خط أثناء التحقيق بحرارة جديدة دون مناقشة. والهواء الصمي يظهر بضيق نفس مفاجئ وألم صدر: أحكم الخط وضع المريض على الجانب الأيسر برأس منخفض وأعطِ أكسجيناً. بجانب السرير، تلاحظ مريضًا لديه قسطرة وريدية مركزية يشكو من ضيق مفاجئ في التنفس وألم في الصدر. تشتبه في انصمام هوائي، فتطلب مساعدة عاجلة وتغلق القسطرة فوراً، ووضع المريض على الجانب الأيسر مع خفض الرأس، وإعطاء الأكسجين. تعيد تقييم الأعراض وتوثق التدخل لمراجعته لاحقًا.',
         kp: [
           'No aspirate: do not force a flush',
           'Fever or site redness suggests infection',
@@ -5695,8 +5695,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Recognising and stratifying',
         tAr: 'التعرف والتصنيف',
-        en: 'Acute coronary syndrome covers unstable angina, non-ST-elevation myocardial infarction and ST-elevation myocardial infarction. Typical pain is central, crushing, radiating to the arm, jaw or back, with sweating, nausea and breathlessness, but women, older people and people with diabetes often present with breathlessness, fatigue, indigestion or collapse. A 12-lead ECG within 10 minutes of arrival decides the pathway.',
-        ar: 'تغطي المتلازمات الإكلينية الحادة الذبحة غير المستقرة واحتشاء العضلة غير المرتفع ST والمرتفع ST. والألم النموذجي مركزي ضاغط يمتد للذراع أو الفك أو الظهر مع تعرق وغثيان وضيق نفس، لكن النساء والمسنين ومرضى السكري يحضرون غالباً بضيق نفس أو إعياء أو عسر هضم أو انهيار. وتخطيط ١٢ قطباً خلال ١٠ دقائق من الوصول يحدد المسار.',
+        en: 'Acute coronary syndrome covers unstable angina, non-ST-elevation myocardial infarction and ST-elevation myocardial infarction. Typical pain is central, crushing, radiating to the arm, jaw or back, with sweating, nausea and breathlessness, but women, older people and people with diabetes often present with breathlessness, fatigue, indigestion or collapse. A 12-lead ECG within 10 minutes of arrival decides the pathway. In the emergency department, you notice a middle-aged woman clutching her chest, describing a heavy, squeezing pain radiating to her jaw, accompanied by cold sweats and nausea. You immediately suspect acute coronary syndrome, attach her to a monitor, and arrange a twelve-lead ECG without delay to stratify her risk and guide further management. You document her symptoms and vital signs carefully for handover.',
+        ar: 'تغطي المتلازمات الإكلينية الحادة الذبحة غير المستقرة واحتشاء العضلة غير المرتفع ST والمرتفع ST. والألم النموذجي مركزي ضاغط يمتد للذراع أو الفك أو الظهر مع تعرق وغثيان وضيق نفس، لكن النساء والمسنين ومرضى السكري يحضرون غالباً بضيق نفس أو إعياء أو عسر هضم أو انهيار. وتخطيط ١٢ قطباً خلال ١٠ دقائق من الوصول يحدد المسار. في قسم الطوارئ، تلاحظ امرأة في منتصف العمر تمسك بصدرها، وتصف ألماً ثقيلاً وضاغطاً يمتد إلى فكها، مصحوباً بتعرق بارد وغثيان. تشتبه فوراً في متلازمة إكليلية حادة، وتوصلها بجهاز المراقبة، وترتب تخطيط قلب من اثني عشر اتجاهاً دون تأخير لتصنيف خطرها وتوجيه التدبير. توثق أعراضها وعلاماتها الحيوية بعناية لتسليم الحالة.',
         kp: [
           'Unstable angina, NSTEMI, STEMI',
           'Atypical presentations: women, older people, diabetes',
@@ -5711,8 +5711,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Immediate management',
         tAr: 'التدبير الفوري',
-        en: 'Sit the patient up, give oxygen only if hypoxic (target 94 to 98 percent), attach continuous monitoring, obtain IV access and give aspirin unless contraindicated. Treat pain, which reduces sympathetic drive. For STEMI, activate the reperfusion pathway immediately: primary angioplasty within 90 minutes of first contact where available, or thrombolysis if transfer is too slow and there are no contraindications.',
-        ar: 'أجلس المريض وأعطِ أكسجيناً فقط عند نقص الأكسجة (هدف ٩٤ إلى ٩٨٪) ووصّل مراقبة مستمرة وأمّن وصولاً وريدياً وأعطِ أسبرين ما لم يوجد مانع. وعالج الألم لأنه يقلل الدافع الودي. وفي احتشاء مرتفع ST نشّط مسار إعادة الإرواء فوراً: رأب أولي خلال ٩٠ دقيقة من أول تواصل حيث توفر أو حالات إذابة إن كان النقل بطيئاً وبلا موانع.',
+        en: 'Sit the patient up, give oxygen only if hypoxic (target 94 to 98 percent), attach continuous monitoring, obtain IV access and give aspirin unless contraindicated. Treat pain, which reduces sympathetic drive. For STEMI, activate the reperfusion pathway immediately: primary angioplasty within 90 minutes of first contact where available, or thrombolysis if transfer is too slow and there are no contraindications. During handover, you receive a patient with suspected STEMI who is tachypnoeic and hypoxic. You sit them upright, administer oxygen to maintain saturation within target range, and establish IV access while preparing to activate the reperfusion pathway. You administer aspirin and analgesia as prescribed, continuously monitoring the ECG and vital signs while escalating care.',
+        ar: 'أجلس المريض وأعطِ أكسجيناً فقط عند نقص الأكسجة (هدف ٩٤ إلى ٩٨٪) ووصّل مراقبة مستمرة وأمّن وصولاً وريدياً وأعطِ أسبرين ما لم يوجد مانع. وعالج الألم لأنه يقلل الدافع الودي. وفي احتشاء مرتفع ST نشّط مسار إعادة الإرواء فوراً: رأب أولي خلال ٩٠ دقيقة من أول تواصل حيث توفر أو حالات إذابة إن كان النقل بطيئاً وبلا موانع. خلال التسليم، تستقبل مريضاً يشتبه في إصابته باحتشاء عضلة القلب المترافق مع ارتفاع القطعة ST، وهو يعاني من تسارع التنفس ونقص الأكسجة. تقوم بجلوسه في وضع مستقيم، وتعطيه الأكسجين للحفاظ على التشبع ضمن النطاق المستهدف، وتؤمن الوصول الوريدي أثناء التحضير لتفعيل مسار إعادة التروية. تعطي الأسبرين والمسكنات حسب الوصفة الطبية، مع مراقبة مستمرة لتخطيط القلب والعلامات الحيوية أثناء تصعيد الرعاية.',
         kp: [
           'Oxygen only if hypoxic; aspirin; analgesia; monitoring',
           'STEMI: reperfusion within 90 minutes of first contact',
@@ -5727,8 +5727,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Complications to anticipate',
         tAr: 'المضاعفات المتوقعة',
-        en: 'Arrhythmia, especially ventricular fibrillation in the first hours; cardiogenic shock with hypotension and pulmonary oedema; acute mitral regurgitation from papillary muscle rupture; pericarditis; and cardiac arrest. Watch the monitor, the blood pressure and the lungs, and keep defibrillator pads on a high-risk patient. Reassess pain and ST segments after every intervention.',
-        ar: 'اضطراب النظم وخاصة الرجفان البطيني في الساعات الأولى، والصدمة القلبية بهبوط ضغط ووذمة رئوية، والقصور التاجي الحاد من تمزق العضلة الحليمية، والتهاب التامور، وتوقف القلب. وراقب الشاشة والضغط والرئتين وأبقِ أقطاب الرجفان على المريض عالي الخطورة. وأعد تقييم الألم وقطع ST بعد كل تدخل.',
+        en: 'Arrhythmia, especially ventricular fibrillation in the first hours; cardiogenic shock with hypotension and pulmonary oedema; acute mitral regurgitation from papillary muscle rupture; pericarditis; and cardiac arrest. Watch the monitor, the blood pressure and the lungs, and keep defibrillator pads on a high-risk patient. Reassess pain and ST segments after every intervention. In the critical care unit, you observe a post-STEMI patient who suddenly develops hypotension and pulmonary oedema, with crackles on auscultation. You immediately notify the medical team, bring the defibrillator to the bedside, and prepare emergency equipment while monitoring for arrhythmias. You reassess pain and ST segments, documenting changes and interventions closely.',
+        ar: 'اضطراب النظم وخاصة الرجفان البطيني في الساعات الأولى، والصدمة القلبية بهبوط ضغط ووذمة رئوية، والقصور التاجي الحاد من تمزق العضلة الحليمية، والتهاب التامور، وتوقف القلب. وراقب الشاشة والضغط والرئتين وأبقِ أقطاب الرجفان على المريض عالي الخطورة. وأعد تقييم الألم وقطع ST بعد كل تدخل. في وحدة العناية المركزة، تلاحظ مريضاً بعد احتشاء عضلة القلب المترافق مع ارتفاع القطعة ST يعاني فجأة من انخفاض ضغط الدم ووذمة رئوية، مع خراخر عند التسمع. تقوم على الفور بإبلاغ الفريق الطبي، وتحضر مزيل الرجفان إلى جانب السرير، وتحضر معدات الطوارئ مع مراقبة عدم انتظام ضربات القلب. تعيد تقييم الألم والقطعة ST، وتوثق التغيرات والتدخلات بدقة.',
         kp: [
           'Arrhythmia, especially VF early; cardiogenic shock',
           'Mechanical complications: papillary muscle rupture',
@@ -5743,8 +5743,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Communication and secondary prevention',
         tAr: 'التواصل والوقاية الثانوية',
-        en: 'Explain each step in plain language: why the ECG is repeated, why the pain matters and what the plan is. Do not let a patient who feels better refuse transfer without an informed discussion documented. At discharge, reinforce medicines, cardiac rehabilitation, smoking cessation, warning signs and when to call emergency services. The first year after a heart attack carries the highest risk.',
-        ar: 'اشرح كل خطوة بلغة واضحة: لماذا يُعاد التخطيط ولماذا يهم الألم وما الخطة. ولا تدع مريضاً تحسن يرفض النقل دون نقاش مستنير موثق. وعند الخروج عزز الأدوية وإعادة التأهيل القلبي والإقلاع عن التدخين وعلامات الخطر ومتى يُتصل بالطوارئ. والسنة الأولى بعد الاحتشاء تحمل أعلى خطر.',
+        en: 'Explain each step in plain language: why the ECG is repeated, why the pain matters and what the plan is. Do not let a patient who feels better refuse transfer without an informed discussion documented. At discharge, reinforce medicines, cardiac rehabilitation, smoking cessation, warning signs and when to call emergency services. The first year after a heart attack carries the highest risk. At the bedside, you explain to a patient recovering from a heart attack why continuing medications, attending cardiac rehabilitation, and quitting smoking are crucial. You ensure they understand the warning signs of recurrence and when to seek emergency care. You document the conversation and confirm their follow-up plan before discharge.',
+        ar: 'اشرح كل خطوة بلغة واضحة: لماذا يُعاد التخطيط ولماذا يهم الألم وما الخطة. ولا تدع مريضاً تحسن يرفض النقل دون نقاش مستنير موثق. وعند الخروج عزز الأدوية وإعادة التأهيل القلبي والإقلاع عن التدخين وعلامات الخطر ومتى يُتصل بالطوارئ. والسنة الأولى بعد الاحتشاء تحمل أعلى خطر. عند سرير المريض، تشرح لمريض يتعافى من احتشاء قلبي سبب أهمية الاستمرار في تناول الأدوية، وحضور جلسات إعادة تأهيل القلب، والإقلاع عن التدخين. تتأكد من فهمه لعلامات تكرار الأعراض ومتى يجب طلب الرعاية الطارئة. توثق المحادثة وتؤكد خطة المتابعة قبل الخروج.',
         kp: [
           'Explain each step; document informed refusal',
           'Discharge: medicines, rehabilitation, smoking cessation, warning signs',
@@ -5878,8 +5878,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Recognising stroke fast',
         tAr: 'التعرف السريع على السكتة',
-        en: 'Use a face, arm, speech and time screen: facial droop, arm weakness, slurred or absent speech, and the exact time of onset. Ask when the patient was last known well, because that time decides eligibility for thrombolysis. Sudden severe headache, vomiting, reduced consciousness or a seizure suggests haemorrhage rather than ischaemia. Check glucose immediately, because hypoglycaemia mimics stroke and is reversible.',
-        ar: 'استخدم فحص الوجه والذراع والكلام والوقت: تدلي الوجه وضعف الذراع وتلعثم أو غياب الكلام ووقت البدء الدقيق. واسأل متى كان المريض بخير آخر مرة، فهذا الوقت يحدد أهلية الإذابة. والصداع الشديد المفاجئ والتقيؤ وانخفاض الوعي أو الاختلاج توحي بنزف لا إقفار. وافحص السكر فوراً لأن نقص السكر يحاكي السكتة وهو قابل للعكس.',
+        en: 'Use a face, arm, speech and time screen: facial droop, arm weakness, slurred or absent speech, and the exact time of onset. Ask when the patient was last known well, because that time decides eligibility for thrombolysis. Sudden severe headache, vomiting, reduced consciousness or a seizure suggests haemorrhage rather than ischaemia. Check glucose immediately, because hypoglycaemia mimics stroke and is reversible. In the emergency department, you notice a patient with facial droop and slurred speech. You immediately perform the FAST screen, noting arm weakness and ask when they were last seen well. Suspecting a stroke, you check their glucose level and alert the stroke team, documenting the exact time of symptom onset for thrombolysis eligibility.',
+        ar: 'استخدم فحص الوجه والذراع والكلام والوقت: تدلي الوجه وضعف الذراع وتلعثم أو غياب الكلام ووقت البدء الدقيق. واسأل متى كان المريض بخير آخر مرة، فهذا الوقت يحدد أهلية الإذابة. والصداع الشديد المفاجئ والتقيؤ وانخفاض الوعي أو الاختلاج توحي بنزف لا إقفار. وافحص السكر فوراً لأن نقص السكر يحاكي السكتة وهو قابل للعكس. في قسم الطوارئ، تلاحظ مريضًا يعاني من تدلي الوجه وصعوبة في الكلام. تقوم على الفور بإجراء فحص FAST، وتلاحظ ضعفًا في الذراع وتسأل عن آخر مرة شوهد فيها بحالة جيدة. عند الاشتباه بالسكتة الدماغية، تفحص مستوى السكر في الدم وتنبه فريق السكتة الدماغية، مع توثيق الوقت الدقيق لبداية الأعراض لتحديد أهلية إذابة الجلطة.',
         kp: [
           'Face, arm, speech, time',
           'Last known well decides thrombolysis eligibility',
@@ -5894,8 +5894,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The hyperacute pathway',
         tAr: 'المسار فائق الحدة',
-        en: 'Activate the stroke pathway immediately: urgent imaging to exclude haemorrhage, blood tests, and a decision on thrombolysis within 4.5 hours of onset in eligible patients, or thrombectomy for a large vessel occlusion up to 24 hours in selected cases. Do not delay imaging for non-critical tests. Lower blood pressure only to protocol targets, because a sudden drop can worsen penumbral perfusion.',
-        ar: 'نشّط مسار السكتة فوراً: تصوير عاجل لاستبعاد النزف وتحاليل وقرار بالإذابة خلال ٤٫٥ ساعة من البدء في المؤهلين أو استئصال خثرة لانسداد وعاء كبير حتى ٢٤ ساعة في حالات مختارة. ولا تؤخر التصوير لتحاليل غير حرجة. واخفض الضغط لأهداف البروتوكول فقط، فالهبوط المفاجئ يسوء إرواء المنطقة المهددة.',
+        en: 'Activate the stroke pathway immediately: urgent imaging to exclude haemorrhage, blood tests, and a decision on thrombolysis within 4.5 hours of onset in eligible patients, or thrombectomy for a large vessel occlusion up to 24 hours in selected cases. Do not delay imaging for non-critical tests. Lower blood pressure only to protocol targets, because a sudden drop can worsen penumbral perfusion. During handover, you receive a patient with sudden severe headache and vomiting, suspected of having a haemorrhagic stroke. You activate the hyperacute stroke pathway, ensuring urgent imaging to exclude haemorrhage and arrange blood tests. You monitor blood pressure carefully, avoiding any sudden drops, and prepare for urgent specialist review and prescribed blood pressure control.',
+        ar: 'نشّط مسار السكتة فوراً: تصوير عاجل لاستبعاد النزف وتحاليل وقرار بالإذابة خلال ٤٫٥ ساعة من البدء في المؤهلين أو استئصال خثرة لانسداد وعاء كبير حتى ٢٤ ساعة في حالات مختارة. ولا تؤخر التصوير لتحاليل غير حرجة. واخفض الضغط لأهداف البروتوكول فقط، فالهبوط المفاجئ يسوء إرواء المنطقة المهددة. أثناء التسليم، تستقبل مريضًا يعاني من صداع شديد مفاجئ وقيء، يشتبه في إصابته بسكتة دماغية نزيفية. تفعّل مسار السكتة الدماغية فائقة الحدة، مع ضمان التصوير العاجل لاستبعاد النزيف وترتيب الفحوصات الدموية. تراقب ضغط الدم بعناية، وتتجنب أي انخفاض مفاجئ، وتستعد لمراجعة تخصصية عاجلة وضبط ضغط الدم كما هو موصوف.',
         kp: [
           'Imaging first to exclude haemorrhage',
           'Thrombolysis within 4.5 hours; thrombectomy in selected cases',
@@ -5910,8 +5910,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Nursing care and safety',
         tAr: 'الرعاية التمريضية والسلامة',
-        en: 'Nil by mouth until swallowing is assessed, because aspiration is common. Position with the head slightly elevated, protect the airway, and keep oxygen saturation above 94 percent. Monitor neurological status with a structured scale, blood pressure, glucose and temperature, since fever worsens outcome. Prevent falls, pressure injury and contractures, and avoid urinary catheters unless needed.',
-        ar: 'لا شيء بالفم حتى تقييم البلع، فالشفط شائع. وضع الرأس مرفوعاً قليلاً واحمِ المجرى وأبقِ التشبع فوق ٩٤٪. وراقب الحالة العصبية بمقياس منظم والضغط والسكر والحرارة، فالحمى تسوء النتيجة. وامنع السقوط وإصابات الضغط والتقفعات وتجنب القسطرة البولية إلا عند الحاجة.',
+        en: 'Nil by mouth until swallowing is assessed, because aspiration is common. Position with the head slightly elevated, protect the airway, and keep oxygen saturation above 94 percent. Monitor neurological status with a structured scale, blood pressure, glucose and temperature, since fever worsens outcome. Prevent falls, pressure injury and contractures, and avoid urinary catheters unless needed. At the bedside, you assess a stroke patient who is nil by mouth pending a swallowing assessment. You position them with the head slightly elevated to protect the airway and keep oxygen saturation within the prescribed target. You monitor their neurological status using a structured scale, checking blood pressure, glucose, and temperature regularly to prevent complications.',
+        ar: 'لا شيء بالفم حتى تقييم البلع، فالشفط شائع. وضع الرأس مرفوعاً قليلاً واحمِ المجرى وأبقِ التشبع فوق ٩٤٪. وراقب الحالة العصبية بمقياس منظم والضغط والسكر والحرارة، فالحمى تسوء النتيجة. وامنع السقوط وإصابات الضغط والتقفعات وتجنب القسطرة البولية إلا عند الحاجة. بجانب السرير، تقيّم مريض سكتة دماغية ممنوع من الطعام والشراب لحين تقييم البلع. تضعه في وضعية الرأس مرفوع قليلاً لحماية مجرى الهواء وتبقي تشبع الأكسجين ضمن الهدف الموصوف. تراقب حالته العصبية باستخدام مقياس منظم، وتفحص ضغط الدم والسكر ودرجة الحرارة بانتظام لمنع المضاعفات.',
         kp: [
           'Nil by mouth until swallow assessment',
           'Monitor neuro status, BP, glucose, temperature',
@@ -5926,8 +5926,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'After thrombolysis',
         tAr: 'بعد الإذابة',
-        en: 'Monitor for bleeding, especially intracranial: sudden headache, vomiting, drowsiness or a new deficit means stop the infusion and get urgent imaging. Check blood pressure frequently, avoid unnecessary punctures and catheters, and do not give antiplatelets or anticoagulants until imaging excludes haemorrhage. Document the exact times of arrival, imaging, decision and drug, because the timeline is audited and it drives improvement.',
-        ar: 'راقب النزف وخاصة داخل القحف: صداع مفاجئ أو تقيؤ أو نعاس أو عجز جديد يعني إيقاف التسريب وتصوير عاجل. وافحص الضغط كثيراً وتجنب الوخز والقساطر غير الضرورية ولا تعطِ مضادات الصفيحات أو التخثر حتى يستبعد التصوير النزف. ووثّق أوقات الوصول والتصوير والقرار والدواء بدقة، فالتسلسل يُدقق ويقود التحسين.',
+        en: 'Monitor for bleeding, especially intracranial: sudden headache, vomiting, drowsiness or a new deficit means stop the infusion and get urgent imaging. Check blood pressure frequently, avoid unnecessary punctures and catheters, and do not give antiplatelets or anticoagulants until imaging excludes haemorrhage. Document the exact times of arrival, imaging, decision and drug, because the timeline is audited and it drives improvement. In the critical care unit, you monitor a patient post-thrombolysis for signs of bleeding. You notice sudden onset of headache and drowsiness, prompting you to stop the infusion, escalate immediately and arrange urgent imaging. You document the exact times of arrival, imaging, and drug administration, ensuring the timeline is clear for audit and improvement.',
+        ar: 'راقب النزف وخاصة داخل القحف: صداع مفاجئ أو تقيؤ أو نعاس أو عجز جديد يعني إيقاف التسريب وتصوير عاجل. وافحص الضغط كثيراً وتجنب الوخز والقساطر غير الضرورية ولا تعطِ مضادات الصفيحات أو التخثر حتى يستبعد التصوير النزف. ووثّق أوقات الوصول والتصوير والقرار والدواء بدقة، فالتسلسل يُدقق ويقود التحسين. في وحدة العناية المركزة، تراقب مريضًا بعد إذابة الجلطة بحثًا عن علامات النزيف. تلاحظ بداية مفاجئة للصداع والنعاس، مما يدفعك إلى إيقاف التسريب والتصعيد فوراً وترتيب تصوير عاجل. توثق الأوقات الدقيقة للوصول والتصوير وإعطاء الدواء، مع ضمان وضوح الجدول الزمني للتدقيق والتحسين.',
         kp: [
           'Watch for intracranial bleeding: stop infusion, urgent imaging',
           'Frequent BP checks; avoid unnecessary punctures',
@@ -6061,8 +6061,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'DKA recognition',
         tAr: 'التعرف على الحماض الكيتوني',
-        en: 'Diabetic ketoacidosis is a triad of hyperglycaemia, ketosis and metabolic acidosis, often triggered by infection, missed insulin or a new diagnosis. Signs: polyuria, thirst, vomiting, abdominal pain, deep sighing breathing (Kussmaul), acetone breath, dehydration and drowsiness. Glucose may be only moderately raised in euglycaemic ketoacidosis, especially with SGLT2 inhibitors or pregnancy.',
-        ar: 'الحماض الكيتوني السكري ثلاثي: فرط سكر وكيتونات وحماض استقلابي، ويُحفز غالباً بعدوى أو إغفال إنسولين أو تشخيص جديد. والعلامات: كثرة بول وعطش وتقيؤ وألم بطن وتنفس عميق متنهد (كوسماول) ورائحة أسيتون وجفاف ونعاس. وقد يكون السكر مرتفعاً بشكل متوسط في الحماض الكيتوني المتوازن السكر خاصة مع مثبطات SGLT2 أو الحمل.',
+        en: 'Diabetic ketoacidosis is a triad of hyperglycaemia, ketosis and metabolic acidosis, often triggered by infection, missed insulin or a new diagnosis. Signs: polyuria, thirst, vomiting, abdominal pain, deep sighing breathing (Kussmaul), acetone breath, dehydration and drowsiness. Glucose may be only moderately raised in euglycaemic ketoacidosis, especially with SGLT2 inhibitors or pregnancy. In the emergency department, you notice a patient with deep sighing breaths, acetone breath, and abdominal pain. You suspect diabetic ketoacidosis and immediately check their blood glucose, ketones, and electrolyte levels. You document your findings, escalate care to the medical team, and prepare for fluid resuscitation and insulin therapy.',
+        ar: 'الحماض الكيتوني السكري ثلاثي: فرط سكر وكيتونات وحماض استقلابي، ويُحفز غالباً بعدوى أو إغفال إنسولين أو تشخيص جديد. والعلامات: كثرة بول وعطش وتقيؤ وألم بطن وتنفس عميق متنهد (كوسماول) ورائحة أسيتون وجفاف ونعاس. وقد يكون السكر مرتفعاً بشكل متوسط في الحماض الكيتوني المتوازن السكر خاصة مع مثبطات SGLT2 أو الحمل. في قسم الطوارئ، تلاحظ مريضًا يعاني من تنفس عميق ومتقطع، ورائحة أسيتون في الفم، وألم في البطن. تشك في حدوث الحماض الكيتوني السكري وتتحقق فورًا من مستوى السكر في الدم والكيتونات والكهارل. توثق ملاحظاتك، وتصعد الرعاية إلى الفريق الطبي، وتستعد لبدء الإنعاش السوائلي والعلاج بالأنسولين.',
         kp: [
           'Triad: hyperglycaemia, ketosis, metabolic acidosis',
           'Triggers: infection, missed insulin, new diagnosis',
@@ -6077,8 +6077,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Treatment principles',
         tAr: 'مبادئ العلاج',
-        en: 'Fluid resuscitation with isotonic saline comes first, then a fixed-rate intravenous insulin infusion, with potassium replacement once the level is known. Add dextrose when glucose falls to around 12 to 15 mmol/L so the insulin can continue clearing ketones without causing hypoglycaemia. Treat the trigger. Monitor potassium, because insulin drives it into cells and hypokalaemia can cause fatal arrhythmia.',
-        ar: 'الإنعاش بالسوائل المتساوية الأسمولية أولاً ثم تسريب إنسولين وريدي بمعدل ثابت مع تعويض البوتاسيوم بعد معرفة مستواه. وأضف الدكستروز عندما يهبط السكر إلى نحو ١٢ إلى ١٥ ملمول/ل ليستمر الإنسولين في تصريف الكيتونات دون إحداث نقص سكر. وعالج المحفز. وراقب البوتاسيوم لأن الإنسولين يدفعه للخلايا ونقصه قد يسبب اضطراب نظم قاتلاً.',
+        en: 'Fluid resuscitation with isotonic saline comes first, then a fixed-rate intravenous insulin infusion, with potassium replacement once the level is known. Add dextrose when glucose falls to around 12 to 15 mmol/L so the insulin can continue clearing ketones without causing hypoglycaemia. Treat the trigger. Monitor potassium, because insulin drives it into cells and hypokalaemia can cause fatal arrhythmia. On your shift, a patient with suspected DKA receives isotonic saline and intravenous insulin. You monitor their potassium level closely and notice it dropping. You administer prescribed potassium replacement, add prescribed dextrose to the fluid as glucose falls, and continue to observe for signs of hypokalaemia or hypoglycaemia.',
+        ar: 'الإنعاش بالسوائل المتساوية الأسمولية أولاً ثم تسريب إنسولين وريدي بمعدل ثابت مع تعويض البوتاسيوم بعد معرفة مستواه. وأضف الدكستروز عندما يهبط السكر إلى نحو ١٢ إلى ١٥ ملمول/ل ليستمر الإنسولين في تصريف الكيتونات دون إحداث نقص سكر. وعالج المحفز. وراقب البوتاسيوم لأن الإنسولين يدفعه للخلايا ونقصه قد يسبب اضطراب نظم قاتلاً. أثناء مناوبتك، يتلقى مريض يشتبه في حماضه الكيتوني السكري محلولاً ملحياً متساوي التوتر وأنسوليناً وريدياً. تراقب مستوى البوتاسيوم لديه عن كثب وتلاحظ انخفاضه. تعطي تعويض البوتاسيوم الموصوف، وتضيف الدكستروز الموصوف إلى المحلول عند انخفاض السكر، وتستمر في مراقبة علامات نقص البوتاسيوم أو انخفاض السكر في الدم.',
         kp: [
           'Fluids first, then fixed-rate IV insulin, replace potassium',
           'Add dextrose at 12 to 15 mmol/L so insulin continues',
@@ -6093,8 +6093,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Hypoglycaemia',
         tAr: 'نقص السكر',
-        en: 'Hypoglycaemia is glucose below 4 mmol/L, or symptomatic low glucose. Signs: sweating, tremor, hunger, palpitations, confusion, aggression, seizures and coma. Treat immediately: 15 to 20 g of fast-acting carbohydrate if the patient can swallow, or intravenous glucose or intramuscular glucagon if not. Recheck after 10 to 15 minutes and repeat until above 4, then give a longer-acting carbohydrate.',
-        ar: 'نقص السكر هو سكر أقل من ٤ ملمول/ل أو سكر منخفض عرضي. والعلامات: تعرق ورجفة وجوع وخفقان وتشوش وعدوانية واختلاج وغيبوبة. وعالج فوراً: ١٥ إلى ٢٠ غ كربوهيدرات سريعة إن استطاع البلع أو سكر وريدياً أو غلوكاغون عضلياً إن لم يستطع. وأعد الفحص بعد ١٠ إلى ١٥ دقيقة وكرر حتى يتجاوز ٤ ثم أعطِ كربوهيدرات أطول مفعولاً.',
+        en: 'Hypoglycaemia is glucose below 4 mmol/L, or symptomatic low glucose. Signs: sweating, tremor, hunger, palpitations, confusion, aggression, seizures and coma. Treat immediately: 15 to 20 g of fast-acting carbohydrate if the patient can swallow, or intravenous glucose or intramuscular glucagon if not. Recheck after 10 to 15 minutes and repeat until above 4, then give a longer-acting carbohydrate. At the bedside, a confused and sweaty patient is unable to swallow safely. You suspect hypoglycaemia, check the blood glucose and call for help, then give prescribed intravenous glucose. You recheck the level and consciousness, offer longer-acting carbohydrate only once swallowing is safe, and document the episode and response.',
+        ar: 'نقص السكر هو سكر أقل من ٤ ملمول/ل أو سكر منخفض عرضي. والعلامات: تعرق ورجفة وجوع وخفقان وتشوش وعدوانية واختلاج وغيبوبة. وعالج فوراً: ١٥ إلى ٢٠ غ كربوهيدرات سريعة إن استطاع البلع أو سكر وريدياً أو غلوكاغون عضلياً إن لم يستطع. وأعد الفحص بعد ١٠ إلى ١٥ دقيقة وكرر حتى يتجاوز ٤ ثم أعطِ كربوهيدرات أطول مفعولاً. بجانب السرير، مريض مرتبك ومتعرق وغير قادر على البلع بأمان. تشتبه في نقص سكر الدم، وتفحص سكر الدم وتطلب المساعدة، ثم تعطي الجلوكوز الوريدي الموصوف. تعيد فحص المستوى والوعي، ولا تقدم كربوهيدرات طويلة المفعول إلا بعد أن يصبح البلع آمناً، وتوثق الحادثة والاستجابة.',
         kp: [
           'Below 4 mmol/L or symptomatic',
           '15 to 20 g fast carbohydrate if swallowing, IV glucose or IM glucagon if not',
@@ -6109,8 +6109,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Nursing vigilance',
         tAr: 'اليقظة التمريضية',
-        en: 'In DKA, monitor hourly glucose, ketones, potassium, fluid balance, conscious level and respiratory pattern. Watch for cerebral oedema in children and young adults, which presents with headache, falling consciousness and bradycardia during treatment. Do not correct glucose too fast. After recovery, find out why it happened: missed insulin, cost, illness, needle anxiety, or a faulty device, and address the cause.',
-        ar: 'في الحماض الكيتوني راقب كل ساعة السكر والكيتونات والبوتاسيوم وتوازن السوائل ومستوى الوعي ونمط التنفس. وراقب الوذمة الدماغية عند الأطفال والشباب التي تظهر بصداع وهبوط وعي وبطء قلب أثناء العلاج. ولا تصحح السكر بسرعة مفرطة. وبعد التعافي اكتشف السبب: إغفال إنسولين أو تكلفة أو مرض أو رهبة إبر أو جهاز معطل، وعالجه.',
+        en: 'In DKA, monitor hourly glucose, ketones, potassium, fluid balance, conscious level and respiratory pattern. Watch for cerebral oedema in children and young adults, which presents with headache, falling consciousness and bradycardia during treatment. Do not correct glucose too fast. After recovery, find out why it happened: missed insulin, cost, illness, needle anxiety, or a faulty device, and address the cause. In the critical care unit, a young adult with DKA develops a headache and becomes less responsive during treatment. You suspect cerebral oedema and immediately notify the medical team. You seek urgent prescribed changes rather than adjusting treatment alone, monitor their respiratory pattern and conscious level closely, and document all changes in their condition.',
+        ar: 'في الحماض الكيتوني راقب كل ساعة السكر والكيتونات والبوتاسيوم وتوازن السوائل ومستوى الوعي ونمط التنفس. وراقب الوذمة الدماغية عند الأطفال والشباب التي تظهر بصداع وهبوط وعي وبطء قلب أثناء العلاج. ولا تصحح السكر بسرعة مفرطة. وبعد التعافي اكتشف السبب: إغفال إنسولين أو تكلفة أو مرض أو رهبة إبر أو جهاز معطل، وعالجه. في وحدة العناية المركزة، يصاب مريض شاب بالحماض الكيتوني السكري بصداع ويصبح أقل استجابة أثناء العلاج. تشك في حدوث وذمة دماغية وتبلغ الفريق الطبي على الفور. تطلب تغييرات موصوفة عاجلة بدل تعديل العلاج منفرداً، وتراقب نمط التنفس ومستوى الوعي عن كثب، وتوثق جميع التغيرات في حالته.',
         kp: [
           'Hourly glucose, ketones, potassium, balance, consciousness, breathing',
           'Cerebral oedema: headache, falling consciousness, bradycardia',
@@ -6244,8 +6244,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Definition and why it is urgent',
         tAr: 'التعريف ولماذا هو عاجل',
-        en: 'Status epilepticus is a continuous seizure lasting 5 minutes or more, or repeated seizures without recovery between them. Prolonged seizure activity causes hypoxia, hyperthermia, acidosis, rhabdomyolysis and neuronal injury, and the longer it continues the harder it is to stop. Treat at 5 minutes; do not wait to see whether it stops on its own.',
-        ar: 'حالة الصرع المستمر اختلاج متواصل ٥ دقائق أو أكثر أو اختلاجات متكررة دون استعادة الوعي بينها. والنشاط المطول يسبب نقص أكسجين وارتفاع حرارة وحماضاً وانحلال عضلي وإصابة عصبية، وكلما طال صعب إيقافه. عالج عند ٥ دقائق ولا تنتظر لترى إن كان يتوقف وحده.',
+        en: 'Status epilepticus is a continuous seizure lasting 5 minutes or more, or repeated seizures without recovery between them. Prolonged seizure activity causes hypoxia, hyperthermia, acidosis, rhabdomyolysis and neuronal injury, and the longer it continues the harder it is to stop. Treat at 5 minutes; do not wait to see whether it stops on its own. In the emergency department, you notice a patient experiencing continuous jerking movements for over five minutes, with no signs of stopping. You immediately activate the emergency response, ensuring airway patency and administering oxygen. After the initial treatment, you recheck the patient’s vital signs, monitor for further seizures, and document the duration and characteristics of the episode for handover.',
+        ar: 'حالة الصرع المستمر اختلاج متواصل ٥ دقائق أو أكثر أو اختلاجات متكررة دون استعادة الوعي بينها. والنشاط المطول يسبب نقص أكسجين وارتفاع حرارة وحماضاً وانحلال عضلي وإصابة عصبية، وكلما طال صعب إيقافه. عالج عند ٥ دقائق ولا تنتظر لترى إن كان يتوقف وحده. في قسم الطوارئ، تلاحظ مريضًا يعاني من حركات تشنجية مستمرة لأكثر من خمس دقائق دون توقف. تقوم على الفور بتفعيل الاستجابة الطارئة، مع ضمان نفاذية المجرى الهوائي وتقديم الأكسجين. بعد العلاج الأولي، تعيد فحص العلامات الحيوية للمريض، وتراقب حدوث نوبات أخرى، وتوثق مدة وخصائص النوبة لتسليم الحالة.',
         kp: [
           'Five minutes of continuous seizure, or repeated without recovery',
           'Causes hypoxia, hyperthermia, acidosis, rhabdomyolysis, neuronal injury',
@@ -6260,8 +6260,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The treatment ladder',
         tAr: 'سلم العلاج',
-        en: 'Airway, oxygen, monitoring, IV access and glucose first. First line: a benzodiazepine, such as intravenous lorazepam or intramuscular midazolam, repeated once after 5 to 10 minutes if needed. Second line: an antiepileptic load such as levetiracetam, phenytoin or valproate. Third line: anaesthesia and intubation in critical care. Never give flumazenil to a patient with seizures.',
-        ar: 'المجرى والأكسجين والمراقبة والوصول الوريدي والسكر أولاً. الخط الأول: بنزوديازيبين مثل لورازيبام وريدياً أو ميدازولام عضلياً ويكرر مرة بعد ٥ إلى ١٠ دقائق عند الحاجة. والخط الثاني: تحميل مضاد اختلاج كليفيتيراسيتام أو فينيتوين أو فالبروات. والخط الثالث: تخدير وتنبيب في الرعاية الحرجة. ولا تعطِ فلومازينيل لمريض باختلاج.',
+        en: 'Airway, oxygen, monitoring, IV access and glucose first. First line: a benzodiazepine, such as intravenous lorazepam or intramuscular midazolam, repeated once after 5 to 10 minutes if needed. Second line: an antiepileptic load such as levetiracetam, phenytoin or valproate. Third line: anaesthesia and intubation in critical care. Never give flumazenil to a patient with seizures. On your shift, a patient with a history of epilepsy begins seizing, and you protect the airway, give oxygen and monitoring, check glucose, secure intravenous access and give prescribed intravenous lorazepam. After five minutes, the seizure persists, so you give a second dose as prescribed. You then prepare for second-line treatment, monitoring the patient closely and escalating care to critical care if needed.',
+        ar: 'المجرى والأكسجين والمراقبة والوصول الوريدي والسكر أولاً. الخط الأول: بنزوديازيبين مثل لورازيبام وريدياً أو ميدازولام عضلياً ويكرر مرة بعد ٥ إلى ١٠ دقائق عند الحاجة. والخط الثاني: تحميل مضاد اختلاج كليفيتيراسيتام أو فينيتوين أو فالبروات. والخط الثالث: تخدير وتنبيب في الرعاية الحرجة. ولا تعطِ فلومازينيل لمريض باختلاج. أثناء مناوبتك، يبدأ مريض لديه تاريخ من الصرع في التشنج،  فتحمي مجرى الهواء، وتعطي الأكسجين والمراقبة، وتفحص السكر، وتؤمن منفذاً وريدياً وتعطي اللورازيبام الوريدي الموصوف. بعد خمس دقائق، تستمر النوبة، فتعطي جرعة ثانية حسب الوصفة. ثم تستعد للعلاج من الخط الثاني، وتراقب المريض عن كثب وتصعد الرعاية إلى العناية المركزة إذا لزم الأمر.',
         kp: [
           'ABCDE, oxygen, IV access, glucose',
           'First line benzodiazepine, repeated once; second line antiepileptic load',
@@ -6276,8 +6276,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Protecting the patient during a seizure',
         tAr: 'حماية المريض أثناء الاختلاج',
-        en: 'Do not restrain the limbs and never put anything in the mouth. Protect the head, loosen tight clothing, turn to the side once movements stop, suction if secretions threaten the airway, and time the seizure. Note what the movements looked like and which side started, because this information helps identify the focus. Stay with the patient and keep the bed low with rails padded.',
-        ar: 'لا تقيد الأطراف ولا تضع شيئاً في الفم أبداً. واحمِ الرأس وأرخِ الملابس الضيقة وقلّب على الجانب بعد توقف الحركات واشفط إن هددت الإفرازات المجرى وسجّل مدة الاختلاج. ولاحظ شكل الحركات وأي جهة بدأت، فهذه المعلومة تساعد في تحديد البؤرة. وابقَ مع المريض وأبقِ السرير منخفضاً وحواجزه مبطنة.',
+        en: 'Do not restrain the limbs and never put anything in the mouth. Protect the head, loosen tight clothing, turn to the side once movements stop, suction if secretions threaten the airway, and time the seizure. Note what the movements looked like and which side started, because this information helps identify the focus. Stay with the patient and keep the bed low with rails padded. At the bedside, you observe a patient in the midst of a seizure, their limbs shaking uncontrollably. You ensure the head is protected, loosen tight clothing, and turn the patient to their side once movements cease. You suction only if secretions threaten the airway and never put anything in the mouth, and you time the seizure, and document the type and onset of movements for further assessment.',
+        ar: 'لا تقيد الأطراف ولا تضع شيئاً في الفم أبداً. واحمِ الرأس وأرخِ الملابس الضيقة وقلّب على الجانب بعد توقف الحركات واشفط إن هددت الإفرازات المجرى وسجّل مدة الاختلاج. ولاحظ شكل الحركات وأي جهة بدأت، فهذه المعلومة تساعد في تحديد البؤرة. وابقَ مع المريض وأبقِ السرير منخفضاً وحواجزه مبطنة. بجانب السرير، تلاحظ مريضًا في وسط نوبة صرع، وأطرافه تهتز بشكل لا يمكن السيطرة عليه. تتأكد من حماية الرأس، وتخفف الملابس الضيقة، وتقلب المريض على جانبه بمجرد توقف الحركات. لا تشفط إلا إذا هددت الإفرازات مجرى الهواء ولا تضع شيئاً في الفم أبداً، وتحسب مدة النوبة، وتوثق نوع وبداية الحركات لمزيد من التقييم.',
         kp: [
           'No restraint, nothing in the mouth',
           'Protect the head, side position after, suction, time it',
@@ -6292,8 +6292,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Finding the cause and aftercare',
         tAr: 'إيجاد السبب والرعاية اللاحقة',
-        en: 'Look for the cause: hypoglycaemia, hyponatraemia, infection, alcohol withdrawal, a missed dose of antiepileptic, head injury, stroke or eclampsia. Check glucose at once and consider magnesium in pregnancy. After control, monitor for recurrence, watch for aspiration and injury, and document a full description. Address the trigger and review adherence before discharge, since most episodes are preventable.',
-        ar: 'ابحث عن السبب: نقص سكر أو نقص صوديوم أو عدوى أو انسحاب كحول أو جرعة فائتة من مضاد الاختلاج أو إصابة رأس أو سكتة أو ارتزاق حمل. افحص السكر فوراً واعتبر المغنيزيوم في الحمل. وبعد السيطرة راقب التكرار والشفط والإصابة ووثّق وصفاً كاملاً. وعالج المحفز وراجع الالتزام قبل الخروج، فمعظم الحالات قابلة للمنع.',
+        en: 'Look for the cause: hypoglycaemia, hyponatraemia, infection, alcohol withdrawal, a missed dose of antiepileptic, head injury, stroke or eclampsia. Check glucose at once and consider magnesium in pregnancy. After control, monitor for recurrence, watch for aspiration and injury, and document a full description. Address the trigger and review adherence before discharge, since most episodes are preventable. In the critical care unit, a post-seizure patient shows signs of possible aspiration pneumonia. You check glucose and prescribed blood tests for causes such as hyponatraemia, and give antibiotics only if prescribed for suspected aspiration, and monitor oxygen saturation. After stabilisation, you review the patient’s antiepileptic adherence, address potential triggers, and document a detailed seizure description for ongoing management.',
+        ar: 'ابحث عن السبب: نقص سكر أو نقص صوديوم أو عدوى أو انسحاب كحول أو جرعة فائتة من مضاد الاختلاج أو إصابة رأس أو سكتة أو ارتزاق حمل. افحص السكر فوراً واعتبر المغنيزيوم في الحمل. وبعد السيطرة راقب التكرار والشفط والإصابة ووثّق وصفاً كاملاً. وعالج المحفز وراجع الالتزام قبل الخروج، فمعظم الحالات قابلة للمنع. في وحدة العناية المركزة، يظهر مريض بعد النوبة علامات التهاب رئوي محتمل بسبب الشفط. تفحص السكر والتحاليل الموصوفة لأسباب مثل نقص صوديوم الدم، ولا تعطي المضادات الحيوية إلا إذا وُصفت لاشتباه الشفط، وتراقب تشبع الأكسجين. بعد الاستقرار، تراجع التزام المريض بمضادات الصرع، وتعالج المسببات المحتملة، وتوثق وصفاً مفصلاً للنوبة للتدبير المستمر.',
         kp: [
           'Causes: hypoglycaemia, hyponatraemia, infection, withdrawal, missed dose, head injury',
           'Check glucose immediately; magnesium in eclampsia',
@@ -6427,8 +6427,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Recognition',
         tAr: 'التعرف',
-        en: 'Acute kidney injury is a rise in creatinine or a fall in urine output over hours to days. Use the KDIGO stages: stage 1 is a creatinine rise of 26 micromol/L or urine below 0.5 mL per kg per hour for 6 hours; stages 2 and 3 worsen from there. In critical care, oliguria is often the first sign, so hourly urine measurement is the key observation.',
-        ar: 'الإصابة الكلوية الحادة ارتفاع الكرياتينين أو هبوط إدرار البول خلال ساعات إلى أيام. واستخدم مراحل KDIGO: المرحلة الأولى ارتفاع كرياتينين ٢٦ ميكرومول/ل أو إدرار أقل من ٠٫٥ مل/كغ/ساعة لست ساعات، والثانية والثالثة تتفاقم. وفي الرعاية الحرجة قلة البول غالباً أول علامة فقياس الإدرار كل ساعة هو المراقبة الأساسية.',
+        en: 'Acute kidney injury is a rise in creatinine or a fall in urine output over hours to days. Use the KDIGO stages: stage 1 is a creatinine rise of 26 micromol/L or urine below 0.5 mL per kg per hour for 6 hours; stages 2 and 3 worsen from there. In critical care, oliguria is often the first sign, so hourly urine measurement is the key observation. In the critical care unit, you notice a patient whose urine output has fallen and stayed low, raising suspicion of acute kidney injury. You start hourly urine measurements, check the catheter and fluid balance, and notify the medical team. You recheck perfusion and observations, escalate if oliguria persists, and document the trend clearly.',
+        ar: 'الإصابة الكلوية الحادة ارتفاع الكرياتينين أو هبوط إدرار البول خلال ساعات إلى أيام. واستخدم مراحل KDIGO: المرحلة الأولى ارتفاع كرياتينين ٢٦ ميكرومول/ل أو إدرار أقل من ٠٫٥ مل/كغ/ساعة لست ساعات، والثانية والثالثة تتفاقم. وفي الرعاية الحرجة قلة البول غالباً أول علامة فقياس الإدرار كل ساعة هو المراقبة الأساسية. في وحدة العناية المركزة، تلاحظ مريضاً انخفض إدراره البولي وبقي منخفضاً، مما يثير الاشتباه في إصابة كلوية حادة. تبدأ قياس البول كل ساعة، وتفحص القسطرة وتوازن السوائل، وتبلغ الفريق الطبي. تعيد فحص الإرواء والملاحظات، وتصعّد الحالة إن استمر قلة البول، وتوثق الاتجاه بوضوح.',
         kp: [
           'Rising creatinine or falling urine output over hours to days',
           'KDIGO staging from creatinine rise or urine output',
@@ -6443,8 +6443,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Types and causes',
         tAr: 'الأنواع والأسباب',
-        en: 'Prerenal: poor perfusion from hypovolaemia, sepsis, heart failure or drugs such as NSAIDs and ACE inhibitors. Intrinsic: tubular injury from ischaemia, nephrotoxins such as contrast, aminoglycosides or myoglobin. Postrenal: obstruction from a blocked catheter, enlarged prostate or stone. Always check the catheter first in a suddenly oliguric patient.',
-        ar: 'قبل كلوية: إرواء ضعيف من نقص حجم أو إنتان أو فشل قلب أو أدوية كال NSAIDs ومثبطات ACE. وكلوية المنشأ: إصابة نبيب من إقفار أو سموم كلوية كالصبغة والأمينوغليكوزيدات والميوغلوبين. وبعد كلوية: انسداد من قسطرة مسدودة أو تضخم بروستات أو حصاة. وافحص القسطرة أولاً دائماً في مريض قليل البول فجأة.',
+        en: 'Prerenal: poor perfusion from hypovolaemia, sepsis, heart failure or drugs such as NSAIDs and ACE inhibitors. Intrinsic: tubular injury from ischaemia, nephrotoxins such as contrast, aminoglycosides or myoglobin. Postrenal: obstruction from a blocked catheter, enlarged prostate or stone. Always check the catheter first in a suddenly oliguric patient. On your shift, a patient becomes suddenly oliguric, and you check the catheter first, finding it blocked. You check for kinks and flush or replace it only as policy or prescription allows, escalating for postrenal causes. You recheck urine output, monitor for obstruction, and document the intervention and response.',
+        ar: 'قبل كلوية: إرواء ضعيف من نقص حجم أو إنتان أو فشل قلب أو أدوية كال NSAIDs ومثبطات ACE. وكلوية المنشأ: إصابة نبيب من إقفار أو سموم كلوية كالصبغة والأمينوغليكوزيدات والميوغلوبين. وبعد كلوية: انسداد من قسطرة مسدودة أو تضخم بروستات أو حصاة. وافحص القسطرة أولاً دائماً في مريض قليل البول فجأة. أثناء مناوبتك، يصبح المريض فجأة قليل البول، فتتحقق من القسطرة أولاً وتجدها مسدودة. تتحقق من الانثناء ولا تغسل أو تستبدل إلا كما تسمح السياسة أو الوصفة، وتصعّد للبحث عن أسباب ما بعد الكلية. تعيد فحص إدرار البول، وتراقب علامات الانسداد، وتوثق التدخل والاستجابة.',
         kp: [
           'Prerenal: hypoperfusion, sepsis, heart failure, drugs',
           'Intrinsic: ischaemia, contrast, aminoglycosides, myoglobin',
@@ -6459,8 +6459,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Management principles',
         tAr: 'مبادئ التدبير',
-        en: 'Treat the cause: restore perfusion with fluids or vasopressors, stop nephrotoxins, relieve obstruction. Monitor fluid balance carefully, weigh daily, and record input and output precisely. Adjust drug doses for renal function. Manage hyperkalaemia urgently if the ECG changes appear. Dialysis is considered for refractory acidosis, hyperkalaemia, pulmonary oedema, uraemic complications or toxin removal.',
-        ar: 'عالج السبب: استعد الإرواء بالسوائل أو الرافعات وأوقف السموم الكلوية وأزل الانسداد. وراقب توازن السوائل بدقة وزن يومياً وسجّل الداخل والخارج بدقة. وعدّل جرعات الأدوية لوظيفة الكلى. وعالج فرط البوتاسيوم عاجلاً إن ظهرت تغيرات التخطيط. ويُنظر للغسيل في الحماض المقاوم أو فرط البوتاسيوم أو الوذمة الرئوية أو مضاعفات يوريمية أو إزالة سموم.',
+        en: 'Treat the cause: restore perfusion with fluids or vasopressors, stop nephrotoxins, relieve obstruction. Monitor fluid balance carefully, weigh daily, and record input and output precisely. Adjust drug doses for renal function. Manage hyperkalaemia urgently if the ECG changes appear. Dialysis is considered for refractory acidosis, hyperkalaemia, pulmonary oedema, uraemic complications or toxin removal. At the bedside, you manage a patient with possible prerenal acute kidney injury due to hypovolaemia. You administer prescribed fluids to restore perfusion and monitor their response closely. Recheck fluid balance, weigh the patient daily, and escalate if there’s no improvement in urine output.',
+        ar: 'عالج السبب: استعد الإرواء بالسوائل أو الرافعات وأوقف السموم الكلوية وأزل الانسداد. وراقب توازن السوائل بدقة وزن يومياً وسجّل الداخل والخارج بدقة. وعدّل جرعات الأدوية لوظيفة الكلى. وعالج فرط البوتاسيوم عاجلاً إن ظهرت تغيرات التخطيط. ويُنظر للغسيل في الحماض المقاوم أو فرط البوتاسيوم أو الوذمة الرئوية أو مضاعفات يوريمية أو إزالة سموم. بجانب السرير، تدير مريضًا يعاني من إصابة كلوية حادة محتملة ما قبل الكلية بسبب نقص حجم الدم. تعطي السوائل الموصوفة لاستعادة التروية وتراقب استجابته عن كثب. تعيد فحص توازن السوائل، وتزن المريض يومياً، وتصعّد الحالة إن لم يتحسن إدرار البول.',
         kp: [
           'Treat the cause: perfusion, stop nephrotoxins, relieve obstruction',
           'Accurate fluid balance, daily weight, dose adjustment',
@@ -6475,8 +6475,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Nursing priorities and complications',
         tAr: 'أولويات التمريض والمضاعفات',
-        en: 'Watch for hyperkalaemia (peaked T waves, broad QRS, arrhythmia), fluid overload (crackles, rising weight, oedema), uraemic encephalopathy and bleeding from platelet dysfunction. Protect the kidneys: avoid unnecessary nephrotoxins, keep perfusion pressure, and do not give potassium-containing fluids. Explain each step, because patients find sudden dialysis frightening.',
-        ar: 'راقب فرط البوتاسيوم (موجات T مدببة وQRS عريض واضطراب نظم) وفرط التحميل (خراخر وزيادة وزن ووذمة) والاعتلال الدماغي اليوريمي والنزف من خلل الصفيحات. واحمِ الكلى: تجنب السموم الكلوية غير الضرورية وحافظ على ضغط الإرواء ولا تعطِ سوائل تحتوي بوتاسيوم. واشرح كل خطوة، فالمريض يخاف الغسيل المفاجئ.',
+        en: 'Watch for hyperkalaemia (peaked T waves, broad QRS, arrhythmia), fluid overload (crackles, rising weight, oedema), uraemic encephalopathy and bleeding from platelet dysfunction. Protect the kidneys: avoid unnecessary nephrotoxins, keep perfusion pressure, and do not give potassium-containing fluids. Explain each step, because patients find sudden dialysis frightening. In the emergency department, you observe a patient with acute kidney injury and suspected hyperkalaemia, with peaked T waves on the ECG. You start continuous cardiac monitoring, escalate urgently, give prescribed treatment and prepare for specialist review about possible dialysis. You recheck the ECG, urine output and observations, and document the response.',
+        ar: 'راقب فرط البوتاسيوم (موجات T مدببة وQRS عريض واضطراب نظم) وفرط التحميل (خراخر وزيادة وزن ووذمة) والاعتلال الدماغي اليوريمي والنزف من خلل الصفيحات. واحمِ الكلى: تجنب السموم الكلوية غير الضرورية وحافظ على ضغط الإرواء ولا تعطِ سوائل تحتوي بوتاسيوم. واشرح كل خطوة، فالمريض يخاف الغسيل المفاجئ. في قسم الطوارئ، تلاحظ مريضاً بإصابة كلوية حادة واشتباه فرط بوتاسيوم الدم، مع موجات T مدببة في تخطيط القلب. تبدأ مراقبة قلب مستمرة، وتصعّد الحالة عاجلاً، وتعطي العلاج الموصوف وتستعد لمراجعة تخصصية حول احتمال الغسيل الكلوي. تعيد فحص التخطيط وإدرار البول والملاحظات، وتوثق الاستجابة.',
         kp: [
           'Hyperkalaemia, fluid overload, uraemic encephalopathy, bleeding',
           'Avoid nephrotoxins; maintain perfusion pressure; no potassium-containing fluids',
@@ -6577,8 +6577,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Stay unchanged', 'Be adjusted to renal function', 'Be doubled', 'Be given only orally'],
         oAr: ['تبقى دون تغيير', 'تُعدل حسب وظيفة الكلى', 'تُضاعف', 'تُعطى فموياً فقط'],
         c: 1,
-        e: 'Reduced clearance causes accumulation and toxicity.',
-        eAr: 'انخفاض التصفية يسبب تراكم الأدوية وسميتها في القصور الكلوي.',
+        e: 'Reduced clearance causes accumulation and toxicity. Every prescribed drug should be reviewed against current renal function, and doses revisited as kidney function changes during the illness.',
+        eAr: 'انخفاض التصفية يسبب تراكم الأدوية وسميتها في القصور الكلوي. ويجب مراجعة كل دواء موصوف مقابل وظيفة الكلى الحالية، وإعادة النظر في الجرعات مع تغير وظيفة الكلى أثناء المرض.',
       },
       {
         q: 'Which patient needs immediate escalation for possible kidney injury?',
@@ -6610,8 +6610,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What delirium is',
         tAr: 'ما هو الهذيان',
-        en: 'Delirium is an acute fluctuating disturbance of attention and awareness, with altered cognition or perception. It develops over hours to days and is not explained by a pre-existing dementia. Hyperactive delirium is obvious: agitation, pulling at lines, hallucinations. Hypoactive delirium is quiet and missed: withdrawal, flat affect, slowed speech. The quiet type is more common and has worse outcomes.',
-        ar: 'الهذيان اضطراب حاد متقلب في الانتباه والوعي مع تغير في الإدراك أو الحس. ويتطور خلال ساعات إلى أيام ولا يفسره خرف سابق. والهذيان مفرط النشاط واضح: هياج وشد الخطوط وهلاوس. وناقص النشاط هادئ ويُغفل: انسحاب ووجه خالٍ وكلام بطيء. والنوع الهادئ أكثر شيوعاً وأسوأ نتائج.',
+        en: 'Delirium is an acute fluctuating disturbance of attention and awareness, with altered cognition or perception. It develops over hours to days and is not explained by a pre-existing dementia. Hyperactive delirium is obvious: agitation, pulling at lines, hallucinations. Hypoactive delirium is quiet and missed: withdrawal, flat affect, slowed speech. The quiet type is more common and has worse outcomes. In the critical care unit, you notice a patient who was calm earlier is now agitated, pulling at their intravenous lines and responding to unseen stimuli, suggesting possible hyperactive delirium. You immediately reassure the patient, check for pain or discomfort, and notify the medical team for further assessment. Recheck the patient’s vital signs, document the observed changes, and ensure a family member is present to provide familiar support.',
+        ar: 'الهذيان اضطراب حاد متقلب في الانتباه والوعي مع تغير في الإدراك أو الحس. ويتطور خلال ساعات إلى أيام ولا يفسره خرف سابق. والهذيان مفرط النشاط واضح: هياج وشد الخطوط وهلاوس. وناقص النشاط هادئ ويُغفل: انسحاب ووجه خالٍ وكلام بطيء. والنوع الهادئ أكثر شيوعاً وأسوأ نتائج. في وحدة العناية المركزة، تلاحظ أن المريض الذي كان هادئًا في وقت سابق أصبح الآن مضطربًا، يسحب خطوطه الوريدية ويستجيب لمحفزات غير مرئية، مما يشير إلى احتمال هذيان مفرط النشاط. تطمئن فوراً المريض، وتتحقق من وجود ألم أو عدم راحة، وتبلغ الفريق الطبي لإجراء تقييم إضافي. تعيد فحص العلامات الحيوية للمريض، وتوثق التغيرات الملحوظة، وتتأكد من وجود أحد أفراد الأسرة لتقديم الدعم المألوف.',
         kp: [
           'Acute fluctuating inattention with altered cognition',
           'Hyperactive: agitation, hallucinations',
@@ -6626,8 +6626,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Causes and prevention',
         tAr: 'الأسباب والوقاية',
-        en: 'Look for the causes: pain, sepsis, hypoxia, hypotension, hypoglycaemia, constipation, urinary retention, sleep deprivation, unfamiliar environment, sensory impairment, immobility, and drugs with anticholinergic or sedative effects. Non-drug prevention works: orientation cues, glasses and hearing aids, daylight, sleep hygiene, early mobilisation, family presence, hydration and bowel care.',
-        ar: 'ابحث عن الأسباب: ألم وإنتان ونقص أكسجين وهبوط ضغط ونقص سكر وإمساك واحتباس بول وحرمان نوم وبيئة غير مألوفة وإعاقة حسية وعدم حركة وأدوية مضادة للكولين أو مهدئة. والوقاية غير الدوائية تعمل: علامات توجيه ونظارات ومعينات سمع وضوء نهاري ونظافة نوم وتحريك مبكر وحضور الأسرة وترطيب ورعاية أمعاء.',
+        en: 'Look for the causes: pain, sepsis, hypoxia, hypotension, hypoglycaemia, constipation, urinary retention, sleep deprivation, unfamiliar environment, sensory impairment, immobility, and drugs with anticholinergic or sedative effects. Non-drug prevention works: orientation cues, glasses and hearing aids, daylight, sleep hygiene, early mobilisation, family presence, hydration and bowel care. On your shift, you observe an elderly patient who is unusually quiet, with slowed speech and minimal interaction, possibly indicating hypoactive delirium. You assess for underlying causes like constipation or urinary retention, ensure the room is well-lit and familiar items are visible, and encourage family visits. Recheck the patient’s hydration status, document the findings, and escalate concerns to the team for further management.',
+        ar: 'ابحث عن الأسباب: ألم وإنتان ونقص أكسجين وهبوط ضغط ونقص سكر وإمساك واحتباس بول وحرمان نوم وبيئة غير مألوفة وإعاقة حسية وعدم حركة وأدوية مضادة للكولين أو مهدئة. والوقاية غير الدوائية تعمل: علامات توجيه ونظارات ومعينات سمع وضوء نهاري ونظافة نوم وتحريك مبكر وحضور الأسرة وترطيب ورعاية أمعاء. أثناء مناوبتك، تلاحظ مريضًا مسنًا غير معتاد على الهدوء، مع تباطؤ في الكلام وتفاعل ضئيل، مما قد يشير إلى هذيان ناقص النشاط. تقيّم الأسباب الكامنة مثل الإمساك أو احتباس البول، وتتأكد من أن الغرفة مضاءة جيدًا والأشياء المألوفة مرئية، وشجع الزيارات العائلية. تعيد فحص حالة ترطيب المريض، وتوثق الموجودات، وتصعّد المخاوف إلى الفريق لمزيد من التدبير.',
         kp: [
           'Pain, sepsis, hypoxia, retention, constipation, sleep, drugs',
           'Non-drug prevention: orientation, senses, daylight, sleep, mobility, family',
@@ -6642,8 +6642,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Assessment',
         tAr: 'التقييم',
-        en: 'Use a validated tool such as the Confusion Assessment Method for the ICU, and assess every shift because delirium fluctuates. A positive screen needs four features: acute onset or fluctuation, inattention, disorganised thinking, and altered consciousness. Document the type, and reassess after any intervention. Ask the family whether this is new, because baseline cognition matters.',
-        ar: 'استخدم أداة معتمدة مثل CAM-ICU وقيّم كل وردية لأن الهذيان متقلب. والفحص الموجب يحتاج أربع سمات: بدء حاد أو تقلب ونقص انتباه وتفكير غير منظم وتغير وعي. ووثّق النوع وأعد التقييم بعد أي تدخل. واسأل الأسرة إن كان هذا جديداً، فالإدراك الأساسي مهم.',
+        en: 'Use a validated tool such as the Confusion Assessment Method for the ICU, and assess every shift because delirium fluctuates. A positive screen needs four features: acute onset or fluctuation, inattention, disorganised thinking, and altered consciousness. Document the type, and reassess after any intervention. Ask the family whether this is new, because baseline cognition matters. During handover, you learn a post-operative patient has been inattentive and disorganised in their speech since morning, raising suspicion of delirium. You use the Confusion Assessment Method for the ICU to screen the patient, noting acute fluctuation and altered consciousness. Document the type of delirium, involve the family to understand baseline cognition, and reassess after administering prescribed analgesia.',
+        ar: 'استخدم أداة معتمدة مثل CAM-ICU وقيّم كل وردية لأن الهذيان متقلب. والفحص الموجب يحتاج أربع سمات: بدء حاد أو تقلب ونقص انتباه وتفكير غير منظم وتغير وعي. ووثّق النوع وأعد التقييم بعد أي تدخل. واسأل الأسرة إن كان هذا جديداً، فالإدراك الأساسي مهم. أثناء التسليم، تعلم أن مريضًا بعد العملية الجراحية كان غير منتبه وغير منظم في كلامه منذ الصباح، مما يثير الاشتباه في الهذيان. تستخدم طريقة تقييم الارتباك لوحدة العناية المركزة لفحص المريض، مع ملاحظة التقلب الحاد وتغير الوعي. توثق نوع الهذيان، وتشرك العائلة لفهم الإدراك الأساسي، وتعيد التقييم بعد إعطاء المسكنات الموصوفة.',
         kp: [
           'Use CAM-ICU and screen every shift',
           'Positive: acute or fluctuating, inattention, disorganised thinking, altered consciousness',
@@ -6658,8 +6658,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Management and safety',
         tAr: 'التدبير والسلامة',
-        en: 'Treat pain, hypoxia, infection and retention first. Reduce unnecessary lines, catheters and restraints, which worsen agitation and injury. Antipsychotics are used cautiously and for severe distress or danger, not routinely, and they do not treat the cause. Keep the patient safe: bed low, rails padded, close observation, and involve the family. Delirium prolongs ventilation and stay and raises mortality, so prevention is treatment.',
-        ar: 'عالج الألم ونقص الأكسجين والعدوى والاحتباس أولاً. وقلل الخطوط والقساطر والتقييد غير الضروري فهي تسوء الهياج والإصابة. وتُستخدم مضادات الذهان بحذر وللضيق الشديد أو الخطر لا روتينياً وهي لا تعالج السبب. وأبقِ المريض آمناً: سرير منخفض وحواجز مبطنة ومراقبة لصيقة وإشراك الأسرة. والهذيان يطيل التهوية والإقامة ويرفع الوفيات فالوقاية علاج.',
+        en: 'Treat pain, hypoxia, infection and retention first. Reduce unnecessary lines, catheters and restraints, which worsen agitation and injury. Antipsychotics are used cautiously and for severe distress or danger, not routinely, and they do not treat the cause. Keep the patient safe: bed low, rails padded, close observation, and involve the family. Delirium prolongs ventilation and stay and raises mortality, so prevention is treatment. At the bedside, a ventilated patient with suspected delirium becomes increasingly agitated, posing a risk of self-injury. You prioritise treating reversible causes like pain and hypoxia, and reduce environmental stimuli, lower the bed, secure lines and observe closely. After administering prescribed medication for severe distress, you closely observe the patient, involve the family in care, and document the response to intervention.',
+        ar: 'عالج الألم ونقص الأكسجين والعدوى والاحتباس أولاً. وقلل الخطوط والقساطر والتقييد غير الضروري فهي تسوء الهياج والإصابة. وتُستخدم مضادات الذهان بحذر وللضيق الشديد أو الخطر لا روتينياً وهي لا تعالج السبب. وأبقِ المريض آمناً: سرير منخفض وحواجز مبطنة ومراقبة لصيقة وإشراك الأسرة. والهذيان يطيل التهوية والإقامة ويرفع الوفيات فالوقاية علاج. عند سرير المريض، يصبح مريض موصول بجهاز التنفس ويعاني من هذيان مشتبه به مضطربًا بشكل متزايد، مما يشكل خطر الإصابة الذاتية. تعطي الأولوية لعلاج الأسباب القابلة للعكس مثل الألم ونقص الأكسجة، وتقلل المحفزات البيئية وتخفض السرير وتؤمن الخطوط وتراقب عن كثب. بعد إعطاء الدواء الموصوف للضيق الشديد، راقب المريض عن كثب، وأشرك العائلة في الرعاية، وثق الاستجابة للتدخل.',
         kp: [
           'Treat pain, hypoxia, infection, retention first',
           'Reduce lines, catheters and restraints',
@@ -6793,8 +6793,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Why lighter is better',
         tAr: 'لماذا الأفضل أخف',
-        en: 'Deep sedation prolongs ventilation, increases delirium, weakens muscles and lengthens stay. Current practice is light sedation with a target the patient can tolerate: calm, comfortable, rousable, and able to interact when spoken to. Use a validated sedation scale such as the Richmond Agitation-Sedation Scale, and a pain tool suited to the patient, including behavioural tools for those who cannot speak.',
-        ar: 'التهدئة العميقة تطيل التهوية وتزيد الهذيان وتضعف العضلات وتطيل الإقامة. والممارسة الحالية تهدئة خفيفة بهدف يتحمله المريض: هادئ مرتاح قابل للإيقاظ ويتفاعل عند مخاطبته. واستخدم مقياس تهدئة معتمداً كـ RASS وأداة ألم مناسبة للمريض بما فيها أدوات سلوكية لمن لا يتكلم.',
+        en: 'Deep sedation prolongs ventilation, increases delirium, weakens muscles and lengthens stay. Current practice is light sedation with a target the patient can tolerate: calm, comfortable, rousable, and able to interact when spoken to. Use a validated sedation scale such as the Richmond Agitation-Sedation Scale, and a pain tool suited to the patient, including behavioural tools for those who cannot speak. In the critical care unit, you notice a ventilated patient becoming increasingly agitated and pulling at lines. You first check pain, hypoxia, tube position and delirium causes, then give prescribed light sedation only if still needed, aiming for calm and rousable. You reassess sedation, comfort and safety, document the score and escalate persistent agitation.',
+        ar: 'التهدئة العميقة تطيل التهوية وتزيد الهذيان وتضعف العضلات وتطيل الإقامة. والممارسة الحالية تهدئة خفيفة بهدف يتحمله المريض: هادئ مرتاح قابل للإيقاظ ويتفاعل عند مخاطبته. واستخدم مقياس تهدئة معتمداً كـ RASS وأداة ألم مناسبة للمريض بما فيها أدوات سلوكية لمن لا يتكلم. في وحدة العناية المركزة، تلاحظ مريضاً على جهاز التنفس يزداد هياجه ويسحب الخطوط. تفحص أولاً الألم ونقص الأكسجة وموضع الأنبوب وأسباب الهذيان، ثم تعطي تهدئة خفيفة موصوفة فقط إن بقيت الحاجة، بهدف الهدوء وقابلية الإيقاظ. تعيد تقييم التهدئة والراحة والسلامة، وتوثق الدرجة وتصعّد الهياج المستمر.',
         kp: [
           'Deep sedation prolongs ventilation, delirium, weakness and stay',
           'Target: calm, comfortable, rousable, interactive',
@@ -6809,8 +6809,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Treat pain before sedation',
         tAr: 'عالج الألم قبل التهدئة',
-        en: 'Pain is the most common cause of agitation in intensive care. Assess it, treat it with multimodal analgesia (paracetamol, opioids, regional techniques), and reassess. Adding sedation to an unrelieved pain is chemical restraint, not comfort. Use the lowest effective opioid dose and monitor for respiratory depression and constipation.',
-        ar: 'الألم أشيع أسباب الهياج في العناية. قيّمه وعالجه بتسكين متعدد الوسائط (باراسيتامول وأفيونات وتقنيات موضعية) وأعد التقييم. وإضافة تهدئة لألم غير مسكن تقييد كيميائي لا راحة. واستخدم أقل جرعة أفيون فعالة وراقب الكبت التنفسي والإمساك.',
+        en: 'Pain is the most common cause of agitation in intensive care. Assess it, treat it with multimodal analgesia (paracetamol, opioids, regional techniques), and reassess. Adding sedation to an unrelieved pain is chemical restraint, not comfort. Use the lowest effective opioid dose and monitor for respiratory depression and constipation. On your shift, a patient in the intensive care unit exhibits signs of discomfort and tachypnoea, with behavioural signs of severe pain. You administer paracetamol and a low-dose opioid as prescribed, focusing on multimodal analgesia. Soon afterwards, you reassess the patient’s pain level, respiratory rate, and sedation status, ensuring comfort without oversedation.',
+        ar: 'الألم أشيع أسباب الهياج في العناية. قيّمه وعالجه بتسكين متعدد الوسائط (باراسيتامول وأفيونات وتقنيات موضعية) وأعد التقييم. وإضافة تهدئة لألم غير مسكن تقييد كيميائي لا راحة. واستخدم أقل جرعة أفيون فعالة وراقب الكبت التنفسي والإمساك. أثناء مناوبتك، يظهر مريض في وحدة العناية المركزة علامات عدم الارتياح والتسرع التنفسي، مع علامات سلوكية لألم شديد. تقوم بإعطاء الباراسيتامول وجرعة منخفضة من الأفيونيات حسب الوصفة الطبية، مع التركيز على تسكين الألم متعدد الوسائط. بعد ذلك بوقت قصير، تعيد تقييم مستوى الألم لدى المريض، ومعدل التنفس، وحالة التخدير، مع ضمان الراحة دون الإفراط في التخدير.',
         kp: [
           'Pain is the commonest cause of agitation',
           'Multimodal analgesia, then reassess',
@@ -6825,8 +6825,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Drugs and their risks',
         tAr: 'الأدوية ومخاطرها',
-        en: 'Propofol acts fast and clears fast but causes hypotension and, in high doses over time, propofol infusion syndrome with acidosis, rhabdomyolysis and arrhythmia. Midazolam accumulates, especially in renal impairment, and prolongs delirium. Dexmedetomidine gives cooperative sedation with less respiratory depression but causes bradycardia and hypotension. Opioids cause constipation, ileus and respiratory depression.',
-        ar: 'البروبوفول سريع البدء والزوال لكنه يسبب هبوط ضغط، وبجرعات عالية ومطولة يسبب متلازمة تسريب البروبوفول مع حماض وانحلال عضلي واضطراب نظم. والميدازولام يتراكم خاصة في القصور الكلوي ويطيل الهذيان. والديكسميديتوميدين يعطي تهدئة تعاونية بكبت تنفسي أقل لكنه يسبب بطء قلب وهبوط ضغط. والأفيونات تسبب إمساكاً وشللاً معوياً وكبتاً تنفسياً.',
+        en: 'Propofol acts fast and clears fast but causes hypotension and, in high doses over time, propofol infusion syndrome with acidosis, rhabdomyolysis and arrhythmia. Midazolam accumulates, especially in renal impairment, and prolongs delirium. Dexmedetomidine gives cooperative sedation with less respiratory depression but causes bradycardia and hypotension. Opioids cause constipation, ileus and respiratory depression. At the bedside, a patient receiving propofol for sedation develops hypotension and bradycardia. You escalate immediately, give prescribed fluids and prepare to reduce or stop the infusion only as directed. You closely monitor the patient’s blood pressure, heart rate, and signs of propofol infusion syndrome, documenting all changes and interventions.',
+        ar: 'البروبوفول سريع البدء والزوال لكنه يسبب هبوط ضغط، وبجرعات عالية ومطولة يسبب متلازمة تسريب البروبوفول مع حماض وانحلال عضلي واضطراب نظم. والميدازولام يتراكم خاصة في القصور الكلوي ويطيل الهذيان. والديكسميديتوميدين يعطي تهدئة تعاونية بكبت تنفسي أقل لكنه يسبب بطء قلب وهبوط ضغط. والأفيونات تسبب إمساكاً وشللاً معوياً وكبتاً تنفسياً. بجانب سرير المريض، يصاب مريض يتلقى البروبوفول للتخدير بانخفاض ضغط الدم وبطء القلب. تصعّد الحالة فوراً، وتعطي السوائل الموصوفة وتستعد لخفض التسريب أو إيقافه كما يوجه الفريق فقط. تراقب عن كثب ضغط دم المريض، ومعدل ضربات القلب، وعلامات متلازمة تسريب البروبوفول، مع توثيق جميع التغيرات والتدخلات.',
         kp: [
           'Propofol: hypotension; high dose risk of infusion syndrome',
           'Midazolam accumulates and prolongs delirium',
@@ -6841,8 +6841,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Daily interruption and safety',
         tAr: 'الإيقاف اليومي والسلامة',
-        en: 'A daily sedation interruption or a light-sedation protocol lets the team assess neurology and readiness to wean, and shortens ventilation. During the interruption watch for pain, agitation, self-harm risk, withdrawal in long-term users, and device removal. Never interrupt in a patient with raised intracranial pressure, active myocardial ischaemia or severe agitation without a plan.',
-        ar: 'إيقاف التهدئة اليومي أو بروتوكول التهدئة الخفيفة يتيح للفريق تقييم الحالة العصبية والجاهزية للفطام ويقصر التهوية. وأثناء الإيقاف راقب الألم والهياج وخطر إيذاء الذات والانسحاب عند المستخدمين المزمنين ونزع الأجهزة. ولا تُوقف في مريض بارتفاع ضغط قحفي أو إقفار قلبي نشط أو هياج شديد دون خطة.',
+        en: 'A daily sedation interruption or a light-sedation protocol lets the team assess neurology and readiness to wean, and shortens ventilation. During the interruption watch for pain, agitation, self-harm risk, withdrawal in long-term users, and device removal. Never interrupt in a patient with raised intracranial pressure, active myocardial ischaemia or severe agitation without a plan. During handover, you learn a patient on dexmedetomidine is due for a daily sedation interruption. You check the safety screen, pause the infusion as prescribed in the plan and observe the patient for signs of pain, agitation, or withdrawal. During the interruption, you reassess the patient’s neurological status, ensure there are no safety risks, and document the interruption outcome before resuming sedation as prescribed.',
+        ar: 'إيقاف التهدئة اليومي أو بروتوكول التهدئة الخفيفة يتيح للفريق تقييم الحالة العصبية والجاهزية للفطام ويقصر التهوية. وأثناء الإيقاف راقب الألم والهياج وخطر إيذاء الذات والانسحاب عند المستخدمين المزمنين ونزع الأجهزة. ولا تُوقف في مريض بارتفاع ضغط قحفي أو إقفار قلبي نشط أو هياج شديد دون خطة. أثناء التسليم، تعلم أن مريضًا يتلقى الديكسميديتوميدين يحتاج إلى انقطاع يومي للتخدير. تتحقق من شروط السلامة، وتوقف التسريب كما هو موصوف في الخطة وتراقب المريض بحثًا عن علامات الألم أو التململ أو الانسحاب. أثناء الانقطاع، تعيد تقييم الحالة العصبية للمريض، وتتأكد من عدم وجود مخاطر أمان، ثم توثق نتيجة الانقطاع قبل استئناف التخدير حسب الوصفة الطبية.',
         kp: [
           'Daily interruption assesses neurology and shortens ventilation',
           'Watch pain, agitation, withdrawal, device removal',
@@ -6976,8 +6976,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Types of fluid',
         tAr: 'أنواع السوائل',
-        en: 'Crystalloids are solutions of salts that cross membranes freely; balanced solutions such as Ringer lactate or Plasma-Lyte resemble plasma more closely than 0.9 percent saline, which causes hyperchloraemic acidosis in large volumes. Colloids (albumin, gelatins) stay in the vessel longer but have not been shown to save lives and are costly. Blood products are the right fluid for haemorrhage.',
-        ar: 'البلوريات محاليل أملاح تعبر الأغشية بحرية، والمحاليل المتوازنة كرينغر لاكتات أو بلازما-لايت تقارب البلازما أكثر من الملح ٠٫٩٪ الذي يسبب حماضاً بفرط الكلور بأحجام كبيرة. والغرويات (ألبومين وجيلاتين) تبقى في الوعاء أطول لكنها لم تُثبت إنقاذ الأرواح وهي مكلفة. ومنتجات الدم هي السائل الصحيح للنزف.',
+        en: 'Crystalloids are solutions of salts that cross membranes freely; balanced solutions such as Ringer lactate or Plasma-Lyte resemble plasma more closely than 0.9 percent saline, which causes hyperchloraemic acidosis in large volumes. Colloids (albumin, gelatins) stay in the vessel longer but have not been shown to save lives and are costly. Blood products are the right fluid for haemorrhage. On your shift, you notice the patient receiving large volumes of saline developing a rising chloride level. You administer the prescribed balanced crystalloid solution carefully as ordered to prevent further acidosis. You then check the repeat blood gas results, escalate the persistent biochemical changes to the medical team, and document the intervention clearly in the nursing records.',
+        ar: 'البلوريات محاليل أملاح تعبر الأغشية بحرية، والمحاليل المتوازنة كرينغر لاكتات أو بلازما-لايت تقارب البلازما أكثر من الملح ٠٫٩٪ الذي يسبب حماضاً بفرط الكلور بأحجام كبيرة. والغرويات (ألبومين وجيلاتين) تبقى في الوعاء أطول لكنها لم تُثبت إنقاذ الأرواح وهي مكلفة. ومنتجات الدم هي السائل الصحيح للنزف. في مناوبتك، تلاحظ مريضاً يتلقى كميات كبيرة من المحلول الملحي ويرتفع لديه مستوى الكلوريد. تعطي المحلول البلوراني المتوازن الموصوف بعناية للحد من مزيد من الحماض. ثم تفحص نتائج تحليل غازات الدم المتكررة، وتصعّد التغيرات الكيميائية الحيوية المستمرة إلى الفريق الطبي، وتوثق التدخل بوضوح في سجلات التمريض.',
         kp: [
           'Balanced crystalloids closer to plasma than saline',
           'Saline in large volumes causes hyperchloraemic acidosis',
@@ -6992,8 +6992,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'How much and how fast',
         tAr: 'كم وبأي سرعة',
-        en: 'Give a bolus, then reassess: pressure, heart rate, capillary refill, urine output, lactate and lung sounds. Fluid responsiveness is judged by a rise in stroke volume or pulse pressure, not by a fixed volume. Give the smallest amount that restores perfusion, because excess fluid causes oedema, ileus, wound breakdown and respiratory failure.',
-        ar: 'أعطِ جرعة ثم أعد التقييم: الضغط والقلب والامتلاء الشعري وإدرار البول واللاكتات وأصوات الرئة. وتُحكم الاستجابة للسوائل بارتفاع حجم الضربة أو ضغط النبض لا بحجم ثابت. وأعطِ أقل كمية تستعيد الإرواء، فالسوائل الزائدة تسبب وذمة وشللاً معوياً وتفكك الجروح وفشلاً تنفسياً.',
+        en: 'Give a bolus, then reassess: pressure, heart rate, capillary refill, urine output, lactate and lung sounds. Fluid responsiveness is judged by a rise in stroke volume or pulse pressure, not by a fixed volume. Give the smallest amount that restores perfusion, because excess fluid causes oedema, ileus, wound breakdown and respiratory failure. During handover, you notice the patient has a rapid heart rate and prolonged capillary refill following initial resuscitation. You administer the prescribed small fluid bolus to restore perfusion without causing fluid overload. You then recheck the blood pressure, listen carefully for new lung sounds, and document the patient response for the oncoming nursing team.',
+        ar: 'أعطِ جرعة ثم أعد التقييم: الضغط والقلب والامتلاء الشعري وإدرار البول واللاكتات وأصوات الرئة. وتُحكم الاستجابة للسوائل بارتفاع حجم الضربة أو ضغط النبض لا بحجم ثابت. وأعطِ أقل كمية تستعيد الإرواء، فالسوائل الزائدة تسبب وذمة وشللاً معوياً وتفكك الجروح وفشلاً تنفسياً. أثناء التسليم، تلاحظ أن المريض لديه معدل ضربات قلب سريع وامتلاء شعري مطول بعد الإنعاش الأولي. تقوم بإعطاء دفعة السوائل الصغيرة الموصوفة لاستعادة التروية دون التسبب في فرط سوائل. ثم تعيد فحص ضغط الدم، وتستمع بعناية لأصوات الرئة الجديدة، وتوثق استجابة المريض لفريق التمريض القادم.',
         kp: [
           'Bolus then reassess perfusion endpoints',
           'Responsiveness shown by stroke volume or pulse pressure rise',
@@ -7008,8 +7008,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Special situations',
         tAr: 'حالات خاصة',
-        en: 'In sepsis, give an initial bolus and then reassess rather than following a fixed total. In heart failure and renal failure, small aliquots with close observation. In burns and trauma, calculate from the time of injury. In diabetic ketoacidosis, isotonic fluid corrects the deficit first. In raised intracranial pressure, use isotonic fluid and avoid hypotonic solutions.',
-        ar: 'في الإنتان أعطِ جرعة أولية ثم أعد التقييم لا مجموعاً ثابتاً. وفي فشل القلب والفشل الكلوي جرعات صغيرة مع مراقبة لصيقة. وفي الحروق والرضح احسب من وقت الإصابة. وفي الحماض الكيتوني يصحح السائل المتساوي العجز أولاً. وفي ارتفاع الضغط القحفي استخدم سوائل متساوية وتجنب منخفضة التوتر.',
+        en: 'In sepsis, give an initial bolus and then reassess rather than following a fixed total. In heart failure and renal failure, small aliquots with close observation. In burns and trauma, calculate from the time of injury. In diabetic ketoacidosis, isotonic fluid corrects the deficit first. In raised intracranial pressure, use isotonic fluid and avoid hypotonic solutions. In the critical care unit, you care for a patient with heart failure who needs fluid for poor perfusion. You give only the small prescribed aliquot, listening for new crackles and watching saturation, jugular venous pressure and urine output. You recheck perfusion before any further fluid, escalate signs of overload at once, and document each aliquot and response.',
+        ar: 'في الإنتان أعطِ جرعة أولية ثم أعد التقييم لا مجموعاً ثابتاً. وفي فشل القلب والفشل الكلوي جرعات صغيرة مع مراقبة لصيقة. وفي الحروق والرضح احسب من وقت الإصابة. وفي الحماض الكيتوني يصحح السائل المتساوي العجز أولاً. وفي ارتفاع الضغط القحفي استخدم سوائل متساوية وتجنب منخفضة التوتر. في وحدة العناية المركزة، ترعى مريضاً بقصور قلب يحتاج إلى سوائل لضعف الإرواء. تعطي فقط الدفعة الصغيرة الموصوفة، وتسمع لأي خرخرة جديدة وتراقب التشبع والضغط الوريدي الوداجي وإخراج البول. تعيد فحص الإرواء قبل أي سوائل أخرى، وتصعّد علامات فرط السوائل فوراً، وتوثق كل دفعة واستجابة.',
         kp: [
           'Sepsis: bolus then reassess, no fixed total',
           'Heart or renal failure: small aliquots with close observation',
@@ -7024,8 +7024,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Monitoring for harm',
         tAr: 'مراقبة الضرر',
-        en: 'Watch for overload: rising jugular venous pressure, crackles, falling saturation, weight gain, oedema and a rising oxygen requirement. Watch for electrolyte disturbance: saline causes hyperchloraemia, and large volumes dilute potassium and calcium. Document every bolus with the time and the response, so the team can see whether fluid is helping or harming.',
-        ar: 'راقب التحميل الزائد: ارتفاع الضغط الوداجي وخراخر وهبوط تشبع وزيادة وزن ووذمة وزيادة حاجة الأكسجين. وراقب اضطراب الشوارد: الملح يسبب فرط كلور والأحجام الكبيرة تميع البوتاسيوم والكالسيوم. ووثّق كل جرعة مع الوقت والاستجابة ليرى الفريق إن كانت السوائل تنفع أم تضر.',
+        en: 'Watch for overload: rising jugular venous pressure, crackles, falling saturation, weight gain, oedema and a rising oxygen requirement. Watch for electrolyte disturbance: saline causes hyperchloraemia, and large volumes dilute potassium and calcium. Document every bolus with the time and the response, so the team can see whether fluid is helping or harming. In the emergency department, you notice the patient developing new crackles and a rising oxygen requirement after multiple fluid boluses. You apply prescribed oxygen, pause further bolus fluid and escalate immediately for review. You then recheck the respiratory rate, document the exact time and volume given.',
+        ar: 'راقب التحميل الزائد: ارتفاع الضغط الوداجي وخراخر وهبوط تشبع وزيادة وزن ووذمة وزيادة حاجة الأكسجين. وراقب اضطراب الشوارد: الملح يسبب فرط كلور والأحجام الكبيرة تميع البوتاسيوم والكالسيوم. ووثّق كل جرعة مع الوقت والاستجابة ليرى الفريق إن كانت السوائل تنفع أم تضر. في قسم الطوارئ، تلاحظ أن المريض يصاب بخرخرة جديدة واحتياج متزايد للأكسجين بعد دفعات سوائل متعددة. تعطي الأكسجين الموصوف، وتوقف مزيداً من دفعات السوائل وتصعّد الحالة فوراً للمراجعة. ثم تعيد فحص معدل التنفس وتوثق الوقت الدقيق والحجم المعطى.',
         kp: [
           'Overload: raised JVP, crackles, weight gain, rising oxygen need',
           'Electrolytes: hyperchloraemia, dilutional potassium and calcium falls',
@@ -7108,8 +7108,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Isotonic saline', 'Hypotonic fluids such as 5 percent dextrose', 'Balanced crystalloid', 'Blood products'],
         oAr: ['ملح متساوي التوتر', 'سوائل منخفضة التوتر كدكستروز ٥٪', 'بلوريات متوازنة', 'منتجات دم'],
         c: 1,
-        e: 'Hypotonic fluid moves into brain cells and worsens oedema.',
-        eAr: 'السائل منخفض التوتر ينتقل لخلايا الدماغ ويسوء الوذمة.',
+        e: 'Hypotonic fluid moves into brain cells and worsens oedema. Fluids that lower plasma osmolality are avoided when the brain is swollen, because water follows the osmotic gradient into injured tissue.',
+        eAr: 'السائل منخفض التوتر ينتقل لخلايا الدماغ ويسوء الوذمة. وتُتجنب السوائل التي تخفض أسمولية البلازما عندما يكون الدماغ متورماً، لأن الماء يتبع التدرج الأسمولي إلى النسيج المصاب.',
       },
       {
         q: 'Why is every fluid bolus documented with time and response?',
@@ -7159,8 +7159,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Indications and products',
         tAr: 'الدواعي والمنتجات',
-        en: 'Red cells for symptomatic anaemia or major bleeding; plasma for coagulopathy with bleeding; platelets for low counts with bleeding or before procedures; cryoprecipitate for fibrinogen deficiency. Transfuse for the patient, not the number: a stable patient with a haemoglobin of 70 to 80 g/L often needs no transfusion, while an actively bleeding patient needs blood long before the laboratory result arrives.',
-        ar: 'الكريات الحمراء لفقر الدم العرضي أو النزف الكبير، والبلازما لاعتلال التخثر مع نزف، والصفائح لنقص مع نزف أو قبل الإجراءات، والراسب القري لعتبر الفيبرينوجين. انقل للمريض لا للرقم: المريض المستقر بهيموغلوبين ٧٠ إلى ٨٠ غ/ل غالباً لا يحتاج نقلاً، والمريض النازف نشطاً يحتاج دماً قبل وصول النتيجة.',
+        en: 'Red cells for symptomatic anaemia or major bleeding; plasma for coagulopathy with bleeding; platelets for low counts with bleeding or before procedures; cryoprecipitate for fibrinogen deficiency. Transfuse for the patient, not the number: a stable patient with a haemoglobin of 70 to 80 g/L often needs no transfusion, while an actively bleeding patient needs blood long before the laboratory result arrives. In the emergency department, you notice a patient with suspected major haemorrhage from a trauma injury, becoming increasingly tachypnoeic and pale. You activate the prescribed major haemorrhage pathway, prepare red cells without waiting for laboratory results, and monitor for ongoing bleeding. Recheck the patient’s vital signs and haemodynamic status after the transfusion, escalate care if unstable, and document the intervention.',
+        ar: 'الكريات الحمراء لفقر الدم العرضي أو النزف الكبير، والبلازما لاعتلال التخثر مع نزف، والصفائح لنقص مع نزف أو قبل الإجراءات، والراسب القري لعتبر الفيبرينوجين. انقل للمريض لا للرقم: المريض المستقر بهيموغلوبين ٧٠ إلى ٨٠ غ/ل غالباً لا يحتاج نقلاً، والمريض النازف نشطاً يحتاج دماً قبل وصول النتيجة. في قسم الطوارئ، تلاحظ مريضًا يعاني من نزيف كبير مشتبه به بسبب إصابة رضحية، ويصبح متزايد التسارع في التنفس وشاحبًا. تفعّل مسار النزف الكبير الموصوف، وتحضر كريات الدم الحمراء دون انتظار نتائج المختبر، وتراقب النزيف المستمر. أعد فحص العلامات الحيوية والحالة الديناميكية للمريض بعد النقل، وصعّد الرعاية إذا كان غير مستقر، ووثق التدخل.',
         kp: [
           'Red cells, plasma, platelets, cryoprecipitate have distinct indications',
           'Transfuse the patient, not the number',
@@ -7175,8 +7175,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The bedside safety checks',
         tAr: 'فحوص السلامة عند السرير',
-        en: 'Two staff independently check patient identity, blood group, unit number, expiry and prescription against the patient wristband, and both sign. Check baseline observations before starting, use a blood administration set with a filter, and never add drugs to a blood bag. Start slowly and stay with the patient for the first 15 minutes, when most reactions appear.',
-        ar: 'يتحقق عاملان مستقلان من هوية المريض وفصيلة الدم ورقم الوحدة وتاريخ الانتهاء والوصفة مقابل سوار المريض ويوقعان. وافحص القياسات الأساسية قبل البدء واستخدم طقم نقل بمرشح ولا تضف أدوية لكيس الدم. وابدأ ببطء وابقَ مع المريض أول ١٥ دقيقة حيث تظهر معظم التفاعلات.',
+        en: 'Two staff independently check patient identity, blood group, unit number, expiry and prescription against the patient wristband, and both sign. Check baseline observations before starting, use a blood administration set with a filter, and never add drugs to a blood bag. Start slowly and stay with the patient for the first 15 minutes, when most reactions appear. At the bedside, you and a colleague independently verify the patient’s identity, blood group, unit number, expiry date, and prescription against the wristband before starting a plasma transfusion. You both sign the transfusion record, ensure a blood administration set with a filter is used, and avoid adding any drugs to the blood bag. Stay closely with the patient at the start, monitoring for early signs of reaction, and document the process.',
+        ar: 'يتحقق عاملان مستقلان من هوية المريض وفصيلة الدم ورقم الوحدة وتاريخ الانتهاء والوصفة مقابل سوار المريض ويوقعان. وافحص القياسات الأساسية قبل البدء واستخدم طقم نقل بمرشح ولا تضف أدوية لكيس الدم. وابدأ ببطء وابقَ مع المريض أول ١٥ دقيقة حيث تظهر معظم التفاعلات. بجانب السرير، أنت وزميلك تتحققان بشكل مستقل من هوية المريض، وفصيلة الدم، ورقم الوحدة، وتاريخ انتهاء الصلاحية، والوصفة الطبية مقابل السوار المعصمي قبل البدء بنقل البلازما. توقعان معًا على سجل النقل، وتتأكدان من استخدام مجموعة إدارة الدم مع مرشح، وتتجنبان إضافة أي أدوية إلى كيس الدم. تبقى قريباً من المريض في البداية، وتراقب العلامات المبكرة للتفاعل، ووثق العملية.',
         kp: [
           'Two-person independent check against the wristband, both sign',
           'Filtered set, no drugs in the bag',
@@ -7191,8 +7191,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Reactions',
         tAr: 'التفاعلات',
-        en: 'Stop the transfusion for any new fever, rigors, breathlessness, rash, back pain, hypotension or falling urine output, keep the line open with saline through new tubing, and reassess. Febrile non-haemolytic reactions are common and mild; acute haemolytic reaction from a wrong unit is rare and lethal; anaphylaxis, transfusion-related acute lung injury and bacterial contamination are the other serious ones. Report every reaction and return the unit.',
-        ar: 'أوقف النقل عند أي حرارة جديدة أو رجفة أو ضيق نفس أو طفح أو ألم ظهر أو هبوط ضغط أو هبوط إدرار، وأبقِ الخط مفتوحاً بمحلول ملحي بأنابيب جديدة وأعد التقييم. والتفاعلات الحموية غير الانحلالية شائعة وخفيفة، والانحلالي الحاد من وحدة خاطئة نادر وقاتل، والتأق وإصابة الرئة الحادة المرتبطة بالنقل والتلوث الجرثومي هي الخطيرة الأخرى. أبلغ عن كل تفاعل وأعد الوحدة.',
+        en: 'Stop the transfusion for any new fever, rigors, breathlessness, rash, back pain, hypotension or falling urine output, keep the line open with saline through new tubing, and reassess. Febrile non-haemolytic reactions are common and mild; acute haemolytic reaction from a wrong unit is rare and lethal; anaphylaxis, transfusion-related acute lung injury and bacterial contamination are the other serious ones. Report every reaction and return the unit. In the critical care unit, a patient develops sudden fever, rigors and rash soon after a platelet transfusion starts. You immediately stop the transfusion, keep the line open with saline through new tubing, and reassess the patient’s condition. Notify the medical team, report the reaction, and return the unit for investigation, while monitoring for further complications.',
+        ar: 'أوقف النقل عند أي حرارة جديدة أو رجفة أو ضيق نفس أو طفح أو ألم ظهر أو هبوط ضغط أو هبوط إدرار، وأبقِ الخط مفتوحاً بمحلول ملحي بأنابيب جديدة وأعد التقييم. والتفاعلات الحموية غير الانحلالية شائعة وخفيفة، والانحلالي الحاد من وحدة خاطئة نادر وقاتل، والتأق وإصابة الرئة الحادة المرتبطة بالنقل والتلوث الجرثومي هي الخطيرة الأخرى. أبلغ عن كل تفاعل وأعد الوحدة. في وحدة العناية المركزة، يصاب مريض بحمى مفاجئة ورعشة وطفح جلدي بعد بدء نقل الصفائح الدموية بوقت قصير. توقف النقل على الفور، وتحافظ على الخط مفتوحًا بالمحلول الملحي عبر أنبوب جديد، وتعيد تقييم حالة المريض. أخطر الفريق الطبي، وأبلغ عن التفاعل، وأعد الوحدة للفحص، مع مراقبة المضاعفات الأخرى.',
         kp: [
           'Stop, keep vein open with saline, reassess',
           'Acute haemolytic reaction from a wrong unit is rare and lethal',
@@ -7207,8 +7207,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Special considerations',
         tAr: 'اعتبارات خاصة',
-        en: 'Warm blood in massive transfusion and use a blood warmer; give calcium if citrate toxicity appears. In patients with cardiac or renal disease, transfuse slowly and watch for overload. Irradiated or leucodepleted products are needed for some immunosuppressed patients. Document consent, the indication, the unit numbers, the times and the observations, because transfusion is one of the most audited activities in hospital.',
-        ar: 'دفئ الدم في النقل الكبير واستخدم مدفئاً وأعطِ الكالسيوم عند ظهور سمية السترات. وفي مرضى القلب أو الكلى انقل ببطء وراقب التحميل. وتلزم منتجات مشععة أو منزوعة الكريات البيض لبعض مثبطي المناعة. ووثّق الموافقة والداعي وأرقام الوحدات والأوقات والقياسات، فالنقل من أكثر الأنشطة تدقيقاً في المستشفى.',
+        en: 'Warm blood in massive transfusion and use a blood warmer; give calcium if citrate toxicity appears. In patients with cardiac or renal disease, transfuse slowly and watch for overload. Irradiated or leucodepleted products are needed for some immunosuppressed patients. Document consent, the indication, the unit numbers, the times and the observations, because transfusion is one of the most audited activities in hospital. During handover, you learn a patient with cardiac disease is receiving red cells slowly to reduce overload risk, with irradiated cells only if separately indicated. You monitor for signs of citrate toxicity, such as perioral tingling or hypotension, and prepare prescribed calcium if citrate toxicity is suspected. Document the consent, indication, unit numbers, times, and observations, ensuring all details are accurately recorded for audit purposes.',
+        ar: 'دفئ الدم في النقل الكبير واستخدم مدفئاً وأعطِ الكالسيوم عند ظهور سمية السترات. وفي مرضى القلب أو الكلى انقل ببطء وراقب التحميل. وتلزم منتجات مشععة أو منزوعة الكريات البيض لبعض مثبطي المناعة. ووثّق الموافقة والداعي وأرقام الوحدات والأوقات والقياسات، فالنقل من أكثر الأنشطة تدقيقاً في المستشفى. أثناء التسليم، تعلم أن مريضاً بمرض قلبي يتلقى كريات حمراء ببطء للحد من خطر فرط السوائل، ولا تُستخدم الخلايا المشععة إلا إذا وُجد استطباب منفصل. تراقب علامات تسمم السترات، مثل التنميل حول الفم أو انخفاض ضغط الدم، وتجهز الكالسيوم الموصوف عند الاشتباه في سمية السترات. وثق الموافقة، والسبب، وأرقام الوحدات، والأوقات، والملاحظات، مع التأكد من تسجيل جميع التفاصيل بدقة لأغراض التدقيق.',
         kp: [
           'Warm blood, watch citrate and calcium',
           'Slow transfusion with overload risk; irradiated products for some patients',
@@ -7342,8 +7342,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Hypothermia',
         tAr: 'انخفاض الحرارة',
-        en: 'Hypothermia is a core temperature below 35 degrees Celsius: mild 32 to 35, moderate 28 to 32, severe below 28. Causes are exposure, immersion, alcohol, older age, hypothyroidism, sepsis in older people and drugs. Signs progress from shivering and confusion to loss of shivering, bradycardia, slow atrial fibrillation waves on the ECG and coma. Do not pronounce death until the patient is rewarmed.',
-        ar: 'انخفاض الحرارة حرارة مركزية تحت ٣٥ مئوية: خفيف ٣٢ إلى ٣٥ ومتوسط ٢٨ إلى ٣٢ وشديد تحت ٢٨. والأسباب التعرض والغمر والكحول والتقدم في العمر وقصور الدرق والإنتان عند المسنين والأدوية. وتتدرج العلامات من الرجفة والتشوش إلى فقد الرجفة وبطء القلب وموجات رجفان أذيني بطيئة على التخطيط وغيبوبة. ولا تُعلن الوفاة حتى يُدفأ المريض.',
+        en: 'Hypothermia is a core temperature below 35 degrees Celsius: mild 32 to 35, moderate 28 to 32, severe below 28. Causes are exposure, immersion, alcohol, older age, hypothyroidism, sepsis in older people and drugs. Signs progress from shivering and confusion to loss of shivering, bradycardia, slow atrial fibrillation waves on the ECG and coma. Do not pronounce death until the patient is rewarmed. On your shift, you notice an older patient found outdoors is shivering, confused and breathing slowly. You apply core temperature monitoring and initiate gentle passive insulation while calling for urgent medical review. You recheck the cardiac rhythm and document the baseline observations before further deterioration occurs.',
+        ar: 'انخفاض الحرارة حرارة مركزية تحت ٣٥ مئوية: خفيف ٣٢ إلى ٣٥ ومتوسط ٢٨ إلى ٣٢ وشديد تحت ٢٨. والأسباب التعرض والغمر والكحول والتقدم في العمر وقصور الدرق والإنتان عند المسنين والأدوية. وتتدرج العلامات من الرجفة والتشوش إلى فقد الرجفة وبطء القلب وموجات رجفان أذيني بطيئة على التخطيط وغيبوبة. ولا تُعلن الوفاة حتى يُدفأ المريض. في مناوبتك، تلاحظ أن مريضاً مسناً عُثر عليه في الخارج يرتجف ومشوش وبطيء التنفس. تقوم بتطبيق مراقبة درجة الحرارة الأساسية وبدء العزل والتدفئة السلبية بلطف أثناء طلب مراجعة طبية عاجلة. تعيد فحص نظم القلب وتوثق الملاحظات الأساسية قبل حدوث أي تدهور إضافي.',
         kp: [
           'Below 35 C: mild 32 to 35, moderate 28 to 32, severe below 28',
           'Loss of shivering, bradycardia, slow AF waves, coma',
@@ -7358,8 +7358,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Rewarming and resuscitation',
         tAr: 'التدفئة والإنعاش',
-        en: 'Remove wet clothing, insulate and warm actively: forced air, warmed fluids, and in severe cases warmed irrigation or extracorporeal rewarming. Handle the patient gently because a cold myocardium is irritable. Prolong resuscitation attempts, since survival after prolonged arrest in cold water is well documented. Check glucose and potassium, and expect coagulopathy that may not show on standard tests.',
-        ar: 'أزل الملابس المبللة واعزل ودفئ نشطاً: هواء مدفأ وسوائل مدفأة وفي الحالات الشديدة غسل مدفأ أو تدفئة خارج الجسم. وتعامل بلطف لأن العضلة الباردة سريعة التهيج. وأطل محاولات الإنعاش، فالبقاء بعد توقف مطول في ماء بارد موثق جيداً. وافحص السكر والبوتاسيوم وتوقع اعتلال تخثر قد لا يظهر في الفحوص المعتادة.',
+        en: 'Remove wet clothing, insulate and warm actively: forced air, warmed fluids, and in severe cases warmed irrigation or extracorporeal rewarming. Handle the patient gently because a cold myocardium is irritable. Prolong resuscitation attempts, since survival after prolonged arrest in cold water is well documented. Check glucose and potassium, and expect coagulopathy that may not show on standard tests. During handover, you observe a rescued swimmer who is cold, unresponsive and bleeding slightly from minor abrasions. You handle the patient extremely gently, check breathing and pulse, give warmed prescribed fluids and continue resuscitation for longer if arrest is confirmed. You recheck core temperature and blood parameters, then escalate the ongoing coagulopathy risks to the senior clinician.',
+        ar: 'أزل الملابس المبللة واعزل ودفئ نشطاً: هواء مدفأ وسوائل مدفأة وفي الحالات الشديدة غسل مدفأ أو تدفئة خارج الجسم. وتعامل بلطف لأن العضلة الباردة سريعة التهيج. وأطل محاولات الإنعاش، فالبقاء بعد توقف مطول في ماء بارد موثق جيداً. وافحص السكر والبوتاسيوم وتوقع اعتلال تخثر قد لا يظهر في الفحوص المعتادة. خلال تسليم الوردية، تلاحظ سباحاً منقذاً بارداً وغير مستجيب وينزف قليلاً من سحجات بسيطة.تعامل المريض بلطف شديد، وتفحص التنفس والنبض، وتعطي سوائل مدفأة موصوفة وتواصل الإنعاش مدة أطول إن تأكد التوقف. تعيد فحص درجة الحرارة الأساسية ومعايير الدم، ثم تصعّد مخاطر اعتلال التخثر المستمرة إلى الطبيب المسؤول.',
         kp: [
           'Remove wet clothing, active warming, warmed fluids',
           'Handle gently; cold myocardium is irritable',
@@ -7374,8 +7374,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Heat illness',
         tAr: 'أمراض الحرارة',
-        en: 'Heat exhaustion causes heavy sweating, weakness, headache, nausea and tachycardia with a normal or slightly raised temperature; treat with shade, fluids and cooling. Heat stroke is a core temperature above 40 with altered mental state and hot dry or sweaty skin; it is a medical emergency with multi-organ failure risk. Cool rapidly by any effective method, give fluids, and watch for rhabdomyolysis, renal injury and coagulopathy.',
-        ar: 'الإعياء الحراري يسبب تعرقاً غزيراً وضعفاً وصداعاً وغثياناً وتسرعاً مع حرارة طبيعية أو مرتفعة قليلاً، ويُعالج بالظل والسوائل والتبريد. وضربة الشمس حرارة مركزية فوق ٤٠ مع تغير الحالة الذهنية وجلد حار جاف أو متعرق، وهي طارئ بخطر فشل أعضاء متعدد. وبرّد بسرعة بأي وسيلة فعالة وأعطِ سوائل وراقب الانحلال العضلي والإصابة الكلوية واعتلال التخثر.',
+        en: 'Heat exhaustion causes heavy sweating, weakness, headache, nausea and tachycardia with a normal or slightly raised temperature; treat with shade, fluids and cooling. Heat stroke is a core temperature above 40 with altered mental state and hot dry or sweaty skin; it is a medical emergency with multi-organ failure risk. Cool rapidly by any effective method, give fluids, and watch for rhabdomyolysis, renal injury and coagulopathy. In the emergency department, you assess a worker who is confused with hot skin after exertion in heat, suggesting possible heat stroke. You move the patient to shade, start rapid prescribed cooling and fluids, and escalate urgently while monitoring airway, breathing and circulation. You recheck mental state, temperature trend and urine output, and document the response.',
+        ar: 'الإعياء الحراري يسبب تعرقاً غزيراً وضعفاً وصداعاً وغثياناً وتسرعاً مع حرارة طبيعية أو مرتفعة قليلاً، ويُعالج بالظل والسوائل والتبريد. وضربة الشمس حرارة مركزية فوق ٤٠ مع تغير الحالة الذهنية وجلد حار جاف أو متعرق، وهي طارئ بخطر فشل أعضاء متعدد. وبرّد بسرعة بأي وسيلة فعالة وأعطِ سوائل وراقب الانحلال العضلي والإصابة الكلوية واعتلال التخثر. في قسم الطوارئ، تقيّم عاملاً مشوشاً وجلده ساخن بعد جهد في الحر، مما يوحي بضربة حر محتملة. تنقل المريض إلى الظل، وتبدأ تبريداً وسوائل موصوفة بسرعة، وتصعّد الحالة عاجلاً مع مراقبة مجرى الهواء والتنفس والدوران. تعيد فحص الحالة العقلية واتجاه الحرارة وإخراج البول، وتوثق الاستجابة.',
         kp: [
           'Heat exhaustion: sweating, weakness, normal or slightly raised temperature',
           'Heat stroke: above 40 C with altered mental state',
@@ -7390,8 +7390,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Fever versus hyperthermia',
         tAr: 'الحمى مقابل فرط الحرارة',
-        en: 'Fever is a regulated rise in the hypothalamic set point, treated with antipyretics and source control. Hyperthermia is uncontrolled heat gain or failed loss, and antipyretics do not work: examples are heat stroke, malignant hyperthermia, serotonin syndrome and neuroleptic malignant syndrome. Look for the drug history, rigidity, clonus and autonomic instability, because treatment differs completely.',
-        ar: 'الحمى ارتفاع منظم في نقطة ضبط الوطاء ويُعالج بخوافض الحرارة وضبط المصدر. وفرط الحرارة كسب حراري غير مضبوط أو فشل فقد، ولا تعمل معه الخوافض: أمثلته ضربة الشمس وفرط الحرارة الخبيث ومتلازمة السيروتونين والمتلازمة الخبيثة المضادة للذهان. وابحث عن تاريخ دوائي وتيبس ورجفان وعدم استقرار ذاتي، فالتدبير يختلف تماماً.',
+        en: 'Fever is a regulated rise in the hypothalamic set point, treated with antipyretics and source control. Hyperthermia is uncontrolled heat gain or failed loss, and antipyretics do not work: examples are heat stroke, malignant hyperthermia, serotonin syndrome and neuroleptic malignant syndrome. Look for the drug history, rigidity, clonus and autonomic instability, because treatment differs completely. In the critical care unit, you evaluate a febrile patient showing sudden muscle rigidity, severe autonomic instability and a documented recent drug history. You suspect uncontrolled hyperthermia where standard antipyretics will fail and immediately inform the medical team. You recheck the temperature curve and neurological status, and document all physical signs for the handover.',
+        ar: 'الحمى ارتفاع منظم في نقطة ضبط الوطاء ويُعالج بخوافض الحرارة وضبط المصدر. وفرط الحرارة كسب حراري غير مضبوط أو فشل فقد، ولا تعمل معه الخوافض: أمثلته ضربة الشمس وفرط الحرارة الخبيث ومتلازمة السيروتونين والمتلازمة الخبيثة المضادة للذهان. وابحث عن تاريخ دوائي وتيبس ورجفان وعدم استقرار ذاتي، فالتدبير يختلف تماماً. في وحدة العناية المركزة، تقيّم مريضاً محموماً تظهر عليه صلابة عضلية مفاجئة، وعدم استقرار لاإرادي شديد، وتاريخ دوائي حديث موثق. تشتبه في فرط حرارة غير مسيطر عليه لا تستجيب فيه خافضات الحرارة المعتادة وتخبر الفريق الطبي فوراً. تعيد فحص منحنى درجة الحرارة والحالة العصبية، وتوثق جميع العلامات الجسدية لتسليم الوردية.',
         kp: [
           'Fever is regulated; hyperthermia is not',
           'Antipyretics do not treat hyperthermia',
@@ -7525,8 +7525,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'What drowning does',
         tAr: 'ما يفعله الغرق',
-        en: 'Drowning is respiratory impairment from submersion or immersion in liquid. Water enters the airway, surfactant is washed out and alveoli collapse, causing hypoxia, which is the main cause of death and injury. Aspiration of even small volumes causes inflammation. Do not attempt to drain water from the lungs: it wastes time and increases aspiration.',
-        ar: 'الغرق ضعف تنفسي من الغمر أو الانغماس في سائل. ويدخل الماء المجرى ويُغسل السرفكتانت وتنخدش الحويصلات فيحدث نقص أكسجين وهو السبب الأساسي للوفاة والإصابة. وشفط أحجام صغيرة يسبب التهاباً. ولا تحاول تصريف الماء من الرئتين فهو يهدر الوقت ويزيد الشفط.',
+        en: 'Drowning is respiratory impairment from submersion or immersion in liquid. Water enters the airway, surfactant is washed out and alveoli collapse, causing hypoxia, which is the main cause of death and injury. Aspiration of even small volumes causes inflammation. Do not attempt to drain water from the lungs: it wastes time and increases aspiration. In the emergency department, you notice a patient who was pulled from a river, coughing and struggling to breathe. You immediately provide high-flow oxygen via a reservoir mask as prescribed to address suspected hypoxia and monitor their respiratory rate and oxygen saturations closely. You document the patient’s condition, escalate care to the medical team, and prepare for possible chest imaging to assess for pulmonary complications.',
+        ar: 'الغرق ضعف تنفسي من الغمر أو الانغماس في سائل. ويدخل الماء المجرى ويُغسل السرفكتانت وتنخدش الحويصلات فيحدث نقص أكسجين وهو السبب الأساسي للوفاة والإصابة. وشفط أحجام صغيرة يسبب التهاباً. ولا تحاول تصريف الماء من الرئتين فهو يهدر الوقت ويزيد الشفط. في قسم الطوارئ، تلاحظ مريضًا تم إنقاذه من النهر، يسعل ويجاهد للتنفس. تعطيه الأكسجين عالي التدفق عبر قناع ذي خزان كما هو موصوف لمعالجة نقص الأكسجة المحتمل، وتراقب معدل تنفسه وتشبع الأكسجين بدقة. توثق حالة المريض، وتصعد الرعاية إلى الفريق الطبي، وتستعد لإجراء تصوير الصدر لتقييم المضاعفات الرئوية المحتملة.',
         kp: [
           'Respiratory impairment from submersion; hypoxia is the killer',
           'Surfactant washed out, alveoli collapse, inflammation',
@@ -7541,8 +7541,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Rescue and resuscitation',
         tAr: 'الإنقاذ والإنعاش',
-        en: 'Rescuer safety first: reach, throw, or use a boat rather than entering the water untrained. Start with five rescue breaths before compressions in drowning, because the arrest is hypoxic, then continue standard CPR. Give oxygen as soon as possible, and suspect hypothermia and associated injury, especially a cervical spine injury after a dive or fall.',
-        ar: 'سلامة المنقذ أولاً: امتد أو ارمِ أو استخدم قارباً بدل الدخول للماء بلا تدريب. وابدأ بخمس أنفاس إنقاذية قبل الضغطات في الغرق لأن التوقف نقص أكسجيني ثم تابع الإنعاش المعياري. وأعطِ الأكسجين بأسرع وقت واشتبه بانخفاض الحرارة والإصابات المرافقة وخاصة إصابة الفقرات العنقية بعد الغطس أو السقوط.',
+        en: 'Rescuer safety first: reach, throw, or use a boat rather than entering the water untrained. Start with five rescue breaths before compressions in drowning, because the arrest is hypoxic, then continue standard CPR. Give oxygen as soon as possible, and suspect hypothermia and associated injury, especially a cervical spine injury after a dive or fall. During handover, you receive a patient rescued from a lake who is unresponsive and not breathing. You initiate resuscitation with five rescue breaths followed by standard CPR, ensuring a patent airway and adequate ventilation without delaying breaths for spinal precautions unless trauma is suspected. You monitor for hypothermia and associated injury, and escalate care to the critical care team while documenting all interventions.',
+        ar: 'سلامة المنقذ أولاً: امتد أو ارمِ أو استخدم قارباً بدل الدخول للماء بلا تدريب. وابدأ بخمس أنفاس إنقاذية قبل الضغطات في الغرق لأن التوقف نقص أكسجيني ثم تابع الإنعاش المعياري. وأعطِ الأكسجين بأسرع وقت واشتبه بانخفاض الحرارة والإصابات المرافقة وخاصة إصابة الفقرات العنقية بعد الغطس أو السقوط. أثناء التسليم، تستقبل مريضًا تم إنقاذه من بحيرة وهو فاقد الوعي ولا يتنفس. تبدأ الإنعاش بخمسة أنفاس إنقاذية تليها الإنعاش القلبي الرئوي القياسي، مع ضمان مجرى هواء سالك وتهوية كافية دون تأخير الأنفاس لاحتياطات العمود الفقري ما لم يُشتبه في إصابة. تراقب انخفاض حرارة الجسم والإصابات المصاحبة، وتصعد الرعاية إلى فريق العناية المركزة مع توثيق جميع التدخلات.',
         kp: [
           'Rescuer safety: reach, throw, boat',
           'Five rescue breaths first, then standard CPR',
@@ -7557,8 +7557,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'After rescue',
         tAr: 'بعد الإنقاذ',
-        en: 'Every rescued patient needs assessment even if they look well: hypoxia, aspiration and pulmonary oedema can develop over hours. Monitor saturations, respiratory rate and conscious level, give oxygen to target, and observe for at least 6 hours with a low threshold for chest imaging. Watch for complications: acute respiratory distress, hypothermia, arrhythmia from the cold, and cerebral injury from prolonged hypoxia.',
-        ar: 'كل مريض منقذ يحتاج تقييماً حتى إن بدا بحال جيدة: نقص الأكسجين والشفط والوذمة الرئوية قد تتطور خلال ساعات. وراقب التشبع ومعدل التنفس ومستوى الوعي وأعطِ أكسجيناً للهدف وراقب ٦ ساعات على الأقل بعتبة منخفضة لتصوير الصدر. وراقب المضاعفات: ضائقة تنفسية حادة وانخفاض حرارة واضطراب نظم من البرد وإصابة دماغية من نقص أكسجين مطول.',
+        en: 'Every rescued patient needs assessment even if they look well: hypoxia, aspiration and pulmonary oedema can develop over hours. Monitor saturations, respiratory rate and conscious level, give oxygen to target, and observe for at least 6 hours with a low threshold for chest imaging. Watch for complications: acute respiratory distress, hypothermia, arrhythmia from the cold, and cerebral injury from prolonged hypoxia. In the critical care unit, you observe a patient who was rescued hours ago but now has tachypnoea and desaturation. You administer prescribed oxygen to target saturations, monitor for signs of pulmonary oedema, and notify the medical team for further assessment. You document the patient’s deterioration and prepare for potential intubation if respiratory distress worsens.',
+        ar: 'كل مريض منقذ يحتاج تقييماً حتى إن بدا بحال جيدة: نقص الأكسجين والشفط والوذمة الرئوية قد تتطور خلال ساعات. وراقب التشبع ومعدل التنفس ومستوى الوعي وأعطِ أكسجيناً للهدف وراقب ٦ ساعات على الأقل بعتبة منخفضة لتصوير الصدر. وراقب المضاعفات: ضائقة تنفسية حادة وانخفاض حرارة واضطراب نظم من البرد وإصابة دماغية من نقص أكسجين مطول. في وحدة العناية المركزة، تلاحظ مريضًا تم إنقاذه منذ ساعات ولكنه يعاني الآن من تسارع التنفس وانخفاض التشبع بالأكسجين. تقدم له الأكسجين الموصوف لاستهداف التشبع، وتراقب علامات الوذمة الرئوية، وتبلغ الفريق الطبي لإجراء تقييم إضافي. توثق تدهور حالة المريض وتستعد لاحتمال الحاجة إلى التنبيب إذا تفاقم الضائقة التنفسية.',
         kp: [
           'Assess everyone, even if they look well',
           'Oxygen to target and at least 6 hours observation',
@@ -7573,8 +7573,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Communication and prevention',
         tAr: 'التواصل والوقاية',
-        en: 'Explain to the family that a person who looks well can deteriorate, which is why observation matters. Record the water type, temperature, duration of submersion and any rescue details, because they affect prognosis. At discharge, discuss prevention: supervision of children near water, life jackets, pool fencing, avoiding alcohol around water and learning basic rescue and CPR.',
-        ar: 'اشرح للأسرة أن من يبدو بحال جيدة قد يتدهور ولهذا تهم المراقبة. وسجّل نوع الماء وحرارته ومدة الغمر وتفاصيل الإنقاذ لأنها تؤثر على الإنذار. وعند الخروج ناقش الوقاية: الإشراف على الأطفال قرب الماء وسدادات النجاة وسياج المسابح وتجنب الكحول قرب الماء وتعلم الإنقاذ الأساسي والإنعاش.',
+        en: 'Explain to the family that a person who looks well can deteriorate, which is why observation matters. Record the water type, temperature, duration of submersion and any rescue details, because they affect prognosis. At discharge, discuss prevention: supervision of children near water, life jackets, pool fencing, avoiding alcohol around water and learning basic rescue and CPR. At the bedside, you explain to the family of a patient who appears stable after a near-drowning incident that observation is crucial due to the risk of delayed complications. You record details of the submersion, including water type and duration, and discuss preventive measures such as pool fencing and CPR training. You ensure the family understands the importance of continued monitoring and follow-up care.',
+        ar: 'اشرح للأسرة أن من يبدو بحال جيدة قد يتدهور ولهذا تهم المراقبة. وسجّل نوع الماء وحرارته ومدة الغمر وتفاصيل الإنقاذ لأنها تؤثر على الإنذار. وعند الخروج ناقش الوقاية: الإشراف على الأطفال قرب الماء وسدادات النجاة وسياج المسابح وتجنب الكحول قرب الماء وتعلم الإنقاذ الأساسي والإنعاش. بجانب سرير المريض، تشرح لعائلة مريض يبدو مستقرًا بعد حادثة شبه غرق أن المراقبة ضرورية بسبب خطر المضاعفات المتأخرة. تسجل تفاصيل الغمر، بما في ذلك نوع الماء ومدته، وتناقش إجراءات الوقاية مثل سياج المسبح والتدريب على الإنعاش القلبي الرئوي. تتأكد من فهم العائلة لأهمية المراقبة المستمرة والرعاية اللاحقة.',
         kp: [
           'Explain that a well-looking patient can deteriorate',
           'Record water type, temperature, submersion time, rescue details',
@@ -7708,8 +7708,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Recognising the transition',
         tAr: 'التعرف على الانتقال',
-        en: 'Critical care sometimes cannot restore a life worth living. Recognising this is not giving up: it is shifting the goal from cure to comfort. Signs include multi-organ failure that is not responding, a trajectory the team expects to be fatal, and a patient who has expressed that they would not want this. The decision is made with the patient where possible and with the family, and the nurse often starts the conversation by asking what the patient would want.',
-        ar: 'أحياناً لا تستطيع الرعاية الحرجة استعادة حياة تستحق العيش. وإدراك ذلك ليس استسلاماً بل تحويل الهدف من الشفاء إلى الراحة. والعلامات تشمل فشل أعضاء متعدد غير مستجيب ومسار يتوقع الفريق نهايته ووصية مريض بأنه لا يريد هذا. ويُتخذ القرار مع المريض حيث أمكن ومع الأسرة، وكثيراً ما يبدأ الممرض الحوار بسؤال عما يريده المريض.',
+        en: 'Critical care sometimes cannot restore a life worth living. Recognising this is not giving up: it is shifting the goal from cure to comfort. Signs include multi-organ failure that is not responding, a trajectory the team expects to be fatal, and a patient who has expressed that they would not want this. The decision is made with the patient where possible and with the family, and the nurse often starts the conversation by asking what the patient would want. In the critical care unit, you notice a patient with multi-organ failure who is not responding to treatment, and the team anticipates a fatal outcome. The patient had previously expressed a wish to avoid prolonged suffering. You initiate a conversation with the family, asking what the patient would want, and document their response to guide the transition to comfort-focused care.',
+        ar: 'أحياناً لا تستطيع الرعاية الحرجة استعادة حياة تستحق العيش. وإدراك ذلك ليس استسلاماً بل تحويل الهدف من الشفاء إلى الراحة. والعلامات تشمل فشل أعضاء متعدد غير مستجيب ومسار يتوقع الفريق نهايته ووصية مريض بأنه لا يريد هذا. ويُتخذ القرار مع المريض حيث أمكن ومع الأسرة، وكثيراً ما يبدأ الممرض الحوار بسؤال عما يريده المريض. في وحدة العناية المركزة، تلاحظ مريضًا يعاني من فشل متعدد الأعضاء لا يستجيب للعلاج، ويتوقع الفريق وفاة قريبة. كان المريض قد أعرب سابقًا عن رغبته في تجنب المعاناة المطولة. تبدأ محادثة مع العائلة، وتسأل عما يريده المريض، وتوثق ردهم لتوجيه الانتقال إلى الرعاية المرتكزة على الراحة.',
         kp: [
           'Shifting the goal from cure to comfort is not giving up',
           'Indicators: unresponsive multi-organ failure, expected fatal trajectory, patient wishes',
@@ -7724,8 +7724,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Comfort-focused care',
         tAr: 'الرعاية الموجهة للراحة',
-        en: 'Stop investigations and treatments that no longer serve comfort: blood tests, imaging, vasopressors, routine observations that provoke distress. Continue analgesia, sedation for distress, oxygen for comfort, mouth care, positioning, pressure area care and warmth. Treat breathlessness with opioids, which relieve the sensation of air hunger. Titrate to comfort, not to a number, and reassess regularly.',
-        ar: 'أوقف الفحوص والعلاجات التي لم تعد تخدم الراحة: تحاليل وتصوير ورافعات وقياسات روتينية تسبب ضيقاً. وواصل التسكين والتهدئة للضيق والأكسجين للراحة ورعاية الفم والتوضيح ورعاية مناطق الضغط والتدفئة. وعالج ضيق النفس بالأفيونات التي تخفف إحساس الجوع الهوائي. وعاير للراحة لا لرقم وأعد التقييم بانتظام.',
+        en: 'Stop investigations and treatments that no longer serve comfort: blood tests, imaging, vasopressors, routine observations that provoke distress. Continue analgesia, sedation for distress, oxygen for comfort, mouth care, positioning, pressure area care and warmth. Treat breathlessness with opioids, which relieve the sensation of air hunger. Titrate to comfort, not to a number, and reassess regularly. On your shift, you observe a patient becoming distressed by frequent blood tests and routine observations. As agreed in the comfort plan, you stop routine tests and observations and focus on comfort, administering prescribed opioids for breathlessness and ensuring regular mouth care and positioning. You reassess the patient’s comfort level hourly and document any changes.',
+        ar: 'أوقف الفحوص والعلاجات التي لم تعد تخدم الراحة: تحاليل وتصوير ورافعات وقياسات روتينية تسبب ضيقاً. وواصل التسكين والتهدئة للضيق والأكسجين للراحة ورعاية الفم والتوضيح ورعاية مناطق الضغط والتدفئة. وعالج ضيق النفس بالأفيونات التي تخفف إحساس الجوع الهوائي. وعاير للراحة لا لرقم وأعد التقييم بانتظام. أثناء مناوبتك، تلاحظ أن المريض يعاني من الضيق بسبب الفحوصات الدموية المتكررة والملاحظات الروتينية. وفق خطة الراحة المتفق عليها، توقف الفحوصات والملاحظات الروتينية وتركز على الراحة، وتعطي الأفيونيات الموصوفة لضيق التنفس وتضمن العناية الفموية المنتظمة والوضعية المناسبة. تعيد تقييم مستوى راحة المريض كل ساعة وتوثق أي تغييرات.',
         kp: [
           'Stop investigations and treatments that no longer serve comfort',
           'Continue analgesia, sedation, mouth care, positioning, warmth',
@@ -7740,8 +7740,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Withdrawal of treatment',
         tAr: 'سحب العلاج',
-        en: 'Withdrawing and withholding treatment are ethically equivalent when the treatment no longer benefits the patient. Explain to the family exactly what will happen and roughly how long it may take; do not promise a time. When ventilation is withdrawn, give adequate sedation and analgesia first, stay with the patient, and allow the family to be present. Expect irregular breathing, which can be frightening without explanation.',
-        ar: 'سحب العلاج وعدم بدئه متكافئان أخلاقياً عندما لا يعود العلاج ينفع المريض. واشرح للأسرة بالضبط ما سيحدث وتقريباً كم قد يستغرق، ولا تعد بوقت. وعند سحب التهوية أعطِ تهدئة وتسكيناً كافيين أولاً وابقَ مع المريض وأتح للأسرة الحضور. وتوقع تنفساً غير منتظم وهو مخيف دون شرح.',
+        en: 'Withdrawing and withholding treatment are ethically equivalent when the treatment no longer benefits the patient. Explain to the family exactly what will happen and roughly how long it may take; do not promise a time. When ventilation is withdrawn, give adequate sedation and analgesia first, stay with the patient, and allow the family to be present. Expect irregular breathing, which can be frightening without explanation. During handover, you learn that a patient’s ventilation will be withdrawn. You ensure adequate sedation and analgesia are administered first, explain the process to the family, and stay with the patient throughout. You monitor for irregular breathing, reassure the family, and document the timeline of events.',
+        ar: 'سحب العلاج وعدم بدئه متكافئان أخلاقياً عندما لا يعود العلاج ينفع المريض. واشرح للأسرة بالضبط ما سيحدث وتقريباً كم قد يستغرق، ولا تعد بوقت. وعند سحب التهوية أعطِ تهدئة وتسكيناً كافيين أولاً وابقَ مع المريض وأتح للأسرة الحضور. وتوقع تنفساً غير منتظم وهو مخيف دون شرح. أثناء التسليم، تتعلم أن تهوية المريض سيتم سحبها. تضمن إعطاء التهدئة والمسكنات الكافية أولاً، وتشرح العملية للعائلة، وتبقى مع المريض طوال الوقت. تراقب التنفس غير المنتظم، تطمئن العائلة، وتوثق الجدول الزمني للأحداث.',
         kp: [
           'Withdrawing and withholding are ethically equivalent',
           'Explain what will happen without promising a time',
@@ -7756,8 +7756,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Supporting the family and the team',
         tAr: 'دعم الأسرة والفريق',
-        en: 'Use clear, honest language: say "dying" rather than euphemisms that families misread. Allow time, answer the same question more than once, and let the family take part in care such as mouth care or holding a hand. Offer privacy, a lockable room and cultural or spiritual support. Afterwards, offer bereavement information and look after the team: nurses involved in withdrawal need debriefing too.',
-        ar: 'استخدم لغة واضحة صادقة: قل "يموت" لا عبارات ملطفة تُفهم خطأ. وأتح وقتاً وأجب عن السؤال نفسه أكثر من مرة ودع الأسرة تشارك في الرعاية كرعاية الفم أو إمساك اليد. واعرض خصوصية وغرفة قابلة للإغلاق ودعماً ثقافياً أو روحياً. وبعدها اعرض معلومات الفقد واعتنِ بالفريق، فالممرضون المشاركون في السحب يحتاجون مناقشة أيضاً.',
+        en: 'Use clear, honest language: say "dying" rather than euphemisms that families misread. Allow time, answer the same question more than once, and let the family take part in care such as mouth care or holding a hand. Offer privacy, a lockable room and cultural or spiritual support. Afterwards, offer bereavement information and look after the team: nurses involved in withdrawal need debriefing too. In the critical care unit, a family asks repeatedly how long their loved one has left. You use clear, honest language, explaining that their loved one is dying and that the time cannot be predicted. You offer them privacy, involve them in hand-holding, and arrange for spiritual support. After the patient passes, you provide bereavement information and ensure the team receives debriefing.',
+        ar: 'استخدم لغة واضحة صادقة: قل "يموت" لا عبارات ملطفة تُفهم خطأ. وأتح وقتاً وأجب عن السؤال نفسه أكثر من مرة ودع الأسرة تشارك في الرعاية كرعاية الفم أو إمساك اليد. واعرض خصوصية وغرفة قابلة للإغلاق ودعماً ثقافياً أو روحياً. وبعدها اعرض معلومات الفقد واعتنِ بالفريق، فالممرضون المشاركون في السحب يحتاجون مناقشة أيضاً. في وحدة العناية المركزة، تسأل العائلة مرارًا عن الوقت المتبقي لأحبائهم. تستخدم لغة واضحة وصادقة، موضحاً أن قريبهم يحتضر وأن الوقت لا يمكن التنبؤ به. توفر لهم الخصوصية، وتشركهم في الإمساك باليد، وترتب الدعم الروحي. بعد وفاة المريض، تقدم معلومات عن الحداد وتتأكد من حصول الفريق على مناقشة داعمة.',
         kp: [
           'Say dying plainly; avoid euphemisms',
           'Allow time, repeat answers, involve the family in care',
@@ -7891,8 +7891,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Why handover fails',
         tAr: 'لماذا يفشل التسليم',
-        en: 'Most handover failures are omissions, not wrong information: the allergy nobody mentioned, the family conversation nobody recorded, the trend nobody summarised. Interruptions, noise, a rushed corridor conversation and unclear responsibility all contribute. A structured tool and a quiet place with the notes open prevent most of it.',
-        ar: 'معظم إخفاقات التسليم إغفال لا معلومة خاطئة: الحساسية التي لم تُذكر ومحادثة الأسرة التي لم تُوثق والاتجاه الذي لم يُلخص. والمقاطعات والضوضاء والحوار المستعجل في الممر وعدم وضوح المسؤولية كلها تسهم. والأداة المنظمة والمكان الهادئ مع فتح السجلات تمنع معظم ذلك.',
+        en: 'Most handover failures are omissions, not wrong information: the allergy nobody mentioned, the family conversation nobody recorded, the trend nobody summarised. Interruptions, noise, a rushed corridor conversation and unclear responsibility all contribute. A structured tool and a quiet place with the notes open prevent most of it. In the emergency department, you notice a patient with suspected hypovolaemia, but their allergy to iodine is not mentioned during handover. You immediately document this in the notes and use a structured SBAR tool to communicate the omission to the receiving nurse, ensuring a quiet space to prevent further interruptions. You recheck the patient’s observations and escalate to the senior nurse if instability persists.',
+        ar: 'معظم إخفاقات التسليم إغفال لا معلومة خاطئة: الحساسية التي لم تُذكر ومحادثة الأسرة التي لم تُوثق والاتجاه الذي لم يُلخص. والمقاطعات والضوضاء والحوار المستعجل في الممر وعدم وضوح المسؤولية كلها تسهم. والأداة المنظمة والمكان الهادئ مع فتح السجلات تمنع معظم ذلك. في قسم الطوارئ، تلاحظ مريضًا يعاني من نقص حجم الدم المشتبه به، ولكن حساسيته تجاه اليود لم تُذكر أثناء التسليم. تقوم على الفور بتوثيق ذلك في الملاحظات وتستخدم أداة SBAR المنظمة لإبلاغ الممرضة المستلمة بهذا الإغفال، مع التأكد من وجود مساحة هادئة لمنع المزيد من المقاطعات. تعيد التحقق من ملاحظات المريض وتصعّد الحالة إلى الممرضة المسؤولة إذا استمر عدم الاستقرار.',
         kp: [
           'Most failures are omissions',
           'Interruptions, noise and rushed corridor handovers contribute',
@@ -7907,8 +7907,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'The structure',
         tAr: 'البنية',
-        en: 'SBAR works in emergencies: situation, background, assessment, recommendation. For a full shift handover, use a standardised format covering patient identity, diagnosis, current issues, observations and trends, what was done, what is pending, escalation status and family communication. Read back critical values and actions. Name who is responsible for what after the handover.',
-        ar: 'يعمل SBAR في الطوارئ: الموقف والخلفية والتقييم والتوصية. ولتسليم وردية كامل استخدم صيغة معيارية تغطي هوية المريض والتشخيص والمشكلات الحالية والقياسات والاتجاهات وما فُعل وما هو معلق وحالة التصعيد والتواصل مع الأسرة. وأعد قراءة القيم والإجراءات الحرجة. وسمِّ من المسؤول عن ماذا بعد التسليم.',
+        en: 'SBAR works in emergencies: situation, background, assessment, recommendation. For a full shift handover, use a standardised format covering patient identity, diagnosis, current issues, observations and trends, what was done, what is pending, escalation status and family communication. Read back critical values and actions. Name who is responsible for what after the handover. During handover in the critical care unit, you use the standardised format to discuss a patient with respiratory distress, highlighting their tachypnoea trend and pending nebuliser treatment. You read back the critical actions and confirm the next nurse’s responsibility for administering the treatment. After handover, you recheck the patient’s oxygen saturation and document the transition clearly.',
+        ar: 'يعمل SBAR في الطوارئ: الموقف والخلفية والتقييم والتوصية. ولتسليم وردية كامل استخدم صيغة معيارية تغطي هوية المريض والتشخيص والمشكلات الحالية والقياسات والاتجاهات وما فُعل وما هو معلق وحالة التصعيد والتواصل مع الأسرة. وأعد قراءة القيم والإجراءات الحرجة. وسمِّ من المسؤول عن ماذا بعد التسليم. أثناء التسليم في وحدة العناية المركزة، تستخدم التنسيق الموحد لمناقشة حالة مريض يعاني من ضيق في التنفس، مع تسليط الضوء على اتجاه تسارع التنفس والعلاج بالمرذاذ المقرر. تعيد قراءة الإجراءات الحرجة وتؤكد مسؤولية الممرضة التالية عن إعطاء العلاج. بعد التسليم، تعيد التحقق من تشبع الأكسجين لدى المريض وتوثق الانتقال بوضوح.',
         kp: [
           'SBAR for urgent escalation',
           'Full handover: identity, diagnosis, issues, trends, done, pending, escalation, family',
@@ -7923,8 +7923,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Communicating upward',
         tAr: 'التواصل صعوداً',
-        en: 'When escalating, say what you are worried about and what you want: "I am worried this patient is deteriorating; I need you to see them now." Avoid hinting. If you are not heard, escalate again or use a formal pathway. Document the time of the call, who you spoke to and what was agreed, because the record protects the patient and you.',
-        ar: 'عند التصعيد قل ما تقلق منه وما تريد: "أنا قلقة على تدهور هذا المريض وأحتاج أن تراه الآن". وتجنب التلميح. وإن لم تُسمع صعّد مرة أخرى أو استخدم مساراً رسمياً. ووثّق وقت الاتصال ومن تحدثت معه وما اتفق عليه، فالسجل يحمي المريض ويحميك.',
+        en: 'When escalating, say what you are worried about and what you want: "I am worried this patient is deteriorating; I need you to see them now." Avoid hinting. If you are not heard, escalate again or use a formal pathway. Document the time of the call, who you spoke to and what was agreed, because the record protects the patient and you. At the bedside, you are concerned about a patient with possible internal haemorrhage and call the senior doctor, stating clearly that you are worried about the falling haemoglobin trend and need an urgent review now. When the doctor agrees to attend, you document the time of the call and the agreed action. You reassess the patient’s vital signs and prepare for further escalation if needed.',
+        ar: 'عند التصعيد قل ما تقلق منه وما تريد: "أنا قلقة على تدهور هذا المريض وأحتاج أن تراه الآن". وتجنب التلميح. وإن لم تُسمع صعّد مرة أخرى أو استخدم مساراً رسمياً. ووثّق وقت الاتصال ومن تحدثت معه وما اتفق عليه، فالسجل يحمي المريض ويحميك. بجانب سرير المريض، تشعر بالقلق بشأن مريض يعاني من نزيف داخلي محتمل وتتصل بالطبيب المسؤول، قائلاً بوضوح إنك قلق بشأن اتجاه انخفاض الهيموغلوبين وتحتاج إلى مراجعة عاجلة الآن. عندما يوافق الطبيب على الحضور، توثق وقت الاتصال والإجراء المتفق عليه. تعيد تقييم العلامات الحيوية للمريض وتستعد لمزيد من التصعيد إذا لزم الأمر.',
         kp: [
           'Say the concern and the request plainly',
           'Escalate again if not heard; use a formal pathway',
@@ -7939,8 +7939,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Patients and families in the loop',
         tAr: 'إشراك المرضى والأسر',
-        en: 'Tell the patient and family what is happening, who is in charge and what the plan is. At transfer, introduce the receiving team and explain where the patient is going and why. Families who understand the plan complain less and notice deterioration earlier. Communication is a clinical intervention, not an extra.',
-        ar: 'أخبر المريض والأسرة بما يحدث ومن المسؤول وما الخطة. وعند النقل عرّف بالفريق المستلم واشرح أين يذهب المريض ولماذا. والأسر التي تفهم الخطة تشكو أقل وتلاحظ التدهور أبكر. والتواصل تدخل إكلينيكي لا زيادة.',
+        en: 'Tell the patient and family what is happening, who is in charge and what the plan is. At transfer, introduce the receiving team and explain where the patient is going and why. Families who understand the plan complain less and notice deterioration earlier. Communication is a clinical intervention, not an extra. In the resuscitation bay, you explain to a patient’s family that their loved one is being transferred to the critical care unit due to suspected sepsis, introducing the receiving team and outlining the treatment plan. You observe that the family appears more reassured and encourage them to ask questions. After transfer, you document the family’s understanding and their role in alerting staff to any change in the patient.',
+        ar: 'أخبر المريض والأسرة بما يحدث ومن المسؤول وما الخطة. وعند النقل عرّف بالفريق المستلم واشرح أين يذهب المريض ولماذا. والأسر التي تفهم الخطة تشكو أقل وتلاحظ التدهور أبكر. والتواصل تدخل إكلينيكي لا زيادة. في غرفة الإنعاش، تشرح لعائلة المريض أنه سيتم نقل مريضهم إلى وحدة العناية المركزة بسبب الاشتباه في الإنتان، وتقدم الفريق المستقبل وتوضح خطة العلاج. تلاحظ أن العائلة تبدو أكثر اطمئنانًا وتشجعهم على طرح الأسئلة. بعد النقل، توثق فهم العائلة ودورها في تنبيه الطاقم لأي تغير في حالة المريض.',
         kp: [
           'Tell patient and family the plan and who is in charge',
           'Introduce the receiving team at transfer',
@@ -7987,8 +7987,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['The patient meal preference', 'Allergies, current issues and pending actions', 'The hospital car park', 'The staff rota'],
         oAr: ['تفضيل الطعام', 'الحساسية والمشكلات الحالية والإجراءات المعلقة', 'موقف السيارات', 'جدول العاملين'],
         c: 1,
-        e: 'These are the items whose omission causes immediate harm.',
-        eAr: 'هذه العناصر التي يسبب إغفالها ضرراً فورياً للمريض.',
+        e: 'These are the items whose omission causes immediate harm. A handover that omits allergies, the current problem or what is still pending leaves the receiving nurse unable to act safely on the next shift.',
+        eAr: 'هذه العناصر التي يسبب إغفالها ضرراً فورياً للمريض. فالتسليم الذي يغفل الحساسية أو المشكلة الحالية أو ما لم يُنجز بعد يترك الممرض المستلم عاجزاً عن التصرف بأمان في النوبة التالية.',
       },
       {
         q: 'The best way to escalate a deteriorating patient is:',
@@ -8050,8 +8050,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Optional courtesy', 'A clinical intervention that improves safety and trust', 'Only the doctor job', 'Discouraged in emergencies'],
         oAr: ['مجاملة اختيارية', 'تدخل إكلينيكي يحسن السلامة والثقة', 'عمل الطبيب فقط', 'غير مشجع في الطوارئ'],
         c: 1,
-        e: 'Informed patients cooperate, report changes and feel safer.',
-        eAr: 'المرضى المطلعون يتعاونون ويبلغون عن التغيرات ويشعرون بأمان أكبر.',
+        e: 'Informed patients cooperate, report changes and feel safer. Explanation is part of care, not a courtesy added afterwards, and it should be repeated whenever the plan or the patient condition changes.',
+        eAr: 'المرضى المطلعون يتعاونون ويبلغون عن التغيرات ويشعرون بأمان أكبر. فالشرح جزء من الرعاية لا مجاملة تضاف بعدها، ويجب تكراره كلما تغيرت الخطة أو حالة المريض.',
       },
       {
         q: 'A nurse is interrupted repeatedly during handover. The best action is:',
@@ -8074,8 +8074,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Sorting the threats',
         tAr: 'ترتيب الأخطار',
-        en: 'In a multi-problem case, do not chase the diagnosis: chase what will kill first. Airway obstruction, tension pneumothorax, massive haemorrhage, cardiac tamponade and severe acidosis each have a treatment that buys time. Ask three questions in order: is the airway open, is the patient perfusing, what is the trend. A patient who is getting worse fast outranks a patient who is bad but stable.',
-        ar: 'في حالة متعددة المشكلات لا تلاحق التشخيص بل ما سيقتل أولاً. انسداد المجرى الهوائي واسترواح الصدر الضاغط والنزف الغزير والانضغاط القلبي والحُماض الشديد لكل منها علاج يشتري الوقت. واسأل ثلاثة أسئلة بالترتيب: هل المجرى مفتوح وهل يُروّى المريض وما الاتجاه. والمريض المتدهور سريعاً يسبق المريض السيئ المستقر.',
+        en: 'In a multi-problem case, do not chase the diagnosis: chase what will kill first. Airway obstruction, tension pneumothorax, massive haemorrhage, cardiac tamponade and severe acidosis each have a treatment that buys time. Ask three questions in order: is the airway open, is the patient perfusing, what is the trend. A patient who is getting worse fast outranks a patient who is bad but stable. In the emergency department, you notice a patient with suspected massive haemorrhage, tachypnoea and cold peripheries. You call for help, apply direct pressure to visible bleeding, assess airway and breathing, and prepare prescribed blood and fluids. You recheck perfusion frequently, escalate to the senior doctor if there is no improvement, and document the trend.',
+        ar: 'في حالة متعددة المشكلات لا تلاحق التشخيص بل ما سيقتل أولاً. انسداد المجرى الهوائي واسترواح الصدر الضاغط والنزف الغزير والانضغاط القلبي والحُماض الشديد لكل منها علاج يشتري الوقت. واسأل ثلاثة أسئلة بالترتيب: هل المجرى مفتوح وهل يُروّى المريض وما الاتجاه. والمريض المتدهور سريعاً يسبق المريض السيئ المستقر. في قسم الطوارئ، تلاحظ مريضاً بنزف كبير مشتبه به وتسرع تنفس وأطراف باردة. تطلب المساعدة، وتطبق ضغطاً مباشراً على النزف الظاهر، وتقيّم مجرى الهواء والتنفس، وتحضر الدم والسوائل الموصوفة. تعيد فحص الإرواء مراراً، وتصعّد الحالة إلى الطبيب المسؤول إن لم يحدث تحسن، وتوثق الاتجاه.',
         kp: [
           'Chase what kills first, not the diagnosis',
           'Airway, perfusion, then trend',
@@ -8090,8 +8090,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Sequencing and delegation',
         tAr: 'الترتيب والتفويض',
-        en: 'Sequence so that interventions do not block each other: secure access while someone gets blood, send the gas while the chest is being decompressed. Delegate by name and task, not generally. State a recheck time for each action. Reassess after every intervention instead of running the whole plan and hoping. Document in real time; in a fast case the record is your only memory.',
-        ar: 'رتّب بحيث لا تعوق التدخلات بعضها: أمن الوصول بينما يجلب آخر الدم وأرسل الغازات بينما يُفرَّغ الصدر. وفوّض بالاسم والمهمة لا بشكل عام. وحدد وقت إعادة فحص لكل إجراء. وأعد التقييم بعد كل تدخل بدل تنفيذ الخطة كلها والأمل. ووثّق في الوقت الحقيقي، فالسجل في الحالة السريعة هو ذاكرتك الوحيدة.',
+        en: 'Sequence so that interventions do not block each other: secure access while someone gets blood, send the gas while the chest is being decompressed. Delegate by name and task, not generally. State a recheck time for each action. Reassess after every intervention instead of running the whole plan and hoping. Document in real time; in a fast case the record is your only memory. On your shift, a patient with possible tension pneumothorax is deteriorating. You delegate to a colleague to prepare for needle decompression while you secure intravenous access and send blood samples only if they do not delay decompression. Recheck the patient’s oxygen saturations and chest rise after the procedure, reassess the plan, and document each step as you go.',
+        ar: 'رتّب بحيث لا تعوق التدخلات بعضها: أمن الوصول بينما يجلب آخر الدم وأرسل الغازات بينما يُفرَّغ الصدر. وفوّض بالاسم والمهمة لا بشكل عام. وحدد وقت إعادة فحص لكل إجراء. وأعد التقييم بعد كل تدخل بدل تنفيذ الخطة كلها والأمل. ووثّق في الوقت الحقيقي، فالسجل في الحالة السريعة هو ذاكرتك الوحيدة. أثناء مناوبتك، يعاني مريض من استرواح الصدر المتوتر المحتمل ويتدهور حاله. توكل إلى زميلك مهمة التحضير لتفريغ الصدر بالإبرة بينما تؤمن منفذاً وريدياً ولا ترسل عينات الدم إلا إذا لم تؤخر فك الضغط. أعد فحص تشبع الأكسجين وارتفاع الصدر بعد الإجراء، وأعد تقييم الخطة، ووثق كل خطوة أثناء التنفيذ.',
         kp: [
           'Sequence so interventions do not block each other',
           'Delegate by name and task with a recheck time',
@@ -8106,8 +8106,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Communicating during the case',
         tAr: 'التواصل أثناء الحالة',
-        en: 'Use closed-loop communication: name the person, give the order, hear it repeated back, confirm when done. Announce critical findings to the whole team so nobody works on an outdated picture. Call out when you are uncertain rather than staying silent. A short huddle every few minutes to restate the priorities prevents the team drifting in different directions.',
-        ar: 'استخدم التواصل المغلق: سمِّ الشخص وأعطِ الأمر واسمع إعادته وأكّد عند الإنجاز. وأعلن النتائج الحرجة للفريق كله حتى لا يعمل أحد على صورة قديمة. ونادِ عندما تكون غير متأكد بدل الصمت. واجتماع قصير كل بضع دقائق لإعادة ذكر الأولويات يمنع انحراف الفريق في اتجاهات مختلفة.',
+        en: 'Use closed-loop communication: name the person, give the order, hear it repeated back, confirm when done. Announce critical findings to the whole team so nobody works on an outdated picture. Call out when you are uncertain rather than staying silent. A short huddle every few minutes to restate the priorities prevents the team drifting in different directions. During handover, a patient with severe acidosis becomes increasingly unresponsive. You use closed-loop communication, naming a colleague to prepare the prescribed treatment, hearing the order repeated back and confirming it. Announce the critical finding to the team, call for a huddle to restate priorities, and document the communication clearly.',
+        ar: 'استخدم التواصل المغلق: سمِّ الشخص وأعطِ الأمر واسمع إعادته وأكّد عند الإنجاز. وأعلن النتائج الحرجة للفريق كله حتى لا يعمل أحد على صورة قديمة. ونادِ عندما تكون غير متأكد بدل الصمت. واجتماع قصير كل بضع دقائق لإعادة ذكر الأولويات يمنع انحراف الفريق في اتجاهات مختلفة. أثناء التسليم، يصبح مريض يعاني من حماض شديد غير مستجيب بشكل متزايد. تستخدم التواصل مغلق الحلقة، فتسمي زميلاً لتحضير العلاج الموصوف، وتسمع إعادة الأمر وتؤكده. أعلن عن الاكتشاف الحرج للفريق، واطلب اجتماعًا سريعًا لإعادة تحديد الأولويات، ووثق التواصل بوضوح.',
         kp: [
           'Closed-loop communication with read-back',
           'Announce critical findings to the whole team',
@@ -8122,8 +8122,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Debriefing the case',
         tAr: 'مناقشة الحالة',
-        en: 'After the case, review what went well and what cost time. Look at system factors, not just individuals: missing equipment, unclear roles, delayed blood. Feed the lessons into the next case. Debrief is also where the team processes a difficult outcome, and it is part of safe practice rather than an optional extra.',
-        ar: 'بعد الحالة راجع ما نجح وما أهدر الوقت. وانظر إلى عوامل النظام لا الأفراد فقط: معدات ناقصة وأدوار غير واضحة وتأخر الدم. وأدخل الدروس في الحالة التالية. والمناقشة أيضاً حيث يعالج الفريق نتيجة صعبة وهي جزء من الممارسة الآمنة لا زيادة اختيارية.',
+        en: 'After the case, review what went well and what cost time. Look at system factors, not just individuals: missing equipment, unclear roles, delayed blood. Feed the lessons into the next case. Debrief is also where the team processes a difficult outcome, and it is part of safe practice rather than an optional extra. In the critical care unit, after managing a patient with cardiac tamponade, you gather the team for a debrief. Discuss what went well, such as timely ultrasound diagnosis, and what cost time, like missing equipment. Identify system improvements, process the emotional impact of the case, and document the lessons learned for future cases.',
+        ar: 'بعد الحالة راجع ما نجح وما أهدر الوقت. وانظر إلى عوامل النظام لا الأفراد فقط: معدات ناقصة وأدوار غير واضحة وتأخر الدم. وأدخل الدروس في الحالة التالية. والمناقشة أيضاً حيث يعالج الفريق نتيجة صعبة وهي جزء من الممارسة الآمنة لا زيادة اختيارية. في وحدة العناية المركزة، بعد تدبير حالة مريض يعاني من اندحاس قلبي، تجمع الفريق للمراجعة. ناقش ما تم بشكل جيد، مثل التشخيص بالموجات فوق الصوتية في الوقت المناسب، وما كلف وقتًا، مثل المعدات المفقودة. حدد التحسينات النظامية، وعالج التأثير العاطفي للحالة، ووثق الدروس المستفادة للحالات المستقبلية.',
         kp: [
           'Review time lost and system factors, not blame',
           'Missing equipment and unclear roles are system issues',
@@ -8161,8 +8161,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Sending a message', 'Naming the receiver, having the order repeated back and confirming completion', 'Speaking loudly', 'Writing it down later'],
         oAr: ['إرسال رسالة', 'تسمية المستلم وإعادة الأمر وتأكيد الإنجاز', 'الكلام بصوت عالٍ', 'كتابته لاحقاً'],
         c: 1,
-        e: 'Read-back closes the loop and catches misheard orders.',
-        eAr: 'إعادة القراءة تغلق الحلقة وتكشف الأوامر المسموعة خطأً.',
+        e: 'Read-back closes the loop and catches misheard orders. In a noisy resuscitation room an unnamed instruction may be acted on by nobody, or by two people at once, which is why completion is confirmed aloud.',
+        eAr: 'إعادة القراءة تغلق الحلقة وتكشف الأوامر المسموعة خطأً. ففي غرفة إنعاش صاخبة قد لا ينفذ أحد تعليمة بلا اسم، أو ينفذها شخصان معاً، ولهذا يؤكد الإنجاز بصوت مسموع.',
       },
       {
         q: 'Why announce a critical finding to the whole team?',
@@ -8170,8 +8170,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['To assign blame', 'So nobody continues to act on an outdated picture', 'To reduce noise', 'Because policy says so only'],
         oAr: ['لتحميل المسؤولية', 'حتى لا يستمر أحد بالعمل على صورة قديمة', 'لتقليل الضوضاء', 'لأن السياسة تقول ذلك فقط'],
         c: 1,
-        e: 'Shared situational awareness prevents conflicting actions.',
-        eAr: 'الوعي الموقفي المشترك يمنع الإجراءات المتضاربة.',
+        e: 'Shared situational awareness prevents conflicting actions. Announcing the finding lets the leader re-sequence the work, instead of each clinician quietly continuing with an older plan.',
+        eAr: 'الوعي الموقفي المشترك يمنع الإجراءات المتضاربة. فإعلان الموجود يتيح للقائد إعادة ترتيب العمل، بدل أن يواصل كل ممارس بهدوء خطة أقدم.',
       },
       {
         q: 'Which delegation is safest?',
@@ -8233,8 +8233,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Continue silently', 'Call a brief huddle to restate the priorities', 'Leave the room', 'Start documenting'],
         oAr: ['المتابعة بصمت', 'الدعوة لاجتماع قصير لإعادة ذكر الأولويات', 'الخروج من الغرفة', 'بدء التوثيق'],
         c: 1,
-        e: 'A short restatement realigns the team before harm occurs.',
-        eAr: 'إعادة ذكر قصيرة تعيد محاذاة الفريق قبل حدوث ضرر.',
+        e: 'A short restatement realigns the team before harm occurs. The huddle is kept short and specific, naming the next actions and owners, rather than restarting the whole assessment.',
+        eAr: 'إعادة ذكر قصيرة تعيد محاذاة الفريق قبل حدوث ضرر. ويبقى الاجتماع قصيراً ومحدداً، يسمي الإجراءات التالية ومسؤوليها، بدل إعادة التقييم بأكمله.',
       },
       {
         q: 'Which finding would most change the immediate plan in a trauma case?',
@@ -8257,8 +8257,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Command structure',
         tAr: 'بنية القيادة',
-        en: 'A major incident is managed through an incident command system with clear roles: incident commander, operations, planning, logistics and finance. One person sets objectives and one person speaks for the incident. The clinical response mirrors this: a triage officer at the door, a treatment area lead, and runners. Clear roles stop the chaos of everyone directing everyone.',
-        ar: 'تُدار الحادثة الكبرى عبر نظام قيادة الحوادث بأدوار واضحة: قائد الحادثة والعمليات والتخطيط واللوجستيات والمالية. وشخص واحد يضع الأهداف وشخص واحد يتحدث عن الحادثة. والاستجابة الإكلينيكية تحاكي ذلك: ضابط فرز عند الباب وقائد منطقة علاج ومراسلون. والأدوار الواضحة توقف فوضى توجيه الجميع للجميع.',
+        en: 'A major incident is managed through an incident command system with clear roles: incident commander, operations, planning, logistics and finance. One person sets objectives and one person speaks for the incident. The clinical response mirrors this: a triage officer at the door, a treatment area lead, and runners. Clear roles stop the chaos of everyone directing everyone. In the emergency department, casualties from a major incident begin arriving and you report to the incident commander for your assigned role. You work as treatment area lead only if allocated, coordinating with the triage officer and runners rather than directing everyone yourself. You recheck your patients, escalate resource needs through command, and document actions taken.',
+        ar: 'تُدار الحادثة الكبرى عبر نظام قيادة الحوادث بأدوار واضحة: قائد الحادثة والعمليات والتخطيط واللوجستيات والمالية. وشخص واحد يضع الأهداف وشخص واحد يتحدث عن الحادثة. والاستجابة الإكلينيكية تحاكي ذلك: ضابط فرز عند الباب وقائد منطقة علاج ومراسلون. والأدوار الواضحة توقف فوضى توجيه الجميع للجميع. في قسم الطوارئ، يبدأ مصابو حادث كبير في الوصول وتبلغ قائد الحادث للحصول على دورك المخصص. تعمل قائداً لمنطقة العلاج فقط إن خُصص لك ذلك، وتنسق مع مسؤول الفرز والمراسلين بدل توجيه الجميع بنفسك. تعيد فحص مرضاك، وتصعّد احتياجات الموارد عبر القيادة، وتوثق الإجراءات.',
         kp: [
           'Incident command assigns clear roles',
           'One person sets objectives, one speaks for the incident',
@@ -8273,8 +8273,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Surge capacity',
         tAr: 'الطاقة الاستيعابية',
-        en: 'Surge has three levels: conventional, contingency and crisis. Conventional uses normal resources; contingency substitutes (a corridor bed, a different ventilator); crisis uses standards that would not be acceptable day to day. The aim is to expand capacity in steps and return to conventional as soon as possible. Discharge the well, cancel electives and open closed areas before abandoning standards.',
-        ar: 'للطاقة الاستيعابية ثلاث درجات: تقليدية وطارئة وأزمة. التقليدية تستخدم الموارد العادية والطارئة تستبدل (سرير في الممر وتنفس صناعي مختلف) والأزمة تستخدم معايير غير مقبولة يومياً. والهدف توسيع القدرة بالتدريج والعودة للتقليدية بأسرع ما يمكن. وأخرج المستقرين وألغِ العمليات المخططة وافتح المناطق المغلقة قبل التخلي عن المعايير.',
+        en: 'Surge has three levels: conventional, contingency and crisis. Conventional uses normal resources; contingency substitutes (a corridor bed, a different ventilator); crisis uses standards that would not be acceptable day to day. The aim is to expand capacity in steps and return to conventional as soon as possible. Discharge the well, cancel electives and open closed areas before abandoning standards. On your shift, a surge in patients overwhelms the critical care unit. With the unit lead, you identify a patient who can be safely managed in a contingency corridor bed with a substitute ventilator and adequate staffing and monitoring. After ensuring their stability, you recheck their oxygen saturation, escalate to the unit lead for further adjustments, and document the decision to use alternative resources.',
+        ar: 'للطاقة الاستيعابية ثلاث درجات: تقليدية وطارئة وأزمة. التقليدية تستخدم الموارد العادية والطارئة تستبدل (سرير في الممر وتنفس صناعي مختلف) والأزمة تستخدم معايير غير مقبولة يومياً. والهدف توسيع القدرة بالتدريج والعودة للتقليدية بأسرع ما يمكن. وأخرج المستقرين وألغِ العمليات المخططة وافتح المناطق المغلقة قبل التخلي عن المعايير. أثناء مناوبتك، يفوق تدفق كبير للمرضى قدرة وحدة العناية المركزة. تحدد مع مسؤول الوحدة مريضاً يمكن تدبيره بأمان في سرير ممر احتياطي بجهاز تنفس بديل وطاقم ومراقبة كافيين. بعد التأكد من استقراره، تعيد فحص تشبعه بالأكسجين، وتصعد الحالة إلى قائد الوحدة لإجراء تعديلات إضافية، وتوثق قرار استخدام الموارد البديلة.',
         kp: [
           'Conventional, contingency, crisis: expand in steps',
           'Substitute before abandoning standards',
@@ -8289,8 +8289,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Triage and ethics under scarcity',
         tAr: 'الفرز والأخلاقيات عند الشح',
-        en: 'Mass casualty triage sorts by urgency and likelihood of benefit, not by who arrived first or who is most familiar. Under true scarcity, resources go where they save the most lives, and that decision is made by a designated team against a written framework, not by the bedside nurse alone. Document the criteria used. Comfort care is never withdrawn from those not selected for curative treatment.',
-        ar: 'فرز الإصابات الجماعية يرتب بالإلحاح واحتمال النفع لا بمن وصل أولاً أو الأقرب. وعند الشح الحقيقي تذهب الموارد حيث تنقذ أكبر عدد من الأرواح ويُتخذ القرار بفريق مخصص وفق إطار مكتوب لا بممرض السرير وحده. ووثّق المعايير المستخدمة. ولا تُسحب رعاية الراحة أبداً ممن لم يُختاروا للعلاج الشافي.',
+        en: 'Mass casualty triage sorts by urgency and likelihood of benefit, not by who arrived first or who is most familiar. Under true scarcity, resources go where they save the most lives, and that decision is made by a designated team against a written framework, not by the bedside nurse alone. Document the criteria used. Comfort care is never withdrawn from those not selected for curative treatment. During handover in a mass casualty incident, a patient needs a scarce critical care resource that the designated triage team allocates to another casualty under the written framework. You continue comfort care, dignity and honest communication, reassess symptoms and escalate distress for prescribed relief. You document the criteria and decision, and hand over the continuing care plan.',
+        ar: 'فرز الإصابات الجماعية يرتب بالإلحاح واحتمال النفع لا بمن وصل أولاً أو الأقرب. وعند الشح الحقيقي تذهب الموارد حيث تنقذ أكبر عدد من الأرواح ويُتخذ القرار بفريق مخصص وفق إطار مكتوب لا بممرض السرير وحده. ووثّق المعايير المستخدمة. ولا تُسحب رعاية الراحة أبداً ممن لم يُختاروا للعلاج الشافي. أثناء التسليم في حادث إصابات جماعية، يحتاج مريض إلى مورد عناية مركزة نادر يخصصه فريق الفرز المعين لمصاب آخر وفق الإطار المكتوب. تواصل رعاية الراحة والكرامة والتواصل الصادق، وتعيد تقييم الأعراض وتصعّد الضيق لتخفيف موصوف. توثق المعايير والقرار، وتسلم خطة الرعاية المستمرة.',
         kp: [
           'Triage by urgency and likelihood of benefit',
           'Scarce-resource decisions by a designated team against a written framework',
@@ -8305,8 +8305,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Preparedness and the nurse role',
         tAr: 'الجاهزية ودور الممرض',
-        en: 'Preparedness is what makes response possible: personal and family plans so staff can come to work, knowledge of the hospital plan, drills, stock checks, and familiarity with decontamination and personal protective equipment. Nurses also staff reception, family liaison and psychological first aid. Ask now, before the incident, where you report and what your role is.',
-        ar: 'الجاهزية هي ما يجعل الاستجابة ممكنة: خطط شخصية وعائلية ليتمكن العاملون من الحضور ومعرفة خطة المستشفى والتدريبات وفحص المخزون والإلمام بالتطهير ومعدات الحماية الشخصية. ويعمل الممرضون أيضاً في الاستقبال والاتصال بالأسرة والإسعاف النفسي الأولي. واسأل الآن قبل الحادثة أين تُبلّغ وما دورك.',
+        en: 'Preparedness is what makes response possible: personal and family plans so staff can come to work, knowledge of the hospital plan, drills, stock checks, and familiarity with decontamination and personal protective equipment. Nurses also staff reception, family liaison and psychological first aid. Ask now, before the incident, where you report and what your role is. At the bedside, you prepare for a potential major incident by reviewing the hospital preparedness plan. You ensure your personal and family plans are in place, familiarize yourself with decontamination procedures and PPE, and confirm your reporting location and role so the first patient you receive is met by a prepared team. After the drill, you recheck your equipment, escalate any concerns to the preparedness team, and document your readiness for response.',
+        ar: 'الجاهزية هي ما يجعل الاستجابة ممكنة: خطط شخصية وعائلية ليتمكن العاملون من الحضور ومعرفة خطة المستشفى والتدريبات وفحص المخزون والإلمام بالتطهير ومعدات الحماية الشخصية. ويعمل الممرضون أيضاً في الاستقبال والاتصال بالأسرة والإسعاف النفسي الأولي. واسأل الآن قبل الحادثة أين تُبلّغ وما دورك. بجانب سرير المريض، تستعد لحادث كبير محتمل من خلال مراجعة خطة استعداد المستشفى. تتأكد من أن خططك الشخصية والعائلية جاهزة، وتتعرف على إجراءات إزالة التلوث ومعدات الوقاية الشخصية، وتؤكد موقع إبلاغك ودورك حتى يستقبل أول مريض فريق مستعد. بعد التدريب، تعيد فحص معداتك، وتصعد أي مخاوف إلى فريق الاستعداد، وتوثق جاهزيتك للاستجابة.',
         kp: [
           'Personal and family plans enable staff to report',
           'Know the plan, drills, stock and decontamination',
@@ -8326,8 +8326,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Every clinician', 'The incident commander', 'The most senior doctor present', 'The media'],
         oAr: ['كل إكلينيكي', 'قائد الحادثة', 'أقدم طبيب حاضر', 'الإعلام'],
         c: 1,
-        e: 'Single-point command prevents conflicting priorities.',
-        eAr: 'القيادة من نقطة واحدة تمنع الأولويات المتضاربة.',
+        e: 'Single-point command prevents conflicting priorities. Objectives then flow down through the command structure, so clinical areas adapt their work to one shared set of priorities.',
+        eAr: 'القيادة من نقطة واحدة تمنع الأولويات المتضاربة. ثم تنساب الأهداف عبر هيكل القيادة، فتكيف المناطق السريرية عملها مع مجموعة أولويات واحدة مشتركة.',
       },
       {
         q: 'Crisis capacity means:',
@@ -8344,8 +8344,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Abandon standards', 'Discharge stable patients and cancel elective work', 'Close the emergency department', 'Send staff home'],
         oAr: ['التخلي عن المعايير', 'إخراج المستقرين وإلغاء العمل المخطط', 'إغلاق الطوارئ', 'إرسال العاملين للمنزل'],
         c: 1,
-        e: 'Freeing existing capacity comes before lowering standards.',
-        eAr: 'تحرير القدرة القائمة يسبق خفض المعايير المتعارف عليها.',
+        e: 'Freeing existing capacity comes before lowering standards. Creating space from patients who can safely leave, and from work that can wait, protects monitored beds for the casualties still arriving.',
+        eAr: 'تحرير القدرة القائمة يسبق خفض المعايير المتعارف عليها. فإخلاء مكان ممن يمكنهم المغادرة بأمان، ومن العمل الذي يمكنه الانتظار، يحمي الأسرة المراقبة للمصابين الذين ما زالوا يصلون.',
       },
       {
         q: 'Mass casualty triage prioritises:',
@@ -8362,8 +8362,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Send them home', 'Continue comfort care and dignity', 'Leave them alone', 'Re-triage repeatedly until selected'],
         oAr: ['إرسالهم للمنزل', 'مواصلة رعاية الراحة والكرامة', 'تركهم وحدهم', 'إعادة الفرز مراراً حتى يُختاروا'],
         c: 1,
-        e: 'Comfort and dignity are never rationed.',
-        eAr: 'الراحة والكرامة لا تُقاسان بكوتة ولا تُؤجَّلان أبداً.',
+        e: 'Comfort and dignity are never rationed. Triage under scarcity changes the treatment goal, never the obligation to relieve suffering, communicate honestly and stay with the patient.',
+        eAr: 'الراحة والكرامة لا تُقاسان بكوتة ولا تُؤجَّلان أبداً. فالفرز عند الندرة يغير هدف العلاج، ولا يغير أبداً واجب تخفيف المعاناة والتواصل بصدق والبقاء مع المريض.',
       },
       {
         q: 'Who should make scarce-resource allocation decisions?',
@@ -8380,8 +8380,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['For annual appraisal', 'So they can report to work during an incident', 'To reduce salaries', 'It is optional paperwork'],
         oAr: ['لتقييم سنوي', 'ليتمكنوا من الحضور أثناء الحادثة', 'لتقليل الرواتب', 'أوراق اختيارية'],
         c: 1,
-        e: 'Staff who know their families are safe can stay and work.',
-        eAr: 'العاملون الذين يعرفون أمان أسرهم يستطيعون البقاء والعمل.',
+        e: 'Staff who know their families are safe can stay and work. Preparedness is therefore part of staffing the response, not a private matter separate from the hospital plan.',
+        eAr: 'العاملون الذين يعرفون أمان أسرهم يستطيعون البقاء والعمل. لذا فالاستعداد جزء من تأمين طاقم الاستجابة، لا أمر خاص منفصل عن خطة المستشفى.',
       },
       {
         q: 'Which role does the emergency nurse commonly hold in a major incident?',
@@ -8440,8 +8440,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Targeted temperature management',
         tAr: 'إدارة الحرارة المستهدفة',
-        en: 'After return of spontaneous circulation, the brain is injured again by reperfusion, fever and swings in oxygen and carbon dioxide. Cooling to 32 to 36 degrees for at least 24 hours, then slow rewarming, reduces that injury. Prevent shivering, which raises oxygen demand, and treat fever aggressively for days afterwards. Keep oxygen and carbon dioxide normal, not high.',
-        ar: 'بعد عودة الدورة التلقائية يتأذى الدماغ مجدداً بإعادة الإرواء والحمى وتقلبات الأكسجين وثاني أكسيد الكربون. والتبريد إلى 32 حتى 36 درجة لمدة 24 ساعة على الأقل ثم إعادة التدفئة البطيئة يقلل ذلك الأذى. وامنع الرعشة التي ترفع الطلب على الأكسجين وعالج الحمى بقوة لأيام بعدها. وحافظ على الأكسجين وثاني أكسيد الكربون طبيعيين لا مرتفعين.',
+        en: 'After return of spontaneous circulation, the brain is injured again by reperfusion, fever and swings in oxygen and carbon dioxide. Cooling to 32 to 36 degrees for at least 24 hours, then slow rewarming, reduces that injury. Prevent shivering, which raises oxygen demand, and treat fever aggressively for days afterwards. Keep oxygen and carbon dioxide normal, not high. In the critical care unit, you notice your post-arrest patient is shivering under the cooling blanket, with temperature at the prescribed target. You administer the prescribed anti-shivering medication and check the device settings and skin as prescribed. You recheck the temperature and observe for shivering every hour, documenting the response and escalating if the temperature rises.',
+        ar: 'بعد عودة الدورة التلقائية يتأذى الدماغ مجدداً بإعادة الإرواء والحمى وتقلبات الأكسجين وثاني أكسيد الكربون. والتبريد إلى 32 حتى 36 درجة لمدة 24 ساعة على الأقل ثم إعادة التدفئة البطيئة يقلل ذلك الأذى. وامنع الرعشة التي ترفع الطلب على الأكسجين وعالج الحمى بقوة لأيام بعدها. وحافظ على الأكسجين وثاني أكسيد الكربون طبيعيين لا مرتفعين. في وحدة العناية المركزة، تلاحظ أن مريضك بعد توقف القلب يرتجف تحت بطانية التبريد، ودرجة حرارته عند الهدف الموصوف. تعطي الدواء الموصوف المضاد للارتجاف وتفحص إعدادات الجهاز والجلد كما هو موصوف. تعيد فحص درجة الحرارة وتراقب الارتجاف كل ساعة، مع توثيق الاستجابة والتصعيد إذا ارتفعت درجة الحرارة.',
         kp: [
           'Cool to 32-36 degrees for at least 24 hours, then rewarm slowly',
           'Prevent shivering; treat fever for days',
@@ -8456,8 +8456,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Monitoring and complications',
         tAr: 'المراقبة والمضاعفات',
-        en: 'Post-arrest patients are unstable: hypotension from myocardial dysfunction, arrhythmias, seizures, hyperglycaemia and aspiration are common. Monitor invasive pressure, rhythm, temperature, glucose, urine output and neurological status. Treat hypotension with fluids and vasopressors to maintain cerebral perfusion. Watch for re-arrest and keep defibrillator pads on until the patient is stable.',
-        ar: 'مرضى ما بعد التوقف غير مستقرين: هبوط الضغط من خلل عضلة القلب واضطرابات النظم والاختلاج وفرط السكر والشفط شائعة. وراقب الضغط الغزوي والنظم والحرارة والسكر وإدرار البول والحالة العصبية. وعالج هبوط الضغط بالسوائل والرافعات للحفاظ على إرواء الدماغ. وترقب تكرار التوقف وأبقِ أقطاب الصدمة حتى يستقر المريض.',
+        en: 'Post-arrest patients are unstable: hypotension from myocardial dysfunction, arrhythmias, seizures, hyperglycaemia and aspiration are common. Monitor invasive pressure, rhythm, temperature, glucose, urine output and neurological status. Treat hypotension with fluids and vasopressors to maintain cerebral perfusion. Watch for re-arrest and keep defibrillator pads on until the patient is stable. On your shift, you observe a post-arrest patient with hypotension below the prescribed pressure target and oliguria. You administer the prescribed fluid bolus and vasopressor, monitoring invasive pressure and urine output closely. You reassess the patient’s perfusion status and escalate care if hypotension persists, documenting all interventions.',
+        ar: 'مرضى ما بعد التوقف غير مستقرين: هبوط الضغط من خلل عضلة القلب واضطرابات النظم والاختلاج وفرط السكر والشفط شائعة. وراقب الضغط الغزوي والنظم والحرارة والسكر وإدرار البول والحالة العصبية. وعالج هبوط الضغط بالسوائل والرافعات للحفاظ على إرواء الدماغ. وترقب تكرار التوقف وأبقِ أقطاب الصدمة حتى يستقر المريض. أثناء مناوبتك، تلاحظ مريضًا بعد توقف القلب يعاني من انخفاض ضغط الدم دون الهدف الموصوف وقلة البول. تعطي المحلول الوريدي الموصوف ومواد رافعة للضغط، وتراقب الضغط الشرياني الغازي وإدرار البول عن كثب. تعيد تقييم حالة التروية وتصعد الرعاية إذا استمر انخفاض ضغط الدم، مع توثيق جميع التدخلات.',
         kp: [
           'Hypotension, arrhythmia, seizures and aspiration are common',
           'Maintain cerebral perfusion with fluids and vasopressors',
@@ -8472,8 +8472,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Prognostication',
         tAr: 'التنبؤ بالمآل',
-        en: 'You cannot judge neurological outcome early, and sedation and cooling confound examination. Prognostication waits at least 72 hours and uses several findings together: absent pupillary and corneal reflexes, absent motor response, myoclonus, and an EEG or imaging result. Never use a single sign, and never let a family be told a definitive outcome in the first hours.',
-        ar: 'لا يمكن الحكم على المآل العصبي مبكراً فالتهدئة والتبريد تشوشان الفحص. وينتظر التنبؤ 72 ساعة على الأقل ويستخدم عدة نتائج معاً: غياب المنعكسات الحدقية والقرنية وغياب الاستجابة الحركية والرمع العضلي ونتيجة تخطيط دماغ أو تصوير. ولا تستخدم علامة واحدة أبداً ولا تدع الأسرة تُبلّغ بنتيجة قاطعة في الساعات الأولى.',
+        en: 'You cannot judge neurological outcome early, and sedation and cooling confound examination. Prognostication waits at least 72 hours and uses several findings together: absent pupillary and corneal reflexes, absent motor response, myoclonus, and an EEG or imaging result. Never use a single sign, and never let a family be told a definitive outcome in the first hours. During handover, you learn a post-arrest patient remains sedated after cooling, so neurological signs are still confounded. You record pupillary, corneal and motor responses accurately, check that sedation and temperature effects are accounted for, and escalate findings to the team. You document the observations and avoid any definitive prognosis statement to the family.',
+        ar: 'لا يمكن الحكم على المآل العصبي مبكراً فالتهدئة والتبريد تشوشان الفحص. وينتظر التنبؤ 72 ساعة على الأقل ويستخدم عدة نتائج معاً: غياب المنعكسات الحدقية والقرنية وغياب الاستجابة الحركية والرمع العضلي ونتيجة تخطيط دماغ أو تصوير. ولا تستخدم علامة واحدة أبداً ولا تدع الأسرة تُبلّغ بنتيجة قاطعة في الساعات الأولى. أثناء التسليم، تعلم أن مريضاً بعد توقف القلب ما زال مهدأً بعد التبريد، لذا تبقى العلامات العصبية ملتبسة. تسجل استجابات الحدقة والقرنية والحركة بدقة، وتتحقق من مراعاة آثار التهدئة والحرارة، وتصعّد الموجودات إلى الفريق. توثق الملاحظات وتتجنب أي تصريح نهائي عن الإنذار للأسرة.',
         kp: [
           'Early neurological assessment is unreliable',
           'Wait at least 72 hours and combine several findings',
@@ -8488,8 +8488,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Talking to the family',
         tAr: 'الحوار مع الأسرة',
-        en: 'Families arrive in shock and need honesty without false hope or despair. Say what happened, what is being done and what is unknown. Use the word "uncertain" when it is true, give a time when there will be more information, and write down what you said. Prepare them for what they will see: cooling blankets, tubes, swelling. Ask about the person they know, not only the patient in the bed.',
-        ar: 'تصل الأسر في صدمة وتحتاج صدقاً بلا أمل كاذب أو يأس. قل ما حدث وما يُفعل وما هو مجهول. واستخدم كلمة "غير مؤكد" حين تكون صحيحة وأعطِ موعداً لمعلومات أكثر واكتب ما قلته. وهيئهم لما سيرونه: أغطية التبريد والأنابيب والتورم. واسأل عن الشخص الذي يعرفونه لا المريض في السرير فقط.',
+        en: 'Families arrive in shock and need honesty without false hope or despair. Say what happened, what is being done and what is unknown. Use the word "uncertain" when it is true, give a time when there will be more information, and write down what you said. Prepare them for what they will see: cooling blankets, tubes, swelling. Ask about the person they know, not only the patient in the bed. At the bedside, you meet the family of a post-arrest patient who is intubated and cooled. You explain the cooling process, the uncertainty of the outcome, and what they might see, like cooling blankets, tubes and monitors. You ask about the patient’s life and preferences, listen to their concerns, and document the conversation, offering to update them later today.',
+        ar: 'تصل الأسر في صدمة وتحتاج صدقاً بلا أمل كاذب أو يأس. قل ما حدث وما يُفعل وما هو مجهول. واستخدم كلمة "غير مؤكد" حين تكون صحيحة وأعطِ موعداً لمعلومات أكثر واكتب ما قلته. وهيئهم لما سيرونه: أغطية التبريد والأنابيب والتورم. واسأل عن الشخص الذي يعرفونه لا المريض في السرير فقط. عند سرير المريض، تلتقي بأسرة مريض بعد توقف القلب تم وضعه على جهاز التنفس الصناعي وتبريده. تشرح عملية التبريد، وعدم اليقين في النتيجة، وما قد يرونه، مثل بطانيات التبريد والأنابيب والشاشات. تسأل عن حياة المريض وتفضيلاته، وتستمع إلى مخاوفهم، وتوثق المحادثة، مع تقديم تحديث لاحق اليوم.',
         kp: [
           'Honesty without false hope or despair',
           'Say what is unknown and when more will be known',
@@ -8536,8 +8536,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Keep saturation at 100 percent always', 'Target normal oxygenation and carbon dioxide', 'Withhold oxygen', 'Target high carbon dioxide'],
         oAr: ['إبقاء التشبع 100% دائماً', 'استهداف أكسجة وثاني أكسيد كربون طبيعيين', 'حجب الأكسجين', 'استهداف ثاني أكسيد كربون مرتفع'],
         c: 1,
-        e: 'Both hyperoxia and hypercapnia worsen brain injury.',
-        eAr: 'فرط الأكسجة وفرط ثاني أكسيد الكربون يفاقمان أذى الدماغ.',
+        e: 'Both hyperoxia and hypercapnia worsen brain injury. Oxygen is titrated to the prescribed target rather than left at maximum, and ventilation is adjusted with blood gas results.',
+        eAr: 'فرط الأكسجة وفرط ثاني أكسيد الكربون يفاقمان أذى الدماغ. فيعاير الأكسجين إلى الهدف الموصوف بدل تركه عند الحد الأقصى، وتضبط التهوية بنتائج غازات الدم.',
       },
       {
         q: 'A common early complication after resuscitation is:',
@@ -8554,8 +8554,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Be removed immediately', 'Remain attached until the patient is stable', 'Be placed only on the back', 'Be used only once'],
         oAr: ['تُزال فوراً', 'تبقى ملتصقة حتى يستقر المريض', 'توضع على الظهر فقط', 'تُستخدم مرة واحدة'],
         c: 1,
-        e: 'Re-arrest is common and immediate defibrillation saves time.',
-        eAr: 'تكرار التوقف شائع والصدمة الفورية توفر الوقت.',
+        e: 'Re-arrest is common and immediate defibrillation saves time. Removing the pads early forces the team to reapply them during a second arrest, exactly when seconds matter most.',
+        eAr: 'تكرار التوقف شائع والصدمة الفورية توفر الوقت. فإزالة اللصاقات مبكراً تجبر الفريق على إعادة وضعها أثناء توقف ثانٍ، في اللحظة التي تهم فيها الثواني أكثر.',
       },
       {
         q: 'Neurological prognostication should occur:',
@@ -8599,8 +8599,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Be ignored', 'Be treated actively for several days', 'Be encouraged', 'Be treated only above 40 degrees'],
         oAr: ['تُغفل', 'تُعالج بنشاط لعدة أيام', 'تُشجع', 'تُعالج فقط فوق 40 درجة'],
         c: 1,
-        e: 'Fever worsens neurological injury in the days after arrest.',
-        eAr: 'الحمى تفاقم الأذى العصبي في الأيام بعد التوقف.',
+        e: 'Fever worsens neurological injury in the days after arrest. Temperature is therefore monitored and controlled as prescribed after rewarming, not only during the cooling phase itself.',
+        eAr: 'الحمى تفاقم الأذى العصبي في الأيام بعد التوقف. لذا تراقب الحرارة وتضبط كما هو موصوف بعد إعادة التدفئة، لا أثناء مرحلة التبريد فقط.',
       },
       {
         q: 'Hypotension after resuscitation is managed with:',
@@ -8623,8 +8623,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Algorithms to know cold',
         tAr: 'خوارزميات تُحفظ بإتقان',
-        en: 'Cardiac arrest: recognise, call, compress 100 to 120 per minute at 5 to 6 cm, ventilate 30:2, attach the defibrillator, shock shockable rhythms, give adrenaline 1 mg every 3 to 5 minutes and amiodarone after the third shock. Anaphylaxis: adrenaline 0.5 mg intramuscular to the outer thigh, repeat after 5 minutes. Tension pneumothorax: decompress. Opioid overdose: naloxone.',
-        ar: 'توقف القلب: تعرّف واتصل واضغط 100-120 في الدقيقة بعمق 5-6 سم واهوِ 30:2 ووصل المزيل واصدم النظم القابل للصدم وأعطِ أدرينالين 1 ملغ كل 3-5 دقائق وأميودارون بعد الصدمة الثالثة. التأق: أدرينالين 0.5 ملغ عضلياً في الفخذ الخارجي ويكرر بعد 5 دقائق. استرواح الصدر الضاغط: فرّغ. جرعة الأفيونات الزائدة: نالوكسون.',
+        en: 'Cardiac arrest: recognise, call, compress 100 to 120 per minute at 5 to 6 cm, ventilate 30:2, attach the defibrillator, shock shockable rhythms, give adrenaline 1 mg every 3 to 5 minutes and amiodarone after the third shock. Anaphylaxis: adrenaline 0.5 mg intramuscular to the outer thigh, repeat after 5 minutes. Tension pneumothorax: decompress. Opioid overdose: naloxone. In the resuscitation bay, you notice a patient who is unresponsive with no pulse. You call for help, start high-quality chest compressions and attach the defibrillator with minimal interruption. If the rhythm is shockable you deliver the shock as directed, resume compressions at once, give prescribed adrenaline in the cycle, and recheck rhythm and response.',
+        ar: 'توقف القلب: تعرّف واتصل واضغط 100-120 في الدقيقة بعمق 5-6 سم واهوِ 30:2 ووصل المزيل واصدم النظم القابل للصدم وأعطِ أدرينالين 1 ملغ كل 3-5 دقائق وأميودارون بعد الصدمة الثالثة. التأق: أدرينالين 0.5 ملغ عضلياً في الفخذ الخارجي ويكرر بعد 5 دقائق. استرواح الصدر الضاغط: فرّغ. جرعة الأفيونات الزائدة: نالوكسون. في منطقة الإنعاش، تلاحظ مريضاً غير مستجيب وبلا نبض. تطلب المساعدة، وتبدأ ضغطات صدر عالية الجودة وتوصل مزيل الرجفان بأقل انقطاع. وإن كان النظم قابلاً للصدم تعطي الصدمة كما هو موجه، وتستأنف الضغطات فوراً، وتعطي الأدرينالين الموصوف في الدورة، وتعيد فحص النظم والاستجابة.',
         kp: [
           'CPR: 100-120/min, 5-6 cm, 30:2; adrenaline 1 mg every 3-5 min',
           'Anaphylaxis: IM adrenaline 0.5 mg, repeat at 5 minutes',
@@ -8639,8 +8639,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Red flags that reorder priorities',
         tAr: 'علامات حمراء تعيد ترتيب الأولويات',
-        en: 'Some findings override the algorithm you were following: a silent chest in asthma, stridor, unequal pupils with a falling consciousness level, a rigid abdomen after trauma, a pulse deficit between radial and central, and a lactate that keeps rising. In sepsis, hypotension after fluids means vasopressors and critical care, not more fluids alone. Recognising these early is what separates competence from routine.',
-        ar: 'بعض النتائج تتجاوز الخوارزمية المتبعة: صدر صامت في الربو والصفير الشهيقي وعدم تساوي الحدقتين مع هبوط الوعي والبطن المتصلب بعد الرضح وفرق النبض بين الكعبري والمركزي ولاكتات يرتفع باستمرار. وفي الإنتان يعني هبوط الضغط بعد السوائل رافعات ورعاية حرجة لا سوائل أكثر وحدها. والوعي المبكر بهذه يفصل الكفاءة عن الروتين.',
+        en: 'Some findings override the algorithm you were following: a silent chest in asthma, stridor, unequal pupils with a falling consciousness level, a rigid abdomen after trauma, a pulse deficit between radial and central, and a lactate that keeps rising. In sepsis, hypotension after fluids means vasopressors and critical care, not more fluids alone. Recognising these early is what separates competence from routine. On your shift, a patient with suspected sepsis develops hypotension despite fluid administration. You recognise this as a red flag, immediately escalate to critical care, and initiate vasopressors as prescribed. You recheck the patient’s blood pressure, lactate levels, and overall response to treatment.',
+        ar: 'بعض النتائج تتجاوز الخوارزمية المتبعة: صدر صامت في الربو والصفير الشهيقي وعدم تساوي الحدقتين مع هبوط الوعي والبطن المتصلب بعد الرضح وفرق النبض بين الكعبري والمركزي ولاكتات يرتفع باستمرار. وفي الإنتان يعني هبوط الضغط بعد السوائل رافعات ورعاية حرجة لا سوائل أكثر وحدها. والوعي المبكر بهذه يفصل الكفاءة عن الروتين. أثناء مناوبتك، يصاب مريض يشتبه في إصابته بالإنتان بانخفاض ضغط الدم على الرغم من إعطاء السوائل. تدرك هذا كعلامة خطر، وتصعد الحالة فورًا إلى العناية المركزة، وتبدأ رافعات الضغط حسب الوصفة الطبية. تعيد فحص ضغط دم المريض، ومستويات اللاكتات، واستجابته العامة للعلاج.',
         kp: [
           'Silent chest, stridor, unequal pupils, rigid abdomen are red flags',
           'Rising lactate and pulse deficit demand escalation',
@@ -8655,8 +8655,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Safety checks under pressure',
         tAr: 'فحوص السلامة تحت الضغط',
-        en: 'High-pressure care breeds error, and the checks that prevent it are simple: right patient, right drug, right dose, right route, right time; verbal read-back of every critical order; a second checker for high-alert drugs and blood; labelling every line and syringe; and closing the loop on results. Slow down at the moments that matter instead of speeding up everywhere.',
-        ar: 'الرعاية تحت الضغط تولّد الأخطاء والفحوص التي تمنعها بسيطة: المريض الصحيح والدواء والجرعة والطريق والوقت الصحيح، وإعادة قراءة كل أمر حرج، ومدقق ثانٍ للأدوية عالية الخطورة والدم، ووسم كل خط ومحقنة، وإغلاق الحلقة على النتائج. وأبطئ في اللحظات المهمة بدل الإسراع في كل شيء.',
+        en: 'High-pressure care breeds error, and the checks that prevent it are simple: right patient, right drug, right dose, right route, right time; verbal read-back of every critical order; a second checker for high-alert drugs and blood; labelling every line and syringe; and closing the loop on results. Slow down at the moments that matter instead of speeding up everywhere. In the critical care unit, you prepare to administer a high-alert medication to a patient. You perform a safety check, confirming the right patient, drug, dose, route, and time, and verbally read back the order. After a second nurse checks the preparation, you label the syringe and document the administration, ensuring accuracy.',
+        ar: 'الرعاية تحت الضغط تولّد الأخطاء والفحوص التي تمنعها بسيطة: المريض الصحيح والدواء والجرعة والطريق والوقت الصحيح، وإعادة قراءة كل أمر حرج، ومدقق ثانٍ للأدوية عالية الخطورة والدم، ووسم كل خط ومحقنة، وإغلاق الحلقة على النتائج. وأبطئ في اللحظات المهمة بدل الإسراع في كل شيء. في وحدة العناية المركزة، تستعد لإعطاء دواء عالي الخطورة لمريض. تقوم بفحص السلامة، وتتأكد من المريض الصحيح، والدواء الصحيح، والجرعة الصحيحة، والطريق الصحيح، والوقت الصحيح، وتقرأ الأمر شفهيًا. بعد أن يتحقق ممرض آخر من التحضير، تقوم بتسمية الحقنة وتوثيق الإعطاء، مع ضمان الدقة.',
         kp: [
           'Five rights plus read-back on every critical order',
           'Second checker for high-alert drugs and blood',
@@ -8671,8 +8671,8 @@ const AUTHORED: AuthoredLesson[] = [
       {
         t: 'Exam technique',
         tAr: 'أسلوب الامتحان',
-        en: 'Emergency questions test priority. Ask what is most life-threatening now, what the nurse does first, and what is the assessment before the action. Eliminate options that delay treatment for assessment when the patient is unstable, and options that delegate nursing judgment you cannot delegate. Read the stem for the word "first", "initial" and "priority" and answer that question, not the one you expected.',
-        ar: 'أسئلة الطوارئ تختبر الأولوية. اسأل ما الأكثر تهديداً للحياة الآن وما يفعله الممرض أولاً وما التقييم قبل الإجراء. واستبعد الخيارات التي تؤخر العلاج لأجل التقييم حين يكون المريض غير مستقر والخيارات التي تفوض حكماً تمريضياً لا يمكن تفويضه. واقرأ السؤال بحثاً عن "أولاً" و"مبدئياً" و"الأولوية" وأجب عن ذلك السؤال لا عن الذي توقعته.',
+        en: 'Emergency questions test priority. Ask what is most life-threatening now, what the nurse does first, and what is the assessment before the action. Eliminate options that delay treatment for assessment when the patient is unstable, and options that delegate nursing judgment you cannot delegate. Read the stem for the word "first", "initial" and "priority" and answer that question, not the one you expected. During handover, you are asked about a patient with respiratory distress. You prioritise assessing the airway and breathing, recognising stridor as a red flag. You state the first action clearly: call for help, position and give prescribed oxygen while escalating the threatened airway, rather than delaying for a full assessment.',
+        ar: 'أسئلة الطوارئ تختبر الأولوية. اسأل ما الأكثر تهديداً للحياة الآن وما يفعله الممرض أولاً وما التقييم قبل الإجراء. واستبعد الخيارات التي تؤخر العلاج لأجل التقييم حين يكون المريض غير مستقر والخيارات التي تفوض حكماً تمريضياً لا يمكن تفويضه. واقرأ السؤال بحثاً عن "أولاً" و"مبدئياً" و"الأولوية" وأجب عن ذلك السؤال لا عن الذي توقعته. أثناء التسليم، يُسأل عن مريض يعاني من ضيق في التنفس. تعطي الأولوية لتقييم مجرى الهواء والتنفس، وتدرك صوت الصرير كعلامة خطر. تذكر الإجراء الأول بوضوح: طلب المساعدة والوضعية وإعطاء الأكسجين الموصوف مع تصعيد خطر مجرى الهواء، بدل التأخير لتقييم كامل.',
         kp: [
           'Priority questions: what kills first, what does the nurse do first',
           'Do not delay treatment for assessment in an unstable patient',
@@ -8692,8 +8692,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['60-80 per minute', '100-120 per minute', '140-160 per minute', 'As fast as possible'],
         oAr: ['60-80 في الدقيقة', '100-120 في الدقيقة', '140-160 في الدقيقة', 'بأسرع ما يمكن'],
         c: 1,
-        e: 'Too slow reduces flow; too fast reduces depth and filling.',
-        eAr: 'البطء يقلل التدفق والسرعة الزائدة تقلل العمق والامتلاء.',
+        e: 'Too slow reduces flow; too fast reduces depth and filling. Rate, depth, full recoil and minimal interruptions together determine how much blood each compression actually moves.',
+        eAr: 'البطء يقلل التدفق والسرعة الزائدة تقلل العمق والامتلاء. فالمعدل والعمق والارتداد الكامل وأقل انقطاعات معاً تحدد كمية الدم التي يحركها كل ضغط فعلياً.',
       },
       {
         q: 'Adrenaline in adult cardiac arrest is given as:',
@@ -8701,8 +8701,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['0.5 mg IM once', '1 mg IV every 3 to 5 minutes', '3 mg IV once', '0.1 mg IV every minute'],
         oAr: ['0.5 ملغ عضلياً مرة', '1 ملغ وريدياً كل 3-5 دقائق', '3 ملغ وريدياً مرة', '0.1 ملغ وريدياً كل دقيقة'],
         c: 1,
-        e: 'The 1 mg IV dose is repeated on the 3 to 5 minute cycle.',
-        eAr: 'جرعة 1 ملغ وريدياً تكرر كل 3 إلى 5 دقائق حسب الاستجابة.',
+        e: 'The 1 mg IV dose is repeated on the 3 to 5 minute cycle. The dose and timing are announced and documented during the arrest so the team leader can track what has been given.',
+        eAr: 'جرعة 1 ملغ وريدياً تكرر كل 3 إلى 5 دقائق حسب الاستجابة. وتعلن الجرعة والتوقيت ويوثقان أثناء التوقف حتى يتتبع قائد الفريق ما أُعطي.',
       },
       {
         q: 'First-line treatment for anaphylaxis is:',
@@ -8719,8 +8719,8 @@ const AUTHORED: AuthoredLesson[] = [
         o: ['Improvement', 'Near-fatal airflow obstruction requiring immediate escalation', 'Normal finding', 'Need for a beta blocker'],
         oAr: ['تحسناً', 'انسداداً وشيكاً للهواء يستدعي تصعيداً فورياً', 'نتيجة طبيعية', 'حاجة لحاصر بيتا'],
         c: 1,
-        e: 'Absent wheeze means too little air is moving to make sound.',
-        eAr: 'غياب الأزيز يعني أن الهواء المتحرك أقل من أن يُحدث صوتاً.',
+        e: 'Absent wheeze means too little air is moving to make sound. A quieter chest in a tiring patient is deterioration, not improvement, and needs immediate senior and critical care escalation.',
+        eAr: 'غياب الأزيز يعني أن الهواء المتحرك أقل من أن يُحدث صوتاً. فصدر أهدأ عند مريض يتعب هو تدهور لا تحسن، ويحتاج تصعيداً فورياً للمسؤول والعناية المركزة.',
       },
       {
         q: 'Which finding after trauma demands immediate decompression?',

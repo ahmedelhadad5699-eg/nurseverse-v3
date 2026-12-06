@@ -22,6 +22,14 @@ import { dayString, nextReviewFor } from '../agents/studyCoach';
 import type { CardReview } from '../agents/studyCoach';
 import { applyAttemptToReviews, reviewAfterAnswer } from '../agents/reviewQueue';
 import type { ReviewItem } from '../agents/reviewQueue';
+import {
+  applySimulationResult,
+  sanitizeSimulationProgress,
+  type SimulationProgress,
+  type SimulationResult,
+} from '../simulation/progress';
+
+export type { SimulationProgress, SimulationResult };
 
 export interface FlashcardMastery {
   known: number;
@@ -52,6 +60,8 @@ export interface ProgressState {
   cardReviews: Record<string, CardReview>;
   /** Per-question spaced-repetition state for missed quiz questions. */
   reviewItems: Record<string, ReviewItem>;
+  /** Completed simulation runs per scenario (educational scores only). */
+  simulationProgress: SimulationProgress;
 }
 
 export interface ProgressContextValue extends ProgressState {
@@ -69,6 +79,8 @@ export interface ProgressContextValue extends ProgressState {
   recordCardReview: (cardId: string, knewIt: boolean) => void;
   /** Records one Smart Review answer and reschedules that question. */
   recordReviewAnswer: (questionId: string, setId: string, correct: boolean) => void;
+  /** Records one completed simulation run (attempts/best/last per scenario). */
+  recordSimulationResult: (result: SimulationResult) => void;
   resetProgress: () => void;
 }
 
@@ -84,6 +96,8 @@ interface PersistedProgress {
   quizAttempts?: Record<string, QuizAttempt>;
   cardReviews?: Record<string, CardReview>;
   reviewItems?: Record<string, ReviewItem>;
+  /** Optional: payloads saved before simulation results existed omit it. */
+  simulationProgress?: SimulationProgress;
 }
 
 function parsePersisted(raw: string | null): PersistedProgress | null {
@@ -109,6 +123,9 @@ function parsePersisted(raw: string | null): PersistedProgress | null {
         p.cardReviews && typeof p.cardReviews === 'object' ? p.cardReviews : {},
       reviewItems:
         p.reviewItems && typeof p.reviewItems === 'object' ? p.reviewItems : {},
+      // Legacy payloads have no simulationProgress; corrupted entries
+      // are dropped without touching the rest of the progress.
+      simulationProgress: sanitizeSimulationProgress(p.simulationProgress),
     };
   } catch {
     return null;
@@ -125,6 +142,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
   const [quizAttempts, setQuizAttempts] = useState<Record<string, QuizAttempt>>({});
   const [cardReviews, setCardReviews] = useState<Record<string, CardReview>>({});
   const [reviewItems, setReviewItems] = useState<Record<string, ReviewItem>>({});
+  const [simulationProgress, setSimulationProgress] = useState<SimulationProgress>({});
   const [loaded, setLoaded] = useState(false);
   // Skip the first save: it would overwrite stored progress with the
   // empty initial state before the load completes.
@@ -145,6 +163,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
           setQuizAttempts(persisted.quizAttempts ?? {});
           setCardReviews(persisted.cardReviews ?? {});
           setReviewItems(persisted.reviewItems ?? {});
+          setSimulationProgress(persisted.simulationProgress ?? {});
         }
       } catch {
         // Storage unavailable (e.g. web export) — start empty.
@@ -171,6 +190,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       quizAttempts,
       cardReviews,
       reviewItems,
+      simulationProgress,
     };
     (async () => {
       try {
@@ -187,6 +207,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     quizAttempts,
     cardReviews,
     reviewItems,
+    simulationProgress,
   ]);
 
   // Cloud sync for a signed-in user. Offline-first: the local save above always
@@ -365,6 +386,14 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     });
   }, [recordActivity]);
 
+  const recordSimulationResult = useCallback(
+    (result: SimulationResult) => {
+      recordActivity();
+      setSimulationProgress((prev) => applySimulationResult(prev, result));
+    },
+    [recordActivity],
+  );
+
   const resetProgress = useCallback(() => {
     setCompletedLessonIds(new Set());
     setQuizBestScores({});
@@ -373,6 +402,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     setQuizAttempts({});
     setCardReviews({});
     setReviewItems({});
+    setSimulationProgress({});
   }, []);
 
   const value = useMemo<ProgressContextValue>(
@@ -384,6 +414,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       quizAttempts,
       cardReviews,
       reviewItems,
+      simulationProgress,
       loaded,
       markLessonComplete,
       markLessonIncomplete,
@@ -393,6 +424,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       recordQuizAttempt,
       recordCardReview,
       recordReviewAnswer,
+      recordSimulationResult,
       resetProgress,
     }),
     [
@@ -403,6 +435,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       quizAttempts,
       cardReviews,
       reviewItems,
+      simulationProgress,
       loaded,
       markLessonComplete,
       markLessonIncomplete,
@@ -412,6 +445,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       recordQuizAttempt,
       recordCardReview,
       recordReviewAnswer,
+      recordSimulationResult,
       resetProgress,
     ],
   );
@@ -436,6 +470,7 @@ const EMPTY_PROGRESS: ProgressContextValue = {
   quizAttempts: {},
   cardReviews: {},
   reviewItems: {},
+  simulationProgress: {},
   loaded: true,
   markLessonComplete: () => {},
   markLessonIncomplete: () => {},
@@ -445,6 +480,7 @@ const EMPTY_PROGRESS: ProgressContextValue = {
   recordQuizAttempt: () => {},
   recordCardReview: () => {},
   recordReviewAnswer: () => {},
+  recordSimulationResult: () => {},
   resetProgress: () => {},
 };
 

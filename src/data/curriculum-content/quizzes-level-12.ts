@@ -31,8 +31,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "دردشة اجتماعية"
         ],
         correctIndex: 1,
-        explanation: "Its purpose and accountability make it professional.",
-        explanationAr: "هدفها ومسؤوليتها يجعلانها مهنية."
+        explanation: "Its purpose and accountability make it professional. Friendships are reciprocal, whereas professional care focuses entirely on the patient's welfare.",
+        explanationAr: "هدفها ومسؤوليتها يجعلانها مهنية. الصداقات متبادلة، بينما تركز الرعاية المهنية بالكامل على رفاهية المريض."
       },
       {
         id: "q-L12-001-02",
@@ -51,8 +51,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الإعجاب بالمريض"
         ],
         correctIndex: 2,
-        explanation: "Acceptance of the person is not approval of conduct.",
-        explanationAr: "قبول الشخص ليس موافقة على السلوك."
+        explanation: "Acceptance of the person is not approval of conduct. Separating the individual from their actions preserves dignity while setting clear standards.",
+        explanationAr: "قبول الشخص ليس موافقة على السلوك. الفصل بين الفرد وأفعاله يحافظ على الكرامة مع وضع معايير واضحة."
       },
       {
         id: "q-L12-001-03",
@@ -71,8 +71,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "أصيلة ومتسقة"
         ],
         correctIndex: 3,
-        explanation: "Words, feelings and actions match.",
-        explanationAr: "الكلمات والمشاعر والأفعال تتطابق."
+        explanation: "Words, feelings and actions match. Authenticity prevents mixed messages and builds genuine trust in the therapeutic alliance.",
+        explanationAr: "الكلمات والمشاعر والأفعال تتطابق. الأصالة تمنع الرسائل المتباينة وتبني ثقة حقيقية في التحالف العلاجي."
       },
       {
         id: "q-L12-001-04",
@@ -91,8 +91,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "المتابعة"
         ],
         correctIndex: 0,
-        explanation: "The orientation phase establishes the contract.",
-        explanationAr: "مرحلة التوجيه تؤسس العقد."
+        explanation: "The orientation phase establishes the contract. Establishing clear expectations early prevents misunderstandings and lowers patient anxiety.",
+        explanationAr: "مرحلة التوجيه تؤسس العقد. وضع توقعات واضحة مبكراً يمنع سوء الفهم ويقلل قلق المريض."
       },
       {
         id: "q-L12-001-05",
@@ -111,8 +111,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الرفض بغضب"
         ],
         correctIndex: 1,
-        explanation: "Policy and boundaries protect the relationship.",
-        explanationAr: "السياسة والحدود تحميان العلاقة."
+        explanation: "Policy and boundaries protect the relationship. Accepting gifts can compromise professional objectivity and create feelings of obligation.",
+        explanationAr: "السياسة والحدود تحميان العلاقة. قبول الهدايا قد يضر بالموضوعية المهنية ويخلق شعوراً بالالتزام."
       },
       {
         id: "q-L12-001-06",
@@ -131,8 +131,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "يُتجنب تماماً"
         ],
         correctIndex: 2,
-        explanation: "Limited disclosure can help if purposeful.",
-        explanationAr: "الإفصاح المحدود يفيد إن كان هادفاً."
+        explanation: "Limited disclosure can help if purposeful. Sharing too much shifts the clinical focus inappropriately onto the nurse's life.",
+        explanationAr: "الإفصاح المحدود يفيد إن كان هادفاً. مشاركة الكثير تنقل التركيز السريري بشكل غير لائق إلى حياة الممرض."
       },
       {
         id: "q-L12-001-07",
@@ -151,8 +151,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "رعاية صديق مقرب"
         ],
         correctIndex: 3,
-        explanation: "Two roles conflict and objectivity is lost.",
-        explanationAr: "دوران متعارضان وتفقد الموضوعية."
+        explanation: "Two roles conflict and objectivity is lost. Dual roles blur professional boundaries and severely impair clinical objectivity.",
+        explanationAr: "دوران متعارضان وتفقد الموضوعية. الأدوار المزدوجة تغيم الحدود المهنية وتضعف الموضوعية السريرية بشدة."
       },
       {
         id: "q-L12-001-08",
@@ -171,8 +171,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "العقاب بالصمت"
         ],
         correctIndex: 0,
-        explanation: "Naming and exploring repairs the alliance.",
-        explanationAr: "التسمية والاستكشاف تصلح التحالف."
+        explanation: "Naming and exploring repairs the alliance. Addressing tension directly models healthy communication and repairs therapeutic trust.",
+        explanationAr: "التسمية والاستكشاف تصلح التحالف. معالجة التوتر مباشرة تمثل نموذجاً للتواصل الصحي وتصلح الثقة العلاجية."
       },
       {
         id: "q-L12-001-09",
@@ -191,8 +191,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "ممرضة جديدة بدون إشعار"
         ],
         correctIndex: 1,
-        explanation: "Planned endings prevent abandonment feelings.",
-        explanationAr: "النهايات المخططة تمنع إحساس الهجر."
+        explanation: "Planned endings prevent abandonment feelings. Structured closures help patients process loss and reduce feelings of abandonment.",
+        explanationAr: "النهايات المخططة تمنع إحساس الهجر. النهايات المنظمة تساعد المرضى على معالجة الفقد وتقليل مشاعر الهجر."
       },
       {
         id: "q-L12-001-10",
@@ -211,8 +211,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "طلب قبول زميل"
         ],
         correctIndex: 2,
-        explanation: "Social contact breaches professional boundaries.",
-        explanationAr: "التواصل الاجتماعي يخرق الحدود المهنية."
+        explanation: "Social contact breaches professional boundaries. Online connections expose personal information and violate standard clinical boundaries.",
+        explanationAr: "التواصل الاجتماعي يخرق الحدود المهنية. الاتصالات عبر الإنترنت تكشف المعلومات الشخصية وتخرق الحدود السريرية القياسية."
       },
       {
         id: "q-L12-001-11",
@@ -231,8 +231,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الاعتراف بالانتقال المعاكس وطلب الإشراف"
         ],
         correctIndex: 3,
-        explanation: "Supervision helps use feelings safely.",
-        explanationAr: "الإشراف يساعد على استخدام المشاعر بأمان."
+        explanation: "Supervision helps use feelings safely. Recognizing emotional reactions prevents countertransference from harming patient care.",
+        explanationAr: "الإشراف يساعد على استخدام المشاعر بأمان. الاعتراف بردود الفعل العاطفية يمنع انتقال المشاعر المضاد من إضرار رعاية المريض."
       },
       {
         id: "q-L12-001-12",
@@ -251,8 +251,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "قصص شخصية طويلة"
         ],
         correctIndex: 0,
-        explanation: "Reliability is the foundation of trust.",
-        explanationAr: "الموثوقية أساس الثقة."
+        explanation: "Reliability is the foundation of trust. Predictable interactions and dependable presence create a safe environment for healing.",
+        explanationAr: "الموثوقية أساس الثقة. التفاعلات المتوقعة والوجود المعتمد عليه يخلقان بيئة آمنة للشفاء."
       }
     ]
   },
@@ -282,8 +282,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "يقترح الإجابة"
         ],
         correctIndex: 2,
-        explanation: "Open questions encourage fuller responses.",
-        explanationAr: "الأسئلة المفتوحة تشجع إجابات أوسع."
+        explanation: "Open questions encourage fuller responses. Closed questions halt exploration by demanding simple yes or no answers.",
+        explanationAr: "الأسئلة المفتوحة تشجع إجابات أوسع. الأسئلة المغلقة توقف الاستكشاف من خلال طلب إجابات بسيطة بنعم أو لا."
       },
       {
         id: "q-L12-002-02",
@@ -302,8 +302,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إعادة شعور أو كلمات المريض"
         ],
         correctIndex: 3,
-        explanation: "It helps the patient hear themselves.",
-        explanationAr: "يساعد المريض على سماع نفسه."
+        explanation: "It helps the patient hear themselves. Repeating back exact words validates the individual and fosters self-awareness.",
+        explanationAr: "يساعد المريض على سماع نفسه. إعادة الكلمات الدقيقة تعزز التحقق من الفرد وتشجع الوعي الذاتي."
       },
       {
         id: "q-L12-002-03",
@@ -322,8 +322,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "مفيد دائماً"
         ],
         correctIndex: 0,
-        explanation: "It signals that fear is unwelcome.",
-        explanationAr: "يوحي بأن الخوف غير مرحب."
+        explanation: "It signals that fear is unwelcome. Dismissing real emotional distress prevents genuine therapeutic connection.",
+        explanationAr: "يوحي بأن الخوف غير مرحب. رفض الضيق العاطفي الحقيقي يمنع التواصل العلاجي الحقيقي."
       },
       {
         id: "q-L12-002-04",
@@ -342,8 +342,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "أخبرني بالمزيد"
         ],
         correctIndex: 1,
-        explanation: "Why questions often sound accusatory.",
-        explanationAr: "أسئلة لماذا تبدو اتهامية."
+        explanation: "Why questions often sound accusatory. Using why often forces justification, making individuals defensive and guarded.",
+        explanationAr: "أسئلة لماذا تبدو اتهامية. استخدام لماذا يجبر غالباً على التبرير، مما يجعل الأفراد دفاعيين ومتحفظين."
       },
       {
         id: "q-L12-002-05",
@@ -362,8 +362,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الابتعاد مشياً"
         ],
         correctIndex: 2,
-        explanation: "Level positioning reduces threat.",
-        explanationAr: "الجلوس في المستوى يقلل التهديد."
+        explanation: "Level positioning reduces threat. Matching eye-level posture minimizes power imbalances and eases anxiety.",
+        explanationAr: "الجلوس في المستوى يقلل التهديد. مطابقة وضعية مستوى العين تقلل اختلالات القوة وتخفف القلق."
       },
       {
         id: "q-L12-002-06",
@@ -382,8 +382,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تقديم حضور هادئ بدون ضغط"
         ],
         correctIndex: 3,
-        explanation: "Presence builds safety over time.",
-        explanationAr: "الحضور يبني الأمان تدريجياً."
+        explanation: "Presence builds safety over time. Patient pacing builds safety without overwhelming fragile emotional states.",
+        explanationAr: "الحضور يبني الأمان تدريجياً. الوتيرة الصبورة تبني الأمان دون إرهاق الحالات العاطفية الهشة."
       },
       {
         id: "q-L12-002-07",
@@ -402,8 +402,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التهديد بالتخريج"
         ],
         correctIndex: 0,
-        explanation: "Calm acknowledgement de-escalates.",
-        explanationAr: "الاعتراف الهادئ يهدئ."
+        explanation: "Calm acknowledgement de-escalates. Setting firm behavioral boundaries maintains unit safety while validating feelings.",
+        explanationAr: "الاعتراف الهادئ يهدئ. وضع حدود سلوكية صارمة يحافظ على أمان الوحدة مع التحقق من المشاعر."
       },
       {
         id: "q-L12-002-08",
@@ -422,8 +422,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "يظهر الخبرة"
         ],
         correctIndex: 1,
-        explanation: "Plain language supports understanding.",
-        explanationAr: "اللغة البسيطة تدعم الفهم."
+        explanation: "Plain language supports understanding. Clinical terminology isolates patients and creates barriers to safe communication.",
+        explanationAr: "اللغة البسيطة تدعم الفهم. المصطلحات السريرية تعزل المرضى وتخلق حواجز أمام التواصل الآمن."
       },
       {
         id: "q-L12-002-09",
@@ -442,8 +442,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التلخيص"
         ],
         correctIndex: 2,
-        explanation: "Interruption signals impatience.",
-        explanationAr: "المقاطعة تدل على نفاد الصبر."
+        explanation: "Interruption signals impatience. Cutting off speech signals disinterest and shuts down emotional expression.",
+        explanationAr: "المقاطعة تدل على نفاد الصبر. قطع الكلام يشير إلى عدم الاهتمام ويغلق التعبير العاطفي."
       },
       {
         id: "q-L12-002-10",
@@ -462,8 +462,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تطمين كاذب يغلق المحادثة"
         ],
         correctIndex: 3,
-        explanation: "It dismisses the feeling instead of exploring it.",
-        explanationAr: "يتجاهل الشعور بدل استكشافه."
+        explanation: "It dismisses the feeling instead of exploring it. Minimizing distress cuts off communication rather than addressing core fears.",
+        explanationAr: "يتجاهل الشعور بدل استكشافه. تقليل الضيق يقطع التواصل بدلاً من معالجة المخاوف الأساسية."
       },
       {
         id: "q-L12-002-11",
@@ -482,8 +482,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تغيير الموضوع"
         ],
         correctIndex: 0,
-        explanation: "Transparency reduces suspiciousness.",
-        explanationAr: "الشفافية تقلل الارتياب."
+        explanation: "Transparency reduces suspiciousness. Open transparency counters paranoia by removing secretive environmental triggers.",
+        explanationAr: "الشفافية تقلل الارتياب. الشفافية المفتوحة تقلل الارتياب بإزالة المحفزات البيئية السرية."
       },
       {
         id: "q-L12-002-12",
@@ -502,8 +502,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إعطاء نصيحة"
         ],
         correctIndex: 1,
-        explanation: "Allowing emotion without interruption supports processing.",
-        explanationAr: "إتاحة المشاعر دون مقاطعة تدعم المعالجة."
+        explanation: "Allowing emotion without interruption supports processing. Quiet acceptance allows vulnerable individuals to process difficult emotions safely.",
+        explanationAr: "إتاحة المشاعر دون مقاطعة تدعم المعالجة. القبول الهادئ يسمح للأفراد الضعفاء بمعالجة المشاعر الصعبة بأمان."
       }
     ]
   },
@@ -533,8 +533,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "وصف ملاحظ منظم في هذه اللحظة"
         ],
         correctIndex: 3,
-        explanation: "It describes current state, not diagnosis.",
-        explanationAr: "يصف الحالة الحالية لا التشخيص."
+        explanation: "It describes current state, not diagnosis. It avoids premature labelling and focuses on observable signs.",
+        explanationAr: "يصف الحالة الحالية لا التشخيص. يتجنب التصنيف المبكر ويركز على العلامات القابلة للملاحظة."
       },
       {
         id: "q-L12-003-02",
@@ -553,8 +553,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "اختبار ذاكرة"
         ],
         correctIndex: 0,
-        explanation: "Mood is subjective and self reported.",
-        explanationAr: "المزاج ذاتي ويُبلّغ عنه المريض."
+        explanation: "Mood is subjective and self reported. Objective observers cannot directly feel another person's emotional state.",
+        explanationAr: "المزاج ذاتي ويُبلّغ عنه المريض. لا يستطيع المراقبون الموضوعيون استشعار الحالة العاطفية لشخص آخر بشكل مباشر."
       },
       {
         id: "q-L12-003-03",
@@ -573,8 +573,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الاستبصار"
         ],
         correctIndex: 1,
-        explanation: "Affect is what the nurse observes.",
-        explanationAr: "الوجدان ما تلاحظه الممرضة."
+        explanation: "Affect is what the nurse observes. External emotional expression is visible for the clinician to document.",
+        explanationAr: "الوجدان ما تلاحظه الممرضة. التعبير العاطفي الخارجي مرئي ليقوم الطبيب بتوثيقه."
       },
       {
         id: "q-L12-003-04",
@@ -593,8 +593,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "هلوسة"
         ],
         correctIndex: 2,
-        explanation: "Form concerns how thought flows.",
-        explanationAr: "الشكل يخص تدفق التفكير."
+        explanation: "Form concerns how thought flows. Rapid shifting topics demonstrate disorganized structural pathways.",
+        explanationAr: "الشكل يخص تدفق التفكير. المواضيع المتغيرة بسرعة توضح مسارات هيكلية غير منظمة."
       },
       {
         id: "q-L12-003-05",
@@ -613,8 +613,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "ضلالة اضطهاد"
         ],
         correctIndex: 3,
-        explanation: "Content concerns what is thought.",
-        explanationAr: "المحتوى يخص ما يُفكر فيه."
+        explanation: "Content concerns what is thought. False fixed beliefs reflect the thematic material of cognition.",
+        explanationAr: "المحتوى يخص ما يُفكر فيه. المعتقدات الثابتة الخاطئة تعكس المواد الموضوعية للإدراك."
       },
       {
         id: "q-L12-003-06",
@@ -633,8 +633,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التوجه"
         ],
         correctIndex: 0,
-        explanation: "It predicts engagement with treatment.",
-        explanationAr: "يتنبأ بالمشاركة في العلاج."
+        explanation: "It predicts engagement with treatment. Acknowledging illness encourages active partnership in recovery.",
+        explanationAr: "يتنبأ بالمشاركة في العلاج. الاعتراف بالمرض يشجع على الشراكة النشطة في التعافي."
       },
       {
         id: "q-L12-003-07",
@@ -653,8 +653,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "محترس"
         ],
         correctIndex: 1,
-        explanation: "It is a judgement rather than an observation.",
-        explanationAr: "إنه حكم شخصي لا ملاحظة موضوعية قابلة للتحقق."
+        explanation: "It is a judgement rather than an observation. Pejorative labels stigmatize patients and lack clinical precision.",
+        explanationAr: "إنه حكم شخصي لا ملاحظة موضوعية قابلة للتحقق. التصنيفات المهينة توصم المرضى وتفتقر إلى الدقة السريرية."
       },
       {
         id: "q-L12-003-08",
@@ -673,8 +673,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "مقياس الألم"
         ],
         correctIndex: 2,
-        explanation: "These are the standard spheres.",
-        explanationAr: "هذه المجالات المعيارية."
+        explanation: "These are the standard spheres. Evaluating temporal and spatial awareness detects confusion rapidly.",
+        explanationAr: "هذه المجالات المعيارية. تقييم الوعي الزمني والمكاني يكتشف الارتباك بسرعة."
       },
       {
         id: "q-L12-003-09",
@@ -693,8 +693,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "هلوسة"
         ],
         correctIndex: 3,
-        explanation: "Perception without a stimulus is a hallucination.",
-        explanationAr: "الإدراك بلا مؤثر هلوسة."
+        explanation: "Perception without a stimulus is a hallucination. Sensory experiences without external triggers indicate psychosis.",
+        explanationAr: "الإدراك بلا مؤثر هلوسة. الخبرات الحسية بدون محفزات خارجية تشير إلى الذهان."
       },
       {
         id: "q-L12-003-10",
@@ -713,8 +713,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "اضحك مع المريض"
         ],
         correctIndex: 0,
-        explanation: "Affect may not match content and risk must be assessed.",
-        explanationAr: "الوجدان قد لا يطابق المحتوى ويجب تقييم الخطر."
+        explanation: "Affect may not match content and risk must be assessed. Mismatched emotional expression never rules out genuine danger.",
+        explanationAr: "الوجدان قد لا يطابق المحتوى ويجب تقييم الخطر. التعبير العاطفي غير المتطابق لا يستبعد أبداً الخطر الحقيقي."
       },
       {
         id: "q-L12-003-11",
@@ -733,8 +733,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "وعي طبيعي"
         ],
         correctIndex: 1,
-        explanation: "Delirium is acute and fluctuating.",
-        explanationAr: "الهذيان يبدأ حاداً ويتقلب انتباهه خلال اليوم."
+        explanation: "Delirium is acute and fluctuating. Rapid cognitive shifts differentiate acute organic states from dementia.",
+        explanationAr: "الهذيان يبدأ حاداً ويتقلب انتباهه خلال اليوم. التحولات المعرفية السريعة تميز الحالات العضوية الحادة عن الخرف."
       },
       {
         id: "q-L12-003-12",
@@ -753,8 +753,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "مطلوبة قانونياً فقط"
         ],
         correctIndex: 2,
-        explanation: "Quotes are objective and checkable.",
-        explanationAr: "الاقتباسات موضوعية وقابلة للتحقق."
+        explanation: "Quotes are objective and checkable. Verbatim records prevent subjective interpretation by staff.",
+        explanationAr: "الاقتباسات موضوعية وقابلة للتحقق. السجلات الحرفية تمنع التفسير الذاتي من قبل الموظفين."
       }
     ]
   },
@@ -784,8 +784,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "10 سنوات"
         ],
         correctIndex: 0,
-        explanation: "Six months is the diagnostic duration.",
-        explanationAr: "ستة أشهر هي المدة التشخيصية."
+        explanation: "Six months is the diagnostic duration. Recognizing the six-month duration criterion differentiates chronic clinical anxiety from temporary stress.",
+        explanationAr: "ستة أشهر هي المدة التشخيصية. الاعتراف بمعيار مدة الستة أشهر يُميز القلق السريري المزمن عن الإجهاد المؤقت."
       },
       {
         id: "q-L12-004-02",
@@ -804,8 +804,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "أسابيع"
         ],
         correctIndex: 1,
-        explanation: "Panic peaks fast, which is terrifying.",
-        explanationAr: "الهلع يبلغ ذروته سريعاً وهو مرعب."
+        explanation: "Panic peaks fast, which is terrifying. The rapid escalation of autonomic symptoms creates an overwhelming sense of impending doom.",
+        explanationAr: "الهلع يبلغ ذروته سريعاً وهو مرعب. التصاعد السريع للأعراض الذاتية يخلق شعوراً ساحقاً بالهلاك الوشيك."
       },
       {
         id: "q-L12-004-03",
@@ -824,8 +824,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "قصر النظر"
         ],
         correctIndex: 2,
-        explanation: "Thyroid disease mimics anxiety.",
-        explanationAr: "مرض الغدة يحاكي القلق."
+        explanation: "Thyroid disease mimics anxiety. Untreated endocrine imbalances can directly provoke or mimic severe panic symptoms.",
+        explanationAr: "مرض الغدة يحاكي القلق. اختلالات الغدد الصماء غير المعالجة يمكنها إثارة أعراض الهلع الشديدة أو محاكاتها."
       },
       {
         id: "q-L12-004-04",
@@ -844,8 +844,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "GAD-7"
         ],
         correctIndex: 3,
-        explanation: "GAD-7 is a validated anxiety scale.",
-        explanationAr: "GAD-7 مقياس قلق معتمد."
+        explanation: "GAD-7 is a validated anxiety scale. This validated self-report tool efficiently tracks symptom severity over therapeutic courses.",
+        explanationAr: "GAD-7 مقياس قلق معتمد. تتتبع هذه الأداة المعتمدة للإبلاغ الذاتي شدة الأعراض بكفاءة عبر الدورات العلاجية."
       },
       {
         id: "q-L12-004-05",
@@ -864,8 +864,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "قيد المريض"
         ],
         correctIndex: 0,
-        explanation: "Slow breathing corrects hypocapnia symptoms.",
-        explanationAr: "التنفس البطيء يصحح أعراض نقص CO2."
+        explanation: "Slow breathing corrects hypocapnia symptoms. Coaching controlled ventilation restores physiological balance without harmful interventions.",
+        explanationAr: "التنفس البطيء يصحح أعراض نقص CO2. تدريب التهوية المتحكم بها يعيد التوازن الفسيولوجي دون تدخلات ضارة."
       },
       {
         id: "q-L12-004-06",
@@ -884,8 +884,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الخول للمستشفى"
         ],
         correctIndex: 1,
-        explanation: "CBT has the strongest evidence base.",
-        explanationAr: "المعرفي السلوكي أقوى الأدلة."
+        explanation: "CBT has the strongest evidence base. Cognitive behavioural therapy provides enduring coping mechanisms without dependence risks.",
+        explanationAr: "المعرفي السلوكي أقوى الأدلة. يوفر العلاج المعرفي السلوكي آليات تكيف دائمية دون مخاطر الاعتماد."
       },
       {
         id: "q-L12-004-07",
@@ -904,8 +904,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الذهان"
         ],
         correctIndex: 2,
-        explanation: "Dependence and tolerance limit their use.",
-        explanationAr: "الاعتماد والتحمل يحدان استخدامها."
+        explanation: "Dependence and tolerance limit their use. Strict limitations prevent tolerance, physiological dependence, and abuse potential.",
+        explanationAr: "الاعتماد والتحمل يحدان استخدامها. القيود الصارمة تمنع التحمل والاعتماد الفسيولوجي وإمكانية سوء الاستخدام."
       },
       {
         id: "q-L12-004-08",
@@ -924,8 +924,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الاقتراب من المواقف المخيفة بخطوات صغيرة"
         ],
         correctIndex: 3,
-        explanation: "Stepwise exposure reduces avoidance.",
-        explanationAr: "التعرض التدريجي يقلل التجنب."
+        explanation: "Stepwise exposure reduces avoidance. Small, manageable steps dismantle avoidance patterns safely and effectively.",
+        explanationAr: "التعرض التدريجي يقلل التجنب. الخطوات الصغيرة القابلة للإدارة تفكك أنماط التجنب بأمان وفعالية."
       },
       {
         id: "q-L12-004-09",
@@ -944,8 +944,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تقلل التكلفة"
         ],
         correctIndex: 0,
-        explanation: "They maintain health anxiety.",
-        explanationAr: "تحافظ على قلق الصحة."
+        explanation: "They maintain health anxiety. Seeking constant reassurance inadvertently maintains health anxiety loops.",
+        explanationAr: "تحافظ على قلق الصحة. البحث عن الطمأنة المستمرة يحافظ عن غير قصد على حلقات قلق الصحة."
       },
       {
         id: "q-L12-004-10",
@@ -964,8 +964,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "غادر لاستدعاء الطبيب"
         ],
         correctIndex: 1,
-        explanation: "A brief focused check plus calm coaching is therapeutic.",
-        explanationAr: "فحص مركز موجز مع تدريب هادئ علاجي."
+        explanation: "A brief focused check plus calm coaching is therapeutic. Addressing immediate distress through calm presence validates the patient safely.",
+        explanationAr: "فحص مركز موجز مع تدريب هادئ علاجي. معالجة الضيق الفوري من خلال الحضور الهادئ تتحقق من حالة المريض بأمان."
       },
       {
         id: "q-L12-004-11",
@@ -984,8 +984,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تجنب كل التوتر"
         ],
         correctIndex: 2,
-        explanation: "Functional goals are realistic and meaningful.",
-        explanationAr: "الأهداف الوظيفية واقعية وذات معنى."
+        explanation: "Functional goals are realistic and meaningful. Emphasizing valued activities promotes genuine recovery over unrealistic symptom elimination.",
+        explanationAr: "الأهداف الوظيفية واقعية وذات معنى. التأكيد على الأنشطة ذات القيمة تعزز التعافي الحقيقي على التخلص غير الواقعي من الأعراض."
       },
       {
         id: "q-L12-004-12",
@@ -1004,8 +1004,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التجنب"
         ],
         correctIndex: 3,
-        explanation: "Avoidance prevents learning that fear subsides.",
-        explanationAr: "التجنب يمنع تعلم أن الخوف يخبو."
+        explanation: "Avoidance prevents learning that fear subsides. Stepping away from feared triggers reinforces the false belief of danger.",
+        explanationAr: "التجنب يمنع تعلم أن الخوف يخبو. الابتعاد عن المثيرات المخيفة يعزز الاعتقاد الخاطئ بالخطر."
       }
     ]
   },
@@ -1035,8 +1035,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "أسابيع"
         ],
         correctIndex: 1,
-        explanation: "The rapid rise is characteristic and frightening.",
-        explanationAr: "الصعود السريع مميز ومرعب."
+        explanation: "The rapid rise is characteristic and frightening. Unlike gradual anxiety, panic strikes abruptly and reaches maximum intensity very fast.",
+        explanationAr: "الصعود السريع مميز ومرعب. على عكس القلق التدريجي، يضرب الذعر بشكل مفاجئ ويبلغ أقصى درجات الشدة بسرعة كبيرة."
       },
       {
         id: "q-L12-005-02",
@@ -1055,8 +1055,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "المرض"
         ],
         correctIndex: 2,
-        explanation: "Escape and help availability are central.",
-        explanationAr: "الهروب وتوفر العون محوريان."
+        explanation: "Escape and help availability are central. Individuals fear these settings because escaping or finding help feels impossible.",
+        explanationAr: "الهروب وتوفر العون محوريان. يخشى الأفراد هذه البيئات لأن الهروب أو العثور على المساعدة يبدو مستحيلاً."
       },
       {
         id: "q-L12-005-03",
@@ -1075,8 +1075,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "استجابة مبهمة وعائية (فازوفاغال)"
         ],
         correctIndex: 3,
-        explanation: "Applied tension is used to prevent the drop.",
-        explanationAr: "يُستخدم التوتر التطبيقي لمنع الهبوط."
+        explanation: "Applied tension is used to prevent the drop. Tensing skeletal muscles counteracts the sudden vasodilation and blood pressure drop.",
+        explanationAr: "يُستخدم التوتر التطبيقي لمنع الهبوط. يؤدي توتر العضلات الهيكلية إلى مقاومة توسع الأوعية الدموية المفاجئ وهبوط ضغط الدم."
       },
       {
         id: "q-L12-005-04",
@@ -1095,8 +1095,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "علاج بالصدمات الكهربائية (ECT)"
         ],
         correctIndex: 0,
-        explanation: "Reproducing sensations reduces their fear.",
-        explanationAr: "إعادة إنتاج الأحاسيس يقلل الخوف منها."
+        explanation: "Reproducing sensations reduces their fear. Intentionally triggering feared physical cues safely desensitizes the autonomic response.",
+        explanationAr: "إعادة إنتاج الأحاسيس يقلل الخوف منها. يؤدي تحفيز الإشارات الجسدية المخيفة تعمداً وبأمان إلى إزالة حساسية الاستجابة اللاإرادية."
       },
       {
         id: "q-L12-005-05",
@@ -1115,8 +1115,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "باهظة الثمن جداً"
         ],
         correctIndex: 1,
-        explanation: "Short term relief can reinforce the disorder.",
-        explanationAr: "الراحة القصيرة قد تعزز الاضطراب."
+        explanation: "Short term relief can reinforce the disorder. Dependence liability and masked underlying triggers make long-term use clinically unsafe.",
+        explanationAr: "الراحة القصيرة قد تعزز الاضطراب. إن احتمالية الاعتماد والمحفزات الكامنة المقنعة تجعل الاستخدام طويل الأجل غير آمن سريرياً."
       },
       {
         id: "q-L12-005-06",
@@ -1135,8 +1135,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "المرض"
         ],
         correctIndex: 2,
-        explanation: "Judgement by others is the core fear.",
-        explanationAr: "حكم الآخرين هو الخوف الأساسي."
+        explanation: "Judgement by others is the core fear. Core distress stems from perceived harsh scrutiny and negative appraisal by peers.",
+        explanationAr: "حكم الآخرين هو الخوف الأساسي. ينبع الضيق الأساسي من التدقيق القاسي المتصور والتقييم السلبي من قبل الأقران."
       },
       {
         id: "q-L12-005-07",
@@ -1155,8 +1155,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التنفس البطني البطيء"
         ],
         correctIndex: 3,
-        explanation: "Slow abdominal breathing reduces hypocapnia.",
-        explanationAr: "التنفس البطني البطيء يقلل نقص CO2."
+        explanation: "Slow abdominal breathing reduces hypocapnia. Deep diaphragmatic pacing stabilizes blood gases and counters acute hyperventilation.",
+        explanationAr: "التنفس البطني البطيء يقلل نقص CO2. يعمل التنظيم الحجابي العميق على تثبيت غازات الدم ومقاومة فرط التنفس الحاد."
       },
       {
         id: "q-L12-005-08",
@@ -1175,8 +1175,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "نوم أفضل"
         ],
         correctIndex: 0,
-        explanation: "It prevents learning that fear subsides.",
-        explanationAr: "يمنع تعلم أن الخوف يخبو."
+        explanation: "It prevents learning that fear subsides. Withholding engagement prevents natural habituation and reinforces catastrophic beliefs.",
+        explanationAr: "يمنع تعلم أن الخوف يخبو. يمنع حجب الانخراط التعود الطبيعي ويزيد من تعزيز المعتقدات الكارثية."
       },
       {
         id: "q-L12-005-09",
@@ -1195,8 +1195,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التهاب الأذن الخارجية"
         ],
         correctIndex: 1,
-        explanation: "Thyroid disease causes palpitations and anxiety.",
-        explanationAr: "مرض الغدة يسبب خفقاناً وقلقاً."
+        explanation: "Thyroid disease causes palpitations and anxiety. Excess thyroid hormone directly overstimulates sympathetic nervous system pathways.",
+        explanationAr: "مرض الغدة يسبب خفقاناً وقلقاً. يقوم هرمون الغدة الدرقية الزائد بتحفيز مسارات الجهاز العصبي الودي بشكل مباشر."
       },
       {
         id: "q-L12-005-10",
@@ -1215,8 +1215,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تركه وحده"
         ],
         correctIndex: 2,
-        explanation: "Calm coaching plus brief assessment is therapeutic.",
-        explanationAr: "التدريب الهادئ مع فحص موجز علاجي."
+        explanation: "Calm coaching plus brief assessment is therapeutic. Grounding techniques and physical reassurance help de-escalate acute somatic distress.",
+        explanationAr: "التدريب الهادئ مع فحص موجز علاجي. تساعد تقنيات التثبيت والطمأنة الجسدية في خفض حدة الضيق الجسدي الحاد."
       },
       {
         id: "q-L12-005-11",
@@ -1235,8 +1235,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "فعل كل شيء للمريض لمنع النوبات"
         ],
         correctIndex: 3,
-        explanation: "Overprotection confirms helplessness.",
-        explanationAr: "الحماية المفرطة تؤكد العجز."
+        explanation: "Overprotection confirms helplessness. Doing tasks for the client reinforces their internal narrative of personal inadequacy.",
+        explanationAr: "الحماية المفرطة تؤكد العجز. إن أداء المهام بالنيابة عن العميل يعزز سرديته الداخلية عن عجزه الشخصي."
       },
       {
         id: "q-L12-005-12",
@@ -1255,8 +1255,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تجاهل التجنب"
         ],
         correctIndex: 0,
-        explanation: "Graded exposure reverses the maintenance cycle.",
-        explanationAr: "التعرض المتدرج يعكس دورة الاستمرار."
+        explanation: "Graded exposure reverses the maintenance cycle. Gradual re-engagement breaks the reinforcement loop of phobic avoidance behavior.",
+        explanationAr: "التعرض المتدرج يعكس دورة الاستمرار. تكسر إعادة الانخراط التدريجي حلقة تعزيز سلوك التجنب الرهابي."
       }
     ]
   },
@@ -1286,8 +1286,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "سلوك قهري"
         ],
         correctIndex: 2,
-        explanation: "Obsessions are unwanted and distressing.",
-        explanationAr: "الوساوس غير مرغوبة ومقلقة."
+        explanation: "Obsessions are unwanted and distressing. Deliberate plans lack the distressing, involuntary nature characteristic of true obsessions.",
+        explanationAr: "الوساوس غير مرغوبة ومقلقة. تفتقر الخطط المتعمدة إلى الطبيعة المقلقة وغير الإرادية المميزة للوساوس الحقيقية."
       },
       {
         id: "q-L12-006-02",
@@ -1306,8 +1306,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تقليل القلق أو منع حدث مخيف"
         ],
         correctIndex: 3,
-        explanation: "Relief is brief and reinforces the cycle.",
-        explanationAr: "الراحة قصيرة وتعزز الدورة."
+        explanation: "Relief is brief and reinforces the cycle. Compulsions provide fleeting relief that inadvertently strengthens the OCD cycle over time.",
+        explanationAr: "الراحة قصيرة وتعزز الدورة. توفر السلوكيات القهرية راحة عابرة تقوي بلا قصد دورة الوسواس القهري بمرور الوقت."
       },
       {
         id: "q-L12-006-03",
@@ -1326,8 +1326,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التنويم المغناطيسي"
         ],
         correctIndex: 0,
-        explanation: "ERP has the strongest evidence.",
-        explanationAr: "التعرض ومنع الاستجابة أقوى الأدلة."
+        explanation: "ERP has the strongest evidence. ERP rewires unhelpful threat responses more effectively than insight therapy alone.",
+        explanationAr: "التعرض ومنع الاستجابة أقوى الأدلة. يعيد التعرض ومنع الاستجابة برمجة استجابات التهديد غير المفيدة بشكل أكثر فعالية من علاج الاستبصار وحده."
       },
       {
         id: "q-L12-006-04",
@@ -1346,8 +1346,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "ذكريات ما بعد الصدمة"
         ],
         correctIndex: 1,
-        explanation: "Contamination and doubt are classic themes.",
-        explanationAr: "التلوث والشك موضوعان نموذجيان."
+        explanation: "Contamination and doubt are classic themes. Contamination fears and checking doubts are core cognitive presentations in clinical OCD presentations.",
+        explanationAr: "التلوث والشك موضوعان نموذجيان. تعد مخاوف التلوث وشكوك الفحص من العروض المعرفية الأساسية في حالات الوسواس القهري السريرية."
       },
       {
         id: "q-L12-006-05",
@@ -1366,8 +1366,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "يمنع كل الطقوس"
         ],
         correctIndex: 2,
-        explanation: "Reassurance and participation reinforce the cycle.",
-        explanationAr: "التطمين والمشاركة يعززان الدورة."
+        explanation: "Reassurance and participation reinforce the cycle. Family accommodation feeds the anxiety cycle by temporarily relieving distress but preventing recovery.",
+        explanationAr: "التطمين والمشاركة يعززان الدورة. تغذي استجابة العائلة دورة القلق عبر تخفيف الضيق مؤقتاً لكنها تمنع التعافي."
       },
       {
         id: "q-L12-006-06",
@@ -1386,8 +1386,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "جرعات أعلى وتجارب أطول مقارنة بالاكتئاب"
         ],
         correctIndex: 3,
-        explanation: "OCD responds to higher doses over longer periods.",
-        explanationAr: "الوسواس يستجيب لجرعات أعلى وفترات أطول."
+        explanation: "OCD responds to higher doses over longer periods. Higher dosages target the serotonergic pathways required to effectively suppress compulsive urges.",
+        explanationAr: "الوسواس يستجيب لجرعات أعلى وفترات أطول. تستهدف الجرعات الأعلى المسارات السيروتونينية المطلوبة لقمع الدوافع القهرية بفعالية."
       },
       {
         id: "q-L12-006-07",
@@ -1406,8 +1406,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "السخرية منه"
         ],
         correctIndex: 0,
-        explanation: "Neither joining nor force helps.",
-        explanationAr: "لا المشاركة ولا الإكراه يفيد."
+        explanation: "Neither joining nor force helps. Forced blocking escalates panic and destroys therapeutic trust, while collaboration fosters safety.",
+        explanationAr: "لا المشاركة ولا الإكراه يفيد. يصعّد المنع القسري الذعر ويدمر الثقة العلاجية، بينما يعزز التعاون الشعور بالأمان."
       },
       {
         id: "q-L12-006-08",
@@ -1426,8 +1426,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "يُعالج بـ ERP أولاً"
         ],
         correctIndex: 1,
-        explanation: "Personality style is not ego-dystonic obsession.",
-        explanationAr: "نمط الشخصية ليس وسواساً منفراً."
+        explanation: "Personality style is not ego-dystonic obsession. Obsessive-compulsive personality disorder features rigid traits that feel acceptable to the individual.",
+        explanationAr: "نمط الشخصية ليس وسواساً منفراً. تتميز اضطرابات الشخصية الوسواسية القهرية بصفات جامدة تبدو مقبولة للفرد."
       },
       {
         id: "q-L12-006-09",
@@ -1446,8 +1446,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "شهية طبيعية"
         ],
         correctIndex: 2,
-        explanation: "Compulsive washing damages skin.",
-        explanationAr: "الغسل القهري يتلف الجلد."
+        explanation: "Compulsive washing damages skin. Repetitive friction and harsh agents break down skin integrity, requiring barrier protection.",
+        explanationAr: "الغسل القهري يتلف الجلد. تؤدي الاحتكاكات المتكررة والمواد القاسية إلى تكسير سلامة الجلد وتحتاج لحماية."
       },
       {
         id: "q-L12-006-10",
@@ -1466,8 +1466,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الاعتراف بالرغبة الملحة والاتفاق على خطة تدريجية بدل الطمأنة المتكررة"
         ],
         correctIndex: 3,
-        explanation: "Reassurance maintains the compulsion.",
-        explanationAr: "التطمين يحفظ السلوك القهري."
+        explanation: "Reassurance maintains the compulsion. Providing repeated reassurance feeds the obsessive loop instead of building independent coping skills.",
+        explanationAr: "التطمين يحفظ السلوك القهري. تقديم التطمين المتكرر يغذي الحلقة الوسواسية بدلاً من بناء مهارات تأقلم مستقلة."
       },
       {
         id: "q-L12-006-11",
@@ -1486,8 +1486,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تجاهل الأفكار"
         ],
         correctIndex: 0,
-        explanation: "Ego-dystonic thoughts are not intent but risk must be assessed.",
-        explanationAr: "الأفكار المنفرة ليست نية لكن الخطر يُقيّم."
+        explanation: "Ego-dystonic thoughts are not intent but risk must be assessed. Ego-dystonic thoughts cause immense distress but do not reflect actual intent to harm.",
+        explanationAr: "الأفكار المنفرة ليست نية لكن الخطر يُقيّم. تسبب الأفكار المنفرة ضيقاً هائلاً لكنها لا تعكس نية حقيقية للإيذاء."
       },
       {
         id: "q-L12-006-12",
@@ -1506,8 +1506,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الاستبصار الضعيف يعني الذهان دائماً"
         ],
         correctIndex: 1,
-        explanation: "Insight exists on a spectrum from good to poor.",
-        explanationAr: "الاستبصار يقع على طيف من الجيد إلى الضعيف."
+        explanation: "Insight exists on a spectrum from good to poor. Insight fluctuates widely depending on symptom severity and exhaustion levels during assessment.",
+        explanationAr: "الاستبصار يقع على طيف من الجيد إلى الضعيف. يتقلب الاستبصار بشكل كبير بناءً على شدة الأعراض ومستويات الإرهاق أثناء التقييم."
       }
     ]
   },
@@ -1537,8 +1537,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "أسبوعين"
         ],
         correctIndex: 3,
-        explanation: "Two weeks is the diagnostic threshold.",
-        explanationAr: "أسبوعان هي العتبة التشخيصية."
+        explanation: "Two weeks is the diagnostic threshold. Transient sadness resolves quickly, whereas clinical depression persists for weeks.",
+        explanationAr: "أسبوعان هي العتبة التشخيصية. الحزن العابر يزول بسرعة، بينما الاكتئاب السريري يستمر لأسابيع."
       },
       {
         id: "q-L12-007-02",
@@ -1557,8 +1557,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التهاب الجيوب الأنفية"
         ],
         correctIndex: 0,
-        explanation: "Thyroid disease mimics depression.",
-        explanationAr: "مرض الغدة يحاكي الاكتئاب."
+        explanation: "Thyroid disease mimics depression. Endocrine disorders directly impact neurotransmitters and mimic depressive symptoms.",
+        explanationAr: "مرض الغدة يحاكي الاكتئاب. اضطرابات الغدد الصماء تؤثر مباشرة على الناقلات العصبية وتحاكي أعراض الاكتئاب."
       },
       {
         id: "q-L12-007-03",
@@ -1577,8 +1577,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "يجب تجنبه"
         ],
         correctIndex: 1,
-        explanation: "Direct questions are safe and useful.",
-        explanationAr: "الأسئلة المباشرة آمنة ومفيدة."
+        explanation: "Direct questions are safe and useful. Open dialogue demonstrates care, reduces anxiety, and encourages honest disclosure.",
+        explanationAr: "الأسئلة المباشرة آمنة ومفيدة. الحوار المفتوح يظهر الاهتمام، ويقلل القلق، ويشجع على الإفصاح الصادق."
       },
       {
         id: "q-L12-007-04",
@@ -1597,8 +1597,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "هياج شديد"
         ],
         correctIndex: 2,
-        explanation: "Attachment and future orientation protect.",
-        explanationAr: "الارتباط والتوجه للمستقبل يحميان."
+        explanation: "Attachment and future orientation protect. Strong relational ties and future aspirations decrease the likelihood of fatal acts.",
+        explanationAr: "الارتباط والتوجه للمستقبل يحميان. الروابط العلائقية القوية والتطلعات المستقبلية تقلل من احتمال وقوع أفعال مميتة."
       },
       {
         id: "q-L12-007-05",
@@ -1617,8 +1617,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "نوبات الهوس السابقة"
         ],
         correctIndex: 3,
-        explanation: "Antidepressants alone can trigger mania.",
-        explanationAr: "مضادات الاكتئاب وحدها قد تثير الهوس."
+        explanation: "Antidepressants alone can trigger mania. Failing to identify bipolar disorder risks precipitating a dangerous manic switch.",
+        explanationAr: "مضادات الاكتئاب وحدها قد تثير الهوس. الإخفاق في تحديد اضطراب ثنائي القطب يخاطر بتسريع حدوث تحول هوسي خطير."
       },
       {
         id: "q-L12-007-06",
@@ -1637,8 +1637,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "المضادات الحيوية"
         ],
         correctIndex: 0,
-        explanation: "ECT is effective and safe in severe cases.",
-        explanationAr: "الكهربائي فعال وآمن في الحالات الشديدة."
+        explanation: "ECT is effective and safe in severe cases. Rapid symptom relief is vital when psychosis impairs reality testing and safety.",
+        explanationAr: "الكهربائي فعال وآمن في الحالات الشديدة. التخفيف السريع للأعراض أمر حاسم عندما يضعف الذهان اختبار الواقع والسلامة."
       },
       {
         id: "q-L12-007-07",
@@ -1657,8 +1657,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "ينخفض ضغط الدم"
         ],
         correctIndex: 1,
-        explanation: "Activation can precede improvement.",
-        explanationAr: "التنشيط قد يسبق التحسن."
+        explanation: "Activation can precede improvement. Psychomotor activation can occur before emotional relief, elevating self-harm risk.",
+        explanationAr: "التنشيط قد يسبق التحسن. قد يحدث التنشيط النفسي الحركي قبل الراحة العاطفية، مما يرفع خطر إيذاء النفس."
       },
       {
         id: "q-L12-007-08",
@@ -1677,8 +1677,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تجاهل اليأس"
         ],
         correctIndex: 2,
-        explanation: "Honest support and small goals rebuild agency.",
-        explanationAr: "الدعم الصادق والأهداف الصغيرة يبنيان الفاعلية."
+        explanation: "Honest support and small goals rebuild agency. Fostering small successes rebuilds patient confidence without overwhelming their coping.",
+        explanationAr: "الدعم الصادق والأهداف الصغيرة يبنيان الفاعلية. تعزيز النجاحات الصغيرة يعيد بناء ثقة المريض دون إرهاق قدرته على التكيف."
       },
       {
         id: "q-L12-007-09",
@@ -1697,8 +1697,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "علامات تحذيرية، خطوات التأقلم، جهات الاتصال وتقييد الوسائل"
         ],
         correctIndex: 3,
-        explanation: "A written plan guides action in crisis.",
-        explanationAr: "الخطة المكتوبة توجه التصرف في الأزمة."
+        explanation: "A written plan guides action in crisis. Collaborative safety planning provides actionable steps during overwhelming emotional distress.",
+        explanationAr: "الخطة المكتوبة توجه التصرف في الأزمة. تخطيط السلامة التعاوني يوفر خطوات قابلة للتنفيذ أثناء الضيق العاطفي الشديد."
       },
       {
         id: "q-L12-007-10",
@@ -1717,8 +1717,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تغيير الموضوع"
         ],
         correctIndex: 0,
-        explanation: "A plan with means is high risk needing immediate action.",
-        explanationAr: "خطة بوسيلة خطر عالٍ يحتاج تصرفاً فورياً."
+        explanation: "A plan with means is high risk needing immediate action. Close observation and urgent review reduce immediate danger while the crisis is addressed.",
+        explanationAr: "خطة بوسيلة خطر عالٍ يحتاج تصرفاً فورياً. المراقبة الدقيقة والمراجعة العاجلة تقللان الخطر الفوري أثناء معالجة الأزمة."
       },
       {
         id: "q-L12-007-11",
@@ -1737,8 +1737,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "لا يحتاج إجراء"
         ],
         correctIndex: 1,
-        explanation: "Energy with hopelessness increases risk.",
-        explanationAr: "الطاقة مع اليأس ترفع الخطر."
+        explanation: "Energy with hopelessness increases risk. Increased energy provides the capacity to act on persistent suicidal intent.",
+        explanationAr: "الطاقة مع اليأس ترفع الخطر. الطاقة المتزايدة توفر القدرة على تنفيذ النية الانتحارية المستمرة."
       },
       {
         id: "q-L12-007-12",
@@ -1757,8 +1757,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "عدم الوعي بالعجز"
         ],
         correctIndex: 2,
-        explanation: "Pseudodementia improves with effort and mood treatment.",
-        explanationAr: "الخرف الكاذب يتحسن بالجهد وعلاج المزاج."
+        explanation: "Pseudodementia improves with effort and mood treatment. Depression causes poor concentration whereas dementia involves true cognitive deficits.",
+        explanationAr: "الخرف الكاذب يتحسن بالجهد وعلاج المزاج. الاكتئاب يسبب ضعف التركيز بينما يتضمن الخرف عجزاً معرفياً حقيقياً."
       }
     ]
   },
@@ -1788,8 +1788,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "6 أشهر"
         ],
         correctIndex: 0,
-        explanation: "One week is the diagnostic duration.",
-        explanationAr: "أسبوع هو المدة التشخيصية."
+        explanation: "One week is the diagnostic duration. Shorter durations fail to meet the clinical threshold for full mania.",
+        explanationAr: "أسبوع هو المدة التشخيصية. المدد الأقصر تفشل في تلبية الحد السريري للهوس الكامل."
       },
       {
         id: "q-L12-008-02",
@@ -1808,8 +1808,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "بطء الحركة النفسية"
         ],
         correctIndex: 1,
-        explanation: "Sleep need falls without fatigue.",
-        explanationAr: "الحاجة للنوم تنقص دون تعب."
+        explanation: "Sleep need falls without fatigue. Patients feel rested despite severe sleep restriction, unlike fatigue states.",
+        explanationAr: "الحاجة للنوم تنقص دون تعب. يشعر المرضى بالراحة على الرغم من تقييد النوم الشديد، بخلاف حالات الإرهاق."
       },
       {
         id: "q-L12-008-03",
@@ -1828,8 +1828,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "ليس له مزاج مرتفع"
         ],
         correctIndex: 2,
-        explanation: "Function is preserved in hypomania.",
-        explanationAr: "الوظيفة محفوظة في الهوس الخفيف."
+        explanation: "Function is preserved in hypomania. Functioning is not markedly impaired and psychosis is absent in hypomania.",
+        explanationAr: "الوظيفة محفوظة في الهوس الخفيف. لا يتأثر الأداء بشكل واضح ولا يوجد ذهان في الهوس الخفيف."
       },
       {
         id: "q-L12-008-04",
@@ -1848,8 +1848,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "المراحل الاكتئابية والمختلطة"
         ],
         correctIndex: 3,
-        explanation: "Depression and mixed states are most dangerous.",
-        explanationAr: "الاكتئاب والحالات المختلطة أخطر."
+        explanation: "Depression and mixed states are most dangerous. Impulsivity combined with despair creates extreme vulnerability to self-harm.",
+        explanationAr: "الاكتئاب والحالات المختلطة أخطر. الاندفاع المقترن باليأس يخلق ضعفاً شديداً تجاه إيذاء النفس."
       },
       {
         id: "q-L12-008-05",
@@ -1868,8 +1868,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "بدون مراقبة"
         ],
         correctIndex: 0,
-        explanation: "The therapeutic range is narrow.",
-        explanationAr: "المدى العلاجي للليثيوم ضيق لذا المراقبة لازمة."
+        explanation: "The therapeutic range is narrow. Regular checks prevent organ toxicity due to the narrow safety margin.",
+        explanationAr: "المدى العلاجي للليثيوم ضيق لذا المراقبة لازمة. الفحوص المنتظمة تمنع سمية الأعضاء بسبب هامش الأمان الضيق."
       },
       {
         id: "q-L12-008-06",
@@ -1888,8 +1888,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تحسن النوم"
         ],
         correctIndex: 1,
-        explanation: "These require urgent level testing.",
-        explanationAr: "هذه تستدعي فحص المستوى عاجلاً."
+        explanation: "These require urgent level testing. These gastrointestinal and neurological signs indicate dangerous drug accumulation.",
+        explanationAr: "هذه تستدعي فحص المستوى عاجلاً. هذه العلامات المعوية والعصبية تشير إلى تراكم خطير للدواء."
       },
       {
         id: "q-L12-008-07",
@@ -1908,8 +1908,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "فقر الدم"
         ],
         correctIndex: 2,
-        explanation: "It causes serious fetal harm.",
-        explanationAr: "يسبب أذى جنينياً خطيراً."
+        explanation: "It causes serious fetal harm. Exposure during pregnancy creates severe risks of major congenital malformations.",
+        explanationAr: "يسبب أذى جنينياً خطيراً. التعرض أثناء الحمل يخلق مخاطر جسيمة لتشوهات خلقية كبرى."
       },
       {
         id: "q-L12-008-08",
@@ -1928,8 +1928,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تقليل التحفيز ووضع حدود سلوكية هادئة"
         ],
         correctIndex: 3,
-        explanation: "Calm structure protects safety.",
-        explanationAr: "البنية الهادئة تحمي السلامة."
+        explanation: "Calm structure protects safety. Calm boundaries contain agitation without escalating the patient's emotional distress.",
+        explanationAr: "البنية الهادئة تحمي السلامة. الحدود الهادئة تحتوي هياج المريض دون تصعيد ضيقه العاطفي."
       },
       {
         id: "q-L12-008-09",
@@ -1948,8 +1948,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "يخخفض سكر الدم"
         ],
         correctIndex: 0,
-        explanation: "A mood stabiliser is needed.",
-        explanationAr: "الحاجة إلى مثبت مزاج مع مضاد الاكتئاب."
+        explanation: "A mood stabiliser is needed. Monotherapy without a stabiliser destabilises mood circuits rapidly.",
+        explanationAr: "الحاجة إلى مثبت مزاج مع مضاد الاكتئاب. العلاج الأحادي دون مثبت يزعزع استقرار الدوائر المزاجية بسرعة."
       },
       {
         id: "q-L12-008-10",
@@ -1968,8 +1968,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الخروج"
         ],
         correctIndex: 1,
-        explanation: "Exhaustion and dehydration are immediate risks.",
-        explanationAr: "الإنهاك والجفاف خطران فوريان."
+        explanation: "Exhaustion and dehydration are immediate risks. Physiological collapse takes precedence over exploratory psychological dialogue.",
+        explanationAr: "الإنهاك والجفاف خطران فوريان. الانهيار الفسيولوجي له الأولوية على الحوار النفسي الاستكشافي."
       },
       {
         id: "q-L12-008-11",
@@ -1988,8 +1988,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "طمأنة"
         ],
         correctIndex: 2,
-        explanation: "These are signs of toxicity.",
-        explanationAr: "هذه علامات سمية تستدعي تدخلاً فورياً."
+        explanation: "These are signs of toxicity. Immediate medical escalation prevents permanent neurological or renal damage.",
+        explanationAr: "هذه علامات سمية تستدعي تدخلاً فورياً. التدخل الطبي الفوري يمنع حدوث ضرر عصبي أو كلوي دائم."
       },
       {
         id: "q-L12-008-12",
@@ -2008,8 +2008,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "حماية النوم التعرف على علامات الإنذار المبكر"
         ],
         correctIndex: 3,
-        explanation: "Sleep loss and missed early signs precede relapse.",
-        explanationAr: "فقد النوم وتفويت العلامات يسبقان الانتكاس."
+        explanation: "Sleep loss and missed early signs precede relapse. Recognising early prodromal signs allows proactive intervention before relapse occurs.",
+        explanationAr: "فقد النوم وتفويت العلامات يسبقان الانتكاس. التعرف المبكر على البوادر يتيح التدخّل الاستباقي قبل حدوث الانتكاس."
       }
     ]
   },
@@ -2039,8 +2039,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "فقر الكلام"
         ],
         correctIndex: 1,
-        explanation: "Positive symptoms add experience.",
-        explanationAr: "الأعراض الإيجابية تضيف خبرة."
+        explanation: "Positive symptoms add experience. Hallucinations represent an abnormal perception added to normal functioning.",
+        explanationAr: "الأعراض الإيجابية تضيف خبرة. تمثل الهلوسات إدراكاً غير طبيعي يضاف إلى الوظيفة العادية."
       },
       {
         id: "q-L12-009-02",
@@ -2059,8 +2059,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "سنة واحدة"
         ],
         correctIndex: 2,
-        explanation: "Six months including one active month.",
-        explanationAr: "ستة أشهر تشمل شهراً نشطاً."
+        explanation: "Six months including one active month. A chronic timeline spanning at least half a year is required for diagnosis.",
+        explanationAr: "ستة أشهر تشمل شهراً نشطاً. يلزم وجود جدول زمني مزمن يمتد لنصف عام على الأقل للتشخيص."
       },
       {
         id: "q-L12-009-03",
@@ -2079,8 +2079,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تعاطي المواد والأسباب العضوية"
         ],
         correctIndex: 3,
-        explanation: "Intoxication and medical illness mimic psychosis.",
-        explanationAr: "التسمم والمرض العضوي يحاكيان الذهان."
+        explanation: "Intoxication and medical illness mimic psychosis. Secondary psychosis from drugs or somatic illness must be fully ruled out first.",
+        explanationAr: "التسمم والمرض العضوي يحاكيان الذهان. يجب استبعاد الذهان الثانوي الناتج عن الأدوية أو المرض البدني تماماً أولاً."
       },
       {
         id: "q-L12-009-04",
@@ -2099,8 +2099,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "لا شيء منها"
         ],
         correctIndex: 0,
-        explanation: "They respond less to medication.",
-        explanationAr: "تستجيب هذه الأعراض أقل للأدوية وتحتاج تأهيلاً."
+        explanation: "They respond less to medication. Deficits in social drive and cognition persist and impair daily functioning.",
+        explanationAr: "تستجيب هذه الأعراض أقل للأدوية وتحتاج تأهيلاً. تستمر أوجه القصور في الدافع الاجتماعي والإدراك وتضعف الأداء اليومي."
       },
       {
         id: "q-L12-009-05",
@@ -2119,8 +2119,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تحسن المزاج"
         ],
         correctIndex: 1,
-        explanation: "It is a life threatening emergency.",
-        explanationAr: "حالة طارئة مهددة للحياة."
+        explanation: "It is a life threatening emergency. Prompt discontinuation and urgent medical intervention are vital to save life.",
+        explanationAr: "حالة طارئة مهددة للحياة. التوقف الفوري والتدخل الطبي العاجل أمران حيويان لإنقاذ الحياة."
       },
       {
         id: "q-L12-009-06",
@@ -2139,8 +2139,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "لا توجد مراقبة"
         ],
         correctIndex: 2,
-        explanation: "Metabolic risk is significant.",
-        explanationAr: "الخطر الاستقلابي مهم."
+        explanation: "Metabolic risk is significant. Baseline and periodic lab tests catch metabolic syndrome before it harms health.",
+        explanationAr: "الخطر الاستقلابي مهم. تكتشف اختبارات المعمل الأساسية والدورية متلازمة التمثيل الغذائي."
       },
       {
         id: "q-L12-009-07",
@@ -2159,8 +2159,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تعداد دم كامل"
         ],
         correctIndex: 3,
-        explanation: "Agranulocytosis is the risk.",
-        explanationAr: "الخطر هو نقص المحببات لذا تلزم تحاليل الدم."
+        explanation: "Agranulocytosis is the risk. Regular neutrophil monitoring detects agranulocytosis before infection becomes life-threatening.",
+        explanationAr: "الخطر هو نقص المحببات لذا تلزم تحاليل الدم. مراقبة العدلات بانتظام تكشف نقص المحببات قبل أن تصبح العدوى مهددة للحياة."
       },
       {
         id: "q-L12-009-08",
@@ -2179,8 +2179,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تجاهله"
         ],
         correctIndex: 0,
-        explanation: "Focus on distress, not the content.",
-        explanationAr: "التركيز على الضيق لا المحتوى."
+        explanation: "Focus on distress, not the content. Validating emotional pain avoids reinforcing false beliefs or arguing.",
+        explanationAr: "التركيز على الضيق لا المحتوى. الاعتراف بالألم العاطفي يتجنب تعزيز المعتقدات الخاطئة أو المجادلة."
       },
       {
         id: "q-L12-009-09",
@@ -2199,8 +2199,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "استبعاد العائلة"
         ],
         correctIndex: 1,
-        explanation: "Lower expressed emotion helps.",
-        explanationAr: "خفض العاطفة المفرطة يساعد."
+        explanation: "Lower expressed emotion helps. Warmth and calm interactions significantly lower the client's stress levels.",
+        explanationAr: "خفض العاطفة المفرطة يساعد. التفاعلات الدافئة والهدوء تقلل بشكل كبير من مستويات التوتر لدى المريض."
       },
       {
         id: "q-L12-009-10",
@@ -2219,8 +2219,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "ططلبه بتجاهلها"
         ],
         correctIndex: 2,
-        explanation: "Command hallucinations raise immediate risk.",
-        explanationAr: "الهلوسات الآمرة ترفع الخطر الفوري."
+        explanation: "Command hallucinations raise immediate risk. Command threats demand immediate safety planning and close supervision.",
+        explanationAr: "الهلوسات الآمرة ترفع الخطر الفوري. تتطلب التهديدات الآمرة تخطيطاً فورياً للسلامة وإشرافاً دقيقاً."
       },
       {
         id: "q-L12-009-11",
@@ -2239,8 +2239,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "استخدام جمل قصيرة في منطقة هادئة قليلة المثيرات"
         ],
         correctIndex: 3,
-        explanation: "Reduce stimulation and simplify communication.",
-        explanationAr: "قلل المنبهات وبسّط التواصل."
+        explanation: "Reduce stimulation and simplify communication. Low-stimulus environments prevent sensory overload and escalation.",
+        explanationAr: "قلل المنبهات وبسّط التواصل. البيئات منخفضة المنبهات تمنع الحمل الزائد الحسي والتصعيد."
       },
       {
         id: "q-L12-009-12",
@@ -2259,8 +2259,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "يمكن إيقافها عند الشعور بالتحسن"
         ],
         correctIndex: 0,
-        explanation: "Adherence is essential for relapse prevention.",
-        explanationAr: "الالتزام ضروري لمنع الانتكاس."
+        explanation: "Adherence is essential for relapse prevention. Medications manage symptoms effectively but stopping can precipitate relapse.",
+        explanationAr: "الالتزام ضروري لمنع الانتكاس. تدير الأدوية الأعراض بفعالية ولكن التوقف قد يثير الانتكاس."
       }
     ]
   },
@@ -2290,8 +2290,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "اضطراب في الكلام"
         ],
         correctIndex: 2,
-        explanation: "No external stimulus is present.",
-        explanationAr: "الهلوسة تحدث بلا وجود أي مثير خارجي."
+        explanation: "No external stimulus is present. Hallucinations represent perceptual disturbances occurring completely independently of any actual external trigger.",
+        explanationAr: "الهلوسة تحدث بلا وجود أي مثير خارجي. تمثل الهلوسات اضطرابات إدراكية تحدث بشكل مستقل تماماً عن أي محفز خارجي فعلي."
       },
       {
         id: "q-L12-010-02",
@@ -2310,8 +2310,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "سمعية"
         ],
         correctIndex: 3,
-        explanation: "Hearing voices is most common.",
-        explanationAr: "سماع الأصوات أكثرها شيوعاً."
+        explanation: "Hearing voices is most common. Acoustic perceptions are overwhelmingly the most frequent sensory abnormalities encountered in psychiatric clients.",
+        explanationAr: "سماع الأصوات أكثرها شيوعاً. التصورات السمعية هي بلا شك التشوهات الحسية الأكثر شيوعاً التي تواجه العملاء النفسيين."
       },
       {
         id: "q-L12-010-03",
@@ -2330,8 +2330,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "عَرَض جسدي"
         ],
         correctIndex: 0,
-        explanation: "It is fixed despite evidence.",
-        explanationAr: "الاعتقاد ثابت رغم وجود أدلة مخالفة."
+        explanation: "It is fixed despite evidence. Such firmly held convictions remain impervious to logical reasoning or contradictory empirical facts.",
+        explanationAr: "الاعتقاد ثابت رغم وجود أدلة مخالفة. هذه القناعات الراسخة تظل منيعة أمام التفكير المنطقي أو الحقائق التجريبية المتناقضة."
       },
       {
         id: "q-L12-010-04",
@@ -2350,8 +2350,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الهمسات"
         ],
         correctIndex: 1,
-        explanation: "Commands to harm require action.",
-        explanationAr: "الأوامر بالإيذاء تستدعي تصرفاً."
+        explanation: "Commands to harm require action. Direct instructions to cause self-harm or violence represent immediate clinical emergencies needing strict oversight.",
+        explanationAr: "الأوامر بالإيذاء تستدعي تصرفاً. التعليمات المباشرة لإلحاق الأذى بالنفس أو العنف تمثل طوارئ سريرية فورية تحتاج إلى إشراف صارم."
       },
       {
         id: "q-L12-010-05",
@@ -2370,8 +2370,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الطلب منه التوقف عن الحديث عنها"
         ],
         correctIndex: 2,
-        explanation: "Neither argue nor collude.",
-        explanationAr: "لا تجادل ولا تشارك بل اعترف بالخوف."
+        explanation: "Neither argue nor collude. Acknowledging the fear without confirming the voices protects trust and safety.",
+        explanationAr: "لا تجادل ولا تشارك بل اعترف بالخوف. الاعتراف بالخوف دون تأكيد الأصوات يحمي الثقة والسلامة معاً."
       },
       {
         id: "q-L12-010-06",
@@ -2390,8 +2390,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تقييم وجود سبب عصبي أو طبي"
         ],
         correctIndex: 3,
-        explanation: "They suggest organic pathology.",
-        explanationAr: "الهلوسات الشمية توحي بمرض عضوي يحتاج تقييماً."
+        explanation: "They suggest organic pathology. Unexplained sensory anomalies involving smell require prompt physical investigation to rule out temporal lobe seizures.",
+        explanationAr: "الهلوسات الشمية توحي بمرض عضوي يحتاج تقييماً. الشذوذ الحسي غير المفسر الذي يتضمن الشم يتطلب تحقيقاً بدنياً سريعاً لاستبعاد نوبات الفص الصدغي."
       },
       {
         id: "q-L12-010-07",
@@ -2410,8 +2410,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "بدون طاقم عمل"
         ],
         correctIndex: 0,
-        explanation: "Shadows and noise worsen symptoms.",
-        explanationAr: "الظلال والضوضاء تفاقم الأعراض."
+        explanation: "Shadows and noise worsen symptoms. Adequate illumination and predictability significantly diminish misinterpretations and frightening visual illusions.",
+        explanationAr: "الظلال والضوضاء تفاقم الأعراض. الإضاءة الكافية وقابلية التنبؤ تقللان بشكل كبير من سوء التفسير والأوهام البصرية المخيفة."
       },
       {
         id: "q-L12-010-08",
@@ -2430,8 +2430,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "لا شيء"
         ],
         correctIndex: 1,
-        explanation: "Detail shows change over time.",
-        explanationAr: "التفصيل يبين التغير."
+        explanation: "Detail shows change over time. Verbatim recording provides objective tracking of clinical stability and response to ongoing nursing interventions.",
+        explanationAr: "التفصيل يبين التغير. التسجيل الحرفي يوفر تتبعا موضوعيا للاستقرار السريري والاستجابة للتدخلات التمريضية المستمرة."
       },
       {
         id: "q-L12-010-09",
@@ -2450,8 +2450,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تجاهل رفضه"
         ],
         correctIndex: 2,
-        explanation: "Practical reality based help builds trust.",
-        explanationAr: "المساعدة العملية الواقعية تبني الثقة."
+        explanation: "Practical reality based help builds trust. Offering sealed items addresses the underlying fear practically without reinforcing the paranoid premise itself.",
+        explanationAr: "المساعدة العملية الواقعية تبني الثقة. تقديم العناصر المختومة يعالج الخوف الكامن عملياً دون تعزيز الاعتقاد الاضطهادي نفسه."
       },
       {
         id: "q-L12-010-10",
@@ -2470,8 +2470,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "البقاء معه، تقييم النية والوسائل، التصعيد وزيادة الملاحظة"
         ],
         correctIndex: 3,
-        explanation: "Command hallucinations need immediate safety measures.",
-        explanationAr: "الآمرة تحتاج إجراءات سلامة فورية."
+        explanation: "Command hallucinations need immediate safety measures. Ensuring continuous observation directly mitigates acute self-harm risks stemming from persecutory instructions.",
+        explanationAr: "الآمرة تحتاج إجراءات سلامة فورية. ضمان المراقبة المستمرة يخفف بشكل مباشر مخاطر إيذاء النفس الحادة الناتجة عن التعليمات الاضطهادية."
       },
       {
         id: "q-L12-010-11",
@@ -2490,8 +2490,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "خروجه من المستشفى"
         ],
         correctIndex: 0,
-        explanation: "Trust and collaboration improve adherence.",
-        explanationAr: "الثقة والتعاون يحسنان الالتزام."
+        explanation: "Trust and collaboration improve adherence. Collaborative problem-solving preserves patient autonomy and fosters adherence through mutual trust and dialogue.",
+        explanationAr: "الثقة والتعاون يحسنان الالتزام. حل المشكلات التعاوني يحافظ على استقلالية المريض ويعزز الالتزام من خلال الثقة والحوار المتبادل."
       },
       {
         id: "q-L12-010-12",
@@ -2510,8 +2510,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "توقف عن التصرف بسخافة"
         ],
         correctIndex: 1,
-        explanation: "Reality anchoring without confrontation.",
-        explanationAr: "تثبيت بالواقع بلا مواجهة."
+        explanation: "Reality anchoring without confrontation. Distinguishing personal reality from the client's emotional distress validates their feelings without collusion.",
+        explanationAr: "تثبيت بالواقع بلا مواجهة. التمييز بين الواقع الشخصي والضيق العاطفي للعميل يصدق مشاعرهم دون تواطؤ."
       }
     ]
   },
@@ -2541,8 +2541,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "محاولة سابقة"
         ],
         correctIndex: 3,
-        explanation: "Prior attempt raises risk most.",
-        explanationAr: "المحاولة السابقة ترفع الخطر أكثر."
+        explanation: "Prior attempt raises risk most. Demographic factors matter less than historical behavioural evidence of severe distress.",
+        explanationAr: "المحاولة السابقة ترفع الخطر أكثر. العوامل الديموغرافية أقل أهمية مقارنة بالأدلة السلوكية التاريخية للضيق الشديد."
       },
       {
         id: "q-L12-011-02",
@@ -2561,8 +2561,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "محاولة سابقة"
         ],
         correctIndex: 0,
-        explanation: "Access to means can be removed or restricted.",
-        explanationAr: "يمكن إزالة الوسائل أو تقييد الوصول إليها."
+        explanation: "Access to means can be removed or restricted. Unlike fixed traits, household hazards can be safely removed to prevent impulsive acts.",
+        explanationAr: "يمكن إزالة الوسائل أو تقييد الوصول إليها. على عكس السمات الثابتة، يمكن إزالة المخاطر المنزلية بأمان لمنع الافعال الاندفاعية."
       },
       {
         id: "q-L12-011-03",
@@ -2581,8 +2581,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "النوم ثماني ساعات"
         ],
         correctIndex: 1,
-        explanation: "Farewell behaviour signals risk.",
-        explanationAr: "سلوك الوداع يشير للخطر."
+        explanation: "Farewell behaviour signals risk. Giving away prized belongings often signals active preparation for ending one's life.",
+        explanationAr: "سلوك الوداع يشير للخطر. التخلي عن الممتلكات الثمينة يشير غالباً إلى الاستعداد النشط لإنهاء الحياة."
       },
       {
         id: "q-L12-011-04",
@@ -2601,8 +2601,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "عدم مشاركة العائلة"
         ],
         correctIndex: 2,
-        explanation: "It is a written plan for crisis moments.",
-        explanationAr: "خطة مكتوبة للحظات الأزمة."
+        explanation: "It is a written plan for crisis moments. A structured crisis tool must include coping mechanisms and protective restrictions.",
+        explanationAr: "خطة مكتوبة للحظات الأزمة. يجب أن تتضمن أداة الأزمة المهيكلة آليات التأقلم والقيود الوقائية."
       },
       {
         id: "q-L12-011-05",
@@ -2621,8 +2621,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تقييد الوسائل"
         ],
         correctIndex: 3,
-        explanation: "Removing means prevents impulsive death.",
-        explanationAr: "إزالة الوسائل تمنع الوفاة الاندفاعية."
+        explanation: "Removing means prevents impulsive death. Placing physical distance between the individual and lethal items prevents tragedy.",
+        explanationAr: "إزالة الوسائل تمنع الوفاة الاندفاعية. إن وضع مسافة جسدية بين الفرد والأدوات المميتة يمنع وقوع المأساة."
       },
       {
         id: "q-L12-011-06",
@@ -2641,8 +2641,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "مفضلة على خطط الأمان"
         ],
         correctIndex: 0,
-        explanation: "Evidence does not support no-harm contracts.",
-        explanationAr: "الأدلة لا تدعم عقود عدم الإيذاء."
+        explanation: "Evidence does not support no-harm contracts. Relying on verbal promises offers false reassurance without reducing actual hazard.",
+        explanationAr: "الأدلة لا تدعم عقود عدم الإيذاء. الاعتماد على الوعود الشفهية يمنح اطمئناناً زائفاً دون تقليل الخطر الفعلي."
       },
       {
         id: "q-L12-011-07",
@@ -2661,8 +2661,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "أبداً"
         ],
         correctIndex: 1,
-        explanation: "Observation matches assessed risk.",
-        explanationAr: "المراقبة تطابق الخطر المقدر."
+        explanation: "Observation matches assessed risk. Intensive supervision directly mitigates imminent danger during acute vulnerability.",
+        explanationAr: "المراقبة تطابق الخطر المقدر. الإشراف المكثف يخفف بشكل مباشر من الخطر الوشيك أثناء فترة الضعف الحاد."
       },
       {
         id: "q-L12-011-08",
@@ -2681,8 +2681,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "قبل المحاولة"
         ],
         correctIndex: 2,
-        explanation: "Transition of care is high risk.",
-        explanationAr: "الانتقال بين الرعاية خطر."
+        explanation: "Transition of care is high risk. The vulnerable transition home carries peak mortality risk requiring close vigilance.",
+        explanationAr: "الانتقال بين الرعاية خطر. يمثل الانتقال الضعيف للمنزل ذروة خطر الوفاة مما يتطلب يقظة وثيقة."
       },
       {
         id: "q-L12-011-09",
@@ -2701,8 +2701,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "السؤال مباشرة عن الأفكار والخطر"
         ],
         correctIndex: 3,
-        explanation: "Joking may be a request for help.",
-        explanationAr: "المزاح قد يكون طلب مساعدة."
+        explanation: "Joking may be a request for help. Minimising dark comments misses vital opportunities to intervene and protect.",
+        explanationAr: "المزاح قد يكون طلب مساعدة. التقليل من شأن التعليقات القاتمة يفوت فرصة حيوية للتدخل والحماية."
       },
       {
         id: "q-L12-011-10",
@@ -2721,8 +2721,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "بدء العلاج الجماعي"
         ],
         correctIndex: 0,
-        explanation: "Safety and means restriction come first.",
-        explanationAr: "السلامة وتقييد الوسائل أولاً."
+        explanation: "Safety and means restriction come first. Immediate environmental safety must precede any therapeutic exploration or therapy.",
+        explanationAr: "السلامة وتقييد الوسائل أولاً. يجب أن تسبق سلامة البيئة الفورية أي استكشاف علاجي أو جلسات."
       },
       {
         id: "q-L12-011-11",
@@ -2741,8 +2741,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التخطيط للخروج"
         ],
         correctIndex: 1,
-        explanation: "Sudden calm can follow a decision to act.",
-        explanationAr: "الهدوء المفاجئ قد يتبع قراراً بالتنفيذ."
+        explanation: "Sudden calm can follow a decision to act. Sudden tranquility frequently conceals a finalised, secretive decision to self-harm.",
+        explanationAr: "الهدوء المفاجئ قد يتبع قراراً بالتنفيذ. الهدوء المفاجئ غالباً ما يخفي قراراً سرياً نهائياً بإيذاء النفس."
       },
       {
         id: "q-L12-011-12",
@@ -2761,8 +2761,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إزالة جميع تفاصيل الاتصال"
         ],
         correctIndex: 2,
-        explanation: "Prompt follow up reduces repeat attempts.",
-        explanationAr: "المتابعة السريعة تقلل تكرار المحاولات."
+        explanation: "Prompt follow up reduces repeat attempts. Bridging hospital and outpatient care maintains vital safety nets during recovery.",
+        explanationAr: "المتابعة السريعة تقلل تكرار المحاولات. ربط المستشفى برعاية العيادات الخارجية يحافظ على شبكات الأمان الحيوية أثناء التعافي."
       }
     ]
   },
@@ -2792,8 +2792,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تستمر الأعراض لسنوات"
         ],
         correctIndex: 0,
-        explanation: "Disequilibrium defines a crisis.",
-        explanationAr: "اختلال التوازن يحدد الأزمة."
+        explanation: "Disequilibrium defines a crisis. Recognizing failed coping highlights the core imbalance of crisis states.",
+        explanationAr: "اختلال التوازن يحدد الأزمة. إن إدراك فشل التكيف يبرز الخلل الأساسي لحالات الأزمة النفسية."
       },
       {
         id: "q-L12-012-02",
@@ -2812,8 +2812,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "عشر سنوات"
         ],
         correctIndex: 1,
-        explanation: "A crisis is time limited and resolves in weeks.",
-        explanationAr: "الأزمة محدودة الزمن وتُحل في أسابيع."
+        explanation: "A crisis is time limited and resolves in weeks. Brief intervention prevents prolonged functional decline and chronicity.",
+        explanationAr: "الأزمة محدودة الزمن وتُحل في أسابيع. التدخل القصير يمنع الانخفاض الوظيفي المطول والحالات المزمنة."
       },
       {
         id: "q-L12-012-03",
@@ -2832,8 +2832,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "مزمنة"
         ],
         correctIndex: 2,
-        explanation: "It follows an external event such as a loss.",
-        explanationAr: "تتبع حدثاً خارجياً كالفقد أو الاعتداء."
+        explanation: "It follows an external event such as a loss. Sudden external life changes trigger acute situational crisis responses.",
+        explanationAr: "تتبع حدثاً خارجياً كالفقد أو الاعتداء. التغيرات الحياتية الخارجية المفاجئة تحفز استجابات الأزمة الظرفية الحادة."
       },
       {
         id: "q-L12-012-04",
@@ -2852,8 +2852,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الوجدان، السلوك والإدراك"
         ],
         correctIndex: 3,
-        explanation: "These three areas guide action.",
-        explanationAr: "هذه المجالات الثلاثة توجه العمل."
+        explanation: "These three areas guide action. Holistic triage across mental domains prevents missing severe distress.",
+        explanationAr: "هذه المجالات الثلاثة توجه العمل. الفرز الشامل عبر المجالات العقلية يمنع تفويت الضيق الشديد."
       },
       {
         id: "q-L12-012-05",
@@ -2872,8 +2872,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "سياسة القسم"
         ],
         correctIndex: 0,
-        explanation: "Meaning matters more than magnitude.",
-        explanationAr: "المعنى أهم من الحجم."
+        explanation: "Meaning matters more than magnitude. Subjective appraisal dictates whether an event overwhelms a person.",
+        explanationAr: "المعنى أهم من الحجم. التقييم الذاتي يحدد ما إذا كان الحدث يغرق الشخص تماماً."
       },
       {
         id: "q-L12-012-06",
@@ -2892,8 +2892,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التخطيط للخروج"
         ],
         correctIndex: 1,
-        explanation: "Safety and basics come first.",
-        explanationAr: "السلامة والأساسيات أولاً."
+        explanation: "Safety and basics come first. Physical safety must precede cognitive work or psychological processing.",
+        explanationAr: "السلامة والأساسيات أولاً. يجب أن تسبق السلامة الجسدية العمل المعرفي أو المعالجة النفسية."
       },
       {
         id: "q-L12-012-07",
@@ -2912,8 +2912,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الاتفاق على خطوة تالية واحدة"
         ],
         correctIndex: 2,
-        explanation: "It blocks the person's own processing.",
-        explanationAr: "تمنع معالجة الشخص لخبرته."
+        explanation: "It blocks the person's own processing. Premature reassurance dismisses genuine pain and damages rapport.",
+        explanationAr: "تمنع معالجة الشخص لخبرته. الطمأنة المبكرة تتجاهل الألم الحقيقي وتضر بالعلاقة العلاجية."
       },
       {
         id: "q-L12-012-08",
@@ -2932,8 +2932,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "استعادة قدرة الشخص الذاتية على التكيف"
         ],
         correctIndex: 3,
-        explanation: "The person's capacity is the target.",
-        explanationAr: "قدرة الشخص هي الهدف."
+        explanation: "The person's capacity is the target. Empowerment fosters long-term resilience rather than dependency.",
+        explanationAr: "قدرة الشخص هي الهدف. التمكين يعزز المرونة على المدى الطويل بدلاً من الاعتمادية."
       },
       {
         id: "q-L12-012-09",
@@ -2952,8 +2952,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "منشور إرشادي فقط"
         ],
         correctIndex: 0,
-        explanation: "Brief structured follow up improves outcomes.",
-        explanationAr: "المتابعة القصيرة تحسن النتائج."
+        explanation: "Brief structured follow up improves outcomes. Early touchpoints catch deteriorating mental states proactively.",
+        explanationAr: "المتابعة القصيرة تحسن النتائج. نقاط الاتصال المبكرة ترصد الحالات العقلية المتدهورة استباقياً."
       },
       {
         id: "q-L12-012-10",
@@ -2972,8 +2972,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إخبرها أن تهدأ"
         ],
         correctIndex: 1,
-        explanation: "Safety and pacing build trust.",
-        explanationAr: "السلامة والإيقاع يبنيان الثقة."
+        explanation: "Safety and pacing build trust. Pacing honours trauma survivors and prevents re-traumatisation.",
+        explanationAr: "السلامة والإيقاع يبنيان الثقة. احترام الإيقاع يكرم الناجين من الصدمات ويمنع إعادة الصدمة."
       },
       {
         id: "q-L12-012-11",
@@ -2992,8 +2992,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "نصحه بالاسترخاء"
         ],
         correctIndex: 2,
-        explanation: "Basic needs are the priority.",
-        explanationAr: "الاحتياجات الأساسية أولاً."
+        explanation: "Basic needs are the priority. Meeting physiological survival needs anchors chaotic distress.",
+        explanationAr: "الاحتياجات الأساسية أولاً. تلبية احتياجات البقاء الفسيولوجية تثبت الضيق الفوضوي."
       },
       {
         id: "q-L12-012-12",
@@ -3012,8 +3012,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "ترتيب جلسة تفريغ نفسي ودعم للفريق"
         ],
         correctIndex: 3,
-        explanation: "Debriefing supports staff wellbeing.",
-        explanationAr: "المناقشة تدعم رفاهية الطاقم."
+        explanation: "Debriefing supports staff wellbeing. Structured peer support prevents burnout and team moral injury.",
+        explanationAr: "المناقشة تدعم رفاهية الطاقم. دعم الزملاء المنظم يمنع الإرهاق وإصابة الروح المعنوية للفريق."
       }
     ]
   },
@@ -3043,8 +3043,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التخدير بدون تقييم"
         ],
         correctIndex: 1,
-        explanation: "Pain, hypoxia and hypoglycaemia present as agitation.",
-        explanationAr: "الألم ونقص الأكسجة والسكر تظهر كهياج."
+        explanation: "Pain, hypoxia and hypoglycaemia present as agitation. Ruling out organic distress prevents mislabelling medical emergencies as purely psychiatric.",
+        explanationAr: "الألم ونقص الأكسجة والسكر تظهر كهياج. استبعاد الاضطراب العضوي يمنع تصنيف الطوارئ الطبية خطأً على أنها نفسية بحتة."
       },
       {
         id: "q-L12-013-02",
@@ -3063,8 +3063,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تناول الغداء"
         ],
         correctIndex: 2,
-        explanation: "Motor restlessness signals rising arousal.",
-        explanationAr: "التململ الحركي يشير لإثارة صاعدة."
+        explanation: "Motor restlessness signals rising arousal. Increased motor activity reliably precedes verbal or physical aggression.",
+        explanationAr: "التململ الحركي يشير لإثارة صاعدة. زيادة النشاط الحركي تسبق غالباً العدوان اللفظي أو الجسدي."
       },
       {
         id: "q-L12-013-03",
@@ -3083,8 +3083,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الحفاظ على صوت هادئ ومنخفض ويدين مرئيتين"
         ],
         correctIndex: 3,
-        explanation: "Calm presence reduces threat.",
-        explanationAr: "الحضور الهادئ يقلل التهديد."
+        explanation: "Calm presence reduces threat. Keeping hands visible and voice low signals safety and non-threatening intent.",
+        explanationAr: "الحضور الهادئ يقلل التهديد. الحفاظ على الأيدي مرئية والصوت منخفضاً يشير إلى الأمان ونوايا غير مهددة."
       },
       {
         id: "q-L12-013-04",
@@ -3103,8 +3103,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "يضيع الوقت"
         ],
         correctIndex: 0,
-        explanation: "Control reduces escalation.",
-        explanationAr: "السيطرة تقلل التصاعد."
+        explanation: "Control reduces escalation. Autonomy counters the helplessness that often drives escalating aggressive outbursts.",
+        explanationAr: "السيطرة تقلل التصاعد. الاستقلالية تقاوم الشعور بالعجز الذي غالباً ما يدفع نحو نوبات العدوان المتصاعدة."
       },
       {
         id: "q-L12-013-05",
@@ -3123,8 +3123,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "منح مساحة"
         ],
         correctIndex: 1,
-        explanation: "Crowding and arguing raise the sense of threat.",
-        explanationAr: "الازدحام والجدال يرفعان الإحساس بالتهديد."
+        explanation: "Crowding and arguing raise the sense of threat. Confrontational approaches overwhelm the patient and provoke a defensive fight response.",
+        explanationAr: "الازدحام والجدال يرفعان الإحساس بالتهديد. الأساليب الصدامية تزيد أعباء المريض وتستثير استجابة دفاعية للمواجهة."
       },
       {
         id: "q-L12-013-06",
@@ -3143,8 +3143,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "بدون توثيق"
         ],
         correctIndex: 2,
-        explanation: "Restrictive practice is a last resort.",
-        explanationAr: "الممارسة التقييدية ملاذ أخير."
+        explanation: "Restrictive practice is a last resort. Restrictive measures carry severe physiological risks and must remain strictly limited.",
+        explanationAr: "الممارسة التقييدية ملاذ أخير. التدابير التقييدية تحمل مخاطر فسيولوجية وخيمة ويجب أن تبقى محدودة بحزم."
       },
       {
         id: "q-L12-013-07",
@@ -3163,8 +3163,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "مجرى الهواء، التנفس، الدوران، الترطيب والوضعية"
         ],
         correctIndex: 3,
-        explanation: "Physical risks are serious.",
-        explanationAr: "المخاطر الجسدية خطيرة."
+        explanation: "Physical risks are serious. Positional asphyxia and compromised circulation are life-threatening emergency risks.",
+        explanationAr: "المخاطر الجسدية خطيرة. الاختناق الموقعي وضعف الدورة الدموية هما خطرا طوارئ يهددان الحياة."
       },
       {
         id: "q-L12-013-08",
@@ -3183,8 +3183,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "مكالمة هاتفية"
         ],
         correctIndex: 0,
-        explanation: "Low glucose mimics agitation.",
-        explanationAr: "نقص السكر يحاكي الهياج."
+        explanation: "Low glucose mimics agitation. Sudden drops in blood glucose rapidly activate sympathetic arousal and irritability.",
+        explanationAr: "نقص السكر يحاكي الهياج. الانخفاض المفاجئ في سكر الدم ينشط بسرعة الإثارة الودية والتهيج."
       },
       {
         id: "q-L12-013-09",
@@ -3203,8 +3203,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إزالة سجلاته"
         ],
         correctIndex: 1,
-        explanation: "Debriefing restores trust.",
-        explanationAr: "المناقشة تستعيد الثقة."
+        explanation: "Debriefing restores trust. Collaborative review restores therapeutic alliance and identifies future prevention strategies.",
+        explanationAr: "المناقشة تستعيد الثقة. المراجعة التعاونية تعيد التحالف العلاجي وتحدد استراتيجيات الوقاية المستقبلية."
       },
       {
         id: "q-L12-013-10",
@@ -3223,8 +3223,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "نقله إلى منطقة أكثر صخباً"
         ],
         correctIndex: 2,
-        explanation: "Delirium needs a cause found.",
-        explanationAr: "الهذيان يحتاج إيجاد السبب."
+        explanation: "Delirium needs a cause found. Acute confusion stems from somatic stressors requiring immediate medical investigation.",
+        explanationAr: "الهذيان يحتاج إيجاد السبب. الارتباك الحاد ينجم عن ضغوطات جسدية تتطلب تقييماً طبياً فورياً."
       },
       {
         id: "q-L12-013-11",
@@ -3243,8 +3243,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التراجع للخلف، الحفاظ على مسافة، طلب المساعدة والاستمرار في التحدث بهدوء"
         ],
         correctIndex: 3,
-        explanation: "Distance and calm support prevent injury.",
-        explanationAr: "المسافة والهدوء يمنعان الإصابة."
+        explanation: "Distance and calm support prevent injury. Maintaining a safe physical buffer zone prevents immediate physical assault and injury.",
+        explanationAr: "المسافة والهدوء يمنعان الإصابة. الحفاظ على منطقة عازلة جسدية آمنة يمنع الاعتداء الجسدي والإصابة المباشرة."
       },
       {
         id: "q-L12-013-12",
@@ -3263,8 +3263,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إنذارات أعلى صوتًا"
         ],
         correctIndex: 0,
-        explanation: "Meeting needs early prevents escalation.",
-        explanationAr: "تلبية الاحتياجات مبكراً تمنع التصاعد."
+        explanation: "Meeting needs early prevents escalation. Proactive physiological comfort stops escalating distress before aggressive behavior erupts.",
+        explanationAr: "تلبية الاحتياجات مبكراً تمنع التصاعد. الراحة الفسيولوجية الاستباقية توقف التصاعد في الاضطراب قبل اندلاع السلوك العدواني."
       }
     ]
   },
@@ -3294,8 +3294,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "سمة شخصية"
         ],
         correctIndex: 2,
-        explanation: "It is a treatable chronic illness.",
-        explanationAr: "مرض مزمن قابل للعلاج."
+        explanation: "It is a treatable chronic illness. Viewing it as a chronic illness fosters engagement and proper medical treatment instead of stigma.",
+        explanationAr: "مرض مزمن قابل للعلاج. اعتباره مرضاً مزمناً يعزز الانخراط والعلاج الطبي المناسب بدلاً من الوصم."
       },
       {
         id: "q-L12-014-02",
@@ -3314,8 +3314,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الكحول والبنزوديازيبينات"
         ],
         correctIndex: 3,
-        explanation: "Seizures and delirium tremens occur.",
-        explanationAr: "يحدث اختلاج وهذيان ارتجاجي."
+        explanation: "Seizures and delirium tremens occur. Alcohol and benzodiazepine withdrawal can cause seizures and delirium tremens.",
+        explanationAr: "يحدث اختلاج وهذيان ارتجاجي. انسحاب الكحول والبنزوديازيبينات قد يسبب اختلاجات وهذياناً ارتجاجياً."
       },
       {
         id: "q-L12-014-03",
@@ -3334,8 +3334,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "البوتاسيوم"
         ],
         correctIndex: 0,
-        explanation: "Glucose first can precipitate Wernicke encephalopathy.",
-        explanationAr: "الجلوكوز أولاً قد يثير اعتلال فرنيك."
+        explanation: "Glucose first can precipitate Wernicke encephalopathy. Carbohydrate administration without adequate vitamin B1 precipitates acute brain damage.",
+        explanationAr: "الجلوكوز أولاً قد يثير اعتلال فرنيك. إعطاء الكربوهيدرات بدون فيتامين ب1 الكافي يعجل بحدوث تلف دماغي حاد."
       },
       {
         id: "q-L12-014-04",
@@ -3354,8 +3354,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "صامت"
         ],
         correctIndex: 1,
-        explanation: "Supportive care and substitution help.",
-        explanationAr: "الدعم والبدائل تساعد."
+        explanation: "Supportive care and substitution help. Severe dehydration and electrolyte shifts occur, yet cardiac arrest remains uncommon.",
+        explanationAr: "الدعم والبدائل تساعد. يحدث جفاف شديد وتغيرات في الكهارل، لكن السكتة القلبية تبقى نادرة."
       },
       {
         id: "q-L12-014-05",
@@ -3374,8 +3374,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "MMSE"
         ],
         correctIndex: 2,
-        explanation: "AUDIT-C is a validated alcohol screening tool.",
-        explanationAr: "AUDIT-C أداة معتمدة لفحص استهلاك الكحول."
+        explanation: "AUDIT-C is a validated alcohol screening tool. Short questionnaires effectively identify hazardous drinking patterns in primary care settings.",
+        explanationAr: "AUDIT-C أداة معتمدة لفحص استهلاك الكحول. الاستبيانات القصيرة تحدد بفعالية أنماط الشرب الخطرة في إعداد الرعاية الأولية."
       },
       {
         id: "q-L12-014-06",
@@ -3394,8 +3394,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "هياج، رعاش، هلوسات وعدم استقرار ذاتي"
         ],
         correctIndex: 3,
-        explanation: "It is a medical emergency needing urgent treatment.",
-        explanationAr: "حالة طبية طارئة تحتاج علاجاً عاجلاً."
+        explanation: "It is a medical emergency needing urgent treatment. Unstable vital signs and perceptual disturbances demand immediate clinical intervention.",
+        explanationAr: "حالة طبية طارئة تحتاج علاجاً عاجلاً. العلامات الحيوية غير المستقرة والاضطرابات الإدراكية تتطلب تدخلاً سريرياً عاجلاً."
       },
       {
         id: "q-L12-014-07",
@@ -3414,8 +3414,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "العقاب"
         ],
         correctIndex: 0,
-        explanation: "These measures prevent deaths.",
-        explanationAr: "هذه الإجراءات تمنع الوفيات."
+        explanation: "These measures prevent deaths. Immediate reversal agents and sterile tools directly prevent fatal overdoses and infections.",
+        explanationAr: "هذه الإجراءات تمنع الوفيات. العوامل العاكسة الفورية والأدوات المعقمة تمنع مباشرة الجرعات الزائدة القاتلة والعدوى."
       },
       {
         id: "q-L12-014-08",
@@ -3434,8 +3434,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "حساسية"
         ],
         correctIndex: 1,
-        explanation: "Tolerance loss raises overdose risk.",
-        explanationAr: "فقد التحمل يرفع خطر الجرعة الزائدة."
+        explanation: "Tolerance loss raises overdose risk. Body tissue adaptation reverses during sobriety, leaving former doses dangerously toxic.",
+        explanationAr: "فقد التحمل يرفع خطر الجرعة الزائدة. تكيف أنسجة الجسم يعود للوراء أثناء الصحو، تاركاً الجرعات السابقة سامة وخطيرة."
       },
       {
         id: "q-L12-014-09",
@@ -3454,8 +3454,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "متعاطي مخدرات"
         ],
         correctIndex: 2,
-        explanation: "Respectful language reduces stigma.",
-        explanationAr: "اللغة المحترمة تقلل الوصم."
+        explanation: "Respectful language reduces stigma. Clinical communication must separate the human being from their health diagnosis.",
+        explanationAr: "اللغة المحترمة تقلل الوصم. يجب أن تفصل الاتصالات السريرية بين الإنسان وبين تشخيصه الصحي."
       },
       {
         id: "q-L12-014-10",
@@ -3474,8 +3474,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "حماية مجرى الهواء، إعطاء البنزوديازيبين حسب البروتوكول وطلب المساعدة"
         ],
         correctIndex: 3,
-        explanation: "Airway safety and seizure control come first.",
-        explanationAr: "سلامة الطريق الهوائي وضبط الاختلاج أولاً."
+        explanation: "Airway safety and seizure control come first. Securing respiration prevents hypoxia while pharmacological agents terminate the electrical storm.",
+        explanationAr: "سلامة الطريق الهوائي وضبط الاختلاج أولاً. تأمين التنفس يمنع نقص الأكسجين بينما تنهي العوامل الدوائية العاصفة الكهربائية."
       },
       {
         id: "q-L12-014-11",
@@ -3494,8 +3494,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الخروج فوراً"
         ],
         correctIndex: 0,
-        explanation: "Child safety overrides confidentiality.",
-        explanationAr: "سلامة الطفل تسبق السرية."
+        explanation: "Child safety overrides confidentiality. Child protection mandates always supersede medical confidentiality agreements.",
+        explanationAr: "سلامة الطفل تسبق السرية. تفويضات حماية الطفل تتفوق دائماً على اتفاقيات السرية الطبية."
       },
       {
         id: "q-L12-014-12",
@@ -3514,8 +3514,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "يُشفي فوراً"
         ],
         correctIndex: 1,
-        explanation: "Evidence supports substitution therapy.",
-        explanationAr: "الأدلة تدعم العلاج البديل."
+        explanation: "Evidence supports substitution therapy. Pharmacotherapy stabilizes neurochemistry to curb cravings and prevent accidental toxicity.",
+        explanationAr: "الأدلة تدعم العلاج البديل. العلاج الدوائي يثبت الكيمياء العصبية لكبح الرغبة ومنع التسمم العرضي."
       }
     ]
   },
@@ -3545,8 +3545,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "من 6 إلى 12 ساعة بعد الكأس الأخيرة"
         ],
         correctIndex: 3,
-        explanation: "Early withdrawal starts within half a day.",
-        explanationAr: "الانسحاب المبكر يبدأ خلال نصف يوم."
+        explanation: "Early withdrawal starts within half a day. Autonomic hyperactivity appears early as blood alcohol levels drop.",
+        explanationAr: "الانسحاب المبكر يبدأ خلال نصف يوم. يظهر فرط النشاط اللاإرادي مبكراً مع انخفاض مستويات الكحول في الدم."
       },
       {
         id: "q-L12-015-02",
@@ -3565,8 +3565,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "بعد 3 أسابيع"
         ],
         correctIndex: 0,
-        explanation: "This window needs seizure precautions.",
-        explanationAr: "هذه الفترة تحتاج احتياطات اختلاج."
+        explanation: "This window needs seizure precautions. This critical window requires close observation and a safe environment.",
+        explanationAr: "هذه الفترة تحتاج احتياطات اختلاج. هذه الفترة الحرجة تتطلب مراقبة دقيقة وبيئة آمنة."
       },
       {
         id: "q-L12-015-03",
@@ -3585,8 +3585,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "فقط بعد شهر"
         ],
         correctIndex: 1,
-        explanation: "It is the most dangerous phase of alcohol withdrawal.",
-        explanationAr: "هو أخطر مراحل انسحاب الكحول."
+        explanation: "It is the most dangerous phase of alcohol withdrawal. Untreated delirium tremens carries significant mortality from autonomic instability.",
+        explanationAr: "هو أخطر مراحل انسحاب الكحول. هذيان الارتعاش غير المعالج يحمل معدل وفيات كبير بسبب عدم الاستقرار اللاإرادي."
       },
       {
         id: "q-L12-015-04",
@@ -3605,8 +3605,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "المورفين"
         ],
         correctIndex: 2,
-        explanation: "Thiamine prevents Wernicke encephalopathy in at risk patients.",
-        explanationAr: "الثيامين يمنع اعتلال فرنيك لدى المعرضين."
+        explanation: "Thiamine prevents Wernicke encephalopathy in at risk patients. Giving glucose first can deplete remaining thiamine and trigger brain damage.",
+        explanationAr: "الثيامين يمنع اعتلال فرنيك لدى المعرضين. إعطاء الجلوكوز أولاً يمكن أن يستنفد الثيامين المتبقي ويحفز تلف الدماغ."
       },
       {
         id: "q-L12-015-05",
@@ -3625,8 +3625,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تقييم شدة الانسحاب وتوجيه جرعات البنزوديازيبين"
         ],
         correctIndex: 3,
-        explanation: "The score guides the benzodiazepine dose each time.",
-        explanationAr: "الدرجة تحدد جرعة البنزوديازيبين كل مرة."
+        explanation: "The score guides the benzodiazepine dose each time. Systematic scoring prevents both dangerous under-medication and toxicity.",
+        explanationAr: "الدرجة تحدد جرعة البنزوديازيبين كل مرة. التقييم المنتظم يمنع كل من نقص الأدوية الخطير والسمية."
       },
       {
         id: "q-L12-015-06",
@@ -3645,8 +3645,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "النعاس"
         ],
         correctIndex: 0,
-        explanation: "Confusion and autonomic storm mark DTs.",
-        explanationAr: "التشوش والعاصفة اللاإرادية علامة الهذيان."
+        explanation: "Confusion and autonomic storm mark DTs. Profound confusion and fever distinguish medical emergencies from simple shakes.",
+        explanationAr: "التشوش والعاصفة اللاإرادية علامة الهذيان. التبلبل الشديد والحمى تميز الحالات الطبية الطارئة عن الرعشات البسيطة."
       },
       {
         id: "q-L12-015-07",
@@ -3665,8 +3665,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تقييد السوائل"
         ],
         correctIndex: 1,
-        explanation: "Orientation and safety reduce harm.",
-        explanationAr: "التوجيه والسلامة يقللان الضرر."
+        explanation: "Orientation and safety reduce harm. Calm, well-lit environments reduce fear and perceptual distortions safely.",
+        explanationAr: "التوجيه والسلامة يقللان الضرر. البيئات الهادئة والمضاءة جيداً تقلل الخوف والتشوهات الإدراكية بأمان."
       },
       {
         id: "q-L12-015-08",
@@ -3685,8 +3685,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "خروجه مبكراً"
         ],
         correctIndex: 2,
-        explanation: "Abrupt cessation can cause seizures.",
-        explanationAr: "الإيقاف المفاجئ قد يسبب اختلاجاً."
+        explanation: "Abrupt cessation can cause seizures. Proactive management prevents unpredictable and severe medical emergencies later.",
+        explanationAr: "الإيقاف المفاجئ قد يسبب اختلاجاً. الإدارة الاستباقية تمنع الطوارئ الطبية غير المتوقعة والشديدة لاحقاً."
       },
       {
         id: "q-L12-015-09",
@@ -3705,8 +3705,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التشوش مع عدم الاتزان ومشاكل حركة العين"
         ],
         correctIndex: 3,
-        explanation: "It needs urgent thiamine.",
-        explanationAr: "يحتاج ثيامين عاجلاً."
+        explanation: "It needs urgent thiamine. This classic triad demands emergency parenteral vitamins to avert permanent harm.",
+        explanationAr: "يحتاج ثيامين عاجلاً. هذا الثالوث الكلاسيكي يتطلب فيتامينات وريدية طارئة لتفادي الضرر الدائم."
       },
       {
         id: "q-L12-015-10",
@@ -3725,8 +3725,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إعطاء مضاد للذهان بمفرده"
         ],
         correctIndex: 0,
-        explanation: "Treat the withdrawal and protect safety.",
-        explanationAr: "عالج الانسحاب واحمِ السلامة."
+        explanation: "Treat the withdrawal and protect safety. Escalating medication calms the nervous system without relying on harmful restraints.",
+        explanationAr: "عالج الانسحاب واحمِ السلامة. تصعيد الأدوية يهدئ الجهاز العصبي دون الاعتماد على القيود الضارة."
       },
       {
         id: "q-L12-015-11",
@@ -3745,8 +3745,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الكحول آمن الآن"
         ],
         correctIndex: 1,
-        explanation: "Tolerance loss raises overdose risk.",
-        explanationAr: "فقد التحمل يرفع الخطر."
+        explanation: "Tolerance loss raises overdose risk. Abstinence rapidly reduces the body's ability to process large amounts.",
+        explanationAr: "فقد التحمل يرفع الخطر. الامتناع يقلل بسرعة من قدرة الجسم على معالجة الكميات الكبيرة."
       },
       {
         id: "q-L12-015-12",
@@ -3765,8 +3765,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "انخفاض الصوديوم فقط"
         ],
         correctIndex: 2,
-        explanation: "Both predispose to arrhythmia and seizures.",
-        explanationAr: "كلاهما يهيئ لاضطراب النظم والاختلاج."
+        explanation: "Both predispose to arrhythmia and seizures. Electrolyte depletion destabilises cardiac conduction and seizure thresholds.",
+        explanationAr: "كلاهما يهيئ لاضطراب النظم والاختلاج. استنفاد الكهارل يزعزع استقرار التوصيل القلبي وعتبات الاختلاج."
       }
     ]
   },
@@ -3796,8 +3796,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "السمنة فقط"
         ],
         correctIndex: 0,
-        explanation: "All three features are needed.",
-        explanationAr: "السمات الثلاث مطلوبة."
+        explanation: "All three features are needed. A single symptom is insufficient for diagnosis.",
+        explanationAr: "السمات الثلاث مطلوبة. عرض واحد غير كافٍ لتأكيد التشخيص."
       },
       {
         id: "q-L12-016-02",
@@ -3816,8 +3816,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "فقدان السمع"
         ],
         correctIndex: 1,
-        explanation: "Starvation causes lanugo and slow pulse.",
-        explanationAr: "الجوع يسبب الزغب وبطء النبض."
+        explanation: "Starvation causes lanugo and slow pulse. Prolonged starvation triggers physiological conservation.",
+        explanationAr: "الجوع يسبب الزغب وبطء النبض. المجاعة الطويلة تحفز آليات الحفظ الفسيولوجي."
       },
       {
         id: "q-L12-016-03",
@@ -3836,8 +3836,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الإمساك"
         ],
         correctIndex: 2,
-        explanation: "Electrolyte loss can be fatal.",
-        explanationAr: "فقد الشوارد قد يقتل."
+        explanation: "Electrolyte loss can be fatal. Severe electrolyte shifts disrupt cardiac conduction pathways.",
+        explanationAr: "فقد الشوارد قد يقتل. التحولات الشديدة في الشوارد تعطل مسارات التوصيل القلبي."
       },
       {
         id: "q-L12-016-04",
@@ -3856,8 +3856,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تآكل الأسنان وثآلول مفاصل الأصابع"
         ],
         correctIndex: 3,
-        explanation: "Acid and friction leave marks.",
-        explanationAr: "الحمض والاحتكاك يتركان أثراً."
+        explanation: "Acid and friction leave marks. Gastric acid and repetitive friction leave permanent physical clues.",
+        explanationAr: "الحمض والاحتكاك يتركان أثراً. حمض المعدة والتكرار الاحتكاكي يتركان أدلة جسدية دائمة."
       },
       {
         id: "q-L12-016-05",
@@ -3876,8 +3876,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "نقص التمرين"
         ],
         correctIndex: 0,
-        explanation: "Phosphate and potassium fall sharply within hours.",
-        explanationAr: "الفوسفات والبوتاسيوم يهبطان بحدّة خلال ساعات."
+        explanation: "Phosphate and potassium fall sharply within hours. Anabolic cellular uptake depletes circulating serum minerals.",
+        explanationAr: "الفوسفات والبوتاسيوم يهبطان بحدّة خلال ساعات. الامتصاص الخلوي البنائي يستنزف معادن المصل الدورية."
       },
       {
         id: "q-L12-016-06",
@@ -3896,8 +3896,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تعافٍ حديث"
         ],
         correctIndex: 1,
-        explanation: "Severe depletion raises risk.",
-        explanationAr: "الاستنزاف الشديد يرفع الخطر."
+        explanation: "Severe depletion raises risk. Severe depletion accelerates the dangerous electrolyte crash.",
+        explanationAr: "الاستنزاف الشديد يرفع الخطر. الاستنزاف الشديد يسرع هبوط الشوارد الخطير."
       },
       {
         id: "q-L12-016-07",
@@ -3916,8 +3916,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الوزن فوراً"
         ],
         correctIndex: 2,
-        explanation: "Purging often follows meals.",
-        explanationAr: "التطهير يتبع الوجبات غالباً."
+        explanation: "Purging often follows meals. Constant observation prevents secretive compensatory behaviors.",
+        explanationAr: "التطهير يتبع الوجبات غالباً. المراقبة المستمرة تمنع السلوكيات التعويضية السرية."
       },
       {
         id: "q-L12-016-08",
@@ -3936,8 +3936,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "نفس قواعد الوجبات لكل مريض"
         ],
         correctIndex: 3,
-        explanation: "The same rules for everyone make treatment predictable and fair.",
-        explanationAr: "القواعد نفسها للجميع تجعل العلاج متوقعاً وعادلاً."
+        explanation: "The same rules for everyone make treatment predictable and fair. Predictable boundaries reduce anxiety and negotiation around meals.",
+        explanationAr: "القواعد نفسها للجميع تجعل العلاج متوقعاً وعادلاً. الحدود المتوقعة تقلل القلق والتفاوض حول الوجبات."
       },
       {
         id: "q-L12-016-09",
@@ -3956,8 +3956,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "المضادات الحيوية"
         ],
         correctIndex: 0,
-        explanation: "Family based treatment has best evidence.",
-        explanationAr: "العلاج الأسري أفضل الأدلة."
+        explanation: "Family based treatment has best evidence. Involving parents yields superior long-term recovery rates.",
+        explanationAr: "العلاج الأسري أفضل الأدلة. إشراك الوالدين يحقق معدلات تعافٍ طويلة الأجل أفضل."
       },
       {
         id: "q-L12-016-10",
@@ -3976,8 +3976,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "العلاج التمرين"
         ],
         correctIndex: 1,
-        explanation: "Arrhythmia risk is immediate.",
-        explanationAr: "خطر اضطراب النظم فوري."
+        explanation: "Arrhythmia risk is immediate. Extremely low potassium and pulse demand immediate medical intervention.",
+        explanationAr: "خطر اضطراب النظم فوري. البوتاسيوم والنبض المنخفضان جداً يتطلبان تدخلاً طبياً فورياً."
       },
       {
         id: "q-L12-016-11",
@@ -3996,8 +3996,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الطمأنة فقط"
         ],
         correctIndex: 2,
-        explanation: "These are refeeding syndrome signs.",
-        explanationAr: "هذه علامات متلازمة إعادة التغذية."
+        explanation: "These are refeeding syndrome signs. New confusion and oedema strongly indicate acute refeeding complications.",
+        explanationAr: "هذه علامات متلازمة إعادة التغذية. الارتباك الجديد والوذمة يشيران بقوة إلى مضاعفات إعادة التغذية الحادة."
       },
       {
         id: "q-L12-016-12",
@@ -4016,8 +4016,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "ملاحظة التناقض دون اتهام والاستمرار في الملاحظة والتوثيق"
         ],
         correctIndex: 3,
-        explanation: "Honest documentation and trust both matter.",
-        explanationAr: "التوثيق الصادق والثقة مهمان."
+        explanation: "Honest documentation and trust both matter. Objective recording maintains safety without damaging the therapeutic alliance.",
+        explanationAr: "التوثيق الصادق والثقة مهمان. التسجيل الموضوعي يحافظ على الأمان دون الإضرار بالتحالف العلاجي."
       }
     ]
   },
@@ -4047,8 +4047,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "ذهانية فقط"
         ],
         correctIndex: 1,
-        explanation: "Cluster B is the dramatic group.",
-        explanationAr: "العنقود ب هو المجموعة الدرامية."
+        explanation: "Cluster B is the dramatic group. Cluster B is clinically characterized by impulsive, unpredictable, and highly emotional interpersonal reactions.",
+        explanationAr: "العنقود ب هو المجموعة الدرامية. يتميز العنقود ب سريرياً بتفاعلات بين شخصية اندفاعية، وغير متوقعة، وعاطفية للغاية."
       },
       {
         id: "q-L12-017-02",
@@ -4067,8 +4067,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الفصامي"
         ],
         correctIndex: 2,
-        explanation: "Cluster C is the anxious group.",
-        explanationAr: "العنقود ج هو مجموعة القلق."
+        explanation: "Cluster C is the anxious group. Cluster C disorders predominantly feature pervasive fear, chronic tension, and anxious avoidance.",
+        explanationAr: "العنقود ج هو مجموعة القلق. تتميز اضطرابات العنقود ج بشكل أساسي بالخوف المنتشر، والتوتر المزمن، والتجنب القلق."
       },
       {
         id: "q-L12-017-03",
@@ -4087,8 +4087,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "نمط ثابت وغير مرن، وليس الشخص ككل"
         ],
         correctIndex: 3,
-        explanation: "It describes a pattern of functioning.",
-        explanationAr: "يصف نمطاً في الأداء."
+        explanation: "It describes a pattern of functioning. It describes an enduring pattern, not the whole person or their worth.",
+        explanationAr: "يصف نمطاً في الأداء. يصف نمطاً مستمراً، لا الشخص كله ولا قيمته."
       },
       {
         id: "q-L12-017-04",
@@ -4107,8 +4107,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الراحة في السرير"
         ],
         correctIndex: 0,
-        explanation: "DBT targets emotion regulation skills.",
-        explanationAr: "الجدلي يستهدف تنظيم الانفعال."
+        explanation: "DBT targets emotion regulation skills. DBT specifically builds emotional regulation and distress tolerance capacities safely.",
+        explanationAr: "الجدلي يستهدف تنظيم الانفعال. يبني العلاج السلوكي الجدلي قدرات تنظيم الانفعال وتحمل الضيق بأمان."
       },
       {
         id: "q-L12-017-05",
@@ -4127,8 +4127,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "اختبار القانون"
         ],
         correctIndex: 1,
-        explanation: "It reduces internal tension.",
-        explanationAr: "يخفف التوتر الداخلي."
+        explanation: "It reduces internal tension. Physical pain temporarily overrides overwhelming emotional distress during crises.",
+        explanationAr: "يخفف التوتر الداخلي. يتغلب الألم الجسدي مؤقتاً على الضيق العاطفي الغامر أثناء الأزمات."
       },
       {
         id: "q-L12-017-06",
@@ -4147,8 +4147,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إخفاء الأسرار عن الفريق"
         ],
         correctIndex: 2,
-        explanation: "Consistency prevents splitting.",
-        explanationAr: "الثبات يمنع الانقسام."
+        explanation: "Consistency prevents splitting. Clear documentation and universal application prevent inconsistent exceptions.",
+        explanationAr: "الثبات يمنع الانقسام. التوثيق الواضح والتطبيق الشامل يمنعان الاستثناءات غير المتسقة."
       },
       {
         id: "q-L12-017-07",
@@ -4167,8 +4167,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التواصل المتسق بين الفريق والخطط المشتركة"
         ],
         correctIndex: 3,
-        explanation: "Shared information keeps care coherent.",
-        explanationAr: "المعلومات المشتركة تحفظ تماسك الرعاية."
+        explanation: "Shared information keeps care coherent. Transparent handovers ensure no staff member is isolated into making exceptions.",
+        explanationAr: "المعلومات المشتركة تحفظ تماسك الرعاية. تسليم العمل الشفاف يضمن عدم عزل أي عضو في الفريق لاتخاذ استثناءات."
       },
       {
         id: "q-L12-017-08",
@@ -4187,8 +4187,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إخبار المرضى الآخرين"
         ],
         correctIndex: 0,
-        explanation: "Countertransference is handled in supervision.",
-        explanationAr: "يُعالج النقل المضاد في الإشراف."
+        explanation: "Countertransference is handled in supervision. Processing countertransference professionally preserves therapeutic alliance and safety.",
+        explanationAr: "يُعالج النقل المضاد في الإشراف. معالجة النقل المضاد بشكل مهني تحافظ على التحالف العلاجي والسلامة."
       },
       {
         id: "q-L12-017-09",
@@ -4207,8 +4207,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تجاهل الشخص"
         ],
         correctIndex: 1,
-        explanation: "Slow steps build confidence.",
-        explanationAr: "الخطوات البطيئة تبني الثقة."
+        explanation: "Slow steps build confidence. Gradual exposure prevents overwhelming anxiety while fostering personal autonomy.",
+        explanationAr: "الخطوات البطيئة تبني الثقة. التعرض التدريجي يمنع القلق الغامر مع تعزيز الاستقلالية الشخصية."
       },
       {
         id: "q-L12-017-10",
@@ -4227,8 +4227,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تجاهله باعتباره طلباً للانتباه"
         ],
         correctIndex: 2,
-        explanation: "Injury and risk assessment come first.",
-        explanationAr: "الإصابة وتقييم الخطر أولاً."
+        explanation: "Injury and risk assessment come first. Immediate physical care paired with standardized risk assessment remains paramount.",
+        explanationAr: "الإصابة وتقييم الخطر أولاً. تظل الرعاية الجسدية الفورية المقترنة بتقييم المخاطر المعياري أمراً بالغ الأهمية."
       },
       {
         id: "q-L12-017-11",
@@ -4247,8 +4247,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "توضيح أن معلومات السلامة يجب مشاركتها والتصعيد"
         ],
         correctIndex: 3,
-        explanation: "Safety overrides secrecy.",
-        explanationAr: "السلامة تسبق السرية."
+        explanation: "Safety overrides secrecy. Client safety supersedes confidentiality agreements when imminent lethality exists.",
+        explanationAr: "السلامة تسبق السرية. سلامة العميل تتفوق على اتفاقيات السرية عندما توجد خطورة وشيكة."
       },
       {
         id: "q-L12-017-12",
@@ -4267,8 +4267,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تجنب كل المتابعة"
         ],
         correctIndex: 0,
-        explanation: "Skills and planning build stability.",
-        explanationAr: "المهارات والتخطيط يبنيان الاستقرار."
+        explanation: "Skills and planning build stability. Equipping clients with internal coping tools reduces reliance on emergency services.",
+        explanationAr: "المهارات والتخطيط يبنيان الاستقرار. تزويد العملاء بأدوات التأقلم الداخلية يقلل الاعتماد على خدمات الطوارئ."
       }
     ]
   },
@@ -4298,8 +4298,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الاكتئاب"
         ],
         correctIndex: 2,
-        explanation: "Alzheimer's is the leading cause.",
-        explanationAr: "ألزهايمر السبب الأول."
+        explanation: "Alzheimer's is the leading cause. Alzheimer's accounts for the majority of cases and presents with insidious memory decline.",
+        explanationAr: "ألزهايمر السبب الأول. يمثل ألزهايمر غالبية الحالات ويظهر مع تراجع تدريجي في الذاكرة."
       },
       {
         id: "q-L12-018-02",
@@ -4318,8 +4318,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "يتراجع على خطوات بعد السكتات الدماغية"
         ],
         correctIndex: 3,
-        explanation: "Stepwise decline follows vascular events.",
-        explanationAr: "التدهور التدريجي يتبع أحداثاً وعائية."
+        explanation: "Stepwise decline follows vascular events. Sudden drops in function correspond to cerebrovascular events over time.",
+        explanationAr: "التدهور التدريجي يتبع أحداثاً وعائية. الانخفاضات المفاجئة في الوظيفة تتوافق مع الأحداث الدماغية الوعائية بمرور الوقت."
       },
       {
         id: "q-L12-018-03",
@@ -4338,8 +4338,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "حمى"
         ],
         correctIndex: 0,
-        explanation: "Fluctuation and hallucinations are typical.",
-        explanationAr: "التقلب والهلوسات نموذجيان."
+        explanation: "Fluctuation and hallucinations are typical. Parkinsonism and fluctuating alertness distinguish this specific subtype.",
+        explanationAr: "التقلب والهلوسات نموذجيان. الباركنسونية واليقظة المتقلبة تميز هذا النوع الفرعي المحدد."
       },
       {
         id: "q-L12-018-04",
@@ -4358,8 +4358,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الخرف الجبهي الصدغي"
         ],
         correctIndex: 1,
-        explanation: "B12 deficiency is treatable.",
-        explanationAr: "نقص ب12 قابل للعلاج."
+        explanation: "B12 deficiency is treatable. Routine blood screening identifies correctable metabolic issues immediately.",
+        explanationAr: "نقص ب12 قابل للعلاج. فحص الدم الروتينى يحدد المشاكل الأيضية القابلة للتصحيح فوراً."
       },
       {
         id: "q-L12-018-05",
@@ -4378,8 +4378,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "طلب الانتباه"
         ],
         correctIndex: 2,
-        explanation: "Behaviour communicates unmet need.",
-        explanationAr: "السلوك يعبر عن حاجة."
+        explanation: "Behaviour communicates unmet need. Physical discomfort often triggers distress expressed through active movement.",
+        explanationAr: "السلوك يعبر عن حاجة. الانزعاج الجسدي غالباً ما يثير ضيقاً يعبر عنه بالحركة النشطة."
       },
       {
         id: "q-L12-018-06",
@@ -4398,8 +4398,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "جمل قصيرة وتعليمات واحدة في كل مرة"
         ],
         correctIndex: 3,
-        explanation: "Short simple sentences reduce distress and confusion.",
-        explanationAr: "الجمل القصيرة البسيطة تقلل الضيق والتشوش."
+        explanation: "Short simple sentences reduce distress and confusion. Minimizing cognitive load prevents overwhelming the impaired processing capacity.",
+        explanationAr: "الجمل القصيرة البسيطة تقلل الضيق والتشوش. تقليل العبء المعرفي يمنع إرهاق القدرة المعالجة المتضررة."
       },
       {
         id: "q-L12-018-07",
@@ -4418,8 +4418,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تحسن الذاكرة"
         ],
         correctIndex: 0,
-        explanation: "Severe sensitivity is well described.",
-        explanationAr: "الحساسية الشديدة موثقة."
+        explanation: "Severe sensitivity is well described. Severe sensitivity can cause dangerous rigidity and autonomic instability.",
+        explanationAr: "الحساسية الشديدة موثقة. الحساسية الشديدة قد تسبب صلابة خطيرة واضطراباً لاإرادياً."
       },
       {
         id: "q-L12-018-08",
@@ -4438,8 +4438,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "مع مقدم الرعاية فقط"
         ],
         correctIndex: 1,
-        explanation: "Capacity is needed to record wishes.",
-        explanationAr: "الأهلية لازمة لتسجيل الرغبات."
+        explanation: "Capacity is needed to record wishes. Early discussions respect autonomy before cognitive impairment prevents choices.",
+        explanationAr: "الأهلية لازمة لتسجيل الرغبات. المناقشات المبكرة تحترم الاستقلالية قبل أن يمنع الخرف المعرفي الخيارات."
       },
       {
         id: "q-L12-018-09",
@@ -4458,8 +4458,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التحركات المتكررة"
         ],
         correctIndex: 2,
-        explanation: "Comfort and dignity lead care.",
-        explanationAr: "الراحة والكرامة تقودان الرعاية."
+        explanation: "Comfort and dignity lead care. Palliative principles prioritize symptom control and emotional reassurance.",
+        explanationAr: "الراحة والكرامة تقودان الرعاية. مبادئ الرعاية التلطيفية تعطي الأولوية للسيطرة على الأعراض والطمأنينة."
       },
       {
         id: "q-L12-018-10",
@@ -4478,8 +4478,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "البحث عن الهذيان: عدوى، ألم، إمساك، أدوية وجفاف"
         ],
         correctIndex: 3,
-        explanation: "Acute change means delirium until proven otherwise.",
-        explanationAr: "التغير الحاد يعني هذياناً حتى يثبت غيره."
+        explanation: "Acute change means delirium until proven otherwise. Sudden cognitive shifts usually signal a secondary organic medical trigger.",
+        explanationAr: "التغير الحاد يعني هذياناً حتى يثبت غيره. التغيرات المعرفية المفاجئة تشير عادة إلى محفز طبي عضوي ثانوي."
       },
       {
         id: "q-L12-018-11",
@@ -4498,8 +4498,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إدخال المريض فوراً دون نقاش"
         ],
         correctIndex: 0,
-        explanation: "Carer support prevents crisis.",
-        explanationAr: "دعم مقدم الرعاية يمنع الأزمة."
+        explanation: "Carer support prevents crisis. Proactive intervention averts complete breakdown in the caregiving system.",
+        explanationAr: "دعم مقدم الرعاية يمنع الأزمة. التدخل الاستباقي يتجنب الانهيار الكامل في نظام تقديم الرعاية."
       },
       {
         id: "q-L12-018-12",
@@ -4518,8 +4518,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التظاهر بأنه زوجها"
         ],
         correctIndex: 1,
-        explanation: "Validating the feeling rather than correcting the fact reduces distress.",
-        explanationAr: "الاعتراف بالشعور بدل تصحيح المعلومة يقلل الضيق."
+        explanation: "Validating the feeling rather than correcting the fact reduces distress. Therapeutic validation prevents repetitive grief and unnecessary agitation.",
+        explanationAr: "الاعتراف بالشعور بدل تصحيح المعلومة يقلل الضيق. التحقق العلاجي يمنع الحزن المتكرر والاضطراب غير الضروري."
       }
     ]
   },
@@ -4549,8 +4549,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "اضطراب حاد ومتقلب في الانتباه والوعي"
         ],
         correctIndex: 3,
-        explanation: "Acute onset and fluctuation define it.",
-        explanationAr: "البداية الحادة والتقلب يحددانه."
+        explanation: "Acute onset and fluctuation define it. Rapid onset and shifting attention distinguish delirium from stable psychiatric or cognitive conditions.",
+        explanationAr: "البداية الحادة والتقلب يحددانه. البداية السريعة وتشتت الانتباه يميزان الهذيان عن الحالات النفسية أو المعرفية المستقرة."
       },
       {
         id: "q-L12-019-02",
@@ -4569,8 +4569,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "هلوسة فقط"
         ],
         correctIndex: 0,
-        explanation: "It is easily mistaken for depression.",
-        explanationAr: "يُخطأ فيه كاكتئاب بسهولة."
+        explanation: "It is easily mistaken for depression. Lethargy and reduced psychomotor activity lead staff to overlook this dangerous state.",
+        explanationAr: "يُخطأ فيه كاكتئاب بسهولة. الخمول وانخفاض النشاط الحركي النفسي يدفعان الطاقم لتجاهل هذه الحالة الخطيرة."
       },
       {
         id: "q-L12-019-03",
@@ -4589,8 +4589,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "طقس مشمس"
         ],
         correctIndex: 1,
-        explanation: "Infection and dehydration are frequent triggers.",
-        explanationAr: "العدوى والجفاف محفزان شائعان."
+        explanation: "Infection and dehydration are frequent triggers. Underlying somatic issues like sepsis or dehydration frequently precipitate acute brain failure.",
+        explanationAr: "العدوى والجفاف محفزان شائعان. المشكلات الجسدية الكامنة مثل تعفن الدم أو الجفاف غالباً ما تسرع بفشل الدماغ الحاد."
       },
       {
         id: "q-L12-019-04",
@@ -4609,8 +4609,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "لا تغيير في الانتباه"
         ],
         correctIndex: 2,
-        explanation: "Dementia declines gradually over years without fluctuation.",
-        explanationAr: "الخرف يتدهور تدريجياً عبر سنوات بلا تقلب."
+        explanation: "Dementia declines gradually over years without fluctuation. Dementia features a slow, steady progression without the hallmark fluctuating alertness of delirium.",
+        explanationAr: "الخرف يتدهور تدريجياً عبر سنوات بلا تقلب. يتميز الخرف بتقدم بطيء وثابت دون تقلب اليقظة المميز للهذيان."
       },
       {
         id: "q-L12-019-05",
@@ -4629,8 +4629,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "البحث عن السبب الكامن وعلاجه"
         ],
         correctIndex: 3,
-        explanation: "Finding and treating the cause is the treatment.",
-        explanationAr: "إيجاد السبب وعلاجه هو العلاج نفسه."
+        explanation: "Finding and treating the cause is the treatment. Masking symptoms with sedatives delays life-saving interventions for physical triggers.",
+        explanationAr: "إيجاد السبب وعلاجه هو العلاج نفسه. إخفاء الأعراض بالمهدئات يؤخر التدخلات المنقذة للحياة للمسببات الجسدية."
       },
       {
         id: "q-L12-019-06",
@@ -4649,8 +4649,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الراحة في السرير للجميع"
         ],
         correctIndex: 0,
-        explanation: "Sensory aids and sleep reduce risk.",
-        explanationAr: "المعينات الحسية والنوم يقللان الخطر."
+        explanation: "Sensory aids and sleep reduce risk. Sensory preservation and restorative sleep mitigate environmental disorientation risks.",
+        explanationAr: "المعينات الحسية والنوم يقللان الخطر. الحفاظ على الحواس والنوم التصحيحي يقللان من مخاطر الارتباك البيئي."
       },
       {
         id: "q-L12-019-07",
@@ -4669,8 +4669,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "مطلوبة دائماً"
         ],
         correctIndex: 1,
-        explanation: "Restraints increase fear, injury and length of stay.",
-        explanationAr: "التقييد يزيد الخوف والإصابة ومدة البقاء."
+        explanation: "Restraints increase fear, injury and length of stay. Physical restrictions heighten agitation, escalate injury risks, and prolong hospital stays.",
+        explanationAr: "التقييد يزيد الخوف والإصابة ومدة البقاء. القيود الجسدية تزيد من الهياج، وتصعد مخاطر الإصابة، وتطيل فترة البقاء بالمستشفى."
       },
       {
         id: "q-L12-019-08",
@@ -4689,8 +4689,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "في خرف أجسام ليوي أولاً"
         ],
         correctIndex: 2,
-        explanation: "Target symptoms, minimise exposure.",
-        explanationAr: "استهدف الأعراض بأقل تعرض."
+        explanation: "Target symptoms, minimise exposure. Pharmacotherapy carries high adverse effect profiles and should remain strictly short-term.",
+        explanationAr: "استهدف الأعراض بأقل تعرض. العلاج الدوائي يحمل آثاراً جانبية عالية ويجب أن يظل قصير الأجل بصرامة."
       },
       {
         id: "q-L12-019-09",
@@ -4709,8 +4709,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "4AT"
         ],
         correctIndex: 3,
-        explanation: "The 4AT is a rapid structured delirium screen.",
-        explanationAr: "أداة 4AT فحص سريع منظم للهذيان."
+        explanation: "The 4AT is a rapid structured delirium screen. The 4AT tool efficiently captures acute changes and attentional deficits at the bedside.",
+        explanationAr: "أداة 4AT فحص سريع منظم للهذيان. أداة 4AT ترصد بكفاءة التغيرات الحادة وعجز الانتباه عند سرير المريض."
       },
       {
         id: "q-L12-019-10",
@@ -4729,8 +4729,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "افتراض أنه خرف"
         ],
         correctIndex: 0,
-        explanation: "Postoperative delirium needs a cause found.",
-        explanationAr: "هذيان ما بعد الجراحة يحتاج إيجاد السبب."
+        explanation: "Postoperative delirium needs a cause found. Comprehensive clinical troubleshooting addresses pain, hypoxia, and retention before medication.",
+        explanationAr: "هذيان ما بعد الجراحة يحتاج إيجاد السبب. المعالجة السريرية الشاملة تعالج الألم ونقص الأكسجين واحتباس البول قبل الأدوية."
       },
       {
         id: "q-L12-019-11",
@@ -4749,8 +4749,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "سوائل"
         ],
         correctIndex: 1,
-        explanation: "Severe sensitivity in parkinsonism.",
-        explanationAr: "حساسية شديدة في الباركنسونية."
+        explanation: "Severe sensitivity in parkinsonism. Dopamine blockade can severely worsen parkinsonism and trigger dangerous sensitivity reactions.",
+        explanationAr: "حساسية شديدة في الباركنسونية. حصر الدوبامين قد يفاقم الباركنسونية بشدة ويثير تفاعلات حساسية خطيرة."
       },
       {
         id: "q-L12-019-12",
@@ -4769,8 +4769,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إضاءة خافتة طوال اليوم"
         ],
         correctIndex: 2,
-        explanation: "Multicomponent programmes work.",
-        explanationAr: "البرامج متعددة المكونات فعالة."
+        explanation: "Multicomponent programmes work. Proactive multi-domain nursing interventions protect vulnerable cognition during acute admissions.",
+        explanationAr: "البرامج متعددة المكونات فعالة. تدخلات التمريض الاستباقية متعددة المجالات تحمي الإدراك الهش أثناء الإقامات الحادة."
       }
     ]
   },
@@ -4800,8 +4800,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "سنة واحدة"
         ],
         correctIndex: 0,
-        explanation: "Receptor adaptation takes weeks.",
-        explanationAr: "التكيف المستقبلي يستغرق أسابيع."
+        explanation: "Receptor adaptation takes weeks. Receptor adaptation requires consistent dosing over several weeks before mood lifts.",
+        explanationAr: "التكيف المستقبلي يستغرق أسابيع. التكيف المستقبلي يتطلب جرعات منتظمة لعدة أسابيع قبل تحسن المزاج."
       },
       {
         id: "q-L12-020-02",
@@ -4820,8 +4820,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الباربيتورات"
         ],
         correctIndex: 1,
-        explanation: "SSRIs are safer and better tolerated.",
-        explanationAr: "مثبطات السيروتونين أأمن وأفضل تحملاً."
+        explanation: "SSRIs are safer and better tolerated. Selective serotonin reuptake inhibitors present a safer toxicity profile compared to older agents.",
+        explanationAr: "مثبطات السيروتونين أأمن وأفضل تحملاً. تتميز مثبطات استرداد السيروتونين الانتقائية بملف سمية أأمن مقارنة بالعوامل القديمة."
       },
       {
         id: "q-L12-020-03",
@@ -4840,8 +4840,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "زيادة الوزن فقط"
         ],
         correctIndex: 2,
-        explanation: "It is a medical emergency needing immediate action.",
-        explanationAr: "حالة طبية طارئة تحتاج تدخلاً فورياً."
+        explanation: "It is a medical emergency needing immediate action. Excessive central nervous system serotonergic activity triggers life-threatening neuromuscular instability.",
+        explanationAr: "حالة طبية طارئة تحتاج تدخلاً فورياً. يؤدي النشاط المفرط للسيروتونين في الجهاز العصبي المركزي إلى عدم استقرار عصبي عضلي مهدد للحياة."
       },
       {
         id: "q-L12-020-04",
@@ -4860,8 +4860,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "قد تحسن الطاقة قبل المزاج وترفع خطر الانتحار"
         ],
         correctIndex: 3,
-        explanation: "Activation can precede improvement.",
-        explanationAr: "التنشيط قد يسبق التحسن."
+        explanation: "Activation can precede improvement. Psychomotor activation often precedes emotional relief, creating a vulnerable window for self-harm.",
+        explanationAr: "التنشيط قد يسبق التحسن. غالبًا ما يسبق التنشيط النفسي الحركي التحسن العاطفي، مما يخلق نافذة حرجة لخطر إيذاء النفس."
       },
       {
         id: "q-L12-020-05",
@@ -4880,8 +4880,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "مقاس الحذاء"
         ],
         correctIndex: 0,
-        explanation: "Patients rarely raise it themselves.",
-        explanationAr: "المرضى لا يذكرونه غالباً."
+        explanation: "Patients rarely raise it themselves. Patients experience significant distress from sexual adverse effects but rarely disclose them unprompted.",
+        explanationAr: "المرضى لا يذكرونه غالباً. يعاني المرضى من ضيق كبير بسبب الآثار الجانبية الجنسية لكنهم نادراً ما يفصحون عنها تلقائياً."
       },
       {
         id: "q-L12-020-06",
@@ -4900,8 +4900,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الأطفال دون سن الثانية"
         ],
         correctIndex: 1,
-        explanation: "Older age and low body weight raise the risk.",
-        explanationAr: "تقدم العمر وانخفاض وزن الجسم يرفعان الخطر."
+        explanation: "Older age and low body weight raise the risk. Geriatric physiology and altered water homeostasis heighten vulnerability to dangerous electrolyte drops.",
+        explanationAr: "تقدم العمر وانخفاض وزن الجسم يرفعان الخطر. تزيد فسيولوجيا الشيخوخة وتغير توازن السوائل من القابلية للانخفاض الخطير في الكهارل."
       },
       {
         id: "q-L12-020-07",
@@ -4920,8 +4920,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الماء"
         ],
         correctIndex: 2,
-        explanation: "Tyramine can cause hypertensive crisis.",
-        explanationAr: "الترامين يسبب أزمة ضغط."
+        explanation: "Tyramine can cause hypertensive crisis. Unmetabolized tyramine triggers severe systemic vasoconstriction and life-threatening blood pressure spikes.",
+        explanationAr: "الترامين يسبب أزمة ضغط. يؤدي الترامين غير المستقلب إلى انقباض وعائي جهازي شديد وارتفاعات خطيرة في ضغط الدم."
       },
       {
         id: "q-L12-020-08",
@@ -4940,8 +4940,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "اضطرابات الأكل وتاريخ النوبات"
         ],
         correctIndex: 3,
-        explanation: "Bupropion lowers the seizure threshold.",
-        explanationAr: "بوبروبيون يخفض عتبة الاختلاج."
+        explanation: "Bupropion lowers the seizure threshold. This antidepressant significantly lowers the seizure threshold and must be avoided in vulnerable patients.",
+        explanationAr: "بوبروبيون يخفض عتبة الاختلاج. يخفض هذا المضاد للاكتئاب عتبة النوبات بشكل ملحوظ ويجب تجنبه لدى المرضى المعرضين للخطر."
       },
       {
         id: "q-L12-020-09",
@@ -4960,8 +4960,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "نمو الشعر"
         ],
         correctIndex: 0,
-        explanation: "A gradual taper prevents discontinuation symptoms.",
-        explanationAr: "التخفيض التدريجي يمنع أعراض الانسحاب."
+        explanation: "A gradual taper prevents discontinuation symptoms. Abrupt cessation disrupts neurotransmitter balance, resulting in distressing physical and sensory reactions.",
+        explanationAr: "التخفيض التدريجي يمنع أعراض الانسحاب. يؤدي التوقف المفاجئ إلى اضطراب توازن الناقلات العصبية، مما ينتج عنه تفاعلات جسدية وحسية مزعجة."
       },
       {
         id: "q-L12-020-10",
@@ -4980,8 +4980,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إعطاء مضاد التهاب غير استيروئيدي فقط"
         ],
         correctIndex: 1,
-        explanation: "This is serotonin syndrome.",
-        explanationAr: "هذه متلازمة السيروتونين."
+        explanation: "This is serotonin syndrome. Combining serotonergic agents rapidly accumulates excess neurotransmitter activity requiring urgent intervention.",
+        explanationAr: "هذه متلازمة السيروتونين. يؤدي الجمع بين العوامل السيروتونينية إلى تراكم سريع لنشاط الناقل العصبي يتطلب تدخلاً عاجلاً."
       },
       {
         id: "q-L12-020-11",
@@ -5000,8 +5000,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الكثير من البروتين"
         ],
         correctIndex: 2,
-        explanation: "Low sodium causes confusion.",
-        explanationAr: "نقص الصوديوم يسبب تشوشاً."
+        explanation: "Low sodium causes confusion. Depleted serum sodium impairs cellular osmotic balance, directly producing acute neurological confusion.",
+        explanationAr: "نقص الصوديوم يسبب تشوشاً. يؤدي استنفاد صوديوم الدم إلى ضعف التوازن الأسموزي للخلايا، مما يسبب مباشرة تشوشاً عصبياً حاداً."
       },
       {
         id: "q-L12-020-12",
@@ -5020,8 +5020,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "العلاج المستمر لشهور يمنع الانتكاس"
         ],
         correctIndex: 3,
-        explanation: "Relapse risk is high after early improvement.",
-        explanationAr: "خطر الانتكاس عالٍ بعد التحسن المبكر."
+        explanation: "Relapse risk is high after early improvement. Premature discontinuation leaves underlying vulnerability intact, causing high rates of depressive relapse.",
+        explanationAr: "خطر الانتكاس عالٍ بعد التحسن المبكر. يترك التوقف المبكر القابلية الكامنة كما هي، مما يتسبب في معدلات عالية من انتكاس الاكتئاب."
       }
     ]
   },
@@ -5051,8 +5051,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "سمات الشخصية"
         ],
         correctIndex: 1,
-        explanation: "Positive symptoms respond best.",
-        explanationAr: "الأعراض الإيجابية تستجيب أكثر."
+        explanation: "Positive symptoms respond best. Sedation or memory loss are side effects, not the core therapeutic targets.",
+        explanationAr: "الأعراض الإيجابية تستجيب أكثر. التهدئة أو فقدان الذاكرة هي آثار جانبية وليست الأهداف العلاجية الأساسية."
       },
       {
         id: "q-L12-021-02",
@@ -5071,8 +5071,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تساقط الشعر"
         ],
         correctIndex: 2,
-        explanation: "It is an early extrapyramidal reaction.",
-        explanationAr: "تفاعل خارج هرمي مبكر."
+        explanation: "It is an early extrapyramidal reaction. These muscle spasms respond rapidly to anticholinergics like benztropine.",
+        explanationAr: "تفاعل خارج هرمي مبكر. تستجيب تشنجات العضلات هذه بسرعة لمضادات الكولين مثل بنزتروبين."
       },
       {
         id: "q-L12-021-03",
@@ -5091,8 +5091,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "عدم القدرة على الجلوس بثبات"
         ],
         correctIndex: 3,
-        explanation: "It is often mistaken for worsening agitation and under treated.",
-        explanationAr: "يُخطأ كثيراً كتفاقم هياج ولا يُعالج."
+        explanation: "It is often mistaken for worsening agitation and under treated. Mistaking akathisia for psychosis leads to dangerous upward dose titration.",
+        explanationAr: "يُخطأ كثيراً كتفاقم هياج ولا يُعالج. الخطأ في اعتبار التململ ذهاناً يؤدي إلى زيادة خطيرة في معايرة الجرعة."
       },
       {
         id: "q-L12-021-04",
@@ -5111,8 +5111,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تشوش الرؤية"
         ],
         correctIndex: 0,
-        explanation: "It can be irreversible, so early detection matters.",
-        explanationAr: "قد يكون غير قابل للعكس لذا الاكتشاف المبكر مهم."
+        explanation: "It can be irreversible, so early detection matters. The AIMS tool helps clinicians track involuntary movements before permanence.",
+        explanationAr: "قد يكون غير قابل للعكس لذا الاكتشاف المبكر مهم. تساعد أداة AIMS الأطباء والممرضين على تتبع الحركات اللاإرادية قبل أن تصبح دائمة."
       },
       {
         id: "q-L12-021-05",
@@ -5131,8 +5131,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "كثافة العظام"
         ],
         correctIndex: 1,
-        explanation: "Agranulocytosis is the key risk.",
-        explanationAr: "نقص المحببات هو الخطر الأساسي."
+        explanation: "Agranulocytosis is the key risk. Neutropenia monitoring is mandatory to prevent life-threatening infections.",
+        explanationAr: "نقص المحببات هو الخطر الأساسي. مراقبة قلة العدلات إلزامية لمنع الالتهابات التي تهدد الحياة."
       },
       {
         id: "q-L12-021-06",
@@ -5151,8 +5151,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إمساك"
         ],
         correctIndex: 2,
-        explanation: "Prolactin rises with some agents.",
-        explanationAr: "البرولاكتين يرتفع مع بعض الأدوية."
+        explanation: "Prolactin rises with some agents. Elevated prolactin levels stem from dopamine blockade in the pituitary.",
+        explanationAr: "البرولاكتين يرتفع مع بعض الأدوية. تنتج مستويات البرولاكتين المرتفع عن حصار الدوبامين في الغدة النخامية."
       },
       {
         id: "q-L12-021-07",
@@ -5171,8 +5171,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تزيد خطر السكتة الدماغية والوفاة لذا تستخدم لفترة قصيرة"
         ],
         correctIndex: 3,
-        explanation: "Use only for severe distress.",
-        explanationAr: "تُستخدم للضيق الشديد فقط."
+        explanation: "Use only for severe distress. Cerebrovascular events significantly increase mortality in this vulnerable population.",
+        explanationAr: "تُستخدم للضيق الشديد فقط. تزيد الأحداث الدماغية الوعائية بشكل كبير من الوفيات في هذه الفئة الضعيفة."
       },
       {
         id: "q-L12-021-08",
@@ -5191,8 +5191,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "زيادة الشهية"
         ],
         correctIndex: 0,
-        explanation: "This suggests neuroleptic malignant syndrome.",
-        explanationAr: "هذا يوحي بمتلازمة الذهان الخبيثة."
+        explanation: "This suggests neuroleptic malignant syndrome. Neuroleptic malignant syndrome requires immediate emergency medical escalation.",
+        explanationAr: "هذا يوحي بمتلازمة الذهان الخبيثة. تتطلب المتلازمة الخبيثة لمضادات الذهان تصعيداً طبياً طارئاً وفورياً."
       },
       {
         id: "q-L12-021-09",
@@ -5211,8 +5211,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "المريض حامل"
         ],
         correctIndex: 1,
-        explanation: "They remove the daily adherence burden.",
-        explanationAr: "تزيل عبء الالتزام اليومي."
+        explanation: "They remove the daily adherence burden. Depots provide steady blood levels and bypass daily pill fatigue entirely.",
+        explanationAr: "تزيل عبء الالتزام اليومي. توفر الحقن مستويات دم ثابتة وتتجاوز تماماً إرهاق الحبوب اليومية."
       },
       {
         id: "q-L12-021-10",
@@ -5231,8 +5231,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "توثيق العدوانية"
         ],
         correctIndex: 2,
-        explanation: "Akathisia is a drug effect, not worsening illness.",
-        explanationAr: "التململ أثر دوائي لا تفاقم مرض."
+        explanation: "Akathisia is a drug effect, not worsening illness. Increasing the antipsychotic would dangerously worsen this distressing side effect.",
+        explanationAr: "التململ أثر دوائي لا تفاقم مرض. زيادة مضاد الذهان ستؤدي إلى تفاقم هذا الأثر الجانبي المزعج بشكل خطير."
       },
       {
         id: "q-L12-021-11",
@@ -5251,8 +5251,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "علاج الخلل التوتر الحاد بمضاد كولين وتصعيد الحالة"
         ],
         correctIndex: 3,
-        explanation: "Dystonia can affect the airway.",
-        explanationAr: "الخلل التوتر قد يصيب الطريق الهوائي."
+        explanation: "Dystonia can affect the airway. Untreated laryngeal dystonia can rapidly compromise upper airway patency.",
+        explanationAr: "الخلل التوتر قد يصيب الطريق الهوائي. قد يؤدي خلل التوتر الحنجري غير المعالج إلى تعريض سالكية مجرى الهواء للخطر."
       },
       {
         id: "q-L12-021-12",
@@ -5271,8 +5271,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "زيادة الجرعة"
         ],
         correctIndex: 0,
-        explanation: "Metabolic risk needs active management.",
-        explanationAr: "الخطر الاستقلابي يحتاج تدبيراً فاعلاً."
+        explanation: "Metabolic risk needs active management. Early intervention prevents long-term cardiovascular and diabetic complications.",
+        explanationAr: "الخطر الاستقلابي يحتاج تدبيراً فاعلاً. التدخل المبكر يمنع المضاعفات القلبية الوعائية والسكريّة على المدى الطويل."
       }
     ]
   },
@@ -5302,8 +5302,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "فيتامين C"
         ],
         correctIndex: 2,
-        explanation: "It competes with sodium handling.",
-        explanationAr: "يتنافس مع معالجة الصوديوم."
+        explanation: "It competes with sodium handling. Lithium shares renal handling pathways with sodium, so sodium depletion causes the kidneys to reabsorb more lithium.",
+        explanationAr: "يتنافس مع معالجة الصوديوم. يتشارك الليثيوم مسارات المعالجة الكلوية مع الصوديوم، لذا فإن استنزاف الصوديوم يدفع الكلى لإعادة امتصاص المزيد من الليثيوم."
       },
       {
         id: "q-L12-022-02",
@@ -5322,8 +5322,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "بعد اثنتي عشرة ساعة من الجرعة الأخيرة"
         ],
         correctIndex: 3,
-        explanation: "Timing affects the result.",
-        explanationAr: "التوقيت يؤثر في النتيجة."
+        explanation: "Timing affects the result. Drawing levels at this specific trough point ensures accurate clinical interpretation and avoids falsely elevated readings.",
+        explanationAr: "التوقيت يؤثر في النتيجة. سحب المستويات عند هذه النقطة المحددة يضمن تفسيراً سريرياً دقيقاً ويتجنب القراءات المرتفعة كاذباً."
       },
       {
         id: "q-L12-022-03",
@@ -5342,8 +5342,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تحسن النوم"
         ],
         correctIndex: 0,
-        explanation: "Early signs precede ataxia.",
-        explanationAr: "العلامات المبكرة تسبق الرنح."
+        explanation: "Early signs precede ataxia. Gastrointestinal upset and tremor typically appear before neurological deterioration sets in.",
+        explanationAr: "العلامات المبكرة تسبق الرنح. عادة ما تظهر الاضطرابات المعوية والرجفان قبل حدوث التدهور العصبي."
       },
       {
         id: "q-L12-022-04",
@@ -5362,8 +5362,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "باراسيتامول"
         ],
         correctIndex: 1,
-        explanation: "Thiazides reduce renal clearance.",
-        explanationAr: "الثيازيد يقلل التصفية الكلوية."
+        explanation: "Thiazides reduce renal clearance. Thiazides reduce sodium levels and renal clearance, leading to dangerous accumulation of lithium.",
+        explanationAr: "الثيازيد يقلل التصفية الكلوية. تقلل الثيازيدات مستويات الصوديوم والتصفية الكلوية، مما يؤدي إلى تراكم خطير لليثيوم."
       },
       {
         id: "q-L12-022-05",
@@ -5382,8 +5382,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "عطش"
         ],
         correctIndex: 2,
-        explanation: "It indicates severe toxicity.",
-        explanationAr: "تشير إلى سمية شديدة."
+        explanation: "It indicates severe toxicity. Ataxia and altered mental status reflect profound central nervous system toxicity requiring immediate intervention.",
+        explanationAr: "تشير إلى سمية شديدة. يعكس الرنح وتغير الحالة العقلية سمية عميقة في الجهاز العصبي المركزي تتطلب تدخلاً فورياً."
       },
       {
         id: "q-L12-022-06",
@@ -5402,8 +5402,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "يسبب ضرراً جينياً خطيراً للجنين"
         ],
         correctIndex: 3,
-        explanation: "It is highly teratogenic.",
-        explanationAr: "شديد التشوه الجنيني."
+        explanation: "It is highly teratogenic. Valproate carries a severe risk of neural tube defects and developmental disorders during pregnancy.",
+        explanationAr: "شديد التشوه الجنيني. يحمل فالبروات خطراً شديداً لحدوث عيوب الأنبوب العصبي والاضطرابات النمائية أثناء الحمل."
       },
       {
         id: "q-L12-022-07",
@@ -5422,8 +5422,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إمساك"
         ],
         correctIndex: 0,
-        explanation: "Rapid titration causes rash.",
-        explanationAr: "المعايرة السريعة تسبب طفحاً."
+        explanation: "Rapid titration causes rash. Gradual dose escalation minimises the immunological response that triggers severe cutaneous reactions.",
+        explanationAr: "المعايرة السريعة تسبب طفحاً. التصعيد التدريجي للجرعة يقلل الاستجابة المناعية التي تسبب تفاعلات جلدية وخيمة."
       },
       {
         id: "q-L12-022-08",
@@ -5442,8 +5442,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "مضاعفة السوائل في الأيام الحارة دون استشارة"
         ],
         correctIndex: 1,
-        explanation: "Steady intake protects the level.",
-        explanationAr: "الثبات يحمي المستوى."
+        explanation: "Steady intake protects the level. Consistent hydration prevents concentration fluctuations that easily precipitate lithium toxicity.",
+        explanationAr: "الثبات يحمي المستوى. الترطيب المنتظم يمنع تقلبات التركيز التي قد تؤدي بسهولة إلى سمية الليثيوم."
       },
       {
         id: "q-L12-022-09",
@@ -5462,8 +5462,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تقييد السوائل"
         ],
         correctIndex: 2,
-        explanation: "Illness can cause rapid toxicity.",
-        explanationAr: "المرض قد يسبب سمية سريعة."
+        explanation: "Illness can cause rapid toxicity. Dehydration from gastrointestinal illness concentrates serum lithium, making urgent assessment essential.",
+        explanationAr: "المرض قد يسبب سمية سريعة. الجفاف الناتج عن المرض المعوي يركز ليثيوم المصل، مما يجعل التقييم العاجل أمراً ضرورياً."
       },
       {
         id: "q-L12-022-10",
@@ -5482,8 +5482,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "حجب الليثيوم، التصعيد العاجل ودعم السوائل والمراقبة"
         ],
         correctIndex: 3,
-        explanation: "This is severe lithium toxicity needing urgent treatment.",
-        explanationAr: "هذه سمية ليثيوم شديدة تحتاج علاجاً عاجلاً."
+        explanation: "This is severe lithium toxicity needing urgent treatment. High serum levels with neurological signs require immediate cessation and supportive emergency care.",
+        explanationAr: "هذه سمية ليثيوم شديدة تحتاج علاجاً عاجلاً. المستويات المرتفعة في المصل مع العلامات العصبية تتطلب التوقف الفوري والرعاية الطارئة الداعمة."
       },
       {
         id: "q-L12-022-11",
@@ -5502,8 +5502,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "عدم قول شيء"
         ],
         correctIndex: 0,
-        explanation: "Teratogenic risk needs specialist planning.",
-        explanationAr: "الخطر التشوهي يحتاج تخطيطاً مختصاً."
+        explanation: "Teratogenic risk needs specialist planning. Early specialist consultation ensures safe medication transition before conception occurs.",
+        explanationAr: "الخطر التشوهي يحتاج تخطيطاً مختصاً. الاستشارة المبكرة للمختص تضمن الانتقال الآمن للأدوية قبل حدوث الحمل."
       },
       {
         id: "q-L12-022-12",
@@ -5522,8 +5522,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تجاهله"
         ],
         correctIndex: 1,
-        explanation: "This may be Stevens-Johnson syndrome.",
-        explanationAr: "قد تكون متلازمة ستيفنز جونسون."
+        explanation: "This may be Stevens-Johnson syndrome. Fever and spreading rash are dermatological emergencies pointing towards life-threatening reactions.",
+        explanationAr: "قد تكون متلازمة ستيفنز جونسون. الحمى والطفح الجلدي المنتشر هما حالتا طوارئ جلدية تشيران نحو تفاعلات مهددة للحياة."
       }
     ]
   },
@@ -5553,8 +5553,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "GABA في مستقبلاته"
         ],
         correctIndex: 3,
-        explanation: "They are GABA positive modulators.",
-        explanationAr: "هي معدلات إيجابية لـ GABA."
+        explanation: "They are GABA positive modulators. Benzodiazepines increase GABA's inhibitory effect, reducing neuronal excitability.",
+        explanationAr: "هي معدلات إيجابية لـ GABA. البنزوديازيبينات تزيد من التأثير التثبيطي لـ GABA، مما يقلل من الإثارة العصبية."
       },
       {
         id: "q-L12-023-02",
@@ -5573,8 +5573,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "بطء القلب"
         ],
         correctIndex: 0,
-        explanation: "Seizures make tapering essential.",
-        explanationAr: "الاختلاج يجعل التخفيض ضرورياً."
+        explanation: "Seizures make tapering essential. Abrupt cessation can lead to life-threatening withdrawal seizures.",
+        explanationAr: "الاختلاج يجعل التخفيض ضرورياً. التوقف المفاجئ قد يؤدي إلى نوبات انسحابية تهدد الحياة."
       },
       {
         id: "q-L12-023-03",
@@ -5593,8 +5593,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "بنزوديازيبين مع فيتامين"
         ],
         correctIndex: 1,
-        explanation: "Respiratory depression risk rises sharply.",
-        explanationAr: "خطر تثبيط التنفس يرتفع بشدة."
+        explanation: "Respiratory depression risk rises sharply. Opioids and benzodiazepines both suppress respiratory drive, compounding risk.",
+        explanationAr: "خطر تثبيط التنفس يرتفع بشدة. الأفيونات والبنزوديازيبينات تثبطان التنفس، مما يزيد الخطر."
       },
       {
         id: "q-L12-023-04",
@@ -5613,8 +5613,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "أبداً"
         ],
         correctIndex: 2,
-        explanation: "Dependence continues as benefit fades.",
-        explanationAr: "الاعتماد يستمر مع تلاشي الفائدة."
+        explanation: "Dependence continues as benefit fades. Tolerance develops within weeks, increasing misuse and dependence risks.",
+        explanationAr: "الاعتماد يستمر مع تلاشي الفائدة. يتحمل الجسم التأثير خلال أسابيع، مما يزيد من مخاطر سوء الاستخدام."
       },
       {
         id: "q-L12-023-05",
@@ -5633,8 +5633,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "لا يسبب اعتماداً ويستغرق أسابيع"
         ],
         correctIndex: 3,
-        explanation: "Buspirone is not used for acute anxiety relief.",
-        explanationAr: "بوسبيرون ليس للاستخدام في القلق الحاد."
+        explanation: "Buspirone is not used for acute anxiety relief. It lacks sedative effects and requires consistent use for efficacy.",
+        explanationAr: "بوسبيرون ليس للاستخدام في القلق الحاد. يفتقر للتأثير المهدئ ويتطلب استخدامًا مستمرًا للفعالية."
       },
       {
         id: "q-L12-023-06",
@@ -5653,8 +5653,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "مضادات الذهان"
         ],
         correctIndex: 0,
-        explanation: "They treat the underlying disorder.",
-        explanationAr: "تعالج الاضطراب الأساسي."
+        explanation: "They treat the underlying disorder. SSRIs and therapy treat the underlying disorder rather than only masking symptoms.",
+        explanationAr: "تعالج الاضطراب الأساسي. مثبطات استرداد السيروتونين والعلاج النفسي يعالجان الاضطراب الأساسي لا الأعراض فقط."
       },
       {
         id: "q-L12-023-07",
@@ -5673,8 +5673,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "فقدان السمع"
         ],
         correctIndex: 1,
-        explanation: "Sedation and ataxia cause falls.",
-        explanationAr: "التخدير والرنح يسببان السقوط."
+        explanation: "Sedation and ataxia cause falls. Sedation and unsteadiness make falls and fractures much more likely in older adults.",
+        explanationAr: "التخدير والرنح يسببان السقوط. التخدير وعدم الاستقرار يجعلان السقوط والكسور أكثر احتمالاً لدى كبار السن."
       },
       {
         id: "q-L12-023-08",
@@ -5693,8 +5693,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "ضاعف الجرعة إن شعرت بالقلق"
         ],
         correctIndex: 2,
-        explanation: "Sedation impairs driving.",
-        explanationAr: "التخدير يضعف القيادة."
+        explanation: "Sedation impairs driving. Alcohol potentiates CNS depression, increasing accident risk.",
+        explanationAr: "التخدير يضعف القيادة. الكحول يزيد تثبيط الجهاز العصبي، مما يرفع خطر الحوادث."
       },
       {
         id: "q-L12-023-09",
@@ -5713,8 +5713,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "على المدى القصير فقط، مع خطر الاعتماد والسقوط"
         ],
         correctIndex: 3,
-        explanation: "They share benzodiazepine risks.",
-        explanationAr: "تشارك مخاطر البنزوديازيبين."
+        explanation: "They share benzodiazepine risks. Long-term use risks dependence and cognitive impairment.",
+        explanationAr: "تشارك مخاطر البنزوديازيبين. الاستخدام طويل الأمد يسبب الاعتماد وضعف الإدراك."
       },
       {
         id: "q-L12-023-10",
@@ -5733,8 +5733,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تقييده"
         ],
         correctIndex: 0,
-        explanation: "Assess the cause of distress before giving a sedative.",
-        explanationAr: "قيّم سبب الضيق قبل إعطاء المهدئ."
+        explanation: "Assess the cause of distress before giving a sedative. Injection demands may mask medical emergencies.",
+        explanationAr: "قيّم سبب الضيق قبل إعطاء المهدئ. طلب الحقن قد يخفي حالات طارئة."
       },
       {
         id: "q-L12-023-11",
@@ -5753,8 +5753,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التخريج"
         ],
         correctIndex: 1,
-        explanation: "Withdrawal seizures need controlled taper.",
-        explanationAr: "اختلاج الانسحاب يحتاج تخفيضاً مضبوطاً."
+        explanation: "Withdrawal seizures need controlled taper. Abrupt cessation risks life-threatening seizures.",
+        explanationAr: "اختلاج الانسحاب يحتاج تخفيضاً مضبوطاً. التوقف المفاجئ يسبب اختلاجات تهدد الحياة."
       },
       {
         id: "q-L12-023-12",
@@ -5773,8 +5773,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التوثيق فقط"
         ],
         correctIndex: 2,
-        explanation: "This is respiratory depression needing immediate support.",
-        explanationAr: "هذا تثبيط تنفس يحتاج دعماً فورياً."
+        explanation: "This is respiratory depression needing immediate support. Lorazepam overdose risks respiratory arrest.",
+        explanationAr: "هذا تثبيط تنفس يحتاج دعماً فورياً. جرعة اللورازيبام الزائدة تسبب توقف التنفس."
       }
     ]
   },
@@ -5804,8 +5804,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "5 دقائق"
         ],
         correctIndex: 0,
-        explanation: "The seizure is brief and monitored.",
-        explanationAr: "الاختلاج قصير ومراقب."
+        explanation: "The seizure is brief and monitored. A prolonged seizure needs urgent treatment and airway support.",
+        explanationAr: "الاختلاج قصير ومراقب. النوبة المطولة تحتاج علاجاً عاجلاً ودعماً لمجرى الهواء."
       },
       {
         id: "q-L12-024-02",
@@ -5824,8 +5824,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تخدير ثقيل فقط"
         ],
         correctIndex: 1,
-        explanation: "Anaesthesia prevents injury and distress.",
-        explanationAr: "التخدير يمنع الإصابة والضيق."
+        explanation: "Anaesthesia prevents injury and distress. Without it, muscle contractions could cause fractures.",
+        explanationAr: "التخدير يمنع الإصابة والضيق. بدونه، قد تسبب التقلصات كسوراً."
       },
       {
         id: "q-L12-024-03",
@@ -5844,8 +5844,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "يومياً لمدة عام"
         ],
         correctIndex: 2,
-        explanation: "Courses are usually 6 to 12.",
-        explanationAr: "المسار عادة 6 إلى 12."
+        explanation: "Courses are usually 6 to 12. Fewer may be insufficient; more risk cumulative side effects.",
+        explanationAr: "المسار عادة 6 إلى 12. الأقل قد لا يكفي؛ الأكثر يزيد الآثار الجانبية."
       },
       {
         id: "q-L12-024-04",
@@ -5864,8 +5864,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "البنزوديازيبينات"
         ],
         correctIndex: 3,
-        explanation: "They can block the therapeutic seizure.",
-        explanationAr: "قد تمنع الاختلاج العلاجي."
+        explanation: "They can block the therapeutic seizure. Benzodiazepines suppress neuronal excitability.",
+        explanationAr: "قد تمنع الاختلاج العلاجي. البنزوديازيبينات تثبط الاستثارة العصبية."
       },
       {
         id: "q-L12-024-05",
@@ -5884,8 +5884,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "على البطن"
         ],
         correctIndex: 0,
-        explanation: "Recovery position protects the airway.",
-        explanationAr: "وضعية الإفاقة تحمي الطريق الهوائي."
+        explanation: "Recovery position protects the airway. Supine position risks aspiration during recovery.",
+        explanationAr: "وضعية الإفاقة تحمي الطريق الهوائي. الاستلقاء يزيد خطر الشفط أثناء التعافي."
       },
       {
         id: "q-L12-024-06",
@@ -5904,8 +5904,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "فشل كلوي"
         ],
         correctIndex: 1,
-        explanation: "It usually improves over weeks.",
-        explanationAr: "يتحسن عادة خلال أسابيع."
+        explanation: "It usually improves over weeks. Permanent effects are rare and not typical of standard ECT.",
+        explanationAr: "يتحسن عادة خلال أسابيع. الآثار الدائمة نادرة وغير نموذجية للعلاج القياسي."
       },
       {
         id: "q-L12-024-07",
@@ -5924,8 +5924,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الأرق فقط"
         ],
         correctIndex: 2,
-        explanation: "Life threatening depression is an indication.",
-        explanationAr: "الاكتئاب المهدد للحياة استطباب."
+        explanation: "Life threatening depression is an indication. ECT is effective for severe cases, while mild anxiety lacks evidence for ECT use.",
+        explanationAr: "الاكتئاب المهدد للحياة استطباب. ECT فعال للحالات الشديدة، بينما القلق الخفيف لا يبرر استخدامه."
       },
       {
         id: "q-L12-024-08",
@@ -5944,8 +5944,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "احترام الرفض ومناقشة البدائل"
         ],
         correctIndex: 3,
-        explanation: "Consent is required unless specific law applies.",
-        explanationAr: "الموافقة لازمة إلا وفق قانون محدد."
+        explanation: "Consent is required unless specific law applies. Forcing treatment erodes trust and may worsen outcomes.",
+        explanationAr: "الموافقة لازمة إلا وفق قانون محدد. فرض العلاج يهدم الثقة وقد يفاقم النتائج."
       },
       {
         id: "q-L12-024-09",
@@ -5964,8 +5964,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "لا يتم مراقبته"
         ],
         correctIndex: 0,
-        explanation: "EEG confirms seizure duration.",
-        explanationAr: "EEG يؤكد مدة الاختلاج."
+        explanation: "EEG confirms seizure duration. Clinical observation alone is insufficient for precise monitoring.",
+        explanationAr: "EEG يؤكد مدة الاختلاج. الملاحظة السريرية وحدها غير كافية للمراقبة الدقيقة."
       },
       {
         id: "q-L12-024-10",
@@ -5984,8 +5984,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إعطاء مخدر آخر"
         ],
         correctIndex: 1,
-        explanation: "Confusion is brief; safety and orientation help.",
-        explanationAr: "التشوش قصير والسلامة والتوجيه يساعدان."
+        explanation: "Confusion is brief; safety and orientation help. Restraint risks injury and increases agitation.",
+        explanationAr: "التشوش قصير والسلامة والتوجيه يساعدان. التقييد قد يسبب إصابات ويزيد التهيج."
       },
       {
         id: "q-L12-024-11",
@@ -6004,8 +6004,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "القول بأنه عقاب"
         ],
         correctIndex: 2,
-        explanation: "Honest information addresses stigma.",
-        explanationAr: "المعلومة الصادقة تواجه الوصم."
+        explanation: "Honest information addresses stigma. Misinformation fuels fear and hinders informed decision-making.",
+        explanationAr: "المعلومة الصادقة تواجه الوصم. المعلومات المغلوطة تغذي الخوف وتعيق القرار الواعي."
       },
       {
         id: "q-L12-024-12",
@@ -6024,8 +6024,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الانتكاس محتمل بدون أدوية ومتابعة"
         ],
         correctIndex: 3,
-        explanation: "Continuation treatment prevents relapse.",
-        explanationAr: "العلاج المستمر يمنع الانتكاس."
+        explanation: "Continuation treatment prevents relapse. Abrupt discontinuation increases relapse risk significantly.",
+        explanationAr: "العلاج المستمر يمنع الانتكاس. التوقف المفاجئ يزيد خطر الانتكاس بشكل كبير."
       }
     ]
   },
@@ -6055,8 +6055,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "أفعال الآخرين وحدها"
         ],
         correctIndex: 1,
-        explanation: "Interpretation and behaviour keep it going.",
-        explanationAr: "التفسير والسلوك يبقيانه."
+        explanation: "Interpretation and behaviour keep it going. CBT targets these to break the cycle of distress.",
+        explanationAr: "التفسير والسلوك يبقيانه. يركز العلاج المعرفي السلوكي عليهما لكسر حلقة الضيق."
       },
       {
         id: "q-L12-025-02",
@@ -6075,8 +6075,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "غير محدود"
         ],
         correctIndex: 2,
-        explanation: "It is structured and limited to a set number of sessions.",
-        explanationAr: "العلاج منظم ومحدود بعدد محدد من الجلسات."
+        explanation: "It is structured and limited to a set number of sessions. This fosters commitment and measurable progress.",
+        explanationAr: "العلاج منظم ومحدود بعدد محدد من الجلسات. هذا يعزز الالتزام والتقدم القابل للقياس."
       },
       {
         id: "q-L12-025-03",
@@ -6095,8 +6095,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تفكير أكثر دقة وليس تفكيراً إيجابياً"
         ],
         correctIndex: 3,
-        explanation: "Accuracy rather than positivity.",
-        explanationAr: "الهدف دقة التفكير لا الإيجابية المفرطة."
+        explanation: "Accuracy rather than positivity. Realistic thinking leads to better coping and problem-solving.",
+        explanationAr: "الهدف دقة التفكير لا الإيجابية المفرطة. التفكير الواقعي يؤدي إلى تكيف وحل مشكلات أفضل."
       },
       {
         id: "q-L12-025-04",
@@ -6115,8 +6115,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "النظام الغذائي المتوازن"
         ],
         correctIndex: 0,
-        explanation: "It magnifies the worst outcome.",
-        explanationAr: "التهويل يضخم أسوأ نتيجة محتملة بلا دليل."
+        explanation: "It magnifies the worst outcome. This distortion fuels anxiety and hopelessness without evidence.",
+        explanationAr: "التهويل يضخم أسوأ نتيجة محتملة بلا دليل. هذا يشعل القلق واليأس."
       },
       {
         id: "q-L12-025-05",
@@ -6135,8 +6135,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "زيادة الكافيين"
         ],
         correctIndex: 1,
-        explanation: "Action comes before motivation.",
-        explanationAr: "الفعل يسبق الدافع في التنشيط السلوكي."
+        explanation: "Action comes before motivation. Small activities rebuild routine and provide a sense of accomplishment.",
+        explanationAr: "الفعل يسبق الدافع في التنشيط السلوكي. الأنشطة الصغيرة تعيد بناء الروتين وتعطي شعورًا بالإنجاز."
       },
       {
         id: "q-L12-025-06",
@@ -6155,8 +6155,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "استخدام الكحول للتكيف"
         ],
         correctIndex: 2,
-        explanation: "Staying allows fear to extinguish.",
-        explanationAr: "البقاء يسمح بتلاشي الخوف."
+        explanation: "Staying allows fear to extinguish. Avoidance reinforces anxiety, while exposure promotes habituation.",
+        explanationAr: "البقاء يسمح بتلاشي الخوف. التجنب يعزز القلق، بينما التعرض يعزز التعود."
       },
       {
         id: "q-L12-025-07",
@@ -6175,8 +6175,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "ما الدليل المؤيد والمعارض لذلك الفكرة؟"
         ],
         correctIndex: 3,
-        explanation: "Evidence testing replaces reassurance.",
-        explanationAr: "فحص الأدلة يحل محل الطمأنة."
+        explanation: "Evidence testing replaces reassurance. Challenging thoughts directly addresses cognitive distortions, while reassurance avoids core issues.",
+        explanationAr: "فحص الأدلة يحل محل الطمأنة. تحدي الأفكار يعالج التشوهات المعرفية، بينما الطمأنة تتجنب القضايا الأساسية."
       },
       {
         id: "q-L12-025-08",
@@ -6195,8 +6195,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الألم"
         ],
         correctIndex: 0,
-        explanation: "It targets compulsive behaviour.",
-        explanationAr: "يستهدف السلوك القهري."
+        explanation: "It targets compulsive behaviour. Response prevention breaks the ritual-anxiety cycle, unlike options focusing on unrelated conditions.",
+        explanationAr: "يستهدف السلوك القهري. منع الاستجابة يكسر حلقة الطقوس والقلق، بعكس الخيارات التي تركز على حالات غير ذات صلة."
       },
       {
         id: "q-L12-025-09",
@@ -6215,8 +6215,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "السكن المستقر"
         ],
         correctIndex: 1,
-        explanation: "Engagement and cognition are needed.",
-        explanationAr: "الانخراط والإدراك مطلوبان."
+        explanation: "Engagement and cognition are needed. Severe impairment hinders therapy; practical barriers also need addressing.",
+        explanationAr: "الانخراط والإدراك مطلوبان. العجز الشديد يعيق العلاج، والعوائق العملية تحتاج معالجة أيضاً."
       },
       {
         id: "q-L12-025-10",
@@ -6235,8 +6235,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إخباره بالتوقف عن القلق"
         ],
         correctIndex: 2,
-        explanation: "Reassurance seeking feeds anxiety.",
-        explanationAr: "طلب الطمأنة يغذي القلق."
+        explanation: "Reassurance seeking feeds anxiety. Providing information once and redirecting reduces dependence, while repeated reassurance reinforces worry.",
+        explanationAr: "طلب الطمأنة يغذي القلق. تقديم المعلومات مرة واحدة وإعادة التوجيه يقلل الاعتماد، بينما الطمأنة المتكررة تعزز القلق."
       },
       {
         id: "q-L12-025-11",
@@ -6255,8 +6255,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "شرح أن الفعل يأتي أولاً والاتفاق على نشاط صغير واحد الآن"
         ],
         correctIndex: 3,
-        explanation: "Behavioural activation reverses the cycle.",
-        explanationAr: "التنشيط السلوكي يعكس الدائرة."
+        explanation: "Behavioural activation reverses the cycle. Starting small activities challenges depressive inertia, unlike waiting or forcing full programs.",
+        explanationAr: "التنشيط السلوكي يعكس الدائرة. بدء أنشطة صغيرة يتحدى الخمول الاكتئابي، بعكس الانتظار أو فرض برامج كاملة."
       },
       {
         id: "q-L12-025-12",
@@ -6275,8 +6275,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تجاهل الخطة"
         ],
         correctIndex: 0,
-        explanation: "Reinforcement supports the therapist's work.",
-        explanationAr: "التعزيز يدعم عمل المعالج."
+        explanation: "Reinforcement supports the therapist's work. Without specific training, nurses reinforce skills rather than deliver full therapy, avoiding role overreach.",
+        explanationAr: "التعزيز يدعم عمل المعالج. دون تدريب محدد، يعزز الممرضون المهارات بدل تقديم العلاج الكامل، وتجنب تجاوز الدور."
       }
     ]
   },
@@ -6306,8 +6306,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التحكم في السلوك"
         ],
         correctIndex: 2,
-        explanation: "Safety, trust and choice come before everything else.",
-        explanationAr: "تبدأ الرعاية بهذه المبادئ قبل أي شيء آخر."
+        explanation: "Safety, trust and choice come before everything else. Establishing safety first allows for healing and engagement.",
+        explanationAr: "تبدأ الرعاية بهذه المبادئ قبل أي شيء آخر. توفير الأمان أولاً يسمح بالشفاء والمشاركة."
       },
       {
         id: "q-L12-026-02",
@@ -6326,8 +6326,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الشرح والاستئذان"
         ],
         correctIndex: 3,
-        explanation: "Consent and warning prevent retraumatisation.",
-        explanationAr: "الإذن والتحذير يمنعان إعادة الصدمة."
+        explanation: "Consent and warning prevent retraumatisation. Touch without permission can trigger flashbacks or fear responses.",
+        explanationAr: "الإذن والتحذير يمنعان إعادة الصدمة. اللمس دون إذن قد يسبب تذكر الصدمة أو الخوف."
       },
       {
         id: "q-L12-026-03",
@@ -6346,8 +6346,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الإمساك"
         ],
         correctIndex: 0,
-        explanation: "They return attention to the present.",
-        explanationAr: "تعيد الانتباه للحاضر."
+        explanation: "They return attention to the present. Grounding interrupts dissociative states by focusing on sensory cues.",
+        explanationAr: "تعيد الانتباه للحاضر. التركيز على المحفزات الحسية يقطع حالة الانفصال."
       },
       {
         id: "q-L12-026-04",
@@ -6366,8 +6366,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "من المسؤول"
         ],
         correctIndex: 1,
-        explanation: "The question shifts to history.",
-        explanationAr: "السؤال يتحول للتاريخ."
+        explanation: "The question shifts to history. Asking 'what happened' acknowledges trauma's role without blaming the individual.",
+        explanationAr: "السؤال يتحول للتاريخ. سؤال 'ماذا حدث' يعترف بدور الصدمة دون لوم الفرد."
       },
       {
         id: "q-L12-026-05",
@@ -6386,8 +6386,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الطرق قبل الدخول"
         ],
         correctIndex: 2,
-        explanation: "Coercion repeats violation.",
-        explanationAr: "الإكراه يعيد الاعتداء."
+        explanation: "Coercion repeats violation. Restraint without preparation can retraumatise by recreating powerlessness.",
+        explanationAr: "الإكراه يعيد الاعتداء. التقييد دون تحضير قد يعيد الصدمة بإعادة الشعور بالعجز."
       },
       {
         id: "q-L12-026-06",
@@ -6406,8 +6406,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "استراتيجية بقاء للتعامل مع المشاعر العارمة"
         ],
         correctIndex: 3,
-        explanation: "It regulates distress that feels unbearable.",
-        explanationAr: "إيذاء الذات ينظم ضيقاً لا يُحتمل."
+        explanation: "It regulates distress that feels unbearable. It often stems from learned coping in traumatic environments.",
+        explanationAr: "إيذاء الذات ينظم ضيقاً لا يُحتمل. غالباً ما ينبع من أساليب تكيف مكتسبة في بيئات صدمية."
       },
       {
         id: "q-L12-026-07",
@@ -6426,8 +6426,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "فقدان الوزن فقط"
         ],
         correctIndex: 0,
-        explanation: "It is a recognised occupational effect of trauma work.",
-        explanationAr: "الصدمة الثانوية تأثير مهني معروف."
+        explanation: "It is a recognised occupational effect of trauma work. Vicarious trauma can lead to emotional exhaustion and reduced empathy over time.",
+        explanationAr: "الصدمة الثانوية تأثير مهني معروف. قد تؤدي إلى الإرهاق العاطفي وانخفاض التعاطف مع الوقت."
       },
       {
         id: "q-L12-026-08",
@@ -6446,8 +6446,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "خروجها من المستشفى"
         ],
         correctIndex: 1,
-        explanation: "Disclosure of trauma is the person's choice alone.",
-        explanationAr: "الكشف عن الصدمة خيار الشخص وحده."
+        explanation: "Disclosure of trauma is the person's choice alone. Forcing discussion can retraumatize and erode trust, hindering therapeutic progress.",
+        explanationAr: "الكشف عن الصدمة خيار الشخص وحده. الإجبار قد يعيد الصدمة ويهدم الثقة، ويعيق التقدم العلاجي."
       },
       {
         id: "q-L12-026-09",
@@ -6466,8 +6466,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "استخدام التهديدات"
         ],
         correctIndex: 2,
-        explanation: "Real choices restore a sense of control.",
-        explanationAr: "الخيارات الحقيقية تستعيد الإحساس بالسيطرة."
+        explanation: "Real choices restore a sense of control. Ignoring preferences or using threats can trigger powerlessness, a common trauma response.",
+        explanationAr: "الخيارات الحقيقية تستعيد الإحساس بالسيطرة. تجاهل التفضيلات أو استخدام التهديدات قد يثير الشعور بالعجز، وهو استجابة شائعة للصدمة."
       },
       {
         id: "q-L12-026-10",
@@ -6486,8 +6486,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التوقف، والتحدث بهدوء، واستخدام التأريض وتوجيهه نحو الغرفة"
         ],
         correctIndex: 3,
-        explanation: "Stopping and grounding restore presence.",
-        explanationAr: "التوقف والتثبيت يعيدان الحضور."
+        explanation: "Stopping and grounding restore presence. Continuing or restraining can escalate dissociation and cause further distress or trauma.",
+        explanationAr: "التوقف والتثبيت يعيدان الحضور. الاستمرار أو التقييد قد يزيد من الانفصال ويسبب مزيدًا من الضيق أو الصدمة."
       },
       {
         id: "q-L12-026-11",
@@ -6506,8 +6506,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تجنب الموضوع"
         ],
         correctIndex: 0,
-        explanation: "Debriefing reduces retraumatisation.",
-        explanationAr: "المناقشة تقلل إعادة الصدمة."
+        explanation: "Debriefing reduces retraumatisation. Avoiding the topic or punishing the patient can increase shame and distrust, worsening outcomes.",
+        explanationAr: "المناقشة تقلل إعادة الصدمة. تجنب الموضوع أو معاقبة المريض قد يزيد من الشعور بالعار وعدم الثقة، مما يفاقم النتائج."
       },
       {
         id: "q-L12-026-12",
@@ -6526,8 +6526,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "هي غير ذات صلة بالرعاية"
         ],
         correctIndex: 1,
-        explanation: "Assume presence and let the person choose disclosure.",
-        explanationAr: "افترض الوجود ودع الشخص يختار الكشف."
+        explanation: "Assume presence and let the person choose disclosure. Trauma histories often underlie mental health issues, even if undisclosed.",
+        explanationAr: "افترض الوجود ودع الشخص يختار الكشف. غالباً ما تكمن الصدمات السابقة وراء مشاكل الصحة النفسية، حتى لو لم يُكشف عنها."
       }
     ]
   },
@@ -6557,8 +6557,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الإقصاء المدمج في القوانين والسياسات والخدمات"
         ],
         correctIndex: 3,
-        explanation: "It lives in systems, not only attitudes.",
-        explanationAr: "يعيش في الأنظمة لا المواقف فقط."
+        explanation: "It lives in systems, not only attitudes. Structural stigma creates systemic barriers, unlike personal rudeness which is individual.",
+        explanationAr: "يعيش في الأنظمة لا المواقف فقط. الوصمة الهيكلية تخلق حواجز نظامية، على عكس الوقاحة الشخصية التي تكون فردية."
       },
       {
         id: "q-L12-027-02",
@@ -6577,8 +6577,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تجنب الخدمات"
         ],
         correctIndex: 0,
-        explanation: "It is a personal process, not a cure.",
-        explanationAr: "عملية شخصية لا شفاء."
+        explanation: "It is a personal process, not a cure. Recovery focuses on living well, not just symptom elimination, which may not be possible.",
+        explanationAr: "عملية شخصية لا شفاء. التعافي يركز على العيش الجيد، ليس فقط إزالة الأعراض، والتي قد لا تكون ممكنة."
       },
       {
         id: "q-L12-027-03",
@@ -6597,8 +6597,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "العزلة"
         ],
         correctIndex: 1,
-        explanation: "Hope is central to recovery.",
-        explanationAr: "الأمل محوري في التعافي."
+        explanation: "Hope is central to recovery. CHIME elements (Connectedness, Hope, Identity, Meaning, Empowerment) foster resilience, unlike isolation which hinders it.",
+        explanationAr: "الأمل محوري في التعافي. عناصر CHIME (التواصل، الأمل، الهوية، المعنى، التمكين) تعزز المرونة، على عكس العزلة التي تعيقها."
       },
       {
         id: "q-L12-027-04",
@@ -6617,8 +6617,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "مجنون"
         ],
         correctIndex: 2,
-        explanation: "Person first language reduces stigma.",
-        explanationAr: "لغة الشخص أولاً تقلل الوصم."
+        explanation: "Person first language reduces stigma. Labeling someone as 'a schizophrenic' defines them by their condition, increasing stigma and reducing empathy.",
+        explanationAr: "لغة الشخص أولاً تقلل الوصم. وصف شخص بأنه 'فصامي' يحدده بحالته، مما يزيد الوصمة ويقلل التعاطف."
       },
       {
         id: "q-L12-027-05",
@@ -6637,8 +6637,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "ما ساعد سابقاً وما يريده الشخص في حالة الأزمة"
         ],
         correctIndex: 3,
-        explanation: "Advance statements guide care during a crisis.",
-        explanationAr: "البيانات المسبقة توجه الرعاية وقت الأزمة."
+        explanation: "Advance statements guide care during a crisis. They ensure person-centered care, unlike medication doses alone, which may not address all needs.",
+        explanationAr: "البيانات المسبقة توجه الرعاية وقت الأزمة. تضمن رعاية مركزة على الشخص، على عكس جرعات الدواء وحدها، والتي قد لا تلبي جميع الاحتياجات."
       },
       {
         id: "q-L12-027-06",
@@ -6657,8 +6657,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "أوقات الوجبات"
         ],
         correctIndex: 0,
-        explanation: "Transparency preserves trust.",
-        explanationAr: "الشفافية تحفظ الثقة."
+        explanation: "Transparency preserves trust. Explaining limits to confidentiality upfront prevents surprises and ensures safety, especially in life-threatening situations.",
+        explanationAr: "الشفافية تحفظ الثقة. شرح حدود السرية مسبقًا يمنع المفاجآت ويضمن السلامة، خاصة في المواقف التي تهدد الحياة."
       },
       {
         id: "q-L12-027-07",
@@ -6677,8 +6677,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تكرارها للمريض"
         ],
         correctIndex: 1,
-        explanation: "Challenging stigma is part of the role.",
-        explanationAr: "تحدي الوصم جزء من الدور."
+        explanation: "Challenging stigma is part of the role. Language like 'bed blocker' dehumanizes patients and fosters a punitive culture.",
+        explanationAr: "تحدي الوصم جزء من الدور. اللغة مثل 'معيق السرير' تجرد المرضى من إنسانيتهم وتعزز ثقافة عقابية."
       },
       {
         id: "q-L12-027-08",
@@ -6697,8 +6697,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تثبيط التواصل مع الأقران"
         ],
         correctIndex: 2,
-        explanation: "Meaningful roles support recovery.",
-        explanationAr: "الأدوار ذات المعنى تدعم التعافي."
+        explanation: "Meaningful roles support recovery. Deciding for patients disempowers them, hindering their ability to rebuild self-efficacy.",
+        explanationAr: "الأدوار ذات المعنى تدعم التعافي. اتخاذ القرارات بدلاً من المرضى يجردهم من القوة، ويعيق قدرتهم على إعادة بناء فعاليتهم الذاتية."
       },
       {
         id: "q-L12-027-09",
@@ -6717,8 +6717,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "فحصها بدقة تامة مثل أي شخص آخر"
         ],
         correctIndex: 3,
-        explanation: "Diagnostic overshadowing kills.",
-        explanationAr: "التغطية التشخيصية تقتل."
+        explanation: "Diagnostic overshadowing kills. Physical symptoms in severe mental illness are often overlooked, leading to delayed treatment and harm.",
+        explanationAr: "التغطية التشخيصية تقتل. الأعراض الجسدية في الأمراض النفسية الشديدة غالبًا ما يتم تجاهلها، مما يؤدي إلى تأخير العلاج والضرر."
       },
       {
         id: "q-L12-027-10",
@@ -6737,8 +6737,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إخباره بأن يكون إيجابياً"
         ],
         correctIndex: 0,
-        explanation: "Self stigma needs addressing directly.",
-        explanationAr: "الوصم الذاتي يحتاج مواجهة مباشرة."
+        explanation: "Self stigma needs addressing directly. Agreeing or avoiding reinforces shame, while direct exploration fosters hope and empowerment.",
+        explanationAr: "الوصم الذاتي يحتاج مواجهة مباشرة. الموافقة أو التجنب يعززان العار، بينما الاستكشاف المباشر يعزز الأمل والتمكين."
       },
       {
         id: "q-L12-027-11",
@@ -6757,8 +6757,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التسريح دون رعاية"
         ],
         correctIndex: 1,
-        explanation: "Capacity gives the right to refuse.",
-        explanationAr: "الأهلية تمنح حق الرفض."
+        explanation: "Capacity gives the right to refuse. Covert treatment breaches trust, and family coercion undermines autonomy, both harming therapeutic alliances.",
+        explanationAr: "الأهلية تمنح حق الرفض. العلاج الخفي ينتهك الثقة، وإكراه العائلة يقوض الاستقلالية، وكلاهما يضر بالتحالفات العلاجية."
       },
       {
         id: "q-L12-027-12",
@@ -6777,8 +6777,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "حظر الزوار"
         ],
         correctIndex: 2,
-        explanation: "Involvement changes culture.",
-        explanationAr: "الإشراك يغير الثقافة."
+        explanation: "Involvement changes culture. Locking doors and restricting visitors create a punitive environment, increasing alienation and stigma.",
+        explanationAr: "الإشراك يغير الثقافة. إغلاق الأبواب وتقييد الزيارات يخلقان بيئة عقابية، تزيد من الشعور بالاغتراب والوصم."
       }
     ]
   },
@@ -6808,8 +6808,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "علامة على انخفاض الذكاء"
         ],
         correctIndex: 0,
-        explanation: "It communicates or regulates distress.",
-        explanationAr: "يعبر عن الضيق أو ينظمه."
+        explanation: "It communicates or regulates distress. Self-harm often serves as a coping mechanism for emotional pain, without assuming suicidal intent.",
+        explanationAr: "يعبر عن الضيق أو ينظمه. غالباً ما يكون آلية تكيف مع الألم العاطفي، دون افتراض نية انتحارية."
       },
       {
         id: "q-L12-028-02",
@@ -6828,8 +6828,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "كسب النقاشات"
         ],
         correctIndex: 1,
-        explanation: "It relieves internal pressure that feels unbearable.",
-        explanationAr: "يخفف ضغطاً داخلياً يبدو غير محتمل."
+        explanation: "It relieves internal pressure that feels unbearable. Tension relief is immediate but temporary, unlike fitness or legal goals.",
+        explanationAr: "يخفف ضغطاً داخلياً يبدو غير محتمل. التفريج فوري لكنه مؤقت، بخلاف أهداف اللياقة أو القانون."
       },
       {
         id: "q-L12-028-03",
@@ -6848,8 +6848,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "وضعيات النوم"
         ],
         correctIndex: 2,
-        explanation: "Suicidal intent must be clarified separately.",
-        explanationAr: "يجب توضيح النية الانتحارية بشكل منفصل."
+        explanation: "Suicidal intent must be clarified separately. Self-harm and suicidal thoughts differ in intent and require distinct interventions.",
+        explanationAr: "يجب توضيح النية الانتحارية بشكل منفصل. يختلفان في القصد ويحتاجان تدخلات متميزة."
       },
       {
         id: "q-L12-028-04",
@@ -6868,8 +6868,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "العقاب وسحب الامتيازات"
         ],
         correctIndex: 3,
-        explanation: "Punitive responses worsen outcomes.",
-        explanationAr: "الردود العقابية تفاقم النتائج."
+        explanation: "Punitive responses worsen outcomes. Punishment increases shame and distress, while calm care promotes safety and trust.",
+        explanationAr: "الردود العقابية تفاقم النتائج. العقاب يزيد العار والضيق، بينما الرعاية الهادئة تعزز الأمان والثقة."
       },
       {
         id: "q-L12-028-05",
@@ -6888,8 +6888,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "العزلة"
         ],
         correctIndex: 0,
-        explanation: "DBT teaches distress tolerance.",
-        explanationAr: "الجدلي يعلم تحمل الضيق."
+        explanation: "DBT teaches distress tolerance. It directly targets emotion dysregulation and distress tolerance.",
+        explanationAr: "الجدلي يعلم تحمل الضيق. يستهدف مباشرة خلل تنظيم الانفعال وتحمل الضيق."
       },
       {
         id: "q-L12-028-06",
@@ -6908,8 +6908,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تشجيع المنافسة"
         ],
         correctIndex: 1,
-        explanation: "Contagion between patients is a real risk.",
-        explanationAr: "انتشار السلوك بين المرضى خطر حقيقي."
+        explanation: "Contagion between patients is a real risk. Discussing methods can trigger imitation, while privacy reduces risk.",
+        explanationAr: "انتشار السلوك بين المرضى خطر حقيقي. مناقشة الأساليب قد تحفز التقليد، بينما الخصوصية تقلل الخطر."
       },
       {
         id: "q-L12-028-07",
@@ -6928,8 +6928,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الوقت المستغرق"
         ],
         correctIndex: 2,
-        explanation: "Addressing distress prevents repetition.",
-        explanationAr: "معالجة الضيق تمنع التكرار."
+        explanation: "Addressing distress prevents repetition. Understanding the emotional trigger helps tailor support and build trust.",
+        explanationAr: "معالجة الضيق تمنع التكرار. فهم المسبب العاطفي يساعد على تقديم الدعم وبناء الثقة."
       },
       {
         id: "q-L12-028-08",
@@ -6948,8 +6948,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الاتفاق على خطة للساعات القادمة وتعديل الملاحظة"
         ],
         correctIndex: 3,
-        explanation: "A short plan reduces immediate risk.",
-        explanationAr: "الخطة القصيرة تقلل الخطر الفوري."
+        explanation: "A short plan reduces immediate risk. Keeping secrets breaches safety protocols and isolates the patient from help.",
+        explanationAr: "الخطة القصيرة تقلل الخطر الفوري. الوعود بالسرية تنتهك البروتوكولات وتعزل المريض عن المساعدة."
       },
       {
         id: "q-L12-028-09",
@@ -6968,8 +6968,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تزيين الملاحظات"
         ],
         correctIndex: 0,
-        explanation: "Accurate records guide care and review.",
-        explanationAr: "السجلات الدقيقة توجه الرعاية."
+        explanation: "Accurate records guide care and review. Accurate documentation supports treatment, safeguarding and review.",
+        explanationAr: "السجلات الدقيقة توجه الرعاية. التوثيق الدقيق يدعم العلاج والحماية والمراجعة."
       },
       {
         id: "q-L12-028-10",
@@ -6988,8 +6988,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التسريح"
         ],
         correctIndex: 1,
-        explanation: "Urgent harm and capacity both matter.",
-        explanationAr: "الضرر العاجل والأهلية مهمان."
+        explanation: "Urgent harm and capacity both matter. Untreated wounds risk infection, while ignoring capacity neglects legal and ethical duties.",
+        explanationAr: "الضرر العاجل والأهلية مهمان. الجروح غير المعالجة تسبب الالتهابات، وتجاهل الأهلية يهمل الواجبات القانونية والأخلاقية."
       },
       {
         id: "q-L12-028-11",
@@ -7008,8 +7008,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إخبار المرضى الآخرين"
         ],
         correctIndex: 2,
-        explanation: "Staff feelings must not drive care.",
-        explanationAr: "مشاعر الطاقم يجب ألا تقود الرعاية."
+        explanation: "Staff feelings must not drive care. Expressing anger harms the therapeutic relationship and may retraumatize the patient.",
+        explanationAr: "مشاعر الطاقم يجب ألا تقود الرعاية. التعبير عن الغضب يضر بالعلاقة العلاجية وقد يعيد صدمة المريض."
       },
       {
         id: "q-L12-028-12",
@@ -7028,8 +7028,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "ما الذي كان يحدث معك قبل هذا مباشرة؟"
         ],
         correctIndex: 3,
-        explanation: "It explores function without blame.",
-        explanationAr: "يستكشف الوظيفة بلا لوم."
+        explanation: "It explores function without blame. Accusatory questions increase defensiveness and hinder open communication about needs.",
+        explanationAr: "يستكشف الوظيفة بلا لوم. الأسئلة الاتهامية تزيد الدفاعية وتعيق التواصل المفتوح عن الاحتياجات."
       }
     ]
   },
@@ -7059,8 +7059,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "عشر سنوات"
         ],
         correctIndex: 1,
-        explanation: "A month separates it from acute stress.",
-        explanationAr: "الشهر يفصله عن الضغط الحاد."
+        explanation: "A month separates it from acute stress. PTSD symptoms persisting beyond a month indicate a chronic disorder requiring specialized treatment.",
+        explanationAr: "الشهر يفصله عن الضغط الحاد. الأعراض المستمرة بعد شهر تشير إلى اضطراب مزمن يحتاج علاجًا متخصصًا."
       },
       {
         id: "q-L12-029-02",
@@ -7079,8 +7079,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الانعزال"
         ],
         correctIndex: 2,
-        explanation: "Intrusions re-experience the event.",
-        explanationAr: "الاقتحام يعيد خبرة الحدث."
+        explanation: "Intrusions re-experience the event. Flashbacks and nightmares are hallmark symptoms, while avoidance and detachment are separate clusters.",
+        explanationAr: "الاقتحام يعيد خبرة الحدث. الاسترجاعات والكوابيس هي أعراض رئيسية، بينما التجنب والانفصال مجموعات منفصلة."
       },
       {
         id: "q-L12-029-03",
@@ -7099,8 +7099,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "العلاج المعرفي السلوكي المرتكز على الصدمة أو إزالة حساسيتها وإعادة معالجتها"
         ],
         correctIndex: 3,
-        explanation: "Trauma focused therapy is recommended.",
-        explanationAr: "العلاج المركّز على الصدمة موصى به."
+        explanation: "Trauma focused therapy is recommended. CBT and EMDR directly process traumatic memories, unlike sedation alone.",
+        explanationAr: "العلاج المركّز على الصدمة موصى به. العلاج السلوكي المعرفي وإعادة المعالجة يعالجان الذكريات مباشرة، بعكس التهدئة التي تدير الأعراض مؤقتًا."
       },
       {
         id: "q-L12-029-04",
@@ -7119,8 +7119,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "مفضل على العلاج"
         ],
         correctIndex: 0,
-        explanation: "Evidence does not support routine debriefing for everyone.",
-        explanationAr: "الأدلة لا تدعم التفريغ الروتيني للجميع."
+        explanation: "Evidence does not support routine debriefing for everyone. Forced debriefing can retraumatize, while therapy offers voluntary processing when ready.",
+        explanationAr: "الأدلة لا تدعم التفريغ الروتيني للجميع. التفريغ القسري قد يعيد الصدمة، بينما العلاج يوفر معالجة طوعية عند الاستعداد."
       },
       {
         id: "q-L12-029-05",
@@ -7139,8 +7139,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "مغادرة الغرفة"
         ],
         correctIndex: 1,
-        explanation: "Orientation reduces fear.",
-        explanationAr: "التوجيه للحاضر يقلل الخوف أثناء الاسترجاع."
+        explanation: "Orientation reduces fear. Grounding techniques connect the person to reality, preventing escalation, while restraint increases distress.",
+        explanationAr: "التوجيه للحاضر يقلل الخوف أثناء الاسترجاع. تقنيات التثبيت تربط الشخص بالواقع، تمنع التصعيد، بينما التقييد يزيد الضيق."
       },
       {
         id: "q-L12-029-06",
@@ -7159,8 +7159,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "يحدث ليلاً فقط"
         ],
         correctIndex: 2,
-        explanation: "Insight is usually preserved.",
-        explanationAr: "البصيرة محفوظة عادة."
+        explanation: "Insight is usually preserved. In flashbacks, individuals often recognize the distortion of time, unlike psychosis where reality testing is impaired.",
+        explanationAr: "البصيرة محفوظة عادة. في الاسترجاعات، يدرك الأفراد غالبًا تشوه الزمن، بعكس الذهان حيث اختبار الواقع مضطرب."
       },
       {
         id: "q-L12-029-07",
@@ -7179,8 +7179,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الاكتئاب وخطر الانتحار"
         ],
         correctIndex: 3,
-        explanation: "Depression and suicide risk commonly coexist.",
-        explanationAr: "الاكتئاب وخطر الانتحار يتزامنان كثيراً."
+        explanation: "Depression and suicide risk commonly coexist. Screening is vital because depression and suicide risk commonly coexist with PTSD.",
+        explanationAr: "الاكتئاب وخطر الانتحار يتزامنان كثيراً. الفحص ضروري لأن الاكتئاب وخطر الانتحار يتزامنان كثيراً مع اضطراب ما بعد الصدمة."
       },
       {
         id: "q-L12-029-08",
@@ -7199,8 +7199,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "أي شخص متاح"
         ],
         correctIndex: 0,
-        explanation: "Family interpreters compromise safety.",
-        explanationAr: "المترجم من الأسرة يخل بالسلامة."
+        explanation: "Family interpreters compromise safety. Trained interpreters ensure accurate communication and protect confidentiality.",
+        explanationAr: "المترجم من الأسرة يخل بالسلامة. المترجم المدرب يضمن التواصل الدقيق ويحمي السرية."
       },
       {
         id: "q-L12-029-09",
@@ -7219,8 +7219,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الحركة فقط"
         ],
         correctIndex: 1,
-        explanation: "Prolonged trauma affects these areas.",
-        explanationAr: "الصدمة المطولة تؤثر فيها."
+        explanation: "Prolonged trauma affects these areas. Complex PTSD involves relational and identity disturbances from repeated trauma.",
+        explanationAr: "الصدمة المطولة تؤثر فيها. اضطراب ما بعد الصدمة المعقد يشمل اضطرابات العلاقات والهوية من الصدمات المتكررة."
       },
       {
         id: "q-L12-029-10",
@@ -7239,8 +7239,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تجاهل رد الفعل"
         ],
         correctIndex: 2,
-        explanation: "Warning and choice prevent retraumatisation.",
-        explanationAr: "التحذير والخيار يمنعان إعادة الصدمة."
+        explanation: "Warning and choice prevent retraumatisation. Unexpected male presence may trigger flashbacks in trauma survivors.",
+        explanationAr: "التحذير والخيار يمنعان إعادة الصدمة. الحضور الذكوري المفاجئ قد يسبب استرجاعاً لدى الناجين من الصدمات."
       },
       {
         id: "q-L12-029-11",
@@ -7259,8 +7259,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تسجيل التاريخ مرة واحدة حتى لا يضطر لتكراره"
         ],
         correctIndex: 3,
-        explanation: "Repeated retelling retraumatises.",
-        explanationAr: "التكرار يعيد الصدمة."
+        explanation: "Repeated retelling retraumatises. Documenting history once reduces distress and supports trauma-informed care.",
+        explanationAr: "التكرار يعيد الصدمة. توثيق التاريخ مرة واحدة يقلل الضيق ويدعم الرعاية المراعية للصدمة."
       },
       {
         id: "q-L12-029-12",
@@ -7279,8 +7279,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الأعراض لا تتغير أبداً"
         ],
         correctIndex: 0,
-        explanation: "Accurate hope supports engagement.",
-        explanationAr: "الأمل الصادق يدعم الانخراط."
+        explanation: "Accurate hope supports engagement. Evidence-based treatments like CBT and EMDR show significant improvement rates.",
+        explanationAr: "الأمل الصادق يدعم الانخراط. العلاجات القائمة على الأدلة مثل العلاج السلوكي المعرفي وإعادة المعالجة النفسية تظهر تحسناً ملحوظاً."
       }
     ]
   },
@@ -7310,8 +7310,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "50"
         ],
         correctIndex: 2,
-        explanation: "Onset before twelve is required.",
-        explanationAr: "البداية قبل الثانية عشرة شرط تشخيصي."
+        explanation: "Onset before twelve is required. ADHD symptoms must be present in childhood, even if diagnosed later.",
+        explanationAr: "البداية قبل الثانية عشرة شرط تشخيصي. يجب ظهور الأعراض في الطفولة، حتى لو تم التشخيص لاحقًا."
       },
       {
         id: "q-L12-030-02",
@@ -7330,8 +7330,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "فقدان الأشياء والفشل في إتمام المهام"
         ],
         correctIndex: 3,
-        explanation: "Forgetfulness and poor completion are inattentive.",
-        explanationAr: "النسيان وعدم الإكمال من نقص الانتباه."
+        explanation: "Forgetfulness and poor completion are inattentive. Hyperactivity or impulsivity symptoms do not fit this subtype.",
+        explanationAr: "النسيان وعدم الإكمال من نقص الانتباه. فرط النشاط أو الاندفاعية لا تنتمي لهذا النمط الفرعي."
       },
       {
         id: "q-L12-030-03",
@@ -7350,8 +7350,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "مدرات البول"
         ],
         correctIndex: 0,
-        explanation: "Stimulants are most effective.",
-        explanationAr: "المنشطات الأكثر فعالية."
+        explanation: "Stimulants are most effective. Stimulants have the strongest evidence for core ADHD symptoms.",
+        explanationAr: "المنشطات الأكثر فعالية. المنشطات لها أقوى الأدلة على الأعراض الأساسية لاضطراب فرط الحركة ونقص الانتباه."
       },
       {
         id: "q-L12-030-04",
@@ -7370,8 +7370,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الدرجات المدرسية الضعيفة وحدها"
         ],
         correctIndex: 1,
-        explanation: "Impairment across settings is needed.",
-        explanationAr: "القصور في أكثر من بيئة مطلوب."
+        explanation: "Impairment across settings is needed. High energy alone is not diagnostic without functional impairment.",
+        explanationAr: "القصور في أكثر من بيئة مطلوب. الطاقة العالية وحدها ليست تشخيصية دون تأثير وظيفي."
       },
       {
         id: "q-L12-030-05",
@@ -7390,8 +7390,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "فصيلة الدم"
         ],
         correctIndex: 2,
-        explanation: "These conditions can mimic inattention.",
-        explanationAr: "هذه تحاكي نقص الانتباه."
+        explanation: "These conditions can mimic inattention. Sleep apnoea causes daytime sleepiness, and hearing problems affect focus.",
+        explanationAr: "هذه تحاكي نقص الانتباه. انقطاع النفس أثناء النوم يسبب النعاس نهارًا، ومشاكل السمع تؤثر على التركيز."
       },
       {
         id: "q-L12-030-06",
@@ -7410,8 +7410,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الوزن، والطول، وضغط الدم والنبض"
         ],
         correctIndex: 3,
-        explanation: "Baseline growth and cardiovascular data.",
-        explanationAr: "بيانات النمو والقلب الأساسية."
+        explanation: "Baseline growth and cardiovascular data. Stimulants can affect appetite and heart function, requiring monitoring.",
+        explanationAr: "بيانات النمو والقلب الأساسية. المنشطات قد تؤثر على الشهية ووظائف القلب، مما يتطلب المتابعة."
       },
       {
         id: "q-L12-030-07",
@@ -7430,8 +7430,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "فقدان السمع"
         ],
         correctIndex: 0,
-        explanation: "Plan meals and dosing time.",
-        explanationAr: "خطط الوجبات والتوقيت."
+        explanation: "Plan meals and dosing time. Appetite suppression and delayed sleep need meal and dose timing.",
+        explanationAr: "خطط الوجبات والتوقيت. كبح الشهية وتأخر النوم يحتاجان توقيت الوجبات والجرعة."
       },
       {
         id: "q-L12-030-08",
@@ -7450,8 +7450,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تعالج نقص الانتباه"
         ],
         correctIndex: 1,
-        explanation: "Secure storage and supervision are needed.",
-        explanationAr: "التخزين الآمن والإشراف مطلوبان."
+        explanation: "Secure storage and supervision are needed. Stimulants have potential for dependence and non-medical use.",
+        explanationAr: "التخزين الآمن والإشراف مطلوبان. المنبهات لديها احتمال التسبب في الاعتماد والاستخدام غير الطبي."
       },
       {
         id: "q-L12-030-09",
@@ -7470,8 +7470,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "العقاب على التململ"
         ],
         correctIndex: 2,
-        explanation: "Environmental adjustments reduce impairment.",
-        explanationAr: "تعديل البيئة يقلل القصور."
+        explanation: "Environmental adjustments reduce impairment. Structured support improves focus without overwhelming the child.",
+        explanationAr: "تعديل البيئة يقلل القصور. الدعم المنظم يحسن التركيز دون إرهاق الطفل."
       },
       {
         id: "q-L12-030-10",
@@ -7490,8 +7490,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "شرح المخاطر وترتيب مراجعة الوصفة الطبية"
         ],
         correctIndex: 3,
-        explanation: "Dose changes need prescriber review.",
-        explanationAr: "تغيير الجرعة يحتاج مراجعة الواصف."
+        explanation: "Dose changes need prescriber review. Unsupervised increases risk cardiovascular and psychiatric adverse effects.",
+        explanationAr: "تغيير الجرعة يحتاج مراجعة الواصف. الزيادات غير المشرفة تزيد خطر الآثار القلبية والنفسية."
       },
       {
         id: "q-L12-030-11",
@@ -7510,8 +7510,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "النصح بممارسة الرياضة"
         ],
         correctIndex: 0,
-        explanation: "Cardiovascular symptoms need assessment.",
-        explanationAr: "أعراض القلب تحتاج تقييماً."
+        explanation: "Cardiovascular symptoms need assessment. Palpitations may indicate arrhythmia requiring urgent medical attention.",
+        explanationAr: "أعراض القلب تحتاج تقييماً. الخفقان قد يشير إلى اضطراب النظم الذي يتطلب عناية طبية عاجلة."
       },
       {
         id: "q-L12-030-12",
@@ -7530,8 +7530,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إعادة الصرف بلا حدود"
         ],
         correctIndex: 1,
-        explanation: "Control measures reduce diversion.",
-        explanationAr: "إجراءات الضبط تقلل التسريب."
+        explanation: "Control measures reduce diversion. Unsecured stimulants increase risk of misuse and legal consequences.",
+        explanationAr: "إجراءات الضبط تقلل التسريب. المنبهات غير المؤمنة تزيد خطر إساءة الاستخدام والعواقب القانونية."
       }
     ]
   },
@@ -7561,8 +7561,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "اختلافات في التواصل الاجتماعي مع أنماط متكررة"
         ],
         correctIndex: 3,
-        explanation: "Both the social and the repetitive behaviour domains are required.",
-        explanationAr: "المجالان الاجتماعي والسلوكي المتكرر مطلوبان للتشخيص."
+        explanation: "Both the social and the repetitive behaviour domains are required. Autism's core features are lifelong, not progressive.",
+        explanationAr: "المجالان الاجتماعي والسلوكي المتكرر مطلوبان للتشخيص. سمات التوحد الأساسية دائمة، ليست تقدمية."
       },
       {
         id: "q-L12-031-02",
@@ -7581,8 +7581,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "السكر"
         ],
         correctIndex: 0,
-        explanation: "Vaccine claims are disproven.",
-        explanationAr: "ادعاءات اللقاحات مدحوضة."
+        explanation: "Vaccine claims are disproven. Autism emerges from complex genetic and environmental interactions, not single causes.",
+        explanationAr: "ادعاءات اللقاحات مدحوضة. ينشأ التوحد من تفاعلات جينية وبيئية معقدة، ليس سببًا واحدًا."
       },
       {
         id: "q-L12-031-03",
@@ -7601,8 +7601,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التوجيه بصوت عالٍ"
         ],
         correctIndex: 1,
-        explanation: "A meltdown is an overwhelming response, not a tantrum.",
-        explanationAr: "الانهيار استجابة غامرة لا نوبة غضب."
+        explanation: "A meltdown is an overwhelming response, not a tantrum. Restraint risks escalation and trauma, worsening distress.",
+        explanationAr: "الانهيار استجابة غامرة لا نوبة غضب. التقييد يخاطر بالتصعيد والصدمة، مما يزيد الضيق."
       },
       {
         id: "q-L12-031-04",
@@ -7621,8 +7621,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إجبار التواصل البصري"
         ],
         correctIndex: 2,
-        explanation: "Literal, slow input reduces load.",
-        explanationAr: "المدخل الحرفي البطيء يقلل الحمل."
+        explanation: "Literal, slow input reduces load. Sarcasm confuses, and forced eye contact increases anxiety, hindering communication.",
+        explanationAr: "المدخل الحرفي البطيء يقلل الحمل. السخرية تسبب الارتباك، والتواصل البصري القسري يزيد القلق."
       },
       {
         id: "q-L12-031-05",
@@ -7641,8 +7641,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تساعد في تنظيم الاستثارة"
         ],
         correctIndex: 3,
-        explanation: "They serve a regulatory function for arousal and should not be stopped.",
-        explanationAr: "لها وظيفة تنظيمية للإثارة ولا يجب إيقافها."
+        explanation: "They serve a regulatory function for arousal and should not be stopped. Stopping them abruptly can increase distress.",
+        explanationAr: "لها وظيفة تنظيمية للإثارة ولا يجب إيقافها. الإيقاف المفاجئ قد يزيد الضيق."
       },
       {
         id: "q-L12-031-06",
@@ -7661,8 +7661,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الخروج"
         ],
         correctIndex: 0,
-        explanation: "Physical causes present as behaviour.",
-        explanationAr: "الأسباب الجسدية تظهر كسلوك."
+        explanation: "Physical causes present as behaviour. Sedation masks symptoms, delaying diagnosis and potentially worsening health.",
+        explanationAr: "الأسباب الجسدية تظهر كسلوك. التهدئة تخفي الأعراض، مما يؤخر التشخيص ويزيد المخاطر الصحية."
       },
       {
         id: "q-L12-031-07",
@@ -7681,8 +7681,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "أوقات غير متوقعة"
         ],
         correctIndex: 1,
-        explanation: "Predictability and visual schedules lower distress.",
-        explanationAr: "التوقع والجداول البصرية يقللان الضيق."
+        explanation: "Predictability and visual schedules lower distress. Consistency reduces anxiety and helps the person anticipate daily routines.",
+        explanationAr: "التوقع والجداول البصرية يقللان الضيق. الاتساق يقلل القلق ويساعد الشخص على توقع الروتين اليومي."
       },
       {
         id: "q-L12-031-08",
@@ -7701,8 +7701,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "السكري فقط"
         ],
         correctIndex: 2,
-        explanation: "Symptoms show as irritability or physical complaints.",
-        explanationAr: "الأعراض تظهر كتهيج أو شكاوى جسدية."
+        explanation: "Symptoms show as irritability or physical complaints. Anxiety and depression are often masked by behavioral expressions.",
+        explanationAr: "الأعراض تظهر كتهيج أو شكاوى جسدية. القلق والاكتئاب غالباً ما تخفيها التعبيرات السلوكية."
       },
       {
         id: "q-L12-031-09",
@@ -7721,8 +7721,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إرشادات عملية ثابتة والاعتراف بخبرتهم"
         ],
         correctIndex: 3,
-        explanation: "Support reduces family strain.",
-        explanationAr: "الدعم يقلل إجهاد الأسرة."
+        explanation: "Support reduces family strain. Consistent guidance empowers parents and acknowledges their unique understanding of their child.",
+        explanationAr: "الدعم يقلل إجهاد الأسرة. التوجيه المستمر يمكّن الآباء ويعترف بفهمهم الفريد لطفلهم."
       },
       {
         id: "q-L12-031-10",
@@ -7741,8 +7741,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التحدث بصوت أعلى"
         ],
         correctIndex: 0,
-        explanation: "Sensory overload needs a quieter space.",
-        explanationAr: "الحمل الحسي يحتاج مكاناً أهدأ."
+        explanation: "Sensory overload needs a quieter space. Reducing noise prevents escalation and respects sensory sensitivities.",
+        explanationAr: "الحمل الحسي يحتاج مكاناً أهدأ. تقليل الضوضاء يمنع التصعيد ويحترم الحساسية الحسية."
       },
       {
         id: "q-L12-031-11",
@@ -7761,8 +7761,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تجاهله"
         ],
         correctIndex: 1,
-        explanation: "Head hitting often signals pain.",
-        explanationAr: "ضرب الرأس كثيراً ما يعني ألماً."
+        explanation: "Head hitting often signals pain. Addressing underlying causes avoids misinterpretation and ensures safety.",
+        explanationAr: "ضرب الرأس كثيراً ما يعني ألماً. معالجة الأسباب الكامنة تتجنب سوء الفهم وتضمن السلامة."
       },
       {
         id: "q-L12-031-12",
@@ -7781,8 +7781,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "افتراض انعدام الأههلية"
         ],
         correctIndex: 2,
-        explanation: "Autonomy applies at every level of support.",
-        explanationAr: "الاستقلال ينطبق في كل مستوى دعم."
+        explanation: "Autonomy applies at every level of support. Involving the individual fosters dignity and aligns with person-centered care.",
+        explanationAr: "الاستقلال ينطبق في كل مستوى دعم. إشراك الفرد يعزز الكرامة ويتوافق مع الرعاية المركزة على الشخص."
       }
     ]
   },
@@ -7812,8 +7812,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "لا توجد معاناة"
         ],
         correctIndex: 0,
-        explanation: "The symptoms are real and distressing.",
-        explanationAr: "الأعراض حقيقية ومقلقة."
+        explanation: "The symptoms are real and distressing. Excessive focus on symptoms can lead to unnecessary medical procedures.",
+        explanationAr: "الأعراض حقيقية ومقلقة. التركيز المفرط على الأعراض قد يؤدي إلى إجراءات طبية غير ضرورية."
       },
       {
         id: "q-L12-032-02",
@@ -7832,8 +7832,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إصابات ذاتية"
         ],
         correctIndex: 1,
-        explanation: "They do not fit neurological patterns.",
-        explanationAr: "لا توافق الأنماط العصبية."
+        explanation: "They do not fit neurological patterns. Misdiagnosis can delay appropriate psychological intervention.",
+        explanationAr: "لا توافق الأنماط العصبية. التشخيص الخاطئ قد يؤخر التدخل النفسي المناسب."
       },
       {
         id: "q-L12-032-03",
@@ -7852,8 +7852,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "ألم مزمن"
         ],
         correctIndex: 2,
-        explanation: "Memory of personal information is affected.",
-        explanationAr: "ذاكرة المعلومات الشخصية تتأثر."
+        explanation: "Memory of personal information is affected. Dissociative amnesia is often linked to traumatic events.",
+        explanationAr: "ذاكرة المعلومات الشخصية تتأثر. فقدان الذاكرة التفارقي غالبًا ما يرتبط بالأحداث الصادمة."
       },
       {
         id: "q-L12-032-04",
@@ -7872,8 +7872,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التحقيق بدقة مرة واحدة بدلاً من تكرار الفحوصات"
         ],
         correctIndex: 3,
-        explanation: "Repetition reinforces preoccupation.",
-        explanationAr: "التكرار يعزز الانشغال."
+        explanation: "Repetition reinforces preoccupation. Thorough investigation ensures safety without reinforcing health anxiety.",
+        explanationAr: "التكرار يعزز الانشغال. التحقيق الشامل يضمن السلامة دون تعزيز القلق الصحي."
       },
       {
         id: "q-L12-032-05",
@@ -7892,8 +7892,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "فقدان السمع"
         ],
         correctIndex: 0,
-        explanation: "New symptoms must be assessed.",
-        explanationAr: "الأعراض الجديدة يجب تقييمها."
+        explanation: "New symptoms must be assessed. Diagnostic overshadowing can lead to untreated physical conditions.",
+        explanationAr: "الأعراض الجديدة يجب تقييمها. التظليل التشخيصي قد يؤدي إلى حالات جسدية غير معالجة."
       },
       {
         id: "q-L12-032-06",
@@ -7912,8 +7912,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "غير موصى بها"
         ],
         correctIndex: 1,
-        explanation: "Continuity reduces crisis care.",
-        explanationAr: "الاستمرارية تقلل رعاية الأزمة."
+        explanation: "Continuity reduces crisis care. Regular brief appointments foster trust and early symptom management.",
+        explanationAr: "الاستمرارية تقلل رعاية الأزمة. المواعيد المنتظمة القصيرة تعزز الثقة وإدارة الأعراض المبكرة."
       },
       {
         id: "q-L12-032-07",
@@ -7932,8 +7932,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التقييد"
         ],
         correctIndex: 2,
-        explanation: "They need calm safety measures.",
-        explanationAr: "تحتاج إجراءات سلامة هادئة."
+        explanation: "They need calm safety measures. Overmedicalization risks iatrogenic harm and reinforces symptom focus.",
+        explanationAr: "تحتاج إجراءات سلامة هادئة. الإفراط في التطبيب يسبب ضررًا طبيًا ويعزز التركيز على الأعراض."
       },
       {
         id: "q-L12-032-08",
@@ -7952,8 +7952,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الشعور بالانفصال عن الذات أو عن العالم"
         ],
         correctIndex: 3,
-        explanation: "Depersonalisation and derealisation.",
-        explanationAr: "تبدد الشخصية والواقع."
+        explanation: "Depersonalisation and derealisation. These experiences reflect dissociation, not physical sensations.",
+        explanationAr: "تبدد الشخصية والواقع. هذه التجارب تعكس الانفصال، وليست أحاسيس جسدية."
       },
       {
         id: "q-L12-032-09",
@@ -7972,8 +7972,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "العزل"
         ],
         correctIndex: 0,
-        explanation: "It improves function and distress.",
-        explanationAr: "يحسن الوظيفة والضيق."
+        explanation: "It improves function and distress. Opioids risk dependence, and repeated imaging causes radiation harm.",
+        explanationAr: "يحسن الوظيفة والضيق. المسكنات تسبب الإدمان، والتصوير المتكرر يسبب ضررًا إشعاعيًا."
       },
       {
         id: "q-L12-032-10",
@@ -7992,8 +7992,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "رفض التحدث"
         ],
         correctIndex: 1,
-        explanation: "Consistent limits with empathy work best.",
-        explanationAr: "حدود ثابتة مع تعاطف."
+        explanation: "Consistent limits with empathy work best. Reassurance without reinforcement prevents unnecessary tests.",
+        explanationAr: "حدود ثابتة مع تعاطف. الطمأنة دون تعزيز تمنع الفحوصات غير الضرورية."
       },
       {
         id: "q-L12-032-11",
@@ -8012,8 +8012,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إعطاء الأكسجين فقط"
         ],
         correctIndex: 2,
-        explanation: "Safety with calm support is appropriate.",
-        explanationAr: "السلامة مع الدعم الهادئ."
+        explanation: "Safety with calm support is appropriate. Intubation or restraint risks trauma and injury escalation.",
+        explanationAr: "السلامة مع الدعم الهادئ. الأنبوب أو التقييد قد يسبب صدمة ويصعّد الإصابة."
       },
       {
         id: "q-L12-032-12",
@@ -8032,8 +8032,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "لمنعهم من السعي خلف فحوصات لا تدعمها الخطة"
         ],
         correctIndex: 3,
-        explanation: "Alignment prevents contradictory care.",
-        explanationAr: "التوافق يمنع رعاية متناقضة."
+        explanation: "Alignment prevents contradictory care. Involving families fosters collaboration and shared understanding.",
+        explanationAr: "التوافق يمنع رعاية متناقضة. إشراك الأسر يعزز التعاون والفهم المشترك."
       }
     ]
   },
@@ -8063,8 +8063,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "قرار الطبيب"
         ],
         correctIndex: 1,
-        explanation: "All three elements are needed.",
-        explanationAr: "العناصر الثلاثة مطلوبة."
+        explanation: "All three elements are needed. Valid consent ensures the person understands, can decide, and acts freely.",
+        explanationAr: "العناصر الثلاثة مطلوبة. الموافقة الصحيحة تضمن الفهم والقدرة على القرار والحرية في الاختيار."
       },
       {
         id: "q-L12-033-02",
@@ -8083,8 +8083,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "دائم"
         ],
         correctIndex: 2,
-        explanation: "Capacity is assessed separately for each decision.",
-        explanationAr: "تُقيّم الأهلية بشكل منفصل لكل قرار."
+        explanation: "Capacity is assessed separately for each decision. A person may lack capacity for one choice but not another.",
+        explanationAr: "تُقيّم الأهلية بشكل منفصل لكل قرار. قد يفتقر الشخص للأهلية في قرار دون آخر."
       },
       {
         id: "q-L12-033-03",
@@ -8103,8 +8103,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "يكون هناك خطر جسيم على الحياة أو واجب قانوني مثل حماية الطفل"
         ],
         correctIndex: 3,
-        explanation: "Clear limits are defined by law and risk.",
-        explanationAr: "الحدود يحددها القانون والخطر."
+        explanation: "Clear limits are defined by law and risk. Breaking confidentiality without valid reason breaches trust and ethics.",
+        explanationAr: "الحدود يحددها القانون والخطر. كسر السرية دون سبب يخرق الثقة والأخلاقيات."
       },
       {
         id: "q-L12-033-04",
@@ -8123,8 +8123,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تهديده"
         ],
         correctIndex: 0,
-        explanation: "Diagnosis does not remove capacity.",
-        explanationAr: "التشخيص لا يلغي الأهلية."
+        explanation: "Diagnosis does not remove capacity. Forcing a test without valid consent risks trauma and legal issues.",
+        explanationAr: "التشخيص لا يلغي الأهلية. إجبار المريض على الفحص دون موافقة يسبب صدمة ومشاكل قانونية."
       },
       {
         id: "q-L12-033-05",
@@ -8143,8 +8143,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "عدم الإضرار"
         ],
         correctIndex: 1,
-        explanation: "Autonomy respects the person's choice.",
-        explanationAr: "الاستقلالية تحترم اختيار الشخص."
+        explanation: "Autonomy respects the person's choice. Overriding refusal without capacity assessment violates rights.",
+        explanationAr: "الاستقلالية تحترم اختيار الشخص. تجاهل الرفض دون تقييم الأهلية ينتهك الحقوق."
       },
       {
         id: "q-L12-033-06",
@@ -8163,8 +8163,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "في الممر"
         ],
         correctIndex: 2,
-        explanation: "Timely factual notes are reliable.",
-        explanationAr: "الملاحظات الفورية الوقائعية موثوقة."
+        explanation: "Timely factual notes are reliable. Delayed or opinionated records can mislead and harm patient care.",
+        explanationAr: "الملاحظات الفورية الوقائعية موثوقة. التسجيل المتأخر أو المليء بالآراء يضلل ويضر بالرعاية."
       },
       {
         id: "q-L12-033-07",
@@ -8183,8 +8183,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إضافة إدخال متأخر مؤرخ بوضوح وعدم تعديل الأصل مطلقاً"
         ],
         correctIndex: 3,
-        explanation: "Altering records is misconduct.",
-        explanationAr: "تعديل السجلات مخالفة."
+        explanation: "Altering records is misconduct. Adding a dated entry maintains integrity and accountability.",
+        explanationAr: "تعديل السجلات مخالفة. إضافة مدخل مؤرخ يحافظ على النزاهة والمساءلة."
       },
       {
         id: "q-L12-033-08",
@@ -8203,8 +8203,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تجاهل الشكاوى"
         ],
         correctIndex: 0,
-        explanation: "Advocacy amplifies the person's voice.",
-        explanationAr: "المناصرة تضخم صوت الشخص."
+        explanation: "Advocacy amplifies the person's voice. Arranging an interpreter empowers informed decision-making.",
+        explanationAr: "المناصرة تضخم صوت الشخص. توفير مترجم يمكن من اتخاذ قرارات مستنيرة."
       },
       {
         id: "q-L12-033-09",
@@ -8223,8 +8223,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إخبار المريض بالشكوى"
         ],
         correctIndex: 1,
-        explanation: "Nurses are accountable for their actions.",
-        explanationAr: "الممرضة مسؤولة عن أفعالها."
+        explanation: "Nurses are accountable for their actions. Questioning unsafe orders prevents harm and ensures safe care.",
+        explanationAr: "الممرضة مسؤولة عن أفعالها. التشكيك في الأوامر غير الآمنة يمنع الضرر ويضمن الرعاية الآمنة."
       },
       {
         id: "q-L12-033-10",
@@ -8243,8 +8243,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "القول إنه غير موجود"
         ],
         correctIndex: 2,
-        explanation: "Confidentiality applies even to presence.",
-        explanationAr: "السرية تشمل وجود المريض."
+        explanation: "Confidentiality applies even to presence. Disclosing without consent breaches trust and legal obligations.",
+        explanationAr: "السرية تشمل وجود المريض. الكشف دون موافقة ينتهك الثقة والالتزامات القانونية."
       },
       {
         id: "q-L12-033-11",
@@ -8263,8 +8263,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "السماح له بالمغادرة بدون تقييم"
         ],
         correctIndex: 3,
-        explanation: "Capacity and risk guide the lawful response.",
-        explanationAr: "الأهلية والخطر يوجهان الاستجابة القانونية."
+        explanation: "Capacity and risk guide the lawful response. Assessment ensures safety and respects legal rights.",
+        explanationAr: "الأهلية والخطر يوجهان الاستجابة القانونية. التقييم يضمن السلامة ويحترم الحقوق القانونية."
       },
       {
         id: "q-L12-033-12",
@@ -8283,8 +8283,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الانتظار حتى يتضرر شخص ما"
         ],
         correctIndex: 0,
-        explanation: "Proper channels give protection.",
-        explanationAr: "الطريق الرسمي يوفر الحماية."
+        explanation: "Proper channels give protection. Reporting factually supports accountability through protected channels.",
+        explanationAr: "الطريق الرسمي يوفر الحماية. الإبلاغ بشكل واقعي يدعم المساءلة عبر قنوات محمية."
       }
     ]
   },
@@ -8314,8 +8314,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تقدير الممرضة"
         ],
         correctIndex: 2,
-        explanation: "Legal authority is required.",
-        explanationAr: "السلطة القانونية مطلوبة."
+        explanation: "Legal authority is required. Due process ensures detention is proportionate and protects patient rights.",
+        explanationAr: "السلطة القانونية مطلوبة. الإجراءات القانونية تضمن تناسب الاحتجاز وتحمي حقوق المريض."
       },
       {
         id: "q-L12-034-02",
@@ -8334,8 +8334,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الخطر الفوري على الشخص أو الآخرين"
         ],
         correctIndex: 3,
-        explanation: "It is an emergency measure for immediate danger only.",
-        explanationAr: "إجراء طارئ للخطر الفوري فقط."
+        explanation: "It is an emergency measure for immediate danger only. Restraint for convenience or punishment is unethical and potentially harmful.",
+        explanationAr: "إجراء طارئ للخطر الفوري فقط. التقييد للراحة أو العقاب غير أخلاقي وقد يكون ضارًا."
       },
       {
         id: "q-L12-034-03",
@@ -8354,8 +8354,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الوقوف مع الدعم"
         ],
         correctIndex: 0,
-        explanation: "Prone restraint risks asphyxia.",
-        explanationAr: "التقييد على الوجه يخاطر بالاختناق."
+        explanation: "Prone restraint risks asphyxia. It compromises breathing and is associated with fatal outcomes.",
+        explanationAr: "التقييد على الوجه يخاطر بالاختناق. يعيق التنفس ويرتبط بنتائج قاتلة."
       },
       {
         id: "q-L12-034-04",
@@ -8374,8 +8374,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الصمت"
         ],
         correctIndex: 1,
-        explanation: "Rights continue even while the person is detained.",
-        explanationAr: "الحقوق تستمر حتى أثناء الاحتجاز."
+        explanation: "Rights continue even while the person is detained. Denying access to information or legal advice violates human rights.",
+        explanationAr: "الحقوق تستمر حتى أثناء الاحتجاز. حرمان الوصول إلى المعلومات أو المشورة القانونية ينتهك حقوق الإنسان."
       },
       {
         id: "q-L12-034-05",
@@ -8394,8 +8394,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "أسبوعياً"
         ],
         correctIndex: 2,
-        explanation: "Continuous observation is required.",
-        explanationAr: "المراقبة المستمرة مطلوبة."
+        explanation: "Continuous observation is required. Intermittent checks may miss rapid deterioration or distress.",
+        explanationAr: "المراقبة المستمرة مطلوبة. الفحوصات المتقطعة قد تفوت التدهور السريع أو الضيق."
       },
       {
         id: "q-L12-034-06",
@@ -8414,8 +8414,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "خفض التصعيد وتقديم الدواء طواعية"
         ],
         correctIndex: 3,
-        explanation: "Least restrictive options come first.",
-        explanationAr: "أقل الخيارات تقييداً أولاً."
+        explanation: "Least restrictive options come first. De-escalation reduces trauma and may resolve the situation without restraint.",
+        explanationAr: "أقل الخيارات تقييداً أولاً. تهدئة الموقف تقلل الصدمة وقد تحل الوضع دون تقييد."
       },
       {
         id: "q-L12-034-07",
@@ -8434,8 +8434,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "بلا سبب"
         ],
         correctIndex: 0,
-        explanation: "Contact rights are protected by law and need authority to restrict.",
-        explanationAr: "حقوق التواصل محمية بالقانون وتقييدها يحتاج سلطة."
+        explanation: "Contact rights are protected by law and need authority to restrict. Restricting communication without legal basis violates patient rights and can worsen trust.",
+        explanationAr: "حقوق التواصل محمية بالقانون وتقييدها يحتاج سلطة. التقييد دون أساس قانوني ينتهك حقوق المريض وقد يفاقم انعدام الثقة."
       },
       {
         id: "q-L12-034-08",
@@ -8454,8 +8454,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "لا شيء إذا كان مختصراً"
         ],
         correctIndex: 1,
-        explanation: "A complete record of the episode is legally required.",
-        explanationAr: "السجل الكامل للواقعة مطلوب قانوناً."
+        explanation: "A complete record of the episode is legally required. Inadequate documentation risks legal consequences and prevents learning from incidents.",
+        explanationAr: "السجل الكامل للواقعة مطلوب قانوناً. التوثيق غير الكافي يعرض للمساءلة القانونية ويمنع الاستفادة من الحوادث."
       },
       {
         id: "q-L12-034-09",
@@ -8474,8 +8474,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "احتجازات أطول"
         ],
         correctIndex: 2,
-        explanation: "Prevention training reduces incidents.",
-        explanationAr: "تدريب الوقاية يقلل الحوادث."
+        explanation: "Prevention training reduces incidents. More rooms or longer detentions increase trauma, while fewer staff heighten risks without addressing causes.",
+        explanationAr: "تدريب الوقاية يقلل الحوادث. زيادة الغرف أو فترات الاحتجاز تزيد الصدمات، ونقص الطاقم يرفع المخاطر دون معالجة الأسباب."
       },
       {
         id: "q-L12-034-10",
@@ -8494,8 +8494,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "شرح السبب القانوني بكلمات واضحة وإعطاء معلومات مكتوبة"
         ],
         correctIndex: 3,
-        explanation: "Explaining the legal reason is part of the person's rights.",
-        explanationAr: "شرح السبب القانوني جزء من حقوق المريض."
+        explanation: "Explaining the legal reason is part of the person's rights. Refusing information increases distress and undermines therapeutic relationships.",
+        explanationAr: "شرح السبب القانوني جزء من حقوق المريض. رفض تقديم المعلومات يزيد القلق ويقوض العلاقة العلاجية."
       },
       {
         id: "q-L12-034-11",
@@ -8514,8 +8514,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "توثيق ذلك كأمان"
         ],
         correctIndex: 0,
-        explanation: "Staffing is never a justification.",
-        explanationAr: "نقص الطاقم ليس مبرراً."
+        explanation: "Staffing is never a justification. Using restraint for convenience risks harm and breaches ethical standards of care.",
+        explanationAr: "نقص الطاقم ليس مبرراً. استخدام التقييد للراحة يعرض للضرر وينتهك معايير الرعاية الأخلاقية."
       },
       {
         id: "q-L12-034-12",
@@ -8534,8 +8534,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "حذف السجل"
         ],
         correctIndex: 1,
-        explanation: "Review prevents repetition.",
-        explanationAr: "المراجعة تمنع التكرار."
+        explanation: "Review prevents repetition. Avoiding discussion or blaming the patient increases risks and neglects systemic improvements.",
+        explanationAr: "المراجعة تمنع التكرار. تجنب النقاش أو إلقاء اللوم على المريض يزيد المخاطر ويهمل التحسينات النظامية."
       }
     ]
   },
@@ -8565,8 +8565,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الاستخدام المتعمد لكل الجناح كعلاج"
         ],
         correctIndex: 3,
-        explanation: "Routines, relationships and space all count.",
-        explanationAr: "الروتين والعلاقات والمساحة كلها."
+        explanation: "Routines, relationships and space all count. The ward environment is a powerful therapeutic tool, influencing patient recovery.",
+        explanationAr: "الروتين والعلاقات والمساحة كلها. بيئة القسم أداة علاجية قوية تؤثر على تعافي المريض."
       },
       {
         id: "q-L12-035-02",
@@ -8585,8 +8585,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "عدم اتساق الطاقم"
         ],
         correctIndex: 0,
-        explanation: "Predictability provides safety.",
-        explanationAr: "التوقع يوفر السلامة."
+        explanation: "Predictability provides safety. Inconsistent routines can increase anxiety and disorientation, hindering therapeutic progress.",
+        explanationAr: "التوقع يوفر السلامة. الروتين غير المتسق يزيد القلق والتشتت، ويعيق التقدم العلاجي."
       },
       {
         id: "q-L12-035-03",
@@ -8605,8 +8605,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "اختيارية"
         ],
         correctIndex: 1,
-        explanation: "Safety rounds are an active way of finding risk before harm.",
-        explanationAr: "جولات السلامة بحث نشط عن الخطر قبل حدوث الضرر."
+        explanation: "Safety rounds are an active way of finding risk before harm. They allow staff to identify environmental hazards and intervene early.",
+        explanationAr: "جولات السلامة بحث نشط عن الخطر قبل حدوث الضرر. تتيح للموظفين تحديد المخاطر والتدخل المبكر."
       },
       {
         id: "q-L12-035-04",
@@ -8625,8 +8625,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الوسائد"
         ],
         correctIndex: 2,
-        explanation: "Lighters, sharps and glass are common ward risks.",
-        explanationAr: "الولاعات والأدوات الحادة والزجاج مخاطر شائعة في القسم."
+        explanation: "Lighters, sharps and glass are common ward risks. A clear policy reduces access to potential weapons or self-harm tools.",
+        explanationAr: "الولاعات والأدوات الحادة والزجاج مخاطر شائعة في القسم. السياسة الواضحة تقلل الوصول إلى وسائل الإيذاء."
       },
       {
         id: "q-L12-035-05",
@@ -8645,8 +8645,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "صغيرة، متوقعة وطوعية حيثما أمكن"
         ],
         correctIndex: 3,
-        explanation: "These features improve engagement.",
-        explanationAr: "هذه السمات تحسن الانخراط."
+        explanation: "These features improve engagement. Large, compulsory groups can be overwhelming and discourage participation.",
+        explanationAr: "هذه السمات تحسن الانخراط. المجموعات الكبيرة والإلزامية قد تكون مرهقة وتثبط المشاركة."
       },
       {
         id: "q-L12-035-06",
@@ -8665,8 +8665,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الالتزام بالمواعيد"
         ],
         correctIndex: 0,
-        explanation: "Accepting valuable gifts exploits the therapeutic relationship.",
-        explanationAr: "قبول هدايا ذات قيمة يستغل العلاقة العلاجية."
+        explanation: "Accepting valuable gifts exploits the therapeutic relationship. It creates power imbalances and compromises professional boundaries.",
+        explanationAr: "قبول هدايا ذات قيمة يستغل العلاقة العلاجية. يخلق اختلالًا في القوة ويضر بالحدود المهنية."
       },
       {
         id: "q-L12-035-07",
@@ -8685,8 +8685,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "لملء اليوم"
         ],
         correctIndex: 1,
-        explanation: "Participation itself is part of the treatment.",
-        explanationAr: "المشاركة نفسها جزء من العلاج."
+        explanation: "Participation itself is part of the treatment. Involving patients in meaningful activities fosters a sense of purpose and reduces reliance on staff.",
+        explanationAr: "المشاركة نفسها جزء من العلاج. إشراك المرضى في أنشطة هادفة يعزز الشعور بالهدف ويقلل الاعتماد على الطاقم."
       },
       {
         id: "q-L12-035-08",
@@ -8705,8 +8705,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "المسافة"
         ],
         correctIndex: 2,
-        explanation: "Consistency between staff is what builds trust.",
-        explanationAr: "الثبات بين أفراد الطاقم هو ما يبني الثقة."
+        explanation: "Consistency between staff is what builds trust. Mixed messages from staff can confuse patients and undermine therapeutic alliances.",
+        explanationAr: "الثبات بين أفراد الطاقم هو ما يبني الثقة. الرسائل المتناقضة من الطاقم قد تربك المرضى وتقوض التحالفات العلاجية."
       },
       {
         id: "q-L12-035-09",
@@ -8725,8 +8725,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تزيد القلق والنزاع"
         ],
         correctIndex: 3,
-        explanation: "Structure and planned activity reduce distress and conflict.",
-        explanationAr: "البنية والنشاط المخطط يقللان الضيق والصراع."
+        explanation: "Structure and planned activity reduce distress and conflict. Unstructured time can lead to boredom, agitation, and increased risk of self-harm.",
+        explanationAr: "البنية والنشاط المخطط يقللان الضيق والصراع. الوقت غير المنظم قد يؤدي إلى الملل والقلق وزيادة خطر إيذاء النفس."
       },
       {
         id: "q-L12-035-10",
@@ -8745,8 +8745,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تجاهل الطلب"
         ],
         correctIndex: 0,
-        explanation: "Honesty and consistency protect safety.",
-        explanationAr: "الصدق والثبات يحميان السلامة."
+        explanation: "Honesty and consistency protect safety. Concealing items can compromise safety and erode trust, while transparency fosters collaboration.",
+        explanationAr: "الصدق والثبات يحميان السلامة. إخفاء الأشياء قد يعرض السلامة للخطر ويقوض الثقة، بينما الشفافية تعزز التعاون."
       },
       {
         id: "q-L12-035-11",
@@ -8765,8 +8765,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "المشاركة فيها"
         ],
         correctIndex: 1,
-        explanation: "Boundary issues need early, respectful action.",
-        explanationAr: "قضايا الحدود تحتاج تدخلاً مبكراً."
+        explanation: "Boundary issues need early, respectful action. Addressing concerns promptly prevents exploitation and maintains a professional therapeutic environment.",
+        explanationAr: "قضايا الحدود تحتاج تدخلاً مبكراً. معالجة المخاوف بسرعة تمنع الاستغلال وتحافظ على بيئة علاجية مهنية."
       },
       {
         id: "q-L12-035-12",
@@ -8785,8 +8785,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "فنجان شاي بارد"
         ],
         correctIndex: 2,
-        explanation: "Ligature points are high risk.",
-        explanationAr: "نقاط الشنق عالية الخطورة."
+        explanation: "Ligature points are high risk. Immediate action is critical to prevent suicide attempts and ensure patient safety in vulnerable areas.",
+        explanationAr: "نقاط الشنق عالية الخطورة. التدخل الفوري ضروري لمنع محاولات الانتحار وضمان سلامة المرضى في المناطق المعرضة للخطر."
       }
     ]
   },
@@ -8816,8 +8816,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "عظمة"
         ],
         correctIndex: 0,
-        explanation: "Physical complaints are a common presentation of depression.",
-        explanationAr: "الشكاوى الجسدية عرض شائع للاكتئاب."
+        explanation: "Physical complaints are a common presentation of depression. Older adults may somatize emotional distress, masking underlying mood disorders.",
+        explanationAr: "الشكاوى الجسدية عرض شائع للاكتئاب. قد يعبر كبار السن عن الضيق العاطفي من خلال الأعراض الجسدية، مما يخفي الاضطرابات المزاجية."
       },
       {
         id: "q-L12-036-02",
@@ -8836,8 +8836,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "غير قابلة للعلاج"
         ],
         correctIndex: 1,
-        explanation: "There is always a cause to find.",
-        explanationAr: "هناك دائماً سبب يُبحث عنه."
+        explanation: "There is always a cause to find. Confusion in older adults can stem from reversible conditions like infections or medication side effects.",
+        explanationAr: "هناك دائماً سبب يُبحث عنه. قد ينتج الارتباك لدى كبار السن عن حالات قابلة للعلاج مثل الالتهابات أو الآثار الجانبية للأدوية."
       },
       {
         id: "q-L12-036-03",
@@ -8856,8 +8856,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تجنب جميع الأدوية"
         ],
         correctIndex: 2,
-        explanation: "Sensitivity requires cautious titration.",
-        explanationAr: "الحساسية تتطلب معايرة حذرة."
+        explanation: "Sensitivity requires cautious titration. Older adults metabolize drugs differently, increasing risk of adverse effects at standard doses.",
+        explanationAr: "الحساسية تتطلب معايرة حذرة. يختلف استقلاب الأدوية لدى كبار السن، مما يزيد من خطر الآثار الضارة عند الجرعات القياسية."
       },
       {
         id: "q-L12-036-04",
@@ -8876,8 +8876,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "السقوط، الكسور والتشوش"
         ],
         correctIndex: 3,
-        explanation: "They impair balance and cognition.",
-        explanationAr: "تضعف التوازن والإدراك."
+        explanation: "They impair balance and cognition. Sedatives and anticholinergics increase fall risk, which is a leading cause of injury in older adults.",
+        explanationAr: "تضعف التوازن والإدراك. تزيد المهدئات ومضادات الكولين من خطر السقوط، وهو سبب رئيسي للإصابات لدى كبار السن."
       },
       {
         id: "q-L12-036-05",
@@ -8896,8 +8896,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تُجرى مرة واحدة فقط"
         ],
         correctIndex: 0,
-        explanation: "Acute illness distorts results.",
-        explanationAr: "المرض الحاد يشوه النتائج."
+        explanation: "Acute illness distorts results. Cognitive testing during illness may overdiagnose dementia due to temporary impairment from medical conditions.",
+        explanationAr: "المرض الحاد يشوه النتائج. قد يؤدي اختبار الإدراك أثناء المرض إلى تشخيص خاطئ للخرف بسبب الضعف المؤقت الناتج عن الحالات الطبية."
       },
       {
         id: "q-L12-036-06",
@@ -8916,8 +8916,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "النساء في منتصف العمر"
         ],
         correctIndex: 1,
-        explanation: "Lethal methods and isolation contribute.",
-        explanationAr: "الوسائل الفتاكة والعزلة تسهم."
+        explanation: "Lethal methods and isolation contribute. Older men often use more fatal means and may have fewer social supports, increasing suicide risk.",
+        explanationAr: "الوسائل الفتاكة والعزلة تسهم. غالباً ما يستخدم الرجال كبار السن وسائل أكثر فتكاً وقد يفتقرون إلى الدعم الاجتماعي، مما يزيد من خطر الانتحار."
       },
       {
         id: "q-L12-036-07",
@@ -8936,8 +8936,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تحسن الذاكرة"
         ],
         correctIndex: 2,
-        explanation: "Use only when necessary and briefly.",
-        explanationAr: "تُستخدم عند اللزوم ولفترة قصيرة."
+        explanation: "Use only when necessary and briefly. Antipsychotics increase stroke and mortality risk in dementia.",
+        explanationAr: "تُستخدم عند اللزوم ولفترة قصيرة. مضادات الذهان تزيد خطر السكتة والوفاة في الخرف."
       },
       {
         id: "q-L12-036-08",
@@ -8956,8 +8956,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "دعم القرارات التي لا يزال الشخص قادراً على اتخاذها"
         ],
         correctIndex: 3,
-        explanation: "Autonomy is preserved where possible.",
-        explanationAr: "تُحفظ الاستقلالية حيث يمكن."
+        explanation: "Autonomy is preserved where possible. Excluding or deciding for them disempowers and increases distress.",
+        explanationAr: "تُحفظ الاستقلالية حيث يمكن. الاستبعاد أو اتخاذ القرار نيابة عنهم يسبب العجز ويزيد الضيق."
       },
       {
         id: "q-L12-036-09",
@@ -8976,8 +8976,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "شهية أفضل"
         ],
         correctIndex: 0,
-        explanation: "Behaviour often signals pain.",
-        explanationAr: "السلوك يعبر عن الألم غالباً."
+        explanation: "Behaviour often signals pain. Untreated pain can manifest as aggression, resistance, or withdrawal.",
+        explanationAr: "السلوك يعبر عن الألم غالباً. الألم غير المعالج قد يظهر كعدوانية أو مقاومة أو انسحاب."
       },
       {
         id: "q-L12-036-10",
@@ -8996,8 +8996,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الطمأنة والمغادرة"
         ],
         correctIndex: 1,
-        explanation: "Age does not lower the duty to assess risk.",
-        explanationAr: "العمر لا يقلل واجب تقييم الخطر."
+        explanation: "Age does not lower the duty to assess risk. Direct questioning and escalation are critical for safety.",
+        explanationAr: "العمر لا يقلل واجب تقييم الخطر. السؤال المباشر والتصعيد ضروريان للسلامة."
       },
       {
         id: "q-L12-036-11",
@@ -9016,8 +9016,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تجاهل حالات السقوط"
         ],
         correctIndex: 2,
-        explanation: "Medication review prevents further falls.",
-        explanationAr: "مراجعة الأدوية تمنع السقوط."
+        explanation: "Medication review prevents further falls. Polypharmacy increases sedation and fall-related injuries.",
+        explanationAr: "مراجعة الأدوية تمنع السقوط. تعدد الأدوية يزيد التخدير وإصابات السقوط."
       },
       {
         id: "q-L12-036-12",
@@ -9036,8 +9036,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "استكشاف الراحة، خدمات الدعم ومراجعة خطة الرعاية"
         ],
         correctIndex: 3,
-        explanation: "Carer support prevents crisis.",
-        explanationAr: "دعم مقدم الرعاية يمنع الأزمة."
+        explanation: "Carer support prevents crisis. Ignoring burnout risks placement and harms patient well-being.",
+        explanationAr: "دعم مقدم الرعاية يمنع الأزمة. تجاهل الإرهاق يهدد بالإيداع ويضر برفاهية المريض."
       }
     ]
   },
@@ -9067,8 +9067,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تشخيص واحد"
         ],
         correctIndex: 1,
-        explanation: "A mental illness and a substance use disorder coexist.",
-        explanationAr: "المرض النفسي واضطراب التعاطي موجودان معاً."
+        explanation: "A mental illness and a substance use disorder coexist. Dual diagnosis requires integrated care to address both.",
+        explanationAr: "المرض النفسي واضطراب التعاطي موجودان معاً. يتطلب التشخيص المزدوج رعاية متكاملة لمعالجة كليهما."
       },
       {
         id: "q-L12-037-02",
@@ -9087,8 +9087,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الكالسيوم"
         ],
         correctIndex: 2,
-        explanation: "Cannabis raises relapse risk.",
-        explanationAr: "القنب يرفع خطر الانتكاس."
+        explanation: "Cannabis raises relapse risk. It can trigger psychotic symptoms or worsen existing ones, especially in vulnerable individuals.",
+        explanationAr: "القنب يرفع خطر الانتكاس. يمكن أن يسبب أعراض ذهانية أو يفاقمها، خاصة لدى الأشخاص المعرضين لذلك."
       },
       {
         id: "q-L12-037-03",
@@ -9107,8 +9107,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "فريق واحد يعالج الحالتين معاً"
         ],
         correctIndex: 3,
-        explanation: "Neither condition is excluded from treatment.",
-        explanationAr: "لا تُستبعد أي من الحالتين من العلاج."
+        explanation: "Neither condition is excluded from treatment. Integrated treatment improves outcomes by addressing both simultaneously.",
+        explanationAr: "لا تُستبعد أي من الحالتين من العلاج. يحسن العلاج المتكامل النتائج من خلال معالجة كلتا الحالتين معاً."
       },
       {
         id: "q-L12-037-04",
@@ -9127,8 +9127,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التخريج"
         ],
         correctIndex: 0,
-        explanation: "It explores the person's own reasons for change.",
-        explanationAr: "يستكشف أسباب الشخص نفسه للتغيير."
+        explanation: "It explores the person's own reasons for change. Motivational interviewing builds trust and empowers individuals to seek recovery.",
+        explanationAr: "يستكشف أسباب الشخص نفسه للتغيير. المقابلة التحفيزية تبني الثقة وتمكن الأفراد من السعي للتعافي."
       },
       {
         id: "q-L12-037-05",
@@ -9147,8 +9147,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "لا شيء يتغير"
         ],
         correctIndex: 1,
-        explanation: "Tolerance loss makes the old dose dangerous.",
-        explanationAr: "فقد التحمل يجعل الجرعة القديمة خطيرة."
+        explanation: "Tolerance loss makes the old dose dangerous. Abstinence reduces tolerance, increasing overdose risk if relapse occurs.",
+        explanationAr: "فقد التحمل يجعل الجرعة القديمة خطيرة. يقلل الامتناع من التحمل، مما يزيد من خطر الجرعة الزائدة إذا حدثت انتكاسة."
       },
       {
         id: "q-L12-037-06",
@@ -9167,8 +9167,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "مضاد الحموضة"
         ],
         correctIndex: 2,
-        explanation: "It causes a severe reaction.",
-        explanationAr: "يسبب تفاعلاً شديداً."
+        explanation: "It causes a severe reaction. Disulfiram requires supervision due to its interaction with alcohol, which can be life-threatening.",
+        explanationAr: "يسبب تفاعلاً شديداً. يتطلب الديسفلفرام إشرافاً بسبب تفاعله مع الكحول، مما قد يهدد الحياة."
       },
       {
         id: "q-L12-037-07",
@@ -9187,8 +9187,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "آثار المواد يمكن أن تحاكه ويجب إعادة تقييمه بعد الامتناع"
         ],
         correctIndex: 3,
-        explanation: "Reassessment improves accuracy.",
-        explanationAr: "إعادة التقييم تحسن الدقة."
+        explanation: "Reassessment improves accuracy. Substance-induced psychosis may resolve with abstinence, avoiding misdiagnosis.",
+        explanationAr: "إعادة التقييم تحسن الدقة. الذهان الناتج عن المواد قد يزول مع الامتناع، مما يتجنب التشخيص الخاطئ."
       },
       {
         id: "q-L12-037-08",
@@ -9207,8 +9207,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الإكزيما"
         ],
         correctIndex: 0,
-        explanation: "The risks of both conditions compound each other.",
-        explanationAr: "مخاطر الحالتين تتضاعف إحداها بالأخرى."
+        explanation: "The risks of both conditions compound each other. Dual diagnosis increases vulnerability to severe outcomes.",
+        explanationAr: "مخاطر الحالتين تتضاعف إحداها بالأخرى. التشخيص المزدوج يزيد من التعرض لنتائج خطيرة."
       },
       {
         id: "q-L12-037-09",
@@ -9227,8 +9227,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "أبداً"
         ],
         correctIndex: 1,
-        explanation: "It reverses opioid overdose.",
-        explanationAr: "يعكس جرعة الأفيون الزائدة."
+        explanation: "It reverses opioid overdose. Naloxone is lifesaving in opioid emergencies, not for other substances.",
+        explanationAr: "يعكس جرعة الأفيون الزائدة. النالوكسون منقذ للحياة في حالات الطوارئ الأفيونية، وليس للمواد الأخرى."
       },
       {
         id: "q-L12-037-10",
@@ -9247,8 +9247,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "رفض رؤيته"
         ],
         correctIndex: 2,
-        explanation: "Engagement itself is a core part of the treatment.",
-        explanationAr: "الانخراط نفسه جزء أساسي من العلاج."
+        explanation: "Engagement itself is a core part of the treatment. Non-judgmental re-engagement fosters trust and retention.",
+        explanationAr: "الانخراط نفسه جزء أساسي من العلاج. إعادة الانخراط دون لوم تعزز الثقة والاستمرارية."
       },
       {
         id: "q-L12-037-11",
@@ -9267,8 +9267,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التقييم بحثاً عن الانتكاس والخطر وإعادة بدء العلاج بشكل ترافقي"
         ],
         correctIndex: 3,
-        explanation: "Relapse risk is high and treatable.",
-        explanationAr: "خطر الانتكاس عالٍ وقابل للعلاج."
+        explanation: "Relapse risk is high and treatable. Collaborative intervention reduces harm and supports adherence.",
+        explanationAr: "خطر الانتكاس عالٍ وقابل للعلاج. التدخل التعاوني يقلل الضرر ويدعم الالتزام بالعلاج."
       },
       {
         id: "q-L12-037-12",
@@ -9287,8 +9287,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "قوائم الانتظار"
         ],
         correctIndex: 0,
-        explanation: "One plan and one worker keep care coherent.",
-        explanationAr: "خطة واحدة وعامل واحد يحفظان التماسك."
+        explanation: "One plan and one worker keep care coherent. Fragmented care increases disengagement and risk.",
+        explanationAr: "خطة واحدة وعامل واحد يحفظان التماسك. الرعاية المجزأة تزيد من الانقطاع والمخاطر."
       }
     ]
   },
@@ -9318,8 +9318,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "فقط مع الأدوية"
         ],
         correctIndex: 2,
-        explanation: "Early signs are recognisable.",
-        explanationAr: "العلامات المبكرة يمكن معرفتها."
+        explanation: "Early signs are recognisable. Relapse often starts subtly, allowing early intervention to prevent full crisis.",
+        explanationAr: "العلامات المبكرة يمكن معرفتها. غالبًا ما تبدأ الانتكاسة بشكل خفي، مما يسمح بالتدخل المبكر لمنع الأزمة الكاملة."
       },
       {
         id: "q-L12-038-02",
@@ -9338,8 +9338,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "فقدان النوم والانسحاب من الناس"
         ],
         correctIndex: 3,
-        explanation: "Sleep and social change come early.",
-        explanationAr: "النوم والتغير الاجتماعي يبدآن مبكراً."
+        explanation: "Sleep and social change come early. Sleep loss and withdrawal are key indicators, while weight gain is late or unrelated.",
+        explanationAr: "النوم والتغير الاجتماعي يبدآن مبكراً. فقدان النوم والانعزال مؤشران رئيسيان، بينما زيادة الوزن متأخرة أو غير ذات صلة."
       },
       {
         id: "q-L12-038-03",
@@ -9358,8 +9358,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "بعد الخروج"
         ],
         correctIndex: 0,
-        explanation: "It must reflect the person's own signs.",
-        explanationAr: "يجب أن تعكس علامات الشخص."
+        explanation: "It must reflect the person's own signs. Writing during wellness ensures clarity and personal input, not crisis confusion.",
+        explanationAr: "يجب أن تعكس علامات الشخص. الكتابة أثناء الصحة تضمن الوضوح والإسهام الشخصي، وليس ارتباك الأزمة."
       },
       {
         id: "q-L12-038-04",
@@ -9378,8 +9378,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تجنب المتابعة"
         ],
         correctIndex: 1,
-        explanation: "Meaningful roles sustain recovery.",
-        explanationAr: "الأدوار ذات المعنى تدعم التعافي."
+        explanation: "Meaningful roles sustain recovery. Supported employment or education fosters purpose, unlike isolation which increases risk.",
+        explanationAr: "الأدوار ذات المعنى تدعم التعافي. العمل أو التعليم المدعوم يعزز الهدف، على عكس العزلة التي تزيد الخطر."
       },
       {
         id: "q-L12-038-05",
@@ -9398,8 +9398,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "لا شيء يتغير"
         ],
         correctIndex: 2,
-        explanation: "Transitions need active bridging.",
-        explanationAr: "الانتقالات تحتاج جسراً نشطاً."
+        explanation: "Transitions need active bridging. Sudden loss of structure raises risk, requiring gradual, supported transitions.",
+        explanationAr: "الانتقالات تحتاج جسراً نشطاً. الفقدان المفاجئ للهيكل يرفع الخطر، ويتطلب انتقالات تدريجية ومدعومة."
       },
       {
         id: "q-L12-038-06",
@@ -9418,8 +9418,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الاعمال بنشاط للتواصل معه بدلاً من إغلاق الحالة"
         ],
         correctIndex: 3,
-        explanation: "Active outreach reduces dropout.",
-        explanationAr: "التواصل النشط يقلل التوقف."
+        explanation: "Active outreach reduces dropout. Closing the case or waiting risks disengagement, while active contact maintains connection.",
+        explanationAr: "التواصل النشط يقلل التوقف. إغلاق الملف أو الانتظار يخاطر بالانفصال، بينما التواصل النشط يحافظ على الاتصال."
       },
       {
         id: "q-L12-038-07",
@@ -9438,8 +9438,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "لاشيء عملي"
         ],
         correctIndex: 0,
-        explanation: "Practical arrangements matter.",
-        explanationAr: "الترتيبات العملية مهمة."
+        explanation: "Practical arrangements matter. Including care for dependents and medication safety ensures a holistic crisis plan.",
+        explanationAr: "الترتيبات العملية مهمة. تضمين رعاية المعالين وأمان الأدوية يضمن خطة أزمة شاملة."
       },
       {
         id: "q-L12-038-08",
@@ -9458,8 +9458,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إنه شكلية"
         ],
         correctIndex: 1,
-        explanation: "Review improves the next response.",
-        explanationAr: "المراجعة تحسن الاستجابة التالية."
+        explanation: "Review improves the next response. Identifying failures strengthens the plan, reducing future crisis severity.",
+        explanationAr: "المراجعة تحسن الاستجابة التالية. تحديد الأخطاء يعزز الخطة، ويقلل من شدة الأزمات المستقبلية."
       },
       {
         id: "q-L12-038-09",
@@ -9478,8 +9478,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "يفرضون القواعد"
         ],
         correctIndex: 2,
-        explanation: "Lived experience builds trust.",
-        explanationAr: "الخبرة المعاشة تبني الثقة."
+        explanation: "Lived experience builds trust. Peer support workers offer empathy and hope, enhancing engagement in recovery.",
+        explanationAr: "الخبرة المعاشة تبني الثقة. يقدم أقران الدعم التعاطف والأمل، مما يعزز المشاركة في التعافي."
       },
       {
         id: "q-L12-038-10",
@@ -9498,8 +9498,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "استكشاف السبب، شرح خطر الانتكاس وإشراك الوصف"
         ],
         correctIndex: 3,
-        explanation: "Stopping when well is the commonest cause of relapse.",
-        explanationAr: "الإيقاف عند التحسن أشيع أسباب الانتكاس."
+        explanation: "Stopping when well is the commonest cause of relapse. Abrupt cessation risks withdrawal and psychotic recurrence.",
+        explanationAr: "الإيقاف عند التحسن أشيع أسباب الانتكاس. التوقف المفاجئ يسبب أعراض انسحاب وعودة الذهان."
       },
       {
         id: "q-L12-038-11",
@@ -9518,8 +9518,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إخبارهم بالاتصال بالشرطة فقط"
         ],
         correctIndex: 0,
-        explanation: "Informed families catch relapse earlier.",
-        explanationAr: "الأسرة الواعية تكتشف الانتكاس أبكر."
+        explanation: "Informed families catch relapse earlier. Early detection allows timely intervention, preventing severe episodes.",
+        explanationAr: "الأسرة الواعية تكتشف الانتكاس أبكر. الكشف المبكر يسمح بالتدخل في الوقت المناسب، ويمنع النوبات الشديدة."
       },
       {
         id: "q-L12-038-12",
@@ -9538,8 +9538,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "لا شيء مكتوب"
         ],
         correctIndex: 1,
-        explanation: "Written summaries bridge services.",
-        explanationAr: "الملخصات المكتوبة تجسر الخدمات."
+        explanation: "Written summaries bridge services. Clear documentation ensures continuity, reducing errors in post-discharge care.",
+        explanationAr: "الملخصات المكتوبة تجسر الخدمات. التوثيق الواضح يضمن الاستمرارية، ويقلل الأخطاء في الرعاية بعد الخروج."
       }
     ]
   },
@@ -9569,8 +9569,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "مجرى الهواء، التنفس، الدورة الدموية، الجلوكوز والوعي"
         ],
         correctIndex: 3,
-        explanation: "Physical causes come first.",
-        explanationAr: "الأسباب الجسدية أولاً."
+        explanation: "Physical causes come first. Sudden changes may indicate medical emergencies like stroke or hypoglycaemia.",
+        explanationAr: "الأسباب الجسدية أولاً. التغيرات المفاجئة قد تشير إلى طوارئ طبية مثل السكتة أو نقص السكر."
       },
       {
         id: "q-L12-039-02",
@@ -9589,8 +9589,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "عمر المريض"
         ],
         correctIndex: 0,
-        explanation: "Threat to life always comes before other priorities.",
-        explanationAr: "تهديد الحياة يسبق كل أولوية أخرى."
+        explanation: "Threat to life always comes before other priorities. Staff convenience or admission order can delay critical care.",
+        explanationAr: "تهديد الحياة يسبق كل أولوية أخرى. راحة الموظفين أو ترتيب الدخول قد يؤخر الرعاية الحرجة."
       },
       {
         id: "q-L12-039-03",
@@ -9609,8 +9609,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تتجنب الحقائق"
         ],
         correctIndex: 1,
-        explanation: "Clear records ensure continuity.",
-        explanationAr: "السجلات الواضحة تحفظ الاستمرارية."
+        explanation: "Clear records ensure continuity. Ambiguous notes risk misinterpretation and unsafe care transitions.",
+        explanationAr: "السجلات الواضحة تحفظ الاستمرارية. الملاحظات الغامضة تخاطر بسوء الفهم وانتقال الرعاية غير الآمن."
       },
       {
         id: "q-L12-039-04",
@@ -9629,8 +9629,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الحزن"
         ],
         correctIndex: 2,
-        explanation: "Low glucose and hypoxia both mimic agitation.",
-        explanationAr: "نقص السكر ونقص الأكسجة يحاكيان الهياج."
+        explanation: "Low glucose and hypoxia both mimic agitation. Missing these risks misdiagnosis and delayed treatment.",
+        explanationAr: "نقص السكر ونقص الأكسجة يحاكيان الهياج. تفويتهما يخاطر بتشخيص خاطئ وتأخير العلاج."
       },
       {
         id: "q-L12-039-05",
@@ -9649,8 +9649,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الخطر الجسدي، خطر الانتحار، الانسحاب، ثم خطة أطول مدى"
         ],
         correctIndex: 3,
-        explanation: "Immediate threats come first.",
-        explanationAr: "التهديدات الفورية أولاً."
+        explanation: "Immediate threats come first. Addressing long-term plans before acute risks compromises patient safety.",
+        explanationAr: "التهديدات الفورية أولاً. معالجة الخطط طويلة المدى قبل المخاطر الحادة يهدد سلامة المريض."
       },
       {
         id: "q-L12-039-06",
@@ -9669,8 +9669,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "المغادرة"
         ],
         correctIndex: 0,
-        explanation: "Escalation shares the decision.",
-        explanationAr: "رفع الأمر يشارك القرار."
+        explanation: "Escalation shares the decision. Silent choices or ignoring patients can lead to unsafe care prioritization.",
+        explanationAr: "رفع الأمر يشارك القرار. الاختيارات الصامتة أو تجاهل المرضى قد يؤدي إلى أولويات رعاية غير آمنة."
       },
       {
         id: "q-L12-039-07",
@@ -9689,8 +9689,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "واضح دائماً"
         ],
         correctIndex: 1,
-        explanation: "Reason first, label later.",
-        explanationAr: "فكر أولاً وسمِّ لاحقاً."
+        explanation: "Reason first, label later. Diagnoses guide treatment but premature labels can misdirect care.",
+        explanationAr: "فكر أولاً وسمِّ لاحقاً. التشخيصات توجه العلاج ولكن التسميات المبكرة قد تضلل الرعاية."
       },
       {
         id: "q-L12-039-08",
@@ -9709,8 +9709,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التشخيص فقط"
         ],
         correctIndex: 2,
-        explanation: "Risk and plan guide the next shift.",
-        explanationAr: "الخطر والخطة يوجهان الوردية التالية."
+        explanation: "Risk and plan guide the next shift. Omitting these risks unsafe care and confusion.",
+        explanationAr: "الخطر والخطة يوجهان الوردية التالية. إغفالهما يعرض الرعاية للخطر والارتباك."
       },
       {
         id: "q-L12-039-09",
@@ -9729,8 +9729,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "السلوك الملاحظ مع الوقت والسياق"
         ],
         correctIndex: 3,
-        explanation: "Objective description is required.",
-        explanationAr: "الوصف الموضوعي مطلوب."
+        explanation: "Objective description is required. Subjective language distorts facts and harms credibility.",
+        explanationAr: "الوصف الموضوعي مطلوب. اللغة الذاتية تشوه الحقائق وتضر بالمصداقية."
       },
       {
         id: "q-L12-039-10",
@@ -9749,8 +9749,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "افتراض تفاقم الاكتئاب"
         ],
         correctIndex: 0,
-        explanation: "Acute change suggests a physical cause.",
-        explanationAr: "التغير الحاد يوحي بسبب جسدي."
+        explanation: "Acute change suggests a physical cause. Missing delirium or withdrawal risks severe harm.",
+        explanationAr: "التغير الحاد يوحي بسبب جسدي. تجاهل الهذيان أو الانسحاب يعرض لضرر شديد."
       },
       {
         id: "q-L12-039-11",
@@ -9769,8 +9769,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تجاهل السؤال"
         ],
         correctIndex: 1,
-        explanation: "Explaining reasoning builds the team.",
-        explanationAr: "شرح التفكير يبني الفريق."
+        explanation: "Explaining reasoning builds the team. Dismissing questions stifles growth and collaboration.",
+        explanationAr: "شرح التفكير يبني الفريق. تجاهل الأسئلة يحد من النمو والتعاون."
       },
       {
         id: "q-L12-039-12",
@@ -9789,8 +9789,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "هل أنهيت الأوراق؟"
         ],
         correctIndex: 2,
-        explanation: "Examining assumptions improves practice.",
-        explanationAr: "فحص الافتراضات يحسن الممارسة."
+        explanation: "Examining assumptions improves practice. Blaming others or focusing on speed hinders learning.",
+        explanationAr: "فحص الافتراضات يحسن الممارسة. إلقاء اللوم أو التركيز على السرعة يعيق التعلم."
       }
     ]
   },
@@ -9820,8 +9820,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تاريخ الطب النفسي"
         ],
         correctIndex: 0,
-        explanation: "Judgement under priority is tested.",
-        explanationAr: "الحكم في الأولويات يُختبر."
+        explanation: "Judgement under priority is tested. Prioritizing actions ensures timely, effective care in clinical scenarios.",
+        explanationAr: "الحكم في الأولويات يُختبر. تحديد الأولويات يضمن رعاية فعالة وفي الوقت المناسب في السيناريوهات السريرية."
       },
       {
         id: "q-L12-040-02",
@@ -9840,8 +9840,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الوعد بالسرية"
         ],
         correctIndex: 1,
-        explanation: "Protecting safety comes before anything else.",
-        explanationAr: "حماية السلامة تسبق أي شيء آخر."
+        explanation: "Protecting safety comes before anything else. Reassurance alone may neglect immediate risks, compromising safety.",
+        explanationAr: "حماية السلامة تسبق أي شيء آخر. الاطمئنان وحده قد يهمل المخاطر الفورية، مما يعرض السلامة للخطر."
       },
       {
         id: "q-L12-040-03",
@@ -9860,8 +9860,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "شهر واحد"
         ],
         correctIndex: 2,
-        explanation: "This window needs precautions.",
-        explanationAr: "هذه الفترة تحتاج احتياطات."
+        explanation: "This window needs precautions. This window needs close monitoring and seizure precautions.",
+        explanationAr: "هذه الفترة تحتاج احتياطات. هذه الفترة تحتاج مراقبة دقيقة واحتياطات اختلاج."
       },
       {
         id: "q-L12-040-04",
@@ -9880,8 +9880,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "متلازمة الذهان الخبيثة"
         ],
         correctIndex: 3,
-        explanation: "It follows antipsychotics.",
-        explanationAr: "تحدث بعد مضادات الذهان."
+        explanation: "It follows antipsychotics. Clonus and hyperreflexia point more to serotonin syndrome.",
+        explanationAr: "تحدث بعد مضادات الذهان. الرجفان العضلي وفرط المنعكسات يشيران أكثر إلى متلازمة السيروتونين."
       },
       {
         id: "q-L12-040-05",
@@ -9900,8 +9900,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تساقط الشعر"
         ],
         correctIndex: 0,
-        explanation: "Neuromuscular excitability is typical.",
-        explanationAr: "الاستثارة العصبية العضلية نموذجية."
+        explanation: "Neuromuscular excitability is typical. Rigidity without clonus suggests neuroleptic malignant syndrome, not serotonin syndrome.",
+        explanationAr: "الاستثارة العصبية العضلية نموذجية. التصلب دون رجفان عضلي يشير إلى المتلازمة الخبيثة لمضادات الذهان، وليس متلازمة السيروتونين."
       },
       {
         id: "q-L12-040-06",
@@ -9920,8 +9920,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "دائم"
         ],
         correctIndex: 1,
-        explanation: "Capacity is assessed separately for each decision.",
-        explanationAr: "تُقيّم الأهلية بشكل منفصل لكل قرار."
+        explanation: "Capacity is assessed separately for each decision. Diagnosis alone doesn’t determine capacity, which is context-specific.",
+        explanationAr: "تُقيّم الأهلية بشكل منفصل لكل قرار. التشخيص وحده لا يحدد الأهلية، فهي مرتبطة بالسياق."
       },
       {
         id: "q-L12-040-07",
@@ -9940,8 +9940,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "سالبوتامول"
         ],
         correctIndex: 2,
-        explanation: "Clozapine carries a risk of agranulocytosis.",
-        explanationAr: "كلوزابين يحمل خطر نقص المحببات."
+        explanation: "Clozapine carries a risk of agranulocytosis. Regular monitoring is essential to detect early and prevent severe neutropenia.",
+        explanationAr: "كلوزابين يحمل خطر نقص المحببات. المراقبة المنتظمة ضرورية للكشف المبكر ومنع نقص العدلات الشديد."
       },
       {
         id: "q-L12-040-08",
@@ -9960,8 +9960,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "الفوسفات، البوتاسيوم والمغنيسيوم"
         ],
         correctIndex: 3,
-        explanation: "Electrolytes fall quickly.",
-        explanationAr: "الشوارد تهبط سريعاً."
+        explanation: "Electrolytes fall quickly. Monitoring phosphate, potassium, and magnesium prevents refeeding syndrome complications like cardiac arrest.",
+        explanationAr: "الشوارد تهبط سريعاً. مراقبة الفوسفات والبوتاسيوم والمغنيسيوم تمنع مضاعفات متلازمة إعادة التغذية مثل السكتة القلبية."
       },
       {
         id: "q-L12-040-09",
@@ -9980,8 +9980,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "تشخيص جديد"
         ],
         correctIndex: 0,
-        explanation: "Practical safety at transition.",
-        explanationAr: "سلامة عملية عند الانتقال."
+        explanation: "Practical safety at transition. Confirming follow-up, medication, and emergency contacts ensures continuity and reduces relapse risk.",
+        explanationAr: "سلامة عملية عند الانتقال. تأكيد المتابعة والدواء وجهات الاتصال الطارئة يضمن الاستمرارية ويقلل خطر الانتكاس."
       },
       {
         id: "q-L12-040-10",
@@ -10000,8 +10000,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "إخفاء ملابسه"
         ],
         correctIndex: 1,
-        explanation: "Capacity and legal process guide action.",
-        explanationAr: "الأهلية والعملية القانونية توجهان العمل."
+        explanation: "Capacity and legal process guide action. Balancing autonomy with safety ensures patient rights while managing mania-related risks.",
+        explanationAr: "الأهلية والعملية القانونية توجهان العمل. تحقيق التوازن بين الاستقلالية والسلامة يضمن حقوق المريض مع إدارة مخاطر الهوس."
       },
       {
         id: "q-L12-040-11",
@@ -10020,8 +10020,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "اختر أي خيار"
         ],
         correctIndex: 2,
-        explanation: "First signals the most immediate safe action.",
-        explanationAr: "أولاً تشير إلى الإجراء الآمن الأكثر فورية."
+        explanation: "First signals the most immediate safe action. Prioritizing urgent safety needs over long-term plans prevents harm in critical situations.",
+        explanationAr: "أولاً تشير إلى الإجراء الآمن الأكثر فورية. إعطاء الأولوية للاحتياجات العاجلة يمنع الضرر في الحالات الحرجة."
       },
       {
         id: "q-L12-040-12",
@@ -10040,8 +10040,8 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "التصلب بدون رمع عضلي (clonus)"
         ],
         correctIndex: 3,
-        explanation: "Reflection sustains safe practice.",
-        explanationAr: "التأمل يحفظ الممارسة الآمنة."
+        explanation: "Reflection sustains safe practice. Regular debriefing and supervision help nurses process stress, maintain objectivity, and improve decision-making.",
+        explanationAr: "التأمل يحفظ الممارسة الآمنة. التقييم المنتظم والإشراف يساعدان الممرضين على معالجة الضغوط والحفاظ على الموضوعية وتحسين اتخاذ القرار."
       }
     ]
   }

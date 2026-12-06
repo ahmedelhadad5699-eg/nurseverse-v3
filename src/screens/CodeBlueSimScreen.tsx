@@ -11,11 +11,16 @@
  * Honest labelling: educational simulation only — not VR/AR, not a
  * certification, not clinically approved. The vrSimulation flag
  * stays off; this screen is gated by codeBlueSimulation.
+ *
+ * This route also hosts the second playable scenario (Sepsis,
+ * SepsisSimScreen panel) behind a scenario picker — deliberately
+ * no new route, so navigation structure is unchanged. Completed
+ * runs of both scenarios are recorded once into learner progress.
  * Reduced motion: the ECG trace freezes (values and clock still
  * update — they are content, not decoration).
  */
 
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
 import PageShell from '../ui/PageShell';
@@ -41,6 +46,9 @@ import {
   type SimState,
 } from '../simulation';
 import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
+import { isFeatureEnabled } from '../config/featureFlags';
+import { useProgressOptional } from '../state/ProgressContext';
+import SepsisSimPanel from './SepsisSimScreen';
 
 /** Simulation-seconds per real second. Labelled on screen. */
 const SIM_SPEED = 3;
@@ -69,7 +77,68 @@ const RHYTHM_LABEL: Record<string, { en: string; ar: string }> = {
 };
 
 export default function CodeBlueSimScreen({ navigation }: { navigation?: Nav }) {
+  const sepsisEnabled = isFeatureEnabled('sepsisSimulation');
+  const [scenario, setScenario] = useState<'code-blue' | 'sepsis'>('code-blue');
+  const active = sepsisEnabled ? scenario : 'code-blue';
+  return (
+    <PageShell
+      title={active === 'sepsis' ? 'Sepsis Simulation' : 'Code Blue Simulation'}
+      subtitle={
+        active === 'sepsis'
+          ? 'First-hour sepsis bundle scenario — recognise, escalate, oxygen, cultures + lactate, antibiotics, fluids, reassess.'
+          : 'Timed adult cardiac-arrest scenario — recognise, call, compress, shock VF, epinephrine, reversible causes.'
+      }
+      navigation={navigation}
+      current="CodeBlueSim"
+      back
+    >
+      {sepsisEnabled ? (
+        <View style={styles.pickerBlock}>
+          <View style={styles.pickerRow}>
+            <Pressable
+              onPress={() => setScenario('code-blue')}
+              accessibilityRole="button"
+              accessibilityLabel="Code Blue scenario"
+              accessibilityState={{ selected: active === 'code-blue' }}
+              style={[styles.pickerChip, active === 'code-blue' && styles.pickerChipActive]}
+            >
+              <Text style={[styles.pickerEn, active === 'code-blue' && styles.pickerEnActive]}>
+                Code Blue
+              </Text>
+              <Text style={styles.pickerAr}>توقف القلب</Text>
+            </Pressable>
+            <Pressable
+              onPress={() => setScenario('sepsis')}
+              accessibilityRole="button"
+              accessibilityLabel="Sepsis scenario"
+              accessibilityState={{ selected: active === 'sepsis' }}
+              style={[styles.pickerChip, active === 'sepsis' && styles.pickerChipActive]}
+            >
+              <Text style={[styles.pickerEn, active === 'sepsis' && styles.pickerEnActive]}>
+                Sepsis
+              </Text>
+              <Text style={styles.pickerAr}>الإنتان</Text>
+            </Pressable>
+          </View>
+          <Text style={styles.pickerNote}>
+            Switching scenario restarts the current run.
+          </Text>
+          <Text style={sharedStyles.arabicText}>التبديل بين السيناريوهات يعيد بدء المحاولة الحالية.</Text>
+        </View>
+      ) : null}
+      {active === 'sepsis' ? (
+        <SepsisSimPanel navigation={navigation} />
+      ) : (
+        <CodeBlueScenario navigation={navigation} />
+      )}
+    </PageShell>
+  );
+}
+
+function CodeBlueScenario({ navigation }: { navigation?: Nav }) {
   const reducedMotion = useReducedMotion();
+  const { simulationProgress, recordSimulationResult } = useProgressOptional();
+  const recordedRef = useRef(false);
   const [state, setState] = useState<SimState>(() => createScenario());
   const [started, setStarted] = useState(false);
   const [paused, setPaused] = useState(false);
@@ -101,6 +170,20 @@ export default function CodeBlueSimScreen({ navigation }: { navigation?: Nav }) 
     [],
   );
 
+  // Record the completed run into learner progress exactly once.
+  useEffect(() => {
+    if (!score || recordedRef.current) return;
+    recordedRef.current = true;
+    recordSimulationResult({
+      scenarioId: 'code-blue',
+      score: score.total,
+      maxScore: score.maxTotal,
+      outcome: score.outcome,
+      completedAtISO: new Date().toISOString(),
+      durationSeconds: Math.round(state.t),
+    });
+  }, [score, recordSimulationResult, state.t]);
+
   const act = (action: ActionId, causeId?: string) => {
     if (action === 'checkCauses' && causeId === undefined) {
       setCausesOpen((open) => !open);
@@ -111,6 +194,7 @@ export default function CodeBlueSimScreen({ navigation }: { navigation?: Nav }) 
   };
 
   const restart = () => {
+    recordedRef.current = false;
     setState(createScenario());
     setStarted(false);
     setPaused(false);
@@ -121,14 +205,9 @@ export default function CodeBlueSimScreen({ navigation }: { navigation?: Nav }) 
   const vitals = state.vitals;
   const checkIn = Math.ceil(secondsToRhythmCheck(state));
 
+  const saved = simulationProgress['code-blue'];
   return (
-    <PageShell
-      title="Code Blue Simulation"
-      subtitle="Timed adult cardiac-arrest scenario — recognise, call, compress, shock VF, epinephrine, reversible causes."
-      navigation={navigation}
-      current="CodeBlueSim"
-      back
-    >
+    <>
       <View style={[sharedStyles.card, styles.disclaimer]}>
         <Text style={styles.disclaimerEn}>{SIM_DISCLAIMER.en}</Text>
         <Text style={sharedStyles.arabicText}>{SIM_DISCLAIMER.ar}</Text>
@@ -310,6 +389,16 @@ export default function CodeBlueSimScreen({ navigation }: { navigation?: Nav }) 
           <Text style={styles.scoreBig}>
             {score.total} / {score.maxTotal}
           </Text>
+          {saved ? (
+            <>
+              <Text style={styles.savedLine}>
+                {`Saved to your learner progress on this device · attempts ${saved.attempts} · best ${saved.bestScore}/${saved.bestMaxScore}`}
+              </Text>
+              <Text style={sharedStyles.arabicText}>
+                {`حُفظ في تقدمك على هذا الجهاز · المحاولات ${saved.attempts} · الأفضل ${saved.bestScore}/${saved.bestMaxScore}`}
+              </Text>
+            </>
+          ) : null}
           {score.decisions.map((decision) => (
             <View key={decision.id} style={styles.decisionRow}>
               <View style={styles.decisionText}>
@@ -364,7 +453,7 @@ export default function CodeBlueSimScreen({ navigation }: { navigation?: Nav }) 
           </Pressable>
         </View>
       ) : null}
-    </PageShell>
+    </>
   );
 }
 
@@ -379,6 +468,23 @@ function VitalTile({ label, value, unit }: { label: string; value: string; unit:
 }
 
 const styles = StyleSheet.create({
+  pickerBlock: { marginBottom: SPACING.sm },
+  pickerRow: { flexDirection: 'row', gap: SPACING.sm },
+  pickerChip: {
+    flex: 1,
+    backgroundColor: COLORS.surface,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    borderRadius: RADIUS.lg,
+    padding: SPACING.md,
+    alignItems: 'center',
+  },
+  pickerChipActive: { backgroundColor: COLORS.cyanDim, borderColor: COLORS.cyan },
+  pickerEn: { color: COLORS.muted, fontSize: FONT_SIZE.md, fontWeight: '800' },
+  pickerEnActive: { color: COLORS.cyan },
+  pickerAr: { color: COLORS.muted, fontSize: FONT_SIZE.sm },
+  pickerNote: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, marginTop: SPACING.sm },
+  savedLine: { color: COLORS.cyanSoft, fontSize: FONT_SIZE.sm, fontWeight: '700', lineHeight: 20 },
   block: { marginTop: SPACING.md },
   disclaimer: { borderColor: COLORS.warning },
   disclaimerEn: { color: COLORS.warning, fontSize: FONT_SIZE.sm, lineHeight: 20, fontWeight: '700' },

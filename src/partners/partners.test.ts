@@ -33,7 +33,12 @@ import {
 
 const ARABIC = /[؀-ۿ]/;
 const NOW = new Date('2026-12-06T12:00:00Z');
-const ALL_ON: PartnerFlags = { b2bSponsorship: true, jobsBoard: true, insuranceLegal: true };
+const ALL_ON: PartnerFlags = {
+  b2bSponsorship: true,
+  jobsBoard: true,
+  insuranceLegal: true,
+  liveWorkshops: true,
+};
 
 const verifiedRecruiter: LicensedPartner = {
   id: 'partner-test-recruiter',
@@ -113,6 +118,7 @@ describe('shipped state: honest and closed', () => {
       b2bSponsorship: false,
       jobsBoard: false,
       insuranceLegal: false,
+      liveWorkshops: false,
     });
   });
 
@@ -180,18 +186,19 @@ describe('licensed-partner gate', () => {
 });
 
 describe('program information copy', () => {
-  it('covers goals 9, 14 and 11 in English with Arabic underneath', () => {
+  it('covers goals 9, 14, 11 and 13 in English with Arabic underneath', () => {
     expect(PARTNER_PROGRAMS.map((p) => p.id)).toEqual([
       'b2b-sponsorship',
       'jobs-board',
       'insurance-legal',
+      'live-workshops',
     ]);
     for (const program of PARTNER_PROGRAMS) {
       for (const arabic of [program.titleAr, program.whatAr, program.whoPaysAr, program.gateAr]) {
         expect(arabic).toMatch(ARABIC);
       }
       expect(program.whoPaysEn.length).toBeGreaterThan(40);
-      expect(program.gateEn).toMatch(/licensed|no sponsor/i);
+      expect(program.gateEn).toMatch(/licensed|verified|no sponsor/i);
     }
   });
 

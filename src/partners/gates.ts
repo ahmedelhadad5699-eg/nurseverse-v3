@@ -1,7 +1,8 @@
 /**
  * NurseVerse V3 — licensed-partner gate logic (Phase 5 foundations).
  *
- * An item (sponsor placement, job posting, insurance/legal info) may
+ * An item (sponsor placement, job posting, insurance/legal info,
+ * live workshop) may
  * render ONLY when all of these hold:
  *   1. the program's feature flag is on,
  *   2. its partnerId resolves to a LicensedPartner for that program
@@ -18,6 +19,7 @@ import type {
   InsuranceLegalInfo,
   JobPosting,
   LicensedPartner,
+  LiveWorkshop,
   PartnerProgramId,
   SponsorPlacement,
 } from './types';
@@ -29,19 +31,29 @@ export interface PartnerFlags {
   b2bSponsorship: boolean;
   jobsBoard: boolean;
   insuranceLegal: boolean;
+  liveWorkshops: boolean;
 }
 
 export const SHIPPED_PARTNER_FLAGS: PartnerFlags = {
   b2bSponsorship: FEATURE_FLAGS.b2bSponsorship,
   jobsBoard: FEATURE_FLAGS.jobsBoard,
   insuranceLegal: FEATURE_FLAGS.insuranceLegal,
+  liveWorkshops: FEATURE_FLAGS.liveWorkshops,
 };
 
 const FLAG_FOR_PROGRAM: Record<PartnerProgramId, keyof PartnerFlags> = {
   'b2b-sponsorship': 'b2bSponsorship',
   'jobs-board': 'jobsBoard',
   'insurance-legal': 'insuranceLegal',
+  'live-workshops': 'liveWorkshops',
 };
+
+/**
+ * No live workshops exist. Add entries only for a verified hospital /
+ * training partner with a real venue, instructor and date, plus
+ * owner approval — never invented workshops, dates or prices.
+ */
+export const WORKSHOP_REGISTRY: LiveWorkshop[] = [];
 
 export function isLicensedPartner(
   partnerId: string,
@@ -155,4 +167,51 @@ export function renderableInsuranceLegalInfo(
   registry: LicensedPartner[] = PARTNER_REGISTRY,
 ): InsuranceLegalInfo[] {
   return infos.filter((info) => canRenderInsuranceLegalInfo(info, flags, registry));
+}
+
+export function canRenderLiveWorkshop(
+  workshop: LiveWorkshop,
+  flags: PartnerFlags = SHIPPED_PARTNER_FLAGS,
+  registry: LicensedPartner[] = PARTNER_REGISTRY,
+  now: Date = new Date(),
+): boolean {
+  const starts = Date.parse(workshop.startsAt);
+  const ends = Date.parse(workshop.endsAt);
+  if (Number.isNaN(starts) || Number.isNaN(ends)) return false;
+  // CPD hours may only be claimed with a named accrediting body
+  // (runtime belt-and-braces behind the discriminated-union type).
+  const accreditationOk =
+    workshop.accreditation.status === 'not-accredited' ||
+    (workshop.accreditation.accreditingBody.trim().length > 0 &&
+      Number.isFinite(workshop.accreditation.cpdHours) &&
+      workshop.accreditation.cpdHours > 0);
+  return (
+    flags.liveWorkshops &&
+    workshop.status === 'published' &&
+    // Only future sessions render; a past date is never bookable.
+    starts > now.getTime() &&
+    ends > starts &&
+    workshop.titleEn.trim().length > 0 &&
+    workshop.titleAr.trim().length > 0 &&
+    workshop.summaryEn.trim().length > 0 &&
+    workshop.summaryAr.trim().length > 0 &&
+    workshop.jurisdiction.trim().length > 0 &&
+    (workshop.deliveryMode === 'live-online' ||
+      (workshop.venueCity ?? '').trim().length > 0) &&
+    (workshop.capacity === undefined ||
+      (Number.isInteger(workshop.capacity) && workshop.capacity > 0)) &&
+    (workshop.registrationUrl === undefined ||
+      workshop.registrationUrl.startsWith('https://')) &&
+    accreditationOk &&
+    isLicensedPartner(workshop.partnerId, 'live-workshops', registry)
+  );
+}
+
+export function renderableLiveWorkshops(
+  workshops: LiveWorkshop[] = WORKSHOP_REGISTRY,
+  flags: PartnerFlags = SHIPPED_PARTNER_FLAGS,
+  registry: LicensedPartner[] = PARTNER_REGISTRY,
+  now: Date = new Date(),
+): LiveWorkshop[] {
+  return workshops.filter((w) => canRenderLiveWorkshop(w, flags, registry, now));
 }

@@ -15,7 +15,12 @@ import type { ExpressionOfInterest, PartnerProgramId } from './types';
 
 export const EOI_STORAGE_KEY = '@nurseverse/partners/eoi/v1';
 
-const PROGRAMS: PartnerProgramId[] = ['b2b-sponsorship', 'jobs-board', 'insurance-legal'];
+const PROGRAMS: PartnerProgramId[] = [
+  'b2b-sponsorship',
+  'jobs-board',
+  'insurance-legal',
+  'live-workshops',
+];
 
 export interface ExpressionOfInterestInput {
   program: PartnerProgramId | '';

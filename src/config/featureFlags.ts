@@ -68,6 +68,24 @@ export const FEATURE_FLAGS = {
    * not a certification, not clinically approved.
    */
   codeBlueSimulation: true,
+  /**
+   * Sepsis recognition 2D simulation (goal 10 foundation). ON: a
+   * fully playable first-hour bundle scenario (src/simulation/
+   * sepsisEngine.ts + SepsisSimScreen panel inside the existing
+   * CodeBlueSim route — no navigation change) with simulated
+   * vitals, scoring, debrief links to real lessons, and results
+   * recorded into learner progress. Honestly labelled educational
+   * only — not VR, not a certification, not clinically approved,
+   * no drug doses modelled.
+   */
+  sepsisSimulation: true,
+  /**
+   * Live workshops / practical training for hospitals (goal 13,
+   * foundation). OFF: no verified hospital/training partner, venue,
+   * instructor or date exists, so no workshop may render or be
+   * booked (src/partners/). Opens only behind the partner gate.
+   */
+  liveWorkshops: false,
 } as const;
 
 export type FeatureFlag = keyof typeof FEATURE_FLAGS;

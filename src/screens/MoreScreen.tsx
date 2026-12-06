@@ -66,14 +66,14 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
     ...(isFeatureEnabled('nclexDiagnostic') ? [{ id: 'nclex-diagnostic', title: 'NCLEX Readiness Diagnostic', sub: '30 questions · weakness breakdown · study plan · Arabic explanations', onPress: () => navigation?.navigate('NclexDiagnostic') }] : []),
     ...(isFeatureEnabled('skillGalaxy') ? [{ id: 'skill-galaxy', title: 'Skill Galaxy', sub: '18-level competency map lit by your real progress', onPress: () => navigation?.navigate('SkillGalaxy') }] : []),
     ...(isFeatureEnabled('bodyMapExplorer') ? [{ id: 'body-map', title: 'Body Map Explorer', sub: 'Tap an organ or system for its lessons and questions', onPress: () => navigation?.navigate('BodyMap') }] : []),
-    // Partner programs (goals 9/14/11) appear only when at least one
+    // Partner programs (goals 9/14/11/13) appear only when at least one
     // program flag is on; all ship off until a licensed partner exists.
-    ...((isFeatureEnabled('b2bSponsorship') || isFeatureEnabled('jobsBoard') || isFeatureEnabled('insuranceLegal')) ? [{ id: 'partners', title: 'Partners', sub: 'Sponsorship, international jobs, insurance & legal support — licensed partners only', onPress: () => navigation?.navigate('Partners') }] : []),
+    ...((isFeatureEnabled('b2bSponsorship') || isFeatureEnabled('jobsBoard') || isFeatureEnabled('insuranceLegal') || isFeatureEnabled('liveWorkshops')) ? [{ id: 'partners', title: 'Partners', sub: 'Sponsorship, international jobs, insurance & legal support, live workshops — licensed partners only', onPress: () => navigation?.navigate('Partners') }] : []),
     { id: 'library', title: 'Library & Resources', sub: 'Books, guides and study files', onPress: () => navigation?.navigate('Library') },
     { id: 'study-plan', title: 'Study Plan', sub: 'This week’s tasks, goals and schedule', onPress: () => navigation?.navigate('StudyPlan') },
     { id: 'clinical-cases', title: 'Clinical Cases', sub: 'Real patients, real decisions', onPress: () => navigation?.navigate('ClinicalCases') },
     { id: 'simulation-lab', title: 'Simulation Lab', sub: 'Hands-on practice scenarios', onPress: () => navigation?.navigate('SimulationLab') },
-    ...(isFeatureEnabled('codeBlueSimulation') ? [{ id: 'code-blue-sim', title: 'Code Blue Simulation', sub: 'Timed cardiac-arrest scenario · live vitals · scored debrief (educational)', onPress: () => navigation?.navigate('CodeBlueSim') }] : []),
+    ...((isFeatureEnabled('codeBlueSimulation') || isFeatureEnabled('sepsisSimulation')) ? [{ id: 'code-blue-sim', title: 'Clinical Simulation', sub: 'Code Blue + Sepsis scenarios · live simulated vitals · scored debrief (educational)', onPress: () => navigation?.navigate('CodeBlueSim') }] : []),
     { id: 'tutor', title: 'AI tutor', sub: 'Ask about any topic — answers come only from NurseVerse content', onPress: () => navigation?.navigate('Tutor') },
     { id: 'virtual-patient', title: 'Virtual patient', sub: 'Work a live case: the patient changes as you act', onPress: () => navigation?.navigate('VirtualPatient') },
     { id: 'hospital', title: 'Virtual hospital', sub: 'Four beds, one shift, competing priorities', onPress: () => navigation?.navigate('Hospital') },
