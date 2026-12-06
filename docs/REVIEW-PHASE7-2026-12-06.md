@@ -104,3 +104,19 @@ reviewer, licensed partners, payment/commerce decisions.
 Owner decisions on dead design variants + LessonsScreen deletion;
 live sync acceptance once Supabase SQL applied; commerce/premium
 readiness behind gates; final whole-app QA pass on device.
+
+## Publish record
+
+- Heads before push verified: main `f48c1e57`, gh-pages `02659e8b`.
+- main: `6d57bdf7` (36 files). Read back: head `6d57bdf7`.
+- Content chunks regenerated (gen-content-json) so levels 15–18
+  scenarios ship in chunk-15..18; web export entry
+  `AppEntry-2964477d…js` (5,807,861 bytes) split at a Metro module
+  boundary into `AppEntry-p7a.js` + `AppEntry-p7b.js`, both
+  `node --check` clean, loaded in order with `defer`.
+- gh-pages: chunks 15–18 + manifest (`bde59b9f`), bundle part a
+  (`8d5c9b79`), part b (`6d9c7324`), then index/404/metadata/
+  `.nojekyll` last (`11f46c4d`). Read back from gh-pages: index.html
+  references both Phase 7 bundle parts. Live URL returned HTTP 200
+  after publish (JS app shell; deeper in-app flows on Ahmed's phone
+  remain his confirmation).
