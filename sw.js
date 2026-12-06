@@ -1,22 +1,54 @@
-/* NurseVerse V3 service worker: app shell + static asset cache.
-   Strategy: navigation = network first, bypassing the browser's HTTP cache, so
-   a new build reaches a phone on the next launch instead of waiting for the
-   ten-minute HTML cache to expire; cached shell only as the offline fallback.
-   Hashed bundle/assets = cache first (immutable filenames). */
-const CACHE = 'nurseverse-v3-v3';
+/* NurseVerse V3 service worker (Phase 8): app shell, static assets
+   and offline lesson packs.
+   - Navigation: network first (no-store) so a new build reaches a
+     phone on next launch; cached shell only as offline fallback, and
+     only successful responses are cached as the shell.
+   - Content chunks (/content/*.json): stale-while-revalidate. A
+     downloaded lesson opens instantly offline; online, the cached
+     copy serves while a fresh copy replaces it for next time, so
+     unhashed chunk filenames never pin stale curriculum forever.
+   - Hashed bundle/assets (/_expo/, /assets/): cache first.
+   - Legal pages and manifest: stale-while-revalidate. */
+const CACHE = 'nurseverse-v3-v4';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  event.waitUntil(
+    caches
+      .open(CACHE)
+      .then((c) => Promise.allSettled(SHELL.map((url) => c.add(url))))
+      .then(() => self.skipWaiting())
+  );
 });
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
-    caches.keys()
+    caches
+      .keys()
       .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
+
+function staleWhileRevalidate(event) {
+  const req = event.request;
+  event.respondWith(
+    caches.open(CACHE).then(async (cache) => {
+      const cached = await cache.match(req);
+      const network = fetch(req)
+        .then((res) => {
+          if (res.ok) cache.put(req, res.clone());
+          return res;
+        })
+        .catch(() => cached);
+      if (cached) {
+        event.waitUntil(network.catch(() => undefined));
+        return cached;
+      }
+      return network;
+    })
+  );
+}
 
 self.addEventListener('fetch', (event) => {
   const req = event.request;
@@ -28,12 +60,34 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(req, { cache: 'no-store' })
         .then((res) => {
-          const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put('./index.html', copy));
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE).then((c) => c.put('./index.html', copy));
+          }
           return res;
         })
-        .catch(() => caches.match('./index.html').then((r) => r || caches.match('./')))
+        .catch(async () => {
+          const shell = (await caches.match('./index.html')) || (await caches.match('./'));
+          return (
+            shell ||
+            new Response('NurseVerse is offline and not cached yet. Reconnect once to install it.', {
+              status: 503,
+              headers: { 'Content-Type': 'text/plain; charset=utf-8' },
+            })
+          );
+        })
     );
+    return;
+  }
+
+  if (
+    url.pathname.includes('/content/') ||
+    url.pathname.endsWith('/manifest.json') ||
+    url.pathname.endsWith('/privacy.html') ||
+    url.pathname.endsWith('/terms.html') ||
+    url.pathname.endsWith('/data-deletion.html')
+  ) {
+    staleWhileRevalidate(event);
     return;
   }
 
