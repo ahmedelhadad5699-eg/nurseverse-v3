@@ -978,6 +978,86 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
     alt: "A nurse kneels beside a patient clutching their chest in a chair while a colleague hurries in with a portable monitor.",
     credit: AI_CREDIT,
   },
+  'NV-L06-001': {
+    src: require('../../assets/lesson-illustrations/NV-L06-001.jpg'),
+    alt: "A nurse at a medication trolley holds two differently shaped medicine boxes and checks a blank label with a colleague.",
+    credit: AI_CREDIT,
+  },
+  'NV-L06-002': {
+    src: require('../../assets/lesson-illustrations/NV-L06-002.jpg'),
+    alt: "A nurse hands a patient a tablet and a glass of water, an inhaler and a patch box on the bedside table.",
+    credit: AI_CREDIT,
+  },
+  'NV-L06-003': {
+    src: require('../../assets/lesson-illustrations/NV-L06-003.jpg'),
+    alt: "A nurse draws medicine from a small vial into a syringe at the bedside while the patient watches.",
+    credit: AI_CREDIT,
+  },
+  'NV-L06-004': {
+    src: require('../../assets/lesson-illustrations/NV-L06-004.jpg'),
+    alt: "A nurse explains a medicine to a patient with a hand on their shoulder, a doctor beside her with a folder.",
+    credit: AI_CREDIT,
+  },
+  'NV-L06-005': {
+    src: require('../../assets/lesson-illustrations/NV-L06-005.jpg'),
+    alt: "A nurse checks an IV bag and the urine bag hanging by a patient's bed, glancing at the patient.",
+    credit: AI_CREDIT,
+  },
+  'NV-L06-006': {
+    src: require('../../assets/lesson-illustrations/NV-L06-006.jpg'),
+    alt: "A nurse and a pharmacist with a folder discuss a vial at the bedside while the patient listens.",
+    credit: AI_CREDIT,
+  },
+  'NV-L06-007': {
+    src: require('../../assets/lesson-illustrations/NV-L06-007.jpg'),
+    alt: "A nurse measures liquid medicine into a small cup at the trolley, focused and precise.",
+    credit: AI_CREDIT,
+  },
+  'NV-L06-008': {
+    src: require('../../assets/lesson-illustrations/NV-L06-008.jpg'),
+    alt: "An older patient sits at a table with several medicine boxes while a nurse and a pharmacist review them.",
+    credit: AI_CREDIT,
+  },
+  'NV-L06-009': {
+    src: require('../../assets/lesson-illustrations/NV-L06-009.jpg'),
+    alt: "A nurse hangs an IV antibiotic bag on the stand beside a patient's bed and checks the line.",
+    credit: AI_CREDIT,
+  },
+  'NV-L06-010': {
+    src: require('../../assets/lesson-illustrations/NV-L06-010.jpg'),
+    alt: "A doctor and a nurse talk at a desk with a laptop and a patient folder, weighing whether an antibiotic is needed.",
+    credit: AI_CREDIT,
+  },
+  'NV-L06-011': {
+    src: require('../../assets/lesson-illustrations/NV-L06-011.jpg'),
+    alt: "A nurse hands a patient two tablets and a glass of water in a warm ward bay.",
+    credit: AI_CREDIT,
+  },
+  'NV-L06-012': {
+    src: require('../../assets/lesson-illustrations/NV-L06-012.jpg'),
+    alt: "A nurse sits beside a patient in bed, one hand on their arm, listening to how the pain is.",
+    credit: AI_CREDIT,
+  },
+  'NV-L06-013': {
+    src: require('../../assets/lesson-illustrations/NV-L06-013.jpg'),
+    alt: "A nurse takes a patient's blood pressure with a cuff around the upper arm.",
+    credit: AI_CREDIT,
+  },
+  'NV-L06-014': {
+    src: require('../../assets/lesson-illustrations/NV-L06-014.jpg'),
+    alt: "A nurse walks beside a patient holding an IV stand on the way to the bathroom.",
+    credit: AI_CREDIT,
+  },
+  'NV-L06-015': {
+    src: require('../../assets/lesson-illustrations/NV-L06-015.jpg'),
+    alt: "A nurse presses cotton on a patient's arm after an injection and checks for bruising.",
+    credit: AI_CREDIT,
+  },
+  'NV-L06-016': {
+    src: require('../../assets/lesson-illustrations/NV-L06-016.jpg'),
+    alt: "A nurse prepares an insulin pen at the bedside and shows it to the patient before use.",
+    credit: AI_CREDIT,
+  },
 };
 
 export function lessonImage(id: string): LessonImage | undefined {
