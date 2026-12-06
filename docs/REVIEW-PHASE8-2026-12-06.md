@@ -202,5 +202,19 @@ the outcome goal itself.
 
 ## Publish record
 
-_To be completed at publish: main head, gh-pages head, read-back and
-live verification._
+- `main`: Phase 8 snapshot `1ae799567eb9eba6978910fd6dc3426b05dec409`
+  (78 files), then dead-file deletions `696de673` (LessonsScreen)
+  and `f4c2d6b5` (lazyScreen). This report's publish-record update
+  follows as its own commit.
+- `gh-pages`: bundle parts `5519127e` (p8a) + `446aa91c` (p8b),
+  PWA/legal/manifest/sw `99d92e8b`, 404 shell `490eef52`, index last
+  `001d8e4e06ae56542beba8992f1b7aa705e1364c`. `.nojekyll` preserved.
+  Content chunks unchanged (chunk sizes identical to Phase 7) and
+  not republished; old hashed assets remain additively.
+- Live verification (after Pages CDN caught up): `/`, privacy,
+  terms, data-deletion, manifest, sw.js (v4), both bundle parts and
+  `content/chunk-8.json` all return HTTP 200 with expected sizes;
+  index references `AppEntry-p8a.js` + `AppEntry-p8b.js`; manifest
+  theme is `#04101F`. In-app phone flows (install prompt, offline
+  relaunch, account deletion against live Supabase) remain Ahmed's
+  confirmation and, for deletion, his v5.5 SQL step.
