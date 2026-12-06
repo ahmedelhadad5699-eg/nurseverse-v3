@@ -9,4 +9,6 @@ checkLevelContent({
   lessons: LEVEL_05_CONTENT,
   quizzes: LEVEL_05_QUIZZES,
   index: LEVEL_05_LESSONS,
+  // Phase 2: Arabic answer options authored for every question.
+  requireArabicOptions: true,
 });

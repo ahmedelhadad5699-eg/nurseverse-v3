@@ -34,7 +34,7 @@ import type { Store } from '../state/clinicalReviews';
 import { fetchReviewRows, reviewsConfigured, signInReviewer, signOutReviewer } from '../reviews/remote';
 import type { ReviewerSession } from '../reviews/remote';
 import { changeMyPassword, fetchMyProfile, fetchMyRecords, pushAllCompetencies, resendConfirmation, saveStudentProfile, signInStudent, signUpStudent } from '../student/remote';
-import { loadStudentSession, saveStudentSession } from '../student/account';
+import { loadValidStudentSession, saveStudentSession } from '../student/account';
 import type { StudentSession } from '../student/remote';
 import type { CompetencyRecord } from '../instructor/remote';
 import { coverage, lessonEvidence } from '../content/evidenceMeta';
@@ -107,7 +107,7 @@ export default function AnalyticsScreen({ navigation }: Props) {
   // the screen picks that up instead of asking for the same password again.
   useEffect(() => {
     let cancelled = false;
-    void loadStudentSession().then((saved) => {
+    void loadValidStudentSession().then((saved) => {
       if (!cancelled && saved) setStudent((current) => current ?? saved);
     });
     return () => {

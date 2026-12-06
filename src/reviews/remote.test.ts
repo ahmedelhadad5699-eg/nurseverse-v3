@@ -40,9 +40,11 @@ afterAll(() => {
   process.env = ENV;
 });
 
-test('with no project configured the client stays read-only and silent', async () => {
+test('with no env vars the client falls back to the public project config', async () => {
   const fetchImpl = jest.fn();
-  expect(reviewsConfigured()).toBe(false);
+  // Email auth, social auth and progress sync must agree on one project:
+  // a build without EXPO_PUBLIC_* vars is still configured.
+  expect(reviewsConfigured()).toBe(true);
   expect(await fetchReviewRows(fetchImpl as unknown as typeof fetch, { url: '', key: '' })).toEqual([]);
   expect(fetchImpl).not.toHaveBeenCalled();
 });

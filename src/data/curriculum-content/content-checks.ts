@@ -14,10 +14,24 @@ export interface LevelCheck {
   quizzes: QuizSet[];
   /** Canonical index records for the level. */
   index: CurriculumLesson[];
+  /**
+   * Phase 2: authored Arabic answer options are complete for this level, so
+   * every question must ship optionsAr (levels 4, 5, 6, 11, 12). Levels
+   * without authored Arabic options yet leave this unset.
+   */
+  requireArabicOptions?: boolean;
 }
 
+const ARABIC_SCRIPT = /[\u0600-\u06FF]/;
+
 /** Runs the full assertion set for one level inside a describe block. */
-export function checkLevelContent({ level, lessons, quizzes, index }: LevelCheck): void {
+export function checkLevelContent({
+  level,
+  lessons,
+  quizzes,
+  index,
+  requireArabicOptions,
+}: LevelCheck): void {
   describe(`Level ${level} content`, () => {
     it('covers every lesson in the curriculum index, in order', () => {
       const lessonIds = lessons.map((lesson) => lesson.id);
@@ -90,12 +104,28 @@ export function checkLevelContent({ level, lessons, quizzes, index }: LevelCheck
         for (const question of quiz.questions) {
           expect(question.options).toHaveLength(4);
           // Arabic options are authored for most levels and must reach
-          // the learner intact when present (Phase 1 review fix).
+          // the learner intact when present (Phase 1 review fix). Levels
+          // completed in Phase 2 (4, 5, 6, 11, 12) require them on every
+          // question: four distinct options, Arabic script underneath the
+          // English (purely numeric/symbol options and short abbreviations
+          // may stay as they are).
+          if (requireArabicOptions) {
+            expect(question.optionsAr).toBeDefined();
+          }
           if (question.optionsAr !== undefined) {
             expect(question.optionsAr).toHaveLength(4);
-            for (const optionAr of question.optionsAr) {
-              expect(optionAr.trim().length).toBeGreaterThan(0);
+            if (requireArabicOptions) {
+              expect(new Set(question.optionsAr.map((option) => option.trim())).size).toBe(4);
             }
+            question.optionsAr.forEach((optionAr, optionIndex) => {
+              expect(optionAr.trim().length).toBeGreaterThan(0);
+              if (requireArabicOptions && !ARABIC_SCRIPT.test(optionAr)) {
+                const english = question.options[optionIndex];
+                const numericOrAbbreviation =
+                  !/[A-Za-z]{3,}/.test(english) || optionAr.trim().length <= 12;
+                expect(numericOrAbbreviation).toBe(true);
+              }
+            });
           }
           expect(question.correctIndex).toBeGreaterThanOrEqual(0);
           expect(question.correctIndex).toBeLessThan(4);

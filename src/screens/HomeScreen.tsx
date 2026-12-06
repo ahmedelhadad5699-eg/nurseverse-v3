@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { Pressable, ScrollView, Text, TextInput, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import type { NavigationProp } from '@react-navigation/native';
@@ -16,6 +16,14 @@ import { nextUnattemptedSet } from '../utils/quizStates';
 import { buildLevelRows, currentLevelOf, quizKind } from '../utils/pathRows';
 import { resumeRoute } from '../utils/resume';
 import { Screen, Glass, Hero, CTA, Ring, Stat, Tile, Pill, Logo, Mascot, UI } from '../ui/kit2';
+import { DailyMissions, EcgPulse, SwipeChallenge } from '../components/phase2/LivePulse';
+import { buildDailyMissions, buildMicroChallenges } from '../gui/phase2Logic';
+import type { DiagnosticMissionInput, GuiRoute } from '../gui/phase2Logic';
+import { isDue } from '../agents/reviewQueue';
+import { DIAGNOSTIC_CATEGORIES, DIAGNOSTIC_QUESTIONS } from '../diagnostic/questions';
+import { buildStudyPlan, loadDiagnosticResult, scoreDiagnostic } from '../diagnostic/logic';
+import { isFeatureEnabled } from '../config/featureFlags';
+import { COLORS } from '../theme';
 
 type AppNavigation = NavigationProp<
   RootStackParamList & TabParamList & { DoctorChannels: undefined; Community: undefined; Library: undefined }
@@ -51,8 +59,44 @@ function Inner({ navigation }: HomeScreenProps) {
   const [menuOpen, setMenuOpen] = useState(false);
   const { unread } = useShellCounts();
   const { profile } = useProfileOptional();
-  const { completedLessonIds, quizBestScores, quizAttempts, activityDays, cardReviews } = useProgressOptional();
+  const { completedLessonIds, quizBestScores, quizAttempts, activityDays, cardReviews, reviewItems } = useProgressOptional();
   const [searchQuery, setSearchQuery] = useState('');
+  // Stored NCLEX diagnostic (on-device): undefined = still loading,
+  // null = never taken. Drives the diagnostic daily mission and puts
+  // missed questions first in the micro-challenge.
+  const [diagnostic, setDiagnostic] = useState<DiagnosticMissionInput | null | undefined>(undefined);
+  const [missedDiagnosticIds, setMissedDiagnosticIds] = useState<ReadonlySet<string>>(new Set());
+  useEffect(() => {
+    let alive = true;
+    loadDiagnosticResult()
+      .then((stored) => {
+        if (!alive) return;
+        if (!stored) {
+          setDiagnostic(null);
+          return;
+        }
+        const result = scoreDiagnostic(stored.answers);
+        const weakest = result.weakestFirst[0];
+        const category = DIAGNOSTIC_CATEGORIES.find((c) => c.id === weakest?.category);
+        const planLessonId = buildStudyPlan(result)[0]?.lessonIds[0];
+        const planLesson = LESSON_INDEX.find((l) => l.id === planLessonId);
+        setMissedDiagnosticIds(new Set(result.missedQuestionIds));
+        setDiagnostic({
+          pct: stored.pct,
+          total: stored.total,
+          weakestTitle: category?.title,
+          weakestPct: weakest?.pct,
+          weakestLessonId: planLesson?.id,
+          weakestLessonTitle: planLesson?.title,
+        });
+      })
+      .catch(() => {
+        if (alive) setDiagnostic(null);
+      });
+    return () => {
+      alive = false;
+    };
+  }, []);
   const nav = navigation as { navigate: (n: string, p?: object) => void } | undefined;
   const name = profile?.name ?? 'Nurse';
 
@@ -92,6 +136,38 @@ function Inner({ navigation }: HomeScreenProps) {
     else if (action.kind === 'quiz' && action.params?.setId) nav?.navigate('QuizRunner', { setId: String(action.params.setId) });
     else nav?.navigate('Main', { screen: 'Learn' });
   };
+  const dueReviewCount = useMemo(
+    () => Object.values(reviewItems).filter((item) => isDue(item, today)).length,
+    [reviewItems, today],
+  );
+  const missions = useMemo(
+    () =>
+      buildDailyMissions({
+        dueCardCount: due.length,
+        dueReviewQuestionCount: dueReviewCount,
+        firstDueDeckId: dueGroups[0]?.deckId,
+        nextLesson: nextLesson
+          ? { id: nextLesson.id, title: nextLesson.title, level: nextLesson.level }
+          : undefined,
+        streak,
+        activeToday: activityDays.includes(today),
+        diagnostic,
+        diagnosticQuestionCount: DIAGNOSTIC_QUESTIONS.length,
+      }),
+    [due.length, dueReviewCount, dueGroups, nextLesson, streak, activityDays, today, diagnostic],
+  );
+  const microChallenges = useMemo(
+    () =>
+      buildMicroChallenges({
+        questions: DIAGNOSTIC_QUESTIONS,
+        day: today,
+        count: 5,
+        missedQuestionIds: missedDiagnosticIds,
+      }),
+    [today, missedDiagnosticIds],
+  );
+  const openRoute = (route: GuiRoute) => nav?.navigate(route.name, route.params);
+
   // Resume lesson is a lesson: the next one unfinished, or the level list.
   const openLesson = () => {
     const route = resumeRoute(nextLesson?.id);
@@ -182,6 +258,30 @@ function Inner({ navigation }: HomeScreenProps) {
           </View>
         </Hero>
 
+        {/* live pulse: ECG motif, daily missions, swipe micro-challenge */}
+        <SectionTitle action="Skill Galaxy" onAction={() => go('SkillGalaxy')}>Today's Pulse</SectionTitle>
+        <Text style={{ color: UI.muted, fontSize: 12.5, textAlign: 'right', marginTop: -4, marginBottom: 10 }}>
+          نبض اليوم — مهام حقيقية من مراجعاتك وسلسلتك ودرسك التالي.
+        </Text>
+        <Glass style={{ paddingVertical: 10 }}>
+          <EcgPulse height={42} />
+          <Text style={{ color: UI.muted, fontSize: 12.5, textAlign: 'center' }}>
+            {`${streak}-day streak · ${due.length + dueReviewCount} reviews due · ${nextLesson ? `next: ${nextLesson.title}` : 'all lessons complete'}`}
+          </Text>
+        </Glass>
+        <View style={{ marginTop: 12 }}>
+          <DailyMissions missions={missions} onOpen={openRoute} />
+        </View>
+        <SectionTitle action="Full Diagnostic" onAction={() => go('NclexDiagnostic')}>Clinical Micro-Challenge</SectionTitle>
+        <Text style={{ color: UI.muted, fontSize: 12.5, textAlign: 'right', marginTop: -4, marginBottom: 10 }}>
+          تحدٍّ سريري سريع — اسحب أو اضغط للحكم على الإجابة المقترحة.
+        </Text>
+        <SwipeChallenge
+          challenges={microChallenges}
+          onOpenLesson={(lessonId) => go('LessonDetail', { lessonId })}
+          onOpenDiagnostic={() => go('NclexDiagnostic')}
+        />
+
         {/* quick actions */}
         <View style={{ flexDirection: 'row', gap: 10, marginTop: 14 }}>
           <Stat icon="flame" value={String(streak)} label={streak === 0 ? 'Day streak, start today' : 'Day streak'} tint="#FF7A3D" />
@@ -245,6 +345,12 @@ function Inner({ navigation }: HomeScreenProps) {
 
         {/* more */}
         <View style={{ gap: 10, marginTop: 20 }}>
+          {isFeatureEnabled('skillGalaxy') ? (
+            <Pressable onPress={() => go('SkillGalaxy')} accessibilityRole="button" accessibilityLabel="Skill Galaxy"><Tile icon="planet" title="Skill Galaxy" sub="18 levels lit by your real mastery" c1={COLORS.cyan} c2={COLORS.cyanSoft} /></Pressable>
+          ) : null}
+          {isFeatureEnabled('bodyMapExplorer') ? (
+            <Pressable onPress={() => go('BodyMap')} accessibilityRole="button" accessibilityLabel="Body Map Explorer"><Tile icon="body" title="Body Map Explorer" sub="Lessons and questions by organ and system" c1={COLORS.cyanSoft} c2={COLORS.cyan} /></Pressable>
+          ) : null}
           <Pressable onPress={() => go('Store')} accessibilityRole="button" accessibilityLabel="Store"><Tile icon="bag" title="Store" sub="Study resources" c1="#FF8A3D" c2="#FF4D6D" /></Pressable>
           <Pressable onPress={() => go('Forum')} accessibilityRole="button" accessibilityLabel="Forum"><Tile icon="chatbubbles" title="Forum" sub="Ask and discuss" c1="#3B7BFF" c2="#8B5CF6" /></Pressable>
           <Pressable onPress={() => go('Challenges')} accessibilityRole="button" accessibilityLabel="Challenges"><Tile icon="trophy" title="Challenges" sub="Daily goals and badges" c1="#FFB020" c2="#FF7A3D" /></Pressable>

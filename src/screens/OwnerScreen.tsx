@@ -1,23 +1,31 @@
 /**
- * NurseVerse V3 — Owner Console.
+ * NurseVerse V3 — Owner Console (Ahmed only).
  *
- * Private control page for the platform owner, protected by an owner
- * PIN that only the owner sets and knows (stored as a salted hash on
- * this device only; the console locks on every app restart).
+ * Two gates, in order:
+ *   1. Server identity: the signed-in account must hold the `owner`
+ *      (or pre-migration `publisher`) role in reviewer_roles — a row
+ *      only the Supabase dashboard can assign. Anyone else, including
+ *      a signed-out device, sees a generic "Not available" that does
+ *      not reveal this console exists, and cannot set up a PIN to
+ *      claim it.
+ *   2. On-device owner PIN (salted hash, locks on restart, lockout
+ *      after repeated failures) as a second factor.
  *
- * Everything shown is REAL, computed from the local content catalog
- * and the on-device contexts — no invented numbers:
- * - Platform content: levels, lessons, quizzes, flashcards, diseases,
- *   simulations, clinical cases, products.
- * - Learner activity: real progress from this device.
- * - Community & store: real forum and store activity from this device.
- * - Users: the on-device profile (sign out / delete with confirm).
+ * Everything shown is REAL — no invented numbers:
+ * - Content publish control: the clinical registry with server review
+ *   decisions applied; publish/retire/reject post real decisions that
+ *   RLS accepts or refuses for the owner's role.
+ * - Platform content / learner activity / community & store: catalog
+ *   and this-device contexts, labelled as such. Server-wide user or
+ *   learner totals are NOT shown: the client cannot read them (RLS),
+ *   and inventing them would be fake data.
+ * - Users: the on-device profile only (sign out / delete with confirm).
  * - Data management: reset progress, clear forum activity, reset all
- *   local data — each behind a two-tap confirmation.
+ *   local data (also revokes server sessions) — two-tap confirmations.
  * - Security: change / remove the owner PIN, lock the console.
  */
 
-import React, { useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { StyleSheet, Text, TextInput, TouchableOpacity, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
@@ -33,6 +41,15 @@ import { useForum } from '../state/ForumContext';
 import { useStore } from '../state/StoreContext';
 import { isValidOwnerPin } from '../utils/pinHash';
 import { resetAllLocalData } from '../state/settings';
+import { signOutEverywhere } from '../student/account';
+import {
+  currentOwnerIdentity,
+  ownerActionsFor,
+  type OwnerIdentity,
+} from '../state/ownerAccess';
+import { fetchReviewRows, postDecision } from '../reviews/remote';
+import { storeFromRows, withDecisions } from '../state/clinicalReviews';
+import { STAGE_LABELS, type ClinicalRecord, type ClinicalStage } from '../engine/clinicalReview';
 import { CURRICULUM_LEVELS, TOTAL_CURRICULUM_LESSONS } from '../data/curriculum/levels';
 import {
   DECK_INDEX,
@@ -96,6 +113,82 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
   const [pinConfirm, setPinConfirm] = useState('');
   const [newPin, setNewPin] = useState('');
   const [message, setMessage] = useState('');
+  // undefined = still checking; null = not the owner (generic refusal).
+  const [identity, setIdentity] = useState<OwnerIdentity | null | undefined>(undefined);
+  const [records, setRecords] = useState<ClinicalRecord[]>([]);
+  const [queueLoaded, setQueueLoaded] = useState(false);
+  const [stageFilter, setStageFilter] = useState<ClinicalStage | 'all'>('all');
+  const [rejectNote, setRejectNote] = useState('');
+  const [queueMessage, setQueueMessage] = useState('');
+  const [busyItem, setBusyItem] = useState<string | null>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    void currentOwnerIdentity().then((found) => {
+      if (!cancelled) setIdentity(found);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  const loadQueue = useCallback(async () => {
+    const rows = await fetchReviewRows();
+    setRecords(withDecisions(storeFromRows(rows)));
+    setQueueLoaded(true);
+  }, []);
+
+  useEffect(() => {
+    if (identity && owner.unlocked) void loadQueue();
+  }, [identity, owner.unlocked, loadQueue]);
+
+  const stageCounts = useMemo(() => {
+    const counts = new Map<ClinicalStage, number>();
+    for (const record of records) counts.set(record.stage, (counts.get(record.stage) ?? 0) + 1);
+    return counts;
+  }, [records]);
+
+  const actOnRecord = async (record: ClinicalRecord, action: 'publish' | 'reject' | 'retire') => {
+    if (!identity || busyItem) return;
+    if (action === 'reject' && rejectNote.trim().length < 3) {
+      setQueueMessage('Rejection needs a reason (3+ characters) — it goes in the audit trail.');
+      return;
+    }
+    setBusyItem(record.id);
+    setQueueMessage('');
+    const toStage: ClinicalStage =
+      action === 'publish' ? 'published' : action === 'retire' ? 'retired' : 'draft';
+    const sent = await postDecision(
+      {
+        accessToken: identity.session.accessToken,
+        userId: identity.session.userId,
+        email: identity.session.email,
+        displayName: identity.displayName,
+        role: identity.role as never,
+        credentials: identity.credentials,
+        organisation: identity.organisation,
+      },
+      {
+        item_id: record.id,
+        item_kind: record.kind,
+        version: record.version,
+        from_stage: record.stage,
+        to_stage: toStage,
+        decision: action === 'reject' ? 'reject' : 'advance',
+        source: record.source || null,
+        reference: record.reference ?? null,
+        notes: action === 'reject' ? rejectNote.trim() : null,
+      },
+    );
+    setBusyItem(null);
+    if (!sent.ok) {
+      setQueueMessage(sent.reason);
+      return;
+    }
+    setRejectNote('');
+    setQueueMessage(`${record.id}: ${STAGE_LABELS[record.stage]} → ${STAGE_LABELS[toStage]} recorded.`);
+    await loadQueue();
+  };
 
   const stats = useMemo(() => {
     const totalQuestions = TOTAL_QUESTIONS;
@@ -125,7 +218,7 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
 
   const handleSetup = () => {
     if (!isValidOwnerPin(pin)) {
-      setMessage('Choose a PIN of 4 to 12 digits.');
+      setMessage('Choose a PIN of 6 to 12 digits.');
       return;
     }
     if (pin !== pinConfirm) {
@@ -145,6 +238,8 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
     if (owner.unlockOwner(pin)) {
       setPin('');
       setMessage('');
+    } else if (Date.now() < owner.lockedUntil) {
+      setMessage('Too many wrong PINs. Unlocking is paused for a minute.');
     } else {
       setMessage('Wrong PIN. The owner PIN never leaves this device and cannot be recovered.');
     }
@@ -152,7 +247,7 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
 
   const handleChangePin = () => {
     if (!isValidOwnerPin(newPin)) {
-      setMessage('The new PIN must be 4 to 12 digits.');
+      setMessage('The new PIN must be 6 to 12 digits.');
       return;
     }
     if (owner.changeOwnerPin(pin, newPin)) {
@@ -164,7 +259,24 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
     }
   };
 
-  // ---------- Gate: setup or unlock ----------
+  // ---------- Gate 1: server identity (generic refusal) ----------
+  if (!identity) {
+    return (
+      <ScreenShell title="Not available" subtitle="" showBack onBack={() => navigation?.goBack()}>
+        <Card style={styles.gateCard}>
+          <Text style={styles.gateText}>This page is not available.</Text>
+          <TouchableOpacity
+            style={[sharedStyles.primaryButton, styles.gateButton]}
+            onPress={() => navigation?.goBack()}
+          >
+            <Text style={sharedStyles.primaryButtonText}>Go back</Text>
+          </TouchableOpacity>
+        </Card>
+      </ScreenShell>
+    );
+  }
+
+  // ---------- Gate 2: PIN setup or unlock ----------
   if (!owner.unlocked) {
     const settingUp = !owner.isSetup;
     return (
@@ -172,8 +284,8 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
         title="Owner Console"
         subtitle={
           settingUp
-            ? 'Set up private owner access for this device.'
-            : 'Enter the owner PIN to open the console.'
+            ? 'Verified owner account. Set up the device PIN.'
+            : 'Verified owner account. Enter the device PIN.'
         }
         showBack
         onBack={() => navigation?.goBack()}
@@ -182,14 +294,14 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
           <Text style={styles.gateTitle}>{settingUp ? 'Create the owner PIN' : 'Owner access'}</Text>
           <Text style={styles.gateText}>
             {settingUp
-              ? 'This PIN protects platform stats, user and data management. Only the person who sets it can open this console. It is stored as a hash on this device only and cannot be recovered — remember it.'
-              : 'The console is locked. It locks again every time the app restarts.'}
+              ? `Signed in as ${identity.displayName} (${identity.role}). This PIN is a second factor on this device only, stored as a hash, and cannot be recovered — remember it.`
+              : `Signed in as ${identity.displayName} (${identity.role}). The console locks again every time the app restarts.`}
           </Text>
           <TextInput
             style={sharedStyles.input}
             value={pin}
             onChangeText={setPin}
-            placeholder={settingUp ? 'Owner PIN (4–12 digits)' : 'Owner PIN'}
+            placeholder={settingUp ? 'Owner PIN (6–12 digits)' : 'Owner PIN'}
             placeholderTextColor={COLORS.mutedDark}
             keyboardType="number-pad"
             secureTextEntry
@@ -217,9 +329,8 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
         </Card>
         <Card style={styles.honestCard}>
           <Text style={styles.honestText}>
-            On-device protection only: the PIN hash lives in this device's storage. It stops
-            casual access to this console on this device; it is not server authentication and
-            does not encrypt the app's data.
+            The server role is the real gate; this PIN only guards this device. It does not
+            encrypt the app's data, and publish decisions are enforced again by the server.
           </Text>
         </Card>
       </ScreenShell>
@@ -230,15 +341,83 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
   return (
     <ScreenShell
       title="Owner Console"
-      subtitle="Private platform control — visible only after the owner PIN."
+      subtitle={`Private platform control — ${identity.displayName} (${identity.role}).`}
       showBack
       onBack={() => navigation?.goBack()}
     >
+      <SectionHeader title="Content publish control" />
+      <Card>
+        <Text style={styles.noteText}>
+          Clinical registry with server review decisions applied. Draft → clinical review →
+          safety review → approved belong to the reviewers; the owner gate is approved →
+          published{identity.role === 'owner' ? ', plus reject back to draft with a reason' : ' (reject needs the owner role — see db/schema-v5.3-owner-publish.sql)'}.
+          Lessons outside this registry are not publish-gated yet.
+        </Text>
+        {!queueLoaded ? (
+          <Text style={styles.rowText}>Loading review queue…</Text>
+        ) : (
+          <>
+            <View style={styles.actions}>
+              {(['all', 'draft', 'clinical_review', 'safety_review', 'approved', 'published', 'retired'] as const).map(
+                (stage) => (
+                  <TouchableOpacity
+                    key={stage}
+                    style={[sharedStyles.outlineButton, styles.actionButton]}
+                    onPress={() => setStageFilter(stage)}
+                  >
+                    <Text style={sharedStyles.outlineButtonText}>
+                      {stage === 'all' ? `All (${records.length})` : `${STAGE_LABELS[stage]} (${stageCounts.get(stage) ?? 0})`}
+                      {stageFilter === stage ? ' •' : ''}
+                    </Text>
+                  </TouchableOpacity>
+                ),
+              )}
+            </View>
+            <TextInput
+              style={sharedStyles.input}
+              value={rejectNote}
+              onChangeText={setRejectNote}
+              placeholder="Rejection reason (required to reject)"
+              placeholderTextColor={COLORS.mutedDark}
+            />
+            {queueMessage ? <Text style={styles.noteText}>{queueMessage}</Text> : null}
+            {records
+              .filter((record) => stageFilter === 'all' || record.stage === stageFilter)
+              .slice(0, 20)
+              .map((record) => (
+                <View key={record.id} style={styles.queueRow}>
+                  <Text style={styles.rowText}>
+                    {record.id} · {record.kind} · v{record.version}
+                  </Text>
+                  <Text style={styles.noteText}>
+                    {STAGE_LABELS[record.stage]}
+                    {record.approvedBy ? ` · approved by ${record.approvedBy}` : ''}
+                  </Text>
+                  <View style={styles.actions}>
+                    {ownerActionsFor(record.stage, identity.role).map((action) => (
+                      <ConfirmButton
+                        key={action}
+                        label={busyItem === record.id ? 'Working…' : action === 'publish' ? 'Publish' : action === 'retire' ? 'Retire' : 'Reject to draft'}
+                        confirmLabel={`Tap again to ${action}`}
+                        danger={action !== 'publish'}
+                        onConfirm={() => void actOnRecord(record, action)}
+                      />
+                    ))}
+                  </View>
+                </View>
+              ))}
+            {records.filter((record) => stageFilter === 'all' || record.stage === stageFilter).length > 20 ? (
+              <Text style={styles.noteText}>Showing first 20 — filter by stage to narrow the queue.</Text>
+            ) : null}
+          </>
+        )}
+      </Card>
+
       <SectionHeader title="Platform content" />
       <View style={styles.statsRow}>
         <StatCard label="Levels" value={String(CURRICULUM_LEVELS.length)} />
-        <StatCard label="Lessons" value={String(TOTAL_CURRICULUM_LESSONS)} />
-        <StatCard label="Full lessons" value={String(TOTAL_LESSONS)} />
+        <StatCard label="Curriculum lessons" value={String(TOTAL_CURRICULUM_LESSONS)} />
+        <StatCard label="Openable incl. legacy" value={String(TOTAL_LESSONS)} />
       </View>
       <View style={styles.statsRow}>
         <StatCard label="Quiz sets" value={String(TOTAL_QUIZ_SETS)} />
@@ -302,14 +481,15 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
           <Text style={styles.rowText}>No profile on this device yet.</Text>
         )}
         <Text style={styles.noteText}>
-          Accounts are on-device only — there is no server, so this is the complete user list.
+          This is the profile on this device only. Server accounts exist but cannot be listed
+          from the client (row-level security); use the Supabase dashboard for account totals.
         </Text>
         <View style={styles.actions}>
           {profile.profile && profile.signedIn ? (
             <ConfirmButton
               label="Sign out the profile"
               confirmLabel="Tap again to sign out"
-              onConfirm={() => profile.signOut()}
+              onConfirm={() => { profile.signOut(); void signOutEverywhere(); }}
             />
           ) : null}
           {profile.profile ? (
@@ -317,7 +497,7 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
               label="Delete the profile"
               confirmLabel="Tap again to delete permanently"
               danger
-              onConfirm={() => profile.clearProfile()}
+              onConfirm={() => { profile.clearProfile(); void signOutEverywhere(); }}
             />
           ) : null}
         </View>
@@ -352,7 +532,8 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
           />
         </View>
         <Text style={styles.noteText}>
-          Reset removes data from this device only. There is no server copy and no undo.
+          Reset removes data from this device and revokes its server sessions. It does not
+          delete the server account or synced records, and there is no undo.
         </Text>
       </Card>
 
@@ -372,7 +553,7 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
           style={sharedStyles.input}
           value={newPin}
           onChangeText={setNewPin}
-          placeholder="New PIN (4–12 digits)"
+          placeholder="New PIN (6–12 digits)"
           placeholderTextColor={COLORS.mutedDark}
           keyboardType="number-pad"
           secureTextEntry
@@ -465,5 +646,11 @@ const styles = StyleSheet.create({
   },
   dangerText: {
     color: COLORS.danger,
+  },
+  queueRow: {
+    borderTopWidth: 1,
+    borderTopColor: COLORS.borderSoft,
+    paddingVertical: SPACING.sm,
+    marginTop: SPACING.sm,
   },
 });

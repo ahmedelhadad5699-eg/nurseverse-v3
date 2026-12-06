@@ -55,6 +55,7 @@ import LibraryScreen from '../screens/LibraryScreen';
 import OwnerScreen from '../screens/OwnerScreen';
 import ExamScreen from '../screens/ExamScreen';
 import NclexDiagnosticScreen from '../screens/NclexDiagnosticScreen';
+import { lazyScreen } from './lazyScreen';
 import CompetencyScreen from '../screens/CompetencyScreen';
 import TutorScreen from '../screens/TutorScreen';
 import VirtualPatientScreen from '../screens/VirtualPatientScreen';
@@ -72,6 +73,10 @@ import PublicCertificateScreen from '../screens/PublicCertificateScreen';
 import ResetPasswordScreen from '../screens/ResetPasswordScreen';
 import CertificateScreen from '../screens/CertificateScreen';
 import { parseVerifyHash } from '../engine/certificate';
+
+// Phase 2 GUI screens load on demand so Home stays light on phones.
+const SkillGalaxyScreen = lazyScreen(() => import('../screens/SkillGalaxyScreen'));
+const BodyMapScreen = lazyScreen(() => import('../screens/BodyMapScreen'));
 
 // react-native-screens safe defaults (native-stack enables screens
 // itself, but calling this explicitly is harmless on all platforms).
@@ -166,6 +171,10 @@ function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): Re
       return ExamScreen;
     case 'NclexDiagnostic':
       return NclexDiagnosticScreen;
+    case 'SkillGalaxy':
+      return SkillGalaxyScreen;
+    case 'BodyMap':
+      return BodyMapScreen;
     case 'Competency':
       return CompetencyScreen;
     case 'Tutor':
@@ -324,6 +333,16 @@ export default function AppNavigator({
           options={{ headerShown: false }}
         />
         <Stack.Screen
+          name="SkillGalaxy"
+          component={resolveScreen('SkillGalaxy')}
+          options={{ headerShown: false }}
+        />
+        <Stack.Screen
+          name="BodyMap"
+          component={resolveScreen('BodyMap')}
+          options={{ headerShown: false }}
+        />
+        <Stack.Screen
           name="Competency"
           component={resolveScreen('Competency')}
           options={{ headerShown: false }}
@@ -477,7 +496,7 @@ export default function AppNavigator({
         <Stack.Screen
           name="Owner"
           component={resolveScreen('Owner')}
-          options={{ title: 'Owner Console' }}
+          options={{ headerShown: false }}
         />
         <Stack.Screen
           name="Review"

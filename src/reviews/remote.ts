@@ -17,6 +17,7 @@
 // Supabase web app). They identify the project, not the person. The person is
 // the access token.
 import type { ClinicalStage, ReviewerRole } from '../engine/clinicalReview';
+import { SUPABASE_ANON_KEY, SUPABASE_URL } from '../backend/config';
 
 export interface ReviewRow {
   id: string;
@@ -82,9 +83,15 @@ export function apiConfig(): ReviewApi {
   const explicit = readEnv(process.env.EXPO_PUBLIC_SUPABASE_URL);
   const proxy = readEnv(process.env.EXPO_PUBLIC_AI_PROXY_URL);
   const fromProxy = proxy.match(/^(https:\/\/[^/]+)/);
+  // Fall back to the one public project config (src/backend/config.ts).
+  // Before this, email sign-in/sign-up/reset silently reported "not
+  // configured" in any build made without the EXPO_PUBLIC_* variables,
+  // while social sign-in and progress sync (which read backend/config)
+  // worked — the same account looked half-created. The publishable key
+  // is public by design; RLS is the protection, not key secrecy.
   return {
-    url: (explicit || (fromProxy ? fromProxy[1] : '')).replace(/\/+$/, ''),
-    key: readEnv(process.env.EXPO_PUBLIC_SUPABASE_APP_KEY),
+    url: (explicit || (fromProxy ? fromProxy[1] : '') || SUPABASE_URL).replace(/\/+$/, ''),
+    key: readEnv(process.env.EXPO_PUBLIC_SUPABASE_APP_KEY) || SUPABASE_ANON_KEY,
   };
 }
 

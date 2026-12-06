@@ -1,12 +1,18 @@
 import { Linking } from 'react-native';
-import { OAUTH_REDIRECT, isBackendConfigured } from './config';
+import { OAUTH_REDIRECT, isBackendConfigured, webAppRedirectUrl } from './config';
 import { getSupabase } from './supabase';
 import { parseOAuthReturn } from './oauthReturn';
 
 export type SocialProvider = 'google' | 'facebook';
 
 export type SocialResult =
-  | { ok: true; name: string; email: string | null }
+  | {
+      ok: true;
+      name: string;
+      email: string | null;
+      /** Server session, so competency/owner code sees the same account. */
+      session: { accessToken: string; refreshToken?: string; userId: string; email: string } | null;
+    }
   | { ok: false; reason: 'not-configured' | 'cancelled' | 'failed'; message: string };
 
 export const PROVIDER_LABEL: Record<SocialProvider, string> = {
@@ -14,12 +20,18 @@ export const PROVIDER_LABEL: Record<SocialProvider, string> = {
   facebook: 'Facebook',
 };
 
+export interface SocialIdentity {
+  name: string;
+  email: string | null;
+  session: { accessToken: string; refreshToken?: string; userId: string; email: string } | null;
+}
+
 interface Deps {
   configured: () => boolean;
   authorizeUrl: (provider: SocialProvider) => Promise<{ url?: string; error?: string }>;
   openUrl: (url: string) => Promise<unknown>;
   waitForReturn: () => Promise<string | null>;
-  finish: (url: string) => Promise<{ name: string; email: string | null } | { error: string }>;
+  finish: (url: string) => Promise<SocialIdentity | { error: string }>;
 }
 
 /**
@@ -39,12 +51,18 @@ export async function socialSignIn(provider: SocialProvider, deps: Partial<Deps>
       if (!supabase) return { error: 'Backend not configured' };
       const { data, error } = await supabase.auth.signInWithOAuth({
         provider: p,
-        options: { redirectTo: OAUTH_REDIRECT, skipBrowserRedirect: true },
+        options: { redirectTo: webAppRedirectUrl() ?? OAUTH_REDIRECT, skipBrowserRedirect: true },
       });
       if (error) return { error: error.message };
       return { url: data?.url };
     },
-    openUrl: (url) => Linking.openURL(url),
+    openUrl: (url) => {
+      if (typeof window !== 'undefined' && window.location) {
+        window.location.assign(url);
+        return Promise.resolve();
+      }
+      return Linking.openURL(url);
+    },
     waitForReturn: () => waitForRedirect(),
     finish: (url) => finishSession(url),
     ...deps,
@@ -78,7 +96,7 @@ export async function socialSignIn(provider: SocialProvider, deps: Partial<Deps>
     return { ok: false, reason: 'cancelled', message: `${PROVIDER_LABEL[provider]} sign-in was cancelled.` };
   }
 
-  const parsed = parseOAuthReturn(returned);
+  const parsed = parseOAuthReturn(returned, webAppRedirectUrl() ?? OAUTH_REDIRECT);
   if (parsed.kind === 'error') {
     return { ok: false, reason: 'failed', message: `${PROVIDER_LABEL[provider]}: ${parsed.message}` };
   }
@@ -90,7 +108,7 @@ export async function socialSignIn(provider: SocialProvider, deps: Partial<Deps>
   if ('error' in finished) {
     return { ok: false, reason: 'failed', message: `${PROVIDER_LABEL[provider]}: ${finished.error}` };
   }
-  return { ok: true, name: finished.name, email: finished.email };
+  return { ok: true, name: finished.name, email: finished.email, session: finished.session };
 }
 
 /** Wait for the browser to hand control back. Resolves null on timeout. */
@@ -112,25 +130,18 @@ export function waitForRedirect(timeoutMs = 5 * 60 * 1000): Promise<string | nul
 }
 
 /** Turn the returned URL into a real session and read the identity from it. */
-async function finishSession(url: string): Promise<{ name: string; email: string | null } | { error: string }> {
+async function finishSession(url: string): Promise<SocialIdentity | { error: string }> {
   const supabase = getSupabase();
   if (!supabase) return { error: 'Backend not configured' };
 
-  const parsed = parseOAuthReturn(url);
-  let errorMessage: string | null = null;
-
-  if (parsed.kind === 'code') {
-    const { error } = await supabase.auth.exchangeCodeForSession(parsed.code);
-    errorMessage = error?.message ?? null;
-  } else if (parsed.kind === 'tokens') {
-    const { error } = await supabase.auth.setSession({
-      access_token: parsed.accessToken,
-      refresh_token: parsed.refreshToken,
-    });
-    errorMessage = error?.message ?? null;
-  } else {
+  const parsed = parseOAuthReturn(url, webAppRedirectUrl() ?? OAUTH_REDIRECT);
+  // PKCE code only. Implicit-flow tokens in a URL fragment are refused:
+  // accepting them would bypass the code verifier this client set up.
+  if (parsed.kind !== 'code') {
     return { error: 'No sign-in code came back.' };
   }
+  const { data: exchanged, error } = await supabase.auth.exchangeCodeForSession(parsed.code);
+  const errorMessage = error?.message ?? null;
 
   if (errorMessage) return { error: errorMessage };
 
@@ -145,5 +156,30 @@ async function finishSession(url: string): Promise<{ name: string; email: string
     (user.email ? user.email.split('@')[0] : '') ||
     'NurseVerse user';
 
-  return { name: name.trim(), email: user.email ?? null };
+  const session = exchanged?.session;
+  return {
+    name: name.trim(),
+    email: user.email ?? null,
+    session:
+      session?.access_token && user.email
+        ? {
+            accessToken: session.access_token,
+            refreshToken: session.refresh_token ?? undefined,
+            userId: user.id,
+            email: user.email,
+          }
+        : null,
+  };
+}
+
+/**
+ * Finish an OAuth return that reloaded the web app (`?code=…` on the app
+ * address). Called once at boot; returns null when the URL carries no
+ * code. The caller strips the code from the address bar.
+ */
+export async function finishOAuthReturn(url: string): Promise<SocialIdentity | { error: string } | null> {
+  const parsed = parseOAuthReturn(url, webAppRedirectUrl() ?? OAUTH_REDIRECT);
+  if (parsed.kind === 'none') return null;
+  if (parsed.kind === 'error') return { error: parsed.message };
+  return finishSession(url);
 }

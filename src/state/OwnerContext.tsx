@@ -1,11 +1,14 @@
 /**
  * NurseVerse V3 — owner console access state.
  *
- * The owner console (platform stats, user/data management, security)
- * is protected by an owner PIN that only the platform owner sets and
- * knows. Only a salted SHA-256 hash is stored, on this device only,
- * under '@nurseverse/owner/v1'. There is no server check and no
- * recovery flow: forgetting the PIN means resetting local data.
+ * The owner console (platform stats, content publish control,
+ * user/data management, security) sits behind two gates: the server
+ * identity check in ownerAccess.ts (only Ahmed's account, role held
+ * server-side) and this on-device owner PIN as a second factor. Only
+ * a salted SHA-256 hash is stored, on this device only, under
+ * '@nurseverse/owner/v1'. There is no PIN recovery flow: forgetting
+ * it means resetting local data and setting a new one as the verified
+ * owner. Repeated wrong PINs lock unlocking for a cooling-off period.
  *
  * "Unlocked" is in-memory only — the console locks again every time
  * the app restarts, and the owner can lock it manually at any time.
@@ -32,6 +35,8 @@ export interface OwnerContextValue {
   isSetup: boolean;
   /** True while the console is unlocked. In-memory only. */
   unlocked: boolean;
+  /** Epoch ms until which unlock attempts are refused (0 = not locked out). */
+  lockedUntil: number;
   /** Sets the first owner PIN. Returns false when the PIN is invalid or one exists. */
   setupOwnerPin: (pin: string) => boolean;
   /** Unlocks the console. Returns false on a wrong PIN or when no PIN is set. */
@@ -46,20 +51,37 @@ export interface OwnerContextValue {
 
 const OwnerContext = createContext<OwnerContextValue | null>(null);
 
-function parsePersisted(raw: string | null): string | null {
-  if (!raw) return null;
+interface PersistedOwner {
+  pinHash: string | null;
+  failures: number;
+  lockedUntil: number;
+}
+
+export const OWNER_MAX_FAILURES = 5;
+export const OWNER_LOCKOUT_MS = 60_000;
+
+function parsePersisted(raw: string | null): PersistedOwner {
+  const empty: PersistedOwner = { pinHash: null, failures: 0, lockedUntil: 0 };
+  if (!raw) return empty;
   try {
     const parsed: unknown = JSON.parse(raw);
-    if (typeof parsed !== 'object' || parsed === null) return null;
-    const hash = (parsed as { pinHash?: unknown }).pinHash;
-    return typeof hash === 'string' && /^[0-9a-f]{64}$/.test(hash) ? hash : null;
+    if (typeof parsed !== 'object' || parsed === null) return empty;
+    const p = parsed as { pinHash?: unknown; failures?: unknown; lockedUntil?: unknown };
+    return {
+      pinHash:
+        typeof p.pinHash === 'string' && /^[0-9a-f]{64}$/.test(p.pinHash) ? p.pinHash : null,
+      failures: typeof p.failures === 'number' && p.failures > 0 ? Math.floor(p.failures) : 0,
+      lockedUntil: typeof p.lockedUntil === 'number' && p.lockedUntil > 0 ? p.lockedUntil : 0,
+    };
   } catch {
-    return null;
+    return empty;
   }
 }
 
 export function OwnerProvider({ children }: { children: React.ReactNode }) {
   const [pinHash, setPinHash] = useState<string | null>(null);
+  const [failures, setFailures] = useState(0);
+  const [lockedUntil, setLockedUntil] = useState(0);
   const [unlocked, setUnlocked] = useState(false);
   const [loaded, setLoaded] = useState(false);
   const hasLoadedRef = useRef(false);
@@ -69,7 +91,11 @@ export function OwnerProvider({ children }: { children: React.ReactNode }) {
     (async () => {
       try {
         const stored = parsePersisted(await AsyncStorage.getItem(OWNER_STORAGE_KEY));
-        if (!cancelled) setPinHash(stored);
+        if (!cancelled) {
+          setPinHash(stored.pinHash);
+          setFailures(stored.failures);
+          setLockedUntil(stored.lockedUntil);
+        }
       } catch {
         // Storage unavailable — owner console treated as not set up.
       } finally {
@@ -84,26 +110,31 @@ export function OwnerProvider({ children }: { children: React.ReactNode }) {
     };
   }, []);
 
-  const persist = useCallback(async (hash: string | null) => {
-    if (!hasLoadedRef.current) return;
-    try {
-      if (hash === null) {
-        await AsyncStorage.removeItem(OWNER_STORAGE_KEY);
-      } else {
-        await AsyncStorage.setItem(OWNER_STORAGE_KEY, JSON.stringify({ pinHash: hash }));
+  const persist = useCallback(
+    async (next: PersistedOwner) => {
+      if (!hasLoadedRef.current) return;
+      try {
+        if (next.pinHash === null) {
+          await AsyncStorage.removeItem(OWNER_STORAGE_KEY);
+        } else {
+          await AsyncStorage.setItem(OWNER_STORAGE_KEY, JSON.stringify(next));
+        }
+      } catch {
+        // Storage unavailable — state stays in memory only.
       }
-    } catch {
-      // Storage unavailable — state stays in memory only.
-    }
-  }, []);
+    },
+    [],
+  );
 
   const setupOwnerPin = useCallback(
     (pin: string): boolean => {
       if (pinHash !== null || !isValidOwnerPin(pin)) return false;
       const hash = hashOwnerPin(pin);
       setPinHash(hash);
+      setFailures(0);
+      setLockedUntil(0);
       setUnlocked(true);
-      void persist(hash);
+      void persist({ pinHash: hash, failures: 0, lockedUntil: 0 });
       return true;
     },
     [pinHash, persist],
@@ -111,11 +142,28 @@ export function OwnerProvider({ children }: { children: React.ReactNode }) {
 
   const unlockOwner = useCallback(
     (pin: string): boolean => {
-      if (pinHash === null || !verifyOwnerPin(pinHash, pin)) return false;
+      if (pinHash === null) return false;
+      if (Date.now() < lockedUntil) return false;
+      if (!verifyOwnerPin(pinHash, pin)) {
+        const nextFailures = failures + 1;
+        const nextLockedUntil =
+          nextFailures >= OWNER_MAX_FAILURES ? Date.now() + OWNER_LOCKOUT_MS : lockedUntil;
+        setFailures(nextFailures >= OWNER_MAX_FAILURES ? 0 : nextFailures);
+        setLockedUntil(nextLockedUntil);
+        void persist({
+          pinHash,
+          failures: nextFailures >= OWNER_MAX_FAILURES ? 0 : nextFailures,
+          lockedUntil: nextLockedUntil,
+        });
+        return false;
+      }
+      setFailures(0);
+      setLockedUntil(0);
+      void persist({ pinHash, failures: 0, lockedUntil: 0 });
       setUnlocked(true);
       return true;
     },
-    [pinHash],
+    [pinHash, failures, lockedUntil, persist],
   );
 
   const lockOwner = useCallback(() => setUnlocked(false), []);
@@ -126,7 +174,7 @@ export function OwnerProvider({ children }: { children: React.ReactNode }) {
       if (!isValidOwnerPin(newPin)) return false;
       const hash = hashOwnerPin(newPin);
       setPinHash(hash);
-      void persist(hash);
+      void persist({ pinHash: hash, failures: 0, lockedUntil: 0 });
       return true;
     },
     [pinHash, persist],
@@ -136,8 +184,10 @@ export function OwnerProvider({ children }: { children: React.ReactNode }) {
     (currentPin: string): boolean => {
       if (pinHash === null || !verifyOwnerPin(pinHash, currentPin)) return false;
       setPinHash(null);
+      setFailures(0);
+      setLockedUntil(0);
       setUnlocked(false);
-      void persist(null);
+      void persist({ pinHash: null, failures: 0, lockedUntil: 0 });
       return true;
     },
     [pinHash, persist],
@@ -148,13 +198,14 @@ export function OwnerProvider({ children }: { children: React.ReactNode }) {
       loaded,
       isSetup: pinHash !== null,
       unlocked,
+      lockedUntil,
       setupOwnerPin,
       unlockOwner,
       lockOwner,
       changeOwnerPin,
       removeOwnerPin,
     }),
-    [loaded, pinHash, unlocked, setupOwnerPin, unlockOwner, lockOwner, changeOwnerPin, removeOwnerPin],
+    [loaded, pinHash, unlocked, lockedUntil, setupOwnerPin, unlockOwner, lockOwner, changeOwnerPin, removeOwnerPin],
   );
 
   return <OwnerContext.Provider value={value}>{children}</OwnerContext.Provider>;

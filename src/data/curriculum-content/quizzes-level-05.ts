@@ -24,6 +24,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "saves the patient energy",
           "is required daily by policy"
         ],
+        optionsAr: [
+          "يحافظ على نظافة الشراشف",
+          "يسمح بفحص وتقييم كاملين للجلد",
+          "يوفر طاقة المريض",
+          "مطلوب يومياً حسب السياسة"
+        ],
         correctIndex: 1,
         explanation: "It is the best chance to see the whole skin surface and detect change.",
         explanationAr: "أفضل فرصة لرؤية سطح الجلد كله وملاحظة التغير."
@@ -37,6 +43,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "The arms",
           "The perineum",
           "The back"
+        ],
+        optionsAr: [
+          "الوجه",
+          "الذراعان",
+          "منطقة العجان",
+          "الظهر"
         ],
         correctIndex: 2,
         explanation: "It is the dirtiest area and needs a separate cloth and water.",
@@ -52,6 +64,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "ask the patient to sit in a chair",
           "check for movement restrictions and gather all equipment"
         ],
+        optionsAr: [
+          "رفع السرير إلى أعلى وضعية",
+          "فتح الستائر للإضاءة",
+          "الطلب من المريض الجلوس على الكرسي",
+          "التحقق من قيود الحركة وتجميع جميع المعدات"
+        ],
         correctIndex: 3,
         explanation: "Restrictions guide how the patient can be moved, and gathering first avoids leaving them exposed.",
         explanationAr: "القيود تحدد كيفية تحريك المريض والجمع أولاً يمنع ترك المريض مكشوفاً."
@@ -65,6 +83,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A mole present for years",
           "Dry skin on the elbows",
           "A request for a warmer room"
+        ],
+        optionsAr: [
+          "منطقة حمراء فوق العجز لا تبيض عند الضغط",
+          "شامة موجودة منذ سنوات",
+          "جلد جاف على المرفقين",
+          "طلب غرفة أكثر دفئاً"
         ],
         correctIndex: 0,
         explanation: "Non-blanching redness over a pressure point is early pressure injury.",
@@ -80,6 +104,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "ask the patient to lie on the operated side",
           "skip the back and perineal care"
         ],
+        optionsAr: [
+          "تقليب المريض بحرية للوصول إلى الظهر",
+          "اتباع احتياطات الحركة الموصوفة أثناء الغسل والتقليب",
+          "الطلب من المريض الاستلقاء على الجانب الذي أجريت فيه الجراحة",
+          "تخطي العناية بالظهر والعجان"
+        ],
         correctIndex: 1,
         explanation: "Hip precautions protect against dislocation, and care adapts to them.",
         explanationAr: "احتياطات الورك تحمي من الخلع والرعاية تتكيف معها."
@@ -93,6 +123,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "refuse because of infection risk",
           "let them do it and assist with the areas they cannot reach",
           "wait until the end of the shift"
+        ],
+        optionsAr: [
+          "القيام بكل شيء لتوفير الوقت",
+          "الرفض بسبب خطر العدوى",
+          "السماح له بفعل ذلك والمساعدة في المناطق التي لا يطالها",
+          "الانتظار حتى نهاية المناوبة"
         ],
         correctIndex: 2,
         explanation: "Self-care preserves dignity and function and shows what the patient can do.",
@@ -108,6 +144,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "It prevents muscle wasting",
           "Moisture there promotes infection and skin breakdown"
         ],
+        optionsAr: [
+          "يقلل من استخدام الغسيل",
+          "يدفئ المريض بشكل أسرع",
+          "يمنع ضمور العضلات",
+          "الرطوبة هناك تحفز العدوى وتكوس الجلد"
+        ],
         correctIndex: 3,
         explanation: "Trapped moisture macerates skin and supports fungal and bacterial growth.",
         explanationAr: "الرطوبة المحتجزة تُنقع الجلد وتدعم النمو الفطري والبكتيري."
@@ -121,6 +163,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "finish quickly with the same water",
           "add hot water directly to the basin",
           "use a dry cloth instead"
+        ],
+        optionsAr: [
+          "تغيير الماء قبل الاستمرار",
+          "الإنهاء بسرعة بنفس الماء",
+          "إضافة الماء الساخن مباشرة إلى الحوض",
+          "استخدام قطعة قماش جافة بدلاً من ذلك"
         ],
         correctIndex: 0,
         explanation: "Cool soiled water is uncomfortable and spreads contamination.",
@@ -136,6 +184,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A healed scar",
           "Fine hair growth on the arm"
         ],
+        optionsAr: [
+          "جلد وردي دافئ",
+          "قدم باردة وشاحبة مع نبض ضعيف",
+          "ندبة ملتئمة",
+          "نمو شعر خفيف على الذراع"
+        ],
         correctIndex: 1,
         explanation: "Coolness, pallor and weak pulses suggest reduced arterial flow.",
         explanationAr: "البرودة والشحوب وضعف النبض توحي بانخفاض التدفق الشرياني."
@@ -149,6 +203,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "explain that it is hospital routine",
           "pause, cover the patient, acknowledge the feeling and ask how they want to proceed",
           "ask a colleague to take over without explanation"
+        ],
+        optionsAr: [
+          "الإنهاء بسرعة وعدم قول أي شيء",
+          "شرح أن هذا روتين للمستشفى",
+          "التوقف، تغطية المريض، الاعتراف بالشعور والسؤال عن كيفية المتابعة",
+          "الطلب من زميل تولى الأمر دون توضيح"
         ],
         correctIndex: 2,
         explanation: "Dignity and control matter more than speed, and the patient should decide how care continues.",
@@ -164,6 +224,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "bathe only when the patient is asleep",
           "simplify the task, keep the routine familiar and stop if distress rises"
         ],
+        optionsAr: [
+          "إكمال الحمام بسرعة مع موظفين اثنين يمسكان المريض",
+          "إعطاء مهدئ قبل كل حمام",
+          "الاستحمام فقط عندما يكون المريض نائماً",
+          "تبسيط المهمة، الحفاظ على الروتين مألوفاً والتوقف إذا زاد الضيق"
+        ],
         correctIndex: 3,
         explanation: "A familiar routine and a calm approach reduce agitation better than force or sedation.",
         explanationAr: "الروتين المألوف والنهج الهادئ يقللان الهياج أفضل من الإجبار أو التهدئة."
@@ -177,6 +243,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "assume it came from the transfer",
           "write \"old bruise\" in the notes",
           "ask the family to explain it"
+        ],
+        optionsAr: [
+          "توثيقها بدقة، إبلاغ الممرض المسؤول واتباع عملية الحماية",
+          "افترض أنها جاءت من عملية النقل",
+          "كتابة \"كدمة قديمة\" في الملاحظات",
+          "الطلب من العائلة تفسير ذلك"
         ],
         correctIndex: 0,
         explanation: "Unexplained injury may indicate harm and requires the safeguarding route, not an assumption.",
@@ -203,6 +275,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "reduces the risk of aspiration pneumonia",
           "is required once a week"
         ],
+        optionsAr: [
+          "يحسن المظهر فقط",
+          "يستبدل تنظيف الأسنان بالفرشاة في المنزل",
+          "يقلل من خطر ذات الرئة بالاستنشاق",
+          "مطلوب مرة واحدة في الأسبوع"
+        ],
         correctIndex: 2,
         explanation: "Oral bacteria are a leading source of hospital-acquired pneumonia in dependent patients.",
         explanationAr: "بكتيريا الفم مصدر رئيسي للالتهاب الرئوي المكتسب في المستشفى."
@@ -216,6 +294,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Sitting fully upright without suction",
           "Standing at the sink",
           "Semi-upright or side-lying with the head low and suction ready"
+        ],
+        optionsAr: [
+          "مسطح على الظهر مع فتح الفم على وسعه",
+          "جالوس بشكل كامل دون شفط",
+          "واقف عند الحوض",
+          "شبه قائم أو مستلق على الجنب مع انخفاض الرأس وجاهزية الشفط"
         ],
         correctIndex: 3,
         explanation: "Gravity drainage plus suction protects the airway from aspirated fluid.",
@@ -231,6 +315,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "in the patient’s drinking glass",
           "only by the patient"
         ],
+        optionsAr: [
+          "فوق حوض محمي، وليس بالماء الساخن",
+          "في ماء ساخن لتعقيمها",
+          "في كوب شرب المريض",
+          "من قبل المريض فقط"
+        ],
         correctIndex: 0,
         explanation: "Heat warps dentures and a dropped one breaks, so protect the basin and avoid heat.",
         explanationAr: "الحرارة تلوي الطقم والسقوط يكسره فاحمِ الحوض وتجنب الحرارة."
@@ -244,6 +334,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "at least twice a day and often more",
           "once a week",
           "not at all because they are not eating"
+        ],
+        optionsAr: [
+          "فقط عندما يطلبون ذلك",
+          "على الأقل مرتين في اليوم وغالباً أكثر",
+          "مرة واحدة في الأسبوع",
+          "ليس إطلاقاً لكونهم لا يأكلون"
         ],
         correctIndex: 1,
         explanation: "Without food and fluid the mouth dries faster, so care is needed more, not less.",
@@ -259,6 +355,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "report it and provide gentle frequent care with a bland rinse",
           "ignore it as expected"
         ],
+        optionsAr: [
+          "يستخدم غسول فم مطهر قوي",
+          "يفرك القرحة بفرشاة خشنة",
+          "يبلغ عنه ويقدم عناية لطيفة متكررة بغسول خفيف",
+          "يتجاهله كأمر متوقع"
+        ],
         correctIndex: 2,
         explanation: "Mucosal breakdown can become an infection portal, so it is reported and treated gently.",
         explanationAr: "تسلخ الغشاء المخاطي قد يصبح مدخلاً للعدوى فيُبلَّغ ويُعالج بلطف."
@@ -272,6 +374,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Mild dryness",
           "A missing molar lost years ago",
           "A white patch that does not scrape off and does not heal"
+        ],
+        optionsAr: [
+          "لسان مغطى لدى مريض صائم",
+          "جفاف خفيف",
+          "ضرس مفقود منذ سنوات",
+          "بقعة بيضاء لا تكشط ولا تلتئم"
         ],
         correctIndex: 3,
         explanation: "A persistent white patch needs assessment for infection or malignancy.",
@@ -287,6 +395,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "hair only",
           "feet only"
         ],
+        optionsAr: [
+          "فتحة الأنف والشفاه بسبب الاحتكاك والجفاف",
+          "الأذنين فقط",
+          "الشعر فقط",
+          "القدمين فقط"
+        ],
         correctIndex: 0,
         explanation: "The tube rubs the nostril and keeps the mouth open and dry.",
         explanationAr: "الأنبوب يحتك بالمنخر ويبقي الفم مفتوحاً وجافاً."
@@ -300,6 +414,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "clean the mouth to reduce the bacterial load drawn into the airway",
           "remove the tube",
           "give a hot drink"
+        ],
+        optionsAr: [
+          "يقطر الماء في الفغرة",
+          "ينظف الفم لتقليل العبء البكتيري المسحوب إلى مجرى الهواء",
+          "يزيل الأنبوب",
+          "يعطي مشروباً ساخناً"
         ],
         correctIndex: 1,
         explanation: "Suctioning pulls oral secretions down, so cleaning first reduces the inoculum.",
@@ -315,6 +435,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "use a soft swab or an adapted brush and clean all mouth surfaces",
           "give chewing gum instead"
         ],
+        optionsAr: [
+          "يتخطى التنظيف بالفرشاة ويستخدم غسول الفم فقط",
+          "يطلب من العائلة التنظيف مرة في الأسبوع",
+          "يستخدم مسحة ناعمة أو فرشاة مكيّفة وينظف جميع أسطح الفم",
+          "يعطي علكة بدلاً من ذلك"
+        ],
         correctIndex: 2,
         explanation: "Mechanical cleaning of all surfaces is what removes plaque, and adaptations make it possible.",
         explanationAr: "التنظيف الميكانيكي لكل الأسطح هو ما يزيل اللويحة والتكييفات تجعله ممكناً."
@@ -328,6 +454,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "stop mouth care permanently",
           "wait for a dentist to do all care",
           "try a calm approach at a settled time, use a small swab and clean what is possible"
+        ],
+        optionsAr: [
+          "يفتح الفم بالقوة باستخدام خافض لسان",
+          "يوقف العناية بالفم نهائياً",
+          "ينتظر طبيب أسنان للقيام بكل العناية",
+          "يجرب نهجاً هادئاً في وقت مستقر، ويستخدم مسحة صغيرة وينظف ما هو ممكن"
         ],
         correctIndex: 3,
         explanation: "Gentle, staged care at the right moment achieves cleaning without force or distress.",
@@ -343,6 +475,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "floss twice daily",
           "use a firm toothpick"
         ],
+        optionsAr: [
+          "يستخدم فرشاة ناعمة جداً أو مسحات إسفنجية ويتجنب استخدام خيط الأسنان، ويبلغ عن النزف",
+          "ينظف بحزم لإزالة اللويحة",
+          "يستخدم خيط الأسنان مرتين يومياً",
+          "يستخدم خلال أسنان صلب"
+        ],
         correctIndex: 0,
         explanation: "Severe thrombocytopenia makes even minor trauma bleed, so care becomes gentler and the finding is escalated.",
         explanationAr: "نقص الصفائح الشديد يجعل أدنى رض نزفاً فتصبح العناية ألطف وتُصعّد النتيجة."
@@ -356,6 +494,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Suction available, small fluid volume, side-lying, and cleaning before meals",
           "Cleaning only in the morning",
           "Using a hard brush with plenty of water"
+        ],
+        optionsAr: [
+          "شطفات واسعة بغسول الفم بعد الوجبات",
+          "الشفط متوفر، حجم سائل صغير، الاستلقاء الجانبي، والتنظيف قبل الوجبات",
+          "التنظيف في الصباح فقط",
+          "استخدام فرشاة صلبة مع الكثير من الماء"
         ],
         correctIndex: 1,
         explanation: "Timing care before meals plus airway protection reduces the bacterial load aspirated with eating.",
@@ -382,6 +526,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "the abdomen and chest",
           "the sacrum and heels"
         ],
+        optionsAr: [
+          "باطن اليدين والقدمين",
+          "فروة الرأس والحاجبين",
+          "البطن والصدر",
+          "العجز والكعبين"
+        ],
         correctIndex: 3,
         explanation: "Bony prominences under body weight are the sacrum and heels.",
         explanationAr: "البروزات العظمية تحت وزن الجسم هي العجز والكعبان."
@@ -395,6 +545,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "a shallow open wound",
           "exposed bone",
           "a blister with full-thickness loss"
+        ],
+        optionsAr: [
+          "جلد سليم مع احمرار لا يبيض عند الضغط",
+          "جرح مفتوح سطحي",
+          "عظم مكشوف",
+          "بثرة مع فقدان كامل سُمك الجلد"
         ],
         correctIndex: 0,
         explanation: "The skin is unbroken and the redness does not fade with pressure.",
@@ -410,6 +566,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Apply a heat lamp to the heels",
           "Rest the heels on a doughnut cushion"
         ],
+        optionsAr: [
+          "تدليك الكعبين كل مناوبة",
+          "وضع وسادة تحت الساقين بحيث يرتفع الكعبان",
+          "تطبيق مصباح حراري على الكعبين",
+          "إراحة الكعبين على وسادة دائرية مفرغة"
+        ],
         correctIndex: 1,
         explanation: "Floating the heels removes pressure; the other measures add harm.",
         explanationAr: "تعويم الكعبين يزيل الضغط وبقية الإجراءات تضيف ضرراً."
@@ -423,6 +585,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "once a day",
           "every two to four hours, or more often if needed",
           "only when the patient asks"
+        ],
+        optionsAr: [
+          "كل ثماني ساعات",
+          "مرة واحدة في اليوم",
+          "كل ساعتين إلى أربع ساعات، أو بشكل متكرر أكثر إذا لزم الأمر",
+          "فقط عندما يطلب المريض"
         ],
         correctIndex: 2,
         explanation: "Two to four hours is the standard minimum with individual adjustment.",
@@ -438,6 +606,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "vibration",
           "shear"
         ],
+        optionsAr: [
+          "الضغط فقط",
+          "الاحتكاك فقط",
+          "الاهتزاز",
+          "القص (shear)"
+        ],
         correctIndex: 3,
         explanation: "Shear tears vessels as the skeleton moves under stationary skin.",
         explanationAr: "القص يمزق الأوعية عند تحرك الهيكل تحت جلد ثابت."
@@ -451,6 +625,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "accept the score and take no action",
           "repeat the score until it changes",
           "document only"
+        ],
+        optionsAr: [
+          "تطبيق الوقاية بناءً على التقييم السريري بغض النظر عن الدرجة",
+          "قبول الدرجة وعدم اتخاذ أي إجراء",
+          "إعادة تقييم الدرجة حتى تتغير",
+          "التوثيق فقط"
         ],
         correctIndex: 0,
         explanation: "The score supports but does not replace clinical judgment.",
@@ -466,6 +646,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "The palms of the hands",
           "The hairline"
         ],
+        optionsAr: [
+          "منتصف البطن",
+          "خلف الأذنين من القنية الأنفية وأنابيب الأكسجين",
+          "باطن اليدين",
+          "خط الشعر"
+        ],
         correctIndex: 1,
         explanation: "Tubing and masks press on thin skin and cartilage.",
         explanationAr: "الأنابيب والأقنعة تضغط على جلد رقيق وغضروف."
@@ -479,6 +665,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "stage 2",
           "a deep tissue pressure injury",
           "a bruise needing no action"
+        ],
+        optionsAr: [
+          "المرحلة الأولى",
+          "المرحلة الثانية",
+          "إصابة ضغط الأنسجة العميقة",
+          "كدمة لا تحتاج إلى إجراء"
         ],
         correctIndex: 2,
         explanation: "Purple intact skin signals damage to deeper tissue.",
@@ -494,6 +686,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Vitamin C alone",
           "Adequate protein and fluid with dietitian review"
         ],
+        optionsAr: [
+          "نظام غذائي منخفض البروتين",
+          "تقييد السوائل لجميع المرضى",
+          "فيتامين C بمفرده",
+          "بروتين كافٍ وسوائل مع مراجعة اختصاصي التغذية"
+        ],
         correctIndex: 3,
         explanation: "Protein supports tissue repair and fluid maintains skin perfusion.",
         explanationAr: "البروتين يدعم إصلاح الأنسجة والسوائل تحفظ تروية الجلد."
@@ -507,6 +705,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "keeping the patient flat and still",
           "massaging pressure areas",
           "waiting until admission to assess"
+        ],
+        optionsAr: [
+          "تخفيف الضغط عن العجز والكعبين وتغيير الوضعية بحسب ما تسمح به الإصابة",
+          "إبقاء المريض مسطحاً وثابتاً",
+          "تدليك مناطق الضغط",
+          "الانتظار حتى القبول للتقييم"
         ],
         correctIndex: 0,
         explanation: "Hard surfaces and immobility create pressure injury fast, so early offloading matters.",
@@ -522,6 +726,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "cover it and reassess in a week",
           "clean it with alcohol"
         ],
+        optionsAr: [
+          "تسجيلها كحالة مكتسبة بالمستشفى",
+          "توثيقها كحالة موجودة عند الدخول، وبدء خطة ضغط والتصعيد",
+          "تغطيتها وإعادة تقييمها خلال أسبوع",
+          "تنظيفها بالكحول"
+        ],
         correctIndex: 1,
         explanation: "Documenting it as present on admission protects the patient and the record, and it needs a plan now.",
         explanationAr: "توثيقها كموجودة عند الدخول يحمي المريض والسجل وتحتاج خطة الآن."
@@ -535,6 +745,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "One position held all night to allow sleep",
           "A written schedule, slide sheet, recorded positions and skin checks each turn",
           "Turning only when the family visits"
+        ],
+        optionsAr: [
+          "التقليب متى ما كان أي شخص متفرغاً",
+          "وضعية واحدة طوال الليل للسماح بالنوم",
+          "جدول مكتوب، ورقة انزلاق، تسجيل الوضعيات وفحص الجلد مع كل تقليب",
+          "التقليب فقط عند زيارة العائلة"
         ],
         correctIndex: 2,
         explanation: "A documented schedule with equipment and skin checks is what makes prevention reliable.",
@@ -561,6 +777,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "once per shift",
           "only when the patient complains"
         ],
+        optionsAr: [
+          "كل ساعتين إلى أربع ساعات",
+          "كل ثماني ساعات",
+          "مرة واحدة في كل مناوبة",
+          "فقط عندما يشتكي المريض"
+        ],
         correctIndex: 0,
         explanation: "Two to four hours is the standard, adjusted to skin tolerance.",
         explanationAr: "ساعتان إلى أربع هي المعتاد مع تعديل بحسب تحمل الجلد."
@@ -574,6 +796,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A patient with an unstable spinal injury",
           "A patient with a cold",
           "A patient requesting a position change"
+        ],
+        optionsAr: [
+          "مريض يعاني من كسور ملتئمة",
+          "مريض مصاب بإصابة غير مستقرة في العمود الفقري",
+          "مريض يعاني من نزلة برد",
+          "مريض يطلب تغيير الوضعية"
         ],
         correctIndex: 1,
         explanation: "An unstable spine needs a coordinated log roll with several people.",
@@ -589,6 +817,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A 30-degree tilt supported by a pillow behind the back",
           "Sitting upright in bed"
         ],
+        optionsAr: [
+          "وضعية الاستلقاء الجانبي الكامل بزاوية 90 درجة",
+          "الاستلقاء مسطحاً على الظهر بدون وسادة",
+          "إمالة بزاوية 30 درجة مدعومة بوسادة خلف الظهر",
+          "الجلوس منتصباً في السرير"
+        ],
         correctIndex: 2,
         explanation: "A 30-degree tilt spreads load instead of concentrating it on the trochanter.",
         explanationAr: "الميل ٣٠ درجة يوزع الحمل بدل تركيزه على المدور."
@@ -602,6 +836,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Pulling the draw sheet alone",
           "Twisting while lifting",
           "Using a slide sheet or hoist and working at the bed’s raised height"
+        ],
+        optionsAr: [
+          "رفع المريض من الذراعين مع ثني الظهر",
+          "سحب ملاءة السحب وحدها",
+          "الالتواء أثناء الرفع",
+          "استخدام ورقة انزلاق أو رافعة والعمل على ارتفاع السرير المرتفع"
         ],
         correctIndex: 3,
         explanation: "Equipment and correct bed height remove the load from the spine.",
@@ -617,6 +857,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "document the reading and continue",
           "increase the oxygen without reassessing"
         ],
+        optionsAr: [
+          "إعادة تغيير الوضعية لتحسين الأكسجة وإعادة التقييم، مع التصعيد إذا لم تتحسن",
+          "ترك المريض في الوضعية الجديدة",
+          "توثيق القراءة والاستمرار",
+          "زيادة الأكسجين دون إعادة تقييم"
+        ],
         correctIndex: 0,
         explanation: "Positioning affects ventilation, and a falling saturation means the position is not tolerated.",
         explanationAr: "الوضعية تؤثر على التهوية وانخفاض التشبع يعني عدم تحملها."
@@ -630,6 +876,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Between the knees, under the upper arm and behind the back",
           "Under the heels",
           "Across the chest"
+        ],
+        optionsAr: [
+          "تحت الرأس فقط",
+          "بين الركبتين، وتحت الذراع العلوية، وخلف الظهر",
+          "تحت الكعبين",
+          "عبر الصدر"
         ],
         correctIndex: 1,
         explanation: "Supporting the limbs and back maintains alignment and relieves pressure points.",
@@ -645,6 +897,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "keep the hip relatively straight and the line secured to avoid kinking",
           "involve removing the line"
         ],
+        optionsAr: [
+          "ثني الورك بزاوية 90 درجة",
+          "تجنبه طوال فترة التنويم",
+          "إبقاء الورك مستقيماً نسبياً وتثبيت الخط لتجنب التواءه",
+          "يتضمن إزالة الخط"
+        ],
         correctIndex: 2,
         explanation: "Hip flexion can kink or dislodge the line and distort the trace.",
         explanationAr: "ثني الورك قد يثني الخط أو يزيله ويشوه الموجة."
@@ -658,6 +916,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "It makes the bed easier to make",
           "It prevents constipation",
           "It reduces shear and pressure over the sacrum and buttocks"
+        ],
+        optionsAr: [
+          "يحسن رؤية المريض",
+          "يجعل ترتيب السرير أسهل",
+          "يمنع الإمساك",
+          "يقلل من قوى القص والضغط على العجز والألياف"
         ],
         correctIndex: 3,
         explanation: "A raised backrest slides the patient down and increases sacral shear.",
@@ -673,6 +937,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Pull the arms and then the legs",
           "Turn without checking the tubes"
         ],
+        optionsAr: [
+          "الشرح، وضع ورقة الانزلاق، تنسيق العد، التقليب، دعم الأطراف وفحص الأنابيب",
+          "التقليب أولاً والشرح لاحقاً",
+          "سحب الذراعين ثم الساقين",
+          "التقليب دون فحص الأنابيب"
+        ],
         correctIndex: 0,
         explanation: "Explanation, equipment, coordination and checking lines prevent injury and dislodgement.",
         explanationAr: "الشرح والأدوات والتنسيق وفحص الخطوط تمنع الإصابة والانفصال."
@@ -686,6 +956,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "two staff, pre-oxygenation, tube secured, and abandon the turn if saturation drops further",
           "turning without securing the tube",
           "disconnecting the circuit to make it easier"
+        ],
+        optionsAr: [
+          "ممرض واحد يقلب بسرعة",
+          "طاقم من شخصين، إعطاء أكسجين مسبق، تثبيت الأنبوب، وإيقاف التقليب إذا انخفض التشبع أكثر",
+          "التقليب دون تثبيت الأنبوب",
+          "فصل الدائرة لتسهيل الأمر"
         ],
         correctIndex: 1,
         explanation: "Unstable respiratory patients need planned, staffed turns with a clear stop point.",
@@ -701,6 +977,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "reposition to relieve the kink and check that bubbling and drainage resume",
           "raise the drain above the chest"
         ],
+        optionsAr: [
+          "ترك الأنبوب لأن المصرف سيعوض",
+          "إغلاق الأنبوب بشكل دائم",
+          "تغيير الوضعية لتخفيف الالتواء والتأكد من استئناف الفقاعات والتصريف",
+          "رفع المصرف فوق مستوى الصدر"
+        ],
         correctIndex: 2,
         explanation: "A kinked tube stops drainage and can cause tension pneumothorax; it must be relieved and checked.",
         explanationAr: "الأنبوب المنثني يوقف التصريف وقد يسبب استرواحاً ضاغطاً فيجب إزالته والتحقق."
@@ -714,6 +996,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "stop all turning",
           "give a stronger sedative instead of analgesia",
           "assess the shoulder, premedicate before turning and modify the position to avoid the painful side"
+        ],
+        optionsAr: [
+          "الاستمرار في نفس التقليب للحفاظ على الجدول",
+          "إيقاف كل عمليات التقليب",
+          "إعطاء مهدئ أقوى بدلاً من المسكن",
+          "تقييم الكتف، إعطاء مسكن قبل التقليب وتعديل الوضعية لتجنب الجانب المؤلم"
         ],
         correctIndex: 3,
         explanation: "Unmanaged pain makes turning intolerable and a modified plan keeps prevention going.",
@@ -740,6 +1028,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "slide sheets",
           "transfer boards"
         ],
+        optionsAr: [
+          "استخدام الرافعة",
+          "الرفع اليدوي الناتج عن الاعتياد",
+          "ملايات الانزلاق",
+          "ألواح النقل"
+        ],
         correctIndex: 1,
         explanation: "Habitual manual lifting is the main avoidable cause.",
         explanationAr: "الرفع اليدوي المعتاد هو السبب الرئيسي القابل للمنع."
@@ -753,6 +1047,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A patient who walks to the bathroom",
           "A patient who cannot bear weight",
           "A patient who can step with assistance"
+        ],
+        optionsAr: [
+          "مريض يستطيع الوقوف باستخدام الإطار",
+          "مريض يمشي إلى الحمام",
+          "مريض لا يستطيع تحمل الوزن",
+          "مريض يستطيع الخطو بمساعدة"
         ],
         correctIndex: 2,
         explanation: "Inability to bear weight makes manual transfer unsafe for both people.",
@@ -768,6 +1068,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "the visiting hours",
           "the sling, the battery and the safe working load"
         ],
+        optionsAr: [
+          "شعر المريض",
+          "جدول مناوبات القسم",
+          "ساعات الزيارة",
+          "حزام الرفع، البطارية، وحمل العمل الآمن"
+        ],
         correctIndex: 3,
         explanation: "A faulty sling or flat battery mid-transfer endangers the patient.",
         explanationAr: "الحمالة المعيبة أو البطارية الفارغة أثناء النقل تعرض المريض للخطر."
@@ -781,6 +1087,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "lift the patient off the floor",
           "restrain an agitated patient",
           "replace a walking frame"
+        ],
+        optionsAr: [
+          "توفير تثبيت آمن بالقرب من مركز ثقل المريض",
+          "رفع المريض عن الأرض",
+          "تقييد مريض مضطرب",
+          "استبدال إطار المشي"
         ],
         correctIndex: 0,
         explanation: "It gives control without pulling on arms or clothing.",
@@ -796,6 +1108,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "grab the arms and pull upward",
           "step away and let them fall"
         ],
+        optionsAr: [
+          "إبقاؤه في وضع مستقيم باستخدام الظهر",
+          "أن ينزل المريض بطريقة متحكم بها وحماية الرأس",
+          "إمساك الذراعين والسحب للأعلى",
+          "الابتعاد وتركه يسقط"
+        ],
         correctIndex: 1,
         explanation: "A controlled lowering prevents injury to both people; catching with the back injures the nurse.",
         explanationAr: "الإنزال المضبوط يمنع إصابة الطرفين وإمساك المريض بالظهر يصيب الممرض."
@@ -809,6 +1127,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A slide sheet alone",
           "A sit-to-stand hoist",
           "A transfer board only"
+        ],
+        optionsAr: [
+          "رافعة كاملة مع حزام رفع",
+          "ملاية انزلاق بمفردها",
+          "رافعة الوقوف والجلوس",
+          "لوح نقل فقط"
         ],
         correctIndex: 2,
         explanation: "A sit-to-stand device uses the patient’s remaining strength safely.",
@@ -824,6 +1148,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "try to restart the hoist repeatedly",
           "keep the patient calm and still, lower safely and get help before moving again"
         ],
+        optionsAr: [
+          "سحب المريض من الحزام يدوياً",
+          "ترك المريض معلقاً وإحضار زميل",
+          "محاولة إعادة تشغيل الرافعة بشكل متكرر",
+          "الحفاظ على هدوء المريض وثباته، والنزول بأمان وطلب المساعدة قبل التحرك مجدداً"
+        ],
         correctIndex: 3,
         explanation: "An unexpected manual lift from a suspended position is dangerous; support and help come first.",
         explanationAr: "الرفع اليدوي المفاجئ من وضعية معلقة خطر والدعم والمساعدة أولاً."
@@ -837,6 +1167,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "It assigns blame to a colleague",
           "It is only needed if injury occurred",
           "It replaces incident reporting"
+        ],
+        optionsAr: [
+          "يكشف عن عخلات المعدات أو التدريب قبل أن يصاب أحد",
+          "يلقي اللوم على زميل",
+          "مطلوب فقط في حال حدوث إصابة",
+          "يستبدل الإبلاغ عن الحوادث"
         ],
         correctIndex: 0,
         explanation: "Near misses show where the system fails without harm having happened yet.",
@@ -852,6 +1188,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Lifting by the arms",
           "Asking the patient to grip the rails"
         ],
+        optionsAr: [
+          "سحب ملاية السحب بمفردها",
+          "استخدام ملاية انزلاق",
+          "الرفع من الذراعين",
+          "طلب من المريض الإمساك بالقضبان"
+        ],
         correctIndex: 1,
         explanation: "A slide sheet distributes the force and removes shear from the skin.",
         explanationAr: "ملاءة الانزلاق توزع القوة وتزيل القص عن الجلد."
@@ -865,6 +1207,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "lift manually with four people",
           "stop and arrange equipment rated for the weight before moving the patient",
           "use two slide sheets instead"
+        ],
+        optionsAr: [
+          "استخدام الرافعة بحذر مع طاقم إضافي",
+          "الرفع يدوياً بأربعة أشخاص",
+          "التوقف وترتيب معدات مصنفة للوزن قبل تحريك المريض",
+          "استخدام ملايتي انزلاق بدلاً من ذلك"
         ],
         correctIndex: 2,
         explanation: "Exceeding the safe working load risks catastrophic failure, so the equipment must match the weight.",
@@ -880,6 +1228,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "a slide board with the patient pulling",
           "a hoist with a sling and two staff, with the patient told what will happen"
         ],
+        optionsAr: [
+          "حزام مشي وممرض واحد",
+          "إطار مشي وتوجيه لفظي فقط",
+          "لوح انزلاق مع سحب المريض",
+          "رافعة مع حزام رفع واثنين من الموظفين، مع إخبار المريض بما سيحدث"
+        ],
         correctIndex: 3,
         explanation: "Unreliable cooperation removes the conditions needed for an assisted transfer.",
         explanationAr: "عدم موثوقية التعاون يلغي شروط النقل بمساعدة."
@@ -893,6 +1247,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Relying on the strongest staff for lifts",
           "Teaching one lifting technique to everyone",
           "Using manual lifting when equipment is busy"
+        ],
+        optionsAr: [
+          "تقييم التعامل عند القبول وتوفر المعدات لكل مستوى قدرة",
+          "الاعتماد على أقوى الموظفين للرفع",
+          "تعليم تقنية رفع واحدة للجميع",
+          "استخدام الرفع اليدوي عندما تكون المعدات مشغولة"
         ],
         correctIndex: 0,
         explanation: "Assessment plus the right equipment for each ability level prevents most injuries.",
@@ -919,6 +1279,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "dizziness, blood pressure, pain and footwear",
           "the ward cleaning rota"
         ],
+        optionsAr: [
+          "وزن المريض فقط",
+          "جدول الزيارات",
+          "الدوخة، ضغط الدم، الألم، والأحذية",
+          "جدول تنظيف القسم"
+        ],
         correctIndex: 2,
         explanation: "Postural drop, pain and unsafe footwear are the commonest causes of a failed first walk.",
         explanationAr: "الهبوط الوضعي والألم والحذاء غير الآمن أشهر أسباب فشل المشي الأول."
@@ -932,6 +1298,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Far enough away to see the whole corridor",
           "On the strong side holding the arm",
           "On the weaker side, slightly behind, with a hand on the gait belt"
+        ],
+        optionsAr: [
+          "في الأمام، مع سحب المريض للأمام",
+          "بعيداً بما يكفي لرؤية الممر بأكمله",
+          "على الجانب القوي مع إمساك الذراع",
+          "على الجانب الأضعف، متأخراً قليلاً، مع وضع يد على حزام المشي"
         ],
         correctIndex: 3,
         explanation: "That position gives control of the patient’s centre of gravity and the weaker leg.",
@@ -947,6 +1319,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "to the bathroom and back",
           "until the patient feels tired"
         ],
+        optionsAr: [
+          "خطوات قليلة إلى الكرسي",
+          "طول الممر",
+          "إلى الحمام والعودة",
+          "حتى يشعر المريض بالتعب"
+        ],
         correctIndex: 0,
         explanation: "Short and repeated is safer than long and unrepeatable.",
         explanationAr: "القصير المتكرر أسلم من الطويل غير القابل للتكرار."
@@ -960,6 +1338,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "The foot drags",
           "A shuffling gait",
           "A shortened stance on one leg"
+        ],
+        optionsAr: [
+          "مشية واسعة القاعدة",
+          "جر القدم",
+          "مشية جر الأقدام",
+          "موقف أقصر على ساق واحدة"
         ],
         correctIndex: 1,
         explanation: "Weak dorsiflexion makes the toes drag.",
@@ -975,6 +1359,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "sit the patient down, reassess and stop the walk",
           "record the distance achieved"
         ],
+        optionsAr: [
+          "تشجيع بضع خطوات إضافية",
+          "ترك المريض واقفاً للراحة",
+          "إجلاس المريض، إعادة التقييم، وإيقاف المشي",
+          "تسجيل المسافة المقطوعة"
+        ],
         correctIndex: 2,
         explanation: "Pallor and sweating during exertion are warning signs that need stopping and reassessment.",
         explanationAr: "الشحوب والتعرق بالجهد علامتا إنذار تستلزمان التوقف وإعادة التقييم."
@@ -988,6 +1378,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A patient awaiting a blood test",
           "A patient with a rash",
           "A patient on a diuretic with a previous faint"
+        ],
+        optionsAr: [
+          "مريض يعاني من التواء كاحل ملتئم",
+          "مريض ينتظر اختبار دم",
+          "مريض يعاني من طفح جلدي",
+          "مريض يتناول مدر للبول مع إغماء سابق"
         ],
         correctIndex: 3,
         explanation: "Diuresis plus previous syncope makes postural hypotension likely.",
@@ -1003,6 +1399,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "refuse all walking for six weeks",
           "remove the cast to inspect the skin"
         ],
+        optionsAr: [
+          "تأكيد تعليمات تحمل الوزن وفحص الجبيرة والأحذية",
+          "السماح بتحمل الوزن الكامل",
+          "رفض كل مشي لمدة ستة أسابيع",
+          "إزالة الجبيرة لفحص الجلد"
+        ],
         correctIndex: 0,
         explanation: "Weight-bearing status is prescribed and the cast and footwear affect safety.",
         explanationAr: "حالة تحمل الوزن موصوفة والجبيرة والحذاء يؤثران في السلامة."
@@ -1016,6 +1418,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "It lets the next clinician progress the plan safely",
           "It is needed only after a fall",
           "It replaces physiotherapy assessment"
+        ],
+        optionsAr: [
+          "يمتلئ الملاحظات",
+          "يسمح للملصق التالي بتقدم الخطة بأمان",
+          "مطلوب فقط بعد السقوط",
+          "يستبدل تقييم العلاج الطبيعي"
         ],
         correctIndex: 1,
         explanation: "Accurate assistance levels prevent both overestimation and unnecessary restriction.",
@@ -1031,6 +1439,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A clear, dry, well-lit path with a chair at the end",
           "The bed at its highest height"
         ],
+        optionsAr: [
+          "الستائر مسدولة حول السرير",
+          "قسم هادئ",
+          "مسار واضح، جاف، جيد الإضاءة مع كرسي في النهاية",
+          "السرير في أعلى ارتفاع له"
+        ],
         correctIndex: 2,
         explanation: "A clear path and a place to rest remove the commonest hazards.",
         explanationAr: "المسار الخالي الجاف المضاء مع كرسي للراحة يزيل أشهر المخاطر."
@@ -1044,6 +1458,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "wait until tomorrow",
           "document it as a refusal",
           "treat it as a new clinical finding, reassess and escalate"
+        ],
+        optionsAr: [
+          "افتراض أنه نقص في الدافع",
+          "الانتظار حتى الغد",
+          "توثيقه كرفض",
+          "التعامل معه كنتيجة سريرية جديدة، إعادة التقييم والتصعيد"
         ],
         correctIndex: 3,
         explanation: "A new inability to walk can signal infection, a new neurological event or metabolic change.",
@@ -1059,6 +1479,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "pull the patient through quickly",
           "ask the patient to walk faster"
         ],
+        optionsAr: [
+          "التوقف، تغيير الوزن واستخدام إشارة بصري مثل خط لتجاوزه",
+          "الدفع من الخلف",
+          "سحب المريض بسرعة",
+          "طلب من المريض المشي بشكل أسرع"
+        ],
         correctIndex: 0,
         explanation: "Cueing and weight shifting overcome freezing better than force.",
         explanationAr: "الإشارة ونقل الوزن تتجاوزان التجمد أفضل من الإجبار."
@@ -1072,6 +1498,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "check the documented weight-bearing and mobility plan before any attempt",
           "let the patient choose",
           "try a short walk and see"
+        ],
+        optionsAr: [
+          "القرر حسب الأقدمية",
+          "فحص تحمل الوزن الموثق وخطة الحركة قبل أي محاولة",
+          "السماح للمريض بالاختيار",
+          "تجربة مشي قصير ورؤية النتيجة"
         ],
         correctIndex: 1,
         explanation: "The prescribed plan, not opinion, governs whether walking is permitted.",
@@ -1098,6 +1530,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "One with an unstable spinal injury",
           "One who can bear weight, sit upright and follow instructions"
         ],
+        optionsAr: [
+          "من لا يستطيع تحمل الوزن",
+          "من هو فاقد الوعي",
+          "من لديه إصابة غير مستقرة في العمود الفقري",
+          "من تستطيع تحمل الوزن، الجلوس باستقامة، واتباع التعليمات"
+        ],
         correctIndex: 3,
         explanation: "Those three abilities are the conditions for an assisted transfer.",
         explanationAr: "هذه القدرات الثلاث شروط النقل بمساعدة."
@@ -1111,6 +1549,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "at the foot of the bed on the weaker side",
           "facing away from the bed",
           "on a sloping floor"
+        ],
+        optionsAr: [
+          "عند رأس السرير على الجانب الأقوى، مع تفعيل المكابح",
+          "عند نهاية السرير على الجانب الأضعف",
+          "مواجهاً للسرير ومعاكساً له",
+          "على أرضية منحدرة"
         ],
         correctIndex: 0,
         explanation: "That position shortens the pivot and uses the stronger leg.",
@@ -1126,6 +1570,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "level with the patient’s knees",
           "the same height as the bed rail"
         ],
+        optionsAr: [
+          "أعلى بكثير من السرير",
+          "أقل بقليل من السرير",
+          "مستوياً مع ركبتي المريض",
+          "على نفس ارتفاع حاجز السرير"
+        ],
         correctIndex: 1,
         explanation: "A slightly lower seat makes standing and sitting easier and safer.",
         explanationAr: "المقعد الأقل قليلاً يسهل الوقوف والجلوس بأمان."
@@ -1139,6 +1589,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "tie the patient to the chair",
           "guide and control the patient without pulling the arms or neck",
           "replace the chair brakes"
+        ],
+        optionsAr: [
+          "رفع المريض عن الأرض",
+          "ربط المريض بالكرسي",
+          "توجيه والتحكم بالمريض دون شد الذراعين أو الرقبة",
+          "استبدال مكابح الكرسي"
         ],
         correctIndex: 2,
         explanation: "It gives a safe handle near the centre of gravity.",
@@ -1154,6 +1610,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "continue the pivot quickly",
           "block the knee with your own and lower the patient back to the bed or chair"
         ],
+        optionsAr: [
+          "سحب المريض للأعلى من الذراعين",
+          "ترك المريض والتراجع للخلف",
+          "متابعة الدوران بسرعة",
+          "حجب الركبة بركبتك وإنزال المريض مرة أخرى إلى السرير أو الكرسي"
+        ],
         correctIndex: 3,
         explanation: "Blocking the knee and lowering in a controlled way prevents a fall.",
         explanationAr: "سند الركبة والإنزال المضبوط يمنعان السقوط."
@@ -1167,6 +1629,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "ask them to stand again to test it",
           "leave them sitting and document",
           "give them water and continue"
+        ],
+        optionsAr: [
+          "فحص ضغط الدم والنبض وإعادته إلى السرير إذا لزم الأمر",
+          "الطلب منه الوقوف مرة أخرى لاختبار ذلك",
+          "تركه جالساً والتوثيق",
+          "إعطاؤه ماء والمتابعة"
         ],
         correctIndex: 0,
         explanation: "Dizziness after standing suggests postural hypotension and needs measurement and a safe position.",
@@ -1182,6 +1650,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "The chair is needed by others",
           "Documentation requires it"
         ],
+        optionsAr: [
+          "الكراسي غير مريحة",
+          "للجلوس مخاطر خاصة به، مثل الضغط وانخفاض ضغط الدم",
+          "الكرسي مطلوب من قِبل الآخرين",
+          "التوثيق يتطلب ذلك"
+        ],
         correctIndex: 1,
         explanation: "Prolonged sitting loads the ischial tuberosities and can cause pressure injury.",
         explanationAr: "الجلوس المطول يحمّل الحدبات الإسكية وقد يسبب إصابة ضغط."
@@ -1195,6 +1669,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Bare feet",
           "Non-slip, enclosed, well-fitting shoes",
           "Socks only"
+        ],
+        optionsAr: [
+          "نعال فضفاضة",
+          "أقدام حافية",
+          "أحذية مانعة للانزلاق، مغلقة، ومناسبة المقاس",
+          "جوارب فقط"
         ],
         correctIndex: 2,
         explanation: "Loose or absent footwear is a leading cause of slipping during transfers.",
@@ -1210,6 +1690,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "a walking frame",
           "a transfer board"
         ],
+        optionsAr: [
+          "رافع جلوس إلى وقوف فقط",
+          "حزام مشي لوحده",
+          "إطار مشي",
+          "لوح نقل"
+        ],
         correctIndex: 3,
         explanation: "A board bridges the gap for a seated transfer with small hip lift.",
         explanationAr: "اللوح يجسر الفجوة لنقل جالس برفع وركين بسيط."
@@ -1223,6 +1709,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "a gait belt and one nurse",
           "a slide board with the patient pulling",
           "a standing transfer with a frame"
+        ],
+        optionsAr: [
+          "رافع مع حمالة مناسبة وموظفين اثنين، مع التحقق من العناية بالجذع أولاً",
+          "حزام مشي وممرض واحد",
+          "لوح انزلاق مع سحب المريض",
+          "نقل وقوف باستخدام إطار"
         ],
         correctIndex: 0,
         explanation: "Balance and weight bearing are not established, and the stump must be protected.",
@@ -1238,6 +1730,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "twist away to release the grip",
           "continue and correct it later"
         ],
+        optionsAr: [
+          "حمل المريض إلى الكرسي",
+          "إنزال المريض مرة أخرى إلى سطح آمن وإعادة البدء لقبضة وطريقة مصححتين",
+          "الالتفاف بعيداً لفك القبضة",
+          "المتابعة وتصحيح ذلك لاحقاً"
+        ],
         correctIndex: 1,
         explanation: "Restarting safely removes the risk of both falling and injuring the nurse.",
         explanationAr: "إعادة البدء بأمان تزيل خطر السقوط وإصابة الممرض."
@@ -1251,6 +1749,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Patient moved",
           "Method used, assistance given, tolerance and any dizziness or pain",
           "Transfer done by two nurses"
+        ],
+        optionsAr: [
+          "تم نقل الكرسي بنجاح",
+          "تم تحريك المريض",
+          "الطريقة المستخدمة، المساعدة المقدمة، التحمل، وأي دوار أو ألم",
+          "تم النقل بواسطة ممرضين اثنين"
         ],
         correctIndex: 2,
         explanation: "Method, assistance and tolerance let the next nurse repeat or escalate the plan.",
@@ -1277,6 +1781,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "restore lost function completely",
           "replace physiotherapy"
         ],
+        optionsAr: [
+          "الحفاظ على مدى الحركة الحالي للمفصل وطول العضلات",
+          "بناء القوة بسرعة",
+          "استعادة الوظيفة المفقودة بالكامل",
+          "استبدال العلاج الطبيعي"
+        ],
         correctIndex: 0,
         explanation: "They preserve what is there; strength and restoration need more.",
         explanationAr: "تحافظ على الموجود أما القوة والاستعادة فتحتاج أكثر."
@@ -1290,6 +1800,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "the nurse moves the joint while the patient relaxes",
           "the patient resists the movement",
           "the joint is moved against pain"
+        ],
+        optionsAr: [
+          "يقوم المريض بتحريك المفصل بمفرده",
+          "يقوم الممرض بتحريك المفصل بينما يسترخي المريض",
+          "يقاوم المريض الحركة",
+          "يتم تحريك المفصل بالرغم من الألم"
         ],
         correctIndex: 1,
         explanation: "Passive is performed by the nurse with no patient effort.",
@@ -1305,6 +1821,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "the point of resistance, without forcing pain",
           "until the patient complains strongly"
         ],
+        optionsAr: [
+          "المدى الكامل المذكور في الكتاب بغض النظر عن الألم",
+          "بقدر ما يتحرك المفصل مع الضغط",
+          "نقطة المقاومة، دون إجبار على الألم",
+          "حتى يشكو المريض بقوة"
+        ],
         correctIndex: 2,
         explanation: "Forcing past resistance causes injury.",
         explanationAr: "الدفع بعد المقاومة يسبب إصابة."
@@ -1318,6 +1840,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "At the joint itself",
           "No support is needed",
           "Above and below the joint being moved"
+        ],
+        optionsAr: [
+          "عند اليد أو القدم فقط",
+          "عند المفصل نفسه",
+          "لا حاجة للدعم",
+          "فوق وتحت المفصل المُحرَّك"
         ],
         correctIndex: 3,
         explanation: "Support either side prevents twisting the joint.",
@@ -1333,6 +1861,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "avoid moving the hip at all for six weeks",
           "rotate the hip to test stability"
         ],
+        optionsAr: [
+          "اتباع حدود الحركة الموصوفة وتجنب ثني الورك المفرط",
+          "استخدام المدى الكامل لجميع المفاصل",
+          "تجنب تحريك الورك تماماً لمدة ستة أسابيع",
+          "تدوير الورك لاختبار الثبات"
+        ],
         correctIndex: 0,
         explanation: "Excessive flexion or rotation can dislocate a new prosthesis.",
         explanationAr: "الثني أو الدوران المفرط قد يخلع الطرف الصناعي."
@@ -1346,6 +1880,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "stop, assess the joint and report if the pain is new",
           "increase the range next time",
           "ignore it as expected"
+        ],
+        optionsAr: [
+          "المتابعة ببطء للتغلب عليه",
+          "التوقف، تقييم المفصل والإبلاغ إذا كان الألم جديداً",
+          "زيادة المدى في المرة القادمة",
+          "تجاهله باعتباره متوقعاً"
         ],
         correctIndex: 1,
         explanation: "Sharp pain suggests injury or a new problem, not stiffness.",
@@ -1361,6 +1901,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "The ankle",
           "The wrist"
         ],
+        optionsAr: [
+          "الركبة",
+          "المرفق",
+          "الكاحل",
+          "الرسغ"
+        ],
         correctIndex: 2,
         explanation: "Those are the ankle movements that also help prevent clot.",
         explanationAr: "هاتان حركتا الكاحل وتساعدان أيضاً في منع الجلطة."
@@ -1374,6 +1920,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "It warms the patient",
           "It reduces documentation",
           "A good position maintains the range gained"
+        ],
+        optionsAr: [
+          "إنها تحل محل التمارين",
+          "تدفئة المريض",
+          "تقلل من التوثيق",
+          "الوضعية الجيدة تحافظ على المدى المكتسب"
         ],
         correctIndex: 3,
         explanation: "Sustained poor position reverses the benefit within hours.",
@@ -1389,6 +1941,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "massage the calf to improve flow",
           "apply heat and exercise it"
         ],
+        optionsAr: [
+          "تجنب الحركة القوية أو تدليك تلك الساق والتصعيد",
+          "إجراء مدى حركة كامل على تلك الساق",
+          "تدليك الساق لتحسين التدفق",
+          "تطبيق الحرارة وتمرينها"
+        ],
         correctIndex: 0,
         explanation: "Vigorous movement or massage could dislodge the clot.",
         explanationAr: "الحركة العنيفة أو التدليك قد تفصل الجلطة."
@@ -1402,6 +1960,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "elevate the limb, check circulation and report the swelling as a possible tight cast",
           "apply ice and wait a week",
           "remove the cast at the bedside"
+        ],
+        optionsAr: [
+          "إجبار الأصابع على الاستقامة",
+          "رفع الطرف، فحص الدورة الدموية والإبلاغ عن التورم كجبيرة ضيقة محتملة",
+          "وضع الثلج والانتظار لمدة أسبوع",
+          "إزالة الجبيرة عند السرير"
         ],
         correctIndex: 1,
         explanation: "Swelling with restricted movement may signal compartment compromise and needs urgent review.",
@@ -1417,6 +1981,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A sedated patient who has not moved for three days",
           "A patient awaiting discharge"
         ],
+        optionsAr: [
+          "مريض يمشي إلى الحمام",
+          "مريض يؤدي تمارين نشطة",
+          "مريض مهدّأ لم تتحرك أطرافه منذ ثلاثة أيام",
+          "مريض ينتظر الخروج"
+        ],
         correctIndex: 2,
         explanation: "Immovement is the cause, and every day adds contracture risk.",
         explanationAr: "عدم الحركة هو السبب وكل يوم يضيف خطر التقلص."
@@ -1430,6 +2000,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "stop all movement permanently",
           "document non-compliance",
           "use a pain assessment tool suited to the patient and check for a cause before continuing"
+        ],
+        optionsAr: [
+          "افتراض عدم وجود ألم والمتابعة",
+          "إيقاف جميع الحركات بشكل دائم",
+          "توثيق عدم الامتثال",
+          "استخدام أداة تقييم ألم مناسبة للمريض والتحقق من السبب قبل المتابعة"
         ],
         correctIndex: 3,
         explanation: "Guarding is a pain sign, and patients may under-report or be unable to describe it.",
@@ -1456,6 +2032,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Reduced pain",
           "Improved immunity"
         ],
+        optionsAr: [
+          "شفاء الجروح بشكل أسرع",
+          "المزيد من الهذيان وبطء الشفاء",
+          "تقليل الألم",
+          "تحسين المناعة"
+        ],
         correctIndex: 1,
         explanation: "Sleep deprivation increases delirium, pain sensitivity and delays healing.",
         explanationAr: "الحرمان من النوم يزيد الهذيان وحساسية الألم ويؤخر الشفاء."
@@ -1469,6 +2051,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "the ward colour scheme",
           "pain",
           "the bed rails"
+        ],
+        optionsAr: [
+          "الطعام",
+          "نظام ألوان الجناح",
+          "الألم",
+          "حواجز السرير"
         ],
         correctIndex: 2,
         explanation: "Unrelieved pain prevents settling more than any other single factor.",
@@ -1484,6 +2072,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Giving a sedative to every patient",
           "Clustering observations, medicines and turns"
         ],
+        optionsAr: [
+          "الاطمئنان على المريض كل ساعة",
+          "إضاءة الأنوار للسلامة",
+          "إعطاء مهدئ لكل مريض",
+          "تجميع الملاحظات والأدوية والتقليب"
+        ],
         correctIndex: 3,
         explanation: "Clustering gives an uninterrupted stretch instead of repeated wakes.",
         explanationAr: "التجميع يعطي فترة متصلة بدل إيقاظات متكررة."
@@ -1497,6 +2091,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "after the patient has been in pain for an hour",
           "only if the patient asks at 3 am",
           "at the same time as the morning dose"
+        ],
+        optionsAr: [
+          "في الوقت المناسب ليأخذ مفعوله قبل أن يحاول المريض النوم",
+          "بعد أن يعاني المريض من الألم لمدة ساعة",
+          "فقط إذا طلب المريض ذلك في الساعة 3 صباحاً",
+          "في نفس وقت جرعة الصباح"
         ],
         correctIndex: 0,
         explanation: "Timing is what makes analgesia useful for sleep.",
@@ -1512,6 +2112,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "refuse and say nothing more",
           "give half a dose"
         ],
+        optionsAr: [
+          "إعطاء الحبة كما طلبت",
+          "تقييم الألم، وضيق التنفس، وامتلاء المثانة، والقلق",
+          "الرفض وعدم قول أي شيء آخر",
+          "إعطاء نصف الجرعة"
+        ],
         correctIndex: 1,
         explanation: "Treating the cause avoids sedation and its risks in older adults.",
         explanationAr: "معالجة السبب تتجنب التهدئة ومخاطرها في المسنين."
@@ -1525,6 +2131,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "a sleep habit",
           "orthopnoea, possibly from heart failure",
           "a need for more blankets"
+        ],
+        optionsAr: [
+          "ليلة طبيعية",
+          "عادة نوم",
+          "ضيق التنفس الاستلقائي، المحتمل حدوثه بسبب قصور القلب",
+          "الحاجة إلى المزيد من الأغطية"
         ],
         correctIndex: 2,
         explanation: "Orthopnoea is a clinical finding that needs assessment, not a sedative.",
@@ -1540,6 +2152,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A patient who walks independently",
           "An older patient with confusion and a recent fall"
         ],
+        optionsAr: [
+          "شاب بالغ بعد جراحة صغرى",
+          "مريض بحالة مزمنة مستقرة",
+          "مريض يمشي بشكل مستقل",
+          "مريض مسن يعاني من الارتباك وسقوط حديث"
+        ],
         correctIndex: 3,
         explanation: "Age, cognitive impairment and falls history multiply the risk.",
         explanationAr: "العمر والضعف الإدراكي وتاريخ السقوط تضاعف الخطر."
@@ -1553,6 +2171,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Encouraging long afternoon naps",
           "Serving coffee at 8 pm",
           "Keeping the patient in bed all day"
+        ],
+        optionsAr: [
+          "تشجيع النشاط وتقليل القيلولة الطويلة",
+          "تشجيع القيلولة الطويلة بعد الظهر",
+          "تقديم القهوة الساعة 8 مساءً",
+          "إبقاء المريض في السرير طوال اليوم"
         ],
         correctIndex: 0,
         explanation: "Daytime activity and shorter naps preserve the night sleep drive.",
@@ -1568,6 +2192,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "a sedative at 6 pm",
           "moving them to a side room alone"
         ],
+        optionsAr: [
+          "التقييد",
+          "روتين مألوف، ضوء ليلي وطمأنة",
+          "مهدئ الساعة 6 مساءً",
+          "نقلهم إلى غرفة جانبية بمفردهم"
+        ],
         correctIndex: 1,
         explanation: "Familiar cues and reassurance address disorientation without drug risk.",
         explanationAr: "المؤثرات المألوفة والطمأنة تعالج التوهان دون مخاطر دوائية."
@@ -1581,6 +2211,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "assume the confusion is dementia",
           "treat the insomnia and confusion as linked and escalate for review",
           "wait for it to resolve"
+        ],
+        optionsAr: [
+          "إعطاء مهدئ أقوى",
+          "افتراض أن الارتباك هو خرف",
+          "معالجة الأرق والارتباك كحالتين مترابطتين والتصعيد للمراجعة",
+          "انتظار زواله"
         ],
         correctIndex: 2,
         explanation: "Sleep deprivation can cause or worsen delirium, and the pattern needs medical review.",
@@ -1596,6 +2232,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "leave them to settle alone",
           "assist them, check for a cause such as a full bladder and review the drug with the team"
         ],
+        optionsAr: [
+          "تقييدهم حتى الصباح",
+          "زيادة الجرعة",
+          "تركهم ليهدأوا بمفردهم",
+          "مساعدتهم، التحقق من وجود سبب مثل امتلاء المثانة ومراجعة الدواء مع الفريق"
+        ],
         correctIndex: 3,
         explanation: "Sedative-related night waking needs help plus a drug review, not more sedation.",
         explanationAr: "الاستيقاظ الليلي المرتبط بالمهدئ يحتاج مساعدة ومراجعة دواء لا مهدئاً أكثر."
@@ -1609,6 +2251,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A sedative every night plus four-hourly observations separately",
           "Lights on for safety and hourly checks",
           "No analgesia at night to reduce sedation"
+        ],
+        optionsAr: [
+          "مسكن ملائم يتم توقيته قبل النوم، وضعية مثالية وتجميع العناية الليلية",
+          "مهدئ كل ليلة بالإضافة إلى ملاحظات كل أربع ساعات بشكل منفصل",
+          "تشغيل الأنوار للسلامة والفحوصات كل ساعة",
+          "عدم إعطاء مسكن ليلاً لتقليل التخدير"
         ],
         correctIndex: 0,
         explanation: "Pain control, position and clustering address the actual causes in a post-operative patient.",
@@ -1635,6 +2283,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "soiled, wet or wrinkled",
           "ironed only"
         ],
+        optionsAr: [
+          "تُغيَّر مرة في الشهر",
+          "مشترات حديثاً",
+          "ملوثة، مبللة أو متجعدة",
+          "مكوية فقط"
+        ],
         correctIndex: 2,
         explanation: "Soiling, moisture and wrinkles are the triggers, plus a routine schedule.",
         explanationAr: "التلوث والبلل والتجعد محفزات مع جدول معتاد."
@@ -1648,6 +2302,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "raise the bed to maximum height",
           "ask the patient to stand",
           "gather all linen and offer the bedpan"
+        ],
+        optionsAr: [
+          "إزالة جميع الأغطية مرة واحدة",
+          "رفع السرير إلى أقصى ارتفاع",
+          "طلب الوقوف من المريض",
+          "جمع كل الملايات وعرض القصرية"
         ],
         correctIndex: 3,
         explanation: "Gathering prevents leaving the patient exposed, and toileting prevents a mid-procedure interruption.",
@@ -1663,6 +2323,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "is hard to wash",
           "causes the bed to sag"
         ],
+        optionsAr: [
+          "يركز الضغط على الجلد",
+          "يبدو غير مرتب",
+          "صعب الغسل",
+          "يسبب ترهل السرير"
+        ],
         correctIndex: 0,
         explanation: "Creases focus pressure on small areas of skin.",
         explanationAr: "الثنيات تركز الضغط على مساحات صغيرة."
@@ -1676,6 +2342,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Lifting the patient with the draw sheet",
           "Keeping the patient covered with a bath blanket",
           "Working from one side then the other"
+        ],
+        optionsAr: [
+          "لف الملاءات المتسخة باتجاه المريض",
+          "رفع المريض باستخدام ملاءة الشد",
+          "إبقاء المريض مغطى ببطانية الاستحمام",
+          "العمل من جانب واحد ثم الجانب الآخر"
         ],
         correctIndex: 1,
         explanation: "Lifting a patient by linen risks falls and injury to staff and patient.",
@@ -1691,6 +2363,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "ask a colleague to help",
           "change only the top sheet"
         ],
+        optionsAr: [
+          "القيام بذلك وحدك لتوفير الوقت",
+          "الانتظار حتى يستطيع المريض الوقوف",
+          "طلب المساعدة من زميل",
+          "تغيير الملاءة العلوية فقط"
+        ],
         correctIndex: 2,
         explanation: "Two people reduce the risk of dropping or injuring the patient.",
         explanationAr: "شخصان يقللان خطر إسقاط المريض أو إصابته."
@@ -1704,6 +2382,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "the linen cupboard stock",
           "the visitors’ chairs",
           "that no creases lie under the sacrum, heels or elbows"
+        ],
+        optionsAr: [
+          "شعر المريض",
+          "مخزون خزانة الملاءات",
+          "كراسي الزوار",
+          "عدم وجود ثنايا تحت العجز، الكعبين أو المرفقين"
         ],
         correctIndex: 3,
         explanation: "Pressure points under creases are where injury begins.",
@@ -1719,6 +2403,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Because it is policy for all patients",
           "To save a trip later in the day"
         ],
+        optionsAr: [
+          "لئلا تتلوث الملاءات النظيفة فوراً",
+          "قياس الإخراج فقط",
+          "لأنه سياسة لجميع المرضى",
+          "لتوفير رحلة لاحقاً في اليوم"
+        ],
         correctIndex: 0,
         explanation: "It prevents a repeat change and protects the patient’s skin from sitting in waste.",
         explanationAr: "يمنع تكرار التغيير ويحمي جلد المريض من البقاء في الإفرازات."
@@ -1732,6 +2422,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A new reddened area over the sacrum",
           "The time the laundry arrived",
           "The number of pillows used"
+        ],
+        optionsAr: [
+          "ماركة الملاءات",
+          "منطقة محمرة جديدة فوق العجز",
+          "وقت وصول الغسيل",
+          "عدد الوسائد المستخدمة"
         ],
         correctIndex: 1,
         explanation: "Skin findings change the pressure plan and are part of the record.",
@@ -1747,6 +2443,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "stop, reposition to ease breathing and reassess",
           "document only at the end of the shift"
         ],
+        optionsAr: [
+          "الإنهاء بسرعة بغض النظر عن ذلك",
+          "إجلاس المريض ومواصلة التقليب",
+          "التوقف، إعادة وضعية المريض لتسهيل التنفس وإعادة التقييم",
+          "التوثيق فقط في نهاية المناوبة"
+        ],
         correctIndex: 2,
         explanation: "Breathlessness on turning needs immediate repositioning and reassessment.",
         explanationAr: "ضيق النفس عند التقليب يحتاج إعادة وضعية وتقييماً فوراً."
@@ -1760,6 +2462,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "lifting the pelvis with the draw sheet",
           "changing only the top linen",
           "a coordinated log roll with enough staff, or a specialist surface that avoids turning"
+        ],
+        optionsAr: [
+          "دحرج المريض على جانبه بمفرده",
+          "رفع الحوض بملاءة الشد",
+          "تغيير الملاءات العلوية فقط",
+          "لفة جانبية منسقة مع طاقم كافٍ، أو سطح متخصص يتجنب التقليب"
         ],
         correctIndex: 3,
         explanation: "An unstable pelvis needs coordinated movement or a surface that avoids it.",
@@ -1775,6 +2483,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "using plastic sheets against the skin",
           "restricting fluids"
         ],
+        optionsAr: [
+          "فحوصات متكررة، مستحضر حاجز وتغيير مجدول",
+          "التغيير مرة في المناوبة",
+          "استخدام ملاءات بلاستيكية ملامسة للجلد",
+          "تقييد السوائل"
+        ],
         correctIndex: 0,
         explanation: "Moisture must be removed and the skin protected, and checks must be frequent enough to work.",
         explanationAr: "يجب إزالة الرطوبة وحماية الجلد والفحص بتكرار كافٍ."
@@ -1788,6 +2502,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "check the patient for injury, complete an incident report and use two staff next time",
           "record it as a near miss only if the family asks",
           "blame the patient for moving"
+        ],
+        optionsAr: [
+          "عدم قول شيء لعدم حدوث ضرر",
+          "فحص المريض بحثاً عن إصابة، استكمال تقرير حادث واستخدام موظفين اثنين في المرة القادمة",
+          "تسجيله كحادث كاد يقع فقط إذا طلبت العائلة",
+          "لوم المريض على التحرك"
         ],
         correctIndex: 1,
         explanation: "A near miss is reported so the staffing and method change before someone is hurt.",
@@ -1814,6 +2534,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "must be done daily by policy",
           "allows inspection of the scalp for damage and lesions"
         ],
+        optionsAr: [
+          "يحسن مظهر العنبر",
+          "يستبدل الاستحمام",
+          "يجب أن يُجرى يومياً حسب السياسة",
+          "يسمح بفحص فروة الرأس بحثاً عن تلف أو آفات"
+        ],
         correctIndex: 3,
         explanation: "The scalp is a pressure and skin site that is otherwise hidden by hair.",
         explanationAr: "فروة الرأس موقع ضغط وجلد يخفيه الشعر عادة."
@@ -1827,6 +2553,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "as short as possible into the corners",
           "with rounded deep corners",
           "only by a doctor"
+        ],
+        optionsAr: [
+          "بشكل مستقيم وعرضي مع برد الحواف لتصبح ناعمة",
+          "قصير قدر الإمكان داخل الزوايا",
+          "مع زوايا دائرية عميقة",
+          "بواسطة الطبيب فقط"
         ],
         correctIndex: 0,
         explanation: "Straight cutting prevents ingrowing nails.",
@@ -1842,6 +2574,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Pitting",
           "A dark streak"
         ],
+        optionsAr: [
+          "تكون الأظافر على شكل ملعقة",
+          "تعظم الأصابع",
+          "التنقّر",
+          "خط داكن"
+        ],
         correctIndex: 1,
         explanation: "Clubbing develops with chronic low oxygen levels.",
         explanationAr: "تعجر الأصابع يتطور مع نقص الأكسجين المزمن."
@@ -1855,6 +2593,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "cutting corns with a blade",
           "daily inspection of the sole and between the toes",
           "medicated plasters for calluses"
+        ],
+        optionsAr: [
+          "النقع في الماء الساخن",
+          "قص مسمار القدم بشفرة",
+          "الفحص اليومي باطن القدم وبين الأصابع",
+          "اللصقات الدوائية للثفن"
         ],
         correctIndex: 2,
         explanation: "Inspection finds problems before they ulcerate; the other measures cause harm.",
@@ -1870,6 +2614,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "ignore the request",
           "explain the burn risk and offer warm socks or a safe alternative"
         ],
+        optionsAr: [
+          "توفير القربة بغطاء",
+          "ملؤها بماء ساخن جداً",
+          "تجاهل الطلب",
+          "شرح خطر الحروق وتقديم جوارب دافئة أو بديل آمن"
+        ],
         correctIndex: 3,
         explanation: "Reduced sensation means a burn can happen without the patient noticing.",
         explanationAr: "قلة الإحساس تعني أن الحرق قد يحدث دون ملاحظة المريض."
@@ -1883,6 +2633,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A patient with healthy feet and long nails",
           "A patient who walks daily",
           "A patient with a healed ankle sprain"
+        ],
+        optionsAr: [
+          "مريض بسكري لديه ظفر غائر",
+          "مريض بسليمة قدمين وأظافر طويلة",
+          "مريض يمشي يومياً",
+          "مريض بتلتواء كاحل ملتئم"
         ],
         correctIndex: 0,
         explanation: "Diabetes plus nail injury risks ulceration and needs specialist care.",
@@ -1898,6 +2654,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "covered with a dry dressing only",
           "rubbed to improve circulation"
         ],
+        optionsAr: [
+          "تركها حتى المراجعة الروتينية القادمة",
+          "الإبلاغ عنها فوراً باعتبارها موتاً محتملاً للأنسجة",
+          "تغطيتها بضمادة جافة فقط",
+          "فركها لتحسين الدورة الدموية"
+        ],
         correctIndex: 1,
         explanation: "Black tissue suggests necrosis and needs urgent assessment.",
         explanationAr: "النسيج الأسود يوحي بالنخر ويحتاج تقييماً عاجلاً."
@@ -1911,6 +2673,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "It prevents nail growth",
           "Trapped moisture promotes fungal infection and maceration",
           "It warms the feet"
+        ],
+        optionsAr: [
+          "يوفر البودرة",
+          "يمنع نمو الأظافر",
+          "الرطوبة المحتجزة تعزز العدوى الفطرية والتلين",
+          "يدفئ القدمين"
         ],
         correctIndex: 2,
         explanation: "Fungal infection and skin breakdown begin in moist toe clefts.",
@@ -1926,6 +2694,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "leave it uncombed",
           "use a detangling product and work gently in sections, stopping if pain increases"
         ],
+        optionsAr: [
+          "قص القسم المتشابك دون سؤال",
+          "سحب المششط خلاله بسرعة",
+          "تركه بدون تمشيط",
+          "استخدام منتج لفك التشابك والعمل بلطف على أقسام، والتوقف إذا زاد الألم"
+        ],
         correctIndex: 3,
         explanation: "Gentle sectioning preserves dignity and avoids pain; cutting needs consent.",
         explanationAr: "التقسيم اللطيف يحفظ الكرامة ويتجنب الألم والقص يحتاج موافقة."
@@ -1939,6 +2713,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "assume it is from blood pressure cuffs",
           "write \"fragile skin\" and move on",
           "ask the family to explain"
+        ],
+        optionsAr: [
+          "وصف النمط بدقة، توثيقه والتصعيد عبر حماية المستضعفين",
+          "افتراض أنها ناتجة عن أجهزة ضغط الدم",
+          "كتابة \"جلد هش\" والمضي قدماً",
+          "طلب التفسير من العائلة"
         ],
         correctIndex: 0,
         explanation: "A patterned injury needs objective description and the safeguarding route, not a guess.",
@@ -1954,6 +2734,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A long toenail",
           "A pale nail bed on one toe"
         ],
+        optionsAr: [
+          "جلد جاف على الكعب",
+          "قرحة غير مؤلمة بحافة سوداء ورائحة كريهة",
+          "ظفر طويل",
+          "سرير ظفر شاحب على إصبع واحد"
+        ],
         correctIndex: 1,
         explanation: "A painless ulcer with necrosis and odour indicates deep infection without sensation.",
         explanationAr: "القرحة غير المؤلمة مع نخر ورائحة تدل على عدوى عميقة دون إحساس."
@@ -1967,6 +2753,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "ask a visiting patient to help",
           "include foot inspection and care in the daily plan rather than waiting for a request",
           "refer to podiatry only"
+        ],
+        optionsAr: [
+          "انتظار المريض ليطلب",
+          "طلب المساعدة من مريض زائر",
+          "إدراج فحص القدم والعناية بها في الخطة اليومية بدلاً من انتظار الطلب",
+          "الإحالة إلى أخصائي القدم فقط"
         ],
         correctIndex: 2,
         explanation: "Dependent care must be planned, and a patient who cannot see or reach their feet cannot request it.",
@@ -1993,6 +2785,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "the ward menu",
           "the visitor schedule"
         ],
+        optionsAr: [
+          "أمر الحمية، قوام السوائل وسلامة البلع",
+          "تفضيلات طعام المريض فقط",
+          "قائمة طعام العنبر",
+          "جدول الزوار"
+        ],
         correctIndex: 0,
         explanation: "Feeding an unprepared patient risks aspiration and violates the prescribed plan.",
         explanationAr: "إطعام مريض غير مهيأ يخاطر بالشفط ويخالف الخطة الموصوفة."
@@ -2006,6 +2804,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "sitting upright at about 90 degrees with the chin slightly down",
           "lying on the left side",
           "sitting with the head tilted back"
+        ],
+        optionsAr: [
+          "الاستلقاء بشكل مسطح على الظهر",
+          "الجلوس باستقامة بزاوية 90 درجة تقريباً مع خفض الذقن قليلاً",
+          "الاستلقاء على الجانب الأيسر",
+          "الجلوس مع إرجاع الرأس للوراء"
         ],
         correctIndex: 1,
         explanation: "Upright with the chin down protects the airway during swallowing.",
@@ -2021,6 +2825,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Waiting until the mouth is empty before the next spoonful",
           "Feeding while the patient lies back"
         ],
+        optionsAr: [
+          "تقديم ملعقتين بتتابع سريع",
+          "تشجيع المريض على التحدث أثناء الأكل",
+          "الانتظار حتى يصبح الفم فارغاً قبل ملعقة الطعام التالية",
+          "الإطعام أثناء استلقاء المريض للخلف"
+        ],
         correctIndex: 2,
         explanation: "A full mouth plus another spoonful is the commonest cause of choking.",
         explanationAr: "فم ممتلئ مع ملعقة أخرى أشهر سبب للغصة."
@@ -2034,6 +2844,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "given thickened fluids only",
           "fed with a small spoon",
           "nil by mouth until the assessment"
+        ],
+        optionsAr: [
+          "يُطعم طعاماً ليناً فقط",
+          "يُعطى سوائل كثيفة فقط",
+          "يُطعم بملعقة صغيرة",
+          "ممنوع من عن طريق الفم حتى التقييم"
         ],
         correctIndex: 3,
         explanation: "Any oral intake before assessment risks aspiration.",
@@ -2049,6 +2865,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Increased appetite",
           "A dry mouth"
         ],
+        optionsAr: [
+          "صوت رطب غرغري بعد البلع",
+          "ابتسامة",
+          "زيادة الشهية",
+          "جفاف الفم"
+        ],
         correctIndex: 0,
         explanation: "A wet voice means fluid is sitting near the vocal cords.",
         explanationAr: "الصوت الرطب يعني سائلاً قرب الحبال الصوتية."
@@ -2062,6 +2884,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "place food in the left, stronger side of the mouth",
           "feed from the front only",
           "avoid oral feeding entirely"
+        ],
+        optionsAr: [
+          "وضع الطعام في الجانب الأيمن",
+          "وضع الطعام في الجانب الأيسر الأقوى من الفم",
+          "الإطعام من الأمام فقط",
+          "تجنب الإطعام الفموي تماماً"
         ],
         correctIndex: 1,
         explanation: "Food on the unaffected side is easier to chew and clear.",
@@ -2077,6 +2905,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "record the intake and escalate to the team and dietitian",
           "persuade the patient with threats"
         ],
+        optionsAr: [
+          "تسجيله وعدم قول شيء",
+          "طلب مكمل غذائي دون إخبار أحد",
+          "تسجيل المدخول والتصعيد للفريق وأخصائي التغذية",
+          "إقناع المريض بالتهديد"
+        ],
         correctIndex: 2,
         explanation: "Poor intake is a finding that needs assessment and dietetic input.",
         explanationAr: "قلة التناول نتيجة تحتاج تقييماً ودعماً غذائياً."
@@ -2090,6 +2924,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Several foods presented at once",
           "Feeding quickly to finish before the tray is collected",
           "Calm, quiet, one food at a time, with prompts to chew and swallow"
+        ],
+        optionsAr: [
+          "غرفة مزدحمة مع تشغيل التلفاز",
+          "أطعمة متعددة مقدمة دفعة واحدة",
+          "الإطعام بسرعة للانتهاء قبل جمع الصينية",
+          "هادئة، هادئة، طعام واحد في كل مرة، مع إشارات للمضغ والبلع"
         ],
         correctIndex: 3,
         explanation: "Reduced stimulation and simple prompts improve safe intake.",
@@ -2105,6 +2945,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "it prevents constipation",
           "it saves making the bed"
         ],
+        optionsAr: [
+          "لأنه يقلل الارتجاع وشفط بقايا الطعام",
+          "لأنه يساعد على هضم الدهون فقط",
+          "يمنع الإمساك",
+          "يوفر ترتيب السرير"
+        ],
         correctIndex: 0,
         explanation: "Gravity keeps residual food down and reduces aspiration risk.",
         explanationAr: "الجاذبية تبقي بقايا الطعام للأسفل وتقلل خطر الشفط."
@@ -2118,6 +2964,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "stop thin fluids, report and request a swallow assessment and thickened fluids",
           "give thin fluids with a straw",
           "stop all oral intake permanently"
+        ],
+        optionsAr: [
+          "متابعة السوائل الرقيقة ببطء",
+          "إيقاف السوائل الرقيقة، الإبلاغ وطلب تقييم البلع وسوائل كثيفة",
+          "إعطاء السوائل الرقيقة بقشطة",
+          "إيقاف كل المدخول الفموي نهائياً"
         ],
         correctIndex: 1,
         explanation: "Thin fluids are the highest aspiration risk and the plan must come from an assessment.",
@@ -2133,6 +2985,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "stop feeding, call for help and manage the airway as a possible obstruction",
           "document and observe for a while"
         ],
+        optionsAr: [
+          "تقديم الماء لتنزيله",
+          "متابعة الإطعام ببطء",
+          "إيقاف الإطعام، طلب المساعدة والتعامل مع مجرى الهواء كاحتمال انسداد",
+          "التوثيق والمراقبة لفترة"
+        ],
         correctIndex: 2,
         explanation: "Silent pallor and unresponsiveness during a meal suggest airway obstruction.",
         explanationAr: "الشحوب الصامت وعدم الاستجابة أثناء الوجبة يوحيان بانحسار مجرى الهواء."
@@ -2146,6 +3004,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Thickened fluids at breakfast only",
           "Feeding by a different person each time",
           "Upright for meals, prescribed fluid consistency, oral care before eating and supervision at every meal"
+        ],
+        optionsAr: [
+          "الإشراف في الغداء فقط",
+          "سوائل كثيفة في الفطور فقط",
+          "الإطعام بواسطة شخص مختلف في كل مرة",
+          "الجلوس باستقامة للوجبات، قوام السوائل الموصوف، العناية الفموية قبل الأكل والإشراف في كل وجبة"
         ],
         correctIndex: 3,
         explanation: "Consistency of position, texture and supervision is what prevents aspiration events.",
@@ -2172,6 +3036,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "It prevents spillage",
           "It reduces odour"
         ],
+        optionsAr: [
+          "يعقم القصرية",
+          "المعدن البارد غير مريح ويصعب على المريض الاسترخاء",
+          "يمنع الانسكاب",
+          "يقلل الرائحة"
+        ],
         correctIndex: 1,
         explanation: "Comfort and relaxation are what allow the patient to pass urine or stool.",
         explanationAr: "الراحة والاسترخاء هما ما يتيح للمريض الإخراج."
@@ -2185,6 +3055,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "in circles",
           "from front to back",
           "with a dry cloth only"
+        ],
+        optionsAr: [
+          "من الخلف إلى الأمام",
+          "في دوائر",
+          "من الأمام إلى الخلف",
+          "بقطعة قماش جافة فقط"
         ],
         correctIndex: 2,
         explanation: "Front to back prevents carrying bowel organisms toward the urethra.",
@@ -2200,6 +3076,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "treated with a laxative",
           "reported as a possible sign of upper gastrointestinal bleeding"
         ],
+        optionsAr: [
+          "تسجيله كأمر طبيعي",
+          "تجاهله إذا كان المريض بحالة جيدة",
+          "علاجه بملين",
+          "الإبلاغ عنه كعلامة محتملة لنزيف الجهاز الهضمي العلوي"
+        ],
         correctIndex: 3,
         explanation: "Melaena indicates digested blood and needs urgent review.",
         explanationAr: "البراز الأسود يدل على دم مهضوم ويحتاج مراجعة عاجلة."
@@ -2213,6 +3095,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Long-term stimulant laxatives",
           "Bed rest with no activity",
           "Fluid restriction"
+        ],
+        optionsAr: [
+          "السوائل، الألياف، الحركة وروتين التبرز",
+          "الملينات المنبهة طويلة الأمد",
+          "الراحة في السرير دون نشاط",
+          "تقييد السوائل"
         ],
         correctIndex: 0,
         explanation: "The basics address the commonest causes.",
@@ -2228,6 +3116,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "assume constipation and wait",
           "restrict fluids"
         ],
+        optionsAr: [
+          "إعطاء ملين قوي فوراً",
+          "تقييم أصوات الأمعاء، الغازات والانزعاج، والتصعيد",
+          "افتراض وجود إمساك والانتظار",
+          "تقييد السوائل"
+        ],
         correctIndex: 1,
         explanation: "Distension with no flatus can indicate obstruction and needs assessment before treatment.",
         explanationAr: "الانتفاخ مع غياب الغازات قد يدل على انسداد ويحتاج تقييماً قبل العلاج."
@@ -2241,6 +3135,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "restrict fluids to reduce wetting",
           "check for urinary infection, constipation and medicines contributing to delirium",
           "apply a catheter"
+        ],
+        optionsAr: [
+          "افتراض وجود خرف",
+          "تقييد السوائل لتقليل البلل",
+          "التحقق من وجود عدوى بولية، إمساك وأدوية تساهم في الهذيان",
+          "تركيب قسطرة"
         ],
         correctIndex: 2,
         explanation: "New incontinence with confusion often signals infection or delirium, which need investigation.",
@@ -2256,6 +3156,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "give an enema",
           "record it, check for cloudy or offensive urine and report it"
         ],
+        optionsAr: [
+          "النصح بشرب كمية أقل من السوائل",
+          "تجاهله باعتباره أمراً طبيعياً",
+          "إعطاء حقنة شرجية",
+          "تسجيله، التحقق من وجود بول عكر أو كريه الرائحة والإبلاغ عنه"
+        ],
         correctIndex: 3,
         explanation: "Dysuria with cloudy urine suggests urinary infection.",
         explanationAr: "الحرقة مع بول عكر توحي بعدوى بول."
@@ -2269,6 +3175,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "It is uncomfortable only",
           "It makes the pan cold",
           "It increases urine output"
+        ],
+        optionsAr: [
+          "الحافة الصلبة تضغط على العجز والجلد، مما يعرضه لخطر تلف الضغط",
+          "غير مريح فقط",
+          "يجعل القصرية باردة",
+          "يزيد من إخراج البول"
         ],
         correctIndex: 0,
         explanation: "Pressure from the rim on the sacrum adds injury risk to an already vulnerable area.",
@@ -2284,6 +3196,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Using a plastic sheet against the skin",
           "Changing pads once per shift"
         ],
+        optionsAr: [
+          "الغسيل بصابون قوي والفرك حتى الجفاف",
+          "التنظيف بمنظف متوازن الحموضة، التربيت حتى الجفاف وتطبيق كريم حاجز",
+          "استخدام غطاء بلاستيكي ملامس للجلد",
+          "تغيير الفوط مرة في المناوبة"
+        ],
         correctIndex: 1,
         explanation: "Gentle cleaning plus a barrier prevents moisture damage.",
         explanationAr: "التنظيف اللطيف مع الواقي يمنع تلف الرطوبة."
@@ -2297,6 +3215,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "give a double dose",
           "question the order, as impaction may be the cause and needs different treatment",
           "withhold all fluids"
+        ],
+        optionsAr: [
+          "إعطاؤه كما هو مصفوف",
+          "إعطاء جرعة مضاعفة",
+          "الشك في الطلب، فقد يكون الانحشار هو السبب ويحتاج علاجاً مختلفاً",
+          "حجب جميع السوائل"
         ],
         correctIndex: 2,
         explanation: "Treating impaction as diarrhoea worsens the obstruction; the order needs review.",
@@ -2312,6 +3236,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "give an enema instead",
           "check with the team before giving it, as bleeding risk is high"
         ],
+        optionsAr: [
+          "إدخاله برفق كما هو مصفوف",
+          "استخدام لبوسين بدلاً من ذلك",
+          "إعطاء حقنة شرجية بدلاً من ذلك",
+          "التحقق مع الفريق قبل إعطائه، حيث أن خطر النزيف مرتفع"
+        ],
         correctIndex: 3,
         explanation: "Severe thrombocytopenia makes rectal trauma risky, so the route needs review.",
         explanationAr: "نقص الصفائح الشديد يجعل رض المستقيم خطراً فيحتاج الطريق مراجعة."
@@ -2325,6 +3255,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Bowels open",
           "Patient used bedpan",
           "No complaints"
+        ],
+        optionsAr: [
+          "التاريخ، الكمية، القوام، اللون وأي ألم أو إجهاد",
+          "فتح الأمعاء",
+          "المريض استخدم القصرية",
+          "لا توجد شكاوى"
         ],
         correctIndex: 0,
         explanation: "Descriptive records let the team detect change and treat correctly.",
@@ -2351,6 +3287,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "before and after patient contact and before clean procedures",
           "only when gloves are not worn"
         ],
+        optionsAr: [
+          "فقط بعد الاتساخ المرئي",
+          "مرة واحدة في بداية المناوبة",
+          "قبل وبعد ملامسة المريض وقبل الإجراءات النظيفة",
+          "فقط عند عدم ارتداء القفازات"
+        ],
         correctIndex: 2,
         explanation: "The five moments define when it must happen, not just how often.",
         explanationAr: "لحظات نظافة اليدين الخمس تحدد متى يجب لا كم مرة فقط."
@@ -2364,6 +3306,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "the patient is asleep",
           "the shift is busy",
           "hands are visibly soiled or the patient has a spore-forming infection"
+        ],
+        optionsAr: [
+          "يكون المريض مصاباً بعدوى فيروسية",
+          "يكون المريض نائماً",
+          "تكون المناوبة مزدحمة",
+          "تكون اليدان متسختين بوضوح أو يكون المريض مصاباً بعدوى تشكل أبواغاً"
         ],
         correctIndex: 3,
         explanation: "Soiling and spores need the mechanical action of soap and water.",
@@ -2379,6 +3327,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Wear them for the whole shift",
           "Use them instead of hand hygiene"
         ],
+        optionsAr: [
+          "خلعها وتنظيف اليدين فوراً بعد التلامس",
+          "غسلها والاستمرار مع المريض التالي",
+          "ارتداؤها طوال المناوبة",
+          "استخدامها بدلاً من نظافة اليدين"
+        ],
         correctIndex: 0,
         explanation: "Gloves protect during contact only and hands must be cleaned after removal.",
         explanationAr: "القفازات تحمي أثناء التواصل فقط ويجب تنظيف اليدين بعد الخلع."
@@ -2392,6 +3346,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "keeping clean items away from contaminated ones",
           "wearing gloves for all care",
           "cleaning the ward weekly"
+        ],
+        optionsAr: [
+          "تعقيم جميع المعدات",
+          "إبعاد العناصر النظيفة عن العناصر الملوثة",
+          "ارتداء القفازات لجميع أنواع الرعاية",
+          "تنظيف الجناح أسبوعياً"
         ],
         correctIndex: 1,
         explanation: "It is the separation of clean from dirty in daily practice.",
@@ -2407,6 +3367,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Care for the immunocompromised patient before the patient with an infected wound",
           "Care for the wound patient first if they are older"
         ],
+        optionsAr: [
+          "رعاية الجرح الملتهب أولاً",
+          "رعاية الاثنين في نفس الوقت",
+          "رعاية المريض ضعيف المناعة قبل المريض المصاب بجرح ملتهب",
+          "رعاية مريض الجرح أولاً إذا كان مسناً"
+        ],
         correctIndex: 2,
         explanation: "Moving from less to more contaminated reduces transfer.",
         explanationAr: "الانتقال من الأقل إلى الأكثر تلوثاً يقلل الانتقال."
@@ -2420,6 +3386,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "used by one nurse only",
           "wiped with a dry cloth",
           "cleaned between patients with the specified product"
+        ],
+        optionsAr: [
+          "تنظيفها في نهاية المناوبة",
+          "استخدامها من قبل ممرض واحد فقط",
+          "مسحها بقطعة قماش جافة",
+          "تنظيفها بين المرضى بالمنتج المحدد"
         ],
         correctIndex: 3,
         explanation: "Shared equipment must be cleaned between patients, not at the end of a shift.",
@@ -2435,6 +3407,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Making a bed",
           "Recording a weight"
         ],
+        optionsAr: [
+          "ري الجروح مع خطر التناثر",
+          "قياس درجة الحرارة",
+          "ترتيب السرير",
+          "تسجيل الوزن"
+        ],
         correctIndex: 0,
         explanation: "Splash risk to mucous membranes is the criterion.",
         explanationAr: "خطر التطاير على الأغشية المخاطية هو المعيار."
@@ -2448,6 +3426,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Gloves first, then apron, then mask and eye protection, with hand hygiene after",
           "All at once",
           "Apron first, then mask, then gloves"
+        ],
+        optionsAr: [
+          "الكمام أولاً، ثم القفازات",
+          "القفازات أولاً، ثم المريول، ثم الكمام وواقي العين، مع تنظيف اليدين بعد ذلك",
+          "الكل مرة واحدة",
+          "المريول أولاً، ثم الكمام، ثم القفازات"
         ],
         correctIndex: 1,
         explanation: "The dirtiest item comes off first and hand hygiene follows everything.",
@@ -2463,6 +3447,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Wash hands with soap and water and use dedicated equipment",
           "Clean with a dry cloth"
         ],
+        optionsAr: [
+          "استخدام الجل الكحولي فقط ومشاركة المعدات",
+          "ارتداء القفازات وتخطي نظافة اليدين",
+          "غسل اليدين بالماء والصابون واستخدام معدات مخصصة",
+          "التنظيف بقطعة قماش جافة"
+        ],
         correctIndex: 2,
         explanation: "Spores resist alcohol and survive on shared equipment.",
         explanationAr: "الأبواغ تقاوم الكحول وتبقى على الأدوات المشتركة."
@@ -2476,6 +3466,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "say nothing to avoid conflict",
           "clean the equipment yourself and ignore it",
           "speak to them directly and respectfully at the time, and escalate if it continues"
+        ],
+        optionsAr: [
+          "الإبلاغ عنهم بشكل مجهول دون التحدث",
+          "عدم قول أي شيء لتجنب النزاع",
+          "تنظيف المعدات بنفسك وتجاهل الأمر",
+          "التحدث معهم مباشرة وباحترام في الوقت نفسه، والتصعيد إذا استمر الأمر"
         ],
         correctIndex: 3,
         explanation: "Direct, respectful feedback is the recommended first step, with escalation if unsafe practice persists.",
@@ -2491,6 +3487,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "use gloves only for procedures",
           "clean the bay once a week"
         ],
+        optionsAr: [
+          "تطبيق احتياطات التلامس الموصوفة وتجميع المرضى في مجموعة أو عزلهم حسب السياسة",
+          "نقل المرضى الآخرين دون إخبار أحد",
+          "استخدام القفازات للإجراءات فقط",
+          "تنظيف الجناح مرة في الأسبوع"
+        ],
         correctIndex: 0,
         explanation: "Contact precautions plus cohorting limit spread when single rooms are unavailable.",
         explanationAr: "احتياطات التلامس مع التجميع تحد من الانتشار عند غياب غرف فردية."
@@ -2504,6 +3506,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Shared equipment and hands not cleaned at the right moments",
           "Poor documentation",
           "Slow laundry"
+        ],
+        optionsAr: [
+          "قلة عدد الموظفين في ليالي المناوبة",
+          "المعدات المشتركة وعدم تنظيف اليدين في اللحظات المناسبة",
+          "سوء التوثيق",
+          "بطء الغسيل"
         ],
         correctIndex: 1,
         explanation: "Transmission through hands and shared items is the dominant route.",
@@ -2530,6 +3538,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Standard precautions",
           "Airborne precautions"
         ],
+        optionsAr: [
+          "احتياطات التلامس",
+          "احتياطات الرشاش",
+          "الاحتياطات القياسية",
+          "احتياطات هوائية"
+        ],
         correctIndex: 3,
         explanation: "Airborne organisms need respiratory protection with a checked seal.",
         explanationAr: "الكائنات الهوائية تحتاج حماية تنفسية بإحكام متحقق."
@@ -2543,6 +3557,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "gloves, gown, mask, eye protection",
           "mask, gloves, gown, eye protection",
           "gloves, mask, gown, eye protection"
+        ],
+        optionsAr: [
+          "الرداء، الكمام، واقي العين، القفازات",
+          "القفازات، الرداء، الكمام، واقي العين",
+          "الكمام، القفازات، الرداء، واقي العين",
+          "القفازات، الكمام، الرداء، واقي العين"
         ],
         correctIndex: 0,
         explanation: "Gloves go on last so they cover the gown cuffs.",
@@ -2558,6 +3578,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Under the chin between patients",
           "Around the neck"
         ],
+        optionsAr: [
+          "تحت الأنف للراحة",
+          "فوق الأنف والفم مع التأكد من إحكام الغلق",
+          "تحت الذقن بين المرضى",
+          "حول الرقبة"
+        ],
         correctIndex: 1,
         explanation: "A mask not covering the nose protects nobody.",
         explanationAr: "الكمام غير المغطي للأنف لا يحمي أحداً."
@@ -2571,6 +3597,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Eye protection",
           "Gloves",
           "Gown"
+        ],
+        optionsAr: [
+          "الكمام",
+          "واقي العين",
+          "القفازات",
+          "الرداء"
         ],
         correctIndex: 2,
         explanation: "Gloves are the most contaminated and come off first.",
@@ -2586,6 +3618,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "step into the corridor still wearing them",
           "leave the room and remove the equipment before speaking, or use the phone system"
         ],
+        optionsAr: [
+          "خفض الكمام للتحدث",
+          "التحدث من خلال الكمام دون خفضه",
+          "الخطو إلى الممر مع ارتدائها",
+          "مغادرة الغرفة وخلع المعدات قبل التحدث، أو استخدام نظام الهاتف"
+        ],
         correctIndex: 3,
         explanation: "The mask stays on and the conversation moves, or the equipment comes off properly first.",
         explanationAr: "يبقى الكمام ويُنقل الحديث أو تُزال المعدات بشكل صحيح أولاً."
@@ -2599,6 +3637,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Cleaning hands before gloving",
           "Wearing an apron for a bed bath",
           "Removing gloves before leaving the room"
+        ],
+        optionsAr: [
+          "استخدام نفس القفازات لمريضين",
+          "تنظيف اليدين قبل لبس القفازات",
+          "ارتداء مئزر لحمام السرير",
+          "خلع القفازات قبل مغادرة الغرفة"
         ],
         correctIndex: 0,
         explanation: "Gloves are single-use per patient and per task.",
@@ -2614,6 +3658,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "the patient is in a side room",
           "the nurse wears glasses"
         ],
+        optionsAr: [
+          "إصابة المريض بطفح جلدي",
+          "وجود خطر تطاير الدم أو سوائل الجسم",
+          "وجود المريض في غرفة جانبية",
+          "ارتداء الممرض نظارات"
+        ],
         correctIndex: 1,
         explanation: "Splash risk to the conjunctiva is the criterion, and glasses are not eye protection.",
         explanationAr: "خطر تطاير الدم أو سوائل الجسم على الملتحمة هو المعيار والنظارات ليست واقياً."
@@ -2627,6 +3677,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "improve appearance",
           "keep it closed and covering the front of the body",
           "prevent it from being reused"
+        ],
+        optionsAr: [
+          "تسهيل خلعه",
+          "تحسين المظهر",
+          "إبقاؤه مغلقاً ويغطي الجزء الأمامي من الجسم",
+          "منع إعادة استخدامه"
         ],
         correctIndex: 2,
         explanation: "A loose gown leaves clothing exposed to contamination.",
@@ -2642,6 +3698,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "use a surgical mask over it",
           "leave the area and refit or replace it before continuing"
         ],
+        optionsAr: [
+          "المتابعة لأنه قريب بدرجة كافية",
+          "تثبيته بشريط لاصق على الوجه",
+          "استخدام كمام جراحي فوقه",
+          "مغادرة المكان وإعادة ضبطه أو استبداله قبل المتابعة"
+        ],
         correctIndex: 3,
         explanation: "An unsealed respirator provides no airborne protection.",
         explanationAr: "المرشح غير المحكم لا يوفر حماية هوائية."
@@ -2655,6 +3717,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "continue and wash at the end of the shift",
           "wipe the face with alcohol",
           "say nothing because nothing happened"
+        ],
+        optionsAr: [
+          "التوقف، خلع القفازات، إجراء نظافة اليدين والإبلاغ عن التعرض للتقييم",
+          "المتابعة والغسل في نهاية المناوبة",
+          "مسح الوجه بالكحول",
+          "عدم قول شيء لعدم حدوث شيء"
         ],
         correctIndex: 0,
         explanation: "Mucous membrane exposure needs immediate hygiene and occupational health assessment.",
@@ -2670,6 +3738,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Remove the mask first then the gown",
           "Remove equipment in the corridor"
         ],
+        optionsAr: [
+          "خلع كل شيء بسرعة وتطهير اليدين مرة واحدة",
+          "خلع القفازات أولاً، طي الرداء للداخل، إزالة الكمام من الأشرطة، ثم تنظيف اليدين",
+          "خلع الكمام أولاً ثم الرداء",
+          "خلع المعدات في الممر"
+        ],
         correctIndex: 1,
         explanation: "Sequence plus hand hygiene is what prevents self-contamination.",
         explanationAr: "التسلسل مع نظافة اليدين هو ما يمنع التلوث الذاتي."
@@ -2683,6 +3757,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "cleaning the bay twice a day",
           "contact precautions with dedicated equipment and hand hygiene at every exit",
           "moving the other patient without precautions"
+        ],
+        optionsAr: [
+          "كمام لكل الزوار",
+          "تنظيف الغرفة مرتين يومياً",
+          "احتياطات التلامس مع معدات مخصصة ونظافة اليدين عند كل خروج",
+          "نقل المريض الآخر بدون احتياطات"
         ],
         correctIndex: 2,
         explanation: "Contact precautions with dedicated equipment attack the actual transmission route.",
@@ -2709,6 +3789,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Droplet",
           "Standard"
         ],
+        optionsAr: [
+          "هوائية",
+          "تلامس",
+          "رشاش",
+          "قياسية"
+        ],
         correctIndex: 0,
         explanation: "Those are the requirements for airborne transmission.",
         explanationAr: "هذه متطلبات الانتقال الهوائي."
@@ -2722,6 +3808,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "gloves and gown for every entry plus dedicated equipment",
           "a respirator",
           "no special measures"
+        ],
+        optionsAr: [
+          "كمام جراحي فقط",
+          "قفازات ورداء مع كل دخول بالإضافة إلى معدات مخصصة",
+          "مرشح",
+          "لا توجد إجراءات خاصة"
         ],
         correctIndex: 1,
         explanation: "Transmission by touch is interrupted by barriers and dedicated items.",
@@ -2737,6 +3829,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Outside the room, stocked and ready",
           "In the sluice room"
         ],
+        optionsAr: [
+          "داخل الغرفة",
+          "في محطة الممرضين",
+          "خارج الغرفة، ومجهزة وجاهزة",
+          "في غرفة الأدوات"
+        ],
         correctIndex: 2,
         explanation: "It must be available before entry and kept out of the contaminated space.",
         explanationAr: "يجب أن تكون متاحة قبل الدخول وخارج المساحة الملوثة."
@@ -2750,6 +3848,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "never",
           "only when leaving the ward",
           "for close contact with staff and visitors"
+        ],
+        optionsAr: [
+          "فقط أثناء الإجراءات",
+          "أبداً",
+          "فقط عند مغادرة الجناح",
+          "للاتصال القريب مع الطاقم والزوار"
         ],
         correctIndex: 3,
         explanation: "Droplets travel about a metre, so close contact needs a mask.",
@@ -2765,6 +3869,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A patient with hypertension",
           "A patient awaiting physiotherapy"
         ],
+        optionsAr: [
+          "مريض مصاب بإسهال كلوستريديوديس ديفيسيل",
+          "مريض بجرح ملتئم",
+          "مريض مصاب بارتفاع ضغط الدم",
+          "مريض ينتظر العلاج الطبيعي"
+        ],
         correctIndex: 0,
         explanation: "Spore-forming diarrhoea spreads by contact and needs barriers plus soap and water.",
         explanationAr: "الإسهال المكوّن للأبواغ ينتقل بالتلامس ويحتاج حواجز وماء وصابون."
@@ -2778,6 +3888,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Fewer entries reduce contamination risk and leave the patient less disturbed",
           "It is required by law",
           "It reduces documentation"
+        ],
+        optionsAr: [
+          "توفير القفازات فقط",
+          "عمليات الدخول الأقل تقلل خطر التلوث وتترك المريض منزعجاً بشكل أقل",
+          "مطلوب بموجب القانون",
+          "يقلل التوثيق"
         ],
         correctIndex: 1,
         explanation: "Each entry is a chance to breach and a disturbance to the patient.",
@@ -2793,6 +3909,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "explain the reason in plain words and increase contact and stimulation",
           "say nothing to avoid upsetting them"
         ],
+        optionsAr: [
+          "إخباره بأنها سياسة المستشفى",
+          "تقييد الزيارات لتقليل الخطر",
+          "شرح السبب بكلمات بسيطة وزيادة التواصل والتحفيز",
+          "عدم قول شيء لتجنب إزعاجهم"
+        ],
         correctIndex: 2,
         explanation: "Understanding plus contact reduces the harm of isolation.",
         explanationAr: "الفهم مع التواصل يقلل ضرر العزل."
@@ -2806,6 +3928,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Leave it in the room permanently",
           "Wipe it with a dry cloth",
           "Clean and disinfect it first, according to policy"
+        ],
+        optionsAr: [
+          "إزالتها كما هي وتنظيفها لاحقاً",
+          "تركها في الغرفة بشكل دائم",
+          "مسحها بقطعة قماش جافة",
+          "التنظيف والتطهير أولاً، وفقاً للسياسة"
         ],
         correctIndex: 3,
         explanation: "Contaminated equipment must be cleaned before it moves into shared space.",
@@ -2821,6 +3949,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "remove the precautions for the trip",
           "cancel the scan indefinitely"
         ],
+        optionsAr: [
+          "وضع كمام جراحي للمريض، إبلاغ القسم وتخطيط المسار",
+          "إرسال المريض بمفرده",
+          "إلغاء الاحتياطات للرحلة",
+          "إلغاء التصوير إلى أجل غير مسمى"
+        ],
         correctIndex: 0,
         explanation: "Source control plus communication with the receiving area is the standard approach.",
         explanationAr: "التحكم بالمصدر مع إبلاغ القسم المستقبل هو النهج المعتاد."
@@ -2834,6 +3968,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "explain the risk clearly, offer alternatives such as a phone call and follow the policy on visiting",
           "remove the patient from precautions",
           "argue and then ignore it"
+        ],
+        optionsAr: [
+          "السماح بالزيارة دون حماية",
+          "شرح الخطر بوضوح، تقديم بدائل مثل المكالمة الهاتفية واتباع سياسة الزيارة",
+          "إزالة المريض من الاحتياطات",
+          "الجدال ثم تجاهل الأمر"
         ],
         correctIndex: 1,
         explanation: "Explanation plus policy-compliant options respects both safety and the relationship.",
@@ -2849,6 +3989,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "start contact precautions, dedicate equipment and ask about isolation or cohorting",
           "close the bay to all visitors"
         ],
+        optionsAr: [
+          "انتظار نتيجة المزرعة",
+          "نقل المريض الآخر دون احتياطات",
+          "بدء احتياطات التلامس، تخصيص المعدات والسؤال عن العزل أو التجميع",
+          "إغلاق الجناح أمام كل الزوار"
+        ],
         correctIndex: 2,
         explanation: "Precautions start on suspicion, not on confirmation, and the room needs a plan.",
         explanationAr: "الاحتياطات تبدأ بالاشتباه لا بالتأكيد والغرفة تحتاج خطة."
@@ -2862,6 +4008,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Sedation for agitation",
           "Only essential entries",
           "Frequent visits, orientation, mobility plan and early review of the precaution"
+        ],
+        optionsAr: [
+          "تقييد الزوار وإبقاء الباب مغلقاً",
+          "المهدئات للهياج",
+          "الزيارات الضرورية فقط",
+          "الزيارات المتكررة، التوجيه، خطة الحركة والمراجعة المبكرة للاحتياط"
         ],
         correctIndex: 3,
         explanation: "Contact, orientation and mobility counter the delirium and falls that isolation increases.",
@@ -2888,6 +4040,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Vomit in a bowl",
           "Drain fluid"
         ],
+        optionsAr: [
+          "البول في كيس القسطرة",
+          "المخفف المستخدم لإعطاء مضاد حيوي وريدي",
+          "القيء في وعاء",
+          "سائل التصريف"
+        ],
         correctIndex: 1,
         explanation: "The diluent is fluid entering the patient and is commonly missed.",
         explanationAr: "المخفف سائل يدخل المريض ويُغفل عادة."
@@ -2901,6 +4059,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "recorded as a number of trips only",
           "measured from the bag or commode",
           "estimated by the patient"
+        ],
+        optionsAr: [
+          "يُقدَّر بمدى بلل الفوطة",
+          "يُسجل كعدد مرات الذهاب فقط",
+          "يُقاس من الكيس أو القصرية",
+          "يُقدَّر بواسطة المريض"
         ],
         correctIndex: 2,
         explanation: "Estimation from pads is unreliable and hides oliguria.",
@@ -2916,6 +4080,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "the patient is dehydrated",
           "more fluid in than out over the period"
         ],
+        optionsAr: [
+          "المريض مرطب جيداً",
+          "الكلى تفشل",
+          "المريض مصاب بالجفاف",
+          "سوائل داخلة أكثر من الخارجة خلال الفترة"
+        ],
         correctIndex: 3,
         explanation: "It describes the arithmetic, not the clinical state.",
         explanationAr: "يصف الحساب لا الحالة السريرية."
@@ -2929,6 +4099,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Single urine volume",
           "Fluid drunk at one meal",
           "Number of voids"
+        ],
+        optionsAr: [
+          "الوزن اليومي",
+          "حجم بول مفرد",
+          "السوائل المشْروبة في وجبة واحدة",
+          "عدد مرات التبول"
         ],
         correctIndex: 0,
         explanation: "A rising weight reflects accumulating fluid.",
@@ -2944,6 +4120,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "give a diuretic",
           "increase oral fluids rapidly"
         ],
+        optionsAr: [
+          "تسجيلها والمتابعة",
+          "الإبلاغ عنها كقلة بول محتملة والبحث عن أسباب مثل الانسداد أو الجفاف",
+          "إعطاء مدر للبول",
+          "زيادة السوائل الفموية بسرعة"
+        ],
         correctIndex: 1,
         explanation: "Output under 0.5 ml/kg/hour needs investigation, not treatment by guesswork.",
         explanationAr: "إخراج أقل من ٠٫٥ مل/كغ/ساعة يحتاج تحقيقاً لا علاجاً بالتخمين."
@@ -2957,6 +4139,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A weight stable for a week",
           "Dizziness on standing and a rising creatinine",
           "Normal skin turgor"
+        ],
+        optionsAr: [
+          "جفاف الفم فقط",
+          "وزن مستقر لمدة أسبوع",
+          "دوخة عند الوقوف وارتفاع الكرياتينين",
+          "مرونة الجلد الطبيعية"
         ],
         correctIndex: 2,
         explanation: "Postural symptoms plus a rising creatinine indicate real volume depletion.",
@@ -2972,6 +4160,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "restrict all fluids without an order",
           "escalate for review of fluid status and oxygen needs"
         ],
+        optionsAr: [
+          "زيادة السوائل الوريدية",
+          "تسجيل التوازن والانتظار",
+          "تقييد جميع السوائل بدون أمر",
+          "التصعيد لمراجعة حالة السوائل واحتياجات الأكسجين"
+        ],
         correctIndex: 3,
         explanation: "Breathlessness with positive balance suggests decompensation needing medical review.",
         explanationAr: "ضيق النفس مع توازن موجب يوحي بتفاقم يحتاج مراجعة طبية."
@@ -2985,6 +4179,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "It can be measured from the chart",
           "It is always 500 ml exactly",
           "It does not change in fever"
+        ],
+        optionsAr: [
+          "يمكن أن يصاب المريض بالجفاف حتى مع الإخراج المقاس الطبيعي",
+          "يمكن قياسه من المخطط",
+          "دائماً 500 مل بالضبط",
+          "لا يتغير مع الحمى"
         ],
         correctIndex: 0,
         explanation: "Skin and lung losses rise with fever and tachypnoea and are not on the chart.",
@@ -3000,6 +4200,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Recording only what the patient remembers",
           "Counting cups without volume"
         ],
+        optionsAr: [
+          "التقدير في نهاية المناوبة",
+          "قياس كل مشروب وإضافة الحجم الوريدي في وقتها",
+          "تسجيل ما يتذكره المريض فقط",
+          "عد الأكواب بدون حجم"
+        ],
         correctIndex: 1,
         explanation: "Measuring at the time with intravenous volumes added is what makes the record reliable.",
         explanationAr: "القياس في الوقت مع إضافة الأحجام الوريدية هو ما يجعل السجل موثوقاً."
@@ -3013,6 +4219,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "give a diuretic",
           "scan or assess for retention and escalate rather than record it as normal output",
           "restrict fluids"
+        ],
+        optionsAr: [
+          "تسجيل المجموع كإخراج كافٍ",
+          "إعطاء مدر للبول",
+          "مسح أو تقييم الاحتباس والتصعيد بدلاً من تسجيله كإخراج طبيعي",
+          "تقييد السوائل"
         ],
         correctIndex: 2,
         explanation: "Frequent small volumes with distension suggest retention, not good output.",
@@ -3028,6 +4240,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Raised blood pressure with a full neck vein",
           "Weight loss, dry mucosa, postural drop and low urine output"
         ],
+        optionsAr: [
+          "زيادة الوزن، ارتفاع ضغط الوداجي والخرخرة",
+          "وذمة ثنائية الجانب وضيق نفس",
+          "ارتفاع ضغط الدم مع امتلاء وريد الرقبة",
+          "فقدان الوزن، جفاف الأغشية المخاطية، الهبوط الانتصابي وانخفاض إخراج البول"
+        ],
         correctIndex: 3,
         explanation: "Loss of volume shows as weight loss, dry mucosa and postural symptoms.",
         explanationAr: "نقص الحجم يظهر كفقد وزن وجفاف مخاطي وأعراض وضعية."
@@ -3041,6 +4259,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "record 1000 ml to match the order",
           "stop all fluids for the rest of the day",
           "say nothing to avoid a complaint"
+        ],
+        optionsAr: [
+          "تسجيله بدقة وإخبار الفريق، ثم مناقشة الاستراتيجيات مع المريض",
+          "تسجيل 1000 مل لمطابقة الأمر",
+          "إيقاف جميع السوائل بقية اليوم",
+          "عدم قول شيء لتجنب الشكوى"
         ],
         correctIndex: 0,
         explanation: "Accurate recording plus discussion is what allows the plan to be corrected safely.",
@@ -3067,6 +4291,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Constipation",
           "A healed fracture"
         ],
+        optionsAr: [
+          "العمر وحده",
+          "كونه ذكراً",
+          "الإمساك",
+          "كسر ملتئم"
+        ],
         correctIndex: 2,
         explanation: "Constipation, infection, medicines and immobility are common reversible causes.",
         explanationAr: "الإمساك والعدوى والأدوية وعدم الحركة أسباب عكوسة شائعة."
@@ -3080,6 +4310,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "using pads for all patients",
           "catheterising at night",
           "offering the toilet at set times rather than waiting to be asked"
+        ],
+        optionsAr: [
+          "تقييد السوائل لتقليل الإخراج",
+          "استخدام الفوط لجميع المرضى",
+          "القسطرة ليلاً",
+          "عرض المرحاض في أوقات محددة بدلاً من انتظار الطلب"
         ],
         correctIndex: 3,
         explanation: "It preserves continence and reduces unassisted attempts.",
@@ -3095,6 +4331,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "staff convenience",
           "confusion alone"
         ],
+        optionsAr: [
+          "انسداد البول",
+          "السلس وحده",
+          "راحة الطاقم",
+          "الارتباك وحده"
+        ],
         correctIndex: 0,
         explanation: "Obstruction is a genuine indication; the others are not.",
         explanationAr: "الانسداد دليل حقيقي والبقية ليست كذلك."
@@ -3108,6 +4350,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "below the bladder and off the floor",
           "on the floor",
           "on the bed beside the patient"
+        ],
+        optionsAr: [
+          "فوق المثانة",
+          "تحت المثانة وبعيداً عن الأرض",
+          "على الأرض",
+          "على السرير بجانب المريض"
         ],
         correctIndex: 1,
         explanation: "Gravity drainage prevents backflow and contamination.",
@@ -3123,6 +4371,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "assess whether the catheter is still needed and consider alternatives",
           "tape it more firmly to the leg"
         ],
+        optionsAr: [
+          "تقييد المريض",
+          "إدخال قسطرة جديدة في كل مرة بدون مراجعة",
+          "تقييم ما إذا كانت القسطرة لا تزال مطلوبة والنظر في البدائل",
+          "تثبيتها بقوة أكبر في الساق"
+        ],
         correctIndex: 2,
         explanation: "The first question is whether it is needed at all, and restraints are not the answer.",
         explanationAr: "السؤال الأول هو هل هي لازمة والتقييد ليس الجواب."
@@ -3136,6 +4390,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "apply a pad and leave them",
           "catheterise overnight",
           "assist to the commode before sleep, night light, clear path and a quick response to the bell"
+        ],
+        optionsAr: [
+          "تقييد سوائل المساء",
+          "وضع فوطة وتركهم",
+          "تركيب قسطرة طوال الليل",
+          "المساعدة للوصول إلى القصرية قبل النوم، ضوء ليلي، طريق واضح واستجابة سريعة للجرس"
         ],
         correctIndex: 3,
         explanation: "Anticipating the need and making the route safe prevents both wetting and falls.",
@@ -3151,6 +4411,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A patient asking for water",
           "A patient with a healed wound"
         ],
+        optionsAr: [
+          "مريض لم يتبول لمدة ست ساعات ويشعر بانزعاج فوق العانة",
+          "مريض بإخراج طبيعي",
+          "مريض يطلب الماء",
+          "مريض بجرح ملتئم"
+        ],
         correctIndex: 0,
         explanation: "Suspected retention is assessed by scanning before catheterisation.",
         explanationAr: "الاحتباس المشتبه يُقيَّم بالمسح قبل القسطرة."
@@ -3164,6 +4430,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Concentrated urine irritates the bladder and dehydration causes harm",
           "It causes constipation only",
           "It has no effect at all"
+        ],
+        optionsAr: [
+          "يزيد إخراج البول",
+          "البول المركز يهيج المثانة والجفاف يسبب الضرر",
+          "يسبب الإمساك فقط",
+          "ليس له تأثير أبداً"
         ],
         correctIndex: 1,
         explanation: "Restriction concentrates urine, worsens urgency and risks dehydration.",
@@ -3179,6 +4451,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Frequent checks, gentle cleansing and a barrier cream",
           "Fluid restriction"
         ],
+        optionsAr: [
+          "فوطة تُغيَّر مرة في المناوبة",
+          "الغسيل المتكرر بالصابون",
+          "الفحوصات المتكررة، التنظيف اللطيف الكريم العازل",
+          "تقييد السوائل"
+        ],
         correctIndex: 2,
         explanation: "Checking often and protecting the skin prevents moisture damage.",
         explanationAr: "الفحص المتكرر وحماية الجلد يمنعان تلف الرطوبة."
@@ -3192,6 +4470,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "waiting for the patient to feel the need",
           "fluid restriction",
           "a bladder management programme with scanning and intermittent catheterisation as prescribed"
+        ],
+        optionsAr: [
+          "قسطرة دائمية مدى الحياة بدون مراجعة",
+          "انتظار المريض للشعور بالحاجة",
+          "تقييد السوائل",
+          "برنامج لإدارة المثانة مع الفحص والالقسطرة المتقطعة حسب الوصفة"
         ],
         correctIndex: 3,
         explanation: "Absent sensation requires a structured programme, not waiting for symptoms.",
@@ -3207,6 +4491,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "catheterise immediately",
           "restrict fluids"
         ],
+        optionsAr: [
+          "فحص العدوى، الإمساك، الاحتباس والأدوية، والتصعيد",
+          "قبوله كجزء من الشيخوخة",
+          "القسطرة فوراً",
+          "تقييد السوائل"
+        ],
         correctIndex: 0,
         explanation: "Acute change suggests delirium with a cause that must be found.",
         explanationAr: "التغير الحاد يوحي بهذيان له سبب يجب إيجاده."
@@ -3220,6 +4510,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Scheduled toileting with assistance, a commode within reach and hip precautions respected",
           "An indwelling catheter until discharge",
           "Fluid restriction at night"
+        ],
+        optionsAr: [
+          "فوطة وراحت السرير",
+          "التبول الموقوت مع المساعدة، توفير قصرية في متناول اليد واحترام احتياطات الورك",
+          "قسطرة دائمية حتى الخروج",
+          "تقييد السوائل ليلاً"
         ],
         correctIndex: 1,
         explanation: "Assisted toileting plus correct precautions keeps function and safety together.",
@@ -3246,6 +4542,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "slows the heart rate",
           "increases lung volume and reduces the work of breathing"
         ],
+        optionsAr: [
+          "يقلل ضغط الدم",
+          "يمنع القيء",
+          "يبطئ معدل ضربات القلب",
+          "يزيد حجم الرئة ويقلل جهد التنفس"
+        ],
         correctIndex: 3,
         explanation: "An upright posture lets the diaphragm move and the lungs expand.",
         explanationAr: "الوضعية المنتصبة تتيح للحجاب التحرك وتتوسع الرئتان."
@@ -3259,6 +4561,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "on the right side",
           "flat on the back",
           "head down"
+        ],
+        optionsAr: [
+          "على الجانب الأيمن",
+          "على الجانب الأيسر",
+          "بشكل مسطح على الظهر",
+          "الرأس لأسفل"
         ],
         correctIndex: 0,
         explanation: "The unaffected side down improves perfusion to the better-ventilated lung.",
@@ -3274,6 +4582,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "cold air",
           "suction alone"
         ],
+        optionsAr: [
+          "الضغط على الصدر",
+          "الجاذبية لتحريك الإفرازات نحو المسالك الهوائية الأكبر",
+          "الهواء البارد",
+          "الشفط وحده"
+        ],
         correctIndex: 1,
         explanation: "Gravity drains a lobe into airways that can be cleared.",
         explanationAr: "الجاذبية تصرف الفص إلى مسالك يمكن تنظيفها."
@@ -3287,6 +4601,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "a patient with a cold",
           "a patient with raised intracranial pressure",
           "a patient with a healed fracture"
+        ],
+        optionsAr: [
+          "مريض يعاني من السعال",
+          "مريض يعاني من نزلة برد",
+          "مريض بارتفاع الضغط داخل القحف",
+          "مريض بجرح ملتئم"
         ],
         correctIndex: 2,
         explanation: "Head-down raises intracranial pressure and aspiration risk.",
@@ -3302,6 +4622,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "give water and continue",
           "stop the position, sit them up and reassess"
         ],
+        optionsAr: [
+          "الاستمرار طوال الجلسة كاملة",
+          "زيادة الميل",
+          "إعطاء الماء والمتابعة",
+          "إيقاف الوضعية، إجلساؤه وإعادة التقييم"
+        ],
         correctIndex: 3,
         explanation: "Dizziness suggests poor tolerance and the position must stop.",
         explanationAr: "الدوار يوحي بسوء التحمل ويجب إيقاف الوضعية."
@@ -3315,6 +4641,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Immediately after a large meal",
           "During the night",
           "Only when the patient asks"
+        ],
+        optionsAr: [
+          "قبل الوجبات وقبل العلاج الطبيعي",
+          "فورا بعد وجبة كبيرة",
+          "خلال الليل",
+          "فقط عندما يطلب المريض"
         ],
         correctIndex: 0,
         explanation: "Before meals reduces vomiting risk and before physio allows clearance afterwards.",
@@ -3330,6 +4662,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "The chart is complete",
           "The position was held for the full time"
         ],
+        optionsAr: [
+          "المريض نائم",
+          "تحسن التشبع ويتنفس المريض بسهولة أكبر",
+          "المخطط مكتمل",
+          "تم الحفاظ على الوضعية طوال الوقت"
+        ],
         correctIndex: 1,
         explanation: "Objective improvement in oxygenation and effort is the measure of benefit.",
         explanationAr: "التحسن الموضوعي في الأكسجة والجهد هو مقياس الفائدة."
@@ -3343,6 +4681,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "It replaces the observation chart",
           "It guides the next session toward what worked",
           "It proves the patient cooperated"
+        ],
+        optionsAr: [
+          "مطلوب للفوترة",
+          "يستبدل مخطط الملاحظة",
+          "يوجه الجلسة القادمة نحو ما نجح",
+          "يثبت أن المريض تعاون"
         ],
         correctIndex: 2,
         explanation: "A documented effective position is the starting point next time.",
@@ -3358,6 +4702,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "replaced by suction only",
           "modified to a tolerated position with other clearance techniques added"
         ],
+        optionsAr: [
+          "التخلي عنه نهائياً",
+          "إجراؤه بشكل مسطح بغض النظر",
+          "استبداله بالشفط وحده",
+          "معدل إلى وضعية يتم تحملها مع إضافة تقنيات تنظيف أخرى"
+        ],
         correctIndex: 3,
         explanation: "A modified position plus other techniques achieves clearance without distress.",
         explanationAr: "الوضعية المعدلة مع تقنيات أخرى تحقق التنظيف دون ضيق."
@@ -3371,6 +4721,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "use full postural drainage",
           "suction every hour",
           "withhold all clearance"
+        ],
+        optionsAr: [
+          "تجنب وضعيات الرأس للأسفل واستخدام بدائل مثل الزفير القسري (huffing) والسعال المدعوم",
+          "استخدام التصريف الوضعي الكامل",
+          "الشفط كل ساعة",
+          "الامتناع عن كل التنظيف"
         ],
         correctIndex: 0,
         explanation: "Raised ocular pressure from head-down positioning risks the surgical site.",
@@ -3386,6 +4742,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "leave the patient unmonitored",
           "stop the sedation"
         ],
+        optionsAr: [
+          "العودة للوضع الظهري فوراً",
+          "الحفاظ على الوضعية مع فحوصات مخطط لها وتوثيق الاستجابة والمدة",
+          "ترك المريض بدون مراقبة",
+          "إيقاف التخدير"
+        ],
         correctIndex: 1,
         explanation: "A clear response justifies continuing with careful monitoring and documentation.",
         explanationAr: "الاستجابة الواضحة تبرر الاستمرار مع مراقبة وتوثيق دقيقين."
@@ -3399,6 +4761,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Suctioning on a fixed schedule",
           "A short modified drainage session, huffing, hydration and reassessment",
           "Nebulised saline without assessment"
+        ],
+        optionsAr: [
+          "جلسات طويلة للرأس للأسفل مرتين يومياً",
+          "الشفط في جدول زمني ثابت",
+          "جلسة تصريف قصيرة معدلة، الزفير القسري، الترطيب وإعادة التقييم",
+          "ملح بخاخ بدون تقييم"
         ],
         correctIndex: 2,
         explanation: "Short, tolerated sessions with breathing techniques and hydration are safer than prolonged tipping.",
@@ -3425,6 +4793,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "looking for a nurse",
           "feeling cold"
         ],
+        optionsAr: [
+          "الحاجة لاستخدام المرحاض",
+          "رغبة القراءة",
+          "البحث عن ممرض",
+          "الشعور بالبرد"
+        ],
         correctIndex: 0,
         explanation: "Toileting drives most unassisted attempts and most falls.",
         explanationAr: "الحاجة للتبول تقود معظم المحاولات والسقوط."
@@ -3438,6 +4812,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "dry it immediately",
           "move the patient to another room",
           "wait for housekeeping"
+        ],
+        optionsAr: [
+          "وضع إشارة تحذير وتركها",
+          "تجفيفها فوراً",
+          "نقل المريض لغرفة أخرى",
+          "انتظار عمال النظافة"
         ],
         correctIndex: 1,
         explanation: "Immediate drying removes the hazard instead of labelling it.",
@@ -3453,6 +4833,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Within reach without stretching",
           "At the nurses’ station"
         ],
+        optionsAr: [
+          "على الجدار خلف السرير",
+          "على الأرض",
+          "في متناول اليد دون تمدد",
+          "في محطة الممرضات"
+        ],
         correctIndex: 2,
         explanation: "A bell the patient cannot reach is not a falls prevention measure.",
         explanationAr: "الجرس الذي لا يصل إليه المريض ليس تدبيراً لمنع السقوط."
@@ -3466,6 +4852,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "if they ask to be alone",
           "if the ward is busy",
           "never"
+        ],
+        optionsAr: [
+          "لبضع دقائق",
+          "إذا طلبوا البقاء وحدهم",
+          "إذا كان الجناح مشغولاً",
+          "أبداً"
         ],
         correctIndex: 3,
         explanation: "Bathrooms are where unassisted falls cause the most serious injuries.",
@@ -3481,6 +4873,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "carry the frame for them",
           "ask them to wait until later"
         ],
+        optionsAr: [
+          "المشي بجانبه على الجانب الأضعف والبقاء حتى العودة",
+          "السماح له بالذهاب وحده نظراً لوجود مساعدة",
+          "حمل المشاية نيابة عنه",
+          "الطلب منه الانتظار لوقت لاحق"
+        ],
         correctIndex: 0,
         explanation: "An aid does not remove the need for supervision in a new environment.",
         explanationAr: "الأداة لا تلغي الحاجة للإشراف في بيئة جديدة."
@@ -3494,6 +4892,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A night light and a commode at the bedside",
           "Closing the room door",
           "Lowering the bed rail"
+        ],
+        optionsAr: [
+          "ممر أكثر إشراقاً",
+          "ضوء ليلي وقصرية بجانب السرير",
+          "إغلاق باب الغرفة",
+          "خفض حاجز السرير"
         ],
         correctIndex: 1,
         explanation: "Light and proximity remove both the darkness and the need to walk far.",
@@ -3509,6 +4913,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "assess consciousness, injury and pain before moving them",
           "call the family"
         ],
+        optionsAr: [
+          "مساعدته في العودة للسرير",
+          "فحص ارتفاع السرير",
+          "تقييم الوعي، الإصابة والألم قبل تحريكه",
+          "اتصال بالعائلة"
+        ],
         correctIndex: 2,
         explanation: "Assessment before movement prevents worsening a fracture or spinal injury.",
         explanationAr: "التقييم قبل الحركة يمنع تفاقم كسر أو إصابة عمود فقري."
@@ -3522,6 +4932,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "It assigns blame",
           "It is optional",
           "It records system factors to prevent recurrence, not clinical care"
+        ],
+        optionsAr: [
+          "يحل محل الملاحظة السريرية",
+          "يحدد اللوم",
+          "اختياري",
+          "يسجل عوامل النظام لمنع التكرار وليس الرعاية السريرية"
         ],
         correctIndex: 3,
         explanation: "The report captures contributing factors so the same fall is prevented.",
@@ -3537,6 +4953,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "restrain them",
           "let them walk alone to preserve independence"
         ],
+        optionsAr: [
+          "مساعدته والتحقق من الدوخة، والنظر في وضع قصرية بجانب السرير",
+          "إخباره بالانتظار حتى الصباح",
+          "تقييده",
+          "السماح له بالمشي وحده للحفاظ على الاستقلالية"
+        ],
         correctIndex: 0,
         explanation: "Sedation plus night toileting is a high-risk combination that needs assistance.",
         explanationAr: "المهدئ مع التبول الليلي مزيج عالي الخطر يحتاج مساعدة."
@@ -3550,6 +4972,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "keep them still, call for help and escalate for suspected fracture",
           "sit them on the toilet to rest",
           "apply ice and reassess in an hour"
+        ],
+        optionsAr: [
+          "مساعدته على المشي للسرير",
+          "إبقاؤه ساكناً، طلب المساعدة والتصعيد للاشتباه بوجود كسر",
+          "إجلاسه على المرحاض للراحة",
+          "وضع ثلج وإعادة التقييم خلال ساعة"
         ],
         correctIndex: 1,
         explanation: "Inability to bear weight after a fall suggests fracture and movement risks displacement.",
@@ -3565,6 +4993,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Proactive toileting rounds, bedside commodes for high-risk patients and a check that bells are in reach",
           "Keeping all patients in bed"
         ],
+        optionsAr: [
+          "طلب من المرضى طلب المساعدة",
+          "فحوصات سرير بالساعة بدون تبول",
+          "جولات تبول استباقية، قصرية بجانب السرير للمرضى عالي الخطورة والتحقق من أن الأجراس في المتناول",
+          "إبقاء جميع المرضى في السرير"
+        ],
         correctIndex: 2,
         explanation: "Anticipating the need and removing the walk are what actually prevent night falls.",
         explanationAr: "توقع الحاجة وإلغاء المشي هما ما يمنع السقوط الليلي فعلاً."
@@ -3578,6 +5012,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "restrain the patient",
           "remove the walking aid",
           "negotiate a supervised walk now, provide the aid and make the route safe"
+        ],
+        optionsAr: [
+          "منع المشي نهائياً",
+          "تقييد المريض",
+          "إزالة مساعدة المشي",
+          "التفاوض على مشية بإشراف الآن، توفير المساعدة وجعل المسار آمنًا"
         ],
         correctIndex: 3,
         explanation: "Negotiation preserves autonomy and reduces risk better than prohibition.",
@@ -3604,6 +5044,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "a healed wound",
           "muscle tightness of long standing"
         ],
+        optionsAr: [
+          "مفصل متيبس مزمن",
+          "إصابة حديثة مع تورم",
+          "جرح ملتئم",
+          "شد عضلي قديم"
+        ],
         correctIndex: 1,
         explanation: "Vasoconstriction limits swelling and numbs acute pain.",
         explanationAr: "تضيق الأوعية يحد التورم ويخدر الألم الحاد."
@@ -3617,6 +5063,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "a bleeding wound",
           "chronic pain and stiffness",
           "an acute inflammation"
+        ],
+        optionsAr: [
+          "التواء جديد",
+          "جرح ينزف",
+          "الألم المزمن والتيبس",
+          "التهاب حاد"
         ],
         correctIndex: 2,
         explanation: "Heat relaxes muscle and improves blood flow in chronic problems.",
@@ -3632,6 +5084,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Until the patient asks to stop",
           "15 to 20 minutes"
         ],
+        optionsAr: [
+          "45 دقيقة",
+          "ساعتان",
+          "حتى يطلب المريض التوقف",
+          "من 15 إلى 20 دقيقة"
+        ],
         correctIndex: 3,
         explanation: "Longer applications add harm without benefit.",
         explanationAr: "التطبيق الأطول يضيف ضرراً دون فائدة."
@@ -3645,6 +5103,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "only for heat",
           "only for cold",
           "only for older patients"
+        ],
+        optionsAr: [
+          "دائماً",
+          "للحرارة فقط",
+          "للبرودة فقط",
+          "للمرضى المسنين فقط"
         ],
         correctIndex: 0,
         explanation: "Direct contact causes burns and cold injury.",
@@ -3660,6 +5124,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A patient with chronic back pain",
           "A patient with a healed scar"
         ],
+        optionsAr: [
+          "مريض مصاب بتيبس الكتف",
+          "مريض مصاب باعتلال الأعصاب المحيطية ولا حس في قدميه",
+          "مريض مصاب بألم الظهر المزمن",
+          "مريض مصاب ندبة ملتئمة"
+        ],
         correctIndex: 1,
         explanation: "Without sensation a burn develops before the patient feels it.",
         explanationAr: "بلا إحساس يتطور الحرق قبل أن يشعر به المريض."
@@ -3673,6 +5143,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "apply heat and cold together",
           "explain that cold is appropriate now and apply it with a barrier",
           "refuse without explanation"
+        ],
+        optionsAr: [
+          "تطبيق الكمادة الساخنة كما طلب",
+          "تطبيق الحرارة والبرودة معاً",
+          "توضيح أن البرودة مناسبة الآن وتطبيقها مع وجود حاجز",
+          "الرفض بدون توضيح"
         ],
         correctIndex: 2,
         explanation: "Heat would increase swelling in an acute injury; cold is the correct choice.",
@@ -3688,6 +5164,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "cover it and check later",
           "stop immediately, remove the pack, assess the burn and report it"
         ],
+        optionsAr: [
+          "خفض درجة الحرارة والاستمرار",
+          "تطبيق قماش إضافي والاستمرار",
+          "تغطيتها والفحص لاحقاً",
+          "التوقف فوراً، وإزالة الكمادة، وتقييم الحرق والإبلاغ عنه"
+        ],
         correctIndex: 3,
         explanation: "Blistering is a burn and needs stopping, assessment and reporting.",
         explanationAr: "التفقيع حرق يحتاج توقفاً وتقييماً وإبلاغاً."
@@ -3701,6 +5183,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "It is needed for stock control",
           "It replaces skin checks",
           "It documents patient cooperation"
+        ],
+        optionsAr: [
+          "يوضح ما إذا كان التطبيق مفيداً",
+          "مطلوب للتحكم بالمخزون",
+          "يحل محل فحوصات الجلد",
+          "يوثق تعاون المريض"
         ],
         correctIndex: 0,
         explanation: "Effect on pain is how the value of the treatment is judged.",
@@ -3716,6 +5204,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A patient with a headache",
           "A patient with a bruise"
         ],
+        optionsAr: [
+          "مريض مصاب بالتواء الرسغ",
+          "مريض مصاب بظاهرة رينود",
+          "مريض مصاب بصداع",
+          "مريض مصاب بكدمة"
+        ],
         correctIndex: 1,
         explanation: "Cold sensitivity causes exaggerated vasospasm and injury.",
         explanationAr: "حساسية البرد تسبب تشنجاً وعائياً مبالغاً وإصابة."
@@ -3729,6 +5223,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "provide it for 15 minutes only",
           "refuse, explain the burn risk and offer warm socks and better glycaemic and vascular review",
           "apply a heat pad instead"
+        ],
+        optionsAr: [
+          "توفيرها ملفوفة بمنشفة",
+          "توفيرها لمدة 15 دقيقة فقط",
+          "الرفض، وتوضيح خطر الحرق، وتقديم جوارب دافئة ومراجعة أفضل لنسبة السكر والأوعية الدموية",
+          "تطبيق وسادة حرارية بدلاً من ذلك"
         ],
         correctIndex: 2,
         explanation: "Neuropathy and poor circulation make any heat source dangerous near an ulcer.",
@@ -3744,6 +5244,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "stop all cold therapy",
           "continue safely while checking the skin, and ask for review of analgesia and swelling"
         ],
+        optionsAr: [
+          "الاستمرار إلى أجل غير مسمى دون مراجعة",
+          "استخدام الحرارة بدلاً من ذلك في الليل",
+          "إيقاف كل علاج بالبرودة",
+          "الاستمرار بأمان مع فحص الجلد، والطلب بمراجعة المسكنات والتورم"
+        ],
         correctIndex: 3,
         explanation: "Repeated need for cold suggests uncontrolled pain or swelling that needs review.",
         explanationAr: "الحاجة المتكررة للبرودة توحي بألم أو تورم غير مضبوطين يحتاجان مراجعة."
@@ -3757,6 +5263,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A pack straight on the skin with a timer",
           "A hot pack with extra blankets",
           "A cold pack for 45 minutes"
+        ],
+        optionsAr: [
+          "حاجز قماشي، مؤقت، وفحص الجلد كل بضع دقائق وعدم تركهم بمفردهم",
+          "كمادة مباشرة على الجلد مع مؤقت",
+          "كمادة ساخنة مع بطانيات إضافية",
+          "كمادة باردة لمدة 45 دقيقة"
         ],
         correctIndex: 0,
         explanation: "Barrier, timing and supervision are the three controls that prevent injury.",
@@ -3783,6 +5295,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "cause, depth and wound bed",
           "number of staples"
         ],
+        optionsAr: [
+          "لون الضماد",
+          "عمر المريض فقط",
+          "السبب، العمق، وقاع الجرح",
+          "عدد الدبابيس"
+        ],
         correctIndex: 2,
         explanation: "Those three features let another clinician picture the wound.",
         explanationAr: "هذه الملامح الثلاثة تتيح لسريري آخر تخيل الجرح."
@@ -3796,6 +5314,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A fresh laceration",
           "A burn from today",
           "A diabetic foot ulcer"
+        ],
+        optionsAr: [
+          "شق جراحي من الأمس",
+          "جرح قطعي حديث",
+          "حرق من اليوم",
+          "قرحة القدم السكري"
         ],
         correctIndex: 3,
         explanation: "A chronic wound stalls on an underlying cause such as pressure or poor perfusion.",
@@ -3811,6 +5335,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "the number of dressings used",
           "the patient’s own estimate"
         ],
+        optionsAr: [
+          "السنتيمترات، مع قياس الطول والعرض والعمق",
+          "كلمات تقريبية",
+          "عدد الضمادات المستخدمة",
+          "تقدير المريض نفسه"
+        ],
         correctIndex: 0,
         explanation: "Numbers allow comparison over time.",
         explanationAr: "الأرقام تتيح المقارنة عبر الزمن."
@@ -3824,6 +5354,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Spreading redness with increasing pain and thick exudate",
           "A healed scar",
           "Mild itching at the edge"
+        ],
+        optionsAr: [
+          "قاع جرح وردي نظيف",
+          "احمرار منتشر مع زيادة الألم وإفرازات كثيفة",
+          "ندبة ملتئمة",
+          "حكة خفيفة في الحافة"
         ],
         correctIndex: 1,
         explanation: "Those are classic local signs of infection.",
@@ -3839,6 +5375,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "request a review of the wound plan and the factors delaying healing",
           "apply a strong antiseptic"
         ],
+        optionsAr: [
+          "الاستمرار على نفس الضماد",
+          "زيادة التكرار فقط",
+          "طلب مراجعة خطة الجرح والعوامل المؤخرة للشفاء",
+          "تطبيق مطهر قوي"
+        ],
         correctIndex: 2,
         explanation: "Stalled healing means the plan or the underlying factors need reassessment.",
         explanationAr: "توقف الشفاء يعني الحاجة لإعادة تقييم الخطة أو العوامل الكامنة."
@@ -3852,6 +5394,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A recent haircut",
           "Wearing glasses",
           "Poor perfusion and malnutrition"
+        ],
+        optionsAr: [
+          "كسر ملتئم",
+          "قص شعر حديث",
+          "ارتداء النظارات",
+          "سوء التروية وسوء التغذية"
         ],
         correctIndex: 3,
         explanation: "Oxygen and protein are the raw materials of repair.",
@@ -3867,6 +5415,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Only if the family asks",
           "Never"
         ],
+        optionsAr: [
+          "مع الموافقة وحسب السياسة",
+          "كلما ظنت الممرضة أنه مفيد",
+          "فقط إذا طلبت العائلة",
+          "أبدًا"
+        ],
         correctIndex: 0,
         explanation: "Images are sensitive data and require consent and a policy-compliant route.",
         explanationAr: "الصور بيانات حساسة تحتاج موافقة ومساراً متوافقاً مع السياسة."
@@ -3880,6 +5434,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "4 by 3 cm shallow ulcer with sloughy base and moderate serous exudate",
           "Dressing changed",
           "Wound okay"
+        ],
+        optionsAr: [
+          "الجرح يبدو أفضل",
+          "قرحة سطحية بحجم 4 في 3 سم مع قاعدة نخرية وإفرازات مصلية متوسطة",
+          "تم تغيير الضماد",
+          "الجرح بخير"
         ],
         correctIndex: 1,
         explanation: "Measured, specific description allows comparison and planning.",
@@ -3895,6 +5455,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Many antiseptics damage healing tissue and the choice belongs to the plan",
           "They need a doctor to apply"
         ],
+        optionsAr: [
+          "هي باهظة الثمن جداً",
+          "لا تعمل أبداً",
+          "العديد من المطهرات تلحق الضرر بالأنسجة الملتئمة والاختيار يعود للخطة",
+          "تحتاج طبيباً لتطبيقها"
+        ],
         correctIndex: 2,
         explanation: "Cytotoxicity can stall healing, so the choice is part of the wound plan.",
         explanationAr: "السمية الخلوية قد توقف الشفاء فالاختيار جزء من خطة الجرح."
@@ -3908,6 +5474,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "increase the dressing frequency",
           "assume it is the dementia",
           "treat it as possible systemic infection and escalate urgently"
+        ],
+        optionsAr: [
+          "تنظيف الجرح وإعادة التقييم غداً",
+          "زيادة تكرار الضماد",
+          "افترض أنه الخرف",
+          "معاملته كعدوى جهازية محتملة والتصعيد بشكل عاجل"
         ],
         correctIndex: 3,
         explanation: "New confusion with a change in the wound suggests systemic infection, which needs urgent review.",
@@ -3923,6 +5495,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "a dressing stain",
           "granulation tissue"
         ],
+        optionsAr: [
+          "نسيج نكري قد يحتاج إلى تنضير من قبل أخصائي",
+          "شفاء طبيعي",
+          "بقعة ضماد",
+          "نسيج حبيبي"
+        ],
         correctIndex: 0,
         explanation: "Necrosis prevents healing and needs specialist assessment before it worsens.",
         explanationAr: "النخر يمنع الشفاء ويحتاج تقييماً تخصصياً قبل تفاقمه."
@@ -3936,6 +5514,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Offloading, glycaemic control, infection monitoring and regular specialist review",
           "Keeping the foot moist with a wet dressing only",
           "Bed rest without offloading"
+        ],
+        optionsAr: [
+          "نقع مطهر يومي",
+          "تفريغ الضغط، التحكم في نسبة السكر، مراقبة العدوى، والمراجعة المتخصصة المنتظمة",
+          "إبقاء القدم رطبة بضماد رطب فقط",
+          "الراحة في السرير بدون تفريغ الضغط"
         ],
         correctIndex: 1,
         explanation: "Pressure relief plus glucose control and specialist follow-up addresses the causes.",
@@ -3962,6 +5546,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "An intact area of skin",
           "A new surgical incision"
         ],
+        optionsAr: [
+          "قرحة حبيبية مزمنة حسب الخطة",
+          "ندبة ملتئمة",
+          "منطقة جلد سليم",
+          "شق جراحي جديد"
+        ],
         correctIndex: 3,
         explanation: "A new incision is at risk from introduced organisms.",
         explanationAr: "الشق الجديد معرض للكائنات المُدخلة."
@@ -3975,6 +5565,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "be covered with a drape",
           "have items dropped into it",
           "be used for one patient"
+        ],
+        optionsAr: [
+          "النزول تحت مستوى الخصر أو تُترك دون مراقبة",
+          "تغطيتها بغطاء",
+          "إسقاط أشياء فيها",
+          "استخدامها لمريض واحد"
         ],
         correctIndex: 0,
         explanation: "It is out of view and out of the sterile zone below the waist.",
@@ -3990,6 +5586,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "in a circular scrub",
           "with a dry swab only"
         ],
+        optionsAr: [
+          "من الخارج نحو المركز",
+          "من المركز إلى الخارج",
+          "فرك دائري",
+          "بمسحة جافة فقط"
+        ],
         correctIndex: 1,
         explanation: "Working outward carries contamination away from the wound.",
         explanationAr: "العمل للخارج ينقل التلوث بعيداً عن الجرح."
@@ -4003,6 +5605,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Wipe it with alcohol",
           "Treat it as contaminated and replace it",
           "Use it only on the wound edge"
+        ],
+        optionsAr: [
+          "استخدامها إذا كانت تبدو نظيفة",
+          "مسحها بالكحول",
+          "معاملتها كملوثة واستبدالها",
+          "استخدامها فقط على حافة الجرح"
         ],
         correctIndex: 2,
         explanation: "Uncertainty is treated as contamination.",
@@ -4018,6 +5626,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "keep it to compare later",
           "wear gloves and dispose of it without touching clean items"
         ],
+        optionsAr: [
+          "إزالته بالأيدي المجردة",
+          "وضعه على الحقل المعقم",
+          "الاحتفاظ به للمقارنة لاحقاً",
+          "ارتداء القفازات والتخلص منه دون لمس الأدوات النظيفة"
+        ],
         correctIndex: 3,
         explanation: "The old dressing is heavily contaminated and must not contact the clean field.",
         explanationAr: "الضماد القديم شديد التلوث ولا يجوز أن يلامس الحقل النظيف."
@@ -4031,6 +5645,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Tightly, to stop all drainage",
           "Not at all",
           "With dry gauze only"
+        ],
+        optionsAr: [
+          "بشكل فضفاض، لتتمكن الإفرازات من التصريف",
+          "بشكل محكم، لإيقاف كل التصريف",
+          "ليس على الإطلاق",
+          "بشاشة جافة فقط"
         ],
         correctIndex: 0,
         explanation: "Tight packing traps exudate and can cause pressure damage.",
@@ -4046,6 +5666,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "add extra padding and say nothing",
           "leave it until the planned day"
         ],
+        optionsAr: [
+          "تغييره بهدوء دون إبلاغ",
+          "الإبلاغ عن ذلك وطلب مراجعة الضماد والإفرازات",
+          "إضافة حشوة إضافية وعدم قول شيء",
+          "تركه حتى اليوم المحدد"
+        ],
         correctIndex: 1,
         explanation: "Early saturation signals excess exudate or a change in the wound.",
         explanationAr: "التشبع المبكر يشير إلى إفراز زائد أو تغير في الجرح."
@@ -4059,6 +5685,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "An unwrapped instrument from the trolley",
           "A packaged swab dropped from its wrapper",
           "A bottle of saline touched to the field"
+        ],
+        optionsAr: [
+          "مسحة محمولة باليد",
+          "أداة غير مغلفة من العربة",
+          "مسحة معلفة أُسقطت من غلافها",
+          "زجاجة محلول ملحي تم لمسها بالحقل"
         ],
         correctIndex: 2,
         explanation: "Dropping from the wrapper avoids contact contamination.",
@@ -4074,6 +5706,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "To bill the patient",
           "So the next change uses the same product and the plan can be evaluated"
         ],
+        optionsAr: [
+          "لطلب المخزون فقط",
+          "هذا غير ضروري",
+          "لإصدار فاتورة للمريض",
+          "لكي يستخدم التغيير التالي نفس المنتج ويمكن تقييم الخطة"
+        ],
         correctIndex: 3,
         explanation: "Consistency lets the team judge whether the dressing is working.",
         explanationAr: "الثبات يتيح للفريق الحكم هل الضماد يعمل."
@@ -4087,6 +5725,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "use a clean technique as the wound is small",
           "skip the dressing",
           "use tap water to clean"
+        ],
+        optionsAr: [
+          "استخدام تقنية معقمة كاملة بسبب تثبيط المناعة",
+          "استخدام تقنية نظيفة لأن الجرح صغير",
+          "تخطي الضماد",
+          "استخدام مياه الصنبور للتنظيف"
         ],
         correctIndex: 0,
         explanation: "Immunosuppression raises infection risk even for a small wound.",
@@ -4102,6 +5746,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "wipe the field with saline",
           "cover it and continue"
         ],
+        optionsAr: [
+          "الاستمرار والانتهاء بسرعة",
+          "التوقف، اعتبار الحقل ملوثاً والبدء من جديد بمستلزمات جديدة",
+          "مسح الحقل بالمحلول الملحي",
+          "تغطيتها والاستمرار"
+        ],
         correctIndex: 1,
         explanation: "Droplet contamination ends the sterility of the field.",
         explanationAr: "التلوث بالرشاش ينهي عقامة الحقل."
@@ -4115,6 +5765,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Daily antiseptic irrigation",
           "Sterile technique, clean from the wound outward toward the drain, and secure the drain",
           "Leaving the wound open to air"
+        ],
+        optionsAr: [
+          "التنظيف من المصرف إلى الداخل",
+          "ري مطهر يومي",
+          "تقنية معقمة، التنظيف من الجرح نحو الخارج باتجاه المصرف، وتثبيت المصرف",
+          "ترك الجرح مكشوفاً للهواء"
         ],
         correctIndex: 2,
         explanation: "Cleaning away from the wound and securing the drain limits introduced organisms.",
@@ -4141,6 +5797,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "a colleague present",
           "a dressing trolley"
         ],
+        optionsAr: [
+          "أمر كتابي وجرح يبدو ملتئماً",
+          "إذن المريض فقط",
+          "وجود زميل",
+          "عربة ضماد"
+        ],
         correctIndex: 0,
         explanation: "The order and the wound condition both govern removal.",
         explanationAr: "الأمر وحالة الجرح يحكمان الإزالة."
@@ -4154,6 +5816,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "close to the skin on one side of the knot, pulling the thread out the other side",
           "at the knot itself",
           "with scissors through the wound"
+        ],
+        optionsAr: [
+          "في منتصف الخيط",
+          "بالقرب من الجلد على جانب واحد من العقدة، وسحب الخيط من الجانب الآخر",
+          "عند العقدة نفسها",
+          "بمقص عبر الجرح"
         ],
         correctIndex: 1,
         explanation: "That keeps the exposed contaminated part from being dragged through tissue.",
@@ -4169,6 +5837,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A wound over a joint under tension",
           "A wound on the forearm"
         ],
+        optionsAr: [
+          "جرح وجهي صغير",
+          "ندبة ملتئمة",
+          "جرح فوق مفصل وتحت ضغط",
+          "جرح على الساعد"
+        ],
         correctIndex: 2,
         explanation: "Tension and movement stress the healing edges.",
         explanationAr: "الشد والحركة يجهدان الحواف الشافية."
@@ -4182,6 +5856,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "leave the wound open without advice",
           "record nothing",
           "check the wound and count the sharps for safe disposal"
+        ],
+        optionsAr: [
+          "تطبيق ضمادة محكمة",
+          "ترك الجرح مفتوحاً دون نصيحة",
+          "عدم تسجيل شيء",
+          "فحص الجرح وعد للمواد الحادة للتخلص الآمن منها"
         ],
         correctIndex: 3,
         explanation: "Wound checks and sharps safety are both required.",
@@ -4197,6 +5877,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "remove half of them",
           "clean and remove them"
         ],
+        optionsAr: [
+          "عدم إزالتها والإبلاغ عنها للمراجعة",
+          "إزالتها على أي حال",
+          "إزالة نصفها",
+          "التنظيف وإزالتها"
+        ],
         correctIndex: 0,
         explanation: "An infected or unhealed wound must not have its support removed.",
         explanationAr: "الجرح الملتهب أو غير المشفي لا تُزال دعامته."
@@ -4210,6 +5896,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "To check the wound holds before removing the rest",
           "To reduce pain only",
           "Because the others are absorbable"
+        ],
+        optionsAr: [
+          "لجعلها أسرع",
+          "للتحقق من تماسك الجرح قبل إزالة الباقي",
+          "لتقليل الألم فقط",
+          "لأن البقية قابلة للامتصاص"
         ],
         correctIndex: 1,
         explanation: "It tests the wound while support remains.",
@@ -4225,6 +5917,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A patient on long-term steroids with poor nutrition",
           "A patient with a cold"
         ],
+        optionsAr: [
+          "بالغ شاب بصحة جيدة",
+          "مريض مصاب بندبة ملتئمة",
+          "مريض على ستيرويدات طويلة الأمد مع سوء تغذية",
+          "مريض مصاب بنزلة برد"
+        ],
         correctIndex: 2,
         explanation: "Steroids and malnutrition impair collagen formation and wound strength.",
         explanationAr: "الستيرويدات وسوء التغذية يضعفان الكولاجين وقوة الجرح."
@@ -4238,6 +5936,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "To scrub the area daily",
           "To keep it covered for a month",
           "To report separation, discharge, fever or increasing pain"
+        ],
+        optionsAr: [
+          "أن الجرح لا يمكن أن ينفتح أبداً",
+          "فرك المنطقة يومياً",
+          "إبقاؤها مغطاة لمدة شهر",
+          "الإبلاغ عن الانفصال، الإفرازات، الحمى أو زيادة الألم"
         ],
         correctIndex: 3,
         explanation: "Warning signs let the patient return early if something goes wrong.",
@@ -4253,6 +5957,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Nothing if the wound looked fine",
           "The patient’s opinion only"
         ],
+        optionsAr: [
+          "العدد المُزال، مظهر الجرح، التحمل والنصيحة",
+          "الوقت فقط",
+          "لا شيء إذا كان الجرح يبدو جيداً",
+          "رأي المريض فقط"
+        ],
         correctIndex: 0,
         explanation: "The record is the baseline if the wound reopens later.",
         explanationAr: "السجل هو الأساس إن انفتح الجرح لاحقاً."
@@ -4266,6 +5976,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "cover with a sterile saline-soaked dressing, keep the patient still and escalate as an emergency",
           "apply a tight binder",
           "give the patient a drink"
+        ],
+        optionsAr: [
+          "دفع الأنسجة للداخل",
+          "التغطية بضماد معقم مشبع بالمحلول الملحي، إبقاء المريض ساكناً والتصعيد كحالة طارئة",
+          "تطبيق رابط محكم",
+          "إعطاء المريض مشروباً"
         ],
         correctIndex: 1,
         explanation: "Evisceration is a surgical emergency; cover, keep still and escalate immediately.",
@@ -4281,6 +5997,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "obtain the correct instrument rather than improvise with scissors",
           "delay indefinitely without telling anyone"
         ],
+        optionsAr: [
+          "استخدام المقص لرفع الدبابيس",
+          "استخدام الملقط",
+          "الحصول على الأداة الصحيحة بدلاً من ارتجال مقص",
+          "التأجيل إلى أجل غير مسمى دون إخبار أحد"
+        ],
         correctIndex: 2,
         explanation: "Improvised removal damages tissue and risks sharps injury.",
         explanationAr: "الإزالة المرتجلة تتلف النسيج وتخاطر بإصابة حادة."
@@ -4294,6 +6016,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Wound reviewed",
           "No concerns",
           "Count removed, wound appearance at removal, technique used and advice given"
+        ],
+        optionsAr: [
+          "تمت إزالة الخيوط",
+          "تمت مراجعة الجرح",
+          "لا مخاوف",
+          "العدد المُزال، مظهر الجرح عند الإزالة، التقنية المستخدمة والنصيحة المُعطاة"
         ],
         correctIndex: 3,
         explanation: "Specific detail shows the wound condition at the time of removal.",
@@ -4320,6 +6048,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "check for glucose only",
           "replace a catheter"
         ],
+        optionsAr: [
+          "قياس وظائف الكلى على مدار 24 ساعة",
+          "تشخيص التهاب المسالك البولية بأقل قدر من التلوث",
+          "التحقق من الجلوكوز فقط",
+          "استبدال القسطرة"
+        ],
         correctIndex: 1,
         explanation: "The midstream technique reduces skin flora in the sample.",
         explanationAr: "تقنية الوسطى تقلل جراثيم الجلد في العينة."
@@ -4333,6 +6067,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "the tubing below the bag",
           "the sampling port with a sterile syringe",
           "the urine meter floor"
+        ],
+        optionsAr: [
+          "من كيس التصريف",
+          "من الأنبوب الموجود أسفل الكيس",
+          "من منفذ أخذ العينات باستخدام محقنة معقمة",
+          "من أرضية جهاز قياس البول"
         ],
         correctIndex: 2,
         explanation: "The bag is a reservoir of organisms and never a sampling site.",
@@ -4348,6 +6088,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "with the ward name only",
           "at the bedside with patient details, time and type"
         ],
+        optionsAr: [
+          "في المختبر",
+          "بعد انتهاء المناوبة",
+          "باسم الجناح فقط",
+          "بجانب السرير مع تفاصيل المريض، والوقت، والنوع"
+        ],
         correctIndex: 3,
         explanation: "Bedside labelling prevents misidentification and delays.",
         explanationAr: "الوسم عند السرير يمنع الخطأ في الهوية والتأخير."
@@ -4361,6 +6107,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "kept in the container",
           "sent separately",
           "used to measure volume only"
+        ],
+        optionsAr: [
+          "يُهمل ويُسجل وقت البدء",
+          "يُحفظ في الوعاء",
+          "يُرسل بشكل منفصل",
+          "يُستخدم لقياس الحجم فقط"
         ],
         correctIndex: 0,
         explanation: "The collection begins after the bladder is emptied.",
@@ -4376,6 +6128,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "It changes colour only",
           "The container leaks"
         ],
+        optionsAr: [
+          "تجف",
+          "تتكاثر الكائنات الحية في درجة حرارة الغرفة وتغير النتيجة",
+          "تتغير اللون فقط",
+          "يسرب الوعاء"
+        ],
         correctIndex: 1,
         explanation: "Delay causes overgrowth and false results.",
         explanationAr: "التأخير يسبب فرط نمو ونتائج خاطئة."
@@ -4389,6 +6147,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "collect from the bag",
           "collect it as ordered and document that antibiotics are running",
           "refuse to collect it"
+        ],
+        optionsAr: [
+          "ينتظر حتى انتهاء دورة العلاج دون إخبار أحد",
+          "يجمعها من الكيس",
+          "يجمعها حسب الأمر ويوثق أن المضادات الحيوية تعمل",
+          "يرفض جمعها"
         ],
         correctIndex: 2,
         explanation: "The result can still be useful, but the reader must know about the antibiotics.",
@@ -4404,6 +6168,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Using a sterile container",
           "Touching the inside of the lid or container rim"
         ],
+        optionsAr: [
+          "غسل اليدين أولاً",
+          "التنظيف من الأمام إلى الخلف",
+          "استخدام وعاء معقم",
+          "لمس الجزء الداخلي للغطاء أو حافة الوعاء"
+        ],
         correctIndex: 3,
         explanation: "Contact with the inside introduces skin flora directly.",
         explanationAr: "ملامسة الداخل تُدخل جراثيم الجلد مباشرة."
@@ -4417,6 +6187,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "take it from the bag if one is present",
           "send an empty container",
           "wait three days"
+        ],
+        optionsAr: [
+          "يتحقق من الأمر لوجود بديل مثل عينة القسطرة ويساعد في الإرواء",
+          "يأخذها من الكيس إذا كان موجوداً",
+          "يرسل وعاءً فارغاً",
+          "ينتظر ثلاثة أيام"
         ],
         correctIndex: 0,
         explanation: "The ordered alternative is the route, not an improvised one.",
@@ -4432,6 +6208,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A catheter sample",
           "A dipstick test"
         ],
+        optionsAr: [
+          "عينة وسطى",
+          "جمع البول لمدة 24 ساعة",
+          "عينة قسطرة",
+          "فحص الشريط القماشي"
+        ],
         correctIndex: 1,
         explanation: "The 24-hour result is a total, and one missing void invalidates it.",
         explanationAr: "ناتج ٢٤ ساعة إجمالي وفقد تبول واحد يفسده."
@@ -4445,6 +6227,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "send the collection immediately",
           "include that void and send the collection at the end time",
           "start a new collection"
+        ],
+        optionsAr: [
+          "يُهمل لكونه مبكراً جداً",
+          "يُرسل الجمع فوراً",
+          "يُدرج ذلك التبول ويُرسل الجمع في وقت الانتهاء",
+          "يبدأ جمعاً جديداً"
         ],
         correctIndex: 2,
         explanation: "The final void before the end time belongs in the collection.",
@@ -4460,6 +6248,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "remove the catheter without an order",
           "take a specimen from the port and escalate for possible catheter-associated infection"
         ],
+        optionsAr: [
+          "يغير الكيس ويلاحظ",
+          "يأخذ عينة من الكيس",
+          "يزيل القسطرة بدون أمر",
+          "يأخذ عينة من المنفذ ويصعد الحالة لاحتمال عدوى مرتبطة بالقسطرة"
+        ],
         correctIndex: 3,
         explanation: "A port sample plus escalation is correct; a bag sample would be misleading.",
         explanationAr: "عينة من المنفذ مع التصعيد صحيحة وعينة الكيس مضللة."
@@ -4473,6 +6267,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Sending it with the next shift",
           "Using any clean pot available",
           "Labelling after transport"
+        ],
+        optionsAr: [
+          "الوعاء الصحيح، التوسيم بجانب السرير، النقل السريع والحجم المطلوب",
+          "إرسالها مع المناوبة التالية",
+          "استخدام أي إناء نظيف متاح",
+          "التوسيم بعد النقل"
         ],
         correctIndex: 0,
         explanation: "Container, label, timing and volume are the standard rejection causes.",
@@ -4499,6 +6299,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "unformed stool",
           "mixed with urine"
         ],
+        optionsAr: [
+          "عينة متماسكة",
+          "مسحة شرجية دائماً",
+          "براز غير متماسك",
+          "مخلوطة بالبول"
+        ],
         correctIndex: 2,
         explanation: "The toxin is detectable in liquid stool; a formed sample misleads.",
         explanationAr: "السم يُكشف في البراز السائل والعينة المتشكلة تضلل."
@@ -4512,6 +6318,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "a mouth rinse",
           "a nasal swab",
           "thick and purulent from a deep cough"
+        ],
+        optionsAr: [
+          "لعاب مائي",
+          "غسول فم",
+          "مسحة أنفية",
+          "سميك وقيحي من كحة عميقة"
         ],
         correctIndex: 3,
         explanation: "Saliva does not represent the lower airway.",
@@ -4527,6 +6339,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "lie flat",
           "drink milk"
         ],
+        optionsAr: [
+          "شطف الفم بالماء",
+          "تناول الإفطار",
+          "الاستلقاء بشكل مسطح",
+          "شرب الحليب"
+        ],
         correctIndex: 0,
         explanation: "Rinsing reduces oral contamination of the sample.",
         explanationAr: "المضمضة تقلل تلوث العينة بالفم."
@@ -4540,6 +6358,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "urine or toilet paper",
           "the collection container",
           "gloves"
+        ],
+        optionsAr: [
+          "ملعقة الغطاء",
+          "البول أو ورق التواليت",
+          "وعاء الجمع",
+          "القفازات"
         ],
         correctIndex: 1,
         explanation: "Urine and paper interfere with the test and contaminate it.",
@@ -4555,6 +6379,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "collect in a clean hat, protect the skin and send it promptly",
           "keep it until the morning"
         ],
+        optionsAr: [
+          "ينتظر برازاً متماسكاً",
+          "يجمع من غطاء السرير",
+          "يجمع في قبعة نظيفة، يحمي الجلد ويرسلها فوراً",
+          "يحفظها حتى الصباح"
+        ],
         correctIndex: 2,
         explanation: "Prompt collection of liquid stool preserves the organism and the result.",
         explanationAr: "الجمع السريع للبراز السائل يحفظ الكائن والنتيجة."
@@ -4568,6 +6398,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "give water and send that",
           "abandon the test",
           "teach the technique again and consider an induced specimen as ordered"
+        ],
+        optionsAr: [
+          "يرسل اللعاب",
+          "يعطي ماء ويرسل ذلك",
+          "يتخلى عن الفحص",
+          "يعلم التقنية مرة أخرى ويعتبر العينة المستحثة حسب الأمر"
         ],
         correctIndex: 3,
         explanation: "Teaching and an ordered induction are the correct routes; saliva is worthless.",
@@ -4583,6 +6419,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "It is easier for the patient",
           "It avoids paperwork"
         ],
+        optionsAr: [
+          "المضادات الحيوية تقلل حمل الكائنات ويمكن أن تجعل المزرعة سلبية",
+          "المضادات الحيوية تغير اللون فقط",
+          "أسهل للمريض",
+          "يتجنب الأعمال الورقية"
+        ],
         correctIndex: 0,
         explanation: "Treatment before culture can sterilise the sample and lose the diagnosis.",
         explanationAr: "العلاج قبل المزرعة قد يعقم العينة وتفقد التشخيص."
@@ -4596,6 +6438,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Some swabs and parasite specimens, per the laboratory instructions",
           "All sputum samples",
           "All stool samples"
+        ],
+        optionsAr: [
+          "جميع عينات البول",
+          "بعض المسحات وعينات الطفيليات، حسب تعليمات المختبر",
+          "جميع عينات البلغم",
+          "جميع عينات البراز"
         ],
         correctIndex: 1,
         explanation: "Transport conditions are specimen-specific and come from the laboratory.",
@@ -4611,6 +6459,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Label it at the bedside with time and patient details",
           "Write the details on the bag only"
         ],
+        optionsAr: [
+          "يوسمها في المختبر",
+          "يرسلها بدون وسم مع نموذج الطلب",
+          "يوسمها بجانب السرير مع الوقت وتفاصيل المريض",
+          "يكتب التفاصيل على الكيس فقط"
+        ],
         correctIndex: 2,
         explanation: "Bedside labelling is what prevents misidentification.",
         explanationAr: "الوسم عند السرير هو ما يمنع الخطأ في الهوية."
@@ -4624,6 +6478,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "wait a week and try again",
           "start antibiotics without a specimen",
           "report it and request an induced sputum or other ordered alternative"
+        ],
+        optionsAr: [
+          "يرسل اللعاب كبلغم",
+          "ينتظر أسبوعاً ويحاول مجدداً",
+          "يبدأ المضادات الحيوية بدون عينة",
+          "يبلغ عنها ويطلب بلغماً مستحثاً أو بديلًا آخر مأموراً"
         ],
         correctIndex: 3,
         explanation: "Airborne precautions plus an ordered induction are the correct next steps.",
@@ -4639,6 +6499,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "refrigerate it now and send",
           "discard it without telling anyone"
         ],
+        optionsAr: [
+          "يخبر المختبر ويتوقع أن إعادة الفحص قد تكون مطلوبة",
+          "يرسلها بشكل طبيعي",
+          "يبردها الآن ويرسلها",
+          "يتخلص منها دون إخبار أحد"
+        ],
         correctIndex: 0,
         explanation: "Delayed transport can degrade the toxin, and honesty allows a repeat rather than a false negative.",
         explanationAr: "تأخر النقل قد يحلل السم والصدق يتيح إعادة لا نتيجة سلبية كاذبة."
@@ -4652,6 +6518,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Gloves, apron, hand hygiene and treating equipment as contaminated",
           "Hand hygiene only",
           "A mask for all specimens"
+        ],
+        optionsAr: [
+          "القفازات فقط",
+          "القفازات، المئزر، نظافة اليدين ومعاملة المعدات كمמلوثة",
+          "نظافة اليدين فقط",
+          "قناع لجميع العينات"
         ],
         correctIndex: 1,
         explanation: "Barriers plus hand hygiene plus correct waste handling cover the exposure routes.",
@@ -4678,6 +6550,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "the request form alone",
           "two identifiers"
         ],
+        optionsAr: [
+          "رقم السرير",
+          "تشخيص المريض",
+          "نموذج الطلب وحده",
+          "مُعرِّفان"
+        ],
         correctIndex: 3,
         explanation: "Two independent identifiers are the standard.",
         explanationAr: "معرِّفان مستقلان هما المعيار."
@@ -4691,6 +6569,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "five minutes",
           "as long as needed",
           "until the tubes are full"
+        ],
+        optionsAr: [
+          "لا يزيد عن حوالي دقيقة واحدة",
+          "خمس دقائق",
+          "طالما كان ذلك مطلوباً",
+          "حتى تمتلئ الأنابيب"
         ],
         correctIndex: 0,
         explanation: "Longer application causes haemoconcentration and false results.",
@@ -4706,6 +6590,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "wiped off with a dry swab",
           "replaced with iodine"
         ],
+        optionsAr: [
+          "لا يزال رطباً",
+          "يُترك ليجف",
+          "يُمسح بمسحة جافة",
+          "يُستبدل باليود"
+        ],
         correctIndex: 1,
         explanation: "Wet alcohol stings and causes haemolysis.",
         explanationAr: "الكحول الرطب يسبب لسعة وانحلال الدم."
@@ -4719,6 +6609,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Fluoride tubes",
           "Blood culture tubes",
           "Serum tubes"
+        ],
+        optionsAr: [
+          "أنابيب EDTA",
+          "أنابيب الفلورايد",
+          "أنابيب مزرعة الدم",
+          "أنابيب المصل"
         ],
         correctIndex: 2,
         explanation: "Cultures come first to avoid contamination from other tubes.",
@@ -4734,6 +6630,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "avoid pressure to see if it clots",
           "apply firm pressure for longer after removal"
         ],
+        optionsAr: [
+          "استخدام إبرة أصغر حجماً فقط",
+          "ثني الذراع بقوة",
+          "تجنب الضغط لمعرفة ما إذا كان سيتجلط",
+          "تطبيق ضغط ثابِت لفترة أطول بعد الإزالة"
+        ],
         correctIndex: 3,
         explanation: "Anticoagulation makes haematoma likely, so pressure must be firm and longer.",
         explanationAr: "مضاد التخثر يجعل الورم الدموي محتملاً فيجب الضغط بقوة ومدة أطول."
@@ -4747,6 +6649,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "The antecubital fossa",
           "The back of the hand",
           "The forearm"
+        ],
+        optionsAr: [
+          "ذراع تحتوي على ناسور شرياني وريدي",
+          "الحفرة المرفقية",
+          "ظهر اليد",
+          "الساعد"
         ],
         correctIndex: 0,
         explanation: "A fistula is a dialysis access and must never be needled casually.",
@@ -4762,6 +6670,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "It changes the sample",
           "It is only a preference"
         ],
+        optionsAr: [
+          "يؤذي المرفق",
+          "الثني يمكن أن يزيد من النزف والورم الدموي ويخفي الموقع",
+          "يغير العينة",
+          "هو مجرد تفضيل"
+        ],
         correctIndex: 1,
         explanation: "Straight pressure is more effective and lets you see the site.",
         explanationAr: "الضغط المستقيم أنجع ويتيح رؤية الموقع."
@@ -4775,6 +6689,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "sit them up",
           "stop, lay them flat and manage as a faint",
           "give them water immediately"
+        ],
+        optionsAr: [
+          "الإنهاء بسرعة",
+          "إجلساً",
+          "التوقف، وتسطيحه والتعامل معه كحالة إغماء",
+          "إعطاؤه الماء فوراً"
         ],
         correctIndex: 2,
         explanation: "Syncope needs stopping, lying flat and airway safety first.",
@@ -4790,6 +6710,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "It warms the blood",
           "Shaking causes haemolysis and inaccurate results"
         ],
+        optionsAr: [
+          "أسرع",
+          "يمزج الملصق",
+          "يسخن الدم",
+          "القلب بلطف يمنع الانحلال الدموي والنتائج غير الدقيقة"
+        ],
         correctIndex: 3,
         explanation: "Haemolysis invalidates many tests.",
         explanationAr: "انحلال الدم يفسد كثيراً من الفحوص."
@@ -4803,6 +6729,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "pick it up by hand",
           "leave it for housekeeping",
           "kick it aside"
+        ],
+        optionsAr: [
+          "استرجاعها بأمان باستخدام وملقط والتخلص منها في حاوية الأدوات الحادة",
+          "التقاطها باليد",
+          "تركها لخدمات التدبير المنزلي",
+          "ركلها جانباً"
         ],
         correctIndex: 0,
         explanation: "Safe retrieval prevents a sharps injury to anyone.",
@@ -4818,6 +6750,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "draw above the line",
           "stop the infusion permanently"
         ],
+        optionsAr: [
+          "السحب تحت الخط دون إخبار أي شخص",
+          "استخدام الذراع الأخرى، أو اتباع السياسة المحددة إذا كانت عينة الخط مطلوبة",
+          "السحب فوق الخط",
+          "إيقاف المحلول نهائياً"
+        ],
         correctIndex: 1,
         explanation: "Drawing near an infusion dilutes the sample and gives false results.",
         explanationAr: "السحب قرب المحلول يخفف العينة ويعطي نتائج كاذبة."
@@ -4831,6 +6769,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Placing the needle on the trolley",
           "Immediate disposal in a sharps container without recapping",
           "Bending the needle before disposal"
+        ],
+        optionsAr: [
+          "إعادة الغطاء بحذر بيد واحدة",
+          "وضع الإبرة على العربة",
+          "التخلص الفوري في حاوية الأدوات الحادة بدون إعادة الغطاء",
+          "ثني الإبرة قبل التخلص منها"
         ],
         correctIndex: 2,
         explanation: "No recapping and immediate disposal remove the commonest cause.",
@@ -4857,6 +6801,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "On discharge",
           "Only if the patient complains"
         ],
+        optionsAr: [
+          "يومياً",
+          "أسبوعياً",
+          "عند الخروج",
+          "فقط إذا اشتكى المريض"
+        ],
         correctIndex: 0,
         explanation: "Daily review is what gets catheters out early.",
         explanationAr: "المراجعة اليومية هي ما يزيل القسطرة مبكراً."
@@ -4870,6 +6820,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "below the bladder and off the floor",
           "on the bed",
           "hanging on the drip stand"
+        ],
+        optionsAr: [
+          "فوق المثانة",
+          "تحت المثانة وبعيداً عن الأرض",
+          "على السرير",
+          "معلقاً على حامل المحلول"
         ],
         correctIndex: 1,
         explanation: "Gravity drainage prevents backflow.",
@@ -4885,6 +6841,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "about two thirds full",
           "once a week"
         ],
+        optionsAr: [
+          "ممتلئ تماماً",
+          "فارغ",
+          "حوالي ثلثي الامتلاء",
+          "مرة واحدة في الأسبوع"
+        ],
         correctIndex: 2,
         explanation: "Overfilling risks backflow and disconnection.",
         explanationAr: "الملء الزائد يخاطر بالرجوع والانفصال."
@@ -4898,6 +6860,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "alcohol",
           "hydrogen peroxide",
           "soap and water"
+        ],
+        optionsAr: [
+          "مطهر قوي",
+          "الكحول",
+          "بيروكسيد الهيدروجين",
+          "الماء والصابون"
         ],
         correctIndex: 3,
         explanation: "Antiseptics are not routine and irritate mucosa.",
@@ -4913,6 +6881,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "irrigate with antiseptic",
           "remove the catheter without an order"
         ],
+        optionsAr: [
+          "التقييم، وأخذ عينة من المنفذ والتصعيد لاحتمال وجود عدوى",
+          "تغيير الكيس والمراقبة",
+          "الري بالمطهر",
+          "إزالة القسطرة بدون أمر"
+        ],
         correctIndex: 0,
         explanation: "Systemic signs need assessment and escalation, not just equipment care.",
         explanationAr: "العلامات الجهازية تحتاج تقييماً وتصعيداً لا مجرد رعاية أدوات."
@@ -4926,6 +6900,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "check for kinks and dependent loops, then escalate for replacement or irrigation",
           "give a diuretic",
           "clamp the tubing"
+        ],
+        optionsAr: [
+          "الضغط على المثانة",
+          "التحقق من وجود التواءات وحلقات تابعة، ثم التصعيد للاستبدال أو الري",
+          "إعطاء مدر بول",
+          "مشبك الأنبوب"
         ],
         correctIndex: 1,
         explanation: "Blockage needs the cause found and the ordered intervention, not pressure.",
@@ -4941,6 +6921,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Use the separate outlet without letting the spout touch anything",
           "Empty it into the bedpan"
         ],
+        optionsAr: [
+          "فتح النظام المغلق عند ملتقى القسطرة",
+          "السماح للفوهة بملامسة إبريق القياس",
+          "استخدام المخرج المنفصل دون السماح للفوهة بملامسة أي شيء",
+          "إفراغه في حوض السرير"
+        ],
         correctIndex: 2,
         explanation: "Contact at the spout introduces organisms into the system.",
         explanationAr: "التلامس عند الصنبور يُدخل كائنات إلى النظام."
@@ -4954,6 +6940,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Antibiotics do not work in urine",
           "It is only a laboratory error",
           "Asymptomatic colonisation is common and treatment breeds resistance"
+        ],
+        optionsAr: [
+          "البول العكر طبيعي دائماً",
+          "المضادات الحيوية لا تعمل في البول",
+          "إنه مجرد خطأ مخبري",
+          "الاستعمار بدون أعراض شائع والعلاج يولد مقاومة"
         ],
         correctIndex: 3,
         explanation: "Treating colonisation selects resistant organisms without benefit.",
@@ -4969,6 +6961,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "reinsert a catheter immediately",
           "restrict fluids"
         ],
+        optionsAr: [
+          "التقييم للبول المحتبس، وفحص المثانة والتصعيد",
+          "الانتظار حتى المناوبة التالية",
+          "إعادة إدخال القسطرة فوراً",
+          "تقييد السوائل"
+        ],
         correctIndex: 0,
         explanation: "Retention after removal needs assessment and an ordered response.",
         explanationAr: "الاحتباس بعد الإزالة يحتاج تقييماً واستجابة موصوفة."
@@ -4982,6 +6980,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "secure the tubing, assess the trauma and escalate",
           "remove the catheter",
           "ignore it as expected"
+        ],
+        optionsAr: [
+          "الري بقوة",
+          "تثبيت الأنبوب، وتقييم الصدمة والتصعيد",
+          "إزالة القسطرة",
+          "تجاهلها كما هو متوقع"
         ],
         correctIndex: 1,
         explanation: "Traction trauma needs securing, assessment and escalation.",
@@ -4997,6 +7001,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A patient who is mobilising, drinking and has no retention",
           "A patient with a sacral wound contaminated by urine"
         ],
+        optionsAr: [
+          "مريض يعاني من انسداد بولي",
+          "مريض في العناية الحرجة يحتاج إلى قياس بالساعة",
+          "مريض يتحرك، ويشرب وليس لديه احتباس",
+          "مريض يعاني من جرح عجزي ملوث بالبول"
+        ],
         correctIndex: 2,
         explanation: "Once the indication has gone, every extra day adds infection risk.",
         explanationAr: "بانتفاء الدليل كل يوم إضافي يضيف خطر عدوى."
@@ -5010,6 +7020,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Routine antiseptic irrigation",
           "Prophylactic antibiotics",
           "Daily need review, closed system, dependent drainage, meatal hygiene and hand hygiene"
+        ],
+        optionsAr: [
+          "تغيير القسطرة أسبوعياً",
+          "الري المطهر الروتين",
+          "المضادات الحيوية الوقائية",
+          "مراجعة الحاجة اليومية، النظام المغلق، التصريف التابع، نظافة الإحليل ونظافة اليدين"
         ],
         correctIndex: 3,
         explanation: "The bundle targets insertion, maintenance and early removal together.",
@@ -5036,6 +7052,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "measure kidney function",
           "replace a urine culture"
         ],
+        optionsAr: [
+          "تشخيص العدوى",
+          "تقدير حجم المثانة بدون قسطرة",
+          "قياس وظائف الكلى",
+          "استبدال مزرعة البول"
+        ],
         correctIndex: 1,
         explanation: "It estimates retained urine to guide the decision.",
         explanationAr: "يقدّر البول المحتبس ليوجه القرار."
@@ -5049,6 +7071,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "needs no hygiene",
           "reduces the risk of infection",
           "is only for men"
+        ],
+        optionsAr: [
+          "يزيد من خطر العدوى",
+          "لا يحتاج إلى نظافة",
+          "يقلل من خطر العدوى",
+          "هو للرجال فقط"
         ],
         correctIndex: 2,
         explanation: "The device is not left in place, so the infection route is reduced.",
@@ -5064,6 +7092,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "withdraw and reinsert forcefully",
           "stop and reassess, never force"
         ],
+        optionsAr: [
+          "يدفع بقوة",
+          "يستخدم قسطرة أكبر",
+          "يسحبها ويعيد إدخالها بقوة",
+          "يتوقف ويعيد التقييم، ولا يضغط أبداً"
+        ],
         correctIndex: 3,
         explanation: "Force causes urethral trauma and a false passage.",
         explanationAr: "الدفع يسبب رضاً إحليلياً ومساراً كاذباً."
@@ -5077,6 +7111,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "measures kidney function",
           "predicts infection only",
           "replaces the fluid chart"
+        ],
+        optionsAr: [
+          "يُوجه مدى الحاجة إلى القسطرة",
+          "يقيس وظائف الكلى",
+          "يتنبأ بالعدوى فقط",
+          "يستبدل جدول السوائل"
         ],
         correctIndex: 0,
         explanation: "A high residual means more frequent emptying is needed.",
@@ -5092,6 +7132,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "wait another four hours",
           "restrict fluids"
         ],
+        optionsAr: [
+          "يعطي مدرراً للبول",
+          "يفحص المثانة ويتصرف بناءً على النتيجة",
+          "ينتظر أربع ساعات أخرى",
+          "يُقيد السوائل"
+        ],
         correctIndex: 1,
         explanation: "Scanning distinguishes retention from an empty bladder before acting.",
         explanationAr: "المسح يميز الاحتباس من المثانة الفارغة قبل التصرف."
@@ -5105,6 +7151,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A patient with urethral obstruction",
           "A patient with a neurogenic bladder from a spinal injury",
           "A patient with an unstable pelvic fracture"
+        ],
+        optionsAr: [
+          "مريض يحتاج قياساً بالساعة في العناية المركزة",
+          "مريض لديه انسداد في الإحليل",
+          "مريض لديه مثانة عصبية نتيجة إصابة في الحبل الشوكي",
+          "مريض لديه كسر غير مستقر في الحوض"
         ],
         correctIndex: 2,
         explanation: "A neurogenic bladder benefits from planned emptying without a permanent device.",
@@ -5120,6 +7172,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "document and observe",
           "stop the procedure and escalate immediately as autonomic dysreflexia"
         ],
+        optionsAr: [
+          "يستمر بسرعة لإنهاء الإجراء",
+          "يعطي خافضاً للضغط ويستمر",
+          "يوثق ويراقب",
+          "يوقف الإجراء ويصعد الحالة فوراً باعتبارها فرط التنبؤ اللاإرادي"
+        ],
         correctIndex: 3,
         explanation: "That pattern is a medical emergency requiring stopping and urgent escalation.",
         explanationAr: "هذا النمط طارئ طبي يستلزم التوقف والتصعيد العاجل."
@@ -5133,6 +7191,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Only how often to do it",
           "Only the catheter size",
           "Nothing, the nurse does it"
+        ],
+        optionsAr: [
+          "نظافة اليدين، التقنية، التشريح، وتخزين المعدات",
+          "مدى تكرار القيام بها فقط",
+          "حجم القسطرة فقط",
+          "لا شيء، الممرض يقوم بها"
         ],
         correctIndex: 0,
         explanation: "The patient must be able to perform it safely alone.",
@@ -5148,6 +7212,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Clear yellow urine",
           "Mild relief of discomfort"
         ],
+        optionsAr: [
+          "أثر وردي طفيف عند الطرف",
+          "وجود دم مرئي في البول وألم",
+          "بول أصفر صافٍ",
+          "خفيف من الانزعاج"
+        ],
         correctIndex: 1,
         explanation: "Visible haematuria and pain suggest trauma or infection.",
         explanationAr: "البول الدموي المرئي والألم يوحيان برض أو عدوى."
@@ -5161,6 +7231,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "wait for symptoms",
           "report the retention, as absent sensation can mask a full bladder",
           "restrict fluids"
+        ],
+        optionsAr: [
+          "يفترض أن المسح خاطئ",
+          "ينتظر ظهور الأعراض",
+          "يبلغ عن الاحتباس، لأن غياب الإحساس قد يخفي امتلاء المثانة",
+          "يُقيد السوائل"
         ],
         correctIndex: 2,
         explanation: "Absent sensation, as in neuropathy, hides retention and needs escalation.",
@@ -5176,6 +7252,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Fluid restriction",
           "Clean technique, full emptying, adequate fluids and a schedule based on residual volumes"
         ],
+        optionsAr: [
+          "المضادات الحيوية الوقائية",
+          "تغيير القسطرة كل يوم",
+          "تقييد السوائل",
+          "تقنية نظيفة، إفراغ كامل، سوائل كافية، وجدول زمني بناءً على الأحجام المتبقية"
+        ],
         correctIndex: 3,
         explanation: "Technique, complete emptying, hydration and a tailored schedule are the preventive bundle.",
         explanationAr: "التقنية والإفراغ الكامل والسوائل والجدول المخصص حزمة الوقاية."
@@ -5189,6 +7271,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "try a third time with more force",
           "use a larger size",
           "leave the patient without a plan"
+        ],
+        optionsAr: [
+          "يتوقف ويصعد الحالة إلى طبيب أكثر خبرة",
+          "يحاول للمرة الثالثة بقوة أكبر",
+          "يستخدم مقاساً أكبر",
+          "يترك المريض بدون خطة"
         ],
         correctIndex: 0,
         explanation: "Repeated attempts increase trauma; escalation is the safe route.",
@@ -5215,6 +7303,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "at least every shift and before each infusion",
           "only on insertion"
         ],
+        optionsAr: [
+          "مرة واحدة في اليوم",
+          "فقط عندما تؤلم",
+          "على الأقل في كل مناوبة وقبل كل تسريب",
+          "فقط عند الإدخال"
+        ],
         correctIndex: 2,
         explanation: "Frequent inspection catches problems before tissue damage.",
         explanationAr: "الفحص المتكرر يكشف المشكلات قبل تلف النسيج."
@@ -5228,6 +7322,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "clear fluid leaking",
           "a blocked catheter",
           "redness, warmth and a cord along the vein"
+        ],
+        optionsAr: [
+          "تورم بارد شاحب",
+          "تسريب سوائل صافية",
+          "قسطرة مسدودة",
+          "احمرار، دفء، وشريط صلب على طول الوريد"
         ],
         correctIndex: 3,
         explanation: "Inflammation along the vein gives redness, warmth and a palpable cord.",
@@ -5243,6 +7343,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "a blocked cannula",
           "an allergic reaction"
         ],
+        optionsAr: [
+          "تسرب السوائل إلى الأنسجة المحيطة",
+          "عدوى في الدم",
+          "كانيولا مسدودة",
+          "رد فعل تحسسي"
+        ],
         correctIndex: 0,
         explanation: "Fluid outside the vein causes swelling and coolness.",
         explanationAr: "السائل خارج الوريد يسبب تورماً وبرودة."
@@ -5256,6 +7362,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "stop the infusion immediately and do not flush",
           "increase the rate to finish the dose",
           "apply heat at once"
+        ],
+        optionsAr: [
+          "غسل الخط لتنظيفه",
+          "إيقاف التسريب فوراً وعدم الغسل",
+          "زيادة السرعة لإنهاء الجرعة",
+          "وضع الحرارة فوراً"
         ],
         correctIndex: 1,
         explanation: "More drug in the tissue worsens necrosis, so stop and follow the protocol.",
@@ -5271,6 +7383,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "stop the infusion, assess the site and remove the cannula if infiltrated",
           "ignore it if the line still flows"
         ],
+        optionsAr: [
+          "يبطئ السرعة",
+          "يضع كمادة دافئة ويستمر",
+          "يوقف التسريب، ويقيّم الموقع، ويزيل الكانيولا إذا حدث تسرب",
+          "يتجاهل الأمر إذا كان الخط لا يزال يتدفق"
+        ],
         correctIndex: 2,
         explanation: "Pain with swelling suggests infiltration and the infusion must stop.",
         explanationAr: "الألم مع التورم يوحي بالتسرب ويجب إيقاف التسريب."
@@ -5284,6 +7402,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A patient about to be discharged",
           "A patient with a healed site",
           "A sedated patient receiving a vesicant drug"
+        ],
+        optionsAr: [
+          "مريض لديه قفل محلول ملحي وبدون ألم",
+          "مريض على وشك الخروج",
+          "مريض لديه موقع ملتئم",
+          "مريض مُهدّأ يتلقى دواءً مُهيجاً للأنسجة"
         ],
         correctIndex: 3,
         explanation: "Sedation hides pain and a vesicant causes necrosis quickly.",
@@ -5299,6 +7423,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "cap it and leave it for a week",
           "flush it daily and leave it"
         ],
+        optionsAr: [
+          "يزيلها ويوثق ذلك",
+          "يبقيها في حال الحاجة إليها لاحقاً",
+          "يغطيها ويتركها لمدة أسبوع",
+          "يغسلها يومياً ويتركها"
+        ],
         correctIndex: 0,
         explanation: "Unnecessary cannulas add infection and phlebitis risk.",
         explanationAr: "الكانيولا غير الضرورية تضيف خطر عدوى والتهاب."
@@ -5312,6 +7442,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A transparent sterile dressing that allows inspection and is dated",
           "A cotton wool pad",
           "No dressing"
+        ],
+        optionsAr: [
+          "ضماد شاش سميك",
+          "ضماد عقيم وشفاف يسمح بالفحص ومؤرخ",
+          "قطعة قطن صوفي",
+          "بدون ضماد"
         ],
         correctIndex: 1,
         explanation: "Visibility plus sterility plus a date supports safe monitoring.",
@@ -5327,6 +7463,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Redness can track along the vein away from the puncture",
           "Because policy requires a full skin check"
         ],
+        optionsAr: [
+          "للتحقق من الكدمات فقط",
+          "المقارنة مع الذراع الأخرى",
+          "يمكن أن يمتد الاحمرار على طول الوريد بعيداً عن موقع الوخز",
+          "لأن السياسة تقتضي فحصاً كاملاً للجلد"
+        ],
         correctIndex: 2,
         explanation: "Tracking phlebitis appears along the vein, not only at the tip.",
         explanationAr: "الالتهاب الممتد يظهر على مسار الوريد لا عند الطرف فقط."
@@ -5340,6 +7482,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "flush the line first",
           "apply ice regardless of the drug",
           "follow the protocol, aspirate as directed, then remove and escalate"
+        ],
+        optionsAr: [
+          "يزيل الكانيولا فوراً ويتجاهل البروتوكول",
+          "يغسل الخط أولاً",
+          "يضع الثلج بغض النظر عن الدواء",
+          "يتبع البروتوكول، ويسحب كما هو موجه، ثم يزيل ويصعد الحالة"
         ],
         correctIndex: 3,
         explanation: "The protocol is drug-specific and aspiration can limit tissue injury.",
@@ -5355,6 +7503,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "increase the infusion rate",
           "apply a tight bandage"
         ],
+        optionsAr: [
+          "يستفسر عن الموقع مع الفريق، لأن المواقع البعيدة في ضعف التروية تعرض لإصابة خطيرة",
+          "يستمر طالما أنه مناسب",
+          "يزيد معدل التسريب",
+          "يضع ضماداً محكماً"
+        ],
         correctIndex: 0,
         explanation: "Distal sites with poor perfusion can suffer severe tissue injury.",
         explanationAr: "المواقع البعيدة مع سوء التروية قد تصاب بتلف نسيجي شديد."
@@ -5368,6 +7522,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Shift checks, transparent dated dressing, prompt removal when not needed and protocol-led response to problems",
           "Routine antibiotic cover",
           "Flushing with a large syringe only"
+        ],
+        optionsAr: [
+          "تغيير الكانيولا يومياً بغض النظر",
+          "فحوصات المناوبة، ضماد شفاف مؤرخ، إزالة فورية عند عدم الحاجة، واستجابة موجهة بالبروتوكول للمشكلات",
+          "تغطية روتينية بالمضادات الحيوية",
+          "الغسل بمحقنة كبيرة فقط"
         ],
         correctIndex: 1,
         explanation: "Inspection, hygiene, early removal and a protocol response cover the risks.",
@@ -5394,6 +7554,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Dextrose 5 per cent",
           "A potassium-containing fluid"
         ],
+        optionsAr: [
+          "كلوريد الصوديوم 0.9 بالمئة",
+          "محلول بللوري متوازن",
+          "دكستروز 5 بالمئة",
+          "سائل يحتوي على البوتاسيوم"
+        ],
         correctIndex: 3,
         explanation: "Rapid potassium can cause fatal arrhythmia.",
         explanationAr: "البوتاسيوم السريع قد يسبب اضطراب نظم قاتلاً."
@@ -5407,6 +7573,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "dry mucosa and weight loss",
           "low blood pressure and tachycardia",
           "oliguria and thirst"
+        ],
+        optionsAr: [
+          "ضيق التنفس، الخراخر وارتفاع ضغط الوريد الوداجي",
+          "جفاف الأغشية المخاطية وفقدان الوزن",
+          "انخفاض ضغط الدم وتسرع القلب",
+          "قلة البول والعطش"
         ],
         correctIndex: 0,
         explanation: "Volume excess shows as pulmonary and venous congestion.",
@@ -5422,6 +7594,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "saline only",
           "fluids given orally"
         ],
+        optionsAr: [
+          "جميع السوائل",
+          "تسريب البوتاسيوم والمرضى الذين يعانون من أمراض القلب أو الكلى",
+          "المحلول الملحي فقط",
+          "السوائل المعطاة عن طريق الفم"
+        ],
         correctIndex: 1,
         explanation: "Precision matters most where a small error causes harm.",
         explanationAr: "الدقة أهم حيث يسبب الخطأ الصغير ضرراً."
@@ -5435,6 +7613,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "colloid volume expansion",
           "water and a little glucose",
           "clotting factors"
+        ],
+        optionsAr: [
+          "الصوديوم والبوتاسيوم",
+          "توسيع حجم الغروانيات",
+          "الماء وقليل من الجلوكوز",
+          "عوامل التجلط"
         ],
         correctIndex: 2,
         explanation: "It has no electrolytes and distributes widely.",
@@ -5450,6 +7634,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "record and continue",
           "slow or stop as ordered, sit them up, check saturation and escalate"
         ],
+        optionsAr: [
+          "زيادة المعدل للانتهاء مبكراً",
+          "تنويمه بشكل مسطح",
+          "التسجيل والاستمرار",
+          "إبطاء أو إيقاف التسريب حسب الوصفة، إجلساؤه، فحص التشبع والتصعيد"
+        ],
         correctIndex: 3,
         explanation: "Breathlessness during infusion suggests overload and needs immediate action.",
         explanationAr: "ضيق النفس أثناء التسريب يوحي بالحمل الزائد ويحتاج تدخلاً فورياً."
@@ -5463,6 +7653,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "change the chart to match",
           "ignore it as rounding",
           "stop all fluids"
+        ],
+        optionsAr: [
+          "فحص الموقع، الكيس والإعدادات، ثم تصحيح والإبلاغ عن التناقض",
+          "تغيير الجدول ليطابق",
+          "تجاهله كتقريب",
+          "إيقاف جميع السوائل"
         ],
         correctIndex: 0,
         explanation: "A discrepancy can mean infiltration or a setting error and must be resolved.",
@@ -5478,6 +7674,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Skin temperature",
           "Pupil size"
         ],
+        optionsAr: [
+          "لون البول",
+          "إيقاع القلب",
+          "درجة حرارة الجلد",
+          "حجم بؤبؤ العين"
+        ],
         correctIndex: 1,
         explanation: "Potassium affects cardiac conduction.",
         explanationAr: "البوتاسيوم يؤثر على التوصيل القلبي."
@@ -5491,6 +7693,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "increase the rate",
           "reassess and escalate rather than repeat or speed up the infusion",
           "stop all monitoring"
+        ],
+        optionsAr: [
+          "إعطاء بلعة أخرى بدون وصفة",
+          "زيادة المعدل",
+          "إعادة التقييم والتصعيد بدلاً من تكرار أو تسريع التسريب",
+          "إيقاف جميع المتابعات"
         ],
         correctIndex: 2,
         explanation: "Failure to respond suggests another cause that needs review.",
@@ -5506,6 +7714,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "To show the patient’s weight",
           "To show the drug, dose and time added, preventing wrong administration"
         ],
+        optionsAr: [
+          "لتسجيل التكلفة",
+          "لتحديد العنبر",
+          "لإظهار وزن المريض",
+          "لإظهار الدواء، الجرعة ووقت الإضافة، مما يمنع الإعطاء الخاطئ"
+        ],
         correctIndex: 3,
         explanation: "Additives must be traceable at the point of administration.",
         explanationAr: "المضافات يجب أن تكون قابلة للتتبع عند الإعطاء."
@@ -5519,6 +7733,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "a rapid bolus to correct it quickly",
           "oral fluids only without review",
           "a potassium bolus"
+        ],
+        optionsAr: [
+          "معدل أوطأ موصوف مع مراقبة دقيقة للتشبع، ضغط الوريد الوداجي وإخراج البول",
+          "بلعة سريعة لتصحيحه بسرعة",
+          "سوائل عن طريق الفم فقط بدون مراجعة",
+          "بلعة بوتاسيوم"
         ],
         correctIndex: 0,
         explanation: "Balancing dehydration against overload needs slow delivery and frequent checks.",
@@ -5534,6 +7754,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "increase the rate to finish",
           "ignore crackles in a smoker"
         ],
+        optionsAr: [
+          "الاستمرار وإعادة التقييم في الصباح",
+          "إيقاف أو إبطاء التسريب حسب الوصفة، التصعيد وتوثيق الحدث",
+          "زيادة المعدل للانتهاء",
+          "تجاهل الخراخر لدى المدخن"
+        ],
         correctIndex: 1,
         explanation: "New crackles plus over-infusion indicate overload needing prompt action.",
         explanationAr: "الخراخر الجديدة مع فرط التسريب تدل على حمل زائد يحتاج تدخلاً سريعاً."
@@ -5547,6 +7773,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Relying on the pump settings",
           "Order, fluid, concentration, rate, route and patient identity at the point of administration",
           "Checking at the start of the shift only"
+        ],
+        optionsAr: [
+          "فحص الكيس فقط",
+          "الاعتماد على إعدادات المضخة",
+          "الأمر، السائل، التركيز، المعدل، الطريق وهُويّة المريض في نقطة الإعطاء",
+          "الفحص في بداية المناوبة فقط"
         ],
         correctIndex: 2,
         explanation: "A full check at administration catches the errors that matter.",
@@ -5573,6 +7805,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "100 per cent always",
           "88 to 92 per cent for everyone"
         ],
+        optionsAr: [
+          "94 إلى 98 بالمئة",
+          "80 إلى 85 بالمئة",
+          "100 بالمئة دائماً",
+          "88 إلى 92 بالمئة للجميع"
+        ],
         correctIndex: 0,
         explanation: "That range avoids hypoxia without unnecessary hyperoxia.",
         explanationAr: "هذا النطاق يتجنب نقص الأكسجة دون فرط أكسجة غير لازم."
@@ -5586,6 +7824,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A patient at risk of hypercapnic respiratory failure",
           "A healthy adult",
           "A patient after a blood test"
+        ],
+        optionsAr: [
+          "مريض مصاب بكسر في الرسغ",
+          "مريض معرض لخطر الفشل التنفسي الناجم عن فرط كربونات الدم",
+          "بالغ سليم",
+          "مريض بعد تحليل دم"
         ],
         correctIndex: 1,
         explanation: "Those at risk of carbon dioxide retention need a lower target.",
@@ -5601,6 +7845,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A venturi mask",
           "A simple face mask"
         ],
+        optionsAr: [
+          "أنبوب الأنف",
+          "قناع لا يعيد التنفس",
+          "قناع فنتوري",
+          "قناع وجه بسيط"
+        ],
         correctIndex: 2,
         explanation: "The venturi valve sets a fixed concentration.",
         explanationAr: "صمام الفنتوري يحدد تركيزاً ثابتاً."
@@ -5614,6 +7864,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Use petroleum jelly on the nose",
           "Leave cylinders unsecured",
           "Keep it away from flames and avoid oil-based products"
+        ],
+        optionsAr: [
+          "تخزين الاسطوانات مستلقية",
+          "استخدام هلام الفازلين على الأنف",
+          "ترك الاسطوانات غير مؤمنة",
+          "إبقاؤه بعيداً عن اللهب وتجنب المنتجات الزتية"
         ],
         correctIndex: 3,
         explanation: "Oxygen supports combustion and oil increases the risk.",
@@ -5629,6 +7885,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "remove the oxygen to test",
           "wait for the next round"
         ],
+        optionsAr: [
+          "التعامل معه كحالة تدهور والتصعيد",
+          "زيادة التدفق دون إبلاغ",
+          "إزالة الأكسجين للاختبار",
+          "انتظار الجولة القادمة"
+        ],
         correctIndex: 0,
         explanation: "Rising oxygen requirement is a warning sign of worsening disease.",
         explanationAr: "زيادة الحاجة للأكسجين علامة إنذار على تفاقم المرض."
@@ -5642,6 +7904,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "ensure humidification, check the prongs and escalate for review",
           "increase the flow",
           "use an oil-based lubricant"
+        ],
+        optionsAr: [
+          "إيقاف الأكسجين",
+          "التأكد من الترطيب، فحص الشُّعَب والتصعيد للمراجعة",
+          "زيادة التدفق",
+          "استخدام مرطب زيتي"
         ],
         correctIndex: 1,
         explanation: "Humidification and equipment checks address the cause without stopping therapy.",
@@ -5657,6 +7925,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "explain the need, adjust the fit and stay with them, escalating if distress continues",
           "increase the flow"
         ],
+        optionsAr: [
+          "إزالة القناع",
+          "إخباره بتحمله",
+          "شرح الحاجة، ضبط الملاءمة والبقاء معه، مع التصعيد إذا استمر الانزعاج",
+          "زيادة التدفق"
+        ],
         correctIndex: 2,
         explanation: "Explanation and support keep the therapy going; removal risks hypoxia.",
         explanationAr: "الشرح والدعم يحفظان العلاج والنزع يخاطر بنقص الأكسجة."
@@ -5670,6 +7944,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "The patient’s preference",
           "The number of masks used",
           "Device, flow or concentration and the target range"
+        ],
+        optionsAr: [
+          "لون الاسطوانة فقط",
+          "تفضيل المريض",
+          "عدد الأقنعة المستخدمة",
+          "الجهاز، التدفق أو التركيز والنطاق المستهدف"
         ],
         correctIndex: 3,
         explanation: "Documenting device, dose and target allows continuity and review.",
@@ -5685,6 +7965,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "It warms the room",
           "It reduces the flow"
         ],
+        optionsAr: [
+          "يمنع جفاف الأغشية المخاطية والإفرازات السميكة",
+          "يزيد التركيز",
+          "يدفئ الغرفة",
+          "يقلل التدفق"
+        ],
         correctIndex: 0,
         explanation: "Dry gas dries the airway and thickens secretions.",
         explanationAr: "الغاز الجاف يجفف المسالك ويثخن الإفرازات."
@@ -5698,6 +7984,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "reduce oxygen toward the target as ordered and escalate for assessment",
           "leave it and reassess later",
           "remove all oxygen at once"
+        ],
+        optionsAr: [
+          "زيادة الأكسجين",
+          "تقليل الأكسجين نحو الهدف حسب الوصفة والتصعيد للتقييم",
+          "تركه وإعادة التقييم لاحقاً",
+          "إزالة كل الأكسجين دفعة واحدة"
         ],
         correctIndex: 1,
         explanation: "Overshoot in a hypercapnic-risk patient can worsen carbon dioxide retention.",
@@ -5713,6 +8005,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "find the cause of distress, consider a better-tolerated device and escalate",
           "sedate the patient"
         ],
+        optionsAr: [
+          "تقييد المريض",
+          "قبول الإزالة",
+          "معرفة سبب الانزعاج، النظر في جهاز يتم تحمله بشكل أفضل والتصعيد",
+          "تخدير المريض"
+        ],
         correctIndex: 2,
         explanation: "Device choice plus treating the cause keeps oxygen on without force.",
         explanationAr: "اختيار الجهاز مع معالجة السبب يحفظ الأكسجين دون إجبار."
@@ -5726,6 +8024,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Cylinder level only",
           "The patient’s own report only",
           "Saturation, respiratory rate, work of breathing and device checks at set intervals"
+        ],
+        optionsAr: [
+          "التشبع مرة في المناوبة",
+          "مستوى الاسطوانة فقط",
+          "تقرير المريض وحده",
+          "التشبع، معدل التنفس، جهد التنفس وفحوصات الجهاز على فترات محددة"
         ],
         correctIndex: 3,
         explanation: "Regular observation plus equipment checks catches both under- and over-oxygenation.",
@@ -5752,6 +8056,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "the patient is asleep",
           "every four hours"
         ],
+        optionsAr: [
+          "الساعة 8 صباحاً",
+          "لا يستطيع المريض تنظيف الإفرازات ويظهر علامات مثل الغرغرة أو انخفاض التشبع",
+          "المريض نائم",
+          "كل أربع ساعات"
+        ],
         correctIndex: 1,
         explanation: "The indication is inability to clear secretions, not the clock.",
         explanationAr: "الدليل هو عدم القدرة على تنظيف الإفرازات لا الساعة."
@@ -5765,6 +8075,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "both ways",
           "on withdrawal only",
           "before insertion"
+        ],
+        optionsAr: [
+          "أثناء الإدخال",
+          "في كلا الاتجاهين",
+          "عند السحب فقط",
+          "قبل الإدخال"
         ],
         correctIndex: 2,
         explanation: "Suctioning on the way in injures mucosa and wastes oxygen.",
@@ -5780,6 +8096,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "until the airway is clear",
           "ten to fifteen seconds"
         ],
+        optionsAr: [
+          "دقيقة واحدة",
+          "ثلاث دقائق",
+          "حتى يصبح المجرى الهوائي نظيراً",
+          "عشر إلى خمس عشرة ثانية"
+        ],
         correctIndex: 3,
         explanation: "Long passes cause hypoxia and arrhythmia.",
         explanationAr: "التمريرات الطويلة تسبب نقص أكسجة واضطراب نظم."
@@ -5793,6 +8115,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Tachycardia",
           "Hypertension",
           "Hyperglycaemia"
+        ],
+        optionsAr: [
+          "بطء القلب",
+          "تسرع القلب",
+          "ارتفاع ضغط الدم",
+          "فرط سكر الدم"
         ],
         correctIndex: 0,
         explanation: "Vagal stimulation slows the heart.",
@@ -5808,6 +8136,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "increase the suction pressure",
           "suction deeper"
         ],
+        optionsAr: [
+          "استمر لإنهاء الإجراء بسرعة",
+          "توقف، أكسج واترك المريض يتعافى قبل أي تمريرة أخرى",
+          "زد ضغط الشفط",
+          "اشفط بعمق أكبر"
+        ],
         correctIndex: 1,
         explanation: "Stopping and reoxygenating is what prevents a hypoxic event.",
         explanationAr: "التوقف وإعادة الأكسجة هما ما يمنع حدث نقص أكسجة."
@@ -5821,6 +8155,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "It cleans the catheter",
           "Suctioning removes oxygen and the reserve limits the fall",
           "It prevents infection"
+        ],
+        optionsAr: [
+          "يجعل الشفط أسرع",
+          "ينظف القسطرة",
+          "الشفط يزيل الأكسجين والاحتياطي يحد من الانخفاض",
+          "يمنع العدوى"
         ],
         correctIndex: 2,
         explanation: "A reserve of oxygen reduces the desaturation during the pass.",
@@ -5836,6 +8176,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "use a larger catheter",
           "stop and consider humidification, physiotherapy or escalation"
         ],
+        optionsAr: [
+          "استمر في الشفط حتى ينظف",
+          "زد الضغط",
+          "استخدم قسطرة أكبر",
+          "توقف وفكر في الترطيب، العلاج الطبيعي أو التصعيد"
+        ],
         correctIndex: 3,
         explanation: "Repeated passes cause harm; thick secretions need another approach.",
         explanationAr: "التمريرات المتكررة تضر والإفرازات السميكة تحتاج نهجاً آخر."
@@ -5849,6 +8195,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "In the patient’s water jug",
           "In tap water",
           "It should not be rinsed"
+        ],
+        optionsAr: [
+          "في ماء معقم أو محلول ملحي",
+          "في إبريق ماء المريض",
+          "في ماء الصنبور",
+          "لا ينبغي غسلها"
         ],
         correctIndex: 0,
         explanation: "Sterile fluid prevents introducing organisms.",
@@ -5864,6 +8216,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A gown only",
           "No protection"
         ],
+        optionsAr: [
+          "قفازات فقط",
+          "قفازات، حماية العينين وكمامة",
+          "رداء فقط",
+          "لا توجد حماية"
+        ],
         correctIndex: 1,
         explanation: "Suctioning generates splashes and droplets.",
         explanationAr: "الشفط يولّد رشاشاً ورشاشات."
@@ -5877,6 +8235,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "suction without pre-oxygenation",
           "pre-oxygenate, use the shortest passes possible and monitor for raised intracranial pressure",
           "avoid suctioning entirely"
+        ],
+        optionsAr: [
+          "تمريرات مطولة للتنظيف الكامل",
+          "اشفط بدون أكسجة مسبقة",
+          "أكسج مسبقاً، استخدم أقصر تمريرات ممكنة وراقب ارتفاع الضغط القحفي",
+          "تجنب الشفط تماماً"
         ],
         correctIndex: 2,
         explanation: "Short passes with oxygen limit the rise in intracranial pressure.",
@@ -5892,6 +8256,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "give atropine without an order",
           "stop immediately, oxygenate, check the rhythm and escalate"
         ],
+        optionsAr: [
+          "استمر وأعد التقييم لاحقاً",
+          "زد الشفط",
+          "أعطِ أتوروبين بدون وصفة",
+          "توقف فورا، أكسج، افحص النظم وصعد الإجراء"
+        ],
         correctIndex: 3,
         explanation: "Vagal bradycardia with pallor needs stopping and escalation.",
         explanationAr: "بطء القلب المبهمي مع الشحوب يحتاج توقفاً وتصعيداً."
@@ -5905,6 +8275,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Scheduled suction every two hours",
           "Higher suction pressure",
           "Frequent deep passes"
+        ],
+        optionsAr: [
+          "الترطيب، الإماهة، وضعية الجسم وتقنية السعال الفعال",
+          "شفط مجدول كل ساعتين",
+          "ضغط شفط أعلى",
+          "تمريرات عميقة متكررة"
         ],
         correctIndex: 0,
         explanation: "Keeping secretions loose and the cough effective prevents the need.",
@@ -5931,6 +8307,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "pH of aspirate of 5.5 or below, or imaging",
           "The patient’s report"
         ],
+        optionsAr: [
+          "الاستماع إلى الهواء المنفخ",
+          "الفقاعات في كأس ماء",
+          "درجة الحموضة للمحتوى الممتص 5.5 أو أقل، أو التصوير بالأشعة",
+          "تقرير المريض"
+        ],
         correctIndex: 2,
         explanation: "Only pH and imaging are reliable; auscultation is unsafe alone.",
         explanationAr: "الحموضة والتصوير وحدهما موثوقان والسمع غير آمن وحده."
@@ -5944,6 +8326,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "lying on the left side",
           "head down",
           "30 to 45 degrees or more, and kept upright after"
+        ],
+        optionsAr: [
+          "مسطح على الظهر",
+          "مستلقٍ على الجانب الأيسر",
+          "الرأس إلى الأسفل",
+          "30 إلى 45 درجة أو أكثر، ويُترك في وضعية الجلوس بعدها"
         ],
         correctIndex: 3,
         explanation: "Upright positioning reduces aspiration risk.",
@@ -5959,6 +8347,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "mix them in the feed",
           "use cola to flush"
         ],
+        optionsAr: [
+          "الغسل بين كل دواء",
+          "إعطاؤها كلها معاً",
+          "خلطها في التغذية",
+          "استخدام الكولا للغسل"
+        ],
         correctIndex: 0,
         explanation: "Separate administration with flushes prevents interactions and blockage.",
         explanationAr: "الإعطاء المنفصل مع الغسل يمنع التفاعل والانسداد."
@@ -5972,6 +8366,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Modified-release and enteric-coated tablets",
           "Effervescent tablets",
           "Chewable tablets"
+        ],
+        optionsAr: [
+          "أي قرص صغير",
+          "الأقراص ذات التحرير المعدل والمغلفة معوية",
+          "الأقراص الفوارة",
+          "الأقراص القابلة للمضغ"
         ],
         correctIndex: 1,
         explanation: "Crushing them changes absorption and can cause harm.",
@@ -5987,6 +8387,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "stop the feed, sit them up, check the tube position and escalate",
           "lie them flat"
         ],
+        optionsAr: [
+          "اببطئ التغذية",
+          "زد السرعة للإنهاء",
+          "أوقف التغذية، أجلس المريض، افحص موضع الأنبوب وصعد الإجراء",
+          "اجعله مستلقياً بوضع مسطح"
+        ],
         correctIndex: 2,
         explanation: "Those signs suggest aspiration, and the feed must stop.",
         explanationAr: "هذه العلامات توحي بالشفط ويجب إيقاف التغذية."
@@ -6000,6 +8406,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "use a wire",
           "use cola",
           "try warm water with a push-pause technique and a small syringe, then report if it fails"
+        ],
+        optionsAr: [
+          "الضغط بقوة باستخدام محقنة كبيرة",
+          "استخدم سلكاً",
+          "استخدم الكولا",
+          "جرب الماء الدافئ باستخدام تقنية الدفع والإيقاف مع محقنة صغيرة، ثم أبلغ إذا فشل"
         ],
         correctIndex: 3,
         explanation: "Gentle warm water is safe; force and improvised fluids are not.",
@@ -6015,6 +8427,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A clean dry nostril",
           "A patient who can feel the tube"
         ],
+        optionsAr: [
+          "احمرار وتكشف الجلد تحت شريط التثبيت",
+          "أن يكون الأنبوب مرئياً",
+          "منخر نظيف وجاف",
+          "مريض يستطيع الإحساس بالأنبوب"
+        ],
         correctIndex: 0,
         explanation: "Pressure from tape causes skin damage that must be prevented.",
         explanationAr: "ضغط اللاصق يسبب تلف جلد يجب منعه."
@@ -6028,6 +8446,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A change indicates the tube has moved",
           "It shows the tube size",
           "It replaces pH testing"
+        ],
+        optionsAr: [
+          "مطلوب للفوترة",
+          "التغير يشير إلى تحرك الأنبوب",
+          "يوضح حجم الأنبوب",
+          "يستبدل اختبار درجة الحموضة"
         ],
         correctIndex: 1,
         explanation: "Comparing the length detects displacement early.",
@@ -6043,6 +8467,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "assess the feed rate, the medicines and for infection before changing the feed",
           "give an antidiarrhoeal without an order"
         ],
+        optionsAr: [
+          "أوقف كل التغذية",
+          "زد السرعة",
+          "قيّم معدل التغذية، الأدوية ووجود عدوى قبل تغيير التغذية",
+          "أعطِ مضاداً للإسهال بدون وصفة"
+        ],
         correctIndex: 2,
         explanation: "Rate, sorbitol-containing drugs and infection are common causes.",
         explanationAr: "المعدل والأدوية الحاوية سوربيتول والعدوى أسباب شائعة."
@@ -6056,6 +8486,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "give a laxative and continue",
           "ignore it as air swallowing",
           "stop the feed and escalate for possible ileus or obstruction"
+        ],
+        optionsAr: [
+          "زد معدل التغذية",
+          "أعطِ ملخناً واستمر",
+          "تجاهل الأمر باعتباره ابتلاع هواء",
+          "أوقف التغذية وصعد الحالة لاحتمال وجود علوص أو انسداد"
         ],
         correctIndex: 3,
         explanation: "A silent distended abdomen with rising residual suggests ileus or obstruction.",
@@ -6071,6 +8507,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "reinsert and feed at once without confirmation",
           "wait a day"
         ],
+        optionsAr: [
+          "أوقف التغذية واحصل على أنبوب جديد وتأكيد الموضع حسب الوصف",
+          "غذِّ عن طريق الفم بدلاً من ذلك",
+          "أعد الإدخال وغذِّ فوراً بدون تأكيد",
+          "انتظر يوماً"
+        ],
         correctIndex: 0,
         explanation: "No feed goes in until position is confirmed on a new tube.",
         explanationAr: "لا تدخل تغذية قبل تأكيد الموضع في أنبوب جديد."
@@ -6084,6 +8526,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Position checks, upright posture, controlled rate, flushes and stopping the feed if signs appear",
           "A rapid bolus to save time",
           "Checking position once a day"
+        ],
+        optionsAr: [
+          "التغذية طوال الليل أثناء النوم",
+          "فحوصات الوضعية، وضعية الجلوس، معدل مضبوط، الغسلات وإيقاف التغذية إذا ظهرت علامات",
+          "بلعة سريعة لتوفير الوقت",
+          "فحص الموضع مرة واحدة في اليوم"
         ],
         correctIndex: 1,
         explanation: "The bundle addresses position, posture, rate and early recognition.",
@@ -6110,6 +8558,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "lying flat on the floor",
           "upright and below the level of the chest"
         ],
+        optionsAr: [
+          "فوق الصدر",
+          "على السرير بجانب المريض",
+          "مستلقية بشكل مسطح على الأرض",
+          "منتصبة وتحت مستوى الصدر"
+        ],
         correctIndex: 3,
         explanation: "That position prevents fluid returning to the pleural space.",
         explanationAr: "هذا الموضع يمنع رجوع السائل إلى الحيز الجنبي."
@@ -6123,6 +8577,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "infection",
           "a blocked catheter",
           "hypoglycaemia"
+        ],
+        optionsAr: [
+          "استرواح الصدر الضاغط",
+          "العدوى",
+          "انسداد القسطرة",
+          "نقص سكر الدم"
         ],
         correctIndex: 0,
         explanation: "A clamped tube traps air in the pleural space.",
@@ -6138,6 +8598,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "the patient is improving only",
           "the unit is too low"
         ],
+        optionsAr: [
+          "المصرف يعمل بشكل جيد",
+          "الأنبوب مسدود، ملتوٍ أو أن الرئة قد أعادت تمددها",
+          "المريض يتحسن فقط",
+          "الوحدة منخفضة جداً"
+        ],
         correctIndex: 1,
         explanation: "Loss of swing needs the tube checked and the patient assessed.",
         explanationAr: "فقدان التذبذب يحتاج فحص الأنبوب وتقييم المريض."
@@ -6151,6 +8617,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "an empty chamber",
           "an air leak that should be reported",
           "excess suction only"
+        ],
+        optionsAr: [
+          "وظيفة طبيعية",
+          "حجرة فارغة",
+          "تسرب هواء يجب الابلاغ عنه",
+          "شفط زائد فقط"
         ],
         correctIndex: 2,
         explanation: "A persistent air leak needs reporting and assessment.",
@@ -6166,6 +8638,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "raise the unit above the chest",
           "keep the tube open, reattach it promptly and call for help"
         ],
+        optionsAr: [
+          "أقفل الأنبوب فوراً",
+          "غطِّ طرف الأنبوب بشاش وانتظر",
+          "ارفع الوحدة فوق الصدر",
+          "حافظ على الأنبوب مفتوحاً، أعد ربطه فوراً واطلب المساعدة"
+        ],
         correctIndex: 3,
         explanation: "Clamping risks tension pneumothorax; the priority is restoring the system.",
         explanationAr: "القفل يخاطر باسترواح ضاغط والأولوية إعادة النظام."
@@ -6179,6 +8657,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "record it and continue",
           "clamp the drain",
           "milk the tubing"
+        ],
+        optionsAr: [
+          "صعد الإجراء فوراً لاحتمال حدوث نزيف",
+          "سجله واستمر",
+          "أقفل المصرف",
+          "اعصر الأنابيب"
         ],
         correctIndex: 0,
         explanation: "Rapid fresh blood loss after chest drainage needs urgent review.",
@@ -6194,6 +8678,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "They reduce pain",
           "They replace physiotherapy"
         ],
+        optionsAr: [
+          "تزيد التصريف فقط",
+          "تساعد الرئة على إعادة التمدد وتنظيف الإفرازات",
+          "تقلل الألم",
+          "تستبدل العلاج الطبيعي"
+        ],
         correctIndex: 1,
         explanation: "Re-expansion and clearance are the aims of chest drain care.",
         explanationAr: "التمدد والتنظيف هما هدفي رعاية المصرف."
@@ -6207,6 +8697,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "massaged",
           "reported, as it suggests air tracking into tissue",
           "covered tightly without reporting"
+        ],
+        optionsAr: [
+          "يُتجاهل",
+          "يُدلك",
+          "يجب الابلاغ عنه، لأنه يوحي بتسرب الهواء إلى الأنسجة",
+          "يُغطى بإحكام بدون إبلاغ"
         ],
         correctIndex: 2,
         explanation: "Air in the tissues indicates a leak that needs assessment.",
@@ -6222,6 +8718,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "With the tubing clamped",
           "With the unit carried upright below chest level"
         ],
+        optionsAr: [
+          "مع وضع الوحدة على حامل المحلول فوق الصدر",
+          "بدون الوحدة",
+          "مع إغلاق الأنبوب",
+          "مع حمل الوحدة بشكل منتصب تحت مستوى الصدر"
+        ],
         correctIndex: 3,
         explanation: "Mobility is encouraged while the system stays below the chest.",
         explanationAr: "الحركة مشجعة مع بقاء النظام تحت الصدر."
@@ -6235,6 +8737,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "push the tube back in",
           "clamp the tube and observe",
           "leave the site open to air"
+        ],
+        optionsAr: [
+          "غطِّ الموقع حسب توجيهات السياسة، اطلب المساعدة وابقَ مع المريض",
+          "أدخل الأنبوب إلى الداخل",
+          "أقفل الأنبوب وراقب",
+          "اترك الموقع مكشوفاً للهواء"
         ],
         correctIndex: 0,
         explanation: "Reinsertion is not a nursing action; covering and urgent help are.",
@@ -6250,6 +8758,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "clamp the tube",
           "sit them up and wait"
         ],
+        optionsAr: [
+          "زد الشفط",
+          "قيّم المصرف والأنابيب وصعد الحالة كحالة طارئة",
+          "أقفل الأنبوب",
+          "اجلسه وانتظر"
+        ],
         correctIndex: 1,
         explanation: "Sudden deterioration may mean a blocked or displaced drain and needs urgent action.",
         explanationAr: "التدهور المفاجئ قد يعني مصرفاً مسدوداً أو مزاحاً ويحتاج تدخلاً عاجلاً."
@@ -6263,6 +8777,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "The suction level only",
           "Swinging, bubbling, drainage volume and character, site and observations",
           "The patient’s pain score only"
+        ],
+        optionsAr: [
+          "حجم التصريف مرة في اليوم",
+          "مستوى الشفط فقط",
+          "التذبذب، الفقاعات، حجم التصريف وطبيعته، الموقع والملاحظات",
+          "درجة ألم المريض فقط"
         ],
         correctIndex: 2,
         explanation: "The combination shows patency, leak and bleeding together.",
@@ -6289,6 +8809,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A nebuliser only",
           "A chest drain set"
         ],
+        optionsAr: [
+          "شفط، أكسجين، وأنبوب احتياطي بحجم أصغر بدرجة واحدة",
+          "كرسي متنقل وبطة سرير",
+          "جهاز رذاذ فقط",
+          "مجموعة تصريف صدر"
+        ],
         correctIndex: 0,
         explanation: "Airway emergencies need immediate equipment at hand.",
         explanationAr: "طوارئ مجرى الهواء تحتاج معدات فورية في المتناول."
@@ -6302,6 +8828,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "tight enough to hold and allow one finger underneath",
           "loose",
           "replaced weekly"
+        ],
+        optionsAr: [
+          "محكمة الإغلاق قدر الإمكان",
+          "مغلقة بإحكام بما يكفي للتثبيت والسماح بإدخال إصبع واحد تحتها",
+          "رخوة",
+          "تُستبدل أسبوعياً"
         ],
         correctIndex: 1,
         explanation: "That balance holds the tube without damaging skin or vessels.",
@@ -6317,6 +8849,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "The nose no longer warms and moistens the air",
           "It reduces suction needs entirely"
         ],
+        optionsAr: [
+          "يحسن تركيز الأكسجين",
+          "يمنع العدوى فقط",
+          "الأنف لم يعد يسخن ويرطب الهواء",
+          "يقلل احتياجات الشفط تماماً"
+        ],
         correctIndex: 2,
         explanation: "Without humidification secretions thicken and the airway dries.",
         explanationAr: "بلا ترطيب تتثخن الإفرازات ويجف مجرى الهواء."
@@ -6330,6 +8868,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "no catheter",
           "a suction tip used for the trachea",
           "a different catheter from the tracheostomy"
+        ],
+        optionsAr: [
+          "بنفس القسطرة",
+          "بدون قسطرة",
+          "برأس شفط مستخدم للرغامى",
+          "بقسطرة مختلفة عن فغر الرغامى"
         ],
         correctIndex: 3,
         explanation: "Oral organisms must not be introduced into the airway.",
@@ -6345,6 +8889,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "give a nebuliser and wait",
           "change the ties"
         ],
+        optionsAr: [
+          "أزل القنية الداخلية، اشفط وصعد الحالة كحالة طارئة في المجرى الهوائي",
+          "زد تدفق الأكسجين فقط",
+          "أعطِ جهاز رذاذ وانتظر",
+          "غيّر الأربطة"
+        ],
         correctIndex: 0,
         explanation: "A silent chest suggests obstruction and needs immediate airway action.",
         explanationAr: "الصدر الصامت يوحي بالانسداد ويحتاج تدخلاً فورياً."
@@ -6358,6 +8908,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "insert the spare tube immediately and call for help",
           "cover the stoma and observe",
           "give oxygen by mask only"
+        ],
+        optionsAr: [
+          "انتظر الطبيب",
+          "أدخل الأبوب الاحتياطي فوراً واطلب المساعدة",
+          "غطِّ الفتحة وراقب",
+          "أعطِ الأكسجين بالكمامة فقط"
         ],
         correctIndex: 1,
         explanation: "The stoma can close quickly and replacement is urgent.",
@@ -6373,6 +8929,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Providing a pen and paper or a letter board and explaining before care",
           "Removing the speaking valve"
         ],
+        optionsAr: [
+          "التحدث إلى العائلة فقط",
+          "انتظار المريض ليكتب",
+          "توفير قلم ورقة أو لوحة حروف والشرح قبل العناية",
+          "إزالة صمام النطق"
+        ],
         correctIndex: 2,
         explanation: "Communication aids and explanation reduce fear and improve care.",
         explanationAr: "وسائل التواصل والشرح تقلل الخوف وتحسن الرعاية."
@@ -6386,6 +8948,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "give thickened fluid",
           "give ice chips",
           "explain that a swallow assessment is needed first and offer mouth care"
+        ],
+        optionsAr: [
+          "أعطِ رشفات صغيرة",
+          "أعطِ سوائل كثيفة",
+          "أعطِ قطع ثلج",
+          "اشرح أن تقييم البلع مطلوب أولاً وقدم العناية بالفم"
         ],
         correctIndex: 3,
         explanation: "Oral intake before assessment risks aspiration.",
@@ -6401,6 +8969,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A clean stoma",
           "A speaking valve in place"
         ],
+        optionsAr: [
+          "عدم حركة الهواء مع ضيق وانخفاض التشبع",
+          "سعال بعد الشفط",
+          "فتحة نظيفة",
+          "وجود صمام النطق في مكانه"
+        ],
         correctIndex: 0,
         explanation: "Absent air movement with distress is the signature of obstruction.",
         explanationAr: "غياب حركة الهواء مع الضيق سمة الانسداد."
@@ -6414,6 +8988,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "deflate the cuff and, if still blocked, remove the tube and support the airway while help comes",
           "increase the suction pressure",
           "give a sedative"
+        ],
+        optionsAr: [
+          "استمر في الشفط المتكرر",
+          "أفرغ الكفة وإذا كان لا يزال مسدوداً، أزل الأنبوب واعمم المجرى الهوائي بينما تأتي المساعدة",
+          "زد ضغط الشفط",
+          "أعطِ مهدئاً"
         ],
         correctIndex: 1,
         explanation: "Removing the tube can restore a patent airway when obstruction persists.",
@@ -6429,6 +9009,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "assess for hypoxia, pain, secretions and the cause, and use communication and reassurance",
           "loosen the ties"
         ],
+        optionsAr: [
+          "قيّد اليدين",
+          "هدئ المريض",
+          "قيّم نقص الأكسجين، الألم، الإفرازات والسبب، واستخدم التواصل والطمأنة",
+          "رخِّ الأربطة"
+        ],
         correctIndex: 2,
         explanation: "Agitation often signals hypoxia or a blocked tube and needs assessment first.",
         explanationAr: "الهياج كثيراً ما يدل على نقص أكسجة أو انسداد ويحتاج تقييماً أولاً."
@@ -6442,6 +9028,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A call bell and a note in the notes",
           "A spare tube in the store room",
           "Bedside suction, oxygen, spare tubes, a bag-valve mask and staff trained in the emergency steps"
+        ],
+        optionsAr: [
+          "شفط يعمل فقط",
+          "جرس استدعاء وملاحظة في السجلات",
+          "أنبوب احتياطي في غرفة التخزين",
+          "شفط بجانب السرير، أكسجين، أنابيب احتياطية، كمامة صمام كيس وطاقم مدرب على خطوات الطوارئ"
         ],
         correctIndex: 3,
         explanation: "Equipment plus trained staff is what makes the emergency survivable.",
@@ -6468,6 +9060,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "every patient on opioids",
           "daily bowel management"
         ],
+        optionsAr: [
+          "رعاية الإمساك الروتينية",
+          "انحشار البراز أو تحضير الأمعاء",
+          "كل مريض يتناول أفيونات",
+          "إدارة الأمعاء اليومية"
+        ],
         correctIndex: 1,
         explanation: "It is for a specific indication, not routine use.",
         explanationAr: "هي لدليل محدد لا للاستخدام الروتيني."
@@ -6481,6 +9079,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "right lateral",
           "left lateral with knees drawn up",
           "standing"
+        ],
+        optionsAr: [
+          "مسطح على الظهر",
+          "الجانب الأيمن",
+          "الجانب الأيسر مع ثني الركبتين",
+          "الوقوف"
         ],
         correctIndex: 2,
         explanation: "It follows the course of the descending colon.",
@@ -6496,6 +9100,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "withdraw and reinsert forcefully",
           "stop and reassess rather than force"
         ],
+        optionsAr: [
+          "الدفع بقوة أكبر",
+          "استخدام طرف أكبر",
+          "الإزالة والإعادة بقوة",
+          "التوقف وإعادة التقييم بدلاً من القوة"
+        ],
         correctIndex: 3,
         explanation: "Force causes rectal trauma and perforation risk.",
         explanationAr: "الدفع يسبب رض المستقيم وخطر الانثقاب."
@@ -6509,6 +9119,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A formed result",
           "Mild cramping that settles",
           "A need to use the toilet"
+        ],
+        optionsAr: [
+          "نزيف أو ألم شديد",
+          "نتيجة متشكلة",
+          "تشنج خفيف يزول",
+          "الحاجة لاستخدام المرحاض"
         ],
         correctIndex: 0,
         explanation: "Bleeding and severe pain suggest injury.",
@@ -6524,6 +9140,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "give an antidiarrhoeal",
           "restrict fluids"
         ],
+        optionsAr: [
+          "إعطاء حقنة رتينية يومياً",
+          "التحقق من الطلب والتحضير لحقنة كما هو موصوف للانحشار",
+          "إعطاء مضاد للإسهال",
+          "تقييد السوائل"
+        ],
         correctIndex: 1,
         explanation: "Impaction is a valid indication once prescribed and checked.",
         explanationAr: "الانحشار دليل صالح بعد الوصف والتحقق."
@@ -6537,6 +9159,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A patient awaiting a scan",
           "A patient two days after bowel surgery with an anastomosis",
           "A patient with a healed scar"
+        ],
+        optionsAr: [
+          "مريض يعاني من الإمساك",
+          "مريض ينتظر فحصاً",
+          "مريض بعد يومين من جراحة الأمعاء مع مفاغرة",
+          "مريض يعاني من ندبة ملتئمة"
         ],
         correctIndex: 2,
         explanation: "An anastomosis can be disrupted by pressure.",
@@ -6552,6 +9180,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "It prevents infection",
           "Cold solution causes cramping and discomfort"
         ],
+        optionsAr: [
+          "يتدفق بشكل أسرع",
+          "يقلل الحجم",
+          "يمنع العدوى",
+          "المحلول البارد يسبب تشنجاً وعدم راحة"
+        ],
         correctIndex: 3,
         explanation: "Temperature affects comfort and retention.",
         explanationAr: "الحرارة تؤثر على الراحة والاحتفاظ."
@@ -6565,6 +9199,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "continue slowly",
           "raise the container higher",
           "ask them to hold on"
+        ],
+        optionsAr: [
+          "إيقاف الإجراء، تقييم البطن والتصعيد",
+          "الاستمرار ببطء",
+          "رفع الحاوية أعلى",
+          "الطلب منهم التحمل"
         ],
         correctIndex: 0,
         explanation: "Severe pain may indicate perforation or a vagal response.",
@@ -6580,6 +9220,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "The time only",
           "Nothing if the result was normal"
         ],
+        optionsAr: [
+          "فقط أنه تم إعطاؤها",
+          "الكمية، القوام، اللون وأي دم، مع استجابة المريض",
+          "الوقت فقط",
+          "لا شيء إذا كانت النتيجة طبيعية"
+        ],
         correctIndex: 1,
         explanation: "The result is the clinical information that matters.",
         explanationAr: "النتيجة هي المعلومة السريرية المهمة."
@@ -6593,6 +9239,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "sit them up",
           "stop, lay them flat, check the observations and escalate as a vagal response",
           "increase the flow"
+        ],
+        optionsAr: [
+          "الاستمرار حتى النهاية",
+          "إجلاسهم",
+          "التوقف، تمديدهم بشكل مسطح، التحقق من الملاحظات والتصعيد كاستجابة مبهمة",
+          "زيادة التدفق"
         ],
         correctIndex: 2,
         explanation: "Vagal stimulation can cause significant bradycardia and hypotension.",
@@ -6608,6 +9260,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A patient with a prescribed medicine enema",
           "A patient on long-term opioids who has not responded to oral measures"
         ],
+        optionsAr: [
+          "مريض يعاني من نوبة انحشار واحدة",
+          "مريض ينتظر تحضيراً لجراحة الأمعاء",
+          "مريض يعاني من حقنة دواء موصوفة",
+          "مريض على أفيونات طويلة الأمد لم يستجب للإجراءات الفموية"
+        ],
         correctIndex: 3,
         explanation: "Opioid-related constipation needs a preventive bowel regimen, not repeated enemas.",
         explanationAr: "الإمساك المرتبط بالأفيونات يحتاج نظاماً وقائياً لا حقناً متكررة."
@@ -6621,6 +9279,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Fast flow to finish quickly",
           "A large volume for a better result",
           "No need for privacy"
+        ],
+        optionsAr: [
+          "التحقق من موانع الاستعمال، الإدخال اللطيف، التدفق المتحكم فيه، الملاحظة والتوثيق",
+          "تدفق سريع للانتهاء سريعاً",
+          "حجم كبير لنتيجة أفضل",
+          "لا حاجة للخصوصية"
         ],
         correctIndex: 0,
         explanation: "Assessment plus gentle technique plus observation covers the risks.",
@@ -6647,6 +9311,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "pink to red, moist and slightly protruding",
           "black and hard"
         ],
+        optionsAr: [
+          "شاحب ومسطح",
+          "داكن وجاف",
+          "وردي إلى أحمر، رطب وبارز قليلاً",
+          "أسود وصلب"
+        ],
         correctIndex: 2,
         explanation: "Colour and moisture show good blood supply.",
         explanationAr: "اللون والرطوبة يدلان على تروية جيدة."
@@ -6660,6 +9330,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "more cleaning",
           "no action",
           "urgent review for impaired circulation"
+        ],
+        optionsAr: [
+          "كيس جديد فقط",
+          "تنظيف أكثر",
+          "لا إجراء",
+          "تقييم عاجل لضعف التروية"
         ],
         correctIndex: 3,
         explanation: "Ischaemia is a surgical concern and needs immediate escalation.",
@@ -6675,6 +9351,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "smaller than the stoma",
           "in a square shape"
         ],
+        optionsAr: [
+          "أكبر بما لا يزيد عن بضعة مليمترات من الفغرة",
+          "أكبر بكثير للراحة",
+          "أصغر من الفغرة",
+          "بشكل مربع"
+        ],
         correctIndex: 0,
         explanation: "A large opening exposes skin to effluent.",
         explanationAr: "الفتحة الكبيرة تعرض الجلد للإفراز."
@@ -6688,6 +9370,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "warm water and a soft cloth",
           "strong soap",
           "antiseptic solution daily"
+        ],
+        optionsAr: [
+          "كحول",
+          "ماء دافئ وقطعة قماش ناعمة",
+          "صابون قوي",
+          "محلول مطهر يومياً"
         ],
         correctIndex: 1,
         explanation: "Harsh products damage the skin barrier.",
@@ -6703,6 +9391,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "assess hydration, encourage appropriate fluids and escalate for advice",
           "ignore it as normal"
         ],
+        optionsAr: [
+          "تقييد السوائل",
+          "إعطاء ملين",
+          "تقييم الترطيب، تشجيع السوائل المناسبة والتصعيد للحصول على المشورة",
+          "تجاهله لأنه طبيعي"
+        ],
         correctIndex: 2,
         explanation: "High output risks dehydration and electrolyte loss.",
         explanationAr: "الإخراج العالي يخاطر بالجفاف وفقد الشوارد."
@@ -6716,6 +9410,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "change it more often only",
           "ignore it",
           "check the fit and the template size and involve the stoma nurse"
+        ],
+        optionsAr: [
+          "إضافة المزيد من الشريط اللاصق",
+          "تغييره بشكل متكرر أكثر فقط",
+          "تجاهله",
+          "التحقق من الملاءمة وحجم القالب وإشراك ممرضة الفغرة"
         ],
         correctIndex: 3,
         explanation: "A poor fit is the usual cause and needs correct measurement.",
@@ -6731,6 +9431,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Use alcohol to loosen it",
           "Cut it off"
         ],
+        optionsAr: [
+          "استخدام مزيل لاصق والنزع برفق",
+          "سحبه بسرعة",
+          "استخدام الكحول لتخفيفه",
+          "قصه"
+        ],
         correctIndex: 0,
         explanation: "Adhesive trauma damages the skin barrier.",
         explanationAr: "رض اللاصق يتلف حاجز الجلد."
@@ -6744,6 +9450,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "escalate as possible obstruction",
           "massage the stoma",
           "wait 24 hours"
+        ],
+        optionsAr: [
+          "إعطاء ملين",
+          "التصعيد كاحتمال انسداد",
+          "تدليك الفغرة",
+          "الانتظار 24 ساعة"
         ],
         correctIndex: 1,
         explanation: "Absent output with distension suggests obstruction, not constipation.",
@@ -6759,6 +9471,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "So the patient learns which foods cause problems",
           "Because diet does not matter"
         ],
+        optionsAr: [
+          "لتقليل التكلفة",
+          "لإبطاء التعافي",
+          "لكي يتعلم المريض الأطعمة التي تسبب مشاكل",
+          "لأن النظام الغذائي لا يهم"
+        ],
         correctIndex: 2,
         explanation: "Individual tolerance varies and is learned by trial.",
         explanationAr: "التحمل الفردي يختلف ويُتعلم بالتجربة."
@@ -6772,6 +9490,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "ignore it as normal",
           "apply pressure to the stoma",
           "assess the amount, check the observations and escalate if it is more than slight"
+        ],
+        optionsAr: [
+          "إيقاف مضاد التخثر بدون أمر",
+          "تجاهله لأنه طبيعي",
+          "تطبيق ضغط على الفغرة",
+          "تقييم الكمية، التحقق من الملاحظات والتصعيد إذا كانت أكثر من طفيفة"
         ],
         correctIndex: 3,
         explanation: "Anticoagulation raises the significance of stoma bleeding.",
@@ -6787,6 +9511,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "a diet sheet",
           "a follow-up in six months"
         ],
+        optionsAr: [
+          "المريض قادر على تغيير الكيس بشكل مستقل ويعرف بمن يتصل",
+          "توريد أكياس فقط",
+          "ورقة حمية",
+          "متابعة خلال ستة أشهر"
+        ],
         correctIndex: 0,
         explanation: "Independent management plus a contact route prevents crisis at home.",
         explanationAr: "الإدارة المستقلة مع طريق تواصل تمنع الأزمة في المنزل."
@@ -6800,6 +9530,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "An itchy red rash with satellite spots in the skin folds",
           "A healed scar",
           "Mild dryness"
+        ],
+        optionsAr: [
+          "فغرة وردية رطبة",
+          "طفح جلدي أحمر ومثيرة للحكة مع بقع قمرية في طيات الجلد",
+          "ندبة ملتئمة",
+          "جفاف خفيف"
         ],
         correctIndex: 1,
         explanation: "Satellite lesions in warm moist folds suggest candida.",
@@ -6826,6 +9562,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Reading the consent after surgery",
           "Confirming identity, procedure and site with the patient and the marking"
         ],
+        optionsAr: [
+          "التحقق من وقت الصيام فقط",
+          "سؤال العائلة",
+          "قراءة الموافقة بعد الجراحة",
+          "تأكيد الهوية والإجراء والموقع مع المريض والعلامة"
+        ],
         correctIndex: 3,
         explanation: "Identity, procedure and site confirmation is the core safeguard.",
         explanationAr: "تأكيد الهوية والإجراء والموقع هو الضمانة الأساسية."
@@ -6839,6 +9581,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "the patient’s preference",
           "the ward custom",
           "the surgeon’s memory"
+        ],
+        optionsAr: [
+          "سياسة الصيام المكتوبة",
+          "تفضيل المريض",
+          "عرف الجناح",
+          "ذاكرة الجراح"
         ],
         correctIndex: 0,
         explanation: "Policy prevents both aspiration and unnecessary dehydration.",
@@ -6854,6 +9602,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "the wound dressing",
           "the discharge plan"
         ],
+        optionsAr: [
+          "الألم والراحة",
+          "المجرى الهوائي، التنفس والدورة الدموية",
+          "ضمادة الجرح",
+          "خطة الخروج"
+        ],
         correctIndex: 1,
         explanation: "Physiological stability comes before everything else.",
         explanationAr: "الاستقرار الفسيولوجي قبل كل شيء."
@@ -6867,6 +9621,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "a blocked drain",
           "bleeding that needs immediate escalation",
           "an infection only"
+        ],
+        optionsAr: [
+          "تصريف طبيعي",
+          "مصرف مسدود",
+          "نزيف يتطلب تصعيداً فورياً",
+          "عدوى فقط"
         ],
         correctIndex: 2,
         explanation: "Rapid filling can mean haemorrhage.",
@@ -6882,6 +9642,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "ignore it",
           "check that the plan for anticoagulation has been documented and escalate if not"
         ],
+        optionsAr: [
+          "إعطاء الجرعة المعتادة",
+          "إيقافها بدون أمر",
+          "تجاهلها",
+          "التحقق من توثيق خطة مضادات التخثر والتصعيد إن لم توثق"
+        ],
         correctIndex: 3,
         explanation: "Anticoagulation must be managed by a documented plan before theatre.",
         explanationAr: "مضادات التخثر تُدار بخطة موثقة قبل العمليات."
@@ -6895,6 +9661,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Bed rest for three days",
           "Fluid restriction",
           "Keeping the patient flat"
+        ],
+        optionsAr: [
+          "تمارين التنفس العميق، الحركة المبكرة والمسكنات الكافية",
+          "الراحة في الفراش لمدة ثلاثة أيام",
+          "تقييد السوائل",
+          "إبقاء المريض مسطحاً"
         ],
         correctIndex: 0,
         explanation: "Lung expansion plus movement plus pain control prevents atelectasis.",
@@ -6910,6 +9682,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "restrict fluids",
           "give a diuretic"
         ],
+        optionsAr: [
+          "الانتظار حتى اليوم التالي",
+          "التقييم للاحتباس، الفحص والتصعيد حسب الوصف",
+          "تقييد السوائل",
+          "إعطاء مدر للبول"
+        ],
         correctIndex: 1,
         explanation: "Post-operative retention is common and needs assessment.",
         explanationAr: "احتباس ما بعد الجراحة شائع ويحتاج تقييماً."
@@ -6923,6 +9701,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "It reduces the need for analgesia",
           "It reduces clots, pneumonia and ileus and speeds recovery",
           "It prevents all complications"
+        ],
+        optionsAr: [
+          "يوفر وقت طاقم العمل",
+          "يقلل الحاجة للمسكنات",
+          "يقلل الجلطات والالتهاب الرئوي والعلص ويسرع التعافي",
+          "يمنع كل المضاعفات"
         ],
         correctIndex: 2,
         explanation: "Mobility addresses several post-operative risks at once.",
@@ -6938,6 +9722,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "give analgesia",
           "support the airway, give oxygen and escalate immediately"
         ],
+        optionsAr: [
+          "التوثيق والملاحظة",
+          "إجلاسهم والمغادرة",
+          "إعطاء مسكن",
+          "دعم المجرى الهوائي، إعطاء الأكسجين والتصعيد فوراً"
+        ],
         correctIndex: 3,
         explanation: "Hypoxia with drowsiness after anaesthesia is an emergency.",
         explanationAr: "نقص الأكسجة مع النعاس بعد التخدير طارئ."
@@ -6951,6 +9741,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "give a cough suppressant",
           "mobilise the patient vigorously",
           "reassure and observe"
+        ],
+        optionsAr: [
+          "التصعيد فوراً للاشتباه في الانصمام الرئوي",
+          "إعطاء مثبط للسعال",
+          "تحريك المريض بقوة",
+          "الطمأنة والملاحظة"
         ],
         correctIndex: 0,
         explanation: "That triad after surgery suggests a clot and needs urgent review.",
@@ -6966,6 +9762,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "clean with alcohol",
           "reassure that it is normal"
         ],
+        optionsAr: [
+          "تطبيق ضغط وتركه",
+          "التغطية بضمادة معقمة والتصعيد للمراجعة",
+          "التنظيف بالكحول",
+          "الطمأنة بأنه طبيعي"
+        ],
         correctIndex: 1,
         explanation: "Dehiscence with discharge needs assessment and support of the wound.",
         explanationAr: "الانفكاك مع الإفراز يحتاج تقييماً ودعماً للجرح."
@@ -6979,6 +9781,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Fasting and a gown",
           "Consent, identity, site mark, allergies, fasting, medicines and the checklist",
           "A family signature"
+        ],
+        optionsAr: [
+          "الموافقة فقط",
+          "الصيام والرداء",
+          "الموافقة، الهوية، علامة الموقع، الحساسية، الصيام، الأدوية والقائمة التحققية",
+          "توقيع العائلة"
         ],
         correctIndex: 2,
         explanation: "The full set prevents the never events and the avoidable cancellations.",
@@ -7005,6 +9813,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "always reversible with supplements",
           "a reason for a feeding tube"
         ],
+        optionsAr: [
+          "سمة طبيعية للموت لا تحتاج إلى تغذية قسرية",
+          "علامة على رعاية تمريضية سيئة",
+          "قابلة للعكس دائماً بالمكملات",
+          "سبب لأنبوب تغذية"
+        ],
         correctIndex: 0,
         explanation: "Forced feeding causes distress and does not prolong meaningful life.",
         explanationAr: "الإطعام القسري يسبب ضيقاً ولا يطيل حياة ذات معنى."
@@ -7018,6 +9832,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "comfort and symptom control",
           "daily blood tests",
           "maximising intake"
+        ],
+        optionsAr: [
+          "الملاحظات الروتينية",
+          "الراحة والسيطرة على الأعراض",
+          "تحاليل الدم اليومية",
+          "تعظيم المدخول"
         ],
         correctIndex: 1,
         explanation: "Comfort is the treatment goal.",
@@ -7033,6 +9853,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "secretions the patient cannot clear, not pain",
           "a blocked tube"
         ],
+        optionsAr: [
+          "ألم شديد",
+          "عدوى صدرية دائماً",
+          "إفرازات لا يستطيع المريض تنظيفها، وليست ألماً",
+          "أنبوب مسدود"
+        ],
         correctIndex: 2,
         explanation: "Explaining this reduces family distress; suction is often unnecessary.",
         explanationAr: "شرح ذلك يقلل ضيق الأسرة والشفط غالباً غير لازم."
@@ -7046,6 +9872,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "say everything will be fine",
           "refer the question to the family",
           "answer honestly and gently, exploring what they want to know"
+        ],
+        optionsAr: [
+          "تغيير الموضوع",
+          "القول إن كل شيء سيكون على ما يرام",
+          "إحالة السؤال للعائلة",
+          "الإجابة بصدق ولطف مع استكشاف ما يريدون معرفته"
         ],
         correctIndex: 3,
         explanation: "Honest, gentle exploration respects the patient’s right to know.",
@@ -7061,6 +9893,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "force oral medicines",
           "crush them in water and give them anyway"
         ],
+        optionsAr: [
+          "طلب طريق بديل لأدوية الأعراض كما هو موصوف",
+          "إيقاف جميع الأدوية",
+          "فرض الأدوية عن طريق الفم",
+          "طحنها في الماء وإعطائها على أي حال"
+        ],
         correctIndex: 0,
         explanation: "Symptom control continues by another route.",
         explanationAr: "ضبط الأعراض يستمر بطريق آخر."
@@ -7074,6 +9912,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "explain gently why it will not help and focus on comfort measures",
           "say it is not allowed",
           "leave the room"
+        ],
+        optionsAr: [
+          "الموافقة على الأنبوب",
+          "الشرح بلطف لماذا لن يساعد والتركيز على تدابير الراحة",
+          "القول إنه غير مسموح",
+          "مغادرة الغرفة"
         ],
         correctIndex: 1,
         explanation: "Explanation plus comfort focus addresses the family’s fear rather than the symptom.",
@@ -7089,6 +9933,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Following the policy for last offices and respecting cultural practice",
           "Restricting family time"
         ],
+        optionsAr: [
+          "إتمام الأعمال الورقية قبل أن ترى العائلة المريض",
+          "إزالة الممتلكات دون تسجيلها",
+          "اتباع سياسة المراسم الأخيرة واحترام الممارسة الثقافية",
+          "تقييد وقت العائلة"
+        ],
         correctIndex: 2,
         explanation: "Procedure plus cultural respect is what dignity means in practice.",
         explanationAr: "الإجراء مع الاحترام الثقافي هو معنى الكرامة عملياً."
@@ -7102,6 +9952,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "They are not allowed",
           "They cause infection",
           "They do not change care and disturb comfort"
+        ],
+        optionsAr: [
+          "غير دقيقة",
+          "غير مسموحة",
+          "تسبب العدوى",
+          "فهي لا تغير الرعاية وتزعج الراحة"
         ],
         correctIndex: 3,
         explanation: "Care shifts from monitoring to comfort.",
@@ -7117,6 +9973,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "restrain the patient",
           "ignore it"
         ],
+        optionsAr: [
+          "البحث عن ألم، امتلاء المثانة، إمساك أو ضيق نفس قبل افتراض أنه تململ احتضاري",
+          "التخدير الفوري",
+          "تقييد المريض",
+          "تجاهله"
+        ],
         correctIndex: 0,
         explanation: "Reversible causes should be excluded before treating restlessness as terminal.",
         explanationAr: "تُستبعد الأسباب العكوسة قبل معالجة القلق كاضطراب نهائي."
@@ -7130,6 +9992,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "escalate to the team for a documented decision and support the discussion",
           "start resuscitation planning alone",
           "avoid the topic"
+        ],
+        optionsAr: [
+          "القرار بناءً على أغلبية العائلة",
+          "التصعيد للفريق لاتخاذ قرار موثق ودعم المناقشة",
+          "بدء تخطيط الإنعاش بمفردك",
+          "تجنب الموضوع"
         ],
         correctIndex: 1,
         explanation: "The decision needs a documented, team-led process with the right decision maker.",
@@ -7145,6 +10013,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Symptom control, honest communication, family support and respect for culture",
           "Frequent tests to document decline"
         ],
+        optionsAr: [
+          "التدخل والمراقبة القصوى",
+          "تجنب موضوع الموت",
+          "السيطرة على الأعراض، التواصل الصادق، دعم العائلة واحترام الثقافة",
+          "الفحوصات المتكررة لتوثيق التدهور"
+        ],
         correctIndex: 2,
         explanation: "Those four elements define the quality of the last days.",
         explanationAr: "هذه العناصر الأربعة تحدد جودة الأيام الأخيرة."
@@ -7158,6 +10032,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "ignore the feeling",
           "take it as a personal failure",
           "use debriefing and support systems rather than carrying it alone"
+        ],
+        optionsAr: [
+          "تجنب رعاية المرضى المحتضرين",
+          "تجاهل الشعور",
+          "اعتبارها فشلاً شخصياً",
+          "استخدام جلسات الاستخلاص وأنظمة الدعم بدلاً من حملها بمفردك"
         ],
         correctIndex: 3,
         explanation: "Cumulative loss is an occupational exposure that needs support.",
@@ -7184,6 +10064,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "the air conditioning only",
           "the patient’s diet"
         ],
+        optionsAr: [
+          "الشركة المصنعة للجهاز",
+          "نباتات جلد المريض أو يدان المشغل",
+          "تكييف الهواء فقط",
+          "حمية المريض"
+        ],
         correctIndex: 1,
         explanation: "Skin and hands are the dominant sources.",
         explanationAr: "الجلد واليدان المصدران الغالبان."
@@ -7197,6 +10083,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "applied and covered at once",
           "allowed to dry for the specified contact time",
           "replaced with alcohol"
+        ],
+        optionsAr: [
+          "يُمحى فوراً",
+          "يُوضع ويُغطى فجأة",
+          "يُترك ليفترة الجفاف المحددة",
+          "يُستبدل بالكحول"
         ],
         correctIndex: 2,
         explanation: "Contact time is what makes antisepsis effective.",
@@ -7212,6 +10104,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Wearing sterile gloves",
           "Answering a phone during the procedure"
         ],
+        optionsAr: [
+          "الاحتفاظ بالأدوية/العناصر ضمن تاريخ الصلاحية",
+          "استخدام أدوات للاستخدام الفردي",
+          "ارتداء قفازات معقمة",
+          "الإجابة على الهاتف أثناء الإجراء"
+        ],
         correctIndex: 3,
         explanation: "Interruption and contact with non-sterile objects contaminate the field.",
         explanationAr: "الانقطاع والتلامس مع أشياء غير معقمة يلوثان الحقل."
@@ -7225,6 +10123,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "wiped with a dry cloth",
           "touched only with one finger",
           "reused between patients"
+        ],
+        optionsAr: [
+          "ألا يُلمَس بيدين أو قفازات ملوثة",
+          "يُمسح بقماش جاف",
+          "يُلمَس بإصبع واحد فقط",
+          "يُعاد استخدامه بين المرضى"
         ],
         correctIndex: 0,
         explanation: "Key parts are the entry route for organisms.",
@@ -7240,6 +10144,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "report them afterwards",
           "take over the procedure"
         ],
+        optionsAr: [
+          "عدم قول شيء",
+          "إتاحة لحظة لجفوف المطهر قبل الإدخال",
+          "الإبلاغ عنهم لاحقاً",
+          "تولي الإجراء بأنفسهم"
+        ],
         correctIndex: 1,
         explanation: "Interrupting the action politely prevents the breach without blaming.",
         explanationAr: "إيقاف الفعل بلطف يمنع الإخلال دون لوم."
@@ -7253,6 +10163,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Prophylactic antibiotics",
           "Chlorhexidine, full barrier precautions and careful site selection",
           "A gauze dressing only"
+        ],
+        optionsAr: [
+          "تغييرات روتينية للخط أسبوعياً",
+          "مضادات حيوية وقائية",
+          "كلورهيكسيدين، احتياطات حاجز كاملة واختيار دقيق للموقع",
+          "ضمادة شاش فقط"
         ],
         correctIndex: 2,
         explanation: "The insertion bundle addresses the main contamination routes.",
@@ -7268,6 +10184,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "They are hard to label",
           "They cannot be guaranteed sterile and carry organisms between patients"
         ],
+        optionsAr: [
+          "تنظيفها مكلف",
+          "تفقد شكلها",
+          "يصعب وضع ملصق عليها",
+          "لا يمكن ضمان تعقيمها وتنقل الكائنات الحية بين المرضى"
+        ],
         correctIndex: 3,
         explanation: "Reuse defeats sterility and transmits infection.",
         explanationAr: "إعادة الاستخدام تلغي العقامة وتنقل العدوى."
@@ -7281,6 +10203,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "On the patient’s bed",
           "Near an open window",
           "In the corridor"
+        ],
+        optionsAr: [
+          "على سطح مطهر بعيداً عن الحركة والأبواب",
+          "على سرير المريض",
+          "بالقرب من نافذة مفتوحة",
+          "في الممر"
         ],
         correctIndex: 0,
         explanation: "Air movement and unclean surfaces contaminate the field.",
@@ -7296,6 +10224,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Blaming individuals after an infection",
           "Annual training only"
         ],
+        optionsAr: [
+          "عدم استخدام القفازات",
+          "تدقيق العملية وإعادة النتائج للفريق",
+          "إلقاء اللوم على الأفراد بعد حدوث العدوى",
+          "تدريب سنوي فقط"
+        ],
         correctIndex: 1,
         explanation: "Process audit with feedback changes practice.",
         explanationAr: "تدقيق العملية مع التغذية الراجعة يغير الممارسة."
@@ -7309,6 +10243,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "dry it with a sterile swab",
           "treat the wet area as contaminated and replace the drape",
           "cover it with another drape"
+        ],
+        optionsAr: [
+          "المتابعة لأنها تبدو نظيفة",
+          "تنشيفها بمسحة معقمة",
+          "معاملة المنطقة المبللة كمنطقة ملوثة واستبدال الملاءة",
+          "تغطيتها بملاءة أخرى"
         ],
         correctIndex: 2,
         explanation: "Moisture wicks organisms through a drape.",
@@ -7324,6 +10264,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "proceed without antisepsis",
           "obtain the correct agent or delay and escalate rather than substitute something unsuitable"
         ],
+        optionsAr: [
+          "استخدام الكحول بدلاً من ذلك",
+          "استخدام الماء فقط",
+          "المتابعة دون تطهير",
+          "الحصول على العامل الصحيح أو التأجيل والتصعيد بدلاً من استبدال شيء غير مناسب"
+        ],
         correctIndex: 3,
         explanation: "Substitution changes the evidence base of the procedure.",
         explanationAr: "الاستبدال يغير الأساس البرهاني للإجراء."
@@ -7337,6 +10283,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Speed and efficiency",
           "Double gloves only",
           "Antibiotics afterwards"
+        ],
+        optionsAr: [
+          "نظافة اليدين، الحواجز الكاملة، التطهير الجاف، الحقل المعقم وعدم المقاطعة",
+          "السرعة والكفاءة",
+          "قفازات مزدوجة فقط",
+          "مضادات حيوية لاحقاً"
         ],
         correctIndex: 0,
         explanation: "Those five elements cover the contamination routes.",
@@ -7363,6 +10315,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "a legal account of care and a communication tool",
           "only for doctors"
         ],
+        optionsAr: [
+          "مفكرة شخصية",
+          "اختياري إذا كانت الرعاية شفهية",
+          "سجل قانوني للرعاية وأداة تواصل",
+          "للأطباء فقط"
+        ],
         correctIndex: 2,
         explanation: "It serves legal, clinical and quality purposes.",
         explanationAr: "يخدم أغراضاً قانونية وسريرية وجودية."
@@ -7376,6 +10334,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "\"Seen, all okay\"",
           "\"As before\"",
           "\"Refused analgesia at 14:00, pain 3, rationale explained, will reassess at 16:00\""
+        ],
+        optionsAr: [
+          "\"المريض صعب\"",
+          "\"شوهد، كل شيء على ما يرام\"",
+          "\"كما سبق\"",
+          "\"رُفِض المسكن الساعة 14:00، الألم 3، شُرِح المبرر، ستتم إعادة التقييم الساعة 16:00\""
         ],
         correctIndex: 3,
         explanation: "Time, finding, action and plan are what make an entry useful.",
@@ -7391,6 +10355,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "covering it with correction fluid",
           "rewriting the page"
         ],
+        optionsAr: [
+          "خط واحد مؤرخ وموقع، حسب السياسة",
+          "محوه",
+          "تغطيتها بمصحح سائل",
+          "إعادة كتابة الصفحة"
+        ],
         correctIndex: 0,
         explanation: "Corrections must remain visible and attributable.",
         explanationAr: "التصحيح يجب أن يبقى مرئياً منسوباً."
@@ -7404,6 +10374,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "never acceptable",
           "required for late entries",
           "allowed at the end of a shift"
+        ],
+        optionsAr: [
+          "مقبول إذا قُدِّمت الرعاية",
+          "غير مقبول أبداً",
+          "مطلوب الإدخالات المتأخرة",
+          "مسموح به في نهاية المناوبة"
         ],
         correctIndex: 1,
         explanation: "Late entries record the actual writing time instead.",
@@ -7419,6 +10395,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "enter it with the actual time and note when it was written",
           "ask a colleague to enter it"
         ],
+        optionsAr: [
+          "إدخاله كما لو أنه أُجري في الوقت الأصلي",
+          "استبعاده",
+          "إدخاله بالوقت الفعلي مع ملاحظة وقت كتابته",
+          "الطلب من زميل إدخاله"
+        ],
         correctIndex: 2,
         explanation: "Honest late entry is accurate and defensible.",
         explanationAr: "الإدخال المتأخر الصادق دقيق وقابل للدفاع."
@@ -7432,6 +10414,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Wound reviewed",
           "No concerns",
           "A measured description of the wound, exudate and dressing used"
+        ],
+        optionsAr: [
+          "تغيير الضماد",
+          "مراجعة الجرح",
+          "لا مخاوف",
+          "وصف مقاس للجرح، النتحة والضماد المستخدم"
         ],
         correctIndex: 3,
         explanation: "Specific measurement and description support clinical judgment.",
@@ -7447,6 +10435,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "omit it from the record",
           "change the chart time"
         ],
+        optionsAr: [
+          "تسجيله بالوقت الفعلي والإبلاغ عنه",
+          "تسجيله في وقته",
+          "حذفه من السجل",
+          "تغيير وقت المخطط"
+        ],
         correctIndex: 0,
         explanation: "Honesty allows the team to assess the clinical effect.",
         explanationAr: "الصدق يتيح للفريق تقييم الأثر السريري."
@@ -7460,6 +10454,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "use only their own login and log out each time",
           "leave the session open for the next shift",
           "enter data for a colleague"
+        ],
+        optionsAr: [
+          "مشاركة تسجيل الدخول لتوفير الوقت",
+          "استخدام تسجيل الدخول الخاص بهم فقط وتسجيل الخروج في كل مرة",
+          "ترك الجلسة مفتوحة للمناوبة التالية",
+          "إدخال بيانات لزميل"
         ],
         correctIndex: 1,
         explanation: "Attribution is what makes an electronic record reliable.",
@@ -7475,6 +10475,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "It documents their view accurately and objectively",
           "It protects the nurse only"
         ],
+        optionsAr: [
+          "أقصر",
+          "يحل محل التقييم",
+          "يوثق وجهة نظرهم بدقة وبموضوعية",
+          "يحمي المريض فقط"
+        ],
         correctIndex: 2,
         explanation: "Direct quotation is objective and preserves meaning.",
         explanationAr: "النقل المباشر موضوعي ويحفظ المعنى."
@@ -7488,6 +10494,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "record nothing about the bed",
           "ask a colleague to confirm the bed was low",
           "record what is known and state clearly what is not known"
+        ],
+        optionsAr: [
+          "تسجيل أن السرير كان منخفضاً",
+          "عدم تسجيل أي شيء عن السرير",
+          "الطلب من زميل تأكيد أن السرير كان منخفضاً",
+          "تسجيل ما هو معروف وذكر بوضوح ما هو غير معروف"
         ],
         correctIndex: 3,
         explanation: "Recording uncertainty honestly is accurate; inventing detail is not.",
@@ -7503,6 +10515,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Writing a summary at the end of the week",
           "Relying on verbal handover"
         ],
+        optionsAr: [
+          "تسجيل الخطة ووقت التقييم أو الإجراء التالي",
+          "تسجيل المهام المكتملة فقط",
+          "كتابة ملخص في نهاية الأسبوع",
+          "الاعتماد على التسليم الشفهي"
+        ],
         correctIndex: 0,
         explanation: "A written plan with times closes the gap between shifts.",
         explanationAr: "الخطة المكتوبة مع الأوقات تسد الفجوة بين الورديات."
@@ -7516,6 +10534,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "refuse, as falsifying a record is unsafe and unlawful",
           "document it as verbal report",
           "sign the colleague’s name"
+        ],
+        optionsAr: [
+          "القيام بذلك كخدمة",
+          "الرفض، لأن تزوير السجل غير آمن وغير قانوني",
+          "توثيقه كتقرير شفهي",
+          "التوقيع باسم الزميل"
         ],
         correctIndex: 1,
         explanation: "A false record endangers patients and the licence.",
@@ -7542,6 +10566,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "the order on the task list",
           "the threat that will harm the patient soonest and most severely"
         ],
+        optionsAr: [
+          "المهمة الأسهل إنجازاً",
+          "المشكلة الأكثر وضوحاً",
+          "الترتيب في قائمة المهام",
+          "التهديد الذي سيضر المريض في أسرع وقت وأشد حدة"
+        ],
         correctIndex: 3,
         explanation: "Time-critical threats come first.",
         explanationAr: "التهديدات الحساسة للوقت تأتي أولاً."
@@ -7555,6 +10585,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A dry dressing due for change",
           "A request for a shower",
           "A soiled linen change"
+        ],
+        optionsAr: [
+          "ارتباك جديد مع هبوط في الإشباع",
+          "ضماد جاف حان وقت تغييره",
+          "طلب للاستحمام",
+          "تغيير بياضات متسخة"
         ],
         correctIndex: 0,
         explanation: "New confusion with hypoxia may be a deteriorating patient.",
@@ -7570,6 +10606,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "reduce documentation",
           "avoid talking to the patient"
         ],
+        optionsAr: [
+          "إنهاء المناوبة بشكل أسرع",
+          "منح المريض راحة دون مقاطعة وتقليل الإزعاج",
+          "تقليل التوثيق",
+          "تجنب التحدث إلى المريض"
+        ],
         correctIndex: 1,
         explanation: "Rest and fewer interruptions improve recovery.",
         explanationAr: "الراحة وتقليل الإزعاج يحسنان التعافي."
@@ -7583,6 +10625,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "only the diagnosis",
           "findings, meaning, action taken and what is needed",
           "a complaint"
+        ],
+        optionsAr: [
+          "الملاحظة فقط",
+          "التشخيص فقط",
+          "النتائج، المعنى، الإجراء المتخذ وما هو مطلوب",
+          "شكوى"
         ],
         correctIndex: 2,
         explanation: "A structure the listener can act on gets a response.",
@@ -7598,6 +10646,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "stop the opioid",
           "start a bowel regimen as ordered and encourage fluids and mobility"
         ],
+        optionsAr: [
+          "انتظار الشكوى",
+          "إعطاء حقنة شرجية يومياً",
+          "إيقاف الأفيون",
+          "بدء نظام أمعاء كما وُصِف وتشجيع السوائل والحركة"
+        ],
         correctIndex: 3,
         explanation: "Opioid constipation is predictable and prevented rather than treated late.",
         explanationAr: "الإمساك الأفيوني متوقع ويُمنع لا يُعالج متأخراً."
@@ -7611,6 +10665,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Restrain the patient at night",
           "Leave the catheter until discharge",
           "Restrict fluids"
+        ],
+        optionsAr: [
+          "مراجعة القسطرة يومياً، المساعدة في قضاء الحاجة واستخدام الإشراف بدلاً من القيود",
+          "تقييد المريض ليلاً",
+          "ترك القسطرة حتى الخروج",
+          "تقييد السوائل"
         ],
         correctIndex: 0,
         explanation: "Early removal plus assisted toileting addresses infection, falls and delirium together.",
@@ -7626,6 +10686,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "skip the analgesia",
           "give the analgesia afterwards"
         ],
+        optionsAr: [
+          "تغيير الضماد أولاً",
+          "إعطاء المسكن في الوقت المناسب للتغيير ثم المتابعة",
+          "تخطي المسكن",
+          "إعطاء المسكن لاحقاً"
+        ],
         correctIndex: 1,
         explanation: "Timing analgesia before a painful procedure is part of good care.",
         explanationAr: "توقيت المسكن قبل إجراء مؤلم جزء من الرعاية الجيدة."
@@ -7639,6 +10705,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Documenting the concern",
           "Confirming the review happened and the plan changed",
           "Telling the family"
+        ],
+        optionsAr: [
+          "إرسال الرسالة",
+          "توثيق القلق",
+          "تأكيد حدوث المراجعة وتغير الخطة",
+          "إخبار العائلة"
         ],
         correctIndex: 2,
         explanation: "Escalation is complete only when the response is confirmed.",
@@ -7654,6 +10726,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "All care in the first hour",
           "Clustered care, timed analgesia, early catheter removal and a protected rest period"
         ],
+        optionsAr: [
+          "المهام حسب ترتيب ظهورها",
+          "الملاحظات موزعة خلال الليل",
+          "كل الرعاية في الساعة الأولى",
+          "رعاية مجدولة، مسكنات في وقتها، إزالة مبكرة للقسطرة وفترة راحة محمية"
+        ],
         correctIndex: 3,
         explanation: "A patient-centred sequence reduces disturbance and risk.",
         explanationAr: "التسلسل المتمركز حول المريض يقلل الإزعاج والخطر."
@@ -7667,6 +10745,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Reposition for the pressure area",
           "Change the catheter",
           "Document the redness"
+        ],
+        optionsAr: [
+          "تقييم وعلاج ضيق التنفس والتصعيد",
+          "إعادة التموضع لمنطقة الضغط",
+          "تغيير القسطرة",
+          "توثيق الاحمرار"
         ],
         correctIndex: 0,
         explanation: "Breathing is the immediate threat; the skin plan follows.",
@@ -7682,6 +10766,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "let the patient decide",
           "restrict mobility until it is resolved"
         ],
+        optionsAr: [
+          "اتباع التعليمات الأحدث",
+          "التوضيح مع الطبيب المسؤول وتوثيق الخطة المتفق عليها",
+          "ترك المريض يقرر",
+          "تقييد الحركة حتى يتم حلها"
+        ],
         correctIndex: 1,
         explanation: "One agreed documented plan prevents both harm and confusion.",
         explanationAr: "خطة واحدة موثقة متفق عليها تمنع الضرر والبلبلة."
@@ -7695,6 +10785,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "The patient’s diagnosis only",
           "The pattern, the likely cause, the actions taken and what is still needed",
           "A summary of the notes"
+        ],
+        optionsAr: [
+          "قائمة بكل مهمة أُنجِزت",
+          "تشخيص المريض فقط",
+          "النمط، السبب المحتمل، الإجراءات المتخذة وما لا يزال مطلوباً",
+          "ملخص الملاحظات"
         ],
         correctIndex: 2,
         explanation: "A pattern plus actions plus needs lets the next nurse act.",
@@ -7721,6 +10817,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "the names of instruments",
           "speed of calculation"
         ],
+        optionsAr: [
+          "التعرف على المخاطر، الأولوية والإجراء الآمن",
+          "خطوات الإجراء المحفوظة عن ظهر قلب",
+          "أسماء الأدوات",
+          "سرعة الحساب"
+        ],
         correctIndex: 0,
         explanation: "Clinical judgment and safety are the focus.",
         explanationAr: "الحكم السريري والسلامة هما التركيز."
@@ -7734,6 +10836,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "addresses the greatest immediate risk",
           "needs the least equipment",
           "the patient prefers"
+        ],
+        optionsAr: [
+          "الأسرع في الأداء",
+          "معالجة الخطر الأكبر المباشر",
+          "الذي يحتاج أقل عدد من الأدوات",
+          "ما يفضله المريض"
         ],
         correctIndex: 1,
         explanation: "Priority by risk is the consistent rule.",
@@ -7749,6 +10857,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Never force against resistance",
           "Always use lubricant only"
         ],
+        optionsAr: [
+          "استخدام الحجم الأكبر دائماً",
+          "الإدخال بسرعة دائماً",
+          "عدم القسوة أبداً ضد المقاومة",
+          "استخدام المزلق فقط دائماً"
+        ],
         correctIndex: 2,
         explanation: "Force causes trauma and false passages.",
         explanationAr: "الدفع يسبب الرض والمسارات الكاذبة."
@@ -7762,6 +10876,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "the shift rota",
           "the equipment brand",
           "identity using two identifiers"
+        ],
+        optionsAr: [
+          "وقت الزيارة",
+          "جدول المناوبات",
+          "العلامة التجارية للأجهزة",
+          "الهوية باستخدام معرفين اثنين"
         ],
         correctIndex: 3,
         explanation: "Identity confirmation prevents wrong-patient events.",
@@ -7777,6 +10897,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "continue and reassess after",
           "document and wait"
         ],
+        optionsAr: [
+          "التوقف وإدارة مجرى الهواء والتنفس أولاً",
+          "إنهاء الإجراء بسرعة",
+          "المتابعة وإعادة التقييم لاحقاً",
+          "التوثيق والانتظار"
+        ],
         correctIndex: 0,
         explanation: "Airway and breathing always take precedence.",
         explanationAr: "مجرى الهواء والتنفس لهما الأسبقية دائماً."
@@ -7790,6 +10916,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Mixed practice questions with review of every error",
           "Highlighting",
           "Watching videos twice"
+        ],
+        optionsAr: [
+          "إعادة قراءة الملاحظات",
+          "أسئلة ممارسة مختلطة مع مراجعة كل خطأ",
+          "التحديد بالألوان",
+          "مشاهدة الفيديوهات مرتين"
         ],
         correctIndex: 1,
         explanation: "Active retrieval with feedback is the strongest method.",
@@ -7805,6 +10937,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "why it is done, the checks before it and the common failures",
           "only the documentation form"
         ],
+        optionsAr: [
+          "الخطوات فقط",
+          "قائمة الأدوات فقط",
+          "لماذا يُجرى، الفحوصات قبله والإخفاقات الشائعة",
+          "نموذج التوثيق فقط"
+        ],
         correctIndex: 2,
         explanation: "Purpose, checks and failure modes are what exam questions test.",
         explanationAr: "الغرض والتحققات وأوجه الفشل هي ما تختبره الأسئلة."
@@ -7818,6 +10956,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "A request for analgesia",
           "A dry mouth",
           "A rising respiratory rate with new confusion"
+        ],
+        optionsAr: [
+          "درجة حرارة مرتفعة واحدة",
+          "طلب مسكن",
+          "جفاف الفم",
+          "معدل تنفس مرتفع مع ارتباك جديد"
         ],
         correctIndex: 3,
         explanation: "Respiratory rate and new confusion change early.",
@@ -7833,6 +10977,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Correct identification",
           "Preventing pressure injury"
         ],
+        optionsAr: [
+          "منع العدوى",
+          "منع السقوط",
+          "التعريف الصحيح",
+          "منع إصابة الضغط"
+        ],
         correctIndex: 0,
         explanation: "Oral bacteria are a leading cause of aspiration pneumonia.",
         explanationAr: "بكتيريا الفم سبب رئيسي للالتهاب الرئوي بالشفط."
@@ -7846,6 +10996,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "explores the reason, explains the risk and documents the informed refusal",
           "records non-compliance and moves on",
           "asks the family to consent"
+        ],
+        optionsAr: [
+          "إجراء العملية على أي حال",
+          "استكشاف السبب، شرح الخطر وتوثيق الرفض المستنير",
+          "تسجيل عدم الامتثال والمتابعة",
+          "طلب موافقة العائلة"
         ],
         correctIndex: 1,
         explanation: "Autonomy plus information plus documentation is the safe response.",
@@ -7861,6 +11017,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "Open airway, intact skin, no infection, no fall, dignity and a truthful record",
           "Diagnosis, prescribing and discharge"
         ],
+        optionsAr: [
+          "سرعة، كفاءة، ترتيب وهدوء",
+          "توثيق، مراقبة المخزون وجدول المناوبات",
+          "مجرى هواء مفتوح، جلد سليم، بلا عدوى، بلا سقوط، كرامة وسجل صادق",
+          "تشخيص، وصف وتسريح"
+        ],
         correctIndex: 2,
         explanation: "Those aims explain why each procedure exists.",
         explanationAr: "تلك الأهداف تفسر سبب وجود كل إجراء."
@@ -7874,6 +11036,12 @@ export const LEVEL_05_QUIZZES: QuizSet[] = [
           "reading speed",
           "not enough equipment knowledge",
           "applying principles to an unfamiliar situation"
+        ],
+        optionsAr: [
+          "نقص الحفظ",
+          "سرعة القراءة",
+          "معرفة غير كافية بالأدوات",
+          "تطبيق المبادئ على موقف غير مألوف"
         ],
         correctIndex: 3,
         explanation: "Transfer from principle to situation is the skill being tested.",

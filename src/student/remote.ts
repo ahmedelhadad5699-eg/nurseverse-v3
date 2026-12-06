@@ -9,6 +9,7 @@
 // The row is keyed by the student in the database, so the client cannot write a
 // record for anybody else even if it tries.
 import { apiConfig, type ReviewApi } from '../reviews/remote';
+import { webAppRedirectUrl } from '../backend/config';
 import type { CompetencyRecord } from '../instructor/remote';
 
 export interface CompetencyProvenance {
@@ -24,6 +25,11 @@ export interface StudentSession {
   accessToken: string;
   userId: string;
   email: string;
+  /** Refresh token, when the server issued one. Lets the session renew
+   * instead of silently going stale when the access token expires. */
+  refreshToken?: string;
+  /** Epoch ms when the access token expires, when known. */
+  expiresAt?: number;
 }
 
 /**
@@ -36,9 +42,7 @@ export interface StudentSession {
  * pins it to the app's own address, which is also on the project's allow list.
  */
 export function appRedirectUrl(): string | null {
-  if (typeof window === 'undefined' || !window.location || !window.location.origin) return null;
-  const path = (window.location.pathname || '/').replace(/index\.html$/, '');
-  return `${window.location.origin}${path.endsWith('/') ? path : `${path}/`}`;
+  return webAppRedirectUrl();
 }
 
 function withRedirect(path: string): string {
@@ -76,19 +80,49 @@ function authHeaders(config: ReviewApi): Record<string, string> {
   return { apikey: config.key, 'Content-Type': 'application/json' };
 }
 
+interface AuthTokenBody {
+  // Sign-up without a session returns the user object at top level.
+  id?: string;
+  email?: string;
+  identities?: unknown[];
+  access_token?: string;
+  refresh_token?: string;
+  expires_at?: number;
+  expires_in?: number;
+  user?: { id?: string; email?: string; identities?: unknown[] };
+  error_description?: string;
+  msg?: string;
+  message?: string;
+}
+
+function sessionFromBody(body: AuthTokenBody, email: string): StudentSession {
+  return {
+    accessToken: body.access_token as string,
+    userId: body.user?.id as string,
+    email: email.trim(),
+    refreshToken: body.refresh_token,
+    expiresAt:
+      typeof body.expires_at === 'number'
+        ? body.expires_at * 1000
+        : typeof body.expires_in === 'number'
+          ? Date.now() + body.expires_in * 1000
+          : undefined,
+  };
+}
+
 async function tokenFor(
   path: string,
   email: string,
   password: string,
   fetchImpl: typeof fetch,
   config: ReviewApi,
-): Promise<{ res: Response; body: { access_token?: string; user?: { id?: string; email?: string } } | null }> {
+): Promise<{ res: Response; body: AuthTokenBody | null }> {
   const res = await fetchImpl(`${config.url}/auth/v1/${path}`, {
     method: 'POST',
     headers: authHeaders(config),
     body: JSON.stringify({ email: email.trim(), password }),
   });
-  let body: { access_token?: string; user?: { id?: string; email?: string } } | null = null;
+  let body: AuthTokenBody | null = null;
   try {
     body = (await res.json()) as typeof body;
   } catch {
@@ -117,7 +151,7 @@ export async function signInStudent(
       }
       return { ok: false, reason: 'Wrong email or password.' };
     }
-    return { ok: true, session: { accessToken: body.access_token, userId: body.user.id, email: email.trim() } };
+    return { ok: true, session: sessionFromBody(body, email) };
   } catch {
     return { ok: false, reason: 'Could not reach the server.' };
   }
@@ -146,8 +180,15 @@ export async function signUpStudent(
       }
       return { ok: false, reason: message ?? 'Could not create the account.' };
     }
+    // Supabase obfuscates a sign-up for an already-registered address:
+    // 200, a user with no identities, no session, and no email sent.
+    // Reporting that as "check your email" strands the learner.
+    const identities = body?.user?.identities ?? body?.identities;
+    if (Array.isArray(identities) && identities.length === 0) {
+      return { ok: false, reason: 'That email already has an account. Sign in instead.' };
+    }
     if (!body?.access_token || !body.user?.id) return { ok: true, session: null, needsConfirmation: true };
-    return { ok: true, session: { accessToken: body.access_token, userId: body.user.id, email: email.trim() } };
+    return { ok: true, session: sessionFromBody(body, email) };
   } catch {
     return { ok: false, reason: 'Could not reach the server.' };
   }
@@ -328,28 +369,107 @@ export async function changeMyPassword(
   try {
     const res = await fetchImpl(`${config.url}/auth/v1/user`, {
       method: 'PUT',
-      headers: authHeaders(config) as Record<string, string>,
+      headers: { apikey: config.key, Authorization: `Bearer ${session.accessToken}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({ password: newPassword }),
     });
-    // The auth endpoint wants the bearer token, not just the anon key.
-    if (res.status === 401) {
-      const retry = await fetchImpl(`${config.url}/auth/v1/user`, {
-        method: 'PUT',
-        headers: { apikey: config.key, Authorization: `Bearer ${session.accessToken}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ password: newPassword }),
-      });
-      if (!retry.ok) return { ok: false, reason: 'The server refused the new password.' };
-    } else if (!res.ok) {
-      return { ok: false, reason: 'The server refused the new password.' };
-    }
-    await fetchImpl(`${config.url}/rest/v1/student_profiles?user_id=eq.${session.userId}`, {
+    if (!res.ok) return { ok: false, reason: 'The server refused the new password.' };
+    const patch = await fetchImpl(`${config.url}/rest/v1/student_profiles?user_id=eq.${session.userId}`, {
       method: 'PATCH',
       headers: { apikey: config.key, Authorization: `Bearer ${session.accessToken}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({ must_change_password: false, updated_at: new Date().toISOString() }),
-    }).catch(() => undefined);
+    }).catch(() => null);
+    if (!patch || !patch.ok) {
+      return { ok: false, reason: 'Password changed, but the profile flag could not be cleared. Sign in again.' };
+    }
     return { ok: true };
   } catch {
     return { ok: false, reason: 'Could not reach the server.' };
+  }
+}
+
+/** Renew an expiring session with its refresh token. Null when it cannot. */
+export async function refreshStudentSession(
+  session: StudentSession,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<StudentSession | null> {
+  if (!config.url || !config.key || !session.refreshToken) return null;
+  try {
+    const res = await fetchImpl(`${config.url}/auth/v1/token?grant_type=refresh_token`, {
+      method: 'POST',
+      headers: authHeaders(config),
+      body: JSON.stringify({ refresh_token: session.refreshToken }),
+    });
+    if (!res.ok) return null;
+    const body = (await res.json().catch(() => null)) as AuthTokenBody | null;
+    if (!body?.access_token || !body.user?.id) return null;
+    return sessionFromBody(body, body.user.email ?? session.email);
+  } catch {
+    return null;
+  }
+}
+
+/** Expiry from the token's own exp claim (scheduling only, never identity). */
+function jwtExpiryMs(token: string): number | undefined {
+  try {
+    const payload = token.split('.')[1];
+    if (!payload) return undefined;
+    const json = JSON.parse(
+      typeof atob === 'function'
+        ? atob(payload.replace(/-/g, '+').replace(/_/g, '/'))
+        : Buffer.from(payload, 'base64').toString('utf8'),
+    ) as { exp?: unknown };
+    return typeof json.exp === 'number' ? json.exp * 1000 : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
+/**
+ * Build a session from a confirmation/invite link token by asking the
+ * server who it belongs to. The token is never trusted for identity
+ * fields the client could invent.
+ */
+export async function sessionFromAccessToken(
+  accessToken: string,
+  refreshToken: string | null,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<StudentSession | null> {
+  if (!config.url || !config.key || !accessToken) return null;
+  try {
+    const res = await fetchImpl(`${config.url}/auth/v1/user`, {
+      headers: { apikey: config.key, Authorization: `Bearer ${accessToken}` },
+    });
+    if (!res.ok) return null;
+    const user = (await res.json().catch(() => null)) as { id?: string; email?: string } | null;
+    if (!user?.id || !user.email) return null;
+    return {
+      accessToken,
+      userId: user.id,
+      email: user.email,
+      refreshToken: refreshToken ?? undefined,
+      expiresAt: jwtExpiryMs(accessToken),
+    };
+  } catch {
+    return null;
+  }
+}
+
+/** Revoke the server session (best effort; local copy is dropped regardless). */
+export async function signOutStudent(
+  session: StudentSession | null,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<void> {
+  if (!config.url || !config.key || !session?.accessToken) return;
+  try {
+    await fetchImpl(`${config.url}/auth/v1/logout`, {
+      method: 'POST',
+      headers: { apikey: config.key, Authorization: `Bearer ${session.accessToken}` },
+    });
+  } catch {
+    // Best effort only.
   }
 }
 

@@ -6,7 +6,7 @@ import { COLORS } from '../theme';
 import { useProfileOptional } from '../state/ProfileContext';
 import { FACEBOOK_LIVE, isBackendConfigured, SOCIAL_PROVIDERS_LIVE } from '../backend/config';
 import { socialSignIn, PROVIDER_LABEL, type SocialProvider } from '../backend/socialAuth';
-import { fetchMyProfile, requestPasswordReset, signInStudent } from '../student/remote';
+import { fetchMyProfile, requestPasswordReset, saveStudentProfile, signInStudent } from '../student/remote';
 import { saveStudentSession } from '../student/account';
 import { CTA, Glass, Input, Logo, Screen, UI } from '../ui/kit2';
 
@@ -17,19 +17,22 @@ interface SignInScreenProps {
 /**
  * Welcome Back / Sign In in the v5 design language. Behavior unchanged:
  *
- * LOCAL-ONLY TRUTH (named differences vs a server-backed app):
- * - Sign-in matches the name, email or student ID and the local PIN
- *   stored on this device. Nothing is checked against a server.
- * - "Forgot password?" has no server reset; it explains local recovery.
- * - The Google and Facebook rows run a real OAuth sign-in when the
- *   backend is configured; until then they keep the honest pill and
- *   tapping one says so plainly instead of pretending to work.
- * - A social sign-in that has no local profile yet creates one from the
+ * Two identities, kept in step:
+ * - The on-device profile unlocks with the account password (only its
+ *   hash is stored). When a server account exists, sign-in also signs
+ *   that in so progress/competency sync; a server refusal never blocks
+ *   using the app on this device, but it is said plainly.
+ * - If the local unlock fails (e.g. the password was reset by email),
+ *   the server account is tried and, on success, the local hash adopts
+ *   the new password — otherwise a reset strands the learner.
+ * - "Forgot password?" emails a one-time reset link.
+ * - Google runs real OAuth (native scheme / web return). Facebook is
+ *   parked behind its "Coming soon" pill until the Meta app is Live.
+ * - A social sign-in with no local profile yet creates one from the
  *   name and email the provider shared, with the learner role.
- * - Footer reads "Private · Local only · No cloud".
  */
 export default function SignInScreen({ navigation }: SignInScreenProps) {
-  const { profile, signIn, createProfile } = useProfileOptional();
+  const { profile, signIn, createProfile, adoptPasswordAndSignIn } = useProfileOptional();
   const [identifier, setIdentifier] = useState('');
   const [pin, setPin] = useState('');
   const [showPin, setShowPin] = useState(false);
@@ -48,7 +51,7 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
 
   const handleSocial = async (provider: SocialProvider) => {
     if (!providerReady(provider)) {
-      setError(`${PROVIDER_LABEL[provider]} sign-in is not live yet. Everything you learn stays on this device.`);
+      setError(`${PROVIDER_LABEL[provider]} sign-in is not live yet. Email sign-in and on-device learning still work.`);
       return;
     }
     setBusyProvider(provider);
@@ -59,6 +62,7 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
       if (result.reason !== 'cancelled') setError(result.message);
       return;
     }
+    if (result.session) await saveStudentSession(result.session);
     if (!profile) {
       const generatedPin = String(Math.floor(100000 + Math.random() * 900000));
       createProfile({
@@ -110,6 +114,20 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
     }
     const result = signIn(identifier, pin, rememberMe);
     if (!result.ok) {
+      // The password may have been reset by email (or changed on another
+      // device): the server account is the truth. Try it before refusing.
+      const email = (profile.email ?? '').trim();
+      if (email && identifier.trim().toLowerCase() === email.toLowerCase()) {
+        setBusySignIn(true);
+        const server = await signInStudent(email, pin);
+        setBusySignIn(false);
+        if (server.ok) {
+          await saveStudentSession(server.session);
+          adoptPasswordAndSignIn(pin, rememberMe);
+          navigation?.navigate('Main');
+          return;
+        }
+      }
       setError(result.error);
       return;
     }
@@ -122,6 +140,7 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
     void signInStudent(email, pin).then(async (server) => {
       if (server.ok) {
         await saveStudentSession(server.session);
+        void saveStudentProfile(server.session, profile.name);
         return;
       }
       if (/has not confirmed its email/.test(server.reason)) {
@@ -319,7 +338,7 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
 
         <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center', gap: 6 }}>
           <Ionicons name="shield-checkmark-outline" size={16} color={UI.cyan} />
-          <Text style={{ color: UI.muted, fontSize: 12 }}>Private · Local only · No cloud</Text>
+          <Text style={{ color: UI.muted, fontSize: 12 }}>Offline-first · Account syncs when signed in</Text>
         </View>
       </ScrollView>
     </Screen>

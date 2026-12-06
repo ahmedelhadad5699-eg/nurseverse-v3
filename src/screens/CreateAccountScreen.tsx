@@ -11,7 +11,9 @@ import {
   type RoleId,
 } from '../state/ProfileContext';
 import { CTA, Glass, Input, Logo, Screen, UI } from '../ui/kit2';
-import { resendConfirmation, signUpStudent } from '../student/remote';
+import { resendConfirmation, saveStudentProfile, signUpStudent } from '../student/remote';
+import { FACEBOOK_LIVE, isBackendConfigured, SOCIAL_PROVIDERS_LIVE } from '../backend/config';
+import { socialSignIn, type SocialProvider } from '../backend/socialAuth';
 import { saveStudentSession } from '../student/account';
 
 interface CreateAccountScreenProps {
@@ -117,7 +119,7 @@ function SelectRow({ label, value, placeholder, open, onToggle }: { label: strin
 }
 
 export default function CreateAccountScreen({ navigation }: CreateAccountScreenProps) {
-  const { createProfile } = useProfileOptional();
+  const { createProfile, profile } = useProfileOptional();
   const [step, setStep] = useState(1);
   const [resendBusy, setResendBusy] = useState(false);
   const [resendNote, setResendNote] = useState<string | null>(null);
@@ -228,6 +230,8 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
     saveLocalProfile();
     if (result.session) {
       await saveStudentSession(result.session);
+      // Name/email the instructor sees; role/academic details stay on-device.
+      void saveStudentProfile(result.session, name);
       setCreated(true);
       navigation?.navigate('Main');
       return;
@@ -235,6 +239,31 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
     setOutcome({ kind: 'check-email', email: email.trim() });
   };
   const unavailable = (what: string) => setNotice(`${what} is not available yet.`);
+  const handleSocial = async (provider: SocialProvider) => {
+    const ready = isBackendConfigured() && SOCIAL_PROVIDERS_LIVE && (provider === 'google' || FACEBOOK_LIVE);
+    if (!ready) {
+      unavailable(provider === 'google' ? 'Google sign-up' : 'Facebook sign-up');
+      return;
+    }
+    setBusy(true);
+    const result = await socialSignIn(provider);
+    setBusy(false);
+    if (!result.ok) {
+      if (result.reason !== 'cancelled') setNotice(result.message);
+      return;
+    }
+    if (result.session) await saveStudentSession(result.session);
+    if (!profile) {
+      createProfile({
+        name: result.name || 'NurseVerse user',
+        email: result.email ?? undefined,
+        role: role ?? 'Nursing Student',
+        academic,
+        localPin: String(Math.floor(100000 + Math.random() * 900000)),
+      });
+    }
+    navigation?.navigate('Main');
+  };
   useEffect(() => {
     setNotice(null);
     setOpen(null);
@@ -294,14 +323,16 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
       ).map((row) => (
         <Pressable
           key={row.label}
-          onPress={() => unavailable(row.label.replace('Sign up with ', '') + ' sign-up')}
+          onPress={() => void handleSocial(row.label.includes('Google') ? 'google' : 'facebook')}
           accessibilityRole="button"
           accessibilityLabel={row.label}
           style={{ flexDirection: 'row', alignItems: 'center', gap: 12, height: 52, borderRadius: 16, borderWidth: 1, borderColor: UI.line, backgroundColor: 'rgba(255,255,255,0.05)', paddingHorizontal: 14 }}
         >
           <Ionicons name={row.icon} size={22} color={row.color} />
           <Text style={{ flex: 1, color: UI.text, fontSize: 14.5 }}>{row.label}</Text>
-          <Text style={{ color: '#FFC857', fontSize: 11, fontWeight: '700' }}>{row.soon ? 'Coming soon' : 'Unavailable'}</Text>
+          {row.soon ? (
+            <Text style={{ color: '#FFC857', fontSize: 11, fontWeight: '700' }}>Coming soon</Text>
+          ) : null}
         </Pressable>
       ))}
       {notice ? <Text style={{ color: '#FFC857', fontSize: 12.5, fontWeight: '600', textAlign: 'center' }}>{notice}</Text> : null}
@@ -489,7 +520,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
       ) : null}
       {navRow(() => setStep(3), () => void handleCreate(), busy ? 'Creating...' : created ? 'Created ✓' : 'Create Account')}
       <Text style={{ color: UI.muted, fontSize: 11, textAlign: 'center' }}>
-        Creates your NurseVerse account. Your password is 8+ characters and also unlocks this device.
+        Creates your NurseVerse account. Your password (8+ characters) also unlocks this device; only a hash of it is stored here.
       </Text>
     </>
   );

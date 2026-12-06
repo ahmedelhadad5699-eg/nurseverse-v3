@@ -32,3 +32,11 @@ describe('parseOAuthReturn', () => {
     expect(parseOAuthReturn(`${REDIRECT}#access_token=only`, REDIRECT)).toEqual({ kind: 'none' });
   });
 });
+
+
+describe('parseOAuthReturn boundary', () => {
+  it('rejects a look-alike host that merely starts with the redirect', () => {
+    expect(parseOAuthReturn('nurseverse://oauth.evil.example?code=abc', REDIRECT)).toEqual({ kind: 'none' });
+    expect(parseOAuthReturn('nurseverse://oauth2?code=abc', REDIRECT)).toEqual({ kind: 'none' });
+  });
+});

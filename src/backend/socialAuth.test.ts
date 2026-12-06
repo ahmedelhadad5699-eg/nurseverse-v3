@@ -26,10 +26,10 @@ describe('socialSignIn', () => {
       waitForReturn: async () => `${REDIRECT}?code=code-1`,
       finish: async (url) => {
         finished.push(url);
-        return { name: 'Basma Ahmed', email: 'basma@example.com' };
+        return { name: 'Basma Ahmed', email: 'basma@example.com', session: null };
       },
     });
-    expect(result).toEqual({ ok: true, name: 'Basma Ahmed', email: 'basma@example.com' });
+    expect(result).toEqual({ ok: true, name: 'Basma Ahmed', email: 'basma@example.com', session: null });
     expect(opened).toEqual(['https://accounts.google.com/o/oauth2/v2/auth?x=1']);
     expect(finished).toEqual([`${REDIRECT}?code=code-1`]);
   });
@@ -40,7 +40,7 @@ describe('socialSignIn', () => {
       authorizeUrl: async () => ({ url: 'https://www.facebook.com/v19.0/dialog/oauth?x=1' }),
       openUrl: async () => undefined,
       waitForReturn: async () => null,
-      finish: async () => ({ name: 'x', email: null }),
+      finish: async () => ({ name: 'x', email: null, session: null }),
     });
     expect(result).toMatchObject({ ok: false, reason: 'cancelled' });
   });
@@ -51,7 +51,7 @@ describe('socialSignIn', () => {
       authorizeUrl: async () => ({ url: 'https://accounts.google.com/x' }),
       openUrl: async () => undefined,
       waitForReturn: async () => `${REDIRECT}?error=access_denied&error_description=User%20cancelled`,
-      finish: async () => ({ name: 'x', email: null }),
+      finish: async () => ({ name: 'x', email: null, session: null }),
     });
     expect(result).toEqual({ ok: false, reason: 'failed', message: 'Google: User cancelled' });
   });
@@ -73,7 +73,7 @@ describe('socialSignIn', () => {
       authorizeUrl: async () => ({ error: 'provider disabled' }),
       openUrl: async () => undefined,
       waitForReturn: async () => null,
-      finish: async () => ({ name: 'x', email: null }),
+      finish: async () => ({ name: 'x', email: null, session: null }),
     });
     expect(result).toEqual({ ok: false, reason: 'failed', message: 'Google: provider disabled' });
   });

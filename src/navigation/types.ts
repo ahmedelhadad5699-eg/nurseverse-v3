@@ -59,6 +59,10 @@ export type RootStackParamList = {
   Exam: { mode?: 'learning' | 'practice' | 'timed' | 'specialty' | 'comprehensive' } | undefined;
   /** NCLEX readiness diagnostic: 30 questions, weakness breakdown, study plan, local waitlist. */
   NclexDiagnostic: undefined;
+  /** Skill Galaxy: 18-level competency map lit by real progress/mastery. */
+  SkillGalaxy: undefined;
+  /** Body-map explorer: organ/system entry to real lessons, questions, diseases. */
+  BodyMap: undefined;
   /** Competency profile dashboard (evidence-based progress). */
   Competency: undefined;
   /** AI tutor: grounded answers from platform content, routed to a specialist. */

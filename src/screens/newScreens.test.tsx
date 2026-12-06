@@ -187,13 +187,13 @@ describe('CLOSE screens render with their fixes', () => {
     r.unmount();
   });
 
-  it('OwnerScreen starts locked with owner PIN setup, never the console', () => {
+  it('OwnerScreen gives an unverified device only a generic refusal', () => {
     const r = renderWithProviders(<OwnerScreen navigation={stubNav} />);
     const texts = allText(r.root);
-    expect(texts).toContain('Owner Console');
-    // Fresh device: no owner PIN yet, so the setup gate renders.
-    expect(texts).toContain('Create the owner PIN');
-    // Console content must NOT be visible behind the gate.
+    // No server owner identity on this device: nothing reveals the
+    // console exists, and there is no PIN setup to claim it with.
+    expect(texts).toContain('Not available');
+    expect(texts.join(' ')).not.toMatch(/Owner Console|Create the owner PIN/);
     expect(texts).not.toContain('Platform content');
     expect(texts).not.toContain('Data management');
     r.unmount();

@@ -97,14 +97,16 @@ describe('storage keys', () => {
     expect(APP_VERSION).toBe('3.0.0');
   });
 
-  it('reset covers progress, profile, store, forum and settings', () => {
-    expect(RESET_STORAGE_KEYS).toHaveLength(6);
+  it('reset covers progress, profile, store, forum, settings and server sessions', () => {
+    expect(RESET_STORAGE_KEYS).toHaveLength(8);
     expect(RESET_STORAGE_KEYS).toContain(PROGRESS_STORAGE_KEY);
     expect(RESET_STORAGE_KEYS).toContain(PROFILE_STORAGE_KEY);
     expect(RESET_STORAGE_KEYS).toContain(STORE_STORAGE_KEY);
     expect(RESET_STORAGE_KEYS).toContain(FORUM_STORAGE_KEY);
     expect(RESET_STORAGE_KEYS).toContain(SETTINGS_STORAGE_KEY);
     expect(RESET_STORAGE_KEYS).toContain(OWNER_STORAGE_KEY);
-    expect(new Set(RESET_STORAGE_KEYS).size).toBe(6);
+    expect(RESET_STORAGE_KEYS).toContain('@nurseverse/student-session/v1');
+    expect(RESET_STORAGE_KEYS.some((k) => k.startsWith('sb-') && k.endsWith('-auth-token'))).toBe(true);
+    expect(new Set(RESET_STORAGE_KEYS).size).toBe(8);
   });
 });

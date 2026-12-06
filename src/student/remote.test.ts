@@ -1,4 +1,4 @@
-import { pushAllCompetencies, pushCompetency, rateLimitReason, requestPasswordReset, resendConfirmation, setNewPassword, signInStudent, signUpStudent, type StudentSession } from './remote';
+import { changeMyPassword, pushAllCompetencies, pushCompetency, rateLimitReason, refreshStudentSession, requestPasswordReset, resendConfirmation, sessionFromAccessToken, setNewPassword, signInStudent, signUpStudent, type StudentSession } from './remote';
 import type { ReviewApi } from '../reviews/remote';
 
 const CONFIG: ReviewApi = { url: 'https://project.test', key: 'client-key' };
@@ -180,4 +180,57 @@ test('a resend refused by the email cap is reported, not retried', async () => {
   const result = await resendConfirmation('student@example.com', fetchImpl as unknown as typeof fetch, CONFIG);
   expect(result.ok).toBe(false);
   expect(fetchImpl).toHaveBeenCalledTimes(1);
+});
+
+
+test('sign-in keeps the refresh token and expiry so the session can renew', async () => {
+  const fetchImpl = jest.fn(async () =>
+    reply(200, { access_token: 'at', refresh_token: 'rt', expires_in: 3600, user: { id: 'u-1', email: 's@test' } }),
+  );
+  const result = await signInStudent('s@test', 'password123', fetchImpl as unknown as typeof fetch, CONFIG);
+  expect(result.ok).toBe(true);
+  if (!result.ok) throw new Error('expected sign-in');
+  expect(result.session.refreshToken).toBe('rt');
+  expect(result.session.expiresAt).toBeGreaterThan(Date.now());
+});
+
+test('an obfuscated already-registered sign-up is not reported as check-your-email', async () => {
+  const fetchImpl = jest.fn(async () => reply(200, { id: 'u-1', email: 's@test', identities: [] }));
+  const result = await signUpStudent('s@test', 'password123', fetchImpl as unknown as typeof fetch, CONFIG);
+  expect(result).toEqual({ ok: false, reason: 'That email already has an account. Sign in instead.' });
+});
+
+test('password change sends one authorized request, never an unauthenticated first try', async () => {
+  const fetchImpl = jest.fn(async () => reply(200, {}));
+  const result = await changeMyPassword(session, 'new-password-1', fetchImpl as unknown as typeof fetch, CONFIG);
+  expect(result.ok).toBe(true);
+  expect(fetchImpl).toHaveBeenCalledTimes(2); // PUT user + PATCH profile flag
+  const [, init] = fetchImpl.mock.calls[0] as unknown as [string, RequestInit];
+  expect((init.headers as Record<string, string>).Authorization).toBe('Bearer tok');
+});
+
+test('refresh exchanges the refresh token for a new session', async () => {
+  const fetchImpl = jest.fn(async () =>
+    reply(200, { access_token: 'at-2', refresh_token: 'rt-2', expires_in: 3600, user: { id: 'student-1', email: 's@test' } }),
+  );
+  const renewed = await refreshStudentSession(
+    { ...session, refreshToken: 'rt-1' },
+    fetchImpl as unknown as typeof fetch,
+    CONFIG,
+  );
+  expect(renewed?.accessToken).toBe('at-2');
+  expect(renewed?.refreshToken).toBe('rt-2');
+  const [url] = fetchImpl.mock.calls[0] as unknown as [string];
+  expect(url).toContain('grant_type=refresh_token');
+});
+
+test('a confirmation token identity comes from the server, not the URL', async () => {
+  const fetchImpl = jest.fn(async () => reply(200, { id: 'u-9', email: 'confirmed@example.com' }));
+  const built = await sessionFromAccessToken('at', 'rt', fetchImpl as unknown as typeof fetch, CONFIG);
+  expect(built).toEqual({
+    accessToken: 'at',
+    userId: 'u-9',
+    email: 'confirmed@example.com',
+    refreshToken: 'rt',
+  });
 });

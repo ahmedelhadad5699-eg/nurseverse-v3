@@ -145,7 +145,27 @@ export function verifyOwnerPin(storedHash: string, pin: string): boolean {
   return storedHash === hashOwnerPin(pin);
 }
 
-/** Owner PINs are 4–12 digits. */
+/**
+ * Owner PINs are 6–12 digits for setup/change. (Unlock does not apply
+ * this, so a PIN set under the old 4-digit rule still opens the console;
+ * changing it requires the longer form. A 4-digit PIN has only 10,000
+ * possibilities against an offline hash — too few for a control page.)
+ */
 export function isValidOwnerPin(pin: string): boolean {
-  return /^\d{4,12}$/.test(pin);
+  return /^\d{6,12}$/.test(pin);
+}
+
+const LOCAL_PIN_SALT = 'nurseverse-v3-local-pin';
+
+/**
+ * Hash of the learner's device-unlock password. The profile stores only
+ * this hash — never the password itself, which is also the server
+ * account password and must not sit in plaintext device storage.
+ */
+export function hashLocalPin(pin: string): string {
+  return sha256Hex(`${LOCAL_PIN_SALT}:${pin}`);
+}
+
+export function verifyLocalPin(storedHash: string, pin: string): boolean {
+  return storedHash === hashLocalPin(pin);
 }

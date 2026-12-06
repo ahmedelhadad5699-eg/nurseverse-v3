@@ -51,6 +51,23 @@ export function parseRecoveryLink(hash: string): { accessToken: string; refreshT
   return { accessToken, refreshToken: p.get('refresh_token') };
 }
 
+/**
+ * A confirmation / invite / magic-link return that carried a usable
+ * session token. Recovery is separate (it must set a new password
+ * first). Before this, a confirmed learner landed in the app with no
+ * server session and nothing synced until they signed in again.
+ */
+export function parseConfirmationLink(
+  hash: string,
+): { accessToken: string; refreshToken: string | null } | null {
+  const p = params(hash);
+  const type = p.get('type') ?? '';
+  if (type !== 'signup' && type !== 'invite' && type !== 'magiclink') return null;
+  const accessToken = p.get('access_token') ?? '';
+  if (!accessToken) return null;
+  return { accessToken, refreshToken: p.get('refresh_token') };
+}
+
 /** Strip the auth fragment so a reload does not replay a one-time token. */
 export function hashWithoutAuth(hash: string): string {
   const p = params(hash);

@@ -30,6 +30,7 @@ import {
   useProfileOptional,
   type RoleId,
 } from '../state/ProfileContext';
+import { signOutEverywhere } from '../student/account';
 
 const BADGE_ICON: Record<string, any> = {
   'first-lesson': 'footsteps',
@@ -184,7 +185,7 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
       rows.push({
         id: 'profile-created',
         title: 'Profile created on this device',
-        detail: 'Local-only profile — no account, no cloud',
+        detail: 'Profile on this device; account syncs your record',
         time: formatDate(profile.createdAtISO),
       });
     }
@@ -239,9 +240,9 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
       >
         <Text style={styles.headerTitle}>Profile</Text>
         <EmptyState
-          title="No local profile yet"
+          title="No profile yet"
           message="Create a profile on this device to see your progress, achievements and details here."
-          actionLabel="Create a local profile"
+          actionLabel="Create your account"
           onAction={() => navigation?.navigate('CreateAccount')}
         />
       </ScrollView>
@@ -458,29 +459,32 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
               style={sharedStyles.outlineButton}
               onPress={() => {
                 signOut();
+                void signOutEverywhere();
                 navigation?.navigate('Welcome');
               }}
             >
               <Text style={sharedStyles.outlineButtonText}>Sign Out</Text>
             </TouchableOpacity>
             <Text style={styles.dangerNote}>
-              Signing out only locks this profile. Your data stays on this device.
+              Signing out locks this profile and revokes server sessions on this device. Progress stays here and in your account.
             </Text>
             {confirmDelete ? (
               <>
                 <Text style={styles.deleteWarning}>
-                  Delete this local profile? This cannot be undone. Your learning progress stays
-                  on the device, but the profile details are gone.
+                  Delete this device profile? This cannot be undone. Learning progress stays on
+                  the device and in your server account, but the profile details here are gone.
+                  This does not delete the server account.
                 </Text>
                 <TouchableOpacity
                   style={[sharedStyles.primaryButton, styles.deleteButton]}
                   onPress={() => {
                     clearProfile();
+                    void signOutEverywhere();
                     setConfirmDelete(false);
                     navigation?.navigate('Welcome');
                   }}
                 >
-                  <Text style={styles.deleteButtonText}>Yes, delete my local profile</Text>
+                  <Text style={styles.deleteButtonText}>Yes, delete my device profile</Text>
                 </TouchableOpacity>
                 <TouchableOpacity style={styles.cancelButton} onPress={() => setConfirmDelete(false)}>
                   <Text style={styles.cancelButtonText}>Cancel</Text>
@@ -488,7 +492,7 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
               </>
             ) : (
               <TouchableOpacity style={styles.deleteLink} onPress={() => setConfirmDelete(true)}>
-                <Text style={styles.deleteLinkText}>Delete my local profile</Text>
+                <Text style={styles.deleteLinkText}>Delete my device profile</Text>
               </TouchableOpacity>
             )}
           </Card>
@@ -902,7 +906,7 @@ export default function ProfileScreen({ navigation }: ProfileScreenProps) {
     if (done > 0) rows.push({ t: `Completed ${done} lesson${done === 1 ? '' : 's'}`, d: `${done} of ${total} lessons done`, w: 'To date' });
     if (streak > 0) rows.push({ t: `${streak}-day study streak`, d: 'Keep it going tomorrow', w: 'Today' });
     if (known > 0) rows.push({ t: `Marked ${known} flashcard${known === 1 ? '' : 's'} as known`, d: `${known} of ${cards} cards`, w: 'To date' });
-    if (profile) rows.push({ t: 'Profile created on this device', d: 'Local-only profile, no account, no cloud', w: formatDate(profile.createdAtISO) });
+    if (profile) rows.push({ t: 'Profile created on this device', d: 'Profile on this device; account syncs your record', w: formatDate(profile.createdAtISO) });
     return rows.slice(0, 5);
   }, [quizAttempts, done, total, profile, streak, known, cards]);
 

@@ -52,7 +52,9 @@ describe('parseProfile', () => {
     expect(parsed?.role).toBe('Nursing Student');
     expect(parsed?.academic.institution).toBe('Cairo University - Faculty of Nursing');
     expect(parsed?.academic.studentId).toBe('20251234');
-    expect(parsed?.localPin).toBe('1234');
+    // The password itself is never stored — only its hash.
+    expect(parsed?.localPinHash).toMatch(/^[0-9a-f]{64}$/);
+    expect(JSON.stringify(parsed)).not.toContain('"localPin":"1234"');
   });
 
   it('returns null for missing, corrupt or non-object data', () => {
@@ -167,7 +169,7 @@ describe('matchesIdentifier / checkPin / signInCheck', () => {
   it('checks the PIN, and a profile without one needs none', () => {
     expect(checkPin(profile, '1234')).toBe(true);
     expect(checkPin(profile, '0000')).toBe(false);
-    expect(checkPin({ ...profile, localPin: undefined }, 'anything')).toBe(true);
+    expect(checkPin({ ...profile, localPinHash: undefined }, 'anything')).toBe(true);
   });
 
   it('signs in with matching identifier + PIN, and fails otherwise', () => {
@@ -246,5 +248,24 @@ describe('computeAchievements', () => {
     expect(byId.get('streak-7')?.progress).toBe(7);
     expect(byId.get('quiz-90')?.progress).toBe(85);
     expect(byId.get('quiz-90')?.completed).toBe(false);
+  });
+});
+
+
+describe('legacy plaintext migration', () => {
+  it('hashes a stored plaintext localPin on parse and drops the plaintext', () => {
+    const legacy = JSON.stringify({
+      name: 'Legacy Learner',
+      email: 'legacy@example.com',
+      role: 'Nurse',
+      academic: {},
+      localPin: 'server-password-1',
+      createdAtISO: '2026-01-01T00:00:00.000Z',
+    });
+    const parsed = parseProfile(legacy);
+    expect(parsed?.localPinHash).toMatch(/^[0-9a-f]{64}$/);
+    expect(JSON.stringify(parsed)).not.toContain('server-password-1');
+    expect(parsed && checkPin(parsed, 'server-password-1')).toBe(true);
+    expect(parsed && checkPin(parsed, 'wrong-password')).toBe(false);
   });
 });

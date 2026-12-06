@@ -20,9 +20,9 @@ export const FEATURE_FLAGS = {
   /** 30-question NCLEX readiness diagnostic (goal 7 front door). */
   nclexDiagnostic: true,
   /** Skill Galaxy competency map (goal 1). */
-  skillGalaxy: false,
+  skillGalaxy: true,
   /** Body-map explorer (goal 1). */
-  bodyMapExplorer: false,
+  bodyMapExplorer: true,
   /** University-team competitions (goal 6). */
   competitions: false,
   /** Accredited CPD/CME hours (goal 8) — needs licensed partner. */

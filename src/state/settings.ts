@@ -2,10 +2,11 @@
  * NurseVerse V3 — settings (pure logic + storage helpers).
  *
  * Settings live only in AsyncStorage on this device
- * (key '@nurseverse/settings/v1'). There is no server and no cloud
- * sync. The Settings screen owns the React state; this module holds
- * the defaults, parsing, validation and the full local-data reset
- * (progress + profile + store + forum + settings keys).
+ * (key '@nurseverse/settings/v1'). The Settings screen owns the React
+ * state; this module holds the defaults, parsing, validation and the
+ * full local-data reset. Reset erases device data AND the stored
+ * server sessions (student + supabase-js) and revokes them best-effort;
+ * it does not delete the server account or its synced records.
  */
 
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -13,6 +14,8 @@ import { PROFILE_STORAGE_KEY } from './ProfileContext';
 import { STORE_STORAGE_KEY } from './StoreContext';
 import { FORUM_STORAGE_KEY } from './ForumContext';
 import { OWNER_STORAGE_KEY } from './OwnerContext';
+import { STUDENT_SESSION_KEY, signOutEverywhere } from '../student/account';
+import { SUPABASE_AUTH_STORAGE_KEY } from '../backend/config';
 
 export { PROFILE_STORAGE_KEY };
 
@@ -30,6 +33,8 @@ export const RESET_STORAGE_KEYS: string[] = [
   FORUM_STORAGE_KEY,
   SETTINGS_STORAGE_KEY,
   OWNER_STORAGE_KEY,
+  STUDENT_SESSION_KEY,
+  SUPABASE_AUTH_STORAGE_KEY,
 ];
 
 export interface AppSettings {
@@ -110,6 +115,9 @@ export async function saveSettings(settings: AppSettings): Promise<void> {
  * useProfileOptional().clearProfile()) so the UI updates at once.
  */
 export async function resetAllLocalData(): Promise<void> {
+  // Revoke + forget server sessions first; otherwise a "reset" device
+  // stays signed in to the account and keeps syncing.
+  await signOutEverywhere();
   try {
     await AsyncStorage.multiRemove(RESET_STORAGE_KEYS);
   } catch {

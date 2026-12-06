@@ -35,6 +35,10 @@ function pairs(input: string): Record<string, string> {
  */
 export function parseOAuthReturn(url: string, redirect: string = OAUTH_REDIRECT): OAuthReturn {
   if (!url || !url.startsWith(redirect)) return { kind: 'none' };
+  // Boundary check: `nurseverse://oauth.evil?code=…` starts with the
+  // redirect string but is a different host and must not be accepted.
+  const boundary = url.charAt(redirect.length);
+  if (boundary && boundary !== '?' && boundary !== '#' && boundary !== '/') return { kind: 'none' };
 
   const rest = url.slice(redirect.length);
   const hashAt = rest.indexOf('#');

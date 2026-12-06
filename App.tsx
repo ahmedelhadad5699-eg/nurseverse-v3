@@ -8,9 +8,15 @@ import { ProfileProvider, useProfile } from './src/state/ProfileContext';
 import { OwnerProvider } from './src/state/OwnerContext';
 import { COLORS } from './src/theme';
 import { parseVerifyHash } from './src/engine/certificate';
-import { parseAuthError, parseRecoveryLink, hashWithoutAuth } from './src/student/authLinks';
-import { signInStudent } from './src/student/remote';
-import { loadStudentSession, saveStudentSession } from './src/student/account';
+import {
+  parseAuthError,
+  parseConfirmationLink,
+  parseRecoveryLink,
+  hashWithoutAuth,
+} from './src/student/authLinks';
+import { sessionFromAccessToken } from './src/student/remote';
+import { loadValidStudentSession, saveStudentSession } from './src/student/account';
+import { finishOAuthReturn } from './src/backend/socialAuth';
 
 /**
  * A verification link must open the certificate on a cold load, with no account
@@ -22,6 +28,12 @@ const BOOT_HASH: string = typeof window !== 'undefined' && window.location ? win
 const BOOT_VERIFY_ID: string | null = parseVerifyHash(BOOT_HASH);
 /** A recovery link lands on the set-a-new-password screen, not on Home. */
 const BOOT_RECOVERY = parseRecoveryLink(BOOT_HASH);
+/** A confirmation/invite link carries a session: adopt it, don't drop it. */
+const BOOT_CONFIRMATION = parseConfirmationLink(BOOT_HASH);
+/** A web OAuth return carries ?code=… on the app address. */
+const BOOT_URL: string =
+  typeof window !== 'undefined' && window.location ? window.location.href : '';
+const BOOT_OAUTH_CODE = /[?&]code=/.test(BOOT_URL);
 /** An expired or already-used confirmation/recovery link must say so. */
 const BOOT_AUTH_ERROR = parseAuthError(BOOT_HASH);
 /**
@@ -44,30 +56,74 @@ const InputAny = TextInput as unknown as { defaultProps?: Record<string, unknown
 InputAny.defaultProps = { ...(InputAny.defaultProps ?? {}), maxFontSizeMultiplier: 1.15 };
 
 /**
- * First-launch gating. "Signed in" only means the on-device profile
- * is unlocked — there is no server. While the stored profile is
- * still loading, show a loading splash; with no profile (or a locked
- * one) the stack starts at Welcome, otherwise at Main (the tabs).
+ * First-launch gating. "Signed in" means the on-device profile is
+ * unlocked; the server account session is separate and renewed/adopted
+ * in the effect below. While the stored profile is still loading, show
+ * a loading splash; with no profile (or a locked one) the stack starts
+ * at Welcome, otherwise at Main (the tabs).
  */
 function GatedNavigator() {
-  const { loaded, profile, signedIn } = useProfile();
+  const { loaded, profile, signedIn, createProfile } = useProfile();
 
-  // A learner who confirmed their email comes back to an app that already has
-  // their profile but no server session. Sign that account in quietly, with the
-  // password they chose at sign-up, so their record syncs without being asked
-  // for the same password twice.
+  // One-time tokens must not stay in the address bar / history or replay
+  // on reload. They were captured at boot above; erase them now.
   useEffect(() => {
-    if (!loaded || !profile?.email || !profile?.localPin) return;
+    if (typeof window === 'undefined' || !window.location || !window.history) return;
+    if (BOOT_RECOVERY || BOOT_CONFIRMATION) {
+      window.history.replaceState(null, '', window.location.pathname + window.location.search);
+    } else if (BOOT_OAUTH_CODE) {
+      const params = new URLSearchParams(window.location.search);
+      params.delete('code');
+      params.delete('state');
+      const query = params.toString();
+      window.history.replaceState(
+        null,
+        '',
+        window.location.pathname + (query ? `?${query}` : '') + window.location.hash,
+      );
+    }
+  }, []);
+
+  // Adopt the session a confirmation/invite link or a web OAuth return
+  // carried back, so a confirmed learner actually syncs. Identity fields
+  // come from the server, never from the URL. (The old flow re-signed-in
+  // with a plaintext password stored in the profile; that storage is gone.)
+  useEffect(() => {
+    if (!loaded) return;
     let cancelled = false;
-    void loadStudentSession().then(async (stored) => {
-      if (cancelled || stored) return;
-      const result = await signInStudent(profile.email as string, profile.localPin as string);
-      if (!cancelled && result.ok) await saveStudentSession(result.session);
-    });
+    void (async () => {
+      if (BOOT_CONFIRMATION) {
+        const session = await sessionFromAccessToken(
+          BOOT_CONFIRMATION.accessToken,
+          BOOT_CONFIRMATION.refreshToken,
+        );
+        if (!cancelled && session) await saveStudentSession(session);
+        return;
+      }
+      if (BOOT_OAUTH_CODE) {
+        const identity = await finishOAuthReturn(BOOT_URL);
+        if (cancelled || !identity || 'error' in identity) return;
+        if (identity.session) await saveStudentSession(identity.session);
+        if (!profile) {
+          createProfile({
+            name: identity.name || 'NurseVerse user',
+            email: identity.email ?? undefined,
+            role: 'Nursing Student',
+            academic: {},
+            localPin: String(Math.floor(100000 + Math.random() * 900000)),
+          });
+        }
+        return;
+      }
+      // Renew a stored session that is about to expire, once per launch.
+      await loadValidStudentSession();
+    })();
     return () => {
       cancelled = true;
     };
-  }, [loaded, profile?.email, profile?.localPin]);
+    // Boot links are captured once; profile is read for the OAuth branch.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [loaded]);
   // A verification link outranks the profile gate: an employer with no account
   // still has to see the record.
   if (BOOT_VERIFY_ID) return <AppNavigator verifyId={BOOT_VERIFY_ID} initialRouteName="Main" />;

@@ -24,6 +24,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Distal to proximal",
           "Random"
         ],
+        optionsAr: [
+          "من القريب إلى البعيد",
+          "من الرأس إلى القدم",
+          "من البعيد إلى القريب",
+          "عشوائي"
+        ],
         correctIndex: 1,
         explanation: "Head control precedes trunk control in the cephalocaudal sequence.",
         explanationAr: "التحكم في الرأس يسبق الجذع في التسلسل الرأسي الذيلي."
@@ -37,6 +43,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "6 months",
           "About 2 months",
           "12 months"
+        ],
+        optionsAr: [
+          "عند الولادة",
+          "6 أشهر",
+          "حوالي شهرين",
+          "12 شهراً"
         ],
         correctIndex: 2,
         explanation: "A responsive social smile is expected by six to eight weeks.",
@@ -52,6 +64,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "18 months",
           "9 months"
         ],
+        optionsAr: [
+          "3 أشهر",
+          "6 أسابيع",
+          "18 شهراً",
+          "9 أشهر"
+        ],
         correctIndex: 3,
         explanation: "Independent sitting is a nine month milestone.",
         explanationAr: "الجلوس المستقل معلم في الشهر التاسع."
@@ -65,6 +83,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "6.8 kg",
           "4.5 kg",
           "15 kg"
+        ],
+        optionsAr: [
+          "10.2 كغم",
+          "6.8 كغم",
+          "4.5 كغم",
+          "15 كغم"
         ],
         correctIndex: 0,
         explanation: "Birth weight usually triples by one year.",
@@ -80,6 +104,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "School age",
           "Puberty"
         ],
+        optionsAr: [
+          "السنة الثانية",
+          "الأشهر الثلاثة الأولى",
+          "سن المدرسة",
+          "البلوغ"
+        ],
         correctIndex: 1,
         explanation: "Head growth is fastest in early infancy.",
         explanationAr: "نمو الرأس أسرع في الرضاعة المبكرة."
@@ -93,6 +123,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Stranger anxiety",
           "Unable to sit without support",
           "Pincer grasp emerging"
+        ],
+        optionsAr: [
+          "الغمغمة",
+          "قلق الغرباء",
+          "غير قادر على الجلوس بلا سند",
+          "ظهور قبضة الكماشة"
         ],
         correctIndex: 2,
         explanation: "Inability to sit unsupported by nine to ten months needs assessment.",
@@ -108,6 +144,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Using adult scales",
           "Plotting the trend over visits"
         ],
+        optionsAr: [
+          "وزن واحد في زيارة واحدة",
+          "المقارنة مع شقيق",
+          "استخدام موازين البالغين",
+          "رسم الاتجاه عبر الزيارات"
+        ],
         correctIndex: 3,
         explanation: "Growth is a trajectory, so trend matters more than a point.",
         explanationAr: "النمو مسار، لذلك الاتجاه أهم من نقطة."
@@ -121,6 +163,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "6 months",
           "5 years",
           "10 years"
+        ],
+        optionsAr: [
+          "سنتين",
+          "6 أشهر",
+          "5 سنوات",
+          "10 سنوات"
         ],
         correctIndex: 0,
         explanation: "Standing height is used from about two years.",
@@ -136,6 +184,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Advise waiting until school",
           "Start speech exercises only"
         ],
+        optionsAr: [
+          "طمأنة بأن الأولاد يتأخرون في الكلام",
+          "ترتيب تقييم تطوري واختبار سمع",
+          "نصح بالانتظار حتى المدرسة",
+          "بدء تمارين النطق فقط"
+        ],
         correctIndex: 1,
         explanation: "Absent babbling and words at 15 months needs hearing and developmental review.",
         explanationAr: "غياب الغمغمة والكلمات في 15 شهراً يستدعي فحص السمع والتطور."
@@ -149,6 +203,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Tiredness only",
           "Developmental regression needing urgent review",
           "Teething"
+        ],
+        optionsAr: [
+          "تباين طبيعي",
+          "تعب فقط",
+          "تراجع تطوري يتطلب مراجعة عاجلة",
+          "تسنين"
         ],
         correctIndex: 2,
         explanation: "Loss of previously gained skills is a serious red flag.",
@@ -164,6 +224,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Delayed immunisation",
           "Prompt neurological assessment"
         ],
+        optionsAr: [
+          "طمأنة في الزيارة الروتينية القادمة",
+          "تغذية إضافية",
+          "تطعيم متأخر",
+          "تقييم عصبي عاجل"
+        ],
         correctIndex: 3,
         explanation: "These signs suggest a motor disorder such as cerebral palsy and need early referral.",
         explanationAr: "هذه العلامات توحي باضطراب حركي مثل الشلل الدماغي وتحتاج إحالة مبكرة."
@@ -177,6 +243,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Television in the background",
           "Silence during feeds",
           "Only recorded sounds"
+        ],
+        optionsAr: [
+          "التحدث والغناء والقراءة وجهاً لوجه كل يوم",
+          "تلفزيون في الخلفية",
+          "صمت أثناء الرضاعة",
+          "أصوات مسجلة فقط"
         ],
         correctIndex: 0,
         explanation: "Responsive face to face interaction builds language.",
@@ -203,6 +275,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "2 to 3 kg",
           "8 kg"
         ],
+        optionsAr: [
+          "5 إلى 6 كغم",
+          "0.5 كغم",
+          "2 إلى 3 كغم",
+          "8 كغم"
+        ],
         correctIndex: 2,
         explanation: "Growth slows to about two to three kilograms a year.",
         explanationAr: "يتباطأ النمو إلى نحو اثنين إلى ثلاثة كيلوغرامات سنوياً."
@@ -216,6 +294,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "2 and 4 years",
           "5 and 7 years",
           "9 and 18 months"
+        ],
+        optionsAr: [
+          "بين الولادة وشهرين",
+          "بين سنتين و4 سنوات",
+          "بين 5 و7 سنوات",
+          "بين 9 و18 شهراً"
         ],
         correctIndex: 3,
         explanation: "Closure between nine and eighteen months is normal.",
@@ -231,6 +315,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Industry versus inferiority",
           "Identity versus role confusion"
         ],
+        optionsAr: [
+          "الاستقلالية مقابل الشك والخجل",
+          "الثقة مقابل عدم الثقة",
+          "الاجتهاد مقابل النقص",
+          "الهوية مقابل اضطراب الدور"
+        ],
         correctIndex: 0,
         explanation: "The toddler works on independence.",
         explanationAr: "يعمل الطفل في هذا السن على الاستقلال."
@@ -244,6 +334,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "50 words",
           "300 words",
           "1000 words"
+        ],
+        optionsAr: [
+          "5 كلمات",
+          "50 كلمة",
+          "300 كلمة",
+          "1000 كلمة"
         ],
         correctIndex: 1,
         explanation: "About fifty words with two word phrases is expected at two years.",
@@ -259,6 +355,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Stay calm, keep the child safe and wait it out",
           "Leave the child alone in the shop"
         ],
+        optionsAr: [
+          "الصراخ بالمثل",
+          "شراء اللعبة لإيقافه",
+          "البقاء هادئة، الحفاظ على سلامة الطفل والانتظار حتى ينتهي",
+          "ترك الطفل وحده في المتجر"
+        ],
         correctIndex: 2,
         explanation: "Calm consistent response avoids rewarding the behaviour.",
         explanationAr: "الاستجابة الهادئة الثابتة تمنع مكافأة السلوك."
@@ -272,6 +374,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Parent's work schedule",
           "Ability to read",
           "Dry for two hours and interest in the toilet"
+        ],
+        optionsAr: [
+          "عمر 18 شهراً بالضبط",
+          "جدول عمل الأم",
+          "القدرة على القراءة",
+          "جاف لساعة ونصف أو ساعتين والاهتمام بالحمام"
         ],
         correctIndex: 3,
         explanation: "Readiness signs, not age alone, guide timing.",
@@ -287,6 +395,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "None",
           "Only at night"
         ],
+        optionsAr: [
+          "حوالي 500 مل في اليوم",
+          "1.5 لتر في اليوم",
+          "لاشيء",
+          "في الليل فقط"
+        ],
         correctIndex: 0,
         explanation: "About two cups supports calcium without displacing iron rich food.",
         explanationAr: "نحو كوبين يوفر الكالسيوم دون إزاحة الأطعمة الغنية بالحديد."
@@ -300,6 +414,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Whole grapes",
           "Yoghurt",
           "Scrambled egg"
+        ],
+        optionsAr: [
+          "بطاطس مهروسة",
+          "العنب الكامل",
+          "زبادي",
+          "بيض مخفوق"
         ],
         correctIndex: 1,
         explanation: "Round firm foods obstruct the airway.",
@@ -315,6 +435,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Below 50 degrees Celsius",
           "No limit"
         ],
+        optionsAr: [
+          "60 درجة مئوية",
+          "70 درجة مئوية",
+          "أقل من 50 درجة مئوية",
+          "بلا حدود"
+        ],
         correctIndex: 2,
         explanation: "Water above fifty degrees scalds young skin quickly.",
         explanationAr: "الماء فوق خمسين درجة يحرق جلد الطفل سريعاً."
@@ -328,6 +454,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "He should be woken hourly",
           "Fluids must be stopped after noon",
           "Night control often comes later, up to 3 to 4 years"
+        ],
+        optionsAr: [
+          "هذا غير طبيعي ويحتاج جراحة",
+          "يجب إيقاظه كل ساعة",
+          "يجب إيقاف السوائل بعد الظهر",
+          "التحكم الليلي غالباً يتأخر حتى 3 إلى 4 سنوات"
         ],
         correctIndex: 3,
         explanation: "Nocturnal control follows daytime control and is expected later.",
@@ -343,6 +475,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "This means cerebral palsy",
           "Ignore all movement concerns"
         ],
+        optionsAr: [
+          "الركض يظهر عادة بين 18 و24 شهراً، لذا تتم المراجعة في الزيارة القادمة",
+          "يحتاج تصوير دماغ فوري",
+          "هذا يعني شلل دماغي",
+          "تجاهل كل مخاوف الحركة"
+        ],
         correctIndex: 0,
         explanation: "Running is expected around eighteen to twenty four months.",
         explanationAr: "الركض متوقع بين 18 و24 شهراً."
@@ -356,6 +494,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Childproofing for poisons, stairs and drowning",
           "School readiness",
           "Sports registration"
+        ],
+        optionsAr: [
+          "دروس قيادة",
+          "حماية الطفل من السموم، السلالم والغرق",
+          "الاستعداد للمدرسة",
+          "تسجيل رياضي"
         ],
         correctIndex: 1,
         explanation: "Mobility without danger awareness makes injury prevention the priority.",
@@ -382,6 +526,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "20 cm a year",
           "5 to 7 cm and 2 kg a year"
         ],
+        optionsAr: [
+          "15 سم سنوياً",
+          "لا يوجد نمو قابل للقياس",
+          "20 سم سنوياً",
+          "5 إلى 7 سم و2 كغم سنوياً"
+        ],
         correctIndex: 3,
         explanation: "Growth slows but continues steadily.",
         explanationAr: "يتباطأ النمو لكنه يستمر بثبات."
@@ -395,6 +545,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "2 years",
           "6 years",
           "8 years"
+        ],
+        optionsAr: [
+          "4 سنوات",
+          "سنتين",
+          "6 سنوات",
+          "8 سنوات"
         ],
         correctIndex: 0,
         explanation: "Copying a cross is a four year fine motor milestone.",
@@ -410,6 +566,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Industry versus inferiority",
           "Intimacy versus isolation"
         ],
+        optionsAr: [
+          "الاستقلالية مقابل الشك",
+          "المبادرة مقابل الشعور بالذنب",
+          "الاجتهاد مقابل النقص",
+          "الألفية مقابل العزلة"
+        ],
         correctIndex: 1,
         explanation: "The child plans and initiates activity.",
         explanationAr: "الطفل يخطط ويبدأ النشاط."
@@ -423,6 +585,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "They require medication",
           "They are common and usually healthy",
           "They should be punished"
+        ],
+        optionsAr: [
+          "تشير دائماً إلى الذهان",
+          "تتطلب أدوية",
+          "شائعة وعادة ما تكون صحية",
+          "يجب معاقبتها"
         ],
         correctIndex: 2,
         explanation: "Imaginary companions are a normal part of imaginative play.",
@@ -438,6 +606,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Competitive team sport",
           "Cooperative play with roles and rules"
         ],
+        optionsAr: [
+          "اللعب الانفرادي فقط",
+          "اللعب المراقب فقط",
+          "رياضة فريق تنافسية",
+          "اللعب التعاوني بالأدوار والقواعد"
+        ],
         correctIndex: 3,
         explanation: "Preschool play becomes associative then cooperative.",
         explanationAr: "لعب ما قبل المدرسة ترابطي ثم تعاوني."
@@ -451,6 +625,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Complete the morning routine independently",
           "Read the list and follow it",
           "Plan your day"
+        ],
+        optionsAr: [
+          "ارتدي حذاءك، ثم أحضر حقيبتك",
+          "أكمل روتين الصباح بشكل مستقل",
+          "اقرأ القائمة واتبعها",
+          "خطط ليومك"
         ],
         correctIndex: 0,
         explanation: "Short two step directions match attention span.",
@@ -466,6 +646,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Blood group",
           "Allergy panel"
         ],
+        optionsAr: [
+          "تصوير الصدر بالأشعة السينية",
+          "الرؤية والسمع",
+          "فصيلة الدم",
+          "لوحة الحساسية"
+        ],
         correctIndex: 1,
         explanation: "Vision and hearing problems are common and silent.",
         explanationAr: "مشكلات النظر والسمع شائعة وصامتة."
@@ -479,6 +665,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "200 words",
           "About 2000 words or more",
           "10 000 words"
+        ],
+        optionsAr: [
+          "50 كلمة",
+          "200 كلمة",
+          "حوالي 2000 كلمة أو أكثر",
+          "10000 كلمة"
         ],
         correctIndex: 2,
         explanation: "Vocabulary reaches about two thousand words by five.",
@@ -494,6 +686,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "No eye contact at all",
           "Lying to avoid consequences"
         ],
+        optionsAr: [
+          "سماع أصوات تعطي أوامر",
+          "فقدان المشي",
+          "عدم تواصل البصري نهائياً",
+          "الكذب لتجنب العواقب"
+        ],
         correctIndex: 3,
         explanation: "Avoidance lying is typical at this age and handled with calm limits.",
         explanationAr: "الكذب لتفادي العواقب نمطي ويُدار بحدود هادئة."
@@ -507,6 +705,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Reassure that school will fix it",
           "Wait until age 7",
           "Only advise more cartoons"
+        ],
+        optionsAr: [
+          "ترتيب تقييم تطوري وسمعي",
+          "طمأنة بأن المدرسة ستصلح الأمر",
+          "الانتظار حتى عمر 7 سنوات",
+          "نصح بمزيد من رسوم متحركة فقط"
         ],
         correctIndex: 0,
         explanation: "Multiple delays at four need assessment now.",
@@ -522,6 +726,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Do everything for the child",
           "Punish mess"
         ],
+        optionsAr: [
+          "تصحيح كل محاولة غير مثالية",
+          "تقديم خيارين مقبولين ومدح الجهد",
+          "فعل كل شيء للطفل",
+          "معاقبة الفوضى"
+        ],
         correctIndex: 1,
         explanation: "Choices and praise build initiative without guilt.",
         explanationAr: "الخيارات والمدح تبني المبادرة بلا ذنب."
@@ -535,6 +745,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Hopping on one foot",
           "Cannot be understood by strangers",
           "Drawing a person"
+        ],
+        optionsAr: [
+          "يسأل أسئلة كثيرة",
+          "القفز على قدم واحدة",
+          "لا يمكن فهمه من قِبل الغرباء",
+          "رسم شخص"
         ],
         correctIndex: 2,
         explanation: "Unintelligible speech at five needs speech assessment.",
@@ -561,6 +777,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "1 cm a year",
           "No growth until puberty"
         ],
+        optionsAr: [
+          "5 سم سنوياً",
+          "12 سم سنوياً",
+          "1 سم سنوياً",
+          "لا يوجد نمو حتى البلوغ"
+        ],
         correctIndex: 0,
         explanation: "Growth is steady at about five centimetres a year.",
         explanationAr: "النمو ثابت نحو خمسة سنتيمترات سنوياً."
@@ -574,6 +796,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Behind the last primary tooth",
           "At birth",
           "After age 12"
+        ],
+        optionsAr: [
+          "أمام القواطع",
+          "خلف آخر سن لبني",
+          "عند الولادة",
+          "بعد عمر 12"
         ],
         correctIndex: 1,
         explanation: "They appear at about six years without a primary tooth falling out.",
@@ -589,6 +817,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Industry versus inferiority",
           "Generativity versus stagnation"
         ],
+        optionsAr: [
+          "الثقة مقابل عدم الثقة",
+          "الاستقلالية مقابل الشك",
+          "الاجتهاد مقابل النقص",
+          "الإنتاجية مقابل الجمود"
+        ],
         correctIndex: 2,
         explanation: "Competence is built through achievement.",
         explanationAr: "تُبنى الكفاءة عبر الإنجاز."
@@ -602,6 +836,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Only imitate sounds",
           "Not take another view",
           "Classify and understand conservation"
+        ],
+        optionsAr: [
+          "التفكير المجرد في النظريات",
+          "تقليد الأصوات فقط",
+          "عدم القدرة على تقبل وجهة نظر أخرى",
+          "التصنيف وفهم حفظ الكمية"
         ],
         correctIndex: 3,
         explanation: "Concrete operations include classification and conservation.",
@@ -617,6 +857,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "12 to 14 hours",
           "7 hours"
         ],
+        optionsAr: [
+          "9 إلى 11 ساعة",
+          "5 إلى 6 ساعات",
+          "12 إلى 14 ساعة",
+          "7 ساعات"
+        ],
         correctIndex: 0,
         explanation: "School-age children need nine to eleven hours.",
         explanationAr: "يحتاج أطفال سن المدرسة تسع إلى إحدى عشرة ساعة."
@@ -630,6 +876,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Hearing loss",
           "Anaemia only",
           "Vision only at 12"
+        ],
+        optionsAr: [
+          "السكري",
+          "فقدان السمع",
+          "فقر الدم فقط",
+          "الرؤية فقط في عمر 12"
         ],
         correctIndex: 1,
         explanation: "Hearing loss commonly presents as inattention.",
@@ -645,6 +897,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Booster seat",
           "Adult lap belt only"
         ],
+        optionsAr: [
+          "مقعد رضع موجه للخلف",
+          "بدون مثبت",
+          "مقعد داعم (Booster seat)",
+          "حزام حضن للبالغين فقط"
+        ],
         correctIndex: 2,
         explanation: "Booster seats are used until the seat belt fits correctly.",
         explanationAr: "يُستخدم مقعد الرفع حتى يناسب الحزام الجسم."
@@ -658,6 +916,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "3 hours",
           "No requirement",
           "60 minutes"
+        ],
+        optionsAr: [
+          "10 دقائق",
+          "3 ساعات",
+          "لا توجد متطلبات",
+          "60 دقيقة"
         ],
         correctIndex: 3,
         explanation: "Sixty minutes a day is the international recommendation.",
@@ -673,6 +937,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Refuse to speak to the child",
           "Share notes with classmates"
         ],
+        optionsAr: [
+          "الفحص والمقابلة بخصوصية وموافقة",
+          "مناقشة النتائج أمام الأصدقاء",
+          "رفض التحدث إلى الطفل",
+          "مشاركة الملاحظات مع الزملاء"
+        ],
         correctIndex: 0,
         explanation: "Privacy and direct communication build trust.",
         explanationAr: "الخصوصية والتواصل المباشر يبنيان الثقة."
@@ -686,6 +956,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Psychosocial stress or bullying, plus physical causes",
           "Attention seeking",
           "Laziness"
+        ],
+        optionsAr: [
+          "نمو طبيعي",
+          "ضغط نفسي أو تنمر، بالإضافة إلى أسباب جسدية",
+          "لفت الانتباه",
+          "الكسل"
         ],
         correctIndex: 1,
         explanation: "Secondary enuresis with school decline suggests stress or illness.",
@@ -701,6 +977,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Crossing two centile lines downwards",
           "Weight gain of 2 kg a year"
         ],
+        optionsAr: [
+          "اتباع المئوي الخامس والعشرين بثبات",
+          "طفرة نمو في البلوغ",
+          "عبور خطين مئويين نحو الأسفل",
+          "زيادة الوزن 2 كغم سنوياً"
+        ],
         correctIndex: 2,
         explanation: "Crossing lines downward suggests disease or inadequate intake.",
         explanationAr: "عبور خطين للأسفل يوحي بمرض أو مدخول غير كافٍ."
@@ -714,6 +996,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Only after symptoms",
           "Never",
           "Around 10 to 12 years where the service provides it"
+        ],
+        optionsAr: [
+          "في عمر سنتين",
+          "فقط بعد ظهور الأعراض",
+          "أبداً",
+          "حوالي 10 إلى 12 سنة حيث توفر الخدمة ذلك"
         ],
         correctIndex: 3,
         explanation: "Adolescent growth spurt is when curves progress.",
@@ -740,6 +1028,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Pubic hair",
           "Axillary hair"
         ],
+        optionsAr: [
+          "حيض",
+          "بروز الثدي",
+          "شعر العانة",
+          "شعر الإبط"
+        ],
         correctIndex: 1,
         explanation: "Thelarche is the first visible change.",
         explanationAr: "برعم الثدي أول تغير ظاهر."
@@ -753,6 +1047,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Facial hair",
           "Testicular enlargement",
           "Growth spurt"
+        ],
+        optionsAr: [
+          "تغير الصوت",
+          "شعر الوجه",
+          "تكبر الخصيتين",
+          "قفزة النمو"
         ],
         correctIndex: 2,
         explanation: "Testicular volume increases first.",
@@ -768,6 +1068,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Autonomy versus shame",
           "Identity versus role confusion"
         ],
+        optionsAr: [
+          "الاجتهاد مقابل النقص",
+          "الألفة مقابل العزلة",
+          "الاستقلالية مقابل الخجل",
+          "الهوية مقابل ضياع الدور"
+        ],
         correctIndex: 3,
         explanation: "The task is forming an identity.",
         explanationAr: "المهمة تكوين الهوية."
@@ -781,6 +1087,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "2 months",
           "6 years",
           "The same week"
+        ],
+        optionsAr: [
+          "نحو سنتين إلى سنتين ونصف",
+          "شهرين",
+          "6 سنوات",
+          "نفس الأسبوع"
         ],
         correctIndex: 0,
         explanation: "Menarche follows thelarche by about two years.",
@@ -796,6 +1108,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Concrete operations",
           "Egocentrism of infancy"
         ],
+        optionsAr: [
+          "الحكاية الشخصية",
+          "الجمهور المتخيل",
+          "العمليات المادية",
+          "التمحور حول الذات في الرضاعة"
+        ],
         correctIndex: 1,
         explanation: "Elkind described the imaginary audience.",
         explanationAr: "وصف إلكايند الجمهور المتخيل."
@@ -809,6 +1127,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Fluoride",
           "Iron",
           "Vitamin K"
+        ],
+        optionsAr: [
+          "الصوديوم",
+          "الفلورايد",
+          "الحديد",
+          "فيتامين K"
         ],
         correctIndex: 2,
         explanation: "Menstrual loss raises iron requirements.",
@@ -824,6 +1148,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "4 hours",
           "8 to 10 hours"
         ],
+        optionsAr: [
+          "5 إلى 6 ساعات",
+          "12 ساعة",
+          "4 ساعات",
+          "8 إلى 10 ساعات"
+        ],
         correctIndex: 3,
         explanation: "Delayed sleep phase plus early school causes chronic deficit.",
         explanationAr: "تأخر طور النوم مع بداية مدرسة مبكرة يسبب نقصاً مزمناً."
@@ -837,6 +1167,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Interview only the parent",
           "Read a lecture on risks",
           "Demand eye contact"
+        ],
+        optionsAr: [
+          "اطرح أسئلة مفتوحة ومعيارية على انفراد",
+          "قابل الوالدين فقط",
+          "اقرأ محاضرة عن المخاطر",
+          "اططلب تواصل بصري"
         ],
         correctIndex: 0,
         explanation: "Private, non-judgemental questions get honest answers.",
@@ -852,6 +1188,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Rules are always fair",
           "Adults are always right"
         ],
+        optionsAr: [
+          "الجميع يراقب",
+          "الضرر يحدث للآخرين وليس لي",
+          "القواعد عادلة دائماً",
+          "الكبار محقون دائماً"
+        ],
         correctIndex: 1,
         explanation: "The sense of invulnerability reduces perceived risk.",
         explanationAr: "الشعور بالمناعة يقلل إدراك الخطر."
@@ -865,6 +1207,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Advise weight gain",
           "Refer for endocrine assessment",
           "Wait until 18"
+        ],
+        optionsAr: [
+          "الطمأنة بأنها متأخرة النمو",
+          "النصح بزيادة الوزن",
+          "التحويل لتقييم الغدد الصماء",
+          "الانتظار حتى عمر 18"
         ],
         correctIndex: 2,
         explanation: "Absent pubertal signs at 14 need evaluation.",
@@ -880,6 +1228,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Tell the whole class",
           "Explain the limits of confidentiality and involve the team to keep them safe"
         ],
+        optionsAr: [
+          "اعد بصرامة تامة",
+          "تجاهل الأمر للحفاظ على الثقة",
+          "أخبر الفصل كله",
+          "اشرح حدود السرية وأشرك الفريق للحفاظ على سلامتهم"
+        ],
         correctIndex: 3,
         explanation: "Risk of serious harm overrides confidentiality, explained honestly.",
         explanationAr: "خطر الأذى الجسيم يتجاوز السرية مع شرح صادق."
@@ -893,6 +1247,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Voice change at 14",
           "Pubic hair at 13",
           "Growth spurt at 14"
+        ],
+        optionsAr: [
+          "عدم تكبر الخصيتين بحلول عمر 14 سنة",
+          "تغير الصوت عند 14",
+          "شعر العانة عند 13",
+          "قفزة النمو عند 14"
         ],
         correctIndex: 0,
         explanation: "Absent testicular growth by fourteen warrants assessment.",
@@ -919,6 +1279,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Respiratory rate",
           "Weight"
         ],
+        optionsAr: [
+          "ضغط الدم",
+          "درجة الحرارة",
+          "معدل التنفس",
+          "الوزن"
+        ],
         correctIndex: 2,
         explanation: "Respiratory rate rises before other signs.",
         explanationAr: "معدل التنفس يرتفع قبل العلامات الأخرى."
@@ -932,6 +1298,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Pain",
           "Normal sleep",
           "Hypoxia and impending arrest"
+        ],
+        optionsAr: [
+          "اللياقة البدنية الجيدة",
+          "الألم",
+          "النوم الطبيعي",
+          "نقص الأكسجين وتوقف قريب"
         ],
         correctIndex: 3,
         explanation: "Bradycardia is a late, ominous sign in children.",
@@ -947,6 +1319,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Irrelevant",
           "Normal"
         ],
+        optionsAr: [
+          "علامة متأخرة",
+          "العلامة الأولى",
+          "غير مهم",
+          "طبيعي"
+        ],
         correctIndex: 0,
         explanation: "Compensation maintains pressure until it fails.",
         explanationAr: "التعويض يحفظ الضغط حتى يفشل."
@@ -960,6 +1338,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A full minute",
           "15 seconds",
           "10 seconds"
+        ],
+        optionsAr: [
+          "5 ثوانٍ",
+          "لمدة دقيقة كاملة",
+          "15 ثانية",
+          "10 ثوانٍ"
         ],
         correctIndex: 1,
         explanation: "Irregular breathing makes short counts inaccurate.",
@@ -975,6 +1359,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "About two thirds of the upper arm",
           "The wrist"
         ],
+        optionsAr: [
+          "ربع الذراع",
+          "كامل الذراع والساعد",
+          "نحو ثلثي العضض",
+          "الرسغ"
+        ],
         correctIndex: 2,
         explanation: "A small cuff falsely raises the reading.",
         explanationAr: "الكفة الصغيرة ترفع القراءة كذباً."
@@ -984,6 +1374,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "The lower limit of normal systolic pressure at 6 years is about:",
         questionAr: "الحد الأدنى الطبيعي للضغط الانقباضي في السادسة نحو:",
         options: [
+          "60 mmHg",
+          "100 mmHg",
+          "120 mmHg",
+          "82 mmHg"
+        ],
+        optionsAr: [
           "60 mmHg",
           "100 mmHg",
           "120 mmHg",
@@ -1003,6 +1399,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "140 to 160",
           "180"
         ],
+        optionsAr: [
+          "70 إلى 110 نبضات في الدقيقة",
+          "40 إلى 60",
+          "140 إلى 160",
+          "180"
+        ],
         correctIndex: 0,
         explanation: "School-age resting rate is lower than in infancy.",
         explanationAr: "معدل سن المدرسة أقل من الرضاعة."
@@ -1016,6 +1418,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Axillary",
           "Rectal with a rigid probe",
           "Tympanic only"
+        ],
+        optionsAr: [
+          "الفموي",
+          "الإبطي",
+          "المستقيمي بمسبار صلب",
+          "الطبيلي فقط"
         ],
         correctIndex: 1,
         explanation: "Axillary is safe and standard in newborns.",
@@ -1031,6 +1439,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Tachycardia, cool mottled skin and capillary refill over 3 seconds",
           "Hypertension and flushing"
         ],
+        optionsAr: [
+          "جلد دافئ جاف وبطء القلب",
+          "التروية الطبيعية وإخراج البول",
+          "تسرع القلب، الجلد البارد المبرقش وإعادة الامتلاء الشعري لأكثر من 3 ثوانٍ",
+          "ارتفاع ضغط الدم والاحمرار"
+        ],
         correctIndex: 2,
         explanation: "Perfusion signs reveal compensated shock.",
         explanationAr: "علامات التروية تكشف الصدمة المعوضة."
@@ -1044,6 +1458,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Give oral fluids",
           "Reassure the parent only",
           "Escalate immediately for respiratory support"
+        ],
+        optionsAr: [
+          "وثّق وأعد الفحص بعد ساعة",
+          "أعطِ سوائل فموية",
+          "اطمئن الوالدين فقط",
+          "صعّد فوراً للدعم التنفسي"
         ],
         correctIndex: 3,
         explanation: "These are signs of respiratory distress needing urgent help.",
@@ -1059,6 +1479,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Skip the measurement",
           "Use an adult cuff"
         ],
+        optionsAr: [
+          "اهدئ الطفل أولاً، ثم قس باستخدام الكفة الصحيحة",
+          "قس أثناء البكاء باستخدام كفة صغيرة",
+          "تخطَّ القياس",
+          "استخدم كفة بالغين"
+        ],
         correctIndex: 0,
         explanation: "Crying and a wrong cuff size both distort readings.",
         explanationAr: "البكاء وحجم الكفة الخاطئ يشوهان القراءة."
@@ -1072,6 +1498,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Capillary refill of 4 seconds with lethargy",
           "Mild thirst",
           "Temperature 37.5"
+        ],
+        optionsAr: [
+          "تبرز لين واحد",
+          "إعادة الامتلاء الشعري لـ 4 ثوانٍ مع خمول",
+          "عطش خفيف",
+          "درجة الحرارة 37.5"
         ],
         correctIndex: 1,
         explanation: "Poor perfusion with lethargy suggests decompensated shock.",
@@ -1098,6 +1530,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Old notes only",
           "The parent or carer"
         ],
+        optionsAr: [
+          "الطفل فقط",
+          "ممرضة المدرسة",
+          "الملاحظات القديمة فقط",
+          "الوالدين أو المرافق"
+        ],
         correctIndex: 3,
         explanation: "Carers supply most of the history, so record who gave it.",
         explanationAr: "مقدمو الرعاية يعطون معظم التاريخ فسجل من أعطاه."
@@ -1111,6 +1549,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Palpate first, then inspect",
           "Auscultate after palpation",
           "Start with the painful area"
+        ],
+        optionsAr: [
+          "افحص، استمع، اطرق، واجس أخيراً",
+          "جس أولاً، ثم افحص",
+          "استمع بعد جس",
+          "ابدأ بالمنطقة المؤلمة"
         ],
         correctIndex: 0,
         explanation: "Palpation last reduces crying and guarding.",
@@ -1126,6 +1570,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Normal variation",
           "Malnutrition"
         ],
+        optionsAr: [
+          "الجفاف",
+          "ارتفاع الضغط داخل القحف",
+          "تغير طبيعي",
+          "سوء النشوء والتغذية"
+        ],
         correctIndex: 1,
         explanation: "Bulging indicates increased pressure; sunken indicates dehydration.",
         explanationAr: "الانتفاخ يعني ارتفاع الضغط والغور يعني الجفاف."
@@ -1139,6 +1589,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Observation of gait",
           "Throat examination",
           "Palpation of the abdomen"
+        ],
+        optionsAr: [
+          "الاستماع",
+          "ملاحظة المشي",
+          "فحص الحلق",
+          "جس البطن"
         ],
         correctIndex: 2,
         explanation: "Examining the throat provokes crying.",
@@ -1154,6 +1610,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "After a long fast",
           "On the carer's lap, warm and settled"
         ],
+        optionsAr: [
+          "وحيداً على سرير بارد",
+          "مقيداً بأربعة موظفين",
+          "بعد صيام طويل",
+          "على حجر المرافق، دافئاً ومستقراً"
+        ],
         correctIndex: 3,
         explanation: "Comfort and warmth give truer findings.",
         explanationAr: "الراحة والدفء يعطيان موجودات أصدق."
@@ -1167,6 +1629,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A tense bulging fontanelle",
           "A sunken fontanelle with dry mucosa",
           "Absent Moro reflex"
+        ],
+        optionsAr: [
+          "يافوخ أمامي ناعم ومنبسط",
+          "يافوخ مشدود منبتق",
+          "يافوخ غائر مع غشاء مخاطي جاف",
+          "غياب منعكس مورو"
         ],
         correctIndex: 0,
         explanation: "A soft flat fontanelle is expected.",
@@ -1182,6 +1650,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Silence about procedures",
           "Examining without speaking"
         ],
+        optionsAr: [
+          "التهديد بالعقاب",
+          "شرح بسيط صادق ولعب",
+          "الصمت بشأن الإجراءات",
+          "الفحص بدون كلام"
+        ],
         correctIndex: 1,
         explanation: "Honest simple explanations reduce fear.",
         explanationAr: "الشرح البسيط الصادق يقلل الخوف."
@@ -1195,6 +1669,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Dehydration",
           "Possible brachial plexus injury or fracture",
           "Sepsis only"
+        ],
+        optionsAr: [
+          "موجودة طبيعية",
+          "الجفاف",
+          "عدم تماثل منعكس مورو عند الوليد يوحي بـ",
+          "الإنتان فقط"
         ],
         correctIndex: 2,
         explanation: "Asymmetry suggests trauma or neurological injury.",
@@ -1210,6 +1690,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Topical cream",
           "Urgent assessment for serious infection or bleeding disorder"
         ],
+        optionsAr: [
+          "طمأنة فقط",
+          "مراجعة متأخرة",
+          "مرهم موضعي",
+          "تقييم عاجل لعدوى خطيرة أو اضطراب نزفي"
+        ],
         correctIndex: 3,
         explanation: "Non-blanching petechiae can signal meningococcal disease.",
         explanationAr: "الحبرات غير المبيضة قد تعني مرضاً سحائياً."
@@ -1223,6 +1709,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Complete the full history first",
           "Wait for the doctor in an hour",
           "Give oral fluids"
+        ],
+        optionsAr: [
+          "تعامل كحالة طارئة وقيم ABCDE",
+          "أكمل التاريخ الكامل أولاً",
+          "انتظر الطبيب خلال ساعة",
+          "أعطِ سوائل فموية"
         ],
         correctIndex: 0,
         explanation: "Altered consciousness in an infant is an emergency.",
@@ -1238,6 +1730,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Ask the child to explain",
           "Ignore it if the parent is calm"
         ],
+        optionsAr: [
+          "اقبل التفسير واخرج",
+          "اتبع إجراءات حماية الأطفال ووثّق الرواية",
+          "اطلب من الطفل الشرح",
+          "تجاهل الأمر إذا كان الوالد هادئاً"
+        ],
         correctIndex: 1,
         explanation: "Injury inconsistent with development or story needs safeguarding action.",
         explanationAr: "إصابة لا تناسب التطور أو الرواية تستدعي إجراءات حماية."
@@ -1251,6 +1749,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Examining only the presenting system",
           "Observing the child at play and interaction throughout",
           "Skipping growth plotting"
+        ],
+        optionsAr: [
+          "الاعتماد على ملخص الوالد وحده",
+          "فحص النظام المقدم فقط",
+          "ملاحظة الطفل أثناء اللعب والتفاعل طوال الوقت",
+          "تخطي رسم النمو"
         ],
         correctIndex: 2,
         explanation: "Observation across the visit reveals what a focused exam misses.",
@@ -1277,6 +1781,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Adult dose halved",
           "Height in centimetres"
         ],
+        optionsAr: [
+          "وزن الجسم بالكيلوغرام",
+          "العمر بالسنوات",
+          "جرعة البالغ مقسومة على اثنين",
+          "الطول بالسنتيمترات"
+        ],
         correctIndex: 0,
         explanation: "Weight-based dosing is standard in children.",
         explanationAr: "الجرعات على أساس الوزن معيارية عند الأطفال."
@@ -1290,6 +1800,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Treated as a stop signal and checked",
           "Rounded up",
           "Doubled"
+        ],
+        optionsAr: [
+          "تعطى كما حُسبت",
+          "تعامل كإشارة توقف وتتحقق منها",
+          "تقرب لأعلى",
+          "تضاعف"
         ],
         correctIndex: 1,
         explanation: "Exceeding the adult maximum suggests an error.",
@@ -1305,6 +1821,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "An oral syringe",
           "A cup"
         ],
+        optionsAr: [
+          "ملعقة شاي منزلية",
+          "ملعقة تحلية",
+          "حقنة فموية",
+          "كوب"
+        ],
         correctIndex: 2,
         explanation: "Household spoons vary widely and cause errors.",
         explanationAr: "ملاعق المنزل تتباين كثيراً وتسبب أخطاء."
@@ -1314,6 +1836,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A child weighs 12 kg and the order is 15 mg/kg/dose. The dose is:",
         questionAr: "وزن الطفل 12 كغم والأمر 15 مغ/كغم/جرعة. الجرعة هي:",
         options: [
+          "27 mg",
+          "1.8 mg",
+          "1800 mg",
+          "180 mg"
+        ],
+        optionsAr: [
           "27 mg",
           "1.8 mg",
           "1800 mg",
@@ -1333,6 +1861,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "7.2 mL",
           "0.36 mL"
         ],
+        optionsAr: [
+          "3.6 mL",
+          "1.8 mL",
+          "7.2 mL",
+          "0.36 mL"
+        ],
         correctIndex: 0,
         explanation: "180 divided by 250 times 5 equals 3.6 mL.",
         explanationAr: "180 ÷ 250 × 5 = 3.6 مل."
@@ -1346,6 +1880,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Vastus lateralis",
           "Dorsogluteal",
           "Ventrogluteal"
+        ],
+        optionsAr: [
+          "الدالية",
+          "المتسعة الظاهرة",
+          "الأليوية الظهرية",
+          "الأليوية البطنية"
         ],
         correctIndex: 1,
         explanation: "The thigh has the largest safe muscle mass in infancy.",
@@ -1361,6 +1901,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Down and back",
           "Not at all"
         ],
+        optionsAr: [
+          "للأعلى وللخلف",
+          "مستقيماً للخارج",
+          "للأسفل وللخلف",
+          "لا شيء على الإطلاق"
+        ],
         correctIndex: 2,
         explanation: "The infant canal is angled, so the pinna goes down and back.",
         explanationAr: "قناة الرضيع منحنية فيُسحب الصيوان للأسفل والخلف."
@@ -1374,6 +1920,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Salbutamol",
           "Cetirizine",
           "Gentamicin"
+        ],
+        optionsAr: [
+          "باراسيتامول",
+          "سالبوتامول",
+          "سيتيريزين",
+          "جنتاميسين"
         ],
         correctIndex: 3,
         explanation: "Aminoglycosides have narrow therapeutic windows.",
@@ -1389,6 +1941,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Only for intravenous drugs",
           "Only at night"
         ],
+        optionsAr: [
+          "قبل كل إعطاء دواء",
+          "مرة واحدة عند القبول",
+          "للأدوية الوريدية فقط",
+          "ليلاً فقط"
+        ],
         correctIndex: 0,
         explanation: "Identification is required at each administration.",
         explanationAr: "التحقق من الهوية مطلوب عند كل إعطاء."
@@ -1403,6 +1961,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Give half the dose",
           "Give it rectally instead"
         ],
+        optionsAr: [
+          "أعطِ الجرعة",
+          "احجب واستفسر من الوصف",
+          "أعطِ نصف الجرعة",
+          "أعطها شرجياً بدلاً من ذلك"
+        ],
         correctIndex: 1,
         explanation: "120 mg is 20 mg/kg, above the safe range.",
         explanationAr: "120 مغ تعادل 20 مغ/كغم فوق المدى الآمن."
@@ -1412,6 +1976,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A child's chart records 22 lb. The weight in kilograms is about:",
         questionAr: "مخطط الطفل يسجل 22 رطلاً. الوزن بالكيلوغرام نحو:",
         options: [
+          "22 kg",
+          "44 kg",
+          "10 kg",
+          "5 kg"
+        ],
+        optionsAr: [
           "22 kg",
           "44 kg",
           "10 kg",
@@ -1430,6 +2000,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Relying on memory",
           "Skipping unit conversion",
           "An independent double check of the calculation"
+        ],
+        optionsAr: [
+          "الفحص بمفردك بسرعة",
+          "الاعتماد على الذاكرة",
+          "تخطي تحويل الوحدات",
+          "مراجعة ثانية مستقلة للحساب"
         ],
         correctIndex: 3,
         explanation: "An independent check catches decimal and unit errors.",
@@ -1456,6 +2032,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Their kidneys are mature",
           "Adult doses always apply"
         ],
+        optionsAr: [
+          "تستقلب كل الأدوية بشكل أسرع",
+          "تعتمد الجرعات على الوزن المقاس والأخطاء الصغيرة تتفاقم",
+          "كلاها ناضجة",
+          "جرعات الكبار تنطبق دائماً"
+        ],
         correctIndex: 1,
         explanation: "Weight-based dosing multiplies the effect of small mistakes.",
         explanationAr: "الجرعات بالوزن تضاعف أثر الأخطاء الصغيرة."
@@ -1469,6 +2051,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Signs without calculating",
           "Recalculates from the order without seeing the first answer",
           "Checks only the label"
+        ],
+        optionsAr: [
+          "تنسخ الحساب الأول",
+          "توقع دون حساب",
+          "تعيد الحساب من الوصفة دون رؤية الإجابة الأولى",
+          "تتحقق من الملصق فقط"
         ],
         correctIndex: 2,
         explanation: "Independence prevents shared error.",
@@ -1484,6 +2072,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Vitamin D drops",
           "Insulin"
         ],
+        optionsAr: [
+          "بخاخ الأنف الملحي",
+          "كارسيوم كربونات",
+          "قطرات فيتامين د",
+          "الأنسولين"
+        ],
         correctIndex: 3,
         explanation: "Insulin errors cause severe hypoglycaemia.",
         explanationAr: "أخطاء الأنسولين تسبب نقص سكر شديداً."
@@ -1497,6 +2091,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "10.0 mg",
           "1,0 mg",
           "10 mgs"
+        ],
+        optionsAr: [
+          "10 مغ",
+          "10.0 مغ",
+          "1,0 مغ",
+          "10 مغم"
         ],
         correctIndex: 0,
         explanation: "A trailing zero can be misread as ten times the dose.",
@@ -1512,6 +2112,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "15 mg/kg",
           "90 mg/kg"
         ],
+        optionsAr: [
+          "30 مغ/كغم",
+          "10 مغ/كغم",
+          "15 مغ/كغم",
+          "90 مغ/كغم"
+        ],
         correctIndex: 1,
         explanation: "Divide the daily total by the number of doses.",
         explanationAr: "اقسم المجموع اليومي على عدد الجرعات."
@@ -1525,6 +2131,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A medicine glass",
           "The oral syringe supplied with the medicine",
           "A baby bottle"
+        ],
+        optionsAr: [
+          "ملعقة حساء",
+          "كأس دواء",
+          "محقنة الفم المرفقة مع الدواء",
+          "رضّاعة أطفال"
         ],
         correctIndex: 2,
         explanation: "Household spoons vary and cause dosing error.",
@@ -1540,6 +2152,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Antibiotic and juice",
           "Two products containing paracetamol"
         ],
+        optionsAr: [
+          "الباراسيتامول والماء",
+          "الإيبوبروفين والطعام",
+          "المضاد الحيوي والعصير",
+          "منتجان يحتويان على الباراسيتامول"
+        ],
         correctIndex: 3,
         explanation: "Duplicate ingredients cause overdose.",
         explanationAr: "تكرار العنصر يسبب جرعة زائدة."
@@ -1553,6 +2171,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Adults over 60",
           "Teenagers",
           "Pregnant women only"
+        ],
+        optionsAr: [
+          "الأطفال الصغار",
+          "البالغون فوق 60",
+          "المراهقون",
+          "النساء الحوامل فقط"
         ],
         correctIndex: 0,
         explanation: "They carry no proven benefit and real harm in young children.",
@@ -1568,6 +2192,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Wait for the next shift",
           "Only document if harm occurs"
         ],
+        optionsAr: [
+          "إخفاؤه لتجنب اللوم",
+          "تقييم الطفل، إبلاغ الفريق والإبلاغ عن الخطأ",
+          "الانتظار للنوبة القادمة",
+          "التوثيق فقط في حال حدوث ضرر"
+        ],
         correctIndex: 1,
         explanation: "Prompt assessment and honest reporting protect the child.",
         explanationAr: "التقييم الفوري والإبلاغ الصادق يحميان الطفل."
@@ -1581,6 +2211,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Give half of the 5 mL",
           "Stop, do not give, and recalculate with a second nurse",
           "Ask the parent"
+        ],
+        optionsAr: [
+          "أعطِ الـ 5 مل",
+          "أعطِ نصف الـ 5 مل",
+          "توقف، لا تُعطِ، وأعد الحساب مع ممرضة ثانية",
+          "اسأل الوالد"
         ],
         correctIndex: 2,
         explanation: "A tenfold discrepancy must be resolved before administration.",
@@ -1596,6 +2232,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "They buy a spoon",
           "They demonstrate measuring the dose with the syringe"
         ],
+        optionsAr: [
+          "يرددون الرقم",
+          "يوقعون على النشرة",
+          "يشترون ملعقة",
+          "يوضحون قياس الجرعة بالمحقنة"
+        ],
         correctIndex: 3,
         explanation: "A teach-back demonstration proves understanding.",
         explanationAr: "العرض العملي يثبت الفهم."
@@ -1609,6 +2251,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Ignored since no harm occurred",
           "Kept in the ward diary only",
           "Blamed on the prescriber"
+        ],
+        optionsAr: [
+          "يُبلّغ عنه مثل الخطأ لأنه يكشف ضعفاً في النظام",
+          "يتجاهل لعدم حدوث ضرر",
+          "يُحفظ في سجل القسم فقط",
+          "يُلام الوصف للكاتب"
         ],
         correctIndex: 0,
         explanation: "Near misses show the failure before harm.",
@@ -1635,6 +2283,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Live attenuated",
           "Conjugate"
         ],
+        optionsAr: [
+          "مُعطّل",
+          "ذوفان",
+          "حيوي مضعف",
+          "مُترافق"
+        ],
         correctIndex: 2,
         explanation: "Live vaccines can cause disease in immunodeficiency.",
         explanationAr: "اللقاح الحي قد يسبب المرض في نقص المناعة."
@@ -1648,6 +2302,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "At 12 years",
           "Only in outbreaks",
           "At birth"
+        ],
+        optionsAr: [
+          "عند 5 سنوات",
+          "عند 12 سنة",
+          "فقط في تفشي الأمراض",
+          "عند الولادة"
         ],
         correctIndex: 3,
         explanation: "Birth doses protect early.",
@@ -1663,6 +2323,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "15 to 25 degrees",
           "30 degrees"
         ],
+        optionsAr: [
+          "2 إلى 8 درجات مئوية",
+          "ناقص 20 درجة",
+          "15 إلى 25 درجة",
+          "30 درجة"
+        ],
         correctIndex: 0,
         explanation: "Most vaccines are stored at two to eight degrees.",
         explanationAr: "تُحفظ معظم اللقاحات بين درجتين وثماني درجات."
@@ -1676,6 +2342,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Vaccinated as scheduled",
           "Given antibiotics first",
           "Given a half dose"
+        ],
+        optionsAr: [
+          "يُرسل للمنزل أسبوعين",
+          "يُحَصّن حسب الجدول",
+          "يُعطى مضاد حيوي أولاً",
+          "يُعطى نصف الجرعة"
         ],
         correctIndex: 1,
         explanation: "Mild illness is not a contraindication.",
@@ -1691,6 +2363,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Low grade fever and a sore leg",
           "Sepsis"
         ],
+        optionsAr: [
+          "الحساسية المفرطة",
+          "شلل دائم",
+          "حرارة خفيفة وساق مؤلمة",
+          "إنتان"
+        ],
         correctIndex: 2,
         explanation: "Local soreness and mild fever are expected.",
         explanationAr: "الألم الموضعي والحرارة الخفيفة متوقعة."
@@ -1704,6 +2382,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "4 hours",
           "24 hours",
           "15 minutes"
+        ],
+        optionsAr: [
+          "دقيقة واحدة",
+          "4 ساعات",
+          "24 ساعة",
+          "15 دقيقة"
         ],
         correctIndex: 3,
         explanation: "Anaphylaxis usually begins within fifteen minutes.",
@@ -1719,6 +2403,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Buttock",
           "Abdomen"
         ],
+        optionsAr: [
+          "الفخذ الأمامي الوحشي",
+          "الدلتية",
+          "الألية",
+          "البطن"
+        ],
         correctIndex: 0,
         explanation: "The infant thigh has adequate muscle mass.",
         explanationAr: "فخذ الرضيع فيه كتلة عضلية كافية."
@@ -1732,6 +2422,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Anaphylaxis to a previous dose",
           "Family history of allergy",
           "Mild eczema"
+        ],
+        optionsAr: [
+          "البكاء أثناء الحقن",
+          "الحساسية المفرطة لجرعة سابقة",
+          "تاريخ عائلي للحساسية",
+          "أكزيما خفيفة"
         ],
         correctIndex: 1,
         explanation: "Previous anaphylaxis is absolute.",
@@ -1747,6 +2443,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Listen, explain with local data and document the refusal",
           "Discharge the family"
         ],
+        optionsAr: [
+          "جادل حتى يوافق الوالد",
+          "حَصّن سرّاً",
+          "استمع، اشرح ببيانات محلية ووثق الرفض",
+          "صرف العائلة"
+        ],
         correctIndex: 2,
         explanation: "Non-judgemental counselling and documentation are correct.",
         explanationAr: "النصح غير الحاكم والتوثيق صحيحان."
@@ -1760,6 +2462,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Give half the dose",
           "Give the vaccine orally",
           "Postpone vaccination and assess the illness"
+        ],
+        optionsAr: [
+          "حَصّن بغض النظر",
+          "أعطِ نصف الجرعة",
+          "أعطِ اللقاح فموياً",
+          "تأجيل التحصين وتقييم المرض"
         ],
         correctIndex: 3,
         explanation: "Acute severe illness requires assessment and postponement.",
@@ -1775,6 +2483,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Vaccines do not work in children",
           "It reduces cost only"
         ],
+        optionsAr: [
+          "لا يمكنه تلقي اللقاحات الحية ويعتمد على تحصين الآخرين",
+          "هو منيع ضد كل الأمراض",
+          "اللقاحات لا تعمل عند الأطفال",
+          "يقلل التكلفة فقط"
+        ],
         correctIndex: 0,
         explanation: "Protection of others shields those who cannot be immunised.",
         explanationAr: "حماية الآخرين تحمي من لا يمكن تحصينه."
@@ -1788,6 +2502,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Not use it and follow the cold chain incident policy",
           "Freeze it and use it",
           "Use it only for adults"
+        ],
+        optionsAr: [
+          "استخدمه فوراً",
+          "لا تستخدمه واتبع سياسة حادثة سلسلة التبريد",
+          "جمّده واستخدمه",
+          "استخدمه للكبار فقط"
         ],
         correctIndex: 1,
         explanation: "Out of range vaccine potency cannot be assumed.",
@@ -1814,6 +2534,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "No action",
           "Urgent assessment"
         ],
+        optionsAr: [
+          "مراقبة منزلية لمدة 24 ساعة",
+          "باراسيتامول فقط",
+          "لا إجراء",
+          "تقييم عاجل"
+        ],
         correctIndex: 3,
         explanation: "Young infants can deteriorate without localising signs.",
         explanationAr: "الرضع الصغار قد يتدهورون دون علامات موضعية."
@@ -1827,6 +2553,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Drooling and muffled voice",
           "Vesicles on palms",
           "Bloody diarrhoea"
+        ],
+        optionsAr: [
+          "سعال نباحي وصرير شهيقي",
+          "سيلان لعاب وصوت مخنوق",
+          "حويصلات على الراحتين",
+          "إسهال دموي"
         ],
         correctIndex: 0,
         explanation: "Barking cough and stridor are classic.",
@@ -1842,6 +2574,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Hoarse cry",
           "Rash"
         ],
+        optionsAr: [
+          "سعال نباحي",
+          "سيلان اللعاب والجلوس إلى الأمام",
+          "صوت أجش",
+          "طفح"
+        ],
         correctIndex: 1,
         explanation: "Drooling and a muffled voice point to the airway above the larynx.",
         explanationAr: "سيلان اللعاب والصوت المكتوم يشيران إلى مجرى علوي."
@@ -1855,6 +2593,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Cure the infection",
           "Relieve discomfort",
           "Shorten the illness"
+        ],
+        optionsAr: [
+          "المنع من النوبات التشنجية الحرارية",
+          "علاج العدوى",
+          "تخفيف الانزعاج",
+          "تقصير مدة المرض"
         ],
         correctIndex: 2,
         explanation: "Comfort is the goal, not seizure prevention.",
@@ -1870,6 +2614,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Rash",
           "Dehydration"
         ],
+        optionsAr: [
+          "الإمساك",
+          "ارتفاع ضغط الدم",
+          "طفح",
+          "الجفاف"
+        ],
         correctIndex: 3,
         explanation: "Fluid loss leads to dehydration and shock.",
         explanationAr: "فقد السوائل يؤدي للجفاف والصدمة."
@@ -1883,6 +2633,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Fizzy drinks",
           "Fruit juice only",
           "Plain water only"
+        ],
+        optionsAr: [
+          "محلول الإماهة الفموي",
+          "المشروبات الغازية",
+          "عصير الفواكه فقط",
+          "الماء العادي فقط"
         ],
         correctIndex: 0,
         explanation: "Balanced glucose and electrolyte solution is best.",
@@ -1898,6 +2654,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Scarlet fever",
           "Hand foot and mouth"
         ],
+        optionsAr: [
+          "جدري الماء",
+          "الحصبة",
+          "الحمى القرمزية",
+          "يد وفم ولسان"
+        ],
         correctIndex: 1,
         explanation: "They appear before the measles rash.",
         explanationAr: "تظهر قبل طفح الحصبة."
@@ -1911,6 +2673,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Fever reaches 39",
           "All lesions have crusted",
           "Two days of rash"
+        ],
+        optionsAr: [
+          "ظهور البقعة الأولى",
+          "وصول الحرارة إلى 39",
+          "حتى تتقشر كل الآفات",
+          "يومان من الطفح"
         ],
         correctIndex: 2,
         explanation: "Crusted lesions are no longer infectious.",
@@ -1926,6 +2694,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "One vomit",
           "A non-blanching rash"
         ],
+        optionsAr: [
+          "سيلان الأنف",
+          "سعال خفيف",
+          "قيء واحد",
+          "طفح لا يزول بالضغط"
+        ],
         correctIndex: 3,
         explanation: "Non-blanching rash suggests meningococcal disease.",
         explanationAr: "الطفح غير المبيض يوحي بمرض سحائي."
@@ -1939,6 +2713,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Examine the throat with a depressor",
           "Send home with cough syrup",
           "Start antibiotics"
+        ],
+        optionsAr: [
+          "حافظ على الهدوء، أعطِ الأكسجين والديكساميثازون وصعد الحالة",
+          "افحص الحلق بخافض اللسان",
+          "أرسله للمنزل بشراب الكحة",
+          "ابدأ المضادات الحيوية"
         ],
         correctIndex: 0,
         explanation: "Stridor at rest with recession is severe croup needing urgent treatment.",
@@ -1954,6 +2734,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Give oral fluids",
           "Reassure and discharge"
         ],
+        optionsAr: [
+          "استخدم خافض اللسان للنظر",
+          "تجنب فحص الحلق واطلب مساعدة عاجلة للمجرى الهوائي",
+          "أعطِ سوائل فموية",
+          "طمئن واصرف"
+        ],
         correctIndex: 1,
         explanation: "Suspected epiglottitis needs airway protection, not examination.",
         explanationAr: "الاشتباه بلسان المزمار يحتاج حماية المجرى لا فحصاً."
@@ -1967,6 +2753,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Keeping windows closed",
           "Hand hygiene, respiratory etiquette and keeping the child away from unvaccinated contacts",
           "Continuing school attendance"
+        ],
+        optionsAr: [
+          "مشاركة المناشف",
+          "إبقاء النوافذ مغلقة",
+          "نظافة اليدين، آداب الجهاز التنفسي وإبعاد الطفل عن المخالطين غير الملقحين",
+          "متابعة الحضور المدرسي"
         ],
         correctIndex: 2,
         explanation: "Measles spreads by droplets and air, so isolation of susceptible contacts matters.",
@@ -1993,6 +2785,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Speaks in full sentences",
           "Saturation 96 per cent"
         ],
+        optionsAr: [
+          "صدر صامت",
+          "أزيز عالٍ",
+          "يتكلم بجمل كاملة",
+          "التشبع 96 بالمئة"
+        ],
         correctIndex: 0,
         explanation: "Minimal air movement makes the chest silent.",
         explanationAr: "قلة حركة الهواء تجعل الصدر صامتاً."
@@ -2006,6 +2804,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A severe attack",
           "No asthma",
           "Anxiety only"
+        ],
+        optionsAr: [
+          "نوبة خفيفة",
+          "نوبة شديدة",
+          "لا ربو",
+          "قلق فقط"
         ],
         correctIndex: 1,
         explanation: "Word only speech is a sign of severe obstruction.",
@@ -2021,6 +2825,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Inhaler with a valved spacer",
           "Injection"
         ],
+        optionsAr: [
+          "جهاز رذاذ فقط",
+          "شراب فموي",
+          "بخاخ مع محدد صمامات",
+          "حقنة"
+        ],
         correctIndex: 2,
         explanation: "A spacer is as effective as a nebuliser.",
         explanationAr: "الحاجز فعال كالبخاخة."
@@ -2034,6 +2844,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "100 per cent",
           "88 to 92 per cent for all",
           "94 to 98 per cent"
+        ],
+        optionsAr: [
+          "85 إلى 88 بالمئة",
+          "100 بالمئة",
+          "88 إلى 92 بالمئة للجميع",
+          "94 إلى 98 بالمئة"
         ],
         correctIndex: 3,
         explanation: "This corrects hypoxaemia without hyperoxia.",
@@ -2049,6 +2865,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Only in winter",
           "Once a month"
         ],
+        optionsAr: [
+          "كل يوم حتى عندما يكون الطفل بحالة جيدة",
+          "أثناء النوبات فقط",
+          "في الشتاء فقط",
+          "مرة شهرياً"
+        ],
         correctIndex: 0,
         explanation: "Daily anti-inflammatory treatment controls the disease.",
         explanationAr: "العلاج المضاد للالتهاب اليومي يضبط المرض."
@@ -2062,6 +2884,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "About five",
           "Twenty",
           "None"
+        ],
+        optionsAr: [
+          "واحدة",
+          "حوالي خمسة",
+          "عشرون",
+          "لا شيء"
         ],
         correctIndex: 1,
         explanation: "Five breaths allow the dose to reach the airway.",
@@ -2077,6 +2905,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A completely smoke free home and car",
           "Avoiding all exercise"
         ],
+        optionsAr: [
+          "إزالة كل السجاد",
+          "إبقاء النوافذ مغلقة",
+          "منزل وسيارة خاليان تماماً من التدخين",
+          "تجنب كل التمارين"
+        ],
         correctIndex: 2,
         explanation: "Tobacco smoke worsens control and is modifiable.",
         explanationAr: "دخان التبغ يسوء التحكم وقابل للتعديل."
@@ -2090,6 +2924,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "The pharmacy address",
           "Nothing about treatment",
           "What to do as symptoms change and when to get help"
+        ],
+        optionsAr: [
+          "التشخيص فقط",
+          "عنوان الصيدلية",
+          "لا شيء عن العلاج",
+          "ما يجب فعله عند تغير الأعراض ومتى تحصل على المساعدة"
         ],
         correctIndex: 3,
         explanation: "An action plan improves outcomes and safety.",
@@ -2105,6 +2945,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Has the child had a cold this year",
           "Does the child like sport"
         ],
+        optionsAr: [
+          "كم عدد المرات التي استيقظ فيها طفلك بأعراض ليلاً هذا الأسبوع",
+          "ما هو طول الطفل",
+          "هل أصيب الطفل بنزلة برد هذا العام",
+          "هل يحب الطفل الرياضة"
+        ],
         correctIndex: 0,
         explanation: "Night waking is a core control measure.",
         explanationAr: "الاستيقاظ الليلي مقياس أساسي للتحكم."
@@ -2118,6 +2964,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Give oxygen, salbutamol with a spacer, ipratropium and steroids and escalate",
           "Send home",
           "Give antibiotics"
+        ],
+        optionsAr: [
+          "أعطِ سالبوتامول فموي وراقب",
+          "أعطِ الأكسجين، سالبوتامول بمباعد، إبراتروبيوم وستيرويدات وصعد الحالة",
+          "أرسل للمنزل",
+          "أعطِ مضادات حيوية"
         ],
         correctIndex: 1,
         explanation: "This is a severe attack needing combined urgent therapy.",
@@ -2133,6 +2985,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Control is poor and treatment should be reviewed",
           "Nothing important"
         ],
+        optionsAr: [
+          "الربو مضبوط جيداً",
+          "البخاخ معطل",
+          "التحكم ضعيف ويجب مراجعة العلاج",
+          "لا شيء مهم"
+        ],
         correctIndex: 2,
         explanation: "Frequent reliever use signals inadequate control.",
         explanationAr: "الاستخدام المتكرر للموسع يعني تحكماً غير كافٍ."
@@ -2146,6 +3004,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Allow sport only indoors",
           "Stop the preventer before sport",
           "Encourage activity, with pre treatment if advised"
+        ],
+        optionsAr: [
+          "امنع كل الرياضة",
+          "اسمح بالرياضة داخلياً فقط",
+          "أوقف الواقي قبل الرياضة",
+          "شجع النشاط مع علاج مسبق إذا نُصح بذلك"
         ],
         correctIndex: 3,
         explanation: "Children with controlled asthma should be active.",
@@ -2172,6 +3036,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "20 per cent",
           "Over 15 per cent"
         ],
+        optionsAr: [
+          "10 إلى 15 بالمئوية",
+          "أقل من 5 بالمئوية من وزن الجسم",
+          "20 بالمئوية",
+          "أكثر من 15 بالمئوية"
+        ],
         correctIndex: 1,
         explanation: "Classification is by percentage of body weight lost.",
         explanationAr: "التصنيف بنسبة وزن الجسم المفقود."
@@ -2185,6 +3055,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Antidiarrhoeal",
           "Oral rehydration solution",
           "Antibiotic"
+        ],
+        optionsAr: [
+          "بلعة وريدية",
+          "مضاد للإسهال",
+          "محلول الإماهة الفموية",
+          "مضاد حيوي"
         ],
         correctIndex: 2,
         explanation: "Oral rehydration is effective and safe.",
@@ -2200,6 +3076,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "One loose stool",
           "Lethargy with poor perfusion"
         ],
+        optionsAr: [
+          "جفاف الفم فقط",
+          "عطش خفيف",
+          "براز رخو واحد",
+          "خمول مع ضعف التروية"
+        ],
         correctIndex: 3,
         explanation: "Lethargy and poor perfusion mean decompensation.",
         explanationAr: "الخمول وسوء التروية يعنيان تدهوراً."
@@ -2213,6 +3095,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "100 mL every hour",
           "As much as possible at once",
           "Only if thirsty"
+        ],
+        optionsAr: [
+          "5 مل كل 1 إلى 2 دقيقة",
+          "100 مل كل ساعة",
+          "أكبر قدر ممكن دفعة واحدة",
+          "فقط عند العطش"
         ],
         correctIndex: 0,
         explanation: "Small frequent amounts are better tolerated.",
@@ -2228,6 +3116,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "50 mL/kg per stool",
           "No replacement"
         ],
+        optionsAr: [
+          "1 مل/كغم لكل براز",
+          "10 مل/كغم لكل براز رخو",
+          "50 مل/كغم لكل براز",
+          "لا تعويض"
+        ],
         correctIndex: 1,
         explanation: "Stool replacement keeps pace with losses.",
         explanationAr: "تعويض التبرز يواكب الفقد."
@@ -2241,6 +3135,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Glucose 5 per cent 50 mL/kg",
           "Isotonic crystalloid 20 mL/kg",
           "Dextrose 50 per cent"
+        ],
+        optionsAr: [
+          "ملح منخفض التوتر 10 مل/كغم",
+          "غلوكوز 5 بالمئوية 50 مل/كغم",
+          "بلورة متجونة التوتر 20 مل/كغم",
+          "دكستروز 50 بالمئوية"
         ],
         correctIndex: 2,
         explanation: "Isotonic fluid at twenty millilitres per kilogram is standard.",
@@ -2256,6 +3156,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "It reduces fever",
           "It prolongs diarrhoea and delays recovery"
         ],
+        optionsAr: [
+          "لأنه يشفي العدوى",
+          "لأنه يمنع الجفاف",
+          "لأنه يخفض الحمى",
+          "لأنه يطيل أمد الإسهال ويؤخر التعافي"
+        ],
         correctIndex: 3,
         explanation: "Early refeeding shortens the illness.",
         explanationAr: "إعادة التغذية المبكرة تقصر المرض."
@@ -2269,6 +3175,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Vitamin C",
           "Iron",
           "Calcium"
+        ],
+        optionsAr: [
+          "الزنك",
+          "فيتامين C",
+          "الحديد",
+          "الكالسيوم"
         ],
         correctIndex: 0,
         explanation: "Zinc reduces duration and severity.",
@@ -2284,6 +3196,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Increased urine output",
           "Dry mouth improving"
         ],
+        optionsAr: [
+          "انخفاض معدل ضربات القلب",
+          "ارتفاع معدل التنفس ووذمة جديدة",
+          "زيادة إخراج البول",
+          "تحسن جفاف الفم"
+        ],
         correctIndex: 1,
         explanation: "Overload shows as respiratory distress and oedema.",
         explanationAr: "الحمل الزائد يظهر كضيق تنفس ووذمة."
@@ -2297,6 +3215,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "500 mL of half strength saline",
           "200 mL of sodium chloride 0.9 per cent",
           "20 mL of dextrose"
+        ],
+        optionsAr: [
+          "100 مل من غلوكوز 5 بالمئوية",
+          "500 مل من محلول ملحي بنصف القوة",
+          "200 مل من كلوريد الصوديوم 0.9 بالمئوية",
+          "20 مل من دكستروز"
         ],
         correctIndex: 2,
         explanation: "Twenty millilitres per kilogram gives two hundred millilitres.",
@@ -2312,6 +3236,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Give an antidiarrhoeal",
           "Assess for shock and start urgent rehydration"
         ],
+        optionsAr: [
+          "الإرسال للمنزل بمحلول فمووي فقط",
+          "النصح بالعصير",
+          "إعطاء مضاد للإسهال",
+          "التقييم بحثاً عن صدمة وبدء الإماهة العاجلة"
+        ],
         correctIndex: 3,
         explanation: "These signs suggest severe dehydration needing urgent treatment.",
         explanationAr: "هذه العلامات توحي بجفاف شديد يحتاج علاجاً عاجلاً."
@@ -2325,6 +3255,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "It is better than commercial solution",
           "Any amount of sugar is fine",
           "It can replace medical assessment"
+        ],
+        optionsAr: [
+          "هو ملاذ أخير ويجب أن يتبع وصفة دقيقة",
+          "أفضل من المحلول التجاري",
+          "أي كمية من السكر جيدة",
+          "يمكن أن يحل محل التقييم الطبي"
         ],
         correctIndex: 0,
         explanation: "Inaccurate home recipes cause electrolyte errors.",
@@ -2351,6 +3287,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Left to right",
           "Bidirectional only"
         ],
+        optionsAr: [
+          "من اليمين لليسار",
+          "لا يوجد تحويل",
+          "من اليسار لليمين",
+          "ثنائي الاتجاه فقط"
+        ],
         correctIndex: 2,
         explanation: "Oxygenated blood recirculates to the lungs.",
         explanationAr: "الدم المؤكسج يعود إلى الرئتين."
@@ -2364,6 +3306,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Mild pulmonary stenosis",
           "Patent foramen ovale",
           "Transposition of the great arteries"
+        ],
+        optionsAr: [
+          "عيب صغير في الحاجز الأذيني",
+          "تضيق رئوي خفيف",
+          "ثقبة بيضوية سالكة",
+          "تبادل الأوعية الكبرى"
         ],
         correctIndex: 3,
         explanation: "Parallel circulations need a duct to mix blood.",
@@ -2379,6 +3327,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Indicates normal development",
           "Means heart failure"
         ],
+        optionsAr: [
+          "يزيد المقاومة الجهازية ويحسن الأكسجة",
+          "يزيد الزرقة سوءاً",
+          "يدل على نمو طبيعي",
+          "يعني فشل القلب"
+        ],
         correctIndex: 0,
         explanation: "Squatting reduces the right to left shunt.",
         explanationAr: "القرفصاء تقلل التحويل من اليمين إلى اليسار."
@@ -2392,6 +3346,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Poor feeding and poor weight gain",
           "Clubbing at birth",
           "Absent pulses in the legs"
+        ],
+        optionsAr: [
+          "زرقة عميقة في الراحة",
+          "سوء الرضاعة وضعف زيادة الوزن",
+          "تعجر الأصابع عند الولادة",
+          "غياب النبض في الساقين"
         ],
         correctIndex: 1,
         explanation: "Pulmonary overcirculation causes feeding difficulty and poor growth.",
@@ -2407,6 +3367,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Knee to chest position with oxygen",
           "Give antibiotics"
         ],
+        optionsAr: [
+          "بلعة سوائل سريعة",
+          "الاستلقاء ومراقبة",
+          "وضعية الركبة للصدر مع الأكسجين",
+          "إعطاء مضادات حيوية"
+        ],
         correctIndex: 2,
         explanation: "Positioning and oxygen reduce the shunt.",
         explanationAr: "الوضعية والأكسجين يقللان التحويل."
@@ -2420,6 +3386,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "ECG only",
           "Blood culture",
           "Pre and post ductal pulse oximetry"
+        ],
+        optionsAr: [
+          "صورة الصدر بالأشعة السينية",
+          "تخطيط القلب فقط",
+          "زرع الدم",
+          "قياس التأكسج النبضي قبل وبعد القناة"
         ],
         correctIndex: 3,
         explanation: "Saturation difference detects critical defects.",
@@ -2435,6 +3407,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Lower blood pressure",
           "Treat infection"
         ],
+        optionsAr: [
+          "إبقاء القناة الشريانية مفتوحة",
+          "إغلاق القناة",
+          "خفض ضغط الدم",
+          "علاج العدوى"
+        ],
         correctIndex: 0,
         explanation: "Duct patency maintains pulmonary blood flow.",
         explanationAr: "سالكة القناة تحفظ التدفق الرئوي."
@@ -2448,6 +3426,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Higher pressure in the arms than the legs",
           "Low pressure in the arms only",
           "High pressure in the legs"
+        ],
+        optionsAr: [
+          "ضغوط متساوية في الذراعين والساقين",
+          "ضغط أعلى في الذراعين مقارنة بالساقين",
+          "ضغط منخفض في الذراعين فقط",
+          "ضغط مرتفع في الساقين"
         ],
         correctIndex: 1,
         explanation: "Coarctation obstructs flow to the lower body.",
@@ -2463,6 +3447,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "The highest risk lesions only",
           "No one ever"
         ],
+        optionsAr: [
+          "جميع الأطفال الذين يعانون من لغط",
+          "جميع العيوب الخلقية",
+          "الآفات الأكثر خطورة فقط",
+          "لا أحد أبداً"
+        ],
         correctIndex: 2,
         explanation: "Guidance restricts prophylaxis to high risk groups.",
         explanationAr: "الإرشاد يقصر الوقاية على مجموعات عالية الخطورة."
@@ -2476,6 +3466,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Reassure and review in 3 months",
           "Give antibiotics",
           "Assess for heart failure and support feeding and treatment"
+        ],
+        optionsAr: [
+          "زيادة كمية الرضاعة فقط",
+          "الطمأنة والمراجعة خلال 3 أشهر",
+          "إعطاء مضادات حيوية",
+          "التقييم بحثاً عن فشل القلب ودعم الرضاعة والعلاج"
         ],
         correctIndex: 3,
         explanation: "Signs of heart failure with poor growth need prompt management.",
@@ -2491,6 +3487,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Recovery",
           "Sepsis only"
         ],
+        optionsAr: [
+          "نوبة فرط زرقة تحتاج علاجاً عاجلاً",
+          "متغير طبيعي",
+          "تعافي",
+          "انتان فقط"
+        ],
         correctIndex: 0,
         explanation: "Falling murmur with deep cyanosis marks a spell.",
         explanationAr: "خبوض اللغط مع زرقة عميقة يعني نوبة."
@@ -2504,6 +3506,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Small frequent feeds and daily weight monitoring",
           "Stop diuretics when breathing improves",
           "Avoid all immunisations"
+        ],
+        optionsAr: [
+          "رضعات كبيرة مرة واحدة يومياً",
+          "رضعات صغيرة متكررة ومراقبة الوزن يومياً",
+          "إيقاف مدرات البول عند تحسن التنفس",
+          "تجنب جميع التطعيمات"
         ],
         correctIndex: 1,
         explanation: "Feeding strategy and weight trend detect deterioration early.",
@@ -2530,6 +3538,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Viral infection of the liver",
           "Autoimmune destruction of beta cells"
         ],
+        optionsAr: [
+          "مقاومة الأنسولين فقط",
+          "الإفراط في تناول السكر",
+          "عدوى فيروسية للكبد",
+          "التدمير المناعي الذاتي خلايا بيتا"
+        ],
         correctIndex: 3,
         explanation: "Absolute insulin deficiency requires insulin therapy.",
         explanationAr: "نقص الأنسولين المطلق يستلزم الأنسولين."
@@ -2543,6 +3557,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Mild thirst only",
           "Weight gain",
           "Bradycardia"
+        ],
+        optionsAr: [
+          "قيء وألم بطني وتفسس عميق",
+          "عطش خفيف فقط",
+          "زيادة الوزن",
+          "بطء القلب"
         ],
         correctIndex: 0,
         explanation: "Kussmaul breathing with vomiting marks DKA.",
@@ -2558,6 +3578,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "11.1 mmol/L",
           "2.0 mmol/L only"
         ],
+        optionsAr: [
+          "7 ميمول/لتر",
+          "3.9 ميمول/لتر",
+          "11.1 ميمول/لتر",
+          "2.0 ميمول/لتر فقط"
+        ],
         correctIndex: 1,
         explanation: "Below 3.9 mmol/L needs treatment.",
         explanationAr: "تحت 3.9 يحتاج علاجاً."
@@ -2571,6 +3597,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Insulin",
           "15 g of fast acting carbohydrate",
           "Water only"
+        ],
+        optionsAr: [
+          "لوح شوكولاتة",
+          "أنسولين",
+          "15 غ من الكربوهيدرات سريعة المفعول",
+          "ماء فقط"
         ],
         correctIndex: 2,
         explanation: "Fast glucose is absorbed quickest.",
@@ -2586,6 +3618,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "5 minutes",
           "15 minutes"
         ],
+        optionsAr: [
+          "ساعة واحدة",
+          "4 ساعات",
+          "5 دقائق",
+          "15 دقيقة"
+        ],
         correctIndex: 3,
         explanation: "Fifteen minutes is the standard recheck.",
         explanationAr: "خمس عشرة دقيقة هي إعادة الفحص المعيارية."
@@ -2599,6 +3637,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Oral glucose",
           "Insulin",
           "Juice by mouth"
+        ],
+        optionsAr: [
+          "الجلوكاجون والمساعدة الطارئة",
+          "جلوكوز فموي",
+          "أنسولين",
+          "عصير عن طريق الفم"
         ],
         correctIndex: 0,
         explanation: "Oral fluids risk aspiration when unconscious.",
@@ -2614,6 +3658,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Doubled blindly",
           "Given only if eating"
         ],
+        optionsAr: [
+          "التوقف تماماً",
+          "المتابعة مع فحوصات الجلوكوز والكيتون",
+          "المضاعفة بشكل أعمى",
+          "الإعطاء فقط عند الأكل"
+        ],
         correctIndex: 1,
         explanation: "Insulin is still needed and omission causes DKA.",
         explanationAr: "الأنسولين ما زال لازماً وإيقافه يسبب الحماض."
@@ -2627,6 +3677,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Share the pen with a sibling",
           "Rotate sites within the same region",
           "Reuse needles for a week"
+        ],
+        optionsAr: [
+          "حقن نفس المكان يومياً",
+          "مشاركة القلم مع شقيق",
+          "تدوير المواقع ضمن نفس المنطقة",
+          "إعادة استخدام الإبر لمدة أسبوع"
         ],
         correctIndex: 2,
         explanation: "Rotation prevents lipohypertrophy.",
@@ -2642,6 +3698,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "No target",
           "Below 7 per cent"
         ],
+        optionsAr: [
+          "أقل من 10 بالمئوية",
+          "أقل من 4 بالمئوية",
+          "لا يوجد هدف",
+          "أقل من 7 بالمئوية"
+        ],
         correctIndex: 3,
         explanation: "Below seven per cent balances control and hypoglycaemia.",
         explanationAr: "تحت سبعة يوازن التحكم ونقص السكر."
@@ -2655,6 +3717,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Give oral fluids at home",
           "Stop insulin",
           "Give a large snack"
+        ],
+        optionsAr: [
+          "العلاج كحماض كيتوني وشيك والتصعيد للسوائل والأنسولين",
+          "إعطاء سوائل فموية في المنزل",
+          "إيقاف الأنسولين",
+          "إعطاء وجبة خفيفة كبيرة"
         ],
         correctIndex: 0,
         explanation: "Vomiting with high ketones needs urgent hospital management.",
@@ -2670,6 +3738,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Insulin stored in a locked office only",
           "No meal timing"
         ],
+        optionsAr: [
+          "عدم وجود نشاط بدني",
+          "الوصول إلى الكربوهيدرات السريعة والجلوكاجون مع طاقم مدرب",
+          "تخزين الأنسولين في مكتب مقفل فقط",
+          "عدم توقيت الوجبات"
+        ],
         correctIndex: 1,
         explanation: "Prompt hypoglycaemia treatment saves lives at school.",
         explanationAr: "العلاج الفوري لنقص السكر ينقذ الحياة في المدرسة."
@@ -2683,6 +3757,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Giving more sugar at night",
           "The dawn phenomenon and review basal insulin",
           "Ignoring the pattern"
+        ],
+        optionsAr: [
+          "إيقاف كل الأنسولين",
+          "إعطاء المزيد من السكر ليلاً",
+          "ظاهرة الفجر ومراجعة الأنسولين القاعدي",
+          "تجاهل النمط"
         ],
         correctIndex: 2,
         explanation: "Early morning growth hormone rise raises glucose.",
@@ -2709,6 +3789,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Exactly 20 minutes",
           "Several hours"
         ],
+        optionsAr: [
+          "أقل من 15 دقيقة",
+          "أكثر من 30 دقيقة",
+          "20 دقيقة بالضبط",
+          "عدة ساعات"
+        ],
         correctIndex: 0,
         explanation: "Duration under fifteen minutes defines a simple seizure.",
         explanationAr: "المدة تحت خمس عشرة دقيقة تحدد البسيط."
@@ -2722,6 +3808,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "6 months to 5 years",
           "6 to 12 years",
           "Any age"
+        ],
+        optionsAr: [
+          "من الولادة إلى شهرين",
+          "6 أشهر إلى 5 سنوات",
+          "6 إلى 12 سنة",
+          "أي عمر"
         ],
         correctIndex: 1,
         explanation: "Outside this range other causes must be sought.",
@@ -2737,6 +3829,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Protect the child from injury and time the seizure",
           "Give oral fluids"
         ],
+        optionsAr: [
+          "وضع ملعقة في الفم",
+          "تقييد الأطراف",
+          "حماية الطفل من الإصابة وتوقيت التشنج",
+          "إعطاء سوائل فموية"
+        ],
         correctIndex: 2,
         explanation: "Safety and timing are the priorities.",
         explanationAr: "السلامة والتوقيت هما الأولوية."
@@ -2750,6 +3848,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Give food",
           "Leave the child supine",
           "Place the child in the recovery position"
+        ],
+        optionsAr: [
+          "إجلاس الطفل فوراً",
+          "إعطاء طعام",
+          "ترك الطفل مستلقياً على ظهره",
+          "وضع الطفل في وضعية الإفاقة"
         ],
         correctIndex: 3,
         explanation: "The recovery position protects the airway.",
@@ -2765,6 +3869,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Shorter than 2 minutes",
           "Afebrile"
         ],
+        optionsAr: [
+          "بؤري أو أطول من 15 دقيقة",
+          "معمم دائماً",
+          "أقصر من دقيقتين",
+          "غير مصحوب بحمى"
+        ],
         correctIndex: 0,
         explanation: "Focal features or prolonged duration define complexity.",
         explanationAr: "المصلية أو المدة المطولة تحدد التعقيد."
@@ -2778,6 +3888,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Relieve discomfort but do not prevent seizures",
           "Must be given round the clock",
           "Are contraindicated"
+        ],
+        optionsAr: [
+          "تمنع كل النوبات المتكررة",
+          "تخفف الانزعاج لكنها لا تمنع التشنجات",
+          "يجب أن تُعطى على مدار الساعة",
+          "مضادة للاستطباب"
         ],
         correctIndex: 1,
         explanation: "Fever control does not prevent febrile seizures.",
@@ -2793,6 +3909,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "None",
           "Head CT"
         ],
+        optionsAr: [
+          "بزل قطني",
+          "تخطيط أمواج الدماغ",
+          "لا شيء",
+          "تصوير الرأس المقطعي"
+        ],
         correctIndex: 2,
         explanation: "A well child with a clear source needs no routine tests.",
         explanationAr: "الطفل الجيد بمصدر واضح لا يحتاج فحوصاً."
@@ -2806,6 +3928,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "None",
           "Nine in ten",
           "One third"
+        ],
+        optionsAr: [
+          "تقريباً كلهم",
+          "لا أحد",
+          "تسعة من كل عشرة",
+          "ثلث الأطفال"
         ],
         correctIndex: 3,
         explanation: "Roughly one in three recurs.",
@@ -2821,6 +3949,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "If the fever is 38.2",
           "If the child sleeps after"
         ],
+        optionsAr: [
+          "إذا استمر التشنج أكثر من 5 دقائق",
+          "إذا كان الطفل يعاني من سيلان الأنف",
+          "إذا كانت الحرارة 38.2",
+          "إذا نام الطفل بعد ذلك"
+        ],
         correctIndex: 0,
         explanation: "Five minutes is the threshold for emergency help.",
         explanationAr: "خمس دقائق حد طلب المساعدة الطارئة."
@@ -2834,6 +3968,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Urgent assessment for possible CNS infection",
           "Home observation only",
           "Start anticonvulsants"
+        ],
+        optionsAr: [
+          "الخروج دون مراجعة",
+          "تقييم عاجل لاحتمال عدوى الجهاز العصبي المركزي",
+          "مراقبة منزلية فقط",
+          "بدء مضادات الاختلاج"
         ],
         correctIndex: 1,
         explanation: "Infants under 12 months need careful assessment.",
@@ -2849,6 +3989,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A simple febrile seizure does not cause brain damage",
           "It requires lifelong medication"
         ],
+        optionsAr: [
+          "يسبب تلفاً دائماً",
+          "يسبب الصرع لدى معظم الأطفال",
+          "التشنج الحراري البسيط لا يسبب تلفاً للدماغ",
+          "يتطلب أدوية مدى الحياة"
+        ],
         correctIndex: 2,
         explanation: "Accurate reassurance reduces parental distress.",
         explanationAr: "الطمأنة الدقيقة تقلل ضيق الوالدين."
@@ -2862,6 +4008,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "The child wants water",
           "The fever is 38.5",
           "The child remains drowsy and does not return to normal"
+        ],
+        optionsAr: [
+          "يبكي الطفل",
+          "يريد الطفل ماء",
+          "الحرارة 38.5",
+          "يبقى الطفل نعساً ولا يعود لحالته الطبيعية"
         ],
         correctIndex: 3,
         explanation: "Failure to return to baseline suggests another cause.",
@@ -2888,6 +4040,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A blood test",
           "Pupil size only"
         ],
+        optionsAr: [
+          "ضغط الدم ومعدل ضربات القلب فقط",
+          "الوجه، الساقين، النشاط، البكاء، وقابلية التهدئة",
+          "تحليل دم",
+          "حجم البؤبؤ فقط"
+        ],
         correctIndex: 1,
         explanation: "FLACC is a five item behavioural scale.",
         explanationAr: "FLACC مقياس سلوكي من خمسة بنود."
@@ -2901,6 +4059,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "The nurse's impression",
           "The child's own report",
           "The parent's guess"
+        ],
+        optionsAr: [
+          "معدل ضربات القلب",
+          "انطباع الممرضة",
+          "تقرير الطفل الذاتي",
+          "تخمين الوالدين"
         ],
         correctIndex: 2,
         explanation: "Pain is subjective and self report is most valid.",
@@ -2916,6 +4080,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "18 years",
           "8 years"
         ],
+        optionsAr: [
+          "سنتان",
+          "6 أشهر",
+          "18 سنة",
+          "8 سنوات"
+        ],
         correctIndex: 3,
         explanation: "Abstract number scales need cognitive maturity.",
         explanationAr: "المقاييس الرقمية تحتاج نضجاً معرفياً."
@@ -2929,6 +4099,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Wong-Baker FACES",
           "Numeric rating",
           "Visual analogue"
+        ],
+        optionsAr: [
+          "PIPP أو NIPS",
+          "مقياس وجوه Wong-Baker",
+          "المقياس الرقمي",
+          "المقياس التناظري البصري"
         ],
         correctIndex: 0,
         explanation: "Neonatal scales use behavioural and physiological items.",
@@ -2944,6 +4120,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "He is asleep",
           "Pain is impossible"
         ],
+        optionsAr: [
+          "هو مرتاح",
+          "قد يكون ما زال يعاني من الألم ويحتاج إلى تقييم",
+          "هو نائم",
+          "الألم مستحيل"
+        ],
         correctIndex: 1,
         explanation: "Withdrawal can be a pain behaviour.",
         explanationAr: "الانسحاب قد يكون سلوك ألم."
@@ -2957,6 +4139,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Hypothermia",
           "Tachycardia",
           "Weight gain"
+        ],
+        optionsAr: [
+          "بطء القلب في الراحة",
+          "انخفاض حرارة الجسم",
+          "تسرع القلب",
+          "زيادة الوزن"
         ],
         correctIndex: 2,
         explanation: "Heart rate rises with acute pain but for many reasons.",
@@ -2972,6 +4160,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Never",
           "After every intervention"
         ],
+        optionsAr: [
+          "مرة في اليوم",
+          "فقط إذا اشتكى الطفل",
+          "أبداً",
+          "بعد كل تدخل"
+        ],
         correctIndex: 3,
         explanation: "Reassessment proves the intervention worked.",
         explanationAr: "إعادة التقييم تثبت نجاح التدخل."
@@ -2985,6 +4179,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "It should be ignored",
           "It replaces the child's report always",
           "It is unreliable in all cases"
+        ],
+        optionsAr: [
+          "إنه مصدر ثانوي قوي، خاصة للأطفال غير القادرين على الكلام",
+          "يجب تجاهله",
+          "يحل محل تقرير الطفل دائماً",
+          "غير موثوق به في جميع الحالات"
         ],
         correctIndex: 0,
         explanation: "Parents know their child's baseline behaviour.",
@@ -3000,6 +4200,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Children prefer new tools",
           "It is more accurate"
         ],
+        optionsAr: [
+          "يستغرق وقتاً أطول",
+          "لا يمكن مقارنة الدرجات بمرور الوقت",
+          "يفضل الأطفال الأدوات الجديدة",
+          "إنه أكثر دقة"
+        ],
         correctIndex: 1,
         explanation: "Consistency allows trend comparison.",
         explanationAr: "الاتساق يتيح مقارنة الاتجاه."
@@ -3013,6 +4219,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "No explanation",
           "An honest simple explanation with play and a choice of comfort position",
           "Restraining without words"
+        ],
+        optionsAr: [
+          "إخبار الطفل أنه لن يؤلم على الإطلاق",
+          "بدون شرح",
+          "شرح بسيط وصادق مع اللعب واختيار وضعية مريحة",
+          "التثبيت بالقوة بدون كلام"
         ],
         correctIndex: 2,
         explanation: "Honesty and play reduce fear and build trust.",
@@ -3028,6 +4240,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Assume the score is wrong",
           "Escalate for a review of analgesia"
         ],
+        optionsAr: [
+          "التوثيق وترك الأمر",
+          "تكرار نفس الجرعة كل ساعة",
+          "افتراض أن الدرجة خاطئة",
+          "التصعيد لمراجعة المسكن"
+        ],
         correctIndex: 3,
         explanation: "Persisting high scores need a treatment review.",
         explanationAr: "الدرجات العالية المستمرة تحتاج مراجعة العلاج."
@@ -3041,6 +4259,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Assessing pain only when the child cries",
           "Using vital signs alone",
           "Recording a single score per admission"
+        ],
+        optionsAr: [
+          "أداة موثقة، الدرجة، التدخل، وإعادة التقييم لكل طفل",
+          "تقييم الألم فقط عندما يبكي الطفل",
+          "استخدام العلامات الحيوية وحدها",
+          "تسجيل درجة واحدة لكل دخول"
         ],
         correctIndex: 0,
         explanation: "Structured assessment and reassessment drive treatment.",
@@ -3067,6 +4291,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Combining drugs and non-drug measures",
           "Avoiding all drugs"
         ],
+        optionsAr: [
+          "استخدام دواء واحد بأقصى جرعة",
+          "استخدام الأفيونات فقط",
+          "الجمع بين الأدوية والتدابير غير الدوائية",
+          "تجنب جميع الأدوية"
+        ],
         correctIndex: 2,
         explanation: "Several mechanisms allow lower doses and fewer side effects.",
         explanationAr: "آليات متعددة تسمح بجرعات أقل وآثار أقل."
@@ -3080,6 +4310,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Deafness",
           "Anaemia",
           "Reye syndrome"
+        ],
+        optionsAr: [
+          "الفشل الكلوي",
+          "الصمم",
+          "فقر الدم",
+          "متلازمة راي"
         ],
         correctIndex: 3,
         explanation: "Aspirin is linked to Reye syndrome.",
@@ -3095,6 +4331,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Atropine",
           "Glucagon"
         ],
+        optionsAr: [
+          "نالوكسون",
+          "فلومازينيل",
+          "أتروبين",
+          "غلوكاغون"
+        ],
         correctIndex: 0,
         explanation: "Naloxone reverses opioid respiratory depression.",
         explanationAr: "النالوكسون يعكس تثبيط التنفس الأفيوني."
@@ -3108,6 +4350,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "10 to 15 mg/kg every 4 to 6 hours",
           "1 mg/kg daily",
           "100 mg/kg once"
+        ],
+        optionsAr: [
+          "50 ملغ/كغ كل ساعتين",
+          "10 إلى 15 ملغ/كغ كل 4 إلى 6 ساعات",
+          "1 ملغ/كغ يومياً",
+          "100 ملغ/كغ مرة واحدة"
         ],
         correctIndex: 1,
         explanation: "Ten to fifteen milligrams per kilogram is standard.",
@@ -3123,6 +4371,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Dehydration and renal impairment",
           "Post operative pain"
         ],
+        optionsAr: [
+          "الحمى الخفيفة",
+          "طفل سليم في سن المشي",
+          "الجفاف والقصور الكلوي",
+          "الألم بعد الجراحة"
+        ],
         correctIndex: 2,
         explanation: "NSAIDs risk renal injury when perfusion is poor.",
         explanationAr: "مضادات الالتهاب تخاطر بالكلية عند سوء التروية."
@@ -3136,6 +4390,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Naloxone",
           "Opioid infusion",
           "Swaddling and sucrose"
+        ],
+        optionsAr: [
+          "أسبرين",
+          "نالوكسون",
+          "تسريب أفيوني",
+          "التطمير والسكروز"
         ],
         correctIndex: 3,
         explanation: "Comfort measures reduce distress in infants.",
@@ -3151,6 +4411,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Urine colour only",
           "Weight"
         ],
+        optionsAr: [
+          "درجة التهدئة ومعدل التنفس",
+          "سكر الدم فقط",
+          "لون البول فقط",
+          "الوزن"
+        ],
         correctIndex: 0,
         explanation: "Respiratory depression is the main risk.",
         explanationAr: "تثبيط التنفس هو الخطر الأساسي."
@@ -3164,6 +4430,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Constipation",
           "Tooth decay",
           "Weight loss"
+        ],
+        optionsAr: [
+          "تساقط الشعر",
+          "الإمساك",
+          "تسوس الأسنان",
+          "فقدان الوزن"
         ],
         correctIndex: 1,
         explanation: "Bowel care should start with the opioid.",
@@ -3179,6 +4451,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Before needle procedures",
           "Instead of analgesia for surgery"
         ],
+        optionsAr: [
+          "بعد الإجراء",
+          "للبالغين فقط",
+          "قبل إجراءات الإبرة",
+          "بدلاً من المسكنات للجراحة"
+        ],
         correctIndex: 2,
         explanation: "It reduces needle pain when applied in advance.",
         explanationAr: "يقلل ألم الإبرة عند وضعه مسبقاً."
@@ -3192,6 +4470,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Document and recheck in an hour",
           "Give paracetamol",
           "Stop the opioid, support airway and breathing and give naloxone"
+        ],
+        optionsAr: [
+          "إعطاء جرعة أخرى",
+          "التوثيق وإعادة الفحص خلال ساعة",
+          "إعطاء باراسيتامول",
+          "إيقاف الأفيون، دعم مجرى الهواء والتنفس، وإعطاء النالوكسون"
         ],
         correctIndex: 3,
         explanation: "This is opioid induced respiratory depression.",
@@ -3207,6 +4491,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "No analgesia until pain is severe",
           "Non-drug measures only"
         ],
+        optionsAr: [
+          "باراسيتامول وإيبوبروفين بجدول زمني مع أفيون للألم الاختراقي",
+          "أفيون فقط عندما يصرخ الطفل",
+          "بدون مسكنات حتى يصبح الألم شديداً",
+          "تدابير غير دوائية فقط"
+        ],
         correctIndex: 0,
         explanation: "Scheduled multimodal cover with rescue doses works best.",
         explanationAr: "التغطية المجدولة المتعددة مع جرعات إنقاذ أفضل."
@@ -3220,6 +4510,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Gradual weaning to prevent withdrawal",
           "Doubling the dose",
           "No monitoring"
+        ],
+        optionsAr: [
+          "الإيقاف المفاجئ",
+          "الفطام التدريجي لمنع الانسحاب",
+          "مضاعفة الجرعة",
+          "بدون مراقبة"
         ],
         correctIndex: 1,
         explanation: "Abrupt cessation causes withdrawal symptoms.",
@@ -3246,6 +4542,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "An obstacle to routine",
           "A partner in care and decisions"
         ],
+        optionsAr: [
+          "زائر يجب جدولته",
+          "مصدر عدوى",
+          "عائق أمام الروتين",
+          "شريك في الرعاية والقرارات"
+        ],
         correctIndex: 3,
         explanation: "Partnership is the core principle.",
         explanationAr: "الشراكة هي المبدأ الأساسي."
@@ -3259,6 +4561,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Birth and 2 months",
           "8 and 12 years",
           "Adolescence"
+        ],
+        optionsAr: [
+          "بين 6 أشهر و4 سنوات",
+          "بين الولادة وشهرين",
+          "بين 8 و12 سنة",
+          "سن المراهقة"
         ],
         correctIndex: 0,
         explanation: "Young children cannot understand time or reason.",
@@ -3274,6 +4582,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Reduce cost",
           "Avoid all procedures"
         ],
+        optionsAr: [
+          "تسريع الخروج فقط",
+          "تقليل الضيق الجسدي والنفسي",
+          "تقليل التكلفة",
+          "تجنب جميع الإجراءات"
+        ],
         correctIndex: 1,
         explanation: "It minimises the trauma of care itself.",
         explanationAr: "تقلل صدمة الرعاية نفسها."
@@ -3287,6 +4601,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Sending parents home to rest",
           "Rooming in and open parental presence",
           "Moving the child between wards"
+        ],
+        optionsAr: [
+          "ساعات زيارة مقيدة",
+          "إرسال الوالدين للمنزل للراحة",
+          "المكوث في المستشفى والحضور المفتوح للوالدين",
+          "نقل الطفل بين الأقسام"
         ],
         correctIndex: 2,
         explanation: "Keeping the carer present protects the child.",
@@ -3302,6 +4622,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Choosing to go home",
           "Choosing which arm for the cannula"
         ],
+        optionsAr: [
+          "تحديد جرعة الدواء",
+          "رفض الإجراء",
+          "اختيار العودة للمنزل",
+          "اختيار أي ذراع للكانولا"
+        ],
         correctIndex: 3,
         explanation: "Small real choices reduce helplessness.",
         explanationAr: "الخيارات الصغيرة الحقيقية تقلل العجز."
@@ -3315,6 +4641,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "An older sibling",
           "Another patient",
           "A cleaner who speaks the language"
+        ],
+        optionsAr: [
+          "مترجم مدرب، وليس الطفل",
+          "أخ أكبر سناً",
+          "مريض آخر",
+          "عامل نظافة يتحدث اللغة"
         ],
         correctIndex: 0,
         explanation: "Children must not carry adult information.",
@@ -3330,6 +4662,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "No information",
           "Punishment for regression"
         ],
+        optionsAr: [
+          "إبعادهم تماماً",
+          "الشرح بلغتهم ومنحهم دوراً",
+          "بدون معلومات",
+          "العقاب على التراجع السلوكي"
+        ],
         correctIndex: 1,
         explanation: "Involvement reduces fear and jealousy.",
         explanationAr: "الإشراك يقلل الخوف والغيرة."
@@ -3343,6 +4681,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "After discharge",
           "On admission",
           "Only if the family asks"
+        ],
+        optionsAr: [
+          "في اليوم الأخير",
+          "بعد الخروج",
+          "عند الدخول",
+          "فقط إذا طلبت الأسرة"
         ],
         correctIndex: 2,
         explanation: "Early planning prevents readmission.",
@@ -3358,6 +4702,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Pay the bill",
           "Explain or show the care in their own words"
         ],
+        optionsAr: [
+          "التوقيع على استمارة",
+          "تكرار قواعد القسم",
+          "دفع الفاتورة",
+          "شرح أو إظهار الرعاية بكلماتهم الخاصة"
+        ],
         correctIndex: 3,
         explanation: "Teach-back confirms real understanding.",
         explanationAr: "الشرح العكسي يؤكد الفهم الحقيقي."
@@ -3371,6 +4721,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Tell them to find a way",
           "Cancel follow up",
           "Ignore the concern"
+        ],
+        optionsAr: [
+          "السؤال عما يمكن أن يساعد وإشراك الخدمة الاجتماعية أو مجتمع الخدمات",
+          "إخباره بأن يجد طريقة",
+          "إلغاء المتابعة",
+          "تجاهل القلق"
         ],
         correctIndex: 0,
         explanation: "Practical barriers need practical solutions.",
@@ -3386,6 +4742,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Avoid all visitors",
           "Stop all naps"
         ],
+        optionsAr: [
+          "إبقاء الطفل في السرير طوال اليوم",
+          "الحفاظ على الروتين، إحضار الألعاب المألوفة وتوفير اللعب",
+          "منع جميع الزوار",
+          "إيقاف جميع قيلولات النوم"
+        ],
         correctIndex: 1,
         explanation: "Play and routine protect development during admission.",
         explanationAr: "اللعب والروتين يحميان التطور خلال الدخول."
@@ -3399,6 +4761,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Report the family",
           "Ask about the need and negotiate a safe plan",
           "Ignore the family"
+        ],
+        optionsAr: [
+          "رفض جميع الطلبات",
+          "التبليغ عن الأسرة",
+          "السؤال عن الحاجة التفاوض على خطة آمنة",
+          "تجاهل الأسرة"
         ],
         correctIndex: 2,
         explanation: "Negotiation respects culture while keeping safety.",
@@ -3425,6 +4793,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Fabricated illness",
           "Poisoning"
         ],
+        optionsAr: [
+          "الإهمال",
+          "الاعتداء الجنسي",
+          "المرض المفتعل",
+          "التسمم"
+        ],
         correctIndex: 0,
         explanation: "Neglect accounts for most cases.",
         explanationAr: "الإهمال يمثل معظم الحالات."
@@ -3438,6 +4812,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Treated as suspicious and referred",
           "Attributed to play",
           "Covered up"
+        ],
+        optionsAr: [
+          "تجاهلها كأمر طبيعي",
+          "التعامل معها كأمر مشبوه وتحويلها",
+          "نسبها إلى اللعب",
+          "إخفاؤها"
         ],
         correctIndex: 1,
         explanation: "A non-mobile infant cannot bruise accidentally.",
@@ -3453,6 +4833,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A reasonable concern, not proof",
           "A police report first"
         ],
+        optionsAr: [
+          "إثبات الإيذاء",
+          "موافقة الوالدين",
+          "قلق معقول، وليس إثباتاً",
+          "تقرير شرطة أولاً"
+        ],
         correctIndex: 2,
         explanation: "Referral is based on concern, not proof.",
         explanationAr: "الإحالة تقوم على القلق لا الإثبات."
@@ -3466,6 +4852,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A blister from new shoes",
           "A bruise on the shin",
           "A small bruise on a young infant"
+        ],
+        optionsAr: [
+          "ركبة مجروحة لطفل يجري",
+          "بثورة من حذاء جديد",
+          "كدمة على الساق",
+          "كدمة صغيرة على رضيع صغير"
         ],
         correctIndex: 3,
         explanation: "Sentinel injuries precede severe harm.",
@@ -3481,6 +4873,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Promise to keep it secret",
           "Confront the parents"
         ],
+        optionsAr: [
+          "الاستماع بهدوء وتجنب الأسئلة الإيحائية",
+          "السؤال عن الفاعل وما حدث بالضبط",
+          "الوعد بالحفاظ على السرية",
+          "مواجهة الوالدين"
+        ],
         correctIndex: 0,
         explanation: "Leading questions damage evidence and trust.",
         explanationAr: "الأسئلة الموجّهة تتلف الدليل والثقة."
@@ -3494,6 +4892,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Explain gently that you must tell someone who can help",
           "Say nothing to anyone",
           "Ask the child to tell a friend"
+        ],
+        optionsAr: [
+          "الوعد بالسرية",
+          "الشرح بلطف أنه يجب عليك إخبار شخص يمكنه المساعدة",
+          "عدم قول أي شيء لأحد",
+          "طلب إخبار صديق"
         ],
         correctIndex: 1,
         explanation: "Safety overrides secrecy, explained honestly.",
@@ -3509,6 +4913,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Highly suggestive of inflicted injury",
           "A sign of infection"
         ],
+        optionsAr: [
+          "نتيجة طبيعية",
+          "وحمة",
+          "توحي بشدة بوجود إصابة متعمدة",
+          "علامة عدوى"
+        ],
         correctIndex: 2,
         explanation: "Patterned marks indicate an implement.",
         explanationAr: "العلامات المنمطة تدل على أداة."
@@ -3522,6 +4932,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A single missed injection",
           "A cold",
           "Repeated missed appointments and poor growth"
+        ],
+        optionsAr: [
+          "سحجة ملتئمة",
+          "حقنة واحدة فائتة",
+          "نزلة برد",
+          "المواعيد المتكررة الفائتة وسوء النمو"
         ],
         correctIndex: 3,
         explanation: "Unmet health and growth needs suggest neglect.",
@@ -3537,6 +4953,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Brief and vague",
           "Written days later"
         ],
+        optionsAr: [
+          "واقعية، مؤرخة، وبكلمات الطفل نفسه",
+          "تفسيرية وتشخيصية",
+          "موجزة وغامضة",
+          "تُكتب بعد أيام"
+        ],
         correctIndex: 0,
         explanation: "Objective contemporaneous records are essential.",
         explanationAr: "السجلات الوقائعية المعاصرة ضرورية."
@@ -3550,6 +4972,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Treat the injury and refer to safeguarding immediately",
           "Question the parents alone",
           "Wait for the next appointment"
+        ],
+        optionsAr: [
+          "الإرسال للمنزل مع المسكنات",
+          "علاج الإصابة والتحويل للحماية فوراً",
+          "استجواب الوالدين بمفردهما",
+          "انتظار الموعد القادم"
         ],
         correctIndex: 1,
         explanation: "Serious injury with inconsistent history needs immediate protection.",
@@ -3565,6 +4993,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Interviewing the family to test the abuse allegation",
           "Treating the child's injuries"
         ],
+        optionsAr: [
+          "تسجيل الملاحظات",
+          "التحويل لمسؤول الحماية",
+          "مقابلة الأسرة لاختبار ادعاء الإيذاء",
+          "علاج إصابات الطفل"
+        ],
         correctIndex: 2,
         explanation: "Investigation belongs to specialist services.",
         explanationAr: "التحقيق من اختصاص الخدمات المتخصصة."
@@ -3578,6 +5012,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Given antibiotics and discharged",
           "Ignored",
           "Assessed and referred under safeguarding procedures"
+        ],
+        optionsAr: [
+          "توبيخه على السلوك",
+          "إعطاؤه مضادات حيوية وتخريجه",
+          "تجاهله",
+          "التقييم والتحويل وفق إجراءات الحماية"
         ],
         correctIndex: 3,
         explanation: "These signs warrant careful assessment and referral.",
@@ -3604,6 +5044,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Dementia",
           "Bipolar disorder"
         ],
+        optionsAr: [
+          "الفصام",
+          "اضطرابات القلق",
+          "الخرف",
+          "اضطراب ثنائي القطب"
+        ],
         correctIndex: 1,
         explanation: "Anxiety is the most prevalent group.",
         explanationAr: "القلق هو أشيع مجموعة من الاضطرابات النفسية في هذه المرحلة."
@@ -3617,6 +5063,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Hyperactivity only",
           "Irritability and withdrawal",
           "No change in function"
+        ],
+        optionsAr: [
+          "النشوة",
+          "فرط الحركة فقط",
+          "العصبية والانسحاب",
+          "لا تغير في الوظيفة"
         ],
         correctIndex: 2,
         explanation: "Irritability is a common adolescent presentation.",
@@ -3632,6 +5084,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Should be avoided",
           "Does not plant the idea and can open honest discussion"
         ],
+        optionsAr: [
+          "يزيد الخطر",
+          "ممنوع",
+          "يجب تجنبه",
+          "لا يزرع الفكرة ويمكن أن يفتح نقاشاً صادقاً"
+        ],
         correctIndex: 3,
         explanation: "Direct questions are safe and useful.",
         explanationAr: "الأسئلة المباشرة آمنة ومفيدة."
@@ -3645,6 +5103,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Always a suicide attempt",
           "Attention seeking only",
           "A normal phase"
+        ],
+        optionsAr: [
+          "أذى متعمد دون نية الموت",
+          "دائمًا محاولة انتحار",
+          "لفت انتباه فقط",
+          "مرحلة طبيعية"
         ],
         correctIndex: 0,
         explanation: "Intent distinguishes it from a suicide attempt.",
@@ -3660,6 +5124,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Sedatives",
           "Hospital admission"
         ],
+        optionsAr: [
+          "التحليل النفسي لسنوات",
+          "العلاج المعرفي السلوكي",
+          "المهدئات",
+          "القبول بالمستشفى"
+        ],
         correctIndex: 1,
         explanation: "CBT has the strongest evidence.",
         explanationAr: "المعرفي السلوكي أقوى الأدلة."
@@ -3673,6 +5143,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Haloperidol",
           "Fluoxetine",
           "Lithium"
+        ],
+        optionsAr: [
+          "ديازيبام",
+          "هالوبيريدول",
+          "فلوكستين",
+          "ليثيوم"
         ],
         correctIndex: 2,
         explanation: "Fluoxetine is the best evidenced SSRI in this age group.",
@@ -3688,6 +5164,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "No monitoring needed",
           "The first few weeks"
         ],
+        optionsAr: [
+          "بعد سنة واحدة",
+          "فقط بعد التوقف",
+          "لا توجد حاجة للمراقبة",
+          "الأسابيع القليلة الأولى"
+        ],
         correctIndex: 3,
         explanation: "Activation and suicidal thinking can increase early.",
         explanationAr: "التهيج والأفكار الانتحارية قد تزيد مبكراً."
@@ -3701,6 +5183,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Only a phone number",
           "A promise to be happy",
           "No family involvement"
+        ],
+        optionsAr: [
+          "علامات تحذيرية، خطوات التأقلم، جهات الاتصال وإمكانية الوصول للوسائل",
+          "رقم هاتف فقط",
+          "وعد بأن يكون سعيداً",
+          "لا توجد مشاركة عائلية"
         ],
         correctIndex: 0,
         explanation: "A written plan reduces risk at the moment of crisis.",
@@ -3716,6 +5204,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Academic prizes",
           "Social media following"
         ],
+        optionsAr: [
+          "دخل مرتفع فقط",
+          "علاقة واحدة مع شخص بالغ موثوق",
+          "جوائز أكاديمية",
+          "متابعو وسائل التواصل الاجتماعي"
+        ],
         correctIndex: 1,
         explanation: "A reliable adult buffers stress.",
         explanationAr: "بالغ موثوق يخفف الضغط."
@@ -3729,6 +5223,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Ignore the disclosure",
           "Explain the limits of confidentiality and involve the mental health team",
           "Tell the whole school"
+        ],
+        optionsAr: [
+          "الوعد بالسرية",
+          "تجاهل الإفصاح",
+          "شرح حدود السرية وإشراك فريق الصحة النفسية",
+          "إخبار المدرسة بأكملها"
         ],
         correctIndex: 2,
         explanation: "Risk of harm requires sharing with those who can help.",
@@ -3744,6 +5244,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Vitamins",
           "Urgent mental health assessment"
         ],
+        optionsAr: [
+          "التحفيز لبذل جهد أكبر",
+          "مزيد من النوم",
+          "الفيتامينات",
+          "تقييم صحي نفسي عاجل"
+        ],
         correctIndex: 3,
         explanation: "Functional collapse with depression needs prompt assessment.",
         explanationAr: "الانهيار الوظيفي مع الاكتئاب يحتاج تقييماً عاجلاً."
@@ -3757,6 +5263,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Self-harm protects against suicide",
           "They are unrelated",
           "Only suicide attempts need assessment"
+        ],
+        optionsAr: [
+          "إيذاء الذات يزيد خطر محاولات الانتحار لاحقاً",
+          "إيذاء الذات يحمي من الانتحار",
+          "هما غير مرتبطين",
+          "محاولات الانتحار فقط تحتاج تقييماً"
         ],
         correctIndex: 0,
         explanation: "Self-injury is a significant risk marker.",
@@ -3783,6 +5295,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "The reward system matures before the control system",
           "Memory is poor"
         ],
+        optionsAr: [
+          "الدماغ ناضج بالكامل",
+          "الدوبامين غائب",
+          "نظام المكافأة ينضج قبل نظام التحكم",
+          "الذاكرة ضعيفة"
+        ],
         correctIndex: 2,
         explanation: "Reward develops earlier than impulse control.",
         explanationAr: "المكافأة تنضج قبل التحكم بالاندفاع."
@@ -3795,6 +5313,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "FLACC",
           "Glasgow Coma Scale",
           "Apgar",
+          "CRAFFT"
+        ],
+        optionsAr: [
+          "FLACC",
+          "مقياس غلاسكو للغيبوبة",
+          "أوبغار",
           "CRAFFT"
         ],
         correctIndex: 3,
@@ -3811,6 +5335,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Free of nicotine",
           "Recommended for stress"
         ],
+        optionsAr: [
+          "ليس غير ضار ويتنبأ بالتدخين لاحقاً",
+          "آمن تماماً",
+          "خالٍ من النيكوتين",
+          "موصى به للتوتر"
+        ],
         correctIndex: 0,
         explanation: "It delivers high nicotine and irritates airways.",
         explanationAr: "يعطي نيكوتيناً عالياً ويهيج المجرى."
@@ -3824,6 +5354,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Brief intervention with motivational interviewing",
           "Ignoring it",
           "Immediate discharge"
+        ],
+        optionsAr: [
+          "المحاضرات والتأنيب",
+          "التدخل الموجز مع المقابلة التحفيزية",
+          "تجاهله",
+          "الخروج الفوري"
         ],
         correctIndex: 1,
         explanation: "Motivational approaches reduce harm.",
@@ -3839,6 +5375,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Do not drive after using and never share needles",
           "Use faster to finish sooner"
         ],
+        optionsAr: [
+          "استخدم بمفردك كي لا يراك أحد",
+          "اخلط المواد لتقليل الجرعة",
+          "لا تقد السيارة بعد الاستخدام ولا تشارك الإبر أبداً",
+          "استخدم بشكل أسرع للانتهاء مبكراً"
+        ],
         correctIndex: 2,
         explanation: "These measures reduce overdose and infection risk.",
         explanationAr: "هذه الإجراءات تقلل الجرعة الزائدة والعدوى."
@@ -3852,6 +5394,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Improved sleep only",
           "Weight gain",
           "Seizures and delirium"
+        ],
+        optionsAr: [
+          "لا أعراض",
+          "تحسن النوم فقط",
+          "زيادة الوزن",
+          "نوبات صرع وهذيان"
         ],
         correctIndex: 3,
         explanation: "Withdrawal needs medical management.",
@@ -3867,6 +5415,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Parental permission always",
           "Silence"
         ],
+        optionsAr: [
+          "الحرية، المعلومات والقدرة على الفهم",
+          "كونه فوق 16 فقط",
+          "إذن الوالدين دائماً",
+          "الصمت"
+        ],
         correctIndex: 0,
         explanation: "Consent must be informed and free.",
         explanationAr: "الموافقة مستنيرة وحرة."
@@ -3880,6 +5434,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Condoms",
           "Calendar method",
           "Sterilisation"
+        ],
+        optionsAr: [
+          "الانسحاب",
+          "الواقي الذكري",
+          "طريقة التقويم",
+          "التعقيم"
         ],
         correctIndex: 1,
         explanation: "Condoms are the only dual protection method.",
@@ -3895,6 +5455,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Explained with its limits at the start",
           "Shared with the whole family"
         ],
+        optionsAr: [
+          "مطلقة في جميع الحالات",
+          "مرفوضة تماماً",
+          "شرحها مع حدودها في البداية",
+          "تتم مشاركتها مع العائلة بأكملها"
+        ],
         correctIndex: 2,
         explanation: "Honest limits build trust.",
         explanationAr: "الحدود الصادقة تبني الثقة."
@@ -3908,6 +5474,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Refuse to discuss it",
           "Moralise about behaviour",
           "Offer confidential advice, testing and contraception within local law"
+        ],
+        optionsAr: [
+          "إبلاغ الوالدين فوراً",
+          "رفض مناقشتها",
+          "إعطاء عظات حول السلوك",
+          "تقديم مشورة سرية، اختبارات ووسائل منع الحمل ضمن القانون المحلي"
         ],
         correctIndex: 3,
         explanation: "Confidential youth-friendly care improves outcomes.",
@@ -3923,6 +5495,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Asthma",
           "Diabetes"
         ],
+        optionsAr: [
+          "استخدام المواد الأفيونية",
+          "القلق فقط",
+          "الربو",
+          "السكري"
+        ],
         correctIndex: 0,
         explanation: "Pinpoint pupils and withdrawal suggest opioids.",
         explanationAr: "الحدقات النقطية والانسحاب توحي بالأفيونات."
@@ -3936,6 +5514,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "An older boyfriend controlling money and phone plus unexplained gifts",
           "Curiosity about vaping",
           "Occasional cannabis at weekends"
+        ],
+        optionsAr: [
+          "تجربة الكحول مرة في حفلة",
+          "صديق أكبر سناً يتحكم بالمال والهاتف بالإضافة إلى هدايا غير مبررة",
+          "الفضول بشأن التدخين الإلكتروني",
+          "القنب العرضي في عطلات نهاية الأسبوع"
         ],
         correctIndex: 1,
         explanation: "Control and gifts suggest coercion or trafficking.",
@@ -3962,6 +5546,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Urine output only",
           "Appearance, work of breathing and circulation"
         ],
+        optionsAr: [
+          "الوزن، الطول والعمر",
+          "تحاليل الدم",
+          "إخراج البول فقط",
+          "المظهر، جهد التنفس والدورة الدموية"
+        ],
         correctIndex: 3,
         explanation: "The triangle is a rapid first impression.",
         explanationAr: "المثلث انطباعة أولى سريعة."
@@ -3975,6 +5565,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Loud cry",
           "Mild fever",
           "Refusal of one feed"
+        ],
+        optionsAr: [
+          "المظهر غير الطبيعي",
+          "البكاء بصوت عالٍ",
+          "حمى خفيفة",
+          "رفض رضعة واحدة"
         ],
         correctIndex: 0,
         explanation: "Appearance changes early in serious illness.",
@@ -3990,6 +5586,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "1 hour",
           "24 hours"
         ],
+        optionsAr: [
+          "30 ثانية",
+          "5 دقائق",
+          "ساعة واحدة",
+          "24 ساعة"
+        ],
         correctIndex: 1,
         explanation: "Five minutes is the treatment threshold.",
         explanationAr: "خمس دقائق حد العلاج."
@@ -4003,6 +5605,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "1 mg for all",
           "0.01 mg/kg of 1 in 1000",
           "0.001 mg/kg"
+        ],
+        optionsAr: [
+          "0.1 ملغ/كغ من تركيز 1 في 10 000",
+          "1 ملغ للجميع",
+          "0.01 ملغ/كغ من تركيز 1 في 1000",
+          "0.001 ملغ/كغ"
         ],
         correctIndex: 2,
         explanation: "This is the standard paediatric dose.",
@@ -4018,6 +5626,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Give steroids first",
           "Antibiotics after cultures"
         ],
+        optionsAr: [
+          "انتظار نتيجة اللاكتات",
+          "تأخير السوائل حتى المراجعة",
+          "إعطاء الستيرويدات أولاً",
+          "المضادات الحيوية بعد المزارع"
+        ],
         correctIndex: 3,
         explanation: "Early antibiotics reduce mortality.",
         explanationAr: "المضاد الحيوي المبكر يقلل الوفيات."
@@ -4031,6 +5645,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Abdominal thrusts",
           "A drink of water",
           "A finger sweep"
+        ],
+        optionsAr: [
+          "ضربات على الظهر وضغطات على الصدر",
+          "ضغطات على البطن",
+          "شرب الماء",
+          "مسح بالإصبع"
         ],
         correctIndex: 0,
         explanation: "Chest thrusts suit the infant anatomy.",
@@ -4046,6 +5666,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "5 to 1",
           "10 to 1"
         ],
+        optionsAr: [
+          "30 إلى 2",
+          "15 إلى 2",
+          "5 إلى 1",
+          "10 إلى 1"
+        ],
         correctIndex: 1,
         explanation: "Paediatric resuscitation uses fifteen to two.",
         explanationAr: "إنعاش الأطفال يستخدم 15 إلى 2."
@@ -4059,6 +5685,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A mild rash",
           "Altered consciousness",
           "Constipation"
+        ],
+        optionsAr: [
+          "التواء الكاحل",
+          "طفح جلدي خفيف",
+          "تغير الوعي",
+          "الإمساك"
         ],
         correctIndex: 2,
         explanation: "Hypoglycaemia causes altered consciousness.",
@@ -4074,6 +5706,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Intramuscular",
           "Intraosseous"
         ],
+        optionsAr: [
+          "شرجي",
+          "تحت الجلد",
+          "عضلي",
+          "داخل العظام"
+        ],
         correctIndex: 3,
         explanation: "Intraosseous access is fast and reliable in emergencies.",
         explanationAr: "المسار داخل العظم سريع وموثوق في الطوارئ."
@@ -4087,6 +5725,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Oral antihistamine",
           "Nebulised saline",
           "Observation"
+        ],
+        optionsAr: [
+          "الأدرينالين العضلي",
+          "مضاد الهستامين الفموي",
+          "المنحل بالرذاذ",
+          "المراقبة"
         ],
         correctIndex: 0,
         explanation: "Adrenaline is first line in anaphylaxis.",
@@ -4102,6 +5746,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Wait for blood results",
           "Arrange a routine review"
         ],
+        optionsAr: [
+          "إعطاء سوائل فموية",
+          "طلب المساعدة، إعطاء الأكسجين وجرعة بلعة من السوائل",
+          "انتظار نتائج الدم",
+          "ترتيب مراجعة روتينية"
+        ],
         correctIndex: 1,
         explanation: "This is decompensated shock needing immediate action.",
         explanationAr: "هذه صدمة متدهورة تحتاج تصرفاً فورياً."
@@ -4115,6 +5765,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Silence during resuscitation",
           "Closed loop communication with named roles",
           "One person doing everything"
+        ],
+        optionsAr: [
+          "تصرف الجميع بشكل مستقل",
+          "الصمت أثناء الإنعاش",
+          "التواصل المغلق مع أدوار محددة بالأسماء",
+          "شخص واحد يفعل كل شيء"
         ],
         correctIndex: 2,
         explanation: "Clear roles and closed loop talk prevent error.",
@@ -4141,6 +5797,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Measles",
           "Influenza B only"
         ],
+        optionsAr: [
+          "الفيروس المخلوي التنفسي",
+          "المكورة الرئوية",
+          "الحصبة",
+          "الانفلونزا ب فقط"
+        ],
         correctIndex: 0,
         explanation: "RSV is the commonest cause of bronchiolitis in infancy.",
         explanationAr: "الفيروس المخلوي يسبب معظم الحالات."
@@ -4154,6 +5816,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Apnoea",
           "Bloody stool",
           "Neck stiffness"
+        ],
+        optionsAr: [
+          "طفح جلدي",
+          "انقطاع النَفَس",
+          "براز دموي",
+          "تيبس الرقبة"
         ],
         correctIndex: 1,
         explanation: "Apnoea can precede cough and wheeze.",
@@ -4169,6 +5837,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A barking cough with inspiratory stridor",
           "Bloody sputum"
         ],
+        optionsAr: [
+          "أزيز زفيقي مع خرخرة",
+          "سيلان اللعاب مع صوت مكتوم",
+          "سعال نباحي مع صرير شهيقي",
+          "بلغم دموي"
+        ],
         correctIndex: 2,
         explanation: "A barking cough with inspiratory stridor points to laryngotracheal swelling.",
         explanationAr: "كحة نباحية مع صرير شهيقي تشير إلى تورم الحنجرة والرغامى."
@@ -4182,6 +5856,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Salbutamol alone",
           "Chest physiotherapy",
           "Dexamethasone and nebulised adrenaline"
+        ],
+        optionsAr: [
+          "المضادات الحيوية",
+          "سالبوتامول بمفرده",
+          "العلاج الطبيعي للصدر",
+          "ديكساميثازون والأدرينالين المستنشق بالرذاذ"
         ],
         correctIndex: 3,
         explanation: "Steroid plus adrenaline treats severe croup.",
@@ -4197,6 +5877,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Nasogastric fluids",
           "Suction of secretions"
         ],
+        optionsAr: [
+          "سالبوتامول المستنشق الروتيني",
+          "الأكسجين لانخفاض التشبع",
+          "السوائل الأنفية المعدية",
+          "شفط الإفرازات"
+        ],
         correctIndex: 0,
         explanation: "Bronchodilators do not help bronchiolitis.",
         explanationAr: "الموسعات لا تفيد في التهاب القصيبات."
@@ -4210,6 +5896,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "90 to 92 per cent",
           "85 per cent",
           "80 per cent"
+        ],
+        optionsAr: [
+          "98 بالمئة",
+          "90 إلى 92 بالمئة",
+          "85 بالمئة",
+          "80 بالمئة"
         ],
         correctIndex: 1,
         explanation: "Below ninety to ninety two per cent is the usual threshold.",
@@ -4225,6 +5917,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Upper airway",
           "Diaphragm"
         ],
+        optionsAr: [
+          "الأسناخ",
+          "جنب الحجاب الحاجز",
+          "المجرى التنفسي العلوي",
+          "الحجاب الحاجز"
+        ],
         correctIndex: 2,
         explanation: "Stridor is an inspiratory upper airway sound.",
         explanationAr: "الصرير صوت شهيقي من مجرى علوي."
@@ -4238,6 +5936,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Cough after feeding",
           "Mild runny nose",
           "A silent chest"
+        ],
+        optionsAr: [
+          "أزيز عالٍ",
+          "السعال بعد التغذية",
+          "سيلان أنفي خفيف",
+          "الصدر الصامت"
         ],
         correctIndex: 3,
         explanation: "A silent chest means minimal air movement.",
@@ -4253,6 +5957,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "No fluids",
           "Only intravenous for all"
         ],
+        optionsAr: [
+          "وجبات صغيرة ومتكررة أو أنبوب أنفي معدي",
+          "وجبات كبيرة مرة يومياً",
+          "لا سوائل",
+          "وريدي فقط للجميع"
+        ],
         correctIndex: 0,
         explanation: "Small frequent feeds maintain hydration without tiring the infant.",
         explanationAr: "الوجبات الصغيرة المتكررة تحفظ الترطيب دون إنهاك."
@@ -4266,6 +5976,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Escalate for high flow oxygen and feeding support",
           "Send home",
           "Give antibiotics"
+        ],
+        optionsAr: [
+          "إعطاء سالبوتامول والمراقبة",
+          "التصعيد لأكسجين عالي التدفق ودعم التغذية",
+          "الإرسال للمنزل",
+          "إعطاء المضادات الحيوية"
         ],
         correctIndex: 1,
         explanation: "Severe distress needs respiratory support.",
@@ -4281,6 +5997,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Monitor closely because the effect wears off",
           "Send to the ward without observation"
         ],
+        optionsAr: [
+          "الخروج فوراً",
+          "إيقاف الديكساميثازون",
+          "المراقبة عن كثب لأن التأثير يتلاشى",
+          "التحويل للجناح دون مراقبة"
+        ],
         correctIndex: 2,
         explanation: "Adrenaline is short acting and stridor may return.",
         explanationAr: "الأدرينالين قصير المفعول وقد يعود الصرير."
@@ -4294,6 +6016,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Hoarse cry with a runny nose",
           "Wheeze on expiration",
           "Drooling and a muffled voice in a child sitting forward"
+        ],
+        optionsAr: [
+          "سعال نباحي",
+          "صوت أجش مع سيلان أنفي",
+          "أزيز عند الزفير",
+          "سيلان اللعاب والصوت المكتوم في طفل يجلس مائلًا للأمام"
         ],
         correctIndex: 3,
         explanation: "Drooling and muffled voice indicate a supraglottic emergency.",
@@ -4320,6 +6048,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "20 mL/kg/day",
           "150 mL/kg/day"
         ],
+        optionsAr: [
+          "50 مل/كغم/يوم",
+          "100 مل/كغم/يوم",
+          "20 مل/كغم/يوم",
+          "150 مل/كغم/يوم"
+        ],
         correctIndex: 1,
         explanation: "The Holliday-Segar rule starts at one hundred.",
         explanationAr: "قاعدة هوليدي سيغار تبدأ بمئة."
@@ -4333,6 +6067,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "1000 mL",
           "1600 mL",
           "400 mL"
+        ],
+        optionsAr: [
+          "2500 مل",
+          "1000 مل",
+          "1600 مل",
+          "400 مل"
         ],
         correctIndex: 2,
         explanation: "One thousand plus five hundred plus one hundred.",
@@ -4348,6 +6088,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Glucose 5 per cent alone",
           "Isotonic fluid with glucose"
         ],
+        optionsAr: [
+          "محلول ملحي ناقص التوتر",
+          "ماء نقي",
+          "جلوكوز 5 بالمئة وحده",
+          "محلول متوازن التوتر مع جلوكوز"
+        ],
         correctIndex: 3,
         explanation: "Isotonic fluid avoids hyponatraemia.",
         explanationAr: "المتوازن يتجنب نقص الصوديوم."
@@ -4361,6 +6107,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "15 mL per hour",
           "100 mL per hour",
           "30 mL per hour"
+        ],
+        optionsAr: [
+          "50 مل في الساعة",
+          "15 مل في الساعة",
+          "100 مل في الساعة",
+          "30 مل في الساعة"
         ],
         correctIndex: 0,
         explanation: "Forty for the first ten plus ten for the next five.",
@@ -4376,6 +6128,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "5 mL/kg",
           "500 mL/kg"
         ],
+        optionsAr: [
+          "10 مل/كغم",
+          "100 مل/كغم",
+          "5 مل/كغم",
+          "500 مل/كغم"
+        ],
         correctIndex: 1,
         explanation: "Severe dehydration corresponds to about ten per cent.",
         explanationAr: "الجفاف الشديد يعادل نحو عشرة بالمئة."
@@ -4389,6 +6147,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Give undiluted",
           "Never give a bolus and always use a pump",
           "Give before urine output"
+        ],
+        optionsAr: [
+          "يُعطى كجرعة تحميلية سريعة",
+          "يُعطى بدون تمديد",
+          "لا يُعطى أبداً كجرعة تحميلية ويُستخدم جهاز ضخ دائماً",
+          "يُعطى قبل إخراج البول"
         ],
         correctIndex: 2,
         explanation: "A potassium bolus can cause cardiac arrest.",
@@ -4404,6 +6168,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "5 mL/kg/hour",
           "1 mL/kg/hour"
         ],
+        optionsAr: [
+          "0.1 مل/كغم/ساعة",
+          "10 مل/كغم/ساعة",
+          "5 مل/كغم/ساعة",
+          "1 مل/كغم/ساعة"
+        ],
         correctIndex: 3,
         explanation: "One millilitre per kilogram per hour is the target.",
         explanationAr: "مليلتر لكل كيلوغرام في الساعة هو الهدف."
@@ -4417,6 +6187,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Polyuria with thirst",
           "Peaked T waves",
           "Doughy skin"
+        ],
+        optionsAr: [
+          "صداع، ارتباك واختلاجات",
+          "بولي تزايدي مع عطش",
+          "موجات T مرتفعة",
+          "جلد عجيني"
         ],
         correctIndex: 0,
         explanation: "Cerebral oedema causes confusion and seizures.",
@@ -4432,6 +6208,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Bradycardia",
           "Weight loss only"
         ],
+        optionsAr: [
+          "نقص مقوية فقط",
+          "صكوك عالي النبرة وجلد عجيني",
+          "بطء نبض",
+          "فقدان وزن فقط"
+        ],
         correctIndex: 1,
         explanation: "Irritability, high cry and doughy skin are typical.",
         explanationAr: "التهيج والصراخ الحاد والجلد العجيني نمطية."
@@ -4445,6 +6227,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Give hypotonic fluid rapidly",
           "Start intravenous isotonic fluid and monitor closely",
           "Withhold fluids"
+        ],
+        optionsAr: [
+          "الاستمرار بالسوائل الفموية فقط",
+          "إعطاء سوائل ناقصة التوتر بسرعة",
+          "البدء بسوائل وريدية متوازنة التوتر والمراقبة عن كثب",
+          "حجب السوائل"
         ],
         correctIndex: 2,
         explanation: "Failed oral therapy with lethargy needs intravenous fluid.",
@@ -4460,6 +6248,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Ignore the weight",
           "Suspect fluid overload and escalate"
         ],
+        optionsAr: [
+          "زيادة المعدل",
+          "إعطاء جرعة تحميلية",
+          "تجاهل الوزن",
+          "الاشتباه بفرط الحمل السائلي والتصعيد"
+        ],
         correctIndex: 3,
         explanation: "Rapid weight gain with respiratory signs suggests overload.",
         explanationAr: "زيادة الوزن السريعة مع علامات تنفسية توحي بالحمل الزائد."
@@ -4473,6 +6267,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Estimating intake by eye",
           "Changing fluid type daily without review",
           "Using adult maintenance rates"
+        ],
+        optionsAr: [
+          "وزن يومي ومخطط توازن سوائل تراجعه الفريق",
+          "تقدير المدخول بالعين",
+          "تغيير نوع السوائل يومياً دون مراجعة",
+          "استخدام معدلات حاجة البالغين"
         ],
         correctIndex: 0,
         explanation: "Measured balance and review prevent errors.",
@@ -4499,6 +6299,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "About 6 months",
           "2 years"
         ],
+        optionsAr: [
+          "شهرين",
+          "12 شهراً",
+          "نحو 6 أشهر",
+          "سنتان"
+        ],
         correctIndex: 2,
         explanation: "Solids start at about six months.",
         explanationAr: "تبدأ الأطعمة الصلبة نحو ستة أشهر."
@@ -4512,6 +6318,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Tooth decay only",
           "Obesity",
           "Infant botulism"
+        ],
+        optionsAr: [
+          "حساسية",
+          "تسوس الأسنان فقط",
+          "سمنة",
+          "التسمم الممباري للرضع"
         ],
         correctIndex: 3,
         explanation: "Honey can carry botulinum spores.",
@@ -4527,6 +6339,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Free of calcium",
           "Too high in iron"
         ],
+        optionsAr: [
+          "عالي البروتينات والصوديوم ومنخفض الحديد",
+          "منخفض البروتينات جداً",
+          "خالٍ من الكالسيوم",
+          "عالي الحديد جداً"
+        ],
         correctIndex: 0,
         explanation: "It risks iron deficiency and renal solute load.",
         explanationAr: "يخاطر بنقص الحديد وحمل مذاب كلوي."
@@ -4540,6 +6358,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Shows readiness signs at about 6 months",
           "Has all teeth",
           "Refuses milk"
+        ],
+        optionsAr: [
+          "عمره 3 أشهر",
+          "تظهر علامات الجاهزية عند عمر 6 أشهر تقريباً",
+          "لديه كل الأسنان",
+          "يرفض الحليب"
         ],
         correctIndex: 1,
         explanation: "Readiness includes head control and interest in food.",
@@ -4555,6 +6379,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Iron",
           "Fibre only"
         ],
+        optionsAr: [
+          "سكر",
+          "ملح",
+          "حديد",
+          "ألياف فقط"
+        ],
         correctIndex: 2,
         explanation: "Iron stores fall around six months.",
         explanationAr: "مخزون الحديد ينخفض نحو ستة أشهر."
@@ -4568,6 +6398,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Scrambled egg",
           "Yoghurt",
           "Whole grapes"
+        ],
+        optionsAr: [
+          "موز مهروس",
+          "بيض مخفوق",
+          "لبن",
+          "العنب الكامل"
         ],
         correctIndex: 3,
         explanation: "Grapes and whole nuts are round and firm, so they lodge in a toddler airway.",
@@ -4583,6 +6419,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Separate meals for the child",
           "Rewards with sweets"
         ],
+        optionsAr: [
+          "التعرض الحيادي المتكرر دون ضغط",
+          "إجبار الطفل على الأكل",
+          "وجبات منفصلة للطفل",
+          "مكافآت بالحلويات"
+        ],
         correctIndex: 0,
         explanation: "Pressure and bargaining worsen neophobia.",
         explanationAr: "الضغط والمساومة يسوآن الخوف من الطعام."
@@ -4596,6 +6438,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Coughing and cyanosis during feeds",
           "Slow feeding once",
           "Spitting small amounts"
+        ],
+        optionsAr: [
+          "نوم بعد الرضعات",
+          "سعال وزرقة أثناء الرضعات",
+          "بطء الرضاعة مرة واحدة",
+          "بصق كميات صغيرة"
         ],
         correctIndex: 1,
         explanation: "Cough and cyanosis during feeds suggest aspiration.",
@@ -4611,6 +6459,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Brushing twice daily with fluoride toothpaste",
           "No dental review"
         ],
+        optionsAr: [
+          "رضاعة عند النوم",
+          "عصير في زجاجة",
+          "تنظيف الأسنان مرتين يومياً بمعجون فلورايد",
+          "لا توجد مراجعة أسنان"
+        ],
         correctIndex: 2,
         explanation: "Fluoride brushing prevents caries.",
         explanationAr: "تنظيف بالفلورايد يمنع التسوس."
@@ -4624,6 +6478,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Change formula brand",
           "Reassure only",
           "Assess feeding and swallowing and refer"
+        ],
+        optionsAr: [
+          "نصح بمزيد من الحليب",
+          "تغيير ماركة الحليب الاصطناعي",
+          "طمأنة فقط",
+          "تقييم التغذية والبلع والتحويل"
         ],
         correctIndex: 3,
         explanation: "Prolonged feeds with cough and poor growth need assessment.",
@@ -4639,6 +6499,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Only after 2 years",
           "Give sunlight only"
         ],
+        optionsAr: [
+          "مكمل حسب الإرشادات الوطنية منذ وقت قريباً من الولادة",
+          "لا حاجة لمكمل",
+          "فقط بعد سنتين",
+          "التعرض للشمس فقط"
+        ],
         correctIndex: 0,
         explanation: "Breast milk is low in vitamin D.",
         explanationAr: "حليب الأم منخفض في فيتامين د."
@@ -4652,6 +6518,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Family level changes in drinks, activity, screens and sleep",
           "Weight loss pills",
           "Skipping breakfast"
+        ],
+        optionsAr: [
+          "نظام غذائي صارم للطفل وحده",
+          "تغييرات على مستوى الأسرة في المشروبات والنشاط والشاشات والنوم",
+          "حبوب إنقاص الوزن",
+          "تخطي وجبة الإفطار"
         ],
         correctIndex: 1,
         explanation: "The family environment shapes the child's habits.",
@@ -4678,6 +6550,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A blood test",
           "Serial measurements plotted on a growth chart"
         ],
+        optionsAr: [
+          "قياس وزن واحد",
+          "انطباع الوالدين فقط",
+          "فحص دم",
+          "قياسات متسلسلة مرسومة على مخطط نمو"
+        ],
         correctIndex: 3,
         explanation: "The trend across visits is diagnostic.",
         explanationAr: "الاتجاه بين الزيارات تشخيصي."
@@ -4691,6 +6569,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Brain tumour",
           "Diabetes",
           "Genetic syndrome"
+        ],
+        optionsAr: [
+          "المدخول غير الكافي",
+          "ورم مخ",
+          "سكري",
+          "متلازمة جينية"
         ],
         correctIndex: 0,
         explanation: "Underfeeding is the most frequent cause.",
@@ -4706,6 +6590,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "The 91st",
           "The 98th"
         ],
+        optionsAr: [
+          "الخمسون",
+          "خط المئوية الأدنى",
+          "الحادي والتسعون",
+          "الثامن والتسعون"
+        ],
         correctIndex: 1,
         explanation: "Below the lowest line is a red flag.",
         explanationAr: "تحت أدنى خط علامة حمراء."
@@ -4719,6 +6609,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "The mother's height",
           "How the formula is prepared and what is eaten in 24 hours",
           "The child's shoe size"
+        ],
+        optionsAr: [
+          "ما إذا كان الطفل يحب لون الكوب",
+          "طول الأم",
+          "كيفية تحضير الحليب الاصطناعي وما يتم تناوله في 24 ساعة",
+          "مقاس حذاء الطفل"
         ],
         correctIndex: 2,
         explanation: "Preparation errors and intake recall find the cause.",
@@ -4734,6 +6630,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Teething",
           "Coeliac disease"
         ],
+        optionsAr: [
+          "الانتقائية",
+          "التأخر في تقديم الأطعمة الصلبة فقط",
+          "تسنين",
+          "مرض الاضطرابات الهضمية"
+        ],
         correctIndex: 3,
         explanation: "Malabsorption from coeliac disease impairs growth.",
         explanationAr: "سوء الامتصاص في السيلياك يضعف النمو."
@@ -4747,6 +6649,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Start growth hormone",
           "Restrict fat",
           "Admit for a full investigation"
+        ],
+        optionsAr: [
+          "زيادة كثافة الطاقة بدعم من اخصائي تغذية",
+          "البدء بهرمون النمو",
+          "تقييد الدهون",
+          "الإدخال لاستقصاء شامل"
         ],
         correctIndex: 0,
         explanation: "Energy dense feeding treats the commonest cause.",
@@ -4762,6 +6670,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A child who dislikes vegetables",
           "A busy parent"
         ],
+        optionsAr: [
+          "نوبة تقيؤ واحدة",
+          "تاريخ متغير مع مواعيد فائتة",
+          "طفل لا يفضل الخضروات",
+          "أب مشغول"
+        ],
         correctIndex: 1,
         explanation: "Inconsistent history plus disengagement suggests neglect.",
         explanationAr: "تاريخ متغير مع انقطاع يوحي بالإهمال."
@@ -4775,6 +6689,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Ten times normal",
           "Twice the normal rate",
           "Weight loss"
+        ],
+        optionsAr: [
+          "لا زيادة",
+          "عشرة أضعاف الطبيعي",
+          "ضعف المعدل الطبيعي",
+          "فقدان وزن"
         ],
         correctIndex: 2,
         explanation: "Catch up growth aims for double the usual rate.",
@@ -4790,6 +6710,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Treat reflux",
           "A low fat diet to increase quality"
         ],
+        optionsAr: [
+          "تدعيم الرضعات حسب النصيحة",
+          "وجبات صغيرة متكررة كثيفة الطاقة",
+          "علاج الارتجاع",
+          "نظام غذائي منخفض الدهون لزيادة الجودة"
+        ],
         correctIndex: 3,
         explanation: "Infants need fat for brain growth.",
         explanationAr: "الرضع يحتاجون الدهن لنمو الدماغ."
@@ -4803,6 +6729,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Constitutional short stature",
           "A genetic syndrome",
           "Normal growth"
+        ],
+        optionsAr: [
+          "مدخول غير كافي مؤرخ حديثاً بدلاً من مرض طويل الأمد",
+          "قامة قصيرة دستورية",
+          "متلازمة جينية",
+          "نمو طبيعي"
         ],
         correctIndex: 0,
         explanation: "A normal length with low weight points to acute undernutrition.",
@@ -4818,6 +6750,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Report them to the police",
           "Stop the feeds"
         ],
+        optionsAr: [
+          "إخبارهم بإضافة الماء",
+          "تقديم دعم عملي وإشراك الخدمات الاجتماعية",
+          "الإبلاغ عنهم للشرطة",
+          "إيقاف الرضعات"
+        ],
         correctIndex: 1,
         explanation: "Poverty needs practical help, not blame.",
         explanationAr: "الفقر يحتاج مساعدة عملية لا لوماً."
@@ -4831,6 +6769,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "No monitoring",
           "Weekly weight and review of intake",
           "Only height every 6 months"
+        ],
+        optionsAr: [
+          "وزن سنوي",
+          "بلا متابعة",
+          "وزن أسبوعي ومراجعة المدخول",
+          "فقط الطول كل 6 أشهر"
         ],
         correctIndex: 2,
         explanation: "Frequent review detects response early.",
@@ -4857,6 +6801,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Early puberty only",
           "No risk"
         ],
+        optionsAr: [
+          "اللعب والمدرسة والصداقات المتقطعة",
+          "نمو أسرع",
+          "بلوغ مبكر فقط",
+          "لا يوجد خطر"
+        ],
         correctIndex: 0,
         explanation: "Normal childhood experience is disrupted.",
         explanationAr: "الخبرة الطفولية الطبيعية تتعطل."
@@ -4870,6 +6820,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A family behaviour shaped by barriers",
           "A sign of intelligence",
           "Fixed and unchangeable"
+        ],
+        optionsAr: [
+          "اختبار للإرادة",
+          "سلوك عائلي تشكله الحواجز",
+          "علامة ذكاء",
+          "ثابت وغير قابل للتغيير"
         ],
         correctIndex: 1,
         explanation: "Support and simplification improve it.",
@@ -4885,6 +6841,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Negotiate directly with the young person",
           "Avoid discussing the illness"
         ],
+        optionsAr: [
+          "تقرير كل شيء مع الوالدين فقط",
+          "إيقاف كل العلاج",
+          "التفاوض مباشرة مع الشاب",
+          "تجنب مناقشة المرض"
+        ],
         correctIndex: 2,
         explanation: "Autonomy is the developmental task.",
         explanationAr: "الاستقلالية مهمة المرحلة."
@@ -4898,6 +6860,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Better health",
           "More attention",
           "Reduced attention and anxiety or guilt"
+        ],
+        optionsAr: [
+          "لا تأثير",
+          "صحة أفضل",
+          "انتباه أكثر",
+          "انتباه أقل وقلق أو شعور بالذنب"
         ],
         correctIndex: 3,
         explanation: "Siblings are affected and need support.",
@@ -4913,6 +6881,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Stop school work",
           "Isolate the child"
         ],
+        optionsAr: [
+          "الحفاظ على العمل المدرسي واللعب والروتين",
+          "إلغاء كل اللعب",
+          "إيقاف العمل المدرسي",
+          "عزل الطفل"
+        ],
         correctIndex: 0,
         explanation: "Normal activities maintain development.",
         explanationAr: "الأنشطة الطبيعية تحفظ النمو."
@@ -4926,6 +6900,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "In early adolescence with stepwise self management",
           "In infancy",
           "Only if requested"
+        ],
+        optionsAr: [
+          "في سن 18 فجأة",
+          "في المراهقة المبكرة مع الإدارة الذاتية التدريجية",
+          "في الرضاعة",
+          "فقط إذا طُلب"
         ],
         correctIndex: 1,
         explanation: "Gradual transition prevents loss of care.",
@@ -4941,6 +6921,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "It can run alongside curative treatment",
           "It excludes symptom control"
         ],
+        optionsAr: [
+          "يعني إيقاف كل العلاج",
+          "هو للأيام الأخيرة فقط",
+          "يمكن أن يعمل جنباً إلى جنب مع العلاج الشافي",
+          "يستبعد السيطرة على الأعراض"
+        ],
         correctIndex: 2,
         explanation: "Early palliative care improves quality of life.",
         explanationAr: "التلطيفية المبكرة تحسن جودة الحياة."
@@ -4954,6 +6940,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "The radiographer",
           "The porter",
           "A named key worker coordinating the team"
+        ],
+        optionsAr: [
+          "الصيدلاني فقط",
+          "أخصائي الأشعة",
+          "حمال المستشفى",
+          "أخصائي رئيسي مسمى ينسق الفريق"
         ],
         correctIndex: 3,
         explanation: "Coordination prevents fragmented care.",
@@ -4969,6 +6961,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Stop when the child feels well",
           "Double the dose if missed"
         ],
+        optionsAr: [
+          "ربط الجرعات بالروتين اليومي واستخدام التذكيرات",
+          "تناولها كلها عند النوم",
+          "التوقف عندما يشعر الطفل بتحسن",
+          "مضاعفة الجرعة إذا فُتِت"
+        ],
         correctIndex: 0,
         explanation: "Routine linkage improves adherence.",
         explanationAr: "ربط الجرعات بالروتين يحسن الالتزام."
@@ -4982,6 +6980,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Explore the reasons and negotiate a workable plan",
           "Tell the parents only",
           "Ignore it"
+        ],
+        optionsAr: [
+          "التهديد بالإدخال",
+          "استكشاف الأسباب والتفاوض على خطة قابلة للتطبيق",
+          "إخبار الوالدين فقط",
+          "تجاهله"
         ],
         correctIndex: 1,
         explanation: "Understanding the motive allows a realistic plan.",
@@ -4997,6 +7001,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Treat her exhaustion as part of the plan and arrange respite",
           "Discharge them quickly"
         ],
+        optionsAr: [
+          "إخبارها بأن تكون أقوى",
+          "التركيز على الطفل فقط",
+          "معالجة إرهاقها كجزء من الخطة وترتيب استراحة",
+          "تخريجهم بسرعة"
+        ],
         correctIndex: 2,
         explanation: "Carer wellbeing affects the child's outcomes.",
         explanationAr: "صحة مقدم الرعاية تؤثر في نتائج الطفل."
@@ -5010,6 +7020,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A written care plan",
           "Shared records",
           "Conflicting advice from different teams"
+        ],
+        optionsAr: [
+          "أخصائي رئيسي مسمى",
+          "خطة رعاية مكتوبة",
+          "سجلات مشتركة",
+          "نصائح متضاربة من فرق مختلفة"
         ],
         correctIndex: 3,
         explanation: "Inconsistent messages show coordination failure.",
@@ -5036,6 +7052,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "X linked dominant",
           "Mitochondrial"
         ],
+        optionsAr: [
+          "سائد صبغي جسدي",
+          "متنحي صبغي جسدي",
+          "سائد مرتبط بالكروموسوم X",
+          "ميتوكوندري"
+        ],
         correctIndex: 1,
         explanation: "Both parents are carriers.",
         explanationAr: "كلا الوالدين حامل للمرض وكل حمل يحمل خطراً واحداً من أربعة."
@@ -5049,6 +7071,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Bloody diarrhoea",
           "Bulky greasy stools with poor weight gain",
           "Clear watery stool"
+        ],
+        optionsAr: [
+          "إمساك مع براز صلب",
+          "إسهال مدمى",
+          "براز غزير دهني مع ضعف في زيادة الوزن",
+          "براز مائي صافٍ"
         ],
         correctIndex: 2,
         explanation: "Fat malabsorption causes greasy bulky stools.",
@@ -5064,6 +7092,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "By intravenous infusion",
           "With every meal and snack"
         ],
+        optionsAr: [
+          "مرة واحدة يومياً في المساء",
+          "فقط عند ظهور الأعراض",
+          "عن طريق التسريب الوريدي",
+          "مع كل وجبة رئيسية وخفيفة"
+        ],
         correctIndex: 3,
         explanation: "They must accompany food to work.",
         explanationAr: "يجب أن ترافق الطعام لتعمل."
@@ -5077,6 +7111,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Postural drainage alone",
           "Incentive spirometry",
           "Chest X-ray"
+        ],
+        optionsAr: [
+          "قناع الضغط الزفيري الإيجابي",
+          "التصريف الوضعي وحده",
+          "قياس التنفس التحفيزي",
+          "تصوير الصدر بالأشعة السينية"
         ],
         correctIndex: 0,
         explanation: "PEP masks create back pressure.",
@@ -5092,6 +7132,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Killing bacteria",
           "Reducing inflammation"
         ],
+        optionsAr: [
+          "بتوسيع القصبات",
+          "بتقليل لزوجة الحمض النووي (DNA) في البلغم",
+          "قتل البكتيريا",
+          "تقليل الالتهاب"
+        ],
         correctIndex: 1,
         explanation: "It breaks down neutrophil DNA in mucus.",
         explanationAr: "يحلل دنا العدلات في المخاط."
@@ -5105,6 +7151,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Equal to normal",
           "1.5 times normal",
           "Three times normal"
+        ],
+        optionsAr: [
+          "نصف الطبيعي",
+          "مساوٍ للطبيعي",
+          "1.5 ضعف الطبيعي",
+          "ثلاثة أضعاف الطبيعي"
         ],
         correctIndex: 2,
         explanation: "Malabsorption and increased work raise needs.",
@@ -5120,6 +7172,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "To reduce cost",
           "To prevent cross infection with resistant organisms"
         ],
+        optionsAr: [
+          "لتوفير المساحة",
+          "لأنهم معديون للطاقم الطبي فقط",
+          "لتقليل التكلفة",
+          "منع العدوى المتبادلة بالكائنات المقاومة"
+        ],
         correctIndex: 3,
         explanation: "Cross infection can be devastating.",
         explanationAr: "العدوى المتبادلة قد تكون كارثية."
@@ -5133,6 +7191,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Rabies",
           "Yellow fever",
           "Typhoid"
+        ],
+        optionsAr: [
+          "الإنفلونزا",
+          "الداء الكلبي",
+          "الحمى الصفراء",
+          "التيفوئيد"
         ],
         correctIndex: 0,
         explanation: "Respiratory viruses worsen lung disease.",
@@ -5148,6 +7212,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Kidney failure",
           "Diabetes"
         ],
+        optionsAr: [
+          "ارتفاع صوديوم الدم",
+          "فقدان زائد للأملاح في العرق",
+          "فشل كلوي",
+          "سكري"
+        ],
         correctIndex: 1,
         explanation: "CFTR dysfunction causes salty sweat and salt loss.",
         explanationAr: "خلل CFTR يسبب عرقاً مالحاً وفقد ملح."
@@ -5161,6 +7231,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Stop enzymes",
           "Escalate for an exacerbation review and antibiotics",
           "Reduce fluids"
+        ],
+        optionsAr: [
+          "الطمأنة والمراجعة خلال شهر",
+          "إيقاف الأنزيمات",
+          "التصعيد لمراجعة التفاقم ووصف المضادات الحيوية",
+          "تقليل السوائل"
         ],
         correctIndex: 2,
         explanation: "A change in cough and lung function suggests exacerbation.",
@@ -5176,6 +7252,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Double the dose",
           "Explain that enzymes must be swallowed whole with a cold drink"
         ],
+        optionsAr: [
+          "الإشادة بالتقنية",
+          "التوصية بالحليب الساخن بدلاً من ذلك",
+          "مضاعفة الجرعة",
+          "شرح أن الأنزيمات يجب أن تُبتلع كاملة مع مشروب بارد"
+        ],
         correctIndex: 3,
         explanation: "Crushing reduces efficacy and irritates the mouth.",
         explanationAr: "الطحن يقلل الفاعلية ويهيج الفم."
@@ -5189,6 +7271,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Complete resolution",
           "No psychosocial impact",
           "Early menopause only"
+        ],
+        optionsAr: [
+          "تراجع الالتزام مع تنامي استقلالية المراهق",
+          "الشفاء التام",
+          "عدم وجود تأثير نفسي اجتماعي",
+          "انقطاع الطمث المبكر فقط"
         ],
         correctIndex: 0,
         explanation: "Adherence often drops in adolescence.",
@@ -5215,6 +7303,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Acute lymphoblastic leukaemia",
           "Melanoma"
         ],
+        optionsAr: [
+          "سرطان الرئة",
+          "سرطان القولون والمستقيم",
+          "سرطان الدم الليمفاوي الحاد",
+          "الورم الميلانيني"
+        ],
         correctIndex: 2,
         explanation: "ALL accounts for most cases.",
         explanationAr: "أبيضاض الدم اللمفاوي يمثل معظم الحالات."
@@ -5228,6 +7322,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "72 hours",
           "A week",
           "One hour"
+        ],
+        optionsAr: [
+          "24 ساعة",
+          "72 ساعة",
+          "أسبوع واحد",
+          "خلال ساعة واحدة"
         ],
         correctIndex: 3,
         explanation: "Delay increases mortality.",
@@ -5243,6 +7343,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A single vomit",
           "Mild fatigue"
         ],
+        optionsAr: [
+          "قيء صباحي وصداع يوقظ الطفل",
+          "سيلان الأنف",
+          "نوبة قيء واحدة",
+          "إرهاق خفيف"
+        ],
         correctIndex: 0,
         explanation: "Raised intracranial pressure causes morning symptoms.",
         explanationAr: "ارتفاع الضغط داخل الجمجمة يسبب أعراضاً صباحية."
@@ -5256,6 +7362,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Anaemia, infection and bleeding",
           "Weight gain only",
           "Hypertension"
+        ],
+        optionsAr: [
+          "نمو الشعر",
+          "فقر الدم، والعدوى، والنزيف",
+          "زيادة الوزن فقط",
+          "ارتفاع ضغط الدم"
         ],
         correctIndex: 1,
         explanation: "All three blood lines fall.",
@@ -5271,6 +7383,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Neurotoxicity",
           "Cataracts"
         ],
+        optionsAr: [
+          "سمية قلبية",
+          "تليف رئوي",
+          "سمية عصبية",
+          "إعتام عدسة العين"
+        ],
         correctIndex: 2,
         explanation: "Vincristine causes peripheral neuropathy.",
         explanationAr: "الفينكريستين يسبب اعتلال أعصاب محيطية."
@@ -5284,6 +7402,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Harmless",
           "Only a cosmetic issue",
           "An emergency needing immediate action"
+        ],
+        optionsAr: [
+          "حدث روتيني",
+          "غير ضار",
+          "مجرد مشكلة تجميلية",
+          "حالة طارئة تتطلب تدخلاً فورياً"
         ],
         correctIndex: 3,
         explanation: "It can cause severe tissue necrosis.",
@@ -5299,6 +7423,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Crowded playroom",
           "Shared toys without cleaning"
         ],
+        optionsAr: [
+          "نظافة اليدين لجميع الزوار والطاقم",
+          "زهور طازجة في الغرفة",
+          "غرفة ألعاب مكتظة",
+          "ألعاب مشتركة بدون تنظيف"
+        ],
         correctIndex: 0,
         explanation: "Hand hygiene is the single most effective measure.",
         explanationAr: "نظافة اليدين أنجع إجراء منفرد."
@@ -5312,6 +7442,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Before the chemotherapy starts",
           "Once a week",
           "If the child asks"
+        ],
+        optionsAr: [
+          "فقط بعد بدء القيء",
+          "قبل بدء العلاج الكيميائي",
+          "مرة واحدة في الأسبوع",
+          "إذا طلب الطفل"
         ],
         correctIndex: 1,
         explanation: "Prophylaxis controls chemotherapy nausea.",
@@ -5327,6 +7463,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Treatment may affect fertility and options exist",
           "It reduces costs"
         ],
+        optionsAr: [
+          "إنه غير ذي صلة بالأطفال",
+          "مطلوب قانونياً فقط في عمر 18",
+          "قد يؤثر العلاج على الخصوبة وتوجد خيارات متاحة",
+          "إنه يقلل التكاليف"
+        ],
         correctIndex: 2,
         explanation: "Fertility preservation must be considered before treatment.",
         explanationAr: "حفظ الخصوبة يجب أن يُنظر قبل العلاج."
@@ -5340,6 +7482,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Wait for the next ward round",
           "Send home",
           "Take cultures and give intravenous antibiotics within an hour"
+        ],
+        optionsAr: [
+          "إعطاء الباراسيتامول والمراقبة",
+          "انتظار جولة العنابر القادمة",
+          "الإرسال إلى المنزل",
+          "أخذ المزارع وإعطاء المضادات الحيوية الوريدية خلال ساعة"
         ],
         correctIndex: 3,
         explanation: "This is febrile neutropenia, an emergency.",
@@ -5355,6 +7503,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Only cold drinks",
           "Antibiotics alone"
         ],
+        optionsAr: [
+          "العناية بالفم، المسكنات الموضعية، المسكنات الجهازية ودعم التغذية",
+          "إيقاف جميع المدخلات الفموية لأجل غير مسمى",
+          "المشروبات الباردة فقط",
+          "المضادات الحيوية وحدها"
+        ],
         correctIndex: 0,
         explanation: "Mucositis needs combined symptom control.",
         explanationAr: "التهاب المخاط يحتاج ضبطاً مركباً للأعراض."
@@ -5368,6 +7522,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "It can be introduced at diagnosis alongside curative treatment",
           "It is only for the final week",
           "It excludes the family"
+        ],
+        optionsAr: [
+          "يعني إيقاف العلاج الكيميائي",
+          "يمكن إدخاله عند التشخيص جنباً إلى جنب مع العلاج الشافٍ",
+          "إنه للأسبوع الأخير فقط",
+          "إنه يستثني العائلة"
         ],
         correctIndex: 1,
         explanation: "Early integration improves quality of life.",
@@ -5394,6 +7554,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "No fluids at all",
           "2 hours"
         ],
+        optionsAr: [
+          "8 ساعات",
+          "12 ساعة",
+          "بلا سوائل بتاتاً",
+          "ساعتان"
+        ],
         correctIndex: 3,
         explanation: "Two hours is the modern fasting rule for clear fluids.",
         explanationAr: "ساعتان هي قاعدة الصيام الحديثة للسوائل الصافية."
@@ -5407,6 +7573,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Mild sore throat",
           "Sleeping",
           "Hoarse voice"
+        ],
+        optionsAr: [
+          "البلع المتكرر وتقيء دم طازج",
+          "التهاب حلق خفيف",
+          "النوم",
+          "بح صوت"
         ],
         correctIndex: 0,
         explanation: "Frequent swallowing may mean swallowing blood.",
@@ -5422,6 +7594,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Bloody diarrhoea",
           "Constipation"
         ],
+        optionsAr: [
+          "قيء مصحوب بالصفراء عند الولادة",
+          "قيء نافوري غير مصحوب بالصفراء في عمر 3 إلى 6 أسابيع",
+          "إسهال مدمى",
+          "إمساك"
+        ],
         correctIndex: 1,
         explanation: "Non-bilious projectile vomiting is classic.",
         explanationAr: "القيء النافوري غير الصفراوي نموذجي."
@@ -5435,6 +7613,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Open windows",
           "Active warming and covering",
           "Ice packs"
+        ],
+        optionsAr: [
+          "السوائل الباردة",
+          "النوافذ المفتوحة",
+          "التدفئة والتغطية النشطة",
+          "كمادات الثلج"
         ],
         correctIndex: 2,
         explanation: "Children lose heat quickly under anaesthesia.",
@@ -5450,6 +7634,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "An X-ray",
           "Caudal or spinal analgesia"
         ],
+        optionsAr: [
+          "الباراسيتامول الفموي",
+          "تغيير الضماد",
+          "تصوير بالأشعة السينية",
+          "التسكين الذيلي أو النخاعي"
+        ],
         correctIndex: 3,
         explanation: "Regional analgesia can block bladder emptying.",
         explanationAr: "التسكين الجهوي قد يعطل تفريغ المثانة."
@@ -5463,6 +7653,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A taxi alone",
           "No adult needed",
           "Staying 24 hours always"
+        ],
+        optionsAr: [
+          "وجود بالغ مسؤول ووسيلة نقل",
+          "سيارة أجرة بمفردها",
+          "لا يحتاج بالغاً",
+          "البقاء لمدة 24 ساعة دائماً"
         ],
         correctIndex: 0,
         explanation: "A responsible adult must supervise the child.",
@@ -5478,6 +7674,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Hunger",
           "Sleepiness after anaesthesia"
         ],
+        optionsAr: [
+          "ألم خفيف في الجرح في اليوم الأول",
+          "ارتفاع الحرارة وزيادة الألم",
+          "الجوع",
+          "النعاس بعد التخدير"
+        ],
         correctIndex: 1,
         explanation: "Fever with pain suggests infection.",
         explanationAr: "الحرارة مع الألم توحي بعدوى."
@@ -5491,6 +7693,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "It prevents infection",
           "It dehydrates the child and complicates induction",
           "It reduces pain"
+        ],
+        optionsAr: [
+          "لانه يحسن النوم",
+          "لانه يمنع العدوى",
+          "لأنه يسبب جفاف الطفل ويزيد من تعقيد عملية الإحداث",
+          "لانه يقلل الألم"
         ],
         correctIndex: 2,
         explanation: "Long fasting causes dehydration and distress.",
@@ -5506,6 +7714,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A phone call later",
           "Teach-back with written information"
         ],
+        optionsAr: [
+          "شرح شفهي واحد",
+          "منشور ورقي فقط",
+          "مكالمة هاتفية لاحقاً",
+          "إعادة الشرح (Teach-back) مع معلومات مكتوبة"
+        ],
         correctIndex: 3,
         explanation: "Demonstration confirms real understanding.",
         explanationAr: "العرض العملي يؤكد الفهم الحقيقي."
@@ -5519,6 +7733,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Give oral fluids",
           "Send home",
           "Reassure the parent"
+        ],
+        optionsAr: [
+          "طلب مساعدة جراحية عاجلة والاستعداد للإنعاش",
+          "إعطاء سوائل فموية",
+          "الإرسال إلى المنزل",
+          "طمأنة الوالدين"
         ],
         correctIndex: 0,
         explanation: "Post tonsillectomy bleeding can be massive.",
@@ -5534,6 +7754,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Start antibiotics",
           "Discharge"
         ],
+        optionsAr: [
+          "إطعام المزيد",
+          "تقييم الترطيب والشوارد قبل الجراحة",
+          "بدء المضادات الحيوية",
+          "الخروج من المستشفى"
+        ],
         correctIndex: 1,
         explanation: "Hypochloraemic alkalosis must be corrected first.",
         explanationAr: "يجب تصحيح القلاء بنقص الكلور أولاً."
@@ -5547,6 +7773,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A child with mild pain controlled by paracetamol",
           "A child who has not drunk or passed urine",
           "A child who has eaten"
+        ],
+        optionsAr: [
+          "طفل يلعب",
+          "طفل يعاني من ألم خفيف يتم السيطرة عليه بالباراسيتامول",
+          "طفل لم يشرب أو يتبول",
+          "طفل أكل"
         ],
         correctIndex: 2,
         explanation: "Drinking and voiding are discharge criteria.",
@@ -5573,6 +7805,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Abstract and metaphorical",
           "Written only"
         ],
+        optionsAr: [
+          "قصير، ملموس وفكرة واحدة في كل مرة",
+          "طويل ومفصل",
+          "مجرد ومجازي",
+          "مكتوب فقط"
+        ],
         correctIndex: 0,
         explanation: "Cognitive level limits sentence complexity.",
         explanationAr: "المستوى المعرفي يحد من تعقيد الجملة."
@@ -5586,6 +7824,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Destroys trust in care",
           "Is recommended",
           "Has no effect"
+        ],
+        optionsAr: [
+          "يحسن التعاون",
+          "يدمر الثقة في الرعاية",
+          "موصى به",
+          "ليس له تأثير"
         ],
         correctIndex: 1,
         explanation: "Fear based compliance harms future care.",
@@ -5601,6 +7845,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A punishment for something they did",
           "Nothing at all"
         ],
+        optionsAr: [
+          "بسبب البكتيريا فقط",
+          "موروث جينياً",
+          "عقاب على شيء قاموا به",
+          "ليس شيئاً على الإطلاق"
+        ],
         correctIndex: 2,
         explanation: "Magical thinking leads to self blame.",
         explanationAr: "التفكير السحري يؤدي للوم الذات."
@@ -5614,6 +7864,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Avoid all information",
           "Speak only to the parent",
           "Explain how and why in simple terms"
+        ],
+        optionsAr: [
+          "استخدام حديث الأطفال",
+          "تجنب كل المعلومات",
+          "التحدث إلى الوالدين فقط",
+          "شرح الكيفية والسبب بعبارات بسيطة"
         ],
         correctIndex: 3,
         explanation: "They understand cause and effect.",
@@ -5629,6 +7885,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Denied information",
           "Told nothing about confidentiality"
         ],
+        optionsAr: [
+          "التحدث إليه مباشرة مع الحفاظ على الخصوصية",
+          "التحدث عنه بدلاً من التحدث إليه",
+          "حرمانه من المعلومات",
+          "عدم إخباره بشيء عن السرية"
+        ],
         correctIndex: 0,
         explanation: "Respect and autonomy build engagement.",
         explanationAr: "الاحترام والاستقلالية يبنيان المشاركة."
@@ -5642,6 +7904,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Help children process experiences",
           "Replace consent",
           "Test intelligence"
+        ],
+        optionsAr: [
+          "إلهاء الطاقم",
+          "مساعدة الأطفال على معالجة التجارب",
+          "استبدال الموافقة",
+          "اختبار الذكاء"
         ],
         correctIndex: 1,
         explanation: "Play is a child's language for processing.",
@@ -5657,6 +7925,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Needle",
           "Plaster"
         ],
+        optionsAr: [
+          "دواء",
+          "نوم",
+          "إبرة",
+          "لاصق طبي"
+        ],
         correctIndex: 2,
         explanation: "Frightening words increase distress.",
         explanationAr: "الكلمات المخيفة تزيد الضيق."
@@ -5670,6 +7944,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Not at all",
           "By another child",
           "Shortly before with honest simple words"
+        ],
+        optionsAr: [
+          "قبل أيام بالتفصيل",
+          "ليس على الإطلاق",
+          "بواسطة طفل آخر",
+          "قبل الإجراء بقليل بكلمات بسيطة وصادقة"
         ],
         correctIndex: 3,
         explanation: "Young children cannot wait long with anxiety.",
@@ -5685,6 +7965,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Reading the leaflet",
           "Asking the parent only"
         ],
+        optionsAr: [
+          "طُلب من الطفل إعادة الشرح",
+          "السؤال عما إذا كان فهم",
+          "قراءة المنشور",
+          "سؤال الوالد فقط"
+        ],
         correctIndex: 0,
         explanation: "Teach-back reveals misunderstanding.",
         explanationAr: "الشرح العكسي يكشف سوء الفهم."
@@ -5698,6 +7984,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Correct the belief clearly and reassure her she did nothing wrong",
           "Ignore the comment",
           "Tell her to be good"
+        ],
+        optionsAr: [
+          "الموافقة عليها",
+          "تصحيح الاعتقاد بوضوح وطمأنتها بأنها لم تفعل شيئاً خاطئاً",
+          "تجاهل التعليق",
+          "إخبارها بأن تكون عاقلة"
         ],
         correctIndex: 1,
         explanation: "Correcting magical self blame reduces distress.",
@@ -5713,6 +8005,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Negotiate, explain the reason and give him control",
           "Skip the dressing indefinitely"
         ],
+        optionsAr: [
+          "تثبيته بالقوة",
+          "طلب إصرار الوالدين",
+          "التفاوض، شرح السبب ومنحه السيطرة",
+          "تخطي تغيير الضماد لأجل غير مسمى"
+        ],
         correctIndex: 2,
         explanation: "Autonomy negotiation preserves dignity and care.",
         explanationAr: "التفاوض على الاستقلالية يحفظ الكرامة والرعاية."
@@ -5726,6 +8024,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Stop the consultation",
           "Ask the parent to leave permanently",
           "Ask for time alone with the adolescent"
+        ],
+        optionsAr: [
+          "القبول والمضي قدماً",
+          "إيقاف الاستشارة",
+          "طلب مغادرة الوالد بشكل دائم",
+          "طلب وقت بمفردك مع المراهق"
         ],
         correctIndex: 3,
         explanation: "Private time supports honest communication.",
@@ -5752,6 +8056,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A waste of staff time",
           "Only for school-age children"
         ],
+        optionsAr: [
+          "مکافأة للسلوك الجيد",
+          "ضرورة علاجية وتنموية",
+          "إهدار لوقت الطاقم",
+          "للأطفال في سن المدرسة فقط"
+        ],
         correctIndex: 1,
         explanation: "Play is part of the care plan.",
         explanationAr: "اللعب جزء من خطة الرعاية."
@@ -5765,6 +8075,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Effective discipline",
           "Never acceptable",
           "Required for infection control"
+        ],
+        optionsAr: [
+          "موصى به",
+          "انضباط فعال",
+          "غير مقبول أبداً",
+          "مطلوب للسيطرة على العدوى"
         ],
         correctIndex: 2,
         explanation: "Play is a right and a therapeutic tool.",
@@ -5780,6 +8096,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Silent observation",
           "Real or toy equipment and child-led exploration"
         ],
+        optionsAr: [
+          "تعليمات الطاقم فقط",
+          "اختبارات كتابية",
+          "ملاحظة صامتة",
+          "معدات حقيقية أو ألعاب واستكشاف بقيادة الطفل"
+        ],
         correctIndex: 3,
         explanation: "The child leads the play to process experience.",
         explanationAr: "الطفل يقود اللعب لمعالجة الخبرة."
@@ -5793,6 +8115,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Washable plastic toys",
           "Books",
           "Crayons"
+        ],
+        optionsAr: [
+          "بالونات اللاتكس والألعاب الناعمة",
+          "الألعاب البلاستيكية القابلة للغسل",
+          "الكتب",
+          "أقلام التلوين"
         ],
         correctIndex: 0,
         explanation: "These are hard to clean and carry risk.",
@@ -5808,6 +8136,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "No activities",
           "Constant supervision"
         ],
+        optionsAr: [
+          "ألعاب الأطفال الصغار فقط",
+          "مساحة ليست طفولية، مع الخصوصية",
+          "لا توجد أنشطة",
+          "إشراف مستمر"
+        ],
         correctIndex: 1,
         explanation: "Adolescent development needs autonomy and peer contact.",
         explanationAr: "نمو المراهق يحتاج استقلالية وتواصلاً مع الأقران."
@@ -5821,6 +8155,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Skipping preparation",
           "Practising on a doll with safe equipment",
           "Restraining quietly"
+        ],
+        optionsAr: [
+          "العد بـأن ذلك لن يؤلم",
+          "تخطي التحضير",
+          "التدرب على دمية باستخدام معدات آمنة",
+          "التثبيت بهدوء"
         ],
         correctIndex: 2,
         explanation: "Practice reduces fear and improves cooperation.",
@@ -5836,6 +8176,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Ignored",
           "Used to replay and regain mastery"
         ],
+        optionsAr: [
+          "التوقف",
+          "العقاب",
+          "التجاهل",
+          "يُستخدم لإعادة التمثيل واستعادة السيطرة"
+        ],
         correctIndex: 3,
         explanation: "Replay helps the child process the event.",
         explanationAr: "إعادة التمثيل تساعد الطفل على المعالجة."
@@ -5849,6 +8195,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Building a tower",
           "Drawing a house",
           "Playing with cars"
+        ],
+        optionsAr: [
+          "مواضيع الخوف أو العدوان المستمرة",
+          "بناء برج",
+          "رسم منزل",
+          "اللعب بالسيارات"
         ],
         correctIndex: 0,
         explanation: "Repeated themes may signal distress.",
@@ -5864,6 +8216,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Group play only",
           "No play"
         ],
+        optionsAr: [
+          "ألعاب مشتركة في غرفة اللعب",
+          "عناصر قابلة للغسل تُحضر إلى الغرفة",
+          "اللعب الجماعي فقط",
+          "لا يوجد لعب"
+        ],
         correctIndex: 1,
         explanation: "Infection control shapes the play plan.",
         explanationAr: "مكافحة العدوى تحدد خطة اللعب."
@@ -5877,6 +8235,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Skipping dressing changes",
           "Play preparation, a job to do and distraction",
           "Sedation every time"
+        ],
+        optionsAr: [
+          "إمساكه بالقوة دون توضيح",
+          "تخطي تغيير الضمادات",
+          "التحضير باللعب، مهمة للقيام بها والإلهاء",
+          "المهدئ في كل مرة"
         ],
         correctIndex: 2,
         explanation: "Preparation and distraction reduce distress.",
@@ -5892,6 +8256,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A need for discipline",
           "Fear that needs exploration and gentle play"
         ],
+        optionsAr: [
+          "لا شيء مهم",
+          "العدوان",
+          "الحاجة إلى الانضباط",
+          "الخوف الذي يحتاج إلى استكشاف ولعب لطيف"
+        ],
         correctIndex: 3,
         explanation: "Avoidance in play reveals fear.",
         explanationAr: "التجنب في اللعب يكشف الخوف."
@@ -5905,6 +8275,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "It fills time only",
           "It is required by law",
           "It replaces play"
+        ],
+        optionsAr: [
+          "يحافظ على الهوية والحياة الطبيعية",
+          "يملأ الوقت فقط",
+          "مطلوب بموجب القانون",
+          "يستبدل اللعب"
         ],
         correctIndex: 0,
         explanation: "Normal activity supports coping and development.",
@@ -5931,6 +8307,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "At diagnosis of a life limiting condition",
           "Only in hospital"
         ],
+        optionsAr: [
+          "في الأيام الأخيرة فقط",
+          "بعد توقف العلاج الشافي",
+          "عند تشخيص حالة محدودة للحياة",
+          "في المستشفى فقط"
+        ],
         correctIndex: 2,
         explanation: "It runs alongside other treatment.",
         explanationAr: "تسير مع العلاج الآخر."
@@ -5944,6 +8326,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Shortening life",
           "Reducing costs",
           "Comfort and quality of life"
+        ],
+        optionsAr: [
+          "إطالة الحياة بأي ثمن",
+          "تقصير الحياة",
+          "تقليل التكاليف",
+          "الراحة جودة الحياة"
         ],
         correctIndex: 3,
         explanation: "Comfort guides every decision.",
@@ -5959,6 +8347,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Nebulised water only",
           "Ignoring them"
         ],
+        optionsAr: [
+          "تغيير الوضعية والأدوية",
+          "الشفط العميق المتكرر",
+          "ماء النيبولايزر فقط",
+          "تجاهلها"
+        ],
         correctIndex: 0,
         explanation: "Suction distresses the child and does not help.",
         explanationAr: "الشفط يزعج الطفل ولا يفيد."
@@ -5972,6 +8366,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Answer honestly at the child's level",
           "Avoid all discussion",
           "Let the child guess"
+        ],
+        optionsAr: [
+          "اعده أنه سيشفى",
+          "أجب بصدق على مستوى الطفل",
+          "تجنب كل النقاش",
+          "اترك الطفل يخمن"
         ],
         correctIndex: 1,
         explanation: "Honesty at the child's own level preserves trust and prevents fear.",
@@ -5987,6 +8387,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Honest explanation and inclusion",
           "Punishment for questions"
         ],
+        optionsAr: [
+          "الاستبعاد لحمايتهم",
+          "لا توجد معلومات",
+          "الشرح الصادق والضم",
+          "العقاب على الأسئلة"
+        ],
         correctIndex: 2,
         explanation: "Siblings grieve too and need inclusion.",
         explanationAr: "الأشقاء يحزنون أيضاً ويحتاجون الإشراك."
@@ -6000,6 +8406,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Replaces bereavement support",
           "Speeds up discharge",
           "Provides something to hold after death"
+        ],
+        optionsAr: [
+          "يلهي عن الطفل",
+          "يستبدل دعم الفقد",
+          "يسرع الخروج",
+          "يوفر شيئاً للتمسك به بعد الموت"
         ],
         correctIndex: 3,
         explanation: "Objects and images support grieving.",
@@ -6015,6 +8427,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Sudden recovery",
           "Only pain"
         ],
+        optionsAr: [
+          "التغيرات في التنفس، اللون والوعي",
+          "لاشيء على الإطلاق",
+          "الشفاء المفاجئ",
+          "الألم فقط"
+        ],
         correctIndex: 0,
         explanation: "Preparation reduces fear at the end.",
         explanationAr: "التحضير يقلل الخوف في النهاية."
@@ -6028,6 +8446,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "The multidisciplinary team including bereavement services",
           "The finance office",
           "No one"
+        ],
+        optionsAr: [
+          "حامل الأمتعة فقط",
+          "الفريق متعدد التخصصات بما في ذلك خدمات الفقد",
+          "مكتب الشؤون المالية",
+          "لا أحد"
         ],
         correctIndex: 1,
         explanation: "Bereavement support is part of care.",
@@ -6043,6 +8467,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Comfort and symptom relief",
           "Blood pressure"
         ],
+        optionsAr: [
+          "جرعة قصوى ثابتة",
+          "الوعي",
+          "الراحة وتخفيف الأعراض",
+          "ضغط الدم"
+        ],
         correctIndex: 2,
         explanation: "Doses are titrated to comfort, not to a limit.",
         explanationAr: "تُعاير الجرعات للراحة لا لحد ثابت."
@@ -6056,6 +8486,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Agree and never revisit",
           "Ask the child to ask the father",
           "Explore the family's fears and the child's own questions before deciding"
+        ],
+        optionsAr: [
+          "إخبار الطفل فوراً بغض النظر",
+          "الموافقة وعدم العودة للأمر أبداً",
+          "طلب من الطفل سؤال الأب",
+          "استكشاف مخاوف العائلة وأسئلة الطفل الخاصة قبل اتخاذ القرار"
         ],
         correctIndex: 3,
         explanation: "Sensitive negotiation protects trust with the whole family.",
@@ -6071,6 +8507,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Sedation first",
           "Reassurance alone"
         ],
+        optionsAr: [
+          "الوضعيات، المروحة، الأكسجين إذا كان هناك نقص أكسجين، أفيون بجرعة منخفضة وعلاج القلق",
+          "الأكسجين فقط",
+          "المهدئات أولاً",
+          "الطمأنة وحدها"
+        ],
         correctIndex: 0,
         explanation: "Breathlessness needs combined measures.",
         explanationAr: "ضيق النفس يحتاج تدابير مركبة."
@@ -6084,6 +8526,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A structured debrief and access to support",
           "Immediate new admission in the same bed without pause",
           "Blaming the team"
+        ],
+        optionsAr: [
+          "تجاهل الحدث",
+          "جلسة تفريغ منظمة والوصول إلى الدعم",
+          "قبول جديد فوري في نفس السرير دون توقف",
+          "لوم الفريق"
         ],
         correctIndex: 1,
         explanation: "Debriefing helps staff process and continue safely.",
@@ -6110,6 +8558,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Parental memory",
           "Engineering and legislation with education"
         ],
+        optionsAr: [
+          "التعليم وحده",
+          "لافتات التحذير فقط",
+          "ذاكرة الوالدين",
+          "الهندسة والتشريع مع التعليم"
+        ],
         correctIndex: 3,
         explanation: "Product and environment design protect everyone.",
         explanationAr: "تصميم المنتج والبيئة يحمي الجميع."
@@ -6123,6 +8577,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Road traffic as a driver",
           "Occupational injury",
           "Sports injury"
+        ],
+        optionsAr: [
+          "الاختناق والسقوط",
+          "حركة المرور كسائق",
+          "إصابة مهنية",
+          "إصابة رياضية"
         ],
         correctIndex: 0,
         explanation: "Soft bedding and falls from heights are key risks.",
@@ -6138,6 +8598,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Keeping medicines in a handbag",
           "Storing in a low cupboard"
         ],
+        optionsAr: [
+          "إخبار الطفل بعدم اللمس",
+          "التخزين المغلق بعيداً عن المتناول",
+          "حفظ الأدوية في حقيبة اليد",
+          "التخزين في خزانة منخفضة"
+        ],
         correctIndex: 1,
         explanation: "Physical barriers work when supervision fails.",
         explanationAr: "الحواجز المادية تعمل عند فشل الإشراف."
@@ -6151,6 +8617,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "On the front with a duvet",
           "On the back, firm surface, no soft items",
           "In an adult bed with parents"
+        ],
+        optionsAr: [
+          "على الجانب مع وسادة",
+          "على الوجه مع لحاف",
+          "على الظهر، سطح ثابت، بدون عناصر لينة",
+          "في سرير الكبار مع الوالدين"
         ],
         correctIndex: 2,
         explanation: "Back sleeping reduces sudden infant death risk.",
@@ -6166,6 +8638,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Curtains only",
           "Window restrictors"
         ],
+        optionsAr: [
+          "فتح النوافذ للهواء",
+          "الأسرّة بجانب النوافذ",
+          "الستائر فقط",
+          "محددات النوافذ"
+        ],
         correctIndex: 3,
         explanation: "Restrictors physically limit opening.",
         explanationAr: "المحددات تحد من الفتح مادياً."
@@ -6179,6 +8657,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "By hand after the child enters",
           "Not at all",
           "By the child"
+        ],
+        optionsAr: [
+          "باستخدام الكوع أو مقياس الحرارة قبل الاستحمام",
+          "باليد بعد دخول الطفل",
+          "لا تُفحص إطلاقاً",
+          "بواسطة الطفل"
         ],
         correctIndex: 0,
         explanation: "A thermostatic valve and checking prevent scalds.",
@@ -6194,6 +8678,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Preschool children only",
           "No difference"
         ],
+        optionsAr: [
+          "حديثو الولادة",
+          "المراهقون",
+          "أطفال ما قبل المدرسة فقط",
+          "لا فرق"
+        ],
         correctIndex: 1,
         explanation: "Young drivers and passengers face the highest risk.",
         explanationAr: "السائقون والركاب الشباب أعلى خطراً."
@@ -6207,6 +8697,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Children are naughty",
           "Behaviour changes only with specific repeated advice and design",
           "It is too expensive"
+        ],
+        optionsAr: [
+          "الوالدان لا يهتمان",
+          "الأطفال مشاغبون",
+          "يتغير السلوك فقط مع النصيحة المتكررة المحددة والتصميم",
+          "إنه مكلف للغاية"
         ],
         correctIndex: 2,
         explanation: "Knowledge does not always change action.",
@@ -6222,6 +8718,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A burn from a hot drink",
           "An injury that does not fit the developmental stage"
         ],
+        optionsAr: [
+          "سقوط أثناء تعلم المشي",
+          "ركبة مجروحة أثناء اللعب",
+          "حرق من مشروب ساخن",
+          "إصابة لا تتناسب مع المرحلة النمائية"
+        ],
         correctIndex: 3,
         explanation: "Developmental mismatch raises concern.",
         explanationAr: "عدم ملاءمة المرحلة يثير القلق."
@@ -6235,6 +8737,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Tell them to hold the child",
           "Advise no travel",
           "Ignore it"
+        ],
+        optionsAr: [
+          "تقديم مساعدة عملية وبرامج محلية",
+          "إخبارهما بحمل الطفل",
+          "النصح بعدم السفر",
+          "تجاهل الأمر"
         ],
         correctIndex: 0,
         explanation: "Practical support prevents injury.",
@@ -6250,6 +8758,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Report to the police",
           "Ignore the cause"
         ],
+        optionsAr: [
+          "توبيخ الوالد",
+          "التعليم بدون لوم وتقديم المعدات",
+          "التبليغ للشرطة",
+          "تجاهل السبب"
+        ],
         correctIndex: 1,
         explanation: "Blame reduces honesty and future safety.",
         explanationAr: "اللوم يقلل الصدق والسلامة اللاحقة."
@@ -6263,6 +8777,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Warning signs",
           "Fencing, emptying buckets and constant supervision",
           "A phone call"
+        ],
+        optionsAr: [
+          "دروس السباحة وحدها",
+          "علامات تحذيرية",
+          "التسوير، تفريغ الدلاء والإشراف المستمر",
+          "مكالمة هاتفية"
         ],
         correctIndex: 2,
         explanation: "Barriers plus supervision are most effective.",
@@ -6289,6 +8809,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Sudden collapse",
           "Jerking of one arm"
         ],
+        optionsAr: [
+          "تحديق لفترة قصيرة مع فقدان الوعي",
+          "تيبس توتري لجميع الأطراف",
+          "انهيار مفاجئ",
+          "ارتعاش ذراع واحدة"
+        ],
         correctIndex: 0,
         explanation: "Absence seizures are brief staring spells.",
         explanationAr: "تشنجات الغياب تحليق قصير."
@@ -6302,6 +8828,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Protect from injury and time the seizure",
           "Restrain the limbs",
           "Give oral medicine"
+        ],
+        optionsAr: [
+          "إدخال ملعقة في الفم",
+          "الحماية من الإصابة وتوقيت التشنج",
+          "تقييد الأطراف",
+          "إعطاء دواء فموي"
         ],
         correctIndex: 1,
         explanation: "Protect the head, do not restrain, and time the seizure from onset.",
@@ -6317,6 +8849,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "5 minutes",
           "1 hour"
         ],
+        optionsAr: [
+          "30 ثانية",
+          "20 دقيقة",
+          "5 دقائق",
+          "ساعة واحدة"
+        ],
         correctIndex: 2,
         explanation: "Rescue medication is due at five minutes of continuous seizure activity.",
         explanationAr: "دواء الإنقاذ واجب عند خمس دقائق من استمرار التشنج."
@@ -6330,6 +8868,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Diet only",
           "Exercise",
           "Missed doses"
+        ],
+        optionsAr: [
+          "الطقس",
+          "النظام الغذائي فقط",
+          "التمارين الرياضية",
+          "الجرعات الفائتة"
         ],
         correctIndex: 3,
         explanation: "Adherence is the main modifiable factor.",
@@ -6345,6 +8889,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Walking on flat ground",
           "Watching television"
         ],
+        optionsAr: [
+          "السباحة بدون إشراف",
+          "القراءة",
+          "المشي على أرض مستوية",
+          "مشاهدة التلفزيون"
+        ],
         correctIndex: 0,
         explanation: "Seizures in water can be fatal.",
         explanationAr: "التشنج في الماء قد يكون قاتلاً."
@@ -6358,6 +8908,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Rescue medicine, who gives it and when to call an ambulance",
           "No sport",
           "No school trips"
+        ],
+        optionsAr: [
+          "التشخيص فقط",
+          "دواء الإنقاذ، من يعطيه ومتى يتم الاتصال بالإسعاف",
+          "بدون رياضة",
+          "بدون رحلات مدرسية"
         ],
         correctIndex: 1,
         explanation: "The plan must be practical and known to staff.",
@@ -6373,6 +8929,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Into the cheek between gum and cheek",
           "Orally swallowed with water"
         ],
+        optionsAr: [
+          "في الأنف",
+          "في الوريد",
+          "في الخد بين اللثة والخد",
+          "يبتلع فموياً مع الماء"
+        ],
         correctIndex: 2,
         explanation: "Buccal route works when the child is convulsing.",
         explanationAr: "المسار الشدقي يعمل أثناء التشنج."
@@ -6386,6 +8948,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Weight",
           "Urine dipstick",
           "EEG"
+        ],
+        optionsAr: [
+          "ضغط الدم",
+          "الوزن",
+          "شريط تحليل البول",
+          "تخطيط الدماغ الكهربائي (EEG)"
         ],
         correctIndex: 3,
         explanation: "A normal EEG does not exclude epilepsy.",
@@ -6401,6 +8969,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Only swimming is allowed",
           "Only individual sport is allowed"
         ],
+        optionsAr: [
+          "معظم الأطفال المصابين بالصرع يمكنهم المشاركة مع الاحتياطات",
+          "الرياضة ممنوعة",
+          "السباحة مسموحة فقط",
+          "الرياضة الفردية مسموحة فقط"
+        ],
         correctIndex: 0,
         explanation: "Inclusion with sensible precautions is the aim.",
         explanationAr: "الإشراك باحتياطات معقولة هو الهدف."
@@ -6414,6 +8988,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Give the rescue medicine and call emergency services",
           "Give water",
           "Restrain the child"
+        ],
+        optionsAr: [
+          "انتظار توقفه",
+          "إعطاء دواء الإنقاذ والاتصال بخدمات الطوارئ",
+          "إعطاء الماء",
+          "تقييد الطفل"
         ],
         correctIndex: 1,
         explanation: "Prolonged seizures need rescue medicine and help.",
@@ -6429,6 +9009,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Explain the legal seizure free period and review control",
           "Tell him to lie about it"
         ],
+        optionsAr: [
+          "القول إنه مستحيل للأبد",
+          "تجاهل السؤال",
+          "شرح فترة الخلو من التشنجات القانونية ومراجعة السيطرة",
+          "إخباره بالكذب بشأن ذلك"
+        ],
         correctIndex: 2,
         explanation: "Local law sets a seizure free period before licensing.",
         explanationAr: "القانون المحلي يحدد مدة خالٍ من التشنج قبل الرخصة."
@@ -6442,6 +9028,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Incontinence and drowsiness",
           "A clear focal onset",
           "Eyes closed, asynchronous movements and no post-ictal confusion"
+        ],
+        optionsAr: [
+          "قضم اللسان والارتباك",
+          "سلس البول والنعاس",
+          "بداية بؤرية واضحة",
+          "العينان مغمضتان، حركات غير متزامنة ولا ارتباك ما بعد النوبة"
         ],
         correctIndex: 3,
         explanation: "These features suggest an alternative diagnosis.",
@@ -6468,6 +9060,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Latex",
           "Blood products"
         ],
+        optionsAr: [
+          "لدغات الحشرات",
+          "الطعام",
+          "اللّاتكس",
+          "منتجات الدم"
+        ],
         correctIndex: 1,
         explanation: "Food allergy dominates in childhood.",
         explanationAr: "حساسية الطعام تغلب في الطفولة."
@@ -6481,6 +9079,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Nebulised salbutamol",
           "Intramuscular adrenaline",
           "Intravenous steroid"
+        ],
+        optionsAr: [
+          "مضاد الهستامين الفموي",
+          "سالبوتامول بالمُنشِّق (Nebulised)",
+          "الأدرينالين العضلي",
+          "الستيرويد الوريدي"
         ],
         correctIndex: 2,
         explanation: "Adrenaline is the only first line drug.",
@@ -6496,6 +9100,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "The abdomen",
           "The anterolateral thigh"
         ],
+        optionsAr: [
+          "العضلة الدالية",
+          "الألية",
+          "البطن",
+          "الجانب الأمامي الوحشي للفخذ"
+        ],
         correctIndex: 3,
         explanation: "The thigh gives rapid absorption.",
         explanationAr: "الفخذ يعطي امتصاصاً سريعاً."
@@ -6509,6 +9119,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "0.1 mg/kg of 1 in 1000",
           "1 mg for all",
           "0.5 mg/kg"
+        ],
+        optionsAr: [
+          "0.01 مغم/كغ بنسبة 1 إلى 1000",
+          "0.1 مغم/كغ بنسبة 1 إلى 1000",
+          "1 مغم للجميع",
+          "0.5 مغم/كغ"
         ],
         correctIndex: 0,
         explanation: "This is the standard dose.",
@@ -6524,6 +9140,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Walking to the ambulance",
           "Head down over a chair"
         ],
+        optionsAr: [
+          "واقفاً",
+          "بشكل مسطح مع رفع الساقين، أو الجلوس في حال ضيق النفس",
+          "المشي إلى سيارة الإسعاف",
+          "الرأس للأسفل فوق كرسي"
+        ],
         correctIndex: 1,
         explanation: "Sudden standing can cause fatal collapse.",
         explanationAr: "الوقوف المفاجئ قد يسبب انهياراً قاتلاً."
@@ -6537,6 +9159,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "1 hour",
           "6 hours",
           "24 hours only if unwell"
+        ],
+        optionsAr: [
+          "30 دقيقة",
+          "ساعة واحدة",
+          "6 ساعات",
+          "24 ساعة فقط في حال سوء الحالة"
         ],
         correctIndex: 2,
         explanation: "Biphasic reactions can occur later.",
@@ -6552,6 +9180,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Sneezing",
           "Hoarse voice and stridor"
         ],
+        optionsAr: [
+          "حكة جلدية",
+          "ألم بطني خفيف",
+          "عطاس",
+          "صوت أجش وصرير"
+        ],
         correctIndex: 3,
         explanation: "Hoarseness and stridor indicate laryngeal oedema.",
         explanationAr: "البحة والصرير يدلان على وذمة حنجرية."
@@ -6565,6 +9199,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A rash is always present",
           "A rash excludes anaphylaxis",
           "Rash means severe disease"
+        ],
+        optionsAr: [
+          "يمكن أن يحدث التأق بدون طفح جلدي",
+          "الطفح الجلدي موجود دائماً",
+          "الطفح الجلدي ينفي حدوث التأق",
+          "الطفح الجلدي يعني مرضاً شديداً"
         ],
         correctIndex: 0,
         explanation: "Absence of rash does not exclude anaphylaxis.",
@@ -6580,6 +9220,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Kept at home",
           "Known only to the doctor"
         ],
+        optionsAr: [
+          "لفظية فقط",
+          "مكتوبة، مُشاركة مع المدرسة، ومُتدرَّب عليها",
+          "محفوظة في المنزل",
+          "معروفة لدى الطبيب فقط"
+        ],
         correctIndex: 1,
         explanation: "Schools and carers must know what to do.",
         explanationAr: "المدرسة ومقدمو الرعاية يجب أن يعرفوا."
@@ -6593,6 +9239,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Wait for a rash",
           "Give intramuscular adrenaline immediately",
           "Give oral fluids"
+        ],
+        optionsAr: [
+          "إعطاء مضاد هيستامين والمراقبة",
+          "انتظار ظهور الطفح",
+          "إعطاء الأدرينالين العضلي فوراً",
+          "إعطاء سوائل فموية"
         ],
         correctIndex: 2,
         explanation: "Collapse after exposure is anaphylaxis until proved otherwise.",
@@ -6608,6 +9260,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Say one device is enough for school",
           "Advise checking dates regularly and carrying two devices"
         ],
+        optionsAr: [
+          "القول إنه لا ينتهي صلاحيته أبداً",
+          "نصح باستخدامه فقط في الحالات الشديدة",
+          "القول إن جهازاً واحداً يكفي للمدرسة",
+          "نصح بفحص التواريخ بانتظام وحمل جهازين"
+        ],
         correctIndex: 3,
         explanation: "Out of date devices fail and two devices may be needed.",
         explanationAr: "المنتهي يفشل وقد يُحتاج جهازان."
@@ -6621,6 +9279,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Assume safe if no nuts listed",
           "Order fried food only",
           "Avoid all restaurants"
+        ],
+        optionsAr: [
+          "السؤال عن المكونات والتلوث التبادلي في كل مرة",
+          "افتراض الأمان إذا لم يتم ذكر المكسرات",
+          "طلب الطعام المقلي فقط",
+          "تجنب جميع المطاعم"
         ],
         correctIndex: 0,
         explanation: "Hidden ingredients and shared equipment cause reactions.",
@@ -6647,6 +9311,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "On admission",
           "When the family asks"
         ],
+        optionsAr: [
+          "في جولة العناية الأخيرة",
+          "بعد الخروج",
+          "عند القبول",
+          "عندما تسأل العائلة"
+        ],
         correctIndex: 2,
         explanation: "Home needs shape the whole plan.",
         explanationAr: "احتياجات المنزل تحدد الخطة."
@@ -6660,6 +9330,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Hospital history",
           "Parking rules",
           "Medicines, warning signs and who to call"
+        ],
+        optionsAr: [
+          "ساعات الزيارة",
+          "التاريخ المرضي بالمستشفى",
+          "قواعد وقوف السيارات",
+          "الأدوية، علامات التحذير، ومن يجب الاتصال به"
         ],
         correctIndex: 3,
         explanation: "These prevent harm at home.",
@@ -6675,6 +9351,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Save time",
           "Avoid written information"
         ],
+        optionsAr: [
+          "تأكيد الفهم من خلال طلب الشرح من العائلة",
+          "اختبار الذكاء",
+          "توفير الوقت",
+          "تجنب المعلومات المكتوبة"
+        ],
         correctIndex: 0,
         explanation: "It reveals gaps before discharge.",
         explanationAr: "يكشف الفجوات قبل الخروج."
@@ -6688,6 +9370,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "In plain language and the family's language",
           "Verbal only",
           "Very long and complete"
+        ],
+        optionsAr: [
+          "باللغة الإنجليزية التقنية فقط",
+          "بلغة بسيطة وبلغة العائلة",
+          "لفظية فقط",
+          "طويلة جداً وشاملة"
         ],
         correctIndex: 1,
         explanation: "Comprehension depends on language and literacy.",
@@ -6703,6 +9391,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Ask about barriers and involve social work",
           "Discharge anyway"
         ],
+        optionsAr: [
+          "إخبارهم بالمشي",
+          "إلغاء المتابعة",
+          "السؤال عن العوائق وإشراك الخدمة الاجتماعية",
+          "الخروج على أي حال"
+        ],
         correctIndex: 2,
         explanation: "Ask about transport costs and refer to social work for practical help.",
         explanationAr: "اسأل عن تكلفة المواصلات وأحل للخدمة الاجتماعية للمساعدة العملية."
@@ -6716,6 +9410,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A lecture",
           "Written warnings only",
           "One or two priority actions agreed with the family"
+        ],
+        optionsAr: [
+          "قائمة طويلة من التغييرات",
+          "محاضرة",
+          "تحذيرات مكتوبة فقط",
+          "إجراء واحد أو إجراءان ذو أولوية متفق عليهما مع العائلة"
         ],
         correctIndex: 3,
         explanation: "Focused goals are more likely to be achieved.",
@@ -6731,6 +9431,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A small flat",
           "A pet"
         ],
+        optionsAr: [
+          "عدم وجود تدفئة أو طعام في المنزل",
+          "أب أو أم مشغول",
+          "شقة صغيرة",
+          "حيوان أليف"
+        ],
         correctIndex: 0,
         explanation: "Basic needs must be met for safe care.",
         explanationAr: "الاحتياجات الأساسية شرط للرعاية الآمنة."
@@ -6744,6 +9450,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A child with asthma admitted twice this year",
           "A child with a new plaster",
           "A child with a cold"
+        ],
+        optionsAr: [
+          "طفل بعد سقوط بسيط",
+          "طفل مصاب بالربو تم قبوله مرتين هذا العام",
+          "طفل بجبيرة جديدة",
+          "طفل مصاب بالزكام"
         ],
         correctIndex: 1,
         explanation: "Repeat admissions signal high risk.",
@@ -6759,6 +9471,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "At every contact",
           "Never in hospital"
         ],
+        optionsAr: [
+          "عند دخول المدرسة فقط",
+          "في مرحلة الرضاعة فقط",
+          "في كل تواصل",
+          "أبدًا في المستشفى"
+        ],
         correctIndex: 2,
         explanation: "Every contact is a chance to catch up.",
         explanationAr: "كل تواصل فرصة للاستدراك."
@@ -6772,6 +9490,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Give verbal instructions only",
           "Delay discharge indefinitely",
           "Use a professional interpreter, written information in their language and teach-back"
+        ],
+        optionsAr: [
+          "طلب الترجمة من الطفل",
+          "إعطاء تعليمات لفظية فقط",
+          "تأجيل الخروج إلى أجل غير مسمى",
+          "استخدام مترجم محترف، معلومات مكتوبة بلغتهم، والشرح العكسي"
         ],
         correctIndex: 3,
         explanation: "Language barriers cause medication errors.",
@@ -6787,6 +9511,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Advise holding the baby",
           "Ignore it"
         ],
+        optionsAr: [
+          "ترتيب مقعد أو خطة نقل آمنة بديلة قبل الخروج",
+          "السفر بدون مقعد",
+          "نصح بحمل الطفل",
+          "تجاهل الأمر"
+        ],
         correctIndex: 0,
         explanation: "Safe transport is part of safe discharge.",
         explanationAr: "النقل الآمن جزء من الخروج الآمن."
@@ -6800,6 +9530,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A written plan shared with the community team and school",
           "No documentation",
           "A single phone call after a month"
+        ],
+        optionsAr: [
+          "رسالة لفظية",
+          "خطة مكتوبة مُشاركة مع فريق المجتمع والمدرسة",
+          "بدون توثيق",
+          "مكالمة هاتفية واحدة بعد شهر"
         ],
         correctIndex: 1,
         explanation: "Shared written plans prevent gaps.",
@@ -6826,6 +9562,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Relying on one test",
           "Holding several problems together and deciding what harms first"
         ],
+        optionsAr: [
+          "علاج تشخيص واحد في كل مرة",
+          "تجاهل العوامل الاجتماعية",
+          "الاعتماد على اختبار واحد",
+          "ربط عدة مشكلات ببعضها وتحديد ما يسبب الضرر أولاً"
+        ],
         correctIndex: 3,
         explanation: "Real children present with combined problems.",
         explanationAr: "الأطفال الحقيقيون يأتون بمشكلات مركبة."
@@ -6839,6 +9581,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Growth chart",
           "SBAR",
           "Pain score"
+        ],
+        optionsAr: [
+          "ABCDE",
+          "مخطط النمو",
+          "SBAR",
+          "درجة الألم"
         ],
         correctIndex: 0,
         explanation: "Airway, breathing and circulation come first.",
@@ -6854,6 +9602,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Sugar, breathing, airway, reaction",
           "Safety, balance, activity, rest"
         ],
+        optionsAr: [
+          "Signs, bloods, allergy, review (العلامات، تحاليل الدم، الحساسية، المراجعة)",
+          "Situation, background, assessment, recommendation (الوضع، الخلفية، التقييم، التوصية)",
+          "Sugar, breathing, airway, reaction (السكر، التنفس، مجرى الهواء، رد الفعل)",
+          "Safety, balance, activity, rest (السلامة، التوازن، النشاط، الراحة)"
+        ],
         correctIndex: 1,
         explanation: "It structures clinical handover.",
         explanationAr: "تبني التسليم الإكلينيكي."
@@ -6867,6 +9621,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "School name only",
           "Weight, allergies and access",
           "Parent's job"
+        ],
+        optionsAr: [
+          "الطعام المفضل",
+          "اسم المدرسة فقط",
+          "الوزن، الحساسية والوصول الوريدي",
+          "وظيفة الوالد"
         ],
         correctIndex: 2,
         explanation: "Doses and decisions depend on weight.",
@@ -6882,6 +9642,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "That the diagnosis was wrong",
           "That shock was present"
         ],
+        optionsAr: [
+          "أن الطفل قد شُفي",
+          "أنه لا حاجة لمراجعة أخرى",
+          "أن التشخيص كان خاطئاً",
+          "أن الصدمة كانت موجودة"
+        ],
         correctIndex: 3,
         explanation: "Response to treatment supports the diagnosis.",
         explanationAr: "الاستجابة للعلاج تدعم التشخيص."
@@ -6895,6 +9661,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Who is the parent",
           "What is the room number",
           "Has the child eaten"
+        ],
+        optionsAr: [
+          "هل هو مجرى الهواء أو التنفس أو الدورة الدموية، وهل تتدهور الحالة",
+          "من هو الوالد",
+          "ما هو رقم الغرفة",
+          "هل تناول الطفل طعاماً"
         ],
         correctIndex: 0,
         explanation: "Threat and trend guide action.",
@@ -6910,6 +9682,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "A message at the end of the shift",
           "A comment to a colleague"
         ],
+        optionsAr: [
+          "ملاحظة في الملف",
+          "طلب محدد مثل يُرجى المراجعة الآن",
+          "رسالة في نهاية المناوبة",
+          "تعليق لزميل"
+        ],
         correctIndex: 1,
         explanation: "Clear requests get clear responses.",
         explanationAr: "الطلبات الواضحة تحصل على استجابات واضحة."
@@ -6923,6 +9701,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Needs review",
           "Two year old with diarrhoea, shocked, responding to fluid",
           "Unwell since yesterday"
+        ],
+        optionsAr: [
+          "طفل مريض",
+          "بحاجة لمراجعة",
+          "طفل عمره سنتان مصاب بإسهال، في حالة صدمة، ويستجيب للسوائل",
+          "غير بحالة جيدة منذ الأمس"
         ],
         correctIndex: 2,
         explanation: "A good summary conveys the story and status.",
@@ -6938,6 +9722,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "It replaces observation",
           "The next nurse understands why the plan changed"
         ],
+        optionsAr: [
+          "يملأ الفراغ فقط",
+          "مطلوب قانونياً فقط",
+          "يستبدل الملاحظة",
+          "تدرك الممرضة التالية سبب تغير الخطة"
+        ],
         correctIndex: 3,
         explanation: "Reasoning supports continuity and safety.",
         explanationAr: "الاستدلال يدعم الاستمرارية والسلامة."
@@ -6951,6 +9741,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Discharge once medically stable",
           "Focus on the overdose only",
           "Ignore the home situation"
+        ],
+        optionsAr: [
+          "معالجة الاحتياجات الطبية والنفسية وحماية الطفل معاً",
+          "الخروج بمجرد الاستقرار طبياً",
+          "التركيز على الجرعة الزائدة فقط",
+          "تجاهل وضع المنزل"
         ],
         correctIndex: 0,
         explanation: "Integrated plans prevent repeat presentations.",
@@ -6966,6 +9762,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Document and move on",
           "Reassure the parent"
         ],
+        optionsAr: [
+          "انتظار الأرقام غير الطبيعية",
+          "التصعيد بناءً على القلق الإكلينيكي وإعادة التقييم",
+          "التوثيق والابتعاد",
+          "طمأنة الوالد"
+        ],
         correctIndex: 1,
         explanation: "Clinical intuition plus escalation prevents delay.",
         explanationAr: "الحدس الإكلينيكي مع التصعيد يمنع التأخير."
@@ -6979,6 +9781,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Telling a colleague informally",
           "Confirming the message was received and documenting the response",
           "Writing in the notes only"
+        ],
+        optionsAr: [
+          "إرسال رسالة والمغادرة",
+          "إخبار الزميل شفهياً",
+          "تأكيد استلام الرسالة وتوثيق الاستجابة",
+          "الكتابة في الملاحظات فقط"
         ],
         correctIndex: 2,
         explanation: "Confirmation prevents lost requests.",
@@ -7005,6 +9813,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Highlighting only",
           "Cramming the night before"
         ],
+        optionsAr: [
+          "الاسترجاع النشط والاختبار المتباعد",
+          "إعادة قراءة الملاحظات",
+          "التظليل فقط",
+          "الحشو في الليلة السابقة"
+        ],
         correctIndex: 0,
         explanation: "Testing yourself builds durable memory.",
         explanationAr: "اختبار نفسك يبني ذاكرة ثابتة."
@@ -7014,6 +9828,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "The lower limit of normal systolic pressure at 8 years is about:",
         questionAr: "الحد الأدنى الطبيعي للضغط الانقباضي في الثامنة نحو:",
         options: [
+          "60 mmHg",
+          "86 mmHg",
+          "110 mmHg",
+          "130 mmHg"
+        ],
+        optionsAr: [
           "60 mmHg",
           "86 mmHg",
           "110 mmHg",
@@ -7033,6 +9853,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "20 mL/kg of isotonic fluid",
           "100 mL/kg rapidly"
         ],
+        optionsAr: [
+          "5 mL/kg من الجلوكوز",
+          "50 mL/kg من المحلول الملحي",
+          "20 mL/kg من السوائل متساوية التوتر",
+          "100 mL/kg بسرعة"
+        ],
         correctIndex: 2,
         explanation: "Twenty millilitres per kilogram is standard.",
         explanationAr: "عشرون مليلتراً لكل كيلوغرام هي المعيار."
@@ -7046,6 +9872,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Paracetamol syrup",
           "Saline nasal drops",
           "Opioids"
+        ],
+        optionsAr: [
+          "محلول الإماهة الفموي",
+          "شراب الباراسيتامول",
+          "قطرات الأنف الملحية",
+          "المخدرات الأفيونية"
         ],
         correctIndex: 3,
         explanation: "Opioids can cause respiratory arrest.",
@@ -7061,6 +9893,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "5 mL/kg/hour",
           "10 mL/kg/hour"
         ],
+        optionsAr: [
+          "1 مل/كغ/ساعة",
+          "0.2 مل/كغ/ساعة",
+          "5 مل/كغ/ساعة",
+          "10 مل/كغ/ساعة"
+        ],
         correctIndex: 0,
         explanation: "This detects poor renal perfusion.",
         explanationAr: "هذا يكشف سوء التروية الكلوية."
@@ -7074,6 +9912,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "2 hours",
           "12 hours",
           "24 hours"
+        ],
+        optionsAr: [
+          "6 ساعات",
+          "ساعتان",
+          "12 ساعة",
+          "24 ساعة"
         ],
         correctIndex: 1,
         explanation: "Modern fasting guidance allows two hours.",
@@ -7089,6 +9933,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Weight in kilograms with an independent double check",
           "Relying on memory"
         ],
+        optionsAr: [
+          "تقدير الوزن",
+          "استخدام ملاعق المنزل",
+          "الوزن بالكิلوغرام مع التحقق المزدوج المستقل",
+          "الاعتماد على الذاكرة"
+        ],
         correctIndex: 2,
         explanation: "Correct weight and a second check catch most errors.",
         explanationAr: "الوزن الصحيح والتحقق الثاني يكتشفان معظم الأخطاء."
@@ -7102,6 +9952,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Calls the family",
           "Documents",
           "Addresses airway, breathing or circulation first"
+        ],
+        optionsAr: [
+          "يعطي تشخيصاً",
+          "يتصل بالعائلة",
+          "يوثق",
+          "يعالج مجرى الهواء أو التنفس أو الدورة الدموية أولاً"
         ],
         correctIndex: 3,
         explanation: "Immediate threats come before everything.",
@@ -7117,6 +9973,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Only doctors cause harm",
           "Documentation prevents all harm"
         ],
+        optionsAr: [
+          "معظم الضرر يأتي من مجموعة صغيرة من الأخطاء المتكررة",
+          "الأخطاء عشوائية ولا يمكن تفاديها",
+          "الأطباء وحدهم يسببون الضرر",
+          "التوثيق يمنع كل الضرر"
+        ],
         correctIndex: 0,
         explanation: "Systematic habits target known error types.",
         explanationAr: "العادات المنهجية تستهدف أنواع الخطأ المعروفة."
@@ -7130,6 +9992,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Withhold the drug and query the prescriber",
           "Give half the dose",
           "Ask the parent to decide"
+        ],
+        optionsAr: [
+          "إعطاؤه والمراقبة",
+          "حجب الدواء والاستعلام من الطبيب المعالج",
+          "إعطاء نصف الجرعة",
+          "طلب اتخاذ القرار من الوالد"
         ],
         correctIndex: 1,
         explanation: "A known allergy is a hard stop.",
@@ -7145,6 +10013,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "The child's clinical safety first, then the mother's concerns",
           "Ignoring both"
         ],
+        optionsAr: [
+          "مطالب الأم أولاً",
+          "الخروج السريع",
+          "السلامة الإكلينيكية للطفل أولاً، ثم مخاوف الأم",
+          "تجاهل الاثنين"
+        ],
         correctIndex: 2,
         explanation: "Clinical safety outranks comfort and conflict.",
         explanationAr: "السلامة الإكلينيكية تسبق الراحة والخلاف."
@@ -7158,6 +10032,12 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
           "Relying on the parent",
           "Waiting for abnormal blood results",
           "Trending early warning scores and escalating on concern"
+        ],
+        optionsAr: [
+          "ملاحظات فردية لكل مناوبة",
+          "الاعتماد على الوالد",
+          "انتظار نتائج الدم غير الطبيعية",
+          "متابعة اتجاهات درجات الإنذار المبكر والتصعيد عند القلق"
         ],
         correctIndex: 3,
         explanation: "Trends and concern detect deterioration early.",

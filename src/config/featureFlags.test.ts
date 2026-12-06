@@ -1,8 +1,10 @@
 import { FEATURE_FLAGS, isFeatureEnabled } from './featureFlags';
 
 describe('feature flags', () => {
-  it('enables only verified Phase 1 features by default', () => {
+  it('enables only verified Phase 1/2 features by default', () => {
     expect(isFeatureEnabled('nclexDiagnostic')).toBe(true);
+    expect(isFeatureEnabled('skillGalaxy')).toBe(true);
+    expect(isFeatureEnabled('bodyMapExplorer')).toBe(true);
   });
 
   it('keeps unbuilt/regulated modules off until they are real', () => {

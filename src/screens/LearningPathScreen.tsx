@@ -99,6 +99,23 @@ function Inner({ navigation }: { navigation?: AppNavigation }) {
           <Pressable onPress={() => nav?.navigate('Library')} accessibilityRole="button" accessibilityLabel="Search" style={hb}><Ionicons name="search" size={20} color={UI.text} /></Pressable>
         </View>
 
+        <View style={{ flexDirection: 'row', gap: 10, marginTop: 14 }}>
+          <Pressable onPress={() => nav?.navigate('SkillGalaxy')} accessibilityRole="button" accessibilityLabel="Open Skill Galaxy competency map" style={{ flex: 1 }}>
+            <Glass glow style={{ padding: 14, minHeight: 44 }}>
+              <Ionicons name="planet-outline" size={22} color={UI.cyan} />
+              <Text style={{ color: UI.text, fontSize: 14.5, fontWeight: '800', marginTop: 6 }}>Skill Galaxy</Text>
+              <Text style={{ color: UI.muted, fontSize: 11.5, marginTop: 2 }}>18 levels lit by your mastery</Text>
+            </Glass>
+          </Pressable>
+          <Pressable onPress={() => nav?.navigate('BodyMap')} accessibilityRole="button" accessibilityLabel="Open Body Map Explorer" style={{ flex: 1 }}>
+            <Glass style={{ padding: 14, minHeight: 44 }}>
+              <Ionicons name="body-outline" size={22} color={UI.cyan} />
+              <Text style={{ color: UI.text, fontSize: 14.5, fontWeight: '800', marginTop: 6 }}>Body Map</Text>
+              <Text style={{ color: UI.muted, fontSize: 11.5, marginTop: 2 }}>Lessons & questions by system</Text>
+            </Glass>
+          </Pressable>
+        </View>
+
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8, paddingVertical: 14 }} style={{ flex: 1 }}>
           {rows.map((r) => (
             <Pressable key={r.level} onPress={() => setPicked(r.level)} accessibilityRole="button" accessibilityLabel={`Show Level ${r.level}`}>

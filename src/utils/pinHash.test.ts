@@ -35,8 +35,9 @@ describe('owner PIN helpers', () => {
     expect(verifyOwnerPin(hash, '')).toBe(false);
   });
 
-  it('isValidOwnerPin enforces 4–12 digits', () => {
-    expect(isValidOwnerPin('1234')).toBe(true);
+  it('isValidOwnerPin enforces 6–12 digits for setup/change', () => {
+    expect(isValidOwnerPin('1234')).toBe(false);
+    expect(isValidOwnerPin('123456')).toBe(true);
     expect(isValidOwnerPin('123456789012')).toBe(true);
     expect(isValidOwnerPin('123')).toBe(false);
     expect(isValidOwnerPin('1234567890123')).toBe(false);

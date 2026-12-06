@@ -12,7 +12,9 @@ import {
 import type { AuthNavigation } from '../navigation/authRoutes';
 import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
 import Card from '../components/Card';
-import { initials, isValidPin, useProfileOptional } from '../state/ProfileContext';
+import { initials, useProfileOptional } from '../state/ProfileContext';
+import { loadValidStudentSession, signOutEverywhere } from '../student/account';
+import { changeMyPassword } from '../student/remote';
 import { useProgressOptional } from '../state/ProgressContext';
 import {
   APP_VERSION,
@@ -37,28 +39,13 @@ interface SettingsScreenProps {
  * Log Out.
  *
  * EVERY control works (persisted in AsyncStorage, key
- * '@nurseverse/settings/v1'). Named differences vs the reference —
- * all forced by the local-only truth, never by cutting corners:
- * - "Payment Methods" does not exist: the app takes no payments.
- *   The Account section instead has a "Local-Only Account" row that
- *   says so plainly.
- * - "Security & Privacy (Password, 2FA, login settings)" becomes a
- *   working local-PIN change (current PIN + new PIN + confirm). There
- *   is no 2FA and no login server, and the row says so.
- * - "Appearance — Dark Mode" is a fixed value, not a toggle: the navy
- *   theme is locked for the whole app. "Language — English" is fixed
- *   too (English first, Arabic explanation underneath, as everywhere).
- * - "Study Goals — Set Goals" has no goals feature behind it, so it
- *   is replaced by the working Daily Review Reminder (toggle + time).
- * - "Offline Downloads" becomes an info row: all content is already
- *   on-device, nothing needs downloading.
- * - "Reset Progress" is a real two-step reset: it erases progress +
- *   profile + store library + forum data + settings, in storage and
- *   in the live contexts.
- * - Help Center / Contact Us / Terms / About are expandable info
- *   rows with honest local-only text (there is no support team or
- *   server to contact).
- * - About shows Version 3.0.0, "local-only, no account, no cloud".
+ * '@nurseverse/settings/v1'). Truthful account model: the profile and
+ * settings live on this device; a server account (email/Google) holds
+ * identity, competency and synced progress. Password change updates
+ * the server password when a session exists and the device-unlock
+ * hash always; without a session it is device-only and says so.
+ * Log Out locks the profile AND revokes server sessions. Reset
+ * erases device data and sessions, not the server account.
  */
 export function SettingsDetail({ navigation }: SettingsScreenProps) {
   const { profile, signedIn, signOut, clearProfile, changePin } = useProfileOptional();
@@ -106,29 +93,47 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
     setExpanded((prev) => (prev === id ? null : id));
   };
 
-  const handleChangePin = () => {
+  const handleChangePin = async () => {
     setPinError(null);
     setPinMessage(null);
     if (!profile) {
       setPinError('No local profile exists yet.');
       return;
     }
-    if (!isValidPin(newPin)) {
-      setPinError('New PIN must be at least 4 characters.');
+    if (newPin.length < 8) {
+      setPinError('New password must be at least 8 characters (it is also the account password).');
       return;
     }
     if (newPin !== confirmPin) {
-      setPinError('New PIN and Confirm PIN do not match.');
+      setPinError('New password and Confirm do not match.');
       return;
     }
+    // Server first when a session exists, so device and account never
+    // silently diverge (the old flow changed only the device PIN).
+    const session = await loadValidStudentSession();
+    if (session) {
+      const changed = await changeMyPassword(session, newPin);
+      if (!changed.ok) {
+        setPinError(changed.reason ?? 'The server refused the new password.');
+        return;
+      }
+    }
     if (!changePin(currentPin, newPin)) {
-      setPinError('Current PIN is wrong. Try again.');
+      setPinError(
+        session
+          ? 'Server password changed, but the current device password was wrong — sign in with the new password to adopt it here.'
+          : 'Current password is wrong. Try again.',
+      );
       return;
     }
     setCurrentPin('');
     setNewPin('');
     setConfirmPin('');
-    setPinMessage('Local PIN changed. It is stored only on this device.');
+    setPinMessage(
+      session
+        ? 'Password changed on the server and this device. Only a hash is stored here.'
+        : 'Device password changed. No server session on this device, so the account password (if any) is unchanged.',
+    );
   };
 
   const handleTimeBlur = () => {
@@ -206,12 +211,12 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         ) : (
           <View style={styles.profileText}>
             <Text style={styles.profileName}>No local profile yet</Text>
-            <Text style={styles.profileRole}>Create one — it stays on this device only.</Text>
+            <Text style={styles.profileRole}>Create one — profile on-device, account syncs your record.</Text>
             <TouchableOpacity
               style={[sharedStyles.primaryButton, styles.createButton]}
               onPress={() => navigation?.navigate('CreateAccount')}
             >
-              <Text style={sharedStyles.primaryButtonText}>Create a local profile</Text>
+              <Text style={sharedStyles.primaryButtonText}>Create your account</Text>
             </TouchableOpacity>
           </View>
         )}
@@ -230,15 +235,17 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         {settingRow(
           'security',
           'Security & Privacy',
-          'Local PIN only — no password server, no 2FA',
+          'Account password — no 2FA yet',
           undefined,
           () => toggleExpanded('security'),
         )}
         {expanded === 'security' ? (
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
-              Your PIN is a simple lock stored only on this device. There is no account server
-              and no two-factor authentication.
+              This password unlocks this device (only a hash is stored here) and, when you are
+              signed in to your account, is changed on the server too. There is no two-factor
+              authentication yet. Session tokens are stored in app storage, which is not
+              encrypted.
             </Text>
             <Text style={styles.label}>Current PIN</Text>
             <TextInput
@@ -256,7 +263,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
               style={sharedStyles.input}
               value={newPin}
               onChangeText={setNewPin}
-              placeholder="New PIN — 4+ characters"
+              placeholder="New password — 8+ characters"
               placeholderTextColor={COLORS.mutedDark}
               secureTextEntry
               autoCapitalize="none"
@@ -277,24 +284,25 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
             {pinMessage ? <Text style={styles.success}>{pinMessage}</Text> : null}
             <TouchableOpacity
               style={[sharedStyles.primaryButton, styles.inlineButton]}
-              onPress={handleChangePin}
+              onPress={() => void handleChangePin()}
             >
-              <Text style={sharedStyles.primaryButtonText}>Change Local PIN</Text>
+              <Text style={sharedStyles.primaryButtonText}>Change password</Text>
             </TouchableOpacity>
           </View>
         ) : null}
         {settingRow(
           'local-account',
-          'Local-Only Account',
+          'Account',
           'No payment methods — the app takes no payments',
-          <Text style={styles.valueBadge}>On-device</Text>,
+          <Text style={styles.valueBadge}>Offline-first</Text>,
           () => toggleExpanded('local-account'),
         )}
         {expanded === 'local-account' ? (
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
-              There is no account on any server and no payment method to manage. Your profile,
-              progress, store library and forum posts live only in this phone&apos;s storage.
+              No payment method to manage. Your profile details, store library and forum posts
+              live on this device; your account email, competency record and synced progress
+              live on the server when you are signed in.
             </Text>
           </View>
         ) : null}
@@ -361,9 +369,9 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         {expanded === 'data' ? (
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
-              Everything is stored on this device only: profile, learning progress, store library
-              and forum posts. Nothing is uploaded and there is no cache to clear. Use “Reset
-              all local data” below to erase it all.
+              Profile details, store library and forum posts stay on this device. When signed
+              in, progress and competency records sync to your server account. Use “Reset all
+              local data” below to erase device data and sign out everywhere on this device.
             </Text>
           </View>
         ) : null}
@@ -441,8 +449,9 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         {expanded === 'reset' ? (
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
-              This erases EVERYTHING stored on this device: your profile, learning progress,
-              store library, forum posts and these settings. It cannot be undone.
+              This erases EVERYTHING stored on this device — profile, progress, store library,
+              forum posts, settings and server sessions. It does not delete your server account
+              or its synced records. It cannot be undone.
             </Text>
             {confirmReset ? (
               <>
@@ -485,10 +494,10 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         {expanded === 'help' ? (
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
-              • Your profile lives only on this device — sign-in just unlocks it.{'\n'}• Forgot
-              your PIN? The only recovery is Settings → Reset all local data, then create a new
-              profile.{'\n'}• Progress, store items and forum posts are saved on-device
-              automatically.
+              • Your profile details live on this device; your account syncs progress and
+              competency when signed in.{'\n'}• Forgot your password? Use “Forgot password?”
+              on the sign-in screen for an emailed reset link.{'\n'}• Progress, store items
+              and forum posts are saved on-device automatically.
             </Text>
           </View>
         ) : null}
@@ -498,8 +507,8 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         {expanded === 'contact' ? (
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
-              There is no support team or server to contact — NurseVerse V3 is a local-only app
-              with no account and no cloud. Everything you need is on this device.
+              There is no support team to contact yet. Account help is self-service: password
+              reset and confirmation resend are on the sign-in / create-account screens.
             </Text>
           </View>
         ) : null}
@@ -509,9 +518,10 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         {expanded === 'terms' ? (
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
-              Local-only terms: the app stores your profile, progress, store library and forum
-              posts on this device only. It collects nothing, uploads nothing, shows no ads and
-              takes no payments. Deleting the app or resetting local data erases everything.
+              Your profile details, store library and forum posts stay on this device. With an
+              account, your email, display name, competency record and synced progress are
+              stored on the server under row-level security. No ads, no payments. Resetting
+              local data erases this device and signs it out; it does not delete the account.
             </Text>
           </View>
         ) : null}
@@ -522,7 +532,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
               NurseVerse V3 — Global Nursing Education.{'\n'}Version {APP_VERSION}.{'\n'}
-              Local-only, no account, no cloud. Learn Today · Care Tomorrow.
+              Offline-first, with account sync. Learn Today · Care Tomorrow.
             </Text>
           </View>
         ) : null}
@@ -531,12 +541,13 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
       {/* Log Out */}
       <Card style={styles.logoutCard} onPress={() => {
         signOut();
+        void signOutEverywhere();
         navigation?.navigate('Welcome');
       }}>
         <View style={styles.row}>
           <View style={styles.rowText}>
             <Text style={styles.logoutTitle}>Log Out</Text>
-            <Text style={styles.rowSub}>Sign out from your local profile</Text>
+            <Text style={styles.rowSub}>Lock this profile and revoke server sessions</Text>
           </View>
           <Text style={styles.chevron}>›</Text>
         </View>
@@ -544,7 +555,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
 
       <Text style={styles.footer}>
         NurseVerse V3 · Version {APP_VERSION}
-        {'\n'}Local-only · No account · No cloud
+        {'\n'}Offline-first · Account sync when signed in
       </Text>
       {!settingsLoaded ? <Text style={styles.footer}>Loading settings…</Text> : null}
     </ScrollView>
@@ -768,8 +779,8 @@ const CY = '#19E6F4';
 
 const ROWS: { y: number; title: string; sub: string; open: string }[] = [
   { y: 266, title: 'Personal Information', sub: 'Name, email, phone, date of birth', open: 'Profile' },
-  { y: 330, title: 'Security & Privacy', sub: 'Change your local PIN (no cloud, no 2FA)', open: 'detail' },
-  { y: 395, title: 'Local-Only Account', sub: 'No payments, no server: your data stays here', open: 'detail' },
+  { y: 330, title: 'Security & Privacy', sub: 'Change your account password (no 2FA yet)', open: 'detail' },
+  { y: 395, title: 'Account', sub: 'No payments; account syncs your record', open: 'detail' },
   { y: 512, title: 'Notifications', sub: 'Manage your notification settings', open: 'detail' },
   { y: 577, title: 'Appearance', sub: 'Dark mode (fixed), language, theme', open: 'detail' },
   { y: 643, title: 'Language', sub: 'English with Arabic explanations', open: 'detail' },
@@ -779,7 +790,7 @@ const ROWS: { y: number; title: string; sub: string; open: string }[] = [
   { y: 951, title: 'Offline Downloads', sub: 'Nothing to download: content is on-device', open: 'detail' },
   { y: 1016, title: 'Reset Progress', sub: 'Reset your learning progress', open: 'detail' },
   { y: 1132, title: 'Help Center', sub: 'Find answers to common questions', open: 'detail' },
-  { y: 1193, title: 'Contact Us', sub: 'Local-only app: no support server', open: 'detail' },
+  { y: 1193, title: 'Contact Us', sub: 'Self-service account help', open: 'detail' },
   { y: 1256, title: 'Terms & Conditions', sub: 'Read our terms and privacy policy', open: 'detail' },
   { y: 1318, title: 'About NurseVerse', sub: `Version ${APP_VERSION}`, open: 'detail' },
   { y: 1397, title: 'Log Out', sub: 'Sign out from your account', open: 'logout' },
@@ -821,7 +832,7 @@ function SettingsScreenDesign({ navigation }: SettingsScreenProps) {
   const act = (o: string) => {
     if (o === 'detail') setDetail(true);
     else if (o === 'toggle') toggle();
-    else if (o === 'logout') { signOut(); navigation?.navigate('Welcome'); }
+    else if (o === 'logout') { signOut(); void signOutEverywhere(); navigation?.navigate('Welcome'); }
     else navigation?.navigate(o as never);
   };
   const on = settings.dailyReminderEnabled;

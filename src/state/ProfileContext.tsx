@@ -1,13 +1,15 @@
 /**
  * NurseVerse V3 — local profile state.
  *
- * There is NO server, NO account and NO cloud. A "profile" is a
- * single record stored in AsyncStorage on this device only
- * (key '@nurseverse/profile/v1'). "Sign in" only unlocks that
- * record; "sign out" only locks it again. The local PIN is a simple
- * on-device lock — it is stored in AsyncStorage, never sent
- * anywhere, and is NOT real security (anyone with the device and
- * the app data can read it). The UI says so plainly.
+ * The profile record (name, role, academic details) lives in
+ * AsyncStorage on this device (key '@nurseverse/profile/v1'); the
+ * server account, when one exists, is separate (src/student/*) and
+ * holds the email identity, competency record and synced progress.
+ * "Sign in" here unlocks the on-device record; the same password is
+ * the server password, so only its salted hash is stored — never the
+ * password itself. Legacy records that still carry a plaintext
+ * `localPin` are migrated to the hash on parse and the plaintext is
+ * dropped, so the next save erases it from storage.
  *
  * Follows the ProgressContext pattern (try/catch storage,
  * load-then-save with a hasLoadedRef guard, no-op optional hook).
@@ -23,6 +25,9 @@ import React, {
   useState,
 } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { hashLocalPin, verifyLocalPin } from '../utils/pinHash';
+
+export { hashLocalPin };
 
 export const PROFILE_STORAGE_KEY = '@nurseverse/profile/v1';
 
@@ -98,8 +103,8 @@ export interface UserProfile {
   country?: string;
   role: RoleId;
   academic: AcademicInfo;
-  /** Local on-device PIN (plain text in AsyncStorage — see header). */
-  localPin?: string;
+  /** Salted hash of the device-unlock password. Never the password. */
+  localPinHash?: string;
   /** ISO timestamp the profile was created. */
   createdAtISO: string;
 }
@@ -113,7 +118,7 @@ export interface CreateProfileInput {
   country?: string;
   role: RoleId;
   academic: AcademicInfo;
-  /** Required: 4+ characters, stored only on this device. */
+  /** Transient: hashed by buildProfile, never stored as typed. */
   localPin: string;
 }
 
@@ -145,7 +150,7 @@ export function parseProfile(raw: string | null): UserProfile | null {
   try {
     const parsed: unknown = JSON.parse(raw);
     if (typeof parsed !== 'object' || parsed === null) return null;
-    const p = parsed as Partial<UserProfile> & { signedIn?: unknown };
+    const p = parsed as Partial<UserProfile> & { signedIn?: unknown; localPin?: unknown };
     const name = asOptionalString(p.name);
     if (!name) return null;
     const role = typeof p.role === 'string' && (ROLES as { id: string }[]).some((r) => r.id === p.role)
@@ -160,7 +165,12 @@ export function parseProfile(raw: string | null): UserProfile | null {
       country: asOptionalString(p.country),
       role,
       academic: parseAcademic(p.academic),
-      localPin: asOptionalString(p.localPin),
+      localPinHash:
+        typeof p.localPinHash === 'string' && /^[0-9a-f]{64}$/.test(p.localPinHash)
+          ? p.localPinHash
+          : typeof p.localPin === 'string' && p.localPin.length > 0
+            ? hashLocalPin(p.localPin)
+            : undefined,
       createdAtISO:
         typeof p.createdAtISO === 'string' && p.createdAtISO.length > 0
           ? p.createdAtISO
@@ -231,7 +241,7 @@ export function buildProfile(input: CreateProfileInput): UserProfile {
     country: asOptionalString(input.country),
     role: input.role,
     academic: parseAcademic(input.academic),
-    localPin: input.localPin,
+    localPinHash: input.localPin ? hashLocalPin(input.localPin) : undefined,
     createdAtISO: new Date().toISOString(),
   };
 }
@@ -254,8 +264,8 @@ export function matchesIdentifier(profile: UserProfile, identifier: string): boo
 
 /** True when the PIN matches, or when the profile has no PIN stored. */
 export function checkPin(profile: UserProfile, pin: string): boolean {
-  if (!profile.localPin) return true;
-  return profile.localPin === pin;
+  if (!profile.localPinHash) return true;
+  return verifyLocalPin(profile.localPinHash, pin);
 }
 
 /** Pure sign-in check used by the provider and the tests. */
@@ -349,6 +359,12 @@ export interface ProfileContextValue {
     pin: string,
     rememberMe?: boolean,
   ) => { ok: true } | { ok: false; error: string };
+  /**
+   * The server just proved this password (e.g. after an email reset):
+   * adopt it as the device-unlock password and unlock. Without this a
+   * reset password can never unlock the stale local hash.
+   */
+  adoptPasswordAndSignIn: (pin: string, rememberMe?: boolean) => void;
   /** Locks the profile again. Data stays on the device. */
   signOut: () => void;
   /** Deletes the stored profile entirely (data reset uses this too). */
@@ -444,7 +460,8 @@ export function ProfileProvider({ children }: { children: React.ReactNode }) {
         const academic = patch.academic
           ? { ...prev.academic, ...parseAcademic(patch.academic) }
           : prev.academic;
-        const next: UserProfile = { ...prev, ...patch, academic };
+        const { localPin: _dropped, ...safePatch } = patch as typeof patch & { localPin?: string };
+        const next: UserProfile = { ...prev, ...safePatch, academic };
         if (typeof next.name === 'string') next.name = next.name.trim();
         return next.name.length > 0 ? next : prev;
       });
@@ -455,7 +472,7 @@ export function ProfileProvider({ children }: { children: React.ReactNode }) {
   const changePin = useCallback(
     (currentPin: string, newPin: string): boolean => {
       if (!profile || !checkPin(profile, currentPin) || !isValidPin(newPin)) return false;
-      setProfile((prev) => (prev ? { ...prev, localPin: newPin } : prev));
+      setProfile((prev) => (prev ? { ...prev, localPinHash: hashLocalPin(newPin) } : prev));
       return true;
     },
     [profile],
@@ -471,6 +488,12 @@ export function ProfileProvider({ children }: { children: React.ReactNode }) {
     },
     [profile],
   );
+
+  const adoptPasswordAndSignIn = useCallback((pin: string, rememberMe = true) => {
+    persistSignedInRef.current = rememberMe;
+    setProfile((prev) => (prev ? { ...prev, localPinHash: hashLocalPin(pin) } : prev));
+    setSignedIn(true);
+  }, []);
 
   const signOut = useCallback(() => {
     persistSignedInRef.current = false;
@@ -492,10 +515,11 @@ export function ProfileProvider({ children }: { children: React.ReactNode }) {
       updateProfile,
       changePin,
       signIn,
+      adoptPasswordAndSignIn,
       signOut,
       clearProfile,
     }),
-    [loaded, profile, signedIn, createProfile, updateProfile, changePin, signIn, signOut, clearProfile],
+    [loaded, profile, signedIn, createProfile, updateProfile, changePin, signIn, adoptPasswordAndSignIn, signOut, clearProfile],
   );
 
   return <ProfileContext.Provider value={value}>{children}</ProfileContext.Provider>;
@@ -518,6 +542,7 @@ const EMPTY_PROFILE: ProfileContextValue = {
   updateProfile: () => {},
   changePin: () => false,
   signIn: () => ({ ok: false, error: 'No local profile exists on this device yet.' }),
+  adoptPasswordAndSignIn: () => {},
   signOut: () => {},
   clearProfile: () => {},
 };

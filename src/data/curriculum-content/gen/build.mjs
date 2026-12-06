@@ -85,7 +85,7 @@ export function validateLesson(c, meta, errs) {
   const diff = { e: 0, m: 0, h: 0 };
   const idx = [0, 0, 0, 0];
   q.forEach((x, i) => {
-    const [d, st, sta, opts, ci, ex, exa] = x;
+    const [d, st, sta, opts, ci, ex, exa, optsAr] = x;
     const w = `q${i + 1}`;
     if (!(d in diff)) e(`${w} difficulty`);
     else diff[d]++;
@@ -98,6 +98,21 @@ export function validateLesson(c, meta, errs) {
     if (!Number.isInteger(ci) || ci < 0 || ci > 3) e(`${w} correct index`);
     else idx[ci]++;
     if (!ex || ex.length < 25 || !AR.test(exa) || exa.length < 20) e(`${w} explanations`);
+    // Arabic options (options-ar overlay, Phase 2): when present they must be
+    // four non-empty strings aligned with the English options. Purely
+    // numeric/symbol options and short abbreviations may stay as they are.
+    if (optsAr !== undefined) {
+      if (!Array.isArray(optsAr) || optsAr.length !== 4) e(`${w} needs 4 Arabic options`);
+      else {
+        optsAr.forEach((a, k) => {
+          if (!a || !a.trim()) e(`${w} empty Arabic option ${k}`);
+          else if (!AR.test(a) && /[A-Za-z]{3,}/.test(opts[k]) && a.trim().length > 12) {
+            e(`${w} Arabic option ${k} has no Arabic script`);
+          }
+        });
+        if (new Set(optsAr.map((a) => a.trim())).size !== 4) e(`${w} duplicate Arabic options`);
+      }
+    }
     const k = st.trim().toLowerCase();
     if (stems.has(k)) e(`${w} duplicate stem`);
     stems.add(k);
@@ -116,13 +131,51 @@ const ts = (obj) => JSON.stringify(obj, null, 2).replace(/"([A-Za-z_]\w*)":/g, '
 function balance(c) {
   const n = parseInt(c.id.slice(-3), 10);
   c.q = c.q.map((x, i) => {
-    const [d, st, sta, opts, ci, ex, exa] = x;
+    const [d, st, sta, opts, ci, ex, exa, optsAr] = x;
     const right = opts[ci];
     const rest = opts.filter((_, k) => k !== ci);
     const target = (i + n) % 4;
     const out = [...rest.slice(0, target), right, ...rest.slice(target)];
-    return [d, st, sta, out, target, ex, exa];
+    // Arabic options move with their English counterparts, so optionsAr[i]
+    // always translates options[i] and correctIndex is unchanged in meaning.
+    let outAr;
+    if (optsAr) {
+      const rightAr = optsAr[ci];
+      const restAr = optsAr.filter((_, k) => k !== ci);
+      outAr = [...restAr.slice(0, target), rightAr, ...restAr.slice(target)];
+    }
+    return [d, st, sta, out, target, ex, exa, outAr];
   });
+}
+
+// Authored Arabic answer options live in options-ar/lNN.mjs (Phase 2):
+// { lessonId: [{ en: [...4 authored English options], ar: [...4 Arabic] }] }.
+// The English snapshot must match the authored options exactly, so if a
+// question's options are ever edited the build fails loudly instead of
+// silently pairing Arabic text with the wrong English option. When an
+// overlay file exists for a level it must cover every lesson and question.
+async function attachArabicOptions(nn, items) {
+  const file = path.join(here, 'options-ar', `l${nn}.mjs`);
+  if (!fs.existsSync(file)) return;
+  const overlay = (await import(pathToFileURL(file).href)).default;
+  for (const c of items) {
+    const rows = overlay[c.id];
+    if (!rows) throw new Error(`options-ar/l${nn}.mjs: no Arabic options for ${c.id}`);
+    if (rows.length !== c.q.length) {
+      throw new Error(`options-ar/l${nn}.mjs: ${c.id} has ${rows.length} rows for ${c.q.length} questions`);
+    }
+    c.q = c.q.map((x, i) => {
+      const row = rows[i];
+      if (JSON.stringify(row.en) !== JSON.stringify(x[3])) {
+        throw new Error(
+          `options-ar/l${nn}.mjs: ${c.id} q${i + 1} English snapshot does not match authored options`,
+        );
+      }
+      return [...x.slice(0, 7), row.ar];
+    });
+  }
+  const extra = Object.keys(overlay).filter((id) => !items.some((c) => c.id === id));
+  if (extra.length) throw new Error(`options-ar/l${nn}.mjs: unknown lesson ids ${extra.join(', ')}`);
 }
 
 export async function load(nn) {
@@ -131,6 +184,7 @@ export async function load(nn) {
   const files = fs.readdirSync(dir).filter((f) => f.startsWith(`l${nn}-`) && f.endsWith('.mjs')).sort();
   const items = [];
   for (const f of files) items.push(...(await import(pathToFileURL(path.join(dir, f)).href)).default);
+  await attachArabicOptions(nn, items);
   items.forEach(balance);
   return { meta, items };
 }
@@ -180,8 +234,8 @@ export async function build(nn, { write = true } = {}) {
       description: `${c.q.length} NCLEX-style questions on ${m.title.toLowerCase()}.`,
       descriptionAr: `${c.q.length} سؤالاً على نمط NCLEX عن: ${c.tAr}.`,
       category: m.levelName, level: m.level,
-      questions: c.q.map(([, question, questionAr, options, correctIndex, explanation, explanationAr], i) => ({
-        id: `q-L${nn}-${n3}-${String(i + 1).padStart(2, '0')}`, question, questionAr, options, correctIndex, explanation, explanationAr,
+      questions: c.q.map(([, question, questionAr, options, correctIndex, explanation, explanationAr, optionsAr], i) => ({
+        id: `q-L${nn}-${n3}-${String(i + 1).padStart(2, '0')}`, question, questionAr, options, optionsAr, correctIndex, explanation, explanationAr,
       })),
     };
   });

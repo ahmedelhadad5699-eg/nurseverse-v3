@@ -24,6 +24,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "The chemical name",
           "The manufacturer’s code"
         ],
+        optionsAr: [
+          "اسم العلامة التجارية",
+          "الاسم العام",
+          "الاسم الكيميائي",
+          "رمز الشركة المصنعة"
+        ],
         correctIndex: 1,
         explanation: "The generic name is stable across brands and countries.",
         explanationAr: "الاسم الجنيس ثابت بين الأسماء التجارية والبلدان."
@@ -37,6 +43,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "mark high-alert drugs",
           "distinguish look-alike drug names",
           "identify the route"
+        ],
+        optionsAr: [
+          "إظهار الجرعة",
+          "تمييز الأدوية عالية الخطورة",
+          "تمييز أسماء الأدوية متشابهة المظهر",
+          "تحديد طريق الإعطاء"
         ],
         correctIndex: 2,
         explanation: "It highlights the difference between similar names.",
@@ -52,6 +64,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "replacing blood",
           "binding to a receptor, enzyme, transporter or channel"
         ],
+        optionsAr: [
+          "تغيير النظام الغذائي للمريض",
+          "تغيير درجة حرارة الجسم فقط",
+          "استبدال الدم",
+          "الارتباط بمستقبل أو إنزيم أو ناقل أو قناة"
+        ],
         correctIndex: 3,
         explanation: "Binding a target changes a physiological process.",
         explanationAr: "الارتباط بهدف يغير عملية فسيولوجية."
@@ -65,6 +83,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "an allergic reaction",
           "an unpredictable emergency",
           "a prescribing error"
+        ],
+        optionsAr: [
+          "عارض جانبي متوقع يتم التعامل معه",
+          "تفاعل تحسسي",
+          "حالة طارئة غير متوقعة",
+          "خطأ في الوصف"
         ],
         correctIndex: 0,
         explanation: "It follows from the mechanism and is anticipated.",
@@ -80,6 +104,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give half the dose",
           "ask a colleague to give it"
         ],
+        optionsAr: [
+          "إعطاؤه كما وُصف",
+          "التوقف والتوضيح مع الطبيب الوامف قبل الإعطاء",
+          "إعطاء نصف الجرعة",
+          "الطلب من زميل إعطاءه"
+        ],
         correctIndex: 1,
         explanation: "An unusual dose is a reason to stop and check, not to comply blindly.",
         explanationAr: "الجرعة غير المعتادة سبب للتوقف والتحقق لا للتنفيذ الأعمى."
@@ -93,6 +123,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "a dosing error",
           "the same receptor being present in the airways",
           "a drug interaction only"
+        ],
+        optionsAr: [
+          "تفاعل تحسسي تجاه القرص",
+          "خطأ في الجرعة",
+          "وجود المستقبل نفسه في المسالك الهوائية",
+          "تفاعل دوائي فقط"
         ],
         correctIndex: 2,
         explanation: "Blockade in the airway causes bronchospasm, a mechanism-based effect.",
@@ -108,6 +144,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "How much does it cost?",
           "Why is this prescribed, and what must I monitor?"
         ],
+        optionsAr: [
+          "ما لون القرص؟",
+          "من غيره يتناول هذا الدواء؟",
+          "كم يبلغ سعره؟",
+          "لماذا وُصف هذا، وما الذي يجب أن أراقب؟"
+        ],
         correctIndex: 3,
         explanation: "Indication and monitoring are the core nursing knowledge.",
         explanationAr: "الدليل والمراقبة هما المعرفة التمريضية الأساسية."
@@ -121,6 +163,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "only happens with overdoses",
           "is always mild",
           "only occurs with injections"
+        ],
+        optionsAr: [
+          "يمكن أن يحدث بأي جرعة وغالباً ما يكون غير متوقع",
+          "يحدث فقط مع الجرعات الزائدة",
+          "يكون خفيفاً دائماً",
+          "يحدث فقط مع الحقن"
         ],
         correctIndex: 0,
         explanation: "Adverse reactions are not simply dose-related.",
@@ -136,6 +184,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "It identifies the manufacturer",
           "It removes the need for consent"
         ],
+        optionsAr: [
+          "يستبدل حساب الجرعة",
+          "يتنبأ بالآثار والمراقبة اللازمة",
+          "يحدد الشركة المصنعة",
+          "يزيل الحاجة إلى الموافقة"
+        ],
         correctIndex: 1,
         explanation: "Mechanism predicts both benefit and harm.",
         explanationAr: "الميكانيزم يتوقع الفائدة والضرر."
@@ -149,6 +203,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give the drug and observe",
           "record it as an unverified allergy, investigate the drug history and avoid giving a similar agent",
           "record a specific drug allergy without evidence"
+        ],
+        optionsAr: [
+          "تجاهله لكونه غير مؤكد",
+          "إعطاء الدواء والمراقبة",
+          "تسجيله كحساسية غير مؤكدة، والتحقق من التاريخ الدوائي وتجنب إعطاء عامل مشابه",
+          "تسجيل حساسية دوائية محددة بدون دليل"
         ],
         correctIndex: 2,
         explanation: "An unverified reaction is documented as such and investigated, not dismissed or invented.",
@@ -164,6 +224,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "change the subject",
           "explain the different mechanisms if known, and check with the team if unsure"
         ],
+        optionsAr: [
+          "القول إنه قرار الطبيب",
+          "إخبارهم بتناول واحد فقط",
+          "تغيير الموضوع",
+          "شرح الميكانيزمات المختلفة إن وُجدت، والتحقق مع الفريق إن لم تكن متأكداً"
+        ],
         correctIndex: 3,
         explanation: "Explanation plus honesty about uncertainty supports adherence and trust.",
         explanationAr: "الشرح مع الصدق في عدم اليقين يدعم الالتزام والثقة."
@@ -177,6 +243,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Relying on the label colour",
           "Using brand names consistently",
           "Asking the patient to confirm the name"
+        ],
+        optionsAr: [
+          "استخدام الأسماء العامة، والحروف المميزة، وقراءة الاستطباب وليس الاسم فقط",
+          "الاعتماد على لون الملصق",
+          "استخدام أسماء العلامات التجارية باستمرار",
+          "طلب تأكيد الاسم من المريض"
         ],
         correctIndex: 0,
         explanation: "Generic names plus lettering plus indication checks catch look-alike errors.",
@@ -203,6 +275,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "the site of administration into the bloodstream",
           "the kidney into the urine"
         ],
+        optionsAr: [
+          "الدم إلى الأنسجة",
+          "الكبد إلى الصفراء",
+          "موقع الإعطاء إلى مجرى الدم",
+          "الكلى إلى البول"
+        ],
         correctIndex: 2,
         explanation: "It is the entry step into the circulation.",
         explanationAr: "هو خطوة الدخول إلى الدورة."
@@ -216,6 +294,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Subcutaneous",
           "Topical",
           "Intravenous"
+        ],
+        optionsAr: [
+          "فموي",
+          "تحت الجلد",
+          "موضعي",
+          "وريدي"
         ],
         correctIndex: 3,
         explanation: "No absorption step is needed for an intravenous dose.",
@@ -231,6 +315,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "colon",
           "mouth"
         ],
+        optionsAr: [
+          "الأمعاء الدقيقة",
+          "المعدة",
+          "القولون",
+          "الفم"
+        ],
         correctIndex: 0,
         explanation: "Surface area and blood supply are greatest there.",
         explanationAr: "المساحة والتروية أكبر هناك."
@@ -244,6 +334,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "avoid the gut and first-pass liver metabolism and act quickly",
           "reduce the dose only",
           "prevent addiction"
+        ],
+        optionsAr: [
+          "تحسين الطعم",
+          "تجنب القناة الهضمية والتمثيل الغذائي الأولي في الكبد والعمل بسرعة",
+          "تقليل الجرعة فقط",
+          "منع الإدمان"
         ],
         correctIndex: 1,
         explanation: "Direct venous drainage gives rapid onset.",
@@ -259,6 +355,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ask for an alternative route rather than deciding alone",
           "stop all medicines"
         ],
+        optionsAr: [
+          "طحن الأقراص في الماء",
+          "إعطاؤها على أي حال",
+          "طلب طريق بديل بدلاً من اتخاذ القرار بمفردك",
+          "إيقاف جميع الأدوية"
+        ],
         correctIndex: 2,
         explanation: "The route change needs an order because doses differ.",
         explanationAr: "تغيير الطريق يحتاج أمراً لأن الجرعات تختلف."
@@ -272,6 +374,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "The injection is in the wrong place",
           "The dose is too small",
           "Blood flow to the tissue is reduced"
+        ],
+        optionsAr: [
+          "الدواء يُدمر بواسطة الحمض",
+          "الحقن في المكان الخطأ",
+          "الجرعة صغيرة جداً",
+          "تدفق الدم إلى النسيج منخفض"
         ],
         correctIndex: 3,
         explanation: "Absorption depends on perfusion of the injection site.",
@@ -287,6 +395,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Good blood supply",
           "Taking the drug with water"
         ],
+        optionsAr: [
+          "تأخر إفراغ المعدة",
+          "مساحة سطحية كبيرة",
+          "إمداد دموي جيد",
+          "تناول الدواء مع الماء"
+        ],
         correctIndex: 0,
         explanation: "Slower emptying delays delivery to the small intestine.",
         explanationAr: "الإفراغ البطيء يؤخر الوصول إلى الأمعاء الدقيقة."
@@ -300,6 +414,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "check the correct formulation, give it separately and flush the tube",
           "give the intravenous form by tube",
           "skip the dose"
+        ],
+        optionsAr: [
+          "خلطه في التغذية",
+          "التحقق من الصياغة الصحيحة، وإعطاؤه بشكل منفصل وغسل الأنبوب",
+          "إعطاء الشكل الوريدي عبر الأنبوب",
+          "تخطي الجرعة"
         ],
         correctIndex: 1,
         explanation: "Formulation, separation and flushing prevent blockage and interaction.",
@@ -315,6 +435,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "The amount reaching the circulation differs",
           "Patients prefer it"
         ],
+        optionsAr: [
+          "الدواء يتغير لونه",
+          "التغليف مختلف",
+          "الكمية التي تصل إلى الدوران مختلفة",
+          "المرضى يفضلونه"
+        ],
         correctIndex: 2,
         explanation: "Bioavailability differs, so the dose must compensate.",
         explanationAr: "التوافر الحيوي يختلف فالجرعة يجب أن تعوض."
@@ -328,6 +454,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give a double dose",
           "stop the feed permanently",
           "separate the drug from the feed by pausing and flushing, as advised"
+        ],
+        optionsAr: [
+          "خلطه في التغذية",
+          "إعطاء جرعة مزدوجة",
+          "إيقاف التغذية بشكل دائم",
+          "فصل الدواء عن التغذية بالإيقاف والغسل، حسب التوجيهات"
         ],
         correctIndex: 3,
         explanation: "Separation prevents the binding that reduces absorption.",
@@ -343,6 +475,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A patient on a normal diet",
           "A patient with mild reflux"
         ],
+        optionsAr: [
+          "مريض يعاني من إسهال وقيء شديدين",
+          "مريض لديه قرحة ملتئمة",
+          "مريض على نظام غذائي عادي",
+          "مريض يعاني من ارتجاع خفيف"
+        ],
         correctIndex: 0,
         explanation: "Gastrointestinal loss and rapid transit reduce absorption.",
         explanationAr: "الفقد المعدي المعوي والمرور السريع يقللان الامتصاص."
@@ -356,6 +494,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Use the route the patient can tolerate and the order specifies, and never substitute alone",
           "Prefer oral whenever possible regardless",
           "Ask the family to choose"
+        ],
+        optionsAr: [
+          "اختيار الطريق الأسهل",
+          "استخدام الطريق الذي يطاق المريض ويحدده الأمر، وعدم الاستبدال بمفردك أبداً",
+          "تفضيل الفموي كلما أمكن بغض النظر",
+          "طلب اختيار العائلة"
         ],
         correctIndex: 1,
         explanation: "Tolerance plus the written order govern the choice.",
@@ -382,6 +526,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "the time of day only",
           "blood flow, tissue access and protein binding"
         ],
+        optionsAr: [
+          "لون القرص",
+          "طول المريض فقط",
+          "وقت اليوم فقط",
+          "تدفق الدم، والوصول إلى الأنسجة، والارتباط بالبروتين"
+        ],
         correctIndex: 3,
         explanation: "Perfusion, membranes and binding shape where drug goes.",
         explanationAr: "التروية والأغشية والارتباط تشكل أين يذهب الدواء."
@@ -395,6 +545,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Fat and skin",
           "Bone and cartilage",
           "Nails and hair"
+        ],
+        optionsAr: [
+          "الدماغ والقلب والكبد والكلى",
+          "الدهون والجلد",
+          "العظام والغضاريف",
+          "الأظافر والشعر"
         ],
         correctIndex: 0,
         explanation: "They are the best perfused.",
@@ -410,6 +566,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "no drug enters the brain",
           "drugs enter only by injection"
         ],
+        optionsAr: [
+          "جميع الأدوية تدخل الدماغ",
+          "بعض الأدوية لا تستطيع الوصول إلى الجهاز العصبي المركزي",
+          "لا يوجد دواء يدخل الدماغ",
+          "الأدوية تدخل عن طريق الحقن فقط"
+        ],
         correctIndex: 1,
         explanation: "It limits entry, and some drugs are chosen for their ability to cross.",
         explanationAr: "يحد الدخول وبعض الأدوية تُختار لقدرتها على العبور."
@@ -423,6 +585,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "metabolised fraction",
           "unbound (free) fraction",
           "excreted fraction"
+        ],
+        optionsAr: [
+          "الكسر المرتبط",
+          "الكسر الخاضع للأيض",
+          "الكسر الحر (غير المرتبط)",
+          "الكسر المُطرح"
         ],
         correctIndex: 2,
         explanation: "Only free drug leaves the blood and reaches the target.",
@@ -438,6 +606,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "assume it will be less effective",
           "monitor closely for toxicity at a standard dose and report unusual effects"
         ],
+        optionsAr: [
+          "زيادة الجرعة",
+          "إعطاؤه بشكل أسرع",
+          "افتراض أنه سيكون أقل فعالية",
+          "المراقبة بحذر لحدوث سمية بجرعة عادية والإبلاغ عن الآثار غير العادية"
+        ],
         correctIndex: 3,
         explanation: "More free drug means a stronger effect than expected.",
         explanationAr: "المزيد من الدواء الحر يعني أثراً أقوى من المتوقع."
@@ -451,6 +625,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "To reduce the cost",
           "To avoid monitoring",
           "To replace the maintenance dose"
+        ],
+        optionsAr: [
+          "للوصول إلى مستوى علاجي بسرعة في حجم توزيع كبير",
+          "لتقليل التكلفة",
+          "لتجنب المراقبة",
+          "لاستبدال جرعة الصيانة"
         ],
         correctIndex: 0,
         explanation: "It fills the volume before maintenance keeps it steady.",
@@ -466,6 +646,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A frail thin patient",
           "A patient with oedema only"
         ],
+        optionsAr: [
+          "مريض لديه ألبومين منخفض",
+          "مريض لديه كتلة دهون جسم عالية",
+          "مريض هزيل ونحيف",
+          "مريض يعاني من وذمة فقط"
+        ],
         correctIndex: 1,
         explanation: "A larger fat compartment increases the volume of distribution.",
         explanationAr: "الحيز الدهني الأكبر يزيد حجم التوزيع."
@@ -479,6 +665,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "It is excreted immediately",
           "It reaches the well-perfused brain quickly",
           "It has no protein binding"
+        ],
+        optionsAr: [
+          "يرتبط بالدهون أولاً",
+          "يُطرح فوراً",
+          "يصل إلى الدماغ مروى الدم بشكل جيد بسرعة",
+          "ليس له ارتباط بالبروتين"
         ],
         correctIndex: 2,
         explanation: "Cerebral blood flow delivers it almost immediately.",
@@ -494,6 +686,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "larger blood volume",
           "less muscle and water, so a higher concentration"
         ],
+        optionsAr: [
+          "أيض أسرع",
+          "ارتباط أكبر بالبروتين",
+          "حجم دم أكبر",
+          "كمية أقل من العضلات والماء، لذا تركيز أعلى"
+        ],
         correctIndex: 3,
         explanation: "A smaller volume of distribution raises concentration.",
         explanationAr: "حجم توزيع أصغر يرفع التركيز."
@@ -507,6 +705,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "reduced absorption",
           "faster excretion",
           "an allergic reaction"
+        ],
+        optionsAr: [
+          "الإزاحة تزيد من الكسر الحر",
+          "انخفاض الامتصاص",
+          "إطراح أسرع",
+          "تفاعل تحسسي"
         ],
         correctIndex: 0,
         explanation: "Displacement raises free drug and effect.",
@@ -522,6 +726,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "the barrier blocks all drugs in inflammation",
           "the dose is the same for all"
         ],
+        optionsAr: [
+          "جميع المضادات الحيوية تعبر بالتساوي",
+          "فقط الأدوية التي تعبر تصل إلى موقع العدوى",
+          "الحاجز يحجز جميع الأدوية في الالتهاب",
+          "الجرعة متساوية للجميع"
+        ],
         correctIndex: 1,
         explanation: "The target site must be reached for the drug to work.",
         explanationAr: "يجب الوصول إلى الموقع الهدف ليعمل الدواء."
@@ -535,6 +745,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Only the liver matters",
           "The same dose can produce different concentrations in different patients",
           "Binding has no clinical effect"
+        ],
+        optionsAr: [
+          "التوزيع لا يؤثر على الجرعات",
+          "الكبد مهم فقط",
+          "الجرعة نفسها يمكن أن تنتج تراكيز مختلفة في مرضى مختلفين",
+          "الارتباط ليس له تأثير سريري"
         ],
         correctIndex: 2,
         explanation: "Body composition and binding make dosing individual.",
@@ -561,6 +777,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "larger in molecular size",
           "unable to leave the liver"
         ],
+        optionsAr: [
+          "أقل نشاطاً وأكثر ذوباناً في الماء للإطراح",
+          "أنشط وأكثر ذوباناً في الدهون",
+          "أكبر في الحجم الجزيئي",
+          "غير قادر على مغادرة الكبد"
+        ],
         correctIndex: 0,
         explanation: "The change prepares it for renal excretion.",
         explanationAr: "التغيير يهيئه للإخراج الكلوي."
@@ -574,6 +796,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "an oral dose may be much larger than an intravenous dose",
           "liver disease has no effect",
           "all drugs are prodrugs"
+        ],
+        optionsAr: [
+          "الأدوية الفموية تعمل بشكل أسرع",
+          "الجرعة الفموية قد تكون أكبر بكثير من الجرعة الوريدية",
+          "مرض الكبد ليس له تأثير",
+          "جميع الأدوية طلائع أدويّة"
         ],
         correctIndex: 1,
         explanation: "The liver removes part of the dose before it reaches the body.",
@@ -589,6 +817,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Rifampicin",
           "Grapefruit juice"
         ],
+        optionsAr: [
+          "إرثرومايسين",
+          "كيتوكونازول",
+          "ريفامبيسين",
+          "عصير الجريب فروت"
+        ],
         correctIndex: 2,
         explanation: "Inducers speed the metabolism of other drugs.",
         explanationAr: "المحرضات تسرع أيض أدوية أخرى."
@@ -602,6 +836,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "is excreted unchanged",
           "has no side effects",
           "becomes active after metabolism"
+        ],
+        optionsAr: [
+          "لا يخضع للأيض أبداً",
+          "يُطرح دون تغيير",
+          "ليس له آثار جانبية",
+          "يصبح نشطاً بعد الأيض"
         ],
         correctIndex: 3,
         explanation: "It needs metabolic conversion to work.",
@@ -617,6 +857,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give it intramuscularly instead",
           "assume it will be ineffective"
         ],
+        optionsAr: [
+          "المراقبة بحذر للتهدئة المفرطة والإبلاغ عنها",
+          "زيادة الجرعة",
+          "إعطاؤه عضلياً بدلاً من ذلك",
+          "افتراض أنه سيكون غير فعال"
+        ],
         correctIndex: 0,
         explanation: "Slower metabolism causes accumulation and oversedation.",
         explanationAr: "الأيض الأبطأ يسبب التراكم وفرط التهدئة."
@@ -630,6 +876,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "It inhibits enzymes and raises drug levels",
           "It has no effect",
           "It only changes the taste"
+        ],
+        optionsAr: [
+          "يحرض الإنزيمات ويخفض المستويات",
+          "يثبط الإنزيمات ويرفع مستويات الدواء",
+          "ليس له تأثير",
+          "يغير الطعم فقط"
         ],
         correctIndex: 1,
         explanation: "Inhibition can push levels into the toxic range.",
@@ -645,6 +897,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "add up the total daily paracetamol and prevent overdose",
           "stop all analgesia"
         ],
+        optionsAr: [
+          "تجاهل المنتج المركب",
+          "إعطاء جرعة إضافية للألم",
+          "جمع إجمالي الباراسيتامول اليومي ومنع الجرعة الزائدة",
+          "إيقاف جميع المسكنات"
+        ],
         correctIndex: 2,
         explanation: "Duplicate paracetamol is a common and dangerous overdose source.",
         explanationAr: "تكرار الباراسيتامول مصدر شائع وخطير للجرعة الزائدة."
@@ -658,6 +916,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A low white cell count",
           "A raised potassium",
           "A rising international normalised ratio and low albumin"
+        ],
+        optionsAr: [
+          "ارتفاع تعداد الصفائح",
+          "انخفاض تعداد خلايا الدم البيضاء",
+          "بوتاسيوم مرتفع",
+          "ارتفاع النسبة المعيارية الدولية (INR) وألبومين منخفض"
         ],
         correctIndex: 3,
         explanation: "Clotting factors and albumin are made by the liver.",
@@ -673,6 +937,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "The patient forgot doses",
           "Interactions are always immediate"
         ],
+        optionsAr: [
+          "التحريض والتبييض الإنزيمي يستغرقان أيامهما للتطور",
+          "الدواء لم يُمتص",
+          "المريض نسي الجرعات",
+          "التفاعلات فورية دائماً"
+        ],
         correctIndex: 0,
         explanation: "Enzyme changes are gradual in onset and offset.",
         explanationAr: "تغيرات الإنزيمات تدريجية في الظهور والانتهاء."
@@ -686,6 +956,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "consider accumulation from reduced metabolism and escalate",
           "assume it is dementia",
           "give a stimulant"
+        ],
+        optionsAr: [
+          "زيادة الجرعة للألم",
+          "اعتبار التراكم الناتج عن انخفاض الأيض والتصعيد",
+          "افتراض أنه خرف",
+          "إعطاء منبه"
         ],
         correctIndex: 1,
         explanation: "Congested liver metabolism plus opioid can cause accumulation and delirium.",
@@ -701,6 +977,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A patient with cirrhosis on a narrow-therapeutic-index drug",
           "A patient with mild eczema"
         ],
+        optionsAr: [
+          "مريض لديه كسراً ملتئماً",
+          "مريض يتناول فيتامينات",
+          "مريض يعاني من تشمع كبد على دواء ذي نافذة علاجية ضيقة",
+          "مريض يعاني من إكزيما خفيفة"
+        ],
         correctIndex: 2,
         explanation: "Liver impairment plus a narrow margin is the highest risk combination.",
         explanationAr: "ضعف الكبد مع هامش ضيق أعلى مزيج خطر."
@@ -714,6 +996,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Avoid all drugs",
           "Double the dose to compensate",
           "Start low, go slow, review the effect and avoid duplicate paracetamol"
+        ],
+        optionsAr: [
+          "استخدم جرعات البالغين العادية",
+          "تجنب جميع الأدوية",
+          "مضاعفة الجرعة للتعويض",
+          "ابدأ منخفضاً، وتط ببطء، وراجع التأثير وتجنب تكرار الباراسيتامول"
         ],
         correctIndex: 3,
         explanation: "Reduced metabolism requires lower, reviewed dosing.",
@@ -740,6 +1028,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "the time the drug takes to be absorbed",
           "the duration of the prescription"
         ],
+        optionsAr: [
+          "الوقت اللازم للوصول إلى ذروة المستوى",
+          "الوقت اللازم لانخفاض الكمية في الجسم إلى النصف",
+          "الوقت الذي يستغرقه الدواء لكي يُمتص",
+          "مدة الوصفة الطبية"
+        ],
         correctIndex: 1,
         explanation: "It describes elimination speed.",
         explanationAr: "يصف عمر النصف سرعة إخراج الدواء من الجسم."
@@ -753,6 +1047,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "the lung",
           "the kidney",
           "breast milk"
+        ],
+        optionsAr: [
+          "الجلد",
+          "الرئة",
+          "الكلى",
+          "حليب الثدي"
         ],
         correctIndex: 2,
         explanation: "Water-soluble drugs and metabolites leave in urine.",
@@ -768,6 +1068,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "one hour",
           "four to five half-lives"
         ],
+        optionsAr: [
+          "عمر نصف واحد",
+          "عشرة أعمار نصف",
+          "ساعة واحدة",
+          "أربعة إلى خمسة أعمار نصف"
+        ],
         correctIndex: 3,
         explanation: "In equals out at that point.",
         explanationAr: "يتساوى الداخل والخارج عند تلك النقطة."
@@ -781,6 +1087,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "about a week",
           "about a month",
           "two hours"
+        ],
+        optionsAr: [
+          "حوالي يوم واحد",
+          "حوالي أسبوع واحد",
+          "حوالي شهر واحد",
+          "ساعتان"
         ],
         correctIndex: 0,
         explanation: "Four to five half-lives is roughly 20 hours.",
@@ -796,6 +1108,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give it more often",
           "stop all drugs"
         ],
+        optionsAr: [
+          "إعطاء الجرعة القياسية",
+          "فحص الكرياتينين ومعدل الترشيح الكبيري eGFR والتأكد من تعديل الجرعة",
+          "إعطاؤه بتكرار أكبر",
+          "إيقاف جميع الأدوية"
+        ],
         correctIndex: 1,
         explanation: "Reduced clearance risks accumulation and toxicity.",
         explanationAr: "انخفاض التصفية يخاطر بالتراكم والسمية."
@@ -809,6 +1127,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A vitamin supplement",
           "A drug with a short half-life",
           "A drug given weekly"
+        ],
+        optionsAr: [
+          "دواء ذو عمر نصف طويل",
+          "مكمل فيتاميني",
+          "دواء ذو عمر نصف قصير",
+          "دواء يُعطى أسبوعياً"
         ],
         correctIndex: 2,
         explanation: "The level falls quickly when the half-life is short.",
@@ -824,6 +1148,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "It is only a habit",
           "The session removes drug from the circulation"
         ],
+        optionsAr: [
+          "الغسيل الكلوي يزيد الامتصاص",
+          "يقلل الآثار الجانبية",
+          "مجرد عادة",
+          "الجلسة تزيل الدواء من الدورة الدموية"
+        ],
         correctIndex: 3,
         explanation: "Removal during dialysis lowers the level.",
         explanationAr: "الإزالة أثناء الغسيل تخفض المستوى."
@@ -837,6 +1167,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A normal urine output",
           "A stable weight",
           "A mild headache"
+        ],
+        optionsAr: [
+          "انخفاض إخراج البول مع ارتفاع الكرياتينين",
+          "إخراج بول طبيعي",
+          "وزن مستقر",
+          "صداع خفيف"
         ],
         correctIndex: 0,
         explanation: "Both indicate reduced renal elimination.",
@@ -852,6 +1188,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give an extra dose",
           "restart it immediately"
         ],
+        optionsAr: [
+          "افتراض أنه زال تماماً",
+          "فحص عدد أعمار النصف التي مضت وتأكيد الخطة مع الفريق",
+          "إعطاء جرعة إضافية",
+          "إعادة البدء به فوراً"
+        ],
         correctIndex: 1,
         explanation: "A long half-life means the drug may still be active.",
         explanationAr: "عمر النصف الطويل يعني أن الدواء قد يبقى فعالاً."
@@ -865,6 +1207,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "increase the dose",
           "report it and request a dose review before the next dose",
           "give the next dose early"
+        ],
+        optionsAr: [
+          "الاستمرار بنفس الجرعة",
+          "زيادة الجرعة",
+          "الإبلاغ عنه وطلب مراجعة الجرعة قبل الجرعة التالية",
+          "إعطاء الجرعة التالية مبكراً"
         ],
         correctIndex: 2,
         explanation: "Worsening renal function risks toxic accumulation.",
@@ -880,6 +1228,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Only the route matters",
           "Absorption, distribution, metabolism and excretion all vary"
         ],
+        optionsAr: [
+          "العلامة التجارية للدواء وحدها المهمة",
+          "وزن الجسم وحده المهم",
+          "طريق الإعطاء وحده المهم",
+          "الامتصاص والتوزيع والايض والإخراج كلها تختلف"
+        ],
         correctIndex: 3,
         explanation: "All four pharmacokinetic processes vary between people.",
         explanationAr: "العمليات الأربع تختلف بين الناس."
@@ -893,6 +1247,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "it does not build up at all",
           "the dose is increased weekly",
           "the drug is not absorbed"
+        ],
+        optionsAr: [
+          "عند المستوى الثابت، الكمية الداخلة تساوي الكمية الخارجة كل يوم",
+          "لا يتراكم على الإطلاق",
+          "تُزاد الجرعة أسبوعياً",
+          "الدواء لا يُمتص"
         ],
         correctIndex: 0,
         explanation: "Steady state balances input and output.",
@@ -919,6 +1279,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "binds a receptor and produces a response",
           "has no target"
         ],
+        optionsAr: [
+          "يحجب مستقبلاً دون إحداث استجابة",
+          "يُدمر المستقبل",
+          "يرتبط بمستقبل ويُحدث استجابة",
+          "ليس له هدف"
+        ],
         correctIndex: 2,
         explanation: "It activates the receptor like the natural messenger.",
         explanationAr: "يفعّل المستقبل كالرسول الطبيعي."
@@ -932,6 +1298,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "increases receptor numbers",
           "acts only on enzymes",
           "binds without producing a response and prevents the messenger binding"
+        ],
+        optionsAr: [
+          "يُحدث استجابة أقوى",
+          "يزيد عدد المستقبلات",
+          "يعمل على الأنزيمات فقط",
+          "يرتبط دون إحداث استجابة ويمنع ارتباط الناقل"
         ],
         correctIndex: 3,
         explanation: "It blocks rather than activates.",
@@ -947,6 +1319,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "an enzyme inhibitor",
           "a competitive blocker of histamine"
         ],
+        optionsAr: [
+          "ناهض لمستقبلات بيتا-2",
+          "مضاد لمستقبلات بيتا-2",
+          "مثبط أنزيم",
+          "حاجب تنافسي للهستامين"
+        ],
         correctIndex: 0,
         explanation: "Activation opens the airway.",
         explanationAr: "التنشيط يفتح مجرى الهواء."
@@ -960,6 +1338,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "more drug adds side effects without more benefit",
           "the drug is not absorbed",
           "the effect doubles"
+        ],
+        optionsAr: [
+          "يصبح الدواء مضاداً",
+          "المزيد من الدواء يضيف آثاراً جانبية دون فائدة إضافية",
+          "الدواء لا يُمتص",
+          "يتضاعف الأثر"
         ],
         correctIndex: 1,
         explanation: "Receptors are saturated so extra drug only harms.",
@@ -975,6 +1359,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "explain the ceiling effect and escalate if the prescribed dose is not controlling symptoms",
           "double the dose permanently"
         ],
+        optionsAr: [
+          "إعطاء أي عدد من البخات يُطلب",
+          "الرفض وعدم قول شيء",
+          "شرح أثر السقف والتصعيد إذا كانت الجرعة الموصوفة لا تسيطر على الأعراض",
+          "مضاعفة الجرعة بشكل دائم"
+        ],
         correctIndex: 2,
         explanation: "Extra puffs add tremor and tachycardia; poor control needs review.",
         explanationAr: "البخات الزائدة تضيف رجفة وتسارعاً وضعف التحكم يحتاج مراجعة."
@@ -988,6 +1378,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "increases opioid metabolism",
           "is a partial agonist",
           "blocks opioid receptors and reverses the effect"
+        ],
+        optionsAr: [
+          "يُنشط مستقبلات الأفيون",
+          "يزيد أيُض الأفيون",
+          "ناهض جزئي",
+          "يحجب مستقبلات الأفيون ويعكس الأثر"
         ],
         correctIndex: 3,
         explanation: "Antagonism at the receptor reverses the depression.",
@@ -1003,6 +1399,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "The drug causes bradycardia only at night",
           "The drug has no cardiac effect"
         ],
+        optionsAr: [
+          "الدواء يحجب استجابة القلب للأدرينالين",
+          "الدواء يرفع ضغط الدم",
+          "الدواء يسبب بطء القلب ليلاً فقط",
+          "الدواء ليس له أثر قلبي"
+        ],
         correctIndex: 0,
         explanation: "The normal compensatory signal is blunted.",
         explanationAr: "الإشارة التعويضية الطبيعية تتبلد."
@@ -1016,6 +1418,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "its block can be overcome by more agonist",
           "it always produces a response",
           "it acts only on the kidney"
+        ],
+        optionsAr: [
+          "لا يرتبط بالمستقبل أبداً",
+          "يمكن التغلب على حظره بزيادة الناهض",
+          "يُحدث استجابة دائماً",
+          "يعمل على الكلى فقط"
         ],
         correctIndex: 1,
         explanation: "Competition can be out-competed by raising agonist concentration.",
@@ -1031,6 +1439,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "reduce the total response by occupying receptors",
           "act as an antidote for all drugs"
         ],
+        optionsAr: [
+          "يزيد الاستجابة بما يتجاوز الناهض الكامل",
+          "ليس له أثر",
+          "يقلل الاستجابة الكلية باحتلال المستقبلات",
+          "يعمل كمضاد لجميع الأدوية"
+        ],
         correctIndex: 2,
         explanation: "It occupies receptors while producing less effect.",
         explanationAr: "يشغل المستقبلات منتجاً أثراً أقل."
@@ -1044,6 +1458,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "a dosing error",
           "an interaction with food",
           "blockade of beta-2 receptors in the airway as well"
+        ],
+        optionsAr: [
+          "تفاعل تحسسي فقط",
+          "خطأ في الجرعة",
+          "تفاعل مع الطعام",
+          "حصار مستقبلات بيتا-2 في المجرى الهوائي أيضاً"
         ],
         correctIndex: 3,
         explanation: "Non-selective blockade affects airway receptors, not only the heart.",
@@ -1059,6 +1479,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Is the box empty?",
           "Was it charted?"
         ],
+        optionsAr: [
+          "هل تغير الأثر المستهدف، مثل معدل ضربات القلب أو التدفق الذروي؟",
+          "هل أخذ المريض الدواء؟",
+          "هل العلبة فارغة؟",
+          "هل تم تخطيطه؟"
+        ],
         correctIndex: 0,
         explanation: "The measured target effect is the evidence of action.",
         explanationAr: "الأثر المقاس على الهدف هو دليل الفعل."
@@ -1072,6 +1498,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Assess adherence, absorption, interactions and the dose before concluding it does not work",
           "Change the drug yourself",
           "Assume the patient is non-compliant"
+        ],
+        optionsAr: [
+          "مضاعفة الجرعة",
+          "تقييم الالتزام والامتصاص والتفاعلات والجرعة قبل الاستنتاج أنه غير فعال",
+          "تغيير الدواء بنفسك",
+          "افتراض أن المريض غير ملتزم"
         ],
         correctIndex: 1,
         explanation: "Several factors can explain a poor response, and each is checked.",
@@ -1098,6 +1530,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "the dose can be doubled safely",
           "the effective dose is close to the toxic dose"
         ],
+        optionsAr: [
+          "الدواء ليس له آثار جانبية",
+          "الدواء لا يُمتص",
+          "يمكن مضاعفة الجرعة بأمان",
+          "الجرعة الفعالة قريبة من الجرعة السامة"
+        ],
         correctIndex: 3,
         explanation: "A small error can cause harm.",
         explanationAr: "خطأ صغير قد يسبب ضرراً."
@@ -1111,6 +1549,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Paracetamol at normal doses",
           "Vitamin C",
           "Saline"
+        ],
+        optionsAr: [
+          "ديجوكسين",
+          "باراسيتامول بالجرعات العادية",
+          "فيتامين C",
+          "محلول ملحي"
         ],
         correctIndex: 0,
         explanation: "Digoxin is a classic narrow-index drug needing level monitoring.",
@@ -1126,6 +1570,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Serum lithium",
           "Peak flow"
         ],
+        optionsAr: [
+          "جلوكوز الدم",
+          "نسبة التطبيع الدولية",
+          "ليثيوم السيروم",
+          "معدل التدفق القسري"
+        ],
         correctIndex: 1,
         explanation: "It measures the anticoagulant effect.",
         explanationAr: "يقيس أثر مضاد التخثر."
@@ -1139,6 +1589,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "salbutamol",
           "digoxin",
           "omeprazole"
+        ],
+        optionsAr: [
+          "باراسيتامول",
+          "سالبوتامول",
+          "ديجوكسين",
+          "اوميبرازول"
         ],
         correctIndex: 2,
         explanation: "That combination is the digoxin signature.",
@@ -1154,6 +1610,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ignore it as mild",
           "hold the next dose, report and arrange a level as ordered"
         ],
+        optionsAr: [
+          "إعطاء الجرعة القادمة مبكراً",
+          "زيادة السوائل فقط",
+          "تجاهلها كأمر بسيط",
+          "حجز الجرعة القادمة، الإبلاغ عنها وترتيب فحص للمستوى حسب الطلب"
+        ],
         correctIndex: 3,
         explanation: "Those are toxicity signs needing level and review.",
         explanationAr: "هذه علامات سمية تحتاج مستوى ومراجعة."
@@ -1167,6 +1629,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "It changes the cost",
           "It affects the tube colour",
           "It only matters for oral drugs"
+        ],
+        optionsAr: [
+          "المستوى المأخوذ في نقطة خاطئة من الفاصل الزمني غير قابل للتفسير",
+          "يغير التكلفة",
+          "يؤثر على لون الأنبوب",
+          "يهم الأدوية الفموية فقط"
         ],
         correctIndex: 0,
         explanation: "Trough and peak values mean different things.",
@@ -1182,6 +1650,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "checks the label only",
           "watches the first nurse calculate"
         ],
+        optionsAr: [
+          "التوقيع بعد الممرض الأول",
+          "إعادة الحساب دون رؤية إجابة الأول",
+          "التحقق من الملصق فقط",
+          "مراقبة الممرض الأول وهو يحسب"
+        ],
         correctIndex: 1,
         explanation: "Independence is what catches the error.",
         explanationAr: "الاستقلال هو ما يكشف الخطأ."
@@ -1195,6 +1669,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A patient on saline",
           "An older patient with renal impairment on digoxin",
           "A patient with a sprained ankle"
+        ],
+        optionsAr: [
+          "بالغ سليم يتناول فيتاميناً",
+          "مريض يتناول محولاً ملحياً",
+          "مريض مسن يعاني من قصور كلوي ويتناول ديجوكسين",
+          "مريض مصاب بالتواء في الكاحل"
         ],
         correctIndex: 2,
         explanation: "Age and reduced clearance both raise the level.",
@@ -1210,6 +1690,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "document and continue",
           "report the signs as possible toxicity and check the level"
         ],
+        optionsAr: [
+          "زيادة الجرعة",
+          "افتراض أنه كحول",
+          "التوثيق والاستمرار",
+          "الإبلاغ عن العلامات كسمية محتملة وفحص المستوى"
+        ],
         correctIndex: 3,
         explanation: "Nystagmus and ataxia are the classic toxicity signs.",
         explanationAr: "الرأرأة والترنح علامتا السمية الكلاسيكيتان."
@@ -1223,6 +1709,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give the next dose",
           "apply pressure only",
           "ignore it as minor"
+        ],
+        optionsAr: [
+          "التقييم بحثاً عن النزيف، فحص INR والتصعيد قبل الجرعة القادمة",
+          "إعطاء الجرعة القادمة",
+          "الضغط فقط",
+          "تجاهله كأمر طفيف"
         ],
         correctIndex: 0,
         explanation: "Bleeding plus anticoagulation needs INR and review.",
@@ -1238,6 +1730,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Verbal orders only",
           "Single checking by the most experienced nurse"
         ],
+        optionsAr: [
+          "الإعطاء الأسرع",
+          "التركيزات القياسية، التحقق المزدوج المستقل وفحوصات برمجة المضخة",
+          "الطلبات الشفهية فقط",
+          "التحقق الفردي من قبل الممرض الأكثر خبرة"
+        ],
         correctIndex: 1,
         explanation: "Standardisation plus independent verification addresses the main failure modes.",
         explanationAr: "التوحيد مع التحقق المستقل يعالج أوجه الفشل الرئيسية."
@@ -1251,6 +1749,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give the next dose as usual",
           "report it and act on the order, while continuing to observe for toxicity signs",
           "repeat the test in a week"
+        ],
+        optionsAr: [
+          "تجاهله لعدم وجود أعراض",
+          "إعطاء الجرعة القادمة كالمعتاد",
+          "الإبلاغ عنه والعمل بالطلب، مع الاستمرار في مراقبة علامات السمية",
+          "إعادة الاختبار خلال أسبوع"
         ],
         correctIndex: 2,
         explanation: "A high level needs action even before symptoms appear.",
@@ -1277,6 +1781,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "the tablet shape",
           "the prescription form"
         ],
+        optionsAr: [
+          "امتصاص الدواء، توزيعه، استقلابه أو إراجه",
+          "تشخيص المريض",
+          "شكل القرص",
+          "نموذج الوصفة الطبية"
+        ],
         correctIndex: 0,
         explanation: "It alters what the body does to the drug.",
         explanationAr: "يغير ما يفعله الجسم بالدواء."
@@ -1290,6 +1800,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "a pharmaceutical interaction",
           "an allergic reaction",
           "a dosing error"
+        ],
+        optionsAr: [
+          "تفاعل ديناميكي دوائي",
+          "تفاعل صيدلاني",
+          "تفاعل تحسسي",
+          "خطأ في الجرعات"
         ],
         correctIndex: 1,
         explanation: "Incompatibility in solution is pharmaceutical.",
@@ -1305,6 +1821,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Two anticoagulants without a documented plan",
           "An antacid with a laxative"
         ],
+        optionsAr: [
+          "فيتامين مع معدن",
+          "ستاتين مع مدر للبول",
+          "مضادا تخثر بدون خطة موثقة",
+          "مضاد للحموضة مع ملين"
+        ],
         correctIndex: 2,
         explanation: "That combination risks serious bleeding.",
         explanationAr: "هذا المزيج يخاطر بنزف خطير."
@@ -1318,6 +1840,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "doses are reduced gradually",
           "medicines are stopped one by one",
           "a side effect of one drug is treated with another drug"
+        ],
+        optionsAr: [
+          "تُعطى الأدوية بترتيب محدد",
+          "تُخفّض الجرعات تدريجياً",
+          "تُوقف الأدوية واحداً تلو الآخر",
+          "الأثر الجانبي لدواء واحد يُعالج بدواء آخر"
         ],
         correctIndex: 3,
         explanation: "Each new drug treats a problem the previous one caused.",
@@ -1333,6 +1861,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give a double dose of antibiotic",
           "ignore it"
         ],
+        optionsAr: [
+          "مراقبة النزيف وفحص INR حسب الوصفة",
+          "إيقاف الوارفارين",
+          "إعطاء جرعة مضاعفة من المضاد الحيوي",
+          "تجاهل الأمر"
+        ],
         correctIndex: 0,
         explanation: "Antibiotics can raise the INR and bleeding risk.",
         explanationAr: "المضادات قد ترفع النسبة وخطر النزف."
@@ -1346,6 +1880,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A falling potassium level, which increases digoxin toxicity",
           "A falling calcium",
           "A change in urine colour"
+        ],
+        optionsAr: [
+          "ارتفاع الصوديوم فقط",
+          "انخفاض مستوى البوتاسيوم، مما يزيد سمية الديجوكسين",
+          "انخفاض الكالسيوم",
+          "تغير لون البول"
         ],
         correctIndex: 1,
         explanation: "Hypokalaemia potentiates digoxin toxicity.",
@@ -1361,6 +1901,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Patients do not consider them drugs and they can interact",
           "They only affect taste"
         ],
+        optionsAr: [
+          "هي آمنة دائماً",
+          "لا تُمتص",
+          "المرضى لا يعتبرونها أدوية ويمكن أن تتفاعل",
+          "تؤثر على الطعم فقط"
+        ],
         correctIndex: 2,
         explanation: "Herbal products cause real interactions, often unreported.",
         explanationAr: "الأعشاب تسبب تفاعلات حقيقية غالباً غير مبلّغ عنها."
@@ -1374,6 +1920,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A patient on a vitamin",
           "A patient with a sprain",
           "An older patient with several prescribers and falls"
+        ],
+        optionsAr: [
+          "بالغ شاب يتناول دواءً واحداً",
+          "مريض يتناول فيتاميناً",
+          "مريض مصاب بالتواء",
+          "مريض مسن له عدة أطباء ومصاب بحقن أو سقطات"
         ],
         correctIndex: 3,
         explanation: "Multiple prescribers plus age and falls multiply the risk.",
@@ -1389,6 +1941,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give half the dose",
           "ask the patient to decide"
         ],
+        optionsAr: [
+          "حجز الجرعة، إبلاغ الطبيب الوصف والتوثيق",
+          "إعطاؤها والمراقبة",
+          "إعطاء نصف الجرعة",
+          "طلب من المريض أن يقرر"
+        ],
         correctIndex: 0,
         explanation: "Holding plus informing plus documenting is the safe route.",
         explanationAr: "الإيقاف مع الإبلاغ والتوثيق هو الطريق الآمن."
@@ -1402,6 +1960,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "request a medication review, as the combination is a likely cause of delirium",
           "assume dementia",
           "increase the diuretic"
+        ],
+        optionsAr: [
+          "إضافة دواء للتشوش",
+          "طلب مراجعة الأدوية، لأن المزيج سبب محتمل للهذيان",
+          "افتراض الإصابة بالخرف",
+          "زيادة مدر البول"
         ],
         correctIndex: 1,
         explanation: "The combination is a classic delirium cause and needs review, not another drug.",
@@ -1417,6 +1981,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A full medicines history, interaction checking and monitoring for the expected effect",
           "Reviewing medicines annually only"
         ],
+        optionsAr: [
+          "الاعتماد على ملصق الصيدلية",
+          "تجنب جميع الأدوية الجديدة",
+          "تاريخ كامل للأدوية، فحص التفاعلات ومراقبة التأثير المتوقع",
+          "مراجعة الأدوية سنوياً فقط"
+        ],
         correctIndex: 2,
         explanation: "History plus checking plus targeted monitoring catches interactions.",
         explanationAr: "التاريخ مع الفحص والمراقبة الموجهة تكشف التفاعلات."
@@ -1430,6 +2000,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "the diuretic blocks lithium absorption",
           "there is no interaction",
           "the diuretic reduces lithium excretion and raises the level"
+        ],
+        optionsAr: [
+          "جرعة الليثيوم كانت منخفضة جداً",
+          "مدر البول يمنع امتصاص الليثيوم",
+          "لا يوجد تفاعل",
+          "مدر البول يقلل إفراز الليثيوم ويرفع مستواه"
         ],
         correctIndex: 3,
         explanation: "Sodium and water loss raise lithium concentration.",
@@ -1456,6 +2032,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "blocking folate metabolism",
           "damaging human cells"
         ],
+        optionsAr: [
+          "إيقاف تصنيع البروتين",
+          "كسر جدار الخلية البكتيرية",
+          "حجب استقلاب الفولات",
+          "إتلاف الخلايا البشرية"
+        ],
         correctIndex: 1,
         explanation: "Cell wall synthesis inhibition is its mechanism.",
         explanationAr: "تثبيط تصنيع الجدار هو ميكانيزمه."
@@ -1469,6 +2051,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Fluoroquinolones",
           "Macrolides",
           "Sulfonamides"
+        ],
+        optionsAr: [
+          "البنسيلينات",
+          "الفلوروكينولونات",
+          "الماكروليدات",
+          "السلفوناميدات"
         ],
         correctIndex: 2,
         explanation: "Macrolides bind the ribosome.",
@@ -1484,6 +2072,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "has no side effects",
           "selects resistant organisms and risks C. difficile"
         ],
+        optionsAr: [
+          "أقل تكلفة",
+          "يعمل بشكل أسرع دائماً",
+          "ليس له آثار جانبية",
+          "يحدد كائنات مقاومة ويخاطر بـ C. difficile"
+        ],
         correctIndex: 3,
         explanation: "Collateral damage to flora is a real harm.",
         explanationAr: "الضرر الجانبي على النبات ضرر حقيقي."
@@ -1497,6 +2091,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Tooth staining",
           "Hearing loss",
           "Bone marrow failure"
+        ],
+        optionsAr: [
+          "تمزق الأوتار",
+          "تصبغ الأسنان",
+          "فقدان السمع",
+          "فشل نخاع العظم"
         ],
         correctIndex: 0,
         explanation: "Tendinopathy is a known serious effect.",
@@ -1512,6 +2112,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "increase the dose",
           "give it faster"
         ],
+        optionsAr: [
+          "الاستمرار على نفس الجرعة",
+          "الإبلاغ عن ذلك وطلب مراجعة الجرعة وفحص المستوى",
+          "زيادة الجرعة",
+          "إعطاؤه بشكل أسرع"
+        ],
         correctIndex: 1,
         explanation: "Aminoglycosides are nephrotoxic and need dose adjustment.",
         explanationAr: "الأمينوغليكوزيدات سامة كلوياً وتحتاج تعديل جرعة."
@@ -1525,6 +2131,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "It changes the colour of the urine",
           "Levels must stay above the effective concentration to work and avoid resistance",
           "It has no clinical effect"
+        ],
+        optionsAr: [
+          "يؤثر فقط على التكلفة",
+          "يغير لون البول",
+          "يجب أن تبقى المستويات أعلى من التركيز الفعال للعمل وتجنب المقاومة",
+          "ليس له تأثير سريري"
         ],
         correctIndex: 2,
         explanation: "Sub-therapeutic levels fail and select resistance.",
@@ -1540,6 +2152,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "a dosing error in the concentration",
           "an infusion reaction from a rate that is too fast"
         ],
+        optionsAr: [
+          "حساسية مفرطة تتطلب تجنباً دائماً",
+          "علامة على المقاومة",
+          "خطأ في الجرعة في التركيز",
+          "تفاعل تسريب ناجم عن معدل سريع جداً"
+        ],
         correctIndex: 3,
         explanation: "Slowing the infusion prevents this reaction.",
         explanationAr: "إبطاء التسريب يمنع هذا التفاعل."
@@ -1553,6 +2171,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "continue and wait a week",
           "double the dose",
           "stop all antibiotics"
+        ],
+        optionsAr: [
+          "الإبلاغ عن ذلك لمراجعة الدواء والمصدر والتشخيص",
+          "الاستمرار والانتظار لأسبوع",
+          "مضاعفة الجرعة",
+          "إيقاف جميع المضادات الحيوية"
         ],
         correctIndex: 0,
         explanation: "Failure to improve needs reassessment, not more of the same.",
@@ -1568,6 +2192,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A patient with hypertension",
           "A patient with a cold"
         ],
+        optionsAr: [
+          "مريض لديه كسر ملتئم",
+          "مريض حامِل",
+          "مريض لديه ارتفاع ضغط الدم",
+          "مريض لديه نزلة برد"
+        ],
         correctIndex: 1,
         explanation: "It affects developing teeth and bone.",
         explanationAr: "يؤثر على الأسنان والعظام النامية."
@@ -1581,6 +2211,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ignore it as a side effect",
           "suspect C. difficile, collect a stool specimen and escalate with contact precautions",
           "stop fluids"
+        ],
+        optionsAr: [
+          "إعطاء مضاد للإسهال والاستمرار",
+          "تجاهله كأثر جانبي",
+          "الاشتباه في الإصابة بـ C. difficile، وجمع عينة براز، والتصعيد باحتياطات التلامس",
+          "إيقاف السوائل"
         ],
         correctIndex: 2,
         explanation: "That pattern is C. difficile until proven otherwise and needs isolation.",
@@ -1596,6 +2232,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Saving leftovers for next time",
           "The narrowest effective agent, correct dose timing and the right duration"
         ],
+        optionsAr: [
+          "تغطية واسعة النطاق لكل عدوى",
+          "دورات أطول للأمان",
+          "الاحتفاظ بالبقايا للمرة القادمة",
+          "العوامل الأضيق نطاقاً والفعالة، وتوقيت الجرعة الصحيح والمدة المناسبة"
+        ],
         correctIndex: 3,
         explanation: "Stewardship principles protect the drug for future patients.",
         explanationAr: "مبادئ الترشيد تحمي الدواء للمرضى المستقبليين."
@@ -1609,6 +2251,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "an allergic reaction",
           "a dosing error",
           "resistance"
+        ],
+        optionsAr: [
+          "تفاعل شبيه بالديسولفيرام",
+          "تفاعل تحسسي",
+          "خطأ في الجرعة",
+          "مقاومة"
         ],
         correctIndex: 0,
         explanation: "The interaction causes acetaldehyde accumulation.",
@@ -1635,6 +2283,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "enzymes, changed targets, efflux and reduced permeability",
           "producing antibodies"
         ],
+        optionsAr: [
+          "تغيير لونها",
+          "أن تصبح أكبر حجماً",
+          "الإنزيمات، والأهداف المتغيرة، والتدفق الخارج، وانخفاض النفاذية",
+          "إنتاج أجسام مضادة"
+        ],
         correctIndex: 2,
         explanation: "Those are the main resistance mechanisms.",
         explanationAr: "هذه هي ميكانيزمات المقاومة الرئيسية."
@@ -1648,6 +2302,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "on-time dosing",
           "switching to oral when possible",
           "sub-therapeutic doses and incomplete courses"
+        ],
+        optionsAr: [
+          "أخذ المزارع أولاً",
+          "إعطاء الجرعات في وقتها",
+          "التحول إلى الفموي عند الإمكان",
+          "الجرعات دون العلاجية والدورات غير المكتملة"
         ],
         correctIndex: 3,
         explanation: "Low levels let organisms survive and adapt.",
@@ -1663,6 +2323,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "a reason for intravenous therapy",
           "a sign of dehydration only"
         ],
+        optionsAr: [
+          "استعمار بكتيري لا ينبغي علاجه",
+          "دواعي لدورة طويلة",
+          "سبب للعلاج الوريدي",
+          "علامة جفاف فقط"
+        ],
         correctIndex: 0,
         explanation: "Treating it is a common stewardship error.",
         explanationAr: "علاجه خطأ ترشيدي شائع."
@@ -1676,6 +2342,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "the drug should continue, change or stop",
           "the course can be doubled",
           "the route can be intramuscular"
+        ],
+        optionsAr: [
+          "ما إذا كان المريض يحب القرص",
+          "ما إذا كان الدواء يجب أن يستمر أو يتغير أو يتوقف",
+          "ما إذا كان من الممكن مضاعفة الدورة",
+          "ما إذا كان من الممكن إعطاء الطريق بالعضل"
         ],
         correctIndex: 1,
         explanation: "It is the point where cultures are back and the plan is reassessed.",
@@ -1691,6 +2363,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "report the missed doses and give the next dose as advised rather than doubling",
           "give three doses at once"
         ],
+        optionsAr: [
+          "مضاعفة الجرعة التالية",
+          "تخطي ما تبقى من الدورة",
+          "الإبلاغ عن الجرعات الفائتة وإعطاء الجرعة التالية حسب التوجيهات بدلاً من مضاعفتها",
+          "إعطاء ثلاث جرعات دفعة واحدة"
+        ],
         correctIndex: 2,
         explanation: "Doubling does not restore the level safely and needs advice.",
         explanationAr: "المضاعفة لا تعيد المستوى بأمان وتحتاج مشورة."
@@ -1704,6 +2382,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "increase the intravenous dose",
           "stop all antibiotics",
           "ask whether the drug can be switched to oral"
+        ],
+        optionsAr: [
+          "الاستمرار في الوريدي للدورة كاملة",
+          "زيادة الجرعة الوريدية",
+          "إيقاف جميع المضادات الحيوية",
+          "السؤال عما إذا كان من الممكن تحويل الدواء إلى الفموي"
         ],
         correctIndex: 3,
         explanation: "Early oral switch reduces line risk and cost without losing effect.",
@@ -1719,6 +2403,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "It is required for the label",
           "It makes the drug work faster"
         ],
+        optionsAr: [
+          "يمكن للدواء تعقيم العينة وفقدان التشخيص",
+          "يقلل التكلفة",
+          "مطلوب للملصق",
+          "يجعل الدواء يعمل بشكل أسرع"
+        ],
         correctIndex: 0,
         explanation: "Treatment before culture can make the organism undetectable.",
         explanationAr: "العلاج قبل المزرعة قد يجعل الكائن غير قابل للكشف."
@@ -1732,6 +2422,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "explain that colds are viral, what to watch for and when to return",
           "refuse and end the conversation",
           "say the doctor decides"
+        ],
+        optionsAr: [
+          "إعطاء دورة قصيرة لإرضائهم",
+          "شرح أن نزلات البرد فيروسية، وما يجب مراقبته ومتى يجب العودة",
+          "الرفض وإنهاء المحادثة",
+          "قول إن الطبيب هو من يقرر"
         ],
         correctIndex: 1,
         explanation: "Explanation with safety-netting is both respectful and effective.",
@@ -1747,6 +2443,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Giving doses on time and reporting missed ones",
           "Ordering cultures alone"
         ],
+        optionsAr: [
+          "اختيار المضاد الحيوي",
+          "كتابة الوصفة الطبية",
+          "إعطاء الجرعات في وقتها والإبلاغ عن الجرعات الفائتة",
+          "طلب المزارع وحدها"
+        ],
         correctIndex: 2,
         explanation: "Timing is within nursing control and directly affects levels.",
         explanationAr: "التوقيت في نطاق التمريض ويؤثر مباشرة في المستويات."
@@ -1760,6 +2462,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "stop it without telling anyone",
           "add a second antibiotic",
           "ask for a review of the indication, the source and the duration"
+        ],
+        optionsAr: [
+          "الاستمرار كما هو مصفوْف",
+          "إيقافه دون إخبار أحد",
+          "إضافة مضاد حيوي ثانٍ",
+          "طلب مراجعة دواعي الاستعمال والمصدر والمدة"
         ],
         correctIndex: 3,
         explanation: "Unreviewed long courses and failure to improve both need escalation.",
@@ -1775,6 +2483,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A patient with a healed wound",
           "A patient with a cold"
         ],
+        optionsAr: [
+          "مريض لديه تنويم متكرر بالمستشفى ومضادات حيوية واسعة النطاق حديثة",
+          "مريض على الدورة الأولى من عامل ضيق",
+          "مريض لديه جرح ملتئم",
+          "مريض لديه نزلة برد"
+        ],
         correctIndex: 0,
         explanation: "Previous exposure and hospital contact select resistance.",
         explanationAr: "التعرض السابق والاحتكاك بالمستشفى ينتقيان المقاومة."
@@ -1788,6 +2502,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Cultures first, on-time doses, 48-hour review, early oral switch and stopping when infection is excluded",
           "Longer courses for safety",
           "Treating every positive culture"
+        ],
+        optionsAr: [
+          "تغطية واسعة لكل الحميات",
+          "المزارع أولاً، الجرعات في وقتها، مراجعة بعد 48 ساعة، التحول المبكر للفموي والإيقاف عند استبعاد العدوى",
+          "دورات أطول للأمان",
+          "علاج كل مزرعة إيجابية"
         ],
         correctIndex: 1,
         explanation: "Those five actions cover start, continue and stop decisions.",
@@ -1814,6 +2534,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "unlimited if needed for pain",
           "4 grams, lower in liver disease and low body weight"
         ],
+        optionsAr: [
+          "8 جرام",
+          "10 جرام",
+          "غير محدود إذا لزم الأمر للألم",
+          "4 جرام، أقل في أمراض الكبد وانخفاض وزن الجسم"
+        ],
         correctIndex: 3,
         explanation: "The ceiling exists because of liver toxicity.",
         explanationAr: "السقف موجود بسبب السمية الكبدية."
@@ -1827,6 +2553,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "immediate rash",
           "hearing loss",
           "tendon rupture"
+        ],
+        optionsAr: [
+          "غثيان، ألم في أعلى البطن الأيمن وارتفاع في INR",
+          "طفح جلدي فوري",
+          "فقدان السمع",
+          "تمزق الأوتار"
         ],
         correctIndex: 0,
         explanation: "Liver injury may appear days later.",
@@ -1842,6 +2574,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "sodium channels",
           "beta receptors"
         ],
+        optionsAr: [
+          "مستقبلات الأفيون",
+          "سيكلوأكسجيناز",
+          "قنوات الصوديوم",
+          "مستقبلات بيتا"
+        ],
         correctIndex: 1,
         explanation: "COX blockade reduces prostaglandins.",
         explanationAr: "حجب الأكسجيناز يقلل البروستاغلاندينات."
@@ -1855,6 +2593,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A patient with mild eczema",
           "A patient with active peptic ulcer disease",
           "A patient with a cold"
+        ],
+        optionsAr: [
+          "مريض مصاب بكسر ملتئم",
+          "مريض مصاب بإكزيما خفيفة",
+          "مريض مصاب بقرحة هضمية نشطة",
+          "مريض مصاب بنزلة برد"
         ],
         correctIndex: 2,
         explanation: "Ulcer risk is a clear contraindication.",
@@ -1870,6 +2614,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "stop all analgesia",
           "check the total daily paracetamol before giving more"
         ],
+        optionsAr: [
+          "إعطاء الجرعة المعتادة على أي حال",
+          "إعطاء جرعة مضاعفة",
+          "إيقاف جميع المسكنات",
+          "التحقق من إجمالي الباراسيتامول اليومي قبل إعطاء المزيد"
+        ],
         correctIndex: 3,
         explanation: "Duplicate paracetamol is the commonest accidental overdose.",
         explanationAr: "تكرار الباراسيتامول أشهر جرعة زائدة عرضية."
@@ -1883,6 +2633,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "continue and observe",
           "give another NSAID",
           "increase the dose"
+        ],
+        optionsAr: [
+          "الإيقاف والتصعيد كاحتمال نزيف الجهاز الهضمي",
+          "الاستمرار والمراقبة",
+          "إعطاء مضاد التهاب آخر",
+          "زيادة الجرعة"
         ],
         correctIndex: 0,
         explanation: "Melaena on an NSAID suggests bleeding and needs urgent action.",
@@ -1898,6 +2654,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "It raises blood sugar",
           "It causes hearing loss"
         ],
+        optionsAr: [
+          "يسبب الإمساك",
+          "انخفاض تدفق الدم الكلوي يمكن أن يسبب إصابة الكلى",
+          "يرفع سكر الدم",
+          "يسبب فقدان السمع"
+        ],
         correctIndex: 1,
         explanation: "Prostaglandins maintain renal perfusion under stress.",
         explanationAr: "البروستاغلاندينات تحفظ التروية الكلوية تحت الضغط."
@@ -1911,6 +2673,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A dry mouth",
           "Ankle swelling and a rising blood pressure",
           "A healed scar"
+        ],
+        optionsAr: [
+          "انخفاض درجة الألم",
+          "جفاف الفم",
+          "تورم الكاحل وارتفاع ضغط الدم",
+          "ندبة ملتئمة"
         ],
         correctIndex: 2,
         explanation: "Fluid retention and hypertension are known effects.",
@@ -1926,6 +2694,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give no analgesia",
           "prefer paracetamol and question any NSAID order"
         ],
+        optionsAr: [
+          "إعطاء مضاد الالتهاب بحرية",
+          "إعطاء مضادي التهاب",
+          "عدم إعطاء أي مسكن",
+          "تفضيل الباراسيتامول والتشكيك في أي أمر لمضاد الالتهاب"
+        ],
         correctIndex: 3,
         explanation: "NSAIDs add bleeding risk on anticoagulation.",
         explanationAr: "مضادات الالتهاب تضيف خطر نزف مع مضاد التخثر."
@@ -1939,6 +2713,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "a high regular paracetamol dose",
           "two NSAIDs together",
           "an NSAID plus paracetamol at full dose"
+        ],
+        optionsAr: [
+          "باراسيتامول بجرعة قصوى مخفضة مع المراجعة",
+          "جرعة عالية منتظمة من الباراسيتامول",
+          "مضادي التهاب معاً",
+          "مضاد التهاب مع باراسيتامول بالجرعة الكاملة"
         ],
         correctIndex: 0,
         explanation: "A reduced ceiling with review is safer than full dosing or NSAID risk.",
@@ -1954,6 +2734,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "add a third analgesic",
           "stop all analgesia"
         ],
+        optionsAr: [
+          "الاستمرار في زيادة الجرعة",
+          "الإبلاغ والبحث عن السبب بدلاً من زيادة الجرعات إلى ما لا نهاية",
+          "إضافة مسكن ثالث",
+          "إيقاف جميع المسكنات"
+        ],
         correctIndex: 1,
         explanation: "Escalating need suggests an untreated cause.",
         explanationAr: "الحاجة المتزايدة توحي بسبب غير معالج."
@@ -1967,6 +2753,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Two NSAIDs for better cover",
           "The lowest effective NSAID dose for the shortest time with stomach, kidney and pressure checks",
           "An NSAID without review"
+        ],
+        optionsAr: [
+          "جرعة عالية منتظمة لأسابيع",
+          "مضادي التهاب لتغطية أفضل",
+          "أقل جرعة فعالة من مضاد الالتهاب لأقصر وقت مع فحوصات المعدة والكلى والضغط",
+          "مضاد التهاب دون مراجعة"
         ],
         correctIndex: 2,
         explanation: "Dose, duration and monitoring limit the harm.",
@@ -1993,6 +2785,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "hypertension",
           "diarrhoea"
         ],
+        optionsAr: [
+          "زيادة التخدير",
+          "السعال",
+          "ارتفاع ضغط الدم",
+          "الإسهال"
+        ],
         correctIndex: 0,
         explanation: "Sedation changes before the respiratory rate falls.",
         explanationAr: "التهدئة تتغير قبل انخفاض معدل التنفس."
@@ -2006,6 +2804,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Constipation",
           "Itching",
           "Drowsiness"
+        ],
+        optionsAr: [
+          "الغثيان",
+          "الإمساك",
+          "الحكة",
+          "النعاس"
         ],
         correctIndex: 1,
         explanation: "It needs prevention from the first dose.",
@@ -2021,6 +2825,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "the lowest dose that relieves pain enough to breathe, move and sleep",
           "a fixed dose for all patients"
         ],
+        optionsAr: [
+          "أقل جرعة توقف الشكاوى",
+          "أعلى جرعة محتملة",
+          "أقل جرعة تسكن الألم بما يكفي للتنفس والحركة والنوم",
+          "جرعة ثابتة لجميع المرضى"
+        ],
         correctIndex: 2,
         explanation: "Relief of pain that restores function is the aim.",
         explanationAr: "تسكين يعيد الوظيفة هو الهدف."
@@ -2034,6 +2844,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "treat constipation",
           "prevent tolerance",
           "reverse opioid effects such as respiratory depression"
+        ],
+        optionsAr: [
+          "زيادة تأثير الأفيون",
+          "علاج الإمساك",
+          "منع التحمل",
+          "عكس تأثيرات الأفيون مثل تثبيط التنفس"
         ],
         correctIndex: 3,
         explanation: "It is an opioid antagonist antidote.",
@@ -2049,6 +2865,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give a double dose",
           "wake the patient and give it"
         ],
+        optionsAr: [
+          "إعادة تقييم التخدير ومعدل التنفس والتشبع والإبلاغ قبل الإعطاء",
+          "إعطاء الجرعة في موعدها",
+          "إعطاء جرعة مضاعفة",
+          "إيقاظ المريض وإعطاؤها"
+        ],
         correctIndex: 0,
         explanation: "An already drowsy patient may be accumulating opioid.",
         explanationAr: "المريض النعسان قد يتراكم لديه الأفيوني."
@@ -2062,6 +2884,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "treat the pain with a clear plan and monitor as for any patient",
           "give a placebo",
           "give a very small dose and say nothing"
+        ],
+        optionsAr: [
+          "الامتناع عن الأفيونيات تماماً",
+          "علاج الألم بخطة واضحة والمراقبة مثل أي مريض آخر",
+          "إعطاء دواء وهمي",
+          "إعطاء جرعة صغيرة جداً دون قول شيء"
         ],
         correctIndex: 1,
         explanation: "Undertreating pain in this group is a recognised harm.",
@@ -2077,6 +2905,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "An opioid-naive older patient with renal impairment",
           "A patient with cancer pain on a stable dose"
         ],
+        optionsAr: [
+          "مريض على أفيونيات طويلة الأمد",
+          "بالغ شاب بعد كسر",
+          "مريض مسن لأول مرة يتناول الأفيون مع قصور كلوي",
+          "مريض ألم سرطان على جرعة مستقرة"
+        ],
         correctIndex: 2,
         explanation: "No tolerance plus reduced clearance means high sensitivity.",
         explanationAr: "غياب التحمل مع انخفاض التصفية يعني حساسية عالية."
@@ -2090,6 +2924,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "It replaces the sedation score",
           "It shows constipation",
           "Falling saturation shows the effect on oxygenation"
+        ],
+        optionsAr: [
+          "يقيس الألم",
+          "يحل محل درجة التخدير",
+          "يظهر الإمساك",
+          "انخفاض التشبع يوضح التأثير على الأكسجة"
         ],
         correctIndex: 3,
         explanation: "Oxygenation falls as ventilation falls.",
@@ -2105,6 +2945,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "stop the opioid",
           "give an enema daily"
         ],
+        optionsAr: [
+          "بدء برنامج الأمعاء الموصوف وتشجيع السوائل والحركة",
+          "الانتظار لمدة أسبوع",
+          "إيقاف الأفيون",
+          "إعطاء حقنة شرجية يومياً"
+        ],
         correctIndex: 0,
         explanation: "Prevention is expected, and treatment is needed once it occurs.",
         explanationAr: "الوقاية متوقعة والعلاج لازم عند الحدوث."
@@ -2118,6 +2964,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "support the airway, give oxygen, call for help and give naloxone as ordered",
           "document and observe",
           "sit them up and leave"
+        ],
+        optionsAr: [
+          "إعطاء جرعة الأفيون التالية",
+          "دعم مجرى الهواء، إعطاء الأكسجين، طلب المساعدة وإعطاء النالوكسون كما هو موصوف",
+          "التوثيق والملاحظة",
+          "إجلساهم ومغادرة المكان"
         ],
         correctIndex: 1,
         explanation: "That is respiratory depression needing immediate reversal and support.",
@@ -2133,6 +2985,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Sedation scoring, respiratory monitoring, bowel prophylaxis and naloxone availability",
           "Giving doses only when the patient asks"
         ],
+        optionsAr: [
+          "جرعات ثابتة لجميع المرضى",
+          "تجنب الأفيونيات تماماً",
+          "تقييم التخدير، مراقبة التنفس، الوقاية للأمعاء وتوفر النالوكسون",
+          "إعطاء الجرعات فقط عندما يطلب المريض"
+        ],
         correctIndex: 2,
         explanation: "Assessment plus prevention plus rescue readiness covers the risks.",
         explanationAr: "التقييم مع الوقاية وجاهزية الإنقاذ يغطي المخاطر."
@@ -2146,6 +3004,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "No effect at all",
           "Immediate tolerance",
           "Withdrawal symptoms from physical dependence"
+        ],
+        optionsAr: [
+          "الإدمان",
+          "لا تأثير على الإطلاق",
+          "تحمل فوري",
+          "أعراض الانسحاب من الاعتماد الجسدي"
         ],
         correctIndex: 3,
         explanation: "Physical dependence causes withdrawal on abrupt cessation.",
@@ -2172,6 +3036,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "an allergic emergency",
           "a sign of resistance"
         ],
+        optionsAr: [
+          "علامة على جرعة زائدة",
+          "أثر جانبي معروف قد يتطلب تغييراً في الدواء",
+          "حالة تحسسية طارئة",
+          "علامة على المقاومة"
+        ],
         correctIndex: 1,
         explanation: "It is common and usually managed by switching drug.",
         explanationAr: "شائع ويُدار عادة بتغيير الدواء."
@@ -2185,6 +3055,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Rising platelets",
           "Rising potassium and creatinine",
           "Falling calcium"
+        ],
+        optionsAr: [
+          "انخفاض البوتاسيوم فقط",
+          "ارتفاع الصفيحات",
+          "ارتفاع البوتاسيوم والكرياتينين",
+          "انخفاض الكالسيوم"
         ],
         correctIndex: 2,
         explanation: "Renal function and potassium are monitored after starting.",
@@ -2200,6 +3076,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "a dosing error",
           "a known side effect related to vasodilation"
         ],
+        optionsAr: [
+          "علامة على فشل القلب دائماً",
+          "تفاعل تحسسي",
+          "خطأ في الجرعة",
+          "أثر جانبي معروف مرتبط بتوسع الأوعية الدموية"
+        ],
         correctIndex: 3,
         explanation: "Arteriolar dilation causes dependent oedema.",
         explanationAr: "توسع الشرينات يسبب وذمة انسدادية."
@@ -2213,6 +3095,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "raise blood glucose only",
           "cause hyperthyroidism",
           "prevent all hypoglycaemia"
+        ],
+        optionsAr: [
+          "إخفاء تسرع القلب الناجم عن هبوط السكر",
+          "رفع سكر الدم فقط",
+          "تسبب فرط نشاط الغدة الدرقية",
+          "منع كل حالات هبوط السكر"
         ],
         correctIndex: 0,
         explanation: "The warning signs of hypoglycaemia can be blunted.",
@@ -2228,6 +3116,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "increase the dose",
           "give the next dose early"
         ],
+        optionsAr: [
+          "إخباره بأن يمشي ليزيل الدوار",
+          "فحص الضغط في وضعيتي الاستلقاء والوقوف، إلقاؤه وإبلاغ الطبيب",
+          "زيادة الجرعة",
+          "إعطاء الجرعة التالية مبكراً"
+        ],
         correctIndex: 1,
         explanation: "First-dose hypotension is a known risk needing measurement and report.",
         explanationAr: "هبوط الجرعة الأولى خطر معروف يحتاج قياساً وإبلاغاً."
@@ -2241,6 +3135,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give the next dose",
           "treat it as angio-oedema and escalate immediately",
           "apply a cold compress only"
+        ],
+        optionsAr: [
+          "توثيقها والاستمرار",
+          "إعطاء الجرعة التالية",
+          "التعامل معها كوذمة وعائية والتصعيد فوراً",
+          "وضع كمادة باردة فقط"
         ],
         correctIndex: 2,
         explanation: "Airway angio-oedema is an emergency.",
@@ -2256,6 +3156,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "To reduce cost",
           "To reduce the impact of first-dose hypotension while the patient is lying down"
         ],
+        optionsAr: [
+          "لتحسين الامتصاص",
+          "لتجنب الغثيان",
+          "لتقليل التكلفة",
+          "لتقليل تأثير هبوط الضغط مع الجرعة الأولى بينما يكون المريض مستلقياً"
+        ],
         correctIndex: 3,
         explanation: "Postural drop is less dangerous when supine.",
         explanationAr: "الهبوط الوضعي أقل خطراً في الاستلقاء."
@@ -2269,6 +3175,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "agree that it can be stopped",
           "increase the dose",
           "stop monitoring"
+        ],
+        optionsAr: [
+          "شرح أن الدواء يمنع المضاعفات بدلاً من تخفيف الأعراض فقط",
+          "الموافقة على إمكانية إيقافه",
+          "زيادة الجرعة",
+          "إيقاف المراقبة"
         ],
         correctIndex: 0,
         explanation: "Adherence depends on understanding the preventive purpose.",
@@ -2284,6 +3196,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A calcium supplement",
           "An antacid"
         ],
+        optionsAr: [
+          "قرص فيتامين سي",
+          "مضاد الاحتقان",
+          "مكمل الكالسيوم",
+          "مضاد الحموضة"
+        ],
         correctIndex: 1,
         explanation: "Decongestants cause vasoconstriction and raise pressure.",
         explanationAr: "مزيلات الاحتقان تسبب تقلص أوعية وترفع الضغط."
@@ -2297,6 +3215,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ignore it as unrelated",
           "report it for a review of the drug choice",
           "give a second beta-blocker"
+        ],
+        optionsAr: [
+          "زيادة الجرعة",
+          "تجاهله باعتباره غير مرتبط",
+          "إبلاغ الطبيب لمراجعة اختيار الدواء",
+          "إعطاء حاصر بيتا ثانٍ"
         ],
         correctIndex: 2,
         explanation: "Bronchospasm is a known risk and the drug choice needs review.",
@@ -2312,6 +3236,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Annual blood tests only",
           "Lying and standing pressures, electrolytes, renal function and symptom review"
         ],
+        optionsAr: [
+          "قراءة عيادية واحدة",
+          "تقرير المريض وحده فقط",
+          "تحاليل دم سنوية فقط",
+          "ضغوط الاستلقاء والوقوف، الشوارد، وظيفة الكلى ومراجعة الأعراض"
+        ],
         correctIndex: 3,
         explanation: "Postural, electrolyte and renal checks catch the common harms.",
         explanationAr: "فحوص الوضعية والشوارد والكلى تكشف الأضرار الشائعة."
@@ -2325,6 +3255,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give an extra dose",
           "ignore it",
           "stop the drug permanently"
+        ],
+        optionsAr: [
+          "إعادة الفحص، مراجعة الجرعة مع الفريق ومراقبة الأعراض",
+          "إعطاء جرعة إضافية",
+          "تجاهله",
+          "إيقاف الدواء نهائياً"
         ],
         correctIndex: 0,
         explanation: "A low reading without symptoms needs verification and review, not a unilateral change.",
@@ -2351,6 +3287,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A loop diuretic such as furosemide",
           "Acetazolamide"
         ],
+        optionsAr: [
+          "مدر ثيازيد",
+          "السبيرونولاكتون",
+          "مدر عروي مثل الفوروسيميد",
+          "أسيتازولاميد"
+        ],
         correctIndex: 2,
         explanation: "Loop diuretics act on the ascending loop and remove the most fluid.",
         explanationAr: "مدرات العروة تعمل على الجزء الصاعد وتزيل أكبر كمية."
@@ -2364,6 +3306,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "has no electrolyte effect",
           "only affects calcium",
           "raises potassium"
+        ],
+        optionsAr: [
+          "يخفض البوتاسيوم بشدة",
+          "ليس له تأثير على الشوارد",
+          "يؤثر على الكالسيوم فقط",
+          "يرفع البوتاسيوم"
         ],
         correctIndex: 3,
         explanation: "It spares potassium, so hyperkalaemia is the risk.",
@@ -2379,6 +3327,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Hypocalcaemia",
           "Hyperchloraemia"
         ],
+        optionsAr: [
+          "نقص بوتاسيوم الدم",
+          "فرط صوديوم الدم",
+          "نقص كالسيوم الدم",
+          "فرط كلور الدم"
+        ],
         correctIndex: 0,
         explanation: "Low potassium potentiates digoxin.",
         explanationAr: "انخفاض البوتاسيوم يعزز الديجوكسين."
@@ -2392,6 +3346,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "in the morning to protect sleep",
           "at midnight",
           "only when the patient asks"
+        ],
+        optionsAr: [
+          "في المساء",
+          "في الصباح لحماية النوم",
+          "عند منتصف الليل",
+          "فقط عندما يطلب المريض"
         ],
         correctIndex: 1,
         explanation: "Morning dosing reduces nocturia and night falls.",
@@ -2407,6 +3367,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "report it and follow the replacement plan while watching for arrhythmia",
           "restrict fluids"
         ],
+        optionsAr: [
+          "تجاهله",
+          "إعطاء جرعة إضافية من المدر",
+          "إبلاغه واتباع خطة التعويض مع مراقبة اضطراب النظم",
+          "تقييد السوائل"
+        ],
         correctIndex: 2,
         explanation: "Hypokalaemia is dangerous and needs correction as ordered.",
         explanationAr: "نقص البوتاسيوم خطر ويحتاج تصحيحاً حسب الأمر."
@@ -2420,6 +3386,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Improved breathlessness",
           "A normal blood pressure",
           "A two kilogram weight loss in two days with dizziness"
+        ],
+        optionsAr: [
+          "وزن مستقر",
+          "تحسن ضيق النفس",
+          "ضغط دم طبيعي",
+          "فقدان كيلوغرامين من الوزن في يومين مع دوار"
         ],
         correctIndex: 3,
         explanation: "Rapid loss with symptoms suggests over-diuresis.",
@@ -2435,6 +3407,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "increase the dose",
           "stop all fluids"
         ],
+        optionsAr: [
+          "إبلاغه لمراجعة الشوارد والجرعة",
+          "إعطاء الجرعة التالية كالمعتاد",
+          "زيادة الجرعة",
+          "إيقاف جميع السوائل"
+        ],
         correctIndex: 0,
         explanation: "Additional losses raise the risk of hypokalaemia and hypovolaemia.",
         explanationAr: "الفقد الإضافي يرفع خطر نقص البوتاسيوم والحجم."
@@ -2448,6 +3426,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "The response is the evidence the diuretic is working",
           "It is only for the doctor",
           "It reduces documentation"
+        ],
+        optionsAr: [
+          "يغني عن الوزن",
+          "الاستجابة هي الدليل على أن المدر يعمل",
+          "هو للطبيب فقط",
+          "يقلل التوثيق"
         ],
         correctIndex: 1,
         explanation: "Balance and weight show the drug effect.",
@@ -2463,6 +3447,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "help promptly and keep the route safe, offering a commode if mobility is limited",
           "apply a pad and leave them"
         ],
+        optionsAr: [
+          "الطلب منه الانتظار",
+          "تقييد السوائل",
+          "المساعدة فوراً والحفاظ على مسار آمن مع توفير كرسي مرحاض إذا كان التنقل محدوداً",
+          "وضع حفاض وتركه"
+        ],
         correctIndex: 2,
         explanation: "Prompt help prevents falls and preserves dignity.",
         explanationAr: "المساعدة السريعة تمنع السقوط وتحفظ الكرامة."
@@ -2476,6 +3466,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "restrict all fluids without an order",
           "ignore it as mild",
           "escalate immediately as significant hyponatraemia"
+        ],
+        optionsAr: [
+          "إعطاء المزيد من المدر",
+          "تقييد كل السوائل بدون أمر طبي",
+          "تجاهله باعتباره خفيفاً",
+          "التصعيد فوراً باعتباره نقص صوديوم دماً كبيراً"
         ],
         correctIndex: 3,
         explanation: "Severe hyponatraemia can cause seizures and needs urgent review.",
@@ -2491,6 +3487,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Urine colour only",
           "The patient’s thirst only"
         ],
+        optionsAr: [
+          "الوزن اليومي، توازن السوائل، الشوارد، ضغط الدم ووظائف الكلى",
+          "الوزن أسبوعياً",
+          "لون البول فقط",
+          "عطش المريض فقط"
+        ],
         correctIndex: 0,
         explanation: "The combination shows effect and harm together.",
         explanationAr: "المجموعة تُظهر الأثر والضرر معاً."
@@ -2504,6 +3506,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "report it as possible inadequate diuresis rather than increasing the dose alone",
           "restrict fluids only",
           "stop the diuretic"
+        ],
+        optionsAr: [
+          "مضاعفة الجرعة دون إخبار أحد",
+          "إبلاغه كاحتمال عدم كفاية الإدرار بدلاً من زيادة الجرعة وحدها",
+          "تقييد السوائل فقط",
+          "إيقاف المدر"
         ],
         correctIndex: 1,
         explanation: "Failure to respond needs review of the cause and the plan.",
@@ -2530,6 +3538,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "serum lithium",
           "the international normalised ratio"
         ],
+        optionsAr: [
+          "سكر الدم",
+          "معدل التدفق الذروي",
+          "ليثيوم المصل",
+          "النسبة المعيارية الدولية"
+        ],
         correctIndex: 3,
         explanation: "The INR reflects the anticoagulant effect.",
         explanationAr: "النسبة تعكس أثر مضاد التخثر."
@@ -2543,6 +3557,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "venous clots",
           "infections",
           "hypertension"
+        ],
+        optionsAr: [
+          "أمراض الشريان",
+          "جلطات الأوردة",
+          "العدوى",
+          "ارتفاع ضغط الدم"
         ],
         correctIndex: 0,
         explanation: "Platelet aggregation drives arterial thrombosis.",
@@ -2558,6 +3578,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Blood glucose",
           "Serum creatinine only"
         ],
+        optionsAr: [
+          "النسبة المعيارية الدولية",
+          "زمن البروسترومين الجزئي المنشط",
+          "سكر الدم",
+          "كرياتينين المصل فقط"
+        ],
         correctIndex: 1,
         explanation: "It reflects the heparin effect and is adjusted to protocol.",
         explanationAr: "يعكس أثر الهيبارين ويُعدل وفق البروتوكول."
@@ -2571,6 +3597,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "safe to observe at home",
           "an emergency even if the patient feels well",
           "only important if there is a headache"
+        ],
+        optionsAr: [
+          "بسيطة إن لم يكن هناك جرح مرظي",
+          "آمنة للمراقبة في المنزل",
+          "حالة طارئة حتى لو شعر المريض بحالة جيدة",
+          "مهمة فقط في حال وجود صداع"
         ],
         correctIndex: 2,
         explanation: "Intracranial bleeding can develop without early symptoms.",
@@ -2586,6 +3618,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give an antacid only",
           "escalate as possible gastrointestinal bleeding and check the INR"
         ],
+        optionsAr: [
+          "إعطاء الجرعة التالية",
+          "تجاهله",
+          "إعطاء مضاد حموضة فقط",
+          "التصعيد كاحتمال نزف معوي معدي وفحص النسبة المعيارية الدولية"
+        ],
         correctIndex: 3,
         explanation: "Melaena on anticoagulation suggests bleeding.",
         explanationAr: "البراز الأسود مع مضاد التخثر يوحي بنزف."
@@ -2599,6 +3637,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "tell them to avoid all greens",
           "tell them to eat more greens",
           "say diet does not matter"
+        ],
+        optionsAr: [
+          "النصيحة بالحفاظ على تناول كمية ثابتة بدلاً من تجنبها",
+          "إخباره بتجنب كل الخضروات الورقية",
+          "إخباره بتناول المزيد من الخضروات الورقية",
+          "القول بأن النظام الغذائي لا يهم"
         ],
         correctIndex: 0,
         explanation: "Consistency keeps the INR stable; avoidance causes swings.",
@@ -2614,6 +3658,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give a double dose",
           "change to an antiplatelet alone"
         ],
+        optionsAr: [
+          "إعطاء الجرعة كما وُصفت",
+          "إيقاف الجرعة، الإبلاغ وطلب مراجعة لاحتمال نقص الصفيحات الناجم عن الهيبارين",
+          "إعطاء جرعة مضاعفة",
+          "التحول إلى مضاد صفيحات وحده"
+        ],
         correctIndex: 1,
         explanation: "A sharp fall suggests heparin-induced thrombocytopenia, a dangerous condition.",
         explanationAr: "الانخفاض الحاد يوحي بنقص صفيحات محرض بالهيبارين وهو خطير."
@@ -2627,6 +3677,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "It causes infection",
           "The risk of a large haematoma is high",
           "It is painful only"
+        ],
+        optionsAr: [
+          "الدواء لا يُمتص",
+          "يتسبب في عدوى",
+          "خطر حدوث ورم دموي كبير مرتفع",
+          "مؤلم فقط"
         ],
         correctIndex: 2,
         explanation: "Deep bleeding into muscle is a real risk.",
@@ -2642,6 +3698,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "stop the drug",
           "report it and follow advice rather than doubling the next dose"
         ],
+        optionsAr: [
+          "مضاعفة الجرعة التالية",
+          "تخطي الجرعتين التاليتين",
+          "إيقاف الدواء",
+          "الإبلاغ واتباع المشورة بدلاً من مضاعفة الجرعة التالية"
+        ],
         correctIndex: 3,
         explanation: "Doubling risks bleeding; the plan must come from the team.",
         explanationAr: "المضاعفة تخاطر بالنزف والخطة من الفريق."
@@ -2655,6 +3717,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give the next dose",
           "assume it does not matter",
           "double the dose"
+        ],
+        optionsAr: [
+          "إبلاغه لكي يتمكن الفريق من التخطيط للتوقيت وأي علاج مضاد",
+          "إعطاء الجرعة التالية",
+          "افتراض أنه لا يهم",
+          "مضاعفة الجرعة"
         ],
         correctIndex: 0,
         explanation: "Procedure timing and reversal need a documented plan.",
@@ -2670,6 +3738,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Mild knee pain",
           "A request for a blanket"
         ],
+        optionsAr: [
+          "كدمة صغيرة على الذراع",
+          "نعاس جديد مع قيء",
+          "ألم خفيف في الركبة",
+          "طلب بطانية"
+        ],
         correctIndex: 1,
         explanation: "Drowsiness with vomiting suggests intracranial bleeding.",
         explanationAr: "النعاس مع القيء يوحي بنزف داخل القحف."
@@ -2683,6 +3757,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Avoiding monitoring to reduce cost",
           "Independent double checks, correct monitoring, bleeding education and a plan for procedures",
           "Using antiplatelets instead"
+        ],
+        optionsAr: [
+          "إعطاء كل الجرعات في نفس الوقت من اليوم",
+          "تجنب المراقبة لتقليل التكلفة",
+          "المراجعات المزدوجة المستقلة، المراقبة الصحيحة، التثقيف حول النزف وخطة للإجراءات",
+          "استخدام مضادات الصفيحات بدلاً من ذلك"
         ],
         correctIndex: 2,
         explanation: "Checks, monitoring, education and planning cover the risks.",
@@ -2709,6 +3789,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "only at bedtime",
           "once daily at noon"
         ],
+        optionsAr: [
+          "مع الوجبة أو قبلها مباشرة",
+          "بعد الوجبة بساعتين",
+          "عند وقت النوم فقط",
+          "مرة يومياً عند الظهر"
+        ],
         correctIndex: 0,
         explanation: "It peaks within one to two hours and needs food to cover it.",
         explanationAr: "يبلغ ذروته في ساعة إلى ساعتين ويحتاج طعاماً يغطيه."
@@ -2722,6 +3808,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "a high-alert medication",
           "a vitamin",
           "a low-risk drug"
+        ],
+        optionsAr: [
+          "دواء روتيني",
+          "دواء عالي الخطورة",
+          "فيتامين",
+          "دواء منخفض الخطورة"
         ],
         correctIndex: 1,
         explanation: "Errors cause serious harm in both directions.",
@@ -2737,6 +3829,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "sweating, tremor and confusion",
           "deep rapid breathing"
         ],
+        optionsAr: [
+          "العطش والبولي الغزير",
+          "تشوش الرؤية فقط",
+          "التعرق، الرعاش والتشوش",
+          "تنفس عميق سريع"
+        ],
         correctIndex: 2,
         explanation: "Adrenergic and neurological signs dominate.",
         explanationAr: "العلامات الودية والعصبية هي الغالبة."
@@ -2750,6 +3848,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "oral glucose gel",
           "a meal",
           "intravenous glucose or intramuscular glucagon as ordered"
+        ],
+        optionsAr: [
+          "مشروب حلو",
+          "جل جلوكوز فموي",
+          "وجبة",
+          "الجلوكوز الوريدي أو الجلوكاجون العضلي كما وُصف"
         ],
         correctIndex: 3,
         explanation: "Oral intake risks aspiration when consciousness is impaired.",
@@ -2765,6 +3869,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give water only",
           "wait an hour"
         ],
+        optionsAr: [
+          "إعطاء كربوهيدرات سريعة، إعادة الفحص خلال خمس عشرة دقيقة ومتابعتها بكربوهيدرات أطول مفعولاً",
+          "إعطاء جرعة الأنسولين التالية",
+          "إعطاء الماء فقط",
+          "الانتظار لساعة"
+        ],
         correctIndex: 0,
         explanation: "Treat then retest then sustain is the standard sequence.",
         explanationAr: "العلاج ثم إعادة الفحص ثم الاستدامة هو التسلسل المعتاد."
@@ -2778,6 +3888,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "continue basal insulin as prescribed and monitor glucose and ketones",
           "give extra rapid insulin without advice",
           "stop monitoring"
+        ],
+        optionsAr: [
+          "إيقاف كل الأنسولين",
+          "الاستمرار في الأنسولين القاعدي كما وصف ومراقبة الجلوكوز والأجسام الكيتونية",
+          "إعطاء أنسولين سريع إضافي بدون استشارة",
+          "إيقاف المراقبة"
         ],
         correctIndex: 1,
         explanation: "Basal insulin is needed even during illness to prevent ketosis.",
@@ -2793,6 +3909,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Repeated use of one spot causes lipohypertrophy and erratic absorption",
           "It makes injections painless"
         ],
+        optionsAr: [
+          "يقلل التكلفة",
+          "يمنع العدوى فقط",
+          "الاستخدام المتكرر لموضع واحد يسبب تضخم شحمي وانحراف الامتصاص",
+          "يجعل الحقن غير مؤلمة"
+        ],
         correctIndex: 2,
         explanation: "Scarred fat absorbs insulin unpredictably.",
         explanationAr: "الدهن المتندب يمتص الأنسولين بشكل غير متوقع."
@@ -2806,6 +3928,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "clean the pen and allow it",
           "change only the needle",
           "refuse, as pens are single-patient devices"
+        ],
+        optionsAr: [
+          "السماح به إن كان النوع نفسه",
+          "تنظيف القلم والسماح به",
+          "تغيير الإبرة فقط",
+          "الرفض، لأن الأقلام أجهزة مخصصة لمريض واحد"
         ],
         correctIndex: 3,
         explanation: "Shared pens transmit blood-borne infection.",
@@ -2821,6 +3949,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A reading after a meal within target",
           "A stable fasting value"
         ],
+        optionsAr: [
+          "جلوكوز مستمر أعلى من الحد المتفق عليه مع أعراض",
+          "قراءة واحدة ضمن النطاق",
+          "قراءة بعد الوجبة ضمن المستهدف",
+          "قيمة صيام مستقرة"
+        ],
         correctIndex: 0,
         explanation: "Sustained high values with symptoms need review.",
         explanationAr: "القيم المرتفعة المستمرة مع الأعراض تحتاج مراجعة."
@@ -2834,6 +3968,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "treat as hypoglycaemia immediately, then recheck and document",
           "assume it is dementia",
           "give a sedative"
+        ],
+        optionsAr: [
+          "إعطاء جرعة الأنسولين التالية",
+          "التعامل معها كنقص سكر فوراً، ثم إعادة الفحص والتوثيق",
+          "افتراض أنه خرف",
+          "إعطاء مهدئ"
         ],
         correctIndex: 1,
         explanation: "Hypoglycaemia is the likely cause and treatment comes first.",
@@ -2849,6 +3989,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Independent double checks, correct device and concentration, and meal timing coordination",
           "Using one pen for the bay"
         ],
+        optionsAr: [
+          "الفحص الفردي بواسطة نفس الممرض/الممرضة",
+          "إعطاء كل الأنسولين في وقت واحد من اليوم",
+          "المراجعات المزدوجة المستقلة، الجهاز والتركيز الصحيحان، وتنسيق توقيت الوجبات",
+          "استخدام قلم واحد للقسم"
+        ],
         correctIndex: 2,
         explanation: "Checks plus device plus timing cover the main failure modes.",
         explanationAr: "التحقق مع الجهاز والتوقيت يغطي أوجه الفشل الرئيسية."
@@ -2862,6 +4008,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give a laxative",
           "wait for the next glucose reading",
           "escalate immediately and prepare for fluids and insulin as ordered"
+        ],
+        optionsAr: [
+          "إعطاء سوائل فموية فقط",
+          "إعطاء ملين",
+          "انتظار قراءة الجلوكوز التالية",
+          "التصعيد فوراً والاستعداد للسوائل والأنسولين كما وُصف"
         ],
         correctIndex: 3,
         explanation: "Ketoacidosis is a medical emergency needing urgent treatment.",
@@ -2888,6 +4040,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A dipeptidyl peptidase-4 inhibitor",
           "A sodium-glucose cotransporter-2 inhibitor"
         ],
+        optionsAr: [
+          "السلفونيل يوريا",
+          "الميتفورمين",
+          "مثبط ديبيبتيديل بيبيديز-4",
+          "مثبط الناقل المشترك صوديوم-جلوكوز-2"
+        ],
         correctIndex: 1,
         explanation: "It is effective, safe alone and well established.",
         explanationAr: "فعال وآمن وحده وراسخ."
@@ -2901,6 +4059,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A dipeptidyl peptidase-4 inhibitor alone",
           "A sulfonylurea",
           "A sodium-glucose cotransporter-2 inhibitor alone"
+        ],
+        optionsAr: [
+          "الميتفورمين وحده",
+          "مثبط ديبيبتيديل بيبيديز-4 وحده",
+          "السلفونيل يوريا",
+          "مثبط الناقل المشترك صوديوم-جلوكوز-2 وحده"
         ],
         correctIndex: 2,
         explanation: "It stimulates insulin release regardless of glucose.",
@@ -2916,6 +4080,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "taking it at bedtime only",
           "starting at a low dose and taking it with food"
         ],
+        optionsAr: [
+          "تناوله على معدة فارغة",
+          "مضاعفة الجرعة",
+          "تناوله عند النوم فقط",
+          "البتدء بجرعة منخفضة وتناوله مع الطعام"
+        ],
         correctIndex: 3,
         explanation: "Titration and food improve tolerance.",
         explanationAr: "التدرج والطعام يحسنان التحمل."
@@ -2929,6 +4099,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A healed fracture",
           "Mild eczema",
           "A common cold"
+        ],
+        optionsAr: [
+          "قصور الكلى الشديد أو الإنتان",
+          "كسر ملتئم",
+          "إكزيما خفيفة",
+          "زكام شایع"
         ],
         correctIndex: 0,
         explanation: "Reduced clearance and tissue hypoxia are the key risks.",
@@ -2944,6 +4120,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give a double dose",
           "ignore it"
         ],
+        optionsAr: [
+          "إعطاء القرص على أي حال",
+          "فحص السكر والتأكد من توفير الطعام أو مراجعة الجرعة",
+          "إعطاء جرعة مضاعفة",
+          "تجاهله"
+        ],
         correctIndex: 1,
         explanation: "A taken tablet without food is a common cause of hypoglycaemia.",
         explanationAr: "قرص مأخوذ بلا طعام سبب شائع لنقص السكر."
@@ -2957,6 +4139,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "double the dose",
           "check the instruction about pausing metformin and follow it",
           "stop all diabetes treatment"
+        ],
+        optionsAr: [
+          "إعطاء الجرعة التالية مبكراً",
+          "مضاعفة الجرعة",
+          "التحقق من التعليمات بشأن إيقاف الميتفورمين مؤقتاً واتباعها",
+          "إيقاف جميع أدوية السكري"
         ],
         correctIndex: 2,
         explanation: "Contrast can impair renal function, so the plan usually pauses metformin.",
@@ -2972,6 +4160,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "wait for the next round",
           "escalate as possible lactic acidosis"
         ],
+        optionsAr: [
+          "إعطاء جرعة أخرى",
+          "التعامل معه كعسر هضم",
+          "انتظار الجولة التالية",
+          "التصعيد لاحتمال الإصابة بالحُماض اللبني"
+        ],
         correctIndex: 3,
         explanation: "That combination is the lactic acidosis signature.",
         explanationAr: "هذا المزيج بصمة الحُماض اللبني."
@@ -2985,6 +4179,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "It improves absorption",
           "It replaces the tablet",
           "It prevents weight gain"
+        ],
+        optionsAr: [
+          "قد يحدث نقص سكر بعيداً عن المنزل",
+          "يحسن الامتصاص",
+          "يحل محل القرص",
+          "يمنع زيادة الوزن"
         ],
         correctIndex: 0,
         explanation: "Prompt self-treatment prevents a severe episode.",
@@ -3000,6 +4200,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Stop the drug for a week",
           "Take two at the next meal"
         ],
+        optionsAr: [
+          "مضاعفة الجرعة التالية",
+          "اتباع النصيحة المحددة المعطاة لذلك الدواء بدلاً من المضاعفة",
+          "إيقاف الدواء لمدة أسبوع",
+          "تناول قرصين في الوجبة التالية"
+        ],
         correctIndex: 1,
         explanation: "Doubling risks hypoglycaemia depending on the drug.",
         explanationAr: "المضاعفة تخاطر بنقص السكر حسب الدواء."
@@ -3013,6 +4219,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ignore it",
           "report the pattern for a review of the drug choice and dose",
           "add a second sulfonylurea"
+        ],
+        optionsAr: [
+          "زيادة الجرعة",
+          "تجاهله",
+          "الإبلاغ عن النمط لمراجعة اختيار الدواء والجرعة",
+          "إضافة سلفونيل يوريا ثانٍ"
         ],
         correctIndex: 2,
         explanation: "Reduced clearance plus a sulfonylurea causes recurrent hypoglycaemia.",
@@ -3028,6 +4240,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Saying the drug will cure diabetes",
           "Explaining the purpose, the timing and what each side effect means"
         ],
+        optionsAr: [
+          "إخبار المريض بقراءة النشرة",
+          "إعطاء جميع الأقراص مرة واحدة",
+          "القول إن الدواء سيشفي السكري",
+          "شرح الغرض، والتوقيت، وما يعنيه كل أثر جانبي"
+        ],
         correctIndex: 3,
         explanation: "Understanding purpose and timing improves adherence.",
         explanationAr: "فهم الغرض والتوقيت يحسن الالتزام."
@@ -3041,6 +4259,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A patient on metformin with a stable glucose",
           "A patient on diet alone",
           "A patient with a healed wound"
+        ],
+        optionsAr: [
+          "مريض مسن على سلفونيل يوريا يعيش بمفرده",
+          "مريض على الميتفورمين بسكر مستقر",
+          "مريض على الحمية وحدها",
+          "مريض بجرح ملتئم"
         ],
         correctIndex: 0,
         explanation: "Hypoglycaemia risk plus living alone is the highest concern.",
@@ -3067,6 +4291,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "for acute symptoms and works within minutes",
           "only at night"
         ],
+        optionsAr: [
+          "بانتظام لمنع النوبات",
+          "مرة في الأسبوع",
+          "للأعراض الحادة ويعمل خلال دقائق",
+          "في الليل فقط"
+        ],
         correctIndex: 2,
         explanation: "Rapid bronchodilation relieves acute symptoms.",
         explanationAr: "التوسيع السريع يخفف الأعراض الحادة."
@@ -3080,6 +4310,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "killing bacteria",
           "thinning secretions",
           "reducing airway inflammation over days to weeks"
+        ],
+        optionsAr: [
+          "إرخاء العضلات في دقائق",
+          "قتل البكتيريا",
+          "تخفيف الإفرازات",
+          "تقليل التهاب المجاري الهوائية على مدى أيام إلى أسابيع"
         ],
         correctIndex: 3,
         explanation: "Its effect is anti-inflammatory and delayed.",
@@ -3095,6 +4331,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "tachycardia",
           "headache"
         ],
+        optionsAr: [
+          "القلاع الفموي",
+          "الرعاش",
+          "تسرع القلب",
+          "الصداع"
+        ],
         correctIndex: 0,
         explanation: "Steroid residue in the mouth promotes candidiasis.",
         explanationAr: "بقايا الستيرويد في الفم تشجع المبيضات."
@@ -3108,6 +4350,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "improves drug delivery and reduces mouth deposition",
           "replaces the inhaler",
           "is only for adults"
+        ],
+        optionsAr: [
+          "يزيد الجرعة",
+          "يتحسن توصيل الدواء ويقل ترسبه في الفم",
+          "يحل محل البخاخ",
+          "للبالغين فقط"
         ],
         correctIndex: 1,
         explanation: "It helps coordination and reduces local side effects.",
@@ -3123,6 +4371,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "report poor control for a review of the preventer",
           "do nothing"
         ],
+        optionsAr: [
+          "إعطاء المزيد من الموسع",
+          "إيقاف الواقي",
+          "الإبلاغ عن ضعف السيطرة لمراجعة الواقي",
+          "عدم فعل شيء"
+        ],
         correctIndex: 2,
         explanation: "Frequent reliever use means the disease is not controlled.",
         explanationAr: "كثرة استخدام الموسع تعني عدم ضبط المرض."
@@ -3136,6 +4390,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "use it for acute attacks",
           "give it twice the dose",
           "check that it is combined with an inhaled steroid"
+        ],
+        optionsAr: [
+          "استخدامه كعلاج وحيد",
+          "استخدامه للنوبات الحادة",
+          "إعطاؤه بضعف الجرعة",
+          "التحقق من أنه ممزوج بستيرويد مستنشق"
         ],
         correctIndex: 3,
         explanation: "Long-acting agents alone do not treat inflammation in asthma.",
@@ -3151,6 +4411,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "a different drug class only",
           "stopping inhaled therapy"
         ],
+        optionsAr: [
+          "جهاز فاصل مع التعليم",
+          "جرعة أعلى",
+          "فئة دوائية مختلفة فقط",
+          "إيقاف العلاج بالاستنشاق"
+        ],
         correctIndex: 0,
         explanation: "A spacer compensates for poor coordination.",
         explanationAr: "الفاصل يعوض ضعف التنسيق."
@@ -3164,6 +4430,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Tremor and a fast heart rate",
           "Constipation",
           "Hearing loss"
+        ],
+        optionsAr: [
+          "بطء القلب",
+          "الرعاش وسرعة ضربات القلب",
+          "الإمساك",
+          "فقدان السمع"
         ],
         correctIndex: 1,
         explanation: "Beta-2 stimulation causes tremor and tachycardia.",
@@ -3179,6 +4451,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "report it as possible oral thrush and reinforce mouth rinsing",
           "ignore it"
         ],
+        optionsAr: [
+          "زيادة الجرعة",
+          "إيقاف جميع البخاخات",
+          "الإبلاغ عنه كاحتمال الإصابة بالقلاع الفموي وتعزيز غسل الفم",
+          "تجاهله"
+        ],
         correctIndex: 2,
         explanation: "Thrush follows poor rinsing and needs treatment and teaching.",
         explanationAr: "السلاق يتبع ضعف الغسل ويحتاج علاجاً وتعليماً."
@@ -3192,6 +4470,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "stop oxygen",
           "lie the patient flat",
           "escalate immediately as a severe attack"
+        ],
+        optionsAr: [
+          "إعطاء جرعة أخرى والانتظار ساعة",
+          "إيقاف الأكسجين",
+          "إرقاد المريض بشكل مسطح",
+          "التصعيد الفوري باعتبارها نوبة شديدة"
         ],
         correctIndex: 3,
         explanation: "Failure to respond signals a severe attack needing urgent help.",
@@ -3207,6 +4491,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Increasing the dose",
           "Using two inhalers at once"
         ],
+        optionsAr: [
+          "إظهار التقنية، وفحص تقنية المريض الخاصة وشرح الفرق بين الموسع والواقي",
+          "إعطاء نشرة فقط",
+          "زيادة الجرعة",
+          "استخدام بخاخين في نفس الوقت"
+        ],
         correctIndex: 0,
         explanation: "Technique plus understanding is what makes the drug work.",
         explanationAr: "التقنية مع الفهم هي ما يجعل الدواء يعمل."
@@ -3220,6 +4510,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "titrate oxygen to that range and monitor for drowsiness",
           "withhold oxygen entirely",
           "aim for 100 per cent"
+        ],
+        optionsAr: [
+          "إعطاء أكسجين عالي التدفق",
+          "معايرة الأكسجين لتلك النطاق ومراقبة النعاس",
+          "حجب الأكسجين تماماً",
+          "استهداف 100 بالمائة"
         ],
         correctIndex: 1,
         explanation: "Over-oxygenation risks carbon dioxide retention in these patients.",
@@ -3246,6 +4542,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "every other day",
           "before a meal, usually in the morning"
         ],
+        optionsAr: [
+          "عند النوم فقط",
+          "مع مضادات الحموضة فقط",
+          "يوماً بعد يوم",
+          "قبل الوجبة، عادة في الصباح"
+        ],
         correctIndex: 3,
         explanation: "It needs active pumps to bind effectively.",
         explanationAr: "يحتاج مضخات نشطة ليرتبط بفعالية."
@@ -3259,6 +4561,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "increasing kidney clearance",
           "speeding metabolism",
           "blocking receptors"
+        ],
+        optionsAr: [
+          "الارتباط بها وتقليل الامتصاص",
+          "زيادة التخلص الكلوي",
+          "تسريع الأيض",
+          "حجب المستشعرات"
         ],
         correctIndex: 0,
         explanation: "Spacing doses apart reduces the interaction.",
@@ -3274,6 +4582,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Proton pump inhibitors",
           "Antacids"
         ],
+        optionsAr: [
+          "الملينات المكونة للكتلة",
+          "مستضدات 5-HT3",
+          "مثبطات مضخة البروتون",
+          "مضادات الحموضة"
+        ],
         correctIndex: 1,
         explanation: "Ondansetron is the classic example.",
         explanationAr: "الأوندانسيترون المثال الكلاسيكي."
@@ -3287,6 +4601,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "bradycardia",
           "abnormal movements",
           "hair loss"
+        ],
+        optionsAr: [
+          "صمم",
+          "بطء القلب",
+          "حركات غير طبيعية",
+          "تساقط الشعر"
         ],
         correctIndex: 2,
         explanation: "It is stopped if such movements appear.",
@@ -3302,6 +4622,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "deafness",
           "vitamin B12 and magnesium deficiency"
         ],
+        optionsAr: [
+          "زيادة الحديد",
+          "فرط كالسيوم الدم فقط",
+          "صمم",
+          "نقص فيتامين B12 والمغنيسيوم"
+        ],
         correctIndex: 3,
         explanation: "Reduced acid impairs B12 absorption.",
         explanationAr: "الحمض المنخفض يعوق امتصاص ب١٢."
@@ -3315,6 +4641,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give loperamide",
           "give a stimulant laxative",
           "restrict all fluids"
+        ],
+        optionsAr: [
+          "تجنب مضادات الإسهال والإبلاغ للتقييم",
+          "إعطاء لوبيراميد",
+          "إعطاء ملين محفز",
+          "تقييد السوائل كافة"
         ],
         correctIndex: 0,
         explanation: "Slowing the bowel can trap toxin in invasive infection.",
@@ -3330,6 +4662,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "the room temperature",
           "the visiting hours"
         ],
+        optionsAr: [
+          "لون شعر المريض",
+          "أصوات الأمعاء وما إذا كان الانسداد محتملاً",
+          "درجة حرارة الغرفة",
+          "ساعات الزيارة"
+        ],
         correctIndex: 1,
         explanation: "Laxatives in obstruction or ileus cause harm.",
         explanationAr: "الملينات في الانسداد أو الشلل تسبب ضرراً."
@@ -3343,6 +4681,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "an antidiarrhoeal",
           "an osmotic laxative such as lactulose",
           "an antacid alone"
+        ],
+        optionsAr: [
+          "مكون للكتلة فقط",
+          "مضاد للإسهال",
+          "ملين تناضحي مثل اللاكتولوز",
+          "مضاد حموضة وحده"
         ],
         correctIndex: 2,
         explanation: "Lactulose reduces ammonia absorption.",
@@ -3358,6 +4702,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "given with antacids",
           "timed apart from other medicines"
         ],
+        optionsAr: [
+          "أن يُعطى مع جميع الأدوية الأخرى",
+          "أن يُعطى ليلاً فقط",
+          "أن يُعطى مع مضادات الحموضة",
+          "أن يتم توقيته بعيداً عن الأدوية الأخرى"
+        ],
         correctIndex: 3,
         explanation: "It coats the stomach and blocks absorption of other drugs.",
         explanationAr: "يغطي المعدة ويعوق امتصاص غيره."
@@ -3371,6 +4721,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "laxatives only as needed",
           "an antidiarrhoeal",
           "no intervention"
+        ],
+        optionsAr: [
+          "نظام معوي مع السوائل والألياف وملين مناسب، بالإضافة إلى مراجعة الأفيون",
+          "الملينات عند الحاجة فقط",
+          "مضاد للإسهال",
+          "لا يوجد تدخل"
         ],
         correctIndex: 0,
         explanation: "Prevention plus addressing the cause is the standard.",
@@ -3386,6 +4742,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give oral fluids",
           "ignore it"
         ],
+        optionsAr: [
+          "إعطاء مضاد قيء آخر فقط",
+          "تقييم الكهارل وتوازن السوائل والتصعيد",
+          "إعطاء سوائل فموية",
+          "تجاهل الأمر"
+        ],
         correctIndex: 1,
         explanation: "Electrolyte loss and dehydration can be dangerous.",
         explanationAr: "فقد الإلكتروليتات والجفاف قد يكونان خطيرين."
@@ -3399,6 +4761,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Stop the other drugs",
           "Separate the antacid from other drugs by the interval advised",
           "Double the antacid"
+        ],
+        optionsAr: [
+          "تناول كل شيء معاً للراحة",
+          "إيقاف الأدوية الأخرى",
+          "فصل مضاد الحموضة عن الأدوية الأخرى بالفاصل الزمني الموصى به",
+          "مضاعفة جرعة مضاد الحموضة"
         ],
         correctIndex: 2,
         explanation: "Spacing prevents binding and lost effect.",
@@ -3425,6 +4793,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "is never used in hospital",
           "is only for children"
         ],
+        optionsAr: [
+          "يحمل خطراً متزايداً لحدوث ضرر جسيم عند استخدامه بشكل خاطئ",
+          "ساحم دائماً",
+          "لا يُستخدم أبداً في المستشفى",
+          "مخصص للأطفال فقط"
+        ],
         correctIndex: 0,
         explanation: "The risk relates to errors, not correct use.",
         explanationAr: "الخطر يتعلق بالأخطاء لا بالاستخدام الصحيح."
@@ -3438,6 +4812,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Concentrated potassium chloride",
           "A saline nasal spray",
           "A vitamin tablet"
+        ],
+        optionsAr: [
+          "أقراص باراسيتامول",
+          "بوتاسيوم كلورايد المركز",
+          "بخاخ أنفي ملحي",
+          "قرص فيتامين"
         ],
         correctIndex: 1,
         explanation: "A bolus of concentrated potassium can be fatal.",
@@ -3453,6 +4833,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "each nurse calculates and checks separately before comparing",
           "a pharmacist signs later"
         ],
+        optionsAr: [
+          "يقرأ ممرض بصوت عالٍ ويوافق الآخر",
+          "يتحقق الممرض نفسهُ مرتين",
+          "يقوم كل ممرض بالحساب والتحقق بشكل منفصل قبل المقارنة",
+          "يوقّع صيدلي لاحقاً"
+        ],
         correctIndex: 2,
         explanation: "Agreeing without separate work defeats the purpose.",
         explanationAr: "الموافقة دون عمل منفصل تبطل الغرض."
@@ -3466,6 +4852,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "they expire quickly",
           "they need refrigeration only",
           "an accidental dose can kill a conscious patient"
+        ],
+        optionsAr: [
+          "رخيصة الثمن",
+          "تنتهي صلاحيتها بسرعة",
+          "تحتاج إلى تبريد فقط",
+          "جرعة عرضية قد تقتل مريضاً واعياً"
         ],
         correctIndex: 3,
         explanation: "They cause paralysis and respiratory arrest.",
@@ -3481,6 +4873,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give half the dose",
           "ask the patient"
         ],
+        optionsAr: [
+          "يتوقف ويحل الخلاف قبل الإعطاء",
+          "يعطيها كما حُسبت",
+          "يعطي نصف الجرعة",
+          "يسأل المريض"
+        ],
         correctIndex: 0,
         explanation: "A discrepancy is a stop signal.",
         explanationAr: "أي تباين في الحساب إشارة توقف قبل الإعطاء حتى يُحل."
@@ -3494,6 +4892,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "diluted and given at a controlled rate",
           "given intramuscularly",
           "given undiluted slowly"
+        ],
+        optionsAr: [
+          "يُعطى كجرعة بوليس",
+          "يُخفّف ويُعطى بمعدل متحكم به",
+          "يُعطى في العضل",
+          "يُعطى غير مخفف ببطء"
         ],
         correctIndex: 1,
         explanation: "Rapid infusion causes fatal arrhythmia.",
@@ -3509,6 +4913,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "warn about doses and rates outside limits",
           "reduce staffing needs"
         ],
+        optionsAr: [
+          "تستبدل الحاجة للتحقق",
+          "تحسب التشخيص",
+          "تحذر من الجرعات والمعدلات التي تتجاوز الحدود",
+          "تقلل احتياجات التوظيف"
+        ],
         correctIndex: 2,
         explanation: "They are a barrier, not a substitute for checks.",
         explanationAr: "هي حاجز لا بديل عن التحقق."
@@ -3522,6 +4932,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give a stimulant",
           "document and wait",
           "stop or reduce the infusion, support breathing and escalate for reversal as ordered"
+        ],
+        optionsAr: [
+          "يزيد المعدل",
+          "يعطي منشطاً",
+          "يسجل وينتظر",
+          "يوقف أو يخفض التسريب، ويدعم التنفس ويصعد الأمر للعكس حسب الوصفة"
         ],
         correctIndex: 3,
         explanation: "Respiratory depression is the key opioid danger.",
@@ -3537,6 +4953,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "It is more expensive",
           "It confuses only pharmacy"
         ],
+        optionsAr: [
+          "تستدعي اختيار الدواء الخاطئ",
+          "تتلاشى في ضوء الشمس",
+          "أكثر تكلفة",
+          "تربك الصيدلية فقط"
+        ],
         correctIndex: 0,
         explanation: "Similar packaging is a known error source.",
         explanationAr: "التغليف المتشابه مصدر خطأ معروف."
@@ -3550,6 +4972,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "stop the infusion and assess the patient",
           "tell a colleague quietly",
           "wait for the shift change"
+        ],
+        optionsAr: [
+          "يكمل الأعمال الورقية",
+          "يوقف التسريب ويقيم المريض",
+          "يخبر زميلاً بهدوء",
+          "ينتظر تغير المناوبة"
         ],
         correctIndex: 1,
         explanation: "Patient safety comes before documentation.",
@@ -3565,6 +4993,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Non-punitive reporting, standard concentrations and consistent double checks",
           "Removing double checks to save time"
         ],
+        optionsAr: [
+          "معاقبة الممرض الذي يُبلغ",
+          "الاعتماد على الذاكرة",
+          "الإبلاغ غير العقابي، والتراكيز القياسية، والتحقق المزدوج المتسق",
+          "إزالة التحقق المزدوج لتوفير الوقت"
+        ],
         correctIndex: 2,
         explanation: "Systems and honesty reduce harm most.",
         explanationAr: "الأنظمة والصدق يقللان الضرر أكثر."
@@ -3578,6 +5012,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Because the law requires paperwork",
           "Because it is faster",
           "Because a small insulin error can cause serious harm, so we check together"
+        ],
+        optionsAr: [
+          "لأننا لا نثق ببعضنا البعض",
+          "لان القانون يتطلب أعمالاً ورقية",
+          "لأنه أسرع",
+          "لأن خطأً صغيراً في الأنسولين قد يسبب ضرراً خطيرًا، لذا نتحقق معاً"
         ],
         correctIndex: 3,
         explanation: "Explaining the reason builds trust and understanding.",
@@ -3604,6 +5044,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Date of birth",
           "Hospital identification number"
         ],
+        optionsAr: [
+          "الاسم الكامل",
+          "رقم السرير",
+          "تاريخ الميلاد",
+          "رقم التعريف في المستشفى"
+        ],
         correctIndex: 1,
         explanation: "Bed numbers change and are not patient specific.",
         explanationAr: "أرقام الأسرّة تتغير وليست خاصة بالمريض."
@@ -3617,6 +5063,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "the pharmacy only",
           "removal, preparation and the bedside",
           "the end of the shift"
+        ],
+        optionsAr: [
+          "عند السرير فقط",
+          "في الصيدلية فقط",
+          "عند الإزالة، التحضير وعند السرير",
+          "في نهاية المناوبة"
         ],
         correctIndex: 2,
         explanation: "Three points catch different errors.",
@@ -3632,6 +5084,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "chewed",
           "swallowed whole as instructed, not crushed"
         ],
+        optionsAr: [
+          "يُطحن مع الطعام",
+          "يُذاب في الماء",
+          "يُضغَغ",
+          "يُبلع كاملاً كما وُجه، ولا يُطحن"
+        ],
         correctIndex: 3,
         explanation: "Crushing destroys the release mechanism.",
         explanationAr: "السحق يهدم آلية الإطلاق."
@@ -3645,6 +5103,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give it anyway",
           "hide it in food",
           "threaten the patient"
+        ],
+        optionsAr: [
+          "اشرح، وثّق، وأبلغ الطبيب المعالج",
+          "أعطه على أي حال",
+          "أخفه في الطعام",
+          "هدد المريض"
         ],
         correctIndex: 0,
         explanation: "Refusal is a right, not a discipline problem.",
@@ -3660,6 +5124,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give the usual dose",
           "ask another patient"
         ],
+        optionsAr: [
+          "خمّن الدواء المحتمل",
+          "وضّحه مع الطبيب المعالج قبل الإعطاء",
+          "أعطِ الجرعة المعتادة",
+          "اسأل مريضاً آخر"
+        ],
         correctIndex: 1,
         explanation: "Guessing an order is unsafe.",
         explanationAr: "التخمين في الأمر غير آمن."
@@ -3673,6 +5143,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "rely on age",
           "use two identifiers including the identification number",
           "ask the visitor"
+        ],
+        optionsAr: [
+          "استخدم رقم السرير",
+          "اعتمد على العمر",
+          "استخدم معرّفين يتضمنان رقم التعريف",
+          "اسأل الزائر"
         ],
         correctIndex: 2,
         explanation: "Two identifiers protect against mix-ups.",
@@ -3688,6 +5164,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A calcium supplement",
           "Insulin before a meal"
         ],
+        optionsAr: [
+          "قرص فيتامينات",
+          "ملين براز يومي",
+          "مكمل كالسيوم",
+          "الإنسولين قبل الوجبة"
+        ],
         correctIndex: 3,
         explanation: "Timing is linked to food and to glucose control.",
         explanationAr: "التوقيت مرتبط بالطعام وضبط السكر."
@@ -3701,6 +5183,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "no explanation",
           "the next nurse’s name",
           "only a signature"
+        ],
+        optionsAr: [
+          "سبب عدم إعطائه",
+          "بدون توضيح",
+          "اسم الممرض التالي",
+          "توقيع فقط"
         ],
         correctIndex: 0,
         explanation: "The reason supports continuity and review.",
@@ -3716,6 +5204,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give half",
           "skip it silently"
         ],
+        optionsAr: [
+          "أعطه وراقب",
+          "تحقق مقابل المرجع ووضّح قبل الإعطاء",
+          "أعطِ النصف",
+          "تخطّه صامتاً"
+        ],
         correctIndex: 1,
         explanation: "Verification before administration is the standard.",
         explanationAr: "التحقق قبل الإعطاء هو المعيار."
@@ -3729,6 +5223,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give two",
           "stop, recheck the drug and label against the prescription, and clarify if needed",
           "discard it silently"
+        ],
+        optionsAr: [
+          "اطمئن وأعطه",
+          "أعطِ اثنين",
+          "توقف، أعد التحقق من الدواء والملصق مقابل الوصفة، ووضّح إذا لزم الأمر",
+          "تخلص منه صامتاً"
         ],
         correctIndex: 2,
         explanation: "A patient’s observation is valuable safety information.",
@@ -3744,6 +5244,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Asking the relative",
           "Checking two identifiers at the bedside against the band every time"
         ],
+        optionsAr: [
+          "التحقق مرة واحدة في بداية المناوبة",
+          "استخدام رقم السرير",
+          "سؤال القريب",
+          "التحقق من معرّفين اثنين عند السرير مقابل سوار المعصم في كل مرة"
+        ],
         correctIndex: 3,
         explanation: "Consistent bedside identification is the strongest barrier.",
         explanationAr: "التعرف المتسق عند السرير أقوى حاجز."
@@ -3757,6 +5263,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give it and document the concern",
           "give half",
           "ask the patient to decide"
+        ],
+        optionsAr: [
+          "اطرح الشاغل وصعّد بدلاً من إعطائه",
+          "أعطه وثق الشاغل",
+          "أعطِ النصف",
+          "اطلب من المريض أن يقرر"
         ],
         correctIndex: 0,
         explanation: "The nurse is accountable for what is administered.",
@@ -3783,6 +5295,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "drug, dose with units, route, frequency and signature",
           "the pharmacy name"
         ],
+        optionsAr: [
+          "اسم الدواء فقط",
+          "تشخيص المريض فقط",
+          "الدواء، الجرعة مع الوحدات، الطريق، التكرار والتوقيع",
+          "اسم الصيدلية"
+        ],
         correctIndex: 2,
         explanation: "All elements are needed before administration.",
         explanationAr: "كل العناصر لازمة قبل الإعطاء."
@@ -3796,6 +5314,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "mL for millilitre",
           "PO for oral",
           "U for units"
+        ],
+        optionsAr: [
+          "mg للمليغرام",
+          "mL للمليلتر",
+          "PO عن طريق الفم",
+          "U للوحدات"
         ],
         correctIndex: 3,
         explanation: "It has been misread as a zero, causing overdoses.",
@@ -3811,6 +5335,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "it cannot be measured",
           "it is not a real dose"
         ],
+        optionsAr: [
+          "يمكن قراءته خطأً كـ 10 mg",
+          "صغير جداً",
+          "لا يمكن قياسه",
+          "ليس جرعة حقيقية"
+        ],
         correctIndex: 0,
         explanation: "The trailing zero invites a tenfold error.",
         explanationAr: "الصفر الزائد يدعو لخطأ عشرة أضعاف."
@@ -3824,6 +5354,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "clarified with the prescriber before giving",
           "given at the usual dose",
           "ignored"
+        ],
+        optionsAr: [
+          "تخمينه من السياق",
+          "توضيحه مع الطبيب المعالج قبل الإعطاء",
+          "إعطاؤه بالجرعة المعتادة",
+          "تجاهله"
         ],
         correctIndex: 1,
         explanation: "Guessing is unsafe and outside practice.",
@@ -3839,6 +5375,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "write it down and read it back in full, then have it signed",
           "wait for the round"
         ],
+        optionsAr: [
+          "أعطِ الدواء دون كتابته",
+          "اطلب من ممرض آخر تذكره",
+          "اكتبه واقرأه كاملاً، ثم اجعل شخصاً يوقعه",
+          "انتظر الجولة"
+        ],
         correctIndex: 2,
         explanation: "Read back and prompt signature close the loop.",
         explanationAr: "القراءة مرة أخرى والتوقيع يغلقان الحلقة."
@@ -3852,6 +5394,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give once only",
           "give every hour",
           "clarify the maximum dose and frequency before giving"
+        ],
+        optionsAr: [
+          "أعطه بالقدر الذي يُطلب",
+          "أعطه مرة واحدة فقط",
+          "أعطه كل ساعة",
+          "وضّح الجرعة القصوى والتكرار قبل الإعطاء"
         ],
         correctIndex: 3,
         explanation: "Without a limit there is no safe boundary.",
@@ -3867,6 +5415,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "The pharmacist alone",
           "The patient"
         ],
+        optionsAr: [
+          "الطبيب المعالج",
+          "الممرض الذي لاحظ الخطأ",
+          "الصيدلي وحده",
+          "المريض"
+        ],
         correctIndex: 0,
         explanation: "The nurse reports and clarifies, not edits.",
         explanationAr: "الممرض يبلّغ ويستوضح لا يعدل."
@@ -3880,6 +5434,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "read the criteria and exclusions",
           "ask the patient",
           "ignore exclusions"
+        ],
+        optionsAr: [
+          "اعمل ثم اقرأ",
+          "اقرأ المعايير والاستثناءات",
+          "اسأل المريض",
+          "تجاهل الاستثناءات"
         ],
         correctIndex: 1,
         explanation: "Exclusions define who is not covered.",
@@ -3895,6 +5455,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "withhold it and escalate to the prescriber",
           "ask the family"
         ],
+        optionsAr: [
+          "أعطه وراقب",
+          "أعطِ النصف",
+          "احجبه وصعّد إلى الطبيب المعالج",
+          "اسأل العائلة"
+        ],
         correctIndex: 2,
         explanation: "A documented allergy is a hard stop.",
         explanationAr: "الحساسية المسجلة توقف تام."
@@ -3908,6 +5474,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give it to both",
           "discard it",
           "stop, verify identity and clarify before giving"
+        ],
+        optionsAr: [
+          "أعطه لأن النظام يقول ذلك",
+          "أعطه لكليهما",
+          "تخلص منه",
+          "توقف، تحقق من الهوية ووضّح قبل الإعطاء"
         ],
         correctIndex: 3,
         explanation: "Systems add selection errors; identity checks catch them.",
@@ -3923,6 +5495,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give a smaller dose",
           "give it and check later"
         ],
+        optionsAr: [
+          "تحقق بشكل مستقل من الأمر المنقول مقابل الأمر الأصلي",
+          "ثق بالنقل",
+          "أعطِ جرعة أصغر",
+          "أعطه وتحقق لاحقاً"
+        ],
         correctIndex: 0,
         explanation: "Transcription is an error-prone step.",
         explanationAr: "النقل خطوة معرضة للخطأ."
@@ -3936,6 +5514,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "hold the dose, clarify, and report it through the incident system",
           "keep it quiet",
           "give a quarter dose"
+        ],
+        optionsAr: [
+          "أعطه وراقب",
+          "احجز الجرعة، وضّح، وأبلغ عنها عبر نظام الحوادث",
+          "أبقِ الأمر هادئاً",
+          "أعطِ ربع جرعة"
         ],
         correctIndex: 1,
         explanation: "Holding and reporting protects the patient and the system.",
@@ -3962,6 +5546,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "1.25 mL",
           "2.5 mL"
         ],
+        optionsAr: [
+          "5 مل",
+          "10 مل",
+          "1.25 مل",
+          "2.5 مل"
+        ],
         correctIndex: 3,
         explanation: "250 divided by 500 times 5 equals 2.5.",
         explanationAr: "٢٥٠ على ٥٠٠ في ٥ تساوي ٢٫٥."
@@ -3975,6 +5565,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "100 mg",
           "10 mg",
           "10000 mg"
+        ],
+        optionsAr: [
+          "1000 ملغ",
+          "100 ملغ",
+          "10 ملغ",
+          "10000 ملغ"
         ],
         correctIndex: 0,
         explanation: "The metric step is a thousand.",
@@ -3990,6 +5586,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "1 gram in 1 mL",
           "10 grams in 100 mL"
         ],
+        optionsAr: [
+          "1 ملغ في 100 مل",
+          "1 غرام في 100 مل",
+          "1 غرام في 1 مل",
+          "10 غرامات في 100 مل"
+        ],
         correctIndex: 1,
         explanation: "Percentage is grams per hundred millilitres.",
         explanationAr: "النسبة غرامات لكل مئة مليلتر."
@@ -4003,6 +5605,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "skip the units",
           "estimate the expected answer",
           "ask the patient"
+        ],
+        optionsAr: [
+          "تقريب تركيز المتوفر",
+          "تخطي الوحدات",
+          "تقدير الإجابة المتوقعة",
+          "سؤال المريض"
         ],
         correctIndex: 2,
         explanation: "An estimate catches tenfold errors.",
@@ -4018,6 +5626,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "0.1 mL",
           "0.2 mL"
         ],
+        optionsAr: [
+          "0.5 مل",
+          "2 مل",
+          "0.1 مل",
+          "0.2 مل"
+        ],
         correctIndex: 3,
         explanation: "0.1 divided by 0.5 equals 0.2.",
         explanationAr: "٠٫١ على ٠٫٥ تساوي ٠٫٢."
@@ -4031,6 +5645,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "estimate the weight",
           "use the last patient’s weight",
           "use a rounded guess"
+        ],
+        optionsAr: [
+          "وزن المريض واستخدام الوزن المحدَّد في البروتوكول",
+          "تقدير الوزن",
+          "استخدام وزن المريض السابق",
+          "استخدام تخمين مقرب"
         ],
         correctIndex: 0,
         explanation: "Actual and adjusted weights can change the dose greatly.",
@@ -4046,6 +5666,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give half",
           "use a different drug"
         ],
+        optionsAr: [
+          "إعطاء ما يتسع",
+          "التوقف وإعادة التحقق من الحساب والأمر",
+          "إعطاء النصف",
+          "استخدام دواء مختلف"
+        ],
         correctIndex: 1,
         explanation: "An impossible volume signals an error somewhere.",
         explanationAr: "حجم مستحيل يدل على خطأ في مكان ما."
@@ -4059,6 +5685,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A soup spoon",
           "An oral syringe or graduated cup",
           "An estimate by eye"
+        ],
+        optionsAr: [
+          "ملعقة شاي منزلية",
+          "ملعقة حساء",
+          "محقنة فموية أو كأس مدرجة",
+          "تقدير بالعين"
         ],
         correctIndex: 2,
         explanation: "Household spoons vary widely in volume.",
@@ -4074,6 +5706,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "1 gram in 10 mL",
           "1 gram in 1000 mL"
         ],
+        optionsAr: [
+          "1 غرام في 100 مل",
+          "1 ملغ في 1000 مل",
+          "1 غرام في 10 مل",
+          "1 غرام في 1000 مل"
+        ],
         correctIndex: 3,
         explanation: "The ratio is weight in volume.",
         explanationAr: "النسبة تعني وزناً في حجم، فالغرام في ألف مليلتر."
@@ -4087,6 +5725,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "use the larger value",
           "use the smaller value",
           "average them"
+        ],
+        optionsAr: [
+          "إعادة الحساب معاً، والتحقق من المتوفر والتوضيح قبل الإعطاء",
+          "استخدام القيمة الأكبر",
+          "استخدام القيمة الأصغر",
+          "أخذ المتوسط بينهما"
         ],
         correctIndex: 0,
         explanation: "A discrepancy must be resolved, never averaged.",
@@ -4102,6 +5746,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give two thirds",
           "give it and monitor"
         ],
+        optionsAr: [
+          "إعطاؤها لأنه تم الأمر بها",
+          "الاحتفاظ بها والتوضيح مع الطبيب المعالج",
+          "إعطاء ثلثين",
+          "إعطاؤها والمراقبة"
+        ],
         correctIndex: 1,
         explanation: "Maximum limits are safety boundaries.",
         explanationAr: "الحدود القصوى حدود سلامة."
@@ -4115,6 +5765,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Working without units",
           "Always writing a leading zero and never a trailing zero",
           "Using a calculator only"
+        ],
+        optionsAr: [
+          "التقريب قبل الحساب",
+          "العمل بدون وحدات",
+          "كتابة صفر البداية دائماً وعدم كتابة صفر النهاية أبداً",
+          "استخدام الآلة الحاسبة فقط"
         ],
         correctIndex: 2,
         explanation: "Zero discipline removes a common fatal error.",
@@ -4141,6 +5797,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "150 mL per hour",
           "250 mL per hour"
         ],
+        optionsAr: [
+          "125 مل في الساعة",
+          "100 مل في الساعة",
+          "150 مل في الساعة",
+          "250 مل في الساعة"
+        ],
         correctIndex: 0,
         explanation: "Volume divided by hours gives the hourly rate.",
         explanationAr: "نقسم الحجم الكلي على عدد الساعات لنحصل على المعدل."
@@ -4154,6 +5816,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "60 drops per millilitre",
           "10 drops per millilitre",
           "15 drops per millilitre"
+        ],
+        optionsAr: [
+          "20 قطرة لكل مل",
+          "60 قطرة لكل مل",
+          "10 قطرات لكل مل",
+          "15 قطرة لكل مل"
         ],
         correctIndex: 1,
         explanation: "That is why it is used for small volumes.",
@@ -4169,6 +5837,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "an infusion running too fast",
           "a small volume"
         ],
+        optionsAr: [
+          "تسريب بطيء جداً",
+          "سائل بارد فقط",
+          "تسريب سريع جداً",
+          "حجم صغير"
+        ],
         correctIndex: 2,
         explanation: "Rapid delivery overwhelms circulation.",
         explanationAr: "الإيصال السريع يرهق الدورة."
@@ -4182,6 +5856,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "a rash on the chest",
           "bradycardia",
           "pain, swelling and coolness at the site"
+        ],
+        optionsAr: [
+          "حمى فقط",
+          "طفح جلدي على الصدر",
+          "بطء القلب",
+          "ألم، وتورم، وبرودة في الموقع"
         ],
         correctIndex: 3,
         explanation: "Fluid is entering tissue, not the vein.",
@@ -4197,6 +5877,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "30 mL per hour",
           "100 mL per hour"
         ],
+        optionsAr: [
+          "50 مل في الساعة",
+          "60 مل في الساعة",
+          "30 مل في الساعة",
+          "100 مل في الساعة"
+        ],
         correctIndex: 0,
         explanation: "300 divided by 6 equals 50.",
         explanationAr: "نقسم ٣٠٠ مليلتر على ٦ ساعات فيكون الناتج ٥٠ مل في الساعة."
@@ -4210,6 +5896,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "continue at the prescribed rate and report the delay",
           "stop the infusion",
           "give a bolus"
+        ],
+        optionsAr: [
+          "مضاعفة المعدل للتعويض",
+          "الاستمرار بالمعدل الموصوف والإبلاغ عن التأخير",
+          "إيقاف التسريب",
+          "إعطاء جرعة تحميلية"
         ],
         correctIndex: 1,
         explanation: "Catching up without an order can overload the patient.",
@@ -4225,6 +5917,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A patient with heart failure",
           "A patient with mild eczema"
         ],
+        optionsAr: [
+          "رياضي شاب",
+          "مريض مصاب بكسر ملتئم",
+          "مريض مصاب بفشل قلبي",
+          "مريض مصاب باكزيما خفيفة"
+        ],
         correctIndex: 2,
         explanation: "Impaired cardiac reserve limits tolerance.",
         explanationAr: "ضعف احتياطي القلب يحد التحمل."
@@ -4238,6 +5936,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "use a gravity set",
           "skip the pump library",
           "have an independent double check of the rate and concentration"
+        ],
+        optionsAr: [
+          "التحقق بمفردك لتوفير الوقت",
+          "استخدام مجموعة الجاذبية",
+          "تخطي مكتبة المضخة",
+          "إجراء تحقق مزدوج مستقل للمعدل والتركيز"
         ],
         correctIndex: 3,
         explanation: "Independent checking is the standard safeguard.",
@@ -4253,6 +5957,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "massaging the site",
           "applying heat only"
         ],
+        optionsAr: [
+          "إيقاف التسريب والتصعيد للحصول على الترياق والمراجعة",
+          "الاستمرار بمعدل أبطأ",
+          "تدليك الموقع",
+          "وضع حرارة فقط"
+        ],
         correctIndex: 0,
         explanation: "Tissue damage can be severe and rapid.",
         explanationAr: "تلف النسيج قد يكون شديداً وسريعاً."
@@ -4266,6 +5976,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "check the line, the site and the pump, then report the discrepancy",
           "ignore it",
           "restart the pump only"
+        ],
+        optionsAr: [
+          "زيادة المعدل",
+          "فحص الخط، والموقع، والمضخة، ثم الإبلاغ عن التباين",
+          "تجاهل الأمر",
+          "إعادة تشغيل المضخة فقط"
         ],
         correctIndex: 1,
         explanation: "A silent drift is a real error needing investigation.",
@@ -4281,6 +5997,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A pump or a micro set for accuracy",
           "No set needed"
         ],
+        optionsAr: [
+          "مجموعة جاذبية كبرى مفتوحة بالكامل",
+          "مجموعة نقل دم",
+          "مضخة أو مجموعة دقيقة للدقة",
+          "لا حاجة لمجموعة"
+        ],
         correctIndex: 2,
         explanation: "Short volumes need accurate delivery.",
         explanationAr: "الأحجام القصيرة تحتاج إيصالاً دقيقاً."
@@ -4294,6 +6016,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Starting at a fast rate then adjusting",
           "Relying on the previous patient’s setting",
           "Comparing the programmed pump rate with the written order before starting"
+        ],
+        optionsAr: [
+          "ضبط المضخة من الذاكرة",
+          "الابتدام بمعدل سريع ثم التعديل",
+          "الاعتماد على إعداد المريض السابق",
+          "مقارنة معدل المضخة المُبرمج مع الأمر المكتوب قبل البدء"
         ],
         correctIndex: 3,
         explanation: "The order is the reference for the programme.",
@@ -4320,6 +6048,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "height in centimetres",
           "body surface only"
         ],
+        optionsAr: [
+          "العمر بالسنوات فقط",
+          "وزن الجسم بالكيلوغرامات",
+          "الطول بالسنتيمترات",
+          "مساحة الجسم فقط"
+        ],
         correctIndex: 1,
         explanation: "Weight-based dosing is the standard approach.",
         explanationAr: "الجرعة على الوزن هي النهج المعتاد."
@@ -4333,6 +6067,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Children have more blood",
           "The therapeutic margin is narrow",
           "Children metabolise faster than adults in every case"
+        ],
+        optionsAr: [
+          "الأطفال يزنون أكثر",
+          "الأطفال لديهم دم أكثر",
+          "هامش العلاج ضيق",
+          "الأطفال يستقلبون أسرع من البالغين في كل حالة"
         ],
         correctIndex: 2,
         explanation: "Small differences are large relative doses.",
@@ -4348,6 +6088,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A dessert spoon",
           "An oral syringe"
         ],
+        optionsAr: [
+          "ملعقة صغيرة منزلية",
+          "محقنة عضلية للبالغين",
+          "ملعقة تحلية",
+          "محقنة فموية"
+        ],
         correctIndex: 3,
         explanation: "Household spoons vary too much to be accurate.",
         explanationAr: "ملاعق المنزل تتفاوت كثيراً فلا تكون دقيقة."
@@ -4361,6 +6107,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "assume the usual strength",
           "use the adult strength",
           "dilute by half always"
+        ],
+        optionsAr: [
+          "التحقق من القوة على الحاوية الفعلية",
+          "افتراض القوة المعتادة",
+          "استخدام قوة البالغين",
+          "التخفيف بالنصف دائماً"
         ],
         correctIndex: 0,
         explanation: "Strength on the label is the calculation basis.",
@@ -4376,6 +6128,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "pour it into a full bottle",
           "skip the dose"
         ],
+        optionsAr: [
+          "قرص الأنف وإجبار الطفل",
+          "إعطاء كميات صغيرة ببطء إلى جانب الفم مع التثبيت اللطيف من قبل بالغين اثنين",
+          "صبّه في قنينة حليب كاملة",
+          "تخطي الجرعة"
+        ],
         correctIndex: 1,
         explanation: "Forcing risks aspiration and harms trust.",
         explanationAr: "الإجبار يخاطر بالشفط ويضر الثقة."
@@ -4389,6 +6147,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "use a teaspoon",
           "ask for a more dilute preparation to measure accurately",
           "give it undiluted"
+        ],
+        optionsAr: [
+          "إعطاء 0.1 مل بدلاً من ذلك",
+          "استخدام ملعقة صغيرة",
+          "طلب مستحضرة أكثر تخفيفاً للقياس بدقة",
+          "إعطاؤه بدون تخفيف"
         ],
         correctIndex: 2,
         explanation: "A volume that small cannot be measured safely.",
@@ -4404,6 +6168,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "It is against hospital policy only",
           "The child may not finish it, so the dose is unknown"
         ],
+        optionsAr: [
+          "يغير اللون",
+          "يجعل الحليب بارداً",
+          "يتعارض مع سياسة المستشفى فقط",
+          "قد لا ينتهي الطفل منه، لذا تكون الجرعة غير معروفة"
+        ],
         correctIndex: 3,
         explanation: "An unfinished bottle means an unknown dose.",
         explanationAr: "قنينة غير مكتملة تعني جرعة مجهولة."
@@ -4417,6 +6187,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "to double the next dose",
           "to skip two doses",
           "verbal only"
+        ],
+        optionsAr: [
+          "محدداً لذلك الدواء ومكتوباً",
+          "مضاعفة الجرعة التالية",
+          "تخطي جرعتين",
+          "شفهي فقط"
         ],
         correctIndex: 0,
         explanation: "Written specific advice prevents errors at home.",
@@ -4432,6 +6208,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "the room number",
           "the visiting time"
         ],
+        optionsAr: [
+          "شراب الطفل المفضل",
+          "القدرة على البلع",
+          "رقم الغرفة",
+          "وقت الزيارة"
+        ],
         correctIndex: 1,
         explanation: "Choking risk depends on swallowing ability.",
         explanationAr: "خطر الاختناق يعتمد على القدرة على البلع."
@@ -4445,6 +6227,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "6 mg",
           "60 mg",
           "120 mg"
+        ],
+        optionsAr: [
+          "17 ملغ",
+          "6 ملغ",
+          "60 ملغ",
+          "120 ملغ"
         ],
         correctIndex: 2,
         explanation: "Five times twelve equals sixty milligrams.",
@@ -4460,6 +6248,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give the adult maximum without asking",
           "use the adult maximum as the ceiling and clarify with the prescriber"
         ],
+        optionsAr: [
+          "إعطاء الجرعة المحسوبة",
+          "إعطاء النصف",
+          "إعطاء حد البالغ الأقصى دون السؤال",
+          "استخدام حد البالغ الأقصى كحد أعلى والتوضيح مع الطبيب المعالج"
+        ],
         correctIndex: 3,
         explanation: "The maximum is a ceiling that is never exceeded.",
         explanationAr: "الحد الأقصى سقف لا يُتجاوز."
@@ -4473,6 +6267,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Using age-based rules of thumb",
           "Estimating the weight",
           "Single checking to save time"
+        ],
+        optionsAr: [
+          "الوزن بالكيلوغرامات، التركيز الفعلي، المراجعة المزدوجة المستقلة والتحقق من نطاق المرجع",
+          "استخدام القواعد العامة القائمة على العمر",
+          "تقدير الوزن",
+          "المراجعة الفردية لتوفير الوقت"
         ],
         correctIndex: 0,
         explanation: "Layers of verification catch the errors that matter.",
@@ -4499,6 +6299,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "the patient is vomiting or unconscious",
           "the patient is older"
         ],
+        optionsAr: [
+          "المريض جائع",
+          "الدواء قرص",
+          "المريض يتقيأ أو فاقد الوعي",
+          "المريض كبير السن"
+        ],
         correctIndex: 2,
         explanation: "Swallowing and absorption must work for oral drugs.",
         explanationAr: "يجب أن يعمل البلع والامتصاص للدواء الفموي."
@@ -4512,6 +6318,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "reduce side effects",
           "improve absorption safely",
           "release the whole dose at once"
+        ],
+        optionsAr: [
+          "جعله طعمه أفضل",
+          "تقليل الآثار الجانبية",
+          "تحسين الامتصاص بأمان",
+          "إطلاق الجرعة بأكملها مرة واحدة"
         ],
         correctIndex: 3,
         explanation: "The release mechanism is destroyed.",
@@ -4527,6 +6339,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "deafness",
           "joint pain"
         ],
+        optionsAr: [
+          "ألم في الصدر وتقرح",
+          "طفح جلدي",
+          "صمم",
+          "ألم في المفاصل"
+        ],
         correctIndex: 0,
         explanation: "Local irritation can be severe.",
         explanationAr: "التهيج الموضعي قد يكون شديداً."
@@ -4540,6 +6358,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "some antibiotics",
           "oxygen",
           "saline"
+        ],
+        optionsAr: [
+          "الأنسولين",
+          "بعض المضادات الحيوية",
+          "الأكسجين",
+          "المرهم المالح"
         ],
         correctIndex: 1,
         explanation: "Calcium reduces absorption of some antibiotics.",
@@ -4555,6 +6379,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "check for a liquid or dispersible form or ask the pharmacist",
           "skip the drug"
         ],
+        optionsAr: [
+          "سحق أي قرص",
+          "فتح أي كبسولة",
+          "التحقق من وجود شكل سائل أو قابل للتشتت أو سؤال الصيدلي",
+          "تخطي الدواء"
+        ],
         correctIndex: 2,
         explanation: "Not all tablets may be altered.",
         explanationAr: "ليست كل الأقراص قابلة للتغيير."
@@ -4568,6 +6398,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give a double dose",
           "ignore it",
           "report it and clarify rather than repeating the dose"
+        ],
+        optionsAr: [
+          "تكرار الجرعة كاملة",
+          "إعطاء جرعة مضاعفة",
+          "تجاهله",
+          "البلإبلاغ عن ذلك والتوضيح بدلاً من تكرار الجرعة"
         ],
         correctIndex: 3,
         explanation: "Absorption is unknown, so repeating is unsafe.",
@@ -4583,6 +6419,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "It is only a fire risk",
           "It changes the drug"
         ],
+        optionsAr: [
+          "يزيل التحقق من الإدارة والسجل",
+          "يهدر المساحة",
+          "هو خطر حريق فقط",
+          "يغير الدواء"
+        ],
         correctIndex: 0,
         explanation: "Bedside leaving bypasses verification.",
         explanationAr: "الترك عند السرير يتجاوز التحقق."
@@ -4596,6 +6438,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "some cardiac drugs",
           "oxygen",
           "insulin only"
+        ],
+        optionsAr: [
+          "المحلول الملحي",
+          "بعض أدوية القلب",
+          "الأكسجين",
+          "الأنسولين فقط"
         ],
         correctIndex: 1,
         explanation: "It alters drug metabolism for certain medicines.",
@@ -4611,6 +6459,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "consistency in vitamin K rich foods",
           "doubling doses"
         ],
+        optionsAr: [
+          "تجنب جميع الخضروات",
+          "شرب المزيد من عصير الجريب فروت",
+          "الاستساق في الأطعمة الغنية بفيتامين K",
+          "مضاعفة الجرعات"
+        ],
         correctIndex: 2,
         explanation: "Consistency keeps the effect predictable.",
         explanationAr: "الثبات يجعل الأثر متوقعاً."
@@ -4624,6 +6478,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give extra doses",
           "ignore it",
           "check the mouth after administration and report the concern"
+        ],
+        optionsAr: [
+          "ترك الأقراص مع المريض",
+          "إعطاء جرعات إضافية",
+          "تجاهله",
+          "فحص الفم بعد الإدارة والابلاغ عن القلق"
         ],
         correctIndex: 3,
         explanation: "Hoarding risks an overdose later.",
@@ -4639,6 +6499,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A patient eating a normal diet",
           "A patient with a healed scar"
         ],
+        optionsAr: [
+          "مريض يعاني من انسداد معوي",
+          "مريض يعاني من صداع خفيف",
+          "مريض يتناول نظاماً غذائياً طبيعياً",
+          "مريض يعاني من ندبة ملتئمة"
+        ],
         correctIndex: 0,
         explanation: "An obstruction blocks absorption and risks harm.",
         explanationAr: "الانسداد يمنع الامتصاص ويخاطر بالضرر."
@@ -4652,6 +6518,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Reading the label each time and using the supplied measure",
           "Sharing with family when symptoms match",
           "Stopping the drug when feeling better"
+        ],
+        optionsAr: [
+          "تخزين جميع الأقراص في حاوية واحدة",
+          "قراءة الملصق في كل مرة واستخدام القياس المزود",
+          "المشاركة مع العائلة عندما تتطابق الأعراض",
+          "إيقاف الدواء عند الشعور بالتحسن"
         ],
         correctIndex: 1,
         explanation: "Label reading and correct measures prevent the common errors.",
@@ -4678,6 +6550,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "that the bag is cold",
           "that the line is patent and in the vein"
         ],
+        optionsAr: [
+          "أن المريض صائم",
+          "أن الغرفة هادئة",
+          "أن الكيس بارد",
+          "أن الخط سالك وفي الوريد"
+        ],
         correctIndex: 3,
         explanation: "Patency and position prevent infiltration.",
         explanationAr: "السلامة والموضع يمنعان التسلل."
@@ -4691,6 +6569,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "the patient’s skin only",
           "the drip stand",
           "the bed rails"
+        ],
+        optionsAr: [
+          "محور القسطرة",
+          "جلد المريض فقط",
+          "حامل المغذي",
+          "حواجز السرير"
         ],
         correctIndex: 0,
         explanation: "Aseptic care at the hub is essential.",
@@ -4706,6 +6590,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "deafness",
           "a rash on the trunk"
         ],
+        optionsAr: [
+          "سعال جاف",
+          "ألم، احمرار، دفء وخط على طول الوريد",
+          "صمم",
+          "طفح جلدي على الجذع"
+        ],
         correctIndex: 1,
         explanation: "Inflammation follows the vein course.",
         explanationAr: "الالتهاب يتبع مسار الوريد."
@@ -4719,6 +6609,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "constipation",
           "sudden breathlessness and chest pain",
           "joint stiffness"
+        ],
+        optionsAr: [
+          "طفح جلدي بطيء",
+          "إمساك",
+          "ضيق تنفس مفاجئ وألم في الصدر",
+          "تيبس المفاصل"
         ],
         correctIndex: 2,
         explanation: "It is rare but immediately serious.",
@@ -4734,6 +6630,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give half the dose",
           "dilute as the product requires and give at the prescribed rate"
         ],
+        optionsAr: [
+          "إعطاؤه غير مخفف ببطء",
+          "إعطاؤه كجرعة تحميلية",
+          "إعطاء نصف الجرعة",
+          "التخفيف حسب متطلبات المنتج وإعطاؤه بالمعدل الموصوف"
+        ],
         correctIndex: 3,
         explanation: "Undiluted administration can damage veins and tissue.",
         explanationAr: "الإعطاء غير المخفف قد يتلف الأوردة والنسيج."
@@ -4747,6 +6649,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "mix them and watch",
           "give both fast",
           "give them together always"
+        ],
+        optionsAr: [
+          "التحقق من التوافق قبل الدمج أو الإعطاء",
+          "خلطهما والمراقبة",
+          "إعطاء كلاهما بسرعة",
+          "إعطاؤهما معاً دائماً"
         ],
         correctIndex: 0,
         explanation: "Incompatibility can form harmful precipitates.",
@@ -4762,6 +6670,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "massage the area",
           "ignore it"
         ],
+        optionsAr: [
+          "زيادة المعدل",
+          "إيقاف التسريب، إزالة القسطرة والتصعيد",
+          "تدليك المنطقة",
+          "تجاهله"
+        ],
         correctIndex: 1,
         explanation: "These are infiltration signs needing prompt action.",
         explanationAr: "هذه علامات تسلل تحتاج إجراءً عاجلاً."
@@ -4775,6 +6689,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A saline lock flush",
           "Vancomycin",
           "Sterile water for irrigation"
+        ],
+        optionsAr: [
+          "كلوريد الصوديوم 0.9 بالمئة كغسول",
+          "غسول قفل مرهم مالح",
+          "فانكومايسين",
+          "ماء عقيم للري"
         ],
         correctIndex: 2,
         explanation: "Rapid infusion causes flushing and harm.",
@@ -4790,6 +6710,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "continue and observe",
           "stop the infusion, assess and escalate"
         ],
+        optionsAr: [
+          "تسريع التسريب",
+          "إعطاء خافض حرارة فقط",
+          "الاستمرار والملاحظة",
+          "إيقاف التسريب، التقييم والتصعيد"
+        ],
         correctIndex: 3,
         explanation: "A reaction or infection needs immediate assessment.",
         explanationAr: "التفاعل أو العدوى يحتاج تقييماً فورياً."
@@ -4803,6 +6729,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "flush the line vigorously",
           "apply heat in all cases",
           "continue at a slow rate"
+        ],
+        optionsAr: [
+          "التوقف فوراً، اتباع بروتوكول التسرب الخارجي والتصعيد",
+          "غسل الخط بقوة",
+          "تطبيق الحرارة في جميع الحالات",
+          "الاستمرار بمعدل بطيء"
         ],
         correctIndex: 0,
         explanation: "Protocol driven management limits tissue loss.",
@@ -4818,6 +6750,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "cover it and continue",
           "flush it harder"
         ],
+        optionsAr: [
+          "الاستمرار في استخدامها",
+          "إزالتها، توثيقها وإعادة موقعها في مكان آخر",
+          "تغطيتها والاستمرار",
+          "غسلها بقوة أكبر"
+        ],
         correctIndex: 1,
         explanation: "A red streak suggests phlebitis needing removal.",
         explanationAr: "الخط الأحمر يوحي بالتهاب وريد يحتاج الإزالة."
@@ -4831,6 +6769,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Verbal rate instructions",
           "Order based rate and concentration, pump delivery and independent checks for high-alert drugs",
           "Single checking under time pressure"
+        ],
+        optionsAr: [
+          "تسريب الجاذبية لجميع الأدوية",
+          "تعليمات المعدل الشفهي",
+          "معدل وتركيز مستند إلى الأمر، التسليم بمضخة وفحوصات مستقلة للأدوية عالية الخطورة",
+          "الفحص الفردي تحت ضغط الوقت"
         ],
         correctIndex: 2,
         explanation: "Programmed and checked delivery is the strongest barrier.",
@@ -4857,6 +6801,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "The umbilicus",
           "The antecubital fossa"
         ],
+        optionsAr: [
+          "البطني الألوي",
+          "الظهري الألوي",
+          "السرة",
+          "الحفرة المرفقية"
+        ],
         correctIndex: 0,
         explanation: "It avoids major nerves and vessels.",
         explanationAr: "يتجنب الأعصاب والأوعية الكبيرة."
@@ -4870,6 +6820,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "absorbs slowly and steadily",
           "has no nerve supply",
           "holds large volumes"
+        ],
+        optionsAr: [
+          "يمتص فوراً",
+          "يمتص ببطء وثبات",
+          "ليس لديه إمداد عصبي",
+          "يحمل حجماً كبيراً"
         ],
         correctIndex: 1,
         explanation: "Steady absorption matches insulin needs.",
@@ -4885,6 +6841,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "seal the track of an irritant drug",
           "avoid cleaning the skin"
         ],
+        optionsAr: [
+          "تسريع الامتصاص",
+          "تقليل الجرعة",
+          "إغلاق مسار دواء مهيج",
+          "تجنب تنظيف الجلد"
+        ],
         correctIndex: 2,
         explanation: "It prevents leakage back along the track.",
         explanationAr: "تمنع التسرب عبر المسار."
@@ -4898,6 +6860,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "bent and discarded",
           "kept for the next dose",
           "placed in a sharps container at the point of use without recapping"
+        ],
+        optionsAr: [
+          "إعادة الغطاء باليد",
+          "ثنيها والتخلص منها",
+          "الاحتفاظ بها للجرعة التالية",
+          "وضعها في حاوية الأدوات الحادة عند نقطة الاستخدام دون إعادة الغطاء"
         ],
         correctIndex: 3,
         explanation: "Recapping causes needlestick injuries.",
@@ -4913,6 +6881,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "aspirate vigorously",
           "inject into muscle"
         ],
+        optionsAr: [
+          "الحقن في الأنسجة الدهنية، وتجنب الشفط والتدليك، وتطبيق الضغط",
+          "تدليك الموقع بقوة",
+          "الشفط بقوة",
+          "الحقن في العضل"
+        ],
         correctIndex: 0,
         explanation: "Massage and aspiration increase bruising.",
         explanationAr: "التدليك والشفط يزيدان الكدمات."
@@ -4926,6 +6900,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "assess and report it as a possible nerve injury",
           "give another injection nearby",
           "ignore it"
+        ],
+        optionsAr: [
+          "تدليك المنطقة",
+          "التقييم والإبلاغ عنه كإصابة عصبية محتملة",
+          "إعطاء حقنة أخرى بالقرب منها",
+          "تجاهله"
         ],
         correctIndex: 1,
         explanation: "Nerve injury needs assessment and reporting.",
@@ -4941,6 +6921,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A short needle may deliver the drug into fat instead of muscle",
           "It reduces cost"
         ],
+        optionsAr: [
+          "يغير لون الدواء",
+          "يؤثر على تاريخ انتهاء الصلاحية",
+          "قد تسلم الإبرة الدواء في الدهون بدلاً من العضل",
+          "يقلل التكلفة"
+        ],
         correctIndex: 2,
         explanation: "Depth determines which tissue absorbs the drug.",
         explanationAr: "العمق يحدد النسيج الذي يمتص الدواء."
@@ -4954,6 +6940,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "a larger dose",
           "no documentation",
           "site rotation and documentation of the site"
+        ],
+        optionsAr: [
+          "نفس الموقع في كل مرة",
+          "جرعة أكبر",
+          "بدون توثيق",
+          "تناوب المواقع وتوثيق الموقع"
         ],
         correctIndex: 3,
         explanation: "Rotation prevents fat changes and erratic absorption.",
@@ -4969,6 +6961,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Mild tenderness for an hour",
           "A pale scar"
         ],
+        optionsAr: [
+          "ألم متزايد، احمرار، دفء وحمى",
+          "كدمة صغيرة",
+          "إيلام خفيف لمدة ساعة",
+          "ندبة باهتة"
+        ],
         correctIndex: 0,
         explanation: "Spreading inflammation with fever needs review.",
         explanationAr: "التهاب منتشر مع حمى يحتاج مراجعة."
@@ -4982,6 +6980,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "select a longer needle and the correct site for the volume",
           "give it subcutaneously instead",
           "split it into four sites"
+        ],
+        optionsAr: [
+          "استخدام إبرة قصيرة والعضلة الدالية لحجم كبير",
+          "اختيار إبرة أطول والموقع الصحيح للحجم",
+          "إعطاؤها تحت الجلد بدلاً من ذلك",
+          "تقسيمها على أربعة مواقع"
         ],
         correctIndex: 1,
         explanation: "Depth and site must fit the patient and volume.",
@@ -4997,6 +7001,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "assess the site, document and escalate for review",
           "reassure only"
         ],
+        optionsAr: [
+          "تطبيق الحرارة والتجاهل",
+          "إعطاء الجرعة التالية في نفس البقعة",
+          "تقييم الموقع، توثيق والتصعيد للمراجعة",
+          "الطمأنة فقط"
+        ],
         correctIndex: 2,
         explanation: "Haematoma or abscess may be developing.",
         explanationAr: "قد يتكون ورم دموي أو خراج."
@@ -5010,6 +7020,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Carrying needles to the treatment room",
           "Bending the needle first",
           "Using safety-engineered devices and disposing immediately"
+        ],
+        optionsAr: [
+          "إعادة الغطاء بعناية بكلتا اليدين",
+          "حمل الإبر إلى غرفة العلاج",
+          "ثني الإبرة أولاً",
+          "استخدام الأجهزة المصممة للسلامة والتخلص الفوري"
         ],
         correctIndex: 3,
         explanation: "Immediate disposal removes the exposure.",
@@ -5036,6 +7052,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "upper eyelid skin",
           "tear duct directly"
         ],
+        optionsAr: [
+          "مركز القرنية",
+          "الكيس الملتحمي السفلي",
+          "جلد الجفن العلوي",
+          "القناة الدمعية مباشرة"
+        ],
         correctIndex: 1,
         explanation: "The cornea is sensitive and easily damaged.",
         explanationAr: "القرنية حساسة وسهلة التلف."
@@ -5049,6 +7071,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "the need for the drug",
           "systemic absorption",
           "the expiry date"
+        ],
+        optionsAr: [
+          "التأثير المحلي",
+          "الحاجة للدواء",
+          "الامتصاص الجهازوي",
+          "تاريخ الانتهاء"
         ],
         correctIndex: 2,
         explanation: "It limits drainage into the nose and throat.",
@@ -5064,6 +7092,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "bleeding",
           "dizziness"
         ],
+        optionsAr: [
+          "الصمم",
+          "طفح جلدي",
+          "النزيف",
+          "الدوخة"
+        ],
         correctIndex: 3,
         explanation: "The vestibular apparatus reacts to temperature.",
         explanationAr: "الجهاز الدهليزي يتفاعل مع الحرارة."
@@ -5077,6 +7111,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "no effect",
           "a lower dose",
           "a rash only"
+        ],
+        optionsAr: [
+          "جرعة مضاعفة",
+          "لا تأثير",
+          "جرعة أقل",
+          "طفح جلدي فقط"
         ],
         correctIndex: 0,
         explanation: "Two patches mean twice the delivery.",
@@ -5092,6 +7132,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give them at the same moment",
           "give the ointment first"
         ],
+        optionsAr: [
+          "خلطهما معًا",
+          "الفصل بينهما ببضع دقائق ووضع المرهم أخيرًا",
+          "إعطاؤهما في اللحظة نفسها",
+          "وضع المرهم أولاً"
+        ],
         correctIndex: 1,
         explanation: "Spacing and order affect absorption.",
         explanationAr: "الفصل والترتيب يؤثران على الامتصاص."
@@ -5105,6 +7151,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "straight forward",
           "up and back",
           "not at all"
+        ],
+        optionsAr: [
+          "إلى أسفل وإلى خلف",
+          "إلى الأمام مباشرة",
+          "إلى أعلى وإلى خلف",
+          "لا تُسحب"
         ],
         correctIndex: 2,
         explanation: "This straightens the adult canal.",
@@ -5120,6 +7172,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "use it more often",
           "explain rebound congestion and advise review"
         ],
+        optionsAr: [
+          "الاستمرار بها إلى أجل غير مسمى",
+          "مضاعفة الجرعة",
+          "استخدامها بشكل متكرر",
+          "شرح الاحتقان الارتدادي والنصح بإعادة التقييم"
+        ],
         correctIndex: 3,
         explanation: "Prolonged use worsens congestion.",
         explanationAr: "الاستخدام المطول يزيد الاحتقان."
@@ -5133,6 +7191,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "To warm the cream",
           "To make it spread further",
           "It is not necessary"
+        ],
+        optionsAr: [
+          "لحماية الممرض من الامتصاص ولتطبيق كمية مقاسة",
+          "لتدفئة الكريم",
+          "لجعل انتشاره أوسع",
+          "غير ضروري"
         ],
         correctIndex: 0,
         explanation: "Nurses can absorb potent steroids too.",
@@ -5148,6 +7212,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "continuous patches for a month",
           "no rotation"
         ],
+        optionsAr: [
+          "لاصقتان في الليل",
+          "فترة خالية من اللاصقة كل يوم",
+          "لاصقات مستمرة لمدة شهر",
+          "بدون تبديل"
+        ],
         correctIndex: 1,
         explanation: "Tolerance develops without a break.",
         explanationAr: "يتكون التحمل بلا فترة راحة."
@@ -5161,6 +7231,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "use it indefinitely",
           "use the minimum effective amount and monitor for systemic effects",
           "apply to broken skin"
+        ],
+        optionsAr: [
+          "التطبيق بوفرة مع التغطية",
+          "استخدامها بلا توقف",
+          "استخدام الحد الأدنى من الكمية الفعالة والمراقبة بحثاً عن تأثيرات جهازية",
+          "التطبيق على جلد متجرح"
         ],
         correctIndex: 2,
         explanation: "Children absorb more through thinner skin.",
@@ -5176,6 +7252,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "use the other eye’s bottle",
           "stop the drops and escalate for assessment"
         ],
+        optionsAr: [
+          "الاستمرار والملاحظة",
+          "مضاعفة الجرعة",
+          "استخدام زجاجة العين الأخرى",
+          "إيقاف القطرات والتصعيد للتقييم"
+        ],
         correctIndex: 3,
         explanation: "A reaction or infection needs urgent review.",
         explanationAr: "التفاعل أو العدوى يحتاج مراجعة عاجلة."
@@ -5189,6 +7271,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Sharing a bottle between patients",
           "Touching the dropper to the eye",
           "Keeping opened bottles for months"
+        ],
+        optionsAr: [
+          "زجاجة واحدة لكل مريض، بدون ملامسة العين، والتخلص منها نهاية العلاج",
+          "مشاركة الزجاجة بين المرضى",
+          "ملامسة القطارة للعين",
+          "الاحتفاظ بالزجاجات المفتوحة لأشهر"
         ],
         correctIndex: 0,
         explanation: "Single patient use prevents transmission.",
@@ -5215,6 +7303,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "stop the infusion but keep the line open",
           "give an antihistamine only"
         ],
+        optionsAr: [
+          "زيادة السرعة",
+          "إزالة القنية فوراً",
+          "إيقاف التسريب مع إبقاء الخط مفتوحاً",
+          "إعطاء مضاد هيستامين فقط"
+        ],
         correctIndex: 2,
         explanation: "Stopping limits the dose while access is preserved.",
         explanationAr: "الإيقاف يحد الجرعة مع الحفاظ على الوصول."
@@ -5228,6 +7322,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "intravenous steroid alone",
           "a nebulised saline",
           "intramuscular adrenaline"
+        ],
+        optionsAr: [
+          "مضاد الهيستامين الفموي",
+          "الستيرويد الوريدي وحده",
+          "محلول ملحي بالمباخر",
+          "الأدرينالين العضلي"
         ],
         correctIndex: 3,
         explanation: "Adrenaline reverses the airway and circulatory effects.",
@@ -5243,6 +7343,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "giving it faster",
           "stopping the drug forever"
         ],
+        optionsAr: [
+          "إبطاء معدل التسريب",
+          "مضاعفة الجرعة",
+          "إعطاؤه بشكل أسرع",
+          "إيقاف الدواء نهائياً"
+        ],
         correctIndex: 0,
         explanation: "It is a rate-related reaction.",
         explanationAr: "هو تفاعل متعلق بالمعدل."
@@ -5256,6 +7362,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "fever and rigors",
           "constipation",
           "hair loss"
+        ],
+        optionsAr: [
+          "الصمم",
+          "الحمى والقشعريرة",
+          "الإمساك",
+          "تساقط الشعر"
         ],
         correctIndex: 1,
         explanation: "It follows contaminated or pyrogen containing fluid.",
@@ -5271,6 +7383,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "stop the infusion, call for help, assess ABC and give adrenaline as prescribed",
           "document and wait"
         ],
+        optionsAr: [
+          "إبطاء التسريب والملاحظة",
+          "إعطاء مضاد هيستامين فموي والاستمرار",
+          "إيقاف التسريب، طلب المساعدة، تقييم ABC وإعطاء الأدرينالين كما هو موصوف",
+          "التوثيق والانتظار"
+        ],
         correctIndex: 2,
         explanation: "This is anaphylaxis until proven otherwise.",
         explanationAr: "هذا تفاعل صدمي حتى يُثبت العكس."
@@ -5284,6 +7402,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "The abdomen",
           "The forearm",
           "The outer thigh"
+        ],
+        optionsAr: [
+          "العضلة الدالية فقط",
+          "المنطقة البطنية",
+          "الساعد",
+          "الفخذ الخارجي"
         ],
         correctIndex: 3,
         explanation: "The thigh gives rapid reliable absorption.",
@@ -5299,6 +7423,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "a larger dose",
           "to give it faster"
         ],
+        optionsAr: [
+          "خطة موثقة وسجلات حساسية واضحة",
+          "لا شيء إضافي",
+          "جرعة أكبر",
+          "إعطاؤه بشكل أسرع"
+        ],
         correctIndex: 0,
         explanation: "Documentation prevents an accidental repeat.",
         explanationAr: "التوثيق يمنع التكرار العرضي."
@@ -5312,6 +7442,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A patient who had anaphylaxis",
           "A patient with no reaction",
           "A patient who refused the drug"
+        ],
+        optionsAr: [
+          "مريض لديه حكة خفيفة تراجعت",
+          "مريض حدثت له صدمة تحسسية",
+          "مريض ليس لديه تفاعل",
+          "مريض رفض الدواء"
         ],
         correctIndex: 1,
         explanation: "A biphasic response can recur later.",
@@ -5327,6 +7463,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "checked regularly and immediately accessible",
           "checked once a year"
         ],
+        optionsAr: [
+          "إغلاقها بالمفتاح",
+          "في الصيدلية فقط",
+          "فحصها بانتظام والوصول إليها فوراً",
+          "فحصها مرة سنوياً"
+        ],
         correctIndex: 2,
         explanation: "Access and readiness decide outcomes.",
         explanationAr: "الوصول والجاهزية يحددان النتائج."
@@ -5340,6 +7482,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Document, then assess",
           "Slow the rate, then reassess in an hour",
           "Stop infusion, call help, assess airway, give adrenaline as prescribed"
+        ],
+        optionsAr: [
+          "إعطاء الستيرويد ثم إيقاف التسريب",
+          "التوثيق ثم التقييم",
+          "إبطاء المعدل ثم إعادة التقييم بعد ساعة",
+          "إيقاف التسريب، طلب المساعدة، تقييم المجرى الهوائي، إعطاء الأدرينالين كما هو موصوف"
         ],
         correctIndex: 3,
         explanation: "Airway and adrenaline come before documentation.",
@@ -5355,6 +7503,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "To keep the cannula warm",
           "It is not necessary"
         ],
+        optionsAr: [
+          "لكي تُعطى أدوية الطوارئ بدون مدخل جديد",
+          "لتخفيف الدواء أكثر",
+          "لإبقاء القنية دافئة",
+          "غير ضروري"
+        ],
         correctIndex: 0,
         explanation: "Access is critical when the patient deteriorates.",
         explanationAr: "الوصول حاسم عند تدهور المريض."
@@ -5368,6 +7522,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "The drug, the reaction, the time, the treatment and an allergy alert",
           "Only a verbal handover",
           "No entry to avoid blame"
+        ],
+        optionsAr: [
+          "ملاحظة موجزة بحدوث تفاعل",
+          "الدواء، التفاعل، الوقت، العلاج وتنبيه الحساسية",
+          "تسليم شفهي فقط",
+          "عدم الإدخال لتجنب اللوم"
         ],
         correctIndex: 1,
         explanation: "A complete entry prevents re-exposure.",
@@ -5394,6 +7554,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "always fatal",
           "predictable and dose related"
         ],
+        optionsAr: [
+          "غير متوقع وغير مرتبط بالجرعة",
+          "تحسسي دائماً",
+          "قاتل دائماً",
+          "متوقع ومرتبط بالجرعة"
+        ],
         correctIndex: 3,
         explanation: "It follows the known pharmacology of the drug.",
         explanationAr: "يتبع علم أدوية الدواء المعروف."
@@ -5407,6 +7573,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "a type B reaction",
           "an error in prescribing only",
           "a placebo effect"
+        ],
+        optionsAr: [
+          "تفاعل من النوع أ",
+          "تفاعل من النوع ب",
+          "خطأ في الوصف الطبيه فقط",
+          "تأثير وهمي"
         ],
         correctIndex: 0,
         explanation: "It is the drug’s known effect exaggerated.",
@@ -5422,6 +7594,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "a normal variant",
           "dehydration"
         ],
+        optionsAr: [
+          "الإمساك",
+          "نزيف الجهاز الهضمي",
+          "متغير طبيعي",
+          "الجفاف"
+        ],
         correctIndex: 1,
         explanation: "Digested blood appears black.",
         explanationAr: "الدم المهضوم يظهر أسود."
@@ -5435,6 +7613,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A patient’s preference",
           "A serious or unexpected reaction to a new drug",
           "A missed dose"
+        ],
+        optionsAr: [
+          "تأثير خفيف معروف وموثق مسبقاً",
+          "تفضيل المريض",
+          "تفاعل خطير أو غير متوقع لدواء جديد",
+          "جرعة فائتة"
         ],
         correctIndex: 2,
         explanation: "Signals depend on reporting suspected cases.",
@@ -5450,6 +7634,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "double the dose",
           "assess severity, consider the drug and report the reaction"
         ],
+        optionsAr: [
+          "تجاهله",
+          "إعطاء مضاد إسهال والاستمرار",
+          "مضاعفة الجرعة",
+          "تقييم الشدة، النظر في الدواء والإبلاغ عن التفاعل"
+        ],
         correctIndex: 3,
         explanation: "Antibiotic-associated diarrhoea can be serious.",
         explanationAr: "الإسهال المرتبط بالمضادات قد يكون خطيراً."
@@ -5463,6 +7653,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give the dose as ordered",
           "give a double dose",
           "ignore it"
+        ],
+        optionsAr: [
+          "تقييم الأعراض، حجب الجرعة والتصعيد",
+          "إعطاء الجرعة كالمعتاد",
+          "إعطاء جرعة مضاعفة",
+          "تجاهله"
         ],
         correctIndex: 0,
         explanation: "Bradycardia is a dose-related adverse effect.",
@@ -5478,6 +7674,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A saline nasal spray",
           "An antacid taken as needed"
         ],
+        optionsAr: [
+          "قرص فيتامين",
+          "ستيرويد طويل الأمد",
+          "بخاخ أنف ملحي",
+          "مضاد حموضة يؤخذ عند الحاجة"
+        ],
         correctIndex: 1,
         explanation: "Abrupt withdrawal can cause adrenal crisis.",
         explanationAr: "السحب المفاجئ يسبب أزمة كظرية."
@@ -5491,6 +7693,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give another sedative",
           "consider the drug as the cause and report it",
           "ignore it"
+        ],
+        optionsAr: [
+          "افتراض الخرف",
+          "إعطاء مهدئ آخر",
+          "اعتبار الدواء سبباً والإبلاغ عنه",
+          "تجاهله"
         ],
         correctIndex: 2,
         explanation: "New confusion after a new drug is a red flag.",
@@ -5506,6 +7714,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "To change the route",
           "The cause may be an interaction rather than one drug"
         ],
+        optionsAr: [
+          "لتقليل الأعمال الورقية",
+          "لإيجاد أدوية أرخص",
+          "لتغيير طريق الإعطاء",
+          "قد يكون السبب تداخلًا دوائيًا وليس دواءً واحدًا"
+        ],
         correctIndex: 3,
         explanation: "Interactions cause many adverse reactions.",
         explanationAr: "التداخلات تسبب كثيراً من التفاعلات الضائرة."
@@ -5519,6 +7733,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "continue and observe",
           "give the next dose",
           "apply a cream only"
+        ],
+        optionsAr: [
+          "إيقاف الدواء، التقييم العاجل والتصعيد كتفاعل خطير محتمل",
+          "الاستمرار والملاحظة",
+          "إعطاء الجرعة التالية",
+          "تطبيق كريم فقط"
         ],
         correctIndex: 0,
         explanation: "This pattern can signal a severe systemic reaction.",
@@ -5534,6 +7754,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Reporting only deaths",
           "Not reporting to avoid blame"
         ],
+        optionsAr: [
+          "الإبلاغ عند التأكد فقط",
+          "الإبلاغ عن التفاعلات الخطيرة وغير المتوقع بتفاصيل كاملة",
+          "الإبلاغ عن حالات الوفاة فقط",
+          "عدم الإبلاغ لتجنب اللوم"
+        ],
         correctIndex: 1,
         explanation: "Detail and volume build the safety signal.",
         explanationAr: "التفصيل والحجم يبنيان إشارة السلامة."
@@ -5547,6 +7773,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "The drug becomes cheaper",
           "The next clinician may re-expose the patient",
           "There is no risk"
+        ],
+        optionsAr: [
+          "يصبح السجل أطول",
+          "يصبح الدواء أرخص",
+          "قد يعرض الطبيب التالي المريض للدواء مجدداً",
+          "لا يوجد خطر"
         ],
         correctIndex: 2,
         explanation: "Alerts are what the next prescriber actually sees.",
@@ -5573,6 +7805,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "dose related",
           "not recorded"
         ],
+        optionsAr: [
+          "متوسط بوساطة مناعية",
+          "خفيف دائماً",
+          "مرتبط بالجرعة",
+          "غير مسجل"
+        ],
         correctIndex: 0,
         explanation: "Immune mechanisms drive it.",
         explanationAr: "آليات مناعية تقودها."
@@ -5586,6 +7824,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "removes useful drugs from the patient’s options",
           "improves safety",
           "is required by law"
+        ],
+        optionsAr: [
+          "بلا عواقب",
+          "يزيل أدوية مفيدة من خيارات المريض",
+          "يحسن الأمان",
+          "مطلوب قانوناً"
         ],
         correctIndex: 1,
         explanation: "Wrong labels narrow future treatment.",
@@ -5601,6 +7845,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "intramuscular adrenaline",
           "a nebulised bronchodilator alone"
         ],
+        optionsAr: [
+          "الستيرويد الفموي",
+          "قرص مضاد هيستامين",
+          "الأدرينالين العضلي",
+          "موسع برونشي بالمباخر وحده"
+        ],
         correctIndex: 2,
         explanation: "It is given immediately and repeated as prescribed.",
         explanationAr: "يُعطى فوراً ويكرر حسب الأمر."
@@ -5614,6 +7864,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "a topical cream only",
           "a larger dose",
           "stopping the drug and urgent review"
+        ],
+        optionsAr: [
+          "الاستمرار بالدواء",
+          "كريم موضعي فقط",
+          "جرعة أكبر",
+          "إيقاف الدواء ومراجعة عاجلة"
         ],
         correctIndex: 3,
         explanation: "It may be a severe cutaneous reaction.",
@@ -5629,6 +7885,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ignore it",
           "give the drug without noting it"
         ],
+        optionsAr: [
+          "تسجيله كعدم تحمل والتوضيح مع الطبيب الوامص",
+          "تسجيله كحساسية خطيرة",
+          "تجاهله",
+          "إعطاء الدواء بدون ملاحظة"
+        ],
         correctIndex: 0,
         explanation: "Accurate labelling keeps options open.",
         explanationAr: "الوسم الدقيق يحفظ الخيارات."
@@ -5642,6 +7904,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Severity and timing change the risk assessment",
           "It avoids paperwork",
           "It changes the dose"
+        ],
+        optionsAr: [
+          "أسرع",
+          "الشدة والتوقيت يغيران تقييم الخطر",
+          "يتجنب الأعمال الورقية",
+          "يغير الجرعة"
         ],
         correctIndex: 1,
         explanation: "The reaction history guides safe choices.",
@@ -5657,6 +7925,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "urgent assessment and airway monitoring",
           "discharge"
         ],
+        optionsAr: [
+          "بدون إجراء",
+          "مضاد هيستامين فموي فقط",
+          "تقييم عاجل ومراقبة المجرى الهوائي",
+          "التخريج"
+        ],
         correctIndex: 2,
         explanation: "Airway swelling can progress quickly.",
         explanationAr: "تورم المسلك قد يتطور سريعاً."
@@ -5670,6 +7944,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "prone",
           "head down over a bowl",
           "lying flat with legs raised"
+        ],
+        optionsAr: [
+          "الجلوس باستقامة دائماً",
+          "الاستلقاء على البطن",
+          "الرأس لأسفل فوق وعاء",
+          "الاستلقاء بمسطح مع رفع الساقين"
         ],
         correctIndex: 3,
         explanation: "It supports venous return and blood pressure.",
@@ -5685,6 +7965,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ignore it",
           "assume it was mild"
         ],
+        optionsAr: [
+          "توضيح التفاصيل وتوثيقها بدقة",
+          "حذف الإدخال",
+          "تجاهله",
+          "افتراض أنه كان خفيفاً"
+        ],
         correctIndex: 0,
         explanation: "Precise detail makes the record useful.",
         explanationAr: "التفصيل الدقيق يجعل السجل مفيداً."
@@ -5698,6 +7984,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give the needed drug as prescribed and document the unknown status",
           "wait for the family",
           "give a homeopathic dose"
+        ],
+        optionsAr: [
+          "حجب كل الأدوية",
+          "إعطاء الدواء اللازم كما وُصف وتوثيق الحالة المجهولة",
+          "انتظار العائلة",
+          "إعطاء جرعة معالجة مثلية"
         ],
         correctIndex: 1,
         explanation: "Delay can be more dangerous than the unknown risk.",
@@ -5713,6 +8005,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Declare it at every prescription, pharmacy and dental visit",
           "Rely on the record alone"
         ],
+        optionsAr: [
+          "إخبار المستشفى مرة واحدة فقط",
+          "إبقاؤها سرية",
+          "الإعلان عنها في كل وصفة، صيدلية وزيارة أسنان",
+          "الاعتماد على السجل وحده"
+        ],
         correctIndex: 2,
         explanation: "The patient is the one constant across settings.",
         explanationAr: "المريض هو الثابت في كل الأماكن."
@@ -5726,6 +8024,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "As a side effect",
           "It need not be recorded",
           "As an allergy with the drug, the timing and the reaction described"
+        ],
+        optionsAr: [
+          "كعدم تحمل",
+          "كعرض جانبي",
+          "لا داعي لتسجيله",
+          "كحساسية مع الدواء، التوقيت والتفاعل الموصوف"
         ],
         correctIndex: 3,
         explanation: "Timing and description define the risk.",
@@ -5752,6 +8056,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "kidney injury only",
           "photosensitivity"
         ],
+        optionsAr: [
+          "حساسية",
+          "الاعتمادية أو سوء الاستخدام أو التحويل",
+          "إصابة الكلى فقط",
+          "حساسية للضوء"
+        ],
         correctIndex: 1,
         explanation: "Legal control follows misuse potential.",
         explanationAr: "الرقابة القانونية تتبع احتمال إساءة الاستخدام."
@@ -5765,6 +8075,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "by the pharmacy only",
           "at every shift change with two people",
           "only when a discrepancy is suspected"
+        ],
+        optionsAr: [
+          "مرة واحدة أسبوعياً بواسطة شخص واحد",
+          "بواسطة الصيدلية فقط",
+          "في كل تغيير وردية مع شخصين",
+          "فقط عندما يُشتبه في وجود تباين"
         ],
         correctIndex: 2,
         explanation: "Regular independent counting deters diversion.",
@@ -5780,6 +8096,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "corrected by adding stock",
           "reported immediately"
         ],
+        optionsAr: [
+          "كتابته في ملاحظة لوقت لاحق",
+          "تجاهله إذا كان صغيراً",
+          "تصحيحه بإضافة مخزون",
+          "الإبلاغ عنه فوراً"
+        ],
         correctIndex: 3,
         explanation: "Delay allows diversion to continue.",
         explanationAr: "التأخير يسمح باستمرار التحويل."
@@ -5793,6 +8115,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "nothing",
           "only a verbal note",
           "approval by the patient"
+        ],
+        optionsAr: [
+          "شاهد توثيق",
+          "لا شيء",
+          "ملاحظة شفوية فقط",
+          "موافقة المريض"
         ],
         correctIndex: 0,
         explanation: "Witnessing prevents false wastage records.",
@@ -5808,6 +8136,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "split a dose",
           "give a non-opioid and say nothing"
         ],
+        optionsAr: [
+          "الاقتراض من المريض الآخر",
+          "عدم النقل بين المرضى أبداً والإبلاغ عن النقص",
+          "تقسيم الجرعة",
+          "إعطاء دواء غير أفيوني وعدم قول شي"
+        ],
         correctIndex: 1,
         explanation: "Transfer between patients is a serious violation.",
         explanationAr: "النقل بين المرضى مخالفة جسيمة."
@@ -5821,6 +8155,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "withhold it to avoid addiction",
           "give adequate analgesia and monitor for effect and side effects",
           "give a placebo"
+        ],
+        optionsAr: [
+          "إعطاء أصغر جرعة ممكنة",
+          "حجبه لتجنب الإدمان",
+          "إعطاء مسكن ملائم ومراقبة التأثير والآثار الجانبية",
+          "إعطاء دواء وهمي"
         ],
         correctIndex: 2,
         explanation: "Undertreated pain is harm, and monitoring manages risk.",
@@ -5836,6 +8176,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "It is optional",
           "So the register and the record stay accurate"
         ],
+        optionsAr: [
+          "لتوفير الوقت لاحقاً",
+          "لأن المريض يطلب ذلك",
+          "إنه اختيار",
+          "لكي يبقى السجل والتوثيق دقيقين"
+        ],
         correctIndex: 3,
         explanation: "Delay creates a false record and a false count.",
         explanationAr: "التأخير يخلق سجلاً كاذباً وجرداً كاذباً."
@@ -5849,6 +8195,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "confront them publicly",
           "do the same to be fair",
           "say nothing"
+        ],
+        optionsAr: [
+          "الإبلاغ من خلال القناة المناسبة",
+          "مواجهتهم علناً",
+          "فعل الشيء نفسه لتكون منصفاً",
+          "عدم قول شي"
         ],
         correctIndex: 0,
         explanation: "The proper channel protects patients and staff.",
@@ -5864,6 +8216,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "discard them",
           "use them for other patients"
         ],
+        optionsAr: [
+          "السماح للمريض بالاحتفاظ بها في الدرج",
+          "توثيقها وتخزينها وفقاً للسياسة",
+          "التخلص منها",
+          "استخدامها لمرضى آخرين"
+        ],
         correctIndex: 1,
         explanation: "Policy keeps the record and the stock accurate.",
         explanationAr: "السياسة تحفظ دقة السجل والمخزون."
@@ -5877,6 +8235,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "sign later",
           "complete the count and report the discrepancy before signing",
           "adjust the register"
+        ],
+        optionsAr: [
+          "التوقيع لتجنب التأخير",
+          "التوقيع لاحقاً",
+          "إكمال الجرَد والإبلاغ عن التباين قبل التوقيع",
+          "تعديل السجل"
         ],
         correctIndex: 2,
         explanation: "Signing an inaccurate count hides a real problem.",
@@ -5892,6 +8256,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Ignoring it",
           "Raising it through the confidential support process"
         ],
+        optionsAr: [
+          "التستر عليهم",
+          "اقتراض مخزون لموازنة الجرَد",
+          "تجاهله",
+          "طرحه من خلال عملية الدعم السرية"
+        ],
         correctIndex: 3,
         explanation: "Support and honesty protect patients and the nurse.",
         explanationAr: "الدعم والصدق يحميان المرضى والممرض."
@@ -5905,6 +8275,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Minimise recording to save time",
           "Trust replaces counting",
           "Patients manage hospital stock"
+        ],
+        optionsAr: [
+          "كل جرعة محسوب حسابها، وكل حركة مُشاهدة",
+          "تقليل التوثيق لتوفير الوقت",
+          "الثقة تحل محل الجرَد",
+          "المرضى يديرون مخزون المستشفى"
         ],
         correctIndex: 0,
         explanation: "Accountability is the core control.",
@@ -5931,6 +8307,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "any stage from prescribing to monitoring",
           "the prescribing stage only"
         ],
+        optionsAr: [
+          "مرحلة الإعطاء فقط",
+          "الصيدلية فقط",
+          "أي مرحلة من الوصف إلى المراقبة",
+          "مرحلة الوصف فقط"
+        ],
         correctIndex: 2,
         explanation: "Every step in the chain is a potential failure point.",
         explanationAr: "كل خطوة في السلسلة نقطة فشل محتملة."
@@ -5944,6 +8326,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A missed dose",
           "A wrong route given",
           "An error caught before it reached the patient"
+        ],
+        optionsAr: [
+          "خطأ أضر بالمريض",
+          "جرعة فائتة",
+          "مسار إعطاء خاطئ",
+          "خطأ تم اكتشافه قبل أن يصل إلى المريض"
         ],
         correctIndex: 3,
         explanation: "It was intercepted before harm.",
@@ -5959,6 +8347,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "tell the family",
           "write in the notes"
         ],
+        optionsAr: [
+          "تقييم المريض",
+          "إكمال نموذج الحادثة",
+          "إخبار العائلة",
+          "الكتابة في الملاحظات"
+        ],
         correctIndex: 0,
         explanation: "Assessment of the patient comes before any documentation or report.",
         explanationAr: "سلامة المريض قبل الأوراق."
@@ -5972,6 +8366,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "slip errors such as wrong selection",
           "expired stock",
           "drug interactions"
+        ],
+        optionsAr: [
+          "ردود فعل تحسسية",
+          "أخطاء الزلة مثل الاختيار الخاطئ",
+          "مخزون منتهي الصلاحية",
+          "تفاعلات دوائية"
         ],
         correctIndex: 1,
         explanation: "Distraction breaks the check sequence.",
@@ -5987,6 +8387,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "assess the patient, inform the prescriber and report it",
           "give the correct patient a double dose"
         ],
+        optionsAr: [
+          "عدم قول شي",
+          "تسجيله كأنه أُعطي للمريض الصحيح",
+          "تقييم المريض وإبلاغ الطبيب الوصف والإبلاغ عنه",
+          "إعطاء المريض الصحيح جرعة مضاعفة"
+        ],
         correctIndex: 2,
         explanation: "Assessment and honesty limit harm.",
         explanationAr: "التقييم والصدق يحدان الضرر."
@@ -6000,6 +8406,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "In the patient’s discharge letter",
           "In the drug chart",
           "In the incident reporting system, not in place of clinical notes"
+        ],
+        optionsAr: [
+          "في الملاحظات السريرية فقط",
+          "في رسالة خروج المريض",
+          "في مخطط الدواء",
+          "في نظام الإبلاغ عن الحوادث، وليس كبديل للملاحظات السريرية"
         ],
         correctIndex: 3,
         explanation: "It is a safety document with its own route.",
@@ -6015,6 +8427,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ignore it",
           "change the record"
         ],
+        optionsAr: [
+          "التقييم، وإبلاغ الطبيب الوصف، والتوثيق، والإبلاغ",
+          "إعطاء جرعتين في المرة القادمة",
+          "تجاهله",
+          "تغيير السجل"
+        ],
         correctIndex: 0,
         explanation: "Omissions have real clinical consequences.",
         explanationAr: "الإغفال له عواقب سريرية حقيقية."
@@ -6028,6 +8446,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "It reveals the weakness without the harm",
           "It is required only for deaths",
           "It replaces the clinical record"
+        ],
+        optionsAr: [
+          "يعاقب الممرض",
+          "يكشف عن الضعف دون الضرر",
+          "مطلوب فقط للوفيات",
+          "يحل محل السجل السريري"
         ],
         correctIndex: 1,
         explanation: "Near miss review prevents the next error.",
@@ -6043,6 +8467,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "create an interruption-free preparation area or time",
           "prepare all drugs at the start of the shift"
         ],
+        optionsAr: [
+          "إخبارهم بأن يكونوا أكثر حذراً",
+          "تقليل عمليات التحقق",
+          "إنشاء منطقة أو وقت تحضير خالٍ من المقاطعات",
+          "تحضير جميع الأدوية في بداية الوردية"
+        ],
         correctIndex: 2,
         explanation: "System changes beat reminders to be careful.",
         explanationAr: "تغيير النظام أفضل من التذكير بالحذر."
@@ -6056,6 +8486,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "say it was a different drug",
           "wait until discharge",
           "support honest disclosure to the patient with the team"
+        ],
+        optionsAr: [
+          "تجنب ذكره",
+          "القول إنه كان دواءً مختلفاً",
+          "الانتظار حتى الخروج",
+          "دعم الإفصاح الصادق للمريض مع الفريق"
         ],
         correctIndex: 3,
         explanation: "Honest disclosure preserves trust and is expected.",
@@ -6071,6 +8507,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Removing double checks",
           "Relying on individual vigilance"
         ],
+        optionsAr: [
+          "الإبلاغ غير العقابي مع إصلاحات النظام ومراجعة الحوادث الكادحة",
+          "معاقبة كل خطأ",
+          "إزالة عمليات التحقق المزدوج",
+          "الاعتماد على اليقظة الفردية"
+        ],
         correctIndex: 0,
         explanation: "Systems plus honesty outperform blame.",
         explanationAr: "الأنظمة مع الصدق تتفوق على اللوم."
@@ -6084,6 +8526,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Separate storage and distinct labelling for routes that are easily confused",
           "A verbal reminder",
           "Removing the drug from stock entirely"
+        ],
+        optionsAr: [
+          "مذكرة للموظفين",
+          "التخزين المنفصل والتسميات المميزة للمسارات التي يسهل الخلط بينها",
+          "تذكير شفوي",
+          "إزالة الدواء من المخزون بالكامل"
         ],
         correctIndex: 1,
         explanation: "Physical separation targets the actual failure.",
@@ -6110,6 +8558,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "read the leaflet",
           "explain in their own words what they will do"
         ],
+        optionsAr: [
+          "أن يكرر اسم الدواء",
+          "أن يوقع على استمارة",
+          "أن يقرأ النشرة",
+          "أن يشرح بكلماتهم الخاصة ما سيقومون به"
+        ],
         correctIndex: 3,
         explanation: "It verifies understanding, not politeness.",
         explanationAr: "إنه يتحقق من الفهم لا من الأدب."
@@ -6123,6 +8577,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "using abbreviations",
           "speaking quickly",
           "giving long leaflets only"
+        ],
+        optionsAr: [
+          "تجنب المصطلحات السريرية",
+          "استخدام الاختصارات",
+          "التحدث بسرعة",
+          "إعطاء نشرات طويلة فقط"
         ],
         correctIndex: 0,
         explanation: "Jargon blocks understanding.",
@@ -6138,6 +8598,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "it tastes better later",
           "the course is a legal requirement"
         ],
+        optionsAr: [
+          "ينتهي صلاحيته بسرعة",
+          "التوقف مبكراً يعرض للخطر الانتكاس والمقاومة",
+          "يكون مذاقه أفضل لاحقاً",
+          "الدورة هي متطلب قانوني"
+        ],
         correctIndex: 1,
         explanation: "Incomplete courses fail and breed resistance.",
         explanationAr: "الجرعات الناقصة تفشل وتولد المقاومة."
@@ -6151,6 +8617,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A second pharmacy",
           "A pharmacist prepared blister pack",
           "No schedule"
+        ],
+        optionsAr: [
+          "حقيبة أكبر",
+          "صيدلية ثانية",
+          "علبة دواء مقسمة معدة من الصيدلي",
+          "بدون جدول"
         ],
         correctIndex: 2,
         explanation: "It organises doses by time.",
@@ -6166,6 +8638,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "record non-compliance as a criticism",
           "explore the problem without judgement and discuss options with the prescriber"
         ],
+        optionsAr: [
+          "تحذيرهم من العواقب فقط",
+          "زيادة الجرعة",
+          "تسجيل عدم الالتزام كنوع من الانتقاد",
+          "استكشاف المشكلة بدون إحكام ومناقشة الخيارات مع الوصف الطبي"
+        ],
         correctIndex: 3,
         explanation: "The barrier must be solved, not scolded.",
         explanationAr: "الحاجز يجب حله لا لومه."
@@ -6179,6 +8657,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give the leaflet anyway",
           "assume no teaching is possible",
           "increase the dose"
+        ],
+        optionsAr: [
+          "استخدام الصور، والتعليم اللفظي، ومقدم رعاية إذا تم الاتفاق",
+          "إعطاء النشرة على أي حال",
+          "افتراض أنه لا يمكن التعليم",
+          "زيادة الجرعة"
         ],
         correctIndex: 0,
         explanation: "Teaching adapts to the patient’s ability.",
@@ -6194,6 +8678,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "To reduce pharmacy stock",
           "To save time"
         ],
+        optionsAr: [
+          "لفحص الحقيبة",
+          "لإيجاد الأدوية المكررة، التداخلات، والعناصر منتهية الصلاحية",
+          "لتقليل مخزون الصيدلية",
+          "لتوفير الوقت"
+        ],
         correctIndex: 1,
         explanation: "A full list reveals hidden risks.",
         explanationAr: "القائمة الكاملة تكشف مخاطر خفية."
@@ -6207,6 +8697,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "to always double the next dose",
           "specific to that medicine",
           "to stop the drug"
+        ],
+        optionsAr: [
+          "نفسه لجميع الأدوية",
+          "مضاعفة الجرعة التالية دائماً",
+          "محدداً لذلك الدواء",
+          "إيقاف الدواء"
         ],
         correctIndex: 2,
         explanation: "Generic advice can be dangerous.",
@@ -6222,6 +8718,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give no written information",
           "teach the carer and record who is responsible"
         ],
+        optionsAr: [
+          "تعليم المريض فقط",
+          "تجاهل مقدم الرعاية",
+          "عدم إعطاء أي معلومات مكتوبة",
+          "تعليم مقدم الرعاية وتسجيل المسؤول عن ذلك"
+        ],
         correctIndex: 3,
         explanation: "The person who gives the doses needs the teaching.",
         explanationAr: "من يعطي الجرعات يحتاج التعليم."
@@ -6235,6 +8737,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "tell them to take half a dose",
           "say cost is not a clinical issue",
           "stop the drug"
+        ],
+        optionsAr: [
+          "مناقشة البدائل ميسورة التكلفة مع الواصف والصيدلي",
+          "إخبارهم بأخذ نصف جرعة",
+          "القول إن التكلفة ليست مشكلة سريرية",
+          "إيقاف الدواء"
         ],
         correctIndex: 0,
         explanation: "Cost is a real adherence barrier with solutions.",
@@ -6250,6 +8758,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Verbal instructions only",
           "Teaching the family without the patient"
         ],
+        optionsAr: [
+          "جلسة واحدة طويلة مع نشرة",
+          "جلسات قصيرة، كلمات بسيطة، دعم مكتوب، وإعادة الشرح",
+          "تعليم لفظي فقط",
+          "تعليم العائلة بدون المريض"
+        ],
         correctIndex: 1,
         explanation: "Repetition and verification improve retention.",
         explanationAr: "التكرار والتحقق يحسنان التذكر."
@@ -6263,6 +8777,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "drink grapefruit daily",
           "keep vitamin K intake consistent and report bleeding signs",
           "double the dose if a meal is missed"
+        ],
+        optionsAr: [
+          "تجنب جميع الخضروات الخضراء",
+          "شرب الجريب فروت يومياً",
+          "الحفاظ على تناول فيتامين K بثبات والإبلاغ عن علامات النزيف",
+          "مضاعفة الجرعة إذا تم تفويت وجبة"
         ],
         correctIndex: 2,
         explanation: "Consistency matters more than avoidance.",
@@ -6289,6 +8809,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "deafness",
           "nothing at therapeutic doses"
         ],
+        optionsAr: [
+          "الضرر الإنجابي والسرطان",
+          "طفح جلدي فقط",
+          "الصمم",
+          "لا شيء عند الجرعات العلاجية"
+        ],
         correctIndex: 0,
         explanation: "Occupational exposure is a documented risk.",
         explanationAr: "التعرض المهني خطر موثق."
@@ -6302,6 +8828,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Two pairs of chemotherapy gloves",
           "No gloves if careful",
           "A single cloth mask"
+        ],
+        optionsAr: [
+          "زوج واحد من قفازات الفينيل",
+          "زوجان من قفازات العلاج الكيميائي",
+          "بدون قفازات إذا كان بحذر",
+          "قناع قماشي واحد"
         ],
         correctIndex: 1,
         explanation: "Double gloving is the standard.",
@@ -6317,6 +8849,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "the designated cytotoxic container",
           "the patient’s bin"
         ],
+        optionsAr: [
+          "النفايات العامة",
+          "كيس ورقي",
+          "حاوية المواد السامة للخلايا المخصصة",
+          "سلة المريض"
+        ],
         correctIndex: 2,
         explanation: "It is handled as hazardous waste.",
         explanationAr: "تُعالج كنفايات خطرة."
@@ -6330,6 +8868,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "a reason to flush vigorously",
           "harmless",
           "an emergency needing immediate action"
+        ],
+        optionsAr: [
+          "نتيجة روتينية",
+          "سبب لتدفق قوي",
+          "غير ضار",
+          "حالة طوارئ تتطلب إجراءً فورياً"
         ],
         correctIndex: 3,
         explanation: "Tissue necrosis can occur quickly.",
@@ -6345,6 +8889,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "prime the line into the air",
           "wear only gloves"
         ],
+        optionsAr: [
+          "استخدام جهاز نظام مغلق ومعدات وقاية في منطقة مخصصة",
+          "تحضيره بجانب السرير",
+          "تفريغ الخط في الهواء",
+          "ارتداء القفازات فقط"
+        ],
         correctIndex: 0,
         explanation: "Containment prevents aerosol and surface contamination.",
         explanationAr: "الاحتواء يمنع تلوث الرشاش والأسطح."
@@ -6358,6 +8908,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "use the spill kit and follow the protocol",
           "leave it to dry",
           "use a mop only"
+        ],
+        optionsAr: [
+          "مسحه بمناشف ورقية",
+          "استخدام عدة الانسكاب واتباع البروتوكول",
+          "تركه ليجف",
+          "استخدام ممسحة فقط"
         ],
         correctIndex: 1,
         explanation: "Paper towels spread contamination.",
@@ -6373,6 +8929,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "infection precautions and when to seek urgent help",
           "doubling the dose"
         ],
+        optionsAr: [
+          "إيقاف جميع السوائل",
+          "تجنب جميع الزوار للأبد",
+          "احتياطات العدوى ومتى طلب المساعدة العاجلة",
+          "مضاعفة الجرعة"
+        ],
         correctIndex: 2,
         explanation: "Neutropenic sepsis can escalate fast.",
         explanationAr: "إنتان نقص الكريات قد يتصاعد سريعاً."
@@ -6386,6 +8948,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "They cannot wear gloves",
           "It is only a preference",
           "Exposure is linked with reproductive harm"
+        ],
+        optionsAr: [
+          "لا يمكنهن رفع الأكياس",
+          "لا يمكنهن ارتداء القفازات",
+          "إنه مجرد تفضيل",
+          "التعرض مرتبط بضرر إنجابي"
         ],
         correctIndex: 3,
         explanation: "Reproductive risk is documented.",
@@ -6401,6 +8969,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "only after a week",
           "by the family only"
         ],
+        optionsAr: [
+          "مع قفازات ونظافة دقيقة",
+          "بدون حماية",
+          "فقط بعد أسبوع",
+          "بواسطة العائلة فقط"
+        ],
         correctIndex: 0,
         explanation: "Active drug can be present for days.",
         explanationAr: "الدواء الفعال قد يبقى أياماً."
@@ -6414,6 +8988,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "explain simple hygiene measures and reassure that contact is safe with care",
           "say nothing",
           "tell them the drug is harmless"
+        ],
+        optionsAr: [
+          "إخبارهم بتجنب الطفل تماماً",
+          "شرح تدابير النظافة البسيطة والاطمئنان بأن الاتصال آمن مع الحذر",
+          "عدم قول شيء",
+          "إخبارهم أن الدواء غير ضار"
         ],
         correctIndex: 1,
         explanation: "Accurate reassurance with practical steps is best.",
@@ -6429,6 +9009,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Closed system transfer devices plus training and spill readiness",
           "Preparing at the bedside"
         ],
+        optionsAr: [
+          "العمل بشكل أسرع",
+          "استخدام قفازات مفردة",
+          "أجهزة نقل النظام المغلق بالإضافة إلى التدريب الجاهزية للانسكاب",
+          "التحضير بجانب السرير"
+        ],
         correctIndex: 2,
         explanation: "Engineering controls reduce exposure most.",
         explanationAr: "ضوابط الهندسة تقلل التعرض أكثر."
@@ -6442,6 +9028,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "report at the end of the shift",
           "ignore it",
           "wash the area and follow the exposure protocol immediately"
+        ],
+        optionsAr: [
+          "إنهاء المهمة أولاً",
+          "الإبلاغ في نهاية المناوبة",
+          "تجاهله",
+          "غسل المنطقة واتباع بروتوكول التعرض فوراً"
         ],
         correctIndex: 3,
         explanation: "Immediate washing and protocol reduce risk.",
@@ -6468,6 +9060,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "admission only",
           "once a year"
         ],
+        optionsAr: [
+          "الخروج فقط",
+          "القبول، النقل والخروج",
+          "القبول فقط",
+          "مرة واحدة في السنة"
+        ],
         correctIndex: 1,
         explanation: "Every transition of care is a risk point.",
         explanationAr: "كل انتقال للرعاية نقطة خطر."
@@ -6481,6 +9079,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "an old printed list",
           "the patient and the actual medicines",
           "the admission clerk"
+        ],
+        optionsAr: [
+          "ذاكرة أحد الأقارب",
+          "قائمة مطبوعة قديمة",
+          "المريض والأدوية الفعلية",
+          "موظف القبول"
         ],
         correctIndex: 2,
         explanation: "Actual medicines reveal what is really taken.",
@@ -6496,6 +9100,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "the next appointment date",
           "the reason"
         ],
+        optionsAr: [
+          "بدون توضيح",
+          "التوقيع فقط",
+          "تاريخ الموعد القادم",
+          "السبب"
+        ],
         correctIndex: 3,
         explanation: "Without a reason the drug may be restarted by habit.",
         explanationAr: "بلا سبب قد يُستأنف الدواء بالعادة."
@@ -6509,6 +9119,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "early discharge",
           "a single missed appointment",
           "using one pharmacy"
+        ],
+        optionsAr: [
+          "مضاعفة الجرعة بعد الخروج بالقوائم القديمة والجديدة",
+          "الخروج المبكر",
+          "تفويت موعد واحد",
+          "استخدام صيدلية واحدة"
         ],
         correctIndex: 0,
         explanation: "Two lists create confusion at home.",
@@ -6524,6 +9140,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "wait for the family",
           "use the previous patient’s list"
         ],
+        optionsAr: [
+          "تخمين الأدوية المعتادة",
+          "التواصل مع الصيدلية، دار الرعاية أو طبيب العائلة وتوثيق المصدر",
+          "انتظار العائلة",
+          "استخدام قائمة المريض السابق"
+        ],
         correctIndex: 1,
         explanation: "Multiple sources build an accurate list.",
         explanationAr: "مصادر متعددة تبني قائمة دقيقة."
@@ -6537,6 +9159,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "stop one without telling anyone",
           "flag the duplication for review",
           "ignore it"
+        ],
+        optionsAr: [
+          "إعطاء الاثنين",
+          "إيقاف واحد دون إخبار أحد",
+          "الإشارة إلى التكرار للمراجعة",
+          "تجاهله"
         ],
         correctIndex: 2,
         explanation: "Duplication can cause toxicity.",
@@ -6552,6 +9180,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A patient attending for a dressing",
           "A patient on twelve medicines transferred between units"
         ],
+        optionsAr: [
+          "مريض لا يتناول أي أدوية",
+          "مريض يستخدم بخاخة واحدة",
+          "مريض يحضر لتغيير ضماد",
+          "مريض يتناول اثني عشر دواءً تم نقله بين الأقسام"
+        ],
         correctIndex: 3,
         explanation: "Polypharmacy plus transfer is the highest risk.",
         explanationAr: "تعدد الأدوية مع النقل أعلى خطر."
@@ -6565,6 +9199,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give them as before",
           "discard them silently",
           "assume they are vitamins"
+        ],
+        optionsAr: [
+          "تحديدها من خلال الصيدلية أو الوصف بدلاً من التخمين",
+          "إعطاؤها كما في السابق",
+          "التخلص منها بصمت",
+          "افتراض أنها فيتامينات"
         ],
         correctIndex: 0,
         explanation: "Unidentified tablets are a serious hazard.",
@@ -6580,6 +9220,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "To replace the patient’s copy",
           "It is not useful"
         ],
+        optionsAr: [
+          "زيادة المبيعات",
+          "لكي يتطابق التوريد التالي مع الخطة الحالية",
+          "استبدال نسخة المريض",
+          "ليست مفيدة"
+        ],
         correctIndex: 1,
         explanation: "Continuity prevents duplication and gaps.",
         explanationAr: "الاستمرارية تمنع التكرار والفجوات."
@@ -6593,6 +9239,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "wait a week",
           "raise it immediately as a possible omission with withdrawal risk",
           "give a double dose later"
+        ],
+        optionsAr: [
+          "افتراض أنه أُوقف عمداً",
+          "انتظار أسبوع",
+          "طرح الأمر فوراً كاحتمال إغفال مع خطر الانسحاب",
+          "إعطاء جرعة مضاعفة لاحقاً"
         ],
         correctIndex: 2,
         explanation: "Abrupt steroid withdrawal is dangerous.",
@@ -6608,6 +9260,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A photocopy of the drug chart",
           "A reconciled final list checked against what was actually given"
         ],
+        optionsAr: [
+          "ملخص شفهي فقط",
+          "قائمة المنزل القديمة",
+          "نسخة ضوئية من مخطط الأدوية",
+          "قائمة نهائية مطابقة تم التحقق منها مقابل ما تم إعطاؤه فعلياً"
+        ],
         correctIndex: 3,
         explanation: "The list must reflect actual administration.",
         explanationAr: "القائمة يجب أن تعكس الإعطاء الفعلي."
@@ -6621,6 +9279,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "choose a common heart drug",
           "give none",
           "ask the patient to guess"
+        ],
+        optionsAr: [
+          "استخدام سجلات الصيدلية وإمدادات المريض الخاصة لتحديدها",
+          "اختيار دواء قلب شائع",
+          "عدم إعطاء أي شيء",
+          "طلب تخمين المريض"
         ],
         correctIndex: 0,
         explanation: "Identification from records avoids a wrong substitution.",
@@ -6647,6 +9311,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "reducing kidney and liver clearance",
           "increasing stomach acid always"
         ],
+        optionsAr: [
+          "زيادة كتلة العضلات",
+          "زيادة ماء الجسم",
+          "تقليل التصفية الكبدية والكلوية",
+          "زيادة حموضة المعدة دائماً"
+        ],
         correctIndex: 2,
         explanation: "Slower clearance raises blood levels.",
         explanationAr: "التصفية الأبطأ ترفع المستويات."
@@ -6660,6 +9330,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Topical emollients",
           "Oral rehydration salts",
           "Sedatives and hypnotics"
+        ],
+        optionsAr: [
+          "المحلول الملحي المستنشق",
+          "المطريات الموضعية",
+          "أملاح الإماهة الفموية",
+          "المهدئات ومنومات"
         ],
         correctIndex: 3,
         explanation: "Sedation impairs balance and reaction.",
@@ -6675,6 +9351,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "bradycardia only",
           "hair growth"
         ],
+        optionsAr: [
+          "الارتباك، جفاف الفم واحتباس البول",
+          "الإسهال والتعرق",
+          "بطء القلب فقط",
+          "نمو الشعر"
+        ],
         correctIndex: 0,
         explanation: "These effects are classic and additive.",
         explanationAr: "هذه الآثار كلاسيكية وتتراكم."
@@ -6688,6 +9370,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "only for clear indications at the lowest dose for the shortest time",
           "as first-line for mild anxiety",
           "at high dose long term"
+        ],
+        optionsAr: [
+          "روتينياً لجميع المرضى",
+          "فقط لدواعٍ واضحة وبأقل جرعة ولأقصر وقت",
+          "كخط أول للقلق البسيط",
+          "بجرعة عالية على المدى الطويل"
         ],
         correctIndex: 1,
         explanation: "They raise stroke and mortality risk.",
@@ -6703,6 +9391,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "consider the drug as the cause and report for review",
           "restrain the patient"
         ],
+        optionsAr: [
+          "افتراض أنه خرف",
+          "إعطاء مهدئ ثانٍ",
+          "اعتبار الدواء هو السبب والإبلاغ عنه للمراجعة",
+          "تقييد المريض"
+        ],
         correctIndex: 2,
         explanation: "New confusion after a new drug is a warning sign.",
         explanationAr: "التشوش الجديد بعد دواء جديد علامة تحذير."
@@ -6716,6 +9410,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ignore it",
           "add another agent",
           "report for a review of the drug and dose"
+        ],
+        optionsAr: [
+          "زيادة الجرعة",
+          "تجاهله",
+          "إضافة عامل آخر",
+          "الإبلاغ لمراجعة الدواء والجرعة"
         ],
         correctIndex: 3,
         explanation: "Prolonged hypoglycaemia is dangerous in older adults.",
@@ -6731,6 +9431,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Is the box full?",
           "Did the patient read the leaflet?"
         ],
+        optionsAr: [
+          "هل ما زال لهذا الدواء استطباب بهذه الجرعة؟",
+          "هل الدواء باهظ الثمن؟",
+          "هل العلبة ممتلئة؟",
+          "هل قرأ المريض النشرة؟"
+        ],
         correctIndex: 0,
         explanation: "Indication and dose are the core questions.",
         explanationAr: "الدلالة والجرعة هما السؤالان الأساسيان."
@@ -6744,6 +9450,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "So the effect of each change can be assessed",
           "To reduce paperwork",
           "To avoid discussion"
+        ],
+        optionsAr: [
+          "توفير المال",
+          "لكي يُقيّم تأثير كل تغيير",
+          "تقليل الأعمال الورقية",
+          "تجنب النقاش"
         ],
         correctIndex: 1,
         explanation: "Simultaneous changes hide cause and effect.",
@@ -6759,6 +9471,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "arrange an easier container where safe and teach the carer",
           "stop the drug"
         ],
+        optionsAr: [
+          "إخبارهم بفتحها بقوة",
+          "ترك الغطاء مفتوحاً",
+          "ترتيب حاوية أسهل حيث يكون ذلك آمناً وتعليم مقدم الرعاية",
+          "إيقاف الدواء"
+        ],
         correctIndex: 2,
         explanation: "Access is part of adherence.",
         explanationAr: "الوصول جزء من الالتزام."
@@ -6772,6 +9490,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "send home",
           "apply ice and nothing else",
           "assess for bleeding, escalate and monitor closely"
+        ],
+        optionsAr: [
+          "إعطاء جرعة مضاعفة",
+          "الإرسال للمنزل",
+          "وضع ثلج وعدم فعل أي شيء آخر",
+          "التقييم بحثاً عن نزيف، التصعيد والمراقبة عن كثب"
         ],
         correctIndex: 3,
         explanation: "Head injury on anticoagulation risks intracranial bleeding.",
@@ -6787,6 +9511,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "An inhaler plus a nasal spray",
           "A laxative plus a stool softener"
         ],
+        optionsAr: [
+          "مضاد تخثر بالإضافة إلى مضاد التهاب غير ستيرويدي",
+          "فيتامين بالإضافة إلى ستاتين",
+          "بخاخ بالإضافة إلى بخاخ أنفي",
+          "ملين بالإضافة إلى ملين براز"
+        ],
         correctIndex: 0,
         explanation: "Both irritate and impair clotting.",
         explanationAr: "كلاهما يهيج ويعيق التخثر."
@@ -6800,6 +9530,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "discuss a simpler licensed regimen with the prescriber",
           "halve the doses",
           "refuse the discussion"
+        ],
+        optionsAr: [
+          "تغيير التوقيت وحدَه",
+          "مناقشة نظام أبسط مرخص مع الطبيب المعالج",
+          "تنصيف الجرعات",
+          "رفض النقاش"
         ],
         correctIndex: 1,
         explanation: "Simplification must keep the drug’s pharmacology.",
@@ -6826,6 +9562,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "in direct sunlight",
           "cool, dry and away from direct light"
         ],
+        optionsAr: [
+          "في الحمام",
+          "في الفريزر",
+          "في ضوء الشمس المباشر",
+          "بارد، جاف وبعيد عن الضوء المباشر"
+        ],
         correctIndex: 3,
         explanation: "Heat, moisture and light degrade drugs.",
         explanationAr: "الحرارة والرطوبة والضوء تتلف الأدوية."
@@ -6839,6 +9581,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "food for space",
           "an open door",
           "no monitoring"
+        ],
+        optionsAr: [
+          "ميزان حرارة وبدون طعام",
+          "طعام للمساحة",
+          "باب مفتوح",
+          "بدون مراقبة"
         ],
         correctIndex: 0,
         explanation: "Temperature must be verified and stable.",
@@ -6854,6 +9602,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "kept for teaching",
           "returned to patients"
         ],
+        optionsAr: [
+          "استخدامه أولاً",
+          "إزالته فوراً",
+          "الاحتفاظ به للتعليم",
+          "إعادته للمرضى"
+        ],
         correctIndex: 1,
         explanation: "Potency and safety cannot be assumed.",
         explanationAr: "لا يمكن افتراض الفعالية والسلامة."
@@ -6867,6 +9621,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "sit in a hot car",
           "be kept cool but never frozen",
           "be left in sunlight"
+        ],
+        optionsAr: [
+          "يُجمد للتخزين",
+          "يُترك في سيارة ساخنة",
+          "يُحفظ بارداً ولكن لا يُجمد أبداً",
+          "يُترك في ضوء الشمس"
         ],
         correctIndex: 2,
         explanation: "Freezing destroys it and heat degrades it.",
@@ -6882,6 +9642,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "dilute it",
           "not use it and report it"
         ],
+        optionsAr: [
+          "استخدامه إذا لم ينتهِ تاريخ صلاحيته",
+          "تدفئته أولاً",
+          "تخفيفه",
+          "عدم استخدامه والإبلاغ عنه"
+        ],
         correctIndex: 3,
         explanation: "A change in appearance means discard.",
         explanationAr: "تغير المظهر يعني التخلص منه."
@@ -6895,6 +9661,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "a memo to staff",
           "a verbal reminder",
           "storing them together"
+        ],
+        optionsAr: [
+          "الفصل الجسدي مع تنبيهات الرفوف",
+          "مذكرة للموظفين",
+          "تذكير شفهي",
+          "تخزينها معاً"
         ],
         correctIndex: 0,
         explanation: "Separation at the shelf prevents selection errors.",
@@ -6910,6 +9682,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "discard them silently",
           "give them without checking"
         ],
+        optionsAr: [
+          "تركها في الخزانة دون قفل",
+          "تخزينها بأمان والتوثيق حسب السياسة",
+          "التخلص منها بصمت",
+          "إعطاؤها دون فحص"
+        ],
         correctIndex: 1,
         explanation: "Documented safe storage prevents confusion.",
         explanationAr: "التخزين الآمن الموثق يمنع الالتباس."
@@ -6923,6 +9701,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A monitored fridge",
           "The bathroom",
           "A cool dry store"
+        ],
+        optionsAr: [
+          "خزانة مقفلة",
+          "ثلاجة مراقبة",
+          "الحمام",
+          "مستودع بارد وجاف"
         ],
         correctIndex: 2,
         explanation: "Humidity and heat degrade medicines.",
@@ -6938,6 +9722,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "It is unnecessary",
           "Expired or missing stock delays emergency treatment"
         ],
+        optionsAr: [
+          "العد لأغراض المحاسبة",
+          "تقليل مساحة التخزين",
+          "غير ضروري",
+          "المخزون المنتهي أو المفقود يؤخر علاج الطوارئ"
+        ],
         correctIndex: 3,
         explanation: "Readiness decides outcomes in an emergency.",
         explanationAr: "الجاهزية تحدد النتائج في الطارئ."
@@ -6951,6 +9741,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "use them when symptoms return",
           "share them with family",
           "keep them in the fridge"
+        ],
+        optionsAr: [
+          "إعادتها إلى الصيدلية وعدم العلاج الذاتي بالبقايا أبداً",
+          "استخدامها عندما تعود الأعراض",
+          "مشاركتها مع العائلة",
+          "الاحتفاظ بها في الثلاجة"
         ],
         correctIndex: 0,
         explanation: "Leftover antibiotics are unsafe and drive resistance.",
@@ -6966,6 +9762,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "refrigerate it again and use it",
           "give a larger dose"
         ],
+        optionsAr: [
+          "استخدامه بسرعة",
+          "فحص معلومات ثبات المنتج والتخلص منه إذا كان خارج النطاق",
+          "تبريده مرة أخرى واستخدامه",
+          "إعطاء جرعة أكبر"
+        ],
         correctIndex: 1,
         explanation: "Stability limits are defined by the product.",
         explanationAr: "حدود الاستقرار يحددها المنتج."
@@ -6979,6 +9781,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Shared keys for all staff",
           "Locked storage with named key holders and regular checks",
           "Storing at the bedside"
+        ],
+        optionsAr: [
+          "الرفوف المفتوحة للسرعة",
+          "المفاتيح المشتركة لجميع الموظفين",
+          "التخزين المقفل مع حاملي مفاتيح مسمين وفحوصات منتظمة",
+          "التخزين بجانب السرير"
         ],
         correctIndex: 2,
         explanation: "Accountability plus security limits access.",
@@ -7005,6 +9813,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "before the round",
           "the next day"
         ],
+        optionsAr: [
+          "في لحظة الإعطاء",
+          "في نهاية المناوبة",
+          "قبل الجولة",
+          "اليوم التالي"
+        ],
         correctIndex: 0,
         explanation: "Concurrent recording keeps it truthful.",
         explanationAr: "التسجيل المتزامن يبقيه صادقاً."
@@ -7018,6 +9832,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "falsification",
           "acceptable if busy",
           "required for audit"
+        ],
+        optionsAr: [
+          "الممارسة الجيّدة",
+          "التزوير",
+          "مقبول إذا كان هناك انشغال",
+          "مطلوب للتدقيق"
         ],
         correctIndex: 1,
         explanation: "It misrepresents what happened.",
@@ -7033,6 +9853,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "a single line, the correction, initials and date",
           "removing the page"
         ],
+        optionsAr: [
+          "سائل التصحيح",
+          "الكتابة فوق الخطأ",
+          "خط واحد مفرد، التصحيح، الاحرف الأولى والتاريخ",
+          "إزالة الصفحة"
+        ],
         correctIndex: 2,
         explanation: "The original must stay legible.",
         explanationAr: "الأصل يجب أن يبقى مقروءاً."
@@ -7046,6 +9872,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "the visiting times",
           "the meal menu",
           "given, due, withheld, running and new medicines"
+        ],
+        optionsAr: [
+          "فقط أن المريض مستقر",
+          "أوقات الزيارة",
+          "قائمة الطعام",
+          "الأدوية المُعطاة، المستحقة، الموقوفة، الجارية والجديدة"
         ],
         correctIndex: 3,
         explanation: "The next nurse needs the whole plan.",
@@ -7061,6 +9893,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "leave it unrecorded",
           "record it as omitted"
         ],
+        optionsAr: [
+          "تسجيله فوراً مع وقت الإعطاء الفعلي",
+          "تسجيل الوقت المحدد فقط",
+          "تركه بدون تسجيل",
+          "تسجيله كملغي"
+        ],
         correctIndex: 0,
         explanation: "The actual time prevents a duplicate dose.",
         explanationAr: "الوقت الفعلي يمنع تكرار الجرعة."
@@ -7074,6 +9912,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "escalate the supply problem rather than skipping silently",
           "substitute another drug",
           "halve the dose"
+        ],
+        optionsAr: [
+          "تخطيه بهدوء",
+          "تصعيد مشكلة التوريد بدلاً من تخطيه بصمت",
+          "استبدال دواء آخر",
+          "تنصيف الجرعة"
         ],
         correctIndex: 1,
         explanation: "A pattern needs a system fix.",
@@ -7089,6 +9933,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "add an addendum that keeps the original visible",
           "leave it wrong"
         ],
+        optionsAr: [
+          "حذف الإدخال",
+          "طلب شخص آخر لتغييره",
+          "إضافة ملاحظة إضافية تحافظ على الأصل مرئياً",
+          "تركه خاطئاً"
+        ],
         correctIndex: 2,
         explanation: "Audit trails require the original to remain.",
         explanationAr: "مسار التدقيق يتطلب بقاء الأصل."
@@ -7102,6 +9952,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "The linen stock",
           "The menu choice",
           "An infusion rate and a new high-alert drug"
+        ],
+        optionsAr: [
+          "رقم غرفة المريض",
+          "مخزون البياضات",
+          "خيار القائمة",
+          "معدل التسريحة ودواء جديد عالي الإنذار"
         ],
         correctIndex: 3,
         explanation: "Errors in these cause immediate harm.",
@@ -7117,6 +9973,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "a given dose",
           "a doubled dose later"
         ],
+        optionsAr: [
+          "الرفض والسبب",
+          "لا شيء",
+          "جرعة مُعطاة",
+          "جرعة مضاعفة لاحقاً"
+        ],
         correctIndex: 0,
         explanation: "Refusal documentation supports continuity.",
         explanationAr: "توثيق الرفض يدعم الاستمرارية."
@@ -7130,6 +9992,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "decline, because only the giver signs",
           "sign later",
           "sign for both"
+        ],
+        optionsAr: [
+          "التوقيع للمساعدة",
+          "الرفض، لأن المعطي هو من يوقع فقط",
+          "التوقيع لاحقاً",
+          "التوقيع لكليهما"
         ],
         correctIndex: 1,
         explanation: "Signing for another person breaks accountability.",
@@ -7145,6 +10013,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Concurrent recording plus structured handover with read back",
           "Skipping the review when busy"
         ],
+        optionsAr: [
+          "التسليم القائم على الذاكرة الشفهية",
+          "التسجيل في نهاية المناوبة",
+          "التسجيل المتزامن بالإضافة إلى تسليم منظم مع إعادة القراءة",
+          "تخطي المراجعة عند الانشغال"
+        ],
         correctIndex: 2,
         explanation: "Accurate records and clear handover close the gap.",
         explanationAr: "السجلات الدقيقة والتسليم الواضح يغلقان الفجوة."
@@ -7158,6 +10032,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give a bigger dose",
           "stop all drugs",
           "raise the pattern for review of the drug and the timing"
+        ],
+        optionsAr: [
+          "تسجيله والمتابعة",
+          "إعطاء جرعة أكبر",
+          "إيقاف جميع الأدوية",
+          "طرح النمط لمراجعة الدواء والتوقيت"
         ],
         correctIndex: 3,
         explanation: "A repeated pattern needs clinical review.",
@@ -7184,6 +10064,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "the visiting policy",
           "the meal times"
         ],
+        optionsAr: [
+          "لون الأقراص",
+          "جرعة الأدوية التي تُطرح عبر الكلى",
+          "سياسة الزيارة",
+          "أوقات الوجبات"
+        ],
         correctIndex: 1,
         explanation: "Reduced clearance means accumulation.",
         explanationAr: "انخفاض التصفية يعني التراكم."
@@ -7197,6 +10083,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "have no effect",
           "raise the INR and bleeding risk",
           "replace the warfarin"
+        ],
+        optionsAr: [
+          "خفض نسبة الـ INR دائماً",
+          "بلا تأثير",
+          "رفع نسبة الـ INR وخطر النزف",
+          "استبدال الوارفارين"
         ],
         correctIndex: 2,
         explanation: "Infection and interaction both raise INR.",
@@ -7212,6 +10104,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A fish oil capsule",
           "An antibiotic within its window"
         ],
+        optionsAr: [
+          "فيتامينات متعددة",
+          "مكمل كالسيوم",
+          "كبسولة زيت سمك",
+          "مضاد حيوي ضمن نافذته الزمنية"
+        ],
         correctIndex: 3,
         explanation: "Delayed antibiotics reduce effectiveness.",
         explanationAr: "تأخير المضادات يقلل الفعالية."
@@ -7225,6 +10123,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "fill the chart",
           "satisfy the pharmacy",
           "replace handover"
+        ],
+        optionsAr: [
+          "تقييم التأثيرات المقصودة وغير المقصودة",
+          "ملء السجل",
+          "إرضاء الصيدلية",
+          "استبدال تسليم المهام"
         ],
         correctIndex: 0,
         explanation: "Effect and harm are both findings.",
@@ -7240,6 +10144,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give more diuretic",
           "restrict fluids"
         ],
+        optionsAr: [
+          "تجاهله",
+          "إبلاغه واتباع خطة التعويض مع مراقبة اضطراب النظم",
+          "إعطاء المزيد من المدرر",
+          "تقييد السوائل"
+        ],
         correctIndex: 1,
         explanation: "Low potassium risks arrhythmia, especially with digoxin.",
         explanationAr: "انخفاض البوتاسيوم يخاطر بالنظم خاصة مع الديجوكسين."
@@ -7253,6 +10163,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "skip and record as given",
           "escalate and hand over what is outstanding",
           "leave without telling anyone"
+        ],
+        optionsAr: [
+          "إعطاء كل شيء بسرعة",
+          "التخطي والتسجيل كأنه مُعطى",
+          "التصعيد وتسليم ما لم يُنجز",
+          "المغادرة دون إخبار أحد"
         ],
         correctIndex: 2,
         explanation: "Honesty and escalation protect the patient.",
@@ -7268,6 +10184,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give extra fluid only",
           "hold the dose as instructed and report for review"
         ],
+        optionsAr: [
+          "إعطاء الجرعة التالية",
+          "مضاعفة الجرعة",
+          "إعطاء سوائل إضافية فقط",
+          "إيقاف الجرعة حسب التعليمات والإبلاغ للتقييم"
+        ],
         correctIndex: 3,
         explanation: "Dehydration raises lactic acidosis risk.",
         explanationAr: "الجفاف يرفع خطر الحُماض اللبني."
@@ -7281,6 +10203,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "record and move on",
           "give a second dose immediately",
           "ignore the score"
+        ],
+        optionsAr: [
+          "إعادة تقييم درجة الألم ومستوى التهدئة",
+          "التسجيل والمتابعة",
+          "إعطاء جرعة ثانية فوراً",
+          "تجاهل الدرجة"
         ],
         correctIndex: 0,
         explanation: "Effect and sedation must both be checked.",
@@ -7296,6 +10224,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A blood pressure of 128 over 78",
           "A temperature of 36.8"
         ],
+        optionsAr: [
+          "نبض 72",
+          "نبض 46 مع دوار",
+          "ضغط دم 128 على 78",
+          "درجة حرارة 36.8"
+        ],
         correctIndex: 1,
         explanation: "Symptomatic bradycardia needs review.",
         explanationAr: "بطء القلب المصحوب بأعراض يحتاج مراجعة."
@@ -7309,6 +10243,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "give a double dose",
           "hold the dose, escalate and check the digoxin level as ordered",
           "ignore it"
+        ],
+        optionsAr: [
+          "إعطاء الجرعة",
+          "إعطاء جرعة مضاعفة",
+          "إيقاف الجرعة، التصعيد وفحص مستوى الديجوكسين حسب الأمر",
+          "تجاهله"
         ],
         correctIndex: 2,
         explanation: "These are classic toxicity signs.",
@@ -7324,6 +10264,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A laxative and a stool softener",
           "A diuretic, an ACE inhibitor and an NSAID in an older patient"
         ],
+        optionsAr: [
+          "فيتامين ومبروكز",
+          "بخاخ أنف ومستنشق",
+          "ملين ومطري براز",
+          "مدرر، ومثبط الإنزيم المحول للأنجيوتنسين، ومضاد التهاب لا ستيرويدي لدى مريض مسن"
+        ],
         correctIndex: 3,
         explanation: "The triple combination risks acute kidney injury.",
         explanationAr: "التركيب الثلاثي يخاطر بإصابة كلوية حادة."
@@ -7337,6 +10283,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Give all drugs on time regardless of findings",
           "Follow the chart without question",
           "Document and move on"
+        ],
+        optionsAr: [
+          "التقييم، الإعطاء بأمان، مراقبة التأثير والتصرف بناءً على النتائج",
+          "إعطاء كل الأدوية في وقتها بغض النظر عن النتائج",
+          "اتباع الجدول دون تساؤل",
+          "التوثيق والمتابعة"
         ],
         correctIndex: 0,
         explanation: "Assessment and monitoring close the loop.",
@@ -7363,6 +10315,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "ask which principle of safe practice it tests",
           "skip it"
         ],
+        optionsAr: [
+          "التخمين من اسم الدواء",
+          "اختر الخيار الأطول",
+          "السؤال عن مبدأ الممارسة الآمنة الذي يختبره",
+          "تخطيه"
+        ],
         correctIndex: 2,
         explanation: "Principles answer more questions than facts.",
         explanationAr: "المبادئ تجيب على أسئلة أكثر من الحقائق."
@@ -7376,6 +10334,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Usually",
           "Perhaps",
           "First"
+        ],
+        optionsAr: [
+          "أحياناً (Sometimes)",
+          "عادة (Usually)",
+          "ربما (Perhaps)",
+          "الأول (First)"
         ],
         correctIndex: 3,
         explanation: "It defines the sequence expected.",
@@ -7391,6 +10355,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "avoids the prescriber",
           "documents first"
         ],
+        optionsAr: [
+          "يمنع الضرر أو يقيّم المريض",
+          "يوفر الوقت",
+          "يتجنب الطبيب المعالج",
+          "يوثق أولاً"
+        ],
         correctIndex: 0,
         explanation: "Safety and assessment come first.",
         explanationAr: "السلامة والتقييم أولاً."
@@ -7404,6 +10374,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "a decimal error",
           "a need for a larger dose",
           "a unitless answer"
+        ],
+        optionsAr: [
+          "إجابة صحيحة",
+          "خطأ عشري",
+          "حاجة لجرعة أكبر",
+          "إجابة بلا وحدة"
         ],
         correctIndex: 1,
         explanation: "Decimal placement is the usual cause.",
@@ -7419,6 +10395,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "stop the infusion",
           "increase the rate"
         ],
+        optionsAr: [
+          "توثيق الحدث",
+          "الاتصال بالعائلة",
+          "إيقاف التسريب",
+          "زيادة السرعة"
+        ],
         correctIndex: 2,
         explanation: "Stopping limits exposure immediately.",
         explanationAr: "الإيقاف يحد التعرض فوراً."
@@ -7432,6 +10414,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "round up",
           "use another drug",
           "stop and clarify the order and the calculation"
+        ],
+        optionsAr: [
+          "إعطاء أقرب حجم",
+          "التقريب لأعلى",
+          "استخدام دواء آخر",
+          "التوقف توضيح الأمر والحساب"
         ],
         correctIndex: 3,
         explanation: "Clarification is safer than a guess.",
@@ -7447,6 +10435,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A saline nasal spray",
           "A vitamin"
         ],
+        optionsAr: [
+          "ستيرويد طويل الأمد",
+          "مضاد حموضة عند الحجية",
+          "بخاخ ملحي للأنف",
+          "فيتامين"
+        ],
         correctIndex: 0,
         explanation: "Withdrawal can cause adrenal insufficiency.",
         explanationAr: "السحب قد يسبب قصوراً كظرياً."
@@ -7460,6 +10454,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "naloxone",
           "glucagon",
           "vitamin K"
+        ],
+        optionsAr: [
+          "أدرينالين",
+          "نالوكسون",
+          "جلوكاجون",
+          "فيتامين K"
         ],
         correctIndex: 1,
         explanation: "It reverses opioid effect quickly.",
@@ -7475,6 +10475,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "A modified-release tablet",
           "An effervescent tablet"
         ],
+        optionsAr: [
+          "قرص قابل للذوبان",
+          "قرص قابل للمضغ",
+          "قرص معدل الإطلاق",
+          "قرص فوار"
+        ],
         correctIndex: 2,
         explanation: "Crushing releases the whole dose at once.",
         explanationAr: "السحق يطلق الجرعة كلها."
@@ -7488,6 +10494,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "slow the infusion",
           "document first",
           "stop the infusion and give intramuscular adrenaline as prescribed"
+        ],
+        optionsAr: [
+          "إعطاء مضاد هيستامين فموي",
+          "إبطاء التسريب",
+          "التوثيق أولاً",
+          "إيقاف التسريب وإعطاء الأدرينالين بالعضل حسب الوصفة"
         ],
         correctIndex: 3,
         explanation: "Airway and adrenaline come first.",
@@ -7503,6 +10515,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "increase the dose",
           "ignore it"
         ],
+        optionsAr: [
+          "إيقاف الجرعة، التصعيد وتحضير العكس حسب الأمر",
+          "إعطاء الجرعة التالية",
+          "زيادة الجرعة",
+          "تجاهله"
+        ],
         correctIndex: 0,
         explanation: "Bleeding risk needs prompt action.",
         explanationAr: "خطر النزف يحتاج إجراءً عاجلاً."
@@ -7516,6 +10534,12 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
           "Consistent checks, honest reporting and deliberate practice",
           "Skipping checks when experienced",
           "Avoiding difficult cases"
+        ],
+        optionsAr: [
+          "الاعتماد على الذاكرة",
+          "الفحوصات المتسقة، الإبلاغ الصادق والممارسة المتعمدة",
+          "تخطي الفحوصات عند اكتساب الخبرة",
+          "تجنب الحالات الصعبة"
         ],
         correctIndex: 1,
         explanation: "Consistency beats confidence.",

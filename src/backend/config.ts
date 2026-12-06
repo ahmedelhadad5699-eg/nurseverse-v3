@@ -27,8 +27,27 @@ export const SUPABASE_ANON_KEY = 'sb_publishable_eV7zrNb_UedQ1r2_HzAYqg_kr93AAg9
 export const SOCIAL_PROVIDERS_LIVE = true;
 export const FACEBOOK_LIVE = false;
 
-/** Where the provider sends the user back. Declared in AndroidManifest.xml. */
+/** Where the provider sends the user back on native. Declared in AndroidManifest.xml. */
 export const OAUTH_REDIRECT = 'nurseverse://oauth';
+
+/**
+ * AsyncStorage key supabase-js uses for its persisted session
+ * (`sb-<project-ref>-auth-token`). Named here so sign-out / local-data
+ * reset can erase the server session too, not just the local profile.
+ */
+export const SUPABASE_AUTH_STORAGE_KEY = `sb-${SUPABASE_URL.replace(/^https?:\/\//, '').split('.')[0]}-auth-token`;
+
+/**
+ * The web app's own address, used as the OAuth / email-link return target
+ * on web (the native `nurseverse://` scheme cannot return to a browser
+ * tab). Null off-web. The address must be on the Supabase project's
+ * redirect allow list or the provider return is refused by Supabase.
+ */
+export function webAppRedirectUrl(): string | null {
+  if (typeof window === 'undefined' || !window.location || !window.location.origin) return null;
+  const path = (window.location.pathname || '/').replace(/index\.html$/, '');
+  return `${window.location.origin}${path.endsWith('/') ? path : `${path}/`}`;
+}
 
 export function isBackendConfigured(url = SUPABASE_URL, key = SUPABASE_ANON_KEY): boolean {
   return url.trim().length > 0 && key.trim().length > 0;

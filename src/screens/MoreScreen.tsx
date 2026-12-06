@@ -11,6 +11,7 @@ import { initials, useProfileOptional } from '../state/ProfileContext';
 import { overallProgress } from '../agents/progressAgent';
 import { COLORS, FONT_SIZE, SPACING } from '../theme';
 import { isFeatureEnabled } from '../config/featureFlags';
+import { currentOwnerIdentity } from '../state/ownerAccess';
 
 type AppNavigation = NavigationProp<RootStackParamList & TabParamList>;
 
@@ -44,10 +45,27 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
   const currentLevel = nextLesson ? nextLesson.level : 5;
   const displayName = profile?.name ?? 'Nurse';
   const displayRole = profile?.role ?? 'Nursing Student';
+  const [isOwner, setIsOwner] = React.useState(false);
+
+  React.useEffect(() => {
+    let alive = true;
+    currentOwnerIdentity()
+      .then((identity) => {
+        if (alive) setIsOwner(identity !== null);
+      })
+      .catch(() => {
+        if (alive) setIsOwner(false);
+      });
+    return () => {
+      alive = false;
+    };
+  }, []);
 
   // Every link navigates to a real screen — no "Soon" badges.
   const MORE_LINKS: MoreLink[] = [
     ...(isFeatureEnabled('nclexDiagnostic') ? [{ id: 'nclex-diagnostic', title: 'NCLEX Readiness Diagnostic', sub: '30 questions · weakness breakdown · study plan · Arabic explanations', onPress: () => navigation?.navigate('NclexDiagnostic') }] : []),
+    ...(isFeatureEnabled('skillGalaxy') ? [{ id: 'skill-galaxy', title: 'Skill Galaxy', sub: '18-level competency map lit by your real progress', onPress: () => navigation?.navigate('SkillGalaxy') }] : []),
+    ...(isFeatureEnabled('bodyMapExplorer') ? [{ id: 'body-map', title: 'Body Map Explorer', sub: 'Tap an organ or system for its lessons and questions', onPress: () => navigation?.navigate('BodyMap') }] : []),
     { id: 'library', title: 'Library & Resources', sub: 'Books, guides and study files', onPress: () => navigation?.navigate('Library') },
     { id: 'study-plan', title: 'Study Plan', sub: 'This week’s tasks, goals and schedule', onPress: () => navigation?.navigate('StudyPlan') },
     { id: 'clinical-cases', title: 'Clinical Cases', sub: 'Real patients, real decisions', onPress: () => navigation?.navigate('ClinicalCases') },
@@ -80,12 +98,12 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
     { id: 'notifications', title: 'Notifications', sub: 'Replies, reminders and updates', onPress: () => navigation?.navigate('Notifications') },
     { id: 'profile', title: 'Profile', sub: 'Your account, achievements and progress', onPress: () => navigation?.navigate('Profile') },
     { id: 'settings', title: 'Settings', sub: 'Account, language and preferences', onPress: () => navigation?.navigate('Settings') },
-    { id: 'owner', title: 'Owner Console', sub: 'Private owner access — stats, users and data control', onPress: () => navigation?.navigate('Owner') },
+    ...(isOwner ? [{ id: 'owner', title: 'Owner Console', sub: 'Private owner access — stats, users and data control', onPress: () => navigation?.navigate('Owner') }] : []),
     { id: 'about', title: 'About NurseVerse V3', sub: 'Global Nursing Education · Version 3.0', onPress: () => navigation?.navigate('Settings') },
   ];
 
   const ICON: Record<string, string> = {
-    'nclex-diagnostic': 'compass', library: 'library', 'study-plan': 'calendar', 'clinical-cases': 'medkit', 'simulation-lab': 'pulse', review: 'refresh-circle',
+    'nclex-diagnostic': 'compass', 'skill-galaxy': 'planet', 'body-map': 'body', library: 'library', 'study-plan': 'calendar', 'clinical-cases': 'medkit', 'simulation-lab': 'pulse', review: 'refresh-circle',
     challenges: 'trophy', dka: 'water', flashcards: 'albums', tools: 'calculator', store: 'bag', forum: 'chatbubbles',
     specialties: 'git-branch', doctors: 'videocam', community: 'people', messages: 'mail', notifications: 'notifications',
     profile: 'person', settings: 'settings', owner: 'shield-checkmark', about: 'information-circle',

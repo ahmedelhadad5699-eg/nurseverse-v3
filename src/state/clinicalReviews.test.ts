@@ -3,6 +3,15 @@ import { mergeDecision, recordById, recordDecision, requiredRole, storeFromRows,
 
 const id = CLINICAL_REGISTRY[0].id;
 
+// The client now falls back to the public project config, so a decision
+// that passes the workflow would otherwise attempt a real network call
+// with the fake session below. Refuse at the fetch boundary instead.
+global.fetch = jest.fn(async () => ({
+  ok: false,
+  status: 403,
+  json: async () => ({ message: 'refused in test' }),
+})) as unknown as typeof fetch;
+
 const stored = (overrides: Partial<StoredDecision> = {}): StoredDecision => ({
   id,
   stage: 'clinical_review',
