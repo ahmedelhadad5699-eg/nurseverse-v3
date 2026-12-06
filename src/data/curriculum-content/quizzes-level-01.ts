@@ -1,5 +1,5 @@
 // NurseVerse V3 — Stage C quiz banks, Level 01, wave 1 (NV-L01-001..005).
-// 12 questions per lesson: 4 options, one correct, EN+AR explanations,
+// 12 questions per lesson: 4 options (EN + AR), one correct, EN+AR explanations,
 // NCLEX-style formats where fitting (prioritisation, teach-back, first
 // action). Aligned to recognised standards, not certified by them.
 import type { QuizSet } from '../types';
@@ -24,6 +24,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'University-trained physicians',
           'Government health inspectors',
         ],
+        optionsAr: [
+          'ممرضون مهنيون مرخصون',
+          'أفراد الأسرة والرهبان والمعالجون الشعبيون',
+          'أطباء مدربون جامعياً',
+          'مفتشو صحة حكوميون',
+        ],
         correctIndex: 1,
         explanation:
           'Care was informal and tradition-based: families, religious orders and healers. Formal training, standards and licensure did not exist yet.',
@@ -39,6 +45,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Florence Nightingale\'s work in the Crimean War',
           'The invention of the stethoscope',
           'The founding of the Red Cross emblem',
+        ],
+        optionsAr: [
+          'اكتشاف المضادات الحيوية',
+          'عمل فلورانس نايتنجيل في حرب القرم',
+          'اختراع السماعة الطبية',
+          'تأسيس شعار الصليب الأحمر',
         ],
         correctIndex: 1,
         explanation:
@@ -56,6 +68,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'St Thomas\' Hospital in London',
           'The University of Edinburgh',
         ],
+        optionsAr: [
+          'أوتيل ديو في باريس',
+          'مستشفى بلفيو في نيويورك',
+          'مستشفى سانت توماس في لندن',
+          'جامعة إدنبرة',
+        ],
         correctIndex: 2,
         explanation:
           'The Nightingale Training School at St Thomas\' Hospital, London (1860) separated nursing education from religious apprenticeship.',
@@ -71,6 +89,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Protect the public from untrained practitioners',
           'Increase hospital profits',
           'Standardise nurses\' uniforms',
+        ],
+        optionsAr: [
+          'الحد من عدد الممرضين',
+          'حماية الجمهور من ممارسين غير مدربين',
+          'زيادة أرباح المستشفيات',
+          'توحيد زي الممرضين',
         ],
         correctIndex: 1,
         explanation:
@@ -88,9 +112,15 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Mostly employed in administration',
           'Concentrated only in high-income countries',
         ],
+        optionsAr: [
+          'قوة عاملة فنية صغيرة متخصصة',
+          'أكبر مجموعة مهنية في القوة العاملة الصحية عالمياً',
+          'يعمل معظمهم في الإدارة',
+          'مركزون في الدول مرتفعة الدخل فقط',
+        ],
         correctIndex: 1,
         explanation:
-          'WHO reports nursing is the largest occupational group in health care worldwide — over half the health workforce.',
+          'WHO reports nursing is the largest occupational group in health care worldwide — roughly half of the global health workforce.',
         explanationAr:
           'تفيد WHO أن التمريض أكبر فئة مهنية في الرعاية الصحية عالمياً — أكثر من نصف القوة العاملة الصحية.',
       },
@@ -103,6 +133,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'The professional standards built by generations of reform',
           'Insurance company rules',
           'Personal preference',
+        ],
+        optionsAr: [
+          'متطلبات تسويق المستشفى',
+          'المعايير المهنية التي بنتها أجيال من الإصلاح',
+          'قواعد شركات التأمين',
+          'التفضيل الشخصي',
         ],
         correctIndex: 1,
         explanation:
@@ -120,6 +156,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Licensure → Nightingale reforms → informal caregiving',
           'Nightingale reforms → informal caregiving → research',
         ],
+        optionsAr: [
+          'التعليم الجامعي ← الرعاية غير الرسمية ← الترخيص',
+          'الرعاية غير الرسمية ← إصلاحات نايتنجيل ← الترخيص والتعليم الجامعي',
+          'الترخيص ← إصلاحات نايتنجيل ← الرعاية غير الرسمية',
+          'إصلاحات نايتنجيل ← الرعاية غير الرسمية ← البحث',
+        ],
         correctIndex: 1,
         explanation:
           'Informal care came first, then the nineteenth-century Nightingale reforms, then twentieth-century licensure, science and university education.',
@@ -135,6 +177,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'A profession with its own expanding body of knowledge and roles',
           'Dependent on physician supervision for every task',
           'Limited to hospital wards',
+        ],
+        optionsAr: [
+          'مهنة ذات مهمة واحدة',
+          'مهنة لها قاعدة معرفية وأدوار متوسعة',
+          'معتمدة على إشراف الطبيب في كل مهمة',
+          'مقتصرة على أجنحة المستشفيات',
         ],
         correctIndex: 1,
         explanation:
@@ -152,6 +200,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Should ignore past practice completely',
           'Only matters after graduation',
         ],
+        optionsAr: [
+          'صحيح — التاريخ للامتحانات فقط',
+          'مبنية مباشرة على معايير أنتجها التاريخ كالنظافة والتوثيق',
+          'يجب تجاهل ممارسات الماضي تماماً',
+          'تهم فقط بعد التخرج',
+        ],
         correctIndex: 1,
         explanation:
           'Hand hygiene, assessment, documentation and ethics all grew from nursing\'s history — every shift applies that legacy.',
@@ -167,6 +221,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Proving nurses are central to every health system and expanding their roles',
           'Ending formal nursing education',
           'Replacing nurses with machines',
+        ],
+        optionsAr: [
+          'تقليل الحاجة إلى الممرضين',
+          'إثبات أن الممرضين محور كل نظام صحي وتوسيع أدوارهم',
+          'إنهاء تعليم التمريض الرسمي',
+          'استبدال الممرضين بالآلات',
         ],
         correctIndex: 1,
         explanation:
@@ -184,6 +244,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'It passed knowledge by tradition without professional recognition',
           'It required university degrees',
         ],
+        optionsAr: [
+          'اتبعت معايير وطنية مكتوبة',
+          'اعتمدت على امتحانات رسمية',
+          'نقلت المعرفة بالتقليد دون اعتراف مهني',
+          'تطلبت درجات جامعية',
+        ],
         correctIndex: 2,
         explanation:
           'Early care had no formal training, standards or recognition — knowledge moved by tradition alone.',
@@ -199,6 +265,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Nightingale\'s use of data and observation to change care',
           'Pharmaceutical advertising',
           'Religious rules',
+        ],
+        optionsAr: [
+          'عادات مستشفى عشوائية',
+          'استخدام نايتنجيل للبيانات والملاحظة لتغيير الرعاية',
+          'إعلانات الأدوية',
+          'قواعد دينية',
         ],
         correctIndex: 1,
         explanation:
@@ -227,6 +299,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Lack of surgeons',
           'Cold weather only',
         ],
+        optionsAr: [
+          'جروحهم في ساحة المعركة',
+          'عدوى كالتيفوس والكوليرا والزحار',
+          'نقص الجراحين',
+          'البرد فقط',
+        ],
         correctIndex: 1,
         explanation:
           'Far more men died of preventable infection in filthy, overcrowded wards than of their wounds — the insight that drove her reforms.',
@@ -242,6 +320,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Cleaning, ventilation, laundry, nutrition and disciplined nursing rounds',
           'Medication manufacturing',
           'Ambulance driving',
+        ],
+        optionsAr: [
+          'الجراحة والتخدير',
+          'التنظيف والتهوية والغسيل والتغذية وجولات تمريض منضبطة',
+          'تصنيع الأدوية',
+          'قيادة سيارات الإسعاف',
         ],
         correctIndex: 1,
         explanation:
@@ -259,6 +343,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Map hospital wards',
           'Track nurses\' working hours',
         ],
+        optionsAr: [
+          'تزيين تقاريرها',
+          'جعل بيانات الوفيات مقنعة بما يكفي لفرض إصلاح حكومي',
+          'رسم خرائط الأجنحة',
+          'تتبع ساعات عمل الممرضين',
+        ],
         correctIndex: 1,
         explanation:
           'She visualised causes of death so politicians could not ignore the evidence — an early triumph of data-driven quality improvement.',
@@ -274,6 +364,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Put the patient in the best condition for nature to act',
           'Perform diagnostic tests',
           'Limit visitors at all times',
+        ],
+        optionsAr: [
+          'علاج المرض بالأدوية',
+          'وضع المريض في أفضل حالة لتعمل الطبيعة',
+          'إجراء فحوص تشخيصية',
+          'الحد من الزوار دائماً',
         ],
         correctIndex: 1,
         explanation:
@@ -291,6 +387,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Medical imaging',
           'Pharmacy stock management',
         ],
+        optionsAr: [
+          'معايير مكافحة العدوى ونظافة الأجنحة',
+          'أنظمة الفوترة الإلكترونية',
+          'التصوير الطبي',
+          'إدارة مخزون الصيدلية',
+        ],
         correctIndex: 0,
         explanation:
           'Infection prevention, ventilation and cleanliness standards descend directly from her environmental approach.',
@@ -306,6 +408,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Formal admission, supervised clinical practice, lectures and examinations',
           'Self-study with no assessment',
           'Training only for physicians\' assistants',
+        ],
+        optionsAr: [
+          'تدريب غير رسمي لدى الرهبان',
+          'قبول رسمي وممارسة إكلينيكية تحت الإشراف ومحاضرات وامتحانات',
+          'دراسة ذاتية دون تقييم',
+          'تدريب لمساعدي الأطباء فقط',
         ],
         correctIndex: 1,
         explanation:
@@ -323,6 +431,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'A personal habit with no basis',
           'An insurance requirement',
         ],
+        optionsAr: [
+          'إرث نايتنجيل في النظافة والوقاية من العدوى',
+          'قاعدة تسويق للمستشفى',
+          'عادة شخصية بلا أساس',
+          'متطلب تأمين',
+        ],
         correctIndex: 0,
         explanation:
           'Hand hygiene is the direct descendant of Nightingale\'s demonstration that cleanliness prevents death.',
@@ -338,6 +452,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'A skilled profession requiring educated practitioners',
           'A branch of medicine for failed doctors',
           'Temporary wartime work only',
+        ],
+        optionsAr: [
+          'خدمة منزلية غير ماهرة',
+          'مهنة ماهرة تتطلب ممارسين متعلمين',
+          'فرع من الطب للأطباء الفاشلين',
+          'عمل مؤقت وقت الحرب فقط',
         ],
         correctIndex: 1,
         explanation:
@@ -355,6 +475,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Avoiding daytime work',
           'Military discipline only',
         ],
+        optionsAr: [
+          'اليقظة — مراقبة المرضى طوال الليل',
+          'توفير الكهرباء',
+          'تجنب العمل النهاري',
+          'الانضباط العسكري فقط',
+        ],
         correctIndex: 0,
         explanation:
           'The lamp became the emblem of watchful, continuous nursing presence — vigilance as a professional value.',
@@ -370,6 +496,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Her statistical charts of mortality',
           'Her personal letters',
           'Her lamp',
+        ],
+        optionsAr: [
+          'خرائط أجنحتها',
+          'مخططاتها الإحصائية للوفيات',
+          'رسائلها الشخصية',
+          'مصباحها',
         ],
         correctIndex: 1,
         explanation:
@@ -387,6 +519,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Antibiotic therapy',
           'Quiet and good nutrition',
         ],
+        optionsAr: [
+          'الهواء النقي والتهوية',
+          'الماء النظيف والنظافة',
+          'العلاج بالمضادات الحيوية',
+          'الهدوء والتغذية الجيدة',
+        ],
         correctIndex: 2,
         explanation:
           'Her model predates antibiotics by decades; it rested on air, water, light, cleanliness, quiet and nutrition.',
@@ -402,6 +540,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Measure current infection rates and conditions, then act on the data',
           'Close the ward immediately',
           'Wait for annual review',
+        ],
+        optionsAr: [
+          'لوم العاملين',
+          'قياس معدلات العدوى والظروف الحالية ثم التصرف بناءً على البيانات',
+          'إغلاق الجناح فوراً',
+          'انتظار المراجعة السنوية',
         ],
         correctIndex: 1,
         explanation:
@@ -430,6 +574,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'adults only',
           'hospitalised patients only',
         ],
+        optionsAr: [
+          'المرضى فقط',
+          'مرضى أو أصحاء',
+          'البالغون فقط',
+          'المنومون بالمستشفى فقط',
+        ],
         correctIndex: 1,
         explanation:
           '"Sick or well" anchors prevention and health promotion inside nursing, not only illness care.',
@@ -445,6 +595,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Makes independent judgements within the nursing scope of practice',
           'Can prescribe any medication',
           'Ignores physician orders',
+        ],
+        optionsAr: [
+          'يعمل دون أي فريق',
+          'يتخذ أحكاماً مستقلة ضمن نطاق ممارسة التمريض',
+          'يستطيع وصف أي دواء',
+          'يتجاهل أوامر الطبيب',
         ],
         correctIndex: 1,
         explanation:
@@ -462,6 +618,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Preventing illness',
           'Diagnosing disease',
         ],
+        optionsAr: [
+          'استعادة الصحة',
+          'تخفيف المعاناة',
+          'الوقاية من المرض',
+          'تشخيص المرض',
+        ],
         correctIndex: 2,
         explanation:
           'Immunisation prevents illness before it starts — the prevention role, with health promotion alongside.',
@@ -477,6 +639,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Preventing illness',
           'Restoring health',
           'Alleviating suffering',
+        ],
+        optionsAr: [
+          'تعزيز الصحة',
+          'الوقاية من المرض',
+          'استعادة الصحة',
+          'تخفيف المعاناة',
         ],
         correctIndex: 0,
         explanation:
@@ -494,6 +662,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Ordering laboratory tests',
           'Scheduling staff shifts',
         ],
+        optionsAr: [
+          'توثيق العلامات الحيوية',
+          'تغيير وضع مريض محتضر ومواساته ليكون بلا ألم أو خوف',
+          'طلب فحوص مخبرية',
+          'جدولة ورديات العاملين',
+        ],
         correctIndex: 1,
         explanation:
           'Comfort, dignity and freedom from pain — especially at end of life — are the heart of alleviating suffering.',
@@ -509,6 +683,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Restoring health only',
           'Research',
           'Administration',
+        ],
+        optionsAr: [
+          'الوقاية من المرض أو الضرر',
+          'استعادة الصحة فقط',
+          'البحث',
+          'الإدارة',
         ],
         correctIndex: 0,
         explanation:
@@ -526,6 +706,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Hospital management only',
           'No one — collaboration is optional',
         ],
+        optionsAr: [
+          'ممرضون آخرون فقط',
+          'المرضى والأسر والفريق الصحي الأوسع',
+          'إدارة المستشفى فقط',
+          'لا أحد — التعاون اختياري',
+        ],
         correctIndex: 1,
         explanation:
           'Collaboration centres on the patient and family and extends to the whole interdisciplinary team.',
@@ -541,6 +727,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Medication rounds are purely technical',
           'Only one role applies per shift',
           'The roles contradict each other',
+        ],
+        optionsAr: [
+          'قد تظهر أدوار ICN الأربعة في مهمة روتينية واحدة',
+          'جولات الأدوية فنية بحتة',
+          'ينطبق دور واحد فقط في كل وردية',
+          'الأدوار متناقضة',
         ],
         correctIndex: 0,
         explanation:
@@ -558,6 +750,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Nursing ends when the patient is cured',
           'Nursing excludes health promotion',
         ],
+        optionsAr: [
+          'يحدث التمريض في المستشفيات فقط',
+          'يخدم التمريض الأفراد من كل الأعمار والأسر والجماعات والمجتمعات في كل بيئة',
+          'ينتهي التمريض عند شفاء المريض',
+          'يستبعد التمريض تعزيز الصحة',
+        ],
         correctIndex: 1,
         explanation:
           'The definition spans all ages, groups and settings — wards, clinics, schools, homes and communities.',
@@ -573,6 +771,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Alleviating suffering only',
           'Restoring health only',
           'None — screening is not nursing',
+        ],
+        optionsAr: [
+          'تعزيز الصحة والوقاية من المرض',
+          'تخفيف المعاناة فقط',
+          'استعادة الصحة فقط',
+          'لا شيء — الفحص ليس تمريضاً',
         ],
         correctIndex: 0,
         explanation:
@@ -590,6 +794,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Hospitals are always full',
           'It shortens the definition',
         ],
+        optionsAr: [
+          'يضاعف عضوية نقابات التمريض',
+          'الوقاية وتعزيز الصحة عمل تمريضي أيضاً لا رعاية المرض فقط',
+          'المستشفيات ممتلئة دائماً',
+          'يختصر التعريف',
+        ],
         correctIndex: 1,
         explanation:
           'Including the well makes prevention and promotion core nursing roles rather than optional extras.',
@@ -605,6 +815,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Comforting a frightened child before surgery',
           'Selling hospital souvenirs at the gift shop',
           'Screening elders for fall risk',
+        ],
+        optionsAr: [
+          'تعليم أسرة العناية بالجرح',
+          'مواساة طفل خائف قبل الجراحة',
+          'بيع تذكارات المستشفى في متجر الهدايا',
+          'فحص كبار السن لخطر السقوط',
         ],
         correctIndex: 2,
         explanation:
@@ -633,6 +849,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Administrative work',
           'Social visiting',
         ],
+        optionsAr: [
+          'إتمام مهام روتينية',
+          'الحكم الإكلينيكي',
+          'عمل إداري',
+          'زيارة اجتماعية',
+        ],
         correctIndex: 1,
         explanation:
           'Clinical judgement — recognising what matters and responding — is the core of the clinician role.',
@@ -648,6 +870,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Have the patient demonstrate and explain it back (teach-back)',
           'Give a written leaflet only',
           'Ask a family member instead',
+        ],
+        optionsAr: [
+          'سؤال "هل فهمت؟"',
+          'جعل المريض يُظهر ويشرح ما تعلمه (التعليم بالاسترجاع)',
+          'إعطاء نشرة مكتوبة فقط',
+          'سؤال أحد أفراد الأسرة بدلاً منه',
         ],
         correctIndex: 1,
         explanation:
@@ -665,6 +893,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Ask the family to overrule the patient',
           'Proceed while the patient is asleep',
         ],
+        optionsAr: [
+          'الإصرار حتى يوافق المريض',
+          'احترام الرفض المستنير ودعمه وإبلاغ الفريق',
+          'طلب الأسرة نقض قرار المريض',
+          'المضي بينما المريض نائم',
+        ],
         correctIndex: 1,
         explanation:
           'Advocacy protects the competent patient\'s right to refuse; the nurse supports the decision and informs the team.',
@@ -680,6 +914,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Following instructions without question',
           'Doing every task alone',
           'Avoiding decisions until the doctor arrives',
+        ],
+        optionsAr: [
+          'ترتيب أولويات رعاية عدة مرضى وتنسيق الفريق',
+          'اتباع التعليمات دون سؤال',
+          'أداء كل مهمة منفرداً',
+          'تجنب القرارات حتى يصل الطبيب',
         ],
         correctIndex: 0,
         explanation:
@@ -697,6 +937,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Give half the dose instead',
           'Ask the patient what they prefer',
         ],
+        optionsAr: [
+          'إعطاء الجرعة — الطبيب أمر بها',
+          'حجب الجرعة والاستيضاح من الواصف',
+          'إعطاء نصف الجرعة بدلاً من ذلك',
+          'سؤال المريض عما يفضله',
+        ],
         correctIndex: 1,
         explanation:
           'Hold and clarify: protecting the patient from a possible error is advocacy; never adjust doses independently.',
@@ -712,6 +958,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Clinician, educator, advocate and leader',
           'Educator and administrator',
           'Researcher and technician',
+        ],
+        optionsAr: [
+          'الممارس فقط',
+          'الممارس والمعلم والمدافع والقائد',
+          'المعلم والإداري',
+          'الباحث والفني',
         ],
         correctIndex: 1,
         explanation:
@@ -729,6 +981,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Using medical jargon to sound professional',
           'Delivering information as fast as possible',
         ],
+        optionsAr: [
+          'راحة الممرض فقط',
+          'الثقافة واللغة والثقافة الصحية',
+          'استخدام المصطلحات الطبية لتبدو مهنياً',
+          'تقديم المعلومات بأسرع ما يمكن',
+        ],
         correctIndex: 1,
         explanation:
           'Teaching fails without attention to culture, language and health literacy — they shape what the patient actually understands.',
@@ -744,6 +1002,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Use the chain of command and document the concern',
           'Post about it on social media',
           'Resign immediately',
+        ],
+        optionsAr: [
+          'الصمت حفاظاً على السلام',
+          'استخدام التسلسل القيادي وتوثيق القلق',
+          'النشر على وسائل التواصل',
+          'الاستقالة فوراً',
         ],
         correctIndex: 1,
         explanation:
@@ -761,6 +1025,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Showing the patient how to change a dressing',
           'Teaching hand hygiene',
         ],
+        optionsAr: [
+          'تقييم جرح لعلامات العدوى',
+          'شرح العناية بالجرح للأسرة',
+          'إظهار كيفية تغيير الضمادة للمريض',
+          'تعليم نظافة اليدين',
+        ],
         correctIndex: 0,
         explanation:
           'Assessment is clinical judgement; explaining and demonstrating are education.',
@@ -776,6 +1046,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Gives patients control to manage their own health correctly at home',
           'Replaces all follow-up care',
           'Reduces nursing workload only',
+        ],
+        optionsAr: [
+          'يقصر وقت التوثيق',
+          'يمنح المرضى السيطرة على إدارة صحتهم بشكل صحيح في المنزل',
+          'يحل محل كل رعاية متابعة',
+          'يقلل عبء التمريض فقط',
         ],
         correctIndex: 1,
         explanation:
@@ -793,6 +1069,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Leadership is not part of nursing',
           'Only managers coordinate care',
         ],
+        optionsAr: [
+          'صحيح — انتظر الترقية',
+          'كل ممرض يقود يومياً بترتيب الأولويات والتفويض وتنسيق الرعاية',
+          'القيادة ليست جزءاً من التمريض',
+          'المديرون فقط ينسقون الرعاية',
+        ],
         correctIndex: 1,
         explanation:
           'Prioritising your own patient load and coordinating the team is leadership at every level.',
@@ -808,6 +1090,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Billing and coding',
           'Hospital architecture',
           'Marketing and outreach',
+        ],
+        optionsAr: [
+          'السلامة الفسيولوجية وبيئة رعاية آمنة وفعالة',
+          'الفوترة والترميز',
+          'هندسة المستشفيات',
+          'التسويق والتوعية',
         ],
         correctIndex: 0,
         explanation:
@@ -836,6 +1124,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'The nurse is competent to do it',
           'A colleague says it is fine, even if policy forbids it',
         ],
+        optionsAr: [
+          'القانون وقانون الممارسة يسمحان',
+          'سياسة المنشأة تسمح',
+          'الممرض كفء لأدائها',
+          'زميل يقول إنها مقبولة حتى لو منعتها السياسة',
+        ],
         correctIndex: 3,
         explanation:
           'All three filters must pass: law, policy and competence. A colleague\'s say-so never overrides policy or law.',
@@ -851,6 +1145,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Assessing breath sounds and reporting deterioration',
           'Prescribing antibiotics',
           'Performing appendectomy',
+        ],
+        optionsAr: [
+          'تشخيص الالتهاب الرئوي',
+          'تقييم أصوات التنفس والإبلاغ عن التدهور',
+          'وصف المضادات الحيوية',
+          'استئصال الزائدة الدودية',
         ],
         correctIndex: 1,
         explanation:
@@ -868,6 +1168,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Right room',
           'Right supervision and evaluation',
         ],
+        optionsAr: [
+          'المهمة الصحيحة',
+          'الشخص الصحيح',
+          'الغرفة الصحيحة',
+          'الإشراف والتقييم الصحيحان',
+        ],
         correctIndex: 2,
         explanation:
           'The five rights are task, circumstance, person, direction/communication, and supervision/evaluation — "room" is not one.',
@@ -883,6 +1189,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'The circumstance is wrong — this patient is high-risk and needs assessment while feeding',
           'Assistants never feed patients',
           'It is right — delegation has no limits',
+        ],
+        optionsAr: [
+          'الإطعام دائماً مهمة الممرض المفضلة',
+          'الظرف خاطئ — هذا المريض عالي الخطورة ويحتاج تقييماً أثناء الإطعام',
+          'المساعدون لا يطعمون المرضى أبداً',
+          'هذا صحيح — التفويض بلا حدود',
         ],
         correctIndex: 1,
         explanation:
@@ -900,6 +1212,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'The patient',
           'No one',
         ],
+        optionsAr: [
+          'الشخص الذي أدى المهمة',
+          'الممرض المفوِّض',
+          'المريض',
+          'لا أحد',
+        ],
         correctIndex: 1,
         explanation:
           'Delegation transfers the doing, not the responsibility — the nurse supervises and owns the outcome.',
@@ -915,6 +1233,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Decline politely, explain the scope limit, and ask for supervision',
           'Give it quickly before anyone notices',
           'Delegate it to another student',
+        ],
+        optionsAr: [
+          'فعلها لإظهار المبادرة',
+          'الرفض بأدب وشرح حد النطاق وطلب الإشراف',
+          'إعطاؤها بسرعة قبل أن يلاحظ أحد',
+          'تفويضها لطالب آخر',
         ],
         correctIndex: 1,
         explanation:
@@ -932,6 +1256,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Adjusting an insulin dose',
           'Deciding the care plan',
         ],
+        optionsAr: [
+          'التقييم الأولي للمريض',
+          'قياس وتسجيل العلامات الحيوية الروتينية لمريض مستقر',
+          'تعديل جرعة إنسولين',
+          'تحديد خطة الرعاية',
+        ],
         correctIndex: 1,
         explanation:
           'Routine, stable, predictable measurement fits assistant scope; assessment, dosing and planning stay with the nurse.',
@@ -947,6 +1277,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Check policy → get supervision or training → document',
           'Refuse all new tasks forever',
           'Watch a video and proceed alone immediately',
+        ],
+        optionsAr: [
+          'الارتجال بعناية على المريض',
+          'مراجعة السياسة ← الحصول على إشراف أو تدريب ← التوثيق',
+          'رفض كل المهام الجديدة للأبد',
+          'مشاهدة فيديو والمضي منفرداً فوراً',
         ],
         correctIndex: 1,
         explanation:
@@ -964,6 +1300,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'No one — documentation is optional',
           'Only the person who asked',
         ],
+        optionsAr: [
+          'صورة المستشفى فقط',
+          'المريض والممرض، ويساعد النظام على إصلاح السبب',
+          'لا أحد — التوثيق اختياري',
+          'الشخص الذي طلب فقط',
+        ],
         correctIndex: 1,
         explanation:
           'Documentation protects the patient and nurse and feeds quality improvement so the cause is corrected.',
@@ -979,6 +1321,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Education completed, licensure and proven competence',
           'Height and strength',
           'Years of friendship with staff',
+        ],
+        optionsAr: [
+          'العمر',
+          'التعليم المكتمل والترخيص والكفاءة المثبتة',
+          'الطول والقوة',
+          'سنوات الصداقة مع العاملين',
         ],
         correctIndex: 1,
         explanation:
@@ -996,6 +1344,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Avoid communication to save time',
           'Write orders in medical jargon',
         ],
+        optionsAr: [
+          'إعطاء تعليمات غامضة للمرونة',
+          'إعطاء تعليمات واضحة تشمل ماذا يُبلغ ومتى',
+          'تجنب التواصل لتوفير الوقت',
+          'كتابة الأوامر بمصطلحات طبية',
+        ],
         correctIndex: 1,
         explanation:
           'Clear instructions with explicit reporting expectations keep delegated care safe.',
@@ -1011,6 +1365,12 @@ export const LEVEL_01_QUIZZES_WAVE1: QuizSet[] = [
           'Professional patient-safety behaviour',
           'Laziness',
           'A reason for immediate dismissal',
+        ],
+        optionsAr: [
+          'عصيان',
+          'سلوك مهني لسلامة المرضى',
+          'كسل',
+          'سبب للفصل الفوري',
         ],
         correctIndex: 1,
         explanation:

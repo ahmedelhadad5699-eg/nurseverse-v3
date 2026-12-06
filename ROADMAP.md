@@ -133,3 +133,67 @@ A wave is done when all of the following hold:
 - Content is written in English first with an Arabic explanation; it is
   not a certified translation and should not be relied on as one in a
   clinical setting.
+
+---
+
+# Platform Roadmap — 14 goals → phases (living, owner decision 2026-12-06)
+
+Goal map defined by Ahmed (1–7) and completed by the AI council (8–14).
+Full definitions and regulatory gates: `docs/DESIGN-GUARDRAILS.md` §12;
+GUI ambition §13; team and review gates: `DEVELOPERS.md`. A goal is
+"done" only when learners can really use it, verified end-to-end.
+
+| # | Goal | Phase | Status |
+|---|---|---|---|
+| 1 | Fun nursing education for all categories | Now | In progress — gamified mechanics, diagnostic, content batches |
+| 2 | Main platform for all nurses worldwide | Outcome | Result of the rest, not a feature |
+| 3 | Nurse supplies + company partnerships | Next | Store shell exists locally; real commerce not started |
+| 4 | Sell courses worldwide | Now | Curriculum built (18/718); selling needs real payment (12) |
+| 5 | Strongest nursing community | Next | Forum/community screens exist; multi-user needs backend |
+| 6 | Global university-team competitions | Next | Not started; `competitions` flag off |
+| 7 | Prepare nurses for global markets; profit from employing them | Now | Front door: free NCLEX diagnostic + waitlist (Phase 1) |
+| 8 | Accredited CPD/CME hours | Next | Needs licensed partner; flag off |
+| 9 | B2B sponsorships/ads | Later | Not started |
+| 10 | VR/AR simulation labs SaaS | Later | Web simulation exists; VR/AR not started; flag off |
+| 11 | Liability insurance + legal commissions | Later | Licensed partners only |
+| 12 | Premium subscription | Now (foundation) | No checkout yet; flag off until real payment |
+| 13 | Live workshops / hospital training | Later | Not started |
+| 14 | International jobs board | Later | Licensed partners only; flag off |
+
+Build order: **now** 1/4/7/12 · **next** 5/6/3/8 · **later**
+9/11/14/10/13 · **outcome** 2.
+
+## Phases
+
+- **Phase 1 — Foundation (2026-12-06):** identity guardrails + goal map
+  + GUI ambition in repo; Instinct audit; Level 1 pilot content to full
+  standard; NCLEX readiness diagnostic (goal 7 front door); feature
+  flags + `DEVELOPERS.md` + this roadmap; review gates + written REVIEW
+  report; additive push to `main`, `gh-pages` untouched.
+- **Phase 2 — Learning depth & GUI strength:** Skill Galaxy, live-pulse
+  home missions, body-map explorer wired to real progress; content
+  quality pass level by level (stages C–G) with clinician-review queue;
+  account/backend end-to-end verification; owner-console acceptance;
+  measured bundle/performance work.
+- **Phase 3 — Community & competitions (5, 6):** real multi-user
+  community with moderation; university teams, seasons, leaderboards
+  from real scores.
+- **Phase 4 — Commerce & credentials (3, 4, 8, 12):** premium
+  subscription with real payment; course sales; supplies store with
+  real inventory/fulfilment/partnerships; CPD/CME via licensed partner.
+- **Phase 5 — Career & B2B (7 scale-up, 9, 11, 13, 14):** licensed
+  recruitment partnerships (employer-paid; never nurse-paid fees),
+  jobs board, labelled sponsorships, insurance/legal commissions via
+  licensed partners, hospital workshops.
+- **Phase 6 — Simulation frontier (10):** VR/AR labs SaaS on the web
+  simulation engine; deferred items (EMR, blockchain credentials,
+  shift-swap) re-evaluated.
+
+## Regulatory gates (binding at every phase)
+
+- Accreditation, insurance, recruitment: licensed partners only.
+- Ontario prohibits charging foreign workers recruitment fees — no
+  nurse-paid recruitment fees, disguised or otherwise.
+- No promises of jobs, immigration, licensure, or exam passes.
+- Commerce ships only with real inventory, fulfilment, and payment.
+- Clinical content is draft until a named clinician approves it.

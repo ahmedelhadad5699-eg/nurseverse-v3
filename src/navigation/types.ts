@@ -57,6 +57,8 @@ export type RootStackParamList = {
   Review: undefined;
   /** Exam centre: learning, practice, timed, specialty and comprehensive runs. */
   Exam: { mode?: 'learning' | 'practice' | 'timed' | 'specialty' | 'comprehensive' } | undefined;
+  /** NCLEX readiness diagnostic: 30 questions, weakness breakdown, study plan, local waitlist. */
+  NclexDiagnostic: undefined;
   /** Competency profile dashboard (evidence-based progress). */
   Competency: undefined;
   /** AI tutor: grounded answers from platform content, routed to a specialist. */

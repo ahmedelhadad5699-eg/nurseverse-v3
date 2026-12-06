@@ -54,6 +54,7 @@ import CommunityScreen from '../screens/CommunityScreen';
 import LibraryScreen from '../screens/LibraryScreen';
 import OwnerScreen from '../screens/OwnerScreen';
 import ExamScreen from '../screens/ExamScreen';
+import NclexDiagnosticScreen from '../screens/NclexDiagnosticScreen';
 import CompetencyScreen from '../screens/CompetencyScreen';
 import TutorScreen from '../screens/TutorScreen';
 import VirtualPatientScreen from '../screens/VirtualPatientScreen';
@@ -163,6 +164,8 @@ function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): Re
       return OwnerScreen;
     case 'Exam':
       return ExamScreen;
+    case 'NclexDiagnostic':
+      return NclexDiagnosticScreen;
     case 'Competency':
       return CompetencyScreen;
     case 'Tutor':
@@ -313,6 +316,11 @@ export default function AppNavigator({
         <Stack.Screen
           name="Exam"
           component={resolveScreen('Exam')}
+          options={{ headerShown: false }}
+        />
+        <Stack.Screen
+          name="NclexDiagnostic"
+          component={resolveScreen('NclexDiagnostic')}
           options={{ headerShown: false }}
         />
         <Stack.Screen

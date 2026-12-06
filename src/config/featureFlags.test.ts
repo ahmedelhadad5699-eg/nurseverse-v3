@@ -1,0 +1,21 @@
+import { FEATURE_FLAGS, isFeatureEnabled } from './featureFlags';
+
+describe('feature flags', () => {
+  it('enables only verified Phase 1 features by default', () => {
+    expect(isFeatureEnabled('nclexDiagnostic')).toBe(true);
+  });
+
+  it('keeps unbuilt/regulated modules off until they are real', () => {
+    expect(isFeatureEnabled('competitions')).toBe(false);
+    expect(isFeatureEnabled('cpdCme')).toBe(false);
+    expect(isFeatureEnabled('jobsBoard')).toBe(false);
+    expect(isFeatureEnabled('premiumCheckout')).toBe(false);
+    expect(isFeatureEnabled('vrSimulation')).toBe(false);
+  });
+
+  it('every flag is a boolean (fail-closed shape)', () => {
+    for (const value of Object.values(FEATURE_FLAGS)) {
+      expect(typeof value).toBe('boolean');
+    }
+  });
+});

@@ -10,6 +10,7 @@ import { useProgressOptional } from '../state/ProgressContext';
 import { initials, useProfileOptional } from '../state/ProfileContext';
 import { overallProgress } from '../agents/progressAgent';
 import { COLORS, FONT_SIZE, SPACING } from '../theme';
+import { isFeatureEnabled } from '../config/featureFlags';
 
 type AppNavigation = NavigationProp<RootStackParamList & TabParamList>;
 
@@ -46,6 +47,7 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
 
   // Every link navigates to a real screen — no "Soon" badges.
   const MORE_LINKS: MoreLink[] = [
+    ...(isFeatureEnabled('nclexDiagnostic') ? [{ id: 'nclex-diagnostic', title: 'NCLEX Readiness Diagnostic', sub: '30 questions · weakness breakdown · study plan · Arabic explanations', onPress: () => navigation?.navigate('NclexDiagnostic') }] : []),
     { id: 'library', title: 'Library & Resources', sub: 'Books, guides and study files', onPress: () => navigation?.navigate('Library') },
     { id: 'study-plan', title: 'Study Plan', sub: 'This week’s tasks, goals and schedule', onPress: () => navigation?.navigate('StudyPlan') },
     { id: 'clinical-cases', title: 'Clinical Cases', sub: 'Real patients, real decisions', onPress: () => navigation?.navigate('ClinicalCases') },
@@ -83,7 +85,7 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
   ];
 
   const ICON: Record<string, string> = {
-    library: 'library', 'study-plan': 'calendar', 'clinical-cases': 'medkit', 'simulation-lab': 'pulse', review: 'refresh-circle',
+    'nclex-diagnostic': 'compass', library: 'library', 'study-plan': 'calendar', 'clinical-cases': 'medkit', 'simulation-lab': 'pulse', review: 'refresh-circle',
     challenges: 'trophy', dka: 'water', flashcards: 'albums', tools: 'calculator', store: 'bag', forum: 'chatbubbles',
     specialties: 'git-branch', doctors: 'videocam', community: 'people', messages: 'mail', notifications: 'notifications',
     profile: 'person', settings: 'settings', owner: 'shield-checkmark', about: 'information-circle',
