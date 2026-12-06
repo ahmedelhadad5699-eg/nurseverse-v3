@@ -100,12 +100,15 @@ re-checked before integration; neither had moved. All pushes additive.
 - `npx tsc --noEmit`: clean.
 - `npx jest --runInBand`: **104 suites, 988 tests, all passing**
   (Phase 1: 98/940).
-- Web export: Expo export succeeded (1,017 modules); main bundle
-  `AppEntry-7968b5a4b60d25134d23ee10c83c5668.js` 5,423,545 bytes plus
-  lazy SkillGalaxy/BodyMap bundles; `dist` 45 MB; index patched
-  (dark background, manifest, service worker, base-path links).
-  Bundle contains NCLEX Readiness Diagnostic, Skill Galaxy, and
-  Body Map Explorer entry strings.
+- Web export: Expo export succeeded (1,017 modules); after splitting
+  50 detail/tab screens into lazy bundles, main bundle
+  `AppEntry-998bdb0053e5e010ad6715827226bd81.js` is 4,570,913 bytes
+  (down from 5,423,545; the first publish attempt's 5.42 MB entry
+  bundle was rejected HTTP 413 by the push connector, so screens now
+  load on demand — also better on phones); `dist` 45 MB; index
+  patched (dark background, manifest, service worker, base-path
+  links). Bundle contains NCLEX Readiness Diagnostic, Skill Galaxy,
+  and Body Map Explorer entry strings.
 - Asset parity: all 211 binary assets in the new export already exist
   at identical paths on `gh-pages` (zero missing, zero extra), so
   publishing updates text files only and preserves Instinct's
