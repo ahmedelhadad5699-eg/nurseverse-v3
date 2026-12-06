@@ -20,7 +20,8 @@ const CATEGORY_ICONS: Record<string, IconName> = {
 };
 import type { StoreProduct } from '../data/types';
 import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
-import { useStore, specialOffers, discountPct, type Receipt } from '../state/StoreContext';
+import { useStore, specialOffers, type Receipt } from '../state/StoreContext';
+import { isFeatureEnabled } from '../config/featureFlags';
 import Card from '../components/Card';
 import EmptyState from '../components/EmptyState';
 import ScreenShell from '../components/ScreenShell';
@@ -65,17 +66,9 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
             {product.descriptionAr ? (
               <Text style={styles.productSubAr}>{product.descriptionAr}</Text>
             ) : null}
-            <View style={styles.ratingRow}>
-              <Ionicons name="star" size={13} color={COLORS.warning} />
-              <Text style={styles.productRating}>
-                {' '}
-                {product.rating} ({product.reviews})
-              </Text>
-            </View>
             {owned ? <Text style={styles.ownedLabel}>In your library ✓</Text> : null}
           </View>
           <View style={styles.badgeColumn}>
-            {product.tag ? <Text style={styles.badge}>{product.tag}</Text> : null}
             <TouchableOpacity
               onPress={() => store.toggleWishlist(product.id)}
               accessibilityLabel={
@@ -91,12 +84,15 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
           </View>
         </View>
         <View style={styles.productBottom}>
-          <Text style={styles.price}>
-            ${product.price.toFixed(2)}
-            {product.originalPrice !== undefined ? (
-              <Text style={styles.oldPrice}> ${product.originalPrice.toFixed(2)}</Text>
-            ) : null}
-          </Text>
+          <View>
+            <Text style={styles.price}>
+              ${product.price.toFixed(2)}
+              {product.originalPrice !== undefined ? (
+                <Text style={styles.oldPrice}> ${product.originalPrice.toFixed(2)}</Text>
+              ) : null}
+            </Text>
+            <Text style={styles.referencePriceNote}>Reference price — not for sale</Text>
+          </View>
           {qty === 0 ? (
             <TouchableOpacity style={styles.addButton} onPress={() => store.addToCart(product.id)}>
               <Text style={styles.addButtonText}>Add to Cart</Text>
@@ -128,7 +124,7 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
   return (
     <ScreenShell
       title="Store"
-      subtitle="Everything you need for your nursing journey. Local library only — no payment."
+      subtitle="Reference catalog and local library only — nothing here is for sale and no payment is taken."
       showBack
       onBack={() => navigation?.goBack()}
     >
@@ -145,9 +141,9 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
           <TouchableOpacity
             style={styles.shopNowButton}
             onPress={() => setCategory('All')}
-            accessibilityLabel="Shop now — browse all products"
+            accessibilityLabel="Browse the reference catalog"
           >
-            <Text style={styles.shopNowText}>Shop Now  →</Text>
+            <Text style={styles.shopNowText}>Browse catalog  →</Text>
           </TouchableOpacity>
         </View>
       </ImageBackground>
@@ -159,8 +155,12 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
 
       <Card style={styles.localNote}>
         <Text style={styles.localNoteText}>
-          Local library only — no payment is processed and nothing is shipped; items are saved on
-          this device for study reference.
+          Reference catalog only — these products and prices are examples from the design
+          reference, not offers for sale. No payment is processed and nothing is shipped; saving
+          an item only stores it in your on-device library for study reference.
+        </Text>
+        <Text style={styles.localNoteAr}>
+          كتالوج مرجعي فقط — المنتجات والأسعار أمثلة وليست للبيع، ولا يتم أي دفع أو شحن.
         </Text>
       </Card>
 
@@ -168,8 +168,9 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
         <Card style={styles.receiptCard}>
           <Text style={styles.receiptTitle}>Saved to your library ✓</Text>
           <Text style={styles.receiptText}>
-            {receipt.items.length} item{receipt.items.length === 1 ? '' : 's'} saved · Total
-            ${receipt.total.toFixed(2)} · {new Date(receipt.dateISO).toLocaleString()}
+            {receipt.items.length} item{receipt.items.length === 1 ? '' : 's'} saved · Reference
+            total ${receipt.total.toFixed(2)} (not charged) ·{' '}
+            {new Date(receipt.dateISO).toLocaleString()}
           </Text>
           <Text style={styles.receiptText}>
             No payment was processed — the items are stored on this device only.
@@ -222,7 +223,7 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
             );
           })}
           <View style={styles.cartTotalRow}>
-            <Text style={styles.cartTotalLabel}>Total</Text>
+            <Text style={styles.cartTotalLabel}>Reference total (not charged)</Text>
             <Text style={styles.cartTotalValue}>${cartTotalPrice.toFixed(2)}</Text>
           </View>
           <TouchableOpacity style={sharedStyles.primaryButton} onPress={handleCheckout}>
@@ -264,8 +265,9 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
       <SectionHeader title={`Special Offers (${offers.length})`} />
       <Card style={styles.localNote}>
         <Text style={styles.localNoteText}>
-          Reference prices only — checkout saves items to your on-device library; no payment is
-          ever processed.
+          These are not live offers: the “discounts” are reference prices from the design
+          reference. Saving an item only adds it to your on-device library; no payment is ever
+          processed and nothing is shipped.
         </Text>
       </Card>
       {offers.map((product) => (
@@ -273,15 +275,8 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
           <View style={styles.productTop}>
             <View style={styles.productText}>
               <Text style={styles.productName}>{product.name}</Text>
-              <View style={styles.ratingRow}>
-                <Ionicons name="star" size={13} color={COLORS.warning} />
-                <Text style={styles.productRating}>
-                  {' '}
-                  {product.rating} ({product.reviews})
-                </Text>
-              </View>
+              <Text style={styles.referencePriceNote}>Reference price — not for sale</Text>
             </View>
-            <Text style={styles.discountBadge}>-{discountPct(product)}%</Text>
           </View>
           <View style={styles.productBottom}>
             <Text style={styles.price}>
@@ -308,6 +303,18 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
       ) : (
         wishlistItems.map(renderProduct)
       )}
+
+      <SectionHeader title="Premium" />
+      <Card style={styles.localNote}>
+        <Text style={styles.localNoteText}>
+          {isFeatureEnabled('premiumCheckout')
+            ? 'Premium checkout is enabled.'
+            : 'Premium is not available yet. There is no subscription to buy and no payment is taken in this app — everything you can open today is already available without paying. This section will only offer a subscription when real checkout exists.'}
+        </Text>
+        <Text style={styles.localNoteAr}>
+          الاشتراك المميز غير متاح بعد — لا يوجد اشتراك للشراء ولا يتم أي دفع داخل التطبيق.
+        </Text>
+      </Card>
 
       <SectionHeader
         title="Shop by Category"
@@ -480,6 +487,18 @@ const styles = StyleSheet.create({
     color: COLORS.text,
     fontSize: FONT_SIZE.sm,
     lineHeight: 20,
+  },
+  localNoteAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 20,
+    textAlign: 'right',
+    marginTop: 4,
+  },
+  referencePriceNote: {
+    color: COLORS.mutedDark,
+    fontSize: FONT_SIZE.xs,
+    marginTop: 2,
   },
   receiptCard: {
     marginTop: SPACING.md,

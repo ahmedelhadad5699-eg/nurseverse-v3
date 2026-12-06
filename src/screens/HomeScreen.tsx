@@ -6,7 +6,7 @@ import type { RootStackParamList, TabParamList } from '../navigation/types';
 import SideDrawer from '../components/SideDrawer';
 import { DECK_INDEX, LESSON_INDEX, QUIZ_INDEX, TOTAL_LESSONS } from '../data/catalog-index';
 import { DISEASES } from '../data/diseases';
-import { FORUM_POSTS } from '../data/forum';
+import { useForumOptional } from '../state/ForumContext';
 import { useProgressOptional } from '../state/ProgressContext';
 import { useProfileOptional, initials } from '../state/ProfileContext';
 import { useShellCounts } from '../state/useShellCounts';
@@ -37,7 +37,7 @@ interface HomeScreenProps {
  * Home in the v5 native layout (built from real components, not a baked image).
  * Same real data as before: profile name, lesson progress against the curriculum,
  * the next lesson, next unattempted quiz, attempted quizzes and average best score,
- * the 18 level cards, forum posts (sample), and the next quiz sets.
+ * the 18 level cards, the learner's own community posts, and the next quiz sets.
  * "Up Next" stays instead of "Upcoming Exams": the app has no exam dates.
  */
 const LEVEL_ICONS: (keyof typeof Ionicons.glyphMap)[] = [
@@ -196,7 +196,8 @@ function Inner({ navigation }: HomeScreenProps) {
   }, [searchQuery, nav]);
 
 
-  const posts = FORUM_POSTS.slice(0, 3);
+  const forum = useForumOptional();
+  const posts = forum.userPosts.slice(0, 3);
   const go = (n: string, p?: object) => nav?.navigate(n, p);
   const lessonNo = (levelRow?.done ?? 0) + 1;
 
@@ -360,13 +361,15 @@ function Inner({ navigation }: HomeScreenProps) {
         {/* community */}
         <SectionTitle action="View All" onAction={() => go('Forum')}>Community</SectionTitle>
         <Glass style={{ gap: 12 }}>
-          {posts.map((p) => (
+          {posts.length === 0 ? (
+            <Pressable onPress={() => go('Community')} accessibilityLabel="Open Community">
+              <Text style={{ color: UI.text, fontSize: 14, fontWeight: '700' }}>No community posts yet</Text>
+              <Text style={{ color: UI.muted, fontSize: 12, marginTop: 3 }}>Join a specialty group and write the first post. لا منشورات بعد — انضم لمجموعة تخصص واكتب أول منشور.</Text>
+            </Pressable>
+          ) : posts.map((p) => (
             <Pressable key={p.id} onPress={() => go('Forum')} accessibilityLabel={`Post ${p.title}`}>
               <Text numberOfLines={1} style={{ color: UI.text, fontSize: 14, fontWeight: '700' }}>{p.title}</Text>
-              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 3 }}>
-                <Text style={{ color: UI.muted, fontSize: 11.5 }}>{`${p.timeAgo}  ·  ${p.comments} replies`}</Text>
-                <Text style={{ color: '#FFD27A', fontSize: 10, borderWidth: 1, borderColor: 'rgba(255,200,80,0.8)', borderRadius: 7, paddingHorizontal: 6 }}>Sample</Text>
-              </View>
+              <Text style={{ color: UI.muted, fontSize: 11.5, marginTop: 3 }}>{`${(forum.replies[p.id] ?? []).length} replies`}</Text>
             </Pressable>
           ))}
         </Glass>

@@ -3,10 +3,22 @@ import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, TextInput, TouchableOpacity, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
-import { FORUM_POSTS, FORUM_STATS } from '../data/forum';
+import { SPECIALTY_TRACKS } from '../data/specialties';
 import type { ForumPost } from '../data/types';
-import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
+import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
 import { useForum } from '../state/ForumContext';
+import { useProfileOptional } from '../state/ProfileContext';
+import { deriveSpecialtyGroups, tagLabel } from '../community/groups';
+import {
+  POST_BODY_MAX,
+  POST_TITLE_MAX,
+  REPLY_BODY_MAX,
+  REPORT_REASONS,
+  validatePost,
+  validateReply,
+  type ReportReason,
+} from '../community/moderation';
+import { computeTopContributors } from '../utils/community';
 import Card from '../components/Card';
 import Chip from '../components/Chip';
 import EmptyState from '../components/EmptyState';
@@ -14,8 +26,6 @@ import ScreenShell from '../components/ScreenShell';
 import SearchBar from '../components/SearchBar';
 import SectionHeader from '../components/SectionHeader';
 import StatCard from '../components/StatCard';
-import TopContributors from '../components/TopContributors';
-import { computeTopContributors } from '../utils/community';
 
 type AppNavigation = NavigationProp<RootStackParamList & TabParamList>;
 
@@ -23,62 +33,76 @@ interface ForumScreenProps {
   navigation?: AppNavigation;
 }
 
+/**
+ * Forum (goal 5), Phase 3.
+ *
+ * Only posts the learner wrote on this device are shown. Sample/demo
+ * posts with invented authors and like/comment counts are NOT shown.
+ * Posts can belong to a real specialty group (catalog track), are
+ * validated before storing (empty / over-limit / profanity / link
+ * spam), and can be liked, replied to, hidden, reported or deleted —
+ * all persisted on this device. Reports are recorded locally and sent
+ * nowhere until the backend migration
+ * (db/schema-v5.4-community-competitions.sql) is applied by Ahmed.
+ */
 export function ForumDetail({ navigation }: ForumScreenProps) {
   const [query, setQuery] = useState('');
-  const [tag, setTag] = useState('All');
+  const [groupFilter, setGroupFilter] = useState<string>('All');
   const [newTitle, setNewTitle] = useState('');
   const [newBody, setNewBody] = useState('');
+  const [newGroupId, setNewGroupId] = useState<string | undefined>(undefined);
   const [composerError, setComposerError] = useState('');
   const [composerOpen, setComposerOpen] = useState(false);
   const [expandedId, setExpandedId] = useState<string | null>(null);
   const [replyDrafts, setReplyDrafts] = useState<Record<string, string>>({});
   const [replyErrors, setReplyErrors] = useState<Record<string, string>>({});
+  const [reportingId, setReportingId] = useState<string | null>(null);
   const forum = useForum();
+  const { profile } = useProfileOptional();
+  const authorName = profile?.name?.trim() ? profile.name.trim() : 'You';
 
-  // Seed posts are read-only; user posts come first, newest first.
-  const allPosts = useMemo(
-    () => [...forum.userPosts, ...FORUM_POSTS],
-    [forum.userPosts],
+  const groups = useMemo(
+    () => deriveSpecialtyGroups(SPECIALTY_TRACKS, forum.userPosts, forum.joinedGroupIds),
+    [forum.userPosts, forum.joinedGroupIds],
   );
-
-  // Real-activity leaderboard: seed (demo) authors plus the local user.
+  const visiblePosts = useMemo(
+    () => forum.userPosts.filter((p) => !forum.hiddenPostIds.includes(p.id)),
+    [forum.userPosts, forum.hiddenPostIds],
+  );
+  const hiddenPosts = useMemo(
+    () => forum.userPosts.filter((p) => forum.hiddenPostIds.includes(p.id)),
+    [forum.userPosts, forum.hiddenPostIds],
+  );
   const contributors = useMemo(
-    () => computeTopContributors(FORUM_POSTS, forum.userPosts, forum.replies, forum.likedPostIds),
+    () => computeTopContributors([], forum.userPosts, forum.replies, forum.likedPostIds),
     [forum.userPosts, forum.replies, forum.likedPostIds],
   );
-
-  // Filter chips derived from the tags actually used by the posts.
-  const tags = useMemo(() => {
-    const seen = new Set<string>();
-    allPosts.forEach((post) => post.tags.forEach((t) => seen.add(t)));
-    return ['All', ...Array.from(seen)];
-  }, [allPosts]);
+  const totalReplies = useMemo(
+    () => Object.values(forum.replies).reduce((sum, list) => sum + list.length, 0),
+    [forum.replies],
+  );
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return allPosts.filter((post) => {
-      const matchesTag = tag === 'All' || post.tags.includes(tag);
+    return visiblePosts.filter((post) => {
+      const matchesGroup = groupFilter === 'All' || post.tags.includes(groupFilter);
       const matchesQuery =
         q.length === 0 ||
         post.title.toLowerCase().includes(q) ||
         post.body.toLowerCase().includes(q) ||
-        post.author.toLowerCase().includes(q) ||
-        post.tags.some((t) => t.toLowerCase().includes(q));
-      return matchesTag && matchesQuery;
+        post.author.toLowerCase().includes(q);
+      return matchesGroup && matchesQuery;
     });
-  }, [query, tag, allPosts]);
+  }, [query, groupFilter, visiblePosts]);
 
   const handleCreatePost = () => {
-    if (newTitle.trim().length === 0) {
-      setComposerError('Please add a title.');
-      return;
-    }
-    if (newBody.trim().length === 0) {
-      setComposerError('Please write something in the post body.');
+    const validation = validatePost(newTitle, newBody);
+    if (!validation.ok) {
+      setComposerError(validation.errors.join(' '));
       return;
     }
     try {
-      forum.createPost(newTitle, newBody);
+      forum.createPost(newTitle, newBody, authorName, newGroupId);
     } catch (err) {
       setComposerError(err instanceof Error ? err.message : 'Could not post. Please try again.');
       return;
@@ -91,11 +115,12 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
 
   const handleAddReply = (postId: string) => {
     const draft = replyDrafts[postId] ?? '';
-    if (draft.trim().length === 0) {
-      setReplyErrors((prev) => ({ ...prev, [postId]: 'Write a reply first.' }));
+    const validation = validateReply(draft);
+    if (!validation.ok) {
+      setReplyErrors((prev) => ({ ...prev, [postId]: validation.errors.join(' ') }));
       return;
     }
-    const reply = forum.addReply(postId, draft);
+    const reply = forum.addReply(postId, draft, authorName);
     if (!reply) {
       setReplyErrors((prev) => ({ ...prev, [postId]: 'Could not post the reply.' }));
       return;
@@ -104,8 +129,13 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
     setReplyErrors((prev) => ({ ...prev, [postId]: '' }));
   };
 
+  const handleReport = (postId: string, reason: ReportReason) => {
+    forum.reportPost(postId, reason);
+    setReportingId(null);
+    setExpandedId(null);
+  };
+
   const renderPost = (post: ForumPost) => {
-    const isUserPost = forum.isUserPost(post.id);
     const liked = forum.isLiked(post.id);
     const postReplies = forum.replies[post.id] ?? [];
     const expanded = expandedId === post.id;
@@ -123,7 +153,9 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
               {post.role} · {post.timeAgo}
             </Text>
           </View>
-          {post.tags[0] ? <Text style={styles.category}>{post.tags[0]}</Text> : null}
+          {post.tags[0] ? (
+            <Text style={styles.category}>{tagLabel(post.tags[0], groups)}</Text>
+          ) : null}
         </View>
         <Text style={styles.postTitle}>{post.title}</Text>
         <Text style={styles.postBody}>{post.body}</Text>
@@ -146,15 +178,49 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
               {forum.replyCountFor(post)} replies {expanded ? '▴' : '▾'}
             </Text>
           </TouchableOpacity>
-          {isUserPost ? (
-            <TouchableOpacity
-              style={styles.deleteButton}
-              onPress={() => forum.deleteUserPost(post.id)}
-            >
-              <Text style={styles.deleteButtonText}>Delete</Text>
-            </TouchableOpacity>
-          ) : null}
+          <TouchableOpacity
+            style={styles.repliesButton}
+            onPress={() => forum.hidePost(post.id)}
+            accessibilityLabel={`Hide ${post.title}`}
+          >
+            <Text style={styles.repliesButtonText}>Hide</Text>
+          </TouchableOpacity>
+          <TouchableOpacity
+            style={styles.repliesButton}
+            onPress={() => setReportingId(reportingId === post.id ? null : post.id)}
+            accessibilityLabel={`Report ${post.title}`}
+          >
+            <Text style={styles.reportButtonText}>Report</Text>
+          </TouchableOpacity>
+          <TouchableOpacity
+            style={styles.deleteButton}
+            onPress={() => forum.deleteUserPost(post.id)}
+            accessibilityLabel={`Delete ${post.title}`}
+          >
+            <Text style={styles.deleteButtonText}>Delete</Text>
+          </TouchableOpacity>
         </View>
+        {reportingId === post.id ? (
+          <View style={styles.reportSection}>
+            <Text style={styles.reportTitle}>Report this post</Text>
+            <Text style={styles.reportNote}>
+              The report is recorded on this device and the post is hidden from your feed. It is
+              sent to moderators only after the community backend is switched on.
+            </Text>
+            <Text style={styles.reportNoteAr}>
+              يُحفظ البلاغ على هذا الجهاز ويُخفى المنشور من خلاصتك، ولن يُرسل إلا بعد تفعيل خادم
+              المجتمع.
+            </Text>
+            <View style={styles.chips}>
+              {REPORT_REASONS.map((reason) => (
+                <Chip key={reason} label={reason} onPress={() => handleReport(post.id, reason)} />
+              ))}
+            </View>
+            <TouchableOpacity onPress={() => setReportingId(null)}>
+              <Text style={styles.repliesButtonText}>Cancel</Text>
+            </TouchableOpacity>
+          </View>
+        ) : null}
         {expanded ? (
           <View style={styles.repliesSection}>
             {postReplies.length === 0 ? (
@@ -162,9 +228,17 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
             ) : (
               postReplies.map((reply) => (
                 <View key={reply.id} style={styles.replyCard}>
-                  <Text style={styles.replyAuthor}>
-                    {reply.author} · {reply.timeAgo}
-                  </Text>
+                  <View style={styles.replyHeader}>
+                    <Text style={styles.replyAuthor}>
+                      {reply.author} · {reply.timeAgo}
+                    </Text>
+                    <TouchableOpacity
+                      onPress={() => forum.deleteReply(post.id, reply.id)}
+                      accessibilityLabel="Delete reply"
+                    >
+                      <Text style={styles.deleteButtonText}>Delete</Text>
+                    </TouchableOpacity>
+                  </View>
                   <Text style={styles.replyBody}>{reply.body}</Text>
                 </View>
               ))
@@ -175,8 +249,12 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
               onChangeText={(text) => setReplyDrafts((prev) => ({ ...prev, [post.id]: text }))}
               placeholder="Write a reply..."
               placeholderTextColor={COLORS.mutedDark}
+              maxLength={REPLY_BODY_MAX}
               multiline
             />
+            <Text style={styles.charCount}>
+              {(replyDrafts[post.id] ?? '').length}/{REPLY_BODY_MAX}
+            </Text>
             {replyErrors[post.id] ? (
               <Text style={styles.errorText}>{replyErrors[post.id]}</Text>
             ) : null}
@@ -195,28 +273,67 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
   return (
     <ScreenShell
       title="Forum"
-      subtitle="Ask questions, share resources and learn with nurses from around the world."
+      subtitle="Your posts, replies and likes — saved on this device. Specialty groups come from the real course tracks."
       showBack
       onBack={() => navigation?.goBack()}
     >
       <View style={styles.statsRow}>
-        <StatCard label="Posts (incl. samples)" value={String(FORUM_POSTS.length + forum.userPosts.length)} />
         <StatCard label="Your posts" value={String(forum.userPosts.length)} />
-        <StatCard label="Authors" value={String(new Set(FORUM_POSTS.map((x) => x.author)).size)} />
+        <StatCard label="Your replies" value={String(totalReplies)} />
+        <StatCard label="Groups joined" value={String(forum.joinedGroupIds.length)} />
       </View>
 
       <Card style={styles.localNote}>
         <Text style={styles.localNoteText}>
-          On-device forum only — your posts, replies and likes are saved on this device and are
-          not shared with anyone.
+          On-device forum only — Sample posts with invented authors are not shown, and your posts
+          are not shared with anyone until the community backend is switched on.
+        </Text>
+        <Text style={styles.localNoteAr}>
+          منتدى على هذا الجهاز فقط — لا تُعرض منشورات تجريبية بكتّاب وهميين، ومنشوراتك لا تُشارك
+          مع أحد حتى يتم تفعيل خادم المجتمع.
         </Text>
       </Card>
 
-      <TopContributors contributors={contributors} />
+      <SectionHeader title="Top Contributors" />
+      {contributors.length === 0 ? (
+        <EmptyState
+          title="No contributors yet"
+          message="Ranked from real activity on this device. Write a post or reply and you will appear here."
+        />
+      ) : (
+        contributors.map((c, index) => (
+          <Card key={c.author} style={styles.contributorCard}>
+            <Text style={styles.contributorName}>
+              {index + 1}. {c.author}
+              {c.isYou ? ' · You' : ''}
+            </Text>
+            <Text style={styles.contributorSub}>
+              {c.posts} post{c.posts === 1 ? '' : 's'} · {c.replies} repl
+              {c.replies === 1 ? 'y' : 'ies'} · {c.likesReceived} likes received · {c.score} pts
+            </Text>
+          </Card>
+        ))
+      )}
 
       <SectionHeader title="New post" />
       {composerOpen ? (
         <Card style={styles.composerCard}>
+          <Text style={styles.composerLabel}>Specialty group (optional)</Text>
+          <View style={styles.chips}>
+            <Chip
+              label="General"
+              selected={newGroupId === undefined}
+              onPress={() => setNewGroupId(undefined)}
+            />
+            {groups.map((g) => (
+              <Chip
+                key={g.id}
+                label={g.name}
+                selected={newGroupId === g.id}
+                onPress={() => setNewGroupId(newGroupId === g.id ? undefined : g.id)}
+              />
+            ))}
+          </View>
           <Text style={styles.composerLabel}>Title</Text>
           <TextInput
             style={sharedStyles.input}
@@ -224,16 +341,24 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
             onChangeText={setNewTitle}
             placeholder="What is your question or topic?"
             placeholderTextColor={COLORS.mutedDark}
+            maxLength={POST_TITLE_MAX}
           />
+          <Text style={styles.charCount}>
+            {newTitle.length}/{POST_TITLE_MAX}
+          </Text>
           <Text style={styles.composerLabel}>Body</Text>
           <TextInput
             style={[sharedStyles.input, styles.composerBody]}
             value={newBody}
             onChangeText={setNewBody}
-            placeholder="Share details, what you tried, and what you need help with..."
+            placeholder="Share details, what you tried, and what you need help with. Never post patient-identifiable information."
             placeholderTextColor={COLORS.mutedDark}
+            maxLength={POST_BODY_MAX}
             multiline
           />
+          <Text style={styles.charCount}>
+            {newBody.length}/{POST_BODY_MAX}
+          </Text>
           {composerError ? <Text style={styles.errorText}>{composerError}</Text> : null}
           <View style={styles.composerActions}>
             <TouchableOpacity
@@ -254,26 +379,64 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
           </View>
         </Card>
       ) : (
-        <TouchableOpacity
-          style={sharedStyles.primaryButton}
-          onPress={() => setComposerOpen(true)}
-        >
+        <TouchableOpacity style={sharedStyles.primaryButton} onPress={() => setComposerOpen(true)}>
           <Text style={sharedStyles.primaryButtonText}>+ New post</Text>
         </TouchableOpacity>
       )}
 
-      <SearchBar value={query} onChangeText={setQuery} placeholder="Search the forum..." />
+      <SearchBar value={query} onChangeText={setQuery} placeholder="Search your posts..." />
       <View style={styles.chips}>
-        {tags.map((t) => (
-          <Chip key={t} label={t} selected={tag === t} onPress={() => setTag(t)} />
+        <Chip label="All" selected={groupFilter === 'All'} onPress={() => setGroupFilter('All')} />
+        {groups.map((g) => (
+          <Chip
+            key={g.id}
+            label={g.name}
+            selected={groupFilter === g.id}
+            onPress={() => setGroupFilter(groupFilter === g.id ? 'All' : g.id)}
+          />
         ))}
       </View>
 
       {filtered.length === 0 ? (
-        <EmptyState title="No posts found" message="Try a different search term or tag." />
+        <EmptyState
+          title={visiblePosts.length === 0 ? 'No posts yet' : 'No posts match'}
+          message={
+            visiblePosts.length === 0
+              ? 'Write the first post above. It will be saved on this device and appear here and in Community.'
+              : 'Try a different search or group.'
+          }
+          actionLabel={visiblePosts.length === 0 ? 'Write a post' : undefined}
+          onAction={visiblePosts.length === 0 ? () => setComposerOpen(true) : undefined}
+        />
       ) : (
         filtered.map(renderPost)
       )}
+
+      {hiddenPosts.length > 0 ? (
+        <>
+          <SectionHeader title={`Hidden posts (${hiddenPosts.length})`} />
+          <Text style={styles.sectionNote}>
+            Hidden and reported posts stay out of your feed. Unhide to bring one back; reports
+            recorded on this device: {forum.reports.length}.
+          </Text>
+          {hiddenPosts.map((post) => (
+            <Card key={post.id} style={styles.contributorCard}>
+              <Text style={styles.contributorName}>{post.title}</Text>
+              <Text style={styles.contributorSub}>
+                {forum.isReported(post.id) ? 'Reported · hidden' : 'Hidden by you'}
+              </Text>
+              <View style={styles.hiddenActions}>
+                <TouchableOpacity onPress={() => forum.unhidePost(post.id)}>
+                  <Text style={styles.repliesButtonText}>Unhide</Text>
+                </TouchableOpacity>
+                <TouchableOpacity onPress={() => forum.deleteUserPost(post.id)}>
+                  <Text style={styles.deleteButtonText}>Delete</Text>
+                </TouchableOpacity>
+              </View>
+            </Card>
+          ))}
+        </>
+      ) : null}
     </ScreenShell>
   );
 }
@@ -293,6 +456,32 @@ const styles = StyleSheet.create({
     color: COLORS.text,
     fontSize: FONT_SIZE.sm,
     lineHeight: 20,
+  },
+  localNoteAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 20,
+    textAlign: 'right',
+    marginTop: 4,
+  },
+  contributorCard: {
+    marginBottom: SPACING.sm,
+  },
+  contributorName: {
+    color: COLORS.text,
+    fontSize: FONT_SIZE.md,
+    fontWeight: '700',
+  },
+  contributorSub: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    marginTop: 2,
+  },
+  sectionNote: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 20,
+    marginBottom: SPACING.sm,
   },
   composerCard: {
     marginBottom: SPACING.sm,
@@ -315,6 +504,12 @@ const styles = StyleSheet.create({
   },
   composerPostButton: {
     flex: 1,
+  },
+  charCount: {
+    color: COLORS.mutedDark,
+    fontSize: FONT_SIZE.xs,
+    textAlign: 'right',
+    marginTop: 2,
   },
   errorText: {
     color: COLORS.danger,
@@ -401,7 +596,7 @@ const styles = StyleSheet.create({
   likeButton: {
     borderWidth: 1,
     borderColor: COLORS.border,
-    borderRadius: 999,
+    borderRadius: RADIUS.pill,
     paddingHorizontal: SPACING.md,
     paddingVertical: 6,
     backgroundColor: COLORS.surface,
@@ -427,6 +622,11 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     fontWeight: '700',
   },
+  reportButtonText: {
+    color: COLORS.warning,
+    fontSize: FONT_SIZE.sm,
+    fontWeight: '700',
+  },
   deleteButton: {
     paddingHorizontal: SPACING.sm,
     paddingVertical: 6,
@@ -436,6 +636,30 @@ const styles = StyleSheet.create({
     color: COLORS.danger,
     fontSize: FONT_SIZE.sm,
     fontWeight: '700',
+  },
+  reportSection: {
+    marginTop: SPACING.md,
+    paddingTop: SPACING.md,
+    borderTopWidth: 1,
+    borderTopColor: COLORS.borderSoft,
+  },
+  reportTitle: {
+    color: COLORS.text,
+    fontSize: FONT_SIZE.md,
+    fontWeight: '700',
+  },
+  reportNote: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 20,
+    marginTop: 4,
+  },
+  reportNoteAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 20,
+    textAlign: 'right',
+    marginTop: 4,
   },
   repliesSection: {
     marginTop: SPACING.md,
@@ -450,9 +674,14 @@ const styles = StyleSheet.create({
   },
   replyCard: {
     backgroundColor: COLORS.surface2,
-    borderRadius: 12,
+    borderRadius: RADIUS.md,
     padding: SPACING.md,
     marginBottom: SPACING.sm,
+  },
+  replyHeader: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
   },
   replyAuthor: {
     color: COLORS.cyan,
@@ -468,133 +697,12 @@ const styles = StyleSheet.create({
   replyPostButton: {
     marginTop: SPACING.sm,
   },
+  hiddenActions: {
+    flexDirection: 'row',
+    gap: SPACING.lg,
+    marginTop: SPACING.sm,
+  },
 });
-
-// ---------------------------------------------------------------------------
-// Design view (design_24). Real posts only: the app's demo posts carry a
-// "Sample" pill, your own posts do not. Counts are real (posts, authors,
-// replies). The mockup's invented 842 posts / 1.2K members / view counts and
-// photos are not shown. Any row, or Create Post, opens the full forum
-// (ForumDetail) where replying and posting work.
-// ---------------------------------------------------------------------------
-import DesignCanvas, { Box, DText, Hit, useDesign } from '../components/DesignCanvas';
-import DesignShell from '../components/DesignShell';
-import { DesignList, DesignRow } from '../components/DesignList';
-
-const K = 1.0554;
-const kx = (n: number) => n * K;
-const CYN = '#19E6F4';
-const SHELL_24 = {
-  items: [200, 247, 294, 340, 386, 436, 487, 539, 593, 642, 691, 743, 793, 846, 903].map((y, i) => ({
-    y: Math.round(y * K),
-    ...([{ tab: 'Home' }, { tab: 'Learn' }, { stack: 'Specialties' }, { tab: 'Quizzes' }, { stack: 'ClinicalCases' },
-      { stack: 'SimulationLab' }, { stack: 'Store' }, { stack: 'Forum' }, { stack: 'DoctorChannels' }, { stack: 'Challenges' },
-      { stack: 'Community' }, { stack: 'Library' }, { stack: 'Messages' }, { stack: 'Notifications' }, { stack: 'Settings' }][i] as object),
-  })),
-  tabs: [
-    { x: 265, tab: 'Home', label: 'Home' }, { x: 369, tab: 'Learn', label: 'Learn' }, { x: 477, stack: 'Store', label: 'Store' },
-    { x: 584, stack: 'Forum', label: 'Forum' }, { x: 691, tab: 'More', label: 'More' },
-  ].map((t) => ({ ...t, x: Math.round(t.x * K) })),
-  sidebarW: 216, itemH: 50, badgeX: Math.round(179 * K), badgeYs: [Math.round(793 * K), Math.round(846 * K)], badgeR: 13,
-  user: { nameX: 84, nameY: 1160, roleY: 1178, avatarX: 36, avatarY: 1163, w: 110, cardY: 1136, cardH: 56, size: 12 },
-  logoutY: 1232, tabY: 1530, tabH: 70, current: 'Forum',
-};
-const ROW_CY = [480, 598, 704, 810, 917, 1024, 1131, 1236, 1331];
-const KINDS = [
-  { x: 222, w: 106, k: '' }, { x: 334, w: 88, k: 'question' }, { x: 428, w: 98, k: 'discussion' },
-  { x: 532, w: 94, k: 'tip' }, { x: 632, w: 110, k: 'announcement' },
-];
-
-function ForumScreenDesign({ navigation }: ForumScreenProps) {
-  const [detail, setDetail] = useState(false);
-  const [query, setQuery] = useState('');
-  const [kind, setKind] = useState('');
-  const forum = useForum();
-  const all = useMemo(() => [...forum.userPosts, ...FORUM_POSTS], [forum.userPosts]);
-  const rows = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    return all.filter((p) => (!kind || p.tags.some((t) => t.toLowerCase().startsWith(kind))) &&
-      (!q || p.title.toLowerCase().includes(q) || p.body.toLowerCase().includes(q) || p.author.toLowerCase().includes(q)));
-  }, [all, query, kind]);
-  if (detail) {
-    return (
-      <View style={{ flex: 1, backgroundColor: COLORS.background }}>
-        <TouchableOpacity onPress={() => setDetail(false)} accessibilityLabel="Back to Forum" style={{ padding: SPACING.md }}>
-          <Text style={{ color: COLORS.cyan, fontSize: FONT_SIZE.md }}>‹ Forum</Text>
-        </TouchableOpacity>
-        <ForumDetail navigation={navigation} />
-      </View>
-    );
-  }
-  const authors = new Set(all.map((p) => p.author)).size;
-  const replies = all.reduce((s, p) => s + forum.replyCountFor(p), 0);
-  return (
-    <DesignCanvas bg={require('../../assets/design/bg-forum.jpg')} designW={800} designH={1600}>
-      <Body navigation={navigation} rows={rows} stats={[all.length, authors, replies]} kind={kind} setKind={setKind}
-        query={query} setQuery={setQuery} open={() => setDetail(true)} isUser={forum.isUserPost} replyCountFor={forum.replyCountFor} />
-    </DesignCanvas>
-  );
-}
-
-function Body({ navigation, rows, stats, kind, setKind, query, setQuery, open, isUser, replyCountFor }: {
-  navigation?: AppNavigation; rows: ForumPost[]; stats: number[]; kind: string; setKind: (k: string) => void;
-  query: string; setQuery: (q: string) => void; open: () => void; isUser: (id: string) => boolean; replyCountFor: (p: ForumPost) => number;
-}) {
-  const { u } = useDesign();
-  return (
-    <>
-      <DesignShell navigation={navigation as never} cfg={SHELL_24 as never} />
-      <Hit x={kx(212)} y={kx(22)} w={kx(40)} h={kx(40)} onPress={() => navigation?.goBack()} label="Back" />
-      {[[283, 'Total Posts'], [416, 'Authors'], [534, 'Replies']].map(([x, l], i) => (
-        <React.Fragment key={String(l)}>
-          <DText x={kx(Number(x))} y={kx(246)} w={kx(70)} size={kx(20)} weight="600">{String(stats[i])}</DText>
-          <DText x={kx(Number(x))} y={kx(268)} w={kx(80)} size={kx(11)} color="#D7E8F7">{String(l)}</DText>
-        </React.Fragment>
-      ))}
-      {KINDS.map((c) => (
-        <React.Fragment key={c.k || 'all'}>
-          {kind === c.k && c.k ? <Box x={kx(c.x)} y={kx(312)} w={kx(c.w)} h={kx(46)} style={{ borderRadius: u(14), borderWidth: 2, borderColor: CYN }} /> : null}
-          <Hit x={kx(c.x)} y={kx(312)} w={kx(c.w)} h={kx(46)} onPress={() => setKind(c.k)} label={`Filter ${c.k || 'all'}`} />
-        </React.Fragment>
-      ))}
-      <Box x={kx(262)} y={kx(372)} w={kx(420)} h={kx(34)}>
-        <TextInput value={query} onChangeText={setQuery} placeholder="Search forum..." placeholderTextColor="#7F9BB8"
-          accessibilityLabel="Search forum" style={{ flex: 1, color: '#fff', fontSize: u(kx(13)) }} />
-      </Box>
-      <Hit x={kx(612)} y={kx(1388)} w={kx(120)} h={kx(40)} onPress={open} label="Create Post" />
-      {rows.length === 0 ? <DText x={kx(300)} y={kx(560)} w={kx(380)} size={kx(15)} color="#BBD3EA">No posts match.</DText> : null}
-      <DesignList x={kx(221)} y={kx(417)} w={kx(522)} h={kx(960)}>
-        {rows.map((p) => {
-          const sample = !isUser(p.id);
-          const ini = p.author.split(/\s+/).map((w) => w[0]).join('').slice(0, 2).toUpperCase();
-          const body = p.body.length > 100 ? `${p.body.slice(0, 99)}…` : p.body;
-          return (
-            <DesignRow key={p.id} w={kx(522)} h={kx(104)} gap={kx(3)}>
-              <Box x={kx(14)} y={kx(26)} w={kx(52)} h={kx(52)} style={{ borderRadius: 999, borderWidth: 2, borderColor: CYN, backgroundColor: '#0B3556', alignItems: 'center', justifyContent: 'center' }}>
-                <Text style={{ color: '#fff', fontSize: u(kx(15)), fontWeight: '700' }}>{ini}</Text>
-              </Box>
-              <DText x={kx(82)} y={kx(11)} w={kx(300)} size={kx(13.5)} weight="700">{p.title.length > 33 ? `${p.title.slice(0, 32)}…` : p.title}</DText>
-              <DText x={kx(82)} y={kx(33)} w={kx(318)} size={kx(11)} lh={kx(14)} color="#D7E8F7">{body}</DText>
-              <DText x={kx(82)} y={kx(80)} w={kx(240)} size={kx(10.5)} color="#9FB4CC">{`${p.author} · ${p.timeAgo}`}</DText>
-              {sample ? (
-                <Box x={kx(250)} y={kx(79)} w={kx(52)} h={kx(16)} style={{ borderRadius: 8, borderWidth: 1, borderColor: 'rgba(255,200,80,0.8)', alignItems: 'center', justifyContent: 'center' }}>
-                  <Text style={{ color: '#FFD27A', fontSize: u(kx(9)) }}>Sample</Text>
-                </Box>
-              ) : null}
-              <Box x={kx(396)} y={kx(10)} w={kx(112)} h={kx(22)} style={{ borderRadius: 11, borderWidth: 1, borderColor: 'rgba(80,170,255,0.7)', backgroundColor: 'rgba(30,110,200,0.35)', alignItems: 'center', justifyContent: 'center' }}>
-                <Text style={{ color: '#EAF4FF', fontSize: u(kx(10)) }}>{(p.tags[0] ?? 'General').slice(0, 18)}</Text>
-              </Box>
-              <DText x={kx(396)} y={kx(80)} w={kx(112)} size={kx(11)} align="right" color="#EAF4FF">{`💬 ${replyCountFor(p)}  ♥ ${p.likes}`}</DText>
-              <Box x={kx(486)} y={kx(40)} w={kx(20)} h={kx(26)}><Text style={{ color: '#EAF4FF', fontSize: u(kx(20)) }}>›</Text></Box>
-              <Hit x={0} y={0} w={kx(522)} h={kx(104)} onPress={open} label={`Post ${p.title}`} />
-            </DesignRow>
-          );
-        })}
-      </DesignList>
-    </>
-  );
-}
-
 
 export default function ForumScreen({ navigation }: ForumScreenProps) {
   return (

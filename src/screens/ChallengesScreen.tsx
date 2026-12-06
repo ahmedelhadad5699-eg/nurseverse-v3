@@ -14,10 +14,12 @@
 // rows are the real quiz sets with the learner's own best scores,
 // the streak is computed from real activityDays, badges are earned
 // only from real completions, and the history lists stored
-// completions. Sections the device has no real data for — other
-// students' counts (124 Students…), peer-vs-peer matches, and a
-// leaderboard of named students with points — are shown as honest
-// empty states instead of invented names, levels and points. No
+// completions. Phase 3 adds University Competitions (goal 6) via
+// src/competitions/CompetitionPanel: create/join a team by code,
+// timed rounds from the real diagnostic bank, and a leaderboard of
+// recorded on-device results only. Sections the device has no real
+// data for — other students' counts (124 Students…) and 1-vs-1
+// peer matches — remain honest empty states. No
 // "Ends in N days" deadlines are shown: no deadline exists in the
 // sources. The daily challenge and streak target (7 days) come from
 // src/agents/challengeAgent.ts.
@@ -46,6 +48,8 @@ import {
 import type { ChallengeCompletion, ChallengeStore } from '../agents/challengeAgent';
 import { dayString } from '../agents/studyCoach';
 import { useProgressOptional } from '../state/ProgressContext';
+import CompetitionPanel from '../competitions/CompetitionPanel';
+import { isFeatureEnabled } from '../config/featureFlags';
 
 type Nav = {
   goBack?: () => void;
@@ -219,6 +223,8 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
         ))}
       </View>
 
+      {isFeatureEnabled('competitions') ? <CompetitionPanel /> : null}
+
       <SectionHeader title="Today's Daily Challenge" />
       <Card style={styles.dailyCard}>
         <View style={styles.dailyRow}>
@@ -282,8 +288,16 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
       <SectionHeader title="Featured Challenges" actionLabel="View All" onAction={() => setFilter('All')} />
       {showPeerEmpty ? (
         <EmptyState
-          title="No team challenges on this device"
-          message="Team and student-vs-student challenges need other students. This app stores only your own progress, so there are no teams or opponents to show yet."
+          title={
+            filter === 'Team'
+              ? 'Team play lives in University Competitions above'
+              : 'No student-vs-student matches yet'
+          }
+          message={
+            filter === 'Team'
+              ? 'Create or join a university team with a team code in the University Competitions section above, then play a timed round for your team.'
+              : 'Head-to-head matches need another student online at the same time. Team rounds against the clock are available above; 1-vs-1 is not built yet.'
+          }
           actionLabel="Show all challenges"
           onAction={() => setFilter('All')}
         />
@@ -344,18 +358,19 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
       <Card style={styles.vsCard}>
         <Text style={styles.vsTitle}>Face Your Peers</Text>
         <Text style={styles.vsText}>
-          Challenge other students, test your skills, climb the ranks and become the top nurse!
+          Compete as a university team: timed rounds from the real question bank, scored on this
+          device, ranked only from recorded results.
         </Text>
-        <Text style={styles.vsTextAr}>تحدَّ زملاءك، واختبر مهاراتك، وتقدّم في الترتيب لتصبح أفضل ممرض!</Text>
+        <Text style={styles.vsTextAr}>نافس كفريق جامعة: جولات مؤقتة من بنك الأسئلة الحقيقي، وتسجيل نقاط على هذا الجهاز، وترتيب من النتائج المسجلة فقط.</Text>
         <TouchableOpacity
           style={[sharedStyles.primaryButton, styles.vsButton]}
-          onPress={() => navigation?.navigate?.('QuizRunner', { setId: daily.quizSetId })}
+          onPress={() => setFilter('Team')}
         >
-          <Text style={sharedStyles.primaryButtonText}>Create Challenge →</Text>
+          <Text style={sharedStyles.primaryButtonText}>Open University Competitions ↑</Text>
         </TouchableOpacity>
         <EmptyState
-          title="No opponents on this device yet"
-          message="Student-vs-student matches need other students. Until classmates join, your challenge is a solo run of today's daily quiz."
+          title="No 1-vs-1 opponents yet"
+          message="Head-to-head student-vs-student matches need another student online at the same time and are not built yet. Team rounds above are real today."
         />
       </Card>
 
@@ -371,9 +386,8 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
         </Text>
         <Text style={styles.rankRow}>★ Challenges completed: {state.totalCompletions}</Text>
         <Text style={styles.rankNote}>
-          No other students are on this device, so there is no leaderboard of named students or
-          points to show — the reference's ranked list (Nour Mohamed, Omar Ali…) is demo data and
-          is not copied.
+          This is your solo standing. The University Competitions leaderboard above ranks only
+          teams with rounds recorded on this device — no demo names or points are copied.
         </Text>
       </Card>
 

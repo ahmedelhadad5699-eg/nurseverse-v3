@@ -23,8 +23,15 @@ export const FEATURE_FLAGS = {
   skillGalaxy: true,
   /** Body-map explorer (goal 1). */
   bodyMapExplorer: true,
-  /** University-team competitions (goal 6). */
-  competitions: false,
+  /**
+   * University-team competitions (goal 6). ON since Phase 3: create/join
+   * a team by code, timed rounds from the real diagnostic bank, scoring
+   * and a leaderboard of recorded on-device results all work end-to-end
+   * locally (src/competitions/). Cross-device scores still need the
+   * backend migration db/schema-v5.4-community-competitions.sql, and
+   * the UI says so — no rival teams or scores are invented.
+   */
+  competitions: true,
   /** Accredited CPD/CME hours (goal 8) — needs licensed partner. */
   cpdCme: false,
   /** International jobs board (goal 14) — needs licensed partners. */

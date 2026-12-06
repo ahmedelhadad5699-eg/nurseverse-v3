@@ -5,10 +5,12 @@ describe('feature flags', () => {
     expect(isFeatureEnabled('nclexDiagnostic')).toBe(true);
     expect(isFeatureEnabled('skillGalaxy')).toBe(true);
     expect(isFeatureEnabled('bodyMapExplorer')).toBe(true);
+    // Phase 3: competitions are real end-to-end locally (team codes,
+    // timed rounds, recorded-score leaderboard).
+    expect(isFeatureEnabled('competitions')).toBe(true);
   });
 
   it('keeps unbuilt/regulated modules off until they are real', () => {
-    expect(isFeatureEnabled('competitions')).toBe(false);
     expect(isFeatureEnabled('cpdCme')).toBe(false);
     expect(isFeatureEnabled('jobsBoard')).toBe(false);
     expect(isFeatureEnabled('premiumCheckout')).toBe(false);

@@ -149,8 +149,8 @@ GUI ambition §13; team and review gates: `DEVELOPERS.md`. A goal is
 | 2 | Main platform for all nurses worldwide | Outcome | Result of the rest, not a feature |
 | 3 | Nurse supplies + company partnerships | Next | Store shell exists locally; real commerce not started |
 | 4 | Sell courses worldwide | Now | Curriculum built (18/718); selling needs real payment (12) |
-| 5 | Strongest nursing community | Next | Forum/community screens exist; multi-user needs backend |
-| 6 | Global university-team competitions | Next | Not started; `competitions` flag off |
+| 5 | Strongest nursing community | Next | Phase 3: real local community (specialty groups, posts/replies/likes, moderation); multi-user sync needs v5.4 migration applied |
+| 6 | Global university-team competitions | Next | Phase 3: real local team competitions (timed rounds, real leaderboards), flag ON; cross-device needs v5.4 migration |
 | 7 | Prepare nurses for global markets; profit from employing them | Now | Front door: free NCLEX diagnostic + waitlist (Phase 1) |
 | 8 | Accredited CPD/CME hours | Next | Needs licensed partner; flag off |
 | 9 | B2B sponsorships/ads | Later | Not started |
@@ -175,9 +175,14 @@ Build order: **now** 1/4/7/12 · **next** 5/6/3/8 · **later**
   quality pass level by level (stages C–G) with clinician-review queue;
   account/backend end-to-end verification; owner-console acceptance;
   measured bundle/performance work.
-- **Phase 3 — Community & competitions (5, 6):** real multi-user
-  community with moderation; university teams, seasons, leaderboards
-  from real scores.
+- **Phase 3 — Community & competitions (5, 6) (2026-12-06):** real
+  local community with specialty groups and moderation; university
+  team competitions with timed rounds and leaderboards from real
+  scores; Arabic options completed for levels 7–10 (all 18 levels
+  now covered); Level 3 deepened to pilot parity; store/premium
+  honesty pass. Multi-user sync gated on Ahmed applying
+  `db/schema-v5.4-community-competitions.sql`. See
+  `docs/REVIEW-PHASE3-2026-12-06.md`.
 - **Phase 4 — Commerce & credentials (3, 4, 8, 12):** premium
   subscription with real payment; course sales; supplies store with
   real inventory/fulfilment/partnerships; CPD/CME via licensed partner.

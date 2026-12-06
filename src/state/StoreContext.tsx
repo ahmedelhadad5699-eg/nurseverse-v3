@@ -3,7 +3,12 @@
  *
  * The store is NOT a shop: no payment is ever processed, nothing is
  * shipped, and no order leaves the device. "Checkout" only saves the
- * cart items into the on-device library for study reference.
+ * cart items into the on-device library for study reference. Catalog
+ * prices are reference/example prices from the design reference, not
+ * offers for sale; ratings/review counts in the catalog data are demo
+ * values and are not displayed. Premium checkout (goal 12) stays OFF
+ * in featureFlags until a real payment provider exists — no copy may
+ * promise a subscription that cannot be bought.
  * State is persisted to AsyncStorage, following the ProgressContext
  * pattern (try/catch, load-then-save with a hasLoadedRef guard).
  */
@@ -35,6 +40,16 @@ export interface Receipt {
 }
 
 export const STORE_STORAGE_KEY = '@nurseverse/store/v1';
+
+/** Sanity cap so a stuck stepper cannot create absurd local quantities. */
+export const MAX_CART_QTY = 99;
+
+const KNOWN_PRODUCT_IDS = new Set(STORE_PRODUCTS.map((p) => p.id));
+
+/** Pure helper: only catalog products can enter cart/wishlist/library. */
+export function isKnownProduct(productId: string): boolean {
+  return KNOWN_PRODUCT_IDS.has(productId);
+}
 
 /** Pure helper: cart total using the sale price only (originalPrice ignored). */
 export function cartTotal(cart: Cart, products: StoreProduct[]): number {
@@ -123,7 +138,7 @@ function parsePersisted(raw: string | null): PersistedStore | null {
     if (p.cart && typeof p.cart === 'object') {
       for (const [id, qty] of Object.entries(p.cart)) {
         const q = Math.floor(Number(qty));
-        if (typeof id === 'string' && Number.isFinite(q) && q > 0) cart[id] = q;
+        if (isKnownProduct(id) && Number.isFinite(q) && q > 0) cart[id] = Math.min(MAX_CART_QTY, q);
       }
     }
     return {
@@ -183,8 +198,11 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   }, [cart, library, wishlist]);
 
   const addToCart = useCallback((productId: string) => {
-    if (!productId) return;
-    setCart((prev) => ({ ...prev, [productId]: (prev[productId] ?? 0) + 1 }));
+    if (!isKnownProduct(productId)) return;
+    setCart((prev) => ({
+      ...prev,
+      [productId]: Math.min(MAX_CART_QTY, (prev[productId] ?? 0) + 1),
+    }));
   }, []);
 
   const removeFromCart = useCallback((productId: string) => {
@@ -197,8 +215,8 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   const setQuantity = useCallback((productId: string, qty: number) => {
-    if (!productId) return;
-    const q = Math.floor(qty);
+    if (!isKnownProduct(productId)) return;
+    const q = Math.min(MAX_CART_QTY, Math.floor(qty));
     setCart((prev) => {
       if (q <= 0) {
         if (!(productId in prev)) return prev;
@@ -233,7 +251,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   const toggleWishlist = useCallback((productId: string) => {
-    if (!productId) return;
+    if (!isKnownProduct(productId)) return;
     setWishlist((prev) => toggleWishlistId(prev, productId));
   }, []);
 
