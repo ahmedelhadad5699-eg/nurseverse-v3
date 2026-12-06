@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { Screen, CTA, Mascot, Hero, Glass, Confetti, UI } from '../ui/kit2';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
@@ -37,6 +37,7 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
   // The questions for this set live in a lazily loaded content chunk.
   const [quiz, setQuiz] = useState<QuizSet | undefined>(undefined);
   const [quizLoading, setQuizLoading] = useState(Boolean(setId));
+  const [retryNonce, setRetryNonce] = useState(0);
   useEffect(() => {
     let alive = true;
     if (!setId) {
@@ -58,7 +59,7 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
     return () => {
       alive = false;
     };
-  }, [setId]);
+  }, [setId, retryNonce]);
   const { quizAttempts, recordQuizAttempt, completedLessonIds } = useProgress();
 
   const [index, setIndex] = useState(0);
@@ -109,10 +110,10 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
     return (
       <ScreenShell title="Quiz" showBack onBack={() => navigation?.goBack()}>
         <EmptyState
-          title="Quiz not found"
-          message="This quiz set is not available. Go back and pick another quiz."
-          actionLabel="Back to quizzes"
-          onAction={() => navigation?.goBack()}
+          title="Quiz not available yet"
+          message="This quiz could not be loaded. If you are offline, reconnect once — or download all lessons for offline use in Settings — then try again."
+          actionLabel="Try again"
+          onAction={() => setRetryNonce((n) => n + 1)}
         />
       </ScreenShell>
     );

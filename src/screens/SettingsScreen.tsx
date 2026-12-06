@@ -14,7 +14,9 @@ import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
 import Card from '../components/Card';
 import { initials, useProfileOptional } from '../state/ProfileContext';
 import { loadValidStudentSession, signOutEverywhere } from '../student/account';
-import { changeMyPassword } from '../student/remote';
+import { changeMyPassword, deleteMyAccount } from '../student/remote';
+import { collectLocalDataExport, deliverLocalDataExport } from '../state/localData';
+import { downloadContentForOffline, offlineDownloadSupported } from '../offline/contentCache';
 import { useProgressOptional } from '../state/ProgressContext';
 import {
   APP_VERSION,
@@ -67,6 +69,13 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
 
   const [confirmReset, setConfirmReset] = useState(false);
   const [resetDone, setResetDone] = useState(false);
+  const [exportMessage, setExportMessage] = useState<string | null>(null);
+  const [deleteText, setDeleteText] = useState('');
+  const [deleteMessage, setDeleteMessage] = useState<string | null>(null);
+  const [deleteError, setDeleteError] = useState<string | null>(null);
+  const [deleteBusy, setDeleteBusy] = useState(false);
+  const [offlineBusy, setOfflineBusy] = useState(false);
+  const [offlineMessage, setOfflineMessage] = useState<string | null>(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -155,6 +164,79 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
     setTimeText(defaults.reminderTime);
     setConfirmReset(false);
     setResetDone(true);
+  };
+
+  const handleExport = async () => {
+    setExportMessage(null);
+    try {
+      const doc = await collectLocalDataExport();
+      const how = await deliverLocalDataExport(doc);
+      setExportMessage(
+        how === 'download'
+          ? 'Your data export was downloaded as a JSON file. Tokens and password/PIN hashes are redacted.'
+          : 'Your data export was prepared for sharing. Tokens and password/PIN hashes are redacted.',
+      );
+    } catch {
+      setExportMessage('Export failed on this device. Your data was not changed.');
+    }
+  };
+
+  const handleDeleteAccount = async () => {
+    setDeleteError(null);
+    setDeleteMessage(null);
+    if (deleteText.trim().toUpperCase() !== 'DELETE') {
+      setDeleteError('Type DELETE to confirm server account deletion.');
+      return;
+    }
+    const session = await loadValidStudentSession();
+    if (!session) {
+      setDeleteError(
+        'No server session on this device, so the server account was NOT deleted. Sign in first, then retry — or use Reset below to erase only this device.',
+      );
+      return;
+    }
+    setDeleteBusy(true);
+    try {
+      const result = await deleteMyAccount(session);
+      if (!result.ok) {
+        setDeleteError(result.reason);
+        return;
+      }
+      await resetAllLocalData();
+      resetProgress();
+      clearProfile();
+      setDeleteText('');
+      setDeleteMessage('Server account deleted and this device erased.');
+      navigation?.navigate('Welcome');
+    } finally {
+      setDeleteBusy(false);
+    }
+  };
+
+  const handleOfflineDownload = async () => {
+    if (!offlineDownloadSupported()) {
+      setOfflineMessage(
+        'In the installed app the curriculum is bundled on-device. In the web version, open the installed PWA once online, then use this download.',
+      );
+      return;
+    }
+    setOfflineBusy(true);
+    setOfflineMessage('Downloading lesson packs…');
+    try {
+      const result = await downloadContentForOffline({
+        onProgress: (done, total) =>
+          setOfflineMessage(`Downloading lesson packs… ${done} of ${total}`),
+      });
+      setOfflineMessage(
+        result.failed.length === 0
+          ? `All ${result.downloaded} lesson packs are now cached on this device for offline use.`
+          : `${result.downloaded} of ${result.downloaded + result.failed.length} lesson packs cached. Failed packs: ${result.failed.join(', ')}. Reconnect and try again.`,
+      );
+    } catch {
+      setOfflineMessage('Offline download failed. Reconnect and try again.');
+    } finally {
+      setOfflineBusy(false);
+    }
   };
 
   const settingRow = (
@@ -369,11 +451,9 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         {expanded === 'data' ? (
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
-              Profile details and store library stay on this device. When signed in, progress,
-              competency records, forum posts and competition scores sync to your server account
-              once their backend tables are switched on; until then they stay on this device.
-              Use “Reset all local data” below to erase device data and sign out everywhere on
-              this device.
+              Export, erase and account deletion are in “Your Data & Privacy” below. The export
+              lists every on-device record, marks what syncs vs what stays local-only, and
+              redacts session tokens and password/PIN hashes.
             </Text>
           </View>
         ) : null}
@@ -429,16 +509,56 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         {settingRow(
           'offline',
           'Offline Content',
-          'All lessons and decks are already on-device',
+          'Download lesson packs for offline use',
           <Text style={styles.valueBadge}>Offline</Text>,
           () => toggleExpanded('offline'),
         )}
         {expanded === 'offline' ? (
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
-              Nothing needs downloading: lessons, quizzes, flashcards and the diseases library
-              are bundled in the app and work offline.
+              In the installed app the curriculum is bundled. In the web version, lesson packs
+              are cached after you open them — or download all 19 packs now (about 18 MB) so
+              every lesson and quiz opens offline. Progress always saves on this device.
             </Text>
+            <TouchableOpacity
+              style={[sharedStyles.primaryButton, styles.inlineButton]}
+              onPress={() => void handleOfflineDownload()}
+              disabled={offlineBusy}
+              accessibilityLabel="Download all lessons for offline use"
+            >
+              <Text style={sharedStyles.primaryButtonText}>
+                {offlineBusy ? 'Downloading…' : 'Download lessons for offline'}
+              </Text>
+            </TouchableOpacity>
+            {offlineMessage ? <Text style={styles.success}>{offlineMessage}</Text> : null}
+            <TouchableOpacity
+              style={[sharedStyles.outlineButton, styles.inlineButton]}
+              onPress={() => {
+                const install = (
+                  globalThis as {
+                    nurseverseInstall?: () => Promise<string>;
+                  }
+                ).nurseverseInstall;
+                if (!install) {
+                  setOfflineMessage(
+                    'Install is available from your browser menu (Add to Home Screen) in the web version.',
+                  );
+                  return;
+                }
+                void install().then((outcome) =>
+                  setOfflineMessage(
+                    outcome === 'accepted'
+                      ? 'NurseVerse is installing on this device.'
+                      : outcome === 'dismissed'
+                        ? 'Install dismissed. You can install later from the browser menu.'
+                        : 'Install prompt is not available right now — use Add to Home Screen in your browser menu.',
+                  ),
+                );
+              }}
+              accessibilityLabel="Install NurseVerse on this device"
+            >
+              <Text style={sharedStyles.outlineButtonText}>Install app on this device</Text>
+            </TouchableOpacity>
           </View>
         ) : null}
         {settingRow(
@@ -451,9 +571,11 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         {expanded === 'reset' ? (
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
-              This erases EVERYTHING stored on this device — profile, progress, store library,
-              forum posts, settings and server sessions. It does not delete your server account
-              or its synced records. It cannot be undone.
+              This erases EVERYTHING stored on this device — profile, progress, evidence,
+              settings, store data and order draft, community activity, competitions,
+              challenges, CPD log, notes, diagnostic and study plan, partner interest,
+              authoring drafts, owner protection and server sessions. It does not delete your
+              server account or its synced records. It cannot be undone.
             </Text>
             {confirmReset ? (
               <>
@@ -487,6 +609,90 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         ) : null}
       </Card>
 
+      {/* Your Data & Privacy */}
+      <Text style={styles.sectionTitle}>Your Data &amp; Privacy</Text>
+      <Card style={styles.groupCard}>
+        {settingRow(
+          'export-data',
+          'Export my data',
+          'Download your on-device data as JSON',
+          undefined,
+          () => toggleExpanded('export-data'),
+        )}
+        {expanded === 'export-data' ? (
+          <View style={styles.expanded}>
+            <Text style={styles.expandedText}>
+              The export lists every record stored on this device, marks what syncs to your
+              account vs what stays local-only, and redacts session tokens and password/PIN
+              hashes.
+            </Text>
+            <TouchableOpacity
+              style={[sharedStyles.primaryButton, styles.inlineButton]}
+              onPress={() => void handleExport()}
+              accessibilityLabel="Export my data as a JSON file"
+            >
+              <Text style={sharedStyles.primaryButtonText}>Export my data</Text>
+            </TouchableOpacity>
+            {exportMessage ? <Text style={styles.success}>{exportMessage}</Text> : null}
+          </View>
+        ) : null}
+        {settingRow(
+          'delete-account',
+          'Delete account',
+          'Delete the server account and synced records',
+          <Text style={styles.resetChevron}>›</Text>,
+          () => toggleExpanded('delete-account'),
+        )}
+        {expanded === 'delete-account' ? (
+          <View style={styles.expanded}>
+            <Text style={styles.expandedText}>
+              This asks the server to delete your account and its synced profile, progress,
+              competency records, certificates, community and competition rows, then erases
+              this device. If server deletion is not switched on yet, or the account holds
+              reviewer/instructor records, the app will say so and nothing will be deleted.
+              Export your data first if you want a copy.
+            </Text>
+            <Text style={styles.label}>Type DELETE to confirm</Text>
+            <TextInput
+              style={sharedStyles.input}
+              value={deleteText}
+              onChangeText={setDeleteText}
+              placeholder="DELETE"
+              placeholderTextColor={COLORS.mutedDark}
+              autoCapitalize="characters"
+              autoCorrect={false}
+              accessibilityLabel="Type DELETE to confirm account deletion"
+            />
+            {deleteError ? <Text style={styles.error}>{deleteError}</Text> : null}
+            {deleteMessage ? <Text style={styles.success}>{deleteMessage}</Text> : null}
+            <TouchableOpacity
+              style={[sharedStyles.primaryButton, styles.deleteButton]}
+              onPress={() => void handleDeleteAccount()}
+              disabled={deleteBusy}
+              accessibilityLabel="Delete my server account permanently"
+            >
+              <Text style={styles.deleteButtonText}>
+                {deleteBusy ? 'Deleting…' : 'Delete my account'}
+              </Text>
+            </TouchableOpacity>
+          </View>
+        ) : null}
+        {settingRow(
+          'privacy',
+          'Privacy Policy',
+          'What syncs, what stays on this device',
+          undefined,
+          () => navigation?.navigate('Legal', { doc: 'privacy' }),
+        )}
+        {settingRow(
+          'data-deletion',
+          'Data Deletion',
+          'Exactly what each erase/delete removes',
+          undefined,
+          () => navigation?.navigate('Legal', { doc: 'data-deletion' }),
+        )}
+      </Card>
+
       {/* Support & Help */}
       <Text style={styles.sectionTitle}>Support &amp; Help</Text>
       <Card style={styles.groupCard}>
@@ -514,20 +720,9 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
             </Text>
           </View>
         ) : null}
-        {settingRow('terms', 'Terms & Conditions', 'Read our terms and privacy policy', undefined, () =>
-          toggleExpanded('terms'),
+        {settingRow('terms', 'Terms & Conditions', 'Read our terms of use', undefined, () =>
+          navigation?.navigate('Legal', { doc: 'terms' }),
         )}
-        {expanded === 'terms' ? (
-          <View style={styles.expanded}>
-            <Text style={styles.expandedText}>
-              Your profile details and store library stay on this device. With an account, your
-              email, display name, competency record and synced progress are stored on the server
-              under row-level security; forum posts and competition scores sync the same way once
-              their backend tables are switched on. No ads, no payments. Resetting local data
-              erases this device and signs it out; it does not delete the account.
-            </Text>
-          </View>
-        ) : null}
         {settingRow('about', 'About NurseVerse', `Version ${APP_VERSION}`, undefined, () =>
           toggleExpanded('about'),
         )}
@@ -752,119 +947,6 @@ const styles = StyleSheet.create({
     marginTop: SPACING.lg,
   },
 });
-
-// ---------------------------------------------------------------------------
-// Design view (design_20): the owner's artwork with live text on top.
-// Rows open the working detail view above (PIN change, reminder, reset, info).
-// ---------------------------------------------------------------------------
-import DesignCanvas, { Box, DText, Hit, InitialsText } from '../components/DesignCanvas';
-import DesignShell from '../components/DesignShell';
-
-const SHELL_20 = {
-  items: [
-    { y: 176, tab: 'Home' }, { y: 219, tab: 'Learn' }, { y: 262, stack: 'Specialties' }, { y: 306, tab: 'Quizzes' },
-    { y: 349, stack: 'ClinicalCases' }, { y: 392, stack: 'SimulationLab' }, { y: 434, stack: 'Store' }, { y: 475, stack: 'Forum' },
-    { y: 522, stack: 'DoctorChannels' }, { y: 566, stack: 'Community' }, { y: 613, stack: 'Library' },
-    { y: 659, stack: 'Messages' }, { y: 706, stack: 'Notifications' }, { y: 757, stack: 'Settings' },
-  ],
-  tabs: [
-    { x: 243, tab: 'Home', label: 'Home' }, { x: 341, tab: 'Learn', label: 'Learn' }, { x: 435, stack: 'Store', label: 'Store' },
-    { x: 525, stack: 'Forum', label: 'Forum' }, { x: 627, stack: 'Community', label: 'Community' }, { x: 731, tab: 'More', label: 'More' },
-  ],
-  sidebarW: 184, itemH: 42, badgeX: 158, badgeYs: [659, 706], badgeR: 13,
-  user: { nameX: 74, nameY: 944, roleY: 962, avatarX: 42, avatarY: 957, w: 100, cardY: 930, cardH: 56, size: 11 },
-  logoutY: 1018, tabY: 1496, tabH: 70, current: 'Settings',
-};
-
-const CS = 1.0554;
-const v = (n: number) => n; // true design px (canvas coordScale 1)
-const CY = '#19E6F4';
-
-const ROWS: { y: number; title: string; sub: string; open: string }[] = [
-  { y: 266, title: 'Personal Information', sub: 'Name, email, phone, date of birth', open: 'Profile' },
-  { y: 330, title: 'Security & Privacy', sub: 'Change your account password (no 2FA yet)', open: 'detail' },
-  { y: 395, title: 'Account', sub: 'No payments; account syncs your record', open: 'detail' },
-  { y: 512, title: 'Notifications', sub: 'Manage your notification settings', open: 'detail' },
-  { y: 577, title: 'Appearance', sub: 'Dark mode (fixed), language, theme', open: 'detail' },
-  { y: 643, title: 'Language', sub: 'English with Arabic explanations', open: 'detail' },
-  { y: 707, title: 'Data & Storage', sub: 'All content is already on this device', open: 'detail' },
-  { y: 823, title: 'Study Reminder', sub: 'Set your daily review reminder time', open: 'detail' },
-  { y: 886, title: 'Learning Reminders', sub: 'Daily study reminders and notifications', open: 'toggle' },
-  { y: 951, title: 'Offline Downloads', sub: 'Nothing to download: content is on-device', open: 'detail' },
-  { y: 1016, title: 'Reset Progress', sub: 'Reset your learning progress', open: 'detail' },
-  { y: 1132, title: 'Help Center', sub: 'Find answers to common questions', open: 'detail' },
-  { y: 1193, title: 'Contact Us', sub: 'Self-service account help', open: 'detail' },
-  { y: 1256, title: 'Terms & Conditions', sub: 'Read our terms and privacy policy', open: 'detail' },
-  { y: 1318, title: 'About NurseVerse', sub: `Version ${APP_VERSION}`, open: 'detail' },
-  { y: 1397, title: 'Log Out', sub: 'Sign out from your account', open: 'logout' },
-];
-
-function SettingsScreenDesign({ navigation }: SettingsScreenProps) {
-  const [detail, setDetail] = useState(false);
-  const [settings, setSettings] = useState<AppSettings>({ ...DEFAULT_SETTINGS });
-  const loaded = useRef(false);
-  const { profile, signOut } = useProfileOptional();
-  useEffect(() => {
-    let c = false;
-    (async () => {
-      const l = await loadSettings();
-      if (!c) { setSettings(l); loaded.current = true; }
-    })();
-    return () => { c = true; };
-  }, []);
-  if (detail) {
-    return (
-      <View style={{ flex: 1, backgroundColor: COLORS.background }}>
-        <TouchableOpacity
-          onPress={() => setDetail(false)}
-          accessibilityLabel="Back to Settings"
-          style={{ padding: SPACING.md, flexDirection: 'row', alignItems: 'center' }}
-        >
-          <Text style={{ color: COLORS.cyan, fontSize: FONT_SIZE.md }}>‹ Settings</Text>
-        </TouchableOpacity>
-        <SettingsDetail navigation={navigation} />
-      </View>
-    );
-  }
-  const name = profile?.name ?? 'Guest';
-  const toggle = () => {
-    const next = { ...settings, dailyReminderEnabled: !settings.dailyReminderEnabled };
-    setSettings(next);
-    if (loaded.current) void saveSettings(next);
-  };
-  const act = (o: string) => {
-    if (o === 'detail') setDetail(true);
-    else if (o === 'toggle') toggle();
-    else if (o === 'logout') { signOut(); void signOutEverywhere(); navigation?.navigate('Welcome'); }
-    else navigation?.navigate(o as never);
-  };
-  const on = settings.dailyReminderEnabled;
-  return (
-    <DesignCanvas bg={require('../../assets/design/bg-settings.jpg')} designW={800} designH={1600}>
-      <DesignShell navigation={navigation as never} cfg={SHELL_20} />
-      {/* profile card */}
-      <Box x={v(214)} y={v(103)} w={v(76)} h={v(76)} style={{ borderRadius: 999, borderWidth: 2, borderColor: CY, backgroundColor: '#0B3556', alignItems: 'center', justifyContent: 'center' }}>
-        <InitialsText d={v(76)}>{initials(name)}</InitialsText>
-      </Box>
-      <DText x={v(320)} y={v(108)} w={v(300)} size={v(23)} weight="700">{name}</DText>
-      <DText x={v(320)} y={v(139)} w={v(300)} size={v(16)} color="#BBD3EA">{profile?.role ?? 'Local profile'}</DText>
-      <Hit x={v(634)} y={v(120)} w={v(132)} h={v(46)} onPress={() => navigation?.navigate('Profile')} label="Edit Profile" />
-      {ROWS.map((r) => (
-        <React.Fragment key={r.title}>
-          <DText x={v(283)} y={v(r.y - 10)} w={v(380)} size={v(15.5)} weight="600" color={r.title === 'Log Out' ? CY : '#FFFFFF'}>{r.title}</DText>
-          <DText x={v(283)} y={v(r.y + 12)} w={v(380)} size={v(13.5)} color="#B6D0EA">{r.sub}</DText>
-          <Hit x={v(214)} y={v(r.y - 30)} w={v(570)} h={v(58)} onPress={() => act(r.open)} label={r.title} />
-        </React.Fragment>
-      ))}
-      <DText x={v(630)} y={v(577)} w={v(100)} size={v(15)} color="#EAF4FF" align="right">Dark Mode</DText>
-      <DText x={v(630)} y={v(643)} w={v(92)} size={v(15)} color="#EAF4FF" align="right">English</DText>
-      <DText x={v(620)} y={v(823)} w={v(120)} size={v(15)} color="#EAF4FF" align="right">{settings.reminderTime}</DText>
-      <Box x={v(722)} y={v(884)} w={v(46)} h={v(26)} style={{ borderRadius: 999, backgroundColor: on ? '#12A8E8' : '#2B4560', justifyContent: 'center', paddingHorizontal: 2 }}>
-        <View style={{ width: 13, height: 13, borderRadius: 999, backgroundColor: '#fff', alignSelf: on ? 'flex-end' : 'flex-start' }} />
-      </Box>
-    </DesignCanvas>
-  );
-}
 
 
 export default function SettingsScreen({ navigation }: SettingsScreenProps) {

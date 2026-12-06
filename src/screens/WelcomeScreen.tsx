@@ -1,6 +1,6 @@
 import React from 'react';
 import { ScrollView, Text, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import type { AuthNavigation } from '../navigation/authRoutes';
 import { CTA, Logo, Mascot, Screen, UI } from '../ui/kit2';
 

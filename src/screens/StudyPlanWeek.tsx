@@ -1,6 +1,6 @@
 import React from 'react';
 import { Text, TouchableOpacity, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import DesignCanvas, { Box, DText, Hit, useDesign } from '../components/DesignCanvas';
 import DesignShell from '../components/DesignShell';
 import { useShellCounts } from '../state/useShellCounts';

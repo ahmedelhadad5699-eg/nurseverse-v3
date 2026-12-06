@@ -540,3 +540,74 @@ export async function resendConfirmation(
     return { ok: false, reason: 'Could not reach the server.' };
   }
 }
+
+export type DeleteAccountResult =
+  | { ok: true }
+  | { ok: false; reason: string; unavailable?: boolean };
+
+/**
+ * Delete the signed-in server account via the `delete_my_account`
+ * RPC (db/schema-v5.5-account-deletion.sql). The function runs as the
+ * authenticated user, deletes only auth.uid()'s account, and reports
+ * a blocked status instead of erasing reviewer/instructor audit
+ * records. Until Ahmed applies that SQL, the RPC does not exist and
+ * this returns `unavailable` — the UI must say so honestly and must
+ * not claim the server account was deleted.
+ */
+export async function deleteMyAccount(
+  session: StudentSession,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<DeleteAccountResult> {
+  if (!config.url || !config.key) {
+    return { ok: false, reason: 'Account deletion is not configured in this build.', unavailable: true };
+  }
+  try {
+    const res = await fetchImpl(`${config.url}/rest/v1/rpc/delete_my_account`, {
+      method: 'POST',
+      headers: {
+        apikey: config.key,
+        Authorization: `Bearer ${session.accessToken}`,
+        'Content-Type': 'application/json',
+      },
+      body: '{}',
+    });
+    if (res.status === 404) {
+      return {
+        ok: false,
+        reason:
+          'Server account deletion is not switched on yet (the owner still has to apply the account-deletion database update). Your server account was NOT deleted.',
+        unavailable: true,
+      };
+    }
+    const body = (await res.json().catch(() => null)) as
+      | { status?: string; reason?: string }
+      | string
+      | null;
+    if (!res.ok) {
+      return {
+        ok: false,
+        reason:
+          res.status === 401
+            ? 'Your session expired. Sign in again, then retry deletion.'
+            : 'The server refused account deletion. Your account was NOT deleted.',
+      };
+    }
+    const status = typeof body === 'object' && body !== null ? body.status : undefined;
+    if (status === 'deleted') return { ok: true };
+    if (status === 'blocked') {
+      return {
+        ok: false,
+        reason:
+          (typeof body === 'object' && body !== null && body.reason) ||
+          'This account holds reviewer or instructor records that must be handled by the owner before deletion. Your account was NOT deleted.',
+      };
+    }
+    return {
+      ok: false,
+      reason: 'The server did not confirm deletion. Your account was NOT deleted.',
+    };
+  } catch {
+    return { ok: false, reason: 'Could not reach the server. Your account was NOT deleted.' };
+  }
+}

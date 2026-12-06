@@ -11,7 +11,7 @@
  * standalone (default 'Main').
  */
 
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import React from 'react';
 import { View } from 'react-native';
 import { DarkTheme, NavigationContainer } from '@react-navigation/native';
@@ -75,59 +75,8 @@ import DoctorChannelsScreen from '../screens/DoctorChannelsScreen';
 import CommunityScreen from '../screens/CommunityScreen';
 import LibraryScreen from '../screens/LibraryScreen';
 import ResetPasswordScreen from '../screens/ResetPasswordScreen';
+import LegalScreen from '../screens/LegalScreen';
 import { COLORS as THEME } from '../theme';
-
-// Detail screens load on demand so Home stays light on phones and the
-// entry bundle stays publishable in bounded snapshot pushes.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 // react-native-screens safe defaults (native-stack enables screens
@@ -264,6 +213,8 @@ function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): Re
       return ResetPasswordScreen;
     case 'Certificates':
       return CertificateScreen;
+    case 'Legal':
+      return LegalScreen;
     default:
       return HomeScreen;
   }
@@ -563,6 +514,11 @@ export default function AppNavigator({
         <Stack.Screen
           name="Owner"
           component={resolveScreen('Owner')}
+          options={{ headerShown: false }}
+        />
+        <Stack.Screen
+          name="Legal"
+          component={resolveScreen('Legal')}
           options={{ headerShown: false }}
         />
         <Stack.Screen

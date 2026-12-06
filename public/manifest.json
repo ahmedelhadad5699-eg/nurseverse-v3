@@ -1,13 +1,13 @@
 {
-  "name": "NurseVerse V3 — Nursing Training",
+  "name": "NurseVerse V3 \u2014 Nursing Training",
   "short_name": "NurseVerse",
-  "description": "Nursing education, clinical practice questions and competency training.",
+  "description": "NurseVerse V3 \u2014 Global Nursing Education. 718-lesson curriculum, NCLEX diagnostics, clinical simulations and competency training, English first with Arabic underneath.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#030B15",
-  "theme_color": "#030B15",
+  "background_color": "#04101F",
+  "theme_color": "#04101F",
   "icons": [
     {
       "src": "./icon-192.png",
@@ -27,5 +27,12 @@
       "type": "image/png",
       "purpose": "maskable"
     }
+  ],
+  "id": "./",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": [
+    "education",
+    "medical"
   ]
 }

@@ -44,7 +44,7 @@ import {
 } from '../agents/notificationAgent';
 import type { AppNotification, NotificationFilter } from '../agents/notificationAgent';
 import { COLORS, FONT_SIZE, RADIUS, SPACING } from '../theme';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import DesignCanvas, { Box, DText, Hit } from '../components/DesignCanvas';
 import AppShell, { NOTIF_LAYOUT } from '../components/AppShell';
 

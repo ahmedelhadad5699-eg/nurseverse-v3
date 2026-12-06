@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { Image, Text, TouchableOpacity, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import DesignCanvas, { Box, DText, Hit, SIDEBAR_EDGE, useDesign, useRegisterShell } from '../components/DesignCanvas';
 import { useProfileOptional, initials } from '../state/ProfileContext';
 import { useShellCounts } from '../state/useShellCounts';

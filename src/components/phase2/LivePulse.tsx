@@ -17,7 +17,7 @@ import {
   Text,
   View,
 } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import Svg, { Path } from 'react-native-svg';
 import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../../theme';
 import type { DailyMission, GuiRoute, MicroChallenge } from '../../gui/phase2Logic';

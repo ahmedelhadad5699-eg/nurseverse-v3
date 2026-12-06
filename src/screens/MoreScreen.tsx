@@ -1,6 +1,6 @@
 import React from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import PageShell from '../ui/PageShell';
 import { Glass, Hero, UI } from '../ui/kit2';
 import type { NavigationProp } from '@react-navigation/native';

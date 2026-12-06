@@ -11,7 +11,7 @@
  * is not a devDependency), so the import is intentionally @ts-ignored.
  */
 
-// AsyncStorage mock FIRST: LessonsScreen (via ProgressContext) uses
+// AsyncStorage mock FIRST: The navigator (via ProgressContext) uses
 // AsyncStorage, whose native module is null under Jest. Use the
 // library's own official Jest mock:
 // https://react-native-async-storage.github.io/async-storage/docs/advanced/jest

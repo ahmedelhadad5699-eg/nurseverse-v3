@@ -105,4 +105,6 @@ export type RootStackParamList = {
   Library: undefined;
   /** Owner-only console: stats, users, data and security. PIN gated. */
   Owner: undefined;
+  /** Privacy / Terms / Data Deletion (EN first, AR underneath). */
+  Legal: { doc: 'privacy' | 'terms' | 'data-deletion' };
 };

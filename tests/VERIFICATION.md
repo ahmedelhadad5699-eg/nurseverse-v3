@@ -66,7 +66,7 @@ Agent scope: tests + verification only.
      of the render test. Re-run: clean, no crash.
   b. **Navigation suite failed after integration** (95/97 passed):
      `[@RNC/AsyncStorage]: NativeModule: AsyncStorage is null` —
-     LessonsScreen now imports ProgressContext → AsyncStorage, whose
+     The live learning path now imports ProgressContext → AsyncStorage, whose
      native module is null under Jest. Fixed in the test file only with
      the library's official Jest mock
      (`@react-native-async-storage/async-storage/jest/async-storage-mock`),

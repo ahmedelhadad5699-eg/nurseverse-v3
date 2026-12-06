@@ -9,7 +9,7 @@ export type LevelBundle = { lessons: Lesson[]; quizzes: QuizSet[] };
 
 export function createRepository(loaders: Record<number, () => Promise<LevelBundle>>) {
 const cache = new Map<number, LevelBundle>();
-const pending = new Map<number, Promise<void>>();
+const pending = new Map<number, Promise<boolean>>();
 
 /** Lessons and quiz sets of a level, once it has been loaded. */
 function getLoadedLevel(level: number): LevelBundle | undefined {
@@ -26,15 +26,22 @@ function registerLevel(level: number, bundle: LevelBundle): void {
 }
 
 /** Load one level's content into the cache. Safe to call repeatedly. */
-async function ensureLevel(level: number): Promise<void> {
-  if (cache.has(level)) return;
+async function ensureLevel(level: number): Promise<boolean> {
+  if (cache.has(level)) return true;
   const inFlight = pending.get(level);
   if (inFlight) return inFlight;
   const loader = loaders[level];
-  if (!loader) return;
+  if (!loader) return false;
   const job = loader()
     .then((bundle) => {
       cache.set(level, normalize(level, bundle));
+      return true;
+    })
+    .catch(() => {
+      // Phase 8: a failed chunk (offline, HTTP error) is NOT cached as
+      // an empty level. The next call retries, so reconnecting and
+      // reopening the lesson works without restarting the app.
+      return false;
     })
     .finally(() => {
       pending.delete(level);

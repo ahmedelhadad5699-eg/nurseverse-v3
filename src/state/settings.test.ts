@@ -98,7 +98,10 @@ describe('storage keys', () => {
   });
 
   it('reset covers progress, profile, store, forum, settings and server sessions', () => {
-    expect(RESET_STORAGE_KEYS).toHaveLength(8);
+    // Phase 8: the inventory covers every key the app writes, not
+    // only the original eight (challenges, CPD, notes, diagnostic,
+    // pathway, partners, authoring, evidence, competitions, ...).
+    expect(RESET_STORAGE_KEYS).toHaveLength(20);
     expect(RESET_STORAGE_KEYS).toContain(PROGRESS_STORAGE_KEY);
     expect(RESET_STORAGE_KEYS).toContain(PROFILE_STORAGE_KEY);
     expect(RESET_STORAGE_KEYS).toContain(STORE_STORAGE_KEY);
@@ -107,6 +110,16 @@ describe('storage keys', () => {
     expect(RESET_STORAGE_KEYS).toContain(OWNER_STORAGE_KEY);
     expect(RESET_STORAGE_KEYS).toContain('@nurseverse/student-session/v1');
     expect(RESET_STORAGE_KEYS.some((k) => k.startsWith('sb-') && k.endsWith('-auth-token'))).toBe(true);
-    expect(new Set(RESET_STORAGE_KEYS).size).toBe(8);
+    expect(new Set(RESET_STORAGE_KEYS).size).toBe(20);
+    for (const key of [
+      '@nurseverse/challenges/v1',
+      '@nurseverse/cpd/v1',
+      '@nurseverse/messages/notes/v1',
+      '@nurseverse/competitions/v1',
+      '@nurseverse/evidence/v1',
+      '@nurseverse/authoring/v1',
+    ]) {
+      expect(RESET_STORAGE_KEYS).toContain(key);
+    }
   });
 });

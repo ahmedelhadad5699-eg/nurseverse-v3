@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
-import { Image, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import { Image, Pressable, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { Screen, Glass, Hero, CTA, Pill, UI } from '../ui/kit2';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
@@ -29,6 +29,8 @@ export default function LessonDetailScreen({ navigation, route }: LessonDetailSc
   // (cache first, static catalog fallback) and load the level when needed.
   const [lesson, setLesson] = useState(() => (lessonId ? findLesson(lessonId) : undefined));
   const [loading, setLoading] = useState(false);
+  const [loadFailed, setLoadFailed] = useState(false);
+  const [retryNonce, setRetryNonce] = useState(0);
   const completed = lesson ? isLessonComplete(lesson.id) : false;
   // Stage A curriculum index: a draft lesson has metadata but no full
   // content yet. Show the honest index view instead of "not found".
@@ -46,10 +48,17 @@ export default function LessonDetailScreen({ navigation, route }: LessonDetailSc
     let cancelled = false;
     setLoading(true);
     ensureLevel(level)
-      .then(() => {
+      .then((loaded) => {
         if (cancelled) return;
         const found = findLesson(lessonId);
-        if (found) setLesson(found);
+        if (found) {
+          setLesson(found);
+          setLoadFailed(false);
+        } else {
+          // Chunk failed (offline/not downloaded) or lesson missing:
+          // say so honestly instead of calling a real lesson a draft.
+          setLoadFailed(!loaded);
+        }
       })
       .finally(() => {
         if (!cancelled) setLoading(false);
@@ -57,12 +66,37 @@ export default function LessonDetailScreen({ navigation, route }: LessonDetailSc
     return () => {
       cancelled = true;
     };
-  }, [lessonId, lesson]);
+  }, [lessonId, lesson, retryNonce]);
 
   if (loading) {
     return (
       <ScreenShell title="Lesson" showBack onBack={() => navigation?.goBack()}>
         <Text style={styles.en}>Loading lesson…</Text>
+      </ScreenShell>
+    );
+  }
+
+  if (!lesson && loadFailed) {
+    return (
+      <ScreenShell title="Lesson" showBack onBack={() => navigation?.goBack()}>
+        <Card>
+          <Text style={styles.heading}>Lesson not downloaded yet</Text>
+          <Text style={styles.en}>
+            This lesson could not be loaded. If you are offline, reconnect once — or download
+            all lessons for offline use in Settings — then try again.
+          </Text>
+          <Text style={styles.ar}>
+            تعذر تحميل هذا الدرس. اتصل بالإنترنت مرة واحدة أو نزّل الدروس للاستخدام دون اتصال
+            من الإعدادات ثم حاول مجدداً.
+          </Text>
+          <TouchableOpacity
+            style={[sharedStyles.primaryButton, styles.retryButton]}
+            onPress={() => setRetryNonce((n) => n + 1)}
+            accessibilityLabel="Retry loading this lesson"
+          >
+            <Text style={sharedStyles.primaryButtonText}>Try again</Text>
+          </TouchableOpacity>
+        </Card>
       </ScreenShell>
     );
   }
@@ -423,6 +457,9 @@ const styles = StyleSheet.create({
   },
   completedButton: {
     backgroundColor: COLORS.success,
+  },
+  retryButton: {
+    marginTop: SPACING.md,
   },
   draftNoteCard: {
     borderColor: COLORS.warning,

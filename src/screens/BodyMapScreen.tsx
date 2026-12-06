@@ -10,7 +10,7 @@
 
 import React, { useMemo, useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import Svg, { Circle, Path } from 'react-native-svg';
 import PageShell from '../ui/PageShell';
 import { EcgPulse } from '../components/phase2/LivePulse';

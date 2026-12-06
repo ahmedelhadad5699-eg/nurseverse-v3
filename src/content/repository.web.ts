@@ -31,13 +31,17 @@ async function fetchChunk(level: number): Promise<LevelBundle> {
       return { lessons: data.lessons ?? [], quizzes: data.quizzes ?? [] };
     } catch (error) {
       if (attempt === 1) {
-        // Keep the app usable offline: the screen shows "not found" instead of
-        // crashing, and the console keeps the real reason.
+        // Phase 8: throw instead of returning an empty bundle. The
+        // repository does not cache failures, so the screen can show
+        // an honest offline/retry state and a later attempt succeeds
+        // after reconnecting. The service worker caches successful
+        // chunks (public/sw.js), so downloaded lessons open offline.
         console.warn(`content chunk ${level} failed`, error);
+        throw error;
       }
     }
   }
-  return { lessons: [], quizzes: [] };
+  throw new Error(`content chunk ${level} failed`);
 }
 
 const LOADERS: Record<number, () => Promise<LevelBundle>> = {};

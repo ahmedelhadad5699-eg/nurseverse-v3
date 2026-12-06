@@ -11,8 +11,8 @@
     "test": "jest",
     "typecheck": "tsc --noEmit",
     "export": "expo export --platform web",
-    "content": "NODE_OPTIONS=--experimental-vm-modules npx jest --testMatch \"**/scripts/*.gen.ts\" --silent",
-    "build:web": "npm run content && expo export -p web --clear && node scripts/patch-web-html.mjs"
+    "content": "NODE_OPTIONS=--experimental-vm-modules bun x jest --testMatch \"**/scripts/*.gen.ts\" --silent",
+    "build:web": "bun scripts/gen-legal-html.ts && bun run content && bun x expo export -p web --clear && node scripts/patch-web-html.mjs"
   },
   "dependencies": {
     "@expo/metro-runtime": "^4.0.1",

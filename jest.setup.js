@@ -29,3 +29,16 @@ jest.mock('react-native-svg', () => {
     Text: host('SvgText'),
   };
 });
+
+// Phase 8 imports Ionicons directly (@expo/vector-icons/Ionicons) so
+// Metro no longer bundles 18 unused icon fonts. Under jest the real
+// component loads expo-font native code and crashes; render a host
+// element carrying the icon name so screens stay testable.
+jest.mock('@expo/vector-icons/Ionicons', () => {
+  const React = require('react');
+  function IoniconsMock(props) {
+    return React.createElement('Ionicons', props);
+  }
+  IoniconsMock.glyphMap = {};
+  return { __esModule: true, default: IoniconsMock };
+});

@@ -8,9 +8,11 @@
  * sale; the catalog carries no brands, ratings, reviews or discounts
  * (src/data/store.ts). Premium checkout (goal 12) stays OFF in
  * featureFlags until a real payment provider exists — no copy may
- * promise a subscription that cannot be bought. The only premium
- * state kept here is an on-device "interested" marker; it is never
- * sent anywhere and buys nothing.
+ * promise a subscription that cannot be bought. Phase 8 adds the
+ * readiness flow up to the payment boundary (src/commerce/readiness.ts):
+ * a local order draft, a subscription intent, and owner readiness
+ * settings — all on-device, none of them a sale, a reservation, or a
+ * subscription.
  * State is persisted to AsyncStorage, following the ProgressContext
  * pattern (try/catch, load-then-save with a hasLoadedRef guard).
  */
@@ -27,6 +29,22 @@ import React, {
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { STORE_PRODUCTS } from '../data/store';
 import type { StoreProduct } from '../data/types';
+import { isFeatureEnabled } from '../config/featureFlags';
+import {
+  buildOrderDraft,
+  buildSubscriptionIntent,
+  parseOrderDraft,
+  parseOwnerCommerceSettings,
+  parseSubscriptionIntent,
+  refreshOrderDraft,
+  DEFAULT_OWNER_COMMERCE_SETTINGS,
+  NO_SUBSCRIPTION_INTENT,
+  type OrderDraft,
+  type OwnerCommerceSettings,
+  type SubscriptionIntent,
+} from '../commerce/readiness';
+
+export type { OrderDraft, OwnerCommerceSettings, SubscriptionIntent };
 
 export type Cart = Record<string, number>;
 
@@ -109,6 +127,15 @@ export interface StoreContextValue {
   /** On-device "tell me if premium launches" marker. Never sent, buys nothing. */
   premiumInterest: boolean;
   setPremiumInterest: (interested: boolean) => void;
+  /** Owner readiness gates (device-only; build flags still lock checkout). */
+  ownerCommerceSettings: OwnerCommerceSettings;
+  updateOwnerCommerceSetting: (key: keyof OwnerCommerceSettings, value: boolean) => void;
+  /** Local order draft prepared from the cart. Blocked until every gate opens. */
+  orderDraft: OrderDraft | null;
+  prepareOrderDraft: () => OrderDraft | null;
+  clearOrderDraft: () => void;
+  /** Premium intent stopped at the payment boundary. */
+  subscriptionIntent: SubscriptionIntent;
 }
 
 const StoreContext = createContext<StoreContextValue | null>(null);
@@ -118,6 +145,9 @@ interface PersistedStore {
   library: string[];
   wishlist: string[];
   premiumInterest?: boolean;
+  ownerCommerceSettings?: OwnerCommerceSettings;
+  orderDraft?: OrderDraft | null;
+  subscriptionIntent?: SubscriptionIntent;
 }
 
 function parsePersisted(raw: string | null): PersistedStore | null {
@@ -147,6 +177,9 @@ function parsePersisted(raw: string | null): PersistedStore | null {
           )
         : [],
       premiumInterest: p.premiumInterest === true,
+      ownerCommerceSettings: parseOwnerCommerceSettings(p.ownerCommerceSettings),
+      orderDraft: parseOrderDraft(p.orderDraft),
+      subscriptionIntent: parseSubscriptionIntent(p.subscriptionIntent),
     };
   } catch {
     return null;
@@ -157,7 +190,13 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   const [cart, setCart] = useState<Cart>({});
   const [library, setLibrary] = useState<string[]>([]);
   const [wishlist, setWishlist] = useState<string[]>([]);
-  const [premiumInterest, setPremiumInterest] = useState(false);
+  const [premiumInterest, setPremiumInterestState] = useState(false);
+  const [ownerCommerceSettings, setOwnerCommerceSettings] = useState<OwnerCommerceSettings>({
+    ...DEFAULT_OWNER_COMMERCE_SETTINGS,
+  });
+  const [orderDraft, setOrderDraft] = useState<OrderDraft | null>(null);
+  const [subscriptionIntent, setSubscriptionIntent] =
+    useState<SubscriptionIntent>(NO_SUBSCRIPTION_INTENT);
   const [loaded, setLoaded] = useState(false);
   const hasLoadedRef = useRef(false);
 
@@ -170,7 +209,30 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
           setCart(persisted.cart);
           setLibrary(persisted.library);
           setWishlist(persisted.wishlist);
-          setPremiumInterest(persisted.premiumInterest === true);
+          const settings =
+            persisted.ownerCommerceSettings ?? { ...DEFAULT_OWNER_COMMERCE_SETTINGS };
+          setOwnerCommerceSettings(settings);
+          // Re-evaluate stored drafts/intents against today's gates so a
+          // stale "ready" can never survive a flag or setting change.
+          setOrderDraft(
+            refreshOrderDraft(
+              persisted.orderDraft ?? null,
+              settings,
+              isFeatureEnabled('suppliesCheckout'),
+              new Date().toISOString(),
+            ),
+          );
+          const intent = persisted.subscriptionIntent ?? NO_SUBSCRIPTION_INTENT;
+          const interested = persisted.premiumInterest === true || intent.status !== 'none';
+          setPremiumInterestState(interested);
+          setSubscriptionIntent(
+            buildSubscriptionIntent({
+              interested,
+              settings,
+              buildEnabled: isFeatureEnabled('premiumCheckout'),
+              nowISO: intent.updatedAtISO ?? new Date().toISOString(),
+            }),
+          );
         }
       } catch {
         // Storage unavailable — start empty.
@@ -192,13 +254,21 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       try {
         await AsyncStorage.setItem(
           STORE_STORAGE_KEY,
-          JSON.stringify({ cart, library, wishlist, premiumInterest }),
+          JSON.stringify({
+            cart,
+            library,
+            wishlist,
+            premiumInterest,
+            ownerCommerceSettings,
+            orderDraft,
+            subscriptionIntent,
+          }),
         );
       } catch {
         // Storage unavailable — state stays in memory only.
       }
     })();
-  }, [cart, library, wishlist, premiumInterest]);
+  }, [cart, library, wishlist, premiumInterest, ownerCommerceSettings, orderDraft, subscriptionIntent]);
 
   const addToCart = useCallback((productId: string) => {
     if (!isKnownProduct(productId)) return;
@@ -263,6 +333,61 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     [wishlist],
   );
 
+  const updateOwnerCommerceSetting = useCallback(
+    (key: keyof OwnerCommerceSettings, value: boolean) => {
+      setOwnerCommerceSettings((prev) => {
+        const next = { ...prev, [key]: value };
+        const nowISO = new Date().toISOString();
+        setOrderDraft((draft) =>
+          refreshOrderDraft(draft, next, isFeatureEnabled('suppliesCheckout'), nowISO),
+        );
+        setSubscriptionIntent((intent) =>
+          buildSubscriptionIntent({
+            interested: intent.status !== 'none',
+            settings: next,
+            buildEnabled: isFeatureEnabled('premiumCheckout'),
+            nowISO,
+          }),
+        );
+        return next;
+      });
+    },
+    [],
+  );
+
+  const prepareOrderDraft = useCallback((): OrderDraft | null => {
+    const items = Object.entries(cart)
+      .filter(([id, qty]) => isKnownProduct(id) && Math.floor(qty) > 0)
+      .map(([productId, qty]) => ({ productId, qty: Math.floor(qty) }));
+    const draft = buildOrderDraft({
+      items,
+      referenceTotal: cartTotal(cart, STORE_PRODUCTS),
+      settings: ownerCommerceSettings,
+      buildEnabled: isFeatureEnabled('suppliesCheckout'),
+      nowISO: new Date().toISOString(),
+      existing: orderDraft,
+    });
+    setOrderDraft(draft);
+    return draft;
+  }, [cart, ownerCommerceSettings, orderDraft]);
+
+  const clearOrderDraft = useCallback(() => setOrderDraft(null), []);
+
+  const setPremiumInterest = useCallback(
+    (interested: boolean) => {
+      setPremiumInterestState(interested);
+      setSubscriptionIntent(
+        buildSubscriptionIntent({
+          interested,
+          settings: ownerCommerceSettings,
+          buildEnabled: isFeatureEnabled('premiumCheckout'),
+          nowISO: new Date().toISOString(),
+        }),
+      );
+    },
+    [ownerCommerceSettings],
+  );
+
   const cartCount = useMemo(
     () => Object.values(cart).reduce((sum, qty) => sum + Math.max(0, Math.floor(qty)), 0),
     [cart],
@@ -288,6 +413,12 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       isWishlisted,
       premiumInterest,
       setPremiumInterest,
+      ownerCommerceSettings,
+      updateOwnerCommerceSetting,
+      orderDraft,
+      prepareOrderDraft,
+      clearOrderDraft,
+      subscriptionIntent,
     }),
     [
       loaded,
@@ -306,6 +437,13 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       toggleWishlist,
       isWishlisted,
       premiumInterest,
+      setPremiumInterest,
+      ownerCommerceSettings,
+      updateOwnerCommerceSetting,
+      orderDraft,
+      prepareOrderDraft,
+      clearOrderDraft,
+      subscriptionIntent,
     ],
   );
 

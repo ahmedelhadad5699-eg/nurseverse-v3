@@ -35,7 +35,7 @@ Expo SDK 52 / React Native 0.76 app that ships three targets from one codebase:
 
 ## Web delivery
 
-- One bundle today: `dist/_expo/static/js/web/AppEntry-*.js` ≈ 24 MB, assets ≈ 4.7 MB. Everything (751 lessons, 8,746 questions) is downloaded before the first screen.
+- Historical (pre-split): one bundle ≈ 24 MB with everything downloaded before the first screen. Current (Phase 8): entry JS 5,444,771 B raw / 1,171,952 B gzip, curriculum in 19 on-demand JSON chunks (~18.5 MB raw) cached by the service worker for offline use; 718 curriculum lessons + 33 legacy = 751 openable.
 - `public/manifest.json`, `public/icon-192.png`, `public/icon-512.png`, `public/sw.js` are copied into `dist/` by Expo. The service worker caches the app shell and hashed assets; navigation is network-first with a cached-shell fallback.
 
 ## Known debt (Phase 0 audit, Dec 5 2026)

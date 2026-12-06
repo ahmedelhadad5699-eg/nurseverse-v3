@@ -1,6 +1,6 @@
 import React from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { Screen, Glass, Hero, Ring, Pill, UI } from '../ui/kit2';
 import type { PlanTask, WeekDayPlan } from '../agents/planAgent';
 import type { StudyPlanScheduleProps } from './StudyPlanSchedule';

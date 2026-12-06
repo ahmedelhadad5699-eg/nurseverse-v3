@@ -18,7 +18,7 @@ Inspected the repository at commit `27bacd2` before any Phase 6 change. Classifi
 | Knowledge graph | COMPLETE (new) | `src/data/graph.ts` | Lesson, question set, skill, scenario and competency nodes keyed by id; remediation paths |
 | Analytics | COMPLETE (v2) | `src/screens/AnalyticsScreen.tsx` | Mastery, confidence, trend, reasons, recommendations, recent evidence, review queue |
 | Content governance | PARTIAL | `src/data/governance.ts` | Source, review status, version, reviewer fields and a review queue; no reviewer back office, no server-side audit trail |
-| PWA and offline | COMPLETE | `public/sw.js`, `public/manifest.json` | Cache-first shell and assets; content chunks cached after first fetch |
+| PWA and offline | COMPLETE | `public/sw.js`, `public/manifest.json` | Cache-first shell and assets; content chunks cached after first fetch — CORRECTION (Phase 8): this was not true when written; chunk caching shipped in Phase 8 (sw v4, stale-while-revalidate) |
 | Performance | PARTIAL | `dist/` | Initial JS 4.72 MB; first tutor question still loads all 12 MB of content for retrieval |
 | Backend, sync, RLS | MISSING | `db/schema.sql`, `db/schema-v4.sql` | Schemas written, never applied; no sync path in use |
 | Payments | ABSENT (by decision) | - | No money features; nothing to audit |

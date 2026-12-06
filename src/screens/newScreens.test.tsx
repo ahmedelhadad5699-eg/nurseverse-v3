@@ -23,7 +23,7 @@ import { CommunityDetail as CommunityScreen } from './CommunityScreen';
 import LibraryScreen, { LibraryBrowse } from './LibraryScreen';
 import ForumScreen, { ForumDetail } from './ForumScreen';
 import QuizzesScreen from './QuizzesScreen';
-import LessonsScreen from './LessonsScreen';
+import LearningPathScreen from './LearningPathScreen';
 import HomeScreen from './HomeScreen';
 import StoreScreen, { StoreManage } from './StoreScreen';
 import { ForumProvider } from '../state/ForumContext';
@@ -70,7 +70,7 @@ function renderWithProviders(element: React.ReactElement) {
 }
 
 describe('New screens render', () => {
-  it('DoctorChannelsScreen design view: real channels, no fake doctors', () => {
+  it('DoctorChannelsScreen live view: real channels, no fake doctors', () => {
     const r = renderWithProviders(<DoctorChannelsScreen navigation={stubNav} />);
     const texts = allText(r.root);
     expect(texts).toContain('Critical Care (ICU)');
@@ -93,7 +93,7 @@ describe('New screens render', () => {
     r.unmount();
   });
 
-  it('LibraryScreen (design): real featured DKA content and no invented ratings or counts', () => {
+  it('LibraryScreen live view: real featured DKA content and no invented ratings or counts', () => {
     const r = renderWithProviders(<LibraryScreen navigation={stubNav} />);
     const texts = allText(r.root);
     expect(texts).toContain('Diabetic Ketoacidosis (DKA) — Nursing Care Plan');
@@ -152,29 +152,12 @@ describe('CLOSE screens render with their fixes', () => {
     r.unmount();
   });
 
-  it('LessonsScreen shows the Current-Level card and per-level progress', () => {
-    const r = renderWithProviders(<LessonsScreen navigation={stubNav} />);
+  it('LearningPathScreen is the live lessons path with all 18 levels', () => {
+    const r = renderWithProviders(<LearningPathScreen navigation={stubNav} />);
     const texts = allText(r.root);
-    expect(texts).toContain('Learning Path');
-    expect(texts).toContain('Your Journey · 18 Levels');
-    expect(texts).toContain('My Progress');
-    r.unmount();
-  });
-
-  it('LessonsScreen lists all 18 curriculum levels with correct lesson counts', () => {
-    const r = renderWithProviders(<LessonsScreen navigation={stubNav} />);
-    const texts = allText(r.root);
-    expect(texts).toContain('Level 1 · Fundamentals of Nursing Practice');
-    expect(texts).toContain('Level 15 · Emergency, Trauma & Critical Care');
-    expect(texts).toContain('Level 18 · Advanced, Global & Professional Nursing Practice');
-    // Per-level totals are the lessons that actually open in each level.
-    expect(texts.join(' ')).toMatch(/0\/32 lessons/);
-    expect(texts.join(' ')).toMatch(/0\/45 lessons/);
-    expect(texts.join(' ')).toMatch(/0\/44 lessons/);
-    expect(texts.join(' ')).toMatch(/0 of 751 lessons/);
-    // Each level offers its indexed lessons on demand (collapsed by default).
-    expect(texts.join(' ')).toMatch(/Show all 30 indexed lessons/);
-    expect(texts.join(' ')).toMatch(/Show all 44 indexed lessons/);
+    expect(texts.join(' ')).toMatch(/18 Levels|Learning Path/);
+    expect(texts.join(' ')).toMatch(/All 18 levels/);
+    expect(texts.join(' ')).toMatch(/Level 18/);
     r.unmount();
   });
 
@@ -210,8 +193,8 @@ describe('CLOSE screens render with their fixes', () => {
   });
 });
 
-describe('Store design screen', () => {
-  it('renders the design store with a real cart badge hook and shell targets', () => {
+describe('Store live screen', () => {
+  it('renders the live store with a real cart badge hook and shell targets', () => {
     const r = renderWithProviders(<StoreScreen navigation={stubNav} />);
     const labels: string[] = [];
     (r.root as unknown as { findAll: (f: (n: { props: Record<string, unknown> }) => boolean) => unknown }).findAll((n) => {

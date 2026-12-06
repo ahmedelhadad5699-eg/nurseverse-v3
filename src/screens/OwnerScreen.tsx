@@ -62,6 +62,7 @@ import { DISEASES } from '../data/diseases';
 import { SIMULATIONS } from '../data/simulations';
 import { CLINICAL_CASES } from '../data/clinicalCases';
 import { STORE_PRODUCTS } from '../data/store';
+import OwnerCommerceCard from '../commerce/OwnerCommerceCard';
 import { SPECIALTY_TRACKS } from '../data/specialties';
 
 type AppNavigation = NavigationProp<RootStackParamList & TabParamList>;
@@ -461,6 +462,9 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
         <StatCard label="Cart items" value={String(stats.cartItems)} />
         <StatCard label="Forum members" value="You only" />
       </View>
+
+      <SectionHeader title="Commerce readiness" />
+      <OwnerCommerceCard />
 
       <SectionHeader title="Users" />
       <Card>

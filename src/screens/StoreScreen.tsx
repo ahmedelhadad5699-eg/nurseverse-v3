@@ -1,7 +1,7 @@
 import { DetailFrame } from '../ui/PageShell';
 import React, { useState } from 'react';
 import { ImageBackground, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
 import { STORE_CATEGORIES, STORE_PRODUCTS } from '../data/store';
@@ -24,6 +24,7 @@ import { useStore, type Receipt } from '../state/StoreContext';
 import { categoryCounts } from '../commerce/catalog';
 import PremiumCard from '../commerce/PremiumCard';
 import CpdCard from '../commerce/CpdCard';
+import { blockerLabel } from '../commerce/readiness';
 import Card from '../components/Card';
 import EmptyState from '../components/EmptyState';
 import ScreenShell from '../components/ScreenShell';
@@ -230,11 +231,50 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
               Save to my library — no payment
             </Text>
           </TouchableOpacity>
+          <TouchableOpacity
+            style={[sharedStyles.outlineButton, styles.draftButton]}
+            onPress={() => store.prepareOrderDraft()}
+            accessibilityLabel="Prepare an order draft. Payment is not available."
+          >
+            <Text style={sharedStyles.outlineButtonText}>
+              Prepare order draft — payment not available
+            </Text>
+          </TouchableOpacity>
           <TouchableOpacity style={styles.clearButton} onPress={store.clearCart}>
             <Text style={styles.clearButtonText}>Clear cart</Text>
           </TouchableOpacity>
         </Card>
       )}
+
+      {store.orderDraft ? (
+        <Card style={styles.draftCard}>
+          <Text style={styles.draftTitle}>Order draft — not an order</Text>
+          <Text style={styles.draftText}>
+            {store.orderDraft.items.reduce((sum, item) => sum + item.qty, 0)} item(s) ·
+            Reference total ${store.orderDraft.referenceTotal.toFixed(2)} (not charged) ·
+            Status: {store.orderDraft.status === 'blocked' ? 'blocked before payment' : 'ready for payment'}
+          </Text>
+          <Text style={styles.draftText}>
+            This draft is saved on this device only. No stock is reserved, no order is sent,
+            and no payment can be taken yet.
+          </Text>
+          <Text style={styles.draftAr}>
+            هذه مسودة محفوظة على هذا الجهاز فقط، وليست طلباً ولا يتم أي دفع.
+          </Text>
+          {store.orderDraft.blockerIds.map((id) => (
+            <Text key={id} style={styles.draftBlocker}>
+              • {blockerLabel(id).labelEn}
+            </Text>
+          ))}
+          <TouchableOpacity
+            style={styles.clearButton}
+            onPress={store.clearOrderDraft}
+            accessibilityLabel="Delete the order draft"
+          >
+            <Text style={styles.clearButtonText}>Delete draft</Text>
+          </TouchableOpacity>
+        </Card>
+      ) : null}
 
       <SectionHeader title={`My Library (${library.length})`} />
       {libraryItems.length === 0 ? (
@@ -513,6 +553,38 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.lg,
     fontWeight: '800',
   },
+  draftButton: {
+    marginTop: SPACING.sm,
+  },
+  draftCard: {
+    marginTop: SPACING.md,
+    borderColor: COLORS.warning,
+    backgroundColor: COLORS.warningDim,
+  },
+  draftTitle: {
+    color: COLORS.text,
+    fontSize: FONT_SIZE.md,
+    fontWeight: '800',
+  },
+  draftText: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 20,
+    marginTop: 4,
+  },
+  draftAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 20,
+    textAlign: 'right',
+    marginTop: 4,
+  },
+  draftBlocker: {
+    color: COLORS.warning,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 19,
+    marginTop: 2,
+  },
   clearButton: {
     marginTop: SPACING.sm,
     alignItems: 'center',
@@ -625,105 +697,6 @@ const styles = StyleSheet.create({
     paddingVertical: SPACING.md,
   },
 });
-
-import DesignCanvas, { Box, DText, Hit } from '../components/DesignCanvas';
-import AppShell from '../components/AppShell';
-
-const CS = 1.0554;
-const CAT_BOXES: { name: string; x: number; y: number; w: number; h: number }[] = [
-  { name: 'Medical Supplies', x: 222, y: 383, w: 166, h: 120 },
-  { name: 'Scrubs', x: 401, y: 383, w: 166, h: 120 },
-  { name: 'Lab Coats', x: 580, y: 383, w: 163, h: 120 },
-  { name: 'Nursing Accessories', x: 222, y: 514, w: 166, h: 115 },
-  { name: 'Health & Wellness', x: 401, y: 514, w: 166, h: 115 },
-  { name: 'Books & Study Tools', x: 580, y: 514, w: 163, h: 115 },
-  { name: 'Personal Care', x: 222, y: 641, w: 166, h: 114 },
-  { name: 'Clinic Essentials', x: 401, y: 641, w: 166, h: 114 },
-];
-const ROW_Y = [900, 1011, 1121, 1231, 1337];
-
-/**
- * Store, laid out 1:1 on design_01 (800 x 1600). Product photos, prices,
- * ratings, category art and the banner are the owner's artwork and match
- * the catalog data. Cart badge, button labels, hearts, sidebar badges and
- * user card are live. The cart, library, offers and checkout screens
- * (all local-only, no payments) open from the cart icon, the search icon,
- * View All, Special Offers and each category.
- */
-function StoreScreenDesign({ navigation }: StoreScreenProps) {
-  const store = useStore();
-  const [mode, setMode] = useState<{ view: 'design' } | { view: 'manage'; category: string }>({ view: 'design' });
-  const [notice, setNotice] = useState<string | null>(null);
-  if (mode.view === 'manage') {
-    return (
-      <View style={{ flex: 1, backgroundColor: COLORS.background }}>
-        <TouchableOpacity
-          onPress={() => setMode({ view: 'design' })}
-          accessibilityLabel="Back to Store"
-          style={{ padding: SPACING.md, flexDirection: 'row', alignItems: 'center' }}
-        >
-          <Ionicons name="chevron-back" size={22} color={COLORS.cyan} />
-          <Text style={{ color: COLORS.cyan, fontSize: FONT_SIZE.md, marginLeft: 4 }}>Store</Text>
-        </TouchableOpacity>
-        <StoreManage navigation={navigation} initialCategory={mode.category} />
-      </View>
-    );
-  }
-  const manage = (category = 'All') => setMode({ view: 'manage', category });
-  const featured = STORE_PRODUCTS.slice(0, 5);
-  return (
-    <DesignCanvas bg={require('../../assets/design/bg-store.jpg')} designW={800} designH={1600} coordScale={CS}>
-      <AppShell navigation={navigation as never} current="Store" hideTabBar />
-      <Hit x={210} y={20} w={50} h={48} onPress={() => navigation?.goBack?.()} label="Back" />
-      <Hit x={630} y={20} w={50} h={48} onPress={() => manage()} label="Search products" />
-      <Hit x={680} y={20} w={60} h={48} onPress={() => manage()} label="Cart" />
-      {store.cartCount > 0 ? (
-        <Box x={711} y={25} w={20} h={20} style={{ borderRadius: 999, backgroundColor: '#E5383B', alignItems: 'center', justifyContent: 'center' }}>
-          <Text style={{ color: '#FFFFFF', fontSize: 11, fontWeight: '700' }}>{store.cartCount > 9 ? '9+' : String(store.cartCount)}</Text>
-        </Box>
-      ) : null}
-      <Hit x={236} y={206} w={125} h={38} onPress={() => manage()} label="Shop Now" />
-      <Hit x={668} y={345} w={75} h={30} onPress={() => manage()} label="View all categories" />
-      {CAT_BOXES.map((c) => (
-        <Hit key={c.name} x={c.x} y={c.y} w={c.w} h={c.h} onPress={() => manage(c.name)} label={c.name} />
-      ))}
-      <Hit
-        x={580}
-        y={641}
-        w={163}
-        h={114}
-        onPress={() => setNotice('Selling products is not available in this local-only app.')}
-        label="Add Your Product"
-      />
-      <Hit x={668} y={782} w={75} h={30} onPress={() => manage()} label="View all products" />
-      {featured.map((pr, i) => {
-        const y = ROW_Y[i];
-        const qty = store.cart[pr.id] ?? 0;
-        return (
-          <React.Fragment key={pr.id}>
-            <Hit x={222} y={y - 78} w={380} h={96} onPress={() => manage(pr.category)} label={pr.name} />
-            <Box x={602} y={y - 13} w={20} h={26} style={{ alignItems: 'center', justifyContent: 'center' }}>
-              {store.isWishlisted(pr.id) ? <Ionicons name="heart" size={20} color="#FF4D6D" /> : null}
-            </Box>
-            <Hit x={598} y={y - 18} w={28} h={36} onPress={() => store.toggleWishlist(pr.id)} label={`Wishlist ${pr.name}`} />
-            {qty > 0 ? (
-              <Box x={640} y={y - 34} w={28} h={16} style={{ borderRadius: 999, backgroundColor: '#04202A', borderWidth: 1, borderColor: '#1FE6F5', alignItems: 'center', justifyContent: 'center' }}>
-                <Text style={{ color: '#1FE6F5', fontSize: 9, fontWeight: '700' }}>{'\u00D7'}{qty}</Text>
-              </Box>
-            ) : null}
-            <Hit x={633} y={y - 18} w={97} h={36} onPress={() => store.addToCart(pr.id)} label={`Add ${pr.name} to cart`} />
-          </React.Fragment>
-        );
-      })}
-      <Hit x={221} y={1373} w={522} h={52} onPress={() => manage()} label="Special Offers" />
-      {notice ? (
-        <Box x={222} y={1330} w={520} h={40} style={{ backgroundColor: '#071B33', borderRadius: 10, borderWidth: 1, borderColor: '#FFC857', justifyContent: 'center', paddingHorizontal: 10 }}>
-          <Text onPress={() => setNotice(null)} style={{ color: '#FFC857', fontSize: 12 }}>{notice}</Text>
-        </Box>
-      ) : null}
-    </DesignCanvas>
-  );
-}
 
 
 export default function StoreScreen({ navigation }: StoreScreenProps) {

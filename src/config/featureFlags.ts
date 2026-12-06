@@ -58,6 +58,19 @@ export const FEATURE_FLAGS = {
   insuranceLegal: false,
   /** Premium subscription checkout (goal 12) — needs real payment. */
   premiumCheckout: false,
+  /**
+   * Supplies checkout (goal 3, Phase 8 readiness). OFF: order drafts
+   * can be prepared locally, but no payment, stock reservation or
+   * shipping exists. Turning this on needs real inventory,
+   * fulfilment, payment, legal/tax setup and Ahmed's approval.
+   */
+  suppliesCheckout: false,
+  /**
+   * Paid course checkout (goal 4, Phase 8 readiness). OFF for the
+   * same reason: the curriculum stays free and no course can be
+   * bought until a real payment path exists and Ahmed approves it.
+   */
+  courseCheckout: false,
   /** VR/AR simulation labs (goal 10) — no VR/AR exists yet. */
   vrSimulation: false,
   /**

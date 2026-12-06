@@ -14,7 +14,7 @@
       "package": "com.nurseverse.v3",
       "adaptiveIcon": {
         "foregroundImage": "./assets/brand/icon.png",
-        "backgroundColor": "#02162F"
+        "backgroundColor": "#04101F"
       }
     },
     "web": {
@@ -29,7 +29,7 @@
     "splash": {
       "image": "./assets/brand/logo.png",
       "resizeMode": "contain",
-      "backgroundColor": "#02172F"
+      "backgroundColor": "#04101F"
     }
   }
 }

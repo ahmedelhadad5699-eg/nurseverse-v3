@@ -20,6 +20,8 @@ describe('feature flags', () => {
     expect(isFeatureEnabled('b2bSponsorship')).toBe(false);
     expect(isFeatureEnabled('insuranceLegal')).toBe(false);
     expect(isFeatureEnabled('premiumCheckout')).toBe(false);
+    expect(isFeatureEnabled('suppliesCheckout')).toBe(false);
+    expect(isFeatureEnabled('courseCheckout')).toBe(false);
     expect(isFeatureEnabled('vrSimulation')).toBe(false);
     // Goal 13: live workshops stay off until a verified hospital /
     // training partner with a real session exists.

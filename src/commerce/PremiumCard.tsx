@@ -11,6 +11,7 @@ import Card from '../components/Card';
 import { COLORS, FONT_SIZE, RADIUS, SPACING } from '../theme';
 import { useStore } from '../state/StoreContext';
 import { PREMIUM_FEATURES, canPurchasePremium, premiumGate } from './premium';
+import { blockerLabel } from './readiness';
 
 export default function PremiumCard() {
   const store = useStore();
@@ -80,6 +81,21 @@ export default function PremiumCard() {
       <Text style={styles.noteAr}>
         هذه العلامة محفوظة على هذا الجهاز فقط ولا تُرسل لأي مكان ولا تبدأ اشتراكاً.
       </Text>
+      {store.subscriptionIntent.status !== 'none' ? (
+        <View style={styles.intentBox}>
+          <Text style={styles.intentTitle}>
+            Subscription intent:{' '}
+            {store.subscriptionIntent.status === 'interested-blocked'
+              ? 'recorded on this device, blocked before payment'
+              : 'ready for payment'}
+          </Text>
+          {store.subscriptionIntent.blockerIds.map((id) => (
+            <Text key={id} style={styles.intentBlocker}>
+              • {blockerLabel(id).labelEn}
+            </Text>
+          ))}
+        </View>
+      ) : null}
     </Card>
   );
 }
@@ -129,6 +145,24 @@ const styles = StyleSheet.create({
   interestButtonText: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, fontWeight: '800' },
   interestButtonTextActive: { color: COLORS.cyanSoft },
   note: { color: COLORS.muted, fontSize: FONT_SIZE.xs, lineHeight: 17, marginTop: SPACING.sm },
+  intentBox: {
+    marginTop: SPACING.md,
+    borderTopWidth: 1,
+    borderTopColor: COLORS.borderSoft,
+    paddingTop: SPACING.sm,
+  },
+  intentTitle: {
+    color: COLORS.text,
+    fontSize: FONT_SIZE.sm,
+    fontWeight: '800',
+    lineHeight: 19,
+  },
+  intentBlocker: {
+    color: COLORS.warning,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 19,
+    marginTop: 2,
+  },
   noteAr: {
     color: COLORS.mutedDark,
     fontSize: FONT_SIZE.xs,
