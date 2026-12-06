@@ -24,6 +24,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "High potassium",
           "Anaemia"
         ],
+        optionsAr: [
+          "التهاب صمامات القلب",
+          "اللويحة العصيدية التصلبية",
+          "ارتفاع البوتاسيوم",
+          "فقر الدم"
+        ],
         correctIndex: 1,
         explanation: "Plaque build-up narrows the coronary arteries and limits blood flow.",
         explanationAr: "تراكم اللويحات يضيّق الشرايين التاجية ويحد التدفق."
@@ -37,6 +43,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Family history",
           "Smoking",
           "Male sex"
+        ],
+        optionsAr: [
+          "العمر",
+          "التاريخ العائلي",
+          "التدخين",
+          "الجنس الذكري"
         ],
         correctIndex: 2,
         explanation: "Smoking can be stopped and greatly reduces risk.",
@@ -52,6 +64,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Oxygen only",
           "Rest or glyceryl trinitrate"
         ],
+        optionsAr: [
+          "المضادات الحيوية",
+          "جرعة سوائل وريدية تعويضية",
+          "الأكسجين فقط",
+          "الراحة أو النتروجلسيرين"
+        ],
         correctIndex: 3,
         explanation: "Reducing demand or dilating vessels eases ischaemia within minutes.",
         explanationAr: "تقليل الحاجة أو توسيع الأوعية يخفف الإقفار خلال دقائق."
@@ -65,6 +83,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Chest MRI",
           "Colonoscopy",
           "Spirometry"
+        ],
+        optionsAr: [
+          "تخطيط القلب بـ 12 اتجاهاً",
+          "تصوير الرنين المغناطيسي للصدر",
+          "تنظير القولون",
+          "قياس تنفسي"
         ],
         correctIndex: 0,
         explanation: "An ECG quickly shows ischaemia or infarction.",
@@ -80,6 +104,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Double the dose",
           "Advise taking both together"
         ],
+        optionsAr: [
+          "القول بأنه آمن",
+          "التحذير من أن هذا التزاوج قد يسبب هبوطاً شديداً في ضغط الدم",
+          "مضاعفة الجرعة",
+          "النصح بتناولهما معاً"
+        ],
         correctIndex: 1,
         explanation: "Both drugs vasodilate and together can drop blood pressure dangerously.",
         explanationAr: "كلا الدواءين يوسع الأوعية ومعاً قد يخفضان الضغط بشكل خطير."
@@ -93,6 +123,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Anxiety only",
           "Atypical angina",
           "Dehydration only"
+        ],
+        optionsAr: [
+          "التهاب المعدة فقط",
+          "القلق فقط",
+          "الذبحة الصدرية غير التمطية أو غير النمطية",
+          "الجفاف فقط"
         ],
         correctIndex: 2,
         explanation: "Women and diabetics often have atypical ischaemic symptoms.",
@@ -108,6 +144,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Hyperglycaemia",
           "Headache"
         ],
+        optionsAr: [
+          "الإمساك",
+          "بطء القلب فقط",
+          "ارتفاع سكر الدم",
+          "الصداع"
+        ],
         correctIndex: 3,
         explanation: "Vasodilation of cerebral vessels causes headache.",
         explanationAr: "النيتروغليسرين يوسع الأوعية الدماغية فيسبب صداعاً يخف غالباً مع الاستمرار."
@@ -121,6 +163,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Transfer to a pill box",
           "Store in the bathroom",
           "Keep in the fridge"
+        ],
+        optionsAr: [
+          "حفظ الأقراص في عبوتها الداكنة الأصلية",
+          "النقل إلى علبة أدوية",
+          "التخزين في الحمام",
+          "الحفظ في الثلاجة"
         ],
         correctIndex: 0,
         explanation: "Light, heat and moisture reduce potency.",
@@ -136,6 +184,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "To lower heart rate",
           "To thin blood"
         ],
+        optionsAr: [
+          "لعلاج الألم",
+          "لخفض الكوليسترول الضار (LDL) وتقليل الأحداث القلبية المستقبلية",
+          "لخفض معدل ضربات القلب",
+          "لتسييل الدم"
+        ],
         correctIndex: 1,
         explanation: "Statins stabilise plaque and reduce cardiovascular events.",
         explanationAr: "الستاتينات تثبّت اللويحة وتقلل أحداث القلب والأوعية."
@@ -149,6 +203,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Exercise to ease it",
           "Call emergency services",
           "Take aspirin and sleep"
+        ],
+        optionsAr: [
+          "الانتظار لمدة ساعة",
+          "ممارسة التمارين الرياضية لتخفيفه",
+          "الاتصال بخدمات الطوارئ",
+          "تناول الأسبرين والنوم"
         ],
         correctIndex: 2,
         explanation: "Persistent pain may be acute coronary syndrome and needs emergency care.",
@@ -164,6 +224,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Reflux only",
           "Unstable angina"
         ],
+        optionsAr: [
+          "تحسن السيطرة",
+          "ألم عضلي هيكلي",
+          "الارتجاع فقط",
+          "الذبحة غير المستقرة"
+        ],
         correctIndex: 3,
         explanation: "A change in pattern signals unstable angina and needs urgent review.",
         explanationAr: "تغير النمط يدل على ذبحة غير مستقرة ويحتاج مراجعة عاجلة."
@@ -177,6 +243,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Temperature",
           "Weight",
           "Urine colour"
+        ],
+        optionsAr: [
+          "ضغط الدم",
+          "درجة الحرارة",
+          "الوزن",
+          "لون البول"
         ],
         correctIndex: 0,
         explanation: "Hypotension is a contraindication to nitrates.",
@@ -203,6 +275,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "10 minutes of arrival",
           "The next day"
         ],
+        optionsAr: [
+          "خلال ساعة واحدة",
+          "خلال 6 ساعات",
+          "خلال 10 دقائق من الوصول",
+          "اليوم التالي"
+        ],
         correctIndex: 2,
         explanation: "Early diagnosis allows timely reperfusion.",
         explanationAr: "التشخيص المبكر يتيح إعادة تروية في الوقت المناسب."
@@ -216,6 +294,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Metformin",
           "Furosemide only",
           "Chewed aspirin"
+        ],
+        optionsAr: [
+          "الباراسيتامول",
+          "الميتفورمين",
+          "الفوروسيميد فقط",
+          "الأسبرين المُمضغ"
         ],
         correctIndex: 3,
         explanation: "Aspirin blocks platelet aggregation and limits clot growth.",
@@ -231,6 +315,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Bed rest",
           "Diuretics"
         ],
+        optionsAr: [
+          "التدخل القلبي الجلدى الأولي (PCI)",
+          "المضادات الحيوية الفموية",
+          "الراحة في السرير",
+          "مدرات البول"
+        ],
         correctIndex: 0,
         explanation: "PCI directly opens the occluded artery.",
         explanationAr: "التدخل التاجي الأولي يفتح الشريان المسدود بالبالون والدعامة ويحفظ عضلة القلب."
@@ -244,6 +334,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Oxygen saturation is low",
           "Pain is mild",
           "Heart rate is normal"
+        ],
+        optionsAr: [
+          "دائماً لكل مريض",
+          "عندما يكون تشبع الأكسجين منخفضاً",
+          "عندما يكون الألم خفيفاً",
+          "عندما يكون معدل ضربات القلب طبيعياً"
         ],
         correctIndex: 1,
         explanation: "Unnecessary oxygen can be harmful in normoxic patients.",
@@ -259,6 +355,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "One with active internal bleeding",
           "One with nausea"
         ],
+        optionsAr: [
+          "مريض يعاني من ألم في الصدر",
+          "مريض يعاني من تعرق",
+          "مريض يعاني من نزيف داخلي نشط",
+          "مريض يعاني من غثيان"
+        ],
         correctIndex: 2,
         explanation: "Active bleeding is an absolute contraindication.",
         explanationAr: "النزف النشط مانع مطلق لحل الخثرة لأن الدواء سيزيد النزف ويهدد الحياة."
@@ -272,6 +374,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Within 24 hours",
           "Within 3 days",
           "Within 90 minutes"
+        ],
+        optionsAr: [
+          "خلال 12 ساعة",
+          "خلال 24 ساعة",
+          "خلال 3 أيام",
+          "خلال 90 دقيقة"
         ],
         correctIndex: 3,
         explanation: "Shorter ischaemic time preserves more myocardium.",
@@ -287,6 +395,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Hypertension",
           "Anxiety"
         ],
+        optionsAr: [
+          "احتشاء البطين الأيمن",
+          "الألم الشديد",
+          "ارتفاع ضغط الدم",
+          "القلق"
+        ],
         correctIndex: 0,
         explanation: "Right ventricular infarction is preload dependent and nitrates can cause profound hypotension.",
         explanationAr: "احتشاء البطين الأيمن يعتمد على الحمل المسبق والنيترات قد تسبب هبوطاً شديداً."
@@ -300,6 +414,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Bleeding, pulse and circulation at the wrist",
           "Gait",
           "Skin turgor"
+        ],
+        optionsAr: [
+          "أصوات الأمعاء",
+          "النزيف والنبض والدورة الدموية في المعصم",
+          "المشية",
+          "مرونة الجلد"
         ],
         correctIndex: 1,
         explanation: "Access-site bleeding and ischaemia are key complications.",
@@ -315,6 +435,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Ventricular fibrillation",
           "First-degree block"
         ],
+        optionsAr: [
+          "نظم جيبي",
+          "تسرع القلب الجيبي",
+          "رجفان بطيني",
+          "إحصار من الدرجة الأولى"
+        ],
         correctIndex: 2,
         explanation: "VF causes cardiac arrest and requires immediate defibrillation.",
         explanationAr: "الرجفان البطيني يسبب توقف القلب ويحتاج صدماً فورياً."
@@ -328,6 +454,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Give diuretic",
           "Give a large opioid dose",
           "Cautious IV fluid and check right-sided ECG"
+        ],
+        optionsAr: [
+          "إعطاء النترات",
+          "إعطاء مدر للبول",
+          "إعطاء جرعة كبيرة من الأوبيويد",
+          "سوائل وريدية بحذر وفحص تخطيط القلب للجانب الأيمن"
         ],
         correctIndex: 3,
         explanation: "Right ventricular involvement needs preload support rather than nitrates or diuretics.",
@@ -343,6 +475,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Oral analgesia only",
           "Discharge"
         ],
+        optionsAr: [
+          "العلاج بانحلال الفبرين خلال 30 دقيقة في حال عدم وجود موانع",
+          "الانتظار لإجراء القسطرة دون علاج",
+          "المسكنات الفموية فقط",
+          "الخروج من المستشفى"
+        ],
         correctIndex: 0,
         explanation: "When PCI is delayed, early fibrinolysis restores flow.",
         explanationAr: "عند تأخر التدخل فإن حل الخثرة المبكر يعيد التدفق."
@@ -356,6 +494,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Cardiogenic shock",
           "Pneumonia only",
           "Normal recovery"
+        ],
+        optionsAr: [
+          "القلق",
+          "صدمة قلبية المنشأ",
+          "التهاب رئوي فقط",
+          "تعافٍ طبيعي"
         ],
         correctIndex: 1,
         explanation: "Pump failure causes hypoperfusion and pulmonary congestion and is an emergency.",
@@ -382,6 +526,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Nausea",
           "Raised cardiac troponin"
         ],
+        optionsAr: [
+          "ألم الصدر",
+          "التعرق",
+          "الغثيان",
+          "ارتفاع التروبونين القلبي"
+        ],
         correctIndex: 3,
         explanation: "Troponin rises when myocardial cells die.",
         explanationAr: "التروبونين يتحرر من خلايا العضلة الميتة، وارتفاعه يؤكد احتشاء عضلة القلب."
@@ -395,6 +545,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Yes, always",
           "Yes, in all patients over 50",
           "Only at night"
+        ],
+        optionsAr: [
+          "لا، فهو يزيد من النزف دون فائدة",
+          "نعم، دائماً",
+          "نعم، في جميع المرضى فوق عمر 50",
+          "في الليل فقط"
         ],
         correctIndex: 0,
         explanation: "Fibrinolysis has not been shown to help NSTEMI.",
@@ -410,6 +566,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Chest X-ray only",
           "Blood culture"
         ],
+        optionsAr: [
+          "تحليل البول",
+          "التروبونين وتخطيط القلب الكهربائي",
+          "تصوير الصدر بالأشعة السينية فقط",
+          "زرع الدم"
+        ],
         correctIndex: 1,
         explanation: "Serial testing detects evolving injury.",
         explanationAr: "التروبونين المتسلسل مع تخطيط متكرر يكشف الأذية المتطورة حتى بعد اختفاء الألم."
@@ -423,6 +585,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Always asystole",
           "Normal",
           "Always atrial fibrillation"
+        ],
+        optionsAr: [
+          "يظهر دائماً ارتفاعاً في قطعة ST",
+          "يظهر دائماً توقف القلب الكهربائي",
+          "طبيعياً",
+          "يظهر دائماً رجفان أذيني"
         ],
         correctIndex: 2,
         explanation: "A normal first ECG does not exclude ACS.",
@@ -438,6 +606,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Mild anxiety",
           "Ongoing chest pain with haemodynamic instability"
         ],
+        optionsAr: [
+          "ألم زال",
+          "علامات حيوية طبيعية",
+          "قلق خفيف",
+          "ألم صدر مستمر مع عدم استقرار ديناميكي دموي"
+        ],
         correctIndex: 3,
         explanation: "Refractory ischaemia and instability need immediate revascularisation.",
         explanationAr: "الإقفار المستعصي وعدم الاستقرار يحتاجان إعادة تروية فورية."
@@ -451,6 +625,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Paracetamol and ibuprofen",
           "Metformin and insulin",
           "Furosemide and spironolactone"
+        ],
+        optionsAr: [
+          "الأسبرين ومثبط P2Y12 ومضاد للتخثر",
+          "الباراسيتامول والإيبوبروفين",
+          "الميتفورمين والإنسولين",
+          "الفوروسيميد والسبيرونولاكتون"
         ],
         correctIndex: 0,
         explanation: "Dual antiplatelets and anticoagulation limit thrombus.",
@@ -466,6 +646,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Assess consciousness",
           "Calculate drip rates"
         ],
+        optionsAr: [
+          "قياس الألم",
+          "تقدير الخطر وتوجيه توقيت تصوير الأوعية",
+          "تقييم مستوى الوعي",
+          "حساب معدلات التسريب"
+        ],
         correctIndex: 1,
         explanation: "It predicts mortality in ACS.",
         explanationAr: "مقياس GRACE يتنبأ بالوفيات في المتلازمة التاجية الحادة ويوجه توقيت القسطرة."
@@ -479,6 +665,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Uric acid",
           "Platelet count",
           "TSH"
+        ],
+        optionsAr: [
+          "الكالسيوم فقط",
+          "حمض البوليك",
+          "عدد الصفيحات الدموية",
+          "الهرمون المنبه للدرقية TSH"
         ],
         correctIndex: 2,
         explanation: "Heparin can cause thrombocytopenia.",
@@ -494,6 +686,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Advise more iron",
           "Report possible GI bleeding urgently"
         ],
+        optionsAr: [
+          "الطمأنة",
+          "إيقاف السوائل",
+          "النصح بتناول المزيد من الحديد",
+          "الإبلاغ عن احتمال حدوث نزف هضمي بشكل عاجل"
+        ],
         correctIndex: 3,
         explanation: "Antiplatelets increase the risk of gastrointestinal bleeding.",
         explanationAr: "مضادات الصفيحات تزيد خطر نزف الجهاز الهضمي، والبراز الأسود يستدعي إبلاغاً عاجلاً."
@@ -507,6 +705,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Wait until morning",
           "Give an antacid",
           "Discharge"
+        ],
+        optionsAr: [
+          "التصعيد العاجل لإجراء تصوير الأوعية الفوري",
+          "الانتظار حتى الصباح",
+          "إعطاء مضاد حموضة",
+          "التخريج"
         ],
         correctIndex: 0,
         explanation: "Refractory ischaemia is a very high-risk feature.",
@@ -522,6 +726,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "I will take them every other day",
           "I will stop before dental work without asking"
         ],
+        optionsAr: [
+          "سأوقفها عندما أتحسن",
+          "لن أوقف مضادات التخثر المزدوجة إلا إذا أخبرني طبيب القلبية بذلك",
+          "سأتناولها يوماً بعد يوم",
+          "سأتوقف قبل إجراء الأسنان دون السؤال"
+        ],
         correctIndex: 1,
         explanation: "Early discontinuation risks stent thrombosis.",
         explanationAr: "إيقاف مضادات الصفيحات مبكراً بعد الدعامة يخاطر بتخثرها، فلا يتوقف إلا بقرار طبي."
@@ -535,6 +745,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Patient with indigestion",
           "NSTEMI with new ventricular tachycardia and chest pain",
           "Patient awaiting discharge teaching"
+        ],
+        optionsAr: [
+          "ذبحة صدرية مستقرة بعد التمارين",
+          "مريض يعاني من عسر الهضم",
+          "احتشاء عضلة القلب بدون ارتفاع قطعة ST مع تسرع قلب بطيني جديد وألم في الصدر",
+          "مريض ينتظر تعليمات التخريج"
         ],
         correctIndex: 2,
         explanation: "Ventricular arrhythmia with ischaemia is immediately life threatening.",
@@ -561,6 +777,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Ascites only",
           "Jaundice"
         ],
+        optionsAr: [
+          "خرخرة رئوية وضيق في التنفس",
+          "وذمة محيطية فقط",
+          "استسقاء بطني فقط",
+          "يرقان"
+        ],
         correctIndex: 0,
         explanation: "Blood backs up into the lungs.",
         explanationAr: "فشل البطين الأيسر يرفع ضغط الشعيرات فيرتشح سائل إلى الحويصلات ويسبب خراخر وضيق نفس."
@@ -574,6 +796,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Peripheral oedema and raised JVP",
           "Crackles only",
           "Wheeze only"
+        ],
+        optionsAr: [
+          "قشع وردي رغوي",
+          "وذمة محيطية واختلاف في ضغط الوريد الوداجي",
+          "خرخرة فقط",
+          "أزيز فقط"
         ],
         correctIndex: 1,
         explanation: "Blood backs up into systemic veins.",
@@ -589,6 +817,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Daily weight",
           "Sleep length"
         ],
+        optionsAr: [
+          "الشهية",
+          "لون الجلد",
+          "الوزن اليومي",
+          "مدة النوم"
+        ],
         correctIndex: 2,
         explanation: "Rapid weight gain reflects fluid, not fat.",
         explanationAr: "الزيادة السريعة في الوزن تعكس السوائل لا الدهون."
@@ -602,6 +836,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Uric acid",
           "Vitamin D",
           "BNP or NT-proBNP"
+        ],
+        optionsAr: [
+          "السكر التراكمي HbA1c",
+          "حمض البوليك",
+          "فيتامين D",
+          "الببتيد الناتريوتريك البشري BNP أو NT-proBNP"
         ],
         correctIndex: 3,
         explanation: "Natriuretic peptides rise with ventricular stretch.",
@@ -617,6 +857,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Reduce fluids to zero",
           "Exercise heavily"
         ],
+        optionsAr: [
+          "الاتصال بفريق قصور القلب على الفور",
+          "الانتظار أسبوعاً",
+          "خفض السوائل إلى الصفر",
+          "ممارسة التمارين الرياضية بقوة"
+        ],
         correctIndex: 0,
         explanation: "Early adjustment of diuretics can prevent decompensation.",
         explanationAr: "تعديل مدر البول مبكراً عند زيادة الوزن قد يمنع التدهور الحاد ويُجرى في العيادة."
@@ -630,6 +876,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Breathlessness when lying flat",
           "Chest pain",
           "Cough at night only"
+        ],
+        optionsAr: [
+          "ضيق التنفس عند الجهد فقط",
+          "ضيق التنفس عند الاستلقاء بشكل مسطح",
+          "ألم الصدر",
+          "السعال ليلاً فقط"
         ],
         correctIndex: 1,
         explanation: "Lying flat increases venous return and pulmonary congestion.",
@@ -645,6 +897,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "50 per cent or above",
           "Exactly 40 per cent only"
         ],
+        optionsAr: [
+          "أقل من 30 بالمئة",
+          "صفر",
+          "50 بالمئة أو أعلى",
+          "40 بالمئة بالضبط فقط"
+        ],
         correctIndex: 2,
         explanation: "Preserved ejection fraction is 50 per cent or higher with symptoms.",
         explanationAr: "الجزء المقذوف المحفوظ 50 بالمئة أو أعلى مع الأعراض."
@@ -658,6 +916,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Low-salt diet",
           "Regular weights",
           "Excess salt and missed diuretic doses"
+        ],
+        optionsAr: [
+          "الراحة الكافية",
+          "نظام غذائي منخفض الصوديوم",
+          "الأوزان المنتظمة",
+          "الإفراط في الملح وتفويت جرعات مدرات البول"
         ],
         correctIndex: 3,
         explanation: "Salt and missed doses lead to fluid retention.",
@@ -673,6 +937,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Clubbing",
           "Rash"
         ],
+        optionsAr: [
+          "احتقان الوريد الوداجي والوذمة",
+          "الأزيز",
+          "تعجر الأصابع",
+          "الطفح الجلدي"
+        ],
         correctIndex: 0,
         explanation: "Elevated venous pressure appears in the neck veins and legs.",
         explanationAr: "ارتفاع الضغط الوريدي يظهر في أوردة العنق والساقين."
@@ -686,6 +956,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Sit upright, give oxygen and call for help",
           "Give oral fluids",
           "Take a urine sample"
+        ],
+        optionsAr: [
+          "الاستلقاء بشكل مسطح",
+          "الجلوس بوضعية منتصبة، وإعطاء الأكسجين، وطلب المساعدة",
+          "إعطاء سوائل فموية",
+          "أخذ عينة بول"
         ],
         correctIndex: 1,
         explanation: "This is acute pulmonary oedema, an emergency.",
@@ -701,6 +977,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Cool skin, confusion and low urine output",
           "Pink mucosa"
         ],
+        optionsAr: [
+          "جلد دافئ",
+          "ارتفاع إخراج البول",
+          "جلد بارد، والارتباك، وانخفاض إخراج البول",
+          "غشاء مخاطي وردي"
+        ],
         correctIndex: 2,
         explanation: "Poor perfusion affects brain, skin and kidneys.",
         explanationAr: "ضعف التروية يظهر ببرودة الجلد وتشوش وذهاب البول قبل هبوط الضغط."
@@ -714,6 +996,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "To lower blood pressure",
           "To avoid scales",
           "To get a consistent comparable measurement"
+        ],
+        optionsAr: [
+          "لإنقاص الوزن",
+          "لخفض ضغط الدم",
+          "لتجنب الميزان",
+          "للحصول على قياس ثابت وقابل للمقارنة"
         ],
         correctIndex: 3,
         explanation: "Consistent conditions make changes reflect fluid shifts.",
@@ -740,6 +1028,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Anticonvulsants",
           "Antihistamines"
         ],
+        optionsAr: [
+          "المضادات الحيوية",
+          "مُدرَّرات البول العروية",
+          "مُضادّات التشنُّج",
+          "مُضادّات الهيستامين"
+        ],
         correctIndex: 1,
         explanation: "Loop diuretics remove excess fluid and relieve symptoms.",
         explanationAr: "المدرات العروية تزيل السوائل الزائدة وتخفف الأعراض."
@@ -753,6 +1047,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Unrelated",
           "A common side effect",
           "Always pneumonia"
+        ],
+        optionsAr: [
+          "علامة على الشفاء",
+          "غير مرتبط",
+          "أثر جانبي شائع",
+          "التهاب رئوي دائماً"
         ],
         correctIndex: 2,
         explanation: "Bradykinin accumulation causes the cough.",
@@ -768,6 +1068,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Height",
           "Fluid retention"
         ],
+        optionsAr: [
+          "فقدان الدهون فقط",
+          "اكتساب الكتلة العضلية",
+          "الطول",
+          "احتباس السوائل"
+        ],
         correctIndex: 3,
         explanation: "Weight rises quickly as fluid accumulates.",
         explanationAr: "احتباس السوائل يرفع الوزن كيلوغرامات في أيام، لذا الوزن اليومي أدق من فحص الوذمة."
@@ -781,6 +1087,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Temperature",
           "Blood glucose",
           "Peak flow"
+        ],
+        optionsAr: [
+          "النبض القمي",
+          "درجة الحرارة",
+          "سُكَّري الدم",
+          "معدُّل التدفقَّ الذروي"
         ],
         correctIndex: 0,
         explanation: "Hold and report if the pulse is below 60 per minute.",
@@ -796,6 +1108,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Hyperphosphataemia",
           "Hypermagnesaemia only"
         ],
+        optionsAr: [
+          "فرط صوديوم الدم",
+          "نقص بوتاسيوم الدم",
+          "فرط فوسفات الدم",
+          "فرط مغنيسيوم الدم فقط"
+        ],
         correctIndex: 1,
         explanation: "Low potassium sensitises the myocardium to digoxin.",
         explanationAr: "نقص البوتاسيوم يحسس العضلة القلبية للديجوكسين."
@@ -809,6 +1127,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Hair loss",
           "Nausea and yellow-green visual halos",
           "Tinnitus only"
+        ],
+        optionsAr: [
+          "جفاف الفم",
+          "تساقط الشعر",
+          "الغثيان والهالات البصرية صفراء اللون مائلة للخضرة",
+          "الطنين في الأذنين فقط"
         ],
         correctIndex: 2,
         explanation: "Visual disturbance and nausea are typical early signs.",
@@ -824,6 +1148,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Infection",
           "Postural hypotension from volume loss"
         ],
+        optionsAr: [
+          "نقص سُكَّري الدم فقط",
+          "القلق",
+          "العدوى",
+          "هبوط ضغط الدم الانتصابي الناتج عن فقدان السوائل"
+        ],
         correctIndex: 3,
         explanation: "Diuresis can lower blood volume and pressure on standing.",
         explanationAr: "إدرار البول يقلل حجم الدم فيسبب هبوط ضغط وضعي ودواراً عند الوقوف."
@@ -837,6 +1167,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "I will add salt for flavour",
           "I will stop pills when swelling goes",
           "I will avoid all activity"
+        ],
+        optionsAr: [
+          "سأقوم بوزن نفسي كل صباح والإبلاغ عن أي زيادات سريعة",
+          "سأضيف الملح لإضفاء النكهة",
+          "سأوقف الأدوية عندما يزول التورم",
+          "سأتجنب جميع الأنشطة"
         ],
         correctIndex: 0,
         explanation: "Daily weights allow early treatment adjustment.",
@@ -852,6 +1188,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Omeprazole",
           "Amoxicillin"
         ],
+        optionsAr: [
+          "باراسيتامول",
+          "سبيرونولاكتون",
+          "أوميبرازول",
+          "أموكسيسيلين"
+        ],
         correctIndex: 1,
         explanation: "Potassium-sparing drugs can cause hyperkalaemia.",
         explanationAr: "الأدوية الحافظة للبوتاسيوم قد تسبب فرط بوتاسيوم."
@@ -865,6 +1207,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Lower urine output",
           "Increased urine output with improved breathing",
           "Louder crackles"
+        ],
+        optionsAr: [
+          "زيادة الوزن",
+          "انخفاض إخراج البول",
+          "زيادة إخراج البول مع تحسن التنفس",
+          "أصوات خروشة أعلى صوتاً"
         ],
         correctIndex: 2,
         explanation: "Diuresis reduces pulmonary congestion.",
@@ -880,6 +1228,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "One with normal activity",
           "One with new orthopnoea and weight gain of 3 kg in two days"
         ],
+        optionsAr: [
+          "مريض ذو وزن مستقر",
+          "مريض لا يعاني من أي أعراض",
+          "مريض يمارس نشاطاً طبيعياً",
+          "مريض يعاني من ضيق التنفس الاستلقائي الجديد وزيادة في الوزن قدرها 3 كغم خلال يومين"
+        ],
         correctIndex: 3,
         explanation: "These signs indicate acute decompensation.",
         explanationAr: "ضيق نفس بالاستلقاء مع زيادة 3 كغ في يومين يعني تدهوراً حاداً يحتاج مراجعة عاجلة."
@@ -893,6 +1247,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Inappropriate",
           "A medication error",
           "Unnecessary"
+        ],
+        optionsAr: [
+          "إجراء مناسب، وينبغي الإبلاغ عنه",
+          "غير مناسب",
+          "خطأ دوائي",
+          "غير ضروري"
         ],
         correctIndex: 0,
         explanation: "Symptomatic bradycardia is a reason to withhold and escalate.",
@@ -919,6 +1279,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "140/90 mmHg or higher",
           "90/50 mmHg"
         ],
+        optionsAr: [
+          "110/70 ملم زئبق",
+          "100/60 ملم زئبق",
+          "140/90 ملم زئبق أو أعلى",
+          "90/50 ملم زئبق"
+        ],
         correctIndex: 2,
         explanation: "Persistently raised readings define hypertension.",
         explanationAr: "القراءات المرتفعة المستمرة تعرّف ارتفاع الضغط."
@@ -932,6 +1298,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "An accurate reading",
           "No reading",
           "A falsely high reading"
+        ],
+        optionsAr: [
+          "قراءة منخفضة كاذبة",
+          "قراءة دقيقة",
+          "بدون قراءة",
+          "قراءة مرتفعة كاذبة"
         ],
         correctIndex: 3,
         explanation: "A small cuff needs more pressure to occlude the artery.",
@@ -947,6 +1319,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Smoking more",
           "Sitting more"
         ],
+        optionsAr: [
+          "تقليل تناول الملح",
+          "إضافة الملح",
+          "زيادة التدخين",
+          "الجلوس لفترات أطول"
+        ],
         correctIndex: 0,
         explanation: "Lower sodium reduces fluid retention and vascular tension.",
         explanationAr: "الصوديوم الأقل يقلل احتباس السوائل وتوتر الأوعية."
@@ -960,6 +1338,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Kidneys",
           "Nails",
           "Teeth"
+        ],
+        optionsAr: [
+          "الشعر",
+          "الكليتان",
+          "الأظافر",
+          "الأسنان"
         ],
         correctIndex: 1,
         explanation: "Small renal vessels are damaged by high pressure.",
@@ -975,6 +1359,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Dry cough and dizziness",
           "Insomnia only"
         ],
+        optionsAr: [
+          "فقدان الوزن",
+          "نمو الشعر",
+          "السعال الجاف والدوار",
+          "الأرق فقط"
+        ],
         correctIndex: 2,
         explanation: "Cough and first-dose hypotension are common.",
         explanationAr: "السعال الجاف وهبوط الضغط بعد الجرعة الأولى أشهر آثار مثبطات ACE."
@@ -988,6 +1378,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Arm hanging",
           "Talking during measurement",
           "Seated rest five minutes with arm supported at heart level"
+        ],
+        optionsAr: [
+          "الوقوف فوراً",
+          "تدلي الذراع",
+          "التحدث أثناء القياس",
+          "الجلوس للاستراحة مدة خمس دقائق مع دعم الذراع عند مستوى القلب"
         ],
         correctIndex: 3,
         explanation: "Posture, rest and arm position all change readings.",
@@ -1003,6 +1399,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "ARB with thiazide-like diuretic",
           "Calcium blocker with thiazide-like diuretic"
         ],
+        optionsAr: [
+          "مُثبِّط الإنزيم المحول للأنجيوتنسين مع حابس مستقبلات الأنجيوتنسين",
+          "مُثبِّط الإنزيم المحول للأنجيوتنسين مع حاصي قنوات الكالسيوم",
+          "حابس مستقبلات الأنجيوتنسين مع مُدرَّر بول شبيه بالثيازيد",
+          "حاصي قنوات الكالسيوم مع مُدرَّر بول شبيه بالثيازيد"
+        ],
         correctIndex: 0,
         explanation: "Dual RAS blockade increases hyperkalaemia and kidney injury.",
         explanationAr: "الحصر المزدوج للرينين يزيد فرط البوتاسيوم وأذية الكلى."
@@ -1016,6 +1418,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Hypertension is usually silent and treatment is long term",
           "He is cured",
           "Stopping is safe"
+        ],
+        optionsAr: [
+          "الأدوية مخصصة للأعراض فقط",
+          "ارتفاع ضغط الدم غالباً ما يكون صامتاً والعلاج طويل الأمد",
+          "أنه قد شفي",
+          "التوقف عن العلاج آمن"
         ],
         correctIndex: 1,
         explanation: "Feeling well does not mean pressure is controlled.",
@@ -1031,6 +1439,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Retinal haemorrhage",
           "Clear fundus"
         ],
+        optionsAr: [
+          "كرياتينين طبيعي",
+          "بول طبيعي",
+          "نزيف الشبكية",
+          "قاع عين صافٍ"
+        ],
         correctIndex: 2,
         explanation: "The retina shows vascular damage early.",
         explanationAr: "تصوير الشبكية يكشف تضييق الأوعية والنزف مبكراً قبل ظهور الأعراض."
@@ -1044,6 +1458,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Encourage walking",
           "Give a salty drink",
           "Escalate urgently for monitored controlled reduction"
+        ],
+        optionsAr: [
+          "إعطاء جرعة فموية كبيرة وإرساله للمنزل",
+          "تشجيع المشي",
+          "إعطاء مشروب غني بالملح",
+          "التصعيد العاجل من أجل خفض الضغط بشكل مُراقب ومضبوط"
         ],
         correctIndex: 3,
         explanation: "This is a hypertensive emergency, and too rapid a drop can cause ischaemia.",
@@ -1059,6 +1479,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "High glucose only",
           "High magnesium"
         ],
+        optionsAr: [
+          "نقص البوتاسيوم",
+          "ارتفاع الكالسيوم فقط",
+          "ارتفاع السُكَّر فقط",
+          "ارتفاع المغنيسيوم"
+        ],
         correctIndex: 0,
         explanation: "Thiazides increase potassium loss.",
         explanationAr: "الثيازيدات تزيد إطراح البوتاسيوم، فيُراقب البوتاسيوم لأن نقصه يسبب ضعفاً واضطراب نظم."
@@ -1072,6 +1498,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Rise slowly from lying or sitting",
           "Stand for long periods",
           "Take extra doses"
+        ],
+        optionsAr: [
+          "النهوض بسرعة",
+          "النهوض ببطء من وضعية الاستلقاء أو الجلوس",
+          "الوقوف لفترات طويلة",
+          "تناول جرعات إضافية"
         ],
         correctIndex: 1,
         explanation: "Slow position change prevents postural hypotension.",
@@ -1098,6 +1530,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Asthma",
           "Stroke"
         ],
+        optionsAr: [
+          "نقص سكر الدم",
+          "فقر الدم",
+          "ربو",
+          "سكتة دماغية"
+        ],
         correctIndex: 3,
         explanation: "Blood pooling in the atria forms clots that can embolise to the brain.",
         explanationAr: "ركود الدم في الأذينين يشكل خثرات قد تنتقل إلى الدماغ."
@@ -1111,6 +1549,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "100 per minute",
           "120 per minute",
           "40 per minute only"
+        ],
+        optionsAr: [
+          "60 في الدقيقة",
+          "100 في الدقيقة",
+          "120 في الدقيقة",
+          "40 في الدقيقة فقط"
         ],
         correctIndex: 0,
         explanation: "The adult resting threshold is 60 beats per minute.",
@@ -1126,6 +1570,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Atropine",
           "Observation"
         ],
+        optionsAr: [
+          "أدينوسين",
+          "الإنعاش القلبي الرئوي وإزالة الفبركة",
+          "أتروبين",
+          "مراقبة"
+        ],
         correctIndex: 1,
         explanation: "VF is a shockable cardiac arrest rhythm.",
         explanationAr: "الرجفان البطيني نظم قابل للصدم، فيحتاج إنعاشاً قلبياً فورياً وصدمة كهربائية."
@@ -1139,6 +1589,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Document only",
           "Assess the patient",
           "Call the family"
+        ],
+        optionsAr: [
+          "كتم الإنذار",
+          "التوثيق فقط",
+          "تقييم المريض",
+          "الاتصال بالعائلة"
         ],
         correctIndex: 2,
         explanation: "Artefact is common and the patient's condition determines action.",
@@ -1154,6 +1610,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Intramuscularly",
           "As a rapid IV bolus followed by a flush"
         ],
+        optionsAr: [
+          "ببطء خلال 30 دقيقة",
+          "عن طريق الفم",
+          "في العضل",
+          "كحقنة وريدية سريعة تليها دفعة محلول ملحي"
+        ],
         correctIndex: 3,
         explanation: "Its half-life is seconds, so rapid delivery is essential.",
         explanationAr: "عمر النصف للأدينوزين ثوانٍ، فيُعطى دفعة وريدية سريعة مع غسل فوري."
@@ -1167,6 +1629,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Vagal manoeuvres only",
           "Oral beta blocker",
           "Observation"
+        ],
+        optionsAr: [
+          "تقويم نظم قلبي متزامن",
+          "مناورات مبهمية فقط",
+          "حاصر بيتا عن طريق الفم",
+          "مراقبة"
         ],
         correctIndex: 0,
         explanation: "Adverse signs require immediate electrical treatment.",
@@ -1182,6 +1650,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Amiodarone only",
           "Furosemide"
         ],
+        optionsAr: [
+          "أدينوسين",
+          "أتروبين",
+          "أميودارون فقط",
+          "فوروسيميد"
+        ],
         correctIndex: 1,
         explanation: "Atropine blocks vagal tone and raises the rate.",
         explanationAr: "الأتروبين يحجب المبهم فيرفع معدل القلب في بطء القلب العرضي."
@@ -1195,6 +1669,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "High vitamin D",
           "Low potassium",
           "Low sodium only"
+        ],
+        optionsAr: [
+          "انخفاض الحديد",
+          "ارتفاع فيتامين د",
+          "انخفاض البوتاسيوم",
+          "انخفاض الصوديوم فقط"
         ],
         correctIndex: 2,
         explanation: "Potassium is vital for myocardial repolarisation.",
@@ -1210,6 +1690,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Remove the dressing early",
           "Avoid strong magnets and carry the device card"
         ],
+        optionsAr: [
+          "رفع الذراع فوق الرأس بشكل متكرر",
+          "إجراء تصوير بالرنين المغناطيسي دون تحقق",
+          "إزالة الضماد مبكراً",
+          "تجنب المغناطيس القوي وحمل بطاقة الجهاز"
+        ],
         correctIndex: 3,
         explanation: "Magnets and some imaging can interfere with devices.",
         explanationAr: "المغناطيس وبعض أنواع التصوير قد تعطل الناظم، فيُتجنب ويُحمل بطاقة الجهاز."
@@ -1223,6 +1709,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Reassure",
           "Offer fluids",
           "Walk the patient"
+        ],
+        optionsAr: [
+          "التعامل مع الحالة كحالة غير مستقرة وطلب مساعدة طبية عاجلة",
+          "طمأنة المريض",
+          "تقديم سوائل",
+          "إمشاء المريض"
         ],
         correctIndex: 0,
         explanation: "Hypotension with AF is an adverse sign needing urgent treatment.",
@@ -1238,6 +1730,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Increase the dose",
           "Give aspirin"
         ],
+        optionsAr: [
+          "إعطاء الجرعة المعتادة",
+          "الإبلاغ بشكل عاجل وتعليق الجرعة التالية",
+          "زيادة الجرعة",
+          "إعطاء أسبرين"
+        ],
         correctIndex: 1,
         explanation: "An excess INR carries high bleeding risk and needs reversal assessment.",
         explanationAr: "ارتفاع INR يحمل خطر نزف عالياً ويحتاج تقييم عكس."
@@ -1251,6 +1749,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Atrial flutter with a pulse",
           "Pulseless ventricular tachycardia",
           "First-degree block"
+        ],
+        optionsAr: [
+          "تسرع القلب الجيبي",
+          "رفرفة أذينية مع نبض",
+          "تسرع القلب البطيني عديم النبض",
+          "إحصار قلبي من الدرجة الأولى"
         ],
         correctIndex: 2,
         explanation: "Pulseless VT is a shockable cardiac arrest rhythm.",
@@ -1277,6 +1781,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Ventricular repolarisation",
           "Atrial rest"
         ],
+        optionsAr: [
+          "إزالة الاستقطاب الأذيني",
+          "إزالة الاستقطاب البطيني",
+          "إعادة الاستقطاب البطيني",
+          "راحة الأذين"
+        ],
         correctIndex: 0,
         explanation: "The P wave records the spread of the impulse through the atria.",
         explanationAr: "موجة P تسجل انتشار النبض عبر الأذينين أي زوال استقطابهما."
@@ -1290,6 +1800,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Ventricular depolarisation",
           "Atrial repolarisation",
           "Rest"
+        ],
+        optionsAr: [
+          "إزالة الاستقطاب الأذيني",
+          "إزالة الاستقطاب البطيني",
+          "إعادة الاستقطاب الأذيني",
+          "الراحة"
         ],
         correctIndex: 1,
         explanation: "It reflects the contraction impulse in the ventricles.",
@@ -1305,6 +1821,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "0.2 seconds",
           "2 seconds"
         ],
+        optionsAr: [
+          "1 ثانية",
+          "0.04 ثانية",
+          "0.2 ثانية",
+          "2 ثانية"
+        ],
         correctIndex: 2,
         explanation: "Five large squares equal one second.",
         explanationAr: "كل خمسة مربعات كبيرة تساوي ثانية واحدة عند سرعة ورق 25 مم/ث."
@@ -1318,6 +1840,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Under 0.04 seconds",
           "Over 0.5 seconds",
           "0.12 to 0.20 seconds"
+        ],
+        optionsAr: [
+          "0.4 إلى 0.6 ثانية",
+          "أقل من 0.04 ثانية",
+          "أكثر من 0.5 ثانية",
+          "0.12 إلى 0.20 ثانية"
         ],
         correctIndex: 3,
         explanation: "This reflects normal AV node conduction delay.",
@@ -1333,6 +1861,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "150 per minute",
           "300 per minute"
         ],
+        optionsAr: [
+          "75 في الدقيقة",
+          "40 في الدقيقة",
+          "150 في الدقيقة",
+          "300 في الدقيقة"
+        ],
         correctIndex: 0,
         explanation: "300 divided by 4 is 75 beats per minute.",
         explanationAr: "عند سرعة 25 مم/ث: 300 مقسومة على 4 مربعات كبيرة تساوي 75 نبضة في الدقيقة."
@@ -1346,6 +1880,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Check the patient and leads",
           "Turn off the monitor",
           "Document asystole"
+        ],
+        optionsAr: [
+          "بدء الضغطات دون فحص",
+          "فحص المريض والأسلاك",
+          "إيقاف تشغيل الشاشة",
+          "التوثيق كحالة لا نظم قلبي"
         ],
         correctIndex: 1,
         explanation: "Disconnected electrodes can mimic asystole.",
@@ -1361,6 +1901,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Irregularly irregular QRS with no clear P waves",
           "Flat line"
         ],
+        optionsAr: [
+          "نظم منتظم مع موجة P قبل كل QRS",
+          "مركبات QRS عريضة ومنتظمة بمعدل 180",
+          "مركبات QRS غير منتظمة تماماً مع غياب موجات P الواضحة",
+          "خط مسطح"
+        ],
         correctIndex: 2,
         explanation: "Chaotic atrial activity produces irregular ventricular response.",
         explanationAr: "النشاط الأذيني الفوضوي ينتج استجابة بطينية غير منتظمة."
@@ -1374,6 +1920,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Second intercostal space, left",
           "Over the abdomen",
           "Fourth intercostal space, right sternal border"
+        ],
+        optionsAr: [
+          "المسافة الوربية الخامسة، خط منتصف الإبط الأيسر",
+          "المسافة الوربية الثانية، الجانب الأيسر",
+          "فوق البطن",
+          "المسافة الوربية الرابعة، حافة القص اليمنى"
         ],
         correctIndex: 3,
         explanation: "Correct placement is needed for accurate interpretation.",
@@ -1389,6 +1941,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Deep breathing",
           "Resting"
         ],
+        optionsAr: [
+          "تنظيف الأسنان أو الرعشة",
+          "النوم",
+          "التنفس العميق",
+          "الراحة"
+        ],
         correctIndex: 0,
         explanation: "Movement and tremor create irregular baseline.",
         explanationAr: "الحركة والارتعاش تخلقان خطاً قاعدياً غير منتظم."
@@ -1402,6 +1960,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Check electrodes for artefact",
           "Start CPR",
           "Give amiodarone"
+        ],
+        optionsAr: [
+          "إزالة الفبركة",
+          "فحص الأقطاب الكهربائية بحثاً عن التشويش",
+          "بدء الإعاشة القلبية الرئوية",
+          "إعطاء أميودارون"
         ],
         correctIndex: 1,
         explanation: "A conscious patient with a pulse cannot be in VF.",
@@ -1417,6 +1981,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Pulseless ventricular tachycardia",
           "Sinus bradycardia"
         ],
+        optionsAr: [
+          "تسرع القلب الجيبي",
+          "رجفان أذيني",
+          "تسرع القلب البطيني عديم النبض",
+          "بطء القلب الجيبي"
+        ],
         correctIndex: 2,
         explanation: "VT without a pulse is cardiac arrest and needs defibrillation.",
         explanationAr: "التسرع البطيني بلا نبض توقف قلب ويحتاج صدماً."
@@ -1430,6 +2000,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "60 per minute",
           "200 per minute",
           "120 per minute"
+        ],
+        optionsAr: [
+          "72 في الدقيقة",
+          "60 في الدقيقة",
+          "200 في الدقيقة",
+          "120 في الدقيقة"
         ],
         correctIndex: 3,
         explanation: "Twelve multiplied by ten gives 120 beats per minute.",
@@ -1456,6 +2032,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Absent",
           "Infected"
         ],
+        optionsAr: [
+          "يُسرب",
+          "ضيق",
+          "مفقود",
+          "مُصعد"
+        ],
         correctIndex: 1,
         explanation: "A stenotic valve obstructs forward blood flow.",
         explanationAr: "الصمام المتضيق يعيق التدفق الأمامي فيرتفع الضغط قبله ويقل النتاج القلبي."
@@ -1469,6 +2051,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Urinalysis",
           "Echocardiography",
           "Colonoscopy"
+        ],
+        optionsAr: [
+          "قياس التنفس",
+          "تحليل البول",
+          "تصوير صدى القلب",
+          "تنظير القولون"
         ],
         correctIndex: 2,
         explanation: "Echo shows valve structure, gradient and function.",
@@ -1484,6 +2072,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Insulin",
           "Lifelong warfarin"
         ],
+        optionsAr: [
+          "بدون أدوية",
+          "مضادات حيوية شهرياً",
+          "إنسولين",
+          "وارفارين مدى الحياة"
+        ],
         correctIndex: 3,
         explanation: "Mechanical valves are highly thrombogenic.",
         explanationAr: "الصمامات الميكانيكية شديدة التخثر فتحتاج وارفارين مدى الحياة."
@@ -1497,6 +2091,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Rash",
           "Diarrhoea",
           "Deafness"
+        ],
+        optionsAr: [
+          "إغماء مع الجهد",
+          "طفح جلدي",
+          "إسهال",
+          "صمم"
         ],
         correctIndex: 0,
         explanation: "Fixed outflow obstruction limits output during exertion.",
@@ -1512,6 +2112,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Increase intake suddenly",
           "Stop warfarin"
         ],
+        optionsAr: [
+          "تجنب جميع الخضروات",
+          "الحفاظ على ثبات تناول فيتامين K",
+          "زيادة تناول الطعام فجأة",
+          "إيقاف الوارفارين"
+        ],
         correctIndex: 1,
         explanation: "Sudden changes in vitamin K alter INR.",
         explanationAr: "التغير المفاجئ في فيتامين K يغير INR، فيُحفظ تناوله ثابتاً أسبوعياً."
@@ -1525,6 +2131,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "To prevent bleeding only",
           "Bacteria from the mouth can cause endocarditis",
           "To reduce BP"
+        ],
+        optionsAr: [
+          "الأسنان تؤثر على INR",
+          "منع النزف فقط",
+          "البكتيريا القادمة من الفم يمكن أن تسبب التهاب الشغاف",
+          "لخفض ضغط الدم"
         ],
         correctIndex: 2,
         explanation: "Oral bacteria can seed the prosthesis and cause infection.",
@@ -1540,6 +2152,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Gout",
           "Cardiac tamponade"
         ],
+        optionsAr: [
+          "إعتام عدسة العين",
+          "الأكزيما",
+          "النقرس",
+          "الاندحاس القلبى"
+        ],
         correctIndex: 3,
         explanation: "Pericardial bleeding can compress the heart.",
         explanationAr: "نزف التامور يضغط القلب فيمنع امتلاءه، وهذا الاندحاس طارئ."
@@ -1553,6 +2171,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Stroke only",
           "Hypoglycaemia",
           "Anaemia"
+        ],
+        optionsAr: [
+          "رجفان أذيني واحتقان رئوي",
+          "سكتة دماغية فقط",
+          "نقص سكر الدم",
+          "فقر الدم"
         ],
         correctIndex: 0,
         explanation: "Left atrial pressure rises and the atrium enlarges.",
@@ -1568,6 +2192,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "They need warfarin forever",
           "They cannot become infected"
         ],
+        optionsAr: [
+          "تدوم إلى الأبد",
+          "قد تحتاج إلى استبدال لاحقاً ولكن بمضادات تخثر أقل",
+          "تحتاج إلى وارفارين للأبد",
+          "لا يمكن أن تصاب بالعدوى"
+        ],
         correctIndex: 1,
         explanation: "Tissue valves degrade over time but are less thrombogenic.",
         explanationAr: "الصمامات النسيجية تتدهور بعد سنوات لكنها تحتاج تخثيراً أقل من الميكانيكية."
@@ -1581,6 +2211,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Reduce warfarin",
           "Report because stroke and valve thrombosis risk is raised",
           "Stop checks"
+        ],
+        optionsAr: [
+          "طمأنة",
+          "تقليل الوارفارين",
+          "الإبلاغ لأن خطر السكتة الدماغية وتخثر الصمام مرتفع",
+          "إيقاف الفحوصات"
         ],
         correctIndex: 2,
         explanation: "A subtherapeutic INR raises thrombosis risk.",
@@ -1596,6 +2232,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Ignore",
           "Avoid strenuous exertion and report for urgent review"
         ],
+        optionsAr: [
+          "ممارسة الرياضة أكثر",
+          "الصيام",
+          "تجاهل",
+          "تجنب المجهود البدني الشاق والإبلاغ للمراجعة العاجلة"
+        ],
         correctIndex: 3,
         explanation: "Syncope marks severe disease and risk of sudden death.",
         explanationAr: "الإغماء في تضيق الأبهر يدل على مرض شديد وخطر موت مفاجئ ويحتاج تقييماً عاجلاً."
@@ -1609,6 +2251,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Anxiety",
           "Dehydration",
           "Reflux"
+        ],
+        optionsAr: [
+          "التهاب الشغاف الصمامي الصناعي",
+          "قلق",
+          "جفاف",
+          "ارتجاع"
         ],
         correctIndex: 0,
         explanation: "Fever with new murmur needs blood cultures and urgent review.",
@@ -1635,6 +2283,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Staphylococcus aureus",
           "Influenza"
         ],
+        optionsAr: [
+          "المبيضات فقط",
+          "المطثية",
+          "المكورات العنقودية الذهبية",
+          "الإنفلونزا"
+        ],
         correctIndex: 2,
         explanation: "S. aureus is the commonest cause, especially in IV drug use.",
         explanationAr: "المكورات الذهبية هي الأشيع خاصة مع الحقن الوريدي."
@@ -1648,6 +2302,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Only at night",
           "Only once",
           "Before starting antibiotics"
+        ],
+        optionsAr: [
+          "بعد المضادات الحيوية",
+          "في الليل فقط",
+          "مرة واحدة فقط",
+          "قبل بدء المضادات الحيوية"
         ],
         correctIndex: 3,
         explanation: "Antibiotics reduce culture yield.",
@@ -1663,6 +2323,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Mild headache",
           "Normal valves"
         ],
+        optionsAr: [
+          "صمام القلب الصناعي",
+          "حساسية موسمية",
+          "صداع خفيف",
+          "صمامات طبيعية"
+        ],
         correctIndex: 0,
         explanation: "Prosthetic material is easily colonised.",
         explanationAr: "الصمام الصناعي سطح غريب يُستعمر بالبكتيريا بسهولة، وهو أعلى عوامل الخطر."
@@ -1676,6 +2342,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "4 to 6 weeks",
           "3 days",
           "1 hour"
+        ],
+        optionsAr: [
+          "يوم واحد",
+          "من 4 إلى 6 أسابيع",
+          "3 أيام",
+          "ساعة واحدة"
         ],
         correctIndex: 1,
         explanation: "Vegetations are poorly penetrated by antibiotics.",
@@ -1691,6 +2363,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Osler nodes",
           "Ascites"
         ],
+        optionsAr: [
+          "أزيز",
+          "دُّرَاق",
+          "عقد أوسلر",
+          "استسقاء"
+        ],
         correctIndex: 2,
         explanation: "Osler nodes are painful nodules on the fingertips.",
         explanationAr: "عقد أوسلر عقيدات مؤلمة في أطراف الأصابع من التهاب الأوعية الصغيرة."
@@ -1704,6 +2382,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Hypoglycaemia only",
           "Migraine",
           "Embolic stroke"
+        ],
+        optionsAr: [
+          "قلق",
+          "نقص سكر الدم فقط",
+          "صداع نصفي",
+          "سكتة دماغية صمامية"
         ],
         correctIndex: 3,
         explanation: "Vegetations can embolise to the brain.",
@@ -1719,6 +2403,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "One with hypertension",
           "One with mild asthma"
         ],
+        optionsAr: [
+          "شخص لديه صمام قلب صناعي",
+          "شخص لديه عيب حاجز أذيني ملتئم",
+          "شخص لديه ارتفاع ضغط الدم",
+          "شخص لديه ربو خفيف"
+        ],
         correctIndex: 0,
         explanation: "Prophylaxis is reserved for the highest-risk cardiac patients.",
         explanationAr: "الوقاية بالمضادات محصورة بأعلى المرضى خطراً كحامل الصمام الصناعي."
@@ -1732,6 +2422,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Signs of heart failure",
           "Taste",
           "Sleep position"
+        ],
+        optionsAr: [
+          "نمو الشعر",
+          "علامات فشل القلب",
+          "حاسة التذوق",
+          "وضع النوم"
         ],
         correctIndex: 1,
         explanation: "Valve destruction can cause acute regurgitation and failure.",
@@ -1747,6 +2443,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Support services and the risk of reinfection",
           "Ignore fever"
         ],
+        optionsAr: [
+          "مواصلة التعاطي بأمان",
+          "إيقاف المضادات الحيوية",
+          "خدمات الدعم وخطر الإصابة بالعدوى مرة أخرى",
+          "تجاهل الحمى"
+        ],
         correctIndex: 2,
         explanation: "Addressing the cause reduces recurrence.",
         explanationAr: "معالجة مصدر العدوى وتأهيل المريض يقللان خطر إعادة الإصابة."
@@ -1760,6 +2462,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Fatigue",
           "Nausea",
           "Acute heart failure from valve destruction"
+        ],
+        optionsAr: [
+          "حمى خفيفة",
+          "إرهاق",
+          "غثيان",
+          "فشل القلب الحاد الناتج عن تلف الصمام"
         ],
         correctIndex: 3,
         explanation: "Haemodynamic failure from valve damage needs surgery.",
@@ -1775,6 +2483,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Dehydration",
           "Normal variant"
         ],
+        optionsAr: [
+          "خراج جذر الأبهر",
+          "تحسن",
+          "جفاف",
+          "متغير طبيعي"
+        ],
         correctIndex: 0,
         explanation: "Abscess near the conduction system causes heart block.",
         explanationAr: "خراج جذر الأبهر قرب جهاز التوصيل يسبب حصاراً قلبياً."
@@ -1788,6 +2502,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Collect from separate venepuncture sites with aseptic technique",
           "Take after the first antibiotic dose",
           "Use non-sterile gloves"
+        ],
+        optionsAr: [
+          "الأخذ كلها من خط وريدي واحد",
+          "الجمع من مواقع وخز وريدي منفصلة باستخدام تقنية تعقيم",
+          "الأخذ بعد الجرعة الأولى من المضاد الحيوي",
+          "استخدام قفازات غير معقمة"
         ],
         correctIndex: 1,
         explanation: "Separate sites prove persistent bacteraemia and limit contamination.",
@@ -1814,6 +2534,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Obesity, smoking and stress",
           "Venous stasis, endothelial injury and hypercoagulability"
         ],
+        optionsAr: [
+          "الحمى، الطفح الجلدي، والسعال",
+          "الألم، الاحمرار، والحرارة",
+          "السمنة، التدخين، والإجهاد",
+          "الركود الوريدي، إصابة بطانة الأوعية الدموية، وفرط التخثر"
+        ],
         correctIndex: 3,
         explanation: "These three factors promote thrombus formation.",
         explanationAr: "ثلاثية فيرشو: ركود وريدي وأذية بطانة وفرط تخثر تحفز تكوّن الخثرة."
@@ -1827,6 +2553,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Bilateral hand tremor",
           "Rash on the trunk",
           "Headache"
+        ],
+        optionsAr: [
+          "تورم بطن الساق من جانب واحد مع الشعور بالألم عند اللمس",
+          "رعشة ثنائية الجانب في اليدين",
+          "طفح جلدي على الجذع",
+          "صداع"
         ],
         correctIndex: 0,
         explanation: "Venous obstruction causes unilateral swelling and pain.",
@@ -1842,6 +2574,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Dehydration",
           "Leg massage"
         ],
+        optionsAr: [
+          "الراحة في السرير",
+          "التعبئة المبكرة",
+          "الجفاف",
+          "تدليك الساق"
+        ],
         correctIndex: 1,
         explanation: "Movement activates the calf muscle pump.",
         explanationAr: "الحركة المبكرة تنشط مضخة عضلة الربلة وتدفع الدم الوريدي فتمنع الركود."
@@ -1855,6 +2593,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Calling the doctor",
           "Massaging the leg",
           "Resting the leg"
+        ],
+        optionsAr: [
+          "رفع الساق",
+          "الاستعانة بالطبيب",
+          "تدليك الساق",
+          "إراحة الساق"
         ],
         correctIndex: 2,
         explanation: "Massage could dislodge the clot and cause PE.",
@@ -1870,6 +2614,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Spirometry",
           "Compression ultrasound"
         ],
+        optionsAr: [
+          "تصوير الصدر بالأشعة السينية",
+          "تخطيط كهربية القلب (ECG)",
+          "قياس التنفس (Spirometry)",
+          "الموجات فوق الصوتية الضاغطة"
+        ],
         correctIndex: 3,
         explanation: "Ultrasound visualises the non-compressible vein.",
         explanationAr: "الموجات فوق الصوتية الضاغطة تُظهر الوريد غير القابل للانضغاط، وهي الفحص المرجعي."
@@ -1883,6 +2633,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Ignore bruises",
           "Double the dose if missed",
           "Take with aspirin"
+        ],
+        optionsAr: [
+          "الإبلاغ عن البراز الأسود، الدم في البول، أو الكدمات غير العادية",
+          "تجاهل الكدمات",
+          "مضاعفة الجرعة في حال نسيانها",
+          "التناول مع الأسبرين"
         ],
         correctIndex: 0,
         explanation: "Bleeding can indicate over-anticoagulation or injury.",
@@ -1898,6 +2654,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Immobile patients",
           "Pregnant patients"
         ],
+        optionsAr: [
+          "المرضى بعد العمليات الجراحية",
+          "مرض الشرايين المحيطية الشديد",
+          "المرضى غير القادرين على الحركة",
+          "المرضى الحوامل"
+        ],
         correctIndex: 1,
         explanation: "Compression may worsen limb ischaemia.",
         explanationAr: "الضغط على الطرف يفاقم نقص التروية في مرض الشرايين الطرفية الشديد."
@@ -1911,6 +2673,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Constipation",
           "Sudden breathlessness and pleuritic chest pain",
           "Hair loss"
+        ],
+        optionsAr: [
+          "حكة خفيفة في الساق",
+          "إمساك",
+          "ضيق التنفس المفاجئ وألم الصدر الجنبي",
+          "تساقط الشعر"
         ],
         correctIndex: 2,
         explanation: "The clot can travel to the pulmonary arteries.",
@@ -1926,6 +2694,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Rectally",
           "Subcutaneously"
         ],
+        optionsAr: [
+          "عن طريق الفم",
+          "داخل القراب",
+          "عن طريق الشرج",
+          "تحت الجلد"
+        ],
         correctIndex: 3,
         explanation: "It has predictable absorption by subcutaneous injection.",
         explanationAr: "الهيبارين منخفض الوزن الجزيئي يمتص بانتظام، لذا يُحقن تحت الجلد."
@@ -1939,6 +2713,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Normal variation",
           "Iron deficiency",
           "Dehydration"
+        ],
+        optionsAr: [
+          "نقص الصفيحات الناجم عن الهيبارين (HIT)",
+          "تغير طبيعي",
+          "نقص الحديد",
+          "الجفاف"
         ],
         correctIndex: 0,
         explanation: "HIT is a prothrombotic emergency and heparin must stop.",
@@ -1954,6 +2734,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Walk him",
           "Give oral fluids"
         ],
+        optionsAr: [
+          "تدليك الساق",
+          "الجلوس، إعطاء الأكسجين، وطلب المساعدة العاجلة",
+          "إمشاؤه (جعله يمشي)",
+          "إعطاء سوائل عن طريق الفم"
+        ],
         correctIndex: 1,
         explanation: "Suspected PE needs immediate oxygen and emergency treatment.",
         explanationAr: "الانصمام الرئوي المشتبه يحتاج أكسجيناً وعلاجاً طارئاً فوراً."
@@ -1967,6 +2753,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Short walk patient",
           "Post hip replacement with obesity and cancer",
           "Well hydrated runner"
+        ],
+        optionsAr: [
+          "مريض شاب نشط",
+          "مريض يمشي لفترات قصيرة",
+          "مريض خضع لعملية استبدال الورك مع سمنة ومرض سرطان",
+          "عداء متروي جيد الترطيب"
         ],
         correctIndex: 2,
         explanation: "Surgery, cancer and obesity combine multiple risks.",
@@ -1993,6 +2785,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Kidney",
           "Liver"
         ],
+        optionsAr: [
+          "الأوردة العميقة للساقين",
+          "الدماغ",
+          "الكلى",
+          "الكبد"
+        ],
         correctIndex: 0,
         explanation: "DVT clots travel through the right heart to the lungs.",
         explanationAr: "جلطات الخثار تنتقل عبر القلب الأيمن إلى الرئتين."
@@ -2006,6 +2804,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Sudden breathlessness",
           "Rash",
           "Itch"
+        ],
+        optionsAr: [
+          "فقدان السمع التدريجي",
+          "ضيق التنفس المفاجئ",
+          "طفح جلدي",
+          "حكة"
         ],
         correctIndex: 1,
         explanation: "Obstructed pulmonary flow causes acute dyspnoea.",
@@ -2021,6 +2825,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "CT pulmonary angiography",
           "Urinalysis"
         ],
+        optionsAr: [
+          "قياس التنفس (Spirometry)",
+          "اختبار الجلد",
+          "تصوير الأوعية الرئوية بالرنين المقطعي (CTPA)",
+          "تحليل البول"
+        ],
         correctIndex: 2,
         explanation: "It directly shows filling defects in pulmonary arteries.",
         explanationAr: "يُظهر مباشرة عيوب الامتلاء في الشرايين الرئوية."
@@ -2034,6 +2844,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Reduce fever",
           "Slow the heart",
           "Correct hypoxaemia"
+        ],
+        optionsAr: [
+          "خفض سكر الدم",
+          "تقليل الحمى",
+          "إبطاء ضربات القلب",
+          "تصحيح نقص أوكسجين الدم"
         ],
         correctIndex: 3,
         explanation: "The obstruction reduces oxygenation.",
@@ -2049,6 +2865,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Normal blood pressure",
           "Warm calves"
         ],
+        optionsAr: [
+          "انخفاض ضغط الدم مع ارتفاع الضغط الوريدي الوداجي (JVP)",
+          "سعال خفيف",
+          "ضغط دم طبيعي",
+          "بطون ساقين دافئتين"
+        ],
         correctIndex: 0,
         explanation: "Right ventricular failure with shock signals massive PE.",
         explanationAr: "فشل البطين الأيمن مع الصدمة يدل على انصمام ضخم."
@@ -2062,6 +2884,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Anticoagulant",
           "Beta blocker",
           "Antihistamine"
+        ],
+        optionsAr: [
+          "مضاد حيوى",
+          "مضاد التخثر",
+          "حاصر بيتا",
+          "مضاد الهيستامين"
         ],
         correctIndex: 1,
         explanation: "Anticoagulation prevents clot extension while the body dissolves it.",
@@ -2077,6 +2905,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Thrombolytic such as alteplase",
           "Omeprazole"
         ],
+        optionsAr: [
+          "باراسيتامول",
+          "ميتوبرولول",
+          "مذيب الخثرة مثل ألتيبلاز (Alteplase)",
+          "أوميبرازول"
+        ],
         correctIndex: 2,
         explanation: "Thrombolysis rapidly dissolves clot and restores flow.",
         explanationAr: "حل الخثرة بالألتيبلاز يذيب الجلطة سريعاً ويعيد التدفق في الصدمة الرئوية."
@@ -2090,6 +2924,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Consciousness",
           "Nutrition",
           "Pre-test probability of VTE"
+        ],
+        optionsAr: [
+          "شدة الألم",
+          "مستوى الوعي",
+          "التغذية",
+          "الاحتمالية قبل الاختبار للإصابة بالانصمام الخثاري الوريدي (VTE)"
         ],
         correctIndex: 3,
         explanation: "It guides the choice between D-dimer and imaging.",
@@ -2105,6 +2945,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Head down",
           "Prone"
         ],
+        optionsAr: [
+          "شبه المنتصب",
+          "مستوٍ",
+          "الرأس للأسفل",
+          "مستلقٍ على البطن"
+        ],
         correctIndex: 0,
         explanation: "Upright positioning improves ventilation and comfort.",
         explanationAr: "الجلوس المعتدل يحسن تهوية قواعد الرئتين ويريح المريض."
@@ -2118,6 +2964,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Starting anticoagulation before imaging if suspicion is high",
           "Giving antibiotics only",
           "Discharge"
+        ],
+        optionsAr: [
+          "الانتظار بدون علاج",
+          "بدء العلاج المضاد للتخثر قبل التصوير إذا كان الشك كبيراً",
+          "إعطاء مضادات حيوية فقط",
+          "الخروج من المستشفى"
         ],
         correctIndex: 1,
         explanation: "Delay in treatment increases mortality.",
@@ -2133,6 +2985,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Overloading the failing right ventricle",
           "Allergy"
         ],
+        optionsAr: [
+          "نقص سكر الدم",
+          "استجابة طبيعية",
+          "إرهاق البطين الأيمن الفاشل",
+          "حساسية"
+        ],
         correctIndex: 2,
         explanation: "Excess fluid distends the right ventricle and impairs filling of the left.",
         explanationAr: "السوائل الزائدة تمدد البطين الأيمن وتعيق امتلاء الأيسر."
@@ -2146,6 +3004,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Calf pain for 2 days",
           "Question about stockings",
           "Sudden dyspnoea, BP 80/50 and SpO2 85 per cent after surgery"
+        ],
+        optionsAr: [
+          "تورم الساق فقط",
+          "ألم بطن الساق لمدة يومين",
+          "سؤال حول الجوارب الضاغطة",
+          "ضيق تنفس مفاجئ، ضغط دم 80/50، وSpO2 85 بالمئة بعد الجراحة"
         ],
         correctIndex: 3,
         explanation: "This pattern suggests massive PE and life-threatening instability.",
@@ -2172,6 +3036,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Montelukast",
           "Prednisolone"
         ],
+        optionsAr: [
+          "بيكلوميثازون",
+          "سالبوتامول",
+          "مونتي لوكاست",
+          "بريدنيزولون"
+        ],
         correctIndex: 1,
         explanation: "Salbutamol rapidly relaxes bronchial smooth muscle.",
         explanationAr: "السالبوتامول يرخي العضلة الملساء القصبية بسرعة."
@@ -2185,6 +3055,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Ipratropium",
           "Inhaled corticosteroid",
           "Adrenaline"
+        ],
+        optionsAr: [
+          "سالبوتامول",
+          "إبراتروبيوم",
+          "مخفف التهاب استنشاقي",
+          "أدرينالين"
         ],
         correctIndex: 2,
         explanation: "Steroids reduce airway inflammation and attack frequency.",
@@ -2200,6 +3076,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Exercise",
           "Rinse the mouth"
         ],
+        optionsAr: [
+          "تناول الطعام فوراً",
+          "الاستلقاء",
+          "ممارسة التمارين الرياضية",
+          "المضمضة بالماء"
+        ],
         correctIndex: 3,
         explanation: "This prevents oral thrush and hoarseness.",
         explanationAr: "الغرغرة بعد الاستنشاق تقلل ترسب الستيرويد في الفم فتمنع القلاع وبحة الصوت."
@@ -2213,6 +3095,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Mild disease",
           "Recovery",
           "Normal"
+        ],
+        optionsAr: [
+          "انسداد مهدد للحياة",
+          "مرض خفيف",
+          "تعافي",
+          "طبيعي"
         ],
         correctIndex: 0,
         explanation: "Airflow is too low to produce wheeze.",
@@ -2228,6 +3116,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Vitamin C",
           "Omeprazole"
         ],
+        optionsAr: [
+          "باراسيتامول",
+          "بروبرانولول",
+          "فيتامين C",
+          "اوميبرازول"
+        ],
         correctIndex: 1,
         explanation: "Non-selective beta blockers cause bronchospasm.",
         explanationAr: "حاصرات بيتا غير الانتقائية تسبب تشنجاً قصبياً."
@@ -2241,6 +3135,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "88 to 92 per cent",
           "94 to 98 per cent",
           "100 per cent only"
+        ],
+        optionsAr: [
+          "80 إلى 85 بالمئة",
+          "88 إلى 92 بالمئة",
+          "94 إلى 98 بالمئة",
+          "100 بالمئة فقط"
         ],
         correctIndex: 2,
         explanation: "This corrects hypoxaemia without over-oxygenation.",
@@ -2256,6 +3156,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Pulse 90",
           "Peak flow under 33 per cent of best"
         ],
+        optionsAr: [
+          "تدفق ذروي 80 بالمئة",
+          "التحدث بجمل كاملة",
+          "النبض 90",
+          "تدفق ذروي أقل من 33 بالمئة من الأفضل"
+        ],
         correctIndex: 3,
         explanation: "Very low peak flow indicates critical obstruction.",
         explanationAr: "ذروة جريان أقل من 33% من الأفضل تدل على انسداد حرج يحتاج تصعيداً."
@@ -2269,6 +3175,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Say it is normal",
           "Increase the dose alone",
           "Stop it"
+        ],
+        optionsAr: [
+          "التوصية بمراجعة السيطرة على الربو وعلاج التحكم",
+          "القول إنه أمر طبيعي",
+          "زيادة الجرعة وحدها",
+          "إيقافه"
         ],
         correctIndex: 0,
         explanation: "Frequent reliever use indicates poor control.",
@@ -2284,6 +3196,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Prevents asthma entirely",
           "Replaces steroids"
         ],
+        optionsAr: [
+          "يجعل الجرعة أقوى",
+          "يحسن إيصال الدواء إلى الرئتين",
+          "يمنع الربو تماماً",
+          "يحل محل الكورتيزون"
+        ],
         correctIndex: 1,
         explanation: "It reduces oropharyngeal deposition and coordination problems.",
         explanationAr: "السبيسر يقلل ترسب الدواء في البلعوم ويحل مشكلة التنسيق بين الضغط والاستنشاق."
@@ -2297,6 +3215,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Give sedation",
           "Treat as life threatening and call critical care",
           "Discharge"
+        ],
+        optionsAr: [
+          "طمأنة المريض",
+          "إعطاء مهدئ",
+          "التعامل معه كحالة مهددة للحياة واستدعاء العناية الحرجة",
+          "الخروج من المستشفى"
         ],
         correctIndex: 2,
         explanation: "A normal CO2 in severe asthma indicates tiring respiratory muscles.",
@@ -2312,6 +3236,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Rising pulse",
           "Improving peak flow and speech"
         ],
+        optionsAr: [
+          "سفير أعلى صوتاً فقط",
+          "نعاس",
+          "ارتفاع النبض",
+          "تحسن التدفق الذروي والقدرة على الكلام"
+        ],
         correctIndex: 3,
         explanation: "Improved objective measures show reduced obstruction.",
         explanationAr: "تحسن المقاييس الموضوعية يدل على قلة الانسداد."
@@ -2325,6 +3255,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Calcium channel blocker",
           "Thiazide",
           "ARB"
+        ],
+        optionsAr: [
+          "حاصرات بيتا غير الانتقائية",
+          "حاصرات قناة الكالسيوم",
+          "الثيازيد",
+          "مستقبلات الأجيوتنسين"
         ],
         correctIndex: 0,
         explanation: "Beta blockade can precipitate severe bronchospasm.",
@@ -2351,6 +3287,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Smoking",
           "Diabetes"
         ],
+        optionsAr: [
+          "الكحول",
+          "السمنة",
+          "التدخين",
+          "السكري"
+        ],
         correctIndex: 2,
         explanation: "Tobacco smoke causes most COPD worldwide.",
         explanationAr: "دخان التبغ هو السبب الأول للانسداد الرئوي المزمن عالمياً."
@@ -2364,6 +3306,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "ECG",
           "Sputum stain",
           "Spirometry"
+        ],
+        optionsAr: [
+          "تصوير الصدر بالأشعة السينية فقط",
+          "تخطيط القلب الكهربائي",
+          "صبغة البلغم",
+          "قياس التنفس (سبيرومتري)"
         ],
         correctIndex: 3,
         explanation: "Spirometry demonstrates persistent airflow obstruction.",
@@ -2379,6 +3327,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "High-salt diet",
           "Steroids for all"
         ],
+        optionsAr: [
+          "التوقف عن التدخين",
+          "الراحة في السرير",
+          "نظام غذائي عالي الملِح",
+          "الكورتيزون للجميع"
+        ],
         correctIndex: 0,
         explanation: "Cessation reduces the rate of lung function decline.",
         explanationAr: "الإقلاع عن التدخين يبطئ تدهور وظيفة الرئة وهو التدخل الأهم."
@@ -2392,6 +3346,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Keeping airways open during exhalation",
           "Reducing oxygen",
           "Causing coughing"
+        ],
+        optionsAr: [
+          "زيادة سرعة التنفس",
+          "إبقاء مجرى الهواء مفتوحاً أثناء الزفير",
+          "تقليل الأكسجين",
+          "تسبب السعال"
         ],
         correctIndex: 1,
         explanation: "It creates back pressure that prevents airway collapse.",
@@ -2407,6 +3367,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "88 to 92 per cent",
           "70 to 80 per cent"
         ],
+        optionsAr: [
+          "94 إلى 98 بالمئة",
+          "100 بالمئة",
+          "88 إلى 92 بالمئة",
+          "70 إلى 80 بالمئة"
+        ],
         correctIndex: 2,
         explanation: "Higher saturation can worsen hypercapnia.",
         explanationAr: "التشبع الأعلى قد يفاقم فرط ثاني أكسيد الكربون."
@@ -2420,6 +3386,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Non-rebreather",
           "Nasal cannula at 15 L",
           "Venturi mask"
+        ],
+        optionsAr: [
+          "قناع الوجه البسيط",
+          "قناع عدم إعادة التنفس",
+          "أنبوب الأنف بـ 15 لتر",
+          "قناع فينتوري"
         ],
         correctIndex: 3,
         explanation: "The Venturi entrains air to give a fixed FiO2.",
@@ -2435,6 +3407,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Typhoid",
           "Hepatitis A only"
         ],
+        optionsAr: [
+          "الإنفلونزا",
+          "السعار",
+          "التيفوئيد",
+          "التهاب الكبد A فقط"
+        ],
         correctIndex: 0,
         explanation: "Respiratory infections trigger exacerbations.",
         explanationAr: "العدوى التنفسية أشيع محرض للنوبات الحادة في الانسداد الرئوي المزمن."
@@ -2448,6 +3426,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Purulent sputum with more breathlessness",
           "Clear sputum",
           "Weight gain"
+        ],
+        optionsAr: [
+          "نوم أفضل",
+          "بلغم صديدي مع زيادة ضيق التنفس",
+          "بلغم صافٍ",
+          "زيادة الوزن"
         ],
         correctIndex: 1,
         explanation: "Increased dyspnoea and purulence signal infection.",
@@ -2463,6 +3447,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Short-acting bronchodilator",
           "Antihistamine"
         ],
+        optionsAr: [
+          "مضاد حيوي",
+          "أفيوني",
+          "موسع قصبي قصير المفعول",
+          "مضاد هيستامين"
+        ],
         correctIndex: 2,
         explanation: "Bronchodilators reduce airflow obstruction.",
         explanationAr: "موسع القصبات قصير المفعول يقلل انسداد الجريان بسرعة في النوبة."
@@ -2476,6 +3466,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Anxiety",
           "Hypoglycaemia only",
           "CO2 retention"
+        ],
+        optionsAr: [
+          "ألم",
+          "قلق",
+          "نقص سكر الدم فقط",
+          "احتباس ثاني أكسيد الكربون"
         ],
         correctIndex: 3,
         explanation: "Oxygen can depress the hypoxic drive and raise CO2.",
@@ -2491,6 +3487,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "pH 7.50 and PaCO2 3 kPa",
           "pH 7.35 and PaCO2 5.5 kPa"
         ],
+        optionsAr: [
+          "درجة الحموضة 7.28 وثاني أكسيد الكربون 8.5 كيلو باسكال",
+          "درجة الحموضة 7.40 وثاني أكسيد الكربون 5 كيلو باسكال",
+          "درجة الحموضة 7.50 وثاني أكسيد الكربون 3 كيلو باسكال",
+          "درجة الحموضة 7.35 وثاني أكسيد الكربون 5.5 كيلو باسكال"
+        ],
         correctIndex: 0,
         explanation: "Low pH with high CO2 is respiratory acidosis.",
         explanationAr: "pH 7.28 مع PaCO2 8.5 kPa حماض تنفسي حاد غير معوض."
@@ -2504,6 +3506,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Palliative and community respiratory support",
           "Bed rest only",
           "No follow-up"
+        ],
+        optionsAr: [
+          "النقل الفوري",
+          "الدعم التلطيفي والرعاية التنفسية المجتمعية",
+          "الراحة في السرير فقط",
+          "بدون متابعة"
         ],
         correctIndex: 1,
         explanation: "Palliative care improves symptom control in advanced disease.",
@@ -2530,6 +3538,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Clear sputum",
           "Increased sputum and breathlessness"
         ],
+        optionsAr: [
+          "سعال أقل",
+          "نشاط طبيعي",
+          "بلغم صافٍ",
+          "زيادة البلغم وضيق التنفس"
+        ],
         correctIndex: 3,
         explanation: "Worsening symptoms beyond the usual define an exacerbation.",
         explanationAr: "تفاقم ضيق النفس والسعال والبلغم عن المعتاد هو تعريف النوبة الحادة."
@@ -2543,6 +3557,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Cold",
           "Noise",
           "Weight loss"
+        ],
+        optionsAr: [
+          "الحريق",
+          "البرد",
+          "الضوضاء",
+          "فقدان الوزن"
         ],
         correctIndex: 0,
         explanation: "Oxygen supports combustion.",
@@ -2558,6 +3578,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "5 hours",
           "8 hours only at night"
         ],
+        optionsAr: [
+          "ساعتان",
+          "15 ساعة",
+          "5 ساعات",
+          "8 ساعات ليلاً فقط"
+        ],
         correctIndex: 1,
         explanation: "Benefit increases with 15 or more hours daily.",
         explanationAr: "الفائدة تزداد مع 15 ساعة أو أكثر يومياً في نقص الأكسجة المزمن."
@@ -2571,6 +3597,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Insulin",
           "Prednisolone 30 to 40 mg for 5 days",
           "Dexamethasone eye drops"
+        ],
+        optionsAr: [
+          "بريدنيزولون لمدة 6 أشهر",
+          "إنسولين",
+          "بريدنيزولون 30 إلى 40 مغ لمدة 5 أيام",
+          "قطرات عين ديكساميثازون"
         ],
         correctIndex: 2,
         explanation: "A short course shortens recovery without long-term harm.",
@@ -2586,6 +3618,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Water",
           "Compressed air"
         ],
+        optionsAr: [
+          "أكسجين بمعدل 15 لتر",
+          "هيليوم فقط",
+          "ماء",
+          "هواء مضغوط"
+        ],
         correctIndex: 3,
         explanation: "Oxygen-driven nebulisers can worsen hypercapnia.",
         explanationAr: "المرذذة العاملة بالأكسجين قد تفاقم فرط ثاني أكسيد الكربون، فتُدار بالهواء المضغوط."
@@ -2599,6 +3637,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Patient is well",
           "Saturation is 95 per cent",
           "pH is 7.45"
+        ],
+        optionsAr: [
+          "تستمر الحماض بدرجة حموضة أقل من 7.35 على الرغم من العلاج",
+          "المريض بحالة جيدة",
+          "التشبع 95 بالمئة",
+          "درجة الحموضة 7.45"
         ],
         correctIndex: 0,
         explanation: "NIV reduces intubation and mortality in respiratory acidosis.",
@@ -2614,6 +3658,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Symptoms alone",
           "Weight"
         ],
+        optionsAr: [
+          "قراءة واحدة أثناء النوبة",
+          "قياسان مستقران لغازات الدم بفارق ثلاثة أسابيع",
+          "الأعراض وحدها",
+          "الوزن"
+        ],
         correctIndex: 1,
         explanation: "Stable measurements avoid prescribing during acute illness.",
         explanationAr: "القياسات المستقرة تتجنب الوصف أثناء المرض الحاد."
@@ -2627,6 +3677,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Cook near the cylinder",
           "No smoking within two metres",
           "Remove tubing guard"
+        ],
+        optionsAr: [
+          "استخدام الفازلين على الشفاه",
+          "الطهي بالقرب من الاسطوانة",
+          "عدم التدخين ضمن مسافة مترين",
+          "إزالة واقي الأنابيب"
         ],
         correctIndex: 2,
         explanation: "Combustible substances and flames are hazards.",
@@ -2642,6 +3698,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Antihistamine",
           "An antibiotic"
         ],
+        optionsAr: [
+          "أفيون",
+          "مدر للبول",
+          "مضاد للهيستامين",
+          "مضاد حيوي"
+        ],
         correctIndex: 3,
         explanation: "Purulence suggests bacterial infection.",
         explanationAr: "البلغم القيحي يوحي بعدوى جرثومية تستدعي مضاداً حيوياً."
@@ -2655,6 +3717,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Ignore it",
           "Increase oxygen",
           "Provide a lighter"
+        ],
+        optionsAr: [
+          "شرح خطر الحريق، وتقديم دعم الإقلاع عن التدخين والإبلاغ عن المخاوف",
+          "تجاهل الأمر",
+          "زيادة الأكسجين",
+          "توفير ولاعة"
         ],
         correctIndex: 0,
         explanation: "Smoking is an absolute contraindication to LTOT.",
@@ -2670,6 +3738,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Increase oxygen",
           "Discharge"
         ],
+        optionsAr: [
+          "الانتظار 24 ساعة",
+          "التصعيد للتهوية غير البازلة",
+          "زيادة الأكسجين",
+          "الخروج من المستشفى"
+        ],
         correctIndex: 1,
         explanation: "Persistent acidosis needs ventilatory support.",
         explanationAr: "الحماض المستمر رغم العلاج يحتاج دعماً تنفسياً غير باضع أو تنبيباً."
@@ -2683,6 +3757,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Pneumonia on day 1",
           "Stable COPD with PaO2 7.0 kPa and peripheral oedema",
           "Healthy smoker"
+        ],
+        optionsAr: [
+          "ربو خفيف",
+          "التهاب رئوي في اليوم الأول",
+          "مرض الانسداد الرئوي المزمن المستقر مع ضغط أكسجين شرياني 7.0 كيلوباسكال ووذمة محيطية",
+          "مدخن بصحة جيدة"
         ],
         correctIndex: 2,
         explanation: "Chronic hypoxaemia with complications benefits from LTOT.",
@@ -2709,6 +3789,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Pseudomonas",
           "Influenza A only"
         ],
+        optionsAr: [
+          "العقدية الرئوية",
+          "المبيضات",
+          "الزائفة الزنجارية",
+          "الإنفلونزا أ فقط"
+        ],
         correctIndex: 0,
         explanation: "This bacterium is the leading cause worldwide.",
         explanationAr: "المكورات الرئوية السبب الأول للالتهاب الرئوي المكتسب من المجتمع عالمياً."
@@ -2722,6 +3808,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Fever and productive cough",
           "Rash only",
           "Jaundice"
+        ],
+        optionsAr: [
+          "فقدان السمع",
+          "حمى وسعال منتج",
+          "طفح جلدي فقط",
+          "يرقان"
         ],
         correctIndex: 1,
         explanation: "Infection and inflammation affect lung tissue.",
@@ -2737,6 +3829,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Upright",
           "Prone only"
         ],
+        optionsAr: [
+          "مسطح",
+          "الرأس للأسفل",
+          "منتصب",
+          "مستلقٍ على البطن فقط"
+        ],
         correctIndex: 2,
         explanation: "Upright positioning improves lung expansion.",
         explanationAr: "الجلوس المنتصب يحسن تمدد الرئة والتهوية ويقلل ضيق النفس."
@@ -2750,6 +3848,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Tetanus only",
           "Yellow fever",
           "Pneumococcal"
+        ],
+        optionsAr: [
+          "السعار",
+          "الكزاز فقط",
+          "الحمى الصفراء",
+          "المكورات الرئوية"
         ],
         correctIndex: 3,
         explanation: "It protects against Streptococcus pneumoniae.",
@@ -2765,6 +3869,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Weight",
           "Height"
         ],
+        optionsAr: [
+          "العمر 65 أو أكثر",
+          "الجنس",
+          "الوزن",
+          "الطول"
+        ],
         correctIndex: 0,
         explanation: "Age 65 or older increases risk of death.",
         explanationAr: "عمر 65 أو أكثر من عوامل خطر الوفاة في مقياس CURB-65."
@@ -2778,6 +3888,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "New confusion",
           "Constipation",
           "Rash only"
+        ],
+        optionsAr: [
+          "تساقط الشعر",
+          "ارتباك جديد",
+          "إمساك",
+          "طفح جلدي فقط"
         ],
         correctIndex: 1,
         explanation: "Atypical presentation is common in older adults.",
@@ -2793,6 +3909,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Head elevation and swallow assessment",
           "Bed rest only"
         ],
+        optionsAr: [
+          "الاستلقاء بشكل مسطح عند الأكل",
+          "سوائل خفيفة للجميع",
+          "رفع الرأس وتقييم البلع",
+          "الراحة في السرير فقط"
+        ],
         correctIndex: 2,
         explanation: "Safe swallowing and positioning reduce aspiration.",
         explanationAr: "رفع الرأس وتقييم البلع يقللان خطر الشفط عند اضطراب البلع."
@@ -2806,6 +3928,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Never",
           "Only on discharge",
           "Before antibiotics where possible"
+        ],
+        optionsAr: [
+          "بعد المضادات الحيوية",
+          "أبداً",
+          "عند الخروج فقط",
+          "يجب أخذ المزارع قبل المضادات الحيوية حيثما أمكن"
         ],
         correctIndex: 3,
         explanation: "Antibiotics lower culture yield.",
@@ -2821,6 +3949,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Lower temperature",
           "Easier breathing"
         ],
+        optionsAr: [
+          "ارتفاع معدل التنفس وارتباك جديد",
+          "تحسن الشهية",
+          "انخفاض درجات الحرارة",
+          "سهولة التنفس"
+        ],
         correctIndex: 0,
         explanation: "These are early signs of sepsis or respiratory failure.",
         explanationAr: "تسرع النفس مع تشوش جديد من أوضح علامات الإنتان أو الفشل التنفسي المبكرة."
@@ -2834,6 +3968,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Escalate urgently as severe pneumonia with sepsis",
           "Give oral antibiotics only",
           "Observe"
+        ],
+        optionsAr: [
+          "الخروج من المستشفى",
+          "التصعيد بشكل عاجل كحالة التهاب رئوي حاد مع تعفن الدم",
+          "إعطاء مضادات حيوية فموية فقط",
+          "ملاحظة"
         ],
         correctIndex: 1,
         explanation: "CURB-65 is high and sepsis needs urgent treatment.",
@@ -2849,6 +3989,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Head of bed raised 30 to 45 degrees with oral care",
           "No hand hygiene"
         ],
+        optionsAr: [
+          "الاستلقاء بشكل مسطح",
+          "شفط نادر",
+          "رفع رأس السرير من 30 إلى 45 درجة مع العناية بالفم",
+          "عدم نظافة اليدين"
+        ],
         correctIndex: 2,
         explanation: "Elevation and oral care reduce aspiration of secretions.",
         explanationAr: "الرفع والعناية الفموية يقللان استنشاق الإفرازات."
@@ -2862,6 +4008,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Take every other day",
           "Share with family",
           "Complete the full prescribed course"
+        ],
+        optionsAr: [
+          "التوقف المبكر أمر جيد",
+          "التناول يوماً بعد يوم",
+          "المشاركة مع العائلة",
+          "إكمال الدورة العلاجية الكاملة الموصوفة"
         ],
         correctIndex: 3,
         explanation: "Early cessation risks relapse and resistance.",
@@ -2888,6 +4040,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Blood transfusion",
           "Insect bites"
         ],
+        optionsAr: [
+          "طعام ملوث",
+          "قطيرات النوى المحمولة جواً",
+          "نقل دم",
+          "لسعات الحشرات"
+        ],
         correctIndex: 1,
         explanation: "Aerosols from coughing remain suspended in air.",
         explanationAr: "الهباءات الدقيقة من السعال تبقى معلقة في الهواء وتُنقل بالاستنشاق."
@@ -2901,6 +4059,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Shared room",
           "Negative-pressure single room",
           "Corridor bed"
+        ],
+        optionsAr: [
+          "جناح مفتوح",
+          "غرفة مشتركة",
+          "غرفة فردية ذات ضغط سلبي",
+          "سرير في الممر"
         ],
         correctIndex: 2,
         explanation: "Negative pressure prevents airborne spread.",
@@ -2916,6 +4080,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "No mask",
           "Fitted N95 or FFP3"
         ],
+        optionsAr: [
+          "كمامة جراحية",
+          "كمامة قماشية",
+          "بدون كمامة",
+          "كمامة N95 أو FFP3 ملائمة ومضبوطة"
+        ],
         correctIndex: 3,
         explanation: "Surgical masks do not filter airborne particles.",
         explanationAr: "الكمامة الجراحية لا ترشح الجسيمات الهوائية الدقيقة، فيلزم N95 أو FFP3 محكمة."
@@ -2929,6 +4099,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Blue skin",
           "Hair growth",
           "Hearing loss only"
+        ],
+        optionsAr: [
+          "سوائل جسم ذات لون برتقالي",
+          "جلد أزرق",
+          "نمو الشعر",
+          "فقدان السمع فقط"
         ],
         correctIndex: 0,
         explanation: "This is harmless but patients should be warned.",
@@ -2944,6 +4120,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Constipation",
           "Hearing loss"
         ],
+        optionsAr: [
+          "طفح جلدي",
+          "تعرق ليلي وفقدان الوزن",
+          "إمساك",
+          "فقدان السمع"
+        ],
         correctIndex: 1,
         explanation: "Systemic features accompany pulmonary TB.",
         explanationAr: "التعرق الليلي وفقدان الوزن أعراض جهازية ترافق السل الرئوي النشط."
@@ -2957,6 +4139,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "To raise INR",
           "To prevent peripheral neuropathy",
           "To prevent cough"
+        ],
+        optionsAr: [
+          "للوقاية من البول البرتقالي",
+          "لرفع نسبة INR",
+          "للوقاية من اعتلال الأعصاب المحيطية",
+          "للوقاية من السعال"
         ],
         correctIndex: 2,
         explanation: "Isoniazid depletes vitamin B6.",
@@ -2972,6 +4160,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Chest CT",
           "Tuberculin skin test"
         ],
+        optionsAr: [
+          "مزرعة البلغم",
+          "اختبار Xpert",
+          "أشعة مقطعية على الصدر",
+          "اختبار التوبركلين الجلدى"
+        ],
         correctIndex: 3,
         explanation: "It indicates exposure and cannot distinguish latent from active disease.",
         explanationAr: "اختبار السلين يدل على التعرض ولا يفرق المرض الكامن عن النشط."
@@ -2985,6 +4179,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Thyroid scan",
           "Bone density",
           "Lipid panel only"
+        ],
+        optionsAr: [
+          "اختبارات وظائف الكبد",
+          "مسح الغدة الدرقية",
+          "كثافة العظام",
+          "لوحة الدهون فقط"
         ],
         correctIndex: 0,
         explanation: "Isoniazid, rifampicin and pyrazinamide are hepatotoxic.",
@@ -3000,6 +4200,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Taste",
           "Smell"
         ],
+        optionsAr: [
+          "السمع",
+          "حدّة الإبصار وتمييز الألوان",
+          "التذوق",
+          "الشم"
+        ],
         correctIndex: 1,
         explanation: "It can cause optic neuritis.",
         explanationAr: "الإيثامبيوتول قد يسبب التهاب العصب البصري، فتُفحص حدة الإبصار والألوان."
@@ -3013,6 +4219,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Weight gain",
           "Drug-resistant TB and relapse",
           "Allergy"
+        ],
+        optionsAr: [
+          "تساقط الشعر",
+          "زيادة الوزن",
+          "الدرن المقاوم للأدوية والانتكاس",
+          "حساسية"
         ],
         correctIndex: 2,
         explanation: "Partial treatment selects resistant bacilli.",
@@ -3028,6 +4240,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Wear two cloth masks",
           "Perform a user seal check"
         ],
+        optionsAr: [
+          "ارتداء كمامة جراحية",
+          "تخطي الفحص",
+          "ارتداء كمامتين من القماش",
+          "إجراء فحص إحكام الغلق للمستخدم"
+        ],
         correctIndex: 3,
         explanation: "A seal check confirms the respirator fits correctly each time.",
         explanationAr: "فحص إحكام الكمامة بكل مرة يؤكد ملاءمتها للوجه ويمنع التسرب."
@@ -3041,6 +4259,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Cough for 2 days",
           "Positive skin test, normal X-ray",
           "Seasonal cold"
+        ],
+        optionsAr: [
+          "سعال منتج لمدة 5 أسابيع مع تعرق ليلي وتجويف رئوي",
+          "سعال لمدة يومين",
+          "اختبار جلد إيجابي، أشعة سينية طبيعية",
+          "نزلة برد موسمية"
         ],
         correctIndex: 0,
         explanation: "Cavitary disease with cough is highly infectious.",
@@ -3067,6 +4291,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Heart failure",
           "Tuberculosis"
         ],
+        optionsAr: [
+          "الالتهاب الرئوي",
+          "سرطان الرئة",
+          "فشل القلب",
+          "الدرن (السل)"
+        ],
         correctIndex: 2,
         explanation: "Raised hydrostatic pressure causes transudates.",
         explanationAr: "فشل القلب يرفع الضغط الهيدروستاتي في الشعيرات فينتج رشحاً مُنقّىً."
@@ -3080,6 +4310,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Hyperresonant",
           "Tympanic",
           "Dull"
+        ],
+        optionsAr: [
+          "رنان",
+          "عالي الرنين",
+          "طبلي",
+          "أصم (مكتوم)"
         ],
         correctIndex: 3,
         explanation: "Fluid in the pleural space dampens the percussion note.",
@@ -3095,6 +4331,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Pneumothorax",
           "Atelectasis"
         ],
+        optionsAr: [
+          "الدبيلة (القيح الجنبي)",
+          "الدم في التجويف البلوري",
+          "استرواح الصدر",
+          "انخماص الرئة"
+        ],
         correctIndex: 0,
         explanation: "Empyema is infected pleural fluid.",
         explanationAr: "الدبيلة سائل جنبي مصاب بالعدوى وتحتاج تصريفاً ومضادات."
@@ -3108,6 +4350,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Sitting leaning forward",
           "Head down",
           "Prone"
+        ],
+        optionsAr: [
+          "الاستلقاء بشكل مسطح",
+          "الجلوس مع الانحناء للأمام",
+          "الرأس إلى الأسفل",
+          "الاستلقاء على البطن"
         ],
         correctIndex: 1,
         explanation: "This widens the intercostal spaces.",
@@ -3123,6 +4371,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "1.5 litres",
           "No limit"
         ],
+        optionsAr: [
+          "5 لترات",
+          "3 لترات",
+          "1.5 لتر تقريباً",
+          "بلا حدود"
+        ],
         correctIndex: 2,
         explanation: "Rapid removal risks re-expansion pulmonary oedema.",
         explanationAr: "الإزالة السريعة تخاطر بوذمة رئوية بإعادة التمدد."
@@ -3136,6 +4390,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Anxiety only",
           "Reflux",
           "Pneumothorax"
+        ],
+        optionsAr: [
+          "تعافي طبيعي",
+          "قلق فقط",
+          "ارتجاع مريئي",
+          "استرواح الصدر"
         ],
         correctIndex: 3,
         explanation: "Needle puncture can injure the lung.",
@@ -3151,6 +4411,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Blood glucose",
           "ECG"
         ],
+        optionsAr: [
+          "بروتين السائل البلوري وإنزيم LDH",
+          "تحليل البول",
+          "سكر الدم",
+          "تخطيط القلب الكهربائي"
+        ],
         correctIndex: 0,
         explanation: "Light's criteria use protein and LDH ratios.",
         explanationAr: "معايير لايت تقارن بروتين وLDH السائل بالمصل لتمييز الرشح عن النضح."
@@ -3164,6 +4430,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Blunted costophrenic angle",
           "Rib fracture only",
           "Normal angles"
+        ],
+        optionsAr: [
+          "اتساع المنصف",
+          "طمس الزاوية الضلعية الحجابية",
+          "كسر في الضلع فقط",
+          "زوايا طبيعية"
         ],
         correctIndex: 1,
         explanation: "Fluid collects in the lowest point of the pleural space.",
@@ -3179,6 +4451,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Coagulation results and consent",
           "Stool chart"
         ],
+        optionsAr: [
+          "حدة الإبصار",
+          "فصيلة الدم فقط",
+          "نتائج التجلّط ونموذج الموافقة",
+          "مخطط البراز"
+        ],
         correctIndex: 2,
         explanation: "Bleeding disorders increase procedural risk.",
         explanationAr: "اضطرابات التخثر تزيد خطر النزف بعد البزل، فتُراجع قبل الإجراء."
@@ -3192,6 +4470,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Fluid restriction only",
           "Bed rest",
           "Pleurodesis"
+        ],
+        optionsAr: [
+          "مضادات حيوية فموية",
+          "تقييد السوائل فقط",
+          "الراحة في السرير",
+          "التصاق الجنب (إلصاق البلورة)"
         ],
         correctIndex: 3,
         explanation: "Pleurodesis fuses the pleural layers.",
@@ -3207,6 +4491,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Leave the room",
           "Give a cough suppressant only"
         ],
+        optionsAr: [
+          "إيقاف البزل (التصريف) والتقييم",
+          "المتابعة بشكل أسرع",
+          "مغادرة الغرفة",
+          "إعطاء مثبط للسعال فقط"
+        ],
         correctIndex: 0,
         explanation: "These are signs of re-expansion that need prompt assessment.",
         explanationAr: "هذه علامات إعادة التمدد وتحتاج تقييماً فورياً."
@@ -3220,6 +4510,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Drainage and IV antibiotics",
           "Steroids only",
           "Observation"
+        ],
+        optionsAr: [
+          "مدرات البول",
+          "التصريف والمضادات الحيوية الوريدية",
+          "الستيرويدات فقط",
+          "الملاحظة"
         ],
         correctIndex: 1,
         explanation: "Infected fluid needs removal and antimicrobial therapy.",
@@ -3246,6 +4542,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Laid on its side",
           "Below chest level and upright"
         ],
+        optionsAr: [
+          "فوق مستوى الصدر",
+          "على السرير",
+          "موضوع على جانبه",
+          "أقل من مستوى الصدر وبشكل مستقيم"
+        ],
         correctIndex: 3,
         explanation: "This prevents backflow of fluid into the pleural space.",
         explanationAr: "الأنبوب تحت مستوى الصدر والوضع المنتصب يمنعان ارتجاع السائل إلى الحيز الجنبي."
@@ -3259,6 +4561,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Normal fluid",
           "Blocked tube",
           "Full bottle"
+        ],
+        optionsAr: [
+          "وجود تسرب هوائي",
+          "سوائل طبيعية",
+          "أنبوب مسدود",
+          "زجاجة ممتلئة"
         ],
         correctIndex: 0,
         explanation: "Air is passing from the pleura or system.",
@@ -3274,6 +4582,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Required hourly",
           "Recommended for walking"
         ],
+        optionsAr: [
+          "يتم إجراؤه دائماً عند النقل",
+          "يتم تجنبه ما لم توجد تعليمات خلاف ذلك",
+          "مطلوب كل ساعة",
+          "يوصى به عند المشي"
+        ],
         correctIndex: 1,
         explanation: "Clamping can cause tension pneumothorax.",
         explanationAr: "ملقط الأنبوب قد يحبس الهواء ويسبب استرواحاً توتراً، فلا يُستخدم إلا بأمر."
@@ -3287,6 +4601,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Air leak",
           "The tube is patent",
           "Infection"
+        ],
+        optionsAr: [
+          "انسداد",
+          "تسرب هوائي",
+          "الأنبوب سالك",
+          "عدوى"
         ],
         correctIndex: 2,
         explanation: "Fluid moves with pleural pressure changes.",
@@ -3302,6 +4622,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Leave uncovered",
           "Cover with an occlusive dressing taped on three sides and call urgently"
         ],
+        optionsAr: [
+          "إرجاعه للداخل",
+          "إغلاق الجرح بشريط من أربع جهات",
+          "تركه مكشوفاً",
+          "الغطاء بضمادة انسدادية مثبتة بشريط من ثلاث جهات والاتصال بشكل عاجل"
+        ],
         correctIndex: 3,
         explanation: "A three-sided dressing lets air escape and prevents tension pneumothorax.",
         explanationAr: "الضماد ثلاثي الجوانب يسمح بخروج الهواء ويمنع الاسترواح التوتري."
@@ -3315,6 +4641,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Ignore",
           "Clamp permanently",
           "Cut the tube"
+        ],
+        optionsAr: [
+          "إعادة التوصيل باستخدام التقنية المعقمة أو وضع الطرف في ماء معقم وطلب المساعدة",
+          "التجاهل",
+          "الإغلاق بشكل دائم",
+          "قص الأنبوب"
         ],
         correctIndex: 0,
         explanation: "Restoring the seal protects the lung.",
@@ -3330,6 +4662,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Prone",
           "Head down"
         ],
+        optionsAr: [
+          "الذراع بجانب الجسم",
+          "الذراع مرفوعة فوق الرأس في الجانب المصاب",
+          "الوضع البطني",
+          "الرأس للأسفل"
+        ],
         correctIndex: 1,
         explanation: "This opens the intercostal spaces.",
         explanationAr: "رفع الذراع فوق الرأس يفتح الفراغات الوربية ويسهل إدخال الأنبوب."
@@ -3343,6 +4681,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Dry dressing",
           "New breathlessness and falling saturation",
           "Normal sleep"
+        ],
+        optionsAr: [
+          "مغص طفيف في الموقع",
+          "ضمادة جافة",
+          "ضيق تنفس جديد وانخفاض التشبع",
+          "نوم طبيعي"
         ],
         correctIndex: 2,
         explanation: "These suggest recurrent pneumothorax.",
@@ -3358,6 +4702,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Bright red blood",
           "Under 150 to 200 mL per day with no air leak"
         ],
+        optionsAr: [
+          "لتر واحد في اليوم",
+          "أي كمية",
+          "دم أحمر زاهٍ",
+          "أقل من 150 إلى 200 مل في اليوم مع عدم وجود تسرب هوائي"
+        ],
         correctIndex: 3,
         explanation: "Minimal drainage shows resolution.",
         explanationAr: "تصريف أقل من 150 إلى 200 مل يومياً بلا تسرب هواء يدل على الحل."
@@ -3371,6 +4721,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Reassure",
           "Clamp the drain",
           "Remove the dressing"
+        ],
+        optionsAr: [
+          "التحقق من وجود التواء أو انسداد والتصعيد بشكل عاجل",
+          "الطمأنة",
+          "إغلاق التصريف",
+          "إزالة الضمادة"
         ],
         correctIndex: 0,
         explanation: "A blocked drain can cause trapped air and tension.",
@@ -3386,6 +4742,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Lower the bottle",
           "Clamp"
         ],
+        optionsAr: [
+          "التوثيق فقط",
+          "التصعيد فوراً لاحتمال حدوث نزيف",
+          "خفض الزجاجة",
+          "الإغلاق"
+        ],
         correctIndex: 1,
         explanation: "Heavy ongoing bleeding needs urgent surgical review.",
         explanationAr: "النزف الغزير المستمر يحتاج مراجعة جراحية عاجلة."
@@ -3399,6 +4761,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Clamp the tube",
           "Keep the bottle below chest level and upright",
           "Lay it flat"
+        ],
+        optionsAr: [
+          "رفعها فوق المريض",
+          "إغلاق الأنبوب",
+          "الحفاظ على الزجاجة تحت مستوى الصدر وبشكل مستقيم",
+          "وضعها بشكل مسطح"
         ],
         correctIndex: 2,
         explanation: "This maintains one-way drainage.",
@@ -3425,6 +4793,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Normal gases",
           "High pH"
         ],
+        optionsAr: [
+          "ارتفاع ثاني أكسيد الكربون الشرياني (PaCO2)",
+          "انخفاض ثاني أكسيد الكربون الشرياني (PaCO2) فقط",
+          "غازات طبيعية",
+          "ارتفاع الأس الهيدروجيني (pH)"
+        ],
         correctIndex: 0,
         explanation: "Hypoventilation retains carbon dioxide.",
         explanationAr: "نقص التهوية يحتبس ثاني أكسيد الكربون فيرتفع PaCO2."
@@ -3438,6 +4812,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Falling consciousness and bradypnoea",
           "Normal speech",
           "Pink skin"
+        ],
+        optionsAr: [
+          "سعال خفيف",
+          "انخفاض مستوى الوعي وبطء التنفس",
+          "كلام طبيعي",
+          "جلد وردي"
         ],
         correctIndex: 1,
         explanation: "They indicate exhaustion and impending arrest.",
@@ -3453,6 +4833,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Arterial blood gas",
           "X-ray only"
         ],
+        optionsAr: [
+          "تحليل البول",
+          "تخطيط القلب (ECG)",
+          "غازات الدم الشرياني",
+          "الأشعة السينية فقط"
+        ],
         correctIndex: 2,
         explanation: "ABG measures PaO2, PaCO2 and pH.",
         explanationAr: "غازات الدم الشرياني تقيس PaO2 وPaCO2 وpH وتحدد نوع الفشل."
@@ -3466,6 +4852,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Head down",
           "Prone only",
           "Upright"
+        ],
+        optionsAr: [
+          "الوضع المسطح",
+          "الرأس للأسفل",
+          "الوضع البطني فقط",
+          "الوضع القائم"
         ],
         correctIndex: 3,
         explanation: "Upright positioning improves ventilation.",
@@ -3481,6 +4873,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "None",
           "Circulatory only"
         ],
+        optionsAr: [
+          "النوع 2",
+          "النوع 1 فقط",
+          "لا شيء",
+          "الدوراني فقط"
+        ],
         correctIndex: 0,
         explanation: "Respiratory depression causes hypercapnia.",
         explanationAr: "تثبيط مراكز التنفس بالأفيونات يسبب فرط ثاني أكسيد الكربون أي فشل نمط 2."
@@ -3494,6 +4892,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "pH 7.28, PaCO2 9, PaO2 7",
           "pH 7.50, PaCO2 3",
           "pH 7.45, PaCO2 4"
+        ],
+        optionsAr: [
+          "الأس الهيدروجيني 7.40، ثاني أكسيد الكربون الشرياني 5، الأكسجين الشرياني 12",
+          "الأس الهيدروجيني 7.28، ثاني أكسيد الكربون الشرياني 9، الأكسجين الشرياني 7",
+          "الأس الهيدروجيني 7.50، ثاني أكسيد الكربون الشرياني 3",
+          "الأس الهيدروجيني 7.45، ثاني أكسيد الكربون الشرياني 4"
         ],
         correctIndex: 1,
         explanation: "Acidosis with hypercapnia and hypoxaemia fits.",
@@ -3509,6 +4913,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Checking oxygenation before sedating",
           "Ignoring"
         ],
+        optionsAr: [
+          "إعطاء مهدئ فوراً",
+          "التقييد",
+          "التحقق من الأكسجة قبل إعطاء المهدئات",
+          "التجاهل"
+        ],
         correctIndex: 2,
         explanation: "Hypoxia often causes restlessness.",
         explanationAr: "القلق والتململ قد يكونان نقص أكسجة، فيُفحص التشبع قبل التهدئة."
@@ -3522,6 +4932,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Venturi",
           "Nebuliser",
           "High-flow nasal oxygen"
+        ],
+        optionsAr: [
+          "قناع بسيط",
+          "قناع فينتوري",
+          "جهاز الرذاذ",
+          "الأكسجين الأنفي عالي التدفق"
         ],
         correctIndex: 3,
         explanation: "It delivers warmed humidified flow with low-level PEEP.",
@@ -3537,6 +4953,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Increase sedation",
           "Discharge"
         ],
+        optionsAr: [
+          "التصعيد المبكر لفريق العناية الحرجة",
+          "الانتظار لمدة ساعة",
+          "زيادة التهدئة",
+          "الخروج"
+        ],
         correctIndex: 0,
         explanation: "Early escalation improves survival.",
         explanationAr: "التصعيد المبكر لفريق العناية المركزة يحسن البقاء في الفشل التنفسي."
@@ -3550,6 +4972,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Reduce to controlled oxygen and escalate for NIV",
           "Sedate",
           "Observe"
+        ],
+        optionsAr: [
+          "زيادة الأكسجين",
+          "الخفض إلى الأكسجين المتحكم فيه والتصعيد للتهوية غير الغازية (NIV)",
+          "إعطاء مهدئ",
+          "الملاحظة"
         ],
         correctIndex: 1,
         explanation: "Over-oxygenation worsened hypercapnia and needs support.",
@@ -3565,6 +4993,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Exhaustion with falling consciousness and persistent acidosis",
           "Cough only"
         ],
+        optionsAr: [
+          "ضيق تنفس خفيف",
+          "غازات طبيعية",
+          "الإرهاق مع انخفاض مستوى الوعي والحماض المستمر",
+          "سعال فقط"
+        ],
         correctIndex: 2,
         explanation: "Failing ventilation needs invasive support.",
         explanationAr: "الإنهاك مع هبوط الوعي وحماض مستمر يعني فشل تهوية يحتاج دعماً باضعاً."
@@ -3578,6 +5012,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "RR 18, anxious",
           "Mild cough",
           "RR 8, SpO2 82 per cent, drowsy"
+        ],
+        optionsAr: [
+          "معدل التنفس 20، تشبع الأكسجين 96 بالمائة",
+          "معدل التنفس 18، قلق",
+          "سعال خفيف",
+          "معدل التنفس 8، تشبع الأكسجين 82 بالمائة، نعاس"
         ],
         correctIndex: 3,
         explanation: "This pattern suggests imminent respiratory arrest.",
@@ -3604,6 +5044,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Nasal cannula",
           "Non-rebreather"
         ],
+        optionsAr: [
+          "قناع بسيط",
+          "قناع فنتوري",
+          "أنبوب الأنف",
+          "قناع لا إرجاعي"
+        ],
         correctIndex: 1,
         explanation: "Venturi masks entrain air to give a fixed FiO2.",
         explanationAr: "قناع فنتوري يسحب هواءً بنسبة معروفة ليعطي FiO2 ثابتاً."
@@ -3617,6 +5063,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Never documented",
           "Prescribed with a target saturation",
           "Given only at night"
+        ],
+        optionsAr: [
+          "يُعطى بدون أي هدف",
+          "لا يُوثّق أبداً",
+          "يوصف مع تحقيق نسبة تشبع مستهدفة",
+          "يُعطى في الليل فقط"
         ],
         correctIndex: 2,
         explanation: "It is a drug with benefits and harms.",
@@ -3632,6 +5084,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "A nasal clip",
           "An inflated reservoir bag"
         ],
+        optionsAr: [
+          "كيس مغلق",
+          "تدفق منخفض",
+          "مشبك أنفي",
+          "كيس خزان منتفخ"
+        ],
         correctIndex: 3,
         explanation: "The bag supplies the high concentration.",
         explanationAr: "الكيس الخازن المنتفخ يوفر التركيز العالي عند الشهيق."
@@ -3645,6 +5103,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Use oil on equipment",
           "Store near heaters",
           "Light candles"
+        ],
+        optionsAr: [
+          "ممنوع التدخين أو اللهب بالقرب منه",
+          "استخدام الزيت على المعدات",
+          "التخزين بالقرب من السخانات",
+          "إشعال الشموع"
         ],
         correctIndex: 0,
         explanation: "Flames near high-flow oxygen ignite instantly.",
@@ -3660,6 +5124,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "88 to 92 per cent for all",
           "100 per cent"
         ],
+        optionsAr: [
+          "80 إلى 85 بالمئة",
+          "94 إلى 98 بالمئة",
+          "88 إلى 92 بالمئة للجميع",
+          "100 بالمئة"
+        ],
         correctIndex: 1,
         explanation: "This corrects hypoxaemia without hyperoxia.",
         explanationAr: "هدف 94 إلى 98% يصحح نقص الأكسجة دون فرط أكسجة."
@@ -3673,6 +5143,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Anaemia of 12 g/dL",
           "Carbon monoxide poisoning",
           "Anxiety"
+        ],
+        optionsAr: [
+          "حمى خفيفة",
+          "فقر الدم 12 غ/دل",
+          "سموم أول أكسيد الكربون",
+          "قلق"
         ],
         correctIndex: 2,
         explanation: "Carboxyhaemoglobin is read as oxyhaemoglobin.",
@@ -3688,6 +5164,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "0.5 L per minute",
           "5 to 10 L per minute"
         ],
+        optionsAr: [
+          "1 لتر في الدقيقة",
+          "20 لتر في الدقيقة",
+          "0.5 لتر في الدقيقة",
+          "5 إلى 10 لتر في الدقيقة"
+        ],
         correctIndex: 3,
         explanation: "Lower flow risks rebreathing carbon dioxide.",
         explanationAr: "تدفق أقل من 5 لتر يخاطر بإعادة تنفس ثاني أكسيد الكربون في قناع الكيس."
@@ -3701,6 +5183,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Heels",
           "Sacrum only",
           "Palms"
+        ],
+        optionsAr: [
+          "الأذنان والخدان",
+          "العقبان",
+          "العجز فقط",
+          "باطن الكفين"
         ],
         correctIndex: 0,
         explanation: "Pressure from straps and tubing causes injury.",
@@ -3716,6 +5204,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Sepsis",
           "Anaemia"
         ],
+        optionsAr: [
+          "الالتهاب الرئوي بدون مرض رئوي",
+          "مرض الانسداد الرئوي المزمن مع فرط كربونات الدم السابق",
+          "الإنتان",
+          "فقر الدم"
+        ],
         correctIndex: 1,
         explanation: "Hypercapnic drive is sensitive to oxygen.",
         explanationAr: "مريض الانسداد الرئوي مع فرط CO2 سابق يعتمد على دافع نقص الأكسجة، فيُضبط الأكسجين."
@@ -3729,6 +5223,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Reduce flow",
           "Increase flow and check connections",
           "Change position only"
+        ],
+        optionsAr: [
+          "إزالة الأكسجين",
+          "تقليل التدفق",
+          "زيادة التدفق والتحقق من الوصلات",
+          "تغيير الوضعية فقط"
         ],
         correctIndex: 2,
         explanation: "The bag must stay inflated to deliver high FiO2.",
@@ -3744,6 +5244,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Ignore",
           "Reduce FiO2 toward the target range"
         ],
+        optionsAr: [
+          "زيادة الأكسجين",
+          "إضافة قناع ثانٍ",
+          "تجاهل",
+          "تقليل FiO2 نحو النطاق المستهدف"
+        ],
         correctIndex: 3,
         explanation: "Over-oxygenation risks worsening hypercapnia.",
         explanationAr: "تشبع فوق الهدف يعني فرط أكسجة قد يفاقم فرط CO2، فيُخفض FiO2 تدريجياً."
@@ -3757,6 +5263,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Good waveform",
           "Warm fingers",
           "Regular pulse"
+        ],
+        optionsAr: [
+          "أطراف باردة وضعف في شكل الموجة",
+          "شكل موجة جيد",
+          "أصابع دافئة",
+          "نبض منتظم"
         ],
         correctIndex: 0,
         explanation: "Poor perfusion limits signal quality.",
@@ -3783,6 +5295,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Face, Arm, Speech, Time",
           "Fluid, Air, Salt, Temperature"
         ],
+        optionsAr: [
+          "حمى، قلق، إجهاد، رعشة",
+          "تعب، شهية، نوم، عطش",
+          "الوجه، الذراع، الكلام، الوقت",
+          "سوائل، هواء، ملح، درجة حرارة"
+        ],
         correctIndex: 2,
         explanation: "These are the key early stroke signs prompting emergency calls.",
         explanationAr: "هذه علامات السكتة المبكرة الرئيسية التي تستدعي الطوارئ."
@@ -3796,6 +5314,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Abdominal ultrasound",
           "Bone scan",
           "Non-contrast CT head"
+        ],
+        optionsAr: [
+          "تصوير الصدر بالأشعة السينية",
+          "الموجات فوق الصوتية للبطن",
+          "مسح العظام",
+          "الأشعة المقطعية للدماغ بدون صبغة"
         ],
         correctIndex: 3,
         explanation: "It excludes haemorrhage quickly.",
@@ -3811,6 +5335,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Given tablets orally",
           "Fed a meal"
         ],
+        optionsAr: [
+          "لا شيء عن طريق الفم حتى يتم تقييم البلع",
+          "يُعطى مشروباً",
+          "تُعطى أقراص عن طريق الفم",
+          "يُطعم وجبة"
+        ],
         correctIndex: 0,
         explanation: "Dysphagia risks aspiration.",
         explanationAr: "الصيام حتى فحص البلع يمنع الشفط في السكتة الحادة."
@@ -3824,6 +5354,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Time last known well",
           "Time of lunch",
           "Time of discharge"
+        ],
+        optionsAr: [
+          "وقت الوصول فقط",
+          "وقت آخر ظهور بصحة جيدة",
+          "وقت الغداء",
+          "وقت الخروج"
         ],
         correctIndex: 1,
         explanation: "It determines eligibility for reperfusion.",
@@ -3839,6 +5375,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "4.5 hours",
           "48 hours"
         ],
+        optionsAr: [
+          "12 ساعة",
+          "24 ساعة",
+          "4.5 ساعات",
+          "48 ساعة"
+        ],
         correctIndex: 2,
         explanation: "Benefit falls and risk rises with time.",
         explanationAr: "نافذة 4.5 ساعة لأن الفائدة تنقص والخطر النزفي يزداد مع الزمن."
@@ -3852,6 +5394,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Fracture of the leg",
           "Gallstones",
           "Intracranial haemorrhage"
+        ],
+        optionsAr: [
+          "التهاب الجيوب الأنفية",
+          "كسر الساق",
+          "حصوات المرارة",
+          "النزف داخل القحف"
         ],
         correctIndex: 3,
         explanation: "Thrombolysis in haemorrhage is fatal.",
@@ -3867,6 +5415,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Anaemia",
           "Hypothyroidism"
         ],
+        optionsAr: [
+          "رجفان أذيني",
+          "ربو",
+          "فقر دم",
+          "قصور الغدة الدرقية"
+        ],
         correctIndex: 0,
         explanation: "Atrial clots can embolise to the brain.",
         explanationAr: "الرجفان الأذيني يكوّن خثرات في الأذين تنتقل إلى الدماغ وتسبب السكتة."
@@ -3880,6 +5434,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Sudden severe headache or deterioration in consciousness",
           "Normal speech",
           "Warm hands"
+        ],
+        optionsAr: [
+          "جوع خفيف",
+          "صداع شديد مفاجئ أو تدهور في درجة الوعي",
+          "كلام طبيعي",
+          "يدان دافئتان"
         ],
         correctIndex: 1,
         explanation: "They suggest intracranial haemorrhage.",
@@ -3895,6 +5455,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Positioning and protecting the weak side",
           "Walking independently"
         ],
+        optionsAr: [
+          "السحب على الذراع الضعيفة",
+          "الترك دون مراقبة",
+          "وضعية الجانب الضعيف وحمايته",
+          "المشي بشكل مستقل"
+        ],
         correctIndex: 2,
         explanation: "Poor positioning causes shoulder injury and pressure sores.",
         explanationAr: "الوضعية الخاطئة للطرف المشلول تسبب أذية الكتف وقرح الضغط."
@@ -3908,6 +5474,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Give large boluses",
           "Give a sedative",
           "Avoid aggressive lowering and follow the medical plan"
+        ],
+        optionsAr: [
+          "خفض ضغط الدم بسرعة",
+          "إعطاء جرعات كبيرة بولس",
+          "إعطاء مهدئ",
+          "تجنب خفض ضغط الدم بشكل عدواني واتباع الخطة الطبية"
         ],
         correctIndex: 3,
         explanation: "Cerebral perfusion depends on blood pressure after infarction.",
@@ -3923,6 +5495,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Give insulin",
           "Wait"
         ],
+        optionsAr: [
+          "علاج نقص السكر في الدم بشكل عاجل لأنه يحاكي السكتة الدماغية",
+          "تجاهل",
+          "إعطاء إنسولين",
+          "انتظار"
+        ],
         correctIndex: 0,
         explanation: "Hypoglycaemia can mimic stroke and causes harm.",
         explanationAr: "نقص السكر يحاكي السكتة ويسبب أذية دماغية، فيُصحح فوراً."
@@ -3936,6 +5514,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Keep nil by mouth and refer to speech therapy",
           "Give crushed tablets orally",
           "Feed quickly"
+        ],
+        optionsAr: [
+          "تقديم سوائل خفيفة",
+          "الامتناع عن الطعام والشراب والتحويل إلى علاج النطق",
+          "إعطاء أقراص مطحونة عن طريق الفم",
+          "الإطعام بسرعة"
         ],
         correctIndex: 1,
         explanation: "Specialist assessment guides safe feeding.",
@@ -3962,6 +5546,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Slow weight loss",
           "Sudden thunderclap headache"
         ],
+        optionsAr: [
+          "سعال تدريجي",
+          "ألم خفيف في الظهر",
+          "فقدان وزن بطيء",
+          "صداع مفاجئ يشبه رعشة الرعد"
+        ],
         correctIndex: 3,
         explanation: "Rupture causes abrupt severe pain.",
         explanationAr: "التمزق يسبب ألماً شديداً مفاجئاً بلغته القصوى خلال ثوانٍ."
@@ -3975,6 +5565,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Analgesics",
           "Antiemetics",
           "Nimodipine"
+        ],
+        optionsAr: [
+          "الأسبرين ومذيبات العثيات",
+          "المسكنات",
+          "مضادات القيء",
+          "نيموديبين"
         ],
         correctIndex: 0,
         explanation: "They increase bleeding inside the skull and worsen outcome.",
@@ -3990,6 +5586,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Head-down",
           "90 degrees always"
         ],
+        optionsAr: [
+          "مسطح",
+          "حوالي 30 درجة",
+          "الرأس للأسفل",
+          "90 درجة دائماً"
+        ],
         correctIndex: 1,
         explanation: "It aids venous drainage and lowers ICP.",
         explanationAr: "يساعد التصريف الوريدي ويخفض الضغط داخل الجمجمة."
@@ -4003,6 +5605,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Bone scan",
           "Non-contrast CT head",
           "Ultrasound abdomen"
+        ],
+        optionsAr: [
+          "تصوير الصدر بالأشعة السينية",
+          "مسح العظام",
+          "أشعة مقطعية للدماغ بدون صبغة",
+          "تصوير البطن بالموجات فوق الصوتية"
         ],
         correctIndex: 2,
         explanation: "CT detects acute blood quickly.",
@@ -4018,6 +5626,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Treat infection",
           "Reduce delayed cerebral ischaemia"
         ],
+        optionsAr: [
+          "إيقاف الصداع فقط",
+          "خفض سكر الدم",
+          "علاج العدوى",
+          "تقليل نقص الإرواء الدماغي المتأخر"
+        ],
         correctIndex: 3,
         explanation: "It improves outcomes by limiting vasospasm effects.",
         explanationAr: "نيموديبين يقلل التشنج الوعائي وما ينتج عنه من إقفار متأخر."
@@ -4031,6 +5645,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Aspirin",
           "Heparin",
           "Alteplase"
+        ],
+        optionsAr: [
+          "مركب البروثرومبين وفيتامين ك",
+          "الأسبرين",
+          "الهيبارين",
+          "ألتيبيلاس"
         ],
         correctIndex: 0,
         explanation: "It rapidly restores clotting factors.",
@@ -4046,6 +5666,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Quiet room",
           "Analgesia"
         ],
+        optionsAr: [
+          "الراحة",
+          "الجهد العضلي ومناورة فالسالفا",
+          "غرفة هادئة",
+          "التسكين"
+        ],
         correctIndex: 1,
         explanation: "Pressure surges can precipitate rebleeding.",
         explanationAr: "الدفع وحبس النفس يرفعان الضغط داخل الجمجمة ويعيدان النزف."
@@ -4059,6 +5685,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Dehydration",
           "Herniation from raised ICP",
           "Pain"
+        ],
+        optionsAr: [
+          "تباين طبيعي",
+          "جفاف",
+          "فتق ناتج عن ارتفاع الضغط القحفي",
+          "ألم"
         ],
         correctIndex: 2,
         explanation: "Compression of the oculomotor nerve is an emergency.",
@@ -4074,6 +5706,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Zinc",
           "Sodium"
         ],
+        optionsAr: [
+          "الحديد",
+          "النحاس",
+          "الزنك",
+          "الصوديوم"
+        ],
         correctIndex: 3,
         explanation: "Cerebral salt wasting and SIADH are common.",
         explanationAr: "اضطرابات الصوديوم شائعة: فقد الملح الدماغي ومتلازمة SIADH."
@@ -4087,6 +5725,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Observe hourly",
           "Give sedatives",
           "Lay flat"
+        ],
+        optionsAr: [
+          "التصعيد الفوري والاستعداد لتقييم عاجل",
+          "الملاحظة كل ساعة",
+          "إعطاء مهدئات",
+          "الاستلقاء بشكل مسطح"
         ],
         correctIndex: 0,
         explanation: "Rapid decline indicates expansion or raised ICP.",
@@ -4102,6 +5746,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Make it very low immediately",
           "Make it very high"
         ],
+        optionsAr: [
+          "التجاهل",
+          "الخفض المسيطر عليه للهدف المحدد من قبل الفريق",
+          "جعله منخفضاً جداً فوراً",
+          "جعله مرتفعاً جداً"
+        ],
         correctIndex: 1,
         explanation: "Controlled lowering limits haematoma growth without ischaemia.",
         explanationAr: "الخفض المضبوط يحد نمو الورم الدموي دون إقفار."
@@ -4115,6 +5765,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Dehydration",
           "Vasospasm with delayed ischaemia",
           "Anxiety"
+        ],
+        optionsAr: [
+          "تعافي طبيعي",
+          "جفاف",
+          "تشنج وعائي مع نقص إرواء متأخر",
+          "قلق"
         ],
         correctIndex: 2,
         explanation: "Vasospasm peaks days 4 to 14 after haemorrhage.",
@@ -4141,6 +5797,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Last weeks",
           "Are only psychological"
         ],
+        optionsAr: [
+          "تتراجع دون حدوث احتشاء",
+          "تسبب دائماً ضرراً دائماً",
+          "تستمر أسابيع",
+          "تكون نفسية فقط"
+        ],
         correctIndex: 0,
         explanation: "Brief ischaemia resolves without tissue death.",
         explanationAr: "الإقفار العابر يزول دون موت نسيجي فيظهر التصوير طبيعياً."
@@ -4154,6 +5816,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "First 48 hours",
           "After 5 years",
           "Never"
+        ],
+        optionsAr: [
+          "بعد سنة واحدة",
+          "أول 48 ساعة",
+          "بعد 5 سنوات",
+          "أبداً"
         ],
         correctIndex: 1,
         explanation: "Early specialist assessment prevents stroke.",
@@ -4169,6 +5837,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Aspirin",
           "Steroids"
         ],
+        optionsAr: [
+          "الأنسولين",
+          "المضادات الحيوية",
+          "الأسبرين",
+          "الستيرويدات"
+        ],
         correctIndex: 2,
         explanation: "Antiplatelets reduce recurrent events.",
         explanationAr: "الأسبرين يقلل الأحداث الوعائية المتكررة بعد النوبة العابرة."
@@ -4182,6 +5856,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Wait a month",
           "Skip tests",
           "Still be assessed urgently"
+        ],
+        optionsAr: [
+          "الذهاب للمنزل وتجاهله",
+          "الانتظار لمدة شهر",
+          "تخطي الفحوصات",
+          "يجب تقييمه بشكل عاجل"
         ],
         correctIndex: 3,
         explanation: "Resolution does not remove risk.",
@@ -4197,6 +5877,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Sinus tachycardia",
           "First-degree block"
         ],
+        optionsAr: [
+          "الرجفان الأذيني",
+          "بطء القلب الجيبي",
+          "تسرع القلب الجيبي",
+          "احصار من الدرجة الأولى"
+        ],
         correctIndex: 0,
         explanation: "AF carries high embolic risk.",
         explanationAr: "الرجفان الأذيني خطر صمي عالٍ يستدعي مضاد تخثر."
@@ -4210,6 +5896,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Carotid imaging",
           "Chest X-ray",
           "EEG"
+        ],
+        optionsAr: [
+          "قياس التنفس",
+          "تصوير السباتي",
+          "تصوير الصدر بالأشعة السينية",
+          "تخطيط أمواج الدماغ"
         ],
         correctIndex: 1,
         explanation: "Carotid disease is a treatable cause.",
@@ -4225,6 +5917,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Age, blood pressure, clinical features, duration, diabetes",
           "Occupation"
         ],
+        optionsAr: [
+          "الوزن والطول",
+          "لون الشعر",
+          "العمر، ضغط الدم، المظاهر السريرية، المدة، السكري",
+          "المهنة"
+        ],
         correctIndex: 2,
         explanation: "These variables predict early stroke risk.",
         explanationAr: "ABCD2 يجمع العمر والضغط والأعراض والمدة والسكري للتنبؤ بالخطر."
@@ -4238,6 +5936,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Add salt",
           "Stay inactive",
           "Stop smoking and be active"
+        ],
+        optionsAr: [
+          "زيادة الكحول",
+          "إضافة الملح",
+          "البقاء بدون نشاط",
+          "الإقلاع عن التدخين والنشاط البدني"
         ],
         correctIndex: 3,
         explanation: "These address vascular risk factors.",
@@ -4253,6 +5957,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Drive only at night",
           "No advice needed"
         ],
+        optionsAr: [
+          "اتبع القواعد المحلية، وغالباً ما تكون فترة توقف لمدة شهر واحد",
+          "القيادة فوراً",
+          "القيادة ليلاً فقط",
+          "لا توجد نصيحة مطلوبة"
+        ],
         correctIndex: 0,
         explanation: "Sudden recurrence could cause an accident.",
         explanationAr: "قواعد السلامة المحلية تمنع القيادة عادة شهراً بعد النوبة."
@@ -4266,6 +5976,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Carotid endarterectomy or stenting",
           "Antibiotics",
           "Steroids"
+        ],
+        optionsAr: [
+          "الملاحظة فقط",
+          "استئصال بطانة الشريان السباتي أو الدعامات",
+          "المضادات الحيوية",
+          "الستيرويدات"
         ],
         correctIndex: 1,
         explanation: "Early revascularisation reduces stroke risk.",
@@ -4281,6 +5997,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Treat as acute stroke and call emergency team",
           "Give food"
         ],
+        optionsAr: [
+          "الطمأنة",
+          "الإرسال للمنزل",
+          "التعامل كجلطة حادة والاتصال بفريق الطوارئ",
+          "إعطاء طعام"
+        ],
         correctIndex: 2,
         explanation: "Recurrent symptoms may mean stroke in progress.",
         explanationAr: "أعراض متكررة اليوم قد تعني سكتة جارية، فتعامل كسكتة حادة."
@@ -4294,6 +6016,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Normal BP check",
           "Routine statin review",
           "Crescendo TIAs with weakness and speech loss today"
+        ],
+        optionsAr: [
+          "نوبة نقص إرواء عابر قديمة منذ سنتين",
+          "فحص ضغط الدم الطبيعي",
+          "مراجعة روتينية للستاتين",
+          "نوبات نقص إرواء عابر متصاعدة مع ضعف وفقدان النطق اليوم"
         ],
         correctIndex: 3,
         explanation: "Crescendo TIAs predict imminent stroke.",
@@ -4320,6 +6048,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Put a spoon in the mouth",
           "Give oral fluids"
         ],
+        optionsAr: [
+          "تقييد الأطراف",
+          "حماية الرأس وملاحظة الوقت",
+          "وضع ملعقة في الفم",
+          "إعطاء سوائل عن طريق الفم"
+        ],
         correctIndex: 1,
         explanation: "Protection and timing are safest; restraint causes injury.",
         explanationAr: "الحماية والتوقيت الأكثر أماناً والتقييد يسبب الإصابة."
@@ -4333,6 +6067,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Sitting",
           "Recovery position",
           "Prone"
+        ],
+        optionsAr: [
+          "الاستلقاء الظهري المسطح",
+          "الجلوس",
+          "وضعية الإفاقة",
+          "الاستلقاء البطني"
         ],
         correctIndex: 2,
         explanation: "This protects the airway.",
@@ -4348,6 +6088,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Bone density",
           "Blood glucose"
         ],
+        optionsAr: [
+          "الكوليسترول",
+          "الهيموجلوبين السكري",
+          "كثافة العظام",
+          "جلوكوز الدم"
+        ],
         correctIndex: 3,
         explanation: "Hypoglycaemia is a reversible cause.",
         explanationAr: "قياس السكر أولاً لأن نقص السكر سبب قابل للعكس بسرعة."
@@ -4361,6 +6107,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Taken only after seizures",
           "Doubled when stressed",
           "Stopped when well"
+        ],
+        optionsAr: [
+          "تُخذ بانتظام ولا يُوقف تناولها فجأة",
+          "تُخذ فقط بعد نوبات الصرع",
+          "تُضاعف عند التعرض للإجهاد",
+          "تُوقف عند التحسن"
         ],
         correctIndex: 0,
         explanation: "Abrupt stopping can trigger seizures.",
@@ -4376,6 +6128,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Weight loss",
           "Tinnitus"
         ],
+        optionsAr: [
+          "زيادة نمو الشعر",
+          "تضخم اللثة",
+          "فقدان الوزن",
+          "طنين الأذن"
+        ],
         correctIndex: 1,
         explanation: "Gingival hyperplasia needs oral hygiene.",
         explanationAr: "الفينيتوين يسبب تضخم اللثة، فتلزم عناية فموية جيدة."
@@ -4389,6 +6147,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Causes deafness",
           "Is teratogenic",
           "Lowers BP"
+        ],
+        optionsAr: [
+          "يزيد الشعور بالجوع",
+          "يسبب الصمم",
+          "مَسخِيّ (يسبب تشوهات جينية)",
+          "يخفض ضغط الدم"
         ],
         correctIndex: 2,
         explanation: "It can cause neural tube defects and developmental problems.",
@@ -4404,6 +6168,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Lock bathroom doors",
           "Shower instead of bathe"
         ],
+        optionsAr: [
+          "السباحة بمفردك",
+          "تسلق السلالم",
+          "قفل أبواب الحمام",
+          "الاستحمام تحت الدش بدلاً من حوض الاستحمام"
+        ],
         correctIndex: 3,
         explanation: "Drowning risk is high in baths.",
         explanationAr: "الاستحمام بالدش بدل الحوض يقلل خطر الغرق أثناء النوبة."
@@ -4417,6 +6187,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Violent jerking",
           "Sudden collapse with tone loss",
           "Hallucination"
+        ],
+        optionsAr: [
+          "ذهول قصير مع عدم الاستجابة",
+          "تشنجات عنيفة",
+          "انهيار مفاجئ مع فقدان التوتر العضلي",
+          "هلوسة"
         ],
         correctIndex: 0,
         explanation: "Typically lasts seconds, mostly in children.",
@@ -4432,6 +6208,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "After one week only",
           "During intoxication only"
         ],
+        optionsAr: [
+          "قبل الشرب",
+          "من 6 إلى 48 ساعة بعد آخر مشروب كحولي",
+          "بعد أسبوع واحد فقط",
+          "أثناء التسمم الكحولي فقط"
+        ],
         correctIndex: 1,
         explanation: "They appear as the central nervous system rebounds.",
         explanationAr: "نوبات الانسحاب الكحولي تظهر بعد 6 إلى 48 ساعة من آخر شراب."
@@ -4445,6 +6227,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Give oral fluids",
           "Call emergency help and prepare emergency medication",
           "Restrain"
+        ],
+        optionsAr: [
+          "الانتظار",
+          "إعطاء سوائل عن طريق الفم",
+          "الاستعانة بالمساعدة الطبية الطارئة وتجهيز أدوية الطوارئ",
+          "التقييد"
         ],
         correctIndex: 2,
         explanation: "This is status epilepticus until proven otherwise.",
@@ -4460,6 +6248,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Migraine",
           "Status epilepticus"
         ],
+        optionsAr: [
+          "التعافي الطبيعي",
+          "الإغماء",
+          "الصداع النصفي",
+          "الحالة الصرعية"
+        ],
         correctIndex: 3,
         explanation: "Repeated seizures without recovery is an emergency.",
         explanationAr: "النوبات المتكررة دون استعادة الوعي هي الحالة الصرعية."
@@ -4473,6 +6267,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Brief drowsiness",
           "Normal speech",
           "Mild tiredness"
+        ],
+        optionsAr: [
+          "إصابة الرأس مع ارتباك مستمر",
+          "نعاس قصير",
+          "كلام طبيعي",
+          "تعب خفيف"
         ],
         correctIndex: 0,
         explanation: "Persisting deficit suggests structural injury.",
@@ -4499,6 +6299,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "5 minutes",
           "2 minutes"
         ],
+        optionsAr: [
+          "30 ثانية",
+          "دقيقة واحدة",
+          "5 دقائق",
+          "دقيقتان"
+        ],
         correctIndex: 2,
         explanation: "Seizures beyond five minutes are unlikely to stop alone.",
         explanationAr: "بعد 5 دقائق تقل احتمالية توقف النوبة وحدها، فتبدأ المعالجة."
@@ -4512,6 +6318,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Antihistamine",
           "Opioid",
           "Benzodiazepine"
+        ],
+        optionsAr: [
+          "المضادات الحيوية",
+          "مضادات الهيستامين",
+          "المسكنات الأفيونية",
+          "البنزوديازيبينات"
         ],
         correctIndex: 3,
         explanation: "Benzodiazepines act quickly on GABA receptors.",
@@ -4527,6 +6339,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Urea breath test",
           "Spirometry"
         ],
+        optionsAr: [
+          "جلوكوز الدم",
+          "الكوليسترول",
+          "اختبار اليوريا في التنفس",
+          "قياس التنفس"
+        ],
         correctIndex: 0,
         explanation: "Hypoglycaemia can cause or mimic seizures.",
         explanationAr: "نقص السكر يسبب النوبات أو يحاكيها، فيُقاس فوراً."
@@ -4540,6 +6358,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Buccal",
           "Topical on skin",
           "Inhaled with nebuliser"
+        ],
+        optionsAr: [
+          "في العين",
+          "عن طريق الشدق",
+          "موضعي على الجلد",
+          "بالاستنشاق عبر البخاخ"
         ],
         correctIndex: 1,
         explanation: "Buccal absorption is rapid and effective.",
@@ -4555,6 +6379,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Respiratory depression",
           "Rash"
         ],
+        optionsAr: [
+          "ارتفاع ضغط الدم",
+          "الحمى",
+          "التهوية الرئوية",
+          "الطفح الجلدي"
+        ],
         correctIndex: 2,
         explanation: "Airway and breathing must be monitored closely.",
         explanationAr: "البنزوديازيبين يسبب تثبيطاً تنفسياً، فيُراقب الطريق الهوائي والتنفس."
@@ -4568,6 +6398,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Paracetamol",
           "Lorazepam",
           "Phenytoin"
+        ],
+        optionsAr: [
+          "ليفيتيراسيتام",
+          "باراسيتامول",
+          "لورازيبام",
+          "الفينيتوين"
         ],
         correctIndex: 3,
         explanation: "It can cause arrhythmia and hypotension.",
@@ -4583,6 +6419,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Atropine",
           "Furosemide"
         ],
+        optionsAr: [
+          "الثيامين",
+          "الأنسولين",
+          "الأتروبين",
+          "الفوروسيميد"
+        ],
         correctIndex: 0,
         explanation: "Glucose can precipitate Wernicke encephalopathy without thiamine.",
         explanationAr: "الجلوكوز دون ثيامين قد يثير اعتلال فيرنيكه عند مدمن الكحول."
@@ -4596,6 +6438,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Rhabdomyolysis",
           "Goitre",
           "Alopecia"
+        ],
+        optionsAr: [
+          "إعتام عدسة العين",
+          "انحلال الربيدات",
+          "تضخم الغدة الدرقية",
+          "الثعلبة"
         ],
         correctIndex: 1,
         explanation: "Muscle breakdown can injure kidneys.",
@@ -4611,6 +6459,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Once after 10 minutes",
           "Five times"
         ],
+        optionsAr: [
+          "كل دقيقة",
+          "أبداً",
+          "مرة واحدة بعد 10 دقائق",
+          "خمس مرات"
+        ],
         correctIndex: 2,
         explanation: "Further doses risk respiratory depression.",
         explanationAr: "تكرار البنزوديازيبين أكثر من مرة يخاطر بتثبيط التنفس."
@@ -4624,6 +6478,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Oral drugs",
           "Discharge",
           "Second-line IV antiseizure drug and critical care input"
+        ],
+        optionsAr: [
+          "تكرار البنزوديازيبين بلا نهاية",
+          "الأدوية الفموية",
+          "الخروج من المستشفى",
+          "دواء مضاد للصرع وريدي من الخط الثاني ودعم العناية المركزة"
         ],
         correctIndex: 3,
         explanation: "Established status needs escalation.",
@@ -4639,6 +6499,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Give an oral drink",
           "Restrain"
         ],
+        optionsAr: [
+          "فتح مجرى الهواء وإعطاء أكسجين عالي التدفق",
+          "الانتظار",
+          "إعطاء مشروب عن طريق الفم",
+          "التقييد"
+        ],
         correctIndex: 0,
         explanation: "Hypoxia worsens brain injury.",
         explanationAr: "فتح الطريق الهوائي وأكسجين عالي التدفق لأن نقص الأكسجة يفاقم أذية الدماغ."
@@ -4652,6 +6518,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Monitor and assess for ongoing nonconvulsive seizures or other causes",
           "Give sedatives",
           "Discharge"
+        ],
+        optionsAr: [
+          "التجاهل",
+          "المراقبة والتقييم بحثاً عن نوبات صرعية مستمرة غير تشنجية أو أسباب أخرى",
+          "إعطاء مهدئات",
+          "الخروج من المستشفى"
         ],
         correctIndex: 1,
         explanation: "Prolonged drowsiness may be postictal or ongoing seizures.",
@@ -4678,6 +6550,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Itch, cough and fatigue",
           "Fever, headache and neck stiffness"
         ],
+        optionsAr: [
+          "السعال، والصفير، والطفح الجلدي",
+          "ألم الصدر، والتعرق، والغثيان",
+          "الحكة، والسعال، والإرهاق",
+          "الحمى، والصداع، وتصلب الرقبة"
+        ],
         correctIndex: 3,
         explanation: "These reflect meningeal inflammation.",
         explanationAr: "الحمى والصداع وتيبس الرقبة تعكس التهاب الأغشية السحائية."
@@ -4691,6 +6569,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Eczema",
           "Heat rash",
           "Allergy"
+        ],
+        optionsAr: [
+          "تسمم الدم بالمكورات السائية",
+          "الإكزيما",
+          "طفح الحرارة",
+          "حساسية"
         ],
         correctIndex: 0,
         explanation: "It is a medical emergency needing immediate antibiotics.",
@@ -4706,6 +6590,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Contact only",
           "None"
         ],
+        optionsAr: [
+          "المحمولة جواً",
+          "القطرات",
+          "الاتصال فقط",
+          "لا توجد"
+        ],
         correctIndex: 1,
         explanation: "It spreads through respiratory secretions.",
         explanationAr: "القطيرات التنفسية هي طريق الانتقال، فتلزم احتياطات القطيرات."
@@ -4719,6 +6609,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Romberg",
           "Kernig's sign",
           "Chvostek"
+        ],
+        optionsAr: [
+          "بابينسكي",
+          "رومبرغ",
+          "علامة كيرنيغ",
+          "تشوفستيك"
         ],
         correctIndex: 2,
         explanation: "Kernig's sign indicates meningeal irritation.",
@@ -4734,6 +6630,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Orally",
           "Within one hour without waiting for CT or LP"
         ],
+        optionsAr: [
+          "بعد نتيجة السائل الدماغي الشوكي",
+          "اليوم التالي",
+          "عن طريق الفم",
+          "خلال ساعة واحدة دون انتظار التصوير المقطعي أو البزل القطني"
+        ],
         correctIndex: 3,
         explanation: "Delay increases mortality and disability.",
         explanationAr: "المضادات خلال ساعة دون انتظار المقطعي أو البزل تنقذ الحياة."
@@ -4747,6 +6649,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Low protein and high glucose",
           "Normal",
           "Blood only"
+        ],
+        optionsAr: [
+          "بروتين مرتفع وجلوكوز منخفض",
+          "بروتين منخفض وجلوكوز مرتفع",
+          "طبيعي",
+          "دم فقط"
         ],
         correctIndex: 0,
         explanation: "Bacteria consume glucose and inflammation raises protein.",
@@ -4762,6 +6670,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Visitor on another ward",
           "Person in another city"
         ],
+        optionsAr: [
+          "عابر مصادفة",
+          "أفراد الأسرة المخالطون لحالة التهاب سحايا بالمكورات السائية",
+          "زائر في جناح آخر",
+          "شخص في مدينة أخرى"
+        ],
         correctIndex: 1,
         explanation: "Close contacts are at highest risk.",
         explanationAr: "المخالطون اللصيقون لحالة المكورات السحائية يحتاجون وقاية كيميائية."
@@ -4775,6 +6689,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Hungry cry",
           "Bulging fontanelle and high-pitched cry",
           "Smiling"
+        ],
+        optionsAr: [
+          "نوم جيد",
+          "صرخة الجوع",
+          "يافوخ بارز وصرخة حادة",
+          "ابتسام"
         ],
         correctIndex: 2,
         explanation: "Raised intracranial pressure causes these signs.",
@@ -4790,6 +6710,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Cold",
           "Dim and quiet"
         ],
+        optionsAr: [
+          "مشرق وصاخب",
+          "مزدحم",
+          "بارد",
+          "مظلم وهادئ"
+        ],
         correctIndex: 3,
         explanation: "Photophobia and headache worsen with stimulation.",
         explanationAr: "غرفة هادئة معتمة لأن الضوء والضجيج يفاقمان الصداع ورهاب الضوء."
@@ -4803,6 +6729,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Proceed immediately",
           "Withhold antibiotics",
           "Sedate"
+        ],
+        optionsAr: [
+          "الإبلاغ عن احتمال الحاجة إلى تصوير مقطعي أولاً وضمان عدم تأخير المضادات الحيوية",
+          "المتابعة فوراً",
+          "حجب المضادات الحيوية",
+          "تخدير"
         ],
         correctIndex: 0,
         explanation: "Reduced consciousness raises risk of herniation from LP.",
@@ -4818,6 +6750,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Observation",
           "Oral fluids"
         ],
+        optionsAr: [
+          "البزل القطني",
+          "الإنعاش بالسوائل والتصعيد باستخدام المضادات الحيوية",
+          "الملاحظة",
+          "السوائل الفموية"
+        ],
         correctIndex: 1,
         explanation: "Septic shock needs immediate resuscitation.",
         explanationAr: "الصدمة الإنتانية تحتاج إنعاشاً بالسوائل فوراً مع المضادات."
@@ -4831,6 +6769,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Antibiotics prevent all infections",
           "I will keep my child's meningococcal vaccinations up to date",
           "Avoid doctors"
+        ],
+        optionsAr: [
+          "اللقاحات غير ضرورية",
+          "المضادات الحيوية تمنع جميع العدوى",
+          "سأبقي تطعيمات طفلي ضد المكورات السائية محدثة",
+          "تجنب الأطباء"
         ],
         correctIndex: 2,
         explanation: "Vaccination significantly reduces disease.",
@@ -4857,6 +6801,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Waterlow",
           "Wells"
         ],
+        optionsAr: [
+          "مقياس غلاسكو للغيبوبة",
+          "برادين",
+          "واترلو",
+          "ويلز"
+        ],
         correctIndex: 0,
         explanation: "GCS scores eye, verbal and motor response.",
         explanationAr: "غلاسكو يجمع أفضل استجابة للعين والكلام والحركة من 15."
@@ -4870,6 +6820,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Injury is excluded",
           "Next day",
           "Discharge only"
+        ],
+        optionsAr: [
+          "بناءً على طلب المريض",
+          "إلى أن يُستبعد الإصابة",
+          "اليوم التالي",
+          "عند الخروج فقط"
         ],
         correctIndex: 1,
         explanation: "Neck injury must be ruled out safely.",
@@ -4885,6 +6841,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Clear fluid from the nose or ear",
           "Warm skin"
         ],
+        optionsAr: [
+          "صداع خفيف",
+          "كلام طبيعي",
+          "سائل صافٍ من الأنف أو الأذن",
+          "جلد دافئ"
+        ],
         correctIndex: 2,
         explanation: "CSF leak means a dural tear.",
         explanationAr: "تسرب السائل الدماغي الشوكي يعني تمزق الجافية."
@@ -4898,6 +6860,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "90 degrees only",
           "Head-down",
           "30 degrees"
+        ],
+        optionsAr: [
+          "0 درجة",
+          "90 درجة فقط",
+          "الرأس للأسفل",
+          "30 درجة"
         ],
         correctIndex: 3,
         explanation: "Gravity drains venous blood from the head and lowers intracranial pressure.",
@@ -4913,6 +6881,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Fever, rash and cough",
           "Pain, redness and swelling"
         ],
+        optionsAr: [
+          "ارتفاع ضغط الدم، وبطء القلب، وتنفس غير منتظم",
+          "انخفاض ضغط الدم، وتسارع القلب، والحمى",
+          "الحمى، والطفح الجلدي، والسعال",
+          "الألم، والاحمرار، والتورم"
+        ],
         correctIndex: 0,
         explanation: "It is a late sign of raised ICP and herniation.",
         explanationAr: "علامة متأخرة لارتفاع الضغط داخل الجمجمة والانفتاق."
@@ -4926,6 +6900,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Hypoxia and hypotension",
           "Age",
           "Genetics"
+        ],
+        optionsAr: [
+          "الصدمة الأولية",
+          "نقص الأكسجين وانخفاض ضغط الدم",
+          "العمر",
+          "علم الوراثة"
         ],
         correctIndex: 1,
         explanation: "Maintaining oxygenation and perfusion protects the brain.",
@@ -4941,6 +6921,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "GCS 12 with repeated vomiting",
           "Neck sprain"
         ],
+        optionsAr: [
+          "مقياس غلاسكو للغيبوبة 15، صداع خفيف، بلا عوامل خطر",
+          "فحص طبيعي",
+          "مقياس غلاسكو للغيبوبة 12 مع قيء متكرر",
+          "التواء الرقبة"
+        ],
         correctIndex: 2,
         explanation: "These meet high-risk criteria.",
         explanationAr: "غلاسكو 12 مع قيء متكرر يستوفي معايير الخطر العالي للتصوير."
@@ -4954,6 +6940,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Give aspirin",
           "Ignore",
           "Expect urgent CT because of bleeding risk"
+        ],
+        optionsAr: [
+          "الخروج",
+          "إعطاء الأسبرين",
+          "التجاهل",
+          "توقع تصوير مقطعي عاجل بسبب خطورة النزف"
         ],
         correctIndex: 3,
         explanation: "Anticoagulation increases risk of delayed haemorrhage.",
@@ -4969,6 +6961,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Drink alcohol",
           "Play contact sport"
         ],
+        optionsAr: [
+          "البقاء مع بالغ لمدة 24 ساعة وتجنب الكحول",
+          "القيادة فوراً",
+          "شرب الكحول",
+          "ممارسة رياضة احتكاكية"
+        ],
         correctIndex: 0,
         explanation: "Observation allows detection of delayed deterioration.",
         explanationAr: "مراقبة شخص بالغ 24 ساعة وتجنب الكحول تكشف التدهور المتأخر."
@@ -4982,6 +6980,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Escalate immediately as possible herniation",
           "Give oral fluids",
           "Lie flat"
+        ],
+        optionsAr: [
+          "الملاحظة",
+          "التصعيد الفوري لاحتمال الفتق",
+          "إعطاء السوائل الفموية",
+          "الاستلقاء بشكل مسطح"
         ],
         correctIndex: 1,
         explanation: "A blown pupil with falling GCS signals life-threatening compression.",
@@ -4997,6 +7001,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Avoid hypotension to maintain cerebral perfusion",
           "Allow shock"
         ],
+        optionsAr: [
+          "جعله منخفضاً جداً",
+          "لا توجد مراقبة",
+          "تجنب انخفاض ضغط الدم للحفاظ على التروية الدماغية",
+          "السماح بالصدمة"
+        ],
         correctIndex: 2,
         explanation: "Cerebral perfusion pressure depends on blood pressure.",
         explanationAr: "ضغط التروية الدماغية يعتمد على ضغط الدم، فتجنب هبوطه."
@@ -5010,6 +7020,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Infection",
           "Dehydration",
           "Arterial bleeding expands and compresses the brain"
+        ],
+        optionsAr: [
+          "تعافي طبيعي",
+          "عدوى",
+          "الجفاف",
+          "النزف الشرياني يتمدد ويضغط على الدماغ"
         ],
         correctIndex: 3,
         explanation: "Middle meningeal artery bleeding enlarges the haematoma over hours.",
@@ -5036,6 +7052,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Rash",
           "Cough"
         ],
+        optionsAr: [
+          "حمى",
+          "انخفاض مستوى الوعي",
+          "طفح جلدي",
+          "سعال"
+        ],
         correctIndex: 1,
         explanation: "Cortical function declines first as pressure rises.",
         explanationAr: "تراجع الوعي أول علامة لأن وظيفة القشرة تتأثر أولاً."
@@ -5049,6 +7071,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "ICP only",
           "MAP minus ICP",
           "Heart rate"
+        ],
+        optionsAr: [
+          "متوسط ضغط الدم الشرياني زائد ضغط السحايا (ICP)",
+          "ضغط السحايا (ICP) فقط",
+          "متوسط ضغط الدم الشرياني ناقص ضغط السحايا (ICP)",
+          "معدل ضربات القلب"
         ],
         correctIndex: 2,
         explanation: "Falling MAP or rising ICP reduces perfusion.",
@@ -5064,6 +7092,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "90 degrees with neck flexed",
           "Raised to 30 degrees"
         ],
+        optionsAr: [
+          "مستوٍ تماماً",
+          "رأس منخفض",
+          "90 درجة مع ثني الرقبة",
+          "رفع رأس السرير إلى 30 درجة"
+        ],
         correctIndex: 3,
         explanation: "It improves venous drainage from the head.",
         explanationAr: "رفع الرأس 30 درجة يحسن التصريف الوريدي دون خفض التروية."
@@ -5077,6 +7111,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Aspirin",
           "Insulin",
           "Heparin"
+        ],
+        optionsAr: [
+          "مانيتول (Mannitol)",
+          "أسبرين",
+          "إنسولين",
+          "هيبارين"
         ],
         correctIndex: 0,
         explanation: "It draws water out of brain tissue.",
@@ -5092,6 +7132,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Nausea",
           "Tiredness"
         ],
+        optionsAr: [
+          "صداع خفيف",
+          "بؤبؤ متسع وثابت في جهة واحدة",
+          "غثيان",
+          "تعب"
+        ],
         correctIndex: 1,
         explanation: "It indicates compression of the oculomotor nerve and herniation.",
         explanationAr: "حدقة متسعة ثابتة بجانب واحد تعني ضغط العصب المحرك للعين وانفتاقاً."
@@ -5105,6 +7151,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Fever and rash",
           "Hypertension, bradycardia and irregular respiration",
           "Tachypnoea only"
+        ],
+        optionsAr: [
+          "انخفاض ضغط الدم وتسارع القلب",
+          "حمى وطفح جلدي",
+          "ارتفاع ضغط الدم، بطء القلب، وتنفس غير منتظم",
+          "سرعة التنفس فقط"
         ],
         correctIndex: 2,
         explanation: "The brainstem responds to critically raised ICP.",
@@ -5120,6 +7172,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Pain relief",
           "Coughing and straining"
         ],
+        optionsAr: [
+          "الراحة",
+          "بيئة هادئة",
+          "تخفيف الألم",
+          "السعال والشد أو الحزق"
+        ],
         correctIndex: 3,
         explanation: "They raise intrathoracic and intracranial pressure.",
         explanationAr: "السعال والدفع يرفعان الضغط الصدري وداخل الجمجمة فجأة."
@@ -5133,6 +7191,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Calcium only",
           "Cholesterol",
           "TSH"
+        ],
+        optionsAr: [
+          "صوديوم المصل",
+          "الكالسيوم فقط",
+          "الكوليسترول",
+          "هرمون تحفيز الغدة الدرقية (TSH)"
         ],
         correctIndex: 0,
         explanation: "Too rapid a change causes complications.",
@@ -5148,6 +7212,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Neck flexion",
           "Lying flat"
         ],
+        optionsAr: [
+          "رباطات الأنبوب مشدودة",
+          "إبقاء الرقبة في وضعية محايدة والرباطات فضفاضة",
+          "ثني الرقبة",
+          "الاستلقاء بوضع مسطح"
+        ],
         correctIndex: 1,
         explanation: "Jugular compression raises ICP.",
         explanationAr: "الرقبة المحايدة والأربطة الفضفاضة تحفظ التصريف الوريدي الوداجي."
@@ -5161,6 +7231,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Wait one hour",
           "Escalate immediately for urgent intervention",
           "Give oral fluids"
+        ],
+        optionsAr: [
+          "التسجيل فقط",
+          "الانتظار لمدة ساعة",
+          "تصعيد الحالة فوراً للتدخل العاجل",
+          "إعطاء سوائل فموية"
         ],
         correctIndex: 2,
         explanation: "Rapid pupil change shows impending herniation.",
@@ -5176,6 +7252,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Give more fluid bolus",
           "Report and expect the dose to be held"
         ],
+        optionsAr: [
+          "زيادة الجرعة",
+          "التجاهل",
+          "إعطاء جرعة بلعة إضافية من السوائل",
+          "التبليغ وتوقع إيقاف الجرعة"
+        ],
         correctIndex: 3,
         explanation: "Mannitol can cause renal injury if osmolality is too high.",
         explanationAr: "المانيتول قد يسبب أذية كلوية مع أسمولية مرتفعة جداً."
@@ -5189,6 +7271,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Severe hypercapnia",
           "Hypoxia",
           "No ventilation"
+        ],
+        optionsAr: [
+          "نقص غاز كربون الدم الخفيف",
+          "فرط غاز كربون الدم الشديد",
+          "نقص الأكسجين",
+          "بدون تهوية"
         ],
         correctIndex: 0,
         explanation: "Hypocapnia causes cerebral vasoconstriction, but prolonged use risks ischaemia.",
@@ -5215,6 +7303,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "0.5 mL/kg/hour",
           "10 mL/kg/hour"
         ],
+        optionsAr: [
+          "2 مل/كغم/ساعة",
+          "5 مل/كغم/ساعة",
+          "0.5 مل/كغم/ساعة",
+          "10 مل/كغم/ساعة"
+        ],
         correctIndex: 2,
         explanation: "This threshold indicates inadequate renal perfusion or function.",
         explanationAr: "هذه العتبة تدل على قصور التروية أو الوظيفة الكلوية."
@@ -5228,6 +7322,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Glomerulonephritis",
           "Polycystic disease",
           "Hypovolaemia"
+        ],
+        optionsAr: [
+          "حصوات الكلى",
+          "التهاب الكبيبات الكلوية",
+          "مرض الكلى المتعدد الكيسات",
+          "نقص حجم الدم"
         ],
         correctIndex: 3,
         explanation: "Reduced perfusion lowers filtration.",
@@ -5243,6 +7343,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "ST depression only",
           "Delta wave"
         ],
+        optionsAr: [
+          "موجات T حادة أو مسننة",
+          "غياب موجة P فقط",
+          "هبوط قطاع ST فقط",
+          "موجة دلتا (Delta wave)"
+        ],
         correctIndex: 0,
         explanation: "Potassium excess alters cardiac repolarisation.",
         explanationAr: "فرط البوتاسيوم يسبب موجة T مدببة واتساع QRS واضطراب نظم."
@@ -5256,6 +7362,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Calcium gluconate",
           "Digoxin",
           "Amiodarone"
+        ],
+        optionsAr: [
+          "فوروسيميد (Furosemide)",
+          "غلوكونات الكالسيوم",
+          "ديجوكسين (Digoxin)",
+          "أميودارون (Amiodarone)"
         ],
         correctIndex: 1,
         explanation: "It stabilises the myocardial membrane.",
@@ -5271,6 +7383,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "NSAIDs",
           "Calcium carbonate"
         ],
+        optionsAr: [
+          "باراسيتامول",
+          "فيتامين د فقط",
+          "مضادات الالتهاب غير الستيرويدية (NSAIDs)",
+          "كربونات الكالسيوم"
+        ],
         correctIndex: 2,
         explanation: "NSAIDs reduce renal blood flow.",
         explanationAr: "مضادات الالتهاب غير الستيرويدية تقلل تدفق الدم الكلوي."
@@ -5284,6 +7402,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Weekly weighing",
           "Occasional dipstick",
           "A urinary catheter in critical illness"
+        ],
+        optionsAr: [
+          "بدون تسجيلات",
+          "وزن أسبوعي",
+          "شريط فحص بول عرضي",
+          "قسطرة بولية في الحالات الحرجة"
         ],
         correctIndex: 3,
         explanation: "Accurate measurement guides resuscitation.",
@@ -5299,6 +7423,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Sepsis",
           "Heart failure"
         ],
+        optionsAr: [
+          "انسداد البروستاتا",
+          "انخفاض ضغط الدم",
+          "تعفن الدم",
+          "قصور القلب"
+        ],
         correctIndex: 0,
         explanation: "Outflow blockage raises pressure in the kidney.",
         explanationAr: "انسداد المخرج يرفع الضغط داخل الكلية ويسبب قصوراً بعد كلوي."
@@ -5312,6 +7442,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Blood glucose",
           "Bone density",
           "Haemoglobin A1c only"
+        ],
+        optionsAr: [
+          "الكوليسترول",
+          "جلوكوز الدم",
+          "كثافة العظام",
+          "الهيموجلوبين السكري (A1c) فقط"
         ],
         correctIndex: 1,
         explanation: "Insulin can cause hypoglycaemia for hours.",
@@ -5327,6 +7463,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Weight",
           "Shoe size"
         ],
+        optionsAr: [
+          "الطول",
+          "الخصر",
+          "الوزن",
+          "مقاس الحذاء"
+        ],
         correctIndex: 2,
         explanation: "Daily weight changes reflect fluid shifts.",
         explanationAr: "تغير الوزن اليومي يعكس تبدل السوائل أدق من حساب الإدخال والإخراج."
@@ -5340,6 +7482,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Fluid restriction only",
           "Wait for repeat test",
           "IV calcium gluconate and urgent escalation"
+        ],
+        optionsAr: [
+          "بوتاسيوم عن طريق الفم",
+          "تقييد السوائل فقط",
+          "انتظار إعادة الاختبار",
+          "إعطاء غلوكونات الكالسيوم وريدياً والتصعيد العاجل"
         ],
         correctIndex: 3,
         explanation: "Cardiac protection takes priority over shifting potassium.",
@@ -5355,6 +7503,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Restrict all fluids",
           "Ignore"
         ],
+        optionsAr: [
+          "مراجعة الأدوية السامة للكلى وضمان الترطيب",
+          "إعطاء مضادات الالتهاب غير الستيرويدية (NSAIDs)",
+          "تقييد جميع السوائل",
+          "التجاهل"
+        ],
         correctIndex: 0,
         explanation: "Contrast nephropathy is reduced by avoiding other insults.",
         explanationAr: "تجنب الأدوية الكلوية السامة مع إماهة جيدة يقلل اعتلال الصبغة."
@@ -5368,6 +7522,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Refractory hyperkalaemia with arrhythmia",
           "Normal potassium",
           "Mild thirst"
+        ],
+        optionsAr: [
+          "ارتفاع طفيف في الكرياتينين",
+          "فرط بوتاسيوم الدم المعاند المقاوم للعلاج مع اضطراب نظم القلب",
+          "بوتاسيوم طبيعي",
+          "عطش خفيف"
         ],
         correctIndex: 1,
         explanation: "Life-threatening metabolic complications need renal replacement.",
@@ -5394,6 +7554,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "1 month",
           "3 months"
         ],
+        optionsAr: [
+          "3 أيام",
+          "أسبوع واحد",
+          "شهر واحد",
+          "3 أشهر"
+        ],
         correctIndex: 3,
         explanation: "Chronicity distinguishes it from AKI.",
         explanationAr: "الإزمان ثلاثة أشهر أو أكثر هو ما يميز المرض المزمن عن الحاد."
@@ -5407,6 +7573,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Asthma and eczema",
           "Anaemia and fever",
           "Gout and migraine"
+        ],
+        optionsAr: [
+          "السكري وارتفاع ضغط الدم",
+          "الربو والإكزيما",
+          "فقر الدم والحرارة",
+          "النقرس والصداع النصفي"
         ],
         correctIndex: 0,
         explanation: "They damage glomerular vessels.",
@@ -5422,6 +7594,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Antibiotic",
           "Antihistamine"
         ],
+        optionsAr: [
+          "المخدرات الأفيونية",
+          "مثبطات الفسفرة أو حاصرات مستقبلات الأنجيوتنسين",
+          "المضادات الحيوية",
+          "مضادات الهيستامين"
+        ],
         correctIndex: 1,
         explanation: "They reduce intraglomerular pressure.",
         explanationAr: "مثبطات ACE وARB تخفض الضغط داخل الكبيبة وتحمي الكلية."
@@ -5435,6 +7613,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "High iron",
           "Low erythropoietin",
           "Dehydration"
+        ],
+        optionsAr: [
+          "انخفاض فيتامين سي",
+          "ارتفاع الحديد",
+          "انخفاض الإريثروبويتين",
+          "الجفاف"
         ],
         correctIndex: 2,
         explanation: "Failing kidneys make less erythropoietin.",
@@ -5450,6 +7634,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Vitamin D",
           "NSAIDs"
         ],
+        optionsAr: [
+          "الباراسيتامول",
+          "الستاتينات",
+          "فيتامين د",
+          "مضادات الالتهاب اللاستيرويدية"
+        ],
         correctIndex: 3,
         explanation: "NSAIDs reduce renal blood flow and worsen function.",
         explanationAr: "مضادات الالتهاب تقلل التدفق الكلوي وتفاقم الوظيفة."
@@ -5463,6 +7653,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "High calcium only",
           "Low phosphate",
           "Normal"
+        ],
+        optionsAr: [
+          "ارتفاع الفوسفات وانخفاض الكالسيوم",
+          "ارتفاع الكالسيوم فقط",
+          "انخفاض الفوسفات",
+          "طبيعي"
         ],
         correctIndex: 0,
         explanation: "Reduced phosphate excretion and vitamin D activation disturb balance.",
@@ -5478,6 +7674,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Risk of fever",
           "Risk of cough"
         ],
+        optionsAr: [
+          "خطر فقر الدم",
+          "خطر فرط بوتاسيوم الدم",
+          "خطر الحمى",
+          "خطر السعال"
+        ],
         correctIndex: 1,
         explanation: "Reduced excretion raises serum potassium.",
         explanationAr: "ضعف إطراح البوتاسيوم يسبب فرط بوتاسيوم وخطر اضطراب نظم."
@@ -5491,6 +7693,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Hair growth",
           "Itching, nausea and fatigue",
           "Tinnitus"
+        ],
+        optionsAr: [
+          "العطس",
+          "نمو الشعر",
+          "الحكة، والغثيان، والإرهاق",
+          "طنين الأذن"
         ],
         correctIndex: 2,
         explanation: "Waste accumulation affects multiple systems.",
@@ -5506,6 +7714,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Haemoglobin",
           "eGFR"
         ],
+        optionsAr: [
+          "الكوليسترول",
+          "الهيموجلوبين السكري",
+          "الهيموجلوبين",
+          "معدل الترشيح الكبيبي المقدر"
+        ],
         correctIndex: 3,
         explanation: "eGFR estimates filtration rate from creatinine.",
         explanationAr: "eGFR يقدر معدل الترشيح من الكرياتينين والعمر والجنس."
@@ -5519,6 +7733,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Say it is fine",
           "Increase dose",
           "Recommend two NSAIDs"
+        ],
+        optionsAr: [
+          "التحذير منه واقتراح مسكنات أكثر أماناً بمشاركة الطبيب المعالج",
+          "القول بأنه مناسب",
+          "زيادة الجرعة",
+          "التوصية بمضادي التهاب لااستيرويديين"
         ],
         correctIndex: 0,
         explanation: "NSAIDs can cause AKI on CKD.",
@@ -5534,6 +7754,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Increase supplements",
           "Stop fluids"
         ],
+        optionsAr: [
+          "المتابعة",
+          "التبليغ ومراجعة الأدوية والنظام الغذائي",
+          "زيادة المكملات",
+          "إيقاف السوائل"
+        ],
         correctIndex: 1,
         explanation: "Medicines and diet contribute to hyperkalaemia.",
         explanationAr: "مراجعة الأدوية والغذاء تخفض البوتاسيوم قبل الحاجة للطوارئ."
@@ -5547,6 +7773,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Normal urine",
           "eGFR falling by more than 25 per cent in a month",
           "No symptoms and stable eGFR"
+        ],
+        optionsAr: [
+          "استقرار معدل الترشيح الكبيبي المقدر",
+          "بول طبيعي",
+          "انخفاض معدل الترشيح الكبيبي المقدر بأكثر من 25 بالمئة في شهر واحد",
+          "عدم وجود أعراض واستقرار معدل الترشيح الكبيبي المقدر"
         ],
         correctIndex: 2,
         explanation: "Rapid decline suggests an active treatable process.",
@@ -5573,6 +7805,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Central line only",
           "Nasogastric tube"
         ],
+        optionsAr: [
+          "الناسور الشرياني الوريدي",
+          "الكانولا الطرفية",
+          "القسطرة المركزية فقط",
+          "أنبوب أنفي معدي"
+        ],
         correctIndex: 0,
         explanation: "It has the lowest infection and clotting risk.",
         explanationAr: "الناسور الشرياني الوريدي أقل المضادات خطراً للعدوى والتخثر."
@@ -5586,6 +7824,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Blood pressure measurement",
           "Washing",
           "Elevation"
+        ],
+        optionsAr: [
+          "التمارين الخفيفة",
+          "قياس ضغط الدم",
+          "الغسيل",
+          "الرفع"
         ],
         correctIndex: 1,
         explanation: "Compression may damage or thrombose the fistula.",
@@ -5601,6 +7845,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "A palpable thrill and audible bruit",
           "Pain only"
         ],
+        optionsAr: [
+          "بلا نبض",
+          "جلد بارد",
+          "رنين محسوس ولغط مسموع",
+          "ألم فقط"
+        ],
         correctIndex: 2,
         explanation: "They reflect arterial flow into the vein.",
         explanationAr: "الرفيف المسموع والاهتزاز المحسوس يدلان على تدفق سليم."
@@ -5614,6 +7864,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Filtration in lungs",
           "Sweating",
           "Diffusion and ultrafiltration"
+        ],
+        optionsAr: [
+          "الهضم",
+          "الترشيح في الرئتين",
+          "التعرق",
+          "الانتشار والترشيح الفائق"
         ],
         correctIndex: 3,
         explanation: "Solutes cross a membrane and fluid is removed under pressure.",
@@ -5629,6 +7885,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Dehydration at home",
           "Fever"
         ],
+        optionsAr: [
+          "إزالة السوائل السريعة",
+          "تناول كميات كبيرة من الملح",
+          "الجفاف في المنزل",
+          "الحمى"
+        ],
         correctIndex: 0,
         explanation: "Large ultrafiltration reduces blood volume.",
         explanationAr: "الترشيح الفائق السريع يقلل حجم الدم ويسبب هبوط ضغط وتقلصات."
@@ -5642,6 +7904,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Disequilibrium syndrome",
           "Gout",
           "Scurvy"
+        ],
+        optionsAr: [
+          "الالتهاب الرئوي",
+          "متلازمة اختلال التوازن",
+          "النقرس",
+          "الإسقربوط"
         ],
         correctIndex: 1,
         explanation: "Brain swelling occurs as osmotic shifts lag behind.",
@@ -5657,6 +7925,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Dialysis may remove the drug",
           "To reduce nausea"
         ],
+        optionsAr: [
+          "لزيادة الشهية",
+          "لخفض ضغط الدم",
+          "قد يزيل غسيل الكلى الدواء",
+          "للحد من الغثيان"
+        ],
         correctIndex: 2,
         explanation: "Dosing before could waste the dose.",
         explanationAr: "إعطاء الدواء قبل الجلسة قد يزيله الغسيل ويهدر الجرعة."
@@ -5670,6 +7944,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Thirst",
           "Hunger",
           "Fever and redness at the exit site"
+        ],
+        optionsAr: [
+          "جفاف الجلد",
+          "العطش",
+          "الجوع",
+          "الحمى والاحمرار في موقع الخروج"
         ],
         correctIndex: 3,
         explanation: "Tunnelled catheters are a bacteraemia risk.",
@@ -5685,6 +7965,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Muscle gain",
           "Bone growth"
         ],
+        optionsAr: [
+          "تناول السوائل",
+          "زيادة الدهون",
+          "زيادة العضلات",
+          "نمو العظام"
+        ],
         correctIndex: 0,
         explanation: "Fluid accumulates between treatments.",
         explanationAr: "تقييد السوائل يمنع التراكم بين الجلسات ويحمي القلب."
@@ -5698,6 +7984,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Report urgently for suspected thrombosis or steal",
           "Apply a blood pressure cuff",
           "Wait a day"
+        ],
+        optionsAr: [
+          "الطمأنة",
+          "الإبلاغ بشكل عاجل للاشتباه في حدوث تخثر أو سرقة التروية",
+          "وضع كفة قياس ضغط الدم",
+          "الانتظار لمدة يوم"
         ],
         correctIndex: 1,
         explanation: "Loss of flow needs urgent intervention to save access.",
@@ -5713,6 +8005,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Air embolism",
           "Allergy"
         ],
+        optionsAr: [
+          "نقص سكر الدم",
+          "الحمى",
+          "الانصمام الهوائي",
+          "الحساسية"
+        ],
         correctIndex: 2,
         explanation: "Air entering the venous return is an emergency.",
         explanationAr: "دخول الهواء إلى العود الوريدي انصمام هوائي وهو طارئ."
@@ -5726,6 +8024,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Give potassium",
           "Discharge",
           "Cardiac monitoring and urgent treatment with dialysis plan"
+        ],
+        optionsAr: [
+          "النصائح الغذائية فقط",
+          "إعطاء البوتاسيوم",
+          "الخروج",
+          "مراقبة القلب والعلاج العاجل مع خطة غسيل الكلى"
         ],
         correctIndex: 3,
         explanation: "Hyperkalaemia can cause fatal arrhythmia.",
@@ -5752,6 +8056,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Weight loss",
           "Itching"
         ],
+        optionsAr: [
+          "سائل صافٍ",
+          "سائل الصرف المعكر",
+          "فقدان الوزن",
+          "الحكة"
+        ],
         correctIndex: 1,
         explanation: "White cells in the effluent make it cloudy.",
         explanationAr: "السائل العكر يعني خلايا بيضاء مرتفعة أي التهاب صفاق."
@@ -5765,6 +8075,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Reuse bags",
           "Strict aseptic technique and hand washing",
           "Skip checks"
+        ],
+        optionsAr: [
+          "اتصال سريع بدون تنظيف",
+          "إعادة استخدام الأكياس",
+          "تقنية تعقيم صارمة وغسل اليدين",
+          "تخطي الفحوصات"
         ],
         correctIndex: 2,
         explanation: "Contamination of connections causes peritonitis.",
@@ -5780,6 +8096,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Time to warm",
           "Time dialysate stays in the abdomen"
         ],
+        optionsAr: [
+          "وقت التصريف",
+          "وقت التنظيف",
+          "وقت التدفئة",
+          "المدة التي يبقى فيها سائل الغسيل البريتوني في البطن"
+        ],
         correctIndex: 3,
         explanation: "Exchange of waste occurs during dwell.",
         explanationAr: "مدة المكوث تحدد زمن تبادل الفضلات عبر الغشاء الصفاقي."
@@ -5793,6 +8115,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Feed the patient",
           "Prevent infection",
           "Reduce pain"
+        ],
+        optionsAr: [
+          "سحب الماء بالخاصية الاسموزية",
+          "تغذية المريض",
+          "منع العدوى",
+          "تقليل الألم"
         ],
         correctIndex: 0,
         explanation: "Higher glucose gives more ultrafiltration.",
@@ -5808,6 +8136,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Diarrhoea",
           "Exercise"
         ],
+        optionsAr: [
+          "فرط السوائل",
+          "الإمساك أو سوء توضع القسطرة",
+          "الإسهال",
+          "التمارين الرياضية"
+        ],
         correctIndex: 1,
         explanation: "A full bowel can block the catheter.",
         explanationAr: "الإمساك أو سوء وضع القسطرة يعيقان التصريف ويسببان ألماً."
@@ -5821,6 +8155,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Only expired bags",
           "All PD bags to body temperature",
           "Only for children"
+        ],
+        optionsAr: [
+          "لاشيء",
+          "الأكياس منتهية الصلاحية فقط",
+          "جميع أكياس الغسيل الكلوي لتصل درجة حرارة الجسم",
+          "للأطفال فقط"
         ],
         correctIndex: 2,
         explanation: "Cold fluid causes discomfort and cramping.",
@@ -5836,6 +8176,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Sputum",
           "Effluent for cell count and culture"
         ],
+        optionsAr: [
+          "البول فقط",
+          "البراز فقط",
+          "البلغم",
+          "سائل الصرف لتعداد الخلايا والمزرعة"
+        ],
         correctIndex: 3,
         explanation: "Cell count above 100 per microlitre with neutrophils supports diagnosis.",
         explanationAr: "إرسال السائل للعد والزرع يؤكد التهاب الصفاق ويوجه المضادات."
@@ -5849,6 +8195,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Showering",
           "Walking",
           "Light exercise"
+        ],
+        optionsAr: [
+          "السباحة في المسابح العامة أو الحمامات",
+          "الاستحمام",
+          "المشي",
+          "التمارين الخفيفة"
         ],
         correctIndex: 0,
         explanation: "Submersion increases infection risk.",
@@ -5864,6 +8216,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Hypoglycaemia",
           "Nausea"
         ],
+        optionsAr: [
+          "التهاب البريتون",
+          "فتق",
+          "هبوط سكر الدم",
+          "الغثيان"
+        ],
         correctIndex: 1,
         explanation: "Raised intra-abdominal pressure can open weak areas.",
         explanationAr: "رفع ضغط البطن يفتح مناطق ضعيفة في جدار البطن فيحدث فتق."
@@ -5877,6 +8235,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Increase dwell",
           "Report urgently, send effluent and expect antibiotics",
           "Stop reporting"
+        ],
+        optionsAr: [
+          "الطمأنة",
+          "زيادة وقت المكوث",
+          "الإبلاغ بشكل عاجل، وإرسال سائل الصرف وتوقع وصف المضادات الحيوية",
+          "التوقف عن الإبلاغ"
         ],
         correctIndex: 2,
         explanation: "Peritonitis needs prompt treatment to protect the membrane.",
@@ -5892,6 +8256,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Remove the catheter herself",
           "Check for kinks and constipation and report"
         ],
+        optionsAr: [
+          "حقن المزيد",
+          "التجاهل",
+          "إزالة القسطرة بنفسها",
+          "التحقق من وجود التواءات والإمساك والإبلاغ"
+        ],
         correctIndex: 3,
         explanation: "Fluid retention may cause pain, breathlessness and overload.",
         explanationAr: "احتباس السائل يسبب ألماً وضيق نفس وفرط حجم، فيُفحص الأنبوب."
@@ -5905,6 +8275,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Drinking water",
           "Low protein",
           "Dehydration only"
+        ],
+        optionsAr: [
+          "امتصاص الجلوكوز من سائل الغسيل",
+          "شرب الماء",
+          "انخفاض البروتين",
+          "الجفاف فقط"
         ],
         correctIndex: 0,
         explanation: "Dialysate glucose is partly absorbed.",
@@ -5931,6 +8307,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Autoimmune destruction of beta cells",
           "Infection only"
         ],
+        optionsAr: [
+          "مقاومة الأنسولين فقط",
+          "السمنة وحدها",
+          "التدمير المناعي الذاتي لخلايا بيتا",
+          "العدوى فقط"
+        ],
         correctIndex: 2,
         explanation: "The pancreas stops producing insulin.",
         explanationAr: "السكري النوع 1 تدمير مناعي لخلايا بيتا فيتوقف إنتاج الأنسولين."
@@ -5944,6 +8326,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Rash and itch",
           "Hair loss only",
           "Polyuria, polydipsia and weight loss"
+        ],
+        optionsAr: [
+          "السعال والحمى",
+          "الطفح الجلدي والحكة",
+          "تساقط الشعر فقط",
+          "كثرة التبول، العطش الشديد وفقدان الوزن"
         ],
         correctIndex: 3,
         explanation: "Hyperglycaemia causes osmotic diuresis and catabolism.",
@@ -5959,6 +8347,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Only the arms",
           "Only the abdomen near the navel"
         ],
+        optionsAr: [
+          "تبديل أماكنها",
+          "نفس المكان في كل مرة",
+          "الذراعين فقط",
+          "البطن فقط قرب السرة"
+        ],
         correctIndex: 0,
         explanation: "Rotation prevents lipohypertrophy and erratic absorption.",
         explanationAr: "تدوير موضع الحقن يمنع ضخامة الدهون وتذبذب الامتصاص."
@@ -5973,6 +8367,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "In direct sunlight",
           "In a hot car"
         ],
+        optionsAr: [
+          "في الفريزر",
+          "في الثلاجة",
+          "في ضوء الشمس المباشر",
+          "في سيارة ساخنة"
+        ],
         correctIndex: 1,
         explanation: "Heat and freezing damage insulin.",
         explanationAr: "الحرارة والتجميد يتلفان الأنسولين، فيُحفظ في الثلاجة دون تجميد."
@@ -5982,6 +8382,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
         question: "Ketones should be checked when glucose exceeds:",
         questionAr: "يجب فحص الكيتونات عندما يتجاوز السكر:",
         options: [
+          "5 mmol/L",
+          "7 mmol/L",
+          "14 mmol/L",
+          "3 mmol/L"
+        ],
+        optionsAr: [
           "5 mmol/L",
           "7 mmol/L",
           "14 mmol/L",
@@ -6001,6 +8407,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Avoid fluids",
           "Continue insulin and monitor glucose"
         ],
+        optionsAr: [
+          "إيقاف الأنسولين",
+          "الصيام",
+          "تجنب السوائل",
+          "متابعة الأنسولين ومراقبة الجلوكوز"
+        ],
         correctIndex: 3,
         explanation: "Insulin needs often rise during illness.",
         explanationAr: "احتياج الأنسولين يزداد في المرض، فلا يوقف بل يُكثف القياس."
@@ -6014,6 +8426,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Long-acting",
           "Premixed only",
           "Oral"
+        ],
+        optionsAr: [
+          "سريع المفعول",
+          "طويل المفعول",
+          "المخلوط مسبقاً فقط",
+          "الفموي"
         ],
         correctIndex: 0,
         explanation: "It covers the glucose rise from food.",
@@ -6029,6 +8447,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "1 to 3",
           "20 to 25"
         ],
+        optionsAr: [
+          "10 إلى 15",
+          "4 إلى 7 mmol/L",
+          "1 إلى 3",
+          "20 إلى 25"
+        ],
         correctIndex: 1,
         explanation: "This reduces complications with limited hypoglycaemia risk.",
         explanationAr: "هدف 4 إلى 7 mmol/L قبل الطعام يقلل المضاعفات مع خطر نقص سكر محدود."
@@ -6042,6 +8466,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Teeth only",
           "Eyes, kidneys and feet",
           "Skin only"
+        ],
+        optionsAr: [
+          "السمع فقط",
+          "الأسنان فقط",
+          "العينين، الكلى والقدمين",
+          "الجلد فقط"
         ],
         correctIndex: 2,
         explanation: "Microvascular disease is silent early.",
@@ -6057,6 +8487,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Observe at home",
           "Urgent assessment for DKA"
         ],
+        optionsAr: [
+          "إيقاف الأنسولين",
+          "إعطاء طعام إضافي",
+          "المراقبة في المنزل",
+          "تقييم عاجل للحماض الكيتوني السكري"
+        ],
         correctIndex: 3,
         explanation: "High ketones with vomiting suggest DKA.",
         explanationAr: "كيتونات عالية مع قيء وجفاف توحي بالحماض الكيتوني وتحتاج تقييماً عاجلاً."
@@ -6071,6 +8507,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Double next meal dose",
           "Stop all insulin"
         ],
+        optionsAr: [
+          "لا يزال الأنسولين القاعدي مطلوباً لمنع الحماض الكيتوني",
+          "من الآمن تخطيه",
+          "مضاعفة جرعة الوجبة التالية",
+          "إيقاف كل الأنسولين"
+        ],
         correctIndex: 0,
         explanation: "Basal insulin suppresses ketone production.",
         explanationAr: "الأنسولين القاعدي يثبط إنتاج الكيتونات حتى عند الصيام."
@@ -6084,6 +8526,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Erratic insulin absorption",
           "No effect",
           "Infection only"
+        ],
+        optionsAr: [
+          "امتصاص أفضل",
+          "امتصاص الأنسولين بشكل متذبذب",
+          "لا يوجد تأثير",
+          "العدوى فقط"
         ],
         correctIndex: 1,
         explanation: "Lipohypertrophy delays and varies absorption.",
@@ -6110,6 +8558,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Warfarin",
           "Metformin"
         ],
+        optionsAr: [
+          "إنسولين",
+          "أسبرين",
+          "وارفارين",
+          "ميتفورمين"
+        ],
         correctIndex: 3,
         explanation: "It lowers hepatic glucose output and improves insulin sensitivity.",
         explanationAr: "يقلل إنتاج الكبد للسكر ويحسن حساسية الأنسولين."
@@ -6123,6 +8577,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "10 minutes monthly",
           "Bed rest",
           "Only weekends"
+        ],
+        optionsAr: [
+          "150 دقيقة من النشاط المعتدل أسبوعياً",
+          "10 دقائق شهرياً",
+          "الراحة في السرير",
+          "في عطلات نهاية الأسبوع فقط"
         ],
         correctIndex: 0,
         explanation: "Regular activity improves insulin sensitivity.",
@@ -6138,6 +8598,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Ketones",
           "Urine dipstick"
         ],
+        optionsAr: [
+          "الجلوكوز العشوائي",
+          "HbA1c",
+          "الأجسام الكيتونية",
+          "شريط فحص البول"
+        ],
         correctIndex: 1,
         explanation: "Glycated haemoglobin integrates glucose exposure.",
         explanationAr: "HbA1c يجمع تعرض الكريات للسكر خلال ثلاثة أشهر."
@@ -6151,6 +8617,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "High fluid intake",
           "Obesity",
           "Regular exercise"
+        ],
+        optionsAr: [
+          "نقص الوزن",
+          "تناول السوائل بكثرة",
+          "السمنة",
+          "التمارين الرياضية المنتظمة"
         ],
         correctIndex: 2,
         explanation: "Visceral fat increases insulin resistance.",
@@ -6166,6 +8638,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "GLP-1 agonist alone",
           "Sulfonylurea"
         ],
+        optionsAr: [
+          "الميتفورمين وحده",
+          "مثبط ناقل الصوديوم والجلوكوز 2 (SGLT2)",
+          "ناهض مستقبلات بيبتيد 1 الشبيه بالجلوكاجون (GLP-1) وحده",
+          "السلفونيل يوريا"
+        ],
         correctIndex: 3,
         explanation: "They stimulate insulin secretion regardless of glucose.",
         explanationAr: "السلفونيل يوريا تنبه إفراز الأنسولين بغض النظر عن مستوى السكر."
@@ -6179,6 +8657,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Hearing loss",
           "Cough",
           "Hair loss"
+        ],
+        optionsAr: [
+          "الالتهابات التناسلية والحماض الكيتوني",
+          "فقدان السمع",
+          "السعال",
+          "تساقط الشعر"
         ],
         correctIndex: 0,
         explanation: "Glycosuria predisposes to infection and euglycaemic DKA.",
@@ -6194,6 +8678,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Normal check",
           "Exercise"
         ],
+        optionsAr: [
+          "صداع خفيف",
+          "الجفاف الحاد أو التعرض للصبغة مع وجود خطر كلوي",
+          "فحص طبيعي",
+          "التمارين الرياضية"
+        ],
         correctIndex: 1,
         explanation: "Reduced clearance risks lactic acidosis.",
         explanationAr: "ضعف إفراز الميتفورمين في القصور الكلوي يخاطر بحماض لاكتيكي."
@@ -6207,6 +8697,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Stroke",
           "Retinopathy",
           "Peripheral artery disease"
+        ],
+        optionsAr: [
+          "احتشاء عضلة القلب",
+          "السكتة الدماغية",
+          "اعتلال الشبكية",
+          "مرض الشرايين المحيطية"
         ],
         correctIndex: 2,
         explanation: "Small vessels of the retina are damaged.",
@@ -6222,6 +8718,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Never",
           "Every 3 months"
         ],
+        optionsAr: [
+          "يومياً",
+          "كل 5 سنوات",
+          "أبداً",
+          "كل 3 أشهر"
+        ],
         correctIndex: 3,
         explanation: "This matches the lifespan of red cells.",
         explanationAr: "الهيموغلوبين السكري يقاس كل ثلاثة أشهر لمطابقة عمر الكريات."
@@ -6235,6 +8737,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Continue",
           "Double dose",
           "Add NSAID"
+        ],
+        optionsAr: [
+          "إبلاغ الطبيب وتوقع إيقاف الميتفورمين",
+          "الاستمرار",
+          "مضاعفة الجرعة",
+          "إضافة مضاد التهاب غير ستيرويدي (NSAID)"
         ],
         correctIndex: 0,
         explanation: "Acute illness with renal impairment raises lactic acidosis risk.",
@@ -6250,6 +8758,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Pioglitazone",
           "Nothing"
         ],
+        optionsAr: [
+          "السلفونيل يوريا",
+          "مثبط ناقل الصوديوم والجلوكوز 2 (SGLT2)",
+          "بيوجليتازون",
+          "لا شيء"
+        ],
         correctIndex: 1,
         explanation: "SGLT2 inhibitors reduce heart failure admissions.",
         explanationAr: "مثبطات SGLT2 تقلل دخول المستشفى بسبب فشل القلب."
@@ -6263,6 +8777,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "I will attend eye screening",
           "Diabetes is mild so I do not need to check my feet",
           "I will take medicines regularly"
+        ],
+        optionsAr: [
+          "سأفحص قدمي يومياً",
+          "سأحضر فحص العينين",
+          "السكري مرض خفيف لذا لا أحتاج لفحص قدمي",
+          "سأتناول الأدوية بانتظام"
         ],
         correctIndex: 2,
         explanation: "Neuropathy hides foot injuries and needs daily checks.",
@@ -6289,6 +8809,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Wheeze",
           "Stridor"
         ],
+        optionsAr: [
+          "تنفس كُسْمول العميق والسريع",
+          "تنفس سطحي وبطيء",
+          "أزيز",
+          "صوت تنفسي خشن (ستريدور)"
+        ],
         correctIndex: 0,
         explanation: "The lungs compensate for metabolic acidosis.",
         explanationAr: "تنفس كوسماول العميق السريع تعويض للحماض الاستقلابي."
@@ -6302,6 +8828,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "IV fluids",
           "Oral insulin",
           "Antibiotics only"
+        ],
+        optionsAr: [
+          "الجلوكوز الفموي",
+          "السوائل الوريدية",
+          "الإنسولين الفموي",
+          "المضادات الحيوية فقط"
         ],
         correctIndex: 1,
         explanation: "Dehydration is severe and fluids come first.",
@@ -6317,6 +8849,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Blood ketones",
           "Calcium"
         ],
+        optionsAr: [
+          "الكوليسترول",
+          "الهيموغلوبين",
+          "كيتونات الدم",
+          "الكالسيوم"
+        ],
         correctIndex: 2,
         explanation: "Ketones of 3.0 mmol/L or more support DKA.",
         explanationAr: "كيتونات الدم 3.0 أو أكثر تدعم تشخيص الحماض الكيتوني."
@@ -6330,6 +8868,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "High fibre diet",
           "Sleep",
           "Infection or missed insulin"
+        ],
+        optionsAr: [
+          "التمارين الرياضية",
+          "نظام غذائي غني بالألياف",
+          "النوم",
+          "العدوى أو تفويت جرعة الإنسولين"
         ],
         correctIndex: 3,
         explanation: "Stress increases insulin needs.",
@@ -6345,6 +8889,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Above 10",
           "Not measured"
         ],
+        optionsAr: [
+          "أقل من 5.5 مليمول/لتر",
+          "أكبر من 7",
+          "أكبر من 10",
+          "لا يتم قياسه"
+        ],
         correctIndex: 0,
         explanation: "Insulin drives potassium into cells and can cause hypokalaemia.",
         explanationAr: "الأنسولين يدفع البوتاسيوم إلى الخلايا وقد يسبب نقصه."
@@ -6358,6 +8908,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Below 3.5 mmol/L",
           "5.5 mmol/L",
           "6.5 mmol/L"
+        ],
+        optionsAr: [
+          "5.0 مليمول/لتر",
+          "أقل من 3.5 مليمول/لتر",
+          "5.5 مليمول/لتر",
+          "6.5 مليمول/لتر"
         ],
         correctIndex: 1,
         explanation: "Insulin would worsen life-threatening hypokalaemia.",
@@ -6373,6 +8929,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "14 mmol/L",
           "25 mmol/L"
         ],
+        optionsAr: [
+          "30 مليمول/لتر",
+          "20 مليمول/لتر",
+          "14 مليمول/لتر",
+          "25 مليمول/لتر"
+        ],
         correctIndex: 2,
         explanation: "This prevents hypoglycaemia while ketones clear.",
         explanationAr: "لا يُضاف الجلوكوز قبل أن يهبط السكر إلى 14 أو أقل مخافة نقص السكر."
@@ -6386,6 +8948,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Hearing loss",
           "Cataract",
           "Cerebral oedema"
+        ],
+        optionsAr: [
+          "كسر",
+          "فقدان السمع",
+          "إعتام عدسة العين (الساد)",
+          "وذمة دماغية"
         ],
         correctIndex: 3,
         explanation: "Rapid osmotic shifts can swell the brain.",
@@ -6401,6 +8969,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Weight",
           "Height"
         ],
+        optionsAr: [
+          "سكر الدم",
+          "الكوليسترول",
+          "الوزن",
+          "الطول"
+        ],
         correctIndex: 0,
         explanation: "Insulin dose and fluids depend on glucose trend.",
         explanationAr: "جرعة الأنسولين والسوائل تعتمد على اتجاه السكر."
@@ -6414,6 +8988,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Potassium and glucose urgently",
           "Weight",
           "Blood group"
+        ],
+        optionsAr: [
+          "الكوليسترول",
+          "البوتاسيوم والجلوكوز بشكل عاجل",
+          "الوزن",
+          "فصيلة الدم"
         ],
         correctIndex: 1,
         explanation: "Hypokalaemia and hypoglycaemia are major treatment risks.",
@@ -6429,6 +9009,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Continue until ketones clear and the patient eats, with long-acting insulin overlapping",
           "Stop at night"
         ],
+        optionsAr: [
+          "التوقف عندما يصبح الجلوكوز طبيعياً",
+          "التوقف فوراً بعد السوائل",
+          "الاستمرار حتى زوال الكيتونات وتناول المريض للطعام، مع تداخل جرعة الإنسولين طويل المفعول",
+          "التوقف ليلاً"
+        ],
         correctIndex: 2,
         explanation: "Premature stopping causes relapse of ketosis.",
         explanationAr: "الاستمرار حتى زوال الكيتونات وعودة الأكل مع تداخل الأنسولين طويل المفعول."
@@ -6442,6 +9028,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "It rises",
           "It is irrelevant",
           "It falls quickly after insulin and fluids"
+        ],
+        optionsAr: [
+          "لن يتغير",
+          "سيرتفع",
+          "غير مهم",
+          "ينخفض بسرعة بعد إعطاء الإنسولين والسوائل"
         ],
         correctIndex: 3,
         explanation: "Total body potassium is depleted and levels drop on treatment.",
@@ -6468,6 +9060,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "10 mmol/L",
           "12 mmol/L"
         ],
+        optionsAr: [
+          "7 mmol/L",
+          "4 mmol/L",
+          "10 mmol/L",
+          "12 mmol/L"
+        ],
         correctIndex: 1,
         explanation: "This threshold triggers treatment in diabetes care.",
         explanationAr: "عتبة 4 mmol/L أو أقل تستدعي العلاج في رعاية السكري."
@@ -6481,6 +9079,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Seizure",
           "Sweating and tremor",
           "Slurred speech"
+        ],
+        optionsAr: [
+          "الغيبوبة",
+          "نوبة التشنج",
+          "التعرق والرعشة",
+          "تلعثم الكلام"
         ],
         correctIndex: 2,
         explanation: "These result from sympathetic activation.",
@@ -6496,6 +9100,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Water only",
           "Fast-acting carbohydrate"
         ],
+        optionsAr: [
+          "الأنسولين",
+          "لوح شوكولاتة فقط",
+          "ماء فقط",
+          "كربوهيدرات سريعة المفعول"
+        ],
         correctIndex: 3,
         explanation: "Simple sugars raise glucose quickly.",
         explanationAr: "السكريات البسيطة ترفع السكر خلال دقائق فتُستخدم في نقص السكر الواعي."
@@ -6509,6 +9119,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "5 hours",
           "24 hours",
           "1 week"
+        ],
+        optionsAr: [
+          "15 دقيقة",
+          "5 ساعات",
+          "24 ساعة",
+          "أسبوع واحد"
         ],
         correctIndex: 0,
         explanation: "This is the time needed to see the response.",
@@ -6524,6 +9140,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Oral chocolate",
           "Nothing"
         ],
+        optionsAr: [
+          "عصير فموي",
+          "جلوكاجون عضوي",
+          "شوكولاتة فموية",
+          "لا شيء"
+        ],
         correctIndex: 1,
         explanation: "Oral intake risks aspiration.",
         explanationAr: "الفم يخاطر بالاستنشاق عند مريض غير واعٍ، فيُعطى الغلوكاجون عضلياً."
@@ -6537,6 +9159,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Statin",
           "Beta blocker",
           "Antibiotic"
+        ],
+        optionsAr: [
+          "مثبطات الإنزيم المحول للأنجيوتنسين",
+          "الستاتين",
+          "حاصرات بيتا",
+          "مضاد حيوي"
         ],
         correctIndex: 2,
         explanation: "It blunts tremor and palpitations.",
@@ -6552,6 +9180,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Child with fresh meal",
           "One with chronic alcohol misuse and low glycogen"
         ],
+        optionsAr: [
+          "بالغ سليم",
+          "شاب مصاب بالسكري من النوع الأول بعد التمرين",
+          "طفل تناول وجبة طازجة",
+          "مريض يعاني من سوء استخدام مزمن للكحول ونقص جليكوجين"
+        ],
         correctIndex: 3,
         explanation: "Glucagon needs liver glycogen stores.",
         explanationAr: "الغلوكاجون يحتاج مخزون جليكوجين كبدي وهو ناقص في إدمان الكحول."
@@ -6565,6 +9199,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "To lower BP",
           "To cause weight gain",
           "To stop thirst"
+        ],
+        optionsAr: [
+          "منع الانتكاس",
+          "خفض ضغط الدم",
+          "إحداث زيادة في الوزن",
+          "إيقاف العطش"
         ],
         correctIndex: 0,
         explanation: "Glucose may fall again as fast sugars are used.",
@@ -6580,6 +9220,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Skip checks",
           "Drink alcohol first"
         ],
+        optionsAr: [
+          "القيادة إذا كان شعوره جيداً",
+          "فحص الجلوكوز والعلاج إذا كان أقل من 5 mmol/L",
+          "تخطي الفحوصات",
+          "شرب الكحول أولاً"
+        ],
         correctIndex: 1,
         explanation: "Hypoglycaemia while driving is dangerous.",
         explanationAr: "القياس قبل القيادة والعلاج تحت 5 mmol/L يمنع حادثاً."
@@ -6593,6 +9239,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Oral chocolate",
           "Thiamine with IV glucose",
           "No treatment"
+        ],
+        optionsAr: [
+          "الأنسولين",
+          "شوكولاتة فموية",
+          "الثيامين مع الجلوكوز الوريدي",
+          "بدون علاج"
         ],
         correctIndex: 2,
         explanation: "Thiamine prevents Wernicke encephalopathy.",
@@ -6608,6 +9260,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Discharge",
           "Repeat treatment and recheck"
         ],
+        optionsAr: [
+          "إعطاء الأنسولين",
+          "إيقاف العلاج",
+          "الخروج من المستشفى",
+          "تكرار العلاج وإعادة الفحص"
+        ],
         correctIndex: 3,
         explanation: "The response was inadequate and needs repeated dosing.",
         explanationAr: "استجابة غير كافية بعد 15 دقيقة تعني تكرار العلاج وإعادة القياس."
@@ -6621,6 +9279,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "No action",
           "More insulin",
           "Weight gain"
+        ],
+        optionsAr: [
+          "الحاجة لمراجعة الجرعة وفحص وظائف الكلى",
+          "لا توجد خطوة مطلوبة",
+          "المزيد من الأنسولين",
+          "زيادة الوزن"
         ],
         correctIndex: 0,
         explanation: "Falling renal function prolongs insulin action.",
@@ -6647,6 +9311,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Cold intolerance and weight gain",
           "Diarrhoea"
         ],
+        optionsAr: [
+          "عدم تحمل الحرارة وفقدان الوزن",
+          "رعشة",
+          "عدم تحمل البرد وزيادة الوزن",
+          "إسهال"
+        ],
         correctIndex: 2,
         explanation: "Slow metabolism causes these features.",
         explanationAr: "الاستقلاب البطيء يسبب عدم تحمل البرد وزيادة الوزن."
@@ -6660,6 +9330,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "At bedtime after food",
           "With calcium supplements",
           "On an empty stomach"
+        ],
+        optionsAr: [
+          "مع وجبة كبيرة",
+          "عند النوم بعد الأكل",
+          "مع مكملات الكالسيوم",
+          "على معدة فارغة"
         ],
         correctIndex: 3,
         explanation: "Food and calcium reduce absorption.",
@@ -6675,6 +9351,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Dry skin",
           "Hair thickening"
         ],
+        optionsAr: [
+          "جحوظ العينين",
+          "بطء القلب",
+          "جفاف الجلد",
+          "تكثف الشعر"
+        ],
         correctIndex: 0,
         explanation: "Autoantibodies affect orbital tissue.",
         explanationAr: "الأجسام المضادة تؤثر على نسيج الحجاج فيحدث جحوظ."
@@ -6688,6 +9370,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "High",
           "Normal",
           "Zero"
+        ],
+        optionsAr: [
+          "منخفض",
+          "مرتفع",
+          "طبيعي",
+          "صفر"
         ],
         correctIndex: 1,
         explanation: "The pituitary tries to stimulate a failing gland.",
@@ -6703,6 +9391,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Agranulocytosis",
           "Hearing loss"
         ],
+        optionsAr: [
+          "ارتفاع سكر الدم",
+          "ارتفاع ضغط الدم",
+          "ندرة المحببات",
+          "فقدان السمع"
+        ],
         correctIndex: 2,
         explanation: "Patients should report sore throat and fever.",
         explanationAr: "الكاربيمازول قد يسبب انعدام العدلات، فيُبلغ عن التهاب الحلق والحمى."
@@ -6716,6 +9410,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Hypoglycaemia",
           "Anaemia",
           "Hypocalcaemia"
+        ],
+        optionsAr: [
+          "نقص بوتاسيوم الدم",
+          "نقص سكر الدم",
+          "فقر الدم",
+          "نقص كالسيوم الدم"
         ],
         correctIndex: 3,
         explanation: "Parathyroid injury lowers calcium.",
@@ -6731,6 +9431,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Negative Kernig",
           "Romberg"
         ],
+        optionsAr: [
+          "علامة تروسو الإيجابية",
+          "علامة بابينسكي الإيجابية",
+          "علامة كيرنيغ السلبية",
+          "اختبار رومبرغ"
+        ],
         correctIndex: 0,
         explanation: "Carpal spasm follows BP cuff inflation.",
         explanationAr: "علامة تروسو تشنج رسغي يتبع نفخ كفة الضغط لثلاث دقائق."
@@ -6744,6 +9450,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Airway and suction equipment",
           "Food tray",
           "Blood sugar meter"
+        ],
+        optionsAr: [
+          "إطار المشي",
+          "معدات مجرى الهواء والشفط",
+          "صينية الطعام",
+          "جهاز قياس سكر الدم"
         ],
         correctIndex: 1,
         explanation: "Neck swelling can obstruct the airway.",
@@ -6759,6 +9471,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Eye lubricant and protection",
           "Contact lenses all day"
         ],
+        optionsAr: [
+          "الأضواء الساطعة",
+          "فرك العينين",
+          "مرطب العين وحمايتها",
+          "العدسات اللاصقة طوال اليوم"
+        ],
         correctIndex: 2,
         explanation: "Corneal exposure risks ulcers.",
         explanationAr: "انكشاف القرنية في الجحوظ يخاطر بالقرحات، فتلزم مرطبات وحماية."
@@ -6772,6 +9490,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Gastritis",
           "Flu only",
           "Thyroid storm"
+        ],
+        optionsAr: [
+          "قلق",
+          "التهاب المعدة",
+          "أنفلونزا فقط",
+          "عاصفة درقية"
         ],
         correctIndex: 3,
         explanation: "This is a life-threatening hypermetabolic emergency.",
@@ -6787,6 +9511,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Ignore",
           "Stop all medicines"
         ],
+        optionsAr: [
+          "الإبلاغ عن احتمال زيادة الجرعة وفحص مستوى TSH",
+          "زيادة الجرعة",
+          "التجاهل",
+          "إيقاف جميع الأدوية"
+        ],
         correctIndex: 0,
         explanation: "Excess levothyroxine causes hyperthyroid symptoms.",
         explanationAr: "الإفراط في الليفوثيروكسين يسبب أعراض فرط درقية."
@@ -6800,6 +9530,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Hypothyroid with hypothermia and drowsiness",
           "Mild fatigue only",
           "Routine review"
+        ],
+        optionsAr: [
+          "مستقر على العلاج",
+          "مريض قصور الغدة الدرقية مع انخفاض حرارة الجسم والنعاس",
+          "إرهاق خفيف فقط",
+          "مراجعة روتينية"
         ],
         correctIndex: 1,
         explanation: "Myxoedema coma is life threatening.",
@@ -6826,6 +9562,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Weight gain",
           "Skin hyperpigmentation and hypotension"
         ],
+        optionsAr: [
+          "وجه البدر",
+          "ارتفاع ضغط الدم",
+          "زيادة الوزن",
+          "فرط تصبغ الجلد وانخفاض ضغط الدم"
+        ],
         correctIndex: 3,
         explanation: "High ACTH stimulates melanocytes.",
         explanationAr: "ارتفاع ACTH ينبه الخلايا الصباغية فيحدث فرط تصبغ وهبوط ضغط."
@@ -6839,6 +9581,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Salt craving",
           "Hypotension",
           "Weight loss"
+        ],
+        optionsAr: [
+          "وجه البدر والسمنة المركزية",
+          "اشتهاء الملح",
+          "انخفاض ضغط الدم",
+          "فقدان الوزن"
         ],
         correctIndex: 0,
         explanation: "Excess cortisol redistributes fat.",
@@ -6854,6 +9602,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Adrenal cancer",
           "Ectopic ACTH"
         ],
+        optionsAr: [
+          "ورم غدي نخامي",
+          "العلاج بالكورتيكوستيرويد على المدى الطويل",
+          "سرطان الغدة الكظرية",
+          "إفراز هرمون الموجهة ACTH المنشط للغدة الكظرية من مكان منبثق"
+        ],
         correctIndex: 1,
         explanation: "Exogenous steroids are most frequent.",
         explanationAr: "الستيرويدات الخارجية المطولة أشيع سبب لكوشينغ."
@@ -6867,6 +9621,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Potassium",
           "IV hydrocortisone",
           "Oral fluids only"
+        ],
+        optionsAr: [
+          "إنسولين",
+          "بوتاسيوم",
+          "هيدروكورتيزون وريدي",
+          "سوائل فموية فقط"
         ],
         correctIndex: 2,
         explanation: "Cortisol replacement is life saving.",
@@ -6882,6 +9642,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Low magnesium only",
           "Low sodium and high potassium"
         ],
+        optionsAr: [
+          "صوديوم مرتفع وبوتاسيوم منخفض",
+          "كالسيوم مرتفع",
+          "مغنيسيوم منخفض فقط",
+          "صوديوم منخفض وبوتاسيوم مرتفع"
+        ],
         correctIndex: 3,
         explanation: "Aldosterone deficiency causes sodium loss and potassium retention.",
         explanationAr: "نقص الألدوستيرون يسبب فقد الصوديوم واحتباس البوتاسيوم."
@@ -6895,6 +9661,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Hypertensive crisis",
           "Stroke",
           "Asthma"
+        ],
+        optionsAr: [
+          "أزمة كظرية",
+          "أزمة ارتفاع ضغط الدم",
+          "سكتة دماغية",
+          "ربو"
         ],
         correctIndex: 0,
         explanation: "The suppressed adrenals cannot respond to stress.",
@@ -6910,6 +9682,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Tight dressings",
           "Adhesive tape on skin often"
         ],
+        optionsAr: [
+          "فرك قوي",
+          "التعامل برفق لتجنب الكدمات والتمزقات",
+          "ضمادات ضيقة",
+          "شريط لاصق على الجلد بشكل متكرر"
+        ],
         correctIndex: 1,
         explanation: "Skin is thin and fragile in Cushing syndrome, so injury is easy.",
         explanationAr: "الجلد رقيق وهش في متلازمة كوشينغ لذا تحدث الإصابة بسهولة."
@@ -6923,6 +9701,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "ACTH stimulation only",
           "Dexamethasone suppression test",
           "TSH test"
+        ],
+        optionsAr: [
+          "اختبار تحمل الجلوكوز",
+          "تحفيز هرمون ACTH فقط",
+          "اختبار تثبيط الديكساميثازون",
+          "اختبار هرمون التنبيه الدرقي TSH"
         ],
         correctIndex: 2,
         explanation: "Failure to suppress cortisol suggests Cushing syndrome.",
@@ -6938,6 +9722,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Avoid on holidays",
           "Double the dose during febrile illness"
         ],
+        optionsAr: [
+          "التوقف عند الشعور بالتحسن",
+          "الاستخدام عند الشعور بالتعب فقط",
+          "الاجتناب في العطلات",
+          "مضاعفة الجرعة أثناء المرض المصحوب بارتفاع الحرارة"
+        ],
         correctIndex: 3,
         explanation: "Stress needs extra cortisol cover.",
         explanationAr: "الإجهاد والحمى يحتاجان مضاعفة الجرعة لتغطية الاحتياج."
@@ -6951,6 +9741,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Oral snack",
           "Wait",
           "Observe"
+        ],
+        optionsAr: [
+          "هيدروكورتيزون وريدي، سوائل وجلوكوز مع تصعيد عاجل للحالة",
+          "وجبة خفيفة فموية",
+          "الانتظار",
+          "المراقبة"
         ],
         correctIndex: 0,
         explanation: "Crisis needs immediate parenteral steroid and resuscitation.",
@@ -6966,6 +9762,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Low-dose inhaled steroid for one week",
           "None"
         ],
+        optionsAr: [
+          "جرعة واحدة قصيرة",
+          "بردنيزولون بجرعات عالية على المدى الطويل",
+          "ستيرويد استنشاقي بجرعة منخفضة لمدة أسبوع واحد",
+          "لاشيء"
+        ],
         correctIndex: 1,
         explanation: "Prolonged exposure reduces bone density.",
         explanationAr: "التعرض المطول للبريدنيزولون يقلل كثافة العظام ويسبب هشاشة."
@@ -6979,6 +9781,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "It causes cough",
           "Adrenal suppression may cause crisis",
           "It causes rash"
+        ],
+        optionsAr: [
+          "يسبب فقدان الوزن",
+          "يسبب سعالاً",
+          "قد يسبب تثبيط الغدة الكظرية أزمة",
+          "يسبب طفحاً جلديّاً"
         ],
         correctIndex: 2,
         explanation: "The adrenal glands need time to recover.",
@@ -7005,6 +9813,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Monthly",
           "Never"
         ],
+        optionsAr: [
+          "يومياً",
+          "سنوياً",
+          "شهرياً",
+          "أبداً"
+        ],
         correctIndex: 0,
         explanation: "Neuropathy hides injuries.",
         explanationAr: "الاعتلال العصبي يخفي الإصابات، فالفحص اليومي ضروري."
@@ -7018,6 +9832,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Warm, tested by hand or elbow",
           "Ice cold",
           "Boiling"
+        ],
+        optionsAr: [
+          "ساخن جداً",
+          "دافيء، ويتم اختباره باليد أو الكوع",
+          "بارد كالثلج",
+          "مغلي"
         ],
         correctIndex: 1,
         explanation: "Insensate feet can be burned.",
@@ -7033,6 +9853,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Well-fitting shoes and seamless socks",
           "Open sandals always"
         ],
+        optionsAr: [
+          "حفاة الأقدام في المنزل",
+          "أحذية ضيقة",
+          "أحذية مناسبة المقاس وجوارب بدون خياطة",
+          "صنادل مفتوحة دائماً"
+        ],
         correctIndex: 2,
         explanation: "Friction and pressure cause ulcers.",
         explanationAr: "الحذاء المناسب والجوارب بلا خياطة يقللان الاحتكاك والقرحات."
@@ -7046,6 +9872,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Pulse oximeter",
           "Thermometer",
           "10 g monofilament"
+        ],
+        optionsAr: [
+          "سماعة طبية",
+          "مقياس التأكسج النبضي",
+          "مقياس الحرارة",
+          "خيط أحادي 10 غرام"
         ],
         correctIndex: 3,
         explanation: "Failure to feel it signals high risk.",
@@ -7061,6 +9893,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Dry skin",
           "Allergy"
         ],
+        optionsAr: [
+          "اعتلال المفاصل العصبي شاركو أو عدوى مع الحاجة لمراجعة عاجلة",
+          "نتيجة طبيعية",
+          "جفاف الجلد",
+          "حساسية"
+        ],
         correctIndex: 0,
         explanation: "Early recognition prevents deformity.",
         explanationAr: "التعرف المبكر على شاركوت أو العدوى يمنع التشوه والبتر."
@@ -7074,6 +9912,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Purulent discharge, odour and warmth",
           "Pale scar",
           "Normal skin"
+        ],
+        optionsAr: [
+          "حواف جافة",
+          "إفرازات صديدية، رائحة ودفء",
+          "ندبة شاحبة",
+          "جلد طبيعي"
         ],
         correctIndex: 1,
         explanation: "These indicate bacterial infection.",
@@ -7089,6 +9933,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Offloading footwear or cast",
           "Heat pack"
         ],
+        optionsAr: [
+          "المشي بشكل أكبر",
+          "ضمادة ضيقة",
+          "أحذية تخفيف الضغط أو الجبيرة",
+          "كمادة ساخنة"
+        ],
         correctIndex: 2,
         explanation: "Pressure prevents healing.",
         explanationAr: "تفريغ الضغط بالحذاء المخصص أو الجبس شرط لالتئام القرحة."
@@ -7102,6 +9952,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "ECG",
           "Spirometry",
           "Urine albumin-to-creatinine ratio"
+        ],
+        optionsAr: [
+          "تصوير الصدر بالأشعة السينية",
+          "تخطيط القلب الكهربائي",
+          "اختبار وظائف التنفس",
+          "نسبة الألبومين إلى الكرياتينين في البول"
         ],
         correctIndex: 3,
         explanation: "Albuminuria is an early sign.",
@@ -7117,6 +9973,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Alpha blocker",
           "Nitrate"
         ],
+        optionsAr: [
+          "مثبط الانزيم المحول للأنجيوتنسين أو حابس مستقبلات الأنجيوتنسين",
+          "حابس بيتا",
+          "حابس ألفا",
+          "نترات"
+        ],
         correctIndex: 0,
         explanation: "They reduce proteinuria and slow CKD.",
         explanationAr: "مثبطات ACE وARB تقلل البروتين البولي وتبطئ تدهور الكلى."
@@ -7130,6 +9992,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Osteomyelitis and urgent specialist referral",
           "Normal healing",
           "Dry skin"
+        ],
+        optionsAr: [
+          "سحجة بسيطة",
+          "التهاب العظم ونقي العظم وإحالة عاجلة لأخصائي",
+          "التئام طبيعي",
+          "جفاف الجلد"
         ],
         correctIndex: 1,
         explanation: "Bone involvement needs imaging and prolonged therapy.",
@@ -7145,6 +10013,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "I use a hot water bottle for my cold feet",
           "I dry between my toes"
         ],
+        optionsAr: [
+          "أفحص قدمي يومياً",
+          "أرتدي أحذية داخل المنزل",
+          "أستخدم زجاجة ماء ساخن لقدمي الباردتين",
+          "أجفف ما بين أصابع قدمي"
+        ],
         correctIndex: 2,
         explanation: "Insensate feet can burn without awareness.",
         explanationAr: "قربة الماء الساخن تحرق القدم عديمة الإحساس دون شعور."
@@ -7158,6 +10032,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Wait until annual screening",
           "Give eye drops only",
           "Arrange urgent ophthalmology assessment"
+        ],
+        optionsAr: [
+          "طمأنة المريض",
+          "الانتظار حتى الفحص السنوي",
+          "إعطاء قطرات للعين فقط",
+          "ترتيب تقييم عاجل لدى طبيب العيون"
         ],
         correctIndex: 3,
         explanation: "Vitreous haemorrhage or retinal detachment needs emergency review.",
@@ -7184,6 +10064,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "TSH",
           "ACTH"
         ],
+        optionsAr: [
+          "هرمون النمو",
+          "الهرمون المانع لإدرار البول",
+          "هرمون تحفيز الغدة الدرقية",
+          "الهرمون الموجه لقشر الكظر"
+        ],
         correctIndex: 1,
         explanation: "The posterior lobe stores and releases ADH and oxytocin.",
         explanationAr: "الفص الخلفي للنخامية يخزن ويفرز ADH والأوكسيتوسين."
@@ -7197,6 +10083,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Oedema",
           "Large volumes of dilute urine",
           "Weight gain"
+        ],
+        optionsAr: [
+          "بول مركز شحيح",
+          "وذمة",
+          "كميات كبيرة من البول المخفف",
+          "زيادة الوزن"
         ],
         correctIndex: 2,
         explanation: "ADH deficiency stops water reabsorption.",
@@ -7212,6 +10104,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Migraine",
           "Pituitary tumour pressing the optic chiasm"
         ],
+        optionsAr: [
+          "إعتام عدسة العين",
+          "الجلوكوما",
+          "الصداع النصفي",
+          "ورم في الغدة النخامية يضغط على التصالب البصري"
+        ],
         correctIndex: 3,
         explanation: "The chiasm lies just above the pituitary.",
         explanationAr: "التصالب البصري يقع فوق النخامية مباشرة فيضغطه الورم."
@@ -7225,6 +10123,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "SIADH",
           "Acromegaly",
           "Cushing disease"
+        ],
+        optionsAr: [
+          "مرض السكري الكاذب",
+          "متلازمة إفراز الهرمون المانع لإدرار البول غير الملائم",
+          "ضخامة النهايات",
+          "مرض كوشينغ"
         ],
         correctIndex: 0,
         explanation: "It replaces missing ADH action.",
@@ -7240,6 +10144,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "High potassium",
           "Low calcium"
         ],
+        optionsAr: [
+          "صوديوم مرتفع وبول مخفف",
+          "انخفاض صوديوم المصل وبول مركز",
+          "بوتاسيوم مرتفع",
+          "كالسيوم منخفض"
+        ],
         correctIndex: 1,
         explanation: "Water retention dilutes sodium.",
         explanationAr: "احتباس الماء يخفف الصوديوم فيحدث نقص صوديوم وبول مركز."
@@ -7253,6 +10163,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Desmopressin",
           "Fluid restriction",
           "Insulin"
+        ],
+        optionsAr: [
+          "فرض إعطاء السوائل",
+          "ديسموبريسين",
+          "تقييد السوائل",
+          "إنسولين"
         ],
         correctIndex: 2,
         explanation: "Restricting water allows sodium to rise.",
@@ -7268,6 +10184,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Hypotension",
           "Enlarged hands and jaw"
         ],
+        optionsAr: [
+          "قصر القامة",
+          "فقدان الوزن",
+          "انخفاض ضغط الدم",
+          "تضخم اليدين والفك"
+        ],
         correctIndex: 3,
         explanation: "Excess GH in adults enlarges soft tissue and bone ends.",
         explanationAr: "فرط GH عند البالغين يضخم الأنسجة وأطراف العظم."
@@ -7281,6 +10203,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Levothyroxine",
           "Furosemide",
           "Warfarin"
+        ],
+        optionsAr: [
+          "كابيرجولين",
+          "ليفوتيروكسين",
+          "فيروسيميد",
+          "وارفارين"
         ],
         correctIndex: 0,
         explanation: "Dopamine agonists reduce prolactin and shrink the tumour.",
@@ -7296,6 +10224,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Bend to lift",
           "Lie flat"
         ],
+        optionsAr: [
+          "تنظيف الأنف برفق بشكل متكرر",
+          "تجنب تنظيف الأنف",
+          "الانحناء للرفع",
+          "الاستلقاء بشكل مسطح"
+        ],
         correctIndex: 1,
         explanation: "Pressure can disrupt the surgical repair or cause a CSF leak.",
         explanationAr: "نفخ الأنف يرفع الضغط وقد يفسد الإصلاح أو يسبب تسرب سائل دماغي."
@@ -7309,6 +10243,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Allergy",
           "CSF leak",
           "Infection only"
+        ],
+        optionsAr: [
+          "تصريف طبيعي",
+          "حساسية",
+          "تسرب السائل النخاعي",
+          "عدوى فقط"
         ],
         correctIndex: 2,
         explanation: "A leak risks meningitis and needs urgent reporting.",
@@ -7324,6 +10264,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Normal diuresis",
           "Diabetes insipidus"
         ],
+        optionsAr: [
+          "متلازمة إفراز الهرمون المانع لإدرار البول غير الملائم",
+          "فشل كلوي",
+          "إدرار بول طبيعي",
+          "مرض السكري الكاذب"
+        ],
         correctIndex: 3,
         explanation: "Transient ADH deficiency can follow surgery.",
         explanationAr: "نقص ADH عابر شائع بعد جراحة النخامية ويسبب بولاً غزيراً."
@@ -7337,6 +10283,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Free water",
           "Desmopressin",
           "Diuresis with water"
+        ],
+        optionsAr: [
+          "التصعيد الطارئ ومحلول ملحي عالي التركيز بحذر",
+          "ماء حر",
+          "ديسموبريسين",
+          "إدرار البول بالماء"
         ],
         correctIndex: 0,
         explanation: "Severe hyponatraemia needs controlled correction to avoid osmotic demyelination.",
@@ -7363,6 +10315,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "High fever and tachycardia",
           "Drowsiness only"
         ],
+        optionsAr: [
+          "انخفاض حرارة الجسم",
+          "بطء القلب",
+          "ارتفاع الحرارة وتسرع القلب",
+          "نعاس فقط"
+        ],
         correctIndex: 2,
         explanation: "Extreme hypermetabolism raises temperature and heart rate.",
         explanationAr: "فرط الاستقلاب الشديد يرفع الحرارة والنبض ويسبب رجفاناً."
@@ -7376,6 +10334,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Tachycardia",
           "Agitation",
           "Hypothermia and bradycardia"
+        ],
+        optionsAr: [
+          "حمى",
+          "تسرع القلب",
+          "هياج",
+          "انخفاض حرارة الجسم وبطء القلب"
         ],
         correctIndex: 3,
         explanation: "Metabolism is profoundly slowed.",
@@ -7391,6 +10355,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Cooling blanket",
           "IV fluids"
         ],
+        optionsAr: [
+          "أسبيرين",
+          "باراسيتامول",
+          "بطانية تبريد",
+          "سوائل وريدية"
+        ],
         correctIndex: 0,
         explanation: "Aspirin raises free thyroid hormone.",
         explanationAr: "الأسبرين يزيح الهرمون الدرقي عن البروتين فيرفع الحر."
@@ -7404,6 +10374,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Propranolol",
           "Insulin",
           "Atropine"
+        ],
+        optionsAr: [
+          "فيروسيميد",
+          "بروبرانولول",
+          "إنسولين",
+          "أتروبين"
         ],
         correctIndex: 1,
         explanation: "It slows heart rate and blocks T4 conversion.",
@@ -7419,6 +10395,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Rapid warming causes vasodilation and hypotension",
           "It causes rash"
         ],
+        optionsAr: [
+          "تسبب الحمى",
+          "تسبب السعال",
+          "التدفئة السريعة تسبب توسع الأوعية الدموية وانخفاض ضغط الدم",
+          "تسبب طفحًا جلديًا"
+        ],
         correctIndex: 2,
         explanation: "Vasodilation drops blood pressure in a patient already hypotensive.",
         explanationAr: "توسع الأوعية يخفض الضغط عند مريض منخفض أصلاً."
@@ -7432,6 +10414,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Levothyroxine",
           "Oxygen",
           "Sedatives and opioids"
+        ],
+        optionsAr: [
+          "هيدروكورتيزون",
+          "ليفوتيروكسين",
+          "أكسجين",
+          "المهدئات ومسكنات الأفيون"
         ],
         correctIndex: 3,
         explanation: "They depress breathing in a hypoventilating patient.",
@@ -7447,6 +10435,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Sleep",
           "Light meal"
         ],
+        optionsAr: [
+          "العدوى أو الجراحة",
+          "التمارين الرياضية",
+          "النوم",
+          "وجبة خفيفة"
+        ],
         correctIndex: 0,
         explanation: "Physiological stress on uncontrolled disease precipitates storm.",
         explanationAr: "الإجهاد الفيزيولوجي على مرض غير مضبوط يثير العاصفة."
@@ -7460,6 +10454,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Low free T4, high TSH, low sodium",
           "High sodium",
           "High calcium"
+        ],
+        optionsAr: [
+          "هرمون T4 مرتفع، هرمون TSH منخفض",
+          "هرمون T4 الحر منخفض، هرمون TSH مرتفع، صوديوم منخفض",
+          "صوديوم مرتفع",
+          "كالسيوم مرتفع"
         ],
         correctIndex: 1,
         explanation: "Primary hypothyroidism is decompensated.",
@@ -7475,6 +10475,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Adrenal reserve may be inadequate",
           "They cause diuresis"
         ],
+        optionsAr: [
+          "تعالج الحمى",
+          "تخفض الصوديوم",
+          "قد يكون الاحتياط الكظري غير كافٍ",
+          "تسبب إدرار البول"
+        ],
         correctIndex: 2,
         explanation: "Cortisol cover is needed during critical illness.",
         explanationAr: "التغطية بالكورتيزول مطلوبة أثناء المرض الحرج."
@@ -7488,6 +10494,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Oral snack",
           "Sedation",
           "Airway support, IV glucose and passive rewarming"
+        ],
+        optionsAr: [
+          "التدفئة النشطة",
+          "وجبة خفيفة فموية",
+          "تخدير",
+          "دعم مجرى الهواء، الجلوكوز الوريدي والتدفئة السلبية"
         ],
         correctIndex: 3,
         explanation: "Treat hypoglycaemia and support breathing while warming slowly.",
@@ -7503,6 +10515,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Give sedative",
           "Reassure"
         ],
+        optionsAr: [
+          "التصعيد العاجل للاشتباه في الإصابة بعاصفة درقية",
+          "إعطاء أسبيرين",
+          "إعطاء مهدئ",
+          "الطمأنة"
+        ],
         correctIndex: 0,
         explanation: "Delay increases mortality.",
         explanationAr: "التأخير في العاصفة الدرقية يزيد الوفيات فيلزم تصعيد عاجل."
@@ -7516,6 +10534,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "To avoid supplying substrate for more hormone synthesis",
           "To lower fever directly",
           "To increase TSH"
+        ],
+        optionsAr: [
+          "لإحداث إدرار البول",
+          "لتجنب توفير الركيزة لمزيد من تخليق الهرمونات",
+          "لخفض الحمى مباشرة",
+          "لزيادة هرمون TSH"
         ],
         correctIndex: 1,
         explanation: "The drug blocks synthesis first, then iodine blocks release.",
@@ -7542,6 +10566,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Discharge planning",
           "Airway compromise"
         ],
+        optionsAr: [
+          "الألم المزمن",
+          "التعليم",
+          "تخطيط الخروج",
+          "انسداد المجرى الهوائي"
+        ],
         correctIndex: 3,
         explanation: "Airway comes first in prioritisation.",
         explanationAr: "الطريق الهوائي أولاً دائماً في تحديد الأولويات."
@@ -7555,6 +10585,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Sign, Bed, Action, Report",
           "Safety, Brief, Act, Review",
           "Status, Blood, Airway, Rate"
+        ],
+        optionsAr: [
+          "الموقف، الخلفية، التقييم، التوصية",
+          "العلامة، السرير، الإجراء، التقرير",
+          "السلامة، الإيجاز، الفعل، المراجعة",
+          "الحالة، الدم، المجرى الهوائي، المعدل"
         ],
         correctIndex: 0,
         explanation: "It structures escalation communication.",
@@ -7570,6 +10606,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Measure BP",
           "Order tests"
         ],
+        optionsAr: [
+          "تقييم الألم",
+          "تأكيد فهم المريض",
+          "قياس ضغط الدم",
+          "طلب الفحوصات"
+        ],
         correctIndex: 1,
         explanation: "The patient explains instructions in their own words.",
         explanationAr: "إعادة التعليم تؤكد الفهم لأن المريض يشرح بكلماته."
@@ -7583,6 +10625,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Anaemia only",
           "Fluid overload",
           "Hypothermia"
+        ],
+        optionsAr: [
+          "الجفاف",
+          "فقر الدم فقط",
+          "زيادة السوائل",
+          "انخفاض حرارة الجسم"
         ],
         correctIndex: 2,
         explanation: "Pulmonary congestion follows fluid retention.",
@@ -7598,6 +10646,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Patient asking about diet",
           "Heart failure patient drowsy with respiratory rate 8"
         ],
+        optionsAr: [
+          "مريض سكري مستقر",
+          "مريض في اليوم الثالث بعد العملية يمشي",
+          "مريض يسأل عن النظام الغذائي",
+          "مريض هبوط القلب النعس مع معدل تنفس 8"
+        ],
         correctIndex: 3,
         explanation: "This signals respiratory depression and failure.",
         explanationAr: "مريض فشل القلب النعسان مع تنفس 8 في تثبيط تنفسي وفشل."
@@ -7611,6 +10665,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Hypokalaemia",
           "Hypocalcaemia",
           "Hypoglycaemia"
+        ],
+        optionsAr: [
+          "فرط بوتاسيوم الدم",
+          "نقص بوتاسيوم الدم",
+          "نقص كالسيوم الدم",
+          "نقص سكر الدم"
         ],
         correctIndex: 0,
         explanation: "Potassium accumulates in renal failure.",
@@ -7626,6 +10686,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Weight",
           "HbA1c"
         ],
+        optionsAr: [
+          "الكوليسترول",
+          "جلوكوز الدم",
+          "الوزن",
+          "الهيموجلوبين التراكمي"
+        ],
         correctIndex: 1,
         explanation: "Hypoglycaemia is quickly reversible and dangerous.",
         explanationAr: "نقص السكر خطير وقابل للعكس بسرعة، فيُقاس أولاً."
@@ -7639,6 +10705,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Water",
           "Insulin",
           "Calcium alone"
+        ],
+        optionsAr: [
+          "الأكسجين",
+          "الماء",
+          "الأنسولين",
+          "الكالسيوم وحده"
         ],
         correctIndex: 2,
         explanation: "Insulin clearance falls in kidney impairment.",
@@ -7654,6 +10726,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Baseline oedema",
           "New acute change"
         ],
+        optionsAr: [
+          "وزن مستقر",
+          "سعال معتاد",
+          "وذمة أساسية",
+          "تغير حاد جديد"
+        ],
         correctIndex: 3,
         explanation: "New change signals deterioration.",
         explanationAr: "التغير الجديد الحاد في الحالة هو ما يدل على التدهور."
@@ -7667,6 +10745,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Wait",
           "Give sedative",
           "Document only"
+        ],
+        optionsAr: [
+          "فحص مجرى الهواء والتنفس والدورة الدموية، الجلوكوز، التشبع، ثم التصعيد باستخدام نظام SBAR",
+          "الانتظار",
+          "إعطاء مهدئ",
+          "التوثيق فقط"
         ],
         correctIndex: 0,
         explanation: "Sepsis or hypoxia may be present and needs immediate escalation.",
@@ -7682,6 +10766,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Give leaflets only",
           "Exclude family"
         ],
+        optionsAr: [
+          "التخطيط في يوم الخروج فقط",
+          "التخطيط المبكر مع العائلة، وتقييم الفهم والاستجابة، والمتابعة",
+          "إعطاء المنشورات فقط",
+          "استبعاد العائلة"
+        ],
         correctIndex: 1,
         explanation: "Early involvement improves safety and readmission rates.",
         explanationAr: "الإشراك المبكر يحسن السلامة ومعدلات إعادة الدخول."
@@ -7695,6 +10785,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Ignore",
           "Report and ask for medicines to be reviewed",
           "Stop fluids"
+        ],
+        optionsAr: [
+          "إعطاء جرعات إضافية",
+          "التجاهل",
+          "الإبلاغ وطلب مراجعة الأدوية",
+          "إيقاف السوائل"
         ],
         correctIndex: 2,
         explanation: "Dehydration with these drugs risks acute kidney injury.",
@@ -7721,6 +10817,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Least urgent",
           "Documentation"
         ],
+        optionsAr: [
+          "أي إجراء يأتي أولاً أو يهم أكثر",
+          "أي إجراء صحيح",
+          "الأقل إلحاحاً",
+          "التوثيق"
+        ],
         correctIndex: 0,
         explanation: "Rank options by urgency and safety.",
         explanationAr: "رتب الخيارات بحسب الإلحاح والسلامة قبل أي اعتبار آخر."
@@ -7734,6 +10836,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "ABC",
           "BMI",
           "SBP"
+        ],
+        optionsAr: [
+          "ABO",
+          "ABC",
+          "مؤشر كتلة الجسم",
+          "ضغط الدم الانقباضي"
         ],
         correctIndex: 1,
         explanation: "Airway, breathing and circulation guide urgency.",
@@ -7749,6 +10857,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Insulin and anticoagulants",
           "Water"
         ],
+        optionsAr: [
+          "الفيتامينات",
+          "مضادات الحموضة فقط",
+          "الأنسولين ومميعات الدم",
+          "الماء"
+        ],
         correctIndex: 2,
         explanation: "They are high-alert medicines.",
         explanationAr: "الإنسولين ومضادات التخثر أدوية عالية الخطورة."
@@ -7762,6 +10876,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Ignored",
           "Blamed on others",
           "Reported"
+        ],
+        optionsAr: [
+          "إخفاؤه",
+          "تجاهله",
+          "إلقاء اللوم على الآخرين",
+          "الإبلاغ عنه"
         ],
         correctIndex: 3,
         explanation: "Reporting supports learning and safety.",
@@ -7777,6 +10897,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Guess quickly",
           "Choose the unfamiliar"
         ],
+        optionsAr: [
+          "استبعاد الخيارات غير الآمنة وتجنب افتراض حقائق إضافية",
+          "اختر الأطول",
+          "التخمين بسرعة",
+          "اختر غير المألوف"
+        ],
         correctIndex: 0,
         explanation: "Use the information given and safe practice.",
         explanationAr: "استبعد الخيارات غير الآمنة ولا تفترض معلومات غير معطاة."
@@ -7790,6 +10916,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Assess ABC, act, escalate with SBAR",
           "Wait for rounds",
           "Call family only"
+        ],
+        optionsAr: [
+          "التوثيق، الانتظار، الاتصال",
+          "تقييم مجرى الهواء والتنفس والدورة الدموية، التصرف، التصعيد باستخدام نظام SBAR",
+          "انتظار الجولات",
+          "الاتصال بالعائلة فقط"
         ],
         correctIndex: 1,
         explanation: "Immediate assessment and structured escalation save lives.",
@@ -7805,6 +10937,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Review both correct and incorrect options",
           "Memorise letters"
         ],
+        optionsAr: [
+          "قراءة الإجابات الصحيحة فقط",
+          "تخطيها",
+          "مراجعة الخيارات الصحيحة وغير الصحيحة",
+          "حفظ الحروف"
+        ],
         correctIndex: 2,
         explanation: "Understanding why options are wrong builds reasoning.",
         explanationAr: "فهم سبب خطأ الخيارات يبني الاستدلال السريري في الامتحان."
@@ -7818,6 +10956,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Supine feeding",
           "Sedation",
           "Aspiration precautions"
+        ],
+        optionsAr: [
+          "السوائل الفموية",
+          "التغذية في وضع الاستلقاء الظهر",
+          "التخدير",
+          "احتياطات الشفط"
         ],
         correctIndex: 3,
         explanation: "Swallow and airway reflexes are impaired.",
@@ -7833,6 +10977,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Dialysis",
           "Oxygen titration only"
         ],
+        optionsAr: [
+          "قاعدة 15",
+          "تقييد السوائل",
+          "غسيل الكلى",
+          "معايرة الأكسجين فقط"
+        ],
         correctIndex: 0,
         explanation: "Give 15 to 20 g carbohydrate and recheck after 15 minutes.",
         explanationAr: "أعطِ 15-20 غ كربوهيدرات وأعد الفحص بعد 15 دقيقة."
@@ -7846,6 +10996,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Perform the check as policy requires",
           "Delegate to the patient",
           "Give half dose"
+        ],
+        optionsAr: [
+          "تخطيه",
+          "إجراء التحقق كما تتطلب السياسة",
+          "التفويض للمريض",
+          "إعطاء نصف الجراعة"
         ],
         correctIndex: 1,
         explanation: "High-alert medicine checks prevent serious harm.",
@@ -7861,6 +11017,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "Revisit the endocrine lessons and practise targeted questions",
           "Avoid endocrine topics"
         ],
+        optionsAr: [
+          "التوقف عن الدراسة",
+          "حفظ الإجابات",
+          "إعادة مراجعة دروس الغدد الصماء وممارسة الأسئلة المستهدفة",
+          "تجنب مواضيع الغدد الصماء"
+        ],
         correctIndex: 2,
         explanation: "Targeted review addresses the gap.",
         explanationAr: "المراجعة الموجهة للدروس تعالج الفجوة المعرفية."
@@ -7874,6 +11036,12 @@ export const LEVEL_08_QUIZZES: QuizSet[] = [
           "I will ignore the order",
           "I will stop the drug",
           "I will escalate this finding to the doctor"
+        ],
+        optionsAr: [
+          "سأغير الجرعة بنفسي",
+          "سأتجاهل الأمر",
+          "سأوقف الدواء",
+          "سأقوم بتصعيد هذه النتيجة للطبيب"
         ],
         correctIndex: 3,
         explanation: "Nurses work within scope and escalate appropriately.",

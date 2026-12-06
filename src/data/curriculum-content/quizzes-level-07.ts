@@ -24,6 +24,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Protein",
           "Fibre"
         ],
+        optionsAr: [
+          "الكربوهيدرات",
+          "الدهون",
+          "البروتين",
+          "الألياف"
+        ],
         correctIndex: 1,
         explanation: "Fat gives 9 kcal per gram, more than double the 4 kcal per gram from carbohydrate or protein.",
         explanationAr: "تعطي الدهون 9 سعرات لكل غرام، أكثر من ضعف الكربوهيدرات أو البروتين (4 سعرات)."
@@ -37,6 +43,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Albumin",
           "Glucose",
           "Vitamin D"
+        ],
+        optionsAr: [
+          "الدهون المشبعة",
+          "الألبومين",
+          "الجلوكوز",
+          "فيتامين د"
         ],
         correctIndex: 2,
         explanation: "The brain and red blood cells depend mainly on glucose for energy.",
@@ -52,6 +64,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "C and K only",
           "A, D, E and K"
         ],
+        optionsAr: [
+          "ب وج",
+          "ب 12 والفولات",
+          "ج وك فقط",
+          "أ، د، هـ، وك"
+        ],
         correctIndex: 3,
         explanation: "Vitamins A, D, E and K need dietary fat for absorption and are stored in the body.",
         explanationAr: "تحتاج فيتامينات A وD وE وK إلى الدهون لامتصاصها وتُخزن في الجسم."
@@ -61,6 +79,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "How many kilocalories does 1 g of protein provide?",
         questionAr: "كم سعراً حرارياً يوفر غرام واحد من البروتين؟",
         options: [
+          "4",
+          "2",
+          "7",
+          "9"
+        ],
+        optionsAr: [
           "4",
           "2",
           "7",
@@ -80,6 +104,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Carries oxygen in the blood",
           "Digests dietary fat"
         ],
+        optionsAr: [
+          "يخزن الجلوكوز في الأنسجة",
+          "يحافظ على الضغط التناضحي الذي يحفظ السوائل داخل الأوعية الدموية",
+          "ينقل الأكسجين في الدم",
+          "يهضم الدهون الغذائية"
+        ],
         correctIndex: 1,
         explanation: "Albumin keeps fluid inside blood vessels by oncotic pressure; when low, fluid leaks into tissues and causes oedema.",
         explanationAr: "يحافظ الألبومين على السائل داخل الأوعية بالضغط الأسموزي الغروي، وعند انخفاضه يتسرب السائل للأنسجة ويسبب الوذمة."
@@ -93,6 +123,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Vitamin C",
           "Fat",
           "Water"
+        ],
+        optionsAr: [
+          "الصوديوم",
+          "فيتامين ج",
+          "الدهون",
+          "الماء"
         ],
         correctIndex: 2,
         explanation: "Steatorrhoea indicates fat malabsorption, which also risks deficiency of fat-soluble vitamins.",
@@ -108,6 +144,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Olive oil with palm oil",
           "Butter with olive oil"
         ],
+        optionsAr: [
+          "استبدال الحليب كامل الدسم بالقشطة",
+          "استبدال السمك المشوي بالسمك المقلي",
+          "استبدال زيت الزيتون بزيت النخيل",
+          "استبدال الزبدة بزيت الزيتون"
+        ],
         correctIndex: 3,
         explanation: "Replacing butter with unsaturated olive oil lowers saturated fat and supports heart health.",
         explanationAr: "استبدال الزبدة بزيت الزيتون غير المشبع يقلل الدهون المشبعة ويدعم صحة القلب."
@@ -122,6 +164,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "A patient fasting for a blood test",
           "An asymptomatic patient with mild hypertension"
         ],
+        optionsAr: [
+          "مريض يعاني من قرحة فراش من الدرجة 3",
+          "بالغ سليم في حالة راحة",
+          "مريض صائم لإجراء تحليل دم",
+          "مريض لا تظهر عليه أعراض ويعاني من ارتفاع طفيف في ضغط الدم"
+        ],
         correctIndex: 0,
         explanation: "Wound healing and tissue repair raise protein requirements substantially.",
         explanationAr: "التئام الجروح وإصلاح الأنسجة يرفعان احتياج البروتين بشكل كبير."
@@ -132,6 +180,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "توصي WHO بأن تشكل السكريات الحرة أقل من أي نسبة من إجمالي الطاقة؟",
         options: [
           "5% only",
+          "10%",
+          "25%",
+          "40%"
+        ],
+        optionsAr: [
+          "5% فقط",
           "10%",
           "25%",
           "40%"
@@ -150,6 +204,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Protein",
           "Unsaturated fat"
         ],
+        optionsAr: [
+          "الكربوهيدرات",
+          "الفيتامينات الذائبة في الماء",
+          "البروتين",
+          "الدهون غير المشبعة"
+        ],
         correctIndex: 2,
         explanation: "Protein breakdown produces urea; restricting protein reduces uraemic load in non-dialysis chronic kidney disease.",
         explanationAr: "ينتج تحلل البروتين اليوريا، وتقييده يقلل الحمل اليوريمي في المرض الكلوي غير المعتمد على الغسيل."
@@ -164,6 +224,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Encourage only clear tea",
           "Document intake and refer to the dietitian"
         ],
+        optionsAr: [
+          "الانتظار لأسبوع إضافي قبل اتخاذ أي إجراء",
+          "الامتناع عن تقديم أي طعام لإراحة الأمعاء",
+          "تشجيع تناول الشاي الصافي فقط",
+          "توثيق كمية الطعام المتناولة وتحويل المريض إلى اختصاصي التغذية"
+        ],
         correctIndex: 3,
         explanation: "Persistent poor intake with raised demand needs early nutritional assessment and dietitian referral.",
         explanationAr: "ضعف التناول المستمر مع زيادة الطلب يتطلب تقييماً تغذوياً مبكراً وإحالة لأخصائي التغذية."
@@ -177,6 +243,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "I will skip carbohydrates entirely",
           "I will eat all my carbohydrates at dinner",
           "Fruit juice is the best snack"
+        ],
+        optionsAr: [
+          "سأقوم بتوزيع الكربوهيدرات الحبوب الكاملة بالتساوي على الوجبات",
+          "سأتخلى عن الكربوهيدرات تماماً",
+          "سأتناول جميع الكربوهيدرات في وجبة العشاء",
+          "عصير الفواكه هو الوجبة الخفيفة الأفضل"
         ],
         correctIndex: 0,
         explanation: "Consistent portions of high-fibre complex carbohydrates across the day help control glucose.",
@@ -203,6 +275,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Vitamin C",
           "Vitamin D"
         ],
+        optionsAr: [
+          "فيتامين أ",
+          "فيتامين ك",
+          "فيتامين ج",
+          "فيتامين د"
+        ],
         correctIndex: 2,
         explanation: "Vitamin C is needed for collagen formation; deficiency causes bleeding gums and poor wound healing.",
         explanationAr: "يلزم فيتامين C لتكوين الكولاجين ونقصه يسبب نزف اللثة وضعف التئام الجروح."
@@ -216,6 +294,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Zinc",
           "Sodium",
           "Iron"
+        ],
+        optionsAr: [
+          "اليود",
+          "الزنك",
+          "الصوديوم",
+          "الحديد"
         ],
         correctIndex: 3,
         explanation: "Iron is the core of haemoglobin; deficiency leads to iron-deficiency anaemia.",
@@ -231,6 +315,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Thiamine",
           "Vitamin A"
         ],
+        optionsAr: [
+          "فيتامين ك",
+          "فيتامين ج",
+          "الثيامين",
+          "فيتامين أ"
+        ],
         correctIndex: 0,
         explanation: "Vitamin K is required to make clotting factors II, VII, IX and X.",
         explanationAr: "يلزم فيتامين K لتصنيع عوامل التخثر II وVII وIX وX."
@@ -244,6 +334,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Neural tube defects",
           "Night blindness",
           "Goitre"
+        ],
+        optionsAr: [
+          "الكساح",
+          "عيوب الأنبوب العصبي",
+          "العشى الليلي",
+          "تضخم الغدة الدرقية"
         ],
         correctIndex: 1,
         explanation: "Folate lowers the risk of neural tube defects such as spina bifida.",
@@ -259,6 +355,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Thiamine (B1)",
           "Vitamin A"
         ],
+        optionsAr: [
+          "فيتامين هـ",
+          "فيتامين ج",
+          "الثيامين (ب 1)",
+          "فيتامين أ"
+        ],
         correctIndex: 2,
         explanation: "Thiamine deficiency causes Wernicke encephalopathy; thiamine is given before glucose.",
         explanationAr: "نقص الثيامين يسبب اعتلال فيرنيكه ويعطى الثيامين قبل الجلوكوز."
@@ -272,6 +374,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Double the dose of spinach",
           "Take a vitamin K supplement daily",
           "Keep vitamin K intake consistent from day to day"
+        ],
+        optionsAr: [
+          "التوقف عن تناول جميع الخضروات الخضراء",
+          "مضاعفة كمية السبانخ",
+          "تناول مكمل فيتامين ك يومياً",
+          "الحفاظ على كمية فيتامين ك ثابتة من يوم لآخر"
         ],
         correctIndex: 3,
         explanation: "Stable vitamin K intake keeps the INR predictable; sudden changes alter warfarin effect.",
@@ -287,6 +395,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Calcium",
           "Zinc"
         ],
+        optionsAr: [
+          "فيتامين ب 12",
+          "فيتامين ج",
+          "الكالسيوم",
+          "الزنك"
+        ],
         correctIndex: 0,
         explanation: "B12 deficiency damages myelin and causes peripheral neuropathy as well as anaemia.",
         explanationAr: "نقص B12 يضر بالميالين ويسبب اعتلالاً عصبياً محيطياً إضافة لفقر الدم."
@@ -300,6 +414,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Stools may turn dark and constipation can occur",
           "Stop if stools turn black because this signals bleeding",
           "Iron tablets cause diarrhoea only"
+        ],
+        optionsAr: [
+          "يُتناول مع الحليب ومضادات الحموضة لتحسين الامتصاص",
+          "قد تصبح البراز داكنة وقد يحدث إمساك",
+          "التوقف عن تناوله إذا أصبح البراز أسود اللون لأنه يشير إلى وجود نزيف",
+          "أقراص الحديد تسبب الإسهال فقط"
         ],
         correctIndex: 1,
         explanation: "Dark stools and constipation are expected; calcium and antacids reduce absorption.",
@@ -315,6 +435,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Vitamin D",
           "Vitamin E"
         ],
+        optionsAr: [
+          "فيتامين ك فقط",
+          "فيتامين ب 6",
+          "فيتامين د",
+          "فيتامين هـ"
+        ],
         correctIndex: 2,
         explanation: "Vitamin D increases intestinal calcium absorption; deficiency causes rickets or osteomalacia.",
         explanationAr: "يزيد فيتامين D امتصاص الكالسيوم المعوي ونقصه يسبب الكساح أو لين العظام."
@@ -328,6 +454,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "One eating citrus fruit",
           "One taking a B-complex dose in a normal range",
           "One taking high-dose vitamin A daily"
+        ],
+        optionsAr: [
+          "شخص يتناول قرصاً قياسياً من فيتامين ج",
+          "شخص يتناول الفواكه الحمضية",
+          "شخص يتناول مركب فيتامين ب بالجرعة الطبيعية",
+          "شخص يتناول جرعات عالية من فيتامين أ يومياً"
         ],
         correctIndex: 3,
         explanation: "Fat-soluble vitamins accumulate in the liver, so high doses of vitamin A can cause toxicity.",
@@ -343,6 +475,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Urine glucose",
           "Serum amylase"
         ],
+        optionsAr: [
+          "فيتامين ب 12 في الدم",
+          "فيتامين ك في الدم",
+          "جلوكوز البول",
+          "الأميليز في الدم"
+        ],
         correctIndex: 0,
         explanation: "B12 is found almost only in animal foods, so vegans are at risk of deficiency and neuropathy.",
         explanationAr: "يوجد B12 تقريباً في الأغذية الحيوانية فقط لذلك النباتيون معرضون للنقص والاعتلال العصبي."
@@ -356,6 +494,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Pallor, fatigue and spoon-shaped nails",
           "Night blindness",
           "Bowed legs"
+        ],
+        optionsAr: [
+          "نزيف اللثة مع شعر ملتوي كالمفك",
+          "شحوب البشرة، الإرهاق، والأظافر على شكل ملعقة",
+          "العشى الليلي",
+          "تقوس الساقين"
         ],
         correctIndex: 1,
         explanation: "Pallor, fatigue and koilonychia are classic signs; bleeding gums suggest vitamin C, night blindness vitamin A, bowed legs vitamin D.",
@@ -382,6 +526,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Flushed skin",
           "Unintentional weight loss"
         ],
+        optionsAr: [
+          "زيادة الشهية",
+          "زيادة الوزن السريعة",
+          "احمرار الجلد",
+          "فقدان الوزن غير المتعمد"
+        ],
         correctIndex: 3,
         explanation: "Unintentional weight loss is the most useful early indicator of nutritional risk.",
         explanationAr: "فقدان الوزن غير المقصود أكثر المؤشرات المبكرة فائدة لخطر سوء التغذية."
@@ -395,6 +545,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Only at discharge",
           "Only if the patient asks",
           "Once a year"
+        ],
+        optionsAr: [
+          "عند القبول وعند تغير الحالة",
+          "عند الخروج فقط",
+          "فقط إذا طلب المريض",
+          "مرة واحدة في السنة"
         ],
         correctIndex: 0,
         explanation: "Screening on admission, repeated when the clinical state changes, catches risk early.",
@@ -410,6 +566,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Braden Scale",
           "Morse Fall Scale"
         ],
+        optionsAr: [
+          "مقياس غلاسكو للغيبوبة",
+          "أداة MUST",
+          "مقياس برادين",
+          "مقياس مورس للسقوط"
+        ],
         correctIndex: 1,
         explanation: "MUST is a validated adult malnutrition screening tool; the others assess consciousness, pressure injury and falls.",
         explanationAr: "MUST أداة موثقة لفرز سوء التغذية، والأخرى تقيّم الوعي وقرح الضغط والسقوط."
@@ -423,6 +585,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Diagnose anaemia",
           "Estimate actual recent intake",
           "Calculate creatinine clearance"
+        ],
+        optionsAr: [
+          "قياس الألبومين في المصل",
+          "تشخيص فقر الدم",
+          "تقدير الاستهلاك الفعلي الحديث",
+          "حساب تصفية الكرياتينين"
         ],
         correctIndex: 2,
         explanation: "A recall gives a snapshot of real food and fluid intake.",
@@ -438,6 +606,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Gain of 0.5 kg after a holiday",
           "Unintentional loss of 10% in six months"
         ],
+        optionsAr: [
+          "فقدان متعمد بمقدار 1 كغم في الشهر",
+          "وزن مستقر على مدار العام",
+          "زيادة بمقدار 0.5 كغم بعد عطلة",
+          "فقدان غير متعمد بنسبة 10% خلال ستة أشهر"
+        ],
         correctIndex: 3,
         explanation: "Unintentional loss of 10% in six months signals significant malnutrition risk.",
         explanationAr: "فقدان 10% في ستة أشهر دون قصد يشير إلى خطر كبير لسوء التغذية."
@@ -451,6 +625,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "It never changes in illness",
           "It is only measured in urine",
           "It rises in starvation"
+        ],
+        optionsAr: [
+          "له عمر نصف طويل وينخفض مع الالتهاب",
+          "لا يتغير أبداً في المرض",
+          "يُقاس في البول فقط",
+          "يرتفع في المجاعة"
         ],
         correctIndex: 0,
         explanation: "Albumin is slow to change and is lowered by inflammation, so it does not reflect recent intake reliably.",
@@ -466,6 +646,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Pulse oximetry",
           "Urine specific gravity"
         ],
+        optionsAr: [
+          "معدل التدفق الذروي",
+          "محيط منتصف عضد الذراع",
+          "قياس التأكسج النبضي",
+          "الوزن النوعي للبول"
+        ],
         correctIndex: 1,
         explanation: "Mid-upper arm circumference is a validated alternative for estimating nutritional status.",
         explanationAr: "محيط منتصف الذراع بديل موثق لتقدير الحالة التغذوية."
@@ -479,6 +665,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Full capillary refill",
           "Temporal wasting and loose clothing",
           "Bounding pulses"
+        ],
+        optionsAr: [
+          "جلد دافئ رطب",
+          "امتلاء سرير الأظافر",
+          "الضمور الصدغي والملابس الواسعة",
+          "نبضات قوية متسعة"
         ],
         correctIndex: 2,
         explanation: "Muscle and fat loss such as temporal wasting indicates chronic undernutrition.",
@@ -494,6 +686,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Start parenteral nutrition immediately",
           "Refer to the dietitian and start a nutrition plan"
         ],
+        optionsAr: [
+          "الإعادة خلال ستة أشهر",
+          "التجاهل إذا كان المريض يبدو بحالة جيدة",
+          "البدء بالتغذية الوريدية فوراً",
+          "التحويل إلى اختصاصي التغذية والبدء بخطة تغذية"
+        ],
         correctIndex: 3,
         explanation: "A score of 2 or more is high risk and needs dietitian input and a care plan.",
         explanationAr: "نتيجة 2 فأكثر عالية الخطورة وتحتاج مدخلات أخصائي التغذية وخطة رعاية."
@@ -507,6 +705,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Poor eater",
           "Patient not hungry",
           "Diet is OK"
+        ],
+        optionsAr: [
+          "الوزن 52 كغم، انخفض 6 كغم في شهرين، يأكل ربع الوجبات، نتيجة MUST هي 3، تمت الإحالة لاختصاصي التغذية",
+          "آكل ضعيف",
+          "المريض ليس جائعاً",
+          "النظام الغذائي جيد"
         ],
         correctIndex: 0,
         explanation: "Good documentation is specific, measurable and records the action taken.",
@@ -522,6 +726,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Albumin alone confirms starvation",
           "No further assessment is needed"
         ],
+        optionsAr: [
+          "التغذية طبيعية قطعا",
+          "قد يتم إخفاء الوزن بسبب السوائل، لذا لا يزال العضلات والاستهلاك بحاجة إلى تقييم",
+          "الألبومين وحده يؤكد المجاعة",
+          "لا حاجة لتقييم إضافي"
+        ],
         correctIndex: 1,
         explanation: "Oedema adds fluid weight and can hide true tissue loss, so assess intake, muscle and other data.",
         explanationAr: "تضيف الوذمة وزناً سائلاً وقد تخفي فقدان الأنسجة لذلك يلزم تقييم التناول والعضلات وبيانات أخرى."
@@ -535,6 +745,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Start oral supplements before any swallow check",
           "Screen swallowing safety, then refer to speech therapy and the dietitian",
           "Offer thin fluids to test safety"
+        ],
+        optionsAr: [
+          "إعطاء نظام غذائي عادي والمراقبة",
+          "بدء المكملات الفموية قبل أي فحص للبلع",
+          "تقييم سلامة البلع، ثم الإحالة إلى علاج النطق واختصاصي التغذية",
+          "تقديم سوائل خفيفة لاختبار السلامة"
         ],
         correctIndex: 2,
         explanation: "Aspiration risk must be addressed first; swallowing screening precedes any oral intake plan.",
@@ -561,6 +777,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Weight multiplied by height",
           "Waist divided by hip"
         ],
+        optionsAr: [
+          "الوزن بالكغم مقسوماً على الطول بالأمتار المربعة",
+          "الطول مقسوماً على الوزن",
+          "الوزن مضروباً في الطول",
+          "الخصر مقسوماً على الورك"
+        ],
         correctIndex: 0,
         explanation: "BMI equals kilograms divided by metres squared.",
         explanationAr: "المؤشر يساوي الوزن بالكيلوغرام مقسوماً على مربع الطول بالمتر."
@@ -570,6 +792,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "The BMI within the WHO normal range is:",
         questionAr: "مؤشر كتلة الجسم الواقع في مدى منظمة الصحة الطبيعي هو:",
         options: [
+          "17.5",
+          "22.0",
+          "27.0",
+          "32.0"
+        ],
+        optionsAr: [
           "17.5",
           "22.0",
           "27.0",
@@ -589,6 +817,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Midway between the lowest rib and the iliac crest",
           "Just below the knee"
         ],
+        optionsAr: [
+          "حول أوسع جزء من الوركين",
+          "عند خط الحلمة",
+          "في منتصف المسافة بين أدنى ضلع والعُرف الحرقفي",
+          "أفقياً تحت الركبة مباشرة"
+        ],
         correctIndex: 2,
         explanation: "The standard site is the midpoint between the last rib and the iliac crest.",
         explanationAr: "الموضع المعتمد هو منتصف المسافة بين آخر ضلع وقمة العظم الحرقفي."
@@ -603,6 +837,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Underweight",
           "Obese"
         ],
+        optionsAr: [
+          "وزن زائد",
+          "طبيعي",
+          "نقص في الوزن",
+          "بدين"
+        ],
         correctIndex: 3,
         explanation: "A BMI of 30 or more is obesity.",
         explanationAr: "مؤشر 30 أو أكثر يعني سمنة، و25 إلى 29.9 زيادة وزن."
@@ -612,6 +852,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient weighs 90 kg and is 1.80 m tall. What is the BMI?",
         questionAr: "وزن مريض 90 كغ وطوله 1.80 م. ما مؤشر كتلة الجسم؟",
         options: [
+          "27.8",
+          "25.0",
+          "30.5",
+          "50.0"
+        ],
+        optionsAr: [
           "27.8",
           "25.0",
           "30.5",
@@ -631,6 +877,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "A person with anorexia nervosa",
           "A patient with cancer cachexia"
         ],
+        optionsAr: [
+          "مسن واهن",
+          "رياضي يمتلك كتلة عضلية",
+          "شخص مصاب بفقدان الشهية العصبي",
+          "مريض يعاني من الهزال السرطاني"
+        ],
         correctIndex: 1,
         explanation: "Muscle weighs more than fat, so BMI can overstate adiposity in athletes.",
         explanationAr: "العضلات أثقل من الدهون لذا قد يبالغ المؤشر في تقدير الدهنية عند الرياضيين."
@@ -644,6 +896,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Start a weight-loss diet",
           "Look beyond BMI because fluid is masking weight loss",
           "Stop weighing the patient"
+        ],
+        optionsAr: [
+          "توثيق أن التغذية طبيعية",
+          "البدء بنظام غذائي لإنقاص الوزن",
+          "النظر لما بعد مؤشر كتلة الجسم لأن السوائل تخفي فقدان الوزن",
+          "التوقف عن وزن المريض"
         ],
         correctIndex: 2,
         explanation: "Fluid adds weight and hides tissue loss, so assess muscle, intake and other tools.",
@@ -659,6 +917,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "78 cm",
           "85 cm"
         ],
+        optionsAr: [
+          "أقل من 70 سم",
+          "75 سم",
+          "78 سم",
+          "85 سم"
+        ],
         correctIndex: 3,
         explanation: "Above 80 cm raises risk and above 88 cm indicates substantially increased risk in women.",
         explanationAr: "فوق 80 سم يزداد الخطر وفوق 88 سم يكون الخطر مرتفعاً بوضوح عند النساء."
@@ -672,6 +936,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Measure after a deep breath in",
           "Pull the tape tight into the skin",
           "Measure over thick clothing"
+        ],
+        optionsAr: [
+          "القياس في نهاية زفير طبيعي",
+          "القياس بعد شهيق عميق",
+          "سحب الشريط بقوة في الجلد",
+          "القياس فوق ملابس سميكة"
         ],
         correctIndex: 0,
         explanation: "Measuring at the end of normal expiration with a snug tape gives consistent results.",
@@ -687,6 +957,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Classify as normal",
           "Ignore because BMI is not used in children"
         ],
+        optionsAr: [
+          "تصنيفه كوزن زائد باستخدام المعايير الخاصة بالبالغين",
+          "رسمه على مخطط نمو خاص بالعمر والجنس",
+          "تصنيفه كطبيعي",
+          "التجاهل لأن مؤشر كتلة الجسم لا يُستخدم للأطفال"
+        ],
         correctIndex: 1,
         explanation: "Children are interpreted by percentile on growth charts, not adult thresholds.",
         explanationAr: "يُفسَّر مؤشر الأطفال بالنسب المئوية على مخططات النمو وليس بحدود البالغين."
@@ -701,6 +977,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "He still has increased central-fat related risk",
           "The waist value is irrelevant"
         ],
+        optionsAr: [
+          "هو ليس في أي خطر",
+          "هو يعاني من نقص الوزن",
+          "لا يزال لديه خطر متزايد مرتبط بالدهون المركزية",
+          "قيمة الخصر غير مهمة"
+        ],
         correctIndex: 2,
         explanation: "Central obesity raises cardiometabolic risk even when BMI looks normal.",
         explanationAr: "السمنة المركزية ترفع الخطر القلبي الأيضي حتى لو بدا المؤشر طبيعياً."
@@ -714,6 +996,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Avoid mentioning the result",
           "Compare the patient with others on the ward",
           "Explain the result with other risk factors and set goals together without blame"
+        ],
+        optionsAr: [
+          "التأكيد على أن المريض يجب أن يفقد وزناً فوراً",
+          "تجنب ذكر النتيجة",
+          "مقارنة المريض بالآخرين في الجناح",
+          "شرح النتيجة مع عوامل الخطر الأخرى ووضع الأهداف معاً دون لوم"
         ],
         correctIndex: 3,
         explanation: "Respectful, collaborative goal-setting that uses the wider clinical picture supports change.",
@@ -740,6 +1028,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Metabolic Urine Screening Technique",
           "Minimum Unit of Standard Treatment"
         ],
+        optionsAr: [
+          "اختبار الدعم الطبي العاجل",
+          "أداة الفحص العالمي سوء التغذية",
+          "تقنية فحص البول الأيضي",
+          "الحد الأدنى لوحدة العلاج القياسي"
+        ],
         correctIndex: 1,
         explanation: "MUST is the Malnutrition Universal Screening Tool.",
         explanationAr: "MUST أداة الفرز العالمية لسوء التغذية المعتمدة في المستشفيات."
@@ -753,6 +1047,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "High risk",
           "Low risk",
           "Immediate surgery"
+        ],
+        optionsAr: [
+          "خطر متوسط",
+          "خطر مرتفع",
+          "خطر منخفض",
+          "جراحة فورية"
         ],
         correctIndex: 2,
         explanation: "A total of 0 is low risk and needs routine care.",
@@ -768,6 +1068,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Normal",
           "High risk"
         ],
+        optionsAr: [
+          "خطر منخفض",
+          "بدون خطر",
+          "طبيعي",
+          "خطر مرتفع"
+        ],
         correctIndex: 3,
         explanation: "Two or more is high risk and needs dietitian referral.",
         explanationAr: "اثنان فأكثر خطر مرتفع ويحتاج إحالة لأخصائي التغذية."
@@ -782,6 +1088,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Only yearly",
           "Never"
         ],
+        optionsAr: [
+          "أسبوعياً وعند تغير الحالة",
+          "مرة واحدة عند الخروج",
+          "سنوياً فقط",
+          "أبداً"
+        ],
         correctIndex: 0,
         explanation: "Repeat screening weekly in hospital and with any change in condition.",
         explanationAr: "كرر الفرز أسبوعياً في المستشفى وعند أي تغير في الحالة."
@@ -791,6 +1103,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient has BMI 19, unplanned weight loss of 7% and is not acutely ill. What is the MUST score?",
         questionAr: "مريض مؤشره 19 وفقد 7% من وزنه دون قصد وليس مريضاً حاداً. ما درجة MUST؟",
         options: [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        optionsAr: [
           "1",
           "2",
           "3",
@@ -810,6 +1128,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "2, high risk",
           "3, medium risk"
         ],
+        optionsAr: [
+          "0، خطر منخفض",
+          "1، خطر متوسط",
+          "2، خطر مرتفع",
+          "3، خطر متوسط"
+        ],
         correctIndex: 2,
         explanation: "Steps 1 and 2 score 0 and step 3 adds 2, giving 2 which is high risk.",
         explanationAr: "الخطوتان 1 و2 صفر والخطوة 3 تضيف 2 فالمجموع 2 خطر مرتفع."
@@ -823,6 +1147,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Ignore the result",
           "Discharge the patient",
           "Record dietary intake for 3 days and act if poor"
+        ],
+        optionsAr: [
+          "بدء التغذية الوريدية",
+          "تجاهل النتيجة",
+          "تصريح خروج المريض",
+          "تسجيل المدخول الغذائي لمدة 3 أيام والتصرف إذا كان ضعيفاً"
         ],
         correctIndex: 3,
         explanation: "Medium risk means observe and document intake for three days, then act.",
@@ -838,6 +1168,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Step 4",
           "Step 5"
         ],
+        optionsAr: [
+          "الخطوة 3",
+          "الخطوة 1",
+          "الخطوة 4",
+          "الخطوة 5"
+        ],
         correctIndex: 0,
         explanation: "Step 3 is the acute disease effect score.",
         explanationAr: "الخطوة 3 تسجل تأثير المرض الحاد، وتضيف درجتين إذا كان المريض شديد المرض."
@@ -851,6 +1187,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Ulna length",
           "Skin turgor",
           "Urine output"
+        ],
+        optionsAr: [
+          "معدل النبض",
+          "طول عظمة الزند",
+          "مرونة الجلد",
+          "إخراج البول"
         ],
         correctIndex: 1,
         explanation: "Ulna length is a validated surrogate for height in MUST.",
@@ -866,6 +1208,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Malnutrition risk is still present and must be scored",
           "The weight loss is beneficial"
         ],
+        optionsAr: [
+          "لا يمكن أن يعاني من سوء التغذية",
+          "أداة MUST لا تنطبق على المرضى البدينين",
+          "خطر سوء التغذية لا يزال موجوداً ويجب تقييمه بالنقاط",
+          "فقدان الوزن مفيد"
+        ],
         correctIndex: 2,
         explanation: "Unplanned loss above 10% scores 2 regardless of BMI, so obesity does not rule out risk.",
         explanationAr: "الفقدان غير المخطط فوق 10% يسجل درجتين مهما كان المؤشر فالسمنة لا تستبعد الخطر."
@@ -880,6 +1228,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Give vitamin tablets only",
           "Refer to the dietitian and start food and fluid charts"
         ],
+        optionsAr: [
+          "إعادة الفحص في الشهر القادم",
+          "طمأنة العائلة فقط",
+          "إعطاء أقراص الفيتامينات فقط",
+          "التحويل إلى أخصائي التغذية وبدء مخططات الطعام والسوائل"
+        ],
         correctIndex: 3,
         explanation: "High risk requires dietitian or nutrition team referral and monitoring of intake.",
         explanationAr: "الخطر المرتفع يتطلب إحالة لأخصائي التغذية أو فريق الدعم ومراقبة التناول."
@@ -893,6 +1247,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "The score itself treats malnutrition",
           "It is required only for audit",
           "Action is optional"
+        ],
+        optionsAr: [
+          "الفحص يحمي المرضى فقط عندما يؤدي إلى خطة رعاية",
+          "النتيجة بحد ذاتها تعالج سوء التغذية",
+          "مطلوب لغرض التدقيق فقط",
+          "الإجراء اختيارى"
         ],
         correctIndex: 0,
         explanation: "The purpose of screening is to trigger timely intervention, and documentation ensures continuity.",
@@ -919,6 +1279,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "The provider with the dietitian",
           "The pharmacy"
         ],
+        optionsAr: [
+          "المريض وحده",
+          "طاقم التدبير المنزلي",
+          "مقدم الرعاية مع أخصائي التغذية",
+          "الصيدلية"
+        ],
         correctIndex: 2,
         explanation: "Diets are prescribed by the provider, often with dietitian input.",
         explanationAr: "تُوصف الحميات من الطبيب غالباً بمشاركة أخصائي التغذية."
@@ -932,6 +1298,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Milkshake",
           "Ice cream",
           "Clear broth"
+        ],
+        optionsAr: [
+          "بطاطس مهروسة",
+          "مشروب الحليب المخفوق",
+          "مثلجات (آيس كريم)",
+          "مرق صافٍ"
         ],
         correctIndex: 3,
         explanation: "Clear liquids are transparent and leave minimal residue, such as broth and gelatin.",
@@ -947,6 +1319,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Nutrition per oral",
           "No pain observed"
         ],
+        optionsAr: [
+          "لا شيء عن طريق الفم",
+          "طلب مهروس عادي",
+          "تغذية عبر الفم",
+          "لا توجد آلام ملحوظة"
+        ],
         correctIndex: 0,
         explanation: "NPO is nil per os, nothing by mouth.",
         explanationAr: "NPO تعني لا شيء عن طريق الفم، أي صيام تام قبل الإجراء."
@@ -960,6 +1338,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "The diet order and patient identity",
           "The tray colour",
           "The visitor list"
+        ],
+        optionsAr: [
+          "الطقس",
+          "أمر النظام الغذائي وهُويّة المريض",
+          "لون الصينية",
+          "قائمة الزوار"
         ],
         correctIndex: 1,
         explanation: "Right patient and right diet prevent errors.",
@@ -975,6 +1359,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Remove the tray, replace it and report the error",
           "Serve it later"
         ],
+        optionsAr: [
+          "السماح له بتناول كمية صغيرة",
+          "إخباره بانتقائها وإزالتها",
+          "إزالة الصينية، واستبدالها، والإبلاغ عن الخطأ",
+          "تقديمها لاحقاً"
+        ],
         correctIndex: 2,
         explanation: "Never allow exposure; replace the meal and report the near miss.",
         explanationAr: "لا تسمح بالتعرض؛ استبدل الوجبة وبلّغ عن الخطأ الوشيك."
@@ -988,6 +1378,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Side-lying with the head down",
           "Semi-reclined at 20 degrees",
           "Upright at 90 degrees"
+        ],
+        optionsAr: [
+          "مسطح في السرير",
+          "الاستلقاء على الجانب مع خفض الرأس",
+          "شبه مائل بزاوية 20 درجة",
+          "وضع مستقيم بزاوية 90 درجة"
         ],
         correctIndex: 3,
         explanation: "An upright position reduces aspiration risk.",
@@ -1003,6 +1399,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Pureed, then NPO",
           "Solid food immediately"
         ],
+        optionsAr: [
+          "سوائل صافية، ثم سوائل كاملة، ثم طعام لين، ثم طعام عادي",
+          "عادي، ثم سوائل صافية",
+          "مهروس، ثم لا شيء عن طريق الفم",
+          "طعام صلب فوراً"
+        ],
         correctIndex: 0,
         explanation: "Diets advance gradually as bowel function returns.",
         explanationAr: "تتقدم الحمية من السوائل الصافية إلى الكاملة ثم الطرية ثم العادية مع عودة الأمعاء."
@@ -1016,6 +1418,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Refer to the dietitian to adapt the diet",
           "Document and take no action",
           "Remove all meals"
+        ],
+        optionsAr: [
+          "الإصرار على أن يتناوله",
+          "التحويل إلى أخصائي التغذية لتعديل النظام الغذائي",
+          "التوثيق وعدم اتخاذ أي إجراء",
+          "إزالة جميع الوجبات"
         ],
         correctIndex: 1,
         explanation: "A culturally acceptable alternative preserves nutrition and respect.",
@@ -1031,6 +1439,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Percentage of the meal eaten",
           "The visitor's name"
         ],
+        optionsAr: [
+          "ما إذا تم تسليم الصينية في الوقت المحدد",
+          "الوقت الذي استيقظ فيه المريض",
+          "نسبة مئوية من الوجبة المتناولة",
+          "اسم الزائر"
+        ],
         correctIndex: 2,
         explanation: "Percentage eaten shows actual intake and triggers escalation if low.",
         explanationAr: "نسبة ما أُكل تظهر التناول الفعلي وتستدعي التصعيد عند انخفاضها."
@@ -1044,6 +1458,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Ask him to drink faster",
           "Give more water",
           "Stop oral fluids and refer for swallowing assessment"
+        ],
+        optionsAr: [
+          "تقديم شاي أكثر سماكة",
+          "طلب الشرب بشكل أسرع",
+          "إعطاء المزيد من الماء",
+          "إيقاف السوائل عن طريق الفم والتحويل لتقييم البلع"
         ],
         correctIndex: 3,
         explanation: "Coughing suggests aspiration, so stop and request a swallow assessment.",
@@ -1059,6 +1479,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "The patient takes the leaflet",
           "The patient asks to leave"
         ],
+        optionsAr: [
+          "المريض يشرح سبب تقييد بعض الأطعمة ويختار عناصر مناسبة من القائمة",
+          "المريض يومئ برأسه",
+          "المريض يأخذ النشرة",
+          "المريض يطلب المغادرة"
+        ],
         correctIndex: 0,
         explanation: "Teach-back and correct choices show understanding.",
         explanationAr: "إعادة الشرح واختيار الأصناف الصحيحة يدل على الفهم."
@@ -1072,6 +1498,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Hold the tray, verify with the order and a second check and correct it",
           "Rely on the kitchen",
           "Change the order herself"
+        ],
+        optionsAr: [
+          "تقديم الوجبة وإخبار المريض بتوخي الحذر",
+          "حجز الصينية، والتحقق من الأمر مع فحص ثانٍ وتصحيحه",
+          "الاعتماد على المطبخ",
+          "تغيير الطلب بنفسها"
         ],
         correctIndex: 1,
         explanation: "Resolve discrepancies before serving using an independent second check.",
@@ -1098,6 +1530,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Sweets",
           "Lentils"
         ],
+        optionsAr: [
+          "الخبز الأبيض",
+          "عصير الفاكهة",
+          "السكريات والحلويات",
+          "العدس"
+        ],
         correctIndex: 3,
         explanation: "Lentils are high in fibre and protein and have a low glycaemic index.",
         explanationAr: "العدس غني بالألياف والبروتين ومؤشره الغلايسيمي منخفض."
@@ -1111,6 +1549,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "1 g",
           "50 g",
           "100 g"
+        ],
+        optionsAr: [
+          "15 غ",
+          "1 غ",
+          "50 غ",
+          "100 غ"
         ],
         correctIndex: 0,
         explanation: "A common exchange is about 15 grams of carbohydrate.",
@@ -1126,6 +1570,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Sweetened juice",
           "Sweet tea"
         ],
+        optionsAr: [
+          "المشروبات الغازية العادية",
+          "الماء",
+          "العصير المحلى",
+          "الشاي المحلى"
+        ],
         correctIndex: 1,
         explanation: "Water has no carbohydrate and does not raise glucose.",
         explanationAr: "الماء لا يحتوي كربوهيدرات ولا يرفع الجلوكوز، فهو خيار آمن للعطش."
@@ -1139,6 +1589,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Free of all carbohydrate",
           "Individualised",
           "Based only on the weather"
+        ],
+        optionsAr: [
+          "نفسه لكل مريض",
+          "خالٍ تماماً من الكربوهيدرات",
+          "مفرد ومخصص حسب احتياج المريض",
+          "معتمد فقط على حالة الطقس"
         ],
         correctIndex: 2,
         explanation: "Plans are tailored to glucose, medicines, culture and preferences.",
@@ -1154,6 +1610,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Stop all insulin for the week",
           "Notify the provider before giving mealtime insulin"
         ],
+        optionsAr: [
+          "إعطاء الجرعة الكاملة على أي حال",
+          "إعطاء ضعف الجرعة المسائية",
+          "إيقاف جميع أنواع الإنسولين طوال الأسبوع",
+          "إبلاغ الطبيب المعالج قبل إعطاء إنسولين وجبة الطعام"
+        ],
         correctIndex: 3,
         explanation: "Mealtime insulin without food risks hypoglycaemia, so clarify the order.",
         explanationAr: "إنسولين الوجبة دون طعام يخاطر بنقص السكر لذا يُوضَّح الأمر مع الطبيب."
@@ -1168,6 +1630,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "A large meal only",
           "Nothing, observe"
         ],
+        optionsAr: [
+          "15 غ من الكربوهيدرات سريعة المفعول وإعادة الفحص بعد 15 دقيقة",
+          "إنسولين",
+          "وجبة طعام كبيرة فقط",
+          "لا شيء، مراقبة المريض فقط"
+        ],
         correctIndex: 0,
         explanation: "The 15-15 rule treats mild to moderate hypoglycaemia.",
         explanationAr: "قاعدة 15-15 تعالج نقص السكر الخفيف إلى المتوسط."
@@ -1177,6 +1645,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A food label shows 45 g carbohydrate per serving. How many 15 g exchanges is this?",
         questionAr: "بطاقة غذاء تُظهر 45 غراماً كربوهيدرات للحصة. كم حصة 15 غراماً؟",
         options: [
+          "1",
+          "3",
+          "2",
+          "4"
+        ],
+        optionsAr: [
           "1",
           "3",
           "2",
@@ -1196,6 +1670,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Delayed hypoglycaemia",
           "Constipation only"
         ],
+        optionsAr: [
+          "فرط بوتاسيوم الدم",
+          "ارتفاع ضغط الدم فقط",
+          "هبوط السكر المتأخر",
+          "الإمساك فقط"
+        ],
         correctIndex: 2,
         explanation: "Alcohol suppresses liver glucose release, causing hypoglycaemia hours later.",
         explanationAr: "يثبط الكحول إطلاق الكبد للجلوكوز فيحدث نقص السكر بعد ساعات."
@@ -1209,6 +1689,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Sugary cereal",
           "White toast with jam",
           "Oatmeal with nuts"
+        ],
+        optionsAr: [
+          "المعجنات الحلوة",
+          "حبوب الإفطار السكرية",
+          "التوست الأبيض مع مربى",
+          "الشوفان مع المكسرات"
         ],
         correctIndex: 3,
         explanation: "High-fibre oats with protein and fat slow glucose rise.",
@@ -1224,6 +1710,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Starches do not matter",
           "Fruit has no effect"
         ],
+        optionsAr: [
+          "جميع الكربوهيدرات ترفع سكر الدم، لذا فإن الكميات والأنواع مهمة",
+          "هذا صحيح",
+          "النشويات غير مهمة",
+          "الفاكهة ليس لها أي تأثير"
+        ],
         correctIndex: 0,
         explanation: "Starches break down to glucose, so total carbohydrate must be managed.",
         explanationAr: "تتحلل النشويات إلى جلوكوز لذا يجب ضبط الكربوهيدرات الكلية."
@@ -1238,6 +1730,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Double the dose",
           "Give only at bedtime"
         ],
+        optionsAr: [
+          "إيقاف الإنسولين تماماً",
+          "الاتصال بالطبيب المعالج للحصول على التوجيه؛ وعدم تخطي إنسولين بدون أمر طبى",
+          "مضاعفة الجرعة",
+          "الإعطاء عند وقت النوم فقط"
+        ],
         correctIndex: 1,
         explanation: "Basal insulin is usually still needed, and doses are adjusted by the provider with monitoring.",
         explanationAr: "غالباً يلزم الإنسولين القاعدي وتُعدَّل الجرعات بواسطة الطبيب مع المراقبة."
@@ -1251,6 +1749,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "I will avoid water",
           "I will keep taking insulin, drink fluids and check glucose more often",
           "I will check once a week"
+        ],
+        optionsAr: [
+          "سأتوقف عن تناول الإنسولين إذا لم أتناول الطعام",
+          "سأتجنب شرب الماء",
+          "سأستمر في تناول الإنسولين، وشرب السوائل وفحص سكر الدم بشكل متكرر أكثر",
+          "سأفحص السكر مرة واحدة في الأسبوع"
         ],
         correctIndex: 2,
         explanation: "Sick days need continued insulin, hydration and frequent monitoring, with medical advice.",
@@ -1277,6 +1781,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Plain rice",
           "Fresh cucumber"
         ],
+        optionsAr: [
+          "الحساء المعلب",
+          "التفاح الطازج",
+          "الأرز العادي",
+          "الخيار الطازج"
+        ],
         correctIndex: 0,
         explanation: "Processed and canned foods contain large amounts of added salt.",
         explanationAr: "تحتوي الأغذية المصنعة والمعلبة على كميات كبيرة من الملح المضاف."
@@ -1290,6 +1800,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "5 g",
           "25 g",
           "50 g"
+        ],
+        optionsAr: [
+          "15 غ",
+          "5 غ",
+          "25 غ",
+          "50 غ"
         ],
         correctIndex: 1,
         explanation: "Less than 5 g salt, about 2 g sodium, per day.",
@@ -1305,6 +1821,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Reducing fluid retention",
           "Lowering temperature"
         ],
+        optionsAr: [
+          "رفع مستوى البوتاسيوم",
+          "زيادة الشهية",
+          "تقليل احتباس السوائل",
+          "خفض درجات الحرارة"
+        ],
         correctIndex: 2,
         explanation: "Less sodium means less water retained and less cardiac workload.",
         explanationAr: "صوديوم أقل يعني ماء أقل محتجزاً وعبئاً أقل على القلب."
@@ -1318,6 +1840,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Stock cubes",
           "Pickle juice",
           "Herbs and lemon"
+        ],
+        optionsAr: [
+          "صلصة الصويا",
+          "مكعبات المرق",
+          "عصير المخلل",
+          "الأعشاب والليمون"
         ],
         correctIndex: 3,
         explanation: "Herbs, lemon and spices add taste without sodium.",
@@ -1333,6 +1861,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Say it has no risk",
           "Recommend large amounts"
         ],
+        optionsAr: [
+          "إرشاد المريض بمراجعة الطبيب المعالج لأنه يحتوي على البوتاسيوم",
+          "تشجيعه لاستبدال كل الملح به",
+          "القول إنه لا يمثل أي خطورة",
+          "التوصية بتناول كميات كبيرة منه"
+        ],
         correctIndex: 0,
         explanation: "Potassium chloride substitutes can cause hyperkalaemia in kidney disease.",
         explanationAr: "قد تسبب بدائل كلوريد البوتاسيوم فرط بوتاسيوم عند مرضى الكلى."
@@ -1346,6 +1880,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Gain of more than 1 kg in one day",
           "Gain of 100 g",
           "No change"
+        ],
+        optionsAr: [
+          "فقدان 100 غ",
+          "زيادة الوزن بأكثر من 1 كغم في يوم واحد",
+          "زيادة 100 غ",
+          "عدم حدوث أي تغيير"
         ],
         correctIndex: 1,
         explanation: "Rapid gain signals fluid retention and possible decompensation.",
@@ -1361,6 +1901,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Grilled fresh chicken with steamed vegetables",
           "Cheese pizza"
         ],
+        optionsAr: [
+          "شطيرة اللحم المدخن (الهم)",
+          "النودلز الفورية",
+          "الدجاج الطازج المشوي مع الخضار على البخار",
+          "بيتزا بالجبن"
+        ],
         correctIndex: 2,
         explanation: "Fresh unprocessed foods are low in sodium.",
         explanationAr: "الدجاج الطازج المشوي مع خضار مطهوة بالبخار طعام طازج منخفض الصوديوم."
@@ -1374,6 +1920,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Hyperkalaemia",
           "Dehydration with high sodium",
           "Hyponatraemia"
+        ],
+        optionsAr: [
+          "فرط صوديوم الدم",
+          "فرط بوتاسيوم الدم",
+          "الجفاف المصحوب بارتفاع الصوديوم",
+          "نقص صوديوم الدم"
         ],
         correctIndex: 3,
         explanation: "Diuretics plus very low intake can drop sodium and cause confusion.",
@@ -1389,6 +1941,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "100 mg per 100 g",
           "20 mg per 100 g"
         ],
+        optionsAr: [
+          "700 مغ لكل 100 غ",
+          "50 مغ لكل 100 غ",
+          "100 مغ لكل 100 غ",
+          "20 مغ لكل 100 غ"
+        ],
         correctIndex: 0,
         explanation: "More than 600 mg sodium per 100 g is classed as high.",
         explanationAr: "أكثر من 600 ملغ صوديوم لكل 100 غ يُصنَّف عالياً."
@@ -1402,6 +1960,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "I will check labels and avoid canned and cured foods",
           "I will use potassium salt freely",
           "I will not need to weigh myself"
+        ],
+        optionsAr: [
+          "سأمتنع عن إضافة الملح فقط وأستمر في تناول اللحم المقدد",
+          "سأفحص البطاقات الغذائية وأتجنب الأغذية المعلبة والمملحة",
+          "سأستخدم ملح البوتاسيوم بحرية",
+          "لن أكون بحاجة إلى وزن نفسي"
         ],
         correctIndex: 1,
         explanation: "Most sodium comes from processed foods, so label reading and avoiding cured foods is key.",
@@ -1417,6 +1981,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Avoid processed meats and report rapid weight gain or abdominal girth increase",
           "Stop weighing"
         ],
+        optionsAr: [
+          "تناول المزيد من الجبن",
+          "شرب كمية إضافية من الماء لغسل الصوديوم",
+          "تجنب اللحوم المعالجة والإبلاغ عن زيادة الوزن السريعة أو زيادة محيط البطن",
+          "التوقف عن وزن الجسم"
+        ],
         correctIndex: 2,
         explanation: "Sodium restriction plus monitoring of weight and girth detects fluid reaccumulation.",
         explanationAr: "تقييد الصوديوم مع مراقبة الوزن ومحيط البطن يكشف عودة تراكم السوائل."
@@ -1430,6 +2000,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Hypoglycaemia",
           "Hypercalcaemia",
           "Hyperkalaemia with dysrhythmia"
+        ],
+        optionsAr: [
+          "نقص بوتاسيوم الدم",
+          "نقص سكر الدم",
+          "فرط كالسيوم الدم",
+          "فرط بوتاسيوم الدم المصحوب باضطراب النظم القلبي"
         ],
         correctIndex: 3,
         explanation: "ACE inhibitors reduce potassium excretion; extra potassium can reach dangerous levels.",
@@ -1456,6 +2032,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Cabbage",
           "Rice"
         ],
+        optionsAr: [
+          "التفاح",
+          "الموز",
+          "الملفوف",
+          "الأرز"
+        ],
         correctIndex: 1,
         explanation: "Bananas are a classic high-potassium food.",
         explanationAr: "الموز مثال كلاسيكي للأغذية الغنية بالبوتاسيوم."
@@ -1469,6 +2051,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "On an empty stomach",
           "With meals",
           "After dialysis only"
+        ],
+        optionsAr: [
+          "عند وقت النوم فقط",
+          "على معدة فارغة",
+          "مع الوجبات",
+          "بعد غسيل الكلى فقط"
         ],
         correctIndex: 2,
         explanation: "They must be present in the gut with food to bind dietary phosphate.",
@@ -1484,6 +2072,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Green beans",
           "Cola"
         ],
+        optionsAr: [
+          "عصير التفاح",
+          "الأرز",
+          "الفاصوليا الخضراء",
+          "المشروبات الغازية (كولا)"
+        ],
         correctIndex: 3,
         explanation: "Dark colas contain phosphoric acid additives.",
         explanationAr: "تحتوي الكولا الداكنة على إضافات حمض الفوسفوريك."
@@ -1497,6 +2091,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Weight loss",
           "Dry mouth only",
           "Low blood pressure only"
+        ],
+        optionsAr: [
+          "زيادة الوزن السريعة مع الوذمة",
+          "فقدان الوزن",
+          "جفاف الفم فقط",
+          "انخفاض ضغط الدم فقط"
         ],
         correctIndex: 0,
         explanation: "Rapid weight gain and oedema reflect retained fluid.",
@@ -1512,6 +2112,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "White bread with butter",
           "Apple slices"
         ],
+        optionsAr: [
+          "أرز مع الفاصوليا الخضراء",
+          "بطاطس محمشة مع صلصة الطماطم وموزة",
+          "خبز أبيض مع الزبدة",
+          "شرائح التفاح"
+        ],
         correctIndex: 1,
         explanation: "Potato, tomato and banana are high in potassium and unsafe with hyperkalaemia.",
         explanationAr: "البطاطس والطماطم والموز غنية بالبوتاسيوم وغير آمنة مع فرط البوتاسيوم."
@@ -1525,6 +2131,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Plain bread",
           "Soup and ice",
           "Boiled egg"
+        ],
+        optionsAr: [
+          "البسكويت الجاف",
+          "الخبز العادي",
+          "الحساء والثلج",
+          "بيضة مسلوقة"
         ],
         correctIndex: 2,
         explanation: "Anything liquid at room temperature, including soup and ice, counts.",
@@ -1540,6 +2152,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Mash with milk",
           "Peel, soak and boil them in plenty of water"
         ],
+        optionsAr: [
+          "شيّها كاملة",
+          "أكل القشور",
+          "هرسها مع الحليب",
+          "تقشيرها، نقعها، وغليها في كمية وفيرة من الماء"
+        ],
         correctIndex: 3,
         explanation: "Leaching by soaking and boiling in water removes some potassium.",
         explanationAr: "يزيل النقع والغلي في ماء وفير جزءاً من البوتاسيوم."
@@ -1553,6 +2171,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "U waves",
           "Delta waves",
           "Pathological Q waves only"
+        ],
+        optionsAr: [
+          "موجات T مرتفعة ومستدقة",
+          "موجات U",
+          "موجات دلتا",
+          "موجات Q مرضية فقط"
         ],
         correctIndex: 0,
         explanation: "Peaked T waves are an early ECG sign of high potassium.",
@@ -1568,6 +2192,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "They have higher urine output",
           "They need less energy"
         ],
+        optionsAr: [
+          "لديهم كتلة عضلية أقل",
+          "الغسيل الكلوي يزيل الأحماض الأمينية",
+          "لديهم إخراج بول أعلى",
+          "يحتاجون طاقة أقل"
+        ],
         correctIndex: 1,
         explanation: "Treatment loses amino acids and protein, so intake is raised.",
         explanationAr: "يفقد العلاج أحماضاً أمينية وبروتيناً لذا يُزاد التناول."
@@ -1581,6 +2211,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Stop all fluids",
           "Use small cups, sugar-free gum and limit salt",
           "Eat salty snacks"
+        ],
+        optionsAr: [
+          "الشرب بحرية وتناول مدر بول إضافي",
+          "إيقاف جميع السوائل",
+          "استخدام أكواب صغيرة، علكة خالية من السكر وتقييد الملح",
+          "تناول وجبات خفيفة مالحة"
         ],
         correctIndex: 2,
         explanation: "Salt increases thirst, so low sodium plus thirst strategies help adherence.",
@@ -1596,6 +2232,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Increase fluid intake",
           "Report urgently and prepare for emergency treatment"
         ],
+        optionsAr: [
+          "التعليم حول الموز أولاً",
+          "إعادة الفحص خلال 24 ساعة",
+          "زيادة تناول السوائل",
+          "الإبلاغ بشكل عاجل والاستعداد للعلاج الطارئ"
+        ],
         correctIndex: 3,
         explanation: "Hyperkalaemia with ECG changes is life-threatening and needs urgent treatment.",
         explanationAr: "فرط البوتاسيوم مع تغيرات تخطيط مهدد للحياة ويحتاج علاجاً عاجلاً."
@@ -1609,6 +2251,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Tell him to follow the diet strictly",
           "Stop all restrictions",
           "Give potassium supplements"
+        ],
+        optionsAr: [
+          "التحويل إلى أخصائي تغذية الكلى لتوسيع الخيارات الآمنة والنكهات",
+          "إخباره باتباع النظام الغذائي بدقة",
+          "إيقاف جميع القيود",
+          "إعطاء مكملات البوتاسيوم"
         ],
         correctIndex: 0,
         explanation: "Excess restriction risks malnutrition, so individualise with a renal dietitian.",
@@ -1635,6 +2283,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Trans fat",
           "Nut oil"
         ],
+        optionsAr: [
+          "أوميغا-3 من الأسماك",
+          "زيت الزيتون",
+          "الدهون المتحولة",
+          "زيت المكسرات"
+        ],
         correctIndex: 2,
         explanation: "Trans and saturated fats raise LDL and lower HDL.",
         explanationAr: "الدهون المتحولة والمشبعة ترفع LDL وتخفض HDL وتزيد خطر القلب."
@@ -1648,6 +2302,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Frying in butter",
           "Roasting in lard",
           "Steaming"
+        ],
+        optionsAr: [
+          "القلي العميق",
+          "القلي بالزبدة",
+          "التحمير بشحم الخنزير",
+          "الطهي بالبخار"
         ],
         correctIndex: 3,
         explanation: "Steaming cooks food without adding any fat or oil.",
@@ -1663,6 +2323,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Butter",
           "Cream"
         ],
+        optionsAr: [
+          "السلمون",
+          "اللحم المقدد",
+          "الزبدة",
+          "القشطة"
+        ],
         correctIndex: 0,
         explanation: "Oily fish such as salmon contain omega-3 fats.",
         explanationAr: "السلمون من الأسماك الدهنية الغنية بأوميغا 3 المفيدة للقلب."
@@ -1672,6 +2338,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "WHO advises saturated fat intake below what percentage of energy?",
         questionAr: "توصي WHO بدهون مشبعة أقل من أي نسبة من الطاقة؟",
         options: [
+          "30%",
+          "10%",
+          "40%",
+          "60%"
+        ],
+        optionsAr: [
           "30%",
           "10%",
           "40%",
@@ -1691,6 +2363,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Fat stimulates gallbladder contraction",
           "It dilates the bile duct"
         ],
+        optionsAr: [
+          "الطعام المقلي يرفع البوتاسيوم",
+          "يقلل إنتاج الصفراء",
+          "الدهون تحفز انقباض المرارة",
+          "يوسع القناة الصفراوية"
+        ],
         correctIndex: 2,
         explanation: "Fatty meals trigger gallbladder contraction against a stone, causing colic.",
         explanationAr: "الوجبات الدهنية تحفز انقباض المرارة ضد الحصاة فتسبب مغصاً."
@@ -1704,6 +2382,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Increase the dose",
           "Ignore the symptoms",
           "Report to the provider promptly"
+        ],
+        optionsAr: [
+          "النصح بالمزيد من التمارين",
+          "زيادة الجرعة",
+          "تجاهل الأعراض",
+          "الإبلاغ للمزود فوراً"
         ],
         correctIndex: 3,
         explanation: "These suggest rhabdomyolysis, a rare serious statin effect.",
@@ -1719,6 +2403,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Cheese croissant",
           "Sausage roll"
         ],
+        optionsAr: [
+          "الشوفان مع الفاكهة",
+          "لحم مقدد وبيض مقلي بالزبدة",
+          "كرواسون بالجبن",
+          "فطيرة النقانق"
+        ],
         correctIndex: 0,
         explanation: "Oats provide soluble fibre and little saturated fat.",
         explanationAr: "الشوفان يوفر ألياف ذائبة ودهوناً مشبعة قليلة."
@@ -1732,6 +2422,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "LDL cholesterol",
           "Haemoglobin",
           "Platelet count"
+        ],
+        optionsAr: [
+          "صوديوم المصل",
+          "البروتين الدهني منخفض الكثافة (LDL)",
+          "الهيموجلوبين",
+          "صفيحات الدم"
         ],
         correctIndex: 1,
         explanation: "LDL cholesterol is the main lipid target for cardiovascular risk.",
@@ -1747,6 +2443,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Small frequent low-fat meals",
           "Only fried snacks"
         ],
+        optionsAr: [
+          "وجبات كبيرة غنية بالدهون",
+          "الكحولات مع الطعام",
+          "وجبات صغيرة متكررة وقليلة الدهون",
+          "وجبات خفيفة مقلية فقط"
+        ],
         correctIndex: 2,
         explanation: "Low-fat small meals reduce pancreatic stimulation and pain.",
         explanationAr: "الوجبات الصغيرة قليلة الدهون تقلل تحفيز البنكرياس والألم."
@@ -1760,6 +2462,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Eat more fried food",
           "Only eggs affect cholesterol",
           "Saturated and trans fat from frying matter more than dietary cholesterol"
+        ],
+        optionsAr: [
+          "أنت على حق، الطعام المقلي غير ضار",
+          "تناول المزيد من الطعام المقلي",
+          "البيض وحده يؤثر على الكوليسترول",
+          "الدهون المشبعة والمتحولة من القلي مهمة أكثر من الكوليسترول الغذائي"
         ],
         correctIndex: 3,
         explanation: "Saturated and trans fats influence blood cholesterol more than dietary cholesterol alone.",
@@ -1775,6 +2483,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "The patient skips meals",
           "The patient takes extra fish oil without advice"
         ],
+        optionsAr: [
+          "المريض يختار سمكاً مشوياً وخضروات وشوفان من القائمة ويشرح السبب",
+          "المريض يتجنب كل الدهون",
+          "المريض يتخخطى الوجبات",
+          "المريض يأخذ زيت سمك إضافي بدون استشارة"
+        ],
         correctIndex: 0,
         explanation: "Correct choices with the rationale show understanding; all fat should not be eliminated.",
         explanationAr: "الاختيار الصحيح مع التعليل يدل على الفهم ولا يجب إلغاء كل الدهون."
@@ -1788,6 +2502,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Fat-soluble vitamins A, D, E and K",
           "Sodium",
           "Iodine"
+        ],
+        optionsAr: [
+          "فيتامين C",
+          "الفيتامينات التي تذوب في الدهون A، D، E و K",
+          "الصوديوم",
+          "اليود"
         ],
         correctIndex: 1,
         explanation: "Fat is needed to absorb A, D, E and K, so deficiencies develop.",
@@ -1814,6 +2534,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Fibre",
           "Vitamin C"
         ],
+        optionsAr: [
+          "فيتامين ك",
+          "الكالسيوم وحده",
+          "الألياف",
+          "فيتامين ج"
+        ],
         correctIndex: 3,
         explanation: "Vitamin C is a cofactor for collagen synthesis.",
         explanationAr: "فيتامين C عامل مساعد لتصنيع الكولاجين فيلتئم الجرح."
@@ -1827,6 +2553,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Soda",
           "Lettuce",
           "Sugar"
+        ],
+        optionsAr: [
+          "البيض",
+          "المشروبات الغازية",
+          "الخس",
+          "السكر"
         ],
         correctIndex: 0,
         explanation: "Eggs supply complete protein.",
@@ -1842,6 +2574,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "They are unchanged",
           "They stop"
         ],
+        optionsAr: [
+          "تنخفض",
+          "تزداد",
+          "تظل كما هي",
+          "تتوقف"
+        ],
         correctIndex: 1,
         explanation: "Healing tissue requires more amino acids.",
         explanationAr: "الأنسجة الملتئمة تحتاج أحماضاً أمينية أكثر لبناء الكولاجين والنسيج الحبيبي."
@@ -1855,6 +2593,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Removing butter",
           "Adding milk powder to soup",
           "Skipping snacks"
+        ],
+        optionsAr: [
+          "إضافة الماء إلى الحساء",
+          "إزالة الزبدة",
+          "إضافة مسحوق الحليب إلى الحساء",
+          "تخطي الوجبات الخفيفة"
         ],
         correctIndex: 2,
         explanation: "Milk powder adds energy and protein without extra volume.",
@@ -1870,6 +2614,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Withhold supplements",
           "Document intake and refer to the dietitian"
         ],
+        optionsAr: [
+          "الانتظار حتى يحدث فقدان في الوزن",
+          "تقييد البروتين",
+          "حجب المكملات الغذائية",
+          "توثيق كمية الطعام المتناولة وتحويل المريض إلى اختصاصي التغذية"
+        ],
         correctIndex: 3,
         explanation: "Poor intake with a wound needs prompt dietitian input and a nutrition plan.",
         explanationAr: "ضعف التناول مع جرح يحتاج تدخل أخصائي التغذية وخطة سريعة."
@@ -1883,6 +2633,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "A patient with a burn",
           "A patient after hip surgery",
           "A patient with a leg ulcer"
+        ],
+        optionsAr: [
+          "مريض مصاب بفشل كلوي متقدم ولا يخضع للغسيل الكلوي",
+          "مريض مصاب بحروق",
+          "مريض بعد جراحة الورك",
+          "مريض مصاب بقرحة في الساق"
         ],
         correctIndex: 0,
         explanation: "Protein can raise urea in advanced kidney disease, so prescriber and dietitian must guide it.",
@@ -1898,6 +2654,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Water before every meal",
           "Only clear fluids"
         ],
+        optionsAr: [
+          "ثلاث وجبات كبيرة جداً",
+          "وجبات صغيرة متكررة وغنية بالعناصر الغذائية",
+          "ماء قبل كل وجبة",
+          "سوائل صافية فقط"
+        ],
         correctIndex: 1,
         explanation: "Small nutrient-dense portions are more tolerable and increase total intake.",
         explanationAr: "الحصص الصغيرة الغنية بالمغذيات أسهل تحملاً وتزيد التناول الكلي."
@@ -1911,6 +2673,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Potassium",
           "Zinc",
           "Magnesium alone"
+        ],
+        optionsAr: [
+          "اليود",
+          "البوتاسيوم",
+          "الزنك",
+          "المغنيسيوم وحده"
         ],
         correctIndex: 2,
         explanation: "Zinc is involved in cell growth and immune function.",
@@ -1926,6 +2694,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Only at night",
           "Between meals so they do not replace food"
         ],
+        optionsAr: [
+          "فوراً قبل الوجبات وبكمية كبيرة",
+          "أبداً",
+          "في الليل فقط",
+          "بين الوجبات حتى لا تحل محل الطعام"
+        ],
         correctIndex: 3,
         explanation: "Between meals adds energy and protein without suppressing appetite for meals.",
         explanationAr: "بين الوجبات تضيف طاقة وبروتيناً دون إضعاف الشهية للوجبات."
@@ -1939,6 +2713,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Peak flow",
           "Urine ketones only",
           "Pupil size"
+        ],
+        optionsAr: [
+          "سكر الدم",
+          "ذروة التدفق الزفيري",
+          "أجسام كيتونية في البول فقط",
+          "حجم بؤقة العين"
         ],
         correctIndex: 0,
         explanation: "Supplements contain carbohydrate that can raise glucose, so glucose monitoring is needed.",
@@ -1954,6 +2734,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Stop dressings",
           "Restrict fluids"
         ],
+        optionsAr: [
+          "زيادة البروتين أكثر فقط",
+          "إعادة تقييم تخفيف الضغط، والعدوى، ومستوى السكر في الدم إلى جانب التغذية",
+          "إيقاف الضمادات",
+          "تقييد السوائل"
+        ],
         correctIndex: 1,
         explanation: "Healing depends on pressure relief, infection control and glucose as well as nutrition.",
         explanationAr: "يعتمد الالتئام على تخفيف الضغط ومكافحة العدوى والسكر إضافة إلى التغذية."
@@ -1967,6 +2753,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Refused",
           "Day, meal, items and percentage eaten",
           "Fine"
+        ],
+        optionsAr: [
+          "أكل جيداً",
+          "رفض",
+          "اليوم، الوجبة، الأصناف والنسبة المئوية المتناولة",
+          "بخير"
         ],
         correctIndex: 2,
         explanation: "Specific, measurable details allow accurate calculation of intake.",
@@ -1993,6 +2785,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Vitamin K",
           "Vitamin E"
         ],
+        optionsAr: [
+          "حمض الفوليك",
+          "فيتامين ج",
+          "فيتامين ك",
+          "فيتامين هـ"
+        ],
         correctIndex: 0,
         explanation: "Folic acid before and in early pregnancy lowers neural tube defect risk.",
         explanationAr: "حمض الفوليك قبل الحمل وفي بدايته يقلل خطر عيوب الأنبوب العصبي."
@@ -2006,6 +2804,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Unpasteurised soft cheese",
           "Pasteurised yogurt",
           "Well-cooked lentils"
+        ],
+        optionsAr: [
+          "الدجاج المطبوخ",
+          "الجبن الطري غير المبستر",
+          "اللبن المبستر",
+          "العدس المطبوخ جيداً"
         ],
         correctIndex: 1,
         explanation: "It may carry Listeria, which can cause miscarriage or stillbirth.",
@@ -2021,6 +2825,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Fetal alcohol spectrum disorder",
           "Anaemia cure"
         ],
+        optionsAr: [
+          "إصلاح أنبوب العصبي",
+          "المشيمة الأكبر حجماً فقط",
+          "اضطرابات طيف الكحول الفطري",
+          "علاج فقر الدم"
+        ],
         correctIndex: 2,
         explanation: "No safe level of alcohol is known in pregnancy.",
         explanationAr: "لا يوجد مستوى آمن معروف للكحول في الحمل، فقد يسبب اضطراب طيف الكحول الجنيني."
@@ -2034,6 +2844,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "3 months",
           "12 months",
           "6 months"
+        ],
+        optionsAr: [
+          "شهر واحد",
+          "3 أشهر",
+          "12 شهراً",
+          "6 أشهر"
         ],
         correctIndex: 3,
         explanation: "Exclusive breastfeeding for the first six months, then complementary foods.",
@@ -2049,6 +2865,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Drink large amounts of coffee",
           "Eat large fatty meals"
         ],
+        optionsAr: [
+          "تناول وجبات خفيفة وجافة وصغيرة قبل النهوض من الفراش",
+          "تخطي وجبة الإفطار",
+          "شرب كميات كبيرة من القهوة",
+          "تناول وجبات كبيرة ودسمة"
+        ],
         correctIndex: 0,
         explanation: "Small dry snacks and frequent small meals often reduce nausea.",
         explanationAr: "الوجبات الجافة الصغيرة المتكررة غالباً تخفف الغثيان."
@@ -2062,6 +2884,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Swordfish",
           "Trout",
           "Cod"
+        ],
+        optionsAr: [
+          "السردين",
+          "سمك السوردفيش (سيف البحر)",
+          "التراوت",
+          "القد"
         ],
         correctIndex: 1,
         explanation: "Large predatory fish such as swordfish and shark accumulate mercury.",
@@ -2077,6 +2905,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Haemoglobin and ferritin",
           "Blood gas"
         ],
+        optionsAr: [
+          "أجسام كيتونية في البول",
+          "الأميليز في الدم",
+          "الهيموجلوبين والفيريتين",
+          "غازات الدم"
+        ],
         correctIndex: 2,
         explanation: "Iron deficiency anaemia is common in pregnancy and in vegetarian diets.",
         explanationAr: "فقر الدم بعوز الحديد شائع في الحمل وفي الحميات النباتية."
@@ -2090,6 +2924,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Complete avoidance is required for all",
           "Caffeine prevents anaemia",
           "Limit to about 200 mg per day"
+        ],
+        optionsAr: [
+          "الاستهلاك غير المحدود آمن",
+          "الاجتناب الكامل مطلوب للجميع",
+          "الكافيين يمنع فقر الدم",
+          "يُقيد بحوالي 200 ملغ يومياً"
         ],
         correctIndex: 3,
         explanation: "Intake above about 200 mg per day is linked to adverse outcomes.",
@@ -2105,6 +2945,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "It is safe in large amounts",
           "It improves infant sleep safely"
         ],
+        optionsAr: [
+          "اجتنبه لأنه يمر إلى حليب الثدي",
+          "يزيد من إنتاج الحليب",
+          "آمن بكميات كبيرة",
+          "يحسن نوم الرضيع بأمان"
+        ],
         correctIndex: 0,
         explanation: "Alcohol enters milk and can affect the infant.",
         explanationAr: "الكحول ينتقل إلى حليب الأم وقد يؤثر على الرضيع، فيُتجنب."
@@ -2118,6 +2964,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Hyperemesis gravidarum",
           "Gastro-oesophageal reflux",
           "Pre-eclampsia"
+        ],
+        optionsAr: [
+          "غثيان الصباح الطبيعي",
+          "القيء الحملي المفرط",
+          "ارتجاع المريء",
+          "تسمم الحمل"
         ],
         correctIndex: 1,
         explanation: "Persistent vomiting with weight loss and ketones indicates hyperemesis needing medical care.",
@@ -2133,6 +2985,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "I will cook meat thoroughly and avoid unpasteurised cheese",
           "I will stop dairy"
         ],
+        optionsAr: [
+          "سأتناول الطعام لشخصين مع حصص مضاعفة",
+          "سأتناول جرعات عالية من فيتامين أ",
+          "سأطهو اللحم جيداً وأتجنب الجبن غير المبستر",
+          "سأوقف منتجات الألبان"
+        ],
         correctIndex: 2,
         explanation: "Safe food handling and avoiding listeria sources are key; doubling intake is not needed.",
         explanationAr: "التعامل الآمن مع الطعام وتجنب مصادر الليستيريا أساس ولا حاجة لمضاعفة التناول."
@@ -2146,6 +3004,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Hypernatraemia",
           "Iodine overload",
           "Vitamin B12 deficiency in mother and infant"
+        ],
+        optionsAr: [
+          "زيادة فيتامين ج",
+          "فرط صوديوم الدم",
+          "فرط اليود",
+          "نقص فيتامين ب12 لدى الأم والرضيع"
         ],
         correctIndex: 3,
         explanation: "B12 is only in animal foods, and infant deficiency can cause neurological damage.",
@@ -2172,6 +3036,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "3 months",
           "12 months"
         ],
+        optionsAr: [
+          "1 شهر",
+          "6 أشهر",
+          "3 أشهر",
+          "12 شهراً"
+        ],
         correctIndex: 1,
         explanation: "Complementary foods start at six months alongside continued breastfeeding.",
         explanationAr: "تبدأ الأغذية التكميلية عند ستة أشهر مع استمرار الرضاعة."
@@ -2185,6 +3055,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Mashed banana",
           "Honey",
           "Fortified cereal"
+        ],
+        optionsAr: [
+          "مهروس العدس",
+          "الموز المهروس",
+          "العسل",
+          "الحبوب المدعمة"
         ],
         correctIndex: 2,
         explanation: "Honey can contain Clostridium botulinum spores that cause infant botulism.",
@@ -2200,6 +3076,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Every 12 hours",
           "8 to 12 times in 24 hours"
         ],
+        optionsAr: [
+          "مرة واحدة يومياً",
+          "مرتان يومياً",
+          "كل 12 ساعة",
+          "8 إلى 12 مرة خلال 24 ساعة"
+        ],
         correctIndex: 3,
         explanation: "Frequent on-demand feeding supports intake and milk supply.",
         explanationAr: "الإرضاع المتكرر عند الطلب يدعم التناول وإدرار الحليب."
@@ -2213,6 +3095,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Dimpled cheeks with clicking",
           "Pinched nipple on removal",
           "Baby only sucks the tip"
+        ],
+        optionsAr: [
+          "فم مفتوح على وسعه مع شفاه منفرجتان للخارج",
+          "خدان غائران مع صوت طقطقة",
+          "حلمة مضغوطة عند الإزالة",
+          "الرضيع يمص الطرف فقط"
         ],
         correctIndex: 0,
         explanation: "Wide mouth and flanged lips with the areola in the mouth reflect a deep latch.",
@@ -2228,6 +3116,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Give water",
           "Wait a week"
         ],
+        optionsAr: [
+          "طمأنة الأم",
+          "تقييم الرضاعة والوزن والتصعيد",
+          "إعطاء ماء",
+          "الانتظار لمدة أسبوع"
+        ],
         correctIndex: 1,
         explanation: "These are signs of inadequate intake and dehydration, needing urgent assessment.",
         explanationAr: "هذه علامات قلة التناول والجفاف وتحتاج تقييماً عاجلاً."
@@ -2241,6 +3135,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Warming the bottle slightly",
           "Adding too little water",
           "Washing hands first"
+        ],
+        optionsAr: [
+          "إضافة الكثير من الماء",
+          "تدفئة الرضاعة قليلاً",
+          "إضافة القليل جداً من الماء",
+          "غسل اليدين أولاً"
         ],
         correctIndex: 2,
         explanation: "Over-concentrated formula can cause hypernatraemia and kidney strain.",
@@ -2256,6 +3156,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Apply heat only and stop feeding",
           "Continue feeding or expressing, with analgesia and medical review"
         ],
+        optionsAr: [
+          "التوقف فوراً",
+          "الفطام فوراً",
+          "تطبيق الحرارة فقط والتوقف عن الرضاعة",
+          "مواصلة الرضاعة أو الشفط، مع مسكنات للألم ومراجعة طبية"
+        ],
         correctIndex: 3,
         explanation: "Continued milk removal helps resolve mastitis; the milk is safe for the infant.",
         explanationAr: "استمرار تفريغ الحليب يساعد في حل التهاب الثدي والحليب آمن للرضيع."
@@ -2269,6 +3175,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Salted crackers",
           "Whole peanuts",
           "Honey on toast"
+        ],
+        optionsAr: [
+          "لحم مهروس غني بالحديد أو حبوب مدعمة",
+          "بسكويت مالح",
+          "فول سوداني كامل",
+          "عسل على الخبز المحمص"
         ],
         correctIndex: 0,
         explanation: "Iron stores fall by six months, so iron-rich foods are prioritised.",
@@ -2284,6 +3196,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Face down",
           "Standing"
         ],
+        optionsAr: [
+          "مسطح على الظهر مع إسناد الرضاعة",
+          "شبه منتصب ومحمول في الذراعين",
+          "الوجه لأسفل",
+          "واقف"
+        ],
         correctIndex: 1,
         explanation: "Semi-upright feeding with a held bottle reduces aspiration and ear infections.",
         explanationAr: "الوضعية شبه المستقيمة مع الإمساك بالزجاجة تقلل الاستنشاق والتهاب الأذن."
@@ -2297,6 +3215,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Give honey",
           "Explain that waking is normal and exclusive milk is advised until 6 months unless the provider says otherwise",
           "Stop all milk"
+        ],
+        optionsAr: [
+          "بدء حبوب الأرز في الرضاعة",
+          "إعطاء العسل",
+          "توضيح أن الاستيقاظ أمر طبيعي ويُصح بالحصرية في الرضاعة حتى عمر 6 أشهر ما لم يوصِ مقدم الخدمة بغير ذلك",
+          "إيقاف جميع أنواع الحليب"
         ],
         correctIndex: 2,
         explanation: "Early solids do not reliably improve sleep and displace milk.",
@@ -2312,6 +3236,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Phototherapy at home without advice",
           "Urgent medical review for feeding and bilirubin"
         ],
+        optionsAr: [
+          "الانتظار حتى التحسن",
+          "إعطاء مكملات الماء فقط",
+          "العلاج الضوئي في المنزل دون استشارة",
+          "مراجعة طبية عاجلة للرضاعة والبيليروبين"
+        ],
         correctIndex: 3,
         explanation: "Excess weight loss and jaundice need prompt evaluation and a feeding plan.",
         explanationAr: "فقدان الوزن الزائد واليرقان يحتاجان تقييماً سريعاً وخطة رضاعة."
@@ -2325,6 +3255,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "I will save leftovers for the next feed",
           "I will add extra scoops for fuller feeds",
           "I will prop the bottle"
+        ],
+        optionsAr: [
+          "سأتخلص من أي حليب يتبقى بعد ساعة",
+          "سأحتفظ بالبواقي للرضعة القادمة",
+          "سأضيف مكاييل إضافية لرضعات أكثر إشباعاً",
+          "سأقوم بإسناد الرضاعة"
         ],
         correctIndex: 0,
         explanation: "Leftover formula supports bacterial growth and should be thrown away.",
@@ -2351,6 +3287,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Whole grapes",
           "Soft cooked carrots"
         ],
+        optionsAr: [
+          "البطاطس المهروسة",
+          "الزبادي",
+          "العنب الكامل",
+          "الجزر المسلوق الطري"
+        ],
         correctIndex: 2,
         explanation: "Whole grapes can block the airway and should be cut lengthwise.",
         explanationAr: "قد يسد العنب الكامل مجرى الهواء ويجب تقطيعه طولياً."
@@ -2364,6 +3306,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "20 minutes",
           "None",
           "At least 60 minutes"
+        ],
+        optionsAr: [
+          "10 دقائق",
+          "20 دقيقة",
+          "لا توجد",
+          "60 دقيقة على الأقل"
         ],
         correctIndex: 3,
         explanation: "WHO recommends at least 60 minutes of moderate to vigorous activity daily.",
@@ -2379,6 +3327,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Fruit squash",
           "Energy drinks"
         ],
+        optionsAr: [
+          "الماء",
+          "المشروبات الغازية",
+          "شراب الفواكه المركّز",
+          "مشروبات الطاقة"
+        ],
         correctIndex: 0,
         explanation: "Water supports hydration without sugar.",
         explanationAr: "الماء يدعم الترطيب دون سكر أو سعرات، فهو أفضل مشروب يومي."
@@ -2392,6 +3346,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "95th percentile",
           "25th percentile",
           "5th percentile"
+        ],
+        optionsAr: [
+          "النسبة المئوية 50",
+          "النسبة المئوية 95",
+          "النسبة المئوية 25",
+          "النسبة المئوية 5"
         ],
         correctIndex: 1,
         explanation: "Above the 95th percentile is the usual definition of obesity in children.",
@@ -2407,6 +3367,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Appetite varies; offer healthy options without pressure",
           "Stop snacks entirely"
         ],
+        optionsAr: [
+          "أغلقه على الإنجاز",
+          "امنح الحلويات كمكافآت",
+          "الشهية تختلف؛ قدم خيارات صحية دون ضغط",
+          "أوقف الوجبات الخفيفة تماماً"
+        ],
         correctIndex: 2,
         explanation: "Variable intake is normal; pressure creates negative associations with food.",
         explanationAr: "التناول المتقلب طبيعي والضغط يخلق ارتباطات سلبية بالطعام."
@@ -2420,6 +3386,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Reassure that this is normal",
           "Ignore the amenorrhoea",
           "Refer for assessment of an eating disorder"
+        ],
+        optionsAr: [
+          "التوصية بنظام غذائي أكثر صرامة",
+          "الطمأنة بأن هذا أمر طبيعي",
+          "تجاهل انقطاع الطمث",
+          "التحويل لتقييم اضطراب الأكل"
         ],
         correctIndex: 3,
         explanation: "These findings suggest anorexia nervosa and need multidisciplinary assessment.",
@@ -2435,6 +3407,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Public weighing at school",
           "Skipping breakfast"
         ],
+        optionsAr: [
+          "تغييرات أسرية في الوجبات والنشاط",
+          "تقييد صارم للسعرات الحرارية للطفل فقط",
+          "الوزن العلني في المدرسة",
+          "تخطي وجبة الإفطار"
+        ],
         correctIndex: 0,
         explanation: "Family-centred changes are most effective and avoid stigma.",
         explanationAr: "التغييرات المرتكزة على الأسرة أكثر فعالية وتتجنب الوصم."
@@ -2448,6 +3426,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Menstrual losses and growth",
           "High protein intake",
           "Low fluid intake"
+        ],
+        optionsAr: [
+          "فائض الكالسيوم",
+          "فقدان الدم أثناء الحيض والنمو",
+          "ارتفاع تناول البروتين",
+          "انخفاض تناول السوائل"
         ],
         correctIndex: 1,
         explanation: "Menstruation and rapid growth increase iron needs.",
@@ -2463,6 +3447,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "It should be limited because of sugar and dental risk",
           "It prevents obesity"
         ],
+        optionsAr: [
+          "يجب أن يحل محل الحليب",
+          "هو غير محدود",
+          "يجب الحد منه بسبب السكر وخطر تسوس الأسنان",
+          "يمنع السمنة"
+        ],
         correctIndex: 2,
         explanation: "Juice adds free sugar and can displace nutritious foods.",
         explanationAr: "يضيف العصير سكراً حراً وقد يزاحم الأغذية المغذية."
@@ -2476,6 +3466,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Ask the child to weigh daily publicly",
           "Ignore it",
           "Meet the family, set small shared goals, address bullying and refer if complications exist"
+        ],
+        optionsAr: [
+          "نشر مخطط نظام غذائي على مكتب الطفل",
+          "طلب وزن الطفل علناً بشكل يومي",
+          "تجاهل الأمر",
+          "مقابلة العائلة، وضع أهداف مشتركة صغيرة، معالجة التنمر والتحويل في حال وجود مضاعفات"
         ],
         correctIndex: 3,
         explanation: "Sensitive, family-centred care addresses psychosocial harm as well as nutrition.",
@@ -2491,6 +3487,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Too much protein",
           "Vitamin C overdose"
         ],
+        optionsAr: [
+          "انخفاض توفر الطاقة مما يؤثر على صحة العظام",
+          "فائض الكالسيوم",
+          "الكثير من البروتين",
+          "جرعة زائدة من فيتامين C"
+        ],
         correctIndex: 0,
         explanation: "Insufficient energy intake relative to expenditure impairs bone density.",
         explanationAr: "نقص الطاقة المتاحة مقارنة بالصرف يضعف كثافة العظام."
@@ -2504,6 +3506,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Iron deficiency from displacement of iron-rich foods",
           "Excess vitamin A",
           "Hyperkalaemia"
+        ],
+        optionsAr: [
+          "فرط فيتامين C",
+          "نقص الحديد بسبب إزاحة الأطعمة الغنية بالحديد",
+          "فائض فيتامين A",
+          "فرط بوتاسيوم الدم"
         ],
         correctIndex: 1,
         explanation: "Excess milk reduces appetite for iron-rich foods and interferes with iron absorption.",
@@ -2530,6 +3538,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Faster digestion",
           "Reduced thirst sensation"
         ],
+        optionsAr: [
+          "زيادة العطش",
+          "فرط اللعاب",
+          "هضم أسرع",
+          "انخفاض الإحساس بالعطش"
+        ],
         correctIndex: 3,
         explanation: "Blunted thirst makes dehydration more likely.",
         explanationAr: "ضعف الإحساس بالعطش يجعل الجفاف أكثر احتمالاً."
@@ -2543,6 +3557,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Vitamin C only",
           "Sodium",
           "Fibre only"
+        ],
+        optionsAr: [
+          "الكالسيوم مع فيتامين د",
+          "فيتامين ج فقط",
+          "الصوديوم",
+          "الألياف فقط"
         ],
         correctIndex: 0,
         explanation: "Calcium and vitamin D reduce osteoporosis and fracture risk.",
@@ -2558,6 +3578,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Stay exactly the same as adolescents",
           "Are unrelated to activity"
         ],
+        optionsAr: [
+          "تتضاعف",
+          "تنخفض",
+          "تبقى كما هي تماماً مثل المراهقين",
+          "ليس لها علاقة بالنشاط"
+        ],
         correctIndex: 1,
         explanation: "Lower muscle mass and activity reduce energy needs.",
         explanationAr: "قلة الكتلة العضلية والنشاط تقلل الحاجة للطاقة."
@@ -2571,6 +3597,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Rush the meal",
           "Offer finger foods",
           "Serve cold food only"
+        ],
+        optionsAr: [
+          "إزالة جميع الخيارات",
+          "الإجهاز على الوجبة بسرعة",
+          "تقديم الأطعمة التي تؤكل باليد",
+          "تقديم طعام بارد فقط"
         ],
         correctIndex: 2,
         explanation: "Finger foods allow self-feeding when utensils are difficult.",
@@ -2586,6 +3618,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Wait for 6 months",
           "Screen nutritional risk and report to the provider and dietitian"
         ],
+        optionsAr: [
+          "الثناء على فقدان الوزن",
+          "تقليل السوائل",
+          "الانتظار لمدة 6 أشهر",
+          "فحص الخطر الغذائي والإبلاغ للطبيب واختصاصي التغذية"
+        ],
         correctIndex: 3,
         explanation: "Unintentional weight loss is a red flag needing assessment of cause and risk.",
         explanationAr: "فقدان الوزن غير المقصود علامة إنذار تحتاج تقييم السبب والخطر."
@@ -2599,6 +3637,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Vitamin D",
           "Calcium alone",
           "Iron replaced by milk"
+        ],
+        optionsAr: [
+          "سمية الديجوكسين المسببة للغثيان",
+          "فيتامين د",
+          "الكالسيوم وحده",
+          "الحديد المستبدل بالحليب"
         ],
         correctIndex: 0,
         explanation: "Digoxin toxicity causes anorexia and nausea, so review medicines when intake falls.",
@@ -2614,6 +3658,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Remove protein",
           "Wait"
         ],
+        optionsAr: [
+          "تقليل الوجبات",
+          "ترتيب تقييم للأسنان وإعادة تركيبها مع تعديل قوام الطعام",
+          "إزالة البروتين",
+          "الانتظار"
+        ],
         correctIndex: 1,
         explanation: "Treating the cause plus a temporary texture change improves intake.",
         explanationAr: "علاج السبب مع تعديل مؤقت للقوام يحسن التناول."
@@ -2627,6 +3677,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "500 mL per day",
           "About 1.5 to 2 litres per day",
           "5 litres per day"
+        ],
+        optionsAr: [
+          "200 مل يومياً",
+          "500 مل يومياً",
+          "حوالي 1.5 إلى 2 لتر يومياً",
+          "5 لترات يومياً"
         ],
         correctIndex: 2,
         explanation: "Around 1.5 to 2 litres daily helps maintain hydration.",
@@ -2642,6 +3698,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Cut food in public without asking",
           "Sit at eye level and assist at the patient's pace"
         ],
+        optionsAr: [
+          "الإطعام بسرعة أثناء الوقوف",
+          "التحدث عن المريض مع الآخرين",
+          "تقطيع الطعام علناً دون طلب",
+          "الجلوس بمستوى العين والمساعدة حسب وتيرة المريض"
+        ],
         correctIndex: 3,
         explanation: "Respectful, unhurried help supports independence and intake.",
         explanationAr: "المساعدة المحترمة غير المستعجلة تدعم الاستقلالية والتناول."
@@ -2655,6 +3717,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Prescribe a diet only",
           "Assume it is normal ageing",
           "Discharge without follow-up"
+        ],
+        optionsAr: [
+          "فحص الاكتئاب سوء التغذية، وتقديم رفقة أثناء الوجبات والإحالة",
+          "وصف نظام غذائي فقط",
+          "اعتبار ذلك شيخوخة طبيعية",
+          "الخروج دون متابعة"
         ],
         correctIndex: 0,
         explanation: "Depression and isolation commonly reduce intake and need holistic assessment.",
@@ -2670,6 +3738,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Stop all fluids",
           "Ignore the kidney disease"
         ],
+        optionsAr: [
+          "زيادة البروتين على أي حال",
+          "الاستفسار من مقدم الرعاية واختصاصي التغذية قبل زيادة البروتين",
+          "إيقاف جميع السوائل",
+          "تجاهل مرض الكلى"
+        ],
         correctIndex: 1,
         explanation: "Protein goals must be reconciled with kidney function by the team.",
         explanationAr: "يجب أن يوفق الفريق أهداف البروتين مع وظيفة الكلى."
@@ -2683,6 +3757,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Warm skin",
           "Weak grip and slow walking with muscle loss",
           "Rapid weight gain"
+        ],
+        optionsAr: [
+          "زيادة الشهية",
+          "دفء الجلد",
+          "ضعف القبضة وبطء المشي مع فقدان العضلات",
+          "زيادة سريعة في الوزن"
         ],
         correctIndex: 2,
         explanation: "Reduced strength and gait speed with muscle loss are hallmark features.",
@@ -2709,6 +3789,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Rectal",
           "None"
         ],
+        optionsAr: [
+          "المعوي",
+          "الوريدي",
+          "المستقيمي",
+          "لا شيء"
+        ],
         correctIndex: 0,
         explanation: "Enteral feeding maintains gut integrity and reduces infection.",
         explanationAr: "التغذية المعوية تحافظ على سلامة الأمعاء وتقلل العدوى."
@@ -2722,6 +3808,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "24 to 48 hours",
           "14 days",
           "30 days"
+        ],
+        optionsAr: [
+          "7 أيام",
+          "من 24 إلى 48 ساعة",
+          "14 يوماً",
+          "30 يوماً"
         ],
         correctIndex: 1,
         explanation: "Early enteral nutrition is advised within 24 to 48 hours if stable.",
@@ -2737,6 +3829,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Reduce aspiration risk",
           "Lower temperature"
         ],
+        optionsAr: [
+          "زيادة الشهية",
+          "رفع الجلوكوز",
+          "تقليل خطر الشفط",
+          "خفض الحرارة"
+        ],
         correctIndex: 2,
         explanation: "Keeping the head up 30 to 45 degrees reduces aspiration.",
         explanationAr: "إبقاء الرأس مرفوعاً 30 إلى 45 درجة يقلل الاستنشاق."
@@ -2750,6 +3848,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Hypometabolism only",
           "Ketosis only",
           "Catabolism"
+        ],
+        optionsAr: [
+          "البناء",
+          "نقص الأيض فقط",
+          "الكيتوزية فقط",
+          "الهدم"
         ],
         correctIndex: 3,
         explanation: "Stress hormones drive muscle breakdown.",
@@ -2765,6 +3869,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Calcium only",
           "Glucose only"
         ],
+        optionsAr: [
+          "الفوسفات، البوتاسيوم والمغنيسيوم",
+          "الصوديوم فقط",
+          "الكالسيوم فقط",
+          "الجلوكوز فقط"
+        ],
         correctIndex: 0,
         explanation: "Intracellular shifts with insulin deplete these electrolytes.",
         explanationAr: "تحرك الشوارد داخل الخلايا مع الإنسولين يستنزفها."
@@ -2778,6 +3888,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Check and replace electrolytes and give thiamine",
           "Withhold all feeding for a week",
           "Stop monitoring"
+        ],
+        optionsAr: [
+          "إعطاء تغذية بالسرعة الكاملة فوراً",
+          "فحص واستبدال الكهارل وإعطاء الثيامين",
+          "حجب جميع التغذية لمدة أسبوع",
+          "إيقاف المراقبة"
         ],
         correctIndex: 1,
         explanation: "Electrolyte correction and thiamine reduce refeeding risk.",
@@ -2793,6 +3909,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Increases carbon dioxide production from carbohydrate",
           "Dilates the airways"
         ],
+        optionsAr: [
+          "يخفض الأيض",
+          "يقلل الشهية",
+          "يزيد من إنتاج ثاني أكسيد الكربون الناتج عن الكربوهيدرات",
+          "يوسّع مجرى الهواء"
+        ],
         correctIndex: 2,
         explanation: "Excess carbohydrate raises the respiratory quotient and CO2.",
         explanationAr: "الكربوهيدرات الزائدة ترفع حاصل التنفس وثاني أكسيد الكربون."
@@ -2806,6 +3928,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "250 to 300 mg/dL",
           "70 to 80 mg/dL",
           "140 to 180 mg/dL"
+        ],
+        optionsAr: [
+          "من 40 إلى 60 ملغ/ديسيلتر",
+          "من 250 إلى 300 ملغ/ديسيلتر",
+          "من 70 إلى 80 ملغ/ديسيلتر",
+          "من 140 إلى 180 ملغ/ديسيلتر"
         ],
         correctIndex: 3,
         explanation: "Moderate control reduces complications without excess hypoglycaemia.",
@@ -2821,6 +3949,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Fasting",
           "Fluid restriction"
         ],
+        optionsAr: [
+          "التحرك المبكر مع كمية كافية من البروتين",
+          "الراحة في السرير مع بروتين منخفض",
+          "الصيام",
+          "تقييد السوائل"
+        ],
         correctIndex: 0,
         explanation: "Activity plus protein rebuilds muscle.",
         explanationAr: "الحركة المبكرة مع بروتين كافٍ تعيد بناء العضلات وتحفظ الوظيفة."
@@ -2834,6 +3968,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Report; consider prokinetics or post-pyloric feeding and check position",
           "Flush with more feed",
           "Remove head elevation"
+        ],
+        optionsAr: [
+          "زيادة المعدل",
+          "الإبلاغ؛ التفكير في الأدوية المحفزة للحركة أو التغذية بعد البواب وفحص الوضع",
+          "الغسل بمزيد من التغذية",
+          "إزالة رفع الرأس"
         ],
         correctIndex: 1,
         explanation: "Intolerance needs medical review and strategies to reduce aspiration risk.",
@@ -2849,6 +3989,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Irregular heartbeat and weakness",
           "Normal temperature"
         ],
+        optionsAr: [
+          "جوع خفيف",
+          "وزن مستقر",
+          "عدم انتظام ضربات القلب والضعف",
+          "درجة حرارة طبيعية"
+        ],
         correctIndex: 2,
         explanation: "Arrhythmia and weakness may signal severe hypophosphataemia or hypokalaemia.",
         explanationAr: "اضطراب النظم والضعف قد يدلان على نقص حاد في الفوسفات أو البوتاسيوم."
@@ -2862,6 +4008,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Give thin fluids to test",
           "Start parenteral nutrition",
           "Swallowing screen before oral intake"
+        ],
+        optionsAr: [
+          "إعطاء نظام غذائي عادٍ فوراً",
+          "إعطاء سوائل خفيفة للاختبار",
+          "بدء التغذية الوريدية",
+          "فحص البلع قبل تناول الطعام عن طريق الفم"
         ],
         correctIndex: 3,
         explanation: "Post-extubation dysphagia is common, so screen before feeding orally.",
@@ -2888,6 +4040,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Fish",
           "Lentils"
         ],
+        optionsAr: [
+          "الدجاج المذبوح وفقاً للشريعة الإسلامية",
+          "لحم الخنزير",
+          "السمك",
+          "العدس"
+        ],
         correctIndex: 1,
         explanation: "Pork and alcohol are not permitted.",
         explanationAr: "لحم الخنزير والكحول غير مسموحين في الحمية الحلال."
@@ -2901,6 +4059,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Ask colleagues",
           "Ask the patient or family",
           "Offer standard food only"
+        ],
+        optionsAr: [
+          "افترض ذلك بناءً على اسمه",
+          "اسأل الزملاء",
+          "اسأل المريض أو الأسرة",
+          "قدّم الطعام القياسي فقط"
         ],
         correctIndex: 2,
         explanation: "Respectful questions avoid stereotyping.",
@@ -2916,6 +4080,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "For one hour",
           "From dawn to sunset"
         ],
+        optionsAr: [
+          "من غروب الشمس حتى الفجر",
+          "في عطلات نهاية الأسبوع فقط",
+          "لمدة ساعة واحدة",
+          "من الفجر حتى غروب الشمس"
+        ],
         correctIndex: 3,
         explanation: "The fast runs from dawn to sunset.",
         explanationAr: "الصيام يمتد من الفجر إلى غروب الشمس، ويُفطر عند المغرب."
@@ -2929,6 +4099,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Rice and bread",
           "Fruit and vegetables",
           "Water and tea"
+        ],
+        optionsAr: [
+          "اللحوم ومن منتجات الألبان",
+          "الأرز والخبز",
+          "الفواكه والخضروات",
+          "الماء والشاي"
         ],
         correctIndex: 0,
         explanation: "Meat and dairy are not combined.",
@@ -2944,6 +4120,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Give insulin as usual and say nothing",
           "Stop insulin"
         ],
+        optionsAr: [
+          "أخبره ألا يصوم",
+          "ناقش مع مقدم الرعاية الصحية لتخطيط الجرعات، واختبارات الجلوكوز، والسلامة",
+          "أعطِ الإنسولين كالمعتاد ولا تقل شيئاً",
+          "أوقِف الإنسولين"
+        ],
         correctIndex: 1,
         explanation: "Team planning keeps both the person's beliefs and safety respected.",
         explanationAr: "التخطيط مع الفريق يحفظ معتقدات الشخص وسلامته معاً."
@@ -2957,6 +4139,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Say it is fine",
           "Apologise, replace the meal and update the diet record",
           "Ignore it"
+        ],
+        optionsAr: [
+          "اطلب منه تناول الخضروات",
+          "قل إنه أمر جيد",
+          "اعتذر، استبدل الوجبة، وحدّث سجل النظام الغذائي",
+          "تجاهل الأمر"
         ],
         correctIndex: 2,
         explanation: "Respecting beliefs and correcting the record prevents repeat errors.",
@@ -2972,6 +4160,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Open and hide it in food",
           "Ask the pharmacist about an alternative formulation"
         ],
+        optionsAr: [
+          "أصر على تناول الكبسولة",
+          "تخطي الدواء بصمت",
+          "افتح الكبسولة وأخفها في الطعام",
+          "اسأل الصيدلي عن تركيبة بديلة"
+        ],
         correctIndex: 3,
         explanation: "Pharmacists can offer alternatives, keeping treatment and beliefs aligned.",
         explanationAr: "يمكن للصيدلي توفير بدائل تحفظ العلاج والمعتقد."
@@ -2985,6 +4179,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Refuse the food",
           "Allow anything",
           "Discard it silently"
+        ],
+        optionsAr: [
+          "راجعه مع أخصائي التغذية وقم بتكييف الوصفات معاً",
+          "ارفض الطعام",
+          "اسمَح بأي شيء",
+          "تخلص منه بصمت"
         ],
         correctIndex: 0,
         explanation: "Collaborative adaptation respects culture and keeps diet limits.",
@@ -3000,6 +4200,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Person-centred care",
           "Effective teaching"
         ],
+        optionsAr: [
+          "التواضع الثقافي",
+          "القولبة النمطية",
+          "الرعاية المتمركزة حول المريض",
+          "التعليم الفعال"
+        ],
         correctIndex: 1,
         explanation: "Assuming individuals fit a group pattern ignores personal differences.",
         explanationAr: "افتراض أن الأفراد يطابقون نمطاً جماعياً يتجاهل الفروق الشخصية."
@@ -3013,6 +4219,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "You are Muslim, right?",
           "Which foods are important to you, and are there any you avoid?",
           "Is food a problem?"
+        ],
+        optionsAr: [
+          "هل تتبع نظاماً غذائياً خاصاً؟",
+          "أنت مسلم، أليس كذلك؟",
+          "ما هي الأطعمة المهمة بالنسبة لك، وهل توجد أطعمة تتجنبها؟",
+          "هل يمثل الطعام مشكلة؟"
         ],
         correctIndex: 2,
         explanation: "Open questions invite the patient's own words without assumptions.",
@@ -3028,6 +4240,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Give nothing",
           "Treat the hypoglycaemia and advise that breaking the fast is permitted for health"
         ],
+        optionsAr: [
+          "شجعه على مواصلة الصيام",
+          "انتظر حتى غروب الشمس",
+          "لا تعطِ شيئاً",
+          "عالج نقص السكر في الدم وانصح بأن الإفطار مسموح للحفاظ على الصحة"
+        ],
         correctIndex: 3,
         explanation: "Safety first: hypoglycaemia needs immediate treatment and religious guidance generally permits breaking the fast.",
         explanationAr: "السلامة أولاً: نقص السكر يحتاج علاجاً فورياً والإرشاد الديني عموماً يجيز الإفطار للصحة."
@@ -3041,6 +4259,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Standard diet",
           "Patient picky",
           "Diet per ward routine"
+        ],
+        optionsAr: [
+          "نظام غذائي حلال، بدون جيلاتين الخنزير، العائلة ستحضر وجبة المساء، وتم إبلاغ أخصائي التغذية",
+          "نظام غذائي قياسي",
+          "المريض صعب الإرضاء في طعامه",
+          "النظام الغذائي حسب روتين القسم"
         ],
         correctIndex: 0,
         explanation: "Specific documented preferences enable consistent care.",
@@ -3067,6 +4291,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Upright at 90 degrees",
           "Side-lying"
         ],
+        optionsAr: [
+          "مستلقياً بشكل مسطح",
+          "منحنياً في الكرسي",
+          "مستقيماً بزاوية 90 درجة",
+          "مستلقياً على الجانب"
+        ],
         correctIndex: 2,
         explanation: "Upright positioning reduces aspiration.",
         explanationAr: "الجلوس المنتصب 90 درجة يقلل خطر الاستنشاق عند الأكل."
@@ -3080,6 +4310,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Cold hands",
           "Itchy skin",
           "Coughing during meals"
+        ],
+        optionsAr: [
+          "الجوع",
+          "برودة اليدين",
+          "حكة الجلد",
+          "السعال أثناء الوجبات"
         ],
         correctIndex: 3,
         explanation: "Cough or choke with eating is a classic sign.",
@@ -3095,6 +4331,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Visitors arrive",
           "He asks"
         ],
+        optionsAr: [
+          "اجتياز تقييم البلع",
+          "الصباح التالي",
+          "وصول الزوار",
+          "أن يطلب هو ذلك"
+        ],
         correctIndex: 0,
         explanation: "Oral intake before screening risks aspiration.",
         explanationAr: "التناول الفموي قبل نجاح فحص البلع يخاطر بالاستنشاق."
@@ -3108,6 +4350,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Reduce bacteria that cause aspiration pneumonia",
           "Lower blood pressure",
           "Warm the food"
+        ],
+        optionsAr: [
+          "زيادة الشهية",
+          "تقليل البكتيريا المسببة لالتهاب الرئوي الاستنشاقي",
+          "خفض ضغط الدم",
+          "تدفئة الطعام"
         ],
         correctIndex: 1,
         explanation: "Fewer oral bacteria means less harmful aspirate.",
@@ -3123,6 +4371,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Absence of coughing does not exclude aspiration",
           "It only occurs when lying down"
         ],
+        optionsAr: [
+          "يسبب دائماً سعالاً بصوت عالٍ",
+          "لا يمكن أن يحدث بعد السكتة الدماغية",
+          "غياب السعال لا يستبعد حدوث الاستنشاق",
+          "يحدث فقط عند الاستلقاء"
+        ],
         correctIndex: 2,
         explanation: "Impaired sensation means aspiration can occur without a cough.",
         explanationAr: "ضعف الإحساس يعني أن الاستنشاق قد يحدث دون سعال."
@@ -3136,6 +4390,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Give a thicker drink to test",
           "Continue feeding",
           "Stop oral intake and refer for swallowing assessment"
+        ],
+        optionsAr: [
+          "أعطِ المزيد من الماء",
+          "أعطِ مشروباً أكثر سمكاً للاختبار",
+          "استمر في الإطعام",
+          "أوقف تناول الأطعمة عن طريق الفم وأحله لتقييم البلع"
         ],
         correctIndex: 3,
         explanation: "A wet voice suggests material at the vocal cords and aspiration risk.",
@@ -3151,6 +4411,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Offer several items at once",
           "Leave the patient alone"
         ],
+        optionsAr: [
+          "قدم قضمات صغيرة وأعطِ وقتاً للبلع",
+          "استعجل المريض",
+          "قدم عدة عناصر في وقت واحد",
+          "اترك المريض بمفرده"
+        ],
         correctIndex: 0,
         explanation: "Slow, small, supervised bites lower aspiration risk.",
         explanationAr: "اللقيمات الصغيرة البطيئة تحت الإشراف تقلل خطر الاستنشاق."
@@ -3164,6 +4430,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Use the prescribed IDDSI level consistently for all fluids",
           "Use thin water for medicines",
           "Stop the recommendation"
+        ],
+        optionsAr: [
+          "اختر أي سُمك",
+          "استخدم مستوى IDDSI الموصوف باستمرار لجميع السوائل",
+          "استخدم ماءً خفيفاً للأدوية",
+          "أوقِف التوصية"
         ],
         correctIndex: 1,
         explanation: "Consistent texture matching the prescription is essential for safety.",
@@ -3179,6 +4451,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Fever, crackles and falling oxygen saturation",
           "Normal temperature and clear lungs"
         ],
+        optionsAr: [
+          "جوع خفيف",
+          "جفاف الشفاه فقط",
+          "الحمى، الخرير، وانخفاض تشبع الأكسجين",
+          "درجة حرارة طبيعية ورئتان صافيتان"
+        ],
         correctIndex: 2,
         explanation: "Infection signs after aspiration need urgent review.",
         explanationAr: "علامات العدوى بعد الاستنشاق تحتاج مراجعة عاجلة."
@@ -3192,6 +4470,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Wait",
           "Do a finger sweep",
           "Call for help and give back blows then abdominal thrusts"
+        ],
+        optionsAr: [
+          "أعطِ الماء",
+          "انتظر",
+          "قم بإجراء الكسح بالإصبع",
+          "اطلب المساعدة ونفذ ضربات الظهر ثم الضغطات البطنية"
         ],
         correctIndex: 3,
         explanation: "Severe airway obstruction needs immediate back blows and thrusts.",
@@ -3207,6 +4491,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Rush meals",
           "Leave food on the tray"
         ],
+        optionsAr: [
+          "أحله إلى علاج التخاطب، افحص الفم بعد الوجبات، وأشرف عليه مع أطعمة ذات قوام مكيّف",
+          "زيادة حجم الوجبة",
+          "استعجال الوجبات",
+          "اترك الطعام على الصينية"
+        ],
         correctIndex: 0,
         explanation: "Pocketing and post-meal cough need assessment and supervised, adapted feeding.",
         explanationAr: "التخزين في الخدين والسعال بعد الوجبات يحتاجان تقييماً وإطعاماً مشرفاً بقوام معدل."
@@ -3220,6 +4510,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Time, food type, signs, vital signs, action taken, notification and diet level",
           "Coughed once",
           "Fine afterwards"
+        ],
+        optionsAr: [
+          "اختنق المريض",
+          "الوقت، نوع الطعام، العلامات، العلامات الحيوية، الإجراء المتخذ، الإبلاغ، ومستوى النظام الغذائي",
+          "سعل مرة واحدة",
+          "بخير بعد ذلك"
         ],
         correctIndex: 1,
         explanation: "Complete, specific documentation supports follow-up and prevention.",
@@ -3246,6 +4542,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "There is gut ischaemia",
           "The gut works but oral intake is inadequate"
         ],
+        optionsAr: [
+          "الأمعاء مسدودة",
+          "المريض يعاني من علوص شللي (Ileus)",
+          "وجود نقص إروائي في الأمعاء (Ischaemia)",
+          "الجهاز الهضمي يعمل ولكن المدخول الفموي غير كافٍ"
+        ],
         correctIndex: 3,
         explanation: "A functioning gut should be used if oral intake is not enough.",
         explanationAr: "يجب استخدام الأمعاء العاملة إذا لم يكفِ التناول الفموي."
@@ -3259,6 +4561,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "PEG tube",
           "Jejunostomy",
           "Central line"
+        ],
+        optionsAr: [
+          "أنبوب أنفي معدي (Nasogastric tube)",
+          "أنبوب فغر المعدة الجلدّي بالمنظار (PEG tube)",
+          "أنبوب فغر الصائم (Jejunostomy)",
+          "قسطرة وريدية مركزية (Central line)"
         ],
         correctIndex: 0,
         explanation: "Nasogastric tubes are suitable up to about four to six weeks.",
@@ -3274,6 +4582,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Head and neck cancer",
           "Anorexia"
         ],
+        optionsAr: [
+          "سكتة دماغية مع عسر البلع",
+          "انسداد الأمعاء",
+          "سرطان الرأس والعنق",
+          "فقدان الشهية العصبي (Anorexia)"
+        ],
         correctIndex: 1,
         explanation: "Feeding into an obstructed bowel risks perforation and vomiting.",
         explanationAr: "التغذية في أمعاء مسدودة تخاطر بالانثقاب والقيء."
@@ -3287,6 +4601,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "To heat the feed",
           "To prevent wrong-route connections to IV lines",
           "To reduce costs"
+        ],
+        optionsAr: [
+          "لجعل التغذية أسرع",
+          "لتسخين الغذاء",
+          "لمنع التوصيلات الخاطئة بالأوردة (IV lines)",
+          "لتقليل التكاليف"
         ],
         correctIndex: 2,
         explanation: "Dedicated connectors prevent fatal tubing misconnections.",
@@ -3302,6 +4622,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Oral supplements",
           "Nasojejunal tube"
         ],
+        optionsAr: [
+          "أنبوب فمي معدي (Orogastric tube)",
+          "حقنة بلعة معدية (Gastric bolus syringe)",
+          "المكملات الغذائية الفموية",
+          "أنبوب أنفي صائمي (Nasojejunal tube)"
+        ],
         correctIndex: 3,
         explanation: "Post-pyloric feeding bypasses the stomach and lowers aspiration risk.",
         explanationAr: "التغذية بعد البواب تتجاوز المعدة وتقلل خطر الاستنشاق."
@@ -3315,6 +4641,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "A high-sugar formula",
           "Water only",
           "Clear juice"
+        ],
+        optionsAr: [
+          "تركيبة خاصة بمرضى السكري تحتوي على نسبة ألياف أعلى",
+          "تركيبة غنية بالسكر",
+          "ماء فقط",
+          "عصير صافٍ"
         ],
         correctIndex: 0,
         explanation: "Specialised formulas may moderate glucose responses.",
@@ -3330,6 +4662,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Cyclic feeding",
           "Pump with jejunal tube"
         ],
+        optionsAr: [
+          "التغذية المستمرة بمضخة",
+          "التغذية على شكل بلعات (Bolus feeding)",
+          "التغذية الدورية (Cyclic feeding)",
+          "مضخة مع أنبوب صائمي"
+        ],
         correctIndex: 1,
         explanation: "Bolus feeds into the small bowel cause dumping and diarrhoea.",
         explanationAr: "الدفعات في الأمعاء الدقيقة تسبب المتلازمة الإغراقية والإسهال."
@@ -3343,6 +4681,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "10 degrees",
           "30 degrees",
           "15 degrees"
+        ],
+        optionsAr: [
+          "0 درجة",
+          "10 درجات",
+          "30 درجة",
+          "15 درجة"
         ],
         correctIndex: 2,
         explanation: "At least 30 degrees reduces reflux and aspiration.",
@@ -3358,6 +4702,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Rectal feeding",
           "Gastrostomy such as PEG"
         ],
+        optionsAr: [
+          "إعادة إدخال الأنبوب الأنفي المعدي بشكل متكرر",
+          "الجرعات الفموية",
+          "التغذية عبر الشرج",
+          "فغر المعدة مثل PEG"
+        ],
         correctIndex: 3,
         explanation: "PEG offers a more comfortable and stable long-term route.",
         explanationAr: "توفر PEG طريقاً أكثر راحة وثباتاً للأمد الطويل."
@@ -3371,6 +4721,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Continue to infuse",
           "Add more formula to the same bag",
           "Warm it first"
+        ],
+        optionsAr: [
+          "تخلص منها واستخدم كيسًا جديدًا حسب السياسة",
+          "الاستمرار في التسريب",
+          "إضافة المزيد من التركيبة إلى نفس الكيس",
+          "تدفئتها أولاً"
         ],
         correctIndex: 0,
         explanation: "Prolonged hang time increases bacterial contamination risk.",
@@ -3386,6 +4742,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Double the rate",
           "Stop feeding"
         ],
+        optionsAr: [
+          "تجاهل الأمر",
+          "مراجعة الأسباب، والإبلاغ، وإشراك اختصاصي التغذية لتعديل الخطة",
+          "مضاعفة معدل التدفق",
+          "إيقاف التغذية"
+        ],
         correctIndex: 1,
         explanation: "Under-delivery needs causes addressed and a revised plan.",
         explanationAr: "نقص الإعطاء يحتاج مراجعة الأسباب وإبلاغاً وتعديل الخطة مع أخصائي التغذية."
@@ -3399,6 +4761,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Ask a colleague later",
           "Stop and trace the line from the patient to the source",
           "Use a luer adaptor"
+        ],
+        optionsAr: [
+          "التوصيل والمراقبة",
+          "سؤال الزميل لاحقًا",
+          "التوقف وتتبع الخط من المريض إلى المصدر",
+          "استخدام محول لور (Luer adaptor)"
         ],
         correctIndex: 2,
         explanation: "Tracing lines prevents fatal wrong-route administration.",
@@ -3425,6 +4793,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Ear to ear",
           "Nose to umbilicus only"
         ],
+        optionsAr: [
+          "من الأنف إلى شحمة الأذن إلى النتوء الرهابي",
+          "من الفم إلى السرة",
+          "من الأذن إلى الأذن",
+          "من الأنف إلى السرة فقط"
+        ],
         correctIndex: 0,
         explanation: "NEX measurement estimates the length to reach the stomach.",
         explanationAr: "قياس NEX يقدر الطول اللازم للوصول إلى المعدة."
@@ -3439,6 +4813,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Head down",
           "Prone"
         ],
+        optionsAr: [
+          "الاستلقاء الظهرى المسطح",
+          "وضع الجلوس القائم",
+          "الرأس للأفل",
+          "الوضع البطني"
+        ],
         correctIndex: 1,
         explanation: "Upright positioning protects the airway.",
         explanationAr: "الوضع المنتصب يحمي المجرى الهوائي أثناء الإدخال."
@@ -3451,6 +4831,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "7.0",
           "8.5",
           "5.5 or below",
+          "10"
+        ],
+        optionsAr: [
+          "7.0",
+          "8.5",
+          "5.5 أو أقل",
           "10"
         ],
         correctIndex: 2,
@@ -3467,6 +4853,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Checking external length",
           "Listening for air whoosh"
         ],
+        optionsAr: [
+          "اختبار الحموضة (pH) للسائل المسحوب",
+          "تصوير الصدر بالأشعة السينية حسب السياسة",
+          "التحقق من الطول الخارجي",
+          "الاستماع لصوت هواء الدفع (Air whoosh)"
+        ],
         correctIndex: 3,
         explanation: "Auscultation of insufflated air is unreliable.",
         explanationAr: "الإصغاء لهواء منفوخ غير موثوق لتأكيد موضع الأنبوب."
@@ -3480,6 +4872,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Continue advancing",
           "Push faster",
           "Instil water"
+        ],
+        optionsAr: [
+          "التوقف، وسحب الأنبوب، وتقييم مجرى الهواء",
+          "الاستمرار في التقديم للأمام",
+          "الدفع بشكل أسرع",
+          "حقن الماء"
         ],
         correctIndex: 0,
         explanation: "Respiratory distress suggests the tube may be in the airway.",
@@ -3495,6 +4893,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Flush with air to check",
           "Remove the pH paper"
         ],
+        optionsAr: [
+          "بدء التغذية على أي حال",
+          "اتباع السياسة، على سبيل المثال إعادة التمركز وإعادة الاختبار أو طلب أشعة سينية",
+          "الغسل بالهواء للتحقق",
+          "إزالة ورقة قياس الحموضة"
+        ],
         correctIndex: 1,
         explanation: "Feeding must not begin until position is confirmed.",
         explanationAr: "اتبع السياسة: أعد التموضع وأعد الاختبار أو اطلب صورة صدر قبل التغذية."
@@ -3508,6 +4912,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Give with all other drugs together",
           "Flush, give it separately, then flush again",
           "Crush all tablets together"
+        ],
+        optionsAr: [
+          "الخلط في كيس التغذية",
+          "الإعطاء مع جميع الأدوية الأخرى معا",
+          "الغسل، وإعطاؤه بشكل منفصل، ثم الغسل مرة أخرى",
+          "طحن جميع الأقراص معاً"
         ],
         correctIndex: 2,
         explanation: "Separate administration with flushes prevents blockage and interactions.",
@@ -3523,6 +4933,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Continue medicine",
           "Stop feeding and recheck placement"
         ],
+        optionsAr: [
+          "استخدام الأنبوب على أي حال",
+          "دفعه إلى الداخل",
+          "متابعة الدواء",
+          "إيقاف التغذية وإعادة التحقق من الموضع"
+        ],
         correctIndex: 3,
         explanation: "A change in marking suggests displacement.",
         explanationAr: "تغير العلامة على الأنبوب يوحي بانزياحه، فأوقف التغذية وأعد التحقق."
@@ -3536,6 +4952,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Guidewire insertion",
           "High-pressure flush",
           "Cola only"
+        ],
+        optionsAr: [
+          "غسل بالماء الدافئ مع دفع وسحب برفق",
+          "إدخال سلك موجه (Guidewire)",
+          "غسل عالي الضغط",
+          "كوكا كولا فقط"
         ],
         correctIndex: 0,
         explanation: "Guidewires can perforate; gentle warm water is first line.",
@@ -3551,6 +4973,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Push the tube back",
           "Give the feed faster"
         ],
+        optionsAr: [
+          "التغذية حسب التخطيط",
+          "إيقاف التغذية، وتقييم التنفس، وإعادة تأكيد الموضع أو إعادة إدخال الأنبوب",
+          "دفع الأنبوب للداخل",
+          "إعطاء التغذية بشكل أسرع"
+        ],
         correctIndex: 1,
         explanation: "Possible displacement needs reassessment before any feed.",
         explanationAr: "احتمال الانزياح يحتاج إعادة تقييم قبل أي تغذية."
@@ -3565,6 +4993,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Oxygen saturation falling with coughing and no confirmed gastric aspirate",
           "Minor mucus"
         ],
+        optionsAr: [
+          "انزعاج خفيف في الأنف",
+          "جفاف الشفاه",
+          "انخفاض تشبع الأكسجين مع السعال وعدم وجود سائل معدي مؤكد",
+          "مخاط خفيف"
+        ],
         correctIndex: 2,
         explanation: "These suggest a misplaced tube in the lung.",
         explanationAr: "هبوط التشبع مع سعال وعدم سحب محتوى معدي يوحي بأنبوب في الرئة."
@@ -3578,6 +5012,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Patient mood",
           "The name of the manufacturer only",
           "Tube type and size, external length, nostril, pH result and who checked"
+        ],
+        optionsAr: [
+          "الوقت فقط",
+          "مزاج المريض",
+          "اسم الشركة المصنعة فقط",
+          "نوع الأنبوب وحجمه، والطول الخارجي، والمنخر، ونتيجة الحموضة، والشخص الذي قام بالفحص"
         ],
         correctIndex: 3,
         explanation: "Complete records support safe use and future checks.",
@@ -3604,6 +5044,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Pressure endoscopic gauge",
           "Primary enteral guide"
         ],
+        optionsAr: [
+          "الأنبوب المعوي المعدي المحيطي",
+          "فغر المعدة التنظيري عن طريق الجلد",
+          "مقياس الضغط التنظيري",
+          "الدليل المعوي الأولي"
+        ],
         correctIndex: 1,
         explanation: "A PEG is inserted through the skin under endoscopic guidance.",
         explanationAr: "أنبوب PEG تُدخل عبر جدار البطن بإرشاد المنظار."
@@ -3617,6 +5063,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Clean dressing",
           "Spreading redness with pus",
           "Slight tan"
+        ],
+        optionsAr: [
+          "جلد جاف",
+          "ضماد نظيف",
+          "احمرار متسع مع صديد",
+          "لون سمراوي خفيف"
         ],
         correctIndex: 2,
         explanation: "Redness, swelling, heat and pus indicate infection.",
@@ -3632,6 +5084,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Lying on the left only",
           "Upright for 30 to 60 minutes"
         ],
+        optionsAr: [
+          "مستلقياً بشكل مسطح فوراً",
+          "الرأس إلى الأسفل",
+          "الاستلقاء على الجانب الأيسر فقط",
+          "في وضعية الجلوس لمدة تتراوح بين 30 إلى 60 دقيقة"
+        ],
         correctIndex: 3,
         explanation: "Upright posture reduces reflux and aspiration.",
         explanationAr: "البقاء جالساً 30 إلى 60 دقيقة بعد التغذية يقلل الارتجاع والاستنشاق."
@@ -3645,6 +5103,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Pull firmly",
           "Flush with air",
           "Leave open"
+        ],
+        optionsAr: [
+          "غلق الأنبوب بمشبك",
+          "السحب بقوة",
+          "الغسل بالهواء",
+          "الترك مفتوحاً"
         ],
         correctIndex: 0,
         explanation: "Clamping prevents leakage and air entry.",
@@ -3660,6 +5124,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Tape the site shut",
           "Push in any tube"
         ],
+        optionsAr: [
+          "الانتظار حتى الصباح",
+          "تغطية الموقع والطلب العاجل للمساعدة لإعادة إدخاله",
+          "إغلاق الموقع بشريط لاصق",
+          "دفع أي أنبوب للداخل"
+        ],
         correctIndex: 1,
         explanation: "A mature tract can close within hours, needing prompt replacement per protocol.",
         explanationAr: "قد ينغلق المسار الناضج خلال ساعات ويحتاج استبدالاً عاجلاً حسب البروتوكول."
@@ -3673,6 +5143,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Feed by mouth",
           "Emergency medical or surgical review; do not reinsert",
           "Observe for a day"
+        ],
+        optionsAr: [
+          "إعادة إدخاله فوراً",
+          "الإطعام عن طريق الفم",
+          "تقييم طبى أو جراحي طارئ؛ لا تقم بإعادة الإدخال",
+          "الملاحظة لمدة يوم واحد"
         ],
         correctIndex: 2,
         explanation: "Immature tracts can cause peritoneal leakage if blindly reinserted.",
@@ -3688,6 +5164,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Leave wet dressings on",
           "Avoid tight dressings that compress the skin"
         ],
+        optionsAr: [
+          "الحشو بإحكام بالشاش",
+          "وضع الشريط اللاصق بإحكام",
+          "إبقاء الضمادات المبتلة",
+          "تجنب الضمادات الضيقة التي تضغط على الجلد"
+        ],
         correctIndex: 3,
         explanation: "Pressure can cause skin breakdown and buried bumper complications.",
         explanationAr: "الضمادات الضاغطة قد تسبب تآكل الجلد ومضاعفات المصد المسحوق."
@@ -3701,6 +5183,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "It is fine",
           "Mix with formula",
           "Never flush"
+        ],
+        optionsAr: [
+          "التحقق من الصيدلي؛ إعطاء كل دواء بشكل منفصل مع عمليات الغسل",
+          "الأمر لا بأس به",
+          "الخلط مع التركيبة الغذائية",
+          "عدم الغسل أبداً"
         ],
         correctIndex: 0,
         explanation: "Some drugs must not be crushed and mixing risks blockage and interactions.",
@@ -3716,6 +5204,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "In 2 minutes",
           "Under pressure"
         ],
+        optionsAr: [
+          "بسرعة قدر الإمكان",
+          "ببطء على مدى 15 إلى 20 دقيقة",
+          "خلال دقيقتين",
+          "تحت ضغط"
+        ],
         correctIndex: 1,
         explanation: "Slow delivery prevents nausea and aspiration.",
         explanationAr: "الإعطاء البطيء على 15 إلى 20 دقيقة يمنع الغثيان والاستنشاق."
@@ -3729,6 +5223,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Tighten the bumper",
           "Clean, protect the skin, check tube position and report",
           "Cover with plastic"
+        ],
+        optionsAr: [
+          "زيادة حجم الوجبة الغذائية",
+          "شد الصدادة",
+          "التنظيف، حماية الجلد، التحقق من وضع الأنبوب والإبلاغ",
+          "التغطية بالبلاستيك"
         ],
         correctIndex: 2,
         explanation: "Address the cause and protect the skin, with medical review.",
@@ -3744,6 +5244,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Stop home feeding",
           "Explain the aspiration risk and offer support and a practical routine"
         ],
+        optionsAr: [
+          "لوم مقدم الرعاية",
+          "القول بأنه لا يحدث أي فرق",
+          "إيقاف التغذية المنزلية",
+          "شرح خطر الشفط وتقديم الدعم وروتين عملي"
+        ],
         correctIndex: 3,
         explanation: "Supportive teaching and practical solutions improve safe practice.",
         explanationAr: "التثقيف الداعم والحلول العملية تحسن الممارسة الآمنة."
@@ -3757,6 +5263,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Mild crust at the edge",
           "Clean dry skin",
           "Slight pink margin"
+        ],
+        optionsAr: [
+          "حمى مع بطن صلب ومضض",
+          "قشرة خفيفة عند الحافة",
+          "جلد جاف ونظيف",
+          "هامش وردي خفيف"
         ],
         correctIndex: 0,
         explanation: "These suggest peritonitis, a serious complication.",
@@ -3783,6 +5295,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Aspiration",
           "Nasal crusting"
         ],
+        optionsAr: [
+          "انتفاخ خفيف",
+          "جفاف الفم",
+          "الشفط",
+          "تقشر الأنف"
+        ],
         correctIndex: 2,
         explanation: "Aspiration can cause pneumonia and death.",
         explanationAr: "الاستنشاق قد يسبب التهاباً رئوياً وانسداد مجرى هوائي والوفاة."
@@ -3796,6 +5314,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Increasing the rate",
           "Sedating",
           "Head of bed 30 to 45 degrees"
+        ],
+        optionsAr: [
+          "الاستلقاء بوضع مسطح",
+          "زيادة السرعة",
+          "التخدير",
+          "رأس السرير بزاوية 30 إلى 45 درجة"
         ],
         correctIndex: 3,
         explanation: "Elevation reduces reflux.",
@@ -3811,6 +5335,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Fibre",
           "Upright position"
         ],
+        optionsAr: [
+          "الأدوية السائلة التي تحتوي على السوربيتول",
+          "السوائل الكافية",
+          "الألياف",
+          "الوضع المستقيم"
+        ],
         correctIndex: 0,
         explanation: "Sorbitol is an osmotic laxative in many liquid medicines.",
         explanationAr: "السوربيتول مليّن أسموزي في كثير من الأدوية السائلة."
@@ -3824,6 +5354,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Blockage",
           "Fever",
           "Bruising"
+        ],
+        optionsAr: [
+          "الجوع",
+          "الانسداد",
+          "الحمى",
+          "الكدمات"
         ],
         correctIndex: 1,
         explanation: "Water flushes clear residue.",
@@ -3839,6 +5375,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Report, review causes and send a stool sample if indicated, with infection control",
           "Give antidiarrhoeals without advice"
         ],
+        optionsAr: [
+          "إيقاف جميع السوائل",
+          "مضاعفة كمية الوجبة",
+          "الإبلاغ، مراجعة الأسباب وإرسال عينة براز إذا لزم الأمر، مع تطبيق مكافحة العدوى",
+          "إعطاء مضادات الإسهال دون استشارة"
+        ],
         correctIndex: 2,
         explanation: "Antibiotic-related diarrhoea may be C. difficile, needing testing and isolation.",
         explanationAr: "الإسهال المرتبط بالمضادات قد يكون مطثية عسيرة ويحتاج فحصاً وعزلاً."
@@ -3852,6 +5394,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Continue and observe",
           "Give a flush",
           "Stop the feed and sit the patient upright, suction if needed"
+        ],
+        optionsAr: [
+          "زيادة الأكسجين فقط",
+          "الاستمرار والملاحظة",
+          "إعطاء غسول",
+          "إيقاف التغذية وإجلاس المريض في وضع مستقيم، والشفط إذا لزم الأمر"
         ],
         correctIndex: 3,
         explanation: "Stop the source and protect the airway.",
@@ -3867,6 +5415,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Stable weight",
           "Comfortable abdomen"
         ],
+        optionsAr: [
+          "القيء مع انتفاخ البطن",
+          "براز طبيعي",
+          "وزن مستقر",
+          "بطن مريح"
+        ],
         correctIndex: 0,
         explanation: "Vomiting and distension need review and possible adjustment.",
         explanationAr: "القيء والانتفاخ يحتاجان مراجعة وتعديلاً محتملاً."
@@ -3880,6 +5434,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Glucose monitoring and provider-directed treatment",
           "Raising the rate",
           "Ignoring"
+        ],
+        optionsAr: [
+          "إيقاف جميع السوائل",
+          "مراقبة الجلوكوز والعلاج الموجه من قبل الممارس الصحي",
+          "رفع السرعة",
+          "التجاهل"
         ],
         correctIndex: 1,
         explanation: "Monitoring and treatment prevent complications.",
@@ -3895,6 +5455,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Follow local policy; routine checking is not universally required",
           "It is never useful"
         ],
+        optionsAr: [
+          "يجب فحصه كل ساعة لدى جميع المرضى",
+          "يؤكد وضع الأنبوب",
+          "اتبع السياسة المحلية؛ الفحص الروتيني ليس مطلوباً عالمياً",
+          "ليست مفيدة أبداً"
+        ],
         correctIndex: 2,
         explanation: "Practice has moved away from routine checks, but policy applies.",
         explanationAr: "تغيرت الممارسة بعيداً عن الفحص الروتيني لكن السياسة المحلية تنطبق."
@@ -3908,6 +5474,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Remove the patient from feeding forever",
           "Pump air",
           "Use warm water first and follow policy; never force a guidewire"
+        ],
+        optionsAr: [
+          "استخدام السلك فوراً",
+          "إبعاد المريض عن التغذية نهائياً",
+          "ضخ الهواء",
+          "استخدام الماء الدافئ أولاً واتباع السياسة؛ لا تجبر سلك التوجيه أبداً"
         ],
         correctIndex: 3,
         explanation: "Guidewires risk perforation; use safe flush techniques and replace if needed.",
@@ -3923,6 +5495,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Give laxatives only",
           "Reposition flat"
         ],
+        optionsAr: [
+          "إيقاف التغذية والإبلاغ بشكل عاجل",
+          "زيادة السرعة",
+          "إعطاء ملينات فقط",
+          "إعادة الإرجاع في وضع مسطح"
+        ],
         correctIndex: 0,
         explanation: "Possible ileus or obstruction needs stopping the feed and medical review.",
         explanationAr: "احتمال شلل أو انسداد الأمعاء يتطلب إيقاف التغذية ومراجعة طبية."
@@ -3936,6 +5514,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Volume delivered, tolerance, stool, weight and flushes",
           "OK",
           "No problems"
+        ],
+        optionsAr: [
+          "تمت التغذية",
+          "الحجم المقدم، القدرة على التحمل، البراز، الوزن والغسول",
+          "حسن",
+          "لا توجد مشكلات"
         ],
         correctIndex: 1,
         explanation: "Specific measurable records allow adjustment and dietitian review.",
@@ -3962,6 +5546,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "On the skin",
           "Directly into a vein"
         ],
+        optionsAr: [
+          "في المعدة",
+          "تحت اللسان",
+          "على الجلد",
+          "مباشرة في الوريد"
+        ],
         correctIndex: 3,
         explanation: "PN bypasses the digestive tract.",
         explanationAr: "التغذية الوريدية تتجاوز الجهاز الهضمي وتُعطى مباشرة في وريد كبير."
@@ -3975,6 +5565,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Mild dysphagia",
           "Dry mouth",
           "Common cold"
+        ],
+        optionsAr: [
+          "متلازمة الأمعاء القصيرة",
+          "عسر البلع الخفيف",
+          "جفاف الفم",
+          "الزكام الشائع"
         ],
         correctIndex: 0,
         explanation: "Severe intestinal failure prevents adequate absorption.",
@@ -3990,6 +5586,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "It is cheaper",
           "It is painless"
         ],
+        optionsAr: [
+          "أسرع",
+          "المحاليل عالية التوتر وتهيّج الأوردة المحيطية",
+          "أرخص",
+          "غير مؤلم"
+        ],
         correctIndex: 1,
         explanation: "High osmolarity damages small veins.",
         explanationAr: "المحاليل عالية الأسمولية تتلف الأوردة الطرفية فتحتاج خطاً مركزياً."
@@ -4003,6 +5605,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Rectal",
           "Enteral",
           "Topical"
+        ],
+        optionsAr: [
+          "الوريدي (التغذية الوريدية)",
+          "الشرجي",
+          "المعوي",
+          "الموضعي"
         ],
         correctIndex: 2,
         explanation: "Enteral feeding is safer and maintains gut function.",
@@ -4018,6 +5626,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Provides vitamin C",
           "Supplies essential fatty acids and energy"
         ],
+        optionsAr: [
+          "يستبدل الكهارل (الإلكتروليتات)",
+          "يخفض الجلوكوز مباشرة",
+          "يوفر فيتامين C",
+          "يزود بالأحماض الدهنية الأساسية والطاقة"
+        ],
         correctIndex: 3,
         explanation: "Lipid emulsions provide essential fatty acids and concentrated energy.",
         explanationAr: "تزود مستحلبات الدهون بالأحماض الدهنية الأساسية وطاقة مركزة."
@@ -4031,6 +5645,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Shake and run it",
           "Run it slowly",
           "Filter it manually"
+        ],
+        optionsAr: [
+          "لا تستخدمها وقم بالإبلاغ",
+          "رجها وشغلها",
+          "شغلها ببطء",
+          "قم بفلترتها يدوياً"
         ],
         correctIndex: 0,
         explanation: "Separation or cracking suggests instability and is unsafe.",
@@ -4046,6 +5666,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Any available lumen for medicines",
           "A peripheral line for TPN long term"
         ],
+        optionsAr: [
+          "منفذ مشترك مع مشتقات الدم",
+          "منفذ مخصص",
+          "أي منفذ متاح للأدوية",
+          "خط محيطي للتغذية الوريدية الكلية طويلة الأمد"
+        ],
         correctIndex: 1,
         explanation: "Dedicated lumens reduce contamination and incompatibility risks.",
         explanationAr: "القنوات المخصصة تقلل خطر التلوث وعدم التوافق."
@@ -4059,6 +5685,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Hearing tests",
           "Glucose, electrolytes and fluid balance",
           "Skin tone only"
+        ],
+        optionsAr: [
+          "معدل التدفق الذروي فقط",
+          "اختبارات السمع",
+          "الجلوكوز، والكهارل، وتوازن السوائل",
+          "لون الجلد فقط"
         ],
         correctIndex: 2,
         explanation: "PN causes shifts in glucose and electrolytes.",
@@ -4074,6 +5706,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "By flushing with saline rapidly",
           "Gradually, with glucose monitoring"
         ],
+        optionsAr: [
+          "بشكل مفاجئ دائماً",
+          "عن طريق غلق الخط",
+          "عن طريق الغسل السريع بمحلول ملحي",
+          "تدريجياً، مع مراقبة الجلوكوز"
+        ],
         correctIndex: 3,
         explanation: "Abrupt cessation can cause rebound hypoglycaemia.",
         explanationAr: "الإيقاف المفاجئ قد يسبب نقص سكر ارتدادي، فيُخفض تدريجياً مع قياس السكر."
@@ -4087,6 +5725,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Hyperglycaemia only",
           "Refeeding only",
           "Dehydration only"
+        ],
+        optionsAr: [
+          "عدوى مجرى الدم المرتبطة بالقسطرة",
+          "فرط سكر الدم فقط",
+          "متلازمة إعادة التغذية فقط",
+          "الجفاف فقط"
         ],
         correctIndex: 0,
         explanation: "PN lines are a major source of bloodstream infection.",
@@ -4102,6 +5746,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "PN is for mild nausea",
           "PN should replace oral diet for all"
         ],
+        optionsAr: [
+          "التغذية الوريدية أفضل دائماً",
+          "تُستخدم التغذية الوريدية فقط إذا كانت التغذية المعوية مستحيلة أو غير كافية",
+          "التغذية الوريدية مخصصة الغثيان الخفيف",
+          "يجب أن تحل التغذية الوريدية محل النظام الغذائي الفموي للجميع"
+        ],
         correctIndex: 1,
         explanation: "PN has higher risks and costs, so it is a last-line option.",
         explanationAr: "للتغذية الوريدية مخاطر وتكلفة أعلى فهي خيار أخير."
@@ -4115,6 +5765,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Give only dextrose",
           "Correct electrolytes and give thiamine, then start slowly",
           "Skip bloods"
+        ],
+        optionsAr: [
+          "البدء بالمعدل الكامل",
+          "إعطاء سكر الدكستروز فقط",
+          "تصحيح الكهارل وإعطاء الثيامين، ثم البدء ببطء",
+          "تخطي التحاليل الدموية"
         ],
         correctIndex: 2,
         explanation: "Replacement and gradual introduction prevent life-threatening shifts.",
@@ -4141,6 +5797,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Dry mouth",
           "Bruising"
         ],
+        optionsAr: [
+          "عدوى مجرى الدم",
+          "الإمساك الخفيف",
+          "جفاف الفم",
+          "الكدمات"
+        ],
         correctIndex: 0,
         explanation: "Central lines carrying PN are prone to bloodstream infection.",
         explanationAr: "الخطوط المركزية الحاملة للتغذية معرضة لعدوى الدم."
@@ -4154,6 +5816,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Chlorhexidine in alcohol",
           "Saline",
           "Tap water"
+        ],
+        optionsAr: [
+          "ماء عادٍ",
+          "كلورهيكسيدين في كحول",
+          "محلول ملحي",
+          "ماء الصنبور"
         ],
         correctIndex: 1,
         explanation: "Chlorhexidine in alcohol is recommended for hub disinfection.",
@@ -4169,6 +5837,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Every 4 to 6 hours",
           "Never"
         ],
+        optionsAr: [
+          "مرة أسبوعياً",
+          "مرة شهرياً",
+          "كل 4 إلى 6 ساعات",
+          "أبداً"
+        ],
         correctIndex: 2,
         explanation: "Frequent monitoring detects hyperglycaemia early.",
         explanationAr: "قياس السكر كل 4 إلى 6 ساعات يكشف فرط السكر مبكراً."
@@ -4182,6 +5856,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "If diluted",
           "If antibiotics",
           "Never"
+        ],
+        optionsAr: [
+          "دائماً",
+          "إذا تم تخفيفها",
+          "في حال كانت مضادات حيوية",
+          "أبداً"
         ],
         correctIndex: 3,
         explanation: "Adding drugs risks incompatibility and contamination.",
@@ -4197,6 +5877,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Hypernatraemia",
           "Hypercalcaemia"
         ],
+        optionsAr: [
+          "هبوط سكر الدم الارتدادي",
+          "فرط سكر الدم",
+          "فرط صوديوم الدم",
+          "فرط كالسيوم الدم"
+        ],
         correctIndex: 0,
         explanation: "Insulin levels remain high after the glucose load stops.",
         explanationAr: "تبقى مستويات الإنسولين عالية بعد توقف حمل الجلوكوز."
@@ -4210,6 +5896,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Air embolism",
           "Dehydration",
           "Anxiety only"
+        ],
+        optionsAr: [
+          "فرط سكر الدم",
+          "انصمام هوائي",
+          "الجفاف",
+          "القلق فقط"
         ],
         correctIndex: 1,
         explanation: "Disconnection of central lines allows air entry and embolism.",
@@ -4225,6 +5917,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Clamp the line, position the patient left side head down and call for help",
           "Continue the infusion"
         ],
+        optionsAr: [
+          "قم بإزالة الخط",
+          "أعطِ سوائل عن طريق الفم",
+          "قم بغلق الخط، وضع المريض على الجانب الأيسر مع خفض الرأس واطلب المساعدة",
+          "استمر في التسريب"
+        ],
         correctIndex: 2,
         explanation: "Left lateral head-down positioning keeps air in the right atrium; call emergency help.",
         explanationAr: "وضع الجانب الأيسر مع الرأس لأسفل يبقي الهواء في الأذين الأيمن واطلب النجدة."
@@ -4238,6 +5936,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Dry mucosa",
           "Low blood pressure",
           "Rapid weight gain with oedema and crackles"
+        ],
+        optionsAr: [
+          "فقدان الوزن",
+          "جفاف الأغشية المخاطية",
+          "انخفاض ضغط الدم",
+          "زيادة سريعة في الوزن مع وذمة وخرخرة في الصدر"
         ],
         correctIndex: 3,
         explanation: "Excess volume causes oedema and pulmonary congestion.",
@@ -4253,6 +5957,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Never",
           "Once a month"
         ],
+        optionsAr: [
+          "حوالي كل 7 أيام أو عندما تتسخ",
+          "كل ساعة",
+          "أبداً",
+          "مرة شهرياً"
+        ],
         correctIndex: 0,
         explanation: "Routine changes with clean technique prevent infection.",
         explanationAr: "تغيير مجموعة الإعطاء كل 7 أيام أو عند التلوث يمنع العدوى."
@@ -4266,6 +5976,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Do not use the PN lumen; use another lumen or venepuncture",
           "Flush with air",
           "Use a different syringe"
+        ],
+        optionsAr: [
+          "افعل ذلك بسرعة",
+          "لا تستخدم منفذ التغذية الوريدية؛ استخدم منفذاً آخر أو قم بسحب دم وريدي",
+          "قم بغسله بالهواء",
+          "استخدم حقنة مختلفة"
         ],
         correctIndex: 1,
         explanation: "Accessing the PN line raises infection and occlusion risk.",
@@ -4281,6 +5997,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Parenteral nutrition-associated liver disease or gallstones",
           "Peptic ulcer"
         ],
+        optionsAr: [
+          "الجفاف",
+          "نقص سكر الدم",
+          "مرض الكبد المرتبط بالتغذية الوريدية أو حصوات المرارة",
+          "قرحة هضمية"
+        ],
         correctIndex: 2,
         explanation: "Long-term PN is associated with cholestasis and gallstones.",
         explanationAr: "ترتبط التغذية الوريدية الطويلة بالركود الصفراوي والحصى."
@@ -4294,6 +6016,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Use any tap water",
           "Skip pump alarms",
           "Strict aseptic technique and when to call for fever or line problems"
+        ],
+        optionsAr: [
+          "غسل اليدين بعد الانتهاء فقط",
+          "استخدام أي ماء من الصنبور",
+          "تخطي إنذارات المضخة",
+          "تقنية تعقيم صارمة ومتى يجب طلب المساعدة عند الحمى أو مشاكل الخط"
         ],
         correctIndex: 3,
         explanation: "Prevention of line infection and early reporting protect against sepsis.",
@@ -4320,6 +6048,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "90%",
           "30%"
         ],
+        optionsAr: [
+          "10%",
+          "حوالي 60%",
+          "90%",
+          "30%"
+        ],
         correctIndex: 1,
         explanation: "Total body water is about 60% in adults.",
         explanationAr: "الماء الكلي نحو 60% من وزن الجسم عند البالغين."
@@ -4333,6 +6067,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "IV saline",
           "Vomit",
           "Tube feed"
+        ],
+        optionsAr: [
+          "الماء الفموي",
+          "المحلول الوريدي الملحي",
+          "القيء",
+          "التغذية الأنبوبية"
         ],
         correctIndex: 2,
         explanation: "Vomit and urine are measured outputs.",
@@ -4348,6 +6088,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Appetite",
           "Body weight"
         ],
+        optionsAr: [
+          "النبض فقط",
+          "لون الجلد",
+          "الشهية",
+          "وزن الجسم"
+        ],
         correctIndex: 3,
         explanation: "1 kg is roughly 1 litre of fluid.",
         explanationAr: "كل 1 كغ من الوزن يعادل تقريباً 1 لتر من السوائل."
@@ -4361,6 +6107,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "5 mL/hour",
           "100 mL/hour",
           "10 mL/kg/hour"
+        ],
+        optionsAr: [
+          "0.5 مل/كغم/ساعة",
+          "5 مل/ساعة",
+          "100 مل/ساعة",
+          "10 مل/كغم/ساعة"
         ],
         correctIndex: 0,
         explanation: "Below 0.5 mL/kg/hour suggests inadequate renal perfusion.",
@@ -4376,6 +6128,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "0 mL",
           "+1900 mL"
         ],
+        optionsAr: [
+          "-700 مل",
+          "+700 مل",
+          "0 مل",
+          "+1900 مل"
+        ],
         correctIndex: 1,
         explanation: "Intake 1900 minus output 1200 equals +700 mL.",
         explanationAr: "المدخول 1900 ناقص المخرج 1200 يساوي رصيداً موجباً 700 مل."
@@ -4389,6 +6147,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "After meals",
           "Same time, scale and clothing",
           "With shoes"
+        ],
+        optionsAr: [
+          "موازين مختلفة",
+          "بعد الوجبات",
+          "نفس الوقت والميزان والملابس",
+          "مع الأحذية"
         ],
         correctIndex: 2,
         explanation: "Consistency isolates true fluid change.",
@@ -4404,6 +6168,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Hypoglycaemia",
           "Fluid retention"
         ],
+        optionsAr: [
+          "الجفاف",
+          "فقدان الوزن",
+          "نقص سكر الدم",
+          "احتباس السوائل"
+        ],
         correctIndex: 3,
         explanation: "Rapid weight gain reflects retained fluid.",
         explanationAr: "الزيادة السريعة في الوزن تعكس احتباس السوائل."
@@ -4417,6 +6187,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Ignored",
           "Treated by restricting fluids",
           "Documented tomorrow"
+        ],
+        optionsAr: [
+          "يتم الإبلاغ عنها فوراً",
+          "تُتجاهل",
+          "تُعالج بتقييد السوائل",
+          "تُوثّق غداً"
         ],
         correctIndex: 0,
         explanation: "Normal is at least 35 mL/hour for 70 kg, so this signals oliguria.",
@@ -4432,6 +6208,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "IV antibiotics in 100 mL",
           "Enteral flush"
         ],
+        optionsAr: [
+          "الجرعات الفموية الصغيرة",
+          "البول المُجمّع",
+          "المضادات الحيوية الوريدية في 100 مل",
+          "الغسول المعوي"
+        ],
         correctIndex: 1,
         explanation: "Urine is fluid leaving the body, so it is recorded as output, not intake.",
         explanationAr: "البول سائل يغادر الجسم لذلك يسجل كمخرج وليس كمدخول."
@@ -4445,6 +6227,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Stop weighing",
           "Report to the provider, assess respiratory status and check fluid restriction orders",
           "Reduce oxygen"
+        ],
+        optionsAr: [
+          "تشجيع تناول المزيد من السوائل",
+          "التوقف عن الوزن",
+          "الإبلاغ للطبيب، وتقييم الحالة التنفسية، ومراجعة تعليمات تقييد السوائل",
+          "تقليل الأكسجين"
         ],
         correctIndex: 2,
         explanation: "These indicate fluid overload that needs medical review.",
@@ -4460,6 +6248,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "They reduce urine",
           "They increase and are not measured, so balance may underestimate loss"
         ],
+        optionsAr: [
+          "إنها تتوقف",
+          "إنها مُتضمنة بدقة",
+          "إنها تقلل البول",
+          "إنها تزداد ولا يتم قياسها، لذا قد تقلل الموازنة من تقدير الفاقد"
+        ],
         correctIndex: 3,
         explanation: "Fever and sweating increase unmeasured loss.",
         explanationAr: "الحمى والعرق يزيدان الفقد غير المقاس فيقل تقدير الميزان للفقد."
@@ -4473,6 +6267,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Patient estimates",
           "Skip charting",
           "Guess at shift end"
+        ],
+        optionsAr: [
+          "القياس الموجه من قِبل الممرضة مع جدول بجانب السرير ومساعدة الأسرة",
+          "تقديرات المريض",
+          "تخطي التوثيق",
+          "التخمين نهاية المناوبة"
         ],
         correctIndex: 0,
         explanation: "Direct measurement and a visible chart prevent omissions.",
@@ -4499,6 +6299,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Dry mucous membranes",
           "Weight gain"
         ],
+        optionsAr: [
+          "النبض القوي",
+          "الوذمة الانطباعية",
+          "الأغشية المخاطية الجافة",
+          "زيادة الوزن"
+        ],
         correctIndex: 2,
         explanation: "Dry mucosa reflects reduced body water.",
         explanationAr: "جفاف الأغشية المخاطية يعكس نقص ماء الجسم ويؤكد نقص الحجم."
@@ -4512,6 +6318,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Athletes at rest",
           "Teenagers who drink water",
           "Older adults"
+        ],
+        optionsAr: [
+          "البالغون الأصحاء",
+          "الرياضيون في حالة الراحة",
+          "المراهقون الذين يشربون الماء",
+          "كبار السن"
         ],
         correctIndex: 3,
         explanation: "Older adults have reduced thirst and reserves.",
@@ -4527,6 +6339,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Antibiotics",
           "Vitamin K"
         ],
+        optionsAr: [
+          "محلول الإماهة الفموية",
+          "الأنسولين",
+          "المضادات الحيوية",
+          "فيتامين ك"
+        ],
         correctIndex: 0,
         explanation: "ORS replaces water and electrolytes safely.",
         explanationAr: "محلول الإماهة الفموي يعوض الماء والشوارد بأمان."
@@ -4540,6 +6358,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Sunken fontanelle",
           "Warm flushed skin",
           "Excess tears"
+        ],
+        optionsAr: [
+          "اليافوخ البارز",
+          "اليافوخ الغائر",
+          "الجلد الدافئ المحتقن",
+          "الدموع الزائدة"
         ],
         correctIndex: 1,
         explanation: "A sunken anterior fontanelle shows significant volume loss.",
@@ -4555,6 +6379,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Report urgently and anticipate IV fluid replacement",
           "Record only"
         ],
+        optionsAr: [
+          "تشجيع تناول الشاي",
+          "إعطاء مضادات الإسهال",
+          "الإبلاغ بشكل عاجل وتوقع إعطاء سوائل تعويضية وريدية",
+          "التسجيل فقط"
+        ],
         correctIndex: 2,
         explanation: "Signs of hypovolaemia need prompt IV resuscitation.",
         explanationAr: "علامات نقص الحجم تحتاج إنعاشاً وريدياً سريعاً."
@@ -4568,6 +6398,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Low sodium only",
           "Low urea",
           "Raised urea and haematocrit"
+        ],
+        optionsAr: [
+          "انخفاض الوزن النوعي للبول",
+          "انخفاض الصوديوم فقط",
+          "انخفاض اليوريا",
+          "ارتفاع اليوريا والهيماتوكريت"
         ],
         correctIndex: 3,
         explanation: "Haemoconcentration and prerenal changes are typical.",
@@ -4583,6 +6419,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Lay flat",
           "Give more fluid"
         ],
+        optionsAr: [
+          "إبطاء التسريب والإبلاغ فوراً",
+          "زيادة السرعة",
+          "الاستلقاء بشكل مسطح",
+          "إعطاء المزيد من السوائل"
+        ],
         correctIndex: 0,
         explanation: "These are signs of fluid overload.",
         explanationAr: "هذه علامات حمل سائلي، فيُبطأ التسريب ويُبلّغ فوراً."
@@ -4596,6 +6438,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Give oral rehydration solution and seek help if there is no urine for 8 hours",
           "Give juice only",
           "Wait without monitoring"
+        ],
+        optionsAr: [
+          "إيقاف جميع السوائل",
+          "إعطاء محلول الإماهة الفموية وطلب المساعدة في حال عدم التبول لمدة 8 ساعات",
+          "إعطاء العصير فقط",
+          "الانتظار دون مراقبة"
         ],
         correctIndex: 1,
         explanation: "ORS and recognising red flags prevent severe dehydration.",
@@ -4611,6 +6459,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "A fall of 20 mmHg systolic on standing",
           "Fall of 5 mmHg"
         ],
+        optionsAr: [
+          "ارتفاع بمقدار 10 ملم زئبق",
+          "لا توجد تغيرات",
+          "انخفاض بمقدار 20 ملم زئبق في الضغط الانقباضي عند الوقوف",
+          "انخفاض بمقدار 5 ملم زئبق"
+        ],
         correctIndex: 2,
         explanation: "A systolic fall of 20 mmHg or more on standing suggests hypovolaemia.",
         explanationAr: "هبوط انقباضي 20 ملم زئبق فأكثر عند الوقوف يوحي بنقص الحجم."
@@ -4624,6 +6478,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Restrict fluids",
           "Antipsychotics first",
           "Gradual rehydration as ordered with frequent sodium checks"
+        ],
+        optionsAr: [
+          "جرعة وريدية سريعة من الماء الخالي",
+          "تقييد السوائل",
+          "مضادات الذهان أولاً",
+          "الإماهة التدريجية حسب الوصفة الطبية مع فحص مستويات الصوديوم بشكل متكرر"
         ],
         correctIndex: 3,
         explanation: "Hypernatraemic dehydration must be corrected gradually to avoid cerebral oedema.",
@@ -4639,6 +6499,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Child with mild thirst",
           "Athlete after training"
         ],
+        optionsAr: [
+          "المسن المصاب بفشل قلبي",
+          "البالغ الشاب السليم",
+          "الطفل المصاب بعطش خفيف",
+          "الرياضي بعد التدريب"
+        ],
         correctIndex: 0,
         explanation: "Heart failure patients tolerate fluid poorly and can overload.",
         explanationAr: "مرضى قصور القلب لا يتحملون السوائل وقد يتعرضون للحمل الزائد."
@@ -4652,6 +6518,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Deficient fluid volume",
           "Impaired mobility",
           "Ineffective coping"
+        ],
+        optionsAr: [
+          "زيادة حجم السوائل",
+          "نقص حجم السوائل",
+          "ضعف الحركة",
+          "التكيف غير الفعال"
         ],
         correctIndex: 1,
         explanation: "Findings match fluid volume deficit.",
@@ -4678,6 +6550,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Weight loss",
           "Crackles and rapid weight gain"
         ],
+        optionsAr: [
+          "جفاف الفم",
+          "عيون غائرة",
+          "فقدان الوزن",
+          "خراطيش هوائية (خرخرة) وزيادة سريعة في الوزن"
+        ],
         correctIndex: 3,
         explanation: "Pulmonary congestion and weight gain reflect excess fluid.",
         explanationAr: "الاحتقان الرئوي وزيادة الوزن يعكسان فائض السوائل."
@@ -4691,6 +6569,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Flat",
           "Head down",
           "Prone"
+        ],
+        optionsAr: [
+          "مستقيم (في وضعية الجلوس)",
+          "مسطح",
+          "الرأس للأسفل",
+          "منبطح (على البطن)"
         ],
         correctIndex: 0,
         explanation: "Upright positioning reduces venous return and eases breathing.",
@@ -4706,6 +6590,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Insulin",
           "Paracetamol"
         ],
+        optionsAr: [
+          "وارفارين",
+          "فيورسيميد",
+          "إنسولين",
+          "باراسيتامول"
+        ],
         correctIndex: 1,
         explanation: "Furosemide promotes fluid excretion.",
         explanationAr: "الفوروسيميد مدر عروة يحفز إخراج السوائل في البول."
@@ -4719,6 +6609,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Bone grows",
           "Fluid gain appears as weight gain",
           "Skin thickens"
+        ],
+        optionsAr: [
+          "تورم العضلات",
+          "نمو العظام",
+          "يظهر اكتساب السوائل على شكل زيادة في الوزن",
+          "تخن الجلد"
         ],
         correctIndex: 2,
         explanation: "1 litre of fluid equals about 1 kg.",
@@ -4734,6 +6630,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Reassure only",
           "Stop the infusion, sit upright and call for help"
         ],
+        optionsAr: [
+          "زيادة معدل التسريب",
+          "تقديم الماء",
+          "طمأنة المريض فقط",
+          "إيقاف التسريب، الجلوس بوضع مستقيم، وطلب المساعدة"
+        ],
         correctIndex: 3,
         explanation: "Suspected pulmonary oedema needs immediate cessation and escalation.",
         explanationAr: "اشتباه الوذمة الرئوية يحتاج إيقافاً فورياً وتصعيداً."
@@ -4747,6 +6649,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Chloride only",
           "Iron",
           "Copper"
+        ],
+        optionsAr: [
+          "البوتاسيوم",
+          "الكلوريد فقط",
+          "الحديد",
+          "النحاس"
         ],
         correctIndex: 0,
         explanation: "Loop diuretics cause hypokalaemia.",
@@ -4762,6 +6670,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Apply tight bandage",
           "Leave wet"
         ],
+        optionsAr: [
+          "الفرك بقوة",
+          "رفع الساقين وحماية الجلد الرقيق",
+          "وضع ضماد ضيق",
+          "تركها رطبة"
+        ],
         correctIndex: 1,
         explanation: "Oedematous skin is fragile and prone to breakdown.",
         explanationAr: "الجلد المتورم هش ومعرض للتقرح، فيُلطف التعامل ويُرفع الطرف."
@@ -4775,6 +6689,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Thready pulse",
           "Distended neck veins",
           "Flat neck veins"
+        ],
+        optionsAr: [
+          "جفاف الأغشية المخاطية",
+          "نبض خيطي",
+          "توسع أوردة العنق",
+          "أوردة العنق المسطحة"
         ],
         correctIndex: 2,
         explanation: "Raised central venous pressure shows as JVD.",
@@ -4790,6 +6710,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Ignoring weights",
           "Using a pump and checking IV rates and orders"
         ],
+        optionsAr: [
+          "تشغيل السوائل بالجاذبية بسرعة",
+          "إعطاء السوائل دون سجلات",
+          "تجاهل الأوزان",
+          "استخدام المضخة والتحقق من معدلات وأوامر السوائل الوريدية"
+        ],
         correctIndex: 3,
         explanation: "Accurate rate control and monitoring are essential.",
         explanationAr: "ضبط المعدل بمضخة ومراجعة الأوامر يمنعان فرط الإعطاء."
@@ -4803,6 +6729,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Increase oral fluids",
           "Give saline",
           "Wait"
+        ],
+        optionsAr: [
+          "التصعيد للحصول على غسيل كلوي طارئ أو ترشيح فائق",
+          "زيادة السوائل الفموية",
+          "إعطاء محلول ملحي",
+          "الانتظار"
         ],
         correctIndex: 0,
         explanation: "Dialysis removes fluid when diuretics fail.",
@@ -4818,6 +6750,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "I will drink as much as I like",
           "I will add salt"
         ],
+        optionsAr: [
+          "لست بحاجة للوزن",
+          "سأقوم بوزن نفسي كل صباح وأتصل إذا زاد وزني أكثر من 1 كغم بين عشية وضحاها",
+          "سأشرب قدر ما أشاء",
+          "سأضيف الملح"
+        ],
         correctIndex: 1,
         explanation: "Daily weights with clear thresholds enable early action.",
         explanationAr: "الوزن اليومي مع حدود واضحة يتيح التدخل المبكر."
@@ -4831,6 +6769,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Hypercalcaemia",
           "Hypokalaemia",
           "Hypernatraemia"
+        ],
+        optionsAr: [
+          "فرط بوتاسيوم الدم",
+          "فرط كالسيوم الدم",
+          "نقص بوتاسيوم الدم",
+          "فرط صوديوم الدم"
         ],
         correctIndex: 2,
         explanation: "Hypokalaemia causes weakness, cramps and U waves.",
@@ -4857,6 +6801,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "150 mmol/L",
           "120 mmol/L only"
         ],
+        optionsAr: [
+          "135 ممول/لتر",
+          "145 ممول/لتر",
+          "150 ممول/لتر",
+          "120 ممول/لتر فقط"
+        ],
         correctIndex: 0,
         explanation: "The normal range is 135 to 145 mmol/L.",
         explanationAr: "المدى الطبيعي للصوديوم 135 إلى 145 ملي مول/ل."
@@ -4870,6 +6820,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Confusion and headache",
           "Tinnitus only",
           "Hair loss"
+        ],
+        optionsAr: [
+          "جوع",
+          "ارتباك وصداع",
+          "طنين الأذن فقط",
+          "تساقط الشعر"
         ],
         correctIndex: 1,
         explanation: "Brain cell swelling causes neurological symptoms.",
@@ -4885,6 +6841,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Thiazide diuretics",
           "Statins"
         ],
+        optionsAr: [
+          "فيتامين د",
+          "مضادات الحموضة",
+          "مدرات البول الثيازيدية",
+          "ستاتين"
+        ],
         correctIndex: 2,
         explanation: "Thiazides increase sodium loss and water retention.",
         explanationAr: "الثيازيدات تزيد فقد الصوديوم واحتباس الماء فتسبب نقص صوديوم."
@@ -4898,6 +6860,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Hair growth",
           "Sneezing",
           "Seizures"
+        ],
+        optionsAr: [
+          "إمساك فقط",
+          "نمو الشعر",
+          "عطس",
+          "نوبات تشنجية"
         ],
         correctIndex: 3,
         explanation: "Cerebral oedema can cause seizures and coma.",
@@ -4913,6 +6881,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Loop diuretics only",
           "Dextrose infusion"
         ],
+        optionsAr: [
+          "تقييد السوائل",
+          "كميات كبيرة من الماء",
+          "مدرات البول العروية فقط",
+          "تسريب الدكستروز"
+        ],
         correctIndex: 0,
         explanation: "SIADH causes water retention, so restricting water raises sodium.",
         explanationAr: "يسبب SIADH احتباس الماء لذا تقييده يرفع الصوديوم."
@@ -4926,6 +6900,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "To avoid osmotic demyelination",
           "To avoid hypokalaemia",
           "To prevent oedema"
+        ],
+        optionsAr: [
+          "لتوفير السوائل",
+          "لتجنب التحلل المياليني التناضحي",
+          "لتجنب نقص بوتاسيوم الدم",
+          "لمنع الوذمة"
         ],
         correctIndex: 1,
         explanation: "Rapid rises shrink brain cells and damage myelin.",
@@ -4941,6 +6921,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Exercise-associated hyponatraemia",
           "Hypoglycaemia"
         ],
+        optionsAr: [
+          "الجفاف",
+          "فرط بوتاسيوم الدم",
+          "نقص الصوديوم المرتبط بالرياضة",
+          "نقص سكر الدم"
+        ],
         correctIndex: 2,
         explanation: "Excess hypotonic fluid intake dilutes sodium.",
         explanationAr: "تناول سوائل ناقصة التوتر بكثرة يخفف الصوديوم."
@@ -4954,6 +6940,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Give salt tablets without orders",
           "Reduce monitoring",
           "Seizure precautions and frequent neuro checks"
+        ],
+        optionsAr: [
+          "تشجيع تناول السوائل",
+          "إعطاء أقراص الملح بدون وصفة طبية",
+          "تقليل المراقبة",
+          "احتياطات النوبات التشنجية والفحوصات العصبية المتكررة"
         ],
         correctIndex: 3,
         explanation: "Risk of seizures and decreased consciousness needs safety and close observation.",
@@ -4969,6 +6961,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Once a month",
           "Never"
         ],
+        optionsAr: [
+          "بشكل متكرر، مثل كل 2 إلى 4 ساعات",
+          "مرة واحدة أسبوعياً",
+          "مرة واحدة شهرياً",
+          "أبداً"
+        ],
         correctIndex: 0,
         explanation: "Frequent monitoring prevents overcorrection.",
         explanationAr: "المراقبة كل 2 إلى 4 ساعات تمنع الإفراط في تصحيح الصوديوم."
@@ -4982,6 +6980,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Report urgently because the correction was too rapid",
           "Increase saline",
           "Stop monitoring"
+        ],
+        optionsAr: [
+          "توثيق التقدم الجيد",
+          "الإبلاغ بشكل عاجل لأن التصحيح كان سريعاً جداً",
+          "زيادة المحلول الملحي",
+          "إيقاف المراقبة"
         ],
         correctIndex: 1,
         explanation: "A 16 mmol/L rise in 24 hours exceeds safe limits and risks demyelination.",
@@ -4997,6 +7001,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Fluid restriction with medical review of diuretics",
           "Salt tablets only"
         ],
+        optionsAr: [
+          "جرعة محملة من المحلول الملحي الوريدي",
+          "ماء غير محدود",
+          "تقييد السوائل مع مراجعة طبية لمدرات البول",
+          "أقراص الملح فقط"
+        ],
         correctIndex: 2,
         explanation: "Hypervolaemic hyponatraemia improves with fluid restriction.",
         explanationAr: "نقص الصوديوم مع فرط الحجم يتحسن بتقييد السوائل."
@@ -5010,6 +7020,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "I will weigh daily",
           "I will report confusion",
           "I will drink as much water as possible to flush my kidneys"
+        ],
+        optionsAr: [
+          "سألتزم بحد السوائل الخاص بي",
+          "سأزن نفسي يومياً",
+          "سأبلغ عن أي ارتباك",
+          "سأشرب أكبر قدر ممكن من الماء لتنظيف كليتاي"
         ],
         correctIndex: 3,
         explanation: "Excess free water worsens hyponatraemia.",
@@ -5036,6 +7052,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "120 mmol/L",
           "110 mmol/L"
         ],
+        optionsAr: [
+          "135 mmol/L",
+          "145 mmol/L",
+          "120 mmol/L",
+          "110 mmol/L"
+        ],
         correctIndex: 1,
         explanation: "Normal is 135 to 145 mmol/L.",
         explanationAr: "المدى الطبيعي للصوديوم 135 إلى 145 ملي مول/ل."
@@ -5049,6 +7071,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Hair loss",
           "Intense thirst",
           "Itching"
+        ],
+        optionsAr: [
+          "عدم تحمل البرودة",
+          "تساقط الشعر",
+          "عطش شديد",
+          "حكة"
         ],
         correctIndex: 2,
         explanation: "Hyperosmolality triggers thirst.",
@@ -5064,6 +7092,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Athlete after rest",
           "Sedated older adult unable to drink"
         ],
+        optionsAr: [
+          "بالغ شاب سليم",
+          "طفل يشرب بحرية",
+          "رياضي بعد الراحة",
+          "مريض مسن مهدئ غير قادر على الشرب"
+        ],
         correctIndex: 3,
         explanation: "Inability to access water leads to deficit.",
         explanationAr: "عدم القدرة على الحصول على الماء يؤدي لنقص الصوديوم."
@@ -5077,6 +7111,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Heart failure",
           "SIADH",
           "Hypothyroidism"
+        ],
+        optionsAr: [
+          "مرض السكري الكاذب",
+          "قصور القلب",
+          "متلازمة إفراز الهرمون المضاد لإدرار البول غير الملائم",
+          "قصور الغدة الدرقية"
         ],
         correctIndex: 0,
         explanation: "ADH deficiency or resistance causes water loss.",
@@ -5092,6 +7132,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Blood",
           "Potassium chloride"
         ],
+        optionsAr: [
+          "محلول ملحي 3%",
+          "محلول دكستروز 5% أو محلول ملحي 0.45%",
+          "دم",
+          "كلوريد البوتاسيوم"
+        ],
         correctIndex: 1,
         explanation: "Hypotonic fluids replace free water.",
         explanationAr: "السوائل ناقصة التوتر مثل الدكستروز 5% تعوض الماء الحر بأمان."
@@ -5105,6 +7151,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "It causes hypocalcaemia",
           "It can cause cerebral oedema",
           "It causes anaemia"
+        ],
+        optionsAr: [
+          "يسبب فرط بوتاسيوم الدم",
+          "يسبب نقص كالسيوم الدم",
+          "يمكن أن يسبب وذمة دماغية",
+          "يسبب فقر الدم"
         ],
         correctIndex: 2,
         explanation: "Adapted brain cells swell when water enters quickly.",
@@ -5120,6 +7172,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Give salt",
           "Report and review free water flushes with the provider"
         ],
+        optionsAr: [
+          "زيادة تركيز التغذية",
+          "إيقاف السوائل",
+          "إعطاء ملح",
+          "إبلاغ الطبيب ومراجعة تدفقات الماء الحر معه"
+        ],
         correctIndex: 3,
         explanation: "Inadequate free water in tube feeding is a common cause.",
         explanationAr: "نقص الماء الحر في التغذية الأنبوبية سبب شائع."
@@ -5133,6 +7191,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Pitting oedema",
           "Bounding pulse",
           "Weight gain"
+        ],
+        optionsAr: [
+          "بول مركز وغشاء مخاطي جاف",
+          "وذمة تنقرية",
+          "نبض قوي وممتلئ",
+          "زيادة الوزن"
         ],
         correctIndex: 0,
         explanation: "Water-deficit signs include dry mucosa and concentrated urine.",
@@ -5148,6 +7212,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Give salty snacks",
           "Reduce monitoring"
         ],
+        optionsAr: [
+          "تقييد جميع السوائل",
+          "تقديم السوائل بانتظام وتسجيل الوارد والصادر",
+          "إعطاء وجبات خفيفة مالحة",
+          "تقليل المراقبة"
+        ],
         correctIndex: 1,
         explanation: "Regular fluids and monitoring correct and prevent deficit.",
         explanationAr: "العرض المنتظم للسوائل وتسجيل المدخول والمخرج يصحح النقص."
@@ -5161,6 +7231,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "25 mmol/L",
           "10 mmol/L or less",
           "No limit"
+        ],
+        optionsAr: [
+          "40 mmol/L",
+          "25 mmol/L",
+          "10 mmol/L أو أقل",
+          "بدون حد"
         ],
         correctIndex: 2,
         explanation: "Chronic hypernatraemia should be corrected slowly.",
@@ -5176,6 +7252,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Dry mouth",
           "Headache, confusion and falling sodium"
         ],
+        optionsAr: [
+          "عطش وكثرة التبول",
+          "ارتفاع الصوديوم",
+          "جفاف الفم",
+          "صداع، ارتباك وانخفاض الصوديوم"
+        ],
         correctIndex: 3,
         explanation: "Excess desmopressin causes water retention and hyponatraemia.",
         explanationAr: "الإفراط في الديسموبريسين يسبب احتباس الماء ونقص الصوديوم."
@@ -5189,6 +7271,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Healthy adult resting",
           "Child with a cold",
           "Patient on a salt-free diet only"
+        ],
+        optionsAr: [
+          "مريض حروق مع فقدان غير محسوس عالٍ",
+          "بالغ سليم في حالة راحة",
+          "طفل مصاب بنزلة برد",
+          "مريض على نظام غذائي خالٍ من الملح فقط"
         ],
         correctIndex: 0,
         explanation: "Burns cause large water loss and fluid shifts.",
@@ -5215,6 +7303,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "3.5 mmol/L",
           "2.5 mmol/L only"
         ],
+        optionsAr: [
+          "5.0 mmol/L",
+          "4.5 mmol/L",
+          "3.5 mmol/L",
+          "2.5 mmol/L فقط"
+        ],
         correctIndex: 2,
         explanation: "Normal is 3.5 to 5.0 mmol/L.",
         explanationAr: "المدى الطبيعي للبوتاسيوم 3.5 إلى 5.0 ملي مول/ل."
@@ -5228,6 +7322,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Wide QRS only",
           "ST elevation",
           "U waves"
+        ],
+        optionsAr: [
+          "موجات T مرتفعة المدببة",
+          "اتساع QRS فقط",
+          "ارتفاع قطعة ST",
+          "موجات U"
         ],
         correctIndex: 3,
         explanation: "U waves and flat T waves are typical.",
@@ -5243,6 +7343,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Potassium chloride",
           "Lisinopril"
         ],
+        optionsAr: [
+          "فوروسيمايد",
+          "سبيرونولاكتون",
+          "كلوريد البوتاسيوم",
+          "ليسينوبريل"
+        ],
         correctIndex: 0,
         explanation: "Loop diuretics increase urinary potassium loss.",
         explanationAr: "مدرات العروة تزيد فقد البوتاسيوم في البول فتحتاج تعويضاً."
@@ -5256,6 +7362,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Muscle weakness",
           "Fever",
           "Hair growth"
+        ],
+        optionsAr: [
+          "ارتفاع ضغط الدم فقط",
+          "ضعف العضلات",
+          "حمى",
+          "نمو الشعر"
         ],
         correctIndex: 1,
         explanation: "Low potassium impairs muscle contraction.",
@@ -5271,6 +7383,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "As an IV push",
           "With monitoring"
         ],
+        optionsAr: [
+          "مخفف",
+          "بواسطة مضخة",
+          "كحقن وريدي سريع",
+          "مع المراقبة"
+        ],
         correctIndex: 2,
         explanation: "A bolus can cause cardiac arrest.",
         explanationAr: "الدفعة الوريدية السريعة قد تسبب توقف القلب، فيُعطى مخففاً ببطء."
@@ -5284,6 +7402,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Shoe size",
           "Skin tone",
           "Urine output and renal function"
+        ],
+        optionsAr: [
+          "لون الشعر",
+          "مقاس الحذاء",
+          "لون الجلد",
+          "إخراج البول وظائف الكلى"
         ],
         correctIndex: 3,
         explanation: "Poor renal excretion can lead to hyperkalaemia.",
@@ -5299,6 +7423,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "High calcium",
           "Low glucose"
         ],
+        optionsAr: [
+          "انخفاض المغنيسيوم",
+          "ارتفاع الصوديوم",
+          "ارتفاع الكالسيوم",
+          "انخفاض الجلوكوز"
+        ],
         correctIndex: 0,
         explanation: "Hypomagnesaemia impairs renal potassium retention.",
         explanationAr: "نقص المغنيزيوم يضعف احتفاظ الكلى بالبوتاسيوم."
@@ -5312,6 +7442,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Digoxin toxicity",
           "Dehydration only",
           "Anaemia"
+        ],
+        optionsAr: [
+          "ارتفاع سكر الدم",
+          "سمية الديجوكسين",
+          "جفاف فقط",
+          "فقر الدم"
         ],
         correctIndex: 1,
         explanation: "Low potassium increases digoxin toxicity risk.",
@@ -5327,6 +7463,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "With food and a full glass of water",
           "Chewed"
         ],
+        optionsAr: [
+          "على معدة فارغة جافة",
+          "عند النوم مع الاستلقاء بشكل مسطح",
+          "مع الطعام وكوب كامل من الماء",
+          "مضغها"
+        ],
         correctIndex: 2,
         explanation: "This reduces GI irritation.",
         explanationAr: "تناولها مع الطعام وكوب ماء يقلل تهيج الجهاز الهضمي."
@@ -5340,6 +7482,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "50 mmol per hour",
           "200 mmol per hour",
           "10 mmol per hour"
+        ],
+        optionsAr: [
+          "100 mmol في الساعة",
+          "50 mmol في الساعة",
+          "200 mmol في الساعة",
+          "10 mmol في الساعة"
         ],
         correctIndex: 3,
         explanation: "Higher rates need central access and cardiac monitoring.",
@@ -5355,6 +7503,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Wait for repeat test",
           "Restrict fluids"
         ],
+        optionsAr: [
+          "إبلاغ عاجل، مراقبة قلبية وإعطاء وريدي حسب الوصفة",
+          "موز عن طريق الفم فقط",
+          "انتظار إعادة الاختبار",
+          "تقييد السوائل"
+        ],
         correctIndex: 0,
         explanation: "Severe hypokalaemia with arrhythmia is life-threatening.",
         explanationAr: "نقص البوتاسيوم الشديد مع اضطراب النظم مهدد للحياة."
@@ -5368,6 +7522,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Slow or stop the infusion and assess the site",
           "Ignore it",
           "Flush rapidly"
+        ],
+        optionsAr: [
+          "زيادة السرعة",
+          "إبطاء أو إيقاف التسريب وتقييم الموقع",
+          "تجاهل ذلك",
+          "غسل بسرعة"
         ],
         correctIndex: 1,
         explanation: "Potassium irritates veins, and pain may signal phlebitis or extravasation.",
@@ -5394,6 +7554,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "4.0 mmol/L",
           "5.0 mmol/L"
         ],
+        optionsAr: [
+          "3.0 mmol/L",
+          "3.5 mmol/L",
+          "4.0 mmol/L",
+          "5.0 mmol/L"
+        ],
         correctIndex: 3,
         explanation: "Potassium above 5.0 mmol/L defines hyperkalaemia.",
         explanationAr: "البوتاسيوم الطبيعي بين 3.5 و5.0 ملي مول/ل، وما فوقه فرط بوتاسيوم."
@@ -5407,6 +7573,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "U waves",
           "Delta wave",
           "ST elevation only"
+        ],
+        optionsAr: [
+          "موجات T المرتفعة والمستدقة",
+          "موجات U",
+          "موجة دلتا",
+          "ارتفاع قطعة ST فقط"
         ],
         correctIndex: 0,
         explanation: "Peaked T waves appear early.",
@@ -5422,6 +7594,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Insulin",
           "Salbutamol alone"
         ],
+        optionsAr: [
+          "فوروسيميد",
+          "سبيرونولاكتون",
+          "الأنسولين",
+          "سالبوتامول بمفرده"
+        ],
         correctIndex: 1,
         explanation: "Spironolactone is a potassium-sparing diuretic.",
         explanationAr: "السبيرونولاكتون مدر حافظ للبوتاسيوم يُستخدم بحذر عند الخطر."
@@ -5435,6 +7613,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Diarrhoea",
           "Kidney failure",
           "Alkalosis"
+        ],
+        optionsAr: [
+          "القيء",
+          "الإسهال",
+          "الفشل الكلوي",
+          "القلوية"
         ],
         correctIndex: 2,
         explanation: "Reduced renal excretion is the main cause.",
@@ -5450,6 +7634,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Potassium chloride",
           "IV calcium"
         ],
+        optionsAr: [
+          "فوروسيميد",
+          "مادة رابطة فموية",
+          "كلوريد البوتاسيوم",
+          "كالسيوم وريدي"
+        ],
         correctIndex: 3,
         explanation: "Calcium stabilises the cardiac membrane in minutes.",
         explanationAr: "الكالسيوم يثبت غشاء القلب خلال دقائق ويحميه من فرط البوتاسيوم."
@@ -5463,6 +7653,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Risk of hyperglycaemia only",
           "Risk of fever",
           "Risk of oedema"
+        ],
+        optionsAr: [
+          "خطر حدوث نقص السكر في الدم",
+          "خطر ارتفاع السكر في الدم فقط",
+          "خطر الإصابة بالحمى",
+          "خطر الإصابة بالوذمة"
         ],
         correctIndex: 0,
         explanation: "Insulin can drop glucose hours later.",
@@ -5478,6 +7674,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Give calcium",
           "Do nothing"
         ],
+        optionsAr: [
+          "العلاج الفوري بالأنسولين",
+          "الإبلاغ وترتيب أخذ عينة جديدة",
+          "إعطاء الكالسيوم",
+          "عدم فعل أي شيء"
+        ],
         correctIndex: 1,
         explanation: "Haemolysis can falsely raise potassium, so confirm with a new sample while assessing the patient.",
         explanationAr: "التحلل قد يرفع البوتاسيوم زوراً لذا تؤكد بعينة جديدة مع تقييم المريض."
@@ -5491,6 +7693,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Use potassium salt",
           "Limit bananas, potatoes and tomatoes and avoid salt substitutes",
           "Drink coconut water"
+        ],
+        optionsAr: [
+          "تناول المزيد من الموز",
+          "استخدام ملح البوتاسيوم",
+          "التقليل من الموز، البطاطس، والطماطم وتجنب بدائل الملح",
+          "شرب ماء جوز الهند"
         ],
         correctIndex: 2,
         explanation: "High-potassium foods and potassium-based substitutes worsen the condition.",
@@ -5506,6 +7714,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Salbutamol",
           "Dialysis"
         ],
+        optionsAr: [
+          "الأنسولين",
+          "الكالسيوم",
+          "سالبوتامول",
+          "غسيل الكلى"
+        ],
         correctIndex: 3,
         explanation: "Insulin and salbutamol only shift potassium into cells; dialysis removes it.",
         explanationAr: "الإنسولين والسالبوتامول ينقلان البوتاسيوم للخلايا فقط والغسيل يزيله."
@@ -5519,6 +7733,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Repeat test in the morning",
           "Offer oral fluids",
           "Give a banana"
+        ],
+        optionsAr: [
+          "اتصال طارئ، مراقبة القلب، وتحضير الكالسيوم الوريدي",
+          "إعادة الفحص في الصباح",
+          "تقديم السوائل الفموية",
+          "إعطاء موزة"
         ],
         correctIndex: 0,
         explanation: "This is life-threatening and needs immediate cardiac protection.",
@@ -5534,6 +7754,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Add potassium",
           "Ignore"
         ],
+        optionsAr: [
+          "زيادة الجرعات",
+          "الإبلاغ الفوري لمراجعة الأدوية وتخطيط القلب",
+          "إضافة البوتاسيوم",
+          "التجاهل"
+        ],
         correctIndex: 1,
         explanation: "Combination therapy with renal impairment raises risk, requiring review.",
         explanationAr: "العلاج المركب مع القصور الكلوي يرفع الخطر ويحتاج مراجعة."
@@ -5547,6 +7773,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "I do not need bloods",
           "I will avoid salt substitutes and have regular blood tests",
           "I will drink only orange juice"
+        ],
+        optionsAr: [
+          "بدائل الملح مفيدة لصحتتي",
+          "لا أحتاج إلى تحاليل دم",
+          "سأتجنب بدائل الملح وأجري تحاليل دم منتظمة",
+          "سأشرب عصير البرتقال فقط"
         ],
         correctIndex: 2,
         explanation: "Potassium-based substitutes are dangerous; monitoring is essential.",
@@ -5573,6 +7805,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Peaked T waves",
           "Weight gain"
         ],
+        optionsAr: [
+          "علامة تشفوفك الإيجابية",
+          "بطء القلب فقط",
+          "موجات T المرتفعة",
+          "زيادة الوزن"
+        ],
         correctIndex: 0,
         explanation: "Facial twitching on tapping the facial nerve shows neuromuscular excitability.",
         explanationAr: "ارتعاش الوجه عند النقر على العصب الوجهي يدل على فرط الاستثارة."
@@ -5586,6 +7824,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Constipation and polyuria",
           "Tingling around the mouth",
           "Laryngospasm"
+        ],
+        optionsAr: [
+          "تكزز",
+          "الإمساك وكثرة التبول",
+          "الوخز حول الفم",
+          "تشنج الحنجرة"
         ],
         correctIndex: 1,
         explanation: "High calcium slows gut and impairs urine concentration.",
@@ -5601,6 +7845,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Hypoparathyroidism",
           "Excess vitamin D"
         ],
+        optionsAr: [
+          "فرط نشاط الغدة الدرقية",
+          "الجفاف",
+          "قصور جارات الدرقية",
+          "فرط فيتامين د"
+        ],
         correctIndex: 2,
         explanation: "Parathyroid damage reduces PTH and calcium.",
         explanationAr: "تلف جارات الدرقية أثناء الجراحة يقلل PTH والكالسيوم."
@@ -5614,6 +7864,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Peaked T waves",
           "U waves",
           "Prolonged QT"
+        ],
+        optionsAr: [
+          "فترة QT القصيرة",
+          "موجات T المرتفعة",
+          "موجات U",
+          "فترة QT المطولة"
         ],
         correctIndex: 3,
         explanation: "Low calcium prolongs repolarisation.",
@@ -5629,6 +7885,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Knee jerk",
           "Pupil dilation"
         ],
+        optionsAr: [
+          "تشنج الرسغ عند نفخ كفة ضغط الدم أعلى من الضغط الانقباضي",
+          "رعشة الوجه عند النقر",
+          "منعكس الركبة",
+          "اتساع حدقة العين"
+        ],
         correctIndex: 0,
         explanation: "Ischaemia unmasks tetany in hypocalcaemia.",
         explanationAr: "علامة تكزز تنكشف بإقفار كفة الضغط فوق الضغط الانقباضي."
@@ -5642,6 +7904,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Rapid infusion can cause arrhythmia",
           "It causes vomiting only",
           "It makes the line block"
+        ],
+        optionsAr: [
+          "يسبب نقص السكر في الدم",
+          "التسريب السريع يمكن أن يسبب عدم انتظام ضربات القلب",
+          "يسبب القيء فقط",
+          "يؤدي إلى انسداد الخط الوريدي"
         ],
         correctIndex: 1,
         explanation: "Fast delivery affects cardiac conduction.",
@@ -5657,6 +7925,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "IV isotonic fluids",
           "Thiazide"
         ],
+        optionsAr: [
+          "مكملات الكالسيوم",
+          "فيتامين د",
+          "سوائل متساوية التوتر وريدية",
+          "الثيازيد"
+        ],
         correctIndex: 2,
         explanation: "Rehydration promotes calcium excretion.",
         explanationAr: "الإماهة تعزز إخراج الكالسيوم في البول في فرط كالسيوم الدم."
@@ -5670,6 +7944,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Increase vitamin D-free diet",
           "Encourage immobility",
           "Seizure and airway precautions"
+        ],
+        optionsAr: [
+          "تقييد السوائل",
+          "زيادة النظام الغذائي الخالي من فيتامين د",
+          "تشجيع عدم الحركة",
+          "احتياطات النوبات والتنفس"
         ],
         correctIndex: 3,
         explanation: "Tetany, laryngospasm and seizures can occur.",
@@ -5685,6 +7965,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Vitamin D toxicity",
           "Dehydration"
         ],
+        optionsAr: [
+          "انخفاض الألبومين يقلل الكالسيوم الكلي",
+          "فرط نشاط جارات الدرقية",
+          "سمية فيتامين د",
+          "الجفاف"
+        ],
         correctIndex: 0,
         explanation: "Total calcium falls when albumin binding falls.",
         explanationAr: "الكالسيوم الكلي ينخفض بانخفاض الألبومين ويجب تصحيح القراءة."
@@ -5698,6 +7984,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Review medicines and evaluate for hyperparathyroidism",
           "Give calcium",
           "Restrict fluids"
+        ],
+        optionsAr: [
+          "زيادة الثيازيد",
+          "مراجعة الأدوية والتقييم بحثاً عن فرط نشاط جارات الدرقية",
+          "إعطاء الكالسيوم",
+          "تقييد السوائل"
         ],
         correctIndex: 1,
         explanation: "Thiazides raise calcium and may unmask hyperparathyroidism.",
@@ -5713,6 +8005,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Report urgently and prepare IV calcium gluconate",
           "Restrict calcium"
         ],
+        optionsAr: [
+          "إعطاء السوائل الفموية",
+          "المراقبة لمدة 24 ساعة",
+          "الإبلاغ بشكل عاجل وتحضير غلوكونات الكالسيوم الوريدي",
+          "تقييد الكالسيوم"
+        ],
         correctIndex: 2,
         explanation: "This indicates acute hypocalcaemia needing prompt treatment.",
         explanationAr: "هذا يشير إلى نقص كالسيوم حاد يحتاج علاجاً فورياً."
@@ -5726,6 +8024,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Mix with bicarbonate",
           "Give quickly",
           "Use a large or central vein and avoid extravasation"
+        ],
+        optionsAr: [
+          "الدفع في وريد يدوي صغير",
+          "الخلط مع البيكربونات",
+          "الإعطاء بسرعة",
+          "استخدام وريد كبير أو مركزي وتجنب التسرب خارج الوريد"
         ],
         correctIndex: 3,
         explanation: "Calcium chloride is irritant and can cause tissue necrosis if it leaks.",
@@ -5752,6 +8056,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Tremor",
           "Muscle cramps"
         ],
+        optionsAr: [
+          "فرط منعكسات الأوتار",
+          "فقدان منعكسات الأوتار العميقة",
+          "رعاش",
+          "تشنجات عضلية"
+        ],
         correctIndex: 1,
         explanation: "Loss of reflexes is an early sign of excess magnesium.",
         explanationAr: "فقد المنعكسات الوترية علامة مبكرة للمغنيزيوم الزائد."
@@ -5765,6 +8075,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Vitamin K",
           "Calcium gluconate",
           "Protamine"
+        ],
+        optionsAr: [
+          "نالوكسون",
+          "فيتامين ك",
+          "غلوكونات الكالسيوم",
+          "بروتامين"
         ],
         correctIndex: 2,
         explanation: "Calcium antagonises the effects of magnesium.",
@@ -5780,6 +8096,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Diarrhoea",
           "Chronic kidney disease"
         ],
+        optionsAr: [
+          "متلازمة إعادة التغذية",
+          "إدمان الكحولات",
+          "إسهال",
+          "مرض الكلى المزمن"
+        ],
         correctIndex: 3,
         explanation: "Failing kidneys cannot excrete phosphate.",
         explanationAr: "الكلى الفاشلة لا تخرج الفوسفات فيرتفع في الدم."
@@ -5793,6 +8115,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "At bedtime only",
           "On an empty stomach",
           "Only after dialysis"
+        ],
+        optionsAr: [
+          "مع الوجبات",
+          "عند النوم فقط",
+          "على معدة فارغة",
+          "بعد غسيل الكلى فقط"
         ],
         correctIndex: 0,
         explanation: "They bind phosphate present in food.",
@@ -5808,6 +8136,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Continue",
           "Give oral fluids"
         ],
+        optionsAr: [
+          "زيادة معدل التسريب",
+          "إيقاف التسريب، وطلب المساعدة، وتحضير غلوكونات الكالسيوم",
+          "الاستمرار",
+          "إعطاء سوائل فموية"
+        ],
         correctIndex: 1,
         explanation: "These are signs of magnesium toxicity.",
         explanationAr: "هذه علامات سمية المغنيزيوم: أوقف التسريب واطلب المساعدة."
@@ -5821,6 +8155,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Low glucose",
           "Low magnesium",
           "High phosphate"
+        ],
+        optionsAr: [
+          "ارتفاع الصوديوم",
+          "انخفاض الجلوكوز",
+          "انخفاض المغنيسيوم",
+          "ارتفاع الفوسفات"
         ],
         correctIndex: 2,
         explanation: "Magnesium is needed for renal potassium retention.",
@@ -5836,6 +8176,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Patient with high calcium",
           "Malnourished patient starting feeding"
         ],
+        optionsAr: [
+          "مريض مصاب بمرض الكلى المزمن ويتناول مواد رابطة للفوسفات",
+          "بالغ سليم",
+          "مريض يعاني من ارتفاع الكالسيوم",
+          "مريض يعاني من سوء تغذية وبدأ في تلقي التغذية"
+        ],
         correctIndex: 3,
         explanation: "Refeeding drives phosphate into cells.",
         explanationAr: "إعادة التغذية تدفع الفوسفات إلى الخلايا فينقص في الدم."
@@ -5849,6 +8195,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Peaked T waves",
           "Delta wave",
           "Shortened PR"
+        ],
+        optionsAr: [
+          "اطالة فترة QT وحدوث تورساد دي بوانت",
+          "موجات T المرتفعة والمستدقة",
+          "موجة دلتا",
+          "قصر فترة PR"
         ],
         correctIndex: 0,
         explanation: "Low magnesium predisposes to torsades.",
@@ -5864,6 +8216,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Hypernatraemia",
           "Hypoglycaemia"
         ],
+        optionsAr: [
+          "فرط كالسيوم الدم",
+          "انخفاض كالسيوم الدم وحكة",
+          "فرط صوديوم الدم",
+          "انخفاض سكر الدم"
+        ],
         correctIndex: 1,
         explanation: "Phosphate binds calcium and lowers it.",
         explanationAr: "الفوسفات يرتبط بالكالسيوم فيخفضه ويسبب حكة وتكززاً."
@@ -5877,6 +8235,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Urine ketones",
           "Serum magnesium",
           "Troponin only"
+        ],
+        optionsAr: [
+          "أميلاز المصل",
+          "كيتونات البول",
+          "مغنيسيوم المصل",
+          "تروبونين فقط"
         ],
         correctIndex: 2,
         explanation: "PPIs can cause hypomagnesaemia.",
@@ -5892,6 +8256,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Temperature only",
           "Reflexes, respiratory rate, blood pressure and urine output"
         ],
+        optionsAr: [
+          "لون الشعر",
+          "الوزن فقط",
+          "درجة الحرارة فقط",
+          "المنعكسات، ومعدل التنفس، وضغط الدم، وكمية البول الناتجة"
+        ],
         correctIndex: 3,
         explanation: "Toxicity risk is higher with low urine output.",
         explanationAr: "المنعكسات والنفس والضغط والبولة تراقب خطر السمية."
@@ -5905,6 +8275,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Give more insulin",
           "Restrict fluids",
           "Reassure"
+        ],
+        optionsAr: [
+          "الإبلاغ بشكل عاجل لتعويض الفوسفات",
+          "إعطاء المزيد من الإنسولين",
+          "تقييد السوائل",
+          "طمأنة المريض"
         ],
         correctIndex: 0,
         explanation: "Severe hypophosphataemia can cause respiratory muscle failure.",
@@ -5931,6 +8307,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "1,000 to 2,000 mL",
           "5,000 mL"
         ],
+        optionsAr: [
+          "100 مل",
+          "3,500 مل",
+          "1,000 إلى 2,000 مل",
+          "5,000 مل"
+        ],
         correctIndex: 2,
         explanation: "This corresponds to about 0.5 to 1 mL/kg/hour.",
         explanationAr: "البول الطبيعي 1000 إلى 2000 مل يومياً، أي 0.5 إلى 1 مل/كغ/ساعة."
@@ -5944,6 +8326,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "2,500 mL per day",
           "3,000 mL per day",
           "400 mL per day"
+        ],
+        optionsAr: [
+          "أقل من 1,500 مل في اليوم",
+          "أقل من 2,500 مل في اليوم",
+          "أقل من 3,000 مل في اليوم",
+          "أقل من 400 مل في اليوم"
         ],
         correctIndex: 3,
         explanation: "Below 400 mL per day or 0.5 mL/kg/hour.",
@@ -5959,6 +8347,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Normal hydration",
           "Hypotension only"
         ],
+        optionsAr: [
+          "الجفاف",
+          "فرط الترطيب",
+          "الترطيب الطبيعي",
+          "انخفاض ضغط الدم فقط"
+        ],
         correctIndex: 0,
         explanation: "Concentrated urine contains less water, so it looks darker and more amber.",
         explanationAr: "البول المركز يحتوي ماء أقل لذلك يبدو أغمق وأقرب للون الكهرماني."
@@ -5972,6 +8366,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Positive nitrites and leukocytes",
           "Trace glucose",
           "Negative ketones"
+        ],
+        optionsAr: [
+          "سلبي لجميع العناصر",
+          "إيجابية النتريت وكرات الدم البيضاء",
+          "أثر طفيف للجلوكوز",
+          "كيتونات سلبية"
         ],
         correctIndex: 1,
         explanation: "Bacteria convert nitrate to nitrite, and white cells indicate inflammation.",
@@ -5987,6 +8387,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Cleaning the genital area, passing a little urine, then collecting the midstream",
           "Collecting from the bedpan"
         ],
+        optionsAr: [
+          "أخذ القطرات الأولى",
+          "أخذ القطرات الأخيرة",
+          "تنظيف المنطقة التناسلية، ومرور كمية قليل من البول، ثم جمع عينة منتصف البول",
+          "الجمع من قصرية السرير"
+        ],
         correctIndex: 2,
         explanation: "Discarding the first flow washes away skin bacteria and reduces sample contamination.",
         explanationAr: "تجاهل بداية التدفق يزيل بكتيريا الجلد ويقلل تلوث العينة."
@@ -6000,6 +8406,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Overflow incontinence",
           "Functional incontinence",
           "Stress incontinence"
+        ],
+        optionsAr: [
+          "سلس البول الإلحاحي",
+          "سلس البول الفيضي",
+          "سلس البول الوظيفي",
+          "سلس البول الإجهادي"
         ],
         correctIndex: 3,
         explanation: "Raised abdominal pressure overcomes weak pelvic floor support.",
@@ -6015,6 +8427,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Encourage caffeine",
           "Restrict fluids"
         ],
+        optionsAr: [
+          "الإبلاغ عن قلة البول وتقييم حالة السوائل",
+          "توثيق الحالة والاستمرار",
+          "تشجيع تناول الكافيين",
+          "تقييد السوائل"
+        ],
         correctIndex: 0,
         explanation: "This is far below expected output and needs urgent review.",
         explanationAr: "هذا أقل بكثير من المتوقع ويحتاج مراجعة عاجلة."
@@ -6028,6 +8446,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Limit caffeine and alcohol",
           "Restrict all fluids",
           "Hold urine"
+        ],
+        optionsAr: [
+          "زيادة القهوة",
+          "الحد من الكافيين والكحول",
+          "تقييد جميع السوائل",
+          "حبس البول"
         ],
         correctIndex: 1,
         explanation: "Caffeine and alcohol are bladder irritants.",
@@ -6043,6 +8467,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Glucose",
           "Bilirubin only"
         ],
+        optionsAr: [
+          "النتريت",
+          "كرات الدم البيضاء فقط",
+          "الجلوكوز",
+          "البيليروبين فقط"
+        ],
         correctIndex: 2,
         explanation: "Glycosuria occurs when blood glucose exceeds the renal threshold.",
         explanationAr: "يحدث سكر البول عندما يتجاوز الجلوكوز العتبة الكلوية."
@@ -6056,6 +8486,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Diabetes insipidus",
           "Renal colic",
           "Benign prostatic enlargement"
+        ],
+        optionsAr: [
+          "سلس البول الإجهادي",
+          "مرض السكري الكذبي",
+          "المغز الكلوي",
+          "تضخم البروستاتا الحميد"
         ],
         correctIndex: 3,
         explanation: "Obstructive lower urinary tract symptoms suggest prostate enlargement.",
@@ -6071,6 +8507,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Sent home without testing",
           "Advised to restrict fluids"
         ],
+        optionsAr: [
+          "تقييمها فوراً للتحقق من التهاب الحويضة والكلية وإجراء مزرعة للبول",
+          "يُنصح بشرب عصير التوت البري فقط",
+          "إرسالها للمنزل دون إجراء اختبارات",
+          "يُنصح بتقييد السوائل"
+        ],
         correctIndex: 0,
         explanation: "Flank pain and fever suggest upper tract infection needing prompt treatment.",
         explanationAr: "ألم الخاصرة والحمى يوحيان بعدوى علوية تحتاج علاجاً سريعاً."
@@ -6084,6 +8526,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Time, volume, colour, clarity, odour and any symptoms",
           "Normal",
           "OK"
+        ],
+        optionsAr: [
+          "تم التبول",
+          "الوقت، الحجم، اللون، درجة الصفاء، الرائحة، وأي أعراض مصاحبة",
+          "طبيعي",
+          "جيد"
         ],
         correctIndex: 1,
         explanation: "Specific, measurable details support trend monitoring.",
@@ -6110,6 +8558,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Dysuria without distension",
           "Suprapubic pain with inability to void"
         ],
+        optionsAr: [
+          "بولياريا باهتة",
+          "جفاف الفم",
+          "عسر التبول بدون امتلاء",
+          "ألم فوق العانة مع عدم القدرة على التبول"
+        ],
         correctIndex: 3,
         explanation: "A painful distended bladder with no urine is the hallmark.",
         explanationAr: "مثانة متسعة مؤلمة دون بول هي العلامة المميزة."
@@ -6123,6 +8577,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Diuretics",
           "Insulin",
           "Vitamin C"
+        ],
+        optionsAr: [
+          "مضادات الكولين",
+          "مدرات البول",
+          "الأنسولين",
+          "فيتامين سي"
         ],
         correctIndex: 0,
         explanation: "Anticholinergics reduce bladder contraction.",
@@ -6138,6 +8598,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Heart rate",
           "Temperature"
         ],
+        optionsAr: [
+          "ضغط الدم",
+          "حجم المتبقي بعد التبول",
+          "معدل ضربات القلب",
+          "درجة الحرارة"
+        ],
         correctIndex: 1,
         explanation: "It estimates urine left in the bladder.",
         explanationAr: "البول المتبقي بعد التبول يقيس التفريغ الناقص."
@@ -6151,6 +8617,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Bed rest in a flat position",
           "Running water and privacy",
           "Cold compress"
+        ],
+        optionsAr: [
+          "تقييد السوائل",
+          "الراحة في السرير في وضع مسطح",
+          "سماع صوت جريان الماء وتوفير الخصوصية",
+          "كمادات باردة"
         ],
         correctIndex: 2,
         explanation: "Privacy and sounds of water can trigger voiding.",
@@ -6166,6 +8638,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Wait overnight",
           "Palpate or scan the bladder and report"
         ],
+        optionsAr: [
+          "إعطاء المزيد من المواد الأفيونية",
+          "تقييد السوائل",
+          "الانتظار طوال الليل",
+          "جس أو فحص المثانة والإبلاغ"
+        ],
         correctIndex: 3,
         explanation: "Objective assessment confirms retention before intervention.",
         explanationAr: "جس أو مسح المثانة يؤكد الاحتباس موضوعياً قبل التدخل."
@@ -6179,6 +8657,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Normal",
           "Overflow incontinence",
           "Dehydration only"
+        ],
+        optionsAr: [
+          "إدرار البول بعد الانسداد",
+          "طبيعي",
+          "سلس البول الفائض",
+          "جفاف فقط"
         ],
         correctIndex: 0,
         explanation: "Relief of obstruction can cause large volume loss and hypotension.",
@@ -6194,6 +8678,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Urge incontinence",
           "Functional incontinence"
         ],
+        optionsAr: [
+          "سلس البول الإجهادي",
+          "سلس البول الفائض",
+          "سلس البول الإلحاحي",
+          "سلس البول الوظيفي"
+        ],
         correctIndex: 1,
         explanation: "The full bladder leaks small amounts.",
         explanationAr: "المثانة الممتلئة تسرب كميات صغيرة أي سلس فائض."
@@ -6207,6 +8697,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Give anticholinergics",
           "Treat constipation and mobilise early",
           "Bed rest"
+        ],
+        optionsAr: [
+          "حجب السوائل",
+          "إعطاء مضادات الكولين",
+          "علاج الإمساك والتحرك المبكر",
+          "الراحة في السرير"
         ],
         correctIndex: 2,
         explanation: "Constipation and immobility compress the urethra and bladder neck.",
@@ -6222,6 +8718,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Overactive bladder",
           "Significant retention"
         ],
+        optionsAr: [
+          "تفريغ طبيعي",
+          "جفاف",
+          "فرط نشاط المثانة",
+          "احتباس كبير"
+        ],
         correctIndex: 3,
         explanation: "A residual above 200 mL after voiding means the bladder is not emptying properly.",
         explanationAr: "حجم متبقٍ أكثر من 200 مل بعد التبول يعني أن المثانة لا تفرغ بشكل سليم."
@@ -6235,6 +8737,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "I will reuse the same catheter without cleaning",
           "I will do it only when I have pain",
           "I will not record volumes"
+        ],
+        optionsAr: [
+          "سأغسل يدي وأستخدم قسطرة نظيفة في كل مرة",
+          "سأعيد استخدام نفس القسطرة دون تنظيف",
+          "سأقوم بذلك فقط عندما أكون مصاباً بالألم",
+          "لن أسجل الكميات"
         ],
         correctIndex: 0,
         explanation: "Clean technique reduces infection risk.",
@@ -6250,6 +8758,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Restrict fluids",
           "Reassure only"
         ],
+        optionsAr: [
+          "زيادة التهدئة",
+          "تقييم المثانة والإبلاغ ومراجعة الأدوية",
+          "تقييد السوائل",
+          "الطمأنة فقط"
+        ],
         correctIndex: 1,
         explanation: "Medicines are reversible contributors; agitation can be due to retention.",
         explanationAr: "الأدوية سبب قابل للعكس والهياج قد يكون بسبب الاحتباس."
@@ -6263,6 +8777,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Use a larger catheter",
           "Stop and escalate to a senior or urology clinician",
           "Try repeatedly"
+        ],
+        optionsAr: [
+          "إدخال القسطرة بالقوة",
+          "استخدام قسطرة أكبر",
+          "التوقف والتصعيد إلى اختصاصي أقدم أو أخصائي مسالك بولية",
+          "المحاولة بشكل متكرر"
         ],
         correctIndex: 2,
         explanation: "Forcing can cause urethral trauma; escalation is safest.",
@@ -6289,6 +8809,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Irrigate the bladder regularly",
           "Give prophylactic antibiotics"
         ],
+        optionsAr: [
+          "إزالة القسطرة بمجرد عدم الحاجة إليها",
+          "تغيير الكيس يومياً",
+          "ري المثانة بانتظام",
+          "إعطاء مضادات حيوية وقائية"
+        ],
         correctIndex: 0,
         explanation: "Risk increases with every day of catheterisation.",
         explanationAr: "خطر العدوى يزداد مع كل يوم تبقى فيه القسطرة، فأزلها مبكراً."
@@ -6302,6 +8828,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Below bladder level and off the floor",
           "Above the bladder",
           "On the floor"
+        ],
+        optionsAr: [
+          "على السرير",
+          "تحت مستوى المثانة وبعيداً عن الأرض",
+          "فوق المثانة",
+          "على الأرض"
         ],
         correctIndex: 1,
         explanation: "This prevents backflow and contamination.",
@@ -6317,6 +8849,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Staff convenience for incontinence",
           "Obstruction"
         ],
+        optionsAr: [
+          "الاحتباس الحاد",
+          "قياس الإخراج بدقة في وحدة العناية المركزة",
+          "راحة طاقم العمل في حالات السلس",
+          "الانسداد"
+        ],
         correctIndex: 2,
         explanation: "Catheters should not be used for convenience.",
         explanationAr: "لا تُستخدم القسطرة لراحة الطاقم في السلس، فهذا غير مبرر."
@@ -6330,6 +8868,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Powder",
           "No cleaning",
           "Soap and water daily"
+        ],
+        optionsAr: [
+          "الري بالمطهرات",
+          "بودرة",
+          "بدون تنظيف",
+          "الماء والصابون يومياً"
         ],
         correctIndex: 3,
         explanation: "Routine cleansing with soap and water is sufficient.",
@@ -6345,6 +8889,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Pain only",
           "Dementia"
         ],
+        optionsAr: [
+          "التهاب المسالك البولية المرتبط بالقسطرة أو تعفن الدم البولي",
+          "جفاف فقط",
+          "ألم فقط",
+          "خرف"
+        ],
         correctIndex: 0,
         explanation: "Delirium and fever are common presentations of urinary infection in older adults.",
         explanationAr: "الهذيان والحمى من مظاهر العدوى البولية الشائعة عند المسنين."
@@ -6358,6 +8908,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Blockage, constipation or bladder spasm",
           "Oversized bag",
           "Weight gain"
+        ],
+        optionsAr: [
+          "فرط الترطيب فقط",
+          "الانسداد أو الإمساك أو تقلصات المثانة",
+          "كيس كبير الحجم",
+          "زيادة الوزن"
         ],
         correctIndex: 1,
         explanation: "Bypassing indicates drainage problems, often from constipation or blockage.",
@@ -6373,6 +8929,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Clean the sampling port and aspirate with a sterile syringe",
           "Pour from the tubing"
         ],
+        optionsAr: [
+          "فصل الكيس",
+          "الأخذ من الكيس",
+          "تنظيف منفذ العينات والسحب بسرنجة معقمة",
+          "الصب من الأنبوب"
+        ],
         correctIndex: 2,
         explanation: "The port preserves the closed system and sterility.",
         explanationAr: "تعقيم منفذ السحب والسحب بمحقنة معقمة يحفظ النظام المغلق."
@@ -6386,6 +8948,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "To prevent infection only",
           "To reduce urine volume",
           "To prevent traction and urethral trauma"
+        ],
+        optionsAr: [
+          "زيادة التدفق",
+          "منع العدوى فقط",
+          "تقليل حجم البول",
+          "منع الشد وصدمة مجرى البول"
         ],
         correctIndex: 3,
         explanation: "Tension can injure the urethra and displace the balloon.",
@@ -6401,6 +8969,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Change the catheter daily",
           "Irrigate the bladder"
         ],
+        optionsAr: [
+          "عدم إجراء مزرعة أو علاج ما لم تظهر أعراض",
+          "بدء المضادات الحيوية",
+          "تغيير القسطرة يومياً",
+          "ري المثانة"
+        ],
         correctIndex: 0,
         explanation: "Asymptomatic bacteriuria is common and treatment promotes resistance.",
         explanationAr: "البيلة الجرثومية بلا أعراض شائعة وعلاجها يعزز المقاومة."
@@ -6414,6 +8988,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Documenting a review of need and removal plan",
           "Washing the bag",
           "Disconnecting at shift change"
+        ],
+        optionsAr: [
+          "فتح النظام للتفريغ",
+          "توثيق مراجعة الحاجة وخطة الإزالة",
+          "غسل الكيس",
+          "الفصل عند تغيير المناوبة"
         ],
         correctIndex: 1,
         explanation: "Daily necessity review reduces catheter days.",
@@ -6429,6 +9009,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Assess ABCs and escalate urgently",
           "Remove the bag"
         ],
+        optionsAr: [
+          "زيادة حجم القسطرة",
+          "غسل القسطرة",
+          "تقييم مجرى التنفس والتهوية والدورة الدموية والتصعيد بشكل عاجل",
+          "إزالة الكيس"
+        ],
         correctIndex: 2,
         explanation: "Haemodynamic compromise needs urgent assessment and escalation.",
         explanationAr: "الاضطراب الدوراني يحتاج تقييماً وتصعيداً عاجلاً."
@@ -6442,6 +9028,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Irrigate twice",
           "Use antibiotics in irrigation",
           "Question it because routine irrigation is not recommended"
+        ],
+        optionsAr: [
+          "القيام بذلك بسرعة",
+          "الري مرتين",
+          "استخدام المضادات الحيوية في الري",
+          "الاستفسار لأن الري الروتيني غير موصى به"
         ],
         correctIndex: 3,
         explanation: "Irrigation opens the system and does not prevent infection.",
@@ -6468,6 +9060,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Watery stool",
           "Pellets"
         ],
+        optionsAr: [
+          "كتل صلبة",
+          "براز لِين ومتشكل طبيعي",
+          "براز مائي",
+          "كريات صلبة"
+        ],
         correctIndex: 1,
         explanation: "Types 3 and 4 are considered normal.",
         explanationAr: "النوعان 3 و4 على مقياس بريستول هما الشكل الطبيعي."
@@ -6481,6 +9079,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Yellow",
           "Black and tarry",
           "Green"
+        ],
+        optionsAr: [
+          "بني",
+          "أصفر",
+          "أسود وقطراني",
+          "أخضر"
         ],
         correctIndex: 2,
         explanation: "Melaena indicates digested blood.",
@@ -6496,6 +9100,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Metformin",
           "Opioids"
         ],
+        optionsAr: [
+          "الملينات",
+          "المضادات الحيوية فقط",
+          "الميتفورمين",
+          "الأفيونات"
+        ],
         correctIndex: 3,
         explanation: "Opioids slow gut motility.",
         explanationAr: "الأفيونات تبطئ حركة الأمعاء وتسبب إمساكاً يحتاج مليناً وقائياً."
@@ -6509,6 +9119,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "5 g",
           "60 g",
           "100 g"
+        ],
+        optionsAr: [
+          "25 إلى 30 غرام",
+          "5 غرام",
+          "60 غرام",
+          "100 غرام"
         ],
         correctIndex: 0,
         explanation: "Fibre supports stool bulk and transit.",
@@ -6524,6 +9140,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Start an enema",
           "Refer urgently"
         ],
+        optionsAr: [
+          "إعطاء ملينات",
+          "الطمأنة بأن هذا قد يكون طبيعياً",
+          "بدء حقنة شرجية",
+          "التحويل بشكل عاجل"
+        ],
         correctIndex: 1,
         explanation: "Normal frequency varies; comfort and stool form matter.",
         explanationAr: "التكرار الطبيعي يتفاوت والراحة وشكل البراز هما المهمان."
@@ -6537,6 +9159,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Mild bloating",
           "Fresh rectal bleeding with dizziness",
           "Normal Bristol 4"
+        ],
+        optionsAr: [
+          "براز لِين يومياً",
+          "انتفاخ خفيف",
+          "نزيف مستقيمي حديث مع دوخة",
+          "برستول 4 الطبيعي"
         ],
         correctIndex: 2,
         explanation: "Bleeding with hypovolaemic symptoms may signal haemorrhage.",
@@ -6552,6 +9180,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Prone",
           "Sitting with knees above hips and feet supported"
         ],
+        optionsAr: [
+          "الاستلقاء بشكل مسطح",
+          "الوقوف",
+          "الاستلقاء على البطن",
+          "الجلوس مع رفع الركبتين فوق الوركين ودعم القدمين"
+        ],
         correctIndex: 3,
         explanation: "A squat-like posture straightens the anorectal angle.",
         explanationAr: "الوضع القرفصائي يعدل الزاوية الشرجية المستقيمية."
@@ -6565,6 +9199,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Do you like vegetables?",
           "How old are you?",
           "What is your job?"
+        ],
+        optionsAr: [
+          "هل حدث أي تغير مؤخرًا في نمطك المعتاد؟",
+          "هل تحب الخضروات؟",
+          "كم عمرك؟",
+          "ما هي مهنتك؟"
         ],
         correctIndex: 0,
         explanation: "A change in habit is a key sign requiring follow-up.",
@@ -6580,6 +9220,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "X-ray only",
           "Percussion only"
         ],
+        optionsAr: [
+          "الجس أولاً",
+          "التصيُّت قبل جس البطن",
+          "تصوير بالأشعة السينية فقط",
+          "القرع فقط"
+        ],
         correctIndex: 1,
         explanation: "Palpation can alter bowel sounds.",
         explanationAr: "الإصغاء قبل الجس لأن الجس قد يغير أصوات الأمعاء."
@@ -6593,6 +9239,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Gastritis only",
           "Faecal impaction or obstruction",
           "Dehydration only"
+        ],
+        optionsAr: [
+          "تباطؤ طبيعي",
+          "التهاب المعدة فقط",
+          "انحشار برازي أو انسداد",
+          "جفاف فقط"
         ],
         correctIndex: 2,
         explanation: "Distension and vomiting with no stool need urgent review.",
@@ -6608,6 +9260,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Regular",
           "Bristol type 5, large amount, brown, no blood, 08:30"
         ],
+        optionsAr: [
+          "الأمعاء مفتوحة",
+          "طبيعي",
+          "منتظم",
+          "برستول نوع 5، كمية كبيرة، بني، بدون دم، 08:30"
+        ],
         correctIndex: 3,
         explanation: "Specific, objective documentation enables monitoring.",
         explanationAr: "التوثيق المحدد الموضوعي يمكّن من متابعة الاتجاه."
@@ -6621,6 +9279,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Ignore it",
           "Give laxatives",
           "Insist on bedpan use"
+        ],
+        optionsAr: [
+          "توفير الخصوصية وكرسي مرحاض متنقل إن أمكن مع الطمأنة",
+          "تجاهل الأمر",
+          "إعطاء ملينات",
+          "الإصرار على استخدام سلطانية الفراش"
         ],
         correctIndex: 0,
         explanation: "Privacy and dignity prevent withholding and constipation.",
@@ -6647,6 +9311,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Morphine",
           "Antacids with magnesium"
         ],
+        optionsAr: [
+          "اللاكتولوز",
+          "أورليستات",
+          "المورفين",
+          "مضادات الحموضة التي تحتوي على المغنيسيوم"
+        ],
         correctIndex: 2,
         explanation: "Opioids reduce gut motility.",
         explanationAr: "المورفين يقلل حركة الأمعاء وهو أشيع سبب دوائي للإمساك."
@@ -6660,6 +9330,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Low-fibre diet",
           "Bed rest",
           "Regular fluids, fibre and exercise"
+        ],
+        optionsAr: [
+          "تجاهل الرغبة",
+          "نظام غذائي منخفض الألياف",
+          "الراحة في السرير",
+          "السوائل المنتظمة، الألياف والتمارين"
         ],
         correctIndex: 3,
         explanation: "Lifestyle measures are first-line.",
@@ -6675,6 +9351,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Empty stomach only",
           "Bed rest"
         ],
+        optionsAr: [
+          "سوائل كافية",
+          "الصيام",
+          "على معدة فارغة فقط",
+          "الراحة في السرير"
+        ],
         correctIndex: 0,
         explanation: "Without water they can cause obstruction.",
         explanationAr: "الألياف دون سوائل كافية قد تسبب انسداداً، فالماء ضروري."
@@ -6688,6 +9370,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Haemorrhoids",
           "Pneumonia",
           "Anaemia only"
+        ],
+        optionsAr: [
+          "انخفاض حرارة الجسم",
+          "البواسير",
+          "الالتهاب الرئوي",
+          "فقر الدم فقط"
         ],
         correctIndex: 1,
         explanation: "Straining causes venous engorgement.",
@@ -6703,6 +9391,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Ensure a laxative is prescribed from the start",
           "Avoid fibre"
         ],
+        optionsAr: [
+          "انتظار حدوث الإمساك",
+          "تقييد السوائل",
+          "التأكد من وصف ملين منذ البداية",
+          "تجنب الألياف"
+        ],
         correctIndex: 2,
         explanation: "Opioid constipation is predictable and preventable.",
         explanationAr: "إمساك الأفيونات متوقع، فيُوصف ملين من البداية."
@@ -6716,6 +9410,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Normal",
           "Lactose intolerance",
           "Faecal impaction with overflow"
+        ],
+        optionsAr: [
+          "إسهال معدٍ",
+          "طبيعي",
+          "عدم تحمل اللاكتوز",
+          "انحشار برازي مع تسريب فيضان"
         ],
         correctIndex: 3,
         explanation: "Liquid stool bypasses a hard mass.",
@@ -6731,6 +9431,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Positioning",
           "Reassurance"
         ],
+        optionsAr: [
+          "الملينات المنبهة",
+          "السوائل",
+          "تعديل الوضعية",
+          "الطمأنة"
+        ],
         correctIndex: 0,
         explanation: "Stimulants against an obstruction risk perforation.",
         explanationAr: "المنبهات مع انسداد تخاطر بالانثقاب، فتُتجنب قبل استبعاد الانسداد."
@@ -6744,6 +9450,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Syncope or arrhythmia",
           "Weight gain",
           "Dehydration"
+        ],
+        optionsAr: [
+          "نقص سكر الدم",
+          "الإغماء أو اضطراب النظم القلبي",
+          "زيادة الوزن",
+          "الجفاف"
         ],
         correctIndex: 1,
         explanation: "Valsalva changes blood pressure and heart rhythm.",
@@ -6759,6 +9471,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Gradual increase in fibre with plenty of fluid",
           "White bread only"
         ],
+        optionsAr: [
+          "زيادة مفاجئة وكبيرة في الألياف بدون سوائل",
+          "نظام غذائي منخفض السوائل",
+          "زيادة تدريجية في الألياف مع الكثير من السوائل",
+          "خبز أبيض فقط"
+        ],
         correctIndex: 2,
         explanation: "Sudden fibre without fluids can worsen constipation and bloating.",
         explanationAr: "زيادة الألياف المفاجئة دون سوائل قد تفاقم الإمساك والانتفاخ."
@@ -6772,6 +9490,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Reassure",
           "Give enema",
           "Report for urgent medical assessment"
+        ],
+        optionsAr: [
+          "إعطاء ملين",
+          "الطمأنة",
+          "إعطاء حقنة شرجية",
+          "الإبلاغ لطلب تقييم طبي عاجل"
         ],
         correctIndex: 3,
         explanation: "Red flags need investigation for GI bleeding or malignancy.",
@@ -6787,6 +9511,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "I will not drink with bulk laxatives",
           "I will use enemas weekly"
         ],
+        optionsAr: [
+          "سأشرب الكثير من السوائل مع الملينات الحجمية ولن أستعمل المنبهات على المدى الطويل بدون استشارة",
+          "سأتناول المنبهات يومياً إلى أجل غير مسمى",
+          "لن أشرب السوائل مع الملينات الحجمية",
+          "سأستخدم الحقن الشرجية أسبوعياً"
+        ],
         correctIndex: 0,
         explanation: "Correct use avoids dependence and obstruction.",
         explanationAr: "السوائل مع الملينات الحجمية والامتناع عن المنبهات دون نصيحة أسلم."
@@ -6800,6 +9530,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Soften stool with fibre, fluids and prescribed topical treatment",
           "Restrict fluids",
           "Avoid toilet"
+        ],
+        optionsAr: [
+          "الضغط بقوة أكبر",
+          "تليين البراز بالألياف والسوائل والعلاج الموضعي الموصوف",
+          "تقييد السوائل",
+          "تجنب المرحاض"
         ],
         correctIndex: 1,
         explanation: "Soft stool reduces trauma to the fissure.",
@@ -6826,6 +9562,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Blood in stool",
           "Three or more loose stools per day"
         ],
+        optionsAr: [
+          "برز واحد لين يومياً",
+          "براز صلب أسبوعياً مرتان",
+          "دم في البراز",
+          "ثلاثة برازات رخوة أو أكثر يومياً"
+        ],
         correctIndex: 3,
         explanation: "Frequency and consistency define it.",
         explanationAr: "ثلاث مرات أو أكثر من براز رخو يومياً هو تعريف الإسهال."
@@ -6839,6 +9581,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Alcohol gel only",
           "Water only",
           "Wipes only"
+        ],
+        optionsAr: [
+          "الماء والصابون",
+          "جل الكحول فقط",
+          "الماء فقط",
+          "المناديل المبللة فقط"
         ],
         correctIndex: 0,
         explanation: "Alcohol does not kill spores effectively.",
@@ -6854,6 +9602,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Hypertension",
           "Fever only"
         ],
+        optionsAr: [
+          "زيادة الوزن",
+          "الجفاف وفقدان الكهارل",
+          "ارتفاع ضغط الدم",
+          "حمى فقط"
+        ],
         correctIndex: 1,
         explanation: "Fluid and potassium losses are dangerous.",
         explanationAr: "فقد السوائل والبوتاسيوم خطير ويسبب هبوط ضغط وضعفاً."
@@ -6867,6 +9621,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Airborne only",
           "Contact precautions",
           "Droplet only"
+        ],
+        optionsAr: [
+          "بلا احتياطات",
+          "الهوائية فقط",
+          "احتياطات التلامس",
+          "الرذاذ فقط"
         ],
         correctIndex: 2,
         explanation: "Faecal-oral spread needs contact precautions.",
@@ -6882,6 +9642,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Discharge",
           "Isolate, send stool for C. difficile and report"
         ],
+        optionsAr: [
+          "إعطاء لوبيراميد",
+          "متابعة المضادات الحيوية دون إبلاغ",
+          "الخروج",
+          "العزل، إرسال عينة براز لفحص المطعبة العسيرة والإبلاغ"
+        ],
         correctIndex: 3,
         explanation: "Antibiotic-associated diarrhoea may be C. difficile and needs testing and isolation.",
         explanationAr: "الإسهال المرتبط بالمضادات قد يكون مطثية عسيرة ويحتاج فحصاً وعزلاً."
@@ -6895,6 +9661,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Iron",
           "Copper",
           "Zinc only"
+        ],
+        optionsAr: [
+          "البوتاسيوم",
+          "الحديد",
+          "النحاس",
+          "الزنك فقط"
         ],
         correctIndex: 0,
         explanation: "Stool potassium loss causes hypokalaemia.",
@@ -6910,6 +9682,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Undiluted juice",
           "Coffee"
         ],
+        optionsAr: [
+          "المشروبات الغازية",
+          "محلول الإماهة الفموية",
+          "العصير غير الممدد",
+          "القهوة"
+        ],
         correctIndex: 1,
         explanation: "ORS replaces fluid and electrolytes.",
         explanationAr: "محلول الإماهة الفموي يعوض السوائل والشوارد بأمان."
@@ -6923,6 +9701,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Moist mucosa",
           "Low blood pressure and no urine",
           "Active bowel sounds"
+        ],
+        optionsAr: [
+          "نبض طبيعي",
+          "غشاء مخاطي رطب",
+          "انخفاض ضغط الدم وغياب البول",
+          "أصوات أمعاء نشطة"
         ],
         correctIndex: 2,
         explanation: "Hypovolaemia needs urgent IV fluids.",
@@ -6938,6 +9722,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Leaving soiled",
           "Gentle cleansing and barrier cream"
         ],
+        optionsAr: [
+          "الفرك",
+          "البودرة على جلد رطب",
+          "تركه ملوثاً",
+          "التنظيف اللطيف وكريم حاجز"
+        ],
         correctIndex: 3,
         explanation: "Barrier protection prevents breakdown.",
         explanationAr: "التنظيف اللطيف والكريم الحاجز يمنعان تلف الجلد."
@@ -6951,6 +9741,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Give it",
           "Double dose",
           "Give with antibiotics"
+        ],
+        optionsAr: [
+          "النصح بعدم استخدامه والإبلاغ لأنه قد يفاقم العدوى أو التهاب القولون",
+          "إعطاؤه",
+          "مضاعفة الجرعة",
+          "الإعطاء مع المضادات الحيوية"
         ],
         correctIndex: 0,
         explanation: "Antimotility drugs can be dangerous in invasive infection.",
@@ -6966,6 +9762,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Work with gloves only",
           "Work if feeling better"
         ],
+        optionsAr: [
+          "العودة في اليوم التالي",
+          "البقاء خارج العمل حتى مرور 48 ساعة دون أعراض",
+          "العمل بالقفازات فقط",
+          "العمل في حال الشعور بتحسن"
+        ],
         correctIndex: 1,
         explanation: "This limits outbreak spread.",
         explanationAr: "البقاء بعيداً عن العمل حتى 48 ساعة بلا أعراض يحد من التفشي."
@@ -6979,6 +9781,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Double the feed",
           "Review medicines, feed hang time and rate",
           "Add laxatives"
+        ],
+        optionsAr: [
+          "إيقاف جميع السوائل",
+          "مضاعفة التغذية",
+          "مراجعة الأدوية، وقت تعليق التغذية ومعدلها",
+          "إضافة ملينات"
         ],
         correctIndex: 2,
         explanation: "Medicines such as sorbitol and contaminated feeds are common causes.",
@@ -7005,6 +9813,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Pale and dry",
           "Purple"
         ],
+        optionsAr: [
+          "وردي إلى أحمر ورطب",
+          "أسود",
+          "شاحب وجاف",
+          "بنفسجي"
+        ],
         correctIndex: 0,
         explanation: "Good blood supply gives a pink to red moist appearance.",
         explanationAr: "التروية الجيدة تعطي مظهراً وردياً إلى أحمر رطباً."
@@ -7018,6 +9832,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Ileostomy",
           "Descending colostomy",
           "Urostomy only"
+        ],
+        optionsAr: [
+          "فغرة القولون السيني",
+          "فغرة اللفائفي",
+          "فغرة القولون النازل",
+          "فغرة البول فقط"
         ],
         correctIndex: 1,
         explanation: "Small bowel content has not had water absorbed.",
@@ -7033,6 +9853,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "When one third to one half full",
           "Weekly"
         ],
+        optionsAr: [
+          "فقط عندما تمتلئ",
+          "مرة يومياً",
+          "عندما تمتلئ من ثلثها إلى نصفها",
+          "أسبوعياً"
+        ],
         correctIndex: 2,
         explanation: "A heavy bag may leak or detach.",
         explanationAr: "الكيس ثقيل عند امتلائه بثلث إلى نصفه وقد يسرب أو ينفصل."
@@ -7046,6 +9872,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Infection only",
           "Dehydration",
           "Ischaemia"
+        ],
+        optionsAr: [
+          "الشفاء الطبيعي",
+          "عدوى فقط",
+          "الجفاف",
+          "نقص التروية الدموية"
         ],
         correctIndex: 3,
         explanation: "Poor perfusion needs urgent surgical review.",
@@ -7061,6 +9893,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Much larger than the stoma",
           "Without measuring"
         ],
+        optionsAr: [
+          "أكبر من الفغرة بنحو 2 مم",
+          "أصغر من الفغرة",
+          "أكبر بكثير من الفغرة",
+          "دون قياس"
+        ],
         correctIndex: 0,
         explanation: "This protects skin without constricting the stoma.",
         explanationAr: "فتحة اللاصق أكبر 2 مم من الفغرة تحمي الجلد دون ضغط."
@@ -7074,6 +9912,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "One with a new ileostomy",
           "One with a healed colostomy",
           "One with an intact bowel"
+        ],
+        optionsAr: [
+          "مريض لديه فغرة القولون السيني",
+          "مريض لديه فغرة لفائفي جديدة",
+          "مريض لديه فغرة قولون ملتئمة",
+          "مريض لديه أمعاء سليمة"
         ],
         correctIndex: 1,
         explanation: "Ileostomy output is high in fluid and sodium.",
@@ -7089,6 +9933,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Check appliance fit and refer to the stoma nurse",
           "Change daily without checking"
         ],
+        optionsAr: [
+          "استخدام قاعدة أصغر",
+          "وضع زيت",
+          "التحقق من ملائمة الجهاز والإحالة إلى ممرض الفغرة",
+          "التغيير يومياً دون تحقق"
+        ],
         correctIndex: 2,
         explanation: "Ill-fitting appliances and leakage commonly cause skin damage.",
         explanationAr: "عدم ملاءمة الجهاز والتسرب يسببان تلف الجلد غالباً."
@@ -7102,6 +9952,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Constipation only",
           "Allergy",
           "Food blockage"
+        ],
+        optionsAr: [
+          "وظيفة طبيعية",
+          "إمساك فقط",
+          "حساسية",
+          "انسداد طعامي"
         ],
         correctIndex: 3,
         explanation: "High-fibre foods can obstruct the narrow ileostomy.",
@@ -7117,6 +9973,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Do all care without involvement",
           "Delay teaching until discharge"
         ],
+        optionsAr: [
+          "إشراك المريض باكراً وتوفير الخصوصية ودعم الأقران",
+          "تجنب النقاش",
+          "القيام بكل الرعاية دون إشراك",
+          "تأجيل التعليم حتى الخروج"
+        ],
         correctIndex: 0,
         explanation: "Early involvement builds confidence.",
         explanationAr: "المشاركة المبكرة للمريض مع الخصوصية والدعم تبني الثقة."
@@ -7130,6 +9992,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Document as expected and continue monitoring",
           "Remove the appliance",
           "Apply pressure"
+        ],
+        optionsAr: [
+          "استدعاء جراحة الطوارئ",
+          "توثيق ذلك كأمر متوقع ومتابعة المراقبة",
+          "إزالة الجهاز",
+          "تطبيق ضغط"
         ],
         correctIndex: 1,
         explanation: "Postoperative oedema is normal and reduces over weeks.",
@@ -7145,6 +10013,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Refer to the stoma nurse for convex appliance review",
           "Stop pouching"
         ],
+        optionsAr: [
+          "استخدام لاصق حول الحافة",
+          "قص فتحة كبيرة جداً",
+          "الإحالة إلى ممرض الفغرة لتقييم الجهاز المحدب",
+          "إيقاف التكييس"
+        ],
         correctIndex: 2,
         explanation: "Specialist assessment can select suitable convex products.",
         explanationAr: "تقييم أخصائي الفغرة يختار منتجات محدبة مناسبة."
@@ -7158,6 +10032,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Give laxatives",
           "Reassure only",
           "Assess hydration and report high output"
+        ],
+        optionsAr: [
+          "تقييد السوائل",
+          "إعطاء ملينات",
+          "الطمأنة فقط",
+          "تقييم حالة الإماهة والإبلاغ عن الإفراز المرتفع"
         ],
         correctIndex: 3,
         explanation: "High output risks dehydration and electrolyte loss.",
@@ -7184,6 +10064,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Weight gain",
           "Moist mouth"
         ],
+        optionsAr: [
+          "ارتفاع كمية البول",
+          "انخفاض كمية البول، العطش، وجفاف الأغشية المخاطية",
+          "زيادة الوزن",
+          "فم رطب"
+        ],
         correctIndex: 1,
         explanation: "These are classic signs of fluid deficit.",
         explanationAr: "قلة البول والعطش وجفاف المخاطية علامات نقص السوائل الكلاسيكية."
@@ -7197,6 +10083,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Calculate fluids",
           "Structure handover communication",
           "Assess pain"
+        ],
+        optionsAr: [
+          "قياس مؤشر كتلة الجسم",
+          "حساب السوائل",
+          "تنظيم التواصل عند تسليم وتسلم الحالة (Handover)",
+          "تقييم الألم"
         ],
         correctIndex: 2,
         explanation: "It makes communication clear and concise.",
@@ -7212,6 +10104,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Senna",
           "Codeine"
         ],
+        optionsAr: [
+          "الفورسيميد",
+          "اللاكتولوز",
+          "السينا",
+          "الكودايين"
+        ],
         correctIndex: 3,
         explanation: "Opioids such as codeine slow bowel motility and cause constipation.",
         explanationAr: "الأفيونات مثل الكودايين تبطئ حركة الأمعاء وتسبب الإمساك."
@@ -7225,6 +10123,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Physiotherapist only",
           "Pharmacist only",
           "Porter"
+        ],
+        optionsAr: [
+          "أخصائي النطق واللغة",
+          "أخصائي العلاج الطبيعي فقط",
+          "الصيدلي فقط",
+          "عامل النقل (Porter)"
         ],
         correctIndex: 0,
         explanation: "They assess swallow safety and texture needs.",
@@ -7240,6 +10144,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Give loperamide",
           "Weigh daily"
         ],
+        optionsAr: [
+          "تقديم وجبة خفيفة",
+          "تصعيد الحالة والبدء بالإنعاش بالسوائل",
+          "إعطاء اللوبراميد",
+          "الوزن يومياً"
+        ],
         correctIndex: 1,
         explanation: "Hypovolaemia threatens perfusion and takes priority.",
         explanationAr: "نقص الحجم يهدد التروية وهو الأولوية قبل أي شيء."
@@ -7253,6 +10163,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Continue unchanged",
           "Request a medication review",
           "Stop fluids"
+        ],
+        optionsAr: [
+          "مضاعفة الجرعة",
+          "الاستمرار دون تغيير",
+          "طلب مراجعة الأدوية",
+          "إيقاف السوائل"
         ],
         correctIndex: 2,
         explanation: "These may need temporary withholding during dehydration.",
@@ -7268,6 +10184,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Bed plan",
           "Early warning score with fluid balance chart"
         ],
+        optionsAr: [
+          "نموذج النظام الغذائي فقط",
+          "سجل الزوار",
+          "مخطط الأسرة",
+          "مؤشر الإنذار المبكر مع مخطط توازن السوائل"
+        ],
         correctIndex: 3,
         explanation: "Trends in vital signs and balance reveal change.",
         explanationAr: "اتجاهات العلامات الحيوية والتوازن تكشف التغير."
@@ -7281,6 +10203,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "They raise potassium only",
           "They cause constipation only",
           "They lower blood sugar"
+        ],
+        optionsAr: [
+          "فهي تقلل التروية الكلوية",
+          "فهي ترفع البوتاسيوم فقط",
+          "فهي تسبب الإمساك فقط",
+          "فهي تخفض سكر الدم"
         ],
         correctIndex: 0,
         explanation: "They reduce prostaglandin-mediated renal blood flow.",
@@ -7296,6 +10224,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Avoid all fluids",
           "Share towels"
         ],
+        optionsAr: [
+          "الصيام لمدة أسبوع",
+          "النظافة الشخصية لليدين، السوائل، وعلامات التحذير",
+          "تجنب جميع السوائل",
+          "مشاركة المناشف"
+        ],
         correctIndex: 1,
         explanation: "This prevents spread and recurrence of dehydration.",
         explanationAr: "نظافة اليدين والسوائل ومعرفة علامات الإنذار تمنع الانتشار."
@@ -7309,6 +10243,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "High calcium",
           "Low potassium",
           "High magnesium"
+        ],
+        optionsAr: [
+          "ارتفاع الصوديوم فقط",
+          "ارتفاع الكالسيوم",
+          "انخفاض البوتاسيوم",
+          "ارتفاع المغنيسيوم"
         ],
         correctIndex: 2,
         explanation: "Diuretic and stool losses cause hypokalaemia.",
@@ -7324,6 +10264,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Dressing only",
           "Dietitian review, skin protection and treating diarrhoea cause"
         ],
+        optionsAr: [
+          "الراحة في السرير فقط",
+          "الصيام",
+          "الضماد فقط",
+          "مراجعة أخصائي التغذية، حماية الجلد، ومعالجة سبب الإسهال"
+        ],
         correctIndex: 3,
         explanation: "Nutrition, skin integrity and bowel control interact.",
         explanationAr: "التغذية وسلامة الجلد وضبط الأمعاء تتفاعل ويحتاج كل منها خطة."
@@ -7337,6 +10283,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Only the diagnosis",
           "Patient's address",
           "Only vital signs from admission"
+        ],
+        optionsAr: [
+          "المدخلات والمخرجات الحالية، الاتجاهات، وطلب واضح",
+          "التشخيص فقط",
+          "عنوان المريض",
+          "العلامات الحيوية عند القبول فقط"
         ],
         correctIndex: 0,
         explanation: "Specific data and a recommendation make handover actionable.",
@@ -7363,6 +10315,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "MUST",
           "Waterlow only for falls"
         ],
+        optionsAr: [
+          "برادين (Braden)",
+          "غلاسكو (Glasgow)",
+          "MUST",
+          "واترلو (Waterlow) للسقوط فقط"
+        ],
         correctIndex: 2,
         explanation: "MUST is a validated nutrition screening tool.",
         explanationAr: "MUST أداة فحص تغذوية موثقة ومعتمدة عالمياً في المستشفيات."
@@ -7376,6 +10334,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Water alone",
           "Wipes only",
           "Soap and water"
+        ],
+        optionsAr: [
+          "جل الكحول فقط",
+          "الماء وحده",
+          "المناديل المبللة فقط",
+          "الماء والصابون"
         ],
         correctIndex: 3,
         explanation: "Alcohol gel is ineffective against spores.",
@@ -7391,6 +10355,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Haematuria",
           "Dysuria"
         ],
+        optionsAr: [
+          "البراز الأسود القطراني (Melena)",
+          "الإسهال الدهني (Steatorrhoea)",
+          "بيلة دموية (Haematuria)",
+          "عسر التبول (Dysuria)"
+        ],
         correctIndex: 0,
         explanation: "It indicates digested upper GI blood.",
         explanationAr: "الميلينا براز أسود يدل على دم مهضوم من الجهاز الهضمي العلوي."
@@ -7404,6 +10374,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Identify unstable findings using ABCs",
           "Pick the first option",
           "Choose the most familiar drug"
+        ],
+        optionsAr: [
+          "اختر الخيار الأطول",
+          "تحديد النتائج غير المستقرة باستخدام تقييم (ABCs)",
+          "اختر الخيار الأول",
+          "اختر الدواء الأكثر مألوفية"
         ],
         correctIndex: 1,
         explanation: "Life-threatening instability always takes priority over routine needs.",
@@ -7419,6 +10395,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Coughing, breathlessness and fever",
           "Mild thirst"
         ],
+        optionsAr: [
+          "جوع خفيف",
+          "أصوات الأمعاء الطبيعية",
+          "السعال، ضيق التنفس، والحمى",
+          "عطش خفيف"
+        ],
         correctIndex: 2,
         explanation: "These suggest aspiration.",
         explanationAr: "السعال وضيق النفس والحمى توحي بالاستنشاق وتحتاج تقييماً."
@@ -7432,6 +10414,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Change bags daily",
           "Use prophylactic antibiotics",
           "Review need daily and remove early"
+        ],
+        optionsAr: [
+          "الري بشكل روتيني",
+          "تغيير الأكياس يومياً",
+          "استخدام المضادات الحيوية الوقائية",
+          "مراجعة الحاجة يومياً وإزالتها مبكراً"
         ],
         correctIndex: 3,
         explanation: "Fewer catheter days mean lower risk.",
@@ -7447,6 +10435,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Poor skin turgor",
           "Low pulse pressure and thirst"
         ],
+        optionsAr: [
+          "خرخرة (Crackles)، الوذمة، وزيادة سريعة في الوزن",
+          "جفاف الأغشية المخاطية",
+          "ضعف مرونة الجلد (Skin turgor)",
+          "انخفاض ضغط النبض والعطش"
+        ],
         correctIndex: 0,
         explanation: "Excess fluid causes pulmonary and peripheral congestion.",
         explanationAr: "الخراخر والوذمة وزيادة الوزن السريعة علامات فرط سوائل."
@@ -7460,6 +10454,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Rectal bleeding with weight loss",
           "Daily soft stool",
           "Occasional bloating"
+        ],
+        optionsAr: [
+          "براز بني متماسك",
+          "نزيف مستقيمي مع فقدان الوزن",
+          "براز لين يومياً",
+          "انتفاخ عرضي"
         ],
         correctIndex: 1,
         explanation: "These need investigation for serious disease.",
@@ -7475,6 +10475,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Reported urgently",
           "Cleaned only"
         ],
+        optionsAr: [
+          "تجاهله",
+          "تغطيته وتركه",
+          "الإبلاغ عنه بشكل عاجل",
+          "تنظيفه فقط"
+        ],
         correctIndex: 2,
         explanation: "A dusky stoma suggests ischaemia and needs urgent surgical review.",
         explanationAr: "الفغرة القاتمة توحي بنقص التروية وتحتاج مراجعة جراحية عاجلة."
@@ -7488,6 +10494,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Stable colostomy teaching",
           "Request for a snack",
           "Diarrhoea with BP 80/50 and falling urine"
+        ],
+        optionsAr: [
+          "إمساك لمدة يومين",
+          "تدريس مستقر لفتحة الإخراج (Colostomy)",
+          "طلب وجبة خفيفة",
+          "إسهال مع ضغط دم 80/50 وانخفاض إخراج البول"
         ],
         correctIndex: 3,
         explanation: "Hypovolaemia is life threatening.",
@@ -7503,6 +10515,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Calcium only high",
           "Sodium only high"
         ],
+        optionsAr: [
+          "الفوسفات",
+          "الكلوريد",
+          "الكالسيوم مرتفع فقط",
+          "الصوديوم مرتفع فقط"
+        ],
         correctIndex: 0,
         explanation: "Insulin surge shifts phosphate, potassium and magnesium into cells.",
         explanationAr: "ارتفاع الأنسولين ينقل الفوسفات والبوتاسيوم والمغنيسيوم إلى الخلايا."
@@ -7516,6 +10534,12 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
           "Eliminate unsafe options and rank by priority",
           "Avoid thinking",
           "Choose absolute words"
+        ],
+        optionsAr: [
+          "حدد دائماً الأول",
+          "استبعاد الخيارات غير الآمنة وترتيبها حسب الأولوية",
+          "تجنب التفكير",
+          "اختر الكلمات المطلقة"
         ],
         correctIndex: 1,
         explanation: "Systematic elimination improves accuracy.",
