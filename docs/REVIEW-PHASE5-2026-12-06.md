@@ -134,4 +134,12 @@ depth round for L6/L7, simulation scenario 2 + progress saving,
 live sync acceptance once SQL is applied.
 
 ## Publish record
-- (filled after push)
+- main: 7534e5e7 + f31a793b + 08a996c6 + b37f8eaf + 1fbcfb77
+  (125 files). Heads before push verified e36ca32b (main) /
+  22c24244 (gh-pages); no new Instinct commits to merge.
+- gh-pages: 9a072bb6 (content chunks + entry bundle split
+  AppEntry-p5a..d at module boundaries, each part node --check
+  clean, index + .nojekyll pushed last). Live index read back from
+  gh-pages referencing all four Phase 5 parts; site is a JS app with
+  no extractable text, so first open on Ahmed's phone remains his
+  check.
