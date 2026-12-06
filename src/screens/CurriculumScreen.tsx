@@ -38,9 +38,9 @@ const STATE_LABEL: Record<CompetencyView['state'], string> = {
 
 const STATE_COLOR: Record<CompetencyView['state'], string> = {
   'not-started': COLORS.mutedDark,
-  developing: '#FFB020',
+  developing: COLORS.warning,
   competent: COLORS.cyan,
-  strong: '#34D399',
+  strong: COLORS.successBright,
 };
 
 const DAY_MS = 24 * 60 * 60 * 1000;
@@ -102,7 +102,7 @@ export default function CurriculumScreen({ navigation }: Props) {
           <Text style={styles.note}>
             {'Competent is not a feeling: it needs enough separate results, from more than one kind of activity, at the required score, recent enough to still count. Nothing here is based on opening a lesson.'}
           </Text>
-          <Pressable onPress={() => void refresh()} style={styles.button}>
+          <Pressable onPress={() => void refresh()} style={styles.button} accessibilityRole="button">
             <Text style={styles.buttonText}>{'Refresh'}</Text>
           </Pressable>
         </Glass>
@@ -115,7 +115,7 @@ export default function CurriculumScreen({ navigation }: Props) {
                 <Text style={styles.rowTitle}>{`${recommendation.title} — ${STATE_LABEL[recommendation.state]}`}</Text>
                 <Text style={styles.note}>{recommendation.reason}</Text>
                 {recommendation.steps.map((step) => (
-                  <Pressable key={`${recommendation.competencyId}-${step.kind}-${step.id}`} onPress={() => openStep(step.kind, step.id)} style={styles.step}>
+                  <Pressable key={`${recommendation.competencyId}-${step.kind}-${step.id}`} onPress={() => openStep(step.kind, step.id)} style={styles.step} accessibilityRole="button">
                     <Text style={styles.stepKind}>{step.action}</Text>
                     <Text style={styles.stepLabel}>{step.label}</Text>
                   </Pressable>
@@ -154,7 +154,7 @@ export default function CurriculumScreen({ navigation }: Props) {
             views.map((view) => {
               const explained = open === view.competencyId ? explainCompetency(records, view.competencyId, now) : null;
               return (
-                <Pressable key={view.competencyId} onPress={() => setOpen(open === view.competencyId ? null : view.competencyId)} style={styles.row}>
+                <Pressable key={view.competencyId} onPress={() => setOpen(open === view.competencyId ? null : view.competencyId)} style={styles.row} accessibilityRole="button">
                   <Text style={styles.rowTitle}>{view.title}</Text>
                   <Text style={{ color: STATE_COLOR[view.state], fontSize: FONT_SIZE.xs, fontWeight: '700' }}>
                     {`${STATE_LABEL[view.state]} · ${view.score}% · confidence ${view.confidence}% · ${view.evidenceCount} result${view.evidenceCount === 1 ? '' : 's'} · ${view.trend}`}
@@ -188,7 +188,7 @@ const styles = StyleSheet.create({
   cardTitle: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700' },
   cardSub: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 19 },
   note: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, lineHeight: 16 },
-  warn: { color: '#FFB020', fontSize: FONT_SIZE.xs, fontWeight: '700', lineHeight: 16 },
+  warn: { color: COLORS.warning, fontSize: FONT_SIZE.xs, fontWeight: '700', lineHeight: 16 },
   row: { gap: 3, paddingVertical: 6 },
   rowTitle: { color: COLORS.text, fontSize: FONT_SIZE.sm, fontWeight: '700' },
   block: { gap: 4, paddingVertical: 6 },
@@ -196,7 +196,7 @@ const styles = StyleSheet.create({
     paddingVertical: 8,
     paddingHorizontal: SPACING.sm,
     borderRadius: RADIUS.md,
-    backgroundColor: 'rgba(255,255,255,0.04)',
+    backgroundColor: COLORS.glass1,
   },
   stepKind: { color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '700' },
   stepLabel: { color: COLORS.text, fontSize: FONT_SIZE.sm },

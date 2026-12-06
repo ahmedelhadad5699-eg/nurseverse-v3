@@ -23,7 +23,7 @@ import { isDue } from '../agents/reviewQueue';
 import { DIAGNOSTIC_CATEGORIES, DIAGNOSTIC_QUESTIONS } from '../diagnostic/questions';
 import { buildStudyPlan, loadDiagnosticResult, scoreDiagnostic } from '../diagnostic/logic';
 import { isFeatureEnabled } from '../config/featureFlags';
-import { COLORS } from '../theme';
+import { COLORS, CATEGORY, whiteAlpha, GRADIENTS, cyanAlpha } from '../theme';
 
 type AppNavigation = NavigationProp<
   RootStackParamList & TabParamList & { DoctorChannels: undefined; Community: undefined; Library: undefined }
@@ -214,23 +214,23 @@ function Inner({ navigation }: HomeScreenProps) {
           </Pressable>
           <Pressable onPress={() => go('Notifications')} accessibilityRole="button" accessibilityLabel="Notifications" style={hb}>
             <Ionicons name="notifications-outline" size={21} color={UI.text} />
-            {unread > 0 ? <View style={{ position: 'absolute', top: -4, right: -4, minWidth: 18, height: 18, borderRadius: 9, backgroundColor: '#E5343F', alignItems: 'center', justifyContent: 'center', paddingHorizontal: 4 }}><Text style={{ color: '#fff', fontSize: 10, fontWeight: '800' }}>{unread > 9 ? '9+' : String(unread)}</Text></View> : null}
+            {unread > 0 ? <View style={{ position: 'absolute', top: -4, right: -4, minWidth: 18, height: 18, borderRadius: 9, backgroundColor: COLORS.badgeDanger, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 4 }}><Text style={{ color: COLORS.white, fontSize: 10, fontWeight: '800' }}>{unread > 9 ? '9+' : String(unread)}</Text></View> : null}
           </Pressable>
         </View>
 
         {/* search */}
-        <View style={{ marginTop: 14, height: 46, borderRadius: 16, borderWidth: 1, borderColor: 'rgba(0,200,230,0.35)', backgroundColor: 'rgba(255,255,255,0.05)', flexDirection: 'row', alignItems: 'center', paddingHorizontal: 14, gap: 10 }}>
+        <View style={{ marginTop: 14, height: 46, borderRadius: 16, borderWidth: 1, borderColor: cyanAlpha(0.35), backgroundColor: whiteAlpha(0.05), flexDirection: 'row', alignItems: 'center', paddingHorizontal: 14, gap: 10 }}>
           <Ionicons name="search" size={18} color={UI.muted} />
           <TextInput value={searchQuery} onChangeText={setSearchQuery} placeholder="Search lessons, topics, or anything..." placeholderTextColor={UI.muted}
             accessibilityLabel="Search lessons, topics, or anything" style={{ flex: 1, minWidth: 0, color: UI.text, fontSize: 14, paddingVertical: 0, outlineStyle: 'none' } as never} />
-          {searchQuery ? <Pressable onPress={() => setSearchQuery('')} accessibilityLabel="Clear search"><Ionicons name="close-circle" size={18} color={UI.muted} /></Pressable> : null}
+          {searchQuery ? <Pressable onPress={() => setSearchQuery('')} accessibilityLabel="Clear search" accessibilityRole="button"><Ionicons name="close-circle" size={18} color={UI.muted} /></Pressable> : null}
         </View>
         {searchQuery.trim().length > 0 ? (
           <Glass style={{ marginTop: 8, padding: 10 }}>
             {results.length === 0 ? (
               <Text style={{ color: UI.muted, fontSize: 13 }}>{`Nothing found for "${searchQuery.trim()}". Try a lesson, disease or quiz name.`}</Text>
             ) : results.map((r) => (
-              <Pressable key={r.key} onPress={r.go} accessibilityLabel={`${r.kind} ${r.title}`} style={{ paddingVertical: 7 }}>
+              <Pressable key={r.key} onPress={r.go} accessibilityLabel={`${r.kind} ${r.title}`} style={{ minHeight: 44, justifyContent: 'center', paddingVertical: 7 }} accessibilityRole="button">
                 <Text style={{ color: UI.cyan, fontSize: 10, fontWeight: '800' }}>{r.kind.toUpperCase()}</Text>
                 <Text numberOfLines={1} style={{ color: UI.text, fontSize: 14, fontWeight: '700' }}>{r.title}</Text>
                 <Text numberOfLines={1} style={{ color: UI.muted, fontSize: 12 }}>{r.sub}</Text>
@@ -243,15 +243,15 @@ function Inner({ navigation }: HomeScreenProps) {
         <Hero style={{ marginTop: 16 }}>
           <View style={{ flexDirection: 'row', alignItems: 'flex-start' }}>
             <View style={{ flex: 1 }}>
-              <Text style={{ color: '#E9F3FC', fontSize: 15 }}>Welcome back,</Text>
-              <Text numberOfLines={1} style={{ color: '#fff', fontSize: name.length > 13 ? 22 : 28, fontWeight: '800', marginTop: 2 }}>{name}</Text>
-              <Text style={{ color: '#E9F3FC', fontSize: 12.5, marginTop: 8 }}>
-                <Text style={{ color: '#3FE6F2', fontWeight: '800' }}>{`Level ${levelNo}`}</Text>{`   ·   ${overallPct}% complete`}
+              <Text style={{ color: COLORS.textSoft, fontSize: 15 }}>Welcome back,</Text>
+              <Text numberOfLines={1} style={{ color: COLORS.white, fontSize: name.length > 13 ? 22 : 28, fontWeight: '800', marginTop: 2 }}>{name}</Text>
+              <Text style={{ color: COLORS.textSoft, fontSize: 12.5, marginTop: 8 }}>
+                <Text style={{ color: COLORS.cyan, fontWeight: '800' }}>{`Level ${levelNo}`}</Text>{`   ·   ${overallPct}% complete`}
               </Text>
             </View>
             <Mascot size={72} />
           </View>
-          <View style={{ height: 8, borderRadius: 4, backgroundColor: 'rgba(255,255,255,0.18)', marginTop: 12, overflow: 'hidden' }}>
+          <View style={{ height: 8, borderRadius: 4, backgroundColor: COLORS.glassStrong, marginTop: 12, overflow: 'hidden' }}>
             <View style={{ width: `${overallPct}%`, height: '100%', backgroundColor: UI.cyan, borderRadius: 4 }} />
           </View>
           <View style={{ marginTop: 16 }}>
@@ -285,12 +285,12 @@ function Inner({ navigation }: HomeScreenProps) {
 
         {/* quick actions */}
         <View style={{ flexDirection: 'row', gap: 10, marginTop: 14 }}>
-          <Stat icon="flame" value={String(streak)} label={streak === 0 ? 'Day streak, start today' : 'Day streak'} tint="#FF7A3D" />
+          <Stat icon="flame" value={String(streak)} label={streak === 0 ? 'Day streak, start today' : 'Day streak'} tint={COLORS.streak} />
           <Stat icon="school" value={`${completedCount}`} label={`of ${TOTAL_LESSONS} lessons done`} tint={UI.cyan} />
         </View>
         <View style={{ flexDirection: 'row', gap: 10, marginTop: 10 }}>
-          <Stat icon="document-text" value={String(attempted)} label="Quizzes attempted" tint="#8B5CF6" />
-          <Stat icon="trophy" value={avgScore === null ? '–' : `${avgScore}%`} label="Average best score" tint="#FFB020" />
+          <Stat icon="document-text" value={String(attempted)} label="Quizzes attempted" tint={CATEGORY.violet} />
+          <Stat icon="trophy" value={avgScore === null ? '–' : `${avgScore}%`} label="Average best score" tint={COLORS.warning} />
         </View>
         <View style={{ flexDirection: 'row', gap: 8, marginTop: 14, flexWrap: 'wrap' }}>
           <Pressable onPress={goNext} accessibilityRole="button" accessibilityLabel="Continue Learning"><Pill on icon="play" label="Continue Learning" /></Pressable>
@@ -313,7 +313,7 @@ function Inner({ navigation }: HomeScreenProps) {
           <Text style={{ color: UI.text, fontSize: 17, fontWeight: '800', marginTop: 3 }}>{nextLesson ? nextLesson.title : 'Every lesson is done'}</Text>
           {nextLesson ? <Text style={{ color: UI.muted, fontSize: 12.5, marginTop: 3 }}>{nextLesson.subtitle}</Text> : null}
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 12 }}>
-            <View style={{ flex: 1, height: 8, borderRadius: 4, backgroundColor: 'rgba(255,255,255,0.12)', overflow: 'hidden' }}>
+            <View style={{ flex: 1, height: 8, borderRadius: 4, backgroundColor: COLORS.glass3, overflow: 'hidden' }}>
               <View style={{ width: `${levelRow?.pct ?? 0}%`, height: '100%', backgroundColor: UI.cyan, borderRadius: 4 }} />
             </View>
             <Text style={{ color: UI.text, fontSize: 12 }}>{`${levelRow?.pct ?? 0}%`}</Text>
@@ -331,7 +331,7 @@ function Inner({ navigation }: HomeScreenProps) {
             return (
               <Pressable key={r.level} accessibilityRole="button" accessibilityLabel={`Level ${r.level}`}
                 onPress={() => (r.nextLessonId ? go('LessonDetail', { lessonId: r.nextLessonId }) : go('Specialties'))}
-                style={{ width: 128, borderRadius: 18, borderWidth: 1, borderColor: isCur ? UI.cyan : 'rgba(160,200,235,0.18)', backgroundColor: isCur ? 'rgba(0,229,255,0.12)' : 'rgba(255,255,255,0.05)', padding: 12, minHeight: 138 }}>
+                style={{ width: 128, borderRadius: 18, borderWidth: 1, borderColor: isCur ? UI.cyan : COLORS.borderGlass, backgroundColor: isCur ? COLORS.cyanDim : whiteAlpha(0.05), padding: 12, minHeight: 138 }}>
                 <Ionicons name={LEVEL_ICONS[i]} size={22} color={isCur ? UI.cyan : UI.text} />
                 <Text style={{ color: isCur ? UI.cyan : UI.text, fontSize: 14, fontWeight: '800', marginTop: 8 }}>{`Level ${r.level}`}</Text>
                 <Text numberOfLines={3} style={{ color: UI.muted, fontSize: 11, lineHeight: 15, marginTop: 2, flex: 1 }}>{r.title}</Text>
@@ -352,22 +352,22 @@ function Inner({ navigation }: HomeScreenProps) {
           {isFeatureEnabled('bodyMapExplorer') ? (
             <Pressable onPress={() => go('BodyMap')} accessibilityRole="button" accessibilityLabel="Body Map Explorer"><Tile icon="body" title="Body Map Explorer" sub="Lessons and questions by organ and system" c1={COLORS.cyanSoft} c2={COLORS.cyan} /></Pressable>
           ) : null}
-          <Pressable onPress={() => go('Store')} accessibilityRole="button" accessibilityLabel="Store"><Tile icon="bag" title="Store" sub="Study resources" c1="#FF8A3D" c2="#FF4D6D" /></Pressable>
-          <Pressable onPress={() => go('Forum')} accessibilityRole="button" accessibilityLabel="Forum"><Tile icon="chatbubbles" title="Forum" sub="Ask and discuss" c1="#3B7BFF" c2="#8B5CF6" /></Pressable>
-          <Pressable onPress={() => go('Challenges')} accessibilityRole="button" accessibilityLabel="Challenges"><Tile icon="trophy" title="Challenges" sub="Daily goals and badges" c1="#FFB020" c2="#FF7A3D" /></Pressable>
-          <Pressable onPress={() => go('DoctorChannels')} accessibilityRole="button" accessibilityLabel="Doctor Channels"><Tile icon="medkit" title="Doctor Channels" sub="Specialty learning tracks" c1="#00C2E6" c2="#3B7BFF" /></Pressable>
+          <Pressable onPress={() => go('Store')} accessibilityRole="button" accessibilityLabel="Store"><Tile icon="bag" title="Store" sub="Study resources" c1={COLORS.streak} c2={COLORS.danger} /></Pressable>
+          <Pressable onPress={() => go('Forum')} accessibilityRole="button" accessibilityLabel="Forum"><Tile icon="chatbubbles" title="Forum" sub="Ask and discuss" c1={CATEGORY.blue} c2={CATEGORY.violet} /></Pressable>
+          <Pressable onPress={() => go('Challenges')} accessibilityRole="button" accessibilityLabel="Challenges"><Tile icon="trophy" title="Challenges" sub="Daily goals and badges" c1={COLORS.warning} c2={COLORS.streak} /></Pressable>
+          <Pressable onPress={() => go('DoctorChannels')} accessibilityRole="button" accessibilityLabel="Doctor Channels"><Tile icon="medkit" title="Doctor Channels" sub="Specialty learning tracks" c1={GRADIENTS.cta[1]} c2={CATEGORY.blue} /></Pressable>
         </View>
 
         {/* community */}
         <SectionTitle action="View All" onAction={() => go('Forum')}>Community</SectionTitle>
         <Glass style={{ gap: 12 }}>
           {posts.length === 0 ? (
-            <Pressable onPress={() => go('Community')} accessibilityLabel="Open Community">
+            <Pressable onPress={() => go('Community')} accessibilityLabel="Open Community" accessibilityRole="button">
               <Text style={{ color: UI.text, fontSize: 14, fontWeight: '700' }}>No community posts yet</Text>
               <Text style={{ color: UI.muted, fontSize: 12, marginTop: 3 }}>Join a specialty group and write the first post. لا منشورات بعد — انضم لمجموعة تخصص واكتب أول منشور.</Text>
             </Pressable>
           ) : posts.map((p) => (
-            <Pressable key={p.id} onPress={() => go('Forum')} accessibilityLabel={`Post ${p.title}`}>
+            <Pressable key={p.id} onPress={() => go('Forum')} accessibilityLabel={`Post ${p.title}`} accessibilityRole="button">
               <Text numberOfLines={1} style={{ color: UI.text, fontSize: 14, fontWeight: '700' }}>{p.title}</Text>
               <Text style={{ color: UI.muted, fontSize: 11.5, marginTop: 3 }}>{`${(forum.replies[p.id] ?? []).length} replies`}</Text>
             </Pressable>
@@ -394,7 +394,7 @@ function Inner({ navigation }: HomeScreenProps) {
   );
 }
 
-const hb = { width: 42, height: 42, borderRadius: 14, backgroundColor: 'rgba(255,255,255,0.07)', borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' } as const;
+const hb = { width: 44, height: 44, borderRadius: 14, backgroundColor: COLORS.glass2, borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' } as const;
 
 export default function HomeScreen({ navigation }: HomeScreenProps) {
   return <Inner navigation={navigation} />;

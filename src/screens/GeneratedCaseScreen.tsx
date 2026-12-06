@@ -16,7 +16,7 @@ import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
 import ScreenShell from '../components/ScreenShell';
 import { Glass } from '../ui/kit2';
-import { COLORS, FONT_SIZE, RADIUS, SPACING } from '../theme';
+import { COLORS, FONT_SIZE, RADIUS, SPACING, whiteAlpha } from '../theme';
 import { CASE_TEMPLATES } from '../data/caseTemplates';
 import {
   DIFFICULTIES,
@@ -148,8 +148,7 @@ export default function GeneratedCaseScreen({ navigation, route }: Props) {
                 setLast(null);
                 setFinished(false);
               }}
-              style={[styles.chip, item.id === templateId && styles.chipOn]}
-            >
+              style={[styles.chip, item.id === templateId && styles.chipOn]} accessibilityRole="button">
               <Text style={[styles.chipText, item.id === templateId && styles.chipTextOn]}>{item.title}</Text>
             </Pressable>
           ))}
@@ -162,8 +161,7 @@ export default function GeneratedCaseScreen({ navigation, route }: Props) {
                   setInstance(null);
                   setState(null);
                 }}
-                style={[styles.chip, level === difficulty && styles.chipOn]}
-              >
+                style={[styles.chip, level === difficulty && styles.chipOn]} accessibilityRole="button">
                 <Text style={[styles.chipText, level === difficulty && styles.chipTextOn]}>{DIFFICULTY_LABEL[level]}</Text>
               </Pressable>
             ))}
@@ -176,12 +174,11 @@ export default function GeneratedCaseScreen({ navigation, route }: Props) {
                 setSeed(next);
                 begin(next);
               }}
-              style={styles.button}
-            >
+              style={styles.button} accessibilityRole="button">
               <Text style={styles.buttonText}>{'New patient'}</Text>
             </Pressable>
             {!instance ? (
-              <Pressable onPress={() => begin()} style={styles.button}>
+              <Pressable onPress={() => begin()} style={styles.button} accessibilityRole="button">
                 <Text style={styles.buttonText}>{preview ? 'Preview this case' : 'Start case'}</Text>
               </Pressable>
             ) : null}
@@ -246,15 +243,15 @@ export default function GeneratedCaseScreen({ navigation, route }: Props) {
                 {instance.decisions
                   .filter((decision) => !state.taken.includes(decision.id))
                   .map((decision) => (
-                    <Pressable key={decision.id} onPress={() => choose(decision.id)} style={styles.step}>
+                    <Pressable key={decision.id} onPress={() => choose(decision.id)} style={styles.step} accessibilityRole="button">
                       <Text style={styles.stepLabel}>{decision.label}</Text>
                     </Pressable>
                   ))}
                 <View style={styles.chipRow}>
-                  <Pressable onPress={wait} style={styles.button}>
+                  <Pressable onPress={wait} style={styles.button} accessibilityRole="button">
                     <Text style={styles.buttonText}>{'Wait 15 minutes and reassess'}</Text>
                   </Pressable>
-                  <Pressable onPress={() => void finish()} style={styles.button}>
+                  <Pressable onPress={() => void finish()} style={styles.button} accessibilityRole="button">
                     <Text style={styles.buttonText}>{'End the case'}</Text>
                   </Pressable>
                 </View>
@@ -298,10 +295,10 @@ export default function GeneratedCaseScreen({ navigation, route }: Props) {
                   <Text style={styles.note}>{'Recorded to your competency evidence for this case.'}</Text>
                 )}
                 <View style={styles.chipRow}>
-                  <Pressable onPress={() => begin(seed + 1)} style={styles.button}>
+                  <Pressable onPress={() => begin(seed + 1)} style={styles.button} accessibilityRole="button">
                     <Text style={styles.buttonText}>{'Play a new patient'}</Text>
                   </Pressable>
-                  <Pressable onPress={() => navigation?.navigate('ClinicalCoach')} style={styles.button}>
+                  <Pressable onPress={() => navigation?.navigate('ClinicalCoach')} style={styles.button} accessibilityRole="button">
                     <Text style={styles.buttonText}>{'Open the coach'}</Text>
                   </Pressable>
                 </View>
@@ -320,24 +317,24 @@ const styles = StyleSheet.create({
   cardTitle: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700' },
   cardSub: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 19 },
   note: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, lineHeight: 16 },
-  warn: { color: '#FFB020', fontSize: FONT_SIZE.xs, fontWeight: '700', lineHeight: 16 },
+  warn: { color: COLORS.warning, fontSize: FONT_SIZE.xs, fontWeight: '700', lineHeight: 16 },
   label: { color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '700', marginTop: 4 },
   chipRow: { flexDirection: 'row', gap: 8, flexWrap: 'wrap', alignItems: 'center' },
   chip: {
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.16)',
+    borderColor: whiteAlpha(0.16),
     borderRadius: RADIUS.sm,
     paddingHorizontal: SPACING.sm,
     paddingVertical: 6,
   },
-  chipOn: { borderColor: COLORS.cyan, backgroundColor: 'rgba(34,211,238,0.12)' },
+  chipOn: { borderColor: COLORS.cyan, backgroundColor: COLORS.cyanDim },
   chipText: { color: COLORS.muted, fontSize: FONT_SIZE.xs, fontWeight: '600' },
   chipTextOn: { color: COLORS.cyan },
   readoutRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 6 },
   readout: {
     color: COLORS.text,
     fontSize: FONT_SIZE.xs,
-    backgroundColor: 'rgba(255,255,255,0.06)',
+    backgroundColor: COLORS.dividerGlass,
     borderRadius: RADIUS.sm,
     paddingHorizontal: 8,
     paddingVertical: 4,
@@ -346,7 +343,7 @@ const styles = StyleSheet.create({
     paddingVertical: 10,
     paddingHorizontal: SPACING.sm,
     borderRadius: RADIUS.md,
-    backgroundColor: 'rgba(255,255,255,0.04)',
+    backgroundColor: COLORS.glass1,
   },
   stepLabel: { color: COLORS.text, fontSize: FONT_SIZE.sm },
   block: { gap: 4, marginTop: 6 },

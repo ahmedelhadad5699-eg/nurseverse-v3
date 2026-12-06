@@ -77,13 +77,12 @@ export default function CalculatorScreen({ navigation, route }: CalculatorScreen
             onChangeText={(text) => setValues((prev) => ({ ...prev, [field.key]: text }))}
             placeholder={field.placeholder}
             placeholderTextColor={COLORS.mutedDark}
-            keyboardType="decimal-pad"
-          />
+            keyboardType="decimal-pad" accessibilityLabel={field.placeholder} />
         </View>
       ))}
 
       <Card style={styles.resultCard}>
-        <Text style={styles.resultTitle}>{config.resultLabel}</Text>
+        <Text style={styles.resultTitle} accessibilityLiveRegion="polite">{config.resultLabel}</Text>
         {result ? (
           <>
             <Text style={styles.resultValue}>{result.value}</Text>

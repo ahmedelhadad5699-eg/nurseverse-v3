@@ -18,7 +18,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import type { RootStackParamList } from '../navigation/types';
 import ScreenShell from '../components/ScreenShell';
 import { Glass, Pill, UI } from '../ui/kit2';
-import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
+import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles, cyanAlpha, whiteAlpha } from '../theme';
 import {
   applyAction,
   createRun,
@@ -123,7 +123,7 @@ export default function VirtualPatientScreen({ navigation, route }: VirtualPatie
             {result.categories.map((entry) => (
               <View key={entry.id} style={styles.catRow}>
                 <Text style={styles.catLabel}>{entry.label}</Text>
-                <View style={styles.barTrack}>
+                <View style={styles.barTrack} accessible accessibilityRole="progressbar" accessibilityLabel={`${entry.label} performance`} accessibilityValue={{ min: 0, max: 100, now: entry.pct, text: `${entry.pct}%` }}>
                   <View style={[styles.barFill, { width: `${entry.pct}%` }]} />
                 </View>
                 <Text style={styles.catPct}>{`${entry.passed}/${entry.total}`}</Text>
@@ -233,8 +233,7 @@ export default function VirtualPatientScreen({ navigation, route }: VirtualPatie
                       disabled={done}
                       accessibilityRole="button"
                       accessibilityLabel={action.label}
-                      style={[styles.actionRow, done && styles.actionDone]}
-                    >
+                      style={[styles.actionRow, done && styles.actionDone]} accessibilityState={{ disabled: !!(done) }}>
                       <Ionicons
                         name={done ? 'checkmark-circle' : 'ellipse-outline'}
                         size={18}
@@ -359,7 +358,7 @@ const styles = StyleSheet.create({
     minWidth: 96,
     padding: 8,
     borderRadius: RADIUS.sm,
-    backgroundColor: 'rgba(255,255,255,0.04)',
+    backgroundColor: COLORS.glass1,
     gap: 2,
   },
   numberLabel: { color: UI.muted, fontSize: 10.5 },
@@ -373,7 +372,7 @@ const styles = StyleSheet.create({
     gap: 10,
     paddingVertical: 9,
     borderTopWidth: 1,
-    borderTopColor: 'rgba(255,255,255,0.06)',
+    borderTopColor: COLORS.dividerGlass,
   },
   actionDone: { opacity: 0.45 },
   actionLabel: { color: UI.text, fontSize: 13.5, fontWeight: '700' },
@@ -382,16 +381,16 @@ const styles = StyleSheet.create({
   logLine: { color: UI.muted, fontSize: 11.5, lineHeight: 17 },
   catRow: { flexDirection: 'row', alignItems: 'center', gap: 8 },
   catLabel: { color: UI.text, fontSize: 12, width: 128 },
-  barTrack: { flex: 1, height: 6, borderRadius: 99, backgroundColor: 'rgba(255,255,255,0.10)' },
+  barTrack: { flex: 1, height: 6, borderRadius: 99, backgroundColor: COLORS.track },
   barFill: { height: '100%', borderRadius: 99, backgroundColor: COLORS.cyan },
   catPct: { color: UI.muted, fontSize: 11.5, width: 34, textAlign: 'right' },
-  errorLine: { color: COLORS.danger, fontSize: 12.5, lineHeight: 18 },
+  errorLine: { color: COLORS.dangerText, fontSize: 12.5, lineHeight: 18 },
   actions: { gap: 10 },
   ghost: {
     paddingVertical: 12,
     borderRadius: RADIUS.md,
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.14)',
+    borderColor: whiteAlpha(0.14),
     alignItems: 'center',
   },
   ghostText: { color: UI.muted, fontSize: 13.5, fontWeight: '700' },
@@ -402,10 +401,10 @@ const styles = StyleSheet.create({
     padding: 14,
     borderRadius: RADIUS.md,
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.08)',
-    backgroundColor: 'rgba(255,255,255,0.03)',
+    borderColor: whiteAlpha(0.08),
+    backgroundColor: COLORS.glassFaint,
   },
-  modeRowOn: { borderColor: COLORS.cyan, backgroundColor: 'rgba(25,227,245,0.08)' },
+  modeRowOn: { borderColor: COLORS.cyan, backgroundColor: cyanAlpha(0.08) },
   modeTitle: { color: UI.text, fontSize: 14, fontWeight: '800' },
   modeSub: { color: UI.muted, fontSize: 12 },
 });

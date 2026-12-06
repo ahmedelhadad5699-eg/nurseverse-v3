@@ -15,7 +15,7 @@ interface CardProps {
 export default function Card({ children, style, onPress, accessibilityLabel }: CardProps) {
   if (onPress) {
     return (
-      <TouchableOpacity style={[sharedStyles.card, style]} onPress={onPress} activeOpacity={0.85} accessibilityRole="button" accessibilityLabel={accessibilityLabel}>
+      <TouchableOpacity style={[sharedStyles.card, { minHeight: 44 }, style]} onPress={onPress} activeOpacity={0.85} accessibilityRole="button" accessibilityLabel={accessibilityLabel}>
         {children}
       </TouchableOpacity>
     );

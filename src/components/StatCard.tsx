@@ -12,9 +12,11 @@ interface StatCardProps {
 export default function StatCard({ label, value, sub }: StatCardProps) {
   return (
     <Card style={styles.card}>
+      <View accessible accessibilityLabel={`${label}: ${value}${sub ? `, ${sub}` : ''}`}>
       <Text style={styles.value}>{value}</Text>
       <Text style={styles.label}>{label}</Text>
       {sub ? <Text style={styles.sub}>{sub}</Text> : null}
+      </View>
     </Card>
   );
 }

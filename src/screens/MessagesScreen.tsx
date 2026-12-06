@@ -441,13 +441,11 @@ export function MessagesDetail({ navigation }: MessagesScreenProps) {
             placeholder="Write a note to yourself..."
             placeholderTextColor={COLORS.mutedDark}
             multiline
-            returnKeyType="done"
-          />
+            returnKeyType="done" accessibilityLabel="Write a note to yourself..." />
           <TouchableOpacity
             style={[sharedStyles.primaryButton, styles.saveButton]}
             onPress={saveNote}
-            disabled={draft.trim().length === 0}
-          >
+            disabled={draft.trim().length === 0} accessibilityRole="button" accessibilityState={{ disabled: !!(draft.trim().length === 0) }}>
             <Text style={sharedStyles.primaryButtonText}>Save note</Text>
           </TouchableOpacity>
           <Text style={styles.notesHint}>
@@ -468,7 +466,7 @@ export function MessagesDetail({ navigation }: MessagesScreenProps) {
                   <Text style={styles.noteDate}>
                     {notificationDayLabel(note.date, today)}
                   </Text>
-                  <TouchableOpacity onPress={() => deleteNote(note.id)}>
+                  <TouchableOpacity onPress={() => deleteNote(note.id)} accessibilityRole="button">
                     <Text style={styles.deleteText}>Delete</Text>
                   </TouchableOpacity>
                 </View>
@@ -498,7 +496,7 @@ export function MessagesDetail({ navigation }: MessagesScreenProps) {
                   <Text style={styles.bubbleTime}>
                     {notificationDayLabel(message.date, today)}
                   </Text>
-                  <TouchableOpacity onPress={() => openNotification(message)}>
+                  <TouchableOpacity onPress={() => openNotification(message)} accessibilityRole="button">
                     <Text style={styles.bubbleOpen}>Open ›</Text>
                   </TouchableOpacity>
                 </View>
@@ -655,7 +653,7 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
   },
   deleteText: {
-    color: COLORS.danger,
+    color: COLORS.dangerText,
     fontSize: FONT_SIZE.sm,
     fontWeight: '700',
   },

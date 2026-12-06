@@ -144,17 +144,17 @@ export default function CertificateScreen({ navigation }: Props) {
             <Text style={styles.small}>
               Issuing needs an account so the record resolves for whoever checks it. Sign in to continue.
             </Text>
-            <TextInput style={styles.input} value={email} onChangeText={setEmail} placeholder="Email" placeholderTextColor={COLORS.mutedDark} autoCapitalize="none" />
-            <TextInput style={styles.input} value={password} onChangeText={setPassword} placeholder="Password" placeholderTextColor={COLORS.mutedDark} secureTextEntry />
-            <Pressable style={styles.button} onPress={() => void signIn()} disabled={busy}>
+            <TextInput style={styles.input} value={email} onChangeText={setEmail} placeholder="Email" placeholderTextColor={COLORS.mutedDark} autoCapitalize="none" accessibilityLabel="Email" />
+            <TextInput style={styles.input} value={password} onChangeText={setPassword} placeholder="Password" placeholderTextColor={COLORS.mutedDark} secureTextEntry accessibilityLabel="Password" />
+            <Pressable style={styles.button} onPress={() => void signIn()} disabled={busy} accessibilityRole="button" accessibilityState={{ disabled: !!(busy) }}>
               <Text style={styles.buttonText}>{busy ? 'Signing in…' : 'Sign in'}</Text>
             </Pressable>
           </>
         )}
-        <Pressable style={[styles.button, styles.buttonGhost]} onPress={() => void issue()} disabled={busy}>
+        <Pressable style={[styles.button, styles.buttonGhost]} onPress={() => void issue()} disabled={busy} accessibilityRole="button" accessibilityState={{ disabled: !!(busy) }}>
           <Text style={styles.buttonGhostText}>{busy ? 'Working…' : 'Issue certificate'}</Text>
         </Pressable>
-        {message ? <Text style={styles.message}>{message}</Text> : null}
+        {message ? <Text style={styles.message} accessibilityLiveRegion="polite">{message}</Text> : null}
       </View>
 
       <View style={styles.card}>

@@ -3,6 +3,7 @@ import { Text } from 'react-native';
 import { Box, DText, Hit, SIDEBAR_EDGE, useDesign, useRegisterShell } from './DesignCanvas';
 import { useProfileOptional, initials } from '../state/ProfileContext';
 import { useShellCounts } from '../state/useShellCounts';
+import { COLORS, CATEGORY } from '../theme';
 
 /**
  * The design's permanent left sidebar + bottom tab bar, as touch targets
@@ -157,8 +158,8 @@ export default function AppShell({ navigation, current, hideTabBar = false, layo
     const w = Math.max(L.badgeSize, L.badgeFont * (0.9 + 0.62 * label.length) + 6);
     const cx = L.badgeX + L.badgeSize / 2;
     return (
-      <Box x={cx - w / 2} y={y - L.badgeSize / 2} w={w} h={L.badgeSize} style={{ borderRadius: 999, backgroundColor: '#1565E8', alignItems: 'center', justifyContent: 'center' }}>
-        <Text style={{ color: '#FFFFFF', fontSize: u(L.badgeFont), fontWeight: '700' }}>{label}</Text>
+      <Box x={cx - w / 2} y={y - L.badgeSize / 2} w={w} h={L.badgeSize} style={{ borderRadius: 999, backgroundColor: CATEGORY.badgeBlue, alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ color: COLORS.white, fontSize: u(L.badgeFont), fontWeight: '700' }}>{label}</Text>
       </Box>
     );
   };
@@ -167,7 +168,7 @@ export default function AppShell({ navigation, current, hideTabBar = false, layo
   return (
     <>
       {L.tabs.map((t) => (
-        <Hit key={t.label} x={t.x - 44} y={L.tabY} w={88} h={68} onPress={() => go(navigation, TAB_TARGETS[t.label], current)} label={`${t.label} tab`} />
+        <Hit key={t.label} x={t.x - 44} y={L.tabY} w={88} h={68} onPress={() => go(navigation, TAB_TARGETS[t.label], current)} label={`${t.label} tab`} selected={current === t.label} />
       ))}
     </>
   );

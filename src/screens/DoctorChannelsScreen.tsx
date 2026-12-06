@@ -62,8 +62,7 @@ export function DoctorChannelsDetail({ navigation }: DoctorChannelsScreenProps) 
       <Card key={channel.id} style={styles.channelCard}>
         <TouchableOpacity
           onPress={() => setExpandedId(expanded ? null : channel.id)}
-          accessibilityLabel={`${expanded ? 'Hide' : 'Show'} lessons in ${channel.name}`}
-        >
+          accessibilityLabel={`${expanded ? 'Hide' : 'Show'} lessons in ${channel.name}`} accessibilityRole="button">
           <View style={styles.channelHeader}>
             <View style={styles.avatar}>
               <Text style={styles.avatarText}>{initials}</Text>
@@ -95,8 +94,7 @@ export function DoctorChannelsDetail({ navigation }: DoctorChannelsScreenProps) 
               <TouchableOpacity
                 key={lesson.id}
                 style={styles.lessonRow}
-                onPress={() => navigation?.navigate('LessonDetail', { lessonId: lesson.id })}
-              >
+                onPress={() => navigation?.navigate('LessonDetail', { lessonId: lesson.id })} accessibilityRole="button">
                 <View style={styles.lessonText}>
                   <Text style={styles.lessonTitle}>{lesson.title}</Text>
                   <Text style={styles.lessonSub}>
@@ -110,8 +108,7 @@ export function DoctorChannelsDetail({ navigation }: DoctorChannelsScreenProps) 
               <TouchableOpacity
                 key={set.id}
                 style={[sharedStyles.outlineButton, styles.quizButton]}
-                onPress={() => navigation?.navigate('QuizRunner', { setId: set.id })}
-              >
+                onPress={() => navigation?.navigate('QuizRunner', { setId: set.id })} accessibilityRole="button">
                 <Text style={sharedStyles.outlineButtonText}>
                   Take the quiz: {set.title} · {set.questions.length} questions
                 </Text>
@@ -120,8 +117,7 @@ export function DoctorChannelsDetail({ navigation }: DoctorChannelsScreenProps) 
             {channel.trackId ? (
               <TouchableOpacity
                 style={[sharedStyles.primaryButton, styles.quizButton]}
-                onPress={() => navigation?.navigate('SpecialtyDetail', { trackId: channel.trackId! })}
-              >
+                onPress={() => navigation?.navigate('SpecialtyDetail', { trackId: channel.trackId! })} accessibilityRole="button">
                 <Text style={sharedStyles.primaryButtonText}>Open full track ›</Text>
               </TouchableOpacity>
             ) : null}
@@ -160,8 +156,7 @@ export function DoctorChannelsDetail({ navigation }: DoctorChannelsScreenProps) 
         onPress={() => {
           setFilter('All');
           setQuery('');
-        }}
-      >
+        }} accessibilityRole="button">
         <Text style={sharedStyles.primaryButtonText}>Browse Channels</Text>
       </TouchableOpacity>
 

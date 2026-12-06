@@ -6,6 +6,7 @@ import { DECK_INDEX } from '../data/catalog-index';
 import { useProgress } from '../state/ProgressContext';
 import PageShell from '../ui/PageShell';
 import { Glass, UI } from '../ui/kit2';
+import { COLORS } from '../theme';
 
 type AppNavigation = NavigationProp<RootStackParamList & TabParamList>;
 
@@ -40,10 +41,10 @@ export default function FlashcardsScreen({ navigation }: FlashcardsScreenProps) 
                   <Text style={{ color: UI.text, fontSize: 16, fontWeight: '800' }}>{deck.title}</Text>
                   <Text style={{ color: UI.muted, fontSize: 13, lineHeight: 19, marginTop: 3 }}>{deck.description}</Text>
                 </View>
-                <Text style={{ color: '#19E6F4', fontSize: 13, fontWeight: '800' }}>{deck.cards.length} cards</Text>
+                <Text style={{ color: COLORS.cyan, fontSize: 13, fontWeight: '800' }}>{deck.cards.length} cards</Text>
               </View>
-              <View style={{ height: 6, borderRadius: 3, backgroundColor: 'rgba(255,255,255,0.12)', marginTop: 12, overflow: 'hidden' }}>
-                <View style={{ width: `${Math.round(ratio * 100)}%`, height: '100%', backgroundColor: '#19E6F4' }} />
+              <View style={{ height: 6, borderRadius: 3, backgroundColor: COLORS.glass3, marginTop: 12, overflow: 'hidden' }}>
+                <View style={{ width: `${Math.round(ratio * 100)}%`, height: '100%', backgroundColor: COLORS.cyan }} />
               </View>
               <Text style={{ color: UI.muted, fontSize: 12, marginTop: 6 }}>{Math.round(ratio * 100)}% mastered</Text>
             </Glass>

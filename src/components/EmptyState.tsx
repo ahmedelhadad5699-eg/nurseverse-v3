@@ -11,9 +11,9 @@ interface EmptyStateProps {
 
 export default function EmptyState({ title, message, actionLabel, onAction }: EmptyStateProps) {
   return (
-    <View style={styles.container}>
-      <Text style={styles.title}>{title}</Text>
-      {message ? <Text style={styles.message}>{message}</Text> : null}
+    <View style={styles.container} accessibilityLiveRegion="polite">
+      <Text style={styles.title} accessibilityRole="header">{title}</Text>
+      {message ? <Text style={styles.message} accessibilityLiveRegion="polite">{message}</Text> : null}
       {actionLabel && onAction ? (
         <TouchableOpacity style={sharedStyles.outlineButton} onPress={onAction} accessibilityRole="button" accessibilityLabel={actionLabel}>
           <Text style={sharedStyles.outlineButtonText}>{actionLabel}</Text>

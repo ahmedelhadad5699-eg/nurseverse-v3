@@ -4,7 +4,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import { Screen, CTA, Mascot, Hero, Glass, Confetti, UI } from '../ui/kit2';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
-import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
+import { COLORS, FONT_SIZE, SPACING, sharedStyles, whiteAlpha } from '../theme';
 import Card from '../components/Card';
 import EmptyState from '../components/EmptyState';
 import QuizOption from '../components/QuizOption';
@@ -187,8 +187,8 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
         <Hero style={{ alignItems: 'center', paddingVertical: 22 }}>
           {passed ? <Confetti /> : null}
           <Mascot size={96} mood={passed ? 'cheer' : 'happy'} />
-          <Text style={{ color: '#fff', fontSize: 26, fontWeight: '900', marginTop: 8 }}>{passed ? 'Well done!' : 'Keep practising!'}</Text>
-          <Text style={{ color: '#fff', fontSize: 17, fontWeight: '700', marginTop: 4 }}>
+          <Text style={{ color: COLORS.white, fontSize: 26, fontWeight: '900', marginTop: 8 }}>{passed ? 'Well done!' : 'Keep practising!'}</Text>
+          <Text style={{ color: COLORS.white, fontSize: 17, fontWeight: '700', marginTop: 4 }}>
             {score} / {total} correct ({pct}%)
           </Text>
           <View style={{ flexDirection: 'row', gap: 10, marginTop: 14 }}>
@@ -229,8 +229,7 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
               style={[sharedStyles.primaryButton, styles.backButton]}
               onPress={() =>
                 navigation?.navigate('LessonDetail', { lessonId: recommendedLesson.id })
-              }
-            >
+              } accessibilityRole="button">
               <Text style={sharedStyles.primaryButtonText}>Open lesson</Text>
             </TouchableOpacity>
           </Card>
@@ -245,8 +244,7 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
             </Text>
             <TouchableOpacity
               style={[sharedStyles.primaryButton, styles.backButton]}
-              onPress={() => navigation?.navigate('Review')}
-            >
+              onPress={() => navigation?.navigate('Review')} accessibilityRole="button">
               <Text style={sharedStyles.primaryButtonText}>Open Smart Review</Text>
             </TouchableOpacity>
           </Card>
@@ -261,18 +259,18 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
     <Screen>
       <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 24 }} showsVerticalScrollIndicator={false} style={{ flex: 1 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-          <Pressable onPress={() => navigation?.goBack()} accessibilityRole="button" accessibilityLabel="Close" style={{ width: 42, height: 42, borderRadius: 14, backgroundColor: 'rgba(255,255,255,0.07)', borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' }}>
+          <Pressable onPress={() => navigation?.goBack()} accessibilityRole="button" accessibilityLabel="Close" style={{ width: 44, height: 44, borderRadius: 14, backgroundColor: COLORS.glass2, borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' }}>
             <Ionicons name="close" size={22} color={UI.text} />
           </Pressable>
-          <View style={{ flex: 1, height: 12, borderRadius: 6, backgroundColor: 'rgba(255,255,255,0.12)', overflow: 'hidden' }}>
+          <View style={{ flex: 1, height: 12, borderRadius: 6, backgroundColor: COLORS.glass3, overflow: 'hidden' }}>
             <View style={{ width: `${((index + (checked ? 1 : 0)) / total) * 100}%`, height: '100%', borderRadius: 6, backgroundColor: UI.cyan }} />
           </View>
         </View>
         <Text style={{ color: UI.muted, fontSize: 12.5, marginTop: 10 }}>{`${quiz.title} · Question ${index + 1} of ${total} · Score so far: ${score}`}</Text>
         {question.draft ? (
           <View style={{ flexDirection: 'row', marginTop: 6 }}>
-            <View style={{ backgroundColor: 'rgba(255,176,32,0.14)', borderColor: 'rgba(255,176,32,0.5)', borderWidth: 1, borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 }}>
-              <Text style={{ color: '#FFB020', fontSize: 11, fontWeight: '800' }}>DRAFT — needs clinician review</Text>
+            <View style={{ backgroundColor: COLORS.warningDim, borderColor: COLORS.warningBorder, borderWidth: 1, borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 }}>
+              <Text style={{ color: COLORS.warning, fontSize: 11, fontWeight: '800' }}>DRAFT — needs clinician review</Text>
             </View>
           </View>
         ) : null}
@@ -297,10 +295,10 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
         ) : null}
 
         {checked ? (
-          <View style={{ marginTop: 10, borderRadius: 20, padding: 16, borderWidth: 1, borderColor: ok ? 'rgba(34,197,94,0.6)' : 'rgba(255,77,109,0.6)', backgroundColor: ok ? 'rgba(34,197,94,0.12)' : 'rgba(255,77,109,0.12)' }}>
+          <View style={{ marginTop: 10, borderRadius: 20, padding: 16, borderWidth: 1, borderColor: ok ? COLORS.success : COLORS.danger, backgroundColor: ok ? COLORS.successDim : COLORS.dangerDim }}>
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
               <Mascot size={44} mood={ok ? 'cheer' : 'happy'} />
-              <Text style={{ flex: 1, color: ok ? COLORS.success : COLORS.danger, fontSize: 17, fontWeight: '800' }}>
+              <Text style={{ flex: 1, color: ok ? COLORS.success : COLORS.dangerText, fontSize: 17, fontWeight: '800' }} accessibilityLiveRegion="polite">
                 {ok ? 'Correct!' : 'Not quite — the correct answer is highlighted above.'}
               </Text>
             </View>
@@ -340,8 +338,8 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
 }
 
 const styles = StyleSheet.create({
-  xpChip: { backgroundColor: 'rgba(255,255,255,0.16)', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 6 },
-  xpChipText: { color: '#fff', fontWeight: '800', fontSize: 13 },
+  xpChip: { backgroundColor: whiteAlpha(0.16), borderRadius: 14, paddingHorizontal: 12, paddingVertical: 6 },
+  xpChipText: { color: COLORS.white, fontWeight: '800', fontSize: 13 },
   progressTrack: {
     height: 6,
     borderRadius: 3,

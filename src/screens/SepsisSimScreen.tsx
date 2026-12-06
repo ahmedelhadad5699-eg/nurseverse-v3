@@ -222,7 +222,7 @@ export default function SepsisSimPanel({ navigation }: { navigation?: Nav }) {
 
           {sourceOpen ? (
             <View style={[sharedStyles.card, styles.block]}>
-              <Text style={sharedStyles.sectionTitle}>Likely infection source</Text>
+              <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Likely infection source</Text>
               <Text style={sharedStyles.arabicText}>مصدر العدوى المرجح — اختر ما تدعمه الأدلة</Text>
               {SOURCE_OPTIONS.map((option) => (
                 <Pressable
@@ -268,7 +268,7 @@ export default function SepsisSimPanel({ navigation }: { navigation?: Nav }) {
 
       {/* Feedback log */}
       <View style={[sharedStyles.card, styles.block]}>
-        <Text style={sharedStyles.sectionTitle}>Team feedback</Text>
+        <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Team feedback</Text>
         {state.feedback.slice(-5).map((entry, index) => (
           <View key={`${entry.t}-${index}`} style={styles.feedbackRow}>
             <Text
@@ -284,12 +284,11 @@ export default function SepsisSimPanel({ navigation }: { navigation?: Nav }) {
                           ? COLORS.warning
                           : COLORS.muted,
                 },
-              ]}
-            >
+              ]} accessibilityLiveRegion="polite">
               {formatClock(entry.t)}
             </Text>
             <View style={styles.feedbackText}>
-              <Text style={styles.feedbackEn}>{entry.text.en}</Text>
+              <Text style={styles.feedbackEn} accessibilityLiveRegion={index === Math.min(4, state.feedback.length - 1) ? 'polite' : 'none'}>{entry.text.en}</Text>
               <Text style={sharedStyles.arabicText}>{entry.text.ar}</Text>
             </View>
           </View>
@@ -299,7 +298,7 @@ export default function SepsisSimPanel({ navigation }: { navigation?: Nav }) {
       {/* Debrief */}
       {score ? (
         <View style={[sharedStyles.card, styles.block]}>
-          <Text style={sharedStyles.sectionTitle}>
+          <Text style={sharedStyles.sectionTitle} accessibilityRole="header">
             {score.outcome === 'stabilising'
               ? 'Debrief — simulated patient stabilising'
               : 'Debrief — not stabilised in this run'}
@@ -314,7 +313,7 @@ export default function SepsisSimPanel({ navigation }: { navigation?: Nav }) {
           </Text>
           {saved ? (
             <>
-              <Text style={styles.savedLine}>
+              <Text style={styles.savedLine} accessibilityLiveRegion="polite">
                 {`Saved to your learner progress on this device · attempts ${saved.attempts} · best ${saved.bestScore}/${saved.bestMaxScore}`}
               </Text>
               <Text style={sharedStyles.arabicText}>
@@ -341,14 +340,13 @@ export default function SepsisSimPanel({ navigation }: { navigation?: Nav }) {
                           ? COLORS.danger
                           : COLORS.warning,
                   },
-                ]}
-              >
+                ]} accessibilityLiveRegion="polite">
                 {decision.points}/{decision.maxPoints}
               </Text>
             </View>
           ))}
 
-          <Text style={[sharedStyles.sectionTitle, styles.lessonsTitle]}>
+          <Text style={[sharedStyles.sectionTitle, styles.lessonsTitle]} accessibilityRole="header">
             Study the real lessons
           </Text>
           <Text style={sharedStyles.arabicText}>ادرس الدروس الحقيقية المرتبطة</Text>

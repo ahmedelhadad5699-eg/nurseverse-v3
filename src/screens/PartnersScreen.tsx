@@ -134,7 +134,7 @@ export default function PartnersScreen({ navigation }: { navigation?: AppNavigat
           <Text style={styles.label}>The licensed-partner gate</Text>
           <Text style={styles.body}>{info.gateEn}</Text>
           <Text style={styles.arabic}>{info.gateAr}</Text>
-          <Text style={styles.status}>
+          <Text style={styles.status} accessibilityLiveRegion="polite">
             {gate.open
               ? 'Status: open with a verified licensed partner.'
               : 'Status: not open yet — waiting for a verified licensed partner. No listings are shown.'}
@@ -224,20 +224,20 @@ export default function PartnersScreen({ navigation }: { navigation?: AppNavigat
               </Pressable>
             ))}
           </View>
-          {errors.program ? <Text style={styles.error}>{errors.program.en}</Text> : null}
+          {errors.program ? <Text style={styles.error} accessibilityLiveRegion="assertive">{errors.program.en}</Text> : null}
 
           <TextInput style={sharedStyles.input} value={name} onChangeText={setName} placeholder="Your name" placeholderTextColor={COLORS.mutedDark} accessibilityLabel="Your name" />
-          {errors.name ? <Text style={styles.error}>{errors.name.en}</Text> : null}
+          {errors.name ? <Text style={styles.error} accessibilityLiveRegion="assertive">{errors.name.en}</Text> : null}
           <TextInput style={sharedStyles.input} value={email} onChangeText={setEmail} placeholder="Email" placeholderTextColor={COLORS.mutedDark} keyboardType="email-address" autoCapitalize="none" accessibilityLabel="Email" />
-          {errors.email ? <Text style={styles.error}>{errors.email.en}</Text> : null}
+          {errors.email ? <Text style={styles.error} accessibilityLiveRegion="assertive">{errors.email.en}</Text> : null}
           <TextInput style={sharedStyles.input} value={country} onChangeText={setCountry} placeholder="Country you live in now" placeholderTextColor={COLORS.mutedDark} accessibilityLabel="Country you live in now" />
-          {errors.countryOfResidence ? <Text style={styles.error}>{errors.countryOfResidence.en}</Text> : null}
+          {errors.countryOfResidence ? <Text style={styles.error} accessibilityLiveRegion="assertive">{errors.countryOfResidence.en}</Text> : null}
           <TextInput style={sharedStyles.input} value={targetCountry} onChangeText={setTargetCountry} placeholder="Target country (optional)" placeholderTextColor={COLORS.mutedDark} accessibilityLabel="Target country (optional)" />
           <TextInput style={sharedStyles.input} value={specialty} onChangeText={setSpecialty} placeholder="Specialty (optional)" placeholderTextColor={COLORS.mutedDark} accessibilityLabel="Specialty (optional)" />
           <TextInput style={sharedStyles.input} value={years} onChangeText={setYears} placeholder="Years of experience (optional)" placeholderTextColor={COLORS.mutedDark} keyboardType="number-pad" accessibilityLabel="Years of experience (optional)" />
-          {errors.yearsExperience ? <Text style={styles.error}>{errors.yearsExperience.en}</Text> : null}
+          {errors.yearsExperience ? <Text style={styles.error} accessibilityLiveRegion="assertive">{errors.yearsExperience.en}</Text> : null}
           <TextInput style={[sharedStyles.input, styles.messageInput]} value={message} onChangeText={setMessage} placeholder="Message (optional)" placeholderTextColor={COLORS.mutedDark} multiline accessibilityLabel="Message (optional)" />
-          {errors.message ? <Text style={styles.error}>{errors.message.en}</Text> : null}
+          {errors.message ? <Text style={styles.error} accessibilityLiveRegion="assertive">{errors.message.en}</Text> : null}
 
           <Pressable
             accessibilityRole="checkbox"
@@ -253,13 +253,13 @@ export default function PartnersScreen({ navigation }: { navigation?: AppNavigat
               I consent to my interest being saved on this device only.
             </Text>
           </Pressable>
-          {errors.consentToContact ? <Text style={styles.error}>{errors.consentToContact.en}</Text> : null}
+          {errors.consentToContact ? <Text style={styles.error} accessibilityLiveRegion="assertive">{errors.consentToContact.en}</Text> : null}
 
           <Pressable accessibilityRole="button" accessibilityLabel="Save on this device" onPress={onSave} style={sharedStyles.primaryButton}>
             <Text style={sharedStyles.primaryButtonText}>Save on this device</Text>
           </Pressable>
           {justSaved ? (
-            <Text style={styles.status}>
+            <Text style={styles.status} accessibilityLiveRegion="polite">
               Saved on this device only. Nothing was sent anywhere.
             </Text>
           ) : null}
@@ -316,7 +316,7 @@ const styles = StyleSheet.create({
     marginTop: SPACING.sm,
   },
   error: {
-    color: COLORS.danger,
+    color: COLORS.dangerText,
     fontSize: FONT_SIZE.sm,
   },
   workshopRow: {

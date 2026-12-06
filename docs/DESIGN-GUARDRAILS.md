@@ -86,13 +86,13 @@ additively, not a licence to add more.)
 | `COLORS.cyanSoft` | `#4DEFFF` | accent highlight |
 | `COLORS.cyanDim` | `rgba(0,229,255,0.12)` | accent wash / active chip ground |
 | `COLORS.text` | `#E8F4FF` | primary text |
-| `COLORS.muted` | `#7FA8C9` | secondary text |
-| `COLORS.mutedDark` | `#5B7E9E` | tertiary text |
+| `COLORS.muted` | `#8FB0CC` | secondary text |
+| `COLORS.mutedDark` | `#84B0D4` | tertiary text |
 | `COLORS.border` | `rgba(0,229,255,0.25)` | card/input border |
-| `COLORS.borderSoft` | `rgba(127,168,201,0.25)` | divider |
+| `COLORS.borderSoft` | `rgba(127,168,201,0.22)` | divider |
 | `COLORS.success` / `warning` / `danger` | `#22C55E` / `#FFB020` / `#FF4D6D` (+ `*Dim` washes) | status only — completed/in-progress/locked, alerts; never decorative palette |
-| `SHELL.drawerBg` | `#061A2F` | drawer ground |
-| `SHELL.accent` | `#19E6F4` | shell active item (converge toward `#00E5FF` over time; do not introduce a third cyan) |
+| `SHELL.drawerBg` | `#04101F` | drawer ground |
+| `SHELL.accent` | `#00E5FF` | shell active item (locked identity cyan; no second cyan) |
 | `SHELL.badge` | `#1565E8` | unread badge |
 | `SHELL.logout` | `#FF8A8A` | log-out text |
 
@@ -310,10 +310,11 @@ by stable ID with descriptive alt text and 16:9 frames
 
 Known drift / risks (not identity breaks; schedule additive fixes):
 
-- Hard-coded near-duplicate hex colors across screens instead of
-  `src/theme.ts` tokens (§3) — converge gradually, screen by screen.
-- Two cyans (`#00E5FF` vs shell `#19E6F4`) and two text whites
-  (`#E8F4FF` vs `#EAF4FF`) — pick the token, retire the duplicate.
+- Phase 9 (2026-12-06) migrated artwork/UI color literals in screens,
+  components, ui, commerce, partners and navigation onto `src/theme.ts`
+  tokens (identity, glass, semantic, category, brand and art palettes).
+  The shell second cyan and duplicate text whites were retired; new
+  color literals outside `src/theme.ts` are drift and should fail review.
 - Learner-facing "751" denominators (Home/Lessons/Profile) vs any
   "718 curriculum" copy need the §7 labelling so they never read as a
   contradiction; commit messages saying bare "Level 1/2/5" are ambiguous

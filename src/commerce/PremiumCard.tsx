@@ -61,8 +61,7 @@ export default function PremiumCard() {
           store.premiumInterest
             ? 'Remove my premium interest marker'
             : 'Mark that I am interested in premium'
-        }
-      >
+        } accessibilityRole="button">
         <Text
           style={[
             styles.interestButtonText,

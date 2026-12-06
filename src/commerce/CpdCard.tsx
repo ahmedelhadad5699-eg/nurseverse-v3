@@ -106,7 +106,7 @@ export default function CpdCard() {
 
   return (
     <Card style={styles.card}>
-      <Text style={styles.title}>CPD hours — self-tracked</Text>
+      <Text style={styles.title} accessibilityRole="header">CPD hours — self-tracked</Text>
       <Text style={styles.titleAr}>ساعات التطوير المهني — تتبع ذاتي</Text>
       <Text style={styles.body}>
         {accredited
@@ -134,7 +134,7 @@ export default function CpdCard() {
         </View>
       </View>
 
-      <View style={styles.progressTrack}>
+      <View style={styles.progressTrack} accessible accessibilityRole="progressbar" accessibilityLabel="CPD annual target progress" accessibilityValue={{ min: 0, max: 100, now: summary.targetPct, text: `${summary.targetPct}%` }}>
         <View style={[styles.progressFill, { width: `${summary.targetPct}%` }]} />
       </View>
       <Text style={styles.body}>
@@ -149,16 +149,14 @@ export default function CpdCard() {
           <TouchableOpacity
             style={styles.stepButton}
             onPress={() => setTargetHours((h) => clampAnnualTarget(h - 5))}
-            accessibilityLabel="Decrease annual CPD target by 5 hours"
-          >
+            accessibilityLabel="Decrease annual CPD target by 5 hours" accessibilityRole="button">
             <Text style={styles.stepButtonText}>−</Text>
           </TouchableOpacity>
           <Text style={styles.stepValue}>{summary.annualTargetHours} h</Text>
           <TouchableOpacity
             style={styles.stepButton}
             onPress={() => setTargetHours((h) => clampAnnualTarget(h + 5))}
-            accessibilityLabel="Increase annual CPD target by 5 hours"
-          >
+            accessibilityLabel="Increase annual CPD target by 5 hours" accessibilityRole="button">
             <Text style={styles.stepButtonText}>+</Text>
           </TouchableOpacity>
         </View>
@@ -229,9 +227,9 @@ const styles = StyleSheet.create({
   targetLabel: { flex: 1, color: COLORS.text, fontSize: FONT_SIZE.sm, fontWeight: '700' },
   stepper: { flexDirection: 'row', alignItems: 'center', gap: SPACING.sm },
   stepButton: {
-    width: 32,
-    height: 32,
-    borderRadius: 16,
+    width: 44,
+    height: 44,
+    borderRadius: 22,
     backgroundColor: COLORS.surface3,
     borderWidth: 1,
     borderColor: COLORS.border,

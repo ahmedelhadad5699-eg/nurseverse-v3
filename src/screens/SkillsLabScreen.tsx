@@ -18,7 +18,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import type { RootStackParamList } from '../navigation/types';
 import ScreenShell from '../components/ScreenShell';
 import { Glass, Pill, UI } from '../ui/kit2';
-import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
+import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles, whiteAlpha } from '../theme';
 import { SKILLS, skillById } from '../data/skills';
 import type { Skill } from '../data/skills';
 import { createSkillRun, evaluateSkill, skillEvidence, toggleStep } from '../engine/skills';
@@ -80,7 +80,7 @@ export default function SkillsLabScreen({ navigation, route }: SkillsLabScreenPr
           <Glass glow style={styles.card}>
             <Text style={styles.cardTitle}>{skill.title}</Text>
             <Text style={styles.score}>{`${result.pct}%`}</Text>
-            <Text style={[styles.verdict, { color: result.passed ? COLORS.success : COLORS.warning }]}>
+            <Text style={[styles.verdict, { color: result.passed ? COLORS.success : COLORS.warning }]} accessibilityLiveRegion="polite">
               {result.passed ? 'Passed' : 'Not passed'}
             </Text>
             <Text style={styles.cardSub}>
@@ -176,7 +176,7 @@ export default function SkillsLabScreen({ navigation, route }: SkillsLabScreenPr
             ))}
           </View>
 
-          <View style={styles.barTrack}>
+          <View style={styles.barTrack} accessible accessibilityRole="progressbar" accessibilityLabel="Skill steps checked" accessibilityValue={{ min: 0, max: 100, now: progress, text: `${progress}%` }}>
             <View style={[styles.barFill, { width: `${progress}%` }]} />
           </View>
           <Text style={styles.cardSub}>{`${run.checked.length} of ${skill.steps.length} steps checked`}</Text>
@@ -288,27 +288,27 @@ const styles = StyleSheet.create({
   schemaTitle: { color: COLORS.cyan, fontSize: 11, fontWeight: '700', marginTop: 4 },
   score: { color: COLORS.cyan, fontSize: 42, fontWeight: '900' },
   verdict: { fontSize: 14, fontWeight: '800' },
-  critical: { color: COLORS.danger, fontSize: 12.5, lineHeight: 18 },
+  critical: { color: COLORS.dangerText, fontSize: 12.5, lineHeight: 18 },
   modeRow: { flexDirection: 'row', gap: 8 },
   modeChip: {
     flex: 1,
     paddingVertical: 9,
     borderRadius: 99,
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.12)',
+    borderColor: COLORS.glass3,
     alignItems: 'center',
   },
-  modeChipOn: { borderColor: COLORS.cyan, backgroundColor: 'rgba(25,227,245,0.12)' },
+  modeChipOn: { borderColor: COLORS.cyan, backgroundColor: COLORS.cyanDim },
   modeChipText: { color: UI.muted, fontSize: 11.5, fontWeight: '700' },
   modeChipTextOn: { color: COLORS.cyan },
-  barTrack: { height: 6, borderRadius: 99, backgroundColor: 'rgba(255,255,255,0.10)' },
+  barTrack: { height: 6, borderRadius: 99, backgroundColor: COLORS.track },
   barFill: { height: '100%', borderRadius: 99, backgroundColor: COLORS.cyan },
   step: {
     flexDirection: 'row',
     gap: 10,
     paddingVertical: 9,
     borderTopWidth: 1,
-    borderTopColor: 'rgba(255,255,255,0.06)',
+    borderTopColor: COLORS.dividerGlass,
   },
   stepOn: { opacity: 0.9 },
   stepLabel: { color: UI.text, fontSize: 13.5, fontWeight: '700', lineHeight: 19 },
@@ -322,8 +322,8 @@ const styles = StyleSheet.create({
     padding: 14,
     borderRadius: RADIUS.md,
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.08)',
-    backgroundColor: 'rgba(255,255,255,0.03)',
+    borderColor: whiteAlpha(0.08),
+    backgroundColor: COLORS.glassFaint,
   },
   skillTitle: { color: UI.text, fontSize: 14, fontWeight: '800' },
   skillSub: { color: UI.muted, fontSize: 12, marginTop: 2 },
@@ -333,7 +333,7 @@ const styles = StyleSheet.create({
     paddingVertical: 12,
     borderRadius: RADIUS.md,
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.14)',
+    borderColor: whiteAlpha(0.14),
     alignItems: 'center',
   },
   ghostText: { color: UI.muted, fontSize: 13.5, fontWeight: '700' },

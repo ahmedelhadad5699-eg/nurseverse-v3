@@ -95,8 +95,7 @@ function StatusPill({ status }: { status: PlanTask['status'] }) {
             : status === 'in-progress'
               ? styles.pillTextCurrent
               : styles.pillTextTodo,
-        ]}
-      >
+        ]} accessibilityLiveRegion="polite">
         {label}
       </Text>
     </View>
@@ -310,8 +309,7 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
         <TouchableOpacity
           style={styles.bellButton}
           onPress={() => navigation?.navigate('Notifications')}
-          accessibilityLabel="Notifications"
-        >
+          accessibilityLabel="Notifications" accessibilityRole="button">
           <Text style={styles.bellText}>Notifications ›</Text>
         </TouchableOpacity>
       }
@@ -320,24 +318,21 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
       <View style={styles.modeRow}>
         <TouchableOpacity
           style={[styles.modeChip, mode === 'schedule' && styles.modeChipActive]}
-          onPress={() => setMode('schedule')}
-        >
+          onPress={() => setMode('schedule')} accessibilityRole="button">
           <Text style={[styles.modeChipText, mode === 'schedule' && styles.modeChipTextActive]}>
             Schedule
           </Text>
         </TouchableOpacity>
         <TouchableOpacity
           style={[styles.modeChip, mode === 'week' && styles.modeChipActive]}
-          onPress={() => setMode('week')}
-        >
+          onPress={() => setMode('week')} accessibilityRole="button">
           <Text style={[styles.modeChipText, mode === 'week' && styles.modeChipTextActive]}>
             Week view
           </Text>
         </TouchableOpacity>
         <TouchableOpacity
           style={[styles.modeChip, mode === 'phone' && styles.modeChipActive]}
-          onPress={() => setMode('phone')}
-        >
+          onPress={() => setMode('phone')} accessibilityRole="button">
           <Text style={[styles.modeChipText, mode === 'phone' && styles.modeChipTextActive]}>
             Phone
           </Text>
@@ -384,8 +379,7 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
                     selected && styles.dayChipSelected,
                     day.isToday && !selected && styles.dayChipToday,
                   ]}
-                  onPress={() => setSelectedDate(day.date)}
-                >
+                  onPress={() => setSelectedDate(day.date)} accessibilityRole="button">
                   <Text style={[styles.dayWeekday, selected && styles.dayTextSelected]}>
                     {day.weekday}
                   </Text>
@@ -478,8 +472,7 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
                     <TouchableOpacity
                       key={task.id}
                       style={styles.checkRow}
-                      onPress={() => openTask(task)}
-                    >
+                      onPress={() => openTask(task)} accessibilityRole="button">
                       <Text style={[styles.checkBox, task.done && styles.checkBoxDone]}>
                         {task.done ? '✓' : '○'}
                       </Text>
@@ -511,7 +504,7 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
           <Card style={styles.overallCard}>
             <Text style={styles.overallLabel}>Overall Progress</Text>
             <View style={styles.overallRow}>
-              <View style={styles.barTrack}>
+              <View style={styles.barTrack} accessible accessibilityRole="progressbar" accessibilityLabel="Overall study progress" accessibilityValue={{ min: 0, max: 100, now: overall, text: `${overall}%` }}>
                 <View style={[styles.barFill, { width: `${overall}%` }]} />
               </View>
               <Text style={styles.overallPct}>{overall}%</Text>
@@ -535,8 +528,7 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
             <TouchableOpacity
               style={styles.weekArrow}
               disabled={weekOffset <= 0}
-              onPress={() => setWeekOffset((w) => Math.max(0, w - 1))}
-            >
+              onPress={() => setWeekOffset((w) => Math.max(0, w - 1))} accessibilityRole="button" accessibilityState={{ disabled: !!(weekOffset <= 0) }}>
               <Text style={[styles.weekArrowText, weekOffset <= 0 && styles.dimmed]}>‹</Text>
             </TouchableOpacity>
             <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.weekChips}>
@@ -553,8 +545,7 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
                   <TouchableOpacity
                     key={offset}
                     style={[styles.weekChip, selected && styles.weekChipSelected]}
-                    onPress={() => setWeekOffset(offset)}
-                  >
+                    onPress={() => setWeekOffset(offset)} accessibilityRole="button">
                     <Text style={[styles.weekChipTitle, selected && styles.weekChipTextSelected]}>
                       {selected ? '✓ ' : ''}Week {offset + 1}
                     </Text>
@@ -568,8 +559,7 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
             <TouchableOpacity
               style={styles.weekArrow}
               disabled={weekOffset >= plan.maxWeeks - 1}
-              onPress={() => setWeekOffset((w) => Math.min(plan.maxWeeks - 1, w + 1))}
-            >
+              onPress={() => setWeekOffset((w) => Math.min(plan.maxWeeks - 1, w + 1))} accessibilityRole="button" accessibilityState={{ disabled: !!(weekOffset >= plan.maxWeeks - 1) }}>
               <Text style={[styles.weekArrowText, weekOffset >= plan.maxWeeks - 1 && styles.dimmed]}>›</Text>
             </TouchableOpacity>
           </View>
@@ -635,8 +625,7 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
             <TouchableOpacity
               style={[sharedStyles.primaryButton, styles.nextWeekButton]}
               disabled={weekOffset >= plan.maxWeeks - 1}
-              onPress={() => setWeekOffset((w) => Math.min(plan.maxWeeks - 1, w + 1))}
-            >
+              onPress={() => setWeekOffset((w) => Math.min(plan.maxWeeks - 1, w + 1))} accessibilityRole="button" accessibilityState={{ disabled: !!(weekOffset >= plan.maxWeeks - 1) }}>
               <Text style={sharedStyles.primaryButtonText}>
                 {weekOffset >= plan.maxWeeks - 1 ? 'Last planned week' : 'Next Week →'}
               </Text>

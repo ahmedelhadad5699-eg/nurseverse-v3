@@ -221,7 +221,7 @@ export default function AnaphylaxisSimPanel({ navigation }: { navigation?: Nav }
 
           {triggerOpen ? (
             <View style={[sharedStyles.card, styles.block]}>
-              <Text style={sharedStyles.sectionTitle}>Stop which trigger?</Text>
+              <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Stop which trigger?</Text>
               <Text style={sharedStyles.arabicText}>أوقف أي مسبب؟ — اختر ما تدعمه الأدلة</Text>
               {TRIGGER_OPTIONS.map((option) => (
                 <Pressable
@@ -267,7 +267,7 @@ export default function AnaphylaxisSimPanel({ navigation }: { navigation?: Nav }
 
       {/* Feedback log */}
       <View style={[sharedStyles.card, styles.block]}>
-        <Text style={sharedStyles.sectionTitle}>Team feedback</Text>
+        <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Team feedback</Text>
         {state.feedback.slice(-5).map((entry, index) => (
           <View key={`${entry.t}-${index}`} style={styles.feedbackRow}>
             <Text
@@ -283,12 +283,11 @@ export default function AnaphylaxisSimPanel({ navigation }: { navigation?: Nav }
                           ? COLORS.warning
                           : COLORS.muted,
                 },
-              ]}
-            >
+              ]} accessibilityLiveRegion="polite">
               {formatClock(entry.t)}
             </Text>
             <View style={styles.feedbackText}>
-              <Text style={styles.feedbackEn}>{entry.text.en}</Text>
+              <Text style={styles.feedbackEn} accessibilityLiveRegion={index === Math.min(4, state.feedback.length - 1) ? 'polite' : 'none'}>{entry.text.en}</Text>
               <Text style={sharedStyles.arabicText}>{entry.text.ar}</Text>
             </View>
           </View>
@@ -298,7 +297,7 @@ export default function AnaphylaxisSimPanel({ navigation }: { navigation?: Nav }
       {/* Debrief */}
       {score ? (
         <View style={[sharedStyles.card, styles.block]}>
-          <Text style={sharedStyles.sectionTitle}>
+          <Text style={sharedStyles.sectionTitle} accessibilityRole="header">
             {score.outcome === 'stabilising'
               ? 'Debrief — simulated patient stabilising'
               : 'Debrief — not stabilised in this run'}
@@ -313,7 +312,7 @@ export default function AnaphylaxisSimPanel({ navigation }: { navigation?: Nav }
           </Text>
           {saved ? (
             <>
-              <Text style={styles.savedLine}>
+              <Text style={styles.savedLine} accessibilityLiveRegion="polite">
                 {`Saved to your learner progress on this device · attempts ${saved.attempts} · best ${saved.bestScore}/${saved.bestMaxScore}`}
               </Text>
               <Text style={sharedStyles.arabicText}>
@@ -340,14 +339,13 @@ export default function AnaphylaxisSimPanel({ navigation }: { navigation?: Nav }
                           ? COLORS.danger
                           : COLORS.warning,
                   },
-                ]}
-              >
+                ]} accessibilityLiveRegion="polite">
                 {decision.points}/{decision.maxPoints}
               </Text>
             </View>
           ))}
 
-          <Text style={[sharedStyles.sectionTitle, styles.lessonsTitle]}>
+          <Text style={[sharedStyles.sectionTitle, styles.lessonsTitle]} accessibilityRole="header">
             Study the real lessons
           </Text>
           <Text style={sharedStyles.arabicText}>ادرس الدروس الحقيقية المرتبطة</Text>

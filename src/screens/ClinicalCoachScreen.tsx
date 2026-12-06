@@ -73,7 +73,7 @@ export default function ClinicalCoachScreen({ navigation }: Props) {
           <Text style={styles.note}>
             {`${records.length} recorded ${records.length === 1 ? 'result' : 'results'} on this device. The coach reads only what you have actually done: questions, skills, simulations and shifts.`}
           </Text>
-          <Pressable onPress={() => void refresh()} style={styles.button}>
+          <Pressable onPress={() => void refresh()} style={styles.button} accessibilityRole="button">
             <Text style={styles.buttonText}>{'Refresh'}</Text>
           </Pressable>
         </Glass>
@@ -99,7 +99,7 @@ export default function ClinicalCoachScreen({ navigation }: Props) {
               {'Performance → weakness → lesson → practice → skill → simulation → reassess. Each step opens the real item.'}
             </Text>
             {plan.map((step) => (
-              <Pressable key={`${step.kind}-${step.id ?? step.label}`} onPress={() => open(step)} style={styles.step}>
+              <Pressable key={`${step.kind}-${step.id ?? step.label}`} onPress={() => open(step)} style={styles.step} accessibilityRole="button">
                 <Text style={styles.stepKind}>{KIND_LABEL[step.kind]}</Text>
                 <Text style={styles.stepLabel}>{step.label}</Text>
                 <Text style={styles.note}>{step.why}</Text>
@@ -126,10 +126,10 @@ export default function ClinicalCoachScreen({ navigation }: Props) {
             {'A simulation or a shift ends with a five-part debrief: what happened, why the decision mattered, what risk it created, what to improve, and what to practise next. Coaching stays silent during a timed assessment — an answer mid-exam is a leaked answer.'}
           </Text>
           <View style={styles.rowTight}>
-            <Pressable onPress={() => navigation?.navigate('VirtualPatient')} style={styles.button}>
+            <Pressable onPress={() => navigation?.navigate('VirtualPatient')} style={styles.button} accessibilityRole="button">
               <Text style={styles.buttonText}>{'Open a virtual patient'}</Text>
             </Pressable>
-            <Pressable onPress={() => navigation?.navigate('Hospital')} style={styles.button}>
+            <Pressable onPress={() => navigation?.navigate('Hospital')} style={styles.button} accessibilityRole="button">
               <Text style={styles.buttonText}>{'Start a shift'}</Text>
             </Pressable>
           </View>
@@ -142,7 +142,7 @@ export default function ClinicalCoachScreen({ navigation }: Props) {
               .filter((node) => node.kind === 'skill' || node.kind === 'scenario')
               .slice(0, 3)
               .map((node) => (
-                <Pressable key={node.id} onPress={() => openSkillOrCase(node.id)} style={styles.step}>
+                <Pressable key={node.id} onPress={() => openSkillOrCase(node.id)} style={styles.step} accessibilityRole="button">
                   <Text style={styles.stepKind}>{node.kind === 'skill' ? 'Skills lab' : 'Simulation'}</Text>
                   <Text style={styles.stepLabel}>{node.label}</Text>
                 </Pressable>
@@ -160,7 +160,7 @@ const styles = StyleSheet.create({
   cardTitle: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700' },
   cardSub: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 19 },
   note: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, lineHeight: 16 },
-  warn: { color: '#FFB020', fontSize: FONT_SIZE.xs, fontWeight: '700', lineHeight: 16 },
+  warn: { color: COLORS.warning, fontSize: FONT_SIZE.xs, fontWeight: '700', lineHeight: 16 },
   row: { gap: 3, paddingVertical: 6 },
   rowTight: { flexDirection: 'row', gap: 8, flexWrap: 'wrap' },
   rowTitle: { color: COLORS.text, fontSize: FONT_SIZE.sm, fontWeight: '700' },
@@ -170,7 +170,7 @@ const styles = StyleSheet.create({
     paddingVertical: 8,
     paddingHorizontal: SPACING.sm,
     borderRadius: RADIUS.md,
-    backgroundColor: 'rgba(255,255,255,0.04)',
+    backgroundColor: COLORS.glass1,
   },
   stepKind: { color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '700' },
   stepLabel: { color: COLORS.text, fontSize: FONT_SIZE.sm },

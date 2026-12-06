@@ -29,11 +29,11 @@ export default function ScreenShell({
       <View style={styles.header}>
         <View style={styles.headerLeft}>
           {showBack && onBack ? (
-            <TouchableOpacity onPress={onBack} style={styles.backButton} accessibilityLabel="Go back">
+            <TouchableOpacity onPress={onBack} style={styles.backButton} accessibilityRole="button" accessibilityLabel="Go back">
               <Text style={styles.backText}>{'‹ Back'}</Text>
             </TouchableOpacity>
           ) : null}
-          <Text style={styles.title}>{title}</Text>
+          <Text style={styles.title} accessibilityRole="header">{title}</Text>
           {subtitle ? <Text style={styles.subtitle}>{subtitle}</Text> : null}
         </View>
         {rightAction ? <View style={styles.headerRight}>{rightAction}</View> : null}
@@ -71,6 +71,9 @@ const styles = StyleSheet.create({
     marginLeft: SPACING.md,
   },
   backButton: {
+    minHeight: 44,
+    minWidth: 44,
+    justifyContent: 'center',
     marginBottom: SPACING.xs,
     paddingVertical: SPACING.xs,
   },

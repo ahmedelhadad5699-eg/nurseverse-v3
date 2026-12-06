@@ -99,10 +99,10 @@ export default function FlashcardDeckScreen({ navigation, route }: FlashcardDeck
     return (
       <ScreenShell title={deck.title} showBack onBack={() => navigation?.goBack?.()}>
         <Card style={styles.resultCard}>
-          <Text style={styles.resultTitle}>
+          <Text style={styles.resultTitle} accessibilityLiveRegion="polite">
             {reviewOnly ? 'Review complete!' : 'Deck complete!'}
           </Text>
-          <Text style={styles.resultScore}>
+          <Text style={styles.resultScore} accessibilityLiveRegion="polite">
             {known} known · {learning} still learning
           </Text>
           <Text style={styles.resultText}>
@@ -112,13 +112,12 @@ export default function FlashcardDeckScreen({ navigation, route }: FlashcardDeck
                 ? 'This deck is empty.'
                 : `You knew ${known} of ${total} cards. Review the "still learning" cards again tomorrow for the best retention.`}
           </Text>
-          <TouchableOpacity style={sharedStyles.primaryButton} onPress={handleRestart}>
+          <TouchableOpacity style={sharedStyles.primaryButton} onPress={handleRestart} accessibilityRole="button">
             <Text style={sharedStyles.primaryButtonText}>Study again</Text>
           </TouchableOpacity>
           <TouchableOpacity
             style={[sharedStyles.outlineButton, styles.backButton]}
-            onPress={() => navigation?.goBack()}
-          >
+            onPress={() => navigation?.goBack()} accessibilityRole="button">
             <Text style={sharedStyles.outlineButtonText}>Back to decks</Text>
           </TouchableOpacity>
         </Card>
@@ -137,7 +136,7 @@ export default function FlashcardDeckScreen({ navigation, route }: FlashcardDeck
       showBack
       onBack={() => navigation?.goBack()}
     >
-      <View style={styles.progressTrack}>
+      <View style={styles.progressTrack} accessible accessibilityRole="progressbar" accessibilityLabel="Flashcard deck progress" accessibilityValue={{ min: 0, max: total, now: index + 1, text: `Card ${index + 1} of ${total}` }}>
         <View style={[styles.progressFill, { width: `${progress * 100}%` }]} />
       </View>
 
@@ -152,14 +151,12 @@ export default function FlashcardDeckScreen({ navigation, route }: FlashcardDeck
       <View style={styles.actions}>
         <TouchableOpacity
           style={[sharedStyles.outlineButton, styles.actionButton]}
-          onPress={() => handleMark(false)}
-        >
+          onPress={() => handleMark(false)} accessibilityRole="button">
           <Text style={sharedStyles.outlineButtonText}>Still learning</Text>
         </TouchableOpacity>
         <TouchableOpacity
           style={[sharedStyles.primaryButton, styles.actionButton]}
-          onPress={() => handleMark(true)}
-        >
+          onPress={() => handleMark(true)} accessibilityRole="button">
           <Text style={sharedStyles.primaryButtonText}>I knew it</Text>
         </TouchableOpacity>
       </View>

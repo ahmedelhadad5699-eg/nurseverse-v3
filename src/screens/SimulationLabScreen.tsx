@@ -159,7 +159,7 @@ export function SimulationLabManage({ navigation, route, onExitSim }: Simulation
         showBack
         onBack={closeSim}
       >
-        <View style={styles.progressTrack}>
+        <View style={styles.progressTrack} accessible accessibilityRole="progressbar" accessibilityLabel="Simulation progress" accessibilityValue={{ min: 0, max: total, now: index + (checked ? 1 : 0), text: `Step ${index + 1} of ${total}` }}>
           <View
             style={[styles.progressFill, { width: `${((index + (checked ? 1 : 0)) / total) * 100}%` }]}
           />
@@ -194,9 +194,8 @@ export function SimulationLabManage({ navigation, route, onExitSim }: Simulation
             <Text
               style={[
                 styles.explanationTitle,
-                { color: selected === step.correctIndex ? COLORS.success : COLORS.danger },
-              ]}
-            >
+                { color: selected === step.correctIndex ? COLORS.success : COLORS.dangerText },
+              ]} accessibilityLiveRegion="polite">
               {selected === step.correctIndex
                 ? 'Correct!'
                 : 'Not quite — the correct answer is highlighted above.'}
@@ -213,8 +212,7 @@ export function SimulationLabManage({ navigation, route, onExitSim }: Simulation
             selected === null ? styles.disabledButton : null,
           ]}
           onPress={checked ? handleNext : handleCheck}
-          disabled={selected === null}
-        >
+          disabled={selected === null} accessibilityRole="button" accessibilityState={{ disabled: !!(selected === null) }}>
           <Text style={sharedStyles.primaryButtonText}>
             {checked ? (isLast ? 'See results' : 'Next step') : 'Check answer'}
           </Text>
@@ -231,8 +229,8 @@ export function SimulationLabManage({ navigation, route, onExitSim }: Simulation
     return (
       <ScreenShell title={activeSim.title} showBack onBack={closeSim}>
         <Card style={styles.resultCard}>
-          <Text style={styles.resultTitle}>{passed ? 'Simulation complete!' : 'Keep practising!'}</Text>
-          <Text style={styles.resultScore}>
+          <Text style={styles.resultTitle} accessibilityLiveRegion="polite">{passed ? 'Simulation complete!' : 'Keep practising!'}</Text>
+          <Text style={styles.resultScore} accessibilityLiveRegion="polite">
             {score} / {total} correct ({pct}%)
           </Text>
           <Text style={styles.resultText}>
@@ -243,19 +241,17 @@ export function SimulationLabManage({ navigation, route, onExitSim }: Simulation
           <Text style={styles.resultTextAr}>
             {passed ? 'أحسنت! أكملت هذه المحاكاة بنجاح.' : 'تحتاج إلى 70% لاجتياز المحاكاة. راجع الشروحات وحاول مرة أخرى.'}
           </Text>
-          <TouchableOpacity style={sharedStyles.primaryButton} onPress={() => openSim(activeSim)}>
+          <TouchableOpacity style={sharedStyles.primaryButton} onPress={() => openSim(activeSim)} accessibilityRole="button">
             <Text style={sharedStyles.primaryButtonText}>Retry simulation</Text>
           </TouchableOpacity>
           <TouchableOpacity
             style={[sharedStyles.primaryButton, styles.backButton]}
-            onPress={() => navigation?.navigate?.(target.route, target.params)}
-          >
+            onPress={() => navigation?.navigate?.(target.route, target.params)} accessibilityRole="button">
             <Text style={sharedStyles.primaryButtonText}>{target.label}</Text>
           </TouchableOpacity>
           <TouchableOpacity
             style={[sharedStyles.outlineButton, styles.backButton]}
-            onPress={closeSim}
-          >
+            onPress={closeSim} accessibilityRole="button">
             <Text style={sharedStyles.outlineButtonText}>Back to the lab</Text>
           </TouchableOpacity>
         </Card>
@@ -300,8 +296,7 @@ export function SimulationLabManage({ navigation, route, onExitSim }: Simulation
               key={category.name}
               style={[styles.categoryTile, selectedCat ? styles.categoryTileActive : null]}
               onPress={() => setCategoryFilter(selectedCat ? 'All' : category.name)}
-              activeOpacity={0.85}
-            >
+              activeOpacity={0.85} accessibilityRole="button">
               <Text style={styles.categoryName}>{category.name}</Text>
               <Text style={styles.categoryAr}>{category.nameAr}</Text>
               <Text style={styles.categoryCount}>
@@ -345,8 +340,7 @@ export function SimulationLabManage({ navigation, route, onExitSim }: Simulation
                 </View>
                 <TouchableOpacity
                   style={styles.startButton}
-                  onPress={() => openSim(sim)}
-                >
+                  onPress={() => openSim(sim)} accessibilityRole="button">
                   <Text style={styles.startButtonText}>{started ? 'Continue →' : 'Start →'}</Text>
                 </TouchableOpacity>
               </View>

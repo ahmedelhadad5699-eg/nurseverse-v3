@@ -66,7 +66,7 @@ export default function PublicCertificateScreen({ navigation, route }: Props) {
     >
       {!publicId ? (
         <View style={styles.card}>
-          <Text style={styles.title}>No certificate in this address</Text>
+          <Text style={styles.title} accessibilityRole="header">No certificate in this address</Text>
           <Text style={styles.small}>
             A verification link looks like .../#/verify/NV-XXXX-XXXX. Ask the holder for the full link from their
             certificate.
@@ -78,7 +78,7 @@ export default function PublicCertificateScreen({ navigation, route }: Props) {
         </View>
       ) : !view ? (
         <View style={styles.card}>
-          <Text style={styles.title}>No certificate with that id</Text>
+          <Text style={styles.title} accessibilityRole="header">No certificate with that id</Text>
           <Text style={styles.small}>
             {publicId} is not in the register. A certificate that cannot be found is not a certificate — treat the
             document as unverified.
@@ -88,12 +88,12 @@ export default function PublicCertificateScreen({ navigation, route }: Props) {
         <>
           <View style={styles.card}>
             <Text style={styles.kicker}>NURSEVERSE · PLATFORM-ISSUED</Text>
-            <Text style={styles.title}>{view.headline}</Text>
+            <Text style={styles.title} accessibilityRole="header">{view.headline}</Text>
             <Text style={styles.mono}>{view.publicId}</Text>
             <Text style={styles.small}>Issued {view.issuedAt}</Text>
             <Text style={styles.small}>Learner id {view.learnerId}</Text>
             <Text style={styles.small}>{view.definition}</Text>
-            <Text style={styles.status}>{view.statusNote}</Text>
+            <Text style={styles.status} accessibilityLiveRegion="polite">{view.statusNote}</Text>
           </View>
 
           <View style={styles.card}>

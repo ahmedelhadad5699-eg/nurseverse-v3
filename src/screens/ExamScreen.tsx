@@ -18,7 +18,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import type { RootStackParamList } from '../navigation/types';
 import ScreenShell from '../components/ScreenShell';
 import { Glass, Pill, UI } from '../ui/kit2';
-import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
+import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles, cyanAlpha, whiteAlpha } from '../theme';
 import { LESSON_INDEX } from '../data/catalog-index';
 import { competencyProfile } from '../engine/competency';
 import type { CompetencyId } from '../engine/competency';
@@ -304,7 +304,7 @@ export default function ExamScreen({ navigation, route }: ExamScreenProps) {
               <Text style={styles.clock}>{formatClock(timeLeft)}</Text>
             ) : null}
           </View>
-          <View style={styles.barTrack}>
+          <View style={styles.barTrack} accessible accessibilityRole="progressbar" accessibilityLabel="Exam progress" accessibilityValue={{ min: 0, max: questions.length, now: position + 1, text: `Question ${position + 1} of ${questions.length}` }}>
             <View style={[styles.barFill, { width: `${((position + 1) / questions.length) * 100}%` }]} />
           </View>
 
@@ -480,14 +480,13 @@ export default function ExamScreen({ navigation, route }: ExamScreenProps) {
           </View>
         </Glass>
 
-        {error ? <Text style={styles.error}>{error}</Text> : null}
+        {error ? <Text style={styles.error} accessibilityLiveRegion="assertive">{error}</Text> : null}
 
         <Pressable
           style={[sharedStyles.primaryButton, loading && styles.disabled]}
           onPress={start}
           disabled={loading}
-          accessibilityRole="button"
-        >
+          accessibilityRole="button" accessibilityState={{ disabled: !!(loading) }}>
           <Text style={sharedStyles.primaryButtonText}>
             {loading ? 'Loading questions…' : `Start ${MODE_TITLES[mode].toLowerCase()}`}
           </Text>
@@ -509,7 +508,7 @@ const styles = StyleSheet.create({
   row: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 10 },
   rowLabel: { color: UI.text, fontSize: 13.5, flex: 1 },
   rowValue: { color: UI.muted, fontSize: 12.5 },
-  missed: { gap: 4, paddingVertical: 8, borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.06)' },
+  missed: { gap: 4, paddingVertical: 8, borderTopWidth: 1, borderTopColor: COLORS.dividerGlass },
   missedPrompt: { color: UI.text, fontSize: 13.5, fontWeight: '700' },
   missedAnswer: { color: COLORS.cyan, fontSize: 12.5 },
   missedBody: { color: UI.muted, fontSize: 12.5, lineHeight: 18 },
@@ -520,7 +519,7 @@ const styles = StyleSheet.create({
     paddingVertical: 12,
     borderRadius: RADIUS.md,
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.14)',
+    borderColor: whiteAlpha(0.14),
     alignItems: 'center',
   },
   ghostText: { color: UI.muted, fontSize: 13.5, fontWeight: '700' },
@@ -528,7 +527,7 @@ const styles = StyleSheet.create({
   progressRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   progressText: { color: UI.muted, fontSize: 12.5, fontWeight: '700' },
   clock: { color: COLORS.cyan, fontSize: 13.5, fontWeight: '800' },
-  barTrack: { height: 6, borderRadius: 99, backgroundColor: 'rgba(255,255,255,0.10)' },
+  barTrack: { height: 6, borderRadius: 99, backgroundColor: COLORS.track },
   barFill: { height: '100%', borderRadius: 99, backgroundColor: COLORS.cyan },
   prompt: { color: UI.text, fontSize: 15.5, fontWeight: '800', lineHeight: 22 },
   promptAr: { color: UI.muted, fontSize: 13.5, lineHeight: 22, textAlign: 'right' },
@@ -540,15 +539,15 @@ const styles = StyleSheet.create({
     padding: 12,
     borderRadius: RADIUS.md,
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.10)',
-    backgroundColor: 'rgba(255,255,255,0.03)',
+    borderColor: COLORS.track,
+    backgroundColor: COLORS.glassFaint,
   },
-  optionPicked: { borderColor: COLORS.cyan, backgroundColor: 'rgba(25,227,245,0.10)' },
-  optionCorrect: { borderColor: '#3BE08F', backgroundColor: 'rgba(59,224,143,0.12)' },
-  optionWrong: { borderColor: '#FF6B6B', backgroundColor: 'rgba(255,107,107,0.12)' },
+  optionPicked: { borderColor: COLORS.cyan, backgroundColor: cyanAlpha(0.10) },
+  optionCorrect: { borderColor: COLORS.successBright, backgroundColor: COLORS.successDim },
+  optionWrong: { borderColor: COLORS.dangerText, backgroundColor: COLORS.dangerDim },
   optionLetter: { color: COLORS.cyan, fontSize: 13, fontWeight: '900', width: 18 },
   optionText: { color: UI.text, fontSize: 13.5, flex: 1, lineHeight: 19 },
-  explainBox: { gap: 6, paddingTop: 8, borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.08)' },
+  explainBox: { gap: 6, paddingTop: 8, borderTopWidth: 1, borderTopColor: whiteAlpha(0.08) },
   explainTitle: { color: COLORS.cyan, fontSize: 12.5, fontWeight: '800' },
   explainBody: { color: UI.text, fontSize: 13, lineHeight: 19 },
   explainBodyAr: { color: UI.muted, fontSize: 12.5, lineHeight: 20, textAlign: 'right' },
@@ -559,10 +558,10 @@ const styles = StyleSheet.create({
     padding: 14,
     borderRadius: RADIUS.md,
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.08)',
-    backgroundColor: 'rgba(255,255,255,0.03)',
+    borderColor: whiteAlpha(0.08),
+    backgroundColor: COLORS.glassFaint,
   },
-  modeRowOn: { borderColor: COLORS.cyan, backgroundColor: 'rgba(25,227,245,0.08)' },
+  modeRowOn: { borderColor: COLORS.cyan, backgroundColor: cyanAlpha(0.08) },
   modeTitle: { color: UI.text, fontSize: 14, fontWeight: '800' },
   modeSub: { color: UI.muted, fontSize: 12 },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 6 },
@@ -571,11 +570,11 @@ const styles = StyleSheet.create({
     paddingVertical: 6,
     borderRadius: 99,
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.12)',
+    borderColor: COLORS.glass3,
   },
-  chipOn: { borderColor: COLORS.cyan, backgroundColor: 'rgba(25,227,245,0.12)' },
+  chipOn: { borderColor: COLORS.cyan, backgroundColor: COLORS.cyanDim },
   chipText: { color: UI.muted, fontSize: 11.5, fontWeight: '700' },
   chipTextOn: { color: COLORS.cyan },
-  error: { color: '#FF8A8A', fontSize: 12.5 },
+  error: { color: COLORS.dangerText, fontSize: 12.5 },
   footnote: { color: UI.muted, fontSize: 11.5, lineHeight: 16, textAlign: 'center' },
 });

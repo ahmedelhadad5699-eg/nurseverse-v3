@@ -276,7 +276,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
       contentContainerStyle={styles.content}
       showsVerticalScrollIndicator={false}
     >
-      <Text style={styles.headerTitle}>Settings</Text>
+      <Text style={styles.headerTitle} accessibilityRole="header">Settings</Text>
       <Text style={styles.headerSub}>Your profile, preferences and local data.</Text>
 
       {/* Profile header card */}
@@ -295,8 +295,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
             </View>
             <TouchableOpacity
               style={styles.editButton}
-              onPress={() => navigation?.navigate('Profile')}
-            >
+              onPress={() => navigation?.navigate('Profile')} accessibilityRole="button">
               <Text style={styles.editButtonText}>✎ Edit Profile ›</Text>
             </TouchableOpacity>
           </>
@@ -306,8 +305,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
             <Text style={styles.profileRole}>Create one — profile on-device; progress & competency sync when signed in.</Text>
             <TouchableOpacity
               style={[sharedStyles.primaryButton, styles.createButton]}
-              onPress={() => navigation?.navigate('CreateAccount')}
-            >
+              onPress={() => navigation?.navigate('CreateAccount')} accessibilityRole="button">
               <Text style={sharedStyles.primaryButtonText}>Create your account</Text>
             </TouchableOpacity>
           </View>
@@ -315,7 +313,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
       </Card>
 
       {/* Account */}
-      <Text style={styles.sectionTitle}>Account</Text>
+      <Text style={styles.sectionTitle} accessibilityRole="header">Account</Text>
       <Card style={styles.groupCard}>
         {settingRow(
           'personal',
@@ -348,8 +346,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
               placeholderTextColor={COLORS.mutedDark}
               secureTextEntry
               autoCapitalize="none"
-              autoCorrect={false}
-            />
+              autoCorrect={false} accessibilityLabel="Current PIN" />
             <Text style={styles.label}>New PIN</Text>
             <TextInput
               style={sharedStyles.input}
@@ -359,8 +356,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
               placeholderTextColor={COLORS.mutedDark}
               secureTextEntry
               autoCapitalize="none"
-              autoCorrect={false}
-            />
+              autoCorrect={false} accessibilityLabel="New password — 8+ characters" />
             <Text style={styles.label}>Confirm New PIN</Text>
             <TextInput
               style={sharedStyles.input}
@@ -370,14 +366,12 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
               placeholderTextColor={COLORS.mutedDark}
               secureTextEntry
               autoCapitalize="none"
-              autoCorrect={false}
-            />
-            {pinError ? <Text style={styles.error}>{pinError}</Text> : null}
-            {pinMessage ? <Text style={styles.success}>{pinMessage}</Text> : null}
+              autoCorrect={false} accessibilityLabel="Confirm new PIN" />
+            {pinError ? <Text style={styles.error} accessibilityLiveRegion="assertive">{pinError}</Text> : null}
+            {pinMessage ? <Text style={styles.success} accessibilityLiveRegion="polite">{pinMessage}</Text> : null}
             <TouchableOpacity
               style={[sharedStyles.primaryButton, styles.inlineButton]}
-              onPress={() => void handleChangePin()}
-            >
+              onPress={() => void handleChangePin()} accessibilityRole="button">
               <Text style={sharedStyles.primaryButtonText}>Change password</Text>
             </TouchableOpacity>
           </View>
@@ -401,7 +395,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
       </Card>
 
       {/* App Preferences */}
-      <Text style={styles.sectionTitle}>App Preferences</Text>
+      <Text style={styles.sectionTitle} accessibilityRole="header">App Preferences</Text>
       <Card style={styles.groupCard}>
         {settingRow(
           'notifications',
@@ -414,8 +408,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
             }
             trackColor={{ false: COLORS.surface3, true: COLORS.cyan }}
             thumbColor={COLORS.white}
-            accessibilityLabel="Notifications preference. No push notifications are sent yet."
-          />,
+            accessibilityLabel="Notifications preference. No push notifications are sent yet." accessibilityRole="switch" />,
           () => toggleExpanded('notifications'),
         )}
         {expanded === 'notifications' ? (
@@ -476,7 +469,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
       </Card>
 
       {/* Learning & Study */}
-      <Text style={styles.sectionTitle}>Learning &amp; Study</Text>
+      <Text style={styles.sectionTitle} accessibilityRole="header">Learning &amp; Study</Text>
       <Card style={styles.groupCard}>
         {settingRow(
           'reminders',
@@ -490,8 +483,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
               setSettings((prev) => ({ ...prev, dailyReminderEnabled: value }))
             }
             trackColor={{ false: COLORS.surface3, true: COLORS.cyan }}
-            thumbColor={COLORS.white}
-          />,
+            thumbColor={COLORS.white} accessibilityLabel="Learning reminders preference. No system notification is sent yet." accessibilityRole="switch" />,
           () =>
             setSettings((prev) => ({
               ...prev,
@@ -512,9 +504,8 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
               placeholder="HH:MM, e.g. 18:00"
               placeholderTextColor={COLORS.mutedDark}
               keyboardType="numbers-and-punctuation"
-              maxLength={5}
-            />
-            {timeError ? <Text style={styles.error}>{timeError}</Text> : null}
+              maxLength={5} accessibilityLabel="HH:MM, e.g. 18:00" />
+            {timeError ? <Text style={styles.error} accessibilityLiveRegion="assertive">{timeError}</Text> : null}
             <Text style={styles.expandedText}>
               Reminder: {formatReminderTime(settings.reminderTime)} every day, on this device
               only. Note: no system notification is scheduled yet — the toggle and time are
@@ -540,13 +531,12 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
               style={[sharedStyles.primaryButton, styles.inlineButton]}
               onPress={() => void handleOfflineDownload()}
               disabled={offlineBusy}
-              accessibilityLabel="Download all lessons for offline use"
-            >
+              accessibilityLabel="Download all lessons for offline use" accessibilityRole="button" accessibilityState={{ disabled: !!(offlineBusy) }}>
               <Text style={sharedStyles.primaryButtonText}>
                 {offlineBusy ? 'Downloading…' : 'Download lessons for offline'}
               </Text>
             </TouchableOpacity>
-            {offlineMessage ? <Text style={styles.success}>{offlineMessage}</Text> : null}
+            {offlineMessage ? <Text style={styles.success} accessibilityLiveRegion="polite">{offlineMessage}</Text> : null}
             <TouchableOpacity
               style={[sharedStyles.outlineButton, styles.inlineButton]}
               onPress={() => {
@@ -571,8 +561,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
                   ),
                 );
               }}
-              accessibilityLabel="Install NurseVerse on this device"
-            >
+              accessibilityLabel="Install NurseVerse on this device" accessibilityRole="button">
               <Text style={sharedStyles.outlineButtonText}>Install app on this device</Text>
             </TouchableOpacity>
           </View>
@@ -597,27 +586,24 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
               <>
                 <TouchableOpacity
                   style={[sharedStyles.primaryButton, styles.deleteButton]}
-                  onPress={() => void handleReset()}
-                >
+                  onPress={() => void handleReset()} accessibilityRole="button">
                   <Text style={styles.deleteButtonText}>Yes, erase everything</Text>
                 </TouchableOpacity>
                 <TouchableOpacity
                   style={styles.cancelButton}
-                  onPress={() => setConfirmReset(false)}
-                >
+                  onPress={() => setConfirmReset(false)} accessibilityRole="button">
                   <Text style={styles.cancelButtonText}>Cancel</Text>
                 </TouchableOpacity>
               </>
             ) : (
               <TouchableOpacity
                 style={[sharedStyles.outlineButton, styles.inlineButton]}
-                onPress={() => setConfirmReset(true)}
-              >
+                onPress={() => setConfirmReset(true)} accessibilityRole="button">
                 <Text style={sharedStyles.outlineButtonText}>Reset all local data</Text>
               </TouchableOpacity>
             )}
             {resetDone ? (
-              <Text style={styles.success}>
+              <Text style={styles.success} accessibilityLiveRegion="polite">
                 All local data erased. The app is back to its first-launch state.
               </Text>
             ) : null}
@@ -626,7 +612,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
       </Card>
 
       {/* Your Data & Privacy */}
-      <Text style={styles.sectionTitle}>Your Data &amp; Privacy</Text>
+      <Text style={styles.sectionTitle} accessibilityRole="header">Your Data &amp; Privacy</Text>
       <Card style={styles.groupCard}>
         {settingRow(
           'export-data',
@@ -645,11 +631,10 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
             <TouchableOpacity
               style={[sharedStyles.primaryButton, styles.inlineButton]}
               onPress={() => void handleExport()}
-              accessibilityLabel="Export my data as a JSON file"
-            >
+              accessibilityLabel="Export my data as a JSON file" accessibilityRole="button">
               <Text style={sharedStyles.primaryButtonText}>Export my data</Text>
             </TouchableOpacity>
-            {exportMessage ? <Text style={styles.success}>{exportMessage}</Text> : null}
+            {exportMessage ? <Text style={styles.success} accessibilityLiveRegion="polite">{exportMessage}</Text> : null}
           </View>
         ) : null}
         {settingRow(
@@ -679,14 +664,13 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
               autoCorrect={false}
               accessibilityLabel="Type DELETE to confirm account deletion"
             />
-            {deleteError ? <Text style={styles.error}>{deleteError}</Text> : null}
-            {deleteMessage ? <Text style={styles.success}>{deleteMessage}</Text> : null}
+            {deleteError ? <Text style={styles.error} accessibilityLiveRegion="assertive">{deleteError}</Text> : null}
+            {deleteMessage ? <Text style={styles.success} accessibilityLiveRegion="polite">{deleteMessage}</Text> : null}
             <TouchableOpacity
               style={[sharedStyles.primaryButton, styles.deleteButton]}
               onPress={() => void handleDeleteAccount()}
               disabled={deleteBusy}
-              accessibilityLabel="Delete my server account permanently"
-            >
+              accessibilityLabel="Delete my server account permanently" accessibilityRole="button" accessibilityState={{ disabled: !!(deleteBusy) }}>
               <Text style={styles.deleteButtonText}>
                 {deleteBusy ? 'Deleting…' : 'Delete my account'}
               </Text>
@@ -710,7 +694,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
       </Card>
 
       {/* Support & Help */}
-      <Text style={styles.sectionTitle}>Support &amp; Help</Text>
+      <Text style={styles.sectionTitle} accessibilityRole="header">Support &amp; Help</Text>
       <Card style={styles.groupCard}>
         {settingRow('help', 'Help Center', 'Find answers to common questions', undefined, () =>
           toggleExpanded('help'),
@@ -884,7 +868,7 @@ const styles = StyleSheet.create({
     fontWeight: '700',
   },
   resetChevron: {
-    color: COLORS.danger,
+    color: COLORS.dangerText,
     fontSize: FONT_SIZE.xl,
     fontWeight: '700',
   },
@@ -914,7 +898,7 @@ const styles = StyleSheet.create({
     marginTop: SPACING.md,
   },
   error: {
-    color: COLORS.danger,
+    color: COLORS.dangerText,
     fontSize: FONT_SIZE.sm,
     fontWeight: '700',
     marginTop: SPACING.sm,

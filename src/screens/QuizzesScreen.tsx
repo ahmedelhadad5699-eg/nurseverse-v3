@@ -9,6 +9,7 @@ import { QUIZ_INDEX } from '../data/catalog-index';
 import type { QuizSet } from '../data/types';
 import { useProgress } from '../state/ProgressContext';
 import { QUIZ_PASS_PCT, deriveQuizState, quizStats } from '../utils/quizStates';
+import { COLORS, cyanAlpha, whiteAlpha } from '../theme';
 
 type AppNavigation = NavigationProp<RootStackParamList & TabParamList>;
 
@@ -26,7 +27,7 @@ const CYAN = UI.cyan; // identity cyan, not a third cyan
 const PER_PAGE = 10;
 const FILTERS = ['All', 'Quizzes', 'Exams', 'Practice', 'By Level'] as const;
 type Filter = (typeof FILTERS)[number];
-const hb = { width: 42, height: 42, borderRadius: 14, backgroundColor: 'rgba(255,255,255,0.07)', borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' } as const;
+const hb = { width: 44, height: 44, borderRadius: 14, backgroundColor: COLORS.glass2, borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' } as const;
 
 type Kind = 'Quiz' | 'Exam' | 'Practice';
 export function quizKind(set: { category: string }): Kind {
@@ -75,9 +76,9 @@ function Inner({ navigation }: { navigation?: AppNavigation }) {
           <Pressable onPress={() => setSearching((v) => !v)} accessibilityRole="button" accessibilityLabel="Search" style={hb}><Ionicons name="search" size={20} color={UI.text} /></Pressable>
         </View>
         {searching ? (
-          <View style={{ marginTop: 12, height: 46, borderRadius: 14, borderWidth: 1, borderColor: 'rgba(0,200,230,0.45)', backgroundColor: 'rgba(255,255,255,0.05)', justifyContent: 'center', paddingHorizontal: 14 }}>
+          <View style={{ marginTop: 12, height: 46, borderRadius: 14, borderWidth: 1, borderColor: cyanAlpha(0.45), backgroundColor: whiteAlpha(0.05), justifyContent: 'center', paddingHorizontal: 14 }}>
             <TextInput value={query} onChangeText={(t) => { setQuery(t); setPage(1); }} placeholder="Search quizzes..." placeholderTextColor={UI.muted}
-              accessibilityLabel="Search quizzes" autoFocus style={{ color: '#fff', fontSize: 15, paddingVertical: 0, outlineStyle: 'none' } as never} />
+              accessibilityLabel="Search quizzes" autoFocus style={{ color: COLORS.white, fontSize: 15, paddingVertical: 0, outlineStyle: 'none' } as never} />
           </View>
         ) : null}
 
@@ -112,7 +113,7 @@ function Inner({ navigation }: { navigation?: AppNavigation }) {
             <Pressable key={set.id} onPress={() => nav?.navigate('QuizRunner', { setId: set.id })} accessibilityRole="button" accessibilityLabel={`${set.title} ${btn}`} style={{ marginBottom: 10 }}>
               <Glass style={{ padding: 14 }}>
                 <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-                  <View style={{ width: 46, height: 46, borderRadius: 14, backgroundColor: 'rgba(25,230,244,0.14)', alignItems: 'center', justifyContent: 'center' }}>
+                  <View style={{ width: 46, height: 46, borderRadius: 14, backgroundColor: cyanAlpha(0.14), alignItems: 'center', justifyContent: 'center' }}>
                     <Ionicons name={kind === 'Exam' ? 'ribbon-outline' : kind === 'Quiz' ? 'document-text-outline' : 'create-outline'} size={24} color={CYAN} />
                   </View>
                   <View style={{ flex: 1 }}>
@@ -123,13 +124,13 @@ function Inner({ navigation }: { navigation?: AppNavigation }) {
                   </View>
                 </View>
                 <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 12 }}>
-                  <View style={{ flex: 1, height: 6, borderRadius: 3, backgroundColor: 'rgba(255,255,255,0.12)', overflow: 'hidden' }}>
+                  <View style={{ flex: 1, height: 6, borderRadius: 3, backgroundColor: COLORS.glass3, overflow: 'hidden' }}>
                     <View style={{ width: `${pct}%`, height: '100%', backgroundColor: done ? UI.ok : CYAN }} />
                   </View>
                   <Text style={{ color: UI.muted, fontSize: 12 }}>{`${pct}%`}</Text>
                 </View>
                 <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 10 }}>
-                  <Text style={{ color: done ? '#7DF5C4' : UI.muted, fontSize: 12.5, fontWeight: '700' }}>{label}</Text>
+                  <Text style={{ color: done ? COLORS.successBright : UI.muted, fontSize: 12.5, fontWeight: '700' }}>{label}</Text>
                   <View style={{ backgroundColor: CYAN, borderRadius: 999, paddingHorizontal: 16, paddingVertical: 7 }}>
                     <Text style={{ color: UI.bg, fontSize: 12.5, fontWeight: '800' }}>{`${btn} →`}</Text>
                   </View>
@@ -140,9 +141,9 @@ function Inner({ navigation }: { navigation?: AppNavigation }) {
         })}
 
         <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 6 }}>
-          <Pressable disabled={cur <= 1} onPress={() => setPage(cur - 1)} accessibilityRole="button" accessibilityLabel="Previous page" style={[hb, { opacity: cur <= 1 ? 0.35 : 1 }]}><Ionicons name="chevron-back" size={20} color={UI.text} /></Pressable>
+          <Pressable disabled={cur <= 1} onPress={() => setPage(cur - 1)} accessibilityRole="button" accessibilityLabel="Previous page" style={[hb, { opacity: cur <= 1 ? 0.35 : 1 }]} accessibilityState={{ disabled: !!(cur <= 1) }}><Ionicons name="chevron-back" size={20} color={UI.text} /></Pressable>
           <Text style={{ color: UI.muted, fontSize: 12.5 }}>{`Showing ${from} - ${to} of ${filtered.length}`}</Text>
-          <Pressable disabled={cur >= pages} onPress={() => setPage(cur + 1)} accessibilityRole="button" accessibilityLabel="Next page" style={[hb, { opacity: cur >= pages ? 0.35 : 1 }]}><Ionicons name="chevron-forward" size={20} color={UI.text} /></Pressable>
+          <Pressable disabled={cur >= pages} onPress={() => setPage(cur + 1)} accessibilityRole="button" accessibilityLabel="Next page" style={[hb, { opacity: cur >= pages ? 0.35 : 1 }]} accessibilityState={{ disabled: !!(cur >= pages) }}><Ionicons name="chevron-forward" size={20} color={UI.text} /></Pressable>
         </View>
       </ScrollView>
       <SideDrawer open={menuOpen} onClose={() => setMenuOpen(false)} navigation={nav as never} current="Quizzes" />

@@ -338,7 +338,7 @@ function CodeBlueScenario({ navigation }: { navigation?: Nav }) {
 
           {causesOpen ? (
             <View style={[sharedStyles.card, styles.block]}>
-              <Text style={sharedStyles.sectionTitle}>Reversible causes (Hs &amp; Ts)</Text>
+              <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Reversible causes (Hs &amp; Ts)</Text>
               <Text style={sharedStyles.arabicText}>الأسباب القابلة للعلاج — اختر ما تدعمه أدلة الملف</Text>
               {CAUSE_OPTIONS.map((option) => (
                 <Pressable
@@ -380,7 +380,7 @@ function CodeBlueScenario({ navigation }: { navigation?: Nav }) {
 
       {/* Feedback log */}
       <View style={[sharedStyles.card, styles.block]}>
-        <Text style={sharedStyles.sectionTitle}>Team feedback</Text>
+        <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Team feedback</Text>
         {state.feedback.slice(-5).map((entry, index) => (
           <View key={`${entry.t}-${index}`} style={styles.feedbackRow}>
             <Text
@@ -396,12 +396,11 @@ function CodeBlueScenario({ navigation }: { navigation?: Nav }) {
                           ? COLORS.warning
                           : COLORS.muted,
                 },
-              ]}
-            >
+              ]} accessibilityLiveRegion="polite">
               {formatClock(entry.t)}
             </Text>
             <View style={styles.feedbackText}>
-              <Text style={styles.feedbackEn}>{entry.text.en}</Text>
+              <Text style={styles.feedbackEn} accessibilityLiveRegion={index === Math.min(4, state.feedback.length - 1) ? 'polite' : 'none'}>{entry.text.en}</Text>
               <Text style={sharedStyles.arabicText}>{entry.text.ar}</Text>
             </View>
           </View>
@@ -411,7 +410,7 @@ function CodeBlueScenario({ navigation }: { navigation?: Nav }) {
       {/* Debrief */}
       {score ? (
         <View style={[sharedStyles.card, styles.block]}>
-          <Text style={sharedStyles.sectionTitle}>
+          <Text style={sharedStyles.sectionTitle} accessibilityRole="header">
             {score.outcome === 'rosc' ? 'Debrief — ROSC achieved' : 'Debrief — no ROSC in this run'}
           </Text>
           <Text style={sharedStyles.arabicText}>
@@ -422,7 +421,7 @@ function CodeBlueScenario({ navigation }: { navigation?: Nav }) {
           </Text>
           {saved ? (
             <>
-              <Text style={styles.savedLine}>
+              <Text style={styles.savedLine} accessibilityLiveRegion="polite">
                 {`Saved to your learner progress on this device · attempts ${saved.attempts} · best ${saved.bestScore}/${saved.bestMaxScore}`}
               </Text>
               <Text style={sharedStyles.arabicText}>
@@ -449,14 +448,13 @@ function CodeBlueScenario({ navigation }: { navigation?: Nav }) {
                           ? COLORS.danger
                           : COLORS.warning,
                   },
-                ]}
-              >
+                ]} accessibilityLiveRegion="polite">
                 {decision.points}/{decision.maxPoints}
               </Text>
             </View>
           ))}
 
-          <Text style={[sharedStyles.sectionTitle, styles.lessonsTitle]}>Study the real lessons</Text>
+          <Text style={[sharedStyles.sectionTitle, styles.lessonsTitle]} accessibilityRole="header">Study the real lessons</Text>
           <Text style={sharedStyles.arabicText}>ادرس الدروس الحقيقية المرتبطة</Text>
           {lessons.map((lesson) => (
             <Pressable

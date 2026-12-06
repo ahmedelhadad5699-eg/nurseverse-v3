@@ -15,7 +15,13 @@ export default function FlashcardView({ front, frontSub, back, backSub }: Flashc
   const [flipped, setFlipped] = useState(false);
 
   return (
-    <TouchableOpacity onPress={() => setFlipped((prev) => !prev)} activeOpacity={0.9}>
+    <TouchableOpacity
+      onPress={() => setFlipped((prev) => !prev)}
+      activeOpacity={0.9}
+      accessibilityRole="button"
+      accessibilityLabel={flipped ? `Answer: ${back}. Tap to see the question` : `Question: ${front}. Tap to reveal the answer`}
+      accessibilityState={{ expanded: flipped }}
+    >
       <Card style={[styles.card, flipped ? styles.cardBack : null]}>
         <Text style={styles.hint}>{flipped ? 'Answer — tap to see the question' : 'Question — tap to reveal the answer'}</Text>
         <View style={styles.body}>

@@ -10,6 +10,7 @@ import { LESSON_INDEX, QUIZ_INDEX } from '../data/catalog-index';
 import { CLINICAL_CASES } from '../data/clinicalCases';
 import { CURRICULUM_LEVELS, curriculumLessonsByLevel } from '../data/curriculum';
 import { useProgressOptional } from '../state/ProgressContext';
+import { COLORS, whiteAlpha } from '../theme';
 
 type AppNavigation = NavigationProp<RootStackParamList & TabParamList>;
 
@@ -133,7 +134,7 @@ function Inner({ navigation }: { navigation?: AppNavigation }) {
             </View>
             <Mascot size={64} />
           </View>
-          <View style={{ height: 8, borderRadius: 4, backgroundColor: 'rgba(255,255,255,0.12)', marginTop: 12, overflow: 'hidden' }}>
+          <View style={{ height: 8, borderRadius: 4, backgroundColor: COLORS.glass3, marginTop: 12, overflow: 'hidden' }}>
             <View style={{ width: `${shown.pct}%`, height: '100%', backgroundColor: UI.cyan, borderRadius: 4 }} />
           </View>
         </Glass>
@@ -148,15 +149,15 @@ function Inner({ navigation }: { navigation?: AppNavigation }) {
                 <Pressable onPress={() => open(it.id)} accessibilityRole="button" accessibilityLabel={`Lesson ${i + 1} ${it.title}`}
                   style={{ flexDirection: left ? 'row' : 'row-reverse', alignItems: 'center', gap: 12, paddingHorizontal: left ? 8 : 8 }}>
                   <View style={{ width: isNext ? 64 : 52, height: isNext ? 64 : 52, borderRadius: 32, alignItems: 'center', justifyContent: 'center',
-                    backgroundColor: it.done ? '#1FA97A' : isNext ? UI.cyan : 'rgba(255,255,255,0.08)', borderWidth: 3, borderColor: it.done ? 'rgba(120,255,200,0.5)' : isNext ? 'rgba(255,255,255,0.6)' : 'rgba(160,200,235,0.25)' }}>
-                    {it.done ? <Ionicons name="checkmark" size={26} color="#fff" /> : isNext ? <Ionicons name="play" size={26} color="#032030" /> : <Text style={{ color: UI.text, fontSize: 15, fontWeight: '800' }}>{String(i + 1)}</Text>}
+                    backgroundColor: it.done ? COLORS.success : isNext ? UI.cyan : whiteAlpha(0.08), borderWidth: 3, borderColor: it.done ? COLORS.successBright : isNext ? whiteAlpha(0.6) : COLORS.borderSoft }}>
+                    {it.done ? <Ionicons name="checkmark" size={26} color={COLORS.white} /> : isNext ? <Ionicons name="play" size={26} color={COLORS.onCyan} /> : <Text style={{ color: UI.text, fontSize: 15, fontWeight: '800' }}>{String(i + 1)}</Text>}
                   </View>
                   <View style={{ flex: 1, alignItems: left ? 'flex-start' : 'flex-end' }}>
                     <Text style={{ color: isNext ? UI.cyan : UI.muted, fontSize: 11, fontWeight: '800' }}>{isNext ? 'UP NEXT' : `LESSON ${i + 1}`}</Text>
                     <Text numberOfLines={2} style={{ color: UI.text, fontSize: 14, fontWeight: '700', textAlign: left ? 'left' : 'right' }}>{it.title}</Text>
                   </View>
                 </Pressable>
-                {i < items.length - 1 ? <View style={{ height: 18, width: 2, marginLeft: left ? 33 : undefined, marginRight: left ? undefined : 33, alignSelf: left ? 'flex-start' : 'flex-end', backgroundColor: 'rgba(0,229,255,0.25)' }} /> : null}
+                {i < items.length - 1 ? <View style={{ height: 18, width: 2, marginLeft: left ? 33 : undefined, marginRight: left ? undefined : 33, alignSelf: left ? 'flex-start' : 'flex-end', backgroundColor: COLORS.border }} /> : null}
               </View>
             );
           })}
@@ -171,7 +172,7 @@ function Inner({ navigation }: { navigation?: AppNavigation }) {
             return (
               <Pressable key={r.level} onPress={() => setPicked(r.level)} accessibilityRole="button" accessibilityLabel={`Level ${r.level} ${r.title}`}>
                 <Glass glow={isCur} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, padding: 14 }}>
-                  <View style={{ width: 42, height: 42, borderRadius: 14, backgroundColor: 'rgba(0,229,255,0.12)', alignItems: 'center', justifyContent: 'center' }}>
+                  <View style={{ width: 44, height: 44, borderRadius: 14, backgroundColor: COLORS.cyanDim, alignItems: 'center', justifyContent: 'center' }}>
                     <Ionicons name={ICONS[i]} size={21} color={UI.cyan} />
                   </View>
                   <View style={{ flex: 1 }}>
@@ -191,7 +192,7 @@ function Inner({ navigation }: { navigation?: AppNavigation }) {
   );
 }
 
-const hb = { width: 42, height: 42, borderRadius: 14, backgroundColor: 'rgba(255,255,255,0.07)', borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' } as const;
+const hb = { width: 44, height: 44, borderRadius: 14, backgroundColor: COLORS.glass2, borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' } as const;
 
 export default function LearningPathScreen({ navigation }: { navigation?: AppNavigation }) {
   return <Inner navigation={navigation} />;

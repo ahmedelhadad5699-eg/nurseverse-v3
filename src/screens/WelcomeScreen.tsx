@@ -3,6 +3,7 @@ import { ScrollView, Text, View } from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import type { AuthNavigation } from '../navigation/authRoutes';
 import { CTA, Logo, Mascot, Screen, UI } from '../ui/kit2';
+import { COLORS, cyanAlpha, whiteAlpha } from '../theme';
 
 interface WelcomeScreenProps {
   navigation?: AuthNavigation;
@@ -29,15 +30,15 @@ export default function WelcomeScreen({ navigation }: WelcomeScreenProps) {
         <Logo h={92} />
         <Mascot size={88} mood="cheer" />
         <Text style={{ color: UI.text, fontSize: 25, fontWeight: '700' }}>Welcome to</Text>
-        <Text style={{ fontSize: 34, fontWeight: '800', letterSpacing: -0.3 }}>
+        <Text accessibilityRole="header" accessibilityLabel="Welcome to NurseVerse V3" style={{ fontSize: 34, fontWeight: '800', letterSpacing: -0.3 }}>
           <Text style={{ color: UI.cyan }}>NurseVerse</Text>
           <Text style={{ color: UI.text }}> V3</Text>
         </Text>
         <Text style={{ color: UI.text, fontSize: 16 }}>
           Learn Today   <Text style={{ color: UI.cyan }}>.</Text>   Care Tomorrow
         </Text>
-        <View style={{ width: 120, height: 2, backgroundColor: 'rgba(0,229,255,0.55)' }} />
-        <Text style={{ color: '#D7E6F8', fontSize: 14, lineHeight: 20, textAlign: 'center' }}>
+        <View style={{ width: 120, height: 2, backgroundColor: cyanAlpha(0.55) }} />
+        <Text style={{ color: COLORS.textSoft, fontSize: 14, lineHeight: 20, textAlign: 'center' }}>
           Your complete nursing learning journey —{'\n'}from the basics to advanced practice,{'\n'}with global
           standards and real-world skills.
         </Text>
@@ -51,9 +52,9 @@ export default function WelcomeScreen({ navigation }: WelcomeScreenProps) {
                 gap: 6,
                 paddingVertical: 12,
                 borderRadius: 18,
-                backgroundColor: 'rgba(255,255,255,0.055)',
+                backgroundColor: whiteAlpha(0.055),
                 borderWidth: 1,
-                borderColor: 'rgba(160,200,235,0.16)',
+                borderColor: COLORS.borderGlass,
               }}
             >
               <Ionicons name={f.icon} size={22} color={UI.cyan} />

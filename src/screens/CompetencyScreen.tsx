@@ -15,7 +15,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import type { RootStackParamList } from '../navigation/types';
 import ScreenShell from '../components/ScreenShell';
 import { Glass, Ring, UI } from '../ui/kit2';
-import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
+import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles, whiteAlpha } from '../theme';
 import {
   competencyProfile,
   nextActionFor,
@@ -116,7 +116,7 @@ export default function CompetencyScreen({ navigation }: CompetencyScreenProps) 
               <Text style={styles.rowTitle}>{entry.title}</Text>
               <Text style={styles.rowPct}>{`${entry.mastery}%`}</Text>
             </View>
-            <View style={styles.barTrack}>
+            <View style={styles.barTrack} accessible accessibilityRole="progressbar" accessibilityLabel={`${entry.title} mastery`} accessibilityValue={{ min: 0, max: 100, now: entry.mastery, text: `${entry.mastery}%` }}>
               <View style={[styles.barFill, { width: `${entry.mastery}%` }]} />
             </View>
             <Text style={styles.rowMeta}>
@@ -151,7 +151,7 @@ const styles = StyleSheet.create({
   rowTop: { flexDirection: 'row', alignItems: 'center', gap: 8 },
   rowTitle: { color: UI.text, fontSize: 14, fontWeight: '800', flex: 1 },
   rowPct: { color: COLORS.cyan, fontSize: 14, fontWeight: '900' },
-  barTrack: { height: 6, borderRadius: 99, backgroundColor: 'rgba(255,255,255,0.10)' },
+  barTrack: { height: 6, borderRadius: 99, backgroundColor: COLORS.track },
   barFill: { height: '100%', borderRadius: 99, backgroundColor: COLORS.cyan },
   rowMeta: { color: UI.muted, fontSize: 11.5, lineHeight: 16 },
   rowAction: { color: UI.text, fontSize: 12.5, lineHeight: 18 },
@@ -161,7 +161,7 @@ const styles = StyleSheet.create({
     paddingVertical: 12,
     borderRadius: RADIUS.md,
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.14)',
+    borderColor: whiteAlpha(0.14),
     alignItems: 'center',
   },
   ghostText: { color: UI.muted, fontSize: 13.5, fontWeight: '700' },

@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import type { AuthNavigation } from '../navigation/authRoutes';
-import { COLORS } from '../theme';
+import { COLORS, BRAND, cyanAlpha, whiteAlpha } from '../theme';
 import { useProfileOptional } from '../state/ProfileContext';
 import { FACEBOOK_LIVE, isBackendConfigured, SOCIAL_PROVIDERS_LIVE } from '../backend/config';
 import { socialSignIn, PROVIDER_LABEL, type SocialProvider } from '../backend/socialAuth';
@@ -165,11 +165,11 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
         </View>
 
         <Glass style={{ gap: 12 }}>
-          <Text style={{ color: UI.text, fontSize: 30, fontWeight: '800' }}>
+          <Text accessibilityRole="header" style={{ color: UI.text, fontSize: 30, fontWeight: '800' }}>
             Welcome <Text style={{ color: UI.cyan }}>Back</Text>
           </Text>
           {error ? (
-            <Text style={{ color: COLORS.danger, fontSize: 13.5, fontWeight: '700', lineHeight: 19 }}>{error}</Text>
+            <Text style={{ color: COLORS.dangerText, fontSize: 13.5, fontWeight: '700', lineHeight: 19 }}>{error}</Text>
           ) : (
             <Text style={{ color: UI.muted, fontSize: 14 }}>Sign in to continue your nursing journey.</Text>
           )}
@@ -194,7 +194,7 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
             secure={!showPin}
             onSubmitEditing={handleSignIn}
             right={
-              <Pressable onPress={() => setShowPin((p) => !p)} accessibilityLabel={showPin ? 'Hide PIN' : 'Show PIN'}>
+              <Pressable onPress={() => setShowPin((p) => !p)} accessibilityLabel={showPin ? 'Hide PIN' : 'Show PIN'} accessibilityRole="button" style={{ width: 44, height: 44, alignItems: 'center', justifyContent: 'center' }}>
                 <Ionicons name={showPin ? 'eye-outline' : 'eye-off-outline'} size={20} color={UI.muted} />
               </Pressable>
             }
@@ -204,7 +204,9 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
             <Pressable
               onPress={() => setRememberMe((p) => !p)}
               accessibilityRole="checkbox"
+              accessibilityLabel="Remember me"
               accessibilityState={{ checked: rememberMe }}
+              hitSlop={11}
               style={{
                 width: 22,
                 height: 22,
@@ -213,14 +215,14 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
                 borderColor: UI.cyan,
                 alignItems: 'center',
                 justifyContent: 'center',
-                backgroundColor: rememberMe ? 'rgba(0,229,255,0.14)' : 'transparent',
+                backgroundColor: rememberMe ? cyanAlpha(0.14) : 'transparent',
               }}
             >
               {rememberMe ? <Ionicons name="checkmark" size={15} color={UI.cyan} /> : null}
             </Pressable>
             <Text style={{ color: UI.text, fontSize: 13.5 }}>Remember me</Text>
             <View style={{ flex: 1 }} />
-            <Pressable onPress={() => setShowForgotHelp((p) => !p)}>
+            <Pressable onPress={() => setShowForgotHelp((p) => !p)} accessibilityRole="button" accessibilityLabel="Forgot password?" accessibilityState={{ expanded: showForgotHelp }} style={{ minHeight: 44, justifyContent: 'center' }}>
               <Text style={{ color: UI.cyan, fontSize: 13.5 }}>Forgot password?</Text>
             </Pressable>
           </View>
@@ -274,17 +276,17 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
           </Glass>
         ) : (
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-            <View style={{ flex: 1, height: 1, backgroundColor: 'rgba(120,170,220,0.4)' }} />
+            <View style={{ flex: 1, height: 1, backgroundColor: COLORS.borderSoft }} />
             <Text style={{ color: UI.muted, fontSize: 13 }}>OR</Text>
-            <View style={{ flex: 1, height: 1, backgroundColor: 'rgba(120,170,220,0.4)' }} />
+            <View style={{ flex: 1, height: 1, backgroundColor: COLORS.borderSoft }} />
           </View>
         )}
 
         {/* Social rows: real OAuth when configured, honest pill until then */}
         {(
           [
-            { label: 'Continue with Facebook', icon: 'logo-facebook' as const, color: '#1877F2', provider: 'facebook' as SocialProvider },
-            { label: 'Continue with Google', icon: 'logo-google' as const, color: '#EA4335', provider: 'google' as SocialProvider },
+            { label: 'Continue with Facebook', icon: 'logo-facebook' as const, color: BRAND.facebook, provider: 'facebook' as SocialProvider },
+            { label: 'Continue with Google', icon: 'logo-google' as const, color: BRAND.google, provider: 'google' as SocialProvider },
           ]
         ).map((row) => (
           <Pressable
@@ -301,11 +303,10 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
               borderRadius: 16,
               borderWidth: 1,
               borderColor: UI.line,
-              backgroundColor: 'rgba(255,255,255,0.05)',
+              backgroundColor: whiteAlpha(0.05),
               paddingHorizontal: 14,
               opacity: busyProvider && busyProvider !== row.provider ? 0.5 : 1,
-            }}
-          >
+            }} accessibilityState={{ disabled: !!(busyProvider !== null) }}>
             <Ionicons name={row.icon} size={22} color={row.color} />
             <Text style={{ flex: 1, color: UI.text, fontSize: 14.5 }}>
               {busyProvider === row.provider ? `Opening ${PROVIDER_LABEL[row.provider]}…` : row.label}
@@ -331,7 +332,7 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
 
         <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center' }}>
           <Text style={{ color: UI.muted, fontSize: 13.5 }}>New to NurseVerse? </Text>
-          <Pressable onPress={() => navigation?.navigate('CreateAccount')}>
+          <Pressable onPress={() => navigation?.navigate('CreateAccount')} accessibilityRole="button">
             <Text style={{ color: UI.cyan, fontSize: 13.5, fontWeight: '700' }}> Create account →</Text>
           </Pressable>
         </View>

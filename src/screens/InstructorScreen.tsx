@@ -252,17 +252,15 @@ export default function InstructorScreen({ navigation }: Props) {
               placeholderTextColor={COLORS.muted}
               autoCapitalize="none"
               value={email}
-              onChangeText={setEmail}
-            />
+              onChangeText={setEmail} accessibilityLabel="Email" />
             <TextInput
               style={styles.input}
               placeholder="Password"
               placeholderTextColor={COLORS.muted}
               secureTextEntry
               value={password}
-              onChangeText={setPassword}
-            />
-            <Pressable onPress={() => void signIn()} style={styles.button}>
+              onChangeText={setPassword} accessibilityLabel="Password" />
+            <Pressable onPress={() => void signIn()} style={styles.button} accessibilityRole="button">
               <Text style={styles.buttonText}>{'Sign in'}</Text>
             </Pressable>
             {message ? <Text style={styles.note}>{message}</Text> : null}
@@ -279,17 +277,15 @@ export default function InstructorScreen({ navigation }: Props) {
               placeholderTextColor={COLORS.muted}
               secureTextEntry
               value={newPassword}
-              onChangeText={setNewPassword}
-            />
+              onChangeText={setNewPassword} accessibilityLabel="New password (8+ characters)" />
             <TextInput
               style={styles.input}
               placeholder="Repeat new password"
               placeholderTextColor={COLORS.muted}
               secureTextEntry
               value={confirmPassword}
-              onChangeText={setConfirmPassword}
-            />
-            <Pressable onPress={() => void changePassword()} style={styles.button}>
+              onChangeText={setConfirmPassword} accessibilityLabel="Repeat new password" />
+            <Pressable onPress={() => void changePassword()} style={styles.button} accessibilityRole="button">
               <Text style={styles.buttonText}>{'Change password'}</Text>
             </Pressable>
             {message ? <Text style={styles.note}>{message}</Text> : null}
@@ -304,7 +300,7 @@ export default function InstructorScreen({ navigation }: Props) {
                 </Text>
               ) : null}
               {cohorts.map((cohort) => (
-                <Pressable key={cohort.id} onPress={() => setCohortId(cohort.id)} style={styles.row}>
+                <Pressable key={cohort.id} onPress={() => setCohortId(cohort.id)} style={styles.row} accessibilityRole="button">
                   <Text style={cohort.id === cohortId ? styles.rowActive : styles.rowText}>{cohort.name}</Text>
                   <Text style={styles.note}>{`${cohort.id === cohortId ? 'selected' : 'tap to open'}`}</Text>
                 </Pressable>
@@ -316,9 +312,8 @@ export default function InstructorScreen({ navigation }: Props) {
                     placeholder="New cohort name"
                     placeholderTextColor={COLORS.muted}
                     value={newCohort}
-                    onChangeText={setNewCohort}
-                  />
-                  <Pressable onPress={() => void createNewCohort()} style={styles.button}>
+                    onChangeText={setNewCohort} accessibilityLabel="New cohort name" />
+                  <Pressable onPress={() => void createNewCohort()} style={styles.button} accessibilityRole="button">
                     <Text style={styles.buttonText}>{'Create'}</Text>
                   </Pressable>
                 </View>
@@ -345,8 +340,7 @@ export default function InstructorScreen({ navigation }: Props) {
                                 : quizSets[0]?.id ?? '',
                           );
                         }}
-                        style={[styles.chip, kind === option && styles.chipActive]}
-                      >
+                        style={[styles.chip, kind === option && styles.chipActive]} accessibilityRole="button">
                         <Text style={kind === option ? styles.chipTextActive : styles.chipText}>{option}</Text>
                       </Pressable>
                     ))}
@@ -357,16 +351,14 @@ export default function InstructorScreen({ navigation }: Props) {
                       placeholder="Search quiz sets by title or id"
                       placeholderTextColor={COLORS.muted}
                       value={quizQuery}
-                      onChangeText={setQuizQuery}
-                    />
+                      onChangeText={setQuizQuery} accessibilityLabel="Search quiz sets by title or id" />
                   ) : null}
                   <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 6 }}>
                     {items.map((item) => (
                       <Pressable
                         key={item.id}
                         onPress={() => setItemId(item.id)}
-                        style={[styles.chip, itemId === item.id && styles.chipActive]}
-                      >
+                        style={[styles.chip, itemId === item.id && styles.chipActive]} accessibilityRole="button">
                         <Text style={itemId === item.id ? styles.chipTextActive : styles.chipText}>{item.title}</Text>
                       </Pressable>
                     ))}
@@ -376,9 +368,8 @@ export default function InstructorScreen({ navigation }: Props) {
                     placeholder="Due date YYYY-MM-DD (optional)"
                     placeholderTextColor={COLORS.muted}
                     value={dueAt}
-                    onChangeText={setDueAt}
-                  />
-                  <Pressable onPress={() => void assign()} style={styles.button}>
+                    onChangeText={setDueAt} accessibilityLabel="Due date YYYY-MM-DD (optional)" />
+                  <Pressable onPress={() => void assign()} style={styles.button} accessibilityRole="button">
                     <Text style={styles.buttonText}>{`Assign ${itemId}`}</Text>
                   </Pressable>
                 </Glass>
@@ -405,9 +396,8 @@ export default function InstructorScreen({ navigation }: Props) {
                           placeholderTextColor={COLORS.muted}
                           autoCapitalize="none"
                           value={studentEmail}
-                          onChangeText={setStudentEmail}
-                        />
-                        <Pressable onPress={() => void addStudent()} style={styles.button}>
+                          onChangeText={setStudentEmail} accessibilityLabel="Student email" />
+                        <Pressable onPress={() => void addStudent()} style={styles.button} accessibilityRole="button">
                           <Text style={styles.buttonText}>{'Add'}</Text>
                         </Pressable>
                       </View>
@@ -417,8 +407,7 @@ export default function InstructorScreen({ navigation }: Props) {
                           placeholder="New student name"
                           placeholderTextColor={COLORS.muted}
                           value={inviteName}
-                          onChangeText={setInviteName}
-                        />
+                          onChangeText={setInviteName} accessibilityLabel="New student name" />
                       </View>
                       <View style={styles.rowTight}>
                         <TextInput
@@ -427,9 +416,8 @@ export default function InstructorScreen({ navigation }: Props) {
                           placeholderTextColor={COLORS.muted}
                           autoCapitalize="none"
                           value={inviteEmail}
-                          onChangeText={setInviteEmail}
-                        />
-                        <Pressable onPress={() => void invite()} style={styles.button}>
+                          onChangeText={setInviteEmail} accessibilityLabel="New student email" />
+                        <Pressable onPress={() => void invite()} style={styles.button} accessibilityRole="button">
                           <Text style={styles.buttonText}>{'Invite'}</Text>
                         </Pressable>
                       </View>
@@ -453,7 +441,7 @@ export default function InstructorScreen({ navigation }: Props) {
                         <View style={styles.row}>
                           <Text style={styles.rowText}>{emailFor(member.student_id)}</Text>
                           {isInstructor ? (
-                            <Pressable onPress={() => void dropStudent(member.student_id)}>
+                            <Pressable onPress={() => void dropStudent(member.student_id)} accessibilityRole="button">
                               <Text style={styles.note}>{'Remove'}</Text>
                             </Pressable>
                           ) : null}
@@ -523,7 +511,7 @@ const styles = StyleSheet.create({
     paddingVertical: 8,
     paddingHorizontal: SPACING.sm,
     borderRadius: RADIUS.md,
-    backgroundColor: 'rgba(255,255,255,0.04)',
+    backgroundColor: COLORS.glass1,
   },
   rowText: { color: COLORS.text, fontSize: FONT_SIZE.sm },
   rowActive: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, fontWeight: '700' },

@@ -133,7 +133,7 @@ function AnimatedBar({
     outputRange: ['0%', '100%'],
   });
   return (
-    <View style={styles.progressTrack}>
+    <View style={styles.progressTrack} accessible accessibilityRole="progressbar" accessibilityLabel="Progress" accessibilityValue={{ min: 0, max: 100, now: Math.round(pct), text: `${Math.round(pct)}%` }}>
       <Animated.View style={[styles.progressFill, { width, backgroundColor: color }]} />
     </View>
   );
@@ -233,7 +233,7 @@ function PathwaySection({
   const retestDone = plan.completedTaskIds.includes('retest');
   return (
     <>
-      <Text style={[styles.sectionTitle, styles.planHeading]}>
+      <Text style={[styles.sectionTitle, styles.planHeading]} accessibilityRole="header">
         {`Your ${plan.weeks.length}-week study pathway`}
       </Text>
       <Text style={styles.arabicInline}>
@@ -440,7 +440,7 @@ function GulfTrackCard({
 function GulfTracksSection({ onOpenLesson }: { onOpenLesson: (lessonId: string) => void }) {
   return (
     <>
-      <Text style={[styles.sectionTitle, styles.planHeading]}>
+      <Text style={[styles.sectionTitle, styles.planHeading]} accessibilityRole="header">
         {GULF_TRACKS_DISCLAIMER.title}
       </Text>
       <Text style={styles.arabicInline}>{GULF_TRACKS_DISCLAIMER.titleAr}</Text>
@@ -488,7 +488,7 @@ function ChipChoices({
           </Pressable>
         ))}
       </View>
-      {error ? <Text style={styles.error}>{error}</Text> : null}
+      {error ? <Text style={styles.error} accessibilityLiveRegion="assertive">{error}</Text> : null}
     </View>
   );
 }
@@ -538,7 +538,7 @@ function WaitlistForm() {
 
   return (
     <Glass style={styles.block} glow>
-      <Text style={styles.sectionTitle}>NCLEX pathway waitlist</Text>
+      <Text style={styles.sectionTitle} accessibilityRole="header">NCLEX pathway waitlist</Text>
       <Text style={styles.muted}>
         Tell us where you are starting from — the advanced NCLEX prep pathway for nurses
         aiming at global markets is being built now, and this waitlist shapes it. For
@@ -566,7 +566,7 @@ function WaitlistForm() {
           autoCapitalize="words"
           style={sharedStyles.input}
         />
-        {errors.country ? <Text style={styles.error}>{errors.country}</Text> : null}
+        {errors.country ? <Text style={styles.error} accessibilityLiveRegion="assertive">{errors.country}</Text> : null}
       </View>
 
       <View style={styles.field}>
@@ -584,7 +584,7 @@ function WaitlistForm() {
           style={sharedStyles.input}
         />
         {errors.yearsExperience ? (
-          <Text style={styles.error}>{errors.yearsExperience}</Text>
+          <Text style={styles.error} accessibilityLiveRegion="assertive">{errors.yearsExperience}</Text>
         ) : null}
       </View>
 
@@ -609,7 +609,7 @@ function WaitlistForm() {
         error={errors.targetDestination}
       />
 
-      {saveError ? <Text style={styles.error}>{saveError}</Text> : null}
+      {saveError ? <Text style={styles.error} accessibilityLiveRegion="assertive">{saveError}</Text> : null}
       <CTA
         label={
           saving
@@ -792,7 +792,7 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
 
           {lastStored ? (
             <Glass style={styles.block}>
-              <Text style={styles.sectionTitle}>Your last result</Text>
+              <Text style={styles.sectionTitle} accessibilityRole="header">Your last result</Text>
               <Text style={styles.muted}>
                 {`${lastStored.correct}/${lastStored.total} correct (${lastStored.pct}%)${formatDate(lastStored.completedAt) ? ` · ${formatDate(lastStored.completedAt)}` : ''} · saved on this device`}
               </Text>
@@ -819,7 +819,7 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
           ) : null}
 
           <Glass style={styles.block}>
-            <Text style={styles.sectionTitle}>What the 30 questions cover</Text>
+            <Text style={styles.sectionTitle} accessibilityRole="header">What the 30 questions cover</Text>
             {DIAGNOSTIC_CATEGORIES.map((category) => (
               <View key={category.id} style={styles.categoryRow}>
                 <View style={styles.lessonIcon}>
@@ -952,7 +952,7 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
           <Disclaimer />
 
           <Glass style={styles.block}>
-            <Text style={styles.sectionTitle}>Weakness breakdown — weakest first</Text>
+            <Text style={styles.sectionTitle} accessibilityRole="header">Weakness breakdown — weakest first</Text>
             <Text style={styles.arabicInline}>تحليل نقاط الضعف — الأضعف أولاً</Text>
             {result.weakestFirst.map((score) => {
               const category = categoryOf(score.category);
@@ -973,7 +973,7 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
             })}
           </Glass>
 
-          <Text style={[styles.sectionTitle, styles.planHeading]}>
+          <Text style={[styles.sectionTitle, styles.planHeading]} accessibilityRole="header">
             Your study plan — start with Step 1
           </Text>
           <Text style={styles.arabicInline}>خطة مذاكرتك — ابدأ بالخطوة الأولى</Text>
@@ -1030,7 +1030,7 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
             />
           ) : (
             <Glass style={styles.block} glow>
-              <Text style={styles.sectionTitle}>Turn this into a multi-week pathway</Text>
+              <Text style={styles.sectionTitle} accessibilityRole="header">Turn this into a multi-week pathway</Text>
               <Text style={styles.muted}>
                 Generate a structured week-by-week study pathway from your weakness
                 categories, with tickable lesson tasks, progress saved on this device
@@ -1070,15 +1070,14 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
                     <Text
                       style={[
                         styles.topGap,
-                        { color: correct ? COLORS.success : COLORS.danger },
-                      ]}
-                    >
+                        { color: correct ? COLORS.success : COLORS.dangerText },
+                      ]} accessibilityLiveRegion="polite">
                       {chosen === undefined
                         ? 'Your answer: not answered'
                         : `Your answer: ${LETTERS[chosen]}. ${q.options[chosen]}`}
                     </Text>
                     {!correct ? (
-                      <Text style={{ color: COLORS.success }}>
+                      <Text style={{ color: COLORS.success }} accessibilityLiveRegion="polite">
                         {`Best answer: ${LETTERS[q.correctIndex]}. ${q.options[q.correctIndex]}`}
                       </Text>
                     ) : null}
@@ -1237,6 +1236,6 @@ const styles = StyleSheet.create({
   field: { marginTop: SPACING.md },
   label: { color: UI.text, fontSize: FONT_SIZE.sm, fontWeight: '700', marginBottom: SPACING.sm },
   chipWrap: { flexDirection: 'row', flexWrap: 'wrap', gap: SPACING.sm },
-  error: { color: COLORS.danger, fontSize: FONT_SIZE.sm, marginTop: SPACING.sm, lineHeight: 19 },
+  error: { color: COLORS.dangerText, fontSize: FONT_SIZE.sm, marginTop: SPACING.sm, lineHeight: 19 },
   savedRow: { marginTop: SPACING.md },
 });

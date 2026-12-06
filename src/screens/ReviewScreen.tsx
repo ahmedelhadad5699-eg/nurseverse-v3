@@ -173,7 +173,7 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
             {pct}% correct. Questions you got right moved further down the schedule; the ones you
             missed came straight back into the queue.
           </Text>
-          <TouchableOpacity style={sharedStyles.primaryButton} onPress={endSession}>
+          <TouchableOpacity style={sharedStyles.primaryButton} onPress={endSession} accessibilityRole="button">
             <Text style={sharedStyles.primaryButtonText}>Back to the queue</Text>
           </TouchableOpacity>
         </Card>
@@ -190,8 +190,8 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
         </View>
         {current.question.draft ? (
           <View style={{ flexDirection: 'row', marginTop: 6 }}>
-            <View style={{ backgroundColor: 'rgba(255,176,32,0.14)', borderColor: 'rgba(255,176,32,0.5)', borderWidth: 1, borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 }}>
-              <Text style={{ color: '#FFB020', fontSize: 11, fontWeight: '800' }}>DRAFT — needs clinician review</Text>
+            <View style={{ backgroundColor: COLORS.warningDim, borderColor: COLORS.warningBorder, borderWidth: 1, borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 }}>
+              <Text style={{ color: COLORS.warning, fontSize: 11, fontWeight: '800' }}>DRAFT — needs clinician review</Text>
             </View>
           </View>
         ) : null}
@@ -238,13 +238,12 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
         <TouchableOpacity
           style={[sharedStyles.primaryButton, selected === null && styles.disabledButton]}
           onPress={checked ? nextQuestion : checkAnswer}
-          disabled={selected === null}
-        >
+          disabled={selected === null} accessibilityRole="button" accessibilityState={{ disabled: !!(selected === null) }}>
           <Text style={sharedStyles.primaryButtonText}>
             {checked ? (isLast ? 'Finish review' : 'Next question') : 'Check answer'}
           </Text>
         </TouchableOpacity>
-        <TouchableOpacity onPress={endSession} style={styles.quitRow}>
+        <TouchableOpacity onPress={endSession} style={styles.quitRow} accessibilityRole="button">
           <Text style={styles.quitText}>End session</Text>
         </TouchableOpacity>
       </Card>
@@ -287,7 +286,7 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
                 SESSION_LIMIT,
               )} of them.`}
             </Text>
-            <TouchableOpacity style={sharedStyles.primaryButton} onPress={startSession}>
+            <TouchableOpacity style={sharedStyles.primaryButton} onPress={startSession} accessibilityRole="button">
               <Text style={sharedStyles.primaryButtonText}>Start review</Text>
             </TouchableOpacity>
           </>

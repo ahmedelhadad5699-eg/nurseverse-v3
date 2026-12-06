@@ -30,7 +30,7 @@ export default function LegalScreen({ navigation, route }: LegalScreenProps) {
     >
       {doc.sections.map((section) => (
         <Card key={section.titleEn} style={styles.card}>
-          <Text style={styles.sectionTitle}>{section.titleEn}</Text>
+          <Text style={styles.sectionTitle} accessibilityRole="header">{section.titleEn}</Text>
           <Text style={styles.sectionTitleAr}>{section.titleAr}</Text>
           <Text style={styles.body}>{section.bodyEn}</Text>
           <Text style={styles.bodyAr}>{section.bodyAr}</Text>

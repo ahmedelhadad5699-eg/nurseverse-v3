@@ -43,7 +43,7 @@ import {
   unreadCount,
 } from '../agents/notificationAgent';
 import type { AppNotification, NotificationFilter } from '../agents/notificationAgent';
-import { COLORS, FONT_SIZE, RADIUS, SPACING } from '../theme';
+import { COLORS, FONT_SIZE, RADIUS, SPACING, CATEGORY, cyanAlpha } from '../theme';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import DesignCanvas, { Box, DText, Hit } from '../components/DesignCanvas';
 import AppShell, { NOTIF_LAYOUT } from '../components/AppShell';
@@ -64,11 +64,11 @@ interface NotificationsScreenProps {
 }
 
 const KIND_STYLE: Record<AppNotification['kind'], { icon: React.ComponentProps<typeof Ionicons>['name']; color: string }> = {
-  review: { icon: 'book-outline', color: '#1E78D8' },
-  streak: { icon: 'flame-outline', color: '#E5334B' },
-  milestone: { icon: 'trophy-outline', color: '#D9A312' },
-  specialty: { icon: 'people-outline', color: '#6B3FD6' },
-  quiz: { icon: 'information-circle-outline', color: '#17B6D6' },
+  review: { icon: 'book-outline', color: CATEGORY.blue },
+  streak: { icon: 'flame-outline', color: COLORS.badgeDanger },
+  milestone: { icon: 'trophy-outline', color: COLORS.warning },
+  specialty: { icon: 'people-outline', color: CATEGORY.violet },
+  quiz: { icon: 'information-circle-outline', color: COLORS.cyanSoft },
 };
 
 const FILTERS: { id: NotificationFilter; label: string }[] = [
@@ -212,7 +212,7 @@ export default function NotificationsScreen({ navigation }: NotificationsScreenP
       {unread > 0 ? (
         <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: 10 }}>
           <Text style={{ color: UI.muted, fontSize: 12.5 }}>{`${unread} unread`}</Text>
-          <Pressable onPress={markAllRead} accessibilityRole="button" accessibilityLabel="Mark all read"><Text style={{ color: '#19E3F5', fontSize: 13, fontWeight: '800' }}>Mark all read</Text></Pressable>
+          <Pressable onPress={markAllRead} accessibilityRole="button" accessibilityLabel="Mark all read"><Text style={{ color: COLORS.cyan, fontSize: 13, fontWeight: '800' }}>Mark all read</Text></Pressable>
         </View>
       ) : null}
       {rows.length === 0 ? (
@@ -228,16 +228,16 @@ export default function NotificationsScreen({ navigation }: NotificationsScreenP
           const ks = KIND_STYLE[n.kind];
           return (
             <Pressable key={n.id} onPress={() => openNotification(n)} accessibilityRole="button" accessibilityLabel={n.title} style={{ marginBottom: 10 }}>
-              <Glass style={{ padding: 12, flexDirection: 'row', alignItems: 'center', gap: 12, borderColor: isRead ? undefined : 'rgba(0,229,255,0.45)' }}>
+              <Glass style={{ padding: 12, flexDirection: 'row', alignItems: 'center', gap: 12, borderColor: isRead ? undefined : cyanAlpha(0.45) }}>
                 <View style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: ks.color, alignItems: 'center', justifyContent: 'center' }}>
-                  <Ionicons name={ks.icon} size={22} color="#FFFFFF" />
+                  <Ionicons name={ks.icon} size={22} color={COLORS.white} />
                 </View>
                 <View style={{ flex: 1 }}>
                   <View style={{ flexDirection: 'row', alignItems: 'center' }}>
                     <Text numberOfLines={1} style={{ color: UI.text, fontSize: 14.5, fontWeight: '800', flexShrink: 1 }}>{n.title}</Text>
-                    {!isRead ? <View style={{ width: 7, height: 7, borderRadius: 4, backgroundColor: '#19B8FF', marginLeft: 8 }} /> : null}
+                    {!isRead ? <View style={{ width: 7, height: 7, borderRadius: 4, backgroundColor: COLORS.cyan, marginLeft: 8 }} /> : null}
                   </View>
-                  <Text numberOfLines={2} style={{ color: '#D5E6F8', fontSize: 12.5, marginTop: 2 }}>{n.body}</Text>
+                  <Text numberOfLines={2} style={{ color: COLORS.textSoft, fontSize: 12.5, marginTop: 2 }}>{n.body}</Text>
                   <Text numberOfLines={2} style={{ color: UI.muted, fontSize: 12, marginTop: 2 }}>{n.bodyAr}</Text>
                   <Text style={{ color: UI.muted, fontSize: 11.5, marginTop: 3 }}>{notificationDayLabel(n.date, today)}</Text>
                 </View>
@@ -247,7 +247,7 @@ export default function NotificationsScreen({ navigation }: NotificationsScreenP
           );
         })
       )}
-      <Text style={{ color: '#7F9BBA', fontSize: 11, textAlign: 'center', marginTop: 8 }}>
+      <Text style={{ color: COLORS.mutedDark, fontSize: 11, textAlign: 'center', marginTop: 8 }}>
         Generated on this device from your own progress. Nothing here comes from other people or the internet.
       </Text>
     </PageShell>
@@ -258,8 +258,8 @@ function cardStyle(unreadRow: boolean, k = 1) {
   return {
     borderRadius: 15 * k,
     borderWidth: 1.4 * k,
-    borderColor: unreadRow ? '#256AA8' : '#1B4F86',
-    backgroundColor: unreadRow ? '#082B55' : '#071F3F',
+    borderColor: unreadRow ? CATEGORY.blue : CATEGORY.blue,
+    backgroundColor: unreadRow ? COLORS.surface2 : COLORS.surface2,
     justifyContent: 'center' as const,
   };
 }

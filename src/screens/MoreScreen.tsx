@@ -9,7 +9,7 @@ import { DECK_INDEX, LESSON_INDEX, TOTAL_LESSONS } from '../data/catalog-index';
 import { useProgressOptional } from '../state/ProgressContext';
 import { initials, useProfileOptional } from '../state/ProfileContext';
 import { overallProgress } from '../agents/progressAgent';
-import { COLORS, FONT_SIZE, SPACING } from '../theme';
+import { COLORS, FONT_SIZE, SPACING, cyanAlpha } from '../theme';
 import { isFeatureEnabled } from '../config/featureFlags';
 import { currentOwnerIdentity } from '../state/ownerAccess';
 
@@ -121,18 +121,18 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
             <Text style={styles.avatarText}>{initials(displayName)}</Text>
           </View>
           <View style={styles.profileText}>
-            <Text style={[styles.profileName, { color: '#fff' }]}>{displayName}</Text>
-            <Text style={[styles.profileSub, { color: '#CFE9FF' }]}>{displayRole} · Level {currentLevel} · {overall}% complete</Text>
+            <Text style={[styles.profileName, { color: COLORS.white }]}>{displayName}</Text>
+            <Text style={[styles.profileSub, { color: COLORS.textSoft }]}>{displayRole} · Level {currentLevel} · {overall}% complete</Text>
           </View>
-          <Text style={[styles.chevron, { color: '#fff' }]}>›</Text>
+          <Text style={[styles.chevron, { color: COLORS.white }]}>›</Text>
         </Hero>
       </Pressable>
 
       {MORE_LINKS.map((link) => (
         <Pressable key={link.id} onPress={link.onPress} accessibilityRole="button" accessibilityLabel={link.title} style={{ marginBottom: 8 }}>
           <Glass style={{ padding: 12, flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-            <View style={{ width: 40, height: 40, borderRadius: 13, backgroundColor: 'rgba(25,230,244,0.14)', alignItems: 'center', justifyContent: 'center' }}>
-              <Ionicons name={(ICON[link.id] ?? 'ellipse') as never} size={21} color="#19E6F4" />
+            <View style={{ width: 40, height: 40, borderRadius: 13, backgroundColor: cyanAlpha(0.14), alignItems: 'center', justifyContent: 'center' }}>
+              <Ionicons name={(ICON[link.id] ?? 'ellipse') as never} size={21} color={COLORS.cyan} />
             </View>
             <View style={styles.linkText}>
               <Text style={{ color: UI.text, fontSize: 15, fontWeight: '800' }}>{link.title}</Text>

@@ -171,7 +171,7 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
         showBack
         onBack={closeCase}
       >
-        <View style={styles.progressTrack}>
+        <View style={styles.progressTrack} accessible accessibilityRole="progressbar" accessibilityLabel="Case progress" accessibilityValue={{ min: 0, max: total, now: index + (checked ? 1 : 0), text: `Question ${index + 1} of ${total}` }}>
           <View
             style={[styles.progressFill, { width: `${((index + (checked ? 1 : 0)) / total) * 100}%` }]}
           />
@@ -232,9 +232,8 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
             <Text
               style={[
                 styles.explanationTitle,
-                { color: selected === question.correctIndex ? COLORS.success : COLORS.danger },
-              ]}
-            >
+                { color: selected === question.correctIndex ? COLORS.success : COLORS.dangerText },
+              ]} accessibilityLiveRegion="polite">
               {selected === question.correctIndex
                 ? 'Correct!'
                 : 'Not quite — the correct answer is highlighted above.'}
@@ -251,8 +250,7 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
             selected === null ? styles.disabledButton : null,
           ]}
           onPress={checked ? handleNext : handleCheck}
-          disabled={selected === null}
-        >
+          disabled={selected === null} accessibilityRole="button" accessibilityState={{ disabled: !!(selected === null) }}>
           <Text style={sharedStyles.primaryButtonText}>
             {checked ? (isLast ? 'See results' : 'Next question') : 'Check answer'}
           </Text>
@@ -268,8 +266,8 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
     return (
       <ScreenShell title={activeCase.title} showBack onBack={closeCase}>
         <Card style={styles.resultCard}>
-          <Text style={styles.resultTitle}>{passed ? 'Well done!' : 'Keep practising!'}</Text>
-          <Text style={styles.resultScore}>
+          <Text style={styles.resultTitle} accessibilityLiveRegion="polite">{passed ? 'Well done!' : 'Keep practising!'}</Text>
+          <Text style={styles.resultScore} accessibilityLiveRegion="polite">
             {score} / {total} correct ({pct}%)
           </Text>
           <Text style={styles.resultText}>
@@ -282,8 +280,7 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
           </Text>
           <TouchableOpacity
             style={sharedStyles.primaryButton}
-            onPress={() => openCase(activeCase)}
-          >
+            onPress={() => openCase(activeCase)} accessibilityRole="button">
             <Text style={sharedStyles.primaryButtonText}>Retry case</Text>
           </TouchableOpacity>
           {activeCase.reviewLessonId ? (
@@ -291,8 +288,7 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
               style={[sharedStyles.primaryButton, styles.backButton]}
               onPress={() =>
                 navigation?.navigate?.('LessonDetail', { lessonId: activeCase.reviewLessonId })
-              }
-            >
+              } accessibilityRole="button">
               <Text style={sharedStyles.primaryButtonText}>Review the lesson</Text>
             </TouchableOpacity>
           ) : null}
@@ -301,15 +297,13 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
               style={[sharedStyles.outlineButton, styles.backButton]}
               onPress={() =>
                 navigation?.navigate?.('DiseaseDetail', { diseaseId: activeCase.reviewDiseaseId })
-              }
-            >
+              } accessibilityRole="button">
               <Text style={sharedStyles.outlineButtonText}>Review the disease</Text>
             </TouchableOpacity>
           ) : null}
           <TouchableOpacity
             style={[sharedStyles.outlineButton, styles.backButton]}
-            onPress={closeCase}
-          >
+            onPress={closeCase} accessibilityRole="button">
             <Text style={sharedStyles.outlineButtonText}>Back to cases</Text>
           </TouchableOpacity>
         </Card>
@@ -413,8 +407,7 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
                         style={[
                           styles.statusBadge,
                           status.passed ? styles.statusPassed : styles.statusProgress,
-                        ]}
-                      >
+                        ]} accessibilityLiveRegion="polite">
                         {status.passed ? '✓ Completed' : '◷ In Progress'}
                       </Text>
                       <ProgressRing progress={attempt!.pct / 100} size={64} thickness={6} label={`${attempt!.pct}%`} />
@@ -425,8 +418,7 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
                   ) : (
                     <TouchableOpacity
                       style={styles.startButton}
-                      onPress={() => openCase(c)}
-                    >
+                      onPress={() => openCase(c)} accessibilityRole="button">
                       <Text style={styles.startButtonText}>Start →</Text>
                     </TouchableOpacity>
                   )}

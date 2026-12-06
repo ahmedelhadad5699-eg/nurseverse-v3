@@ -13,7 +13,7 @@ import SideDrawer from '../components/SideDrawer';
 import { Screen, Hero, Ring, Glass, Badge, Stat, CTA, UI } from '../ui/kit2';
 import { totalXp } from '../data/xp';
 import type { AuthNavigation } from '../navigation/authRoutes';
-import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
+import { COLORS, FONT_SIZE, SPACING, sharedStyles, CATEGORY } from '../theme';
 import Card from '../components/Card';
 import Chip from '../components/Chip';
 import EmptyState from '../components/EmptyState';
@@ -238,7 +238,7 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
         contentContainerStyle={styles.content}
         showsVerticalScrollIndicator={false}
       >
-        <Text style={styles.headerTitle}>Profile</Text>
+        <Text style={styles.headerTitle} accessibilityRole="header">Profile</Text>
         <EmptyState
           title="No profile yet"
           message="Create a profile on this device to see your progress, achievements and details here."
@@ -267,11 +267,10 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
       showsVerticalScrollIndicator={false}
     >
       <View style={styles.headerRow}>
-        <Text style={styles.headerTitle}>Profile</Text>
+        <Text style={styles.headerTitle} accessibilityRole="header">Profile</Text>
         <TouchableOpacity
           style={styles.editButton}
-          onPress={() => (editing ? setEditing(false) : startEditing())}
-        >
+          onPress={() => (editing ? setEditing(false) : startEditing())} accessibilityRole="button">
           <Text style={styles.editButtonText}>{editing ? 'Cancel' : '✎ Edit Profile'}</Text>
         </TouchableOpacity>
       </View>
@@ -286,21 +285,21 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
             <Text style={styles.avatarText}>{initials(profile.name)}</Text>
           </View>
           <View style={styles.identityText}>
-            <Text style={[styles.name, { color: '#fff' }]}>{profile.name}</Text>
-            <Text style={[styles.roleLine, { color: '#CFE9FF' }]}>{profile.role}</Text>
-            <Text style={[styles.metaLine, { color: '#CFE9FF' }]}>{orDash(profile.academic.institution)} · {orDash(profile.country)}</Text>
+            <Text style={[styles.name, { color: COLORS.white }]}>{profile.name}</Text>
+            <Text style={[styles.roleLine, { color: COLORS.textSoft }]}>{profile.role}</Text>
+            <Text style={[styles.metaLine, { color: COLORS.textSoft }]}>{orDash(profile.academic.institution)} · {orDash(profile.country)}</Text>
           </View>
           <Ring pct={overall} size={64} />
         </View>
-        <Text style={{ color: '#fff', fontWeight: '800', fontSize: 15, marginTop: 14 }}>
+        <Text style={{ color: COLORS.white, fontWeight: '800', fontSize: 15, marginTop: 14 }}>
           Level {currentLevel} · {levelName}
         </Text>
         <View style={styles.levelBarTrack}>
           <View style={[styles.levelBarFill, { width: `${overall}%` }]} />
         </View>
         <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 6 }}>
-          <Text style={{ color: '#CFE9FF', fontSize: 12.5 }}>{overall}% complete</Text>
-          <Text style={{ color: '#fff', fontSize: 12.5, fontWeight: '800' }}>{totalXp(quizAttempts, completedCount)} XP</Text>
+          <Text style={{ color: COLORS.textSoft, fontSize: 12.5 }}>{overall}% complete</Text>
+          <Text style={{ color: COLORS.white, fontSize: 12.5, fontWeight: '800' }}>{totalXp(quizAttempts, completedCount)} XP</Text>
         </View>
       </Hero>
 
@@ -314,18 +313,18 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
 
       {editing ? (
         <Card style={styles.editCard}>
-          <Text style={styles.sectionTitle}>Edit Profile</Text>
+          <Text style={styles.sectionTitle} accessibilityRole="header">Edit Profile</Text>
           <Text style={styles.label}>Full Name *</Text>
-          <TextInput style={sharedStyles.input} value={editName} onChangeText={setEditName} placeholder="Full Name" placeholderTextColor={COLORS.mutedDark} autoCapitalize="words" />
+          <TextInput style={sharedStyles.input} value={editName} onChangeText={setEditName} placeholder="Full Name" placeholderTextColor={COLORS.mutedDark} autoCapitalize="words" accessibilityLabel="Full Name" />
           <Text style={styles.label}>Email</Text>
           <TextInput style={sharedStyles.input} value={editEmail} onChangeText={setEditEmail} placeholder="Email (optional)" placeholderTextColor={COLORS.mutedDark} keyboardType="email-address" autoCapitalize="none" autoCorrect={false} accessibilityLabel="Email (device profile only)" />
           <Text style={styles.label}>Device profile only — this does not change your server account email.</Text>
           <Text style={styles.label}>Phone</Text>
-          <TextInput style={sharedStyles.input} value={editPhone} onChangeText={setEditPhone} placeholder="Phone (optional)" placeholderTextColor={COLORS.mutedDark} keyboardType="phone-pad" />
+          <TextInput style={sharedStyles.input} value={editPhone} onChangeText={setEditPhone} placeholder="Phone (optional)" placeholderTextColor={COLORS.mutedDark} keyboardType="phone-pad" accessibilityLabel="Phone (optional)" />
           <Text style={styles.label}>Date of Birth</Text>
-          <TextInput style={sharedStyles.input} value={editDob} onChangeText={setEditDob} placeholder="DD / MM / YYYY (optional)" placeholderTextColor={COLORS.mutedDark} />
+          <TextInput style={sharedStyles.input} value={editDob} onChangeText={setEditDob} placeholder="DD / MM / YYYY (optional)" placeholderTextColor={COLORS.mutedDark} accessibilityLabel="DD / MM / YYYY (optional)" />
           <Text style={styles.label}>Country</Text>
-          <TextInput style={sharedStyles.input} value={editCountry} onChangeText={setEditCountry} placeholder="Country (optional)" placeholderTextColor={COLORS.mutedDark} autoCapitalize="words" />
+          <TextInput style={sharedStyles.input} value={editCountry} onChangeText={setEditCountry} placeholder="Country (optional)" placeholderTextColor={COLORS.mutedDark} autoCapitalize="words" accessibilityLabel="Country (optional)" />
           <Text style={styles.label}>Gender</Text>
           <View style={styles.chips}>
             {['Female', 'Male', 'Prefer not to say'].map((g) => (
@@ -339,23 +338,23 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
             ))}
           </View>
           <Text style={styles.label}>University / College</Text>
-          <TextInput style={sharedStyles.input} value={editInstitution} onChangeText={setEditInstitution} placeholder="University / College (optional)" placeholderTextColor={COLORS.mutedDark} autoCapitalize="words" />
+          <TextInput style={sharedStyles.input} value={editInstitution} onChangeText={setEditInstitution} placeholder="University / College (optional)" placeholderTextColor={COLORS.mutedDark} autoCapitalize="words" accessibilityLabel="University / College (optional)" />
           <Text style={styles.label}>Department</Text>
-          <TextInput style={sharedStyles.input} value={editProgram} onChangeText={setEditProgram} placeholder="Department (optional)" placeholderTextColor={COLORS.mutedDark} autoCapitalize="words" />
+          <TextInput style={sharedStyles.input} value={editProgram} onChangeText={setEditProgram} placeholder="Department (optional)" placeholderTextColor={COLORS.mutedDark} autoCapitalize="words" accessibilityLabel="Department (optional)" />
           <Text style={styles.label}>Academic Level</Text>
-          <TextInput style={sharedStyles.input} value={editYear} onChangeText={setEditYear} placeholder="e.g. 1st Year (optional)" placeholderTextColor={COLORS.mutedDark} />
+          <TextInput style={sharedStyles.input} value={editYear} onChangeText={setEditYear} placeholder="e.g. 1st Year (optional)" placeholderTextColor={COLORS.mutedDark} accessibilityLabel="e.g. 1st Year (optional)" />
           <Text style={styles.label}>Student ID</Text>
-          <TextInput style={sharedStyles.input} value={editStudentId} onChangeText={setEditStudentId} placeholder="Student ID (optional)" placeholderTextColor={COLORS.mutedDark} autoCapitalize="none" autoCorrect={false} />
+          <TextInput style={sharedStyles.input} value={editStudentId} onChangeText={setEditStudentId} placeholder="Student ID (optional)" placeholderTextColor={COLORS.mutedDark} autoCapitalize="none" autoCorrect={false} accessibilityLabel="Student ID (optional)" />
           <Text style={styles.label}>Graduation Year</Text>
-          <TextInput style={sharedStyles.input} value={editGradYear} onChangeText={setEditGradYear} placeholder="e.g. 2029 (optional)" placeholderTextColor={COLORS.mutedDark} keyboardType="number-pad" />
-          <TouchableOpacity style={[sharedStyles.primaryButton, styles.saveButton]} onPress={saveEditing}>
+          <TextInput style={sharedStyles.input} value={editGradYear} onChangeText={setEditGradYear} placeholder="e.g. 2029 (optional)" placeholderTextColor={COLORS.mutedDark} keyboardType="number-pad" accessibilityLabel="e.g. 2029 (optional)" />
+          <TouchableOpacity style={[sharedStyles.primaryButton, styles.saveButton]} onPress={saveEditing} accessibilityRole="button">
             <Text style={sharedStyles.primaryButtonText}>Save Changes</Text>
           </TouchableOpacity>
         </Card>
       ) : (
         <>
           {/* Personal Information */}
-          <Text style={styles.sectionTitle}>Personal Information</Text>
+          <Text style={styles.sectionTitle} accessibilityRole="header">Personal Information</Text>
           <Card>
             <View style={styles.grid2}>
               {personalRows.map((row) => (
@@ -368,7 +367,7 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
           </Card>
 
           {/* Achievements — real progress only */}
-          <Text style={styles.sectionTitle}>Achievements</Text>
+          <Text style={styles.sectionTitle} accessibilityRole="header">Achievements</Text>
           <Text style={styles.sectionSub}>Earned from your real study progress — nothing is pre-filled.</Text>
           <Glass style={{ padding: 14 }}>
             <View style={{ flexDirection: 'row', flexWrap: 'wrap', rowGap: 14, columnGap: 6, justifyContent: 'center' }}>
@@ -378,8 +377,8 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
                     icon={BADGE_ICON[achievement.id] ?? 'star'}
                     label={achievement.title}
                     on={achievement.completed}
-                    c1="#FFB020"
-                    c2="#FF7A18"
+                    c1={COLORS.warning}
+                    c2={COLORS.streak}
                   />
                   <Text style={{ color: UI.muted, fontSize: 11, marginTop: 2 }}>
                     {achievement.progress}/{achievement.total}
@@ -395,7 +394,7 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
           </Glass>
 
           {/* Skills & Proficiency — real learning areas */}
-          <Text style={styles.sectionTitle}>Skills &amp; Proficiency</Text>
+          <Text style={styles.sectionTitle} accessibilityRole="header">Skills &amp; Proficiency</Text>
           <Text style={styles.sectionSub}>
             Your real mastery by learning area — lessons, quizzes and flashcards.
           </Text>
@@ -419,7 +418,7 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
           </Card>
 
           {/* Learning Progress */}
-          <Text style={styles.sectionTitle}>Learning Progress</Text>
+          <Text style={styles.sectionTitle} accessibilityRole="header">Learning Progress</Text>
           <Card>
             <View style={styles.progressRow}>
               <ProgressRing progress={overall / 100} size={120} thickness={10} subLabel={`Level ${currentLevel}`} />
@@ -432,7 +431,7 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
           </Card>
 
           {/* Recent Activity — real events only */}
-          <Text style={styles.sectionTitle}>Recent Activity</Text>
+          <Text style={styles.sectionTitle} accessibilityRole="header">Recent Activity</Text>
           {recentActivity.length === 0 ? (
             <EmptyState
               title="No activity yet"
@@ -462,8 +461,7 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
                 signOut();
                 void signOutEverywhere();
                 navigation?.navigate('Welcome');
-              }}
-            >
+              }} accessibilityRole="button">
               <Text style={sharedStyles.outlineButtonText}>Sign Out</Text>
             </TouchableOpacity>
             <Text style={styles.dangerNote}>
@@ -483,16 +481,15 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
                     void signOutEverywhere();
                     setConfirmDelete(false);
                     navigation?.navigate('Welcome');
-                  }}
-                >
+                  }} accessibilityRole="button">
                   <Text style={styles.deleteButtonText}>Yes, delete my device profile</Text>
                 </TouchableOpacity>
-                <TouchableOpacity style={styles.cancelButton} onPress={() => setConfirmDelete(false)}>
+                <TouchableOpacity style={styles.cancelButton} onPress={() => setConfirmDelete(false)} accessibilityRole="button">
                   <Text style={styles.cancelButtonText}>Cancel</Text>
                 </TouchableOpacity>
               </>
             ) : (
-              <TouchableOpacity style={styles.deleteLink} onPress={() => setConfirmDelete(true)}>
+              <TouchableOpacity style={styles.deleteLink} onPress={() => setConfirmDelete(true)} accessibilityRole="button">
                 <Text style={styles.deleteLinkText}>Delete my device profile</Text>
               </TouchableOpacity>
             )}
@@ -835,7 +832,7 @@ const styles = StyleSheet.create({
     paddingVertical: SPACING.sm,
   },
   deleteLinkText: {
-    color: COLORS.danger,
+    color: COLORS.dangerText,
     fontSize: FONT_SIZE.sm,
     fontWeight: '700',
   },
@@ -851,10 +848,10 @@ const styles = StyleSheet.create({
 import DesignCanvas, { Box, DText, Hit, InitialsText } from '../components/DesignCanvas';
 import DesignShell from '../components/DesignShell';
 
-const PHB = { width: 42, height: 42, borderRadius: 14, backgroundColor: 'rgba(255,255,255,0.07)', borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' } as const;
+const PHB = { width: 44, height: 44, borderRadius: 14, backgroundColor: COLORS.glass2, borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' } as const;
 const PSEC = { color: UI.text, fontSize: 17, fontWeight: '800', marginTop: 20, marginBottom: 10 } as const;
 const K = 1.0554;
-const CYN = '#19E6F4';
+const CYN = COLORS.cyan;
 const SHELL_18 = {
   items: [152, 190, 229, 268, 307, 347, 388, 428, 468, 509, 550, 592, 632, 682].map((y, i) => ({
     y: Math.round(y * K),
@@ -914,7 +911,7 @@ export default function ProfileScreen({ navigation }: ProfileScreenProps) {
   if (detail) {
     return (
       <View style={{ flex: 1, backgroundColor: COLORS.background }}>
-        <TouchableOpacity onPress={() => setDetail(false)} accessibilityLabel="Back to Profile" style={{ padding: SPACING.md }}>
+        <TouchableOpacity onPress={() => setDetail(false)} accessibilityLabel="Back to Profile" style={{ padding: SPACING.md }} accessibilityRole="button">
           <Text style={{ color: COLORS.cyan, fontSize: FONT_SIZE.md }}>‹ Profile</Text>
         </TouchableOpacity>
         <ProfileDetail navigation={navigation} />
@@ -963,31 +960,31 @@ export default function ProfileScreen({ navigation }: ProfileScreenProps) {
         </View>
         <Hero style={{ paddingVertical: 18 }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
-            <View style={{ width: 64, height: 64, borderRadius: 32, borderWidth: 3, borderColor: CYN, backgroundColor: '#0B3556', alignItems: 'center', justifyContent: 'center' }}>
-              <Text style={{ color: '#fff', fontSize: 22, fontWeight: '800' }}>{initials(name)}</Text>
+            <View style={{ width: 64, height: 64, borderRadius: 32, borderWidth: 3, borderColor: CYN, backgroundColor: COLORS.surface3, alignItems: 'center', justifyContent: 'center' }}>
+              <Text style={{ color: COLORS.white, fontSize: 22, fontWeight: '800' }}>{initials(name)}</Text>
             </View>
             <View style={{ flex: 1 }}>
-              <Text style={{ color: '#fff', fontSize: 20, fontWeight: '800' }} numberOfLines={1}>{name}</Text>
-              <Text style={{ color: '#CFE9FF', fontSize: 13 }} numberOfLines={1}>{roleLabel}</Text>
-              <Text style={{ color: '#CFE9FF', fontSize: 12 }} numberOfLines={1}>{dash(a.institution)} · {dash(profile?.country)}</Text>
+              <Text style={{ color: COLORS.white, fontSize: 20, fontWeight: '800' }} numberOfLines={1}>{name}</Text>
+              <Text style={{ color: COLORS.textSoft, fontSize: 13 }} numberOfLines={1}>{roleLabel}</Text>
+              <Text style={{ color: COLORS.textSoft, fontSize: 12 }} numberOfLines={1}>{dash(a.institution)} · {dash(profile?.country)}</Text>
             </View>
           </View>
-          <Text style={{ color: '#fff', fontWeight: '800', fontSize: 15, marginTop: 14 }}>{`Level ${level} · ${levelName}`}</Text>
-          <View style={{ height: 8, borderRadius: 4, backgroundColor: 'rgba(255,255,255,0.18)', marginTop: 8, overflow: 'hidden' }}>
+          <Text style={{ color: COLORS.white, fontWeight: '800', fontSize: 15, marginTop: 14 }}>{`Level ${level} · ${levelName}`}</Text>
+          <View style={{ height: 8, borderRadius: 4, backgroundColor: COLORS.glassStrong, marginTop: 8, overflow: 'hidden' }}>
             <View style={{ width: `${overall}%`, height: '100%', backgroundColor: CYN }} />
           </View>
           <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 6 }}>
-            <Text style={{ color: '#CFE9FF', fontSize: 12.5 }}>{`${overall}% complete · ${done} / ${total} lessons`}</Text>
-            <Text style={{ color: '#fff', fontSize: 13, fontWeight: '800' }}>{`${xp} XP`}</Text>
+            <Text style={{ color: COLORS.textSoft, fontSize: 12.5 }}>{`${overall}% complete · ${done} / ${total} lessons`}</Text>
+            <Text style={{ color: COLORS.white, fontSize: 13, fontWeight: '800' }}>{`${xp} XP`}</Text>
           </View>
         </Hero>
         <View style={{ flexDirection: 'row', gap: 10, marginTop: 12 }}>
-          <Stat icon="book" value={String(done)} label="Lessons done" tint="#00E5FF" />
-          <Stat icon="ribbon" value={String(earned)} label="Badges earned" tint="#FFB020" />
+          <Stat icon="book" value={String(done)} label="Lessons done" tint={COLORS.cyan} />
+          <Stat icon="ribbon" value={String(earned)} label="Badges earned" tint={COLORS.warning} />
         </View>
         <View style={{ flexDirection: 'row', gap: 10, marginTop: 10 }}>
-          <Stat icon="star" value={scores.length ? `${avgQuiz}%` : '—'} label="Avg quiz score" tint="#8B5CF6" />
-          <Stat icon="flame" value={String(streak)} label="Day streak" tint="#FF7A18" />
+          <Stat icon="star" value={scores.length ? `${avgQuiz}%` : '—'} label="Avg quiz score" tint={CATEGORY.violet} />
+          <Stat icon="flame" value={String(streak)} label="Day streak" tint={COLORS.streak} />
         </View>
 
         <Text style={PSEC}>Badges</Text>
@@ -995,7 +992,7 @@ export default function ProfileScreen({ navigation }: ProfileScreenProps) {
           <View style={{ flexDirection: 'row', flexWrap: 'wrap', rowGap: 14, columnGap: 6, justifyContent: 'center' }}>
             {ach.map((g) => (
               <View key={g.id} style={{ alignItems: 'center' }}>
-                <Badge icon={BADGE_ICON[g.id] ?? 'star'} label={g.title} on={g.completed} c1="#FFB020" c2="#FF7A18" />
+                <Badge icon={BADGE_ICON[g.id] ?? 'star'} label={g.title} on={g.completed} c1={COLORS.warning} c2={COLORS.streak} />
                 <Text style={{ color: UI.muted, fontSize: 11, marginTop: 2 }}>{`${g.progress}/${g.total}`}</Text>
               </View>
             ))}
@@ -1013,7 +1010,7 @@ export default function ProfileScreen({ navigation }: ProfileScreenProps) {
                 <Text style={{ color: UI.text, fontSize: 13 }}>{l}</Text>
                 <Text style={{ color: UI.muted, fontSize: 13 }}>{t}</Text>
               </View>
-              <View style={{ height: 6, borderRadius: 3, backgroundColor: 'rgba(255,255,255,0.12)', marginTop: 6, overflow: 'hidden' }}>
+              <View style={{ height: 6, borderRadius: 3, backgroundColor: COLORS.glass3, marginTop: 6, overflow: 'hidden' }}>
                 <View style={{ width: `${pc}%`, height: '100%', backgroundColor: CYN }} />
               </View>
             </View>

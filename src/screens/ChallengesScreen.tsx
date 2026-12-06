@@ -208,8 +208,7 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
         </Text>
         <TouchableOpacity
           style={[sharedStyles.primaryButton, styles.heroButton]}
-          onPress={() => setFilter('All')}
-        >
+          onPress={() => setFilter('All')} accessibilityRole="button">
           <Text style={sharedStyles.primaryButtonText}>View All Challenges →</Text>
         </TouchableOpacity>
       </Card>
@@ -241,14 +240,12 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
         </View>
         <TouchableOpacity
           style={[sharedStyles.primaryButton, styles.dailyButton]}
-          onPress={() => navigation?.navigate?.('QuizRunner', { setId: daily.quizSetId })}
-        >
+          onPress={() => navigation?.navigate?.('QuizRunner', { setId: daily.quizSetId })} accessibilityRole="button">
           <Text style={sharedStyles.primaryButtonText}>Start daily quiz →</Text>
         </TouchableOpacity>
         <TouchableOpacity
           style={[sharedStyles.outlineButton, styles.dailyButton]}
-          onPress={() => navigation?.navigate?.('FlashcardDeck', { deckId: daily.deckId })}
-        >
+          onPress={() => navigation?.navigate?.('FlashcardDeck', { deckId: daily.deckId })} accessibilityRole="button">
           <Text style={sharedStyles.outlineButtonText}>Review today’s deck</Text>
         </TouchableOpacity>
       </Card>
@@ -309,8 +306,7 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
             <Text style={styles.featuredMeta}>{f.meta}</Text>
             <TouchableOpacity
               style={[sharedStyles.primaryButton, styles.featuredButton]}
-              onPress={() => navigation?.navigate?.(f.route, f.params)}
-            >
+              onPress={() => navigation?.navigate?.(f.route, f.params)} accessibilityRole="button">
               <Text style={sharedStyles.primaryButtonText}>Join Now →</Text>
             </TouchableOpacity>
           </Card>
@@ -338,8 +334,7 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
               </View>
               <TouchableOpacity
                 style={styles.joinButton}
-                onPress={() => navigation?.navigate?.('QuizRunner', { setId: set.id })}
-              >
+                onPress={() => navigation?.navigate?.('QuizRunner', { setId: set.id })} accessibilityRole="button">
                 <Text style={styles.joinButtonText}>{attempted ? 'Continue' : 'Join'}</Text>
               </TouchableOpacity>
             </View>
@@ -361,8 +356,7 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
         <Text style={styles.vsTextAr}>نافس كفريق جامعة: جولات مؤقتة من بنك الأسئلة الحقيقي، وتسجيل نقاط على هذا الجهاز، وترتيب من النتائج المسجلة فقط.</Text>
         <TouchableOpacity
           style={[sharedStyles.primaryButton, styles.vsButton]}
-          onPress={() => setFilter('Team')}
-        >
+          onPress={() => setFilter('Team')} accessibilityRole="button">
           <Text style={sharedStyles.primaryButtonText}>Open University Competitions ↑</Text>
         </TouchableOpacity>
         <EmptyState

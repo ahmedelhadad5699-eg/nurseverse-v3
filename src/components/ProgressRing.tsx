@@ -40,7 +40,13 @@ export default function ProgressRing({
   );
 
   return (
-    <View style={[styles.container, { width: size, height: size }]}>
+    <View
+      style={[styles.container, { width: size, height: size }]}
+      accessible
+      accessibilityRole="progressbar"
+      accessibilityLabel={subLabel ? `${subLabel}: ${label ?? `${Math.round(clamped * 100)}%`}` : `Progress ${Math.round(clamped * 100)}%`}
+      accessibilityValue={{ min: 0, max: 100, now: Math.round(clamped * 100), text: label ?? `${Math.round(clamped * 100)}%` }}
+    >
       {segments.map((segment, i) => (
         <View
           key={i}

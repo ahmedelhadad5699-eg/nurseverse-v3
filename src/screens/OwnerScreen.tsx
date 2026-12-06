@@ -94,8 +94,7 @@ function ConfirmButton({
         } else {
           setArmed(true);
         }
-      }}
-    >
+      }} accessibilityRole="button">
       <Text style={[sharedStyles.outlineButtonText, danger && styles.dangerText]}>
         {armed ? confirmLabel : label}
       </Text>
@@ -268,8 +267,7 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
           <Text style={styles.gateText}>This page is not available.</Text>
           <TouchableOpacity
             style={[sharedStyles.primaryButton, styles.gateButton]}
-            onPress={() => navigation?.goBack()}
-          >
+            onPress={() => navigation?.goBack()} accessibilityRole="button">
             <Text style={sharedStyles.primaryButtonText}>Go back</Text>
           </TouchableOpacity>
         </Card>
@@ -305,8 +303,7 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
             placeholder={settingUp ? 'Owner PIN (6–12 digits)' : 'Owner PIN'}
             placeholderTextColor={COLORS.mutedDark}
             keyboardType="number-pad"
-            secureTextEntry
-          />
+            secureTextEntry accessibilityLabel={settingUp ? 'Owner PIN (6–12 digits)' : 'Owner PIN'} />
           {settingUp ? (
             <TextInput
               style={sharedStyles.input}
@@ -315,14 +312,12 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
               placeholder="Confirm owner PIN"
               placeholderTextColor={COLORS.mutedDark}
               keyboardType="number-pad"
-              secureTextEntry
-            />
+              secureTextEntry accessibilityLabel="Confirm owner PIN" />
           ) : null}
-          {message ? <Text style={styles.errorText}>{message}</Text> : null}
+          {message ? <Text style={styles.errorText} accessibilityLiveRegion="assertive">{message}</Text> : null}
           <TouchableOpacity
             style={[sharedStyles.primaryButton, styles.gateButton]}
-            onPress={settingUp ? handleSetup : handleUnlock}
-          >
+            onPress={settingUp ? handleSetup : handleUnlock} accessibilityRole="button">
             <Text style={sharedStyles.primaryButtonText}>
               {settingUp ? 'Set up owner access' : 'Unlock'}
             </Text>
@@ -364,8 +359,7 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
                   <TouchableOpacity
                     key={stage}
                     style={[sharedStyles.outlineButton, styles.actionButton]}
-                    onPress={() => setStageFilter(stage)}
-                  >
+                    onPress={() => setStageFilter(stage)} accessibilityRole="button">
                     <Text style={sharedStyles.outlineButtonText}>
                       {stage === 'all' ? `All (${records.length})` : `${STAGE_LABELS[stage]} (${stageCounts.get(stage) ?? 0})`}
                       {stageFilter === stage ? ' •' : ''}
@@ -379,8 +373,7 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
               value={rejectNote}
               onChangeText={setRejectNote}
               placeholder="Rejection reason (required to reject)"
-              placeholderTextColor={COLORS.mutedDark}
-            />
+              placeholderTextColor={COLORS.mutedDark} accessibilityLabel="Rejection reason (required to reject)" />
             {queueMessage ? <Text style={styles.noteText}>{queueMessage}</Text> : null}
             {records
               .filter((record) => stageFilter === 'all' || record.stage === stageFilter)
@@ -551,8 +544,7 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
           placeholder="Current PIN"
           placeholderTextColor={COLORS.mutedDark}
           keyboardType="number-pad"
-          secureTextEntry
-        />
+          secureTextEntry accessibilityLabel="Current PIN" />
         <TextInput
           style={sharedStyles.input}
           value={newPin}
@@ -560,11 +552,10 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
           placeholder="New PIN (6–12 digits)"
           placeholderTextColor={COLORS.mutedDark}
           keyboardType="number-pad"
-          secureTextEntry
-        />
+          secureTextEntry accessibilityLabel="New PIN (6–12 digits)" />
         {message ? <Text style={styles.noteText}>{message}</Text> : null}
         <View style={styles.actions}>
-          <TouchableOpacity style={sharedStyles.primaryButton} onPress={handleChangePin}>
+          <TouchableOpacity style={sharedStyles.primaryButton} onPress={handleChangePin} accessibilityRole="button">
             <Text style={sharedStyles.primaryButtonText}>Change PIN</Text>
           </TouchableOpacity>
           <ConfirmButton
@@ -580,7 +571,7 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
               }
             }}
           />
-          <TouchableOpacity style={sharedStyles.outlineButton} onPress={() => owner.lockOwner()}>
+          <TouchableOpacity style={sharedStyles.outlineButton} onPress={() => owner.lockOwner()} accessibilityRole="button">
             <Text style={sharedStyles.outlineButtonText}>Lock console now</Text>
           </TouchableOpacity>
         </View>
@@ -618,7 +609,7 @@ const styles = StyleSheet.create({
     lineHeight: 20,
   },
   errorText: {
-    color: COLORS.danger,
+    color: COLORS.dangerText,
     fontSize: FONT_SIZE.sm,
     marginTop: SPACING.sm,
   },
@@ -649,7 +640,7 @@ const styles = StyleSheet.create({
     borderColor: COLORS.danger,
   },
   dangerText: {
-    color: COLORS.danger,
+    color: COLORS.dangerText,
   },
   queueRow: {
     borderTopWidth: 1,

@@ -5,6 +5,7 @@ import DesignCanvas, { Box, DText, Hit, SIDEBAR_EDGE, useDesign, useRegisterShel
 import { useProfileOptional, initials } from '../state/ProfileContext';
 import { useShellCounts } from '../state/useShellCounts';
 import type { PlanTask, WeekDayPlan, WeekPlan } from '../agents/planAgent';
+import { COLORS, SHELL, CATEGORY } from '../theme';
 
 /**
  * Study Plan (schedule) laid out on the owner's design_14 image.
@@ -17,7 +18,7 @@ import type { PlanTask, WeekDayPlan, WeekPlan } from '../agents/planAgent';
  * - no clock times (the app stores none): task meta shows day + minutes;
  * - "View Calendar" reads "Week view" (calendar sync is not available).
  */
-const CYAN = '#19E6F4';
+const CYAN = COLORS.cyan;
 const OX = 0; // full 900 px design: the sidebar and bottom tabs are part of the artwork
 const ox = (x: number) => x - OX;
 
@@ -77,7 +78,7 @@ function Ring({ cx, cy, d, th, pct, children }: { cx: number; cy: number; d: num
                 width: u(th * 0.92),
                 height: u(((2 * Math.PI * (r - th / 2)) / N) * 1.12),
                 borderRadius: u(th / 2),
-                backgroundColor: i / N < clamped ? CYAN : 'rgba(40,110,150,0.45)',
+                backgroundColor: i / N < clamped ? CYAN : COLORS.surfaceArtwork,
               }}
             />
           </View>
@@ -124,8 +125,8 @@ function Shell({ navigation }: { navigation?: StudyPlanScheduleProps['navigation
     const label = unread > 99 ? '99+' : String(unread);
     const w = Math.max(32, 15 * (0.9 + 0.62 * label.length) + 6);
     return (
-      <Box x={206 - w / 2} y={y - 16} w={w} h={32} style={{ borderRadius: 999, backgroundColor: '#1565E8', alignItems: 'center', justifyContent: 'center' }}>
-        <Text style={{ color: '#fff', fontSize: u(15), fontWeight: '700' }}>{label}</Text>
+      <Box x={206 - w / 2} y={y - 16} w={w} h={32} style={{ borderRadius: 999, backgroundColor: CATEGORY.badgeBlue, alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ color: COLORS.white, fontSize: u(15), fontWeight: '700' }}>{label}</Text>
       </Box>
     );
   };
@@ -136,10 +137,10 @@ function Shell({ navigation }: { navigation?: StudyPlanScheduleProps['navigation
       ))}
       {badge(953)}
       <Box x={36} y={1238} w={30} h={26} style={{ alignItems: 'center', justifyContent: 'center' }}>
-        <Text style={{ color: '#fff', fontSize: u(15), fontWeight: '700' }}>{initials(name)}</Text>
+        <Text style={{ color: COLORS.white, fontSize: u(15), fontWeight: '700' }}>{initials(name)}</Text>
       </Box>
       <DText x={90} y={1229} w={105} size={14} weight="700">{name.length > 14 ? `${name.slice(0, 13)}…` : name}</DText>
-      <DText x={90} y={1252} w={105} size={11.5} color="#9FC0E0">{profile?.role ?? 'Local profile'}</DText>
+      <DText x={90} y={1252} w={105} size={11.5} color={SHELL.muted}>{profile?.role ?? 'Local profile'}</DText>
       <Hit x={18} y={1218} w={204} h={70} onPress={() => navigation?.navigate('Profile')} label="Profile" />
       <Hit x={18} y={1296} w={140} h={50} onPress={() => { signOut(); navigation?.navigate('SignIn'); }} label="Log Out" />
       {TABS.map((t) => (
@@ -157,16 +158,16 @@ function Inner(p: StudyPlanScheduleProps) {
   const chipX = [265, 369, 471, 573, 676, 778];
   const card = {
     borderWidth: Math.max(1, u(1.5)),
-    borderColor: 'rgba(60,200,235,0.38)',
+    borderColor: COLORS.borderArtwork,
     borderRadius: u(14),
-    backgroundColor: 'rgba(8,38,68,0.6)',
+    backgroundColor: COLORS.surfaceArtwork,
   };
   const pill = (status: PlanTask['status']) =>
     status === 'completed'
-      ? { bg: 'rgba(20,150,115,0.65)', bd: '#22D3A0', txt: 'Completed', icon: 'checkmark-circle' as const, ic: '#22E6B0' }
+      ? { bg: COLORS.successDim, bd: COLORS.successBright, txt: 'Completed', icon: 'checkmark-circle' as const, ic: COLORS.successBright }
       : status === 'in-progress'
-        ? { bg: 'rgba(28,100,200,0.6)', bd: '#3FB8FF', txt: 'In Progress', icon: 'radio-button-on' as const, ic: CYAN }
-        : { bg: 'rgba(70,95,130,0.55)', bd: 'rgba(150,180,210,0.5)', txt: 'Not Started', icon: 'lock-closed-outline' as const, ic: '#DCE8F5' };
+        ? { bg: COLORS.cyanDim, bd: COLORS.cyanSoft, txt: 'In Progress', icon: 'radio-button-on' as const, ic: CYAN }
+        : { bg: COLORS.surfaceArtwork, bd: COLORS.borderSoft, txt: 'Not Started', icon: 'lock-closed-outline' as const, ic: COLORS.textSoft };
 
   return (
     <>
@@ -176,8 +177,8 @@ function Inner(p: StudyPlanScheduleProps) {
       <DText x={ox(300)} y={44} size={25} weight="600">Study Plan</DText>
       <Hit x={ox(826)} y={34} w={50} h={46} onPress={p.onBell} label="Notifications" />
       {false ? (
-        <Box x={ox(846)} y={34} w={20} h={20} style={{ backgroundColor: '#E5343F', borderRadius: u(10), alignItems: 'center', justifyContent: 'center' }}>
-          <Text style={{ color: '#fff', fontSize: u(11), fontWeight: '700' }}></Text>
+        <Box x={ox(846)} y={34} w={20} h={20} style={{ backgroundColor: COLORS.badgeDanger, borderRadius: u(10), alignItems: 'center', justifyContent: 'center' }}>
+          <Text style={{ color: COLORS.white, fontSize: u(11), fontWeight: '700' }}></Text>
         </Box>
       ) : null}
 
@@ -185,13 +186,13 @@ function Inner(p: StudyPlanScheduleProps) {
       <DText x={ox(256)} y={106} size={16.5} weight="500" color={CYAN}>Your Personalized</DText>
       <DText x={ox(255)} y={129} size={41} weight="700">Study Plan</DText>
       <DText x={ox(256)} y={180} size={18} weight="500">Plan. Learn. Practice. Succeed.</DText>
-      <DText x={ox(256)} y={211} w={270} size={13.2} lh={18} color="#D7E8F7">
+      <DText x={ox(256)} y={211} w={270} size={13.2} lh={18} color={COLORS.textSoft}>
         Your smart study plan keeps you on track with your goals, exams and clinical practice.
       </DText>
 
       {/* Banner */}
       <DText x={ox(326)} y={276} size={15} weight="700" color={CYAN}>{p.banner.title}</DText>
-      <DText x={ox(326)} y={297} w={165} size={11.5} lh={14} color="#EAF4FF">{p.banner.sub}</DText>
+      <DText x={ox(326)} y={297} w={165} size={11.5} lh={14} color={COLORS.text}>{p.banner.sub}</DText>
 
       {/* Stat tiles */}
       {[
@@ -202,8 +203,8 @@ function Inner(p: StudyPlanScheduleProps) {
       ].map((s, i) => (
         <React.Fragment key={i}>
           <DText x={ox(i === 3 ? 819 : s.x)} y={361} size={22} weight="700">{String(s.v)}</DText>
-          <DText x={ox(s.x)} y={389} size={11.5} color="#E3F0FC">{s.a}</DText>
-          {s.b ? <DText x={ox(s.x)} y={404} size={11.5} color="#E3F0FC">{s.b}</DText> : null}
+          <DText x={ox(s.x)} y={389} size={11.5} color={COLORS.textOnArtwork}>{s.a}</DText>
+          {s.b ? <DText x={ox(s.x)} y={404} size={11.5} color={COLORS.textOnArtwork}>{s.b}</DText> : null}
         </React.Fragment>
       ))}
 
@@ -222,7 +223,7 @@ function Inner(p: StudyPlanScheduleProps) {
       {/* Day chips */}
       {p.plan.days.slice(0, 6).map((day, i) => {
         const sel = day.date === p.selectedDay.date;
-        const tc = sel ? '#04263A' : '#F2F8FF';
+        const tc = sel ? COLORS.onCyan : COLORS.text;
         return (
           <Box key={day.date} x={ox(chipX[i])} y={497} w={94} h={83}>
             <TouchableOpacity
@@ -233,8 +234,7 @@ function Inner(p: StudyPlanScheduleProps) {
                 sel
                   ? { backgroundColor: CYAN, shadowColor: CYAN, shadowOpacity: 0.7, shadowRadius: u(12), shadowOffset: { width: 0, height: 0 } }
                   : card,
-              ]}
-            >
+              ]} accessibilityRole="button">
               <Text style={{ color: tc, fontSize: u(16), fontWeight: '700' }}>{day.weekday}</Text>
               <Text style={{ color: tc, fontSize: u(12.5), marginTop: u(3) }}>{day.monthShort} {day.dayNum}</Text>
               <View style={{ height: u(20), justifyContent: 'center', marginTop: u(3) }}>
@@ -252,14 +252,13 @@ function Inner(p: StudyPlanScheduleProps) {
       {p.plan.days[6] ? (() => {
         const day = p.plan.days[6];
         const sel = day.date === p.selectedDay.date;
-        const tc = sel ? '#04263A' : '#F2F8FF';
+        const tc = sel ? COLORS.onCyan : COLORS.text;
         return (
           <Box key={day.date} x={ox(778)} y={497} w={94} h={83}>
             <TouchableOpacity
               onPress={() => p.onSelectDate(day.date)}
               accessibilityLabel={`${day.weekday} ${day.monthShort} ${day.dayNum}`}
-              style={[{ flex: 1, alignItems: 'center', justifyContent: 'center', borderRadius: u(14) }, sel ? { backgroundColor: CYAN } : card]}
-            >
+              style={[{ flex: 1, alignItems: 'center', justifyContent: 'center', borderRadius: u(14) }, sel ? { backgroundColor: CYAN } : card]} accessibilityRole="button">
               <Text style={{ color: tc, fontSize: u(16), fontWeight: '700' }}>{day.weekday}</Text>
               <Text style={{ color: tc, fontSize: u(12.5), marginTop: u(3) }}>{day.monthShort} {day.dayNum}</Text>
               <View style={{ height: u(20), justifyContent: 'center', marginTop: u(3) }}>
@@ -276,7 +275,7 @@ function Inner(p: StudyPlanScheduleProps) {
 
       {/* Selected day's tasks */}
       {dayTasks.length === 0 ? (
-        <DText x={ox(300)} y={660} w={540} size={15} color="#CFE3F5" align="center">
+        <DText x={ox(300)} y={660} w={540} size={15} color={COLORS.textSoft} align="center">
           No tasks this day. Nothing is scheduled: no lessons, reviews or quizzes.
         </DText>
       ) : null}
@@ -288,7 +287,7 @@ function Inner(p: StudyPlanScheduleProps) {
             <Box x={ox(265)} y={top} w={604} h={60}>
               <TouchableOpacity accessibilityRole="button" style={[{ flex: 1 }, card]} onPress={() => p.onOpenTask(t)} accessibilityLabel={t.title} />
             </Box>
-            <Box x={ox(280)} y={top + 8} w={44} h={44} style={{ borderRadius: u(22), borderWidth: Math.max(1, u(2)), borderColor: CYAN, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(8,60,90,0.6)' }}>
+            <Box x={ox(280)} y={top + 8} w={44} h={44} style={{ borderRadius: u(22), borderWidth: Math.max(1, u(2)), borderColor: CYAN, alignItems: 'center', justifyContent: 'center', backgroundColor: COLORS.surfaceArtwork }}>
               <Ionicons name={KIND_ICON[t.kind]} size={u(24)} color={CYAN} />
             </Box>
             <DText x={ox(347)} y={top + 10} w={360} size={15} weight="600">{t.title.length > 34 ? `${t.title.slice(0, 33)}…` : t.title}</DText>
@@ -297,7 +296,7 @@ function Inner(p: StudyPlanScheduleProps) {
             </DText>
             <Box x={ox(718)} y={top + 14} w={117} h={32} style={{ backgroundColor: pl.bg, borderColor: pl.bd, borderWidth: Math.max(1, u(1.5)), borderRadius: u(16), flexDirection: 'row', alignItems: 'center', justifyContent: 'center' }}>
               <Ionicons name={pl.icon} size={u(17)} color={pl.ic} />
-              <Text style={{ color: '#fff', fontSize: u(12.5), fontWeight: '500', marginLeft: u(6) }}>{pl.txt}</Text>
+              <Text style={{ color: COLORS.white, fontSize: u(12.5), fontWeight: '500', marginLeft: u(6) }}>{pl.txt}</Text>
             </Box>
             <Box x={ox(846)} y={top + 20} w={14} h={20}>
               <Ionicons name="chevron-forward" size={u(15)} color={CYAN} />
@@ -308,7 +307,7 @@ function Inner(p: StudyPlanScheduleProps) {
 
       {/* Upcoming Tasks */}
       {p.upcoming.length === 0 ? (
-        <DText x={ox(300)} y={1030} w={540} size={15} color="#CFE3F5" align="center">
+        <DText x={ox(300)} y={1030} w={540} size={15} color={COLORS.textSoft} align="center">
           No upcoming tasks. You are all caught up.
         </DText>
       ) : null}
@@ -321,22 +320,21 @@ function Inner(p: StudyPlanScheduleProps) {
               <TouchableOpacity accessibilityRole="button" style={[{ flex: 1 }, card]} onPress={() => p.onOpenTask(t)} accessibilityLabel={t.title} />
             </Box>
             <Box x={ox(268)} y={top + 3} w={132} h={72} style={{ borderRadius: u(10), overflow: 'hidden' }}>
-              <Image source={THUMB[t.kind]} style={{ width: u(132), height: u(72) }} resizeMode="cover" />
+              <Image source={THUMB[t.kind]} style={{ width: u(132), height: u(72) }} resizeMode="cover" accessible={false} importantForAccessibility="no-hide-descendants" />
             </Box>
             <DText x={ox(420)} y={top + 5} w={320} size={14.5} weight="600">{t.title.length > 30 ? `${t.title.slice(0, 29)}…` : t.title}</DText>
             <DText x={ox(420)} y={top + 26} w={320} size={12.5} color={CYAN}>{t.subtitle}</DText>
-            <Box x={ox(420)} y={top + 50} w={16} h={16}><Ionicons name="calendar-outline" size={u(15)} color="#E3F0FC" /></Box>
-            <DText x={ox(442)} y={top + 51} w={110} size={12} color="#E3F0FC">{p.dayLabel(t.date)}</DText>
-            <Box x={ox(562)} y={top + 50} w={16} h={16}><Ionicons name="time-outline" size={u(15)} color="#E3F0FC" /></Box>
-            <DText x={ox(584)} y={top + 51} w={90} size={12} color="#E3F0FC">{`${t.durationMin} min`}</DText>
+            <Box x={ox(420)} y={top + 50} w={16} h={16}><Ionicons name="calendar-outline" size={u(15)} color={COLORS.textOnArtwork} /></Box>
+            <DText x={ox(442)} y={top + 51} w={110} size={12} color={COLORS.textOnArtwork}>{p.dayLabel(t.date)}</DText>
+            <Box x={ox(562)} y={top + 50} w={16} h={16}><Ionicons name="time-outline" size={u(15)} color={COLORS.textOnArtwork} /></Box>
+            <DText x={ox(584)} y={top + 51} w={90} size={12} color={COLORS.textOnArtwork}>{`${t.durationMin} min`}</DText>
             <Box x={ox(759)} y={top + 20} w={93} h={35}>
               <TouchableOpacity
                 onPress={() => p.onOpenTask(t)}
                 accessibilityLabel={p.taskActionLabel(t)}
-                style={{ flex: 1, borderRadius: u(18), backgroundColor: quiz ? '#5A50D2' : CYAN, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', shadowColor: quiz ? '#5A50D2' : CYAN, shadowOpacity: 0.5, shadowRadius: u(10), shadowOffset: { width: 0, height: 0 } }}
-              >
-                <Ionicons name="play" size={u(12)} color={quiz ? '#EDEBFF' : '#04263A'} />
-                <Text style={{ color: quiz ? '#EDEBFF' : '#04263A', fontSize: u(13.5), fontWeight: '600', marginLeft: u(7) }}>{p.taskActionLabel(t)}</Text>
+                style={{ flex: 1, borderRadius: u(18), backgroundColor: quiz ? CATEGORY.indigo : CYAN, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', shadowColor: quiz ? CATEGORY.indigo : CYAN, shadowOpacity: 0.5, shadowRadius: u(10), shadowOffset: { width: 0, height: 0 } }} accessibilityRole="button">
+                <Ionicons name="play" size={u(12)} color={quiz ? COLORS.text : COLORS.onCyan} />
+                <Text style={{ color: quiz ? COLORS.text : COLORS.onCyan, fontSize: u(13.5), fontWeight: '600', marginLeft: u(7) }}>{p.taskActionLabel(t)}</Text>
               </TouchableOpacity>
             </Box>
           </React.Fragment>
@@ -345,17 +343,17 @@ function Inner(p: StudyPlanScheduleProps) {
 
       {/* Study Goals */}
       {[410, 558, 713].map((x) => (
-        <Box key={x} x={ox(x)} y={1250} w={1} h={88} style={{ backgroundColor: 'rgba(60,150,200,0.3)' }} />
+        <Box key={x} x={ox(x)} y={1250} w={1} h={88} style={{ backgroundColor: COLORS.borderArtwork }} />
       ))}
       {p.plan.goals.slice(0, 4).map((g, i) => {
         const cx = [335, 483, 633, 784][i];
         return (
           <React.Fragment key={g.id}>
             <Ring cx={cx} cy={1278} d={70} th={9} pct={g.pct / 100}>
-              <Text style={{ color: '#fff', fontSize: u(17), fontWeight: '600' }}>{g.pct}%</Text>
+              <Text style={{ color: COLORS.white, fontSize: u(17), fontWeight: '600' }}>{g.pct}%</Text>
             </Ring>
             <DText x={ox(cx) - 50} y={1311} w={100} size={12.5} weight="600" align="center" lh={15}>{g.title}</DText>
-            <DText x={ox(cx) - 70} y={1342} w={140} size={10.5} align="center" color="#DCEAF8">
+            <DText x={ox(cx) - 70} y={1342} w={140} size={10.5} align="center" color={COLORS.textSoft}>
               {`${g.done} / ${g.target}${g.id === 'streak' ? ' days' : ''}`}
             </DText>
           </React.Fragment>
@@ -370,24 +368,24 @@ function Inner(p: StudyPlanScheduleProps) {
         return (
           <>
             <Ring cx={339} cy={1452} d={106} th={11} pct={total > 0 ? done / total : 0}>
-              <Text style={{ color: '#fff', fontSize: u(20), fontWeight: '700' }}>{`${done}/${total}`}</Text>
-              <Text style={{ color: '#E3F0FC', fontSize: u(11.5), textAlign: 'center', lineHeight: u(14) }}>{'tasks\ncompleted'}</Text>
+              <Text style={{ color: COLORS.white, fontSize: u(20), fontWeight: '700' }}>{`${done}/${total}`}</Text>
+              <Text style={{ color: COLORS.textOnArtwork, fontSize: u(11.5), textAlign: 'center', lineHeight: u(14) }}>{'tasks\ncompleted'}</Text>
             </Ring>
             <Box x={ox(429)} y={1402} w={265} h={100} style={card} />
             {tasks.length === 0 ? (
-              <DText x={ox(445)} y={1440} w={235} size={12} color="#CFE3F5">No tasks today. All caught up.</DText>
+              <DText x={ox(445)} y={1440} w={235} size={12} color={COLORS.textSoft}>No tasks today. All caught up.</DText>
             ) : null}
             {tasks.map((t, i) => (
               <React.Fragment key={t.id}>
                 <Box x={ox(436)} y={1404 + i * 19.3} w={16} h={16}>
-                  <Ionicons name={t.done ? 'checkmark-circle' : 'ellipse-outline'} size={u(16)} color={t.done ? '#3BF0A5' : '#9FB4CC'} />
+                  <Ionicons name={t.done ? 'checkmark-circle' : 'ellipse-outline'} size={u(16)} color={t.done ? COLORS.successBright : COLORS.mutedDark} />
                 </Box>
                 <DText x={ox(465)} y={1406 + i * 19.3} w={225} size={11.5}>{t.title.length > 30 ? `${t.title.slice(0, 29)}…` : t.title}</DText>
               </React.Fragment>
             ))}
             <Box x={ox(710)} y={1402} w={159} h={100} style={card} />
             <Box x={ox(730)} y={1414} w={26} h={26}><Ionicons name="bulb-outline" size={u(26)} color={CYAN} /></Box>
-            <DText x={ox(770)} y={1411} w={96} size={11.5} lh={16.5} color="#EAF4FF">Small steps every day lead to big results.</DText>
+            <DText x={ox(770)} y={1411} w={96} size={11.5} lh={16.5} color={COLORS.text}>Small steps every day lead to big results.</DText>
             <Box x={ox(772)} y={1470} w={36} h={26}><Ionicons name="pulse-outline" size={u(30)} color={CYAN} /></Box>
           </>
         );

@@ -30,7 +30,7 @@ export default function DKACarePlanScreen({ navigation }: DKACarePlanScreenProps
         <Text style={styles.safetyTextAr}>{plan.safetyWarning.ar}</Text>
       </Card>
 
-      <Text style={sharedStyles.sectionTitle}>Case Summary</Text>
+      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Case Summary</Text>
       <Card>
         <Text style={styles.caseLine}>{c.description}</Text>
         <View style={styles.vitalsGrid}>
@@ -74,7 +74,7 @@ export default function DKACarePlanScreen({ navigation }: DKACarePlanScreenProps
         <Text style={styles.caseNote}>{c.potassiumNote}</Text>
       </Card>
 
-      <Text style={sharedStyles.sectionTitle}>Severity Criteria</Text>
+      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Severity Criteria</Text>
       <Card>
         {plan.severityCriteria.map((row) => (
           <View key={row.criterion} style={styles.severityRow}>
@@ -86,7 +86,7 @@ export default function DKACarePlanScreen({ navigation }: DKACarePlanScreenProps
         ))}
       </Card>
 
-      <Text style={sharedStyles.sectionTitle}>ABCDE Assessment</Text>
+      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">ABCDE Assessment</Text>
       {plan.assessmentABCDE.map((step) => (
         <Card key={step.domain} style={styles.abcdeCard}>
           <Text style={styles.abcdeTitle}>{step.domain}</Text>
@@ -97,7 +97,7 @@ export default function DKACarePlanScreen({ navigation }: DKACarePlanScreenProps
         </Card>
       ))}
 
-      <Text style={sharedStyles.sectionTitle}>NANDA Diagnoses — in Priority Order</Text>
+      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">NANDA Diagnoses — in Priority Order</Text>
       {plan.diagnoses.map((diagnosis) => (
         <Card key={diagnosis.priority} style={styles.diagnosisCard}>
           <Text style={styles.diagnosisTitle}>
@@ -130,7 +130,7 @@ export default function DKACarePlanScreen({ navigation }: DKACarePlanScreenProps
         </Card>
       ))}
 
-      <Text style={sharedStyles.sectionTitle}>First Hour Checklist</Text>
+      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">First Hour Checklist</Text>
       <Card>
         {plan.firstHourChecklist.map((item, i) => (
           <View key={i}>
@@ -140,7 +140,7 @@ export default function DKACarePlanScreen({ navigation }: DKACarePlanScreenProps
         ))}
       </Card>
 
-      <Text style={sharedStyles.sectionTitle}>Hourly Monitoring</Text>
+      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Hourly Monitoring</Text>
       <Card>
         {plan.monitoringTable.map((row) => (
           <View key={row.parameter} style={styles.monitorRow}>
@@ -151,7 +151,7 @@ export default function DKACarePlanScreen({ navigation }: DKACarePlanScreenProps
         ))}
       </Card>
 
-      <Text style={sharedStyles.sectionTitle}>Resolution Criteria</Text>
+      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Resolution Criteria</Text>
       <Card>
         {plan.resolutionCriteria.map((item, i) => (
           <View key={i}>
@@ -161,7 +161,7 @@ export default function DKACarePlanScreen({ navigation }: DKACarePlanScreenProps
         ))}
       </Card>
 
-      <Text style={sharedStyles.sectionTitle}>Complications to Watch For</Text>
+      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Complications to Watch For</Text>
       {plan.complications.map((comp) => (
         <Card key={comp.name} style={styles.complicationCard}>
           <Text style={styles.complicationTitle}>{comp.name}</Text>
@@ -170,7 +170,7 @@ export default function DKACarePlanScreen({ navigation }: DKACarePlanScreenProps
         </Card>
       ))}
 
-      <Text style={sharedStyles.sectionTitle}>Sick Day Rules</Text>
+      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Sick Day Rules</Text>
       <Card>
         {plan.sickDayRules.map((rule, i) => (
           <View key={i}>
@@ -180,7 +180,7 @@ export default function DKACarePlanScreen({ navigation }: DKACarePlanScreenProps
         ))}
       </Card>
 
-      <Text style={sharedStyles.sectionTitle}>SBAR Handover</Text>
+      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">SBAR Handover</Text>
       <Card>
         <Text style={styles.subHeading}>Situation</Text>
         <Text style={styles.bodyText}>{plan.sbar.situation}</Text>
@@ -204,7 +204,7 @@ const styles = StyleSheet.create({
     marginBottom: SPACING.md,
   },
   safetyTitle: {
-    color: COLORS.danger,
+    color: COLORS.dangerText,
     fontSize: FONT_SIZE.md,
     fontWeight: '800',
   },
@@ -309,13 +309,13 @@ const styles = StyleSheet.create({
     marginTop: 2,
   },
   redFlag: {
-    color: COLORS.danger,
+    color: COLORS.dangerText,
     fontSize: FONT_SIZE.sm,
     lineHeight: 20,
     marginTop: SPACING.sm,
   },
   redFlagAr: {
-    color: COLORS.danger,
+    color: COLORS.dangerText,
     fontSize: FONT_SIZE.sm,
     lineHeight: 20,
     textAlign: 'right',

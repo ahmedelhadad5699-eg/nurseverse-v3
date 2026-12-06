@@ -8,7 +8,7 @@ import { Image, ImageSourcePropType, ScrollView, Text, TextInput, TouchableOpaci
  * The background is the owner's own artwork with the live UI erased.
  */
 import SideDrawer from './SideDrawer';
-import { SHELL } from '../theme';
+import { SHELL, COLORS } from '../theme';
 
 interface Ctx {
   k: number;
@@ -87,7 +87,7 @@ export default function DesignCanvas({ bg, designW, designH, children, backgroun
     <ShellRegCtx.Provider value={register}>
       <OpenMenuCtx.Provider value={openMenu}>
       <DesignCtx.Provider value={{ k: k * coordScale, u }}>
-        <View style={{ flex: 1, backgroundColor: backgroundColor ?? '#03101e', paddingTop: shell ? SHELL.headerHeight : 0 }}>
+        <View style={{ flex: 1, backgroundColor: backgroundColor ?? COLORS.background, paddingTop: shell ? SHELL.headerHeight : 0 }}>
           <ScrollView
             style={{ flex: 1 }}
             contentContainerStyle={{ alignItems: 'center' }}
@@ -107,6 +107,8 @@ export default function DesignCanvas({ bg, designW, designH, children, backgroun
                   style={{ position: 'absolute', left: 0, top: 0, width: W, height: pageH }}
                   resizeMode="stretch"
                   accessibilityIgnoresInvertColors
+                  accessible={false}
+                  importantForAccessibility="no-hide-descendants"
                 />
                 {children}
               </View>
@@ -128,9 +130,9 @@ export default function DesignCanvas({ bg, designW, designH, children, backgroun
                   accessibilityLabel="Open menu"
                   style={{ width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center' }}
                 >
-                  <Text style={{ color: '#EAF4FF', fontSize: 22, lineHeight: 26 }}>☰</Text>
+                  <Text style={{ color: COLORS.text, fontSize: 22, lineHeight: 26 }}>☰</Text>
                 </TouchableOpacity>
-                <Image source={BRAND_LOGO} style={{ height: 38, width: 38 * BRAND_ASPECT, marginLeft: 4 }} resizeMode="contain" accessibilityLabel="NurseVerse V3" />
+                <Image source={BRAND_LOGO} style={{ height: 38, width: 38 * BRAND_ASPECT, marginLeft: 4 }} resizeMode="contain" accessibilityLabel="NurseVerse V3" accessibilityRole="image" />
               </View>
               <SideDrawer open={open} onClose={() => setOpen(false)} navigation={shell.navigation} current={shell.current} />
             </>
@@ -186,7 +188,7 @@ interface DTextProps {
 }
 
 /** Text placed at design coordinates; size, line height and spacing are design px. */
-export function DText({ x, y, w, size, color = '#FFFFFF', weight = '400', align = 'left', lh, ls, children }: DTextProps) {
+export function DText({ x, y, w, size, color = COLORS.white, weight = '400', align = 'left', lh, ls, children }: DTextProps) {
   const { u } = useDesign();
   return (
     <Box x={x} y={y} w={w}>
@@ -223,7 +225,7 @@ interface DInputProps {
 }
 
 /** Transparent text field over the artwork. */
-export function DInput({ x, y, w, h, size, value, onChangeText, placeholder, secure, keyboardType, autoCapitalize = 'none', onSubmitEditing, placeholderColor = '#A9C3E0' }: DInputProps) {
+export function DInput({ x, y, w, h, size, value, onChangeText, placeholder, secure, keyboardType, autoCapitalize = 'none', onSubmitEditing, placeholderColor = COLORS.mutedDark }: DInputProps) {
   const { u } = useDesign();
   return (
     <Box x={x} y={y} w={w} h={h}>
@@ -241,7 +243,7 @@ export function DInput({ x, y, w, h, size, value, onChangeText, placeholder, sec
         style={
           {
             flex: 1,
-            color: '#F2F8FF',
+            color: COLORS.text,
             fontSize: u(size),
             paddingVertical: 0,
             paddingHorizontal: 0,
@@ -260,13 +262,15 @@ interface HitProps {
   h: number;
   onPress: () => void;
   label: string;
+  selected?: boolean;
+  disabled?: boolean;
 }
 
 /** Invisible touch target over artwork. */
-export function Hit({ x, y, w, h, onPress, label }: HitProps) {
+export function Hit({ x, y, w, h, onPress, label, selected, disabled }: HitProps) {
   return (
     <Box x={x} y={y} w={w} h={h}>
-      <TouchableOpacity style={{ flex: 1 }} onPress={onPress} accessibilityRole="button" accessibilityLabel={label} />
+      <TouchableOpacity style={{ flex: 1 }} onPress={onPress} disabled={disabled} accessibilityRole="button" accessibilityLabel={label} accessibilityState={{ selected: !!selected, disabled: !!disabled }} />
     </Box>
   );
 }
@@ -280,7 +284,7 @@ export function BrandLogo({ x, y, h, centerW }: { x: number; y: number; h: numbe
   const left = centerW ? x + (centerW - w) / 2 : x;
   return (
     <Box x={left} y={y} w={w} h={h}>
-      <Image source={BRAND_LOGO} style={{ width: '100%', height: '100%' }} resizeMode="contain" accessibilityLabel="NurseVerse V3" />
+      <Image source={BRAND_LOGO} style={{ width: '100%', height: '100%' }} resizeMode="contain" accessibilityLabel="NurseVerse V3" accessibilityRole="image" />
     </Box>
   );
 }
@@ -295,7 +299,7 @@ export function MenuHit({ x, y, w, h, label }: { x: number; y: number; w: number
 export function InitialsText({ d, children }: { d: number; children: React.ReactNode }) {
   const { u } = useDesign();
   return (
-    <Text numberOfLines={1} style={{ color: '#fff', fontSize: u(d * 0.34), fontWeight: '700' }}>
+    <Text numberOfLines={1} style={{ color: COLORS.white, fontSize: u(d * 0.34), fontWeight: '700' }}>
       {children}
     </Text>
   );

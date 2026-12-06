@@ -14,7 +14,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import type { RootStackParamList } from '../navigation/types';
 import ScreenShell from '../components/ScreenShell';
 import { CTA, Glass, Ring } from '../ui/kit2';
-import { COLORS, FONT_SIZE, RADIUS, SPACING } from '../theme';
+import { COLORS, FONT_SIZE, RADIUS, SPACING, whiteAlpha } from '../theme';
 import {
   allStates,
   overallMastery,
@@ -317,7 +317,7 @@ export default function AnalyticsScreen({ navigation }: Props) {
                 <Text style={styles.pct}>{`${state.mastery}%`}</Text>
               </View>
             </View>
-            <View style={styles.barTrack}>
+            <View style={styles.barTrack} accessible accessibilityRole="progressbar" accessibilityLabel={`${state.title} mastery`} accessibilityValue={{ min: 0, max: 100, now: state.mastery, text: `${state.mastery}%` }}>
               <View style={[styles.barFill, { width: `${state.mastery}%` }]} />
             </View>
             <Text style={styles.note}>{`${CONFIDENCE_LABEL[state.confidence]} · ${state.scoredCount} scored · ${state.evidenceCount} total`}</Text>
@@ -458,9 +458,8 @@ export default function AnalyticsScreen({ navigation }: Props) {
                   placeholder="YYYY-MM-DD"
                   placeholderTextColor={COLORS.muted}
                   value={reviewDate}
-                  onChangeText={setReviewDate}
-                />
-                <Pressable onPress={() => void signOut()} style={styles.reviewButton}>
+                  onChangeText={setReviewDate} accessibilityLabel="YYYY-MM-DD" />
+                <Pressable onPress={() => void signOut()} style={styles.reviewButton} accessibilityRole="button">
                   <Text style={styles.reviewButtonText}>{'Sign out'}</Text>
                 </Pressable>
               </View>
@@ -478,8 +477,7 @@ export default function AnalyticsScreen({ navigation }: Props) {
                   placeholderTextColor={COLORS.muted}
                   autoCapitalize="none"
                   value={email}
-                  onChangeText={setEmail}
-                />
+                  onChangeText={setEmail} accessibilityLabel="Reviewer email" />
               </View>
               <View style={styles.reviewForm}>
                 <TextInput
@@ -488,9 +486,8 @@ export default function AnalyticsScreen({ navigation }: Props) {
                   placeholderTextColor={COLORS.muted}
                   secureTextEntry
                   value={password}
-                  onChangeText={setPassword}
-                />
-                <Pressable onPress={() => void signIn()} style={styles.reviewButton}>
+                  onChangeText={setPassword} accessibilityLabel="Password" />
+                <Pressable onPress={() => void signIn()} style={styles.reviewButton} accessibilityRole="button">
                   <Text style={styles.reviewButtonText}>{signingIn ? 'Signing in…' : 'Sign in'}</Text>
                 </Pressable>
               </View>
@@ -517,8 +514,7 @@ export default function AnalyticsScreen({ navigation }: Props) {
                   <Pressable
                     onPress={() => void signReview(record.id)}
                     disabled={!session}
-                    style={[styles.reviewButton, !session && { opacity: 0.45 }]}
-                  >
+                    style={[styles.reviewButton, !session && { opacity: 0.45 }]} accessibilityRole="button" accessibilityState={{ disabled: !!(!session) }}>
                     <Text style={styles.reviewButtonText}>{`Record ${role.replace('_', ' ')} decision`}</Text>
                   </Pressable>
                 ) : null}
@@ -538,7 +534,7 @@ export default function AnalyticsScreen({ navigation }: Props) {
           ) : student ? (
             <View style={{ gap: 6 }}>
               <Text style={styles.note}>{`Synced as ${student.email}`}</Text>
-              <Pressable onPress={() => void syncNow()} style={styles.reviewButton}>
+              <Pressable onPress={() => void syncNow()} style={styles.reviewButton} accessibilityRole="button">
                 <Text style={styles.reviewButtonText}>{syncing ? 'Syncing…' : 'Sync now'}</Text>
               </Pressable>
               {synced.length === 0 ? (
@@ -557,8 +553,7 @@ export default function AnalyticsScreen({ navigation }: Props) {
                   void saveStudentSession(null);
                   setStudentMessage('Signed out. Progress stays on this device only.');
                 }}
-                style={styles.reviewButton}
-              >
+                style={styles.reviewButton} accessibilityRole="button">
                 <Text style={styles.reviewButtonText}>{'Sign out'}</Text>
               </Pressable>
             </View>
@@ -571,8 +566,7 @@ export default function AnalyticsScreen({ navigation }: Props) {
                   placeholderTextColor={COLORS.muted}
                   autoCapitalize="none"
                   value={studentEmail}
-                  onChangeText={setStudentEmail}
-                />
+                  onChangeText={setStudentEmail} accessibilityLabel="Email" />
               </View>
               <View style={styles.reviewForm}>
                 <TextInput
@@ -581,13 +575,12 @@ export default function AnalyticsScreen({ navigation }: Props) {
                   placeholderTextColor={COLORS.muted}
                   secureTextEntry
                   value={studentPassword}
-                  onChangeText={setStudentPassword}
-                />
-                <Pressable onPress={() => void studentSignIn()} style={styles.reviewButton}>
+                  onChangeText={setStudentPassword} accessibilityLabel="Password" />
+                <Pressable onPress={() => void studentSignIn()} style={styles.reviewButton} accessibilityRole="button">
                   <Text style={styles.reviewButtonText}>{'Sign in'}</Text>
                 </Pressable>
               </View>
-              <Pressable onPress={() => void studentSignUp()} style={styles.reviewButton}>
+              <Pressable onPress={() => void studentSignUp()} style={styles.reviewButton} accessibilityRole="button">
                 <Text style={styles.reviewButtonText}>{'Create an account'}</Text>
               </Pressable>
             </View>
@@ -605,9 +598,8 @@ export default function AnalyticsScreen({ navigation }: Props) {
                   placeholderTextColor={COLORS.muted}
                   secureTextEntry
                   value={newPasswordValue}
-                  onChangeText={setNewPasswordValue}
-                />
-                <Pressable onPress={() => void saveNewPassword()} style={styles.reviewButton}>
+                  onChangeText={setNewPasswordValue} accessibilityLabel="New password (8+ characters)" />
+                <Pressable onPress={() => void saveNewPassword()} style={styles.reviewButton} accessibilityRole="button">
                   <Text style={styles.reviewButtonText}>{'Set password'}</Text>
                 </Pressable>
               </View>
@@ -620,8 +612,7 @@ export default function AnalyticsScreen({ navigation }: Props) {
                   setStudentMessage(result.ok ? `Confirmation sent again to ${pendingEmail}.` : result.reason ?? 'Could not send it.'),
                 );
               }}
-              style={styles.reviewButton}
-            >
+              style={styles.reviewButton} accessibilityRole="button">
               <Text style={styles.reviewButtonText}>{'Resend confirmation email'}</Text>
             </Pressable>
           ) : null}
@@ -644,6 +635,7 @@ export default function AnalyticsScreen({ navigation }: Props) {
 const styles = StyleSheet.create({
   reviewForm: { flexDirection: 'row', gap: SPACING.sm, marginTop: SPACING.sm },
   reviewInput: {
+    minHeight: 44,
     flex: 1,
     borderWidth: 1,
     borderColor: COLORS.border,
@@ -655,6 +647,8 @@ const styles = StyleSheet.create({
   },
   reviewInputDate: { flex: 0, width: 116 },
   reviewButton: {
+    minHeight: 44,
+    justifyContent: 'center',
     alignSelf: 'flex-start',
     borderWidth: 1,
     borderColor: COLORS.cyan,
@@ -672,24 +666,26 @@ const styles = StyleSheet.create({
   rowBetween: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: SPACING.sm },
   rowTight: { flexDirection: 'row', alignItems: 'center', gap: 6 },
   pct: { color: COLORS.cyan, fontSize: FONT_SIZE.md, fontWeight: '800' },
-  barTrack: { height: 6, borderRadius: 3, backgroundColor: 'rgba(255,255,255,0.08)', overflow: 'hidden' },
+  barTrack: { height: 6, borderRadius: 3, backgroundColor: whiteAlpha(0.08), overflow: 'hidden' },
   barFill: { height: 6, borderRadius: 3, backgroundColor: COLORS.cyan },
-  recBlock: { gap: 6, paddingTop: SPACING.sm, borderTopWidth: 1, borderTopColor: 'rgba(160,200,235,0.12)' },
+  recBlock: { gap: 6, paddingTop: SPACING.sm, borderTopWidth: 1, borderTopColor: COLORS.borderGlass },
   recTitle: { color: COLORS.text, fontSize: FONT_SIZE.sm, fontWeight: '700' },
   step: {
+    minHeight: 44,
     flexDirection: 'row',
     alignItems: 'center',
     gap: SPACING.sm,
     paddingVertical: 8,
     paddingHorizontal: SPACING.sm,
     borderRadius: RADIUS.md,
-    backgroundColor: 'rgba(255,255,255,0.04)',
+    backgroundColor: COLORS.glass1,
   },
   stepIndex: { color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '800', width: 14 },
   stepAction: { color: COLORS.text, fontSize: FONT_SIZE.sm },
   stepLabel: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs },
   arabicSub: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 19, textAlign: 'right' },
   simRow: {
+    minHeight: 44,
     flexDirection: 'row',
     alignItems: 'center',
     gap: SPACING.sm,

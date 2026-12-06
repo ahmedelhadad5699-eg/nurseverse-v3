@@ -422,7 +422,7 @@ export default function SkillGalaxyScreen({
       </View>
 
       {/* Lessons of the selected level */}
-      <Text style={[sharedStyles.sectionTitle, { marginTop: SPACING.xl }]}>
+      <Text style={[sharedStyles.sectionTitle, { marginTop: SPACING.xl }]} accessibilityRole="header">
         {`Level ${selected.level} lessons`}
       </Text>
       <Text style={[sharedStyles.arabicText, { fontSize: FONT_SIZE.sm, marginBottom: SPACING.sm }]}>
@@ -514,7 +514,7 @@ export default function SkillGalaxyScreen({
       ) : null}
 
       {/* Core competencies */}
-      <Text style={[sharedStyles.sectionTitle, { marginTop: SPACING.xl }]}>
+      <Text style={[sharedStyles.sectionTitle, { marginTop: SPACING.xl }]} accessibilityRole="header">
         Core competencies
       </Text>
       <Text style={[sharedStyles.arabicText, { fontSize: FONT_SIZE.sm, marginBottom: SPACING.sm }]}>

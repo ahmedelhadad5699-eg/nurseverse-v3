@@ -2,7 +2,7 @@ import React from 'react';
 import { Modal, Pressable, ScrollView, Text, TouchableOpacity, View, useWindowDimensions } from 'react-native';
 import { initials, useProfileOptional } from '../state/ProfileContext';
 import { useShellCounts } from '../state/useShellCounts';
-import { SHELL } from '../theme';
+import { SHELL, COLORS } from '../theme';
 
 type Target = { tab: string } | { stack: string };
 const MENU: { label: string; target: Target; key: string }[] = [
@@ -46,12 +46,12 @@ export default function SideDrawer({ open, onClose, navigation, current }: Props
     else if (key !== current) navigation.navigate(t.stack);
   };
   return (
-    <Modal visible={open} transparent animationType="fade" onRequestClose={onClose} statusBarTranslucent>
+    <Modal visible={open} transparent animationType="fade" onRequestClose={onClose} statusBarTranslucent accessibilityViewIsModal>
       <View style={{ flex: 1, flexDirection: 'row' }}>
         <View style={{ width: '78%', maxWidth: 320, backgroundColor: SHELL.drawerBg, borderRightWidth: 1, borderRightColor: SHELL.drawerBorder, paddingTop: 24 }}>
           <View style={{ paddingHorizontal: 18, paddingBottom: 6 }}>
-            <Text style={{ color: '#FFFFFF', fontSize: 20, fontWeight: '800' }}>NurseVerse V3</Text>
-            <Text style={{ color: '#7FB3D9', fontSize: 11, letterSpacing: 1 }}>GLOBAL NURSING EDUCATION</Text>
+            <Text style={{ color: COLORS.white, fontSize: 20, fontWeight: '800' }}>NurseVerse V3</Text>
+            <Text style={{ color: COLORS.mutedDark, fontSize: 11, letterSpacing: 1 }}>GLOBAL NURSING EDUCATION</Text>
           </View>
           <ScrollView style={{ flex: 1 }} contentContainerStyle={{ paddingBottom: 8 }}>
             {MENU.map((m) => {
@@ -62,15 +62,16 @@ export default function SideDrawer({ open, onClose, navigation, current }: Props
                   onPress={() => go(m.target, m.key)}
                   accessibilityRole="button"
                   accessibilityLabel={m.label}
+                  accessibilityState={{ selected: active }}
                   style={{
-                    flexDirection: 'row', alignItems: 'center', paddingVertical: 8, paddingHorizontal: 18,
+                    minHeight: 44, flexDirection: 'row', alignItems: 'center', paddingVertical: 8, paddingHorizontal: 18,
                     backgroundColor: active ? SHELL.accentSoft : 'transparent',
                   }}
                 >
                   <Text style={{ flex: 1, color: active ? SHELL.accent : SHELL.text, fontSize: 15, fontWeight: active ? '700' : '500' }}>{m.label}</Text>
                   {m.label === 'Notifications' && unread > 0 ? (
                     <View style={{ minWidth: 24, height: 24, borderRadius: 12, backgroundColor: SHELL.badge, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 6 }}>
-                      <Text style={{ color: '#fff', fontSize: 12, fontWeight: '700' }}>{unread > 99 ? '99+' : unread}</Text>
+                      <Text style={{ color: COLORS.white, fontSize: 12, fontWeight: '700' }}>{unread > 99 ? '99+' : unread}</Text>
                     </View>
                   ) : null}
                 </TouchableOpacity>
@@ -82,13 +83,13 @@ export default function SideDrawer({ open, onClose, navigation, current }: Props
               onPress={() => { onClose(); navigation?.navigate('Profile'); }}
               accessibilityRole="button"
               accessibilityLabel="Profile"
-              style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 4 }}
+              style={{ minHeight: 44, flexDirection: 'row', alignItems: 'center', marginBottom: 4 }}
             >
-              <View style={{ width: 34, height: 34, borderRadius: 17, borderWidth: 2, borderColor: SHELL.accent, backgroundColor: '#0B3556', alignItems: 'center', justifyContent: 'center' }}>
-                <Text style={{ color: '#fff', fontWeight: '700' }}>{initials(name)}</Text>
+              <View style={{ width: 34, height: 34, borderRadius: 17, borderWidth: 2, borderColor: SHELL.accent, backgroundColor: COLORS.surface3, alignItems: 'center', justifyContent: 'center' }}>
+                <Text style={{ color: COLORS.white, fontWeight: '700' }}>{initials(name)}</Text>
               </View>
               <View style={{ marginLeft: 10, flex: 1 }}>
-                <Text style={{ color: '#fff', fontWeight: '700' }} numberOfLines={1}>{name}</Text>
+                <Text style={{ color: COLORS.white, fontWeight: '700' }} numberOfLines={1}>{name}</Text>
                 <Text style={{ color: SHELL.muted, fontSize: 12 }} numberOfLines={1}>{profile?.role ?? 'Local profile'}</Text>
               </View>
             </TouchableOpacity>
@@ -96,13 +97,13 @@ export default function SideDrawer({ open, onClose, navigation, current }: Props
               onPress={() => { onClose(); signOut(); navigation?.navigate('SignIn'); }}
               accessibilityRole="button"
               accessibilityLabel="Log Out"
-              style={{ paddingVertical: 4 }}
+              style={{ minHeight: 44, justifyContent: 'center', paddingVertical: 4 }}
             >
               <Text style={{ color: SHELL.logout, fontSize: 15, fontWeight: '600' }}>Log Out</Text>
             </TouchableOpacity>
           </View>
         </View>
-        <Pressable style={{ flex: 1, backgroundColor: SHELL.scrim }} onPress={onClose} accessibilityLabel="Close menu" />
+        <Pressable style={{ flex: 1, backgroundColor: SHELL.scrim }} onPress={onClose} accessibilityRole="button" accessibilityLabel="Close menu" />
       </View>
     </Modal>
   );

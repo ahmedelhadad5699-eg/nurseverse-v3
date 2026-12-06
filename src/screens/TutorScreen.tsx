@@ -18,7 +18,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import type { RootStackParamList } from '../navigation/types';
 import ScreenShell from '../components/ScreenShell';
 import { Glass, UI } from '../ui/kit2';
-import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
+import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles, cyanAlpha, whiteAlpha } from '../theme';
 import { AGENTS, agentById } from '../ai/agents';
 import type { AgentId } from '../ai/agents';
 import { askTutor } from '../ai/tutor';
@@ -181,7 +181,7 @@ export default function TutorScreen({ navigation, route }: TutorScreenProps) {
             key={message.id}
             style={[styles.bubble, message.role === 'user' ? styles.bubbleUser : styles.bubbleAi]}
           >
-            <Text style={message.role === 'user' ? styles.userText : styles.aiText}>{message.text}</Text>
+            <Text style={message.role === 'user' ? styles.userText : styles.aiText} accessibilityLiveRegion="polite">{message.text}</Text>
             {message.answer?.reviewNotice ? (
               <Text style={styles.reviewRequired}>{`REVIEW REQUIRED · ${message.answer.reviewNotice}`}</Text>
             ) : null}
@@ -285,9 +285,8 @@ export default function TutorScreen({ navigation, route }: TutorScreenProps) {
           disabled={busy || draft.trim().length === 0}
           accessibilityRole="button"
           accessibilityLabel="Send question"
-          style={[styles.send, (busy || draft.trim().length === 0) && styles.sendOff]}
-        >
-          <Ionicons name="send" size={18} color="#032030" />
+          style={[styles.send, (busy || draft.trim().length === 0) && styles.sendOff]} accessibilityState={{ disabled: !!(busy || draft.trim().length === 0) }}>
+          <Ionicons name="send" size={18} color={COLORS.onCyan} />
         </Pressable>
       </View>
     </ScreenShell>
@@ -299,7 +298,7 @@ const styles = StyleSheet.create({
     marginTop: SPACING.sm,
     paddingTop: SPACING.sm,
     borderTopWidth: 1,
-    borderTopColor: 'rgba(0,229,255,0.18)',
+    borderTopColor: cyanAlpha(0.18),
     gap: 4,
   },
   planTitle: { color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '800', letterSpacing: 0.3 },
@@ -317,9 +316,9 @@ const styles = StyleSheet.create({
     paddingVertical: 7,
     borderRadius: 99,
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.12)',
+    borderColor: COLORS.glass3,
   },
-  chipOn: { borderColor: COLORS.cyan, backgroundColor: 'rgba(25,227,245,0.12)' },
+  chipOn: { borderColor: COLORS.cyan, backgroundColor: COLORS.cyanDim },
   chipText: { color: UI.muted, fontSize: 12, fontWeight: '700' },
   chipTextOn: { color: COLORS.cyan },
   card: { padding: 14, gap: 8 },
@@ -333,17 +332,17 @@ const styles = StyleSheet.create({
     padding: 10,
     borderRadius: RADIUS.md,
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.08)',
+    borderColor: whiteAlpha(0.08),
   },
   suggestionText: { color: UI.text, fontSize: 12.5, flex: 1 },
   bubble: { padding: 12, borderRadius: RADIUS.lg, gap: 8, maxWidth: '94%' },
-  bubbleUser: { alignSelf: 'flex-end', backgroundColor: 'rgba(25,227,245,0.14)' },
-  bubbleAi: { alignSelf: 'flex-start', backgroundColor: 'rgba(255,255,255,0.04)' },
+  bubbleUser: { alignSelf: 'flex-end', backgroundColor: cyanAlpha(0.14) },
+  bubbleAi: { alignSelf: 'flex-start', backgroundColor: COLORS.glass1 },
   userText: { color: UI.text, fontSize: 13.5, lineHeight: 19 },
   aiText: { color: UI.text, fontSize: 13.5, lineHeight: 20 },
-  meta: { gap: 4, borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.08)', paddingTop: 8 },
+  meta: { gap: 4, borderTopWidth: 1, borderTopColor: whiteAlpha(0.08), paddingTop: 8 },
   metaText: { color: UI.muted, fontSize: 11 },
-  reviewRequired: { color: '#FFB020', fontSize: 11.5, fontWeight: '700', lineHeight: 16, marginTop: 6 },
+  reviewRequired: { color: COLORS.warning, fontSize: 11.5, fontWeight: '700', lineHeight: 16, marginTop: 6 },
   citation: { paddingVertical: 2 },
   citationText: { color: COLORS.cyan, fontSize: 11.5, fontWeight: '700' },
   busy: { color: COLORS.cyan, fontSize: 12.5, fontWeight: '700' },
@@ -364,9 +363,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 14,
     paddingVertical: 11,
     borderRadius: RADIUS.lg,
-    backgroundColor: 'rgba(10,27,46,0.96)',
+    backgroundColor: COLORS.surface,
     borderWidth: 1,
-    borderColor: 'rgba(255,255,255,0.12)',
+    borderColor: COLORS.glass3,
     color: UI.text,
     fontSize: 13.5,
   },

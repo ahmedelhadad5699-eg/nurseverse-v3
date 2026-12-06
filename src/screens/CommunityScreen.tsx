@@ -131,7 +131,7 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
             ? 'مجموعات تخصصية من المسارات الحقيقية — مزامنة المجتمع مفعّلة ومنشوراتك تُشارك مع المتعلمين المسجلين.'
             : 'مجموعات تخصصية من المسارات الحقيقية — منشوراتك محفوظة على هذا الجهاز حتى تسجّل الدخول ويتم تفعيل خادم المجتمع.'}
         </Text>
-        <TouchableOpacity style={[sharedStyles.primaryButton, styles.bannerButton]} onPress={openForum}>
+        <TouchableOpacity style={[sharedStyles.primaryButton, styles.bannerButton]} onPress={openForum} accessibilityRole="button">
           <Text style={sharedStyles.primaryButtonText}>Open the Forum ›</Text>
         </TouchableOpacity>
       </Card>
@@ -251,8 +251,7 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
             <TouchableOpacity
               style={g.joined ? styles.joinedButton : styles.joinButton}
               onPress={() => forum.toggleJoinGroup(g.id)}
-              accessibilityLabel={g.joined ? `Leave ${g.name}` : `Join ${g.name}`}
-            >
+              accessibilityLabel={g.joined ? `Leave ${g.name}` : `Join ${g.name}`} accessibilityRole="button">
               <Text style={g.joined ? styles.joinedButtonText : styles.joinButtonText}>
                 {g.joined ? 'Joined ✓' : 'Join'}
               </Text>
@@ -263,8 +262,7 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
               setSelectedGroupId(selectedGroupId === g.id ? null : g.id);
               setTab('Home');
             }}
-            accessibilityLabel={`Show posts in ${g.name}`}
-          >
+            accessibilityLabel={`Show posts in ${g.name}`} accessibilityRole="button">
             <Text style={styles.groupAction}>
               {selectedGroupId === g.id ? 'Showing this group — tap to clear' : 'Show posts in this group ›'}
             </Text>

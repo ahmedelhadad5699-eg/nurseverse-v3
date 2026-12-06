@@ -53,7 +53,7 @@ export default function DesignShell({ navigation, cfg }: { navigation?: Nav; cfg
   return (
     <>
       {cfg.tabs.map((t) => (
-        <Hit key={t.label} x={t.x - 45} y={cfg.tabY} w={90} h={cfg.tabH} onPress={() => go(t)} label={`${t.label} tab`} />
+        <Hit key={t.label} x={t.x - 45} y={cfg.tabY} w={90} h={cfg.tabH} onPress={() => go(t)} label={`${t.label} tab`} selected={cfg.current === t.label || cfg.current === t.stack || cfg.current === t.tab} />
       ))}
     </>
   );

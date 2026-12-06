@@ -3,8 +3,9 @@ import { Pressable, ScrollView, Text, View } from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import SideDrawer from '../components/SideDrawer';
 import { Screen, UI } from './kit2';
+import { COLORS } from '../theme';
 
-const hb = { width: 42, height: 42, borderRadius: 14, backgroundColor: 'rgba(255,255,255,0.07)', borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' } as const;
+const hb = { width: 44, height: 44, borderRadius: 14, backgroundColor: COLORS.glass2, borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' } as const;
 
 /** v5 page: menu button, title, optional right action, optional subtitle, scrolling body, side drawer. */
 export default function PageShell({
@@ -35,7 +36,7 @@ export default function PageShell({
           ) : (
             <Pressable onPress={() => setOpen(true)} accessibilityRole="button" accessibilityLabel="Open menu" style={hb}><Ionicons name="menu" size={22} color={UI.text} /></Pressable>
           )}
-          <Text style={{ color: UI.text, fontSize: 21, fontWeight: '800', flex: 1 }} numberOfLines={2}>{title}</Text>
+          <Text style={{ color: UI.text, fontSize: 21, fontWeight: '800', flex: 1 }} numberOfLines={2} accessibilityRole="header">{title}</Text>
           {right ? (
             <Pressable onPress={right.onPress} accessibilityRole="button" accessibilityLabel={right.label} style={hb}><Ionicons name={right.icon} size={20} color={UI.text} /></Pressable>
           ) : null}

@@ -87,8 +87,10 @@ async function press(root: Node, label: string): Promise<void> {
   });
 }
 
+const renderers: Array<{ root: Node; unmount: () => void }> = [];
+
 async function render(): Promise<Node> {
-  let renderer: { root: Node } | null = null;
+  let renderer: { root: Node; unmount: () => void } | null = null;
   await TestRenderer.act(async () => {
     renderer = TestRenderer.create(
       <ProgressProvider>
@@ -100,8 +102,19 @@ async function render(): Promise<Node> {
     );
     await new Promise((resolve) => setTimeout(resolve, 0));
   });
-  return (renderer as unknown as { root: Node }).root;
+  const mounted = renderer as unknown as { root: Node; unmount: () => void };
+  renderers.push(mounted);
+  return mounted.root;
 }
+
+afterEach(async () => {
+  // TouchableOpacity's opacity animation can otherwise outlive the Jest
+  // environment and turn an all-pass run into a teardown ReferenceError.
+  await TestRenderer.act(async () => {
+    for (const renderer of renderers.splice(0)) renderer.unmount();
+    await new Promise((resolve) => setTimeout(resolve, 0));
+  });
+});
 
 beforeEach(async () => {
   jest.clearAllMocks();

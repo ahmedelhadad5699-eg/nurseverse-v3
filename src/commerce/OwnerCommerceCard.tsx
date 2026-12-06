@@ -90,11 +90,10 @@ export default function OwnerCommerceCard() {
             onValueChange={(value) => store.updateOwnerCommerceSetting(row.key, value)}
             trackColor={{ false: COLORS.surface3, true: COLORS.cyan }}
             thumbColor={COLORS.white}
-            accessibilityLabel={row.title}
-          />
+            accessibilityLabel={row.title} accessibilityRole="switch" />
         </View>
       ))}
-      <Text style={styles.status}>
+      <Text style={styles.status} accessibilityLiveRegion="polite">
         Supplies checkout: {supplies.ready ? 'ready' : `blocked (${supplies.blockers.length} gates)`}
         {'\n'}Premium checkout: {premium.ready ? 'ready' : `blocked (${premium.blockers.length} gates)`}
       </Text>

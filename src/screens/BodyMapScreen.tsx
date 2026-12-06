@@ -191,7 +191,7 @@ export default function BodyMapScreen({
       </View>
 
       {/* All 12 systems */}
-      <Text style={[sharedStyles.sectionTitle, { marginTop: SPACING.xl }]}>
+      <Text style={[sharedStyles.sectionTitle, { marginTop: SPACING.xl }]} accessibilityRole="header">
         All body systems
       </Text>
       <Text style={[sharedStyles.arabicText, { fontSize: FONT_SIZE.sm, marginBottom: SPACING.sm }]}>
@@ -294,7 +294,7 @@ export default function BodyMapScreen({
 
       {(filter === 'all' || filter === 'lessons') && (
         <>
-          <Text style={[sharedStyles.sectionTitle, { marginTop: SPACING.xl }]}>
+          <Text style={[sharedStyles.sectionTitle, { marginTop: SPACING.xl }]} accessibilityRole="header">
             {`Lessons · ${selected.lessons.length}`}
           </Text>
           <View style={{ gap: SPACING.sm }}>
@@ -356,7 +356,7 @@ export default function BodyMapScreen({
 
       {(filter === 'all' || filter === 'questions') && (
         <>
-          <Text style={[sharedStyles.sectionTitle, { marginTop: SPACING.xl }]}>
+          <Text style={[sharedStyles.sectionTitle, { marginTop: SPACING.xl }]} accessibilityRole="header">
             {`Questions · ${selected.questionCount} in ${selected.quizSets.length} sets`}
           </Text>
           <View style={{ gap: SPACING.sm }}>
@@ -411,7 +411,7 @@ export default function BodyMapScreen({
 
       {(filter === 'all' || filter === 'diseases') && (
         <>
-          <Text style={[sharedStyles.sectionTitle, { marginTop: SPACING.xl }]}>
+          <Text style={[sharedStyles.sectionTitle, { marginTop: SPACING.xl }]} accessibilityRole="header">
             {`Diseases · ${selected.diseases.length}`}
           </Text>
           <View style={{ gap: SPACING.sm }}>

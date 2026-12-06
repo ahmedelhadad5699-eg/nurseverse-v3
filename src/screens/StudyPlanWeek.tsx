@@ -5,6 +5,7 @@ import DesignCanvas, { Box, DText, Hit, useDesign } from '../components/DesignCa
 import DesignShell from '../components/DesignShell';
 import { useShellCounts } from '../state/useShellCounts';
 import type { PlanTask, WeekPlan } from '../agents/planAgent';
+import { COLORS, cyanAlpha } from '../theme';
 
 /**
  * Study Plan, Level / Week view, on the owner's design_17 (800 x 1600).
@@ -13,7 +14,7 @@ import type { PlanTask, WeekPlan } from '../agents/planAgent';
  * "Locked" weeks (all lessons are open, so Locked is 0), no clock times,
  * and "Add to Calendar" says honestly that sync is not available.
  */
-const CYAN = '#19E6F4';
+const CYAN = COLORS.cyan;
 const SHELL_17 = {
   items: [
     { y: 219, tab: 'Home' }, { y: 271, tab: 'Learn' }, { y: 325, stack: 'Specialties' }, { y: 380, tab: 'Quizzes' },
@@ -51,7 +52,7 @@ function Inner(p: StudyPlanWeekProps) {
   const { u } = useDesign();
   const { unread } = useShellCounts();
   const { plan } = p;
-  const card = { borderWidth: Math.max(1, u(1.5)), borderColor: 'rgba(60,200,235,0.35)', borderRadius: u(16), backgroundColor: 'rgba(8,38,68,0.55)' };
+  const card = { borderWidth: Math.max(1, u(1.5)), borderColor: COLORS.borderArtwork, borderRadius: u(16), backgroundColor: COLORS.surfaceArtwork };
   const first = Math.max(0, Math.min(p.weekOffset - 1, Math.max(0, plan.maxWeeks - 3)));
   const offs = [first, first + 1, first + 2].filter((o) => o < plan.maxWeeks);
   const chipX = [303, 437, 589];
@@ -74,8 +75,8 @@ function Inner(p: StudyPlanWeekProps) {
       <DText x={300} y={38} size={25} weight="600">Study Plan</DText>
       <Hit x={722} y={30} w={52} h={46} onPress={p.onBell} label="Notifications" />
       {unread > 0 ? (
-        <Box x={748} y={30} w={20} h={20} style={{ backgroundColor: '#E5343F', borderRadius: u(10), alignItems: 'center', justifyContent: 'center' }}>
-          <Text style={{ color: '#fff', fontSize: u(11), fontWeight: '700' }}>{unread > 9 ? '9+' : unread}</Text>
+        <Box x={748} y={30} w={20} h={20} style={{ backgroundColor: COLORS.badgeDanger, borderRadius: u(10), alignItems: 'center', justifyContent: 'center' }}>
+          <Text style={{ color: COLORS.white, fontSize: u(11), fontWeight: '700' }}>{unread > 9 ? '9+' : unread}</Text>
         </Box>
       ) : null}
 
@@ -84,10 +85,10 @@ function Inner(p: StudyPlanWeekProps) {
         {`Level ${plan.level} – `}
         <Text style={{ color: CYAN }}>{`Week ${plan.weekNumber}`}</Text>
       </DText>
-      <DText x={255} y={198} w={300} size={16} lh={23} color="#E3F0FC">Stay consistent. Small steps every day lead to big goals.</DText>
+      <DText x={255} y={198} w={300} size={16} lh={23} color={COLORS.textOnArtwork}>Stay consistent. Small steps every day lead to big goals.</DText>
 
       <DText x={343} y={302} size={17} weight="600">Overall Progress</DText>
-      <Box x={343} y={332} w={365} h={16} style={{ borderRadius: u(8), backgroundColor: 'rgba(30,110,150,0.45)', overflow: 'hidden' }}>
+      <Box x={343} y={332} w={365} h={16} style={{ borderRadius: u(8), backgroundColor: COLORS.surfaceArtwork, overflow: 'hidden' }}>
         <View style={{ width: `${Math.max(0, Math.min(100, p.overall))}%`, height: '100%', backgroundColor: CYAN, borderRadius: u(8) }} />
       </Box>
       <DText x={690} y={326} w={70} size={20} weight="600" align="right">{`${p.overall}%`}</DText>
@@ -95,14 +96,14 @@ function Inner(p: StudyPlanWeekProps) {
       {stats.map((s) => (
         <React.Fragment key={s.l}>
           <DText x={s.x} y={406} size={21} weight="700">{String(s.v)}</DText>
-          <DText x={s.x} y={434} size={12} color="#E3F0FC">{s.l}</DText>
+          <DText x={s.x} y={434} size={12} color={COLORS.textOnArtwork}>{s.l}</DText>
         </React.Fragment>
       ))}
 
       <Hit x={254} y={492} w={46} h={60} onPress={() => p.onWeek(Math.max(0, p.weekOffset - 1))} label="Previous week" />
       <Hit x={742} y={492} w={46} h={60} onPress={() => p.onWeek(Math.min(plan.maxWeeks - 1, p.weekOffset + 1))} label="Next week arrow" />
-      <Box x={262} y={506} w={30} h={34}><Ionicons name="chevron-back" size={u(26)} color="#EAF4FF" /></Box>
-      <Box x={750} y={506} w={30} h={34}><Ionicons name="chevron-forward" size={u(26)} color="#EAF4FF" /></Box>
+      <Box x={262} y={506} w={30} h={34}><Ionicons name="chevron-back" size={u(26)} color={COLORS.text} /></Box>
+      <Box x={750} y={506} w={30} h={34}><Ionicons name="chevron-forward" size={u(26)} color={COLORS.text} /></Box>
       {offs.map((o, i) => {
         const sel = o === p.weekOffset;
         return (
@@ -110,12 +111,11 @@ function Inner(p: StudyPlanWeekProps) {
             <TouchableOpacity
               onPress={() => p.onWeek(o)}
               accessibilityLabel={`Week ${o + 1}`}
-              style={[{ flex: 1, flexDirection: 'row', alignItems: 'center', paddingHorizontal: u(10) }, card, sel ? { borderColor: CYAN, borderWidth: Math.max(2, u(3)), shadowColor: CYAN, shadowOpacity: 0.7, shadowRadius: u(12), shadowOffset: { width: 0, height: 0 } } : null]}
-            >
-              <Ionicons name={sel ? 'checkmark-circle' : 'ellipse-outline'} size={u(24)} color={sel ? CYAN : '#9FB4CC'} />
+              style={[{ flex: 1, flexDirection: 'row', alignItems: 'center', paddingHorizontal: u(10) }, card, sel ? { borderColor: CYAN, borderWidth: Math.max(2, u(3)), shadowColor: CYAN, shadowOpacity: 0.7, shadowRadius: u(12), shadowOffset: { width: 0, height: 0 } } : null]} accessibilityRole="button">
+              <Ionicons name={sel ? 'checkmark-circle' : 'ellipse-outline'} size={u(24)} color={sel ? CYAN : COLORS.mutedDark} />
               <View style={{ marginLeft: u(8) }}>
-                <Text style={{ color: sel ? CYAN : '#fff', fontSize: u(14), fontWeight: '600' }}>{`Week ${o + 1}`}</Text>
-                <Text style={{ color: '#B6D0EA', fontSize: u(10) }}>{range(o)}</Text>
+                <Text style={{ color: sel ? CYAN : COLORS.white, fontSize: u(14), fontWeight: '600' }}>{`Week ${o + 1}`}</Text>
+                <Text style={{ color: COLORS.textSoft, fontSize: u(10) }}>{range(o)}</Text>
               </View>
             </TouchableOpacity>
           </Box>
@@ -123,70 +123,69 @@ function Inner(p: StudyPlanWeekProps) {
       })}
 
       <DText x={329} y={595} w={280} size={21} weight="700">{`Week ${plan.weekNumber} Plan`}</DText>
-      <DText x={329} y={623} w={280} size={14} color="#D7E8F7">{plan.dateRangeLabelLong}</DText>
+      <DText x={329} y={623} w={280} size={14} color={COLORS.textSoft}>{plan.dateRangeLabelLong}</DText>
       <DText x={655} y={608} w={96} size={14.5} weight="500" align="center">Schedule</DText>
       <Hit x={619} y={598} w={143} h={40} onPress={p.onSchedule} label="Schedule view" />
 
       {/* timeline */}
-      <Box x={270} y={701} w={2} h={606} style={{ backgroundColor: 'rgba(25,230,244,0.55)' }} />
+      <Box x={270} y={701} w={2} h={606} style={{ backgroundColor: cyanAlpha(0.55) }} />
       {plan.days.slice(0, 7).map((day, i) => {
         const cy = 701 + i * 101.4;
         const f = day.tasks[0];
         const totalMin = day.tasks.reduce((s, t) => s + t.durationMin, 0);
         const status: PlanTask['status'] = day.totalCount > 0 && day.complete ? 'completed' : day.isToday ? 'in-progress' : 'not-started';
         const pl = status === 'completed'
-          ? { bg: 'rgba(20,150,115,0.65)', bd: '#22D3A0', txt: 'Completed', icon: 'checkmark-circle' as const, ic: '#22E6B0' }
+          ? { bg: COLORS.successDim, bd: COLORS.successBright, txt: 'Completed', icon: 'checkmark-circle' as const, ic: COLORS.successBright }
           : status === 'in-progress'
-            ? { bg: 'rgba(28,100,200,0.5)', bd: '#3FB8FF', txt: 'In Progress', icon: 'time-outline' as const, ic: CYAN }
-            : { bg: 'rgba(70,95,130,0.5)', bd: 'rgba(150,180,210,0.5)', txt: 'Not Started', icon: 'lock-closed-outline' as const, ic: '#DCE8F5' };
+            ? { bg: COLORS.cyanDim, bd: COLORS.cyanSoft, txt: 'In Progress', icon: 'time-outline' as const, ic: CYAN }
+            : { bg: COLORS.surfaceArtwork, bd: COLORS.borderSoft, txt: 'Not Started', icon: 'lock-closed-outline' as const, ic: COLORS.textSoft };
         const tags = Array.from(new Set(day.tasks.map((t) => KIND_TAG[t.kind]))).slice(0, 2);
         return (
           <React.Fragment key={day.date}>
             <Box x={263} y={cy - 46} w={505} h={92}>
-              <TouchableOpacity style={[{ flex: 1 }, card]} onPress={() => p.onDay(day.date)} accessibilityLabel={`${day.weekday} ${day.dayNum}`} />
+              <TouchableOpacity style={[{ flex: 1 }, card]} onPress={() => p.onDay(day.date)} accessibilityLabel={`${day.weekday} ${day.dayNum}`} accessibilityRole="button" />
             </Box>
-            <Box x={265} y={cy - 6} w={12} h={12} style={{ borderRadius: 999, borderWidth: Math.max(1, u(2)), borderColor: CYAN, backgroundColor: '#06213a' }} />
-            <Box x={288} y={cy - 28} w={56} h={56} style={{ borderRadius: 999, borderWidth: Math.max(1, u(2)), borderColor: 'rgba(25,230,244,0.7)', backgroundColor: 'rgba(8,50,80,0.7)', alignItems: 'center', justifyContent: 'center' }}>
-              <Text style={{ color: '#fff', fontSize: u(21), fontWeight: '700' }}>{day.dayNum}</Text>
-              <Text style={{ color: '#CFE3F5', fontSize: u(10.5) }}>{day.weekday.toUpperCase()}</Text>
+            <Box x={265} y={cy - 6} w={12} h={12} style={{ borderRadius: 999, borderWidth: Math.max(1, u(2)), borderColor: CYAN, backgroundColor: COLORS.background }} />
+            <Box x={288} y={cy - 28} w={56} h={56} style={{ borderRadius: 999, borderWidth: Math.max(1, u(2)), borderColor: cyanAlpha(0.7), backgroundColor: COLORS.surfaceArtwork, alignItems: 'center', justifyContent: 'center' }}>
+              <Text style={{ color: COLORS.white, fontSize: u(21), fontWeight: '700' }}>{day.dayNum}</Text>
+              <Text style={{ color: COLORS.textSoft, fontSize: u(10.5) }}>{day.weekday.toUpperCase()}</Text>
             </Box>
-            <Box x={352} y={cy - 28} w={56} h={56} style={{ borderRadius: 999, borderWidth: Math.max(1, u(2)), borderColor: 'rgba(25,230,244,0.7)', backgroundColor: 'rgba(8,50,80,0.7)', alignItems: 'center', justifyContent: 'center' }}>
+            <Box x={352} y={cy - 28} w={56} h={56} style={{ borderRadius: 999, borderWidth: Math.max(1, u(2)), borderColor: cyanAlpha(0.7), backgroundColor: COLORS.surfaceArtwork, alignItems: 'center', justifyContent: 'center' }}>
               <Ionicons name={f ? KIND_ICON[f.kind] : 'moon-outline'} size={u(28)} color={CYAN} />
             </Box>
             <DText x={426} y={cy - 33} w={215} size={14.5} weight="600">
               {f ? (f.title.length > 26 ? `${f.title.slice(0, 25)}…` : f.title) : 'Rest day'}
             </DText>
             {tags.map((t, k) => (
-              <Box key={t} x={426 + k * 76} y={cy - 12} w={66} h={26} style={{ borderRadius: u(13), backgroundColor: 'rgba(30,90,150,0.5)', alignItems: 'center', justifyContent: 'center' }}>
-                <Text style={{ color: '#DCEBFA', fontSize: u(12) }}>{t}</Text>
+              <Box key={t} x={426 + k * 76} y={cy - 12} w={66} h={26} style={{ borderRadius: u(13), backgroundColor: COLORS.surfaceArtwork, alignItems: 'center', justifyContent: 'center' }}>
+                <Text style={{ color: COLORS.textSoft, fontSize: u(12) }}>{t}</Text>
               </Box>
             ))}
-            {day.tasks.length > 2 ? <DText x={426 + tags.length * 76} y={cy - 9} size={12} color="#B6D0EA">{`+${day.tasks.length - 2}`}</DText> : null}
-            <Box x={426} y={cy + 20} w={16} h={16}><Ionicons name="time-outline" size={u(15)} color="#E3F0FC" /></Box>
-            <DText x={448} y={cy + 20} w={120} size={12.5} color="#E3F0FC">{f ? fmtMin(totalMin) : 'No tasks'}</DText>
+            {day.tasks.length > 2 ? <DText x={426 + tags.length * 76} y={cy - 9} size={12} color={COLORS.textSoft}>{`+${day.tasks.length - 2}`}</DText> : null}
+            <Box x={426} y={cy + 20} w={16} h={16}><Ionicons name="time-outline" size={u(15)} color={COLORS.textOnArtwork} /></Box>
+            <DText x={448} y={cy + 20} w={120} size={12.5} color={COLORS.textOnArtwork}>{f ? fmtMin(totalMin) : 'No tasks'}</DText>
             <Box x={640} y={cy - 17} w={108} h={34} style={{ backgroundColor: pl.bg, borderColor: pl.bd, borderWidth: Math.max(1, u(1.5)), borderRadius: u(17), flexDirection: 'row', alignItems: 'center', justifyContent: 'center' }}>
               <Ionicons name={pl.icon} size={u(16)} color={pl.ic} />
-              <Text style={{ color: '#fff', fontSize: u(12), marginLeft: u(5) }}>{pl.txt}</Text>
+              <Text style={{ color: COLORS.white, fontSize: u(12), marginLeft: u(5) }}>{pl.txt}</Text>
             </Box>
-            <Box x={754} y={cy - 10} w={12} h={20}><Ionicons name="chevron-forward" size={u(15)} color="#EAF4FF" /></Box>
+            <Box x={754} y={cy - 10} w={12} h={20}><Ionicons name="chevron-forward" size={u(15)} color={COLORS.text} /></Box>
           </React.Fragment>
         );
       })}
 
       <DText x={327} y={1415} size={16} weight="600" color={CYAN}>Add to Calendar</DText>
-      <DText x={327} y={1437} w={270} size={11} lh={14} color="#E3F0FC">Calendar sync is not available yet. Your plan lives on this device.</DText>
+      <DText x={327} y={1437} w={270} size={11} lh={14} color={COLORS.textOnArtwork}>Calendar sync is not available yet. Your plan lives on this device.</DText>
       <Box x={607} y={1415} w={151} h={44}>
         <TouchableOpacity
           disabled={p.weekOffset >= plan.maxWeeks - 1}
           onPress={() => p.onWeek(Math.min(plan.maxWeeks - 1, p.weekOffset + 1))}
           accessibilityLabel="Next Week"
-          style={{ flex: 1, borderRadius: u(14), backgroundColor: p.weekOffset >= plan.maxWeeks - 1 ? 'rgba(25,230,244,0.35)' : CYAN, flexDirection: 'row', alignItems: 'center', justifyContent: 'center' }}
-        >
-          <Text style={{ color: '#04263A', fontSize: u(16), fontWeight: '600' }}>{p.weekOffset >= plan.maxWeeks - 1 ? 'Last week ' : 'Next Week '}</Text>
-          <Ionicons name="arrow-forward" size={u(18)} color="#04263A" />
+          style={{ flex: 1, borderRadius: u(14), backgroundColor: p.weekOffset >= plan.maxWeeks - 1 ? cyanAlpha(0.35) : CYAN, flexDirection: 'row', alignItems: 'center', justifyContent: 'center' }} accessibilityRole="button" accessibilityState={{ disabled: !!(p.weekOffset >= plan.maxWeeks - 1) }}>
+          <Text style={{ color: COLORS.onCyan, fontSize: u(16), fontWeight: '600' }}>{p.weekOffset >= plan.maxWeeks - 1 ? 'Last week ' : 'Next Week '}</Text>
+          <Ionicons name="arrow-forward" size={u(18)} color={COLORS.onCyan} />
         </TouchableOpacity>
       </Box>
-      <DText x={336} y={1522} w={200} size={14} color="#EAF4FF">Consistency builds expertise.</DText>
+      <DText x={336} y={1522} w={200} size={14} color={COLORS.text}>Consistency builds expertise.</DText>
     </>
   );
 }

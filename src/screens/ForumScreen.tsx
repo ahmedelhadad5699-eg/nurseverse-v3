@@ -166,16 +166,14 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
           <TouchableOpacity
             style={[styles.likeButton, liked ? styles.likeButtonActive : null]}
             onPress={() => forum.toggleLike(post.id)}
-            accessibilityLabel={liked ? `Unlike ${post.title}` : `Like ${post.title}`}
-          >
+            accessibilityLabel={liked ? `Unlike ${post.title}` : `Like ${post.title}`} accessibilityRole="button">
             <Text style={[styles.likeButtonText, liked ? styles.likeButtonTextActive : null]}>
               {liked ? '♥ Liked' : '♡ Like'} · {forum.effectiveLikesFor(post)}
             </Text>
           </TouchableOpacity>
           <TouchableOpacity
             style={styles.repliesButton}
-            onPress={() => setExpandedId(expanded ? null : post.id)}
-          >
+            onPress={() => setExpandedId(expanded ? null : post.id)} accessibilityRole="button">
             <Text style={styles.repliesButtonText}>
               {forum.replyCountFor(post)} replies {expanded ? '▴' : '▾'}
             </Text>
@@ -183,23 +181,20 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
           <TouchableOpacity
             style={styles.repliesButton}
             onPress={() => forum.hidePost(post.id)}
-            accessibilityLabel={`Hide ${post.title}`}
-          >
+            accessibilityLabel={`Hide ${post.title}`} accessibilityRole="button">
             <Text style={styles.repliesButtonText}>Hide</Text>
           </TouchableOpacity>
           <TouchableOpacity
             style={styles.repliesButton}
             onPress={() => setReportingId(reportingId === post.id ? null : post.id)}
-            accessibilityLabel={`Report ${post.title}`}
-          >
+            accessibilityLabel={`Report ${post.title}`} accessibilityRole="button">
             <Text style={styles.reportButtonText}>Report</Text>
           </TouchableOpacity>
           {forum.isUserPost(post.id) ? (
             <TouchableOpacity
               style={styles.deleteButton}
               onPress={() => forum.deleteUserPost(post.id)}
-              accessibilityLabel={`Delete ${post.title}`}
-            >
+              accessibilityLabel={`Delete ${post.title}`} accessibilityRole="button">
               <Text style={styles.deleteButtonText}>Delete</Text>
             </TouchableOpacity>
           ) : null}
@@ -222,7 +217,7 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
                 <Chip key={reason} label={reason} onPress={() => handleReport(post.id, reason)} />
               ))}
             </View>
-            <TouchableOpacity onPress={() => setReportingId(null)}>
+            <TouchableOpacity onPress={() => setReportingId(null)} accessibilityRole="button">
               <Text style={styles.repliesButtonText}>Cancel</Text>
             </TouchableOpacity>
           </View>
@@ -241,8 +236,7 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
                     {reply.mine !== false ? (
                       <TouchableOpacity
                         onPress={() => forum.deleteReply(post.id, reply.id)}
-                        accessibilityLabel="Delete reply"
-                      >
+                        accessibilityLabel="Delete reply" accessibilityRole="button">
                         <Text style={styles.deleteButtonText}>Delete</Text>
                       </TouchableOpacity>
                     ) : null}
@@ -258,18 +252,16 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
               placeholder="Write a reply..."
               placeholderTextColor={COLORS.mutedDark}
               maxLength={REPLY_BODY_MAX}
-              multiline
-            />
+              multiline accessibilityLabel="Write a reply..." />
             <Text style={styles.charCount}>
               {(replyDrafts[post.id] ?? '').length}/{REPLY_BODY_MAX}
             </Text>
             {replyErrors[post.id] ? (
-              <Text style={styles.errorText}>{replyErrors[post.id]}</Text>
+              <Text style={styles.errorText} accessibilityLiveRegion="assertive">{replyErrors[post.id]}</Text>
             ) : null}
             <TouchableOpacity
               style={[sharedStyles.primaryButton, styles.replyPostButton]}
-              onPress={() => handleAddReply(post.id)}
-            >
+              onPress={() => handleAddReply(post.id)} accessibilityRole="button">
               <Text style={sharedStyles.primaryButtonText}>Post reply</Text>
             </TouchableOpacity>
           </View>
@@ -355,8 +347,7 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
             onChangeText={setNewTitle}
             placeholder="What is your question or topic?"
             placeholderTextColor={COLORS.mutedDark}
-            maxLength={POST_TITLE_MAX}
-          />
+            maxLength={POST_TITLE_MAX} accessibilityLabel="What is your question or topic?" />
           <Text style={styles.charCount}>
             {newTitle.length}/{POST_TITLE_MAX}
           </Text>
@@ -368,17 +359,15 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
             placeholder="Share details, what you tried, and what you need help with. Never post patient-identifiable information."
             placeholderTextColor={COLORS.mutedDark}
             maxLength={POST_BODY_MAX}
-            multiline
-          />
+            multiline accessibilityLabel="Share details, what you tried, and what you need help with. Never post patient-identifiable information." />
           <Text style={styles.charCount}>
             {newBody.length}/{POST_BODY_MAX}
           </Text>
-          {composerError ? <Text style={styles.errorText}>{composerError}</Text> : null}
+          {composerError ? <Text style={styles.errorText} accessibilityLiveRegion="assertive">{composerError}</Text> : null}
           <View style={styles.composerActions}>
             <TouchableOpacity
               style={[sharedStyles.primaryButton, styles.composerPostButton]}
-              onPress={handleCreatePost}
-            >
+              onPress={handleCreatePost} accessibilityRole="button">
               <Text style={sharedStyles.primaryButtonText}>Post</Text>
             </TouchableOpacity>
             <TouchableOpacity
@@ -386,14 +375,13 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
               onPress={() => {
                 setComposerOpen(false);
                 setComposerError('');
-              }}
-            >
+              }} accessibilityRole="button">
               <Text style={sharedStyles.outlineButtonText}>Cancel</Text>
             </TouchableOpacity>
           </View>
         </Card>
       ) : (
-        <TouchableOpacity style={sharedStyles.primaryButton} onPress={() => setComposerOpen(true)}>
+        <TouchableOpacity style={sharedStyles.primaryButton} onPress={() => setComposerOpen(true)} accessibilityRole="button">
           <Text style={sharedStyles.primaryButtonText}>+ New post</Text>
         </TouchableOpacity>
       )}
@@ -442,11 +430,11 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
                 {forum.isReported(post.id) ? 'Reported · hidden' : 'Hidden by you'}
               </Text>
               <View style={styles.hiddenActions}>
-                <TouchableOpacity onPress={() => forum.unhidePost(post.id)}>
+                <TouchableOpacity onPress={() => forum.unhidePost(post.id)} accessibilityRole="button">
                   <Text style={styles.repliesButtonText}>Unhide</Text>
                 </TouchableOpacity>
                 {forum.isUserPost(post.id) ? (
-                  <TouchableOpacity onPress={() => forum.deleteUserPost(post.id)}>
+                  <TouchableOpacity onPress={() => forum.deleteUserPost(post.id)} accessibilityRole="button">
                     <Text style={styles.deleteButtonText}>Delete</Text>
                   </TouchableOpacity>
                 ) : null}
@@ -530,7 +518,7 @@ const styles = StyleSheet.create({
     marginTop: 2,
   },
   errorText: {
-    color: COLORS.danger,
+    color: COLORS.dangerText,
     fontSize: FONT_SIZE.sm,
     marginTop: SPACING.sm,
   },
@@ -651,7 +639,7 @@ const styles = StyleSheet.create({
     marginLeft: 'auto',
   },
   deleteButtonText: {
-    color: COLORS.danger,
+    color: COLORS.dangerText,
     fontSize: FONT_SIZE.sm,
     fontWeight: '700',
   },

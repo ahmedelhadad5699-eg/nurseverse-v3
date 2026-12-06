@@ -334,12 +334,12 @@ export default function AuthoringScreen({ navigation }: Props) {
                 ? 'Stage moves are recorded on the server against a reviewer account. Sign in to make one.'
                 : 'Reviewer sign-in is not configured in this build, so no stage can move.'}
             </Text>
-            <TextInput style={styles.input} value={email} onChangeText={setEmail} placeholder="Reviewer email" placeholderTextColor={COLORS.mutedDark} autoCapitalize="none" />
-            <TextInput style={styles.input} value={password} onChangeText={setPassword} placeholder="Password" placeholderTextColor={COLORS.mutedDark} secureTextEntry />
-            <Pressable style={styles.button} onPress={() => void signIn()} disabled={signingIn}>
+            <TextInput style={styles.input} value={email} onChangeText={setEmail} placeholder="Reviewer email" placeholderTextColor={COLORS.mutedDark} autoCapitalize="none" accessibilityLabel="Reviewer email" />
+            <TextInput style={styles.input} value={password} onChangeText={setPassword} placeholder="Password" placeholderTextColor={COLORS.mutedDark} secureTextEntry accessibilityLabel="Password" />
+            <Pressable style={styles.button} onPress={() => void signIn()} disabled={signingIn} accessibilityRole="button" accessibilityState={{ disabled: !!(signingIn) }}>
               <Text style={styles.buttonText}>{signingIn ? 'Signing in…' : 'Sign in as reviewer'}</Text>
             </Pressable>
-            {authError ? <Text style={styles.error}>{authError}</Text> : null}
+            {authError ? <Text style={styles.error} accessibilityLiveRegion="assertive">{authError}</Text> : null}
           </>
         )}
       </View>
@@ -350,7 +350,7 @@ export default function AuthoringScreen({ navigation }: Props) {
           const mine = rows.filter((r) => r.item_id === item.id);
           const record = mine.length ? applyDecisions(item.record, mine) : item.record;
           return (
-            <Pressable key={item.id} style={[styles.row, item.id === selectedId && styles.rowActive]} onPress={() => { setSelectedId(item.id); setShowPreview(false); setMessage(null); }}>
+            <Pressable key={item.id} style={[styles.row, item.id === selectedId && styles.rowActive]} onPress={() => { setSelectedId(item.id); setShowPreview(false); setMessage(null); }} accessibilityRole="button">
               <Text style={styles.rowTitle}>{item.title || '(untitled)'}</Text>
               <Text style={styles.rowMeta}>
                 {KIND_LABELS[item.kind]} · v{record.version} · {STAGE_LABELS[record.stage]}
@@ -360,7 +360,7 @@ export default function AuthoringScreen({ navigation }: Props) {
         })}
         <View style={styles.kindRow}>
           {KINDS.map((kind) => (
-            <Pressable key={kind} style={styles.kindChip} onPress={() => create(kind)}>
+            <Pressable key={kind} style={styles.kindChip} onPress={() => create(kind)} accessibilityRole="button">
               <Text style={styles.kindChipText}>+ {KIND_LABELS[kind]}</Text>
             </Pressable>
           ))}
@@ -372,7 +372,7 @@ export default function AuthoringScreen({ navigation }: Props) {
           <View style={styles.card}>
             <Text style={styles.cardTitle}>{KIND_LABELS[current.kind]}</Text>
             <Text style={styles.label}>Title</Text>
-            <TextInput style={styles.input} value={current.title} onChangeText={updateTitle} editable={!locked} placeholder="Title" placeholderTextColor={COLORS.mutedDark} />
+            <TextInput style={styles.input} value={current.title} onChangeText={updateTitle} editable={!locked} placeholder="Title" placeholderTextColor={COLORS.mutedDark} accessibilityLabel="Title" />
             {locked ? (
               <Text style={styles.hint}>
                 {current.record.stage === 'published' ? 'Published' : 'Approved'} text is read-only: it is what a named reviewer signed. Start a new version to change it, so the edit gets its own review and approval.
@@ -391,8 +391,7 @@ export default function AuthoringScreen({ navigation }: Props) {
                   onChangeText={(value) => updateField(spec.key, value)}
                   placeholder={spec.help ?? spec.label}
                   placeholderTextColor={COLORS.mutedDark}
-                  multiline={spec.type === 'longtext' || spec.type === 'list' || spec.type === 'refs'}
-                />
+                  multiline={spec.type === 'longtext' || spec.type === 'list' || spec.type === 'refs'} accessibilityLabel={spec.help ?? spec.label} />
               </View>
             ))}
           </View>
@@ -404,7 +403,7 @@ export default function AuthoringScreen({ navigation }: Props) {
             </Text>
             {issues.length === 0 ? <Text style={styles.small}>Nothing to fix. This content may move on.</Text> : null}
             {issues.map((issue, index) => (
-              <Text key={`${issue.code}-${index}`} style={issue.severity === 'error' ? styles.error : styles.warning}>
+              <Text key={`${issue.code}-${index}`} style={issue.severity === 'error' ? styles.error : styles.warning} accessibilityLiveRegion="assertive">
                 {issue.severity === 'error' ? 'Blocking' : 'Warning'} · {issue.code.replace(/_/g, ' ')}
                 {issue.field ? ` (${issue.field})` : ''} — {issue.message}
               </Text>
@@ -413,7 +412,7 @@ export default function AuthoringScreen({ navigation }: Props) {
 
           <View style={styles.card}>
             <Text style={styles.cardTitle}>Preview</Text>
-            <Pressable style={styles.button} onPress={() => setShowPreview((v) => !v)}>
+            <Pressable style={styles.button} onPress={() => setShowPreview((v) => !v)} accessibilityRole="button">
               <Text style={styles.buttonText}>{showPreview ? 'Hide preview' : 'Preview as a learner'}</Text>
             </Pressable>
             {showPreview ? (
@@ -442,10 +441,9 @@ export default function AuthoringScreen({ navigation }: Props) {
               value={note}
               onChangeText={setNote}
               placeholder="Note for the trail (what changed, why)"
-              placeholderTextColor={COLORS.mutedDark}
-            />
+              placeholderTextColor={COLORS.mutedDark} accessibilityLabel="Note for the trail (what changed, why)" />
             {target ? (
-              <Pressable style={styles.button} onPress={() => void move()} disabled={busy}>
+              <Pressable style={styles.button} onPress={() => void move()} disabled={busy} accessibilityRole="button" accessibilityState={{ disabled: !!(busy) }}>
                 <Text style={styles.buttonText}>
                   {busy ? 'Recording…' : `Move to ${STAGE_LABELS[target]}${session ? ` as ${session.role.replace('_', ' ')}` : ''}`}
                 </Text>
@@ -453,13 +451,13 @@ export default function AuthoringScreen({ navigation }: Props) {
             ) : (
               <Text style={styles.small}>This content is retired.</Text>
             )}
-            <Pressable style={[styles.button, styles.buttonGhost]} onPress={() => void publish()}>
+            <Pressable style={[styles.button, styles.buttonGhost]} onPress={() => void publish()} accessibilityRole="button">
               <Text style={styles.buttonGhostText}>Publish (checks the gate)</Text>
             </Pressable>
-            <Pressable style={[styles.button, styles.buttonGhost]} onPress={() => void revise()}>
+            <Pressable style={[styles.button, styles.buttonGhost]} onPress={() => void revise()} accessibilityRole="button">
               <Text style={styles.buttonGhostText}>Start a new version (freezes this one)</Text>
             </Pressable>
-            {message ? <Text style={styles.message}>{message}</Text> : null}
+            {message ? <Text style={styles.message} accessibilityLiveRegion="polite">{message}</Text> : null}
           </View>
 
           <View style={styles.card}>
@@ -483,16 +481,14 @@ export default function AuthoringScreen({ navigation }: Props) {
               value={rollbackTo}
               onChangeText={setRollbackTo}
               placeholder="Version to restore, e.g. 1.0"
-              placeholderTextColor={COLORS.mutedDark}
-            />
+              placeholderTextColor={COLORS.mutedDark} accessibilityLabel="Version to restore, e.g. 1.0" />
             <TextInput
               style={styles.input}
               value={rollbackReason}
               onChangeText={setRollbackReason}
               placeholder="Why roll back"
-              placeholderTextColor={COLORS.mutedDark}
-            />
-            <Pressable style={[styles.button, styles.buttonGhost]} onPress={() => void restore()}>
+              placeholderTextColor={COLORS.mutedDark} accessibilityLabel="Why roll back" />
+            <Pressable style={[styles.button, styles.buttonGhost]} onPress={() => void restore()} accessibilityRole="button">
               <Text style={styles.buttonGhostText}>Restore that version</Text>
             </Pressable>
             <Text style={styles.small}>
@@ -510,25 +506,25 @@ const styles = StyleSheet.create({
   card: { backgroundColor: COLORS.surface, borderRadius: RADIUS.lg, padding: SPACING.md, marginBottom: SPACING.md, borderWidth: 1, borderColor: COLORS.border },
   cardTitle: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700', marginBottom: SPACING.sm },
   label: { color: COLORS.muted, fontSize: FONT_SIZE.sm, marginTop: SPACING.sm, marginBottom: 4 },
-  input: { backgroundColor: COLORS.background, borderWidth: 1, borderColor: COLORS.border, borderRadius: RADIUS.md, color: COLORS.text, paddingHorizontal: SPACING.sm, paddingVertical: 10, fontSize: FONT_SIZE.sm },
+  input: { minHeight: 44, backgroundColor: COLORS.background, borderWidth: 1, borderColor: COLORS.border, borderRadius: RADIUS.md, color: COLORS.text, paddingHorizontal: SPACING.sm, paddingVertical: 10, fontSize: FONT_SIZE.sm },
   inputTall: { minHeight: 74, textAlignVertical: 'top' },
-  button: { backgroundColor: COLORS.cyan, borderRadius: RADIUS.md, paddingVertical: 11, alignItems: 'center', marginTop: SPACING.sm },
+  button: { minHeight: 44, justifyContent: 'center', backgroundColor: COLORS.cyan, borderRadius: RADIUS.md, paddingVertical: 11, alignItems: 'center', marginTop: SPACING.sm },
   buttonGhost: { backgroundColor: 'transparent', borderWidth: 1, borderColor: COLORS.cyan },
   buttonText: { color: COLORS.background, fontWeight: '700', fontSize: FONT_SIZE.sm },
   buttonGhostText: { color: COLORS.cyan, fontWeight: '700', fontSize: FONT_SIZE.sm },
-  row: { paddingVertical: 10, borderBottomWidth: 1, borderBottomColor: COLORS.border },
+  row: { minHeight: 44, justifyContent: 'center', paddingVertical: 10, borderBottomWidth: 1, borderBottomColor: COLORS.border },
   rowActive: { backgroundColor: COLORS.background, borderRadius: RADIUS.sm, paddingHorizontal: SPACING.sm },
   rowTitle: { color: COLORS.text, fontSize: FONT_SIZE.sm, fontWeight: '600' },
   rowMeta: { color: COLORS.muted, fontSize: FONT_SIZE.xs, marginTop: 2 },
   kindRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 6, marginTop: SPACING.sm },
-  kindChip: { borderWidth: 1, borderColor: COLORS.border, borderRadius: RADIUS.pill, paddingHorizontal: 10, paddingVertical: 6 },
+  kindChip: { minHeight: 44, justifyContent: 'center', borderWidth: 1, borderColor: COLORS.border, borderRadius: RADIUS.pill, paddingHorizontal: 10, paddingVertical: 6 },
   kindChipText: { color: COLORS.muted, fontSize: FONT_SIZE.xs },
   small: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 20, marginTop: 4 },
-  error: { color: '#F87171', fontSize: FONT_SIZE.sm, marginTop: 6, lineHeight: 19 },
-  warning: { color: '#FFB020', fontSize: FONT_SIZE.sm, marginTop: 6, lineHeight: 19 },
+  error: { color: COLORS.dangerText, fontSize: FONT_SIZE.sm, marginTop: 6, lineHeight: 19 },
+  warning: { color: COLORS.warning, fontSize: FONT_SIZE.sm, marginTop: 6, lineHeight: 19 },
   message: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, marginTop: SPACING.sm, lineHeight: 19 },
   preview: { borderWidth: 1, borderColor: COLORS.border, borderRadius: RADIUS.md, padding: SPACING.sm, marginTop: SPACING.sm },
   previewTitle: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700' },
   previewBlock: { marginTop: 6 },
-  reviewBanner: { color: '#FFB020', fontSize: FONT_SIZE.xs, fontWeight: '700', letterSpacing: 0.5, marginBottom: 6 },
+  reviewBanner: { color: COLORS.warning, fontSize: FONT_SIZE.xs, fontWeight: '700', letterSpacing: 0.5, marginBottom: 6 },
 });

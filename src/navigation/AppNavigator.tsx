@@ -311,7 +311,7 @@ export default function AppNavigator({
           background: COLORS.background,
           card: COLORS.background,
           text: COLORS.text,
-          border: 'rgba(127,168,201,0.22)',
+          border: THEME.borderSoft,
           notification: COLORS.accent,
         },
       }}

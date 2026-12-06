@@ -12,7 +12,7 @@ import { CASE_BRIDGE, lessonObjectives } from '../content/lessonFlow';
 import { lessonImage } from '../content/lessonImages';
 import { getDomainById } from '../data/curriculum/domains';
 import { useProgress } from '../state/ProgressContext';
-import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
+import { COLORS, FONT_SIZE, SPACING, sharedStyles, whiteAlpha } from '../theme';
 import Card from '../components/Card';
 import EmptyState from '../components/EmptyState';
 import ScreenShell from '../components/ScreenShell';
@@ -80,7 +80,7 @@ export default function LessonDetailScreen({ navigation, route }: LessonDetailSc
     return (
       <ScreenShell title="Lesson" showBack onBack={() => navigation?.goBack()}>
         <Card>
-          <Text style={styles.heading}>Lesson not downloaded yet</Text>
+          <Text style={styles.heading} accessibilityRole="header">Lesson not downloaded yet</Text>
           <Text style={styles.en}>
             This lesson could not be loaded. If you are offline, reconnect once — or download
             all lessons for offline use in Settings — then try again.
@@ -92,8 +92,7 @@ export default function LessonDetailScreen({ navigation, route }: LessonDetailSc
           <TouchableOpacity
             style={[sharedStyles.primaryButton, styles.retryButton]}
             onPress={() => setRetryNonce((n) => n + 1)}
-            accessibilityLabel="Retry loading this lesson"
-          >
+            accessibilityLabel="Retry loading this lesson" accessibilityRole="button">
             <Text style={sharedStyles.primaryButtonText}>Try again</Text>
           </TouchableOpacity>
         </Card>
@@ -114,10 +113,10 @@ export default function LessonDetailScreen({ navigation, route }: LessonDetailSc
         onBack={() => navigation?.goBack()}
       >
         <Card>
-          <Text style={styles.heading}>About this lesson</Text>
+          <Text style={styles.heading} accessibilityRole="header">About this lesson</Text>
           <Text style={styles.en}>{draft.summary}</Text>
         </Card>
-        <Text style={sharedStyles.sectionTitle}>Learning Objectives</Text>
+        <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Learning Objectives</Text>
         <Card>
           {draft.learningObjectives.map((objective) => (
             <Text key={objective} style={styles.keyPoint}>
@@ -125,7 +124,7 @@ export default function LessonDetailScreen({ navigation, route }: LessonDetailSc
             </Text>
           ))}
         </Card>
-        <Text style={sharedStyles.sectionTitle}>Domains & Competencies</Text>
+        <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Domains & Competencies</Text>
         <Card>
           <Text style={styles.en}>
             Primary domain: {primaryDomain ? `${primaryDomain.id} — ${primaryDomain.name}` : draft.domainIds[0]}
@@ -222,17 +221,17 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
         </View>
         <Hero style={{ marginTop: 14 }}>
           <Pill on label={`${lesson.durationMin} MIN · LEVEL ${lesson.level}`} />
-          <Text style={{ color: '#fff', fontSize: 24, fontWeight: '800', marginTop: 10 }}>{lesson.title}</Text>
+          <Text style={{ color: COLORS.white, fontSize: 24, fontWeight: '800', marginTop: 10 }}>{lesson.title}</Text>
           <Text style={{ color: UI.muted, fontSize: 13, marginTop: 6 }}>{lesson.unit && lesson.unit !== lesson.levelName ? `${lesson.levelName} · ${lesson.unit}` : lesson.levelName}</Text>
           {lesson.subtitleAr ? <Text style={{ color: UI.muted, fontSize: 13, marginTop: 8, textAlign: 'right' }}>{lesson.subtitleAr}</Text> : null}
           {objectives.length > 0 ? (
-            <View style={{ marginTop: 14, borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.18)', paddingTop: 10 }}>
+            <View style={{ marginTop: 14, borderTopWidth: 1, borderTopColor: COLORS.glassStrong, paddingTop: 10 }}>
               <Text style={{ color: UI.cyan, fontSize: 11, fontWeight: '800', letterSpacing: 0.4 }}>WHAT YOU WILL LEARN</Text>
               {objectives.map((objective, i) => (
                 <View key={i} style={{ flexDirection: 'row', gap: 8, marginTop: 6 }}>
                   <Text style={{ color: UI.cyan, fontSize: 13, lineHeight: 20 }}>{'•'}</Text>
                   <View style={{ flex: 1 }}>
-                    <Text style={{ color: '#fff', fontSize: 13.5, lineHeight: 20 }}>{objective.en}</Text>
+                    <Text style={{ color: COLORS.white, fontSize: 13.5, lineHeight: 20 }}>{objective.en}</Text>
                     {objective.ar ? <Text style={{ color: UI.muted, fontSize: 12.5, lineHeight: 19, textAlign: 'right' }}>{objective.ar}</Text> : null}
                   </View>
                 </View>
@@ -244,14 +243,14 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
           <View style={{ marginTop: 12 }}>
             {/* Full 16:9 frame, capped on wide screens so the whole scene stays visible. */}
             <View style={{ width: '100%', maxWidth: 900, alignSelf: 'center', aspectRatio: 16 / 9, borderRadius: 18, overflow: 'hidden' }}>
-              <Image source={photo.src} style={{ width: '100%', height: '100%' }} resizeMode="cover" accessibilityLabel={photo.alt} />
+              <Image source={photo.src} style={{ width: '100%', height: '100%' }} resizeMode="cover" accessibilityLabel={photo.alt} accessibilityRole="image" />
             </View>
             <Text style={{ color: UI.muted, fontSize: 11, marginTop: 4 }}>{photo.credit}</Text>
           </View>
         ) : null}
         <View style={{ flexDirection: 'row', gap: 6, marginTop: 14 }}>
           {blocks.map((block, i) => (
-            <Pressable key={i} onPress={() => setStep(i)} accessibilityRole="button" accessibilityLabel={block.kind === 'section' ? `Section ${block.index + 1}` : BLOCK_LABEL[block.kind]} style={{ flex: 1, height: 8, borderRadius: 4, backgroundColor: i <= step ? UI.cyan : 'rgba(255,255,255,0.14)' }} />
+            <Pressable key={i} onPress={() => setStep(i)} accessibilityRole="button" accessibilityLabel={block.kind === 'section' ? `Section ${block.index + 1}` : BLOCK_LABEL[block.kind]} style={{ flex: 1, height: 8, borderRadius: 4, backgroundColor: i <= step ? UI.cyan : whiteAlpha(0.14) }} />
           ))}
         </View>
         <Text style={{ color: UI.cyan, fontSize: 12, fontWeight: '800', marginTop: 16 }}>{heading}</Text>
@@ -310,7 +309,7 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
               ))}
             </Glass>
             <Glass style={{ marginTop: 12, gap: 6 }}>
-              <Text style={{ color: COLORS.danger, fontSize: 12, fontWeight: '800' }}>ESCALATE WHEN</Text>
+              <Text style={{ color: COLORS.dangerText, fontSize: 12, fontWeight: '800' }}>ESCALATE WHEN</Text>
               {cs.escalate.map((item, i) => (
                 <View key={i} style={{ marginTop: 4 }}>
                   <Text style={{ color: UI.text, fontSize: 15, lineHeight: 23 }}>{`• ${item.en}`}</Text>
@@ -347,7 +346,7 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
           <View style={{ marginTop: 6 }}>
             {sec.draft ? (
               <View style={{ flexDirection: 'row', marginTop: 6 }}>
-                <View style={{ backgroundColor: 'rgba(255,176,32,0.14)', borderColor: 'rgba(255,176,32,0.5)', borderWidth: 1, borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 }}>
+                <View style={{ backgroundColor: COLORS.warningDim, borderColor: COLORS.warningBorder, borderWidth: 1, borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 }}>
                   <Text style={{ color: COLORS.warning, fontSize: 11, fontWeight: '800' }}>DRAFT — needs clinician review</Text>
                 </View>
               </View>
@@ -394,7 +393,7 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
           accessibilityRole="button"
           accessibilityLabel={completed ? 'Mark lesson incomplete' : 'Mark lesson complete'}
           onPress={onToggle}
-          style={{ marginTop: 14, height: 52, borderRadius: 16, alignItems: 'center', justifyContent: 'center', backgroundColor: completed ? COLORS.success : 'rgba(255,255,255,0.08)', borderWidth: 1, borderColor: completed ? COLORS.success : UI.line }}
+          style={{ marginTop: 14, height: 52, borderRadius: 16, alignItems: 'center', justifyContent: 'center', backgroundColor: completed ? COLORS.success : whiteAlpha(0.08), borderWidth: 1, borderColor: completed ? COLORS.success : UI.line }}
         >
           <Text style={{ color: UI.text, fontSize: 15, fontWeight: '800' }}>{completed ? 'Completed — tap to undo' : 'Mark complete'}</Text>
         </Pressable>
@@ -404,7 +403,7 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
   );
 }
 
-const hb = { width: 42, height: 42, borderRadius: 14, backgroundColor: 'rgba(255,255,255,0.07)', borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' } as const;
+const hb = { width: 44, height: 44, borderRadius: 14, backgroundColor: COLORS.glass2, borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' } as const;
 
 const styles = StyleSheet.create({
   sectionCard: {

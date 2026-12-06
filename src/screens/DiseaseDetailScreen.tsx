@@ -101,7 +101,7 @@ export default function DiseaseDetailScreen({ navigation, route }: DiseaseDetail
 
       {extra ? (
         <>
-          <Text style={sharedStyles.sectionTitle}>Key Signs & Symptoms</Text>
+          <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Key Signs & Symptoms</Text>
           <Card>
             {extra.signs.map((sign) => (
               <Text key={sign} style={styles.bullet}>
@@ -110,7 +110,7 @@ export default function DiseaseDetailScreen({ navigation, route }: DiseaseDetail
             ))}
           </Card>
 
-          <Text style={sharedStyles.sectionTitle}>Nursing Management</Text>
+          <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Nursing Management</Text>
           <Card>
             {extra.management.map((step) => (
               <Text key={step} style={styles.bullet}>
@@ -119,7 +119,7 @@ export default function DiseaseDetailScreen({ navigation, route }: DiseaseDetail
             ))}
           </Card>
 
-          <Text style={sharedStyles.sectionTitle}>Exam Tip</Text>
+          <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Exam Tip</Text>
           <Card style={styles.tipCard}>
             <Text style={styles.bodyText}>{extra.examTip}</Text>
           </Card>

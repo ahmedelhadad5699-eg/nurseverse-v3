@@ -17,12 +17,12 @@ new free project and pointing the app at it.
 - Sign-in, progress sync, clinical-review records, certificates and the
   Owner Console already have client code. They work as soon as the SQL
   files below are applied to a project and the app points at it.
-- Community (forum/groups) and competitions are **local-only today**: the
-  app code saves posts, teams and scores on the device and says so on
-  screen. Applying `db/schema-v5.4-community-competitions.sql` creates the
-  server tables, but the app does not send anything to them yet — that
-  client wiring is a separate, already-planned step. Applying the SQL now
-  is still correct: it is the prerequisite, and nothing breaks.
+- Community (forum/groups) and competitions are **local-first today**:
+  posts, teams and scores save on the device, and the sync clients in
+  `src/community/remote.ts` / `src/competitions/remote.ts` are wired into
+  the UI. Applying `db/schema-v5.4-community-competitions.sql` creates the
+  server tables; after that, signed-in users sync to them. Until then the
+  app reports the backend as not switched on and keeps data on-device.
 
 ---
 
@@ -114,6 +114,7 @@ sure whether a file was already applied (Step 1 case), just run it again.
 | 14 | `db/schema-v5.2-certificates.sql` | Publicly checkable certificates. |
 | 15 | `db/schema-v5.3-owner-publish.sql` | **Owner role + publish gate** (approved → published, owner reject with reason). |
 | 16 | `db/schema-v5.4-community-competitions.sql` | **Community + competitions tables** (forum, groups, teams, results, leaderboard view). |
+| 17 | `db/schema-v5.5-account-deletion.sql` | **Account deletion RPC** (`delete_my_account()`, authenticated user only). |
 
 Do **not** run the `db/qa-*.sql` files as part of setup — they are
 read-only QA checks (and a cleanup) for verifying RLS afterwards, not
@@ -235,11 +236,13 @@ keep talking to the old project until they update.
 4. **Owner gate:** Sign in with your owner account → More → Owner Console
    opens (after your device PIN). Sign in with the test account → no
    Owner Console entry.
-5. **Community/competitions:** Until the client wiring step lands, the app
-   still says posts/scores stay on this device — that is correct and
-   honest, not a failure of this migration. After wiring, the check is:
-   post in the forum on one device, see it on another; play a competition
-   round, see the team in `competition_leaderboard`.
+5. **Community/competitions:** Sign in, post in the forum on one
+   device/browser, and see it on another; play a competition round and see
+   the team in `competition_leaderboard`. Before v5.4 is applied, the app
+   honestly says posts/scores stay on this device.
+6. **Account deletion:** With a disposable test account (never the owner
+   account first), use Settings → Delete account, type `DELETE`, and
+   confirm the server account is gone and the app returns to Welcome.
 
 If any step fails, note the exact error text and which step — do not
 re-run files at random (though re-running is harmless) and do not paste
@@ -293,7 +296,7 @@ the secret key anywhere while debugging.
    ولا في الكود.
 3. **شغّل ملفات الـ SQL** من فولدر `db/` في الـ SQL Editor، واحد واحد
    وبالترتيب اللي في الجدول فوق (من `schema.sql` لحد
-   `schema-v5.4-community-competitions.sql`)، وبعدين الصق كود المجموعات
+   `schema-v5.5-account-deletion.sql`)، وبعدين الصق كود المجموعات
    الستة في خطوة 3b. تشغيل أي ملف مرتين آمن.
 4. **ظبط روابط الرجوع** في Authentication → URL Configuration زي خطوة 3c
    بالظبط، عشان إيميلات التأكيد ما تروحش لصفحة 404.
@@ -308,10 +311,11 @@ the secret key anywhere while debugging.
 7. **اتأكد:** اعمل حساب تجريبي، خلّص درس وشوفه ظهر في جدول
    `lesson_progress`، وافتح كونسول المالك بحسابك إنت بس.
 
-**بصراحة:** المجتمع والمسابقات لسه بيشتغلوا على الجهاز بس — تشغيل ملف
-`v5.4` بيجهز الجداول على السيرفر، لكن التطبيق لسه ما بيبعتش ليها؛ دي
-خطوة توصيل منفصلة ومخططة. اللي بيشتغل فوراً بعد الخطوات دي: الحسابات،
-مزامنة التقدم، سجل المراجعات، الشهادات، وبوابة النشر للمالك.
+**بصراحة:** المجتمع والمسابقات بيشتغلوا على الجهاز أولاً، وكود المزامنة
+موصول في التطبيق؛ بعد تشغيل `v5.4` وتسجيل الدخول بيبدأ الإرسال للسيرفر.
+وبعد `v5.5` يشتغل حذف حساب السيرفر من الإعدادات. اللي بيشتغل بعد الخطوات
+دي: الحسابات، مزامنة التقدم والمجتمع والمسابقات، سجل المراجعات،
+الشهادات، بوابة النشر للمالك، وحذف الحساب.
 
 **البيانات:** اللي على جهاز كل متعلم بيتنقل لوحده بعد تسجيل الدخول في
 المشروع الجديد. الحسابات وكلمات السر والسجل اللي على السيرفر القديم ما

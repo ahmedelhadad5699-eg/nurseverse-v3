@@ -4,13 +4,14 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import { Screen, Glass, Hero, Ring, Pill, UI } from '../ui/kit2';
 import type { PlanTask, WeekDayPlan } from '../agents/planAgent';
 import type { StudyPlanScheduleProps } from './StudyPlanSchedule';
+import { COLORS, CATEGORY } from '../theme';
 
 /**
  * Study Plan, native v5 layout. Same live plan data as before (real tasks,
  * goals and progress; no clock times because the app stores none).
  */
-const CYAN = '#19E6F4';
-const HB = { width: 42, height: 42, borderRadius: 14, backgroundColor: 'rgba(255,255,255,0.07)', borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' } as const;
+const CYAN = COLORS.cyan;
+const HB = { width: 44, height: 44, borderRadius: 14, backgroundColor: COLORS.glass2, borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' } as const;
 const SEC = { color: UI.text, fontSize: 17, fontWeight: '800', marginTop: 20, marginBottom: 10 } as const;
 
 const statusInfo = (t: PlanTask) =>
@@ -45,21 +46,21 @@ export default function StudyPlanPhone(p: StudyPlanScheduleProps) {
 
         <Hero style={{ paddingVertical: 18 }}>
           <Text style={{ color: CYAN, fontSize: 12, fontWeight: '700' }}>Your personalized study plan</Text>
-          <Text style={{ color: '#fff', fontSize: 20, fontWeight: '800', marginTop: 4 }}>Plan. Learn. Practice. Succeed.</Text>
-          <Text style={{ color: '#CFE9FF', fontSize: 13, lineHeight: 19, marginTop: 6 }}>
+          <Text style={{ color: COLORS.white, fontSize: 20, fontWeight: '800', marginTop: 4 }}>Plan. Learn. Practice. Succeed.</Text>
+          <Text style={{ color: COLORS.textSoft, fontSize: 13, lineHeight: 19, marginTop: 6 }}>
             Your smart study plan keeps you on track with your goals, exams and clinical practice.
           </Text>
-          <View style={{ marginTop: 12, backgroundColor: 'rgba(255,255,255,0.12)', borderRadius: 14, padding: 12 }}>
+          <View style={{ marginTop: 12, backgroundColor: COLORS.glass3, borderRadius: 14, padding: 12 }}>
             <Text style={{ color: CYAN, fontSize: 14, fontWeight: '800' }}>{p.banner.title}</Text>
-            <Text style={{ color: '#EAF4FF', fontSize: 12.5, marginTop: 2 }}>{p.banner.sub}</Text>
+            <Text style={{ color: COLORS.text, fontSize: 12.5, marginTop: 2 }}>{p.banner.sub}</Text>
           </View>
         </Hero>
 
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10, marginTop: 12 }}>
-          <StatB icon="calendar" v={p.stats.studyDays} a="Study Days" b="This Week" tint="#00E5FF" />
-          <StatB icon="book" v={p.stats.lessons} a="Lessons" b="To Complete" tint="#8B5CF6" />
-          <StatB icon="document-text" v={p.stats.tests} a="Tests" b="This Month" tint="#FFB020" />
-          <StatB icon="flame" v={p.stats.streak} a="Day Streak" b="" tint="#FF7A18" />
+          <StatB icon="calendar" v={p.stats.studyDays} a="Study Days" b="This Week" tint={COLORS.cyan} />
+          <StatB icon="book" v={p.stats.lessons} a="Lessons" b="To Complete" tint={CATEGORY.violet} />
+          <StatB icon="document-text" v={p.stats.tests} a="Tests" b="This Month" tint={COLORS.warning} />
+          <StatB icon="flame" v={p.stats.streak} a="Day Streak" b="" tint={COLORS.streak} />
         </View>
 
         <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 20, marginBottom: 10 }}>
@@ -75,11 +76,11 @@ export default function StudyPlanPhone(p: StudyPlanScheduleProps) {
                 onPress={() => p.onSelectDate(day.date)}
                 accessibilityRole="button"
                 accessibilityLabel={`${day.weekday} ${day.monthShort} ${day.dayNum}`}
-                style={{ flex: 1, alignItems: 'center', paddingVertical: 8, borderRadius: 14, backgroundColor: sel ? CYAN : 'rgba(255,255,255,0.07)', borderWidth: 1, borderColor: sel ? CYAN : UI.line }}
+                style={{ flex: 1, alignItems: 'center', paddingVertical: 8, borderRadius: 14, backgroundColor: sel ? CYAN : COLORS.glass2, borderWidth: 1, borderColor: sel ? CYAN : UI.line }}
               >
-                <Text style={{ color: sel ? '#04222B' : UI.text, fontSize: 11, fontWeight: '800' }}>{day.weekday}</Text>
-                <Text style={{ color: sel ? '#04222B' : UI.muted, fontSize: 11, marginTop: 2 }}>{day.dayNum}</Text>
-                <View style={{ width: 7, height: 7, borderRadius: 4, marginTop: 6, backgroundColor: day.complete ? (sel ? '#04222B' : CYAN) : 'rgba(169,195,224,0.45)' }} />
+                <Text style={{ color: sel ? COLORS.onCyan : UI.text, fontSize: 11, fontWeight: '800' }}>{day.weekday}</Text>
+                <Text style={{ color: sel ? COLORS.onCyan : UI.muted, fontSize: 11, marginTop: 2 }}>{day.dayNum}</Text>
+                <View style={{ width: 7, height: 7, borderRadius: 4, marginTop: 6, backgroundColor: day.complete ? (sel ? COLORS.onCyan : CYAN) : COLORS.borderSoft }} />
               </Pressable>
             );
           })}

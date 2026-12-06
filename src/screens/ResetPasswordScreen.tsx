@@ -11,6 +11,7 @@ import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
 import { setNewPassword } from '../student/remote';
 import { CTA, Glass, Input, Logo, Screen, UI } from '../ui/kit2';
+import { COLORS } from '../theme';
 
 type ScreenProps = NativeStackScreenProps<RootStackParamList, 'ResetPassword'>;
 type Props = { navigation?: ScreenProps['navigation']; route?: ScreenProps['route'] };
@@ -66,7 +67,7 @@ export default function ResetPasswordScreen({ navigation, route }: Props) {
             </>
           ) : (
             <>
-              {error ? <Text style={{ color: '#FF8A8A', fontSize: 13, fontWeight: '700' }}>{error}</Text> : null}
+              {error ? <Text style={{ color: COLORS.dangerText, fontSize: 13, fontWeight: '700' }}>{error}</Text> : null}
               <Input
                 icon="lock-closed-outline"
                 value={password}

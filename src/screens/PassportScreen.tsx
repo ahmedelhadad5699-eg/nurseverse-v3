@@ -25,9 +25,9 @@ type Props = { navigation?: ScreenProps['navigation'] };
 
 const STATE_COLOR: Record<PassportBlock['state'], string> = {
   'not-started': COLORS.mutedDark,
-  developing: '#FFB020',
+  developing: COLORS.warning,
   competent: COLORS.cyan,
-  strong: '#34D399',
+  strong: COLORS.successBright,
 };
 
 const STATE_LABEL: Record<PassportBlock['state'], string> = {
@@ -69,10 +69,10 @@ export default function PassportScreen({ navigation }: Props) {
             {`Requirement: ${passport.requirement.minEvidence} results, ${passport.requirement.minSources} kinds of activity, ${passport.requirement.minScore}%, within ${passport.requirement.maxAgeDays} days.`}
           </Text>
           <View style={styles.chipRow}>
-            <Pressable onPress={() => void refresh()} style={styles.button}>
+            <Pressable onPress={() => void refresh()} style={styles.button} accessibilityRole="button">
               <Text style={styles.buttonText}>{'Refresh'}</Text>
             </Pressable>
-            <Pressable onPress={() => setShowSummary((value) => !value)} style={styles.button}>
+            <Pressable onPress={() => setShowSummary((value) => !value)} style={styles.button} accessibilityRole="button">
               <Text style={styles.buttonText}>{showSummary ? 'Hide text summary' : 'Text summary'}</Text>
             </Pressable>
           </View>
@@ -94,7 +94,7 @@ export default function PassportScreen({ navigation }: Props) {
         ) : (
           passport.blocks.map((block) => (
             <Glass key={block.competencyId} style={styles.card}>
-              <Pressable onPress={() => setOpen(open === block.competencyId ? null : block.competencyId)}>
+              <Pressable onPress={() => setOpen(open === block.competencyId ? null : block.competencyId)} accessibilityRole="button">
                 <Text style={styles.cardTitle}>{block.title}</Text>
                 <Text style={{ color: STATE_COLOR[block.state], fontSize: FONT_SIZE.xs, fontWeight: '700' }}>
                   {`${STATE_LABEL[block.state]} · ${block.score}% · confidence ${block.confidence}% · ${block.evidenceCount} result${block.evidenceCount === 1 ? '' : 's'} · trend ${block.trend}`}
@@ -125,7 +125,7 @@ export default function PassportScreen({ navigation }: Props) {
                     </Text>
                   ))}
                   <Text style={styles.note}>{`Next: ${block.nextAction}`}</Text>
-                  <Pressable onPress={() => navigation?.navigate('Curriculum')} style={styles.button}>
+                  <Pressable onPress={() => navigation?.navigate('Curriculum')} style={styles.button} accessibilityRole="button">
                     <Text style={styles.buttonText}>{'Open the adaptive plan'}</Text>
                   </Pressable>
                 </View>
@@ -149,7 +149,7 @@ const styles = StyleSheet.create({
   cardTitle: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700' },
   cardSub: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 19 },
   note: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, lineHeight: 16 },
-  warn: { color: '#FFB020', fontSize: FONT_SIZE.xs, fontWeight: '700', lineHeight: 16 },
+  warn: { color: COLORS.warning, fontSize: FONT_SIZE.xs, fontWeight: '700', lineHeight: 16 },
   label: { color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '700' },
   block: { gap: 4, paddingTop: 6 },
   chipRow: { flexDirection: 'row', gap: 8, flexWrap: 'wrap' },

@@ -137,12 +137,13 @@ function GatedNavigator() {
           source={require('./assets/brand/logo.png')}
           style={{ width: 200, height: 150 }}
           resizeMode="contain"
-          accessibilityLabel="NurseVerse V3"
-        />
-        <Text style={styles.bootTitle}>That link did not work</Text>
+          accessibilityLabel="NurseVerse V3" accessibilityRole="image" />
+        <Text style={styles.bootTitle} accessibilityRole="header" accessibilityLiveRegion="assertive">That link did not work</Text>
         <Text style={styles.bootBody}>{BOOT_AUTH_ERROR.message}</Text>
         <Text
           style={styles.bootAction}
+          accessibilityRole="button"
+          accessibilityLabel="Go to sign in"
           onPress={() => {
             if (typeof window !== 'undefined' && window.location) {
               window.location.hash = hashWithoutAuth(BOOT_HASH);
@@ -165,9 +166,8 @@ function GatedNavigator() {
           source={require('./assets/brand/logo.png')}
           style={{ width: 220, height: 165 }}
           resizeMode="contain"
-          accessibilityLabel="NurseVerse V3"
-        />
-        <Text style={styles.loadingSub}>Loading…</Text>
+          accessibilityLabel="NurseVerse V3" accessibilityRole="image" />
+        <Text style={styles.loadingSub} accessibilityLiveRegion="polite" accessibilityLabel="Loading NurseVerse">Loading…</Text>
       </View>
     );
   }

@@ -106,8 +106,7 @@ export function LibraryBrowse({ navigation, initialQuery = '', initialKind = 'Al
           onPress={() => {
             setKind('All');
             setQuery('');
-          }}
-        >
+          }} accessibilityRole="button">
           <Text style={sharedStyles.primaryButtonText}>Browse Resources</Text>
         </TouchableOpacity>
       </Card>

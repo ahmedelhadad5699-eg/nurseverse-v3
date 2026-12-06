@@ -34,6 +34,9 @@ export default function QuizOption({
       onPress={onPress}
       disabled={disabled}
       activeOpacity={0.85}
+      accessibilityRole="radio"
+      accessibilityLabel={`Option ${letter}: ${text}${state === 'correct' ? ', correct' : state === 'incorrect' ? ', incorrect' : ''}`}
+      accessibilityState={{ selected: state === 'selected' || state === 'correct' || state === 'incorrect', disabled: !!disabled }}
     >
       <View style={[styles.letterBadge, { borderColor: style.border }]}>
         <Text style={[styles.letter, { color: style.text }]}>{letter}</Text>
@@ -49,6 +52,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     borderWidth: 1,
     borderRadius: RADIUS.md,
+    minHeight: 56,
     padding: SPACING.md,
     marginBottom: SPACING.sm,
   },

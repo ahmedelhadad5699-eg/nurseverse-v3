@@ -330,7 +330,7 @@ export default function CompetitionPanel() {
       {notice ? (
         <Card style={styles.noticeCard}>
           <Text style={styles.body}>{notice}</Text>
-          <TouchableOpacity onPress={() => setNotice('')} accessibilityLabel="Dismiss notice">
+          <TouchableOpacity onPress={() => setNotice('')} accessibilityLabel="Dismiss notice" accessibilityRole="button" style={{ minHeight: 44, minWidth: 44, alignItems: 'center', justifyContent: 'center' }}>
             <Text style={styles.linkText}>Dismiss</Text>
           </TouchableOpacity>
         </Card>
@@ -360,8 +360,7 @@ export default function CompetitionPanel() {
                   <TouchableOpacity
                     style={styles.smallButton}
                     onPress={() => persist({ ...stateRef.current, activeTeamCode: team.code })}
-                    accessibilityLabel={`Make ${team.name} the active team`}
-                  >
+                    accessibilityLabel={`Make ${team.name} the active team`} accessibilityRole="button">
                     <Text style={styles.smallButtonText}>Use team</Text>
                   </TouchableOpacity>
                 )}
@@ -385,8 +384,7 @@ export default function CompetitionPanel() {
               onChangeText={(text) => setJoinCode(text.toUpperCase())}
               placeholder="NV-XXXXXX"
               placeholderTextColor={COLORS.mutedDark}
-              autoCapitalize="characters"
-            />
+              autoCapitalize="characters" accessibilityLabel="NV-XXXXXX" />
             <Text style={styles.hint}>
               Ask your team captain for the code, team name and university exactly as created.
               {joinCode.trim() ? ` Code: ${normalizeTeamCode(joinCode)}` : ''}
@@ -400,8 +398,7 @@ export default function CompetitionPanel() {
           onChangeText={setTeamName}
           placeholder="e.g. Cairo Nursing Stars"
           placeholderTextColor={COLORS.mutedDark}
-          maxLength={60}
-        />
+          maxLength={60} accessibilityLabel="e.g. Cairo Nursing Stars" />
         <Text style={styles.label}>University / college</Text>
         <TextInput
           style={sharedStyles.input}
@@ -409,8 +406,7 @@ export default function CompetitionPanel() {
           onChangeText={setUniversity}
           placeholder="Your university"
           placeholderTextColor={COLORS.mutedDark}
-          maxLength={80}
-        />
+          maxLength={80} accessibilityLabel="Your university" />
         <Text style={styles.label}>Your name</Text>
         <TextInput
           style={sharedStyles.input}
@@ -418,13 +414,11 @@ export default function CompetitionPanel() {
           onChangeText={setMemberName}
           placeholder="Your display name"
           placeholderTextColor={COLORS.mutedDark}
-          maxLength={60}
-        />
-        {formError ? <Text style={styles.errorText}>{formError}</Text> : null}
+          maxLength={60} accessibilityLabel="Your display name" />
+        {formError ? <Text style={styles.errorText} accessibilityLiveRegion="assertive">{formError}</Text> : null}
         <TouchableOpacity
           style={[sharedStyles.primaryButton, styles.formButton]}
-          onPress={mode === 'create' ? handleCreate : handleJoin}
-        >
+          onPress={mode === 'create' ? handleCreate : handleJoin} accessibilityRole="button">
           <Text style={sharedStyles.primaryButtonText}>
             {mode === 'create' ? 'Create team' : 'Join team'}
           </Text>
@@ -451,15 +445,14 @@ export default function CompetitionPanel() {
                 key={option}
                 style={[styles.optionButton, selected ? styles.optionSelected : null]}
                 onPress={() => answerCurrent(i)}
-                accessibilityLabel={`Option ${i + 1}: ${option}`}
-              >
+                accessibilityLabel={`Option ${i + 1}: ${option}`} accessibilityRole="button">
                 <Text style={selected ? styles.optionTextSelected : styles.optionText}>
                   {String.fromCharCode(65 + i)}. {option}
                 </Text>
               </TouchableOpacity>
             );
           })}
-          <TouchableOpacity style={[sharedStyles.primaryButton, styles.formButton]} onPress={nextQuestion}>
+          <TouchableOpacity style={[sharedStyles.primaryButton, styles.formButton]} onPress={nextQuestion} accessibilityRole="button">
             <Text style={sharedStyles.primaryButtonText}>
               {round.index + 1 >= round.questions.length ? 'Finish round' : 'Next question'}
             </Text>
@@ -467,14 +460,13 @@ export default function CompetitionPanel() {
           <TouchableOpacity
             style={styles.abandonButton}
             onPress={() => setRound(null)}
-            accessibilityLabel="Abandon round without scoring"
-          >
+            accessibilityLabel="Abandon round without scoring" accessibilityRole="button">
             <Text style={styles.abandonText}>Abandon round (no score recorded)</Text>
           </TouchableOpacity>
         </Card>
       ) : lastResult ? (
         <Card style={styles.roundCard}>
-          <Text style={styles.resultTitle}>
+          <Text style={styles.resultTitle} accessibilityLiveRegion="polite">
             {lastResult.teamName}: {lastResult.correct}/{lastResult.total} correct ·{' '}
             {lastResult.pct}% · {lastResult.points} points
           </Text>
@@ -495,7 +487,7 @@ export default function CompetitionPanel() {
               </View>
             ))}
           {activeTeam ? (
-            <TouchableOpacity style={[sharedStyles.primaryButton, styles.formButton]} onPress={startRound}>
+            <TouchableOpacity style={[sharedStyles.primaryButton, styles.formButton]} onPress={startRound} accessibilityRole="button">
               <Text style={sharedStyles.primaryButtonText}>Play another round</Text>
             </TouchableOpacity>
           ) : null}
@@ -507,7 +499,7 @@ export default function CompetitionPanel() {
             100 points per correct answer plus a speed bonus. Unanswered questions count as wrong
             when time runs out.
           </Text>
-          <TouchableOpacity style={[sharedStyles.primaryButton, styles.formButton]} onPress={startRound}>
+          <TouchableOpacity style={[sharedStyles.primaryButton, styles.formButton]} onPress={startRound} accessibilityRole="button">
             <Text style={sharedStyles.primaryButtonText}>
               Start round for {activeTeam.name}
             </Text>
@@ -645,6 +637,8 @@ const styles = StyleSheet.create({
     overflow: 'hidden',
   },
   smallButton: {
+    minHeight: 44,
+    justifyContent: 'center',
     borderWidth: 1,
     borderColor: COLORS.border,
     borderRadius: RADIUS.pill,
@@ -681,7 +675,7 @@ const styles = StyleSheet.create({
     marginTop: 4,
   },
   errorText: {
-    color: COLORS.danger,
+    color: COLORS.dangerText,
     fontSize: FONT_SIZE.sm,
     marginTop: SPACING.sm,
   },
@@ -709,7 +703,7 @@ const styles = StyleSheet.create({
     fontWeight: '800',
   },
   clockLow: {
-    color: COLORS.danger,
+    color: COLORS.dangerText,
     fontSize: FONT_SIZE.lg,
     fontWeight: '800',
   },
@@ -750,6 +744,8 @@ const styles = StyleSheet.create({
     lineHeight: 20,
   },
   abandonButton: {
+    minHeight: 44,
+    justifyContent: 'center',
     alignItems: 'center',
     paddingVertical: SPACING.sm,
     marginTop: SPACING.sm,

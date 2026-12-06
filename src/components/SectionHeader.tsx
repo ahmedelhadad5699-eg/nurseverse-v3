@@ -11,9 +11,9 @@ interface SectionHeaderProps {
 export default function SectionHeader({ title, actionLabel, onAction }: SectionHeaderProps) {
   return (
     <View style={styles.row}>
-      <Text style={styles.title}>{title}</Text>
+      <Text style={styles.title} accessibilityRole="header">{title}</Text>
       {actionLabel && onAction ? (
-        <TouchableOpacity onPress={onAction}>
+        <TouchableOpacity onPress={onAction} accessibilityRole="button" accessibilityLabel={actionLabel} style={styles.actionButton}>
           <Text style={styles.action}>{actionLabel} ›</Text>
         </TouchableOpacity>
       ) : null}
@@ -33,6 +33,13 @@ const styles = StyleSheet.create({
     color: COLORS.text,
     fontSize: FONT_SIZE.lg,
     fontWeight: '700',
+  },
+  actionButton: {
+    minHeight: 44,
+    minWidth: 44,
+    alignItems: 'flex-end',
+    justifyContent: 'center',
+    paddingLeft: SPACING.md,
   },
   action: {
     color: COLORS.cyan,

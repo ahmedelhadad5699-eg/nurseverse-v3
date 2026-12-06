@@ -33,9 +33,9 @@ type Props = { navigation?: ScreenProps['navigation'] };
 
 const STATE_COLOR: Record<string, string> = {
   stable: COLORS.muted,
-  improving: '#34D399',
-  deteriorating: '#FFB020',
-  critical: '#F87171',
+  improving: COLORS.successBright,
+  deteriorating: COLORS.warning,
+  critical: COLORS.dangerText,
   admitted: COLORS.cyan,
   discharged: COLORS.mutedDark,
 };
@@ -101,10 +101,10 @@ export default function WardV2Screen({ navigation }: Props) {
               {`Ward evidence written for ${report.evidence.length} competencies at ${report.overall}%.`}
             </Text>
             <View style={styles.chipRow}>
-              <Pressable onPress={() => { setRun(startWard(WARD_V2)); setReport(null); }} style={styles.button}>
+              <Pressable onPress={() => { setRun(startWard(WARD_V2)); setReport(null); }} style={styles.button} accessibilityRole="button">
                 <Text style={styles.buttonText}>{'Run the shift again'}</Text>
               </Pressable>
-              <Pressable onPress={() => navigation?.navigate('ClinicalCoach')} style={styles.button}>
+              <Pressable onPress={() => navigation?.navigate('ClinicalCoach')} style={styles.button} accessibilityRole="button">
                 <Text style={styles.buttonText}>{'Open the coach'}</Text>
               </Pressable>
             </View>
@@ -124,10 +124,10 @@ export default function WardV2Screen({ navigation }: Props) {
             {'DRAFT ward — teaching exercise only. Not a protocol for real care.'}
           </Text>
           <View style={styles.chipRow}>
-            <Pressable onPress={() => setRun((current) => tick(current, WARD_V2, 10))} style={styles.button}>
+            <Pressable onPress={() => setRun((current) => tick(current, WARD_V2, 10))} style={styles.button} accessibilityRole="button">
               <Text style={styles.buttonText}>{'Let 10 minutes pass'}</Text>
             </Pressable>
-            <Pressable onPress={() => void finish()} style={styles.button}>
+            <Pressable onPress={() => void finish()} style={styles.button} accessibilityRole="button">
               <Text style={styles.buttonText}>{'End the shift'}</Text>
             </Pressable>
           </View>
@@ -149,12 +149,12 @@ export default function WardV2Screen({ navigation }: Props) {
               <Text style={styles.cardTitle}>{event.title}</Text>
               <Text style={styles.note}>{`${event.detail} · urgency ${event.urgency} · window ${event.windowMin} min`}</Text>
               {event.choices.map((choice) => (
-                <Pressable key={choice.id} onPress={() => act(event.id, choice.id)} style={styles.step}>
+                <Pressable key={choice.id} onPress={() => act(event.id, choice.id)} style={styles.step} accessibilityRole="button">
                   <Text style={styles.stepLabel}>{`${choice.label} (${choice.minutes} min)`}</Text>
                 </Pressable>
               ))}
               <View style={styles.chipRow}>
-                <Pressable onPress={() => setRun((current) => delegate(current, WARD_V2, event.id))} style={styles.button}>
+                <Pressable onPress={() => setRun((current) => delegate(current, WARD_V2, event.id))} style={styles.button} accessibilityRole="button">
                   <Text style={styles.buttonText}>{'Delegate to a colleague'}</Text>
                 </Pressable>
               </View>
@@ -165,7 +165,7 @@ export default function WardV2Screen({ navigation }: Props) {
         <Glass style={styles.card}>
           <Text style={styles.cardTitle}>{'The board'}</Text>
           {Object.values(run.beds).map((bed) => (
-            <Pressable key={bed.id} onPress={() => setOpenBed(openBed === bed.id ? null : bed.id)} style={styles.row}>
+            <Pressable key={bed.id} onPress={() => setOpenBed(openBed === bed.id ? null : bed.id)} style={styles.row} accessibilityRole="button">
               <Text style={styles.rowTitle}>{`${bed.bed} · ${bed.label}`}</Text>
               <Text style={{ color: STATE_COLOR[bed.state] ?? COLORS.muted, fontSize: FONT_SIZE.xs, fontWeight: '700' }}>
                 {`${bed.state} · ${bed.seen ? 'seen' : 'not seen'} · ${bed.documented ? 'documented' : 'not documented'}`}
@@ -180,7 +180,7 @@ export default function WardV2Screen({ navigation }: Props) {
                     <Text key={risk} style={styles.warn}>{`Risk: ${risk}`}</Text>
                   ))}
                   <View style={styles.chipRow}>
-                    <Pressable onPress={() => setRun((current) => documentBed(current, WARD_V2, bed.id))} style={styles.button}>
+                    <Pressable onPress={() => setRun((current) => documentBed(current, WARD_V2, bed.id))} style={styles.button} accessibilityRole="button">
                       <Text style={styles.buttonText}>{'Document this bed (2 min)'}</Text>
                     </Pressable>
                   </View>
@@ -216,7 +216,7 @@ const styles = StyleSheet.create({
   card: { padding: SPACING.lg, gap: 8 },
   cardTitle: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700' },
   note: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, lineHeight: 16 },
-  warn: { color: '#FFB020', fontSize: FONT_SIZE.xs, fontWeight: '700', lineHeight: 16 },
+  warn: { color: COLORS.warning, fontSize: FONT_SIZE.xs, fontWeight: '700', lineHeight: 16 },
   row: { gap: 3, paddingVertical: 6 },
   rowTitle: { color: COLORS.text, fontSize: FONT_SIZE.sm, fontWeight: '700' },
   chipRow: { flexDirection: 'row', gap: 8, flexWrap: 'wrap', alignItems: 'center' },
@@ -224,7 +224,7 @@ const styles = StyleSheet.create({
     paddingVertical: 10,
     paddingHorizontal: SPACING.sm,
     borderRadius: RADIUS.md,
-    backgroundColor: 'rgba(255,255,255,0.04)',
+    backgroundColor: COLORS.glass1,
   },
   stepLabel: { color: COLORS.text, fontSize: FONT_SIZE.sm },
   button: {

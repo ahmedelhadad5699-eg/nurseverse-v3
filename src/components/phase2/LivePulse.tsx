@@ -179,8 +179,7 @@ export function DailyMissions({
                     color: done ? COLORS.success : COLORS.cyan,
                     fontSize: FONT_SIZE.xs,
                     fontWeight: '800',
-                  }}
-                >
+                  }} accessibilityLiveRegion="polite">
                   {mission.progressLabel}
                 </Text>
               </View>
@@ -460,7 +459,7 @@ export function SwipeChallenge({
           >
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: SPACING.xs }}>
               <Ionicons name="close" size={18} color={COLORS.danger} />
-              <Text style={[sharedStyles.outlineButtonText, { color: COLORS.danger }]}>
+              <Text style={[sharedStyles.outlineButtonText, { color: COLORS.dangerText }]}>
                 Wrong answer
               </Text>
             </View>
@@ -491,11 +490,10 @@ export function SwipeChallenge({
           >
             <Text
               style={{
-                color: answer.wasRight ? COLORS.success : COLORS.danger,
+                color: answer.wasRight ? COLORS.success : COLORS.dangerText,
                 fontSize: FONT_SIZE.md,
                 fontWeight: '800',
-              }}
-            >
+              }} accessibilityLiveRegion="polite">
               {answer.wasRight ? 'Correct call' : 'Not quite'}
             </Text>
             <Text style={{ color: COLORS.text, fontSize: FONT_SIZE.sm, lineHeight: 20, marginTop: SPACING.xs }}>

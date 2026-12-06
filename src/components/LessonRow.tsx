@@ -23,18 +23,18 @@ export default function LessonRow({ title, subtitle, progress, status, onPress }
   const pct = Math.round(progress * 100);
   const statusColor = status ? STATUS_COLORS[status] ?? COLORS.muted : COLORS.muted;
   return (
-    <Card onPress={onPress} style={styles.card}>
+    <Card onPress={onPress} style={styles.card} accessibilityLabel={`${title}${subtitle ? `, ${subtitle}` : ''}, ${pct}% complete${status ? `, ${status}` : ''}`}>
       <View style={styles.topRow}>
         <View style={styles.textWrap}>
-          <Text style={styles.title}>{title}</Text>
+          <Text style={styles.title} accessibilityRole="header">{title}</Text>
           {subtitle ? <Text style={styles.subtitle}>{subtitle}</Text> : null}
         </View>
         <Text style={styles.pct}>{pct}%</Text>
       </View>
-      <View style={styles.barTrack}>
+      <View style={styles.barTrack} accessible accessibilityRole="progressbar" accessibilityLabel={`${title} progress`} accessibilityValue={{ min: 0, max: 100, now: pct, text: `${pct}%` }}>
         <View style={[styles.barFill, { width: `${pct}%` }]} />
       </View>
-      {status ? <Text style={[styles.status, { color: statusColor }]}>{status}</Text> : null}
+      {status ? <Text style={[styles.status, { color: statusColor }]} accessibilityLiveRegion="polite">{status}</Text> : null}
     </Card>
   );
 }

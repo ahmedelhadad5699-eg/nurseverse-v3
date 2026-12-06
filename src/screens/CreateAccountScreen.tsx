@@ -15,6 +15,7 @@ import { resendConfirmation, saveStudentProfile, signUpStudent } from '../studen
 import { FACEBOOK_LIVE, isBackendConfigured, SOCIAL_PROVIDERS_LIVE } from '../backend/config';
 import { socialSignIn, type SocialProvider } from '../backend/socialAuth';
 import { saveStudentSession } from '../student/account';
+import { COLORS, BRAND, cyanAlpha, whiteAlpha } from '../theme';
 
 interface CreateAccountScreenProps {
   navigation?: AuthNavigation;
@@ -62,7 +63,7 @@ function Stepper({ active }: { active: number }) {
     <View style={{ gap: 8 }}>
       <View style={{ flexDirection: 'row', gap: 6 }}>
         {STEP_LABELS.map((_, i) => (
-          <View key={i} style={{ flex: 1, height: 6, borderRadius: 3, backgroundColor: i <= active ? UI.cyan : 'rgba(255,255,255,0.12)' }} />
+          <View key={i} style={{ flex: 1, height: 6, borderRadius: 3, backgroundColor: i <= active ? UI.cyan : COLORS.glass3 }} />
         ))}
       </View>
       <View style={{ flexDirection: 'row' }}>
@@ -89,8 +90,8 @@ function Dropdown({ options, onPick }: { options: string[]; onPick: (v: string) 
   return (
     <View
       style={{
-        backgroundColor: '#071B33',
-        borderColor: 'rgba(0,229,255,0.5)',
+        backgroundColor: COLORS.surface,
+        borderColor: cyanAlpha(0.5),
         borderWidth: 1,
         borderRadius: 16,
         marginTop: 6,
@@ -98,7 +99,7 @@ function Dropdown({ options, onPick }: { options: string[]; onPick: (v: string) 
       }}
     >
       {options.map((o) => (
-        <Pressable key={o} onPress={() => onPick(o)} style={({ pressed }) => [{ paddingVertical: 12, paddingHorizontal: 16 }, pressed && { backgroundColor: 'rgba(0,229,255,0.10)' }]}>
+        <Pressable key={o} onPress={() => onPick(o)} style={({ pressed }) => [{ paddingVertical: 12, paddingHorizontal: 16 }, pressed && { backgroundColor: cyanAlpha(0.10) }]} accessibilityRole="button">
           <Text style={{ color: UI.text, fontSize: 14 }}>{o}</Text>
         </Pressable>
       ))}
@@ -108,7 +109,7 @@ function Dropdown({ options, onPick }: { options: string[]; onPick: (v: string) 
 
 function SelectRow({ label, value, placeholder, open, onToggle }: { label: string; value: string; placeholder: string; open: boolean; onToggle: () => void }) {
   return (
-    <Pressable onPress={onToggle} style={{ flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 54, borderRadius: 16, borderWidth: 1, borderColor: open ? 'rgba(0,229,255,0.5)' : UI.line, backgroundColor: 'rgba(255,255,255,0.05)', paddingHorizontal: 14 }}>
+    <Pressable onPress={onToggle} style={{ flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 54, borderRadius: 16, borderWidth: 1, borderColor: open ? cyanAlpha(0.5) : UI.line, backgroundColor: whiteAlpha(0.05), paddingHorizontal: 14 }} accessibilityRole="button">
       <View style={{ flex: 1 }}>
         <Text style={{ color: UI.text, fontSize: 14, fontWeight: '700' }}>{label}</Text>
         <Text style={{ color: value ? UI.text : UI.muted, fontSize: 12.5, marginTop: 2 }}>{value || placeholder}</Text>
@@ -270,7 +271,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
   }, [step]);
 
   const eye = (
-    <Pressable onPress={() => setShowPin((p) => !p)} accessibilityLabel={showPin ? 'Hide password' : 'Show password'}>
+    <Pressable onPress={() => setShowPin((p) => !p)} accessibilityLabel={showPin ? 'Hide password' : 'Show password'} accessibilityRole="button" style={{ width: 44, height: 44, alignItems: 'center', justifyContent: 'center' }}>
       <Ionicons name={showPin ? 'eye-outline' : 'eye-off-outline'} size={20} color={UI.muted} />
     </Pressable>
   );
@@ -316,7 +317,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
   // ---------- Step 1: personal ----------
   const step1 = (
     <>
-      <Text style={{ color: UI.text, fontSize: 26, fontWeight: '800' }}>
+      <Text accessibilityRole="header" style={{ color: UI.text, fontSize: 26, fontWeight: '800' }}>
         Create Your <Text style={{ color: UI.cyan }}>Account</Text>
       </Text>
       {errors.length > 0 ? (
@@ -332,14 +333,14 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
       <Input icon="lock-closed-outline" value={confirmPin} onChangeText={(v) => { setConfirmPin(v); setErrors([]); }} placeholder="Confirm Password" secure={!showPin} right={eye} onSubmitEditing={goNextFromStep1} />
       <CTA label="Create Account" trailing="arrow-forward" onPress={goNextFromStep1} />
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-        <View style={{ flex: 1, height: 1, backgroundColor: 'rgba(120,170,220,0.4)' }} />
+        <View style={{ flex: 1, height: 1, backgroundColor: COLORS.borderSoft }} />
         <Text style={{ color: UI.muted, fontSize: 13 }}>OR</Text>
-        <View style={{ flex: 1, height: 1, backgroundColor: 'rgba(120,170,220,0.4)' }} />
+        <View style={{ flex: 1, height: 1, backgroundColor: COLORS.borderSoft }} />
       </View>
       {(
         [
-          { label: 'Sign up with Google', icon: 'logo-google' as const, color: '#EA4335', soon: false },
-          { label: 'Sign up with Facebook', icon: 'logo-facebook' as const, color: '#1877F2', soon: true },
+          { label: 'Sign up with Google', icon: 'logo-google' as const, color: BRAND.google, soon: false },
+          { label: 'Sign up with Facebook', icon: 'logo-facebook' as const, color: BRAND.facebook, soon: true },
         ]
       ).map((row) => (
         <Pressable
@@ -347,7 +348,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
           onPress={() => void handleSocial(row.label.includes('Google') ? 'google' : 'facebook')}
           accessibilityRole="button"
           accessibilityLabel={row.soon ? `${row.label} — coming soon, not available yet` : row.label}
-          style={{ flexDirection: 'row', alignItems: 'center', gap: 12, height: 52, borderRadius: 16, borderWidth: 1, borderColor: UI.line, backgroundColor: 'rgba(255,255,255,0.05)', paddingHorizontal: 14 }}
+          style={{ flexDirection: 'row', alignItems: 'center', gap: 12, height: 52, borderRadius: 16, borderWidth: 1, borderColor: UI.line, backgroundColor: whiteAlpha(0.05), paddingHorizontal: 14 }}
         >
           <Ionicons name={row.icon} size={22} color={row.color} />
           <Text style={{ flex: 1, color: UI.text, fontSize: 14.5 }}>{row.label}</Text>
@@ -359,7 +360,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
       {notice ? <Text style={{ color: UI.warn, fontSize: 12.5, fontWeight: '600', textAlign: 'center' }}>{notice}</Text> : null}
       <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center' }}>
         <Text style={{ color: UI.muted, fontSize: 13.5 }}>Already have an account? </Text>
-        <Pressable onPress={() => navigation?.navigate('SignIn')}>
+        <Pressable onPress={() => navigation?.navigate('SignIn')} accessibilityRole="button">
           <Text style={{ color: UI.cyan, fontSize: 13.5, fontWeight: '700' }}> Sign In →</Text>
         </Pressable>
       </View>
@@ -369,7 +370,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
   // ---------- Step 2: academic ----------
   const step2 = (
     <>
-      <Text style={{ color: UI.text, fontSize: 26, fontWeight: '800' }}>
+      <Text accessibilityRole="header" style={{ color: UI.text, fontSize: 26, fontWeight: '800' }}>
         Academic <Text style={{ color: UI.cyan }}>Information</Text>
       </Text>
       <Text style={{ color: UI.muted, fontSize: 13.5, lineHeight: 19 }}>
@@ -378,15 +379,14 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
       </Text>
       <View style={{ gap: 4 }}>
         <Text style={{ color: UI.text, fontSize: 13, fontWeight: '700' }}>University / College</Text>
-        <View style={{ height: 54, borderRadius: 16, borderWidth: 1, borderColor: UI.line, backgroundColor: 'rgba(255,255,255,0.05)', justifyContent: 'center', paddingHorizontal: 14 }}>
+        <View style={{ height: 54, borderRadius: 16, borderWidth: 1, borderColor: UI.line, backgroundColor: whiteAlpha(0.05), justifyContent: 'center', paddingHorizontal: 14 }}>
           <TextInput
             style={{ color: UI.text, fontSize: 14, paddingVertical: 0, outlineStyle: 'none' } as never}
             value={institution}
             onChangeText={setInstitution}
             placeholder="Select your university or college"
             placeholderTextColor={UI.muted}
-            autoCapitalize="words"
-          />
+            autoCapitalize="words" accessibilityLabel="Select your university or college" />
         </View>
       </View>
       <SelectRow label="Academic Level" value={level} placeholder="Select your academic level" open={open === 'level'} onToggle={() => setOpen(open === 'level' ? null : 'level')} />
@@ -400,11 +400,11 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
         <Ionicons name="cloud-upload-outline" size={24} color={UI.cyan} />
         <View style={{ flex: 1 }}>
           <Text style={{ color: UI.text, fontSize: 13.5, fontWeight: '700' }}>Upload Academic Document (Optional)</Text>
-          <Text style={{ color: notice ? UI.warn : UI.muted, fontSize: 11.5, marginTop: 2 }}>
+          <Text style={{ color: notice ? UI.warn : UI.muted, fontSize: 11.5, marginTop: 2 }} accessibilityLiveRegion="polite">
             {notice ?? 'Upload your student ID or enrollment document (PDF / JPG / PNG)'}
           </Text>
         </View>
-        <Pressable onPress={() => unavailable('File upload')} accessibilityRole="button" accessibilityLabel="Upload" style={{ paddingHorizontal: 14, height: 36, borderRadius: 12, borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' }}>
+        <Pressable onPress={() => unavailable('File upload')} accessibilityRole="button" accessibilityLabel="Upload" style={{ paddingHorizontal: 14, minHeight: 44, borderRadius: 12, borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' }}>
           <Text style={{ color: UI.text, fontSize: 13, fontWeight: '700' }}>Upload</Text>
         </Pressable>
       </Glass>
@@ -415,7 +415,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
   // ---------- Step 3: role ----------
   const step3 = (
     <>
-      <Text style={{ color: UI.text, fontSize: 26, fontWeight: '800' }}>
+      <Text accessibilityRole="header" style={{ color: UI.text, fontSize: 26, fontWeight: '800' }}>
         Choose Your <Text style={{ color: UI.cyan }}>Role</Text>
       </Text>
       <Text style={{ color: UI.muted, fontSize: 13.5, lineHeight: 19 }}>
@@ -455,7 +455,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
   const roleDesc = role ? ROLES.find((r) => r.id === role)?.description ?? '' : '';
   const step4 = (
     <>
-      <Text style={{ color: UI.text, fontSize: 26, fontWeight: '800' }}>
+      <Text accessibilityRole="header" style={{ color: UI.text, fontSize: 26, fontWeight: '800' }}>
         Final Review & <Text style={{ color: UI.cyan }}>Create Account</Text>
       </Text>
       <Text style={{ color: UI.muted, fontSize: 13.5, lineHeight: 19 }}>
@@ -465,7 +465,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
       <Glass style={{ gap: 4, padding: 14 }}>
         <Text style={{ color: UI.text, fontSize: 15, fontWeight: '700', marginBottom: 4 }}>Review Your Information</Text>
         {reviewRows.map((row) => (
-          <View key={row.key} style={{ flexDirection: 'row', alignItems: 'center', gap: 8, paddingVertical: 7, borderBottomWidth: 1, borderBottomColor: 'rgba(160,200,235,0.10)' }}>
+          <View key={row.key} style={{ flexDirection: 'row', alignItems: 'center', gap: 8, paddingVertical: 7, borderBottomWidth: 1, borderBottomColor: COLORS.borderGlass }}>
             <View style={{ flex: 1 }}>
               <Text style={{ color: UI.muted, fontSize: 11.5, fontWeight: '700' }}>{row.label}</Text>
               {editing === row.key ? (
@@ -475,13 +475,12 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
                   onChangeText={row.set}
                   placeholder={row.label}
                   placeholderTextColor={UI.muted}
-                  onSubmitEditing={() => setEditing(null)}
-                />
+                  onSubmitEditing={() => setEditing(null)} accessibilityLabel={row.label} />
               ) : (
                 <Text style={{ color: UI.text, fontSize: 13.5, marginTop: 1 }}>{orDash(row.value)}</Text>
               )}
             </View>
-            <Pressable onPress={() => setEditing(editing === row.key ? null : row.key)} accessibilityLabel={`Edit ${row.label}`} hitSlop={8}>
+            <Pressable onPress={() => setEditing(editing === row.key ? null : row.key)} accessibilityLabel={`Edit ${row.label}`} hitSlop={13} accessibilityRole="button">
               <Ionicons name="pencil-outline" size={16} color={UI.cyan} />
             </Pressable>
           </View>
@@ -490,7 +489,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
       <Glass style={{ padding: 14, gap: 2 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center' }}>
           <Text style={{ color: UI.muted, fontSize: 11.5, fontWeight: '700', flex: 1 }}>Your Selected Role</Text>
-          <Pressable onPress={() => setStep(3)} accessibilityLabel="Edit role" hitSlop={8}>
+          <Pressable onPress={() => setStep(3)} accessibilityLabel="Edit role" hitSlop={13} accessibilityRole="button">
             <Ionicons name="pencil-outline" size={16} color={UI.cyan} />
           </Pressable>
         </View>
@@ -500,7 +499,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
       <Glass style={{ padding: 14, gap: 2 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center' }}>
           <Text style={{ color: UI.muted, fontSize: 11.5, fontWeight: '700', flex: 1 }}>Academic Information</Text>
-          <Pressable onPress={() => setStep(2)} accessibilityLabel="Edit academic information" hitSlop={8}>
+          <Pressable onPress={() => setStep(2)} accessibilityLabel="Edit academic information" hitSlop={13} accessibilityRole="button">
             <Ionicons name="pencil-outline" size={16} color={UI.cyan} />
           </Pressable>
         </View>

@@ -15,7 +15,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import type { RootStackParamList } from '../navigation/types';
 import ScreenShell from '../components/ScreenShell';
 import { CTA, Glass, Ring } from '../ui/kit2';
-import { COLORS, FONT_SIZE, RADIUS, SPACING } from '../theme';
+import { COLORS, FONT_SIZE, RADIUS, SPACING, whiteAlpha } from '../theme';
 import { doAction, finishShift, openPatient, startShift, type ShiftReport, type ShiftRun } from '../engine/hospital';
 import { SCENARIOS } from '../data/scenarios';
 import { WARD_SHIFT } from '../data/shifts';
@@ -117,7 +117,7 @@ export default function HospitalScreen({ navigation }: Props) {
                   <Text style={styles.cardTitle}>{category.label}</Text>
                   <Text style={styles.pct}>{`${category.pct}%`}</Text>
                 </View>
-                <View style={styles.barTrack}>
+                <View style={styles.barTrack} accessible accessibilityRole="progressbar" accessibilityLabel={`${category.label} score`} accessibilityValue={{ min: 0, max: 100, now: category.pct, text: `${category.pct}%` }}>
                   <View style={[styles.barFill, { width: `${category.pct}%` }]} />
                 </View>
                 <Text style={styles.note}>{category.note}</Text>
@@ -142,7 +142,7 @@ export default function HospitalScreen({ navigation }: Props) {
                     <View style={styles.rowBetween}>
                       <Text style={styles.cardTitle}>{`${patient.bed} · ${patient.label}`}</Text>
                       <View style={[styles.chip, { borderColor: STATUS_COLOR[status] ?? COLORS.border }]}>
-                        <Text style={[styles.chipText, { color: STATUS_COLOR[status] ?? COLORS.muted }]}>{status}</Text>
+                        <Text style={[styles.chipText, { color: STATUS_COLOR[status] ?? COLORS.muted }]} accessibilityLiveRegion="polite">{status}</Text>
                       </View>
                     </View>
                     <Text style={styles.cardSub}>{patient.handoff}</Text>
@@ -202,11 +202,11 @@ const styles = StyleSheet.create({
     gap: SPACING.sm,
     paddingVertical: 10,
     borderTopWidth: 1,
-    borderTopColor: 'rgba(160,200,235,0.12)',
+    borderTopColor: COLORS.borderGlass,
   },
   actionLabel: { color: COLORS.text, fontSize: FONT_SIZE.sm },
   actionSub: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs },
   pct: { color: COLORS.cyan, fontSize: FONT_SIZE.md, fontWeight: '800' },
-  barTrack: { height: 6, borderRadius: 3, backgroundColor: 'rgba(255,255,255,0.08)', overflow: 'hidden' },
+  barTrack: { height: 6, borderRadius: 3, backgroundColor: whiteAlpha(0.08), overflow: 'hidden' },
   barFill: { height: 6, borderRadius: 3, backgroundColor: COLORS.cyan },
 });
