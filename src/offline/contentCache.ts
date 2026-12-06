@@ -31,8 +31,14 @@ export function contentChunkUrl(level: number, base: string): string {
 
 export interface OfflineDownloadResult {
   downloaded: number;
+  /** Packs verified present in Cache Storage after fetching. */
+  cached: number;
   failed: number[];
   totalBytes: number;
+}
+
+interface CacheStorageLike {
+  match: (request: string) => Promise<unknown>;
 }
 
 /**
@@ -44,25 +50,41 @@ export async function downloadContentForOffline(input: {
   fetchImpl?: typeof fetch;
   base?: string;
   onProgress?: (done: number, total: number) => void;
+  cacheStorage?: CacheStorageLike | null;
 } = {}): Promise<OfflineDownloadResult> {
   const fetchImpl = input.fetchImpl ?? fetch;
   const base = input.base ?? contentBaseUrl();
+  const cacheStorage =
+    input.cacheStorage !== undefined
+      ? input.cacheStorage
+      : typeof caches !== 'undefined'
+        ? (caches as CacheStorageLike)
+        : null;
   const failed: number[] = [];
   let downloaded = 0;
+  let cached = 0;
   let totalBytes = 0;
   for (const level of CONTENT_LEVELS) {
+    const url = contentChunkUrl(level, base);
     try {
-      const res = await fetchImpl(contentChunkUrl(level, base));
+      const res = await fetchImpl(url);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const text = await res.text();
       totalBytes += text.length;
       downloaded += 1;
+      // A fetched pack is only "downloaded for offline" once it is really
+      // in Cache Storage. On a first visit the service worker may not
+      // control the page yet, so fetches bypass it and cache nothing —
+      // that must be reported, not announced as success.
+      if (cacheStorage && (await cacheStorage.match(url).catch(() => undefined))) {
+        cached += 1;
+      }
     } catch {
       failed.push(level);
     }
     input.onProgress?.(downloaded + failed.length, CONTENT_LEVELS.length);
   }
-  return { downloaded, failed, totalBytes };
+  return { downloaded, cached, failed, totalBytes };
 }
 
 /** True when this runtime can cache web content (browser + SW). */
@@ -72,4 +94,20 @@ export function offlineDownloadSupported(): boolean {
     typeof navigator !== 'undefined' &&
     'serviceWorker' in navigator
   );
+}
+
+/**
+ * True only when a service worker actually controls this page, so chunk
+ * fetches pass through it into Cache Storage. Waits for registration to
+ * become ready first; on a first visit control may still be absent, in
+ * which case the honest answer is "reload once, then download".
+ */
+export async function offlineDownloadControlled(): Promise<boolean> {
+  if (!offlineDownloadSupported()) return false;
+  try {
+    await navigator.serviceWorker.ready;
+  } catch {
+    return false;
+  }
+  return navigator.serviceWorker.controller !== null;
 }

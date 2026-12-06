@@ -110,3 +110,20 @@ if (!html.includes("var base = '" + BASE_PATH + "'")) {
 
 writeFileSync(path, html);
 console.log('patched dist/index.html (dark background, manifest, service worker, base-path links)');
+
+// 5. precache the exact bundle + font this build references. Without this,
+// the service worker only caches the bundle when a later, SW-controlled
+// load fetches it — a single first visit followed by an offline relaunch
+// would serve cached HTML whose bundle request misses and fails (blank app).
+const swPath = 'dist/sw.js';
+if (existsSync(swPath)) {
+  const scriptSrcs = [...html.matchAll(/<script src="([^"]+_expo\/[^"]+\.js)"/g)].map((m) => m[1]);
+  const fontHref = html.match(/<link rel="preload" href="([^"]+\.ttf)"/)?.[1];
+  const precache = [...scriptSrcs, ...(fontHref ? [fontHref] : [])];
+  let sw = readFileSync(swPath, 'utf8');
+  if (precache.length > 0 && sw.includes('const PRECACHE = [];')) {
+    sw = sw.replace('const PRECACHE = [];', `const PRECACHE = ${JSON.stringify(precache)};`);
+    writeFileSync(swPath, sw);
+    console.log(`patched dist/sw.js precache (${precache.length} bundle/font URLs)`);
+  }
+}

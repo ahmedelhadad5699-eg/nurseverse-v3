@@ -73,7 +73,7 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
         localPin: generatedPin,
       });
     }
-    navigation?.navigate('Main');
+    navigation?.reset({ index: 0, routes: [{ name: 'Main' }] });
   };
 
   const handleSignIn = async () => {
@@ -109,7 +109,7 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
         academic: {},
         localPin: pin,
       });
-      navigation?.navigate('Main');
+      navigation?.reset({ index: 0, routes: [{ name: 'Main' }] });
       return;
     }
     const result = signIn(identifier, pin, rememberMe);
@@ -124,7 +124,7 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
         if (server.ok) {
           await saveStudentSession(server.session);
           adoptPasswordAndSignIn(pin, rememberMe);
-          navigation?.navigate('Main');
+          navigation?.reset({ index: 0, routes: [{ name: 'Main' }] });
           return;
         }
       }
@@ -132,7 +132,7 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
       return;
     }
     setError(null);
-    navigation?.navigate('Main');
+    navigation?.reset({ index: 0, routes: [{ name: 'Main' }] });
     // The device is unlocked. If this learner has a server account, sign that in
     // too so their record syncs; a refusal here never blocks using the app.
     const email = (profile.email ?? '').trim();

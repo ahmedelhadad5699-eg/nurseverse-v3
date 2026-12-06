@@ -250,7 +250,7 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
         ) : null}
         <View style={{ flexDirection: 'row', gap: 6, marginTop: 14 }}>
           {blocks.map((block, i) => (
-            <Pressable key={i} onPress={() => setStep(i)} accessibilityRole="button" accessibilityLabel={block.kind === 'section' ? `Section ${block.index + 1}` : BLOCK_LABEL[block.kind]} style={{ flex: 1, height: 8, borderRadius: 4, backgroundColor: i <= step ? UI.cyan : whiteAlpha(0.14) }} />
+            <Pressable key={i} onPress={() => setStep(i)} accessibilityRole="button" accessibilityLabel={`${block.kind === 'section' ? `Section ${block.index + 1}` : BLOCK_LABEL[block.kind]}, step ${i + 1} of ${blocks.length}${i === step ? ', current' : ''}`} accessibilityState={{ selected: i === step }} style={{ flex: 1, minHeight: 44, justifyContent: 'center' }}><View style={{ height: 8, borderRadius: 4, backgroundColor: i <= step ? UI.cyan : whiteAlpha(0.14) }} /></Pressable>
           ))}
         </View>
         <Text style={{ color: UI.cyan, fontSize: 12, fontWeight: '800', marginTop: 16 }}>{heading}</Text>
@@ -323,7 +323,7 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
         {current.kind === 'check' && cs ? (
           <View style={{ marginTop: 6 }}>
             {cs.selfCheck.map((item, i) => (
-              <Pressable key={i} onPress={() => setRevealed((prev) => ({ ...prev, [i]: !prev[i] }))} accessibilityRole="button" accessibilityLabel={`Question ${i + 1}`}>
+              <Pressable key={i} onPress={() => setRevealed((prev) => ({ ...prev, [i]: !prev[i] }))} accessibilityRole="button" accessibilityLabel={`Self-check question ${i + 1}: ${item.q}`} accessibilityState={{ expanded: !!revealed[i] }}>
                 <Glass style={{ marginTop: 10, gap: 4 }}>
                   <Text style={{ color: UI.text, fontSize: 15.5, lineHeight: 23, fontWeight: '700' }}>{`${i + 1}. ${item.q}`}</Text>
                   <Text style={{ color: UI.muted, fontSize: 14, lineHeight: 22, textAlign: 'right' }}>{item.qAr}</Text>
@@ -392,6 +392,7 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
           testID="lesson-complete-toggle"
           accessibilityRole="button"
           accessibilityLabel={completed ? 'Mark lesson incomplete' : 'Mark lesson complete'}
+          accessibilityState={{ checked: completed }}
           onPress={onToggle}
           style={{ marginTop: 14, height: 52, borderRadius: 16, alignItems: 'center', justifyContent: 'center', backgroundColor: completed ? COLORS.success : whiteAlpha(0.08), borderWidth: 1, borderColor: completed ? COLORS.success : UI.line }}
         >

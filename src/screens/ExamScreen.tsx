@@ -334,7 +334,9 @@ export default function ExamScreen({ navigation, route }: ExamScreenProps) {
                   <Pressable
                     key={`${question.id}-${optionIndex}`}
                     onPress={() => choose(optionIndex)}
-                    accessibilityRole="button"
+                    accessibilityRole={question.type === 'multi' ? 'checkbox' : 'radio'}
+                    accessibilityLabel={`Option ${String.fromCharCode(65 + optionIndex)}: ${option}${revealed && isCorrect ? ', correct answer' : ''}${revealed && isWrongPick ? ', your answer, incorrect' : ''}`}
+                    accessibilityState={{ selected: picked, checked: picked }}
                     style={[
                       styles.option,
                       picked && styles.optionPicked,
@@ -416,7 +418,9 @@ export default function ExamScreen({ navigation, route }: ExamScreenProps) {
               setMode(item.id);
               setBank(null);
             }}
-            accessibilityRole="button"
+            accessibilityRole="radio"
+            accessibilityLabel={`${item.title}. ${item.sub}`}
+            accessibilityState={{ selected: mode === item.id }}
             style={[styles.modeRow, mode === item.id && styles.modeRowOn]}
           >
             <Ionicons name={item.icon} size={22} color={mode === item.id ? COLORS.cyan : UI.muted} />
@@ -439,7 +443,9 @@ export default function ExamScreen({ navigation, route }: ExamScreenProps) {
                     setLevel(value);
                     setBank(null);
                   }}
-                  accessibilityRole="button"
+                  accessibilityRole="radio"
+                  accessibilityLabel={`Level ${value}`}
+                  accessibilityState={{ selected: level === value }}
                   style={[styles.chip, level === value && styles.chipOn]}
                 >
                   <Text style={[styles.chipText, level === value && styles.chipTextOn]}>
@@ -468,7 +474,9 @@ export default function ExamScreen({ navigation, route }: ExamScreenProps) {
                         : [...prev, entry.id],
                     );
                   }}
-                  accessibilityRole="button"
+                  accessibilityRole="checkbox"
+                  accessibilityLabel={`${entry.title}, ${entry.mastery}% mastery`}
+                  accessibilityState={{ checked: on, selected: on }}
                   style={[styles.chip, on && styles.chipOn]}
                 >
                   <Text style={[styles.chipText, on && styles.chipTextOn]}>

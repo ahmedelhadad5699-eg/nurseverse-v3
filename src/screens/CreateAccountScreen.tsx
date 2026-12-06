@@ -60,7 +60,7 @@ const orDash = (v: string | undefined) => (v && v.trim().length > 0 ? v : 'Not p
 
 function Stepper({ active }: { active: number }) {
   return (
-    <View style={{ gap: 8 }}>
+    <View style={{ gap: 8 }} accessible accessibilityRole="progressbar" accessibilityLabel={`Step ${active + 1} of ${STEP_LABELS.length}: ${STEP_LABELS[active]}`} accessibilityValue={{ min: 1, max: STEP_LABELS.length, now: active + 1, text: `Step ${active + 1} of ${STEP_LABELS.length}` }}>
       <View style={{ flexDirection: 'row', gap: 6 }}>
         {STEP_LABELS.map((_, i) => (
           <View key={i} style={{ flex: 1, height: 6, borderRadius: 3, backgroundColor: i <= active ? UI.cyan : COLORS.glass3 }} />
@@ -86,7 +86,7 @@ function Stepper({ active }: { active: number }) {
   );
 }
 
-function Dropdown({ options, onPick }: { options: string[]; onPick: (v: string) => void }) {
+function Dropdown({ options, onPick, value }: { options: string[]; onPick: (v: string) => void; value?: string }) {
   return (
     <View
       style={{
@@ -99,7 +99,7 @@ function Dropdown({ options, onPick }: { options: string[]; onPick: (v: string) 
       }}
     >
       {options.map((o) => (
-        <Pressable key={o} onPress={() => onPick(o)} style={({ pressed }) => [{ paddingVertical: 12, paddingHorizontal: 16 }, pressed && { backgroundColor: cyanAlpha(0.10) }]} accessibilityRole="button">
+        <Pressable key={o} onPress={() => onPick(o)} style={({ pressed }) => [{ paddingVertical: 12, paddingHorizontal: 16, minHeight: 44, justifyContent: 'center' }, pressed && { backgroundColor: cyanAlpha(0.10) }]} accessibilityRole="radio" accessibilityLabel={o} accessibilityState={{ selected: value === o }}>
           <Text style={{ color: UI.text, fontSize: 14 }}>{o}</Text>
         </Pressable>
       ))}
@@ -109,7 +109,7 @@ function Dropdown({ options, onPick }: { options: string[]; onPick: (v: string) 
 
 function SelectRow({ label, value, placeholder, open, onToggle }: { label: string; value: string; placeholder: string; open: boolean; onToggle: () => void }) {
   return (
-    <Pressable onPress={onToggle} style={{ flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 54, borderRadius: 16, borderWidth: 1, borderColor: open ? cyanAlpha(0.5) : UI.line, backgroundColor: whiteAlpha(0.05), paddingHorizontal: 14 }} accessibilityRole="button">
+    <Pressable onPress={onToggle} style={{ flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 54, borderRadius: 16, borderWidth: 1, borderColor: open ? cyanAlpha(0.5) : UI.line, backgroundColor: whiteAlpha(0.05), paddingHorizontal: 14 }} accessibilityRole="button" accessibilityLabel={`${label}: ${value || placeholder}`} accessibilityState={{ expanded: open }}>
       <View style={{ flex: 1 }}>
         <Text style={{ color: UI.text, fontSize: 14, fontWeight: '700' }}>{label}</Text>
         <Text style={{ color: value ? UI.text : UI.muted, fontSize: 12.5, marginTop: 2 }}>{value || placeholder}</Text>
@@ -199,7 +199,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
   const continueOnDeviceOnly = () => {
     saveLocalProfile();
     setCreated(true);
-    navigation?.navigate('Main');
+    navigation?.reset({ index: 0, routes: [{ name: 'Main' }] });
   };
 
   const handleCreate = async () => {
@@ -234,7 +234,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
       // Name/email the instructor sees; role/academic details stay on-device.
       void saveStudentProfile(result.session, name);
       setCreated(true);
-      navigation?.navigate('Main');
+      navigation?.reset({ index: 0, routes: [{ name: 'Main' }] });
       return;
     }
     setOutcome({ kind: 'check-email', email: email.trim() });
@@ -263,7 +263,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
         localPin: String(Math.floor(100000 + Math.random() * 900000)),
       });
     }
-    navigation?.navigate('Main');
+    navigation?.reset({ index: 0, routes: [{ name: 'Main' }] });
   };
   useEffect(() => {
     setNotice(null);
@@ -390,12 +390,12 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
         </View>
       </View>
       <SelectRow label="Academic Level" value={level} placeholder="Select your academic level" open={open === 'level'} onToggle={() => setOpen(open === 'level' ? null : 'level')} />
-      {open === 'level' ? <Dropdown options={LEVELS} onPick={(v) => { setLevel(v); setOpen(null); }} /> : null}
+      {open === 'level' ? <Dropdown options={LEVELS} value={level} onPick={(v) => { setLevel(v); setOpen(null); }} /> : null}
       <SelectRow label="Department" value={department} placeholder="Select your department" open={open === 'department'} onToggle={() => setOpen(open === 'department' ? null : 'department')} />
-      {open === 'department' ? <Dropdown options={DEPARTMENTS} onPick={(v) => { setDepartment(v); setOpen(null); }} /> : null}
+      {open === 'department' ? <Dropdown options={DEPARTMENTS} value={department} onPick={(v) => { setDepartment(v); setOpen(null); }} /> : null}
       <Input icon="card-outline" value={studentId} onChangeText={setStudentId} placeholder="Student ID / Academic Number" />
       <SelectRow label="Graduation Year" value={graduationYear} placeholder="Select your graduation year" open={open === 'year'} onToggle={() => setOpen(open === 'year' ? null : 'year')} />
-      {open === 'year' ? <Dropdown options={graduationYears()} onPick={(v) => { setGraduationYear(v); setOpen(null); }} /> : null}
+      {open === 'year' ? <Dropdown options={graduationYears()} value={graduationYear} onPick={(v) => { setGraduationYear(v); setOpen(null); }} /> : null}
       <Glass style={{ flexDirection: 'row', alignItems: 'center', gap: 12, padding: 14 }}>
         <Ionicons name="cloud-upload-outline" size={24} color={UI.cyan} />
         <View style={{ flex: 1 }}>
@@ -424,7 +424,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
       {SHOWN_ROLES.map((r) => {
         const sel = role === r.id;
         return (
-          <Pressable key={r.id} onPress={() => { setRole(r.id as RoleId); setErrors([]); }} accessibilityRole="button" accessibilityLabel={r.title}>
+          <Pressable key={r.id} onPress={() => { setRole(r.id as RoleId); setErrors([]); }} accessibilityRole="radio" accessibilityLabel={`${r.title}. ${r.description}`} accessibilityState={{ selected: sel }}>
             <Glass glow={sel} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, padding: 14 }}>
               <View style={{ flex: 1 }}>
                 <Text style={{ color: UI.text, fontSize: 15, fontWeight: '700' }}>{r.title}</Text>

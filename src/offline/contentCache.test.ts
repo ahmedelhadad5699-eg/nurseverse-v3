@@ -24,6 +24,22 @@ describe('offline content download', () => {
     expect(progress[progress.length - 1]).toBe(19);
   });
 
+  it('only counts packs verified in Cache Storage as cached', async () => {
+    const result = await downloadContentForOffline({
+      base: 'https://example.com/nurseverse-v3/',
+      fetchImpl: (async () => new Response('{}', { status: 200 })) as typeof fetch,
+      cacheStorage: { match: async () => undefined },
+    });
+    expect(result.downloaded).toBe(19);
+    expect(result.cached).toBe(0);
+    const verified = await downloadContentForOffline({
+      base: 'https://example.com/nurseverse-v3/',
+      fetchImpl: (async () => new Response('{}', { status: 200 })) as typeof fetch,
+      cacheStorage: { match: async () => new Response('{}') },
+    });
+    expect(verified.cached).toBe(19);
+  });
+
   it('reports failed packs instead of claiming full offline', async () => {
     const result = await downloadContentForOffline({
       base: 'https://example.com/nurseverse-v3/',

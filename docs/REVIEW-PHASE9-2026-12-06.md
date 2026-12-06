@@ -8,14 +8,14 @@ locked (`#04101F` / `#00E5FF`).
 ## Verification summary
 
 - TypeScript: `bun x tsc --noEmit` clean.
-- Jest: **141 suites / 1,321 tests passed**, exit 0
+- Jest: **141 suites / 1,322 tests passed**, exit 0
   (`bun x jest --runInBand`), up from Phase 8's 140 suites / 1,318 tests.
   The new suite is `src/theme.phase9.test.ts` (identity tokens, WCAG AA
   contrast on every navy surface, hard-coded-color guard).
 - Web export: `bun run build:web` succeeds with bun only (legal HTML,
   content chunks, Expo export, HTML patch).
-- Entry bundle: **5,462,891 B raw / 1,173,915 B gzip**. `dist/` total
-  **45,563,109 B** across 204 files. For publishing the entry is split
+- Entry bundle: **5,465,334 B raw / 1,174,636 B gzip**. `dist/` total
+  **45,566,575 B** across 204 files. For publishing the entry is split
   at a Metro module boundary into `AppEntry-p9a.js` + `AppEntry-p9b.js`;
   both parts pass `node --check` and concatenate byte-for-byte to the
   exported entry.
@@ -30,7 +30,11 @@ locked (`#04101F` / `#00E5FF`).
   account without a server session (honest refusal, no fake success) →
   offline/install controls → PWA manifest/service-worker/install hook →
   offline reload serving the cached app. No runtime errors and no
-  missing local app files.
+  missing local app files. A second targeted P1 run (**14 checks,
+  0 failed**) verified the audit findings below: single-visit precache
+  of bundle/font/legal pages, offline relaunch after one visit,
+  Cache Storage holding all 19 lesson chunks after download with a
+  verified-cache message, and Reset returning to Welcome in-session.
 - Content unchanged: 718 curriculum lessons + 33 legacy/specialty = 751
   openable; 731 quiz sets / 8,746 questions in the data audit. Content
   remains **not human-clinically reviewed and not clinically approved**;
@@ -121,6 +125,25 @@ gold, and parallel `COLORS`/`UI` token systems that had diverged.
 - `quizRunnerEvidence.test.tsx` left a TouchableOpacity animation alive
   past Jest teardown, turning an all-pass run into exit 1; the test now
   unmounts its renderers and the full suite exits 0.
+- Offline P1s from the E2E audit: the service worker precached only the
+  HTML shell, so a single first visit followed by an offline relaunch
+  could blank; `scripts/patch-web-html.mjs` now injects the exact hashed
+  bundle + icon-font URLs into `dist/sw.js` precache (cache v5, legal
+  pages precached and served as documents offline, cache writes awaited).
+  "Download lessons for offline" could claim success while caching
+  nothing on a first visit; it now requires service-worker control and
+  verifies every pack in Cache Storage before announcing success.
+  Reset erased data but stayed inside Settings; Reset, account deletion,
+  logout, sign-in, and registration now reset the navigation stack
+  (Welcome/Main) instead of pushing over auth screens.
+- Accessibility audit specifics: Settings switches are no longer nested
+  inside pressable rows (row label + expanded state, switch as sibling);
+  lesson step segments are 44px targets with selected/position state,
+  self-check exposes question + expanded, lesson-complete exposes
+  checked; registration stepper is a progressbar, selects expose
+  expanded, dropdown/role options are radios with selected state; exam
+  options/pickers are radio/checkbox with correct/incorrect labels;
+  forum like/replies/report expose selected/expanded and 44px targets.
 - `docs/SUPABASE-MIGRATION-TO-OWNER.md` was stale: it said community/
   competitions client wiring did not exist and stopped at SQL v5.4.
   Corrected to the wired local-first sync clients and added
@@ -159,7 +182,7 @@ New `docs/OWNER-HANDOVER.md` (Arabic) is the owner's operating manual:
   data. No fake users/posts/scores/listings/partners/ratings/checkout.
 - Five review gates: identity vs guardrails (tokens + guard test),
   clinical accuracy (no content changed; still not human-reviewed),
-  code/tests (tsc + 1,321 tests + E2E 65/65), UX honesty (no dead
+  code/tests (tsc + 1,322 tests + E2E 65/65 and P1 14/14), UX honesty (no dead
   buttons, no fake data, honest gated states in the journey), and
   security/privacy (export redaction, deletion refusal without session,
   owner double gate, secret-key rule in the handover).

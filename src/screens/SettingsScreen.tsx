@@ -16,7 +16,7 @@ import { initials, useProfileOptional } from '../state/ProfileContext';
 import { loadValidStudentSession, signOutEverywhere } from '../student/account';
 import { changeMyPassword, deleteMyAccount } from '../student/remote';
 import { collectLocalDataExport, deliverLocalDataExport } from '../state/localData';
-import { downloadContentForOffline, offlineDownloadSupported } from '../offline/contentCache';
+import { downloadContentForOffline, offlineDownloadControlled, offlineDownloadSupported } from '../offline/contentCache';
 import { useProgressOptional } from '../state/ProgressContext';
 import { useStore } from '../state/StoreContext';
 import { useForumOptional } from '../state/ForumContext';
@@ -172,6 +172,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
     setTimeText(defaults.reminderTime);
     setConfirmReset(false);
     setResetDone(true);
+    navigation?.reset({ index: 0, routes: [{ name: 'Welcome' }] });
   };
 
   const handleExport = async () => {
@@ -217,7 +218,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
       clearProfile();
       setDeleteText('');
       setDeleteMessage('Server account deleted and this device erased.');
-      navigation?.navigate('Welcome');
+      navigation?.reset({ index: 0, routes: [{ name: 'Welcome' }] });
     } finally {
       setDeleteBusy(false);
     }
@@ -230,6 +231,12 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
       );
       return;
     }
+    if (!(await offlineDownloadControlled())) {
+      setOfflineMessage(
+        'Offline caching is not active on this first visit yet. Reload the app once while online, then download the lesson packs.',
+      );
+      return;
+    }
     setOfflineBusy(true);
     setOfflineMessage('Downloading lesson packs…');
     try {
@@ -238,9 +245,9 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
           setOfflineMessage(`Downloading lesson packs… ${done} of ${total}`),
       });
       setOfflineMessage(
-        result.failed.length === 0
-          ? `All ${result.downloaded} lesson packs are now cached on this device for offline use.`
-          : `${result.downloaded} of ${result.downloaded + result.failed.length} lesson packs cached. Failed packs: ${result.failed.join(', ')}. Reconnect and try again.`,
+        result.failed.length === 0 && result.cached === result.downloaded
+          ? `All ${result.cached} lesson packs are verified in the offline cache on this device.`
+          : `${result.cached} of ${result.downloaded + result.failed.length} lesson packs verified in the offline cache.${result.failed.length ? ` Failed packs: ${result.failed.join(', ')}.` : ''} Reconnect and try again.`,
       );
     } catch {
       setOfflineMessage('Offline download failed. Reconnect and try again.');
@@ -256,18 +263,22 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
     right?: React.ReactNode,
     onPress?: () => void,
   ) => (
-    <TouchableOpacity
-      key={id}
-      style={styles.row}
-      onPress={onPress ?? (() => toggleExpanded(id))}
-      accessibilityRole="button"
-    >
-      <View style={styles.rowText}>
-        <Text style={styles.rowTitle}>{title}</Text>
-        <Text style={styles.rowSub}>{sub}</Text>
-      </View>
-      {right ?? <Text style={styles.chevron}>›</Text>}
-    </TouchableOpacity>
+    <View key={id} style={styles.row}>
+      <TouchableOpacity
+        style={styles.rowPressable}
+        onPress={onPress ?? (() => toggleExpanded(id))}
+        accessibilityRole="button"
+        accessibilityLabel={`${title}. ${sub}`}
+        accessibilityState={onPress ? undefined : { expanded: expanded === id }}
+      >
+        <View style={styles.rowText}>
+          <Text style={styles.rowTitle}>{title}</Text>
+          <Text style={styles.rowSub}>{sub}</Text>
+        </View>
+        {right ? null : <Text style={styles.chevron}>›</Text>}
+      </TouchableOpacity>
+      {right ?? null}
+    </View>
   );
 
   return (
@@ -740,7 +751,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
       <Card style={styles.logoutCard} onPress={() => {
         signOut();
         void signOutEverywhere();
-        navigation?.navigate('Welcome');
+        navigation?.reset({ index: 0, routes: [{ name: 'Welcome' }] });
       }}>
         <View style={styles.row}>
           <View style={styles.rowText}>
@@ -840,6 +851,7 @@ const styles = StyleSheet.create({
   groupCard: {
     paddingVertical: SPACING.xs,
   },
+  rowPressable: { flex: 1, flexDirection: 'row', alignItems: 'center', minHeight: 44 },
   row: {
     flexDirection: 'row',
     alignItems: 'center',

@@ -166,14 +166,14 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
           <TouchableOpacity
             style={[styles.likeButton, liked ? styles.likeButtonActive : null]}
             onPress={() => forum.toggleLike(post.id)}
-            accessibilityLabel={liked ? `Unlike ${post.title}` : `Like ${post.title}`} accessibilityRole="button">
+            accessibilityLabel={liked ? `Unlike ${post.title}` : `Like ${post.title}`} accessibilityRole="button" accessibilityState={{ selected: liked }}>
             <Text style={[styles.likeButtonText, liked ? styles.likeButtonTextActive : null]}>
               {liked ? '♥ Liked' : '♡ Like'} · {forum.effectiveLikesFor(post)}
             </Text>
           </TouchableOpacity>
           <TouchableOpacity
             style={styles.repliesButton}
-            onPress={() => setExpandedId(expanded ? null : post.id)} accessibilityRole="button">
+            onPress={() => setExpandedId(expanded ? null : post.id)} accessibilityRole="button" accessibilityLabel={`${forum.replyCountFor(post)} replies to ${post.title}`} accessibilityState={{ expanded }}>
             <Text style={styles.repliesButtonText}>
               {forum.replyCountFor(post)} replies {expanded ? '▴' : '▾'}
             </Text>
@@ -187,7 +187,7 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
           <TouchableOpacity
             style={styles.repliesButton}
             onPress={() => setReportingId(reportingId === post.id ? null : post.id)}
-            accessibilityLabel={`Report ${post.title}`} accessibilityRole="button">
+            accessibilityLabel={`Report ${post.title}`} accessibilityRole="button" accessibilityState={{ expanded: reportingId === post.id }}>
             <Text style={styles.reportButtonText}>Report</Text>
           </TouchableOpacity>
           {forum.isUserPost(post.id) ? (
@@ -600,6 +600,8 @@ const styles = StyleSheet.create({
     flexWrap: 'wrap',
   },
   likeButton: {
+    minHeight: 44,
+    justifyContent: 'center',
     borderWidth: 1,
     borderColor: COLORS.border,
     borderRadius: RADIUS.pill,
@@ -620,6 +622,8 @@ const styles = StyleSheet.create({
     color: COLORS.cyan,
   },
   repliesButton: {
+    minHeight: 44,
+    justifyContent: 'center',
     paddingHorizontal: SPACING.sm,
     paddingVertical: 6,
   },
@@ -634,6 +638,8 @@ const styles = StyleSheet.create({
     fontWeight: '700',
   },
   deleteButton: {
+    minHeight: 44,
+    justifyContent: 'center',
     paddingHorizontal: SPACING.sm,
     paddingVertical: 6,
     marginLeft: 'auto',

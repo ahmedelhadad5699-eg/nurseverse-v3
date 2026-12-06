@@ -1,4 +1,4 @@
-/* NurseVerse V3 service worker (Phase 8): app shell, static assets
+/* NurseVerse V3 service worker (Phase 9): app shell, static assets
    and offline lesson packs.
    - Navigation: network first (no-store) so a new build reaches a
      phone on next launch; cached shell only as offline fallback, and
@@ -9,14 +9,19 @@
      unhashed chunk filenames never pin stale curriculum forever.
    - Hashed bundle/assets (/_expo/, /assets/): cache first.
    - Legal pages and manifest: stale-while-revalidate. */
-const CACHE = 'nurseverse-v3-v4';
-const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
+const CACHE = 'nurseverse-v3-v5';
+const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './privacy.html', './terms.html', './data-deletion.html'];
+// scripts/patch-web-html.mjs replaces this empty list in dist/sw.js with
+// the exact hashed bundle + icon-font URLs from the exported index.html,
+// so a single first visit precaches everything the shell needs offline.
+// The publish step rewrites the bundle entries to the split p9a/p9b parts.
+const PRECACHE = [];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches
       .open(CACHE)
-      .then((c) => Promise.allSettled(SHELL.map((url) => c.add(url))))
+      .then((c) => Promise.allSettled([...SHELL, ...PRECACHE].map((url) => c.add(url))))
       .then(() => self.skipWaiting())
   );
 });
@@ -36,8 +41,8 @@ function staleWhileRevalidate(event) {
     caches.open(CACHE).then(async (cache) => {
       const cached = await cache.match(req);
       const network = fetch(req)
-        .then((res) => {
-          if (res.ok) cache.put(req, res.clone());
+        .then(async (res) => {
+          if (res.ok) await cache.put(req, res.clone()).catch(() => undefined);
           return res;
         })
         .catch(() => cached);
@@ -57,12 +62,19 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return;
 
   if (req.mode === 'navigate') {
+    // Legal pages are real documents, not app routes: serve their own
+    // cached copy offline instead of the app shell.
+    if (/\/(privacy|terms|data-deletion)\.html$/.test(url.pathname)) {
+      staleWhileRevalidate(event);
+      return;
+    }
     event.respondWith(
       fetch(req, { cache: 'no-store' })
-        .then((res) => {
+        .then(async (res) => {
           if (res.ok) {
             const copy = res.clone();
-            caches.open(CACHE).then((c) => c.put('./index.html', copy));
+            const cache = await caches.open(CACHE);
+            await cache.put('./index.html', copy).catch(() => undefined);
           }
           return res;
         })
@@ -94,10 +106,11 @@ self.addEventListener('fetch', (event) => {
   event.respondWith(
     caches.match(req).then((hit) => {
       if (hit) return hit;
-      return fetch(req).then((res) => {
+      return fetch(req).then(async (res) => {
         if (res.ok && (url.pathname.includes('/_expo/') || url.pathname.includes('/assets/'))) {
           const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put(req, copy));
+          const cache = await caches.open(CACHE);
+          await cache.put(req, copy).catch(() => undefined);
         }
         return res;
       });
