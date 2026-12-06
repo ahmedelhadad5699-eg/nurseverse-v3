@@ -182,5 +182,20 @@ behind their existing gates.
 
 ## Publish record
 
-Pending at first commit of this report; updated after main push,
-web export, gh-pages publish and live read-back.
+- Heads before push verified: main `16275f75`, gh-pages `9a072bb6`
+  (pure council Phase 5 state; no Instinct commits to merge).
+- main: `eab2864e` + `758746d6` + `74cb7d30` (118 files in three
+  bounded snapshot batches). Read back: head `74cb7d30`.
+- Web export: Expo export succeeded; entry bundle
+  `AppEntry-5657326119b64c3ca365df046727d197.js` (5,734,121 bytes)
+  split at a Metro module boundary into `AppEntry-p6a.js`
+  (2,755,477 bytes) + `AppEntry-p6b.js` (2,978,644 bytes), each
+  `node --check` clean, loaded in order with `defer`.
+- gh-pages: changed content chunks 6, 7, 11, 12, 13, 14 + manifest,
+  both bundle parts, then `index.html` + `404.html` + `metadata.json`
+  + `.nojekyll` last. Head `02659e8b`. Read back from gh-pages:
+  `index.html` references both Phase 6 bundle parts.
+- Live check 2026-12-06: https://ahmedelhadad5699-eg.github.io/nurseverse-v3/
+  fetched after publish and rendered the Welcome screen (JS
+  executed). Deeper in-app flows on Ahmed's phone remain his
+  confirmation.
