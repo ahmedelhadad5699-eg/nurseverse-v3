@@ -145,3 +145,20 @@ premium/course-sale readiness gated on real payment decision,
 supplies partnerships groundwork, CPD partner requirements;
 content depth L4/L5 parity; backend sync wiring once migrations
 are applied.
+
+## Publish record
+- `main`: `52ddfefb` (Phase 3 1/2) + `4b752d4e` (Phase 3 2/2),
+  on top of Instinct's `e956a7d8` eager-screen web fix (merged
+  forward; its AppNavigator taken as-is, no overlap with Phase 3
+  paths). Read back verified.
+- `gh-pages`: entry bundle split at a Metro module boundary into
+  `AppEntry-p3a.js` (2,737,097 B) + `AppEntry-p3b.js` (2,735,114 B)
+  because the eager 5.47 MB single bundle exceeds the push
+  connector's size limit; index loads both parts in order with
+  `defer`. Content chunks and index pushed in bounded batches;
+  head `96a156e8`. All dist binary assets already existed at
+  identical paths on `gh-pages`, so Instinct's published assets
+  were preserved.
+- Live check 2026-12-06: https://ahmedelhadad5699-eg.github.io/nurseverse-v3/
+  fetched and rendered the Welcome screen (JS executed). Deeper
+  in-app flows on Ahmed's phone remain his confirmation.
