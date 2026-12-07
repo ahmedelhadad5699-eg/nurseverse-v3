@@ -32,7 +32,12 @@
     </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="/nurseverse-v3/_expo/static/js/web/AppEntry-p13a.js" defer></script><script src="/nurseverse-v3/_expo/static/js/web/AppEntry-p13b.js" defer></script><script src="/nurseverse-v3/_expo/static/js/web/AppEntry-p13c.js" defer></script><script src="/nurseverse-v3/_expo/static/js/web/AppEntry-p13d.js" defer></script>
+  <script>
+(function(){var parts=['AppEntry-p14a.js','AppEntry-p14b.js','AppEntry-p14c.js','AppEntry-p14d.js'];
+Promise.all(parts.map(function(p){return fetch('/nurseverse-v3/_expo/static/js/web/'+p).then(function(r){if(!r.ok)throw new Error(p);return r.text();});}))
+.then(function(texts){var s=document.createElement('script');s.textContent=texts.join('');document.body.appendChild(s);})
+.catch(function(e){document.getElementById('root').textContent='NurseVerse failed to load. Please reconnect and reload.';});})();
+</script>
 
 <script>
 if ('serviceWorker' in navigator) {
