@@ -231,5 +231,15 @@ clinical reviewer, licensed partners, and commerce/payment decisions.
 - Pre-Phase-9 heads verified before publishing: `main`
   `7ce3f553e9cd5c3fc16af0dcdbaedc58fd8be4f4`, `gh-pages`
   `8589b9a0a873b868b6732d40dd7209f311682b84`.
-- Publish record to be completed after the Phase 9 snapshot and
-  gh-pages deploy are confirmed and the live site is verified.
+- Published 2026-12-07 with Ahmed's approval. Non-council image
+  commits had moved the heads to `main` `327450ba` / `gh-pages`
+  `4358d770`; council state restored on top additively.
+- `main`: final audit fix batch `8b2dc9f7` (danger contrast,
+  touch targets, handover, council lessonImages).
+- `gh-pages`: bundle parts `1dcb9595` (p9a) + `2b5ee3f3` (p9b),
+  shell files `9b2a1233`, index/404/.nojekyll last `d4ea88f5`.
+  Content packs unchanged since Phase 8 (chunk files exceed the
+  connector per-file limit; Phase 9 changed no lesson content).
+- Live verified: index references `AppEntry-p9a.js` +
+  `AppEntry-p9b.js` (200), privacy/terms/data-deletion 200,
+  sw.js 200 at https://ahmedelhadad5699-eg.github.io/nurseverse-v3/
