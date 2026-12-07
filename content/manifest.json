@@ -6,76 +6,76 @@
   },
   {
    "level": 1,
-   "bytes": 537914
+   "bytes": 624853
   },
   {
    "level": 2,
-   "bytes": 723150
+   "bytes": 835237
   },
   {
    "level": 3,
-   "bytes": 780445
+   "bytes": 889155
   },
   {
    "level": 4,
-   "bytes": 702508
+   "bytes": 890317
   },
   {
    "level": 5,
-   "bytes": 976414
+   "bytes": 1185113
   },
   {
    "level": 6,
-   "bytes": 931095
+   "bytes": 1213674
   },
   {
    "level": 7,
-   "bytes": 949403
+   "bytes": 1233073
   },
   {
    "level": 8,
-   "bytes": 1013990
+   "bytes": 1271854
   },
   {
    "level": 9,
-   "bytes": 1004284
+   "bytes": 1252812
   },
   {
    "level": 10,
-   "bytes": 930031
+   "bytes": 1161381
   },
   {
    "level": 11,
-   "bytes": 920439
+   "bytes": 1200846
   },
   {
    "level": 12,
-   "bytes": 875594
+   "bytes": 1174997
   },
   {
    "level": 13,
-   "bytes": 645557
+   "bytes": 883393
   },
   {
    "level": 14,
-   "bytes": 697275
+   "bytes": 967169
   },
   {
    "level": 15,
-   "bytes": 569871
+   "bytes": 828892
   },
   {
    "level": 16,
-   "bytes": 632403
+   "bytes": 891380
   },
   {
    "level": 17,
-   "bytes": 636603
+   "bytes": 859107
   },
   {
    "level": 18,
-   "bytes": 580286
+   "bytes": 793835
   }
  ],
- "totalBytes": 14477963
+ "totalBytes": 18527789
 }
