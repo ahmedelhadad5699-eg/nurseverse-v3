@@ -1,0 +1,48 @@
+// Phase 13 enrichment index — merged into lessons in catalog.ts.
+import type { EnrichmentMap } from './types';
+import { LEVEL_01_ENRICHMENT } from './level-01';
+import { LEVEL_03_ENRICHMENT } from './level-03';
+import { LEVEL_04_ENRICHMENT } from './level-04';
+import { LEVEL_05_ENRICHMENT } from './level-05';
+import { LEVEL_13_ENRICHMENT } from './level-13';
+import { LEVEL_14_ENRICHMENT } from './level-14';
+import { LEVEL_15_ENRICHMENT } from './level-15';
+import { LEVEL_16_ENRICHMENT } from './level-16';
+import { LEVEL_17_ENRICHMENT } from './level-17';
+import { LEVEL_18_ENRICHMENT } from './level-18';
+import { LEGACY_ENRICHMENT } from './legacy';
+import { EXTRA_SECTIONS } from './extra-sections';
+
+const BASE_ENRICHMENT: EnrichmentMap = {
+  ...LEVEL_01_ENRICHMENT,
+  ...LEVEL_03_ENRICHMENT,
+  ...LEVEL_04_ENRICHMENT,
+  ...LEVEL_05_ENRICHMENT,
+  ...LEVEL_13_ENRICHMENT,
+  ...LEVEL_14_ENRICHMENT,
+  ...LEVEL_15_ENRICHMENT,
+  ...LEVEL_16_ENRICHMENT,
+  ...LEVEL_17_ENRICHMENT,
+  ...LEVEL_18_ENRICHMENT,
+  ...LEGACY_ENRICHMENT,
+};
+
+// EXTRA_SECTIONS is spread last, merged per lesson id: every one of its ids
+// already has an enrichment entry (case study, objectives, extraSection), so
+// a plain spread would overwrite those and leave the lessons at 3 sections.
+// Merging appends the new section while preserving the existing entry.
+export const LESSON_ENRICHMENT: EnrichmentMap = {
+  ...BASE_ENRICHMENT,
+  ...Object.fromEntries(
+    Object.entries(EXTRA_SECTIONS).map(([id, extra]) => [
+      id,
+      {
+        ...BASE_ENRICHMENT[id],
+        extraSections: [
+          ...(BASE_ENRICHMENT[id]?.extraSections ?? []),
+          ...(extra.extraSections ?? []),
+        ],
+      },
+    ]),
+  ),
+};

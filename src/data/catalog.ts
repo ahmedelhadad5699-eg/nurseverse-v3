@@ -44,6 +44,7 @@ import { LEVEL_03_CONTENT } from './curriculum-content/level-03';
 import { LEVEL_03_QUIZZES } from './curriculum-content/level-03';
 import { LEVEL_01_EXT_CONTENT } from './curriculum-content/level-01-ext';
 import { LEVEL_01_EXT_QUIZZES } from './curriculum-content/level-01-ext';
+import { LESSON_ENRICHMENT } from './enrichment';
 
 export const ALL_LESSONS = orderLessons(fixLessonLevels([
   ...LESSONS,
@@ -67,7 +68,19 @@ export const ALL_LESSONS = orderLessons(fixLessonLevels([
   ...LEVEL_06_CONTENT,
   ...LEVEL_03_CONTENT,
   ...SPECIALTY_TRACKS.flatMap((track) => track.lessons),
-], OLD_LEVEL_TITLE).map((l) => ({ ...l, level: newLevel(l.level) })));
+], OLD_LEVEL_TITLE).map((l) => ({ ...l, level: newLevel(l.level) })).map((l) => {
+  // Phase 13 completeness enrichment: fill only fields the base lesson lacks.
+  const e = LESSON_ENRICHMENT[l.id];
+  if (!e) return l;
+  return {
+    ...l,
+    caseStudy: l.caseStudy ?? e.caseStudy,
+    learningObjectives: l.learningObjectives?.length ? l.learningObjectives : e.learningObjectives,
+    summary: l.summary ?? e.summary,
+    references: l.references?.length ? l.references : e.references,
+    sections: [...l.sections, ...(e.extraSection ? [e.extraSection] : []), ...(e.extraSections ?? [])],
+  };
+}));
 
 export const LESSON_NUMBER = buildLessonNumbers(ALL_LESSONS);
 
