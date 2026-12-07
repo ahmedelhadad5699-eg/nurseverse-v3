@@ -56,11 +56,14 @@ describe('Phase 9 identity tokens and contrast', () => {
       }
     }
     expect(contrast(COLORS.onCyan, COLORS.cyan)).toBeGreaterThanOrEqual(4.5);
+    // Filled destructive buttons/badges carry white text.
+    expect(contrast(COLORS.white, COLORS.dangerButton)).toBeGreaterThanOrEqual(4.5);
+    expect(contrast(COLORS.white, COLORS.badgeDanger)).toBeGreaterThanOrEqual(4.5);
   });
 
   it('does not reintroduce hard-coded colors in UI/screen/component code', () => {
     const root = path.join(__dirname, '..');
-    const dirs = ['src/ui', 'src/screens', 'src/components', 'src/commerce', 'src/partners', 'src/navigation'];
+    const dirs = ['src/ui', 'src/screens', 'src/components', 'src/commerce', 'src/partners', 'src/competitions', 'src/navigation'];
     const files = [...dirs.flatMap((dir) => sourceFiles(path.join(root, dir))), path.join(root, 'App.tsx')];
     const offenders: string[] = [];
 

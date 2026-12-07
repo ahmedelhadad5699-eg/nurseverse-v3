@@ -808,7 +808,7 @@ const styles = StyleSheet.create({
     marginTop: SPACING.md,
   },
   deleteButton: {
-    backgroundColor: COLORS.danger,
+    backgroundColor: COLORS.dangerButton,
     marginTop: SPACING.md,
   },
   deleteButtonText: {
@@ -817,6 +817,8 @@ const styles = StyleSheet.create({
     fontWeight: '700',
   },
   cancelButton: {
+    minHeight: 44,
+    justifyContent: 'center',
     marginTop: SPACING.sm,
     alignItems: 'center',
     paddingVertical: SPACING.sm,
@@ -827,6 +829,8 @@ const styles = StyleSheet.create({
     fontWeight: '700',
   },
   deleteLink: {
+    minHeight: 44,
+    justifyContent: 'center',
     marginTop: SPACING.md,
     alignItems: 'center',
     paddingVertical: SPACING.sm,

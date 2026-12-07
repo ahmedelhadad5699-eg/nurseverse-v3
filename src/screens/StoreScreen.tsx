@@ -671,6 +671,8 @@ const styles = StyleSheet.create({
     textAlign: 'center',
   },
   removeButton: {
+    minHeight: 44,
+    justifyContent: 'center',
     paddingHorizontal: SPACING.sm,
     paddingVertical: 6,
   },

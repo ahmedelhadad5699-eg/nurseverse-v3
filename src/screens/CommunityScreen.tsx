@@ -490,6 +490,8 @@ const styles = StyleSheet.create({
     marginTop: SPACING.sm,
   },
   joinButton: {
+    minHeight: 44,
+    justifyContent: 'center',
     backgroundColor: COLORS.cyan,
     borderRadius: RADIUS.pill,
     paddingHorizontal: SPACING.lg,
@@ -501,6 +503,8 @@ const styles = StyleSheet.create({
     fontWeight: '800',
   },
   joinedButton: {
+    minHeight: 44,
+    justifyContent: 'center',
     borderWidth: 1,
     borderColor: COLORS.cyan,
     borderRadius: RADIUS.pill,

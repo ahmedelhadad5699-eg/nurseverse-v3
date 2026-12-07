@@ -279,24 +279,26 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
   const footer = (
     <>
       <Text style={{ color: UI.muted, fontSize: 12, lineHeight: 18, textAlign: 'center', marginTop: 10 }}>
-        By creating an account you agree to the{' '}
-        <Text
-          style={{ color: UI.cyan, fontWeight: '700' }}
+        By creating an account you agree to the Terms of Use and Privacy Policy.
+      </Text>
+      <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center', gap: 16 }}>
+        <Pressable
           onPress={() => navigation?.navigate('Legal', { doc: 'terms' })}
           accessibilityRole="link"
+          accessibilityLabel="Terms of Use"
+          style={{ minHeight: 44, justifyContent: 'center', paddingHorizontal: 8 }}
         >
-          Terms of Use
-        </Text>{' '}
-        and{' '}
-        <Text
-          style={{ color: UI.cyan, fontWeight: '700' }}
+          <Text style={{ color: UI.cyan, fontSize: 12, fontWeight: '700' }}>Terms of Use</Text>
+        </Pressable>
+        <Pressable
           onPress={() => navigation?.navigate('Legal', { doc: 'privacy' })}
           accessibilityRole="link"
+          accessibilityLabel="Privacy Policy"
+          style={{ minHeight: 44, justifyContent: 'center', paddingHorizontal: 8 }}
         >
-          Privacy Policy
-        </Text>
-        .
-      </Text>
+          <Text style={{ color: UI.cyan, fontSize: 12, fontWeight: '700' }}>Privacy Policy</Text>
+        </Pressable>
+      </View>
       <Text style={{ color: UI.cyan, fontSize: 11, letterSpacing: 1.6, fontWeight: '600', textAlign: 'center', marginTop: 6 }}>
         BETTER NURSES  •  HEALTHIER TOMORROWS
       </Text>
@@ -360,7 +362,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
       {notice ? <Text style={{ color: UI.warn, fontSize: 12.5, fontWeight: '600', textAlign: 'center' }}>{notice}</Text> : null}
       <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center' }}>
         <Text style={{ color: UI.muted, fontSize: 13.5 }}>Already have an account? </Text>
-        <Pressable onPress={() => navigation?.navigate('SignIn')} accessibilityRole="button">
+        <Pressable onPress={() => navigation?.navigate('SignIn')} accessibilityRole="button" style={{ minHeight: 44, justifyContent: 'center' }}>
           <Text style={{ color: UI.cyan, fontSize: 13.5, fontWeight: '700' }}> Sign In →</Text>
         </Pressable>
       </View>

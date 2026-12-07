@@ -332,7 +332,7 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
 
         <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center' }}>
           <Text style={{ color: UI.muted, fontSize: 13.5 }}>New to NurseVerse? </Text>
-          <Pressable onPress={() => navigation?.navigate('CreateAccount')} accessibilityRole="button">
+          <Pressable onPress={() => navigation?.navigate('CreateAccount')} accessibilityRole="button" style={{ minHeight: 44, justifyContent: 'center' }}>
             <Text style={{ color: UI.cyan, fontSize: 13.5, fontWeight: '700' }}> Create account →</Text>
           </Pressable>
         </View>

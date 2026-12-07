@@ -141,9 +141,12 @@ on conflict (slug) do nothing;
   - `https://ahmedelhadad5699-eg.github.io/nurseverse-v3/`
   - `nurseverse://oauth`
 
-تسجيل الإيميل/كلمة المرور يعمل بعد ذلك. Google/Facebook لا يُفعَّلان في
-التطبيق إلا بعد تفعيلهما فعلياً في **Authentication → Providers** وضبط
-بياناتهما؛ لا نعلن تسجيلاً اجتماعياً قبل أن يعمل.
+تسجيل الإيميل/كلمة المرور يعمل بعد ذلك. على المشروع الحالي
+`tqdoaoubsiidslemwnpf`، Google مُفعَّل فعلياً في إعداد التطبيق، بينما
+Facebook ما زال معلّماً «Coming soon» حتى يصبح تطبيق Meta حياً. لو أنشأت
+مشروعاً جديداً، لا تُبقِ إعلان Google/Facebook في التطبيق إلا بعد تفعيلهما
+فعلياً في **Authentication → Providers** وضبط بياناتهما واختبارهما؛
+لا نعلن تسجيلاً اجتماعياً قبل أن يعمل.
 
 ### 3.5 امنح نفسك دور owner
 

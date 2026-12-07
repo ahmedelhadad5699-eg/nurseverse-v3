@@ -14,8 +14,8 @@ locked (`#04101F` / `#00E5FF`).
   contrast on every navy surface, hard-coded-color guard).
 - Web export: `bun run build:web` succeeds with bun only (legal HTML,
   content chunks, Expo export, HTML patch).
-- Entry bundle: **5,465,334 B raw / 1,174,636 B gzip**. `dist/` total
-  **45,566,575 B** across 204 files. For publishing the entry is split
+- Entry bundle: **5,466,091 B raw / 1,174,729 B gzip**. `dist/` total
+  **45,567,332 B** across 204 files. For publishing the entry is split
   at a Metro module boundary into `AppEntry-p9a.js` + `AppEntry-p9b.js`;
   both parts pass `node --check` and concatenate byte-for-byte to the
   exported entry.
@@ -43,12 +43,14 @@ locked (`#04101F` / `#00E5FF`).
 ## 1. Accessibility completion
 
 Systemic pass across `src/screens`, `src/components`, `src/ui`,
-`src/commerce`, `src/partners`, `src/navigation`, and `App.tsx`:
+`src/commerce`, `src/partners`, `src/competitions`, `src/navigation`,
+and `App.tsx`:
 
-- 361 pressable surfaces (226 `Pressable` + 135 `TouchableOpacity`) now
-  carry explicit roles; the source contains 464 `accessibilityRole`,
-  304 `accessibilityLabel`, 41 `accessibilityState`, 75 header roles,
-  16 progressbar roles, and 70 live regions.
+- 363 pressable surfaces (228 `Pressable` + 135 `TouchableOpacity`) now
+  carry explicit roles; the source contains 465 `accessibilityRole`,
+  315 `accessibilityLabel`, 55 `accessibilityState`, 75 header roles,
+  17 progressbar roles, and 70 live regions. Pressables without an
+  explicit label rely on their visible text as the accessible name.
 - Icon-only controls (menu, search, back/close, eye toggles, wishlist,
   edit pencils, pagination, send, clear search) have meaningful labels
   and 44×44 targets or equivalent hit slop.
@@ -73,13 +75,20 @@ Systemic pass across `src/screens`, `src/components`, `src/ui`,
   (42→44), steppers (32→44), drawer rows, small buttons/chips/rows in
   competitions/authoring/analytics, eye/wishlist/forgot-password/edit
   controls, and search-result rows meet 44px or equivalent hit slop.
+  The final audit also raised Store Remove, Community Join/Joined,
+  Settings/Profile Cancel and delete-link, auth footer account links,
+  and the Terms/Privacy links to 44px targets.
 - Decorative artwork, glows, mascot/confetti SVGs, and background images
   are hidden from assistive technology; meaningful images keep labels.
 - Contrast: muted text unified to `#8FB0CC`; danger text moved to
   `#FF8A8A` (5.99:1 on the lightest navy surface, versus 4.23:1 for the
-  old danger red). The Phase 9 test proves text, soft text, muted,
-  mutedDark, cyan, warning, success, and dangerText are all ≥4.5:1 on
-  background/surface/surface2/surface3, and on-cyan text is AA on cyan.
+  old danger red). A final audit found white text on filled danger
+  buttons/badges at only 3.21:1; filled destructive controls now use
+  the `dangerButton`/`badgeDanger` token `#C81E3A` (white text 5.67:1).
+  The Phase 9 test proves text, soft text, muted, mutedDark, cyan,
+  warning, success, and dangerText are all ≥4.5:1 on
+  background/surface/surface2/surface3, on-cyan text is AA on cyan, and
+  white text is AA on the filled danger tokens.
 
 Honest limit: this is a semantics + browser snapshot pass, not a test
 with a human using VoiceOver/TalkBack on Ahmed's phone. That remains a
@@ -95,7 +104,8 @@ gold, and parallel `COLORS`/`UI` token systems that had diverged.
 - `src/theme.ts` is now the single source: identity/artwork tokens
   (`onCyan`, `textSoft`, `textOnArtwork`, glass scale, `track`,
   `dividerGlass`, `borderGlass`, `borderArtwork`, `surfaceArtwork`,
-  `warningBorder`, `successBright`, `dangerText`, `badgeDanger`,
+  `warningBorder`, `successBright`, `dangerText`, `dangerButton`,
+  `badgeDanger`,
   `streak`), named `CATEGORY`/`BRAND`/`ART` palettes, `GRADIENTS`, and
   `cyanAlpha`/`whiteAlpha`/`blackAlpha` helpers.
 - Shell chrome converged to the locked pair: drawer/header background
@@ -106,8 +116,8 @@ gold, and parallel `COLORS`/`UI` token systems that had diverged.
   screens, components, commerce, partners, navigation, and `App.tsx`.
   Remaining grep hits in scoped code are only the locked pair inside
   explanatory comments and learner-facing Settings copy. A jest guard
-  (`src/theme.phase9.test.ts`) fails if a new hard-coded color appears
-  in scoped code.
+  (`src/theme.phase9.test.ts`, now including `src/competitions`) fails if
+  a new hard-coded color appears in scoped code.
 - `docs/DESIGN-GUARDRAILS.md` values were corrected to the unified
   tokens, with the rule that new literals outside `src/theme.ts` are
   drift and fail review. Files that cannot import the theme
@@ -121,7 +131,12 @@ gold, and parallel `COLORS`/`UI` token systems that had diverged.
 - The learning-reminders switch had no label; labelled with the honest
   no-system-notification disclosure.
 - Danger-red small text failed AA on the lightest navy surface;
-  migrated to `dangerText`.
+  migrated to `dangerText`. White text on filled danger buttons/badges
+  also failed AA (3.21:1); migrated to the `dangerButton` token
+  (5.67:1) and covered by the Phase 9 contrast test.
+- Final-audit touch targets below 44px (Store Remove, Community
+  Join/Joined, Cancel/delete links, auth footer and legal links) were
+  raised to 44px; the legal links became explicit 44px link targets.
 - `quizRunnerEvidence.test.tsx` left a TouchableOpacity animation alive
   past Jest teardown, turning an all-pass run into exit 1; the test now
   unmounts its renderers and the full suite exits 0.

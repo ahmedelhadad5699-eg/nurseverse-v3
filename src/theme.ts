@@ -44,7 +44,10 @@ export const COLORS = {
   warningBorder: 'rgba(255,176,32,0.50)',
   successBright: '#34D399',
   dangerText: '#FF8A8A',
-  badgeDanger: '#E5343F',
+  // Filled destructive controls/badges: white text on this red is 5.67:1
+  // (WCAG AA); white on COLORS.danger was only 3.21:1.
+  dangerButton: '#C81E3A',
+  badgeDanger: '#C81E3A',
   streak: '#FF7A18',
 } as const;
 
