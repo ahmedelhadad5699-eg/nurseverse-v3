@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>NurseVerse V3</title>
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  <link rel="shortcut icon" href="/nurseverse-v3/favicon.ico" /><style>html,body{background-color:#04101F;}</style><link rel="manifest" href="/nurseverse-v3/manifest.json" /><meta name="theme-color" content="#04101F" /><meta name="description" content="NurseVerse V3 — Global Nursing Education. 718-lesson curriculum, NCLEX diagnostics, clinical simulations and competency training, English first with Arabic underneath." /><link rel="apple-touch-icon" href="/nurseverse-v3/icon-192.png" /><meta name="mobile-web-app-capable" content="yes" /><meta name="apple-mobile-web-app-capable" content="yes" /><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" /><meta name="apple-mobile-web-app-title" content="NurseVerse" /><link rel="preload" href="/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf" as="font" type="font/ttf" crossorigin /></head>
+
+  <body>
+    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
+    <noscript>
+      You need to enable JavaScript to run this app.
+    </noscript>
+    <!-- The root element for your Expo app. -->
+    <div id="root"></div>
+  <script src="/nurseverse-v3/_expo/static/js/web/AppEntry-p9a.js" defer></script><script src="/nurseverse-v3/_expo/static/js/web/AppEntry-p9b.js" defer></script>
+
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/nurseverse-v3/sw.js').catch(function () {});
+  });
+}
+// Capture the install prompt so Settings can offer a real Install
+// button instead of relying on the browser menu alone.
+window.__nurseverseInstallPrompt = null;
+window.addEventListener('beforeinstallprompt', function (event) {
+  event.preventDefault();
+  window.__nurseverseInstallPrompt = event;
+});
+window.nurseverseInstall = function () {
+  var promptEvent = window.__nurseverseInstallPrompt;
+  if (!promptEvent) return Promise.resolve('unavailable');
+  window.__nurseverseInstallPrompt = null;
+  promptEvent.prompt();
+  return promptEvent.userChoice.then(function (choice) { return choice.outcome; });
+};
+</script>
+
+<script>
+(function () {
+  var base = '/nurseverse-v3';
+  function fix(a) {
+    var href = a.getAttribute('href');
+    if (!href || href.charAt(0) !== '/' || href.indexOf(base + '/') === 0) return;
+    a.setAttribute('href', base + href);
+  }
+  function scan() {
+    var links = document.querySelectorAll('a[href^="/"]');
+    for (var i = 0; i < links.length; i += 1) fix(links[i]);
+  }
+  document.addEventListener('DOMContentLoaded', scan);
+  if (document.readyState !== 'loading') scan();
+  new MutationObserver(scan).observe(document.documentElement, { childList: true, subtree: true });
+})();
+</script>
+</body>
+</html>
