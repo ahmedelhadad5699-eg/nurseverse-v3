@@ -52,6 +52,7 @@ import { useProgressOptional } from '../state/ProgressContext';
 import DebriefReflection from '../simulation/DebriefReflection';
 import SepsisSimPanel from './SepsisSimScreen';
 import AnaphylaxisSimPanel from './AnaphylaxisSimScreen';
+import StrokeSimPanel from './StrokeSimScreen';
 
 /** Simulation-seconds per real second. Labelled on screen. */
 const SIM_SPEED = 3;
@@ -79,11 +80,11 @@ const RHYTHM_LABEL: Record<string, { en: string; ar: string }> = {
   sinus: { en: 'Sinus rhythm with pulse — ROSC', ar: 'نظم جيبي مع نبض — عاد النبض' },
 };
 
-type SimScenarioId = 'code-blue' | 'sepsis' | 'anaphylaxis';
+type SimScenarioId = 'code-blue' | 'sepsis' | 'anaphylaxis' | 'stroke';
 
 const SCENARIO_PICKER: {
   id: SimScenarioId;
-  flag: 'codeBlueSimulation' | 'sepsisSimulation' | 'anaphylaxisSimulation';
+  flag: 'codeBlueSimulation' | 'sepsisSimulation' | 'anaphylaxisSimulation' | 'strokeSimulation';
   en: string;
   ar: string;
   title: string;
@@ -115,6 +116,15 @@ const SCENARIO_PICKER: {
     title: 'Anaphylaxis Simulation',
     subtitle:
       'Adrenaline-first anaphylaxis scenario — recognise, stop the trigger, call for help, IM adrenaline, position, oxygen, fluids, reassess.',
+  },
+  {
+    id: 'stroke',
+    flag: 'strokeSimulation',
+    en: 'Stroke',
+    ar: 'السكتة الدماغية',
+    title: 'Acute Stroke Simulation',
+    subtitle:
+      'BE-FAST recognition scenario — last-known-well, glucose check, NPO caution, urgent imaging escalation.',
   },
 ];
 
@@ -160,6 +170,8 @@ export default function CodeBlueSimScreen({ navigation }: { navigation?: Nav }) 
         <SepsisSimPanel navigation={navigation} />
       ) : active.id === 'anaphylaxis' ? (
         <AnaphylaxisSimPanel navigation={navigation} />
+      ) : active.id === 'stroke' ? (
+        <StrokeSimPanel navigation={navigation} />
       ) : (
         <CodeBlueScenario navigation={navigation} />
       )}

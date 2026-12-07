@@ -105,6 +105,12 @@ export const FEATURE_FLAGS = {
    */
   anaphylaxisSimulation: true,
   /**
+   * Acute Stroke 2D simulation (Phase 14). ON: BE-FAST recognition,
+   * last-known-well, glucose mimic check, NPO caution, urgent imaging
+   * escalation; results in learner progress. Educational only.
+   */
+  strokeSimulation: true,
+  /**
    * Live workshops / practical training for hospitals (goal 13,
    * foundation). OFF: no verified hospital/training partner, venue,
    * instructor or date exists, so no workshop may render or be

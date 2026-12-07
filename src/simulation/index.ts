@@ -5,5 +5,7 @@ export * from './sepsisScenario';
 export * from './sepsisEngine';
 export * from './anaphylaxisScenario';
 export * from './anaphylaxisEngine';
+export * from './strokeScenario';
+export * from './strokeEngine';
 export * from './progress';
 export * from './analytics';

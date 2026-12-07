@@ -12,6 +12,7 @@ import { LEVEL_17_ENRICHMENT } from './level-17';
 import { LEVEL_18_ENRICHMENT } from './level-18';
 import { LEGACY_ENRICHMENT } from './legacy';
 import { EXTRA_SECTIONS } from './extra-sections';
+import { PHASE14_DEEPENING } from './phase14-deepening';
 
 const BASE_ENRICHMENT: EnrichmentMap = {
   ...LEVEL_01_ENRICHMENT,
@@ -31,7 +32,7 @@ const BASE_ENRICHMENT: EnrichmentMap = {
 // already has an enrichment entry (case study, objectives, extraSection), so
 // a plain spread would overwrite those and leave the lessons at 3 sections.
 // Merging appends the new section while preserving the existing entry.
-export const LESSON_ENRICHMENT: EnrichmentMap = {
+const WITH_EXTRA: EnrichmentMap = {
   ...BASE_ENRICHMENT,
   ...Object.fromEntries(
     Object.entries(EXTRA_SECTIONS).map(([id, extra]) => [
@@ -40,6 +41,23 @@ export const LESSON_ENRICHMENT: EnrichmentMap = {
         ...BASE_ENRICHMENT[id],
         extraSections: [
           ...(BASE_ENRICHMENT[id]?.extraSections ?? []),
+          ...(extra.extraSections ?? []),
+        ],
+      },
+    ]),
+  ),
+};
+
+// Phase 14: deepen the 13 shortest specialty lessons, appending sections.
+export const LESSON_ENRICHMENT: EnrichmentMap = {
+  ...WITH_EXTRA,
+  ...Object.fromEntries(
+    Object.entries(PHASE14_DEEPENING).map(([id, extra]) => [
+      id,
+      {
+        ...WITH_EXTRA[id],
+        extraSections: [
+          ...(WITH_EXTRA[id]?.extraSections ?? []),
           ...(extra.extraSections ?? []),
         ],
       },

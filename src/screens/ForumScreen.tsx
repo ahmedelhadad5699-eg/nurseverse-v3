@@ -26,6 +26,7 @@ import {
 } from '../community/social';
 import { canPickImageFile, pickImageFile } from '../community/shareLink';
 import PostCard from '../community/PostCard';
+import { StoriesQaPanels } from '../community/StoriesQaPanels';
 import {
   ForumNotificationsPanel,
   MemberProfilePanel,
@@ -315,6 +316,8 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
           <StatCard label="Groups joined" value={String(forum.joinedGroupIds.length)} />
           <StatCard label="Following" value={String(forum.followedAuthorKeys.length)} />
         </View>
+
+        <StoriesQaPanels author={authorName} />
 
         <Card style={styles.localNote}>
           <Text style={styles.localNoteText}>

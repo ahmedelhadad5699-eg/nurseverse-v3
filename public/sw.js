@@ -9,7 +9,7 @@
      unhashed chunk filenames never pin stale curriculum forever.
    - Hashed bundle/assets (/_expo/, /assets/): cache first.
    - Legal pages and manifest: stale-while-revalidate. */
-const CACHE = 'nurseverse-v3-v5';
+const CACHE = 'nurseverse-v3-v6';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './privacy.html', './terms.html', './data-deletion.html'];
 // scripts/patch-web-html.mjs replaces this empty list in dist/sw.js with
 // the exact hashed bundle + icon-font URLs from the exported index.html,

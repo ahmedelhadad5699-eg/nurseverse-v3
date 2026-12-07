@@ -19,7 +19,7 @@ const STATUS_COLORS: Record<string, string> = {
   'Not Started': COLORS.muted,
 };
 
-export default function LessonRow({ title, subtitle, progress, status, onPress }: LessonRowProps) {
+function LessonRow({ title, subtitle, progress, status, onPress }: LessonRowProps) {
   const pct = Math.round(progress * 100);
   const statusColor = status ? STATUS_COLORS[status] ?? COLORS.muted : COLORS.muted;
   return (
@@ -86,3 +86,6 @@ const styles = StyleSheet.create({
     marginTop: SPACING.xs,
   },
 });
+
+// Phase 14 performance: lesson rows render in long lists.
+export default React.memo(LessonRow);

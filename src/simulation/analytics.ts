@@ -22,6 +22,7 @@ export const SIMULATION_SCENARIO_LABELS: Record<SimulationScenarioId, Bilingual>
   'code-blue': { en: 'Code Blue', ar: 'توقف القلب' },
   sepsis: { en: 'Sepsis', ar: 'الإنتان' },
   anaphylaxis: { en: 'Anaphylaxis', ar: 'التأق' },
+  stroke: { en: 'Acute Stroke', ar: 'السكتة الدماغية الحادة' },
 };
 
 /** Engine outcome strings → learner-facing labels. Unknown values pass through. */

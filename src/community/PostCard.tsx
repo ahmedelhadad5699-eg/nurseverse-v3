@@ -39,7 +39,7 @@ export interface PostCardProps {
   children?: React.ReactNode;
 }
 
-export default function PostCard({
+function PostCard({
   post,
   groups,
   forum,
@@ -467,3 +467,6 @@ const styles = StyleSheet.create({
   feedback: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, lineHeight: 19, marginTop: SPACING.sm },
   copyLink: { color: COLORS.muted, fontSize: FONT_SIZE.xs, marginTop: 2 },
 });
+
+// Phase 14 performance: post cards render in long feeds.
+export default React.memo(PostCard);

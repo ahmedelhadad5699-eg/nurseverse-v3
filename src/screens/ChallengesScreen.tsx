@@ -31,6 +31,7 @@ import Card from '../components/Card';
 import Chip from '../components/Chip';
 import EmptyState from '../components/EmptyState';
 import ProgressRing from '../components/ProgressRing';
+import AdaptiveLeagueCard from '../components/AdaptiveLeagueCard';
 import ScreenShell from '../components/ScreenShell';
 import SectionHeader from '../components/SectionHeader';
 import { DECK_INDEX, QUIZ_INDEX } from '../data/catalog-index';
@@ -112,7 +113,7 @@ function buildFeatured(): FeaturedChallenge[] {
 }
 
 export function ChallengesManage({ navigation }: ChallengesScreenProps) {
-  const { activityDays, quizAttempts, quizBestScores } = useProgressOptional();
+  const { activityDays, quizAttempts, quizBestScores, completedLessonIds } = useProgressOptional();
   const [filter, setFilter] = useState<Filter>('All');
   const [store, setStore] = useState<ChallengeStore>({ completions: [] });
   const [storeLoaded, setStoreLoaded] = useState(false);
@@ -249,6 +250,12 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
           <Text style={sharedStyles.outlineButtonText}>Review today’s deck</Text>
         </TouchableOpacity>
       </Card>
+
+      <AdaptiveLeagueCard
+        activityDays={activityDays}
+        quizAttempts={quizAttempts}
+        completedLessonCount={completedLessonIds.size}
+      />
 
       <SectionHeader title="Streak Challenge" />
       <Card style={styles.streakCard}>
