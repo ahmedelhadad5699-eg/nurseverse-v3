@@ -15,7 +15,7 @@ const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './ico
 // the exact hashed bundle + icon-font URLs from the exported index.html,
 // so a single first visit precaches everything the shell needs offline.
 // The publish step rewrites the bundle entries to the split p9a/p9b parts.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-4437e235191b3f06d13de5efe7faa536.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-p11a.js","/nurseverse-v3/_expo/static/js/web/AppEntry-p11b.js","/nurseverse-v3/_expo/static/js/web/AppEntry-p11c.js","/nurseverse-v3/_expo/static/js/web/AppEntry-p11d.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
