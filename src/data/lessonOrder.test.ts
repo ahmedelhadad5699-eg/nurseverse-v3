@@ -45,17 +45,24 @@ describe('older lessons sit in their topic level', () => {
 });
 
 describe('level teaching order', () => {
-  it('starts with fundamentals then foundations, ends with leadership, research and advanced practice', () => {
-    expect(LEVEL_TEACHING_ORDER).toEqual([5, 1, 2, 3, 4, 6, 7, 8, 9, 15, 10, 11, 12, 13, 14, 16, 17, 18]);
+  it('starts with foundations then fundamentals, ends with leadership, research and advanced practice', () => {
+    // Owner decision أحمد 2026-12-07: swap displayed Levels 1/2; perioperative
+    // (original L15) back after emergency (original L14) for logical order.
+    expect(LEVEL_TEACHING_ORDER).toEqual([1, 5, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]);
     expect(CURRICULUM_LEVELS.map((l) => l.number)).toEqual(Array.from({ length: 18 }, (_, i) => i + 1));
-    expect(CURRICULUM_LEVELS[0].title).toBe('Fundamentals of Nursing Practice');
-    expect(CURRICULUM_LEVELS[1].title).toBe('Nursing Foundations & Professional Identity');
+    expect(CURRICULUM_LEVELS[0].title).toBe('Nursing Foundations & Professional Identity');
+    expect(CURRICULUM_LEVELS[1].title).toBe('Fundamentals of Nursing Practice');
+    expect(CURRICULUM_LEVELS[13].title).toBe('Emergency, Trauma & Critical Care');
+    expect(CURRICULUM_LEVELS[14].title).toBe('Perioperative, Oncology, Palliative & Rehabilitation Nursing');
     expect(new Set(LEVEL_TEACHING_ORDER).size).toBe(18);
   });
   it('keeps lesson ids and quiz links; only the level number changes', () => {
     const l = ALL_LESSONS.find((x) => x.id === 'NV-L05-001')!;
-    expect(l.level).toBe(1);
+    expect(l.level).toBe(2);
     expect(l.levelId).toBe('L05');
+    const f = ALL_LESSONS.find((x) => x.id === 'NV-L01-001')!;
+    expect(f.level).toBe(1);
+    expect(f.levelId).toBe('L01');
   });
   it('every lesson level exists and every level has its lessons', () => {
     for (const l of ALL_LESSONS) expect(l.level).toBeGreaterThanOrEqual(1);

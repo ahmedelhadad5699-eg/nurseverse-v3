@@ -109,7 +109,7 @@ describe('SkillGalaxyScreen', () => {
     let text = allText(root);
     expect(text).toContain('Skill Galaxy');
     expect(text).toContain('0 of 18 levels lit');
-    expect(text).toContain('Fundamentals of Nursing Practice');
+    expect(text).toContain('Nursing Foundations & Professional Identity');
     expect(text).toContain('Core competencies');
 
     await pressByLabelPrefix(root, 'Level 2,');

@@ -23,11 +23,18 @@ function render(element: React.ReactElement): Renderer {
 }
 
 const PHRASE: Record<NuraState, string> = {
+  welcome: 'welcoming you',
   idle: 'ready to learn',
   happy: 'happy',
+  joyful: 'joyful',
   encouraging: 'encouraging you',
+  sad: 'sad with you',
   celebrating: 'celebrating',
   thinking: 'thinking',
+  reading: 'reading with you',
+  teaching: 'teaching you',
+  laptop: 'studying with you',
+  sleeping: 'sleeping',
 };
 
 describe('Nura mascot', () => {
@@ -41,8 +48,8 @@ describe('Nura mascot', () => {
     expect(root.props.accessibilityRole).toBe('image');
     expect(root.props.accessibilityLabel).toContain('Nura');
     expect(root.props.accessibilityLabel).toContain(PHRASE[state]);
-    // Vector artwork is present (cap cross / stethoscope paths), not a raster.
-    expect(r.root.findAll((n) => n.props && typeof n.props.d === 'string').length).toBeGreaterThan(5);
+    // Owner character-sheet pose artwork is present as an image.
+    expect(r.root.findAll((n) => n.props && n.props.source !== undefined && n.props.resizeMode === 'contain').length).toBeGreaterThan(0);
     TestRenderer.act(() => r.unmount());
   });
 
@@ -72,11 +79,9 @@ describe('Nura mascot', () => {
     tap();
     expect(r.root.findByProps({ testID: 'nura' }).props.accessibilityLabel).toContain('happy');
     tap();
+    expect(r.root.findByProps({ testID: 'nura' }).props.accessibilityLabel).toContain('joyful');
+    tap();
     expect(r.root.findByProps({ testID: 'nura' }).props.accessibilityLabel).toContain('celebrating');
-    TestRenderer.act(() => {
-      r.root.findByProps({ testID: 'nura' }).props.onPress();
-    });
-    expect(r.root.findByProps({ testID: 'nura' }).props.accessibilityLabel).toContain('thinking');
     // A new controlled state (next quiz answer) wins over the tap cycle.
     TestRenderer.act(() => {
       r.update(<Nura state="encouraging" tapCycle />);

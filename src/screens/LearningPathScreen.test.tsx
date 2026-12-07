@@ -17,7 +17,8 @@ describe('LearningPathScreen data', () => {
     expect(rows).toHaveLength(18);
     // Same source as the home screen: the lessons that actually open.
     expect(rows.reduce((n, r) => n + r.total, 0)).toBe(TOTAL_LESSONS);
-    expect(rows[0].total).toBe(45);
+    expect(rows[0].total).toBe(32); // display Level 1 = L01 (30) + 2 legacy, owner order 2026-12-07
+    expect(rows[1].total).toBe(45); // display Level 2 = L05 (44) + pharm-01
     expect(currentLevelOf(rows)?.level).toBe(1);
     expect(rows.every((r) => r.done === 0 && r.pct === 0)).toBe(true);
   });

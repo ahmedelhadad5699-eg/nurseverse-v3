@@ -60,7 +60,7 @@ export default function WelcomeScreen({ navigation }: WelcomeScreenProps) {
             hero is Nura, the original interactive nurse companion — tap
             her and she reacts. The wordmark below carries the brand name;
             BrandMark remains the locked logo in headers. */}
-        <Nura state="idle" tapCycle size={isSmall ? 128 : isWide ? 176 : 152} />
+        <Nura state="welcome" tapCycle size={isSmall ? 128 : isWide ? 176 : 152} />
         <Text
           style={{
             color: UI.cyan,

@@ -33,12 +33,24 @@ const RAW_LEVELS: CurriculumLevel[] = [
 ];
 
 /**
- * Teaching order (owner decision, أحمد 2026-12-04). Lists the ORIGINAL level
- * numbers in the order they are taught. Level ids (L01..L18), lesson ids, quiz
- * links and progress do not change; only the number shown and the sort order.
- * To change the sequence, edit this one list.
+ * Teaching order (owner decision, أحمد 2026-12-07, superseding 2026-12-04).
+ * Lists the ORIGINAL level numbers in the order they are taught. Level ids
+ * (L01..L18), lesson ids, quiz links and progress (keyed by lesson id) do
+ * not change; only the number shown and the sort order.
+ *
+ * Logical audit 2026-12-07: أحمد asked to swap displayed Levels 1 and 2 and
+ * verify all 18 are logically ordered. Display Level 1 is now Nursing
+ * Foundations & Professional Identity (orientation/ethics/role first),
+ * Level 2 Fundamentals of Nursing Practice (core bedside skills early),
+ * then body science (anatomy), microbiology/infection control, health
+ * assessment, pharmacology, nutrition/elimination, Adult Health I-II,
+ * maternal, pediatric, mental health, community, emergency/critical,
+ * perioperative/oncology/palliative/rehabilitation (moved back after
+ * emergency — it was displayed 10th, before maternal, which broke the
+ * specialty progression), leadership, evidence-based practice/research,
+ * and advanced/global practice last.
  */
-export const LEVEL_TEACHING_ORDER = [5, 1, 2, 3, 4, 6, 7, 8, 9, 15, 10, 11, 12, 13, 14, 16, 17, 18];
+export const LEVEL_TEACHING_ORDER = [1, 5, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18];
 /** original level number -> new level number */
 export const NEW_LEVEL_OF: Record<number, number> = Object.fromEntries(
   LEVEL_TEACHING_ORDER.map((old, i) => [old, i + 1]),

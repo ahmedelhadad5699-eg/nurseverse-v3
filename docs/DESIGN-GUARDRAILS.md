@@ -204,9 +204,13 @@ Verified state at `main` `3c7cea565a250450c083b362cf1e3e378437dadd`:
 - **Stable IDs:** level IDs `L01`–`L18` and lesson IDs `NV-Lxx-yyy`
   (sequential within original level) never change, are never reused, and
   key progress, quiz links (`quiz-NV-…`), illustrations and shared links.
-- **Teaching order (owner decision, Ahmed, 2026-12-04,** recorded in
-  `src/data/curriculum/levels.ts`**):** display order is original levels
-  `[5,1,2,3,4,6,7,8,9,15,10,11,12,13,14,16,17,18]`. Only the displayed
+- **Teaching order (owner decision, Ahmed, 2026-12-07,** superseding
+  2026-12-04, recorded in `src/data/curriculum/levels.ts`**):** display
+  order is original levels
+  `[1,5,2,3,4,6,7,8,9,10,11,12,13,14,15,16,17,18]` — displayed Levels
+  1/2 swapped (Foundations & Professional Identity first, Fundamentals of
+  Nursing Practice second) and Perioperative (L15) moved back after
+  Emergency (L14) after a logical-order audit of all 18. Only the displayed
   number and sort order change; IDs/counts/titles/progress do not. This is
   **not** a violation of 18/718 — the index, counts and tests above prove
   preservation. `LEVEL_TEACHING_ORDER` is the single edit point; changing
@@ -216,17 +220,16 @@ Verified state at `main` `3c7cea565a250450c083b362cf1e3e378437dadd`:
   `surg-*`, `onc-*`, `ob-*`, `peds-*`, `neph-*`, `mh-*`, `comm-*`,
   `home-*`, `emerg-*`, `crit-*`, `icu-*`), verified in
   `src/data/catalog-index.ts` (751 rows: 718 `NV-` + 33 legacy) and
-  `src/data/lessonOrder.test.ts`. Display "Level 1 = 45" is original L05
-  (44) + `pharm-01`; it is **not** L01, whose curriculum count remains 30
-  (display Level 2 shows 32 = L01 30 + 2 legacy).
+  `src/data/lessonOrder.test.ts`. Display "Level 2 = 45" is original L05
+  (44) + `pharm-01`; display Level 1 shows 32 = L01 30 + 2 legacy.
 
 Confusion risks that every agent must actively prevent:
 
-1. **Display number ≠ ID.** Learners see "Level 1 · Fundamentals…" while
-   its lessons are `NV-L05-*`; "Level 15 · Emergency…" holds `NV-L14-*`;
-   "Level 10 · Perioperative…" holds `NV-L15-*`. Never expose raw IDs as
+1. **Display number ≠ ID.** Learners see "Level 2 · Fundamentals…" while
+   its lessons are `NV-L05-*`; "Level 14 · Emergency…" holds `NV-L14-*`;
+   "Level 15 · Perioperative…" holds `NV-L15-*`. Never expose raw IDs as
    if they were level numbers, and in commits/docs always say which
-   numbering you mean ("display Level 1 (L05)").
+   numbering you mean ("display Level 2 (L05)").
 2. **Two totals.** 718 = curriculum size; 751 = openable lessons including
    legacy. Any learner-facing total must be labelled so the two never
    appear to contradict (e.g. progress "x / 751 lessons" is openable
