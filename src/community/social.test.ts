@@ -22,6 +22,7 @@ import {
   reactionTotal,
   searchCommunity,
   trendingPosts,
+  unansweredPosts,
   unreadNotificationCount,
   validateImageUri,
 } from './social';
@@ -195,5 +196,20 @@ describe('notifications, moderation queue, sync queue', () => {
     expect(queue).toHaveLength(2);
     expect(queue[0].detail).toBe('support');
     expect(dequeueSync(queue, 'reaction', 'p1')).toHaveLength(1);
+  });
+});
+
+describe('unanswered posts queue (Phase 15)', () => {
+  it('keeps only posts with zero stored + present replies, order preserved', () => {
+    const a = post({ id: 'a', comments: 0 });
+    const b = post({ id: 'b', comments: 2 });
+    const c = post({ id: 'c', comments: 0 });
+    const d = post({ id: 'd', comments: 0 });
+    const result = unansweredPosts([a, b, c, d], { c: [reply()] });
+    expect(result.map((p) => p.id)).toEqual(['a', 'd']);
+  });
+
+  it('empty feed stays honestly empty', () => {
+    expect(unansweredPosts([], {})).toEqual([]);
   });
 });

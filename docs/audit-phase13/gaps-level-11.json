@@ -1,0 +1,65 @@
+[
+ {
+  "id": "peds-01",
+  "title": "Paediatric Assessment: Children Are Not Small Adults",
+  "unit": "Pediatrics",
+  "gaps": [
+   "sections<4"
+  ],
+  "sectionTitles": [
+   "How children differ",
+   "Assessing the child and the family",
+   "Assessment through play and the parent knowledge"
+  ],
+  "keyPoints": [
+   "Narrower, higher airway that blocks easily; infants are nose breathers",
+   "Faster heart and respiratory rates; faster heat and fluid loss",
+   "Doses and fluids are weight-based — accurate weight is a safety step",
+   "Assess in the parent’s arms when possible; watch first, touch last",
+   "Ask about feeding, urine output, immunisations and allergies",
+   "Match language to age; adolescents need privacy and direct talk"
+  ]
+ },
+ {
+  "id": "peds-02",
+  "title": "Fever and Dehydration in Children",
+  "unit": "Pediatrics",
+  "gaps": [
+   "sections<4"
+  ],
+  "sectionTitles": [
+   "Assessing fever",
+   "Dehydration and oral rehydration",
+   "Teaching parents the return visit"
+  ],
+  "keyPoints": [
+   "Fever is 38.0 °C or higher; its height alone does not show severity",
+   "Judge the child, not the number: alertness, colour, breathing, feeding, urine",
+   "Red flags: under 3 months, above 40 °C, stiff neck, non-fading rash, seizure",
+   "Children dehydrate fast: small reserves, vomiting and diarrhoea tip them over",
+   "ORS in small frequent sips is first treatment for mild to moderate dehydration",
+   "Severe signs — lethargy, almost no urine, fast weak pulse — are an emergency"
+  ]
+ },
+ {
+  "id": "neph-02",
+  "title": "Dialysis Principles and Vascular Access Care",
+  "unit": "Dialysis & Nephrology",
+  "gaps": [
+   "sections<4"
+  ],
+  "sectionTitles": [
+   "How the two dialyses differ",
+   "The access is a lifeline",
+   "Protecting access between sessions"
+  ],
+  "keyPoints": [
+   "Haemodialysis: external filter, ~3 sessions a week",
+   "Peritoneal dialysis: daily home exchanges via a catheter",
+   "Watch hypotension in HD; peritonitis is the PD enemy",
+   "Check thrill and bruit; their loss can mean clotting",
+   "No BP, blood draws or IVs in the fistula arm — ever",
+   "Catheter lumens are for dialysis access only"
+  ]
+ }
+]

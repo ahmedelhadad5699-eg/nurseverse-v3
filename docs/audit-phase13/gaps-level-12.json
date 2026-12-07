@@ -1,0 +1,44 @@
+[
+ {
+  "id": "mh-01",
+  "title": "Therapeutic Communication in Mental Health",
+  "unit": "Mental Health",
+  "gaps": [
+   "sections<4"
+  ],
+  "sectionTitles": [
+   "Principles of therapeutic communication",
+   "De-escalation in a crisis",
+   "Listening as a clinical skill"
+  ],
+  "keyPoints": [
+   "Open questions, listening without interrupting, reflecting back",
+   "Calm tone, same level, comfortable distance, culturally fitting eye contact",
+   "No judging, arguing or false reassurance; silence is a tool",
+   "Stay calm, keep distance and an exit, do not crowd or touch without need",
+   "Acknowledge feeling, set one clear limit, offer a choice",
+   "Call for help early; debrief and document after the crisis"
+  ]
+ },
+ {
+  "id": "mh-02",
+  "title": "Suicide Risk Assessment and Safety Planning",
+  "unit": "Mental Health",
+  "gaps": [
+   "sections<4"
+  ],
+  "sectionTitles": [
+   "Assessing risk",
+   "Safety planning and what to do now",
+   "Building a safety plan the person will actually use"
+  ],
+  "keyPoints": [
+   "Asking about suicide does not cause it — it opens the door to help",
+   "Ask directly, then explore frequency, plan, means and previous attempts",
+   "Higher risk: previous attempt, specific plan, hopelessness, isolation, substance use",
+   "Safety plan made together: warning signs, coping, contacts, safer environment",
+   "Never leave a person at immediate risk alone — stay and involve the team at once",
+   "No one who disclosed suicidal thoughts leaves without a plan and a next contact"
+  ]
+ }
+]

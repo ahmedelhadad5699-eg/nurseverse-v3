@@ -1,0 +1,25 @@
+[
+ {
+  "id": "anat-01",
+  "title": "Anatomy & Physiology Overview",
+  "unit": "Body Systems",
+  "gaps": [
+   "thin:341w"
+  ],
+  "sectionTitles": [
+   "From cells to systems",
+   "Homeostasis",
+   "Why this matters at the bedside",
+   "From cells to systems",
+   "Homeostasis and why nurses watch it"
+  ],
+  "keyPoints": [
+   "Cells → tissues → organs → systems",
+   "Eleven body systems work together, never in isolation",
+   "One system failing shows up as symptoms in another",
+   "Homeostasis keeps temperature, pH, glucose and electrolytes stable",
+   "Feedback loops correct drift automatically",
+   "Disease is often failed homeostasis; nursing helps restore it"
+  ]
+ }
+]

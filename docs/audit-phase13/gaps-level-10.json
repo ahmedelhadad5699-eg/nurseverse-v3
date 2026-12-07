@@ -1,0 +1,44 @@
+[
+ {
+  "id": "ob-01",
+  "title": "Normal Labour: Stages and Nursing Support",
+  "unit": "Obstetrics & Maternity",
+  "gaps": [
+   "sections<4"
+  ],
+  "sectionTitles": [
+   "The four stages of labour",
+   "Supporting the woman in labour",
+   "Reading progress without rushing labour"
+  ],
+  "keyPoints": [
+   "Stage 1: dilatation to 10 cm (latent, then active); Stage 2: birth of the baby",
+   "Stage 3: birth of the placenta; Stage 4: first 1–2 hours after birth",
+   "Monitor mother (vitals, contractions, pain, urine) and baby (heart rate, movements)",
+   "Continuous presence, calm explanation, respect for choices",
+   "Movement and upright positions can shorten stage 1 and ease pain",
+   "Watch for heavy bleeding, headache with visual change, or a falling fetal heart rate"
+  ]
+ },
+ {
+  "id": "ob-02",
+  "title": "Postpartum Haemorrhage: Recognise and Act",
+  "unit": "Obstetrics & Maternity",
+  "gaps": [
+   "sections<4"
+  ],
+  "sectionTitles": [
+   "What it is and why it happens",
+   "Recognise it and act",
+   "The four Ts at the bedside"
+  ],
+  "keyPoints": [
+   "PPH: 500 mL or more after vaginal birth, 1000 mL or more after caesarean",
+   "Four Ts: Tone (atony, commonest), Trauma, Tissue, Thrombin",
+   "Active management of the third stage reduces the risk",
+   "Early warnings: tachycardia, pallor, restlessness, soft boggy uterus",
+   "Call for help, lie flat, massage the uterus, empty bladder, measure loss, IV access",
+   "Do not wait for blood pressure to fall — it drops late"
+  ]
+ }
+]

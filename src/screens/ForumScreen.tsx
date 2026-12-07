@@ -21,6 +21,7 @@ import {
   deriveMembers,
   postAuthorKey,
   trendingPosts,
+  unansweredPosts,
   validateImageUri,
   type ReplyNode,
 } from '../community/social';
@@ -47,7 +48,7 @@ interface ForumScreenProps {
   navigation?: AppNavigation;
 }
 
-type FeedSort = 'newest' | 'trending' | 'saved' | 'following';
+type FeedSort = 'newest' | 'trending' | 'saved' | 'following' | 'unanswered';
 
 /**
  * Forum (goal 5) — Facebook-like system inside the NurseVerse identity.
@@ -125,6 +126,7 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
       return matchesGroup && matchesQuery;
     });
     if (sort === 'saved') list = list.filter((p) => forum.savedPostIds.includes(p.id));
+    if (sort === 'unanswered') list = unansweredPosts(list, forum.replies);
     if (sort === 'following') {
       list = list.filter((p) => {
         const key = postAuthorKey(p);
@@ -579,6 +581,7 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
               ['trending', 'Trending'],
               ['following', 'Following'],
               ['saved', 'Saved'],
+              ['unanswered', `Unanswered (${unansweredPosts(visiblePosts, forum.replies).length})`],
             ] as [FeedSort, string][]
           ).map(([value, label]) => (
             <Chip key={value} label={label} selected={sort === value} onPress={() => setSort(value)} />
@@ -608,7 +611,9 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
                   ? 'No saved posts yet — tap Save on any post and it collects here.'
                   : sort === 'following'
                     ? 'No posts from people you follow yet. Follow an identifiable author from their post and their posts collect here.'
-                    : 'Try a different search, sort or group.'
+                    : sort === 'unanswered'
+                      ? 'No unanswered posts — every visible post already has at least one reply. Nice work, community.'
+                      : 'Try a different search, sort or group.'
             }
             actionLabel={visiblePosts.length === 0 ? 'Write a post' : undefined}
             onAction={visiblePosts.length === 0 ? () => setComposerOpen(true) : undefined}

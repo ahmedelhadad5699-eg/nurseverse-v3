@@ -1,0 +1,88 @@
+[
+ {
+  "id": "comm-01",
+  "title": "Immunisation: The Nurse’s Role",
+  "unit": "Community Health",
+  "gaps": [
+   "sections<4"
+  ],
+  "sectionTitles": [
+   "How vaccines protect",
+   "Cold chain, consent and aftercare",
+   "When the cold chain or the record is in doubt"
+  ],
+  "keyPoints": [
+   "Vaccines train immunity without causing the disease",
+   "Herd immunity protects people who cannot be vaccinated",
+   "Five rights before every vaccine: person, vaccine, dose, route and site, time",
+   "Cold chain: most vaccines stay at 2–8 °C; never use an out-of-range or expired vaccine",
+   "Explain benefits and side effects, check allergies, get informed consent",
+   "Observe for 15 minutes after vaccinating; record vaccine, batch, site and date"
+  ]
+ },
+ {
+  "id": "comm-02",
+  "title": "Home Visiting and Health Promotion",
+  "unit": "Community Health",
+  "gaps": [
+   "sections<4"
+  ],
+  "sectionTitles": [
+   "The home visit",
+   "Health promotion and referral",
+   "Turning what you see at home into a workable plan"
+  ],
+  "keyPoints": [
+   "A home visit shows how the person really lives, eats, moves and manages medicines",
+   "Introduce yourself, explain why you are there, ask permission first",
+   "Assess the person, the home and the support — never judge the home",
+   "Health promotion: plain teaching, small keepable changes, linking to services",
+   "Check understanding with teach-back, not \"Do you understand?\"",
+   "Refer beyond your role and agree the next contact before you leave"
+  ]
+ },
+ {
+  "id": "home-01",
+  "title": "The Safe Home Visit and Medicines Management",
+  "unit": "Home Care",
+  "gaps": [
+   "sections<4",
+   "thin:327w"
+  ],
+  "sectionTitles": [
+   "Assess the environment and the person",
+   "Medicines for older adults at home",
+   "The brown-bag review, done properly"
+  ],
+  "keyPoints": [
+   "Scan every home for falls, fire and hygiene risks",
+   "Assess the person with ward-round rigour",
+   "Plan your own safety; report neglect through safeguarding",
+   "Brown-bag review: what they take vs what is prescribed",
+   "Anticoagulants, insulin, opioids and digoxin are high-alert",
+   "One teaching change per visit; ask about falls and confusion"
+  ]
+ },
+ {
+  "id": "home-02",
+  "title": "Family Carers and Recognising Deterioration",
+  "unit": "Home Care",
+  "gaps": [
+   "sections<4",
+   "thin:328w"
+  ],
+  "sectionTitles": [
+   "Supporting the family carer",
+   "Deterioration outside hospital",
+   "Knowing the baseline so change is visible"
+  ],
+  "keyPoints": [
+   "Assess the carer: exhaustion, pain, mood, isolation",
+   "Carer breakdown usually hospitalises two people",
+   "Teach skills in short sessions; link to respite support",
+   "Deterioration shows as change from baseline — family worry is data",
+   "New confusion: think infection, hypoxia, sugar, dehydration, drugs",
+   "Know the escalation route before you need it"
+  ]
+ }
+]

@@ -7,5 +7,7 @@ export * from './anaphylaxisScenario';
 export * from './anaphylaxisEngine';
 export * from './strokeScenario';
 export * from './strokeEngine';
+export * from './miScenario';
+export * from './miEngine';
 export * from './progress';
 export * from './analytics';

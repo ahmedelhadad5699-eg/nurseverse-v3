@@ -1,0 +1,1005 @@
+[
+ {
+  "id": "NV-L04-001",
+  "title": "Conducting the Health History Interview",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What a complete health history contains",
+   "Questioning technique that gets a usable answer",
+   "Adapting the interview to the patient in front of you",
+   "Closing, documenting and protecting the patient"
+  ],
+  "keyPoints": [
+   "The history is subjective data that only the patient can supply",
+   "Record the chief complaint in the patient’s exact words",
+   "An allergy entry needs the reaction, not only the drug name",
+   "Open-ended questions first, closed questions to confirm detail",
+   "Reflection and clarification test meaning instead of assuming it",
+   "Leading and accusatory questions distort what the patient reports"
+  ]
+ },
+ {
+  "id": "NV-L04-002",
+  "title": "Review of Systems Across Body Systems",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What the review of systems is for",
+   "Screening questions system by system",
+   "Separating red flags from background noise",
+   "Recording the findings and passing them on"
+  ],
+  "keyPoints": [
+   "It screens for symptoms by system; it is not an examination",
+   "Cross-system patterns are the most useful output",
+   "Every positive answer earns a focused follow-up question",
+   "Constitutional symptoms often point to serious systemic illness",
+   "Ask about function as well as sensation, for example walking distance",
+   "The order is fixed so nothing is skipped under time pressure"
+  ]
+ },
+ {
+  "id": "NV-L04-003",
+  "title": "Inspection, Palpation, Percussion and Auscultation",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Inspection comes first and costs nothing",
+   "Palpation: light before deep",
+   "Percussion: turning sound into information",
+   "Auscultation: the right piece for the right sound"
+  ],
+  "keyPoints": [
+   "Look before you touch, with good light and side-to-side comparison",
+   "Asymmetry is a more reliable cue than an absolute value",
+   "Smell belongs to inspection and can suggest ketones or infection",
+   "Finger pads, warm hands, light then deep",
+   "Examine the tender area last and watch the face",
+   "Deep palpation of a pulsating abdominal mass is unsafe"
+  ]
+ },
+ {
+  "id": "NV-L04-004",
+  "title": "Measuring and Interpreting Vital Signs",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Temperature: route changes the reading",
+   "Pulse: rate, rhythm, strength and deficit",
+   "Respiration and oxygen saturation",
+   "Blood pressure measured so the number means something"
+  ],
+  "keyPoints": [
+   "Fever is 38.0 Celsius or above by oral measurement",
+   "Tympanic and temporal readings fall in shock",
+   "Route and recent drinks change the oral reading",
+   "Rate 60 to 100 per minute at rest in adults",
+   "Compare apical and radial for a full minute when irregular",
+   "A rising pulse may be the earliest sign of hypovolaemia"
+  ]
+ },
+ {
+  "id": "NV-L04-005",
+  "title": "Recognising Trends in Vital Signs",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "A normal number can still be abnormal for this patient",
+   "What a deteriorating trend looks like",
+   "Measurement error that looks like a trend",
+   "Communicating a trend, not a number"
+  ],
+  "keyPoints": [
+   "Reference ranges describe populations, not individuals",
+   "Establish and record a baseline at admission",
+   "Judge every later reading against that baseline",
+   "Respiratory rate rises before saturation falls",
+   "Falling blood pressure is a late sign",
+   "Urine output below 0.5 mL/kg/hour signals poor renal perfusion"
+  ]
+ },
+ {
+  "id": "NV-L04-006",
+  "title": "Pain Assessment Using PQRST",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Why pain needs a structure",
+   "PQRST element by element",
+   "What PQRST leaves out",
+   "Documenting and reassessing"
+  ],
+  "keyPoints": [
+   "Self-report is the most reliable measure of pain",
+   "Untreated pain causes atelectasis, immobility and delayed healing",
+   "A repeatable structure makes the description usable by others",
+   "P is what provokes and what palliates the pain",
+   "Q uses the patient’s own descriptive words",
+   "T covers onset, duration and night-time waking"
+  ]
+ },
+ {
+  "id": "NV-L04-007",
+  "title": "Selecting and Using Pain Rating Scales",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Self-report scales for adults",
+   "Scales for patients who cannot use numbers",
+   "Choosing the tool for this patient",
+   "Interpreting, reassessing and staying safe"
+  ],
+  "keyPoints": [
+   "Numeric 0 to 10 is the default for adults who can use numbers",
+   "Record the name of the scale with the score",
+   "About two points is the threshold for meaningful change",
+   "FACES for children from about three years",
+   "FLACC and PAINAD score behaviour when self-report is impossible",
+   "Vital signs never replace a pain report"
+  ]
+ },
+ {
+  "id": "NV-L04-008",
+  "title": "Performing a Head-to-Toe Assessment",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "The sequence and its logic",
+   "General survey, head and neck",
+   "Chest, heart, abdomen and limbs",
+   "Neurological check, skin and recording"
+  ],
+  "keyPoints": [
+   "Fixed order: general, head, neck, chest, heart, abdomen, limbs, neuro, skin, back",
+   "Done on admission, at shift start for unstable patients, and on any reported change",
+   "Five to ten minutes once practised",
+   "General survey comes before hands-on examination",
+   "Pupil size, equality and reaction are recorded together",
+   "Hoarseness or drooling after neck surgery threatens the airway"
+  ]
+ },
+ {
+  "id": "NV-L04-009",
+  "title": "Cardiovascular Assessment",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "The focused cardiovascular history",
+   "Inspection and palpation of the circulation",
+   "Signs that cardiac output is falling",
+   "Recognising heart failure at the bedside"
+  ],
+  "keyPoints": [
+   "Ask about orthopnoea, night-time gasping and exercise tolerance",
+   "Record hypertension, diabetes, smoking and kidney disease as risk modifiers",
+   "What the patient can no longer do measures cardiac reserve",
+   "Jugular venous pressure is measured at 45 degrees",
+   "A displaced apical impulse suggests cardiac enlargement",
+   "Record oedema grade and extent, not just presence"
+  ]
+ },
+ {
+  "id": "NV-L04-010",
+  "title": "Auscultating Heart Sounds",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Where to listen",
+   "The two sounds you should always identify",
+   "Extra sounds and murmurs",
+   "Technique that makes the findings reliable"
+  ],
+  "keyPoints": [
+   "Aortic is right second space, pulmonic left second space",
+   "The mitral area is the fifth space at the midclavicular line",
+   "Use the same order every time so change stands out",
+   "S1 is atrioventricular valve closure, loudest at the apex",
+   "S2 is semilunar valve closure, loudest at the base",
+   "A physiological split of S2 widens on inspiration"
+  ]
+ },
+ {
+  "id": "cardio-01",
+  "title": "Cardiac Assessment: Heart Sounds & Pulses",
+  "unit": "Cardiovascular Assessment",
+  "gaps": [
+   "caseStudy",
+   "objectives",
+   "summary",
+   "references"
+  ],
+  "sectionTitles": [
+   "What are S1 and S2?",
+   "Where to listen",
+   "Palpating peripheral pulses",
+   "Red flags to report",
+   "Listening systematically",
+   "Assessing pulses"
+  ],
+  "keyPoints": [
+   "S1 = AV valves close (systole) · S2 = semilunar valves close (diastole)",
+   "Listen at the apex for S1 and at the base for S2",
+   "Diaphragm for high-pitched sounds, bell for low-pitched sounds",
+   "Five areas: aortic, pulmonic, Erb’s point, tricuspid, mitral",
+   "Patient at 30–45 degrees in a quiet room",
+   "Grade pulses 0 (absent) to 4+ (bounding)"
+  ]
+ },
+ {
+  "id": "cardio-02",
+  "title": "ECG Essentials for Nurses",
+  "unit": "Cardiovascular Assessment",
+  "gaps": [
+   "caseStudy",
+   "objectives",
+   "summary",
+   "references"
+  ],
+  "sectionTitles": [
+   "Reading an ECG strip",
+   "Rhythms you must recognise",
+   "Potassium and the ECG",
+   "A systematic strip read in six steps",
+   "ST changes and when to escalate"
+  ],
+  "keyPoints": [
+   "Order: rate, rhythm, P wave, PR interval, QRS, ST segment, T wave",
+   "Normal: regular, P before every QRS, narrow QRS",
+   "Always compare the tracing with the patient",
+   "Atrial fibrillation: irregularly irregular, no distinct P waves",
+   "Ventricular tachycardia: fast, wide-complex — can collapse the patient",
+   "Complete heart block: P waves and QRS march independently"
+  ]
+ },
+ {
+  "id": "NV-L04-011",
+  "title": "Respiratory Assessment",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Rate, rhythm, depth and effort",
+   "Inspection and palpation of the chest",
+   "Cough and sputum tell you what is happening",
+   "Recognising hypoxia and distress"
+  ],
+  "keyPoints": [
+   "Count for a full minute before touching the patient",
+   "Accessory muscle use, retractions and nasal flaring mean increased work",
+   "Loss of accessory muscle use in exhaustion is deterioration",
+   "Barrel chest reflects chronic hyperinflation",
+   "Fremitus rises over consolidation and falls over fluid or air",
+   "Tracheal deviation is a red flag for a large collection or collapse"
+  ]
+ },
+ {
+  "id": "NV-L04-012",
+  "title": "Auscultating Breath Sounds",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "A listening routine you repeat exactly",
+   "Normal sounds and where they belong",
+   "What abnormal sounds are telling you",
+   "Recording, repeating and escalating"
+  ],
+  "keyPoints": [
+   "Apices to bases, anterior then posterior, always side to side",
+   "Mouth breathing makes breath sounds clearer",
+   "One full inspiration and expiration at every site",
+   "Vesicular sounds have a longer inspiration and fill most of the lung",
+   "Bronchovesicular sounds sit near the sternum and between the scapulae",
+   "Bronchial sounds peripherally mean consolidated lung"
+  ]
+ },
+ {
+  "id": "NV-L04-013",
+  "title": "Neurological Assessment and the Glasgow Coma Scale",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Consciousness is the first thing to establish",
+   "Scoring the Glasgow Coma Scale correctly",
+   "Pupils, power and the rest of the screen",
+   "Escalating a neurological change"
+  ],
+  "keyPoints": [
+   "Consciousness changes before other neurological signs",
+   "Voice, then pain, then no response orders the assessment",
+   "New confusion is deterioration until proven otherwise",
+   "Eyes 4 to 1, verbal 5 to 1, motor 6 to 1",
+   "Record the components with the total, always",
+   "An intubated patient scores verbal 1T"
+  ]
+ },
+ {
+  "id": "NV-L04-014",
+  "title": "Assessing the Cranial Nerves",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Twelve nerves, one short screen",
+   "Screening nerves I to VI",
+   "Screening nerves VII to XII",
+   "Turning findings into a plan"
+  ],
+  "keyPoints": [
+   "Each nerve can be screened with a simple request",
+   "III, IV and VI move the eye; V and VII serve the face",
+   "Sensory, motor or mixed tells you what to test",
+   "H-pattern eye movement screens III, IV and VI together",
+   "Test facial sensation over all three divisions of V",
+   "Drooping lid with an outward-downward eye suggests III palsy"
+  ]
+ },
+ {
+  "id": "NV-L04-015",
+  "title": "Abdominal Assessment",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Prepare, then change the usual order",
+   "What inspection shows before you touch",
+   "Bowel sounds and bruits",
+   "Percussion, palpation and the findings that cannot wait"
+  ],
+  "keyPoints": [
+   "Inspect, auscultate, percuss, palpate: hearing comes before touching",
+   "Supine with knees bent relaxes the abdominal wall",
+   "Use the same quadrant order every time",
+   "A rigid abdomen that does not move with breathing suggests peritonitis",
+   "Note the direction of flow in dilated abdominal veins",
+   "Ask the patient to cough to reveal a hernia"
+  ]
+ },
+ {
+  "id": "NV-L04-016",
+  "title": "Musculoskeletal Assessment",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What a musculoskeletal assessment covers",
+   "Grading strength and range of motion",
+   "Joint findings that point to a diagnosis",
+   "Gait, falls and safe movement"
+  ],
+  "keyPoints": [
+   "Inspect, palpate, then test active before passive movement",
+   "Compare both sides for swelling and wasting",
+   "Function at home is the outcome that matters",
+   "Zero to five grades, three means antigravity only",
+   "Passive greater than active points to tendon or muscle",
+   "Record pain-limited movement as pain-limited, not weak"
+  ]
+ },
+ {
+  "id": "NV-L04-017",
+  "title": "Skin Assessment and Lesion Description",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Inspect the whole skin, not the visible part",
+   "Describing a lesion so another nurse sees it",
+   "Pressure injury and moisture damage",
+   "Recording, preventing and escalating"
+  ],
+  "keyPoints": [
+   "Undress, good light, compare sides, examine every pressure area",
+   "Moisture damage starts in skin folds",
+   "Score and record a validated risk tool",
+   "Size in centimetres, plus shape, colour, border and distribution",
+   "A vesicle is small and fluid filled; a pustule contains pus",
+   "Record primary lesion and secondary change together"
+  ]
+ },
+ {
+  "id": "NV-L04-018",
+  "title": "Assessing Peripheral Pulses and Oedema",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Pulses, sites and grading",
+   "Grading oedema consistently",
+   "One swollen leg is a different problem from two",
+   "What not to do, and what to record"
+  ],
+  "keyPoints": [
+   "Grade 0 to 4+ and record the grade with the site",
+   "Asymmetry matters more than the absolute grade",
+   "Use a Doppler before concluding a pulse is absent",
+   "1+ to 4+ reflects depth and how long the pit lasts",
+   "Press over bone for five seconds and record site and extent",
+   "Bedbound patients collect oedema over the sacrum"
+  ]
+ },
+ {
+  "id": "NV-L04-019",
+  "title": "Focused Versus Comprehensive Assessment",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Four kinds of assessment",
+   "How to choose",
+   "A focused assessment still sees the whole patient",
+   "Recording scope and switching upwards"
+  ],
+  "keyPoints": [
+   "Comprehensive on admission and when unstable",
+   "Focused goes deep on one system or problem",
+   "Emergency assessment covers ABC and disability only",
+   "Match depth to presentation, setting and time",
+   "Chest pain: focused cardiac now, comprehensive when stable",
+   "Postoperative return needs a full check of every immediate risk"
+  ]
+ },
+ {
+  "id": "NV-L04-020",
+  "title": "Assessing the Older Adult",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What changes with age and what that changes in you",
+   "Illness that does not look like illness",
+   "Adapting the technique",
+   "Frailty, risk and what the patient wants"
+  ],
+  "keyPoints": [
+   "Reduced clearance makes drug effects last longer",
+   "Thirst and fever responses are blunted",
+   "A normal temperature is less reassuring in an older adult",
+   "Geriatric syndromes replace classic symptoms",
+   "Delirium fluctuates over hours and signals an acute cause",
+   "Dementia is chronic and progressive, delirium is acute"
+  ]
+ },
+ {
+  "id": "NV-L04-021",
+  "title": "The Nursing Process: Assessment, Diagnosis, Planning, Implementation and Evaluation",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "One cycle, five steps",
+   "From data to a diagnosis",
+   "Planning and implementing",
+   "Evaluation closes or reopens the loop"
+  ],
+  "keyPoints": [
+   "Assessment, diagnosis, planning, implementation, evaluation",
+   "The cycle loops back whenever data or outcomes change",
+   "Each step produces something the next step can use",
+   "Cluster cues before naming a diagnosis",
+   "Name the human response, not the medical disease",
+   "A diagnosis must be treatable by nursing interventions"
+  ]
+ },
+ {
+  "id": "NV-L04-022",
+  "title": "Formulating NANDA Nursing Diagnoses",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What makes a nursing diagnosis",
+   "The three parts and when one is missing",
+   "Building and testing the statement",
+   "A diagnosis is only useful if it drives the plan"
+  ],
+  "keyPoints": [
+   "It names a response, not a disease",
+   "Standardised labels make the plan portable between nurses",
+   "The label comes from the NANDA taxonomy",
+   "Problem, related factor, defining characteristics",
+   "Risk diagnoses have two parts and no as-evidenced-by",
+   "Health-promotion diagnoses state readiness"
+  ]
+ },
+ {
+  "id": "NV-L04-023",
+  "title": "Writing SMART Goals for Patient Care",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Why a goal has to be measurable",
+   "The five elements, one at a time",
+   "Realistic, patient-centred and staged",
+   "Evaluating and revising"
+  ],
+  "keyPoints": [
+   "A measurable goal can be judged by anyone on the team",
+   "Goals carry patient priorities into the plan",
+   "A goal is an outcome, not an action",
+   "Specific, measurable, achievable, relevant, time-bound",
+   "Measurable needs a number, threshold or observable state",
+   "A vague goal cannot be evaluated by anyone"
+  ]
+ },
+ {
+  "id": "NV-L04-024",
+  "title": "Developing an Individualised Care Plan",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What a care plan is made of",
+   "From findings to an individual plan",
+   "Choosing interventions that will actually work",
+   "Evaluation criteria and keeping the plan alive"
+  ],
+  "keyPoints": [
+   "Diagnoses, goals, interventions with rationale, evaluation criteria",
+   "The format varies but the content does not",
+   "Its purpose is continuity between shifts",
+   "Every diagnosis traces back to cues and forward to a goal",
+   "Individualising means fitting the patient’s real circumstances",
+   "Record what the patient has agreed to"
+  ]
+ },
+ {
+  "id": "NV-L04-025",
+  "title": "Prioritising Care with the ABCDE Framework",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Why airway comes first, always",
+   "Airway and breathing",
+   "Circulation and disability",
+   "Exposure, reassessment and escalation"
+  ],
+  "keyPoints": [
+   "Airway obstruction kills within minutes, so it comes first",
+   "Repeat the sequence after each intervention",
+   "It is a sequence of actions, not a checklist",
+   "Inability to speak in a sentence signals severe breathing difficulty",
+   "Sit up and give oxygen to the prescribed target",
+   "Falling saturation on oxygen needs immediate help"
+  ]
+ },
+ {
+  "id": "NV-L04-026",
+  "title": "Applying Maslow Hierarchy to Care Priorities",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "The hierarchy in one paragraph",
+   "Using it to rank a list of diagnoses",
+   "Where the model does not fit",
+   "Explaining priorities to patients and families"
+  ],
+  "keyPoints": [
+   "Physiological needs sit at the base",
+   "Safety includes infection and injury prevention",
+   "A patient in physiological distress cannot engage in higher-level teaching",
+   "Pain is physiological and ranks high, not last",
+   "Safety-level risks come after physiological needs",
+   "Ranking first does not mean ignoring the rest"
+  ]
+ },
+ {
+  "id": "NV-L04-027",
+  "title": "Tanner Model of Clinical Judgment",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Four phases that repeat",
+   "Noticing depends on what you already know",
+   "Interpreting: three ways of reasoning",
+   "Responding and reflecting"
+  ],
+  "keyPoints": [
+   "Noticing, interpreting, responding, reflecting",
+   "The phases repeat through every shift",
+   "One weak phase spoils the decision",
+   "Knowledge and experience shape what is seen",
+   "A documented baseline makes change visible",
+   "Deliberate rounding widens noticing"
+  ]
+ },
+ {
+  "id": "NV-L04-028",
+  "title": "The NCSBN Clinical Judgment Measurement Model",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "The six skills and why they matter",
+   "Recognise, analyse and prioritise",
+   "Generate, act and evaluate",
+   "Applying the model to a case"
+  ],
+  "keyPoints": [
+   "Recognise, analyse, prioritise, generate, act, evaluate",
+   "Clinical judgment is now assessed directly",
+   "A failure in one skill spoils the outcome",
+   "Filter relevant cues from background findings",
+   "Link cues to each other and to conditions",
+   "Rank hypotheses by danger and likelihood"
+  ]
+ },
+ {
+  "id": "NV-L04-029",
+  "title": "Recognising Clinical Deterioration",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Deterioration rarely announces itself",
+   "The signs to look for deliberately",
+   "Why deterioration gets missed",
+   "What to do the moment you suspect it"
+  ],
+  "keyPoints": [
+   "Compensation keeps familiar numbers normal while the patient worsens",
+   "Respiratory rate rises first",
+   "The earliest signs are the easiest to dismiss",
+   "Rising rate, oxygen need, confusion and oliguria are the core early signs",
+   "A patient who stops complaining may be exhausted",
+   "Intuition is a valid reason to reassess fully"
+  ]
+ },
+ {
+  "id": "NV-L04-030",
+  "title": "Early Warning Scores and Escalation",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What an early warning score does",
+   "Thresholds, response and single parameters",
+   "What the score cannot do",
+   "Escalating so that something happens"
+  ],
+  "keyPoints": [
+   "One number from routine observations",
+   "Points rise with distance from normal ranges",
+   "The score standardises who responds and how fast",
+   "Bands map to graded observation and review levels",
+   "Single parameters can trigger action on their own",
+   "The response is agreed before the emergency"
+  ]
+ },
+ {
+  "id": "cardio-03",
+  "title": "Cardiac Emergencies: Chest Pain & Heart Failure",
+  "unit": "Cardiovascular Assessment",
+  "gaps": [
+   "caseStudy",
+   "objectives",
+   "summary",
+   "references",
+   "sections<4",
+   "thin:223w"
+  ],
+  "sectionTitles": [
+   "Chest pain: act fast",
+   "Heart failure: signs to recognise",
+   "What the nurse does first"
+  ],
+  "keyPoints": [
+   "Crushing chest pain + radiation to jaw/arm + sweating/nausea = possible MI",
+   "Stop activity, sit the patient down, assess ABCs and vital signs",
+   "Obtain a 12-lead ECG and notify the physician immediately",
+   "Hallmarks: orthopnea, paroxysmal nocturnal dyspnea, ankle edema, raised JVP",
+   "Sudden weight gain (2 kg in 2 days) means fluid retention — report it",
+   "Fatigue and a persistent cough are common early signs"
+  ]
+ },
+ {
+  "id": "NV-L04-031",
+  "title": "SBAR Handover Communication",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Why four parts",
+   "What goes in each part",
+   "Saying it out loud",
+   "Confirming and recording"
+  ],
+  "keyPoints": [
+   "Situation first, because the reason for the call matters most",
+   "Background is limited to what interprets the situation",
+   "It ends with a specific request",
+   "Situation: one sentence with the immediate problem",
+   "Assessment: current values, the trend and your interpretation",
+   "Recommendation: what you need and by when"
+  ]
+ },
+ {
+  "id": "NV-L04-032",
+  "title": "Documenting Assessment Findings Accurately",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What a record is for",
+   "Writing facts, not impressions",
+   "The errors that cause the most harm",
+   "Recording that protects the patient and the nurse"
+  ],
+  "keyPoints": [
+   "Communication, legal record and quality data at once",
+   "Write for a reader who was not present",
+   "Care is incomplete until it is recorded",
+   "Objective findings with times, not opinions",
+   "Quote the patient when their words matter",
+   "Avoid vague terms and ambiguous abbreviations"
+  ]
+ },
+ {
+  "id": "NV-L04-033",
+  "title": "Distinguishing Objective and Subjective Data",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "The two categories",
+   "Why the distinction matters",
+   "The grey areas",
+   "Applying it at the bedside"
+  ],
+  "keyPoints": [
+   "Subjective data comes from the patient and is authoritative",
+   "Objective data is measurable and verifiable by another person",
+   "Both are needed and neither replaces the other",
+   "Mixing them corrupts both the record and the reasoning",
+   "Subjective-only diagnoses are unverified",
+   "Objective-only diagnoses can miss the patient’s actual problem"
+  ]
+ },
+ {
+  "id": "NV-L04-034",
+  "title": "Clustering Data to Identify Patient Problems",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Why single findings mislead",
+   "How to build a cluster",
+   "From cluster to hypothesis",
+   "Validating and revising"
+  ],
+  "keyPoints": [
+   "One abnormal value has many possible causes",
+   "Cluster findings that share an underlying process",
+   "The cluster narrows the differential",
+   "Look across systems for supporting cues",
+   "Conflicting cues are information, not noise",
+   "Keep the supporting evidence so reasoning can be followed"
+  ]
+ },
+ {
+  "id": "NV-L04-035",
+  "title": "Evaluating Outcomes and Revising the Care Plan",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Evaluation is a comparison, not an opinion",
+   "Judging honestly",
+   "Analysing why a goal was not met",
+   "Recording and carrying the result forward"
+  ],
+  "keyPoints": [
+   "Compare the actual outcome with the goal at the stated time",
+   "Three judgments: met, partially met, unmet",
+   "Each judgment needs evidence",
+   "An honest unmet goal informs the next shift",
+   "Partial achievement is the commonest outcome",
+   "Judge against the criterion, not against effort"
+  ]
+ },
+ {
+  "id": "NV-L04-036",
+  "title": "Critical Thinking in Everyday Nursing Decisions",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What critical thinking looks like on a ward",
+   "Questioning assumptions, including your own",
+   "Evidence, inference and the limits of both",
+   "Reflecting, debriefing and learning from near misses"
+  ],
+  "keyPoints": [
+   "A set of practised habits, not a personality trait",
+   "It shows in small everyday checks",
+   "Not acting on the first explanation is part of it",
+   "Verify the assumptions that carry risk",
+   "A normal-range value may still be abnormal for this patient",
+   "Tradition is not evidence"
+  ]
+ },
+ {
+  "id": "NV-L04-037",
+  "title": "Delegation and Prioritisation in a Busy Shift",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Deciding what comes first",
+   "The five rights of delegation",
+   "What must never be delegated",
+   "Running the shift"
+  ],
+  "keyPoints": [
+   "Sort by threat, then time sensitivity, then preference",
+   "A deteriorating patient outranks scheduled tasks",
+   "Write the order down and rewrite it when things change",
+   "The task must be within the delegate’s scope",
+   "Accountability stays with the delegating nurse",
+   "Missing supervision makes the delegation unsafe"
+  ]
+ },
+ {
+  "id": "NV-L04-038",
+  "title": "Recognising and Responding to Sepsis Warning Signs",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What sepsis is and why speed matters",
+   "The signs, including the ones that are easy to miss",
+   "The first actions",
+   "After the first hour"
+  ],
+  "keyPoints": [
+   "Sepsis is organ dysfunction from a dysregulated infection response",
+   "Delay in antibiotics increases mortality in septic shock",
+   "The nurse usually recognises the pattern first",
+   "Respiratory rate, mental state and blood pressure are the key screening signs",
+   "Fever may be absent, and a low temperature is also concerning",
+   "Oliguria and mottled skin are organ dysfunction signs"
+  ]
+ },
+ {
+  "id": "NV-L04-039",
+  "title": "Assessing Falls Risk and Planning Prevention",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Assessing risk with a tool and with your eyes",
+   "Intrinsic and extrinsic factors",
+   "Prevention matched to the risk",
+   "After a fall"
+  ],
+  "keyPoints": [
+   "Assess on admission and after any change",
+   "Score falls history, confusion, medicines, vision, continence and gait",
+   "Look for environmental hazards the tool cannot see",
+   "Sedatives, diuretics and postural hypotension are common contributors",
+   "Most falls have several causes at once",
+   "Prevention must be multifactorial"
+  ]
+ },
+ {
+  "id": "NV-L04-040",
+  "title": "Handover at the Bedside: Involving the Patient",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What bedside handover changes",
+   "The structure to use",
+   "Protecting privacy without excluding the patient",
+   "When the patient disagrees or cannot take part"
+  ],
+  "keyPoints": [
+   "The patient hears the plan and can correct errors",
+   "Meeting the patient beats reading about them",
+   "Privacy risk makes structure essential",
+   "Introduce, explain and use SBAR",
+   "Invite the patient to correct anything disputed",
+   "End with safety checks that need a second pair of eyes"
+  ]
+ },
+ {
+  "id": "NV-L04-041",
+  "title": "Clinical Integration and Case Synthesis in Health Assessment",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "From findings to a pattern",
+   "Reasoning forwards and backwards",
+   "Finding the discriminating detail",
+   "Presenting the synthesis"
+  ],
+  "keyPoints": [
+   "Group findings that share a cause",
+   "A pattern tells you what to check next",
+   "Synthesis drives priority, not paperwork",
+   "Forward reasoning builds a hypothesis from findings",
+   "Backward reasoning checks for findings that should be there",
+   "Be willing to drop a hypothesis"
+  ]
+ },
+ {
+  "id": "NV-L04-042",
+  "title": "Health Assessment Review, Exam Preparation and Safety Synthesis",
+  "unit": "Health Assessment & Clinical Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "A revision structure that works",
+   "The sequences worth knowing cold",
+   "Answering an assessment question",
+   "Safety synthesis for the whole course"
+  ],
+  "keyPoints": [
+   "Close the notes and write the sequence from memory",
+   "Space the systems over days",
+   "Test the comfortable topics hardest",
+   "Airway, breathing, circulation come first",
+   "Inspect, palpate, percuss, auscultate the abdomen",
+   "Write out the sequences you tend to reverse"
+  ]
+ }
+]

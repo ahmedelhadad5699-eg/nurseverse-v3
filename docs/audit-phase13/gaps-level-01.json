@@ -1,0 +1,47 @@
+[
+ {
+  "id": "found-01",
+  "title": "Introduction to Nursing",
+  "unit": "Nursing Foundations",
+  "gaps": [
+   "thin:308w"
+  ],
+  "sectionTitles": [
+   "What is nursing?",
+   "Roles of the nurse",
+   "Professional standards and ethics",
+   "The nursing process: ADPIE",
+   "A short history of modern nursing"
+  ],
+  "keyPoints": [
+   "Nursing covers health promotion, illness prevention, care and advocacy",
+   "It combines clinical science with critical thinking and compassion",
+   "Nurses care for individuals, families and communities",
+   "Caregiver, educator, advocate, communicator, coordinator, leader",
+   "Teaching patients and families is a core nursing role",
+   "Advocacy means speaking up for patients who cannot speak for themselves"
+  ]
+ },
+ {
+  "id": "found-02",
+  "title": "Vital Signs: The Basics",
+  "unit": "Nursing Foundations",
+  "gaps": [
+   "thin:218w"
+  ],
+  "sectionTitles": [
+   "Why vital signs matter",
+   "Normal adult ranges",
+   "Measuring technique",
+   "Red flags to report"
+  ],
+  "keyPoints": [
+   "Five vital signs: temperature, pulse, respiration, blood pressure, SpO2",
+   "Trends matter more than single readings",
+   "Early changes warn of deterioration before it is visible",
+   "Temperature 36.5–37.5 °C · Pulse 60–100/min · Respirations 12–20/min",
+   "Blood pressure below 120/80 mmHg · SpO2 95% or higher",
+   "Pain, fever, exercise and medicines shift the normal ranges"
+  ]
+ }
+]

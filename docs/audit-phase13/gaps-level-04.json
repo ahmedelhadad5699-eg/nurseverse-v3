@@ -1,0 +1,48 @@
+[
+ {
+  "id": "micro-01",
+  "title": "Microorganisms & the Chain of Infection",
+  "unit": "Microbiology",
+  "gaps": [
+   "thin:334w"
+  ],
+  "sectionTitles": [
+   "Meet the microbes",
+   "The chain of infection",
+   "Who is most at risk?",
+   "Breaking the chain in practice",
+   "Healthcare-associated infections"
+  ],
+  "keyPoints": [
+   "Bacteria live independently; viruses need a host cell",
+   "Fungi and parasites are the other main groups",
+   "Normal flora protect us and can be disturbed by antibiotics",
+   "Six links: agent, reservoir, exit, transmission, entry, host",
+   "Breaking any single link stops infection",
+   "Hand hygiene is the most powerful break in the chain"
+  ]
+ },
+ {
+  "id": "micro-02",
+  "title": "Infection Control: Standard Precautions & Hand Hygiene",
+  "unit": "Infection Control",
+  "gaps": [
+   "thin:342w"
+  ],
+  "sectionTitles": [
+   "Standard precautions",
+   "Hand hygiene: the five moments",
+   "PPE and sharps safety",
+   "The five moments for hand hygiene",
+   "Gloves, gowns and sharps safety"
+  ],
+  "keyPoints": [
+   "Standard precautions apply to every patient, every time",
+   "Treat all blood and body fluids as potentially infectious",
+   "Add contact, droplet or airborne precautions when indicated",
+   "Five moments: before touch, before aseptic task, after fluid risk, after touch, after surroundings",
+   "Alcohol rub for clean hands; soap and water when visibly soiled",
+   "Hand hygiene is the single most effective infection-control measure"
+  ]
+ }
+]

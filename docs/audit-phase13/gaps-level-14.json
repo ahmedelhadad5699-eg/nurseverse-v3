@@ -1,0 +1,46 @@
+[
+ {
+  "id": "emerg-02",
+  "title": "Shock: Recognition and First Response",
+  "unit": "Emergency",
+  "gaps": [
+   "sections<4",
+   "thin:336w"
+  ],
+  "sectionTitles": [
+   "What shock is and its types",
+   "Recognise it and act",
+   "Why normal blood pressure can hide shock"
+  ],
+  "keyPoints": [
+   "Shock = blood flow failing to meet tissue oxygen needs",
+   "Four types: hypovolaemic, cardiogenic, distributive, obstructive",
+   "Early shock can hide behind a normal blood pressure",
+   "Early signs: tachycardia, cool clammy skin, delayed refill, confusion, low urine output",
+   "Hypotension is a late sign — do not wait for it",
+   "Call for help, airway, oxygen, lie flat, stop bleeding, IV access, monitor"
+  ]
+ },
+ {
+  "id": "icu-02",
+  "title": "Mechanical Ventilation Basics for Nurses",
+  "unit": "Critical Care (ICU)",
+  "gaps": [
+   "sections<4",
+   "thin:348w"
+  ],
+  "sectionTitles": [
+   "Modes and settings",
+   "Alarms, suction and VAP prevention",
+   "Alarms are a differential diagnosis, not a nuisance"
+  ],
+  "keyPoints": [
+   "Controlled modes deliver set breaths; support modes assist the patient",
+   "Tidal volume is often 6–8 mL/kg of predicted body weight",
+   "PEEP keeps alveoli open at the end of each breath",
+   "Check the patient first, then the circuit, then the machine",
+   "High pressure = obstruction; low pressure = leak or disconnection",
+   "VAP bundle: head up 30–45°, oral care, daily sedation review"
+  ]
+ }
+]

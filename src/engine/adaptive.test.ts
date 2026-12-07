@@ -1,6 +1,8 @@
 import {
   LEAGUE_TIERS,
   adaptiveSummary,
+  daysToNextFreeze,
+  weeklyActivity,
   bestStreakDays,
   difficultyBandFor,
   freezesEarned,
@@ -240,5 +242,51 @@ describe('leagueForProgress / adaptiveSummary', () => {
     expect(summary.recommendation.band).toBe('advanced');
     expect(summary.streak.currentStreak).toBe(2);
     expect(summary.league.xp).toBe(130); // 9*10 + 2*20
+  });
+});
+
+describe('weeklyActivity / daysToNextFreeze (Phase 15)', () => {
+  const today = '2026-12-08';
+
+  it('counts real active days in the last 7, oldest first, goal labelled', () => {
+    const w = weeklyActivity(
+      ['2026-12-02', '2026-12-04', '2026-12-05', '2026-12-07', '2026-12-08', '2026-11-20', '2026-12-09'],
+      today,
+    );
+    expect(w.days.map((d) => d.day)).toEqual([
+      '2026-12-02', '2026-12-03', '2026-12-04', '2026-12-05',
+      '2026-12-06', '2026-12-07', '2026-12-08',
+    ]);
+    expect(w.activeDays).toBe(5);
+    expect(w.goalDays).toBe(5);
+    expect(w.goalMet).toBe(true);
+  });
+
+  it('no activity is an honest zero, goal not met', () => {
+    const w = weeklyActivity([], today);
+    expect(w.activeDays).toBe(0);
+    expect(w.goalMet).toBe(false);
+    expect(w.days.every((d) => !d.active)).toBe(true);
+  });
+
+  it('next freeze needs a full 7-day best streak, capped at 3 earned', () => {
+    expect(daysToNextFreeze([], today)).toBe(7);
+    const five = ['2026-12-04', '2026-12-05', '2026-12-06', '2026-12-07', '2026-12-08'];
+    expect(daysToNextFreeze(five, today)).toBe(2);
+    const twentyOne = Array.from({ length: 21 }, (_, i) =>
+      new Date(Date.UTC(2026, 10, 18 + i)).toISOString().slice(0, 10),
+    );
+    expect(daysToNextFreeze(twentyOne, today)).toBeNull();
+  });
+
+  it('adaptiveSummary carries weekly + freeze progress', () => {
+    const summary = adaptiveSummary({
+      activityDays: ['2026-12-07', '2026-12-08'],
+      quizAttempts: {},
+      completedLessonCount: 0,
+      today,
+    });
+    expect(summary.weekly.activeDays).toBe(2);
+    expect(summary.daysToNextFreeze).toBe(5);
   });
 });

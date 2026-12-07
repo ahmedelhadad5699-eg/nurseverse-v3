@@ -1,0 +1,794 @@
+[
+ {
+  "id": "NV-L17-001",
+  "title": "PICO: Asking Answerable Clinical Questions",
+  "unit": "Evidence-Based Practice & Research",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Background and foreground questions",
+   "The four PICO elements",
+   "Building a question from a case",
+   "Using the question well"
+  ],
+  "keyPoints": [
+   "Background: general knowledge, textbooks",
+   "Foreground: a specific decision in a specific population",
+   "Foreground questions need studies and guidelines",
+   "Population, intervention, comparison, outcome",
+   "Describe the population precisely",
+   "Outcome should matter to patients"
+  ]
+ },
+ {
+  "id": "NV-L17-002",
+  "title": "Searching the Literature: Databases and Keywords",
+  "unit": "Evidence-Based Practice & Research",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Choosing where to search",
+   "Keywords, subject headings and Boolean",
+   "Recording and refining the search",
+   "From results to usable evidence"
+  ],
+  "keyPoints": [
+   "Reviews: Cochrane, JBI. Primary studies: PubMed, CINAHL",
+   "Guidelines: WHO, NICE, professional bodies",
+   "Start at the top of the evidence hierarchy",
+   "Keywords find words; subject headings catch synonyms",
+   "AND narrows, OR broadens, NOT excludes and risks loss",
+   "Truncation and phrase searching refine results"
+  ]
+ },
+ {
+  "id": "NV-L17-003",
+  "title": "Appraising Randomised Controlled Trials",
+  "unit": "Evidence-Based Practice & Research",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Why randomisation matters",
+   "The main sources of bias",
+   "Reading the numbers",
+   "Applying a trial to your patient"
+  ],
+  "keyPoints": [
+   "Equal chance balances known and unknown confounders",
+   "Without randomisation, groups may differ at baseline",
+   "Randomisation is not random sampling",
+   "Allocation concealment controls selection bias",
+   "Blinding controls performance and detection bias",
+   "Attrition and reporting bias need dropout and registration checks"
+  ]
+ },
+ {
+  "id": "NV-L17-004",
+  "title": "Appraising Cohort and Case-Control Studies",
+  "unit": "Evidence-Based Practice & Research",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Cohort studies",
+   "Case-control studies",
+   "Judging these designs",
+   "Using observational evidence in nursing"
+  ],
+  "keyPoints": [
+   "Follows exposure forward to outcomes",
+   "Suits prognosis, risk factors and harms",
+   "Confounding limits causal inference",
+   "Starts with the outcome and looks back at exposure",
+   "Efficient for rare outcomes",
+   "Recall bias and no absolute risk"
+  ]
+ },
+ {
+  "id": "NV-L17-005",
+  "title": "Appraising Qualitative Research",
+  "unit": "Evidence-Based Practice & Research",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What qualitative research answers",
+   "Data collection methods",
+   "Analysis and themes",
+   "Trustworthiness and use in practice"
+  ],
+  "keyPoints": [
+   "Explores meaning and experience, not frequency",
+   "Purposeful small samples chosen for depth",
+   "Transfers to similar settings, not statistical generalisation",
+   "Interviews for depth, focus groups for shared norms",
+   "Observation records behaviour, not reported behaviour",
+   "The researcher is the instrument, so reflexivity matters"
+  ]
+ },
+ {
+  "id": "NV-L17-006",
+  "title": "Levels of Evidence and Evidence Hierarchies",
+  "unit": "Evidence-Based Practice & Research",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Why evidence hierarchies exist",
+   "The classic hierarchy",
+   "The hierarchy depends on the question",
+   "Using levels wisely"
+  ],
+  "keyPoints": [
+   "Designs are ranked by protection against bias",
+   "Ranking reflects method, not journal or author prestige",
+   "Search high first, but use the best available evidence",
+   "Systematic review of RCTs sits at the top for therapy questions",
+   "Below it: RCT, cohort, case-control, case series, expert opinion",
+   "A review is only as strong as the studies inside it"
+  ]
+ },
+ {
+  "id": "NV-L17-007",
+  "title": "Systematic Reviews and Meta-Analyses",
+  "unit": "Evidence-Based Practice & Research",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What makes a review systematic",
+   "What meta-analysis adds",
+   "Heterogeneity and publication bias",
+   "Deciding whether a review applies to your patient"
+  ],
+  "keyPoints": [
+   "A pre-published protocol fixes question, sources and eligibility",
+   "Independent duplicate screening and risk of bias appraisal",
+   "Repeatable and updatable, unlike a narrative review",
+   "Pooling raises precision and can reveal small effects",
+   "Forest plots show each study and the pooled diamond",
+   "Only combine studies similar in population, intervention and outcome"
+  ]
+ },
+ {
+  "id": "NV-L17-008",
+  "title": "Implementing Evidence into Clinical Practice",
+  "unit": "Evidence-Based Practice & Research",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "From evidence to a local recommendation",
+   "Barriers, facilitators and implementation strategies",
+   "Testing change with PDSA cycles",
+   "Measuring and sustaining the change"
+  ],
+  "keyPoints": [
+   "Adapt the delivery, keep the active ingredient",
+   "Local recommendations reflect staff and resources",
+   "Document the adaptation and its rationale",
+   "Uptake failures are usually system, not knowledge, failures",
+   "Champions, leadership and workflow tools are facilitators",
+   "Audit and feedback, reminders and checklists change behaviour"
+  ]
+ },
+ {
+  "id": "NV-L17-009",
+  "title": "Clinical Guidelines and Evidence-Based Protocols",
+  "unit": "Evidence-Based Practice & Research",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "How guidelines are made",
+   "Reading the strength of a recommendation",
+   "Limits and conflicts of interest",
+   "Using a guideline at the bedside"
+  ],
+  "keyPoints": [
+   "Built from a systematic review by a multidisciplinary panel",
+   "Certainty of evidence is graded separately from strength of recommendation",
+   "Guideline recommends, protocol specifies steps for a unit",
+   "Strong: benefits clearly outweigh harms for most patients",
+   "Conditional: depends on values, so discuss with the patient",
+   "Panels state what evidence would change the recommendation"
+  ]
+ },
+ {
+  "id": "NV-L17-010",
+  "title": "Quantitative Versus Qualitative Research Methods",
+  "unit": "Evidence-Based Practice & Research",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Two paradigms, two kinds of knowing",
+   "What each approach produces",
+   "Mixing methods",
+   "Choosing for a nursing question"
+  ],
+  "keyPoints": [
+   "Quantitative measures and compares with numbers",
+   "Qualitative explores meaning through words and observation",
+   "Each answers a different kind of question",
+   "Quantitative reports differences, ratios and confidence intervals",
+   "Qualitative reports themes and exemplar quotes",
+   "Statistical significance is not clinical importance"
+  ]
+ },
+ {
+  "id": "NV-L17-011",
+  "title": "Basic Statistics for Nurses: P-Values and Confidence Intervals",
+  "unit": "Evidence-Based Practice & Research",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What a p value means",
+   "Confidence intervals",
+   "Effect measures you will meet",
+   "Traps in interpreting numbers"
+  ],
+  "keyPoints": [
+   "Probability of the data given no real effect",
+   "Not the probability the null is true or that findings replicate",
+   "Depends on sample size, not only on effect size",
+   "Range containing the true effect in 95 of 100 repetitions",
+   "Width shows precision, position shows effect size",
+   "Crossing no effect means the data are consistent with no benefit"
+  ]
+ },
+ {
+  "id": "NV-L17-012",
+  "title": "Nursing Research Ethics and Informed Consent",
+  "unit": "Evidence-Based Practice & Research",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "The four principles in research",
+   "Informed consent that is real",
+   "Ethics review and oversight",
+   "Misconduct and the nurse role"
+  ],
+  "keyPoints": [
+   "Autonomy: the person decides, freely and informed",
+   "Beneficence and non-maleficence: favourable balance, minimal burden",
+   "Justice: fair selection, burdens and benefits shared",
+   "Capacity, information and voluntariness are all required",
+   "Disclose risks, benefits, alternatives, data use and the right to withdraw",
+   "Avoid recruiting patients who depend on you, and add safeguards for vulnerable groups"
+  ]
+ },
+ {
+  "id": "NV-L17-013",
+  "title": "Electronic Health Records in Nursing Practice",
+  "unit": "Nursing Informatics & Digital Health",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What an electronic record contains",
+   "Safety gains",
+   "New risks the record creates",
+   "Safe use at the bedside"
+  ],
+  "keyPoints": [
+   "One record across encounters: orders, results, MAR, notes",
+   "CPOE routes orders; barcode administration links drug, patient and nurse",
+   "It is a clinical tool, a communication channel and a legal record",
+   "Structured entry reduces illegibility and missing allergy data",
+   "Decision support flags interactions, duplicates and dose range errors",
+   "Barcode scanning catches wrong patient and wrong drug errors"
+  ]
+ },
+ {
+  "id": "NV-L17-014",
+  "title": "Nursing Documentation Systems and Standardised Language",
+  "unit": "Nursing Informatics & Digital Health",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Why nurses document",
+   "Formats and frameworks",
+   "Standards for a defensible note",
+   "Common pitfalls"
+  ],
+  "keyPoints": [
+   "Communicates, supports decisions, evidences care and forms the legal record",
+   "Undocumented care is hard to prove",
+   "Write for the reader who has never met the patient",
+   "SOAP: subjective, objective, assessment, plan",
+   "Focus charting shows data, action and response",
+   "Every note should show assessment, action, response and plan"
+  ]
+ },
+ {
+  "id": "NV-L17-015",
+  "title": "Clinical Decision Support Systems",
+  "unit": "Nursing Informatics & Digital Health",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What clinical decision support includes",
+   "Passive and active support",
+   "Designing support that gets used",
+   "Risks and governance"
+  ],
+  "keyPoints": [
+   "Any tool delivering patient specific knowledge at decision time",
+   "Alerts, order sets, risk scores, pathways and dashboards",
+   "Simple checklists and standard forms also count",
+   "Passive support waits to be found; active support appears unprompted",
+   "Interruptive alerts are for high risk, time critical issues only",
+   "Order sets shape behaviour by making the safe path the default"
+  ]
+ },
+ {
+  "id": "NV-L17-016",
+  "title": "Telehealth and Remote Patient Monitoring",
+  "unit": "Nursing Informatics & Digital Health",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Forms of virtual care",
+   "Preparing and running a virtual visit",
+   "What you can and cannot assess remotely",
+   "Safety, equity and documentation"
+  ],
+  "keyPoints": [
+   "Video, telephone, store and forward, remote monitoring and portals",
+   "Video allows visual assessment but not palpation or auscultation",
+   "Choosing the modality is a clinical decision",
+   "Two identifiers plus the physical location for emergencies",
+   "Check privacy, who is present and connection quality",
+   "Set expectations, including possible need for in-person exam"
+  ]
+ },
+ {
+  "id": "NV-L17-017",
+  "title": "Data Privacy and Cybersecurity in Healthcare",
+  "unit": "Nursing Informatics & Digital Health",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Why health data need special care",
+   "Common threats",
+   "Everyday protective behaviours",
+   "When a breach happens"
+  ],
+  "keyPoints": [
+   "Records reveal sensitive diagnoses, pregnancy, mental health and genetic risk",
+   "Confidentiality continues after discharge and after you change jobs",
+   "Access only for care of that patient, never curiosity or a colleague request",
+   "Phishing and ransomware target credentials and record availability",
+   "Shared logins remove accountability; unlocked screens leak data",
+   "Staff are the most common entry point for attacks"
+  ]
+ },
+ {
+  "id": "NV-L17-018",
+  "title": "Health Information Exchange and Interoperability",
+  "unit": "Nursing Informatics & Digital Health",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What health information exchange does",
+   "Standards and interoperability",
+   "Consent and permitted exchange",
+   "Using external data safely"
+  ],
+  "keyPoints": [
+   "Moves records across organisations for continuity of care",
+   "Reduces duplicate tests, prescriptions and missed allergies",
+   "Without exchange the patient carries incomplete information",
+   "Interoperability requires shared structure, coding and secure transport",
+   "Coded data carry meaning; free text does not",
+   "Text-only interfaces cannot trigger receiving system alerts"
+  ]
+ },
+ {
+  "id": "NV-L17-019",
+  "title": "Mobile Health Applications in Patient Care",
+  "unit": "Nursing Informatics & Digital Health",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What health apps actually do",
+   "How to judge an app",
+   "Recommending an app to a patient",
+   "Risks and boundaries"
+  ],
+  "keyPoints": [
+   "Apps support reminders, logging, education and self management",
+   "Value comes from helping an intended behaviour happen",
+   "Apps that add burden without visible benefit are abandoned",
+   "Look for outcome evidence, not just existence",
+   "Check clinician involvement and regulatory clearance for claims",
+   "Read the privacy policy: where data go and who gets them"
+  ]
+ },
+ {
+  "id": "NV-L17-020",
+  "title": "Artificial Intelligence Tools in Clinical Documentation",
+  "unit": "Nursing Informatics & Digital Health",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What these tools do",
+   "Real benefits",
+   "Characteristic failure modes",
+   "The nurse accountability"
+  ],
+  "keyPoints": [
+   "Ambient scribing, dictation, summarisation and coding suggestions",
+   "Output is generated from patterns, not from understanding the patient",
+   "The product is a draft requiring verification",
+   "Less typing time and more attention on the patient",
+   "Can improve completeness and standardise structure",
+   "Benefit depends on review and edit, so measure the checking time"
+  ]
+ },
+ {
+  "id": "NV-L17-021",
+  "title": "Evaluating Digital Health Technologies",
+  "unit": "Nursing Informatics & Digital Health",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What evaluation covers",
+   "Designs used to evaluate",
+   "Choosing outcomes",
+   "Procurement and lifecycle"
+  ],
+  "keyPoints": [
+   "Technical, clinical, human factors, economic and organisational dimensions",
+   "Reliability is not the same as clinical benefit",
+   "Include training, support and maintenance in the cost",
+   "Randomised designs give the strongest causal answer",
+   "Stepped wedge rollout lets sites act as their own control",
+   "Before and after studies are confounded by other simultaneous changes"
+  ]
+ },
+ {
+  "id": "NV-L17-022",
+  "title": "Barcode Medication Administration and Smart Pumps",
+  "unit": "Nursing Informatics & Digital Health",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "How barcode medication administration works",
+   "Why workarounds happen",
+   "Smart pumps and dose error reduction",
+   "Interoperability and safe practice"
+  ],
+  "keyPoints": [
+   "Scans wristband and medication, then checks identity, order, dose, route and time",
+   "Supports the rights of administration but does not replace clinical judgement",
+   "Confirms data matching, not appropriateness",
+   "Missing wristbands, unreadable barcodes, slow systems and irrelevant alerts drive workarounds",
+   "Common bypasses: stored barcodes, late scanning, pre-documenting",
+   "A workaround signals a system problem and must be reported"
+  ]
+ },
+ {
+  "id": "NV-L17-023",
+  "title": "Using Data Dashboards for Clinical Decisions",
+  "unit": "Nursing Informatics & Digital Health",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What a clinical dashboard shows",
+   "Reading the numbers correctly",
+   "From dashboard to action",
+   "Pitfalls and governance"
+  ],
+  "keyPoints": [
+   "Unit quality measures, patient level rule based lists and flow data",
+   "A dashboard earns its place only if it changes a decision",
+   "Patient level views turn aggregate data into a to do list",
+   "Check the denominator before comparing",
+   "Rates for comparison, counts for burden",
+   "Use run or control charts; a single month is noise"
+  ]
+ },
+ {
+  "id": "NV-L17-024",
+  "title": "Principles of Teaching and Learning in Nursing",
+  "unit": "Nursing Education & Preceptorship",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Adults learn differently",
+   "Three domains of learning",
+   "Theories that guide clinical teaching",
+   "Applying it in a clinical setting"
+  ],
+  "keyPoints": [
+   "Adults bring experience and want relevance",
+   "Problem centred beats subject centred",
+   "Explain why it matters before teaching how",
+   "Cognitive: knowledge and reasoning, assessed by questions and cases",
+   "Psychomotor: physical skill, assessed by observed performance",
+   "Affective: attitudes and behaviour, assessed over time"
+  ]
+ },
+ {
+  "id": "NV-L17-025",
+  "title": "Bedside Teaching and Clinical Preceptorship",
+  "unit": "Nursing Education & Preceptorship",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What bedside teaching adds",
+   "The preceptor role",
+   "Structuring a bedside encounter",
+   "Common difficulties"
+  ],
+  "keyPoints": [
+   "Anchors knowledge in a real patient",
+   "Teaches integration of history, exam and data under uncertainty",
+   "Models professional behaviour and communication",
+   "Orientation, agreed objectives and graded supervision",
+   "Ask about reasoning, correct in private, praise in public",
+   "The preceptor stays accountable and intervenes for safety"
+  ]
+ },
+ {
+  "id": "NV-L17-026",
+  "title": "Simulation-Based Nursing Education",
+  "unit": "Nursing Education & Preceptorship",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Types of simulation",
+   "Fidelity is not one thing",
+   "Running a scenario safely",
+   "Debriefing and system learning"
+  ],
+  "keyPoints": [
+   "Task trainers, high fidelity scenarios, standardised patients, virtual and in situ",
+   "Standardised patients are best for communication skills",
+   "In situ simulation exposes system problems in the real environment",
+   "Physical, conceptual and psychological fidelity",
+   "Conceptual fidelity means the scenario responds logically",
+   "Higher fidelity is not automatically better learning"
+  ]
+ },
+ {
+  "id": "NV-L17-027",
+  "title": "Giving Feedback and Debriefing After Simulation",
+  "unit": "Nursing Education & Preceptorship",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Feedback is not evaluation",
+   "Structures that help",
+   "Difficult feedback",
+   "Debriefing after real events"
+  ],
+  "keyPoints": [
+   "Feedback describes effect so the person can adjust; evaluation judges",
+   "Specific, timely, behaviour focused with a next step",
+   "Praise alone and criticism without direction both fail",
+   "Ask-tell-ask and advocacy-inquiry invite reasoning first",
+   "Learner speaks first; teacher adds observation",
+   "Name a behaviour that can be repeated or replaced"
+  ]
+ },
+ {
+  "id": "NV-L17-028",
+  "title": "Teaching Patients: Health Literacy and Plain Language",
+  "unit": "Nursing Education & Preceptorship",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What health literacy is",
+   "Plain language and checking understanding",
+   "Planning patient teaching",
+   "Reinforcement and documentation"
+  ],
+  "keyPoints": [
+   "Ability to obtain, understand and use health information",
+   "Not the same as intelligence or education, and often hidden",
+   "Includes numeracy and navigation, not only reading",
+   "Short sentences, everyday words, concrete actions",
+   "Three key points per session at most",
+   "Teach-back tests your teaching, not the patient"
+  ]
+ },
+ {
+  "id": "NV-L17-029",
+  "title": "Designing a Teaching Session for Nurses",
+  "unit": "Nursing Education & Preceptorship",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Start with the gap",
+   "Objectives and method choice",
+   "Building the plan",
+   "Evaluating the session"
+  ],
+  "keyPoints": [
+   "Needs assessment: expected versus actual practice and the cause",
+   "Only knowledge and skill gaps are fixed by teaching",
+   "Use audit data, incidents and learner input to define the gap",
+   "Objectives state observable performance, conditions and standard",
+   "Match method to objective; mix methods to hold attention",
+   "Depth must fit the time available"
+  ]
+ },
+ {
+  "id": "NV-L17-030",
+  "title": "Assessing Learning and Competency in Clinical Practice",
+  "unit": "Nursing Education & Preceptorship",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Competence and its assessment",
+   "Choosing assessment methods",
+   "Validity, reliability and fairness",
+   "Decisions, remediation and records"
+  ],
+  "keyPoints": [
+   "Competence integrates knowledge, skill and judgement in real practice",
+   "Formative assessment gives feedback; summative decides",
+   "State which type you are doing before you start",
+   "Observation for procedures, OSCE for skills and communication",
+   "Case discussion for reasoning, portfolio for development",
+   "Self assessment is unreliable as a competence measure"
+  ]
+ },
+ {
+  "id": "NV-L17-031",
+  "title": "Mentoring New Graduates Through Preceptorship",
+  "unit": "Nursing Education & Preceptorship",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Transition shock",
+   "Mentoring, precepting and coaching",
+   "Structured support",
+   "Retention, wellbeing and escalation"
+  ],
+  "keyPoints": [
+   "The gap between education and full ward responsibility",
+   "First year brings higher error rates and attrition",
+   "Treat it as a predictable phase, not a personal failing",
+   "Preceptor supervises and signs off; mentor supports over time",
+   "Coaching asks questions instead of supplying answers",
+   "Name the role so the conversation is understood"
+  ]
+ },
+ {
+  "id": "NV-L17-032",
+  "title": "Teaching in the Community and Group Education",
+  "unit": "Nursing Education & Preceptorship",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Community education is different",
+   "Planning a group session",
+   "Participatory methods",
+   "Reach, follow up and sustainability"
+  ],
+  "keyPoints": [
+   "Start from community priorities, not the clinician agenda",
+   "Work with trusted existing structures and local leaders",
+   "Involve community members in planning and evaluation",
+   "Match audience, language, literacy and existing beliefs",
+   "Choose accessible timing and a trusted venue",
+   "Three points people can repeat afterwards"
+  ]
+ },
+ {
+  "id": "NV-L17-033",
+  "title": "Reflective Practice and Learning from Experience",
+  "unit": "Nursing Education & Preceptorship",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What reflective practice is",
+   "Models to structure reflection",
+   "Reflection with others",
+   "Making reflection stick"
+  ],
+  "keyPoints": [
+   "Deliberate examination of experience to extract learning",
+   "Not a diary or self criticism; asks what and why",
+   "Purpose is changed future action",
+   "Gibbs cycle and the what, so what, now what questions",
+   "Move from description through analysis to a specific change",
+   "I will be more careful is not an action plan"
+  ]
+ },
+ {
+  "id": "NV-L17-034",
+  "title": "Continuing Professional Development for Nurses",
+  "unit": "Nursing Education & Preceptorship",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What CPD requires",
+   "Building a development plan",
+   "Learning that changes practice",
+   "Barriers and honest limits"
+  ],
+  "keyPoints": [
+   "Planned maintenance and growth of competence after registration",
+   "Required hours are a floor, not the purpose",
+   "CPD should follow role, patients and identified gaps",
+   "Compare current competence with the target role",
+   "Name activity, evidence and date for each priority",
+   "Teaching, audit and committee work count as development"
+  ]
+ },
+ {
+  "id": "NV-L17-035",
+  "title": "Clinical Integration and Case Synthesis in Evidence-Based Practice and Informatics",
+  "unit": "Clinical Cases & Integrated Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Turning uncertainty into a searchable question",
+   "Weighing the evidence for one patient",
+   "Informatics tools at the point of care",
+   "Deciding what actually changes"
+  ],
+  "keyPoints": [
+   "PICO names population, intervention, comparison and outcome",
+   "Include setting and urgency, which change the evidence needed",
+   "A searchable question is specific enough to be answered",
+   "Judge design quality and similarity to your patient",
+   "Prefer patient-important outcomes over surrogates",
+   "Combine evidence, clinical judgment and patient values"
+  ]
+ },
+ {
+  "id": "NV-L17-036",
+  "title": "Evidence, Research and Informatics Review, Exam Preparation and Safety Synthesis",
+  "unit": "Comprehensive Exam & OSCE Preparation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Designs and what they can claim",
+   "Numbers you must be able to read",
+   "Informatics safety and data protection",
+   "Exam strategy and safety synthesis"
+  ],
+  "keyPoints": [
+   "Randomisation supports causal claims by balancing confounders",
+   "Cohort shows association; case control suits rare outcomes",
+   "Cross sectional cannot establish sequence",
+   "p values address chance, not size or importance",
+   "Confidence intervals show precision",
+   "Absolute risk and number needed to treat matter more than relative risk alone"
+  ]
+ }
+]

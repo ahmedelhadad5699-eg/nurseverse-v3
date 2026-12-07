@@ -1,0 +1,794 @@
+[
+ {
+  "id": "NV-L18-001",
+  "title": "Advanced Practice Roles: Nurse Practitioner",
+  "unit": "Advanced & Global Nursing Practice",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What the nurse practitioner role adds",
+   "Scope is set by law, not by confidence",
+   "Assessment and clinical reasoning in advanced practice",
+   "Working with the team"
+  ],
+  "keyPoints": [
+   "Graduate-prepared RN who assesses, diagnoses, orders tests and prescribes within law",
+   "Built on continuity, prevention and whole-person care",
+   "Nursing assessment of function and social context stays central",
+   "Full practice authority, collaborative agreement or protocol vary by jurisdiction",
+   "Prescribing may be limited by formulary or drug class",
+   "Legal scope and employer policy bind practice regardless of competence"
+  ]
+ },
+ {
+  "id": "NV-L18-002",
+  "title": "The Clinical Nurse Specialist Role",
+  "unit": "Advanced & Global Nursing Practice",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "The three spheres of practice",
+   "Improving outcomes for a population",
+   "Consultation and mentoring",
+   "Positioning the role for influence"
+  ],
+  "keyPoints": [
+   "Patient sphere: expert direct care for complex cases",
+   "Staff sphere: teaching, coaching and support",
+   "System sphere: policy, quality and evidence implementation",
+   "Population ownership reveals patterns a single shift cannot",
+   "Improvement needs baseline, owned intervention and measurement",
+   "Show whether the change held over time"
+  ]
+ },
+ {
+  "id": "NV-L18-003",
+  "title": "Nurse Prescribing: Principles and Scope",
+  "unit": "Advanced & Global Nursing Practice",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Routes to prescribing authority",
+   "The prescribing decision",
+   "Safety, monitoring and review",
+   "Antimicrobial stewardship and boundaries"
+  ],
+  "keyPoints": [
+   "Independent, supplementary and protocol-led routes differ in authority",
+   "Accountability follows the route you use",
+   "Protocol supply is not independent prescribing",
+   "Confirm assessment, diagnosis and treatment goal first",
+   "Check allergies, interactions, organ function and pregnancy",
+   "Choose dose, route and duration deliberately and write legibly"
+  ]
+ },
+ {
+  "id": "NV-L18-004",
+  "title": "Global Health and the Role of the WHO",
+  "unit": "Advanced & Global Nursing Practice",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What the WHO actually does",
+   "The health targets that shape nursing",
+   "Outbreaks and the international regulations",
+   "Using global guidance locally"
+  ],
+  "keyPoints": [
+   "UN agency that sets norms, guidance and monitors health trends",
+   "Coordinates outbreak response and supports health systems",
+   "Its authority is technical and convening, not enforcement",
+   "SDG 3 frames maternal, child, infectious and non communicable targets",
+   "Universal health coverage means care without financial hardship",
+   "Nurses deliver most primary care, so they sit at the centre"
+  ]
+ },
+ {
+  "id": "NV-L18-005",
+  "title": "Nursing in Low-Resource Settings",
+  "unit": "Advanced & Global Nursing Practice",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What scarcity changes",
+   "Infection control without infrastructure",
+   "Task shifting and its limits",
+   "Working within a fragile system"
+  ],
+  "keyPoints": [
+   "The goal stays the same; the route adapts",
+   "Scarcity forces explicit prioritisation between patients",
+   "Safe improvisation is documented; unsafe improvisation hides gaps",
+   "Remove unnecessary invasive devices first",
+   "Alcohol rub where hands are not visibly soiled",
+   "Reuse decisions belong to policy, not individual convenience"
+  ]
+ },
+ {
+  "id": "NV-L18-006",
+  "title": "Cultural Competence and Transcultural Nursing",
+  "unit": "Advanced & Global Nursing Practice",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Culture is more than nationality",
+   "Asking without stereotyping",
+   "Language and interpretation",
+   "Cultural safety and your own bias"
+  ],
+  "keyPoints": [
+   "Culture includes family, religion, profession and generation",
+   "It shapes explanations of illness, decision making and modesty",
+   "Explore it per person; never assume from nationality",
+   "Ask about home management, decision makers and belief conflicts",
+   "Ask permission, offer a chaperone and same gender staff",
+   "Asking discovers; stereotyping assumes"
+  ]
+ },
+ {
+  "id": "NV-L18-007",
+  "title": "Health Equity and Social Justice in Nursing",
+  "unit": "Advanced & Global Nursing Practice",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Equality, equity and the difference",
+   "Social determinants you can see at the bedside",
+   "Bias in the encounter",
+   "Advocacy that stays professional"
+  ],
+  "keyPoints": [
+   "Equality gives the same; equity gives what each needs",
+   "Identical plans produce different outcomes under unequal conditions",
+   "Equity is a clinical requirement, not a preference",
+   "Income, housing, food and transport shape outcomes",
+   "Screening for them is nursing assessment",
+   "They change which plan is realistic to agree"
+  ]
+ },
+ {
+  "id": "NV-L18-008",
+  "title": "Refugee and Migrant Health Nursing",
+  "unit": "Advanced & Global Nursing Practice",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Who is in front of you",
+   "Health patterns to expect",
+   "Trauma informed practice",
+   "Barriers and the nurse role"
+  ],
+  "keyPoints": [
+   "Refugee, asylum seeker, migrant and displaced statuses carry different entitlements",
+   "Practical situation matters more than the label",
+   "Ask about the journey only as far as it changes care",
+   "Untreated chronic disease after interrupted care is common",
+   "Consider tuberculosis, anaemia, parasites and pregnancy even if examination is normal",
+   "Restarting interrupted treatment prevents the worst outcomes"
+  ]
+ },
+ {
+  "id": "NV-L18-009",
+  "title": "Humanitarian and Disaster Nursing",
+  "unit": "Advanced & Global Nursing Practice",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Principles before procedures",
+   "Triage when demand exceeds capacity",
+   "The disaster scene and your own safety",
+   "The first hours and the days after"
+  ],
+  "keyPoints": [
+   "Humanity, impartiality, neutrality and independence",
+   "Impartiality means care by need alone",
+   "Neutrality protects access and staff safety",
+   "Sort by urgency and available resources, not arrival order",
+   "Aim at the greatest good for the greatest number",
+   "Decisions use a recognised system, are recorded and reviewed"
+  ]
+ },
+ {
+  "id": "NV-L18-010",
+  "title": "The Future of Nursing: AI, Genomics and Precision Health",
+  "unit": "Advanced & Global Nursing Practice",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What artificial intelligence can and cannot do",
+   "Genomics in everyday nursing",
+   "Precision health and the risk of narrowing",
+   "The duties that do not change"
+  ],
+  "keyPoints": [
+   "Algorithms detect patterns but do not understand context",
+   "They inherit bias from training data and may not transfer between sites",
+   "The nurse remains the interpreter of the score",
+   "Genomics already guides oncology, drug response and carrier screening",
+   "Nursing role is explanation, consent, data protection and family implications",
+   "Genetic data is uniquely identifiable and needs the highest confidentiality"
+  ]
+ },
+ {
+  "id": "NV-L18-011",
+  "title": "Skills Mastery: Vital Signs and Focused Assessment",
+  "unit": "Clinical Skills Mastery Lab",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Measuring so the number means something",
+   "The focused assessment",
+   "Early warning scores and escalation",
+   "Documenting and handing over observations"
+  ],
+  "keyPoints": [
+   "Technique errors change the number: cuff size, probe site, cold hands",
+   "Count respirations for a full minute without warning the patient",
+   "Trends against the patient baseline matter more than single values",
+   "Follow the presenting problem while keeping the whole patient in view",
+   "Assess work of breathing, perfusion, pain character and bowel function specifically",
+   "Ask what is different today; people notice change before numbers do"
+  ]
+ },
+ {
+  "id": "NV-L18-012",
+  "title": "Skills Mastery: Safe Medication Administration",
+  "unit": "Clinical Skills Mastery Lab",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "The rights, used properly",
+   "Preparation and calculation",
+   "High risk medicines and specific hazards",
+   "Errors, near misses and honesty"
+  ],
+  "keyPoints": [
+   "The rights are targeted error checks, not a ritual",
+   "Two patient identifiers, never a room or bed number",
+   "Second checker for high risk medicines and uncertain calculations",
+   "One patient at a time, no interruptions, immediate labelling",
+   "Check concentration and expiry; look alike vials are a known hazard",
+   "A dose that looks wrong may be wrong, so verify it"
+  ]
+ },
+ {
+  "id": "NV-L18-013",
+  "title": "Skills Mastery: Wound Assessment and Dressing",
+  "unit": "Clinical Skills Mastery Lab",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Describing the wound so others can see it",
+   "Moist wound healing and dressing choice",
+   "Infection and deterioration",
+   "Procedure technique and patient comfort"
+  ],
+  "keyPoints": [
+   "Record site, size in centimetres, depth, bed tissue, exudate, odour, edge and pain",
+   "Use consistent, defined terms so trends are visible",
+   "Photograph only with consent and per policy",
+   "Moist, not wet, wound beds heal faster",
+   "Match dressing class to exudate and tissue type",
+   "Antimicrobial dressings are time limited, not routine"
+  ]
+ },
+ {
+  "id": "NV-L18-014",
+  "title": "Skills Mastery: Urinary Catheterisation",
+  "unit": "Clinical Skills Mastery Lab",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Indications and the alternative",
+   "Insertion technique",
+   "Maintenance and preventing infection",
+   "Problems and when to escalate"
+  ],
+  "keyPoints": [
+   "Indications: retention, accurate output measurement, irrigation, selected surgery and wounds",
+   "Not for incontinence, convenience or immobility",
+   "Consider alternatives first; each catheter day adds infection risk",
+   "Aseptic technique, smallest suitable gauge, sterile single use kit",
+   "Stop at resistance; never force past an obstruction",
+   "Inflate the balloon only after urine flows and with the stated volume"
+  ]
+ },
+ {
+  "id": "NV-L18-015",
+  "title": "Skills Mastery: Intravenous Therapy and Cannulation",
+  "unit": "Clinical Skills Mastery Lab",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Choosing access and confirming the prescription",
+   "Insertion and immediate checks",
+   "Monitoring the site",
+   "Rate, overload and infection"
+  ],
+  "keyPoints": [
+   "Peripheral for short courses; central for vesicants, high osmolarity and long therapy",
+   "Confirm fluid, rate, additives and compatibility before starting",
+   "Verbal orders in emergencies must be documented and confirmed promptly",
+   "Distal vein first; avoid the antecubital fossa if urgent access may be needed",
+   "Two attempts maximum before seeking help",
+   "Confirm patency, secure with a visible dressing and label date and time"
+  ]
+ },
+ {
+  "id": "NV-L18-016",
+  "title": "Skills Mastery: Airway Management and Oxygen Therapy",
+  "unit": "Clinical Skills Mastery Lab",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Assess before you act",
+   "Basic airway manoeuvres and adjuncts",
+   "Oxygen devices and targets",
+   "Safety, humidification and escalation"
+  ],
+  "keyPoints": [
+   "Stridor, gurgling, silent chest and falling consciousness are red flags",
+   "A patient who stops talking is deteriorating",
+   "Reassess after every airway intervention",
+   "Head tilt chin lift; jaw thrust if trauma is suspected",
+   "Suction briefly and only what is visible; prolonged suction causes hypoxia",
+   "Oropharyngeal airway only without a gag reflex; never force an adjunct"
+  ]
+ },
+ {
+  "id": "NV-L18-017",
+  "title": "Skills Mastery: Infection Control Procedures",
+  "unit": "Clinical Skills Mastery Lab",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Standard precautions apply to everyone",
+   "Hand hygiene done properly",
+   "Personal protective equipment and doffing",
+   "Sharps, waste and environment"
+  ],
+  "keyPoints": [
+   "Standard precautions apply to every patient, not only known infections",
+   "Transmission based precautions are added on top, never instead",
+   "Airborne diseases need negative pressure and fit tested masks",
+   "Five moments: before contact, before clean procedure, after fluid risk, after contact, after surroundings",
+   "Bare below elbows, short nails, no polish or rings",
+   "Soap and water for visible soiling and spore formers"
+  ]
+ },
+ {
+  "id": "NV-L18-018",
+  "title": "Skills Mastery: Safe Patient Handling and Mobility",
+  "unit": "Clinical Skills Mastery Lab",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Assess the person and the task",
+   "Principles that protect the worker",
+   "Mobility, falls and dignity",
+   "Pressure, positioning and equipment"
+  ],
+  "keyPoints": [
+   "Assess weight bearing ability, cooperation, attachments and environment",
+   "Assess distance, staffing and equipment before starting",
+   "Guessing the level of assistance causes injury to both parties",
+   "Load close, feet apart, straight back, bend hips and knees",
+   "Never twist under load; turn with the feet",
+   "Use the hoist for dependent adults; report broken equipment"
+  ]
+ },
+ {
+  "id": "NV-L18-019",
+  "title": "Integrated Reasoning: The Deteriorating Patient",
+  "unit": "Clinical Cases & Integrated Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "The pattern before the crisis",
+   "A structured approach",
+   "Escalation and treatment limits",
+   "What the nurse does while waiting"
+  ],
+  "keyPoints": [
+   "Deterioration starts hours before arrest with subtle changes",
+   "Respiratory rate is the most sensitive and most often missed observation",
+   "Patient and family concern is a valid trigger",
+   "ABCDE in order, treating each problem before moving on",
+   "Call for help early, not after the assessment",
+   "Perfusion is judged by more than blood pressure"
+  ]
+ },
+ {
+  "id": "NV-L18-020",
+  "title": "Integrated Reasoning: Chest Pain Across the Lifespan",
+  "unit": "Clinical Cases & Integrated Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "First, decide whether it is ischaemic",
+   "Immediate nursing actions",
+   "The dangerous alternatives",
+   "Across the lifespan"
+  ],
+  "keyPoints": [
+   "Central pressure with radiation and autonomic symptoms suggests ischaemia",
+   "Women, older adults and diabetics may present atypically",
+   "A single normal ECG does not exclude acute coronary syndrome",
+   "Upright position, oxygen to target, monitoring, access and bloods",
+   "ECG within ten minutes and repeat with symptom change",
+   "Check nitrate contraindications before giving"
+  ]
+ },
+ {
+  "id": "NV-L18-021",
+  "title": "Integrated Reasoning: Shortness of Breath and Hypoxia",
+  "unit": "Clinical Cases & Integrated Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Classify before treating",
+   "Assess severity, not just saturation",
+   "Immediate nursing management",
+   "Special situations"
+  ],
+  "keyPoints": [
+   "Mechanisms: low inspired oxygen, hypoventilation, mismatch, shunt, diffusion",
+   "Sudden onset suggests embolism, pneumothorax or aspiration",
+   "Orthopnoea and night breathlessness point to a cardiac cause",
+   "Work of breathing and speech reveal severity better than saturation alone",
+   "A silent chest in asthma is deterioration",
+   "Drowsiness and flushing suggest rising carbon dioxide"
+  ]
+ },
+ {
+  "id": "NV-L18-022",
+  "title": "Integrated Reasoning: Sepsis Recognition and Response",
+  "unit": "Clinical Cases & Integrated Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Recognising sepsis early",
+   "The first hour",
+   "Monitoring the response",
+   "Source control and prevention"
+  ],
+  "keyPoints": [
+   "Sepsis is infection plus new organ dysfunction, not fever alone",
+   "Confusion, oliguria, mottling and rising lactate are early clues",
+   "Older and immunosuppressed patients may be hypothermic",
+   "Lactate, cultures before antibiotics when possible, prompt broad spectrum antibiotics",
+   "Fluid resuscitation for hypotension or raised lactate, then reassess",
+   "Hourly urine output and fluid balance are nursing responsibilities"
+  ]
+ },
+ {
+  "id": "NV-L18-023",
+  "title": "Integrated Reasoning: Acute Abdomen and Shock",
+  "unit": "Clinical Cases & Integrated Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Separating the surgical from the medical",
+   "The nursing essentials: nil by mouth and fluids",
+   "Shock: recognise the type",
+   "Deterioration and handover"
+  ],
+  "keyPoints": [
+   "Describe onset, site, migration, character and associated symptoms precisely",
+   "Pain out of proportion to examination suggests ischaemic bowel",
+   "Guarding, rigidity and rebound tenderness indicate peritonitis",
+   "Nil by mouth until reviewed; intravenous access, bloods and fluids",
+   "Nasogastric tube for vomiting or distension with aspirate measurement",
+   "Prescribed analgesia is appropriate and does not obscure diagnosis"
+  ]
+ },
+ {
+  "id": "NV-L18-024",
+  "title": "Integrated Reasoning: Altered Consciousness and Stroke",
+  "unit": "Clinical Cases & Integrated Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Recognising stroke and the time of onset",
+   "Immediate priorities",
+   "Thrombolysis and thrombectomy nursing",
+   "Other causes of altered consciousness"
+  ],
+  "keyPoints": [
+   "Screen for facial droop, arm weakness and speech disturbance",
+   "Establish the exact time last known well",
+   "Check blood glucose; hypoglycaemia mimics stroke",
+   "ABCDE then a rapid validated neurological assessment",
+   "Nil by mouth until swallowing is assessed",
+   "Avoid glucose containing fluids and avoid aggressive blood pressure lowering"
+  ]
+ },
+ {
+  "id": "NV-L18-025",
+  "title": "Integrated Reasoning: The Postoperative Patient",
+  "unit": "Clinical Cases & Integrated Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Airway, breathing and the anaesthetic hangover",
+   "Bleeding, fluids and drains",
+   "Pain, nausea and the everyday essentials",
+   "Complications by day"
+  ],
+  "keyPoints": [
+   "Watch airway obstruction, residual paralysis and opioid respiratory depression",
+   "Sedation score rises before breathing fails",
+   "Adequate analgesia enables deep breathing and prevents atelectasis",
+   "Postoperative hypotension is bleeding until excluded",
+   "Tachycardia and oliguria precede the fall in blood pressure",
+   "Record drain output and fluid balance precisely"
+  ]
+ },
+ {
+  "id": "NV-L18-026",
+  "title": "Integrated Reasoning: Complex Multimorbidity",
+  "unit": "Clinical Cases & Integrated Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "The whole list, not the admission diagnosis",
+   "Prioritising when everything matters",
+   "Frailty, falls and function",
+   "Deprescribing and honest conversations"
+  ],
+  "keyPoints": [
+   "Each medicine may treat one condition and harm another",
+   "Collect the full list including over the counter and herbal products",
+   "Know the indication for every medicine",
+   "Ask what will cause harm in the next 24 hours",
+   "Perfect control of one condition can endanger another",
+   "Patient goals decide which target matters now"
+  ]
+ },
+ {
+  "id": "NV-L18-027",
+  "title": "Preparing for Licensure Examinations",
+  "unit": "Comprehensive Exam & OSCE Preparation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Know the exam you are sitting",
+   "A study plan that works",
+   "Clinical judgment in exam items",
+   "The days around the exam"
+  ],
+  "keyPoints": [
+   "Know format, length, timing, pass standard and review rules",
+   "Adaptive tests stop when ability is estimated",
+   "Number of questions does not indicate pass or fail",
+   "Short active sessions with practice questions beat passive reading",
+   "Track accuracy by domain, not overall average",
+   "Space repetition and sleep are part of preparation"
+  ]
+ },
+ {
+  "id": "NV-L18-028",
+  "title": "Comprehensive Exam Strategy and Question Technique",
+  "unit": "Comprehensive Exam & OSCE Preparation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Read the stem completely",
+   "Eliminate before you select",
+   "Structured thinking for prioritisation",
+   "Managing time and format"
+  ],
+  "keyPoints": [
+   "Identify whether the item asks for assessment, action, evaluation or teaching",
+   "Qualifier words change the answer more than content does",
+   "Predict the answer before reading the options",
+   "Remove unsafe, out of scope, absolute and premature options",
+   "Compare the rest for safety, immediacy and specificity",
+   "If two remain, choose the one that protects against imminent harm"
+  ]
+ },
+ {
+  "id": "NV-L18-029",
+  "title": "OSCE Station Types and Marking Schemes",
+  "unit": "Comprehensive Exam & OSCE Preparation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What an OSCE is for",
+   "Common station types",
+   "How marks are lost",
+   "Performing under observation"
+  ],
+  "keyPoints": [
+   "Short stations each test a defined skill set",
+   "Marks follow demonstrated behaviour, not knowledge",
+   "Say and do what the marking scheme expects",
+   "History, examination, procedure, communication and prioritisation stations",
+   "Each has a defined checklist of observable steps",
+   "Documentation and handover stations test structured summaries"
+  ]
+ },
+ {
+  "id": "NV-L18-030",
+  "title": "OSCE Communication Stations",
+  "unit": "Comprehensive Exam & OSCE Preparation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Open with structure",
+   "Empathy that is marked",
+   "Information giving and consent",
+   "Difficult conversations"
+  ],
+  "keyPoints": [
+   "Introduce, confirm identity and prior knowledge, agree an agenda",
+   "Explore, share, check understanding, plan together, close safely",
+   "Skipping the opening loses structure and empathy marks early",
+   "Name the emotion, pause and use the patient own words",
+   "Ask what worries them most",
+   "Reassurance before acknowledgement is scored against you"
+  ]
+ },
+ {
+  "id": "NV-L18-031",
+  "title": "OSCE Skills Stations: Assessment and Procedures",
+  "unit": "Comprehensive Exam & OSCE Preparation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Preparation that earns marks",
+   "Technique and asepsis",
+   "Assessment stations",
+   "Aftercare, documentation and safety"
+  ],
+  "keyPoints": [
+   "Check equipment, identity, consent, allergies and hand hygiene first",
+   "Position, privacy and comfort are marked separately",
+   "The pre-procedure phase is where most marks are lost",
+   "Use the taught sequence and verbalise it",
+   "Protect the sterile field and declare any contamination at once",
+   "Continuing with a contaminated field is a critical failure"
+  ]
+ },
+ {
+  "id": "NV-L18-032",
+  "title": "Managing Exam Anxiety and Test-Day Performance",
+  "unit": "Comprehensive Exam & OSCE Preparation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What anxiety does to thinking",
+   "Techniques that work before the exam",
+   "In the exam room",
+   "When anxiety needs help"
+  ],
+  "keyPoints": [
+   "High anxiety narrows working memory, causing blanks and rereading",
+   "Physical signs are a normal stress response, not evidence of failure",
+   "Naming the response is the first step to managing it",
+   "Practise under exam conditions with a timer",
+   "Slow breathing with a longer out breath lowers arousal quickly",
+   "Sleep across the week and plan arrival time"
+  ]
+ },
+ {
+  "id": "NV-L18-033",
+  "title": "Transition to Practice and the First Year as a Nurse",
+  "unit": "Comprehensive Exam & OSCE Preparation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "The reality of the first year",
+   "Safety behaviours that protect patients",
+   "Looking after yourself",
+   "Building a reputation"
+  ],
+  "keyPoints": [
+   "Shift from supervised tasks to owning a caseload and judgments",
+   "A transition gap is normal, not evidence of unsuitability",
+   "Close the gap by asking, checking, escalating and reflecting",
+   "Stay within competence; know what needs supervision",
+   "Ask for observed practice and request feedback",
+   "Say plainly when you cannot do something safely, and offer an alternative"
+  ]
+ },
+ {
+  "id": "NV-L18-034",
+  "title": "Professional Portfolio, CPD and Career Pathways",
+  "unit": "Comprehensive Exam & OSCE Preparation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What a professional portfolio is for",
+   "Career routes and what they require",
+   "Interviews and applications",
+   "Sustaining a long career"
+  ],
+  "keyPoints": [
+   "A portfolio evidences competence for revalidation, promotion and applications",
+   "Show what you did, what you learned and what changed",
+   "Certificates prove attendance; described change proves development",
+   "Clinical, education, management, research and advanced practice routes exist",
+   "Read the person specification and work backwards",
+   "Talk to someone in the role before committing to a qualification"
+  ]
+ },
+ {
+  "id": "NV-L18-035",
+  "title": "Clinical Integration and Case Synthesis in Advanced and Global Nursing Practice",
+  "unit": "Clinical Cases & Integrated Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Seeing the whole case",
+   "Advanced assessment where resources vary",
+   "Equity in the plan",
+   "Coordination across systems"
+  ],
+  "keyPoints": [
+   "Start with the person: function, home, family, understanding and goals",
+   "Map conditions and medicines onto that life and look for interactions",
+   "Synthesis is the difference between advanced practice and task completion",
+   "Same reasoning, fewer tests in low resource settings",
+   "History, examination and structured observation carry more weight",
+   "Only order what could change management"
+  ]
+ },
+ {
+  "id": "NV-L18-036",
+  "title": "Advanced Practice Review, Exam Preparation and Safety Synthesis",
+  "unit": "Comprehensive Exam & OSCE Preparation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "The domains that keep returning",
+   "Prioritisation and first action questions",
+   "Safety synthesis in real practice",
+   "Readiness, resilience and learning from failure"
+  ],
+  "keyPoints": [
+   "Questions circle a few domains: safety, person centred care, professionalism, leadership, systems",
+   "Name the domain before comparing options",
+   "Domain thinking removes unsafe options quickly",
+   "Airway, breathing, circulation, disability, then everything else",
+   "For non physical risk ask: is the patient unsafe now, and is this in my role",
+   "First action is usually assessment or escalation"
+  ]
+ }
+]

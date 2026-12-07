@@ -12,8 +12,8 @@
  * certification, not clinically approved. The vrSimulation flag
  * stays off; this screen is gated by codeBlueSimulation.
  *
- * This route also hosts the second and third playable scenarios
- * (Sepsis and Anaphylaxis panels) behind a scenario picker —
+ * This route also hosts the other playable scenarios
+ * (Sepsis, Anaphylaxis, Stroke and Chest Pain / MI panels) behind a scenario picker —
  * deliberately no new route, so navigation structure is unchanged.
  * Completed runs of all scenarios are recorded once into learner
  * progress and surfaced in learner analytics.
@@ -53,6 +53,7 @@ import DebriefReflection from '../simulation/DebriefReflection';
 import SepsisSimPanel from './SepsisSimScreen';
 import AnaphylaxisSimPanel from './AnaphylaxisSimScreen';
 import StrokeSimPanel from './StrokeSimScreen';
+import MiSimPanel from './MiSimScreen';
 
 /** Simulation-seconds per real second. Labelled on screen. */
 const SIM_SPEED = 3;
@@ -80,11 +81,11 @@ const RHYTHM_LABEL: Record<string, { en: string; ar: string }> = {
   sinus: { en: 'Sinus rhythm with pulse — ROSC', ar: 'نظم جيبي مع نبض — عاد النبض' },
 };
 
-type SimScenarioId = 'code-blue' | 'sepsis' | 'anaphylaxis' | 'stroke';
+type SimScenarioId = 'code-blue' | 'sepsis' | 'anaphylaxis' | 'stroke' | 'mi';
 
 const SCENARIO_PICKER: {
   id: SimScenarioId;
-  flag: 'codeBlueSimulation' | 'sepsisSimulation' | 'anaphylaxisSimulation' | 'strokeSimulation';
+  flag: 'codeBlueSimulation' | 'sepsisSimulation' | 'anaphylaxisSimulation' | 'strokeSimulation' | 'miSimulation';
   en: string;
   ar: string;
   title: string;
@@ -125,6 +126,15 @@ const SCENARIO_PICKER: {
     title: 'Acute Stroke Simulation',
     subtitle:
       'BE-FAST recognition scenario — last-known-well, glucose check, NPO caution, urgent imaging escalation.',
+  },
+  {
+    id: 'mi',
+    flag: 'miSimulation',
+    en: 'Chest Pain / MI',
+    ar: 'ألم الصدر / الجلطة',
+    title: 'Acute Chest Pain / MI Simulation',
+    subtitle:
+      'Suspected-MI scenario — rest, 12-lead ECG in minutes, SBAR escalation, monitoring, reperfusion pathway.',
   },
 ];
 
@@ -172,6 +182,8 @@ export default function CodeBlueSimScreen({ navigation }: { navigation?: Nav }) 
         <AnaphylaxisSimPanel navigation={navigation} />
       ) : active.id === 'stroke' ? (
         <StrokeSimPanel navigation={navigation} />
+      ) : active.id === 'mi' ? (
+        <MiSimPanel navigation={navigation} />
       ) : (
         <CodeBlueScenario navigation={navigation} />
       )}
@@ -518,9 +530,11 @@ function VitalTile({ label, value, unit }: { label: string; value: string; unit:
 
 const styles = StyleSheet.create({
   pickerBlock: { marginBottom: SPACING.sm },
-  pickerRow: { flexDirection: 'row', gap: SPACING.sm },
+  pickerRow: { flexDirection: 'row', flexWrap: 'wrap', gap: SPACING.sm },
   pickerChip: {
-    flex: 1,
+    flexGrow: 1,
+    flexBasis: '30%',
+    minHeight: 48,
     backgroundColor: COLORS.surface,
     borderWidth: 1,
     borderColor: COLORS.border,

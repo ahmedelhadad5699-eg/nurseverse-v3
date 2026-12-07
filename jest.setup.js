@@ -20,6 +20,8 @@ jest.mock('react-native-svg', () => {
     default: Svg,
     Svg,
     Circle: host('Circle'),
+    ClipPath: host('ClipPath'),
+    Ellipse: host('Ellipse'),
     Defs: host('Defs'),
     G: host('G'),
     LinearGradient: host('LinearGradient'),

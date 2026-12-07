@@ -314,6 +314,25 @@ export function trendingPosts(
 }
 
 /* ------------------------------------------------------------------ */
+/* Unanswered questions (real reply counts only)                       */
+/* ------------------------------------------------------------------ */
+
+/**
+ * Posts with no replies at all — stored comment base plus replies
+ * present on this device / pulled from the backend. This is the
+ * "help a colleague" queue: real unanswered posts, never invented
+ * questions. Input order (newest first from the feed) is preserved.
+ */
+export function unansweredPosts(
+  posts: ForumPost[],
+  replies: Record<string, ForumReply[]>,
+): ForumPost[] {
+  return posts.filter(
+    (post) => post.comments + (replies[post.id] ?? []).length === 0,
+  );
+}
+
+/* ------------------------------------------------------------------ */
 /* Unified search: posts / groups / people                             */
 /* ------------------------------------------------------------------ */
 

@@ -23,6 +23,7 @@ export const SIMULATION_SCENARIO_LABELS: Record<SimulationScenarioId, Bilingual>
   sepsis: { en: 'Sepsis', ar: 'الإنتان' },
   anaphylaxis: { en: 'Anaphylaxis', ar: 'التأق' },
   stroke: { en: 'Acute Stroke', ar: 'السكتة الدماغية الحادة' },
+  mi: { en: 'Acute Chest Pain / MI', ar: 'ألم الصدر الحاد / الجلطة القلبية' },
 };
 
 /** Engine outcome strings → learner-facing labels. Unknown values pass through. */
@@ -31,6 +32,10 @@ const OUTCOME_LABELS: Record<string, Bilingual> = {
   'no-rosc': { en: 'No ROSC in that run', ar: 'لم يعد النبض في تلك المحاولة' },
   stabilising: { en: 'Simulated patient stabilising', ar: 'المريض في المحاكاة يستقر' },
   'not-stabilised': { en: 'Not stabilised in that run', ar: 'لم يستقر في تلك المحاولة' },
+  'transferred-for-imaging': { en: 'Transferred for urgent imaging', ar: 'نُقل للتصوير العاجل' },
+  'not-transferred': { en: 'Imaging pathway not reached in that run', ar: 'لم يُبلغ مسار التصوير في تلك المحاولة' },
+  'reperfusion-pathway': { en: 'Reperfusion pathway reached', ar: 'بُلغ مسار إعادة التروية' },
+  'not-reperfused': { en: 'Reperfusion pathway not reached in that run', ar: 'لم يُبلغ مسار إعادة التروية في تلك المحاولة' },
 };
 
 export function simulationOutcomeLabel(outcome: string): Bilingual {

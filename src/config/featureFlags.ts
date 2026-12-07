@@ -111,6 +111,15 @@ export const FEATURE_FLAGS = {
    */
   strokeSimulation: true,
   /**
+   * Acute Chest Pain / suspected MI 2D simulation (Phase 15). ON:
+   * rest + ABCDE/pain history, 12-lead ECG within the 10-minute
+   * teaching window, SBAR escalation, cardiac monitoring, IV/bloods,
+   * allergy/bleeding medicine check, reperfusion-pathway activation;
+   * results in learner progress and analytics. Educational only —
+   * no drug doses modelled.
+   */
+  miSimulation: true,
+  /**
    * Live workshops / practical training for hospitals (goal 13,
    * foundation). OFF: no verified hospital/training partner, venue,
    * instructor or date exists, so no workshop may render or be

@@ -1,0 +1,932 @@
+[
+ {
+  "id": "NV-L15-001",
+  "title": "Preoperative Assessment: History, Risk Stratification and Optimisation",
+  "unit": "Perioperative Nursing",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Why preoperative assessment matters",
+   "Risk tools",
+   "Optimisation",
+   "The nurse role and documentation"
+  ],
+  "keyPoints": [
+   "Assessment finds what makes surgery dangerous",
+   "Anaemia, diabetes, infection and airway problems change the plan",
+   "Flag concerns to the anaesthetist before the day of surgery",
+   "ASA I-V (VI for organ donors) grades physical status",
+   "Cardiac risk indices count specific predictors",
+   "Functional capacity in METs and frailty reveal hidden risk"
+  ]
+ },
+ {
+  "id": "NV-L15-002",
+  "title": "Informed Consent for Surgery: Principles and Nursing Responsibilities",
+  "unit": "Perioperative Nursing",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What valid consent requires",
+   "Who does what",
+   "Capacity, minors and emergencies",
+   "Barriers and cultural care"
+  ],
+  "keyPoints": [
+   "Capacity, information, voluntariness and a specific decision",
+   "Material risks and alternatives, including no treatment",
+   "Consent is a process; the signature only records it",
+   "The operator obtains consent",
+   "The nurse verifies understanding in the patient own words",
+   "Never pressure; never consent on the surgeon behalf"
+  ]
+ },
+ {
+  "id": "NV-L15-003",
+  "title": "Preoperative Preparation: Fasting, Medication Review and Skin Preparation",
+  "unit": "Perioperative Nursing",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Fasting that is safe, not excessive",
+   "Medication review",
+   "Skin and bowel preparation",
+   "Teaching and reassurance"
+  ],
+  "keyPoints": [
+   "Clear fluids 2 h, breast milk 4 h, light meal 6 h before induction",
+   "Prolonged fasting harms and is not safer",
+   "Document the exact time of last intake",
+   "Continue beta-blockers, antihypertensives, steroids",
+   "Diabetes and anticoagulant plans are prescriber-led and documented",
+   "Herbal supplements can increase bleeding"
+  ]
+ },
+ {
+  "id": "NV-L15-004",
+  "title": "Anaesthesia Basics: General, Regional and Local Techniques",
+  "unit": "Perioperative Nursing",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "General anaesthesia",
+   "Regional and local techniques",
+   "Monitoring and safety",
+   "Recovery from anaesthesia"
+  ],
+  "keyPoints": [
+   "Unconsciousness plus amnesia, analgesia and relaxation",
+   "Induction, maintenance, emergence",
+   "Nurse watches position, pressure points, eyes, temperature",
+   "Spinal: single dose; epidural: catheter for continuous block",
+   "Both cause hypotension; fluids and vasopressors ready",
+   "Risks: urinary retention, headache, rare nerve injury"
+  ]
+ },
+ {
+  "id": "NV-L15-005",
+  "title": "The Airway in Anaesthesia: Assessment and Difficult Airway Planning",
+  "unit": "Perioperative Nursing",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Bedside airway assessment",
+   "Preparing for difficulty",
+   "When intubation fails",
+   "Extubation and the recovery airway"
+  ],
+  "keyPoints": [
+   "Mouth opening, thyromental distance, Mallampati, neck mobility, dentition",
+   "History of previous difficulty, apnoea, obesity matters",
+   "Combine findings; no single test predicts difficulty",
+   "Senior help, video laryngoscope, supraglottic airway, bougie, surgical airway kit",
+   "Preoxygenate and position carefully",
+   "Awake technique when losing the airway is a high risk"
+  ]
+ },
+ {
+  "id": "NV-L15-006",
+  "title": "Intraoperative Roles: The Scrub Nurse",
+  "unit": "Perioperative Nursing",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Role and preparation",
+   "The sterile field",
+   "Counting and accountability",
+   "Anticipation and communication"
+  ],
+  "keyPoints": [
+   "Works inside the sterile field and anticipates the surgeon needs",
+   "Check the set, sterility and expiry before the patient arrives",
+   "Hands above waist level once sterile",
+   "Below waist, out of sight or unsterile contact means contaminated",
+   "Wet drapes wick bacteria and must be replaced",
+   "Declare contamination out loud immediately"
+  ]
+ },
+ {
+  "id": "NV-L15-007",
+  "title": "Intraoperative Roles: The Circulating Nurse",
+  "unit": "Perioperative Nursing",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "The role",
+   "Positioning and pressure care",
+   "Specimens and documentation",
+   "Traffic, temperature and teamwork"
+  ],
+  "keyPoints": [
+   "Unsterile role managing the room",
+   "Documentation, supplies, positioning, counts, specimens",
+   "Patient advocate while the patient cannot speak",
+   "Protect pressure points and keep arms within 90 degrees",
+   "Close and pad the eyes; protect ears and heels",
+   "Check nothing is trapped under the patient"
+  ]
+ },
+ {
+  "id": "NV-L15-008",
+  "title": "Surgical Site Infection Prevention: Asepsis and the Surgical Safety Checklist",
+  "unit": "Perioperative Nursing",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "How surgical site infection happens",
+   "Prophylactic antibiotics",
+   "Asepsis in practice",
+   "The WHO checklist as a safety net"
+  ],
+  "keyPoints": [
+   "Sources: patient skin flora, team hands, equipment and air",
+   "Layered prevention: treat infection, glucose, smoking, decolonisation",
+   "Antibiotic timing, warmth, oxygenation and gentle tissue handling",
+   "Give within 60 minutes before incision (120 for vancomycin)",
+   "Re-dose in long surgery or major blood loss",
+   "Stop prophylaxis at 24 hours"
+  ]
+ },
+ {
+  "id": "NV-L15-009",
+  "title": "The Post-Anaesthesia Care Unit: Assessment and Recovery Criteria",
+  "unit": "Perioperative Nursing",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "The first ten minutes",
+   "Airway and breathing in recovery",
+   "Circulation, drains and the wound",
+   "Pain, nausea and discharge criteria"
+  ],
+  "keyPoints": [
+   "Airway, breathing, circulation, consciousness, then site, drains, pain",
+   "Structured anaesthetic handover",
+   "Never leave the patient alone until criteria are met",
+   "Reposition, chin lift, jaw thrust, airway adjunct",
+   "Stridor means laryngospasm: call for help, suction, positive pressure",
+   "Rising CO2 precedes desaturation in opioid-induced hypoventilation"
+  ]
+ },
+ {
+  "id": "NV-L15-010",
+  "title": "Postoperative Assessment: Vital Signs, Wounds and Fluid Balance",
+  "unit": "Perioperative Nursing",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Vital signs with meaning",
+   "Assessing the wound and drains",
+   "Fluid balance and electrolytes",
+   "Mobilisation, breathing and gut"
+  ],
+  "keyPoints": [
+   "Tachycardia and tachypnoea precede hypotension",
+   "Fever under 48 hours suggests atelectasis; later suggests infection",
+   "Report trends, not isolated values",
+   "Inspect dressing and surrounding skin; mark the edge of redness",
+   "Note drainage character and volume; purulent or faecal is abnormal",
+   "A stopped drain may be blocked; never remove without an order"
+  ]
+ },
+ {
+  "id": "NV-L15-011",
+  "title": "Postoperative Complications: Atelectasis and Pneumonia Prevention",
+  "unit": "Perioperative Nursing",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Why the lungs collapse",
+   "Prevention that works",
+   "Recognising pneumonia",
+   "Patients at highest risk"
+  ],
+  "keyPoints": [
+   "Reduced diaphragm movement, thick secretions and weak cough",
+   "Atelectasis appears within hours and causes fever, tachypnoea, desaturation",
+   "Prevention starts immediately after surgery",
+   "Sit up, hourly deep breathing and coughing, incentive spirometry",
+   "Adequate analgesia enables deep breathing",
+   "Hydration, humidified oxygen and early mobilisation"
+  ]
+ },
+ {
+  "id": "NV-L15-012",
+  "title": "Postoperative Complications: DVT, Pulmonary Embolism and Wound Dehiscence",
+  "unit": "Perioperative Nursing",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Venous thromboembolism",
+   "Pulmonary embolism",
+   "Wound dehiscence",
+   "Prevention and teaching"
+  ],
+  "keyPoints": [
+   "Virchow triad: stasis, endothelial injury, hypercoagulability",
+   "Half of deep vein thromboses are silent",
+   "Prophylaxis: mobilisation, stockings or devices, hydration, anticoagulant",
+   "Sudden dyspnoea, pleuritic pain, tachycardia, hypoxaemia",
+   "Can cause collapse or arrest within minutes",
+   "Sit up, oxygen, urgent help, anticoagulation preparation"
+  ]
+ },
+ {
+  "id": "NV-L15-013",
+  "title": "Pain Management After Surgery: Multimodal Strategies",
+  "unit": "Perioperative Nursing",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Multimodal analgesia",
+   "Assessing pain properly",
+   "Opioids used safely",
+   "Blocks, catheters and non-drug care"
+  ],
+  "keyPoints": [
+   "Different mechanisms allow lower doses of each drug",
+   "Paracetamol, NSAIDs, opioids, local anaesthetic, adjuvants",
+   "Better relief with fewer opioid side effects",
+   "Score at rest and on movement; use faces or behaviour scales when needed",
+   "Record site, character, radiation and relieving factors",
+   "Always reassess and document the response"
+  ]
+ },
+ {
+  "id": "NV-L15-014",
+  "title": "Cancer Pathophysiology: Carcinogenesis and Tumour Biology",
+  "unit": "Oncology, Palliative & End-of-Life Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Carcinogenesis",
+   "The hallmarks of cancer",
+   "Benign versus malignant",
+   "Risk factors and prevention"
+  ],
+  "keyPoints": [
+   "DNA damage in a single cell starts the process",
+   "Initiators mutate; promoters encourage multiplication",
+   "Several mutations accumulate over years",
+   "Uncontrolled growth, resistance to death, angiogenesis, invasion",
+   "Metastasis via lymphatics, blood and seeding",
+   "Hallmarks explain targeted treatments"
+  ]
+ },
+ {
+  "id": "NV-L15-015",
+  "title": "Cancer Staging and Grading: TNM and Prognostic Factors",
+  "unit": "Oncology, Palliative & End-of-Life Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "TNM staging explained",
+   "Grade and biology",
+   "Other prognostic factors",
+   "What staging means for the patient"
+  ],
+  "keyPoints": [
+   "T tumour, N nodes, M metastasis",
+   "Combination gives stage I to IV",
+   "Clinical stage before surgery, pathological stage after",
+   "Grade: well to poorly differentiated",
+   "Receptors and mutations guide targeted therapy",
+   "Tissue markers decide treatment, not just size"
+  ]
+ },
+ {
+  "id": "NV-L15-016",
+  "title": "Chemotherapy: Principles, Administration and Safety",
+  "unit": "Oncology, Palliative & End-of-Life Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "How chemotherapy works",
+   "Safe handling",
+   "Administration safety",
+   "Patient teaching"
+  ],
+  "keyPoints": [
+   "Kills rapidly dividing cells, including normal marrow, hair and gut",
+   "Explains the side effect pattern",
+   "Curative, adjuvant, neoadjuvant or palliative intent",
+   "Prepare in a biological safety cabinet with full protective equipment",
+   "Closed systems, luer-lock connections, no eating or cosmetics",
+   "Pregnant and breastfeeding staff must not handle cytotoxics"
+  ]
+ },
+ {
+  "id": "NV-L15-017",
+  "title": "Chemotherapy Side Effects: Nausea, Myelosuppression and Mucositis",
+  "unit": "Oncology, Palliative & End-of-Life Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Nausea and vomiting",
+   "Myelosuppression",
+   "Mucositis and the mouth",
+   "Fatigue, fertility and the whole person"
+  ],
+  "keyPoints": [
+   "Acute, delayed and anticipatory patterns",
+   "Prevent on schedule, combine antiemetic classes by emetogenic risk",
+   "Small meals, avoid smells, relaxation",
+   "Neutrophils fall first (day 7-14), then platelets, then red cells",
+   "Fever 38 or more with neutropenia is an emergency within an hour",
+   "Avoid rectal temperatures; report bleeding signs"
+  ]
+ },
+ {
+  "id": "NV-L15-018",
+  "title": "Radiation Therapy Nursing: Care Before, During and After Treatment",
+  "unit": "Oncology, Palliative & End-of-Life Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "How radiotherapy works",
+   "Skin care in the treated field",
+   "Site-specific effects",
+   "Safety and support"
+  ],
+  "keyPoints": [
+   "Damages DNA so cells cannot divide; acts locally",
+   "Side effects appear in the treated area",
+   "Fractionation spares normal tissue; external beam patients are not radioactive",
+   "Wash gently, pat dry, never rub",
+   "Avoid sun, heat, cold, tight clothing and tape in the field",
+   "Only prescribed products and approved skin markers"
+  ]
+ },
+ {
+  "id": "NV-L15-019",
+  "title": "Oncological Emergencies: Febrile Neutropenia",
+  "unit": "Oncology, Palliative & End-of-Life Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Recognising the emergency",
+   "Immediate management",
+   "Protective care",
+   "Teaching the patient at home"
+  ],
+  "keyPoints": [
+   "Fever 38 sustained or 38.3 once plus neutrophils under 0.5",
+   "No inflammatory reserve: a septic patient can look well",
+   "Mortality rises with every hour of delay",
+   "Blood cultures then empirical broad-spectrum antibiotics within one hour",
+   "Do not wait for results; include lactate in observations",
+   "Search all sites; classic signs may be absent"
+  ]
+ },
+ {
+  "id": "NV-L15-020",
+  "title": "Oncological Emergencies: Tumour Lysis Syndrome",
+  "unit": "Oncology, Palliative & End-of-Life Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What happens",
+   "Prevention",
+   "Monitoring and recognition",
+   "Managing the crisis"
+  ],
+  "keyPoints": [
+   "Massive cell death after starting treatment for fast-growing tumours",
+   "Potassium, phosphate and uric acid rise; calcium falls",
+   "Hyperkalaemia, hypocalcaemia and urate nephropathy",
+   "Hydration, allopurinol or rasburicase, strict monitoring",
+   "Rasburicase is contraindicated in G6PD deficiency",
+   "Urine output is the earliest warning"
+  ]
+ },
+ {
+  "id": "NV-L15-021",
+  "title": "Immunotherapy and Targeted Therapy: Nursing Considerations",
+  "unit": "Oncology, Palliative & End-of-Life Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "How these drugs differ",
+   "Immune-related adverse events",
+   "Infusion reactions",
+   "Targeted therapy practicalities"
+  ],
+  "keyPoints": [
+   "Targeted therapy needs a matching molecular marker",
+   "Immunotherapy releases immune brakes rather than attacking the tumour",
+   "Immune-related inflammation can affect any organ",
+   "Can start weeks to months later, even after treatment stops",
+   "Rash, colitis, hepatitis, thyroiditis, hypophysitis, pneumonitis",
+   "Steroids treat most events; early recognition prevents permanent harm"
+  ]
+ },
+ {
+  "id": "NV-L15-022",
+  "title": "Palliative Care Principles: Goals, Assessment and Team Roles",
+  "unit": "Oncology, Palliative & End-of-Life Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What palliative care is",
+   "Assessment in palliative care",
+   "The team",
+   "Communication and hope"
+  ],
+  "keyPoints": [
+   "Improves quality of life through symptom control and support",
+   "Not the same as end-of-life care; can start at diagnosis",
+   "Compatible with curative treatment",
+   "Physical, functional, psychological, social and spiritual assessment",
+   "Ask what matters most to the patient",
+   "Reassess as priorities change"
+  ]
+ },
+ {
+  "id": "NV-L15-023",
+  "title": "Symptom Control at End of Life: Pain, Dyspnoea and Secretions",
+  "unit": "Oncology, Palliative & End-of-Life Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Pain at the end of life",
+   "Breathlessness",
+   "Secretions and the death rattle",
+   "The last days"
+  ],
+  "keyPoints": [
+   "Match the route to what the patient can use",
+   "Double effect: intention is comfort, not hastening death",
+   "Give regularly and reassess with behavioural scales",
+   "Low-dose opioids reduce air hunger",
+   "Fan, cool air, upright position, calm presence",
+   "Oxygen only if hypoxic"
+  ]
+ },
+ {
+  "id": "NV-L15-024",
+  "title": "Breaking Bad News: Communication Frameworks and Support",
+  "unit": "Oncology, Palliative & End-of-Life Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Preparation",
+   "Delivering the news",
+   "Responding to emotion",
+   "Cultural and family considerations"
+  ],
+  "keyPoints": [
+   "Find out what the patient knows and wants to know",
+   "Privacy, sitting down, no interruptions, time",
+   "Never in a corridor or standing over the patient",
+   "Warning shot, then plain words",
+   "Pause after the headline and allow the reaction",
+   "Do not fill silence or rush to reassurance"
+  ]
+ },
+ {
+  "id": "NV-L15-025",
+  "title": "Grief and Bereavement Support for Patients and Families",
+  "unit": "Oncology, Palliative & End-of-Life Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What grief looks like",
+   "Supporting the bereaved",
+   "When grief becomes complicated",
+   "Caring for children and the team"
+  ],
+  "keyPoints": [
+   "Grief is a normal response, not an illness",
+   "Anticipatory grief can be as intense as after death",
+   "No fixed stages and no correct timetable",
+   "Presence over words; say the name and acknowledge the loss",
+   "Offer specific practical help, not vague offers",
+   "Ask about cultural practice; give written next steps"
+  ]
+ },
+ {
+  "id": "NV-L15-026",
+  "title": "Advance Care Planning and End-of-Life Decision Making",
+  "unit": "Oncology, Palliative & End-of-Life Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What advance care planning is",
+   "Capacity and substitute decisions",
+   "Specific treatments",
+   "The nurse role"
+  ],
+  "keyPoints": [
+   "A conversation about values, acceptable treatments and a substitute decision maker",
+   "Applies when the person can no longer decide",
+   "Start early and revisit as health changes",
+   "Capacity decides; family disagreement does not override it",
+   "Substitute follows known wishes, then best interests",
+   "Document the decision maker and the local legal form"
+  ]
+ },
+ {
+  "id": "NV-L15-027",
+  "title": "Rehabilitation Principles: Goals, Teams and the Recovery Journey",
+  "unit": "Rehabilitation & Chronic Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What rehabilitation is for",
+   "The team and the nurse role",
+   "Setting and progressing goals",
+   "Motivation and mood"
+  ],
+  "keyPoints": [
+   "Best possible function in body, activity and participation",
+   "Not rest and not only exercise",
+   "Goals set with the patient and measurable",
+   "Multidisciplinary team; nurse reinforces therapy all day",
+   "Nurse turns therapy into daily practice",
+   "Detect complications that block progress"
+  ]
+ },
+ {
+  "id": "NV-L15-028",
+  "title": "Stroke Rehabilitation: Mobility, Communication and Swallowing",
+  "unit": "Rehabilitation & Chronic Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Mobility and the weak side",
+   "Swallowing and nutrition",
+   "Communication",
+   "Safety, mood and the carer"
+  ],
+  "keyPoints": [
+   "Support the affected arm; never pull it",
+   "Encourage use of the affected side to prevent learned non-use",
+   "Sit up and mobilise early when safe",
+   "Screen swallowing before oral intake; nil by mouth until assessed",
+   "Upright position, chin tuck, small spoonfuls",
+   "Watch for coughing, wet voice, fever after eating"
+  ]
+ },
+ {
+  "id": "NV-L15-029",
+  "title": "Cardiac Rehabilitation: Exercise, Risk Reduction and Recovery",
+  "unit": "Rehabilitation & Chronic Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Why cardiac rehabilitation works",
+   "Exercise prescription and monitoring",
+   "Risk factor management",
+   "Sex, work and daily life"
+  ],
+  "keyPoints": [
+   "Supervised exercise plus risk factors, education and psychological support",
+   "Reduces cardiovascular death and readmission",
+   "Underused in women, older patients, remote dwellers and those with depression",
+   "Frequency, intensity, time and type with warm up and cool down",
+   "Intensity from exercise test or target heart rate and Borg 11-13",
+   "Stop for chest pain, severe breathlessness, dizziness or abnormal blood pressure fall"
+  ]
+ },
+ {
+  "id": "NV-L15-030",
+  "title": "Pulmonary Rehabilitation: Breathing, Exercise and Self-Management",
+  "unit": "Rehabilitation & Chronic Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Who benefits",
+   "Techniques that help",
+   "Exercise and safety",
+   "Self-management"
+  ],
+  "keyPoints": [
+   "COPD, interstitial disease, bronchiectasis, perioperative lung surgery",
+   "Improves breathlessness and capacity even without change in lung function",
+   "Under-referral is the main barrier",
+   "Pursed-lip breathing slows expiration and reduces air trapping",
+   "Positions of ease and diaphragmatic breathing",
+   "Airway clearance and pacing instead of avoidance"
+  ]
+ },
+ {
+  "id": "NV-L15-031",
+  "title": "Chronic Disease Self-Management: Education and Empowerment",
+  "unit": "Rehabilitation & Chronic Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What self-management means",
+   "Techniques that change behaviour",
+   "Health literacy and access",
+   "Support that lasts"
+  ],
+  "keyPoints": [
+   "Daily decisions between appointments, not just compliance",
+   "Knowledge, skills, confidence and a written plan",
+   "Coach rather than instruct",
+   "Motivational interviewing explores the patient own reasons",
+   "One specific goal at a time with a plan and rehearsal",
+   "Teach-back and a written plan with a contact number"
+  ]
+ },
+ {
+  "id": "NV-L15-032",
+  "title": "Diabetes Self-Management in Long-Term Care",
+  "unit": "Rehabilitation & Chronic Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "The daily work",
+   "Hypoglycaemia",
+   "Sick-day rules and feet",
+   "Long-term prevention and support"
+  ],
+  "keyPoints": [
+   "Medicines, monitoring, food, activity, foot checks, sick-day rules",
+   "Targets are individualised; higher in frail older people",
+   "Check technique by observation, not by asking",
+   "Under 4 mmol/L: sweating, tremor, confusion, seizures",
+   "15-20 g fast carbohydrate, recheck at 15 minutes, then longer-acting carbohydrate",
+   "Glucagon or IV glucose if unable to swallow"
+  ]
+ },
+ {
+  "id": "NV-L15-033",
+  "title": "Rehabilitation After Orthopaedic Surgery and Joint Replacement",
+  "unit": "Rehabilitation & Chronic Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "The first days after joint replacement",
+   "Pain, swelling and exercises",
+   "Complications to catch early",
+   "Fractures and the older patient"
+  ],
+  "keyPoints": [
+   "Mobility, analgesia, wound care and clot prevention",
+   "Mobilise day one with the right aid and technique",
+   "Follow precautions for the surgical approach used",
+   "Control pain and swelling with analgesia, ice, elevation, compression",
+   "Prescribed exercises several times daily; progress walking distance",
+   "Stiffness is harder to reverse than pain to treat"
+  ]
+ },
+ {
+  "id": "NV-L15-034",
+  "title": "Spinal Cord Injury Rehabilitation: Care and Adaptation",
+  "unit": "Rehabilitation & Chronic Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Understanding the level",
+   "Autonomic dysreflexia",
+   "Bladder, bowel and skin",
+   "Rehabilitation and life roles"
+  ],
+  "keyPoints": [
+   "Level and completeness determine the functional loss",
+   "Above T6 risks autonomic dysreflexia",
+   "Complete versus incomplete predicts potential recovery",
+   "Severe hypertension, headache, flushing, sweating, bradycardia",
+   "Sit up, find and remove the stimulus (bladder, bowel, skin, nails)",
+   "Call for help; treat as hypertensive emergency if unresolved"
+  ]
+ },
+ {
+  "id": "NV-L15-035",
+  "title": "Chronic Pain Management in Rehabilitation",
+  "unit": "Rehabilitation & Chronic Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Chronic pain is different",
+   "Multimodal and non-drug treatment",
+   "Graded activity and pacing",
+   "Communication and opioid safety"
+  ],
+  "keyPoints": [
+   "Lasts beyond healing, usually over three months",
+   "Central sensitisation spreads and maintains pain",
+   "Real even with normal imaging",
+   "Education, graded activity, exercise, sleep and mood treatment",
+   "Neuropathic pain: gabapentinoids or tricyclics; opioids limited",
+   "Pacing, relaxation, heat and cold, physiotherapy"
+  ]
+ },
+ {
+  "id": "NV-L15-036",
+  "title": "Frailty and Falls Prevention in Rehabilitation and Long-Term Care",
+  "unit": "Rehabilitation & Chronic Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Frailty",
+   "Why falls happen",
+   "Prevention that works",
+   "After a fall"
+  ],
+  "keyPoints": [
+   "Reduced reserve: small stressor, large decline",
+   "Weight loss, exhaustion, slow gait, weak grip, low activity",
+   "Distinct from age and potentially reversible",
+   "Multifactorial: weakness, balance, vision, feet, cognition, environment, drugs",
+   "Sedatives, antihypertensives, diuretics, opioids raise risk",
+   "A previous fall is the strongest predictor"
+  ]
+ },
+ {
+  "id": "NV-L15-037",
+  "title": "Assistive Technology and Adaptive Equipment in Rehabilitation",
+  "unit": "Rehabilitation & Chronic Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What assistive technology is",
+   "Assessment before prescribing",
+   "Teaching and safety",
+   "Funding, maintenance and adaptation"
+  ],
+  "keyPoints": [
+   "Any device that maintains or improves function",
+   "Compensates for impairment and reduces carer burden",
+   "Match person, task and environment",
+   "Assess strength, balance, cognition, senses and home layout",
+   "Measure doors, stairs and surfaces; involve therapists",
+   "A device that does not fit will be abandoned"
+  ]
+ },
+ {
+  "id": "NV-L15-038",
+  "title": "Discharge Planning and Community Reintegration After Rehabilitation",
+  "unit": "Rehabilitation & Chronic Care",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Discharge planning starts at admission",
+   "A safe discharge",
+   "Transitions and communication",
+   "Community reintegration"
+  ],
+  "keyPoints": [
+   "Begins at admission, not when the bed is needed",
+   "Ask about home, stairs, money, work and caring duties",
+   "Start referrals and equipment early",
+   "Stable condition, written plan, correct medicines, equipment, follow-up",
+   "Reconcile medicines and stop what is no longer needed",
+   "Check containers and labels are usable; give the plan to the carer"
+  ]
+ },
+ {
+  "id": "onc-01",
+  "title": "Chemotherapy Safety and Side Effects",
+  "unit": "Oncology",
+  "gaps": [
+   "caseStudy",
+   "objectives",
+   "summary",
+   "references"
+  ],
+  "sectionTitles": [
+   "Safe administration",
+   "Extravasation and febrile neutropenia",
+   "Protecting yourself and the patient",
+   "Side effects nurses watch for"
+  ],
+  "keyPoints": [
+   "Two identifiers, right drug and dose, current blood counts",
+   "PPE for anyone preparing or giving chemotherapy",
+   "Body fluids stay hazardous for about 48 hours",
+   "Extravasation: stop infusion, keep cannula, aspirate, protocol",
+   "Fever 38.3°C with low neutrophils is an emergency",
+   "Antibiotics within one hour for febrile neutropenia"
+  ]
+ },
+ {
+  "id": "onc-02",
+  "title": "Palliative Symptom Control and Family Support",
+  "unit": "Oncology",
+  "gaps": [
+   "caseStudy",
+   "objectives",
+   "summary",
+   "references"
+  ],
+  "sectionTitles": [
+   "Controlling the common symptoms",
+   "Supporting patients and families",
+   "Pain management principles in palliative care",
+   "Honest conversations and advance care planning"
+  ],
+  "keyPoints": [
+   "Comfort is a treatment goal at every stage",
+   "Analgesia by the WHO ladder, by the clock",
+   "Start a laxative with the opioid — not days later",
+   "Ask what the patient understands and wants to know first",
+   "SPIKES structures breaking bad news",
+   "The patient's wishes are documented and respected"
+  ]
+ },
+ {
+  "id": "NV-L15-039",
+  "title": "Clinical Integration and Case Synthesis in Perioperative and Oncology Care",
+  "unit": "Clinical Cases & Integrated Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Following the journey",
+   "Prioritising across problems",
+   "Keeping comfort and dignity central",
+   "Communication across teams"
+  ],
+  "keyPoints": [
+   "Assessment, preparation, operation, recovery, adjuvant treatment, rehabilitation",
+   "Risks in one phase begin in the one before",
+   "Think two steps ahead",
+   "Ask what will cause harm first",
+   "Fever outranks anxiety; circulation outranks analgesia in shock",
+   "Reassess after every action"
+  ]
+ },
+ {
+  "id": "NV-L15-040",
+  "title": "Perioperative and Palliative Review, Exam Preparation and Safety Synthesis",
+  "unit": "Comprehensive Exam & OSCE Preparation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "The facts examiners test",
+   "Reading the stem correctly",
+   "Safety synthesis",
+   "Holding the whole patient"
+  ],
+  "keyPoints": [
+   "Fasting, antibiotic timing, checklist stages, PACU criteria",
+   "Neutropenic fever, tumour lysis pattern, dysreflexia",
+   "Learn patterns, not isolated lists",
+   "Watch for first, initial, priority, most likely",
+   "Unstable: act and assess together; stable: assess first",
+   "Eliminate unsafe, delegating or delaying options"
+  ]
+ }
+]

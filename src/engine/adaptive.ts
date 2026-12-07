@@ -402,10 +402,61 @@ export interface AdaptiveSummaryInput {
   freezesAvailable?: number;
 }
 
+/* ------------------------------------------------------------------ */
+/* Weekly rhythm + next-freeze progress (Phase 15)                     */
+/* ------------------------------------------------------------------ */
+
+/** Suggested study rhythm: active on 5 of the last 7 days. A target
+ *  the UI labels as suggested — never presented as learner data. */
+export const WEEKLY_GOAL_DAYS = 5;
+
+export interface WeeklyActivity {
+  /** Oldest → today, one entry per day of the last 7 days. */
+  days: { day: string; active: boolean }[];
+  activeDays: number;
+  goalDays: number;
+  goalMet: boolean;
+}
+
+/** Real activity over the last 7 days including today. */
+export function weeklyActivity(
+  activityDays: readonly string[],
+  today: string,
+): WeeklyActivity {
+  const active = new Set(cleanDays(activityDays, today));
+  const days = Array.from({ length: 7 }, (_, i) => {
+    const day = addDays(today, i - 6);
+    return { day, active: active.has(day) };
+  });
+  const activeDays = days.filter((d) => d.active).length;
+  return {
+    days,
+    activeDays,
+    goalDays: WEEKLY_GOAL_DAYS,
+    goalMet: activeDays >= WEEKLY_GOAL_DAYS,
+  };
+}
+
+/**
+ * Streak days still needed to earn the next freeze (one freeze per
+ * full 7-day best streak, capped at 3 earned — see freezesEarned).
+ * Null when the cap is already reached.
+ */
+export function daysToNextFreeze(
+  activityDays: readonly string[],
+  today: string,
+): number | null {
+  const earned = freezesEarned(activityDays, today);
+  if (earned >= 3) return null;
+  return (earned + 1) * 7 - bestStreakDays(activityDays, today);
+}
+
 export interface AdaptiveSummary {
   recommendation: DifficultyRecommendation;
   streak: StreakState;
   league: LeagueState;
+  weekly: WeeklyActivity;
+  daysToNextFreeze: number | null;
 }
 
 export function adaptiveSummary(input: AdaptiveSummaryInput): AdaptiveSummary {
@@ -413,5 +464,7 @@ export function adaptiveSummary(input: AdaptiveSummaryInput): AdaptiveSummary {
     recommendation: nextQuestionDifficulty(Object.values(input.quizAttempts)),
     streak: streakWithFreeze(input.activityDays, input.today, input.freezesAvailable ?? 0),
     league: leagueForProgress(input.quizAttempts, input.completedLessonCount),
+    weekly: weeklyActivity(input.activityDays, input.today),
+    daysToNextFreeze: daysToNextFreeze(input.activityDays, input.today),
   };
 }

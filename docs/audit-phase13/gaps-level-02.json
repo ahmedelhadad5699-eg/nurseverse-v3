@@ -1,0 +1,28 @@
+[
+ {
+  "id": "pharm-01",
+  "title": "Pharmacology Basics: Drug Safety & the Six Rights",
+  "unit": "Pharmacology",
+  "gaps": [
+   "caseStudy",
+   "objectives",
+   "summary",
+   "references"
+  ],
+  "sectionTitles": [
+   "How drugs are named and grouped",
+   "The six rights of medication administration",
+   "High-alert medicines and antidotes",
+   "The six rights in practice",
+   "High-alert medications"
+  ],
+  "keyPoints": [
+   "Use the generic name to avoid confusion",
+   "Suffixes hint at the class: -pril, -sartan, -olol",
+   "Class predicts use and main side effects",
+   "Six rights: patient, drug, dose, route, time, documentation",
+   "Three checks: take out, prepare, at the bedside",
+   "Two patient identifiers — never the room number"
+  ]
+ }
+]

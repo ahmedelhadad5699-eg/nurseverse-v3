@@ -55,7 +55,7 @@ export default function AdaptiveLeagueCard({
       }),
     [activityDays, quizAttempts, completedLessonCount, freezesAvailable, today],
   );
-  const { recommendation, streak, league } = summary;
+  const { recommendation, streak, league, weekly, daysToNextFreeze } = summary;
   const band = BAND_LABELS[recommendation.band];
 
   const streakLine = streak.activeToday
@@ -100,6 +100,33 @@ export default function AdaptiveLeagueCard({
               : ''}
           </Text>
         </View>
+      </View>
+
+      <View
+        accessible
+        accessibilityLabel={`Active ${weekly.activeDays} of the last 7 days. Suggested goal ${weekly.goalDays} days${weekly.goalMet ? ', goal met' : ''}.${daysToNextFreeze !== null ? ` ${daysToNextFreeze} more streak days to earn the next freeze.` : ''}`}
+        style={styles.weekBlock}
+      >
+        <View style={styles.weekDots}>
+          {weekly.days.map((d) => (
+            <View
+              key={d.day}
+              style={[styles.weekDot, d.active ? styles.weekDotActive : null]}
+            />
+          ))}
+        </View>
+        <Text style={styles.rowMeta}>
+          {`Active ${weekly.activeDays}/7 days · suggested goal ${weekly.goalDays}${weekly.goalMet ? ' · goal met ✓' : ''}`}
+          {daysToNextFreeze !== null
+            ? ` · ${daysToNextFreeze} more streak day${daysToNextFreeze === 1 ? '' : 's'} to earn a freeze`
+            : ''}
+        </Text>
+        <Text style={styles.rowMetaAr}>
+          {`نشط ${weekly.activeDays}/7 أيام · الهدف المقترح ${weekly.goalDays}${weekly.goalMet ? ' · تحقق الهدف ✓' : ''}`}
+          {daysToNextFreeze !== null
+            ? ` · باقي ${daysToNextFreeze} أيام سلسلة لكسب تجميد`
+            : ''}
+        </Text>
       </View>
 
       <View style={styles.divider} />
@@ -211,6 +238,25 @@ const styles = StyleSheet.create({
     lineHeight: 20,
     textAlign: 'right',
     marginTop: 2,
+  },
+  weekBlock: {
+    marginTop: SPACING.md,
+  },
+  weekDots: {
+    flexDirection: 'row',
+    gap: SPACING.sm,
+  },
+  weekDot: {
+    width: 14,
+    height: 14,
+    borderRadius: RADIUS.pill,
+    backgroundColor: COLORS.surface3,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+  },
+  weekDotActive: {
+    backgroundColor: COLORS.cyan,
+    borderColor: COLORS.cyan,
   },
   divider: {
     height: 1,

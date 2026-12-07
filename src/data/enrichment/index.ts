@@ -13,6 +13,7 @@ import { LEVEL_18_ENRICHMENT } from './level-18';
 import { LEGACY_ENRICHMENT } from './legacy';
 import { EXTRA_SECTIONS } from './extra-sections';
 import { PHASE14_DEEPENING } from './phase14-deepening';
+import { PHASE15_DEEPENING } from './phase15-deepening';
 
 const BASE_ENRICHMENT: EnrichmentMap = {
   ...LEVEL_01_ENRICHMENT,
@@ -49,7 +50,7 @@ const WITH_EXTRA: EnrichmentMap = {
 };
 
 // Phase 14: deepen the 13 shortest specialty lessons, appending sections.
-export const LESSON_ENRICHMENT: EnrichmentMap = {
+const WITH_PHASE14: EnrichmentMap = {
   ...WITH_EXTRA,
   ...Object.fromEntries(
     Object.entries(PHASE14_DEEPENING).map(([id, extra]) => [
@@ -58,6 +59,23 @@ export const LESSON_ENRICHMENT: EnrichmentMap = {
         ...WITH_EXTRA[id],
         extraSections: [
           ...(WITH_EXTRA[id]?.extraSections ?? []),
+          ...(extra.extraSections ?? []),
+        ],
+      },
+    ]),
+  ),
+};
+
+// Phase 15: deepen the 12 shortest lessons catalog-wide, appending sections.
+export const LESSON_ENRICHMENT: EnrichmentMap = {
+  ...WITH_PHASE14,
+  ...Object.fromEntries(
+    Object.entries(PHASE15_DEEPENING).map(([id, extra]) => [
+      id,
+      {
+        ...WITH_PHASE14[id],
+        extraSections: [
+          ...(WITH_PHASE14[id]?.extraSections ?? []),
           ...(extra.extraSections ?? []),
         ],
       },

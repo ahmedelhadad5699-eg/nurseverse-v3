@@ -1,0 +1,24 @@
+[
+ {
+  "id": "surg-01",
+  "title": "Pre-Operative Assessment and Preparation",
+  "unit": "Surgery (Perioperative)",
+  "gaps": [
+   "thin:342w"
+  ],
+  "sectionTitles": [
+   "Assessment and checklist",
+   "Consent, fasting and medicines",
+   "Fasting and medication instructions",
+   "Informed consent and the day of surgery"
+  ],
+  "keyPoints": [
+   "Confirm identity, procedure and site — every time",
+   "Allergies, bleeding risk and comorbidities change the plan",
+   "Document every check; undocumented means not done",
+   "Verify consent is signed and the patient still agrees",
+   "Fasting: 6–8 hours solids, clear fluids up to 2 hours",
+   "Medicine changes are by medical order, not by habit"
+  ]
+ }
+]

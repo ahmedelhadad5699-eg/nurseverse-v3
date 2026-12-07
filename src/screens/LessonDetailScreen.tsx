@@ -19,6 +19,7 @@ import {
 } from '../content/lessonStudy';
 import { lessonEvidence } from '../content/evidenceMeta';
 import LessonOutline, { type OutlineItem } from '../components/lesson/LessonOutline';
+import NarrationPlayer from '../components/lesson/NarrationPlayer';
 import {
   AtAGlanceTable,
   ClinicalPearlsBox,
@@ -301,6 +302,10 @@ function LessonBody({ lesson, completed, navigation, onToggle }: { lesson: FullL
             </View>
           ) : null}
         </Hero>
+        {/* Narration sits right under the hero so the learner can listen
+            while reading any section; buttons appear only for tracks that
+            exist in audio/index.json, otherwise an honest coming-soon note. */}
+        <NarrationPlayer lessonId={lesson.id} />
         {photo ? (
           <View style={{ marginTop: 12 }}>
             {/* Full 16:9 frame, capped on wide screens so the whole scene stays visible. */}

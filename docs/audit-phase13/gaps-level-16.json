@@ -1,0 +1,884 @@
+[
+ {
+  "id": "NV-L16-001",
+  "title": "Leadership Styles in Nursing Practice",
+  "unit": "Leadership, Management & Delegation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Leadership is not a title",
+   "The main styles",
+   "Situational leadership",
+   "Emotional intelligence and trust"
+  ],
+  "keyPoints": [
+   "Influence over care and people, not a job title",
+   "Speak up, coordinate, model safe practice",
+   "Own the outcome, not only the task",
+   "Autocratic: fast, for emergencies",
+   "Democratic: consultative, for planning and quality",
+   "Transformational develops people; match style to situation"
+  ]
+ },
+ {
+  "id": "NV-L16-002",
+  "title": "Management Versus Leadership in Nursing",
+  "unit": "Leadership, Management & Delegation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "The distinction",
+   "Authority and responsibility",
+   "Clinical governance",
+   "Moving between the roles"
+  ],
+  "keyPoints": [
+   "Management: planning, budgeting, staffing, controlling, problem solving",
+   "Leadership: direction, vision, alignment, motivation through change",
+   "Both are needed; strong management without leadership stagnates",
+   "Managers hold delegated authority and accountability",
+   "Leaders can influence without formal authority",
+   "Never delegate responsibility without matching authority"
+  ]
+ },
+ {
+  "id": "NV-L16-003",
+  "title": "The Five Rights of Delegation",
+  "unit": "Leadership, Management & Delegation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Delegation defined",
+   "The five rights",
+   "Applying each right",
+   "What never leaves the nurse"
+  ],
+  "keyPoints": [
+   "Task responsibility transfers, accountability does not",
+   "Delegation is not dumping work",
+   "Assignment differs from delegation",
+   "Right task, circumstance, person, direction, supervision",
+   "Each right is a pre-handover question",
+   "One failed right makes the delegation unsafe"
+  ]
+ },
+ {
+  "id": "NV-L16-004",
+  "title": "Delegation to Unlicensed Assistive Personnel",
+  "unit": "Leadership, Management & Delegation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Who the UAP is",
+   "Choosing what to hand over",
+   "Supervising and giving feedback",
+   "Pressure and unsafe delegation"
+  ],
+  "keyPoints": [
+   "Trained for basic care under licensed direction",
+   "Hygiene, mobility, feeding, routine vital signs",
+   "No assessment, teaching or medication",
+   "Routine, predictable, low risk if condition changes",
+   "Keep judgement, teaching, sterile and rapid response tasks",
+   "Ask if the UAP could recognise a complication"
+  ]
+ },
+ {
+  "id": "NV-L16-005",
+  "title": "Supervision and Accountability in Delegated Care",
+  "unit": "Leadership, Management & Delegation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Supervision is a process",
+   "Accountability in law and policy",
+   "Escalation and the chain of command",
+   "When supervision exposes a gap"
+  ],
+  "keyPoints": [
+   "Expectations, monitoring, evaluation, feedback",
+   "Direct observation, chart checks or asking the patient",
+   "Closeness set by risk and competence",
+   "Accountable to regulator, employer and patient",
+   "Accountability cannot be transferred, even by order",
+   "Unsafe assignment: document and escalate"
+  ]
+ },
+ {
+  "id": "NV-L16-006",
+  "title": "Building Effective Nursing Teams",
+  "unit": "Leadership, Management & Delegation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Stages of team development",
+   "What effective teams share",
+   "Roles, handover and shared mental models",
+   "Leadership behaviours that build teams"
+  ],
+  "keyPoints": [
+   "Forming, storming, norming, performing, adjourning",
+   "Storming is a normal stage, not failure",
+   "Match leadership to the stage",
+   "Purpose, roles, trust, psychological safety",
+   "Psychological safety predicts speaking up",
+   "Closed-loop communication prevents lost requests"
+  ]
+ },
+ {
+  "id": "NV-L16-007",
+  "title": "Conflict Management in the Nursing Team",
+  "unit": "Leadership, Management & Delegation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Conflict is normal",
+   "Five approaches",
+   "A structured conversation",
+   "When conflict becomes unsafe"
+  ],
+  "keyPoints": [
+   "Conflict comes from goals, values, roles, resources, stress",
+   "Task conflict can improve decisions",
+   "Keep conflict about the problem, not the person",
+   "Compete, avoid, accommodate, compromise, collaborate",
+   "Compete for safety and emergencies",
+   "Collaborate for important long-term issues"
+  ]
+ },
+ {
+  "id": "NV-L16-008",
+  "title": "Change Management in Clinical Practice",
+  "unit": "Leadership, Management & Delegation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Why change fails",
+   "A model for change",
+   "Managing resistance",
+   "Making change stick"
+  ],
+  "keyPoints": [
+   "Failure is usually about people, not the plan",
+   "Clear reason, visible support, communication, training, early win",
+   "Change fatigue comes from unfinished initiatives",
+   "Kotter: urgency, coalition, vision, remove barriers, wins, anchor",
+   "Lewin: unfreeze, move, refreeze",
+   "Anchor change in routine to make it last"
+  ]
+ },
+ {
+  "id": "NV-L16-009",
+  "title": "Staffing Models and Safe Workload Management",
+  "unit": "Leadership, Management & Delegation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Staffing is more than numbers",
+   "Models and their trade-offs",
+   "Evidence on staffing and outcomes",
+   "The nurse response to unsafe staffing"
+  ],
+  "keyPoints": [
+   "Number, skill mix and experience versus acuity",
+   "Ratios alone can hide risk",
+   "Include non-patient workload",
+   "Total patient care: continuity",
+   "Team nursing: copes with shortage, risks fragmentation",
+   "Functional: efficient but impersonal"
+  ]
+ },
+ {
+  "id": "NV-L16-010",
+  "title": "Time Management and Clinical Prioritisation",
+  "unit": "Leadership, Management & Delegation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Priority frameworks",
+   "Urgent, important, and the rest",
+   "Time wasters and batching",
+   "Prioritising in a crisis"
+  ],
+  "keyPoints": [
+   "Risk first, not ease or noise",
+   "ABCDE for immediate assessment",
+   "Acute over chronic, unstable over stable",
+   "Do now, schedule, delegate, drop",
+   "Protect important-not-urgent work",
+   "Teaching and documentation get squeezed out first"
+  ]
+ },
+ {
+  "id": "NV-L16-011",
+  "title": "Charge Nurse Role and Shift Leadership",
+  "unit": "Leadership, Management & Delegation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What the charge nurse owns",
+   "Making the assignment",
+   "Coordinating the shift",
+   "Supporting and escalating"
+  ],
+  "keyPoints": [
+   "Owns unit flow and safety for the shift",
+   "Assignment, skill mix, escalation, staffing gaps",
+   "Needs protected coordination time",
+   "Balance acuity, geography, continuity, competence",
+   "Spread unstable patients; avoid splitting staff across distances",
+   "Revise the assignment when the situation changes"
+  ]
+ },
+ {
+  "id": "NV-L16-012",
+  "title": "Communication and Handover in Team Leadership",
+  "unit": "Leadership, Management & Delegation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Why handover fails",
+   "Structured tools",
+   "Doing handover well",
+   "Communication within the team"
+  ],
+  "keyPoints": [
+   "Handover is high risk",
+   "Omissions are the commonest error",
+   "Complex or changing patients are most vulnerable",
+   "SBAR: situation, background, assessment, recommendation",
+   "I-PASS adds action list and contingency planning",
+   "Consistent use matters more than which tool"
+  ]
+ },
+ {
+  "id": "NV-L16-013",
+  "title": "Mentoring and Coaching Junior Nurses",
+  "unit": "Leadership, Management & Delegation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Mentoring, coaching and precepting",
+   "A coaching conversation",
+   "Creating a safe learning climate",
+   "Mentoring ethics and boundaries"
+  ],
+  "keyPoints": [
+   "Mentoring: long term, whole person",
+   "Coaching: short term, skill focused, asks questions",
+   "Precepting: clinical teaching against competencies",
+   "What happened, what did you notice, what would you change",
+   "Agree one action",
+   "Resist solving it for the learner"
+  ]
+ },
+ {
+  "id": "NV-L16-014",
+  "title": "Performance Management and Constructive Feedback",
+  "unit": "Leadership, Management & Delegation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What performance management is for",
+   "Giving feedback well",
+   "Difficult and formal conversations",
+   "Recognising good performance"
+  ],
+  "keyPoints": [
+   "Clear expectations, support, fair handling of shortfalls",
+   "Not a punishment system",
+   "Check clarity, training, equipment, workload first",
+   "Specific, timely, behavioural, owned",
+   "Describe behaviour and effect, ask their view",
+   "End with an agreed next step"
+  ]
+ },
+ {
+  "id": "NV-L16-015",
+  "title": "Health Policy and Nursing Advocacy",
+  "unit": "Leadership, Management & Delegation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Where policy meets the bedside",
+   "Advocacy at three levels",
+   "How nurses influence policy",
+   "Ethics in advocacy"
+  ],
+  "keyPoints": [
+   "Policy sets funding, access, staffing, scope",
+   "Nurses see consequences first",
+   "Nurses are often absent from the decision table",
+   "Patient, professional and population advocacy",
+   "Same skills at each level",
+   "Evidence, clear ask, credible messenger"
+  ]
+ },
+ {
+  "id": "NV-L16-016",
+  "title": "Whistleblowing and Speaking Up for Safety",
+  "unit": "Leadership, Management & Delegation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What speaking up means",
+   "Barriers and enablers",
+   "How to raise a concern well",
+   "Protection and aftermath"
+  ],
+  "keyPoints": [
+   "Raising concerns about unsafe, unethical or illegal practice",
+   "Includes concerns about senior staff",
+   "Most preventable harm was known to someone who stayed silent",
+   "Hierarchy, fear of reprisal, uncertainty, loyalty",
+   "Psychological safety and clear routes enable speaking up",
+   "Punishing one person silences a unit"
+  ]
+ },
+ {
+  "id": "NV-L16-017",
+  "title": "Ethical Leadership and Moral Courage",
+  "unit": "Leadership, Management & Delegation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Ethical leadership in practice",
+   "Moral distress and moral courage",
+   "Ethical frameworks",
+   "Ethics support and prevention"
+  ],
+  "keyPoints": [
+   "Transparent, fair, consistent, defensible",
+   "Respect, keep promises, admit mistakes",
+   "Leaders set the ethical climate",
+   "Moral distress: knowing the right action but being blocked",
+   "Unaddressed, it drives burnout and attrition",
+   "Moral courage: acting despite personal risk"
+  ]
+ },
+ {
+  "id": "NV-L16-018",
+  "title": "Leading Interprofessional Rounds",
+  "unit": "Leadership, Management & Delegation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What rounds are for",
+   "The nurse contribution",
+   "Making rounds work",
+   "When rounds go wrong"
+  ],
+  "keyPoints": [
+   "One agreed plan across professions",
+   "Reduces duplication and conflicting orders",
+   "Bad rounds exclude the nurse and the patient",
+   "The nurse holds the 24-hour view",
+   "What changed, response, intake, sleep, family",
+   "Prepare a structured summary and a clear question"
+  ]
+ },
+ {
+  "id": "NV-L16-019",
+  "title": "Managing Difficult Conversations with Staff",
+  "unit": "Leadership, Management & Delegation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Why they are avoided",
+   "Structure for a hard conversation",
+   "Emotion in the room",
+   "Bad news and support"
+  ],
+  "keyPoints": [
+   "Bad news, performance, conflict, grief",
+   "Avoided from fear of damaging relationships",
+   "Avoidance costs more than the conversation",
+   "One-sentence purpose, the facts, the needed outcome",
+   "Open directly and kindly, no dread-building small talk",
+   "Describe, listen, agree next steps, summarise"
+  ]
+ },
+ {
+  "id": "NV-L16-020",
+  "title": "Patient Safety Culture and Just Culture",
+  "unit": "Quality, Patient Safety & Improvement",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What safety culture is",
+   "Just culture",
+   "Reporting and learning",
+   "Building the culture"
+  ],
+  "keyPoints": [
+   "Shared beliefs about risk: report, hear, change",
+   "Measured by staff surveys",
+   "Culture is what happens to the reporter",
+   "Human error, at-risk behaviour, reckless behaviour",
+   "Error: support and system change; at-risk: coach and redesign",
+   "Reckless: sanction. Blame kills reporting, excuse kills accountability"
+  ]
+ },
+ {
+  "id": "NV-L16-021",
+  "title": "Incident Reporting and Learning from Errors",
+  "unit": "Quality, Patient Safety & Improvement",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What gets reported",
+   "Immediate priorities after an event",
+   "From report to learning",
+   "Supporting the second victim"
+  ],
+  "keyPoints": [
+   "Harm events, near misses and unsafe conditions",
+   "Near misses are most valuable",
+   "Prompt, factual, non-judgemental",
+   "Patient first: stabilise, assess, treat",
+   "Disclose honestly; preserve evidence; document facts",
+   "Report, inform, support the staff involved"
+  ]
+ },
+ {
+  "id": "NV-L16-022",
+  "title": "Root Cause Analysis and Systems Thinking",
+  "unit": "Quality, Patient Safety & Improvement",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Systems thinking",
+   "Root cause analysis",
+   "Contributing factors and actions",
+   "Limits and pitfalls"
+  ],
+  "keyPoints": [
+   "Ask how work design made error likely",
+   "Same person, better process, no error",
+   "Explains why blame does not prevent recurrence",
+   "Structured team review of a serious event",
+   "Timeline, then why at each step",
+   "Contributing factors, not one root; barrier analysis"
+  ]
+ },
+ {
+  "id": "NV-L16-023",
+  "title": "Sentinel Events and Never Events",
+  "unit": "Quality, Patient Safety & Improvement",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Definitions",
+   "Common examples",
+   "Immediate response",
+   "Prevention"
+  ],
+  "keyPoints": [
+   "Sentinel: unexpected death or serious harm, needs investigation",
+   "Never event: serious, largely preventable, should not happen",
+   "Never events are reportable",
+   "Wrong patient, site or procedure; retained items",
+   "Misidentification, incompatible transfusion, wrong route",
+   "Lists vary by country; check national and local"
+  ]
+ },
+ {
+  "id": "NV-L16-024",
+  "title": "Medication Error Prevention Systems",
+  "unit": "Quality, Patient Safety & Improvement",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Where medication errors happen",
+   "The rights and their limits",
+   "High-alert medications",
+   "Reporting and system learning",
+   "Barriers and defences that catch errors",
+   "Reporting, near misses and just culture"
+  ],
+  "keyPoints": [
+   "Prescribing, transcribing, dispensing, administering, monitoring",
+   "Many errors start before administration",
+   "Near-miss data shows the interceptions",
+   "Right patient, drug, dose, route, time",
+   "Rights are necessary but not sufficient",
+   "Add barcoding, standardisation, double checks"
+  ]
+ },
+ {
+  "id": "NV-L16-025",
+  "title": "Falls Prevention Programmes in Hospital Care",
+  "unit": "Quality, Patient Safety & Improvement",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Why falls matter",
+   "Assessment and risk",
+   "Multifactorial interventions",
+   "After a fall"
+  ],
+  "keyPoints": [
+   "Common preventable harm with serious consequences",
+   "Multifactorial: medication, delirium, mobility, toileting, environment",
+   "Single interventions rarely work",
+   "Assess on admission and after any change",
+   "Modifiable factors: drugs, cognition, continence, mobility, vision, footwear",
+   "Low score is not no risk; reassess after events"
+  ]
+ },
+ {
+  "id": "NV-L16-026",
+  "title": "Pressure Injury Prevention Programmes",
+  "unit": "Quality, Patient Safety & Improvement",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "How pressure injuries develop",
+   "Assessment and staging",
+   "The prevention bundle",
+   "Programme level prevention"
+  ],
+  "keyPoints": [
+   "Sustained pressure plus shear and friction over bone",
+   "Immobility, nutrition, moisture, perfusion, devices",
+   "Damage can start within hours",
+   "Braden supports but does not replace inspection",
+   "Stage 1 non-blanchable erythema to stage 4 deep exposure",
+   "Deep tissue injury and unstageable are separate categories"
+  ]
+ },
+ {
+  "id": "NV-L16-027",
+  "title": "Hand Hygiene Compliance Programmes",
+  "unit": "Quality, Patient Safety & Improvement",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Why hand hygiene still fails",
+   "The five moments",
+   "What actually improves compliance",
+   "Measuring properly"
+  ],
+  "keyPoints": [
+   "Most effective single measure, yet compliance is overestimated",
+   "Causes are systemic: access, workload, gloves, modelling",
+   "Education alone rarely changes compliance",
+   "Before patient, before aseptic, after fluids, after patient, after surroundings",
+   "Clean to dirty site within the same patient",
+   "Gloves do not replace hand hygiene"
+  ]
+ },
+ {
+  "id": "NV-L16-028",
+  "title": "Quality Improvement Methods: PDSA Cycles",
+  "unit": "Quality, Patient Safety & Improvement",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "The model for improvement",
+   "Planning a good test",
+   "Study, not just do",
+   "Pitfalls"
+  ],
+  "keyPoints": [
+   "Aim, measure, change ideas",
+   "Plan, do, study, act on a small scale",
+   "A learning cycle, not a project template",
+   "State the prediction, the who, the when and the measure",
+   "Start with one nurse, one shift, one patient",
+   "Scale up only after small-scale success"
+  ]
+ },
+ {
+  "id": "NV-L16-029",
+  "title": "Lean Thinking in Healthcare",
+  "unit": "Quality, Patient Safety & Improvement",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Value and waste",
+   "Mapping the process",
+   "Flow, pull and standard work",
+   "Lean in a clinical setting"
+  ],
+  "keyPoints": [
+   "Value is defined by the patient",
+   "Waste: waiting, duplication, movement, inventory, over-processing",
+   "Defects, rework and unused talent are waste too",
+   "Follow one patient pathway, mark times and waits",
+   "Most elapsed time is usually waiting",
+   "Map with the staff who do the work"
+  ]
+ },
+ {
+  "id": "NV-L16-030",
+  "title": "Six Sigma and Reducing Variation in Care",
+  "unit": "Quality, Patient Safety & Improvement",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What six sigma adds",
+   "Measurement discipline",
+   "Improve and control",
+   "Using it wisely in nursing"
+  ],
+  "keyPoints": [
+   "Data-driven reduction of variation and defects",
+   "DMAIC: define, measure, analyse, improve, control",
+   "Fits measurable defects such as turnaround and rejection rates",
+   "Clear defect definition and reliable measurement",
+   "Pareto, fishbone, control charts",
+   "Weak measurement invalidates the whole project"
+  ]
+ },
+ {
+  "id": "NV-L16-031",
+  "title": "Clinical Audit: Design, Data and Action",
+  "unit": "Quality, Patient Safety & Improvement",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What clinical audit is",
+   "The audit cycle",
+   "Sampling and data quality",
+   "Feedback and change"
+  ],
+  "keyPoints": [
+   "Compare practice with a standard, feed back, re-audit",
+   "Audit checks known best practice; research creates new knowledge",
+   "Re-audit closes the loop",
+   "Topic, standard with source, sample, data, compare, change, re-audit",
+   "Choose high volume, high risk or variable practice",
+   "State exception criteria for a fair comparison"
+  ]
+ },
+ {
+  "id": "NV-L16-032",
+  "title": "Measuring Quality: Indicators and Dashboards",
+  "unit": "Quality, Patient Safety & Improvement",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Structure, process and outcome",
+   "What makes a good indicator",
+   "Dashboards and variation",
+   "Gaming and unintended effects"
+  ],
+  "keyPoints": [
+   "Structure: resources; process: what you do; outcome: what happened",
+   "Process measures are easier to act on",
+   "Outcomes matter most but move slowly",
+   "Specific, measurable, attributable, important",
+   "Clear numerator, denominator, exclusions",
+   "Too many indicators dilute attention"
+  ]
+ },
+ {
+  "id": "NV-L16-033",
+  "title": "Patient Experience and Satisfaction",
+  "unit": "Quality, Patient Safety & Improvement",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Experience is not the same as satisfaction",
+   "What patients consistently value",
+   "Collecting and using feedback",
+   "Responding well and the limits"
+  ],
+  "keyPoints": [
+   "Experience: what happened. Satisfaction: a judgement",
+   "Experience mixes with expectations",
+   "Experience data point to specific behaviours",
+   "Dignity, listening, clear information, pain control",
+   "Involvement in decisions and coordination",
+   "Communication is within nursing control"
+  ]
+ },
+ {
+  "id": "NV-L16-034",
+  "title": "Surgical Safety Checklists and the WHO Checklist",
+  "unit": "Quality, Patient Safety & Improvement",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What the checklist does",
+   "Evidence and limits",
+   "Barriers to use",
+   "The nurse role"
+  ],
+  "keyPoints": [
+   "Sign in, time out, sign out",
+   "A communication tool, not a tick box",
+   "Team stops and confirms identity, site, risks, counts",
+   "Associated with fewer complications and deaths",
+   "Retrospective ticking has no effect and gives false assurance",
+   "The behaviour, not the paper, produces the benefit"
+  ]
+ },
+ {
+  "id": "NV-L16-035",
+  "title": "High-Alert Medications and Double-Checking Systems",
+  "unit": "Quality, Patient Safety & Improvement",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Which drugs count as high alert",
+   "What an independent double check is",
+   "System controls beyond the check",
+   "When the check is not possible"
+  ],
+  "keyPoints": [
+   "Small errors cause catastrophic harm",
+   "Insulin, anticoagulants, opioids, concentrated electrolytes",
+   "Know the local list and storage",
+   "Second person verifies without being told the answer",
+   "Independence is what makes it real",
+   "Document both names; accountability stays with the administrator"
+  ]
+ },
+ {
+  "id": "NV-L16-036",
+  "title": "Human Factors and Ergonomics in Patient Safety",
+  "unit": "Quality, Patient Safety & Improvement",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Human factors basics",
+   "Cognitive load and interruptions",
+   "Fatigue, shifts and staffing",
+   "Designing safer systems"
+  ],
+  "keyPoints": [
+   "People interact with tasks, tools, environments",
+   "Error is normal; fatigue and load affect performance",
+   "Fit the design to the human",
+   "Working memory holds few items",
+   "Interruptions during preparation strongly predict error",
+   "Protected areas, checklists, close loops before switching"
+  ]
+ },
+ {
+  "id": "NV-L16-037",
+  "title": "Building a Learning Organisation in Healthcare",
+  "unit": "Quality, Patient Safety & Improvement",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "What a learning organisation does",
+   "The disciplines that make it work",
+   "Barriers",
+   "Making learning visible"
+  ],
+  "keyPoints": [
+   "Work becomes knowledge, knowledge changes practice",
+   "Share across teams, not just within one unit",
+   "Experience, reflection, action, verification",
+   "Mastery, mental models, team learning, vision, systems thinking",
+   "Debriefs, communities of practice, protected reflection",
+   "Institutional memory of what was tried"
+  ]
+ },
+ {
+  "id": "NV-L16-038",
+  "title": "Reducing Healthcare-Associated Infections",
+  "unit": "Quality, Patient Safety & Improvement",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "The main device-related infections",
+   "What the bundles contain",
+   "Transmission and isolation",
+   "Antimicrobial stewardship and measurement"
+  ],
+  "keyPoints": [
+   "CAUTI, CLABSI, VAP are the main device infections",
+   "Each has an evidence-based bundle",
+   "Avoid the device; review need daily",
+   "Urinary: indication, aseptic insertion, closed system, daily review",
+   "Central line: barrier precautions, chlorhexidine, site choice, prompt removal",
+   "Ventilator: head elevation, sedation hold, oral care, weaning readiness"
+  ]
+ },
+ {
+  "id": "NV-L16-039",
+  "title": "Clinical Integration and Case Synthesis in Leadership, Management and Quality",
+  "unit": "Clinical Cases & Integrated Reasoning",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "Seeing one case through three lenses",
+   "Case one: the missed observation",
+   "Case two: the resistant staff member",
+   "Case three: the unsafe discharge"
+  ],
+  "keyPoints": [
+   "One situation contains all three domains",
+   "Clinical judgement, delegation, escalation, review",
+   "Never lose the patient between the lenses",
+   "Immediate care plus honest review",
+   "Change handover structure and add escalation triggers",
+   "Report the staffing concern as part of the response"
+  ]
+ },
+ {
+  "id": "NV-L16-040",
+  "title": "Leadership and Quality Review, Exam Preparation and Safety Synthesis",
+  "unit": "Comprehensive Exam & OSCE Preparation",
+  "gaps": [
+   "caseStudy"
+  ],
+  "sectionTitles": [
+   "The core ideas in one page",
+   "Exam strategy for this domain",
+   "Common traps",
+   "Synthesis case"
+  ],
+  "keyPoints": [
+   "Leadership is influence; delegation keeps accountability",
+   "Quality: structure, process, outcome; improve with PDSA and audit",
+   "Culture and psychological safety underlie everything",
+   "Ask what threatens the patient now",
+   "Assess and protect before documenting or reporting",
+   "Prefer answers that keep accountability and escalate"
+  ]
+ }
+]
